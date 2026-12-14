@@ -420,7 +420,7 @@ ICA.addUnit({
       "The title-case rules differ. In all of them, capitalize the first and last word and major words such as nouns, verbs and adjectives. Chicago (18th edition, 2024) lowercases prepositions of four letters or fewer and capitalizes longer ones. AP capitalizes prepositions and conjunctions of four or more letters. So *from* is lowercase in Chicago but capitalized in AP. *Through* is capitalized in both. If your reader gives you a style, use it, and in all other cases, choose one and be consistent.",
       "Do not write whole sentences in ALL CAPITALS. Readers often take them as shouting, and capitals are slower to read.",
       {h:"Dates, titles and abbreviations"},
-      "US and UK writers also differ in date order and some abbreviations. In US style the date is month/day/year: *11/23/2026* means 23 November 2026. In UK style it is day/month/year: *23/11/2026*. The date *03/04/2026* is therefore 4 March in the US and 3 April in the UK. For international readers, write the month in words (*November 23, 2026* or *23 November 2026*).",
+      "US and UK writers also differ in date order and some abbreviations. In US style the date is month/day/year: *11/23/2026* means November 23, 2026. In UK style it is day/month/year: *23/11/2026*. The date *03/04/2026* is therefore March 4 in the US and 3 April in the UK. For international readers, write the month in words (*November 23, 2026* or *23 November 2026*).",
       "US style puts a period after most abbreviations of titles (*Mr., Mrs., Dr.*). UK style often leaves it out (*Mr, Dr*). Both are correct in their own systems."
     ]}
    ],
@@ -452,7 +452,7 @@ ICA.addUnit({
     {id:"e5u11-l4-x5", type:"number", q:"How many words need a capital letter in this sentence? “on friday, amara and tomás spoke spanish with dr. lee in nara.”", answer:8, tol:0, unit:"capitals", why:"*On* (sentence start), *Friday*, *Amara*, *Tomás*, *Spanish*, *Dr.*, *Lee* and *Nara* are eight.", wrongs:[{v:7, tol:0, why:"You missed one. The first word of the sentence also needs a capital."},{v:6, tol:0, why:"You missed two. Check the language, the title *Dr.* and the first word."}], hint2:"Check the first word, the day, the people’s names, the language, the title, and the place."},
     M("e5u11-l4-x6","A US teacher and a UK teacher both write the date *03/04/2026*. What can a reader conclude?",1,[
       ["Both teachers mean 3 April 2026, the usual reading.","This is the UK reading. In the US the first number is the month."],
-      ["It is unclear: 4 March (US) or 3 April (UK).","Right. The numeric order differs, so for an international reader write the month in words."],
+      ["It is unclear: March 4 (US) or 3 April (UK).","Right. The numeric order differs, so for an international reader write the month in words."],
       ["It must be a mistake, since the two orders clash.","Both orders are normal in their own systems."],
       ["It means 2026 March 4, in year-first order.","This is the year-first order of ISO dates, which is written *2026-03-04*."]
     ]),

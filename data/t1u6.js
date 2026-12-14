@@ -4,7 +4,7 @@ ICA.addUnit({
   blurb:"Why false and misleading information spreads, and the quick moves professional fact-checkers use. You check a famous hoax website, trace a hundred-year-old fake photo on your phone, run precise searches, test a percent change with the built-in calculator (the Python Lab), and check what an AI chatbot tells you.",
   goals:[
     "Tell misinformation, disinformation and malinformation apart, and explain why false content spreads",
-    "Check a claim or an unfamiliar source in a minute or two using lateral reading and SIFT",
+    "Check a claim or an unfamiliar source quickly, using lateral reading and SIFT",
     "Trace pictures and videos to their origin on a phone, and know what AI labels and Content Credentials can and can’t tell you",
     "Search precisely, and judge sources by expertise, evidence and purpose",
     "Calculate and question misleading numbers and charts",
@@ -46,7 +46,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Seven types, from a joke to a complete fake", body:[
-      "**Check your Your turn 1.** Case 1 is **misinformation**: false, but Tomás means well. Case 2 is **malinformation**: the email is real, but it is posted to hurt. Case 3 is **disinformation**: invented on purpose to stir up anger.",
+      "**Check your answer to Your turn 1.** Case 1 is **misinformation**: false, but Tomás means well. Case 2 is **malinformation**: the email is real, but it is posted to hurt. Case 3 is **disinformation**: invented on purpose to stir up anger.",
       "Claire Wardle, one of the report’s authors, also described seven common types of misleading content. They run roughly from least to most deliberately deceptive. Knowing the type tells you what to check.",
       {table:[
         ["Type","What it is","What to check"],
@@ -69,7 +69,7 @@ ICA.addUnit({
       "The answers come right after the next question. Don’t worry if your words are different."
     ]},
     {h:"One post can change type as it travels", body:[
-      "**Check your Your turn 2.** **Dihydrogen monoxide is water** (H₂O: two hydrogen atoms and one oxygen atom). The joke lists true but scary-sounding facts about it (“found in tumors”, “can kill if inhaled”) and asks people to ban it. It fools people because the chemical name sounds dangerous and every fact is technically true. That makes it satire that works like **misleading content**.",
+      "**Check your answer to Your turn 2.** **Dihydrogen monoxide is water** (H₂O: two hydrogen atoms and one oxygen atom). The joke lists true but scary-sounding facts about it (“found in tumors”, “can kill if inhaled”) and asks people to ban it. It fools people because the chemical name sounds dangerous and every fact is technically true. That makes it satire that works like **misleading content**.",
       "You usually can’t see why someone posted something. The same content can also change type as it moves from person to person. Three things matter: **who** made or shared it and why, **the content itself**, and **the person who receives it** and decides what it means.",
       {ex:"1. A humor website posts: “Council to replace all street lights with candles to save money.” Its regular readers know it’s a joke. (Satire.)\n2. Someone takes a screenshot that crops off the site’s name and posts it to a local group. (Now it has lost its context.)\n3. Hundreds of residents share it, worried and angry. They believe it. (Misinformation.)\n4. A page that wants to stir up anger against the council keeps posting it, knowing it’s false. (Disinformation.)\n5. Mei sees it in her feed, from a friend she trusts. (Mei is the person who receives it: she must decide what it means. Her friend’s trust is not evidence.)", label:"Worked example: one post, three categories"},
       "This is why the most useful habit is to **judge the claim, not the person sharing it**. Your friend who shared the candle story isn’t a liar. They were fooled, as anyone can be. “Is this true?” is a more useful question than “Who is lying?”",
@@ -84,7 +84,7 @@ ICA.addUnit({
       "A model answer comes right after the next question."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your Your turn 3.** A model answer: “Coffee substance slowed cancer cells in mice, early study finds.” Yours is good if it says **mice** (not people), **slowed** (not cured), and **early** or **one study**.",
+      "**Check your answer to Your turn 3.** A model answer: “Coffee substance slowed cancer cells in mice, early study finds.” Yours is good if it says **mice** (not people), **slowed** (not cured), and **early** or **one study**.",
       {list:[
         "**“Only gullible people fall for misinformation.”** Studies of professionals, students and the public show that anyone can be fooled, especially on topics they don’t know well.",
         "**“Misinformation means lies.”** Most is shared by people who believe it. And some harmful content (malinformation) is true.",
@@ -108,14 +108,14 @@ ICA.addUnit({
       ["The headline says “Coffee cures cancer”; the article says one lab study found a possible link in mice.","False connection","The headline doesn’t match what the content says."],
       ["A real 2016 photo of a crowded beach is shared as “today, during the heat warning”.","False context","The photo is real, but the date and story attached to it are wrong."],
       ["An account copies a real news organization’s logo and name to post invented stories.","Imposter content","It pretends to be a real source."],
-      ["A real photo is edited to add smoke rising from a building.","Manipulated content","Real material changed to deceive."],
-      ["A website invents a scientific study, complete with fake authors, that never happened.","Fabricated content","Entirely made up, with nothing real underneath."]
+      ["A real photo is edited to add smoke rising from a building.","Manipulated content","It is real material, changed to deceive."],
+      ["A website invents a scientific study, complete with fake authors, that never happened.","Fabricated content","It is entirely made up, with nothing real underneath."]
     ]},
     {id:"t1u6-l1-x6", after:2, type:"order", q:"Put this satirical post’s journey in order, from joke to misinformation.", items:[
       {t:"A humor site publishes an obviously made-up story for its readers.", why:"It starts as satire, understood as a joke where it first appeared."},
       {t:"Someone screenshots it and crops off the site’s name.", why:"The context that showed “joke” is lost."},
       {t:"The screenshot is posted in a large group without comment.", why:"Now it looks like a news report to people who never saw the original."},
-      {t:"People who believe it share it, worried and angry.", why:"Sincere sharing of a false claim: it has become misinformation."},
+      {t:"People who believe it share it, worried and angry.", why:"People share a false claim sincerely, so it has become misinformation."},
       {t:"A fact-checker traces it back to the humor site and publishes the origin.", why:"Tracing it to the original is how the story is finally corrected (Lesson 3 calls this “Trace”)."}
     ]}
    ],
@@ -139,7 +139,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What a big study found", body:[
-      {lead:"Sharing takes one tap. Checking takes a minute. That gap explains a lot."},
+      {lead:"Sharing takes one tap. Checking takes longer. That gap explains a lot."},
       "In 2018 a team at the Massachusetts Institute of Technology (MIT) published one of the largest studies of this question. They looked at about 126,000 stories shared on Twitter (now called X) between 2006 and 2017. Independent fact-checkers had already rated each story as true or false. The researchers found:",
       {list:[
         "False stories were about **70% more likely to be reshared** than true ones.",
@@ -153,7 +153,7 @@ ICA.addUnit({
       "Open the social app or news app you use most. Look at the first 10 posts and write down two numbers: how many came from accounts you **chose to follow**, and how many the app **chose for you**. Look for labels such as **Suggested for you**, **Recommended**, **For you** or **Sponsored**. The card after the next question explains what the numbers mean."
     ]},
     {h:"Feeds, share counts and repetition", body:[
-      "**Check your Your turn 1.** There is no right number. Most people find that the app chose a large share of their first 10 posts. The rest of this section explains how it chooses.",
+      "**Check your answer to Your turn 1.** There is no right number. Most people find that the app chose a large share of their first 10 posts. The rest of this section explains how it chooses.",
       {list:[
         "**Ranking by reactions.** Many apps use a [[recommendation-algorithm|recommendation algorithm]]: automatic rules that pick and order what you see. Many of these rules favor posts that people react to strongly, with likes, comments and shares. Posts that cause anger or amazement tend to do well. (The Codex entry {{attention-design}} explains how apps compete for your attention.)",
         "**Share counts.** A post with thousands of shares *feels* checked. It isn’t. A share count measures attention, not accuracy. Psychologists call this pull **social proof**: we copy what many others seem to do.",
@@ -165,15 +165,15 @@ ICA.addUnit({
       "Scroll through one busy group chat. Find one forwarded message, or one that looks copied from somewhere else. Write down: does it have a forward label? Does it say **who** first wrote it, or link to a source? The card after the next question explains what to look for."
     ]},
     {h:"Your brain is part of the system", body:[
-      "**Check your Your turn 2.** Most forwarded messages have **no named author and no source**. A “Forwarded many times” label means the message has passed through many chats. It says nothing about whether it’s true. A message with no source is unknown, however many friends sent it. Voice notes are the same: a confident voice is not a source.",
+      "**Check your answer to Your turn 2.** Most forwarded messages have **no named author and no source**. A “Forwarded many times” label means the message has passed through many chats. It says nothing about whether it’s true. A message with no source is unknown, however many friends sent it. Voice notes are the same: a confident voice is not a source.",
       "[[confirmation-bias|Confirmation bias]] is our habit of noticing, believing and remembering information that fits what we already think. We also look harder for faults in information that doesn’t fit. Everyone has it. It isn’t a sign of low intelligence or of any political view.",
       "Confirmation bias doesn’t make you believe *anything*. It makes you check less carefully when a claim feels right. That’s exactly when misinformation gets through. A useful test is the **opposite test**: *would I check this if it said the opposite?* If yes, check it now.",
       {tip:"Strong emotion is a signal to slow down, not a sign the content is false. Plenty of true news is upsetting. Strong feelings make all of us less careful, so they’re the moment to pause."},
       {h:"Your turn 3"},
-      "Write down one claim you heard recently and believed without checking, because it fit what you already thought. Then write its **opposite**. Ask: would I have checked the opposite? If yes, spend two minutes searching for the original claim now. Write what you find."
+      "Write down one claim you heard recently and believed without checking, because it fit what you already thought. Then write its **opposite**. Ask: would I have checked the opposite? If yes, spend a short time searching for the original claim now. Write what you find."
     ]},
     {h:"Filter bubbles and echo chambers: what the research says", body:[
-      "**Check your Your turn 3.** There is no single right answer. A good note has three parts: the claim, its opposite, and what your two-minute search found. Many people find that the claim they believed was “partly true” or had no clear source.",
+      "**Check your answer to Your turn 3.** There is no single right answer. A good note has three parts: the claim, its opposite, and what your quick search found. Many people find that the claim they believed was “partly true” or had no clear source.",
       "Two ideas are often used to explain misinformation:",
       {list:[
         "A [[filter-bubble|filter bubble]] is the idea that apps personalize what you see so much that you stop meeting different views, without noticing.",
@@ -197,9 +197,9 @@ ICA.addUnit({
       {t:"The platform deliberately promoted false stories", why:"The study didn’t find or claim that. It measured how people reshared fact-checked stories."}
     ]},
     {id:"t1u6-l1-x3", after:1, type:"spot", q:"This post is spreading in a community group. Tap the parts that are warning signs that it’s built to spread rather than to inform.", ask:"is a warning sign", parts:[
-      {t:"🚨 SHARE BEFORE THEY DELETE THIS!", flag:true, why:"Urgency plus a hint of a cover-up. It pushes you to share before thinking."},
-      " ", {t:"Scientists are SHOCKED:", flag:true, why:"Emotional language and capitals. Real scientific findings are usually described with names, places and some caution."},
-      " ", {t:"a common kitchen spice cures memory loss in 7 days.", flag:true, why:"A surprising, absolute claim (“cures”, “7 days”). Big claims need strong evidence, and none is given."},
+      {t:"🚨 SHARE BEFORE THEY DELETE THIS!", flag:true, why:"This is urgency plus a hint of a cover-up. It pushes you to share before thinking."},
+      " ", {t:"Scientists are SHOCKED:", flag:true, why:"This uses emotional language and capitals. Real scientific findings are usually described with names, places and some caution."},
+      " ", {t:"a common kitchen spice cures memory loss in 7 days.", flag:true, why:"This is a surprising, absolute claim (“cures”, “7 days”). Big claims need strong evidence, and none is given."},
       " ", {t:"Source: my cousin, who is a nurse.", flag:true, why:"A second-hand story isn’t evidence of a cure. There’s no study, no named researcher, nothing to check."},
       "\n", {t:"Posted 2 h ago", flag:false, why:"A time is normal on any post. It tells you nothing about accuracy either way."},
       " · ", {t:"12K shares", flag:false, why:"Popularity isn’t a sign that a post is false (true posts go viral too). But it isn’t evidence of truth either. It measures attention, not accuracy."}
@@ -213,10 +213,10 @@ ICA.addUnit({
     {id:"t1u6-l1-x5", after:3, type:"mcq", q:"Tomás says: “Apps have trapped almost everyone in a bubble where they only see their own side.” What did the 2022 Oxford review of research suggest?", options:[
       {t:"Echo chambers are smaller than assumed; people’s own choices matter more", ok:true, why:"About 6–8% of the UK public were in partisan online news echo chambers. Search and social media generally led to slightly more varied news, and people’s own choices mattered more than the apps."},
       {t:"Tomás is right: research shows nearly everyone is trapped in a bubble", why:"That’s the popular idea, but the studies reviewed didn’t support it for news in most countries studied."},
-      {t:"Apps have no effect at all on what anyone sees", why:"Too strong. Apps clearly shape feeds. The finding is about how varied people’s news is, which was slightly more varied on average."},
+      {t:"Apps have no effect at all on what anyone sees", why:"That is too strong. Apps clearly shape feeds. The finding is about how varied people’s news is, which was slightly more varied on average."},
       {t:"Echo chambers only exist offline", why:"The review discusses online echo chambers. They exist; they’re just smaller than often claimed."}
     ]},
-    {id:"t1u6-l1-x8", after:3, type:"explain", q:"Explain why false stories often spread faster online than true ones. Use what the 2018 MIT study found.", hint:"What did false stories have more of? And who did the spreading: bots or people?", model:"A 2018 MIT study of stories on Twitter found that false stories were about 70% more likely to be reshared than true ones, and reached people much faster. False stories tended to be more novel, and replies to them showed more surprise, fear and disgust. People like to share what feels new and stirs strong emotion. Bots spread true and false stories at similar rates, so the difference came from people. Sharing takes one tap while checking takes a minute, and feeds often reward strong reactions, so slowing down is one of the best things you can do.", points:["Says false stories were reshared more or spread faster (MIT, 2018)", "Says they were more novel or surprising", "Mentions emotions such as surprise, fear or disgust", "Says people, not bots, made the difference"]}
+    {id:"t1u6-l1-x8", after:3, type:"explain", q:"Explain why false stories often spread faster online than true ones. Use what the 2018 MIT study found.", hint:"What did false stories have more of? And who did the spreading: bots or people?", model:"A 2018 MIT study of stories on Twitter found that false stories were about 70% more likely to be reshared than true ones, and reached people much faster. False stories tended to be more novel, and replies to them showed more surprise, fear and disgust. People like to share what feels new and stirs strong emotion. Bots spread true and false stories at similar rates, so the difference came from people. Sharing takes one tap while checking takes longer, and feeds often reward strong reactions, so slowing down is one of the best things you can do.", points:["Says false stories were reshared more or spread faster (MIT, 2018)", "Says they were more novel or surprising", "Mentions emotions such as surprise, fear or disgust", "Says people, not bots, made the difference"]}
    ],
    apply:{intro:"Look at your own information diet. You don’t need to change anything yet; just notice.", tasks:[
      {t:"Map where your news comes from (over two days)", how:["For two days, note every place you came across news or claims about the world: apps, websites, group chats, TV, radio, podcasts, conversations.","For each one, note whether you chose it (you follow it) or it was chosen for you (a recommended feed, a forwarded message).","Note which ones you trust most, and why."], write:"Places I met news… Chosen by me or by a feed… The ones I trust most, and why…"},
@@ -260,7 +260,7 @@ ICA.addUnit({
       "The answer comes right after the next question."
     ]},
     {h:"Scan before you tap", body:[
-      "**Check your Your turn 1.** Independent sources describe it as an **internet hoax**: a joke website made in **1998** by a writer using the name Lyle Zapato. Teachers use it to show students how a convincing site can describe an animal that doesn’t exist. If you only read the site itself, you might have believed it.",
+      "**Check your answer to Your turn 1.** Independent sources describe it as an **internet hoax**: a joke website made in **1998** by a writer using the name Lyle Zapato. Teachers use it to show students how a convincing site can describe an animal that doesn’t exist. If you only read the site itself, you might have believed it.",
       "The fact-checkers in the Stanford study also showed [[click-restraint|click restraint]]: they didn’t tap the first result. They scanned the whole first page of results, with the site names, the addresses and the short descriptions. Then they chose.",
       "A search engine puts results in order using many signals, such as how well a page matches your words and how many other sites link to it. That order is not a truth score. Organizations can also pay for ads at the top, and some work hard to appear high up for certain searches.",
       {list:[
@@ -273,8 +273,8 @@ ICA.addUnit({
       "Northwind is a common business name, so any results are fine: you aren’t looking for one special organization, only labeling what comes up. Search for `Northwind` plus a word of your choice, such as `Northwind health` or `Northwind bank`. Before you tap anything, write down the first five results with one label each: **ad**, **the organization itself**, **independent**, or **can’t tell**. Then write which one you would open first to learn who is behind it. The card after the next question explains what a good choice looks like."
     ]},
     {h:"SIFT: four moves", body:[
-      "**Check your Your turn 2.** Your results depend on your search and your country, so there is no single answer. A good first choice is an **independent** result, such as an encyclopedia entry or a news article about the organization. Ads and the organization’s own pages tell you only what it wants you to hear.",
-      "In 2019 Mike Caulfield, a researcher who teaches these skills, turned these habits into four moves called [[sift|SIFT]]. It is meant to take a minute or two, not an hour.",
+      "**Check your answer to Your turn 2.** Your results depend on your search and your country, so there is no single answer. A good first choice is an **independent** result, such as an encyclopedia entry or a news article about the organization. Ads and the organization’s own pages tell you only what it wants you to hear.",
+      "In 2019 Mike Caulfield, a researcher who teaches these skills, turned these habits into four moves called [[sift|SIFT]]. It is meant to be quick.",
       {table:[
         ["Move","What you do","Ask yourself"],
         ["**S**top","Pause before reading, sharing or reacting. Also stop if you get lost in a long search, and remember your goal.","Do I know this source? What do I want to find out?"],
@@ -283,19 +283,19 @@ ICA.addUnit({
         ["**T**race to the original","Follow claims, quotes, photos and videos back to where they first appeared.","Was it reported correctly, in its original context?"]
       ]},
       "You don’t always need all four moves. Often “Find better coverage” settles it quickly. If a dramatic claim is true, reliable news organizations or official bodies are usually reporting it. If none are, that tells you something too.",
-      {ex:"Kenji sees a post: “The Northwind Institute for Natural Health says drinking seawater prevents colds.”\n\nStop: he doesn’t know this institute, and the claim is surprising.\nInvestigate: he searches the institute’s name. An encyclopedia entry and a news article describe it as a marketing group paid for by a company that sells mineral supplements.\nFind better coverage: he searches the claim itself. Health services and a fact-checking site say there’s no good evidence, and that drinking seawater is harmful.\nTrace: the original “study” is a blog post on the company’s own site.\nTime taken: about two minutes. He doesn’t share it.", label:"Worked example: SIFT in two minutes (invented names)"},
+      {ex:"Kenji sees a post: “The Northwind Institute for Natural Health says drinking seawater prevents colds.”\n\nStop: he doesn’t know this institute, and the claim is surprising.\nInvestigate: he searches the institute’s name. An encyclopedia entry and a news article describe it as a marketing group paid for by a company that sells mineral supplements.\nFind better coverage: he searches the claim itself. Health services and a fact-checking site say there’s no good evidence, and that drinking seawater is harmful.\nTrace: the original “study” is a blog post on the company’s own site.\nHe doesn’t share it.", label:"Worked example: SIFT on one post (invented names)"},
       {key:"SIFT in one line: pause, find out who’s behind it, see what better sources say, and trace it to the original."},
       {h:"Your turn 3"},
       "A friend posts: “The Great Wall of China is the only human-made thing you can see from the Moon!” Run SIFT. Write one line for each move, then a verdict: true, false or unverified. Search for the claim itself for **F**, for example `great wall visible from moon`. For **T**, if you can, find when the claim first appeared. The answer comes after the practice questions that follow."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your Your turn 3.** A model answer. **S**: it’s surprising, and my friend isn’t an expert on space. **I**: a friend’s post, with no source. **F**: space agencies, encyclopedias and science sites say you **can’t** see the Great Wall from the Moon with your eyes. It is long but very narrow, and about the same color as the land around it. **T**: the claim is older than space travel, so no one could have seen it from the Moon when it started. Verdict: **false**.",
+      "**Check your answer to Your turn 3.** A model answer. **S**: it’s surprising, and my friend isn’t an expert on space. **I**: a friend’s post, with no source. **F**: space agencies, encyclopedias and science sites say you **can’t** see the Great Wall from the Moon with your eyes. It is long but very narrow, and about the same color as the land around it. **T**: the claim is older than space travel, so no one could have seen it from the Moon when it started. Verdict: **false**.",
       {list:[
         "**“A `.org` address means it’s a non-profit or trustworthy.”** Anyone can buy a `.org` address. It tells you nothing about who runs the site.",
         "**“A professional design means a reliable source.”** Good design costs little today. In the Stanford study, historians were often fooled by how sites looked.",
         "**“The About page tells me who they are.”** It tells you who they *say* they are. Check what others say.",
         "**“The top search result is the most reliable.”** The order reflects matching and popularity, and the top may be an ad.",
-        "**“Checking takes ages.”** SIFT usually takes a minute or two, often less than reading the original article."
+        "**“Checking takes ages.”** SIFT is usually quick, often quicker than reading the original article."
       ]}
     ]}
    ],
@@ -307,25 +307,25 @@ ICA.addUnit({
       {t:"Trust it, because `.org` sites are always non-profits", why:"Anyone can buy a `.org` address. It isn’t limited to non-profits or reliable organizations."}
     ]},
     {id:"t1u6-l2-x4", after:1, type:"sort", q:"Sort these habits: vertical reading (staying on the site) or lateral reading (checking elsewhere)?", buckets:["Vertical reading","Lateral reading"], items:[
-      {t:"Reading the site’s mission statement", b:0, why:"The site describing itself."},
-      {t:"Searching the author’s name in a new tab", b:1, why:"Checking what other sources say about the author."},
+      {t:"Reading the site’s mission statement", b:0, why:"This is the site describing itself."},
+      {t:"Searching the author’s name in a new tab", b:1, why:"This checks what other sources say about the author."},
       {t:"Judging the site by its logo and design", b:0, why:"Appearance is on the site itself and easy to make look official."},
-      {t:"Looking up the organization in an encyclopedia", b:1, why:"An independent overview, outside the site."},
-      {t:"Counting how many studies the site mentions", b:0, why:"Still judging from the page itself. A site can choose only the studies that suit it, or describe them wrongly."},
-      {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"Independent coverage of who is behind the source."}
+      {t:"Looking up the organization in an encyclopedia", b:1, why:"This is an independent overview, outside the site."},
+      {t:"Counting how many studies the site mentions", b:0, why:"This is still judging from the page itself. A site can choose only the studies that suit it, or describe them wrongly."},
+      {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"This is independent coverage of who is behind the source."}
     ]},
     {id:"t1u6-l2-x3", after:2, type:"spot", q:"Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good first taps for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
-      {t:"Sponsored · northwindhealth.org: Join the movement for natural health!", flag:false, why:"An ad paid for by the organization itself. It will tell you only what they want you to hear."},
+      {t:"Sponsored · northwindhealth.org: Join the movement for natural health!", flag:false, why:"This is an ad paid for by the organization itself. It will tell you only what they want you to hear."},
       "\n", {t:"Northwind Health Foundation – Wikipedia", flag:true, why:"An encyclopedia entry is a quick, independent overview. It often covers funding and disputes, and it has references to follow."},
-      "\n", {t:"About us | northwindhealth.org", flag:false, why:"The organization describing itself. Useful later, but it’s vertical reading, not an independent view."},
+      "\n", {t:"About us | northwindhealth.org", flag:false, why:"This is the organization describing itself. It is useful later, but it’s vertical reading, not an independent view."},
       "\n", {t:"Investigation: Who funds the Northwind Health Foundation? – a national newspaper", flag:true, why:"Independent reporting about the organization is exactly what lateral reading looks for."},
-      "\n", {t:"10 SHOCKING facts Northwind doesn’t want you to know – viralbuzz.example", flag:false, why:"A clickbait list on an unknown site. It may be as unreliable as the thing you’re checking."}
+      "\n", {t:"10 SHOCKING facts Northwind doesn’t want you to know – viralbuzz.example", flag:false, why:"This is a clickbait list on an unknown site. It may be as unreliable as the thing you’re checking."}
     ], why:"Click restraint means scanning all the results first. Then you choose independent, well-known sources about the organization."},
     {id:"t1u6-l2-x5", after:3, type:"match", q:"Match each action to the SIFT move it belongs to.", pairs:[
       ["You notice a strong urge to share a shocking post, and pause.","Stop","Pausing, especially when you feel strong emotion, is the first move."],
-      ["You search who runs the account that posted the claim.","Investigate the source","Finding out who is behind the content."],
-      ["You search the claim itself and find what health services and news organizations say.","Find better coverage","Looking past the original source to reliable coverage of the claim."],
-      ["You follow a news article’s quote back to the full speech it came from.","Trace to the original","Going back to check the quote’s original context."]
+      ["You search who runs the account that posted the claim.","Investigate the source","This move finds out who is behind the content."],
+      ["You search the claim itself and find what health services and news organizations say.","Find better coverage","This move looks past the original source to reliable coverage of the claim."],
+      ["You follow a news article’s quote back to the full speech it came from.","Trace to the original","This move goes back to check the quote’s original context."]
     ]},
     {id:"t1u6-l2-x1", after:3, type:"order", q:"Sione sees a post: “A new law bans cash in stores from next month.” Put his checks in SIFT order.", items:[
       {t:"He notices he feels alarmed, and doesn’t share it yet", why:"Stop: pause first, especially when a post makes you feel something strongly."},
@@ -337,7 +337,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Practice the moves on real things in your own feeds. Don’t share or comment on anything while you practice.", tasks:[
      {t:"Read one source laterally", how:["Find a website, account or organization you don’t know in your feed, your search results or a forwarded message.","Open a new tab and search for its name. Add `funding`, `who runs` or `Wikipedia` if useful.","Scan the first page of results before tapping anything. Pick two independent sources.","Write one sentence: who is behind it, and would you trust it on this topic?"], write:"The source… What independent sources say… My verdict…"},
-     {t:"Run SIFT on one claim", how:["Pick a surprising claim you saw recently.","**S**: note your first reaction. **I**: find out who posted it. **F**: search the claim itself. **T**: try to find where it first appeared.","Time yourself. Most checks take under five minutes."], write:"The claim… S… I… F… T… Time taken… Verdict…"}
+     {t:"Run SIFT on one claim", how:["Pick a surprising claim you saw recently.","**S**: note your first reaction. **I**: find out who posted it. **F**: search the claim itself. **T**: try to find where it first appeared.","Time yourself, to see how quick a check can be."], write:"The claim… S… I… F… T… Time taken… Verdict…"}
    ], proof:"Notes showing the tree octopus checked, one source read laterally, and one claim checked with SIFT (with how long it took)."},
    read:[
      {book:"wlsf", where:"Part I, Chapter 2 “Four Moves”; Part IV, Chapter 16 “What ‘Reading Laterally’ Means”"},
@@ -355,7 +355,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Fact-checks and who writes them", body:[
-      {lead:"Someone may already have checked the claim in front of you. Finding their work can take less than a minute."},
+      {lead:"Someone may already have checked the claim in front of you. Finding their work can be quick."},
       "A [[fact-check]] is an article that tests one public claim against evidence and explains the verdict. Professional fact-checking organizations exist in many countries. Examples include Full Fact (UK), Africa Check, Chequeado (Argentina) and the fact-checking teams of some international news agencies.",
       "How do you know a fact-checker is serious? One useful signal is the **International Fact-Checking Network (IFCN)**. Since 2016 it has run a Code of Principles. Fact-checkers apply to become **verified signatories**: organizations that have signed the code and passed a check by outside assessors. They promise:",
       {list:[
@@ -371,7 +371,7 @@ ICA.addUnit({
       "Search for `Einstein failed math fact check`. Open one result from a fact-checker or a well-known news site. Write the verdict and one piece of evidence it gives. The answer comes right after the next question."
     ]},
     {h:"Wikipedia, used well", body:[
-      "**Check your Your turn 1.** Fact-checks and encyclopedias rate the claim **false**. Einstein did very well at math as a child, and he learned calculus, an advanced kind of math, by about age 15. One likely source of the myth: a newspaper item in 1935 claimed he had failed, and Einstein himself denied it. (At 16 he did fail an entrance exam for a university in Zurich, but because of other subjects, not math. Some articles mention this.)",
+      "**Check your answer to Your turn 1.** Fact-checks and encyclopedias rate the claim **false**. Einstein did very well at math as a child, and he learned calculus, an advanced kind of math, by about age 15. One likely source of the myth: a newspaper item in 1935 claimed he had failed, and Einstein himself denied it. (At 16 he did fail an entrance exam for a university in Zurich, but because of other subjects, not math. Some articles mention this.)",
       "Fact-checkers can cover only a small share of claims. **No fact-check doesn’t mean the claim is true.** Move on and find better coverage yourself.",
       "[[wikipedia|Wikipedia]] is a free encyclopedia that anyone can edit. Many people were taught never to use it. Fact-checkers use it all the time, but in a specific way: as a quick starting point, especially to find out **who is behind** an organization, a publication or a person.",
       "Its rules help. Its **verifiability** rule says that readers must be able to check every fact in a published, reliable source. Articles also aim to be neutral. On popular topics, vandalism (deliberate damage to a page) and errors are usually fixed quickly, though not always.",
@@ -392,7 +392,7 @@ ICA.addUnit({
       "The card after the next question explains what you should see."
     ]},
     {h:"Labels and notes on posts", body:[
-      "**Check your Your turn 2.** The numbers change over time, so there is no fixed answer. You should see a list of references with links, and a history page that lists changes from newest to oldest, each with a date and an editor’s name. If you can’t find the history, try the same steps on a computer, where it is a tab called **View history** at the top of the article.",
+      "**Check your answer to Your turn 2.** The numbers change over time, so there is no fixed answer. You should see a list of references with links, and a history page that lists changes from newest to oldest, each with a date and an editor’s name. If you can’t find the history, try the same steps on a computer, where it is a tab called **View history** at the top of the article.",
       {warn:"Wikipedia is an excellent place to start and a poor place to stop. For anything important, go to the sources it cites."},
       "Many apps now add labels or notes to posts. Some examples you may see:",
       {list:[
@@ -408,7 +408,7 @@ ICA.addUnit({
       "Open your favorite news app or website. Pick three articles. For each one, find and write down its date, and where on the page you found it. The card after the practice questions has tips."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your Your turn 3.** Dates are usually next to the writer’s name, under the headline, or at the bottom of the article. Some sites show “Updated” with a later date: the story was first published earlier. If you couldn’t find a date at all, that is worth noticing too.",
+      "**Check your answer to Your turn 3.** Dates are usually next to the writer’s name, under the headline, or at the bottom of the article. Some sites show “Updated” with a later date: the story was first published earlier. If you couldn’t find a date at all, that is worth noticing too.",
       {list:[
         "**“If a fact-checker hasn’t covered it, it must be true.”** Fact-checkers cover only a small share of claims.",
         "**“Fact-checkers are biased, so I can ignore them.”** Judge each fact-check by its sources. A good one shows you how to repeat the check.",
@@ -423,7 +423,7 @@ ICA.addUnit({
       {t:"Open sources", ok:true, why:"They promise enough detail for readers to check the work themselves."},
       {t:"Open and honest corrections", ok:true, why:"They promise to publish and follow a corrections policy."},
       {t:"Never being wrong", why:"No such promise exists. Mistakes happen; the code requires that they are corrected openly."},
-      {t:"Checking every claim made online", why:"Impossible. Fact-checkers choose claims to check and explain how they choose."}
+      {t:"Checking every claim made online", why:"That is impossible. Fact-checkers choose claims to check and explain how they choose."}
     ]},
     {id:"t1u6-l2-x7", after:1, type:"mcq", q:"Dmitri wants to know who pays for a little-known “think tank”, a group that writes reports to influence public policy. How should he use Wikipedia?", options:[
       {t:"Read it for an overview, then follow its references", ok:true, why:"Check for warning boxes too. That’s Wikipedia used well: a fast starting point whose value is in its cited sources."},
@@ -473,7 +473,7 @@ ICA.addUnit({
       "A photo shows a street with water up to the car doors. Its caption says: “Our city center this morning, after the dam broke upstream. The mayor said nothing!” In your notes, make two lists: what the photo **shows**, and what the caption **claims** that the photo can’t prove. The card after the next question has a model answer."
     ]},
     {h:"Search with a picture", body:[
-      "**Check your Your turn 1.** The photo **shows** a flooded street with water up to the car doors. The caption **claims** a place (our city center), a time (this morning), a cause (a dam broke) and something about a person (the mayor said nothing). The photo can’t prove any of those four. Each one needs checking.",
+      "**Check your answer to Your turn 1.** The photo **shows** a flooded street with water up to the car doors. The caption **claims** a place (our city center), a time (this morning), a cause (a dam broke) and something about a person (the mayor said nothing). The photo can’t prove any of those four. Each one needs checking.",
       "A [[reverse-image-search|reverse image search]] works like an ordinary search, but you give it a picture instead of words. It looks for the same or similar pictures across the web and shows you where they appear. If a “breaking news” photo turns up on websites from years ago, you’ve learned something important.",
       {h:"On a phone: get the picture, then search it"},
       {ol:[
@@ -488,13 +488,13 @@ ICA.addUnit({
       "A post shares this picture with the caption “Real fairies, photographed in a garden!” Trace it.",
       {ol:[
         "Open this link: [the picture](https://commons.wikimedia.org/wiki/Special:FilePath/CottingleyFairies1.jpg). It shows the picture alone, with no caption. Save it to your phone: touch and hold the picture and choose the option to save or download the image.",
-        "Search it with Google Lens, as in the steps above. On an iPhone, Lens needs the free Google app: install it first , or open **tineye.com** in Safari and upload the picture there, with no app needed.",
+        "Search it with Google Lens, as in the steps above. On an iPhone, Lens needs the free Google app: install it first, or open **tineye.com** in Safari and upload the picture there, with no app needed.",
         "Write down: what is this picture called, when was it taken, and was it real?"
       ]},
       "The answer comes right after the next question."
     ]},
     {h:"Find the earliest copy", body:[
-      "**Check your Your turn 2.** Lens should show results about the **Cottingley Fairies**. Two young cousins took the photo in England in **1917**. A famous author helped make the photos famous in the early 1920s. In **1983** the cousins admitted that the fairies were paper cut-outs. It is a real photograph of a fake scene: fabricated content made with a real camera.",
+      "**Check your answer to Your turn 2.** Lens should show results about the **Cottingley Fairies**. Two young cousins took the photo in England in **1917**. A famous author helped make the photos famous in the early 1920s. In **1983** the cousins admitted that the fairies were paper cut-outs. It is a real photograph of a fake scene: fabricated content made with a real camera.",
       "Two things help most when you trace a picture:",
       {list:[
         "**Look for the earliest copy** and its original caption. Look for larger or uncropped versions too: the original often shows more.",
@@ -506,7 +506,7 @@ ICA.addUnit({
       "Upload the fairy picture from Your turn 2 to **tineye.com**. Sort the matches by **Oldest**. Write down the date of the oldest match. Then compare it with the year the photo was taken. What does the difference tell you? The answer comes after the practice questions that follow."
     ]},
     {h:"Videos, and checking the scene", body:[
-      "**Check your Your turn 3.** The oldest TinEye date will be in this century, about 90 years or more after 1917. That shows what TinEye’s dates mean: when TinEye first found a copy online, not when the picture was made. Use the oldest match as a lead, and then check its caption and source.",
+      "**Check your answer to Your turn 3.** The oldest TinEye date will be in this century, about 90 years or more after 1917. That shows what TinEye’s dates mean: when TinEye first found a copy online, not when the picture was made. Use the oldest match as a lead, and then check its caption and source.",
       "**For a video**, pause on a clear frame, take a screenshot, crop it, and search that picture. The first frame, or one with a building, a sign or a landscape, works well.",
       "When a search doesn’t settle it, look at the picture closely, and at the account that posted it.",
       {list:[
@@ -528,11 +528,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u6-l3-x1", after:0, type:"spot", q:"A photo of a flooded street is posted with this caption. The photo does show water up to car doors. Tap the parts of the caption that are claims the photo itself can’t prove.", ask:"is a claim the photo alone can’t prove", parts:[
-      {t:"This is our city center,", flag:true, why:"A claim about place. Many flooded streets look alike; the photo doesn’t say where it was taken."},
-      " ", {t:"right now,", flag:true, why:"A claim about time. A photo can be years old; nothing in it proves it’s from today."},
-      " ", {t:"after last night’s storm.", flag:true, why:"A claim about cause. The water could come from a burst pipe or a different storm."},
+      {t:"This is our city center,", flag:true, why:"This is a claim about place. Many flooded streets look alike; the photo doesn’t say where it was taken."},
+      " ", {t:"right now,", flag:true, why:"This is a claim about time. A photo can be years old; nothing in it proves it’s from today."},
+      " ", {t:"after last night’s storm.", flag:true, why:"This is a claim about cause. The water could come from a burst pipe or a different storm."},
       " ", {t:"Water is up to the car doors.", flag:false, why:"This is what the photo shows, so the photo supports it."},
-      " ", {t:"Stay safe, everyone!", flag:false, why:"A friendly wish, not a factual claim."}
+      " ", {t:"Stay safe, everyone!", flag:false, why:"This is a friendly wish, not a factual claim."}
     ], why:"The picture proves a scene existed. The caption adds where, when and why, and those are what you need to check."},
     {id:"t1u6-l3-x3", after:1, type:"mcq", q:"Tomás searches a photo shared as “today’s wildfire near the coast”. The earliest copy is from six years ago, captioned as a wildfire in another country, on a news agency’s site. What’s the best conclusion?", options:[
       {t:"It’s a real photo shared with a false context", ok:true, why:"The picture is real (a news agency published it), but the time and place in the new caption are wrong. That’s false context."},
@@ -555,7 +555,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice on pictures you meet. Don’t upload private or intimate pictures to any search tool.", tasks:[
-     {t:"Set up picture search on all your devices ", how:{
+     {t:"Set up picture search on all your devices", how:{
        phone:["**Android:** check that the **Google** app opens and that its search bar has the **Lens** icon. Search one photo from your gallery to test it.","**iPhone:** install the free **Google** app if you don’t have it. Tap the **Lens** icon and allow access to your photos when asked (you can choose only selected photos).","Add **tineye.com** to your browser’s bookmarks."],
        win:["In Chrome or Edge, go to **images.google.com** and select the **Search by image** icon (a camera-style icon in the search box). Upload a file or paste an image link. These steps are the same on Windows 10 and Windows 11.","Or, in Chrome, right-click any image on a web page and choose **Search with Google Lens**.","For a second tool, upload to **tineye.com** and sort by **Oldest**."],
        mac:["In any browser, go to **images.google.com**, select the **Search by image** icon and upload a file.","In Chrome, you can right-click an image and choose **Search with Google Lens**.","Try **tineye.com** too, and sort results by **Oldest**."],
@@ -612,7 +612,7 @@ ICA.addUnit({
       "The card after the next question has a checklist."
     ]},
     {h:"Content Credentials: a label that travels with the file", body:[
-      "**Check your Your turn 1.** A good plan has three parts: a number you **already** had (never one the caller gives you), a question or code word a stranger couldn’t know, and a short sentence that lets you hang up and call back. If you agree on a code word with family, tell them in person, not by message.",
+      "**Check your answer to Your turn 1.** A good plan has three parts: a number you **already** had (never one the caller gives you), a question or code word a stranger couldn’t know, and a short sentence that lets you hang up and call back. If you agree on a code word with family, tell them in person, not by message.",
       "Instead of trying to spot fakes afterward, another approach records where content came from when it is made. This record is called [[provenance]].",
       "The **Coalition for Content Provenance and Authenticity (C2PA)**, a group of technology and media companies, publishes an open standard for this. Files made under it carry [[content-credentials|Content Credentials]]. This is a record of what made the file (a camera, an editing app or an AI tool), when it was made, and what edits followed.",
       "The record is protected by a [[digital-signature|digital signature]]. It works like a wax seal on an old letter: if anyone changes the record, the seal breaks, and apps can tell.",
@@ -628,7 +628,7 @@ ICA.addUnit({
       "The next card explains the result."
     ]},
     {h:"What credentials and watermarks can’t do", body:[
-      "**Check your Your turn 2.** For most phones, the page says it found **no Content Credentials**. That is normal: most cameras and apps don’t add them yet. If your phone does add them, you will see what made the photo and when. Either way, the result tells you about the file, not about whether the scene is real.",
+      "**Check your answer to Your turn 2.** For most phones, the page says it found **no Content Credentials**. That is normal: most cameras and apps don’t add them yet. If your phone does add them, you will see what made the photo and when. Either way, the result tells you about the file, not about whether the scene is real.",
       "Know the limits:",
       {list:[
         "Google’s own help page says Content Credentials **don’t show whether media is real or fake** by themselves. They record origin and edits.",
@@ -640,7 +640,7 @@ ICA.addUnit({
       "Open one of your own photos in your phone’s gallery app and find its details. **Google Photos:** open the photo, tap **More** (⋮), then look at the details. **iPhone Photos** or **Samsung Gallery:** open the photo and swipe up, or tap the **i** (ⓘ) button. Write down three details you can see, and whether there is a **How this was made** section. The card after the practice questions explains what’s normal."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your Your turn 3.** Most people see the date and time, the camera or phone model, the file size, and sometimes a place on a map. That is the photo’s [[metadata]]. Most people don’t see a **How this was made** section, because few phones add Content Credentials yet. Remember that the place and date can be removed or changed, so they are clues, not proof.",
+      "**Check your answer to Your turn 3.** Most people see the date and time, the camera or phone model, the file size, and sometimes a place on a map. That is the photo’s [[metadata]]. Most people don’t see a **How this was made** section, because few phones add Content Credentials yet. Remember that the place and date can be removed or changed, so they are clues, not proof.",
       {list:[
         "**“I can always tell AI from real.”** Tools improve every year. Trace the source instead.",
         "**“An AI detector settles it.”** Detectors can be wrong in both directions.",
@@ -661,7 +661,7 @@ ICA.addUnit({
       {t:"Several news organizations published photos of the same scene from different angles", b:0, why:"Coverage from several independent sources is strong evidence that the scene really happened."}
     ]},
     {id:"t1u6-l3-x6", after:1, type:"mcq", q:"Priya gets a voice message that sounds exactly like her manager, asking her to buy gift cards urgently for a client and keep it quiet. What should she do?", options:[
-      {t:"Contact her manager through a channel she already uses", ok:true, why:"For example, their known number or in person, before doing anything. Voices can be cloned from short recordings. Urgency, secrecy and gift cards are classic scam signs."},
+      {t:"Contact her manager through a channel she already uses", ok:true, why:"She can use their known number, for example, or talk in person, before doing anything. Voices can be cloned from short recordings. Urgency, secrecy and gift cards are classic scam signs."},
       {t:"Buy the gift cards, because the voice is definitely her manager’s", why:"A convincing voice proves nothing today. The request itself is the warning sign."},
       {t:"Reply to the voice message asking if it’s really them", why:"If a scammer controls the account or number, they’ll just say yes."},
       {t:"Run the audio through an online deepfake detector and act on the result", why:"Detectors are unreliable. Even a “real” result shouldn’t replace a call to a known number."}
@@ -711,7 +711,7 @@ ICA.addUnit({
       "Do two searches and compare them. First search `why is coffee bad for you`. Scroll past any AI summary at the top, and write down the names of the first three websites (not ads). Then search `coffee health effects evidence review` and do the same. Which list has more health services, universities or medical journals? The card after the next question explains what most people find."
     ]},
     {h:"Search operators", body:[
-      "**Check your Your turn 1.** Results change by country and by day, so your lists will differ from other people’s. Most people find that the neutral search shows **more health services, universities and research reviews**, and the loaded one shows **more pages that list worries**. The words you choose steer what you find.",
+      "**Check your answer to Your turn 1.** Results change by country and by day, so your lists will differ from other people’s. Most people find that the neutral search shows **more health services, universities and research reviews**, and the loaded one shows **more pages that list worries**. The words you choose steer what you find.",
       "A [[search-operator|search operator]] is a symbol or word that gives the search engine a precise instruction. A few work in all the main engines.",
       {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">One search, five parts</text><rect class="d-gold" x="8" y="34" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="59" text-anchor="middle" font-family="monospace">"food storage"</text><text class="s" x="174" y="51">exact phrase, in</text><text class="s" x="174" y="66">this order</text><rect class="d-panel" x="8" y="86" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="111" text-anchor="middle" font-family="monospace">guidance</text><text class="s" x="174" y="103">an ordinary keyword</text><text class="s" x="174" y="118">(the kind of page)</text><rect class="d-lup" x="8" y="138" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="163" text-anchor="middle" font-family="monospace">site:who.int</text><text class="s" x="174" y="155">only pages on this</text><text class="s" x="174" y="170">website or domain</text><rect class="d-sage" x="8" y="190" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="215" text-anchor="middle" font-family="monospace">filetype:pdf</text><text class="s" x="174" y="207">only files of this</text><text class="s" x="174" y="222">type (here, PDFs)</text><rect class="d-rose" x="8" y="242" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="267" text-anchor="middle" font-family="monospace">-recipe</text><text class="s" x="174" y="259">leave out pages</text><text class="s" x="174" y="274">with this word</text></svg>', alt:"The search \"food storage\" guidance site:who.int filetype:pdf -recipe is split into five parts. The first is an exact phrase in quotes. The second is an ordinary keyword. Third, site: limits the search to one website. Fourth, filetype: limits it to PDFs. Fifth, a minus sign leaves out pages containing a word.", cap:"Each part narrows the results. Type them together on one line, with spaces between parts and no space after a colon."},
       {table:[
@@ -720,14 +720,14 @@ ICA.addUnit({
         ["Minus sign","`jaguar speed -car`","Leaves out pages with the word after the minus."],
         ["`site:`","`site:who.int malaria`","Only results from that website. `site:gov.uk` limits to every site ending in `gov.uk`."],
         ["`filetype:`","`climate statistics filetype:pdf`","Only that kind of file, such as `pdf`. Good for reports."],
-        ["`before:` / `after:` (Google)","`flood photo before:2020`","Results by the date pages were last updated (not always when first published)."]
+        ["`before:` and `after:` (Google)","`flood photo before:2020`","Results by the date pages were last updated (not always when first published)."]
       ]},
       "A **domain** is the main part of a website’s address, such as `who.int` (the World Health Organization). The ending, such as `.int`, `.gov` or `.org`, is the domain ending.",
       {h:"Your turn 2"},
       "Type exactly this into your search engine: `site:who.int malaria`. There is no space after the colon. On a phone keyboard, the colon is on the symbol page (tap **123** or **?123**). Look at the address under each of the first five results and write down how it starts. The card after the next question has the answer."
     ]},
     {h:"Which engines support what", body:[
-      "**Check your Your turn 2.** Every result’s address should include **who.int**: all the pages come from the World Health Organization’s website. If you see other websites, check for a space after the colon, or a different character in place of the colon.",
+      "**Check your answer to Your turn 2.** Every result’s address should include **who.int**: all the pages come from the World Health Organization’s website. If you see other websites, check for a space after the colon, or a different character in place of the colon.",
       "From each engine’s own help pages (checked 2026):",
       {list:[
         "**Google** lists quotation marks, the minus sign, `site:`, `filetype:`, `before:` and `after:`. Don’t put a space after the colon: `site:who.int`, not `site: who.int`.",
@@ -739,7 +739,7 @@ ICA.addUnit({
       "Combine two operators. Type: `malaria report site:who.int filetype:pdf`. Look at the first three results. Write down two things you notice about each one: the website, and the kind of file. Then add `-children` to the end and search again. What changed? The answers come right after the next question."
     ]},
     {h:"Search in more than one language", body:[
-      "**Check your Your turn 3.** Each result should be on **who.int** and marked **PDF**, because `site:` and `filetype:` both apply. Adding `-children` leaves out pages that contain the word “children”, so some results disappear and others take their place. If a result still mentions children, the engine may not have applied the minus strictly.",
+      "**Check your answer to Your turn 3.** Each result should be on **who.int** and marked **PDF**, because `site:` and `filetype:` both apply. Adding `-children` leaves out pages that contain the word “children”, so some results disappear and others take their place. If a result still mentions children, the engine may not have applied the minus strictly.",
       "Different languages lead to different sources. A search in English finds mostly English-language news, fact-checkers and agencies. A search in your own language finds local reporting, local fact-checkers and your own government’s pages. For a claim about your country, search in your language first. For a claim about another country, try that country’s language too, with an online translator if you need one.",
       {list:[
         "**Search the claim’s key words in both languages.** Compare who is reporting it.",
@@ -759,8 +759,8 @@ ICA.addUnit({
     {id:"t1u6-l4-x9", after:0, type:"mcq", q:"Fatima wants to know whether a new sweetener is safe. Which search is most likely to show her pages that weigh the evidence?", options:[
       {t:"`sweetener safety evidence review`", ok:true, why:"Neutral words, plus the words an answer would contain (“evidence”, “review”), lead to pages that weigh the evidence."},
       {t:"`why is this sweetener dangerous for you`", why:"A loaded question finds more pages that agree it is dangerous."},
-      {t:"`sweetener is totally safe proof`", why:"Loaded the other way. It finds more pages that agree it is safe."},
-      {t:"`sweetener`", why:"Too general. She will mostly get stores and recipes."}
+      {t:"`sweetener is totally safe proof`", why:"This is loaded the other way. It finds more pages that agree it is safe."},
+      {t:"`sweetener`", why:"This is too general. She will mostly get stores and recipes."}
     ]},
     {id:"t1u6-l4-x2", after:1, type:"match", q:"Match each goal to the search that does it.", pairs:[
       ["Find pages with this exact quote","`\"the only constant is change\"`","Quotation marks require the exact phrase, which is ideal for checking quotes."],
@@ -770,10 +770,10 @@ ICA.addUnit({
     ]},
     {id:"t1u6-l4-x1", after:2, type:"spot", q:"Ana types this into Google. Tap the parts that won’t work as intended there.", ask:"won’t work as intended in Google", mono:true, parts:[
       {t:"\"school lunch\"", flag:false, why:"Quotation marks for an exact phrase work in Google, Bing and DuckDuckGo."},
-      " ", {t:"nutrition", flag:false, why:"An ordinary keyword. Fine."},
+      " ", {t:"nutrition", flag:false, why:"This is an ordinary keyword, so it works fine."},
       " ", {t:"site: example.org", flag:true, why:"There’s a space after the colon. Google’s help says operators need no space: `site:example.org`."},
       " ", {t:"+guidelines", flag:true, why:"Google’s current help page doesn’t list `+` as an operator. (Bing still does.) Leave the plain word, or use quotation marks."},
-      " ", {t:"filetype:pdf", flag:false, why:"Written correctly; limits results to PDF files."},
+      " ", {t:"filetype:pdf", flag:false, why:"This is written correctly. It limits results to PDF files."},
       " ", {t:"-recipes", flag:false, why:"Correct: the minus sign leaves out pages with “recipes”."}
     ], why:"A working version: `\"school lunch\" nutrition site:example.org guidelines filetype:pdf -recipes`"}
    ],
@@ -810,7 +810,7 @@ ICA.addUnit({
       "Lesson 2 described a 2018 MIT study of true and false stories. Find the primary source. Search for its title in quotation marks: `\"The spread of true and false news online\"`. Write down: which journal published it, in which month and year, and the names of the three authors. The answer comes right after the next question."
     ]},
     {h:"Judging expertise and evidence", body:[
-      "**Check your Your turn 1.** The study was published in the journal ***Science*** in **March 2018**, by **Soroush Vosoughi, Deb Roy and Sinan Aral**. News stories and this course are secondary sources about it. The paper is the primary source. You may need to pay to read the full paper, but its summary (called the abstract) is usually free.",
+      "**Check your answer to Your turn 1.** The study was published in the journal ***Science*** in **March 2018**, by **Soroush Vosoughi, Deb Roy and Sinan Aral**. News stories and this course are secondary sources about it. The paper is the primary source. You may need to pay to read the full paper, but its summary (called the abstract) is usually free.",
       "Once you know who is behind a source, ask two more questions.",
       {h:"Do they have the right expertise?"},
       "**Expertise** is deep knowledge from training and work in one field, and it is specific. A famous surgeon is an expert on surgery, not on money or climate. Watch for “expert” labels that don’t match the topic.",
@@ -846,7 +846,7 @@ ICA.addUnit({
       "Open **medrxiv.org**, a well-known site for medical preprints. Tap any recent paper. Near the top of the paper’s page, find the notice about peer review. Write down what it says in your own words. The card after the practice questions has the answer."
     ]},
     {h:"News, opinion, analysis and sponsored content", body:[
-      "**Check your Your turn 2.** The notice says that the paper is a **preprint** that **has not been peer-reviewed**, and that it should not be used to guide medical care yet. That is exactly why a news story about a preprint needs care.",
+      "**Check your answer to Your turn 2.** The notice says that the paper is a **preprint** that **has not been peer-reviewed**, and that it should not be used to guide medical care yet. That is exactly why a news story about a preprint needs care.",
       "News sites mix several kinds of content on one page. Mixing them up is one of the easiest ways to be misled.",
       {table:[
         ["Type","Purpose","Typical labels"],
@@ -865,7 +865,7 @@ ICA.addUnit({
       "Open the home page of a news site you use. Label the first ten items as **news**, **analysis**, **opinion** or **sponsored**. Write down where you found each label. The card after the next question says what most people find."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your Your turn 3.** Most people find mostly news, one or two opinion pieces, and at least one sponsored item, often near the bottom or among “recommended” links. Sponsored labels are often the smallest text on the page. If you found an item with no label at all, that is worth noticing too.",
+      "**Check your answer to Your turn 3.** Most people find mostly news, one or two opinion pieces, and at least one sponsored item, often near the bottom or among “recommended” links. Sponsored labels are often the smallest text on the page. If you found an item with no label at all, that is worth noticing too.",
       {list:[
         "**“If it’s published in a journal, it’s proven.”** Peer review checks quality; later research can still overturn it. And some “journals” barely review at all.",
         "**“Primary sources are always better.”** They’re needed for checking, but a single primary source can mislead without context. Good reviews often give the fuller picture.",
@@ -876,11 +876,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u6-l4-x3", after:0, type:"sort", q:"Sort these sources for a question about a new study on sleep and memory.", buckets:["Primary source","Secondary source","Tertiary source"], items:[
-      {t:"The researchers’ published paper with their data", b:0, why:"The original evidence itself."},
+      {t:"The researchers’ published paper with their data", b:0, why:"It is the original evidence itself."},
       {t:"A newspaper article reporting the study’s findings", b:1, why:"It describes and explains the primary source."},
-      {t:"An encyclopedia entry on sleep", b:2, why:"Summarizes many sources so you can get your bearings."},
-      {t:"A review article comparing 40 sleep studies", b:1, why:"It explains many primary studies; a strong secondary source."},
-      {t:"A recording of the lead researcher’s conference talk", b:0, why:"An original record from the researcher at the time."},
+      {t:"An encyclopedia entry on sleep", b:2, why:"It summarizes many sources so you can get your bearings."},
+      {t:"A review article comparing 40 sleep studies", b:1, why:"It explains many primary studies, so it is a strong secondary source."},
+      {t:"A recording of the lead researcher’s conference talk", b:0, why:"It is an original record from the researcher at the time."},
       {t:"An introductory psychology textbook chapter on memory", b:2, why:"Textbooks summarize established knowledge from many sources."}
     ]},
     {id:"t1u6-l4-x5", after:1, type:"mcq", q:"A video shows a famous heart surgeon confidently explaining how a country’s money will lose its value next year. How should Sione weigh it?", options:[
@@ -902,12 +902,12 @@ ICA.addUnit({
       {t:"Reliable, because it’s new", why:"Newness doesn’t make a finding reliable. Other teams repeating it does."}
     ]},
     {id:"t1u6-l4-x4", after:3, type:"sort", q:"Sort these pieces from a news website.", buckets:["News report","Opinion","Sponsored content"], items:[
-      {t:"“Bridge closed after inspection finds cracks”, with quotes from engineers and the council", b:0, why:"Reports what happened, with named sources."},
-      {t:"“Our city deserves better bridges” in the Comment section", b:1, why:"Argues a view; labeled as comment."},
-      {t:"“5 reasons smart homeowners choose Northwind windows”, labeled “Partner content”", b:2, why:"Paid content from an advertiser, made to look like an article."},
+      {t:"“Bridge closed after inspection finds cracks”, with quotes from engineers and the council", b:0, why:"It reports what happened, with named sources."},
+      {t:"“Our city deserves better bridges” in the Comment section", b:1, why:"It argues for a view and is labeled as comment."},
+      {t:"“5 reasons smart homeowners choose Northwind windows”, labeled “Partner content”", b:2, why:"It is paid content from an advertiser, made to look like an article."},
       {t:"An editorial stating the newspaper’s position on a new law", b:1, why:"Editorials are the publication’s own opinion."},
       {t:"“In association with a travel company: The hidden beaches you must see”", b:2, why:"“In association with” signals paid or sponsored content."},
-      {t:"“Rainfall in March was the highest since records began, weather service says”", b:0, why:"Reports a fact with its source."}
+      {t:"“Rainfall in March was the highest since records began, weather service says”", b:0, why:"It reports a fact with its source."}
     ]},
     {id:"t1u6-l4-x8", after:4, type:"explain", q:"A post says “A new study proves chocolate improves memory!” and links to a news article. Explain why you should go to the study itself, and what you might find there.", hint:"Which is the primary source here? What could a news report or post leave out?", model:"The news article is a secondary source: it describes the study. The study itself is the primary source, and only it lets you check that the claim matches the original. You might find that the study was done in mice rather than people, or was small. You might find that chocolate was only “linked to” better memory rather than causing it, or that the study was a preprint that hadn’t been peer-reviewed yet. Secondary and tertiary sources are good for understanding a topic. But to check the key claim, you trace it to the original.", points:["Identifies the study as the primary source and the article as secondary", "Says the primary source lets you check that the claim matches the original", "Gives an example of something the post might leave out (mice, small study, only linked, not peer-reviewed)", "Says secondary or tertiary sources are for understanding, not for checking the key claim"]}
    ],
@@ -950,7 +950,7 @@ ICA.addUnit({
       ]},
       "Both are correct, but “rates up 25%” sounds dramatic and “rates up 1 point” sounds small. Good reporting says which one it means.",
       {h:"How to use the Python Lab"},
-      "The **Python Lab** runs real Python code inside this app, even on a phone. Python is a programming language, and you will use it here as a calculator that shows its working. Every **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked:",
+      "The **Python Lab** runs real Python code inside this app. Python is a programming language, and you will use it here as a calculator that shows its work. Every **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked:",
       {ol:[
         "Tap **Try in Python Lab** above a code sample. You can change the code or add lines.",
         "Above your keyboard, the Lab shows keys for symbols such as `( ) - * /`. `*` means multiply and `/` means divide. **Clear** empties the editor.",
@@ -964,7 +964,7 @@ ICA.addUnit({
       "The expected output is on the next card."
     ]},
     {h:"Relative and absolute risk", body:[
-      "**Check your Your turn 1.** You should see:",
+      "**Check your answer to Your turn 1.** You should see:",
       {ex:"1\n25.0", label:"Expected output", mono:true},
       "The first line is the change in **percentage points**: 1. The second line is the **percent change**: 25.0, which means 25%. Python shows `25.0` because dividing always gives a number with a decimal point. If you see an error, check that every `(` has a matching `)`.",
       "Health headlines often use **relative risk**: how many times bigger the risk is. “Eating X doubles your risk of Y!” sounds alarming. But double what? **Absolute risk** is the real chance, such as 2 in 10,000. The absolute difference tells you how many extra people are affected.",
@@ -976,7 +976,7 @@ ICA.addUnit({
       "The expected output comes after the practice questions that follow."
     ]},
     {h:"Charts that distort", body:[
-      "**Check your Your turn 2.** You should see:",
+      "**Check your answer to Your turn 2.** You should see:",
       {ex:"2.0\n1\n50.0", label:"Expected output", mono:true},
       "`2.0` is the relative risk (twice the risk). `1` is the absolute difference (1 extra case per 10,000). `50.0` is the ticket’s percent change: up 50%.",
       "Charts turn numbers into shapes, and our eyes compare shapes. A chart’s [[chart-axis|axis]] is the line at the side or bottom that carries the scale. On a bar chart, the side axis shows the values, and the bars start from its lowest number. Change where the axis starts, and you change the picture, even when every number is correct.",
@@ -990,7 +990,7 @@ ICA.addUnit({
       "The expected output comes right after the next question."
     ]},
     {h:"Correlation is not causation", body:[
-      "**Check your Your turn 3.** You should see `3.0`, then `1.04`. Library A’s bar **looks** 3 times as tall, but the real number is only 1.04 times as big. Your third line could be `print((520 - 500) / 500 * 100)`, which shows `4.0`: a 4% difference.",
+      "**Check your answer to Your turn 3.** You should see `3.0`, then `1.04`. Library A’s bar **looks** 3 times as tall, but the real number is only 1.04 times as big. Your third line could be `print((520 - 500) / 500 * 100)`, which shows `4.0`: a 4% difference.",
       "A [[correlation-claim|correlation claim]] says two things go together. A causal claim says one *makes* the other happen. Headlines often slide from the first to the second.",
       "The Australian Bureau of Statistics uses a classic example: ice cream sales and sunscreen sales rise and fall together through the year. Ice cream doesn’t make people buy sunscreen. Both are driven by a third factor: hot, sunny weather.",
       {list:[
@@ -1064,7 +1064,7 @@ ICA.addUnit({
       "Open any AI chatbot you can use and ask it: “Who first described the illusory truth effect, and in what year?” (Lesson 2 explained the effect.) No chatbot? Search the same question in Google or Bing and use the AI summary at the top of the results. If there is no AI summary either, skip to Your turn 2. Write down the AI’s answer. Then check it **outside** the chatbot: search the names and the year it gave you, and find a source that isn’t a chatbot. Don’t type anything personal into the chatbot. The answer is on the next card."
     ]},
     {h:"Checking an AI answer", body:[
-      "**Check your Your turn 1.** Encyclopedias and psychology textbooks say the effect was first described by **Lynn Hasher, David Goldstein and Thomas Toppino in 1977**. If your chatbot agreed, good, but you only know that because you checked. If it gave other names or another year, you’ve just caught a mistake.",
+      "**Check your answer to Your turn 1.** Encyclopedias and psychology textbooks say the effect was first described by **Lynn Hasher, David Goldstein and Thomas Toppino in 1977**. If your chatbot agreed, good, but you only know that because you checked. If it gave other names or another year, you’ve just caught a mistake.",
       "AI tools are useful for ideas, explanations and drafts. Check an answer whenever it matters:",
       {ol:[
         "**Ask for sources**, then **open them**. Does the page exist? Does it say what the AI claimed?",
@@ -1081,7 +1081,7 @@ ICA.addUnit({
       "The answer comes after the practice questions that follow."
     ]},
     {h:"Pause before you share", body:[
-      "**Check your Your turn 2.** The first title is **found**: the 2018 MIT paper in *Science*, from Lesson 8. The second should be **not found**: no paper with that exact title exists. If a search shows similar pages, look closely: they won’t have the exact title. That is what a checked reference and an invented one look like.",
+      "**Check your answer to Your turn 2.** The first title is **found**: the 2018 MIT paper in *Science*, from Lesson 8. The second should be **not found**: no paper with that exact title exists. If a search shows similar pages, look closely: they won’t have the exact title. That is what a checked reference and an invented one look like.",
       "Everything in this unit comes down to one moment: the second before you share. Most misinformation travels through ordinary people trying to help, warn or amuse their friends.",
       {list:[
         "**Pause before sharing**, especially when you feel a strong emotion or the post urges you to share fast.",
@@ -1102,7 +1102,7 @@ ICA.addUnit({
       "Your uncle posts in the family chat: “Drinking hot water every 15 minutes kills viruses. Share with everyone!” Write the private message you would send him: three sentences at most. Then write a one-line sharing rule for yourself. A model answer comes after the practice questions that follow."
     ]},
     {h:"When it’s your mistake", body:[
-      "**Check your Your turn 3.** A model message: “Hi! I saw your post about hot water and looked into it, because I’d love it to be true. Health services say hot water can’t kill viruses inside your body, and here’s their page: (link). Maybe we can share that instead?” A model rule: “If I haven’t checked it, I say so, or I don’t share it.” Yours is good if it is private, friendly, about the claim, and includes a better source.",
+      "**Check your answer to Your turn 3.** A model message: “Hi! I saw your post about hot water and looked into it, because I’d love it to be true. Health services say hot water can’t kill viruses inside your body, and here’s their page: (link). Maybe we can share that instead?” A model rule: “If I haven’t checked it, I say so, or I don’t share it.” Yours is good if it is private, friendly, about the claim, and includes a better source.",
       "Everyone shares something false sometimes. When you find out it was you:",
       {ol:[
         "**Correct it where you shared it.** Post a short note: what was wrong, and a link to a better source.",
@@ -1123,17 +1123,17 @@ ICA.addUnit({
     {id:"t1u6-l5-x7", after:1, type:"order", q:"Put these steps for checking an important AI answer in a sensible order.", items:[
       {t:"Note the specific claims: facts, numbers, quotes and references", why:"First know what needs checking."},
       {t:"Ask the tool for a source for each of those claims", why:"Once you know the claims, sources for them give you leads to follow."},
-      {t:"Open each source and confirm it exists and says what was claimed", why:"The essential step: check outside the tool."},
+      {t:"Open each source and confirm it exists and says what was claimed", why:"This is the essential step: check outside the tool."},
       {t:"Read laterally about anything still uncertain and find better coverage", why:"Independent sources settle what the AI’s sources can’t."},
       {t:"Use only what you’ve confirmed, and cite the real sources", why:"The final answer rests on checked sources, not on the chatbot."}
     ]},
     {id:"t1u6-l5-x8", after:2, type:"sort", q:"Lucía’s uncle shared a false health claim in the family chat. Sort her possible responses.", buckets:["Likely to help","Likely to backfire"], items:[
-      {t:"Messaging him privately: “I saw this too and looked into it. Here’s what I found.”", b:0, why:"Private, friendly and about the claim. It lets him change his mind without embarrassment."},
+      {t:"Messaging him privately: “I saw this too and looked into it. Here’s what I found.”", b:0, why:"It is private, friendly and about the claim. It lets him change his mind without embarrassment."},
       {t:"Posting “This is fake news, how could you fall for this?” in the group", b:1, why:"Public shaming tends to make people defensive and dig in."},
       {t:"Sharing a link to a clear explanation from a reliable health source", b:0, why:"Offering a better source gives him something to check, rather than just a verdict."},
       {t:"Asking “Where did this come from? I couldn’t find it anywhere else.”", b:0, why:"A real question invites him to check, using SIFT-like thinking."},
-      {t:"Sending ten articles at once with no message", b:1, why:"Too much and too impersonal; it’s unlikely to be read."},
-      {t:"Mocking him later in a different chat", b:1, why:"Unkind, and it doesn’t correct anything."}
+      {t:"Sending ten articles at once with no message", b:1, why:"That is too much and too impersonal, so it’s unlikely to be read."},
+      {t:"Mocking him later in a different chat", b:1, why:"That is unkind, and it doesn’t correct anything."}
     ]},
     {id:"t1u6-l5-x9", after:2, type:"explain", q:"Explain why an AI chatbot can give a confident answer with a reference that doesn’t exist, and how you should check one.", hint:"What is a large language model trained to do? Does sounding right mean it has been checked?", model:"A chatbot is built on a large language model, which has learned from huge amounts of text to predict which word is likely to come next. Like a very well-read autocomplete, it produces writing that sounds like a correct answer, but that isn’t the same as an answer that has been checked. So it can produce fluent, confident, false content, including references with believable authors and titles. Asking it “Are you sure?” isn’t a check. Instead, search the exact title outside the tool, open the source, and see whether it says what the AI claimed.", points:["Says the model predicts likely next words", "Says sounding right is not the same as being checked", "Names this as hallucination or confabulation, or says references can be invented", "Says to check outside the tool by finding and opening the source"]}
    ],
@@ -1250,7 +1250,7 @@ ICA.addUnit({
         ["Fabricated content","Entirely made up, designed to deceive and do harm"]
       ]},
       "Naming the type tells you what to check. For false context, find the original date and place. For imposter content, check the real organization’s official channels. For a false connection, read beyond the headline.",
-      "Historical examples show none of this is new: the BBC’s 1957 April Fool’s film of a Swiss “spaghetti harvest”, shown on a factual program, convinced many viewers; the Cottingley “fairy” photographs (1917), later admitted to show paper cut-outs, fooled many for decades."
+      "Historical examples show none of this is new: the BBC’s 1957 April Fools’ film of a Swiss “spaghetti harvest”, shown on a factual program, convinced many viewers; the Cottingley “fairy” photographs (1917), later admitted to show paper cut-outs, fooled many for decades."
      ],
      pro:[
       "Wardle and Derakhshan also proposed analyzing any case through three **elements** (the *agent* who creates or spreads it, the *message*, and the *interpreter* who receives it) and three **phases** (creation, production and distribution). The same message can have different agents with different motives at each phase: a satirist creates it, an opportunist re-posts it to provoke anger, and sincere users distribute it. The category depends on the phase you look at.",
@@ -1268,7 +1268,7 @@ ICA.addUnit({
     summary:"Novelty, emotion, speed, engagement-ranked feeds and our own biases help false content travel; filter bubbles matter less than often claimed.",
     levels:{
      starter:[
-      "False stories often travel faster than true ones. Not because people are foolish, but because false stories tend to be **surprising** and **emotional**, and sharing takes one tap while checking takes a minute.",
+      "False stories often travel faster than true ones. This isn’t because people are foolish. It is because false stories tend to be **surprising** and **emotional**, and sharing takes one tap while checking takes longer.",
       "Our own minds help it along. [[confirmation-bias|Confirmation bias]] means we check less carefully when a claim fits what we already think. Hearing a claim several times also makes it feel more familiar, and familiar feels true.",
       "Platforms play a part too: feeds often show more of what gets strong reactions, and big share counts make a post *feel* checked, though popularity only measures attention.",
       {key:"The moment you feel a strong urge to share is the moment to pause."},
@@ -1311,7 +1311,7 @@ ICA.addUnit({
       "[[lateral-reading|Lateral reading]] means leaving the site. Open a new tab and search for the organization or author’s name. See what encyclopedias, news reports and fact-checkers say about them. Then decide whether to go back.",
       "It’s like checking out a stranger who offers you a deal: you don’t rely on the résumé they wrote; you ask people who know them.",
       {key:"Find out who is behind a source before you spend time on what it says."},
-      "Professional fact-checkers do this within seconds of landing on a site they don’t know. It usually takes less than a minute, and it saves you from spending time on sources that don’t deserve it."
+      "Professional fact-checkers do this within seconds of landing on a site they don’t know. It is usually quick, and it saves you from spending time on sources that don’t deserve it."
      ],
      builder:[
       "The term comes from research by Sam Wineburg and Sarah McGrew of the Stanford History Education Group (now the independent Digital Inquiry Group). In a study reported in 2017, they watched 10 professional fact-checkers, 10 university historians with PhDs and 25 Stanford undergraduates evaluate websites and search for information.",
@@ -1334,7 +1334,7 @@ ICA.addUnit({
         "**Use Wikipedia for orientation**, then its references, especially for funding and controversies.",
         "**Look for the organization’s purpose**: advocacy group, trade association, think tank, government agency, university, news outlet, company. Each can be useful; you just need to know which you’re reading.",
         "**Check the author separately** from the publication: a reputable outlet can publish a guest writer with an agenda.",
-        "**Know when to stop.** Lateral reading should take a minute or two. If you can’t find anything about a source, that absence is itself informative for a claim that matters."
+        "**Know when to stop.** Lateral reading should be quick. If you can’t find anything about a source, that absence is itself informative for a claim that matters."
       ]},
       "Studies of classroom programs based on these methods, including a 2022 randomized field study in US high-school classes, have reported significant improvements in students’ ability to judge the credibility of online sources. Like any habit, the skill improves with practice.",
       {tip:"A quick tell for advocacy and front groups: a neutral-sounding name (“Council”, “Institute”, “Alliance”) plus little independent coverage of who funds it."}
@@ -1348,7 +1348,7 @@ ICA.addUnit({
     summary:"Mike Caulfield’s quick routine: Stop, Investigate the source, Find better coverage, Trace claims to the original.",
     levels:{
      starter:[
-      "[[sift|SIFT]] is a four-step habit for checking things you see online, designed to take a minute or two:",
+      "[[sift|SIFT]] is a four-step habit for checking things you see online, designed to be quick:",
       {list:[
         "**S**top: pause before you read, react or share. Do you know this source?",
         "**I**nvestigate the source: who’s behind it? (Read laterally.)",
@@ -1357,7 +1357,7 @@ ICA.addUnit({
       ]},
       "You don’t always need all four. Often one move settles it.",
       {key:"Pause, find out who’s behind it, see what better sources say, trace it upstream."},
-      "Think of SIFT as the checking version of looking both ways before crossing a road: quick, almost automatic once it’s a habit, and enough to prevent most accidents. Each move takes seconds to a minute."
+      "Think of SIFT as the checking version of looking both ways before crossing a road: quick, almost automatic once it’s a habit, and enough to prevent most accidents."
      ],
      builder:[
       "Mike Caulfield, a digital-literacy researcher, introduced SIFT in 2019, building on his 2017 open textbook *Web Literacy for Student Fact-Checkers* (whose earlier moves were: check for previous work, go upstream to the source, read laterally, circle back).",
@@ -1368,7 +1368,7 @@ ICA.addUnit({
         ["Find better coverage","Search the claim itself; look for reputable news, official bodies, expert consensus, fact-checks."],
         ["Trace","Follow links upstream; find the full quote, the original study, the first upload of a photo."]
       ]},
-      {ex:"Claim: “A new law bans dogs from all parks from next month.”\nStop: surprising and emotional, so check.\nInvestigate: the post is from a page created last week.\nFind: no news coverage; the council’s website lists a proposal to require leads in two parks.\nTrace: the original is a council consultation document.\nVerdict: misleading; a limited proposal described as a total ban.", label:"Worked example (invented)"},
+      {ex:"Claim: “A new law bans dogs from all parks from next month.”\nStop: surprising and emotional, so check.\nInvestigate: the post is from a page created last week.\nFind: no news coverage; the council’s website lists a proposal to require dogs on leashes in two parks.\nTrace: the original is a council consultation document.\nVerdict: misleading; a limited proposal described as a total ban.", label:"Worked example (invented)"},
       "Each move is quick. The point is to spend your limited attention where it counts.",
       "Match the effort to the stakes. For a casual meme, Stop and a quick Find may be enough. For something you’ll cite, rely on or act on (a health decision, a donation, a big purchase), use all four moves."
      ],
@@ -1396,7 +1396,7 @@ ICA.addUnit({
       "A [[fact-check]] tests a specific public claim against evidence and explains its verdict, with sources. Many countries have professional fact-checking organizations, and some news agencies run fact-checking teams.",
       "To find one, search the claim’s key words plus `fact check`. If a reliable fact-checker has already looked into it, you’ve saved yourself the work. This is what Caulfield calls “looking for previous work”.",
       "Fact-checkers can make mistakes, and they can only check a small share of claims. Use them as strong evidence, read their sources, and remember: no fact-check doesn’t mean “true”.",
-      {key:"A good fact-check shows its working, so you can check it too."},
+      {key:"A good fact-check shows its work, so you can check it too."},
       "Examples include Full Fact in the UK, Africa Check, and Chequeado in Argentina; many countries and languages have their own. Reading two fact-checkers on the same claim is a good habit."
      ],
      builder:[
@@ -1417,8 +1417,8 @@ ICA.addUnit({
       "Fact-checking has strengths and real limits that professionals discuss openly:",
       {list:[
         "**Selection**: fact-checkers choose which claims to check. Transparent selection criteria (required by the IFCN code) let you judge whether coverage is balanced.",
-        "**Verdict scales differ** between organizations (true/false, ratings, “missing context”). Read the explanation as well as the label.",
-        "**Speed vs depth**: a fact-check can lag behind a viral claim by hours or days.",
+        "**Verdict scales differ** between organizations (true or false, ratings, “missing context”). Read the explanation as well as the label.",
+        "**Speed and depth**: a fact-check can lag behind a viral claim by hours or days.",
         "**Reach**: corrections typically reach fewer people than the original claim.",
         "**Trust**: fact-checkers are criticized by people across the spectrum; the defense is transparency of sources and methods, which lets readers verify independently."
       ]},
@@ -1492,7 +1492,7 @@ ICA.addUnit({
       ]},
       "Use tertiary and secondary sources to understand a topic; go to the primary source to check a key claim.",
       {key:"Expertise is specific: an expert in one field isn’t automatically an expert in another."},
-      "These checks take minutes, not hours, and they get faster with practice."
+      "These checks are quick, and they get faster with practice."
      ],
      builder:[
       "**Expertise.** Does the person’s training or work match this topic? Do other experts treat them as an authority? Are they speaking for an organization with an interest in the answer?",
@@ -1507,7 +1507,7 @@ ICA.addUnit({
         ["Advocacy group report","Clear argument","Selective evidence"],
         ["Company press release","Direct from the source","Promotional framing"]
       ]},
-      "A practical routine: (1) Who is behind it? (2) What kind of source is it: primary, secondary or tertiary? (3) Does the author have relevant expertise? (4) What evidence is offered, and does it match the claim? (5) What do other reliable sources say? Five questions, a few minutes."
+      "A practical routine: (1) Who is behind it? (2) What kind of source is it: primary, secondary or tertiary? (3) Does the author have relevant expertise? (4) What evidence is offered, and does it match the claim? (5) What do other reliable sources say? Five quick questions."
      ],
      pro:[
       "Professionals judge **claims** as well as sources. A generally reliable outlet can get a story wrong; a partisan source can report an accurate fact. So the question becomes: is this source reliable *for this particular claim*? A trade association may be authoritative on its industry’s sales figures and unreliable on the health effects of its products.",
@@ -1685,7 +1685,7 @@ ICA.addUnit({
         "Conclude: confirmed, false context, manipulated, or unverified."
       ]},
       "No matches doesn’t mean genuine: the image may be new, private or heavily cropped.",
-      "What the results can tell you: if the earliest copy is older than the claimed event, the caption is wrong. If it first appeared on a stock-photo site, an artist’s portfolio or an AI art account, the image may be staged, illustrative or generated. If copies are cropped differently, look for the widest one, which may show context that was cut out. Keep notes with links and dates, so you can show your working if you correct someone."
+      "What the results can tell you: if the earliest copy is older than the claimed event, the caption is wrong. If it first appeared on a stock-photo site, an artist’s portfolio or an AI art account, the image may be staged, illustrative or generated. If copies are cropped differently, look for the widest one, which may show context that was cut out. Keep notes with links and dates, so you can show your work if you correct someone."
      ],
      pro:[
       "Professionals combine several techniques:",
@@ -1782,7 +1782,7 @@ ICA.addUnit({
     sources:[{t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence"},{t:"VRT: EBU/BBC study shows AI assistants misrepresent news content 45% of the time (2025)", url:"https://communication.vrt.be/largest-study-of-its-kind-shows-ai-assistants-misrepresent-news-content-45-of-the-time-regardless-of-language-or-territory"},{t:"LawSites: Court imposes sanctions on lawyers who filed bogus cases (Mata v. Avianca, 2023)", url:"https://www.lawnext.com/2023/06/court-imposes-sanctions-on-lawyers-who-filed-bogus-cases-after-relying-on-chatgpt-for-legal-research.html"}], checked:"2026-11"},
 
    {id:"misleading-numbers", title:"Numbers and charts that mislead", aka:["cherry-picking","percentage points","relative risk","absolute risk","truncated axis","misleading charts"], tags:["numbers","data","fact-checking"],
-    summary:"Cherry-picking, percent vs percentage points, relative vs absolute risk, truncated axes and correlation claims: how true numbers give false impressions.",
+    summary:"Cherry-picking, percent versus percentage points, relative versus absolute risk, truncated axes and correlation claims: how true numbers give false impressions.",
     levels:{
      starter:[
       "Most misleading statistics use real numbers, chosen or shown in a way that gives the wrong impression. Ask:",
@@ -1797,7 +1797,7 @@ ICA.addUnit({
       "Example: “Café sales up 50% since March!” sounds impressive, until you learn the café was closed for repairs for half of March."
      ],
      builder:[
-      {h:"Relative vs absolute risk"},
+      {h:"Relative and absolute risk"},
       "If a risk goes from 1 in 10,000 to 2 in 10,000, the relative risk has doubled (“100% higher”), but the absolute increase is 1 extra case per 10,000 people (0.01 percentage points). Both are true; only the absolute figure shows how much it matters to an individual.",
       {h:"Charts"},
       "The UK Office for National Statistics’ chart guidance says bar charts should always start at zero, because readers compare bar lengths. Line charts can start above zero if needed to show a trend, with clearly labeled axes. Also watch for missing units, uneven time steps, dual axes, 3D effects and cumulative totals presented as growth.",
@@ -1813,7 +1813,7 @@ ICA.addUnit({
         "**Survivorship bias**: studying only successes (businesses still open, apps still popular) hides the failures.",
         "**Averages hiding spread**: a mean can be pulled by a few extreme values; a median may represent a typical case better.",
         "**Changing definitions**: a jump may reflect a new way of counting rather than a real change. Official statistics publish notes on methods; read them.",
-        "**Per-capita vs totals**: larger places have larger totals; compare rates per person."
+        "**Rates per person versus totals**: larger places have larger totals; compare rates per person."
       ]},
       "Reading a chart professionally means reading its metadata first: title, units, axis ranges, data source, period, and any notes on method. Then ask what the chart doesn’t show.",
       "These ideas are covered in depth in Track 3 (Data Literacy); for causation in research, see {{correlation-causation}}.",
@@ -1837,7 +1837,7 @@ ICA.addUnit({
       ]},
       {key:"Correcting yourself openly isn’t embarrassing; it’s what trustworthy people and newsrooms do."},
       "When someone you know shares something false, a private, friendly message with a better source usually works better than a public correction.",
-      "Small habits add up: if each person who passes something on checks first, false stories run out of road much sooner."
+      "Small habits add up: if each person who passes something on checks first, false stories stop spreading much sooner."
      ],
      builder:[
       "When a friend or relative shares something false, how you respond affects whether they listen. Public shaming tends to make people defensive. Approaches that tend to work better:",
@@ -1874,7 +1874,7 @@ ICA.addUnit({
    {id:"misinformation", term:"Misinformation", def:"False or misleading information shared without intending harm, usually by someone who believes it.", codex:"misinformation-types"},
    {id:"disinformation", term:"Disinformation", def:"False information created or shared deliberately to deceive or cause harm.", codex:"misinformation-types"},
    {id:"malinformation", term:"Malinformation", def:"True information used to cause harm, such as publishing someone’s private address or a genuine private message to harass them.", codex:"misinformation-types"},
-   {id:"satire", term:"Satire", def:"Humor that exaggerates or invents to make a point. Not meant to deceive, but it can fool people once shared without its original context.", codex:"misinformation-types"},
+   {id:"satire", term:"Satire", def:"Humor that exaggerates or invents to make a point. It isn’t meant to deceive, but it can fool people once shared without its original context.", codex:"misinformation-types"},
    {id:"clickbait", term:"Clickbait", def:"A headline or thumbnail designed to make you click, often by exaggerating or teasing what the content actually says.", codex:"misinformation-types"},
    {id:"false-context", term:"False context", def:"Genuine content (a real photo, video or quote) shared with the wrong date, place or story attached.", codex:"misinformation-types"},
    {id:"imposter-content", term:"Imposter content", def:"Content that pretends to come from a genuine source, for example using a real organization’s name or logo.", codex:"misinformation-types"},
@@ -1888,7 +1888,7 @@ ICA.addUnit({
    {id:"click-restraint", term:"Click restraint", def:"Scanning a whole page of search results before choosing what to open, instead of clicking the first link.", codex:"lateral-reading"},
    {id:"sift", term:"SIFT", def:"Mike Caulfield’s four quick checking moves: Stop, Investigate the source, Find better coverage, Trace claims to the original.", codex:"sift-method"},
    {id:"fact-check", term:"Fact-check", def:"An article that tests a specific public claim against evidence, explains a verdict and shows its sources.", codex:"fact-checkers"},
-   {id:"wikipedia", term:"Wikipedia", def:"A free online encyclopedia written by volunteers. Best used as a quick starting point whose cited sources you then follow.", codex:"using-wikipedia"},
+   {id:"wikipedia", term:"Wikipedia", def:"A free online encyclopedia written by volunteers. It is best used as a quick starting point whose cited sources you then follow.", codex:"using-wikipedia"},
    {id:"cheapfake", term:"Cheapfake", def:"Media made misleading with simple methods rather than AI: a wrong caption, cropping, or slowing down or speeding up a video.", codex:"image-verification"},
    {id:"reverse-image-search", term:"Reverse image search", def:"Searching with a picture instead of words, to find where else it appears online and when it first appeared.", codex:"image-verification"},
    {id:"generative-ai", term:"Generative AI", def:"AI tools that create new text, images, audio or video from a prompt, such as chatbots and image generators.", codex:"ai-generated-content"},
@@ -1897,13 +1897,13 @@ ICA.addUnit({
    {id:"digital-signature", term:"Digital signature", def:"A code added to a file or record that works like a wax seal: if anyone changes the content, the seal breaks and apps can tell.", codex:"ai-generated-content"},
    {id:"voice-clone", term:"Voice clone", def:"A copy of a real person’s voice made with AI from a short recording. Scammers use voice clones in fake emergency calls.", codex:"ai-generated-content"},
    {id:"content-credentials", term:"Content Credentials", def:"A tamper-evident label that can travel with a photo or video and shows what made it, when, and what edits followed. If anyone changes the label, apps can tell.", codex:"ai-generated-content"},
-   {id:"ai-watermark", term:"AI watermark", def:"A hidden signal embedded in AI-generated content to mark its origin. Useful when present, but often removable.", codex:"ai-generated-content"},
+   {id:"ai-watermark", term:"AI watermark", def:"A hidden signal embedded in AI-generated content to mark its origin. It is useful when present, but it can often be removed.", codex:"ai-generated-content"},
    {id:"search-operator", term:"Search operator", def:"A symbol or word that gives a search engine a precise instruction, such as quotation marks, a minus sign, `site:` or `filetype:`.", codex:"search-skills"},
    {id:"primary-source", term:"Primary source", def:"Original evidence: a study’s paper and data, a law’s text, a speech recording, a witness’s photo, an official statistics release.", codex:"evaluating-sources"},
    {id:"secondary-source", term:"Secondary source", def:"A source that describes, analyzes or interprets primary sources, such as a news report about a study or a review article.", codex:"evaluating-sources"},
-   {id:"peer-review", term:"Peer review", def:"Checking of research by other experts in the field before a journal publishes it. A quality filter, not a guarantee of truth.", codex:"peer-review"},
-   {id:"preprint", term:"Preprint", def:"A research paper shared publicly before peer review. Early and potentially useful, but not yet checked.", codex:"peer-review"},
-   {id:"opinion-piece", term:"Opinion piece", def:"Writing that argues for a view, such as a column, editorial or comment. Useful for arguments, not proof of events.", codex:"news-opinion-sponsored"},
+   {id:"peer-review", term:"Peer review", def:"Checking of research by other experts in the field before a journal publishes it. It is a quality filter, not a guarantee of truth.", codex:"peer-review"},
+   {id:"preprint", term:"Preprint", def:"A research paper shared publicly before peer review. It can be useful early on, but it hasn’t been checked yet.", codex:"peer-review"},
+   {id:"opinion-piece", term:"Opinion piece", def:"Writing that argues for a view, such as a column, editorial or comment. It is useful for arguments, but it isn’t proof that events happened.", codex:"news-opinion-sponsored"},
    {id:"sponsored-content", term:"Sponsored content", def:"Advertising paid for by a company and designed to look like an article. Also called native advertising or partner content.", codex:"news-opinion-sponsored"},
    {id:"cherry-picking", term:"Cherry-picking", def:"Choosing only the data, dates or studies that support a point and leaving out the rest.", codex:"misleading-numbers"},
    {id:"percentage-point", term:"Percentage point", def:"The simple difference between two percentages. From 4% to 5% is 1 percentage point, which is a 25% increase.", codex:"misleading-numbers"},
@@ -1929,7 +1929,7 @@ ICA.addUnit({
      {t:"Satire", why:"Nothing here is a joke or exaggeration; it’s a real private message used to harm."}
    ]},
    {id:"t1u6-q03", lesson:"t1u6-l1", level:1, q:"Which of Wardle’s seven types describes a real photo shared with the wrong date and place?", options:[
-     {t:"False context", ok:true, why:"Genuine content with false information about when, where or why."},
+     {t:"False context", ok:true, why:"This is genuine content with false information about when, where or why."},
      {t:"Fabricated content", why:"Fabricated content is entirely made up. Here the photo is real."},
      {t:"Imposter content", why:"Imposter content pretends to come from a genuine source, such as a fake logo."},
      {t:"Satire", why:"Satire is humor. A mislabeled real photo isn’t a joke."}
@@ -2022,7 +2022,7 @@ ICA.addUnit({
    {id:"t1u6-q15", lesson:"t1u6-l7", level:3, q:"Hana searches for a claim and finds no fact-check about it. What should she conclude?", options:[
      {t:"Nothing yet; fact-checkers cover only some claims", ok:true, why:"No fact-check isn’t evidence either way. She should find better coverage herself: reliable reporting or official sources."},
      {t:"The claim must be true", why:"Fact-checkers can’t cover everything. Absence of a check proves nothing."},
-     {t:"The claim must be false", why:"Equally unjustified. She needs evidence, not an absence."},
+     {t:"The claim must be false", why:"That is equally unjustified. She needs evidence, not an absence."},
      {t:"She should ask a fact-checker and share it while she waits", why:"Sharing an unchecked claim is what to avoid."}
    ]},
    {id:"t1u6-q16", lesson:"t1u6-l7", level:2, q:"At the top of a Wikipedia article, Amara sees a box saying “This article needs additional citations for verification.” What does it mean for her?", options:[
@@ -2052,7 +2052,7 @@ ICA.addUnit({
    {id:"t1u6-q17", lesson:"t1u6-l2", level:3, q:"Tomás searches a news site’s name to see if it is reliable. The results show: the site’s own home page, a page called “Our values” on the same site, a long encyclopedia entry about the site, and a press-freedom group’s report that mentions it. Which should he open first?", options:[
      {t:"The encyclopedia entry or the press-freedom group’s report", ok:true, why:"Both are independent views of the site. Lateral reading looks at what others say, not what the site says about itself."},
      {t:"The site’s home page, because it ranks first", why:"The order of results isn’t a measure of reliability, and the home page is the site describing itself."},
-     {t:"“Our values”, because it explains the site’s standards", why:"That is the site describing itself. Useful later, but not independent."},
+     {t:"“Our values”, because it explains the site’s standards", why:"That is the site describing itself. It is useful later, but it isn’t independent."},
      {t:"None: he should judge the site by its design", why:"Design is easy to make look professional. Independent sources are the check."}
    ]},
    {id:"t1u6-q18", lesson:"t1u6-l2", level:1, q:"What does a `.org` web address tell you about a website?", options:[
@@ -2130,8 +2130,8 @@ ICA.addUnit({
    ]},
    {id:"t1u6-q27", lesson:"t1u6-l8", level:2, q:"What is the “liar’s dividend”?", options:[
      {t:"When fakes are common, people can dismiss genuine recordings as fake", ok:true, why:"The existence of deepfakes can be used to cast doubt on real evidence."},
-     {t:"Money scammers make from voice clones", why:"That’s fraud proceeds, not the liar’s dividend."},
-     {t:"A reward paid to people who report fakes", why:"No; it’s a term for how deepfakes can undermine trust in real evidence."},
+     {t:"Money scammers make from voice clones", why:"That is money from fraud, not the liar’s dividend."},
+     {t:"A reward paid to people who report fakes", why:"No. It is a term for how deepfakes can undermine trust in real evidence."},
      {t:"The profit social media companies make from spreading misinformation", why:"That’s a different issue. The term refers to dismissing real evidence."}
    ]},
    /* ---- Lesson 4 ---- */
@@ -2186,7 +2186,7 @@ ICA.addUnit({
    {id:"t1u6-q55", lesson:"t1u6-l4", level:2, q:"Oluwaseun wants to know whether a phone model has battery problems. Which search is likely to find the most useful pages?", options:[
      {t:"The phone model plus `battery health settings`", ok:true, why:"Words the answer would contain, plus the model name, lead to the maker’s help pages and specific reviews."},
      {t:"`my phone battery is terrible why`", why:"This finds mostly complaints and forum chats, with few clear answers."},
-     {t:"`phone`", why:"Far too general."},
+     {t:"`phone`", why:"That is far too general."},
      {t:"`\"battery\" -phone`", why:"The minus sign leaves out every page that mentions phones, the opposite of what he wants."}
    ]},
    {id:"t1u6-q56", lesson:"t1u6-l4", level:1, q:"What does `site:gov.uk` do in a search?", options:[
@@ -2240,7 +2240,7 @@ ICA.addUnit({
    ]},
    {id:"t1u6-q40", lesson:"t1u6-l5", level:2, q:"Ice cream sales and sunscreen sales rise and fall together. What best explains this?", options:[
      {t:"A third factor, hot sunny weather, drives both", ok:true, why:"The Australian Bureau of Statistics uses this example: correlation from a shared cause."},
-     {t:"Eating ice cream makes people want to buy sunscreen afterward", why:"No evidence of that; it confuses correlation with causation."},
+     {t:"Eating ice cream makes people want to buy sunscreen afterward", why:"There is no evidence of that; it confuses correlation with causation."},
      {t:"Sunscreen makes people want ice cream", why:"Reversing the direction doesn’t fix the problem."},
      {t:"It’s pure coincidence", why:"There’s a clear shared cause, the weather."}
    ]},
@@ -2269,7 +2269,7 @@ ICA.addUnit({
      {t:"Argue that it might still be true", why:"If he’s found it’s false, defending it spreads misinformation further."}
    ]},
    {id:"t1u6-q45", lesson:"t1u6-l10", level:2, q:"Fatima’s neighbor shares a false post about a local water supply in the street’s group chat. Which first reply is most likely to help?", options:[
-     {t:"A private message: “I saw this too and checked. The water company says…”, with a link", ok:true, why:"Private, friendly and about the claim, with a better source. That avoids embarrassment and gives the neighbor something to check."},
+     {t:"A private message: “I saw this too and checked. The water company says…”, with a link", ok:true, why:"It is private, friendly and about the claim, with a better source. That avoids embarrassment and gives the neighbor something to check."},
      {t:"A public reply: “Stop spreading lies!”", why:"Public shaming tends to make people dig in."},
      {t:"Leaving the group without a word", why:"That doesn’t correct anything for the other members."},
      {t:"Sharing the post further with “Is this true??”", why:"That spreads the false post to even more people."}

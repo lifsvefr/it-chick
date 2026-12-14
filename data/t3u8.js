@@ -347,7 +347,7 @@ ICA.addUnit({
               why:"`| \"Unsure\"` doesn’t compare anything. Write `answer == \"Yes\" | answer == \"Unsure\"`, or `answer %in% c(\"Yes\", \"Unsure\")`."
             },
             ", ",
-            {t:"hours >= 0", flag:false, why:"Pointless (everyone has 0 or more hours) but not a mistake: it keeps every row."},
+            {t:"hours >= 0", flag:false, why:"This condition is pointless, because everyone has 0 or more hours. But it isn’t a mistake: it keeps every row."},
             ")"
           ],
           after:3
@@ -438,21 +438,21 @@ ICA.addUnit({
             t:"Install R and the tidyverse (needs a computer)",
             how:{
               win:[
-                "On Windows 10 or 11: install R and RStudio Desktop if you haven’t yet (Unit 8, Lesson 2 has the steps: R from **cran.r-project.org**, then RStudio Desktop from **posit.co**)",
-                "Open **RStudio**. In the **Console** pane, type `install.packages(\"tidyverse\")` and press [[kbd:Enter]]",
-                "Wait until the `>` prompt comes back (a few minutes), then type `library(tidyverse)`",
-                "Check you see “Attaching core tidyverse packages” with checks, and the Conflicts list"
+                "On Windows 10 or 11: install R and RStudio Desktop if you haven’t yet (Unit 8, Lesson 2 has the steps: R from **cran.r-project.org**, then RStudio Desktop from **posit.co**).",
+                "Open **RStudio**. In the **Console** pane, type `install.packages(\"tidyverse\")` and press [[kbd:Enter]].",
+                "Wait until the `>` prompt comes back, which can take a while. Then type `library(tidyverse)`.",
+                "Check that you see “Attaching core tidyverse packages” with check marks, and the Conflicts list."
               ],
               mac:[
-                "Install R (choose the installer for your Mac’s chip: Apple silicon or Intel) and RStudio Desktop, as in Unit 8, Lesson 2",
-                "Open **RStudio**. In the **Console**, type `install.packages(\"tidyverse\")` and press [[kbd:Return]]",
-                "When the `>` prompt returns, type `library(tidyverse)`",
-                "Check for the list of attached packages and the Conflicts section"
+                "Install R (choose the installer for your Mac’s chip: Apple silicon or Intel) and RStudio Desktop, as in Unit 8, Lesson 2.",
+                "Open **RStudio**. In the **Console**, type `install.packages(\"tidyverse\")` and press [[kbd:Return]].",
+                "When the `>` prompt returns, type `library(tidyverse)`.",
+                "Check for the list of attached packages and the Conflicts section."
               ],
               chromeos:[
-                "Open Chrome and go to **posit.cloud**; sign up for the free plan",
-                "Choose **New Project → New RStudio Project** and wait for it to open",
-                "In the **Console**, run `install.packages(\"tidyverse\")` (each new project needs its own install), then `library(tidyverse)`"
+                "Open Chrome and go to **posit.cloud**. Sign up for the free plan.",
+                "Choose **New Project → New RStudio Project** and wait for it to open.",
+                "In the **Console**, run `install.packages(\"tidyverse\")` (each new project needs its own install), then `library(tidyverse)`."
               ],
               phone:[
                 "Installing R isn’t possible on iPhone or Android. Do task 1 in the Data Lab instead, and come back to this task on a computer.",
@@ -545,22 +545,22 @@ ICA.addUnit({
         {
           h:"Two labels: if_else() and ifelse()",
           body:[
-            "Often a new column is a label: pass or resit, under 40 or 40+. dplyr’s **`if_else(condition, yes, no)`** gives the `yes` value where the condition is TRUE and the `no` value where it is FALSE:",
+            "Often a new column is a label: “pass” or “retake”, “under 40” or “40+”. dplyr’s **`if_else(condition, yes, no)`** gives the `yes` value where the condition is TRUE and the `no` value where it is FALSE:",
             {code:"mutate(survey,\n  age_band = if_else(age >= 40, \"40+\", \"under 40\")\n)", lang:"r", label:"R with the tidyverse · needs a computer"},
             "Base R’s twin is **`ifelse()`**, without the underscore. It works the same way, one value per row, as the warm-up showed:",
             {code:"survey$age_band <- ifelse(survey$age >= 40, \"40+\", \"under 40\")\ntable(survey$age_band)", lang:"r", label:"Base R"},
             {ex:"\n     40+ under 40 \n       3        9 ", label:"Output", mono:true},
             "Three people are 40 or older (ages 45, 52 and 41). The difference between the two functions: `if_else()` is stricter. If the yes and no values are different types, such as a number and some text, it stops with an error. `ifelse()` turns both into text without a warning: `ifelse(c(TRUE, FALSE), 1, \"no\")` gives `\"1\" \"no\"`. The error is more helpful, because it catches the mistake early.",
             {h:"Your turn 2"},
-            "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write two `ifelse()` lines and two `table()` lines. (1) A column `pass` that is \"pass\" when the score is 60 or more and \"resit\" otherwise; count it with `table()`. (2) A column `busy` that is \"5 or more\" when hours are at least 5 and \"under 5\" otherwise; count it **by group** with `table(survey$group, survey$busy)`.",
-            {ex:"\n pass resit \n    9     3 \n   \n    5 or more under 5\n  A         2       4\n  B         4       2", label:"Expected output", mono:true},
+            "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then write two `ifelse()` lines and two `table()` lines. (1) A column `pass` that is \"pass\" when the score is 60 or more and \"retake\" otherwise; count it with `table()`. (2) A column `busy` that is \"5 or more\" when hours are at least 5 and \"under 5\" otherwise; count it **by group** with `table(survey$group, survey$busy)`.",
+            {ex:"\n pass retake \n    9      3 \n   \n    5 or more under 5\n  A         2       4\n  B         4       2", label:"Expected output", mono:true},
             "Group B has more people who study 5 hours or more. The answer code is at the start of the next section."
           ]
         },
         {
           h:"More than two labels: case_when()",
           body:[
-            "**Answer to Your turn 2.** `survey$pass <- ifelse(survey$score >= 60, \"pass\", \"resit\")` and `table(survey$pass)`. Then `survey$busy <- ifelse(survey$hours >= 5, \"5 or more\", \"under 5\")` and `table(survey$group, survey$busy)`.",
+            "**Answer to Your turn 2.** `survey$pass <- ifelse(survey$score >= 60, \"pass\", \"retake\")` and `table(survey$pass)`. Then `survey$busy <- ifelse(survey$hours >= 5, \"5 or more\", \"under 5\")` and `table(survey$group, survey$busy)`.",
             "For three or more labels, dplyr has **[[case-when|case_when()]]**. Each line is `condition ~ label`; read the `~` (tilde) as “gives”. R checks the lines **from top to bottom** and uses the first one that is TRUE. `.default` gives the label for everything left over:",
             {
               code:"mutate(survey,\n  band = case_when(\n    age < 30 ~ \"under 30\",\n    age < 45 ~ \"30 to 44\",\n    .default = \"45 and over\"\n  )\n)",
@@ -701,8 +701,8 @@ ICA.addUnit({
               "A calculation with `$` and `<-` adds a column, row by row."
             ],
             [
-              "Label each score \"pass\" or \"resit\"",
-              "`ifelse(survey$score >= 60, \"pass\", \"resit\")`",
+              "Label each score \"pass\" or \"retake\"",
+              "`ifelse(survey$score >= 60, \"pass\", \"retake\")`",
               "Two labels: one for TRUE, one for FALSE."
             ],
             [
@@ -1023,7 +1023,7 @@ ICA.addUnit({
               why:"hours_day uses hours_year before it has been created. Inside mutate(), columns are made left to right: put hours_year first."
             },
             " |> ",
-            {t:"arrange(desc(hours_day))", flag:false, why:"Correct: sorts largest first."},
+            {t:"arrange(desc(hours_day))", flag:false, why:"This part is correct: it sorts the rows, largest first."},
             " |> ",
             {t:"head", flag:true, why:"The native pipe needs a function call: `head()`, or `head(5)`. A bare `head` is an error with |>."}
           ],
@@ -2189,8 +2189,8 @@ ICA.addUnit({
             {t:"ggplot(aes(x = hours, y = score))", flag:false, why:"Piping data into ggplot() is fine; the data becomes its first argument."},
             {t:" |> ", flag:true, why:"Between layers ggplot2 needs `+`, not a pipe. R even suggests this in its error message."},
             {t:"geom_point(color = \"darkgreen\")", flag:false, why:"Setting one color outside aes() is correct."},
-            {t:" + ", flag:false, why:"Correct: + joins layers."},
-            {t:"facet_wrap(~ group)", flag:false, why:"Correct: one panel per group."}
+            {t:" + ", flag:false, why:"This part is correct: + joins the layers."},
+            {t:"facet_wrap(~ group)", flag:false, why:"This part is correct: it makes one panel per group."}
           ],
           after:5
         }
@@ -2368,7 +2368,7 @@ ICA.addUnit({
         {
           h:"Before you share a chart",
           body:[
-            "Check each chart against this list. It takes a minute, and readers notice.",
+            "Check each chart against this list. It is quick to do, and readers notice the difference.",
             {
               list:[
                 "The title states the point; the subtitle or caption says what data and how many.",
@@ -2632,7 +2632,7 @@ ICA.addUnit({
             {t:"`format: html`", b:0, why:"The output format is a YAML setting."},
             {t:"`#| echo: false`", b:1, why:"Lines starting #| are chunk options, at the top of a code chunk."},
             {t:"`survey <- read_csv(\"survey.csv\")`", b:1, why:"R code to run goes in a chunk."},
-            {t:"`## Results`", b:2, why:"A Markdown heading in the text."},
+            {t:"`## Results`", b:2, why:"This is a Markdown heading, so it goes in the text."},
             {t:"`The mean score was **67.4**.`", b:2, why:"Ordinary prose with Markdown bold. (Better still, compute the number with inline code.)"}
           ],
           after:1
@@ -2709,24 +2709,24 @@ ICA.addUnit({
             t:"Render a Quarto report (needs a computer)",
             how:{
               win:[
-                "On Windows 10 or 11, in RStudio: **File → New File → Quarto Document…**, give it a title, choose HTML, click **Create**",
-                "Replace the content with this lesson’s report outline and save it as report.qmd in a new folder",
-                "Put survey.csv in the same folder: choose **Session → Set Working Directory → To Source File Location**, then in the Console run the `survey <- read.csv(…)` lines from Lesson 1 and `write.csv(survey, \"survey.csv\", row.names = FALSE)`",
-                "Click **Render** ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:K]])",
-                "Change one score in survey.csv, render again, and check that the mean sentence changes"
+                "On Windows 10 or 11, in RStudio: **File → New File → Quarto Document…**, give it a title, choose HTML, click **Create**.",
+                "Replace the content with this lesson’s report outline and save it as report.qmd in a new folder.",
+                "Put survey.csv in the same folder: choose **Session → Set Working Directory → To Source File Location**, then in the Console run the `survey <- read.csv(…)` lines from Lesson 1 and `write.csv(survey, \"survey.csv\", row.names = FALSE)`.",
+                "Click **Render** ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:K]]).",
+                "Change one score in survey.csv, render again, and check that the mean sentence changes."
               ],
               mac:[
-                "In RStudio: **File → New File → Quarto Document…**, choose HTML, click **Create**",
-                "Paste the report outline and save it as report.qmd in a new folder",
-                "Put survey.csv in the same folder: choose **Session → Set Working Directory → To Source File Location**, then in the Console run the `survey <- read.csv(…)` lines from Lesson 1 and `write.csv(survey, \"survey.csv\", row.names = FALSE)`",
-                "Click **Render** ([[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:K]])",
-                "Change one score in survey.csv, render again, and watch the numbers update"
+                "In RStudio: **File → New File → Quarto Document…**, choose HTML, click **Create**.",
+                "Paste the report outline and save it as report.qmd in a new folder.",
+                "Put survey.csv in the same folder: choose **Session → Set Working Directory → To Source File Location**, then in the Console run the `survey <- read.csv(…)` lines from Lesson 1 and `write.csv(survey, \"survey.csv\", row.names = FALSE)`.",
+                "Click **Render** ([[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:K]]).",
+                "Change one score in survey.csv, render again, and watch the numbers update."
               ],
               chromeos:[
-                "In a Posit Cloud RStudio project, use **File → New File → Quarto Document…**",
-                "If RStudio offers to install packages it needs (such as rmarkdown), accept",
-                "Paste the outline, save as report.qmd in the project folder with survey.csv, and click **Render**",
-                "The HTML report opens in the Viewer or a new browser tab"
+                "In a Posit Cloud RStudio project, use **File → New File → Quarto Document…**.",
+                "If RStudio offers to install packages it needs (such as rmarkdown), accept.",
+                "Paste the outline, save as report.qmd in the project folder with survey.csv, and click **Render**.",
+                "The HTML report opens in the Viewer or a new browser tab."
               ],
               phone:[
                 "Rendering needs R on a computer or in Posit Cloud. On a phone, do task 1 instead.",
@@ -2918,7 +2918,7 @@ ICA.addUnit({
         {
           h:"A routine and a checklist",
           body:[
-            "Put the checks in an order you can repeat. It takes minutes, whoever wrote the code: an assistant, a colleague or you last month.",
+            "Put the checks in an order you can repeat. Use the same order whoever wrote the code: an assistant, a colleague or you last month.",
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"u8l6a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><rect class=\"d-lup\" x=\"44\" y=\"8\" width=\"270\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"179\" y=\"28\" text-anchor=\"middle\">1. Read every line</text><text class=\"s\" x=\"179\" y=\"45\" text-anchor=\"middle\">Can you say what each line does?</text><path class=\"d-ink\" d=\"M179 56 L179 72\" stroke-width=\"2\" marker-end=\"url(#u8l6a)\"/><rect class=\"d-lup\" x=\"44\" y=\"74\" width=\"270\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"179\" y=\"94\" text-anchor=\"middle\">2. Run a tiny known case</text><text class=\"s\" x=\"179\" y=\"111\" text-anchor=\"middle\">Answer worked out by hand first</text><path class=\"d-ink\" d=\"M179 122 L179 138\" stroke-width=\"2\" marker-end=\"url(#u8l6a)\"/><rect class=\"d-lup\" x=\"44\" y=\"140\" width=\"270\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"179\" y=\"160\" text-anchor=\"middle\">3. Run on the real data</text><text class=\"s\" x=\"179\" y=\"177\" text-anchor=\"middle\">Rows, NAs and ranges as expected?</text><path class=\"d-ink\" d=\"M179 188 L179 204\" stroke-width=\"2\" marker-end=\"url(#u8l6a)\"/><rect class=\"d-lup\" x=\"44\" y=\"206\" width=\"270\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"179\" y=\"226\" text-anchor=\"middle\">4. Cross-check another way</text><text class=\"s\" x=\"179\" y=\"243\" text-anchor=\"middle\">Second method, tool or person</text><path class=\"d-ink\" d=\"M179 254 L179 270\" stroke-width=\"2\" marker-end=\"url(#u8l6a)\"/><rect class=\"d-sage\" x=\"44\" y=\"272\" width=\"270\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"179\" y=\"292\" text-anchor=\"middle\">5. Record and disclose</text><text class=\"s\" x=\"179\" y=\"309\" text-anchor=\"middle\">Prompt, code, versions, date</text><path class=\"d-ink\" d=\"M44 97 L20 97\" fill=\"none\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M44 163 L20 163\" fill=\"none\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M44 229 L20 229 L20 31 L42 31\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#u8l6a)\"/><text class=\"s\" x=\"170\" y=\"342\" text-anchor=\"middle\">A check fails? Fix the code or the prompt,</text><text class=\"s\" x=\"170\" y=\"359\" text-anchor=\"middle\">then go round again from step 1.</text></svg>",
               alt:"Five steps in a column: 1 read every line, 2 run a tiny known case, 3 run on the real data and check rows, NAs and ranges, 4 cross-check another way, 5 record and disclose. Lines from steps 2, 3 and 4 loop back to step 1. If a check fails, fix the code or the prompt and start again.",
@@ -2957,7 +2957,7 @@ ICA.addUnit({
               mono:true
             },
             "Then **disclose**. Many journals, universities and courses now have rules on saying how you used AI tools, and some workplaces do too. The ICMJE is a group whose recommendations many medical journals follow. It says journals should ask authors at submission whether and how they used AI. It says a chatbot can’t be an author. It also says the humans are responsible for checking its output. Rules vary, so check yours ({{ai-research-policies}}, [[ai-disclosure]]). One plain sentence is often enough: “An AI assistant (name and version) drafted the R code for Table 1; we tested it on a known case, corrected one error and checked every result.”",
-            {key:"Keep the trail: prompt → code → test → result. Then anyone, including you next year, can check the work."}
+            {key:"Keep the trail: the prompt, the code, the test and the result. Then anyone, including you next year, can check the work."}
           ]
         }
       ],
@@ -3001,7 +3001,7 @@ ICA.addUnit({
           ask:"is a problem",
           mono:true,
           parts:[
-            {t:"d <- read.csv(\"survey.csv\")", flag:false, why:"Reads the file; the blank score becomes NA. Fine."},
+            {t:"d <- read.csv(\"survey.csv\")", flag:false, why:"This line is fine: it reads the file, and the blank score becomes NA."},
             "\n",
             {
               t:"d <- d[d$score > 50, ]",
@@ -3010,7 +3010,7 @@ ICA.addUnit({
             },
             "\n",
             "a <- ",
-            {t:"d[d$group == \"A\", ]", flag:false, why:"Keeps group A’s rows with all columns: what was asked."},
+            {t:"d[d$group == \"A\", ]", flag:false, why:"This line is fine: it keeps group A’s rows with all their columns, as asked."},
             "\n",
             "m <- ",
             {
@@ -3019,9 +3019,9 @@ ICA.addUnit({
               why:"`na.omit` isn’t an argument of mean(), so R silently ignores it and m stays NA. The argument is `na.rm = TRUE`; then report how many scores the mean uses."
             },
             "\n",
-            {t:"n <- 6", flag:true, why:"A number typed in, not counted. With a blank score or new data it’s wrong. Count it: `sum(!is.na(a$score))`."},
+            {t:"n <- 6", flag:true, why:"This number is typed in, not counted. With a blank score or new data it’s wrong. Count it: `sum(!is.na(a$score))`."},
             "\n",
-            {t:"round(m, 1)", flag:false, why:"Rounding at the end, only for display: fine."}
+            {t:"round(m, 1)", flag:false, why:"This line is fine: it rounds only at the end, for display."}
           ],
           after:2
         },
@@ -3141,33 +3141,33 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Task 1 and task 3 **work on a phone**. Task 2 has a phone version and a computer version. If you don’t use AI tools, use the AI-written code from this lesson instead.",
+        intro:"You can do tasks 1 and 3 in the Data Lab. Task 2 has one version for a phone and one for a computer. If you don’t use AI tools, use the AI-written code from this lesson instead.",
         tasks:[
           {
             t:"Test AI-written base R in the Data Lab",
             how:[
-              "Open the Data Lab’s **Compare groups** challenge (mean score for each group) and copy its task text",
-              "Paste the task into an AI assistant you’re allowed to use, adding: “base R only, the data frame is d with columns id, group, age, hours, score, answer”. Share no personal data",
-              "Before running it, write one line per line of code saying what it does. Mark anything you can’t explain and look it up",
-              "Make a known case in the editor, such as `test <- data.frame(group = c(\"A\", \"A\", \"B\"), score = c(50, 70, 90))` (A’s mean is 60, B’s is 90). Run the AI’s code on it, with `d <- test` in place of its read.csv() line",
-              "Then put the read.csv() line back, run it on survey.csv and press **Check**: the lab tests it again on a second, hidden file. Note anything you had to fix"
+              "Open the Data Lab’s **Compare groups** challenge (mean score for each group) and copy its task text.",
+              "Paste the task into an AI assistant you’re allowed to use, adding: “base R only, the data frame is d with columns id, group, age, hours, score, answer”. Share no personal data.",
+              "Before running it, write one line per line of code saying what it does. Mark anything you can’t explain and look it up.",
+              "Make a known case in the editor, such as `test <- data.frame(group = c(\"A\", \"A\", \"B\"), score = c(50, 70, 90))` (A’s mean is 60, B’s is 90). Run the AI’s code on it, with `d <- test` in place of its read.csv() line.",
+              "Then put the read.csv() line back, run it on survey.csv and press **Check**: the lab tests it again on a second, hidden file. Note anything you had to fix."
             ]
           },
           {
             t:"Check an AI-made chart and test (part needs a computer)",
             how:[
-              "Ask an assistant for “a ggplot2 bar chart of mean score by group” and “a test of whether groups A and B differ in score” for survey.csv",
-              "Run the chart code. Check what each bar shows (compare with `tapply(survey$score, survey$group, mean)`), where the axis starts, and whether the colors are color-blind-safe",
-              "Read the test code: which test is it, and does it fit 12 different people in two groups? (A paired test would not.) Check how the assistant describes the p-value against this lesson’s table",
+              "Ask an assistant for “a ggplot2 bar chart of mean score by group” and “a test of whether groups A and B differ in score” for survey.csv.",
+              "Run the chart code. Check what each bar shows (compare with `tapply(survey$score, survey$group, mean)`), where the axis starts, and whether the colors are color-blind-safe.",
+              "Read the test code: which test is it, and does it fit 12 different people in two groups? (A paired test would not.) Check how the assistant describes the p-value against this lesson’s table.",
               "On a phone instead: in the R scratchpad, keep only the `survey` lines (delete the `NA` line from Your turn 2), then run `barplot(tapply(survey$score, survey$group, sum))` and `barplot(tapply(survey$score, survey$group, mean), ylim = c(0, 100))`, and explain the difference in one sentence."
             ]
           },
           {
             t:"Start an AI log and write a disclosure",
             how:[
-              "Make a note or text file called AI-log in your project folder or notes app",
-              "For task 1 or 2, record the date, the tool and the model name it shows, your prompt, and what came back. Also record how you tested it, what you fixed, and the R version (`R.version.string` in the Data Lab)",
-              "Write one disclosure sentence you could put in a report: what the AI did, and how you checked it"
+              "Make a note or text file called AI-log in your project folder or notes app.",
+              "For task 1 or 2, record the date, the tool and the model name it shows, your prompt, and what came back. Also record how you tested it, what you fixed, and the R version (`R.version.string` in the Data Lab).",
+              "Write one disclosure sentence you could put in a report: what the AI did, and how you checked it."
             ]
           }
         ],
@@ -3436,7 +3436,7 @@ ICA.addUnit({
           },
           "Conditions in `filter()`: `==` equals (one `=` is an error dplyr detects), `!=` not equal, `>`, `>=`, `<`, `<=`; a comma or `&` means and; `|` means or; `%in%` means “is one of”. A common mistake is `x == \"a\" | \"b\"`, which doesn’t compare x with \"b\"; write `x %in% c(\"a\", \"b\")`.",
           "`select()` accepts names, ranges (`age:score`), minus signs (`-answer`) and helpers (`starts_with()`, `ends_with()`, `contains()`). `arrange()` sorts smallest first; `desc()` reverses; extra columns break ties. `mutate()` can use a column created earlier in the same call, and reusing a name overwrites that column. For two outcomes use `if_else()`; for several, `case_when()`, whose conditions are checked in order (first TRUE wins).",
-          "Other useful verbs: `distinct()` (unique rows), `rename()`, `relocate()`, `slice_max()` / `slice_min()` (rows with the largest or smallest values) and `count()`.",
+          "Other useful verbs: `distinct()` (unique rows), `rename()`, `relocate()`, `slice_max()` and `slice_min()` (rows with the largest or smallest values) and `count()`.",
           "Every verb returns a **new** data frame and leaves the input unchanged, so `arrange(d, score)` on its own only prints a sorted copy. Store results with `<-`, either under a new name (`older <- filter(d, age >= 30)`) or, once you’re sure, over the old one. In a script, keeping the raw data under its own name and building new objects from it makes every step easy to rerun and check. Because the data is always the first argument, the verbs chain naturally with the pipe: `d |> filter(age >= 30) |> arrange(desc(score))`."
         ],
         pro:[
@@ -3677,7 +3677,7 @@ ICA.addUnit({
               ["`echo: false`", "Show results, hide code"],
               ["`eval: false`", "Show code, don’t run it"],
               ["`include: false`", "Run, show nothing"],
-              ["`message: false` / `warning: false`", "Hide messages / warnings"],
+              ["`message: false`, `warning: false`", "Hide messages or warnings"],
               ["`fig-cap`, `fig-alt`", "Figure caption and alt text"]
             ]
           },
@@ -4196,7 +4196,7 @@ ICA.addUnit({
         {
           t:"Posit Cloud, which runs RStudio in the browser",
           ok:true,
-          why:"Each project can install the tidyverse, and it needs only a browser and account. Check the free plan’s compute-hour limit before relying on it for a whole class."
+          why:"Each project can install the tidyverse, and it needs only a browser and an account. Check the free plan’s compute-hour limit before relying on it for a whole class."
         },
         {t:"The app’s Data Lab", why:"The lab runs base R only; it can’t load dplyr or ggplot2."},
         {
@@ -4281,16 +4281,16 @@ ICA.addUnit({
       q:"Pass is 50 or more and distinction is 80 or more. Which call gives a score of 85 the label \"distinction\"?",
       options:[
         {
-          t:"`case_when(score >= 80 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"resit\")`",
+          t:"`case_when(score >= 80 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"retake\")`",
           ok:true,
           why:"The stricter condition comes first, so 85 stops at `score >= 80`. Conditions are checked top to bottom."
         },
         {
-          t:"`case_when(score >= 50 ~ \"pass\", score >= 80 ~ \"distinction\", .default = \"resit\")`",
+          t:"`case_when(score >= 50 ~ \"pass\", score >= 80 ~ \"distinction\", .default = \"retake\")`",
           why:"85 ≥ 50 is TRUE on the first line, so it gets \"pass\" and never reaches the second line."
         },
         {
-          t:"`case_when(score > 85 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"resit\")`",
+          t:"`case_when(score > 85 ~ \"distinction\", score >= 50 ~ \"pass\", .default = \"retake\")`",
           why:"85 is not **more than** 85, so it falls through to \"pass\". Use `>=`."
         },
         {
@@ -4742,7 +4742,7 @@ ICA.addUnit({
           why:"Reproducibility makes errors findable and fixable; it doesn’t guarantee correctness."
         },
         {t:"A reproducible report is guaranteed to give correct results", why:"Wrong code gives the same wrong answer every time."},
-        {t:"Reproducible means new data will give the same results", why:"That’s closer to replicable. Reproducible means same data + same code = same results."},
+        {t:"Reproducible means new data will give the same results", why:"That’s closer to replicable. Reproducible means that the same data and the same code give the same results."},
         {t:"They need paid software", why:"R, RStudio Desktop and Quarto are free and open source."}
       ]
     },

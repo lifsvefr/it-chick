@@ -331,7 +331,7 @@ ICA.addUnit({
     ]},
     {h:"The Montevideo criteria", body:[
       "**Answer to Your turn 1.** The state must repay it. The loan was taken by the state, not by the people in power in 2015. Governments changed twice, but the state, with its debts and treaties, continued.",
-      "The most quoted legal checklist comes from the **Montevideo Convention on the Rights and Duties of States**. States of the Americas signed it in Montevideo, Uruguay, on 26 December 1933. Its Article 1 says a state “should possess the following qualifications”:",
+      "The most quoted legal checklist comes from the **Montevideo Convention on the Rights and Duties of States**. States of the Americas signed it in Montevideo, Uruguay, on December 26, 1933. Its Article 1 says a state “should possess the following qualifications”:",
       {ol:[
         "**A permanent population.** People who live there long-term. There’s no minimum size: some states have only a few thousand people.",
         "**A defined territory.** Land the state controls. Its borders don’t all have to be agreed. Many states have border disputes and are still states.",
@@ -885,7 +885,7 @@ ICA.addUnit({
     ]},
     {h:"NGOs and the Mine Ban Treaty", body:[
       "Here is one case of NGOs changing the rules between states.",
-      {ex:"In 1992 six NGOs launched the International Campaign to Ban Landmines. Working with a group of supportive governments, it pushed for a treaty outside the usual negotiating forums.\n\nThe Mine Ban Treaty was signed in Ottawa in December 1997. It entered into force on 1 March 1999, after 40 states had ratified it. The campaign and its coordinator, Jody Williams, received the 1997 Nobel Peace Prize.\n\nNot every state has joined. In 2025 five treaty members bordering Russia (Estonia, Finland, Latvia, Lithuania and Poland) gave notice that they would leave. Their withdrawals took effect between December 2025 and February 2026.", label:"Case: NGOs and a treaty"},
+      {ex:"In 1992 six NGOs launched the International Campaign to Ban Landmines. Working with a group of supportive governments, it pushed for a treaty outside the usual negotiating forums.\n\nThe Mine Ban Treaty was signed in Ottawa in December 1997. It entered into force on March 1, 1999, after 40 states had ratified it. The campaign and its coordinator, Jody Williams, received the 1997 Nobel Peace Prize.\n\nNot every state has joined. In 2025 five treaty members bordering Russia (Estonia, Finland, Latvia, Lithuania and Poland) gave notice that they would leave. Their withdrawals took effect between December 2025 and February 2026. Ukraine, which is at war, said in 2025 that it would suspend the treaty, but the other members said the treaty does not allow this.", label:"Case: NGOs and a treaty"},
       {h:"Your turn 2"},
       "The claim: “NGOs can help create international law.” In your notes, write (a) two pieces of evidence for it from the landmines case, and (b) one limit the case also shows. The model answer is at the start of the next part."
     ]},
@@ -930,7 +930,7 @@ ICA.addUnit({
       {t:"Supportive governments join the campaign and negotiate a treaty text", why:"NGOs needed states: only states can make a treaty."},
       {t:"States sign the treaty in Ottawa", why:"December 1997. Signing shows intent to be bound but doesn’t yet make the treaty law."},
       {t:"Forty states ratify, the number the treaty requires", why:"Ratification is each state’s formal consent to be bound, usually after approval at home."},
-      {t:"The treaty enters into force", why:"1 March 1999: from then on it binds the states that have ratified it."}
+      {t:"The treaty enters into force", why:"March 1, 1999: from then on it binds the states that have ratified it."}
     ]},
     {id:"e2u5-l3-x3", after:4, type:"sort", q:"Which kind of actor is each one?", buckets:["IGO","NGO","Multinational corporation","Non-state armed group"], items:[
       {t:"The World Health Organization, whose members are states", b:0, why:"An organization set up by and made of states: an IGO."},
@@ -1320,7 +1320,7 @@ ICA.addUnit({
       "The Second World War followed. In Asia fighting between Japan and China began in 1937; in Europe the war began in 1939. It ended in 1945, after tens of millions of deaths, including the Holocaust and the atomic bombings of Hiroshima and Nagasaki."
     ]},
     {h:"The United Nations, 1945", body:[
-      "The **[[united-nations|United Nations]]** was designed to do better than the League. Its Charter was signed in San Francisco on 26 June 1945 and entered into force on 24 October 1945, with 51 original members. Unlike the League, it gave the most powerful states permanent seats and a veto in the Security Council ({{united-nations}}, Unit 7).",
+      "The **[[united-nations|United Nations]]** was designed to do better than the League. Its Charter was signed in San Francisco on June 26, 1945, and entered into force on 24 October 1945, with 51 original members. Unlike the League, it gave the most powerful states permanent seats and a veto in the Security Council ({{united-nations}}, Unit 7).",
       "The Charter’s opening words speak of “the equal rights of men and women”. Four women signed the Charter. Delegates from Latin America, among them Brazil’s Bertha Lutz, pushed hard for women’s rights to be written in.",
       "As colonies won independence, UN membership rose fast. You can measure that growth with a percentage. **Percentage growth** = (new number − old number) ÷ old number × 100.",
       {ex:"In 1945 the UN had 51 members. In 1955 it had 76.\n\nChange: 76 − 51 = 25\nGrowth: 25 ÷ 51 = 0.49\n0.49 × 100 = 49%\n\nMembership grew by about 49% in ten years.", label:"Worked example: percentage growth", mono:true},
@@ -1451,7 +1451,7 @@ ICA.addUnit({
     ]},
     {h:"How the Cold War ended", body:[
       "**Answer to Your turn 2 (a model).** Gaddis looks at relations between the great powers: the United States and the Soviet Union never fought each other directly in over forty years. Westad looks at the rest of the world, where wars such as those in Korea, Vietnam, Angola and Afghanistan were tied to the rivalry and killed millions. Both can be partly right, because they describe different parts of the world: peace between the superpowers existed alongside war in many other places.",
-      "The Cold War ended surprisingly fast and peacefully. The Soviet leader Mikhail Gorbachev introduced reforms in the late 1980s. In 1989 communist governments across Eastern Europe fell, and on 9 November 1989 the Berlin Wall was opened. Germany reunified in 1990. At the end of 1991 the Soviet Union dissolved into 15 independent states.",
+      "The Cold War ended surprisingly fast and peacefully. The Soviet leader Mikhail Gorbachev introduced reforms in the late 1980s. In 1989 communist governments across Eastern Europe fell, and on November 9, 1989, the Berlin Wall was opened. Germany reunified in 1990. At the end of 1991 the Soviet Union dissolved into 15 independent states.",
       "In Lesson 8 you explained this ending at three levels: Gorbachev’s choices and beliefs, the Soviet economy, and the arms race. Historians still weigh those causes differently.",
       "The break-up of the Soviet Union and of Yugoslavia created many new states. UN membership jumped from 159 in 1990 to 179 by 1992.",
       {ex:"Bipolar: two poles, the United States and the Soviet Union, each leading a bloc. Most other states either joined a bloc, tried to stay non-aligned, or became places where the rivalry was fought by others.", label:"The Cold War in one sentence"}
@@ -1473,7 +1473,7 @@ ICA.addUnit({
       "**Answers to Your turn 3.** A: multipolar, because five states have about equal shares. B: bipolar, because two states are far ahead of the rest and close to each other. C: unipolar, because one state holds more than four times the share of the next.",
       "Which word fits today’s world is a live debate, and this course takes no side. Some scholars argue the United States is still the single leading power. Some see a new bipolar rivalry between the United States and China. Others describe a multipolar world, with India, Russia, the European Union and others as poles. Amitav Acharya suggests a “multiplex” world, like a cinema showing many films at once, in which many kinds of actors and regions shape order.",
       "Much of the disagreement comes from measurement. What counts as power: armies, the size of an economy, technology, alliances, the ability to attract others? A state can lead on one measure and trail on another. So before you weigh a claim about polarity, ask how the author measures power and what evidence they give.",
-      "Other changes since 1991 cut across polarity. [[globalization|Globalization]] tied economies together. The attacks of 11 September 2001 were carried out by al-Qaeda, a non-state group. After the 2008 financial crisis, leaders of the Group of Twenty (G20) economies began meeting regularly. And shared problems such as climate change and pandemics don’t respect any pole. Units 6 to 8 give you the tools to analyze them.",
+      "Other changes since 1991 cut across polarity. [[globalization|Globalization]] tied economies together. The attacks of September 11, 2001, were carried out by al-Qaeda, a non-state group. After the 2008 financial crisis, leaders of the Group of Twenty (G20) economies began meeting regularly. And shared problems such as climate change and pandemics don’t respect any pole. Units 6 to 8 give you the tools to analyze them.",
       {key:"Polarity counts the poles. The count is clear for the Cold War, and debated for today, because it depends on how power is measured."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1503,10 +1503,10 @@ ICA.addUnit({
     {id:"e2u5-l5-x5", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
       {t:"The Congress of Vienna reorganizes Europe after Napoleon", why:"1814–1815."},
       {t:"The League of Nations begins work", why:"1920."},
-      {t:"The UN Charter enters into force with 51 members", why:"24 October 1945."},
+      {t:"The UN Charter enters into force with 51 members", why:"October 24, 1945."},
       {t:"The Bandung Conference meets in Indonesia", why:"April 1955."},
       {t:"The UN adopts its Declaration on decolonization (resolution 1514)", why:"1960."},
-      {t:"The Berlin Wall is opened", why:"9 November 1989."},
+      {t:"The Berlin Wall is opened", why:"November 9, 1989."},
       {t:"The Soviet Union dissolves into 15 states", why:"End of 1991."}
     ]},
     {id:"e2u5-l5-x6", after:2, type:"spot", q:"Ana is checking a classmate’s paragraph. Tap each claim that is **wrong**.", ask:"wrong", parts:[
@@ -1672,7 +1672,7 @@ ICA.addUnit({
       "States differ enormously, from Pacific island states with fewer than 20,000 people to India and China with over a billion each, yet all are legally equal: each has one vote in the UN General Assembly. Size, wealth and military strength shape what a state can do, not whether it is a state."
      ],
      pro:[
-      "The Montevideo Convention on the Rights and Duties of States was signed on 26 December 1933 at the Seventh International Conference of American States. Only states of the Americas are parties, but its Article 1 is widely quoted as reflecting customary international law. Other provisions matter too: Article 3 (existence independent of recognition), Article 6 (recognition is “unconditional and irrevocable”) and Article 8 (“No state has the right to intervene in the internal or external affairs of another”).",
+      "The Montevideo Convention on the Rights and Duties of States was signed on December 26, 1933, at the Seventh International Conference of American States. Only states of the Americas are parties, but its Article 1 is widely quoted as reflecting customary international law. Other provisions matter too: Article 3 (existence independent of recognition), Article 6 (recognition is “unconditional and irrevocable”) and Article 8 (“No state has the right to intervene in the internal or external affairs of another”).",
       "Textbooks phrase the criteria differently. OpenStax’s *Introduction to Political Science* (section 14.2) lists land with boundaries, a government, a population that willingly gives its allegiance, and recognition as an equal among states. That list mixes legal and political ideas; compare it with Montevideo.",
       "Practice has added conditions the convention doesn’t contain. When Yugoslavia and the Soviet Union broke up in 1991, the European Community issued guidelines making recognition depend on commitments to democracy, minority rights and existing borders. And the case of Manchukuo (1932) shows the reverse principle: collective non-recognition of an entity created by force, which later became a widely accepted rule.",
       "Recognition of **states** differs from recognition of **governments**. When a government takes power unconstitutionally, other states may keep recognizing the state while hesitating over the new government, which affects who can sit in the UN, access the state’s money abroad or sign treaties in its name.",
@@ -1759,7 +1759,7 @@ ICA.addUnit({
      builder:[
       {table:[["Actor","Members or owners","What it can do"],["IGO","States","Set standards, host talks, gather data, deploy missions"],["NGO","Private people and groups","Deliver aid, monitor rights, campaign for treaties"],["Multinational corporation","Shareholders","Invest, employ, lobby, move money and goods"],["Non-state armed group","Fighters","Control territory, fight, negotiate peace"],["Cities","Local governments","City diplomacy, climate networks such as C40"]]},
       "IGOs are older than many people think: the Central Commission for Navigation on the Rhine (1815), the International Telegraph Union (1865, today’s ITU) and the Universal Postal Union (1874).",
-      "NGOs can change law. The International Campaign to Ban Landmines, launched by six NGOs in 1992, worked with supportive governments to produce the Mine Ban Treaty, signed in Ottawa in 1997 and in force from 1 March 1999; the campaign and Jody Williams won the 1997 Nobel Peace Prize.",
+      "NGOs can change law. The International Campaign to Ban Landmines, launched by six NGOs in 1992, worked with supportive governments to produce the Mine Ban Treaty, signed in Ottawa in 1997 and in force from March 1, 1999; the campaign and Jody Williams won the 1997 Nobel Peace Prize.",
       "Companies have long shaped world politics; the English East India Company, chartered in 1600, came to rule much of South Asia with its own army.",
       "To analyze any actor, ask four questions: Who are its members or owners? What resources does it have (money, expertise, legitimacy, numbers, the capacity for violence)? To whom is it accountable? And in which arenas does it act: the UN, markets, the media, the battlefield?"
      ],
@@ -1867,12 +1867,12 @@ ICA.addUnit({
      starter:[
       "The **Cold War** was the rivalry between the United States and the Soviet Union, and their allies, from the late 1940s to 1991. It was a contest of political systems (liberal capitalism and communism), fought with alliances, money, propaganda, spies and huge nuclear arsenals.",
       "It was “cold” because the two superpowers never fought each other directly. But it was hot in many places: Korea, Vietnam, Angola, Afghanistan, Central America and elsewhere, where each side backed opposing forces.",
-      "It ended peacefully and fast: communist governments in Eastern Europe fell in 1989, the Berlin Wall was opened on 9 November 1989, Germany reunified in 1990 and the Soviet Union dissolved into 15 states at the end of 1991.",
+      "It ended peacefully and fast: communist governments in Eastern Europe fell in 1989, the Berlin Wall was opened on November 9, 1989, Germany reunified in 1990 and the Soviet Union dissolved into 15 states at the end of 1991.",
       {key:"Two superpowers, two blocs, nuclear fear, and many wars fought by others."}
      ],
      builder:[
       {table:[["Year","Event"],["1947","US aid to Western Europe and containment of Soviet influence take shape"],["1949","NATO founded"],["1950–1953","Korean War"],["1955","Warsaw Pact founded"],["1962","Cuban Missile Crisis"],["1979–1989","Soviet war in Afghanistan"],["1989","Berlin Wall opened; Eastern European revolutions"],["1991","Soviet Union dissolves"]]},
-      "The Cuban Missile Crisis (October 1962) was the closest the superpowers came to nuclear war. A US spy plane photographed missile sites on 14 October; Kennedy announced a naval “quarantine” on 22 October; on 28 October Khrushchev announced the missiles would be removed. The US pledged not to invade Cuba and secretly agreed to remove its Jupiter missiles from Turkey (done in April 1963).",
+      "The Cuban Missile Crisis (October 1962) was the closest the superpowers came to nuclear war. A US spy plane photographed missile sites on October 14; Kennedy announced a naval “quarantine” on October 22; on October 28 Khrushchev announced the missiles would be removed. The US pledged not to invade Cuba and secretly agreed to remove its Jupiter missiles from Turkey (done in April 1963).",
       "The system was **bipolar**. Many states joined a bloc; others, through the Non-Aligned Movement (1961), tried to stay out.",
       "The rivalry also produced arms control: the Partial Test Ban Treaty (1963), the Nuclear Non-Proliferation Treaty (signed 1968, in force 1970), the first Strategic Arms Limitation agreements (1972) and the Intermediate-Range Nuclear Forces Treaty (1987). In the 1970s a period of relaxed tensions, **détente**, included the Helsinki Final Act (1975), whose human rights commitments were later used by dissidents in Eastern Europe."
      ],
@@ -2235,7 +2235,7 @@ ICA.addUnit({
    {id:"e2u5-q40", lesson:"e2u5-l10", level:1, q:"What happened at the Bandung Conference in April 1955?", options:[
      {t:"Asian and African leaders called for cooperation.", ok:true, why:"Correct. Leaders of 29 Asian and African governments called for cooperation, self-determination, an end to racial discrimination and peaceful coexistence. It laid the base for the Non-Aligned Movement."},
      {t:"The superpowers divided Asia between them.", why:"Bandung was a meeting of Asian and African states, many aiming to avoid superpower blocs."},
-     {t:"The UN Charter was signed.", why:"That was in San Francisco on 26 June 1945."},
+     {t:"The UN Charter was signed.", why:"That was in San Francisco on June 26, 1945."},
      {t:"European powers agreed on rules for colonizing Africa.", why:"That was the Berlin Conference of 1884–1885."}]},
    {id:"e2u5-q44", lesson:"e2u5-l10", level:3, q:"Which is a fair criticism of the term “Global South”?", options:[
      {t:"It groups together countries that differ hugely, from very large economies to small island states.", ok:true, why:"Right. The label points to shared histories and positions, but its members differ a great deal, so it is a starting point, not a description of any one country."},

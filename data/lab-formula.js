@@ -28,7 +28,7 @@ window.FLAB = [
         {f:"=B2*18", why:"You typed 18 instead of pointing to `C2`. If tomorrow’s sales are different, this formula won’t notice. Use `C2`."}],
  hints:["Spreadsheets multiply with `*` (an asterisk).", "Price is in `B2`, quantity in `C2`."],
  explain:"`*` multiplies. Order doesn’t matter for multiplying, so `=C2*B2` works too."},
-{id:"fl-order", group:"basics", title:"Brackets first", lesson:"t1u9-l2", order:true,
+{id:"fl-order", group:"basics", title:"Parentheses first", lesson:"t1u9-l2", order:true,
  task:"Hana is booking concert tickets. Each ticket costs the price in `B2` **plus** the booking fee in `B3`. She needs the number of tickets in `B4`. In `B5`, work out what she pays in total.",
  data:[["What","Amount"],["Ticket price",12],["Fee per ticket",1.5],["Tickets",4],["Total to pay",null]],
  fmt:{}, target:"B5", answer:"=(B2+B3)*B4", also:["=B4*(B2+B3)","=B2*B4+B3*B4"],
@@ -140,7 +140,7 @@ window.FLAB = [
  fmt:{B:"date", C:"date"}, target:"D2", fill:"D2:D4", answer:"=C2-B2", also:["=DAYS(C2,B2)"],
  traps:[{f:"=B2-C2", why:"The answer is negative: you subtracted the later date from the earlier one. Use returned − borrowed."}],
  hints:["Dates are numbers underneath, so you can subtract them."],
- explain:"Spreadsheets store a date as a **serial number**: a count of days from a starting date. In Excel, 1 means 1 January 1900; Google Sheets and LibreOffice count from 30 December 1899, which gives the same numbers for every date from March 1900 on. That’s why subtracting two dates gives the number of days between them."},
+ explain:"Spreadsheets store a date as a **serial number**: a count of days from a starting date. In Excel, 1 means January 1, 1900; Google Sheets and LibreOffice count from December 30, 1899, which gives the same numbers for every date from March 1900 on. That’s why subtracting two dates gives the number of days between them."},
 
 /* ---------- Decisions and conditions ---------- */
 {id:"fl-if", group:"logic", title:"IF: pass or try again", lesson:"t1u9-l9", keep:["B4"], intRange:[0,100], vary:["num","none"], extra:[{},{B3:49,B6:51}],

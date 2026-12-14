@@ -12,7 +12,7 @@ ICA.addUnit({
   ],
   read:[
     {book:"dcss", where:"Data Management with SQL for Social Scientists (an “alpha” lesson, still being developed): episodes “What is a relational database?”, “Using DB Browser for SQLite”, “The Select Statement”, “Missing Data”, “Aggregations”, “Creating tables and views” and “Joins”", note:"The lesson’s source is at github.com/datacarpentry/sql-socialsci. It uses a real (simplified) farm survey in DB Browser for SQLite."},
-    {book:"swc", where:"Software Carpentry’s lesson “Databases and SQL” (swcarpentry.github.io/sql-novice-survey): episodes “Selecting Data” to “Data Hygiene”", note:"A stable Carpentries lesson on SQLite, using an invented polar survey database. "}
+    {book:"swc", where:"Software Carpentry’s lesson “Databases and SQL” (swcarpentry.github.io/sql-novice-survey): episodes “Selecting Data” to “Data Hygiene”", note:"A stable Carpentries lesson on SQLite, using an invented polar survey database."}
   ],
   lessons:[
   /* ===================== LESSON 1 · What a database is ===================== */
@@ -121,11 +121,11 @@ ICA.addUnit({
       ["plots.size_m2","An ordinary measurement column","It describes the plot; nothing points at it and it isn’t a key."]
     ]},
     {id:"t3u9-l1-x6", after:4, type:"mcq", q:"Which of these jobs suit a database better than a single spreadsheet? Choose all that apply.", options:[
-      {t:"A clinic’s appointments, used by several staff and an online booking page at the same time", ok:true, why:"Many people and programs writing at the same time, with rules that must hold (no double bookings): a database’s strength."},
+      {t:"A clinic’s appointments, used by several staff and an online booking page at the same time", ok:true, why:"Many people and programs write at the same time, and rules must hold (no double bookings). That is what a database does best."},
       {t:"Ten years of sensor readings: about 30 million rows", ok:true, why:"Far beyond a spreadsheet’s row limit (Excel stops at 1,048,576 rows per sheet)."},
       {t:"A club’s members, payments and events, which all refer to each other", ok:true, why:"Several linked kinds of thing is exactly what related tables and keys are for."},
       {t:"A one-off list of 20 party guests", why:"Small, simple and kept by one person: a spreadsheet (or a piece of paper) is the better tool."},
-      {t:"A quick chart of this month’s spending", why:"A spreadsheet does this in a minute. A database would be more work for no gain."}
+      {t:"A quick chart of this month’s spending", why:"A spreadsheet does this quickly. A database would be more work for no gain."}
     ]},
     {id:"t3u9-l1-x5", after:5, type:"mcq", q:"Why can SQLite run inside a phone app, while PostgreSQL usually runs on a separate server?", options:[
       {t:"SQLite is a library that keeps everything in one file", ok:true, why:"Right. It runs inside the app, with no server program. That design is what lets it ship inside phones, browsers and desktop apps."},
@@ -138,7 +138,7 @@ ICA.addUnit({
    apply:{intro:" The Data Lab works in any current browser.", tasks:[
      {t:"Map the garden’s keys", how:["Open the **SQL scratchpad** in the Data Lab and run `SELECT * FROM members;`, `SELECT * FROM plots;` and `SELECT * FROM harvests;` one at a time.","For each table, write down its primary key, and any column that points at another table (a foreign key).","Follow two harvests by hand, like harvest 9 in Your turn 2: harvest 2 and harvest 7. Who picked each one, and on which bed?"], write:"My keys, and the two harvests I followed…"},
      {t:"Design linked tables for something you know", how:["Pick a real situation: a book club’s loans, a family’s recipes and their ingredients, a sports team’s matches, a small store’s orders.","On paper or in a notes app, write each table’s name and its columns. Give every table an `id` column.","Draw an arrow from each foreign key to the primary key it points at.","Check: is any fact (a name, an address, a price) written in more than one place? If so, move it into a table of its own and point at it."], write:"My tables, their columns and their keys…"}
-   ], proof:"Primary keys members.id, plots.id and harvests.id. Foreign keys members.plot_id → plots.id and harvests.member_id → members.id. Harvest 2 was Ama’s (member 1, plot 1, North bed). Harvest 7 was Eitan’s (member 5), who has no plot, so it has no bed. Also a sketch of your own linked tables with their keys."},
+   ], proof:"Primary keys members.id, plots.id and harvests.id. Foreign keys: members.plot_id points to plots.id, and harvests.member_id points to members.id. Harvest 2 was Ama’s (member 1, plot 1, North bed). Harvest 7 was Eitan’s (member 5), who has no plot, so it has no bed. Also a sketch of your own linked tables with their keys."},
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “What is a relational database?”", note:"Tables, data types (including SQLite’s short list), primary and foreign keys, and NULL."}]
   },
   /* ===================== LESSON 2 · SELECT and WHERE ===================== */
@@ -243,10 +243,10 @@ ICA.addUnit({
       {t:"`SELECT name FROM members WHERE joined > 2021;`", why:"`>` keeps the later years (2023, 2024, 2025). The question asks for earlier ones."}
     ]},
     {id:"t3u9-l2-x3", after:2, type:"spot", q:"This query should list the members on plot 3, but it fails. Tap the mistakes.", ask:"is a mistake", mono:true, parts:[
-      {t:"SELECT name,", flag:false, why:"Fine: the first column, followed by a comma before the next one."}," ",
-      {t:"joined,", flag:true, why:"A comma right before FROM. SQLite reports a syntax error near FROM. Remove the last comma."}," FROM ",
+      {t:"SELECT name,", flag:false, why:"This part is fine: the first column, followed by a comma before the next one."}," ",
+      {t:"joined,", flag:true, why:"This is a mistake: there is a comma right before FROM. SQLite reports a syntax error near FROM. Remove the last comma."}," FROM ",
       {t:"member", flag:true, why:"The table is called `members`. SQLite would say “no such table: member”."}," WHERE ",
-      {t:"plot_id = 3", flag:false, why:"Fine: a number needs no quotes."},";"
+      {t:"plot_id = 3", flag:false, why:"This part is fine: a number needs no quotes."},";"
     ]}
    ],
    apply:{intro:"All of this works in the Data Lab on a phone or a computer. Press ▶ **Run** to see any query’s result before you press **Check**. The result shows the first 50 rows with a row count under it. A wide result scrolls sideways inside its box. Every Run starts from a fresh copy of the garden database.", tasks:[
@@ -454,9 +454,9 @@ ICA.addUnit({
     {id:"t3u9-l7-x1", after:0, type:"order", q:"Put the rows of `SELECT name FROM members ORDER BY joined;` in the order they appear. (Ama joined in 2021, Bilal 2024, Chen 2019, Dana 2023, Eitan 2020, Fatou 2025.)", items:[
       {t:"Chen", why:"2019 is the smallest year, and ASC (the default) puts the smallest first."},
       {t:"Eitan", why:"2020 comes next."},
-      {t:"Ama", why:"2021."},
-      {t:"Dana", why:"2023."},
-      {t:"Bilal", why:"2024."},
+      {t:"Ama", why:"Ama’s 2021 comes next."},
+      {t:"Dana", why:"Dana’s 2023 comes next."},
+      {t:"Bilal", why:"Bilal’s 2024 comes next."},
       {t:"Fatou", why:"2025 is the largest, so she is last in ascending order."}
     ]},
     {id:"t3u9-l2-x7", after:1, type:"mcq", q:"In SQLite, `SELECT name, plot_id FROM members ORDER BY plot_id;` puts Eitan (whose plot_id is NULL) where?", options:[
@@ -484,7 +484,7 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l2-x8", after:5, type:"explain", q:"Explain why `SELECT crop, kg FROM harvests ORDER BY kg DESC LIMIT 3;` returns the three heaviest harvests, and why `LIMIT` has to come after `ORDER BY`.", hint:"The order clauses are written in isn’t the order they run in.", model:"The database doesn’t run clauses in the order they’re written. It first finds the table (FROM), keeps rows that pass any WHERE, chooses the columns (SELECT), sorts them (ORDER BY) and only then cuts the result (LIMIT). So `LIMIT 3` keeps the top three of the sorted list: squash 10.5, tomatoes 8 and squash 6.5. Cutting before sorting would just keep three arbitrary rows, because without ORDER BY row order is undefined. That’s why SQL requires LIMIT after ORDER BY.", points:["Gives the running order: FROM, WHERE, SELECT, ORDER BY, LIMIT", "Says LIMIT cuts the already sorted result", "Explains that without sorting, row order is undefined", "Names the three heaviest harvests (or says the top three by weight)"]}
    ],
-   apply:{intro:"", tasks:[
+   apply:{intro:"Both tasks use the Data Lab, on any device.", tasks:[
      {t:"Solve the sorting challenges", how:["In **Labs → Data Lab**, do **ORDER BY: newest members first** and **The three biggest harvests**.","Press ▶ Run before Check, and compare the order of the rows with what you expected."]},
      {t:"Top lists of your own", how:["In the SQL scratchpad, write and run three queries. (a) The two lightest harvests, showing crop and kg. (b) Each bed once, A to Z (use `DISTINCT`). (c) The crop of each harvest from July 2026, heaviest first, with the weight in grams as a second column called grams.","Compare with the proof below.","Then make one mistake on purpose: put `LIMIT` before `ORDER BY`, and read the error."], write:"My three queries and their results…"}
    ], proof:"Two solved challenges. (a) beans 1, kale 1.5; (b) East, North, South; (c) tomatoes 5500, tomatoes 4000, beans 3000."},
@@ -543,7 +543,7 @@ ICA.addUnit({
       "An aggregate is in the wrong place. WHERE looks at single rows **before** the groups exist, so there’s no total for it to test. [[having-sql|HAVING]] is the filter that runs **after** grouping. It is written after GROUP BY:",
       {code:"SELECT crop, SUM(kg)\nFROM harvests\nGROUP BY crop\nHAVING SUM(kg) > 10;", lang:"sql", label:"HAVING filters groups"},
       {code:"crop      SUM(kg)\nsquash    17\ntomatoes  17.5", lang:"txt", label:"Output (2 rows)"},
-      "The running order from Lesson 4 now has two more steps: **FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY → LIMIT**. You can use both filters in one query. Which crops had at least two harvests heavier than 3 kg?",
+      "The running order from Lesson 4 now has two more steps: FROM, WHERE, **GROUP BY**, **HAVING**, SELECT, ORDER BY and LIMIT. You can use both filters in one query. Which crops had at least two harvests heavier than 3 kg?",
       {code:"SELECT crop, COUNT(*) AS big\nFROM harvests\nWHERE kg > 3\nGROUP BY crop\nHAVING COUNT(*) >= 2;", lang:"sql", label:"WHERE and HAVING together"},
       {code:"crop      big\nsquash    2\ntomatoes  3", lang:"txt", label:"Output (2 rows)"},
       "WHERE first drops the light harvests. GROUP BY puts the rest into piles. HAVING keeps the piles of 2 or more.",
@@ -707,7 +707,7 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l8-x3", after:4, type:"explain", q:"Ana runs `SELECT AVG(score) FROM survey;` on 50 answers. 10 people left the score blank, stored as NULL, and the result is 72. Write one or two sentences that report this result honestly, and explain why the number of rows matters.", model:"“The average score was 72, based on the 40 people who answered the question (10 of 50 left it blank).” AVG skips NULLs, so the average describes only the 40 answers that exist. If the 10 who skipped are different in some way, the average could be misleading, so a reader needs the denominator to judge it.", points:["Gives the average with its denominator (40 answers, or 40 of 50)", "Says AVG skips the NULLs", "Mentions that the missing answers could make the average misleading, or that readers need the count to judge it"]}
    ],
-   apply:{intro:"", tasks:[
+   apply:{intro:"Both tasks use the Data Lab, on any device.", tasks:[
      {t:"Solve the NULL challenge", how:["In **Labs → Data Lab**, do **NULL: members without a plot**.","Before you press Check, try `= NULL` once and press ▶ Run, so you see the empty result for yourself."]},
      {t:"Count with and without the missing value", how:["In the SQL scratchpad, write a query that shows, in one row: the number of members, the number with a plot, and the number without one. Hint: `COUNT(*)`, `COUNT(plot_id)`, and `COUNT(*) - COUNT(plot_id)`.","Write a query that lists every member’s name with their plot number, showing 0 instead of NULL. Use `COALESCE`.","Write one sentence that reports the share of members with a plot, with its denominator."], write:"My queries, their results and my sentence…"}
    ], proof:"The challenge solved. One row: 6, 5, 1. The COALESCE query shows Eitan with 0. A sentence such as “5 of the 6 members (83%) have a plot.”"},
@@ -801,7 +801,7 @@ ICA.addUnit({
     {id:"t3u9-l4-x5", after:3, type:"spot", q:"SQLite refuses this query with “ambiguous column name”. Tap the part that causes it.", ask:"causes the error", mono:true, parts:["SELECT ",
       {t:"name", flag:false, why:"Only members has a name column, so this is clear (writing m.name would still be clearer)."},", ",
       {t:"crop", flag:false, why:"Only harvests has crop, so SQLite knows which table you mean."}," FROM ",
-      {t:"harvests", flag:false, why:"A valid table name."}," JOIN members ON ",
+      {t:"harvests", flag:false, why:"This part is fine: harvests is a valid table name."}," JOIN members ON ",
       {t:"member_id", flag:false, why:"Only harvests has member_id, so this is clear."}," = ",
       {t:"id", flag:true, why:"Both tables have an id column, so SQLite can’t tell which you mean. Write members.id."},";"
     ]}
@@ -900,14 +900,14 @@ ICA.addUnit({
       ["A comma with no ON or WHERE","Every row paired with every row","The Cartesian product: 6 × 10 = 60 rows for members and harvests."],
       ["FULL OUTER JOIN … ON","Matches, plus unmatched rows from both sides","It’s a left join and a right join together (in SQLite since 3.39.0)."]
     ]},
-    {id:"t3u9-l4-x4", after:2, type:"mcq", q:"Kenji joins harvests → members → plots with two inner joins and totals kg by bed: South 21, North 9, East 5.5. That’s 35.5 kg, but the garden harvested 46 kg. What happened?", options:[
+    {id:"t3u9-l4-x4", after:2, type:"mcq", q:"Kenji joins harvests to members, and members to plots, with two inner joins and totals kg by bed: South 21, North 9, East 5.5. That’s 35.5 kg, but the garden harvested 46 kg. What happened?", options:[
       {t:"Eitan has no plot, so the inner join to plots dropped his 10.5 kg", ok:true, why:"Right. A LEFT JOIN to plots keeps his harvest, in a group whose bed is NULL."},
       {t:"SUM ignores decimals", why:"SUM adds decimals correctly; 21 + 9 + 5.5 is exactly 35.5."},
       {t:"GROUP BY loses one row from each bed", why:"Grouping never loses rows; every row belongs to some group. The rows were lost earlier, at the join."},
       {t:"The harvests table has duplicate rows", why:"Duplicates would make the total bigger, not smaller."}
     ]},
-    {id:"t3u9-l4-x8", after:2, type:"explain", q:"Totaling the garden’s harvests by bed with two inner joins (harvests → members → plots) gives 35.5 kg, but the garden harvested 46 kg in all. Explain where the missing 10.5 kg went, and how to fix it.", model:"An inner join keeps only rows that find a match. Eitan’s 10.5 kg of squash joins to members fine, but his `plot_id` is NULL, so the second join to plots finds no matching plot and drops the row. Making that join a LEFT JOIN keeps every row from the left side and fills the plot columns with NULL, so a fourth row appears: bed NULL, 10.5 kg. The general habit: compare totals and row counts before and after each join, so lost or doubled rows are a decision, not an accident.", points:["Says an inner join drops rows with no match", "Identifies Eitan’s harvest and his NULL `plot_id` as the cause", "Says a LEFT JOIN keeps the row, with NULL for the bed", "Recommends checking totals or row counts after each join"]},
-    {id:"t3u9-l4-x7", after:3, type:"mcq", q:"Joining plots → members → harvests and running `SUM(p.size_m2)` gives 56 m², but the plots cover 33 m². Why?", options:[
+    {id:"t3u9-l4-x8", after:2, type:"explain", q:"Totaling the garden’s harvests by bed with two inner joins (harvests to members, then members to plots) gives 35.5 kg, but the garden harvested 46 kg in all. Explain where the missing 10.5 kg went, and how to fix it.", model:"An inner join keeps only rows that find a match. Eitan’s 10.5 kg of squash joins to members fine, but his `plot_id` is NULL, so the second join to plots finds no matching plot and drops the row. Making that join a LEFT JOIN keeps every row from the left side and fills the plot columns with NULL, so a fourth row appears: bed NULL, 10.5 kg. The general habit: compare totals and row counts before and after each join, so lost or doubled rows are a decision, not an accident.", points:["Says an inner join drops rows with no match", "Identifies Eitan’s harvest and his NULL `plot_id` as the cause", "Says a LEFT JOIN keeps the row, with NULL for the bed", "Recommends checking totals or row counts after each join"]},
+    {id:"t3u9-l4-x7", after:3, type:"mcq", q:"Joining plots to members, and members to harvests, and then running `SUM(p.size_m2)` gives 56 m², but the plots cover 33 m². Why?", options:[
       {t:"Each plot row is repeated once per harvest", ok:true, why:"Right: fan-out. Each plot’s size is added several times. Total plot area from the plots table on its own, or summarize harvests first and join afterward."},
       {t:"The join dropped some plots", why:"Dropping plots would make the total smaller than 33, not bigger."},
       {t:"SQLite rounds REAL numbers up when it adds them", why:"No rounding happens; the extra area comes from repeated rows."},
@@ -1112,10 +1112,10 @@ ICA.addUnit({
    try:[
     {id:"t3u9-l5-x2", after:3, type:"sort", q:"Good table design, or a problem?", buckets:["Good design","A problem"], items:[
       {t:"A harvests table that stores member_id rather than the member’s name", b:0, why:"The name is stored once, in members; harvests just point at it."},
-      {t:"A crop column holding “beans, kale”", b:1, why:"Not atomic: two values in one cell. Use one row per crop."},
-      {t:"The member’s joining year copied onto every harvest row", b:1, why:"Redundant: it belongs in members, stored once."},
+      {t:"A crop column holding “beans, kale”", b:1, why:"This isn’t atomic: there are two values in one cell. Use one row per crop."},
+      {t:"The member’s joining year copied onto every harvest row", b:1, why:"This is redundant: the joining year belongs in members, stored once."},
       {t:"A weight column with values like “2.5 kg”", b:1, why:"The unit turns numbers into text. Name the column kg and store just the number."},
-      {t:"An attendance table with member_id and workday_id as a two-part key", b:0, why:"The standard way to store a many-to-many link."},
+      {t:"An attendance table with member_id and workday_id as a two-part key", b:0, why:"This is the standard way to store a many-to-many link."},
       {t:"A bed column in members as well as in plots", b:1, why:"The bed belongs to the plot (third normal form). Two copies can disagree."}
     ]},
     {id:"t3u9-l1-x4", after:0, type:"spot", q:"A member logs this harvest row in the old one-big-sheet design. Which cells break the rule “one plain value per cell”?", ask:"breaks the rule", mono:true, parts:[
@@ -1141,7 +1141,7 @@ ICA.addUnit({
       {v:1, tol:0, why:"The view returns all joined rows, not only the new one."}
     ]}
    ],
-   apply:{intro:"", tasks:[
+   apply:{intro:"Plan the tables on paper or in a notes app, then test them in the SQL scratchpad.", tasks:[
      {t:"Design and test a linking table", how:["Pick a many-to-many situation you know: books and borrowers, recipes and ingredients, students and courses, players and matches.","Write CREATE TABLE statements for the two main tables (each with `id INTEGER PRIMARY KEY`) and for the linking table, with a two-column primary key. Use `NOT NULL` for any column that must have a value.","Insert at least three rows in each table, and write one query with two joins that shows the pairs as names.","Test the rules one at a time, because a Run stops at the first error. Add an INSERT with a pair that is already there, run it, read the error, and delete that line. Then do the same with a row that leaves a NOT NULL column empty."], write:"My CREATE TABLE statements, my join and the two error messages…"}
    ], proof:"Three tables with keys, a join that shows readable pairs, and the two errors: “UNIQUE constraint failed: …” for the duplicate pair and “NOT NULL constraint failed: …” for the empty required column."},
    read:[{book:"swc", where:"Databases and SQL → “Data Hygiene”", note:"The four rules of good table design used in this lesson."},{book:"dcss", where:"Data Management with SQL for Social Scientists → “Creating tables and views”"}]
@@ -1159,11 +1159,11 @@ ICA.addUnit({
       {lead:"Each database system adds to SQL and bends a few rules. This is its dialect."},
       "Only the optional Python task **needs a computer**.",
       "The core you’ve learned (SELECT, WHERE, GROUP BY, JOIN) works everywhere. Each system’s version of the details is its [[sql-dialect|dialect]]. Lesson 1 named the common systems: PostgreSQL, MySQL, Microsoft SQL Server and SQLite. These are the differences that surprise people most. The SQLite and PostgreSQL columns were tested for this unit (SQLite 3.54 in the Data Lab, PostgreSQL 16). The last column describes MySQL and SQL Server with their usual settings; we couldn’t test those two.",
-      {table:[["Task","SQLite","PostgreSQL","MySQL / SQL Server"],["First 3 rows","LIMIT 3","LIMIT 3, or FETCH FIRST 3 ROWS ONLY","MySQL: LIMIT 3. SQL Server: SELECT TOP 3"],["Is 'Beans' = 'beans'?","No","No","Usually yes (it depends on settings)"],["LIKE and capitals","Ignores case (English letters only)","Case-sensitive; ILIKE ignores case","Depends on settings"],["\"double quotes\"","Text, if no column has that name","Always a name","MySQL: text. SQL Server: a name"]]}
+      {table:[["Task","SQLite","PostgreSQL","MySQL and SQL Server"],["First 3 rows","LIMIT 3","LIMIT 3, or FETCH FIRST 3 ROWS ONLY","MySQL: LIMIT 3. SQL Server: SELECT TOP 3"],["Is 'Beans' = 'beans'?","No","No","Usually yes (it depends on settings)"],["LIKE and capitals","Ignores case (English letters only)","Case-sensitive; ILIKE ignores case","Depends on settings"],["\"double quotes\"","Text, if no column has that name","Always a name","MySQL: text. SQL Server: a name"]]}
     ]},
     {h:"More differences, and one to try", body:[
       "Four more differences, about missing values, groups and types:",
-      {table:[["Task","SQLite","PostgreSQL","MySQL / SQL Server"],["NULLs, sorting ascending","First","Last","First"],["Alias used in HAVING","Allowed","Error","MySQL allows it; SQL Server doesn’t"],["Column not in GROUP BY","Allowed (value from one row)","Error","Error"],["Wrong type, such as text in an INTEGER column","Stored anyway (unless STRICT)","Error","Usually an error"]]},
+      {table:[["Task","SQLite","PostgreSQL","MySQL and SQL Server"],["NULLs, sorting ascending","First","Last","First"],["Alias used in HAVING","Allowed","Error","MySQL allows it; SQL Server doesn’t"],["Column not in GROUP BY","Allowed (value from one row)","Error","Error"],["Wrong type, such as text in an INTEGER column","Stored anyway (unless STRICT)","Error","Usually an error"]]},
       "You met most of these rows already. Double quotes were in Lesson 3 and NULL sorting in Lesson 4. The GROUP BY rule and HAVING aliases were in Lesson 5, and STRICT in Lesson 9.",
       {h:"Your turn 1"},
       "A query copied from a SQL Server forum uses `TOP`. In the SQL scratchpad, type it and run it:",
@@ -1378,7 +1378,7 @@ ICA.addUnit({
      ],
      pro:[
       "**NULL in filters.** Comparisons with NULL give NULL, and WHERE keeps only true rows. So `plot_id != 3` and `plot_id NOT IN (1, 2)` both drop rows whose plot_id is NULL. Add `OR plot_id IS NULL` when those rows belong in the answer.",
-      "**NULL in sorting.** SQLite sorts NULL as smaller than every value (first in ASC, last in DESC); PostgreSQL does the opposite. Both accept `NULLS FIRST` / `NULLS LAST`.",
+      "**NULL in sorting.** SQLite sorts NULL as smaller than every value (first in ASC, last in DESC); PostgreSQL does the opposite. Both accept `NULLS FIRST` and `NULLS LAST`.",
       "**LIKE in detail.** SQLite’s LIKE folds case only for ASCII letters (`'æ' LIKE 'Æ'` is false) unless built with ICU; `PRAGMA case_sensitive_like` makes it case-sensitive; `GLOB` is a case-sensitive alternative with Unix-style wildcards. PostgreSQL’s LIKE is case-sensitive and adds `ILIKE`.",
       "**Row-limiting dialects.** `LIMIT n` (SQLite, PostgreSQL, MySQL); `SELECT TOP n` (SQL Server); `FETCH FIRST n ROWS ONLY` (the SQL standard; PostgreSQL yes, SQLite no).",
       "**Collations.** Whether text comparison ignores case depends on the collation. SQLite’s default (BINARY) is exact; `COLLATE NOCASE` ignores case for ASCII letters, per column or per comparison. MySQL and SQL Server usually default to case-insensitive collations.",
@@ -1429,7 +1429,7 @@ ICA.addUnit({
       "**Table prefixes and aliases.** `m.name` and `h.kg` say which table a column comes from; `FROM harvests AS h` sets the alias. Prefixes are required when both tables share a name (both have `id`), or SQLite reports “ambiguous column name”.",
       "**Check row counts.** Harvests joined to members should have as many rows as harvests. A wrong ON (say `harvests.id = members.id`) runs without error but pairs unrelated rows.",
       "**LEFT JOIN details.** Table order matters: the left table is kept whole. `WHERE right.id IS NULL` keeps only the unmatched rows. A condition on the right table in WHERE removes the NULL rows again; put it in ON if unmatched rows should stay.",
-      "**Several joins.** harvests → members → plots needs two joins. An inner join at any step can drop rows (a member with no plot), so compare totals with the unjoined table: on the garden data, bed totals from inner joins add up to 35.5 kg, against 46 kg harvested, because Eitan’s 10.5 kg has no bed.",
+      "**Several joins.** Going from harvests to members to plots needs two joins. An inner join at any step can drop rows (a member with no plot), so compare totals with the unjoined table: on the garden data, bed totals from inner joins add up to 35.5 kg, against 46 kg harvested, because Eitan’s 10.5 kg has no bed.",
       "**Join, then group.** Group by the key as well as the label (`GROUP BY m.id, m.name`) so two people with the same name stay separate."
      ],
      pro:[
@@ -1538,7 +1538,7 @@ ICA.addUnit({
      {t:"The sheet will soon pass the spreadsheet limit of a million rows", why:"A book club is nowhere near the limit; the problem is consistency, not size."},
      {t:"Names can’t be sorted in a spreadsheet", why:"They can. Sorting isn’t the issue."}]},
    {id:"t3u9-q04", lesson:"t3u9-l1", level:3, q:"Lucía designs a database for her café: a customers table (id, name, email) and an orders table. How should each order record which customer placed it?", options:[
-     {t:"An orders.customer_id column holding the customer’s id", ok:true, why:"A foreign key on the “many” side (orders) pointing at the primary key of customers."},
+     {t:"An orders.customer_id column holding the customer’s id", ok:true, why:"This is a foreign key on the “many” side (orders), pointing at the primary key of customers."},
      {t:"Copy the customer’s name and email into every order", why:"That repeats facts. If an email changes, old orders would show the old one, or need fixing one by one."},
      {t:"A customers.order_id column", why:"A customer can place many orders, and one column can’t hold many ids. The link goes on the orders side."},
      {t:"Give the order the same id as the customer", why:"Then each customer could only ever have one order, and ids would collide."}]},
@@ -1684,7 +1684,7 @@ ICA.addUnit({
      {t:"Use LEFT JOIN instead", why:"The join type doesn’t change which id you mean."},
      {t:"Remove the ON condition", why:"Then every row would pair with every row."}]},
    {id:"t3u9-q32", lesson:"t3u9-l9", level:3, q:"Priya joins orders (one row per order, with a delivery fee) to order_items (one row per item) and sums the delivery fees. The total is far higher than the fees really charged. Why?", options:[
-     {t:"Each order’s fee is repeated once per item", ok:true, why:"So it’s added several times: fan-out. Sum fees from the orders table on its own, or summarize items first and join afterwards."},
+     {t:"Each order’s fee is repeated once per item", ok:true, why:"So each fee is added several times. This is called fan-out. Sum fees from the orders table on its own, or summarize items first and join afterwards."},
      {t:"SUM doesn’t work after a join", why:"SUM works; it adds the repeated rows the join produced."},
      {t:"The join dropped some orders that had no items", why:"Dropping rows would make the total smaller, not larger."},
      {t:"Fees must be stored as text", why:"Text would make sums wrong in other ways; numbers are right. The repetition is the problem."}]},
@@ -1706,7 +1706,7 @@ ICA.addUnit({
    {id:"t3u9-q36", lesson:"t3u9-l4", level:2, q:"A query joining 6 members and 10 harvests returns 60 rows. What’s the most likely mistake?", options:[
      {t:"The ON condition is missing", ok:true, why:"Every member was paired with every harvest: 6 × 10 = 60. The right join returns 10 rows."},
      {t:"A LEFT JOIN was used instead of an inner join", why:"A left join from harvests would still return 10 rows here."},
-     {t:"The tables have duplicate rows", why:"The numbers 6 × 10 point to every-pairing, not duplicates."},
+     {t:"The tables have duplicate rows", why:"The numbers 6 × 10 point to every possible pairing, not to duplicates."},
      {t:"LIMIT was left out", why:"LIMIT would hide the problem, not fix it."}]},
 
    /* ---------- Lesson 5 ---------- */
@@ -1726,14 +1726,14 @@ ICA.addUnit({
      {t:"Delete apostrophes from names before searching", why:"That corrupts real names and doesn’t stop other crafted input."},
      {t:"Switch to double quotes in the SQL", why:"Then names with double quotes would break it instead, and the injection hole remains."}]},
    {id:"t3u9-q40", lesson:"t3u9-l10", level:1, q:"Which column breaks the rule that values should be atomic?", options:[
-     {t:"phones, holding “555-0101, 555-0199”", ok:true, why:"Two values in one cell. Use a separate phone-numbers table, one row per number."},
-     {t:"joined, holding 2021", why:"One value in one cell."},
-     {t:"kg, holding 2.5", why:"One number, with the unit in the column name: good design."},
-     {t:"member_id, holding 3", why:"A single foreign-key value."}]},
+     {t:"phones, holding “555-0101, 555-0199”", ok:true, why:"This cell holds two values. Use a separate phone-numbers table, one row per number."},
+     {t:"joined, holding 2021", why:"This is one value in one cell, so it follows the rule."},
+     {t:"kg, holding 2.5", why:"This is one number, with the unit in the column name. That is good design."},
+     {t:"member_id, holding 3", why:"This is a single foreign-key value, so it follows the rule."}]},
    {id:"t3u9-q41", lesson:"t3u9-l10", level:2, q:"A school database has students and courses. Each student takes many courses and each course has many students. How should enrollment be stored?", options:[
      {t:"A linking table of student_id and course_id pairs", ok:true, why:"For example enrollments(student_id, course_id), with both columns as its primary key. Many-to-many links need their own table; the two-part key prevents duplicate enrollments."},
      {t:"A course_id column in students", why:"One column can hold only one course per student."},
-     {t:"A list of student names in one cell of the courses table", why:"Not atomic, and names repeat across tables."},
+     {t:"A list of student names in one cell of the courses table", why:"This isn’t atomic, and the names would repeat across tables."},
      {t:"A separate table for each course", why:"Tables per course multiply with every new course, and every query has to change."}]},
    {id:"t3u9-q42", lesson:"t3u9-l11", level:3, q:"Lucía copies `SELECT TOP 5 name FROM customers;` from a forum and SQLite says there’s a syntax error. What should she write?", options:[
      {t:"`SELECT name FROM customers ORDER BY … LIMIT 5;`", ok:true, why:"TOP is SQL Server’s dialect; SQLite uses LIMIT, and needs ORDER BY for “top” to mean anything."},

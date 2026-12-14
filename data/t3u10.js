@@ -372,7 +372,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l2-x6", after:4, type:"mcq", q:"Hana reads that a city has 1.4 million people in one source and 4.1 million in another, both for the same year. What should she check first?", options:[
       {t:"Whether both figures cover the same area.", ok:true, why:"Right. One may be the municipality and the other the metropolitan area. Different area definitions are the most common reason city populations differ, and the gap is far too big for rounding."},
-      {t:"Which source is newer, and use that one.", why:"Both are for the same year, and no city triples in size in a year. The definitions differ."},
+      {t:"Which source is newer, and use that one.", why:"Both are for the same year, and no city grows to almost three times its size in one year. The definitions differ."},
       {t:"Average the two figures.", why:"Averaging two different definitions gives a number that describes nothing."},
       {t:"Whichever has more decimal places, since it’s more precise.", why:"Decimal places show how a number is displayed, not whether it measures what you need."}
     ]},
@@ -432,7 +432,7 @@ ICA.addUnit({
         "**Versions.** A dataset may have version numbers, or only a “last updated” date. Next month, the same link may give different numbers. So note the **version** or the **date you downloaded** the data.",
         "**Breaks in a series.** When a producer changes its method or definition, the numbers can jump. This jump comes from the method, not from the world. It is called a **[[break-in-series|break in the series]]**, and producers flag it in the notes."
       ]},
-      {ex:"Invented yearly rate, %:  2018 5.1  2019 5.3  2020 5.2\n                         2021 6.4  2022 6.5\nNote: new survey method from 2021.\n\n2020 → 2021: +1.2 points, but this crosses the break.\n2021 → 2022: +0.1 points, same method: a fair comparison.", label:"Worked example: a jump that isn’t real", mono:true},
+      {ex:"Invented yearly rate, %:  2018 5.1  2019 5.3  2020 5.2\n                         2021 6.4  2022 6.5\nNote: new survey method from 2021.\n\n2020 to 2021: +1.2 points, but this crosses the break.\n2021 to 2022: +0.1 points, same method: a fair comparison.", label:"Worked example: a jump that isn’t real", mono:true},
       "Don’t draw one trend line straight across a break, and don’t report the jump as a real change. Compare only years measured the same way, or use a series the producer has recalculated with the new method for every year.",
       {tip:"Write the version or download date next to every number you save, for example “downloaded 2026-03-03”. Lesson 6 puts it into your citation."},
       {lab:"dl-r-missing", t:"Challenge: A missing code and a break in a series. Turn −99 into NA, find where the method changed, and take a fair mean"}
@@ -588,7 +588,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l3-x2", after:4, type:"sort", q:"Is each use **allowed** or **not allowed** under the license named?", buckets:["Allowed","Not allowed"], items:[
       {t:"Selling an app that uses CC BY 4.0 data, with proper credit", b:0, why:"CC BY allows business use as long as you give credit."},
-      {t:"Using CC BY-NC data in a paid consultancy report for a company", b:1, why:"A paid report for a business is mainly commercial, which NC forbids."},
+      {t:"Using CC BY-NC data in a paid consulting report for a company", b:1, why:"A paid report for a business is mainly commercial, which NC forbids."},
       {t:"Publishing an improved copy of an ODbL database under CC BY only", b:1, why:"The ODbL’s share-alike condition requires changed databases you share publicly to stay under the ODbL or a compatible license. CC BY has no share-alike, so it isn’t one."},
       {t:"Printing a poster map made from ODbL data, with a notice that it uses that database under the ODbL", b:0, why:"A map image is a produced work. It needs the notice but doesn’t have to be under the ODbL itself."},
       {t:"Putting CC0 data into a commercial textbook without naming the source", b:0, why:"CC0 sets no conditions. (Naming the source is still good practice.)"},
@@ -723,9 +723,9 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l3-x6", after:5, type:"mcq", q:"Priya downloads unemployment figures from a statistics portal that updates monthly and has no version numbers. What should her citation include so others can check her numbers?", options:[
       {t:"The table name and code, the publisher, the link and the date she retrieved the data.", ok:true, why:"Right. For data that change without versions, a retrieval date and the exact table let others work out what she saw."},
-      {t:"Only the portal’s home page link.", why:"A home page doesn’t identify the table, and the numbers may have changed since."},
-      {t:"Today’s date as the publication year.", why:"That would be false information. Use the real date or n.d., and give the retrieval date separately."},
-      {t:"Nothing: government statistics don’t need citing.", why:"All sources you rely on need citing, and official figures are often revised."}
+      {t:"Only the link to the portal’s home page, so readers can find the table there.", why:"A home page doesn’t identify the table, and the numbers may have changed since."},
+      {t:"The table name, with today’s date as the publication year.", why:"Today’s date would be false information about when it was published. Use the real date or n.d., and give the retrieval date separately."},
+      {t:"Nothing: government statistics are public, so they don’t need citing.", why:"All sources you rely on need citing, and official figures are often revised."}
     ]}
    ],
    apply:{intro:"Cite a real dataset. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
@@ -837,7 +837,7 @@ ICA.addUnit({
     {id:"t3u10-l4-x5", after:2, type:"spot", q:"Tap each line of this invented README that needs improving.", ask:"needs improving", mono:true, parts:[
       {t:"Title: Market stall prices, Mombasa, 2025", flag:false, why:"A specific title with place and year: good."},
       "\n",
-      {t:"Dates: 03/04/25 to 06/05/25", flag:true, why:"Unclear: is 03/04 the 3rd of April or the 4th of March? Use ISO dates such as 2025-04-03."},
+      {t:"Dates: 03/04/25 to 06/05/25", flag:true, why:"Unclear: is 03/04 April 3 or March 4? Use ISO dates such as 2025-04-03."},
       "\n",
       {t:"Missing values: NA = not recorded; 0 = stall closed", flag:true, why:"A closed stall has no price that day, so it is missing too. Stored as 0, it pulls averages down (Lesson 4): prices of 200 and 300 plus one closed day average 250 with a blank, but 166.7 with a 0. Use NA, or a separate “status” column."},
       "\n",
@@ -925,7 +925,7 @@ ICA.addUnit({
     {h:"Choosing how openly to share", body:[
       "Work through these steps in order:",
       {ol:[
-        "**Check what people agreed to, and the law.** If the people in a study were told that only the team would see their answers, open sharing is off the table, whatever anyone else asks.",
+        "**Check what people agreed to, and the law.** If the people in a study were told that only the team would see their answers, you can’t share the data openly, whatever anyone else asks.",
         "**Remove direct identifiers.**",
         "**Reduce indirect identifiers**, then count again, as in Your turns 1 to 3.",
         "**Choose the access level** that matches the risk that remains."
@@ -994,8 +994,7 @@ ICA.addUnit({
       {lead:"So far you have asked whether data are accurate, open and safe to share. Ethics adds harder questions: who decided what to collect, who benefits, who pays the costs, and who gets a say."},
       "**[[data-ethics-term|Data ethics]]** is the study of what is right and fair in how data are collected, analyzed, shared and used. Privacy and consent (Lesson 8) are part of it. So are fairness, who is represented, openness about methods, and who is responsible when things go wrong.",
       "A related idea, **[[data-justice|data justice]]**, looks at how data systems spread benefits and harms across groups, especially groups with less power. In the hook, the people who benefit from the new routes are mostly app users. The people who carry the cost are those the data missed.",
-      {key:"A dataset can be accurate, legal and anonymized, and still be unfair in what it counts, how it is used, or who it serves."},
-      "The optional reading in Apply takes longer."
+      {key:"A dataset can be accurate, legal and anonymized, and still be unfair in what it counts, how it is used, or who it serves."}
     ]},
     {h:"Data Feminism: seven principles", body:[
       "*Data Feminism* (2020) by Catherine D’Ignazio and Lauren F. Klein is one of the most readable guides to these questions. MIT Press published it, and when this lesson was written, an open-access edition could be read free online. Its idea of feminism is **intersectional**: it looks at how race, class, gender, disability and other kinds of power work together, rather than at women alone. The authors write for anyone who works with data.",
@@ -1076,7 +1075,7 @@ ICA.addUnit({
       " ",
       {t:"with questions written together with the residents’ association.", flag:false, why:"Involving the community in design is good practice (embrace pluralism)."},
       " ",
-      {t:"We will sell the exact addresses and answers to a property company,", flag:true, why:"Selling identifiable data for purposes people didn’t agree to could harm them, without their consent."},
+      {t:"We will sell the exact addresses and answers to a property company,", flag:true, why:"Selling data that identify people, for a purpose they never agreed to, could harm them."},
       " ",
       {t:"and publish a summary map by district,", flag:false, why:"A map of totals by district shares the benefits without exposing anyone."},
       " ",
@@ -1167,8 +1166,8 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l5-x2", after:4, type:"mcq", q:"In the Obermeyer et al. (2019) study, race was not an input to the algorithm. How did racial bias still arise?", options:[
       {t:"The algorithm predicted health spending as a proxy for need, and less had been spent on equally sick Black patients.", ok:true, why:"Right. The proxy carried existing inequality in access to care into the scores."},
-      {t:"The training data contained no Black patients.", why:"The data did include Black patients. The problem was what was measured, not who was missing."},
-      {t:"The hospital staff entered the data incorrectly.", why:"Nothing suggests data-entry errors; the spending data were accurate. The choice of what to predict was the issue."},
+      {t:"The training data contained no Black patients, so the model knew nothing about them.", why:"The data did include Black patients. The problem was what was measured, not who was missing."},
+      {t:"Hospital staff entered the spending data for Black patients incorrectly.", why:"Nothing suggests data-entry errors; the spending data were accurate. The choice of what to predict was the issue."},
       {t:"It can’t have: without race as an input, an algorithm can’t be racially biased.", why:"This is the misconception the study disproved. Bias can enter through proxies that are linked to group membership."}
     ]},
     {id:"t3u10-l5-x3", after:4, type:"sort", q:"Is each invented problem mainly about **who or what is counted**, or about **how an algorithm or measure works**?", buckets:["Who or what is counted","How an algorithm or measure works"], items:[
@@ -1331,10 +1330,10 @@ ICA.addUnit({
      ],
      pro:[
       "Statistics offices publish quality frameworks and reports that describe dimensions such as relevance, accuracy, timeliness, coherence and comparability for each series; read them for anything you’ll rely on heavily.",
-      "**Revisions** are normal and documented. Early estimates (of GDP, for example) are revised as fuller data arrive, and population series are re-based after each census. Save the version or download date, and when you compare a new release with an old figure, compare like with like: the same vintage, or the revised series throughout.",
+      "**Revisions** are normal and documented. Early estimates (of GDP, for example) are revised as fuller data arrive, and population series are re-based after each census. Save the version or download date, and when you compare a new release with an old figure, compare like with like: the same release (sometimes called a vintage), or the revised series for every year.",
       "**Copies lose context.** Microdata need their codebook; office tables add definitions and margins of error; international databases harmonize and sometimes re-estimate; community copies often drop notes and licenses. Use the level that answers your question, and go upstream for definitions.",
       "**Coverage gaps are rarely random.** People without fixed addresses, in institutions, in informal work, or in conflict-affected areas are commonly undercounted, and they’re often the people a policy most affects. State gaps explicitly and, where possible, triangulate with other sources (a victimization survey alongside recorded crime; a household survey alongside registers).",
-      "Write down the answers to the six questions as a short “fitness for use” note in your project’s README: what the data are good for, what they aren’t, and the version you used. Reviewers and future you will thank you."
+      "Write down the answers to the six questions as a short “fitness for use” note in your project’s README: what the data are good for, what they aren’t, and the version you used. This helps reviewers, and it helps you when you come back to the project later."
      ]
     },
     related:["open-data-sources","data-dictionaries","missing-values","survey-sampling","crime-statistics"],
@@ -1361,7 +1360,7 @@ ICA.addUnit({
       "**Why licenses matter for facts.** Individual facts usually aren’t protected by copyright (in the US, *Feist v. Rural*, 1991), but original selections and arrangements can be, and the EU and UK have a separate **[[database-right|database right]]** protecting substantial investment in obtaining, verifying or presenting a database’s contents. CC BY 4.0 and the ODbL cover database rights explicitly.",
       "**CC BY 4.0** asks you to credit the creator, give the license and a link, and indicate if you changed the material (see {{attribution-tasl}}).",
       "**ODbL 1.0**: if you publicly use an **adapted database**, offer it under the ODbL or a compatible license and provide the database or a file of your changes. A **produced work** (a map image, a chart) needn’t be ODbL, but must carry a notice that names the database and says it is made available under the Open Database License (ODbL). OpenStreetMap uses the ODbL.",
-      "**UK OGL v3.0**: copy, adapt and exploit commercially; acknowledge the source with the provider’s statement, or “Contains public sector information licensed under the Open Government Licence v3.0.”",
+      "**UK OGL v3.0** lets you copy, adapt and use the information, including commercially. You must acknowledge the source with the provider’s attribution statement. If there isn’t one, use “Contains public sector information licensed under the Open Government Licence v3.0.”",
       "**CC0** and the **PDDL** waive rights as far as the law allows, so you may use the data without conditions; in research you still cite the data you used, because citation is about honesty, not permission."
      ],
      pro:[
@@ -1431,7 +1430,7 @@ ICA.addUnit({
       "Use versioned file names (`survey_2026_v1-1.csv`), never “final_FINAL2”. Keep a short change log in the README so reusers know what each version fixed, and publish a new version rather than silently replacing files."
      ],
      pro:[
-      "From the generalist repository comparison chart (version 3, May 2023): Zenodo, free, 50 GB per dataset with higher limits on request, a DOI per version plus a concept DOI; Harvard Dataverse, free to researchers worldwide up to 1 TB, default license CC0, version comparison; Dryad, full curation, CC0 only, a one-time fee unless covered by a member institution, publisher or funder; Figshare, free accounts with storage limits; OSF, free, with storage limits per project. Policies change: check current terms before choosing.",
+      "The generalist repository comparison chart (version 3, May 2023) listed these details. **Zenodo** is free, with 50 GB per dataset (more on request), a DOI for each version and a concept DOI. **Harvard Dataverse** is free to researchers worldwide up to 1 TB, uses CC0 as its default license and can compare versions. **Dryad** checks every deposit in full and accepts only CC0. It charges a one-time fee unless a member institution, publisher or funder pays. **Figshare** offers free accounts with storage limits, and **OSF** is free, with storage limits for each project. Policies change, so check the current terms before you choose.",
       "Zenodo stores only changed files in new versions, so fixing a README in a large dataset doesn’t duplicate the data. It can archive GitHub releases automatically, giving code a DOI alongside the data it analyzes.",
       "Curated repositories check documentation and formats, and often accept only CC0 to make reuse frictionless. Generalists accept almost anything, which puts the quality burden on you: a clear README, a data dictionary, a change log and versioned file names.",
       "Funders increasingly require sharing plans (see {{data-management-plan}}), and journals require data availability statements. Plan the package from the start of a project, not the week before submission.",
@@ -1580,7 +1579,7 @@ ICA.addUnit({
   bank:[
    /* Lesson 1 */
    {id:"t3u10-q01", lesson:"t3u10-l1", level:1, q:"According to the Open Definition, which conditions may an open license impose?", options:[
-     {t:"Only attribution, share-alike and similar conditions", ok:true, why:"Keeping notices is another. These preserve provenance and openness, which the Open Definition allows."},
+     {t:"Only attribution, share-alike and similar conditions", ok:true, why:"Keeping notices is another allowed condition. These preserve provenance and openness, which the Open Definition allows."},
      {t:"Non-commercial use only", why:"Restricting purpose isn’t allowed: open means use for any purpose."},
      {t:"A fee for each use", why:"Open licenses must not require royalties or fees."},
      {t:"Use only by people living in certain approved countries", why:"Open licenses must not discriminate against any person or group."}]},
@@ -1643,8 +1642,8 @@ ICA.addUnit({
      {t:"A modeled estimate", why:"Models combine existing data; they don’t collect new records."}]},
    {id:"t3u10-q13", lesson:"t3u10-l2", level:2, q:"Under the ILO definition, which person is counted as unemployed?", options:[
      {t:"Fatima, without work, available, and applied for three jobs last week", ok:true, why:"She meets all three conditions: without work, available and actively seeking."},
-     {t:"Tomás, without work, who has stopped looking because he thinks there are no jobs", why:"Not actively seeking, so outside the labor force (a discouraged job-seeker)."},
-     {t:"Hana, a full-time student not looking for work", why:"Not seeking work, so outside the labor force."},
+     {t:"Tomás, without work, who has stopped looking because he thinks there are no jobs", why:"He isn’t actively looking, so he is outside the labor force. People like him are called discouraged job-seekers."},
+     {t:"Hana, a full-time student not looking for work", why:"She isn’t looking for work, so she is outside the labor force."},
      {t:"Kenji, working 10 hours a week but wanting more", why:"He is employed (underemployed), not unemployed."}]},
    {id:"t3u10-q14", lesson:"t3u10-l2", level:3, q:"A national survey and a UN IGME modeled estimate give different under-five mortality rates for the same country and year. What should Amara do?", options:[
      {t:"Pick the method that fits her question, and say why", ok:true, why:"Read both methods: one may suit comparison across countries, the other local detail. Both can be honest; the right one depends on the purpose, and stating the choice keeps her work transparent."},
@@ -1701,7 +1700,7 @@ ICA.addUnit({
    {id:"t3u10-q24", lesson:"t3u10-l8", level:1, q:"Which part of a data citation tells readers exactly which state of the data you used?", options:[
      {t:"The version, or the version’s own DOI", ok:true, why:"Datasets change. The version pins down the files you analyzed."},
      {t:"The publisher", why:"The publisher says where the data are published, not which version."},
-     {t:"The resource type, such as “dataset”, in brackets", why:"That says what kind of work it is."},
+     {t:"The resource type, such as “dataset”, in parentheses", why:"That says what kind of work it is."},
      {t:"The creator", why:"That says who made the data."}]},
    {id:"t3u10-q25", lesson:"t3u10-l8", level:2, q:"Priya analyzed version 2 of a Zenodo dataset that now has version 4. Which DOI should she cite?", options:[
      {t:"The version 2 DOI", ok:true, why:"The version DOI points to exactly the files she analyzed."},
@@ -1733,8 +1732,8 @@ ICA.addUnit({
    {id:"t3u10-q30", lesson:"t3u10-l4", level:2, q:"Sione wants to share a dataset that is not about people. Which home is usually best?", options:[
      {t:"A repository that gives DOIs and preserves data", ok:true, why:"Ideally it is one his field uses. That makes it findable, citable and durable."},
      {t:"His personal website, where he controls everything", why:"Links break when he moves jobs, and there’s no DOI or preservation promise."},
-     {t:"A shared cloud folder", why:"No DOI, no preservation and no metadata standard."},
-     {t:"Attached to emails, sent to anyone who asks for it", why:"Not findable or accessible by a standard route."}]},
+     {t:"A shared cloud folder", why:"A cloud folder has no DOI, no promise to keep the files and no metadata standard."},
+     {t:"Attached to emails, sent to anyone who asks for it", why:"Others can’t find the data, and there is no standard way to get them."}]},
    {id:"t3u10-q31", lesson:"t3u10-l4", level:2, q:"Which belongs in a dataset’s README?", options:[
      {t:"Methods, file list, codes, license and how to cite", ok:true, why:"It says what the data are, who made them, how and when, and gives the missing-value codes. These let a stranger understand and reuse the data correctly."},
      {t:"The key linking participant codes to people’s names", why:"That must stay in secure storage, never in a shared package."},
@@ -1769,9 +1768,9 @@ ICA.addUnit({
    /* Lesson 5 */
    {id:"t3u10-q37", lesson:"t3u10-l5", level:1, q:"Which of these is one of Data Feminism’s seven principles?", options:[
      {t:"Consider context", ok:true, why:"The book argues data aren’t neutral and their context is essential."},
-     {t:"Maximize sample size", why:"Not one of the principles."},
+     {t:"Maximize sample size", why:"Sample size isn’t one of the seven principles."},
      {t:"Remove all emotion from data", why:"The book’s principle is the opposite: elevate emotion and embodiment."},
-     {t:"Trust official statistics", why:"Not one of the principles; the book encourages examining power, including official sources."}]},
+     {t:"Trust official statistics", why:"This isn’t one of the principles. The book encourages examining power, including official sources."}]},
    {id:"t3u10-q38", lesson:"t3u10-l10", level:2, q:"In the Obermeyer et al. (2019) health algorithm, which change would most directly reduce the bias?", options:[
      {t:"Predicting a direct measure of health, instead of past spending", ok:true, why:"Spending was a proxy shaped by unequal access to care. Predicting health itself removes that route for bias."},
      {t:"Removing race from the inputs", why:"Race wasn’t an input. The bias came through the spending proxy."},
@@ -1780,8 +1779,8 @@ ICA.addUnit({
    {id:"t3u10-q39", lesson:"t3u10-l10", level:1, q:"What does the A in the CARE principles stand for?", options:[
      {t:"Authority to control", ok:true, why:"Indigenous peoples’ rights and authority over their data should be recognized."},
      {t:"Accessible", why:"That’s the A in FAIR."},
-     {t:"Anonymous", why:"Not part of CARE."},
-     {t:"Accurate", why:"Not part of CARE."}]},
+     {t:"Anonymous", why:"Anonymity isn’t one of the CARE principles."},
+     {t:"Accurate", why:"Accuracy isn’t one of the CARE principles."}]},
    {id:"t3u10-q40", lesson:"t3u10-l10", level:2, q:"What did Gender Shades (2018) find about three commercial face-classification systems?", options:[
      {t:"Errors were far higher for darker-skinned women", ok:true, why:"Error rates were up to 34.7% for darker-skinned women but at most 0.8% for lighter-skinned men. The study showed large gaps hidden by overall accuracy."},
      {t:"All groups had similar error rates", why:"The study found large differences between groups."},
@@ -1789,7 +1788,7 @@ ICA.addUnit({
      {t:"The systems refused to classify anyone", why:"They classified faces, with unequal accuracy."}]},
    {id:"t3u10-q41", lesson:"t3u10-l5", level:3, q:"A city decides where to put new public benches using data from a fitness-tracking app. Which question is most urgent?", options:[
      {t:"Who is missing from the data?", ok:true, why:"Then ask how that will affect them. People without the app, often older or poorer residents, may need benches most and aren’t counted."},
-     {t:"Is the app’s logo attractive?", why:"Irrelevant to whether the data represent the people who would use benches."},
+     {t:"Is the app’s logo attractive?", why:"A logo has nothing to do with whether the data represent the people who would use benches."},
      {t:"How many rows does the dataset have, and is that enough?", why:"Size doesn’t fix who is missing."},
      {t:"Is the data stored in an open format such as CSV?", why:"Format doesn’t affect who is covered."}]},
    {id:"t3u10-q42", lesson:"t3u10-l10", level:2, q:"A museum holds recordings of an Indigenous community’s songs and plans to put them all online under CC0, to make them FAIR. What would the CARE principles add?", options:[
@@ -1879,7 +1878,7 @@ ICA.addUnit({
      {t:"About crossing streets safely", why:"Not this meaning: the word describes how kinds of power combine."},
      {t:"About combining two datasets", why:"That is joining data. Intersectional describes how kinds of power combine."}]},
    {id:"t3u10-q59", lesson:"t3u10-l5", level:3, q:"A town has 30,000 adults. An online survey can’t reach 4,000 of them, and 2,400 of those 4,000 are aged 75 or over. Only 5,000 adults in the town are 75 or over. What does this suggest?", options:[
-     {t:"Most of the people missed are older adults, so the results will under-represent them", ok:true, why:"2,400 ÷ 4,000 = 60% of the missed people are 75 or over, although they are only 5,000 ÷ 30,000 ≈ 17% of adults. The gap isn’t random."},
+     {t:"Most of the people missed are older adults, so the results will underrepresent them", ok:true, why:"2,400 ÷ 4,000 = 60% of the missed people are 75 or over, although they are only 5,000 ÷ 30,000 ≈ 17% of adults. The gap isn’t random."},
      {t:"The people missed are a random group of adults, so the results are still fair to everyone", why:"Older adults make up 60% of those missed but about 17% of adults, so the missed group is far from random."},
      {t:"The survey reaches everyone aged 75 or over", why:"2,400 of the 5,000 older adults can’t be reached."},
      {t:"A bigger online sample would fix it", why:"More online answers still miss the same people."}]},

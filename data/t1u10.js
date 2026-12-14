@@ -194,7 +194,7 @@ ICA.addUnit({
         ],
         [
          "Our new booking system",
-         "From 1 March, book rooms online; paper forms stop"
+         "From March 1, book rooms online; paper forms stop"
         ],
         [
          "Bakery sales",
@@ -535,7 +535,7 @@ ICA.addUnit({
        ]
       },
       {
-       "ex": "Priya’s talk is persuasive, so she uses problem → solution → next step.\n\nOpening: “Last Saturday the garden gate was locked by 11.”\nPoint 1: Saturdays are at risk: only four regular volunteers.\nPoint 2: Six more people, two hours a month each, would cover it.\nPoint 3: No experience needed, and volunteers take food home.\nClose: “Six of us can keep it open. Sign up on the sheet by the door tonight.”",
+       "ex": "Priya’s talk is persuasive, so she uses a shorter form of the first order: the problem, then the solution, then the next step.\n\nOpening: “Last Saturday the garden gate was locked by 11.”\nPoint 1: Saturdays are at risk: only four regular volunteers.\nPoint 2: Six more people, two hours a month each, would cover it.\nPoint 3: No experience needed, and volunteers take food home.\nClose: “Six of us can keep it open. Sign up on the sheet by the door tonight.”",
        "label": "Worked example: a shape for a 10-minute talk"
       },
       {
@@ -595,7 +595,7 @@ ICA.addUnit({
      "h": "Answer to Your turn 3",
      "body": [
       "(a) 30 − 8 − 2 = **20 minutes** of talking time, so about **20 slides** at most. If some of her slides are picture-only, she can have a few more of those.",
-      "(b) Your own numbers. If your storyboard has more boxes than talking minutes, merge two boxes that make the same point, or cut the weakest point. Don’t plan to talk faster: nerves usually slow you down on the day.",
+      "(b) Your own numbers. If your storyboard has more boxes than talking minutes, merge two boxes that make the same point, or cut the weakest point. Don’t plan to talk faster: a rushed talk is hard to follow.",
       {
        "key": "Shape, storyboard and time are all decided on paper. The app comes next."
       }
@@ -1181,7 +1181,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 1 in most app versions"
+       "h": "Your turn 1"
       },
       "Change the theme of your Practice talk deck. In the Google Slides app, tap **⋮** and look for **Change theme** (or **Theme**). Pick a plain theme with dark text on a light background, or light text on a dark one. If your app version has no theme option, do this step at slides.google.com with **Slide → Change theme**.",
       "**Expected result:** every slide changes colors and fonts at the same moment, and your headlines stay in their places. That is the theme doing the repeating for you."
@@ -1227,7 +1227,7 @@ ICA.addUnit({
       },
       "To change how a slide is arranged, change its **layout** instead of moving boxes by hand. The text you typed moves into the new layout’s placeholders.",
       {
-       "h": "Your turn 2 in most app versions"
+       "h": "Your turn 2"
       },
       "On one slide of your deck, change the layout to **Section header** and then to **Title and two columns**. In the phone app, touch and hold the slide’s thumbnail (or tap **⋮**) and look for **Change layout** or **Layout**. On a computer, click **Layout** in the toolbar. Finish with the layout you like best.",
       "**Expected result:** your headline moves with each layout and stays the slide’s title. A two-column layout adds a second empty placeholder. Empty placeholders don’t show when you play the deck."
@@ -1984,7 +1984,7 @@ ICA.addUnit({
        "label": "Worked example: alt text that does the job"
       },
       {
-       "h": "Your turn 3 in most app versions"
+       "h": "Your turn 3"
       },
       "Write alt text for the photo you added in Your turn 2. In the Google Slides app, tap the photo, then **⋮** → **Alt text** (in some versions it is in the menu that appears when you touch and hold the photo). On a computer, right-click the photo and choose **Alt text**. Type one sentence about what matters in the photo for this slide.",
       "**Expected result:** one sentence, with no “Image of”, that would let someone who can’t see the photo understand why it is on the slide."
@@ -2309,7 +2309,7 @@ ICA.addUnit({
      "h": "Build the chart in the app",
      "body": [
       "Google Slides makes a chart from a small Google Sheets spreadsheet that it creates for you. The chart stays **linked**: when you change the numbers in the sheet, the chart on the slide shows an **Update** button. PowerPoint stores the numbers inside the deck instead, in a small sheet that opens when you insert the chart.",
-      "As far as we know, the Google Slides phone app can’t create a new chart, so this part needs a computer.",
+      "The Google Slides phone app can’t make a new chart, so this part needs a computer.",
       {
        "h": "Your turn 2 · needs a computer"
       },
@@ -2341,7 +2341,7 @@ ICA.addUnit({
        ]
       },
       {
-       "h": "Your turn 3 in most app versions"
+       "h": "Your turn 3"
       },
       "Make a three-step diagram on a new slide of your deck: three boxes in a row joined by two arrows. Use any process from your own talk, or “Sign up → Get trained → Join a Saturday”. In the phone app, tap **+** (Insert) → **Shape**, choose a rectangle, then type in it; add arrows from **+** → **Shape** (arrows) or **Line**. To make the other boxes the same size, copy the first one: tap the box and choose **Copy** from the menu that appears, then tap an empty part of the slide (in some versions, touch and hold it) and choose **Paste**. Drag the copy into place.",
       "**Expected result:** three boxes of the same size, lined up, with short labels and arrows pointing the same way. If lining them up by finger is fiddly, finish it on a computer, where guide lines appear as you drag."
@@ -2599,7 +2599,7 @@ ICA.addUnit({
        "ex": "Ana embeds a 2-minute video that plays at 8 megabits per second (Mbps).\n\n2 minutes = 120 seconds.\n120 s × 8 megabits per second = 960 megabits.\n960 megabits ÷ 8 bits per byte = 120 megabytes (MB).\n\nThat one video makes the deck about 120 MB: far too big for most email attachments. She uploads the video to the cloud and links to it, or trims and compresses it.",
        "label": "Worked example: seconds × Mbps ÷ 8 = MB"
       },
-      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked.",
+      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or graded.",
       {
        "code": "print(120 * 8 / 8)\nprint(45 * 16 / 8)",
        "lang": "py",
@@ -2644,7 +2644,7 @@ ICA.addUnit({
        "warn": "Never use anything that flashes more than three times a second. WCAG treats this as a seizure risk (its rule is called “Three Flashes or Below Threshold”). Large, fast movement can also make some people feel ill; keep movement small and slow."
       },
       {
-       "h": "Your turn 3 in some app versions"
+       "h": "Your turn 3"
       },
       "Give your whole deck one gentle transition. On a computer in Google Slides, choose **Slide → Transition**, pick **Dissolve** or **Fade** in the panel, and click **Apply to all slides**. In the phone app, tap **⋮** and look for **Transition**; if your version doesn’t have it, use a computer.",
       "**Expected result:** when you play the deck, each slide fades gently into the next, the same way every time. Nothing spins or flies."
@@ -2843,7 +2843,6 @@ ICA.addUnit({
       {
        "lead": "In Lesson 3 you copied a line from your storyboard into the speaker notes. Now make the notes useful."
       },
-      "Saying a talk out loud and recording it take longer than reading.",
       "Notes work best as **prompts**: the point of the slide, the example you’ll use, a number you might forget, and the words that lead to the next slide. A full word-for-word script tempts you to read, and reading in a flat voice loses a room faster than any bad slide. Many speakers write the opening and the closing in full (those are the moments nerves hit hardest) and use prompts for the rest.",
       {
        "ex": "Slide 2 · “We need 6 people”\n• Now: 4 regulars, 2 moving away in spring\n• Story: last Saturday, gate locked by 11\n• Ask: “Who walked past and saw it closed?”\n→ Next: “The good news: it’s only two hours…”\n[2 min]",
@@ -2868,7 +2867,7 @@ ICA.addUnit({
        "list": [
         "**Rehearse at least once from start to finish without stopping**, even after mistakes. On the day you won’t get a second try.",
         "**Use a tool if you like.** Your phone’s stopwatch is enough. PowerPoint’s **Rehearse Timings** (desktop), LibreOffice’s **Slide Show → Rehearse Timings** and Keynote’s **Play → Rehearse Slideshow** time each slide. Google Slides’ presenter view (Lesson 10) has a timer. PowerPoint’s **Rehearse with Coach** (Speaker Coach) listens and reports on pace, filler words and reading slide text aloud. Microsoft says it understands English only, and your speech is sent to Microsoft to process it.",
-        "**If the talk is too long, cut content; don’t speak faster.** Remove a whole point or merge slides. Rushed talks are harder to follow, and nerves on the day usually slow you down."
+        "**If the talk is too long, cut content; don’t speak faster.** Remove a whole point or merge slides. Rushed talks are harder to follow."
        ]
       },
       {
@@ -2974,7 +2973,7 @@ ICA.addUnit({
      "q": "Explain why rehearsing a talk aloud with a timer works better than reading your notes silently, and what to do if the talk runs long.",
      "size": "2–3 sentences",
      "hint": "Is speaking faster or slower than reading in your head? Should you speed up?",
-     "model": "Speaking takes longer than reading silently, so a silent read-through usually underestimates the time. Do a first full run aloud, clicking through the slides with a timer. It is usually longer than you expect, and the stumbles show which transitions need work. If the talk is too long, cut content rather than speaking faster. Remove a whole point or merge slides. Rushed talks are harder to follow, and nerves on the day will slow you down anyway.",
+     "model": "Speaking takes longer than reading silently, so a silent read-through usually underestimates the time. Do a first full run aloud, clicking through the slides with a timer. It is usually longer than you expect, and the stumbles show which transitions need work. If the talk is too long, cut content rather than speaking faster. Remove a whole point or merge slides. Rushed talks are harder to follow.",
      "points": [
       "Says silent reading underestimates how long the talk takes",
       "Says rehearsing aloud reveals stumbles or weak transitions",
@@ -3119,7 +3118,7 @@ ICA.addUnit({
       {
        "lead": "In a room, your laptop usually connects to a projector or a TV with a cable. Most problems on the day happen here, so practice it before."
       },
-      "Allow extra days to find a listener for Your turn 3, so ask someone early.",
+      "Your turn 3 at the end of this lesson asks you to give your talk to a real listener. Ask someone early, so they have time to agree.",
       "The usual cable is [[hdmi|HDMI]]. Many newer laptops have only [[usb-c|USB-C]] ports, so they need an adapter or a USB-C to HDMI cable. Ask the venue what they have, and bring your own adapter if your laptop needs one.",
       "Once connected, the computer can use the second screen in two ways. [[mirror-display|Mirror]] (Windows calls it **Duplicate**) shows the same picture on both screens. [[extend-display|Extend]] treats the projector as a second screen next to yours, so different things can appear on each.",
       {
@@ -3406,7 +3405,7 @@ ICA.addUnit({
       "t": "Give your talk to one listener and collect feedback",
       "write": "Their one-sentence message · hardest slide · speed · clear action? · one change",
       "how": [
-       "Ask a friend, family member or colleague for 15 minutes, in person or on a video call.",
+       "Ask a friend, family member or colleague to listen, in person or on a video call.",
        "Give the whole talk, with your slides on a screen or shared in the call.",
        "Ask the five questions from this lesson and write down the answers.",
        "Make the one change they suggest that best serves your main message."
@@ -3450,7 +3449,6 @@ ICA.addUnit({
       {
        "lead": "Online, the audience sees exactly what you share and nothing else. The common mistakes are sharing too much (your whole screen, with messages popping up) or the wrong thing (your notes instead of the slides)."
       },
-      "Setting up two devices for a practice share takes time the first time.",
       "Most meeting apps let you choose what to share. Google Meet, for example, lets you present a browser tab, a single window or your entire screen. Choose the tab or window that shows the slide show, not presenter view.",
       {
        "fig": "<svg viewBox=\"0 0 340 290\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Share the whole screen</text><rect class=\"d-panel\" x=\"40\" y=\"28\" width=\"260\" height=\"100\" rx=\"6\" stroke-width=\"2\"/><rect class=\"d-lup\" x=\"54\" y=\"40\" width=\"160\" height=\"76\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"82\" text-anchor=\"middle\">Slide show</text><rect class=\"d-rose\" x=\"222\" y=\"40\" width=\"68\" height=\"34\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"256\" y=\"62\" text-anchor=\"middle\">Message</text><rect class=\"d-gold\" x=\"222\" y=\"82\" width=\"68\" height=\"34\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"256\" y=\"104\" text-anchor=\"middle\">Email</text><text class=\"s\" x=\"170\" y=\"146\" text-anchor=\"middle\">Audience sees all of it, pop-ups too</text><text x=\"170\" y=\"178\" text-anchor=\"middle\">Share one window or tab</text><rect class=\"d-panel\" x=\"40\" y=\"188\" width=\"260\" height=\"76\" rx=\"6\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect class=\"d-lup\" x=\"90\" y=\"196\" width=\"160\" height=\"60\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"231\" text-anchor=\"middle\">Slide show</text><text class=\"s\" x=\"170\" y=\"282\" text-anchor=\"middle\">Audience sees only the slides</text></svg>",
@@ -5198,7 +5196,7 @@ ICA.addUnit({
     "pro": [
      {
       "list": [
-       "**Cutting well.** Remove whole points, not words from every sentence. A talk that fits at normal pace survives the slowdown nerves cause.",
+       "**Cutting well.** Remove whole points, not words from every sentence. A talk that fits at a normal pace leaves room for pauses.",
        "**Backup slides.** Put detailed tables or maps after the closing slide; jump to them by number during questions.",
        "**Hard questions.** Restate neutrally, answer the part you can, separate facts from opinions, and offer to follow up. A hostile question is still a question about your message.",
        "**Hybrid talks.** Repeat every room question for the remote audience and the recording; ask a colleague to monitor the chat.",
@@ -5876,7 +5874,7 @@ ICA.addUnit({
     {
      "t": "Cut or merge whole points until it fits at a normal pace",
      "ok": true,
-     "why": "Cutting content keeps the talk clear. Nerves often slow you on the day, so a talk that only fits when rushed will overrun."
+     "why": "Cutting content keeps the talk clear. A talk that only fits when rushed is hard to follow."
     },
     {
      "t": "Speak faster on the day",
@@ -7334,7 +7332,7 @@ ICA.addUnit({
     },
     {
      "t": "Speak faster on the day",
-     "why": "Rushing is hard to follow, and nerves usually slow you down anyway."
+     "why": "Rushing is hard to follow, and the talk would still be too long."
     },
     {
      "t": "Cut 30 seconds",

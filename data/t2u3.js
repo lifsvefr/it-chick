@@ -121,7 +121,7 @@ ICA.addUnit({
       {t:"`p { color: navy; }`", ok:true, why:"Right. The selector `p`, then braces holding one declaration: the property, a colon, the value and a semicolon."},
       {t:"`<p> { color: navy; }`", why:"Angle brackets belong to HTML tags. In CSS, a type selector is just the element’s name: `p`."},
       {t:"`p { color = navy; }`", why:"CSS joins a property and its value with a colon, not an equals sign. The browser skips this declaration."},
-      {t:"`p ( color: navy; )`", why:"The declaration block uses curly braces `{ }`, not round brackets. The browser can’t read this rule."}
+      {t:"`p ( color: navy; )`", why:"The declaration block uses curly braces `{ }`, not parentheses `( )`. The browser can’t read this rule."}
     ]},
     {id:"t2u3-l1-x10", type:"spot", q:"Tap every **property** in Kenji’s rule. Leave the selector and the values alone.", ask:"a property", mono:true, after:3, parts:[
       {t:"h2", flag:false, why:"`h2` is the selector. It comes before the braces and picks the elements."},
@@ -906,7 +906,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose colors for a small page, such as a sports club or a café, and check them properly.", tasks:[
-     {t:"Pick a palette that passes contrast", how:["Choose a text color, a background color and an accent color for headings.","Check each text/background pair in a contrast checker, such as the WebAIM Contrast Checker website. Type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","On your Blank page, in the **CSS** tab, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
+     {t:"Pick a palette that passes contrast", how:["Choose a text color, a background color and an accent color for headings.","Check each pair of text and background colors in a contrast checker, such as the WebAIM Contrast Checker website. Type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","On your Blank page, in the **CSS** tab, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
    ], proof:"A small page whose colors are stored as custom properties and pass the contrast minimums, with the ratios noted."},
    read:[
      {book:"mdn", where:"CSS styling basics → “CSS values and units” (the color section)"}
@@ -1856,7 +1856,7 @@ ICA.addUnit({
       "Some values have no unit at all: `line-height: 1.5` means one and a half times the font size, and `0` can be written without a unit because zero is zero in any unit. A space between number and unit (`16 px`) makes the value invalid, and the browser skips it."
      ],
      builder:[
-      {table:[["Unit","Relative to"],["`px`","A reference pixel: 1/96 of an inch at arm’s length; often 2–3 physical dots on phones"],["`rem`","The root element’s font size"],["`em`","For `font-size`, the parent’s font size; for other properties, the element’s own font size"],["`%`","Depends on the property: parent’s font size, containing block’s width…"],["`ch`","Width of the digit 0 in the current font"],["`vw` / `vh`","1% of the viewport’s width / height"]]},
+      {table:[["Unit","Relative to"],["`px`","A reference pixel: 1/96 of an inch at arm’s length; often 2–3 physical dots on phones"],["`rem`","The root element’s font size"],["`em`","For `font-size`, the parent’s font size; for other properties, the element’s own font size"],["`%`","Depends on the property: parent’s font size, containing block’s width…"],["`ch`","Width of the digit 0 in the current font"],["`vw` and `vh`","1% of the viewport’s width (`vw`) or height (`vh`)"]]},
       "**em compounds.** `li { font-size: 0.8em; }` makes nested list items shrink at every level: 12.8 px, then 10.24 px. `rem` avoids that.",
       "**em for padding** is handy on buttons: `padding: 0.5em 1em` grows with the button’s own text size.",
       "**Percentages of what?** For `width` and also for `padding` and `margin` (even top and bottom), a percentage is of the containing block’s **width**. For `height`, it’s of the container’s height, which only works if that height is set.",
@@ -1889,7 +1889,7 @@ ICA.addUnit({
       "**Generic families:** `serif`, `sans-serif`, `monospace`, `cursive`, `fantasy`, plus `system-ui` (the device’s interface font). Never quote them. Quote family names that contain spaces.",
       "**Web fonts.** Either self-host with `@font-face` (a WOFF2 file in your site, described by `font-family`, `src` and usually `font-display: swap`), or link a font service. Every weight and style is another file, so load only what you use, and check the license allows web use.",
       {code:'@font-face {\n  font-family: "Garden Sans";\n  src: url("fonts/garden-sans.woff2")\n    format("woff2");\n  font-display: swap;\n}\n\nbody {\n  font-family: "Garden Sans",\n    Verdana, sans-serif;\n}', lang:"css", cap:"Self-hosting: the font file is in the site’s `fonts` folder. WOFF2 is the compressed format every current browser supports. `font-display: swap` shows text in a fallback font until the download finishes, instead of hiding it."},
-      "**Privacy.** Fonts loaded from a third-party server reveal each visitor’s IP address to that server. On 20 January 2022 the Munich Regional Court (Landgericht München I) ruled that a site breached the GDPR by passing visitors’ IP addresses to Google through embedded Google Fonts without consent, granted an injunction and awarded the visitor who sued €100 in damages. It is one regional court’s decision in one case, not a general rule (and not legal advice), but it is widely cited. Self-hosting the same files (Google Fonts are openly licensed) avoids the transfer.",
+      "**Privacy.** Fonts loaded from a third-party server reveal each visitor’s IP address to that server. On January 20, 2022, the Munich Regional Court (Landgericht München I) ruled that a site breached the GDPR by passing visitors’ IP addresses to Google through embedded Google Fonts without consent, granted an injunction and awarded the visitor who sued €100 in damages. It is one regional court’s decision in one case, not a general rule (and not legal advice), but it is widely cited. Self-hosting the same files (Google Fonts are openly licensed) avoids the transfer.",
       "**Line height** should be unitless (`1.5`), so each element multiplies its own font size. Headings look better tighter (about 1.1–1.3).",
       "**Other text properties:** `font-weight` (100–900; `bold` is 700), `font-style: italic`, `text-align`, `letter-spacing`, `text-transform`, `text-decoration`. Avoid `text-align: justify` for body text: uneven word gaps hurt readability, and WCAG 1.4.8 lists unjustified text as an aid.",
       "**Vertical rhythm.** Consistent spacing helps readers: a margin below paragraphs of about `1em`, and more space above headings than below them, so each heading stays close to the text it introduces."
@@ -1919,7 +1919,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Widths.** Default (`content-box`): visible width = width + left and right padding + left and right border. With `border-box`: visible width = width, and the content shrinks to fit. Margin is never part of the visible width.",
-      "**Shorthand order.** One value: all sides. Two: top/bottom, left/right. Three: top, left/right, bottom. Four: top, right, bottom, left (clockwise).",
+      "**Shorthand order.** One value: all sides. Two: top and bottom, then left and right. Three: top, then left and right, then bottom. Four: top, right, bottom, left (clockwise).",
       "**Borders** need a style (`solid`, `dashed`…); the default style `none` draws nothing, whatever the width.",
       "**Display types.** Block boxes (`p`, `div`, `h1`, `li`) start on a new line and fill their container’s width. Inline boxes (`a`, `span`, `em`) flow in text; `width`, `height` and vertical margins don’t apply. `inline-block` flows like inline but sizes like a block.",
       "**Margin collapsing.** Adjacent vertical margins between blocks in normal flow combine into the larger one (24 px and 16 px give 24 px). Not horizontal margins, and not between flex or grid items.",
@@ -1962,7 +1962,7 @@ ICA.addUnit({
      pro:[
       "**How sizes are worked out.** Each item starts at its `flex-basis` (by default its content or `width`), then free space is shared by `flex-grow`, or overflow is taken away by `flex-shrink` weighted by size. `flex: 1` is shorthand for `1 1 0%`: grow, shrink, start from zero, which is why items become equal widths regardless of content.",
       "**The min-width trap.** Flex items default to `min-width: auto`, so a long word or wide image can stop an item shrinking and overflow the container. `min-width: 0` on the item (or `overflow-wrap: anywhere` on its text) fixes it.",
-      "**Defaults precisely.** `justify-content` and `align-items` both start as `normal`, which behaves as `flex-start`/`start` and `stretch` respectively in flex layout. With `flex-wrap: wrap`, `align-content` distributes the lines themselves.",
+      "**Defaults precisely.** `justify-content` and `align-items` both start as `normal`, which behaves as `flex-start` (or `start`) and `stretch` respectively in flex layout. With `flex-wrap: wrap`, `align-content` distributes the lines themselves.",
       "**Writing modes.** The main axis follows the text direction: in a right-to-left page, `row` runs right to left and `flex-start` is the right edge. That’s usually what you want.",
       "**`gap` in flexbox** is supported in all current browsers (it was grid-only until around 2021); older tutorials use margins instead.",
       "**Flex or grid inside?** Flexbox sizes items from their content outwards, so rows of different-length items look natural but don’t line up from row to row. When columns must align across rows, switch to grid."
@@ -2084,7 +2084,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Reading the Styles pane** (Firefox calls it Rules): rules are listed with the strongest at the top, each with the file and line it came from. A line through a declaration means it was overridden; a line plus a warning icon means it’s invalid. Sections such as “Inherited from body” show inherited values. The **Computed** tab shows the final value of each property and which rule set it, and a box-model diagram.",
-      "**Experiment live.** Untick declarations, edit values, add a property by clicking inside a rule, or add a class with the `.cls` button (Chrome and Edge). Changes vanish on reload, so copy the fix into your file.",
+      "**Experiment live.** Uncheck declarations, edit values, add a property by clicking inside a rule, or add a class with the `.cls` button (Chrome and Edge). Changes vanish on reload, so copy the fix into your file.",
       "**Caching.** If an edited CSS file seems to have no effect, the browser may be using a cached copy: reload with [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] ([[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:R]] on a Mac in Chrome, Edge and Firefox).",
       "**Quick visual checks.** `outline: 2px solid red` on a suspect element shows its box without changing layout (outlines take no space). A bright `background-color` on `body` confirms the stylesheet loads.",
       "**Work in small steps.** Change one thing, reload, look. If you change several things at once and it works (or breaks), you won’t know which change did it."
@@ -2275,7 +2275,7 @@ ICA.addUnit({
      {t:"`rem` text is sharper on high-resolution screens", why:"Both are drawn equally sharply. The difference is how they respond to settings."},
      {t:"Zoom doesn’t work on `px` text", why:"Page zoom enlarges `px` text too. The difference is the default text-size setting."}
    ]},
-   {id:"t2u3-q24", lesson:"t2u3-l3", level:3, q:"Fatima’s design uses mid-gray text `#777777` on white for body copy. A checker says 4.48:1. Her colleague says “that rounds to 4.5, it passes”. Who’s right?", options:[
+   {id:"t2u3-q24", lesson:"t2u3-l3", level:3, q:"Fatima’s design uses mid-gray text `#777777` on white for body text. A checker says 4.48:1. Her colleague says “that rounds to 4.5, it passes”. Who’s right?", options:[
      {t:"The checker: thresholds aren’t rounded, so 4.48:1 fails", ok:true, why:"The WAI guidance says the ratios are exact thresholds. A slightly darker gray, such as `#767676` (4.54:1), solves it with no visible change in style."},
      {t:"The colleague: ratios are rounded to one decimal place", why:"WCAG explicitly says not to round; 4.499:1 fails."},
      {t:"It passes because gray is a neutral color", why:"Contrast depends only on brightness difference, not on which color is used."},

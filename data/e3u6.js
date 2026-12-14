@@ -1095,7 +1095,7 @@ ICA.addUnit({
         {
           book:"taekim",
           where:"Essential Grammar, “Desire and Suggestions”, sections “Making a motion to do something using the volitional form (casual)” and “(polite)”",
-          note:"The conjugation rules for ～よう/～おう, the exceptions しよう and こよう, and the polite ～ましょう."
+          note:"The conjugation rules for ～よう and ～おう, the exceptions しよう and こよう, and the polite ～ましょう."
         }
       ]
     },
@@ -1496,7 +1496,7 @@ ICA.addUnit({
             {
               table:[
                 ["Word", "と form", "Meaning"],
-                ["[押]{お}す (press)", "[押]{お}すと", "if/when you press"],
+                ["[押]{お}す (press)", "[押]{お}すと", "if or when you press"],
                 ["ない (there isn’t)", "ないと", "without, if there isn’t"],
                 ["[寒]{さむ}い (cold)", "[寒]{さむ}いと", "when it is cold"],
                 ["[雨]{あめ} (rain)", "雨だと", "when it rains"]
@@ -1837,7 +1837,7 @@ ICA.addUnit({
             "**Answers to Your turn 1.** 1 よんだら. 2 おきたら. 3 きたら (from [来]{き}た). 4 さむかったら. 5 ひまだったら. 6 やすみだったら. 7 いかなかったら. Each one is the plain past + ら.",
             "The “past” in the form doesn’t make the condition past. It means that X is complete before Y happens. That gives たら three uses:",
             {
-              ex:"雨だったら、[家]{いえ}で[映画]{えいが}を[見]{み}ましょう。\nIf it rains, let’s watch a movie at home. (if)\n\n[十時]{じゅうじ}になったら、[出]{で}かけましょう。\nLet’s go out when it gets to ten. (once: ten o’clock will surely come)\n\n[家]{いえ}に[帰]{かえ}ったら、[荷物]{にもつ}が[届]{とど}いていました。\nWhen I got home, a parcel had arrived. (past: what I found)",
+              ex:"雨だったら、[家]{いえ}で[映画]{えいが}を[見]{み}ましょう。\nIf it rains, let’s watch a movie at home. (if)\n\n[十時]{じゅうじ}になったら、[出]{で}かけましょう。\nLet’s go out when it gets to ten. (once: ten o’clock will surely come)\n\n[家]{いえ}に[帰]{かえ}ったら、[荷物]{にもつ}が[届]{とど}いていました。\nWhen I got home, a package had arrived. (past: what I found)",
               label:"Three uses of たら"
             }
           ]
@@ -2194,7 +2194,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "Use the guide. Write the conditional form of the verb in brackets.",
+            "Use the guide. Write the conditional form of the verb in parentheses.",
             {
               ol:[
                 "A：[明日]{あした}、[美術館]{びじゅつかん}に[行]{い}きます。 B：[美術館]{びじゅつかん}に___、[月曜日]{げつようび}は[休]{やす}みですよ。 ([行]{い}く)",
@@ -2387,7 +2387,7 @@ ICA.addUnit({
       },
       goals:[
         "Choose あげる, くれる or もらう by the direction of the giving, from your point of view",
-        "Mark the giver and the receiver with the right particles (は/が, に, から)",
+        "Mark the giver and the receiver with the right particles (は or が, に, から)",
         "Treat family and your own group as “your side” (ウチ) when choosing くれる"
       ],
       learn:[
@@ -2444,7 +2444,7 @@ ICA.addUnit({
         {
           h:"くれる: giving to you and your side",
           body:[
-            "Use くれる when someone gives something to you, or to someone on your side: your family, and often your own group, team or company when you talk to outsiders. This idea of an inside group (ウチ) and an outside group (ソト) runs through Japanese; and you will meet it again with polite speech in Unit 7.",
+            "Use くれる when someone gives something to you, or to someone on your side: your family, and often your own group, team or company when you talk to outsiders. This idea of an inside group (ウチ) and an outside group (ソト) runs through Japanese, and you will meet it again with polite speech in Unit 7.",
             {
               ex:"[友達]{ともだち}が[誕生日]{たんじょうび}のプレゼントをくれました。\nMy friend gave me a birthday present.\n\n[隣]{となり}の[人]{ひと}が[弟]{おとうと}にお[菓子]{かし}をくれました。\nThe neighbor gave my little brother some candy.\n\nこれ、[父]{ちち}がくれた[時計]{とけい}です。\nThis is a watch my father gave me.",
               label:"くれる"
@@ -2508,7 +2508,7 @@ ICA.addUnit({
           h:"The same gift, told three ways",
           body:[
             "**Answers to Your turn 2.** 1 [私]{わたし}は[友達]{ともだち}にCDをもらいました。 2 [母]{はは}に[手紙]{てがみ}をもらいました。 (から works too.) 3 ケンさんはアナさんに[花]{はな}をもらいました。",
-            "Every gift has a giver and a receiver. Before you choose a verb, ask two questions: who is the receiver, and is the receiver me or my side? Then: me or my side → くれる (giver が) or もらう (receiver は, giver に). Someone else → あげる (giver は, receiver に) or もらう.",
+            "Every gift has a giver and a receiver. Before you choose a verb, ask two questions: who is the receiver, and is the receiver me or my side? If it is you or your side, use くれる (giver が) or もらう (receiver は, giver に). If it is someone else, use あげる (giver は, receiver に) or もらう.",
             {
               ex:"ケンさんは[私]{わたし}にケーキをくれました。\nKen gave me some cake.\n\n[私]{わたし}はケンさんにケーキをもらいました。\nI got some cake from Ken.\n\n[私]{わたし}はケンさんにケーキをあげました。\nI gave Ken some cake.",
               label:"Who gives, who receives?"
@@ -3206,7 +3206,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Finish each sentence with ～てもいいです, ～てはいけません, ～なければなりません or ～なくてもいいです. The meaning is in brackets.",
+            "Finish each sentence with ～てもいいです, ～てはいけません, ～なければなりません or ～なくてもいいです. The meaning is in parentheses.",
             {
               ol:[
                 "[図書館]{としょかん}で[大]{おお}きい[声]{こえ}で[話]{はな}し___。 (must not)",
@@ -3272,7 +3272,7 @@ ICA.addUnit({
             {v:"かかなくてもいいです", why:"That means “I don’t have to write it”, the opposite."},
             {v:"かかなければなりませんです", why:"ません is already polite, so です doesn’t follow it."}
           ],
-          why:"ない-form 書かない → ない becomes なければ → + なりません (or いけません): 書かなければなりません, literally “if I don’t write it, it won’t do”.",
+          why:"Start from the ない-form 書かない, change ない to なければ, and add なりません (or いけません): 書かなければなりません, literally “if I don’t write it, it won’t do”.",
           accept:["書かなければなりません", "書かなければいけません"],
           hint2:"Start from the ない-form: 書かない.",
           book:"Write the polite “must” form of 書く in hiragana, with ～なければ: 「金曜日までにレポートを___。」"
@@ -3311,7 +3311,7 @@ ICA.addUnit({
           id:"e3u6-l5-x10",
           after:8,
           type:"type",
-          q:"Tomorrow is a holiday. Mariya tells Toby: “You don’t have to get up early.” Type the missing part in hiragana: 「[明日]{あした}は[休]{やす}みだから、[早]{はや}く___いいよ。」 ([起]{お}きる, get up)",
+          q:"Tomorrow is a day off. Mariya tells Toby: “You don’t have to get up early.” Type the missing part in hiragana: 「[明日]{あした}は[休]{やす}みだから、[早]{はや}く___いいよ。」 ([起]{お}きる, get up)",
           answer:["おきなくても", "おきなくて"],
           wrongs:[
             {v:"おきても", why:"[起]{お}きてもいい means “you may get up”: permission. “Don’t have to” starts from the ない-form: [起]{お}きなくてもいい."},
@@ -3376,7 +3376,7 @@ ICA.addUnit({
               "Choose a place: your home, a gym, a library, a workplace or a club.",
               "Write two rules for each corner of the square: ～てもいいです, ～てはいけません, ～なければなりません and ～なくてもいいです.",
               "Model (a library): [飲]{の}み[物]{もの}を[飲]{の}んでもいいです。[電話]{でんわ}で[話]{はな}してはいけません。[本]{ほん}は[二週間]{にしゅうかん}で[返]{かえ}さなければなりません。[予約]{よやく}しなくてもいいです。",
-              "Check yours. ～てもいい and ～てはいけない start from the て-form, while ～なければ and ～なくても start from the ない-form. The “must not” and “don’t have to” sentences say different things.",
+              "Check yours. ～てもいい and ～てはいけない start from the て-form, while ～なければ and ～なくても start from the ない-form.",
               "Read them aloud. Check that the “must not” and “don’t have to” sentences really say different things."
             ],
             write:"…てもいいです。…てはいけません。…なければなりません。…なくてもいいです。"
@@ -3692,7 +3692,7 @@ ICA.addUnit({
         {
           book:"taekim",
           where:"Special Expressions, “Unintended Actions” (sections “Using 「しまう」 with other verbs”, “Using the casual version of 「～てしまう」” and “Another meaning of 「しまう」”)",
-          note:"～てしまう for unintended actions, the casual ～ちゃう/～じゃう, and しまう meaning “finish completely”."
+          note:"～てしまう for unintended actions, the casual ～ちゃう and ～じゃう, and しまう meaning “finish completely”."
         },
         {
           book:"taekim",
@@ -4142,7 +4142,7 @@ ICA.addUnit({
                 "**でしょうか** makes Yến’s question softer and more polite than ですか: she is asking for Fumiko’s opinion, not for a fact.",
                 "**[降]{ふ}るかもしれないと[言]{い}っていました**: a forecast passed on with と[言]{い}う, in the plain form inside the quote.",
                 "**[干]{ほ}したほうがいいですね**: advice from an older person to a younger one, softened with ね.",
-                "**[起]{お}きてみます / 見てみます**: trying something to see how it goes. 見てみる is fine, because the first verb really is 見る."
+                "**[起]{お}きてみます and 見てみます**: trying something to see how it goes. 見てみる is fine, because the first verb really is 見る."
               ]
             }
           ]
@@ -4246,7 +4246,7 @@ ICA.addUnit({
             {v:"のまないで", why:"～ないで is for requests ([飲]{の}まないでください). Before ほうがいい, use the plain ない-form: [飲]{の}まない."},
             {v:"のんだ", why:"That gives the opposite advice: “you’d better drink”."}
           ],
-          why:"[飲]{の}む → [飲]{の}まない (godan: む → ま + ない). ない-form + ほうがいい = “you’d better not”.",
+          why:"[飲]{の}む → [飲]{の}まない (godan: む → ま + ない). The ない-form + ほうがいい means “you’d better not”.",
           accept:["飲まない"],
           book:"Write in hiragana: 「お酒は___ほうがいいよ。」 (You’d better not drink alcohol. 飲む, のむ)"
         },
@@ -4572,7 +4572,7 @@ ICA.addUnit({
       title:"The volitional form and つもり",
       aka:["volitional", "ikou-kei", "let's", "～よう", "～おう", "～ようとおもう", "tsumori", "yotei"],
       tags:["japanese", "grammar", "n4", "verbs"],
-      summary:"The casual “let’s / shall I / I’ll” form ([行]{い}こう, [食]{た}べよう), and talking about intentions with ～ようと[思]{おも}う, つもり and [予定]{よてい}.",
+      summary:"The casual form for “let’s”, “shall I?” and “I’ll” ([行]{い}こう, [食]{た}べよう), and talking about intentions with ～ようと[思]{おも}う, つもり and [予定]{よてい}.",
       levels:{
         starter:[
           "The **volitional form** is the casual version of ～ましょう. It shows your will: what you suggest, offer or decide to do: [行]{い}こう (let’s go), [食]{た}べよう (let’s eat).",
@@ -4595,7 +4595,7 @@ ICA.addUnit({
           "**～ようと[思]{おも}う.** ～ようと[思]{おも}います states an intention now; ～ようと[思]{おも}っています is an intention held for a while, and is required for other people: あおいさんは[車]{くるま}を[買]{か}おうと[思]{おも}っています. Don’t confuse it with 行くと[思]{おも}います, “I think (someone) will go”.",
           "**つもり** follows the dictionary form or the ない-form: 行くつもりです, 行かないつもりです. ～つもりはありません (“no intention of”) is stronger. The past ～つもりでした often means a plan that didn’t happen.",
           "**[予定]{よてい}** is for arrangements and schedules: [電車]{でんしゃ}は[三時]{さんじ}に[着]{つ}く[予定]{よてい}です. Only people have つもり.",
-          "**A rough scale:** ～たい (wish) → ～ようと[思]{おも}っている (intention) → つもり (firm plan) → [予定]{よてい} (arranged). The middle two overlap a lot."
+          "**A rough scale**, from least to most fixed: ～たい (wish), ～ようと[思]{おも}っている (intention), つもり (firm plan) and [予定]{よてい} (arranged). The middle two overlap a lot."
         ],
         pro:[
           "**Grammar terms.** The volitional form is called [意向形]{いこうけい} in many textbooks for learners. In Japanese school grammar it is analyzed as a stem plus the auxiliary う or よう, which in older Japanese also expressed conjecture. That older meaning survives in written phrases and in だろう, which comes from であろう (である + う).",
@@ -4643,7 +4643,7 @@ ICA.addUnit({
           "**Limits.** After と, the result can’t be a request, invitation, offer or plan. After ば, the same is usually true when the condition is an action and the same person does both ([着]{つ}けば, 行けば); with a state (あれば, よければ, なければ) a request is fine. たら has no such limit. With たら the condition comes first; with なら the result can come first: [旅行]{りょこう}に[行]{い}くなら、ガイドブックを[買]{か}います (buy before going).",
           "**Past events.** “When I did X, I found Y” uses たら or と: [家]{いえ}に[帰]{かえ}ったら／[帰]{かえ}ると、[荷物]{にもつ}が[届]{とど}いていました.",
           "**Overlaps.** General truths accept と, ば and たら ([春]{はる}になると／なれば／なったら). Advice questions accept ば and たら, and often と (どうすればいい？ どうしたらいい？ どうするといい？). A state plus a request accepts ば, たら and なら.",
-          "**Choosing:** (1) topic, the other person’s words, or result first → なら; (2) “once” → たら; (3) request or plan → たら (ば with states); (4) always follows → と; (5) past discovery → たら or と; (6) unsure → たら."
+          "**Choosing.** Ask in order. (1) Are you taking up a topic or the other person’s words, or must the result come first? Use なら. (2) Is it “once”? Use たら. (3) Does a request or plan follow? Use たら, or ば after a state. (4) Does the result always follow? Use と. (5) Is it a past discovery? Use たら or と. (6) Still unsure? Use たら."
         ],
         pro:[
           "**Where the forms come from.** ば attaches to the form school grammar calls the [仮定形]{かていけい}, which descends from the classical [已然形]{いぜんけい}. In Classical Japanese, [已然形]{いぜんけい} + ば meant “because” or “when”, and the [未然形]{みぜんけい} + ば meant “if”; modern ば took over the “if” meaning. たら comes from たらば (the old auxiliary たり), and なら from ならば (the copula なり). ならば and たらば survive as formal variants.",
@@ -4687,11 +4687,11 @@ ICA.addUnit({
               ["Verb", "Subject", "Direction", "Polite"],
               ["あげる", "giver", "away from me, or between others", "さしあげる"],
               ["くれる", "giver", "to me or my side", "くださる"],
-              ["もらう", "receiver", "from anyone (giver に/から)", "いただく"]
+              ["もらう", "receiver", "from anyone (giver に or から)", "いただく"]
             ]
           },
           "**My side.** Your family, and often your own group when you speak to outsiders, count as “your side” (ウチ). Gifts coming to them take くれる: [隣]{となり}の[人]{ひと}が[弟]{おとうと}にお[菓子]{かし}をくれました. Gifts you give them still take あげる.",
-          "**Particles.** Giver は/が, receiver に, thing を. With もらう, the giver is に or から; from an organization, から is the usual choice: [会社]{かいしゃ}からボーナスをもらいました.",
+          "**Particles.** The giver takes は or が, the receiver に, and the thing を. With もらう, the giver is に or から; from an organization, から is the usual choice: [会社]{かいしゃ}からボーナスをもらいました.",
           "**Polite forms.** さしあげる and いただく are humble ([謙譲語]{けんじょうご}); くださる is respectful ([尊敬語]{そんけいご}), with the irregular ます-form くださいます. やる is used for animals and plants (and casually for younger family); many people use あげる there too.",
           "**Favors.** With ～てもらう, the helper takes に. With ～てあげる, the person keeps the verb’s own particle ([友達]{ともだち}を[手伝]{てつだ}う, [妹]{いもうと}に[読]{よ}む); verbs that hand something over can add に ([妹]{いもうと}に[本]{ほん}を[買]{か}ってあげる); otherwise use の ([友達]{ともだち}の[荷物]{にもつ}を[持]{も}ってあげる).",
           "**Requests**, from casual to very polite: ～てくれない？, ～てくれませんか, ～てもらえませんか, ～てくださいませんか or ～ていただけませんか.",
@@ -4737,10 +4737,10 @@ ICA.addUnit({
           {
             table:[
               ["Pattern", "Meaning", "Casual", "Example"],
-              ["～てしまう", "finish completely", "～ちゃう / ～じゃう", "[全部]{ぜんぶ}[読]{よ}んでしまった。"],
-              ["～てしまう", "regret, accident", "～ちゃう / ～じゃう", "[財布]{さいふ}を[落]{お}としちゃった。"],
-              ["～ておく", "do in advance", "～とく / ～どく", "[飲]{の}み[物]{もの}を[冷]{ひ}やしておく。"],
-              ["～ておく", "leave as it is", "～とく / ～どく", "そのままにしておいて。"]
+              ["～てしまう", "finish completely", "～ちゃう or ～じゃう", "[全部]{ぜんぶ}[読]{よ}んでしまった。"],
+              ["～てしまう", "regret, accident", "～ちゃう or ～じゃう", "[財布]{さいふ}を[落]{お}としちゃった。"],
+              ["～ておく", "do in advance", "～とく or ～どく", "[飲]{の}み[物]{もの}を[冷]{ひ}やしておく。"],
+              ["～ておく", "leave as it is", "～とく or ～どく", "そのままにしておいて。"]
             ]
           },
           "**Conjugation.** Only the helper changes. しまう is a godan verb in う (しまいます, しまった, しまおう); おく is a godan verb in く (おきます, おいて, おいた). The casual ～ちゃう and ～とく conjugate the same way: [食]{た}べちゃった, 食べちゃおう; [買]{か}っといて, [買]{か}っとかない.",
@@ -4750,7 +4750,7 @@ ICA.addUnit({
         ],
         pro:[
           "**Meaning.** The main verb しまう means “put away, finish”. As a helper it marks completion, and from there the sense of something irreversible and regrettable. Tae Kim presents “unintended action” as the main meaning and “finish completely” as a separate one; most learner grammars present both together, as in this unit.",
-          "**Rough forms.** ～ちまう / ～じまう are even more colloquial contractions of ～てしまう. Tae Kim says they call up the image of a rough, coarse speaker; learners should recognize them, not use them.",
+          "**Rough forms.** ～ちまう and ～じまう are even more colloquial contractions of ～てしまう. Tae Kim says they call up the image of a rough, coarse speaker; learners should recognize them, not use them.",
           "**Deliberately not doing.** ～ないでおく means choosing not to do something for now: [彼]{かれ}には[言]{い}わないでおこう (Let’s not tell him yet).",
           "**～ておく, ～てある and ～ている.** ～ておく is the purposeful action (someone does it, for later). ～てある describes the resulting state of a transitive verb’s action, often prepared for later: [窓]{まど}が[開]{あ}けてある (Unit 7, [[te-aru]]). ～ている with an intransitive verb describes a state with no implied doer: [窓]{まど}が[開]{あ}いている. See {{transitive-intransitive}}.",
           "**Spoken sounds.** In fast speech, ～ておく after a verb in で gives ～どく: [読]{よ}んでおく → 読んどく; ～てしまう after で gives ～じゃう: [死]{し}んでしまう → [死]{し}んじゃう."
@@ -4797,7 +4797,7 @@ ICA.addUnit({
           "**ならない or いけない?** Some textbooks link ならない with general rules and duties and いけない with one person’s situation; in everyday speech the two are largely interchangeable.",
           "**Irregular verbs.** する → しなければ; [来]{く}る → [来]{こ}なければ (read こなければ).",
           "**Don’t have to.** ～なくてもいいです, ～なくても[大丈夫]{だいじょうぶ}です, ～なくてもかまいません (a little more formal); casual ～なくていい. It is the usual “no” answer to ～なければなりませんか.",
-          "**The square.** ～てもいい (may) · ～てはいけない (must not) · ～なければならない (must) · ～なくてもいい (don’t have to): doing or not doing, combined with OK or not OK.",
+          "**The square.** Four patterns combine doing or not doing with OK or not OK: ～てもいい (may), ～てはいけない (must not), ～なければならない (must) and ～なくてもいい (don’t have to).",
           "**Adjectives and nouns** follow the same pattern: [静]{しず}かでなければなりません (must be quiet), [学生]{がくせい}でなければなりません (must be a student), [新]{あたら}しくなくてもいいです (doesn’t have to be new)."
         ],
         pro:[
@@ -4846,7 +4846,7 @@ ICA.addUnit({
         "advice"
       ],
       tags:["japanese", "grammar", "n4"],
-      summary:"Two levels of guessing (～かもしれない “maybe”, ～でしょう/～だろう “probably”), trying something out with ～てみる, and giving advice with ～たほうがいい and ～ないほうがいい.",
+      summary:"Two levels of guessing (～かもしれない “maybe”, ～でしょう and ～だろう “probably”), trying something out with ～てみる, and giving advice with ～たほうがいい and ～ないほうがいい.",
       levels:{
         starter:[
           "Four patterns for everyday conversation: two for guessing, one for trying, one for advice.",
@@ -4857,9 +4857,9 @@ ICA.addUnit({
           {
             list:[
               "**かもしれない**: maybe. Polite かもしれません, casual かも.",
-              "**でしょう / だろう**: probably. More sure than かもしれない.",
+              "**でしょう and だろう**: probably. More sure than かもしれない.",
               "**～てみる**: try something and see. Usually written みる, in hiragana.",
-              "**～たほうがいい**: you’d better. Don’t: ～ないほうがいい."
+              "**～たほうがいい**: you’d better. For “you’d better not”, use ～ないほうがいい."
             ]
           },
           {key:"Nouns and な-adjectives join かもしれない and でしょう with no だ: 雨かもしれません, [暇]{ひま}でしょう."},
@@ -4870,14 +4870,14 @@ ICA.addUnit({
           {
             table:[
               ["Pattern", "Built from", "Example"],
-              ["～かもしれない", "plain form; noun / な-adj directly", "[降]{ふ}るかもしれない, [雨]{あめ}かもしれない"],
-              ["～でしょう / ～だろう", "plain form; noun / な-adj directly", "[降]{ふ}るでしょう, [静]{しず}かだろう"],
+              ["～かもしれない", "plain form; nouns and な-adjectives join directly", "[降]{ふ}るかもしれない, [雨]{あめ}かもしれない"],
+              ["～でしょう / ～だろう", "plain form; nouns and な-adjectives join directly", "[降]{ふ}るでしょう, [静]{しず}かだろう"],
               ["～てみる", "て-form + みる (ichidan)", "[着]{き}てみる, [着]{き}てみた, [着]{き}てみたい"],
-              ["～たほうがいい", "た-form / ない-form + ほうがいい", "[休]{やす}んだほうがいい, [無理]{むり}しないほうがいい"]
+              ["～たほうがいい", "た-form or ない-form + ほうがいい", "[休]{やす}んだほうがいい, [無理]{むり}しないほうがいい"]
             ]
           },
           {h:"How sure?"},
-          "A rough scale: a plain statement (certain) → きっと～でしょう → たぶん～でしょう or ～と[思]{おも}います → ～かもしれない → たぶん～ないでしょう. In conversation, ～と[思]{おも}います is the everyday way to give your own guess; でしょう is typical of forecasts, the news and explanations, and だろう of writing. A bare spoken だろう can sound blunt.",
+          "A rough scale, from most to least sure: a plain statement (certain), きっと～でしょう, たぶん～でしょう or ～と[思]{おも}います, ～かもしれない, and たぶん～ないでしょう. In conversation, ～と[思]{おも}います is the everyday way to give your own guess; でしょう is typical of forecasts, the news and explanations, and だろう of writing. A bare spoken だろう can sound blunt.",
           {h:"Other jobs of でしょう"},
           "A rising でしょう？ (casual でしょ？) checks that the listener agrees: いい[天気]{てんき}でしょう？ でしょうか softens a question: [駅]{えき}はどこでしょうか. Don’t confuse でしょう with ましょう (let’s).",
           {h:"Try out or try hard?"},
@@ -4891,8 +4891,8 @@ ICA.addUnit({
           "**でしょう with polite verbs.** In very formal speech you may hear ～ますでしょうか, as in [教]{おし}えていただけますでしょうか. It is very common in business emails and widely accepted, though some people feel it is more polite than it needs to be. ～ていただけますか, or a plain form + でしょうか ([教]{おし}えていただけるでしょうか), is always safe.",
           "**The た-form in advice.** Why past? One explanation is that ～たほうがいい pictures the action as already done and judges that outcome. Whatever the history, the pattern is fixed: ～たほうがいい for doing, ～ないほうがいい for not doing.",
           "**～てみる with other helpers.** ～てみる combines freely: ～てみたい (want to try), ～てみてください (please try), ～てみようと[思]{おも}う (I’m thinking of trying). With ～てみたら, a past story often reports a discovery: [開]{あ}けてみたら、[空]{から}だった (When I opened it, it turned out to be empty).",
-          "**Other ways to advise.** ～ばいい / ～たらいい (it would be good to…) sound lighter than ～たほうがいい and are common answers to どうすればいいですか: [先生]{せんせい}に[聞]{き}けばいいですよ. ～べきだ (should, must morally) is N3 and much stronger ({{hazu-wake-beki}}).",
-          "**Next steps.** Unit 7 adds ways to say **how** you know something: ～そう (it looks like), ～そうだ (I hear), ～ようだ / ～みたい (it seems) and ～らしい (apparently). They combine with the scale of certainty above."
+          "**Other ways to advise.** ～ばいい and ～たらいい (it would be good to…) sound lighter than ～たほうがいい and are common answers to どうすればいいですか: [先生]{せんせい}に[聞]{き}けばいいですよ. ～べきだ (should, must morally) is N3 and much stronger ({{hazu-wake-beki}}).",
+          "**Next steps.** Unit 7 adds ways to say **how** you know something: ～そう (it looks like), ～そうだ (I hear), ～ようだ and ～みたい (it seems) and ～らしい (apparently). They combine with the scale of certainty above."
         ]
       },
       related:["conditionals-to-ba-tara-nara", "volitional-form", "must-and-dont-have-to", "appearance-sou-you-rashii", "hedging-japanese"],
@@ -4929,7 +4929,7 @@ ICA.addUnit({
     {
       id:"volitional-form",
       term:"Volitional form",
-      def:"The casual “let’s / shall I / I’ll” form: godan verbs move to the お row + う ([行]{い}く → 行こう), ichidan verbs take よう ([食]{た}べる → 食べよう), する → しよう, [来]{く}る → [来]{こ}よう. Polite equivalent: ～ましょう.",
+      def:"The casual form for “let’s”, “shall I?” and “I’ll”: godan verbs move to the お row + う ([行]{い}く → 行こう), ichidan verbs take よう ([食]{た}べる → 食べよう), する → しよう, [来]{く}る → [来]{こ}よう. Polite equivalent: ～ましょう.",
       codex:"volitional-form"
     },
     {
@@ -4983,13 +4983,13 @@ ICA.addUnit({
     {
       id:"te-shimau",
       term:"～てしまう",
-      def:"て-form + しまう: the action is completely finished, or it happened with regret or by accident ([傘]{かさ}を[忘]{わす}れてしまいました). Casual: ～ちゃう / ～じゃう.",
+      def:"て-form + しまう: the action is completely finished, or it happened with regret or by accident ([傘]{かさ}を[忘]{わす}れてしまいました). Casual forms: ～ちゃう and ～じゃう.",
       codex:"te-shimau-te-oku"
     },
     {
       id:"te-oku",
       term:"～ておく",
-      def:"て-form + おく: do something in advance so it is ready for later ([予約]{よやく}しておきます), or leave something as it is. Casual: ～とく / ～どく.",
+      def:"て-form + おく: do something in advance so it is ready for later ([予約]{よやく}しておきます), or leave something as it is. Casual forms: ～とく and ～どく.",
       codex:"te-shimau-te-oku"
     },
     {
@@ -5012,7 +5012,7 @@ ICA.addUnit({
     },
     {
       id:"deshou-darou",
-      term:"～でしょう / ～だろう (probably)",
+      term:"～でしょう and ～だろう (probably)",
       def:"A plain form + でしょう (polite) or だろう (plain): “probably”. Nouns and な-adjectives join directly: [雨]{あめ}でしょう. A rising でしょう？ checks agreement; でしょうか is a softer ですか.",
       codex:"guessing-trying-advice"
     },
@@ -5523,7 +5523,7 @@ ICA.addUnit({
       level:1,
       q:"How do you say “I must write (it)” politely, with [書]{か}く?",
       options:[
-        {t:"書かなければなりません", ok:true, why:"ない-form 書かない → drop い → ければ → なりません."},
+        {t:"書かなければなりません", ok:true, why:"Start from the ない-form 書かない, drop い, add ければ, then add なりません."},
         {t:"書かないければなりません", why:"The い of ない must be dropped before ければ."},
         {t:"書きなければなりません", why:"The ない-form of 書く is 書かない (あ row), not 書きない."},
         {t:"書けなければなりません", why:"This is built on the potential 書ける: “must be able to write”."}
@@ -5658,7 +5658,7 @@ ICA.addUnit({
         {t:"[行]{い}かないほうがいいです。", ok:true, why:"Negative advice uses the plain non-past ない-form + ほうがいい."},
         {t:"[行]{い}かなかったほうがいいです。", why:"The past negative isn’t used for advice. Use 行かないほうがいい."},
         {t:"[行]{い}かないでほうがいいです。", why:"～ないで is for requests (行かないでください). Before ほうがいい, use 行かない."},
-        {t:"[行]{い}ったほうがよくないです。", why:"This is an unusual way to say it and sounds unnatural. Negative advice is 行かないほうがいいです."}
+        {t:"[行]{い}ったほうがよくないです。", why:"Literally “having gone is not good”: this is not how Japanese gives advice. Negative advice is 行かないほうがいいです."}
       ]
     },
     {

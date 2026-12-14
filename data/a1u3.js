@@ -474,7 +474,7 @@ ICA.addUnit({
       {lead:"Many speakers start a sentence strong and finish it in a whisper."},
       "This is [[trailing-off|trailing off]]. It happens when the breath runs low, when a speaker drops their pitch and energy at every period, or when they are unsure. The problem is that in English, the end of a sentence often carries the new, important information (“…at **four o’clock**”, “…costs **twelve dollars**”).",
       {h:"Your turn 3"},
-      "In this transcript of a phone message, the words in brackets were hard to hear. In your notes, explain what kind of information was lost and suggest two fixes.",
+      "In this transcript of a phone message, the words in parentheses were hard to hear. In your notes, explain what kind of information was lost and suggest two fixes.",
       {ex:"Hi, it’s Priya from the dental office. Your appointment has moved to (next Tuesday). Please arrive (ten minutes early) and bring (your insurance card). If you can’t come, call us at (five-five-five, two-one-eight-four).", label:"Your turn 3: a message that fades"},
       "A model answer is at the start of the next part."
     ]},

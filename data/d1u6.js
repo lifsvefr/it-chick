@@ -136,7 +136,7 @@ ICA.addUnit({
       {t:"A is printed farther away", why:"Both are on the same page at the same distance."}
     ]},
     {id:"d1u6-l1-x3", after:3, type:"match", q:"Match each job to a sensible starting size for its body text.", pairs:[
-      ["A printed report","10–12 pt","Butterick’s range for print body text."],
+      ["A printed report","10–12 pt","This is Butterick’s range for print body text."],
       ["A website","16 px or more","16 px is the usual browser default."],
       ["An iPhone app at the default setting","17 pt","This is Apple’s default body size."],
       ["A slide read across a room","Much bigger than any of these","The reading distance is several meters."]
@@ -570,7 +570,7 @@ ICA.addUnit({
       {t:"The line height changes to match the new size", why:"Line height is a separate setting."}
     ]},
     {id:"d1u6-l3-x6", after:5, type:"mcq", q:"An article on a phone held upright shows about 38 characters per line at 17 px. What should the designer do?", options:[
-      {t:"Keep it: short lines are normal on narrow screens", ok:true, why:"Don’t shrink text to reach 45 on a phone; comfort of size comes first."},
+      {t:"Keep it: short lines are normal on narrow screens", ok:true, why:"Don’t shrink text to reach 45 on a phone. A comfortable size comes first."},
       {t:"Make the text 12 px so that more characters fit on each line of the screen", why:"Small text on a phone hurts reading more than a short measure."},
       {t:"Split the text into two columns", why:"Two columns on a narrow phone make lines even shorter."},
       {t:"Turn the text sideways", why:"Readers shouldn’t have to rotate the phone to read."}
@@ -898,7 +898,7 @@ ICA.addUnit({
     {id:"d1u6-l5-x6", after:6, type:"mcq", q:"Which headline break is best?", options:[
       {t:"Night walks for / families in the / old town", why:"Each line splits a phrase."},
       {t:"Night walks / for families / in the old town", ok:true, why:"Each line is one phrase."},
-      {t:"Night / walks for families in the old / town", why:"Very uneven lines that split phrases."},
+      {t:"Night / walks for families in the old / town", why:"The lines are very uneven, and they split phrases."},
       {t:"Night walks for families in / the old town", why:"The first line ends on the small word “in”."}
     ]},
     {id:"d1u6-l5-x7", after:6, type:"mcq", q:"In a magazine, the last line of a paragraph appears alone at the top of the next column. What is this problem often called?", options:[
@@ -947,7 +947,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 260"><rect class="d-panel" x="10" y="8" width="200" height="244" rx="4" stroke-width="2"/><rect class="d-rose" x="22" y="20" width="60" height="6" stroke-width="1"/><rect class="d-inkf" x="22" y="34" width="170" height="14"/><rect class="d-inkf" x="22" y="52" width="120" height="14"/><rect class="d-softf" x="22" y="76" width="176" height="7"/><rect class="d-softf" x="22" y="87" width="140" height="7"/><rect class="d-gold" x="22" y="104" width="70" height="5" stroke-width="1"/><rect class="d-inkf" x="22" y="124" width="90" height="8"/><rect class="d-softf" x="22" y="140" width="176" height="4"/><rect class="d-softf" x="22" y="148" width="176" height="4"/><rect class="d-softf" x="22" y="156" width="176" height="4"/><rect class="d-softf" x="22" y="164" width="120" height="4"/><rect class="d-inkf" x="22" y="182" width="80" height="8"/><rect class="d-softf" x="22" y="198" width="176" height="4"/><rect class="d-softf" x="22" y="206" width="176" height="4"/><rect class="d-softf" x="22" y="214" width="150" height="4"/><rect class="d-soft" x="22" y="232" width="110" height="4" stroke-width="1"/><g><text class="s" x="220" y="27">kicker</text><text class="s" x="220" y="50">headline</text><text class="s" x="220" y="88">standfirst</text><text class="s" x="220" y="110">byline</text><text class="s" x="220" y="132">subheading</text><text class="s" x="220" y="156">body text</text><text class="s" x="220" y="236">caption or note</text></g><path class="d-soft" d="M86 23 H216 M196 46 H216 M202 84 H216 M96 107 H216 M116 128 H216 M202 152 H216 M136 234 H216" stroke-width="1" stroke-dasharray="2 3"/></svg>', alt:"A sketch of an article page with labels. At the top, a small colored label: kicker. Below it, two thick dark lines: headline. Then two medium lines: standfirst. Then a short thin line: byline. Then a short bold line: subheading, followed by gray lines: body text. A second subheading and more body text. At the bottom, a thin light line: caption or note.", cap:"The levels of a typical article."},
       {list:[
         "**[[kicker|Kicker]]:** a small label above the headline that names the section or topic, often in tracked capitals.",
-        "**Headline:** the title. The biggest text.",
+        "**Headline:** the title, and the biggest text on the page.",
         "**[[standfirst|Standfirst]]** (also called a deck or dek): one or two sentences under the headline that sum up the story.",
         "**Byline:** who wrote it.",
         "**Subheadings:** short headings inside the body that break it into parts.",
@@ -1036,8 +1036,8 @@ ICA.addUnit({
       {t:"It should be underlined", why:"Underlines mean links on screens; bold is clearer."}
     ]},
     {id:"d1u6-l6-x2", after:1, type:"match", q:"Match each part of an article to its job.", pairs:[
-      ["Kicker","Names the section or topic above the headline","Often small tracked capitals."],
-      ["Standfirst","Sums up the story in a sentence or two","Also called a deck or dek."],
+      ["Kicker","Names the section or topic above the headline","It is often set in small tracked capitals."],
+      ["Standfirst","Sums up the story in a sentence or two","It is also called a deck or dek."],
       ["Byline","Says who wrote it","It is usually small."],
       ["Subheading","Breaks the body into parts","It is bold, with space above it."]
     ]},
@@ -1058,7 +1058,7 @@ ICA.addUnit({
     {id:"d1u6-l6-x6", after:5, type:"order", q:"Put these parts of a typical article in order from most to least prominent.", items:[
       {t:"Headline", why:"It is the biggest, boldest text."},
       {t:"Standfirst", why:"It is smaller than the headline, but bigger or more striking than the body."},
-      {t:"Subheading", why:"Bold, but close to body size."},
+      {t:"Subheading", why:"It is bold, but close to body size."},
       {t:"Body text", why:"It is set at a comfortable, regular size."},
       {t:"Caption", why:"It is small and often lighter."}
     ]},
@@ -1139,7 +1139,7 @@ ICA.addUnit({
       "**Checklist for Your turn 1.** Your lines should contain:",
       {list:[
         "two **en dashes** (–), in “Monday–Friday” and “9–5”, with no spaces;",
-        "four **curly quotation marks**: “ before Bring and before It’s, and ” after cup, and after free.;",
+        "four **curly quotation marks**: an opening mark (“) before Bring and before It’s, and a closing mark (”) after the comma in cup, and after the period in free;",
         "two **apostrophes** ’ in “It’s” and “it’s”, the closing shape;",
         "one **hyphen** in “well-known”;",
         "one **em dash** (—), here with spaces around it, as printed above."
@@ -1188,7 +1188,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u6-l7-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: a café price list",
        prompt:"Make an A4 price list for a community café. Use the right dashes and quotation marks, set the prices so they line up, and write the opening hours clearly. Then save.",
-       text:"**A café price list.**\n\nThe Corner Café is run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, choose **EB Garamond** and check **Italic**. It is the only typeface in the lab with a true italic.",
+       text:"**A café price list.**\n\nThe Corner Café is run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, check **Italic**. Most of the lab’s typefaces have a true italic; **EB Garamond** has a warm, bookish one that suits a quote.",
        rubric:["Item names and prices line up row by row","The prices are flush right, so the decimal points line up","The hours use en dashes for both ranges","The quote has curly quotation marks, a curly apostrophe and an em dash","Every price is written in the same format","I saved my price list"]},
       "A model is at the start of the next part."
     ]},
@@ -1242,8 +1242,8 @@ ICA.addUnit({
       {t:"B", why:"In B, the wrapped lines go under the bullet."}
     ]},
     {id:"d1u6-l7-x5", after:5, type:"sort", q:"Bullets or numbers?", buckets:["Bulleted list","Numbered list"], items:[
-      {t:"Steps to reset a router", b:1, why:"Order matters."},
-      {t:"Things to bring to a picnic", b:0, why:"Order doesn’t matter."},
+      {t:"Steps to reset a router", b:1, why:"Here the order matters."},
+      {t:"Things to bring to a picnic", b:0, why:"Here the order doesn’t matter."},
       {t:"The top five films of the year, ranked", b:1, why:"A ranking has an order."},
       {t:"Features of a phone plan", b:0, why:"A set of features has no order."},
       {t:"Directions from the station to the hall", b:1, why:"Directions are followed in order."}
@@ -1254,7 +1254,7 @@ ICA.addUnit({
       {t:"A pull quote is always longer than a block quote, and it is always placed at the end of the article", why:"Pull quotes are short, and can go anywhere in the layout."},
       {t:"A block quote must use straight quotation marks", why:"A block quote usually needs no quotation marks at all."}
     ]},
-    {id:"d1u6-l7-x7", after:8, type:"mcq", q:"A store in Germany sees the price “1.500” on a website made in the US. What might a German reader think it means?", options:[
+    {id:"d1u6-l7-x7", after:8, type:"mcq", q:"A shopper in Germany sees the price “1.500” on a website made in the US. What might a German reader think it means?", options:[
       {t:"One thousand five hundred", ok:true, why:"In Germany, the period groups thousands; the decimal mark is a comma."},
       {t:"One and a half", why:"That is what a US reader would mean by 1.500."},
       {t:"Fifteen", why:"No common format reads it as fifteen."},
@@ -1399,9 +1399,9 @@ ICA.addUnit({
     ]},
     {id:"d1u6-l8-x3", after:2, type:"match", q:"Match each term to its description.", pairs:[
       ["System font","Already on the device, loads instantly","Examples are San Francisco, Roboto and Segoe UI."],
-      ["Web font","Downloaded with a page","Adds loading time."],
+      ["Web font","Downloaded with a page","It adds loading time."],
       ["Font stack","A list of fonts to try in order","The browser uses the first one available."],
-      ["Variable font","Many weights in one file","Can save downloads."]
+      ["Variable font","Many weights in one file","It can save downloads."]
     ]},
     {id:"d1u6-l8-x4", after:2, type:"mcq", q:"A website’s web font loads slowly. For a moment, the text appears in a fallback font, then jumps when the web font arrives. How can the designer reduce the jump?", options:[
       {t:"Choose a fallback system font with a similar width and x-height", ok:true, why:"Similar fallbacks keep lines in the same places."},
@@ -1727,15 +1727,15 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l9-x4", after:1, type:"mcq", q:"Which statement about Chinese, Japanese and Korean text is accurate?", options:[
-      {t:"Chinese and Japanese use no spaces between words; Korean does", ok:true, why:"Korean puts spaces between words."},
+      {t:"Chinese and Japanese use no spaces between words; Korean does", ok:true, why:"Chinese and Japanese run words together, while Korean puts spaces between words."},
       {t:"All three use italics for emphasis, the same way that English does", why:"They have no italic tradition; bold or emphasis dots are used."},
       {t:"All three are only written vertically", why:"All three are commonly written horizontally too."},
       {t:"A line may start with any character, including a period", why:"Line-breaking rules stop lines from starting with marks like 。"}
     ]},
     {id:"d1u6-l9-x5", after:2, type:"match", q:"Match each term to its meaning.", pairs:[
       ["Vertical writing","Columns from top to bottom, usually right to left","It is used in Japanese novels and many books in Taiwan."],
-      ["Ruby","Small text beside characters showing how to read them","Above in horizontal text, to the right in vertical text."],
-      ["Furigana","Ruby written in Japanese kana","Helps children and learners."],
+      ["Ruby","Small text beside characters showing how to read them","It goes above horizontal text and to the right of vertical text."],
+      ["Furigana","Ruby written in Japanese kana","It helps children and learners read difficult kanji."],
       ["Kinsoku","Japanese rules about where a line may not break","For example, no 。 at the start of a line."]
     ]},
     {id:"d1u6-l9-x6", after:4, type:"mcq", q:"Why should a designer avoid underlining words in Hindi text?", options:[
@@ -1927,7 +1927,7 @@ ICA.addUnit({
     {id:"d1u6-l10-x6", after:3, type:"sort", q:"Does each choice help most readers, or make reading harder?", buckets:["Helps","Makes it harder"], items:[
       {t:"Body text flush left", b:0, why:"It gives a straight starting edge."},
       {t:"A long warning in capitals and underlined", b:1, why:"Capitals and underlines slow reading."},
-      {t:"Line spacing of about 1.5", b:0, why:"Recommended by WCAG AAA and the BDA."},
+      {t:"Line spacing of about 1.5", b:0, why:"Both WCAG AAA and the BDA recommend it."},
       {t:"Justified text in narrow columns", b:1, why:"It causes uneven gaps and rivers."},
       {t:"Bold for emphasis", b:0, why:"Bold stands out without crowding letters."},
       {t:"Links shown by color alone", b:1, why:"Some readers can’t see the color difference."}
@@ -1993,7 +1993,7 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** checked, line height 1.3. (EB Garamond is the only typeface in the lab with a true italic; with another typeface, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** checked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
+      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** checked, line height 1.3. (Most of the lab’s typefaces have a true italic. Pacifico, Bebas Neue, Comic Relief and the Noto faces don’t, so with those, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** checked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
       "The model uses a serif for reading and a sans serif for small labels: a common pairing from Unit 5. Your plan can be very different and just as good. Check that every number has a reason you can explain."
     ]},
     {h:"Fix a weak type plan", body:[
@@ -2092,7 +2092,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and check **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, check **Italic**. Most typefaces here have a true italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces stay upright. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -2454,7 +2454,7 @@ ICA.addUnit({
      ],
      builder:[
       "**System fonts** (San Francisco on Apple devices, Roboto on many Android phones, Segoe UI on Windows) load instantly. **Web fonts** download with the page; plan a fallback in the font stack with similar width and x-height so the layout doesn’t jump.",
-      "Phones: body 16–18 px, a small scale ratio (about 1.2), full-width single columns of about 35–45 characters. Wide screens: limit the text column to about 60–75 characters and allow bigger heading steps.",
+      "On phones, use body text of 16–18 px, a small scale ratio (about 1.2) and one full-width column of about 35–45 characters. On wide screens, limit the text column to about 60–75 characters and allow bigger heading steps.",
       "In dark mode, light text tends to look heavier; many designers use a slightly lighter weight or off-white color, and re-check contrast."
      ],
      pro:[
@@ -2476,9 +2476,9 @@ ICA.addUnit({
       {key:"Set every script with a font made for it and readers who know it."}
      ],
      builder:[
-      "**Arabic:** most letters have four contextual forms; no capitals; no tracking (it breaks joins); lines are filled with kashida and word spacing; numbers run left to right; more leading for tall letters and marks. **Hebrew:** 22 letters, five final forms, no joining, vowel points usually omitted. In both, layouts mirror, and mixed-direction text follows the Unicode bidirectional rules.",
-      "**CJK:** characters fill equal squares; Korean uses spaces between words; line-breaking rules (kinsoku in Japanese) keep marks like 。 from starting a line; emphasis uses bold or dots, not italics. Vertical text runs top to bottom with columns right to left (Mongolian: left to right). **Ruby** shows readings: furigana in Japan, zhuyin in Taiwan, pinyin for learners.",
-      "**Devanagari:** consonants carry an inherent vowel; vowel signs go above, below, before or after; conjuncts join consonants; the headline joins each word; danda । ends sentences. Needs more leading; avoid tracking and underlines."
+      "**Arabic:** most letters have four contextual forms. There are no capitals, and tracking is not used because it breaks the joins. Lines are filled with kashida and word spacing, numbers run left to right, and tall letters and marks need more leading. **Hebrew:** it has 22 letters, five of them with final forms; the letters don’t join, and vowel points are usually left out. In both scripts, layouts mirror, and mixed-direction text follows the Unicode bidirectional rules.",
+      "**CJK:** characters fill equal squares, and only Korean uses spaces between words. Line-breaking rules (kinsoku in Japanese) keep marks like 。 from starting a line. Emphasis uses bold or dots, not italics. Vertical text runs top to bottom, with columns from right to left (in Mongolian, from left to right). **Ruby** shows readings: furigana in Japan, zhuyin in Taiwan, and pinyin for learners.",
+      "**Devanagari:** each consonant carries a built-in vowel, and other vowel signs go above, below, before or after it. Conjuncts join consonants, the headline joins each word, and the danda । ends a sentence. Devanagari needs more leading, and tracking and underlines should be avoided."
      ],
      pro:[
       "The W3C publishes layout requirements developed with native experts, including Requirements for Japanese Text Layout (jlreq), Chinese (clreq), Arabic and Persian (alreq) and Indic scripts. They are the best starting point for detailed work.",
@@ -2499,13 +2499,13 @@ ICA.addUnit({
       {key:"Good defaults, and room for readers to change them."}
      ],
      builder:[
-      "WCAG 2.2 rules for text: 1.4.3 Contrast (AA, 4.5 : 1, 3 : 1 for large text); 1.4.4 Resize Text (AA, 200%); 1.4.5 Images of Text (AA); 1.4.10 Reflow (AA, 320 px wide); 1.4.12 Text Spacing (AA); 1.4.8 Visual Presentation (AAA: short lines, 1.5 spacing, no justification).",
+      "The WCAG 2.2 rules for text are 1.4.3 Contrast (AA: 4.5 : 1, or 3 : 1 for large text), 1.4.4 Resize Text (AA: 200%), 1.4.5 Images of Text (AA), 1.4.10 Reflow (AA: 320 px wide), 1.4.12 Text Spacing (AA) and 1.4.8 Visual Presentation (AAA: short lines, 1.5 spacing and no justification).",
       "1.4.12 asks that nothing is lost when readers set line height 1.5×, paragraph spacing 2×, letter spacing 0.12× and word spacing 0.16× the font size. W3C says content isn’t required to use these values; it must survive them. Fixed-size boxes are the usual failure.",
       "The British Dyslexia Association’s style guide advises 12–14 pt body text, 1.5 line spacing, left alignment without justification, bold rather than italics or underlining for emphasis, and no capitals for continuous text."
      ],
      pro:[
       "Capitals: Kevin Larson’s review of the research reports that lowercase text is read about 5–10% faster than text in capitals, which he explains as a practice effect. The word-shape model, that readers recognize words by their outline, is not supported; readers recognize letters.",
-      "Dyslexia fonts: Wery and Diliberto (2017) found no benefit of OpenDyslexic for 12 children with dyslexia. Azzarello and colleagues’ 2026 meta-analysis (15 studies, 688 participants with dyslexia) found no consistent effect of dyslexia-friendly fonts on speed or accuracy compared with standard fonts (overall g = −0.04). Extra letter spacing has helped in some studies, but the benefit may not be specific to dyslexia.",
+      "Dyslexia fonts: Wery and Diliberto (2017) found no benefit of OpenDyslexic for 12 children with dyslexia. Azzarello and colleagues’ 2026 meta-analysis (15 studies, 688 participants with dyslexia) found no consistent effect of dyslexia-friendly fonts on speed or accuracy compared with standard fonts (the overall effect size, g = −0.04, was close to zero). Extra letter spacing has helped in some studies, but the benefit may not be specific to dyslexia.",
       "Accessibility also depends on structure that type alone can’t show: real headings, real lists and readable alt text for images, covered in other units."
      ]
     },
@@ -2522,7 +2522,7 @@ ICA.addUnit({
       {key:"Plan, set the body, build the rest, check details."}
      ],
      builder:[
-      "A worked plan for A4 print: body 10.5–11.5 pt, line height 1.4–1.45, two columns of about 45–55 characters, flush left, one paragraph signal; a scale ratio of 1.25–1.333 for headings; kicker in tracked capitals; headline broken by meaning; byline and notes sharing one small style.",
+      "Here is a worked plan for A4 print. Set the body at 10.5–11.5 pt with a line height of 1.4–1.45, in two flush left columns of about 45–55 characters, with one paragraph signal. Use a scale ratio of 1.25–1.333 for the headings. Set the kicker in tracked capitals, break the headline by meaning, and let the byline and notes share one small style.",
       "Use the checklist from this unit: size and scale, line spacing, line length, tracking, alignment, hierarchy, small marks, screens, writing systems, accessibility.",
       "When everything doesn’t fit, cut words, use columns or add a page. Don’t shrink the text."
      ],
@@ -2540,17 +2540,17 @@ ICA.addUnit({
    {id:"body-text", term:"Body text", def:"The main text that people read for a long time, such as the paragraphs of an article. It is set for comfort, not for attention.", codex:"type-size-scale"},
    {id:"display-type", term:"Display type", def:"Text set big and short to be noticed, such as headlines and signs. It is a job for text, not a kind of font; compare [[display-typeface]] from Unit 5.", codex:"type-size-scale"},
    {id:"type-scale", term:"Type scale", def:"A set of text sizes made by multiplying a body size by one ratio, such as 1.25, so that the sizes on a page relate to each other.", codex:"type-size-scale"},
-   {id:"leading", term:"Leading (line spacing)", def:"The distance from one baseline to the next. It is written with the size, as in 10/13, or as a multiple such as 1.3. Named after the strips of lead in metal type.", codex:"leading-line-spacing"},
+   {id:"leading", term:"Leading (line spacing)", def:"The distance from one baseline to the next. It is written with the size, as in 10/13, or as a multiple such as 1.3. It is named after the strips of lead in metal type.", codex:"leading-line-spacing"},
    {id:"paragraph-spacing", term:"Paragraph spacing", def:"Extra space between paragraphs, used instead of an indent to show where a new paragraph starts.", codex:"leading-line-spacing"},
-   {id:"first-line-indent", term:"First-line indent", def:"Starting the first line of a paragraph a little to the right, often by about the font size, to show a new paragraph. Not used after a heading.", codex:"leading-line-spacing"},
+   {id:"first-line-indent", term:"First-line indent", def:"Starting the first line of a paragraph a little to the right, often by about the font size, to show a new paragraph. It is not used after a heading.", codex:"leading-line-spacing"},
    {id:"measure", term:"Measure", def:"The length of a line of text, usually counted in characters per line. About 45–75 characters is a common comfort guideline for body text.", codex:"measure-line-length"},
    {id:"characters-per-line", term:"Characters per line", def:"The number of letters, spaces and punctuation marks on one line of text. Designers use it to judge line length.", codex:"measure-line-length"},
-   {id:"letter-tracking", term:"Tracking (letter spacing)", def:"Adding or removing the same space between all the letters in a word, line or paragraph. Measured in thousandths of an em in most design apps.", codex:"tracking-kerning"},
+   {id:"letter-tracking", term:"Tracking (letter spacing)", def:"Adding or removing the same space between all the letters in a word, line or paragraph. It is measured in thousandths of an em in most design apps.", codex:"tracking-kerning"},
    {id:"kerning", term:"Kerning", def:"Adjusting the space between one particular pair of letters, such as A and V, so that the spacing in a word looks even.", codex:"tracking-kerning"},
    {id:"kerning-pair", term:"Kerning pair", def:"A pair of letters, such as To or AV, that a font gives special spacing. Type designers build a list of them into the font.", codex:"tracking-kerning"},
    {id:"word-spacing", term:"Word spacing", def:"The space between words. Justified text stretches or squeezes it to fill each line.", codex:"tracking-kerning"},
-   {id:"flush-right", term:"Flush right", def:"Text lined up on the right edge, with an uneven left edge. Used for short items in English and as the normal alignment for right-to-left scripts.", codex:"text-alignment-rag"},
-   {id:"centered-type", term:"Centered text", def:"Text with each line centered, so both edges are uneven. Suits short texts such as invitations and titles, not long paragraphs.", codex:"text-alignment-rag"},
+   {id:"flush-right", term:"Flush right", def:"Text lined up on the right edge, with an uneven left edge. It is used for short items in English and as the normal alignment for right-to-left scripts.", codex:"text-alignment-rag"},
+   {id:"centered-type", term:"Centered text", def:"Text with each line centered, so both edges are uneven. It suits short texts such as invitations and titles, not long paragraphs.", codex:"text-alignment-rag"},
    {id:"justified-text", term:"Justified text", def:"Text with both edges straight, made by stretching the spaces between words. It needs long enough lines and hyphenation.", codex:"text-alignment-rag"},
    {id:"text-rag", term:"Rag", def:"The uneven edge of text that is not justified, such as the right edge of flush left text. A good rag goes gently in and out.", codex:"text-alignment-rag"},
    {id:"hyphenation", term:"Hyphenation", def:"Breaking a word at the end of a line with a hyphen. It helps justified text and evens out a ragged edge.", codex:"text-alignment-rag"},
@@ -2559,7 +2559,7 @@ ICA.addUnit({
    {id:"orphan-line", term:"Orphan", def:"In many books, the first line of a paragraph left alone at the bottom of a column or page. Some books swap the names widow and orphan.", codex:"text-alignment-rag"},
    {id:"typographic-hierarchy", term:"Typographic hierarchy", def:"A set of clearly different text styles, one for each level of importance, built with size, weight, case, color, space and position.", codex:"typographic-hierarchy-guide"},
    {id:"kicker", term:"Kicker", def:"A small label above a headline that names the section or topic, often in tracked capitals.", codex:"typographic-hierarchy-guide"},
-   {id:"standfirst", term:"Standfirst", def:"One or two sentences under a headline that sum up an article. Also called a deck or dek.", codex:"typographic-hierarchy-guide"},
+   {id:"standfirst", term:"Standfirst", def:"One or two sentences under a headline that sum up an article. It is also called a deck or dek.", codex:"typographic-hierarchy-guide"},
    {id:"en-dash", term:"En dash (–)", def:"A dash a little longer than a hyphen, used for ranges and connections, as in 9–5 or pages 10–14.", codex:"punctuation-numbers-lists"},
    {id:"em-dash", term:"Em dash (—)", def:"The longest dash, used for a strong break in a sentence. Many US guides set it without spaces.", codex:"punctuation-numbers-lists"},
    {id:"prime-mark", term:"Prime marks (′ ″)", def:"Marks for feet and inches, or minutes and seconds, as in 5′ 9″. They are not quotation marks.", codex:"punctuation-numbers-lists"},
@@ -2592,10 +2592,10 @@ ICA.addUnit({
      {t:"The footnotes in a report", why:"Footnotes are small notes, not display type."},
      {t:"The ingredients list on a food package, set in very small type", why:"That is small text for reading, not display."}
    ]},
-   {id:"d1u6-q02", lesson:"d1u6-l1", level:2, q:"A slide will be read from the back of a room, about 8 meters away. A handout with the same words is read at about 40 cm. Roughly how many times taller must the slide’s letters look on the wall?", options:[
+   {id:"d1u6-q02", lesson:"d1u6-l1", level:2, q:"A slide will be read from the back of a room, about 8 meters away. A handout with the same words is read at about 40 cm. Roughly how many times taller must the slide’s letters be?", options:[
      {t:"About 20 times", ok:true, why:"8 m is 800 cm, and 800 ÷ 40 = 20."},
      {t:"About 2 times", why:"The distance grows 20 times, so the size must too."},
-     {t:"About 8 times, one for every meter of distance from the screen", why:"Compare 800 cm with 40 cm, not meters with nothing."},
+     {t:"About 8 times, one for every meter of distance from the screen", why:"Use the same unit for both distances: 800 cm compared with 40 cm is 20 times."},
      {t:"The same height", why:"Farther text must be bigger to look the same."}
    ]},
    {id:"d1u6-q03", lesson:"d1u6-l1", level:1, q:"On the web, what is the usual default size of body text in browsers?", options:[
@@ -2661,7 +2661,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u6-q13", lesson:"d1u6-l3", level:1, q:"What does a typographer mean by the “measure”?", options:[
-     {t:"The length of a line of text", ok:true, why:"Usually counted in characters per line."},
+     {t:"The length of a line of text", ok:true, why:"It is usually counted in characters per line."},
      {t:"The size of the type", why:"Size is a separate setting."},
      {t:"The space between lines", why:"That is leading."},
      {t:"The width of the page including margins", why:"The measure is the line, not the page."}
@@ -2679,7 +2679,7 @@ ICA.addUnit({
      {t:"Line length has never been studied", why:"It has been studied many times."}
    ]},
    {id:"d1u6-q16", lesson:"d1u6-l3", level:2, q:"Which measure does WCAG 1.4.8 (level AAA) mention for Chinese, Japanese and Korean text?", options:[
-     {t:"40 characters or fewer", ok:true, why:"Half of the 80 suggested for other scripts."},
+     {t:"40 characters or fewer", ok:true, why:"It is half of the 80 suggested for other scripts."},
      {t:"80 characters or fewer, the same as for English", why:"CJK gets a lower limit: 40."},
      {t:"120 characters", why:"That is much longer than suggested."},
      {t:"There is no guidance for these scripts", why:"WCAG names CJK specifically."}
@@ -2892,10 +2892,10 @@ ICA.addUnit({
      {t:"The line-breaking rules (kinsoku) weren’t applied", ok:true, why:"Closing brackets and periods shouldn’t start a line."},
      {t:"Japanese doesn’t use brackets", why:"Japanese uses 「 」 often."},
      {t:"The text should have been vertical", why:"The rule applies in both directions."},
-     {t:"Nothing: any character may start a line in Japanese", why:"Line-breaking rules forbid some."}
+     {t:"Nothing: any character may start a line in Japanese", why:"Line-breaking rules forbid some characters at the start of a line."}
    ]},
    {id:"d1u6-q51", lesson:"d1u6-l12", level:2, q:"In vertical Japanese text, where does ruby (furigana) usually go?", options:[
-     {t:"To the right of the characters", ok:true, why:"Above in horizontal text, to the right in vertical text."},
+     {t:"To the right of the characters", ok:true, why:"Ruby goes above horizontal text and to the right of vertical text."},
      {t:"Below the characters", why:"That is not the usual position."},
      {t:"At the end of the page as footnotes, numbered in order", why:"Ruby goes next to the characters."},
      {t:"Inside the characters", why:"Ruby is beside them."}
@@ -2943,7 +2943,7 @@ ICA.addUnit({
      {t:"Only at the end of a word, in the five final letter forms", why:"Final forms are letter shapes, not vowel points."}
    ]},
    {id:"d1u6-q71", lesson:"d1u6-l12", level:2, q:"In which direction do the columns of traditional Mongolian script go?", options:[
-     {t:"From left to right", ok:true, why:"Unlike vertical Chinese and Japanese, whose columns go from right to left."},
+     {t:"From left to right", ok:true, why:"This is unlike vertical Chinese and Japanese, whose columns go from right to left."},
      {t:"From right to left, like vertical Japanese", why:"Mongolian columns go the other way."},
      {t:"From bottom to top", why:"Each column is read from top to bottom."},
      {t:"Mongolian script is only written in horizontal lines", why:"The traditional script is vertical."}
@@ -2993,7 +2993,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 11 ---- */
    {id:"d1u6-q61", lesson:"d1u6-l11", level:1, q:"What is a type plan (type spec)?", options:[
-     {t:"A written list of the text styles and settings for a design", ok:true, why:"Sizes, leading, line length, alignment and details."},
+     {t:"A written list of the text styles and settings for a design", ok:true, why:"It lists the sizes, leading, line length, alignment and details."},
      {t:"A license to use a font", why:"Licenses are covered in Unit 5."},
      {t:"A drawing of a new typeface", why:"That is type design."},
      {t:"A printed proof that the printer sends back for approval", why:"A proof shows the finished design; a type plan comes before it."}
@@ -3018,12 +3018,12 @@ ICA.addUnit({
    ]},
    {id:"d1u6-q65", lesson:"d1u6-l11", level:3, q:"Which type plan for a printed A4 article is strongest?", options:[
      {t:"Body 11/15.5, two columns of about 50 characters, flush left, 1.25 scale", ok:true, why:"Each setting follows the unit’s guidelines."},
-     {t:"Body 9 pt, line height 1.0, one column across the page, justified", why:"Small, crowded, long lines and justified: hard to read."},
+     {t:"Body 9 pt, line height 1.0, one column across the page, justified", why:"The text is small and crowded, and its long justified lines are hard to read."},
      {t:"Body 11 pt, line height 1.4, one column across the page, centered", why:"Long centered lines are hard to read."},
      {t:"Body 11 pt in capitals with tracking +100", why:"Continuous capitals read more slowly."}
    ]},
    {id:"d1u6-q66", lesson:"d1u6-l14", level:2, fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="10" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="70" height="8"/><rect class="d-softf" x="20" y="34" width="132" height="3"/><rect class="d-softf" x="20" y="40" width="132" height="3"/><rect class="d-softf" x="20" y="46" width="132" height="3"/><rect class="d-softf" x="20" y="52" width="132" height="3"/><rect class="d-softf" x="20" y="58" width="132" height="3"/><rect class="d-softf" x="20" y="64" width="132" height="3"/><rect class="d-panel" x="180" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="130" height="12"/><rect class="d-softf" x="190" y="36" width="96" height="6"/><rect class="d-softf" x="190" y="52" width="62" height="3"/><rect class="d-softf" x="190" y="58" width="62" height="3"/><rect class="d-softf" x="190" y="64" width="62" height="3"/><rect class="d-softf" x="190" y="70" width="50" height="3"/><rect class="d-softf" x="258" y="52" width="62" height="3"/><rect class="d-softf" x="258" y="58" width="62" height="3"/><rect class="d-softf" x="258" y="64" width="48" height="3"/><text x="85" y="132" text-anchor="middle" font-weight="bold">A</text><text x="255" y="132" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two article pages. A has a small headline and tight lines of text across the whole page. B has a large headline, a medium standfirst and two columns of body text.", q:"Which page is more likely to be the final version from this unit?", options:[
-     {t:"A", why:"A small headline and long, tight lines across the page."},
+     {t:"A", why:"It has a small headline and long, tight lines across the page."},
      {t:"B", ok:true, why:"It has a clear hierarchy and a comfortable measure in two columns."},
      {t:"Both are equally strong", why:"A breaks several guidelines."},
      {t:"Neither", why:"B follows the unit’s guidelines."}

@@ -28,7 +28,7 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of reader", body:[
       {lead:"A spreadsheet has two kinds of reader. People use context, color and position. Programs read only the values in the cells."},
-      "Digital Foundations Unit 9, in its lesson “Tidy data”, gave three rules for a [[tidy-data|tidy table]]: each row is one record, each column is one variable, and each cell holds one value. If you haven’t done that lesson, do it first. This unit builds on it and goes deeper. It also uses that unit’s phone skills, such as adding a sheet and filling a formula down. Each one is explained again, in short, the first time this unit needs it.",
+      "Digital Foundations Unit 9, in its lesson “Tidy data”, gave three rules for a [[tidy-data|tidy table]]: each row is one record, each column is one variable, and each cell holds one value. If you haven’t done that lesson, do it first. This unit builds on it and goes deeper. It also uses that unit’s phone skills, such as adding a sheet and filling a formula down. Each one is explained again briefly the first time this unit needs it.",
       "Many people analyze data in a program after the spreadsheet. Two common ones are **R** and **Python**: free programming languages that read a table and calculate with it. This track teaches R in Unit 8. You don’t need either for this unit. They matter here because they read only what is in the cells, so a sheet that is clear to you may still confuse them.",
       "This unit follows a free workshop lesson by Data Carpentry, a nonprofit project that teaches data skills to researchers. Its spreadsheet lesson lists five principles. Each one has a lesson in this unit:",
       {ol:[
@@ -105,7 +105,7 @@ ICA.addUnit({
       {t:"Number of volunteers on shift", b:0, why:"A single count per visit: a number you could average."}
     ]},
     {id:"t3u2-l1-x8", after:2, type:"match", q:"Match each sheet’s columns with its answer to “one row = one what?”.", pairs:[
-      ["`date`, `shop`, `sales`","One shop on one day","Each row holds one shop’s sales for one date."],
+      ["`date`, `store`, `sales`","One store on one day","Each row holds one store’s sales for one date."],
       ["`member_id`, `name`, `joined`","One member","Each member appears once, with facts that don’t change from visit to visit."],
       ["`member_id`, `class_date`, `attended`","One member at one class","A member appears once for every class, so attendance can be counted."],
       ["`order_id`, `product`, `quantity`","One product in one order","An order with three products has three rows."]
@@ -200,13 +200,13 @@ ICA.addUnit({
    try:[
     {id:"t3u2-l1-x2", after:0, type:"mcq", q:"A school club records each student’s name, grade level and three test scores, plus every lunchtime session each student attended. What is the best structure?", options:[
       {t:"Two tables, students and attendance, linked by a student ID", ok:true, why:"Right. Students has one row per student; attendance has one row per student per session. They are different kinds of observation, and the student ID links them without repeating names and grade levels on every attendance row."},
-      {t:"One table with a column for every session date (session_1, session_2 …) added as the term goes on", why:"That table grows sideways without limit, and the session date is hidden in the column names. Attendance is easier to count and filter as rows."},
+      {t:"One table with a column for every session date (session_1, session_2 …) added as the school year goes on", why:"That table grows sideways without limit, and the session date is hidden in the column names. Attendance is easier to count and filter as rows."},
       {t:"A tab for each student, holding their scores and attendance", why:"Dozens of tabs drift apart, and you’d have to combine them all before answering any question about the club."},
       {t:"One table with one row per session, listing all attending students’ names in one cell", why:"Many names in one cell breaks “one value per cell”: you can’t count a student’s attendance without splitting the text."}
     ]},
     {id:"t3u2-l1-x6", after:2, type:"mcq", q:"Hana adds a helper column next to her sample IDs with `=COUNTIF($A$2:$A$300, A2)` filled down. Four rows show **2**. What does that tell her?", options:[
       {t:"Some IDs appear twice; she should check each copy before fixing them", ok:true, why:"Right. A count above 1 means that ID appears more than once. Both copies of a repeated ID show 2, so four rows of 2 means two IDs are each used twice. She should check which sample each row really is before changing anything."},
-      {t:"All four rows are second copies of samples entered earlier, so she can safely delete them", why:"COUNTIF shows 2 on **both** copies of a duplicated ID, as well as the second. And a duplicate ID may be two different samples given the same label, so deleting could lose real data."},
+      {t:"All four rows are second copies of samples entered earlier, so she can safely delete them", why:"COUNTIF shows 2 on **both** copies of a duplicated ID: the first copy as well as the second. And a duplicate ID may be two different samples given the same label, so deleting could lose real data."},
       {t:"The formula is wrong: COUNTIF can’t count text", why:"COUNTIF counts text matches perfectly well; that’s what it’s doing here."},
       {t:"Those IDs are stored as numbers instead of text", why:"Storage type affects leading zeros, not how many times an ID appears. A count of 2 means a repeat."}
     ]},
@@ -577,11 +577,11 @@ ICA.addUnit({
       "Spreadsheet functions follow fixed rules about blanks and text. Take the ages 34, 41, ?, 29, 36, with the third cell recorded in four different ways. (Checked in LibreOffice Calc; Excel and Google Sheets follow the same rules.)",
       {fig:'<svg viewBox="0 0 340 262"><rect class="d-sage" x="10" y="10" width="155" height="112" rx="8" stroke-width="2"/><text x="87" y="32" text-anchor="middle">left blank</text><text class="s" x="87" y="52" text-anchor="middle">34, 41, _, 29, 36</text><text class="s" x="87" y="74" text-anchor="middle">AVERAGE skips it</text><text x="87" y="102" text-anchor="middle">35</text><rect class="d-sage" x="175" y="10" width="155" height="112" rx="8" stroke-width="2"/><text x="252" y="32" text-anchor="middle">typed NA</text><text class="s" x="252" y="52" text-anchor="middle">34, 41, NA, 29, 36</text><text class="s" x="252" y="74" text-anchor="middle">text: AVERAGE skips it</text><text x="252" y="102" text-anchor="middle">35</text><rect class="d-gold" x="10" y="132" width="155" height="112" rx="8" stroke-width="2"/><text x="87" y="154" text-anchor="middle">typed 0</text><text class="s" x="87" y="174" text-anchor="middle">34, 41, 0, 29, 36</text><text class="s" x="87" y="196" text-anchor="middle">a real number</text><text x="87" y="224" text-anchor="middle">28</text><rect class="d-rose" x="175" y="132" width="155" height="112" rx="8" stroke-width="2"/><text x="252" y="154" text-anchor="middle">typed −999</text><text class="s" x="252" y="174" text-anchor="middle">34, 41, −999, 29, 36</text><text class="s" x="252" y="196" text-anchor="middle">a real number</text><text x="252" y="224" text-anchor="middle">−171.8</text><text class="s" x="170" y="258" text-anchor="middle">=AVERAGE of the five cells</text></svg>', alt:"Four boxes show the same five ages with the third value recorded differently. Left blank: AVERAGE skips it, result 35. Typed NA: it is text, AVERAGE skips it, result 35. Typed 0: a real number, result 28. Typed minus 999: a real number, result minus 171.8.", cap:"Only blanks and text codes are left out of AVERAGE. A number code is averaged like any measurement."},
       {table:[
-        ["Third cell holds","COUNT / COUNTA","`=A2+A3` (41 + third cell)"],
-        ["Blank","4 / 4","41: the blank counts as 0, with no warning"],
-        ["`NA` (text)","4 / 5","#VALUE! error"],
-        ["`0`","5 / 5","41"],
-        ["`-999`","5 / 5","−958, with no warning"]
+        ["Third cell holds","COUNT, then COUNTA","`=A2+A3` (41 + third cell)"],
+        ["Blank","4, then 4","41: the blank counts as 0, with no warning"],
+        ["`NA` (text)","4, then 5","#VALUE! error"],
+        ["`0`","5, then 5","41"],
+        ["`-999`","5, then 5","−958, with no warning"]
       ]},
       "COUNT counts numbers; COUNTA counts every filled cell (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). Two things stand out. A blank is skipped by AVERAGE but counts as 0 in direct arithmetic, so `=A2+A3` gives a confident wrong answer. And a text code such as NA is at least loud: arithmetic on it fails with #VALUE!.",
       {h:"Your turn 2"},
@@ -688,7 +688,7 @@ ICA.addUnit({
       {lead:"Information about your data is called [[metadata]]: data about data. The most useful piece is a description of every column."},
       "A [[data-dictionary|data dictionary]] has one row for each column of your data. Broman and Woo suggest laying it out as a table itself, so a program can read it too:",
       {table:[
-        ["variable","description","type and unit","allowed values / missing"],
+        ["variable","description","type and unit","allowed values and missing code"],
         ["`hh_id`","Household ID, given at the first visit","text","H01–H99; never missing"],
         ["`members`","People who slept in the house the night before the interview","whole number, people","1–30; blank = not asked"],
         ["`wall_type`","Main material of the outer walls (the interviewer looks)","category","grass, muddaub, burntbricks, sunbricks, cement"],
@@ -703,7 +703,7 @@ ICA.addUnit({
         "how missing values are recorded (Lesson 6)"
       ]},
       {h:"Your turn 1"},
-      "Open your households and plots workbook from Lesson 2. Add a sheet and rename it `dictionary` (on a phone: **+** at the bottom, then tap the new tab again → **Rename**; see Lesson 1, Your turn 2). Give it the headers `variable`, `description`, `type`, `unit`, `allowed_values`, `missing_code`. Fill in one row each for `hh_id`, `village` and `members`. Write what a stranger would need to know. A model answer is at the start of the next part, after a Try question."
+      "Open your households and plots workbook from Lesson 2. Add a sheet and rename it `dictionary` (on a phone: tap **+** at the bottom, then tap the new tab again and choose **Rename**; see Lesson 1, Your turn 2). Give it the headers `variable`, `description`, `type`, `unit`, `allowed_values`, `missing_code`. Fill in one row each for `hh_id`, `village` and `members`. Write what a stranger would need to know. A model answer is at the start of the next part, after a Try question."
     ]},
     {h:"A dictionary you can check against", body:[
       "**Answer to Your turn 1** (one good version):",
@@ -772,7 +772,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Dates that survive the move ===================== */
   {id:"t3u2-l4", title:"Dates that survive the move", minutes:100,
-   hook:{q:"Kenji types two dates, meant day first, into a sheet that reads dates month first: `12/07/2026` (12 July) and `13/07/2026` (13 July). What does the sheet store?", options:["Two correct dates in July","Two error messages","7 December, and some text","Two pieces of text"], answer:2, reveal:"**7 December, and some text.** The sheet reads the first number as the month. `12/07` becomes 7 December: a real date, but the wrong one. `13/07` can’t be a date (there is no month 13), so it stays as text. Nothing warns you. This lesson shows why dates break when they move between people, apps and countries, and three ways to record them safely."},
+   hook:{q:"Kenji types two dates, meant day first, into a sheet that reads dates month first: `12/07/2026` (July 12) and `13/07/2026` (July 13). What does the sheet store?", options:["Two correct dates in July","Two error messages","December 7, and some text","Two pieces of text"], answer:2, reveal:"**December 7, and some text.** The sheet reads the first number as the month. `12/07` becomes December 7: a real date, but the wrong one. `13/07` can’t be a date (there is no month 13), so it stays as text. Nothing warns you. This lesson shows why dates break when they move between people, apps and countries, and three ways to record them safely."},
    goals:[
      "Explain why a date typed in one country can be stored as a different date in another",
      "Spot a half-wrong date column",
@@ -783,29 +783,29 @@ ICA.addUnit({
     {h:"A date is a count of days", body:[
       {lead:"A spreadsheet stores a date as a [[date-serial|serial number]]: a count of days from a starting day. Digital Foundations Unit 9 showed this in its lesson “Numbers, text and dates”."},
       "Your turn 2 **needs a computer** (on a phone you read a table instead).",
-      "Data Carpentry’s example: in Excel, 2 July 2014 is stored as **41822**. Add 90, and you get 41912, which shows as 30 September 2014. The app handles month lengths and the change of year for you, because underneath it is only counting.",
+      "Data Carpentry’s example: in Excel, July 2, 2014, is stored as **41822**. Add 90, and you get 41912, which shows as September 30, 2014. The app handles month lengths and the change of year for you, because underneath it is only counting.",
       {ex:"B2   2014-07-02      (stored as 41822)\nC2   =B2+90          → 41912 → 2014-09-30\nD2   =C2+90          → 42002 → 2014-12-29", label:"Worked example: a follow-up visit every 90 days", mono:true},
-      "Because the display is only a format, the same stored date can appear as 02/07/2014, 7/2/2014 or 2 July 2014. That is helpful on screen and dangerous when data moves between people, apps and countries.",
+      "Because the display is only a format, the same stored date can appear as 02/07/2014, 7/2/2014 or July 2, 2014. That is helpful on screen and dangerous when data moves between people, apps and countries.",
       {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `2026-10-01` and tap **Enter**. The sheet reads it as a date. In A2 type `2026-12-15`.",
-      "Tap B1 and type `=A1+30`. Expected: **46326**. B1 isn’t set to show dates, so you see the day count. Tap B1 again and set **Show as** to **Date**. Expected: **2026-10-31**, 30 days after 1 October. Now tap **Copy down ↓**. Expected in B2: **2027-01-14**. The app handled the month lengths and the new year, because underneath it only counts days. Use your browser’s Back button to return.",
+      "Tap B1 and type `=A1+30`. Expected: **46326**. B1 isn’t set to show dates, so you see the day count. Tap B1 again and set **Show as** to **Date**. Expected: **2026-10-31**, 30 days after October 1. Now tap **Copy down ↓**. Expected in B2: **2027-01-14**. The app handled the month lengths and the new year, because underneath it only counts days. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: add days to a date and see the day count (practice sheet)"}
     ]},
     {h:"Day first or month first?", body:[
-      "Type `7/12/88`. Someone in the UK reads 7 December 1988. Someone in the US reads 12 July 1988. Your spreadsheet decides using its [[locale]]: the regional settings of the file or computer. Google Sheets: **File → Settings → Locale**. LibreOffice Calc: **Tools → Options → Language Settings → Languages**. Excel follows your computer’s region settings.",
+      "Type `7/12/88`. Someone in the UK reads 7 December 1988. Someone in the US reads July 12, 1988. Your spreadsheet decides using its [[locale]]: the regional settings of the file or computer. Google Sheets: **File → Settings → Locale**. LibreOffice Calc: **Tools → Options → Language Settings → Languages**. Excel follows your computer’s region settings.",
       "The worst case isn’t a column where every date is wrong. It is a column that is **half wrong, silently**. Here are day-first dates typed into a sheet that reads month first:",
       {table:[
-        ["Typed (meant as day/month)","What a month-first sheet stores","Alignment"],
-        ["`12/07/2026` (12 July)","7 December 2026: a real date, but the wrong one","Right"],
-        ["`13/07/2026` (13 July)","Text: there’s no month 13","Left"],
-        ["`01/01/2026` (1 January)","1 January 2026: correct, by luck","Right"],
-        ["`2026-07-14`","14 July 2026: correct","Right"]
+        ["Typed (meant day first)","What a month-first sheet stores","Alignment"],
+        ["`12/07/2026` (July 12)","December 7, 2026: a real date, but the wrong one","Right"],
+        ["`13/07/2026` (July 13)","Text: there’s no month 13","Left"],
+        ["`01/01/2026` (January 1)","January 1, 2026: correct, by luck","Right"],
+        ["`2026-07-14`","July 14, 2026: correct","Right"]
       ]},
       "Days 13 to 31 stay as text, and days 1 to 12 become different real dates (unless the day and month are the same). Sorting, charts and date arithmetic then mix wrong dates with text, with no error message. The same happens when a CSV file is opened: the app reads dates with its own locale unless you tell it otherwise.",
-      {tip:"When importing, say what order the dates are in. LibreOffice’s Text Import dialog lets you set a column’s type to **Date (DMY)**, **Date (MDY)** or **Date (YMD)**. In desktop Excel’s Power Query editor, right-click a column → **Change Type → Using Locale**."},
+      {tip:"When importing, say what order the dates are in. LibreOffice’s Text Import dialog lets you set a column’s type to **Date (DMY)**, **Date (MDY)** or **Date (YMD)**. In desktop Excel’s Power Query editor, right-click a column and choose **Change Type → Using Locale**."},
       {h:"Your turn 2 · needs a computer"},
       "**On a phone?** Skip the steps below and read the table above instead. The Sheets phone app has no locale setting, and a phone’s browser opens Sheets in a simpler view without it. The result is the same in every app set to read month first.",
-      "**On a computer:** in Google Sheets, start a new spreadsheet and set its locale to **United States** (**File → Settings → Locale**). In A1:A3 type `12/07/2026`, `13/07/2026` and `25/07/2026`, meant as day first. In A5 type `=COUNT(A1:A3)`. COUNT counts numbers, and real dates are numbers. Expected: **1**. Only the first became a date (7 December); the other two are text, on the left. Set the locale back afterwards."
+      "**On a computer:** in Google Sheets, start a new spreadsheet and set its locale to **United States** (**File → Settings → Locale**). In A1:A3 type `12/07/2026`, `13/07/2026` and `25/07/2026`, meant as day first. In A5 type `=COUNT(A1:A3)`. COUNT counts numbers, and real dates are numbers. Expected: **1**. Only the first became a date (December 7); the other two are text, on the left. Set the locale back afterwards."
     ]},
     {h:"Three safe ways to record dates", body:[
       "Broman and Woo strongly recommend writing dates as [[iso-date|YYYY-MM-DD]], the international [[iso-8601|ISO 8601]] order, and writing them the same way every time. Data Carpentry suggests separate year, month and day columns. Each way has a place:",
@@ -815,7 +815,7 @@ ICA.addUnit({
         ["Separate `year`, `month`, `day` columns","Plain numbers that no app or locale changes; partial dates are easy","Rebuild a date with `=DATE(year, month, day)` before calculating"],
         ["Text, such as `'2026-04-03`","The app keeps it exactly as typed","No date arithmetic until it is converted"]
       ]},
-      "To show real dates as year-month-day: Excel, select the cells, press [[kbd:Ctrl]] + [[kbd:1]], choose **Custom** and type `yyyy-mm-dd`. Google Sheets, **Format → Number → Custom date and time**. LibreOffice Calc, **Format → Cells → Numbers**, category **Date**, the 1999-12-31 style.",
+      "To show real dates as year-month-day in Excel, select the cells, press [[kbd:Ctrl]] + [[kbd:1]], choose **Custom** and type `yyyy-mm-dd`. In Google Sheets, choose **Format → Number → Custom date and time**. In LibreOffice Calc, choose **Format → Cells → Numbers**, the category **Date** and the 1999-12-31 style.",
       "To split a real date in A2 into parts, use `=YEAR(A2)`, `=MONTH(A2)` and `=DAY(A2)`. They exist in Excel, Google Sheets, LibreOffice Calc and Numbers. `=DATE(B2, C2, D2)` puts the parts back together. If a result looks like a date (2026 can show as 1905-07-18), format that column as a plain number.",
       {h:"Your turn 3"},
       "In A1 type `interview_date`, then three dates in A2:A4: `2026-01-05`, `2026-02-17`, `2026-03-31`. Check they are real dates: they line up on the right. In B1, C1 and D1 type `year`, `month`, `day`. In B2 type `=YEAR(A2)`, in C2 `=MONTH(A2)`, in D2 `=DAY(A2)`, and fill all three down (on a phone: select B2:D2, copy, select B3:D4 and paste). If any of them shows a date instead of a number (2026 as 1905-07-18), format columns B, C and D as plain numbers now.",
@@ -828,7 +828,7 @@ ICA.addUnit({
         "**Dates before 1900.** Excel can’t store them as real dates and keeps them as text, so a history column ends up half dates, half text. Record them as separate year, month and day numbers.",
         "**Times and time zones.** A time is a fraction of a day (noon is 0.5). Data from several countries should say which time zone it uses, in the dictionary."
       ]},
-      "**Two date systems in Excel.** Each Excel workbook counts from 1900 (the normal choice) or from 1904 (used by old Excel for Mac files). Microsoft says the two systems differ by **1,462 days**. 3 April 2026 is 46115 in the 1900 system and 44653 in the 1904 system. Dates copied between two workbooks with different systems can move by four years and a day. Day counts that travel as plain numbers (in a CSV, or pasted as values) are never converted, so they always move.",
+      "**Two date systems in Excel.** Each Excel workbook counts from 1900 (the normal choice) or from 1904 (used by old Excel for Mac files). Microsoft says the two systems differ by **1,462 days**. April 3, 2026, is 46115 in the 1900 system and 44653 in the 1904 system. Dates copied between two workbooks with different systems can move by four years and a day. Day counts that travel as plain numbers (in a CSV, or pasted as values) are never converted, so they always move.",
       "**Codes that turn into dates.** Digital Foundations Unit 9, lesson “Formats, rounding and codes”, told the story of gene names such as SEPT2 turning into dates. Mandhri Abeysooriya and colleagues tested this in 2021. Excel and Google Sheets turned gene names into dates whether the data was opened, pasted or typed; LibreOffice Calc 6.4 and Gnumeric didn’t. Formatting the column as text first prevented it. Other codes can look like dates too: age bands (`1-2`), product codes (`DEC1`) and scores (`3-1`). Recent Excel (Microsoft 365, Excel 2024) can switch some conversions off, but only for that copy of Excel.",
       {key:"Protect codes before they enter: set the column to Text, or import with column types. Then sort the column and look for dates or numbers where only codes should be."}
     ]},
@@ -843,15 +843,15 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u2-l4-x1", after:0, type:"mcq", q:"In B2 Amara has the date 2026-03-02, stored as 46083. C2 contains `=B2+30`. What happens?", options:[
-      {t:"C2 holds 46113, which shows as 2026-04-01", ok:true, why:"Right. Dates are day counts, so adding 30 adds 30 days. March has 31 days, so 2 March + 30 days = 1 April."},
-      {t:"C2 shows 2026-03-32, because the day number goes up by 30", why:"There is no 32 March. The app adds days to the serial number, then shows the real date that number stands for: 1 April."},
+      {t:"C2 holds 46113, which shows as 2026-04-01", ok:true, why:"Right. Dates are day counts, so adding 30 adds 30 days. March has 31 days, so March 2 + 30 days = April 1."},
+      {t:"C2 shows 2026-03-32, because the day number goes up by 30", why:"There is no March 32. The app adds days to the serial number, then shows the real date that number stands for: April 1."},
       {t:"C2 shows #VALUE!, because you can’t add a number to a date", why:"You can: a date is a number underneath, so adding 30 works. #VALUE! would appear if B2 held text that only looked like a date."},
       {t:"C2 adds 30 months, giving a date in 2028", why:"Adding a plain number adds days. Adding months needs a different function."}
     ]},
     {id:"t3u2-l4-x2", after:1, type:"spot", q:"Kenji types these dates, all meant **day first**, into a sheet whose locale reads dates **month first** (as in the United States). Tap every entry that ends up stored wrongly, either as a different date or as text.", ask:"is stored wrongly", mono:true, parts:[
-      "", {t:"12/07/2026", flag:true, why:"Read as month 12, day 7: stored as 7 December, not 12 July. A real date, but the wrong one, and it looks normal."}, "\n", {t:"13/07/2026", flag:true, why:"There’s no month 13, so the sheet keeps it as text: it won’t sort or subtract with the dates."}, "\n", {t:"01/01/2026", flag:false, why:"Day and month are the same, so either reading gives 1 January. Correct, by luck."}, "\n", {t:"2026-07-14", flag:false, why:"Year-month-day has one reading: stored correctly as 14 July."}, "\n", {t:"07/08/2026", flag:true, why:"Meant as 7 August; read month first as 8 July."}, "\n", {t:"25/07/2026", flag:true, why:"No month 25, so it stays as text."}
+      "", {t:"12/07/2026", flag:true, why:"Read as month 12, day 7: stored as December 7, not July 12. A real date, but the wrong one, and it looks normal."}, "\n", {t:"13/07/2026", flag:true, why:"There’s no month 13, so the sheet keeps it as text: it won’t sort or subtract with the dates."}, "\n", {t:"01/01/2026", flag:false, why:"Day and month are the same, so either reading gives January 1. Correct, by luck."}, "\n", {t:"2026-07-14", flag:false, why:"Year-month-day has one reading: stored correctly as July 14."}, "\n", {t:"07/08/2026", flag:true, why:"Meant as August 7; read month first as July 8."}, "\n", {t:"25/07/2026", flag:true, why:"No month 25, so it stays as text."}
     ]},
-    {id:"t3u2-l4-x8", after:1, type:"explain", q:"Dates typed day-first, such as `05/07/2026` (5 July) and `13/07/2026` (13 July), are entered into a sheet whose locale reads dates month-first. Explain what happens to the column and why it is dangerous.", model:"The sheet reads the first number as the month. `05/07/2026` becomes 7 May 2026: a real date, but the wrong one. `13/07/2026` can’t be a date, because there’s no month 13, so it stays as text. The column ends up half wrong dates and half text, with no error message, so sorting, charts and date arithmetic mix them without warning. Typing dates as YYYY-MM-DD, or stating the date order when importing, prevents it.", points:["Says the sheet reads the first number as the month", "Explains that days 1 to 12 become different, wrong dates", "Explains that days 13 to 31 stay as text", "Says there is no warning, so later sorting or arithmetic goes wrong", "Gives a fix: ISO dates or stating the order on import"]},
+    {id:"t3u2-l4-x8", after:1, type:"explain", q:"Dates typed day-first, such as `05/07/2026` (July 5) and `13/07/2026` (July 13), are entered into a sheet whose locale reads dates month-first. Explain what happens to the column and why it is dangerous.", model:"The sheet reads the first number as the month. `05/07/2026` becomes May 7, 2026: a real date, but the wrong one. `13/07/2026` can’t be a date, because there’s no month 13, so it stays as text. The column ends up half wrong dates and half text, with no error message, so sorting, charts and date arithmetic mix them without warning. Typing dates as YYYY-MM-DD, or stating the date order when importing, prevents it.", points:["Says the sheet reads the first number as the month", "Explains that days 1 to 12 become different, wrong dates", "Explains that days 13 to 31 stay as text", "Says there is no warning, so later sorting or arithmetic goes wrong", "Gives a fix: ISO dates or stating the order on import"]},
     {id:"t3u2-l4-x4", after:2, type:"match", q:"Match each way of recording a date with its main drawback.", pairs:[
       ["A real date shown in your local style (03/04/2026)","Readers and imports in other countries may read day and month the other way round","The stored value is fine, but the shown and exported text is ambiguous."],
       ["Separate year, month and day columns","You need DATE() to rebuild a date before calculating with it","The parts are safe numbers, but date arithmetic needs them put back together."],
@@ -865,7 +865,7 @@ ICA.addUnit({
       {t:"Format the three new columns as plain numbers", why:"Some apps show a result such as 2026 as a date until the format is changed."},
       {t:"Check with =DATE(B2, C2, D2)-A2, which should give 0 in every row", why:"The last step proves that the parts rebuild the original dates."}
     ]},
-    {id:"t3u2-l4-x3", after:3, type:"number", q:"3 April 2026 is day **46115** in Excel’s 1900 date system and day **44653** in the 1904 system. Tomás pastes dates **as plain numbers** from an old 1904-system workbook into a 1900-system workbook, so no conversion happens. By how many days does every date move?", answer:1462, tol:0, unit:"days", why:"Subtract the two day counts: 46115 − 44653 = **1,462** days, the figure Microsoft gives (four years and one day). The same number means a date 1,462 days earlier in the 1900 system, so every pasted date appears four years and one day too early.", wrongs:[
+    {id:"t3u2-l4-x3", after:3, type:"number", q:"April 3, 2026, is day **46115** in Excel’s 1900 date system and day **44653** in the 1904 system. Tomás pastes dates **as plain numbers** from an old 1904-system workbook into a 1900-system workbook, so no conversion happens. By how many days does every date move?", answer:1462, tol:0, unit:"days", why:"Subtract the two day counts: 46115 − 44653 = **1,462** days, the figure Microsoft gives (four years and one day). The same number means a date 1,462 days earlier in the 1900 system, so every pasted date appears four years and one day too early.", wrongs:[
       {v:1461, tol:0, why:"Four years of 365.25 days is 1,461, but subtract the two day counts given: 46115 − 44653 = 1,462."},
       {v:4, tol:0, why:"That’s the difference in years. The question asks for days: 46115 − 44653 = 1,462."},
       {v:-1462, tol:0, why:"The size of the move is 1,462 days; the dates move earlier. Give the number of days without a minus sign."}
@@ -877,19 +877,19 @@ ICA.addUnit({
       {t:"Making the column bold prevents conversion", why:"Font formatting has no effect on how values are read. Text format (set before entry) does."}
     ]},
     {id:"t3u2-l4-x7", after:3, type:"mcq", q:"Sione is typing up handwritten records from a 1987 community festival. The sheets give dates such as “17 Nov” with no year, so he types `17/11`. What will his spreadsheet store?", options:[
-      {t:"17 November of the current year, which is wrong for these records", ok:true, why:"Right. Apps fill in the current year when none is typed. He should type the full date (1987-11-17) or put year, month and day in separate columns."},
-      {t:"17 November 1987, because the app can tell the records are old", why:"The app has no way to know; it uses the current year."},
+      {t:"November 17 of the current year, which is wrong for these records", ok:true, why:"Right. Apps fill in the current year when none is typed. He should type the full date (1987-11-17) or put year, month and day in separate columns."},
+      {t:"November 17, 1987, because the app can tell the records are old", why:"The app has no way to know; it uses the current year."},
       {t:"An error, because a date needs a year", why:"Apps accept day and month alone and add the current year, which is why the mistake is easy to miss."},
       {t:"The text “17/11”, left exactly as typed", why:"Most apps recognize 17/11 as a date in a day-first locale and add a year. (In a month-first locale it might stay as text, which is a different problem.)"}
     ]}
    ],
    apply:{intro:"See how your own app reads dates, then record partial dates safely. Some settings are only in desktop apps.", tasks:[
-     {t:"Find your date settings ", app:{
+     {t:"Find your date settings", app:{
        ms:["Open a blank workbook. Type `7/12/88` in A1 and press [[kbd:Enter]]. Format it as a long date (**Home → Number Format → Long Date**) to see which date Excel chose.","Desktop Excel for Windows 10 or 11: open **File → Options → Advanced** and scroll to **When calculating this workbook**. Make sure **Use 1904 date system** is not checked."],
        google:["Open a blank spreadsheet. Type `7/12/88` in A1. Choose **Format → Number → Custom date and time** and pick a style that writes the month as a word, to see which date Sheets chose.","Open **File → Settings** and look at **Locale**. The setting belongs to this spreadsheet. It is only in Sheets in a browser on a computer, not in the phone app."],
        libre:["Open a new spreadsheet. Type `7/12/88` in A1. Use **Format → Cells → Numbers**, category **Date**, and pick a long style to see which date Calc chose.","Open **Tools → Options → Language Settings → Languages** and look at **Locale setting**."],
-       apple:["Open a blank spreadsheet. Type `7/12/88` in a cell. In the **Format** sidebar → **Cell** → **Data Format** → **Date & Time**, choose a style that writes the month as a word.","New spreadsheets follow your device’s region (on a Mac, **System Settings → General → Language & Region**; on an iPhone or iPad, **Settings → General → Language & Region**)."]
-     }, write:"Which date did 7/12/88 become in your app: 7 December or 12 July?"},
+       apple:["Open a blank spreadsheet. Type `7/12/88` in a cell. In the **Format** sidebar, click **Cell**, set **Data Format** to **Date & Time**, and choose a style that writes the month as a word.","New spreadsheets follow your device’s region (on a Mac, **System Settings → General → Language & Region**; on an iPhone or iPad, **Settings → General → Language & Region**)."]
+     }, write:"Which date did 7/12/88 become in your app: December 7 or July 12?"},
      {t:"Record partial dates without inventing a day", app:{
        all:["Type the headers `person`, `arrival_year`, `arrival_month`, `arrival_day`.","Row 2: Ana arrived in 2019 (only the year is known). Row 3: Ben arrived in March 2021. Row 4: Chen arrived on 2024-06-15. Type only what is known, and leave the rest blank.","Check: `=COUNT(B2:B4)` should give **3** (every year known), `=COUNT(C2:C4)` **2**, and `=COUNT(D2:D4)` **1**. Write in your dictionary what a blank month or day means."]
      }}
@@ -913,13 +913,13 @@ ICA.addUnit({
       "Everything else (cleaned, reshaped, summarized) is **made from** the raw data. If you clean the only copy and later find a mistake in the cleaning, you can’t tell what the original said. If the raw file is safe, you can always start again.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="m325" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="40" y="10" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Raw: households_raw.xlsx</text><text class="s" x="170" y="56" text-anchor="middle">read-only, backed up, never edited</text><path class="d-ink" d="M170,72 L170,104" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="93">copy</text><rect class="d-lup" x="40" y="108" width="260" height="78" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">Working copy</text><text class="s" x="170" y="154" text-anchor="middle">clean, check, validate</text><text class="s" x="170" y="172" text-anchor="middle">+ a notes tab listing each step</text><path class="d-ink" d="M170,186 L170,218" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="207">export</text><rect class="d-sage" x="40" y="222" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="248" text-anchor="middle">households.csv</text><text class="s" x="170" y="268" text-anchor="middle">+ dictionary + README</text><text class="s" x="170" y="306" text-anchor="middle">Found a mistake? Go back to the raw</text><text class="s" x="170" y="322" text-anchor="middle">file and redo the steps from your notes.</text></svg>', alt:"A flow from top to bottom. A gold box labeled Raw, households_raw.xlsx, read-only, backed up, never edited. An arrow labeled copy leads to a box, Working copy: clean, check, validate, plus a notes tab listing each step. An arrow labeled export leads to a green box, households.csv plus dictionary plus README. A note says: found a mistake? Go back to the raw file and redo the steps from your notes.", cap:"Raw data flows one way. Every file made from it can be rebuilt from the raw file and the notes."},
       "This applies to data you receive, too. A file a colleague sends, a download from a website or an export from a form is raw data for you. Save it untouched before you start.",
-      {key:"Raw data flows one way: raw → working copy → exported file. Never edit backwards."},
-      "Only locking a file needs a computer."
+      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never edit backwards."},
+      "Of the steps in this lesson, only locking a file needs a computer."
     ]},
     {h:"Protect the original", body:[
       "The habits, from Data Carpentry and Broman and Woo:",
       {list:[
-        "**Make the raw file read-only.** On Windows 10 or 11, right-click the file in File Explorer → **Properties** → check **Read-only** → **OK**. On a Mac, select it in Finder → **File → Get Info** → check **Locked**. In Google Sheets, **Data → Protect sheets and ranges** (in a browser) can lock the raw sheet.",
+        "**Make the raw file read-only.** On Windows 10 or 11, right-click the file in File Explorer, choose **Properties**, check **Read-only** and click **OK**. On a Mac, select it in Finder, choose **File → Get Info** and check **Locked**. In Google Sheets in a browser, **Data → Protect sheets and ranges** can lock the raw sheet.",
         "**Back it up**, in more than one place ({{backup}}). Keep numbered versions (`survey_v01.xlsx`, `survey_v02.xlsx`) rather than one file you keep overwriting ({{version-history}}).",
         "**No formulas or charts in the raw file.** Broman and Woo’s reason: if you keep opening it to calculate, sooner or later something gets typed into the data by accident.",
         "**Work on a copy**, and record every step you take there."
@@ -967,8 +967,8 @@ ICA.addUnit({
     {id:"t3u2-l5-x8", after:3, type:"explain", q:"Explain why you should keep the raw data file untouched and do all your cleaning on a copy, recording each step as you go.", model:"The raw file is the only record of what was first collected. Suppose you clean that only copy and later find a mistake in your cleaning. You can’t tell what the original said or undo the damage. Instead, keep the raw file read-only and backed up. Work on a copy, with a note of every step. Then you can fix any error by going back to the raw file and redoing the steps. The notes also let others check exactly how the clean file was made.", points:["Says the raw file is the only record of the original values", "Explains that editing it makes mistakes impossible to undo", "Describes working on a copy and recording every step", "Says the steps can be redone or checked by others"]}
    ],
    apply:{intro:"Lock an original and set up folders for a small project. Locking a file **needs a computer**; on a phone, the copy and folders still work.", tasks:[
-     {t:"Protect your raw data ", how:{
-       win:["Windows 10 or 11: make a folder called `raw` and save your original workbook there.","In File Explorer, right-click the file → **Properties** → check **Read-only** → **OK**.","Open the file and try to save a change. Expected: the app says the file is read-only and offers to save a copy. Make your copy in a folder called `working`."],
+     {t:"Protect your raw data", how:{
+       win:["Windows 10 or 11: make a folder called `raw` and save your original workbook there.","In File Explorer, right-click the file, choose **Properties**, check **Read-only** and click **OK**.","Open the file and try to save a change. Expected: the app says the file is read-only and offers to save a copy. Make your copy in a folder called `working`."],
        mac:["Make a folder called `raw` and save your original workbook there.","Select it in Finder, choose **File → Get Info**, and check **Locked**.","Duplicate it (**File → Duplicate**), move the copy to a folder called `working`, and do all further work there."],
        chromeos:["Open the original in Google Sheets and choose **File → Make a copy**; add `_working` to the name.","In the original, choose **Data → Protect sheets and ranges**, add the sheet, and set who can edit it to only you (or **Show a warning when editing this range**).","Do all further work in the copy."],
        phone:["In the Google Sheets app, open the original, tap **⋮** and choose **Share & export → Make a copy**. Add `_working` to the name.","Protecting a sheet (**Data → Protect sheets and ranges**) needs a browser. Until then, never edit the original.","**Phone only?** That is enough for now: the copy is where all changes go."]
@@ -981,7 +981,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Validation rules from the dictionary ===================== */
   {id:"t3u2-l10", title:"Validation rules from the dictionary", minutes:95,
-   hook:{q:"A members column has a validation rule: whole numbers from 1 to 30 only. Someone copies a cell holding 45 and pastes it into that column. What happens?", options:["The app refuses the paste","The app shows a warning","The 45 goes in with no warning","The 45 becomes 30"], answer:2, reveal:"**The 45 goes in with no warning**, in Excel and LibreOffice at least. Validation checks what is **typed**. A paste gets around it, and an ordinary paste can even replace the rule in that cell. This lesson turns your data dictionary into rules, and then shows how to find the values that slipped past them."},
+   hook:{q:"In Excel, a members column has a validation rule: whole numbers from 1 to 30 only. Someone copies a cell holding 45 and pastes it into that column. What happens?", options:["The app refuses the paste","The app shows a warning","The 45 goes in with no warning","The 45 becomes 30"], answer:2, reveal:"**The 45 goes in with no warning**, in Excel and LibreOffice at least. Validation checks what is **typed**. A paste gets around it, and an ordinary paste can even replace the rule in that cell. This lesson turns your data dictionary into rules, and then shows how to find the values that slipped past them."},
    goals:[
      "Turn lines of a data dictionary into validation rules: ranges, lists and unique IDs",
      "Choose how strict a rule should be, and explain it with an input message",
@@ -1026,7 +1026,7 @@ ICA.addUnit({
       "An ordinary paste can do more damage: it copies the source cell’s settings too, so it can **replace the rule itself** in the cells it is pasted into. Then the invalid-data marker has nothing to check. Paste values only (Lesson 5), and keep a check column as the test that always works.",
       "After setting rules on existing data, or after any paste, look for what slipped through:",
       {list:[
-        "**Excel (desktop):** **Data → Data Validation** arrow → **Circle Invalid Data** draws red circles around every cell that breaks its rule.",
+        "**Excel (desktop):** click the arrow next to **Data → Data Validation** and choose **Circle Invalid Data**. Excel draws red circles around every cell that breaks its rule.",
         "**LibreOffice Calc:** **Tools → Detective → Mark Invalid Data**.",
         "**Google Sheets:** cells that break a rule set to “show a warning” are marked in the corner.",
         "**Any app:** a check column, as below."
@@ -1066,18 +1066,18 @@ ICA.addUnit({
       "members: ", {t:"7", flag:false, why:"A whole number from 1 to 30: TRUE."}, " | ", {t:"0", flag:true, why:"0 is below 1, so C2>=1 is FALSE."}, " | ", {t:"30", flag:false, why:"30 is allowed: C2<=30 includes 30. TRUE."}, " | ", {t:"4.5", flag:true, why:"Not a whole number: 4.5 isn’t equal to INT(4.5), which is 4."}, " | ", {t:"(blank)", flag:true, why:"ISNUMBER of an empty cell is FALSE, so the row is flagged as missing."}, " | ", {t:"19", flag:false, why:"A whole number from 1 to 30: TRUE."}
     ]}
    ],
-   apply:{intro:"Add rules to a small dataset, then find what slipped past them. Rules are **easier on a computer**; the phone app can use them once they exist. **Phone only?** Your turn 1 and 2 already practiced the main rules in the Sheets app.", tasks:[
-     {t:"Turn your dictionary into validation rules ", app:{
-       ms:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select the members cells (C2:C200). Choose **Data → Data Validation**. **Allow: Whole number**, **Data: between**, Minimum 1, Maximum 30.","On the **Input Message** tab, type a short help message. On the **Error Alert** tab, choose **Stop** and write a clear message. Click **OK**.","Select the wall-type cells. **Data → Data Validation** → **Allow: List**, **Source:** `=lists!$A$2:$A$6`.","Select the ID cells (A2:A200, starting from A2). **Allow: Custom**, **Formula:** `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID: expected, refused."],
-       google:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Data validation → Add rule**. Choose **Custom formula is** and enter `=AND(C2>=1, C2<=30, C2=INT(C2))`. Under **Advanced options**, choose **Reject the input**, add help text, then **Done**.","Select the wall-type cells, **Add rule**, choose **Dropdown (from a range)** and enter `lists!A2:A6`.","Select A2:A200, **Add rule**, choose **Custom formula is** and enter `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID: expected, refused."],
-       libre:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Validity**. On **Criteria**: **Allow: Whole Numbers**, **Data: valid range**, Minimum 1, Maximum 30.","On **Input Help**, add a title and message. On **Error Alert**, check **Show error message when invalid values are entered**, set **Action: Stop** and write a message. Click **OK**.","Select the wall-type cells. **Data → Validity** → **Allow: Cell range**, **Source:** `$lists.$A$2:$A$6`."],
-       apple:["Numbers has no general validation rules, but its cell controls limit entries.","Select the wall-type cells. In the **Format** sidebar → **Cell**, set **Data Format** to **Pop-Up Menu** and enter the five wall types.","Select the members cells and set **Data Format** to **Stepper**, with **Minimum** 1, **Maximum** 30 and **Increment** 1. For unique IDs, use the COUNTIF helper column from Lesson 2."]
+   apply:{intro:"Add rules to a small dataset, then find what slipped past them. Rules are **easier on a computer**; the phone app can use them once they exist. **Phone only?** Your turns 1 and 2 already practiced the main rules in the Sheets app.", tasks:[
+     {t:"Turn your dictionary into validation rules", app:{
+       ms:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select the members cells (C2:C200). Choose **Data → Data Validation**. **Allow: Whole number**, **Data: between**, Minimum 1, Maximum 30.","On the **Input Message** tab, type a short help message. On the **Error Alert** tab, choose **Stop** and write a clear message. Click **OK**.","Select the wall-type cells and choose **Data → Data Validation**. Set **Allow** to **List** and **Source** to `=lists!$A$2:$A$6`.","Select the ID cells (A2:A200, starting from A2). Set **Allow** to **Custom** and **Formula** to `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID. Expected: refused."],
+       google:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Data validation → Add rule**. Choose **Custom formula is** and enter `=AND(C2>=1, C2<=30, C2=INT(C2))`. Under **Advanced options**, choose **Reject the input**, add help text, then **Done**.","Select the wall-type cells, **Add rule**, choose **Dropdown (from a range)** and enter `lists!A2:A6`.","Select A2:A200, **Add rule**, choose **Custom formula is** and enter `=COUNTIF($A$2:$A$200, A2)=1`. Try typing a duplicate ID. Expected: refused."],
+       libre:["Add a sheet called `lists` with the allowed wall types in A2:A6.","On the data sheet, select C2:C200 and choose **Data → Validity**. On **Criteria**: **Allow: Whole Numbers**, **Data: valid range**, Minimum 1, Maximum 30.","On **Input Help**, add a title and message. On **Error Alert**, check **Show error message when invalid values are entered**, set **Action: Stop** and write a message. Click **OK**.","Select the wall-type cells and choose **Data → Validity**. Set **Allow** to **Cell range** and **Source** to `$lists.$A$2:$A$6`."],
+       apple:["Numbers has no general validation rules, but its cell controls limit entries.","Select the wall-type cells. In the **Format** sidebar, click **Cell** and set **Data Format** to **Pop-Up Menu** and enter the five wall types.","Select the members cells and set **Data Format** to **Stepper**, with **Minimum** 1, **Maximum** 30 and **Increment** 1. For unique IDs, use the COUNTIF helper column from Lesson 2."]
      }, write:"Which rules did you add, and which dictionary lines do they enforce?"},
-     {t:"Find what validation missed ", app:{
-       ms:["Type 45 in a spare cell, copy it, and paste it into a members cell **as values only** (**Home → Paste → Paste Values**). No error appears. (An ordinary paste would replace the rule in that cell, and then nothing gets circled.)","Desktop Excel: choose **Data → Data Validation** (click the small arrow) → **Circle Invalid Data**. Expected: the pasted 45 gets a red circle.","Fix it, then choose **Clear Validation Circles**."],
+     {t:"Find what validation missed", app:{
+       ms:["Type 45 in a spare cell, copy it, and paste it into a members cell **as values only** (**Home → Paste → Paste Values**). No error appears. (An ordinary paste would replace the rule in that cell, and then nothing gets circled.)","In desktop Excel, click the small arrow next to **Data → Data Validation** and choose **Circle Invalid Data**. Expected: the pasted 45 gets a red circle.","Fix it, then choose **Clear Validation Circles**."],
        google:["Type 45 in a spare cell, copy it, and paste it into a members cell with **Edit → Paste special → Values only**. Depending on your rule and version, Sheets may refuse it or mark it as invalid.","For a rule set to **Show a warning**, look for the marker in the cell’s corner.","Add the check column from the lesson in the next empty column, fill it down, and filter for FALSE. Expected: the 45 is flagged."],
        libre:["Type 45 in a spare cell, copy it, and paste it into a members cell with **Edit → Paste Special → Paste Only Numbers**. (An ordinary paste would replace the rule in that cell, and then nothing gets marked.)","Choose **Tools → Detective → Mark Invalid Data**. Expected: the 45 is circled.","Fix it, then choose **Tools → Detective → Remove All Traces**."],
-       apple:["Add a check column with `=IF(AND(C2>=1, C2<=30), \"ok\", \"check\")`, filled down.","Type 45 in a members cell of a row without a stepper, or paste it there.","Use the **Organize** sidebar → **Filter** to show only “check” rows. Expected: the 45 appears."]
+       apple:["Add a check column with `=IF(AND(C2>=1, C2<=30), \"ok\", \"check\")`, filled down.","Type 45 in a members cell of a row without a stepper, or paste it there.","In the **Organize** sidebar, use **Filter** to show only “check” rows. Expected: the 45 appears."]
      }}
    ], proof:"Rules for a range, a list and unique IDs (where your app allows), and an invalid value found by your app’s checker or a check column."},
    read:[
@@ -1114,7 +1114,7 @@ ICA.addUnit({
       "Open the Formula Lab challenge “Round, don’t just hide”. If the formula bar already holds a formula, empty it first (tap ⌫ until it is empty, or touch and hold the text, choose **Select all** and tap ⌫ once). Type `=AVERAGE(B2:B7)` and tap **Check**. The lab says “Not quite”, because the challenge wants a rounded value. That is expected: read the answer cell, **4.166666667**. Empty the bar again, then solve the challenge with `=ROUND(AVERAGE(B2:B7),1)`. Expected: **4.2**, and the lab says it works. A CSV written from the first cell holds whatever the cell shows; from the second, it holds 4.2 because the value itself is 4.2. Use your browser’s Back button to return.",
       {lab:"fl-round", t:"Your turn 1: round the value itself"},
       {h:"Your turn 2 · needs a computer"},
-      "In LibreOffice Calc or Excel on your computer, type `1.26` in A1 and format it to show one decimal. Type `2026-04-03` in B1 and format it as day/month/year. In C1 type `'0412` (the apostrophe keeps it as text). Save a copy as CSV (Apply task 1 gives the steps), then open the file in Notepad (Windows 10 or 11: press the Windows key and type Notepad) or in TextEdit on a Mac.",
+      "In LibreOffice Calc or Excel on your computer, type `1.26` in A1 and format it to show one decimal. Type `2026-04-03` in B1 and format it to show the day first (03/04/2026). In C1 type `'0412` (the apostrophe keeps it as text). Save a copy as CSV (Apply task 1 gives the steps), then open the file in Notepad (Windows 10 or 11: press the Windows key and type Notepad) or in TextEdit on a Mac.",
       "Expected: **1.3,03/04/2026,0412**. Now change A1 to show two decimals and B1 to yyyy-mm-dd, save again, and look. Expected: **1.26,2026-04-03,0412**. (Google Sheets may write the file differently; note what yours wrote.)",
       "**Phone only?** Read the worked example above instead. It shows what LibreOffice wrote in the same test."
     ]},
@@ -1129,7 +1129,7 @@ ICA.addUnit({
       "**Encoding.** A text file stores letters as bytes, and the encoding is the code that links them. Choose [[utf-8|UTF-8]], which can store every script: in desktop Excel, **CSV UTF-8 (Comma delimited)**; in LibreOffice, the **Unicode (UTF-8)** character set. Excel’s older **CSV (Comma delimited)** option uses a region-based encoding, so names in other scripts can be damaged. A UTF-8 file read with the wrong encoding shows garbled text, such as `SÃ¸ren` for Søren.",
       {tip:"Excel’s CSV UTF-8 starts the file with an invisible marker called a [[byte-order-mark|byte-order mark]] (BOM). Most programs ignore it. If your first column name arrives as `ï»¿hh_id`, that marker is the reason: import the file again and choose UTF-8."},
       {h:"Your turn 3"},
-      "Write a small CSV by hand, in a notes app. The dictionary says: comma between values, a dot as the decimal mark, dates as YYYY-MM-DD, missing = NA. Write a header line `hh_id,name,weight_kg,interview_date` and two rows: H01, Zoë, 62.5 kg, interviewed 3 April 2026; and H02, Søren, weight not recorded, interviewed 5 April 2026. The answer is at the start of the next part, after two Try questions."
+      "Write a small CSV by hand, in a notes app. The dictionary says: comma between values, a dot as the decimal mark, dates as YYYY-MM-DD, missing = NA. Write a header line `hh_id,name,weight_kg,interview_date` and two rows: H01, Zoë, 62.5 kg, interviewed April 3, 2026; and H02, Søren, weight not recorded, interviewed April 5, 2026. The answer is at the start of the next part, after two Try questions."
     ]},
     {h:"Before you share: a checklist", body:[
       "**Answer to Your turn 3:**",
@@ -1169,7 +1169,7 @@ ICA.addUnit({
       {t:"Make sure the sheet you are on is the one with the data", b:0, why:"A CSV holds only that one sheet."}
     ]},
     {id:"t3u2-l5-x5", after:2, type:"spot", q:"Dmitri opened his exported CSV in a text editor. The dictionary says: comma separator, dot decimal mark, dates YYYY-MM-DD, missing = NA, UTF-8. Tap every value that doesn’t match it.", ask:"doesn’t match the dictionary", mono:true, parts:[
-      "hh_id,name,weight_kg,interview_date\n", {t:"H01", flag:false, why:"A text ID, as expected."}, ",", {t:"Zoë", flag:false, why:"Correct UTF-8 text: the ë is readable."}, ",", {t:"\"62,5\"", flag:true, why:"A decimal comma. The quotes keep it in one column, but a program expecting a dot will read it as text. The dictionary says dot decimals: 62.5."}, ",", {t:"03/04/2026", flag:true, why:"Not YYYY-MM-DD, and ambiguous (3 April or 4 March?). Format the column as yyyy-mm-dd before exporting."}, "\n", {t:"H02", flag:false, why:"A text ID, as expected."}, ",", {t:"SÃ¸ren", flag:true, why:"Garbled text: UTF-8 bytes were read with another encoding at some point (Søren). Import the source again as UTF-8 before exporting."}, ",", {t:"NA", flag:false, why:"The documented missing-value code: fine."}, ",", {t:"2026-04-05", flag:false, why:"An ISO date, as the dictionary says."}
+      "hh_id,name,weight_kg,interview_date\n", {t:"H01", flag:false, why:"A text ID, as expected."}, ",", {t:"Zoë", flag:false, why:"Correct UTF-8 text: the ë is readable."}, ",", {t:"\"62,5\"", flag:true, why:"A decimal comma. The quotes keep it in one column, but a program expecting a dot will read it as text. The dictionary says dot decimals: 62.5."}, ",", {t:"03/04/2026", flag:true, why:"Not YYYY-MM-DD, and ambiguous (April 3 or March 4?). Format the column as yyyy-mm-dd before exporting."}, "\n", {t:"H02", flag:false, why:"A text ID, as expected."}, ",", {t:"SÃ¸ren", flag:true, why:"Garbled text: UTF-8 bytes were read with another encoding at some point (Søren). Import the source again as UTF-8 before exporting."}, ",", {t:"NA", flag:false, why:"The documented missing-value code: fine."}, ",", {t:"2026-04-05", flag:false, why:"An ISO date, as the dictionary says."}
     ]},
     {id:"t3u2-l5-x7", after:3, type:"order", q:"Put Ana’s steps for sharing her cleaned survey data in order.", items:[
       {t:"Confirm the raw file is untouched and backed up", why:"Before anything else, make sure the original is safe."},
@@ -1183,8 +1183,8 @@ ICA.addUnit({
      {t:"Export a CSV that says what you mean (needs a computer)", app:{
        ms:["In the working copy, format dates as `yyyy-mm-dd` ([[kbd:Ctrl]] + [[kbd:1]] → **Custom**) and show full decimals.","Desktop: **File → Save a Copy** (or **Save As**) → **CSV UTF-8 (Comma delimited)**. Excel for the web: **File → Export → Download this sheet as CSV**.","Open the file in Notepad and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
        google:["Format dates with **Format → Number → Custom date and time** as year-month-day, and show full decimals.","Choose **File → Download → Comma Separated Values (.csv)** (or **Tab Separated Values (.tsv)**).","Open the file in Notepad (or another plain-text editor) and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
-       libre:["Format dates with **Format → Cells → Numbers → Date** (the 1999-12-31 style) and show full decimals.","**File → Save As**, choose **Text CSV (.csv)** and check **Edit filter settings**. Keep the format, then choose **Unicode (UTF-8)**, the field delimiter, and notice **Save cell content as shown**.","Open the file in Notepad (or another plain-text editor) and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
-       apple:["Format dates with a custom year-month-day format and show full decimals.","**File → Export To → CSV**, open **Advanced Options** and choose UTF-8 as the text encoding.","Open the file in TextEdit (**Format → Make Plain Text** if needed) and run through the lesson’s checklist."]
+       libre:["Format dates with **Format → Cells → Numbers → Date** (the 1999-12-31 style) and show full decimals.","Choose **File → Save As**, pick **Text CSV (.csv)** and check **Edit filter settings**. Keep the format, then choose **Unicode (UTF-8)**, the field delimiter, and notice **Save cell content as shown**.","Open the file in Notepad (or another plain-text editor) and run through the lesson’s checklist. Save it in your `output` folder from Lesson 9."],
+       apple:["Format dates with a custom year-month-day format and show full decimals.","Choose **File → Export To → CSV**, open **Advanced Options** and choose UTF-8 as the text encoding.","Open the file in TextEdit (**Format → Make Plain Text** if needed) and run through the lesson’s checklist."]
      }, write:"Which checklist items passed first time? What did you have to fix?"}
    ], proof:"A CSV file you opened in a text editor, with ISO dates, the decimals you meant, readable names and one missing-value code, saved next to its dictionary and README."},
    read:[
@@ -1232,13 +1232,13 @@ ICA.addUnit({
    {id:"t3u2-cp08", lesson:"t3u2-l4", level:2, q:"In a library sheet, C2 holds a loan date and D2 holds `=C2+21` for the due date. D2 shows `46077`. What is the most likely explanation?", options:[
      {t:"Adding 21 to a date gives nonsense; a date function is needed", why:"Adding days to a date is ordinary date arithmetic: a date is stored as a count of days, so +21 moves it 21 days on."},
      {t:"46077 is how many days the book has been on loan so far", why:"That would need today’s date minus the loan date. C2 + 21 is itself a date, stored as its day count."},
-     {t:"The result is right, but D2 is formatted as a number, not a date", ok:true, why:"Dates are stored as day counts and the display is only a format. Format D2 as a date and it shows the due date (24 February 2026 here)."},
+     {t:"The result is right, but D2 is formatted as a number, not a date", ok:true, why:"Dates are stored as day counts and the display is only a format. Format D2 as a date and it shows the due date (February 24, 2026, here)."},
      {t:"The 1904 date system is on, and it shows every date as a number", why:"Both date systems store dates as day counts; they differ by 1,462 days in where they start. Neither decides whether a cell shows a number or a date."}]},
-   {id:"t3u2-cp09", lesson:"t3u2-l11", level:3, q:"Ines works in a day-first locale. Her dates display as `04/03/2026` (4 March). She exports to CSV with values as shown, and a colleague opens it in a month-first app. What happens, and how could she prevent it?", options:[
+   {id:"t3u2-cp09", lesson:"t3u2-l11", level:3, q:"Ines works in a day-first locale. Her dates display as `04/03/2026` (March 4). She exports to CSV with values as shown, and a colleague opens it in a month-first app. What happens, and how could she prevent it?", options:[
      {t:"Nothing goes wrong: a CSV stores the real date, whatever the cell shows", why:"Spreadsheet exports usually write what is displayed, so the CSV holds the text `04/03/2026`, which the next app must guess about."},
      {t:"The colleague’s app shows an error for every date; she should send an .xlsx instead", why:"Days 1–12 don’t cause errors: they become real but wrong dates. Fixing the date format before export solves it for CSV too."},
      {t:"All dates become text; she should split them into year, month and day after export", why:"Only days 13–31 stay as text; days 1–12 turn into real dates, which are wrong unless the day and month happen to match. And the fix belongs before export."},
-     {t:"Days 1–12 become wrong dates (3 April); she should export dates as yyyy-mm-dd", ok:true, why:"The CSV holds the displayed text, and the other app reads it month first. ISO dates in the file can’t be read the wrong way round."}]},
+     {t:"Days 1–12 become wrong dates (April 3); she should export dates as yyyy-mm-dd", ok:true, why:"The CSV holds the displayed text, and the other app reads it month first. ISO dates in the file can’t be read the wrong way round."}]},
    {id:"t3u2-cp10", lesson:"t3u2-l10", level:3, q:"Yusuf’s `village` column has a dropdown rule allowing only `Kibo` or `Mto`. After a volunteer pastes 200 rows from another file, the filter list shows `kibo ` and `MTO` too. Why, and what should Yusuf do?", options:[
      {t:"The dropdown rule was deleted by the paste; he should add it again and trust it", why:"The paste may well have replaced the rule in those cells. But re-adding the rule doesn’t check values already in the cells, so he can’t just trust it. He still needs to find and fix what slipped in."},
      {t:"Validation checks only typing; he should mark the invalid data and fix it", ok:true, why:"Validation doesn’t stop pasted values, and an ordinary paste can even replace the rule. He checks the rule is still there (and adds it again if not). Then Circle Invalid Data, Mark Invalid Data or a check column finds the bad values, and he harmonizes the spellings."},
@@ -1280,7 +1280,7 @@ ICA.addUnit({
       "**Entry layout versus analysis layout.** Data Carpentry notes the best layouts for entering and analyzing data may differ, and recommends automating the conversion. A wide form can be quicker to type; convert it to long with a repeatable method.",
       "**Reshaping tools.** Long to wide: pivot tables in every major app. Wide to long: desktop Excel’s Power Query (**Data → From Table/Range**, select the ID column, **Transform → Unpivot Other Columns**; the new columns are named Attribute and Value by default), or code: `pivot_longer()` in R’s tidyr ({{reshaping-data}}), `melt()` in Python’s pandas. Broman and Woo advise against hand copy-and-paste rearrangement of existing data where possible, because it introduces errors and leaves no record.",
       "**Keys.** Each table needs a key column whose values are unique and stable. Check with a helper column `=COUNTIF($A$2:$A$500, A2)` (values above 1 are duplicates) or enforce it with a custom validation rule `=COUNTIF($A$2:$A$500, A2)=1`. Store keys with leading zeros or letters as text. In a database the same idea is a primary key, and the linking column in the second table is a foreign key (Unit 10).",
-      "**When it doesn’t fit.** Broman and Woo: some data fit no set of rectangles, and then a spreadsheet may not be the right tool. Nested or hierarchical records may belong in a database or a format such as JSON."
+      "**When it doesn’t fit.** Broman and Woo note that some data fit no set of rectangles, and then a spreadsheet may not be the right tool. Nested or hierarchical records may belong in a database or a format such as JSON."
      ]
     },
     related:["tidy-data","spreadsheet-data-entry","raw-data-raw","pivot-tables","reshaping-data","data-dictionaries"],
@@ -1297,9 +1297,9 @@ ICA.addUnit({
       {tip:"Open a column’s filter list: it shows each distinct value once, so variants stand out."}
      ],
      builder:[
-      "**Column names.** Data Carpentry: descriptive, but no spaces, numbers at the start, or special characters; underscores are a good alternative to spaces. Broman and Woo: short but meaningful, pick underscores or hyphens and don’t mix them, avoid `$ @ % # & * ( ) ! /`. Put units in the name (`weight_kg`) or the data dictionary.",
+      "**Column names.** Data Carpentry advises names that are descriptive, with no spaces, no number at the start and no special characters; underscores are a good alternative to spaces. Broman and Woo advise names that are short but meaningful: pick underscores or hyphens, don’t mix them, and avoid `$ @ % # & * ( ) ! /`. Put units in the name (`weight_kg`) or the data dictionary.",
       "**Values with extras.** `0 (below threshold)` should be `0` plus a note column; `20 (approx.)` should be `20` plus an `estimated` column. Data Carpentry notes most analysis software can’t see cell comments, so notes belong in a column.",
-      "**Formatting as data.** Highlighting excluded rows, coloring groups or bolding estimates stores meaning where formulas and CSV files can’t reach it. Add an indicator column (`exclude` TRUE/FALSE) instead; conditional formatting can then color rows *from* the column.",
+      "**Formatting as data.** Highlighting excluded rows, coloring groups or bolding estimates stores meaning where formulas and CSV files can’t reach it. Add an indicator column (`exclude`, holding TRUE or FALSE) instead; conditional formatting can then color rows *from* the column.",
       "**Fill every row.** Leaving a cell blank to mean “same as above” turns it into a missing value, and once sorted the link may be lost. Record zeros as zeros.",
       "**Pasting.** Paste values only: Excel **Paste Values**, Google Sheets **Paste special → Values only**, LibreOffice **Paste Unformatted Text**, Numbers **Paste and Match Style**.",
       "**Finding variants.** Open the column’s filter list (each distinct value appears once), sort the column so odd entries collect at one end, or count each allowed value with COUNTIF and check the counts add up to the number of rows."
@@ -1328,7 +1328,7 @@ ICA.addUnit({
       {key:"Zero is data. Missing is the absence of data. Record them differently."}
      ],
      builder:[
-      {table:[["Cell holds","AVERAGE","COUNT / COUNTA","=A2+A3 arithmetic"],["Blank","Skipped","Not counted / not counted","Treated as 0"],["`NA` (text)","Skipped","Not counted / counted","#VALUE!"],["`0`","Included","Counted / counted","0"],["`-999`","Included","Counted / counted","−999"]]},
+      {table:[["Cell holds","AVERAGE","COUNT, then COUNTA","=A2+A3 arithmetic"],["Blank","Skipped","Not counted, not counted","Treated as 0"],["`NA` (text)","Skipped","Not counted, counted","#VALUE!"],["`0`","Included","Counted, counted","0"],["`-999`","Included","Counted, counted","−999"]]},
       "(Tested in LibreOffice Calc; Excel and Google Sheets follow the same rules.)",
       "**Data Carpentry’s verdicts:** 0, never use; blank, best option; NA, good option (R); −999 or 999, avoid; N/A, None, “missing”, “No data”, `-`, `+`, `.`, avoid; NULL, good option for SQL. It follows White and colleagues’ 2013 advice on null values.",
       "**Broman and Woo’s view:** fill every cell, using NA or a hyphen, so a missing value is visibly intended rather than possibly forgotten.",
@@ -1363,7 +1363,7 @@ ICA.addUnit({
      builder:[
       "**Make it a rectangle.** Broman and Woo suggest laying the dictionary out like data (one row per variable), so programs can use it: for example to label charts or check ranges. Their suggested columns: the variable name as in the file, a readable version for charts, a longer explanation, the units, and expected minimum and maximum values. Allowed values help find entry errors.",
       {ex:"variable,description,type,unit,allowed,missing\nhh_id,Household identifier,text,,H01-H99,never\nmembers,People who slept in the house last night,integer,people,1-30,blank\nwall_type,Main outer wall material,category,,grass;muddaub;burntbricks;sunbricks;cement,blank", label:"A dictionary as a CSV", mono:true},
-      "**Keep it separate.** Data Carpentry: metadata should not be in the data file, because legends and notes disrupt how programs read it. Store it as a separate file in the same folder, with a name that ties it to the data (`households_dictionary.csv`).",
+      "**Keep it separate.** Data Carpentry advises that metadata should not be in the data file, because legends and notes disrupt how programs read it. Store it as a separate file in the same folder, with a name that ties it to the data (`households_dictionary.csv`).",
       "**What to define.** Data Carpentry’s exercise list: exact question wording, the type of data allowed in each column (range, list, whole or decimal), definitions of categories (what counts as “burntbricks”?), and definitions of units of observation (what counts as a “room” or a “plot”?).",
       "**The README** describes the files and how they relate, formats (separator, decimal mark, date format, encoding), the missing-value code, the version date, and any license. Data Carpentry calls a folder-level readme.txt the classic way to account for all the files and folders in a project."
      ],
@@ -1383,21 +1383,21 @@ ICA.addUnit({
     summary:"Dates are day counts whose starting day differs between systems; typed and imported dates are read using a locale; record them as ISO dates, as separate year, month and day columns, or as text, and protect codes from becoming dates.",
     levels:{
      starter:[
-      "Spreadsheets store a date as a count of days: in Excel, 2 July 2014 is 41822. That’s why adding 90 to it gives 30 September 2014.",
+      "Spreadsheets store a date as a count of days: in Excel, July 2, 2014, is 41822. That’s why adding 90 to it gives September 30, 2014.",
       "Three things go wrong:",
-      {list:["**Day or month first?** `7/12/88` is 7 December in the UK and 12 July in the US. Your app decides using its regional settings.","**Different counting systems.** Old Excel for Mac workbooks may count from 1904; the same number then means a date four years away.","**Things that aren’t dates become dates.** Codes like SEPT2, 1-2 or DEC1 can be converted automatically."]},
+      {list:["**Day or month first?** `7/12/88` is 7 December in the UK and July 12 in the US. Your app decides using its regional settings.","**Different counting systems.** Old Excel for Mac workbooks may count from 1904; the same number then means a date four years away.","**Things that aren’t dates become dates.** Codes like SEPT2, 1-2 or DEC1 can be converted automatically."]},
       "Safe habits: type dates as year-month-day (`2026-04-03`), or put year, month and day in three columns; set code columns to Text **before** typing; check after any paste or import.",
       {key:"Write dates YYYY-MM-DD, and say so in the data dictionary."}
      ],
      builder:[
-      "**Date systems.** Microsoft: the 1900 system is the default in Excel for Windows and in Excel for Mac 2011 and later; earlier Excel for Mac versions defaulted to 1904. The systems differ by 1,462 days (3 April 2026 is 46115 in one, 44653 in the other). Each workbook has its own setting (Windows: File → Options → Advanced → Use 1904 date system). Google Sheets counts days since 30 December 1899; LibreOffice Calc uses 1899-12-30 as day zero by default (Tools → Options → LibreOffice Calc → Calculate), so modern dates match Excel’s 1900 system.",
-      "**Locales.** A month-first sheet turns day-first `12/07/2026` into 7 December and leaves `13/07/2026` as text: a half-wrong column with no error. When importing, set the date order (LibreOffice: column type Date (DMY), (MDY) or (YMD); Excel Power Query: Change Type → Using Locale).",
+      "**Date systems.** Microsoft says the 1900 system is the default in Excel for Windows and in Excel for Mac 2011 and later; earlier Excel for Mac versions defaulted to 1904. The systems differ by 1,462 days (April 3, 2026, is 46115 in one, 44653 in the other). Each workbook has its own setting (Windows: File → Options → Advanced → Use 1904 date system). Google Sheets counts days since December 30, 1899; LibreOffice Calc uses 1899-12-30 as day zero by default (Tools → Options → LibreOffice Calc → Calculate), so modern dates match Excel’s 1900 system.",
+      "**Locales.** A month-first sheet turns day-first `12/07/2026` into December 7 and leaves `13/07/2026` as text: a half-wrong column with no error. When importing, set the date order (LibreOffice: column type Date (DMY), (MDY) or (YMD); Excel Power Query: Change Type → Using Locale).",
       {table:[["Method","Strength","Cost"],["Real date shown as yyyy-mm-dd","Sorts and calculates; unambiguous","Imports may still guess"],["Year, month, day columns","Plain numbers nothing changes; partial dates easy","DATE() to recombine"],["Text ('2026-04-03 or 20260403)","Kept exactly","No arithmetic until converted"]]},
       "`=YEAR(B2)`, `=MONTH(B2)`, `=DAY(B2)` split a date; `=DATE(y, m, d)` rebuilds it. Format the parts as numbers.",
       "**Missing years.** Typing `17/11` adds the current year (Data Carpentry’s “Default year” exercise). **Partial dates** (only a year, or a year and month) fit naturally into separate columns, with the unknown parts left blank and explained in the dictionary, rather than an invented first of the month."
      ],
      pro:[
-      "**Edge cases.** Excel treats 1900 as a leap year for compatibility, so serial numbers before 1 March 1900 differ from LibreOffice and Google Sheets. Excel’s 1900 system starts on 1 January 1900, and Data Carpentry notes Excel leaves earlier dates as text, so historical columns can become mixed; Excel’s and Google Sheets’ DATE() also read a year from 0 to 1899 as years after 1900. Microsoft warns that copying dates, or linking, between workbooks with different systems can shift them by four years and a day (Excel for Mac has an option to convert them automatically); serial numbers in exported or combined files are not protected at all.",
+      "**Edge cases.** Excel treats 1900 as a leap year for compatibility, so serial numbers before March 1, 1900, differ from LibreOffice and Google Sheets. Excel’s 1900 system starts on January 1, 1900, and Data Carpentry notes Excel leaves earlier dates as text, so historical columns can become mixed; Excel’s and Google Sheets’ DATE() also read a year from 0 to 1899 as years after 1900. Microsoft warns that copying dates, or linking, between workbooks with different systems can shift them by four years and a day (Excel for Mac has an option to convert them automatically); serial numbers in exported or combined files are not protected at all.",
       "**Formatting existing dates as Text** shows their serial numbers (Broman and Woo). Set the format before typing text dates.",
       "**Automatic conversion of identifiers.** Abeysooriya and colleagues (2021) found gene-name errors in 30.9% of 11,117 articles with Excel gene lists (2014–2020). In their tests Excel and Google Sheets converted gene names to dates whether data was opened from a file, pasted or typed; LibreOffice Calc 6.4 and Gnumeric did not; text formatting prevented it. They recommend importing with columns set as text, sharing flat text files, and sorting gene columns to expose dates and numbers.",
       "**Excel’s Automatic Data Conversion.** A first version, with three options, reached Windows Insiders in July 2022; Microsoft’s October 2023 update (Windows version 2309, Mac 16.77 or later) brought them to Mac and added letters-plus-numbers to dates, so the options cover leading zeros, 15-digit truncation, E notation and letters-plus-numbers. Microsoft lists them for Excel for Microsoft 365 and Excel 2024 (File → Options → Data; Mac: Excel → Preferences → Edit). Conversions stay on by default, and the settings don’t directly affect Power Query imports. They protect only that copy of Excel.",
@@ -1416,13 +1416,13 @@ ICA.addUnit({
       "Why? If you clean the only copy and later find a mistake (yours or the data’s), you can’t see what the original said. With the raw file safe, you can always start again.",
       {ol:["Save the original and make it read-only.","Back it up, in more than one place.","Make a working copy and do everything there.","Write down each step you take (a notes tab is enough)."]},
       "This applies to data you receive, too: a file sent by a colleague, downloaded from a website or exported from a form is raw data for you. Save it untouched before you start.",
-      {key:"Raw data flows one way: raw → working copy → exported file. Never edit backwards."}
+      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never edit backwards."}
      ],
      builder:[
-      "**Write-protect.** Windows: right-click the file → Properties → Read-only. Mac: Finder → File → Get Info → Locked. Google Sheets: **Data → Protect sheets and ranges** for the raw tab, or keep the raw file in a folder only you can edit.",
-      "**No calculations in raw files.** Broman and Woo: the primary data file should hold just the data, with no calculations or graphs. If you keep opening it to type formulas, sooner or later something gets typed into the data by accident. Do analysis in a copy.",
+      "**Write-protect.** On Windows, right-click the file, choose Properties and check Read-only. On a Mac, select the file in Finder, choose File → Get Info and check Locked. In Google Sheets, use **Data → Protect sheets and ranges** for the raw tab, or keep the raw file in a folder only you can edit.",
+      "**No calculations in raw files.** Broman and Woo say the primary data file should hold just the data, with no calculations or graphs. If you keep opening it to type formulas, sooner or later something gets typed into the data by accident. Do analysis in a copy.",
       "**Versions.** Keep numbered versions (`file_v1.xlsx`, `file_v2.xlsx`) and back them up in several places ({{backup}}); cloud version history helps but isn’t a substitute ({{version-history}}).",
-      "**Record steps.** Data Carpentry: create a new file or tab for cleaned data, and keep track of the steps you took, as you would any step of an experiment, in a text file or a notes tab so notes and data stay together.",
+      "**Record steps.** Data Carpentry advises creating a new file or tab for cleaned data, and keeping track of the steps you took, as you would any step of an experiment, in a text file or a notes tab so notes and data stay together.",
       "**Export.** Save the cleaned result as CSV or TSV, with the dictionary and README alongside.",
       "**A simple folder layout** makes the flow obvious to everyone: `raw/` for originals, `working/` for copies being cleaned, `output/` for exported files, plus the README at the top. Track 1’s file-organization unit shows naming patterns that sort well ({{file-naming}})."
      ],
@@ -1459,8 +1459,8 @@ ICA.addUnit({
      ],
      pro:[
       "**Known gaps.** Microsoft states validation displays messages and prevents invalid entries only when data is typed; copying, filling, formulas and macros can put invalid data in. Data Carpentry adds that rules aren’t applied to data already present.",
-      "**Finding invalid data.** Desktop Excel: **Data → Data Validation → Circle Invalid Data** (red circles, cleared with Clear Validation Circles; Microsoft says it may not be available on the web). LibreOffice: **Tools → Detective → Mark Invalid Data**. Google Sheets marks cells that break a warning-style rule. Everywhere: a check column such as `=AND(ISNUMBER(C2), C2>=1, C2<=30, C2=INT(C2))` filtered for FALSE (a text entry shows #VALUE!, which also needs a look).",
-      "**Choosing strictness.** Stop (or reject) for impossible values; Warning for unusual ones, so real [[outlier|outliers]] can still be recorded and flagged. Too strict a rule pushes people to type a wrong-but-allowed value instead.",
+      "**Finding invalid data.** Desktop Excel: **Data → Data Validation → Circle Invalid Data** (red circles, cleared with Clear Validation Circles; Microsoft says it may not be available on the web). LibreOffice: **Tools → Detective → Mark Invalid Data**. Google Sheets marks cells that break a warning-style rule. In any app, use a check column such as `=AND(ISNUMBER(C2), C2>=1, C2<=30, C2=INT(C2))` filtered for FALSE (a text entry shows #VALUE!, which also needs a look).",
+      "**Choosing strictness.** Use Stop (or reject) for impossible values and Warning for unusual ones, so real [[outlier|outliers]] can still be recorded and flagged. Too strict a rule pushes people to type a wrong-but-allowed value instead.",
       "**Messages.** Data Carpentry recommends informative error alerts and input messages (“Please enter a whole number between 1 and 30”). They put the dictionary in front of the person typing.",
       "**Type protection is separate.** Validation doesn’t stop automatic type conversion of codes; set code columns to Text before entry, or turn off Excel’s automatic conversions where available ({{dates-in-data}}).",
       "**Forms.** For many people entering data, a form tool (such as Google Forms, Microsoft Forms or survey software) can validate each answer before it reaches the sheet ({{online-survey-tools}})."
@@ -1476,7 +1476,7 @@ ICA.addUnit({
    {id:"long-format", term:"Long format", def:"A layout where the thing that varies (such as month or test) has its own column and each measurement gets its own row. It grows by adding rows.", codex:"tidy-data-principles"},
    {id:"wide-format", term:"Wide format", def:"A layout where each repeated measurement has its own column (jan_mm, feb_mm …), giving one row per unit. Easy to read; grows by adding columns.", codex:"tidy-data-principles"},
    {id:"primary-key-sheet", term:"Key column (ID)", def:"A column whose value is unique for every row and never changes, such as hh_id, used to identify records and link tables. Databases call it a primary key.", codex:"tidy-data-principles"},
-   {id:"indicator-column", term:"Indicator column", def:"A column that records a yes/no fact about each row, such as exclude = TRUE or flag = check, instead of using color or formatting.", codex:"spreadsheet-data-entry"},
+   {id:"indicator-column", term:"Indicator column", def:"A column that records a yes-or-no fact about each row, such as exclude = TRUE or flag = check, instead of using color or formatting.", codex:"spreadsheet-data-entry"},
    {id:"missing-value", term:"Missing value", def:"A value that is unknown: not recorded, refused, lost or not asked. Different from zero, which is a real measurement.", codex:"missing-values"},
    {id:"na-value", term:"NA", def:"A common code for a missing value, short for “not available”. R and pandas read it as missing; a spreadsheet sees it as text.", codex:"missing-values"},
    {id:"data-dictionary", term:"Data dictionary", def:"A table describing each column of a dataset: its name, meaning, type, unit, allowed values and how missing values are recorded.", codex:"data-dictionaries"},
@@ -1698,7 +1698,7 @@ ICA.addUnit({
      {t:"0", why:"The calculation can’t be done, so it gives an error rather than a number."}
    ]},
    {id:"t3u2-q23", lesson:"t3u2-l3", level:3, q:"Sione’s survey has an income column. Some people refused to answer; some weren’t asked because they have no paid work. How should he record this?", options:[
-     {t:"The missing code in the income column, and the reason in a separate column", ok:true, why:"The value cell holds the value or the code; the reason (refused / not asked) is information of its own, kept in its own column."},
+     {t:"The missing code in the income column, and the reason in a separate column", ok:true, why:"The value cell holds the value or the code; the reason (refused or not asked) is information of its own, kept in its own column."},
      {t:"Type the words “refused” or “not asked” in the income column instead of a number", why:"That makes the column text and mixes values with notes. Use a separate reason column."},
      {t:"Type 0 for both, since neither person gave an income", why:"Zero would claim these people have no income, which isn’t what was recorded."},
      {t:"Leave both blank, since the reasons don’t matter for analysis", why:"The reasons mean different things and would be lost."}
@@ -1753,22 +1753,22 @@ ICA.addUnit({
      {t:"Start a separate dictionary file just for the new column, and leave the old one as it was", why:"One dictionary for the dataset is easier to keep correct than several."}
    ]},
    /* ---- Lesson 8 · Dates that survive the move ---- */
-   {id:"t3u2-q28", lesson:"t3u2-l4", level:1, q:"In Excel, 2 July 2014 is stored as 41822. What does `=B2+90` give if B2 holds that date?", options:[
-     {t:"41912, shown as 30 September 2014", ok:true, why:"Dates are day counts, so adding 90 adds 90 days; the app handles month lengths."},
-     {t:"2 October 2014, because 90 days is three months", why:"Three months from 2 July is 2 October, but 90 days is 30 September."},
+   {id:"t3u2-q28", lesson:"t3u2-l4", level:1, q:"In Excel, July 2, 2014, is stored as 41822. What does `=B2+90` give if B2 holds that date?", options:[
+     {t:"41912, shown as September 30, 2014", ok:true, why:"Dates are day counts, so adding 90 adds 90 days; the app handles month lengths."},
+     {t:"October 2, 2014, because 90 days is three months", why:"Three months from July 2 is October 2, but 90 days is September 30."},
      {t:"An error, because you can’t add to a date", why:"You can: underneath, the date is a number."},
-     {t:"2 July 2104, because 90 is added to the year", why:"Adding a number adds days, not years."}
+     {t:"July 2, 2104, because 90 is added to the year", why:"Adding a number adds days, not years."}
    ]},
-   {id:"t3u2-q29", lesson:"t3u2-l4", level:2, q:"Dates arrive in your workbook as 2 April 2022 where the sender meant 3 April 2026. They were sent as plain day counts. What most likely happened?", options:[
-     {t:"Day counts from a 1904-system workbook were read in the 1900 system", ok:true, why:"The two systems are 1,462 days apart (four years and a day). 44653 means 3 April 2026 in the 1904 system but 2 April 2022 in the 1900 system."},
-     {t:"Day and month were swapped by the locale", why:"A day/month swap would give a date in the same year. A shift of four years and a day points to the date systems."},
+   {id:"t3u2-q29", lesson:"t3u2-l4", level:2, q:"Dates arrive in your workbook as April 2, 2022, where the sender meant April 3, 2026. They were sent as plain day counts. What most likely happened?", options:[
+     {t:"Day counts from a 1904-system workbook were read in the 1900 system", ok:true, why:"The two systems are 1,462 days apart (four years and a day). 44653 means April 3, 2026, in the 1904 system but April 2, 2022, in the 1900 system."},
+     {t:"Day and month were swapped by the locale", why:"Swapping the day and month would give a date in the same year. A shift of four years and a day points to the date systems."},
      {t:"The year was typed wrongly in every row", why:"A typo wouldn’t move every date by exactly four years and a day."},
      {t:"The dates were rounded when exported", why:"Rounding doesn’t move dates by years."}
    ]},
-   {id:"t3u2-q30", lesson:"t3u2-l4", level:3, q:"Kenji’s spreadsheet reads dates month first. A colleague in a day-first country needs to type 3 May, 14 May and 28 May 2026 into it. How should she type them so all three are stored correctly?", options:[
+   {id:"t3u2-q30", lesson:"t3u2-l4", level:3, q:"Kenji’s spreadsheet reads dates month first. A colleague in a day-first country needs to type May 3, May 14 and May 28, 2026, into it. How should she type them so all three are stored correctly?", options:[
      {t:"`2026-05-03`, `2026-05-14`, `2026-05-28`", ok:true, why:"Year-month-day has only one reading, so every locale stores the right dates."},
-     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`", why:"In a month-first sheet, the first becomes 5 March and the other two stay as text: a half-wrong column."},
-     {t:"The same as above, but in bold", why:"Bold changes the look, not how the date is read."},
+     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`", why:"In a month-first sheet, the first becomes March 5 and the other two stay as text: a half-wrong column."},
+     {t:"`03/05/2026`, `14/05/2026`, `28/05/2026`, typed in bold", why:"Bold changes the look, not how the date is read."},
      {t:"`03/05/26`, `14/05/26`, `28/05/26`, with two-digit years", why:"A shorter year doesn’t fix the order of day and month."}
    ]},
    {id:"t3u2-q31", lesson:"t3u2-l4", level:2, q:"Mei will share a date column with people in several countries. Which way of writing the dates can be read only one way?", options:[
@@ -1778,13 +1778,13 @@ ICA.addUnit({
      {t:"Whatever her computer shows by default", why:"Defaults differ between computers, which is exactly the problem."}
    ]},
    {id:"t3u2-q32", lesson:"t3u2-l4", level:2, q:"What is the main advantage of separate year, month and day columns?", options:[
-     {t:"Plain numbers that no app or locale changes; partial dates are easy", ok:true, why:"Separate numbers avoid day/month confusion and date-system differences. A missing day can simply be blank."},
+     {t:"Plain numbers that no app or locale changes; partial dates are easy", ok:true, why:"Separate numbers avoid confusion between day and month, and differences between date systems. A missing day can simply be blank."},
      {t:"It makes date arithmetic easier", why:"You need DATE() to rebuild a date before subtracting, so arithmetic is slightly harder."},
      {t:"It saves space in the file", why:"Three columns take more space, not less; the benefit is safety."},
      {t:"Most spreadsheet apps can’t sort or filter a column of full dates correctly", why:"They can; the issue is how reliably dates survive moves between apps and countries."}
    ]},
    {id:"t3u2-q33", lesson:"t3u2-l4", level:3, q:"Amara types a list of age bands (`1-2`, `3-5`, `6-12`) into a new Excel sheet with default settings. What is likely, and how can she prevent it?", options:[
-     {t:"Some become dates; she should format the column as Text first", ok:true, why:"Number-dash-number looks like a date, such as 1 February or 2 January. Text format set beforehand keeps each band as typed."},
+     {t:"Some become dates; she should format the column as Text first", ok:true, why:"Number-dash-number looks like a date, such as February 1 or January 2. Text format set beforehand keeps each band as typed."},
      {t:"They become subtraction results (−1, −2, −6); she should add an equals sign", why:"Without an equals sign, nothing is calculated; the risk is date conversion."},
      {t:"Nothing changes; Excel never converts entries with hyphens", why:"Entries such as 1-2 are typical date conversions."},
      {t:"They become text automatically, so no action is needed", why:"With the default General format, Excel guesses, and 1-2 looks like a date."}
@@ -1805,7 +1805,7 @@ ICA.addUnit({
      {t:"Dates before 1900 stay as text; record year, month and day as separate numbers", ok:true, why:"Excel can’t store dates before 1900 as real dates, so the column will be mixed. Separate number columns treat every year the same way in every app."},
      {t:"Excel changes all dates before 1900 into the year 1900", why:"It leaves them as text rather than changing them, which makes a mixed column."},
      {t:"There is no problem; Excel handles any date in history", why:"Excel’s date system starts in 1900, so earlier dates aren’t real dates there."},
-     {t:"She should type only the years and invent 1 January for every date", why:"Inventing days records more than she knows; separate columns let the day and month be blank when unknown."}
+     {t:"She should type only the years and invent January 1 for every date", why:"Inventing days records more than she knows; separate columns let the day and month be blank when unknown."}
    ]},
    /* ---- Lesson 9 · Keep raw data raw ---- */
    {id:"t3u2-q37", lesson:"t3u2-l5", level:1, q:"What does “keep raw data raw” mean in practice?", options:[
@@ -1816,7 +1816,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q38", lesson:"t3u2-l5", level:2, q:"Lucía keeps adding formulas and a chart to her raw data file “just for a quick look”. What is the risk?", options:[
      {t:"Working in the file often makes it likely that a value gets changed by accident", ok:true, why:"That is Broman and Woo’s reason for keeping the raw file free of calculations: do them in a copy."},
-     {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"They can; the concern is protecting the raw data."},
+     {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"Formulas and charts only read values; they don’t change them. The risk is an accidental edit while working in the file."},
      {t:"Charts make the file too large to open", why:"Size isn’t the problem; accidental changes are."},
      {t:"Formulas stop working in raw files", why:"They work; the risk is to the data, not the formulas."}
    ]},

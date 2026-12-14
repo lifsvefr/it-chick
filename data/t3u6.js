@@ -138,7 +138,7 @@ ICA.addUnit({
               h: "Your turn 1"
             },
             "Open the R scratchpad with the link below. Delete the first line (`# Type R here…`), type the five lines and press **▶ Run**. The histogram appears below the Output. To come back, tap **‹ Back to the lesson** at the top.",
-            "The first time you press **▶ Run**, the page loads R into your phone (about 45 MB). Use Wi-Fi if you can, and allow a minute or two. Later runs are quick.",
+            "The first time you press **▶ Run**, the page loads R into your phone (about 45 MB). Use Wi-Fi if you can, and wait for it to finish loading. Later runs are quick.",
             {
               lab: "dl-scratch",
               t: "Open the R scratchpad: a blank page for your own R code"
@@ -803,7 +803,7 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Test the central limit theorem with a simulation, then check a claim about a sample. The third task is optional and isn’t counted in the lesson time.",
+        intro: "Test the central limit theorem with a simulation, then check a claim about a sample. The third task is optional.",
         tasks: [
           {
             t: "How big is big enough?",
@@ -825,7 +825,7 @@ ICA.addUnit({
             write: "Random or self-selected… clustered or one kind of person?… success–failure… Does the CLT help?…"
           },
           {
-            t: "Optional: check a real claim (about 25 to 40 minutes; not part of the lesson time)",
+            t: "Optional: check a real claim",
             how: [
               "Find a real news story, app review page or report that draws a conclusion from a sample: a poll, a survey or a set of ratings. Opinion poll write-ups and official statistics releases are good places to look. Finding one that says how the sample was chosen can take a while.",
               "Ask the same three questions as in the task above, and write one sentence about whether the central limit theorem helps."
@@ -1540,7 +1540,7 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Read an interval in a news report, then plan a poll. The third task is optional and isn’t counted in the lesson time.",
+        intro: "Read an interval in a news report, then plan a poll. The third task is optional.",
         tasks: [
           {
             t: "Read an interval in the news",
@@ -1563,7 +1563,7 @@ ICA.addUnit({
             write: "Margins for 100, 400 and 1,600 people… my sentence…"
           },
           {
-            t: "Optional: read a real interval (about 25 to 40 minutes; not part of the lesson time)",
+            t: "Optional: read a real interval",
             how: [
               "Find a real report or news story that gives a confidence interval or a margin of error. Opinion poll write-ups and official statistics releases (for example on unemployment or health) often do. Look for words such as “margin of error”, “±” or “95% confidence interval”. Finding one can take a while.",
               "Do the same as in the first task: write it in your own words and name one problem the interval does not cover."
@@ -1865,7 +1865,7 @@ ICA.addUnit({
           {
             t: "Test a small question of your own",
             how: [
-              "Collect 8 to 12 numbers in each of two groups: for example the minutes of your phone calls on weekdays and at weekends, or the price of the same items in two stores.",
+              "Collect 8 to 12 numbers in each of two groups: for example the minutes of your phone calls on weekdays and on weekends, or the price of the same items in two stores.",
               "Write H₀ and H₁ in words before you look at the means.",
               "In the R scratchpad, put the groups in `a <- c(…)` and `b <- c(…)`, then use the shuffle code from Your turn 3. Change `old` and `new` to `a` and `b`, the 12s and 24 to your group sizes, and 3.5 to your own difference.",
               "Write one sentence with the difference and the p-value. Were your groups random samples? Say what that means for your conclusion."
@@ -1947,7 +1947,7 @@ ICA.addUnit({
               label: "Expected result",
               mono: true
             },
-            "`^2` squares a number: the `^` key is on your phone’s symbol keyboard. If you get a different E2, check the brackets: the whole difference must be divided by E1."
+            "`^2` squares a number: the `^` key is on your phone’s symbol keyboard. If you get a different E2, check the parentheses: the whole difference must be divided by E1."
           ]
         },
         {
@@ -1961,7 +1961,7 @@ ICA.addUnit({
             },
             "Software looks the area up. `=T.DIST.2T(t, df)` gives the two-tailed area: “2T” means two tails. Which t curve? For two groups with different SDs, a formula by Welch gives df = 19.76 here (not a whole number). Software works it out for you.",
             {
-              tip: "A rough rule: with more than about 20 df, a t further than 2 from 0 gives p below 0.05, and a t of 1 or less gives a large p (above 0.3)."
+              tip: "A rough rule: with more than about 20 df, a t of about 2.1 or more (ignoring its sign) gives p below 0.05, and a t of 1 or less gives a large p (above 0.3)."
             },
             {
               h: "Your turn 2"
@@ -2031,7 +2031,7 @@ ICA.addUnit({
             {
               h: "Your turn 4"
             },
-            "In the R scratchpad, delete what is there, type the three lines and run them. Check that your output matches. Then add `var.equal = TRUE` inside the brackets, `t.test(old, new, var.equal = TRUE)`, and run again: the title changes to “Two Sample t-test” (pooled), df becomes 22 and p becomes 0.01901.",
+            "In the R scratchpad, delete what is there, type the three lines and run them. Check that your output matches. Then add `var.equal = TRUE` inside the parentheses, `t.test(old, new, var.equal = TRUE)`, and run again: the title changes to “Two Sample t-test” (pooled), df becomes 22 and p becomes 0.01901.",
             {
               lab: "dl-scratch",
               t: "Open the R scratchpad: a blank page for your own R code"
@@ -2499,7 +2499,7 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Use the right test for the design. The third task is optional: it needs a week of measuring, so it isn’t counted in the lesson time.",
+        intro: "Use the right test for the design. The third task is optional: it needs a week of measuring.",
         tasks: [
           {
             t: "Morning and evening pulse",
@@ -2522,7 +2522,7 @@ ICA.addUnit({
             write: "Label value… my mean… t… p… my sentence…"
           },
           {
-            t: "Optional: your own before and after (measure over a week; then; not part of the lesson time)",
+            t: "Optional: your own before and after (measured over a week)",
             how: [
               "Measure something twice a day on 6 to 10 days: your resting pulse in the morning and the evening, or your phone’s battery percentage at 9 a.m. and 1 p.m.",
               "When you have your pairs, test them as in the first task: write H₀ and H₁ first, then find the paired and the unpaired p-values."
@@ -2738,7 +2738,7 @@ ICA.addUnit({
             {
               h: "Your turn 4"
             },
-            "In the R scratchpad, delete what is there, type the six lines and run them. The first three lines are one command split over three lines; R waits for the closing bracket. Check that your output matches. `X-squared` is R’s way of writing χ².",
+            "In the R scratchpad, delete what is there, type the six lines and run them. The first three lines are one command split over three lines; R waits for the closing parenthesis. Check that your output matches. `X-squared` is R’s way of writing χ².",
             {
               lab: "dl-scratch",
               t: "Open the R scratchpad: a blank page for your own R code"
@@ -3390,7 +3390,7 @@ ICA.addUnit({
             {
               list: [
                 "**With no effect, p-values are spread evenly** between 0 and 1. A p of 0.04 is exactly as likely as 0.54 or 0.94. About 5% fall below 0.05, which is what α promises: 5.1% here.",
-                "**With a real effect, small p-values become more common**, but they are not guaranteed. Here only 33.5% of studies reached p < 0.05; two-thirds of them missed a real effect.",
+                "**With a real effect, small p-values become more common**, but they are not guaranteed. Here only 33.5% of studies reached p < 0.05; the other two-thirds missed a real effect.",
                 "So a single p-value near 0.05 is weak evidence on its own, and a non-significant result from a small study tells you very little."
               ]
             },
@@ -3886,7 +3886,7 @@ ICA.addUnit({
             },
             {
               list: [
-                "The first two lines are one command: R waits for the closing bracket.",
+                "The first two lines are one command: R waits for the closing parenthesis.",
                 "`#` starts a note. R ignores everything after it on that line.",
                 "Bonferroni multiplies each p by 10 (and caps it at 1). Holm’s third value is 0.048 and BH’s fourth is 0.0475: both at or below 0.05."
               ]
@@ -4026,7 +4026,7 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Correct an invented set of results. The second task is optional and isn’t counted in the lesson time.",
+        intro: "Correct an invented set of results. The second task is optional.",
         tasks: [
           {
             t: "Correct a trial’s results",
@@ -4039,7 +4039,7 @@ ICA.addUnit({
             write: "Bonferroni… Holm… BH… my report sentence…"
           },
           {
-            t: "Optional: spot multiple testing in the wild (about 25 to 40 minutes; not part of the lesson time)",
+            t: "Optional: spot multiple testing in the wild",
             how: [
               "Find a real news story or report that announces one striking result, such as “coffee linked to …” or “this works for people over 50”. Health news and university press releases about new studies are good places to look. Finding one with enough detail can take a while.",
               "Look for signs of many tests: many outcomes, many subgroups, or many time points. Does it say which result was planned in advance?",
@@ -4674,7 +4674,7 @@ ICA.addUnit({
             ]
           },
           "**One-sided or two-sided.** A [[one-sided-test|one-sided test]] counts only one tail, so its p is half the two-sided one when the data go the predicted way. It is legitimate only if the direction was fixed in advance; choosing it after seeing the data doubles the real false-alarm rate.",
-          "**Decisions.** If p < α, the result is called [[statistical-significance|statistically significant]] and H₀ is rejected. “Not rejecting” H₀ is not proving it: the study may simply be too small (see {{multiple-testing}} on power).",
+          "**Decisions.** If p < α, the result is called [[statistical-significance|statistically significant]] and H₀ is rejected. “Not rejecting” H₀ is not proving it: the study may be too small (see {{multiple-testing}} on power).",
           "**Tests and intervals agree.** A two-sided test at α = 0.05 rejects H₀ exactly when the 95% interval from the same method excludes the null value. The interval shows the size as well, so report it.",
           "**Simulation or formula?** A permutation test and a t-test usually agree closely when the t-test’s conditions hold (0.021 and 0.020 for Amara’s data). With skewed data or tiny samples, the permutation test is a useful check.",
           "The p-value’s classic misreadings are covered in {{statistical-significance-basics}}."
@@ -5621,7 +5621,7 @@ ICA.addUnit({
       id: "t3u6-q14",
       lesson: "t3u6-l7",
       level: 3,
-      q: "Two random samples from the same town give 95% confidence intervals for the mean commute of 28 to 34 minutes and 30 to 37 minutes. A councillor says one survey must be wrong, because the intervals differ. What is the best reply?",
+      q: "Two random samples from the same town give 95% confidence intervals for the mean commute of 28 to 34 minutes and 30 to 37 minutes. A council member says one survey must be wrong, because the intervals differ. What is the best reply?",
       options: [
         {
           t: "Both can be right: intervals move from sample to sample, and each comes from a method that catches the true mean about 95% of the time",
@@ -5688,7 +5688,7 @@ ICA.addUnit({
         },
         {
           t: "40",
-          why: "Not related to doubling n."
+          why: "That doubles n. For one mean, df = n − 1 = 19."
         }
       ]
     },

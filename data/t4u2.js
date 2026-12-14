@@ -4,7 +4,7 @@ ICA.addUnit({
   blurb:"Learn to turn a topic into search terms and combine them with Boolean logic. Learn to choose the right places to search, follow citation trails, set up alerts, and get the full text legally.",
   goals:[
     "Turn a topic into a question, its concepts and a table of search terms, and judge a search by precision and recall",
-    "Write search strings with AND, OR, NOT, brackets, phrases, truncation and field searches, and adapt them to how each tool works",
+    "Write search strings with AND, OR, NOT, parentheses, phrases, truncation and field searches, and adapt them to how each tool works",
     "Choose between library catalogs, discovery search, subject databases, Google Scholar and open indexes, depending on what you need",
     "Find more research by following citations backwards and forwards, and set up alerts so new work comes to you",
     "Get the full text of a paper legally: open copies, libraries, interlibrary loan and authors, and know which version you have"
@@ -49,7 +49,7 @@ ICA.addUnit({
       "Each concept can be written many ways, and different authors choose different words. A good list of [[search-term-research|search terms]] covers the main ones:",
       {list:[
         "**Synonyms**: teenagers, adolescents, youth, young people.",
-        "**Spelling variants**: behavior and behavior; pediatric and pediatric; organisation and organization.",
+        "**Spelling variants**: behavior (US) and behaviour (UK); pediatric and paediatric; organization and organisation.",
         "**Singular and plural**: child and children; woman and women.",
         "**Abbreviations and full forms**: ADHD and attention deficit hyperactivity disorder; SMEs and small and medium-sized enterprises.",
         "**Everyday and technical words**: heart attack and myocardial infarction; bedwetting and enuresis.",
@@ -99,7 +99,7 @@ ICA.addUnit({
         "the number of results, and roughly how many looked relevant;",
         "what you’ll change next, and why."
       ]},
-      {tip:"A spreadsheet, a notes app or a paper notebook all work. Copy and paste search strings instead of retyping them: one missing bracket changes the results."}
+      {tip:"A spreadsheet, a notes app or a paper notebook all work. Copy and paste search strings instead of retyping them: one missing parenthesis changes the results."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -127,7 +127,7 @@ ICA.addUnit({
       ["older adults","elderly, seniors, aged","Different eras and fields use different words for older people; searching only one misses work using the others."]
     ]},
     {id:"t4u2-l1-x3", type:"mcq", q:"Lucía searches a database for `community gardens improve mental health in cities` and gets two results. What’s the best next step?", options:[
-      {t:"Cut it to the concepts and add synonyms such as “allotments” and “wellbeing”", ok:true, why:"Right. Dropping relationship and filler words (“improve”, “in”) and adding synonyms raises recall; there is plenty of research on this under other words. The concepts are community gardens, mental health and urban; other synonyms include “urban gardening” and “psychological”."},
+      {t:"Cut it to the concepts and add synonyms such as “allotments” and “wellbeing”", ok:true, why:"Right. Dropping relationship and filler words (“improve”, “in”) and adding synonyms raises recall; there is plenty of research on this under other words. The concepts are community gardens, mental health and urban; other synonyms include “urban gardening” and “psychological”. “Allotments” is the British word for garden plots that people rent, so British studies often use it."},
       {t:"Conclude that almost no research exists on community gardens and mental health", why:"Two results usually means the words don’t match how authors describe the topic, not that the research doesn’t exist."},
       {t:"Add more words, such as `benefits` and `evidence`", why:"In most databases each added word is another condition every result must meet, so this would find even fewer."},
       {t:"Put the whole sentence in quotation marks", why:"Quotation marks demand that exact phrase. Almost no paper contains that sentence word for word, so this finds fewer, not more."}
@@ -174,7 +174,7 @@ ICA.addUnit({
    hook:{q:"In a research database, which search finds more results: `cats AND dogs` or `cats OR dogs`?", options:["`cats AND dogs`, because it asks for more","`cats OR dogs`","They find exactly the same number","It depends on which word comes first"], answer:1, reveal:"**`cats OR dogs`.** OR accepts a record with either word, so it can only find the same or more. AND demands both words in the same record, so it finds fewer. In everyday speech “cats and dogs” sounds like more, which is why this trips people up. This lesson turns the three Boolean words, plus phrases and truncation, into precise searches."},
    goals:[
      "Predict what AND, OR and NOT do to a set of results",
-     "Turn a concept table into a bracketed search string",
+     "Turn a concept table into a search string with parentheses",
      "Use phrase searching, truncation and field searching, and know their pitfalls",
      "Adapt one search to Google Scholar, PubMed, OpenAlex and Semantic Scholar. Each one supports different syntax"
    ],
@@ -197,11 +197,11 @@ ICA.addUnit({
       ]},
       {warn:"NOT is a blunt tool. `adolescents NOT children` also removes every study that mentions both groups, including the large studies of “children and adolescents” you probably wanted. Prefer adding a concept with AND, or a filter, over removing one with NOT."}
     ]},
-    {h:"Brackets: building the full string", body:[
-      "With more than one operator, the tool has to decide what to combine first. **Brackets** (parentheses) make that explicit, just as in arithmetic. Turn your concept table into a string like this: OR inside each bracket, AND between brackets.",
+    {h:"Parentheses: building the full string", body:[
+      "With more than one operator, the tool has to decide what to combine first. **Parentheses** make that explicit, just as in arithmetic. Turn your concept table into a string like this: OR inside each pair of parentheses, AND between the pairs.",
       {ex:"(teenager* OR adolescen* OR youth)\nAND (smartphone* OR \"cell phone*\" OR \"screen time\")\nAND sleep*", label:"A concept table as a search string", mono:true},
-      "Why bother? Because tools don’t all read operators in the same order. PubMed’s help says it processes a search **left to right**. So in PubMed, `allergy AND cats OR dogs` means `(allergy AND cats) OR dogs`: every paper about dogs comes back, allergy or not. Other tools may give AND priority over OR. Brackets remove the guesswork everywhere they’re supported.",
-      {tip:"Count your brackets: every `(` needs a `)`. Build the string in a notes app, one concept per line, then paste it into the search box."}
+      "Why bother? Because tools don’t all read operators in the same order. PubMed’s help says it processes a search **left to right**. So in PubMed, `allergy AND cats OR dogs` means `(allergy AND cats) OR dogs`: every paper about dogs comes back, allergy or not. Other tools may give AND priority over OR. Parentheses remove the guesswork everywhere they’re supported.",
+      {tip:"Count your parentheses: every `(` needs a `)`. Build the string in a notes app, one concept per line, then paste it into the search box."}
     ]},
     {h:"Phrases", body:[
       "A [[phrase-search|phrase search]] puts words in quotation marks so they must appear together, in that order: `\"screen time\"` rather than screen and time anywhere in the record. Phrases raise precision, and work in Google Scholar, PubMed, OpenAlex and Semantic Scholar.",
@@ -214,7 +214,7 @@ ICA.addUnit({
     {h:"Truncation and wildcards", body:[
       "[[truncation|Truncation]] searches for every ending of a word stem. In many databases the symbol is an asterisk: `adolescen*` finds adolescent, adolescents and adolescence. It raises recall cheaply, and saves typing plurals.",
       "Choose the stem carefully. Cut too short and you get noise: `cat*` finds cat, cats, category, catalog and cattle. `educat*` finds education, educational and educator, but also educated guesses.",
-      "A **wildcard** stands for one or more letters *inside* a word, so `organi?ation` can find both organization and organization in tools that support it. The symbols differ between tools, and some tools have none:",
+      "A **wildcard** stands for one or more letters *inside* a word, so `organi?ation` can find both organisation and organization in tools that support it. The symbols differ between tools, and some tools have none:",
       {list:[
         "**PubMed**: `*` for any number of characters, with at least four letters before it (`colo*` works, `co*` doesn’t). Truncation also switches off PubMed’s automatic mapping of your words to related terms, so it can sometimes find *less*.",
         "**OpenAlex** has no truncation symbol: its documentation says `*`, `?` and `~` are removed from searches. Instead it automatically matches simple word endings (a search for *possums* also finds *possum*).",
@@ -236,9 +236,9 @@ ICA.addUnit({
       "Here is how four free tools handle the same ideas. The information comes from their help pages and documentation (checked November 2026). Google Scholar’s `OR` and minus sign are documented in university library guides, not in Scholar’s own help. The ideas carry over to other tools. The details don’t.",
       {table:[
         ["Tool","Combining words","Phrases","Truncation"],
-        ["Google Scholar","Spaces act as AND; `OR` works; a minus sign excludes. Brackets aren’t documented.","Quotation marks","None (some word forms matched automatically)"],
-        ["PubMed","`AND`, `OR`, `NOT` in capitals, with brackets; read left to right","Quotation marks, checked against a phrase index","`*` after at least 4 letters"],
-        ["OpenAlex","`AND`, `OR`, `NOT` in capitals, with brackets","Quotation marks","None (word endings matched automatically)"],
+        ["Google Scholar","Spaces act as AND; `OR` works; a minus sign excludes. Parentheses aren’t documented.","Quotation marks","None (some word forms matched automatically)"],
+        ["PubMed","`AND`, `OR`, `NOT` in capitals, with parentheses; read left to right","Quotation marks, checked against a phrase index","`*` after at least 4 letters"],
+        ["OpenAlex","`AND`, `OR`, `NOT` in capitals, with parentheses","Quotation marks","None (word endings matched automatically)"],
         ["Semantic Scholar","No Boolean operators","Quotation marks","None"]
       ]},
       "Many subscription databases, such as those on the EBSCOhost, ProQuest or Ovid platforms, use the words AND, OR and NOT and an asterisk for truncation. They also add **proximity operators**, which find two words near each other. Proximity syntax varies by provider, so look it up each time.",
@@ -249,15 +249,15 @@ ICA.addUnit({
       {list:[
         "**“AND gives more because it includes more words.”** It’s the opposite: AND demands every word, so it narrows.",
         "**“NOT is a safe way to tidy results.”** It removes every record that mentions the word, including relevant ones.",
-        "**“Lowercase and works the same.”** PubMed and OpenAlex expect operators in capitals. In some tools a lowercase “and” is just another word, or is ignored.",
+        "**“A lowercase *and* works the same.”** PubMed and OpenAlex expect operators in capitals. In some tools a lowercase “and” is just another word, or is ignored.",
         "**“The asterisk works everywhere.”** It doesn’t: Google Scholar, Semantic Scholar and OpenAlex don’t support truncation, and PubMed needs at least four letters before it.",
-        "**“A longer string is a better search.”** A long string with a misplaced bracket can be worse than a short one. Test each part, and check that your known items appear."
+        "**“A longer string is a better search.”** A long string with a misplaced parenthesis can be worse than a short one. Test each part, and check that your known items appear."
       ]}
     ]}
    ],
    try:[
     {id:"t4u2-l2-x1", type:"sort", q:"Starting from `sleep AND adolescents`, will each change usually give more results or fewer?", buckets:["More results","Fewer results"], items:[
-      {t:"Add `OR teenagers` inside a bracket with adolescents", b:0, why:"OR accepts records with either word, so it broadens the set."},
+      {t:"Add `OR teenagers` inside the parentheses with adolescents", b:0, why:"OR accepts records with either word, so it broadens the set."},
       {t:"Add `AND smartphone*`", b:1, why:"AND adds a condition every record must meet, so it narrows."},
       {t:"Change `adolescents` to `adolescen*` (in a tool that supports truncation)", b:0, why:"Truncation also finds adolescent and adolescence, so it broadens."},
       {t:"Put `\"sleep quality\"` in quotation marks instead of `sleep`", b:1, why:"A phrase is stricter than a single word: records must contain both words together."},
@@ -265,9 +265,9 @@ ICA.addUnit({
       {t:"Search the words only in titles", b:1, why:"Titles contain far fewer words than full records, so fewer records match."}
     ]},
     {id:"t4u2-l2-x2", type:"mcq", q:"Priya’s concept table has three columns: (nurses, midwives), (burnout, “emotional exhaustion”), (rural). Which string matches the table?", options:[
-      {t:"`(nurses OR midwives) AND (burnout OR \"emotional exhaustion\") AND rural`", ok:true, why:"OR joins words inside each concept and AND joins the concepts, with brackets making the grouping clear."},
+      {t:"`(nurses OR midwives) AND (burnout OR \"emotional exhaustion\") AND rural`", ok:true, why:"OR joins words inside each concept and AND joins the concepts, with parentheses making the grouping clear."},
       {t:"`(nurses AND midwives) OR (burnout AND \"emotional exhaustion\") OR rural`", why:"The operators are swapped. This demands both job titles together and accepts any record that just says “rural”."},
-      {t:"`nurses OR midwives AND burnout OR \"emotional exhaustion\" AND rural`", why:"Without brackets the tool decides the grouping. PubMed, for example, reads left to right, which gives a very different set from the one intended."},
+      {t:"`nurses OR midwives AND burnout OR \"emotional exhaustion\" AND rural`", why:"Without parentheses the tool decides the grouping. PubMed, for example, reads left to right, which gives a very different set from the one intended."},
       {t:"`\"nurses midwives burnout emotional exhaustion rural\"`", why:"That demands the whole string as one exact phrase, which almost no record contains."}
     ]},
     {id:"t4u2-l2-x3", type:"spot", q:"Ana wants to run this search in PubMed. Tap the parts that break the rules in PubMed’s help.", ask:"breaks a PubMed rule", mono:true, parts:[
@@ -297,23 +297,23 @@ ICA.addUnit({
     ]},
     {id:"t4u2-l2-x7", type:"mcq", q:"In PubMed, which processes searches left to right, what does `allergy AND cats OR dogs` find?", options:[
       {t:"Records about allergy and cats, plus every record about dogs, allergy or not", ok:true, why:"Read left to right it becomes `(allergy AND cats) OR dogs`. Writing `allergy AND (cats OR dogs)` gives what was probably meant."},
-      {t:"Records about allergy and either cats or dogs", why:"That needs brackets: `allergy AND (cats OR dogs)`. Without them PubMed combines allergy with cats first."},
+      {t:"Records about allergy and either cats or dogs", why:"That needs parentheses: `allergy AND (cats OR dogs)`. Without them PubMed combines allergy with cats first."},
       {t:"Only records mentioning all three words", why:"That would be `allergy AND cats AND dogs`. The OR accepts dog records on their own."},
-      {t:"An error, because operators can’t be mixed", why:"Mixing operators is normal; brackets just make the grouping clear."}
+      {t:"An error, because operators can’t be mixed", why:"Mixing operators is normal; parentheses just make the grouping clear."}
     ]},
-    {id:"t4u2-l2-x8", type:"explain", q:"Explain why, in a search string, the synonyms for one concept are joined with OR but the different concepts are joined with AND. Use an example.", size:"3–4 sentences", hint:"Think about what each operator does to the set of results.", model:"OR finds records with any of the words, so it broadens: a paper about teenagers counts whether it says “adolescents”, “teenagers” or “youth”. AND finds records with all of the words, so it narrows: a relevant paper must be about sleep and about teenagers and about phones. Brackets keep each group of synonyms together, as in (adolescen* OR teenager*) AND sleep*, so the tool doesn’t combine them in the wrong order.", points:["Says OR broadens: any of the words will do", "Says AND narrows: every concept must appear", "Gives an example with synonyms in one concept and two or more concepts", "Explains that brackets group each concept’s synonyms"]}
+    {id:"t4u2-l2-x8", type:"explain", q:"Explain why, in a search string, the synonyms for one concept are joined with OR but the different concepts are joined with AND. Use an example.", size:"3–4 sentences", hint:"Think about what each operator does to the set of results.", model:"OR finds records with any of the words, so it broadens: a paper about teenagers counts whether it says “adolescents”, “teenagers” or “youth”. AND finds records with all of the words, so it narrows: a relevant paper must be about sleep and about teenagers and about phones. Parentheses keep each group of synonyms together, as in (adolescen* OR teenager*) AND sleep*, so the tool doesn’t combine them in the wrong order.", points:["Says OR broadens: any of the words will do", "Says AND narrows: every concept must appear", "Gives an example with synonyms in one concept and two or more concepts", "Explains that parentheses group each concept’s synonyms"]}
    ],
    apply:{intro:"Turn last lesson’s concept table into real searches. Free tools only: PubMed (pubmed.ncbi.nlm.nih.gov) suits health and life sciences; OpenAlex (openalex.org) covers all fields; Google Scholar and Semantic Scholar work for anything.", tasks:[
-     {t:"Write and run your search string", how:["Turn your concept table into a string: OR inside brackets, AND between them, phrases in quotes, truncation where the tool supports it.","Run it in PubMed or OpenAlex. Note the number of results and whether your known items appear.","Make a short version without brackets or truncation and run it in Google Scholar or Semantic Scholar. Note the results too.","Log both searches."], write:"Full string… Tool and results… Short version… Tool and results… Known items found?"},
+     {t:"Write and run your search string", how:["Turn your concept table into a string: OR inside parentheses, AND between them, phrases in quotes, truncation where the tool supports it.","Run it in PubMed or OpenAlex. Note the number of results and whether your known items appear.","Make a short version without parentheses or truncation and run it in Google Scholar or Semantic Scholar. Note the results too.","Log both searches."], write:"Full string… Tool and results… Short version… Tool and results… Known items found?"},
      {t:"Change one thing at a time", how:["Starting from your full string, make one change and rerun: add a synonym with OR; then add truncation; then quote a phrase; then limit one concept to titles.","After each change, write down the result count and what happened to relevance.","Decide which version gives the best balance for your task."], write:"Change → results → more or less relevant?…"}
-   ], proof:"A bracketed search string and a short version adapted to a tool without Boolean support. Also, a log that shows how result counts changed as you adjusted one element at a time."},
+   ], proof:"A search string with parentheses and a short version adapted to a tool without Boolean support. Also, a log that shows how result counts changed as you adjusted one element at a time."},
    read:[
      {book:"acrl", where:"Frame: “Searching as Strategic Exploration”", note:"Look for the practice of matching search language and strategies to the tool you’re using."}
    ]
   },
   /* ===================== LESSON 3 ===================== */
   {id:"t4u2-l3", title:"Where to search", minutes:55,
-   hook:{q:"Microsoft Academic was once one of the biggest free tools for finding research papers. What happened to it?", options:["It’s still running and is the largest free index","Microsoft retired it at the end of 2021, and a free index called OpenAlex was built to replace its data","Google bought it and merged it into Google Scholar","It became a paid service for universities"], answer:1, reveal:"**Retired at the end of 2021.** Microsoft stopped updating its academic database (the Microsoft Academic Graph) on 31 December 2021. The nonprofit OurResearch launched OpenAlex in January 2022 as a free successor. Tools come and go, so this lesson teaches the **kinds** of search tool, with today’s examples, so you can recognize a good replacement when one appears."},
+   hook:{q:"Microsoft Academic was once one of the biggest free tools for finding research papers. What happened to it?", options:["It’s still running and is the largest free index","Microsoft retired it at the end of 2021","Google bought it and merged it into Google Scholar","It became a paid service for universities"], answer:1, reveal:"**Retired at the end of 2021.** Microsoft stopped updating its academic database (the Microsoft Academic Graph) on December 31, 2021. The nonprofit OurResearch launched OpenAlex in January 2022 as a free successor. Tools come and go, so this lesson teaches the **kinds** of search tool, with today’s examples, so you can recognize a good replacement when one appears."},
    goals:[
      "Tell apart library catalogs, discovery search, subject databases, academic search engines and open indexes",
      "Use WorldCat to find which libraries hold a book, and know what a library card or university login adds",
@@ -368,14 +368,14 @@ ICA.addUnit({
       {list:[
         "**Since year** and **Sort by date** to see recent work (on small screens, under a Year menu);",
         "**Advanced search** (in the side menu) for author, title, publication and date;",
-        "**Cited by**, **Related articles** and **All versions** under each result (Lesson 4 and 5);",
+        "**Cited by**, **Related articles** and **All versions** under each result (Lessons 4 and 5);",
         "**[PDF]** and library links beside results when a full text is available to you;",
         "**Save**, **Cite** (exporting to BibTeX, EndNote, RefMan or RefWorks) and **email alerts**."
       ]},
       "Its limits matter for serious research:",
       {list:[
         "It doesn’t publish a full list of the sources it covers, so you can’t tell what’s missing.",
-        "Search syntax is limited: no truncation, no documented brackets, and no subject headings.",
+        "Search syntax is limited: no truncation, no documented parentheses, and no subject headings.",
         "Results mix peer-reviewed articles with theses, preprints, slides and course material, without labeling which is which. Judge each one ({{evaluating-sources|as in Track 1}}).",
         "The ranking method isn’t public, and results can change over time, so record the date of every search."
       ]},
@@ -423,7 +423,7 @@ ICA.addUnit({
       ["Theses and reports held in university repositories","BASE","BASE, run by Bielefeld University Library, searches what repositories hold."]
     ]},
     {id:"t4u2-l3-x2", type:"mcq", q:"Amara types `(stress OR anxiety) AND nurses` into Semantic Scholar and the results look odd. What’s the most likely reason?", options:[
-      {t:"Semantic Scholar doesn’t treat AND, OR and brackets as instructions", ok:true, why:"Its FAQ says Boolean operators and wildcards aren’t supported (quoted phrases are). Run short keyword searches there instead."},
+      {t:"Semantic Scholar doesn’t treat AND, OR and parentheses as instructions", ok:true, why:"Its FAQ says Boolean operators and wildcards aren’t supported (quoted phrases are). Run short keyword searches there instead."},
       {t:"The operators must be typed in lowercase letters for Semantic Scholar to use them", why:"Case isn’t the issue; Semantic Scholar doesn’t support Boolean operators at all."},
       {t:"Semantic Scholar only covers computer science", why:"It covers all fields of science, though mostly English-language work."},
       {t:"There is no research on stress in nurses", why:"There’s plenty. The search syntax, not the topic, is the problem."}
@@ -461,12 +461,12 @@ ICA.addUnit({
       {t:"Complete and fully checked by expert indexers, so he never needs to use another tool", why:"No tool is complete; OpenAlex’s records can be patchy, and quality judgments are up to the user."},
       {t:"Only useful for computer science", why:"OpenAlex covers all fields."}
     ]},
-    {id:"t4u2-l3-x8", type:"explain", q:"Why is Google Scholar described as “an excellent first stop and a poor only stop”?", size:"3–4 sentences", hint:"Think about what it does well, and what you can’t see or control in it.", model:"Google Scholar is free, fast and very broad, so it’s a good way to start and to find what a field is talking about. But it doesn’t say which sources it covers, so you can’t tell what’s missing, and it has no truncation or subject headings. It also mixes peer-reviewed articles with theses, preprints and slides without labeling them. So you should pair it with a subject database such as PubMed or ERIC, or an open index, and search at least two places.", points:["Gives a strength (free, fast, broad)", "Says its coverage isn’t published, so gaps can’t be seen", "Names another limit (limited syntax, no subject headings, or unlabelled mix of sources)", "Recommends pairing it with a subject database or open index"]}
+    {id:"t4u2-l3-x8", type:"explain", q:"Why is Google Scholar described as “an excellent first stop and a poor only stop”?", size:"3–4 sentences", hint:"Think about what it does well, and what you can’t see or control in it.", model:"Google Scholar is free, fast and very broad, so it’s a good way to start and to find what a field is talking about. But it doesn’t say which sources it covers, so you can’t tell what’s missing, and it has no truncation or subject headings. It also mixes peer-reviewed articles with theses, preprints and slides without labeling them. So you should pair it with a subject database such as PubMed or ERIC, or an open index, and search at least two places.", points:["Gives a strength (free, fast, broad)", "Says its coverage isn’t published, so gaps can’t be seen", "Names another limit (limited syntax, no subject headings, or an unlabeled mix of sources)", "Recommends pairing it with a subject database or open index"]}
    ],
    apply:{intro:"Compare tools on your own question. Everything here is free; a library login, if you have one, adds more.", tasks:[
      {t:"Find a book in libraries near you", how:["Open WorldCat.org in any browser, on a phone or a computer.","Search for a book on your topic (or a classic in your field). Open its record.","Look at the list of libraries that hold it and their distance; change your location if it’s wrong.","Note the nearest library that holds it, and whether you could borrow it or ask your own library to get it."], write:"Book… Nearest library holding it… How I could get it…"},
      {t:"Run the same search in two different kinds of tool", how:["Choose one subject database (PubMed or ERIC, if they fit) or an open index (OpenAlex, BASE or CORE). Also choose one broad engine (Google Scholar or Semantic Scholar).","Adapt your string from Lesson 2 to each tool’s syntax and run it.","Compare the first ten results: how many appear in both? Which tool found your known items?","Log both searches."], write:"Tool 1, string, results… Tool 2, string, results… Overlap in top ten… Known items found where…"},
-     {t:"Find out what your local library offers online", how:["Visit your public library’s website. If you’re a student or staff member, visit a university library’s website instead.","Find the page for online resources, databases or e-resources, and note which ones would help your question.","Check whether it offers interlibrary loan and what it costs."], write:"Library… Useful resources… Interlibrary loan: yes/no, cost…"}
+     {t:"Find out what your local library offers online", how:["Visit your public library’s website. If you’re a student or staff member, visit a university library’s website instead.","Find the page for online resources, databases or e-resources, and note which ones would help your question.","Check whether it offers interlibrary loan and what it costs."], write:"Library… Useful resources… Interlibrary loan offered? Cost…"}
    ], proof:"A book located in WorldCat, two logged searches with a comparison of their results, and a note of what your local library offers."},
    read:[
      {book:"wlsf", where:"Chapter 24 “Finding High Quality Secondary Sources”", note:"Caulfield on finding good secondary sources quickly; written for fact-checkers, and useful for any first search."},
@@ -615,7 +615,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Grow your list from one good paper, then set things up so new work comes to you.", tasks:[
      {t:"Chase citations from a seed paper", how:["Pick the most relevant paper you’ve found so far.","Backward: read its introduction, pick three key works it cites, and look each one up in Google Scholar, Semantic Scholar or OpenAlex.","Forward: open its “Cited by” list in Google Scholar or the citations on its Semantic Scholar page. Note how many there are, then filter or search within them and pick three relevant newer papers.","Compare the citation counts the tools show for the seed paper."], write:"Seed paper… Backward finds… Forward finds… Citation counts in each tool…"},
-     {t:"Set up an alert for your search", how:{win:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], mac:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], chromeos:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], phone:["Google Scholar rearranges its sidebar on small screens (for example, the year options move into a **Year** menu below the search box). If you can’t find the envelope icon or **Create alert**, load the desktop version of the page:","iPhone (Safari): tap the page menu button by the address bar (its icon varies with the iOS version, for example **aA**, a page icon or **⋯**) → **Request Desktop Website**. Android (Chrome): tap **⋮** → check **Desktop site**. Other browsers have a similar option.","PubMed’s **Create alert** link appears below the search box after you sign in to My NCBI.","Semantic Scholar: open a paper, author or topic page and tap **Create Alert** (you may be asked to sign in or create a free account)."]}},
+     {t:"Set up an alert for your search", how:{win:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], mac:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], chromeos:["Google Scholar: run your search, click the envelope icon (**Create alert**) in the left sidebar, enter your email and confirm.","Or PubMed: sign in with a free My NCBI account, run your search and click **Create alert** below the search box."], phone:["Google Scholar rearranges its sidebar on small screens (for example, the year options move into a **Year** menu below the search box). If you can’t find the envelope icon or **Create alert**, load the desktop version of the page:","iPhone (Safari): tap the page menu button by the address bar (its icon varies with the iOS version, for example **aA**, a page icon or **⋯**), then tap **Request Desktop Website**. Android (Chrome): tap **⋮**, then check **Desktop site**. Other browsers have a similar option.","PubMed’s **Create alert** link appears below the search box after you sign in to My NCBI.","Semantic Scholar: open a paper, author or topic page and tap **Create Alert** (you may be asked to sign in or create a free account)."]}},
      {t:"Decide how you’ll manage alerts", how:["Name each alert clearly.","Optionally make an email filter that moves alert emails into one folder.","Put a reminder in your calendar to review alerts in three months."], write:"Alerts I set up… How I’ll manage them…"}
    ], proof:"Six new papers found by chasing citations from one seed (three backward, three forward). Also, a note on how citation counts differed between tools, and at least one working alert."},
    read:[
@@ -645,7 +645,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Step 1: look for a legal free copy", body:[
-      "Start here; it takes a minute and often works.",
+      "Start here; it is quick and often works.",
       {list:[
         "**Google Scholar**: look for a **[PDF]** link to the right of a result, and click **All versions** under it. Scholar groups copies from publishers, repositories and authors’ pages, and one of them may be free.",
         "**Unpaywall** is a free [[browser-extension|browser extension]] for Chrome and Firefox from the nonprofit OurResearch. On an article’s page, it looks for a free legal copy (using the article’s identifier, its [[doi|DOI]]). A **green** tab means it found one; click to open it. A **gray** tab means it found none in its index.",
@@ -666,7 +666,7 @@ ICA.addUnit({
     ]},
     {h:"Step 3: ask the author", body:[
       "Researchers generally want their work read. The **corresponding author’s** email address is usually on the article’s web page or first page. Many authors are glad to send a copy; what they may share depends on their agreement with the publisher, so don’t take it personally if one can’t.",
-      {ex:"Subject: Request for a copy of your 2024 article on rural clinic wait times\n\nDear Dr Okafor,\n\nI’m researching access to rural health care and couldn’t get your article “[full title]” ([journal, year, DOI]) through my library. If you’re able to share a copy for my private study, I’d be very grateful.\n\nThank you for your work on this topic.\n\nBest wishes,\nAna Ruiz", label:"A short, polite request (the author and article are invented)", mono:true},
+      {ex:"Subject: Request for a copy of your 2024 article on rural clinic wait times\n\nDear Dr. Okafor,\n\nI’m researching access to rural health care and couldn’t get your article “[full title]” ([journal, year, DOI]) through my library. If you’re able to share a copy for my private study, I’d be very grateful.\n\nThank you for your work on this topic.\n\nBest wishes,\nAna Ruiz", label:"A short, polite request (the author and article are invented)", mono:true},
       "Some researchers also post papers on academic networking sites such as ResearchGate or Academia.edu. These are commercial sites, and the publisher does not permit every upload there. A copy in the author’s university repository is the safer choice when there is one."
     ]},
     {h:"What not to do", body:[
@@ -677,7 +677,7 @@ ICA.addUnit({
         "**Posting a paywalled PDF publicly** (on a blog or shared drive) is redistribution, and the copyright holder hasn’t allowed it."
       ]},
       "The ACRL’s frame “Information Has Value” makes the wider point: information is produced and paid for in different ways, and creators have rights. You can believe the current system should change, as many researchers do, and still use the legal routes, which succeed more often than people expect.",
-      {key:"Free copy → library → interlibrary loan → author. Legal routes first, every time."}
+      {key:"Look for a free legal copy first, then try a library, then interlibrary loan, then the author. Use legal routes every time."}
     ]},
     {h:"Which version do you have?", body:[
       "Once you have a copy, check which version it is. Look for a cover sheet or a note on the first page (“accepted manuscript”, “preprint”, “not peer reviewed”), the journal’s layout and page numbers, or a repository’s label.",
@@ -762,7 +762,7 @@ ICA.addUnit({
     {id:"t4u2-l5-x8", type:"explain", q:"A paper is behind a paywall on the journal’s website. Explain why a free, legal copy of it often exists somewhere else.", size:"3–4 sentences", hint:"One paper usually exists in more than one version.", model:"One paper usually exists in several versions. Before peer review the authors may post a preprint on a server like arXiv or medRxiv, and after peer review many authors may, or must, deposit their accepted manuscript in a university repository or an archive like PubMed Central, sometimes after an embargo. Those copies are legal even though the publisher’s version of record is paywalled. Tools like Google Scholar’s “All versions”, Unpaywall or CORE find them.", points:["Says a paper exists in more than one version", "Names the preprint or the accepted manuscript", "Says repositories or archives hold these legally (green open access)", "Names a way to find them"]}
    ],
    apply:{intro:"Practice the legal routes on real papers. Everything here works without a university login; with one, add your library’s links.", tasks:[
-     {t:"Install an open-copy finder (optional)", how:{win:["In Chrome or Firefox, open the browser’s extension store (Chrome Web Store or Firefox Add-ons). Search for **Unpaywall** or **CORE Discovery**.","Check the publisher is OurResearch, formerly Impactstory (Unpaywall), or the CORE team (CORE Discovery), then add it.","Microsoft Edge can also install extensions from the Chrome Web Store once you allow extensions from other stores.","Extensions change: if the store no longer lists one of them for your browser, use the other, or skip to the next task."], mac:["In Chrome or Firefox, open the extension store and search for **Unpaywall** or **CORE Discovery**; check the publisher, then add it.","Safari isn’t supported by either extension, so use Chrome or Firefox for this, or skip to the next task."], chromeos:["In Chrome, open the Chrome Web Store, search for **Unpaywall** or **CORE Discovery**, check the publisher and click **Add to Chrome**."], phone:["Android: Firefox for Android lists the Unpaywall add-on (menu → **Extensions** or **Add-ons**). Most other mobile browsers don’t run these extensions.","iPhone: neither extension is available. Use Google Scholar’s **All versions** and a title search on core.ac.uk instead."]}},
+     {t:"Install an open-copy finder (optional)", how:{win:["In Chrome or Firefox, open the browser’s extension store (Chrome Web Store or Firefox Add-ons). Search for **Unpaywall** or **CORE Discovery**.","Check the publisher is OurResearch, formerly Impactstory (Unpaywall), or the CORE team (CORE Discovery), then add it.","Microsoft Edge can also install extensions from the Chrome Web Store once you allow extensions from other stores.","Extensions change: if the store no longer lists one of them for your browser, use the other, or skip to the next task."], mac:["In Chrome or Firefox, open the extension store and search for **Unpaywall** or **CORE Discovery**; check the publisher, then add it.","Safari isn’t supported by either extension, so use Chrome or Firefox for this, or skip to the next task."], chromeos:["In Chrome, open the Chrome Web Store, search for **Unpaywall** or **CORE Discovery**, check the publisher and click **Add to Chrome**."], phone:["Android: Firefox for Android lists the Unpaywall add-on (open the menu, then **Extensions** or **Add-ons**). Most other mobile browsers don’t run these extensions.","iPhone: neither extension is available. Use Google Scholar’s **All versions** and a title search on core.ac.uk instead."]}},
      {t:"Hunt for full texts", how:["Pick three papers from your search log that you haven’t been able to read.","Work through the checklist for each: Google Scholar [PDF] and All versions; an open-copy finder or a title search in CORE or BASE; your library.","For each, note the route that worked and which version you found (preprint, accepted manuscript or version of record)."], write:"Paper 1: route… version… Paper 2: … Paper 3: …"},
      {t:"Draft a request to an author", how:["Choose one paper you still can’t read and find the corresponding author’s email on its page.","Write a short, polite request: who you are, why you’re interested, the full reference, and that it’s for private study.","Send it only if you really want the paper."], write:"Dear…"}
    ], proof:"Notes on three full-text hunts (route and version for each), and a polite draft request to an author."},
@@ -777,7 +777,7 @@ ICA.addUnit({
      {t:"With AND, so every result is clearly about older people", why:"AND would demand all four words in every record, which narrows sharply. Words for the same concept are alternatives."},
      {t:"With NOT, to keep the results tidy", why:"NOT removes records that mention a word. It would throw out exactly the papers he wants."},
      {t:"As one phrase in quotation marks", why:"A phrase requires the words side by side in that order, which no paper would contain. Quote only short fixed terms like `\"older adults\"`."},
-     {t:"With OR inside brackets, because any one of them will do", ok:true, why:"Words in one column are synonyms: OR within a column, AND between columns. Brackets keep the group together."}]},
+     {t:"With OR inside parentheses, because any one of them will do", ok:true, why:"Words in one column are synonyms: OR within a column, AND between columns. Parentheses keep the group together."}]},
    {id:"t4u2-cp02", lesson:"t4u2-l2", level:1, q:"Ravi wants records where *food* and *insecurity* appear next to each other, in that order. Which search does that?", options:[
      {t:"`food AND insecurity`", why:"AND finds both words anywhere in the record, not necessarily together."},
      {t:"`\"food insecurity\"`", ok:true, why:"Quotation marks make a phrase search: the words must appear together, in that order. It raises precision."},
@@ -805,7 +805,7 @@ ICA.addUnit({
      {t:"`economy*`", why:"This misses *economic*, *economics* and *economies*, which don’t begin with “economy”."}]},
    {id:"t4u2-cp07", lesson:"t4u2-l3", level:3, q:"Ibrahim searched only Google Scholar for his thesis literature review. His supervisor asks, “Which sources does it cover, and what might you have missed?” What is the main problem?", options:[
      {t:"Its coverage isn’t published, so he should add a subject database", ok:true, why:"Scholar is an excellent first stop and a poor only stop. A thesis review leans toward recall, so a second, field-specific tool is needed, with every search logged."},
-     {t:"Google Scholar contains only preprints, which aren’t peer-reviewed", why:"Scholar includes journal articles, books, theses and preprints. The problem is that its coverage is unknown and unlabelled, not that it lacks articles."},
+     {t:"Google Scholar contains only preprints, which aren’t peer-reviewed", why:"Scholar includes journal articles, books, theses and preprints. The problem is that its coverage is unknown and its results are unlabeled, not that it lacks articles."},
      {t:"There is no problem: Google Scholar covers everything other tools do", why:"This is a common misconception. Scholar is broad, but it misses things that subject databases index carefully."},
      {t:"He used too few search words; a longer string in Scholar would fix it", why:"Scholar’s syntax is limited and adding words usually narrows results. The issue is relying on one tool, not string length."}]},
    {id:"t4u2-cp08", lesson:"t4u2-l4", level:2, q:"Tamsin is chasing the references of a seed paper on youth unemployment. All 40 references are English-language studies from North America. What should she do?", options:[
@@ -821,7 +821,7 @@ ICA.addUnit({
    {id:"t4u2-cp10", lesson:"t4u2-l5", level:2, q:"Kofi finds a free copy of a paywalled article in two places: on an academic networking site and in the author’s university repository. Which should he prefer, and why?", options:[
      {t:"The networking site, because more researchers use and share it", why:"Popularity doesn’t make a copy permitted. The publisher doesn’t always allow uploads to commercial networking sites."},
      {t:"Either one, because any free copy found online is legal to read", why:"Free doesn’t automatically mean legal. Some uploads break publisher agreements."},
-     {t:"The repository, as networking-site uploads aren’t always allowed", ok:true, why:"Institutional repositories hold copies that authors are allowed to deposit (green OA). So a repository copy is the safer choice when there is one."},
+     {t:"The repository, as networking-site uploads aren’t always allowed", ok:true, why:"Institutional repositories hold copies that authors are allowed to deposit (“green” open access). So a repository copy is the safer choice when there is one."},
      {t:"Neither; he should buy the article from the publisher to be safe", why:"Paying isn’t required when a legal free copy exists. The repository copy is a legal route."}]},
    {id:"t4u2-cp11", lesson:"t4u2-l5", level:3, q:"Thandiwe is a nurse with a public library card but no university access. She needs health research for a workplace project. Which plan is strongest?", options:[
      {t:"Search Google Scholar only, and use a shadow library for anything behind a paywall", why:"One tool misses a lot, and shadow libraries infringe copyright. There are legal routes that often work."},
@@ -862,7 +862,7 @@ ICA.addUnit({
       "**Search logs.** Date, tool, exact string (pasted), filters, result count, notes on what to change. Results change over time and differ between tools, so a log is the only way to repeat or report a search honestly."
      ],
      pro:[
-      "Professional searchers (often health or academic librarians) treat a search as an auditable method, not a private activity:",
+      "Professional searchers (often health or academic librarians) treat a search as a method that others can check, not a private activity:",
       {list:[
         "**Test against a benchmark set.** Collect known relevant papers before finalizing the search (from experts, key reviews or citation chasing) and check the strategy retrieves them. Missing items reveal missing vocabulary.",
         "**Separate concepts from limits.** Population, intervention and outcome are concepts; year, language and publication type are limits, applied with filters and reported separately. Language limits in particular can bias a review toward English-language findings.",
@@ -879,7 +879,7 @@ ICA.addUnit({
     sources:[{t:"University of York Library: Advanced searching", url:"https://subjectguides.york.ac.uk/searching/advanced"},{t:"Google Scholar Help", url:"https://scholar.google.com/intl/en/scholar/help.html"}], checked:"2026-11"},
 
    {id:"boolean-search", title:"Boolean, phrase and truncation searching", aka:["Boolean operators","AND OR NOT","truncation","wildcards","phrase searching","field searching"], tags:["research","search"],
-    summary:"Combining search terms with AND, OR, NOT and brackets; quoting phrases; truncating word stems; and how Google Scholar, PubMed, OpenAlex and Semantic Scholar differ.",
+    summary:"Combining search terms with AND, OR, NOT and parentheses; quoting phrases; truncating word stems; and how Google Scholar, PubMed, OpenAlex and Semantic Scholar differ.",
     levels:{
      starter:[
       "Three words control most research searches:",
@@ -888,23 +888,23 @@ ICA.addUnit({
         "`OR`: any of the words may appear. More results. Use it for synonyms.",
         "`NOT`: drop records with a word. Fewer results, and use it carefully: it removes every record that mentions the word."
       ]},
-      "Brackets group words, as in arithmetic: `(teenagers OR adolescents) AND sleep`.",
+      "Parentheses group words, as in arithmetic: `(teenagers OR adolescents) AND sleep`.",
       "Quotation marks keep words together as a phrase: `\"screen time\"`. An asterisk often finds every ending of a word: `adolescen*` finds adolescent, adolescents and adolescence.",
       {warn:"Not every tool supports every symbol. Google Scholar, Semantic Scholar and OpenAlex have no truncation, and Semantic Scholar ignores Boolean operators."},
       "Think of each word as a set of records. AND keeps only the overlap, OR merges the sets, and NOT cuts one set out of another. Sketching two overlapping circles is the quickest way to check what a search will do."
      ],
      builder:[
-      "**From concept table to string**: OR inside each concept’s bracket, AND between brackets, quotation marks for fixed phrases, truncation where supported.",
+      "**From concept table to string**: OR inside each concept’s parentheses, AND between them, quotation marks for fixed phrases, truncation where supported.",
       {ex:"(teenager* OR adolescen* OR youth)\nAND (smartphone* OR \"cell phone*\" OR \"screen time\")\nAND sleep*", mono:true},
       "**What each tool documents** (checked November 2026):",
       {table:[
         ["Tool","Operators","Truncation"],
         ["Google Scholar","Spaces act as AND; `OR`; minus excludes; `author:`, `intitle:`; quotes","None; some word forms matched automatically"],
-        ["PubMed","`AND` `OR` `NOT` in capitals; brackets; left to right; quotes; field tags such as `[tiab]`","`*` after at least 4 letters"],
-        ["OpenAlex","`AND` `OR` `NOT` in capitals; brackets; quotes","None (`*` and `?` are removed); word endings matched automatically"],
+        ["PubMed","`AND` `OR` `NOT` in capitals; parentheses; left to right; quotes; field tags such as `[tiab]`","`*` after at least 4 letters"],
+        ["OpenAlex","`AND` `OR` `NOT` in capitals; parentheses; quotes","None (`*` and `?` are removed); word endings matched automatically"],
         ["Semantic Scholar","Quotes only; no Boolean operators","None"]
       ]},
-      "**Order of operations** differs: PubMed processes left to right, so `allergy AND cats OR dogs` means `(allergy AND cats) OR dogs`. Brackets make your meaning explicit.",
+      "**Order of operations** differs: PubMed processes left to right, so `allergy AND cats OR dogs` means `(allergy AND cats) OR dogs`. Parentheses make your meaning explicit.",
       "**Field searching** limits words to the title, abstract, author or subject fields: PubMed’s `[ti]`, `[tiab]`, `[au]`, `[mh]`; Google Scholar’s `author:` and Advanced search; drop-down menus in most library databases.",
       "**Check your work** by comparing result counts as you add each part, and by confirming that papers you already know are relevant still appear."
      ],
@@ -916,9 +916,9 @@ ICA.addUnit({
         "**Proximity**: PubMed supports `\"search terms\"[tiab:~N]`, where N is the maximum number of words between the terms, in the title, title/abstract and affiliation fields. Subscription platforms (EBSCOhost, ProQuest, Ovid and others) have their own proximity syntax, which varies by provider.",
         "**Wildcards inside words** (`organi?ation`) exist in some tools; symbols differ and some tools have none.",
         "**Truncation stems** that are too short bring noise (`cat*`), and in PubMed truncation can reduce results by switching off term mapping.",
-        "**Google Scholar** doesn’t document brackets, has no truncation, and expands some word forms automatically. Run several short searches rather than one long one. Some library guides list `~` for synonyms; it isn’t in Google Scholar’s own help, so don’t rely on it."
+        "**Google Scholar** doesn’t document parentheses, has no truncation, and expands some word forms automatically. Run several short searches rather than one long one. Some library guides list `~` for synonyms; it isn’t in Google Scholar’s own help, so don’t rely on it."
       ]},
-      "Always check: do your known items appear, and does the count change sensibly when you add or remove one element? A string that silently fails (an unmatched bracket, lowercase operators, an unsupported symbol) can look like a normal search."
+      "Always check: do your known items appear, and does the count change sensibly when you add or remove one element? A string that silently fails (an unmatched parenthesis, lowercase operators, an unsupported symbol) can look like a normal search."
      ]
     },
     related:["search-strategy","subject-headings","google-scholar","search-skills"],
@@ -953,7 +953,7 @@ ICA.addUnit({
         ["DOAJ","Independent, donation-funded","Index of open access journals"]
       ]},
       "**Subject databases** select their sources and describe records consistently, often with subject headings ({{subject-headings}}). **Broad engines** such as {{google-scholar|Google Scholar}} crawl widely and mix document types. **Open indexes** publish their data openly; librarians describe them as more inclusive of other languages and regions than the big commercial databases, but with less complete records, so quality checks are up to you.",
-      "**Tools change.** Microsoft Academic, once a major free index, stopped updating its data (the Microsoft Academic Graph) on 31 December 2021. OpenAlex launched in January 2022 as a free successor built from that data plus other sources. When a tool disappears, look for one that fills the same role."
+      "**Tools change.** Microsoft Academic, once a major free index, stopped updating its data (the Microsoft Academic Graph) on December 31, 2021. OpenAlex launched in January 2022 as a free successor built from that data plus other sources. When a tool disappears, look for one that fills the same role."
      ],
      pro:[
       "Choosing and combining tools well:",
@@ -1027,7 +1027,7 @@ ICA.addUnit({
         "**Full text**: [PDF] links, library links, and **All versions** for alternatives.",
         "**Library links**: on a campus network they include your library’s subscriptions automatically; off-campus links work by remembering subscriptions from your last campus visit for 30 days, and can be turned off in Settings.",
         "**Save** to My library; **Cite** exports to BibTeX, EndNote, RefMan and RefWorks.",
-        "**Alerts**: click the envelope icon, enter your email, **Create alert**. A public profile lets Scholar email you about new citations to your own papers."
+        "**Alerts**: click the envelope icon, enter your email and click **Create alert**. A public profile lets Scholar email you about new citations to your own papers."
       ]},
       "Library guides also document `OR`, the minus sign, and `intitle:`. Scholar has no truncation; it matches some word forms (such as diet and dietary) automatically and that can’t be turned off.",
       "**A good routine**: start with a short search and a quoted phrase; use **Since year** for recent work; open **Cited by** on the best results; check **All versions** when a result is paywalled; create an alert once the search works well. Log each search with the date, because results change. With a library login, library links show you copies your library pays for."
@@ -1035,8 +1035,8 @@ ICA.addUnit({
      pro:[
       "Limits to plan around:",
       {list:[
-        "**Opaque coverage.** There is no full list of sources, so you can’t judge recall or report coverage. Pair it with at least one curated database.",
-        "**Limited syntax.** No documented brackets, no truncation, no subject headings, no field for abstracts. Long Boolean strings behave unpredictably; run several short searches.",
+        "**Unknown coverage.** There is no full list of sources, so you can’t judge recall or report coverage. Pair it with at least one curated database.",
+        "**Limited syntax.** No documented parentheses, no truncation, no subject headings, no field for abstracts. Long Boolean strings behave unpredictably; run several short searches.",
         "**Mixed quality.** Material from predatory journals, unreviewed uploads and course pages can appear alongside top journals.",
         "**Unstable results.** The index and ranking change; record the date, and don’t expect a search to return the same list later.",
         "**Citation counts** include citations from theses, preprints and other web documents, so they’re usually higher than in curated databases, and can include duplicates or errors."
@@ -1130,9 +1130,9 @@ ICA.addUnit({
      starter:[
       "A [[search-alert|search alert]] reruns a search for you and sends an email when something new matches. It keeps a project up to date without repeating the search by hand.",
       {list:[
-        "**Google Scholar**: run a search, click the envelope icon, enter your email, **Create alert**.",
-        "**PubMed**: needs a free My NCBI account; then **Create alert** for a search.",
-        "**Semantic Scholar**: **Create Alert** on an author, paper or topic page.",
+        "**Google Scholar**: run a search, click the envelope icon, enter your email and click **Create alert**.",
+        "**PubMed**: sign in with a free My NCBI account, then click **Create alert** for a search.",
+        "**Semantic Scholar**: click **Create Alert** on an author, paper or topic page.",
         "**Journals**: many offer table-of-contents emails or feeds for new issues."
       ]},
       {tip:"Name each alert clearly and review them every few months."},
@@ -1208,7 +1208,7 @@ ICA.addUnit({
   ],
   terms:[
    {id:"search-term-research", term:"Search term", def:"A word or phrase you type into a search tool to stand for one of your concepts. Each concept usually needs several search terms (synonyms, spellings, technical words).", codex:"search-strategy"},
-   {id:"search-string", term:"Search string", def:"The full search you type or paste into a tool: search terms joined with operators, brackets, quotation marks and symbols, such as `(teenager* OR adolescen*) AND sleep`.", codex:"boolean-search"},
+   {id:"search-string", term:"Search string", def:"The full search you type or paste into a tool: search terms joined with operators, parentheses, quotation marks and symbols, such as `(teenager* OR adolescen*) AND sleep`.", codex:"boolean-search"},
    {id:"precision-recall", term:"Precision and recall", def:"Precision is the share of your results that are relevant; recall is the share of all relevant items your search found. Raising one usually lowers the other.", codex:"search-strategy"},
    {id:"boolean-operator", term:"Boolean operator", def:"AND, OR or NOT, used to combine search terms. AND narrows (all terms), OR broadens (any term), NOT excludes a term.", codex:"boolean-search"},
    {id:"phrase-search", term:"Phrase search", def:"Putting words in quotation marks so a tool looks for them together, in that order, such as `\"screen time\"`.", codex:"boolean-search"},
@@ -1265,7 +1265,7 @@ ICA.addUnit({
      {t:"Letting it decide which papers are relevant without reading them", why:"Relevance judgments need the papers themselves; summaries can be wrong."}
    ]},
    {id:"t4u2-q07", lesson:"t4u2-l1", level:1, q:"Why record the exact search string in a search log?", options:[
-     {t:"So you can rerun and report the search; small changes alter the results", ok:true, why:"A missing bracket or different word changes what you get, so only the exact string lets you repeat it."},
+     {t:"So you can rerun and report the search; small changes alter the results", ok:true, why:"A missing parenthesis or different word changes what you get, so only the exact string lets you repeat it."},
      {t:"Because databases delete searches after one use", why:"Some tools keep a history, but your log is what makes searches repeatable and reportable."},
      {t:"So the database charges you less", why:"Logging has nothing to do with cost."},
      {t:"It isn’t useful; titles of good papers are enough", why:"Titles show what you found, not how, so you can’t repeat or explain the search."}
@@ -1284,7 +1284,7 @@ ICA.addUnit({
      {t:"Quotation marks", why:"Quotes make a phrase; they don’t combine alternatives."}
    ]},
    {id:"t4u2-q10", lesson:"t4u2-l2", level:2, q:"Which string correctly searches for nurses or midwives, and burnout?", options:[
-     {t:"`(nurses OR midwives) AND burnout`", ok:true, why:"The bracket groups the synonyms, and AND adds the second concept."},
+     {t:"`(nurses OR midwives) AND burnout`", ok:true, why:"The parentheses group the synonyms, and AND adds the second concept."},
      {t:"`nurses AND midwives AND burnout`", why:"This demands both job titles in every record, missing studies of only one group."},
      {t:"`nurses OR midwives OR burnout`", why:"This returns any record about nurses, any about midwives and any about burnout. Most of them are not relevant."},
      {t:"`(nurses AND midwives) OR burnout`", why:"This accepts every record about burnout in any group."}
@@ -1299,17 +1299,17 @@ ICA.addUnit({
      {t:"Neither tool will run it as written; use short keyword searches with a quoted phrase", ok:true, why:"Both support quoted phrases, but not the asterisk, and Semantic Scholar doesn’t support Boolean operators at all."},
      {t:"Both tools will run it exactly as written", why:"Neither supports truncation, and Semantic Scholar doesn’t support Boolean operators."},
      {t:"Only the quotation marks will be ignored", why:"Quoted phrases are one of the few things both tools do support."},
-     {t:"Both tools will report a syntax error and refuse to run the search until he removes the brackets", why:"They usually run the search anyway, which is why unsupported syntax can give odd results without warning."}
+     {t:"Both tools will report a syntax error and refuse to run the search until he removes the parentheses", why:"They usually run the search anyway, which is why unsupported syntax can give odd results without warning."}
    ]},
    {id:"t4u2-q13", lesson:"t4u2-l2", level:2, q:"PubMed processes searches left to right. What does `diabetes AND diet OR exercise` find there?", options:[
      {t:"Records on diabetes and diet, plus every record about exercise", ok:true, why:"Left to right it becomes `(diabetes AND diet) OR exercise`. Use `diabetes AND (diet OR exercise)` for the likely meaning."},
-     {t:"Records on diabetes with either diet or exercise", why:"That needs brackets around `diet OR exercise`."},
+     {t:"Records on diabetes with either diet or exercise", why:"That needs parentheses around `diet OR exercise`."},
      {t:"Only records mentioning all three words", why:"OR lets exercise records in on their own."},
-     {t:"Nothing, because AND and OR can’t be mixed", why:"Mixing operators is allowed; brackets control the grouping."}
+     {t:"Nothing, because AND and OR can’t be mixed", why:"Mixing operators is allowed; parentheses control the grouping."}
    ]},
    {id:"t4u2-q14", lesson:"t4u2-l2", level:3, q:"Lucía searches `depression NOT anxiety` to focus on depression. Why might this be a poor choice?", options:[
      {t:"It also throws away depression studies that measured anxiety", ok:true, why:"Depression and anxiety are often studied together; NOT throws all of those away."},
-     {t:"NOT only works in Google, not in databases", why:"Most databases support NOT; the issue is what it removes."},
+     {t:"The NOT operator works in Google but not in databases", why:"Most databases support NOT; the issue is what it removes."},
      {t:"It will find more results than searching for `depression` on its own", why:"NOT can only remove records."},
      {t:"There’s nothing wrong with it", why:"NOT is blunt; it often discards relevant work."}
    ]},
@@ -1345,7 +1345,7 @@ ICA.addUnit({
      {t:"They replace the need for keywords entirely", why:"New and unindexed records lack headings, so combine headings with keywords."}
    ]},
    {id:"t4u2-q20", lesson:"t4u2-l3", level:1, q:"What happened to Microsoft Academic?", options:[
-     {t:"It stopped at the end of 2021; OpenAlex launched in 2022 as a free successor", ok:true, why:"The Microsoft Academic Graph stopped updating on 31 December 2021. The nonprofit OurResearch built OpenAlex to replace it."},
+     {t:"It stopped at the end of 2021; OpenAlex launched in 2022 as a free successor", ok:true, why:"The Microsoft Academic Graph stopped updating on December 31, 2021. The nonprofit OurResearch built OpenAlex to replace it."},
      {t:"It merged into Google Scholar at the end of 2021, which now hosts all of its records", why:"Google Scholar is a separate service; Microsoft Academic was retired."},
      {t:"It’s still the main free index", why:"It no longer exists."},
      {t:"It became PubMed", why:"PubMed is run by the US National Library of Medicine and long predates it."}
@@ -1370,7 +1370,7 @@ ICA.addUnit({
    ]},
    {id:"t4u2-q24", lesson:"t4u2-l3", level:1, q:"What is discovery search?", options:[
      {t:"A library’s single search box across its catalog and licensed databases", ok:true, why:"It searches many of the library’s resources at once."},
-     {t:"A search engine that finds new species", why:"That’s a joke reading of the name; it’s a library search tool."},
+     {t:"A tool that emails you when new papers match your search", why:"That describes a search alert. Discovery search is a library’s single search box."},
      {t:"Any Google search", why:"Discovery search is a library service."},
      {t:"An AI tool that searches every database at once and writes the literature review for you", why:"Discovery systems search and link; they don’t write reviews."}
    ]},
@@ -1400,7 +1400,7 @@ ICA.addUnit({
      {t:"The paper must have been retracted", why:"Retraction doesn’t remove citations or explain a gap between tools."}
    ]},
    {id:"t4u2-q29", lesson:"t4u2-l4", level:2, q:"What does Semantic Scholar mean by a “highly influential citation”?", options:[
-     {t:"A citation its model judges to have significantly shaped the citing paper", ok:true, why:"A machine-learning model flags these; its FAQ notes it depends on full-text access."},
+     {t:"A citation its model judges to have strongly shaped the citing paper", ok:true, why:"A machine-learning model flags these; its FAQ notes it depends on full-text access."},
      {t:"A citation from a famous researcher", why:"It’s about the role of the citation in the paper, not the citer’s fame."},
      {t:"Any citation in a top journal", why:"The journal doesn’t decide it."},
      {t:"A citation that appears in a paper which has passed peer review at least twice", why:"Citations aren’t peer reviewed separately."}

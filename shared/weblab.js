@@ -142,7 +142,7 @@ function mediaHint(q){
   var g, re = /\(([^()]*)\)/g;
   while ((g = re.exec(q))){
     var t = g[1].trim(); if (/[<>]/.test(t)) continue;
-    if (/=/.test(t) && t.indexOf(":") < 0) return " Inside the brackets, use a colon:  ("+t.replace(/\s*=\s*/, ": ")+")";
+    if (/=/.test(t) && t.indexOf(":") < 0) return " Inside the parentheses, use a colon:  ("+t.replace(/\s*=\s*/, ": ")+")";
     var mm = /^([a-z-]+)\s*(?::\s*(.+))?$/i.exec(t); if (!mm || /^-/.test(mm[1])) continue;
     var name = mm[1].toLowerCase(), val = (mm[2] || "").trim();
     if (MEDIA_FEATURES.indexOf(name) < 0){ var n = nearest(name, MEDIA_FEATURES, 3); return " “"+mm[1]+"” isn’t a media feature."+(n ? " Did you mean “"+n+"”?" : ""); }

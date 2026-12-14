@@ -49,7 +49,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               lead:"A spreadsheet is squared paper where every square can hold a value, or a small calculation that updates itself when the values change."
             },
-            "The times in this unit allow for typing on a phone, which is slower than on a keyboard.",
+            "Typing on a phone is slower than on a keyboard. That’s fine: go at your own pace.",
             "This unit teaches spreadsheets from the first tap. Each lesson has short **Your turn** tasks. You do most of them in the **Formula Lab**, a practice spreadsheet inside this app that checks your work. You do the others in a real spreadsheet app on your phone or computer.",
             "A [[spreadsheet]] app (Microsoft Excel, Google Sheets, LibreOffice Calc and Apple Numbers are the common ones) stores information in a grid. People use spreadsheets for household budgets, class scores, a bakery’s price list, a sports club’s membership, research data and much more.",
             {h:"Words you will see"},
@@ -360,7 +360,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {lab:"fl-add", t:"Your turn 3: predict, then check, on the practice sheet"},
             "The answers and the working are at the start of the next part, after two Try questions.",
             {h:"Your turn 4"},
-            "Hana buys 4 concert tickets. Each costs the price **plus** a booking fee. Write one formula for the total. Expected: **54**. (The lab’s messages call parentheses “brackets”.)",
+            "Hana buys 4 concert tickets. Each costs the price **plus** a booking fee. Write one formula for the total. Expected: **54**.",
             {lab:"fl-order", t:"Your turn 4: use parentheses so the addition happens first"}
           ]
         },
@@ -421,7 +421,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           items:[
             {t:"Parentheses: 10 + 2 = 12", why:"Anything in parentheses is calculated first."},
             {t:"Multiply: 12 × 3 = 36", why:"Multiplication and division come next, working left to right, so 12 × 3 is done before 8 ÷ 4."},
-            {t:"Divide: 8 ÷ 4 = 2", why:"Still at the multiply-and-divide level, next from the left."},
+            {t:"Divide: 8 ÷ 4 = 2", why:"This is still the multiply-and-divide level, and it comes next from the left."},
             {t:"Subtract: 36 − 2 = 34", why:"Addition and subtraction come last. The result is 34."}
           ]
         },
@@ -436,7 +436,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:"80 is the real average, and what she meant. But without parentheses the app divides only C2 by 3, giving 70 + 80 + 30 = 180."
             },
             {v:240, tol:0, why:"240 is the sum of all three. The formula does divide something: C2 by 3, so the result is 70 + 80 + 30 = 180."},
-            {v:50, tol:0, why:"That would be dividing the first two only. Precedence applies to the operator right next to the division: C2/3."}
+            {v:50, tol:0, why:"That would divide only the first two. The division applies only to the cell right next to it: C2/3."}
           ],
           hint2:"Which part of the formula does the / apply to?"
         },
@@ -462,7 +462,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           {t:"Formulas that point at cells",
             app:{
               all:[
-                "Open your practice sheet (or type `Thing`/`Cost` with Seeds 12, Soil 30, Tools 18 in A1:B4).",
+                "Open your practice sheet (or type `Thing` and `Cost` with Seeds 12, Soil 30, Tools 18 in A1:B4).",
                 "In A5 type `Total`. In B5 build `=B2+B3+B4` by pointing: type `=`, tap or click B2, type `+`, and so on. Expected: **60**.",
                 "In A7 type `Discount` and in B7 type `10%`. In A8 type `After discount`. In B8 type `=B5*(1-B7)`. Expected: **54**.",
                 "Change B3 from 30 to 40. Expected: B5 shows **70** and B8 shows **63**.",
@@ -569,7 +569,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "**Excel:** [[kbd:F4]] on Windows; on a Mac, [[kbd:Cmd]] + [[kbd:T]] (or [[kbd:Fn]] + [[kbd:F4]]).",
                 "**Google Sheets:** [[kbd:F4]] on Windows, [[kbd:Fn]] + [[kbd:F4]] on a Mac, [[kbd:Search]] + [[kbd:4]] on a Chromebook.",
                 "**LibreOffice Calc:** [[kbd:F4]], or **Sheet → Cycle Cell Reference Types**.",
-                "**Numbers:** click the small arrow on a reference in the formula editor and choose **Preserve Row** and/or **Preserve Column**."
+                "**Numbers:** click the small arrow on a reference in the formula editor and choose **Preserve Row**, **Preserve Column** or both."
               ]
             },
             {h:"Your turn 5 · a stretch"},
@@ -616,7 +616,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {v:2.3, tol:0.001,
               why:"2.30 is what Mei wanted, and what `$D$2` would give. Without the $ the copy points at D3, which is empty, so the price stays 2.00."
             },
-            {v:0, tol:0.001, why:"An empty cell counts as 0 inside (1+D3), which makes the bracket 1, not 0. The result is 2.00 × 1 = 2.00."},
+            {v:0, tol:0.001, why:"An empty cell counts as 0 inside (1+D3), which makes the part in parentheses 1, not 0. The result is 2.00 × 1 = 2.00."},
             {v:0.3, tol:0.001,
               why:"That’s just the size of the rise on 2.00. The formula multiplies the price by (1 + rate); with D3 empty the rate is 0."
             }
@@ -648,23 +648,23 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           mono:true,
           parts:[
             "D2: ",
-            {t:"=B2+C2", flag:false, why:"Correct: adds Saturday and Sunday hours for row 2."},
+            {t:"=B2+C2", flag:false, why:"This is correct. It adds Saturday and Sunday hours for row 2."},
             "\nD3: ",
-            {t:"=B3+C3", flag:false, why:"Correct: the filled-down copy uses row 3."},
+            {t:"=B3+C3", flag:false, why:"This is correct. The filled-down copy uses row 3."},
             "\nD4: ",
             {t:"=B3+C4", flag:true,
-              why:"Mixed-up rows: it adds Saturday from row 3 to Sunday from row 4. Probably a typed edit. Each row should use only its own row: =B4+C4."
+              why:"The rows are mixed up: it adds Saturday from row 3 to Sunday from row 4. This was probably a typed edit. Each row should use only its own row: =B4+C4."
             },
             "\nD7: ",
-            {t:"=SUM(D2:D6)", flag:false, why:"Correct: totals the five people in rows 2 to 6."},
+            {t:"=SUM(D2:D6)", flag:false, why:"This is correct. It totals the five people in rows 2 to 6."},
             "\nE2: ",
-            {t:"=D2/$D$7", flag:false, why:"Correct: the total is locked with $ so copies keep dividing by D7."},
+            {t:"=D2/$D$7", flag:false, why:"This is correct. The total is locked with $, so copies keep dividing by D7."},
             "\nE3: ",
             {t:"=D3/D8", flag:true,
               why:"The grand total isn’t locked here. This is what filling down an unlocked =D2/D7 produces: the copy divides by D8, which is empty, so it shows #DIV/0!. It should be =D3/$D$7, like E2 and E4."
             },
             "\nE4: ",
-            {t:"=D4/$D$7", flag:false, why:"Correct, locked total."}
+            {t:"=D4/$D$7", flag:false, why:"This is correct, because the total is locked."}
           ]
         },
         {id:"t1u9-l2-x6", after:3, type:"mcq",
@@ -834,7 +834,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               list:[
                 "In many countries the decimal mark is a comma: two and a half is `2,5`. A comma can’t then also separate a function’s arguments, so these locales use a **semicolon**: `=SUM(A1;B1)` instead of `=SUM(A1,B1)`.",
                 "**Excel** follows your device’s regional settings. Desktop Excel in some languages also translates function names: German Excel writes SUMME for SUM. Files still work across languages; only what you type and see differs.",
-                "**Google Sheets** follows the spreadsheet’s locale, set in **File → Settings → Locale** (on a computer). Function names stay in English unless you change a setting.",
+                "**Google Sheets** follows the spreadsheet’s locale, set in **File → Settings → Locale** (on a computer). Function names can appear in your own language, depending on your settings.",
                 "**LibreOffice Calc** lets you choose the separators and English function names in **Tools → Options → LibreOffice Calc → Formula**.",
                 "**Numbers:** Apple’s help says to use semicolons between arguments when your settings use a decimal comma."
               ]
@@ -894,7 +894,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l3-x8", after:1, type:"explain",
           q:"A teacher’s quiz scores include one blank cell for a student who was absent. Explain how `AVERAGE` treats that blank, what changes if someone types 0 there, and which is right.",
           hint:"AVERAGE is SUM ÷ COUNT. What does COUNT count?",
-          model:"`AVERAGE` adds up the numbers and divides by how many numbers there are, and blanks and text are left out of both. So with the blank, the result is the average of the students who sat the quiz. If someone types 0, the cell now holds a number: it is counted, and it pulls the average down, as if the student had scored nothing. A blank means “no result” and 0 means “scored zero”, so for an absent student the blank is honest. Type 0 only for a real zero.",
+          model:"`AVERAGE` adds up the numbers and divides by how many numbers there are, and blanks and text are left out of both. So with the blank, the result is the average of the students who took the quiz. If someone types 0, the cell now holds a number: it is counted, and it pulls the average down, as if the student had scored nothing. A blank means “no result” and 0 means “scored zero”, so for an absent student the blank is honest. Type 0 only for a real zero.",
           points:[
             "Says AVERAGE leaves blanks out (it divides by the count of numbers)",
             "Says typing 0 makes it count and lowers the average",
@@ -974,7 +974,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {h:"Dates are numbers in disguise",
           body:[
             "Here is the surprise that explains a lot of spreadsheet behavior: **a date is stored as a number**, a count of days from a fixed starting day. That number is called a [[date-serial|date serial number]]. Times are fractions of a day, so 12:00 noon is 0.5.",
-            "Microsoft’s own example: in Excel’s usual 1900 date system, **5 July 2011 is stored as 40729**. Google Sheets counts days since 30 December 1899, and LibreOffice Calc uses that same starting day by default, so for any date after March 1900 all three give the same number. Numbers treats dates as their own date-and-time type rather than showing you a serial number, but it still calculates with them.",
+            "Microsoft’s own example: in Excel’s usual 1900 date system, **July 5, 2011, is stored as 40729**. Google Sheets counts days since December 30, 1899, and LibreOffice Calc uses that same starting day by default, so for any date after March 1900 all three give the same number. Numbers treats dates as their own date-and-time type rather than showing you a serial number, but it still calculates with them.",
             "Because dates are numbers, you can do arithmetic with them:",
             {
               ex:"Sheet: library loans (from the diagram)\nB2  2026-03-02   (borrowed)\nC2  2026-03-23   (returned)\nD2  =C2-B2\n\nResult: 21 (days on loan)\nBehind the scenes: 46104 − 46083 = 21",
@@ -1061,14 +1061,14 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"Dates are stored as day counts (46083 and 46104 in Excel’s 1900 system), so the subtraction gives 46104 − 46083 = **21** days.",
           wrongs:[
             {v:22, tol:0,
-              why:"That counts both the first and the last day. Subtracting dates gives the gap between them: from 2 March to 23 March is 21 days. If you need to count both days, add 1 yourself."
+              why:"That counts both the first and the last day. Subtracting dates gives the gap between them: from March 2 to March 23 is 21 days. If you need to count both days, add 1 yourself."
             },
             {v:20, tol:0, why:"That’s one too few. 23 − 2 = 21 days, and both dates are in March, so no month lengths are involved."}
           ],
           hint2:"Subtract the day numbers: both dates are in the same month."
         },
         {id:"t1u9-l1-x7", after:2, type:"mcq",
-          q:"Hana types `03/04/2026` for a meeting on 3 April. Her colleague in another country opens the shared sheet and sees March 4. What’s the most reliable way to avoid this?",
+          q:"Hana types `03/04/2026` for a meeting on April 3. Her colleague in another country opens the shared sheet and sees March 4. What’s the most reliable way to avoid this?",
           options:[
             {t:"Enter dates as year-month-day, such as 2026-04-03", ok:true,
               why:"Year-month-day has only one reading, and the major apps recognize it as a date. Check the stored date in the formula bar. Each person can then choose a display format they like; the stored date stays the same."
@@ -1080,7 +1080,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:"The display would stay the same, but you could no longer sort by date or calculate days, and readers would still disagree about what 03/04 means."
             },
             {t:"Nothing can be done, because the colleague’s app is wrong",
-              why:"Neither app is wrong: they read day/month order differently. An unambiguous format solves it."
+              why:"Neither app is wrong: they read the order of day and month differently. An unambiguous format solves it."
             }
           ]
         },
@@ -1227,7 +1227,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               list:[
                 "**[[leading-zero|Leading zeros]] vanish.** Type the postal code `02134` or the phone number `0412555019` into a cell with the usual automatic format, and the app stores 2134 and 412555019.",
                 "**Long numbers lose digits.** Excel keeps at most 15 significant digits. Microsoft’s support article explains that digits after the 15th become zeros, so a 16-digit card or account number is changed without warning.",
-                "**Some codes become dates or other numbers.** A code such as `1-2` (a size or an age band) can become a date, such as 2 January. A code such as `3E5` can become 300000 in scientific notation."
+                "**Some codes become dates or other numbers.** A code such as `1-2` (a size or an age band) can become a date, such as January 2. A code such as `3E5` can become 300000 in scientific notation."
               ]
             },
             {key:"If you’ll never do arithmetic on it, store it as text."},
@@ -1359,7 +1359,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {t:"Membership card number with 16 digits", b:1,
               why:"Excel keeps only 15 significant digits, so the 16th would become 0. It’s a label anyway."
             },
-            {t:"Number of concerts attended", b:0, why:"A count you might total or average: a real number."}
+            {t:"Number of concerts attended", b:0, why:"It is a count you might total or average, so it is a real number."}
           ]
         },
         {id:"t1u9-l1-x6", after:3, type:"spot",
@@ -1369,7 +1369,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           parts:[
             "Gene: ",
             {t:"SEPT2", flag:true,
-              why:"Letters followed by a number that look like a month and day: Excel turns this into a date, 2-Sep. That’s exactly the gene-name problem."
+              why:"These letters and a number look like a month and a day, so Excel turns them into a date, 2-Sep. That’s exactly the gene-name problem."
             },
             "\nPostal code: ",
             {t:"02134", flag:true, why:"In the automatic format the leading zero is removed and 2134 is stored."},
@@ -1377,18 +1377,18 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {t:"Ana Souza", flag:false, why:"Ordinary text stays as typed."},
             "\nAmount: ",
             {t:"12.50", flag:false,
-              why:"A real number. It may be shown as 12.5, but the stored number is still what Tomás meant: only the look changes."
+              why:"This is a real number. It may be shown as 12.5, but the stored number is still what Tomás meant: only the look changes."
             },
             "\nAge band: ",
             {t:"1-2", flag:true,
-              why:"Two numbers with a hyphen look like a day and month, so Excel stores a date (such as 2 January or 1 February, depending on locale)."
+              why:"Two numbers with a hyphen look like a day and month, so Excel stores a date (such as January 2 or February 1, depending on locale)."
             },
             "\nBatch code: ",
             {t:"3E5", flag:true,
               why:"Digits around an E are read as scientific notation: 3 × 10⁵, shown as 3.00E+05. Microsoft’s Automatic Data Conversion page lists this conversion."
             },
             "\nCity: ",
-            {t:"Lagos", flag:false, why:"Plain text; nothing to convert."}
+            {t:"Lagos", flag:false, why:"This is plain text, so there is nothing to convert."}
           ]
         }
       ],
@@ -1446,7 +1446,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         q:'A bakery sheet flags flour with `=IF(C2<10, "Reorder", "OK")`. There are exactly 10 bags left, so C2 holds 10. What does the cell show?',
         options:["Reorder", "OK", "An error", "10"],
         answer:1,
-        reveal:"**OK.** The condition asks whether C2 is less than 10, and 10 isn’t less than 10, so IF gives its second answer. Boundaries like this catch everyone out: decide whether exactly 10 should count, then test that exact value. This lesson covers comparisons and the IF function."
+        reveal:"**OK.** The condition asks whether C2 is less than 10, and 10 isn’t less than 10, so IF gives its second answer. Boundaries like this trip everyone up: decide whether exactly 10 should count, then test that exact value. This lesson covers comparisons and the IF function."
       },
       goals:[
         "Write comparisons with = < > <= >= and <>, and read their TRUE or FALSE result",
@@ -1569,7 +1569,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"won’t work",
           mono:true,
           parts:[
-            {t:'=IF(B2>=50,"Pass","Retake")', flag:false, why:"Correct: the test, then the two text results in straight quotes."},
+            {t:'=IF(B2>=50,"Pass","Retake")', flag:false, why:"This is correct: the test comes first, then the two text results in straight quotes."},
             "\n",
             {t:'=IF(B2=>50,"Pass","Retake")', flag:true, why:"`=>` is not an operator. Greater than or equal to is written `>=`."},
             "\n",
@@ -1577,7 +1577,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:"The words have no quotes, so the app looks for names called Pass and Retake and shows #NAME?."
             },
             "\n",
-            {t:'=IF(B2<50,"Retake","Pass")', flag:false, why:"Correct, written the other way round: under 50 gives Retake, anything else gives Pass."},
+            {t:'=IF(B2<50,"Retake","Pass")', flag:false, why:"This is correct, written the other way around: under 50 gives Retake, and anything else gives Pass."},
             "\n",
             {t:"=IF(B2>=50,“Pass”,“Retake”)", flag:true,
               why:'These are curly quotes (“ ”), often typed by phone keyboards. Formulas need straight quotes (").'
@@ -1763,7 +1763,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"won’t give Kenji’s total",
           mono:true,
           parts:[
-            {t:"=SUMIF(A2:A9,E2,C2:C9)", flag:false, why:"Correct: look in the names, match the name in E2, add the hours."},
+            {t:"=SUMIF(A2:A9,E2,C2:C9)", flag:false, why:"This is correct: it looks in the names, matches the name in E2 and adds the hours."},
             "\n",
             {t:'=SUMIF(A2:A9,"E2",C2:C9)', flag:true, why:'With quotes, `"E2"` is the text E2, so it looks for someone called E2 and finds nobody.'},
             "\n",
@@ -1771,7 +1771,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "\n",
             {t:"=SUMIF(C2:C9,E2,A2:A9)", flag:true, why:"The ranges are swapped. The first range is where to look for the name, A2:A9."},
             "\n",
-            {t:"=SUMIFS(C2:C9,A2:A9,E2)", flag:false, why:"Correct: SUMIFS puts the sum range first, then the range to check and the criterion."}
+            {t:"=SUMIFS(C2:C9,A2:A9,E2)", flag:false, why:"This is correct. SUMIFS puts the sum range first, then the range to check and the criterion."}
           ]
         },
         {id:"t1u9-l10-x3", after:4, type:"mcq",
@@ -1928,7 +1928,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               t:"Excel 2019 doesn’t have the XLOOKUP function, so it doesn’t recognize the name",
               ok:true,
-              why:"Microsoft says XLOOKUP isn’t available in Excel 2016 or 2019. An unknown function name produces #NAME?. Options: the colleague uses Excel for the web or a newer version, or Mei uses VLOOKUP with FALSE."
+              why:"Microsoft says XLOOKUP isn’t available in Excel 2016 or 2019. An unknown function name produces #NAME?. To fix it, the colleague can use Excel for the web or a newer version, or Mei can use VLOOKUP with FALSE."
             },
             {t:"Mei misspelled XLOOKUP", why:"It works in Google Sheets, so the spelling is fine. The problem is the colleague’s older version."},
             {t:"The codes being looked up aren’t in the list",
@@ -1956,7 +1956,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           ask:"has a mistake",
           mono:true,
           parts:[
-            {t:"=XLOOKUP(F2, A2:A5, C2:C5)", flag:false, why:"Correct: exact match by default, returns the price."},
+            {t:"=XLOOKUP(F2, A2:A5, C2:C5)", flag:false, why:"This is correct: it uses an exact match by default and returns the price."},
             "\n",
             {t:"=VLOOKUP(F2, A2:C5, 3)", flag:true,
               why:"The last argument is missing, so VLOOKUP does an approximate match. It may happen to work on this sorted list. On an unsorted list it can return the wrong price without an error. A code that isn’t in the list can return a neighboring row’s price instead of #N/A. Add FALSE: =VLOOKUP(F2, A2:C5, 3, FALSE)."
@@ -1966,9 +1966,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:'Pass needs quotes. Without them the app looks for something named Pass and shows #NAME?. Write "Pass".'
             },
             "\n",
-            {t:'=COUNTIF(C2:C6, ">100")', flag:false, why:"Correct: the comparison sign goes inside the quotes."},
+            {t:'=COUNTIF(C2:C6, ">100")', flag:false, why:"This is correct, because the comparison sign goes inside the quotes."},
             "\n",
-            {t:"=AVERAGE(B2:B7)", flag:false, why:"Correct: averages the numbers in B2:B7."},
+            {t:"=AVERAGE(B2:B7)", flag:false, why:"This is correct. It averages the numbers in B2:B7."},
             "\n",
             {t:"=VLOOKUP(F2, A2:C5, 4, FALSE)", flag:true,
               why:"A2:C5 has only 3 columns, so asking for column 4 is an error: #REF! in Excel and Google Sheets, Err:502 in LibreOffice Calc. Price is column 3."
@@ -2270,7 +2270,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {h:"A first look at pivot tables",
           body:[
-            "Once data is tidy, a [[pivot-table|pivot table]] can summarize it in seconds: total kilograms by crop, sales by month, volunteers by team, without writing a single SUMIF. You choose which column becomes the rows, which the columns, and which values to add up or count. Excel (**Insert → PivotTable**), Google Sheets (**Insert → Pivot table**), LibreOffice Calc (**Insert → Pivot Table**) and Numbers (**Table → Create Pivot Table** on a Mac, then the **Organize** sidebar’s **Pivot Options** tab) all have them. The {{pivot-tables}} entry in the Codex explains more. They only work well on tidy data, which is one more reason to keep it that way.",
+            "Once data is tidy, a [[pivot-table|pivot table]] can summarize it quickly: total kilograms by crop, sales by month, volunteers by team, without writing a single SUMIF. You choose which column becomes the rows, which the columns, and which values to add up or count. Excel (**Insert → PivotTable**), Google Sheets (**Insert → Pivot table**), LibreOffice Calc (**Insert → Pivot Table**) and Numbers (**Table → Create Pivot Table** on a Mac, then the **Organize** sidebar’s **Pivot Options** tab) all have them. The {{pivot-tables}} entry in the Codex explains more. They only work well on tidy data, which is one more reason to keep it that way.",
             "A tidy sheet is a [[flat-file|flat file]]: one big table. When the same customer or plot starts appearing in hundreds of rows, or several people need to edit at once, a database usually works better. Unit 12, Lesson 6 compares the two ({{flat-files-vs-databases}})."
           ]
         },
@@ -2294,7 +2294,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           items:[
             {t:"One row for each person at each session", b:0, why:"Each row is one record: one person attending one session."},
             {t:"A cell saying “5 km, 31 min”", b:1,
-              why:"Two values (distance and time) in one cell, with units. Split them into a Km column and a Minutes column."
+              why:"It puts two values (distance and time) in one cell, with units. Split them into a Km column and a Minutes column."
             },
             {t:"A merged cell “MARCH” spanning the four March columns", b:1,
               why:"Merged cells block sorting and filtering, and months spread across columns break “one column per variable”. Use a Date column instead."
@@ -2342,9 +2342,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:"A merged title directly on top of the data gets in the way of sorting and filtering. Put the title elsewhere or unmerge it and leave a blank row before the headers."
             },
             "\nRow 2: ",
-            {t:"Name | Joined | Fee | Paid | Team", flag:false, why:"A single header row with short, unique names: fine."},
+            {t:"Name | Joined | Fee | Paid | Team", flag:false, why:"This is a single header row with short, unique names, so it is fine."},
             "\nRow 3: ",
-            {t:"Ana Souza | 2026-01-14 | 45 | Yes | Blue", flag:false, why:"One record, one value per cell, a real date: fine."},
+            {t:"Ana Souza | 2026-01-14 | 45 | Yes | Blue", flag:false, why:"This is one record, with one value per cell and a real date, so it is fine."},
             "\nRow 4: ",
             {t:"Ben Ito | 14 Jan | 45 | yes  | blue", flag:true,
               why:"“yes ” has a trailing space and different capitals, and the date may be text in a different style. A dropdown and real dates would keep entries consistent."
@@ -2354,7 +2354,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               why:"“45 EUR” is text, so SUM and AVERAGE will skip it. Put the currency in the header or its own column and just 45 in the cell."
             },
             "\nRow 6: ",
-            {t:"Dina Haddad | 2026-02-10 | 45 | No | Red", flag:false, why:"A clean record: fine."}
+            {t:"Dina Haddad | 2026-02-10 | 45 | No | Red", flag:false, why:"This is a clean record, so it is fine."}
           ]
         }
       ],
@@ -2538,7 +2538,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           items:[
             {
               t:"Add an ID column numbered 1, 2, 3 … so the original order can be restored",
-              why:"First, a way back. If anything goes wrong, sorting by ID restores the order."
+              why:"First, make a way back. If anything goes wrong, sorting by ID restores the order."
             },
             {t:"Click a single cell inside the table (not one whole column)",
               why:"Next, tell the app which table to sort. A single cell lets it find the whole table; selecting one column risks sorting it alone."
@@ -2639,7 +2639,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
                 "Choose **View → Freeze Cells → Freeze First Row** and scroll down."
               ],
               apple:[
-                "Hover over the Category column letter, click the arrow and choose **Quick Filter**. Untick some values, then check them again (or remove the filter in the **Organize** sidebar → **Filter**).",
+                "Hover over the Category column letter, click the arrow and choose **Quick Filter**. Uncheck some values, then check them again (or remove the filter in the **Organize** sidebar → **Filter**).",
                 "Click the table, open **Format** → **Table**, and in the **Headers & Footer** menu choose **Freeze Header Rows**. Scroll down to check."
               ]
             }
@@ -2682,7 +2682,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     },
     {id:"t1u9-l5", title:"Charts that tell the truth", minutes:75,
       hook:{
-        q:"A scatter chart shows that on days when more ice cream is sold, more people get sunburnt. Does that prove ice cream causes sunburn?",
+        q:"A scatter chart shows that on days when more ice cream is sold, more people get sunburned. Does that prove ice cream causes sunburn?",
         options:[
           "Yes: the dots clearly rise together",
           "No: the pattern shows the two move together, not that one causes the other",
@@ -2727,7 +2727,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ]
             },
             "OpenStax’s section on data analysis charts matches each chart type to a kind of data. It notes several times that flat 2D charts are easier to read than 3D ones.",
-            "Two examples: Priya wants to know which of her five cakes sells best. That’s a comparison of categories, so a bar chart sorted from best to worst seller. Kenji wants to know whether his electricity use is rising through the year. That’s change over time, so a line chart with months along the bottom.",
+            "Two examples: Priya wants to know which of her five cakes sells best. That’s a comparison of categories, so she needs a bar chart sorted from best to worst seller. Kenji wants to know whether his electricity use is rising through the year. That’s change over time, so he needs a line chart with months along the bottom.",
             "Two words appear in every chart editor. A [[data-series|series]] is one set of values drawn together, such as one line, or all the bars of one color. The [[chart-legend|legend]] is the small key that says which color or line is which series."
           ]
         },
@@ -2811,11 +2811,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             [
               "Which of five cakes sold the most last month?",
               "Bar chart, sorted by size",
-              "Comparing categories: bars sorted by length make the ranking obvious."
+              "This compares categories, and bars sorted by length make the ranking obvious."
             ],
-            ["How has the club’s membership changed each month since 2023?", "Line chart", "Change over time: time along the bottom, one line."],
-            ["Do people who sleep longer report less stress?", "Scatter chart", "A relationship between two measures: one dot per person."],
-            ["How are the finishing times of 300 runners spread out?", "Histogram", "A distribution: bars count how many times fall in each range."],
+            ["How has the club’s membership changed each month since 2023?", "Line chart", "This is change over time, so put time along the bottom and draw one line."],
+            ["Do people who sleep longer report less stress?", "Scatter chart", "This is a relationship between two measures, with one dot per person."],
+            ["How are the finishing times of 300 runners spread out?", "Histogram", "This is a distribution: each bar counts how many times fall in a range."],
             [
               "What share of a small budget goes to each of three costs?",
               "Pie chart or stacked bar",
@@ -2989,7 +2989,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               list:[
                 "**Google Sheets** (easiest on a computer): **File → Import → Upload**, choose the file, an import location and the separator, then **Import data**. If the dialog offers to convert text to numbers, dates and formulas, uncheck it, so codes stay exactly as written.",
-                "**LibreOffice Calc:** open the CSV and the **Text Import** dialog appears. Choose the character set (UTF-8) and the separator, click a code column in the preview and set **Column type** to **Text**. Untick **Detect special numbers** if dates are being guessed.",
+                "**LibreOffice Calc:** open the CSV and the **Text Import** dialog appears. Choose the character set (UTF-8) and the separator, click a code column in the preview and set **Column type** to **Text**. Uncheck **Detect special numbers** if dates are being guessed.",
                 "**Desktop Excel** (Windows 11 or Mac): on Windows, **Data → From Text/CSV**, choose the file, then **Transform Data**. Select each code column and set **Data Type → Text** (choose **Replace current**), then **Close & Load**. On a Mac, the import is under **Data → Get Data**. Excel’s **Automatic Data Conversion** options (Lesson 6) also apply when you open CSV files.",
                 "**Excel for the web with a free account** may not offer an import with column types. Use Google Sheets or LibreOffice Calc for this.",
                 "**Numbers:** open the CSV with **File → Open**, then check the code columns right away. If zeros are already gone, reformatting won’t bring them back; you would need to fix the source or retype them."
@@ -3047,7 +3047,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             {t:"Bold headers and colored cells", b:1, why:"A CSV is plain text, so it has no formatting."},
             {t:"A name containing a comma, such as “Okafor, Ada”", b:0,
-              why:"Kept: the app wraps the value in double quotes so the comma stays inside one cell."
+              why:"It is kept, because the app wraps the value in double quotes so the comma stays inside one cell."
             },
             {t:"The chart", b:1, why:"Charts are objects in the workbook, not cell values, so they aren’t part of a CSV."}
           ]
@@ -3089,19 +3089,19 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           mono:true,
           parts:[
             "Name: ",
-            {t:"JosÃ© Ruiz", flag:true, why:"Mojibake: UTF-8 bytes for é read with the wrong encoding. Re-import the file as UTF-8."},
+            {t:"JosÃ© Ruiz", flag:true, why:"The UTF-8 bytes for é were read with the wrong encoding. Re-import the file as UTF-8."},
             "\nPostal code: ",
             {t:"2134", flag:true,
               why:"The original was 02134; the leading zero was dropped when the column was guessed to be numbers. Import the column as Text."
             },
             "\nTown: ",
-            {t:"Osaka", flag:false, why:"Fine: plain text, unchanged."},
+            {t:"Osaka", flag:false, why:"This is fine: it is plain text and unchanged."},
             "\nGene: ",
             {t:"2-Sep", flag:true, why:"This was SEPT2, turned into a date by type guessing: the same problem that affected published research."},
             "\nAmount: ",
-            {t:"40.5", flag:false, why:"Fine: 40.50 and 40.5 are the same number; only the display differs."},
+            {t:"40.5", flag:false, why:"This is fine: 40.50 and 40.5 are the same number; only the display differs."},
             "\nName: ",
-            {t:"Ana Souza", flag:false, why:"Fine: no special letters, nothing to garble."}
+            {t:"Ana Souza", flag:false, why:"This is fine: there are no special letters to garble."}
           ]
         },
         {id:"t1u9-l5-x6", after:3, type:"order",
@@ -3250,9 +3250,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     {id:"t1u9-cp04", lesson:"t1u9-l6", level:2,
       q:"B2 holds the order date `2026-05-28` and C2 holds the delivery date `2026-06-04`. D2 contains `=C2-B2` and is formatted as a Number. What does D2 show?",
       options:[
-        {t:"6", why:"Count again: May has 31 days, so 28 May to 31 May is 3 days, plus 4 days into June."},
+        {t:"6", why:"Count again: May has 31 days, so May 28 to May 31 is 3 days, plus 4 days into June."},
         {t:"7", ok:true, why:"Dates are stored as day numbers, so subtracting gives the days between: 3 days to the end of May plus 4 in June = 7."},
-        {t:"-7", why:"The later date minus the earlier date gives a positive number. It would be −7 only the other way round."},
+        {t:"-7", why:"The later date minus the earlier date gives a positive number. It would be −7 only the other way around."},
         {t:"An error, because dates can’t be subtracted", why:"Dates are numbers in disguise (date serial numbers), so subtraction works."}
       ]
     },
@@ -3462,15 +3462,15 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           }
         ],
         builder:[
-          "**Dates.** In Excel’s 1900 date system, Microsoft’s example is that 5 July 2011 is stored as 40729. Google Sheets counts days since 30 December 1899, and LibreOffice Calc uses that starting day by default, so modern dates get the same numbers. Times are fractions of a day (noon = 0.5). Numbers keeps dates as a separate date-and-time type. Type dates as year-month-day (`2026-04-03`) to avoid day/month confusion between locales.",
+          "**Dates.** In Excel’s 1900 date system, Microsoft’s example is that July 5, 2011, is stored as 40729. Google Sheets counts days since December 30, 1899, and LibreOffice Calc uses that starting day by default, so modern dates get the same numbers. Times are fractions of a day (noon = 0.5). Numbers keeps dates as a separate date-and-time type. Type dates as year-month-day (`2026-04-03`) to avoid mixing up day and month between locales.",
           "**Formats.** Excel: Home → Number Format (or [[kbd:Ctrl]] + [[kbd:1]]). Google Sheets: Format → Number. LibreOffice Calc: Format → Cells → Numbers. Numbers: Format sidebar → Cell → Data Format. Because formats only change the display, a column can look as if it adds up wrongly (1.3 + 1.3 showing 2.5, because the values are 1.26).",
           "**Numbers stored as text.** Signs: left alignment, a green triangle in desktop Excel (choose **Convert to Number**), or black instead of blue under LibreOffice’s **View → Value Highlighting**. SUM and AVERAGE skip them, so totals come out too small. Fix by converting, retyping, or `=VALUE(cell)`.",
           "**Codes.** Format as Text before typing (Excel: Text; Google Sheets: Plain text; LibreOffice: Text; Numbers: Text), or type `'02134`. Microsoft’s help notes Excel’s 15-digit precision: digits past the 15th become zeros, so 16-digit card or account numbers must be text."
         ],
         pro:[
-          "**Automatic data conversion in Excel.** Excel for Microsoft 365 and Excel 2024 (Windows: File → Options → Data; Mac: Excel → Preferences → Edit) let you switch off four conversions: removing leading zeros from numeric text, keeping only the first 15 digits of long numbers and showing them in scientific notation, converting digits around an E to scientific notation (123E5 → 1.23E+07), and converting letters-plus-digits to dates (JAN1 → 1 January). Microsoft notes they apply when you add data to a workbook, such as by opening a .csv file, but don’t directly affect data imported with Power Query, which has its own column types.",
+          "**Automatic data conversion in Excel.** Excel for Microsoft 365 and Excel 2024 (Windows: File → Options → Data; Mac: Excel → Preferences → Edit) let you switch off four conversions: removing leading zeros from numeric text, keeping only the first 15 digits of long numbers and showing them in scientific notation, converting digits around an E to scientific notation (123E5 → 1.23E+07), and converting letters-plus-digits to dates (JAN1 → January 1). Microsoft notes they apply when you add data to a workbook, such as by opening a .csv file, but don’t directly affect data imported with Power Query, which has its own column types.",
           "**The gene-name case.** Ziemann, Eren and El-Osta (2016) found that about one-fifth of genomics papers with supplementary Excel gene lists contained conversion errors. Abeysooriya and colleagues (2021) scanned PubMed Central supplements from 2014–2020 and found errors in about 31% of articles with Excel gene lists (3,436 of 11,117), including dates appearing as five-digit serial numbers. The HUGO Gene Nomenclature Committee changed the affected symbols (SEPT# to SEPTIN#, MARCH# to MARCHF#, DEC1 to DELEC1).",
-          "**Date edge cases.** Older Excel for Mac versions defaulted to a 1904 date system; the two systems differ by 1,462 days, so dates copied between workbooks using different systems shift by about four years (File → Options → Advanced → “Use 1904 date system”). Excel also treats 1900 as a leap year, for compatibility with an older program, so serial numbers before 1 March 1900 differ from Google Sheets and LibreOffice.",
+          "**Date edge cases.** Older Excel for Mac versions defaulted to a 1904 date system; the two systems differ by 1,462 days, so dates copied between workbooks using different systems shift by about four years (File → Options → Advanced → “Use 1904 date system”). Excel also treats 1900 as a leap year, for compatibility with an older program, so serial numbers before March 1, 1900, differ from Google Sheets and LibreOffice.",
           "**Floating point.** Spreadsheets store numbers in binary, so some decimals can’t be stored exactly. A calculation that should give exactly 0 can sometimes give a tiny number such as −2.78E-17 instead. Apps automatically tidy some of these cases (LibreOffice Calc returns 0 for `=0.1+0.2-0.3`), but not all, so ROUND before comparing values that should be equal.",
           {
             tip:"For data that must survive exactly (identifiers, codes, lab results), keep an untouched copy of the original file and record every cleaning step."
@@ -3609,7 +3609,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ["AVERAGE", "the mean (total ÷ how many numbers)"],
               ["COUNT", "how many cells hold numbers"],
               ["COUNTA", "how many cells aren’t empty"],
-              ["MIN / MAX", "the smallest / largest number"],
+              ["MIN and MAX", "the smallest and the largest number"],
               ["ROUND", "a number rounded to the decimals you choose"]
             ]
           },
@@ -3669,10 +3669,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "Syntax: `IF(logical_test, value_if_true, value_if_false)`. The results can be text, numbers, other cells or formulas.",
           {
             list:[
-              '`=IF(B2>=50, "Pass", "Retake")` text results',
-              "`=IF(B2>=50, B2*0.1, 0)` a 10% bonus from 50 upwards, else nothing",
+              '`=IF(B2>=50, "Pass", "Retake")` gives text results',
+              "`=IF(B2>=50, B2*0.1, 0)` gives a 10% bonus from 50 upwards, and otherwise 0",
               '`=IF(D2="", "Missing", "OK")` checks for an empty cell',
-              '`=IF(AND(B2>=50, C2="Yes"), "Eligible", "No")` two conditions at once (OR is similar)'
+              '`=IF(AND(B2>=50, C2="Yes"), "Eligible", "No")` tests two conditions at once (OR works in a similar way)'
             ]
           },
           "**Common mistakes:** text without quotes (`Pass` gives #NAME?); typographic quotes “ ” pasted from a document instead of straight ones; comparing a number stored as text (the test may be FALSE unexpectedly); and the wrong boundary sign.",
@@ -3742,7 +3742,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         pro:[
           '**Wildcards.** In Excel and Google Sheets, `*` stands for any characters and `?` for one character in text criteria; `~*` means a literal asterisk. LibreOffice Calc supports wildcards (or, alternatively, regular expressions) depending on a setting in Tools → Options → LibreOffice Calc → Calculate. Apple’s help lists COUNTIF, SUMIF, COUNTIFS, SUMIFS and AVERAGEIF among the Numbers functions that accept wildcards in conditions, for example `=COUNTIF(B,"a*")`.',
           "**Ranges must line up.** In SUMIF and SUMIFS the check range and sum range should be the same size and shape. Mismatched ranges can give wrong totals without any error in some apps, so write them with the same rows.",
-          '**Dates in criteria.** Join a comparison to a date cell rather than typing a date in text: `">="&E1` where E1 holds a real date. Typed dates in criteria are read using the locale, with the usual day/month risk.',
+          '**Dates in criteria.** Join a comparison to a date cell rather than typing a date in text: `">="&E1` where E1 holds a real date. Typed dates in criteria are read using the locale, with the usual risk of mixing up day and month.',
           '**Numbers stored as text** don’t match numeric criteria such as `">100"`, and a code stored as a number won’t match the same code stored as text in another table. Clean the types first ({{cell-data-types}}).',
           "**When to move on.** If you find yourself writing many SUMIFS for a summary grid (each category by each month), a {{pivot-tables|pivot table}} does the same job in a few clicks and updates when refreshed.",
           {tip:"Check a SUMIF with a filter: filter the table to the same condition and compare with the status-bar sum of the visible cells."}
@@ -3902,7 +3902,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               ["Untidy", "Tidy"],
               ["Months as columns (June, July, August)", "A Month column and a value column"],
               ["“2 kg tomatoes” in one cell", "Kg = 2, Crop = Tomatoes"],
-              ["Yellow fill means paid", "Paid = Yes / No"],
+              ["Yellow fill means paid", "Paid = Yes or No"],
               ["Units in cells (“5 kg”)", "Unit in the header: Kg"],
               ["Blank rows between groups", "A Group column"],
               ["Totals between the records", "Totals elsewhere, or a table’s total row"]
@@ -3915,7 +3915,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         pro:[
           "**Why merged cells hurt.** Apple’s Numbers help states that rows with merged cells can’t be sorted, and filtering may be unavailable until cells are unmerged; Excel refuses to sort ranges with differently sized merged cells. Use Center Across Selection in Excel, or simply left-align a title.",
           "**Wide versus long.** “Long” (tidy) layout suits analysis; “wide” layout (one column per month) suits reading and some charts. Pivot tables turn long data into wide summaries on demand, so store long and present wide.",
-          "**A data dictionary.** On a separate sheet, list each column: name, meaning, unit, allowed values, and how missing values are recorded. It costs ten minutes and saves hours for the next person (often you).",
+          "**A data dictionary.** On a separate sheet, list each column: name, meaning, unit, allowed values, and how missing values are recorded. It takes little effort and saves a lot of work for the next person (often you).",
           "**Keep raw data raw.** Store the original import untouched; do cleaning in a copy or with formulas in new columns, and note each step. If a mistake is found later, you can redo the cleaning instead of guessing what changed.",
           "**Identifiers.** Give each record a unique ID that never changes. It lets you restore the original order, join tables reliably with lookups, and spot duplicates (COUNTIF(ID column, ID) > 1).",
           "Tidy spreadsheets move easily into statistics and data tools later, which is one reason research data guidance (for example from data-skills training programs such as the Carpentries) teaches these habits first."
@@ -3971,7 +3971,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         ],
         pro:[
           "**Shared files.** In Google Sheets an ordinary filter changes what every collaborator sees; filter views (Data → Create filter view) are personal and can be saved and named.",
-          "**Multi-level and custom sorts.** Sort by more than one column (Team, then Surname), or by a custom order (Mon, Tue, Wed rather than alphabetical). Dates sort correctly only if they’re real dates; text dates sort alphabetically (“10 Jan” before “2 Jan”).",
+          "**Multi-level and custom sorts.** Sort by more than one column (Team, then Last name), or by a custom order (Mon, Tue, Wed rather than alphabetical). Dates sort correctly only if they’re real dates; text dates sort alphabetically (“10 Jan” before “2 Jan”).",
           "**Validation is a seatbelt.** It checks new typing, not existing values; in some apps pasted values can bypass it. Excel can circle invalid data already present (Data → Data Validation → Circle Invalid Data on desktop). For a Google Sheets dropdown, Advanced options set whether an entry that isn’t on the list is rejected or only gets a warning.",
           "**Tables (Excel and Google Sheets).** A formal table extends formulas and formatting to new rows, keeps a header with filter buttons, and can be referred to by name in formulas. Google Sheets tables also give each column a type (Number, Text, Date, Dropdown, Checkbox and others) and flag entries that don’t match.",
           "**Merged cells and hidden rows.** Numbers can’t sort rows with merged cells, and Apple notes that hidden rows are still sorted with the rest. In every app, check for hidden rows and columns before trusting a sort or a copy.",
@@ -4059,12 +4059,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           },
           "Then check three things: the value axis of a bar chart starts at **zero**, the title says what the chart shows, and the axes have labels with units.",
           {key:"A chart is an answer to a question. Start with the question."},
-          "Two examples: Priya wants to know which of her five cakes sells best, so a bar chart sorted from best to worst seller. Kenji wants to see whether his electricity use is rising through the year, so a line chart with months along the bottom.",
+          "Two examples: Priya wants to know which of her five cakes sells best, so she needs a bar chart sorted from best to worst seller. Kenji wants to see whether his electricity use is rising through the year, so he needs a line chart with months along the bottom.",
           {warn:"An axis that starts above zero can make 52 look twice the size of 48 in a bar chart. Check where the axis starts."}
         ],
         builder:[
           "**Axes.** The UK Office for National Statistics’ guidance says bar chart axes should always start at zero, because we compare bars by length; line and scatter charts may crop the axis if needed. A bar chart with an axis starting at 45 makes 52 versus 48 look like more than double (7 versus 3 units above the axis), when 52 is only about 8% bigger than 48. Unit 6 covers this and other tricks in {{misleading-numbers}}.",
-          "**Making a chart.** Select the data with its header row, then: Excel, Insert → a chart type (desktop: Recommended Charts); Google Sheets, Insert → Chart, then the Chart editor’s Setup and Customize tabs; LibreOffice Calc, Insert → Chart; Numbers, the Chart button in the toolbar. Check the app put the categories and series the right way round, and switch rows and columns if not.",
+          "**Making a chart.** Select the data with its header row, then: Excel, Insert → a chart type (desktop: Recommended Charts); Google Sheets, Insert → Chart, then the Chart editor’s Setup and Customize tabs; LibreOffice Calc, Insert → Chart; Numbers, the Chart button in the toolbar. Check the app put the categories and series the right way around, and switch rows and columns if not.",
           "**Labels.** A specific title, axis titles with units, direct labels instead of a legend where possible, a note of the source and date, and colors that aren’t the only way to tell series apart.",
           "**Avoid** 3D effects (OpenStax Section 11.5 notes they make charts harder to read), pie charts with many slices, and two different value axes on one chart unless you label them very clearly."
         ],
@@ -4108,7 +4108,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "**Importing.** Desktop Excel (Windows or Mac): Data → From Text/CSV on Windows, or Data → Get Data on a Mac, then Transform Data and set code columns to Text. Excel for the web with a free account may not offer an import with column types, so use Google Sheets or LibreOffice Calc. Google Sheets: File → Import, choosing the separator (or Detect automatically) and the import location, and unchecking the conversion of text to numbers and dates. LibreOffice Calc: the Text Import dialog, with character set, separator, a column type per column (Text keeps leading zeros) and the Detect special numbers option.",
           "**Encoding.** UTF-8 can store every script. A UTF-8 file read with an older encoding shows “JosÃ©” for “José”; re-import choosing UTF-8.",
           "**Separators.** Where the decimal mark is a comma, many programs write CSVs with semicolons. Import dialogs let you pick the separator.",
-          "**Dates in CSVs** are just text, written in whatever format the exporting app used. The importing app has to guess the day/month order, so exporting dates as year-month-day (ISO 8601, such as 2026-11-05) avoids the guess."
+          "**Dates in CSVs** are just text, written in whatever format the exporting app used. The importing app has to guess the order of day and month, so exporting dates as year-month-day (ISO 8601, such as 2026-11-05) avoids the guess."
         ],
         pro:[
           '**Quoting rules.** Values containing the separator, a double quote or a line break are wrapped in double quotes, and a quote inside a value is doubled: `"Mei ""Mimi"" Lin"`. Apps write this correctly; hand-edited CSVs often break it, shifting columns.',
@@ -4196,7 +4196,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       codex:"cell-data-types"
     },
     {id:"date-serial", term:"Date serial number",
-      def:"The number a spreadsheet stores for a date: a count of days from a starting day. In Excel’s usual system, 5 July 2011 is 40729.",
+      def:"The number a spreadsheet stores for a date: a count of days from a starting day. In Excel’s usual system, July 5, 2011, is 40729.",
       codex:"cell-data-types"
     },
     {id:"leading-zero", term:"Leading zero",
@@ -4321,7 +4321,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {t:"The number of hours someone worked", why:"Hours are a quantity you’ll add or average, so a number is right."},
         {t:"A price of 4.50", why:"Prices are added and multiplied; store them as numbers with a currency format if you like."},
-        {t:"A temperature reading of 21.5", why:"A measurement you might average or chart: a number."}
+        {t:"A temperature reading of 21.5", why:"It is a measurement you might average or chart, so it is a number."}
       ]
     },
     {id:"t1u9-q05", lesson:"t1u9-l6", level:2,
@@ -4330,7 +4330,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {t:"That value is stored as text, so SUM will skip it", ok:true,
           why:"By default text aligns left and numbers right. SUM and AVERAGE skip a number stored as text, a common cause of totals that are too small."
         },
-        {t:"That value is negative", why:"Negative numbers still align right; they show a minus sign or brackets."},
+        {t:"That value is negative", why:"Negative numbers still align right; they show a minus sign or parentheses."},
         {t:"That value is the largest or smallest number in the column", why:"Alignment doesn’t depend on size."},
         {t:"Nothing: alignment is random", why:"Default alignment follows the type of value, which is why it’s a useful clue."}
       ]
@@ -4473,7 +4473,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {t:"COUNT counts numbers; COUNTA counts all non-empty cells", ok:true,
           why:"COUNTA includes text, so a column with words in it gives a bigger COUNTA than COUNT."
         },
-        {t:"COUNT counts all the cells; COUNTA counts only the numbers", why:"It’s the other way round: the A is for “all non-empty”."},
+        {t:"COUNT counts all the cells; COUNTA counts only the numbers", why:"It’s the other way around: the A is for “all non-empty”."},
         {t:"COUNTA adds the values; COUNT counts them", why:"Neither adds; SUM adds."},
         {t:"There’s no difference; COUNTA is the old name", why:"They give different results whenever cells hold text."}
       ]
@@ -4615,7 +4615,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"He should check the “has header row” option (My data has headers, Data has header row, Range contains column labels) so the header stays on top."
         },
         {t:"The header row was too long", why:"Length doesn’t matter; the app needs to know it’s a header."},
-        {t:"Sorting always moves headers", why:"Only when the app thinks they’re data."},
+        {t:"Sorting always moves headers", why:"It does only when the app thinks they’re data."},
         {t:"He should have merged the header cells", why:"Merging causes sorting problems rather than solving them."}
       ]
     },
@@ -4624,7 +4624,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {
           t:"Columns Plot, Month, Crop, Kg, with one row for each plot-month-crop weighing",
           ok:true,
-          why:"One record per row, one variable per column, one value per cell."
+          why:"It has one record per row, one variable per column and one value per cell."
         },
         {
           t:"One row per plot, with columns June, July and August containing “2 kg tomatoes”",
@@ -4703,7 +4703,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"CSV holds a single table of values. Excel’s help says each CSV format saves only the active sheet."
         },
         {t:"Everything, including colors and charts", why:"CSV is plain text, so it has no formatting or charts."},
-        {t:"Only the formulas, not their results", why:"It’s the other way round: results are saved, formulas are not."}
+        {t:"Only the formulas, not their results", why:"It’s the other way around: results are saved, formulas are not."}
       ]
     },
     {id:"t1u9-q42", lesson:"t1u9-l14", level:2, q:"Why does “José” sometimes appear as “JosÃ©” after a CSV is opened?",
@@ -4720,7 +4720,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       q:"Kenji receives a CSV of customer postal codes, several starting with 0. What’s the safest way to bring it into his spreadsheet?",
       options:[
         {t:"Import it and set the postal code column to Text", ok:true,
-          why:"For example with Data → From Text/CSV or a Text Import dialog. Importing lets him choose column types, so leading zeros are kept. Double-clicking lets the app guess and drop them."
+          why:"He can use Data → From Text/CSV or a Text Import dialog, for example. Importing lets him choose column types, so leading zeros are kept. Double-clicking lets the app guess and drop them."
         },
         {t:"Double-click it, then format the column as Text", why:"By then the zeros are already gone; formatting afterwards can’t restore them."},
         {t:"Open and save it a few times so the app learns the format",
@@ -4869,11 +4869,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ]
     },
     {id:"t1u9-q59", lesson:"t1u9-l6", level:2,
-      q:"A club shares one sheet with members in several countries. Which way of typing dates avoids day/month confusion?",
+      q:"A club shares one sheet with members in several countries. Which way of typing dates avoids mixing up day and month?",
       options:[
         {t:"Year-month-day, such as 2026-04-03", ok:true, why:"Year-month-day has only one reading, and the major apps recognize it as a date."},
-        {t:"Day/month, such as 03/04", why:"In the United States, 03/04 means March 4; in most other countries, 3 April."},
-        {t:"Month/day, such as 04/03", why:"This is just as ambiguous: readers elsewhere would read it as 4 March."},
+        {t:"Day then month, such as 03/04", why:"In the United States, 03/04 means March 4; in most other countries, 3 April."},
+        {t:"Month then day, such as 04/03", why:"This is just as ambiguous: readers elsewhere would read it as 4 March."},
         {t:"Typing every date as text", why:"Text dates can’t be sorted by date or subtracted, and readers still disagree about the order."}
       ]
     },
@@ -4930,7 +4930,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {t:"IF doesn’t work on phones", why:"IF works the same way in phone apps. The quote marks are the problem."},
         {t:"The words Pass and Retake are too long", why:"Text results can be long. The curly quotes are what the app can’t read."},
-        {t:"`>=` must be written as ≥", why:"It is the other way round: formulas need `>=`, not ≥."}
+        {t:"`>=` must be written as ≥", why:"It is the other way around: formulas need `>=`, not ≥."}
       ]
     },
     {id:"t1u9-q66", lesson:"t1u9-l9", level:2,
@@ -5036,8 +5036,8 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       options:[
         {t:"`=B2*C2`", ok:true, why:"The * sign can’t multiply text, so the result is #VALUE!."},
         {t:"`=SUM(B2:C2)`", why:"SUM skips text in a range, so it adds the numbers and shows no error."},
-        {t:"`=COUNTA(B2:C2)`", why:"COUNTA counts non-empty cells, text included. No error."},
-        {t:"`=COUNT(B2:C2)`", why:"COUNT counts the numbers and ignores the text. No error."}
+        {t:"`=COUNTA(B2:C2)`", why:"COUNTA counts non-empty cells, text included, so there is no error."},
+        {t:"`=COUNT(B2:C2)`", why:"COUNT counts the numbers and ignores the text, so there is no error."}
       ]
     },
     {id:"t1u9-q77", lesson:"t1u9-l12", level:3,
@@ -5127,7 +5127,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"The sponsor doesn’t need phone numbers. Removing them from a copy keeps them private."
         },
         {t:"Share it as it is, because the sponsor is trusted", why:"Trust doesn’t make it necessary. Share only the data the other person needs."},
-        {t:"Hide the phone column and share the live sheet with Editor access", why:"An editor can unhide the column in seconds."},
+        {t:"Hide the phone column and share the live sheet with Editor access", why:"An editor can easily unhide the column."},
         {t:"Color the phone numbers white so they can’t be seen",
           why:"The numbers are still in the cells, and anyone can select them or change the color."
         }

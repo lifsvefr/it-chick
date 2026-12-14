@@ -71,12 +71,12 @@ ICA.addUnit({
     ]},
     {h:"Hedging: claims as strong as the evidence", body:[
       "[[hedging|Hedging]] means using careful language so that a claim is no stronger than the evidence allows. The University of Manchester’s free *Academic Phrasebank* explains it as avoiding absolute certainty where some uncertainty is possible, and avoiding over-generalization. It notes that hedges are especially common in discussion sections, where writers explain what their findings might mean.",
-      "Hedging tools include four kinds of words. **Modal verbs** (may, might, could). **Adverbs** (probably, possibly, often, generally). **Quantifiers** (many, most, some). **Tentative phrases** (“there is some evidence to suggest that…”, “one possible explanation is…”).",
+      "Hedging tools include four kinds of words: **modal verbs** (may, might, could), **adverbs** (probably, possibly, often, generally), **quantifiers** (many, most, some) and **tentative phrases** (“there is some evidence to suggest that…”, “one possible explanation is…”).",
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="18" text-anchor="middle">Stronger claim (needs stronger evidence)</text><rect class="d-rose" x="10" y="30" width="320" height="46" rx="6" stroke-width="2"/><text x="20" y="50">X proves Y</text><text class="s" x="20" y="68">rarely justified outside math and logic</text><rect class="d-gold" x="10" y="86" width="320" height="46" rx="6" stroke-width="2"/><text x="20" y="106">X shows / demonstrates Y</text><text class="s" x="20" y="124">strong, consistent, well-designed evidence</text><rect class="d-sage" x="10" y="142" width="320" height="46" rx="6" stroke-width="2"/><text x="20" y="162">X suggests / indicates Y</text><text class="s" x="20" y="180">good evidence with some limits</text><rect class="d-lup" x="10" y="198" width="320" height="46" rx="6" stroke-width="2"/><text x="20" y="218">X may contribute to Y</text><text class="s" x="20" y="236">early, small or indirect evidence</text><rect class="d-panel" x="10" y="254" width="320" height="46" rx="6" stroke-width="2"/><text x="20" y="274">One possible explanation is…</text><text class="s" x="20" y="292">a reasoned guess, clearly flagged</text><text x="170" y="322" text-anchor="middle">Weaker claim (fits weaker evidence)</text></svg>', alt:"A vertical scale of five claim strengths from strongest at the top to weakest at the bottom: X proves Y, rarely justified outside math and logic; X shows or demonstrates Y, strong consistent well-designed evidence; X suggests or indicates Y, good evidence with some limits; X may contribute to Y, early, small or indirect evidence; One possible explanation is, a reasoned guess clearly flagged.", cap:"Choose the verb that matches your evidence. These pairings are guides, not fixed rules."},
       {table:[
         ["Before","After"],
         ["This study proves that the app improves reading.","In this study, children who used the app made larger reading gains than the comparison group, which suggests it may help."],
-        ["Teachers dislike online marking.","Most of the 18 teachers we interviewed preferred paper marking for essays."],
+        ["Teachers dislike online grading.","Most of the 18 teachers we interviewed preferred grading essays on paper."],
         ["It might possibly be the case that rainfall could perhaps affect yields.","Lower rainfall was associated with lower yields in all three seasons."]
       ]},
       "The last row shows the opposite problem: **over-hedging**. Stacking “might possibly… could perhaps” makes a writer sound unsure even when the evidence is solid. Hedge once, in the right place, and say plainly what you did find.",
@@ -86,7 +86,7 @@ ICA.addUnit({
       "[[academic-register|Register]] is the level of formality and the kind of language that suits a situation. Academic register is generally formal, precise and impersonal in tone, but it doesn’t have to be stiff. Conventions differ by field, journal and language, so read a few recent papers in your target venue and notice what they do.",
       {list:[
         "**First person.** Many fields now accept “I” or “we” for what the authors did (APA Style, for example, recommends it for describing your own work). Others prefer impersonal forms. Check your style guide.",
-        "**Contractions and slang.** Usually avoided in formal papers (“do not” rather than “don’t”), though less formal genres such as blogs may use them.",
+        "**Contractions and slang.** These are usually avoided in formal papers (“do not” rather than “don’t”), though less formal genres such as blogs may use them.",
         "**Technical terms.** Use them when they are more precise, and define each one the first time. Don’t use jargon to sound clever.",
         "**Respectful language.** Describe people the way current style guides recommend, and be specific (“adults aged 65 and over” rather than “the elderly”)."
       ]},
@@ -103,7 +103,7 @@ ICA.addUnit({
     ]},
     {h:"Writing in a second language, and tools that help", body:[
       "A great deal of research is written by people using a second or third language, most often English. Writing well in an additional language is a skill you build, not a test you pass or fail. Many scholars also publish in Spanish, Portuguese, French, Chinese and other languages, and research written in those languages is real scholarship too.",
-      "Useful, free help:",
+      "Here is some useful, free help:",
       {list:[
         "The **[Academic Phrasebank](https://www.phrasebank.manchester.ac.uk/)** from the University of Manchester, created by John Morley. It organizes phrases in two ways. One is by section of a paper: introducing work, referring to sources, describing methods, reporting results, discussing findings, writing conclusions. The other is by job: being cautious, being critical, comparing, defining, giving examples, signaling transition. Its homepage says it was designed mainly for writers whose first language is not English. It also says that native speakers use it too.",
         "**Reading in your field** with a notebook: collect the phrases that good papers use to introduce a gap, report a result or admit a limitation.",
@@ -136,13 +136,13 @@ ICA.addUnit({
       ["Taken together,","Summing up","It signals a summary of several points."]
     ]},
     {id:"t4u10-l1-x4", type:"spot", q:"Ana is checking her draft abstract for **overclaiming**. Tap every phrase that claims more than the study could show.", ask:"overclaims", parts:[
-      "We surveyed ",{t:"112 first-year students at one university", flag:false, why:"This is a plain description of the sample. Being specific is good practice, not an overclaim."}," about study habits. Students who used spaced practice ",{t:"reported higher exam confidence", flag:false, why:"This accurately describes what a survey measures: what students reported."},". This ",{t:"proves", flag:true, why:"A one-off survey at one university can show an association, not proof. “Suggests” or “is consistent with” fits the evidence."}," that spaced practice ",{t:"causes better grades in all students", flag:true, why:"Two overclaims: a survey of confidence can’t show cause, and it didn’t measure grades at all. “All students” also generalizes far beyond one university."},". ",{t:"These findings may not apply to other institutions", flag:false, why:"This is an honest limitation: an appropriate hedge."},", and ",{t:"universities must immediately redesign every course", flag:true, why:"A sweeping recommendation that the data can’t support. A cautious version: “universities could consider testing spaced practice in their own courses.”"},"."
+      "We surveyed ",{t:"112 first-year students at one university", flag:false, why:"This is a plain description of the sample. Being specific is good practice, not an overclaim."}," about study habits. Students who used spaced practice ",{t:"reported higher exam confidence", flag:false, why:"This accurately describes what a survey measures: what students reported."},". This ",{t:"proves", flag:true, why:"A one-off survey at one university can show an association, not proof. “Suggests” or “is consistent with” fits the evidence."}," that spaced practice ",{t:"causes better grades in all students", flag:true, why:"Two overclaims: a survey of confidence can’t show cause, and it didn’t measure grades at all. “All students” also generalizes far beyond one university."},". ",{t:"These findings may not apply to other institutions", flag:false, why:"This is an honest limitation: an appropriate hedge."},", and ",{t:"universities must immediately redesign every course", flag:true, why:"This is a sweeping recommendation that the data can’t support. A cautious version: “universities could consider testing spaced practice in their own courses.”"},"."
     ]},
     {id:"t4u10-l1-x5", type:"sort", q:"Sort each sentence: is the strength of the claim about right, overclaimed or over-hedged?", buckets:["About right","Overclaimed","Over-hedged"], items:[
       {t:"In our sample, tutoring was associated with higher attendance.", b:0, why:"It reports what was found, in the sample where it was found, without claiming cause."},
       {t:"Tutoring eliminates absenteeism.", b:1, why:"“Eliminates” is absolute, and no single study could show that for everyone."},
-      {t:"It could perhaps possibly be the case that tutoring might help.", b:2, why:"Four hedges in one sentence. One well-placed hedge (“tutoring may help”) says the same thing more clearly."},
-      {t:"These results suggest that tutoring may improve attendance, although the study was not randomized.", b:0, why:"A reasonable hedge plus an honest limitation: the strength matches the design."},
+      {t:"It could perhaps possibly be the case that tutoring might help.", b:2, why:"It has four hedges in one sentence. One well-placed hedge (“tutoring may help”) says the same thing more clearly."},
+      {t:"These results suggest that tutoring may improve attendance, although the study was not randomized.", b:0, why:"It uses a reasonable hedge and adds an honest limitation: the strength matches the design."},
       {t:"Everyone agrees that tutoring is the best intervention.", b:1, why:"“Everyone agrees” and “the best” are over-generalizations. They need evidence that most papers can’t give."},
       {t:"Attendance was maybe somewhat slightly higher, possibly.", b:2, why:"If the data show a difference, report it with its size; piling up vague words hides the finding."}
     ]},
@@ -200,7 +200,7 @@ ICA.addUnit({
       {list:[
         "**Start where it’s easiest.** In an empirical paper, many people draft the methods and results first, because they describe what was done and found, then write the introduction and discussion around them.",
         "**Leave markers instead of stopping.** Type [CITE], [CHECK NUMBER] or [EXAMPLE?] and keep going. Searching for a reference mid-sentence breaks your flow; your markers are easy to find later.",
-        "**Write in short, regular sessions** if you can. Many writers find that 30 to 60 focused minutes on most days beats waiting for a free week that never comes. Find what works for you; there’s no single right rhythm.",
+        "**Write in short, regular sessions** if you can. Many writers find that a short, focused session on most days beats waiting for a free week that never comes. Find what works for you; there’s no single right rhythm.",
         "**Keep a ‘cuttings’ file.** Paste removed paragraphs there instead of deleting them. It makes cutting much less painful."
       ]},
       "Save versions as you go. Name files with the date in year-month-day form ([[iso-8601]]), such as `report-draft-2026-03-14.docx`, or rely on your app’s [[version-history]]. Then a bold revision is never a risk.",
@@ -215,11 +215,11 @@ ICA.addUnit({
         "Ask: does each point support the thesis? Is the order logical? Are any points repeated? Is anything missing? Does any paragraph hold two points?"
       ]},
       {table:[
-        ["¶","Main point (from the draft)","What the reverse outline shows"],
+        ["Paragraph","Main point (from the draft)","What the reverse outline shows"],
         ["1","Hand pumps often break within a few years","Fine: background"],
         ["2","Committees with budgets fixed pumps faster","Fine: first main point"],
         ["3","Local mechanics were trained; also, rainy seasons affect roads","Two points: split it"],
-        ["4","Committees with budgets fixed pumps faster (again)","Repeats ¶2: merge"],
+        ["4","Committees with budgets fixed pumps faster (again)","Repeats paragraph 2: merge them"],
         ["5","History of the funding agency","Off the thesis: cut or move"],
         ["—","(no paragraph on limits)","Gap: add the limitations"]
       ]},
@@ -254,7 +254,7 @@ ICA.addUnit({
         ["Proofread","Is it correct?","Spelling, numbers, figure labels, every citation matches the reference list"]
       ]},
       "Section 12.5 of the OpenStax *Writing Guide* describes revision as rethinking on a large scale. It often means cutting, moving and rewriting a lot. So revision can feel uncomfortable. It is meant to change things.",
-      "Practical tricks for later passes:",
+      "Here are some practical tricks for the later passes:",
       {list:[
         "**Read aloud**, or use your device’s read-aloud feature. Your ear catches clumsy sentences and missing words your eye skips.",
         "**Change the view**: print it, change the font, or read on a phone. Familiar text looks new.",
@@ -274,19 +274,19 @@ ICA.addUnit({
     ]},
     {id:"t4u10-l2-x2", type:"sort", q:"Sort these feedback comments: is each a **global** concern (argument, structure, evidence) or a **local** one (sentences, grammar, format)?", buckets:["Global","Local"], items:[
       {t:"I can’t tell what your main argument is.", b:0, why:"The thesis is the core of the whole piece: a global concern."},
-      {t:"Section 3 seems to belong before Section 2.", b:0, why:"Order of sections is structure: global."},
-      {t:"There’s a comma splice in paragraph 4.", b:1, why:"A sentence-level grammar issue: local."},
+      {t:"Section 3 seems to belong before Section 2.", b:0, why:"The order of sections is structure, so it is global."},
+      {t:"There’s a comma splice in paragraph 4.", b:1, why:"This is a sentence-level grammar issue, so it is local."},
       {t:"Your claim about costs has no evidence.", b:0, why:"Missing evidence weakens the argument itself: global."},
-      {t:"“Data” is used as singular and plural inconsistently.", b:1, why:"Word-level consistency: local."},
-      {t:"The reference list uses two different date formats.", b:1, why:"Formatting of references: local, fixed during proofreading."}
+      {t:"“Data” is used as singular and plural inconsistently.", b:1, why:"This is word-level consistency, so it is local."},
+      {t:"The reference list uses two different date formats.", b:1, why:"Reference formatting is local, and it is fixed during proofreading."}
     ]},
     {id:"t4u10-l2-x3", type:"spot", q:"Here is Mei’s reverse outline of an essay whose thesis is “Free bus passes increased older residents’ attendance at community centers.” Tap the paragraphs that show a **problem**.", ask:"shows a problem", parts:[
-      {t:"¶1 Older residents can feel isolated without transport.", flag:false, why:"Background that sets up the thesis. Fine."},"\n",
-      {t:"¶2 Center attendance by over-65s rose after passes began.", flag:false, why:"The main evidence for the thesis. Fine."},"\n",
-      {t:"¶3 Attendance rose; also, the centers’ heating was replaced.", flag:true, why:"Two points in one paragraph. And the heating change is a possible alternative explanation that deserves its own paragraph."},"\n",
-      {t:"¶4 The history of the city’s tram network.", flag:true, why:"Interesting, but it doesn’t support the thesis about bus passes and attendance. Cut or move it."},"\n",
-      {t:"¶5 Attendance by over-65s rose after passes began (again).", flag:true, why:"This repeats ¶2. Merge the two."},"\n",
-      {t:"¶6 Limits: one city, no comparison group.", flag:false, why:"An honest limitations paragraph strengthens an argument. Fine."}
+      {t:"Paragraph 1: Older residents can feel isolated without transport.", flag:false, why:"This is background that sets up the thesis, which is fine."},"\n",
+      {t:"Paragraph 2: Center attendance by over-65s rose after passes began.", flag:false, why:"This is the main evidence for the thesis, which is fine."},"\n",
+      {t:"Paragraph 3: Attendance rose; also, the centers’ heating was replaced.", flag:true, why:"Two points in one paragraph. And the heating change is a possible alternative explanation that deserves its own paragraph."},"\n",
+      {t:"Paragraph 4: The history of the city’s tram network.", flag:true, why:"Interesting, but it doesn’t support the thesis about bus passes and attendance. Cut or move it."},"\n",
+      {t:"Paragraph 5: Attendance by over-65s rose after passes began (again).", flag:true, why:"This repeats paragraph 2. Merge the two."},"\n",
+      {t:"Paragraph 6: Limits: one city, no comparison group.", flag:false, why:"An honest limitations paragraph strengthens an argument."}
     ], mono:false},
     {id:"t4u10-l2-x4", type:"mcq", q:"Fatima asks a colleague to read her draft grant proposal. Which request will get her the **most useful** feedback at the early-draft stage?", options:[
       {t:"“In one sentence, what am I asking for, and where did you get lost?”", ok:true, why:"Specific questions about the argument and clarity are what an early draft needs. If the reader can’t state her aim, nothing else matters yet."},
@@ -297,8 +297,8 @@ ICA.addUnit({
     {id:"t4u10-l2-x5", type:"mcq", q:"Dmitri’s supervisor comments: “The discussion overstates what the data show.” Dmitri disagrees at first. What is the best next step?", options:[
       {t:"Check the discussion against the results, then revise or explain his view.", ok:true, why:"He should note which claims go beyond the results. Treat feedback as information about the text. Check it against the evidence; if he still disagrees, he can explain why, politely and with reasons."},
       {t:"Ignore it: he is the author.", why:"He is the author. But if he ignores a specific concern from an expert reader, examiners or reviewers may raise the same objection later."},
-      {t:"Delete the whole discussion section.", why:"An overreaction. The comment is about the strength of some claims, which hedging and clearer links to the data can fix."},
-      {t:"Ask different people to read it until someone says the discussion is fine.", why:"Shopping for agreement doesn’t fix the problem. If several readers disagree, he should weigh their reasons, not count votes."}
+      {t:"Delete the whole discussion section.", why:"That is an overreaction. The comment is about the strength of some claims, which hedging and clearer links to the data can fix."},
+      {t:"Ask different people to read it until someone says the discussion is fine.", why:"Looking for someone who agrees doesn’t fix the problem. If several readers disagree, he should weigh their reasons, not count votes."}
     ]},
     {id:"t4u10-l2-x6", type:"match", q:"Match each revision pass to the job it does.", pairs:[
       ["Revising","Rethinking the argument and structure","Revision is large-scale: thesis, sections, evidence."],
@@ -309,7 +309,7 @@ ICA.addUnit({
     {id:"t4u10-l2-x7", type:"explain", q:"Explain what a reverse outline is, and what kinds of problems it reveals in a draft that are hard to see while reading the draft itself.", size:"3–4 sentences", hint:"You make it after drafting, one line per paragraph.", model:"A reverse outline is made after drafting: you number each paragraph and write its main point in one short sentence, then read that list on its own. Because ten pages shrink to ten lines, structural problems become visible: paragraphs that repeat each other, a paragraph doing two jobs (or with no clear point at all), points that don’t support the thesis, a confusing order, and gaps such as a missing limitations section. It shows the draft you actually wrote, not the one you planned.", points:["Says it is made after drafting, one main point per paragraph", "Says you read the list of points on its own", "Names at least two problems it reveals (repetition, two jobs, off-thesis, order, gaps)", "Explains why it works: the whole structure is visible at once"]}
    ],
    apply:{intro:"Use a piece of your own writing (an old essay, a report, a long email) or start a short new one.", tasks:[
-    {t:"Outline a short argument", how:["Write a working thesis in one sentence.","List three to five points that support it, each written as a claim (a sentence), not a label.","Under each, note the evidence you have or would need.","Add one point that admits a limit or answers an objection."], write:"Thesis… Point 1 + evidence… Point 2 + evidence… Point 3 + evidence… A limit or objection…"},
+    {t:"Outline a short argument", how:["Write a working thesis in one sentence.","List three to five points that support it, each written as a claim (a sentence), not a label.","Under each, note the evidence you have or would need.","Add one point that admits a limit or answers an objection."], write:"Thesis… Point 1 and evidence… Point 2 and evidence… Point 3 and evidence… A limit or objection…"},
     {t:"Reverse-outline a draft with comments", write:"Paragraph points… Problems found (gaps, repeats, two-point paragraphs, off-thesis)… What I’ll change…", app:{
       ms:["Open your draft in Word. Click in the first paragraph and choose **Review → New Comment**.","Type the paragraph’s main point in one short sentence. Repeat for every paragraph.","Read only the comments, top to bottom (the comments pane on the right lists them)."],
       google:["Open your draft in Google Docs. Select the first words of a paragraph and choose **Insert → Comment** ([[kbd:Ctrl]] + [[kbd:Alt]] + [[kbd:M]]).","Type the paragraph’s main point in one short sentence and click **Comment**. Repeat for every paragraph.","Read only the comments, top to bottom."],
@@ -317,7 +317,7 @@ ICA.addUnit({
       apple:["Open your draft in Pages. Select the first words of a paragraph and choose **Insert → Comment**.","Type the paragraph’s main point in one short sentence. Repeat for every paragraph.","Read only the comments, top to bottom."],
       all:["No word processor? Number the paragraphs and write the points as a list in any notes app."]
     }},
-    {t:"Ask for specific feedback", how:["Choose one reader: a friend, colleague, classmate or family member.","Send your draft with three specific questions (for example: “What is my main point?”, “Where did you get lost?”, “Which claim convinced you least?”).","When replies arrive, sort each comment into do / consider / decline-with-reason."], write:"My three questions… Their answers… Do / consider / decline…"},
+    {t:"Ask for specific feedback", how:["Choose one reader: a friend, colleague, classmate or family member.","Send your draft with three specific questions (for example: “What is my main point?”, “Where did you get lost?”, “Which claim convinced you least?”).","When replies arrive, sort each comment into three groups: do, consider, or decline with a reason."], write:"My three questions… Their answers… Do, consider or decline…"},
     {t:"Do one read-aloud editing pass", how:["Read your draft aloud slowly, or use your device’s read-aloud feature.","Mark every place you stumble, run out of breath or lose the thread.","Rewrite those sentences, then note which kinds of problem you found most."], write:"Sentences I stumbled on… My rewrites… The problem I make most often…"}
    ], proof:"An outline built from claims. A reverse outline of a real draft, with the problems it showed. A short feedback log. A list of sentences that you improved by reading aloud."},
    read:[
@@ -363,8 +363,8 @@ ICA.addUnit({
     {h:"Slides that support a research story", body:[
       "Research slides often fail in two ways. One is walls of text copied from the paper. The other is figures copied from the paper, with labels that nobody can read. A simple alternative is sometimes called the **assertion–evidence** approach. It is linked to the engineering communication researcher Michael Alley:",
       {list:[
-        "**Headline = a full-sentence claim.** “Trees cooled bus stops more than shelters did”, not “Results”.",
-        "**Body = visual evidence** for that claim: a simplified chart, a photo, a diagram, a map. Few or no bullet points.",
+        "**The headline is a full-sentence claim.** “Trees cooled bus stops more than shelters did”, not “Results”.",
+        "**The body is visual evidence** for that claim: a simplified chart, a photo, a diagram, a map. Few or no bullet points.",
         "**You do the explaining**, out loud."
       ]},
       {table:[
@@ -394,7 +394,7 @@ ICA.addUnit({
     ]},
     {h:"Posters and poster sessions", body:[
       "A research poster is a large visual summary of a study. It is shown at a [[poster-session]], a period when presenters stand by their posters and talk with people who walk past. A poster session is a conversation, not a lecture. It is often a better way than a talk to meet people who work on the same things.",
-      {fig:'<svg viewBox="0 0 340 380"><rect class="d-panel" x="70" y="10" width="200" height="283" rx="4" stroke-width="2"/><rect class="d-rose" x="80" y="20" width="180" height="40" rx="4" stroke-width="2"/><text x="170" y="38" text-anchor="middle">Title = the finding</text><text class="s" x="170" y="53" text-anchor="middle">authors, affiliations</text><rect class="d-lup" x="80" y="70" width="85" height="56" rx="4" stroke-width="2"/><text x="122" y="94" text-anchor="middle">Question</text><text class="s" x="122" y="112" text-anchor="middle">why it matters</text><rect class="d-lup" x="175" y="70" width="85" height="56" rx="4" stroke-width="2"/><text x="217" y="94" text-anchor="middle">Methods</text><text class="s" x="217" y="112" text-anchor="middle">brief, visual</text><rect class="d-sage" x="80" y="136" width="180" height="88" rx="4" stroke-width="2"/><text x="170" y="174" text-anchor="middle">Main result</text><text class="s" x="170" y="192" text-anchor="middle">one big, clear figure</text><rect class="d-gold" x="80" y="234" width="120" height="49" rx="4" stroke-width="2"/><text x="140" y="256" text-anchor="middle">Conclusion</text><text class="s" x="140" y="273" text-anchor="middle">+ limits</text><rect class="d-soft" x="210" y="234" width="50" height="49" rx="4" stroke-width="2"/><text class="s" x="235" y="256" text-anchor="middle">QR,</text><text class="s" x="235" y="272" text-anchor="middle">contact</text><text class="s" x="170" y="316" text-anchor="middle">Readers scan top to bottom, left to right.</text><text class="s" x="170" y="334" text-anchor="middle">Full methods, tables and references go</text><text class="s" x="170" y="352" text-anchor="middle">in a PDF linked from the QR code.</text></svg>', alt:"A portrait poster outline. At the top, a wide box: Title = the finding, with authors and affiliations. Below, two boxes side by side: Question (why it matters) and Methods (brief, visual). Then a large box: Main result, one big clear figure. At the bottom, a box for Conclusion plus limits, and a small box for a QR code and contact details. Caption: readers scan top to bottom, left to right; full methods, tables and references go in a PDF linked from the QR code.", cap:"One common poster layout. Many others work; what matters is a clear reading path and very little text."},
+      {fig:'<svg viewBox="0 0 340 380"><rect class="d-panel" x="70" y="10" width="200" height="283" rx="4" stroke-width="2"/><rect class="d-rose" x="80" y="20" width="180" height="40" rx="4" stroke-width="2"/><text x="170" y="38" text-anchor="middle">Title: the finding</text><text class="s" x="170" y="53" text-anchor="middle">authors, affiliations</text><rect class="d-lup" x="80" y="70" width="85" height="56" rx="4" stroke-width="2"/><text x="122" y="94" text-anchor="middle">Question</text><text class="s" x="122" y="112" text-anchor="middle">why it matters</text><rect class="d-lup" x="175" y="70" width="85" height="56" rx="4" stroke-width="2"/><text x="217" y="94" text-anchor="middle">Methods</text><text class="s" x="217" y="112" text-anchor="middle">brief, visual</text><rect class="d-sage" x="80" y="136" width="180" height="88" rx="4" stroke-width="2"/><text x="170" y="174" text-anchor="middle">Main result</text><text class="s" x="170" y="192" text-anchor="middle">one big, clear figure</text><rect class="d-gold" x="80" y="234" width="120" height="49" rx="4" stroke-width="2"/><text x="140" y="256" text-anchor="middle">Conclusion</text><text class="s" x="140" y="273" text-anchor="middle">+ limits</text><rect class="d-soft" x="210" y="234" width="50" height="49" rx="4" stroke-width="2"/><text class="s" x="235" y="256" text-anchor="middle">QR,</text><text class="s" x="235" y="272" text-anchor="middle">contact</text><text class="s" x="170" y="316" text-anchor="middle">Readers scan top to bottom, left to right.</text><text class="s" x="170" y="334" text-anchor="middle">Full methods, tables and references go</text><text class="s" x="170" y="352" text-anchor="middle">in a PDF linked from the QR code.</text></svg>', alt:"A portrait poster outline. At the top, a wide box: Title: the finding, with authors and affiliations. Below, two boxes side by side: Question (why it matters) and Methods (brief, visual). Then a large box: Main result, one big clear figure. At the bottom, a box for Conclusion plus limits, and a small box for a QR code and contact details. Caption: readers scan top to bottom, left to right; full methods, tables and references go in a PDF linked from the QR code.", cap:"One common poster layout. Many others work; what matters is a clear reading path and very little text."},
       {list:[
         "**Check the instructions first.** The conference sets the size and orientation. A0 (841 × 1189 mm) is one common size; others give sizes in inches, or ask for landscape. Getting this wrong is the classic poster disaster.",
         "**Make the title the finding** if your field allows it, and big enough to read from across an aisle.",
@@ -424,20 +424,20 @@ ICA.addUnit({
     {id:"t4u10-l3-x1", type:"number", q:"Sione’s slot is 15 minutes. The chair’s email says each slot includes 4 minutes for questions and about 1 minute for the next speaker to set up. How many minutes should his talk itself last, at most?", answer:10, tol:0, unit:"minutes", why:"15 − 4 (questions) − 1 (changeover) = 10 minutes. Many speakers rehearse to a little under that, because the real thing usually runs longer than rehearsal.", wrongs:[{v:15, tol:0, why:"That’s the whole slot. It includes the questions and the changeover, so talking for 15 minutes would leave no time for either."},{v:11, tol:0, why:"This takes off the 4 minutes of questions but forgets the 1-minute changeover."},{v:14, tol:0, why:"This takes off the changeover but forgets the 4 minutes for questions."}]},
     {id:"t4u10-l3-x2", type:"mcq", q:"Which slide headline follows the assertion–evidence approach?", options:[
       {t:"Rural clinics using text reminders had fewer missed vaccination appointments", ok:true, why:"It is a full-sentence claim. The audience knows the point before you speak, and the visual below can show the evidence."},
-      {t:"Results", why:"A topic label, not a claim. The audience has to work out the point for themselves."},
+      {t:"Results", why:"This is a topic label, not a claim. The audience has to work out the point for themselves."},
       {t:"Figure 3 from the paper", why:"This names where the figure came from, not what it shows. And paper figures usually need redrawing for slides."},
-      {t:"Some interesting findings about reminders", why:"Vague: “interesting” tells the audience nothing about what was found."}
+      {t:"Some interesting findings about reminders", why:"This is vague: “interesting” tells the audience nothing about what was found."}
     ]},
     {id:"t4u10-l3-x3", type:"sort", q:"Amara is designing her poster. Sort each item: put it **on the poster**, or **in the linked PDF or handout**?", buckets:["On the poster","In the linked PDF or handout"], items:[
       {t:"A title that states the main finding", b:0, why:"The title is the first, and sometimes only, thing passers-by read. It belongs on the poster, big."},
       {t:"One large, clearly labeled chart of the main result", b:0, why:"The main evidence, shown visually, is the heart of a poster."},
-      {t:"The full 40-item questionnaire", b:1, why:"Far too detailed to read standing up. Link it for people who want to check the method."},
-      {t:"A table of every regression coefficient", b:1, why:"Detail for specialists who will read it later. The poster can show the key effect visually."},
+      {t:"The full 40-item questionnaire", b:1, why:"It is far too detailed to read standing up. Link it for people who want to check the method."},
+      {t:"A table of every regression coefficient", b:1, why:"This is detail for specialists who will read it later. The poster can show the key effect visually."},
       {t:"A QR code and an email address", b:0, why:"These are how interested people follow up after the session."},
       {t:"The complete reference list of 35 sources", b:1, why:"Cite the few key sources briefly on the poster; the full list fits better in the linked PDF."}
     ]},
     {id:"t4u10-l3-x4", type:"mcq", q:"Aoi, a master’s student in regional disaster and community studies, gives a talk at her seminar. Afterwards, someone asks about a statistical method she didn’t use and doesn’t know well. What is the best response?", options:[
-      {t:"Say she doesn’t know that method well, explain her own choice, and offer to follow up.", ok:true, why:"Honest and constructive. It keeps her credibility, explains her own choice and leaves room to learn something useful."},
+      {t:"Say she doesn’t know that method well, explain her own choice, and offer to follow up.", ok:true, why:"This is honest and constructive. It keeps her credibility, explains her own choice and leaves room to learn something useful."},
       {t:"Give a confident answer anyway, so that she doesn’t look unprepared in front of everyone.", why:"A confident wrong answer in front of specialists does far more damage than an honest “I don’t know”."},
       {t:"Say the question isn’t relevant to her talk.", why:"It may well be relevant: the questioner may be pointing to a better analysis. Dismissing it closes off useful feedback."},
       {t:"Ignore it and take the next question.", why:"Ignoring a question is discourteous and suggests she has something to hide."}
@@ -492,7 +492,7 @@ ICA.addUnit({
    learn:[
     {h:"From manuscript to published paper", body:[
       {lead:"Publishing in a journal is how research joins the scholarly conversation. Other experts check it. It gets a permanent place. Others can find it, cite it and challenge it."},
-      "A [[manuscript]] is the version of a paper that you submit, before a journal accepts and publishes it. Its journey usually looks like this. The Digital Foundations unit on judging information introduced {{peer-review}} from the reader’s side. Unit 1 of this track explained {{scholarly-publishing|how journals work}}. Here you are the author:",
+      "A [[manuscript]] is the version of a paper that you submit, before a journal accepts and publishes it. The Digital Foundations unit on judging information introduced {{peer-review}} from the reader’s side. Unit 1 of this track explained {{scholarly-publishing|how journals work}}. Here you are the author. A manuscript’s journey usually looks like this:",
       {fig:'<svg viewBox="0 0 340 430"><defs><marker id="m4u10b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="35" text-anchor="middle">Choose a journal</text><rect class="d-lup" x="10" y="66" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="84" text-anchor="middle">Submit</text><text class="s" x="110" y="99" text-anchor="middle">manuscript + cover letter</text><rect class="d-gold" x="10" y="122" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="147" text-anchor="middle">Editor screening</text><rect class="d-gold" x="10" y="178" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="196" text-anchor="middle">Peer review</text><text class="s" x="110" y="211" text-anchor="middle">usually 2+ reviewers</text><rect class="d-gold" x="10" y="234" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="259" text-anchor="middle">Editor’s decision</text><rect class="d-sage" x="10" y="290" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="315" text-anchor="middle">Accepted: production</text><rect class="d-sage" x="10" y="346" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="371" text-anchor="middle">Published</text><rect class="d-rose" x="240" y="122" width="90" height="40" rx="8" stroke-width="2"/><text class="s" x="285" y="139" text-anchor="middle">Desk</text><text class="s" x="285" y="154" text-anchor="middle">rejection</text><rect class="d-soft" x="240" y="178" width="90" height="40" rx="8" stroke-width="2"/><text class="s" x="285" y="195" text-anchor="middle">Revise and</text><text class="s" x="285" y="210" text-anchor="middle">respond</text><rect class="d-rose" x="240" y="234" width="90" height="40" rx="8" stroke-width="2"/><text class="s" x="285" y="259" text-anchor="middle">Rejection</text><path class="d-ink" d="M110,50 L110,64 M110,106 L110,120 M110,162 L110,176 M110,218 L110,232 M110,274 L110,288 M110,330 L110,344" stroke-width="2" fill="none"/><path class="d-ink" d="M210,142 L238,142" stroke-width="2" fill="none" marker-end="url(#m4u10b)"/><path class="d-ink" d="M210,254 L238,254" stroke-width="2" fill="none" marker-end="url(#m4u10b)"/><path class="d-ink" d="M200,234 L262,220" stroke-width="2" fill="none" marker-end="url(#m4u10b)"/><path class="d-ink" d="M240,198 L212,198" stroke-width="2" fill="none" marker-end="url(#m4u10b)"/><text class="s" x="170" y="408" text-anchor="middle">A preprint can be shared at almost any point:</text><text class="s" x="170" y="424" text-anchor="middle">check the journal’s preprint policy first.</text></svg>', alt:"A flowchart. Down the left: Choose a journal; Submit (manuscript plus cover letter); Editor screening; Peer review (usually 2 or more reviewers); Editor’s decision; Accepted: production; Published. Arrows to the right: from Editor screening to Desk rejection; from Editor’s decision to Rejection, and to Revise and respond, which has an arrow back to Peer review. Note: a preprint can be shared at almost any point; check the journal’s preprint policy first.", cap:"The usual route. Revision rounds can repeat, and each journal’s details differ."},
       "Journals differ in speed, in how many rounds of review they use and in what they publish, so always read the journal’s own author guidelines. The sections below take each step in turn."
     ]},
@@ -533,7 +533,7 @@ ICA.addUnit({
         "A brief summary of the work, why it matters and why it suits **this** journal’s readers, in your own words (don’t just paste the abstract).",
         "A statement that the paper hasn’t been published and isn’t under consideration elsewhere.",
         "Any competing interests, and your contact details.",
-        "One page at most, proofread."
+        "A length of one page at most, carefully proofread."
       ]},
       "Some journals also ask you to suggest possible reviewers, or name people who shouldn’t review it because of a conflict. Suggest people with relevant expertise who aren’t close collaborators.",
       "Submission systems usually ask for your [[orcid-id|ORCID iD]] (see the last section) and those of co-authors."
@@ -556,7 +556,7 @@ ICA.addUnit({
       {list:[
         "**Wait a day** before replying. Even fair criticism stings at first.",
         "**Answer every comment, point by point**: quote or number it, reply, and say exactly what you changed and where (page and line, or section).",
-        "**Be polite and specific**, not defensive or grovelling. A short thank-you at the start is enough.",
+        "**Be polite and specific**, not defensive or too apologetic. A short thank-you at the start is enough.",
         "**You may disagree**, with reasons and evidence. Editors accept a well-argued “we did not make this change because…”.",
         "**If a comment is unclear**, ask the editor."
       ]},
@@ -593,7 +593,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u10-l4-x1", type:"spot", q:"Hana receives this email. Tap every part that is a **warning sign** of a predatory journal, using the Think. Check. Submit. questions.", ask:"is a warning sign", parts:[
-      {t:"Dear Esteemed Researcher,", flag:true, why:"A generic, flattering greeting: the sender doesn’t know who you are or what you research. Genuine editors usually write to specific people about specific work."}," We invite you to submit to the ",{t:"International Journal of Advanced Global Research Studies", flag:true, why:"A vague, grand title with no clear subject is a common sign. Check that the name isn’t a near-copy of a real journal, and that its ISSN checks out."},". ",{t:"Acceptance guaranteed within 72 hours", flag:true, why:"Think. Check. Submit. warns against journals that guarantee acceptance or very short review times. Real peer review can’t promise either."},". ",{t:"The publication fee will be confirmed after acceptance", flag:true, why:"Trustworthy journals state their fees, amount and currency upfront, and say whether waivers exist."},". Our editor-in-chief is ",{t:"named on our website, with an institutional email address", flag:false, why:"This is what a genuine journal provides. On its own it doesn’t prove trust, but it isn’t a warning sign; check that the person really is the editor."}," and ",{t:"articles carry DOIs", flag:false, why:"Persistent identifiers are one of the checklist’s positive signs. But check that the DOI really works."},"."
+      {t:"Dear Esteemed Researcher,", flag:true, why:"This is a generic, flattering greeting: the sender doesn’t know who you are or what you research. Genuine editors usually write to specific people about specific work."}," We invite you to submit to the ",{t:"International Journal of Advanced Global Research Studies", flag:true, why:"A vague, grand title with no clear subject is a common sign. Check that the name isn’t a near-copy of a real journal, and that its ISSN checks out."},". ",{t:"Acceptance guaranteed within 72 hours", flag:true, why:"Think. Check. Submit. warns against journals that guarantee acceptance or very short review times. Real peer review can’t promise either."},". ",{t:"The publication fee will be confirmed after acceptance", flag:true, why:"Trustworthy journals state their fees, amount and currency upfront, and say whether waivers exist."},". Our editor-in-chief is ",{t:"named on our website, with an institutional email address", flag:false, why:"This is what a genuine journal provides. On its own it doesn’t prove trust, but it isn’t a warning sign; check that the person really is the editor."}," and ",{t:"articles carry DOIs", flag:false, why:"Persistent identifiers are one of the checklist’s positive signs. But check that the DOI really works."},"."
     ]},
     {id:"t4u10-l4-x2", type:"match", q:"Match each peer review model or format to how it works.", pairs:[
       ["Single-anonymous","Reviewers know the authors; authors don’t know the reviewers","This model hides only the reviewers’ names."],
@@ -610,8 +610,8 @@ ICA.addUnit({
       {t:"The paper is accepted and goes into production", why:"Last: after acceptance come copyediting, proofs and publication."}
     ]},
     {id:"t4u10-l4-x4", type:"mcq", q:"Reviewer 1 asks Oluwaseun to analyze a variable that his study didn’t collect. Which response is best?", options:[
-      {t:"“Thank you. We did not collect this variable; we now discuss it as a limitation (p. 12).”", ok:true, why:"Polite, honest and specific: it explains why the change isn’t possible, shows what was done instead and says exactly where."},
-      {t:"“This comment shows the reviewer did not read our paper carefully.”", why:"Defensive and personal. Even if the reviewer missed something, editors respond better to a calm explanation."},
+      {t:"“Thank you. We did not collect this variable; we now discuss it as a limitation (p. 12).”", ok:true, why:"This is polite, honest and specific: it explains why the change isn’t possible, shows what was done instead and says exactly where."},
+      {t:"“This comment shows the reviewer did not read our paper carefully.”", why:"This is defensive and personal. Even if the reviewer missed something, editors respond better to a calm explanation."},
       {t:"Leave the comment unanswered and hope the editor doesn’t notice.", why:"Every comment should be answered. Unanswered comments are a common reason for another round of revisions, or rejection."},
       {t:"Invent plausible values for the missing variable so that the requested analysis can be done.", why:"That would be [[fabrication]], which is research misconduct. Never create data that weren’t collected."}
     ]},
@@ -627,7 +627,7 @@ ICA.addUnit({
       {t:"Diamond open access", ok:true, why:"Diamond journals publish openly, with no fees for authors or readers. Institutions or communities fund them."},
       {t:"Hybrid open access", why:"Hybrid means paying an APC to make one article open in a subscription journal."},
       {t:"Gold open access in a journal with an APC", why:"Many gold journals charge APCs. Waivers may exist, but the route itself usually involves a fee."},
-      {t:"Paying a fee to a site that promises fast publication", why:"Not a route at all: that’s a warning sign of a predatory outlet."}
+      {t:"Paying a fee to a site that promises fast publication", why:"This isn’t a route at all: it’s a warning sign of a predatory outlet."}
     ]},
     {id:"t4u10-l4-x7", type:"mcq", q:"Which statement about ORCID iDs is correct?", options:[
       {t:"It is free, stays with you if you change job or name, and is shown as an https://orcid.org/ address.", ok:true, why:"ORCID’s own support pages confirm all three: free for researchers, yours throughout your career, and displayed as a full https address."},
@@ -663,10 +663,10 @@ ICA.addUnit({
       "This lesson compares common patterns, using examples from systems whose rules are well documented. None of them is “normal”, and the details of your own university always win. Read its regulations (often called a code of practice, handbook or policy for graduate research) as soon as you start, or before you apply.",
       {table:[
         ["Word","Often means","But watch for"],
-        ["Graduate / postgraduate","Study after a bachelor’s degree","Same idea, different country"],
+        ["Graduate or postgraduate","Study after a bachelor’s degree","Same idea, different country"],
         ["Thesis","UK: doctoral or research work. US: often a master’s project","Usage varies even within one country"],
         ["Dissertation","US: doctoral work. UK: often a master’s project","As above: check your regulations"],
-        ["Advisor / supervisor","The academic who guides your research","Many systems use a team or committee"]
+        ["Advisor or supervisor","The academic who guides your research","Many systems use a team or committee"]
       ]},
       {tip:"When you read advice online, check which system it’s written for. A blog about North American qualifying exams, or about a UK viva, may not apply to you at all."}
     ]},
@@ -676,7 +676,7 @@ ICA.addUnit({
         ["Kind","What it’s mostly for","Examples"],
         ["Taught (specialized or advanced study)","Deeper knowledge for a career or further study; modules, often plus a research project","MA, MSc (called MS in the US)"],
         ["Research","Preparing for a research career; mostly an individual research project","MRes, MPhil, MLitt"],
-        ["Professional or practice","Entry to, or advancement in, a profession; may include placements","e.g. MBA, LLM, MSW"]
+        ["Professional or practice","Entry to, or advancement in, a profession; may include placements","MBA, LLM, MSW"]
       ]},
       "In a [[taught-masters|taught master’s]], at least a third of the course is often a research project, leading to a master’s research paper (in the UK, often called a dissertation) or similar output. A [[research-masters|research master’s]] is assessed mainly on a thesis, which is commonly defended in an oral examination. An MPhil may also be linked to a doctorate, as a first stage or as an exit award.",
       "Length varies. In the UK a full-time taught master’s usually takes one year (QAA gives a typical minimum of 180 UK credits). In the European Higher Education Area, the Bologna Process organizes degrees into three cycles: bachelor’s, master’s and doctorate. They are measured in ECTS credits, and 60 credits is about one year of full-time study. A first-cycle degree usually carries 180–240 credits. A master’s usually carries 90–120 (at least 60). So many European master’s take one and a half to two years. Many North American master’s take two years. Part-time and online options are common in many countries."
@@ -713,7 +713,7 @@ ICA.addUnit({
         "**Annual progress reviews**, often with someone outside your supervisory team.",
         "**Submission** of the thesis or dissertation, then **examination**."
       ]},
-      "The [[thesis]] (or [[dissertation]]) itself comes in two main formats. A **monograph** is one continuous argument, like a book. A **thesis by publication** (also called article-based or compilation thesis) gathers several papers, with an introduction and conclusion that link them. Length varies by subject. QAA notes that in more discursive subjects a doctoral thesis may be as long as 100,000 words. Mathematics theses may be much shorter, and they are no less of an achievement. Your regulations set the limits.",
+      "The [[thesis]] (or [[dissertation]]) itself comes in two main formats. A **monograph** is one continuous argument, like a book. A **thesis by publication** (also called article-based or compilation thesis) gathers several papers, with an introduction and conclusion that link them. Length varies by subject. QAA notes that in more discursive subjects (those built on long written argument) a doctoral thesis may be as long as 100,000 words. Mathematics theses may be much shorter, and they are no less of an achievement. Your regulations set the limits.",
       {key:"Everything in this track feeds into the thesis: searching, reading, citing, {{literature-review|reviewing literature}}, choosing methods, ethics, and the writing and revision skills from this unit."}
     ]},
     {h:"Examination: vivas and defenses", body:[
@@ -733,9 +733,9 @@ ICA.addUnit({
       {list:[
         "**Scholarships or studentships** come from universities, research councils, governments or foundations. They may cover fees, a living allowance (stipend), or both.",
         "**Assistantships** are especially common in North America. They are paid teaching or research work, often with fees waived.",
-        "**Salaried positions:** in some countries doctoral candidates work on an employment contract.",
-        "**Employers**, which sometimes support staff to study part time.",
-        "**Self-funding**, often combined with part-time study and work."
+        "**Salaried positions** exist in some countries, where doctoral candidates work on an employment contract.",
+        "**Employers** sometimes support staff to study part time.",
+        "**Self-funding** is often combined with part-time study and work."
       ]},
       "For any offer, check what is covered (fees, living costs, health insurance, research costs), for how long, and what happens if you need more time. Be wary of agents who charge fees to “guarantee” a scholarship: genuine funders say on their own websites how to apply.",
       "**Wellbeing.** Graduate research is long, often solitary and full of uncertainty, and struggling at times is common, not a sign that you don’t belong. Support usually exists, though names differ:",
@@ -778,14 +778,14 @@ ICA.addUnit({
     ]},
     {id:"t4u10-l5-x3", type:"match", q:"Match each degree or term to what it usually means.", pairs:[
       ["Taught master’s","Modules plus, often, a research project and a research paper","Taught master’s degrees are mostly coursework, often with a substantial project."],
-      ["Research master’s (e.g. MRes, MPhil)","Mostly an individual research project assessed by a thesis","QAA lists MPhil, MLitt and MRes as research master’s."],
+      ["Research master’s (for example, MRes or MPhil)","Mostly an individual research project assessed by a thesis","QAA lists MPhil, MLitt and MRes as research master’s."],
       ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","QAA describes professional doctorates this way."],
       ["PhD by publication","Published peer-reviewed papers plus a linking commentary","QAA describes this route, usually followed by an oral exam."]
     ]},
     {id:"t4u10-l5-x4", type:"order", q:"Put these milestones of a typical research-first doctorate in order. (Names and timing vary; ethics approval, where needed, fits in wherever data collection starts.)", items:[
       {t:"Write and agree a research proposal", why:"First: the proposal sets out the question, methods and plan."},
       {t:"Pass the early confirmation or transfer review", why:"Often near the end of the first year, this confirms doctoral status."},
-      {t:"Complete research, with annual progress reviews", why:"The longest stage, checked by yearly reviews."},
+      {t:"Complete research, with annual progress reviews", why:"This is the longest stage, checked by yearly reviews."},
       {t:"Submit the thesis", why:"Submission comes when the supervisors agree it’s ready (or as the regulations allow)."},
       {t:"Oral examination, then any corrections", why:"Last: examination, often followed by minor or major amendments before the award."}
     ]},
@@ -813,7 +813,7 @@ ICA.addUnit({
     {t:"Map one real program", how:["Choose a master’s or doctoral program that interests you, at any university in any country.","Find its official page and its regulations or handbook.","Note: taught or research? coursework required? milestones? how is it examined? how long, full and part time?","Compare it with the two models in this lesson: which is it closest to?"], write:"University and program… Taught or research… Coursework… Milestones… Examination… Length… Closest model…"},
     {t:"Translate the vocabulary", how:["On the same university’s pages, find the words it uses for four things: the long piece of writing, the person who guides you, the early review, and the final examination.","Write each next to the terms from this lesson (thesis or dissertation, supervisor or advisor, confirmation or qualifying exam, viva or defense).","Note anything that surprised you."], write:"Their word for the thesis… the supervisor… the early review… the final exam… Surprises…"},
     {t:"Draft questions for current students or staff", how:["Write five questions that you would want answered before you accept a place. They should cover supervision, funding, milestones, workload and support.","If you can, ask them of a current student or the program contact (by email or at an open day). Otherwise, look for answers on the program’s pages."], write:"My five questions… Answers I found…"},
-    {t:"Find the support routes", how:["For one university that you’re interested in (or your own), find these things: the graduate school or equivalent, the counseling or wellbeing service, the students’ union or graduate association, and the disability and international student services.","Note how to contact each.","Add one support option outside the university that applies where you live."], write:"Graduate school… Wellbeing service… Students’ union / association… Disability / international services… Outside the university…"}
+    {t:"Find the support routes", how:["For one university that you’re interested in (or your own), find these things: the graduate school or equivalent, the counseling or wellbeing service, the students’ union or graduate association, and the disability and international student services.","Note how to contact each.","Add one support option outside the university that applies where you live."], write:"Graduate school… Wellbeing service… Students’ union or association… Disability and international services… Outside the university…"}
    ], proof:"A one-page profile of a real program in your own words. A vocabulary map. Five questions for current students. A list of support routes with contacts."},
    read:[
      {book:"owg", where:"Section 6.5 “Writing Process: Creating a Proposal”", note:"Background reading: a general proposal, with planning and revision habits that carry over to research proposals."},
@@ -866,12 +866,12 @@ ICA.addUnit({
    {id:"t4u10-cp09", lesson:"t4u10-l3", level:3, q:"Femi is presenting a small pilot of a tutoring scheme in one school. Which slide headline is best?", options:[
      {t:"“Results”", why:"A topic label tells the audience nothing. The assertion–evidence approach uses a full-sentence claim as the headline."},
      {t:"“Tutoring transforms children’s reading”", why:"This is a claim, but far stronger than one small pilot can support, and it generalizes beyond one school."},
-     {t:"“In one pilot school, tutored students read slightly more fluently”", ok:true, why:"A full-sentence assertion that matches the evidence: specific about where, and hedged to its size."},
+     {t:"“In one pilot school, tutored students read slightly more fluently”", ok:true, why:"This is a full-sentence assertion that matches the evidence: specific about where, and hedged to its size."},
      {t:"“Tutoring might possibly perhaps help some reading a little”", why:"This is over-hedged. One clear, honest claim works better than stacked doubts."}]},
    {id:"t4u10-cp10", lesson:"t4u10-l4", level:3, q:"Oscar’s preprint reports a survey of 900 workers: those working remotely reported higher wellbeing. His draft social media post says: “Our new study proves remote work makes people happier!” Which version is best?", options:[
      {t:"The same post, with a link to the preprint added", why:"A link doesn’t fix the claim. “Proves” overclaims, and readers may not realize a preprint hasn’t been reviewed."},
      {t:"“Peer-reviewed research proves remote work makes people happier!”", why:"A preprint hasn’t been peer reviewed, so this is false as well as overclaimed."},
-     {t:"“Remote work might possibly perhaps make some people slightly happier, maybe.”", why:"Over-hedged, and it still doesn’t say the work is an unreviewed preprint."},
+     {t:"“Remote work might possibly perhaps make some people slightly happier, maybe.”", why:"This is over-hedged, and it still doesn’t say the work is an unreviewed preprint."},
      {t:"“Our preprint (not yet reviewed): remote workers reported higher wellbeing.”", ok:true, why:"It states the preprint status clearly and reports the finding at its real strength: a survey association, not proof."}]},
    {id:"t4u10-cp11", lesson:"t4u10-l5", level:3, q:"Lina is comparing two master’s offers: a Dutch program worth 120 ECTS credits and a UK taught MSc worth 180 UK credits. Which statement is accurate?", options:[
      {t:"120 ECTS is about two years full time; the UK MSc usually takes one", ok:true, why:"In the Bologna system, 60 ECTS is about one year full time, so 120 is about two. QAA gives 180 UK credits as the typical minimum for a one-year taught master’s."},
@@ -979,13 +979,13 @@ ICA.addUnit({
       ]},
       "The opposite of a hedge is a **booster** (clearly, certainly, undoubtedly). Use boosters only for what is well established.",
       "Two common errors are **overclaiming** (proof or [[causation]] from a small or [[correlation|correlational]] study) and **over-hedging** (“might possibly perhaps”), which hides real findings.",
-      "For concision, watch for nominalizations (“conducted an investigation” → “investigated”), empty openers (“It should be noted that”) and redundant pairs (“each and every”).",
+      "For concision, watch for nominalizations (“investigated” rather than “conducted an investigation”), empty openers (“It should be noted that”) and redundant pairs (“each and every”).",
       "**Register** checks: avoid contractions and slang in formal papers; define technical terms the first time; describe people precisely and respectfully (“adults aged 65 and over” rather than “the elderly”); and use the person (“I”, “we” or impersonal forms) your field and style guide expect.",
       {tip:"Read your discussion section and underline every verb that reports a finding (shows, suggests, proves…). Check each one against the strength of the evidence behind it."}
      ],
      pro:[
       "Hedging is about **epistemic stance**: signaling how strong your knowledge is. Linguists who study academic writing describe it as part of how writers negotiate claims with a critical expert audience. Too few hedges looks careless or arrogant to reviewers; too many looks unsure or evasive.",
-      "Where to hedge:",
+      "Hedge in these places:",
       {list:[
         "**Interpretations and explanations** (why something happened), rather than descriptions of what you observed.",
         "**Generalizations** beyond your sample, setting or time.",
@@ -1052,9 +1052,9 @@ ICA.addUnit({
      builder:[
       "**Timing and rehearsal**: rehearse aloud with a timer at least twice; real talks run longer than silent read-throughs. Mark slides you can skip if you start late. Practice the opening and closing until you can say them without notes; if you present in an additional language, short notes are fine.",
       "**Slides**: one idea per slide. The assertion–evidence approach (associated with Michael Alley) uses a full-sentence claim as the headline and visual evidence underneath, instead of bullet lists. Redraw paper figures for the screen with large labels and one message each. Number your slides and keep backup slides for likely questions.",
-      "**Credit and acknowledgment**: short citations on slides, full references at the end or in a handout; acknowledge co-authors and funders.",
+      "**Credit and acknowledgment**: put short citations on slides and full references at the end or in a handout, and acknowledge co-authors and funders.",
       "**Questions**: repeat each question so everyone hears it; answer briefly; say “I don’t know” when you don’t, and offer to follow up.",
-      "**Accessibility**: high contrast, large text, no meaning carried by color alone, visuals described aloud, the microphone always on, captions online, and slides shared in advance (see {{accessible-slides}}).",
+      "**Accessibility**: use high contrast and large text, never carry meaning by color alone, describe visuals aloud, always use the microphone, turn on captions online, and share slides in advance (see {{accessible-slides}}).",
       "**Before the day**: send slides in the format the organizers ask for, test them on the venue’s equipment or platform if you can, bring a PDF copy as a backup, and check how the chair will signal time."
      ],
      pro:[
@@ -1091,7 +1091,7 @@ ICA.addUnit({
         "All ISO A-series sizes share the same proportions, so a layout designed at A4 scales to A0 (841 × 1189 mm), one common poster size. Many conferences specify sizes in inches instead."
       ]},
       "**Production**: allow several days for printing; use high-resolution images; export to PDF for the printer. Fabric posters fold for travel. Some conferences use digital e-posters on screens, sometimes with a short recorded talk.",
-      "**Accessibility**: strong contrast, large plain fonts, no meaning by color alone, alt text in the digital version, and a spoken description of your main figure when you present it.",
+      "**Accessibility**: use strong contrast and large plain fonts, never carry meaning by color alone, add alt text to the digital version, and describe your main figure aloud when you present it.",
       "**At the session**: stand beside, not in front of, your poster; greet people without pressuring them; and offer the 30-second version first, then more if they ask."
      ],
      pro:[
@@ -1122,7 +1122,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Author guidelines** set length, structure, reference style, figure formats and required statements: ethics approval, conflicts of interest, funding, data availability, author contributions and, increasingly, AI use.",
-      "**Cover letter** (Taylor & Francis guidance): editor’s name if known; manuscript title and journal; a short explanation of the work, why it matters and why it suits this journal (not a copy of the abstract); a statement that it isn’t published or under consideration elsewhere; competing interests; contact details; one page at most.",
+      "**Cover letter.** Taylor & Francis suggests including the editor’s name if known, the manuscript title and journal, a short explanation of the work, why it matters and why it suits this journal (not a copy of the abstract), a statement that it isn’t published or under consideration elsewhere, competing interests and contact details. Keep it to one page at most.",
       "**One journal at a time.** Simultaneous submission breaches publication ethics; the ICMJE recommendations, for example, say the same manuscript should not be submitted to more than one journal at once.",
       "**Screening and [[desk-rejection]]**: editors first check scope, completeness and basic quality. Springer Nature lists criteria such as being within scope, novel, carefully prepared, clearly written and ethical.",
       "**Trust checks** in Think. Check. Submit. include the ISSN Portal, COPE membership, DOAJ listing for open access journals, and regional platforms (African Journals Online, SciELO, Latindex, Redalyc, INASP’s Journals Online). The checklist is available in more than 50 languages.",
@@ -1131,7 +1131,7 @@ ICA.addUnit({
      ],
      pro:[
       "Journal choice involves trade-offs: readership versus selectivity, speed versus prestige, open access fees versus reach. Metrics such as [[impact-factor|impact factors]] are widely used but widely criticized as measures of individual articles; many research organizations now emphasize assessing the work itself.",
-      "Estimating timelines: look at the received, revised and accepted dates printed on recent articles. Many journals publish median times on their websites; treat these as averages, not promises.",
+      "To estimate timelines, look at the received, revised and accepted dates printed on recent articles. Many journals publish median times on their websites; treat these as averages, not promises.",
       "Things experienced authors check before submitting:",
       {list:[
         "The journal’s **preprint policy** and what version you may later share (Jisc’s open policy finder summarizes many journals’ policies).",
@@ -1159,16 +1159,16 @@ ICA.addUnit({
      builder:[
       "**Review models** (Taylor & Francis definitions):",
       {list:[
-        "**Single-anonymous**: reviewers know the authors; authors don’t know reviewers. Common in the sciences and medicine.",
-        "**Double-anonymous**: neither knows the other. Common in the humanities and some social sciences.",
-        "**Open**: no single agreed definition; reviewer identities, reports or both are revealed at some point.",
+        "**Single-anonymous**: reviewers know the authors; authors don’t know reviewers. It is common in the sciences and medicine.",
+        "**Double-anonymous**: neither knows the other. It is common in the humanities and some social sciences.",
+        "**Open**: there is no single agreed definition; reviewer identities, reports or both are revealed at some point.",
         "**Post-publication** review and [[registered-report|Registered Reports]] (the plan is reviewed before data collection) also exist."
       ]},
       "**Writing the response**:",
       {list:[
-        "Point by point: quote or number each comment, then reply.",
+        "Answer point by point: quote or number each comment, then reply.",
         "Say exactly what changed and where (page, line, section). A two-column table works well.",
-        "Polite, specific, not defensive. Disagree with reasons and evidence when needed.",
+        "Be polite and specific, not defensive. Disagree with reasons and evidence when needed.",
         "Ask the editor if a comment is unclear, or if reviewers contradict each other."
       ]},
       "Many journals also ask for a version of the manuscript with changes highlighted or tracked.",
@@ -1198,7 +1198,7 @@ ICA.addUnit({
       "Many researchers share names, and people change names, institutions and countries. An [[orcid-id]] solves the mix-ups: it’s a unique number that belongs to you for your whole career.",
       "It looks like a web address with 16 characters in four blocks, for example `https://orcid.org/0000-0002-1825-0097` (ORCID’s own sample record). The last character is a check digit and can be the letter X.",
       "It’s **free** for researchers, run by ORCID, a not-for-profit organization, and you don’t need to belong to a university to register.",
-      {tip:"Journals and funders often ask for your ORCID iD when you submit. Registering takes a few minutes at orcid.org."},
+      {tip:"Journals and funders often ask for your ORCID iD when you submit. Registering is quick and free at orcid.org."},
       "Your ORCID record can list your education, jobs, publications and funding, and you decide what is public."
      ],
      builder:[
@@ -1235,11 +1235,11 @@ ICA.addUnit({
       "Names differ too: “graduate study” in North America is usually “postgraduate study” in the UK, Australia and many other places, and a US “MS” is a UK “MSc”."
      ],
      builder:[
-      "**Master’s (UK QAA categories, which QAA calls indicative)**: research (e.g. MPhil, MLitt, MRes), specialized or advanced study (taught; e.g. MA, MSc; frequently at least a third is a research project), and professional or practice (e.g. MBA, LLM, MSW). A UK taught master’s is usually one year full time; under the Bologna system a master’s usually carries 90–120 ECTS credits (60 credits is about a year full time), and many North American master’s take two years.",
+      "**Master’s.** QAA describes three UK categories, which it calls indicative. Research master’s include the MPhil, MLitt and MRes. Specialized or advanced study master’s are taught, such as the MA and MSc, and frequently at least a third is a research project. Professional or practice master’s include the MBA, LLM and MSW. A UK taught master’s is usually one year full time; under the Bologna system a master’s usually carries 90–120 ECTS credits (60 credits is about a year full time), and many North American master’s take two years.",
       "**Doctorates**:",
       {list:[
-        "**Research first** (e.g. UK, Ireland, Australia, New Zealand and many other systems): research begins at once; progress reviews, often a confirmation or transfer around the end of year one; thesis and examination.",
-        "**Coursework first** (common in the US and Canada): one to two years of courses, a qualifying or comprehensive exam, proposal and admission to candidacy, then dissertation research and a defense. Often entered directly after a bachelor’s.",
+        "**Research first** (for example the UK, Ireland, Australia, New Zealand and many other systems): research begins at once; progress reviews, often a confirmation or transfer around the end of year one; thesis and examination.",
+        "**Coursework first** (common in the US and Canada): one to two years of courses, a qualifying or comprehensive exam, proposal and admission to candidacy, then dissertation research and a defense. Students often enter directly after a bachelor’s.",
         "**Professional doctorates**: taught elements plus a research project or portfolio, often for mid-career professionals.",
         "**PhD by publication**: peer-reviewed papers plus a linking commentary."
       ]},
@@ -1286,7 +1286,7 @@ ICA.addUnit({
      ],
      pro:[
       "Supervision styles range from closely directed (common in laboratory sciences, where students join a funded project) to largely independent (common in the humanities, where students develop their own projects). Neither is better in itself; the mismatch between expected and actual style is a frequent source of difficulty, so discussing it early helps.",
-      "Milestones exist to catch problems early, not to trip people up. Typical early reviews look for: a feasible question and plan, a realistic timeline, ethics and {{data-management-plan|data management}} arrangements, and evidence of writing. Treat them as structured feedback.",
+      "Milestones exist to catch problems early, not to trip people up. Typical early reviews look for a feasible question and plan, a realistic timeline, ethics and {{data-management-plan|data management}} arrangements, and evidence of writing. Treat them as structured feedback.",
       "Points experienced supervisors and students mention:",
       {list:[
         "**Keep a meeting record**: decisions, actions and deadlines, shared after each meeting.",
@@ -1310,11 +1310,11 @@ ICA.addUnit({
      ],
      builder:[
       "**Formats of the written work**: a **monograph** (one continuous argument) or a **thesis by publication** (several papers linked by an introduction and conclusion). QAA notes doctoral theses in discursive subjects may run to 100,000 words, while mathematics theses may be much shorter.",
-      "**UK viva** (QAA): usually at least two examiners, typically one internal and at least one external; normally closed; many universities let the supervisor observe, but the supervisor takes no active part in the decision, and many add an independent chair. Outcomes: pass; pass with minor amendments (often three to six months) or major amendments (often six to twelve); resubmission; a different award such as an MPhil; or, for a minority, fail. UK doctorates aren’t graded.",
-      "**North American defense** (CGS): a presentation and defense of the dissertation before the committee; some institutions open it to the wider academic community.",
-      "**Public defense** (some continental European systems): QAA notes the outcome is usually already known, and family and friends may attend.",
+      "**UK viva.** According to QAA, there are usually at least two examiners, typically one internal and at least one external, and the viva is normally closed. Many universities let the supervisor observe, but the supervisor takes no active part in the decision, and many add an independent chair. The possible outcomes are a pass; pass with minor amendments (often three to six months) or major amendments (often six to twelve); resubmission; a different award such as an MPhil; or, for a minority, a fail. UK doctorates aren’t graded.",
+      "**North American defense.** The CGS describes a presentation and defense of the dissertation before the committee; some institutions open it to the wider academic community.",
+      "**Public defense.** In some continental European systems, QAA notes, the outcome is usually already known, and family and friends may attend.",
       "**Preparation** is similar everywhere: reread the thesis, list likely questions, practice explaining your contribution in plain words, and check the regulations on format and timing.",
-      "**Who examines** differs too: internal and external examiners in the UK model, a committee in the North American model, and in some systems (most Australian universities, for example) examiners from outside the university, often from other countries, who report in writing, usually without an oral. Your regulations say how examiners are chosen and whether you can comment on the choice."
+      "**Who examines** differs too: internal and external examiners in the UK model, a committee in the North American model, and in some systems (most Australian universities, for example) examiners from outside the university, often from other countries, who report in writing, usually without an oral exam. Your regulations say how examiners are chosen and whether you can comment on the choice."
      ],
      pro:[
       "Examination design reflects what a system wants to test. A closed viva probes whether the candidate truly authored and understands the work; a public defense celebrates and makes visible a thesis already judged acceptable; written external reports prioritize independent expert judgment and can involve examiners far away.",
@@ -1347,9 +1347,9 @@ ICA.addUnit({
    {id:"orcid-id", term:"ORCID iD", def:"A free, permanent 16-character identifier for a researcher, shown as an https://orcid.org/ address, that links them to their work across name and job changes.", codex:"orcid"},
    {id:"masters-degree", term:"Master’s degree", def:"A graduate (postgraduate) degree after a bachelor’s. It may be taught, research-based or professional, and usually lasts one or two years full time.", codex:"graduate-degrees"},
    {id:"doctorate", term:"Doctorate", def:"The highest level of university degree, awarded for original research, such as a PhD (or DPhil) or a professional doctorate.", codex:"graduate-degrees"},
-   {id:"supervisor", term:"Supervisor", def:"The academic who guides a research student’s project. Called an advisor in North America; many universities use a team or committee.", codex:"supervision"},
-   {id:"thesis", term:"Thesis", def:"A long piece of original research writing submitted for a degree. In the UK usually the doctoral work; in the US often a master’s. Usage varies, so check your regulations.", codex:"thesis-defence"},
-   {id:"dissertation", term:"Dissertation", def:"A long piece of research writing submitted for a degree. In the US usually the doctoral work; in the UK often a master’s project. Usage varies by university.", codex:"thesis-defence"},
+   {id:"supervisor", term:"Supervisor", def:"The academic who guides a research student’s project. It is called an advisor in North America, and many universities use a team or committee.", codex:"supervision"},
+   {id:"thesis", term:"Thesis", def:"A long piece of original research writing submitted for a degree. In the UK it usually means the doctoral work; in the US it often means a master’s project. Usage varies, so check your regulations.", codex:"thesis-defence"},
+   {id:"dissertation", term:"Dissertation", def:"A long piece of research writing submitted for a degree. In the US it usually means the doctoral work; in the UK it often means a master’s project. Usage varies by university.", codex:"thesis-defence"},
    {id:"viva", term:"Viva (viva voce)", def:"An oral examination of a thesis, in which examiners who have read it question the candidate. In the UK it is usually held in private.", codex:"thesis-defence"},
    {id:"research-milestones", term:"Research milestones", def:"Formal checkpoints in a research degree, such as the proposal, an early review or qualifying exam, annual reviews, submission and examination.", codex:"supervision"},
    {id:"taught-masters", term:"Taught master’s", def:"A master’s degree made up mainly of modules or courses, often with a research project and a master’s research paper.", codex:"graduate-degrees"},
@@ -1365,10 +1365,10 @@ ICA.addUnit({
      {t:"A list of the sources used", why:"That’s a reference list or bibliography."},
      {t:"The final paragraph, which summarizes all of the results", why:"A conclusion may restate the thesis, but the thesis is normally stated early."}]},
    {id:"t4u10-q02", lesson:"t4u10-l1", level:2, q:"Which sentence is the most arguable thesis?", options:[
-     {t:"Weekly sharing sessions between night and day shifts reduced medication errors more than written handover notes alone.", ok:true, why:"Specific, debatable and testable: someone could ask for the evidence."},
+     {t:"Weekly sharing sessions between night and day shifts reduced medication errors more than written handover notes alone.", ok:true, why:"It is specific, debatable and testable: someone could ask for the evidence."},
      {t:"Medication errors are bad.", why:"Nobody disputes this; there’s nothing to argue."},
-     {t:"This report is about handovers.", why:"An announcement of the topic, not a claim."},
-     {t:"Hospitals have day and night shifts.", why:"A fact, not an argument."}]},
+     {t:"This report is about handovers.", why:"This is an announcement of the topic, not a claim."},
+     {t:"Hospitals have day and night shifts.", why:"This is a fact, not an argument."}]},
    {id:"t4u10-q03", lesson:"t4u10-l1", level:1, q:"In the four-move paragraph pattern, what does the **analysis** sentence do?", options:[
      {t:"Explains what the evidence means for the point", ok:true, why:"Analysis connects evidence to the claim; without it, a paragraph is just a summary."},
      {t:"States the paragraph’s main point in the writer’s own words", why:"That’s the topic sentence."},
@@ -1381,13 +1381,13 @@ ICA.addUnit({
      {t:"The problem is the period between the sentences", why:"Punctuation isn’t the issue; the claimed relationship is."}]},
    {id:"t4u10-q05", lesson:"t4u10-l1", level:3, q:"Priya’s study of 30 small cafés in one city found that those with loyalty cards reported more repeat customers. Which sentence best fits the evidence?", options:[
      {t:"Cafés with cards reported more repeat customers, so cards may help; a larger study should test this.", ok:true, why:"It reports the finding precisely, hedges the interpretation once and names a limitation."},
-     {t:"Loyalty cards cause customers to return to cafés everywhere.", why:"Overclaims twice: a correlational study can’t show cause, and one city can’t speak for “everywhere”."},
-     {t:"It could perhaps possibly be that loyalty cards might maybe help some cafés a little, in some way, sometimes.", why:"Over-hedged: stacked hedges hide the actual finding."},
+     {t:"Loyalty cards cause customers to return to cafés everywhere.", why:"It overclaims twice: a correlational study can’t show cause, and one city can’t speak for “everywhere”."},
+     {t:"It could perhaps possibly be that loyalty cards might maybe help some cafés a little, in some way, sometimes.", why:"It is over-hedged: stacked hedges hide the actual finding."},
      {t:"Loyalty cards are clearly the best marketing strategy.", why:"“Clearly” and “the best” go far beyond comparing cafés with and without cards."}]},
    {id:"t4u10-q06", lesson:"t4u10-l1", level:2, q:"Which rewrite is most concise while keeping the meaning of “The researchers made a decision to conduct an analysis of the data”?", options:[
      {t:"The researchers decided to analyze the data.", ok:true, why:"It turns the nouns “decision” and “analysis” back into verbs and keeps every piece of meaning."},
-     {t:"The data.", why:"Too short: it loses who did what."},
-     {t:"An analysis of the data was decided upon by the researchers.", why:"Still wordy, and the passive makes it longer."},
+     {t:"The data.", why:"This is too short: it loses who did what."},
+     {t:"An analysis of the data was decided upon by the researchers.", why:"This is still wordy, and the passive makes it longer."},
      {t:"The researchers made the decision of analyzing the data.", why:"Still uses a noun (“decision”) where a verb is clearer."}]},
    {id:"t4u10-q07", lesson:"t4u10-l1", level:1, q:"According to its homepage, who was the Academic Phrasebank designed primarily for?", options:[
      {t:"Academic writers whose first language is not English", ok:true, why:"The homepage says this, and adds that many users are native speakers."},
@@ -1400,9 +1400,9 @@ ICA.addUnit({
      {t:"Paste in the unpublished interview transcripts so the tool fully understands the context of his study.", why:"That may breach confidentiality and ethics approval."},
      {t:"Let the tool add references to support his points.", why:"AI tools can invent references; every citation must be one he has read and checked."}]},
    {id:"t4u10-q09", lesson:"t4u10-l1", level:2, q:"Which choice best fits a formal academic register in most fields?", options:[
-     {t:"“Adults aged 65 and over were less likely to use the app.”", ok:true, why:"Precise, respectful and formal."},
-     {t:"“Old folks didn’t really get the app.”", why:"Informal, imprecise and disrespectful wording."},
-     {t:"“The elderly are bad with technology.”", why:"A sweeping stereotype with vague wording, not a finding."},
+     {t:"“Adults aged 65 and over were less likely to use the app.”", ok:true, why:"This is precise, respectful and formal."},
+     {t:"“Old folks didn’t really get the app.”", why:"This wording is informal, imprecise and disrespectful."},
+     {t:"“The elderly are bad with technology.”", why:"This is a sweeping stereotype with vague wording, not a finding."},
      {t:"“Seniors were, like, totally confused by it.”", why:"Slang and exaggeration have no place in a formal report."}]},
    /* ---- Lesson 2 ---- */
    {id:"t4u10-q10", lesson:"t4u10-l2", level:1, q:"What is a reverse outline?", options:[
@@ -1411,9 +1411,9 @@ ICA.addUnit({
      {t:"The reference list sorted in reverse order", why:"It has nothing to do with references."},
      {t:"A plan made before any research", why:"That’s an ordinary outline or a proposal."}]},
    {id:"t4u10-q11", lesson:"t4u10-l2", level:1, q:"Which is the best order for later passes on a draft?", options:[
-     {t:"Revise (argument, structure) → edit (sentences) → proofread (typos)", ok:true, why:"Big changes first, so you don’t polish text you’ll later cut."},
-     {t:"Proofread → edit → revise", why:"Proofreading first wastes effort on text that may disappear."},
-     {t:"Edit → proofread → revise", why:"Revision can change whole sections, undoing earlier editing."},
+     {t:"Revise, then edit, then proofread", ok:true, why:"Revise the argument and structure first, then edit sentences, then proofread for typos. Big changes come first, so you don’t polish text you’ll later cut."},
+     {t:"Proofread, then edit, then revise", why:"Proofreading first wastes effort on text that may disappear."},
+     {t:"Edit, then proofread, then revise", why:"Revision can change whole sections, undoing earlier editing."},
      {t:"Only proofread; revising is optional", why:"Most improvement in academic writing comes from revision."}]},
    {id:"t4u10-q12", lesson:"t4u10-l2", level:3, q:"Mei’s reverse outline shows paragraphs 3 and 7 make the same point, and paragraph 5 is about a topic unrelated to her thesis. What should she do?", options:[
      {t:"Merge 3 and 7, and cut or move paragraph 5", ok:true, why:"Repetition should be merged; material that doesn’t serve the thesis belongs elsewhere."},
@@ -1437,19 +1437,19 @@ ICA.addUnit({
      {t:"She should delete the methods section", why:"Methods are needed so readers can judge the results."}]},
    {id:"t4u10-q16", lesson:"t4u10-l2", level:1, q:"Which is an example of a **global** concern in feedback?", options:[
      {t:"The conclusion makes a claim the results don’t support", ok:true, why:"It’s about the argument and evidence: a global issue."},
-     {t:"A missing apostrophe", why:"A local, surface issue."},
-     {t:"Inconsistent capitalization of headings", why:"A local formatting issue."},
-     {t:"A typo in a reference", why:"A local issue fixed during proofreading."}]},
+     {t:"A missing apostrophe", why:"This is a local, surface issue."},
+     {t:"Inconsistent capitalization of headings", why:"This is a local formatting issue."},
+     {t:"A typo in a reference", why:"This is a local issue, fixed during proofreading."}]},
    {id:"t4u10-q17", lesson:"t4u10-l2", level:2, q:"Kenji wants to cut a long section but worries he may need it later. What’s a good habit?", options:[
      {t:"Paste it into a separate ‘cuttings’ file, or keep dated versions", ok:true, why:"Version history works too. Saving cut text makes bold revision safe and painless."},
      {t:"Keep it in the paper in a smaller font", why:"Readers still have to wade through it; it doesn’t solve the problem."},
      {t:"Never cut anything once written", why:"Cutting is a normal and important part of revision."},
      {t:"Delete it and empty the recycle bin immediately, so he isn’t tempted", why:"That removes the safety net he wants."}]},
    {id:"t4u10-q18", lesson:"t4u10-l2", level:3, q:"Fatima gives a classmate feedback. Which comment is most helpful?", options:[
-     {t:"“Paragraph 2 convinced me. In paragraph 3, could you explain how the survey supports your thesis?”", ok:true, why:"Specific, kind, about the text, and it says both what works and what to change."},
-     {t:"“Good, but unclear.”", why:"Too vague to act on."},
-     {t:"“You’re not a good writer.”", why:"About the person, not the text, and gives nothing to fix."},
-     {t:"“I would have chosen a different topic, because I don’t think this one is very interesting to most readers.”", why:"Not useful feedback on the draft they actually wrote."}]},
+     {t:"“Paragraph 2 convinced me. In paragraph 3, could you explain how the survey supports your thesis?”", ok:true, why:"It is specific, kind and about the text, and it says both what works and what to change."},
+     {t:"“Good, but unclear.”", why:"This is too vague to act on."},
+     {t:"“You’re not a good writer.”", why:"This is about the person, not the text, and it gives nothing to fix."},
+     {t:"“I would have chosen a different topic, because I don’t think this one is very interesting to most readers.”", why:"This isn’t useful feedback on the draft they actually wrote."}]},
    /* ---- Lesson 3 ---- */
    {id:"t4u10-q19", lesson:"t4u10-l3", level:1, q:"What usually happens in a poster session?", options:[
      {t:"Presenters stand by their posters and talk with visitors", ok:true, why:"It’s an interactive, conversational format."},
@@ -1477,7 +1477,7 @@ ICA.addUnit({
      {t:"Add a legend in red and green text so readers can match each line to a group", why:"The legend has the same color problem."},
      {t:"Remove the axis labels to reduce clutter", why:"That makes the chart harder for everyone to read."}]},
    {id:"t4u10-q24", lesson:"t4u10-l3", level:2, q:"Which item belongs in a linked PDF rather than on the poster itself?", options:[
-     {t:"The full questionnaire and every statistical table", ok:true, why:"Too detailed to read standing up; link it for those who want it."},
+     {t:"The full questionnaire and every statistical table", ok:true, why:"It is too detailed to read standing up; link it for those who want it."},
      {t:"A title stating the main finding", why:"The title is the most important element on the poster."},
      {t:"One large chart of the main result", why:"The key evidence belongs on the poster, big and clear."},
      {t:"A QR code and contact details", why:"These help people follow up, so they belong on the poster."}]},
@@ -1506,7 +1506,7 @@ ICA.addUnit({
      {t:"Neither the authors nor the reviewers know each other’s identity", ok:true, why:"Both sides are anonymized."},
      {t:"Reviewers know the authors, but not the reverse", why:"That’s single-anonymous review."},
      {t:"Everyone’s names are published with the article", why:"That describes some forms of open review."},
-     {t:"Only the reader knows", why:"Not a peer review model."}]},
+     {t:"Only the reader knows", why:"That isn’t a peer review model."}]},
    {id:"t4u10-q30", lesson:"t4u10-l4", level:3, q:"Oluwaseun gets an email: “Dear Esteemed Scholar, publish in our journal with acceptance guaranteed in 5 days. Fee details on acceptance.” What should he do?", options:[
      {t:"Treat it as likely predatory and check it with Think. Check. Submit.", ok:true, why:"Guaranteed acceptance, very fast review and hidden fees are warning signs listed by the checklist."},
      {t:"Submit quickly, since fast publication in any journal will help his career", why:"Publishing in a predatory outlet can harm his work’s credibility and may cost money."},
@@ -1518,9 +1518,9 @@ ICA.addUnit({
      {t:"Three pages of extra methods detail that didn’t fit in the paper", why:"Cover letters should be one page at most."},
      {t:"A request for guaranteed acceptance", why:"No genuine journal can guarantee acceptance."}]},
    {id:"t4u10-q32", lesson:"t4u10-l4", level:2, q:"A reviewer asks Ana to add a control variable she didn’t collect. What should her response letter say?", options:[
-     {t:"That it wasn’t collected, and where she now discusses this as a limitation", ok:true, why:"So the analysis isn’t possible. Honest, specific and points to the change made."},
+     {t:"That it wasn’t collected, and where she now discusses this as a limitation", ok:true, why:"So the analysis isn’t possible. This answer is honest and specific, and it points to the change she made."},
      {t:"Nothing: skip that comment", why:"Every comment should be answered."},
-     {t:"That the reviewer clearly doesn’t understand the field or the study’s design", why:"Defensive and personal; it won’t persuade the editor."},
+     {t:"That the reviewer clearly doesn’t understand the field or the study’s design", why:"This is defensive and personal; it won’t persuade the editor."},
      {t:"Invented values estimated from memory", why:"That would be fabrication."}]},
    {id:"t4u10-q33", lesson:"t4u10-l4", level:3, q:"Hana wants to post her paper on a preprint server and also submit it to a journal. What should she check first?", options:[
      {t:"The journal’s preprint policy, because policies vary", ok:true, why:"Most journals in many fields allow preprints. ASAPbio advises checking each journal’s current policy before posting."},
@@ -1547,14 +1547,14 @@ ICA.addUnit({
      {t:"MPhil", ok:true, why:"QAA lists the MPhil, MLitt and MRes as examples of research master’s degrees."},
      {t:"A bachelor’s degree with honors", why:"That’s an undergraduate degree."},
      {t:"A professional doctorate", why:"That is a doctoral-level degree, not a master’s."},
-     {t:"A secondary-school diploma", why:"That’s pre-university."}]},
+     {t:"A high school diploma", why:"That’s pre-university."}]},
    {id:"t4u10-q38", lesson:"t4u10-l5", level:2, q:"Tomás starts a coursework-first doctorate in North America. What usually comes before admission to candidacy?", options:[
      {t:"Coursework, a qualifying exam and an approved proposal", ok:true, why:"A qualifying exam is also called a comprehensive exam. The Council of Graduate Schools and UBC both describe these steps before candidacy."},
      {t:"The final dissertation defense", why:"The defense comes at the end, after candidacy and research."},
-     {t:"Publication of three journal articles in high-ranking journals", why:"Not a general requirement for candidacy."},
+     {t:"Publication of three journal articles in high-ranking journals", why:"That isn’t a general requirement for candidacy."},
      {t:"A UK-style viva", why:"That’s the usual final exam in the UK system, not a North American candidacy step."}]},
    {id:"t4u10-q39", lesson:"t4u10-l5", level:1, q:"How do the UK and the US typically use “thesis” and “dissertation”?", options:[
-     {t:"The other way round: UK doctorate = thesis; US doctorate = dissertation", ok:true, why:"Oxford guidance notes that the two countries use the words the opposite way round. Individual universities vary."},
+     {t:"The other way round: a UK doctorate has a thesis, a US one a dissertation", ok:true, why:"Oxford guidance notes that the two countries use the words the opposite way round. Individual universities vary."},
      {t:"Exactly the same way in both", why:"The usage is typically inverted."},
      {t:"Neither country uses the word “thesis”", why:"Both use both words, for different levels."},
      {t:"“Dissertation” always means a short undergraduate essay, in every country", why:"Usage varies by country and university."}]},
@@ -1562,11 +1562,11 @@ ICA.addUnit({
      {t:"At least two examiners, usually one internal and one external", ok:true, why:"The candidate attends too. That’s QAA’s description; an independent chair, or the supervisor as observer, may also attend."},
      {t:"A public audience of family, friends and other doctoral students", why:"That describes public defenses in some other European systems. UK vivas are normally closed."},
      {t:"Only the supervisor", why:"Supervisors don’t examine their own students."},
-     {t:"A committee of ten professors", why:"Not the usual UK format."}]},
+     {t:"A committee of ten professors", why:"That isn’t the usual UK format."}]},
    {id:"t4u10-q41", lesson:"t4u10-l5", level:1, q:"Which outcome does QAA describe as happening for only a minority of UK doctoral candidates?", options:[
      {t:"Failing the doctoral assessment outright", ok:true, why:"Most candidates pass, often with amendments."},
-     {t:"Passing with minor amendments", why:"A common outcome."},
-     {t:"Passing with major amendments", why:"Also a recognized and fairly common outcome."},
+     {t:"Passing with minor amendments", why:"That is a common outcome."},
+     {t:"Passing with major amendments", why:"That is also a recognized and fairly common outcome."},
      {t:"Having examiners read the thesis", why:"Examiners always read the thesis."}]},
    {id:"t4u10-q42", lesson:"t4u10-l5", level:3, q:"Fatima is comparing two offers: a three-year research-first PhD and a coursework-first PhD that typically takes five to six years after a bachelor’s. What is the fairest conclusion?", options:[
      {t:"The lengths aren’t directly comparable; she should compare structure, funding and fit", ok:true, why:"The longer program includes coursework that elsewhere might be a separate master’s. Headline durations hide different structures; neither model is better in itself."},

@@ -169,7 +169,7 @@ ICA.addUnit({
       {tip:"Line 1 starts with the document type (`P` for passport) and a `<`. Then come the issuing country (3 letters), the surname, two `<<` signs, and the given names, with one `<` between them. Line 2 starts with the passport number (9 characters) and a check digit. Then come the nationality (3 letters), the date of birth (6 digits) and its check digit, the sex (F or M), and the expiry date (6 digits)."}
     ]},
     {h:"Visas and other permissions", body:[
-      "**Answer to Your turn 1.** (1) UTO, at the start of line 1 (after `P<`, which means passport). (2) ERIKSSON: the surname comes first, followed by `<<` and the given names, ANNA MARIA. (3) 740812, which is 12 August 1974. (4) 120415, which is 15 April 2012. The `<` signs fill empty spaces.",
+      "**Answer to Your turn 1.** (1) UTO, at the start of line 1 (after `P<`, which means passport). (2) ERIKSSON: the surname comes first, followed by `<<` and the given names, ANNA MARIA. (3) 740812, which is August 12, 1974. (4) 120415, which is April 15, 2012. The `<` signs fill empty spaces.",
       "A [[visa]] is permission, usually given before travel, to travel to a country. It lets you ask to be admitted for a certain purpose and time. It is a bit like a ticket that lets you wait in line at the door. In most countries, the officer at the border still makes the final decision.",
       {table:[["Kind","What it is for","Example"],["Short-stay visit","Tourism, business meetings, family visits","A Schengen visa: up to 90 days in any 180"],["Study","A course at a school or university","A student visa tied to a place on a course"],["Work","A job, often with a named employer","A temporary skilled-worker visa"],["Family","Joining a spouse, parent or child","A family reunion visa"]]},
       "Many people never need a visa for short trips, because their country has a **visa waiver** with the destination. Some destinations ask visa-free travelers to get **online travel permission** before they fly. Examples are the United States’ ESTA, Canada’s eTA and the United Kingdom’s ETA. It is quicker than a visa, but it is still a check before travel.",
@@ -303,7 +303,7 @@ ICA.addUnit({
     {h:"Rules change over time", body:[
       "Birth rules are political choices, and they change. The United Kingdom ended automatic citizenship for children born there in **1983**. Australia followed in **1986**, and New Zealand in **2006**. India narrowed its rule in two steps, in **1987** and **2004**. In Ireland, a 2004 referendum ended automatic citizenship for children born from **2005** to parents without enough residence.",
       "Germany moved the other way. From **2000**, children born there to long-settled foreign parents could become German. A **2024** reform shortened the residence a parent needs to five years.",
-      "In the United States, citizenship by birth comes from the Fourteenth Amendment to the Constitution (**1868**). A January 2025 executive order tried to deny it to children whose parents were in the country unlawfully or only temporarily. Supporters of the order said the amendment had never meant to cover those children. On 30 June 2026, in *Trump v. Barbara*, the Supreme Court decided 6–3 that such children are citizens at birth, so the order can’t be applied. Debate about the rule continues in politics.",
+      "In the United States, citizenship by birth comes from the Fourteenth Amendment to the Constitution (**1868**). A January 2025 executive order tried to deny it to children whose parents were in the country unlawfully or only temporarily. Supporters of the order said the amendment had never meant to cover those children. On June 30, 2026, in *Trump v. Barbara*, the Supreme Court decided 6–3 that such children are citizens at birth, so the order can’t be applied. Debate about the rule continues in politics.",
       {h:"Your turn 2"},
       "Here are three invented countries:",
       {list:[
@@ -357,10 +357,10 @@ ICA.addUnit({
       ["Germany, 2000","Children born there to long-settled foreign parents could become German","Germany added a form of jus soli; a 2024 reform shortened the residence needed."],
       ["Ireland, 2005","Ended automatic citizenship for children whose parents lacked enough residence","After a referendum in 2004."]
     ]},
-    {id:"e2u11-l2-x10", after:3, type:"mcq", q:"What did the US Supreme Court decide on 30 June 2026 in *Trump v. Barbara*?", options:[
+    {id:"e2u11-l2-x10", after:3, type:"mcq", q:"What did the US Supreme Court decide on June 30, 2026, in *Trump v. Barbara*?", options:[
       {t:"Children born in the US to parents there unlawfully or temporarily are citizens at birth.", ok:true, why:"Right. So the 2025 order can’t be applied. The Court, by 6 votes to 3, read the Fourteenth Amendment as covering these children."},
       {t:"It upheld the 2025 order, ending citizenship by birth for all those children from then on.", why:"The Court decided the opposite: the order can’t be applied."},
-      {t:"It declined to decide the question.", why:"The Court did decide it, on 30 June 2026."},
+      {t:"It declined to decide the question.", why:"The Court did decide it, on June 30, 2026."},
       {t:"It removed the Fourteenth Amendment from the Constitution.", why:"Courts can’t remove parts of the Constitution. The Court applied the amendment."}
     ]},
     {id:"e2u11-l2-x2", after:4, type:"mcq", q:"In an invented case, a child is born in Country A, which grants citizenship only by descent. The parents are citizens of Country B, which grants citizenship only to children born on its own territory. What is the risk?", options:[
@@ -539,8 +539,8 @@ ICA.addUnit({
     {h:"Why a refugee regime?", body:[
       {lead:"Imagine a fire in one house on a street. The family runs out with nothing. Their own house can’t shelter them, so someone else has to. The questions are who, on what terms, and for how long. The refugee regime is the world’s set of answers."},
       "After the First World War, revolutions and collapsing empires left millions of people outside their countries without protection. The League of Nations appointed Fridtjof Nansen as High Commissioner for Refugees in 1921 (his passport for refugees is in Lesson 2). After the Second World War, tens of millions more were displaced in Europe and Asia.",
-      "In December 1950 the UN General Assembly created the **UN High Commissioner for Refugees** (UNHCR), which began work on 1 January 1951. On 28 July 1951 a conference in Geneva adopted the **Convention relating to the Status of Refugees**, usually called the 1951 [[refugee-convention|Refugee Convention]]. It came into force in 1954.",
-      "The Convention had two limits. It covered only people who became refugees because of events before 1 January 1951. And each state could choose to apply it only to events in Europe. The **1967 Protocol** removed both limits for the states that joined it. Today the two treaties are read together.",
+      "In December 1950 the UN General Assembly created the **UN High Commissioner for Refugees** (UNHCR), which began work on January 1, 1951. On July 28, 1951, a conference in Geneva adopted the **Convention relating to the Status of Refugees**, usually called the 1951 [[refugee-convention|Refugee Convention]]. It came into force in 1954.",
+      "The Convention had two limits. It covered only people who became refugees because of events before January 1, 1951. And each state could choose to apply it only to events in Europe. The **1967 Protocol** removed both limits for the states that joined it. Today the two treaties are read together.",
       "As of November 2026, the UN Treaty Collection lists 146 states parties to the Convention and 147 to the Protocol. In all, 149 states are party to one or both. Several countries that host many refugees are not parties, including Bangladesh, India, Jordan, Lebanon, Malaysia, Pakistan and Thailand. They work with UNHCR through other arrangements. Türkiye is a party, but it keeps the old limit to events in Europe. So most refugees there are protected under its national law instead."
     ]},
     {h:"The definition in five parts", body:[
@@ -568,8 +568,8 @@ ICA.addUnit({
       "Some of these people are protected in other ways, as Lesson 7 shows. And two regions chose a wider definition."
     ]},
     {h:"Wider definitions: Africa and Latin America", body:[
-      "The **OAU Convention Governing the Specific Aspects of Refugee Problems in Africa** was adopted in Addis Ababa on 10 September 1969 and came into force in 1974 ([[oau-refugee-convention|OAU Refugee Convention]]). It keeps the 1951 definition. In Article I(2), it adds people who flee because of “external aggression, occupation, foreign domination or events seriously disturbing public order”. It also bans rejection at the frontier, and it says return home must be voluntary.",
-      "The **Cartagena Declaration on Refugees** (22 November 1984) came from a meeting of government officials and experts on Central America ([[cartagena-declaration|Cartagena Declaration]]). It recommends also treating as refugees people whose lives, safety or freedom are threatened by “generalized violence, foreign aggression, internal conflicts, massive violation of human rights or other circumstances which have seriously disturbed public order.” It is a declaration, not a treaty. But many Latin American countries have written its definition into their national laws.",
+      "The **OAU Convention Governing the Specific Aspects of Refugee Problems in Africa** was adopted in Addis Ababa on September 10, 1969, and came into force in 1974 ([[oau-refugee-convention|OAU Refugee Convention]]). It keeps the 1951 definition. In Article I(2), it adds people who flee because of “external aggression, occupation, foreign domination or events seriously disturbing public order”. It also bans rejection at the frontier, and it says return home must be voluntary.",
+      "The **Cartagena Declaration on Refugees** (November 22, 1984) came from a meeting of government officials and experts on Central America ([[cartagena-declaration|Cartagena Declaration]]). It recommends also treating as refugees people whose lives, safety or freedom are threatened by “generalized violence, foreign aggression, internal conflicts, massive violation of human rights or other circumstances which have seriously disturbed public order.” It is a declaration, not a treaty. But many Latin American countries have written its definition into their national laws.",
       "Asia and the Middle East have no regional refugee treaty in force. Cooperation there runs through other channels, such as the Bali Process on people smuggling and trafficking (founded 2002), and national arrangements with UNHCR.",
       {h:"Your turn 2"},
       "Here are the two lists of extra grounds again, side by side:",
@@ -582,7 +582,7 @@ ICA.addUnit({
     {h:"Europe: shared rules for asylum", body:[
       "**Answer to Your turn 2.** Only in the OAU text: **occupation** and **foreign domination**. Only in Cartagena: **generalized violence**, **internal conflicts** and **massive violation of human rights**. Both: aggression from outside (“external aggression”, “foreign aggression”) and serious disturbance of public order.",
       "EU countries apply the 1951 Convention through a shared body of law, the **Common European Asylum System**. It sets common standards for who qualifies, how claims are examined and how applicants are received. It also decides which EU country is responsible for each claim. For years this was done under the **Dublin** rules. In practice, these often made the country of first entry responsible.",
-      "In May 2024 the EU adopted the **Pact on Migration and Asylum**, a package of new laws. It started to apply on **12 June 2026**. In outline, it adds checks (screening) of people who arrive irregularly and faster border procedures for some applicants. It adds a larger fingerprint and face database (Eurodac) and new rules on which state is responsible, replacing Dublin. And it adds a permanent “solidarity” system: other member states help a country under pressure by taking people, paying or giving support.",
+      "In May 2024 the EU adopted the **Pact on Migration and Asylum**, a package of new laws. It started to apply on **June 12, 2026**. In outline, it adds checks (screening) of people who arrive irregularly and faster border procedures for some applicants. It adds a larger fingerprint and face database (Eurodac) and new rules on which state is responsible, replacing Dublin. And it adds a permanent “solidarity” system: other member states help a country under pressure by taking people, paying or giving support.",
       "**Supporters** argue the Pact makes the system faster, fairer between member states and better able to manage arrivals. **Critics**, including many refugee-rights groups, argue that fast border procedures risk weaker safeguards and more detention. How it works in practice is still becoming clear. Check the European Commission and the EU Agency for Asylum for current information.",
       {h:"Your turn 3"},
       "The UN has 193 member states. As of November 2026, 149 states are party to the Convention, the Protocol or both. What percentage of UN members is that? Round to one decimal place. The answer is at the start of the next part.",
@@ -643,11 +643,11 @@ ICA.addUnit({
     ]},
     {id:"e2u11-l3-x1", after:4, type:"order", q:"Put these steps in the building of the refugee regime in time order, earliest first.", items:[
       {t:"The League of Nations creates the Nansen passport", why:"1922, a year after Nansen became High Commissioner for Refugees."},
-      {t:"The 1951 Refugee Convention is adopted in Geneva", why:"28 July 1951, months after UNHCR began work."},
+      {t:"The 1951 Refugee Convention is adopted in Geneva", why:"July 28, 1951, months after UNHCR began work."},
       {t:"The Protocol removes the Convention’s date and geographic limits", why:"1967."},
-      {t:"The OAU adopts its regional refugee convention", why:"10 September 1969, in force 1974."},
-      {t:"The Cartagena Declaration recommends a wider definition in Latin America", why:"22 November 1984."},
-      {t:"The EU Pact on Migration and Asylum starts to apply", why:"12 June 2026, after adoption in May 2024."}
+      {t:"The OAU adopts its regional refugee convention", why:"September 10, 1969, in force 1974."},
+      {t:"The Cartagena Declaration recommends a wider definition in Latin America", why:"November 22, 1984."},
+      {t:"The EU Pact on Migration and Asylum starts to apply", why:"June 12, 2026, after adoption in May 2024."}
     ]}
    ],
    apply:{
@@ -849,7 +849,7 @@ ICA.addUnit({
         "**EU subsidiary protection**: for people who face a real risk of the death penalty, torture, or inhuman or degrading treatment. It also covers a serious threat from indiscriminate violence in armed conflict.",
         "**National forms elsewhere**: Canada protects a “person in need of protection”. Australia added complementary protection to its law in 2012."
       ]},
-      "[[temporary-protection|Temporary protection]] is a different tool for mass arrivals. It is quick, group-based protection for a limited time, given without examining each claim first. The EU used its Temporary Protection Directive for the first time in March 2022, for people fleeing the war in Ukraine. In 2026 EU governments extended it until 4 March 2028. It gives rights quickly but can leave people unsure of their future.",
+      "[[temporary-protection|Temporary protection]] is a different tool for mass arrivals. It is quick, group-based protection for a limited time, given without examining each claim first. The EU used its Temporary Protection Directive for the first time in March 2022, for people fleeing the war in Ukraine. In 2026 EU governments extended it until March 4, 2028. It gives rights quickly but can leave people unsure of their future.",
       {h:"Your turn 3"},
       "Write 3–5 sentences in your notes comparing temporary protection with refugee status. Check your text against this list:",
       {list:[
@@ -966,7 +966,7 @@ ICA.addUnit({
     ]},
     {h:"The Global Compact on Refugees (2018)", body:[
       "**Answer to Your turn 2.** Only **situation 1** is protracted: it meets all three conditions. Situation 2 has fewer than 25,000 people. Situation 3 has lasted less than five years. Situation 4 is in a high-income country, which UNHCR’s definition leaves out.",
-      "Most refugees live in low- and middle-income countries near the place they fled, so the costs of hosting fall unevenly. In 2016 the UN General Assembly adopted the New York Declaration for Refugees and Migrants, which led to two agreements. The General Assembly affirmed the [[global-compact-refugees|Global Compact on Refugees]] on 17 December 2018: 181 states voted in favor, the United States and Hungary voted against, and three abstained. Its partner, the Global Compact for Migration, is in Lesson 10.",
+      "Most refugees live in low- and middle-income countries near the place they fled, so the costs of hosting fall unevenly. In 2016 the UN General Assembly adopted the New York Declaration for Refugees and Migrants, which led to two agreements. The General Assembly affirmed the [[global-compact-refugees|Global Compact on Refugees]] on December 17, 2018: 181 states voted in favor, the United States and Hungary voted against, and three abstained. Its partner, the Global Compact for Migration, is in Lesson 10.",
       "It is not legally binding. It has four objectives:",
       {ol:[
         "Ease the pressures on host countries.",
@@ -1068,7 +1068,7 @@ ICA.addUnit({
     {h:"Externalization: control beyond the border", body:[
       "[[externalisation|Externalization]] means a state or group of states acting beyond its own borders to prevent or manage arrivals. It can mean paying for or training other countries’ border forces. It can mean agreements for those countries to stop departures or take people back. It can also mean handling asylum claims in another country, often called **offshore processing**.",
       {list:[
-        "**The EU–Turkey Statement** (18 March 2016): Türkiye agreed to take back people arriving irregularly in the Greek islands, with EU funding for refugees in Türkiye.",
+        "**The EU–Turkey Statement** (March 18, 2016): Türkiye agreed to take back people arriving irregularly in the Greek islands, with EU funding for refugees in Türkiye.",
         "**Italy and Libya** (from 2017): Italy has supported Libya’s coastguard to stop departures.",
         "**Australia’s offshore processing** of people arriving by boat, at various times since 2001, in Nauru (renamed Naoero in 2026) and Papua New Guinea.",
         "**The UK–Rwanda plan** (agreed 2022). The UK Supreme Court found it unlawful in November 2023, on the evidence then before it. A new UK government dropped it in July 2024, before anyone was removed by force.",
@@ -1200,13 +1200,13 @@ ICA.addUnit({
     {h:"The Global Compact for Migration", body:[
       "**Answer to Your turn 1.** 360,000 ÷ 2,400,000 × 100 = **15%**. About one worker in seven is a migrant.",
       "Think of neighbors who agree on a shared plan for their street. No one is forced to sign, and nobody enforces it. But everyone knows what was promised and can be reminded of it. That is roughly what a global compact is.",
-      "The [[global-compact-migration|Global Compact for Safe, Orderly and Regular Migration]] (GCM) was the first agreement negotiated by UN member states on international migration in all its forms. It was adopted at a conference in Marrakech, Morocco, on 10 December 2018. The UN [[general-assembly|General Assembly]] endorsed it on 19 December 2018: 152 votes in favor, 5 against and 12 abstentions. The five against were the Czech Republic, Hungary, Israel, Poland and the United States.",
+      "The [[global-compact-migration|Global Compact for Safe, Orderly and Regular Migration]] (GCM) was the first agreement negotiated by UN member states on international migration in all its forms. It was adopted at a conference in Marrakech, Morocco, on December 10, 2018. The UN [[general-assembly|General Assembly]] endorsed it on December 19, 2018: 152 votes in favor, 5 against and 12 abstentions. The five against were the Czech Republic, Hungary, Israel, Poland and the United States.",
       "It sets out **23 objectives**. They range from better data and fair recruitment to saving lives, fighting [[migrant-smuggling|smuggling]] and [[human-trafficking|trafficking]], and cheaper remittances. It says plainly that it is **not legally binding**, and it confirms each state’s right to set its own migration policy. States review progress at the **International Migration Review Forum**, every four years (2022, and May 2026).",
       "**Supporters** say it gives a shared language and framework for an issue no state can manage alone. **Critics** in some countries argued it could limit national control; its text says it doesn’t. Others argue the opposite: that a non-binding text is too weak to protect migrants."
     ]},
     {h:"Treaties that protect migrant workers", body:[
       {table:[["Instrument","Year","What it does"],["ILO Convention 97, Migration for Employment","1949","Equal treatment with nationals on pay and conditions for lawfully resident migrant workers"],["ILO Convention 143, Migrant Workers","1975","Action against abusive migration conditions; equal opportunity"],["ILO Convention 189, Domestic Workers","2011","Labor rights for domestic workers, many of them migrants"],["UN Migrant Workers Convention","Adopted 1990, in force 2003","Human rights of all migrant workers and families, including those in an irregular situation"]]},
-      "The UN’s [[migrant-workers-convention|Migrant Workers Convention]] was adopted on 18 December 1990, a date now marked as International Migrants Day. It came into force on 1 July 2003. Part III lists rights for **all** migrant workers, whatever their status. Examples are protection from forced labor, and the rule that only authorized officials may take away identity documents. Part IV adds rights for those with regular status.",
+      "The UN’s [[migrant-workers-convention|Migrant Workers Convention]] was adopted on December 18, 1990, a date now marked as International Migrants Day. It came into force on July 1, 2003. Part III lists rights for **all** migrant workers, whatever their status. Examples are protection from forced labor, and the rule that only authorized officials may take away identity documents. Part IV adds rights for those with regular status.",
     ]},
     {h:"Why few destination states ratify it", body:[
       "Its [[ratification]] pattern is striking. As of November 2026 the UN Treaty Collection lists **60** states parties; the most recent were Côte d’Ivoire (2023) and Zimbabwe (2024). Almost all are mainly countries of origin, such as Mexico, the Philippines, Sri Lanka, Morocco, Ghana and Indonesia. Few of the main destination countries in Europe, North America, the Gulf or East Asia have joined.",
@@ -1231,7 +1231,7 @@ ICA.addUnit({
     {h:"Reforms, and the cost of recruitment", body:[
       "Several states have reformed kafala:",
       {list:[
-        "**Qatar** removed exit permits for most workers in stages. On 30 August 2020 it adopted laws letting workers change jobs without a “no objection certificate” from their employer. The laws also set a minimum wage of 1,000 riyals a month plus food and housing allowances, which took effect in 2021. The ILO said this in effect dismantled kafala. Rights groups have continued to report problems with enforcement.",
+        "**Qatar** removed exit permits for most workers in stages. On August 30, 2020, it adopted laws letting workers change jobs without a “no objection certificate” from their employer. The laws also set a minimum wage of 1,000 riyals a month plus food and housing allowances, which took effect in 2021. The ILO said this in effect dismantled kafala. Rights groups have continued to report problems with enforcement.",
         "**Saudi Arabia** began a Labour Reform Initiative in March 2021. It let many private-sector workers change jobs and travel without their employer’s permission, but not domestic workers at first. Further changes, described in the media as ending kafala, were announced in October 2025. Rights groups said implementation would be the test."
       ]},
       {warn:"Before you repeat a claim that a country has “abolished kafala”, check three things: the date, the official source, and which workers are covered, including domestic workers."},
@@ -1254,7 +1254,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u11-l5-x1", after:1, type:"mcq", q:"Which statement about the Global Compact for Migration is accurate?", options:[
-      {t:"It has 23 objectives and is not legally binding.", ok:true, why:"Right. It was adopted in Marrakech in December 2018 and confirms states’ right to set their own migration policy. The General Assembly endorsed it on 19 December 2018 by 152 votes to 5, with 12 abstentions."},
+      {t:"It has 23 objectives and is not legally binding.", ok:true, why:"Right. It was adopted in Marrakech in December 2018 and confirms states’ right to set their own migration policy. The General Assembly endorsed it on December 19, 2018, by 152 votes to 5, with 12 abstentions."},
       {t:"It is a binding treaty that obliges states to admit a quota of migrants.", why:"It is non-binding and sets no admission quotas."},
       {t:"It was adopted unanimously by every UN member.", why:"Five states voted against and twelve abstained."},
       {t:"It only covers refugees.", why:"Refugees have their own compact; the GCM covers migration in all its forms."}
@@ -1270,7 +1270,7 @@ ICA.addUnit({
       " ",
       {t:"Employer-tied work visas exist only in the Gulf.", flag:true, why:"Inaccurate. Many countries in many regions have work visas that tie a worker to one employer for a time."},
       " ",
-      {t:"In 2020 Qatar adopted laws letting workers change jobs without a no objection certificate.", flag:false, why:"Accurate: Law No. 19 of 2020, adopted on 30 August 2020."},
+      {t:"In 2020 Qatar adopted laws letting workers change jobs without a no objection certificate.", flag:false, why:"Accurate: Law No. 19 of 2020, adopted on August 30, 2020."},
       " ",
       {t:"Since then, no rights group has reported any problems in Qatar.", flag:true, why:"Not supported. Rights groups have continued to report problems with enforcement."},
       " ",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
     ]},
     {h:"The European Union", body:[
       "The most developed example is the **European Union**. EU citizens may live, work and study in other member states. The rights have been built up since the Treaty of Rome (1957). A key law is a 2004 directive. For stays of more than three months, a person must work, study or have enough money and health insurance.",
-      "The same rights extend to Iceland, Liechtenstein and Norway (through the European Economic Area) and to Switzerland (through its own agreements). The United Kingdom’s free movement with the EU ended on 31 December 2020, after it left the EU.",
+      "The same rights extend to Iceland, Liechtenstein and Norway (through the European Economic Area) and to Switzerland (through its own agreements). The United Kingdom’s free movement with the EU ended on December 31, 2020, after it left the EU.",
       {ex:"Piotr, a Polish citizen, takes a job in Spain. He doesn’t need a work permit.\nAmina, a Moroccan citizen who lives legally in France, wants a job in Belgium. EU free movement doesn’t cover her as a non-EU citizen; she must follow Belgium’s rules for third-country nationals.", label:"Worked example: who is covered"},
       {h:"Your turn 1"},
       "In your notes, write whether each person has EU free movement rights in 2026, and why. The answers are at the start of the next part.",
@@ -1339,7 +1339,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Schengen: travel without border checks", body:[
-      "**Answer to Your turn 1.** (1) Yes: Norway takes part through the European Economic Area. (2) No: UK free movement with the EU ended on 31 December 2020. (3) Yes: she is an EU citizen. (4) No: as a non-EU citizen he must follow Austria’s national rules, even though he lives legally in Italy.",
+      "**Answer to Your turn 1.** (1) Yes: Norway takes part through the European Economic Area. (2) No: UK free movement with the EU ended on December 31, 2020. (3) Yes: she is an EU citizen. (4) No: as a non-EU citizen he must follow Austria’s national rules, even though he lives legally in Italy.",
       "Free movement is about the **right to live and work**. The **[[schengen-area|Schengen area]]** is about **border checks**. Its members have removed routine passport checks at the borders between them.",
       {fig:'<svg viewBox="0 0 340 300"><rect class="d-lup" x="56" y="10" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="40" text-anchor="middle">In the EU, not in Schengen</text><text class="s" x="194" y="64" text-anchor="middle">Ireland, Cyprus</text><rect class="d-sage" x="56" y="110" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="140" text-anchor="middle">In both</text><text class="s" x="194" y="164" text-anchor="middle">25 EU countries</text><rect class="d-gold" x="56" y="210" width="276" height="80" rx="8" stroke-width="2"/><text x="194" y="240" text-anchor="middle">In Schengen, not in the EU</text><text class="s" x="194" y="262" text-anchor="middle">Iceland, Liechtenstein,</text><text class="s" x="194" y="280" text-anchor="middle">Norway, Switzerland</text><path class="d-ink" d="M18 14 L10 14 L10 186 L18 186" stroke-width="2" fill="none"/><text x="30" y="104" text-anchor="middle">EU</text><path class="d-ink" d="M44 114 L36 114 L36 286 L44 286" stroke-width="2" fill="none"/><text class="s" x="26" y="232" text-anchor="middle">Sch.</text></svg>', alt:"Three stacked boxes. Top: in the EU, not in Schengen: Ireland and Cyprus. Middle: in both: 25 EU countries. Bottom: in Schengen, not in the EU: Iceland, Liechtenstein, Norway and Switzerland. A bracket on the left marks the top two boxes as the EU; a second bracket marks the bottom two boxes as Schengen.", cap:"The EU and the Schengen area overlap but are not the same (December 2026). Schengen has 29 members."},
       "Bulgaria and Romania became full Schengen members in January 2025. In December 2026 the European Commission said Cyprus was ready to join, but member states had not yet decided. Schengen members may bring back checks at internal borders for a limited time, and several have done so in recent years.",
@@ -1378,7 +1378,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u11-l11-x1", after:1, type:"mcq", q:"Tomás is a UK citizen. In 2026 he wants to take a job in the Netherlands. Does EU free movement give him the right to do so?", options:[
-      {t:"No: UK free movement with the EU ended on 31 December 2020.", ok:true, why:"Right. Since the end of 2020 UK citizens moving to an EU country follow that country’s rules for non-EU citizens."},
+      {t:"No: UK free movement with the EU ended on December 31, 2020.", ok:true, why:"Right. Since the end of 2020 UK citizens moving to an EU country follow that country’s rules for non-EU citizens."},
       {t:"Yes: the UK is still in the European Economic Area.", why:"The UK left the EU and is not in the European Economic Area."},
       {t:"Yes, because the Netherlands is in Schengen.", why:"Schengen is about border checks, not the right to work."},
       {t:"Only if he first becomes a Dutch citizen.", why:"He can apply for a work permit under Dutch rules; he doesn’t need citizenship to work."}
@@ -1658,7 +1658,7 @@ ICA.addUnit({
      ],
      pro:[
       "Researchers compare nationality laws using the GLOBALCIT observatory’s databases, which code modes of acquisition and loss country by country. Two long-term trends stand out: wider acceptance of dual citizenship since the late 20th century, and, in several former jus soli countries outside the Americas, a move to conditional jus soli (UK 1983, Australia 1986, India 1987 and 2004, Ireland 2005, New Zealand 2006). Germany moved the other way in 2000 and 2024.",
-      "In the United States, a January 2025 executive order sought to limit birthright citizenship under the Fourteenth Amendment (1868) for children of parents present unlawfully or temporarily. On 30 June 2026 the Supreme Court (*Trump v. Barbara*, 6–3) held that such children are citizens at birth, so the order cannot be applied. Political debate about the rule continues.",
+      "In the United States, a January 2025 executive order sought to limit birthright citizenship under the Fourteenth Amendment (1868) for children of parents present unlawfully or temporarily. On June 30, 2026, the Supreme Court (*Trump v. Barbara*, 6–3) held that such children are citizens at birth, so the order cannot be applied. Political debate about the rule continues.",
       "Gender discrimination in nationality laws, where mothers cannot pass nationality to children on equal terms with fathers, remains in a minority of countries (UNHCR has counted about two dozen) and is a recognized cause of statelessness. CEDAW Article 9 requires equal rights.",
       "**Citizenship by investment** schemes, in which states grant citizenship in return for a large investment or payment, raise debates about the meaning of membership. In April 2025 the Court of Justice of the EU ruled (*Commission v Malta*) that Malta’s scheme breached EU law: granting nationality in what amounts to a commercial transaction is incompatible with the special relationship of solidarity and good faith between a member state and its nationals, on which EU citizenship rests.",
       "Political theorists debate whether long-term residents should gain the vote through easier naturalization or through residence-based voting rights. Some states already extend voting to non-citizens: EU citizens in local elections in other member states, permanent residents in New Zealand’s national elections, and foreign residents after five years in Chile."
@@ -1680,17 +1680,17 @@ ICA.addUnit({
       {key:"A refugee is a person already in need of international protection; recognition confirms this status, it doesn’t create it."}
      ],
      builder:[
-      "**Timeline.** UNHCR began work on 1 January 1951; the Convention was adopted on 28 July 1951 (in force 1954); the Protocol dates from 1967. UNHCR’s Handbook explains that recognition is **declaratory**.",
+      "**Timeline.** UNHCR began work on January 1, 1951; the Convention was adopted on July 28, 1951 (in force 1954); the Protocol dates from 1967. UNHCR’s Handbook explains that recognition is **declaratory**.",
       "**The five tests**: outside the country; well-founded fear; persecution (serious harm, by state or non-state actors where the state fails to protect); one of five Convention grounds; no available protection at home.",
       "**Rights** (Articles 3–34) include non-discrimination, access to courts, education, public relief, work, identity papers and travel documents, and protection from penalties for irregular entry (Article 31).",
       "**Cessation** (Article 1C) ends status when protection is no longer needed (for example voluntary re-establishment or fundamental, lasting change in the country). **Exclusion** (Article 1F) denies status where there are serious reasons to believe a person committed crimes against peace, war crimes, crimes against humanity, serious non-political crimes before admission, or acts contrary to UN purposes.",
-      {table:[["Regional instrument","What it adds"],["OAU Convention (1969, in force 1974)","External aggression, occupation, foreign domination, events seriously disturbing public order; ban on rejection at the frontier; voluntary repatriation"],["Cartagena Declaration (1984)","Generalized violence, foreign aggression, internal conflicts, massive human rights violations; non-binding but widely written into national law"],["EU asylum law","Common standards, subsidiary protection and responsibility rules; the 2024 Pact applies from 12 June 2026"]]}
+      {table:[["Regional instrument","What it adds"],["OAU Convention (1969, in force 1974)","External aggression, occupation, foreign domination, events seriously disturbing public order; ban on rejection at the frontier; voluntary repatriation"],["Cartagena Declaration (1984)","Generalized violence, foreign aggression, internal conflicts, massive human rights violations; non-binding but widely written into national law"],["EU asylum law","Common standards, subsidiary protection and responsibility rules; the 2024 Pact applies from June 12, 2026"]]}
      ],
      pro:[
       "Several major host states are not parties, including Bangladesh, India, Jordan, Lebanon, Malaysia, Pakistan and Thailand; protection there relies on national practice, memoranda with UNHCR and customary law. Türkiye maintains the Convention’s geographic limitation, protecting most non-European refugees under national law (including temporary protection).",
       "Interpretation of “particular social group” has expanded through national case law and UNHCR guidelines to include, in many jurisdictions, groups defined by sexual orientation, gender identity and some gender-based harms. “Persecution” is not defined in the Convention; it is read through human rights law.",
       "Article 1D concerns people receiving protection or assistance from other UN agencies (in practice Palestine refugees assisted by UNRWA), and Article 1E people treated as nationals in their country of residence. Exclusion is applied individually with procedural safeguards.",
-      "The EU **Pact on Migration and Asylum**, adopted in May 2024 and applicable from 12 June 2026, includes screening at external borders, a wider use of border procedures, a revised Eurodac database, a regulation replacing the Dublin system and a permanent solidarity mechanism. Supporters stress speed and fairer sharing among member states; critics, including many NGOs, warn about safeguards and detention at borders. Denmark has an opt-out from EU asylum law, though it applies some responsibility and Eurodac rules through separate agreements with the EU.",
+      "The EU **Pact on Migration and Asylum**, adopted in May 2024 and applicable from June 12, 2026, includes screening at external borders, a wider use of border procedures, a revised Eurodac database, a regulation replacing the Dublin system and a permanent solidarity mechanism. Supporters stress speed and fairer sharing among member states; critics, including many NGOs, warn about safeguards and detention at borders. Denmark has an opt-out from EU asylum law, though it applies some responsibility and Eurodac rules through separate agreements with the EU.",
       "Asia-Pacific and the Middle East have no regional refugee treaty in force; the Bali Process (2002) addresses smuggling and trafficking. The AU’s Kampala Convention (2009, in force 2012) is the first binding regional treaty on internally displaced persons."
      ]
     },
@@ -1742,7 +1742,7 @@ ICA.addUnit({
       {key:"The compacts set shared goals for cooperation; they don’t override national migration policy."}
      ],
      builder:[
-      {table:[["","GCM","GCR"],["Adopted","Marrakech, 10 Dec 2018; endorsed by the General Assembly 19 Dec 2018","Affirmed by the General Assembly 17 Dec 2018"],["Vote","152 for, 5 against, 12 abstentions","181 for, 2 against, 3 abstentions"],["Content","23 objectives","4 objectives plus a program of action"],["Follow-up","International Migration Review Forum every four years (2022, 2026)","Global Refugee Forum every four years (2019, 2023)"]]},
+      {table:[["","GCM","GCR"],["Adopted","Marrakech, Dec 10, 2018; endorsed by the General Assembly Dec 19, 2018","Affirmed by the General Assembly Dec 17, 2018"],["Vote","152 for, 5 against, 12 abstentions","181 for, 2 against, 3 abstentions"],["Content","23 objectives","4 objectives plus a program of action"],["Follow-up","International Migration Review Forum every four years (2022, 2026)","Global Refugee Forum every four years (2019, 2023)"]]},
       "The five states voting against the GCM were the Czech Republic, Hungary, Israel, Poland and the United States. The United States and Hungary voted against the GCR; the Dominican Republic, Eritrea and Libya abstained.",
       "The GCR’s four objectives are to ease pressures on host countries, enhance refugee self-reliance, expand access to third-country solutions, and support conditions in countries of origin for return in safety and dignity.",
       "The GCM reaffirms “the sovereign right of States to determine their national migration policy”. Its objective 13 commits states to use immigration detention only as a last resort and to work toward alternatives.",
@@ -1773,8 +1773,8 @@ ICA.addUnit({
      ],
      builder:[
       "**ILO instruments**: C97 Migration for Employment (Revised), 1949; C143 Migrant Workers (Supplementary Provisions), 1975; C189 Domestic Workers, 2011; and the ILO’s fair recruitment guidance, including the principle that workers should not be charged recruitment fees.",
-      "**The UN Migrant Workers Convention** was adopted on 18 December 1990 and entered into force on 1 July 2003. Part III covers rights of all migrant workers (for example, Article 21 forbids anyone except authorized officials to confiscate identity documents); Part IV covers additional rights for those in a regular situation. As of November 2026 the UN Treaty Collection listed 60 states parties (the most recent, Zimbabwe, in November 2024), mostly countries of origin (such as Mexico, the Philippines, Sri Lanka, Morocco, Ghana and Indonesia). The main destination states in Western Europe, the United States, Canada and the Gulf have not ratified it.",
-      "**Kafala reforms**: Qatar adopted laws on 30 August 2020 allowing job changes without an employer’s “no objection certificate” and a minimum wage of QAR 1,000 plus allowances (in force 2021), after removing most exit permits; the ILO said this effectively dismantled kafala. Saudi Arabia’s 2021 Labour Reform Initiative let many private-sector workers change jobs and travel without employer permission, initially excluding domestic workers; further changes were announced in October 2025.",
+      "**The UN Migrant Workers Convention** was adopted on December 18, 1990, and entered into force on July 1, 2003. Part III covers rights of all migrant workers (for example, Article 21 forbids anyone except authorized officials to confiscate identity documents); Part IV covers additional rights for those in a regular situation. As of November 2026 the UN Treaty Collection listed 60 states parties (the most recent, Zimbabwe, in November 2024), mostly countries of origin (such as Mexico, the Philippines, Sri Lanka, Morocco, Ghana and Indonesia). The main destination states in Western Europe, the United States, Canada and the Gulf have not ratified it.",
+      "**Kafala reforms**: Qatar adopted laws on August 30, 2020, allowing job changes without an employer’s “no objection certificate” and a minimum wage of QAR 1,000 plus allowances (in force 2021), after removing most exit permits; the ILO said this effectively dismantled kafala. Saudi Arabia’s 2021 Labour Reform Initiative let many private-sector workers change jobs and travel without employer permission, initially excluding domestic workers; further changes were announced in October 2025.",
       "**Recruitment.** Many workers pay large fees to agents before leaving home and start work in debt. The ILO’s fair recruitment principles say workers should not be charged recruitment fees or related costs."
      ],
      pro:[
@@ -1782,7 +1782,7 @@ ICA.addUnit({
       "Research on **employer-tied visas** is comparative: temporary labor migration programs in Asia, the Gulf, Europe, North America and the Pacific vary in how easily workers can change employer, bring family or move to permanent status. Martin Ruhs’s work on the “price of rights” argues that destination states trade off the number of temporary workers admitted against the rights they receive; critics contest how general that trade-off is.",
       "Evaluating reforms requires distinguishing legal change from implementation: whether workers know their rights, whether complaint mechanisms work, whether domestic workers are covered, and whether recruitment debts persist. ILO and rights-group reports should be read with their dates.",
       "Figures: ILO global estimates (released December 2024) found 68.4 percent of migrant workers in high-income countries and a heavy concentration in services and care; women migrants were especially concentrated in care work.",
-      "International Migrants Day, 18 December, marks the anniversary of the 1990 Convention’s adoption and is a common date for new statistics and campaigns."
+      "International Migrants Day, December 18, marks the anniversary of the 1990 Convention’s adoption and is a common date for new statistics and campaigns."
      ]
     },
     related:["global-compacts","remittances","free-movement-regimes","borders-and-sovereignty","human-rights-regime"],
@@ -1801,8 +1801,8 @@ ICA.addUnit({
       "Free movement usually covers citizens of member states only, not everyone living there."
      ],
      builder:[
-      {table:[["Regime","Key dates","Main rights"],["EU, EEA and Switzerland","Treaty of Rome 1957; Directive 2004/38","Live, work and study; stays over three months need work, study or sufficient means and health cover"],["ECOWAS","Protocol of 29 May 1979","Visa-free entry up to 90 days; residence and establishment phases partly implemented"],["Mercosur Residence Agreement","Signed 2002, in force 2009","Two-year residence and work permit, convertible to permanent; based on nationality and a clean criminal record"],["AU Free Movement Protocol","Adopted 29 January 2018","Entry, residence, establishment; needs 15 ratifications; 4 by mid-2026 (Mali, Niger, Rwanda, São Tomé and Príncipe)"]]},
-      "**Schengen** is about border checks. It has 29 members. Ireland and Cyprus are in the EU but not Schengen (in December 2026 the Commission said Cyprus was ready to join); Iceland, Liechtenstein, Norway and Switzerland are in Schengen but not the EU. Bulgaria and Romania became full members in January 2025. The UK’s free movement with the EU ended on 31 December 2020.",
+      {table:[["Regime","Key dates","Main rights"],["EU, EEA and Switzerland","Treaty of Rome 1957; Directive 2004/38","Live, work and study; stays over three months need work, study or sufficient means and health cover"],["ECOWAS","Protocol of May 29, 1979","Visa-free entry up to 90 days; residence and establishment phases partly implemented"],["Mercosur Residence Agreement","Signed 2002, in force 2009","Two-year residence and work permit, convertible to permanent; based on nationality and a clean criminal record"],["AU Free Movement Protocol","Adopted January 29, 2018","Entry, residence, establishment; needs 15 ratifications; 4 by mid-2026 (Mali, Niger, Rwanda, São Tomé and Príncipe)"]]},
+      "**Schengen** is about border checks. It has 29 members. Ireland and Cyprus are in the EU but not Schengen (in December 2026 the Commission said Cyprus was ready to join); Iceland, Liechtenstein, Norway and Switzerland are in Schengen but not the EU. Bulgaria and Romania became full members in January 2025. The UK’s free movement with the EU ended on December 31, 2020.",
       "Other arrangements: Gulf Cooperation Council citizens’ mobility, the Australia–New Zealand Trans-Tasman Travel Arrangement (1973), the East African Community common market and CARICOM’s free movement of skilled nationals. In January 2025 Burkina Faso, Mali and Niger formally left ECOWAS, which raised questions about future free-movement arrangements with them.",
       "**Why do states agree?** Common reasons include labor-market needs, regional trade and integration, historical ties and the wish to make cross-border life (traders, families, students) legal and simpler. **Why do they hesitate?** Concerns include security, pressure on public services, competition for jobs and the cost of building identity and border systems that make the rules work."
      ],
@@ -1860,7 +1860,7 @@ ICA.addUnit({
       "Both are found in many regions, not only in Europe or Australia, and both are often in the news; check the date of any report you read."
      ],
      builder:[
-      "**Examples (with dates)**: the EU–Turkey Statement (18 March 2016); Italy’s cooperation with Libya (from 2017); Australia’s offshore processing in Nauru (renamed Naoero in 2026) and Papua New Guinea at various times since 2001; the UK–Rwanda arrangement (agreed 2022, held unlawful by the UK Supreme Court in November 2023 on the evidence then available, and abandoned in July 2024 before any enforced removals had taken place); Italy’s 2023 protocol with Albania.",
+      "**Examples (with dates)**: the EU–Turkey Statement (March 18, 2016); Italy’s cooperation with Libya (from 2017); Australia’s offshore processing in Nauru (renamed Naoero in 2026) and Papua New Guinea at various times since 2001; the UK–Rwanda arrangement (agreed 2022, held unlawful by the UK Supreme Court in November 2023 on the evidence then available, and abandoned in July 2024 before any enforced removals had taken place); Italy’s 2023 protocol with Albania.",
       "**Legal limits.** Non-refoulement applies wherever a state exercises control ({{non-refoulement}}); *Hirsi Jamaa v. Italy* (2012) applied it to interceptions at sea.",
       "**Detention standards.** UNHCR’s 2012 Detention Guidelines say seeking asylum is not unlawful, and detention should be lawful, necessary, reasonable and proportionate in each case, and a last resort. GCM objective 13 commits states to use detention only as a last resort and to work toward alternatives such as reporting, case management and community placement.",
       {table:[["Policy","For (as argued)","Against (as argued)"],["Externalization","Deters dangerous journeys; disrupts smuggling; shares tasks with transit states","Shifts responsibility; risk of refoulement and abuse; weak oversight"],["Detention","Ensures identity checks and removals; prevents absconding","Mental-health harm; costly; alternatives often effective"]]},
@@ -2037,10 +2037,10 @@ ICA.addUnit({
      {t:"It narrowed the refugee definition.", why:"It recommends a wider definition. It adds generalized violence and massive human rights violations."},
      {t:"It created the European asylum system.", why:"It concerns Latin America, especially Central America."}]},
    {id:"e2u11-q25", lesson:"e2u11-l3", level:1, q:"When did the EU Pact on Migration and Asylum start to apply?", options:[
-     {t:"12 June 2026, after adoption in May 2024", ok:true, why:"Correct. The package was adopted in May 2024 and its rules became fully applicable on 12 June 2026."},
+     {t:"June 12, 2026, after adoption in May 2024", ok:true, why:"Correct. The package was adopted in May 2024 and its rules became fully applicable on June 12, 2026."},
      {t:"1951, with the Refugee Convention", why:"The Pact is a 2024 EU reform."},
      {t:"1984, with the Cartagena Declaration", why:"Cartagena is a Latin American declaration."},
-     {t:"It has never been adopted.", why:"It was adopted in May 2024 and applies from 12 June 2026."}]},
+     {t:"It has never been adopted.", why:"It was adopted in May 2024 and applies from June 12, 2026."}]},
    {id:"e2u11-q26", lesson:"e2u11-l4", level:3, q:"A recognized refugee returns voluntarily to live permanently in her home country after conditions there change greatly. What does the Convention say?", options:[
      {t:"Her refugee status can cease (Article 1C).", ok:true, why:"Right. Protection is no longer needed. Voluntary re-establishment and fundamental, lasting change are cessation grounds."},
      {t:"She is excluded for having committed a crime.", why:"Exclusion (Article 1F) concerns serious crimes, not returning home."},
@@ -2085,7 +2085,7 @@ ICA.addUnit({
      {t:"Very wide support, but not every state: 181 in favor and 2 against", ok:true, why:"Correct. The United States and Hungary voted against, and three states abstained. Almost every other UN member voted in favor."},
      {t:"Every UN member state voted in favor.", why:"It was not unanimous: two states voted against and three abstained."},
      {t:"Most UN member states voted against it.", why:"The opposite: 181 states voted in favor and only 2 against."},
-     {t:"It was never put to the General Assembly.", why:"The Assembly affirmed it on 17 December 2018."}]},
+     {t:"It was never put to the General Assembly.", why:"The Assembly affirmed it on December 17, 2018."}]},
    {id:"e2u11-q35", lesson:"e2u11-l10", level:2, q:"What do UNHCR’s 2012 Detention Guidelines say about detaining asylum seekers?", options:[
      {t:"Detention should be a necessary, proportionate last resort.", ok:true, why:"Correct. Seeking asylum is not unlawful. They also encourage alternatives to detention."},
      {t:"All asylum seekers should be detained until a decision is made.", why:"The guidelines say the opposite: detention should be exceptional."},
@@ -2105,13 +2105,13 @@ ICA.addUnit({
      {t:"Its parties are mostly countries of origin.", ok:true, why:"Correct. It has 60 parties (November 2026); the main destination countries in Western Europe, the United States, Canada and the Gulf have not ratified it. Scholars offer several explanations for this pattern."},
      {t:"Every UN member has ratified it.", why:"It has 60 parties, far fewer than the UN’s membership."},
      {t:"Only destination countries have ratified it.", why:"It is the reverse: mostly countries of origin."},
-     {t:"It has never entered into force.", why:"It entered into force on 1 July 2003."}]},
+     {t:"It has never entered into force.", why:"It entered into force on July 1, 2003."}]},
    {id:"e2u11-q39", lesson:"e2u11-l5", level:1, q:"Under the classic kafala system, what was a worker’s legal residence tied to?", options:[
      {t:"A sponsor, usually the employer", ok:true, why:"Correct. Changing jobs or leaving could need the sponsor’s permission."},
      {t:"The UN", why:"Kafala is a national system in some Middle Eastern states."},
      {t:"The worker’s trade union", why:"Residence depended on the sponsor, not a union."},
      {t:"Nothing: workers had full freedom to change jobs", why:"Restrictions on changing jobs were a central feature."}]},
-   {id:"e2u11-q40", lesson:"e2u11-l5", level:2, q:"What did Qatar’s laws of 30 August 2020 do?", options:[
+   {id:"e2u11-q40", lesson:"e2u11-l5", level:2, q:"What did Qatar’s laws of August 30, 2020, do?", options:[
      {t:"Let workers change jobs and set a minimum wage", ok:true, why:"Correct. Workers no longer needed an employer’s no objection certificate, and the minimum wage covers all workers. The ILO said this effectively dismantled kafala; enforcement has remained a concern for rights groups."},
      {t:"Introduced kafala for the first time", why:"Kafala existed long before; these laws reformed it."},
      {t:"Banned all foreign workers", why:"The laws changed workers’ rights; they didn’t ban migration."},

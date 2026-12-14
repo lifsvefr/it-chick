@@ -348,7 +348,7 @@ ICA.addUnit({
         ["2008","The foreign ministry names the cartoon robot cat Doraemon an “anime ambassador”, part of [[pop-culture-diplomacy|pop-culture diplomacy]]"],
         ["2010","The Ministry of Economy, Trade and Industry (METI) creates an office to promote creative industries abroad"],
         ["2013","The Cool Japan Fund, a public–private investment fund, is set up"],
-        ["2026","After years of reported losses, Japanese media reported in August 2026 that METI planned to stop new funding. A review was under way, and no final decision had been announced at the time"]
+        ["2026","After years of reported losses, Japanese media reported in August 2026 that METI planned to stop new funding. In December 2026 a METI expert panel recommended closing the fund quickly instead of waiting for its 2034 end date, and the minister said METI would move ahead"]
       ]},
       "Scholars are divided on what Cool Japan shows. Supporters say the state helped firms reach markets they could not reach alone. Critics say the fund picked weak investments. They add that the boom in anime and manga abroad came from fans, streaming platforms and companies, not from policy. Iwabuchi Kōichi (2015) called the approach **[[brand-nationalism|brand nationalism]]**. In his view, it turns popular culture into a national asset and narrows “Japan” to images that sell. In doing so, he argued, it leaves out the country’s diversity and its neighbors’ memories of war (see {{japan-and-neighbours}})."
     ]},
@@ -370,7 +370,7 @@ ICA.addUnit({
     ]},
     {h:"India: cinema, yoga and diaspora", body:[
       "India founded the Indian Council for Cultural Relations in 1950. Its best-known cultural export, popular cinema, owes little to the state. Raj Kapoor’s *Awaara* (1951) was a hit in the Soviet Union. Hindi films have long had audiences in northern Nigeria, the Middle East and Southeast Asia. Note that “Bollywood”, the Mumbai Hindi-language industry, is only part of Indian cinema. *RRR* (2022), whose song “Naatu Naatu” won an Oscar in 2023, is a Telugu film.",
-      "The government also promotes yoga. Prime Minister Narendra Modi proposed it at the UN in 2014. On 11 December 2014 the General Assembly adopted resolution 69/131, with 177 co-sponsors, making 21 June the International Day of Yoga. Daya Kishan Thussu’s *Communicating India’s Soft Power: Buddha to Bollywood* (2013) surveys these assets and the Indian [[diaspora]]. He argues that they are not yet matched by a strategy for converting them into influence. The writer and politician Shashi Tharoor has long made a related point. In his view, India’s soft power lies mainly in its society (its films, music, food and cricket) rather than in government campaigns."
+      "The government also promotes yoga. Prime Minister Narendra Modi proposed it at the UN in 2014. On December 11, 2014, the General Assembly adopted resolution 69/131, with 177 co-sponsors, making June 21 the International Day of Yoga. Daya Kishan Thussu’s *Communicating India’s Soft Power: Buddha to Bollywood* (2013) surveys these assets and the Indian [[diaspora]]. He argues that they are not yet matched by a strategy for converting them into influence. The writer and politician Shashi Tharoor has long made a related point. In his view, India’s soft power lies mainly in its society (its films, music, food and cricket) rather than in government campaigns."
     ]},
     {h:"Why many scholars distrust branding", body:[
       "Nadia Kaneva (2011) reviewed the field and called for critical research. Melissa Aronczyk’s *Branding the Nation* (2013) studied the consultants behind national campaigns. Their main concerns:",
@@ -423,7 +423,7 @@ ICA.addUnit({
       {t:"Japan bans foreign films.", why:"Japan imports many films; this is not his point."}
     ]},
     {id:"e4u8-l3-x6", type:"spot", q:"Tap each claim in this draft that is **inaccurate or overstated**.", ask:"inaccurate or overstated", parts:[
-      {t:"The UN General Assembly made 21 June the International Day of Yoga in December 2014.", flag:false, why:"Accurate: resolution 69/131, adopted on 11 December 2014."},
+      {t:"The UN General Assembly made June 21 the International Day of Yoga in December 2014.", flag:false, why:"Accurate: resolution 69/131, adopted on December 11, 2014."},
       " ",
       {t:"*RRR*, whose song won an Oscar in 2023, is a typical Bollywood film.", flag:true, why:"Inaccurate: *RRR* is a Telugu-language film. Bollywood is the Hindi-language industry, one part of Indian cinema."},
       " ",
@@ -877,7 +877,7 @@ ICA.addUnit({
       {warn:"The term is contested. Chinese officials and state media called it a smear; some scholars think it blurs the line between ordinary public diplomacy and manipulation."}
      ],
      builder:[
-      "**Origins.** Walker and Ludwig published “The Meaning of Sharp Power” in *Foreign Affairs* on 16 November 2017; the National Endowment for Democracy released a report on authoritarian influence in the democratic world in December 2017, with case studies from Latin America and Central Europe.",
+      "**Origins.** Walker and Ludwig published “The Meaning of Sharp Power” in *Foreign Affairs* on November 16, 2017; the National Endowment for Democracy released a report on authoritarian influence in the democratic world in December 2017, with case studies from Latin America and Central Europe.",
       "**The claim.** Democracies, they argued, had relied on the soft power paradigm and so failed to see influence that exploits their openness: it “pierces” their information environments rather than attracting them.",
       "**Nye’s response.** Nye (2018) agreed that the difference matters and placed it in methods: soft power relies on openness and voluntary attraction; sharp power on deception, coercion or covert action. Openness is the test, not who the actor is.",
       "**Critiques.** Some scholars argue that democracies also run covert influence operations, so a term aimed at authoritarian states risks a double standard; others say existing words (propaganda, influence operations, information warfare) already cover it. Chinese commentary rejected the term as part of a campaign against China.",
@@ -1368,7 +1368,7 @@ ICA.addUnit({
      {t:"Concerns about Confucius Institutes are entirely invented.", why:"Dismisses documented concerns, such as those in the 2019 US review."},
      {t:"Confucius Institutes work exactly like the Goethe-Institut.", why:"Inaccurate: most are placed inside host institutions, unlike the Goethe-Institut’s own centers."}]},
    {id:"e4u8-q24", lesson:"e4u8-l3", level:1, q:"Which policy step belongs to Japan’s Cool Japan approach?", options:[
-     {t:"Setting up the Cool Japan Fund in 2013 to invest in creative businesses abroad", ok:true, why:"Correct. Its results were widely criticized, and in 2026 its future was under review."},
+     {t:"Setting up the Cool Japan Fund in 2013 to invest in creative businesses abroad", ok:true, why:"Correct. Its results were widely criticized, and in December 2026 a government panel recommended closing it."},
      {t:"Creating the Korea Creative Content Agency", why:"That is South Korea’s agency (2009)."},
      {t:"Launching the International Day of Yoga", why:"That was India’s initiative at the UN (2014)."},
      {t:"Opening the first Confucius Institute", why:"That was China’s program (2004)."}]},
@@ -1378,7 +1378,7 @@ ICA.addUnit({
      {t:"Popular culture cannot cross borders", why:"His earlier work showed how Japanese culture travels in Asia."},
      {t:"Nation branding is the only effective form of public diplomacy", why:"He is a critic of branding."}]},
    {id:"e4u8-q26", lesson:"e4u8-l3", level:1, q:"How did the UN General Assembly create the International Day of Yoga?", options:[
-     {t:"By resolution 69/131 in December 2014", ok:true, why:"Correct. Adopted on 11 December 2014 with 177 co-sponsors, it made 21 June the International Day of Yoga."},
+     {t:"By resolution 69/131 in December 2014", ok:true, why:"Correct. Adopted on December 11, 2014, with 177 co-sponsors, it made June 21 the International Day of Yoga."},
      {t:"By a Security Council decision in 2010", why:"Observance days are created by the General Assembly, and the date is wrong."},
      {t:"By UNESCO’s World Heritage Committee", why:"The Committee lists sites; it does not create international days."},
      {t:"By a vote of the Indian Parliament alone", why:"India proposed it, but the UN General Assembly adopted it."}]},

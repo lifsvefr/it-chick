@@ -54,7 +54,7 @@ ICA.addUnit({
       "Research looks very different across fields, because **the method follows the question**. Two distinctions help you place almost any study.",
       {h:"Empirical or non-empirical?"},
       "[[empirical-research|Empirical research]] collects or analyzes observations of the world: measurements, interviews, surveys, experiments, records. Non-empirical research works mainly with ideas: a mathematical proof, a philosophical argument, a new theory, a legal analysis, a close reading of a novel. Both are research, but they are judged by different standards. For empirical work, the question is: does the evidence support the claim? For non-empirical work, it is: does the argument hold together?",
-      "Empirical evidence comes in two broad kinds. [[quantitative-data|Quantitative data]] is numbers you can count and analyze statistically, such as [[survey]] results or measurements. [[qualitative-data|Qualitative data]] is words, observations and images, such as interview answers or fieldnotes. Many studies use both.",
+      "Empirical evidence comes in two broad kinds. [[quantitative-data|Quantitative data]] is numbers you can count and analyze statistically, such as [[survey]] results or measurements. [[qualitative-data|Qualitative data]] is words, observations and images, such as interview answers or field notes. Many studies use both.",
       {h:"Basic or applied?"},
       "**Basic research** aims to understand how something works, with no immediate use in mind. [[applied-research|Applied research]] aims to solve a practical problem. Many projects mix both, and basic research often turns out to be useful decades later.",
       {table:[
@@ -112,11 +112,11 @@ ICA.addUnit({
    try:[
     {id:"t4u1-l1-x1", type:"sort", q:"Is each activity everyday research (finding out what is already known) or systematic research (making new knowledge that others can check)?", buckets:["Everyday research","Systematic research"], items:[
       {t:"Reading reviews of three laptops before buying one", b:0, why:"Useful, but it gathers what others already know; nothing new is created and shared for checking."},
-      {t:"A health agency surveying 5,000 households about clean water access and publishing its method and results", b:1, why:"A stated method, new data and public reporting: systematic research."},
+      {t:"A health agency surveying 5,000 households about clean water access and publishing its method and results", b:1, why:"It has a stated method, new data and public reporting, so it is systematic research."},
       {t:"Searching a library catalog to find books about the history of your town", b:0, why:"This is the first step of research (learning what’s known), not yet new knowledge."},
       {t:"A historian reading unpublished letters in an archive and publishing a new account of a strike, with sources cited", b:1, why:"Archival research is systematic. It finds new evidence, uses a method others can follow, and gives a public account with citations."},
       {t:"A mathematician publishing a new proof", b:1, why:"This is non-empirical, but it is still research. It creates new knowledge, and other mathematicians can check every step."},
-      {t:"Asking a chatbot to summarize what is known about sleep and memory", b:0, why:"A summary of existing knowledge (which must be checked). Nothing new is created or tested."}
+      {t:"Asking a chatbot to summarize what is known about sleep and memory", b:0, why:"It summarizes existing knowledge, which you must still check. Nothing new is created or tested."}
     ]},
     {id:"t4u1-l1-x2", type:"order", q:"Put the steps of a typical research cycle in order.", items:[
       {t:"Ask a focused question", why:"Everything else depends on the question: it decides what evidence and which method you need."},
@@ -191,7 +191,7 @@ ICA.addUnit({
         ["Law","Laws, regulations and court decisions","Commentaries and law journal articles"],
         ["Social sciences","Interviews, survey data, official statistics","Studies that analyze others’ findings"]
       ]},
-      {ex:"Question A: “What did people in Lagos think of the new railway in 1901?”\n→ A 1901 newspaper editorial is PRIMARY.\n\nQuestion B: “How did the railway affect Lagos’s economy?”\n→ The same editorial is weak evidence (one opinion). A modern economic history is the key SECONDARY source.\n\nQuestion C: “How have historians’ views of the railway changed?”\n→ The modern economic histories themselves become PRIMARY, because they are now the thing you are studying.", label:"Worked example: one source, three questions"},
+      {ex:"Question A: “What did people in Lagos think of the new railway in 1901?”\nA 1901 newspaper editorial is PRIMARY.\n\nQuestion B: “How did the railway affect Lagos’s economy?”\nThe same editorial is weak evidence (one opinion). A modern economic history is the key SECONDARY source.\n\nQuestion C: “How have historians’ views of the railway changed?”\nThe modern economic histories themselves become PRIMARY, because they are now the thing you are studying.", label:"Worked example: one source, three questions"},
       {key:"Before labeling a source, finish this sentence: “My question is about…”. The label follows from the answer."}
     ]},
     {h:"How information appears after an event", body:[
@@ -310,7 +310,7 @@ ICA.addUnit({
       " ",
       {t:"An encyclopedia entry: a tertiary source for getting my bearings.", flag:false, why:"Correct. Encyclopedias are tertiary and good for orientation."}
     ]},
-    {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television advert for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question, not the source. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the advert is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the advert is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the advert is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
+    {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television ad for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question, not the source. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the ad is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the ad is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the ad is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
    ],
    apply:{intro:"Practice classifying real sources on a topic you choose. Free sources are fine; you don’t need a library login.", tasks:[
      {t:"One topic, four kinds of source", how:["Choose a topic you care about (for example, school meals, coral bleaching, remote work).","Find four sources. Find a scholarly article (use Google Scholar or a free database). Find a popular article. Find a trade or professional publication. Find a piece of gray literature (a government, UN or NGO report).","For each, note who wrote it, for whom, and how it was checked."], write:"Topic… Scholarly… Popular… Trade… Gray literature… Who checked each…"},
@@ -349,7 +349,7 @@ ICA.addUnit({
     ]},
     {h:"The life of a manuscript", body:[
       "In Track 1 you saw the short version of [[peer-review|peer review]]. Here is the full path, which explains a lot about what you see in published papers.",
-      {fig:'<svg viewBox="0 0 340 470"><defs><marker id="t4a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="33" text-anchor="middle">Authors submit</text><rect class="d-lup" x="10" y="78" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="103" text-anchor="middle">Editor screens it</text><rect class="d-rose" x="236" y="78" width="96" height="40" rx="8" stroke-width="2"/><text x="284" y="96" text-anchor="middle" class="s">Desk</text><text x="284" y="110" text-anchor="middle" class="s">rejection</text><rect class="d-sage" x="10" y="148" width="200" height="52" rx="8" stroke-width="2"/><text x="110" y="170" text-anchor="middle">Peer reviewers</text><text x="110" y="188" text-anchor="middle" class="s">often two or three experts</text><rect class="d-lup" x="10" y="230" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="255" text-anchor="middle">Editor decides</text><rect class="d-rose" x="236" y="230" width="96" height="40" rx="8" stroke-width="2"/><text x="284" y="255" text-anchor="middle" class="s">Reject</text><rect class="d-gold" x="236" y="160" width="96" height="44" rx="8" stroke-width="2"/><text x="284" y="178" text-anchor="middle" class="s">Authors</text><text x="284" y="194" text-anchor="middle" class="s">revise</text><rect class="d-sage" x="10" y="300" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="325" text-anchor="middle">Accepted</text><rect class="d-panel" x="10" y="370" width="200" height="40" rx="8" stroke-width="1.5"/><text x="110" y="395" text-anchor="middle">Copyediting, proofs</text><rect class="d-gold" x="10" y="420" width="322" height="44" rx="8" stroke-width="2"/><text x="171" y="438" text-anchor="middle">Published: version of record</text><text x="171" y="455" text-anchor="middle" class="s">gets a DOI; later corrections or retractions possible</text><path class="d-ink" d="M110 50V74" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 98H232" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 120V144" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 202V226" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 250H232" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 238L250 208" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M260 158C260 136 236 140 214 160" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 272V296" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 342V366" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 412V416" stroke-width="2" fill="none"/></svg>', alt:"Flowchart: authors submit; the editor screens it, which can end in desk rejection; peer reviewers, often two or three experts; the editor decides: reject, ask authors to revise (which goes back to reviewers), or accept; then copyediting and proofs; then published as the version of record with a DOI, after which corrections or retractions are possible.", cap:"The path of a manuscript. Many papers go round the “revise” loop more than once, and rejected papers are often revised and sent to another journal."},
+      {fig:'<svg viewBox="0 0 340 470"><defs><marker id="t4a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="33" text-anchor="middle">Authors submit</text><rect class="d-lup" x="10" y="78" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="103" text-anchor="middle">Editor screens it</text><rect class="d-rose" x="236" y="78" width="96" height="40" rx="8" stroke-width="2"/><text x="284" y="96" text-anchor="middle" class="s">Desk</text><text x="284" y="110" text-anchor="middle" class="s">rejection</text><rect class="d-sage" x="10" y="148" width="200" height="52" rx="8" stroke-width="2"/><text x="110" y="170" text-anchor="middle">Peer reviewers</text><text x="110" y="188" text-anchor="middle" class="s">often two or three experts</text><rect class="d-lup" x="10" y="230" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="255" text-anchor="middle">Editor decides</text><rect class="d-rose" x="236" y="230" width="96" height="40" rx="8" stroke-width="2"/><text x="284" y="255" text-anchor="middle" class="s">Reject</text><rect class="d-gold" x="236" y="160" width="96" height="44" rx="8" stroke-width="2"/><text x="284" y="178" text-anchor="middle" class="s">Authors</text><text x="284" y="194" text-anchor="middle" class="s">revise</text><rect class="d-sage" x="10" y="300" width="200" height="40" rx="8" stroke-width="2"/><text x="110" y="325" text-anchor="middle">Accepted</text><rect class="d-panel" x="10" y="370" width="200" height="40" rx="8" stroke-width="1.5"/><text x="110" y="395" text-anchor="middle">Copyediting, proofs</text><rect class="d-gold" x="10" y="420" width="322" height="44" rx="8" stroke-width="2"/><text x="171" y="438" text-anchor="middle">Published: version of record</text><text x="171" y="455" text-anchor="middle" class="s">gets a DOI; later corrections or retractions possible</text><path class="d-ink" d="M110 50V74" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 98H232" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 120V144" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 202V226" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 250H232" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M212 238L250 208" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M260 158C260 136 236 140 214 160" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 272V296" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 342V366" stroke-width="2" fill="none" marker-end="url(#t4a3)"/><path class="d-ink" d="M110 412V416" stroke-width="2" fill="none"/></svg>', alt:"Flowchart: authors submit; the editor screens it, which can end in desk rejection; peer reviewers, often two or three experts; the editor decides: reject, ask authors to revise (which goes back to reviewers), or accept; then copyediting and proofs; then published as the version of record with a DOI, after which corrections or retractions are possible.", cap:"The path of a manuscript. Many papers go around the “revise” loop more than once, and rejected papers are often revised and sent to another journal."},
       {ol:[
         "**Submission.** Authors send the manuscript to one journal at a time; most journals forbid submitting the same paper to several at once (US law reviews are a well-known exception).",
         "**Editorial screening.** An editor checks scope (does the paper fit the journal?), quality and basic integrity, for example with plagiarism-checking software. Many papers are rejected at this step without review. This is called a [[desk-rejection|desk rejection]].",
@@ -414,7 +414,7 @@ ICA.addUnit({
       {t:"Publication as the version of record, with a DOI", why:"The final, published version comes last. Corrections or retractions can still follow."}
     ]},
     {id:"t4u1-l3-x2", type:"match", q:"Match each peer review model to its description.", pairs:[
-      ["Single-anonymous","Reviewers know who the authors are, but not the other way round","The authors don’t know the reviewers’ identities."],
+      ["Single-anonymous","Reviewers know who the authors are, but not the other way around","The authors don’t know the reviewers’ identities."],
       ["Double-anonymous","Authors and reviewers don’t know each other’s identities","Both sides are hidden to reduce bias about who the authors are."],
       ["Open","Authors and reviewers know each other’s names","Openness aims at accountability."],
       ["Transparent","The review reports are published alongside the article","Readers can see what reviewers said and how the authors responded."],
@@ -442,7 +442,7 @@ ICA.addUnit({
     ]},
     {id:"t4u1-l3-x6", type:"mcq", q:"Priya reads: “This study was peer-reviewed, so its results are correct.” What’s the most accurate correction?", options:[
       {t:"Peer review checks the work is sound; later testing shows if the results are correct", ok:true, why:"Peer review is a quality filter. Replication and the wider body of evidence decide whether a finding holds."},
-      {t:"Peer review is meaningless, so the study is probably wrong", why:"Overcorrecting. Peer review catches many problems and is a real quality signal; it just isn’t proof."},
+      {t:"Peer review is meaningless, so the study is probably wrong", why:"That goes too far the other way. Peer review catches many problems and is a real quality signal; it just isn’t proof."},
       {t:"Peer-reviewed results are always correct, unless the journal later retracts the paper", why:"Many findings turn out to be wrong or overstated without any retraction; retraction is for serious problems."},
       {t:"Only double-anonymous review makes results correct", why:"No review model guarantees correctness; they differ in how they handle bias, not in producing truth."}
     ]},
@@ -537,7 +537,7 @@ ICA.addUnit({
       "Many research funders now require the work they pay for to be open access. Two examples:",
       {list:[
         "**Plan S** was launched in 2018 by cOAlition S, a group of mainly European national funders and charities. From 2021, it requires funded publications to be open access immediately. They must be in OA journals, on OA platforms or in repositories, without an embargo.",
-        "**In the United States**, a 2022 guidance memo from the White House Office of Science and Technology Policy asked federal agencies to make publications from the research they fund free to read, without an embargo. Updated agency policies were due to take effect by 31 December 2025. The National Institutes of Health brought its policy forward to July 2025. Each agency sets its own details, so check the current policy of the agency that funds the work."
+        "**In the United States**, a 2022 guidance memo from the White House Office of Science and Technology Policy asked federal agencies to make publications from the research they fund free to read, without an embargo. Updated agency policies were due to take effect by December 31, 2025. The National Institutes of Health brought its policy forward to July 2025. Each agency sets its own details, so check the current policy of the agency that funds the work."
       ]},
       "Policies differ by country, funder and institution, and they change. So researchers check their own funder’s current rules. For you as a reader, the trend means more research is free to read every year. More of it is also available as accepted manuscripts in repositories.",
       {key:"Free to read isn’t the same as reliable, and paywalled isn’t the same as better. Access tells you who can read it; Lessons 3 and 5 tell you how far to trust it."}
@@ -638,7 +638,7 @@ ICA.addUnit({
       {key:"No single feature proves a source good or bad. Look for a pattern across several questions."}
     ]},
     {h:"Predatory journals", body:[
-      "In 2019, a group of researchers, publishers, funders and librarians agreed a definition. It was published in *Nature* (Grudniewicz and colleagues). Here is the definition: [[predatory-journal|predatory journals]] and publishers are entities that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial and publication practices, a lack of transparency, and/or the use of aggressive and indiscriminate solicitation practices.",
+      "In 2019, a group of researchers, publishers, funders and librarians agreed on a definition. It was published in *Nature* (Grudniewicz and colleagues). Here is the definition: [[predatory-journal|predatory journals]] and publishers are entities that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial and publication practices, a lack of transparency, and/or the use of aggressive and indiscriminate solicitation practices.",
       "In plain words: they take fees from authors and offer little or no real editing or peer review, while pretending otherwise. Common warning signs:",
       {list:[
         "**Unsolicited emails** (emails you did not ask for) that flatter you and invite a submission, often outside your field.",
@@ -742,7 +742,7 @@ ICA.addUnit({
       {t:"Remove or replace the citation, unless she is discussing the retraction itself", ok:true, why:"Check what she used it for. A retracted finding shouldn’t support an argument. Citing it as retracted is fine when the retraction itself is relevant."},
       {t:"Keep it: it was valid when she found it", why:"What matters is whether the finding can be relied on now. It can’t."},
       {t:"Keep it, but quote from the PDF she downloaded before the retraction was announced", why:"The old PDF doesn’t change the paper’s status; it just hides the notice."},
-      {t:"Delete her whole thesis chapter", why:"An overreaction. Usually only the claims that depended on that paper need attention."}
+      {t:"Delete her whole thesis chapter", why:"That is an overreaction. Usually only the claims that depended on that paper need attention."}
     ]},
     {id:"t4u1-l5-x8", type:"explain", q:"What does it mean to say that authority is “contextual”? Give an example of someone who is an authority on one question but not on another.", size:"3–4 sentences", hint:"The question you are asking decides what kind of authority you need.", model:"Authority isn’t a fixed badge a person or source carries everywhere; it depends on the question. For example, a cardiologist is an authority on how a heart drug works, but not on whether a city’s tax plan will raise revenue. Residents of a flooded village have authority on what the flood was like to live through, while a hydrologist’s study is the better source on how often such floods happen. So before trusting a source, ask whether its expertise fits this particular question.", points:["Says authority depends on the question or context", "Gives an example of authority on one question but not another", "Recognizes more than one kind of authority (expertise, position or lived experience)", "Draws the practical lesson: match the source’s expertise to the question"]}
    ],
@@ -759,7 +759,7 @@ ICA.addUnit({
   ],
   checkpoint:["t4u1-q02","t4u1-q05","t4u1-q10","t4u1-q13","t4u1-q15","t4u1-q19","t4u1-q22","t4u1-q24","t4u1-q28","t4u1-q31","t4u1-q35","t4u1-q38"],
   cpBank:[
-   {id:"t4u1-cp01", lesson:"t4u1-l1", level:1, q:"Wanjiru counts cyclists at five junctions every morning for six months. She writes down exactly how she counted and posts her data and report online. What most clearly makes this research in the academic sense?", options:[
+   {id:"t4u1-cp01", lesson:"t4u1-l1", level:1, q:"Wanjiru counts cyclists at five intersections every morning for six months. She writes down exactly how she counted and posts her data and report online. What most clearly makes this research in the academic sense?", options:[
      {t:"It took six months of careful counting every morning", why:"Time spent isn’t a defining feature. A long project can still be everyday research, and a short one can be systematic."},
      {t:"It produced numbers and counts rather than interview notes", why:"Qualitative work such as interviews is research too. What matters is a fitting method, honest evidence and sharing for checking."},
      {t:"Her stated method and shared data let others check it", ok:true, why:"A clear question, a method someone else could follow, and sharing for scrutiny are what turn private looking-up into research."},
@@ -833,7 +833,7 @@ ICA.addUnit({
      builder:[
       "Research looks different across fields because **the method follows the question**:",
       {list:[
-        "**[[empirical-research|Empirical]]** research collects or analyses observations: experiments, surveys, interviews, field measurements, archives, records.",
+        "**[[empirical-research|Empirical]]** research collects or analyzes observations: experiments, surveys, interviews, field measurements, archives, records.",
         "**Non-empirical** research works with ideas: proofs, theories, philosophical and legal arguments, close readings of texts.",
         "**Basic** research aims to understand; **[[applied-research|applied]]** research aims to solve a practical problem. Many projects do both.",
         "Evidence can be [[quantitative-data|quantitative]] (numbers: how many, how much) or [[qualitative-data|qualitative]] (words, observations, images: what it means, how it works); mixed methods combine the two."
@@ -863,7 +863,7 @@ ICA.addUnit({
     summary:"Primary, secondary and tertiary sources relative to a question; scholarly, popular and trade sources; and the formats scholarly work takes.",
     levels:{
      starter:[
-      "Sources are at different distances from the evidence. A [[primary-source|primary source]] is the evidence itself; a [[secondary-source|secondary source]] analyses primary sources; a [[tertiary-source|tertiary source]] (an encyclopedia, a textbook) summarizes many secondary ones.",
+      "Sources are at different distances from the evidence. A [[primary-source|primary source]] is the evidence itself; a [[secondary-source|secondary source]] analyzes primary sources; a [[tertiary-source|tertiary source]] (an encyclopedia, a textbook) summarizes many secondary ones.",
       "The label depends on your question. A 1955 hygiene textbook is an out-of-date tertiary source about hygiene, but a primary source for a historian studying how schools taught hygiene in the 1950s.",
       "Sources also differ by audience. A [[scholarly-source|scholarly source]] is written by experts for experts, with references, and usually peer-reviewed. A [[popular-source|popular source]] explains things for the public. A [[trade-publication|trade publication]] serves one profession.",
       {key:"First say what your question is about. Then label the source."},
@@ -908,10 +908,10 @@ ICA.addUnit({
     summary:"Reports, working papers, theses, data and other research produced outside commercial and academic publishing: valuable, fast, and variable in quality.",
     levels:{
      starter:[
-      "[[grey-literature-term|Gray literature]] is research and information published by organisations whose main job isn’t publishing: governments, agencies, universities, charities, companies and international organisations.",
+      "[[grey-literature-term|Gray literature]] is research and information published by organizations whose main job isn’t publishing: governments, agencies, universities, charities, companies and international organizations.",
       "Examples: a ministry’s report on hospital waiting times, a national statistics release, an NGO’s evaluation of a school program, a university working paper, a thesis, a conference poster, a technical standard.",
       "It’s called “gray” because it comes from outside the usual publishing channels, so it can be harder to find and hasn’t necessarily been peer-reviewed. But it is often the most up-to-date, most local and most practical evidence available.",
-      {key:"Grey literature isn’t second-rate. Judge each item on who made it, how, and why."},
+      {key:"Gray literature isn’t second-rate. Judge each item on who made it, how, and why."},
       "A good habit: when you find a report, note who published it and whether it describes how the information was gathered."
      ],
      builder:[
@@ -936,7 +936,7 @@ ICA.addUnit({
       "**Preserving it** is a real problem: reports disappear when websites are reorganized. Save a copy, note the URL and the date you accessed it, and look for a persistent identifier (some organizations assign DOIs or handles). Web archives can sometimes recover vanished pages.",
       "**Citing it** follows the style’s rules for reports or web pages with an organization as author (Unit 4).",
       "**Advocacy and commercial reports** deserve particular care. A report from an industry body or a campaigning NGO may be methodologically sound, but its question, framing and choice of what to publish can reflect its interests. Compare it with independent sources, and read the methodology and funding sections before the executive summary.",
-      "In evidence synthesis, grey literature searching is a recognised part of good practice because leaving it out can bias results towards published, positive findings. How much to search depends on the review’s question and resources."
+      "In evidence synthesis, searching gray literature is a recognized part of good practice, because leaving it out can bias results toward published, positive findings. How much to search depends on the review’s question and resources."
      ]
     },
     related:["source-types","evaluating-scholarly-sources","what-is-research"],
@@ -953,7 +953,7 @@ ICA.addUnit({
       "Journals are run by publishers of several kinds: scholarly societies, university presses, non-profits and commercial companies. Most journals have an ISSN, and each article usually has a DOI that keeps working even if the website changes."
      ],
      builder:[
-      "**The path of a manuscript:** submission (to one journal at a time) → editorial screening (many papers are desk-rejected) → peer review (often two or three reviewers) → decision (accept, minor or major revisions, reject) → revision and re-review → acceptance → copyediting and proofs → publication as the [[version-of-record|version of record]], with a DOI → corrections or retractions if needed.",
+      "**The path of a manuscript.** Authors submit to one journal at a time. An editor screens the paper, and many papers are desk-rejected at this step. Peer review follows, often with two or three reviewers. The editor then decides: accept, minor or major revisions, or reject. Revised papers may be reviewed again. After acceptance come copyediting and proofs, then publication as the [[version-of-record|version of record]], with a DOI. Corrections or retractions can follow if needed.",
       {table:[
         ["Review model","Identities"],
         ["Single-anonymous","Authors don’t know reviewers"],
@@ -1003,7 +1003,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Definitions.** The Budapest Open Access Initiative (2002) defined OA as free availability on the public internet permitting any users to read, download, copy, distribute, print, search or link to full texts and use them for any lawful purpose, without financial, legal or technical barriers other than internet access, with authors keeping control over the integrity of their work and the right to be acknowledged and cited. That is closer to CC BY than to “free to read”.",
-      "**Policy.** Plan S (cOAlition S, announced September 2018) requires funded publications from 2021 to be OA immediately via OA journals, OA platforms or repositories with no embargo. In the US, the 2022 OSTP memo asked federal agencies to make funded publications and supporting data freely available on publication, with updated agency policies due to take effect by 31 December 2025 (NIH’s took effect in July 2025); each agency sets the details, so check the funder’s current policy. Many other countries and funders have their own rules; check the current version for any project.",
+      "**Policy.** Plan S (cOAlition S, announced September 2018) requires funded publications from 2021 to be OA immediately via OA journals, OA platforms or repositories with no embargo. In the US, the 2022 OSTP memo asked federal agencies to make funded publications and supporting data freely available on publication, with updated agency policies due to take effect by December 31, 2025 (NIH’s took effect in July 2025); each agency sets the details, so check the funder’s current policy. Many other countries and funders have their own rules; check the current version for any project.",
       "**Economics.** APCs shift costs from readers to authors, which can exclude researchers without funding; waivers, institutional agreements and diamond OA respond to that. Hybrid OA has been criticized for letting publishers charge both subscriptions and APCs. These debates are live, and reasonable people disagree on the best model.",
       "**Licenses matter for reuse**, including text and data mining and AI training. Check the specific license of each article rather than the journal’s general policy.",
       "**Preprints in practice:** look for “now published in” links, compare versions, and note that health preprints in particular should not be treated as established findings."
@@ -1067,7 +1067,7 @@ ICA.addUnit({
       "If you’re unsure about a journal, ask a librarian, or check whether researchers you trust in that field publish there."
      ],
      builder:[
-      "In 2019, a group of researchers, publishers, funders and librarians agreed a consensus definition (Grudniewicz and colleagues, *Nature*, 12 December 2019): predatory journals and publishers are entities that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial and publication practices, a lack of transparency, and/or the use of aggressive and indiscriminate solicitation practices.",
+      "In 2019, a group of researchers, publishers, funders and librarians agreed on a consensus definition (Grudniewicz and colleagues, *Nature*, December 12, 2019): predatory journals and publishers are entities that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial and publication practices, a lack of transparency, and/or the use of aggressive and indiscriminate solicitation practices.",
       "**Checking a journal** (based on Think. Check. Submit.):",
       {ol:[
         "Do you or colleagues know it? Is its name easily confused with another? Does the ISSN check out in the ISSN Portal?",
@@ -1109,7 +1109,7 @@ ICA.addUnit({
       ]},
       "Retraction isn’t always about cheating. Honest mistakes can lead to retraction, and researchers who retract their own flawed work are doing the right thing.",
       {key:"Before relying on an important paper, check its page on the publisher’s site for notices."},
-      "Retracted papers can keep circulating for years in downloads, reference lists and social media, so checking the publisher’s page is worth the minute it takes."
+      "Retracted papers can keep circulating for years in downloads, reference lists and social media, so it is always worth checking the publisher’s page."
      ],
      builder:[
       "COPE (the Committee on Publication Ethics) retraction guidelines say editors should consider retraction when there is clear evidence that findings are unreliable, through misconduct (such as data fabrication) or honest error (such as a major miscalculation or experimental error), and also for problems such as plagiarism, unethical research and compromised peer review. Retraction is usually not appropriate when the main findings are still reliable and a correction would fix the problem. A notice should explain the reason factually, be freely available and be clearly linked to the article.",
@@ -1123,7 +1123,7 @@ ICA.addUnit({
       "**Not every problem leads to a notice.** Many weak or wrong findings are simply overtaken by later research without any correction. Checking for notices tells you whether the journal has acted; looking for newer studies and reviews tells you whether the field has moved on."
      ],
      pro:[
-      "**A well-documented case.** The Lancet published a paper by Wakefield and colleagues in 1998 that was later used to link the MMR vaccine with autism. On 28 January 2010 the UK General Medical Council found that the lead author had acted dishonestly and breached ethics committee approval; days later, in early February 2010, the Lancet retracted the paper, stating that several elements of it were incorrect. The claim had spread widely in the meantime, showing why retraction alone doesn’t undo harm.",
+      "**A well-documented case.** The Lancet published a paper by Wakefield and colleagues in 1998 that was later used to link the MMR vaccine with autism. On January 28, 2010, the UK General Medical Council found that the lead author had acted dishonestly and breached ethics committee approval; days later, in early February 2010, the Lancet retracted the paper, stating that several elements of it were incorrect. The claim had spread widely in the meantime, showing why retraction alone doesn’t undo harm.",
       "**Why retracted work keeps being cited:** old PDFs and reference lists don’t update, notices can be hard to see, and authors may cite from memory. Reference managers that check status help.",
       "**Scale and data.** When Crossref acquired the Retraction Watch Database in 2023, the combined data covered roughly 50,000 retractions. The dataset is downloadable, and retraction information is increasingly included in Crossref metadata.",
       "**Paper mills and mass retractions:** publishers have retracted large batches of papers linked to organized fraud in recent years. See {{research-integrity}}.",
@@ -1142,7 +1142,7 @@ ICA.addUnit({
    {id:"scholarly-source", term:"Scholarly source", def:"Writing by experts for experts that documents its evidence with references, usually checked by peer review, such as a journal article or academic book.", codex:"source-types"},
    {id:"popular-source", term:"Popular source", def:"Writing for the general public, such as a newspaper, general magazine or blog. Useful for understanding; trace key claims to the original research.", codex:"source-types"},
    {id:"trade-publication", term:"Trade publication", def:"A magazine or journal written for people in one profession or industry, with practical news and advice.", codex:"source-types"},
-   {id:"grey-literature-term", term:"Grey literature", def:"Research and information from organisations whose main job isn’t publishing, such as government reports, statistics, working papers and theses. Also spelled gray literature.", codex:"grey-literature"},
+   {id:"grey-literature-term", term:"Gray literature", def:"Research and information from organizations whose main job isn’t publishing, such as government reports, statistics, working papers and theses. Also spelled grey literature.", codex:"grey-literature"},
    {id:"academic-journal", term:"Academic journal", def:"A regular publication of scholarly articles in a field, run by expert editors, usually with peer review.", codex:"scholarly-publishing"},
    {id:"journal-article", term:"Journal article", def:"A piece published in an academic journal. A research article reports new work; a review article summarizes many studies; editorials and letters are opinion or discussion.", codex:"source-types"},
    {id:"review-article", term:"Review article", def:"A journal article that summarizes and assesses many earlier studies on a topic. A good place to start; systematic reviews follow a strict, documented method.", codex:"source-types"},
@@ -1173,9 +1173,9 @@ ICA.addUnit({
    ]},
    {id:"t4u1-q02", lesson:"t4u1-l1", level:2, q:"Which of these is non-empirical research?", options:[
      {t:"A philosopher’s published argument about what fairness requires", ok:true, why:"It works with ideas and reasoning rather than observations, and others can check the argument."},
-     {t:"A survey of 2,000 bus passengers", why:"Surveys collect observations: empirical."},
-     {t:"Measuring river levels for ten years", why:"Measurement is empirical."},
-     {t:"Interviews with nurses about night shifts", why:"Interviews collect qualitative observations: empirical."}
+     {t:"A survey of 2,000 bus passengers", why:"Surveys collect observations, so this is empirical research."},
+     {t:"Measuring river levels for ten years", why:"Measuring the world is empirical research."},
+     {t:"Interviews with nurses about night shifts", why:"Interviews collect qualitative observations, so this is empirical research."}
    ]},
    {id:"t4u1-q03", lesson:"t4u1-l1", level:2, q:"A water utility studies which of three pipe coatings lasts longest in its own network. What kind of research is this mainly?", options:[
      {t:"Applied research", ok:true, why:"It aims to solve a specific practical problem for the utility."},
@@ -1215,10 +1215,10 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t4u1-q09", lesson:"t4u1-l2", level:1, q:"Which is a tertiary source?", options:[
-     {t:"An encyclopedia entry on volcanoes", ok:true, why:"Encyclopedias summarize many secondary sources: tertiary."},
-     {t:"A geologist’s report of new measurements at a volcano", why:"Original data: a primary source."},
-     {t:"A review article comparing 40 volcano studies", why:"It analyzes primary studies: secondary."},
-     {t:"Photos taken by a witness of an eruption", why:"Original evidence from the time: primary."}
+     {t:"An encyclopedia entry on volcanoes", ok:true, why:"Encyclopedias summarize many secondary sources, so they are tertiary."},
+     {t:"A geologist’s report of new measurements at a volcano", why:"It reports original data, so it is a primary source."},
+     {t:"A review article comparing 40 volcano studies", why:"It analyzes primary studies, so it is a secondary source."},
+     {t:"Photos taken by a witness of an eruption", why:"They are original evidence from the time, so they are primary."}
    ]},
    {id:"t4u1-q10", lesson:"t4u1-l2", level:3, q:"Ana is studying **how television news in the 1980s portrayed farmers**. For her, a 1984 TV news report about a drought is…", options:[
      {t:"A primary source, because it is the evidence of how TV news portrayed farmers", ok:true, why:"Her question is about the news coverage itself, so the coverage is primary evidence."},
@@ -1277,9 +1277,9 @@ ICA.addUnit({
    ]},
    {id:"t4u1-q19", lesson:"t4u1-l3", level:2, q:"In 2025 a journal’s 2023 and 2024 items received 450 citations. It published 80 citable items in 2023 and 70 in 2024. What is its 2025 impact factor?", options:[
      {t:"3.0", ok:true, why:"450 ÷ (80 + 70) = 450 ÷ 150 = 3.0."},
-     {t:"5.6", why:"That’s 450 ÷ 80: only the 2023 items. Use both years."},
-     {t:"6.4", why:"That’s 450 ÷ 70: only the 2024 items. Use both years."},
-     {t:"225", why:"That’s 450 ÷ 2: dividing by years instead of items."}
+     {t:"5.6", why:"That’s 450 ÷ 80, which uses only the 2023 items. Use both years."},
+     {t:"6.4", why:"That’s 450 ÷ 70, which uses only the 2024 items. Use both years."},
+     {t:"225", why:"That’s 450 ÷ 2, which divides by the number of years instead of the number of items."}
    ]},
    {id:"t4u1-q20", lesson:"t4u1-l3", level:2, q:"Why is a journal’s impact factor a poor guide to the quality of one article in it?", options:[
      {t:"It’s an average for the whole journal, so it says little about any single paper", ok:true, why:"Citation counts are very uneven. A few highly cited papers can raise the average; most papers in the journal may be cited far less."},
@@ -1322,7 +1322,7 @@ ICA.addUnit({
      {t:"The publisher’s final, formally published version of an article", ok:true, why:"It’s the copyedited, typeset version, usually with a DOI, that you normally cite."},
      {t:"The first draft an author posts online", why:"That’s the author’s original or preprint."},
      {t:"The author’s accepted text after peer review but before copyediting", why:"That’s the accepted manuscript."},
-     {t:"A recording of a conference talk", why:"Not a version of a journal article."}
+     {t:"A recording of a conference talk", why:"A talk isn’t a version of a journal article."}
    ]},
    {id:"t4u1-q27", lesson:"t4u1-l4", level:2, q:"An article is free to read on the publisher’s site but has no open license. What kind of access is this?", options:[
      {t:"Bronze", ok:true, why:"Bronze OA is free to read without an open license; the publisher can withdraw access."},

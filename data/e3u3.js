@@ -98,7 +98,7 @@ ICA.addUnit({
             "[[godan-verb|Godan verbs]] are the large group, and here the て-form changes shape. Long ago these verbs simply added て to the ます stem: [書]{か}き + て. Over the centuries speakers smoothed the sounds, and [書]{か}きて became [書]{か}いて. This kind of sound smoothing is called [[onbin|おんびん]], written [音便]{おんびん}. You don’t need the history. You only need to know that the result depends on the verb’s **last kana**.",
             {
               table:[
-                ["Last kana → ending", "Examples"],
+                ["Last kana and its ending", "Examples"],
                 ["う・つ・る → って", "[会]{あ}う → [会]{あ}って (meet)\n[待]{ま}つ → [待]{ま}って (wait)\n[帰]{かえ}る → [帰]{かえ}って (go home)"],
                 ["む・ぶ・ぬ → んで", "[飲]{の}む → [飲]{の}んで (drink)\n[遊]{あそ}ぶ → [遊]{あそ}んで (play, hang out)\n[死]{し}ぬ → [死]{し}んで (die)"],
                 ["く → いて", "[書]{か}く → [書]{か}いて (write)\n[聞]{き}く → [聞]{き}いて (listen, ask)"],
@@ -327,7 +327,7 @@ ICA.addUnit({
             ["[着]{き}る (wear)", "きて", "Ichidan ([着]{き}ます): drop る, add て."],
             ["[切]{き}る (cut)", "きって", "Godan ([切]{き}ります): る → って. It sounds like [着]{き}る in the dictionary form, but it is in a different group."],
             ["[聞]{き}く (listen)", "きいて", "く → いて."],
-            ["[行]{い}く (go)", "いって", "The one exception among く verbs."],
+            ["[行]{い}く (go)", "いって", "This is the one exception among く verbs."],
             ["[死]{し}ぬ (die)", "しんで", "ぬ → んで, like む and ぶ."]
           ]
         },
@@ -685,8 +685,8 @@ ICA.addUnit({
           q:"Put the parts in order to say “I went to the station and then bought a ticket.”",
           items:[
             {t:"[駅]{えき}へ", why:"The place comes first, with へ."},
-            {t:"[行]{い}って、", why:"The first action, in the て-form: [行]{い}って (not [行]{い}いて)."},
-            {t:"きっぷを", why:"The object of the second verb, with を."},
+            {t:"[行]{い}って、", why:"The first action comes next, in the て-form: [行]{い}って (not [行]{い}いて)."},
+            {t:"きっぷを", why:"Then comes the object of the second verb, with を."},
             {t:"[買]{か}いました。", why:"The last verb carries the tense: ました for the past."}
           ]
         },
@@ -716,7 +716,7 @@ ICA.addUnit({
               "Think of three things you do every morning, in order.",
               "Join them with て-forms and end with a ます verb. A model: [起]{お}きて、[顔]{かお}を[洗]{あら}って、コーヒーを[飲]{の}みます。",
               "Write a second chain about yesterday, ending in ました.",
-              "Check: every verb before the last one is in the て-form; only the last verb shows the tense; each て-form follows its row (look at the ます-form for the group)."
+              "Check yours. Every verb before the last one is in the て-form, and only the last verb shows the tense. Each て-form follows its row (look at the ます-form for the group)."
             ],
             write:"Every morning… Yesterday…"
           },
@@ -725,7 +725,7 @@ ICA.addUnit({
             how:[
               "Choose two places you know: your room, a café, a park, your town.",
               "Write one sentence for each that joins two descriptions. A model: [駅]{えき}の[近]{ちか}くのカフェは[静]{しず}かで、コーヒーがおいしいです。",
-              "Check: い-adjectives drop い and add くて (いい → よくて); な-adjectives and nouns add で; the two facts point the same way."
+              "Check yours. い-adjectives drop い and add くて (いい becomes よくて). な-adjectives and nouns add で. The two facts point the same way."
             ],
             write:"Place 1… Place 2…"
           }
@@ -944,7 +944,7 @@ ICA.addUnit({
             {t:"すみません、ちょっと…。", ok:true, why:"This is the usual soft refusal: apologetic and clear without saying no outright."},
             {
               t:"いいえ、[止]{と}めてはいけません。",
-              why:"Grammatically correct, but it sounds like announcing a rule or telling someone off. Too harsh for a neighbor’s polite question."
+              why:"It is grammatically correct, but it sounds like announcing a rule or telling someone off. Too harsh for a neighbor’s polite question."
             },
             {t:"はい、どうぞ。", why:"This means “Yes, go ahead”: the opposite of what you want."},
             {t:"[止]{と}めてください。", why:"This asks them to park there."}
@@ -976,11 +976,11 @@ ICA.addUnit({
           buckets:["～てください (please do)", "～てもいいですか (may I?)", "～てはいけません (must not)"],
           items:[
             {t:"You want a salesclerk to wait a moment.", b:0, why:"You are asking someone else to do something: ちょっと[待]{ま}ってください。"},
-            {t:"A teacher tells the class to write their names.", b:0, why:"An instruction to others: [名前]{なまえ}を[書]{か}いてください。"},
+            {t:"A teacher tells the class to write their names.", b:0, why:"This is an instruction to others: [名前]{なまえ}を[書]{か}いてください。"},
             {t:"You want to know whether you can open the window.", b:1, why:"You are asking permission for yourself: [窓]{まど}を[開]{あ}けてもいいですか。"},
-            {t:"You’d like to take a photo of a friend’s cake.", b:1, why:"Permission again: [写真]{しゃしん}をとってもいいですか。"},
-            {t:"A sign at the pool says running is not allowed.", b:2, why:"A rule: プールで[走]{はし}ってはいけません。"},
-            {t:"A library rule says no eating.", b:2, why:"A rule: [図書館]{としょかん}で[食]{た}べてはいけません。"}
+            {t:"You’d like to take a photo of a friend’s cake.", b:1, why:"This asks permission again: [写真]{しゃしん}をとってもいいですか。"},
+            {t:"A sign at the pool says running is not allowed.", b:2, why:"This is a rule: プールで[走]{はし}ってはいけません。"},
+            {t:"A library rule says no eating.", b:2, why:"This is a rule: [図書館]{としょかん}で[食]{た}べてはいけません。"}
           ]
         },
         {
@@ -1055,7 +1055,7 @@ ICA.addUnit({
             how:[
               "Write four ～てもいいですか questions you might really need: in a class, at a friend’s home, in a store, at work. A model: トイレを[使]{つか}ってもいいですか。",
               "For each, write one friendly yes (はい、どうぞ。) and one polite refusal (すみません、ちょっと…。).",
-              "Check: the verb is in the て-form; the question ends in ですか; the refusal is soft, not ～てはいけません."
+              "Check yours. The verb is in the て-form, and the question ends in ですか. The refusal is soft, not ～てはいけません."
             ],
             write:"Question… Yes… Polite no…"
           }
@@ -1270,9 +1270,9 @@ ICA.addUnit({
           pairs:[
             ["[今]{いま}、[本]{ほん}を[読]{よ}んでいます。", "is reading a book right now", "[読]{よ}む is an activity that lasts, so ～ています means it is in progress."],
             ["[結婚]{けっこん}しています。", "is married", "[結婚]{けっこん}する is a change; ～ています describes the result."],
-            ["[銀行]{ぎんこう}で[働]{はたら}いています。", "works at a bank", "～ています for a job or a regular activity in your life now."],
+            ["[銀行]{ぎんこう}で[働]{はたら}いています。", "works at a bank", "～ています is used for a job or a regular activity in your life now."],
             ["[駅]{えき}に[来]{き}ています。", "has arrived at the station and is there", "[来]{く}る is a change of place; ～ています describes being there now."],
-            ["さとうさんを[知]{し}っています。", "knows Mr. Satō", "[知]{し}る (come to know) + ～ています = know."]
+            ["さとうさんを[知]{し}っています。", "knows Mr. Satō", "[知]{し}る (come to know) with ～ています means “know”."]
           ]
         },
         {
@@ -1325,11 +1325,11 @@ ICA.addUnit({
           buckets:["In progress", "State after a change"],
           items:[
             {t:"[雨]{あめ}が[降]{ふ}っています。", b:0, why:"Rain falling is an activity that lasts: it is raining."},
-            {t:"[手紙]{てがみ}を[書]{か}いています。", b:0, why:"[書]{か}く is an activity: is writing a letter."},
-            {t:"[歌]{うた}を[歌]{うた}っています。", b:0, why:"[歌]{うた}う is an activity: is singing."},
-            {t:"[結婚]{けっこん}しています。", b:1, why:"[結婚]{けっこん}する is a change: is married."},
-            {t:"[駅]{えき}に[来]{き}ています。", b:1, why:"[来]{く}る is a change of place: has come and is there now."},
-            {t:"[車]{くるま}を[持]{も}っています。", b:1, why:"[持]{も}つ here means having: owns a car."}
+            {t:"[手紙]{てがみ}を[書]{か}いています。", b:0, why:"[書]{か}く is an activity, so this means “is writing a letter”."},
+            {t:"[歌]{うた}を[歌]{うた}っています。", b:0, why:"[歌]{うた}う is an activity, so this means “is singing”."},
+            {t:"[結婚]{けっこん}しています。", b:1, why:"[結婚]{けっこん}する is a change, so this means “is married”."},
+            {t:"[駅]{えき}に[来]{き}ています。", b:1, why:"[来]{く}る is a change of place, so this means “has come and is there now”."},
+            {t:"[車]{くるま}を[持]{も}っています。", b:1, why:"[持]{も}つ here means having, so this means “owns a car”."}
           ]
         },
         {
@@ -1374,7 +1374,7 @@ ICA.addUnit({
             how:[
               "Look around you, out of a window, or at a photo. Write four sentences about what people are doing now, with ～ています. A model: [男]{おとこ}の[人]{ひと}が[新聞]{しんぶん}を[読]{よ}んでいます。",
               "Then write three sentences about yourself that describe states: where you live (～に[住]{す}んでいます), what you own (～を[持]{も}っています) and whom or what you know (～を[知]{し}っています).",
-              "Check: each verb is in the て-form before います; the first four are activities, the last three are states; you didn’t write [知]{し}っていません for “don’t know”."
+              "Check yours. Each verb is in the て-form before います. The first four are activities, and the last three are states. For “don’t know”, you wrote [知]{し}りません, not [知]{し}っていません."
             ],
             write:"What people are doing… My states…"
           },
@@ -1423,7 +1423,7 @@ ICA.addUnit({
             "You already know one plain form: the [[dictionary-form]], such as [食]{た}べる, is the plain non-past. The other [[plain-form|plain forms]] fill the remaining boxes:",
             {
               table:[
-                ["Meaning", "Polite → plain"],
+                ["Meaning", "Polite and plain"],
                 ["non-past (eat, will eat)", "[食]{た}べます → [食]{た}べる"],
                 ["non-past negative (don’t eat)", "[食]{た}べません → [食]{た}べない"],
                 ["past (ate)", "[食]{た}べました → [食]{た}べた"],
@@ -1461,7 +1461,7 @@ ICA.addUnit({
                 ["[遊]{あそ}ぶ (play)", "[遊]{あそ}ばない (ぶ → ば)"],
                 ["[飲]{の}む (drink)", "[飲]{の}まない (む → ま)"],
                 ["[帰]{かえ}る (go home)", "[帰]{かえ}らない (る → ら)"],
-                ["[買]{か}う (buy)", "[買]{か}わない (う → わ (not あ))"]
+                ["[買]{か}う (buy)", "[買]{か}わない (う becomes わ, not あ)"]
               ]
             }
           ]
@@ -1471,7 +1471,7 @@ ICA.addUnit({
           body:[
             "**Ichidan verbs:** drop る and add ない: [食]{た}べる → [食]{た}べない, [見]{み}る → [見]{み}ない, [起]{お}きる → [起]{お}きない.",
             "**Irregular verbs:** する → しない; [来]{く}る → [来]{こ}ない. The kanji in [来]{こ}ない is read こ, so [来]{く}る now has three readings: く ([来]{く}る), き ([来]{き}ます, [来]{き}て) and こ ([来]{こ}ない).",
-            "**ある** (there is; to have) → ない. Not あらない. Its polite negative, ありません, is regular.",
+            "**ある** (there is; to have) becomes ない, not あらない. Its polite negative, ありません, is regular.",
             "And [行]{い}く, the て-form exception, is perfectly regular here: [行]{い}かない.",
             "The ない-form ends in い, and it conjugates like an [[i-adjective]]. To make it past, change ない to なかった: [食]{た}べなかった (didn’t eat), [行]{い}かなかった (didn’t go), なかった (there wasn’t; didn’t have). The glossary entry is [[nai-form]].",
             {
@@ -1496,7 +1496,7 @@ ICA.addUnit({
             "Good news: if you know the て-form, you know the [[ta-form]]. Change the final て to た, and で to だ. Every rule and every exception is the same.",
             {
               table:[
-                ["Dictionary form", "て-form → た-form"],
+                ["Dictionary form", "て-form and た-form"],
                 ["[買]{か}う", "[買]{か}って → [買]{か}った"],
                 ["[飲]{の}む", "[飲]{の}んで → [飲]{の}んだ"],
                 ["[書]{か}く", "[書]{か}いて → [書]{か}いた"],
@@ -1696,7 +1696,7 @@ ICA.addUnit({
             how:[
               "Choose ten verbs: at least four godan verbs (include one ending in う), three ichidan verbs, する and [来]{く}る.",
               "For each, write the four plain forms (dictionary form, ない, た, なかった) and the matching polite forms. A model row: [買]{か}う・[買]{か}わない・[買]{か}った・[買]{か}わなかった.",
-              "Check: う verbs use わ; the た-form matches the て-form; [来]{く}る is こない; then check them in a dictionary that lists verb forms, such as Jisho.org (“Show inflections”) or OJAD."
+              "Check yours. Verbs ending in う use わ, the た-form matches the て-form, and [来]{く}る becomes こない. Then check the forms in a dictionary that lists them, such as Jisho.org (“Show inflections”) or OJAD."
             ],
             write:"[買]{か}う・[買]{か}わない・[買]{か}った・[買]{か}わなかった …"
           },
@@ -1705,7 +1705,7 @@ ICA.addUnit({
             how:[
               "Diaries are often written in the plain style. Write three sentences about yesterday, ending in plain forms.",
               "A model: [昨日]{きのう}は[雨]{あめ}だった。[家]{いえ}で[本]{ほん}を[読]{よ}んだ。[外]{そと}へは[行]{い}かなかった。",
-              "Check: no です or ます at the end; past verbs use the た-form; nouns and な-adjectives use だった; い-adjectives use かった."
+              "Check yours. No sentence ends in です or ます. Past verbs use the た-form, nouns and な-adjectives use だった, and い-adjectives use かった."
             ],
             write:"[昨日]{きのう}は…"
           }
@@ -1777,7 +1777,7 @@ ICA.addUnit({
             {
               list:[
                 "**For your own wishes, or a question to a friend.** [何]{なに}が[食]{た}べたいですか (What do you want to eat?) is fine with friends and people at your own level.",
-                "**Not for other people’s minds.** Japanese doesn’t normally state someone else’s wishes as a fact, because you can’t see inside their head. Instead of ✗ “ロドリゴさんはすしが[食]{た}べたいです” (it sounds as if you can read his mind), report what you know: ロドリゴさんはすしが[食]{た}べたいと[言]{い}っています (Rodrigo says he wants to eat sushi). You will meet another way, ～たがっています, at N4 (Unit 7, in the lesson on ～すぎる, ～やすい and ～たがる).",
+                "**Not for other people’s minds.** Japanese doesn’t normally state someone else’s wishes as a fact, because you can’t see inside their head. Instead of ✗ “ロドリゴさんはすしが[食]{た}べたいです” (it sounds as if you can read his mind), report what you know: ロドリゴさんはすしが[食]{た}べたいと[言]{い}っています (Rodrigo says he wants to eat sushi). You will meet another way, ～たがっています, at N4 (Unit 7, in the lesson on ～かた and ～たがる).",
                 "**Not as an offer to someone senior.** [先生]{せんせい}、コーヒーが[飲]{の}みたいですか sounds as if you are probing your teacher’s private wishes. Offer instead: [先生]{せんせい}、コーヒーはいかがですか (Would you like some coffee?)."
               ]
             }
@@ -1903,7 +1903,7 @@ ICA.addUnit({
           type:"mcq",
           q:"How do you say “I want to go to Japan next year” politely?",
           options:[
-            {t:"[来年]{らいねん}、[日本]{にほん}へ[行]{い}きたいです。", ok:true, why:"ます stem [行]{い}き + たい, plus です for politeness."},
+            {t:"[来年]{らいねん}、[日本]{にほん}へ[行]{い}きたいです。", ok:true, why:"This is the ます stem [行]{い}き plus たい, with です for politeness."},
             {t:"[来年]{らいねん}、[日本]{にほん}へ[行]{い}くたいです。", why:"たい joins the ます stem ([行]{い}き), not the dictionary form."},
             {t:"[来年]{らいねん}、[日本]{にほん}へ[行]{い}きたいだです。", why:"～たい is an い-adjective, so it takes です directly, with no だ."},
             {t:"[来年]{らいねん}、[日本]{にほん}へ[行]{い}きたかったです。", why:"～たかったです is past (“I wanted to go”), which doesn’t fit “next year”."}
@@ -1935,7 +1935,7 @@ ICA.addUnit({
             {v:"を", why:"ほしい is an adjective, not a verb, so the thing you want takes が: [靴]{くつ}がほしいです."},
             {v:"に", why:"に marks a place, a time or a person you give to. The thing you want takes が."}
           ],
-          why:"noun が ほしいです: [新]{あたら}しい[靴]{くつ}がほしいです (I want new shoes).",
+          why:"The pattern is noun が ほしいです: [新]{あたら}しい[靴]{くつ}がほしいです (I want new shoes).",
           book:"Fill the gap with a particle: 新しい靴＿＿ほしいです。"
         },
         {
@@ -1992,7 +1992,7 @@ ICA.addUnit({
           options:[
             {t:"[疲]{つか}れましたから、[帰]{かえ}ります。", ok:true, why:"The reason ([疲]{つか}れました) comes before から, and the result ([帰]{かえ}ります) comes after."},
             {t:"[帰]{かえ}りますから、[疲]{つか}れました。", why:"This reverses cause and result: “I’m going home, so I’m tired”. The reason goes before から."},
-            {t:"[疲]{つか}れましたから、[帰]{かえ}りました。", why:"Grammatical, but it means “I was tired, so I went home”: the going home is already over."},
+            {t:"[疲]{つか}れましたから、[帰]{かえ}りました。", why:"It is grammatical, but it means “I was tired, so I went home”: the going home is already over."},
             {t:"[疲]{つか}れましたまで、[帰]{かえ}ります。", why:"まで means “until”, not “because”."}
           ]
         },
@@ -2050,7 +2050,7 @@ ICA.addUnit({
             how:[
               "Write five sentences about things you want (or don’t want) to do or have this year, with ～たいです, ～たくないです or ～がほしいです.",
               "Add a reason with から to at least three of them. A model: [日本語]{にほんご}が[好]{す}きですから、[日本]{にほん}へ[行]{い}きたいです。",
-              "Check: たい joins the ます stem; ほしい takes が; the reason comes before から; a noun or な-adjective has です or だ before から; each sentence ends politely."
+              "Check yours. たい joins the ます stem, and the thing you want takes が with ほしい. The reason comes before から, and a noun or な-adjective has です or だ before から. Each sentence ends politely."
             ],
             write:"1… 2… 3… 4… 5…"
           },
@@ -2060,7 +2060,7 @@ ICA.addUnit({
               "Think of three things you would like people not to do at home, at work or in a shared space.",
               "Write each as a sign with ～ないでください. A model: ここに[自転車]{じてんしゃ}を[止]{と}めないでください。 (Please don’t park your bike here. [止]{と}める means park or stop.)",
               "Rewrite one as a rule with ～てはいけません and notice how much firmer it sounds.",
-              "Check: the verb before でください is in the ない-form, and う verbs use わ ([吸]{す}わない)."
+              "Check yours. The verb before でください is in the ない-form, and verbs ending in う use わ ([吸]{す}わない)."
             ],
             write:"Sign 1… Sign 2… Sign 3… As a rule…"
           }
@@ -2170,7 +2170,7 @@ ICA.addUnit({
             "The big difference from English is that Japanese groups large numbers in **fours**, not threes. 10,000 is one [万]{まん}, so 100,000 is [十万]{じゅうまん} (“ten man”) and 1,000,000 is [百万]{ひゃくまん}. 25,000 is [二万五千]{にまんごせん}. When you see a long number, count four digits from the right to find the まん.",
             {
               table:[
-                ["Number", "Think of it as → reading"],
+                ["Number", "Think of it as, and the reading"],
                 ["20,000", "2 まん → にまん"],
                 ["35,000", "3 まん 5 せん → さんまんごせん"],
                 ["100,000", "10 まん → じゅうまん"],
@@ -2309,7 +2309,7 @@ ICA.addUnit({
             how:[
               "Find six prices: on a receipt, a menu or a shopping website (any currency is fine; say it as if it were yen).",
               "Write each one in hiragana and say it aloud. Include at least one number with 300, 600, 800, 3,000 or 8,000, and one over 10,000. A model: ¥680 → ろっぴゃくはちじゅうえん.",
-              "Check: 300 is さんびゃく, 600 ろっぴゃく, 800 はっぴゃく, 3,000 さんぜん, 8,000 はっせん; for numbers over 10,000, you counted four digits from the right to find the まん."
+              "Check yours. 300 is さんびゃく, 600 is ろっぴゃく, 800 is はっぴゃく, 3,000 is さんぜん and 8,000 is はっせん. For numbers over 10,000, count four digits from the right to find the まん."
             ],
             write:"¥680 → ろっぴゃくはちじゅうえん …"
           },
@@ -2397,7 +2397,7 @@ ICA.addUnit({
             "Some counters change their first sound after certain numbers. The changes look random at first, but they follow a pattern.",
             {
               list:[
-                "**1, 6, 8 and 10** shrink to a [[sokuon]] before the counters in this unit that start with a k sound or an h/f sound: いっかい, ろっかい, はっかい, じゅっかい. With 8, both forms are correct: はっかい and はちかい. (Counters starting with other sounds can behave differently; you will learn them as you meet them.)",
+                "**1, 6, 8 and 10** shrink to a [[sokuon]] before the counters in this unit that start with a k, h or f sound: いっかい, ろっかい, はっかい, じゅっかい. With 8, both forms are correct: はっかい and はちかい. (Counters starting with other sounds can behave differently; you will learn them as you meet them.)",
                 "After that small っ, an **h-sound becomes p**: いっぽん, ろっぴき, じゅっぷん.",
                 "After **3** and **[何]{なん}**, which end in ん, an h-sound becomes **b** with [本]{ほん} and [匹]{ひき} (さんぼん, なんびき), but **p** with [分]{ふん} (さんぷん, なんぷん). [分]{ふん} also becomes ぷん after 4: よんぷん. [階]{かい} (floor) can also voice after ん: さんがい, なんがい (さんかい and なんかい are also used).",
                 "Counters that start with an m or n sound, such as [枚]{まい} and [人]{にん}, never change."
@@ -2406,7 +2406,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 364\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Why いっぽん but さんぼん?</text><rect class=\"d-lup\" x=\"8\" y=\"32\" width=\"324\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><text x=\"20\" y=\"58\">いち + ほん → いっぽん</text><text class=\"s\" x=\"20\" y=\"82\">1, 6, 8, 10 shrink to a small っ</text><text class=\"s\" x=\"20\" y=\"104\">after っ, h → p: ほ → ぽ</text><rect class=\"d-sage\" x=\"8\" y=\"128\" width=\"324\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><text x=\"20\" y=\"154\">さん + ほん → さんぼん</text><text class=\"s\" x=\"20\" y=\"178\">after ん (3 and なん)</text><text class=\"s\" x=\"20\" y=\"200\">h → b: ほ → ぼ (but ふん → ぷん)</text><rect class=\"d-panel\" x=\"8\" y=\"224\" width=\"324\" height=\"66\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"250\">に + ほん → にほん</text><text class=\"s\" x=\"20\" y=\"274\">2, 4, 5, 7, 9: no change (but よんぷん)</text><rect class=\"d-panel\" x=\"8\" y=\"298\" width=\"324\" height=\"58\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"20\" y=\"322\">まい, にん: never change</text><text class=\"s\" x=\"20\" y=\"344\">いちまい, ろくまい, はちまい</text></svg>",
               alt:"Four panels. One: いち plus ほん gives いっぽん; 1, 6, 8 and 10 shrink to a small っ, and after っ an h-sound becomes p. Two: さん plus ほん gives さんぼん; after ん (in 3 and なん) an h-sound becomes b, but ふん becomes ぷん. Three: に plus ほん gives にほん; 2, 4, 5, 7 and 9 cause no change (though 4 with ふん gives よんぷん). Four: まい and にん never change, as in いちまい, ろくまい, はちまい.",
-              cap:"Two kinds of change: a small っ with h → p, and ん with h → b. Some counters never change."
+              cap:"There are two kinds of change: after a small っ, h becomes p, and after ん, h becomes b. Some counters never change."
             }
           ]
         },
@@ -2500,8 +2500,8 @@ ICA.addUnit({
               ex:"[机]{つくえ}の[上]{うえ}に[鉛筆]{えんぴつ}が[三本]{さんぼん}あります。\nThere are three pencils on the desk.\n\n[家]{いえ}に[猫]{ねこ}が[二匹]{にひき}います。\nWe have two cats at home. (Literally: at home there are two cats.)\n\nA: [教室]{きょうしつ}に[学生]{がくせい}が[何人]{なんにん}いますか。\nB: [十二人]{じゅうににん}います。\nA: How many students are in the classroom? B: There are twelve.",
               label:"Counting with あります and います"
             },
-            "One + counter + も + a negative verb means “not even one”: [一人]{ひとり}もいません (there isn’t a single person), [一枚]{いちまい}もありません (there isn’t a single sheet).",
-            "For a building, the floor uses [階]{かい} with に: トイレは[二階]{にかい}にあります (The toilet is on the second floor). In Japan the ground floor is [一階]{いっかい}, so [二階]{にかい} is the floor above it. The reference page is {{existence-aru-iru}}."
+            "One with a counter, then も and a negative verb, means “not even one”: [一人]{ひとり}もいません (there isn’t a single person), [一枚]{いちまい}もありません (there isn’t a single sheet).",
+            "For a building, the floor uses [階]{かい} with に: トイレは[二階]{にかい}にあります (The restroom is on the second floor). In Japan the ground floor is [一階]{いっかい}, so [二階]{にかい} is the floor above it. The reference page is {{existence-aru-iru}}."
           ]
         },
         {
@@ -2526,7 +2526,7 @@ ICA.addUnit({
               table:[
                 ["Mistake and fix", "Why"],
                 ["✗ [猫]{ねこ}が[三本]{さんぼん}います。\n✓ [猫]{ねこ}が[三匹]{さんびき}います。", "Animals use [匹]{ひき}; [本]{ほん} is for long, thin things."],
-                ["✗ [鉛筆]{えんぴつ}を[六本]{ろくほん}\n✓ [鉛筆]{えんぴつ}を[六本]{ろっぽん}", "6 + an h-sound: small っ and p."],
+                ["✗ [鉛筆]{えんぴつ}を[六本]{ろくほん}\n✓ [鉛筆]{えんぴつ}を[六本]{ろっぽん}", "Before an h-sound, 6 becomes a small っ, and h becomes p."],
                 ["✗ [四人]{よんにん}\n✓ [四人]{よにん}", "Four people is よにん."],
                 ["✗ [三百]{さんひゃく}\n✓ [三百]{さんびゃく}", "After さん, ひ → び."]
               ]
@@ -2545,7 +2545,7 @@ ICA.addUnit({
             ["[傘]{かさ} (umbrellas)", "～ほん (long, thin things)", "Umbrellas are long and thin: [傘]{かさ}が[二本]{にほん}."],
             ["[切手]{きって} (stamps)", "～まい (flat, thin things)", "Stamps are flat and thin: [切手]{きって}を[五枚]{ごまい}."],
             ["[猫]{ねこ} (cats)", "～ひき (small animals)", "Cats are small animals: [猫]{ねこ}が[三匹]{さんびき}."],
-            ["[友達]{ともだち} (friends)", "～にん (people)", "People: [友達]{ともだち}が[三人]{さんにん}, or [一人]{ひとり}, [二人]{ふたり}."],
+            ["[友達]{ともだち} (friends)", "～にん (people)", "People take ～にん: [友達]{ともだち}が[三人]{さんにん}, or [一人]{ひとり}, [二人]{ふたり}."],
             ["りんご (apples)", "～つ (general things)", "Round, everyday objects can use the general counter: [三]{みっ}つ."]
           ]
         },
@@ -2605,7 +2605,7 @@ ICA.addUnit({
             {v:"ろっひき", why:"After the small っ, ひ becomes ぴ: ろっぴき."},
             {v:"ろくびき", why:"び comes after ん (さんびき). After 6 it is ろっぴき."}
           ],
-          why:"6 + ひき: 6 shrinks to ろっ, and after っ the h-sound becomes p: ろっぴき.",
+          why:"With ひき, 6 shrinks to ろっ, and after っ the h-sound becomes p: ろっぴき.",
           book:"Hana’s grandmother has six cats (counted with ～ひき). Write the number and counter in hiragana: 猫が＿＿います。"
         },
         {
@@ -2649,7 +2649,7 @@ ICA.addUnit({
             {v:"なんめい", why:"That is a very formal word for “how many people”. In ordinary speech, ask [何人]{なんにん}."},
             {v:"だれ", why:"だれ asks “who?”. To ask how many people, use [何人]{なんにん}."}
           ],
-          why:"[何]{なん} + the counter asks “how many”: [何人]{なんにん} (how many people). Ana might answer [四人]{よにん}です.",
+          why:"[何]{なん} with a counter asks “how many”: [何人]{なんにん} (how many people). Ana might answer [四人]{よにん}です.",
           book:"Ask how many people are in Ana’s family: アナさんの家族は＿＿ですか。 Write the question word with its counter in hiragana."
         },
         {
@@ -2849,7 +2849,7 @@ ICA.addUnit({
             {t:"[東京]{とうきょう}と[大阪]{おおさか}と、どちらは[大]{おお}きいですか。", why:"Question words take が, not は: どちらが."},
             {
               t:"[東京]{とうきょう}は[大阪]{おおさか}より[大]{おお}きいですか。",
-              why:"This is a correct sentence, but it is a yes/no question (“Is Tokyo bigger than Osaka?”), not “Which is bigger?”."
+              why:"This is a correct sentence, but it is a yes–no question (“Is Tokyo bigger than Osaka?”), not “Which is bigger?”."
             }
           ]
         },
@@ -2918,7 +2918,7 @@ ICA.addUnit({
           q:"Put the parts in order to ask “Which fruit do you like best?”",
           items:[
             {t:"[果物]{くだもの}の[中]{なか}で、", why:"The group comes first: “among fruits”."},
-            {t:"[何]{なに}が", why:"The question word, with が."},
+            {t:"[何]{なに}が", why:"Next comes the question word, with が."},
             {t:"いちばん", why:"いちばん (the most) comes before the adjective."},
             {t:"[好]{す}きですか。", why:"The adjective and ですか end the question."}
           ]
@@ -2950,7 +2950,7 @@ ICA.addUnit({
             how:[
               "Write three sentences comparing two things with より or のほう: two cities, two foods, two seasons. A model: [夏]{なつ}より[冬]{ふゆ}のほうが[好]{す}きです。",
               "Write two いちばん questions and answer them. A model: [果物]{くだもの}の[中]{なか}で、[何]{なに}がいちばん[好]{す}きですか。 → いちごがいちばん[好]{す}きです。",
-              "Check: より follows the thing you compare against; のほうが follows the winner; question words take が."
+              "Check yours. より follows the thing you compare against, のほうが follows the winner, and question words take が."
             ],
             write:"Comparisons… いちばん questions and answers…"
           }
@@ -3059,7 +3059,7 @@ ICA.addUnit({
               cap:"Thirteen dates to learn by heart. Everything else is regular."
             },
             "The other dates are regular: [十一日]{じゅういちにち}, [十五日]{じゅうごにち}, [三十日]{さんじゅうにち}. Two of them use the readings you know from the clock: [十七日]{じゅうしちにち} and [十九日]{じゅうくにち}. Ask with [何日]{なんにち}.",
-            "Dates go from big to small: year, month, day, then the day of the week. For example, Saturday 7 November 2026 is written [2026年]{にせんにじゅうろくねん}[11月]{じゅういちがつ}[7日]{なのか}([土]{ど}). Numbers in dates are usually written with ordinary digits like these.",
+            "Dates go from big to small: year, month, day, then the day of the week. For example, Saturday, November 7, 2026, is written [2026年]{にせんにじゅうろくねん}[11月]{じゅういちがつ}[7日]{なのか}([土]{ど}). Numbers in dates are usually written with ordinary digits like these.",
             {
               warn:"The same kanji [一日]{ついたち} are read ついたち when they mean “the 1st” and いちにち when they mean “one day” (a period of time): [一日]{いちにち}[中]{じゅう}[雨]{あめ}でした (It rained all day). The other native forms do both jobs: [二日]{ふつか} is both “the 2nd” and “two days”."
             }
@@ -3144,11 +3144,11 @@ ICA.addUnit({
           type:"match",
           q:"Match each date to its reading.",
           pairs:[
-            ["the 1st", "ついたち", "A special native reading. (いちにち means “one day”.)"],
-            ["the 2nd", "ふつか", "Native reading: ふつか."],
-            ["the 8th", "ようか", "Native reading: ようか, with a long よう."],
-            ["the 14th", "じゅうよっか", "じゅう + よっか: one of the three later special dates."],
-            ["the 20th", "はつか", "A special reading; はたち means twenty years old."]
+            ["the 1st", "ついたち", "This is a special native reading. (いちにち means “one day”.)"],
+            ["the 2nd", "ふつか", "This is a native reading: ふつか."],
+            ["the 8th", "ようか", "This is a native reading: ようか, with a long よう."],
+            ["the 14th", "じゅうよっか", "This is じゅう plus よっか, one of the three later special dates."],
+            ["the 20th", "はつか", "This is a special reading. (はたち means twenty years old.)"]
           ]
         },
         {
@@ -3202,13 +3202,13 @@ ICA.addUnit({
           q:"In a plain statement, does each time expression take に?",
           buckets:["Takes に", "No に"],
           items:[
-            {t:"[七時]{しちじ} (seven o’clock)", b:0, why:"A clock time: [七時]{しちじ}に[起]{お}きます."},
-            {t:"[十一月三日]{じゅういちがつみっか} (3 November)", b:0, why:"A date: [十一月三日]{じゅういちがつみっか}に."},
-            {t:"[2025年]{にせんにじゅうごねん} (2025)", b:0, why:"A year: [2025年]{にせんにじゅうごねん}に."},
-            {t:"[明日]{あした} (tomorrow)", b:1, why:"Relative to now, so no に: [明日]{あした}[行]{い}きます."},
+            {t:"[七時]{しちじ} (seven o’clock)", b:0, why:"This is a clock time: [七時]{しちじ}に[起]{お}きます."},
+            {t:"[十一月三日]{じゅういちがつみっか} (November 3)", b:0, why:"This is a date: [十一月三日]{じゅういちがつみっか}に."},
+            {t:"[2025年]{にせんにじゅうごねん} (2025)", b:0, why:"This is a year: [2025年]{にせんにじゅうごねん}に."},
+            {t:"[明日]{あした} (tomorrow)", b:1, why:"This word is relative to now, so it takes no に: [明日]{あした}[行]{い}きます."},
             {t:"[毎朝]{まいあさ} (every morning)", b:1, why:"[毎]{まい}～ words don’t take に: [毎朝]{まいあさ}[走]{はし}ります."},
-            {t:"[今]{いま} (now)", b:1, why:"Relative to now: [今]{いま}[行]{い}きます."},
-            {t:"[来週]{らいしゅう} (next week)", b:1, why:"Relative to now: [来週]{らいしゅう}[会]{あ}いましょう."}
+            {t:"[今]{いま} (now)", b:1, why:"This word is relative to now, so it takes no に: [今]{いま}[行]{い}きます."},
+            {t:"[来週]{らいしゅう} (next week)", b:1, why:"This word is relative to now, so it takes no に: [来週]{らいしゅう}[会]{あ}いましょう."}
           ]
         },
         {
@@ -3232,7 +3232,7 @@ ICA.addUnit({
             how:[
               "Write five sentences about your normal week with days, times and から～まで. A model: [月曜日]{げつようび}から[金曜日]{きんようび}まで、[九時]{くじ}から[五時]{ごじ}まで[働]{はたら}きます。",
               "Add when you get up and go to bed, with に and ごろ.",
-              "Check: clock times and days take に, but [毎朝]{まいあさ}, [明日]{あした} and other words relative to now don’t; 4, 7 and 9 o’clock are よじ, しちじ and くじ."
+              "Check yours. Clock times and days take に, but [毎朝]{まいあさ}, [明日]{あした} and other words relative to now don’t. 4, 7 and 9 o’clock are よじ, しちじ and くじ."
             ],
             write:"[月曜日]{げつようび}… [毎朝]{まいあさ}…"
           },
@@ -3331,7 +3331,7 @@ ICA.addUnit({
         {
           h:"Exact frequency: ～に～[回]{かい}",
           body:[
-            "For an exact frequency, use a period of time + に + a number with [回]{かい}:",
+            "For an exact frequency, use a period of time, then に, then a number with [回]{かい}:",
             {
               ex:"[一日]{いちにち}に[三回]{さんかい}[薬]{くすり}を[飲]{の}みます。\nI take medicine three times a day.\n\n[週]{しゅう}に[二回]{にかい}ジムへ[行]{い}きます。\nI go to the gym twice a week.\n\n[年]{ねん}に[一回]{いっかい}、[国]{くに}へ[帰]{かえ}ります。\nI go back to my home country once a year.",
               label:"～に～[回]{かい}"
@@ -3373,7 +3373,7 @@ ICA.addUnit({
                 "お[知]{し}らせ means “notice” or “announcement”. The heading tells you it is the library’s notice.",
                 "[開館]{かいかん}[時間]{じかん} is “opening hours”. The wave dash ～ between two times is read から…まで: [午前]{ごぜん}[九時]{くじ}から[午後]{ごご}[八時]{はちじ}まで, 9 a.m. to 8 p.m.",
                 "[休館日]{きゅうかんび} is “closed day”. [毎週]{まいしゅう}[月曜日]{げつようび} means every Monday.",
-                "The last line uses ～ again for a range of dates: from 29 December to 3 January (じゅうにがつにじゅうくにちから、いちがつみっかまで) the library is closed. This is the New Year holiday, when many offices in Japan close."
+                "The last line uses ～ again for a range of dates: from December 29 to January 3 (じゅうにがつにじゅうくにちから、いちがつみっかまで) the library is closed. This is the New Year holiday, when many offices in Japan close."
               ]
             },
             "Notice that you didn’t need every kanji to get the meaning. The numbers, [時]{じ}, [月]{がつ}, [日]{にち} and the day of the week carried most of it. That is a useful reading strategy for signs and schedules, and Unit 4 practices it with more real-world texts."
@@ -3400,7 +3400,7 @@ ICA.addUnit({
         {
           h:"Keep it going: review and the Kanji Lab",
           body:[
-            "**Answers to Your turn 3.** 1 Until 11:30 a.m.: [午前]{ごぜん}[十一時半]{じゅういちじはん}まで. 2 No: it is closed on Sundays, and on Saturday afternoons. 3 Four days: from the 13th to the 16th of August (13, 14, 15 and 16).",
+            "**Answers to Your turn 3.** 1 Until 11:30 a.m.: [午前]{ごぜん}[十一時半]{じゅういちじはん}まで. 2 No: it is closed on Sundays, and on Saturday afternoons. 3 Four days: from August 13 to 16 (13, 14, 15 and 16).",
             "You have now met most of the N5 grammar. That is Unit 2’s sentence basics, particles and ます verbs, and this unit’s て-form, plain forms, counters and time. {{n5-grammar-patterns}} puts all the patterns on one page. {{time-and-dates}} collects this lesson’s words.",
             "Counters and dates have many irregular readings, and everyone forgets some. That is normal. A short spaced review every day, where you see an item again just as you are about to forget it, works much better than cramming. The Kanji Lab does this for you.",
             {lab:"kl-n5", t:"Practice: the N5 kanji, including numbers, days and time words"},
@@ -3417,12 +3417,12 @@ ICA.addUnit({
           type:"order",
           q:"Put these lengths of time in order, from shortest to longest.",
           items:[
-            {t:"[三十分]{さんじゅっぷん}", why:"Thirty minutes: the shortest."},
-            {t:"[二時間]{にじかん}", why:"Two hours."},
-            {t:"[二日]{ふつか}", why:"Two days (ふつか is both “the 2nd” and “two days”)."},
-            {t:"[一週間]{いっしゅうかん}", why:"One week: seven days."},
-            {t:"[三]{さん}か[月]{げつ}", why:"Three months."},
-            {t:"[一年]{いちねん}", why:"One year: the longest."}
+            {t:"[三十分]{さんじゅっぷん}", why:"Thirty minutes is the shortest."},
+            {t:"[二時間]{にじかん}", why:"Two hours comes next."},
+            {t:"[二日]{ふつか}", why:"Two days comes next (ふつか is both “the 2nd” and “two days”)."},
+            {t:"[一週間]{いっしゅうかん}", why:"One week is seven days."},
+            {t:"[三]{さん}か[月]{げつ}", why:"Three months comes next."},
+            {t:"[一年]{いちねん}", why:"One year is the longest."}
           ]
         },
         {
@@ -3510,7 +3510,7 @@ ICA.addUnit({
           q:"Type the missing particle: 「[週]{しゅう}＿＿[二回]{にかい}ジムへ[行]{い}きます。」 (“I go to the gym twice a week.”)",
           answer:"に",
           wrongs:[{v:"で", why:"For “so many times per period”, the period takes に: [週]{しゅう}に[二回]{にかい}."}],
-          why:"An exact frequency is period + に + number + [回]{かい}: [週]{しゅう}に[二回]{にかい}, [一日]{いちにち}に[三回]{さんかい}.",
+          why:"An exact frequency is a period, then に, then a number with [回]{かい}: [週]{しゅう}に[二回]{にかい}, [一日]{いちにち}に[三回]{さんかい}.",
           hint2:"For “so many times per period”, the period takes a small particle.",
           book:"Fill the gap with a particle: 週＿＿二回ジムへ行きます。 (I go to the gym twice a week.)"
         },
@@ -3524,7 +3524,7 @@ ICA.addUnit({
             {
               t:"Once a month",
               ok:true,
-              why:"You heard: [月]{つき}に[一回]{いっかい}、[映画]{えいが}を[見]{み}ます。 Period + に + number of times: [月]{つき}に[一回]{いっかい}, once a month."
+              why:"You heard: [月]{つき}に[一回]{いっかい}、[映画]{えいが}を[見]{み}ます。 A period, then に, then the number of times: [月]{つき}に[一回]{いっかい}, once a month."
             },
             {t:"Once a week", why:"Once a week would be [週]{しゅう}に[一回]{いっかい}. You heard [月]{つき}に, “a month”."},
             {t:"Twice a month", why:"Twice is [二回]{にかい}. You heard [一回]{いっかい}, once."},
@@ -3541,7 +3541,7 @@ ICA.addUnit({
             how:[
               "Write five sentences about your habits with いつも, よく, ときどき, あまり～ません and ぜんぜん～ません.",
               "Write three sentences with ～に～[回]{かい} and two with a length of time. A model: [毎日]{まいにち}[三十分]{さんじゅっぷん}[日本語]{にほんご}を[勉強]{べんきょう}します。",
-              "Check: あまり and ぜんぜん have a negative verb; a length of time has no に; the period in ～に～[回]{かい} does."
+              "Check yours. あまり and ぜんぜん have a negative verb. A length of time has no に, but the period in ～に～[回]{かい} does."
             ],
             write:"Frequency… ～に～[回]{かい}… Durations…"
           },
@@ -3668,7 +3668,7 @@ ICA.addUnit({
       options:[
         {t:"「[新]{あたら}しい[自転車]{じてんしゃ}をほしいです。」", why:"The thing you want with ほしい takes が, not を."},
         {t:"「[新]{あたら}しい[自転車]{じてんしゃ}がほしいたいです。」", why:"ほしい is already an い-adjective meaning “want”. たい attaches to verb stems, not to ほしい."},
-        {t:"「[新]{あたら}しい[自転車]{じてんしゃ}がほしいです。」", ok:true, why:"For a thing you want to have: noun が ほしいです."},
+        {t:"「[新]{あたら}しい[自転車]{じてんしゃ}がほしいです。」", ok:true, why:"For a thing you want to have, the pattern is noun が ほしいです."},
         {t:"「[新]{あたら}しい[自転車]{じてんしゃ}がほしかったです。」", why:"ほしかった is past: “I wanted one.” Rodrigo still wants it."}
       ]
     },
@@ -3867,10 +3867,10 @@ ICA.addUnit({
           {table:[["Question", "Yes", "Polite no"], ["[写真]{しゃしん}をとってもいいですか。", "はい、どうぞ。 / はい、いいですよ。", "すみません、ちょっと…。"]]},
           "**Rule or request?** ～てはいけません states a rule (“you must not”); ～ないでください asks (“please don’t”). Signs use both. To someone who is worried about you, [心配]{しんぱい}しないでください is kind; [心配]{しんぱい}してはいけません would sound like an order.",
           "**～てください is still a request.** It is polite, but with a teacher or a boss, speakers often soften it: ～てくださいませんか (would you please…?).",
-          "**Casual forms.** ～てはいけない → ～ちゃいけない or ～ちゃだめ; ～ではいけない → ～じゃいけない or ～じゃだめ. In casual requests, the て-form alone is enough: ちょっと[待]{ま}って (wait a sec). These are casual and belong with friends and family."
+          "**Casual forms.** ～てはいけない becomes ～ちゃいけない or ～ちゃだめ, and ～ではいけない becomes ～じゃいけない or ～じゃだめ. In casual requests, the て-form alone is enough: ちょっと[待]{ま}って (wait a sec). These are casual and belong with friends and family."
         ],
         pro:[
-          "**A politeness ladder for requests.** From casual to very polite: [待]{ま}って → [待]{ま}ってください → [待]{ま}ってくださいませんか → [待]{ま}っていただけませんか → お[待]{ま}ちいただけませんか. The last two use keigo ([[keigo]]), which N4–N3 and the Academic Japanese units cover. Asking as a question (～ませんか) is softer than an instruction.",
+          "**A politeness ladder for requests.** From casual to very polite: [待]{ま}って, [待]{ま}ってください, [待]{ま}ってくださいませんか, [待]{ま}っていただけませんか, お[待]{ま}ちいただけませんか. The last two use keigo ([[keigo]]), which N4–N3 and the Academic Japanese units cover. Asking as a question (～ませんか) is softer than an instruction.",
           "**Permission and obligation at N4.** ～てもかまいません (it’s no problem if…) is a more formal ～てもいいです. ～なくてもいいです means “you don’t have to”, and ～なければなりません means “you must”. Learners often confuse “must not” (～てはいけません) with “don’t have to” (～なくてもいいです): they are very different.",
           "**Signs.** Public signs often use short kanji compounds with [禁止]{きんし} (prohibited): [撮影禁止]{さつえいきんし} (no photography), [立入禁止]{たちいりきんし} (no entry). They are the written equivalents of ～てはいけません, and you will read them long before you need to say them.",
           "**Indirect refusals.** Japanese speakers tend to avoid a direct いいえ in reply to requests. An unfinished ちょっと…, a pause, or an apology usually means no. When you hear one, accept it and don’t press: that is the polite response."
@@ -3901,7 +3901,7 @@ ICA.addUnit({
           "**Sound-change patterns** (for the counters of this unit):",
           {
             list:[
-              "1, 6, 8 and 10 shrink to a small っ before k- and h/f-sound counters: いっかい, ろっかい, はっかい, じゅっかい.",
+              "1, 6, 8 and 10 shrink to a small っ before counters that start with a k, h or f sound: いっかい, ろっかい, はっかい, じゅっかい.",
               "After that っ, h becomes p: いっぽん, ろっぴき, はっぷん, じゅっぷん.",
               "After 3 and [何]{なん} (ending in ん), h becomes b with [本]{ほん} and [匹]{ひき} (さんぼん, なんびき) but p with [分]{ふん} (さんぷん, なんぷん). [分]{ふん} also gives よんぷん.",
               "[枚]{まい} and [人]{にん} never change."
@@ -3920,7 +3920,7 @@ ICA.addUnit({
             ]
           },
           "**People:** ひとり, ふたり, さんにん, よにん, ごにん, ろくにん, ななにん (also しちにん), はちにん, きゅうにん, じゅうにん. **Time:** よじ (4:00), しちじ (7:00; ななじ is also heard), くじ (9:00). **Floors:** さんがい (also さんかい), なんがい (also なんかい). **Times ([回]{かい}):** さんかい only.",
-          "**Big numbers:** さんびゃく, ろっぴゃく, はっぴゃく; さんぜん, はっせん; いちまん. Japanese groups digits in fours: 10,000 = [一万]{いちまん}, 100,000 = [十万]{じゅうまん}.",
+          "**Big numbers:** さんびゃく, ろっぴゃく, はっぴゃく; さんぜん, はっせん; いちまん. Japanese groups digits in fours: 10,000 is [一万]{いちまん}, and 100,000 is [十万]{じゅうまん}.",
           "**Existence:** counters often go with あります and います: [教室]{きょうしつ}に[学生]{がくせい}が[五人]{ごにん}います."
         ],
         pro:[
@@ -4006,7 +4006,7 @@ ICA.addUnit({
               ["Pattern", "Meaning", "Example"],
               ["X は Y です", "X is Y", "[私]{わたし}は[学生]{がくせい}です。"],
               ["～か", "question", "[学生]{がくせい}ですか。"],
-              ["～ましょう / ～ませんか", "let’s / won’t you…?", "[行]{い}きませんか。"],
+              ["～ましょう / ～ませんか", "let’s; won’t you…?", "[行]{い}きませんか。"],
               ["あります / います", "there is; have", "[猫]{ねこ}がいます。"],
               ["～て、～", "and then", "[起]{お}きて、[食]{た}べます。"],
               ["～てから", "after doing", "[食]{た}べてから、[出]{で}かけます。"],
@@ -4030,9 +4030,9 @@ ICA.addUnit({
         ],
         pro:[
           "**Edges of the N5 list.** Because there is no official list, some patterns appear at N5 in one source and at N4 in another. Common border cases: ～てから (after doing), ほしい (want), まだ～ていません (not yet), ～たことがあります (have done), ～たり～たりします (do things like…), ～ながら (while), ～たほうがいいです (had better), ～ので (because) and ～たがる (someone else wants). This track teaches the first three here at N5 and the others at N4. ～たことがある and ～たり are in Unit 5, Lesson 9, and ～ので is in Unit 5, Lesson 12. ～たほうがいい is in Unit 6, Lesson 13, with ～てみる. ～ながら is in Unit 7, Lesson 13, with ～のに and ～し. ～たがる is in Unit 7, Lesson 10, with ～かた. Other textbooks and lists draw the line in different places, so don’t worry if yours differs.",
-          "**What the test does with grammar.** At N5, grammar has its own part of the test, in the section “Language Knowledge (Grammar)・Reading”: questions ask you to choose the right particle or form for a gap, to put parts of a sentence in order, and to choose words that fit a short text. Reading and listening questions then use the same grammar in context. Knowing a form passively is not enough; practice choosing between near neighbors (は/が, に/で, ～ています/～ます, どちら/どれ).",
+          "**What the test does with grammar.** At N5, grammar has its own part of the test, in the section “Language Knowledge (Grammar)・Reading”: questions ask you to choose the right particle or form for a gap, to put parts of a sentence in order, and to choose words that fit a short text. Reading and listening questions then use the same grammar in context. Knowing a form passively is not enough; practice choosing between near neighbors (は or が, に or で, ～ています or ～ます, どちら or どれ).",
           "**Why the て-form and plain forms matter so much.** Almost all N4 grammar is built on them: ～てみる, ～てしまう, ～ておく, ～と[思]{おも}う, ～つもり, relative clauses, conditionals. Time spent making them automatic now pays back many times.",
-          "**Next steps.** Unit 4 covers N5 kanji, vocabulary and reading. Unit 5 turns the plain forms into natural casual speech. For more practice with audio, the Japan Foundation’s Irodori course (A1–A2) and Tae Kim’s free online guide are good companions."
+          "**Next steps.** Unit 4 covers N5 kanji, vocabulary and reading. Unit 5 turns the plain forms into natural casual speech. For more practice with audio, the Japan Foundation’s Irodori course (A1 to A2/B1) and Tae Kim’s free online guide are good companions."
         ]
       },
       related:[
@@ -4069,13 +4069,13 @@ ICA.addUnit({
     {
       id:"te-iru",
       term:"～ています",
-      def:"て-form + います. It describes an action in progress ([読]{よ}んでいます, is reading), a habit or job, or a state that continues after a change ([結婚]{けっこん}しています, is married).",
+      def:"The て-form plus います. It describes an action in progress ([読]{よ}んでいます, is reading), a habit or job, or a state that continues after a change ([結婚]{けっこん}しています, is married).",
       codex:"te-form"
     },
     {
       id:"kudasai",
       term:"～てください",
-      def:"て-form + ください: a polite request, “please do…” ([待]{ま}ってください). After a noun with を, ください means “please give me”. The negative request is ～ないでください.",
+      def:"The て-form plus ください makes a polite request, “please do…” ([待]{ま}ってください). After a noun with を, ください means “please give me”. The negative request is ～ないでください.",
       codex:"requests-and-permission"
     },
     {
@@ -4099,7 +4099,7 @@ ICA.addUnit({
     {
       id:"tai-form",
       term:"～たい (want to)",
-      def:"ます stem + たい: [行]{い}きたい (want to go). It conjugates like an い-adjective (～たくない, ～たかった) and describes your own wishes.",
+      def:"The ます stem plus たい: [行]{い}きたい (want to go). It conjugates like an い-adjective (～たくない, ～たかった) and describes your own wishes.",
       codex:"n5-grammar-patterns"
     },
     {
@@ -4111,7 +4111,7 @@ ICA.addUnit({
     {
       id:"comparison-yori",
       term:"より and のほう (comparison)",
-      def:"A は B より～: A is more ～ than B. To answer which of two: A のほうが～. For three or more: ～の[中]{なか}で～がいちばん～ (the most).",
+      def:"A は B より～ means “A is more ～ than B”. To answer “which of two?”, say A のほうが～. For three or more, use ～の[中]{なか}で～がいちばん～ (the most).",
       codex:"n5-grammar-patterns"
     },
     {
@@ -4351,7 +4351,7 @@ ICA.addUnit({
       level:2,
       q:"A friend asks: このノートを[使]{つか}ってもいいですか。 You are happy to say yes. Which reply fits?",
       options:[
-        {t:"はい、どうぞ。", ok:true, why:"“Yes, go ahead”: the natural friendly yes."},
+        {t:"はい、どうぞ。", ok:true, why:"This means “Yes, go ahead”, the natural friendly yes."},
         {t:"いいえ、[使]{つか}ってはいけません。", why:"This is a firm no, and you wanted to say yes."},
         {t:"すみません、ちょっと…。", why:"This is a polite refusal."},
         {t:"はい、[使]{つか}っています。", why:"This means “Yes, I’m using it”, which doesn’t answer the question."}
@@ -4375,7 +4375,7 @@ ICA.addUnit({
       level:1,
       q:"What is the ない-form of [飲]{の}む (drink)?",
       options:[
-        {t:"[飲]{の}まない", ok:true, why:"Godan: む → ま + ない."},
+        {t:"[飲]{の}まない", ok:true, why:"It is godan, so む becomes ま before ない."},
         {t:"[飲]{の}みない", why:"Godan verbs use the a-sound before ない: [飲]{の}まない."},
         {t:"[飲]{の}むない", why:"ない doesn’t attach to the dictionary form."},
         {t:"[飲]{の}めない", why:"[飲]{の}めない exists, but it is the negative of a different form ([飲]{の}める, can drink): “can’t drink”."}
@@ -4442,7 +4442,7 @@ ICA.addUnit({
       level:2,
       q:"How do you say “I wanted to see the movie” politely?",
       options:[
-        {t:"[映画]{えいが}が[見]{み}たかったです。", ok:true, why:"～たい is an い-adjective: past ～たかった, plus です."},
+        {t:"[映画]{えいが}が[見]{み}たかったです。", ok:true, why:"～たい works like an い-adjective: its past is ～たかった, and you add です."},
         {t:"[映画]{えいが}が[見]{み}たいでした。", why:"い-adjectives don’t make their past with でした: ～たかったです."},
         {t:"[映画]{えいが}が[見]{み}たいかったです。", why:"Drop the い before かった: [見]{み}たかった."},
         {t:"[映画]{えいが}が[見]{み}たかったでした。", why:"The past is already in かった; add です, not でした."}
@@ -4581,7 +4581,7 @@ ICA.addUnit({
         {t:"The floor directly above the ground floor", ok:true, why:"In Japan the ground floor is [一階]{いっかい}, so [二階]{にかい} is the next floor up."},
         {t:"Two floors above the ground floor", why:"That is the British “second floor”. In Japan the ground floor is already [一階]{いっかい}."},
         {t:"Twice", why:"“Twice” is [二回]{にかい}, written with a different kanji ([回]{かい})."},
-        {t:"Two toilets", why:"[階]{かい} counts floors, not things."}
+        {t:"Two restrooms", why:"[階]{かい} counts floors, not things."}
       ]
     },
     {
@@ -4689,7 +4689,7 @@ ICA.addUnit({
       level:2,
       q:"How do you say “three times a week”?",
       options:[
-        {t:"[週]{しゅう}に[三回]{さんかい}", ok:true, why:"Period + に + number + [回]{かい}."},
+        {t:"[週]{しゅう}に[三回]{さんかい}", ok:true, why:"The pattern is a period, then に, then a number with [回]{かい}."},
         {t:"[週]{しゅう}で[三回]{さんかい}", why:"The period takes に in this pattern."},
         {t:"[三回]{さんかい}に[週]{しゅう}", why:"The order is period first: [週]{しゅう}に[三回]{さんかい}."},
         {t:"[週]{しゅう}に[三階]{さんがい}", why:"[三階]{さんがい} is the third floor. Times use [回]{かい}."}
@@ -4701,7 +4701,7 @@ ICA.addUnit({
       level:3,
       q:"Toby wants to say “It takes about twenty minutes to the station.” Which is correct?",
       options:[
-        {t:"[駅]{えき}まで[二十分]{にじゅっぷん}ぐらいかかります。", ok:true, why:"まで (as far as) + duration + ぐらい (about) + かかります (takes)."},
+        {t:"[駅]{えき}まで[二十分]{にじゅっぷん}ぐらいかかります。", ok:true, why:"This uses まで (as far as), the length of time, ぐらい (about) and かかります (it takes)."},
         {t:"[駅]{えき}まで[二十分]{にじゅっぷん}ごろかかります。", why:"ごろ is “about” for a point in time (at about two o’clock). For an amount of time, use ぐらい."},
         {t:"[駅]{えき}まで[二十分]{にじゅっぷん}にかかります。", why:"Durations don’t take に."},
         {t:"[駅]{えき}まで[二十時間]{にじゅうじかん}ぐらいかかります。", why:"[時間]{じかん} is hours: this says twenty hours."}
@@ -4772,7 +4772,7 @@ ICA.addUnit({
       level:2,
       q:"A teacher wants the class to open their textbooks. ([開]{ひら}く, open a book, is godan.) What does she say?",
       options:[
-        {t:"[教科書]{きょうかしょ}を[開]{ひら}いてください。", ok:true, why:"An instruction to others: て-form + ください. く → いて: [開]{ひら}いて."},
+        {t:"[教科書]{きょうかしょ}を[開]{ひら}いてください。", ok:true, why:"This is an instruction to others, with the て-form plus ください. く becomes いて: [開]{ひら}いて."},
         {t:"[教科書]{きょうかしょ}を[開]{ひら}いてもいいですか。", why:"This asks permission for herself: “May I open the textbook?”"},
         {t:"[教科書]{きょうかしょ}を[開]{ひら}いてはいけません。", why:"This forbids opening it: “You must not open the textbook.”"},
         {t:"[教科書]{きょうかしょ}を[開]{ひら}くてください。", why:"ください follows the て-form, not the dictionary form: [開]{ひら}いて."}
@@ -4821,7 +4821,7 @@ ICA.addUnit({
       q:"Your friend messages that she will be a few minutes late, and she is worried about it. You want to be kind. What do you say?",
       options:[
         {t:"[心配]{しんぱい}しないでください。", ok:true, why:"～ないでください is a soft request: “Please don’t worry.”"},
-        {t:"[心配]{しんぱい}してはいけません。", why:"Grammatical, but ～てはいけません sounds like a rule or an order. It isn’t kind here."},
+        {t:"[心配]{しんぱい}してはいけません。", why:"It is grammatical, but ～てはいけません sounds like a rule or an order. It isn’t kind here."},
         {t:"[心配]{しんぱい}してください。", why:"This means “Please worry”: the opposite."},
         {t:"[心配]{しんぱい}しなかったです。", why:"This means “I didn’t worry”. It isn’t a request."}
       ]
@@ -4904,7 +4904,7 @@ ICA.addUnit({
       level:3,
       q:"There are three restaurants near the station. You want to ask which one is the cheapest. Which question fits?",
       options:[
-        {t:"この[三]{みっ}つの[店]{みせ}の[中]{なか}で、どこがいちばん[安]{やす}いですか。", ok:true, why:"For three or more: ～の[中]{なか}で + question word + が + いちばん."},
+        {t:"この[三]{みっ}つの[店]{みせ}の[中]{なか}で、どこがいちばん[安]{やす}いですか。", ok:true, why:"For three or more, use ～の[中]{なか}で, a question word with が, and いちばん."},
         {t:"この[三]{みっ}つの[店]{みせ}の[中]{なか}で、どちらが[安]{やす}いですか。", why:"どちら is for a choice between two. With three, ask with いちばん."},
         {t:"この[三]{みっ}つの[店]{みせ}の[中]{なか}で、どこはいちばん[安]{やす}いですか。", why:"Question words take が, not は."},
         {t:"この[店]{みせ}はどこより[安]{やす}いですか。", why:"This asks “Than which place is this restaurant cheaper?”, not which is the cheapest."}

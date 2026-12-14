@@ -234,7 +234,7 @@ ICA.addUnit({
       "Of the three dimensions, **value** does the most work in a design. It decides whether text can be read, what stands out first and how a design survives a black-and-white copy. In Unit 3 you saw that [[value-contrast|value contrast]] is the main reason text is readable. Two colors of very different hue but the same value can be almost impossible to read together.",
       "Each hue has a natural value at full strength. Yellow is very light. Violet and blue are dark. Red and magenta are in the middle.",
       {fig:'<svg viewBox="0 0 340 128"><rect x="6" y="10" width="38" height="40" fill="#ff0000"/><rect x="48" y="10" width="38" height="40" fill="#ff8000"/><rect x="90" y="10" width="38" height="40" fill="#ffff00"/><rect x="132" y="10" width="38" height="40" fill="#00ff00"/><rect x="174" y="10" width="38" height="40" fill="#00ffff"/><rect x="216" y="10" width="38" height="40" fill="#0055ff"/><rect x="258" y="10" width="38" height="40" fill="#8000ff"/><rect x="300" y="10" width="34" height="40" fill="#ff00ff"/><rect x="6" y="56" width="38" height="40" fill="#7f7f7f"/><rect x="48" y="56" width="38" height="40" fill="#a3a3a3"/><rect x="90" y="56" width="38" height="40" fill="#f7f7f7" stroke="#999999" stroke-width="1"/><rect x="132" y="56" width="38" height="40" fill="#dcdcdc"/><rect x="174" y="56" width="38" height="40" fill="#e5e5e5"/><rect x="216" y="56" width="38" height="40" fill="#686868"/><rect x="258" y="56" width="38" height="40" fill="#606060"/><rect x="300" y="56" width="34" height="40" fill="#919191"/><text class="s" x="170" y="116" text-anchor="middle">Top: full-strength hues. Bottom: their values in gray.</text></svg>', alt:"Top row: eight fully saturated hues: red, orange, yellow, green, cyan, blue, violet, magenta. Bottom row: the same colors turned to gray. Yellow, green and cyan become very light gray; blue and violet become dark gray; red and magenta become middle gray.", cap:"At full strength, yellow is almost as light as white, and blue and violet are dark. Grays calculated from the screen colors."},
-      "This is why yellow text on white is hard to read, and why dark blue text on white works well. It is also why a bright red and a bright green next to each other can blur together in a black-and-white copy: their values are close."
+      "This is why yellow text on white is hard to read, and why dark blue text on white works well. It is also why a red and a green of similar value, such as a tomato red and a leaf green, can blur together in a black-and-white copy, even though their hues are opposite."
     ]},
     {h:"Saturation", body:[
       "A saturated color is vivid and pure: a fire truck red, a lime green. A less saturated color is muted: dusty pink, olive, slate blue. With no saturation at all, you get a gray.",
@@ -397,11 +397,11 @@ ICA.addUnit({
       "Your saved palettes appear under **Saved palettes**. The Poster Desk’s **My palette (from the Color Studio)** shows the palette that is on screen in the Color Studio, saved or not. So before you open the Poster Desk, tap the saved palette you want to use. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Job A, Ink & Leaf: Analogous, main hue about 150° (green), Spread low. Greens and blue-greens, lowered Brightness a little. Reason: neighbors feel calm, and green suggests leaves and quiet.\n\nJob B, Sports Day: Triadic, main hue about 210° (blue), with orange-red and yellow-green. Reason: three very different hues feel lively, and the strong blue can lead.\n\nRandom harmony gave me a split palette with orange and two blues. It also suited the sports day.", label:"Model answer to Your turn 1"},
+      {ex:"Job A, Ink & Leaf: Analogous, main hue about 150° (green), Spread low. Greens and blue-greens, lowered Brightness a little. Reason: neighbors feel calm, and green suggests leaves and quiet.\n\nJob B, Sports Day: Triadic, main hue about 210° (blue), with pink-magenta and yellow-green. Reason: three very different hues feel lively, and the strong blue can lead.\n\nRandom harmony gave me a split palette with orange and two blues. It also suited the sports day.", label:"Model answer to Your turn 1"},
       "Other choices can be just as good. A monochrome brown palette could suit a bookstore; a complementary orange and blue could suit a sports day. The test is your reason: does the pattern and the hue fit the feeling of the job?"
     ]},
     {h:"What harmony can and can’t do", body:[
-      "Color harmonies are a tradition, not a scientific law. Research on color preferences has tested what people actually like. In one well-known set of studies, Karen Schloss and Stephen Palmer (2011) showed people pairs of colors. People rated pairs as more harmonious when the hues were similar, and they also liked those pairs a little more. But whether they **liked** a pair depended more than harmony did on whether they liked each color, and on the **lightness contrast** between them.",
+      "Color harmonies are a tradition, not a scientific law. Research on color preferences has tested what people actually like. In one well-known set of studies, Karen Schloss and Stephen Palmer (2011) showed people pairs of colors. People rated pairs as more harmonious when the hues were similar, and they also liked those pairs a little more. But whether people **liked** a pair depended on two other things even more: whether they liked each color on its own, and the **lightness contrast** between the two colors.",
       "So a pair can follow a perfect wheel pattern and still look muddy or be unreadable. Here is what harmonies don’t decide for you:",
       {list:[
         "**Value contrast.** A complementary red and green with the same value vibrate and are unreadable together.",
@@ -462,8 +462,8 @@ ICA.addUnit({
     ]},
     {id:"d1u4-l3-x2", after:2, type:"match", q:"Match each palette to its harmony.", pairs:[
       ["Orange, red-orange and yellow-orange","Analogous","They are three neighbors on the wheel."],
-      ["Blue and orange","Complementary","Opposites on the wheel."],
-      ["Red, blue and yellow-green, evenly spaced","Triadic","They are three hues, each a third of the circle apart."],
+      ["Red and cyan","Complementary","They are opposites on the light wheel, the wheel the Color Studio uses."],
+      ["Red, green and blue, evenly spaced","Triadic","They are three hues, each a third of the circle apart."],
       ["Navy, mid blue and pale blue","Monochrome","One hue in different values."]
     ]},
     {id:"d1u4-l3-x3", after:2, type:"mcq", q:"Which harmony is this palette?", fig:'<svg viewBox="0 0 340 70"><rect x="10" y="10" width="100" height="50" fill="#2b72d6"/><rect x="120" y="10" width="100" height="50" fill="#d6a12b"/><rect x="230" y="10" width="100" height="50" fill="#d64a2b"/></svg>', alt:"Three swatches: a blue, a yellow-orange and a red-orange.", cap:"A blue, plus the two neighbors of orange, its opposite.", options:[
@@ -638,7 +638,7 @@ ICA.addUnit({
       {t:"People in many countries link black with sadness", b:0, why:"Found across 30 countries in the 2020 study."},
       {t:"Pink walls will calm any angry person", b:1, why:"A careful 2015 study found no effect on prisoners."},
       {t:"Red reliably lowers test scores", b:1, why:"A 2020 meta-analysis found no reliable effect after correcting for publication bias."},
-      {t:"Color associations differ somewhat between countries", b:0, why:"Purple, white, yellow and red showed differences."},
+      {t:"Color associations differ somewhat between countries", b:0, why:"The 2020 study found differences, for example for purple, white and red."},
       {t:"A red logo increases restaurant sales", b:1, why:"No reliable evidence shows this."}
     ]},
     {id:"d1u4-l4-x5", after:6, type:"mcq", q:"In Jonauskaite and colleagues’ 2020 study of 30 countries, which color showed the least agreement between countries?", options:[
@@ -648,13 +648,13 @@ ICA.addUnit({
       {t:"Red", why:"Red was linked with love and anger in most countries, though some added other links."}
     ]},
     {id:"d1u4-l4-x6", after:7, type:"mcq", q:"These three signs use the same red. Why do people read three different meanings?", fig:'<svg viewBox="0 0 340 110"><path d="M37 8 H73 L96 31 V67 L73 90 H37 L14 67 V31 Z" fill="#c8102e"/><text x="55" y="54" text-anchor="middle" font-weight="bold" style="fill:#ffffff">STOP</text><path d="M170 86 C130 60 132 24 154 22 C164 21 170 30 170 36 C170 30 176 21 186 22 C208 24 210 60 170 86 Z" fill="#c8102e"/><path d="M252 20 H322 V80 H252 L236 50 Z" fill="#c8102e"/><text x="284" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">−30%</text></svg>', alt:"A red octagon with STOP, a red heart, and a red price tag with minus 30 percent.", options:[
-      {t:"The shape, words and setting differ", ok:true, why:"Color meaning depends on context."},
+      {t:"Because the shape, words and setting differ", ok:true, why:"The meaning of a color depends on its context: the shape, the words and the setting around it."},
       {t:"Because they are three slightly different reds", why:"They are the same red."},
       {t:"Because red has no meaning at all", why:"Red carries associations, but which one depends on context."},
       {t:"Because people see red differently in each shape", why:"The color looks the same; the context changes what it means."}
     ]},
     {id:"d1u4-l4-x7", after:10, type:"mcq", q:"Which sentence is the most honest way to explain a color choice to a client?", options:[
-      {t:"“Many people link soft greens with calm, and four of five testers chose it.”", ok:true, why:"It names the association and the test, without promising an effect."},
+      {t:"“Many people link soft greens with calm, and four of five testers chose them.”", ok:true, why:"It names the association and the test, without promising an effect."},
       {t:"“This green is scientifically proven to lower stress and blood pressure in waiting rooms.”", why:"That overclaims."},
       {t:"“Green always means health in every culture.”", why:"No color means the same thing everywhere."},
       {t:"“I like green.”", why:"It is honest, but it gives no reason linked to the audience."}
@@ -790,16 +790,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l5-x1", after:0, type:"mcq", q:"Why are color meaning charts that list “what each color means in each country” misleading?", options:[
-      {t:"They oversimplify cultures, mix kinds of meaning and go out of date", ok:true, why:"These three problems make the charts unreliable."},
+      {t:"Because they oversimplify cultures, mix kinds of meaning and go out of date", ok:true, why:"These three problems make the charts unreliable."},
       {t:"Because colors have no meanings at all", why:"Colors do carry meanings; the problem is that they vary."},
       {t:"Because they always use the wrong color codes", why:"The problem is the meanings, not the codes."},
       {t:"Because only designers in one country are allowed to make them, so they are biased", why:"Anyone can make them; the problem is how they simplify."}
     ]},
     {id:"d1u4-l5-x2", after:2, type:"sort", q:"Is each one a convention, a tradition or an association?", buckets:["Convention","Tradition","Association"], items:[
-      {t:"Red means stop at traffic lights", b:0, why:"A learned rule in a specific setting."},
+      {t:"Red means stop at traffic lights", b:0, why:"It is a learned rule in a specific setting."},
       {t:"Many brides in India wear red", b:1, why:"It is a ceremonial tradition in a community."},
-      {t:"Many people feel blue is calm", b:2, why:"A loose feeling that varies between people."},
-      {t:"A low phone battery shows in red", b:0, why:"A rule of the interface that users learn."},
+      {t:"Many people feel blue is calm", b:2, why:"It is a loose feeling that varies between people."},
+      {t:"A low phone battery shows in red", b:0, why:"It is a rule of the interface that users learn."},
       {t:"Gold decorations for a New Year festival", b:1, why:"It is a tradition for a celebration."}
     ]},
     {id:"d1u4-l5-x3", after:3, type:"mcq", q:"A finance app made in the US will launch in mainland China. Rising prices are shown in green with no arrow. What is the best change?", options:[
@@ -826,12 +826,12 @@ ICA.addUnit({
       {t:"Test the finished design with real people and adjust it", why:"Testing comes last, and may send you back to change things."}
     ]},
     {id:"d1u4-l5-x7", after:10, type:"mcq", q:"Which sentence describes the audience in the most useful way for choosing colors?", options:[
-      {t:"“Eastside food bank families; we’ll ask some”", ok:true, why:"It names a specific group and plans to ask them."},
+      {t:"“Families who use the Eastside food bank. We will ask some of them.”", ok:true, why:"It names a specific group and plans to ask them."},
       {t:"“Asian families”", why:"It treats a huge, varied region as one culture."},
       {t:"“Western people”", why:"It is too broad to tell you anything about colors."},
       {t:"“Everyone in the world, because good design should work for every person”", why:"No design can be checked against everyone; name the real audience."}
     ]},
-    {id:"d1u4-l5-x8", after:5, type:"mcq", q:"Recycling bin colors differ from town to town. Which lid labels work for visitors from anywhere?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="90" y="10" width="70" height="80" rx="6" fill="#f2c230"/><rect x="180" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="260" y="10" width="70" height="80" rx="6" fill="#f2c230"/><text x="215" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Paper</text><text x="295" y="56" text-anchor="middle" font-weight="bold" style="fill:#1a1a1a">Plastic</text><text x="85" y="118" text-anchor="middle" font-weight="bold">A</text><text x="255" y="118" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a blue bin and a yellow bin with no words. B: the same blue and yellow bins labeled Paper and Plastic.", options:[
+    {id:"d1u4-l5-x8", after:5, type:"mcq", q:"Recycling bin colors differ from town to town. Which set of bins works for visitors from anywhere?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="90" y="10" width="70" height="80" rx="6" fill="#f2c230"/><rect x="180" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="260" y="10" width="70" height="80" rx="6" fill="#f2c230"/><text x="215" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Paper</text><text x="295" y="56" text-anchor="middle" font-weight="bold" style="fill:#1a1a1a">Plastic</text><text x="85" y="118" text-anchor="middle" font-weight="bold">A</text><text x="255" y="118" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a blue bin and a yellow bin with no words. B: the same blue and yellow bins labeled Paper and Plastic.", options:[
       {t:"A", why:"Visitors may know a different color system."},
       {t:"B", ok:true, why:"The words work whatever color system people know."},
       {t:"Both", why:"A depends on knowing the local colors."}
@@ -986,7 +986,7 @@ ICA.addUnit({
       {t:"Any profile, because profiles change nothing", why:"Profiles change how numbers become colors."}
     ]},
     {id:"d1u4-l6-x7", after:5, type:"mcq", q:"Why do printers use a separate black ink (K) as well as cyan, magenta and yellow?", options:[
-      {t:"CMY together make a muddy dark brown", ok:true, why:"K gives crisp text and deep shadows with less ink."},
+      {t:"Because CMY together make a muddy dark brown", ok:true, why:"K gives crisp text and deep shadows with less ink."},
       {t:"Because black is a primary color of light", why:"The primaries of light are red, green and blue."},
       {t:"Because screens need it", why:"Screens make black by turning lights off."},
       {t:"Because CMY can’t make any dark colors at all", why:"They can make dark colors, just not a clean black."}
@@ -1081,7 +1081,7 @@ ICA.addUnit({
       "Text sizes on this screen are in pixels. Remember: 24 px and up, or 18.66 px and up in bold, counts as large text. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Failures I found:\n· Reserve: #F0F0F0 on #9A9A9A = 2.47 : 1\n· Cancel: #9A9A9A on white = 2.81 : 1\n· Details line: #777777 on white = 4.48 : 1 (14 px, so it needs 4.5)\nThe white title on the dark bar (#3A3A3A) passed: 11.37 : 1.\n\nChanges:\n· Reserve button fill → deep green #1F6F5C, text → white: 6.02 : 1\n· Cancel → #3A3A3A: 11.37 : 1 (quieter because it is smaller and has no box)\n· Details line → #595959: 7.00 : 1\n· Top bar → the same deep green, to tie it to the button", label:"Model answer to Your turn 2", mono:true},
+      {ex:"Failures I found:\n· Reserve: #F0F0F0 on #9A9A9A = 2.47 : 1\n· Cancel: #9A9A9A on white = 2.81 : 1\n· Details line: #777777 on white = 4.48 : 1 (14 px, so it needs 4.5)\nThe white title on the dark bar (#3A3A3A) passed: 11.37 : 1.\n\nChanges:\n· Reserve button: fill changed to deep green #1F6F5C, text changed to white: 6.02 : 1\n· Cancel: changed to #3A3A3A: 11.37 : 1 (quieter because it is smaller and has no box)\n· Details line: changed to #595959: 7.00 : 1\n· Top bar: changed to the same deep green, to tie it to the button", label:"Model answer to Your turn 2", mono:true},
       "The screen looks like the same app, but now the Reserve button is the clear focal point and everything can be read. Your colors can be different. Check that each ratio passes, and that the most important action stands out."
     ]},
     {h:"Contrast in the real world", body:[
@@ -1234,7 +1234,7 @@ ICA.addUnit({
         "**Words:** “Open”, “Closed”, “Required”.",
         "**Icons and marks:** ✓ and ✗, arrows, warning triangles.",
         "**Shape, fill and pattern:** solid versus outlined, dashed versus solid lines, stripes on a chart.",
-        "**Position and order:** the top light in a traffic signal means stop, whatever its color looks like.",
+        "**Position and order:** in a vertical traffic signal, the top light means stop, whatever its color looks like.",
         "**Value contrast:** choose colors that differ in lightness as well as hue.",
         "**Underlined links** in text, as well as colored ones."
       ]},
@@ -1300,9 +1300,9 @@ ICA.addUnit({
     ]},
     {id:"d1u4-l8-x3", after:1, type:"match", q:"Match each type to what is different.", pairs:[
       ["Protanopia","Red-sensitive cones missing","A red–green type in which reds also look darker."],
-      ["Deuteranopia","Green-sensitive cones missing","The most common family of types."],
-      ["Tritanopia","Blue-sensitive cones missing","Rare; blue and green, yellow and pink get confused."],
-      ["Achromatopsia","No color vision at all","Very rare; only lightness is left."]
+      ["Deuteranopia","Green-sensitive cones missing","It belongs to the deutan family, the most common kind of CVD."],
+      ["Tritanopia","Blue-sensitive cones missing","It is rare. People with it confuse blue with green, and yellow with pink."],
+      ["Achromatopsia","No color vision at all","It is very rare. Only lightness is left."]
     ]},
     {id:"d1u4-l8-x4", after:2, type:"mcq", q:"Which pair is most likely to be confused by someone with red–green CVD?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="45" height="56" fill="#c62828"/><rect x="57" y="8" width="45" height="56" fill="#2e7d32"/><rect x="120" y="8" width="45" height="56" fill="#0d2a66"/><rect x="167" y="8" width="45" height="56" fill="#ffe08a"/><rect x="230" y="8" width="45" height="56" fill="#1a1a1a"/><rect x="277" y="8" width="45" height="56" fill="#ffffff" stroke="#999999" stroke-width="1"/><text x="56" y="88" text-anchor="middle" font-weight="bold">A</text><text x="166" y="88" text-anchor="middle" font-weight="bold">B</text><text x="276" y="88" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three pairs of swatches. A: a red and a green of similar lightness. B: dark navy and pale yellow. C: near-black and white.", options:[
       {t:"A", ok:true, why:"Red and green of similar value are the classic problem pair."},
@@ -1453,7 +1453,7 @@ ICA.addUnit({
       ["Very pale warm gray, covering most of the page","Background","Light neutrals usually cover the most area."],
       ["Near-black blue","Text","Very dark colors give strong contrast for text."],
       ["Small bright coral, only on the “Buy” button","Accent","A small strong color points to what matters."],
-      ["Deep green, used for the top bar and headings","Main color","The color people remember."]
+      ["Deep green, used for the top bar and headings","Main color","The main color is the one people remember, used for big shapes and headings."]
     ]},
     {id:"d1u4-l9-x2", after:2, type:"mcq", q:"An accent yellow has a 1.8 : 1 ratio on the off-white background. How should the palette use it?", fig:'<svg viewBox="0 0 340 100"><rect x="4" y="4" width="332" height="92" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><text x="18" y="40" font-weight="bold" style="fill:#e8b04a">New this week</text><rect x="18" y="56" width="130" height="28" rx="14" fill="#e8b04a"/><text x="83" y="75" text-anchor="middle" font-weight="bold" style="fill:#2a2522">New this week</text></svg>', alt:"On an off-white background: the words New this week in yellow, hard to read; below, a yellow badge with the same words in dark brown, easy to read.", options:[
       {t:"For shapes and highlights, not text", ok:true, why:"It fails as text, but shapes don’t need 4.5 : 1."},
@@ -1473,7 +1473,7 @@ ICA.addUnit({
       {t:"C", why:"The three colors take about equal areas, so none leads."}
     ]},
     {id:"d1u4-l9-x5", after:6, type:"mcq", q:"What is the 60–30–10 rule?", options:[
-      {t:"A rule of thumb from interior design", ok:true, why:"Use it as a starting point."},
+      {t:"A rule of thumb from interior design", ok:true, why:"It is a habit designers share, not a law. Use it as a starting point and adjust by eye."},
       {t:"A WCAG rule for color amounts", why:"WCAG has no rule about color amounts."},
       {t:"A scientific law of color harmony proven by many studies", why:"It is a habit designers share, not a research finding."},
       {t:"The minimum contrast ratio for large text", why:"Large text needs 3 : 1; 60–30–10 is about area."}
@@ -1486,7 +1486,7 @@ ICA.addUnit({
     ]},
     {id:"d1u4-l9-x7", after:7, type:"sort", q:"Is each one part of testing a palette, or not?", buckets:["A real test","Not a real test"], items:[
       {t:"Checking every text pair in a contrast checker", b:0, why:"Contrast is the first check."},
-      {t:"Looking at the design in grayscale", b:0, why:"Shows whether value carries the hierarchy."},
+      {t:"Looking at the design in grayscale", b:0, why:"It shows whether value carries the hierarchy."},
       {t:"Asking a few people from the audience", b:0, why:"Real people catch surprises."},
       {t:"Checking that the colors are popular this year", b:1, why:"Trends say nothing about whether the palette works."},
       {t:"Making sure every color in the palette is used in equal amounts", b:1, why:"Equal amounts usually make a design weaker, not stronger."}
@@ -1586,7 +1586,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u4-l10-x1", after:1, type:"mcq", q:"A 1080-pixel social post has a date line at 34 px. Why aim for 4.5 : 1, not just the 3 : 1 for large text?", options:[
-      {t:"Phones show the post much smaller", ok:true, why:"About a third of its size on many phones: small text needs more contrast."},
+      {t:"Because phones show the post much smaller", ok:true, why:"On many phones the post appears at about a third of its size, and small text needs more contrast."},
       {t:"Because 34 px is not large text under any rule", why:"In the file it counts as large; the problem is how small it appears on a phone."},
       {t:"Because social media apps change all colors", why:"Apps don’t recolor posts; the problem is size."},
       {t:"Because 3 : 1 is only for printed posters", why:"The 3 : 1 rule is for large text on screens too."}
@@ -1780,7 +1780,7 @@ ICA.addUnit({
      {t:"Change the logo to red, which is known to work better", why:"There is no evidence for that either."}
    ]},
    {id:"d1u4-cp05", lesson:"d1u4-l5", level:3, q:"An app shows price changes only as red or green numbers. It will be used in several countries. What is the best design?", options:[
-     {t:"Add arrows and signs; follow local colors", ok:true, why:"Conventions differ; signs work everywhere."},
+     {t:"Add arrows and signs, and follow local colors", ok:true, why:"Conventions differ; signs work everywhere."},
      {t:"Use green for rising prices everywhere, because that is the rule", why:"In mainland China, red usually marks rising prices."},
      {t:"Remove color entirely", why:"Color helps when it follows the local convention."},
      {t:"Let each user guess", why:"Guessing causes costly mistakes."}
@@ -1889,8 +1889,8 @@ ICA.addUnit({
       "Most strong palettes have a leader: one color for most of the colored area, others supporting, and an accent in small amounts. Itten called the effect of area the contrast of extension."
      ],
      pro:[
-      "Harmonies are tradition, not law. Schloss and Palmer (2011) found that people rate pairs with similar hues as more harmonious (and like them a little more), but liking depends more than harmony does on the individual colors and on lightness contrast. A perfect wheel pattern can still fail if the values are too close.",
-      "Complements with the same value seem to vibrate along their edges and are unreadable as text; they are also the pairs most often confused by people with red–green color vision deficiency.",
+      "Harmonies are tradition, not law. Schloss and Palmer (2011) found that people rate pairs with similar hues as more harmonious (and like them a little more). But whether people like a pair depends even more on how much they like each color and on the lightness contrast between them. A perfect wheel pattern can still fail if the values are too close.",
+      "Complements with the same value seem to vibrate along their edges and are unreadable as text. Red and green, which are complements on the painter’s wheel, are also the pair most often confused by people with red–green color vision deficiency.",
       "Check which wheel your tool uses before you follow a recipe: the opposite of a hue differs between RYB, RGB and perceptual color spaces."
      ]
     },
@@ -1907,12 +1907,12 @@ ICA.addUnit({
      ],
      builder:[
       "Andrew Elliot’s 2015 review called color psychology “at a nascent stage of development”: many early studies were small and had weak methods.",
-      "Checked claims: **red and hunger**: few studies, mixed results (fewer snacks eaten from red plates in a 2012 study; more food eaten from red and black plates than white in a 2018 trial). **Pink and calm**: a 2015 randomized study of 59 prisoners in Switzerland found no difference between pink and white cells. **Red and test scores**: a 2020 meta-analysis of 67 results found no reliable effect after correcting for publication bias.",
+      "Three popular claims have been checked. **Red and hunger:** there are few studies, and the results are mixed. In a 2012 study, people ate fewer snacks from red plates; in a 2018 trial, people ate more from red and black plates than from white ones. **Pink and calm:** a 2015 randomized study of 59 prisoners in Switzerland found no difference between pink and white cells. **Red and test scores:** a 2020 meta-analysis of 67 results found no reliable effect after correcting for publication bias.",
       "Associations hold up better. Jonauskaite and colleagues (2020) surveyed 4,598 people in 30 countries: color–emotion patterns were very similar across countries (average similarity 0.88), with differences, for example for purple."
      ],
      pro:[
       "Judge claims with an evidence ladder: opinion, one study, independent replications, meta-analysis with a check for publication bias. Effects that survive tend to be small and context-dependent; Elliot and Maier’s color-in-context idea predicts that the same color can have different effects in different settings.",
-      "Practical method: brief, candidate colors from associations and setting, readability check, small audience test, honest wording. Never use color to mislead, for example by hiding a cancel button.",
+      "A practical method: read the brief, pick candidate colors from associations and the setting, check readability, test with a few people from the audience, and describe your choice in honest words. Never use color to mislead, for example by hiding a cancel button.",
       "Warm and cool are useful words for describing palettes, but treat claims about heart rate, appetite or sales as unproven unless a source is given."
      ]
     },
@@ -1974,7 +1974,7 @@ ICA.addUnit({
      ],
      builder:[
       "The ratio uses **relative luminance**: each RGB value is adjusted with a curve, then weighted 0.2126 red + 0.7152 green + 0.0722 blue. Ratio = (lighter + 0.05) ÷ (darker + 0.05). #767676 on white is 4.54 : 1; #777777 is 4.48 : 1.",
-      "Rules: 1.4.3 Contrast (Minimum), AA; 1.4.6 Contrast (Enhanced), AAA, 7 : 1 and 4.5 : 1; 1.4.11 Non-text Contrast, AA, 3 : 1; 1.4.1 Use of Color, A. Logos, pure decoration and inactive controls have no contrast requirement.",
+      "The rules are 1.4.3 Contrast (Minimum) at level AA; 1.4.6 Contrast (Enhanced) at level AAA, which asks for 7 : 1 for normal text and 4.5 : 1 for large text; 1.4.11 Non-text Contrast at level AA, which asks for 3 : 1; and 1.4.1 Use of Color at level A. Logos, pure decoration and inactive controls have no contrast requirement.",
       "White text on mid-tone colors such as orange often fails while black passes: white on #E07A4D is 2.97 : 1, black is 7.06 : 1."
      ],
      pro:[
@@ -2040,7 +2040,7 @@ ICA.addUnit({
      ],
      builder:[
       "Typical directions: calm (analogous or monochrome with a small accent), bold (dark background, light text, complementary accent), and audience-led (a palette from a photo or from what people told you).",
-      "Tests: lowest contrast ratio, grayscale, CVD simulation, a five-second test with a few people, and a question about mood."
+      "Useful tests are the lowest contrast ratio, a grayscale view, a CVD simulation, a five-second test with a few people, and a question about mood."
      ],
      pro:[
       "Record results in a small table so the choice rests on evidence. When versions tie, choose by the brief.",
@@ -2068,18 +2068,18 @@ ICA.addUnit({
    {id:"hsl-color", term:"HSL", def:"A way to write a screen color as hue (0° to 360°), saturation (0% to 100%) and lightness (0% to 100%). Its lightness is a formula and doesn’t match what the eye sees exactly.", codex:"hue-value-saturation"},
    {id:"color-wheel", term:"Color wheel", def:"A circle of hues that shows which colors are neighbors and which are opposites. Painters’ wheels use red, yellow and blue; screen tools use red, green and blue light.", codex:"color-wheel-harmonies"},
    {id:"primary-colors", term:"Primary colors", def:"A small set of colors that are mixed to make the others. Light: red, green and blue. Printing inks: cyan, magenta and yellow. Traditional paint: red, yellow and blue.", codex:"color-wheel-harmonies"},
-   {id:"color-harmony", term:"Color harmony", def:"A set of colors chosen by a pattern on the color wheel, such as opposites or neighbors. A starting point, not a guarantee of a good palette.", codex:"color-wheel-harmonies"},
+   {id:"color-harmony", term:"Color harmony", def:"A set of colors chosen by a pattern on the color wheel, such as opposites or neighbors. It is a starting point, not a guarantee of a good palette.", codex:"color-wheel-harmonies"},
    {id:"complementary-colors", term:"Complementary colors", def:"Two hues opposite each other on the color wheel. Together they give strong contrast and energy.", codex:"color-wheel-harmonies"},
    {id:"analogous-colors", term:"Analogous colors", def:"Three to five hues next to each other on the color wheel, such as yellow, yellow-orange and orange. They feel calm and unified.", codex:"color-wheel-harmonies"},
-   {id:"triadic-colors", term:"Triadic colors", def:"Three hues evenly spaced around the color wheel. Lively and balanced, but busy unless one leads.", codex:"color-wheel-harmonies"},
+   {id:"triadic-colors", term:"Triadic colors", def:"Three hues evenly spaced around the color wheel. They feel lively and balanced, but busy unless one leads.", codex:"color-wheel-harmonies"},
    {id:"split-complementary", term:"Split complementary", def:"A harmony of one hue plus the two hues beside its opposite. It gives contrast that is gentler than a complementary pair.", codex:"color-wheel-harmonies"},
-   {id:"tetradic-colors", term:"Tetradic colors", def:"Two pairs of opposite hues, forming a rectangle on the color wheel. Rich, but hard to balance.", codex:"color-wheel-harmonies"},
+   {id:"tetradic-colors", term:"Tetradic colors", def:"Two pairs of opposite hues, forming a rectangle on the color wheel. They look rich, but they are hard to balance.", codex:"color-wheel-harmonies"},
    {id:"monochromatic-scheme", term:"Monochrome (monochromatic) palette", def:"A palette of one hue in different values and saturations: tints, tones and shades.", codex:"color-wheel-harmonies"},
    {id:"accent-color", term:"Accent color", def:"A color used in small amounts to draw the eye to what matters, such as a button or a date. Often strong and saturated.", codex:"building-a-palette"},
-   {id:"color-psychology", term:"Color psychology", def:"The study of how colors affect what people feel, think and do. A young field: associations are well supported, many claims about behavior are not.", codex:"color-and-mood"},
+   {id:"color-psychology", term:"Color psychology", def:"The study of how colors affect what people feel, think and do. It is a young field. Associations are well supported, but many claims about behavior are not.", codex:"color-and-mood"},
    {id:"color-association", term:"Color association", def:"What people link a color with, such as red with love or black with sadness. Many associations are shared across countries; some differ.", codex:"color-and-mood"},
-   {id:"warm-colors", term:"Warm colors", def:"Reds, oranges and yellows. Many people describe them as lively or close. An association, not a fixed effect.", codex:"color-and-mood"},
-   {id:"cool-colors", term:"Cool colors", def:"Blues, blue-greens and violets. Many people describe them as calm or distant. An association, not a fixed effect.", codex:"color-and-mood"},
+   {id:"warm-colors", term:"Warm colors", def:"Reds, oranges and yellows. Many people describe them as lively or close. This is an association, not a fixed effect.", codex:"color-and-mood"},
+   {id:"cool-colors", term:"Cool colors", def:"Blues, blue-greens and violets. Many people describe them as calm or distant. This is an association, not a fixed effect.", codex:"color-and-mood"},
    {id:"color-convention", term:"Color convention", def:"A color rule that people learn in a setting, such as red for stop on traffic lights. Conventions can differ between places, as with rising share prices shown in red or green.", codex:"color-across-cultures"},
    {id:"color-symbolism", term:"Color symbolism", def:"What colors stand for in a culture, community or tradition, such as colors worn at weddings or festivals. It varies and changes over time.", codex:"color-across-cultures"},
    {id:"basic-color-terms", term:"Basic color terms", def:"A language’s short, common color words that aren’t part of another color, like “red” or “blue”. Languages differ in how many they have and where the boundaries fall.", codex:"color-across-cultures"},
@@ -2100,8 +2100,8 @@ ICA.addUnit({
    {id:"anomalous-trichromacy", term:"Anomalous trichromacy", def:"A milder, more common form of color vision deficiency: all three cone types are present, but one responds differently, so some colors look alike.", codex:"designing-for-cvd"},
    {id:"achromatopsia", term:"Achromatopsia", def:"A very rare condition with no color vision: only lightness is seen. A grayscale view shows what it is like.", codex:"designing-for-cvd"},
    {id:"color-roles", term:"Color roles", def:"The jobs colors do in a palette: background, text, main color, accent, and sometimes lines or states such as error.", codex:"building-a-palette"},
-   {id:"neutral-color", term:"Neutral color", def:"A color with little or no saturation, such as white, off-white, gray, beige or charcoal. Often used for backgrounds and text.", codex:"building-a-palette"},
-   {id:"sixty-thirty-ten", term:"60–30–10 rule", def:"A rule of thumb from interior design: about 60% of the area in a dominant color, 30% in a secondary one and 10% in an accent. A starting point, not a research finding.", codex:"building-a-palette"}
+   {id:"neutral-color", term:"Neutral color", def:"A color with little or no saturation, such as white, off-white, gray, beige or charcoal. Neutrals are often used for backgrounds and text.", codex:"building-a-palette"},
+   {id:"sixty-thirty-ten", term:"60–30–10 rule", def:"A rule of thumb from interior design: about 60% of the area in a dominant color, 30% in a secondary one and 10% in an accent. It is a starting point, not a research finding.", codex:"building-a-palette"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
@@ -2112,7 +2112,7 @@ ICA.addUnit({
      {t:"A screen, a printer and a camera", why:"These are devices, not the parts of seeing color."}
    ]},
    {id:"d1u4-q02", lesson:"d1u4-l1", level:1, q:"What do cone cells do?", options:[
-     {t:"Give us color vision in good light", ok:true, why:"Most people have three types."},
+     {t:"Give us color vision in good light", ok:true, why:"Cone cells work in good light and give us color. Most people have three types."},
      {t:"Let us see in the dark", why:"Other cells, called rods, work in dim light."},
      {t:"Focus light like the lens of a camera", why:"The lens focuses; cones sense the light."},
      {t:"Store memories of colors", why:"Cones sense light; memory is in the brain."}
@@ -2130,7 +2130,7 @@ ICA.addUnit({
      {t:"It is simultaneous contrast", why:"Simultaneous contrast is about neighboring colors, not the light in a scene."}
    ]},
    {id:"d1u4-q05", lesson:"d1u4-l1", level:3, q:"A store owner chose a soft green for signs by looking at a swatch on her laptop. The signs will hang on a bright red brick wall. What is the main risk?", options:[
-     {t:"The red wall may change how the green looks", ok:true, why:"Simultaneous contrast: neighbors change how a color looks."},
+     {t:"The red wall may change how the green looks", ok:true, why:"This is simultaneous contrast: neighboring colors change how a color looks."},
      {t:"Green signs are against the law", why:"There is no such rule."},
      {t:"Laptops show only gray", why:"Laptops show color; the issue is the real setting."},
      {t:"There is no risk, because a color looks the same everywhere", why:"Light and neighbors change how a color looks."}
@@ -2145,7 +2145,7 @@ ICA.addUnit({
    {id:"d1u4-q07", lesson:"d1u4-l2", level:1, q:"Which dimension of color describes how light or dark it is?", options:[
      {t:"Value", ok:true, why:"Value is lightness."},
      {t:"Hue", why:"Hue is the color family."},
-     {t:"Saturation", why:"Saturation is how vivid or grayish."},
+     {t:"Saturation", why:"Saturation is how vivid or grayish a color is."},
      {t:"Temperature, which describes whether a color feels warm or cool", why:"Warm and cool are associations, not lightness."}
    ]},
    {id:"d1u4-q08", lesson:"d1u4-l2", level:2, q:"Which is a tone of red?", options:[
@@ -2173,7 +2173,7 @@ ICA.addUnit({
      {t:"All three are equally light", why:"Hues have different natural values."}
    ]},
    {id:"d1u4-q12", lesson:"d1u4-l2", level:1, q:"What does the Munsell system describe each color by?", options:[
-     {t:"Hue, value and chroma", ok:true, why:"Munsell’s three dimensions; chroma is close to saturation."},
+     {t:"Hue, value and chroma", ok:true, why:"These are Munsell’s three dimensions. Chroma is close to saturation."},
      {t:"Red, green and blue light", why:"That is RGB."},
      {t:"Cyan, magenta, yellow and black ink", why:"That is CMYK."},
      {t:"Its name in English and its price in paint stores", why:"Munsell uses numbers for three dimensions."}
@@ -2187,7 +2187,7 @@ ICA.addUnit({
    ]},
    {id:"d1u4-q14", lesson:"d1u4-l3", level:2, q:"A tea shop wants a calm, natural feel. Which harmony is the most likely starting point?", options:[
      {t:"Analogous greens and yellow-greens with a neutral", ok:true, why:"Neighbors feel calm and natural."},
-     {t:"Tetradic with four strong hues", why:"Rich and hard to balance; not calm."},
+     {t:"Tetradic with four strong hues", why:"Four strong hues are rich and hard to balance, so they don’t feel calm."},
      {t:"Triadic red, blue and yellow at full strength", why:"It feels lively, not calm."},
      {t:"Complementary purple and yellow in equal areas, both at full strength", why:"It feels strong and energetic, not calm."}
    ]},
@@ -2218,7 +2218,7 @@ ICA.addUnit({
    /* ---- Lesson 4 ---- */
    {id:"d1u4-q19", lesson:"d1u4-l4", level:1, q:"Which kind of color finding is best supported by research?", options:[
      {t:"That people link colors with emotions", ok:true, why:"A 30-country study found very similar patterns."},
-     {t:"That red makes people hungry", why:"Evidence is weak and mixed."},
+     {t:"That red makes people hungry", why:"The evidence is weak and mixed."},
      {t:"That pink calms aggressive people", why:"A careful 2015 study found no effect."},
      {t:"That blue increases sales", why:"No reliable evidence supports this."}
    ]},
@@ -2235,7 +2235,7 @@ ICA.addUnit({
      {t:"Every study is published exactly once, in the order it was done", why:"That would remove the bias, not describe it."}
    ]},
    {id:"d1u4-q22", lesson:"d1u4-l4", level:3, q:"Ravi’s client wants “the color that reduces stress” for a clinic waiting room. What is the most honest and useful plan?", options:[
-     {t:"Test calm-looking colors with patients", ok:true, why:"Associations plus a test, described honestly."},
+     {t:"Test calm-looking colors with patients", ok:true, why:"It starts from common associations, tests them with real people and describes the result honestly."},
      {t:"Paint it pink, which is proven to calm people", why:"A careful study found no calming effect."},
      {t:"Use any color, since color has no meaning", why:"Colors carry associations worth using."},
      {t:"Copy the colors of a famous spa", why:"That ignores this audience and setting."}
@@ -2247,14 +2247,14 @@ ICA.addUnit({
      {t:"Only background colors matter", why:"The idea is about settings and expectations."}
    ]},
    {id:"d1u4-q24", lesson:"d1u4-l4", level:2, q:"Which sentence describes warm and cool colors accurately?", options:[
-     {t:"Many people link warm with lively and cool with calm", ok:true, why:"An association, not a fixed physical effect."},
+     {t:"Many people link warm with lively and cool with calm", ok:true, why:"This is an association, not a fixed physical effect."},
      {t:"Warm colors raise the temperature of a room by several degrees", why:"There is no such reliable effect."},
      {t:"Cool colors always make people sad", why:"That overclaims."},
      {t:"Warm and cool are scientific measurements in nanometers", why:"They are descriptive words."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u4-q25", lesson:"d1u4-l5", level:1, q:"Which is a color convention?", options:[
-     {t:"Red for stop on traffic lights", ok:true, why:"A learned rule in a specific setting."},
+     {t:"Red for stop on traffic lights", ok:true, why:"It is a learned rule in a specific setting."},
      {t:"Feeling calm when you see blue", why:"That is an association."},
      {t:"Wearing red at a wedding", why:"That is a tradition."},
      {t:"Liking green more than yellow, as your favorite color since childhood", why:"That is a personal preference."}
@@ -2284,14 +2284,14 @@ ICA.addUnit({
      {t:"The colors of national flags in many countries", why:"They studied color words."}
    ]},
    {id:"d1u4-q30", lesson:"d1u4-l5", level:2, q:"Why should you send color codes, not just color names, to a printer in another country?", options:[
-     {t:"Color names don’t translate exactly", ok:true, why:"Codes are exact."},
+     {t:"Color names don’t translate exactly", ok:true, why:"A name can cover different colors in different languages, but a code is exact."},
      {t:"Printers can’t read color names", why:"They can; names are just not precise."},
      {t:"Codes are required by law in most countries", why:"There is no such law; codes are simply clearer."},
      {t:"Names are always spelled wrong", why:"The problem is meaning, not spelling."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u4-q31", lesson:"d1u4-l6", level:1, q:"What do red, green and blue light make together at full strength?", options:[
-     {t:"White", ok:true, why:"Additive color: all lights together make white."},
+     {t:"White", ok:true, why:"This is additive color: all three lights together make white."},
      {t:"Black", why:"Black is no light at all."},
      {t:"Brown", why:"That is closer to what inks make together."},
      {t:"Gray", why:"Full strength makes white; equal lower values make gray."}
@@ -2379,7 +2379,7 @@ ICA.addUnit({
    {id:"d1u4-q45", lesson:"d1u4-l8", level:2, q:"Which pair is safest to tell apart for most types of CVD?", options:[
      {t:"Dark navy and pale yellow", ok:true, why:"They differ strongly in value, which CVD doesn’t affect."},
      {t:"Mid red and mid green", why:"This is the classic problem pair for red–green CVD."},
-     {t:"Pink and light gray", why:"Often confused in red–green CVD."},
+     {t:"Pink and light gray", why:"These are often confused in red–green CVD."},
      {t:"Blue and purple of the same lightness", why:"Often confused when the red signal is weak."}
    ]},
    {id:"d1u4-q46", lesson:"d1u4-l8", level:3, q:"Mei’s map passes all four simulations in the Color Studio. Her manager says it is now “fully accessible”. What is the most accurate reply?", options:[
@@ -2420,7 +2420,7 @@ ICA.addUnit({
      {t:"They are always too saturated to use for anything at all", why:"Usually the opposite: muted."}
    ]},
    {id:"d1u4-q52", lesson:"d1u4-l9", level:3, q:"Ines builds a palette for a bakery: cream, brown, rose and gold, each used in equal amounts on the flyer. It feels busy. What should she change?", options:[
-     {t:"Let cream lead and keep accents small", ok:true, why:"One color leads; accents stay small."},
+     {t:"Let cream lead and keep accents small", ok:true, why:"When one color leads and the accents stay small, the flyer feels planned instead of busy."},
      {t:"Add a fifth color", why:"More colors add busyness."},
      {t:"Make all four colors brighter and more saturated", why:"That makes it louder."},
      {t:"Use only gold", why:"One color can’t give text contrast and roles."}
@@ -2448,7 +2448,7 @@ ICA.addUnit({
      {t:"Phones show it scaled down", ok:true, why:"34 px text appears only about 11 px tall on many phones."},
      {t:"Social media requires 7 : 1", why:"There is no such rule."},
      {t:"Large text always needs 4.5 : 1", why:"WCAG asks 3 : 1 for large text; the reason here is scaling."},
-     {t:"Because square posts have no large text at all", why:"They can, but it appears smaller on phones."}
+     {t:"Square posts have no large text at all", why:"They can, but it appears smaller on phones."}
    ]},
    {id:"d1u4-q57", lesson:"d1u4-l10", level:2, q:"Which is the best order for a color study?", options:[
      {t:"Recolor, test, choose, compare", ok:true, why:"You explore first, then test, choose and compare."},
@@ -2464,9 +2464,9 @@ ICA.addUnit({
    ]},
    {id:"d1u4-q59", lesson:"d1u4-l11", level:2, q:"In the before-and-after critique, which sentence is a judgment?", options:[
      {t:"“The final version works better for people scrolling past on a phone.”", ok:true, why:"It gives a verdict against the job."},
-     {t:"“The background is cream.”", why:"That describes."},
-     {t:"“The date is the accent, so it stands out after the title.”", why:"That analyzes."},
-     {t:"“The lowest ratio is 5.03 : 1.”", why:"That describes."}
+     {t:"“The background is cream.”", why:"That sentence describes."},
+     {t:"“The date is the accent, so it stands out after the title.”", why:"That sentence analyzes."},
+     {t:"“The lowest ratio is 5.03 : 1.”", why:"That sentence describes."}
    ]},
    {id:"d1u4-q60", lesson:"d1u4-l11", level:1, q:"Which habit from this unit should you use every time you choose colors?", options:[
      {t:"Check text contrast with a tool", ok:true, why:"Judging by eye misses failures like 4.48 : 1."},

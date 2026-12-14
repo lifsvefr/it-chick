@@ -44,7 +44,7 @@ ICA.addUnit({
       "Before you learn anything new, make one design. In lesson 10 you will do the same task again, and the Design Lab will show the two versions together so you can compare them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u2-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: a poster for a talk",
        prompt:"Make an A4 poster for a free evening talk at a library. Put every fact from the brief on it, and arrange them so people walking past notice it and find the date and place quickly. Spend about 20 minutes, then save.",
-       text:"**Starting task: a poster for a talk.**\n\nThe city library hosts a free evening talk. Make an A4 poster for it, to hang on noticeboards around town.\n\n**Title:** “Signs of the City”\n**Subtitle:** “How street signs, maps and symbols help us find our way”\n**Speaker:** “Dr. Amara Okafor, wayfinding designer”\n**When:** “Thursday, March 12, 6:30–7:30 p.m.”\n**Where:** “Riverside Library, Room 2 (step-free entrance on Mill Street)”\n**Cost:** “Free. No booking needed.”\n\n**Your task:** the lab opens a blank poster. Add the facts with the text tools, and arrange them so people notice the poster and can find the date and place quickly. You may use any fonts, colors and shapes.\n\nSpend about 20 minutes. There is no wrong answer. In lesson 10 you will make the same poster again and compare the two.",
+       text:"**Starting task: a poster for a talk.**\n\nThe city library hosts a free evening talk. Make an A4 poster for it, to hang on bulletin boards around town.\n\n**Title:** “Signs of the City”\n**Subtitle:** “How street signs, maps and symbols help us find our way”\n**Speaker:** “Dr. Amara Okafor, wayfinding designer”\n**When:** “Thursday, March 12, 6:30–7:30 p.m.”\n**Where:** “Riverside Library, Room 2 (step-free entrance on Mill Street)”\n**Cost:** “Free. No registration needed.”\n\n**Your task:** the lab opens a blank poster. Add the facts with the text tools, and arrange them so people notice the poster and can find the date and place quickly. You may use any fonts, colors and shapes.\n\nSpend about 20 minutes. There is no wrong answer. In lesson 10 you will make the same poster again and compare the two.",
        rubric:["Every fact from the brief is on my poster","The title is the first thing people notice","The date, time and place are easy to find together","Someone could read the title from a few steps away","I saved my poster in the lab"]},
       "In the lab, use the buttons under the page to add a heading, text or a shape. Tap a block to select it and drag it to move it. When you finish, check only the rubric points that are really true, and keep your poster."
     ]},
@@ -176,7 +176,7 @@ ICA.addUnit({
       {t:"Gutenberg’s press was powered by steam engines, which made it faster than any press before", why:"His press was worked by hand. Steam-powered presses came in the 1800s."}
     ]},
     {id:"d1u2-l1-x3", after:4, type:"order", q:"Put these steps in the history of printing in order, from earliest to latest.", items:[
-      {t:"The Diamond Sutra is printed from woodblocks in China", why:"868: the oldest dated printed book."},
+      {t:"The Diamond Sutra is printed from woodblocks in China", why:"This happened in 868. It is the oldest dated printed book."},
       {t:"Bi Sheng makes movable type from baked clay", why:"This happened in the 1040s, in China."},
       {t:"Jikji is printed with movable metal type in Korea", why:"This happened in 1377."},
       {t:"Gutenberg’s Bible is finished in Mainz", why:"This happened around 1455."},
@@ -371,7 +371,7 @@ ICA.addUnit({
       {t:"A tall theater poster with a halo-like arch behind the actor", b:1, why:"That describes Mucha’s *Gismonda* poster."},
       {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard designed them."},
       {t:"The belief that work should give the maker pleasure and pride", b:0, why:"Morris took this idea from Ruskin."},
-      {t:"A name taken from a Paris store opened in 1895", b:1, why:"Siegfried Bing’s Maison de l’Art Nouveau."},
+      {t:"A name taken from a Paris store opened in 1895", b:1, why:"The style was named after Siegfried Bing’s store, the Maison de l’Art Nouveau."},
       {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"This was Morris’s firm."}
     ]},
     {id:"d1u2-l2-x7", after:12, type:"mcq", q:"A volunteer wants a notice about a changed bus route in full Art Nouveau style, with a curly frame around every line. What is the best advice?", options:[
@@ -1084,7 +1084,7 @@ ICA.addUnit({
       {t:"They were sold in stores in Havana only, mainly to visitors and tourists from abroad", why:"They were spread far beyond Havana."},
       {t:"They were folded into the magazine *Tricontinental*, with text in four languages", ok:true, why:"Readers could take them out and put them up."},
       {t:"They were painted by hand on flour sacks", why:"That describes Ghanaian movie posters."},
-      {t:"They were sent by email", why:"OSPAAAL began in 1966."}
+      {t:"They were sent by email", why:"OSPAAAL began in 1966, long before email was in public use."}
     ]},
     {id:"d1u2-l6-x5", after:7, type:"mcq", q:"What is typical of a Polish School poster for a foreign film?", options:[
       {t:"A photo of the stars copied from the studio’s poster", why:"Polish artists avoided reusing studio photos."},
@@ -1094,9 +1094,9 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l6-x6", after:8, type:"match", q:"Match each tradition to the feature that describes it.", pairs:[
       ["Shanghai calendar posters","A glossy picture with the year’s calendar, given as a gift","They kept a brand on the wall all year."],
-      ["Taller de Gráfica Popular","A Mexican workshop making relief prints on social themes","Founded in Mexico City in 1937."],
+      ["Taller de Gráfica Popular","A Mexican workshop making relief prints on social themes","It was founded in Mexico City in 1937."],
       ["Ghanaian movie posters","Painted on flour sacks for traveling video screenings","Sign painters made them in the 1980s and 1990s."],
-      ["OSPAAAL posters","Text in Spanish, English, French and Arabic","Made for readers in many countries."]
+      ["OSPAAAL posters","Text in Spanish, English, French and Arabic","They were made for readers in many countries."]
     ]},
     {id:"d1u2-l6-x7", after:11, type:"sort", q:"Is each choice respectful borrowing, or a problem?", buckets:["Respectful","A problem"], items:[
       {t:"Using an adinkra symbol whose meaning you checked, with a credit to its Asante origin", b:0, why:"You learned the meaning and named the source."},
@@ -1216,7 +1216,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Spirit: punk.\nTitle: “BASEMENT” is made of 4 cut-up pieces: BA · SE · MEN · T. Each piece has a different font, such as Bebas Neue, Bodoni Moda, Zilla Slab or Red Hat Mono. Each is set on its own small box of black, white, yellow or pink, slightly out of line or tilted. “SESSIONS” below in plain black Bebas Neue.\nRule broken: one font per word (here, a different font for every piece).\nFacts block: bottom third, a white box with black text in one plain sans serif: “three local bands · The Old Laundry, 5 Mill Yard · Sat March 21 · 9 p.m. · $5 at the door”. Contrast 21:1.", label:"Model answer to Your turn 3"},
+      {ex:"Spirit: punk.\nTitle: “BASEMENT” is made of 4 cut-up pieces: BA · SE · MEN · T. Each piece has a different font, such as Bebas Neue, Bodoni Moda, Zilla Slab or Red Hat Mono. Each is set on its own small box of black, white, yellow or pink, slightly out of line or tilted. “SESSIONS” below in plain black Bebas Neue.\nRule broken: “use only one or two fonts”. Here, every piece has a different font.\nFacts block: bottom third, a white box with black text in one plain sans serif: “three local bands · The Old Laundry, 5 Mill Yard · Sat March 21 · 9 p.m. · $5 at the door”. Contrast 21:1.", label:"Model answer to Your turn 3"},
       "The title shouts, and the facts speak calmly. That contrast is what makes rule-breaking usable."
     ]},
     {h:"Rule-breaking that works", body:[
@@ -1273,9 +1273,9 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l7-x5", after:7, type:"match", q:"Match each name to the work.", pairs:[
       ["Wolfgang Weingart","Broke Swiss order from inside the Basel school","He taught there from 1968."],
-      ["Memphis Group","Clashing colors and squiggles in furniture and objects, Milan","Founded in 1981, led by Ettore Sottsass."],
+      ["Memphis Group","Clashing colors and squiggles in furniture and objects, Milan","It was founded in 1981 and led by Ettore Sottsass."],
       ["Emigre","A magazine of new digital typefaces, from 1984","Rudy VanderLans and Zuzana Ličko made it."],
-      ["David Carson","Overlapping, cut type in the 1990s music magazine *Ray Gun*","Sometimes hard to read, on purpose."]
+      ["David Carson","Overlapping, cut type in the 1990s music magazine *Ray Gun*","His type was sometimes hard to read, on purpose."]
     ]},
     {id:"d1u2-l7-x6", after:8, type:"mcq", q:"Which situation is the best fit for a layered, hard-to-read postmodern layout?", options:[
       {t:"A sign showing the way to a hospital’s emergency room", why:"People need it instantly. Clarity comes first."},
@@ -1451,7 +1451,7 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l8-x6", after:8, type:"sort", q:"Sort each feature by interface style.", buckets:["Skeuomorphic","Flat"], items:[
       {t:"A notes app that looks like yellow lined paper", b:0, why:"It imitates a physical object."},
-      {t:"Solid-colored buttons with simple icons", b:1, why:"No fake textures."},
+      {t:"Solid-colored buttons with simple icons", b:1, why:"It uses solid colors with no fake textures."},
       {t:"A calendar with stitched leather edges", b:0, why:"It imitates leather."},
       {t:"Clear type on plain backgrounds, with no shine", b:1, why:"This is typical of flat design from around 2013."},
       {t:"A bookshelf made to look like real wood", b:0, why:"It imitates wood."}
@@ -1603,7 +1603,7 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l9-x2", after:1, type:"order", q:"Put the layers of a design system in order, from the most basic to the most complete.", items:[
       {t:"Basic choices: colors, type sizes, spacing", why:"Everything else is built from these."},
-      {t:"Components: buttons, fields, cards", why:"Built from the basic choices."},
+      {t:"Components: buttons, fields, cards", why:"Components are built from the basic choices."},
       {t:"Screens: complete pages of an app or website", why:"Screens are built from the components."}
     ]},
     {id:"d1u2-l9-x3", after:4, type:"mcq", q:"A web page shows empty boxes instead of some Arabic words. What is the most likely cause?", options:[
@@ -1710,12 +1710,12 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u2-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: a poster for a talk",
        prompt:"Make the A4 poster for the free library talk again, using what you learned in this unit. Put every fact from the brief on it, and arrange them so people walking past notice it and find the date and place quickly. Spend about 20 minutes, then save.",
-       text:"**Final task: a poster for a talk.**\n\nThis is the same task as in lesson 1.\n\n**Title:** “Signs of the City”\n**Subtitle:** “How street signs, maps and symbols help us find our way”\n**Speaker:** “Dr. Amara Okafor, wayfinding designer”\n**When:** “Thursday, March 12, 6:30–7:30 p.m.”\n**Where:** “Riverside Library, Room 2 (step-free entrance on Mill Street)”\n**Cost:** “Free. No booking needed.”\n\n**Ideas from this unit:** few words, large; one strong image; a grid; contrast of size and weight. Choose a style that fits the subject. Signs and maps suit Swiss Style and pictograms, but other choices can work. Select each fact to check its contrast: the lab shows it next to the text color.\n\nThe lab shows your starting version and this one together, so you can compare them.",
+       text:"**Final task: a poster for a talk.**\n\nThis is the same task as in lesson 1.\n\n**Title:** “Signs of the City”\n**Subtitle:** “How street signs, maps and symbols help us find our way”\n**Speaker:** “Dr. Amara Okafor, wayfinding designer”\n**When:** “Thursday, March 12, 6:30–7:30 p.m.”\n**Where:** “Riverside Library, Room 2 (step-free entrance on Mill Street)”\n**Cost:** “Free. No registration needed.”\n\n**Ideas from this unit:** few words, large; one strong image; a grid; contrast of size and weight. Choose a style that fits the subject. Signs and maps suit Swiss Style and pictograms, but other choices can work. Select each fact to check its contrast: the lab shows it next to the text color.\n\nThe lab shows your starting version and this one together, so you can compare them.",
        rubric:["Every fact from the brief is on my poster","The title is the first thing people notice","The date, time and place are easy to find together","Someone could read the title from a few steps away","I saved my poster in the lab"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Style: Swiss, because the talk is about signs and wayfinding.\nGrid: 6 columns, shown while working.\nTop: three simple pictograms made from shapes, in one strong color, in a row across columns 1–6. They are an arrow, a circle with a dot for “you are here”, and a box for a map.\nMiddle: “Signs of the City” in bold Inter, very large, flush left across columns 1–5; the subtitle below in regular weight.\nBottom, columns 1–3: “Thursday, March 12 · 6:30–7:30 p.m.” in bold. Below it: “Riverside Library, Room 2 · step-free entrance on Mill Street” and “Free · no booking”. Bottom, columns 4–6: “Dr. Amara Okafor, wayfinding designer”.\nContrast: dark text on white, above 12:1.", label:"Model answer to Your turn 3"},
+      {ex:"Style: Swiss, because the talk is about signs and wayfinding.\nGrid: 6 columns, shown while working.\nTop: three simple pictograms made from shapes, in one strong color, in a row across columns 1–6. They are an arrow, a circle with a dot for “you are here”, and a box for a map.\nMiddle: “Signs of the City” in bold Inter, very large, flush left across columns 1–5; the subtitle below in regular weight.\nBottom, columns 1–3: “Thursday, March 12 · 6:30–7:30 p.m.” in bold. Below it: “Riverside Library, Room 2 · step-free entrance on Mill Street” and “Free · no registration needed”. Bottom, columns 4–6: “Dr. Amara Okafor, wayfinding designer”.\nContrast: dark text on white, above 12:1.", label:"Model answer to Your turn 3"},
       "The style supports the subject: a talk about signs looks like a well-designed sign. Your poster can look very different and still be strong. Check it against the rubric."
     ]},
     {h:"Step 4: compare", body:[
@@ -1804,7 +1804,7 @@ ICA.addUnit({
      {t:"Printing was invented with the first computers and laser printers", why:"Printing is more than a thousand years older than computers."}
    ]},
    {id:"d1u2-cp02", lesson:"d1u2-l2", level:2, q:"A bakery wants a label that feels hand-made and careful, with a border of wheat and leaves around the name. Which movement is the closest starting point?", options:[
-     {t:"Arts and Crafts", ok:true, why:"Patterns from nature, care in making and borders that frame the text."},
+     {t:"Arts and Crafts", ok:true, why:"Arts and Crafts used patterns from nature, care in making and borders that frame the text."},
      {t:"Swiss Style", why:"Swiss Style avoids decorative borders."},
      {t:"Punk", why:"Punk is rough and rule-breaking, not careful and calm."},
      {t:"Flat interface design for phone apps", why:"Flat design avoids decorative patterns."}
@@ -1946,7 +1946,7 @@ ICA.addUnit({
       {key:"Column width = (page width − 2 × margin − (columns − 1) × gutter) ÷ columns."}
      ],
      builder:[
-      "Worked example: an A4 page 595 points wide, margins 36, 6 columns, gutters 12. 595 − 72 = 523; 523 − 5 × 12 = 463; 463 ÷ 6 ≈ 77.2 points per column. A block across 4 columns is 4 × 77.2 + 3 × 12 ≈ 344.8 points. The most common error is counting as many gutters as columns.",
+      "Worked example: an A4 page is 595 points wide, with margins of 36, 6 columns and gutters of 12. 595 − 72 = 523; 523 − 5 × 12 = 463; 463 ÷ 6 ≈ 77.2 points per column. A block across 4 columns is 4 × 77.2 + 3 × 12 ≈ 344.8 points. The most common error is counting as many gutters as columns.",
       "Two typefaces from 1957 became famous: Neue Haas Grotesk by Max Miedinger, renamed Helvetica in 1960, and Adrian Frutiger’s Univers, a family with numbered weights and widths. Josef Müller-Brockmann’s concert posters for the Zurich Tonhalle and his book *Grid Systems in Graphic Design* (1981), and the teaching of Armin Hofmann and Emil Ruder in Basel, spread the method.",
       "The style shaped corporate identity, transit signs and Olympic design: Yusaku Kamekura’s emblem and the sport pictograms of Tokyo 1964 (art director Masaru Katsumie), and Otl Aicher’s pictograms for Munich 1972. India’s National Institute of Design (1961) adapted modern methods to local crafts and needs."
      ],
@@ -2267,7 +2267,7 @@ ICA.addUnit({
      {t:"Punk collage, with every letter in a different typeface so the signs stand out from the walls", why:"Mixed letters slow reading."}
    ]},
    {id:"d1u2-q23", lesson:"d1u2-l4", level:2, q:"Why do many websites use a 12-column grid on large screens?", options:[
-     {t:"Twelve divides evenly into 2, 3, 4 and 6 columns", ok:true, why:"So layouts can be split in many ways."},
+     {t:"Twelve divides evenly into 2, 3, 4 and 6 columns", ok:true, why:"That lets a layout be split in many ways."},
      {t:"Twelve is the golden ratio", why:"The golden ratio is about 1.618."},
      {t:"A law requires it", why:"No law sets grid columns."},
      {t:"Phones show exactly twelve columns of text at once, so designers match the desktop layout to the phone", why:"On phones, grids often collapse to one column."}
@@ -2293,7 +2293,7 @@ ICA.addUnit({
    ]},
    {id:"d1u2-q27", lesson:"d1u2-l5", level:3, q:"Amara wants to use an adinkra symbol on posters for a heritage festival. What should she do first?", options:[
      {t:"Pick the one that looks best and use it as decoration", why:"Each symbol has a name and meaning she should know."},
-     {t:"Learn its name and meaning, choose one that fits, and credit its Asante origin", ok:true, why:"Precise, informed and credited."},
+     {t:"Learn its name and meaning, choose one that fits, and credit its Asante origin", ok:true, why:"This use is precise, informed and credited."},
      {t:"Draw a new symbol that looks similar and call it an adinkra symbol from somewhere in Africa", why:"That is vague and misleading."},
      {t:"Mix symbols from several countries", why:"That ignores where each comes from."}
    ]},
@@ -2330,7 +2330,7 @@ ICA.addUnit({
    ]},
    {id:"d1u2-q33", lesson:"d1u2-l6", level:3, q:"Mei studies Cuban OSPAAAL posters for their design. A classmate says this means she supports every message on them. What is the best reply?", options:[
      {t:"She must either accept all the messages or stop studying them", why:"Study and agreement are different things."},
-     {t:"She can study the design and still question the messages", ok:true, why:"Like Constructivist posters, they served a cause."},
+     {t:"She can study the design and still question the messages", ok:true, why:"Studying how a poster works is not the same as agreeing with it. Like Constructivist posters, these posters served a political cause."},
      {t:"Political posters have no design value", why:"Many are carefully designed."},
      {t:"She should only study posters that have no message at all, such as ones with pure abstract shapes", why:"That would leave out most posters."}
    ]},
@@ -2348,7 +2348,7 @@ ICA.addUnit({
    ]},
    {id:"d1u2-q36", lesson:"d1u2-l6", level:3, q:"A chain of restaurants wants a logo with feathers and arrows to mean “American food”. What is the main problem?", options:[
      {t:"The colors may not match the menu", why:"The issue is the imagery."},
-     {t:"It turns Indigenous images into a stereotype, with no permission", ok:true, why:"That is a clear case to avoid."},
+     {t:"It turns Indigenous images into a stereotype, with no permission", ok:true, why:"Feathers and arrows reduce many different Indigenous nations to one stereotype, used without permission."},
      {t:"Arrows are hard to draw", why:"Drawing skill isn’t the issue."},
      {t:"Logos should never use any pictures at all, only words in a plain typeface", why:"Logos can use pictures; these ones stereotype."}
    ]},
@@ -2403,7 +2403,7 @@ ICA.addUnit({
      {t:"The iPhone, emoji and the Wayback Machine, which together brought design to phones", why:"Those came much later."}
    ]},
    {id:"d1u2-q45", lesson:"d1u2-l8", level:2, q:"What does Unicode do?", options:[
-     {t:"Gives every character in every writing system its own number", ok:true, why:"So text works across computers and languages."},
+     {t:"Gives every character in every writing system its own number", ok:true, why:"That lets text work across computers and languages."},
      {t:"Draws the letters on screen, so a computer needs no fonts at all to show any language", why:"Fonts still draw the characters."},
      {t:"Translates text between languages", why:"It encodes characters; it doesn’t translate."},
      {t:"Makes websites responsive", why:"That is done with flexible layouts and CSS."}

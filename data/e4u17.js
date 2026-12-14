@@ -11,7 +11,7 @@ ICA.addUnit({
     "Link the four units of the sustainable development cluster in a seminar argument or a development policy brief"
   ],
   read:[
-    {book:"sdgr26", where:"Foreword, Overview and the progress chart, then the goal chapters that match each lesson", note:"The UN’s own annual assessment, released on 7 July 2026. Free, short chapters with charts."},
+    {book:"sdgr26", where:"Foreword, Overview and the progress chart, then the goal chapters that match each lesson", note:"The UN’s own annual assessment, released on July 7, 2026. Free, short chapters with charts."},
     {book:"sdr26", where:"Executive Summary and Part 2 “The SDG Index and Dashboards”", note:"An independent assessment by the UN Sustainable Development Solutions Network (SDSN). Read it next to the UN report and compare the methods."},
     {book:"eir", where:"Chapter 10 “Global Poverty and Wealth” (James Arvanitakis & David J. Hornsby)", note:"A short, free background chapter. The lessons go further."},
     {book:"ospol", where:"Section 16.6 “Considering Poverty, Inequality, and the Environmental Crisis”", note:"A gentle introduction to the same debates from a political science textbook."}
@@ -19,7 +19,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e4u17-l1", title:"From the MDGs to the SDGs: how the 2030 Agenda was made", minutes:60,
-   hook:{q:"The UN working group that drafted the Sustainable Development Goals had 30 seats. How many countries took part as members?", options:["30, one per seat","54","70","All 193 UN members"], answer:2, reveal:"**Seventy.** Countries shared most of the 30 seats in pairs, trios and one group of four. This creative fix let far more governments into a small room. The Open Working Group agreed its proposal of **17 goals and 169 targets** on 19 July 2014, after an all-night session. This lesson follows how the goals were made and what changed from the Millennium Development Goals. It also asks why some scholars think the result is too big to steer anything."},
+   hook:{q:"The UN working group that drafted the Sustainable Development Goals had 30 seats. How many countries took part as members?", options:["30, one per seat","54","70","All 193 UN members"], answer:2, reveal:"**Seventy.** Countries shared most of the 30 seats in pairs, trios and one group of four. This creative fix let far more governments into a small room. The Open Working Group agreed its proposal of **17 goals and 169 targets** on July 19, 2014, after an all-night session. This lesson follows how the goals were made and what changed from the Millennium Development Goals. It also asks why some scholars think the result is too big to steer anything."},
    goals:[
      "Explain why governments and UN agencies set global goals, and what “governing by goals” means",
      "Describe how the MDGs were made, what they achieved by 2015 and why their record is debated",
@@ -36,7 +36,7 @@ ICA.addUnit({
       {key:"Goals have no legal force. Their power is to frame problems, set yardsticks and steer money, which is exactly why their wording is fought over."}
     ]},
     {h:"The MDGs: made in a small room", body:[
-      "At the Millennium Summit, the General Assembly adopted the **Millennium Declaration** (8 September 2000). From it, a small group of officials drew up eight goals with numerical targets. They came from the UN Secretariat, UN agencies, the World Bank, the IMF and the OECD. Most targets were for 2015, measured against a 1990 baseline. Several came from targets the OECD’s donor committee had set in 1996.",
+      "At the Millennium Summit, the General Assembly adopted the **Millennium Declaration** (September 8, 2000). From it, a small group of officials drew up eight goals with numerical targets. They came from the UN Secretariat, UN agencies, the World Bank, the IMF and the OECD. Most targets were for 2015, measured against a 1990 baseline. Several came from targets the OECD’s donor committee had set in 1996.",
       "The eight goals covered poverty and hunger, primary schooling, gender equality, and child and maternal mortality. They also covered HIV, malaria and other diseases, the environment, and a “global partnership” for aid, trade and debt. They were short, countable and easy to put on a poster.",
       "The UN’s final *Millennium Development Goals Report 2015* recorded large gains. The number of people in extreme poverty fell from **1.9 billion in 1990 to 836 million in 2015**. The share of people in developing regions living in extreme poverty fell from **47% to 14%**. Under-five mortality fell from **90 to 43 deaths per 1,000 live births**. The report also said progress had been “uneven across regions and countries”.",
       "Three debates surround that record:",
@@ -49,11 +49,11 @@ ICA.addUnit({
     ]},
     {h:"Negotiating the SDGs", body:[
       "The successor process was very different. At the Rio+20 conference (June 2012), governments agreed to develop **sustainable development goals**. Colombia and Guatemala had first pushed the idea. Governments gave the job to an [[open-working-group|Open Working Group]] of the General Assembly.",
-      "Its membership was set by General Assembly decision 67/555 (22 January 2013). The five regional groups divided **30 seats among 70 countries**. Single countries held 6 seats, pairs held 9 and trios (often called “troikas”) held 14. Four North African states shared the last one. The co-chairs were the ambassadors of Kenya (Macharia Kamau) and Hungary (Csaba Kőrösi). Sessions were open to other states and to civil society.",
-      "Other processes ran around it. A High-level Panel of Eminent Persons, co-chaired by the leaders of Indonesia, Liberia and the United Kingdom, reported in 2013. There were also UN-led national and thematic consultations, and an online global survey. The OWG adopted its proposal by acclamation on **19 July 2014**: 17 goals and 169 targets, 62 of them on the [[means-of-implementation|means of implementation]] (money, technology, trade, capacity).",
+      "Its membership was set by General Assembly decision 67/555 (January 22, 2013). The five regional groups divided **30 seats among 70 countries**. Single countries held 6 seats, pairs held 9 and trios (often called “troikas”) held 14. Four North African states shared the last one. The co-chairs were the ambassadors of Kenya (Macharia Kamau) and Hungary (Csaba Kőrösi). Sessions were open to other states and to civil society.",
+      "Other processes ran around it. A High-level Panel of Eminent Persons, co-chaired by the leaders of Indonesia, Liberia and the United Kingdom, reported in 2013. There were also UN-led national and thematic consultations, and an online global survey. The OWG adopted its proposal by acclamation on **July 19, 2014**: 17 goals and 169 targets, 62 of them on the [[means-of-implementation|means of implementation]] (money, technology, trade, capacity).",
       "As the *Earth Negotiations Bulletin* reported, the hardest fights were over four issues. The first was over Goal 16 on peaceful societies and institutions, which some governments thought did not belong in a development agenda. The second was over how far [[cbdr-rc|common but differentiated responsibilities]] should apply beyond climate. The third was over where to put the means of implementation. The fourth was over sexual and reproductive rights, settled by a compromise in target 5.6.",
-      "After another year of talks, all UN members adopted resolution 70/1, *Transforming our world: the 2030 Agenda for Sustainable Development*, on **25 September 2015**. Kamau, Pamela Chasek and David O’Connor tell the inside story in *Transforming Multilateral Diplomacy* (2018).",
-      {fig:'<svg viewBox="0 0 340 420"><path class="d-ink" d="M70,24 V398" stroke-width="2"/><circle class="d-soft" cx="70" cy="30" r="8" stroke-width="2"/><text x="54" y="35" text-anchor="end">2000</text><text x="88" y="30">Millennium Declaration</text><text class="s" x="88" y="48">8 MDGs, mostly for 2015</text><circle class="d-soft" cx="70" cy="90" r="8" stroke-width="2"/><text x="54" y="95" text-anchor="end">2012</text><text x="88" y="90">Rio+20 conference</text><text class="s" x="88" y="108">launches an SDG process</text><circle class="d-gold" cx="70" cy="150" r="8" stroke-width="2"/><text x="54" y="155" text-anchor="end">2013</text><text x="88" y="150">Open Working Group</text><text class="s" x="88" y="168">30 seats shared by 70 countries</text><circle class="d-gold" cx="70" cy="210" r="8" stroke-width="2"/><text x="54" y="215" text-anchor="end">2014</text><text x="88" y="210">OWG proposal (July)</text><text class="s" x="88" y="228">17 goals, 169 targets</text><circle class="d-sage" cx="70" cy="270" r="8" stroke-width="2"/><text x="54" y="275" text-anchor="end">2015</text><text x="88" y="270">2030 Agenda adopted</text><text class="s" x="88" y="288">25 September, all UN members</text><circle class="d-sage" cx="70" cy="330" r="8" stroke-width="2"/><text x="54" y="335" text-anchor="end">2017</text><text x="88" y="330">Indicator framework</text><text class="s" x="88" y="348">adopted by the General Assembly</text><circle class="d-rose" cx="70" cy="390" r="8" stroke-width="2"/><text x="54" y="395" text-anchor="end">2030</text><text x="88" y="390">Deadline</text><text class="s" x="88" y="408">debate on what comes next</text></svg>', alt:"A vertical timeline. 2000: Millennium Declaration, eight MDGs mostly for 2015. 2012: Rio+20 conference launches an SDG process. 2013: Open Working Group, 30 seats shared by 70 countries. 2014: the OWG proposal in July, 17 goals and 169 targets. 2015: all UN members adopt the 2030 Agenda on 25 September. 2017: the General Assembly adopts the indicator framework. 2030: the deadline, with debate on what comes next.", cap:"Fifteen years from a short list drafted by officials to a long agenda negotiated by governments."}
+      "After another year of talks, all UN members adopted resolution 70/1, *Transforming our world: the 2030 Agenda for Sustainable Development*, on **September 25, 2015**. Kamau, Pamela Chasek and David O’Connor tell the inside story in *Transforming Multilateral Diplomacy* (2018).",
+      {fig:'<svg viewBox="0 0 340 420"><path class="d-ink" d="M70,24 V398" stroke-width="2"/><circle class="d-soft" cx="70" cy="30" r="8" stroke-width="2"/><text x="54" y="35" text-anchor="end">2000</text><text x="88" y="30">Millennium Declaration</text><text class="s" x="88" y="48">8 MDGs, mostly for 2015</text><circle class="d-soft" cx="70" cy="90" r="8" stroke-width="2"/><text x="54" y="95" text-anchor="end">2012</text><text x="88" y="90">Rio+20 conference</text><text class="s" x="88" y="108">launches an SDG process</text><circle class="d-gold" cx="70" cy="150" r="8" stroke-width="2"/><text x="54" y="155" text-anchor="end">2013</text><text x="88" y="150">Open Working Group</text><text class="s" x="88" y="168">30 seats shared by 70 countries</text><circle class="d-gold" cx="70" cy="210" r="8" stroke-width="2"/><text x="54" y="215" text-anchor="end">2014</text><text x="88" y="210">OWG proposal (July)</text><text class="s" x="88" y="228">17 goals, 169 targets</text><circle class="d-sage" cx="70" cy="270" r="8" stroke-width="2"/><text x="54" y="275" text-anchor="end">2015</text><text x="88" y="270">2030 Agenda adopted</text><text class="s" x="88" y="288">September 25, all UN members</text><circle class="d-sage" cx="70" cy="330" r="8" stroke-width="2"/><text x="54" y="335" text-anchor="end">2017</text><text x="88" y="330">Indicator framework</text><text class="s" x="88" y="348">adopted by the General Assembly</text><circle class="d-rose" cx="70" cy="390" r="8" stroke-width="2"/><text x="54" y="395" text-anchor="end">2030</text><text x="88" y="390">Deadline</text><text class="s" x="88" y="408">debate on what comes next</text></svg>', alt:"A vertical timeline. 2000: Millennium Declaration, eight MDGs mostly for 2015. 2012: Rio+20 conference launches an SDG process. 2013: Open Working Group, 30 seats shared by 70 countries. 2014: the OWG proposal in July, 17 goals and 169 targets. 2015: all UN members adopt the 2030 Agenda on September 25. 2017: the General Assembly adopts the indicator framework. 2030: the deadline, with debate on what comes next.", cap:"Fifteen years from a short list drafted by officials to a long agenda negotiated by governments."}
     ]},
     {h:"What changed: universality, integration, leaving no one behind", body:[
       {table:[
@@ -69,7 +69,7 @@ ICA.addUnit({
     {h:"Too many goals? The critiques", body:[
       "The SDGs drew criticism from several directions, and each critic wanted something different:",
       {list:[
-        "**Too many to prioritize.** *The Economist* called them “The 169 commandments” (28 March 2015). The Copenhagen Consensus Center, led by Bjørn Lomborg, used cost–benefit studies to argue for a short list of the best-value targets.",
+        "**Too many to prioritize.** *The Economist* called them “The 169 commandments” (March 28, 2015). The Copenhagen Consensus Center, led by Bjørn Lomborg, used cost–benefit studies to argue for a short list of the best-value targets.",
         "**Hard to measure.** Many targets lacked agreed indicators or data in 2015 (Lesson 2), and vague wording such as “substantially reduce” makes success hard to judge.",
         "**Growth versus ecology.** Target 8.1 asks for at least 7% annual GDP growth in the least developed countries, while other goals ask for less resource use. Jason Hickel (“The contradiction of the sustainable development goals”, *Sustainable Development*, 2019) argued that the goals cannot all be met without abandoning growth as a target. Supporters of [[green-growth|green growth]] reply that growth can be decoupled from environmental damage. Unit 17 covers the [[degrowth]] debate.",
         "**Voluntary and easy to claim.** Nothing obliges anyone to act, and firms and governments can attach SDG logos to business as usual, sometimes called [[sdg-washing|SDG-washing]]."
@@ -93,10 +93,10 @@ ICA.addUnit({
     {id:"e4u17-l1-x1", type:"order", q:"Put these steps in time order, earliest first.", items:[
       {t:"The General Assembly adopts the Millennium Declaration", why:"September 2000; the MDGs were drawn from it."},
       {t:"Rio+20 agrees to develop sustainable development goals", why:"June 2012."},
-      {t:"General Assembly decision 67/555 sets the Open Working Group’s membership", why:"22 January 2013: 30 seats, 70 countries."},
-      {t:"The Open Working Group adopts its proposal of 17 goals and 169 targets", why:"19 July 2014, by acclamation."},
-      {t:"All UN members adopt the 2030 Agenda (resolution 70/1)", why:"25 September 2015."},
-      {t:"The General Assembly adopts the global indicator framework", why:"6 July 2017 (resolution 71/313), the subject of Lesson 2."}
+      {t:"General Assembly decision 67/555 sets the Open Working Group’s membership", why:"January 22, 2013: 30 seats, 70 countries."},
+      {t:"The Open Working Group adopts its proposal of 17 goals and 169 targets", why:"July 19, 2014, by acclamation."},
+      {t:"All UN members adopt the 2030 Agenda (resolution 70/1)", why:"September 25, 2015."},
+      {t:"The General Assembly adopts the global indicator framework", why:"July 6, 2017 (resolution 71/313), the subject of Lesson 2."}
     ]},
     {id:"e4u17-l1-x2", type:"sort", q:"Does each feature describe the **MDGs**, the **SDGs**, or **both**?", buckets:["MDGs","SDGs","Both"], items:[
       {t:"Drafted mainly by officials of the UN, the World Bank, the IMF and the OECD", b:0, why:"The MDGs were drawn from the Millennium Declaration by a small group of officials."},
@@ -126,13 +126,13 @@ ICA.addUnit({
       {t:"It cannot be scored, because the SDGs are indivisible by definition", why:"The Agenda calls the goals indivisible as a principle; Nilsson and colleagues show that in practice specific targets can conflict."}
     ]},
     {id:"e4u17-l1-x6", type:"spot", q:"A student blog summarizes the SDGs. Tap each sentence that is **wrong**.", ask:"wrong", parts:[
-      {t:"The 2030 Agenda was adopted by all UN members on 25 September 2015.", flag:false, why:"Correct."},
+      {t:"The 2030 Agenda was adopted by all UN members on September 25, 2015.", flag:false, why:"Correct."},
       " ",
       {t:"Like the MDGs, the SDGs apply only to developing countries.", flag:true, why:"Wrong: universality is a key difference. The SDGs apply to every country."},
       " ",
       {t:"Countries that miss their targets can be taken to the International Court of Justice.", flag:true, why:"Wrong: the SDGs are a political commitment in a General Assembly resolution, not a treaty, and there is no court enforcement."},
       " ",
-      {t:"The Open Working Group proposed 17 goals and 169 targets.", flag:false, why:"Correct (19 July 2014)."},
+      {t:"The Open Working Group proposed 17 goals and 169 targets.", flag:false, why:"Correct (July 19, 2014)."},
       " ",
       {t:"Goal 16 on peaceful societies and institutions was one of the most contested.", flag:false, why:"Correct: some governments argued it did not belong in a development agenda."}
     ]},
@@ -185,16 +185,16 @@ ICA.addUnit({
    learn:[
     {h:"Goals, targets, indicators", body:[
       {lead:"“End poverty” is a goal. “How many people live on less than $3.00 a day?” is a measurement. Between the two comes a long chain of choices."},
-      "Each of the 17 goals breaks into [[sdg-target|targets]] (169 in all), and each target is tracked by one or more [[sdg-indicator|indicators]]. The **global indicator framework** was adopted by the General Assembly on 6 July 2017 (resolution 71/313). As of 2026 it lists **234 unique indicators** (251 in total, because some appear under more than one target).",
+      "Each of the 17 goals breaks into [[sdg-target|targets]] (169 in all), and each target is tracked by one or more [[sdg-indicator|indicators]]. The **global indicator framework** was adopted by the General Assembly on July 6, 2017 (resolution 71/313). As of 2026 it lists **234 unique indicators** (251 in total, because some appear under more than one target).",
       "The [[iaeg-sdgs|Inter-agency and Expert Group on SDG Indicators (IAEG-SDGs)]] maintains the framework under the UN Statistical Commission. Its members are national statistical offices. It refines the framework every year, with larger comprehensive reviews (the latest in 2025). Each indicator has a [[custodian-agency|custodian agency]] that sets the method and compiles national data. Examples are the World Bank for extreme poverty, the FAO for undernourishment, WHO and UNICEF for drinking water.",
-      "Indicators are classed into [[indicator-tier|tiers]]. **Tier I** means an agreed method and regular data for at least half of countries and people in every region. **Tier II** means an agreed method but irregular data. In 2015 many indicators had no agreed method at all (the old Tier III); since 2020 none remain in that group. As of 30 March 2026, 165 indicators were Tier I, 61 Tier II and 8 mixed.",
+      "Indicators are classed into [[indicator-tier|tiers]]. **Tier I** means an agreed method and regular data for at least half of countries and people in every region. **Tier II** means an agreed method but irregular data. In 2015 many indicators had no agreed method at all (the old Tier III); since 2020 none remain in that group. As of March 30, 2026, 165 indicators were Tier I, 61 Tier II and 8 mixed.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="e4u17l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><text x="82" y="22" text-anchor="middle">Measuring</text><text x="258" y="22" text-anchor="middle">Reviewing</text><rect class="d-lup" x="8" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="55" text-anchor="middle">Surveys, censuses</text><text class="s" x="82" y="73" text-anchor="middle">and admin records</text><rect class="d-lup" x="8" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="127" text-anchor="middle">National statistics</text><text class="s" x="82" y="145" text-anchor="middle">office</text><rect class="d-lup" x="8" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="199" text-anchor="middle">Custodian agency</text><text class="s" x="82" y="217" text-anchor="middle">e.g. FAO, WHO</text><rect class="d-lup" x="8" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="271" text-anchor="middle">Global SDG</text><text class="s" x="82" y="289" text-anchor="middle">database</text><rect class="d-gold" x="8" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="82" y="343" text-anchor="middle">UN SDG Report</text><text class="s" x="82" y="361" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="34" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="55" text-anchor="middle">Government, cities,</text><text class="s" x="258" y="73" text-anchor="middle">civil society</text><rect class="d-sage" x="184" y="106" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="127" text-anchor="middle">Voluntary national</text><text class="s" x="258" y="145" text-anchor="middle">or local review</text><rect class="d-gold" x="184" y="178" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="199" text-anchor="middle">HLPF, New York</text><text class="s" x="258" y="217" text-anchor="middle">each July</text><rect class="d-sage" x="184" y="250" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="271" text-anchor="middle">Ministerial</text><text class="s" x="258" y="289" text-anchor="middle">declaration</text><rect class="d-rose" x="184" y="322" width="148" height="50" rx="8" stroke-width="2"/><text x="258" y="343" text-anchor="middle">SDG Summit</text><text class="s" x="258" y="361" text-anchor="middle">every four years</text><path class="d-ink" d="M82,85 V102" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,157 V174" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,229 V246" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M82,301 V318" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,85 V102" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,157 V174" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,229 V246" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M258,301 V318" stroke-width="2" marker-end="url(#e4u17l2a)"/><path class="d-ink" d="M157,340 L181,212" stroke-width="2" fill="none" marker-end="url(#e4u17l2a)"/><text class="s" x="170" y="392" text-anchor="middle">Data feed the review; no court enforces it</text></svg>', alt:"Two columns. Measuring, on the left: surveys, censuses and administrative records feed the national statistics office. Then comes a custodian agency such as FAO or WHO, then the global SDG database, then the UN SDG Report each July. Reviewing, on the right: governments, cities and civil society prepare a voluntary national or local review. It is presented at the HLPF in New York each July, which ends with a ministerial declaration. An SDG Summit meets every four years. An arrow runs from the UN SDG Report to the HLPF.", cap:"The two chains of SDG follow-up. Data feed the review; no court enforces it."}
     ]},
     {h:"What the reports say, as of November 2026", body:[
       "Two annual reports dominate the debate, and a seminar paper should know which one it is citing.",
       {table:[
         ["","UN *SDG Report 2026*","*Sustainable Development Report 2026*"],
-        ["Who","UN DESA with the UN statistical system (released 7 July 2026)","The SDSN, an independent network (Sachs, Lafortune, Fuller & Iablonovski; released 23 June 2026)"],
+        ["Who","UN DESA with the UN statistical system (released July 7, 2026)","The SDSN, an independent network (Sachs, Lafortune, Fuller & Iablonovski; released June 23, 2026)"],
         ["Unit","Each target, worldwide","Each country, through an index"],
         ["Headline","Of 139 assessable targets: 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed","Only 16% of targets projected to be met by 2030; Finland, Sweden and Denmark top the index"]
       ]},
@@ -218,7 +218,7 @@ ICA.addUnit({
     ]},
     {h:"Follow-up and review: the HLPF and voluntary reviews", body:[
       "The 2030 Agenda has no enforcement, only **follow-up and review**. Its center is the [[hlpf|High-level Political Forum on Sustainable Development (HLPF)]], created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council. Every four years it also meets at summit level under the General Assembly (the SDG Summits of 2019 and 2023).",
-      "At each forum, governments present [[voluntary-national-review|voluntary national reviews (VNRs)]] of their progress. In 2026 (7–15 July), **36 countries** presented, and the forum reviewed Goals 6, 7, 9, 11 and 17 in depth. UN DESA counts **437 reviews since 2016** by 190 countries and the European Union.",
+      "At each forum, governments present [[voluntary-national-review|voluntary national reviews (VNRs)]] of their progress. In 2026 (July 7–15), **36 countries** presented, and the forum reviewed Goals 6, 7, 9, 11 and 17 in depth. UN DESA counts **437 reviews since 2016** by 190 countries and the European Union.",
       "Supporters see peer learning and a reason for ministries to talk to each other and to statisticians. Critics call it “soft” accountability: governments choose what to report, presentations are short, and no one is sanctioned. Civil society groups therefore publish their own “spotlight” or shadow reports, the same move that human rights NGOs make before treaty bodies (Unit 11)."
     ]},
     {h:"Localization: cities and regions", body:[
@@ -832,14 +832,14 @@ ICA.addUnit({
     levels:{
      starter:[
       "In 2000 world leaders signed the **Millennium Declaration**, and officials turned it into eight **Millennium Development Goals (MDGs)** for 2015: halve extreme poverty, get every child into primary school, cut child deaths, and so on.",
-      "When 2015 approached, governments wanted a say in what came next. A working group of the UN General Assembly, with 30 seats shared by 70 countries, spent 2013–14 drafting new goals. On **25 September 2015** every UN member adopted the **2030 Agenda**, with 17 Sustainable Development Goals (SDGs) and 169 targets.",
+      "When 2015 approached, governments wanted a say in what came next. A working group of the UN General Assembly, with 30 seats shared by 70 countries, spent 2013–14 drafting new goals. On **September 25, 2015**, every UN member adopted the **2030 Agenda**, with 17 Sustainable Development Goals (SDGs) and 169 targets.",
       "Think of the MDGs as a short shopping list written by a few people, and the SDGs as a long household plan written by everyone in the house: more complete, harder to prioritize, but owned by more people.",
       {key:"The MDGs were made by officials for developing countries; the SDGs were negotiated by governments for every country."}
      ],
      builder:[
-      "**The MDGs.** Drawn from the Millennium Declaration (8 September 2000) by officials of the UN, the World Bank, the IMF and the OECD, with several targets taken from the OECD donor committee’s 1996 goals. The UN’s *MDG Report 2015* recorded that extreme poverty fell from 1.9 billion people (1990) to 836 million (2015) and under-five mortality from 90 to 43 per 1,000 live births, with uneven progress.",
-      "**Rio+20 and the OWG.** The 2012 Rio+20 conference launched the SDG process. General Assembly decision 67/555 (22 January 2013) set up the Open Working Group: 6 single seats, 9 pairs, 14 trios and one seat of four, 70 countries in all, co-chaired by Kenya and Hungary. It adopted its proposal by acclamation on 19 July 2014: 17 goals, 169 targets, 62 on means of implementation.",
-      "**Parallel tracks.** A High-level Panel of Eminent Persons (2013), UN consultations and an online survey fed in. Intergovernmental negotiations in 2015 produced resolution 70/1, adopted on 25 September 2015.",
+      "**The MDGs.** Drawn from the Millennium Declaration (September 8, 2000) by officials of the UN, the World Bank, the IMF and the OECD, with several targets taken from the OECD donor committee’s 1996 goals. The UN’s *MDG Report 2015* recorded that extreme poverty fell from 1.9 billion people (1990) to 836 million (2015) and under-five mortality from 90 to 43 per 1,000 live births, with uneven progress.",
+      "**Rio+20 and the OWG.** The 2012 Rio+20 conference launched the SDG process. General Assembly decision 67/555 (January 22, 2013) set up the Open Working Group: 6 single seats, 9 pairs, 14 trios and one seat of four, 70 countries in all, co-chaired by Kenya and Hungary. It adopted its proposal by acclamation on July 19, 2014: 17 goals, 169 targets, 62 on means of implementation.",
+      "**Parallel tracks.** A High-level Panel of Eminent Persons (2013), UN consultations and an online survey fed in. Intergovernmental negotiations in 2015 produced resolution 70/1, adopted on September 25, 2015.",
       "**Contested points.** Goal 16 (peace and institutions), common but differentiated responsibilities beyond climate, the means of implementation and sexual and reproductive rights (target 5.6)."
      ],
      pro:[
@@ -865,7 +865,7 @@ ICA.addUnit({
       {key:"When you criticize the SDGs, say whether you are criticizing their content, their form or their politics."}
      ],
      builder:[
-      "**Too many.** *The Economist*’s “The 169 commandments” (28 March 2015) and the Copenhagen Consensus Center’s cost–benefit case for a short list of best-value targets.",
+      "**Too many.** *The Economist*’s “The 169 commandments” (March 28, 2015) and the Copenhagen Consensus Center’s cost–benefit case for a short list of best-value targets.",
       "**Measurement.** In 2015 many indicators lacked agreed methods; vague verbs (“substantially”, “significantly”) make success hard to judge (see {{sdg-indicator-framework}}).",
       "**Growth versus ecology.** Target 8.1 asks for at least 7% GDP growth a year in the least developed countries. Hickel (*Sustainable Development*, 2019) argued that growth targets and ecological goals cannot all be met; green-growth advocates answer that decoupling is possible. See Unit 17 on degrowth and green growth.",
       "**Voluntary.** No sanctions, self-reported reviews, and “SDG-washing” by firms and governments that attach the logos to business as usual.",
@@ -893,10 +893,10 @@ ICA.addUnit({
       {key:"Every global SDG figure is only as good as the national statistics under it."}
      ],
      builder:[
-      "**The framework.** Adopted by the General Assembly on 6 July 2017 (resolution 71/313), refined each year and reviewed comprehensively in 2020 and 2025. As of 2026: 234 unique indicators, 251 listed in total.",
-      "**Tiers.** Tier I: agreed method and regular data for at least 50% of countries and of the population in every relevant region. Tier II: agreed method, irregular data. As of 30 March 2026: 165 Tier I, 61 Tier II, 8 mixed; no Tier III since 2020.",
-      "**UN SDG Report 2026** (7 July 2026): of 139 assessable targets, 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed. Fewer than one third of indicators have enough trend data for Goals 5, 11, 13 and 16; only 80 of 135 national statistical plans being implemented were fully funded.",
-      "**Sustainable Development Report 2026** (SDSN, 23 June 2026): only 16.5% of targets projected to be met by 2030; Finland, Sweden and Denmark top a 169-country index; East and South Asia progressed fastest since 2015."
+      "**The framework.** Adopted by the General Assembly on July 6, 2017 (resolution 71/313), refined each year and reviewed comprehensively in 2020 and 2025. As of 2026: 234 unique indicators, 251 listed in total.",
+      "**Tiers.** Tier I: agreed method and regular data for at least 50% of countries and of the population in every relevant region. Tier II: agreed method, irregular data. As of March 30, 2026: 165 Tier I, 61 Tier II, 8 mixed; no Tier III since 2020.",
+      "**UN SDG Report 2026** (July 7, 2026): of 139 assessable targets, 15% on track or met, 21% moderate, 32% marginal, 17% stagnant, 15% regressed. Fewer than one third of indicators have enough trend data for Goals 5, 11, 13 and 16; only 80 of 135 national statistical plans being implemented were fully funded.",
+      "**Sustainable Development Report 2026** (SDSN, June 23, 2026): only 16.5% of targets projected to be met by 2030; Finland, Sweden and Denmark top a 169-country index; East and South Asia progressed fastest since 2015."
      ],
      pro:[
       "**Different units.** The UN assesses global trends target by target; the SDSN builds a country index by rescaling indicators to 0–100 and averaging with equal weight per goal. Their headlines are not directly comparable.",
@@ -921,7 +921,7 @@ ICA.addUnit({
      ],
      builder:[
       "**The HLPF.** Created in 2013 to replace the Commission on Sustainable Development. It meets every July under the Economic and Social Council, and every four years at heads-of-state level under the General Assembly (SDG Summits in 2019 and 2023). Each year it reviews several goals in depth and adopts a ministerial declaration.",
-      "**HLPF 2026.** Held 7–15 July 2026; it reviewed Goals 6, 7, 9, 11 and 17, and 36 countries presented VNRs. UN DESA counts 437 VNRs since 2016 by 190 countries and the European Union.",
+      "**HLPF 2026.** Held July 7–15, 2026; it reviewed Goals 6, 7, 9, 11 and 17, and 36 countries presented VNRs. UN DESA counts 437 VNRs since 2016 by 190 countries and the European Union.",
       "**What a VNR contains.** Usually: how the government organized SDG work, progress goal by goal, data gaps, the role of civil society and local government, and next steps."
      ],
      pro:[
@@ -1043,7 +1043,7 @@ ICA.addUnit({
       {key:"Unpaid care is work. Who does it shapes who can earn, study or take part in public life."}
      ],
      builder:[
-      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (28 June 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equaled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
+      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (June 28, 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equaled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
       "**The three Rs.** Associated with the feminist economist Diane Elson: recognize unpaid care, reduce its drudgery (water, energy, transport), and redistribute it (to men, and to the state and employers through services and leave). The ILO adds decent work for paid care workers.",
       "**In the SDGs.** Target 5.4: recognize and value unpaid care and domestic work through public services, infrastructure and social protection, and the promotion of shared responsibility within the household, “as nationally appropriate”."
      ],
@@ -1164,7 +1164,7 @@ ICA.addUnit({
      builder:[
       "**Economic good.** The Dublin Statement (1992) said water has an economic value and should be recognized as an economic good, supporting pricing and private concessions in the 1990s.",
       "**Backlash.** In Cochabamba, Bolivia, in 2000, protests against price rises under a privatized concession forced the contract out; the case became a symbol for critics of privatization.",
-      "**Human right.** On 28 July 2010 the General Assembly recognized a human right to water and sanitation (resolution 64/292), by vote; the Human Rights Council followed.",
+      "**Human right.** On July 28, 2010, the General Assembly recognized a human right to water and sanitation (resolution 64/292), by vote; the Human Rights Council followed.",
       "**Goal 6 (2015–2024).** Safely managed drinking water 68% → 74%; safely managed sanitation 48% → 58%; basic hygiene 66% → 80%."
      ],
      pro:[
@@ -1187,8 +1187,8 @@ ICA.addUnit({
       {key:"The nexus tries to end the gap between saving lives today and building resilience for tomorrow."}
      ],
      builder:[
-      "**World Humanitarian Summit (Istanbul, May 2016).** The Grand Bargain (23 May 2016) committed donors and agencies to reforms, including 25% of humanitarian funding to local and national responders “as directly as possible” by 2020, and closer engagement between humanitarian and development actors. The IASC’s Grand Bargain page lists 63 signatories (as of 2026).",
-      "**OECD DAC Recommendation (22 February 2019).** Calls for joint analysis, coordinated programming that prioritizes prevention, and predictable, flexible, multi-year financing. It had 39 adherents as of March 2024: all DAC members and seven UN entities."
+      "**World Humanitarian Summit (Istanbul, May 2016).** The Grand Bargain (May 23, 2016) committed donors and agencies to reforms, including 25% of humanitarian funding to local and national responders “as directly as possible” by 2020, and closer engagement between humanitarian and development actors. The IASC’s Grand Bargain page lists 63 signatories (as of 2026).",
+      "**OECD DAC Recommendation (February 22, 2019).** Calls for joint analysis, coordinated programming that prioritizes prevention, and predictable, flexible, multi-year financing. It had 39 adherents as of March 2024: all DAC members and seven UN entities."
      ],
      pro:[
       "**The principles worry.** Humanitarian action rests on humanity, neutrality, impartiality and independence. Development and peace work usually go through governments. Where a government is party to a conflict, joining up can compromise access and trust.",
@@ -1297,8 +1297,8 @@ ICA.addUnit({
     checked:"2026-11"}
   ],
   terms:[
-   {id:"open-working-group", term:"Open Working Group (OWG) on the SDGs", def:"The General Assembly body that drafted the SDGs in 2013–14: 30 seats shared by 70 countries; it proposed 17 goals and 169 targets on 19 July 2014.", codex:"sdg-negotiations"},
-   {id:"agenda-2030", term:"2030 Agenda for Sustainable Development", def:"The plan adopted by all UN members on 25 September 2015 (resolution 70/1), containing the 17 SDGs, their 169 targets, and commitments on implementation and review.", codex:"sdg-negotiations"},
+   {id:"open-working-group", term:"Open Working Group (OWG) on the SDGs", def:"The General Assembly body that drafted the SDGs in 2013–14: 30 seats shared by 70 countries; it proposed 17 goals and 169 targets on July 19, 2014.", codex:"sdg-negotiations"},
+   {id:"agenda-2030", term:"2030 Agenda for Sustainable Development", def:"The plan adopted by all UN members on September 25, 2015 (resolution 70/1), containing the 17 SDGs, their 169 targets, and commitments on implementation and review.", codex:"sdg-negotiations"},
    {id:"leave-no-one-behind", term:"Leave no one behind", def:"The 2030 Agenda’s pledge that no group should be excluded from progress, and that the furthest behind should be reached first.", codex:"sdg-negotiations"},
    {id:"universality-sdgs", term:"Universality (of the SDGs)", def:"The principle that the SDGs apply to every country, rich and poor, unlike the MDGs, which were aimed at developing countries.", codex:"sdg-negotiations"},
    {id:"sdg-integration", term:"Integration (of the SDGs)", def:"The idea that the goals are “integrated and indivisible”: progress on one depends on others, so targets can reinforce or constrain each other.", codex:"sdg-critiques"},
@@ -1338,7 +1338,7 @@ ICA.addUnit({
    {id:"green-revolution", term:"Green Revolution", def:"The spread, from the mid-1960s, of high-yielding wheat and rice with fertilizer and irrigation across Asia and Latin America.", codex:"green-revolution"},
    {id:"high-yielding-variety", term:"High-yielding variety (HYV)", def:"A crop variety bred to produce much more grain when given fertilizer and water, such as IR8 rice (1966).", codex:"green-revolution"},
    {id:"iwrm", term:"Integrated water resources management (IWRM)", def:"Coordinated management of water, land and related resources across a basin, balancing users and ecosystems.", codex:"water-governance"},
-   {id:"human-right-to-water", term:"Human right to water and sanitation", def:"Recognized by the UN General Assembly on 28 July 2010 (resolution 64/292): everyone’s right to safe, sufficient, affordable water and sanitation.", codex:"water-governance"},
+   {id:"human-right-to-water", term:"Human right to water and sanitation", def:"Recognized by the UN General Assembly on July 28, 2010 (resolution 64/292): everyone’s right to safe, sufficient, affordable water and sanitation.", codex:"water-governance"},
    {id:"wash", term:"WASH", def:"Water, sanitation and hygiene: the field of development work on drinking water, toilets and handwashing.", codex:"water-governance"},
    {id:"universal-health-coverage", term:"Universal health coverage (UHC)", def:"Everyone getting the health services they need without financial hardship; SDG target 3.8.", codex:"global-health-architecture"},
    {id:"primary-health-care", term:"Primary health care", def:"Essential, community-based health care as the first point of contact, made the route to “health for all” by the Alma-Ata Declaration (1978).", codex:"global-health-architecture"},
@@ -1356,10 +1356,10 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e4u17-q01", lesson:"e4u17-l1", level:1, q:"When did all UN members adopt the 2030 Agenda with its 17 SDGs?", options:[
-     {t:"25 September 2015", ok:true, why:"Right: resolution 70/1, at the UN Sustainable Development Summit in New York."},
-     {t:"8 September 2000", why:"That is the Millennium Declaration, from which the MDGs were drawn."},
+     {t:"September 25, 2015", ok:true, why:"Right: resolution 70/1, at the UN Sustainable Development Summit in New York."},
+     {t:"September 8, 2000", why:"That is the Millennium Declaration, from which the MDGs were drawn."},
      {t:"June 2012", why:"Rio+20 launched the process that led to the SDGs; it did not adopt them."},
-     {t:"19 July 2014", why:"That is when the Open Working Group adopted its proposal; the Agenda itself came in 2015."}]},
+     {t:"July 19, 2014", why:"That is when the Open Working Group adopted its proposal; the Agenda itself came in 2015."}]},
    {id:"e4u17-q02", lesson:"e4u17-l1", level:2, q:"Which feature most clearly distinguishes the SDGs from the MDGs?", options:[
      {t:"They apply to every country", ok:true, why:"Right: universality. They apply to every country, not only developing ones; this is the central change, alongside a wider scope and negotiation by member states."},
      {t:"They are legally binding", why:"Neither set is legally binding; both are political commitments."},
@@ -1524,7 +1524,7 @@ ICA.addUnit({
      {t:"It started in sub-Saharan Africa and stayed there", why:"It spread mainly in Asia and Latin America."},
      {t:"It used no chemical fertilizer or irrigation, only seeds", why:"The package depended on fertilizer and irrigation."}]},
    {id:"e4u17-q34", lesson:"e4u17-l4", level:1, q:"When did the UN General Assembly recognize the human right to water and sanitation?", options:[
-     {t:"28 July 2010 (resolution 64/292)", ok:true, why:"Right, by vote."},
+     {t:"July 28, 2010 (resolution 64/292)", ok:true, why:"Right, by vote."},
      {t:"1948, in the Universal Declaration", why:"The UDHR does not name water explicitly."},
      {t:"1992, in the Dublin Statement", why:"The Dublin Statement called water an economic good."},
      {t:"2015, in the SDGs", why:"Goal 6 came later; the right was recognized in 2010."}]},

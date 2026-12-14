@@ -261,7 +261,7 @@ window.ICA_STORY = {"cast":{"cheska":{"name":"Cheska","ja":"チェスカ","art":
 {"t":"narr","text":"Everyone laughs, and then everyone tries it. Aoi doesn't. She walks straight to the quietest part of the beach, where the sand sings best, as if she already knows where it is. Toby notices. He doesn't say anything."},
 {"t":"ex","ex":{"id":"story-e3u4-x1","type":"mcq","q":"The notice says 五月十七日（日）午前八時から十時まで. When is the cleanup?","options":[{"t":"Sunday, May 17, from 8 to 10 in the morning","why":"Right. 五月 is May, 十七日 is the 17th, （日） is Sunday, and 午前 puts 八時から十時まで in the morning.","ok":true},
 {"t":"Sunday, May 17, from 8 to 10 in the evening","why":"The evening would be 午後. The notice says 午前: before noon."},
-{"t":"Monday, May 17, from 8 to 10 in the morning","why":"Monday is （月）. The kanji in the brackets is 日, for 日よう日, Sunday."},
+{"t":"Monday, May 17, from 8 to 10 in the morning","why":"Monday is （月）. The kanji in the parentheses is 日, for 日よう日, Sunday."},
 {"t":"Sunday, May 7, from 8 to 10 in the morning","why":"七日 would be the 7th. The notice says 十七日: ten and seven, the 17th."}]}},
 {"t":"ex","ex":{"id":"story-e3u4-x2","type":"mcq","q":"The latest date in the tin is 一九六八年二月三日. Which date is that?","options":[{"t":"February 3, 1968","why":"Right. 一九六八年 gives the year one digit at a time, 二月 is February, and 三日 (みっか) is the 3rd.","ok":true},
 {"t":"March 2, 1968","why":"Japanese dates go from big to small: year, then month (月), then day (日). 二月三日 is month 2, day 3."},

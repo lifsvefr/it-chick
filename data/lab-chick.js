@@ -18,7 +18,7 @@ chapters: [
           {t:"First, just watch. I wrote a little program for it. Tap ▷ Step and I’ll tell you what each line does.", who:"mugi", mood:"tip"}],
    learn:["A program is a list of instructions for a computer. The computer runs them in order, from the top line to the bottom line.",
           "chick.right() is one instruction: “chick, take one step to the right.” The word before the dot says who does it. The word after the dot says what to do.",
-          "The () at the end means “do it now.” They are called parentheses (some people say round brackets). Every chick command ends with them."]},
+          "The () at the end means “do it now.” They are called parentheses. Every chick command ends with them."]},
   {t:"Bugs", s:"Finding the line that went wrong, and fixing it.",
    intro:[{t:"I wrote the next few programs myself. I was in a hurry, so each one has a mistake in it.", who:"mugi", mood:"oops"},
           {t:"A mistake in a program is called a bug. Run the code, watch for the line that turns red, then fix that line.", who:"mugi", mood:"tip"}],

@@ -213,7 +213,7 @@ ICA.addUnit({
             {
               t:"The first value shown is item 1 of the result",
               ok:true,
-              why:"R treats results as a sequence of values. `[1]` labels the position of the first value shown on that line; long results get `[13]`, `[25]` and so on at the start of later lines."
+              why:"R treats results as a sequence of values. `[1]` labels the position of the first value shown on that line; long results get another number, such as `[26]`, at the start of later lines."
             },
             {t:"It’s the first answer R has given since it started", why:"R doesn’t number its answers. Every result starts with `[1]`, however many you’ve asked for."},
             {t:"The answer has one decimal place", why:"The brackets have nothing to do with rounding; they count positions."},
@@ -348,7 +348,7 @@ ICA.addUnit({
             {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {code:"mean(c(4, 8, 6)", lang:"r", label:"Type this"},
             {ex:"Error (couldn’t read the code): unexpected end of input", label:"Expected output", mono:true},
-            "Under the Output, the Data Lab adds a plain-language note: R reached the end while still waiting for a closing bracket or quote. Now tap at the end of the line, add `)`, and run again. Expected: `[1] 6`.",
+            "Under the Output, the Data Lab adds a plain-language note: R reached the end while still waiting for a closing parenthesis or quote. Now tap at the end of the line, add `)`, and run again. Expected: `[1] 6`.",
             "Then replace the box with these two lines, where the closing quote is missing:",
             {code:"weather <- \"Rain\nweather", lang:"r", label:"Type this"},
             {ex:"Error (couldn’t read the code): unexpected INCOMPLETE_STRING", label:"Expected output", mono:true},
@@ -1006,7 +1006,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Two small programs about your own numbers. Both **work on a phone** in the R scratchpad.",
+        intro:"Two small programs about your own numbers, both in the R scratchpad.",
         tasks:[
           {
             t:"A week in numbers",
@@ -1202,11 +1202,11 @@ ICA.addUnit({
           q:"What does R do with each line?",
           buckets:["Stops with an error", "Finishes, with a warning", "Finishes, with no message"],
           items:[
-            {t:"`Mean(c(1, 2))`", b:0, why:"There is no function `Mean` (capitals count), so R stops: could not find function."},
+            {t:"`Mean(c(1, 2))`", b:0, why:"There is no function `Mean` (capitals count), so R stops with the error could not find function."},
             {t:"`as.numeric(\"five\")`", b:1, why:"R can’t read the word as a number. It gives NA and warns: NAs introduced by coercion."},
             {t:"`c(1,000)`", b:2, why:"The comma splits the number into 1 and 0. Two values, no message: a silent mistake."},
-            {t:"`\"4\" * 2`", b:0, why:"Math with text: non-numeric argument to binary operator."},
-            {t:"`x <- 12,5`", b:0, why:"A comma where R didn’t expect one: unexpected ','. It is a reading error, so nothing runs."},
+            {t:"`\"4\" * 2`", b:0, why:"This is math with text, so R stops with the error non-numeric argument to binary operator."},
+            {t:"`x <- 12,5`", b:0, why:"R finds a comma where it didn’t expect one and reports unexpected ','. It is a reading error, so nothing runs."},
             {t:"`\"Rain\" == \"rain\"`", b:2, why:"A valid question. The answer is FALSE because capitals count, and R gives no message."}
           ],
           after:3
@@ -1242,7 +1242,7 @@ ICA.addUnit({
             "\n",
             {t:"avg <- Mean(scores)", flag:true, why:"R’s function is `mean`, all lower case. `Mean` gives `could not find function \"Mean\"`."},
             "\n",
-            {t:"label <- \"Average\"", flag:false, why:"Text in quotes stored in an object: fine."},
+            {t:"label <- \"Average\"", flag:false, why:"This line is fine: it stores text in quotes in an object."},
             "\n",
             {t:"Avg", flag:true, why:"The object was named `avg`. Capitals count, so `Avg` gives `object 'Avg' not found`."},
             "\n",
@@ -1809,7 +1809,7 @@ ICA.addUnit({
             {
               t:"At least one cell holds text, such as `n/a`",
               ok:true,
-              why:"So R kept the whole column as text: a column has one type. One non-number makes R keep the column as character. `read.csv(…, na.strings = c(\"\", \"NA\", \"n/a\"))` reads `n/a` as missing, and the column becomes numeric."
+              why:"A column has one type, so one cell that isn’t a number makes R keep the whole column as text.`read.csv(…, na.strings = c(\"\", \"NA\", \"n/a\"))` reads `n/a` as missing, and the column becomes numeric."
             },
             {t:"read.csv() always reads numbers with decimals as text", why:"It reads decimals with a period as numbers (`num`). Something in this column isn’t a number."},
             {t:"The column name is wrong", why:"The name doesn’t affect the type; the values do."},
@@ -2094,7 +2094,7 @@ ICA.addUnit({
           ask:"is wrong",
           mono:true,
           parts:[
-            {t:"walks <- read.csv(\"walks.csv\")", flag:false, why:"Reads the file into a data frame: fine."},
+            {t:"walks <- read.csv(\"walks.csv\")", flag:false, why:"This line is fine: it reads the file into a data frame."},
             "\n",
             "long <- ",
             {
@@ -2104,9 +2104,9 @@ ICA.addUnit({
             },
             "\n",
             "n_long <- ",
-            {t:"nrow(long)", flag:false, why:"nrow() counts the rows of a data frame: right."},
+            {t:"nrow(long)", flag:false, why:"This line is right: nrow() counts the rows of a data frame."},
             "\n",
-            {t:"mean(walks$km >= 4)", flag:false, why:"A correct way to get the proportion of long walks (about 0.46)."}
+            {t:"mean(walks$km >= 4)", flag:false, why:"This line is right: it gives the proportion of long walks (about 0.46)."}
           ],
           after:0
         },
@@ -2847,12 +2847,12 @@ ICA.addUnit({
           mono:true,
           parts:[
             {t:"hist(", flag:false, why:"hist() is the right function for a histogram."},
-            {t:"d$age", flag:false, why:"The numeric column to draw: fine."},
+            {t:"d$age", flag:false, why:"This part is fine: it is the number column to draw."},
             ", ",
             {t:"title = \"Ages\"", flag:true, why:"The title argument is `main`, not `title`. Write `main = \"Ages\"`."},
             ", ",
-            {t:"xlab = \"Age (years)\"", flag:false, why:"xlab sets the x-axis label, with units: right."},
-            {t:")", flag:false, why:"The closing parenthesis ends the call: fine."}
+            {t:"xlab = \"Age (years)\"", flag:false, why:"This part is right: xlab sets the x-axis label, and the label includes the units."},
+            {t:")", flag:false, why:"This part is fine: the closing parenthesis ends the call."}
           ],
           after:0
         },
@@ -3661,7 +3661,7 @@ ICA.addUnit({
           },
           "**Useful arguments.** `na.strings = c(\"\", \"NA\", \"n/a\", \"-99\")` lists the codes that mean missing. `header = FALSE` if there’s no header row. `skip = 2` skips lines at the top (titles, notes). `fileEncoding = \"UTF-8\"` (or `\"UTF-8-BOM\"`, for a file with a byte-order mark) helps with accented letters.",
           "**Signs of trouble.** A numeric column read as `chr` contains some text (units, notes, decimal commas). One giant column means the wrong separator. An odd first column name such as `X...id` or `ï..id` points to a byte-order mark ([[byte-order-mark|BOM]], Unit 2) that R didn’t recognize; add `fileEncoding = \"UTF-8-BOM\"`. (R in a UTF-8 setting, as on macOS, Linux and Windows since R 4.2, skips a BOM by itself.) `cannot open the connection` with the warning `No such file or directory` means a wrong name or working directory.",
-          "**A checking routine.** After every read: `str()` (are the types right?), `nrow()` (all rows there?), `summary()` (impossible values, NA counts) and `head()` (do the values look like the file?). Two minutes here saves hours later.",
+          "**A checking routine.** After every read: `str()` (are the types right?), `nrow()` (all rows there?), `summary()` (impossible values, NA counts) and `head()` (do the values look like the file?). A quick check here can save hours of work later.",
           "**Writing out.** `write.csv(results, \"results.csv\", row.names = FALSE)` saves a data frame. Without `row.names = FALSE`, R adds the row numbers as an extra unnamed first column. Write results to a separate file (or an output folder), never over the raw data."
         ],
         pro:[
@@ -3725,7 +3725,7 @@ ICA.addUnit({
               ["Center", "`mean(x)`, `median(x)`"],
               ["Spread", "`sd(x)`, `var(x)`, `IQR(x)`, `range(x)`"],
               ["Percentiles", "`quantile(x, c(0.1, 0.9))`"],
-              ["Counts / shares", "`table(x)`, `prop.table(table(x))`"],
+              ["Counts and shares", "`table(x)`, `prop.table(table(x))`"],
               ["Cross-table", "`table(d$a, d$b)`"],
               ["Group summary", "`tapply(d$y, d$g, mean)`, `aggregate(y ~ g, data = d, FUN = mean)`"],
               ["Correlation", "`cor(x, y)`, `cor(x, y, method = \"spearman\")`"],
@@ -3807,10 +3807,10 @@ ICA.addUnit({
             table:[
               ["Argument", "Does"],
               ["`main`, `xlab`, `ylab`", "Title and axis labels"],
-              ["`col`, `border`", "Fill and outline colors, e.g. `col = \"gray\"`"],
+              ["`col`, `border`", "Fill and outline colors, for example `col = \"gray\"`"],
               ["`breaks`", "Histogram bins: a number (a suggestion) or exact cut points"],
               ["`pch`, `cex`", "Point symbol (19 = solid dot) and size in plot()"],
-              ["`xlim`, `ylim`", "Axis ranges, e.g. `ylim = c(0, 100)`"],
+              ["`xlim`, `ylim`", "Axis ranges, for example `ylim = c(0, 100)`"],
               ["`horiz = TRUE`, `las = 1`", "Horizontal bars; horizontal axis labels"]
             ]
           },
@@ -4749,7 +4749,7 @@ ICA.addUnit({
           why:"Use `levels = c(\"Never\", \"Sometimes\", \"Often\")`. A factor’s levels set the order that tables and charts follow."
         },
         {t:"Sort the rows with order()", why:"Sorting rows doesn’t change the order table() lists categories in."},
-        {t:"Rename them “1 Never”, “2 Sometimes”, “3 Often” in the data", why:"That works as a hack but changes the data; a factor keeps the real labels."},
+        {t:"Rename them “1 Never”, “2 Sometimes”, “3 Often” in the data", why:"That changes the data itself. A factor keeps the real labels and still sets the order."},
         {t:"Use `as.numeric()` on the column", why:"Text that isn’t digits becomes NA."}
       ]
     },

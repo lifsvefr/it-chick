@@ -469,9 +469,9 @@ ICA.addUnit({
       {t:"The designer’s favorite color", b:1, why:"The brief is about the business and its customers, not the designer’s taste."}
     ]},
     {id:"d1u10-l3-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 90"><g class="d-gold" stroke-width="1.5"><rect x="8" y="10" width="74" height="70" rx="6"/><rect x="90" y="10" width="74" height="70" rx="6"/><rect x="172" y="10" width="74" height="70" rx="6"/><rect x="254" y="10" width="74" height="70" rx="6"/></g><g class="d-ink" stroke-width="2.5" stroke-linecap="round"><path d="M45 70 V24 M45 34 L37 28 M45 34 L53 28 M45 46 L37 40 M45 46 L53 40 M45 58 L37 52 M45 58 L53 52"/><path d="M127 70 V24 M127 34 L119 28 M127 34 L135 28 M127 46 L119 40 M127 46 L135 40 M127 58 L119 52 M127 58 L135 52"/><path d="M209 70 V24 M209 34 L201 28 M209 34 L217 28 M209 46 L201 40 M209 46 L217 40 M209 58 L201 52 M209 58 L217 52"/><path d="M291 70 V24 M291 34 L283 28 M291 34 L299 28 M291 46 L283 40 M291 46 L299 40 M291 58 L283 52 M291 58 L299 52"/></g></svg>', alt:"Four rival bakery logos side by side. All four are a brown-gold box with the same stalk of wheat.", q:"Every rival bakery on Hoshi Bakery’s street uses brown and a stalk of wheat. Which direction gives Hoshi the best chance to be recognized?", options:[
-      {t:"Show clearly it’s a bakery, in another color and symbol", ok:true, why:"The name and words still say bakery, while a different color and mark make Hoshi easy to tell apart."},
+      {t:"Show clearly that it is a bakery, but with another color and symbol", ok:true, why:"The name and words still say bakery, while a different color and mark make Hoshi easy to tell apart."},
       {t:"Use brown and wheat too, but bigger and in more detail than the others", why:"A bigger version of the same idea still blends in with the rivals."},
-      {t:"Copy the most successful rival’s logo closely", why:"That confuses customers and can break trademark law (lesson 9)."},
+      {t:"Copy the most successful rival’s logo closely", why:"That confuses customers and can break trademark law (lesson 10)."},
       {t:"Use no logo at all, so it stands out", why:"No logo makes Hoshi harder to recognize, not easier."}
     ]},
     {id:"d1u10-l3-x4", after:3, type:"mcq", q:"Which of these is a logo concept?", options:[
@@ -693,7 +693,7 @@ ICA.addUnit({
         "**Production.** Will the color print well, stitch well, and look similar on screens and paper? Very bright screen colors often look duller in print."
       ]},
       {warn:"Claims such as “red makes people hungry” or “blue builds trust” overstate the evidence ({{color-and-mood|color and mood}}). Use color meanings as one input, and test with real people."},
-      "Some businesses become so closely linked to one color that they protect it. In some countries a single color can even be registered as a trademark for certain goods, under strict conditions. Lesson 9 says more about trademarks."
+      "Some businesses become so closely linked to one color that they protect it. In some countries a single color can even be registered as a trademark for certain goods, under strict conditions. Lesson 10 says more about trademarks."
     ]},
     {h:"Contrast and accessibility", body:[
       "Brand colors appear on menus, websites, signs and forms. People must read them, including people with low vision and [[color-vision-deficiency|color vision deficiency]]. Use the rules from {{wcag-color-contrast|Unit 4}}:",
@@ -702,7 +702,7 @@ ICA.addUnit({
         "Large text needs at least **3 : 1**.",
         "Never use color alone to carry a message; add a word or a shape."
       ]},
-      "WCAG makes one exception: text that is part of a logo or brand name has no contrast requirement. But a logo that is hard to see is still a weak logo. And the brand’s other text, such as the menu and the website, must pass.",
+      "WCAG makes an exception for logos: text that is part of a logo or brand name has no contrast requirement. But a logo that is hard to see is still a weak logo. And the brand’s other text, such as the menu and the website, must pass.",
       {ex:"Deep green #1F4D3A on warm paper #F4EAD5: 8.06 : 1 ✓. Good for body text and headings.\nTerracotta #B5523B on warm paper: 4.15 : 1. ✗ for normal text, ✓ for large text only.\nDarker terracotta #A8432A on warm paper: 5.02 : 1 ✓. Now it works for small text too.\nWarm paper on deep green (reversed): 8.06 : 1 ✓.", label:"Worked example: checking La Ceiba Books’ colors"},
       "A small change in darkness can turn a fail into a pass and still feel like the same color. Save the passing version as the official one."
     ]},
@@ -1123,7 +1123,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l7-x5", after:3, type:"spot", q:"A volunteer describes a poster for Hoshi Bakery. Tap each thing that breaks a typical brand guide.", ask:"breaks the guide", parts:[
       "I used ",
-      {t:"the stacked lockup", flag:false, why:"A planned version, fine for a tall poster."},
+      {t:"the stacked lockup", flag:false, why:"It is a planned version, so it is fine for a tall poster."},
       " in ",
       {t:"the plum from the guide", flag:false, why:"Using the official color is correct."},
       ", and I ",
@@ -1252,8 +1252,8 @@ ICA.addUnit({
     {id:"d1u10-l11-x1", after:0, type:"mcq", q:"Which line in a color section will prevent the most mistakes?", options:[
       {t:"“Marigold #F2C14E: small shapes only, never text on white”", ok:true, why:"It gives a code and a job, and it names the misuse people are likely to make."},
       {t:"“Marigold #F2C14E”", why:"The code says which color, but not how to use it."},
-      {t:"“Our colors are warm and natural”", why:"A feeling, not a rule anyone can check."},
-      {t:"“Use the brand colors in a balanced way”", why:"Too vague: everyone will balance them differently."}
+      {t:"“Our colors are warm and natural”", why:"This is a feeling, not a rule anyone can check."},
+      {t:"“Use the brand colors in a balanced way”", why:"This is too vague: everyone will balance them differently."}
     ]},
     {id:"d1u10-l11-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 110"><g stroke-width="1.5"><rect class="d-panel" x="10" y="10" width="100" height="60" rx="6"/><rect class="d-sage" x="120" y="10" width="100" height="60" rx="6"/><rect class="d-panel" x="230" y="10" width="100" height="60" rx="6"/></g><text x="60" y="45" text-anchor="middle" font-weight="bold">A</text><text x="170" y="45" text-anchor="middle" font-weight="bold">B</text><text x="280" y="45" text-anchor="middle" font-weight="bold">C</text><text x="60" y="92" text-anchor="middle" class="s">1.56 : 1</text><text x="170" y="92" text-anchor="middle" class="s">1.30 : 1</text><text x="280" y="92" text-anchor="middle" class="s">5.57 : 1</text></svg>', alt:"Three color pairs, A, B and C, with contrast ratios 1.56 to 1, 1.30 to 1 and 5.57 to 1.", q:"A guide lists these three color pairs. Which one may be used for small text?", options:[
       {t:"A", why:"1.56 : 1 is far too low for any text."},
@@ -1265,7 +1265,7 @@ ICA.addUnit({
       {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"It gives the name, the weight and a minimum size."},
       {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"It names a fallback."},
       {t:"Use a friendly font for headings", b:1, why:"Hundreds of fonts could be called friendly."},
-      {t:"Keep text a readable size", b:1, why:"No number, so everyone guesses."}
+      {t:"Keep text a readable size", b:1, why:"It gives no number, so everyone guesses."}
     ]},
     {id:"d1u10-l11-x4", after:1, type:"mcq", q:"Why does a brand guide name a fallback font?", options:[
       {t:"So people know what to use when the brand fonts are missing", ok:true, why:"Office programs and emails often lack the brand fonts; a named fallback stops random choices."},
@@ -1275,7 +1275,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l11-x5", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g class="d-panel" stroke-width="1.5"><rect x="6" y="6" width="104" height="90" rx="6"/><rect x="118" y="6" width="104" height="90" rx="6"/><rect x="230" y="6" width="104" height="90" rx="6"/></g><path class="d-sage" d="M36 84 C36 56 54 40 78 36 C78 66 60 84 36 84 Z" stroke-width="2.5"/><g transform="rotate(30 170 60)"><path class="d-sage" d="M148 84 C148 56 166 40 190 36 C190 66 172 84 148 84 Z" stroke-width="2.5"/></g><path class="d-gold" d="M240 70 C240 56 282 42 324 40 C324 56 282 70 240 70 Z" stroke-width="2.5"/><text x="58" y="114" text-anchor="middle" class="s">A</text><text x="170" y="114" text-anchor="middle" class="s">B</text><text x="282" y="114" text-anchor="middle" class="s">C</text></svg>', alt:"Three leaf logos in panels. A has normal proportions and the brand color. B is the same leaf turned at an angle. C is pulled wide and flat and in a different color.", q:"A volunteer’s misuse sheet shows these three panels. Which one should be labeled “✓ Correct”?", options:[
       {t:"A", ok:true, why:"It has normal proportions, no turning and the brand color."},
-      {t:"B", why:"It is turned: a don’t."},
+      {t:"B", why:"It is turned, so it is a don’t."},
       {t:"C", why:"It shows two mistakes at once, stretched and recolored. A good don’t shows only one."}
     ]},
     {id:"d1u10-l11-x6", after:2, type:"mcq", q:"How should don’ts be shown, so nobody copies a wrong version by mistake?", options:[
@@ -1382,7 +1382,7 @@ ICA.addUnit({
       "Compare your post with the system rules: does a stranger know at once that it is the same business as the sign and the bag? If yes, the system works."
     ]},
     {h:"Rebuild the model", body:[
-      {ex:"Start: select the picture and tap 🗑 Delete. Keep the three text blocks and change them. Page and grid → Background → Custom color #FBF6EE (warm white). Sizes are in pixels.\nTop band: a deep teal #1E5B5B Box at X 0, Y 0, Width 1080, Height 432, sent behind everything with ↓ Send backward.\nSubmark: the Leaf symbol, Size 200, white, at X 72, Y 96.\nVein device: eight white Lines, ↔ Across, Width 70, Height 14, at Y 340 and X 340, 420, 500, 580, 660, 740, 820 and 900. Give them Angle 60° and −60° in turn. Make one, then use ⧉ Duplicate in place and type the next X.\nHeading: “Baraka Plants” Enter “is open”, in Zilla Slab 700, Size 100, Line height 1.05, teal, at X 72, Y 480, Width 936. With the line break it is two lines, 210 px tall; without it, the words wrap where the lab decides.\nSubheading: “Plants that stay alive,” Enter “and advice to keep them that way”, in Open Sans 400, Size 44, Line height 1.30, ink #2B2B2B, at X 72, Y 720, Width 936.\nDetails: “Saturday, April 18 · 9 a.m. to 5 p.m.” Enter “12 Market Lane”, in Open Sans 600, Size 34, Line height 1.30, clay #A8432A (5.57 : 1 ✓), at X 72, Y 876, Width 936. It ends at about Y 964.\nNothing within 72 px of the edges, and no red dashed outlines.", label:"Model answer to Your turn 2"}
+      {ex:"Start: select the picture and tap 🗑 Delete. Keep the three text blocks and change them. Under Page and grid, set Background to Custom color #FBF6EE (warm white). Sizes are in pixels.\nTop band: a deep teal #1E5B5B Box at X 0, Y 0, Width 1080, Height 432, sent behind everything with ↓ Send backward.\nSubmark: the Leaf symbol, Size 200, white, at X 72, Y 96.\nVein device: eight white Lines, ↔ Across, Width 70, Height 14, at Y 340 and X 340, 420, 500, 580, 660, 740, 820 and 900. Give them Angle 60° and −60° in turn. Make one, then use ⧉ Duplicate in place and type the next X.\nHeading: “Baraka Plants” Enter “is open”, in Zilla Slab 700, Size 100, Line height 1.05, teal, at X 72, Y 480, Width 936. With the line break it is two lines, 210 px tall; without it, the words wrap where the lab decides.\nSubheading: “Plants that stay alive,” Enter “and advice to keep them that way”, in Open Sans 400, Size 44, Line height 1.30, ink #2B2B2B, at X 72, Y 720, Width 936.\nDetails: “Saturday, April 18 · 9 a.m. to 5 p.m.” Enter “12 Market Lane”, in Open Sans 600, Size 34, Line height 1.30, clay #A8432A (5.57 : 1 ✓), at X 72, Y 876, Width 936. It ends at about Y 964.\nNothing within 72 px of the edges, and no red dashed outlines.", label:"Model answer to Your turn 2"}
     ]},
     {h:"An honest mockup", body:[
       {h:"Your turn 3"},
@@ -1524,7 +1524,7 @@ ICA.addUnit({
       "For each invented case, write **high risk**, **lower risk** or **check carefully**, and give one reason. Use the grid from the likelihood of confusion section.",
       {ol:[
         "A new juice bar in Shirin’s city wants to call itself **Anaar Juice**, with a red pomegranate logo.",
-        "A tire repair shop in the same city is called **Anar Tyres**, with a wheel logo.",
+        "A tire repair shop in the same city is called **Anar Tires**, with a wheel logo.",
         "A bakery in another country, where Hoshi Bakery has no registration and no customers, uses the name **Hoshi**.",
         "A café calls itself **Spokes & Chains Coffee** and uses a bicycle logo, three streets from Spoke & Chain.",
         "A print shop uses a five-pointed star logo next to the name **Polaris Print**."
@@ -1612,8 +1612,8 @@ ICA.addUnit({
     {id:"d1u10-l9-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><g class="d-panel" stroke-width="1.5"><rect x="8" y="8" width="156" height="72" rx="6"/><rect x="176" y="8" width="156" height="72" rx="6"/><rect x="8" y="90" width="156" height="72" rx="6"/><rect x="176" y="90" width="156" height="72" rx="6"/></g><text x="20" y="28" font-weight="bold">A</text><circle class="d-sage" cx="60" cy="52" r="16" stroke-width="2"/><text x="84" y="50" class="s">plant shop</text><text x="84" y="66" class="s">vs plant shop</text><text x="188" y="28" font-weight="bold">B</text><circle class="d-sage" cx="228" cy="52" r="16" stroke-width="2"/><text x="252" y="50" class="s">plant shop</text><text x="252" y="66" class="s">vs tire shop</text><text x="20" y="110" font-weight="bold">C</text><path class="d-gold" d="M46 150 L60 116 L74 150 Z" stroke-width="2"/><text x="84" y="132" class="s">plant shop</text><text x="84" y="148" class="s">vs tire shop</text><text x="188" y="110" font-weight="bold">D</text><rect class="d-lup" x="214" y="118" width="28" height="28" stroke-width="2"/><text x="252" y="132" class="s">plant shop</text><text x="252" y="148" class="s">vs bakery</text></svg>', alt:"Four cases. A: a green leaf circle logo, a plant shop against another plant shop with a very similar logo. B: the same similar logos, a plant shop against a tire shop. C: a triangle logo, a plant shop against a tire shop. D: a square logo, a plant shop against a bakery.", q:"In each case, the first business has a green circle logo, and the second uses the logo shown. Which case has the highest risk of confusion?", options:[
       {t:"A", ok:true, why:"Similar marks and the same kind of business give the highest risk."},
       {t:"B", why:"The marks are similar, but plant shops and tire shops are unrelated."},
-      {t:"C", why:"Different marks and unrelated businesses: low risk."},
-      {t:"D", why:"Different marks and fairly unrelated businesses."}
+      {t:"C", why:"The marks are different and the businesses are unrelated, so the risk is low."},
+      {t:"D", why:"The marks are different, and a plant shop and a bakery are not closely related, so the risk is low."}
     ]},
     {id:"d1u10-l9-x6", after:2, type:"mcq", q:"Your client’s logo is new and not registered anywhere. May you put ® next to it?", options:[
       {t:"No: ® is only for registered marks", ok:true, why:"In many countries false use of ® is an offense. ™ can show a claim without registration."},
@@ -1739,7 +1739,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l10-x4", after:4, type:"spot", q:"A learner describes their final card. Tap the choices that break this unit’s checklist.", ask:"break the checklist", parts:[
       "My card has ",
-      {t:"the horizontal lockup at the top", flag:false, why:"A planned version that suits a wide card."},
+      {t:"the horizontal lockup at the top", flag:false, why:"It is a planned version that suits a wide card."},
       ", ",
       {t:"the phone number in yellow on white", flag:true, why:"Yellow on white is only about 1.8 : 1; text needs 4.5 : 1."},
       ", ",
@@ -1754,7 +1754,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l10-x5", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="22" width="150" height="90" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="22" y="34" width="70" height="8"/><rect class="d-softf" x="22" y="48" width="96" height="5"/><rect class="d-softf" x="22" y="84" width="80" height="5"/><rect class="d-softf" x="22" y="94" width="104" height="5"/><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="22" width="150" height="90" rx="3" stroke-width="1.5"/><rect class="d-inkf" x="220" y="30" width="70" height="8"/><rect class="d-softf" x="234" y="46" width="90" height="5"/><rect class="d-softf" x="182" y="78" width="80" height="5"/><rect class="d-softf" x="200" y="104" width="104" height="5"/></svg>', alt:"Two business cards drawn as bars. In A, every line starts at the same left edge with a margin, in two groups. In B, the lines start at different places, one touches the left edge and one is near the bottom edge.", q:"Which card follows the layout checks from this unit?", options:[
       {t:"A", ok:true, why:"One left edge, clear groups and a margin all around."},
-      {t:"B", why:"Mixed starting points, uneven gaps and text near the edges."}
+      {t:"B", why:"It has mixed starting points, uneven gaps and text near the edges."}
     ]},
     {id:"d1u10-l10-x6", after:2, type:"sort", q:"Rosa’s plan has many parts. Which go in the brief, and which in the brand guide?", buckets:["Brief (before designing)","Brand guide (after designing)"], items:[
       {t:"Who the customers are", b:0, why:"The brief describes the people the design is for."},
@@ -1788,7 +1788,7 @@ ICA.addUnit({
   /* ===================== LESSON 12 (id l12) · Practice: grow it into a system ===================== */
   {id:"d1u10-l12", title:"Practice: grow the identity into a system", minutes:70,
    hook:{q:"Rosa loves her new card. Tomorrow she wants to order 500 cards, a metal sign and 200 bike stickers. What should she do first?", options:["Tape up a real-size print and search for look-alikes","Order everything now, while the design feels fresh","Add ® to the logo so nobody can copy it"], answer:0,
-     reveal:"**Test first.** A paper print taped where the sign will go costs almost nothing; a metal sign that nobody can read from the street costs a lot. A look-alike search takes twenty minutes; a new name after 500 cards takes much longer. And ® is only for registered marks (lesson 10). In this lesson you grow the card into a small system, write its rules, and run the last checks."},
+     reveal:"**Test first.** A paper print taped where the sign will go costs almost nothing; a metal sign that nobody can read from the street costs a lot. A look-alike search is quick and free; changing the name after 500 cards are printed is slow and costly. And ® is only for registered marks (lesson 10). In this lesson you grow the card into a small system, write its rules, and run the last checks."},
    goals:[
      "Apply the Spoke & Chain identity to a second touchpoint, a social post",
      "Write five rules that someone else could follow",
@@ -1810,7 +1810,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Start: delete all four blocks of the repair café post. Page and grid → Background → Custom color #FBF6EE. Sizes in pixels.\nBand: a navy #1F3A5F Box at X 0, Y 0, Width 1080, Height 360.\nSubmark: a yellow #F4B942 Circle at X 72, Y 72, Width 216, Height 216. On it, two navy Pills, Fill: none, Thickness 14, Width 96, Height 54, at X 104, Y 138 and X 160, Y 168.\nHeading: “Free bike” Enter “safety check”, in Jost 600, Size 96, Line height 1.05, navy, at X 72, Y 420, Width 936.\nDetail: “Brakes, tires and lights checked” Enter “in 10 minutes”, in Inter 400, Size 40, Line height 1.30, navy, at X 72, Y 660, Width 936.\nWhen and where: “Every Saturday in May · 10 a.m. to noon” Enter “Spoke & Chain, 18 Harbor Street”, in Inter 600, Size 34, Line height 1.30, navy, at X 72, Y 820, Width 936. It ends at about Y 908.\nNo yellow text: navy on warm white passes easily, and yellow is for shapes only.", label:"Model answer to Your turn 1"},
+      {ex:"Start: delete all four blocks of the repair café post. Under Page and grid, set Background to Custom color #FBF6EE. Sizes are in pixels.\nBand: a navy #1F3A5F Box at X 0, Y 0, Width 1080, Height 360.\nSubmark: a yellow #F4B942 Circle at X 72, Y 72, Width 216, Height 216. On it, two navy Pills, Fill: none, Thickness 14, Width 96, Height 54, at X 104, Y 138 and X 160, Y 168.\nHeading: “Free bike” Enter “safety check”, in Jost 600, Size 96, Line height 1.05, navy, at X 72, Y 420, Width 936.\nDetail: “Brakes, tires and lights checked” Enter “in 10 minutes”, in Inter 400, Size 40, Line height 1.30, navy, at X 72, Y 660, Width 936.\nWhen and where: “Every Saturday in May · 10 a.m. to noon” Enter “Spoke & Chain, 18 Harbor Street”, in Inter 600, Size 34, Line height 1.30, navy, at X 72, Y 820, Width 936. It ends at about Y 908.\nNo yellow text: navy on warm white passes easily, and yellow is for shapes only.", label:"Model answer to Your turn 1"},
       "Put your card and your post side by side. Would a stranger know at once that they come from the same store? If yes, the system works."
     ]},
     {h:"Five rules", body:[
@@ -1865,8 +1865,8 @@ ICA.addUnit({
       {t:"Because social posts are more important than cards", why:"Neither is more important; both must look like one business."}
     ]},
     {id:"d1u10-l12-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="20" y="24" width="120" height="120" stroke-width="2"/><rect class="d-lup" x="20" y="24" width="120" height="40" stroke-width="1.5"/><circle class="d-gold" cx="44" cy="44" r="13" stroke-width="1.5"/><rect class="d-inkf" x="32" y="78" width="80" height="10"/><rect class="d-softf" x="32" y="96" width="90" height="5"/><rect class="d-softf" x="32" y="120" width="70" height="5"/><text x="190" y="18" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="120" height="120" stroke-width="2"/><rect class="d-rose" x="200" y="24" width="120" height="40" stroke-width="1.5"/><path class="d-ink" d="M214 52 L224 34 L234 52 Z" stroke-width="2"/><rect class="d-inkf" x="250" y="78" width="66" height="10"/><rect class="d-softf" x="204" y="100" width="90" height="5"/><rect class="d-softf" x="230" y="138" width="88" height="5"/></svg>', alt:"Two square posts. A has a blue band with a gold circle, like the card’s submark, and the text on one left edge with margins. B has a pink band with a new triangle symbol, text starting in different places and a line of text at the very bottom edge.", q:"Rosa’s card uses navy, a yellow circle submark and one left edge. Which post belongs to the same system?", options:[
-      {t:"A", ok:true, why:"The same band color, the same submark and one left edge with margins."},
-      {t:"B", why:"A new color and a new symbol, and text near the edge: it looks like another business."}
+      {t:"A", ok:true, why:"It has the same band color, the same submark and one left edge with margins."},
+      {t:"B", why:"It has a new color, a new symbol and text near the edge, so it looks like another business."}
     ]},
     {id:"d1u10-l12-x3", after:1, type:"mcq", q:"Rosa’s heading wraps onto a second line in a place she doesn’t like. What is the simplest fix in the Design Lab?", options:[
       {t:"Press Enter where the line should break", ok:true, why:"A line break you choose keeps related words together."},
@@ -1875,11 +1875,11 @@ ICA.addUnit({
       {t:"Add spaces until the words move", why:"Spaces are unreliable and break when anything changes."}
     ]},
     {id:"d1u10-l12-x4", after:4, type:"sort", q:"Sort these rules from Rosa’s nephew’s notes.", buckets:["Clear enough to follow","Too vague"], items:[
-      {t:"Yellow #F4B942 is for shapes only, never text on white", b:0, why:"A code, a job and a clear don’t."},
+      {t:"Yellow #F4B942 is for shapes only, never text on white", b:0, why:"It gives a code, a job and a clear don’t."},
       {t:"Keep the height of the chain link empty around the logo", b:0, why:"Measured with a part of the logo, so it works at any size."},
-      {t:"Stacked lockup for posts, submark for stickers", b:0, why:"Names the version and the place."},
+      {t:"Stacked lockup for posts, submark for stickers", b:0, why:"It names the version and the place."},
       {t:"Use the colors nicely", b:1, why:"Everyone will read “nicely” differently."},
-      {t:"Leave some room around the logo", b:1, why:"How much is “some”?"}
+      {t:"Leave some room around the logo", b:1, why:"It doesn’t say how much room, so everyone will guess."}
     ]},
     {id:"d1u10-l12-x5", after:5, type:"mcq", q:"What is the cheapest way to check that Spoke & Chain’s sign will be readable from the street?", options:[
       {t:"Tape a real-size paper print above the door and look from the street", ok:true, why:"One sheet of paper shows distance problems before the sign is made."},
@@ -1945,9 +1945,9 @@ ICA.addUnit({
    ]},
    {id:"d1u10-cp07", lesson:"d1u10-l7", level:2, q:"Which rule from a brand guide is clear enough for a printer to follow?", options:[
      {t:"Keep space equal to the symbol’s width on all sides", ok:true, why:"It is exact and works at any size."},
-     {t:"Give the logo some breathing room around it when you can", why:"Too vague; every printer will guess differently."},
+     {t:"Give the logo some breathing room around it when you can", why:"This is too vague: every printer will guess differently."},
      {t:"Use our colors in a nice way", why:"It is vague and gives no codes."},
-     {t:"Make the logo look good", why:"Not a rule anyone can check."}
+     {t:"Make the logo look good", why:"This is not a rule anyone can check."}
    ]},
    {id:"d1u10-cp08", lesson:"d1u10-l8", level:2, q:"A designer’s mockup shows a logo on a white bag, but the client will use brown paper bags. What should the designer do?", options:[
      {t:"Mock it up on brown paper and test a print", ok:true, why:"Colors change on brown paper; an honest mockup shows that."},
@@ -2377,7 +2377,7 @@ ICA.addUnit({
      {t:"Thumbnails don’t work for cafés", why:"They work for any business."}
    ]},
    {id:"d1u10-q18", lesson:"d1u10-l3", level:2, q:"Which is the best way to choose which thumbnails to develop?", options:[
-     {t:"Test them against the brief and at a small size", ok:true, why:"Attributes, difference from rivals, small size, a sayable concept and fit with the name."},
+     {t:"Test them against the brief and at a small size", ok:true, why:"Check the brand attributes, the difference from rivals, the small size, a concept you can say in one sentence, and the fit with the name."},
      {t:"Choose the ones you personally like most", why:"Taste is not a test; the brief is."},
      {t:"Choose the ones with the most detail", why:"Detail often fails at small sizes."},
      {t:"Let a coin decide between the ten most colorful sketches", why:"A random choice ignores the brief."}
@@ -2446,7 +2446,7 @@ ICA.addUnit({
    ]},
    {id:"d1u10-q29", lesson:"d1u10-l5", level:1, q:"A café’s wordmark is pale gold on cream, about 2 : 1. Its menu uses the same pale gold for the prices. Which text does WCAG’s contrast rule apply to?", options:[
      {t:"The prices", ok:true, why:"Text in a logo is an exception, but menu text is not. The prices need 4.5 : 1."},
-     {t:"The wordmark, because it is the most visible text", why:"Logo text is the one exception in WCAG’s contrast rule."},
+     {t:"The wordmark, because it is the most visible text", why:"Logo text is an exception in WCAG’s contrast rule."},
      {t:"Both the wordmark and the prices", why:"Text that is part of a logo has no contrast requirement."},
      {t:"Neither, because both use the brand color", why:"Brand colors are not exempt; only text inside a logo is."}
    ]},
@@ -2693,8 +2693,8 @@ ICA.addUnit({
    ]},
    {id:"d1u10-q69", lesson:"d1u10-l12", level:2, q:"Which of Rosa’s rules could a volunteer follow without asking?", options:[
      {t:"“Yellow #F4B942 for shapes only, never text on white”", ok:true, why:"It names the color, its job and the misuse to avoid."},
-     {t:"“Use yellow sometimes”", why:"When is sometimes?"},
-     {t:"“Make the posts look nice”", why:"Not a rule anyone can check."},
+     {t:"“Use yellow sometimes”", why:"It doesn’t say when, so everyone will guess."},
+     {t:"“Make the posts look nice”", why:"This is not a rule anyone can check."},
      {t:"“Follow the brand”", why:"It doesn’t say what the brand rules are."}
    ]},
    {id:"d1u10-q70", lesson:"d1u10-l12", level:2, q:"Rosa’s post heading breaks after “Free bike safety” and leaves “check” alone on the second line. What should she do?", options:[

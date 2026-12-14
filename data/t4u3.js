@@ -60,7 +60,7 @@ ICA.addUnit({
     ]},
     {h:"Inside each section", body:[
       "**The Introduction** reviews earlier research and argues that something is missing. Its last paragraph usually states the aim, research question or hypothesis. If you remember one sentence from an introduction, make it that one.",
-      "**The [[methods-section|Methods]]** section is the recipe. It should let another researcher repeat the study. Look for these things. Who was studied (the [[sample]]) and how they were chosen. The design, for example a survey, an [[experiment]], interviews or an analysis of existing records. What was measured and with which instruments. How the data were analyzed. Lessons 3 and 6 show what to look for here.",
+      "**The [[methods-section|Methods]]** section is the recipe. It should let another researcher repeat the study. Look for four things: who was studied (the [[sample]]) and how they were chosen; the design, for example a survey, an [[experiment]], interviews or an analysis of existing records; what was measured, and with which instruments; and how the data were analyzed. Lessons 3 and 6 show what to look for here.",
       "**The [[results-section|Results]]** section reports what was found, ideally without interpretation. Figures and tables carry much of the weight; the text points to them. Lessons 2 and 5 show how to read them.",
       "**The [[discussion-section|Discussion]]** interprets. It usually opens by restating the main finding, compares it with other studies, admits the [[study-limitations|limitations]] and ends with implications and ideas for future research. This is where authors are most tempted to stretch, so compare its claims with the Results."
     ]},
@@ -120,7 +120,7 @@ ICA.addUnit({
       " · ",
       {t:"Department of Public Health, a university in Lagos", flag:false, why:"A university affiliation tells you where the authors work; on its own it says nothing about a financial stake."},
       " · ",
-      {t:"Received 3 March 2025; accepted 9 September 2025", flag:false, why:"These dates describe the review process, not money."},
+      {t:"Received March 3, 2025; accepted September 9, 2025", flag:false, why:"These dates describe the review process, not money."},
       " · ",
       {t:"Funding: this study was funded by the maker of the step-counting watch used in the trial.", flag:true, why:"The funder sells the device being tested, so it could gain from a positive result. That doesn’t make the study wrong, but note it."},
       " · ",
@@ -135,7 +135,7 @@ ICA.addUnit({
       {t:"If you’ve read the abstract, you can safely cite the paper’s findings", why:"An abstract leaves out the detail you need to judge the evidence (sample, measures, uncertainty). Read at least the Methods and Results before relying on a finding."},
       {t:"Every scholarly article has an abstract", why:"Many humanities articles, book chapters and older papers have none."}
     ]},
-    {id:"t4u3-l1-x7", type:"explain", q:"Why is the abstract the best place to decide whether to read a paper, but the worst place to stop?", size:"2–4 sentences", hint:"Who writes the abstract, and what does it leave out?", model:"The abstract is a short summary of the question, method, findings and conclusion, so in a minute it tells you whether the paper is relevant. But it’s the authors’ own summary, written to persuade busy readers, so it can sound more certain or positive than the full results support. It also leaves out the detail you need to judge the evidence, such as who was studied and how. The Methods and Results tell you whether to believe the claim.", points:["Says the abstract is quick and good for judging relevance", "Notes that the authors wrote it and it can overstate the results", "Says it leaves out detail needed to judge the evidence", "Points to the Methods and Results for checking"]}
+    {id:"t4u3-l1-x7", type:"explain", q:"Why is the abstract the best place to decide whether to read a paper, but the worst place to stop?", size:"2–4 sentences", hint:"Who writes the abstract, and what does it leave out?", model:"The abstract is a short summary of the question, method, findings and conclusion, so it quickly tells you whether the paper is relevant. But it’s the authors’ own summary, written to persuade busy readers, so it can sound more certain or positive than the full results support. It also leaves out the detail you need to judge the evidence, such as who was studied and how. The Methods and Results tell you whether to believe the claim.", points:["Says the abstract is quick and good for judging relevance", "Notes that the authors wrote it and it can overstate the results", "Says it leaves out detail needed to judge the evidence", "Points to the Methods and Results for checking"]}
    ],
    apply:{intro:"Find a real paper and take it apart. Everything here is free: you don’t need a university login (with one, you can open many more papers through your library).", tasks:[
      {t:"Find an open access research article on a topic you care about and label its parts.", how:["Search a free source of open access papers. Options are the Directory of Open Access Journals (doaj.org), PubMed Central (for health and life sciences) or a journal you know is open access.","Pick an article that reports a new study (look for Methods and Results headings).","For each IMRaD section, write one sentence saying what it tells you. Copy the aim (end of the Introduction) word for word, with its page or paragraph."], write:"Title and DOI, then one sentence each for Introduction (with the exact aim), Methods, Results and Discussion…"},
@@ -165,7 +165,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 360"><defs><marker id="t4u3a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="20" y="10" width="300" height="78" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Pass 1 · 5–10 minutes</text><text class="s" x="170" y="54" text-anchor="middle">title, abstract, introduction, headings,</text><text class="s" x="170" y="72" text-anchor="middle">conclusion, glance at references</text><path class="d-ink" d="M170 88 V108" stroke-width="2" marker-end="url(#t4u3a2)"/><text class="s" x="182" y="104">relevant? if not, stop</text><rect class="d-gold" x="35" y="112" width="270" height="78" rx="8" stroke-width="2"/><text x="170" y="136" text-anchor="middle">Pass 2 · up to an hour</text><text class="s" x="170" y="156" text-anchor="middle">read with care; study figures and</text><text class="s" x="170" y="174" text-anchor="middle">tables; skip proofs and fine detail</text><path class="d-ink" d="M170 190 V210" stroke-width="2" marker-end="url(#t4u3a2)"/><text class="s" x="182" y="206">must you master it?</text><rect class="d-rose" x="50" y="214" width="240" height="78" rx="8" stroke-width="2"/><text x="170" y="238" text-anchor="middle">Pass 3 · hours</text><text class="s" x="170" y="258" text-anchor="middle">rebuild the work in your head;</text><text class="s" x="170" y="276" text-anchor="middle">question every assumption</text><text class="s" x="170" y="318" text-anchor="middle">Most papers stop after pass 1 or 2.</text><text class="s" x="170" y="338" text-anchor="middle">Timings from Keshav (2007).</text></svg>', alt:"Three stacked boxes. Pass 1 takes 5 to 10 minutes: title, abstract, introduction, headings, conclusion and a glance at the references; if the paper isn’t relevant, stop. Pass 2 takes up to an hour: read carefully and study the figures and tables. Pass 3 takes hours and is only for papers you must master.", cap:"Each pass is a decision point. Keshav’s timings are a rough guide; beginners usually need longer."},
       {list:[
         "**Pass 1.** Read the title, abstract and introduction, the section headings and the conclusion. Glance at the references. Keshav says you should then be able to answer five questions, his ‘five Cs’: **Category** (what kind of paper is it?), **Context** (which other work and theories does it build on?), **Correctness** (do the assumptions look valid?), **Contributions** (what’s new?) and **Clarity** (is it well written?).",
-        "**Pass 2 (up to an hour).** Read the paper with care but skip fine detail such as proofs. Look closely at figures and tables, and mark references you want to follow up. Afterwards you should be able to summarize the main thrust, with supporting evidence, to someone else.",
+        "**Pass 2 (up to an hour).** Read the paper with care but skip fine detail such as proofs. Look closely at figures and tables, and mark references you want to follow up. Afterwards you should be able to summarize the main point, with supporting evidence, to someone else.",
         "**Pass 3 (several hours for a beginner).** Try to rebuild the work in your head: if you had the same question, how would you have done it? Where does your version differ? This exposes hidden assumptions and weak spots."
       ]},
       {tip:"Keshav wrote for computer science. The same idea works in any field, but the speeds won’t: a dense economics paper or a paper in your second language can take several times longer. That’s normal, not a failing."}
@@ -181,7 +181,7 @@ ICA.addUnit({
         "Results in full, checking each claim against its table or figure."
       ]},
       "For a humanities article, the order is gentler. Read the introduction to find the thesis. Skim the headings and the conclusion to see the shape of the argument. Then read it all in order. The argument builds, so jumping around loses the thread.",
-      {tip:"Stuck on jargon? Read a recent review article on the topic first, or the paper’s own introduction, which often defines terms. Keep a personal glossary as you go. If you read in a second language, translation tools can help you understand. But check how key technical terms are translated. A word that is ‘significant’ in statistics means more than ‘important’."}
+      {tip:"Stuck on jargon? Read a recent review article on the topic first, or the paper’s own introduction, which often defines terms. Keep a personal glossary as you go. If you read in a second language, translation tools can help you understand. But check how key technical terms are translated. For example, ‘significant’ has a technical meaning in statistics (Lesson 4); it doesn’t just mean ‘important’."}
     ]},
     {h:"Reading figures and tables", body:[
       "Figures and tables are the evidence. Read them before the authors tell you what they mean.",
@@ -219,7 +219,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t4u3-l2-x1", type:"mcq", q:"Kenji has found 40 papers that might be relevant to a report due next week. What’s the most sensible plan?", options:[
-      {t:"Give each a quick first pass, then read the most relevant few in depth", ok:true, why:"A first pass covers the title, abstract, headings and conclusion. A first pass is designed for exactly this: deciding which papers deserve more time."},
+      {t:"Give each a quick first pass, then read the most relevant few in depth", ok:true, why:"A first pass covers the title, abstract, headings and conclusion. It is designed for exactly this: deciding which papers deserve more time."},
       {t:"Read all 40 in full, in the order he found them", why:"That spends the same effort on irrelevant papers as on key ones, and he’ll run out of time before reaching the best."},
       {t:"Read only the abstracts, then cite the ones that agree with his own view", why:"Abstracts alone can’t show whether a finding is trustworthy, and choosing only agreeing papers is [[confirmation-bias|confirmation bias]]."},
       {t:"Ask an AI tool to summarize all 40 and cite the summaries", why:"Summaries can help you sort papers, but they can be wrong, and you can only cite what you’ve checked in the paper itself (Lesson 6)."}
@@ -256,13 +256,13 @@ ICA.addUnit({
     {id:"t4u3-l2-x6", type:"spot", q:"Here is a literature note an invented student wrote. Which parts will cause problems later?", ask:"will cause problems", parts:[
       {t:"Source: Ito & Mensah (2024), DOI 10.5555/sleep.2024", flag:false, why:"A full source with a DOI: exactly right."},
       " · ",
-      {t:"Teens who used phones after 10 pm slept less.", flag:false, why:"A fair paraphrase of a finding. Ideally with a page number, but the meaning is clear."},
+      {t:"Teens who used phones after 10 pm slept less.", flag:false, why:"A fair paraphrase of a finding. A page number would make it better, but the meaning is clear."},
       " · ",
       {t:"Sleep fell by 40.", flag:true, why:"40 what? Minutes a night? Percent? A number without its unit and page is useless later."},
       " · ",
       {t:"Phones are the main cause of teen sleep problems", flag:true, why:"Written without quotation marks or a label, it’s unclear whether the authors said this or the student thinks it. It also makes a causal claim a survey may not support."},
       " · ",
-      {t:"“Late-night use was associated with shorter sleep” (p. 7)", flag:false, why:"An exact quote with a page number: future-proof."},
+      {t:"“Late-night use was associated with shorter sleep” (p. 7)", flag:false, why:"An exact quote with a page number, so it will still be useful later."},
       " · ",
       {t:"ME: survey only, so association, not proof of cause.", flag:false, why:"Clearly labeled as the student’s own thinking, and a good critical point."}
     ]},
@@ -310,12 +310,12 @@ ICA.addUnit({
         "**Standardized:** converted to a common scale so different studies can be compared. A common one is **Cohen’s d**. It is the difference between two averages divided by the **[[standard-deviation|standard deviation]]** (the typical spread of individual scores around their average). Others include the **correlation coefficient r** (from −1 to +1, where 0 means no linear relationship) and **ratios** such as risk ratios or odds ratios (where 1 means no difference)."
       ]},
       {ex:"Invented study A: 240 students were randomly assigned to use a reading app or not for a term. App users averaged 64 on a 100-point reading test; the others averaged 60. The raw effect is 4 points. Scores in each group spread with a standard deviation of about 12 points, so d ≈ 4 ÷ 12 ≈ 0.33.", label:"Worked example (invented)"},
-      "Jacob Cohen suggested d = 0.2, 0.5 and 0.8 as rough markers of ‘small’, ‘medium’ and ‘large’. They are ballpark labels, not rules: as Sullivan and Feinn (2012) put it, they should be informed by context. A ‘small’ effect on deaths can matter enormously; a ‘large’ effect on a trivial outcome may not."
+      "Jacob Cohen suggested d = 0.2, 0.5 and 0.8 as rough markers of ‘small’, ‘medium’ and ‘large’. They are rough labels, not rules: as Sullivan and Feinn (2012) put it, they should be informed by context. A ‘small’ effect on deaths can matter enormously; a ‘large’ effect on a trivial outcome may not."
     ]},
     {h:"Absolute and relative differences", body:[
       "Differences in risk can be reported in two ways, and both can be true at once.",
       {ex:"Invented trial: 4 in every 100 people given a placebo had a fall in a year, compared with 3 in every 100 given a balance program.\n\nAbsolute difference: 4% − 3% = 1 percentage point (1 fewer fall per 100 people).\nRelative difference: 1 ÷ 4 = 0.25, so the risk is 25% lower.", label:"Worked example (invented)"},
-      "“Cuts falls by 25%” and “one fewer fall per 100 people” describe the same result. The relative figure sounds more impressive, which is why headlines and press releases prefer it. The [[absolute-risk|absolute]] figure tells you how much difference it makes in practice, and it depends on how common the outcome was to begin with. Note the [[percentage-point|percentage point]]: going from 4% to 3% is a drop of 1 percentage point but 25 percent.",
+      "“Cuts falls by 25%” and “one fewer fall per 100 people” describe the same result. The relative figure sounds more impressive, which is why headlines and press releases prefer it. The [[absolute-risk|absolute]] figure tells you how much difference it makes in practice, and it depends on how common the outcome was to begin with. Note the [[percentage-point|percentage point]]: going from 4% to 3% is a drop of 1 percentage point, but a drop of 25 percent in relative terms.",
       {tip:"When a paper or a news story gives only a relative change, look in the results tables for the actual numbers in each group. Then work out the absolute difference yourself."}
     ]},
     {h:"Uncertainty and confidence intervals", body:[
@@ -408,10 +408,10 @@ ICA.addUnit({
       {tip:"In tables, asterisks often mark significance levels (for example, one asterisk for p < 0.05 and two for p < 0.01). The table footnote says which. Exact p-values with effect sizes and confidence intervals are more informative than stars."}
     ]},
     {h:"What the ASA said in 2016", body:[
-      "Many people were worried about widespread misuse of p-values. So the American Statistical Association published a formal statement (Wasserstein and Lazar, *The American Statistician*, 2016). It sets out six principles. They are quoted here with a plain-words gloss.",
+      "Many people were worried about widespread misuse of p-values. So the American Statistical Association published a formal statement (Wasserstein and Lazar, *The American Statistician*, 2016). It sets out six principles. They are quoted here, each with a plain-words explanation.",
       {ol:[
-        "“P-values can indicate how incompatible the data are with a specified statistical model.” *The smaller p, the worse the data fit the null model, assuming the other assumptions hold.*",
-        "“P-values do not measure the probability that the studied hypothesis is true, or the probability that the data were produced by random chance alone.” *Not the chance the null is true; not the chance it’s a fluke.*",
+        "“P-values can indicate how incompatible the data are with a specified statistical model.” *The smaller p is, the worse the data fit the null model, if the model’s other assumptions hold.*",
+        "“P-values do not measure the probability that the studied hypothesis is true, or the probability that the data were produced by random chance alone.” *A p-value is not the chance that the null is true, and not the chance that the result is a fluke.*",
         "“Scientific conclusions and business or policy decisions should not be based only on whether a p-value passes a specific threshold.” *Don’t let 0.05 make the decision for you.*",
         "“Proper inference requires full reporting and transparency.” *If researchers ran many tests and reported only the significant ones, the p-values mislead.*",
         "“A p-value, or statistical significance, does not measure the size of an effect or the importance of a result.” *Look at the effect size and its interval.*",
@@ -483,7 +483,7 @@ ICA.addUnit({
       {t:"Check whether the outcome was pre-specified and how many tests were run", why:"Then context that changes how much the p-value can be trusted."},
       {t:"Compare with other studies before drawing a conclusion", why:"Finally, place it among other evidence."}
     ]},
-    {id:"t4u3-l4-x7", type:"explain", q:"A news report says: “The new exercise programme had no effect on blood pressure (p = 0.3, not statistically significant).” Explain why that conclusion doesn’t follow.", size:"3–4 sentences", hint:"What could a non-significant result come from, and where should you look instead?", model:"A p-value above 0.05 means the data aren’t surprising if there were no effect; it doesn’t show that there is no effect. A small or noisy study can easily miss a real effect. To judge, look at the effect size and its confidence interval: if the interval includes zero but also includes worthwhile drops in blood pressure, the result is inconclusive. “Not significant” means “not shown”, not “shown not to exist”, unless the interval is narrow around zero.", points:["Says a non-significant p doesn’t prove there is no effect", "Mentions that a small or noisy study can miss a real effect", "Says to check the effect size and confidence interval", "Puts it as “not shown” rather than “shown not to exist”"]}
+    {id:"t4u3-l4-x7", type:"explain", q:"A news report says: “The new exercise program had no effect on blood pressure (p = 0.3, not statistically significant).” Explain why that conclusion doesn’t follow.", size:"3–4 sentences", hint:"What could a non-significant result come from, and where should you look instead?", model:"A p-value above 0.05 means the data aren’t surprising if there were no effect; it doesn’t show that there is no effect. A small or noisy study can easily miss a real effect. To judge, look at the effect size and its confidence interval: if the interval includes zero but also includes worthwhile drops in blood pressure, the result is inconclusive. “Not significant” means “not shown”, not “shown not to exist”, unless the interval is narrow around zero.", points:["Says a non-significant p doesn’t prove there is no effect", "Mentions that a small or noisy study can miss a real effect", "Says to check the effect size and confidence interval", "Puts it as “not shown” rather than “shown not to exist”"]}
    ],
    apply:{intro:"Practice on real reporting. Use the paper from Lesson 3 or another quantitative open access article.", tasks:[
      {t:"Rewrite a results sentence the careful way.", how:["Find a sentence in the Results or Abstract that reports a p-value.","Rewrite it in plain words with three parts: the size of the effect (with units), its confidence interval, and the exact p-value.","If the paper gives only a p-value or stars, note what’s missing."], write:"The original sentence, your rewrite, and anything missing…"},
@@ -511,7 +511,7 @@ ICA.addUnit({
         "**The outcome and its units:** minutes, points, a percentage, yes or no. In model tables the outcome is usually named in the title or at the top of each column.",
         "**The columns:** groups (owners and non-owners) or models (Model 1, Model 2).",
         "**N (or n):** how many people or cases each column rests on.",
-        "**The notes:** what brackets contain, what stars mean, what was adjusted for, and abbreviations."
+        "**The notes:** what parentheses contain, what stars mean, what was adjusted for, and abbreviations."
       ]},
       {tip:"Notes are where authors put the things that change the meaning: “standard errors in parentheses”, “adjusted for age and sex”, “weighted”. Skipping them is the most common way to misread a table."}
     ]},
@@ -543,15 +543,15 @@ ICA.addUnit({
         ["Total","422 (49.6%)","428 (50.4%)","850"]
       ]},
       "These are **row percentages**: each row adds to 100%, so they compare owners with non-owners, 60% against 44%, a gap of 16 [[percentage-point|percentage points]]. **Column percentages** would answer a different question: of the 422 people who walk 30 minutes or more, 180 (42.7%) own a dog. That mostly reflects how many owners are in the sample.",
-      "So for any cross-tab, ask whether the percentages add to 100% across rows, down columns or over the whole table. Research Skills Unit 8 shows how to build cross-tabs from your own survey ({{crosstabs}}). Data Literacy Unit 7, Lesson 4 shows how a chi-square test checks whether a pattern like this could be chance ({{chi-square-tests}})."
+      "So for any cross-tab, ask whether the percentages add to 100% across rows, down columns or over the whole table. Research Skills Unit 8 shows how to build cross-tabs from your own survey ({{crosstabs}}). Data Literacy Unit 7, Lesson 8 shows how a chi-square test checks whether a pattern like this could be chance ({{chi-square-tests}})."
     ]},
     {h:"Regression tables: one row per variable", body:[
-      "A regression model estimates how an outcome changes with several variables at once. Data Literacy Unit 7, Lesson 4 fits a line with one variable ({{linear-regression}}). Papers usually include several variables. Here is an invented table from the same study, with numbered parts:",
-      {fig:'<svg viewBox="0 0 340 440"><circle class="d-gold" cx="18" cy="14" r="9" stroke-width="1.5"/><text class="s" x="18" y="18" text-anchor="middle">1</text><text x="36" y="18">Table 2. Minutes walked a day</text><text class="s" x="36" y="36">Linear regression, adults 65+</text><text x="200" y="62" text-anchor="middle">Model 1</text><text x="280" y="62" text-anchor="middle">Model 2</text><line class="d-ink" x1="10" y1="72" x2="330" y2="72" stroke-width="1.5"/><text x="36" y="92">Owns a dog</text><text x="200" y="92" text-anchor="middle">18.0***</text><text class="s" x="200" y="107" text-anchor="middle">(3.0)</text><text x="280" y="92" text-anchor="middle">12.0***</text><text class="s" x="280" y="107" text-anchor="middle">(3.2)</text><circle class="d-gold" cx="322" cy="88" r="9" stroke-width="1.5"/><text class="s" x="322" y="92" text-anchor="middle">2</text><circle class="d-gold" cx="240" cy="103" r="9" stroke-width="1.5"/><text class="s" x="240" y="107" text-anchor="middle">3</text><text x="36" y="130">Age (years)</text><text x="200" y="130" text-anchor="middle">–</text><text x="280" y="130" text-anchor="middle">−0.9***</text><text class="s" x="280" y="145" text-anchor="middle">(0.2)</text><text x="36" y="168">Woman</text><text x="200" y="168" text-anchor="middle">–</text><text x="280" y="168" text-anchor="middle">2.0</text><text class="s" x="280" y="183" text-anchor="middle">(2.9)</text><circle class="d-gold" cx="18" cy="202" r="9" stroke-width="1.5"/><text class="s" x="18" y="206" text-anchor="middle">5</text><text x="36" y="206">Health (ref. = good)</text><text x="48" y="228">Fair</text><text x="200" y="228" text-anchor="middle">–</text><text x="280" y="228" text-anchor="middle">−8.0*</text><text class="s" x="280" y="243" text-anchor="middle">(3.4)</text><text x="48" y="266">Poor</text><text x="200" y="266" text-anchor="middle">–</text><text x="280" y="266" text-anchor="middle">−21.0***</text><text class="s" x="280" y="281" text-anchor="middle">(4.6)</text><circle class="d-gold" cx="322" cy="262" r="9" stroke-width="1.5"/><text class="s" x="322" y="266" text-anchor="middle">4</text><text x="36" y="304">Constant</text><text x="200" y="304" text-anchor="middle">41.0***</text><text class="s" x="200" y="319" text-anchor="middle">(1.8)</text><text x="280" y="304" text-anchor="middle">113.0***</text><text class="s" x="280" y="319" text-anchor="middle">(17.7)</text><line class="d-ink" x1="10" y1="330" x2="330" y2="330" stroke-width="1"/><circle class="d-gold" cx="18" cy="356" r="9" stroke-width="1.5"/><text class="s" x="18" y="360" text-anchor="middle">6</text><text x="36" y="350">N</text><text x="200" y="350" text-anchor="middle">850</text><text x="280" y="350" text-anchor="middle">812</text><text x="36" y="372">R²</text><text x="200" y="372" text-anchor="middle">0.04</text><text x="280" y="372" text-anchor="middle">0.09</text><line class="d-ink" x1="10" y1="382" x2="330" y2="382" stroke-width="1.5"/><text class="s" x="10" y="400">Standard errors in brackets. Invented data.</text><text class="s" x="10" y="418">* p &lt; 0.05</text><text class="s" x="112" y="418">** p &lt; 0.01</text><text class="s" x="214" y="418">*** p &lt; 0.001</text></svg>', alt:"An invented regression table titled Table 2, minutes walked a day, linear regression, adults 65 and over, with two columns, Model 1 and Model 2, and numbered markers. Owns a dog: Model 1, 18.0 with three stars, standard error 3.0; Model 2, 12.0 with three stars, standard error 3.2 (marker 2 on the coefficient, marker 3 on the standard error). Age in years: Model 2 only, minus 0.9 with three stars, standard error 0.2. Woman: Model 2 only, 2.0, standard error 2.9, no stars. Health, reference category good (marker 5): fair, minus 8.0 with one star, standard error 3.4; poor, minus 21.0 with three stars, standard error 4.6 (marker 4 on the stars). Constant: 41.0 in Model 1, 113.0 in Model 2. N: 850 and 812; R squared: 0.04 and 0.09 (marker 6). Notes: standard errors in brackets; one star p less than 0.05, two stars p less than 0.01, three stars p less than 0.001. Marker 1 is on the title.", cap:"An invented regression table. Model 1 is unadjusted; Model 2 adjusts for age, sex and health."},
+      "A regression model estimates how an outcome changes with several variables at once. Data Literacy Unit 7, Lesson 9 fits a line with one variable ({{linear-regression}}). Papers usually include several variables. Here is an invented table from the same study, with numbered parts:",
+      {fig:'<svg viewBox="0 0 340 440"><circle class="d-gold" cx="18" cy="14" r="9" stroke-width="1.5"/><text class="s" x="18" y="18" text-anchor="middle">1</text><text x="36" y="18">Table 2. Minutes walked a day</text><text class="s" x="36" y="36">Linear regression, adults 65+</text><text x="200" y="62" text-anchor="middle">Model 1</text><text x="280" y="62" text-anchor="middle">Model 2</text><line class="d-ink" x1="10" y1="72" x2="330" y2="72" stroke-width="1.5"/><text x="36" y="92">Owns a dog</text><text x="200" y="92" text-anchor="middle">18.0***</text><text class="s" x="200" y="107" text-anchor="middle">(3.0)</text><text x="280" y="92" text-anchor="middle">12.0***</text><text class="s" x="280" y="107" text-anchor="middle">(3.2)</text><circle class="d-gold" cx="322" cy="88" r="9" stroke-width="1.5"/><text class="s" x="322" y="92" text-anchor="middle">2</text><circle class="d-gold" cx="240" cy="103" r="9" stroke-width="1.5"/><text class="s" x="240" y="107" text-anchor="middle">3</text><text x="36" y="130">Age (years)</text><text x="200" y="130" text-anchor="middle">–</text><text x="280" y="130" text-anchor="middle">−0.9***</text><text class="s" x="280" y="145" text-anchor="middle">(0.2)</text><text x="36" y="168">Woman</text><text x="200" y="168" text-anchor="middle">–</text><text x="280" y="168" text-anchor="middle">2.0</text><text class="s" x="280" y="183" text-anchor="middle">(2.9)</text><circle class="d-gold" cx="18" cy="202" r="9" stroke-width="1.5"/><text class="s" x="18" y="206" text-anchor="middle">5</text><text x="36" y="206">Health (ref. = good)</text><text x="48" y="228">Fair</text><text x="200" y="228" text-anchor="middle">–</text><text x="280" y="228" text-anchor="middle">−8.0*</text><text class="s" x="280" y="243" text-anchor="middle">(3.4)</text><text x="48" y="266">Poor</text><text x="200" y="266" text-anchor="middle">–</text><text x="280" y="266" text-anchor="middle">−21.0***</text><text class="s" x="280" y="281" text-anchor="middle">(4.6)</text><circle class="d-gold" cx="322" cy="262" r="9" stroke-width="1.5"/><text class="s" x="322" y="266" text-anchor="middle">4</text><text x="36" y="304">Constant</text><text x="200" y="304" text-anchor="middle">41.0***</text><text class="s" x="200" y="319" text-anchor="middle">(1.8)</text><text x="280" y="304" text-anchor="middle">113.0***</text><text class="s" x="280" y="319" text-anchor="middle">(17.7)</text><line class="d-ink" x1="10" y1="330" x2="330" y2="330" stroke-width="1"/><circle class="d-gold" cx="18" cy="356" r="9" stroke-width="1.5"/><text class="s" x="18" y="360" text-anchor="middle">6</text><text x="36" y="350">N</text><text x="200" y="350" text-anchor="middle">850</text><text x="280" y="350" text-anchor="middle">812</text><text x="36" y="372">R²</text><text x="200" y="372" text-anchor="middle">0.04</text><text x="280" y="372" text-anchor="middle">0.09</text><line class="d-ink" x1="10" y1="382" x2="330" y2="382" stroke-width="1.5"/><text class="s" x="10" y="400">Standard errors in parentheses. Invented data.</text><text class="s" x="10" y="418">* p &lt; 0.05</text><text class="s" x="112" y="418">** p &lt; 0.01</text><text class="s" x="214" y="418">*** p &lt; 0.001</text></svg>', alt:"An invented regression table titled Table 2, minutes walked a day, linear regression, adults 65 and over, with two columns, Model 1 and Model 2, and numbered markers. Owns a dog: Model 1, 18.0 with three stars, standard error 3.0; Model 2, 12.0 with three stars, standard error 3.2 (marker 2 on the coefficient, marker 3 on the standard error). Age in years: Model 2 only, minus 0.9 with three stars, standard error 0.2. Woman: Model 2 only, 2.0, standard error 2.9, no stars. Health, reference category good (marker 5): fair, minus 8.0 with one star, standard error 3.4; poor, minus 21.0 with three stars, standard error 4.6 (marker 4 on the stars). Constant: 41.0 in Model 1, 113.0 in Model 2. N: 850 and 812; R squared: 0.04 and 0.09 (marker 6). Notes: standard errors in parentheses; one star p less than 0.05, two stars p less than 0.01, three stars p less than 0.001. Marker 1 is on the title.", cap:"An invented regression table. Model 1 is unadjusted; Model 2 adjusts for age, sex and health."},
       {list:[
         "**① Outcome:** minutes walked a day. Every coefficient is in those units.",
         "**② [[regression-coefficient|Coefficient]]:** in Model 2, dog owners walked about **12 minutes a day more** than non-owners, on average, **holding the other variables constant**. This means compared with people of the same age, sex and health. For a numeric variable, the coefficient is per one unit: each extra year of age went with 0.9 fewer minutes.",
-        "**③ [[standard-error|Standard error]] (in brackets):** how much the estimate would vary from sample to sample (Lesson 3). Some tables put t-statistics or intervals in brackets instead; the note says which.",
+        "**③ [[standard-error|Standard error]] (in parentheses):** how much the estimate would vary from sample to sample (Lesson 3). Some tables put t-statistics or intervals in parentheses instead; the note says which.",
         "**④ Stars:** here `*` means p < 0.05, `**` p < 0.01 and `***` p < 0.001. Conventions vary, so read the note. Some journals, such as the *American Economic Review*, tell authors not to use stars at all and to report standard errors instead.",
         "**⑤ Reference category:** see the next section.",
         "**⑥ N and R²:** Model 2 used 812 people, not 850, because 38 had no health data. Always check why cases drop out: when models shown side by side use different people, part of any change between them can come from who was left out. [[r-squared|R²]] = 0.09 means the model accounts for about 9% of the variation in minutes walked in these data."
@@ -560,14 +560,14 @@ ICA.addUnit({
       "The **constant** (or intercept) is the predicted outcome when every variable is zero or at its reference category. In Model 2 that is a 0-year-old man in good health without a dog, so it is the line’s anchor, not a finding."
     ]},
     {h:"Categories, controls and adjusted results", body:[
-      "**Reference categories.** A categorical variable such as health (good, fair, poor) enters the model as yes/no indicators. There is one fewer indicator than the number of categories. The category left out is the [[reference-category|reference category]]. It is shown as “ref.”, a dash, 0 or 1.00, or named in the row label. Each coefficient compares its category with the reference. “Poor −21.0” means people in poor health walked about 21 minutes a day less than people in **good** health of the same age, sex and dog ownership. It does not mean 21 minutes less than average. If you choose a different reference, the numbers change, but the model doesn’t.",
+      "**Reference categories.** A categorical variable such as health (good, fair, poor) enters the model as yes-or-no indicators. There is one fewer indicator than the number of categories. The category left out is the [[reference-category|reference category]]. It is shown as “ref.”, a dash, 0 or 1.00, or named in the row label. Each coefficient compares its category with the reference. “Poor −21.0” means people in poor health walked about 21 minutes a day less than people in **good** health of the same age, sex and dog ownership. It does not mean 21 minutes less than average. If you choose a different reference, the numbers change, but the model doesn’t.",
       "**Controls and adjustment.** Variables added so that comparisons are like with like are called controls or covariates ([[control-variable|control variables]]). Model 1 is **unadjusted**. Model 2 is [[adjusted-estimate|adjusted]] for age, sex and health. The dog coefficient fell from 18.0 to 12.0. About a third of the raw gap went with owners being younger and healthier. The STROBE reporting guideline for observational studies asks authors to give unadjusted and, where relevant, adjusted estimates with their precision. It also asks them to say which confounders they adjusted for and why.",
       {warn:"Adjustment only covers confounders that were measured, and measured well. Something unmeasured, such as a love of the outdoors, may still explain part of the 12 minutes."}
     ]},
     {h:"Ratios: odds ratios and their cousins", body:[
       "When the outcome is yes or no, papers often use **logistic regression**, and tables show [[odds-ratio|odds ratios]] (OR), sometimes headed “exp(B)”. Others show risk ratios (RR) or, for time until an event, hazard ratios (HR). All are ratios, so **1 means no difference**, and an interval that includes 1 is compatible with no difference.",
       {ex:"Odds of walking 30+ minutes:\n  owners      180 ÷ 120 = 1.50\n  non-owners  242 ÷ 308 = 0.786\nOdds ratio  1.50 ÷ 0.786 = 1.91\n\nRisk ratio  60.0% ÷ 44.0% = 1.36\n\nAdjusted OR from a logistic model\n(invented): 1.6 (95% CI 1.2 to 2.2)", label:"Worked example: the cross-tab as ratios", mono:true},
-      "An odds ratio of 1.91 doesn’t mean owners were 1.9 times as likely to walk 30 minutes: the risk ratio says 1.36 times. When an outcome is common, as here, the odds ratio is further from 1 than the risk ratio. Data Literacy Unit 1, Lesson 2 explains why ({{absolute-relative-risk}}).",
+      "An odds ratio of 1.91 doesn’t mean owners were 1.9 times as likely to walk 30 minutes: the risk ratio says 1.36 times. When an outcome is common, as here, the odds ratio is further from 1 than the risk ratio. Data Literacy Unit 1, Lesson 4 explains why ({{absolute-relative-risk}}).",
       {tip:"If a logistic table shows raw coefficients rather than odds ratios, they are on the log-odds scale, where 0 (not 1) means no difference. Check the column heading."}
     ]},
     {h:"What not to over-read", body:[
@@ -593,13 +593,13 @@ ICA.addUnit({
         "Check that the abstract’s words match the table: size, uncertainty and any causal language (Lesson 6)."
       ]},
       {key:"Frame first, then the row that answers the question, then its size and uncertainty in words. Everything else in the table is supporting detail."},
-      "To go further, Data Literacy Unit 7 shows how to fit and test regression lines yourself. Data Literacy Unit 8, Lesson 5 fits a first model in R ({{summary-stats-r}})."
+      "To go further, Data Literacy Unit 7 shows how to fit and test regression lines yourself. Data Literacy Unit 8, Lesson 12 fits a first model in R ({{summary-stats-r}})."
     ]}
    ],
    try:[
     {id:"t4u3-l6-x1", type:"match", q:"Match each part of a regression table to what it tells you.", pairs:[
       ["`12.0***` in the “Owns a dog” row","The estimated difference in the outcome, in its units","A coefficient is the estimated difference in the outcome for that variable, holding the other variables in the model constant."],
-      ["(3.2) under the coefficient","How much the estimate would vary from sample to sample","Brackets usually hold the standard error; the table note confirms it."],
+      ["(3.2) under the coefficient","How much the estimate would vary from sample to sample","Parentheses usually hold the standard error; the table note confirms it."],
       ["`***` after the coefficient","The p-value fell below the threshold in the note","Stars mark p-value thresholds, here p < 0.001. They say nothing about size."],
       ["N = 812","How many cases the model used","N can be smaller than the sample when some cases have missing data."],
       ["R² = 0.09","The share of variation in the outcome the model accounts for","R² describes fit in these data: about 9% here. It isn’t a measure of cause."]
@@ -608,7 +608,7 @@ ICA.addUnit({
       {t:"Are dog owners more likely than non-owners to walk 30 minutes a day?", b:0, why:"To compare owners with non-owners, take percentages within each of those groups: 60% against 44%."},
       {t:"What share of non-owners walk 30 minutes a day?", b:0, why:"That is a percentage within the non-owner row: 242 of 550, 44%."},
       {t:"Of the people who walk 30 minutes a day, what share own a dog?", b:1, why:"That is a percentage within the walkers’ column: 180 of 422, 42.7%."},
-      {t:"Of the people who don’t walk 30 minutes a day, what share are non-owners?", b:1, why:"Within the “doesn’t” column: 308 of 428, 72.0%."},
+      {t:"Of the people who don’t walk 30 minutes a day, what share are non-owners?", b:1, why:"That is a percentage within the “doesn’t” column: 308 of 428, 72.0%."},
       {t:"How much more common is regular walking among owners than non-owners, in percentage points?", b:0, why:"Compare the row percentages: 60% − 44% = 16 percentage points."}
     ]},
     {id:"t4u3-l6-x3", type:"number", q:"In the invented table, “Health: fair” has a coefficient of −8.0 with a standard error of 3.4. Using coefficient ± 1.96 × SE, what is the **lower** limit of its approximate 95% confidence interval, in minutes?", answer:-14.66, tol:0.15, unit:"minutes", why:"1.96 × 3.4 = 6.664. Lower limit = −8.0 − 6.664 = −14.66; upper limit = −8.0 + 6.664 = −1.34. The whole interval is below zero, which fits its one star (p < 0.05). Using 2 instead of 1.96 gives −14.8, close enough for reading a table.", wrongs:[
@@ -637,7 +637,7 @@ ICA.addUnit({
     {id:"t4u3-l6-x6", type:"mcq", q:"The dog coefficient is 18.0 in Model 1 (dog ownership only) and 12.0 in Model 2 (adding age, sex and health). What does the change suggest?", options:[
       {t:"Part of the raw gap went with owners being younger and healthier", ok:true, why:"Adjusting compares owners and non-owners of the same age, sex and health. About a third of the 18 minutes went with those differences, as Table 1 hinted."},
       {t:"Model 1 was calculated wrongly and should be ignored", why:"Both are legitimate. The unadjusted estimate shows the raw difference; the adjusted one compares like with like. STROBE asks authors to report both."},
-      {t:"Owning a dog has a bigger effect on older people than younger ones", why:"That would be a moderator (an interaction), which neither model tests."},
+      {t:"Owning a dog has a bigger effect on older people than younger ones", why:"That would need a test of whether the dog effect changes with age (an interaction), which neither model includes."},
       {t:"The 12 minutes is now certain to be the causal effect of a dog", why:"Adjustment only covers confounders that were measured. Something unmeasured could still explain part of the 12 minutes."}
     ]},
     {id:"t4u3-l6-x7", type:"order", q:"Put these steps for reading a results table in a real paper in a sensible order.", items:[
@@ -725,7 +725,7 @@ ICA.addUnit({
         "Check that limitations, uncertainty and design caveats survived the summary.",
         "Cite the paper, never the summary, and only for what you’ve verified yourself."
       ]},
-      "If an AI tool runs the statistics or draws the charts for you, Track 3, Unit 9, Lesson 6 shows how to check them ({{checking-ai-data-work}}).",
+      "If an AI tool runs the statistics or draws the charts for you, Data Literacy Unit 9, Lesson 10 shows how to check them ({{checking-ai-data-work}}).",
       {warn:"Think before you upload. A paper’s license, your institution’s rules and a tool’s privacy terms may limit what you can upload. Never upload confidential material, such as a manuscript you’ve been asked to peer-review or unpublished data about people. Policies on AI use in research differ between universities, publishers and funders, and change often; Unit 9 covers them."},
       {key:"An AI summary is a lead, not evidence. The paper is the evidence, and you are the reader responsible for what you take from it."}
     ]}
@@ -765,7 +765,7 @@ ICA.addUnit({
       {t:"The findings apply to adults in general.", flag:true, why:"The authors say the sample was not representative. The summary dropped that limitation and over-generalized."}
     ]},
     {id:"t4u3-l5-x5", type:"mcq", q:"Tomás used a document-question tool on an open access paper. It answered: “The study found a 12% improvement (see Results).” What should he do before using this in his report?", options:[
-      {t:"Check the 12% against the paper’s own passage and table, then cite the paper", ok:true, why:"Check what it’s 12% of, too. Checking the source passage and number is the only way to know the claim is right, and you cite the paper, not the summary."},
+      {t:"Check the 12% against the paper’s own passage and table, then cite the paper", ok:true, why:"Checking the source passage and the number is the only way to know the claim is right. He should also check what the 12% is a percentage of. Then he cites the paper, not the summary."},
       {t:"Nothing: the tool pointed to the Results, so it’s accurate", why:"A pointer helps, but tools can misread or mix up numbers. He still needs to read the passage himself."},
       {t:"Cite the AI tool as the source of the finding", why:"The finding comes from the paper. If the tool’s use needs disclosing, that’s separate; the evidence is the paper."},
       {t:"Ask the tool the same question again and use the answer if it’s the same twice", why:"Repeating a question tests consistency, not accuracy. Only the paper can confirm the number."}
@@ -810,7 +810,7 @@ ICA.addUnit({
      {t:"The absolute and relative changes are the same: 2%", why:"They differ. The absolute change is 2 percentage points; the relative change is 25%, because it is measured against the starting risk of 8%."}]},
    {id:"t4u3-cp05", lesson:"t4u3-l3", level:2, q:"In an invented trial, one group averages 72 on a test and the other averages 66. Scores in each group spread with a standard deviation of about 15. What is Cohen’s d, roughly?", options:[
      {t:"6", why:"6 is the raw difference in test points. Cohen’s d divides that difference by the standard deviation."},
-     {t:"0.4", ok:true, why:"d = difference ÷ standard deviation = 6 ÷ 15 = 0.4: between Cohen’s ballpark ‘small’ (0.2) and ‘medium’ (0.5), to be judged in context."},
+     {t:"0.4", ok:true, why:"d = difference ÷ standard deviation = 6 ÷ 15 = 0.4: between Cohen’s rough ‘small’ (0.2) and ‘medium’ (0.5), to be judged in context."},
      {t:"2.5", why:"This divides the standard deviation by the difference (15 ÷ 6), which is upside down."},
      {t:"0.08", why:"This divides the difference by one group’s average (6 ÷ 72). Cohen’s d uses the standard deviation, the typical spread of scores."}]},
    {id:"t4u3-cp06", lesson:"t4u3-l4", level:2, q:"A table cell reads `2.1**`. The footnote says: “`*` p < 0.05; `**` p < 0.01”. Which reading is correct?", options:[
@@ -858,7 +858,7 @@ ICA.addUnit({
       "Knowing the pattern is like knowing the layout of a supermarket: you can go straight to the aisle you need. The aim is usually in the last paragraph of the Introduction; the main finding is restated at the start of the Discussion; the limitations come near the end of the Discussion.",
       "Not every paper looks like this. Humanities articles in history, literature or philosophy are usually argued essays: they state a thesis early and defend it section by section, often with no Methods heading at all. Reviews summarize many studies. Commentaries give opinions.",
       {key:"The abstract tells you what the authors claim; the Methods and Results tell you whether to believe it."},
-      "Around the main text are other useful parts: the abstract (a short summary at the top), the references (the works the authors used), and short statements about who funded the work and whether the authors have competing interests. Once you know where each part lives, you can judge a paper’s relevance in a minute and start judging its trustworthiness in an hour."
+      "Around the main text are other useful parts: the abstract (a short summary at the top), the references (the works the authors used), and short statements about who funded the work and whether the authors have competing interests. Once you know where each part is, you can judge a paper’s relevance in a minute and start judging its trustworthiness in an hour."
      ],
      builder:[
       {h:"Front, middle and back"},
@@ -866,7 +866,7 @@ ICA.addUnit({
       "The **main text** in IMRaD papers narrows from a broad topic to one precise study and then widens again in the Discussion, often drawn as an hourglass. Common variations: Results and Discussion merged; Methods at the end or in supplementary files; a separate Conclusion; a Related Work section in computing. Qualitative papers present themes illustrated by quotations rather than statistics.",
       "The **back matter** includes references, funding, competing interests, data availability, author contributions and supplementary material. Check for corrections or a retraction notice on the article page.",
       {h:"Other shapes"},
-      {table:[["Shape","Where the claim lives"],["Argued essay (humanities, law)","Thesis in the introduction, defended throughout"],["Definition–theorem–proof (mathematics)","The theorems"],["Review","Summary tables and the conclusions"]]},
+      {table:[["Shape","Where the claim is"],["Argued essay (humanities, law)","Thesis in the introduction, defended throughout"],["Definition–theorem–proof (mathematics)","The theorems"],["Review","Summary tables and the conclusions"]]},
       {h:"Using the structure to read faster"},
       "Because each section has one job, you can read out of order: the aim (end of the Introduction), the evidence (figures and tables), the main interpretation (start of the Discussion), the limitations (end of the Discussion), then the Methods to judge it all. When sections are merged, renamed or moved, the jobs still exist, so look for them under other names. In qualitative papers, “Findings” often replaces “Results”, and the Methods may include a passage on the researchers’ own position."
      ],
@@ -874,7 +874,7 @@ ICA.addUnit({
       "IMRaD is a twentieth-century convention. Sollaci and Pereira (2004) surveyed four leading general medical journals and found it first appearing in the 1940s, used by most original articles in the 1970s and the only pattern by the 1980s, with each journal adopting it fully at a different time. Other fields adopted it later or partly, and some never have.",
       "Journals impose their own variations through author guidelines, and reporting guidelines (such as CONSORT for trials or PRISMA for systematic reviews) shape what must appear where, for example a participant flow diagram or a registration number. When a section seems to be missing, check the supplementary material and the journal’s format before assuming it was left out.",
       "Humanities scholarship has its own conventions: extensive footnotes that carry both citations and side-arguments, engagement with previous interpretations (in history, the historiography), and descriptive or allusive headings. The ‘method’ is usually visible in the choice and handling of sources rather than in a separate section. Books (monographs) and edited volumes are often as important as journal articles in these fields.",
-      "Professionals also read the paratext: received and accepted dates, the handling editor, whether peer review reports are published (some journals do this), and version history for preprints, where the current version may differ substantially from earlier ones.",
+      "Professionals also read the details around the paper: received and accepted dates, the handling editor, whether peer review reports are published (some journals do this), and version history for preprints, where the current version may differ substantially from earlier ones.",
       "Some article types have their own conventions. Short communications and letters compress everything. [[registered-report|Registered reports]] are reviewed in two stages: the introduction and planned methods are reviewed, and can be accepted in principle, before the data are collected, which reduces the pressure to publish only positive findings."
      ]
     },
@@ -922,13 +922,13 @@ ICA.addUnit({
       "An [[annotation-research|annotation]] is a mark or comment you add to a paper as you read: a highlight, a question in the margin, a symbol. [[literature-notes|Literature notes]] are what you write afterwards, in your own words and in a separate place, so you can use the paper months later without rereading it.",
       "The single most useful habit is to keep three things visibly apart: the authors’ exact words (in quotation marks, with a page number), your paraphrase of their ideas (with a page number), and your own thoughts (labeled, for example, “ME:”). Mixing them is how people accidentally copy text or misremember who said what.",
       {tip:"Every number in your notes needs its unit and its page. “Fell by 40” is useless later; “fell by 40 minutes a night (p. 6, Table 2)” is not."},
-      "A note written in ten minutes right after reading can save an hour when you come to write, and it protects you from misquoting."
+      "A short note written right after reading can save an hour when you come to write, and it protects you from misquoting."
      ],
      builder:[
       {h:"Annotating well"},
       {list:["Highlight sparingly: the aim, key numbers, main claim, limitations.","Write margin notes in your own words, including doubts and questions.","Use a few consistent symbols (? unclear, ! important, ✗ doubtful, → links elsewhere)."]},
       {h:"A literature note template"},
-      {ex:"Source (full reference or DOI)\nQuestion / aim\nDesign and sample (who, how many, how chosen)\nKey findings (size, interval, page)\nShort quotation(s) with page\nLimitations (authors’ and yours)\nME: assessment and links to other sources", mono:true},
+      {ex:"Source (full reference or DOI)\nQuestion or aim\nDesign and sample (who, how many, how chosen)\nKey findings (size, interval, page)\nShort quotation(s) with page\nLimitations (authors’ and yours)\nME: assessment and links to other sources", mono:true},
       "Store notes with the full reference so you can cite them later. Reference managers such as Zotero let you attach notes to each item; Zotero’s built-in reader stores annotations in its database rather than in the PDF, and can gather them into a note with **Add Note from Annotations**.",
       {h:"Where to keep them"},
       "Anywhere you’ll reliably find them again: a notebook, one document per topic, a spreadsheet with one row per paper, a note-taking app, or notes attached to each item in a reference manager. A spreadsheet with columns for question, design, sample, findings and limitations quickly becomes a comparison table across papers, which is a big help when you write a literature review.",
@@ -956,7 +956,7 @@ ICA.addUnit({
      ],
      builder:[
       {h:"Effect sizes"},
-      "Raw effects use the study’s units (points, kilograms, minutes). Standardized effects allow comparison: Cohen’s d (difference in means divided by the standard deviation), the correlation r, and ratios such as risk ratios or odds ratios, where 1 means no difference. Cohen’s rough labels (d of 0.2 small, 0.5 medium, 0.8 large) are ballpark guides to be informed by context.",
+      "Raw effects use the study’s units (points, kilograms, minutes). Standardized effects allow comparison: Cohen’s d (difference in means divided by the standard deviation), the correlation r, and ratios such as risk ratios or odds ratios, where 1 means no difference. Cohen’s rough labels (d of 0.2 small, 0.5 medium, 0.8 large) are only rough guides, to be read in context.",
       {h:"Absolute and relative"},
       "A fall in risk from 4% to 3% is 1 percentage point in absolute terms and 25% in relative terms. Both are true; the relative figure sounds bigger. Ask for the absolute numbers.",
       {h:"Intervals and sample size"},
@@ -1029,7 +1029,7 @@ ICA.addUnit({
       "CONSORT was updated in 2025 (‘CONSORT 2025 Statement: updated guideline for reporting randomized trials’), published simultaneously in several journals; check the EQUATOR Network for the current version of any guideline, because they’re revised over time.",
       "Declared funding and competing interests are signals for scrutiny, not verdicts. Look at choices the funder could influence: the comparator, the outcomes, the length of follow-up, and how results are framed. Check for a trial registration or preregistration and compare the registered primary outcome with the reported one; unexplained switching is a red flag.",
       "Finally, appraise yourself: people tend to scrutinize unwelcome findings more than welcome ones. Applying the same questions to every paper is the practical defense.",
-      "Qualitative appraisal has its own vocabulary: credibility, transferability, dependability and confirmability, proposed by Lincoln and Guba (1985), are often used in place of internal validity, generalizability, reliability and objectivity (Unit 7 covers these: see {{trustworthiness}}). Humanities critique works through argument: whether the evidence is representative of the archive or corpus, whether translations and editions are reliable, and whether rival readings are fairly addressed."
+      "Qualitative appraisal has its own vocabulary: credibility, transferability, dependability and confirmability, proposed by Lincoln and Guba (1985), are often used in place of internal validity, generalizability, reliability and objectivity (Unit 7 covers these: see {{trustworthiness}}). Humanities critique works through argument: whether the evidence is representative of the archive or the body of texts studied, whether translations and editions are reliable, and whether rival readings are fairly addressed."
      ]
     },
     related:["reading-results","statistical-significance-basics","ai-reading-tools","evaluating-sources","retractions","systematic-reviews"],
@@ -1078,7 +1078,7 @@ ICA.addUnit({
         "A **[[crosstab|cross-tab]]** breaks one category down by another, such as walking by dog ownership.",
         "A **model table**, often a regression, shows how an outcome relates to several variables at once ({{regression-tables}})."
       ]},
-      "The notes matter most. They say what the brackets hold, what the stars mean and what was adjusted for.",
+      "The notes matter most. They say what the parentheses hold, what the stars mean and what was adjusted for.",
       {key:"Frame first, numbers second, words last: read the table before you read what the authors say it means."}
      ],
      builder:[
@@ -1107,7 +1107,7 @@ ICA.addUnit({
      starter:[
       "A regression table shows how an outcome, such as minutes walked a day, relates to several variables at once. Each row is a variable; each column is usually a model.",
       "The main number in each row is the [[regression-coefficient|coefficient]]: the estimated difference in the outcome that goes with that variable, holding the others in the model constant. “Owns a dog 12.0” means owners walked about 12 minutes more a day than non-owners of the same age, sex and health, on average.",
-      "Underneath or beside it, usually in brackets, is the [[standard-error|standard error]], a measure of uncertainty. Stars mark p-value thresholds, defined in the note.",
+      "Underneath or beside it, usually in parentheses, is the [[standard-error|standard error]], a measure of uncertainty. Stars mark p-value thresholds, defined in the note.",
       "For a category such as health (good, fair, poor), one group is the [[reference-category|reference category]], and each other group is compared with it.",
       {key:"Read the row that answers the research question, in the outcome’s units, with its uncertainty. A coefficient describes a pattern; whether it is a cause depends on the design."}
      ],
@@ -1161,7 +1161,7 @@ ICA.addUnit({
    {id:"t4u3-q01", lesson:"t4u3-l1", level:1, q:"What does IMRaD stand for?", options:[
      {t:"Introduction, Methods, Results and Discussion", ok:true, why:"The four main sections of most empirical papers."},
      {t:"Introduction, Materials, Review and Data", why:"These are not the standard sections. ‘Materials’ sometimes appears inside Methods, but there is no ‘Review’ or ‘Data’ section in the pattern."},
-     {t:"Ideas, Methods, Reasons and Debate", why:"Not a real structure."},
+     {t:"Ideas, Methods, Reasons and Debate", why:"This isn’t a real paper structure. Only “Methods” matches one of the four IMRaD sections."},
      {t:"Introduction, Measures, Replication and Discussion", why:"Measures are part of Methods; replication isn’t a standard section."}]},
    {id:"t4u3-q02", lesson:"t4u3-l1", level:2, q:"Where in an IMRaD paper would you usually find the exact aim or hypothesis of the study?", options:[
      {t:"In the last paragraph of the Introduction", ok:true, why:"The introduction narrows from background to the gap, then states the aim."},
@@ -1205,7 +1205,7 @@ ICA.addUnit({
      {t:"Cite the abstract only, since the rest may change", why:"Citing an abstract without reading the paper is risky whatever the publication status."}]},
    /* Lesson 2 */
    {id:"t4u3-q10", lesson:"t4u3-l2", level:1, q:"In Keshav’s three-pass method, what is the first pass for?", options:[
-     {t:"A quick look to grasp the gist and decide whether to read further", ok:true, why:"It takes about 5–10 minutes. The first pass covers title, abstract, introduction, headings and conclusion."},
+     {t:"A quick look to get the general idea and decide whether to read further", ok:true, why:"It takes about 5–10 minutes. The first pass covers title, abstract, introduction, headings and conclusion."},
      {t:"Checking every calculation in the paper", why:"That belongs to the third pass, for papers you must master."},
      {t:"Reading every word from start to finish", why:"The method exists to avoid reading every paper that way."},
      {t:"Writing the paper’s full reference in a citation style before reading it", why:"Useful, but not what the first pass is for."}]},
@@ -1226,7 +1226,7 @@ ICA.addUnit({
      {t:"To make notes longer", why:"Length isn’t the goal; clarity about whose words and ideas they are is."}]},
    {id:"t4u3-q14", lesson:"t4u3-l2", level:2, q:"Fatima is reading a philosophy article for a seminar. Which approach suits it best?", options:[
      {t:"Find the thesis, skim the headings and conclusion, then read it all in order", ok:true, why:"Humanities arguments build step by step, so after orienting yourself, a full linear read works best."},
-     {t:"Jump straight to the Results section and read the main findings there first", why:"Philosophy articles rarely have one."},
+     {t:"Jump straight to the Results section and read the main findings there first", why:"Philosophy articles rarely have a Results section; they argue a thesis in prose."},
      {t:"Read only the figures and tables, since they hold the key evidence", why:"There may be none; the argument is in the prose."},
      {t:"Read only the last page", why:"The conclusion helps, but she’d miss how the argument is built and defended."}]},
    {id:"t4u3-q15", lesson:"t4u3-l2", level:3, q:"Mei is writing a policy brief and needs to decide whether a trial’s result can be relied on. How deeply should she read the trial report?", options:[
@@ -1307,7 +1307,7 @@ ICA.addUnit({
      {t:"The chance of a fluke is actually 98%", why:"p doesn’t give that either way; 1 − p isn’t meaningful as a probability of truth."},
      {t:"It should say there is a 2% chance that the effect is large, not that it is a fluke", why:"p says nothing about size."}]},
    {id:"t4u3-q30", lesson:"t4u3-l4", level:1, q:"What does ‘statistically significant’ mean?", options:[
-     {t:"The p-value fell below a threshold chosen in advance, often 0.05", ok:true, why:"That’s the whole technical meaning."},
+     {t:"The p-value fell below a threshold chosen in advance, often 0.05", ok:true, why:"That is all the technical term means. It says nothing about size or importance."},
      {t:"The effect is large", why:"Size is shown by the effect size, not significance."},
      {t:"The result is important for practice", why:"Importance is a judgment about size and context."},
      {t:"The result has been proven true", why:"No single test proves a result."}]},
@@ -1343,7 +1343,7 @@ ICA.addUnit({
      {t:"There is a 98% chance the coin is biased", why:"1 − p isn’t the probability that the coin is biased."}]},
    /* Lesson 6 (t4u3-l5) */
    {id:"t4u3-q37", lesson:"t4u3-l5", level:1, q:"What is critical appraisal?", options:[
-     {t:"Judging how far to trust a study, and for what, using a fair set of structured questions", ok:true, why:"It’s calibrated judgment, not fault-finding."},
+     {t:"Judging how far to trust a study, and for what, using a fair set of structured questions", ok:true, why:"It’s a balanced judgment, not fault-finding."},
      {t:"Finding reasons to reject every study", why:"Every study has limitations; appraisal decides which matter."},
      {t:"Checking a paper’s spelling and grammar", why:"Clarity matters, but appraisal is about the evidence."},
      {t:"Counting how often a paper is cited", why:"Citations show attention, not trustworthiness."}]},
@@ -1388,11 +1388,11 @@ ICA.addUnit({
      {t:"Look only for studies that agree", why:"That’s confirmation bias."},
      {t:"Check its download count", why:"Popularity says nothing about whether it holds up."}]},
    /* Lesson t4u3-l6 (shown as Lesson 5) */
-   {id:"t4u3-q46", lesson:"t4u3-l6", level:1, q:"In most regression tables, what does a number in brackets under a coefficient show?", options:[
-     {t:"Usually its standard error; the table note says for sure", ok:true, why:"Brackets most often hold standard errors, but some tables put t-statistics or confidence intervals there. The note decides."},
+   {id:"t4u3-q46", lesson:"t4u3-l6", level:1, q:"In most regression tables, what does a number in parentheses under a coefficient show?", options:[
+     {t:"Usually its standard error; the table note says for sure", ok:true, why:"Parentheses most often hold standard errors, but some tables put t-statistics or confidence intervals there. The note decides."},
      {t:"The number of people in that category of the variable", why:"Counts per category belong in the descriptive table; N for the whole model is usually at the bottom."},
-     {t:"The p-value, written in brackets to keep the table compact", why:"p-values are usually shown by stars or in their own column, not in brackets under the coefficient."},
-     {t:"The value of the coefficient before any controls were added", why:"Unadjusted estimates usually get their own column (such as Model 1), not brackets."}]},
+     {t:"The p-value, written in parentheses to keep the table compact", why:"p-values are usually shown by stars or in their own column, not in parentheses under the coefficient."},
+     {t:"The value of the coefficient before any controls were added", why:"Unadjusted estimates usually get their own column (such as Model 1), not parentheses."}]},
    {id:"t4u3-q47", lesson:"t4u3-l6", level:2, q:"A table shows “Region (ref. = North): South 3.5 (1.2)”, with income in thousands as the outcome. What does 3.5 mean?", options:[
      {t:"People in the South earned about 3.5 thousand more than similar people in the North", ok:true, why:"Each category is compared with the reference category (North). The model’s other variables are held constant."},
      {t:"People in the South earned about 3.5 thousand more than the overall average", why:"The comparison is with the reference category, not with the average of everyone."},

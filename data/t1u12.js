@@ -46,7 +46,7 @@ ICA.addUnit({
         "`print(\"Total:\", total)` shows the text `Total:` and then the value of `total`. Python drops the extra zero, so 7.50 is shown as `7.5`."
       ]},
       {h:"How to use the Python Lab"},
-      "The **Python Lab** runs real Python inside this app, so you need nothing else, even on a phone. Every **Try in Python Lab** button above a code sample opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked:",
+      "The **Python Lab** runs real Python inside this app, so you need nothing else, even on a phone. Every **Try in Python Lab** button above a code sample opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or graded:",
       {ol:[
         "Tap **Try in Python Lab**. You can change the code or add lines. To write your own program, press **Clear** first, or open the Python Lab and choose **Scratchpad**.",
         "Above your keyboard, the Lab shows keys for symbols such as `( ) \" = # * /`. Use the Lab’s own `\"` key: some phone keyboards change `\"` into curly quotes (“ ”), which Python can’t read.",
@@ -92,7 +92,7 @@ ICA.addUnit({
       {table:[
         ["Change line 5 to…","What you should see"],
         ["`print(\"Total:, total)` (one quote missing)","**Nothing** is printed, not even `Bus tickets`. `SyntaxError` on line 5. Python says: `unterminated string literal (detected at line 5)`"],
-        ["`print(\"Total:\", total` (no closing bracket)","**Nothing** is printed. `SyntaxError` on line 5. Python says: `'(' was never closed`"],
+        ["`print(\"Total:\", total` (no closing parenthesis)","**Nothing** is printed. `SyntaxError` on line 5. Python says: `'(' was never closed`"],
         ["`prnt(\"Total:\", total)` (misspelled)","`Bus tickets` is printed first, then `NameError` on line 5. Python says: `name 'prnt' is not defined. Did you mean: 'print'?`"]
       ]},
       "With the syntax errors, nothing ran, because Python checked the whole file first. With the `NameError`, line 1 had already run. A `NameError` means Python doesn’t know a name: here, `prnt`.",
@@ -138,10 +138,10 @@ ICA.addUnit({
       {t:"The Python version was compiled for both systems at once", why:"Nobody compiled `budget.py`. The interpreter on each computer reads and runs the source code."}
     ]},
     {id:"t1u12-l1-x8", after:2, type:"explain", q:"Explain why source code that a person writes has to be translated before a processor can run it, and compare the two classic ways of doing that.", hint:"What does a processor actually understand? When does a compiler translate, and when does an interpreter?", model:"A processor only understands its own machine code. These are binary instructions that are fast but almost impossible for people to read or write. So people write source code in a high-level language that reads more like English and math, and something must translate it. A compiler translates the whole program once, before it runs. It makes an executable file for one kind of processor and operating system. The user doesn’t need the source or the compiler. An interpreter translates and carries out the source step by step while it runs. So every device running it needs the interpreter.", points:["Says the processor only runs machine code (binary)", "Says people write source code in a high-level language", "Says a compiler translates everything before running, into an executable", "Says an interpreter translates while running, so it must be installed"]},
-    {id:"t1u12-l1-x10", after:3, type:"mcq", q:"Hana’s program has four lines. Line 1 is `print(\"Start\")`. Line 4 is missing a closing bracket. What does she see when she presses Run?", options:[
+    {id:"t1u12-l1-x10", after:3, type:"mcq", q:"Hana’s program has four lines. Line 1 is `print(\"Start\")`. Line 4 is missing a closing parenthesis. What does she see when she presses Run?", options:[
       {t:"No output at all, and a SyntaxError on line 4", ok:true, why:"Right. Python checks the grammar of the whole file before it runs anything, so even line 1 never runs."},
-      {t:"`Start`, then a SyntaxError on line 4", why:"That is what happens with a misspelled name (a NameError). A missing bracket is a syntax error, found before any line runs."},
-      {t:"All four lines run, and the bracket is added for her", why:"Python never guesses a missing bracket. It stops and says what is wrong."},
+      {t:"`Start`, then a SyntaxError on line 4", why:"That is what happens with a misspelled name (a NameError). A missing parenthesis is a syntax error, found before any line runs."},
+      {t:"All four lines run, and the parenthesis is added for her", why:"Python never guesses a missing parenthesis. It stops and says what is wrong."},
       {t:"`Start` three times, then the program stops", why:"Nothing in the program repeats. With a syntax error, nothing runs at all."}
     ]},
     {id:"t1u12-l1-x1", after:4, type:"sort", q:"Sort each language into its family.", buckets:["Programming or scripting (gives instructions)","Markup (labels content)","Query (asks a database)"], items:[
@@ -162,10 +162,10 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at real code, and write a small program of your own. Nothing here changes your device.", tasks:[
      {t:"Look at the code behind a web page", how:{
-       win:["Open any page in Chrome, Edge or Firefox, for example `https://example.org`, and press [[kbd:Ctrl]] + [[kbd:U]] to view its source.","Find some **markup**: tags in angle brackets such as `<title>`, `<h1>` or `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. Code inside a script element, or in a file it points to, is **JavaScript**. A very simple page like example.org has none, so try a site you use every day too. Expected for example.org: the title is `Example Domain`, and the search finds no `<script`."],
-       mac:["In Chrome: **View → Developer → View Source**. In Firefox: [[kbd:Cmd]] + [[kbd:U]]. In Safari: first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Page Source**.","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Cmd]] + [[kbd:F]] and search for `<script` to find JavaScript. Expected for example.org: the title is `Example Domain`, and there is no script."],
+       win:["Open any page in Chrome, Edge or Firefox, for example `https://example.org`, and press [[kbd:Ctrl]] + [[kbd:U]] to view its source.","Find some **markup**: tags in angle brackets such as `<title>`, `<h1>` or `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. Code inside a script element, or in a file it points to, is **JavaScript**. A very simple page like example.org has little or none, so try a site you use every day too. Expected for example.org: the title is `Example Domain`, and the search finds one short script at most (the page was redesigned in 2026)."],
+       mac:["In Chrome: **View → Developer → View Source**. In Firefox: [[kbd:Cmd]] + [[kbd:U]]. In Safari: first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Page Source**.","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Cmd]] + [[kbd:F]] and search for `<script` to find JavaScript. Expected for example.org: the title is `Example Domain`, and there is one short script at most."],
        chromeos:["Open a page in Chrome and press [[kbd:Ctrl]] + [[kbd:U]].","Find markup tags such as `<title>`, `<h1>` and `<p>`. Write down what the `<title>` says.","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<script`. On a school or work Chromebook, an administrator may have blocked viewing source; if so, use the phone steps."],
-       phone:["**Android (Chrome):** tap the address bar, move to the very start of the address, type `view-source:` in front of it (as in `view-source:https://example.org`) and go. Find the `<title>` and look for `<script`. Expected for example.org: the title is `Example Domain`, with no script.","**iPhone:** Safari can’t show a page’s source. Use the small web page in the section “Families of languages” instead: write down what its `<title>` says (`Garden club`) and copy the one line of JavaScript."]
+       phone:["**Android (Chrome):** tap the address bar, move to the very start of the address, type `view-source:` in front of it (as in `view-source:https://example.org`) and go. Find the `<title>` and look for `<script`. Expected for example.org: the title is `Example Domain`, with one short script at most.","**iPhone:** Safari can’t show a page’s source. Use the small web page in the section “Families of languages” instead: write down what its `<title>` says (`Garden club`) and copy the one line of JavaScript."]
      }, write:"The title you found, and whether the page had any JavaScript"},
      {t:"A program for a calculation you really do", how:["Choose something you calculate often: the cost of several bus fares, the price of 6 notebooks, minutes of practice in a week.","Open the Python Lab’s **Scratchpad**. Write a comment on line 1 and store two values in two names, like `bus.py`.","Work out the answer with `*` and store it in a third name. Show it with `print()`.","Check the answer with a calculator. Then change one value and predict the new answer before you run it again."], write:"Your program, and its output before and after your change"}
    ], proof:"You’ve run, changed and broken a short Python program, and you know which error stops everything and which stops at its line. You’ve found markup and JavaScript in a web page’s source."},
@@ -207,7 +207,7 @@ ICA.addUnit({
       {list:[
         "**Count it:** integer. Tickets, people, pages.",
         "**Measure it:** float. A weight of 4.75 kg, a temperature of 21.5 °C.",
-        "**Read it:** string. Names, messages, and also **digits that aren’t quantities**: phone numbers, postal codes and ID codes. Nobody adds phone numbers together, and as numbers they can lose a leading zero (`02134` would become `2134`), just as in spreadsheets (Unit 9, Lesson 1).",
+        "**Read it:** string. Names, messages, and also **digits that aren’t quantities**: phone numbers, postal codes and ID codes. Nobody adds phone numbers together, and as numbers they can lose a leading zero (`02134` would become `2134`), just as in spreadsheets (Unit 9, Lesson 6).",
         "**Ask yes or no:** Boolean. Is the user signed in? Has the invoice been paid?"
       ]},
       "Floats have one surprise. Computers store them in binary, and binary can’t hold 0.1 exactly, so tiny errors appear. That’s why code that handles money often counts in whole cents, as integers.",
@@ -222,7 +222,7 @@ ICA.addUnit({
       "In code, `=` is the [[sw-assignment|assignment]] sign. It means **store**: work out the right side, then put the result under the name on the left. So `tickets = 3` means “store 3 under the name tickets”. It is an instruction, not a statement of fact.",
       "That explains a line that looks impossible in math: `tickets = tickets + 1`. Python works out the right side first (3 + 1 = 4) and then stores 4 under `tickets`. The old value is replaced.",
       "The name itself is called an [[identifier]]. Good identifiers say what the value means: `total_price`, not `x`. Most languages have rules: no spaces (use `_` instead), don’t start with a digit, and capital letters count, so `Total` and `total` are two different names.",
-      "A [[constant-value|constant]] is a named value that must not change while the program runs, such as a tax rate. If the law changes, one edit at the top updates it everywhere. Python marks constants only by habit: their names are written in capitals, such as `VAT_RATE = 0.2`.",
+      "A [[constant-value|constant]] is a named value that must not change while the program runs, such as a tax rate. If the law changes, one edit at the top updates it everywhere. Python marks constants only by habit: their names are written in capitals, such as `VAT_RATE = 0.2` (VAT is a kind of sales tax).",
       {tip:"**In JavaScript** you will see two words before names. `let total = 0;` makes a variable that can change later. `const VAT_RATE = 0.2;` makes a name that is set once and can’t be given a new value. Making with Code, Unit 4, uses both."}
     ]},
     {h:"Tracing: follow a program by hand", body:[
@@ -263,7 +263,7 @@ ICA.addUnit({
       "name = ", {t:"\"Mei\"", flag:true, why:"Text inside quotation marks is a string."},
       "\nseats = ", {t:"3", flag:false, why:"A whole number with no quotation marks: an integer."},
       "\nprice = ", {t:"4.75", flag:false, why:"A number with a decimal point: a float."},
-      "\npostcode = ", {t:"\"02134\"", flag:true, why:"The quotation marks make this a string, which keeps the leading zero: the right choice for a postal code."},
+      "\npostal_code = ", {t:"\"02134\"", flag:true, why:"The quotation marks make this a string, which keeps the leading zero: the right choice for a postal code."},
       "\nmember = ", {t:"True", flag:false, why:"`True` without quotation marks is a Boolean in Python."},
       "\nnote = ", {t:"\"7\"", flag:true, why:"Digits inside quotation marks are text. `\"7\" + \"7\"` gives `\"77\"`, not 14."}
     ], why:"In code, quotation marks are what make a value a string, whatever is inside them."},
@@ -299,7 +299,7 @@ ICA.addUnit({
    hook:{q:"A watering program must check 300 plants. How do programmers avoid writing 300 almost identical lines?", options:["They copy and paste the line 300 times","They use a loop: write the steps once and repeat them for each plant","They make 300 separate programs","They can’t: a program can only handle one plant"], answer:1, reveal:"**They use a loop.** The steps are written once and repeated for every item in a list. Together with **decisions** (do this only if…), loops are what make programs useful. This lesson shows both: as plain-language plans, as flowcharts and as real Python you run."},
    goals:[
      "Describe sequence, branching and looping, and write them in pseudocode",
-     "Read and run an `if`/`else` decision in Python",
+     "Read and run an `if` and `else` decision in Python",
      "Store values in a list and pick items by their position, counting from 0",
      "Trace a loop with a counter, and predict its output",
      "Read a flowchart, and work out how many times a loop inside a loop runs"
@@ -427,7 +427,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Functions and objects ===================== */
   {id:"t1u12-l8", title:"Functions and objects", minutes:80,
-   hook:{q:"You have already used `print()` and `len()` in Python. What are they?", options:["Variables that hold text","Functions: named sets of steps that someone wrote for you","Comments that Python ignores","Lists of numbers"], answer:1, reveal:"**Functions.** A function is a set of steps with a name. You run it by writing its name and round brackets, and you can give it values to work with. Python comes with many ready-made functions, and you can write your own. This lesson shows how, and then how **objects** bundle data and actions together. At the end you read a whole small program and name every part."},
+   hook:{q:"You have already used `print()` and `len()` in Python. What are they?", options:["Variables that hold text","Functions: named sets of steps that someone wrote for you","Comments that Python ignores","Lists of numbers"], answer:1, reveal:"**Functions.** A function is a set of steps with a name. You run it by writing its name and parentheses, and you can give it values to work with. Python comes with many ready-made functions, and you can write your own. This lesson shows how, and then how **objects** bundle data and actions together. At the end you read a whole small program and name every part."},
    goals:[
      "Explain what a function is: a name, inputs and a result",
      "Write and call a small function in Python, and predict what it returns",
@@ -437,12 +437,12 @@ ICA.addUnit({
    learn:[
     {h:"Functions: steps with a name", body:[
       {lead:"When a job is done in several places, programmers write the steps once, give them a name, and use that name wherever they need it."},
-      "A [[program-function|function]] is a named, reusable set of steps. You give it inputs and it usually hands back a result. Running a function is called **calling** it: you write its name, then round brackets with the inputs inside.",
+      "A [[program-function|function]] is a named, reusable set of steps. You give it inputs and it usually hands back a result. Running a function is called **calling** it: you write its name, then parentheses with the inputs inside.",
       {code:['def ticket_cost(tickets, price):','    return tickets * price','','print(ticket_cost(3, 2.5))','print(ticket_cost(4, 2.5))'].join("\n"), lang:"py", label:"A function of your own", pylab:"pl-hello"},
       {ex:"7.5\n10.0", label:"What it shows", mono:true},
       {list:[
         "`def` means “define a function”. The name is `ticket_cost`.",
-        "`tickets` and `price` in the brackets are its **parameters**: names for the inputs it will receive.",
+        "`tickets` and `price` in the parentheses are its **parameters**: names for the inputs it will receive.",
         "The indented line `return tickets * price` works out the answer and **returns** it: hands it back to whoever called the function.",
         "Defining a function doesn’t run it. Nothing happens until line 4 **calls** it with the values 3 and 2.5. These values are called **arguments**. Inside the function, `tickets` becomes 3 and `price` becomes 2.5.",
         "Line 5 calls the same function again with different arguments. The steps are written once and used twice."
@@ -466,7 +466,7 @@ ICA.addUnit({
       "An [[sw-object|object]] bundles related data and the actions that work on it. Think of a library book: it has facts (a title, an author, a due date) and things you can do with it (renew it, return it).",
       {list:[
         "The facts are its [[sw-property|properties]] (also called attributes): `book.title`, `book.due_date`.",
-        "The actions are its [[sw-method|methods]]: functions that belong to the object, such as `book.renew()`. A method has round brackets, like any function call.",
+        "The actions are its [[sw-method|methods]]: functions that belong to the object, such as `book.renew()`. A method has parentheses, like any function call.",
         "A dot joins an object to one of its properties or methods."
       ]},
       "Building programs out of objects like this is called **object-oriented programming**. In Python, even a string is an object, with methods you can call:",
@@ -487,7 +487,7 @@ ICA.addUnit({
       {list:[
         "**Making with Code, Unit 4** teaches JavaScript, the language of web pages.",
         "**Making with Code, Unit 8** teaches Python properly, from `print()` to your own functions, with many Lab challenges.",
-        "**Making with Code, Unit 9** practices planning algorithms like the ones in the last lesson."
+        "**Making with Code, Unit 9** practices planning algorithms like the ones in the previous lesson."
       ]},
       {h:"Common misconceptions"},
       {list:[
@@ -509,9 +509,9 @@ ICA.addUnit({
       {t:"The function was never called", why:"It was called: `double(4)` is the call. That’s why `None` appears and not an error."}
     ]},
     {id:"t1u12-l8-x3", after:2, type:"sort", q:"In `book.title` and `book.renew()`, which is a property and which is a method? Sort these too.", buckets:["Property (a fact)","Method (an action)"], items:[
-      {t:"`book.title`", b:0, why:"No brackets: it reads a fact stored in the object."},
-      {t:"`book.renew()`", b:1, why:"Round brackets: it calls an action that belongs to the book."},
-      {t:"`member.name`", b:0, why:"A fact about the member, read with a dot and no brackets."},
+      {t:"`book.title`", b:0, why:"No parentheses: it reads a fact stored in the object."},
+      {t:"`book.renew()`", b:1, why:"Parentheses: it calls an action that belongs to the book."},
+      {t:"`member.name`", b:0, why:"A fact about the member, read with a dot and no parentheses."},
       {t:"`title.upper()`", b:1, why:"A string method: an action that gives back a capital-letter copy."},
       {t:"`book.due_date`", b:0, why:"A fact stored in the book object."}
     ]},
@@ -519,9 +519,9 @@ ICA.addUnit({
       ["`MAX_LOANS = 10`","A constant","A fixed value, named in capitals, that doesn’t change while the program runs."],
       ["`loans_now = 3`","A variable","A name whose value changes as members borrow and return books."],
       ["`titles = [\"Rice and Rain\", \"Tide Tables\"]`","A list (array)","Several values in order under one name, in square brackets."],
-      ["`can_borrow(\"M07\")`","A function call","A name followed by brackets with an input: it runs the function’s steps."],
+      ["`can_borrow(\"M07\")`","A function call","A name followed by parentheses with an input: it runs the function’s steps."],
       ["`book.due_date`","A property","A fact stored in an object, read with a dot."],
-      ["`book.renew()`","A method","An action that belongs to an object, called with a dot and brackets."]
+      ["`book.renew()`","A method","An action that belongs to an object, called with a dot and parentheses."]
     ]},
     {id:"t1u12-l8-x5", after:4, type:"explain", q:"Explain the difference between `print()` and `return` inside a function.", size:"2–3 sentences", hint:"Who receives the value in each case?", model:"`print()` shows a value on the screen for a person to read, and the program can’t use what was shown. `return` hands a value back to the line of code that called the function, so that code can store it, print it or calculate with it. A function without `return` gives back `None`.", points:["Says `print()` shows a value on the screen","Says `return` hands the value back to the code that called the function","Says the returned value can be stored or used again (or that without return you get None)"]}
    ],
@@ -654,7 +654,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Flat files and relational databases ===================== */
   {id:"t1u12-l9", title:"Flat files and relational databases", minutes:80,
-   hook:{q:"Ana moves house. Her old address appears in 14 rows of a community library’s loans spreadsheet, and a volunteer updates 9 of them. What’s the real problem?", options:["The spreadsheet has too many rows","Her address was stored many times, so the copies can disagree","Spreadsheets can’t store addresses properly","Nothing: 9 out of 14 is good enough"], answer:1, reveal:"**The same fact was stored many times.** When information is copied into every row, every copy has to change together, and the missed copies end up disagreeing. Relational databases fix this by storing each fact once, in its own table, and linking to it. In this lesson you split a table yourself and see how the links work."},
+   hook:{q:"Ana moves to a new home. Her old address appears in 14 rows of a community library’s loans spreadsheet, and a volunteer updates 9 of them. What’s the real problem?", options:["The spreadsheet has too many rows","Her address was stored many times, so the copies can disagree","Spreadsheets can’t store addresses properly","Nothing: 9 out of 14 is good enough"], answer:1, reveal:"**The same fact was stored many times.** When information is copied into every row, every copy has to change together, and the missed copies end up disagreeing. Relational databases fix this by storing each fact once, in its own table, and linking to it. In this lesson you split a table yourself and see how the links work."},
    goals:[
      "Explain the three kinds of trouble that repeated data causes in a flat file",
      "Split a flat table into linked tables, and explain tables, rows and columns",
@@ -744,7 +744,7 @@ ICA.addUnit({
       {t:"Someone typed her number wrongly", why:"Even a perfectly typed number disappears when the only row holding it is deleted."},
       {t:"The spreadsheet needs a password", why:"A password controls who can open the file. It doesn’t stop facts being lost when a row is deleted."}
     ]},
-    {id:"t1u12-l2-x6", after:0, type:"number", q:"In a flat file of loans, Ana appears in 14 rows, and each row repeats her address in 3 columns (street, town, postal code). She moves house. How many cells must change to update her address everywhere?", answer:42, tol:0, unit:"cells", why:"14 rows × 3 address cells = 42 cells. In a relational design her address is stored once, in the members table: 3 cells, changed once.", wrongs:[
+    {id:"t1u12-l2-x6", after:0, type:"number", q:"In a flat file of loans, Ana appears in 14 rows, and each row repeats her address in 3 columns (street, town, postal code). She moves to a new home. How many cells must change to update her address everywhere?", answer:42, tol:0, unit:"cells", why:"14 rows × 3 address cells = 42 cells. In a relational design her address is stored once, in the members table: 3 cells, changed once.", wrongs:[
       {v:14, tol:0, why:"That counts the rows. Each row holds 3 address cells."},
       {v:3, tol:0, why:"That’s the answer for a relational design, with one row in the members table. The flat file repeats the address in every loan row."},
       {v:17, tol:0, why:"That adds 14 and 3. Each of the 14 rows has all 3 cells, so multiply."}
@@ -987,7 +987,7 @@ ICA.addUnit({
       {t:"Containers, because they’re light and quick to start", ok:true, why:"Right. Containers share the host’s operating system, so they use little memory and start fast, and many fit on one server."},
       {t:"Virtual machines, because each copy needs its own full operating system", why:"A full operating system per copy wastes memory and makes each start slower. Nothing here needs separate operating systems."},
       {t:"Fifty physical servers, because apps can’t share hardware safely", why:"Virtualization and containers exist so that many workloads can share hardware safely."},
-      {t:"A SaaS app, because SaaS runs any code you upload", why:"SaaS is a finished app you use, not a place to run your own code. That’s PaaS or IaaS."}
+      {t:"Snapshots of one VM, because they restore in a second", why:"A snapshot saves a VM’s state so you can roll back. It doesn’t run 50 copies of an app."}
     ]}
    ],
    apply:{intro:"See virtualization on your own device. Nothing here needs new software.", tasks:[
@@ -1144,7 +1144,7 @@ ICA.addUnit({
         ["Generative AI","Creates new text, images, audio or code","Drafting an email, summarizing a meeting, rewriting a paragraph, or making an image or a spreadsheet formula"]
       ]},
       "[[generative-ai|Generative AI]] built into everyday software is the newest part. As of November 2026, examples include Microsoft’s Copilot in Windows and Microsoft 365, and Google’s Gemini in Android, Chromebooks and Google Workspace. Others are Apple Intelligence on recent Apple devices and Galaxy AI on Samsung phones. There are also standalone [[ai-assistant|AI assistants]] from several companies. Names, features and the devices that support them change every few months. So this lesson teaches what stays the same: how to ask, how to check, and what you’re sharing.",
-      "Most of these assistants run on [[large-language-model|large language models]] (Unit 6, Lesson 5). This is software trained on enormous amounts of text to predict which words are likely to come next. That’s why they’re fluent. It is also why fluent isn’t the same as correct."
+      "Most of these assistants run on [[large-language-model|large language models]] (Unit 6, Lesson 10). This is software trained on enormous amounts of text to predict which words are likely to come next. That’s why they’re fluent. It is also why fluent isn’t the same as correct."
     ]},
     {h:"What assistants are good at, and where they slip", body:[
       "An assistant is like a fast, well-read helper. It has never met you and sees only what you show it. Sometimes it makes things up with complete confidence.",
@@ -1163,19 +1163,19 @@ ICA.addUnit({
     {h:"Asking well: the parts of a good prompt", body:[
       "What you type into an AI tool is called a [[ai-prompt|prompt]]. Vague prompts get generic answers. Good prompts give the same information you’d give a new colleague:",
       {list:[
-        "**Goal:** what you want, in one sentence. “Write a reminder about Saturday’s beach clean-up.”",
+        "**Goal:** what you want, in one sentence. “Write a reminder about Saturday’s beach cleanup.”",
         "**Context:** the facts it can’t know. “We meet at 9:00 at the north parking lot. Bring gloves; we provide bags.”",
         "**Audience:** who will read it. “Volunteers aged 16 to 80, some of them new.”",
         "**Format and length:** “Under 80 words, friendly, with the time and place in the first line.”",
         "**Constraints:** what to avoid. “Don’t promise refreshments; we haven’t confirmed them.”",
         "**An example,** if you have one: “Match the tone of this message we sent last month: …”"
       ]},
-      {ex:"Weak prompt:\nwrite something about the beach clean\n\nBetter prompt:\nWrite a reminder for volunteers about our beach clean-up on Saturday 5 December. We meet at 9:00 at the north parking lot and finish by 12:00. Bring gloves and water; we provide bags. Readers are 16 to 80, some new to the group. Under 80 words, friendly, with the date, time and place in the first line. Don’t mention refreshments.", label:"Worked example: from a weak prompt to a better one"},
+      {ex:"Weak prompt:\nwrite something about the beach clean\n\nBetter prompt:\nWrite a reminder for volunteers about our beach cleanup on Saturday, December 5. We meet at 9:00 at the north parking lot and finish by 12:00. Bring gloves and water; we provide bags. Readers are 16 to 80, some new to the group. Under 80 words, friendly, with the date, time and place in the first line. Don’t mention refreshments.", label:"Worked example: from a weak prompt to a better one"},
       "Then **iterate**: treat the first answer as a draft and ask for changes (“shorter”, “less formal”, “two other versions”). Asking it to **ask you questions first** often works better than guessing what to include, and asking it to explain its answer makes mistakes easier to spot.",
       {tip:"Write prompts in the language you’re most comfortable in. Most major assistants work in many languages, though quality varies, and checking matters even more in a language you read less easily."},
       {h:"Your turn 1"},
-      "A school’s parents’ group needs a notice. Here is a weak prompt: `write a notice about the bake sale`. These are the facts: Saturday 12 December, 10:00 to 14:00, in the school hall; the money buys new library books; people who bake should bring cakes by 9:30; readers are parents, some of whom read English as a second language. Write a better prompt, in a notes app or on paper. Then check it against the model answer.",
-      {ex:"Write a notice for parents about our school bake sale on Saturday 12 December, 10:00 to 14:00, in the school hall. The money will buy new library books. Ask people who bake to bring their cakes by 9:30. Many readers speak English as a second language, so use short, plain sentences. Under 100 words, friendly, with the date, time and place in the first line. Don’t mention prices; we haven’t set them yet.", label:"Model answer"},
+      "A school’s parents’ group needs a notice. Here is a weak prompt: `write a notice about the bake sale`. These are the facts: Saturday, December 12, 10:00 to 14:00, in the school hall; the money buys new library books; people who bake should bring cakes by 9:30; readers are parents, some of whom read English as a second language. Write a better prompt, in a notes app or on paper. Then check it against the model answer.",
+      {ex:"Write a notice for parents about our school bake sale on Saturday, December 12, 10:00 to 14:00, in the school hall. The money will buy new library books. Ask people who bake to bring their cakes by 9:30. Many readers speak English as a second language, so use short, plain sentences. Under 100 words, friendly, with the date, time and place in the first line. Don’t mention prices; we haven’t set them yet.", label:"Model answer"},
       "Check that yours has all five parts: a **goal** (a notice), **context** (date, time, place, purpose), an **audience** (parents, some reading a second language), a **format** (length, tone, what goes first) and a **constraint** (something to leave out). Your wording can be different."
     ]},
     {h:"Checking what comes back", body:[
@@ -1187,13 +1187,13 @@ ICA.addUnit({
         ["Draft email or letter","Names, dates, amounts and promises are right, and the tone fits the reader."],
         ["Numbers or a formula","You can redo the calculation, or the formula gives the right answer on a few rows you already know."],
         ["Translation","The meaning, not just the words, survives. For anything important, ask a fluent speaker."],
-        ["Facts or references","Each one leads to a real source that says what the AI claims (Unit 6, Lesson 5)."],
-        ["Image","It doesn’t mislead, and it’s labeled as AI-made where that matters (Unit 6, Lesson 3)."]
+        ["Facts or references","Each one leads to a real source that says what the AI claims (Unit 6, Lesson 10)."],
+        ["Image","It doesn’t mislead, and it’s labeled as AI-made where that matters (Unit 6, Lesson 6)."]
       ]},
       {warn:"Asking “are you sure?” isn’t a check. The tool may simply confirm its own mistake. Check against something outside it: the source document, a calculator, an expert or a trusted reference."},
       {h:"Your turn 2"},
       "Here is a short source and an AI summary of it. For each point of the summary, find the sentence in the source that supports it. Count how many points the source **fully** supports.",
-      {ex:"The council met on 3 November. It agreed to keep the Eastside library open, but to close it on Mondays from January to save money. Opening hours on other days stay the same. The council will ask residents for their views on a mobile library van in the spring. No decision was made on the swimming pool roof, which will be discussed again in February.", label:"The source"},
+      {ex:"The council met on November 3. It agreed to keep the Eastside library open, but to close it on Mondays from January to save money. Opening hours on other days stay the same. The council will ask residents for their views on a mobile library van in the spring. No decision was made on the swimming pool roof, which will be discussed again in February.", label:"The source"},
       {ol:[
         "The Eastside library will stay open.",
         "From January, it will close on Mondays and Tuesdays.",
@@ -1214,12 +1214,12 @@ ICA.addUnit({
       {list:[
         "**Other people’s personal data** (a customer’s complaint with their name, a patient’s notes, a colleague’s appraisal) isn’t yours to share. Data-protection law (Unit 5) and your organization’s rules may forbid it. Remove names and identifying details, or don’t paste it at all.",
         "**Confidential information** (unreleased plans, contracts, passwords, account numbers, exam questions) stays out. The only exception is when your organization has approved the tool for exactly that.",
-        "**Meetings:** an assistant that records or transcribes a call is recording everyone on it. Get [[recording-consent|people’s agreement]] first, and follow the rules where you are (Unit 11, Lesson 3).",
+        "**Meetings:** an assistant that records or transcribes a call is recording everyone on it. Get [[recording-consent|people’s agreement]] first, and follow the rules where you are (Unit 11, Lesson 7).",
         "**Settings:** most assistants keep a history, and some use it to improve their models. Look in the settings for words like history, activity, data controls or model training, and decide what you’re comfortable with."
       ]},
       {h:"Your turn 3"},
       "Rewrite this request so that you could safely paste it into a free AI chatbot. Keep everything the AI needs to write a good reply, and remove everything that identifies the customer.",
-      {ex:"Write a polite reply to Mr Kenji Mori (kenji.mori@example.com, 0161 496 0874). His order #55821 arrived broken. Offer a replacement. Under 100 words.", label:"The request"},
+      {ex:"Write a polite reply to Mr. Kenji Mori (kenji.mori@example.com, 0161 496 0874). His order #55821 arrived broken. Offer a replacement. Under 100 words.", label:"The request"},
       {ex:"Write a polite reply to a customer whose order arrived broken. Offer a replacement. Under 100 words.", label:"Model answer"},
       "Check yours: no name, no email address, no phone number and no order number. You add those yourself when you send the reply from your own email."
     ]},
@@ -1261,7 +1261,7 @@ ICA.addUnit({
     ]},
     {id:"t1u12-l4-x4", after:2, type:"match", q:"Match each part of this prompt to its job.", pairs:[
       ["“Write a notice about the library’s new opening hours.”","Goal","It says what the assistant should produce."],
-      ["“From 1 March we open at 10:00, not 9:00, on weekdays.”","Context","The facts the assistant can’t know by itself."],
+      ["“From March 1 we open at 10:00, not 9:00, on weekdays.”","Context","The facts the assistant can’t know by itself."],
       ["“For parents and older residents.”","Audience","Who will read it shapes the words and the tone."],
       ["“Three short bullet points, under 60 words.”","Format","The shape and length of the answer."],
       ["“Don’t mention the reason for the change.”","Constraint","Something to leave out or avoid."]
@@ -1280,9 +1280,9 @@ ICA.addUnit({
       {t:"Ask a different AI tool to summarize it, and see if they agree", why:"Two tools can make the same mistake. The source document is the real check."}
     ]},
     {id:"t1u12-l4-x2", after:4, type:"spot", q:"Dmitri wants help replying to a customer, and starts typing this into a free AI chatbot. Tap every part he should remove or replace before sending it.", ask:"should be removed or replaced", parts:[
-      "Help me reply politely to this complaint from ", {t:"Mrs Ana Pereira", flag:true, why:"A customer’s full name is personal data. “A customer” is enough."},
+      "Help me reply politely to this complaint from ", {t:"Mrs. Ana Pereira", flag:true, why:"A customer’s full name is personal data. “A customer” is enough."},
       " (account ", {t:"4417 2290", flag:true, why:"An account number identifies a person and can help fraudsters. Leave it out."},
-      ", ", {t:"born 3 March 1961", flag:true, why:"A date of birth is personal data the AI doesn’t need to write a reply."},
+      ", ", {t:"born March 3, 1961", flag:true, why:"A date of birth is personal data the AI doesn’t need to write a reply."},
       "). Her order arrived ", {t:"two weeks late", flag:false, why:"The problem itself is what the AI needs, and it doesn’t identify anyone."},
       " and she wants ", {t:"a refund", flag:false, why:"What the customer is asking for is essential context, and not identifying."},
       ". Keep it ", {t:"under 100 words and friendly", flag:false, why:"Format and tone instructions are exactly what a good prompt includes."},
@@ -1291,7 +1291,7 @@ ICA.addUnit({
     {id:"t1u12-l4-x6", after:4, type:"mcq", q:"Priya’s employer has approved one AI assistant, used through her work account, for internal documents. She also has a free personal chatbot on her phone. She needs help with a draft about an unreleased product. What’s the best approach?", options:[
       {t:"Use the approved work tool, following the organization’s AI policy", ok:true, why:"Right. The organization has agreed data protections for that tool, and its policy says what’s allowed. Confidential material belongs only in approved tools."},
       {t:"Use whichever gives better answers, since all AI tools treat data the same way", why:"They don’t. How long data is kept, whether people review it and whether it trains models differ by product and by account type."},
-      {t:"Use the personal chatbot, then delete the chat afterwards", why:"Deleting may not remove every copy right away, and the information has already left the organization’s control."},
+      {t:"Use the personal chatbot, then delete the chat afterward", why:"Deleting may not remove every copy right away, and the information has already left the organization’s control."},
       {t:"Paste it into both and compare the answers", why:"That doubles the exposure of confidential information, including in an unapproved tool."}
     ]},
     {id:"t1u12-l4-x8", after:4, type:"explain", q:"Sara wants to paste a customer’s complaint, including the customer’s name and address, into a free AI chatbot to draft a reply. Explain why that may be a problem and what she could do instead.", hint:"Where does pasted text go? Whose data is it?", model:"Pasting into a cloud AI tool sends the text to the provider’s servers. What happens next depends on the product and the account. Some consumer services say that human reviewers may read conversations, or that they may use them to improve their models. A free personal account usually has no agreement protecting the data. The complaint also contains someone else’s personal data, which isn’t hers to share. Data-protection law or her organization’s rules may forbid it. She could remove the name and identifying details first, use a tool her organization has approved, or write the reply herself.", points:["Says pasted text goes to the provider’s servers", "Says what happens to it depends on the product and account (it may be reviewed or kept)", "Says it is someone else’s personal data, possibly protected by law or rules", "Suggests removing identifying details or using an approved tool"]},
@@ -1369,7 +1369,7 @@ ICA.addUnit({
       "Back ends often reply in JSON (Lesson 5). Here is the library’s reply after Mei taps Reserve. (`queue` is the number of people ahead of her.) What should the app show her?",
       {code:['{','  "status": "reserved",','  "book_id": "B12",','  "queue": 2,','  "ready_date": null','}'].join("\n"), lang:"txt", label:"The reply"},
       {ex:"Reserved. Two people are ahead of you. There is no collection date yet (ready_date is null: no value).", label:"Expected answer"},
-      "Now write the reply the back end might send when the book is ready on 4 December 2026. Expected: the same record with `\"queue\": 0` and `\"ready_date\": \"2026-12-04\"` (a date in quotes, as text)."
+      "Now write the reply the back end might send when the book is ready on December 4, 2026. Expected: the same record with `\"queue\": 0` and `\"ready_date\": \"2026-12-04\"` (a date in quotes, as text)."
     ]},
     {h:"Where the data is kept", body:[
       "An app’s data is in several places at once, for different reasons:",
@@ -1380,7 +1380,7 @@ ICA.addUnit({
         ["Backups and copies","Recovery if something fails or is deleted","Copies in another data center (Unit 2, Lessons 9 and 10)"],
         ["Logs","Troubleshooting and security","A record that M07 reserved B12 at 14:05"]
       ]},
-      "This explains everyday behavior. An app can show old information while you’re offline because it’s reading its cache. Changes you make offline wait until the app reconnects and syncs. If two devices changed the same thing, you can get a conflict (Unit 2, Lesson 7). Deleting an app removes its local copy. But your account’s data stays on the back end until you delete the account or ask the service to erase it (Unit 5, Lesson 3).",
+      "This explains everyday behavior. An app can show old information while you’re offline because it’s reading its cache. Changes you make offline wait until the app reconnects and syncs. If two devices changed the same thing, you can get a conflict (Unit 2, Lesson 7). Deleting an app removes its local copy. But your account’s data stays on the back end until you delete the account or ask the service to erase it (Unit 5, Lesson 6).",
       {h:"Your turn 3"},
       "Open an app you use often, such as a messaging, map or shopping app, and let it load fully. Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings). Use the app again and write down two things that still work and two that fail. Then turn Airplane mode off and watch the app catch up.",
       "Expected: things you looked at recently still show, because they are cached on your device (the front end). Sending a message, searching for something new or paying fails, because those need the back end."
@@ -1393,8 +1393,8 @@ ICA.addUnit({
       "Knowing the layers turns “the app’s broken” into a question you can answer. Combine it with the troubleshooting method from Unit 7:",
       {table:[
         ["What you notice","Most likely layer","What to try"],
-        ["Only you, only in the app; the website works","The front end on your device","Update or restart the app, or clear its cache (Unit 7, Lesson 3)"],
-        ["Nothing works on your Wi-Fi, but it’s fine on mobile data","Your network","Restart the router; suspect DNS (Unit 4, Lesson 2)"],
+        ["Only you, only in the app; the website works","The front end on your device","Update or restart the app, or clear its cache (Unit 7, Lesson 6)"],
+        ["Nothing works on your Wi-Fi, but it’s fine on mobile data","Your network","Restart the router; suspect DNS (Unit 4, Lesson 4)"],
         ["An error such as 500 or 503 for everyone","The back end or its servers","Check the service’s status page, then wait"],
         ["The same wrong detail in the app and on the website","The data in the database","Contact the service; it’s their record to correct"],
         ["Odd suggestions, or a summary that’s wrong","The AI feature","Ignore it or report it, and check the source"]
@@ -1410,7 +1410,7 @@ ICA.addUnit({
         ["3. Applications and software (18%)","Unit 1, Lessons 7 and 8 (operating systems and apps); Units 8 to 11 (everyday work apps); this unit, Lesson 10 (AI)"],
         ["4. Software development concepts (13%)","This unit, Lessons 1 to 4, then Making with Code"],
         ["5. Data and database fundamentals (13%)","Unit 2 (files and backups); Unit 9 (spreadsheets); this unit, Lessons 5 to 7"],
-        ["6. Security (19%)","Unit 3 (security); Unit 4, Lesson 3 (router security); Unit 5 (privacy)"]
+        ["6. Security (19%)","Unit 3 (security); Unit 4, Lesson 6 (router security); Unit 5 (privacy)"]
       ]},
       "CompTIA’s exam page lists a maximum of 70 questions. The Check questions in each lesson and the checkpoint at the end of each unit are good practice, and the exercises below are written in a similar style."
     ]},
@@ -1457,7 +1457,7 @@ ICA.addUnit({
     ], hint2:"First work out the queries per minute, then multiply by the minutes in an hour."},
     {id:"t1u12-l5-x3", after:4, type:"match", q:"Match each symptom to the layer most likely to be at fault.", pairs:[
       ["After an update, the app crashes on Kenji’s phone, but the website works","The front end on his device","One device and one app version: the problem is local."],
-      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","5xx codes mean something failed on the server side (Unit 4, Lesson 4)."],
+      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","5xx codes mean something failed on the server side (Unit 4, Lesson 7)."],
       ["Nothing loads on home Wi-Fi, but everything works on mobile data","The home network","Same app, different network: the network is the difference."],
       ["Your address is wrong both in the app and on the website","The data in the database","Both front ends read the same record, so the stored data is wrong."],
       ["“You might also like” keeps suggesting books for small children to an adult who never borrows them","The recommendation (AI) feature","Predictions from patterns can be off while the rest of the app works fine."]
@@ -1557,7 +1557,7 @@ ICA.addUnit({
       {t:"The cloud is always cheaper than owning hardware", why:"Not always: a steady workload can cost more in the cloud. The argument here depends on the uneven demand."},
       {t:"The provider becomes responsible for the studio’s files", why:"Data stays the customer’s responsibility in every cloud model."},
       {t:"Servers that the studio owns itself can’t be used for video editing", why:"Owned servers can do the same work. The question is paying for them when they are not in use."},
-      {t:"It can add capacity when needed and pay only for what it uses", ok:true, why:"Rapid elasticity and measured service suit workloads that rise and fall: rent for the busy weeks, release it afterwards."}
+      {t:"It can add capacity when needed and pay only for what it uses", ok:true, why:"Rapid elasticity and measured service suit workloads that rise and fall: rent for the busy weeks, release it afterward."}
     ]},
     {id:"t1u12-cp12", lesson:"t1u12-l4", level:3, q:"An AI assistant writes Lucía a short Python loop to total a list of prices. She doesn’t fully follow it. What should she do before using it?", options:[
       {t:"Test it on a small list with a known total, and ask about each line", ok:true, why:"A test with a known answer checks the result outside the tool, and an explanation helps her understand and maintain the code."},
@@ -1727,7 +1727,7 @@ ICA.addUnit({
      {t:"The internet service provider’s", why:"The ISP only carries traffic; it has no say in file-sharing settings."}
    ]},
    {id:"t1u12-q27", lesson:"t1u12-l11", level:3, q:"A ticket website suddenly gets 50 times its normal traffic when a big concert goes on sale, then quiets down an hour later. Which cloud characteristic helps most?", options:[
-     {t:"Rapid elasticity", ok:true, why:"Capacity can grow for the rush and shrink afterwards, often automatically."},
+     {t:"Rapid elasticity", ok:true, why:"Capacity can grow for the rush and shrink afterward, often automatically."},
      {t:"Broad network access", why:"That means reaching the service from many kinds of device. It doesn’t add capacity."},
      {t:"Measured service", why:"Metering affects what they pay, not how fast they can grow."},
      {t:"Resource pooling", why:"Pooling is why spare capacity exists. But the ability to grow and shrink quickly is elasticity."}
@@ -1760,7 +1760,7 @@ ICA.addUnit({
    {id:"t1u12-q32", lesson:"t1u12-l4", level:2, q:"Fatima wants to use an AI note-taker in a video call with clients. What should she do first?", options:[
      {t:"Tell everyone and get their agreement", ok:true, why:"She should also follow the rules where people are. Recording or transcribing captures everyone on the call. Consent and local rules come first."},
      {t:"Nothing: note-takers are built into the app", why:"Being built in doesn’t remove the need for people’s agreement."},
-     {t:"Turn it on quietly and mention it afterwards", why:"Telling people afterwards doesn’t give them the choice, and may break the law or company policy."},
+     {t:"Turn it on quietly and mention it afterward", why:"Telling people afterward doesn’t give them the choice, and may break the law or company policy."},
      {t:"Use it only if the call is longer than an hour", why:"The length of the call doesn’t change whether people agreed to be recorded."}
    ]},
    {id:"t1u12-q33", lesson:"t1u12-l4", level:2, q:"Which statement about text you paste into a cloud AI tool is accurate?", options:[
@@ -1915,8 +1915,8 @@ ICA.addUnit({
      {t:"None", why:"The function uses `return`, so it hands back a value instead of None."}
    ]},
    {id:"t1u12-q56", lesson:"t1u12-l8", level:1, q:"In `book.renew()`, what is `renew()`?", options:[
-     {t:"A method: an action that belongs to the book object", ok:true, why:"A dot joins the object to its method, and the brackets call it."},
-     {t:"A property: a fact about the book, such as its title or due date", why:"Properties are read without brackets, such as `book.title`."},
+     {t:"A method: an action that belongs to the book object", ok:true, why:"A dot joins the object to its method, and the parentheses call it."},
+     {t:"A property: a fact about the book, such as its title or due date", why:"Properties are read without parentheses, such as `book.title`."},
      {t:"A constant", why:"Constants are fixed values, usually named in capitals."},
      {t:"A list", why:"Lists use square brackets."}
    ]},
@@ -1929,7 +1929,7 @@ ICA.addUnit({
    {id:"t1u12-q58", lesson:"t1u12-l8", level:2, q:"Python’s `math` library has a function `sqrt`. Which line uses it correctly after `import math`?", options:[
      {t:"`print(math.sqrt(81))`", ok:true, why:"The dot says the function comes from the math library; this shows 9.0."},
      {t:"`print(sqrt.math(81))`", why:"The library name comes first, then the function: math.sqrt."},
-     {t:"`print(math sqrt 81)`", why:"A function call needs a dot between library and function, and brackets around the input."},
+     {t:"`print(math sqrt 81)`", why:"A function call needs a dot between library and function, and parentheses around the input."},
      {t:"`print(\"math.sqrt(81)\")`", why:"The quotes make it text, so Python would print the words instead of calculating."}
    ]},
    {id:"t1u12-q59", lesson:"t1u12-l2", level:1, q:"In JSON, what does `\"phones\": [\"0161 496 0012\", \"0161 496 0013\"]` hold?", options:[
@@ -2067,7 +2067,7 @@ ICA.addUnit({
         "**[[sw-object|Objects]]:** bundles of related data (**properties**, also called attributes) and actions (**methods**). A `book` object might have `title` and `due_date` properties and a `renew()` method. Designing programs around objects is **object-oriented programming**."
       ]},
       "Floats are approximate: because computers store fractions in binary, `0.1 + 0.2` gives `0.30000000000000004` in Python and JavaScript. Code that handles money often stores whole cents as integers, or uses a special decimal type.",
-      "Choosing the wrong type causes familiar bugs: a postal code stored as a number loses its leading zero; prices stored as text can’t be added up, and in some languages `\"10\" + \"5\"` becomes `\"105\"`; a checkbox recorded as “yes”, “Yes” and “Y” can’t be counted reliably. Spreadsheets have the same problem with cells (Unit 9, Lesson 1)."
+      "Choosing the wrong type causes familiar bugs: a postal code stored as a number loses its leading zero; prices stored as text can’t be added up, and in some languages `\"10\" + \"5\"` becomes `\"105\"`; a checkbox recorded as “yes”, “Yes” and “Y” can’t be counted reliably. Spreadsheets have the same problem with cells (Unit 9, Lesson 6)."
      ],
      pro:[
       "Languages differ in **typing**. Statically typed languages (C, Java, Swift, Rust) fix each variable’s type when the code is written and check it before running. Dynamically typed languages (Python, JavaScript) attach types to values and check them as the program runs. Weakly typed behavior, such as JavaScript turning `\"5\" + 1` into `\"51\"`, converts between types automatically; Python refuses and raises a `TypeError`.",
@@ -2402,7 +2402,7 @@ ICA.addUnit({
         "**Actions** an assistant takes for you (sending, deleting, booking): review them first."
       ]},
       "Where AI features appear varies by product, account type and country, and many are paid extras or limited to recent devices. When you start a new job or course, ask which AI tools are approved, and check the settings of the ones built into what you already use.",
-      "Unit 6, Lesson 5 explains how chatbots produce answers and how to check them; Making with Code Unit 11 covers AI coding tools.",
+      "Unit 6, Lesson 10 explains how chatbots produce answers and how to check them; Making with Code Unit 11 covers AI coding tools.",
       "A useful habit: when a new AI button appears in an app you use, find out what it sends, to whom, and whether you can switch it off, before you rely on it."
      ],
      pro:[
@@ -2435,7 +2435,7 @@ ICA.addUnit({
       "Treat the first answer as a draft, not a final product."
      ],
      builder:[
-      {ex:"Weak: write something about the beach clean\n\nBetter: Write a reminder for volunteers about our beach clean-up on Saturday 5 December, 9:00–12:00, meeting at the north parking lot. Bring gloves and water; we provide bags. Readers are 16 to 80, some new. Under 80 words, friendly, date, time and place in the first line. Don’t mention refreshments.", label:"Example"},
+      {ex:"Weak: write something about the beach clean\n\nBetter: Write a reminder for volunteers about our beach cleanup on Saturday, December 5, 9:00–12:00, meeting at the north parking lot. Bring gloves and water; we provide bags. Readers are 16 to 80, some new. Under 80 words, friendly, date, time and place in the first line. Don’t mention refreshments.", label:"Example"},
       "Techniques that help:",
       {list:[
         "**Give an example** of the tone or format you want.",
@@ -2444,7 +2444,7 @@ ICA.addUnit({
         "**Ask it to explain** its answer or show its working, which makes errors easier to spot.",
         "**Paste the source** you want it to use, rather than relying on what it remembers (after removing private details)."
       ]},
-      "Common fixes: too generic, add context; too long, give a word limit; wrong tone, describe the reader or give an example; wrong facts, paste the source and ask it to use only that; not what you meant, ask it to restate your request in its own words before it answers.",
+      "Common fixes: if the answer is too generic, add context. If it’s too long, give a word limit. If the tone is wrong, describe the reader or give an example. If facts are wrong, paste the source and ask it to use only that. If it isn’t what you meant, ask it to restate your request in its own words before it answers.",
       "If you use an assistant at work or school, follow its rules about what you may paste (see {{ai-privacy-disclosure}}).",
       "Good prompts save time twice: you get a better first draft, and you spend less time fixing it."
      ],
@@ -2510,9 +2510,9 @@ ICA.addUnit({
       ]},
       "Systems are often described in [[three-tier|three tiers]]: presentation (front end), logic (back end) and data (database). Important checks must be repeated on the back end, because users control what their own devices send.",
       "Data is stored in several places: the back-end database (the source of truth), caches on your device (speed and offline use), backups and logs. Deleting an app removes the local copy, not your account’s data.",
-      "To diagnose a fault: only you, only in the app suggests the front end; only on one network suggests your network; 500 or 503 errors for everyone suggest the back end; the same wrong detail everywhere suggests the stored data. A service’s [[status-page|status page]] often settles it.",
+      "To find a fault, look at who is affected and where. If only you have the problem, and only in the app, suspect the front end. If it happens only on one network, suspect your network. If everyone gets 500 or 503 errors, suspect the back end. If the same wrong detail shows everywhere, suspect the stored data. A service’s [[status-page|status page]] often settles it.",
       "Apps also depend on other companies’ services through their APIs: maps, payments, signing in with another account, and AI features. When one of those has an outage, parts of many different apps fail at once.",
-      "On the web you can watch a front end ask its back end for data in the browser’s developer tools (Making with Code Unit 1, Lesson 5)."
+      "On the web you can watch a front end ask its back end for data in the browser’s developer tools (Making with Code Unit 1, Lesson 9)."
      ],
      pro:[
       "Front ends and back ends commonly exchange JSON over HTTPS, in REST-style APIs (resources addressed by URLs, with methods such as GET and POST) or other styles such as GraphQL. Web apps may render pages on the server, in the browser (single-page apps), or a mix; MDN describes server-side code as choosing which content to return, and client-side code as presenting it.",
@@ -2537,7 +2537,7 @@ ICA.addUnit({
    {id:"scripting-language", term:"Scripting language", def:"A programming language used for short programs (scripts) that automate tasks or control other software, such as shell scripts, PowerShell, Python or JavaScript in web pages.", codex:"programming-language-types"},
    {id:"markup-language", term:"Markup language", def:"A language that labels the parts of a document, such as headings and links, rather than giving step-by-step instructions. HTML, XML and Markdown are markup languages.", codex:"programming-language-types"},
    {id:"query-language", term:"Query language", def:"A language for asking a database for data or changing it. SQL is the most common.", codex:"programming-language-types"},
-   {id:"data-type", term:"Data type", def:"The kind of value something is (such as text, a whole number or true/false), which decides how it’s stored and what can be done with it.", codex:"data-types-basics"},
+   {id:"data-type", term:"Data type", def:"The kind of value something is (such as text, a whole number or true or false), which decides how it’s stored and what can be done with it.", codex:"data-types-basics"},
    {id:"char-type", term:"Character (char)", def:"A data type holding one letter, digit or symbol, such as 'B' or '7'. Some languages simply use a one-letter string instead.", codex:"data-types-basics"},
    {id:"variable-code", term:"Variable (in code)", def:"A named place in a program where a value is kept, and which can be given a new value as the program runs.", codex:"data-types-basics"},
    {id:"identifier", term:"Identifier", def:"The name given to something in code, such as a variable, constant or function. Good identifiers say what the thing means.", codex:"data-types-basics"},
@@ -2598,8 +2598,8 @@ ICA.addUnit({
    {id:"sw-loop", term:"Loop", def:"Code that repeats some steps, either once for each item in a list or while a condition stays true.", codex:"code-planning"},
    {id:"sw-library", term:"Library (code)", def:"A collection of ready-made code that programs can borrow instead of writing it themselves, such as Python’s math library.", codex:"data-types-basics"},
    {id:"sw-object", term:"Object", def:"A bundle of related data (its properties) and actions (its methods). A book object might have a title and a renew() action.", codex:"data-types-basics"},
-   {id:"sw-property", term:"Property", def:"A fact stored in an object, read with a dot and no brackets, such as book.title. Also called an attribute.", codex:"data-types-basics"},
-   {id:"sw-method", term:"Method", def:"An action that belongs to an object, called with a dot and round brackets, such as book.renew() or name.upper().", codex:"data-types-basics"},
+   {id:"sw-property", term:"Property", def:"A fact stored in an object, read with a dot and no parentheses, such as book.title. Also called an attribute.", codex:"data-types-basics"},
+   {id:"sw-method", term:"Method", def:"An action that belongs to an object, called with a dot and parentheses, such as book.renew() or name.upper().", codex:"data-types-basics"},
    {id:"sw-json", term:"JSON", def:"A text format for data that labels every value, such as \"name\": \"Priya\". Curly brackets hold a record, square brackets hold a list, and null means no value.", codex:"structured-unstructured-data"},
    {id:"sw-null", term:"null", def:"A value that means “no value”: the label is there, but nothing is stored for it. Python calls it None.", codex:"structured-unstructured-data"},
    {id:"sw-database", term:"Database", def:"An organized store of data, managed by software, that many people and apps can search and change. It may be relational (linked tables) or non-relational.", codex:"flat-files-vs-databases"},

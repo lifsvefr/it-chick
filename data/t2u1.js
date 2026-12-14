@@ -73,7 +73,7 @@ ICA.addUnit({
         "At the end of the paragraph, add a few words of your own, before `</p>`. They should appear in the Preview in normal text.",
         "Add a third line: `<p>Everyone is welcome.</p>`. A second paragraph should appear under the first one."
       ]},
-      "Your page no longer says Green Corner Garden, so **Check** would now complain. That’s fine: your ✓ for the challenge stays. To try other code from now on, use the Web Lab’s **Blank page**. It has a tab each for HTML, CSS and JavaScript, a live Preview, and nothing to check or pass. Whatever you write there stays on this device until you change it. **Start again** brings back its starting example."
+      "Your page no longer says Green Corner Garden, so **Check** would now complain. That’s fine: your ✓ for the challenge stays. To try other code from now on, use the Web Lab’s **Blank page**. It has a tab each for HTML, CSS and JavaScript, a live Preview, a Console, and nothing to pass or grade. Whatever you write there stays on this device until you change it. **Start again** brings back its starting example."
     ]},
     {h:"One page, many files", body:[
       "Most pages need more than one file. While the browser reads the HTML, it finds lines that name **other** files, and it asks the server for each one. MDN sorts the files of a website into two groups:",
@@ -91,7 +91,7 @@ ICA.addUnit({
       "When the browser reaches this line, it sends a **new request**: “please send tomatoes.jpg”. Every file is a separate request with its own response. So a page with one HTML file and three photos needs at least four requests. A CSS file can name more files in turn, such as fonts. Real news and shopping pages often need dozens.",
       {h:"Your turn 3"},
       {ol:[
-        "Open the Web Lab **Blank page** (the **Try in Web Lab** link above the image line). In the **HTML** tab, add the image line from the box above at the end, on a new line.",
+        "Open the Web Lab **Blank page** from **Labs**, so that its starting example is still there. In the **HTML** tab, add the image line from the box above at the end, on a new line.",
         "Look at the Preview. The Web Lab has no file called tomatoes.jpg. So the browser asks for it and gets nothing back.",
         "You should see the words **Ripe tomatoes on the vine** where the photo would be. Some browsers also show a small broken-picture icon.",
         "Notice that the heading, the paragraph and the button are still there. A missing file breaks only its own part of the page."
@@ -178,7 +178,7 @@ ICA.addUnit({
      }, write:"The address of one photo (or a note that your browser didn’t offer it)."}
    ], proof:"Your own small page with one heading and two paragraphs. The separate address of one photo, or a note that your browser didn’t offer it."},
    read:[
-     {book:"mdn", where:"Getting started modules → Web standards → “How the web works”", note:"The client–server picture with MDN’s house-and-shop comparison."},
+     {book:"mdn", where:"Getting started modules → Web standards → “How the web works”", note:"The client–server picture, with MDN’s comparison of a house and a store."},
      {book:"mdn", where:"Getting started modules → Web standards → “How browsers load websites”", note:"The rendering stages from this lesson, with a worked example."}
    ]
   },
@@ -194,7 +194,7 @@ ICA.addUnit({
    learn:[
     {h:"The journey, step by step", body:[
       {lead:"A page arrives through a short conversation between the browser and the server. Each step has a job."},
-      "One extra step **needs a computer** and is optional.",
+      "One optional step later in this lesson **needs a computer**.",
       "Here is what happens when Amara types `https://cafe-luna.example/menu/` and presses Enter. For the first three steps, you only need the idea. The links open short reference pages if you want more.",
       {ol:[
         "**Read the address.** The browser splits the URL into its parts: the scheme `https`, the domain `cafe-luna.example` and the path `/menu/` (see {{url-anatomy}}).",
@@ -217,7 +217,7 @@ ICA.addUnit({
     {h:"What a simple server does", body:[
       "For a simple site, a web server is mostly a very fast file finder. You give it a folder of files, and it turns each address into a file in that folder.",
       {ex:"Site folder on the server:  cafe-luna/\n\ncafe-luna.example/about.html\n  → cafe-luna/about.html\n\ncafe-luna.example/images/cake.jpg\n  → cafe-luna/images/cake.jpg\n\ncafe-luna.example/menu/\n  → cafe-luna/menu/index.html", label:"Worked example: addresses become file paths", mono:true},
-      "Look at the last line. When an address ends in a folder name and a `/`, most servers send the file called [[index-html|index.html]] inside that folder. That’s why every site’s home page is a file called `index.html`: the bare address `cafe-luna.example/` means “the index.html at the top”.",
+      "Look at the last line. When an address ends in a folder name and a `/`, most servers send the file called [[index-html|index.html]] inside that folder. That’s why the home page of a simple site is a file called `index.html`: the bare address `cafe-luna.example/` means “the index.html at the top”.",
       {h:"Your turn 1"},
       "The same café site has these four addresses. On paper or in your notes, write the file that a simple server sends for each one. Then compare with the answers on the next card.",
       {ex:"a) cafe-luna.example/contact.html\nb) cafe-luna.example/events/\nc) cafe-luna.example/\nd) cafe-luna.example/images/logo.png", label:"Which file?", mono:true},
@@ -286,7 +286,7 @@ ICA.addUnit({
         "**“404 means the website is broken.”** It means one address didn’t match a file. On your own site, it usually points straight at a typo or a wrong folder.",
         "**“304 is an error.”** It means the browser’s saved copy is still good, so nothing had to be downloaded again.",
         "**“The server picks which files the page needs.”** The browser decides, by reading the HTML and asking for each file it names.",
-        "**“The home page can have any name.”** For the bare address to work, the top-level home page must be called `index.html`.",
+        "**“The home page can have any name.”** On most hosts, the bare address works only if the top-level home page is called `index.html`.",
         "**“The file extension doesn’t matter online.”** Hosts choose the content type from it, and the browser trusts that label."
       ]}
     ]}
@@ -346,7 +346,7 @@ ICA.addUnit({
      ], write:"What each not-found page said, and which one was more helpful."}
    ], proof:"Three annotated addresses with your guess at the file behind each. Notes on two not-found pages."},
    read:[
-     {book:"mdn", where:"Getting started modules → Web standards → “How the web works”", note:"DNS, HTTP and the 200 OK message, with MDN’s house-and-shop comparison."},
+     {book:"mdn", where:"Getting started modules → Web standards → “How the web works”", note:"DNS, HTTP and the 200 OK message, with MDN’s comparison of a house and a store."},
      {book:"mdn", where:"HTTP → Reference → “HTTP response status codes”", note:"The full list. You only need the five codes from this lesson."}
    ]
   },
@@ -498,7 +498,7 @@ ICA.addUnit({
       {t:"Change the paragraph’s text to Good morning!", why:"The change happens only after a click: find, wait, change."}
     ]}
    ],
-   apply:{intro:"Build a tiny page of your own in all three languages. Everything works in the Web Lab on a phone.", tasks:[
+   apply:{intro:"Build a tiny page of your own in all three languages. You can do all of it in the Web Lab.", tasks:[
      {t:"Your own three-language page", how:[
        "Open the Web Lab **Blank page**. In the **HTML** tab, delete everything that is there. Write all of this page in the HTML tab.",
        "Write a heading, one paragraph, an empty paragraph `<p id=\"out\"></p>` and a button `<button id=\"go\">…</button>` with a label of your choice.",
@@ -656,7 +656,7 @@ ICA.addUnit({
     ]},
     {id:"t2u1-l2-x7", type:"explain", q:"On a slow connection, a café’s CSS and JavaScript files fail to load, but the HTML arrives. Explain what visitors see, and why makers put essential content such as opening hours in the HTML.", hint:"What is each language’s job? Which one is the page itself?", model:"Each language has its own job. HTML says what the content is. CSS decides how it looks. JavaScript makes it respond. Because they are separate, the page degrades instead of disappearing. Without CSS, visitors still get all the content in the browser’s default styles: a basic font, big headings, blue underlined links, one long column. Without JavaScript, buttons don’t respond. That is why essential content goes in the HTML. Opening hours written there reach every visitor. Hours added only by a script are lost if the script fails. This is progressive enhancement.", points:["Names the three jobs: content (HTML), look (CSS), behavior (JavaScript)","Says the content still shows, plainly styled, without CSS","Says interactive parts stop working without JavaScript","Says essential content belongs in the HTML (progressive enhancement)"]}
    ],
-   apply:{intro:"Break a page on purpose, three ways, so you’ll recognize each kind of failure later. Everything works in the Web Lab on a phone.", tasks:[
+   apply:{intro:"Break a page on purpose, three ways, so you’ll recognize each kind of failure later. You can do all of it in the Web Lab.", tasks:[
      {t:"Break it, three ways", how:[
        "In **Color a heading**, add a second declaration under the color, such as `font-size: 48px;`. Then delete the semicolon after the color. Which styles stop working? Put it back.",
        "On the Web Lab **Blank page**, in the **HTML** tab, write a paragraph with a word in **bold**: `<p>Open <b>every</b> day</p>`. `<b>` makes text bold. Now delete `</b>` and add a second paragraph under it. What happens to the second paragraph? Put `</b>` back.",
@@ -764,7 +764,7 @@ ICA.addUnit({
         "**“A space in a file name is harmless.”** It becomes `%20` in the address, and one forgotten `%20` is a broken link.",
         "**“I can send someone my file:/// address.”** It points into your own drive. They need a published address.",
         "**“The file is called index.html because File Explorer says so.”** With extensions hidden, it may be `index.html.txt`. Turn extensions on.",
-        "**“The home page can be called Home.html.”** For the bare address to work, it must be exactly `index.html`."
+        "**“The home page can be called Home.html.”** On most hosts, the bare address works only if it is called exactly `index.html`, in lowercase."
       ]}
     ]}
    ],
@@ -986,7 +986,7 @@ ICA.addUnit({
       {key:"Write code in a text editor or a code editor, never in a word processor."}
     ]},
     {h:"Smart quotes and other hidden changes", body:[
-      "Word processors try to help in ways that wreck code. The worst is **smart quotes**. As you type, Word, Google Docs, Apple’s TextEdit (in its rich-text mode) and the iPhone keyboard replace straight quotes `\"` and `'` with curly ones “ ” and ‘ ’. These are [[smart-quote|smart quotes]]. They look nicer in an essay, but to a browser they’re completely different characters.",
+      "Word processors try to help in ways that wreck code. The worst is **smart quotes**. As you type, Word, Google Docs, Apple’s TextEdit and the iPhone keyboard replace straight quotes `\"` and `'` with curly ones “ ” and ‘ ’. These are [[smart-quote|smart quotes]]. They look nicer in an essay, but to a browser they’re completely different characters.",
       "Here is what happens when curly quotes reach a browser. This HTML was pasted from a document:",
       {code:'<a href=“menu.html”>Menu</a>\n<img src=“cake.jpg” alt=“A lemon cake”>', lang:"html", label:"Broken: curly quotes", cap:"The browser doesn’t see quotes at all. The link goes to an address that includes the curly characters, so it fails. The image’s description is cut to “A, and `lemon` and `cake”` are read as two meaningless extra words."},
       "In JavaScript it’s worse. This line is a syntax error, so it stops the whole script (Chrome reports `Invalid or unexpected token`):",
@@ -1072,7 +1072,7 @@ ICA.addUnit({
         ["Windows 11 or 10","Open **Notepad**. Paste the HTML. Choose **File → Save as**, open the `my-first-site` folder inside `web-projects`, set **Save as type** to **All files**, and save as `index.html`. Do the same for `style.css` and `script.js` (**File → New** for each). Then double-click `index.html` in File Explorer"],
         ["Mac","In **TextEdit**, choose **Format → Make Plain Text**, paste the HTML and save it in `my-first-site` as `index.html`. If TextEdit asks about the extension, choose **Use .html**. Do the same for the other two files. Then double-click `index.html` in Finder"],
         ["Chromebook","Go to **vscode.dev** in Chrome. Choose **Open Folder**, pick `my-first-site` and allow access. Make the three files with **File → New File**, paste, and save each with its name. Then open `index.html` from the **Files** app in Chrome"],
-        ["Phone","Open **MDN Playground** at `developer.mozilla.org/en-US/play`. Paste only the five lines inside `<body>…</body>` into the HTML box, the CSS into the CSS box and the script into the JavaScript box. The playground joins them for you, so it needs no `link` or `script` lines"]
+        ["Phone","Open **MDN Playground** at `developer.mozilla.org/en-US/play`. Paste only the four lines inside `<body>…</body>` into the HTML box, the CSS into the CSS box and the script into the JavaScript box. The playground joins them for you, so it needs no `link` or `script` lines"]
       ]},
       "**What you should see:** the heading **Café Luna** in brown, the two short paragraphs and a gold button. Tap or click the button: **Hello!** changes to **Good morning!** If the heading is black, the CSS didn’t load: check the file name `style.css` letter by letter, and check that all three files are in the same folder. If the button does nothing, check `script.js` the same way.",
       {tip:"On a computer, keep these three files. Lesson 9 opens them again to watch the browser request each one."}
@@ -1100,7 +1100,7 @@ ICA.addUnit({
       "<p class=", {t:"\"intro\"", flag:false, why:"Straight double quotes: fine."}, ">Hi</p>\n<a href=",
       {t:"“menu.html”", flag:true, why:"Curly quotes. The browser treats them as part of the address, so the link goes nowhere."}, ">Menu</a>\n<script>\n",
       {t:"const name = ‘Amara’;", flag:true, why:"Curly single quotes aren’t string quotes in JavaScript: a syntax error that stops the whole script."}, "\n",
-      {t:"console.log(\"Hi \" + name);", flag:false, why:"Straight quotes and correct brackets: fine (if the line above were fixed)."}, "\n<\/script>"
+      {t:"console.log(\"Hi \" + name);", flag:false, why:"Straight quotes and correct parentheses: fine (if the line above were fixed)."}, "\n<\/script>"
     ]},
     {id:"t2u1-l4-x3", type:"mcq", q:"Lucía typed her first page in TextEdit on her Mac, saved it as index.html, and opened it in a browser. The page shows her tags, like `<h1>`, as visible text. What went wrong?", after:2, options:[
       {t:"She typed in rich-text mode, so TextEdit saved her tags as text to display", ok:true, why:"Right. In rich-text mode TextEdit treats what you type as words to show, so the saved page displays her code as text. Choose **Format → Make Plain Text** first, then save."},
@@ -1132,7 +1132,7 @@ ICA.addUnit({
    apply:{intro:"Set up somewhere to write code on the device you’ll use most.", tasks:[
      {t:"Set up your editor", how:{
        win:["These steps are for Windows 11 and Windows 10. **Quick start:** you already used Notepad in Your turn 3. Check that your three files show as `index.html`, `style.css` and `script.js` in File Explorer, with extensions visible (Lesson 5).","**Optional, recommended:** download VS Code from code.visualstudio.com. Use the official site and avoid look-alike download sites. Install it. Then choose **File → Open Folder** and open `my-first-site`. Your three files appear in the sidebar, in color."],
-       mac:["**Quick start:** in **TextEdit → Settings**, under **New Document**, choose **Plain text**. Under **Open and Save**, check **Display HTML files as HTML code instead of formatted text**. Unticking **Smart quotes** under New Document helps too.","**Optional, recommended:** download VS Code from code.visualstudio.com and drag it into **Applications**. Open it, then choose **File → Open Folder** and open `my-first-site`."],
+       mac:["**Quick start:** in **TextEdit → Settings**, under **New Document**, choose **Plain text**. Under **Open and Save**, check **Display HTML files as HTML code instead of formatted text**. Turning off **Smart quotes** under New Document helps too.","**Optional, recommended:** download VS Code from code.visualstudio.com and drag it into **Applications**. Open it, then choose **File → Open Folder** and open `my-first-site`."],
        chromeos:["**Quick start:** you already used vscode.dev in Your turn 3. Add it to your bookmarks.","**Optional:** if your Chromebook allows Linux, turn it on in **Settings → About ChromeOS → Developers → Linux development environment → Set up**. Then install the Linux .deb version of VS Code from code.visualstudio.com. Choose the ARM64 build if your Chromebook has an ARM chip. Managed school or work Chromebooks may not allow this."],
        phone:["Keep Smart Punctuation off on iPhone and iPad while you code (Your turn 2).","Use the Web Lab for this track. For bigger experiments, bookmark MDN Playground or vscode.dev; both work in a phone’s browser, with less space."]
      }, write:"Which editor you’ll use, and on which device."}
@@ -1154,7 +1154,7 @@ ICA.addUnit({
    learn:[
     {h:"Every page is open to read", body:[
       {lead:"The quickest way to learn how the web is built is to look at how real pages are built. Browsers make that easy on purpose."},
-      "Your turn 1 works on an **Android phone or a computer**. Your turns 2 and 5 **need a computer**. Your turns 3 and 4 **work on any phone**.",
+      "Your turn 1 works on an **Android phone or a computer**. Your turns 2 and 5 **need a computer**.",
       "Everything that runs in your browser arrives as [[source-code|source code]]: HTML, CSS and JavaScript. Your browser can show you all of it. What you **can’t** see is anything that stays on the server: the programs that build pages, the databases behind a store, other people’s data, passwords. Reading a page’s code is normal, legal and how many web developers learned.",
       "Reading isn’t copying, though. A site’s text, images and design are protected by copyright like any other creative work (see {{copyright-basics}}). Learn techniques from what you see, but don’t take whole pages, designs or articles. Small code samples that are clearly offered for reuse are different. MDN, for example, releases its code samples under CC0, so anyone may reuse them freely.",
       "Browsers give you two ways in. **View source** shows the HTML file exactly as the server sent it. The [[devtools|developer tools]] (DevTools) show the page as it is **now**, with panels for its HTML and CSS, its JavaScript, and every file it loaded. The main browsers on computers have both, built in and free. This lesson covers view source and the Inspector; Lesson 9 covers the Console and the Network panel."
@@ -1222,7 +1222,7 @@ ICA.addUnit({
       {ol:[
         "Open the Web Lab **Blank page**.",
         "In the **HTML** tab, under what is there, add `<h1>Payment received</h1>` and `<p>Amount: 5,000 dollars</p>`.",
-        "Look at the Preview: a convincing “payment” page, made in one minute with two lines of HTML.",
+        "Look at the Preview: a convincing “payment” page, made with two lines of HTML.",
         "Delete the two lines again."
       ]},
       {lab:"wl-scratch", t:"Web Lab: Blank page"},
@@ -1285,7 +1285,7 @@ ICA.addUnit({
      }, write:"The page’s title, its first heading, and whether its source looked readable or minified."},
      {t:"Switch off a style with the Inspector (needs a computer)", how:[
        "Right-click the page’s main heading and choose **Inspect**.",
-       "In the styles pane, find the rule that sets the heading’s color or size. Untick it, or double-click its value and type a new one. Watch the page.",
+       "In the styles pane, find the rule that sets the heading’s color or size. Uncheck its box, or double-click its value and type a new one. Watch the page.",
        "Reload: everything comes back."
      ], write:"Which rule you switched off, and what changed."}
    ], proof:"Notes on one real page: its title, its first heading and what its source looked like. On a computer, a style you switched off in the Inspector."},
@@ -1455,7 +1455,7 @@ ICA.addUnit({
        "Note any status starting with 4 or 5."
      ], write:"The page you tested, its number of requests, its three largest files, and any errors."},
      {t:"Read a JavaScript error", how:[
-       "In **Change text on click**, change `msg.textContent` to `msg.textContnet` (a typing slip). Tap the Preview’s button: nothing changes, and no error appears, because the script happily set a new, unused name.",
+       "In **Change text on click**, change `msg.textContent` to `msg.textContnet` (a typing slip). Tap the Preview’s button: nothing changes, and no error appears, because the script set a new, unused name instead.",
        "Now change `#msg` in line 2 to `#mgs`. Press **Check**: the Web Lab reports an error that mentions `null`, because `querySelector` found nothing.",
        "Fix both slips and press **Check**: “✓”."
      ], write:"Which slip gave an error message, and which failed without one?"}
@@ -1477,7 +1477,7 @@ ICA.addUnit({
     {id:"t2u1-cp08", lesson:"t2u1-l3", level:3, q:"The address `https://lena.example/recipes/Index.html` works, but `https://lena.example/recipes/` gives a 404. What should Lena change?", options:[{t:"Add a link to `/recipes/` from her home page", why:"A link would lead to the same 404. The folder needs a file the server will send for it."}, {t:"Wait a day for the server to notice the folder", why:"The server isn’t slow: it looked for `index.html` and found nothing. A 404 means the address didn’t match a file."}, {t:"Rename the folder to `Recipes/`, with a capital", why:"That would break the address that works now. The capital letter causing trouble is in the file name."}, {t:"Rename `Index.html` to `index.html`", ok:true, why:"For an address ending in a folder, the server sends exactly `index.html`. Most servers are case-sensitive, so `Index.html` doesn’t count."}]},
     {id:"t2u1-cp09", lesson:"t2u1-l4", level:1, q:"Which is a good way to write a CSS file on a Windows laptop with nothing extra installed?", options:[{t:"Word, then **Save as Web Page**", why:"Word’s web export adds Word-specific extras, and its smart quotes break code. Use a text editor or code editor."}, {t:"Notepad, choosing **All files** as the type and saving it as `style.css`", ok:true, why:"Notepad saves plain text. Choosing **All files** and typing the full name stops the name ending up as something else, such as `style.css.txt`."}, {t:"Google Docs, then download the document", why:"Google Docs keeps documents in its own format and curls your quotes. Code needs a plain-text file."}, {t:"Any app at all, if the code looks right on screen", why:"Code that looks right can still hide curly quotes or invisible characters. The app must save plain text."}]},
     {id:"t2u1-cp10", lesson:"t2u1-l4", level:3, q:"Ji-ho types a script on his phone. Line 1 should be `const total = 0;`, but the keyboard made it `Const total = 0;`. Lines 2 to 10 are correct. What happens when the page loads?", options:[{t:"Only line 1 fails; lines 2 to 10 still run", why:"With a syntax mistake, the browser can’t understand the script at all, so even the correct lines never run."}, {t:"The browser guesses he meant `const` and carries on", why:"Guessing is how browsers treat HTML mistakes. JavaScript doesn’t guess; it stops."}, {t:"None of it runs, because it’s a syntax error", ok:true, why:"JavaScript doesn’t recognize `Const`. A syntax mistake means the browser can’t understand the file, so no line of it runs."}, {t:"Line 1 is skipped, the way a bad CSS declaration is", why:"Skipping is how CSS reacts. A JavaScript syntax error stops the whole script."}]},
-    {id:"t2u1-cp11", lesson:"t2u1-l9", level:2, q:"Elena’s gallery page loads slowly on phones, although every image appears. Which check will show the cause most quickly?", options:[{t:"View source, to count the `<img>` tags", why:"Source shows the HTML, not how heavy each file is. A page with few images can still be slow."}, {t:"The Console, looking for red errors", why:"Every image loaded, so there may be no errors at all. Large files don’t cause error messages."}, {t:"The Inspector, unticking CSS declarations one by one", why:"The Inspector changes how your copy looks, not what is downloaded. File sizes are in the Network panel."}, {t:"The Network panel: reload, then sort by Size", ok:true, why:"Every file gets a row with its size. A huge photo shown as a small thumbnail stands out at once."}]},
+    {id:"t2u1-cp11", lesson:"t2u1-l9", level:2, q:"Elena’s gallery page loads slowly on phones, although every image appears. Which check will show the cause most quickly?", options:[{t:"View source, to count the `<img>` tags", why:"Source shows the HTML, not how heavy each file is. A page with few images can still be slow."}, {t:"The Console, looking for red errors", why:"Every image loaded, so there may be no errors at all. Large files don’t cause error messages."}, {t:"The Inspector, unchecking CSS declarations one by one", why:"The Inspector changes how your copy looks, not what is downloaded. File sizes are in the Network panel."}, {t:"The Network panel: reload, then sort by Size", ok:true, why:"Every file gets a row with its size. A huge photo shown as a small thumbnail stands out at once."}]},
     {id:"t2u1-cp12", lesson:"t2u1-l5", level:1, q:"Chen checked his layout with Chrome’s device toolbar at phone width, and it looks good. What’s the best next step before publishing?", options:[{t:"Also test the page on a real phone", ok:true, why:"Device mode imitates phone widths very well, but not perfectly. A real phone catches what it misses."}, {t:"Nothing: device mode is identical to a real phone", why:"Device modes are very good but not perfect. The advice is to test on a real phone before you publish."}, {t:"Remove the wide-screen styles, since phones matter most", why:"One page should work on every screen. Checking phones doesn’t mean dropping the laptop layout."}, {t:"Make a second copy of the site just for phones", why:"One page can adapt to every screen, because each browser lays it out for its own screen size."}]}
   ],
   codex:[
@@ -1521,7 +1521,7 @@ ICA.addUnit({
      starter:[
       "The web runs on a simple pattern: one computer **asks**, another **answers**.",
       {list:["The **client** asks. Usually it’s a web browser on your phone or computer.","The **server** answers. It’s a computer, often in a data center, that stores a website’s files and is always connected.","The question is a **request**: “please send me the file at this address.”","The answer is a **response**: a short status (such as “OK” or “Not Found”) plus, usually, the file."]},
-      "MDN compares it to shopping: your house is the client, the shop is the server, the road is your internet connection, and HTTP is the language you use to place your order.",
+      "MDN compares it to shopping: your house is the client, the store is the server, the road is your internet connection, and HTTP is the language you use to place your order.",
       "A page with ten images needs at least eleven requests: one for the page and one for each picture. That happens in a fraction of a second on a good connection.",
       {key:"Browsers ask; servers answer. Every file is its own question and answer."}
      ],
@@ -1590,7 +1590,7 @@ ICA.addUnit({
      ],
      pro:[
       "**The characters behind the trouble.** Straight quotes are U+0022 `\"` and U+0027 `'`. Smart quotes are U+201C “, U+201D ”, U+2018 ‘ and U+2019 ’. In HTML, curly quotes around an attribute value become part of an unquoted value, so `href=“menu.html”` links to an address containing those characters. In JavaScript they’re not string delimiters at all, so the script fails to parse. Other invisible culprits: the no-break space U+00A0 and the zero-width space U+200B, often carried in from web pages, PDFs and chat apps. Many editors can highlight them; by default VS Code marks invisible characters, and characters easily mistaken for ordinary ones, with a box.",
-      "**Encoding.** Save as UTF-8 and declare it with `<meta charset=\"utf-8\">` early in the head. UTF-8 without a byte order mark (BOM) is the usual choice for web files; VS Code’s default.",
+      "**Encoding.** Save as UTF-8 and declare it with `<meta charset=\"utf-8\">` early in the head. UTF-8 without a byte order mark (BOM) is the usual choice for web files, and it is VS Code’s default.",
       "**Line endings.** Windows traditionally ends lines with CR LF, macOS and Linux with LF. Browsers don’t care, but version control tools can show every line as changed when they differ. Editors show and convert the setting; Git can normalize it.",
       "**Formatters and linters.** A formatter such as Prettier rewrites code into a consistent layout on save. A linter flags likely mistakes. Both are extensions in most editors, and they make it far easier to read your own code a month later.",
       "**AI assistants.** Built-in code suggestions can speed up experienced developers and mislead beginners: they can produce outdated, inaccessible or insecure code that looks plausible. Treat suggestions as drafts to understand and test, and never paste secrets such as passwords or API keys into prompts or online editors."
@@ -1611,7 +1611,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Tool","Chrome, Edge","Firefox","Safari"],["HTML and CSS","Elements","Inspector","Elements"],["Errors and JavaScript","Console","Console","Console"],["Files and requests","Network","Network","Network"],["Step through scripts","Sources","Debugger","Sources"]]},
-      "Direct shortcuts (Windows and ChromeOS; Mac in brackets): Chrome and Edge open the Console with Ctrl + Shift + J (Cmd + Option + J); Firefox with Ctrl + Shift + K (Cmd + Option + K) and the Network panel with Ctrl + Shift + E (Cmd + Option + E). Ctrl + Shift + C (Cmd + Option + C in Chrome) starts picking an element on the page.",
+      "Direct shortcuts (Windows and ChromeOS; Mac in parentheses): Chrome and Edge open the Console with Ctrl + Shift + J (Cmd + Option + J); Firefox with Ctrl + Shift + K (Cmd + Option + K) and the Network panel with Ctrl + Shift + E (Cmd + Option + E). Ctrl + Shift + C (Cmd + Shift + C) starts picking an element on the page.",
       "**Habits that save time:**",
       {list:["Open the Network panel **before** reloading; it only records while open. Check **Disable cache** to see a first-time visit. On a page opened from your own drive there is no server, so a missing file shows **(failed)** instead of 404.","Read the first Console error first; later ones are often knock-on effects.","In the styles pane, crossed-out declarations were overridden by another rule, and declarations with a warning icon weren’t understood.","Use device mode (Chrome, Edge) or Responsive Design Mode (Firefox, Safari) to try phone widths, then confirm on a real phone."]},
       "Mobile browsers have no built-in DevTools. Android pages can be inspected from Chrome on a computer at `chrome://inspect` with USB debugging on; iPhone and iPad pages from Safari on a Mac after turning on **Settings → Apps → Safari → Advanced → Web Inspector**."
@@ -1670,7 +1670,7 @@ ICA.addUnit({
       "**Worked example.** The page `https://garden.example/events/spring.html` contains these paths:",
       {ex:"photo.jpg            → /events/photo.jpg\n../images/logo.png   → /images/logo.png\n/images/logo.png     → /images/logo.png\n../../x.png          → /x.png (can’t go above the top)\nexample.org          → /events/example.org  (oops)", label:"How the browser resolves paths", mono:true},
       "**Which to choose:** relative paths for every file in your own project, because the whole folder can then move to a USB stick, a host or a sub-folder without a single link breaking; absolute URLs for anything on another site; root-relative paths only when you know your site will always be at the top of its domain.",
-      "**Root-relative paths** are convenient on a site that is at the top of its domain, but they break when you open pages from your drive (`/` becomes the top of the drive) and when a site is in a sub-folder, as GitHub Pages project sites do (`username.github.io/project/`).",
+      "**Root-relative paths** are convenient on a site that is at the top of its domain, but they break when you open pages from your drive (`/` becomes the top of the drive) and when a site is in a sub-folder, as GitHub Pages project sites are (`username.github.io/project/`).",
       "**Diagnosing a broken link or image:** compare the path with the real name letter by letter (case matters on most servers), count the `../`, check the extension, check for spaces or special characters, and check the file was uploaded. The Network panel in DevTools shows the exact address that failed (see {{browser-devtools}})."
      ],
      pro:[
@@ -1710,7 +1710,7 @@ ICA.addUnit({
       "**Who maintains what:**",
       {table:[["Technology","Standard","Body"],["HTML and many web APIs","HTML Living Standard (continuously updated)","WHATWG"],["CSS","Many separate modules, each on its own schedule; a regular “CSS Snapshot” lists the stable ones","W3C CSS Working Group"],["JavaScript","ECMA-262 (ECMAScript), a new edition each year since 2015","Ecma TC39"],["HTTP","RFC 9110 and related RFCs","IETF"],["Accessibility","WCAG 2.2 (2023)","W3C WAI"]]},
       "A feature being written into a specification doesn’t mean you can use it yet: engines ship features at different times, and some drafts change or are dropped. That’s why compatibility data matters more day to day than the specifications themselves.",
-      "There’s no “HTML6” or “CSS4”: HTML is a living standard, CSS evolves module by module, and ECMAScript names editions by year (ES2024, ES2025). Older labels such as “HTML5” and “CSS3” survive mainly as marketing terms.",
+      "There’s no “HTML6” or “CSS4”: HTML is a living standard, CSS evolves module by module, and ECMAScript names editions by year (ES2025, ES2026). Older labels such as “HTML5” and “CSS3” survive mainly as marketing terms.",
       "**Interoperability work.** Browser makers jointly run cross-browser test suites (web-platform-tests) and the yearly Interop project to fix the areas where engines disagree most. Baseline is defined by the W3C WebDX Community Group from the same compatibility data MDN uses.",
       "**Practical consequences for makers:** validate HTML (the W3C’s Nu Html Checker) to catch the mistakes browsers silently repair; prefer standard features over browser-specific prefixes; use feature detection rather than guessing the browser from its user-agent string; and don’t teach yourself from old tutorials that use `<font>`, `<center>` or table layouts, which modern standards have dropped or discourage."
      ]
@@ -1734,7 +1734,7 @@ ICA.addUnit({
    {id:"progressive-enhancement", term:"Progressive enhancement", def:"Building a working basic page in HTML first, then adding CSS and JavaScript improvements on top for browsers that can use them.", codex:"web-standards"},
    {id:"web-standard", term:"Web standard", def:"An open, published specification that browsers follow, such as the HTML Living Standard (WHATWG), CSS specifications (W3C) and ECMAScript (Ecma TC39).", codex:"web-standards"},
    {id:"browser-engine", term:"Browser engine", def:"The part of a browser that turns code into pages. The main ones are Blink (Chrome, Edge and others), Gecko (Firefox) and WebKit (Safari).", codex:"web-standards"},
-   {id:"index-html", term:"index.html", def:"The file name a web server sends when an address ends in a folder, so it’s used for every site’s home page and for tidy folder addresses.", codex:"web-files-folders"},
+   {id:"index-html", term:"index.html", def:"The file name a web server sends when an address ends in a folder, so it’s the usual name for a site’s home page and for tidy folder addresses.", codex:"web-files-folders"},
    {id:"file-path", term:"File path (in a web page)", def:"Directions in your code from the current file to another one, such as images/logo.png or ../index.html.", codex:"file-paths-urls"},
    {id:"relative-path", term:"Relative path", def:"A path that starts from the folder of the file it’s written in, such as photo.jpg, images/logo.png or ../index.html. Best for your own site’s files.", codex:"file-paths-urls"},
    {id:"root-relative-path", term:"Root-relative path", def:"A path that starts with /, meaning the top of the domain, such as /images/logo.png. It breaks for pages opened from your drive and for sites in a sub-folder.", codex:"file-paths-urls"},
@@ -1814,7 +1814,7 @@ ICA.addUnit({
      {t:"Rename the logo file", why:"Nothing is wrong with the name; the file was found."},
      {t:"Contact her host, because 304 means a server failure", why:"Server failures are 5xx codes. 304 is part of normal operation."}
    ]},
-   {id:"t2u1-q26", lesson:"t2u1-l6", level:1, q:"Why is the home page of a site always called `index.html`?", options:[
+   {id:"t2u1-q26", lesson:"t2u1-l6", level:1, q:"Why is the home page of a simple site usually called `index.html`?", options:[
      {t:"Servers send it when an address ends in a folder", ok:true, why:"It’s the default file name servers look for when an address ends in a folder, such as the bare domain. So the top-level index.html is what visitors to the domain get."},
      {t:"Browsers can only open files that are called index.html", why:"Browsers open any HTML file; index.html matters to servers."},
      {t:"It loads faster than other names", why:"The name doesn’t affect speed."},
@@ -1883,7 +1883,7 @@ ICA.addUnit({
      {t:"The browser guesses the nearest valid value", why:"Browsers repair broken HTML, but invalid CSS values are dropped, not guessed."}
    ]},
    {id:"t2u1-q16", lesson:"t2u1-l7", level:3, q:"Tomás forgets the closing `</h1>` after his heading. What does the browser do?", options:[
-     {t:"Shows the page anyway, guessing where the heading ends, often by putting the following content inside it", ok:true, why:"HTML never stops on errors. The browser follows repair rules, and here the following paragraphs end up inside the heading, so they turn big and bold."},
+     {t:"Shows the page anyway, guessing where the heading ends", ok:true, why:"HTML never stops on errors. The browser follows repair rules, and here the following paragraphs end up inside the heading, so they turn big and bold."},
      {t:"Refuses to show the page", why:"Browsers always show HTML pages, repairing mistakes as they go."},
      {t:"Shows an error in place of the heading", why:"HTML mistakes don’t produce visible errors; you see odd results instead."},
      {t:"Removes the heading entirely", why:"The heading stays; the problem is where it ends."}
@@ -1916,7 +1916,7 @@ ICA.addUnit({
    {id:"t2u1-q19", lesson:"t2u1-l3", level:1, q:"Which file name is safest for a web page?", options:[
      {t:"spring-fair.html", ok:true, why:"Lowercase, words joined by a hyphen, and the right extension."},
      {t:"Spring Fair.html", why:"A space becomes %20 in addresses, and the capitals must then be matched exactly."},
-     {t:"spring fair final (2).html", why:"Spaces and brackets cause trouble in addresses; versions belong in version history."},
+     {t:"spring fair final (2).html", why:"Spaces and parentheses cause trouble in addresses; versions belong in version history."},
      {t:"spring-fair", why:"Without an extension, a host may not send it as HTML."}
    ]},
    {id:"t2u1-q22", lesson:"t2u1-l3", level:2, q:"Sione’s logo works on his laptop but is broken online, because of one capital letter. Which habit would have prevented this kind of bug?", options:[
@@ -2042,7 +2042,7 @@ ICA.addUnit({
      {t:"Press Ctrl + Alt + Delete", why:"That is a Windows system shortcut, unrelated to the browser."},
      {t:"It can’t be done on a Chromebook", why:"Chrome on a Chromebook has full DevTools."}
    ]},
-   {id:"t2u1-q39", lesson:"t2u1-l5", level:2, q:"Kofi unticks a CSS declaration in the Inspector, and the heading on his screen changes color. His colleague then opens the same page on her laptop. What does she see?", options:[
+   {id:"t2u1-q39", lesson:"t2u1-l5", level:2, q:"Kofi unchecks a CSS declaration in the Inspector, and the heading on his screen changes color. His colleague then opens the same page on her laptop. What does she see?", options:[
      {t:"The original color, because Kofi changed only his own copy", ok:true, why:"Inspector edits stay in that one browser tab and vanish on reload. The files on the server are unchanged."},
      {t:"The new color, because the Inspector saved the change to the site", why:"DevTools never edits the files on the server."},
      {t:"The new color, but only if she uses the same browser", why:"The browser doesn’t matter: his change never left his computer."},

@@ -825,7 +825,7 @@ ICA.addUnit({
     ]},
     {h:"Wider rules: 1967, declaratory status and regional definitions", body:[
       "**Answers to Your turn 1.** (1) Amara: part **1** is missing, because she is still inside her own country. (2) Kenji: parts **2 to 5** are missing. He fears no persecution, only low pay, so there is no Convention reason and no fear that stops him turning to his own state. (3) Lucía: **meets all five**. She is outside her country, the threat is real and serious, it is linked to her religion, and her own police won’t protect her.",
-      "The 1951 Convention first covered only events before 1 January 1951. It also let states limit it to events in Europe. The **1967 Protocol** removed those time and place limits, so the definition now applies worldwide. You will study the other key rules of the Convention in {{refugee-law|Unit 11}}, such as [[non-refoulement]]: not sending a refugee back to danger.",
+      "The 1951 Convention first covered only events before January 1, 1951. It also let states limit it to events in Europe. The **1967 Protocol** removed those time and place limits, so the definition now applies worldwide. You will study the other key rules of the Convention in {{refugee-law|Unit 11}}, such as [[non-refoulement]]: not sending a refugee back to danger.",
       "Two details matter. First, refugee status is **declaratory**. UNHCR’s *Handbook* explains that a person is a refugee as soon as they meet the definition. Recognition by a state or by UNHCR *declares* that fact. It does not create it.",
       "Second, some regions use wider definitions. Examples are the [[oau-refugee-convention|OAU (now African Union) Convention of 1969]] and the Latin American [[cartagena-declaration|Cartagena Declaration of 1984]]. They also include people who flee generalized violence or events that seriously disturb public order. Unit 11 looks at both.",
       "Palestine refugees are a separate case. About 6 million are registered with UNRWA, a UN agency created for them in 1949. While they receive its help, they fall outside the 1951 Convention under its Article 1D."
@@ -1043,7 +1043,7 @@ ICA.addUnit({
     {h:"A bathtub of people", body:[
       {lead:"Picture a bathtub with a tap and a drain."},
       "The water in the tub at any moment is a **stock**: how much is there right now. The water running in through the tap and out through the drain are **flows**. A flow is how much moves in or out over a period of time. If more runs in than out, the level rises; if more runs out, it falls.",
-      "Migration statistics work the same way. An [[international-migrant-stock|international migrant stock]] is the number of international migrants living in a place **at one point in time**, such as census day or 1 July. A [[migration-flow|migration flow]] is the number of people moving in or out **during a period**, usually a year. Immigration is the inflow; emigration is the outflow.",
+      "Migration statistics work the same way. An [[international-migrant-stock|international migrant stock]] is the number of international migrants living in a place **at one point in time**, such as census day or July 1. A [[migration-flow|migration flow]] is the number of people moving in or out **during a period**, usually a year. Immigration is the inflow; emigration is the outflow.",
       {fig:'<svg viewBox="0 0 340 336"><defs><marker id="e2u9-l4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="10" y="22">Inflow: immigration</text><text class="s" x="10" y="40">people arriving during a year</text><path class="d-ink" d="M70 50 L118 106" stroke-width="3" marker-end="url(#e2u9-l4-ar)"/><path class="d-ink" d="M70 112 L70 224 L270 224 L270 112" fill="none" stroke-width="3"/><rect class="d-lup" x="72" y="150" width="196" height="72" stroke-width="0"/><text x="170" y="180" text-anchor="middle">Stock</text><text class="s" x="170" y="200" text-anchor="middle">migrants living here on one day</text><path class="d-ink" d="M240 226 L292 268" stroke-width="3" marker-end="url(#e2u9-l4-ar)"/><text x="330" y="290" text-anchor="end">Outflow: emigration</text><text class="s" x="330" y="306" text-anchor="end">people leaving during a year</text><text x="10" y="330">Net migration = inflow − outflow</text></svg>', alt:"A bathtub drawn as a U shape, partly filled. The water is labeled stock: migrants living here on one day. An arrow pours in from the top left, labeled inflow: immigration, people arriving during a year. An arrow leaves from the bottom right, labeled outflow: emigration, people leaving during a year. Below: net migration equals inflow minus outflow.", cap:"Stocks are levels; flows are movements over time. Net migration is the difference between the two flows."},
       "UN DESA’s famous global figure (304 million in 2024) is a **stock**. A headline such as “1.2 million people moved to Country X last year” is a **flow**. Mixing them up is one of the most common mistakes in migration reporting.",
       {h:"Your turn 1"},
@@ -1051,7 +1051,7 @@ ICA.addUnit({
       {ol:[
         "“3.1 million foreign-born residents on census day, 2021”",
         "“48,000 people left the country to live abroad in 2025”",
-        "“12% of the city’s residents were born abroad (1 January 2026)”",
+        "“12% of the city’s residents were born abroad (January 1, 2026)”",
         "“Work permits issued this year: 210,000”"
       ]}
     ]},
@@ -1092,9 +1092,9 @@ ICA.addUnit({
     {id:"e2u9-l4-x1", after:0, type:"sort", q:"Is each figure a **stock** or a **flow**?", buckets:["Stock","Flow"], items:[
       {t:"The number of foreign-born residents counted on census day", b:0, why:"A level on one date: a stock."},
       {t:"The number of people who moved abroad to live during 2025", b:1, why:"Movement during a period: a flow (emigration)."},
-      {t:"UN DESA’s 304 million international migrants in mid-2024", b:0, why:"People living outside their country of birth or citizenship on 1 July 2024: a stock."},
+      {t:"UN DESA’s 304 million international migrants in mid-2024", b:0, why:"People living outside their country of birth or citizenship on July 1, 2024: a stock."},
       {t:"Asylum applications made in a country last year", b:1, why:"Events during a period: a flow."},
-      {t:"Foreign citizens registered as living in a country on 1 January", b:0, why:"A count on one date: a stock."},
+      {t:"Foreign citizens registered as living in a country on January 1", b:0, why:"A count on one date: a stock."},
       {t:"First residence permits issued in 2025", b:1, why:"Permits issued during a year measure an inflow, though they count documents, not people."}
     ]},
     {id:"e2u9-l4-x2", after:1, type:"number", q:"In one year, 85,000 people move to an (imaginary) country to live there, and 62,000 of its residents move abroad. What is its net migration for the year?", answer:23000, tol:0, unit:"people", why:"Net migration = immigrants − emigrants = 85,000 − 62,000 = **+23,000**. More people arrived than left.", wrongs:[
@@ -1202,7 +1202,7 @@ ICA.addUnit({
       {ol:[
         "**Who is counted?** Which definition: born abroad, foreign citizens, refugees only, internal migrants too?",
         "**Stock or flow?** People living somewhere on one date, or people moving during a year?",
-        "**Where and when?** Which country or region, and what reference date? UN DESA uses 1 July; UNHCR often uses 31 December.",
+        "**Where and when?** Which country or region, and what reference date? UN DESA uses July 1; UNHCR often uses December 31.",
         "**What source?** A statistics office, a UN agency, a research team, a campaign group?",
         "**How exact?** Is it a count, an estimate or a projection? Is there a range?",
         "**Compared with what?** A share of the population, an earlier year, another country?"
@@ -1561,7 +1561,7 @@ ICA.addUnit({
      {t:"They are asylum seekers", why:"Asylum seekers have asked another country for international protection. These people are living where they always have."}]},
    {id:"e2u9-cp03", lesson:"e2u9-l4", level:1, q:"Which of these figures is a migration **flow**?", options:[
      {t:"The number of foreign-born residents counted on census day", why:"A count on one date is a stock: the level in the bathtub at that moment."},
-     {t:"The number of international students enrolled at universities on 1 October", why:"This counts people present on one date, so it is a stock."},
+     {t:"The number of international students enrolled at universities on October 1", why:"This counts people present on one date, so it is a stock."},
      {t:"The share of a city’s residents born abroad in 2024", why:"A share of residents at one point in time describes a stock, not movement over a period."},
      {t:"The number of people who moved to Country P to live during 2025", ok:true, why:"Yes. People moving in during a period (here, a year) is a flow: immigration."}]},
    {id:"e2u9-cp04", lesson:"e2u9-l6", level:2, q:"Ahmed leaves his country and works in a neighboring country for two years, saving for the next stage. Then he finds a good job there and decides to stay. What was the neighboring country for him?", options:[
@@ -1751,9 +1751,9 @@ ICA.addUnit({
      builder:[
       {table:[["Source","Strength","Weakness"],["Census","Covers everyone in principle; birthplace and citizenship","About every 10 years; may miss irregular migrants"],["Population register","Continuous; good for flows","Depends on people registering departures"],["Surveys","Reasons, jobs, earnings","Small samples"],["Administrative data","Timely; visas, permits, asylum claims","Counts documents and events, not people"]]},
       "**Net migration rate** = net migration ÷ population × 1,000. Example (invented): 85,000 people arrive, 62,000 leave, and the population is 4.6 million. Net migration is +23,000, or 5 per 1,000.",
-      "UN DESA’s International Migrant Stock 2024 combines national sources: 60 countries and areas were fully reassessed and the rest extrapolated from the 2020 edition. It uses country of birth where possible, otherwise citizenship, and refers to 1 July. Key figures: 304 million (3.7%) in 2024, up from 154 million (2.9%) in 1990; 48% women and girls; Europe 94 million, Northern America 61 million.",
+      "UN DESA’s International Migrant Stock 2024 combines national sources: 60 countries and areas were fully reassessed and the rest extrapolated from the 2020 edition. It uses country of birth where possible, otherwise citizenship, and refers to July 1. Key figures: 304 million (3.7%) in 2024, up from 154 million (2.9%) in 1990; 48% women and girls; Europe 94 million, Northern America 61 million.",
       "**Internal migration** is measured differently. Censuses ask where people lived a fixed number of years ago (often one or five), or where they lived before, and some countries use registers. Because countries draw their internal boundaries differently, internal migration rates are hard to compare.",
-      "**Reference dates** matter: UN DESA’s stock refers to 1 July of each year, while UNHCR reports at mid-year and at the end of each year. Always quote the date the number refers to, not just the year a report came out."
+      "**Reference dates** matter: UN DESA’s stock refers to July 1 of each year, while UNHCR reports at mid-year and at the end of each year. Always quote the date the number refers to, not just the year a report came out."
      ],
      pro:[
       "Common traps: **definitions** (birthplace versus citizenship; naturalization; children of foreign citizens), **emigration undercounts** (handled with mirror statistics from destination countries), **irregular migration** (only indirect estimates), **short and circular moves** missed by 12-month thresholds, **residual net migration** that absorbs errors in population counts, and **missing breakdowns** by sex, age or disability.",
@@ -1884,7 +1884,7 @@ ICA.addUnit({
    {id:"asylum-seeker", term:"Asylum seeker", def:"A person seeking international protection whose claim has not yet been finally decided. Seeking asylum is a human right.", codex:"refugees-and-displacement"},
    {id:"internally-displaced-person", term:"Internally displaced person (IDP)", def:"A person forced to flee their home, for example by conflict, violence, human rights violations or disaster, who has not crossed an international border.", codex:"refugees-and-displacement"},
    {id:"stateless-person", term:"Stateless person", def:"A person who is not considered as a national by any state under the operation of its law (1954 Convention). Many stateless people have never moved.", codex:"statelessness"},
-   {id:"international-migrant-stock", term:"International migrant stock", def:"The number of international migrants living in a place at one point in time, such as census day or 1 July.", codex:"measuring-migration"},
+   {id:"international-migrant-stock", term:"International migrant stock", def:"The number of international migrants living in a place at one point in time, such as census day or July 1.", codex:"measuring-migration"},
    {id:"migration-flow", term:"Migration flow", def:"The number of people moving into (immigration) or out of (emigration) a place during a period, usually a year.", codex:"measuring-migration"},
    {id:"net-migration", term:"Net migration", def:"Immigrants minus emigrants over a period. Positive when more arrive than leave; it can hide large movements both ways.", codex:"measuring-migration"},
    {id:"census", term:"Census", def:"An official count of a whole population at one time, usually every ten years, often asking country of birth, citizenship and previous residence.", codex:"measuring-migration"},

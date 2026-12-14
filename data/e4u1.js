@@ -177,7 +177,7 @@ ICA.addUnit({
     ]},
     {h:"China under pressure, 1894–1912", body:[
       "China also lost the neighbors that had long sent missions to its court. France took Vietnam in the 1880s. Japan defeated China in the Sino-Japanese War of 1894–95. In the Treaty of Shimonoseki (1895), China gave Taiwan to Japan, accepted that Korea was no longer linked to the Qing court, and paid a heavy indemnity.",
-      "In 1900 the Boxers, an anti-foreign and anti-Christian movement backed by the Qing court, surrounded the foreign embassies in Beijing. An eight-nation force, including Japan and Russia, broke the siege. The Boxer Protocol (1901) imposed another huge indemnity and allowed foreign troops in the capital. Revolution broke out in 1911. The Republic of China was proclaimed on 1 January 1912.",
+      "In 1900 the Boxers, an anti-foreign and anti-Christian movement backed by the Qing court, surrounded the foreign embassies in Beijing. An eight-nation force, including Japan and Russia, broke the siege. The Boxer Protocol (1901) imposed another huge indemnity and allowed foreign troops in the capital. Revolution broke out in 1911. The Republic of China was proclaimed on January 1, 1912.",
       "Chinese political writing later called the years from 1839 to 1949 a **“century of humiliation”**. In *Never Forget National Humiliation* (2012), the political scientist Zheng Wang shows how this memory is taught in China today, and why it matters for China’s foreign policy.",
       {h:"Your turn 1"},
       "Each clause below is invented, in the style of the unequal treaties. In your notes, name the feature each one shows: **extraterritoriality**, **fixed tariffs**, **most-favored-nation clause** or **indemnity**. The answers are at the start of the next part.",
@@ -229,9 +229,9 @@ ICA.addUnit({
     ]},
     {h:"An alliance and a war, 1902–1905", body:[
       "**Answer to Your turn 3.** (1) Protecting foreigners: not met, since attacks went unpunished. (2) Organized government: met. (3) Trusted courts and published laws: not met; the code is published, but the courts are not independent. (4) Regular diplomacy: met. (5) European norms: met, slavery is banned. Prediction: the powers would probably keep their consular courts, pointing to conditions 1 and 3.",
-      "On 30 January 1902 Britain and Japan signed the [[anglo-japanese-alliance|Anglo-Japanese Alliance]]. If either fought one other power over China or Korea, its partner would stay neutral. If a second power joined in, the partner would come to its aid. Both feared Russia. It is often described as the first alliance on equal terms between a European great power and an Asian state. It was renewed in 1905 and 1911 and lapsed in 1923.",
-      "Russia and Japan both wanted Manchuria and Korea. In February 1904 Japan’s navy attacked the Russian fleet at Port Arthur (Lüshun). Japan won the land battle of Mukden in early 1905, and on 27–28 May 1905 it destroyed Russia’s Baltic Fleet at Tsushima. The alliance gave France, Russia’s ally, a strong reason to stay out.",
-      "US president Theodore Roosevelt mediated the **Treaty of Portsmouth**, signed on 5 September 1905; he won the 1906 Nobel Peace Prize for it. Japan gained Russia’s lease in southern Manchuria, the southern half of Sakhalin and a free hand in Korea. But it got no indemnity, and angry crowds rioted in Tokyo.",
+      "On January 30, 1902, Britain and Japan signed the [[anglo-japanese-alliance|Anglo-Japanese Alliance]]. If either fought one other power over China or Korea, its partner would stay neutral. If a second power joined in, the partner would come to its aid. Both feared Russia. It is often described as the first alliance on equal terms between a European great power and an Asian state. It was renewed in 1905 and 1911 and lapsed in 1923.",
+      "Russia and Japan both wanted Manchuria and Korea. In February 1904 Japan’s navy attacked the Russian fleet at Port Arthur (Lüshun). Japan won the land battle of Mukden in early 1905, and on May 27–28, 1905, it destroyed Russia’s Baltic Fleet at Tsushima. The alliance gave France, Russia’s ally, a strong reason to stay out.",
+      "US president Theodore Roosevelt mediated the **Treaty of Portsmouth**, signed on September 5, 1905; he won the 1906 Nobel Peace Prize for it. Japan gained Russia’s lease in southern Manchuria, the southern half of Sakhalin and a free hand in Korea. But it got no indemnity, and angry crowds rioted in Tokyo.",
       "The war’s meaning depended on where you stood:",
       {list:[
         "**Across much of Asia and the Middle East**, nationalists read it as proof that an Asian state could defeat a European great power. Pankaj Mishra’s *From the Ruins of Empire* (2012) opens with reactions from Egypt to India and China.",
@@ -303,14 +303,14 @@ ICA.addUnit({
       {t:"The Meiji Restoration", why:"1868."},
       {t:"The Treaty of Shimonoseki ends the Sino-Japanese War", why:"1895: China gives Taiwan to Japan."},
       {t:"Extraterritoriality ends in Japan", why:"1899, when the revised treaties took effect."},
-      {t:"The Anglo-Japanese Alliance is signed", why:"30 January 1902."},
-      {t:"The Treaty of Portsmouth ends the Russo-Japanese War", why:"5 September 1905."},
+      {t:"The Anglo-Japanese Alliance is signed", why:"January 30, 1902."},
+      {t:"The Treaty of Portsmouth ends the Russo-Japanese War", why:"September 5, 1905."},
       {t:"Japan annexes Korea", why:"1910."},
-      {t:"The Republic of China is proclaimed", why:"1 January 1912, after the 1911 revolution."}
+      {t:"The Republic of China is proclaimed", why:"January 1, 1912, after the 1911 revolution."}
     ]}
    ],
    apply:{intro:"Read a treaty of the time and compare how a war is told. Use university or archive collections and reputable encyclopedias, and note where each source comes from.", tasks:[
-     {t:"Read the Anglo-Japanese Alliance of 1902", how:["Search for the text of the “Anglo-Japanese Agreement” of 30 January 1902 in a university or archive document collection. It is only six short articles.","Note what each side promised, and what the agreement says about China and Korea.","Write one sentence on what it shows about how great powers saw East Asia in 1902."], write:"Britain promised… Japan promised… What it says about China and Korea… What it shows…"},
+     {t:"Read the Anglo-Japanese Alliance of 1902", how:["Search for the text of the “Anglo-Japanese Agreement” of January 30, 1902, in a university or archive document collection. It is only six short articles.","Note what each side promised, and what the agreement says about China and Korea.","Write one sentence on what it shows about how great powers saw East Asia in 1902."], write:"Britain promised… Japan promised… What it says about China and Korea… What it shows…"},
      {t:"One war, two tellings", how:["Find two short accounts of the Russo-Japanese War written in different countries or languages, such as an encyclopedia entry from two countries, or a museum page and a textbook.","List what each stresses: battles, diplomacy, Korea, the effect on Asia, the 1905 revolution in Russia.","Don’t decide which is “right”. Note what each leaves out."], write:"Account 1 (source, country)… stresses… leaves out… Account 2… stresses… leaves out…"}
    ], proof:"Notes on the 1902 alliance text. A comparison of two accounts of the Russo-Japanese War."},
    read:[
@@ -320,7 +320,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · The First World War and the Paris peace ===================== */
   {id:"e4u1-l2", title:"The First World War and the Paris peace, 1914–1923", minutes:85,
-   hook:{q:"At the 1919 peace conference, Japan proposed adding a statement of racial equality to the founding document of the League of Nations. What happened?", options:["It was adopted unanimously","Most delegates on the commission voted for it, but the chair ruled that it needed unanimity, so it was left out","Japan withdrew it before any vote","It was adopted but never applied"], answer:1, reveal:"**A majority voted for it, and it was still left out.** On 11 April 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. The chair, US president Woodrow Wilson, ruled that such an important change needed unanimity. The British Empire delegation, pressed by Australia, strongly opposed it. This lesson follows the First World War and the peace that came out of Paris, and asks how that peace looked from Europe and from Asia."},
+   hook:{q:"At the 1919 peace conference, Japan proposed adding a statement of racial equality to the founding document of the League of Nations. What happened?", options:["It was adopted unanimously","Most delegates on the commission voted for it, but the chair ruled that it needed unanimity, so it was left out","Japan withdrew it before any vote","It was adopted but never applied"], answer:1, reveal:"**A majority voted for it, and it was still left out.** On April 11, 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. The chair, US president Woodrow Wilson, ruled that such an important change needed unanimity. The British Empire delegation, pressed by Australia, strongly opposed it. This lesson follows the First World War and the peace that came out of Paris, and asks how that peace looked from Europe and from Asia."},
    goals:[
      "Explain how the First World War began and why historians still argue about responsibility",
      "Explain why it is called both a total war and a global war",
@@ -331,7 +331,7 @@ ICA.addUnit({
     {h:"How war came in 1914", body:[
       {lead:"In 1914 Europe’s great powers were divided into two armed camps. One shot in a Balkan city pulled them all into war."},
       "Before 1914, France and Russia were allies, and Britain had close agreements with both (the **Triple Entente**). Germany and Austria-Hungary were allies too. All of them had large armies and plans to mobilize them fast.",
-      "On 28 June 1914 a young Bosnian Serb nationalist shot Archduke Franz Ferdinand, the heir to Austria-Hungary’s throne, in Sarajevo. Austria-Hungary, backed by Germany, declared war on Serbia in late July. Russia mobilized to support Serbia. Germany declared war on Russia and France and invaded Belgium. Britain declared war on Germany on 4 August.",
+      "On June 28, 1914, a young Bosnian Serb nationalist shot Archduke Franz Ferdinand, the heir to Austria-Hungary’s throne, in Sarajevo. Austria-Hungary, backed by Germany, declared war on Serbia in late July. Russia mobilized to support Serbia. Germany declared war on Russia and France and invaded Belgium. Britain declared war on Germany on August 4.",
       "Who was to blame? In the 1960s the German historian Fritz Fischer argued that Germany’s leaders wanted and planned a war. Christopher Clark’s *The Sleepwalkers* (2012) spreads responsibility across all the powers, which in his account “sleepwalked” into a war none fully intended. Most historians now see some truth in both views."
     ]},
     {h:"A total war", body:[
@@ -349,12 +349,12 @@ ICA.addUnit({
       "**Answers to Your turn 1.** (1) The economy. (2) The people. (3) Ideas: propaganda and censorship. (4) The economy, and every household in it. Measures like these reach every part of life, so the whole society is at war, along with the army.",
       "The war was global because empires mobilized their colonies. More than a million Indian soldiers served overseas. France recruited soldiers across West and North Africa, and Africans carried supplies for every army in East Africa. Britain and France brought about 140,000 Chinese laborers to work behind the lines.",
       "Japan, as Britain’s ally, declared war on Germany in August 1914. It took Germany’s leased territory at Qingdao in Shandong and Germany’s Pacific islands north of the equator. In 1915 it pressed the “Twenty-One Demands” on China for more rights there. The Ottoman Empire fought beside Germany. From 1915 Ottoman authorities deported and killed Armenians on a mass scale. Most genocide scholars call this a genocide; the Turkish government rejects that term.",
-      "In 1917 the United States entered the war, and revolution swept Russia. Fighting ended with the [[armistice]] of 11 November 1918: an agreement to stop fighting, not yet a peace treaty. According to Britannica, some 8.5 million soldiers died, and perhaps as many as 13 million civilians. The influenza pandemic of 1918–19 killed tens of millions more. Four empires fell: the German, Austro-Hungarian, Russian and Ottoman."
+      "In 1917 the United States entered the war, and revolution swept Russia. Fighting ended with the [[armistice]] of November 11, 1918: an agreement to stop fighting, not yet a peace treaty. According to Britannica, some 8.5 million soldiers died, and perhaps as many as 13 million civilians. The influenza pandemic of 1918–19 killed tens of millions more. Four empires fell: the German, Austro-Hungarian, Russian and Ottoman."
     ]},
     {h:"The peace conference in Paris", body:[
       "The peace conference opened in Paris in January 1919. The United States, Britain, France and Italy dominated it, with Japan as the fifth main power. The defeated states were not allowed to negotiate.",
       "US president Woodrow Wilson had set out his Fourteen Points in January 1918. They spoke of open diplomacy, free trade and a League of Nations. They also spread the language of [[self-determination]]: the idea that a people should choose its own government. In Europe, new states such as Poland and Czechoslovakia were built on this idea.",
-      "The **Treaty of Versailles** with Germany was signed on 28 June 1919. Germany lost about 13 percent of its European territory and all its colonies. Its army was capped at 100,000 men. Article 231 stated Germany’s responsibility for the war’s loss and damage. It was the legal basis for **reparations**: payments a defeated state must make for war damage. In 1921 the Allies set them at 132 billion gold marks.",
+      "The **Treaty of Versailles** with Germany was signed on June 28, 1919. Germany lost about 13 percent of its European territory and all its colonies. Its army was capped at 100,000 men. Article 231 stated Germany’s responsibility for the war’s loss and damage. It was the legal basis for **reparations**: payments a defeated state must make for war damage. In 1921 the Allies set them at 132 billion gold marks.",
       "Other treaties dealt with Austria, Bulgaria, Hungary and the Ottoman Empire. The Ottoman treaty, Sèvres (1920), was replaced by the Treaty of Lausanne (1923) after Turkey’s war of independence. The US Senate never approved Versailles, and the United States never joined the League."
     ]},
     {h:"Was the peace too harsh?", body:[
@@ -377,8 +377,8 @@ ICA.addUnit({
     {h:"The view from Asia", body:[
       "**Answer to Your turn 2.** B2 shows **37.87…**, about **37.9%**. B3 shows **15.15…**, about **15.2%**. A sentence: “About 38% of the 1921 headline bill was really expected, and only about 15% of it was paid.”",
       "Many colonized peoples heard Wilson’s talk of self-determination as a promise to them too. The historian Erez Manela calls this “the Wilsonian moment” (2007). In Asia the promise soon broke.",
-      "The peacemakers gave Germany’s rights in Shandong to Japan rather than back to China. On 4 May 1919 students in Beijing protested, starting the **May Fourth Movement**. This wave of nationalism and new ideas helped produce the Chinese Communist Party (1921). China refused to sign the treaty. In Korea, the March First Movement of 1919 declared independence from Japan and was crushed.",
-      "Japan, meanwhile, wanted recognition as an equal great power. On 13 February 1919 it proposed adding racial equality to the League’s founding document, the Covenant. This was the [[racial-equality-proposal|Racial Equality Proposal]]. On 11 April a softer version won 11 of the 17 votes on the League of Nations Commission. But Wilson, in the chair, ruled that unanimity was needed. The main opposition came from the British Empire delegation, pressed by Australia’s prime minister Billy Hughes, who saw a threat to the White Australia policy.",
+      "The peacemakers gave Germany’s rights in Shandong to Japan rather than back to China. On May 4, 1919, students in Beijing protested, starting the **May Fourth Movement**. This wave of nationalism and new ideas helped produce the Chinese Communist Party (1921). China refused to sign the treaty. In Korea, the March First Movement of 1919 declared independence from Japan and was crushed.",
+      "Japan, meanwhile, wanted recognition as an equal great power. On February 13, 1919, it proposed adding racial equality to the League’s founding document, the Covenant. This was the [[racial-equality-proposal|Racial Equality Proposal]]. On April 11 a softer version won 11 of the 17 votes on the League of Nations Commission. But Wilson, in the chair, ruled that unanimity was needed. The main opposition came from the British Empire delegation, pressed by Australia’s prime minister Billy Hughes, who saw a threat to the White Australia policy.",
       "Naoko Shimazu (*Japan, Race and Equality*, 1998) shows that Japan sought great-power status and fair treatment for Japanese emigrants. In her account, it did not seek equality for its own colonial subjects in Korea and Taiwan. Still, the rejection fed lasting resentment in Japan.",
       {h:"Your turn 3"},
       "Write 3 to 5 sentences in your notes answering this question: **Did the Paris peace keep its promise of self-determination?** Check your writing against this list:",
@@ -413,11 +413,11 @@ ICA.addUnit({
       {t:"A protectorate", why:"A protectorate is a state whose foreign affairs another power runs (Lesson 2). These are wartime measures at home."}
     ]},
     {id:"e4u1-l2-x10", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"Archduke Franz Ferdinand is shot in Sarajevo", why:"28 June 1914."},
+      {t:"Archduke Franz Ferdinand is shot in Sarajevo", why:"June 28, 1914."},
       {t:"Japan presses the Twenty-One Demands on China", why:"1915."},
       {t:"The United States enters the war", why:"1917."},
-      {t:"The armistice stops the fighting", why:"11 November 1918."},
-      {t:"The Treaty of Versailles is signed", why:"28 June 1919."},
+      {t:"The armistice stops the fighting", why:"November 11, 1918."},
+      {t:"The Treaty of Versailles is signed", why:"June 28, 1919."},
       {t:"The Allies set reparations at 132 billion gold marks", why:"1921."},
       {t:"The Treaty of Lausanne replaces the Treaty of Sèvres", why:"1923, after Turkey’s war of independence."}
     ]},
@@ -434,7 +434,7 @@ ICA.addUnit({
       ["Margaret MacMillan","The peacemakers faced impossible choices; later decisions led to 1939","*Peacemakers* (2001)."],
       ["Adam Tooze","The United States declined to underwrite the peace","*The Deluge* (2014)."]
     ]},
-    {id:"e4u1-l2-x9", after:6, type:"number", q:"On 11 April 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. What percentage voted for it? Round to one decimal place.", answer:64.7, tol:0.1, unit:"%", why:"11 ÷ 17 × 100 = 64.70…, about **64.7%**. That is a clear majority, yet the amendment was left out because Wilson ruled that unanimity was needed.", wrongs:[
+    {id:"e4u1-l2-x9", after:6, type:"number", q:"On April 11, 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. What percentage voted for it? Round to one decimal place.", answer:64.7, tol:0.1, unit:"%", why:"11 ÷ 17 × 100 = 64.70…, about **64.7%**. That is a clear majority, yet the amendment was left out because Wilson ruled that unanimity was needed.", wrongs:[
       {v:35.3, tol:0.1, why:"That is the share who did not vote for it (6 ÷ 17). The question asks for the yes share: 11 ÷ 17."},
       {v:154.5, tol:0.2, why:"That divides 17 by 11. Divide the yes votes by all the delegates present: 11 ÷ 17 × 100."},
       {v:11, tol:0.2, why:"11 is the number of votes. Turn it into a percentage: 11 ÷ 17 × 100."}
@@ -474,7 +474,7 @@ ICA.addUnit({
     {h:"A promise to come running", body:[
       {lead:"Picture a neighborhood where every household promises to come running if anyone breaks into any house, even if the burglar is one of the neighbors."},
       "That is [[collective-security|collective security]]: all members treat aggression against one as an attack on all. An **alliance** is different. It is a promise among a few states to help each other against a known outside rival, like the Anglo-Japanese Alliance in Lesson 2.",
-      "The League of Nations began work in Geneva on 10 January 1920. Its founding document, the Covenant, was part of the peace treaties. In Article 10, members promised to respect each other’s territory and independence. In Article 16, they promised to cut trade with any member that went to war in breach of the Covenant.",
+      "The League of Nations began work in Geneva on January 10, 1920. Its founding document, the Covenant, was part of the peace treaties. In Article 10, members promised to respect each other’s territory and independence. In Article 16, they promised to cut trade with any member that went to war in breach of the Covenant.",
       {fig:'<svg viewBox="0 0 340 350"><defs><marker id="u1m3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path class="d-inkf" d="M0,0L8,4L0,8z"/></marker></defs><text x="170" y="20" text-anchor="middle">Alliance: some states vs a named rival</text><path class="d-ink" d="M80 70 L120 70" stroke-width="2" fill="none"/><circle class="d-sage" cx="60" cy="70" r="20" stroke-width="2"/><circle class="d-sage" cx="140" cy="70" r="20" stroke-width="2"/><text x="60" y="75" text-anchor="middle">A</text><text x="140" y="75" text-anchor="middle">B</text><path class="d-ink" d="M165 70 L240 70" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><circle class="d-rose" cx="270" cy="70" r="20" stroke-width="2"/><text x="270" y="75" text-anchor="middle">C</text><text class="s" x="270" y="112" text-anchor="middle">outside rival</text><text class="s" x="100" y="112" text-anchor="middle">allies</text><text x="170" y="160" text-anchor="middle">Collective security: all vs any aggressor</text><path class="d-ink" d="M170 190 L198 278" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M227 236 L212 278" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M113 236 L187 287" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M135 299 L183 299" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><circle class="d-sage" cx="170" cy="190" r="18" stroke-width="2"/><circle class="d-sage" cx="227" cy="236" r="18" stroke-width="2"/><circle class="d-rose" cx="205" cy="299" r="18" stroke-width="2"/><circle class="d-sage" cx="135" cy="299" r="18" stroke-width="2"/><circle class="d-sage" cx="113" cy="236" r="18" stroke-width="2"/><text class="s" x="270" y="304">aggressor</text><text class="s" x="170" y="340" text-anchor="middle">The aggressor can be any member, even a founder.</text></svg>', alt:"Top: an alliance. Two allied states, A and B, are joined, with an arrow pointing at C, an outside rival. Bottom: collective security. Five member states form a ring. One of them is marked as the aggressor, and arrows from all the others point at it. A note says the aggressor can be any member, even a founder.", cap:"An alliance faces a known outsider. Collective security is aimed at whoever breaks the rules."},
       {h:"Your turn 1"},
       "Is each invented pact **collective security** or an **alliance**? Write the answer and a reason in your notes. The answers are at the start of the next part.",
@@ -509,8 +509,8 @@ ICA.addUnit({
       "Hard times helped extreme nationalists. [[fascism|Fascism]] took power in Italy under Benito Mussolini in 1922. The Nazis took power in Germany when Adolf Hitler became chancellor in January 1933. Scholars define fascism in different ways. Roger Griffin (1991) stresses a myth of national rebirth; Robert Paxton (2004) stresses what fascist movements did. Whether imperial Japan was fascist is debated. Many historians prefer “militarism”, since the army gained power there without a mass fascist party."
     ]},
     {h:"Aggression goes unchecked, 1931–1939", body:[
-      "On 18 September 1931 officers of the Kwantung Army, Japan’s army in Manchuria, staged an explosion on a Japanese-owned railway near Mukden (Shenyang). They blamed Chinese troops and used it to occupy Manchuria. Japan set up a new state there, Manchukuo, in 1932. When the League adopted the critical Lytton Report in 1933, Japan announced it would leave. In July 1937 a clash at the Marco Polo Bridge near Beijing grew into full-scale war between Japan and China (Lesson 5).",
-      "In Europe, Italy invaded Ethiopia in 1935. The League’s sanctions left out oil and failed. Germany rearmed, sent troops into the Rhineland, a border area that the peace treaty had kept free of German troops (1936), and annexed Austria (1938). At Munich in September 1938, Britain and France accepted Germany’s takeover of the Sudetenland, the German-speaking border areas of Czechoslovakia. This was the high point of [[appeasement]]: making concessions to a threatening power to avoid war. In August 1939 Germany and the Soviet Union signed a pact, and on 1 September Germany invaded Poland.",
+      "On September 18, 1931, officers of the Kwantung Army, Japan’s army in Manchuria, staged an explosion on a Japanese-owned railway near Mukden (Shenyang). They blamed Chinese troops and used it to occupy Manchuria. Japan set up a new state there, Manchukuo, in 1932. When the League adopted the critical Lytton Report in 1933, Japan announced it would leave. In July 1937 a clash at the Marco Polo Bridge near Beijing grew into full-scale war between Japan and China (Lesson 5).",
+      "In Europe, Italy invaded Ethiopia in 1935. The League’s sanctions left out oil and failed. Germany rearmed, sent troops into the Rhineland, a border area that the peace treaty had kept free of German troops (1936), and annexed Austria (1938). At Munich in September 1938, Britain and France accepted Germany’s takeover of the Sudetenland, the German-speaking border areas of Czechoslovakia. This was the high point of [[appeasement]]: making concessions to a threatening power to avoid war. In August 1939 Germany and the Soviet Union signed a pact, and on September 1 Germany invaded Poland.",
       "Appeasement has been judged in very different ways. *Guilty Men* (1940), written by three journalists, blamed the leaders who made it. Later historians stressed that Britain and France felt militarily unready, short of money and stretched across their empires. A. J. P. Taylor’s *The Origins of the Second World War* (1961) caused fierce debate by treating Hitler as an opportunist rather than a planner.",
       {h:"Your turn 3"},
       "Write 3 to 5 sentences comparing two views of appeasement. Don’t say which is right. Check your writing against this list:",
@@ -568,7 +568,7 @@ ICA.addUnit({
       {t:"Keeping Germany committed after 1933", b:1, why:"Germany left the League in 1933 and rearmed."}
     ]},
     {id:"e4u1-l7-x2", after:5, type:"order", q:"Put these events of the 1930s in time order, earliest first.", items:[
-      {t:"Officers stage the Mukden incident; Japan occupies Manchuria", why:"From 18 September 1931."},
+      {t:"Officers stage the Mukden incident; Japan occupies Manchuria", why:"From September 18, 1931."},
       {t:"Hitler becomes chancellor of Germany", why:"January 1933."},
       {t:"Japan announces it will leave the League after the Lytton Report", why:"1933."},
       {t:"Italy invades Ethiopia", why:"1935."},
@@ -611,13 +611,13 @@ ICA.addUnit({
     ]},
     {h:"The war in Europe", body:[
       "**Answers to Your turn 1.** (1) The Asia-Pacific: full-scale war between Japan and China began in 1937, two years before Germany invaded Poland in 1939. (2) Germany invaded the Soviet Union; Japan attacked Pearl Harbor, Malaya and Hong Kong. (3) Europe: 1939 is the European start date.",
-      "Germany invaded Poland on 1 September 1939, nine days after signing its pact with the Soviet Union. Britain and France declared war two days later. In 1940 Germany conquered much of western Europe, including France.",
-      "On 22 June 1941 Germany invaded the Soviet Union. Most of the fighting and dying in Europe took place on this Eastern Front. Germany surrendered in May 1945.",
+      "Germany invaded Poland on September 1, 1939, nine days after signing its pact with the Soviet Union. Britain and France declared war two days later. In 1940 Germany conquered much of western Europe, including France.",
+      "On June 22, 1941, Germany invaded the Soviet Union. Most of the fighting and dying in Europe took place on this Eastern Front. Germany surrendered in May 1945.",
       "The Nazi regime also waged a war of racial murder. In the words of the US Holocaust Memorial Museum, the [[holocaust|Holocaust]] was “the systematic, state-sponsored persecution and murder of six million Jews” by Nazi Germany and its collaborators. The regime also murdered Roma, disabled people, Soviet prisoners of war and many others."
     ]},
     {h:"The war in the Asia-Pacific", body:[
       "After July 1937, Japan’s armies took much of eastern China, including Nanjing in December 1937. China’s government kept fighting from the interior. In 1940 Japan joined Germany and Italy in the Tripartite Pact and moved troops into northern French Indochina. In July 1941 it moved into southern Indochina, and the United States, Britain and the Netherlands then cut off Japan’s oil.",
-      "On 7–8 December 1941 Japan attacked Pearl Harbor, Malaya, Hong Kong and the Philippines. It soon ruled most of Southeast Asia and called its empire a “Greater East Asia Co-Prosperity Sphere”. Occupation brought forced labor (as on the Burma–Thailand railway), massacres and famine. It also brought the system of military brothels whose victims are known as “comfort women”. In the 1993 Kōno Statement, Japan’s government acknowledged the military’s involvement and apologized. Disputes over responsibility and redress continue, especially between Japan and South Korea.",
+      "On December 7–8, 1941, Japan attacked Pearl Harbor, Malaya, Hong Kong and the Philippines. It soon ruled most of Southeast Asia and called its empire a “Greater East Asia Co-Prosperity Sphere”. Occupation brought forced labor (as on the Burma–Thailand railway), massacres and famine. It also brought the system of military brothels whose victims are known as “comfort women”. In the 1993 Kōno Statement, Japan’s government acknowledged the military’s involvement and apologized. Disputes over responsibility and redress continue, especially between Japan and South Korea.",
       "In some colonies, such as Indonesia and Burma, the occupation authorities armed and organized nationalist groups. After 1945 those groups fought the returning European powers (Lesson 9).",
       "When Japanese forces took Nanjing in December 1937, they killed large numbers of prisoners and civilians and committed mass rape. Historians agree that a mass atrocity took place. The death toll is disputed. The next part shows how to write about it."
     ]},
@@ -635,15 +635,15 @@ ICA.addUnit({
     ]},
     {h:"How the war ended", body:[
       "**Model answer to Your turn 2.** Historians agree that Japanese forces committed mass killings and rapes at Nanjing in 1937–38. Estimates of the dead range from about 40,000 (Hata) to over 200,000 (the Tokyo tribunal), and China’s official figure is 300,000. The estimates count different periods, areas and groups, so an average of them would mean nothing.",
-      "On 6 August 1945 the United States dropped an [[atomic-bombings|atomic bomb]] on Hiroshima. The city estimates that about 140,000 people had died by the end of 1945. The Soviet Union declared war on Japan on 8 August and invaded Manchuria. On 9 August a second bomb hit Nagasaki, where 73,884 had died by the end of 1945, by the city’s count. Japan announced its surrender on 15 August and signed it on 2 September.",
+      "On August 6, 1945, the United States dropped an [[atomic-bombings|atomic bomb]] on Hiroshima. The city estimates that about 140,000 people had died by the end of 1945. The Soviet Union declared war on Japan on August 8 and invaded Manchuria. On August 9 a second bomb hit Nagasaki, where 73,884 had died by the end of 1945, by the city’s count. Japan announced its surrender on August 15 and signed it on September 2.",
       "Why did Japan surrender when it did? Many accounts stress the atomic bombs. Tsuyoshi Hasegawa’s *Racing the Enemy* (2005) argues that the Soviet declaration of war was at least as decisive. It ended the Japanese leaders’ hope that Moscow would help them get better peace terms. The debate continues.",
       "Estimates of all deaths in the war vary widely. Britannica gives 35 to 60 million, and others are higher. The US National WWII Museum estimates about 20 million deaths in China and 24 million in the Soviet Union.",
       {h:"Your turn 3"},
       "Which view does each piece of evidence support: **the bombs were decisive** or **Soviet entry was decisive**? Write your answers in your notes. The answers are at the start of the next part.",
       {ol:[
-        "The emperor’s surrender broadcast of 15 August spoke of the enemy’s “new and most cruel bomb”.",
+        "The emperor’s surrender broadcast of August 15 spoke of the enemy’s “new and most cruel bomb”.",
         "Japan’s leaders had hoped the Soviet Union would help them get better peace terms.",
-        "On 17 August the emperor’s message to the armed forces gave the Soviet entry into the war as a reason to stop fighting."
+        "On August 17 the emperor’s message to the armed forces gave the Soviet entry into the war as a reason to stop fighting."
       ]}
     ]},
     {h:"Trials and a new order", body:[
@@ -673,21 +673,21 @@ ICA.addUnit({
       {t:"The Treaty of Versailles in 1919", why:"Versailles ended the First World War; it is not the start of this name’s count."}
     ]},
     {id:"e4u1-l2-x5", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"The Treaty of Versailles is signed", why:"28 June 1919."},
+      {t:"The Treaty of Versailles is signed", why:"June 28, 1919."},
       {t:"The Washington Naval Conference ends", why:"1922."},
       {t:"The Wall Street crash", why:"October 1929."},
-      {t:"The Mukden incident; Japan occupies Manchuria", why:"From 18 September 1931."},
+      {t:"The Mukden incident; Japan occupies Manchuria", why:"From September 18, 1931."},
       {t:"Italy invades Ethiopia", why:"October 1935."},
       {t:"Full-scale war between Japan and China begins", why:"July 1937."},
       {t:"The Munich agreement", why:"September 1938."},
-      {t:"Germany invades Poland", why:"1 September 1939."},
-      {t:"Japan attacks Pearl Harbor and Malaya", why:"7–8 December 1941."}
+      {t:"Germany invades Poland", why:"September 1, 1939."},
+      {t:"Japan attacks Pearl Harbor and Malaya", why:"December 7–8, 1941."}
     ]},
     {id:"e4u1-l2-x6", after:4, type:"mcq", q:"A classmate writes: “Historians agree that the atomic bombs alone made Japan surrender.” What is the best correction?", options:[
-      {t:"Historians disagree; the Soviet entry may have mattered as much.", ok:true, why:"Right. Some, such as Tsuyoshi Hasegawa, argue that the Soviet declaration of war on 8 August was at least as decisive. A careful sentence reports a live debate as one."},
+      {t:"Historians disagree; the Soviet entry may have mattered as much.", ok:true, why:"Right. Some, such as Tsuyoshi Hasegawa, argue that the Soviet declaration of war on August 8 was at least as decisive. A careful sentence reports a live debate as one."},
       {t:"Historians agree that the bombs played no role at all in the decision.", why:"That replaces one false agreement with another. The bombs are part of every account; the debate is about their weight."},
-      {t:"Japan surrendered before the bombs were dropped.", why:"The bombs fell on 6 and 9 August; surrender was announced on 15 August."},
-      {t:"Japan never formally surrendered.", why:"Japan signed the surrender on 2 September 1945."}
+      {t:"Japan surrendered before the bombs were dropped.", why:"The bombs fell on August 6 and 9; surrender was announced on August 15."},
+      {t:"Japan never formally surrendered.", why:"Japan signed the surrender on September 2, 1945."}
     ]},
     {id:"e4u1-l8-x2", after:5, type:"match", q:"Match each name to what it refers to.", pairs:[
       ["The Holocaust","The Nazi state’s murder of six million Jews","The US Holocaust Memorial Museum calls it systematic and state-sponsored."],
@@ -705,7 +705,7 @@ ICA.addUnit({
       " ",
       {t:"The Racial Equality Proposal was rejected by a majority vote.", flag:true, why:"Wrong. A majority (11 of 17) voted for it; the chair ruled that unanimity was required (Lesson 3)."},
       " ",
-      {t:"Japan signed the surrender on 2 September 1945.", flag:false, why:"Correct."},
+      {t:"Japan signed the surrender on September 2, 1945.", flag:false, why:"Correct."},
       " ",
       {t:"The Tokyo tribunal tried Japanese leaders between 1946 and 1948.", flag:false, why:"Correct."}
     ]}
@@ -732,7 +732,7 @@ ICA.addUnit({
       {lead:"In 1945 American and Soviet soldiers met on the Elbe River in Germany and shook hands. Within three years their governments were bitter rivals."},
       "The [[cold-war|Cold War]] was the rivalry between the United States and the Soviet Union and their allies, from the late 1940s to 1991. It was “cold” because the two **superpowers** never fought each other directly. They competed through arms, alliances, money, ideas and wars fought by others. With two powers far ahead of the rest, the world had [[bipolarity|bipolarity]]: two dominant poles.",
       "The rivalry was about ideas as well as power. On one side was Soviet-style [[communism]]: a one-party state, guided by Marxism–Leninism, that owned most of the economy in the name of a future classless society. On the other were capitalism and liberal democracy, in a US-led camp that also had many authoritarian allies.",
-      "The wartime allies quarreled over Poland and Germany. Between 1945 and 1948, Soviet-backed communist parties took power across Eastern Europe. On 5 March 1946, in Fulton, Missouri, Winston Churchill said that an [[iron-curtain|“iron curtain”]] had come down across Europe “from Stettin in the Baltic to Trieste in the Adriatic”."
+      "The wartime allies quarreled over Poland and Germany. Between 1945 and 1948, Soviet-backed communist parties took power across Eastern Europe. On March 5, 1946, in Fulton, Missouri, Winston Churchill said that an [[iron-curtain|“iron curtain”]] had come down across Europe “from Stettin in the Baltic to Trieste in the Adriatic”."
     ]},
     {h:"Containment", body:[
       "The US diplomat George Kennan sent his “Long Telegram” from Moscow in 1946. In 1947 he published an article in *Foreign Affairs*, signed “X”. It called for “long-term, patient but firm and vigilant containment of Russian expansive tendencies”. [[containment|Containment]], stopping the spread of Soviet power and communism, became US strategy. It used several tools:",
@@ -846,7 +846,7 @@ ICA.addUnit({
       {t:"A leader warns that any attack will be answered with overwhelming force.", b:0, why:"A threat meant to prevent an attack is deterrence."}
     ]},
     {id:"e4u1-l3-x9", after:5, type:"order", q:"Put these early Cold War events in time order, earliest first.", items:[
-      {t:"Churchill’s “iron curtain” speech", why:"5 March 1946."},
+      {t:"Churchill’s “iron curtain” speech", why:"March 5, 1946."},
       {t:"The Truman Doctrine", why:"March 1947."},
       {t:"The Soviet blockade of West Berlin begins", why:"1948; the airlift lasted into 1949."},
       {t:"NATO is founded", why:"1949."},
@@ -866,7 +866,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · The Cold War in Asia ===================== */
   {id:"e4u1-l9", title:"The Cold War in Asia: revolution, Korea and Vietnam", minutes:85,
-   hook:{q:"Did the Korean War ever formally end?", options:["Yes, with a peace treaty in 1953","Yes, with a UN agreement in 1991","No: the fighting stopped with an armistice in 1953, and no peace treaty has been signed","Yes, with a treaty signed in 2018"], answer:2, reveal:"**No.** The armistice signed at Panmunjom on 27 July 1953 stopped the fighting and created the Demilitarized Zone. But it is a military ceasefire, not a peace treaty. As of December 2026 no peace treaty has been signed. The leaders of the two Koreas pledged in 2018 to work toward one. This lesson shows that in Asia the Cold War was not cold at all."},
+   hook:{q:"Did the Korean War ever formally end?", options:["Yes, with a peace treaty in 1953","Yes, with a UN agreement in 1991","No: the fighting stopped with an armistice in 1953, and no peace treaty has been signed","Yes, with a treaty signed in 2018"], answer:2, reveal:"**No.** The armistice signed at Panmunjom on July 27, 1953, stopped the fighting and created the Demilitarized Zone. But it is a military ceasefire, not a peace treaty. As of December 2026 no peace treaty has been signed. The leaders of the two Koreas pledged in 2018 to work toward one. This lesson shows that in Asia the Cold War was not cold at all."},
    goals:[
      "Explain the Chinese revolution, the Korean War and the wars in Vietnam as both Cold War and local conflicts",
      "Weigh the evidence on how the Korean War began",
@@ -876,12 +876,12 @@ ICA.addUnit({
    learn:[
     {h:"Revolution in China", body:[
       {lead:"In Europe the Cold War was mostly a standoff. In Asia it brought revolution and some of the century’s deadliest wars."},
-      "China’s civil war between the Nationalists and the Communists resumed after Japan’s defeat in 1945. Mao Zedong’s Communists won. Mao proclaimed the **People’s Republic of China** on 1 October 1949. The Nationalist government of the Republic of China, under Chiang Kai-shek, moved to Taiwan. In February 1950 China and the Soviet Union signed a treaty of alliance.",
+      "China’s civil war between the Nationalists and the Communists resumed after Japan’s defeat in 1945. Mao Zedong’s Communists won. Mao proclaimed the **People’s Republic of China** on October 1, 1949. The Nationalist government of the Republic of China, under Chiang Kai-shek, moved to Taiwan. In February 1950 China and the Soviet Union signed a treaty of alliance.",
       "So by 1950 the world’s largest country by population was communist, and allied with Moscow. In Washington, many people asked who had “lost China”. That fear shaped US policy in Asia for two decades."
     ]},
     {h:"The Korean War", body:[
       "Korea had been a Japanese colony since 1910. In 1945 it was divided at the 38th parallel into a Soviet zone in the north and a US zone in the south. In 1948 separate states were founded in the South and the North.",
-      "On 25 June 1950 North Korean forces invaded the South. The Soviet delegate was boycotting the UN Security Council at the time, so he was not there to use the Soviet veto. The Council recommended that UN members help the South. A US-led UN Command then fought north toward the Chinese border. In October 1950 Chinese “People’s Volunteers” entered the war. The front settled near the 38th parallel, and the [[armistice]] of 27 July 1953 stopped the fighting.",
+      "On June 25, 1950, North Korean forces invaded the South. The Soviet delegate was boycotting the UN Security Council at the time, so he was not there to use the Soviet veto. The Council recommended that UN members help the South. A US-led UN Command then fought north toward the Chinese border. In October 1950 Chinese “People’s Volunteers” entered the war. The front settled near the 38th parallel, and the [[armistice]] of July 27, 1953, stopped the fighting.",
       "How did the war begin? Bruce Cumings’s *The Origins of the Korean War* (1981 and 1990) stressed its roots in a Korean civil conflict after colonial rule. Soviet documents released in the 1990s were studied by Kathryn Weathersby and others. They show that Stalin approved Kim Il-sung’s invasion plan in 1950, and that Mao agreed. Most scholars now combine the two: a civil war that outside powers turned into an international one.",
       {h:"Your turn 1"},
       "Does each fact support the view that the Korean War was a **civil war** or an **international war**? Write your answers in your notes. The answers are at the start of the next part.",
@@ -894,13 +894,13 @@ ICA.addUnit({
     ]},
     {h:"Vietnam and the domino theory", body:[
       "**Answers to Your turn 1.** (1) Civil war: Korean aims. (2) International war: a foreign leader approved the invasion. (3) International war: outside armies fought each other. (4) Civil war: Korean clashes came first. That mix is why most scholars combine the two views.",
-      "On 2 September 1945 Ho Chi Minh declared Vietnam’s independence from France. France fought to return, until its defeat at Dien Bien Phu in May 1954. The Geneva Accords (July 1954) divided Vietnam for the time being at the 17th parallel, with elections planned for 1956. Those elections were never held.",
+      "On September 2, 1945, Ho Chi Minh declared Vietnam’s independence from France. France fought to return, until its defeat at Dien Bien Phu in May 1954. The Geneva Accords (July 1954) divided Vietnam for the time being at the 17th parallel, with elections planned for 1956. Those elections were never held.",
       "In April 1954 President Eisenhower described a “falling domino” principle: if one country in Southeast Asia fell to communism, its neighbors would follow. This became the [[domino-theory|domino theory]], and it was used to justify US intervention.",
-      "The United States backed the South and escalated after the Gulf of Tonkin incident (August 1964). It sent combat troops from 1965, more than half a million at the peak. US forces left after the Paris Peace Accords (January 1973), and Saigon fell to North Vietnamese forces on 30 April 1975. In neighboring Cambodia, the Khmer Rouge regime (1975–79) killed huge numbers of its own people. A UN-backed court later convicted surviving leaders of genocide and crimes against humanity. Fredrik Logevall’s *Embers of War* (2012) traces how France’s colonial war became America’s."
+      "The United States backed the South and escalated after the Gulf of Tonkin incident (August 1964). It sent combat troops from 1965, more than half a million at the peak. US forces left after the Paris Peace Accords (January 1973), and Saigon fell to North Vietnamese forces on April 30, 1975. In neighboring Cambodia, the Khmer Rouge regime (1975–79) killed huge numbers of its own people. A UN-backed court later convicted surviving leaders of genocide and crimes against humanity. Fredrik Logevall’s *Embers of War* (2012) traces how France’s colonial war became America’s."
     ]},
     {h:"Proxy wars? Testing the label", body:[
       "Wars like these are often called [[proxy-war|proxy wars]]: outside powers back opposing local sides instead of fighting each other directly. The label is useful but partial. Odd Arne Westad argues in *The Global Cold War* (2005) that local actors had their own aims, such as independence, unification and revolution. In his view, they used the superpowers as much as they were used by them.",
-      {ex:"**Task:** Decide how far the war in Angola in 1975 was a proxy war.\n1. First I list the local sides, because a proxy war needs local agents. As Portugal left in 1975, three movements fought for power: the MPLA, the FNLA and UNITA.\n2. Next I list the outside backers. The Soviet Union and Cuba backed the MPLA; the United States backed the FNLA and UNITA; South Africa invaded in October 1975 against the MPLA.", label:"Worked example: testing the “proxy war” label"}, {ex:"3. Then I ask who took the key decisions, because that is the real test of a proxy. Piero Gleijeses’s archive-based *Conflicting Missions* (2002) found that Fidel Castro decided on 4 November 1975 to send Cuban troops, in response to the South African invasion. He did this without consulting Moscow.\n4. Finally I weigh the evidence against the label.", label:"Worked example, continued"}, {ex:"**Result:** “Angola in 1975 looked like a proxy war, with superpower arms on both sides. But the decisive intervention was Cuba’s own decision, and the local movements pursued their own rivalry. As Westad argues, local and regional actors used the superpowers as much as they were used.”\n**Common mistake:** reading a pattern of support as a chain of command. Who supplied whom tells you little until you know who decided.", label:"Worked example, continued"},
+      {ex:"**Task:** Decide how far the war in Angola in 1975 was a proxy war.\n1. First I list the local sides, because a proxy war needs local agents. As Portugal left in 1975, three movements fought for power: the MPLA, the FNLA and UNITA.\n2. Next I list the outside backers. The Soviet Union and Cuba backed the MPLA; the United States backed the FNLA and UNITA; South Africa invaded in October 1975 against the MPLA.", label:"Worked example: testing the “proxy war” label"}, {ex:"3. Then I ask who took the key decisions, because that is the real test of a proxy. Piero Gleijeses’s archive-based *Conflicting Missions* (2002) found that Fidel Castro decided on November 4, 1975, to send Cuban troops, in response to the South African invasion. He did this without consulting Moscow.\n4. Finally I weigh the evidence against the label.", label:"Worked example, continued"}, {ex:"**Result:** “Angola in 1975 looked like a proxy war, with superpower arms on both sides. But the decisive intervention was Cuba’s own decision, and the local movements pursued their own rivalry. As Westad argues, local and regional actors used the superpowers as much as they were used.”\n**Common mistake:** reading a pattern of support as a chain of command. Who supplied whom tells you little until you know who decided.", label:"Worked example, continued"},
       {h:"Your turn 2"},
       "Apply the same test to the Vietnam War. Write 3 to 5 sentences in your notes. Check your writing against this list:",
       {list:[
@@ -914,7 +914,7 @@ ICA.addUnit({
     ]},
     {h:"The San Francisco system", body:[
       "**Model answer to Your turn 2.** In a proxy war, outside powers back local sides instead of fighting each other. In Vietnam, Ho Chi Minh’s communists wanted independence and unification, and the southern government wanted to survive. The Soviet Union and China supplied the North, and the United States backed the South. But the Vietnamese made key decisions themselves, and from 1965 more than half a million US troops fought directly. So the label fits only partly: it was also a war of independence and a civil war.",
-      "Japan was occupied, under US leadership, from 1945 to 1952. The **Treaty of Peace with Japan** was signed in San Francisco on 8 September 1951 by Japan and 48 Allied nations, and came into force on 28 April 1952. Neither Chinese government was invited, and neither Korean state took part. The Soviet Union attended but refused to sign.",
+      "Japan was occupied, under US leadership, from 1945 to 1952. The **Treaty of Peace with Japan** was signed in San Francisco on September 8, 1951, by Japan and 48 Allied nations, and came into force on April 28, 1952. Neither Chinese government was invited, and neither Korean state took part. The Soviet Union attended but refused to sign.",
       "Japan gave up its claims to Korea, Taiwan, the Kuril Islands and southern Sakhalin. But the treaty did not always say to whom these territories passed. That gap is one root of disputes that remain unresolved as of December 2026. Okinawa stayed under US administration until 1972.",
       "On the same day, Japan and the United States signed a security treaty (revised in 1960). By 1954 separate US treaties also linked the Philippines, Australia and New Zealand (ANZUS), South Korea and the Republic of China on Taiwan (until 1980). Thailand was linked through the Southeast Asia Treaty Organization (SEATO, 1954–77).",
       {fig:'<svg viewBox="0 0 340 362"><text x="170" y="20" text-anchor="middle">Europe: NATO (1949), multilateral</text><path class="d-ink" d="M170 46 L213 77 L196 127 L144 127 L127 77 Z M170 46 L196 127 M170 46 L144 127 M213 77 L144 127 M213 77 L127 77 M196 127 L127 77" stroke-width="1.5" fill="none"/><circle class="d-sage" cx="170" cy="46" r="11" stroke-width="2"/><circle class="d-sage" cx="213" cy="77" r="11" stroke-width="2"/><circle class="d-sage" cx="196" cy="127" r="11" stroke-width="2"/><circle class="d-sage" cx="144" cy="127" r="11" stroke-width="2"/><circle class="d-sage" cx="127" cy="77" r="11" stroke-width="2"/><text class="s" x="170" y="160" text-anchor="middle">Every member pledged to defend every other</text><text x="170" y="190" text-anchor="middle">Asia-Pacific: hub and spokes</text><path class="d-ink" d="M170 268 L102 219 M170 268 L102 273 M170 268 L102 327 M170 268 L238 219 M170 268 L238 273 M170 268 L238 327" stroke-width="2" fill="none"/><circle class="d-gold" cx="170" cy="268" r="24" stroke-width="2"/><text x="170" y="273" text-anchor="middle">US</text><rect class="d-lup" x="6" y="204" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="54" y="224" text-anchor="middle">Japan, 1951</text><rect class="d-lup" x="6" y="258" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="54" y="278" text-anchor="middle">Thailand, 1954</text><rect class="d-lup" x="6" y="312" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="54" y="332" text-anchor="middle">Australia, NZ</text><rect class="d-lup" x="238" y="204" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="286" y="224" text-anchor="middle">S. Korea, 1953</text><rect class="d-lup" x="238" y="258" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="286" y="278" text-anchor="middle">Taiwan, 1954–80</text><rect class="d-lup" x="238" y="312" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="286" y="332" text-anchor="middle">Philippines, 1951</text><text class="s" x="170" y="358" text-anchor="middle">Each ally tied to the US, rarely to each other</text></svg>', alt:"Two diagrams. Top: NATO, founded 1949, drawn as five circles all joined to each other, because every member pledged to defend every other. Bottom: the Asia-Pacific hub and spokes, drawn as a central circle for the United States with separate lines to six boxes: Japan 1951, Thailand 1954 through SEATO, Australia and New Zealand through ANZUS 1951, South Korea 1953, Taiwan 1954 to 1980, and the Philippines 1951. The caption says each ally was tied to the United States but rarely to each other.", cap:"Two alliance designs. Thailand’s link ran through SEATO (1954–77); Australia and New Zealand’s through ANZUS (1951)."},
@@ -969,7 +969,7 @@ ICA.addUnit({
       {t:"NATO already covered East Asia.", why:"NATO’s treaty area is the North Atlantic, Europe and North America."}
     ]},
     {id:"e4u1-l9-x3", after:4, type:"spot", q:"Sione drafted notes on the Cold War in Asia. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"Mao proclaimed the People’s Republic of China on 1 October 1949.", flag:false, why:"Correct."},
+      {t:"Mao proclaimed the People’s Republic of China on October 1, 1949.", flag:false, why:"Correct."},
       " ",
       {t:"The Geneva Accords of 1954 united Vietnam under one government.", flag:true, why:"Wrong. They divided Vietnam for the time being at the 17th parallel, and the planned elections were never held."},
       " ",
@@ -977,7 +977,7 @@ ICA.addUnit({
       " ",
       {t:"Both Chinese governments signed the San Francisco Peace Treaty.", flag:true, why:"Wrong. Neither Chinese government was invited."},
       " ",
-      {t:"Saigon fell to North Vietnamese forces on 30 April 1975.", flag:false, why:"Correct."},
+      {t:"Saigon fell to North Vietnamese forces on April 30, 1975.", flag:false, why:"Correct."},
       " ",
       {t:"Okinawa returned to Japanese administration in 1952.", flag:true, why:"Wrong. Okinawa stayed under US administration until 1972."}
     ]}
@@ -1016,10 +1016,10 @@ ICA.addUnit({
     ]},
     {h:"Gorbachev and the end in Europe", body:[
       "Mikhail Gorbachev became Soviet leader in 1985. He introduced [[glasnost-perestroika|glasnost and perestroika]]: glasnost means openness, with more freedom to speak, and perestroika means restructuring the economy and politics. He signed the INF Treaty (1987) and withdrew Soviet troops from Afghanistan by February 1989.",
-      "In 1989 Gorbachev did not use force to save Eastern Europe’s communist governments, and most of them fell peacefully. The Berlin Wall opened on 9 November 1989. Germany reunified on 3 October 1990. In December 1991 the Soviet Union itself broke up into 15 independent states."
+      "In 1989 Gorbachev did not use force to save Eastern Europe’s communist governments, and most of them fell peacefully. The Berlin Wall opened on November 9, 1989. Germany reunified on October 3, 1990. In December 1991 the Soviet Union itself broke up into 15 independent states."
     ]},
     {h:"Asia’s different ending", body:[
-      "In Asia the ending looked very different. On 4 June 1989, the same day as Poland’s first partly free elections, troops crushed the protest movement in and around Beijing’s Tiananmen Square. The Chinese Communist Party kept power and deepened the market reforms Deng Xiaoping had begun in 1978. Vietnam’s Communist Party launched its own market reforms, Đổi Mới, in 1986. Korea stayed divided.",
+      "In Asia the ending looked very different. On June 4, 1989, the same day as Poland’s first partly free elections, troops crushed the protest movement in and around Beijing’s Tiananmen Square. The Chinese Communist Party kept power and deepened the market reforms Deng Xiaoping had begun in 1978. Vietnam’s Communist Party launched its own market reforms, Đổi Mới, in 1986. Korea stayed divided.",
       "Meanwhile, popular movements brought democracy to the Philippines (1986), South Korea (1987) and Mongolia (1990). Taiwan lifted martial law in 1987.",
       {h:"Your turn 2"},
       "Compare the two endings. For each question, write an answer for **Europe** and one for **East Asia** in your notes. The answers are at the start of the next part.",
@@ -1067,14 +1067,14 @@ ICA.addUnit({
    ],
    try:[
     {id:"e4u1-l3-x3", after:0, type:"order", q:"Put these events in Asia in time order, earliest first.", items:[
-      {t:"The People’s Republic of China is proclaimed", why:"1 October 1949."},
-      {t:"North Korean forces invade South Korea", why:"25 June 1950."},
-      {t:"The San Francisco Peace Treaty is signed", why:"8 September 1951."},
-      {t:"The Korean armistice is signed", why:"27 July 1953."},
+      {t:"The People’s Republic of China is proclaimed", why:"October 1, 1949."},
+      {t:"North Korean forces invade South Korea", why:"June 25, 1950."},
+      {t:"The San Francisco Peace Treaty is signed", why:"September 8, 1951."},
+      {t:"The Korean armistice is signed", why:"July 27, 1953."},
       {t:"The Geneva Accords divide Vietnam for the time being", why:"July 1954."},
       {t:"Chinese and Soviet troops clash on the Ussuri River", why:"March 1969."},
       {t:"President Nixon visits Beijing", why:"February 1972."},
-      {t:"Saigon falls to North Vietnamese forces", why:"30 April 1975."}
+      {t:"Saigon falls to North Vietnamese forces", why:"April 30, 1975."}
     ]},
     {id:"e4u1-l10-x1", after:1, type:"mcq", q:"Why do historians say the Helsinki Final Act (1975) mattered more than it first seemed?", options:[
       {t:"Dissidents in Eastern Europe used its human rights promises against their own governments", ok:true, why:"Right. The Soviet bloc signed mainly to have Europe’s borders accepted, but the human rights promises gave dissidents a standard to point to."},
@@ -1091,9 +1091,9 @@ ICA.addUnit({
       {t:"The INF Treaty (1987)", b:1, why:"It removed a whole class of missiles, under Gorbachev."}
     ]},
     {id:"e4u1-l3-x7", after:3, type:"spot", q:"Tomás drafted a paragraph on the end of the Cold War. Tap each claim that is **wrong**.", ask:"wrong", parts:[
-      {t:"The Berlin Wall opened on 9 November 1989.", flag:false, why:"Correct."},
+      {t:"The Berlin Wall opened on November 9, 1989.", flag:false, why:"Correct."},
       " ",
-      {t:"China’s Communist Party also lost power in 1989.", flag:true, why:"Wrong. The protests were crushed on 4 June 1989 and the party kept power."},
+      {t:"China’s Communist Party also lost power in 1989.", flag:true, why:"Wrong. The protests were crushed on June 4, 1989, and the party kept power."},
       " ",
       {t:"Vietnam began its Đổi Mới market reforms in 1986.", flag:false, why:"Correct."},
       " ",
@@ -1152,7 +1152,7 @@ ICA.addUnit({
     ]},
     {h:"India and Pakistan, 1947", body:[
       "India’s independence movement was the largest anywhere. The Indian National Congress, led by figures such as Mohandas Gandhi and Jawaharlal Nehru, combined mass non-violent campaigns with negotiation. The All-India Muslim League, led by Muhammad Ali Jinnah, called in 1940 for separate homelands for Muslim-majority areas. After the Second World War, Britain, exhausted, decided to leave quickly.",
-      "Pakistan became independent on 14 August 1947 and India on 15 August. The new border, the Radcliffe Line, was announced only on 17 August. [[partition|Partition]], the division of a territory into separate states, here along religious lines, set off mass migration and violence between Hindus, Muslims and Sikhs, especially in Punjab and Bengal.",
+      "Pakistan became independent on August 14, 1947, and India on August 15. The new border, the Radcliffe Line, was announced only on August 17. [[partition|Partition]], the division of a territory into separate states, here along religious lines, set off mass migration and violence between Hindus, Muslims and Sikhs, especially in Punjab and Bengal.",
       "How many died? Historians’ estimates range from about 200,000 to 2 million, and between 12 and 20 million people were displaced. Ian Talbot and Gurharpal Singh’s *The Partition of India* (2009) surveys the evidence. Yasmin Khan’s *The Great Partition* (2007) shows how badly prepared the process was. Hundreds of princely states, ruled by local princes under British protection, had to join one side. The contest over Kashmir led to war in 1947–48 and remains unresolved as of December 2026. In 1971 East Pakistan became independent as Bangladesh.",
       {warn:"When historians give a wide range, it is because records are poor and sources disagree. Report the range and who gives it; don’t pick the number that suits an argument."},
       {h:"Your turn 2"},
@@ -1166,19 +1166,19 @@ ICA.addUnit({
     ]},
     {h:"Indonesia: who forced the pace?", body:[
       "**Answers to Your turn 2.** (1) Weak: one exact number hides the uncertainty, and no source is named. (2) Good: a range with a source. (3) Weak: it picks the top of the range to suit an argument. (4) Weak: the scale matters, and a sourced range is the honest way to show it.",
-      "Two days after Japan announced its surrender, on 17 August 1945, Sukarno and Mohammad Hatta proclaimed Indonesia’s independence. The Netherlands tried to return by force. Here is the “who forced the pace?” habit applied step by step.",
-      {ex:"**Task:** Apply “who forced the pace?” to Indonesia’s independence.\n1. First I list three groups of actors: the colonized, the colonizer and outsiders.\n2. Next I record what each did, with dates. The colonized: Sukarno and Hatta proclaimed independence on 17 August 1945, and the Republic fought and negotiated for four years. The colonizer: the Netherlands returned in force and launched two large military offensives, the second in December 1948. Outsiders: the UN Security Council became involved. On 22 December 1948 the United States announced that it was suspending Marshall Plan aid meant for Indonesia, most of it for the Dutch-held areas.", label:"Worked example: who forced the pace?"}, {ex:"3. Then I ask which actions changed the outcome. The Republic’s survival meant colonial rule could return only through a long war. Outside pressure raised the cost of that war for a Dutch government that needed US aid for its own recovery.\n4. Finally I write a weighted answer.", label:"Worked example, continued"}, {ex:"**Result:** “Indonesia’s independence was won by the Republic’s armed and diplomatic resistance, but its timing owed much to outsiders: UN involvement and US financial pressure after December 1948 pushed the Netherlands to transfer sovereignty on 27 December 1949.”\n**Common mistake:** telling the story from one side only, as heroic struggle or as a generous handover. Name all three groups, then argue about their weight.", label:"Worked example, continued"},
+      "Two days after Japan announced its surrender, on August 17, 1945, Sukarno and Mohammad Hatta proclaimed Indonesia’s independence. The Netherlands tried to return by force. Here is the “who forced the pace?” habit applied step by step.",
+      {ex:"**Task:** Apply “who forced the pace?” to Indonesia’s independence.\n1. First I list three groups of actors: the colonized, the colonizer and outsiders.\n2. Next I record what each did, with dates. The colonized: Sukarno and Hatta proclaimed independence on August 17, 1945, and the Republic fought and negotiated for four years. The colonizer: the Netherlands returned in force and launched two large military offensives, the second in December 1948. Outsiders: the UN Security Council became involved. On December 22, 1948, the United States announced that it was suspending Marshall Plan aid meant for Indonesia, most of it for the Dutch-held areas.", label:"Worked example: who forced the pace?"}, {ex:"3. Then I ask which actions changed the outcome. The Republic’s survival meant colonial rule could return only through a long war. Outside pressure raised the cost of that war for a Dutch government that needed US aid for its own recovery.\n4. Finally I write a weighted answer.", label:"Worked example, continued"}, {ex:"**Result:** “Indonesia’s independence was won by the Republic’s armed and diplomatic resistance, but its timing owed much to outsiders: UN involvement and US financial pressure after December 1948 pushed the Netherlands to transfer sovereignty on December 27, 1949.”\n**Common mistake:** telling the story from one side only, as heroic struggle or as a generous handover. Name all three groups, then argue about their weight.", label:"Worked example, continued"},
       "Across Southeast Asia, paths varied. The Philippines became independent from the United States in 1946, and Burma and Ceylon (today’s Sri Lanka) from Britain in 1948. Malaya followed in 1957, after a long fight against a communist-led uprising, the “Emergency” (1948–60). In Vietnam, as Lesson 7 showed, decolonization merged with the Cold War."
     ]},
     {h:"Africa’s 1960, and after", body:[
       "Ghana, led by Kwame Nkrumah, became independent in 1957, one of the first colonies in sub-Saharan Africa to do so. Then many followed: 17 African states became independent in 1960, the “Year of Africa”.",
       "Independence was often violent. The Congo fell into crisis within days in 1960. Its first prime minister, Patrice Lumumba, was killed in January 1961, and a large UN operation followed. Algeria won independence in 1962 after an eight-year war against France. In Kenya, Britain fought the Mau Mau rising (1952–60) with mass detention camps. In 2013 the British government expressed regret for the torture of detainees and agreed to pay compensation. White-minority rule lasted until 1980 in Zimbabwe and 1994 in South Africa, and Namibia became independent in 1990.",
-      {ex:"**Task:** Compare Ghana (1957) and Algeria (1962), and say what the comparison suggests.\n1. First I choose the criteria before reading: method of struggle, the colonial power’s stake, outside pressure, and how power was handed over.\n2. Next I fill them in. Ghana: Nkrumah founded the Convention People’s Party in 1949 with the slogan “Self-Government Now!”. After strikes and boycotts he was jailed. But in 1951 his party won 34 of 38 elected seats, and he was freed to lead the government. Independence came on 6 March 1957. Algeria: a war against France from 1954. France treated Algeria as part of France itself, and European settlers were about a tenth of the population. The Évian Accords were signed on 18 March 1962, and independence was proclaimed on 5 July 1962.", label:"Worked example: comparing two paths"}, {ex:"3. Then I look for what is shared and what differs. Both involved mass mobilization; the big difference is the colonial power’s stake.\n4. Finally I state a hypothesis, not a law, because two cases can’t prove a cause.", label:"Worked example, continued"}, {ex:"**Result:** “Where a colonial power had many settlers and treated the colony as home territory (Algeria), independence came through war; where it did not (the Gold Coast, today’s Ghana), mass politics and elections forced a negotiated path. Two cases only suggest this; a wider comparison would test it.”\n**Common mistake:** calling Ghana’s independence “granted”. The 1951 election was won by a mass party whose leader was in prison; negotiation followed pressure.", label:"Worked example, continued"}
+      {ex:"**Task:** Compare Ghana (1957) and Algeria (1962), and say what the comparison suggests.\n1. First I choose the criteria before reading: method of struggle, the colonial power’s stake, outside pressure, and how power was handed over.\n2. Next I fill them in. Ghana: Nkrumah founded the Convention People’s Party in 1949 with the slogan “Self-Government Now!”. After strikes and boycotts he was jailed. But in 1951 his party won 34 of 38 elected seats, and he was freed to lead the government. Independence came on March 6, 1957. Algeria: a war against France from 1954. France treated Algeria as part of France itself, and European settlers were about a tenth of the population. The Évian Accords were signed on March 18, 1962, and independence was proclaimed on July 5, 1962.", label:"Worked example: comparing two paths"}, {ex:"3. Then I look for what is shared and what differs. Both involved mass mobilization; the big difference is the colonial power’s stake.\n4. Finally I state a hypothesis, not a law, because two cases can’t prove a cause.", label:"Worked example, continued"}, {ex:"**Result:** “Where a colonial power had many settlers and treated the colony as home territory (Algeria), independence came through war; where it did not (the Gold Coast, today’s Ghana), mass politics and elections forced a negotiated path. Two cases only suggest this; a wider comparison would test it.”\n**Common mistake:** calling Ghana’s independence “granted”. The 1951 election was won by a mass party whose leader was in prison; negotiation followed pressure.", label:"Worked example, continued"}
     ]},
     {h:"Your turn: Mozambique", body:[
       {h:"Your turn 3"},
       "Apply “who forced the pace?” to Mozambique. Use these facts. Write 3 to 5 sentences in your notes.",
-      {ex:"• 1962: Mozambican nationalists found FRELIMO; from 1964 it fights an armed struggle against Portuguese rule.\n• Portugal, under a dictatorship, treats its colonies as part of Portugal and sends large armies to Africa.\n• Neighboring Tanzania gives FRELIMO a base; the Soviet Union and China supply weapons.\n• April 1974: army officers tired of the colonial wars overthrow the dictatorship in Lisbon.\n• 25 June 1975: Mozambique becomes independent.", label:"Facts for Your turn 3"},
+      {ex:"• 1962: Mozambican nationalists found FRELIMO; from 1964 it fights an armed struggle against Portuguese rule.\n• Portugal, under a dictatorship, treats its colonies as part of Portugal and sends large armies to Africa.\n• Neighboring Tanzania gives FRELIMO a base; the Soviet Union and China supply weapons.\n• April 1974: army officers tired of the colonial wars overthrow the dictatorship in Lisbon.\n• June 25, 1975: Mozambique becomes independent.", label:"Facts for Your turn 3"},
       "Check your writing against this list:",
       {list:[
         "It names what the colonized, the colonizer and outsiders each did.",
@@ -1205,7 +1205,7 @@ ICA.addUnit({
     {id:"e4u1-l4-x6", after:3, type:"spot", q:"Priya is checking notes on the partition of 1947. Tap each claim that is **wrong**.", ask:"wrong", parts:[
       {t:"Estimates of the deaths range from about 200,000 to 2 million.", flag:false, why:"Correct: the range reflects poor records and disagreement."},
       " ",
-      {t:"The Radcliffe Line was announced two days after India’s independence.", flag:false, why:"Correct: on 17 August 1947, two days after India’s (15 August) and three after Pakistan’s (14 August)."},
+      {t:"The Radcliffe Line was announced two days after India’s independence.", flag:false, why:"Correct: on August 17, 1947, two days after India’s (August 15) and three after Pakistan’s (August 14)."},
       " ",
       {t:"Partition was peaceful, with very few people displaced.", flag:true, why:"Wrong. Between 12 and 20 million people were displaced, amid mass violence."},
       " ",
@@ -1241,7 +1241,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Read the founding words of new states, and practice a seminar argument.", tasks:[
-     {t:"An independence speech", how:["Read one independence speech or proclamation: for example Nehru’s “Tryst with Destiny” (1947), Indonesia’s proclamation (1945), Nkrumah’s speech at Ghana’s independence (1957) or Lumumba’s speech of 30 June 1960.","Note the vision of the future it offers and what it says about the old empire.","Note one thing a historian would need other sources to check."], write:"Speech… Vision… On the empire… What would need checking…"},
+     {t:"An independence speech", how:["Read one independence speech or proclamation: for example Nehru’s “Tryst with Destiny” (1947), Indonesia’s proclamation (1945), Nkrumah’s speech at Ghana’s independence (1957) or Lumumba’s speech of June 30, 1960.","Note the vision of the future it offers and what it says about the old empire.","Note one thing a historian would need other sources to check."], write:"Speech… Vision… On the empire… What would need checking…"},
      {t:"Seminar paragraph", how:["Write a paragraph (about 150 words) you could say in a seminar on this question: Who drove decolonization: the colonized, the colonizers or outsiders? Use two cases from this lesson."], write:"My argument… Case 1 and evidence… Case 2 and evidence… What someone who disagrees would say…"}
    ], proof:"Notes on one independence speech. A seminar paragraph with an argument, two cases and a counter-argument."},
    read:[
@@ -1265,7 +1265,7 @@ ICA.addUnit({
       "The historian Vijay Prashad’s *The Darker Nations* (2007) calls the newly independent states’ effort to build a fairer world order the **Third World project**. In his account, they worked through solidarity, the UN and planned development."
     ]},
     {h:"Bandung, 1955", body:[
-      "From 18 to 24 April 1955, leaders of 29 Asian and African governments met at Bandung, Indonesia. Burma, Ceylon, India, Indonesia and Pakistan organized it. The meeting was more varied than its legend. China’s premier, Zhou Enlai, attended. So did US allies such as Pakistan, the Philippines, Thailand, Turkey and Japan. Others, such as India, Indonesia, Burma and Egypt, belonged to neither bloc.",
+      "From April 18 to 24, 1955, leaders of 29 Asian and African governments met at Bandung, Indonesia. Burma, Ceylon, India, Indonesia and Pakistan organized it. The meeting was more varied than its legend. China’s premier, Zhou Enlai, attended. So did US allies such as Pakistan, the Philippines, Thailand, Turkey and Japan. Others, such as India, Indonesia, Burma and Egypt, belonged to neither bloc.",
       "The final communiqué set out ten principles. They included respect for human rights and the UN Charter, respect for sovereignty and borders, the equality of all races and nations, no interference in other states’ internal affairs, and peaceful settlement of disputes. The American writer Richard Wright reported the meeting in *The Color Curtain* (1956) as a gathering of the world’s colonized peoples.",
       {h:"Your turn 1"},
       "Sort these Bandung participants into three groups in your notes: **US allies**, **communist**, **neither bloc**. Then write one sentence on what the mix tells you about Bandung. The answers are at the start of the next part.",
@@ -1273,7 +1273,7 @@ ICA.addUnit({
     ]},
     {h:"Non-alignment and the Group of 77", body:[
       "**Answers to Your turn 1.** US allies: Pakistan, Thailand, Japan. Communist: China. Neither bloc: India, Egypt. The mix shows that Bandung was not a bloc of the non-aligned: it brought together states on both sides of the Cold War and outside it.",
-      "The [[non-aligned-movement|Non-Aligned Movement]] followed. Leaders of 25 countries met in Belgrade, Yugoslavia, on 1–6 September 1961. Its founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana). Non-alignment did not mean neutrality or passivity. Members wanted freedom to choose their own course, to oppose colonialism and racism, and to push for disarmament.",
+      "The [[non-aligned-movement|Non-Aligned Movement]] followed. Leaders of 25 countries met in Belgrade, Yugoslavia, on September 1–6, 1961. Its founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana). Non-alignment did not mean neutrality or passivity. Members wanted freedom to choose their own course, to oppose colonialism and racism, and to push for disarmament.",
       "In 1964 developing countries formed the **Group of 77** at the first UN Conference on Trade and Development (UNCTAD). UNCTAD’s first head was the Argentine economist Raúl Prebisch. Prebisch and Hans Singer had argued (1950) that the **terms of trade** of raw-material exporters tend to get worse over time. The terms of trade compare what a country’s exports buy with what it must pay for imports. If coffee prices fall while machine prices rise, a coffee exporter must sell more coffee to buy the same machine.",
       {h:"Your turn 2"},
       "An invented example. In 1950 a coffee-exporting country had to sell **100** bags of coffee to buy one tractor. By 1970 it had to sell **160** bags for the same tractor. By what percentage did the price of a tractor, counted in coffee, rise? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type `100` in A1 and `160` in A2, tapping **Enter** after each. In A3 type `=(A2-A1)/A1*100`. Always start a formula with `=`. Tap **Back to the lesson** to return. Then write: did this country’s terms of trade get better or worse? The answer is at the start of the next part.",
@@ -1281,7 +1281,7 @@ ICA.addUnit({
     ]},
     {h:"A New International Economic Order", body:[
       "**Answer to Your turn 2.** A3 shows **60**: the tractor cost 60% more in coffee. The country’s terms of trade got **worse**, which is the problem Prebisch and Singer described.",
-      "In 1973–74 oil-producing states quadrupled oil prices, and developing countries felt newly confident. On 1 May 1974 the UN General Assembly adopted a Declaration on the Establishment of a [[new-international-economic-order|New International Economic Order]] (NIEO, resolution 3201). It demanded:",
+      "In 1973–74 oil-producing states quadrupled oil prices, and developing countries felt newly confident. On May 1, 1974, the UN General Assembly adopted a Declaration on the Establishment of a [[new-international-economic-order|New International Economic Order]] (NIEO, resolution 3201). It demanded:",
       {list:[
         "**fairer prices for raw materials**, so exporters would stop losing ground;",
         "**permanent sovereignty over natural resources**, including the right to nationalize foreign-owned mines and plantations;",
@@ -1354,13 +1354,13 @@ ICA.addUnit({
     ]},
     {id:"e4u1-l4-x3", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
       {t:"India and Pakistan become independent", why:"August 1947."},
-      {t:"The Netherlands transfers sovereignty to Indonesia", why:"27 December 1949."},
-      {t:"The Bandung Conference", why:"18–24 April 1955."},
+      {t:"The Netherlands transfers sovereignty to Indonesia", why:"December 27, 1949."},
+      {t:"The Bandung Conference", why:"April 18–24, 1955."},
       {t:"Ghana becomes independent", why:"1957."},
       {t:"Seventeen African states become independent", why:"1960, the “Year of Africa”."},
       {t:"The first Non-Aligned summit in Belgrade", why:"September 1961."},
       {t:"The Group of 77 forms", why:"1964, at the first UNCTAD."},
-      {t:"The General Assembly calls for a New International Economic Order", why:"1 May 1974."}
+      {t:"The General Assembly calls for a New International Economic Order", why:"May 1, 1974."}
     ]},
     {id:"e4u1-l4-x8", after:3, type:"explain", q:"Explain what developing countries hoped the New International Economic Order (1974) would change, and why most historians say it failed as a program.", size:"3–5 sentences", hint:"Think about what a General Assembly resolution can and can’t do, and what happened in the early 1980s.", model:"In 1974 oil producers had quadrupled prices and developing countries felt confident. They used the UN General Assembly to demand a fairer world economy: better prices for raw materials, the right to control and nationalize their natural resources, rules for multinational companies, and a bigger say in the IMF and World Bank. It largely failed. Assembly resolutions are only recommendations, and the main industrial economies opposed most of it. Then interest rates rose and raw-material prices fell, and the 1982 debt crisis pushed indebted governments into structural adjustment, which went the other way. Some scholars, such as Getachew, argue that its vision of justice still matters.", points:["Names at least two demands, such as fairer prices for raw materials or control of natural resources","Explains that Assembly resolutions aren’t binding and industrial economies opposed it","Mentions the debt crisis and structural adjustment","Attributes the “still matters” view to some scholars, such as Getachew"]},
     {id:"e4u1-l4-x4", after:4, type:"sort", q:"Each claim explains East Asia’s fast growth. Sort it into the view it supports.", buckets:["The state led","Markets and fundamentals","Mostly more inputs"], items:[
@@ -1374,7 +1374,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Read the founding texts of the Third World project in their own words. They are short and free online.", tasks:[
      {t:"Bandung’s ten principles", how:["Find the Final Communiqué of the Asian-African Conference (Bandung, 1955) in a university or archive collection, and read its ten principles.","Compare them with Article 2 of the UN Charter (un.org).","Note which principles repeat the Charter and which add something new."], write:"Principles that repeat the Charter… Principles that add something… What the additions suggest…"},
-     {t:"The NIEO in its own words", how:["Find General Assembly resolution 3201 (S-VI) of 1 May 1974 in the UN Digital Library (digitallibrary.un.org).","Pick three demands and copy one sentence for each.","For each, note one place where a similar demand appears in global debates today."], write:"Demand 1… today… Demand 2… today… Demand 3… today…"}
+     {t:"The NIEO in its own words", how:["Find General Assembly resolution 3201 (S-VI) of May 1, 1974, in the UN Digital Library (digitallibrary.un.org).","Pick three demands and copy one sentence for each.","For each, note one place where a similar demand appears in global debates today."], write:"Demand 1… today… Demand 2… today… Demand 3… today…"}
    ], proof:"A comparison of Bandung’s principles with the UN Charter. Three NIEO demands, each with a present-day echo."},
    read:[
      {book:"owh2", where:"Chapter 14 “Cold War Conflicts”, section 14.3 “The Non-Aligned Movement”", note:"Read it after this lesson for the founding non-aligned states: Yugoslavia, India, Indonesia and Egypt."},
@@ -1383,7 +1383,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · After 1991 ===================== */
   {id:"e4u1-l5", title:"After 1991: one superpower, big ideas and globalization", minutes:85,
-   hook:{q:"In which year did China join the World Trade Organization?", options:["1995","2001","2008","2015"], answer:1, reveal:"**2001**, in December, three months after the attacks of 11 September. Joining tied China into world trade rules, and within a decade it became the world’s largest exporter. The 1990s and early 2000s were the high point of globalization and of US power. This lesson looks at that period, the big ideas people used to describe it, and the arguments about who gained."},
+   hook:{q:"In which year did China join the World Trade Organization?", options:["1995","2001","2008","2015"], answer:1, reveal:"**2001**, in December, three months after the attacks of September 11. Joining tied China into world trade rules, and within a decade it became the world’s largest exporter. The 1990s and early 2000s were the high point of globalization and of US power. This lesson looks at that period, the big ideas people used to describe it, and the arguments about who gained."},
    goals:[
      "Explain the “unipolar moment” and present the debate about NATO enlargement without taking sides",
      "Compare Fukuyama’s “end of history” and Huntington’s “clash of civilizations”, and their critics",
@@ -1521,9 +1521,9 @@ ICA.addUnit({
      "Set out the main positions in the debate about the liberal international order, dated and attributed, without taking sides"
    ],
    learn:[
-    {h:"11 September 2001 and the “war on terror”", body:[
+    {h:"September 11, 2001, and the “war on terror”", body:[
       {lead:"On a clear Tuesday morning in September 2001, the world’s strongest state was attacked at home."},
-      "On 11 September 2001, al-Qaeda hijackers crashed airliners into the World Trade Center in New York and the Pentagon near Washington, killing nearly 3,000 people. The next day NATO invoked Article 5, its promise that an attack on one is an attack on all, for the first time in its history. On 28 September the UN Security Council required all states to act against the financing of terrorism (resolution 1373). A US-led coalition attacked al-Qaeda and the Taliban government in Afghanistan from October 2001.",
+      "On September 11, 2001, al-Qaeda hijackers crashed airliners into the World Trade Center in New York and the Pentagon near Washington, killing nearly 3,000 people. The next day NATO invoked Article 5, its promise that an attack on one is an attack on all, for the first time in its history. On September 28 the UN Security Council required all states to act against the financing of terrorism (resolution 1373). A US-led coalition attacked al-Qaeda and the Taliban government in Afghanistan from October 2001.",
       "The US government called its global campaign the [[war-on-terror|“war on terror”]]. The label itself is debated. Supporters used it to describe a fight against groups that had declared war on them. Critics argued that you cannot wage war on a tactic, and that the label was used to justify torture and detention without trial. Asia was a front too, from the Bali bombings of 2002 to cooperation against terrorist groups in Southeast Asia."
     ]},
     {h:"Iraq, 2003", body:[
@@ -1539,13 +1539,13 @@ ICA.addUnit({
     ]},
     {h:"The 2008 financial crisis", body:[
       "**Answers to Your turn 1.** (1) Fact: dates and actors can be checked. (2) Disputed: many international lawyers argued it was illegal, while the US and British governments argued that earlier resolutions allowed it. Attribute both views. (3) Fact: the search found none. (4) Disputed: it needs evidence and a definition of “safer”, and people disagree.",
-      "The [[global-financial-crisis|global financial crisis]] began in the US housing market. When the investment bank Lehman Brothers collapsed on 15 September 2008, lending froze worldwide, and the deepest recession since the 1930s followed. Leaders of the G20 economies held their first summit in Washington in November 2008. In 2009 they named the G20 the “premier forum” for international economic cooperation. This gave China, India, Brazil, Indonesia and others a seat at the top table. A debt crisis in the euro area followed in 2010–12.",
+      "The [[global-financial-crisis|global financial crisis]] began in the US housing market. When the investment bank Lehman Brothers collapsed on September 15, 2008, lending froze worldwide, and the deepest recession since the 1930s followed. Leaders of the G20 economies held their first summit in Washington in November 2008. In 2009 they named the G20 the “premier forum” for international economic cooperation. This gave China, India, Brazil, Indonesia and others a seat at the top table. A debt crisis in the euro area followed in 2010–12.",
       "Adam Tooze’s *Crashed* (2018) shows that the US Federal Reserve, America’s central bank, acted as the world’s lender of last resort: it lent dollars to foreign central banks so that they could keep their banks running. Recall Kindleberger’s argument from Lesson 4: in the 1930s no country acted as stabilizer. In 2008 one did. The crisis also damaged the prestige of the Western economic model, and many scholars link it to the rise of populist politics in the 2010s."
     ]},
     {h:"Rising powers", body:[
       "China’s rise has been the period’s biggest shift in power. After joining the WTO, it became the world’s largest exporter, and in 2010 the second-largest economy. In 2013 it launched the Belt and Road Initiative, a program of lending for roads, railways and ports abroad. It co-founded the Asian Infrastructure Investment Bank, which began work in 2016. In 2016 an arbitral tribunal ruled on a case the Philippines had brought over the South China Sea. China rejected the ruling, and the disputes there remain active as of December 2026.",
       "India opened its economy after a crisis in 1991. It tested nuclear weapons openly in 1998, and Pakistan tested weeks later. By UN estimates, India became the world’s most populous country in 2023. Its leaders describe its approach as **strategic autonomy**: working with many partners without joining blocs. The idea has roots in non-alignment (Lesson 10).",
-      "Groupings multiplied. The BRICS group (Brazil, Russia, India, China, later South Africa) began holding summits in 2009 and expanded from 2024. Japan’s government promoted a “Free and Open Indo-Pacific” from 2016, and the Quad of Australia, India, Japan and the United States revived in 2017. Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. On 2 March 2022 the UN General Assembly demanded that Russia withdraw. The vote was 141 in favor, 5 against and 35 abstentions, out of 193 members.",
+      "Groupings multiplied. The BRICS group (Brazil, Russia, India, China, later South Africa) began holding summits in 2009 and expanded from 2024. Japan’s government promoted a “Free and Open Indo-Pacific” from 2016, and the Quad of Australia, India, Japan and the United States revived in 2017. Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine in February 2022. On March 2, 2022, the UN General Assembly demanded that Russia withdraw. The vote was 141 in favor, 5 against and 35 abstentions, out of 193 members.",
       {h:"Your turn 2"},
       "Use the practice sheet, or a calculator. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type `141` in A1, `5` in A2, `35` in A3 and `193` in A4, tapping **Enter** after each. In B1 type `=A1/(A1+A2)*100` for the yes share among states voting yes or no. In B2 type `=A3/A4*100` for the share of all members that abstained. Always start a formula with `=`. Round both to one decimal place. Tap **Back to the lesson** to return. Then write one sentence that a supporter of the resolution might use, and one that a skeptic might use. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: the 2022 vote (practice sheet)"}
@@ -1615,18 +1615,18 @@ ICA.addUnit({
       " ",
       {t:"Scholars agree the crisis had no effect on politics.", flag:true, why:"Wrong. Many scholars link it to rising populism and to damage to the Western model’s prestige."}
     ]},
-    {id:"e4u1-l5-x5", after:3, type:"number", q:"On 2 March 2022, 141 of the UN’s 193 member states voted for the General Assembly resolution demanding Russia’s withdrawal from Ukraine. What **percentage of all members** voted in favor? Round to the nearest whole number.", answer:73, tol:0.6, unit:"%", why:"141 ÷ 193 × 100 = 73.06…, so about 73% of all members. (5 voted against, 35 abstained and the rest didn’t vote, so “141 votes to 5” and “73% of members” describe the same vote differently.)", wrongs:[
+    {id:"e4u1-l5-x5", after:3, type:"number", q:"On March 2, 2022, 141 of the UN’s 193 member states voted for the General Assembly resolution demanding Russia’s withdrawal from Ukraine. What **percentage of all members** voted in favor? Round to the nearest whole number.", answer:73, tol:0.6, unit:"%", why:"141 ÷ 193 × 100 = 73.06…, so about 73% of all members. (5 voted against, 35 abstained and the rest didn’t vote, so “141 votes to 5” and “73% of members” describe the same vote differently.)", wrongs:[
       {v:78, tol:0.6, why:"That divides by 181, the number of states that voted yes, no or abstained. The question asks for the share of all 193 members."},
       {v:97, tol:0.6, why:"That compares only yes and no votes (141 ÷ 146). Abstentions and non-votes count among all members."},
       {v:141, tol:0.5, why:"141 is the number of votes, not a percentage. Divide by 193 and multiply by 100."}
     ], hint2:"Divide the yes votes by all 193 members, then multiply by 100."},
     {id:"e4u1-l5-x3", after:3, type:"order", q:"Put these events in time order, earliest first.", items:[
       {t:"A US-led coalition drives Iraq out of Kuwait", why:"January–February 1991."},
-      {t:"The World Trade Organization opens", why:"1 January 1995."},
+      {t:"The World Trade Organization opens", why:"January 1, 1995."},
       {t:"Thailand’s currency collapses, starting the Asian financial crisis", why:"July 1997."},
       {t:"China joins the WTO", why:"December 2001, three months after 9/11."},
       {t:"The invasion of Iraq", why:"March 2003."},
-      {t:"Lehman Brothers collapses", why:"15 September 2008."},
+      {t:"Lehman Brothers collapses", why:"September 15, 2008."},
       {t:"China launches the Belt and Road Initiative", why:"2013."},
       {t:"India becomes the world’s most populous country, by UN estimates", why:"2023."}
     ]},
@@ -1654,7 +1654,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice the habits of this lesson: votes and data with dates and sources, positions with authors, and your own view kept separate.", tasks:[
-     {t:"How the world voted", how:["In the UN Digital Library (digitallibrary.un.org), find the voting record for General Assembly resolution ES-11/1 (2 March 2022).","Pick five states from different regions and note how each voted.","Note one reason a state gave for abstaining, from its own explanation of vote if you can find one."], write:"State… vote… State… vote… One stated reason for abstaining…"},
+     {t:"How the world voted", how:["In the UN Digital Library (digitallibrary.un.org), find the voting record for General Assembly resolution ES-11/1 (March 2, 2022).","Pick five states from different regions and note how each voted.","Note one reason a state gave for abstaining, from its own explanation of vote if you can find one."], write:"State… vote… State… vote… One stated reason for abstaining…"},
      {t:"Two views of the order", how:["Read a short piece by one author who sees the order as resilient and one who sees it as ending or as never fully liberal (for example Ikenberry and Mearsheimer, or Ikenberry and Acharya). Many have free summaries or interviews online.","For each, write the claim, the main evidence and what the author counts as “order”.","Then write one sentence of your own view, labeled as yours."], write:"Author 1: claim… evidence… Author 2: claim… evidence… My view (labeled)…"}
    ], proof:"A record of how five states voted on one resolution. A summary of two positions on the liberal order, with your own labeled view."},
    read:[
@@ -1759,12 +1759,12 @@ ICA.addUnit({
     levels:{
      starter:[
       "In 1904 Japan and Russia went to war over who would dominate Manchuria and Korea. Japan won major battles at Port Arthur and Mukden and destroyed Russia’s Baltic Fleet at Tsushima in May 1905.",
-      "The US president Theodore Roosevelt mediated the **Treaty of Portsmouth** (5 September 1905) and won the 1906 Nobel Peace Prize. Japan gained Russia’s lease in southern Manchuria, the southern half of Sakhalin and a free hand in Korea, but no indemnity, which caused riots in Tokyo.",
+      "The US president Theodore Roosevelt mediated the **Treaty of Portsmouth** (September 5, 1905) and won the 1906 Nobel Peace Prize. Japan gained Russia’s lease in southern Manchuria, the southern half of Sakhalin and a free hand in Korea, but no indemnity, which caused riots in Tokyo.",
       "It was the first time in the modern era that an Asian state defeated a European great power in a major war, and many people across Asia and the Middle East celebrated it.",
       {key:"One war, many meanings: a Japanese triumph, a Russian crisis, the end of Korea’s independence, and an inspiration to anticolonial nationalists."}
      ],
      builder:[
-      {table:[["Date","Event"],["30 January 1902","Anglo-Japanese Alliance signed"],["February 1904","Japan attacks the Russian fleet at Port Arthur"],["Early 1905","Port Arthur falls; battle of Mukden"],["27–28 May 1905","Battle of Tsushima"],["5 September 1905","Treaty of Portsmouth"],["1905; 1910","Korea becomes a Japanese protectorate; then annexed"]]},
+      {table:[["Date","Event"],["January 30, 1902","Anglo-Japanese Alliance signed"],["February 1904","Japan attacks the Russian fleet at Port Arthur"],["Early 1905","Port Arthur falls; battle of Mukden"],["May 27–28, 1905","Battle of Tsushima"],["September 5, 1905","Treaty of Portsmouth"],["1905; 1910","Korea becomes a Japanese protectorate; then annexed"]]},
       "The Anglo-Japanese Alliance mattered: Britain would stay neutral if Japan fought one power, and help if a second joined in. That gave France, Russia’s ally, a strong reason to stay out of the war. The alliance, renewed in 1905 and 1911, lapsed in 1923 after the Four-Power Treaty.",
       "Consequences: defeat helped trigger Russia’s 1905 revolution; Japan became the leading power in Northeast Asia; Korea lost its independence; and military observers saw trench warfare, machine guns and mass casualties that foreshadowed 1914.",
       "For Korea the war was decisive. Japan made Korea a protectorate in 1905, taking over its foreign affairs, and annexed it in 1910. In Japan, crowds angry that the treaty brought no indemnity rioted in Tokyo in September 1905, a sign of how popular nationalism now shaped foreign policy."
@@ -1785,7 +1785,7 @@ ICA.addUnit({
     summary:"The first total and global war, fought by empires that mobilized colonies. It destroyed four empires and led to the Paris peace and the League of Nations.",
     levels:{
      starter:[
-      "The First World War began in July–August 1914 and ended with the armistice of 11 November 1918. It was a **total war**: governments mobilized whole economies and societies, not just armies.",
+      "The First World War began in July–August 1914 and ended with the armistice of November 11, 1918. It was a **total war**: governments mobilized whole economies and societies, not just armies.",
       "It was global because empires brought in their colonies: more than a million Indian soldiers served overseas, Africans fought and carried supplies, and Britain and France recruited about 140,000 Chinese laborers. Japan joined Britain’s side in 1914 and took Germany’s territories in China and the Pacific.",
       "According to Britannica, some 8.5 million soldiers died, and perhaps as many as 13 million civilians. The German, Austro-Hungarian, Russian and Ottoman empires all fell.",
       {key:"A war between European empires that became a world war, and remade the map of Europe and the Middle East."}
@@ -1794,13 +1794,13 @@ ICA.addUnit({
       "Historians still argue about its causes ({{causes-of-war}} looks at them at three levels). For the history of world order, its consequences matter most:",
       {list:["**Revolution:** the Russian revolutions of 1917 created the first communist state.","**American power:** US entry (1917) and loans made the United States central to Europe’s fate.","**Self-determination:** Wilson’s language raised hopes across the colonized world (Erez Manela, *The Wilsonian Moment*, 2007).","**New institutions:** the League of Nations, the International Labour Organization and the mandate system.","**Atrocity:** from 1915 Ottoman authorities deported and killed Armenians on a mass scale; most genocide scholars call this a genocide, which the Turkish government rejects."]},
       "Japan used the war to expand: it took Qingdao and Germany’s Pacific islands north of the equator, and pressed the Twenty-One Demands on China (1915).",
-      "Total war in practice meant conscription of millions, state control of industry and food, censorship and propaganda, women entering factories in large numbers, and blockades aimed at civilian supply. Fighting ended with the armistice of 11 November 1918; the peace treaties came afterwards, from June 1919."
+      "Total war in practice meant conscription of millions, state control of industry and food, censorship and propaganda, women entering factories in large numbers, and blockades aimed at civilian supply. Fighting ended with the armistice of November 11, 1918; the peace treaties came afterwards, from June 1919."
      ],
      pro:[
       "Historiography of responsibility runs from Fritz Fischer’s argument that Germany sought war (1960s) to Christopher Clark’s *The Sleepwalkers* (2012), which spreads responsibility widely. Global historians shift the frame: the war was fought for and with empires, and its peace settlement left grievances in East Asia (Shandong) and the Middle East (the mandates) as well as Europe.",
       "For IR, the war produced the field itself (the first chair of international politics, the Woodrow Wilson Chair at Aberystwyth in Wales, founded in 1919; {{international-relations-field}}) and its first great debate, between hopes for law and institutions and realist warnings about power (E. H. Carr, *The Twenty Years’ Crisis*, 1939).",
       "Numbers: casualty figures vary by source and by whether disease and famine are counted; the influenza pandemic of 1918–19, spread partly by troop movements, killed tens of millions more. Always give the source of any figure.",
-      "The war’s Asian effects are easy to miss. Japan’s wartime gains in Shandong and the Twenty-One Demands (1915) fueled Chinese nationalism, which exploded in the May Fourth Movement of 1919. Indian leaders who had backed the war effort expected political reform in return; the repression of 1919, including the killing of unarmed protesters at Amritsar on 13 April, turned many toward mass non-cooperation."
+      "The war’s Asian effects are easy to miss. Japan’s wartime gains in Shandong and the Twenty-One Demands (1915) fueled Chinese nationalism, which exploded in the May Fourth Movement of 1919. Indian leaders who had backed the war effort expected political reform in return; the repression of 1919, including the killing of unarmed protesters at Amritsar on April 13, turned many toward mass non-cooperation."
      ]
     },
     related:["treaty-of-versailles","league-of-nations","causes-of-war","world-in-1900"],
@@ -1812,14 +1812,14 @@ ICA.addUnit({
     summary:"The treaties that ended the First World War, led by Versailles (1919): new borders, reparations, the League and the mandates, and promises of self-determination applied selectively.",
     levels:{
      starter:[
-      "The Paris Peace Conference opened in January 1919. The **Treaty of Versailles** with Germany was signed on 28 June 1919. Germany lost about 13 percent of its European territory and all its colonies, its army was capped at 100,000 men, and Article 231 stated its responsibility for the war’s loss and damage, the basis for reparations (set in 1921 at 132 billion gold marks).",
+      "The Paris Peace Conference opened in January 1919. The **Treaty of Versailles** with Germany was signed on June 28, 1919. Germany lost about 13 percent of its European territory and all its colonies, its army was capped at 100,000 men, and Article 231 stated its responsibility for the war’s loss and damage, the basis for reparations (set in 1921 at 132 billion gold marks).",
       "Other treaties covered Austria (Saint-Germain), Bulgaria (Neuilly), Hungary (Trianon) and the Ottoman Empire (Sèvres, replaced by Lausanne in 1923). The settlement created the League of Nations.",
       "The US Senate never ratified Versailles, and the United States never joined the League.",
       {key:"A peace written by the victors that redrew Europe and the Middle East and left many peoples disappointed."}
      ],
      builder:[
-      "**From Asia:** Germany’s rights in Shandong went to Japan, which triggered China’s May Fourth Movement (4 May 1919); China refused to sign. Korea’s March First Movement for independence was suppressed.",
-      "**The Racial Equality Proposal:** Japan proposed on 13 February 1919 to add racial equality to the League Covenant. On 11 April a softer version won 11 of 17 votes on the League of Nations Commission, but Wilson, as chair, ruled that unanimity was needed, given strong opposition from the British Empire delegation, pressed by Australia. Naoko Shimazu’s *Japan, Race and Equality* (1998) shows Japan’s motives were mixed: great-power status and the treatment of Japanese emigrants.",
+      "**From Asia:** Germany’s rights in Shandong went to Japan, which triggered China’s May Fourth Movement (May 4, 1919); China refused to sign. Korea’s March First Movement for independence was suppressed.",
+      "**The Racial Equality Proposal:** Japan proposed on February 13, 1919, to add racial equality to the League Covenant. On April 11 a softer version won 11 of 17 votes on the League of Nations Commission, but Wilson, as chair, ruled that unanimity was needed, given strong opposition from the British Empire delegation, pressed by Australia. Naoko Shimazu’s *Japan, Race and Equality* (1998) shows Japan’s motives were mixed: great-power status and the treatment of Japanese emigrants.",
       {table:[["Interpretation","Who argues it"],["Too harsh: a “Carthaginian peace”","John Maynard Keynes, 1919"],["A hard task; later policy failed","Margaret MacMillan, *Peacemakers*, 2001"],["The US declined to underwrite it","Adam Tooze, *The Deluge*, 2014"]]},
       "The map changed most in central and eastern Europe, where Poland, Czechoslovakia, the Kingdom of Serbs, Croats and Slovenes and the Baltic states emerged, and in the Middle East, where Ottoman Arab lands became League mandates under Britain and France ({{league-of-nations}}). The defeated states were not allowed to negotiate, and Soviet Russia was absent."
      ],
@@ -1839,7 +1839,7 @@ ICA.addUnit({
     summary:"The first world organization for keeping peace, built on collective security. It had real successes on smaller issues but failed against great-power aggression in the 1930s.",
     levels:{
      starter:[
-      "The League of Nations began work on 10 January 1920 in Geneva. Its founding document, the **Covenant**, was part of the peace treaties.",
+      "The League of Nations began work on January 10, 1920, in Geneva. Its founding document, the **Covenant**, was part of the peace treaties.",
       "It was built on **collective security**: members promised to respect each other’s territory and independence (Article 10) and to cut trade with any member that went to war in breach of the Covenant (Article 16).",
       "The United States never joined. Germany belonged from 1926 to 1933 and the Soviet Union from 1934 to 1939; Japan left after 1933. The League was formally dissolved in 1946, after the UN was founded.",
       {key:"A bold idea that depended on great powers that were absent, unwilling or themselves the aggressors."}
@@ -1892,14 +1892,14 @@ ICA.addUnit({
     summary:"The deadliest war in history, fought in Europe, Africa and the Asia-Pacific. It included the Holocaust, ended with the atomic bombings, and produced the UN and the postwar order.",
     levels:{
      starter:[
-      "In Europe the war began when Germany invaded Poland on 1 September 1939; in China, full-scale war with Japan had begun in 1937. The two merged in December 1941 when Japan attacked Pearl Harbor and European colonies in Asia.",
+      "In Europe the war began when Germany invaded Poland on September 1, 1939; in China, full-scale war with Japan had begun in 1937. The two merged in December 1941 when Japan attacked Pearl Harbor and European colonies in Asia.",
       "The **Holocaust** was the systematic, state-sponsored persecution and murder of six million Jews by Nazi Germany and its collaborators; the regime also murdered Roma, disabled people and many others.",
       "Germany surrendered in May 1945, Japan in August–September 1945 after the atomic bombings of Hiroshima and Nagasaki and the Soviet entry into the war.",
       {key:"Two regional wars that became one world war, and the source of almost every institution of the postwar order."}
      ],
      builder:[
       {table:[["Measure","Estimate (source)"],["All deaths","35 to 60 million (Britannica); other estimates are higher"],["China","About 20 million (US National WWII Museum)"],["Soviet Union","About 24 million (US National WWII Museum)"],["Hiroshima","About 140,000 by end of 1945 (City of Hiroshima)"],["Nagasaki","73,884 by end of 1945 (Nagasaki)"]]},
-      "Most of the fighting and dying in Europe took place on the Eastern Front after Germany invaded the Soviet Union on 22 June 1941.",
+      "Most of the fighting and dying in Europe took place on the Eastern Front after Germany invaded the Soviet Union on June 22, 1941.",
       "**Tribunals:** Nuremberg (1945–46) and Tokyo (1946–48) tried leaders for crimes against peace, war crimes and crimes against humanity. Critics called them victors’ justice; India’s Justice Radhabinod Pal dissented at Tokyo.",
       "**New order:** the Bretton Woods institutions (1944) and the UN (1945) were designed to avoid interwar failures ({{bretton-woods-institutions}}, {{united-nations}}).",
       "The Nazi regime’s war in the East was also a war of racial annihilation. Besides the murder of six million Jews, it killed millions of Soviet prisoners of war and civilians, Poles, Roma, disabled people and others. In the Asia-Pacific, Japan’s war brought massacres, forced labor and famine across occupied China and Southeast Asia ({{asia-pacific-war}})."
@@ -1922,14 +1922,14 @@ ICA.addUnit({
      starter:[
       "Japan occupied Manchuria in 1931 and began full-scale war with China in July 1937. In December 1941 it attacked Pearl Harbor, Malaya, Hong Kong and the Philippines, and soon ruled most of Southeast Asia.",
       "Occupation brought great suffering: massacres such as at Nanjing (1937), forced labor, famine and the system of military brothels whose victims are known as “comfort women”.",
-      "After the atomic bombings of Hiroshima (6 August 1945) and Nagasaki (9 August) and the Soviet declaration of war (8 August), Japan announced surrender on 15 August and signed on 2 September 1945.",
+      "After the atomic bombings of Hiroshima (August 6, 1945) and Nagasaki (August 9) and the Soviet declaration of war (August 8), Japan announced surrender on August 15 and signed on September 2, 1945.",
       {key:"For much of Asia, the Second World War began years before 1939 and was a war against Japan’s empire."}
      ],
      builder:[
       {table:[["Name","What it emphasizes"],["Pacific War","The US–Japan war, from 1941"],["Second Sino-Japanese War / War of Resistance","China’s war, from 1937"],["Asia-Pacific War","The whole region, often from 1931 or 1937"],["Fifteen Years’ War","Used by some in Japan, counting from 1931"]]},
       "Japan described its empire as a “Greater East Asia Co-Prosperity Sphere”. In some colonies, such as Indonesia and Burma, occupation authorities armed and organized nationalist groups, which later fought for independence against returning European powers ({{decolonization}}).",
       "In the 1993 Kōno Statement, Japan’s government acknowledged that the wartime military was “directly or indirectly” involved in the comfort stations and apologized; disputes over responsibility and redress continue, especially between Japan and South Korea.",
-      {table:[["Date","Event"],["18 September 1931","Mukden incident; occupation of Manchuria"],["7 July 1937","Marco Polo Bridge clash; full-scale war with China"],["December 1937","Fall of Nanjing and the Nanjing Massacre"],["7–8 December 1941","Attacks on Pearl Harbor, Malaya, Hong Kong and the Philippines"],["February 1942","Fall of Singapore"],["June 1942","Battle of Midway"],["6 and 9 August 1945","Atomic bombings of Hiroshima and Nagasaki"],["8 August 1945","Soviet declaration of war"],["2 September 1945","Formal surrender"]]}
+      {table:[["Date","Event"],["September 18, 1931","Mukden incident; occupation of Manchuria"],["July 7, 1937","Marco Polo Bridge clash; full-scale war with China"],["December 1937","Fall of Nanjing and the Nanjing Massacre"],["December 7–8, 1941","Attacks on Pearl Harbor, Malaya, Hong Kong and the Philippines"],["February 1942","Fall of Singapore"],["June 1942","Battle of Midway"],["August 6 and 9, 1945","Atomic bombings of Hiroshima and Nagasaki"],["August 8, 1945","Soviet declaration of war"],["September 2, 1945","Formal surrender"]]}
      ],
      pro:[
       "Contested memory is a core topic in East Asian IR. Seminars meet the Tokyo tribunal and its critics (including Justice Pal’s dissent), Japan’s acceptance of the tribunal’s judgments in the 1951 San Francisco Peace Treaty ({{cold-war-in-asia}}), textbook controversies, and visits by politicians to the Yasukuni Shrine, which honors Japan’s war dead including convicted war criminals.",
@@ -1947,16 +1947,16 @@ ICA.addUnit({
     summary:"How the Cold War became hot in Asia: the Chinese revolution, the Korean and Vietnam wars and the San Francisco system of US alliances. It also covers the Sino-Soviet split and an ending unlike Europe’s.",
     levels:{
      starter:[
-      "In Asia the Cold War involved real wars. The Communists won China’s civil war and founded the People’s Republic on 1 October 1949. North Korea invaded the South in June 1950; China entered the war in October 1950; an armistice stopped the fighting in July 1953, but there is still no peace treaty.",
-      "In Vietnam, France’s colonial war (1946–54) was followed by a US war that ended with the fall of Saigon on 30 April 1975.",
+      "In Asia the Cold War involved real wars. The Communists won China’s civil war and founded the People’s Republic on October 1, 1949. North Korea invaded the South in June 1950; China entered the war in October 1950; an armistice stopped the fighting in July 1953, but there is still no peace treaty.",
+      "In Vietnam, France’s colonial war (1946–54) was followed by a US war that ended with the fall of Saigon on April 30, 1975.",
       "Japan, occupied from 1945 to 1952, signed the San Francisco Peace Treaty and a security treaty with the United States in 1951.",
       {key:"The Cold War in Asia mixed superpower rivalry with civil war, revolution and decolonization."}
      ],
      builder:[
-      "**The San Francisco system:** the Peace Treaty (signed 8 September 1951 by Japan and 48 Allied nations; in force 28 April 1952), plus bilateral US alliances with Japan (1951), the Philippines (1951), Australia and New Zealand (ANZUS, 1951), South Korea (1953) and the Republic of China (1954–80), and SEATO (1954–77). Neither Chinese government was invited to San Francisco; the Soviet Union refused to sign.",
+      "**The San Francisco system:** the Peace Treaty (signed September 8, 1951, by Japan and 48 Allied nations; in force April 28, 1952), plus bilateral US alliances with Japan (1951), the Philippines (1951), Australia and New Zealand (ANZUS, 1951), South Korea (1953) and the Republic of China (1954–80), and SEATO (1954–77). Neither Chinese government was invited to San Francisco; the Soviet Union refused to sign.",
       "**Hub and spokes:** unlike NATO, these alliances linked each ally to the United States rather than to each other. Victor Cha (*Powerplay*, 2016) argues the United States wanted to restrain its allies; others stress regional reluctance to ally with Japan.",
       "**Triangle:** the Sino-Soviet split (from the late 1950s; border clashes in 1969) let the United States open to China (Nixon’s visit, 1972). Japan normalized relations with Beijing in 1972, the United States in 1979.",
-      "Vietnam in brief: Ho Chi Minh declared independence on 2 September 1945; France was defeated at Dien Bien Phu in May 1954; the Geneva Accords divided Vietnam temporarily; US combat troops arrived from 1965; the Paris Peace Accords were signed in January 1973; and Saigon fell on 30 April 1975."
+      "Vietnam in brief: Ho Chi Minh declared independence on September 2, 1945; France was defeated at Dien Bien Phu in May 1954; the Geneva Accords divided Vietnam temporarily; US combat troops arrived from 1965; the Paris Peace Accords were signed in January 1973; and Saigon fell on April 30, 1975."
      ],
      pro:[
       "Debates: Korea’s war as civil war or international war (Bruce Cumings versus documents from Soviet archives showing Stalin’s approval of the invasion); whether “proxy war” hides local agency (Odd Arne Westad, {{odd-arne-westad}}); and why US alliance design in Asia differed from Europe.",
@@ -1974,14 +1974,14 @@ ICA.addUnit({
     levels:{
      starter:[
       "Mikhail Gorbachev became Soviet leader in 1985 and launched **glasnost** (openness) and **perestroika** (restructuring). He signed the INF Treaty (1987) and withdrew from Afghanistan (1989).",
-      "In 1989 communist governments in Eastern Europe fell, mostly peacefully. The Berlin Wall opened on 9 November 1989, Germany reunified on 3 October 1990, and the Soviet Union dissolved in December 1991 into 15 states.",
-      "In China, protests were crushed on 4 June 1989 and the Communist Party stayed in power.",
+      "In 1989 communist governments in Eastern Europe fell, mostly peacefully. The Berlin Wall opened on November 9, 1989, Germany reunified on October 3, 1990, and the Soviet Union dissolved in December 1991 into 15 states.",
+      "In China, protests were crushed on June 4, 1989, and the Communist Party stayed in power.",
       {key:"The Cold War ended with surprisingly little violence in Europe, and with no clean ending in East Asia."}
      ],
      builder:[
       {table:[["Explanation","Emphasis"],["Realist","Soviet economic decline and overstretch (Brooks and Wohlforth, 2000)"],["Liberal","Interdependence and Helsinki human rights norms (Daniel Thomas, *The Helsinki Effect*, 2001)"],["Constructivist","Gorbachev’s “new thinking” (Robert English, 2000)"],["Individuals and people","Leaders’ choices and mass protest"]]},
       "None of the main IR theories predicted a peaceful end, a point John Lewis Gaddis made in 1992. That failure fueled the rise of constructivism ({{constructivism}}).",
-      {table:[["Date", "Event"], ["1985", "Gorbachev becomes Soviet leader"], ["1986", "Vietnam launches Đổi Mới market reforms"], ["December 1987", "INF Treaty"], ["February 1989", "Soviet withdrawal from Afghanistan completed"], ["4 June 1989", "Poland’s partly free elections; crackdown in Beijing"], ["9 November 1989", "Berlin Wall opens"], ["3 October 1990", "Germany reunified"], ["December 1991", "Soviet Union dissolves"]]},
+      {table:[["Date", "Event"], ["1985", "Gorbachev becomes Soviet leader"], ["1986", "Vietnam launches Đổi Mới market reforms"], ["December 1987", "INF Treaty"], ["February 1989", "Soviet withdrawal from Afghanistan completed"], ["June 4, 1989", "Poland’s partly free elections; crackdown in Beijing"], ["November 9, 1989", "Berlin Wall opens"], ["October 3, 1990", "Germany reunified"], ["December 1991", "Soviet Union dissolves"]]},
       "In East Asia the same years brought democratization through popular movements in the Philippines (1986) and South Korea (1987), the lifting of martial law in Taiwan (1987) and multi-party politics in Mongolia (1990), while China’s Communist Party kept power and deepened market reforms."
      ],
      pro:[
@@ -2008,7 +2008,7 @@ ICA.addUnit({
      builder:[
       {table:[["Year","Milestone"],["1955","Bandung: ten principles"],["1960","UN resolution 1514 on independence"],["1961","First Non-Aligned summit, Belgrade"],["1962","Assembly endorses permanent sovereignty over natural resources"],["1964","G77 and UNCTAD (Raúl Prebisch)"],["1974","NIEO Declaration (resolution 3201); Charter of Economic Rights and Duties of States"]]},
       "The NIEO asked for fairer commodity prices, the right to nationalize natural resources, rules for multinational corporations, technology transfer and more say in the IMF and World Bank. Major industrial economies opposed most of it; the 1982 debt crisis and structural adjustment reversed its direction ({{development-ir}}).",
-      "Bandung (18–24 April 1955) was sponsored by Burma, Ceylon (Sri Lanka), India, Indonesia and Pakistan. Its final communiqué set out ten principles, including respect for human rights and the UN Charter, sovereignty and territorial integrity, the equality of races and nations, non-intervention and peaceful settlement of disputes. The Non-Aligned Movement’s founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana)."
+      "Bandung (April 18–24, 1955) was sponsored by Burma, Ceylon (Sri Lanka), India, Indonesia and Pakistan. Its final communiqué set out ten principles, including respect for human rights and the UN Charter, sovereignty and territorial integrity, the equality of races and nations, non-intervention and peaceful settlement of disputes. The Non-Aligned Movement’s founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana)."
      ],
      pro:[
       "Vijay Prashad’s *The Darker Nations* (2007) calls it the “Third World project” and traces its rise and its defeat by debt, authoritarianism and division. Adom Getachew’s *Worldmaking after Empire* (2019) reads anticolonial thinkers as world-makers who saw self-determination as freedom from domination in the world economy, not just independence.",
@@ -2027,13 +2027,13 @@ ICA.addUnit({
     levels:{
      starter:[
       "After 1991 the United States was the only superpower, a “unipolar moment”. Trade and finance globalized; the WTO opened in 1995 and China joined in 2001.",
-      "Big shocks followed: the Asian financial crisis (1997–98), the attacks of 11 September 2001 and the wars in Afghanistan and Iraq, and the global financial crisis of 2008.",
+      "Big shocks followed: the Asian financial crisis (1997–98), the attacks of September 11, 2001, and the wars in Afghanistan and Iraq, and the global financial crisis of 2008.",
       "China became the second-largest economy in 2010, and India the most populous country in 2023 (by UN estimates). Russia invaded Ukraine in February 2022.",
       {key:"The big question of the field today: is the US-led liberal order ending, changing, or being renegotiated?"}
      ],
      builder:[
       {table:[["Idea","Author","Date"],["Unipolar moment","Charles Krauthammer","1990/91"],["End of history","Francis Fukuyama","1989; book 1992"],["Clash of civilizations","Samuel Huntington","1993; book 1996"],["Globalization trilemma","Dani Rodrik","2011"],["Resilient liberal order","G. John Ikenberry","2001, 2011"],["Order “bound to fail”","John Mearsheimer","2019"],["Multiplex world","Amitav Acharya","2014"]]},
-      "Groupings multiplied: the G20 leaders’ summits (from 2008), BRICS (summits from 2009, expanded from 2024), the Quad (revived 2017) and Japan’s “Free and Open Indo-Pacific” (from 2016). On 2 March 2022 the UN General Assembly demanded Russia’s withdrawal from Ukraine by 141 votes to 5, with many abstentions.",
+      "Groupings multiplied: the G20 leaders’ summits (from 2008), BRICS (summits from 2009, expanded from 2024), the Quad (revived 2017) and Japan’s “Free and Open Indo-Pacific” (from 2016). On March 2, 2022, the UN General Assembly demanded Russia’s withdrawal from Ukraine by 141 votes to 5, with many abstentions.",
       "Key events, with dates: the Gulf War (1991); the WTO’s opening (1995); the Asian financial crisis (1997–98); NATO enlargement (1999, 2004); China’s WTO entry (December 2001); the 9/11 attacks (2001) and the wars in Afghanistan (from 2001) and Iraq (from 2003); the collapse of Lehman Brothers (September 2008) and the first G20 leaders’ summit (November 2008); China passing Japan as the second-largest economy (2010); the Belt and Road Initiative (2013); and Russia’s annexation of Crimea (2014) and full-scale invasion of Ukraine (2022)."
      ],
      pro:[
@@ -2107,7 +2107,7 @@ ICA.addUnit({
    {id:"extraterritoriality", term:"Extraterritoriality", def:"An arrangement under which foreigners are exempt from local courts and tried by courts of their own country. It was part of the unequal treaties imposed on China and Japan.", codex:"world-in-1900"},
    {id:"unequal-treaty", term:"Unequal treaty", def:"A treaty imposed by stronger powers that limits a weaker state’s sovereignty, for example by fixing its tariffs or granting foreigners extraterritoriality. The term was used especially for 19th-century treaties with China, Japan and Siam.", codex:"world-in-1900"},
    {id:"meiji-restoration", term:"Meiji Restoration (1868)", def:"The overthrow of Japan’s Tokugawa shogunate in the name of the emperor, followed by rapid state-building, industrialization and military reform.", codex:"russo-japanese-war"},
-   {id:"anglo-japanese-alliance", term:"Anglo-Japanese Alliance (1902)", def:"A treaty of 30 January 1902 in which Britain and Japan promised neutrality if the other fought one power over China or Korea, and help if a second power joined. It lapsed in 1923.", codex:"russo-japanese-war"},
+   {id:"anglo-japanese-alliance", term:"Anglo-Japanese Alliance (1902)", def:"A treaty of January 30, 1902, in which Britain and Japan promised neutrality if the other fought one power over China or Korea, and help if a second power joined. It lapsed in 1923.", codex:"russo-japanese-war"},
    {id:"standard-of-civilisation", term:"Standard of civilization", def:"The test 19th- and early 20th-century European powers used to decide which non-European states counted as full, equal members of international society. Gerrit Gong (1984) reconstructed it.", codex:"world-in-1900"},
    {id:"total-war", term:"Total war", def:"War in which states mobilize their whole society and economy, not just armies, and the line between soldiers and civilians blurs, as in the two world wars.", codex:"world-war-one"},
    {id:"armistice", term:"Armistice", def:"An agreement between warring sides to stop fighting. It is not a peace treaty: the Korean armistice of 1953 has never been replaced by one.", codex:"world-war-one"},
@@ -2118,7 +2118,7 @@ ICA.addUnit({
    {id:"fascism", term:"Fascism", def:"A form of extreme nationalist politics, first in Italy (1922) and Nazi Germany (1933). It is marked by a cult of the leader, glorified violence and hostility to liberalism and communism. Scholars define it in different ways.", codex:"interwar-crisis"},
    {id:"appeasement", term:"Appeasement", def:"A policy of making concessions to a threatening power to avoid war, especially Britain and France’s policy toward Nazi Germany up to the Munich agreement of 1938.", codex:"interwar-crisis"},
    {id:"holocaust", term:"Holocaust", def:"The systematic, state-sponsored persecution and murder of six million Jews by Nazi Germany and its collaborators during the Second World War.", codex:"world-war-two"},
-   {id:"atomic-bombings", term:"Atomic bombings of Hiroshima and Nagasaki", def:"The US nuclear attacks on Hiroshima (6 August 1945) and Nagasaki (9 August 1945), the only uses of nuclear weapons in war. Each city counts its dead by the end of 1945 at about 140,000 and 73,884.", codex:"asia-pacific-war"},
+   {id:"atomic-bombings", term:"Atomic bombings of Hiroshima and Nagasaki", def:"The US nuclear attacks on Hiroshima (August 6, 1945) and Nagasaki (August 9, 1945), the only uses of nuclear weapons in war. Each city counts its dead by the end of 1945 at about 140,000 and 73,884.", codex:"asia-pacific-war"},
    {id:"war-crimes-tribunals", term:"War crimes tribunals (Nuremberg and Tokyo)", def:"The international military tribunals at Nuremberg (1945–46) and Tokyo (1946–48) that tried German and Japanese leaders, including for the new charges of crimes against peace and crimes against humanity.", codex:"world-war-two"},
    {id:"iron-curtain", term:"Iron curtain", def:"Winston Churchill’s 1946 image for the division of Europe between the Soviet-dominated East and the West.", codex:"cold-war"},
    {id:"containment", term:"Containment", def:"The US Cold War strategy of stopping the spread of Soviet power and communism, named by George Kennan in 1947.", codex:"cold-war"},
@@ -2137,7 +2137,7 @@ ICA.addUnit({
    {id:"unipolar-moment", term:"Unipolar moment", def:"Charles Krauthammer’s phrase (1990/91) for the period after the Cold War when the United States was the only superpower.", codex:"post-cold-war-order"},
    {id:"end-of-history", term:"End of history", def:"Francis Fukuyama’s argument (1989; book 1992) that liberal democracy had no serious ideological rival left; a claim about ideas, not that events would stop.", codex:"post-cold-war-order"},
    {id:"clash-of-civilizations", term:"Clash of civilizations", def:"Samuel Huntington’s argument (1993; book 1996) that future conflicts would run along the boundaries between civilizations defined largely by religion and culture; widely criticized.", codex:"post-cold-war-order"},
-   {id:"war-on-terror", term:"War on terror", def:"The name the US government gave to its global campaign against terrorist groups after 11 September 2001, including the wars in Afghanistan and Iraq; the label itself is debated.", codex:"post-cold-war-order"},
+   {id:"war-on-terror", term:"War on terror", def:"The name the US government gave to its global campaign against terrorist groups after September 11, 2001, including the wars in Afghanistan and Iraq; the label itself is debated.", codex:"post-cold-war-order"},
    {id:"global-financial-crisis", term:"Global financial crisis (2008)", def:"The financial crisis that began in the US housing market and became global after Lehman Brothers collapsed in September 2008, causing the deepest recession since the 1930s.", codex:"post-cold-war-order"},
    {id:"liberal-international-order", term:"Liberal international order", def:"The rules and institutions built mainly under US leadership after 1945 and widened after 1991: open trade, multilateral organizations, alliances and liberal democratic values. Whether it is ending is debated.", codex:"post-cold-war-order"}
   ],
@@ -2223,16 +2223,16 @@ ICA.addUnit({
       {t:"Russia’s tsar", why:"Russia was one of the two sides at war."}
     ]},
     /* ---------- Lesson 3 · The First World War and the Paris peace (e4u1-l2) ---------- */
-    {id:"e4u1-q10", lesson:"e4u1-l2", level:1, q:"What was the armistice of 11 November 1918?", options:[
+    {id:"e4u1-q10", lesson:"e4u1-l2", level:1, q:"What was the armistice of November 11, 1918?", options:[
       {t:"An agreement to stop the fighting, before any peace treaty", ok:true, why:"Right. The peace treaties came later, starting with Versailles in June 1919."},
-      {t:"The Treaty of Versailles", why:"Versailles was signed on 28 June 1919, months later."},
+      {t:"The Treaty of Versailles", why:"Versailles was signed on June 28, 1919, months later."},
       {t:"The treaty that set Germany’s reparations at 132 billion gold marks", why:"Reparations were set in 1921, and their legal basis was Article 231 of Versailles."},
       {t:"The founding of the League of Nations", why:"The League’s Covenant was part of the peace treaties of 1919."}
     ]},
     {id:"e4u1-q11", lesson:"e4u1-l2", level:2, q:"Lucía writes: “Japan’s Racial Equality Proposal was voted down by a large majority in 1919.” What is the best correction?", options:[
       {t:"A majority backed it, but the chair ruled that unanimity was needed", ok:true, why:"Right. A majority (11 of 17) supported it, and the chair, Wilson, left it out by a ruling. It was not voted down."},
       {t:"It was adopted and written into the Covenant", why:"It wasn’t included in the Covenant."},
-      {t:"Japan withdrew it before any vote", why:"Japan pressed it to a vote on 11 April 1919."},
+      {t:"Japan withdrew it before any vote", why:"Japan pressed it to a vote on April 11, 1919."},
       {t:"The sentence is right: Japan was the only delegation that voted for it", why:"11 of the 17 delegates present voted for it."}
     ]},
     {id:"e4u1-q50", lesson:"e4u1-l2", level:1, q:"Why is the First World War called a global war rather than a European one?", options:[
@@ -2254,7 +2254,7 @@ ICA.addUnit({
       {t:"The value of Germany’s colonies", why:"The figure is about reparations payments, not colonies."}
     ]},
     {id:"e4u1-q53", lesson:"e4u1-l2", level:1, q:"What set off China’s May Fourth Movement in 1919?", options:[
-      {t:"The peacemakers gave Germany’s rights in Shandong to Japan instead of China", ok:true, why:"Right. Students protested in Beijing on 4 May 1919, and China refused to sign the treaty."},
+      {t:"The peacemakers gave Germany’s rights in Shandong to Japan instead of China", ok:true, why:"Right. Students protested in Beijing on May 4, 1919, and China refused to sign the treaty."},
       {t:"Japan’s Racial Equality Proposal was adopted", why:"It was not adopted, and it did not cause the May Fourth protests."},
       {t:"Germany won back Qingdao", why:"Japan had taken Qingdao in 1914, and the peacemakers gave Germany’s rights in Shandong to Japan. That decision set off the protests."},
       {t:"The armistice of November 1918", why:"The protests came in May 1919, after the Shandong decision in Paris."}
@@ -2262,7 +2262,7 @@ ICA.addUnit({
     {id:"e4u1-q54", lesson:"e4u1-l2", level:3, q:"Tariq argues: “The Paris peace applied self-determination everywhere.” Which evidence best challenges him?", options:[
       {t:"Shandong went to Japan rather than China, and Korea’s March First Movement was crushed", ok:true, why:"Right. Self-determination was applied in parts of Europe but not in Asia, as Manela shows."},
       {t:"Poland and Czechoslovakia became independent states", why:"That supports his claim for Europe; it doesn’t challenge it."},
-      {t:"The armistice was signed on 11 November 1918", why:"That date says nothing about how self-determination was applied."},
+      {t:"The armistice was signed on November 11, 1918", why:"That date says nothing about how self-determination was applied."},
       {t:"Germany’s army was capped at 100,000 men", why:"That is a military term of Versailles, not evidence about self-determination."}
     ]},
     /* ---------- Lesson 4 · The League and the road to war (e4u1-l7) ---------- */
@@ -2290,7 +2290,7 @@ ICA.addUnit({
       {t:"Tariffs had no effect on world trade", why:"Rising tariffs and trading blocs were part of the collapse in world trade."},
       {t:"The Soviet Union caused the crash of 1929", why:"The crash began on Wall Street; the Soviet economy was largely cut off from world markets."}
     ]},
-    {id:"e4u1-q16", lesson:"e4u1-l7", level:2, q:"What happened in the Mukden incident of 18 September 1931?", options:[
+    {id:"e4u1-q16", lesson:"e4u1-l7", level:2, q:"What happened in the Mukden incident of September 18, 1931?", options:[
       {t:"Japanese officers staged an explosion on a railway and blamed China", ok:true, why:"Right. Officers of Japan’s Kwantung Army staged it and used it to occupy Manchuria. Japan then set up Manchukuo."},
       {t:"Chinese forces invaded Japan", why:"The incident took place in Manchuria, in China, and led to Japanese occupation."},
       {t:"The League of Nations sent troops to Manchuria", why:"The League sent a commission of inquiry (Lytton), not troops."},
@@ -2317,13 +2317,13 @@ ICA.addUnit({
     ]},
     {id:"e4u1-q18", lesson:"e4u1-l8", level:2, q:"Which piece of evidence would Tsuyoshi Hasegawa use to argue that Soviet entry was decisive for Japan’s surrender?", options:[
       {t:"Leaders had hoped Moscow would help them get better terms; Soviet entry ended that", ok:true, why:"Right. *Racing the Enemy* (2005) stresses that the Soviet declaration of war closed Japan’s last diplomatic option."},
-      {t:"The emperor’s surrender broadcast of 15 August spoke of a “new and most cruel bomb”", why:"That evidence supports the view that the bombs were decisive."},
+      {t:"The emperor’s surrender broadcast of August 15 spoke of a “new and most cruel bomb”", why:"That evidence supports the view that the bombs were decisive."},
       {t:"Germany had surrendered in May 1945", why:"That happened months earlier and doesn’t explain the timing in August."},
       {t:"The Tokyo tribunal began in 1946", why:"The tribunal came after the surrender, so it can’t explain it."}
     ]},
     {id:"e4u1-q57", lesson:"e4u1-l8", level:1, q:"Why do many historians date the Second World War in Asia from 1937?", options:[
       {t:"Full-scale war between Japan and China began in July 1937", ok:true, why:"Right. For China, the war began two years before Germany invaded Poland."},
-      {t:"Germany invaded Poland in 1937", why:"Germany invaded Poland on 1 September 1939."},
+      {t:"Germany invaded Poland in 1937", why:"Germany invaded Poland on September 1, 1939."},
       {t:"Japan attacked Pearl Harbor in 1937", why:"Pearl Harbor was attacked in December 1941."},
       {t:"The League of Nations was founded in 1937", why:"The League began work in 1920."}
     ]},
@@ -2391,7 +2391,7 @@ ICA.addUnit({
     ]},
     {id:"e4u1-q21", lesson:"e4u1-l9", level:2, q:"Why did Chinese “People’s Volunteers” enter the Korean War in October 1950?", options:[
       {t:"The US-led UN Command had fought north toward China’s border", ok:true, why:"Right. As UN forces pushed toward the Chinese border, China entered the war, and the front later settled near the 38th parallel."},
-      {t:"South Korea had invaded China", why:"The war began when North Korea invaded the South on 25 June 1950."},
+      {t:"South Korea had invaded China", why:"The war began when North Korea invaded the South on June 25, 1950."},
       {t:"The armistice required China to send troops", why:"The armistice came in 1953 and stopped the fighting."},
       {t:"The San Francisco Peace Treaty asked China to defend Korea", why:"Neither Chinese government took part in the San Francisco treaty (1951)."}
     ]},
@@ -2434,7 +2434,7 @@ ICA.addUnit({
     ]},
     {id:"e4u1-q26", lesson:"e4u1-l10", level:3, q:"Hana claims that “the Cold War ended in the same way everywhere in 1989–91.” Which evidence best challenges her?", options:[
       {t:"China’s Communist Party kept power after crushing protests in June 1989", ok:true, why:"Right. In East Asia, communist parties kept power in China, Vietnam, Laos and North Korea, and Korea stayed divided."},
-      {t:"The Berlin Wall opened on 9 November 1989", why:"That supports the European story; it doesn’t challenge it."},
+      {t:"The Berlin Wall opened on November 9, 1989", why:"That supports the European story; it doesn’t challenge it."},
       {t:"The Soviet Union broke up in December 1991", why:"That is part of the European ending, not evidence of a different ending."},
       {t:"Germany reunified in 1990", why:"Also part of the European pattern."}
     ]},
@@ -2450,7 +2450,7 @@ ICA.addUnit({
       {t:"Rules and norms: the Helsinki promises strengthened reformers", why:"That is Daniel Thomas’s emphasis."},
       {t:"People: mass protest in Eastern Europe", why:"The sentence is about economic decline, not protest."}
     ]},
-    {id:"e4u1-q69", lesson:"e4u1-l10", level:1, q:"What happened in Beijing on 4 June 1989?", options:[
+    {id:"e4u1-q69", lesson:"e4u1-l10", level:1, q:"What happened in Beijing on June 4, 1989?", options:[
       {t:"Troops crushed the protests in and around Tiananmen Square", ok:true, why:"Right. The Communist Party kept power. It was the same day as Poland’s first partly free elections."},
       {t:"China held its first free elections", why:"China held no such elections; the protests were crushed."},
       {t:"Nixon visited Beijing", why:"Nixon visited in February 1972."},
@@ -2464,7 +2464,7 @@ ICA.addUnit({
       {t:"As unknowable, so it shouldn’t be mentioned", why:"Scale matters to the history; a sourced range is the right way to show it."}
     ]},
     {id:"e4u1-q36", lesson:"e4u1-l4", level:2, q:"Which describes Indonesia’s path to independence?", options:[
-      {t:"Proclaimed in 1945, won in 1949 after four years of war and diplomacy", ok:true, why:"Right. Independence was proclaimed on 17 August 1945, and the Netherlands transferred sovereignty in December 1949, under UN and US pressure."},
+      {t:"Proclaimed in 1945, won in 1949 after four years of war and diplomacy", ok:true, why:"Right. Independence was proclaimed on August 17, 1945, and the Netherlands transferred sovereignty in December 1949, under UN and US pressure."},
       {t:"The Netherlands granted independence peacefully in 1945", why:"The Netherlands fought to return and launched two large military offensives."},
       {t:"Indonesia became independent in 1960, the Year of Africa", why:"1960 was the Year of Africa; Indonesia’s independence came earlier."},
       {t:"Indonesia was divided along religious lines in 1947", why:"That describes British India."}
@@ -2586,7 +2586,7 @@ ICA.addUnit({
       {t:"Whether the US government gave a reason for leaving", why:"A stated reason doesn’t show whether the WHO adapts after a member leaves."},
       {t:"Whether the WHO was founded before or after 1945", why:"Its founding date doesn’t test whether it can adapt now."}
     ]},
-    {id:"e4u1-q44", lesson:"e4u1-l12", level:2, q:"What happened to NATO’s Article 5 after the attacks of 11 September 2001?", options:[
+    {id:"e4u1-q44", lesson:"e4u1-l12", level:2, q:"What happened to NATO’s Article 5 after the attacks of September 11, 2001?", options:[
       {t:"NATO invoked it for the first time in its history", ok:true, why:"Right. Allies treated the attack on the United States as an attack on all."},
       {t:"NATO abolished it", why:"Article 5 remains the core of the North Atlantic Treaty."},
       {t:"The UN Security Council vetoed it", why:"Article 5 is part of NATO’s treaty, not a UN decision."},
@@ -2600,9 +2600,9 @@ ICA.addUnit({
     ]},
     {id:"e4u1-q75", lesson:"e4u1-l12", level:2, q:"Why is the label “war on terror” itself debated?", options:[
       {t:"Critics said war can’t be waged on a tactic, and the label justified torture", ok:true, why:"Right. Critics also said it was used to justify detention without trial. Supporters used it for a fight against groups that had attacked them; critics questioned the frame."},
-      {t:"Because no attacks took place on 11 September 2001", why:"Nearly 3,000 people were killed in the attacks."},
+      {t:"Because no attacks took place on September 11, 2001", why:"Nearly 3,000 people were killed in the attacks."},
       {t:"Because the UN Security Council banned the phrase", why:"No such ban exists; the debate is among governments and scholars."},
-      {t:"Because the attacks of 11 September were carried out by a foreign state’s regular army", why:"The 9/11 attacks were carried out by al-Qaeda, a non-state group."}
+      {t:"Because the attacks of September 11 were carried out by a foreign state’s regular army", why:"The 9/11 attacks were carried out by al-Qaeda, a non-state group."}
     ]},
     {id:"e4u1-q76", lesson:"e4u1-l12", level:2, q:"Indian leaders describe their foreign policy as “strategic autonomy”. What does this mean, and where are its roots?", options:[
       {t:"Working with many partners without joining blocs; roots in non-alignment", ok:true, why:"Right. Like the Non-Aligned Movement of 1961, it stresses choosing one’s own course."},

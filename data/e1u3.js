@@ -313,11 +313,11 @@ ICA.addUnit({
    learn:[
     {h:"Two ways to bring in a source", body:[
       {lead:"Think of a photograph. You can put a person in the center of the picture, or you can put the scene in the center with the person small in the corner. Citations work the same way."},
-      "An [[integral-citation|integral citation]] puts the author’s name inside your sentence, as part of its grammar. Usually the name is the subject of a reporting verb. It can also be inside a phrase such as “According to Mensah (2021),…” or “Mensah’s (2021) survey…”. A [[non-integral-citation|non-integral citation]] keeps the name out of the sentence, in brackets or as a number, so the focus stays on the idea. The linguist John Swales described these two types in *Genre Analysis* (1990), and the terms are now widely used.",
+      "An [[integral-citation|integral citation]] puts the author’s name inside your sentence, as part of its grammar. Usually the name is the subject of a reporting verb. It can also be inside a phrase such as “According to Mensah (2021),…” or “Mensah’s (2021) survey…”. A [[non-integral-citation|non-integral citation]] keeps the name out of the sentence, in parentheses or as a number, so the focus stays on the idea. The linguist John Swales described these two types in *Genre Analysis* (1990), and the terms are now widely used.",
       {table:[["Type","Example (APA style)","Focus"],["Integral","**Mensah (2021)** found that rainwater tanks reduced water costs.","The researcher and what they did"],["Non-integral","Rainwater tanks can reduce household water costs **(Mensah, 2021)**.","The finding or idea"]]},
       "Both kinds are correct, and good writers mix them. Use integral citations when the person matters to your point. For example, use one when you contrast two researchers’ views, when one study is central, or when you want to show that a claim is someone’s position, not an established fact. Use non-integral citations to state well-supported findings, or to group several sources behind one point.",
-      {fig:'<svg viewBox="0 0 340 262"><text x="10" y="20">Integral: the author is in the sentence</text><rect class="d-lup" x="10" y="32" width="110" height="40" rx="6" stroke-width="2"/><text x="65" y="57" text-anchor="middle">Mensah (2021)</text><rect class="d-gold" x="126" y="32" width="62" height="40" rx="6" stroke-width="2"/><text x="157" y="57" text-anchor="middle">found</text><rect class="d-panel" x="194" y="32" width="136" height="40" rx="6"/><text x="262" y="50" text-anchor="middle">that tanks cut</text><text x="262" y="65" text-anchor="middle">water costs.</text><text class="s" x="65" y="90" text-anchor="middle">subject</text><text class="s" x="157" y="90" text-anchor="middle">reporting verb</text><text class="s" x="262" y="90" text-anchor="middle">what was reported</text><text x="10" y="138">Non-integral: the author is in brackets</text><rect class="d-panel" x="10" y="150" width="210" height="40" rx="6"/><text x="115" y="168" text-anchor="middle">Rainwater tanks can cut</text><text x="115" y="183" text-anchor="middle">household water costs</text><rect class="d-sage" x="226" y="150" width="104" height="40" rx="6" stroke-width="2"/><text x="278" y="175" text-anchor="middle">(Mensah, 2021).</text><text class="s" x="115" y="208" text-anchor="middle">the idea is the subject</text><text class="s" x="278" y="208" text-anchor="middle">source in brackets</text><text class="s" x="170" y="240" text-anchor="middle">In numbered styles: “Mensah [4] found…”</text><text class="s" x="170" y="256" text-anchor="middle">(integral) or “…water costs [4].” (non-integral)</text></svg>', alt:"Two sentence diagrams. Integral: “Mensah (2021)” as the subject, “found” as the reporting verb, then “that tanks cut water costs” as what was reported. Non-integral: “Rainwater tanks can cut household water costs” with “(Mensah, 2021)” in brackets at the end. A note says numbered styles work the same way: “Mensah [4] found” is integral and “water costs [4]” is non-integral.", cap:"The same source, two focuses. The citation style decides the format; your sentence decides the focus."},
-      "The *format* (brackets, page numbers, where the year goes) depends on your [[citation-style|citation style]]: APA, MLA, Chicago, a numbered style or another. Research Skills teaches those formats in {{citation-styles}}. This lesson is about the *language* around them."
+      {fig:'<svg viewBox="0 0 340 262"><text x="10" y="20">Integral: the author is in the sentence</text><rect class="d-lup" x="10" y="32" width="110" height="40" rx="6" stroke-width="2"/><text x="65" y="57" text-anchor="middle">Mensah (2021)</text><rect class="d-gold" x="126" y="32" width="62" height="40" rx="6" stroke-width="2"/><text x="157" y="57" text-anchor="middle">found</text><rect class="d-panel" x="194" y="32" width="136" height="40" rx="6"/><text x="262" y="50" text-anchor="middle">that tanks cut</text><text x="262" y="65" text-anchor="middle">water costs.</text><text class="s" x="65" y="90" text-anchor="middle">subject</text><text class="s" x="157" y="90" text-anchor="middle">reporting verb</text><text class="s" x="262" y="90" text-anchor="middle">what was reported</text><text x="10" y="138">Non-integral: the author is in parentheses</text><rect class="d-panel" x="10" y="150" width="210" height="40" rx="6"/><text x="115" y="168" text-anchor="middle">Rainwater tanks can cut</text><text x="115" y="183" text-anchor="middle">household water costs</text><rect class="d-sage" x="226" y="150" width="104" height="40" rx="6" stroke-width="2"/><text x="278" y="175" text-anchor="middle">(Mensah, 2021).</text><text class="s" x="115" y="208" text-anchor="middle">the idea is the subject</text><text class="s" x="278" y="208" text-anchor="middle">source in parentheses</text><text class="s" x="170" y="240" text-anchor="middle">In numbered styles: “Mensah [4] found…”</text><text class="s" x="170" y="256" text-anchor="middle">(integral) or “…water costs [4].” (non-integral)</text></svg>', alt:"Two sentence diagrams. Integral: “Mensah (2021)” as the subject, “found” as the reporting verb, then “that tanks cut water costs” as what was reported. Non-integral: “Rainwater tanks can cut household water costs” with “(Mensah, 2021)” in parentheses at the end. A note says numbered styles work the same way: “Mensah [4] found” is integral and “water costs [4]” is non-integral.", cap:"The same source, two focuses. The citation style decides the format; your sentence decides the focus."},
+      "The *format* (parentheses, page numbers, where the year goes) depends on your [[citation-style|citation style]]: APA, MLA, Chicago, a numbered style or another. Research Skills teaches those formats in {{citation-styles}}. This lesson is about the *language* around them."
     ]},
     {h:"Choosing a reporting verb", body:[
       "In an integral citation, the reporting verb does a lot of work. It says what the source does (argues, describes, measures) and often how you see it. Unit 1 introduces [[reporting-verb|reporting verbs]] and [[stance]]; here is a quick reminder of how much the choice matters.",
@@ -373,8 +373,8 @@ ICA.addUnit({
    try:[
     {id:"e1u3-l3-x1", type:"sort", q:"Is each citation integral (the author is part of the sentence) or non-integral (the author is outside it)?", buckets:["Integral","Non-integral"], items:[
       {t:"Nkosi (2020) argues that the tax is unfair to small firms.", b:0, why:"“Nkosi” is the subject of the verb “argues”: integral."},
-      {t:"The tax may be unfair to small firms (Nkosi, 2020).", b:1, why:"The name is in brackets, outside the sentence’s grammar: non-integral."},
-      {t:"According to Nkosi (2020), the tax is unfair to small firms.", b:0, why:"The name is part of the sentence (in the phrase “According to Nkosi”), so this is integral, even though the year is in brackets."},
+      {t:"The tax may be unfair to small firms (Nkosi, 2020).", b:1, why:"The name is in parentheses, outside the sentence’s grammar: non-integral."},
+      {t:"According to Nkosi (2020), the tax is unfair to small firms.", b:0, why:"The name is part of the sentence (in the phrase “According to Nkosi”), so this is integral, even though the year is in parentheses."},
       {t:"Several studies have examined the tax [3, 7].", b:1, why:"A numbered citation outside the grammar of the sentence: non-integral."},
       {t:"Nkosi’s (2020) survey of 200 firms found higher costs.", b:0, why:"The author’s name is part of the subject (“Nkosi’s survey”): integral."}
     ]},
@@ -494,8 +494,8 @@ ICA.addUnit({
         "**Request:** a clear, polite question they can answer.",
         "**Closing:** thanks and a sign-off (“Best regards,” “Kind regards,” “Thank you,”), then your full name."
       ]},
-      {ex:"Subject: Request for a short meeting about my research proposal\n\nDear Dr Haddad,\n\nI am a first-year MSc student in Environmental Science (Dr Lin’s tutorial group). I am writing to ask whether you would have time for a 15-minute meeting about my research proposal.\n\nI would like to use your soil data for my project, and I have two questions about the sampling methods described in your 2021 report. I could come to your office hours on Monday 10 March, or meet online at another time that suits you.\n\nThank you for considering my request.\n\nKind regards,\nOluwaseun Adeyemi", label:"Worked example: a meeting request", mono:true},
-      "Notice the dates: “Monday 10 March” can’t be misread. A date like “10/03” means 10 March in many countries but 3 October in others, including the United States."
+      {ex:"Subject: Request for a short meeting about my research proposal\n\nDear Dr Haddad,\n\nI am a first-year MSc student in Environmental Science (Dr Lin’s tutorial group). I am writing to ask whether you would have time for a 15-minute meeting about my research proposal.\n\nI would like to use your soil data for my project, and I have two questions about the sampling methods described in your 2021 report. I could come to your office hours on Monday, March 10, or meet online at another time that suits you.\n\nThank you for considering my request.\n\nKind regards,\nOluwaseun Adeyemi", label:"Worked example: a meeting request", mono:true},
+      "Notice the dates: “Monday, March 10” can’t be misread. A date like “10/03” means 10 March in many countries but October 3 in others, including the United States."
     ]},
     {h:"Greetings and titles: there is no single world standard", body:[
       "How to address an academic depends on the country, the institution and the person. A form that is respectful in one place can feel cold, or too familiar, in another. Some examples:",
@@ -510,7 +510,7 @@ ICA.addUnit({
     ]},
     {h:"Polite requests in English", body:[
       "English often makes requests polite by making them **indirect**. You ask about possibility or willingness instead of stating a want. Direct forms like “I want…” or “Send me…” are not rude in every culture, but in English academic email they can sound like demands.",
-      {table:[["Too direct","More polite"],["I want an extension.","Would it be possible to have a short extension?"],["Send me the slides.","Could you let me know where I can find the slides?"],["Reply ASAP.","I would be grateful for a reply by Friday 14 March, if possible."],["You didn’t answer my email.","I am writing to follow up on my email of 3 March about…"]]},
+      {table:[["Too direct","More polite"],["I want an extension.","Would it be possible to have a short extension?"],["Send me the slides.","Could you let me know where I can find the slides?"],["Reply ASAP.","I would be grateful for a reply by Friday, March 14, if possible."],["You didn’t answer my email.","I am writing to follow up on my email of March 3 about…"]]},
       "Polite does not mean vague. Say exactly what you need and by when. If you get no reply, wait a few working days and send a short, friendly follow-up. In person, office hours are often the quickest way to resolve things ({{office-hours}} in Unit 4).",
       {tip:"Before you press send: Is the subject specific? Is the purpose in the first two sentences? Is there one clear question? Did you attach what you mentioned? Is your full name at the end? Research Skills’ {{email-writing}} entry covers general email skills."},
       {terms:["rhetorical-move","cars-model","abstract-moves","academic-email"]}
@@ -553,16 +553,16 @@ ICA.addUnit({
       " ",
       {t:"Dear Dr Amoako,", flag:false, why:"Fine: a title and family name is a safe, respectful greeting."},
       " ",
-      {t:"I am writing about the draft of Chapter 2 that I sent on Monday 3 March.", flag:false, why:"Fine: it states the purpose early and gives an unambiguous date."},
+      {t:"I am writing about the draft of Chapter 2 that I sent on Monday, March 3.", flag:false, why:"Fine: it states the purpose early and gives an unambiguous date."},
       " ",
-      {t:"I want your comments by tomorrow.", flag:true, why:"Too direct, and the deadline is very short. Try “Would it be possible to have your comments by Friday 14 March? I would like to revise the chapter before the progress meeting.”"},
+      {t:"I want your comments by tomorrow.", flag:true, why:"Too direct, and the deadline is very short. Try “Would it be possible to have your comments by Friday, March 14? I would like to revise the chapter before the progress meeting.”"},
       " ",
       {t:"I have attached the draft again for convenience.", flag:false, why:"Fine: it saves the reader from searching for the earlier email."},
       " ",
       {t:"Thanks in advance, Y.", flag:true, why:"The supervisor may need her full name to find her records. End with a closing and full name, for example “Kind regards, Ngô Hải Yến”."}
     ]},
     {id:"e1u3-l4-x7", type:"mcq", q:"Which request is the clearest and most polite for an email to a lecturer?", options:[
-      {t:"Would it be possible to submit my essay on Monday 17 March? I was ill, and I attach a medical note.", ok:true, why:"Right. Indirect (“Would it be possible…”), specific (an exact date in words), with a reason and evidence attached."},
+      {t:"Would it be possible to submit my essay on Monday, March 17? I was ill, and I attach a medical note.", ok:true, why:"Right. Indirect (“Would it be possible…”), specific (an exact date in words), with a reason and evidence attached."},
       {t:"I need an extension because I was ill.", why:"“I need” sounds like a demand, and it doesn’t say how long an extension or until when."},
       {t:"I was wondering if maybe it might be possible to perhaps have some more time, if that is not too much trouble.", why:"Very polite, but so vague and hedged that the lecturer can’t tell what is being asked."},
       {t:"Please give me until 17/3.", why:"Too direct for this request, and a date like “17/3” is clear only in day–month countries. Write the date in words."}
@@ -866,7 +866,7 @@ ICA.addUnit({
    {id:"using-sources-in-language", title:"Using sources in your sentences", aka:["reporting verbs","integral and non-integral citation","signal phrases","reporting tense"], tags:["academic English","writing","sources"], summary:"Integral and non-integral citations, the grammar patterns of reporting verbs, tense choices when reporting sources, and combining several sources in one sentence.",
     levels:{
      starter:[
-      "There are two ways to bring a source into a sentence. An **integral citation** puts the author in your sentence: “Mensah (2021) found that tanks cut water costs.” A **non-integral citation** keeps the author in brackets or a number: “Tanks can cut water costs (Mensah, 2021).” The first puts the researcher in focus; the second puts the idea in focus. Both are correct.",
+      "There are two ways to bring a source into a sentence. An **integral citation** puts the author in your sentence: “Mensah (2021) found that tanks cut water costs.” A **non-integral citation** keeps the author in parentheses or a number: “Tanks can cut water costs (Mensah, 2021).” The first puts the researcher in focus; the second puts the idea in focus. Both are correct.",
       "In integral citations, the **reporting verb** (argues, found, describes, suggests) tells the reader what the source does and, often, how you see it. “Shows” means you accept the finding; “claims” keeps a distance.",
       "Each reporting verb has its own grammar. You *argue that* something is true, *describe* something *as* something, and *discuss* something (not “discuss about”).",
       {key:"Choose the focus (author or idea), choose the verb for its meaning, and use the verb’s grammar pattern."}
@@ -927,7 +927,7 @@ ICA.addUnit({
         "**“Dear Sir”** is normal in some places but guesses gender; a title and name is safer internationally."
       ]},
       {table:[["Too direct","More polite"],["I want…","Would it be possible to…?"],["Send me…","Could you let me know where I can find…?"],["Reply ASAP.","I would be grateful for a reply by [date], if possible."]]},
-      "Write dates in words (“Friday 14 March”): “14/03” and “03/14” are read differently in different countries. Wait a few working days before a short follow-up (“I am writing to follow up on my email of…”).",
+      "Write dates in words (“Friday, March 14”): “14/03” and “03/14” are read differently in different countries. Wait a few working days before a short follow-up (“I am writing to follow up on my email of…”).",
       "Before sending, check: the subject says the topic and the request; the purpose is in the first two sentences; there is one clear question; attachments are attached; your full name, course and group are at the end. If the lecturer has said how they prefer to be contacted (email, a course forum, office hours), use that channel."
      ],
      pro:[
@@ -995,7 +995,7 @@ ICA.addUnit({
    {id:"claim-evidence-reasoning", term:"claim, evidence, reasoning (CER)", def:"A model of argument: a claim to be accepted, evidence that supports it, and reasoning that explains why the evidence supports the claim.", codex:"building-an-argument"},
    {id:"concession", term:"concession", def:"Admitting that a point is true before making your main point, for example with “although”, “despite” or “admittedly”.", codex:"building-an-argument"},
    {id:"integral-citation", term:"integral citation", def:"A citation where the author is part of your sentence, usually as the subject of a reporting verb (“Mensah (2021) found that…”) or in a phrase such as “According to Mensah (2021),…”.", codex:"using-sources-in-language"},
-   {id:"non-integral-citation", term:"non-integral citation", def:"A citation kept outside your sentence’s grammar, in brackets or as a number, so the focus is on the idea: “…water costs (Mensah, 2021).”", codex:"using-sources-in-language"},
+   {id:"non-integral-citation", term:"non-integral citation", def:"A citation kept outside your sentence’s grammar, in parentheses or as a number, so the focus is on the idea: “…water costs (Mensah, 2021).”", codex:"using-sources-in-language"},
    {id:"rhetorical-move", term:"move (rhetorical move)", def:"A section of a text that does one job for the reader, such as showing a research gap or making a request. Genres have typical moves.", codex:"introductions-and-abstracts"},
    {id:"cars-model", term:"CARS model", def:"“Create a Research Space”: John Swales’s 1990 description of research article introductions in three moves: establish a territory, establish a niche, occupy the niche.", codex:"introductions-and-abstracts"},
    {id:"abstract-moves", term:"abstract moves", def:"The typical sections of an abstract. Hyland (2000) described five: introduction, purpose, method, product (findings) and conclusion.", codex:"introductions-and-abstracts"},
@@ -1099,7 +1099,7 @@ ICA.addUnit({
      {t:"“Even though” is only used in speech", why:"“Even though” is common in academic writing."}]},
    /* ---- Lesson 3 ---- */
    {id:"e1u3-q19", lesson:"e1u3-l3", level:1, q:"Which is a **non-integral** citation?", options:[
-     {t:"Urban gardens can improve diets (Rossi, 2018).", ok:true, why:"The author is in brackets, outside the sentence’s grammar."},
+     {t:"Urban gardens can improve diets (Rossi, 2018).", ok:true, why:"The author is in parentheses, outside the sentence’s grammar."},
      {t:"Rossi (2018) found that urban gardens improved diets.", why:"Rossi is the subject of “found”: integral."},
      {t:"According to Rossi (2018), urban gardens improve diets.", why:"Rossi is named in the sentence: integral."},
      {t:"Rossi’s (2018) study of urban gardens found better diets.", why:"Rossi is part of the subject: integral."}]},
@@ -1125,7 +1125,7 @@ ICA.addUnit({
      {t:"Present continuous: “Several studies are showing that…”", why:"This is unusual for reporting established research."}]},
    {id:"e1u3-q24", lesson:"e1u3-l3", level:3, q:"Kenji writes: “According to Ahmed (2017), he argues that wages fell.” What is the problem?", options:[
      {t:"Two reporting frames for one idea; keep only one", ok:true, why:"Use “According to Ahmed (2017), wages fell” or “Ahmed (2017) argues that wages fell”."},
-     {t:"The year should not be in brackets", why:"Author (year) is the normal APA integral format. The problem is the doubled frame."},
+     {t:"The year should not be in parentheses", why:"Author (year) is the normal APA integral format. The problem is the doubled frame."},
      {t:"“Argues” must be in the past tense", why:"Present tense is acceptable for an author’s position. The problem is the double subject."},
      {t:"There is no problem", why:"“According to Ahmed” and “he argues” repeat the same job."}]},
    {id:"e1u3-q25", lesson:"e1u3-l3", level:2, q:"Which sentence has correct subject–verb agreement?", options:[
@@ -1184,7 +1184,7 @@ ICA.addUnit({
      {t:"Email again immediately, marked urgent", why:"One day is not long; an “urgent” follow-up can seem demanding."},
      {t:"Complain to the head of department", why:"Far too soon, and an escalation the situation doesn’t justify."},
      {t:"Write “You didn’t answer my email” in a new message to the lecturer", why:"This sounds like an accusation. “I am writing to follow up on my email of…” is better."}]},
-   {id:"e1u3-q36", lesson:"e1u3-l4", level:1, q:"Why is “Friday 14 March” better than “14/3” in an email?", options:[
+   {id:"e1u3-q36", lesson:"e1u3-l4", level:1, q:"Why is “Friday, March 14” better than “14/3” in an email?", options:[
      {t:"Number-only dates are read in different orders in different countries", ok:true, why:"Day–month and month–day orders differ, so words avoid confusion."},
      {t:"Numbers are not allowed in emails", why:"Numbers are fine; the problem is the ambiguous order."},
      {t:"“14/3” is informal slang", why:"It isn’t slang; it is ambiguous."},

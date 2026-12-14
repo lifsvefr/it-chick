@@ -131,7 +131,7 @@ ICA.addUnit({
           h:"Two different でも",
           body:[
             {
-              warn:"Don’t confuse noun + でも (“even if it’s…”) with the でも of invitations, which means “or something”: お茶でも飲みませんか (How about a tea or something?). The sentence tells you which: a suggestion ending in ませんか is the “or something” でも."
+              warn:"Don’t confuse noun + でも (“even if it’s…”) with the でも of invitations, which means “or something”: お茶でも飲みませんか (How about some tea or something?). The sentence tells you which: a suggestion ending in ませんか is the “or something” でも."
             }
           ]
         },
@@ -177,7 +177,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "Say each sentence in Japanese with a question word and ～ても. The words in brackets help.",
+            "Say each sentence in Japanese with a question word and ～ても. The words in parentheses help.",
             {
               ol:[
                 "However much I eat, I don’t put on weight. (いくら, 食べる, [太]{ふと}る)",
@@ -218,7 +218,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Write the word in brackets in the form that fits: ～たら, ～ても or ～のに.",
+            "Write the word in parentheses in the form that fits: ～たら, ～ても or ～のに.",
             {
               ol:[
                 "[明日]{あした}雨が（[降]{ふ}る）、[試合]{しあい}は中止です。 (If it rains tomorrow, the match is off.)",
@@ -573,7 +573,7 @@ ICA.addUnit({
           h:"Adding the second point with も",
           body:[
             {
-              ex:"イエンさんは英語だけでなく、日本語も話せます。\nYến speaks not only English but also Japanese.\n\nこの店は安いだけでなく、味もいいです。\nThis restaurant isn’t just cheap; the food is good too.\n\nこの町は[静]{しず}かなだけでなく、[交通]{こうつう}も[便利]{べんり}です。\nThis town is not only quiet, it also has good transport.\n\n見るだけでなく、[実際]{じっさい}に作ってみましょう。\nLet’s not just watch; let’s actually make one.",
+              ex:"イエンさんは英語だけでなく、日本語も話せます。\nYến speaks not only English but also Japanese.\n\nこの店は安いだけでなく、味もいいです。\nThis restaurant isn’t just cheap; the food is good too.\n\nこの町は[静]{しず}かなだけでなく、[交通]{こうつう}も[便利]{べんり}です。\nThis town is not only quiet, it also has good public transportation.\n\n見るだけでなく、[実際]{じっさい}に作ってみましょう。\nLet’s not just watch; let’s actually make one.",
               label:"～だけでなく～も"
             },
             "In conversation you will hear **だけじゃなくて**; in writing, **だけではなく**. ～ばかりでなく means the same and is a little more formal. Its stronger, more written relative ～ばかりか (“not only… but even”) comes at the end of this lesson."
@@ -600,7 +600,7 @@ ICA.addUnit({
                 "Yến speaks Vietnamese. She speaks English too. (ベトナム語・英語)",
                 "This room is large. It is bright too. (広い・明るい)",
                 "This town is quiet. It is safe too. ([静]{しず}か・[安全]{あんぜん})",
-                "Toby cooks. He clears up afterwards too. (作る・[片付]{かたづ}け)"
+                "Toby cooks. He cleans up afterward too. (作る・[片付]{かたづ}け)"
               ]
             },
             "The answers are at the start of the next part."
@@ -821,7 +821,7 @@ ICA.addUnit({
           "Eat it slowly, a little at a time"
         ],
         answer:0,
-        reveal:"**Eat it now, before it gets cold.** [冷]{さ}めないうちに is literally “while it hasn’t got cold”: the tempura won’t stay hot, so enjoy it now. ～うちに is about using the time before a situation ends. This lesson teaches it with ～[間]{あいだ} and ～[間]{あいだ}に, two more ways to place an event in a stretch of time."
+        reveal:"**Eat it now, before it gets cold.** [冷]{さ}めないうちに is literally “while it hasn’t gotten cold”: the tempura won’t stay hot, so enjoy it now. ～うちに is about using the time before a situation ends. This lesson teaches it with ～[間]{あいだ} and ～[間]{あいだ}に, two more ways to place an event in a stretch of time."
       },
       goals:[
         "Use ～うちに to act while a situation lasts, and ～ないうちに for “before it happens”",
@@ -926,7 +926,7 @@ ICA.addUnit({
           h:"～[間]{あいだ}に: once, inside the period",
           body:[
             {
-              ex:"夏休みの[間]{あいだ}に、[運転免許]{うんてんめんきょ}を[取]{と}りました。\nI got my driving license during the summer vacation.\n\n母が[寝]{ね}ている[間]{あいだ}に、[部屋]{へや}を[掃除]{そうじ}しました。\nI cleaned the room while my mother was asleep.",
+              ex:"夏休みの[間]{あいだ}に、[運転免許]{うんてんめんきょ}を[取]{と}りました。\nI got my driver’s license during the summer vacation.\n\n母が[寝]{ね}ている[間]{あいだ}に、[部屋]{へや}を[掃除]{そうじ}しました。\nI cleaned the room while my mother was asleep.",
               label:"～あいだに: once, inside the period"
             },
             {key:"～[間]{あいだ} + an action that lasts (often ～ていた, ずっと). ～[間]{あいだ}に + a single event (～た)."},
@@ -961,7 +961,7 @@ ICA.addUnit({
           h:"Time clauses in notices and messages",
           body:[
             {
-              ex:"工事の[間]{あいだ}、[正面入口]{しょうめんいりぐち}はご[利用]{りよう}いただけません。\nThe main entrance cannot be used during the construction work.\n\nお休みの[間]{あいだ}に[届]{とど}いた[荷物]{にもつ}は、[受付]{うけつけ}でお[預]{あず}かりしています。\nParcels that arrived while you were away are being kept at reception.\n\n雨が[降]{ふ}らないうちに、[洗濯物]{せんたくもの}を入れておいて！\nBring the washing in before it rains!",
+              ex:"工事の[間]{あいだ}、[正面入口]{しょうめんいりぐち}はご[利用]{りよう}いただけません。\nThe main entrance cannot be used during the construction work.\n\nお休みの[間]{あいだ}に[届]{とど}いた[荷物]{にもつ}は、[受付]{うけつけ}でお[預]{あず}かりしています。\nParcels that arrived while you were away are being kept at reception.\n\n雨が[降]{ふ}らないうちに、[洗濯物]{せんたくもの}を入れておいて！\nBring the laundry in before it rains!",
               label:"Real-life time clauses"
             },
             {
@@ -1015,7 +1015,7 @@ ICA.addUnit({
             {v:"なった", why:"うちに doesn’t follow a past form. For “before it gets dark”, use the ない-form: ならないうちに."}
           ],
           why:"～ないうちに means “before (something unwanted) happens”: [暗]{くら}くならないうちに, while it is still light.",
-          hint:"Use the ない-form: “while it hasn’t yet got dark”.",
+          hint:"Use the ない-form: “while it hasn’t yet gotten dark”.",
           book:"Write the missing form of なる: 暗（くら）く（　）うちに、帰りましょう。(Let’s go home before it gets dark.)"
         },
         {
@@ -1112,19 +1112,19 @@ ICA.addUnit({
           id:"e3u10-l2-x8",
           after:11,
           type:"mcq",
-          q:"A notice by the lift in your building says: 「[点検]{てんけん}の[間]{あいだ}、エレベーターはご[利用]{りよう}いただけません。」 ([点検]{てんけん} = inspection) What does it tell you?",
+          q:"A notice by the elevator in your building says: 「[点検]{てんけん}の[間]{あいだ}、エレベーターはご[利用]{りよう}いただけません。」 ([点検]{てんけん} = inspection) What does it tell you?",
           options:[
             {
-              t:"You can’t use the lift during the inspection.",
+              t:"You can’t use the elevator during the inspection.",
               ok:true,
               why:"～[間]{あいだ} with no に: the “can’t use” lasts the whole period of the inspection."
             },
             {
-              t:"At some point during the inspection, the lift will stop once.",
+              t:"At some point during the inspection, the elevator will stop once.",
               why:"That idea, one event inside the period, would need ～[間]{あいだ}に, and the sentence would describe an event, not a state."
             },
-            {t:"You can’t use the lift after the inspection.", why:"“After” would be [点検]{てんけん}の後. [間]{あいだ} is the time while the inspection lasts."},
-            {t:"Use the lift quickly, before the inspection starts.", why:"That would be [点検]{てんけん}が始まらないうちに or [点検]{てんけん}の前に."}
+            {t:"You can’t use the elevator after the inspection.", why:"“After” would be [点検]{てんけん}の後. [間]{あいだ} is the time while the inspection lasts."},
+            {t:"Use the elevator quickly, before the inspection starts.", why:"That would be [点検]{てんけん}が始まらないうちに or [点検]{てんけん}の前に."}
           ]
         },
         {
@@ -1200,7 +1200,7 @@ ICA.addUnit({
           body:[
             {lead:"Dictionary form + [[tabi-ni|たびに]], or noun + のたびに, means “every time”: the same thing happens on each occasion."},
             {
-              ex:"この写真を見るたびに、子どもの[頃]{ころ}を思い出します。\nEvery time I look at this photo, I remember my childhood.\n\n旅行のたびに、家族にお[土産]{みやげ}を買います。\nEvery time I travel, I buy presents for my family.\n\n[祖母]{そぼ}は、会うたびに「大きくなったね」と言います。\nEvery time we meet, my grandmother says, “You’ve grown!”\n\n[引]{ひ}っ[越]{こ}すたびに、[荷物]{にもつ}が[増]{ふ}えます。\nEvery time I move house, I have more things.",
+              ex:"この写真を見るたびに、子どもの[頃]{ころ}を思い出します。\nEvery time I look at this photo, I remember my childhood.\n\n旅行のたびに、家族にお[土産]{みやげ}を買います。\nEvery time I travel, I buy presents for my family.\n\n[祖母]{そぼ}は、会うたびに「大きくなったね」と言います。\nEvery time we meet, my grandmother says, “You’ve grown!”\n\n[引]{ひ}っ[越]{こ}すたびに、[荷物]{にもつ}が[増]{ふ}えます。\nEvery time I move, I have more things.",
               label:"～たびに"
             },
             "～たびに is about **repeated** occasions, so it can’t describe a one-off: for “when I looked at the photo yesterday”, use ～とき: [昨日]{きのう}写真を見たとき.",
@@ -1524,7 +1524,7 @@ ICA.addUnit({
             t:"Every time, and right in the middle",
             how:[
               "Write two ～たびに sentences about things that always happen to you (a song, a place, a person).",
-              "Write one ～[最中]{さいちゅう}に sentence about a real interruption: a phone call, a power cut, a sudden shower.",
+              "Write one ～[最中]{さいちゅう}に sentence about a real interruption: a phone call, a power outage, a sudden shower.",
               "Model: [実家]{じっか}に帰るたびに、母が[料理]{りょうり}をたくさん作ってくれます。この写真を見るたびに、[留学]{りゅうがく}したころを思い出します。テストの[最中]{さいちゅう}に、[携帯]{けいたい}が[鳴]{な}ってしまいました。",
               "Check yours. たびに follows the dictionary form or a noun + の. [最中]{さいちゅう}に follows ～ている or a noun + の. The [最中]{さいちゅう} sentence has an activity with a peak, not a long state."
             ],
@@ -1894,7 +1894,7 @@ ICA.addUnit({
           body:[
             {lead:"Noun + [[ni-kurabete|に[比]{くら}べて]] (or と[比]{くら}べて) sets up a comparison: “compared with X”. [比]{くら}べる means “compare”."},
             {
-              ex:"去年に[比]{くら}べて、[今年]{ことし}は[雪]{ゆき}が多いです。\nCompared with last year, there’s more snow this year.\n\n[都会]{とかい}に[比]{くら}べて、この町は[物価]{ぶっか}が安いです。\nCompared with the city, prices are low in this town.\n\n[以前]{いぜん}と[比]{くら}べると、日本語がずいぶん[上手]{じょうず}になりましたね。\nYour Japanese has got much better compared with before.",
+              ex:"去年に[比]{くら}べて、[今年]{ことし}は[雪]{ゆき}が多いです。\nCompared with last year, there’s more snow this year.\n\n[都会]{とかい}に[比]{くら}べて、この町は[物価]{ぶっか}が安いです。\nCompared with the city, prices are low in this town.\n\n[以前]{いぜん}と[比]{くら}べると、日本語がずいぶん[上手]{じょうず}になりましたね。\nYour Japanese has gotten much better compared with before.",
               label:"～にくらべて"
             },
             "Verbs take の first: 電車で行くのに[比]{くら}べて、車は時間がかかります (Compared with going by train, the car takes longer)."
@@ -1960,7 +1960,7 @@ ICA.addUnit({
           body:[
             "For an **equal** comparison, use A は B くらい～ (also written ぐらい):",
             {
-              ex:"弟は父くらい[背]{せ}が高くなりました。\nMy younger brother has grown as tall as my father.\n\nこのパンは、お店のパンと同じくらいおいしいです。\nThis bread is just as good as bread from a store.",
+              ex:"弟は父くらい[背]{せ}が高くなりました。\nMy younger brother has grown as tall as my father.\n\nこのパンは、お店のパンと同じくらいおいしいです。\nThis bread is just as good as bread from a bakery.",
               label:"～くらい: as … as"
             },
             "と同じくらい (“about the same as”) is very common. くらい and ぐらい mean the same in all the uses in this lesson; both are correct."
@@ -1996,7 +1996,7 @@ ICA.addUnit({
         {
           h:"About: amounts with くらい and ほど",
           body:[
-            "You already know くらい / ぐらい for “about” with numbers ([十分]{じゅっぷん}くらい, Unit 3, Lesson 11). ほど does the same job in polite or formal speech: [十分]{じゅっぷん}ほどお待ちください (Please wait about ten minutes).",
+            "You already know くらい (or ぐらい) for “about” with numbers ([十分]{じゅっぷん}くらい, Unit 3, Lesson 11). ほど does the same job in polite or formal speech: [十分]{じゅっぷん}ほどお待ちください (Please wait about ten minutes).",
             {tip:"Don’t confuse these with ～ば～ほど (“the more…, the more…”), which you met in Unit 9, Lesson 8 ([[ba-hodo]])."}
           ]
         },
@@ -2175,7 +2175,7 @@ ICA.addUnit({
           id:"e3u10-l3-x10",
           after:9,
           type:"type",
-          q:"Kaito baked bread. Type the missing word: 「かいとさんのパンは、お店のパンと同じ（　）おいしいです。」 (“Kaito’s bread is just as good as bread from a store.”)",
+          q:"Kaito baked bread. Type the missing word: 「かいとさんのパンは、お店のパンと同じ（　）おいしいです。」 (“Kaito’s bread is just as good as bread from a bakery.”)",
           answer:["くらい", "ぐらい"],
           wrongs:[
             {v:"ほど", why:"ほど means “as … as” only with a negative (not as … as). For a positive “just as good as”, use くらい."},
@@ -2183,7 +2183,7 @@ ICA.addUnit({
           ],
           why:"同じくらい (or ぐらい) + an adjective means “just as … as”. A positive “as … as” takes くらい.",
           hint:"The sentence is positive, and 同じ comes just before the gap.",
-          book:"Write the missing word: かいとさんのパンは、お店のパンと同じ（　）おいしいです。(Kaito’s bread is just as good as bread from a store.)"
+          book:"Write the missing word: かいとさんのパンは、お店のパンと同じ（　）おいしいです。(Kaito’s bread is just as good as bread from a bakery.)"
         },
         {
           id:"e3u10-l3-x3",
@@ -2272,7 +2272,7 @@ ICA.addUnit({
             write:"1 …ほど… 2 …くらい… Advice: …"
           }
         ],
-        proof:"Four comparison sentences about two things you know, and three ほど/くらい sentences about degree and “at least”."
+        proof:"Four comparison sentences about two things you know, and three sentences with ほど or くらい about degree and “at least”."
       }
     },
     {
@@ -2412,7 +2412,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Reassure the person with ～ことはない. Use the verb in brackets.",
+            "Reassure the person with ～ことはない. Use the verb in parentheses.",
             {
               ol:[
                 "A friend is worried about tomorrow’s test. ([心配]{しんぱい}する)",
@@ -2742,7 +2742,7 @@ ICA.addUnit({
               ex:"[会議]{かいぎ}は何時からだっけ？\nWhat time does the meeting start again?\n\nあの人の名前、何だっけ。\nWhat was that person’s name? (to yourself)\n\nもう[払]{はら}ったっけ？\nDid I already pay?\n\n[明日]{あした}は休みでしたっけ？\nTomorrow is a day off, isn’t it? (just checking)\n\nあおいさんも[来]{く}るんでしたっけ？\nIs Aoi coming too? (I think I heard that)",
               label:"～っけ"
             },
-            "Notice that verbs about now or the future usually take **んだっけ / んでしたっけ**, from [[n-desu|～んです]] (Unit 5, Lesson 7). For the polite form of an い-adjective, add ん too: 高かったんでしたっけ. Polite ～でしたっけ and ～ましたっけ are fine with teachers and colleagues in conversation."
+            "Notice that verbs about now or the future usually take **んだっけ** or **んでしたっけ**, from [[n-desu|～んです]] (Unit 5, Lesson 7). For the polite form of an い-adjective, add ん too: 高かったんでしたっけ. Polite ～でしたっけ and ～ましたっけ are fine with teachers and colleagues in conversation."
           ]
         },
         {
@@ -2960,7 +2960,7 @@ ICA.addUnit({
           {
             t:"The way things are, and what you used to do",
             how:[
-              "Write one ～ものだ sentence about how people are, and one piece of advice someone older once gave you (…ものだ / …ものではない).",
+              "Write one ～ものだ sentence about how people are, and one piece of advice someone older once gave you (…ものだ or …ものではない).",
               "Write two ～たものだ sentences about things you often did as a child.",
               "Model: [年]{とし}をとると、時間がたつのが早く[感]{かん}じるものだ。[祖父]{そふ}はよく「ご[飯]{はん}は[残]{のこ}すものではない」と言っていた。子どものころは、よく川で魚を[釣]{つ}ったものだ。夏休みには、毎日[友]{とも}だちとプールに行ったものだ。",
               "Check yours. General truths and advice use the dictionary form. Memories use the た-form, often with よく, and each memory is a habit, not one event."
@@ -3918,7 +3918,7 @@ ICA.addUnit({
                 ["verb dictionary form", "私が言うとおりに"],
                 ["verb た-form", "言われたとおりに・思ったとおり"],
                 ["noun + の", "[説明書]{せつめいしょ}のとおりに"],
-                ["noun directly → どおり", "[予定]{よてい}どおり・[説明書]{せつめいしょ}どおり"]
+                ["noun directly, as どおり", "[予定]{よてい}どおり・[説明書]{せつめいしょ}どおり"]
               ]
             },
             {
@@ -3995,11 +3995,11 @@ ICA.addUnit({
           q:"Yến calls down the hallway: 「だれ？[台所]{だいどころ}の水、出しっぱなしだよ！」 What is she saying?",
           options:[
             {
-              t:"Someone has left the kitchen tap running.",
+              t:"Someone has left the kitchen faucet running.",
               ok:true,
               why:"ます stem + っぱなし: the water was turned on and left on, and she isn’t happy about it."
             },
-            {t:"Someone has just turned the kitchen tap on for her.", why:"っぱなし is about something left that way, usually carelessly, not a favor."},
+            {t:"Someone has just turned the kitchen faucet on for her.", why:"っぱなし is about something left that way, usually carelessly, not a favor."},
             {t:"The water in the kitchen has stopped coming out.", why:"出しっぱなし means the opposite: the water keeps running."},
             {
               t:"Someone is running the water on purpose to clean the sink.",
@@ -4224,7 +4224,7 @@ ICA.addUnit({
           body:[
             "Put a dictionary-form verb before しかない, and the meaning becomes “there is nothing to do but…”: every other way is closed.",
             {
-              ex:"[終電]{しゅうでん}が出てしまった。歩いて帰るしかない。\nThe last train has gone. There’s nothing for it but to walk home.\n\n[直]{なお}らないなら、新しいのを買うしかないですね。\nIf it can’t be fixed, you’ll just have to buy a new one.\n\nバスもタクシーもない。待つしかありません。\nNo buses, no taxis. All we can do is wait.",
+              ex:"[終電]{しゅうでん}が出てしまった。歩いて帰るしかない。\nThe last train has gone. There’s no choice but to walk home.\n\n[直]{なお}らないなら、新しいのを買うしかないですね。\nIf it can’t be fixed, you’ll just have to buy a new one.\n\nバスもタクシーもない。待つしかありません。\nNo buses, no taxis. All we can do is wait.",
               label:"～しかない: no choice but"
             },
             "The polite form is ～しかありません (in speech, also ～しかないです). In writing you will meet ～ほかない, with the same meaning.",
@@ -4267,7 +4267,7 @@ ICA.addUnit({
           h:"A firm guess or an “obviously”",
           body:[
             {
-              ex:"[部屋]{へや}の電気がついている。トビーさんは、まだ起きているに[違]{ちが}いない。\nThe light is on in his room. Toby must still be awake.\n\nあの店は、いつも[行列]{ぎょうれつ}ができている。おいしいに[違]{ちが}いない。\nThere’s always a line at that store. It must be good.\n\n一万円でブランドのバッグ？にせものに[決]{き}まってるよ。\nA designer bag for ten thousand yen? It’s obviously a fake.\n\n毎日[練習]{れんしゅう}しているんだから、[上手]{じょうず}になるに[決]{き}まっています。\nYou practice every day, so of course you’ll get better.",
+              ex:"[部屋]{へや}の電気がついている。トビーさんは、まだ起きているに[違]{ちが}いない。\nThe light is on in his room. Toby must still be awake.\n\nあの店は、いつも[行列]{ぎょうれつ}ができている。おいしいに[違]{ちが}いない。\nThere’s always a line at that restaurant. It must be good.\n\n一万円でブランドのバッグ？にせものに[決]{き}まってるよ。\nA designer bag for ten thousand yen? It’s obviously a fake.\n\n毎日[練習]{れんしゅう}しているんだから、[上手]{じょうず}になるに[決]{き}まっています。\nYou practice every day, so of course you’ll get better.",
               label:"Being sure"
             },
             "Polite forms: ～に[違]{ちが}いありません, ～に[決]{き}まっています. ～に[違]{ちが}いない sounds a little written; in conversation people often say きっと～と思う, or ～に[決]{き}まってる."
@@ -4418,7 +4418,7 @@ ICA.addUnit({
           id:"e3u10-l13-x3",
           after:10,
           type:"type",
-          q:"There is always a long line outside a ramen shop. Type the words for a firm conclusion from what you see (not casual): 「いつも[行列]{ぎょうれつ}ができている。おいしい（　）。」",
+          q:"There is always a long line outside a ramen restaurant. Type the words for a firm conclusion from what you see (not casual): 「いつも[行列]{ぎょうれつ}ができている。おいしい（　）。」",
           answer:["にちがいない", "にちがいありません"],
           accept:["に違いない", "に違いありません"],
           hint:"“Must be”, a conclusion from signs, a little formal.",
@@ -4566,7 +4566,7 @@ ICA.addUnit({
             "Say each sentence in Japanese. Choose から～まで or から～にかけて for the first two.",
             {
               ol:[
-                "The store is open from 10:00 to 7:00. (十時, 七時, 開いている)",
+                "The store is open from 10 a.m. to 7 p.m. (十時, 七時, 開いている)",
                 "It will snow from Saturday into Sunday. (土曜日, 日曜日, [雪]{ゆき}が[降]{ふ}る)",
                 "This game is popular, mainly among students. (学生, 人気がある)"
               ]
@@ -4701,7 +4701,7 @@ ICA.addUnit({
               why:"ついでに: the station is the main plan; the post office is an extra stop."
             },
             {t:"Go to the post office instead of the station", why:"“Instead of” would be かわりに. She is going to both."},
-            {t:"Go to the station only to post something", why:"The station is the main plan; the post office is the extra."},
+            {t:"Go to the station only to mail something", why:"The station is the main plan; the post office is the extra."},
             {t:"Meet someone at the post office", why:"[寄]{よ}る means “stop at, drop in”. Nobody is mentioned."}
           ],
           why:"You heard: [駅]{えき}に[行]{い}くついでに、[郵便局]{ゆうびんきょく}に[寄]{よ}ってきます。 (Since I’m going to the station, I’ll stop at the post office on the way.)",
@@ -4714,7 +4714,7 @@ ICA.addUnit({
           q:"Which fits each situation better: から～まで (exact start and end) or から～にかけて (spread over a span, roughly)?",
           buckets:["から～まで", "から～にかけて"],
           items:[
-            {t:"The bank is open from 9:00 to 15:00.", b:0, why:"Opening hours are exact: 九時から三時まで."},
+            {t:"The bank is open from 9 a.m. to 3 p.m.", b:0, why:"Opening hours are exact: 九時から三時まで."},
             {t:"Heavy rain is expected from tonight into tomorrow morning.", b:1, why:"A forecast: rain at times over the period. 今夜から朝にかけて."},
             {t:"The test runs from 9:00 to 10:30.", b:0, why:"A test has an exact start and end."},
             {t:"The cherry trees blossom from late March into April.", b:1, why:"Blossom spreads over the weeks, roughly."},
@@ -4864,9 +4864,9 @@ ICA.addUnit({
         {t:"Asking whether he drinks tea at all", why:"That would be お茶を飲みますか. ～ませんか is an invitation."},
         {t:"Saying that even tea is not allowed", why:"でも here isn’t “even”. In an invitation ending in ませんか, noun + でも means “or something”."},
         {
-          t:"Inviting him for a tea or something",
+          t:"Inviting him for some tea or something",
           ok:true,
-          why:"In a suggestion ending in ませんか, noun + でも means “or something”: “How about a tea or something?”"
+          why:"In a suggestion ending in ませんか, noun + でも means “or something”: “How about some tea or something?”"
         },
         {
           t:"Telling him to drink tea even if he dislikes it",
@@ -5055,7 +5055,7 @@ ICA.addUnit({
               ["Word", "～ても", "～なくても"],
               ["verb", "書いても・食べても・しても・[来]{き}ても", "書かなくても・食べなくても"],
               ["い-adjective", "高くても・よくても", "高くなくても"],
-              ["な-adjective / noun", "[静]{しず}かでも・雨でも", "[静]{しず}かじゃなくても・雨でなくても"]
+              ["な-adjective or noun", "[静]{しず}かでも・雨でも", "[静]{しず}かじゃなくても・雨でなくても"]
             ]
           },
           "**Hypothetical or factual.** ～ても covers both: [明日]{あした}雨が[降]{ふ}っても (if it rains tomorrow) and [薬]{くすり}を飲んでも[治]{なお}らなかった (even though I took medicine, I didn’t get better). The end of the sentence tells you which.",
@@ -5177,7 +5177,7 @@ ICA.addUnit({
             ]
           },
           "**～に[比]{くら}べて and ～より.** Both compare. ～より is the everyday “than” and can come right before the adjective; ～に[比]{くら}べて frames the comparison and is a little more formal, common with words of change ([増]{ふ}えた, [減]{へ}った). ～と[比]{くら}べて means the same; verbs take の first (行くのに[比]{くら}べて).",
-          "**Nothing is as … as.** B ほど (くらい) ～ものはない / ～人はいない: 家族ほど大切なものはない.",
+          "**Nothing is as … as.** B ほど (くらい) ～ものはない or ～人はいない: 家族ほど大切なものはない.",
           "**くらい for the minimum** marks something small or easy: 自分の[部屋]{へや}くらい自分で[掃除]{そうじ}しなさい; 少しくらい[遅]{おく}れても[大丈夫]{だいじょうぶ}. It can sound dismissive, so it fits advice and complaints.",
           "**くらい or ぐらい?** Both are correct and mean the same in these uses."
         ],
@@ -5231,7 +5231,7 @@ ICA.addUnit({
               ["verb (plain)", "行くわけではない・行ったわけではない"],
               ["い-adjective", "高いわけではない"],
               ["な-adjective + な", "[嫌]{きら}いなわけではない"],
-              ["noun / any plain form + という", "[専門家]{せんもんか}というわけではない・高いからいいというわけではない"]
+              ["noun or any plain form + という", "[専門家]{せんもんか}というわけではない・高いからいいというわけではない"]
             ]
           },
           "**Two jobs.** ～わけではない can deny an **inference** (お金があれば[幸]{しあわ}せになれるわけではない: money doesn’t automatically bring happiness) or give a **partial denial** ([全部]{ぜんぶ}～わけではない, いつも～わけではない). Words such as 特に, 別に, [必]{かなら}ずしも and だからといって often come with it.",
@@ -5332,7 +5332,7 @@ ICA.addUnit({
           "Keigo is not only for formal speeches. You hear it every day in stores (いらっしゃいませ, 少々お待ちください), on the phone (はい、〇〇でございます), at work and in announcements (まもなく電車が[参]{まい}ります).",
           "The rule from Unit 7 still holds: **respectful** forms ([尊敬語]{そんけいご}) for what others do, **humble** forms ([謙譲語]{けんじょうご}) for what you and your side do.",
           "Useful new forms: お見えになる and お[越]{こ}しになる (they come), お目にかかる (I meet you), [差]{さ}し上げる (I give), お待ちです (they are waiting).",
-          "For requests, there is a ladder: 待って → 待ってください → 待っていただけますか → お待ちいただけないでしょうか. Each step adds respect and distance.",
+          "For requests, there is a ladder. From the bottom up: 待って, 待ってください, 待っていただけますか, お待ちいただけないでしょうか. Each step adds respect and distance.",
           "Start by recognizing these forms and learning a few set phrases well. Everyone, including Japanese speakers in their first job, takes years to feel at home in keigo."
         ],
         builder:[
@@ -5357,7 +5357,7 @@ ICA.addUnit({
           "**Accepted doubles.** お見えになる (お～になる on 見える) is technically double keigo but accepted by custom, as is お[召]{め}し上がりになる. おっしゃられる and お帰りになられる are not; see {{keigo-mistakes}}.",
           "**Potential forms.** ご～できる is the potential of humble ご～する, so 「ご[利用]{りよう}できます」 for customers is a common slip. The guidelines’ fix is ご[利用]{りよう}になれます; ご[利用]{りよう}いただけます is also widely used.",
           "**[参]{まい}る for trains.** 電車が[参]{まい}ります uses [参]{まい}る as [丁重語]{ていちょうご} ([謙譲語]{けんじょうご}Ⅱ): polite to the listeners, raising no one. That is why it can describe a train.",
-          "**～させていただく** has spread widely and is often felt to be overused. The guidelines treat it as fitting when you act with the other person’s permission and benefit from it; e1u8 covers this in {{keigo-mistakes}}.",
+          "**～させていただく** has spread widely and is often felt to be overused. The guidelines treat it as fitting when you act with the other person’s permission and benefit from it; the Academic Japanese track covers this in {{keigo-mistakes}}.",
           "**Manual keigo.** The set phrases taught in store and call-center manuals (マニュアル[敬語]{けいご}), such as 「～になります」 for 「～でございます」, are widely discussed and often criticized in Japan. Learners can rely on the standard forms and simply recognize the others."
         ]
       },
@@ -5513,20 +5513,20 @@ ICA.addUnit({
           {
             table:[
               ["Pattern", "Form", "Example"],
-              ["～まま", "た-form / ない-form / い-adj / な-adj + な / N + の", "[靴]{くつ}をはいたまま"],
+              ["～まま", "た-form, ない-form, い-adjective, な-adjective + な, or noun + の", "[靴]{くつ}をはいたまま"],
               ["～っぱなし", "ます stem + っぱなし", "開けっぱなし"],
               ["～ずに", "ない → ずに (する → せずに, [来]{く}る → [来]{こ}ずに)", "言わずに"],
-              ["～とおりに", "dictionary / た-form; N + の; N + どおり", "言われたとおりに"],
-              ["～ふりをする", "plain verb / N + の / な-adj + な / い-adj", "知らないふり"],
+              ["～とおりに", "dictionary form or た-form; noun + の; noun + どおり", "言われたとおりに"],
+              ["～ふりをする", "plain verb, noun + の, な-adjective + な, or い-adjective", "知らないふり"],
               ["～しかない", "dictionary form + しかない", "待つしかない"],
-              ["～に[違]{ちが}いない", "plain form; N and な-adj without だ", "学生に[違]{ちが}いない"]
+              ["～に[違]{ちが}いない", "plain form; nouns and な-adjectives without だ", "学生に[違]{ちが}いない"]
             ]
           },
           "**まま, ておく, てある.** [窓]{まど}を開けたまま[寝]{ね}た: the state carried on. [窓]{まど}を開けておく: on purpose, for later. [窓]{まど}が開けてある: someone did it, and you see the result.",
           "**まま and っぱなし.** まま is neutral and needs the た-form; っぱなし follows the ます stem and almost always complains. っぱなし also means “without a break”: 立ちっぱなし.",
-          "**ずに, ないで, なくて.** ずに = ないで (“without”, “instead of”), but only ないで makes requests (～ないでください). なくて gives a reason: 道が分からなくて[困]{こま}った.",
+          "**ずに, ないで, なくて.** ずに means the same as ないで (“without”, “instead of”), but only ないで makes requests (～ないでください). なくて gives a reason: 道が分からなくて[困]{こま}った.",
           "**しか and だけ.** しか needs a negative and suggests “not enough”; だけ is neutral and takes a positive verb.",
-          "**Certainty, roughly:** かもしれない < でしょう < はず < に[違]{ちが}いない < に[決]{き}まっている. はず reasons from facts or plans; に[違]{ちが}いない concludes from signs; に[決]{き}まっている insists."
+          "**Certainty, roughly, from least to most sure:** かもしれない, でしょう, はず, に[違]{ちが}いない, に[決]{き}まっている. はず reasons from facts or plans; に[違]{ちが}いない concludes from signs; に[決]{き}まっている insists."
         ],
         pro:[
           "**まま with the dictionary form.** In set phrases まま follows a dictionary or passive form: 言われるまま(に) (just as one is told, without question), 思うまま (as one pleases). For a state that carries on, use the た-form.",
@@ -5591,8 +5591,8 @@ ICA.addUnit({
           "**～て以来**: ever since. 日本に来て以来、[日記]{にっき}を書いている.",
           "**～から～にかけて**: from … through …, roughly. 今夜から[明日]{あした}の朝にかけて雨.",
           "**～を中心に**: mainly, centered on. [若]{わか}い人を中心に人気がある.",
-          "**～に[関]{かん}して / ～に[関]{かん}する**: about, in formal language. [防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}.",
-          "**～わりに / ～にしては**: for…, considering…. [値段]{ねだん}のわりにおいしい; [初]{はじ}めてにしては[上手]{じょうず}だ.",
+          "**～に[関]{かん}して and ～に[関]{かん}する**: about, in formal language. [防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}.",
+          "**～わりに and ～にしては**: for…, considering…. [値段]{ねだん}のわりにおいしい; [初]{はじ}めてにしては[上手]{じょうず}だ.",
           "**～ばかりか**: not only… but even. 電車ばかりか、バスまで止まった."
         ],
         builder:[
@@ -5600,14 +5600,14 @@ ICA.addUnit({
             table:[
               ["Pattern", "Form", "Watch out"],
               ["～たとたん(に)", "た-form", "not for your own choices or requests"],
-              ["～ついでに", "dictionary / た-form; N + の", "A is the main plan, B the extra"],
+              ["～ついでに", "dictionary form or た-form; noun + の", "A is the main plan, B the extra"],
               ["～て以来", "て-form; N + 以来", "a continuing state, not one next event"],
               ["～から～にかけて", "N から N にかけて", "rough span; exact times use まで"],
               ["～を中心に", "N を中心に(して); N を中心とした N", "other things are included too"],
               ["～に[関]{かん}して", "N に[関]{かん}して; N に[関]{かん}する N", "formal; before a noun, に[関]{かん}する"],
-              ["～わりに", "plain form; N + の; な-adj + な", "measures against an expected degree"],
-              ["～にしては", "N or plain verb + にしては", "not after adjectives"],
-              ["～ばかりか", "N or plain form; な-adj + な", "not with requests or plans"]
+              ["～わりに", "plain form; noun + の; な-adjective + な", "measures against an expected degree"],
+              ["～にしては", "noun or plain verb + にしては", "not after adjectives"],
+              ["～ばかりか", "noun or plain form; な-adjective + な", "not with requests or plans"]
             ]
           },
           "**とたん, たら, てすぐ.** ドアを開けたとたん、ねこが入ってきた (something moved at that instant); ドアを開けたら、ねこがいた (you found it there); 家に帰って、すぐシャワーを[浴]{あ}びた (your own quick action).",
@@ -5834,7 +5834,7 @@ ICA.addUnit({
     },
     {
       id:"ni-kanshite",
-      term:"～に[関]{かん}して / ～に[関]{かん}する (concerning)",
+      term:"～に[関]{かん}して and ～に[関]{かん}する (concerning)",
       def:"A formal “about”, used in notices, reports and business: この[件]{けん}に[関]{かん}して. Before a noun, に[関]{かん}する: [防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}.",
       codex:"time-range-focus-contrast"
     },
@@ -6020,9 +6020,9 @@ ICA.addUnit({
       id:"e3u10-q13",
       lesson:"e3u10-l2",
       level:3,
-      q:"Megumi-san wants her son Sōta home before dark. What does she say?",
+      q:"Megumi wants her son Sōta home before dark. What does she say?",
       options:[
-        {t:"[暗]{くら}くならないうちに帰ってきなさい。", ok:true, why:"～ないうちに means “before (it happens)”: while it hasn’t yet got dark."},
+        {t:"[暗]{くら}くならないうちに帰ってきなさい。", ok:true, why:"～ないうちに means “before (it happens)”: while it hasn’t yet gotten dark."},
         {t:"[暗]{くら}くなるうちに帰ってきなさい。", why:"A positive [暗]{くら}くなるうちに doesn’t mean “before it gets dark”. “Before” needs the negative, or [暗]{くら}くなる前に."},
         {t:"[暗]{くら}くなったうちに帰ってきなさい。", why:"うちに doesn’t follow the た-form, and “after dark” is the opposite of what she wants."},
         {t:"[暗]{くら}くなるたびに帰ってきなさい。", why:"たびに means “every time”, which doesn’t fit a single evening."}
@@ -6627,7 +6627,7 @@ ICA.addUnit({
       level:2,
       q:"「あの店はいつも人が[並]{なら}んでいる。おいしいに[違]{ちが}いない。」 How sure is the speaker, and why?",
       options:[
-        {t:"Very sure, from what they have seen", ok:true, why:"～に[違]{ちが}いない is a firm conclusion drawn from signs: the lines."},
+        {t:"Very sure, from what they have seen", ok:true, why:"～に[違]{ちが}いない is a firm conclusion drawn from signs: the line."},
         {t:"Not sure at all: it’s only a possibility", why:"That would be おいしいかもしれない. に[違]{ちが}いない is much surer."},
         {t:"Sure, because a friend told them", why:"Hearsay would be おいしいそうだ or おいしいらしい. Here the evidence is the line."},
         {

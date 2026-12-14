@@ -196,7 +196,7 @@ ICA.addUnit({
       {t:"`members.csv`", b:0, why:"A CSV is a table written as plain text, so any text editor can show it."},
       {t:"`report.py`", b:0, why:"Python programs are plain text, which is why you can type them in any editor."},
       {t:"`notes.txt`", b:0, why:"`.txt` files hold readable characters only."},
-      {t:"`holiday.jpg`", b:1, why:"A photo’s bytes describe colors of pixels. Only an image app can turn them into a picture."},
+      {t:"`vacation.jpg`", b:1, why:"A photo’s bytes describe colors of pixels. Only an image app can turn them into a picture."},
       {t:"`letter.docx`", b:1, why:"A Word document is a packed binary file. A text editor shows nonsense characters."},
       {t:"`song.mp3`", b:1, why:"Sound is stored as binary data that only a music app can play."}
      ]
@@ -555,7 +555,7 @@ ICA.addUnit({
    goals:[
     "Add lines to the end of a file with mode `\"a\"`, and refuse to overwrite with mode `\"x\"`",
     "Read a file one line at a time, and remove the hidden `\\n` with `.strip()`",
-    "Handle a missing file with `.exists()` or `try`/`except FileNotFoundError`, and create folders with `mkdir`",
+    "Handle a missing file with `.exists()`, or with `try` and `except FileNotFoundError`, and create folders with `mkdir`",
     "Recognize garbled text and explain how mismatched encodings cause it"
    ],
    learn:[
@@ -709,7 +709,7 @@ ICA.addUnit({
         "**“If I read with UTF-8, the text is always right.”** Not if the file was saved garbled earlier."
        ]
       },
-      {key:"`\"a\"` adds, `\"x\"` refuses to overwrite, `.strip()` cleans each line, and `.exists()` or `try`/`except` handles a missing file calmly."}
+      {key:"`\"a\"` adds, `\"x\"` refuses to overwrite, `.strip()` cleans each line, and `.exists()`, or `try` and `except`, handle a missing file calmly."}
      ]
     }
    ],
@@ -811,7 +811,7 @@ ICA.addUnit({
       how:[
        "Write a program that uses a loop and mode `\"a\"` to add three books you have read (or want to read) to `books.txt`, one per line.",
        "Read the file back line by line. Print each line with `line.strip()`, numbered from 1, like `1. The Hobbit`.",
-       "Add a check: if `books.txt` doesn’t exist when you start reading, print a friendly message instead (use `.exists()` or `try`/`except`). Test it by moving the writing part below the reading part.",
+       "Add a check: if `books.txt` doesn’t exist when you start reading, print a friendly message instead (use `.exists()`, or `try` and `except`). Test it by moving the writing part below the reading part.",
        "Finally, write the same book title with `encoding=\"utf-8\"` and read it with `encoding=\"cp1252\"`. Choose a title with an accent, such as `Cien años de soledad`."
       ],
       write:"What did the garbled title look like?"
@@ -941,7 +941,7 @@ ICA.addUnit({
       },
       "`total += x` is short for `total = total + x` (Unit 8). Forget the conversion, and Python stops you. In the Lab the error is `TypeError: can't multiply sequence by non-int of type 'str'`. A “sequence” here is a string. Python can multiply a string only by a whole number, which is how `\"3\" * 2` became `\"33\"` in the warm-up. Two strings can’t be multiplied.",
       {h:"Your turn 3"},
-      "Under the setup, type the total part of `takings.py` and run it. Expected: `Takings: 52.50`. Then remove `int(` and `float(` and their closing brackets, so the line is `total += row[\"qty\"] * row[\"price\"]`, and run it to see the `TypeError` for yourself. Put the conversions back.",
+      "Under the setup, type the total part of `takings.py` and run it. Expected: `Takings: 52.50`. Then remove `int(` and `float(` and their closing parentheses, so the line is `total += row[\"qty\"] * row[\"price\"]`, and run it to see the `TypeError` for yourself. Put the conversions back.",
       {h:"Only some rows"},
       "An `if` inside the loop uses only the rows you care about:",
       {
@@ -1093,7 +1093,7 @@ ICA.addUnit({
       "The first lines are the setup from Lesson 4 (**Try in Python Lab** brings in the whole program). The new part starts at `per_item = {}`. Follow the dictionary as the loop reads the four rows:",
       {
        table:[
-        ["Row", "name, money", "per_item afterwards"],
+        ["Row", "name, money", "per_item afterward"],
         ["1", "banana bread, 13.5", "`{'banana bread': 13.5}`"],
         ["2", "cookies, oat, 15.0", "`{'banana bread': 13.5, 'cookies, oat': 15.0}`"],
         ["3", "banana bread, 9.0", "banana bread is now 13.5 + 9.0 = **22.5**"],
@@ -1608,7 +1608,7 @@ ICA.addUnit({
       {
        list:[
         "`folder.mkdir(exist_ok=True)` makes the `photos` folder (Lesson 3).",
-        "`(folder / name).touch()` creates an empty file with that name, like the shell’s `touch` command in Unit 6. The brackets make Python join the path first and then call `.touch()` on it.",
+        "`(folder / name).touch()` creates an empty file with that name, like the shell’s `touch` command in Unit 6. The parentheses make Python join the path first and then call `.touch()` on it.",
         "`folder.glob(\"IMG_*\")` finds the paths in `photos` whose names match a **pattern**. `*` means “any characters, or none”, so `IMG_*` matches every name that starts with `IMG_`.",
         "`sorted()` puts them in name order."
        ]
@@ -1649,7 +1649,7 @@ ICA.addUnit({
        alt:"A flowchart. 1: back up the folder, a copy you could restore. 2: dry run, printing Would rename A to B. 3: a decision, is the plan right, checking files, names and clashes. If no, an arrow loops back to the dry run, labeled fix the rule. If yes, 4: real run, with DRY_RUN set to False or the --go option. 5: check the result. A second run changes nothing. A note says keep the backup until you’re sure everything is where it should be.",
        cap:"The safe loop: copy, rehearse, check, then act, then check again. Lesson 8 covers the backup."
       },
-      "When the plan is right, switch the dry run off. Add two lines at the very end, to list the folder afterwards:",
+      "When the plan is right, switch the dry run off. Add two lines at the very end, to list the folder afterward:",
       {code:"for p in sorted(folder.iterdir()):\n    print(p.name)", lang:"py", label:"Add at the end", pylab:"pl-hello"},
       {h:"Your turn 3"},
       "Change `DRY_RUN = True` to `DRY_RUN = False`, add the two lines above at the end, and run. Expected: three lines starting `Renamed`, then `3 files matched`, then the folder’s contents:",
@@ -2070,7 +2070,7 @@ ICA.addUnit({
         "`import sys` loads the `sys` module (“system”). Its list `sys.argv` holds the words typed after `python3` when the script was started. `\"--go\" not in sys.argv` is `True` unless you typed `--go`, so the script is a dry run unless you ask for a real run.",
         "`kinds` is a dictionary from extensions to folder names. Inside `{ }`, line breaks don’t matter, so it can be spread over three lines.",
         "`downloads.iterdir()` lists everything in the folder, files and subfolders. `sorted()` puts it in name order.",
-        "`if not item.is_file(): continue`: `is_file()` is `True` for files and `False` for folders. `continue` skips straight to the next item in the loop (Unit 8). So subfolders are skipped.",
+        "`if not item.is_file(): continue`: `is_file()` is `True` for files and `False` for folders. `continue` skips the rest of this round and goes straight to the next item. (Compare `break` from Unit 8, which leaves the loop completely.) So subfolders are skipped.",
         "`kinds.get(item.suffix.lower())` gives the folder name, or `None` if the extension isn’t in the dictionary. `if folder is None:` checks for exactly that value, and the second `continue` skips unknown files.",
         "`target = downloads / folder / item.name` is the path the file would move to, for example `practice-downloads/Pictures/cat.PNG`.",
         "The `if`, `elif` and `else` work as in the renamer. In the real run, `target.parent.mkdir(exist_ok=True)` makes the subfolder (`target.parent` is `practice-downloads/Pictures`), and `item.rename(target)` moves the file. Moving is renaming into another folder."
@@ -2515,7 +2515,7 @@ ICA.addUnit({
       t:"Break it, then find it",
       how:[
        "Take a program you wrote in this unit, such as the CSV total from Lesson 4 or the summary from Lesson 5.",
-       "Put one logic error in it on purpose (for example `=` instead of `+=`, or the wrong column name in an `if`), then put it aside for an hour.",
+       "Put one logic error in it on purpose (for example `=` instead of `+=`, or the wrong column name in an `if`), then put it aside for a while.",
        "Come back, run it, and find the bug only with `print(f\"{x=}\")` lines and `repr()`. Explain each line out loud as you go.",
        "Write down the three things you printed and what each one showed."
       ],
@@ -3107,7 +3107,7 @@ ICA.addUnit({
       {
        list:[
         "**Check it’s the same problem**: same error type, similar code. A different cause can produce a similar message.",
-        "**Check the date and version.** Answers written for Python 2 (gone since 2020) give themselves away with `print \"hello\"` without brackets or `raw_input()`. Newer answers lower down a page are sometimes better than the top one.",
+        "**Check the date and version.** Answers written for Python 2 (gone since 2020) give themselves away with `print \"hello\"` without parentheses or `raw_input()`. Newer answers lower down a page are sometimes better than the top one.",
         "**Understand before pasting.** If you can’t explain what a line does, you can’t tell whether it’s safe. Never run commands you don’t understand, especially ones that delete, install or need administrator rights."
        ]
       }
@@ -3278,10 +3278,10 @@ ICA.addUnit({
       {
        t:"The answer was written for Python 2",
        ok:true,
-       why:"Right. He should look for a newer answer or adapt it to Python 3. `print` without brackets is Python 2 syntax. In Python 3 it’s a function: `print(\"Total:\", total)`. Check the date and version of answers you find."
+       why:"Right. He should look for a newer answer or adapt it to Python 3. `print` without parentheses is Python 2 syntax. In Python 3 it’s a function: `print(\"Total:\", total)`. Check the date and version of answers you find."
       },
       {t:"His Python is broken and needs reinstalling", why:"Python 3 is working correctly: it’s rejecting Python 2 syntax."},
-      {t:"He needs to add a semicolon at the end", why:"Python doesn’t need semicolons. The missing brackets are the problem."},
+      {t:"He needs to add a semicolon at the end", why:"Python doesn’t need semicolons. The missing parentheses are the problem."},
       {t:"The search engine gave him the wrong language", why:"It’s Python, but Python 2, an older version that ended in 2020."}
      ]
     },
@@ -3439,7 +3439,7 @@ ICA.addUnit({
       how:[
        "Take a bug from this unit (or make one: forget `int()` in the CSV total).",
        "Shrink it until it’s under ten lines, runs on its own, and still shows the error. Replace the file with a list of lines if you can.",
-       "Write the question with all five parts: goal, code as text, expected vs got (full traceback), what you tried, versions. Check it contains no secrets or real personal data.",
+       "Write the question with all five parts: your goal, the code as text, what you expected and what you got (with the full traceback), what you tried, versions. Check it contains no secrets or real personal data.",
        "Optional: give the same question to an AI assistant, ask for an explanation rather than a fix, and check its answer against the docs."
       ],
       write:"Paste your question. Did shrinking it reveal the cause?"
@@ -3874,7 +3874,7 @@ ICA.addUnit({
         "**Back up** the folder before a real run.",
         "**Dry run first**: print what the script would do, read it, and fix the rule until it’s right.",
         "**Make the real run deliberate**: a switch at the top (`DRY_RUN = True`) or an option you must type (`--go`).",
-        "**Check afterwards**, and run it again: a well-made script then does nothing."
+        "**Check afterward**, and run it again: a well-made script then does nothing."
        ]
       },
       "That last idea, “a second run does no harm”, is called being **idempotent**. A script that only renames files starting with `IMG_` has it; one that adds “OLD-” to every name does not.",
@@ -3953,7 +3953,7 @@ ICA.addUnit({
       "**Notes and hints.** Recent versions add suggestions such as “Did you mean: 'total'?” to NameError and AttributeError messages, and `add_note()` lets code attach extra context.",
       "**Printing tracebacks yourself.** `traceback.print_exc()` inside an `except` block prints the current traceback without stopping the program; `logging.exception()` writes it to a log.",
       "**Long recursion.** `RecursionError: maximum recursion depth exceeded` comes with a traceback in which the same frame repeats; Python collapses repeats into a line such as “[Previous line repeated 996 more times]”.",
-      "**Handled errors.** `try`/`except` blocks catch exceptions so a program can carry on; a bare `except:` that hides every error makes bugs much harder to find, because the traceback never appears. Catch the specific exception you expect, such as `FileNotFoundError`.",
+      "**Handled errors.** `try` and `except` blocks catch exceptions so a program can carry on; a bare `except:` that hides every error makes bugs much harder to find, because the traceback never appears. Catch the specific exception you expect, such as `FileNotFoundError`.",
       "**Version differences.** Wording of messages changes between versions, so search for the stable part (the exception type and the main phrase), and compare with your own version’s output."
      ]
     },
@@ -4029,7 +4029,7 @@ ICA.addUnit({
       "And when you’re going round in circles, take a break. Resting is a recognized debugging step, and so is undoing your recent changes back to a version that worked."
      ],
      builder:[
-      "**Judging answers.** Check the problem really matches, check the date and Python version (Python 2 code has `print \"x\"` without brackets), and understand code before running it.",
+      "**Judging answers.** Check the problem really matches, check the date and Python version (Python 2 code has `print \"x\"` without parentheses), and understand code before running it.",
       "**Documentation.** docs.python.org has the Tutorial, the Standard Library reference and a Glossary; set the version menu to yours. Read a function’s signature (parameters with `=` have defaults), its description and any “Changed in version” notes. In the `>>>` prompt, `help(name)` shows the signature and the short description written inside the code (its docstring), which is often briefer than the website, and `dir(obj)` lists what an object offers.",
       "**Minimal reproducible example.** The smallest complete code that still shows the problem, runnable by anyone: replace files with a short list of lines, remove unrelated code, and keep checking the problem remains. Building one often reveals the cause.",
       "**A good question** has five parts: the goal in one sentence, code as text that runs, expected versus actual result with the full traceback, what you’ve tried, and your Python version and operating system. Remove secrets and personal data first. Automate the Boring Stuff’s introduction adds: explain what you’re trying to do as well as what you did.",
@@ -4100,7 +4100,7 @@ ICA.addUnit({
    {
     id:"with-statement",
     term:"with statement",
-    def:"Python’s `with … as …:` block, which sets something up and reliably cleans up afterwards; with open() it closes the file, even after an error.",
+    def:"Python’s `with … as …:` block, which sets something up and reliably cleans up afterward; with open() it closes the file, even after an error.",
     codex:"py-files"
    },
    {
@@ -4200,7 +4200,7 @@ ICA.addUnit({
     id:"t2u9-q01",
     lesson:"t2u9-l1",
     level:1,
-    q:"`scores.txt` already holds 20 lines. Amara’s program opens it with mode `\"w\"` and writes one line. How many lines does the file hold afterwards?",
+    q:"`scores.txt` already holds 20 lines. Amara’s program opens it with mode `\"w\"` and writes one line. How many lines does the file hold afterward?",
     options:[
      {t:"1", ok:true, why:"Write mode empties the file the moment it opens it, so only the new line is left."},
      {t:"21", why:"That would be adding to the end, which is mode `\"a\"` (Lesson 3)."},
@@ -4711,7 +4711,7 @@ ICA.addUnit({
      {
       t:"The answer is for Python 2",
       ok:true,
-      why:"In Python 3 the function is `input()`. `raw_input` and `print` without brackets are signs of Python 2 code. Check the date and version of answers."
+      why:"In Python 3 the function is `input()`. `raw_input` and `print` without parentheses are signs of Python 2 code. Check the date and version of answers."
      },
      {
       t:"She needs to install a raw_input package",
@@ -4779,7 +4779,7 @@ ICA.addUnit({
     q:"Which detail is most useful to include when asking for help with a bug?",
     options:[
      {
-      t:"The full error, plus expected vs actual",
+      t:"The full error, and what you expected",
       ok:true,
       why:"Say what you expected to happen and what actually happened: that shows helpers the gap, and the full traceback shows where."
      },
@@ -5292,7 +5292,7 @@ ICA.addUnit({
      {t:"Skip lines that are empty after `.strip()`", ok:true, why:"`if not line.strip(): continue` ignores blank lines and keeps every real number."},
      {t:"Change `int(line)` to `float(line)`", why:"`float(\"\\n\")` fails the same way: an empty line isn’t a number of any kind."},
      {t:"Delete the last line of the file by hand", why:"That fixes this file only. The next file with a blank line breaks the program again."},
-     {t:"Wrap the whole program in `try`/`except` and ignore every error", why:"That would hide real problems too, such as a word in the quantity column."}
+     {t:"Wrap the whole program in `try` and `except` and ignore every error", why:"That would hide real problems too, such as a word in the quantity column."}
     ]
    },
    {

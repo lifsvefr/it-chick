@@ -1058,7 +1058,7 @@ ICA.addUnit({
     {h:"Worked example: Amara’s video update", body:[
       "Amara leads a small team in two time zones. Every Monday she records a 60-second video update instead of holding a meeting. Here are her keywords for this week, and what she said.",
       {ex:"Keywords: launch moved → May 12 · why: supplier delay · what changes for you · one ask: test new form by Thu", label:"Amara’s keywords"},
-      {ex:"“Hi, team, it’s Monday, and here’s the one big change this week: the launch moves from the 5th to the 12th of May. Our supplier is a week late with the boxes. For most of you, that means a little more time. For Felipe and Grace, it means the training moves too: I’ll send new dates today. And one ask for everyone: please test the new order form by Thursday. The link is in the message under this video. Thanks, and have a good week.”", label:"Amara’s video (about 40 seconds)"},
+      {ex:"“Hi, team, it’s Monday, and here’s the one big change this week: the launch moves from May 5 to May 12. Our supplier is a week late with the boxes. For most of you, that means a little more time. For Felipe and Grace, it means the training moves too: I’ll send new dates today. And one ask for everyone: please test the new order form by Thursday. The link is in the message under this video. Thanks, and have a good week.”", label:"Amara’s video (about 40 seconds)"},
       "Four keywords were enough for a natural, 40-second message. The key detail (the new date) comes in the first sentence, and the link is in text, where people can click it."
     ]},
     {h:"Your turn 2: plan a video", body:[
@@ -1126,7 +1126,7 @@ ICA.addUnit({
       {t:"Record it on video instead", why:"Video makes it harder to take back, not easier."}]},
     {id:"a1u13-l8-x8", after:7, type:"spot", q:"Tap the parts of Amara’s video that a viewer needs to act on.", ask:"needs to act on", parts:[
       {t:"“Hi, team, it’s Monday.", flag:false, why:"This is a greeting."},
-      " ",{t:"The launch moves to the 12th of May.", flag:true, why:"This is the new date, and everyone must plan around it."},
+      " ",{t:"The launch moves to May 12.", flag:true, why:"This is the new date, and everyone must plan around it."},
       " ",{t:"Our supplier is a week late.", flag:false, why:"This is the reason. It is useful, but it is not an action."},
       " ",{t:"Please test the new order form by Thursday.", flag:true, why:"This is the ask, with a deadline."},
       " ",{t:"Have a good week.”", flag:false, why:"This is a friendly ending."}]}

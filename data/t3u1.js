@@ -60,7 +60,7 @@ ICA.addUnit({
       {list:[
         "“30% of users prefer the new design.” 30% of all users, or of the 50 people who answered a pop-up survey?",
         "“Sales up 200%!” Up from what? From 1 sale to 3 sales is up 200%.",
-        "“Only 12% of the budget goes on staff.” Which budget, and for which year?"
+        "“Only 12% of the budget is spent on staff.” Which budget, and for which year?"
       ]},
       {tip:"When you can, find the count behind a percentage and write both: “40% (8 of 20 people)”. This is a good habit in your own reports too."},
       {h:"Your turn 2"},
@@ -163,7 +163,7 @@ ICA.addUnit({
        "Check: the shares add up to 100%. For example, 56 hours of sleep is 56 ÷ 168 = 0.333, so 33.3%."
      ]}, write:"Your biggest share, as a count and a percentage: “Sleep: 56 of 168 hours (33%)”"},
      {t:"Find a percentage in the news (optional)", how:[
-       "Find one news story, report or advert that uses a percentage.",
+       "Find one news story, report or ad that uses a percentage.",
        "Write down: percent of what (the denominator)? Is a change given in points or in percent? Are the counts given?",
        "If the counts aren’t given, look for them in the original source, or write what you would need to know."
      ], write:"The claim, its denominator, and what was missing"}
@@ -275,7 +275,7 @@ ICA.addUnit({
        "Check: B2 220, B3 198, B4 207.9. In B6 type `=B4/B1-1` and show it as a percentage: 3.95%. That is the total change, and it isn’t 10 − 10 + 5 = 5%."
      ]}, write:"Your three results and the total change"},
      {t:"Check a sale price (optional)", how:[
-       "Find a price with a percent off, in a store, an advert or an app.",
+       "Find a price with a percent off, in a store, an ad or an app.",
        "Work out the sale price with a multiplier and check it against the one shown.",
        "Then start from the sale price and divide by the multiplier. Do you get back the original price?"
      ], write:"The price, the discount, your two calculations"}
@@ -507,7 +507,7 @@ ICA.addUnit({
       {t:"With the habit, 3 in 10,000 a year", why:"That adds one rather than multiplying by three. Three times 2 in 10,000 is 6 in 10,000."},
       {t:"Three in every ten people with the habit get the condition", why:"“Three times as likely” multiplies the existing risk (2 in 10,000). It doesn’t turn into 3 in 10."}
     ]},
-    {id:"t3u1-l2-x6", after:5, type:"mcq", q:"An advert for a supplement says: “Reduces the risk of a cold by 50%! Side effects in only 2% of users.” What is the main problem with comparing these two figures?", options:[
+    {id:"t3u1-l2-x6", after:5, type:"mcq", q:"An ad for a supplement says: “Reduces the risk of a cold by 50%! Side effects in only 2% of users.” What is the main problem with comparing these two figures?", options:[
       {t:"The benefit is relative but the harm is absolute", ok:true, why:"Right. They can’t be compared until both are in the same form. Say 4 in 100 people would get a cold in the period, and the supplement makes it 2 in 100. The benefit is 2 in 100, the same as the 2 in 100 who get side effects. Put both as natural frequencies before you weigh them."},
       {t:"There is no problem: 50% is much bigger than 2%", why:"That compares a relative change with an absolute risk. The 50% might mean only a small number of colds prevented."},
       {t:"The side-effect figure must be wrong, because side effects can’t be a percentage", why:"Side effects can be described as a percentage of users. The problem is the mismatch in framing, not the use of percentages."},
@@ -618,7 +618,7 @@ ICA.addUnit({
       ["Which shoe size should a store stock most of?","The mode","The most common size is the one most customers need."],
       ["Do the students’ scores vary a lot?","The range (highest minus lowest)","The range describes spread, which no average shows."]
     ]},
-    {id:"t3u1-l3-x7", after:3, type:"explain", q:"A council reports that the average (mean) household income in its town is 52,000, but most households a resident knows earn well below that. Explain how both can be true, and which figure you would ask for.", prompt:"Incomes are…", model:"Incomes are skewed: most households earn modest amounts and a few earn very large ones. Those few big values drag the mean upwards, while the median, the income of the middle household, barely moves. So the mean can be above what most households earn, and most can earn “less than the average” without any contradiction. For a question about a typical household, I’d ask for the median, and ideally for both figures and the spread.", points:["Says income data are skewed (a long tail of high values)", "Explains that a few large values pull the mean up", "Says the median is the middle value and barely moves", "Recommends the median for a “typical household” question"]},
+    {id:"t3u1-l3-x7", after:3, type:"explain", q:"A town council reports that the average (mean) household income in its town is 52,000, but most households a resident knows earn well below that. Explain how both can be true, and which figure you would ask for.", prompt:"Incomes are…", model:"Incomes are skewed: most households earn modest amounts and a few earn very large ones. Those few big values drag the mean upwards, while the median, the income of the middle household, barely moves. So the mean can be above what most households earn, and most can earn “less than the average” without any contradiction. For a question about a typical household, I’d ask for the median, and ideally for both figures and the spread.", points:["Says income data are skewed (a long tail of high values)", "Explains that a few large values pull the mean up", "Says the median is the middle value and barely moves", "Recommends the median for a “typical household” question"]},
    ],
    apply:{intro:"See the difference between averages in data of your own.", tasks:[
      {t:"Mean and median of your own numbers", app:{all:[
@@ -938,7 +938,7 @@ ICA.addUnit({
       {table:[["Name · power of ten · spreadsheet","Written out"],["Thousand · 10³ · `1E+03`","1,000"],["Million · 10⁶ · `1E+06`","1,000,000"],["Billion · 10⁹ · `1E+09`","1,000,000,000"],["Trillion · 10¹² · `1E+12`","1,000,000,000,000"]]},
       "Each step of 10 is one [[order-of-magnitude|order of magnitude]]. A million and a billion are three orders of magnitude apart. Getting the order of magnitude right matters more than any decimal place.",
       "Scientists write big numbers in [[scientific-notation|scientific notation]]: a number times a power of ten. 3,200,000,000 is 3.2 × 10⁹, “3.2 billion”. A spreadsheet writes the same number as `3.2E+09`: the **E+09** means “× 10⁹”. You see this when a cell is formatted as scientific, or when a number is too long for its cell.",
-      {warn:"Words for big numbers differ between languages. In English a **billion** means a thousand million (10⁹). But Spanish *billón*, German *Billion* and French *billion* mean a **million million** (10¹²). Their word for 10⁹ is *mil millones* (Spanish) or *Milliarde* / *milliard* (German, French). Translate one wrongly and a figure becomes a thousand times too big."},
+      {warn:"Words for big numbers differ between languages. In English a **billion** means a thousand million (10⁹). But Spanish *billón*, German *Billion* and French *billion* mean a **million million** (10¹²). Their word for 10⁹ is *mil millones* (Spanish), *Milliarde* (German) or *milliard* (French). Translate one wrongly and a figure becomes a thousand times too big."},
       {h:"Your turn 1"},
       "Write each number in words and with all its zeros. Then compare with the answers on the next card.",
       {ex:"a) 4.5E+06\nb) 7E+09\nc) 2.5 × 10¹²\nd) Write 60 million in the spreadsheet’s E form.", label:"Your turn 1", mono:true}
@@ -950,7 +950,7 @@ ICA.addUnit({
       "A figure in millions or billions means little on its own. Three quick divisions help.",
       {list:["**Per person**: divide by the population.","**Per day or per year**: divide by the time period.","**As a share of a total**: divide by the whole budget, market or population."]},
       {ex:"A country of 25 million people spends 500 million a year on a program.\nTotal government spending is 100 billion.\n\nPer person:   500,000,000 ÷ 25,000,000 = 20 a year\nPer day:      20 ÷ 365 ≈ 0.05 per person\nShare:        500,000,000 ÷ 100,000,000,000 = 0.005, so 0.5%\n\n“Half a billion” sounds huge. “20 each a year, half a percent of the budget” lets readers judge it.", label:"Worked example: a big number made human-sized (invented figures)", mono:true},
-      "One real anchor helps: the United Nations marked the world’s population passing **8 billion** on 15 November 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
+      "One real anchor helps: the United Nations marked the world’s population passing **8 billion** on November 15, 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
       {tip:"Do a quick check on any big figure: does it mean something impossible per person? A claim that “each resident drinks 2,000 liters of water a day” fails at once."},
       {h:"Your turn 2"},
       "In a blank spreadsheet, type `Program cost` in A1 and 750000000 in B1. Type `Population` in A2 and 30000000 in B2. Type `Total budget` in A3 and 150000000000 in B3. Count the zeros carefully: 7, 7 and 10.",
@@ -1046,7 +1046,7 @@ ICA.addUnit({
     {h:"Compared with what?", body:[
       "Every change has a starting point, and the starting point is a choice. “Down 20% since last year” can be true and still mislead if last year was unusual. Choosing only the data or the dates that support a point is called [[cherry-picking]].",
       {table:[["Year (invented)","Bike thefts"],["2019","400"],["2020","380"],["2021","450"],["2022","500"],["2023","400"]]},
-      "A council says “bike thefts down 20%”. From 2022 to 2023 that is true: (400 − 500) ÷ 500 = −0.2. But 2022 was the highest year. Compared with 2019, thefts are exactly the same. Compared with 2020, they are up about 5%.",
+      "A city council says “bike thefts down 20%”. From 2022 to 2023 that is true: (400 − 500) ÷ 500 = −0.2. But 2022 was the highest year. Compared with 2019, thefts are exactly the same. Compared with 2020, they are up about 5%.",
       "Other “compared with what?” questions: compared with a similar place? With a group that didn’t get the treatment? With the size of the population, now and then?",
       {h:"Your turn 2"},
       "In a blank spreadsheet, type `Year` and `Thefts` in A1:B1 and the five rows from the table in A2:B6.",
@@ -1059,7 +1059,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 280"><rect class="d-panel" x="70" y="10" width="200" height="46" rx="8" stroke-width="2"/><text x="170" y="31" text-anchor="middle">100 planes fly out</text><text class="s" x="170" y="48" text-anchor="middle">(invented numbers)</text><path class="d-ink" d="M130 56 L90 96 M210 56 L250 96" fill="none" stroke-width="2"/><rect class="d-sage" x="10" y="96" width="155" height="76" rx="8" stroke-width="2"/><text x="87" y="118" text-anchor="middle">70 return</text><text class="s" x="87" y="138" text-anchor="middle">you can inspect</text><text class="s" x="87" y="155" text-anchor="middle">their damage</text><rect class="d-rose" x="175" y="96" width="155" height="76" rx="8" stroke-width="2" stroke-dasharray="6 4"/><text x="252" y="118" text-anchor="middle">30 lost</text><text class="s" x="252" y="138" text-anchor="middle">their damage is</text><text class="s" x="252" y="155" text-anchor="middle">never seen</text><rect class="d-gold" x="10" y="194" width="320" height="76" rx="8" stroke-width="2"/><text x="170" y="216" text-anchor="middle">Holes on returning planes show</text><text x="170" y="236" text-anchor="middle">where a plane can be hit and survive.</text><text class="s" x="170" y="257" text-anchor="middle">Few holes in a spot may mean hits there were fatal.</text></svg>', alt:"100 planes fly out. 70 return and can be inspected; 30 are lost and their damage is never seen. The holes on returning planes show where a plane can be hit and survive; few holes in a spot may mean hits there were fatal.", cap:"Only the survivors are in the data (invented numbers)."},
       "The classic story comes from the Second World War. The statistician Abraham Wald worked with the Statistical Research Group at Columbia University. He developed methods to estimate how easily aircraft could be brought down, using the damage on planes that came back. The popular retelling simplifies his mathematics, but the idea is real. Damage on survivors shows where planes **can** be hit and still return. The missing planes hold the answer to where they **can’t**.",
       {list:[
-        "**Success stories.** Study successful founders who left university, and you ignore the many who left and whose businesses failed.",
+        "**Success stories.** Study successful founders who dropped out of college, and you ignore the many who dropped out and whose businesses failed.",
         "**“They built things better back then.”** The old buildings and objects we see today are the ones strong enough to last. The poorly made ones are long gone.",
         "**Investment funds.** Funds that do badly are often closed or merged. Averaging only the funds still open makes the industry look better than investors really did.",
         "**Reviews and testimonials.** People who quit a course or a diet rarely write about it."
@@ -1092,10 +1092,10 @@ ICA.addUnit({
       ["“Record box-office takings for this year’s top movie”","Is that adjusted for inflation?","Box-office totals are usually nominal. With rising prices, nominal records are broken easily."],
       ["“Jobs up 40,000 last month”","Is that bigger than the uncertainty, and will it be revised?","Monthly survey estimates have wide intervals and are revised as more data arrive."],
       ["“Every graduate we surveyed says the course changed their life”","Who dropped out or wasn’t asked?","Only satisfied survivors may have been surveyed."],
-      ["“The scheme will cost 300 million”","How much is that per person, and out of what total?","A big number needs a denominator: per person, per year, or as a share of the budget."]
+      ["“The plan will cost 300 million”","How much is that per person, and out of what total?","A big number needs a denominator: per person, per year, or as a share of the budget."]
     ]},
     {id:"t3u1-l5-x5", after:4, type:"sort", q:"Which of these are likely to suffer from survivorship bias?", buckets:["Survivorship bias likely","Survivorship bias unlikely"], items:[
-      {t:"Studying the habits of companies still trading after 30 years to find the “secrets of success”", b:0, why:"Companies with the same habits that went bust aren’t in the sample, so you can’t tell whether the habits made any difference."},
+      {t:"Studying the habits of companies still in business after 30 years to find the “secrets of success”", b:0, why:"Companies with the same habits that went out of business aren’t in the sample, so you can’t tell whether the habits made any difference."},
       {t:"Judging a fitness program by the before-and-after photos of people who finished it", b:0, why:"People who dropped out, perhaps because it didn’t work for them, are missing."},
       {t:"Following up everyone who enrolled in a course, including those who left, to see how it went", b:1, why:"Including everyone who started, dropouts too, is exactly how to avoid survivorship bias."},
       {t:"Average past returns of the investment funds that are still open today", b:0, why:"Funds that did badly were often closed or merged and have dropped out of the list, so the average looks better than investors’ experience."},
@@ -1122,7 +1122,6 @@ ICA.addUnit({
   }
   ],
 
-  checkpoint:["t3u1-q02","t3u1-q06","t3u1-q11","t3u1-q15","t3u1-q20","t3u1-q24","t3u1-q29","t3u1-q32","t3u1-q34","t3u1-q38","t3u1-q41","t3u1-q44"],
   checkpoint:["t3u1-q02","t3u1-q06","t3u1-q11","t3u1-q15","t3u1-q20","t3u1-q24","t3u1-q29","t3u1-q32","t3u1-q34","t3u1-q38","t3u1-q41","t3u1-q44"],
   cpBank:[
    {id:"t3u1-cp01", lesson:"t3u1-l1", level:1, q:"The share of a choir’s members who are under 25 falls from 40% to 30%. A newsletter says it “fell 10%”. What is the clearest accurate description?", options:[
@@ -1222,7 +1221,7 @@ ICA.addUnit({
      starter:[
       "A **risk** is how many people in a group have something happen over a period: “20 in every 1,000 people over five years”.",
       "A **relative** change compares the new risk with the old one: “cuts the risk by 25%”, “twice as likely”. An **absolute** change is the plain difference in people: “5 fewer in every 1,000”.",
-      "Relative figures sound bigger and are common in headlines and adverts. But a 50% cut in a tiny risk is still a tiny difference: from 2 in 10,000 to 1 in 10,000 is one person in ten thousand.",
+      "Relative figures sound bigger and are common in headlines and ads. But a 50% cut in a tiny risk is still a tiny difference: from 2 in 10,000 to 1 in 10,000 is one person in ten thousand.",
       "To judge any claim about risk, you need the **starting risk** of people like you. Then you can turn it into counts: “Out of 1,000 people like me, about X would have this without it, and Y with it.”",
       {key:"Relative risk tells you how strong an effect is. Absolute risk tells you how much it matters."}
      ],
@@ -1320,10 +1319,10 @@ ICA.addUnit({
      builder:[
       "**Language.** In English, a billion means 10⁹ (a thousand million). In Spanish (*billón*), German (*Billion*) and French (*billion*) the same-looking word means 10¹²; 10⁹ is *mil millones*, *Milliarde* or *milliard*.",
       "**Per person, per day.** 500 million a year in a country of 25 million is 20 per person per year, about 0.05 per day; as a share of a 100 billion budget it is 0.5%. Dividing by time as well as people often makes a figure feel very different.",
-      "**Anchors.** The UN marked world population passing 8 billion on 15 November 2022. Your national statistics office publishes your country’s population; use it for per-person figures.",
+      "**Anchors.** The UN marked world population passing 8 billion on November 15, 2022. Your national statistics office publishes your country’s population; use it for per-person figures.",
       "**Real money.** A [[price-index|price index]] such as a consumer price index tracks the cost of a typical basket. To express an amount from year A in year B money: amount × index(B) ÷ index(A). In a spreadsheet: `=B2*C3/C2`. With an index of 100 in 2015 and 135 in 2025, 30,000 in 2015 is 40,500 in 2025 money.",
       "**Records.** Nominal records (box office, budgets, prices) are broken routinely under inflation. Ask for the real figure.",
-      "**Survivorship bias** examples: studying only companies still trading, investment funds still open, buildings still standing, testimonials from people who finished a program. The aircraft story from the Second World War (Abraham Wald’s work for the Statistical Research Group at Columbia University) is the classic, often simplified, illustration."
+      "**Survivorship bias** examples: studying only companies still in business, investment funds still open, buildings still standing, testimonials from people who finished a program. The aircraft story from the Second World War (Abraham Wald’s work for the Statistical Research Group at Columbia University) is the classic, often simplified, illustration."
      ],
      pro:[
       "**Which index?** Consumer price indexes measure household prices; a GDP deflator covers the whole economy; specialized indexes exist for housing, wages and construction. Use the one that matches the thing being adjusted, and state the base year.",
@@ -1686,7 +1685,7 @@ ICA.addUnit({
      {t:"The result is meaningless and can be ignored", why:"A positive does raise the chance he has it. It just doesn’t settle it."},
      {t:"There is only a 5% chance he has the condition, the test’s error rate", why:"5% is the error rate, not the chance he has it. You need the base rate to work that out."}
    ]},
-   {id:"t3u1-q33", lesson:"t3u1-l10", level:3, q:"A face-recognition camera wrongly matches a random innocent face to a wanted person’s photo 1 time in 10,000. It scans 500,000 faces at a festival. If a match were the only evidence, roughly how many innocent people would it match?", options:[
+   {id:"t3u1-q33", lesson:"t3u1-l10", level:3, q:"A face-recognition camera wrongly matches a random innocent face to a wanted person’s photo 1 time in 10,000. It scans 500,000 faces at a festival. Roughly how many innocent people would it wrongly match?", options:[
      {t:"About 50", ok:true, why:"500,000 ÷ 10,000 = 50. So a person it matches is one of about 50 innocent matches (plus the wanted person, if they were there), which is why a match alone proves nothing."},
      {t:"About 1", why:"That assumes the 1 in 10,000 applies to the whole case. It applies to each innocent person, and there are 500,000 of them."},
      {t:"None, because the chance is so small", why:"A small chance repeated across many people adds up."},
@@ -1772,7 +1771,7 @@ ICA.addUnit({
      {t:"People who refused to answer", why:"Refusals are a separate problem that the margin of error doesn’t include."},
      {t:"How much opinion will change before the vote", why:"The margin describes the poll at the time it was taken, not future changes."}
    ]},
-   {id:"t3u1-q62", lesson:"t3u1-l9", level:3, q:"A council says: “Litter fines up 50% since last year!” Over the last five years the fines were 200, 180, 120, 100 and 150. What is the fairest comment?", options:[
+   {id:"t3u1-q62", lesson:"t3u1-l9", level:3, q:"A city council says: “Litter fines up 50% since last year!” Over the last five years the fines were 200, 180, 120, 100 and 150. What is the fairest comment?", options:[
      {t:"It rose from the lowest year, and is still below the first year’s 200", ok:true, why:"From 100 to 150 is a 50% rise, but 150 is below the 200 of the first year. Comparing with the lowest year makes the rise look bigger."},
      {t:"The claim is false, because going from 100 to 150 is a rise of 50 fines, not of 50%", why:"(150 − 100) ÷ 100 = 0.5, so “up 50%” is correct arithmetic. The problem is the choice of starting year."},
      {t:"Fines are clearly rising fast", why:"One rise from an unusually low year doesn’t make a trend. Over five years, fines fell."},

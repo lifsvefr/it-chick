@@ -193,7 +193,7 @@ ICA.addUnit({
         {t:"“In the squint test I see the title, then the date band, then small text.”", b:0, why:"It shows about three levels, in a clear order."},
         {t:"“The photo, the price and the title are all equally loud.”", b:1, why:"Nothing leads."},
         {t:"“Every line is the same size and centered.”", b:1, why:"There is no focal point at all."},
-        {t:"“The title leads, and the empty space is in one big area at the top.”", b:0, why:"A clear focal point, and grouped space."},
+        {t:"“The title leads, and the empty space is in one big area at the top.”", b:0, why:"It has a clear focal point, and the empty space is grouped."},
         {t:"“Small decorations are spread over every gap.”", b:1, why:"Scattered elements give the eye nowhere to rest and nothing to follow."}]},
       {id:"d1u15-l1-x3", after:13, type:"match", q:"Match each thing you notice with the rubric part it belongs to.", pairs:[
         ["The date text shows 3.1 : 1 at 11 pt","Color and contrast","Normal text needs 4.5 : 1."],
@@ -269,7 +269,7 @@ ICA.addUnit({
         "Aim for at least one of each kind: P, I and S. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ex:"Swimming club schedule poster for the pool notice board (P), real, parents and children\nRepair Café sign-up flyer (P), concept, neighbors\nMy brother’s cleaning business: a simple mark and card (I), real, home owners\nInvented bookstore identity (I), concept, readers\nThe swimming club’s three posts for the new term (S), real, parents\nA library app screen for event sign-ups (S), concept, library users",
+        {ex:"Swimming club schedule poster for the pool bulletin board (P), real, parents and children\nRepair Café sign-up flyer (P), concept, neighbors\nMy brother’s cleaning business: a simple mark and card (I), real, homeowners\nInvented bookstore identity (I), concept, readers\nThe swimming club’s three posts for the new term (S), real, parents\nA library app screen for event sign-ups (S), concept, library users",
           label:"Model inventory"},
         "Check yours: does every item name an audience? An item without an audience isn’t a design project yet. It is only a thing to make."
       ]},
@@ -297,7 +297,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {table:[["Candidate","Result"],["Swimming club schedule poster","6 yes. Chosen: real audience, and I have all the times."],["Repair Café flyer","5 yes; range is weak, it is very like the poster."],["My brother’s cleaning mark and card","6 yes, if he agrees in writing to let me show it. Chosen."],["Invented bookstore","6 yes. Kept as a backup."],["Swimming club posts","6 yes. Chosen: they reuse the poster’s style."],["Library app screen","4 yes: I don’t have real event data yet."]]},
+        {table:[["Candidate","Result"],["Swimming club schedule poster","6 yes. Chosen: real audience, and I have all the times."],["Repair Café flyer","5 yes. The range is weak, because it is very like the poster."],["My brother’s cleaning mark and card","6 yes, if he agrees in writing to let me show it. Chosen."],["Invented bookstore","6 yes. Kept as a backup."],["Swimming club posts","6 yes. Chosen: they reuse the poster’s style."],["Library app screen","4 yes: I don’t have real event data yet."]]},
         "The privacy question changed one decision: the cleaning project needs the brother’s written OK before it goes in a public portfolio. A short message, such as “Is it OK if I show the logo and card in my portfolio?”, and his reply are enough."
       ]},
       {h:"If you have no real need: the unit’s briefs", body:[
@@ -343,7 +343,7 @@ ICA.addUnit({
         {t:"It should be left out, because only paid work counts", why:"Concept projects are a normal way to build a first portfolio."}]},
       {id:"d1u15-l2-x3", after:5, type:"sort", q:"Sort each idea: is it the right size for this unit, or too big?", buckets:["Right size","Too big"], items:[
         {t:"One A4 poster for a library event", b:0, why:"One finished poster fits project 1."},
-        {t:"A complete brand with 40 applications", b:1, why:"Months of work. Project 2 asks for one application."},
+        {t:"A complete brand with 40 applications", b:1, why:"That is months of work. Project 2 asks for one application."},
         {t:"A mark, a palette, type and a business card", b:0, why:"It is exactly the size of project 2."},
         {t:"Every screen of a banking app", b:1, why:"Project 3 asks for two screens that work together."},
         {t:"Three social posts in different formats", b:0, why:"It is the size of project 3."}]},
@@ -354,17 +354,17 @@ ICA.addUnit({
         ["“It shows my client’s staff phone list.”","Privacy","Private details can’t go in a public portfolio."],
         ["“I’d need software I can’t get.”","Tools","Choose what you can make with the lab or a free app."]]},
       {id:"d1u15-l2-x5", after:2, type:"mcq", q:"A local store owner says: “Design me a logo for free, and if I like it, I’ll pay you next time.” What is this called?", options:[
-        {t:"Spec work", ok:true, why:"Work done for free in the hope of being paid later. Unit 14 explained the risks."},
+        {t:"Spec work", ok:true, why:"It is work done for free in the hope of being paid later. Unit 14 explained the risks."},
         {t:"A concept project", why:"A concept project is for an invented or self-chosen brief, not unpaid work for a real business."},
         {t:"A design agreement", why:"A design agreement sets out scope and payment in writing before work starts."},
         {t:"Curation", why:"Curation means choosing what to show in a portfolio."}]},
       {id:"d1u15-l2-x6", after:9, type:"mcq", q:"Tomás wants to show his sister’s bakery logo. It is real work. What does the six-question test say he should do first?", options:[
-        {t:"Ask her in writing if he may show it", ok:true, why:"The privacy question: real client work needs the client’s agreement before it is public."},
+        {t:"Ask her in writing if he may show it", ok:true, why:"This is the privacy question: real client work needs the client’s agreement before it is public."},
         {t:"Nothing: family projects are always private", why:"Many family projects can be shown, with permission."},
         {t:"Change the logo so it looks like a concept", why:"That would be dishonest. Ask, or leave it out."},
         {t:"Show it right away, because a designer always owns the right to show the work", why:"Many agreements limit what a designer may show. Asking first is the safe, respectful step."}]},
       {id:"d1u15-l2-x7", after:12, type:"mcq", fig:'<svg viewBox="0 0 340 160"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="130" stroke-width="1.5"/><text x="83" y="44" text-anchor="middle" font-weight="bold">My projects</text><path class="d-ink" d="M18 60H60M18 72H50M18 84H56" stroke-width="2"/><path class="d-ink" d="M66 60H108M66 72H98M66 84H104" stroke-width="2"/><path class="d-ink" d="M114 60H148M114 72H140M114 84H146" stroke-width="2"/><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="130" stroke-width="1.5"/><text x="257" y="44" text-anchor="middle" font-weight="bold">My projects</text><path class="d-ink" d="M192 64H234M192 76H224" stroke-width="2"/><path class="d-ink" d="M250 90H296M250 102H280M250 114H290" stroke-width="2"/><path class="d-ink" d="M206 130H250M206 142H236" stroke-width="2"/></svg>', alt:"Two plan pages. A: a title, then three columns of lines that start at the same height and line up. B: a title, then three groups of lines placed at different heights and positions.", q:"Which project plan page is laid out more clearly?", options:[
-        {t:"A", ok:true, why:"Three columns, the same structure, starting on one line: easy to compare."},
+        {t:"A", ok:true, why:"It has three columns with the same structure, starting on one line, so they are easy to compare."},
         {t:"B", why:"The groups float at different places, so the eye can’t compare them."}]},
       {id:"d1u15-l2-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-gold" x="8" y="26" width="46" height="64" stroke-width="1.5"/><rect class="d-gold" x="60" y="26" width="46" height="64" stroke-width="1.5"/><rect class="d-gold" x="112" y="26" width="46" height="64" stroke-width="1.5"/><text class="s" x="83" y="112" text-anchor="middle">three posters</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-gold" x="182" y="26" width="46" height="64" stroke-width="1.5"/><circle class="d-sage" cx="257" cy="58" r="24" stroke-width="1.5"/><rect class="d-lup" x="290" y="26" width="42" height="64" rx="6" stroke-width="1.5"/><text class="s" x="257" y="112" text-anchor="middle">poster, mark, screen</text></svg>', alt:"Two sets of three thumbnails. A: three posters. B: a poster, a round mark and a phone screen.", q:"Which set of projects fits this capstone better?", options:[
         {t:"A", why:"Three posters show only one kind of skill."},
@@ -419,9 +419,9 @@ ICA.addUnit({
         "Notice two choices in the model. “No experience needed” moved up to group 2, because the brief’s real problem is people who think games are for experts. And “Every other Friday” went next to the date, so the date and the pattern are read together. Your order may differ. Check that you can explain each choice with the brief."
       ]},
       {h:"A quick look around", body:[
-        "Before you sketch, look at what is already out there. Unit 14 called this a [[comparative-audit|comparative audit]]. For a poster, ten minutes is enough:",
+        "Before you sketch, look at what is already out there. Unit 14 called this a [[comparative-audit|comparative audit]]. For a poster, a short look is enough:",
         {ol:[
-          "Look at three or four posters on a real notice board, or photos of event posters online.",
+          "Look at three or four posters on a real bulletin board, or photos of event posters online.",
           "For each one, note what you see first, and whether you would stop.",
           "Write one thing you want to do differently, and one thing you want to avoid."
         ]},
@@ -500,11 +500,11 @@ ICA.addUnit({
         {t:"A huge title with a color band; and a big drawing of game pieces", ok:true, why:"One gets attention with type, the other with a picture."},
         {t:"The same layout in blue, and in green", why:"Only the color changed; the idea is the same."},
         {t:"The same layout with the title at 60 pt, and at 64 pt", why:"A 4 pt change is a detail, not a direction."},
-        {t:"The same layout set twice, in two typefaces from the same type family", why:"Still one idea."}]},
+        {t:"The same layout set twice, in two typefaces from the same type family", why:"It is still one idea."}]},
       {id:"d1u15-l3-x5", after:8, type:"sort", q:"Sort these into “do early” and “do late” when you build a poster.", buckets:["Early","Late"], items:[
         {t:"Set the page size and margins", b:0, why:"Everything else goes on the page and grid."},
         {t:"Make the main message the biggest thing", b:0, why:"The focal point comes before the details."},
-        {t:"Adjust the space between two detail lines", b:1, why:"A small detail, easy to change at the end."},
+        {t:"Adjust the space between two detail lines", b:1, why:"It is a small detail, easy to change at the end."},
         {t:"Fine-tune the accent color", b:1, why:"Color comes after structure."},
         {t:"Group the key facts", b:0, why:"Groups are part of the hierarchy."},
         {t:"Check spelling and contrast", b:1, why:"Checks come at the end of each round."}]},
@@ -517,8 +517,8 @@ ICA.addUnit({
         {t:"A", why:"The shapes lead, and the name is the smallest thing on the page."},
         {t:"B", ok:true, why:"The name leads, and the band with “no experience” is second."}]},
       {id:"d1u15-l3-x8", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="68" height="96" stroke-width="1.5"/><path class="d-ink" d="M16 44H68M16 58H56" stroke-width="7"/><rect class="d-gold" x="8" y="72" width="68" height="14" stroke-width="0"/><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="100" stroke-width="1.5"/><text class="s" x="190" y="42">Board Game Night at</text><text class="s" x="190" y="58">Maple Library, 2nd floor,</text><text class="s" x="190" y="74">Room B, every second</text><text class="s" x="190" y="90">Friday, 6 to 9 p.m.,</text><text class="s" x="190" y="106">free for ages 12 and up…</text></svg>', alt:"Two thumbnails. A: a small A4-shaped box with two thick lines for a title and a colored band. B: a wide box filled with the full text of the poster in small writing.", q:"Which is a useful thumbnail sketch?", options:[
-        {t:"A", ok:true, why:"It shows only the big shapes: title, band, space. Fast to draw and easy to compare."},
-        {t:"B", why:"It is full text, in the wrong page shape. It takes long and shows no layout idea."}]}
+        {t:"A", ok:true, why:"It shows only the big shapes: title, band, space. It is fast to draw and easy to compare."},
+        {t:"B", why:"It is full text, in the wrong page shape. It takes a long time to draw and shows no layout idea."}]}
     ],
     apply:{intro:"Use the planning steps on something real this week. You can do these at any time and come back to the lesson later.", tasks:[
       {t:"Rank the facts", how:["Find any notice, menu or invitation.","Write its facts in order of importance for its audience. Does the design follow that order?"]},
@@ -539,7 +539,7 @@ ICA.addUnit({
     learn:[
       {h:"Rest, then review", body:[
         {lead:"In the last lesson you built two directions and chose one. Now you find out how good it really is."},
-        "If you can, wait until the next day. Unit 14 called this getting [[fresh-eyes-check|fresh eyes]]. If you can’t wait, do something else for twenty minutes, then look at the poster on a different screen or on paper. A change of size or place helps you see it as a stranger would.",
+        "If you can, wait until the next day. Unit 14 called this getting [[fresh-eyes-check|fresh eyes]]. If you can’t wait, take a short break, then look at the poster on a different screen or on paper. A change of size or place helps you see it as a stranger would.",
         "You will review in three short **looks**, two or three rubric parts at a time, plus two tests:",
         {list:[
           "A **[[five-second-test|five-second test]]** with one person from the audience, or as close as you can get.",
@@ -576,7 +576,7 @@ ICA.addUnit({
           "**Fix every 1 first.** A part at level 1 is a real problem for someone.",
           "**Then choose the 2s that matter most for this brief.** For Board Game Night, a date that doesn’t get through matters more than a slightly uneven gap.",
           "**Three changes or fewer per round.** More changes at once make it hard to tell which one helped.",
-          "**Link each change to evidence.** “Date: tester missed it → make it bigger and put it in the band.”"
+          "**Link each change to evidence.** “Date: the tester missed it, so make it bigger and put it in the band.”"
         ]},
         "Then make the changes **one at a time**. After each one, check the part it was for, and make sure nothing else got worse. A bigger date can push the place line too close to the bottom margin, for example.",
         {fig:'<svg viewBox="0 0 340 210"><defs><marker id="u15ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><g stroke-width="1.5"><rect class="d-lup" x="100" y="8" width="140" height="40" rx="8"/><rect class="d-gold" x="196" y="84" width="140" height="40" rx="8"/><rect class="d-sage" x="100" y="160" width="140" height="40" rx="8"/><rect class="d-rose" x="4" y="84" width="140" height="40" rx="8"/></g><text x="170" y="33" text-anchor="middle">1 Score, with evidence</text><text x="266" y="102" text-anchor="middle">2 Choose up to</text><text x="266" y="118" text-anchor="middle">three changes</text><text x="170" y="178" text-anchor="middle">3 One change,</text><text x="170" y="194" text-anchor="middle">then check it</text><text x="74" y="102" text-anchor="middle">4 Score the</text><text x="74" y="118" text-anchor="middle">whole thing again</text><g class="d-ink" stroke-width="2" fill="none" marker-end="url(#u15ar)"><path d="M240 36 C280 44 290 60 284 80"/><path d="M284 128 C284 150 264 168 244 174"/><path d="M96 176 C70 168 60 150 62 128"/><path d="M62 80 C64 56 80 40 96 34"/></g></svg>', alt:"A loop of four steps with arrows: 1 Score, with evidence. 2 Choose up to three changes. 3 One change, then check it. 4 Score the whole thing again, which leads back to step 1.", cap:"One revision round. Stop when no part is at 1 and the important parts are at 3."},
@@ -588,7 +588,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {ex:"1. Purpose (2): tester missed the date → move “Next one: Friday, March 13” into the yellow band under “Free · No experience needed”, at 22 pt bold.\n2. Type and accessibility (2): details at 11 pt hard to read from 1 m → make all detail lines 14 pt; cut “Bring a snack to share if you like” to “Snacks welcome”.\n3. Layout and craft (2): web address off the grid, uneven gap → align it to the left edge; use one gap (24 pt) between all groups.",
+        {ex:"1. Purpose (2): the tester missed the date, so move “Next one: Friday, March 13” into the yellow band under “Free · No experience needed”, at 22 pt bold.\n2. Type and accessibility (2): details at 11 pt are hard to read from 1 m, so make all detail lines 14 pt; cut “Bring a snack to share if you like” to “Snacks welcome”.\n3. Layout and craft (2): the web address is off the grid and a gap is uneven, so align it to the left edge; use one gap (24 pt) between all groups.",
           label:"Model revision plan"},
         "The third change fixes two parts at once, because both are about spacing. Notice also that change 2 shortened a line. Editing the words is a design tool too. If you change the client’s words, check the change with the client."
       ]},
@@ -645,10 +645,10 @@ ICA.addUnit({
         {t:"All six problems at once, to save time", why:"Too many changes at once hide what helped and what hurt."},
         {t:"A new typeface, to give the poster a fresh look before fixing anything", why:"That adds a change no score asked for."}]},
       {id:"d1u15-l10-x5", after:7, type:"mcq", q:"Which line from a revision plan is most useful?", options:[
-        {t:"Accessibility (2): details at 9 pt, hard from 1 m → 12 pt", ok:true, why:"It names the part, the evidence and the change."},
-        {t:"Make it look better", why:"No part, no evidence, no clear change."},
+        {t:"Accessibility (2): details at 9 pt are hard to read from 1 m, so make them 12 pt", ok:true, why:"It names the part, the evidence and the change."},
+        {t:"Make it look better", why:"It names no part, no evidence and no clear change."},
         {t:"Change the font", why:"Which font, why, and for which part?"},
-        {t:"Accessibility needs work, so I will look at it again later and decide what to do", why:"No evidence and no change."}]},
+        {t:"Accessibility needs work, so I will look at it again later and decide what to do", why:"It gives no evidence and no change."}]},
       {id:"d1u15-l10-x6", after:9, type:"mcq", q:"After his changes, Kenji runs a second five-second test. Why?", options:[
         {t:"To check that the changes made the message get through", ok:true, why:"Only a test with a person shows whether the fix worked for the audience."},
         {t:"Because the rubric says every test must be done twice", why:"The rubric doesn’t say that; the reason is the fix."},
@@ -776,10 +776,10 @@ ICA.addUnit({
       {id:"d1u15-l4-x1", after:2, type:"mcq", q:"Which concept is most specific to Late Page Books?", options:[
         {t:"A light left on for readers", ok:true, why:"It comes from what is special: the store is open late."},
         {t:"Books", why:"That fits every bookstore."},
-        {t:"Knowledge is power", why:"A general saying, not about this store."},
+        {t:"Knowledge is power", why:"It is a general saying, not about this store."},
         {t:"A modern, professional and trustworthy store", why:"These words fit almost any business."}]},
       {id:"d1u15-l4-x2", after:1, type:"mcq", q:"Why are a one-color paper bag stamp and a round profile picture “hard tests” for the mark?", options:[
-        {t:"They remove color or detail, so only a strong shape survives", ok:true, why:"These uses remove color and detail, so only a strong shape survives."},
+        {t:"They remove color or detail, so only a strong shape survives", ok:true, why:"A stamp has only one ink, and a profile picture is tiny and round, so thin details and color differences are lost."},
         {t:"They cost the most to make", why:"Cost isn’t the reason; the limits on color and size are."},
         {t:"They are the uses the client cares about least", why:"Priya listed them; they matter."},
         {t:"Stamps and profile pictures must always be printed in black ink only", why:"Profile pictures can be in color; the hard part is the small size."}]},
@@ -826,7 +826,7 @@ ICA.addUnit({
       "Review the identity with the rubric, revise it, and write a mini guide"
     ],
     read:[{book:"gdppf", where:"Chapter 4, Section 4.2 “Colour Science”", note:"Optional. How we see color, as background to choosing a palette."}],
-    hook:{q:"Priya’s bookstore mark looks great in one dark color. Now she wants “lots of warm colors” everywhere. What is the risk?", options:["Warm colors cost more to print","With many colors and no roles, every item looks different, and text may fail contrast","Warm colors don’t work at night"], answer:1, reveal:"**No roles, no system.** A palette works when each color has a job: one for text, one for backgrounds, one accent for what matters most. Then every item looks related, and you can check contrast once for each text pair. This lesson adds color and type to your mark, puts them to work on one item, and checks the result with the rubric."},
+    hook:{q:"Priya’s bookstore mark looks great in one dark color. Now she wants “lots of warm colors” everywhere. What is the risk?", options:["Warm colors cost more to print","With many colors and no roles, every item looks different, and text may fail contrast","Warm colors don’t work at night"], answer:1, reveal:"**Without roles, there is no system.** A palette works when each color has a job: one for text, one for backgrounds, one accent for what matters most. Then every item looks related, and you can check contrast once for each text pair. This lesson adds color and type to your mark, puts them to work on one item, and checks the result with the rubric."},
     learn:[
       {h:"From a mark to a system", body:[
         {lead:"A mark alone is a picture. A mark with set colors, set type and rules for using them is an identity."},
@@ -859,7 +859,7 @@ ICA.addUnit({
           "**Small text,** such as an address on a card, needs a face that is clear at small sizes. Unit 5 called this [[legibility|legibility]].",
           "**Two faces should be clearly different,** for example a serif for the name and a sans for small text ({{typeface-pairing-guide|pairing typefaces}})."
         ]},
-        {ex:"Name and headings: EB Garamond, weight 600. A bookish old-style serif, warm and calm. Its real italic can set “Books” in the name.\nSmall text: Atkinson Hyperlegible, 400. Made by the Braille Institute so that similar letters are easy to tell apart; plain and friendly.\nWhy not Pacifico? Playful, but hard to read small and it can feel like a café chain.",
+        {ex:"Name and headings: EB Garamond, weight 600. It is a bookish old-style serif, warm and calm. Its real italic can set “Books” in the name.\nSmall text: Atkinson Hyperlegible, 400. It was made by the Braille Institute so that similar letters are easy to tell apart, and it is plain and friendly.\nWhy not Pacifico? It is playful, but it is hard to read at small sizes, and it can feel like a café chain.",
           label:"A type choice for Late Page"},
         {tip:"In the Design Lab, most text faces have a real italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces do not. If your plan uses italic, check that your face has one."}
       ]},
@@ -939,7 +939,7 @@ ICA.addUnit({
         {t:"Clear space around the mark", b:0, why:"Clear space keeps the mark readable."},
         {t:"A third typeface for the email", b:1, why:"The guide allows two faces."},
         {t:"Amber text on cream for the address", b:1, why:"That pair fails contrast and the guide."},
-        {t:"Night-blue text on cream", b:0, why:"An allowed pair at 13.13 : 1."},
+        {t:"Night-blue text on cream", b:0, why:"It is an allowed pair, at 13.13 : 1."},
         {t:"The mark stretched wider to fill space", b:1, why:"Marks are never stretched."}]},
       {id:"d1u15-l11-x6", after:10, type:"mcq", q:"Why write a mini guide at the end of Project 2?", options:[
         {t:"So later items use the same mark, colors and type", ok:true, why:"A guide turns choices into rules that keep a set consistent."},
@@ -1083,17 +1083,17 @@ ICA.addUnit({
         {t:"So the first piece can be skipped", why:"The first piece is where the rules are tested."},
         {t:"Because rules make each post look completely different from the one before it", why:"The rules do the opposite: they make posts look related."}]},
       {id:"d1u15-l5-x3", after:7, type:"mcq", q:"Ravi sketches his story post as a square, then builds it in the story format. What will most likely happen?", options:[
-        {t:"The layout won’t fit, and words may land in the safe-zone bands", ok:true, why:"A 9:16 frame is much taller; the sketch’s proportions don’t match."},
+        {t:"The layout won’t fit, and words may end up in the safe-zone bands", ok:true, why:"A 9:16 frame is much taller; the sketch’s proportions don’t match."},
         {t:"Nothing; the lab stretches it to fit", why:"The lab doesn’t stretch layouts to a new shape."},
         {t:"The story will look better, because squares are easier to sketch", why:"Easy to sketch isn’t the test; the real shape is."},
         {t:"The text will become larger automatically", why:"Changing format doesn’t resize text."}]},
       {id:"d1u15-l5-x4", after:2, type:"match", q:"Match each feature of the route B screens with the idea from Unit 12 behind it.", pairs:[
-        ["Sign up is the only strong button","Primary button","One main action per screen."],
-        ["The button is in the bottom third","Thumb zone","Easiest to reach with one hand."],
+        ["Sign up is the only strong button","Primary button","It shows one main action per screen."],
+        ["The button is in the bottom third","Thumb zone","It is the easiest area to reach with one hand."],
         ["The check mark has the words “You’re signed up”","Not color alone","The meaning is in words, not only in a green mark."],
         ["The second screen repeats the date and place","System status","Show people what happened."]]},
       {id:"d1u15-l5-x5", after:9, type:"mcq", q:"On the route B event screen, how tall should the Sign up button be, at least?", options:[
-        {t:"About 48 px, and the full width", ok:true, why:"Well above the 24 × 24 CSS px minimum, and easy to hit while busy."},
+        {t:"About 48 px, and the full width", ok:true, why:"It is well above the 24 × 24 CSS px minimum, and easy to hit while busy."},
         {t:"24 px, the smallest size WCAG allows", why:"24 × 24 is a minimum for any target; the main action deserves more."},
         {t:"12 px, so it doesn’t distract from the title", why:"That is far too small to tap reliably."},
         {t:"It doesn’t matter if the text is bold", why:"Size and position matter for tapping."}]},
@@ -1181,7 +1181,7 @@ ICA.addUnit({
         "Then export every piece with **⤓ Export PNG**. Rename each file so you can find it later and so the order is clear ({{file-naming|naming files}}):",
         {ex:"latepage-nightreaders-1-square.png\nlatepage-nightreaders-2-portrait.png\nlatepage-nightreaders-3-story.png\nmaplelibrary-app-1-event.png\nmaplelibrary-app-2-signed-up.png",
           label:"Clear file names", mono:true},
-        "Lowercase letters, hyphens, no spaces, and a number for the order. The same habit will help when you build your portfolio."
+        "Use lowercase letters, hyphens, no spaces, and a number for the order. The same habit will help when you build your portfolio."
       ]},
       {h:"Your turn 3: alt text for the set", body:[
         {h:"Your turn 3"},
@@ -1237,11 +1237,11 @@ ICA.addUnit({
       {id:"d1u15-l12-x5", after:7, type:"spot", q:"Tap the file names that break the naming habit from this lesson.", ask:"Tap the bad file names", mono:true, parts:[
         {t:"latepage-nightreaders-1-square.png", flag:false, why:"It uses lowercase, hyphens and a number for order."},
         " ",
-        {t:"Final FINAL story.png", flag:true, why:"Spaces, capitals and “final” twice: hard to sort and to find."},
+        {t:"Final FINAL story.png", flag:true, why:"It has spaces, capitals and “final” twice, so it is hard to sort and to find."},
         " ",
         {t:"maplelibrary-app-2-signed-up.png", flag:false, why:"It is clear and in order."},
         " ",
-        {t:"image(3).png", flag:true, why:"Says nothing about what it is."},
+        {t:"image(3).png", flag:true, why:"It says nothing about what the file is."},
         " ",
         {t:"latepage-nightreaders-3-story.png", flag:false, why:"It is clear and in order."}]},
       {id:"d1u15-l12-x6", after:9, type:"mcq", q:"A post shows the words “Tonight, 7:30 p.m.” as part of the image. What should its alt text include?", options:[
@@ -1399,23 +1399,23 @@ ICA.addUnit({
     ],
     try:[
       {id:"d1u15-l6-x1", after:1, type:"order", q:"Put the parts of a case study in the usual order.", items:[
-        {t:"Title and one line", why:"Tells a busy reader what and for whom."},
+        {t:"Title and one line", why:"It tells a busy reader what and for whom."},
         {t:"The brief", why:"The problem comes before the work."},
-        {t:"Role, tools and time", why:"Who did what, with what."},
+        {t:"Role, tools and time", why:"It says who did what, with which tools."},
         {t:"Process", why:"It shows the key moments and decisions."},
-        {t:"Result", why:"The final work and what tests showed."},
-        {t:"What I learned", why:"Ends with judgment of your own work."}]},
+        {t:"Result", why:"It shows the final work and what tests showed."},
+        {t:"What I learned", why:"It ends with a judgment of your own work."}]},
       {id:"d1u15-l6-x2", after:2, type:"mcq", q:"Which caption explains a decision?", options:[
         {t:"“The tester missed the date, so I moved it into the band.”", ok:true, why:"It says what changed and why, with evidence."},
         {t:"“Version 2 of the poster, from the second day of the project.”", why:"It names the image, but gives no reason."},
         {t:"“I really like this one.”", why:"It gives a feeling, not a reason."},
         {t:"“Made in the Design Lab.”", why:"It names a tool, not a decision."}]},
       {id:"d1u15-l6-x3", after:3, type:"sort", q:"Sort each claim: honest to include, or a problem?", buckets:["Honest","Problem"], items:[
-        {t:"“In a five-second test, two of three people named the date.”", b:0, why:"An observed result, with numbers you counted."},
-        {t:"“Attendance went up 40%,” with no count", b:1, why:"An invented number."},
+        {t:"“In a five-second test, two of three people named the date.”", b:0, why:"It is an observed result, with numbers you counted."},
+        {t:"“Attendance went up 40%,” with no count", b:1, why:"It is an invented number."},
         {t:"“Concept project for an invented bookstore.”", b:0, why:"It is a clear concept label."},
-        {t:"“The photos are by the client.”", b:0, why:"Credits who did what."},
-        {t:"A real company’s logo shown as if they hired you", b:1, why:"Misleading, and it may break trademark law."}]},
+        {t:"“The photos are by the client.”", b:0, why:"It credits who did what."},
+        {t:"A real company’s logo shown as if they hired you", b:1, why:"It is misleading, and it may break trademark law."}]},
       {id:"d1u15-l6-x4", after:5, type:"mcq", q:"In the swim club model, Lucía says fewer parents asked about times. How does the case study report it?", options:[
         {t:"As her view, and says that nobody counted", ok:true, why:"It is a real comment, reported honestly without an invented number."},
         {t:"As a 50% drop in questions", why:"Nobody counted, so a number would be invented."},
@@ -1424,18 +1424,18 @@ ICA.addUnit({
       {id:"d1u15-l6-x5", after:2, type:"match", q:"Match each process image with what it shows a reader.", pairs:[
         ["A photo of eight thumbnails","You explored many ideas","It shows range before choosing."],
         ["Before review and Final side by side","What your review changed","It shows the effect of revision."],
-        ["Notes from a five-second test","What evidence you used","Decisions based on people."],
+        ["Notes from a five-second test","What evidence you used","It shows decisions based on people."],
         ["A photo of your plan","How you read the brief","It shows the purpose, the audience and the order of the facts."]]},
       {id:"d1u15-l6-x6", after:8, type:"mcq", q:"Which last section is strongest?", options:[
         {t:"“Next time I’d test colors earlier; I checked them too late.”", ok:true, why:"It judges the work and names a specific change."},
-        {t:"“I am very proud of this project and of everything I made.”", why:"A feeling, with nothing a reader can learn from."},
+        {t:"“I am very proud of this project and of everything I made.”", why:"It is a feeling, with nothing a reader can learn from."},
         {t:"“Everything went perfectly, from the first sketch to the final file.”", why:"Readers rarely believe it, and it shows no self-review."},
-        {t:"“Design is my passion.”", why:"About the designer in general, not this project."}]},
+        {t:"“Design is my passion.”", why:"It is about the designer in general, not this project."}]},
       {id:"d1u15-l6-x7", after:12, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" stroke-width="1.5"/><text class="s" x="16" y="42" font-weight="bold">Game Night poster</text><rect class="d-gold" x="16" y="52" width="40" height="40" stroke-width="1"/><rect class="d-gold" x="62" y="52" width="40" height="40" stroke-width="1"/><rect class="d-gold" x="108" y="52" width="40" height="40" stroke-width="1"/><path class="d-ink" d="M16 104H54M16 112H50M62 104H100M62 112H94M108 104H146M108 112H140" stroke-width="2"/><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="120" stroke-width="1.5"/><rect class="d-gold" x="190" y="30" width="60" height="44" stroke-width="1"/><rect class="d-gold" x="262" y="56" width="30" height="62" stroke-width="1"/><rect class="d-gold" x="200" y="90" width="44" height="30" stroke-width="1"/><text class="s" x="300" y="40">ok</text></svg>', alt:"Two case study boards. A: a title, three images of the same size in a row, and two lines of caption under each. B: three images of different sizes placed at random, no title, and one tiny word, ok.", q:"Which case study board would help a reader more?", options:[
         {t:"A", ok:true, why:"A title, three images in a row and a caption under each tell the story."},
-        {t:"B", why:"No title, no captions, and images placed at random."}]},
+        {t:"B", why:"It has no title and no captions, and the images are placed at random."}]},
       {id:"d1u15-l6-x8", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="100" stroke-width="1.5"/><text class="s" x="16" y="46">Result: sales went</text><text class="s" x="16" y="62">up 300%!</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="100" stroke-width="1.5"/><text class="s" x="190" y="46">Result: 3 of 3 parents</text><text class="s" x="190" y="62">found their time from</text><text class="s" x="190" y="78">3 meters in a test.</text></svg>', alt:"Two result sections. A: Result: sales went up 300%! B: Result: 3 of 3 parents found their time from 3 meters in a test.", q:"Which result section can a reader trust?", options:[
-        {t:"A", why:"A big number with no source, and a design rarely changes sales on its own."},
+        {t:"A", why:"It gives a big number with no source, and a design rarely changes sales on its own."},
         {t:"B", ok:true, why:"It reports exactly what was tested and seen."}]}
     ],
     apply:{intro:"Read and write case studies this week. You can do these at any time and come back to the lesson later.", tasks:[
@@ -1585,7 +1585,7 @@ ICA.addUnit({
         ["Get seen and get comments from other designers","A page on a portfolio site","These sites have communities."],
         ["A web address you control","A simple website","You choose the address and the layout."]]},
       {id:"d1u15-l7-x3", after:4, type:"sort", q:"Sort each detail: fine to share on a public portfolio, or keep private?", buckets:["Fine to share","Keep private"], items:[
-        {t:"A separate email for design work", b:0, why:"A safe way to be contacted."},
+        {t:"A separate email for design work", b:0, why:"It is a safe way to be contacted."},
         {t:"Your home street and number", b:1, why:"Strangers don’t need it."},
         {t:"Your city, if you want local work", b:0, why:"It is general enough, and useful for local clients."},
         {t:"Your date of birth", b:1, why:"It is not needed, and it is useful to identity thieves."},
@@ -1610,7 +1610,7 @@ ICA.addUnit({
         {t:"A", ok:true, why:"It shares the work and a design email, nothing more."},
         {t:"B", why:"It shows a home address, a date of birth and a personal number."}]},
       {id:"d1u15-l7-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="72" height="44" stroke-width="1.5"/><rect class="d-panel" x="86" y="24" width="72" height="44" stroke-width="1.5"/><rect class="d-panel" x="8" y="74" width="72" height="44" stroke-width="1.5"/><rect class="d-gold" x="14" y="30" width="30" height="32" stroke-width="0"/><rect class="d-gold" x="92" y="30" width="30" height="32" stroke-width="0"/><rect class="d-gold" x="14" y="80" width="30" height="32" stroke-width="0"/><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="72" height="44" stroke-width="1.5"/><rect class="d-panel" x="268" y="20" width="44" height="60" stroke-width="1.5"/><rect class="d-panel" x="190" y="80" width="56" height="44" stroke-width="1.5"/><rect class="d-gold" x="222" y="30" width="26" height="20" stroke-width="0"/><rect class="d-gold" x="276" y="52" width="30" height="22" stroke-width="0"/><rect class="d-rose" x="194" y="84" width="48" height="16" stroke-width="0"/></svg>', alt:"Two sets of three portfolio pages. A: three wide pages of the same size, each with its main image in the same place on the left. B: three pages of different sizes and shapes, with images in different places and colors.", q:"Which set of pages follows the advice for a portfolio?", options:[
-        {t:"A", ok:true, why:"One page size and the same layout for every project."},
+        {t:"A", ok:true, why:"It uses one page size and the same layout for every project."},
         {t:"B", why:"Different sizes and layouts make the portfolio feel like scraps."}]}
     ],
     apply:{intro:"Finish and share your portfolio when you are ready. You can do these at any time and come back to the lesson later.", tasks:[
@@ -1682,7 +1682,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {table:[["Part","Unit 1 → Unit 15 (Dmitri)"],["Purpose and audience","2 → 3: in Unit 1 the tester knew it was an open day but missed the date; now they name it"],["Hierarchy","1 → 3: four things shouted at once; now one focal point"],["Type","2 → 3: three typefaces; now one"],["Color and contrast","1 → 3: the pink details failed contrast (1.91 : 1); now every text block shows ✓"],["Layout","2 → 3: every line centered, with uneven gaps between groups; now one left edge, and the groups are clearly apart"],["Images","2 → 3: the dots were only decoration; now a garden pattern in the green band"],["Accessibility","1 → 3: the pink details were too faint to read; now all text passes and nothing depends on color alone"],["Craft","2 → 2: Unit 1 had an extra text style (the details in two sizes); in Unit 15, one gap between groups is still 4 pt smaller than the others"]]}
+        {table:[["Part","Unit 1 to Unit 15 (Dmitri)"],["Purpose and audience","2 to 3: in Unit 1 the tester knew it was an open day but missed the date; now they name it"],["Hierarchy","1 to 3: four things shouted at once; now one focal point"],["Type","2 to 3: three typefaces; now one"],["Color and contrast","1 to 3: the pink details failed contrast (1.91 : 1); now every text block shows ✓"],["Layout","2 to 3: every line centered, with uneven gaps between groups; now one left edge, and the groups are clearly apart"],["Images","2 to 3: the dots were only decoration; now a garden pattern in the green band"],["Accessibility","1 to 3: the pink details were too faint to read; now all text passes and nothing depends on color alone"],["Craft","2 to 2: Unit 1 had an extra text style (the details in two sizes); in Unit 15, one gap between groups is still 4 pt smaller than the others"]]}
       ]},
       {h:"Reading Dmitri’s profile", body:[
         "The descriptors decide each level. Failing text makes color and contrast a 1, because level 2 needs all text to pass, and text too faint to read makes accessibility a 1 as well. The dots are a 2 for images, not a 1: level 1 is for images that are stretched, blurry, misleading or used without permission.",
@@ -1755,11 +1755,11 @@ ICA.addUnit({
         {t:"The rubric must be wrong", why:"The rubric describes the flyers; it didn’t make them."},
         {t:"She should redo the same task again and again until the scores improve", why:"That turns a fair test into practice."}]},
       {id:"d1u15-l8-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="83" y="50" text-anchor="middle" font-weight="bold">GARDEN OPEN DAY!!!</text><text class="s" x="83" y="76" text-anchor="middle">Sat, May 16</text><text class="s" x="83" y="96" text-anchor="middle">42 Mill Lane</text><circle class="d-rose" cx="30" cy="124" r="7" stroke-width="0"/><circle class="d-gold" cx="136" cy="124" r="7" stroke-width="0"/><text class="s" x="83" y="150" text-anchor="middle">Sign up at the tent</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="140" stroke-width="1.5"/><text transform="translate(194 58) scale(1.4)" font-weight="bold">Garden</text><text transform="translate(194 80) scale(1.4)" font-weight="bold">Open Day</text><rect class="d-gold" x="182" y="92" width="150" height="26" stroke-width="0"/><text x="194" y="110" font-weight="bold">Sat, May 16</text><text class="s" x="194" y="134">42 Mill Lane</text><text class="s" x="194" y="152" font-weight="bold">Sign up at the tent</text></svg>', alt:"Two flyers. A: centered, the title in capitals with three exclamation marks, two decorative colored dots. B: Garden Open Day large on the left, the date in a yellow band, the place, and Sign up at the tent in bold, all on one left edge.", q:"Which flyer shows the habits of the whole track?", options:[
-        {t:"A", why:"Shouting capitals, decoration with no job, and everything centered."},
-        {t:"B", ok:true, why:"One focal point, a grouped date band, one left edge and a clear action."}]},
+        {t:"A", why:"It has shouting capitals, decoration with no job, and everything centered."},
+        {t:"B", ok:true, why:"It has one focal point, a grouped date band, one left edge and a clear action."}]},
       {id:"d1u15-l8-x8", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="100" stroke-width="1.5"/><text class="s" x="16" y="44">Same brief, 20 min each.</text><text class="s" x="16" y="62">Date now grouped; one</text><text class="s" x="16" y="80">left edge. Still uneven</text><text class="s" x="16" y="98">spacing.</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="100" stroke-width="1.5"/><text class="s" x="190" y="44">Look how much better</text><text class="s" x="190" y="62">I am now! Everything</text><text class="s" x="190" y="80">is perfect!</text></svg>', alt:"Two captions for a before-and-after page. A: Same brief, 20 min each. Date now grouped; one left edge. Still uneven spacing. B: Look how much better I am now! Everything is perfect!", q:"Which caption makes the before-and-after more convincing?", options:[
         {t:"A", ok:true, why:"It states the conditions, gives specific changes and admits one weakness."},
-        {t:"B", why:"No conditions, no evidence, and a claim readers won’t believe."}]}
+        {t:"B", why:"It gives no conditions and no evidence, and it makes a claim readers won’t believe."}]}
     ],
     apply:{intro:"Use before-and-after thinking this week. You can do these at any time and come back to the lesson later.", tasks:[
       {t:"Look at three pairs", how:["Open the final tasks of three units you remember well.","Tap **Show my earlier version** and drag the slider for each. Which skill changed most in each pair?"]},
@@ -1881,12 +1881,12 @@ ICA.addUnit({
     try:[
       {id:"d1u15-l9-x1", after:1, type:"sort", q:"Sort each plan: is it a practice brief, or only a wish?", buckets:["Practice brief","Only a wish"], items:[
         {t:"“Lay out a menu on a four-column grid in 20 minutes; every block on an edge.”", b:0, why:"It has one part, a time limit and a check."},
-        {t:"“Get better at layout.”", b:1, why:"No task, no time, no check."},
-        {t:"“Recolor a poster with one hue; all text 4.5 : 1 or more.”", b:0, why:"A specific task with a measurable check."},
-        {t:"“Be more creative.”", b:1, why:"Nothing to do or check."},
+        {t:"“Get better at layout.”", b:1, why:"It has no task, no time limit and no check."},
+        {t:"“Recolor a poster with one hue; all text 4.5 : 1 or more.”", b:0, why:"It is a specific task with a measurable check."},
+        {t:"“Be more creative.”", b:1, why:"It gives nothing to do or check."},
         {t:"“Look at nice posters.”", b:1, why:"Looking without a question or a check isn’t practice."}]},
       {id:"d1u15-l9-x2", after:1, type:"mcq", q:"What makes practice “purposeful”, as the Articulation track described it?", options:[
-        {t:"A clear goal, just past what is easy, with feedback", ok:true, why:"These are the features named by Ericsson and Pool."},
+        {t:"A clear goal, just past what is easy, with feedback", ok:true, why:"This lesson’s short version names these three features: a clear goal, a little beyond what is easy, and feedback."},
         {t:"Many hours, in any way, until you reach 10,000", why:"The number of hours matters less than the kind of practice."},
         {t:"Practice only with a paid teacher who plans every session for you", why:"Purposeful practice can be planned by yourself."},
         {t:"Repeating what you already do well", why:"That stays inside your comfort zone."}]},
@@ -1912,7 +1912,7 @@ ICA.addUnit({
         {t:"Never give feedback, only take it", why:"Giving feedback sharpens your own eye and builds the community."}]},
       {id:"d1u15-l9-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="16" y="42" font-weight="bold">My portfolio</text><rect class="d-gold" x="16" y="52" width="60" height="80" stroke-width="1"/><text class="s" x="84" y="72">A copy of</text><text class="s" x="84" y="88">a famous</text><text class="s" x="84" y="104">poster, with</text><text class="s" x="84" y="120">credit</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-panel" x="182" y="24" width="150" height="140" stroke-width="1.5"/><text class="s" x="190" y="42" font-weight="bold">My private notes</text><rect class="d-gold" x="190" y="52" width="60" height="80" stroke-width="1"/><text class="s" x="258" y="72">Copy study:</text><text class="s" x="258" y="88">3 things I</text><text class="s" x="258" y="104">discovered</text></svg>', alt:"Two places for a copy study. A: a page titled My portfolio showing a copy of a famous poster, with credit. B: a page titled My private notes showing the copy study and three things discovered.", q:"Where does a copy study belong?", options:[
         {t:"A", why:"A portfolio shows your own work; a copy, even with credit, isn’t."},
-        {t:"B", ok:true, why:"In private notes, as a learning record."}]},
+        {t:"B", ok:true, why:"It belongs in private notes, as a learning record."}]},
       {id:"d1u15-l9-x8", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 140"><text x="8" y="16" font-weight="bold">A</text><g stroke-width="1"><rect class="d-gold" x="8" y="30" width="18" height="18"/><rect class="d-gold" x="48" y="30" width="18" height="18"/><rect class="d-gold" x="88" y="30" width="18" height="18"/><rect class="d-gold" x="128" y="30" width="18" height="18"/><rect class="d-gold" x="28" y="70" width="18" height="18"/><rect class="d-gold" x="68" y="70" width="18" height="18"/><rect class="d-gold" x="108" y="70" width="18" height="18"/></g><text class="s" x="80" y="118" text-anchor="middle">20 min, 2–3 times a week</text><text x="182" y="16" font-weight="bold">B</text><rect class="d-rose" x="200" y="30" width="110" height="58" stroke-width="1"/><text class="s" x="255" y="118" text-anchor="middle">one 5-hour session a month</text></svg>', alt:"Two practice plans. A: seven small squares spread over the weeks, labeled 20 minutes, 2 to 3 times a week. B: one big block labeled one 5-hour session a month.", q:"Which plan is more likely to keep a design skill growing?", options:[
         {t:"A", ok:true, why:"Short, regular sessions are easier to keep up and give more fresh starts."},
         {t:"B", why:"Rare long sessions are hard to keep, and there are weeks without any practice."}]}
@@ -1931,9 +1931,9 @@ ICA.addUnit({
       {t:"Color and contrast, level 3: 3 : 1 is enough for any text", why:"3 : 1 is only for large text; 10 pt is normal text."},
       {t:"Craft, level 2: a small slip", why:"Failing contrast is more than a craft slip."}]},
     {id:"d1u15-cp02", lesson:"d1u15-l2", level:2, q:"Which set of three projects shows the most range for this capstone?", options:[
-      {t:"A library poster, a café mark and card, and three posts", ok:true, why:"Print, identity and social: three kinds of skill."},
+      {t:"A library poster, a café mark and card, and three posts", ok:true, why:"It covers print, identity and social: three kinds of skill."},
       {t:"Three posters for three different events", why:"Three of one kind show one skill."},
-      {t:"Three logos for three invented stores", why:"Again one kind only."},
+      {t:"Three logos for three invented stores", why:"Again, it shows only one kind."},
       {t:"One large brand identity with forty different applications", why:"It is too big to finish, and it is only one project."}]},
     {id:"d1u15-cp03", lesson:"d1u15-l3", level:2, q:"Kofi’s brief says the real problem is people who think board games are for experts. Where should “No experience needed” go in the fact order?", options:[
       {t:"Near the top, right after the event name", ok:true, why:"It answers the brief’s real problem."},
@@ -1968,10 +1968,10 @@ ICA.addUnit({
     {id:"d1u15-cp09", lesson:"d1u15-l6", level:2, q:"Which sentence belongs in the process part of a case study?", options:[
       {t:"“After a test, I moved the date into the band, because the tester missed it.”", ok:true, why:"It gives a decision, its reason and its evidence."},
       {t:"“I have always loved design.”", why:"It is about the designer, not the project."},
-      {t:"“Sales went up a lot in the weeks after my new poster went up in the café window.”", why:"An unsupported result."},
+      {t:"“Sales went up a lot in the weeks after my new poster went up in the café window.”", why:"It is an unsupported result."},
       {t:"“Here is the final poster.”", why:"That is the result, without a decision."}]},
     {id:"d1u15-cp10", lesson:"d1u15-l7", level:2, q:"Which About line is safe for a public portfolio?", options:[
-      {t:"“I design posters and identities. Contact: the form below.”", ok:true, why:"About the work, with a safe contact."},
+      {t:"“I design posters and identities. Contact: the form below.”", ok:true, why:"It is about the work, with a safe contact."},
       {t:"“I live at 22 Birch Road, and I’m usually home after 6 p.m. on weekdays.”", why:"Address and routine are private."},
       {t:"“Call my personal number any time.”", why:"Use a design email or form instead."},
       {t:"“Born March 14; here is my ID card.”", why:"Never share these publicly."}]},
@@ -1981,7 +1981,7 @@ ICA.addUnit({
       {t:"Because the lab closes after 20 minutes", why:"The lab has no time limit."},
       {t:"To make the new flyer look worse", why:"The aim is fairness."}]},
     {id:"d1u15-cp12", lesson:"d1u15-l9", level:2, q:"Which weekly plan best keeps a design skill growing?", options:[
-      {t:"Two 20-minute practice briefs and a critique every two weeks", ok:true, why:"Short, focused practice with regular feedback."},
+      {t:"Two 20-minute practice briefs and a critique every two weeks", ok:true, why:"It gives short, focused practice with regular feedback."},
       {t:"Scrolling through design accounts for an hour every night before bed", why:"Looking without a goal or a check isn’t practice."},
       {t:"Waiting for a big paid project", why:"Big paid projects are too rare to build habits."},
       {t:"Copying famous posters and posting them", why:"Copies are for private study only."}]}
@@ -1991,7 +1991,7 @@ ICA.addUnit({
       summary:"Eight parts and three levels for judging any design yourself, with evidence.",
       levels:{
         starter:["A rubric is a list of the parts of good work, with a description of each level. Instead of “I like it” or “it’s messy”, it asks questions anyone can check: can someone say what this is after five seconds? Does all the text pass the contrast check?","The Visual Design track uses eight parts: purpose and audience; hierarchy and composition; type; color and contrast; layout and alignment; images and graphics; accessibility; and craft and consistency. Each part has three levels: **3 Strong**, **2 Developing** and **1 Not yet**.",{key:"Write the evidence first, then choose the level. Fix any 1 before anything else."}],
-        builder:["Use the rubric in short looks, two or three parts at a time. Look 1: purpose and hierarchy, with a five-second test and the squint test. Look 2: type, color and layout, with the lab’s contrast check and the grid. Look 3: images, accessibility and craft, at full size from the real viewing distance, with a gray test and reading every word aloud.","Read the result as a profile, not a total. Two designs with the same total can need very different fixes. A design is ready for a portfolio when no part is at 1 and most parts are at 3.",{table:[["Part","A quick check"],["Purpose and audience","Five-second test: what is it, what should you do?"],["Hierarchy","Squint test: first, second, third"],["Type","Count typefaces and sizes; body size; line length"],["Color and contrast","Every text block shows ✓; 4.5 : 1 for normal text"],["Layout","Grid on; count the left edges; even gaps"],["Images","Each one does a job, sharp, licensed"],["Accessibility","Not color alone; tap targets; alt text"],["Craft","Typos, repeated styles, right format"]]}],
+        builder:["Use the rubric in short looks, two or three parts at a time. Look 1: purpose and hierarchy, with a five-second test and the squint test. Look 2: type, color and layout, with the lab’s contrast check and the grid. Look 3: images, accessibility and craft, at full size from the real viewing distance, with a gray test and reading every word aloud.","Read the result as a profile, not a total. Two designs with the same total can need very different fixes. A design is ready for a portfolio when no part is at 1 and most parts are at 3.",{table:[["Part","A quick check"],["Purpose and audience","Five-second test: what is it, what should you do?"],["Hierarchy","Squint test: first, second, third"],["Type","Count typefaces and sizes; body size; line length"],["Color and contrast","Every text block shows ✓; 4.5 : 1 for normal text"],["Layout","Grid on; count the left edges; even gaps"],["Images","Each one does a job, is sharp and is licensed"],["Accessibility","Not color alone; tap targets; alt text"],["Craft","Typos, repeated styles, right format"]]}],
         pro:["The rubric is analytic: it gives each criterion its own level, so it points to the next fix. Descriptors are written as things you can see or measure, which makes self-review more reliable and lets two people compare their judgments. When your levels and another person’s often differ, look at the evidence together; this calibration improves your eye faster than scoring alone.","Some numbers in the rubric come from standards: WCAG 2.2 level AA asks for 4.5 : 1 contrast for normal text, 3 : 1 for large text and for key parts of graphics, and a minimum target size of 24 × 24 CSS pixels (with exceptions). Others are guidelines from typography, such as about 45–75 characters per line and line height of about 1.3–1.5 for body text. Treat guidelines as starting points, and test with people."]},
       related:["design-critique-method","critique-formats","wcag-color-contrast","visual-hierarchy-guide"], sources:[{t:"W3C: Web Content Accessibility Guidelines (WCAG) 2.2", url:"https://www.w3.org/TR/WCAG22/"},{t:"Butterick’s Practical Typography: Summary of key rules", url:"https://practicaltypography.com/summary-of-key-rules.html"}], checked:"2026-12"},
     {id:"choosing-portfolio-projects", title:"Choosing portfolio projects", aka:["concept project","curation","project test","portfolio range"], tags:["portfolio"],
@@ -2081,28 +2081,28 @@ ICA.addUnit({
       {t:"They are equal, because both have work to do", why:"The amount and kind of work differ a lot."},
       {t:"Neither: a menu can’t be scored with this rubric", why:"The rubric works for any design."}]},
     {id:"d1u15-q05", lesson:"d1u15-l1", level:2, q:"Which note is evidence for the layout and alignment part?", options:[
-      {t:"“The text blocks start at four different left edges.”", ok:true, why:"Something you can point to and count."},
+      {t:"“The text blocks start at four different left edges.”", ok:true, why:"It is something you can point to and count."},
       {t:"“It feels a bit off.”", why:"It is a feeling, not evidence."},
       {t:"“I like the colors.”", why:"It is taste, and it is about color, not layout."},
-      {t:"“It looks professional enough to use.”", why:"A judgment without anything to point to."}]},
+      {t:"“It looks professional enough to use.”", why:"It is a judgment without anything to point to."}]},
     {id:"d1u15-q06", lesson:"d1u15-l1", level:2, q:"Why does the lesson advise taking a break before reviewing your own design?", options:[
       {t:"Right after making it, you see what you meant, not what is there", ok:true, why:"Time away helps you see the page as a stranger would."},
       {t:"The lab needs time to save the design", why:"Saving takes a moment, not a day."},
       {t:"Rubrics only give correct results on designs that are older than one day", why:"The rubric works any time; the break helps you."},
       {t:"Contrast ratios change after a day", why:"Ratios come from the colors and never change."}]},
     {id:"d1u15-q07", lesson:"d1u15-l2", level:1, q:"What is a concept project?", options:[
-      {t:"Work for an invented or self-chosen brief, labeled as a concept", ok:true, why:"Normal and respected in a first portfolio."},
+      {t:"Work for an invented or self-chosen brief, labeled as a concept", ok:true, why:"It is normal and respected in a first portfolio."},
       {t:"A project for a famous brand, done without asking", why:"That would mislead people and may break trademark law."},
       {t:"An unfinished project that only has the first few rough sketches in it", why:"Concept projects are finished; the client is invented."},
       {t:"Unpaid work for a real business in the hope of being paid later", why:"That is spec work."}]},
     {id:"d1u15-q08", lesson:"d1u15-l2", level:2, q:"Nikolai has a real club poster, a real club logo and an invented bookstore logo. Which set of three projects best fits the capstone?", options:[
       {t:"The club poster, one of the logos, and a screen or social set", ok:true, why:"One project of each kind shows range."},
-      {t:"The two logos and the poster", why:"Two identities and no screen or social set: less range."},
+      {t:"The two logos and the poster", why:"That gives two identities and no screen or social set, so it shows less range."},
       {t:"Only the poster, done three times in different colors", why:"Three versions of one piece show one skill."},
       {t:"All three of them, plus seven quick sketches to make the portfolio look fuller", why:"Curation means fewer, stronger pieces."}]},
     {id:"d1u15-q09", lesson:"d1u15-l2", level:2, q:"Which project is sized right for project 2 in this unit?", options:[
       {t:"A mark, a palette, one or two typefaces and a business card", ok:true, why:"That is the small identity the unit asks for."},
-      {t:"A full brand with signs, uniforms, vans, a website and an app", why:"Months of work."},
+      {t:"A full brand with signs, uniforms, vans, a website and an app", why:"That is months of work."},
       {t:"Only a color palette", why:"An identity needs a mark, type and an application too."},
       {t:"A mark drawn quickly, with no colors or type", why:"That is too little: the project includes color, type and one application."}]},
     {id:"d1u15-q10", lesson:"d1u15-l2", level:1, q:"Which question in the six-question project test checks that a project can be shown in public?", options:[
@@ -2123,7 +2123,7 @@ ICA.addUnit({
     {id:"d1u15-q13", lesson:"d1u15-l3", level:1, q:"What should you write first when you start a poster from a brief?", options:[
       {t:"Purpose, audience, message, and the facts in order", ok:true, why:"The fact order becomes the hierarchy."},
       {t:"The color palette", why:"Color comes much later."},
-      {t:"The file name for the export", why:"Useful at the end, not at the start."},
+      {t:"The file name for the export", why:"It is useful at the end, not at the start."},
       {t:"A list of typefaces you might like to try for the title", why:"Type comes after the plan."}]},
     {id:"d1u15-q14", lesson:"d1u15-l3", level:2, q:"Lerato draws two thumbnails: the same layout, once in red and once in blue. What is the problem?", options:[
       {t:"They are one idea in two colors, not two directions", ok:true, why:"Directions differ in how they get attention, not only in color."},
@@ -2148,7 +2148,7 @@ ICA.addUnit({
     {id:"d1u15-q18", lesson:"d1u15-l3", level:3, q:"Direction A leads with a huge title; direction B leads with big game-piece shapes. The brief says the name and “no experience needed” matter most. How should the designer choose?", options:[
       {t:"The one where the name and that line lead in a squint test", ok:true, why:"The brief’s fact order is the test."},
       {t:"Choose the one that took longer to build", why:"Effort isn’t a reason."},
-      {t:"Choose B, because pictures always beat words", why:"Not when the brief needs words first."},
+      {t:"Choose B, because pictures always beat words", why:"Pictures don’t win when the brief needs words first."},
       {t:"Ask the client to choose between them, without giving any reasons", why:"A choice with a reason from the brief is stronger."}]},
     {id:"d1u15-q19", lesson:"d1u15-l10", level:1, q:"What is a five-second test?", options:[
       {t:"Show it for five seconds, then ask what it is and what to do", ok:true, why:"It checks whether the main message gets through."},
@@ -2156,7 +2156,7 @@ ICA.addUnit({
       {t:"Check five rubric parts in one look", why:"The rubric is checked in short looks, two or three parts each."},
       {t:"Look at the poster from five meters away to check the size of the text", why:"That is a distance test."}]},
     {id:"d1u15-q20", lesson:"d1u15-l10", level:2, q:"Sofia’s score sheet shows one 1 and four 2s. How many changes should her first revision round include?", options:[
-      {t:"Up to three, starting with the 1", ok:true, why:"Few changes per round, most important first."},
+      {t:"Up to three, starting with the 1", ok:true, why:"Make a few changes per round, the most important first."},
       {t:"All five at once", why:"Too many changes hide which one helped."},
       {t:"None: a poster with one 1 should be started again", why:"Revision is usually faster than starting again."},
       {t:"Only the easiest 2", why:"Any 1 comes first."}]},
@@ -2188,8 +2188,8 @@ ICA.addUnit({
     {id:"d1u15-q26", lesson:"d1u15-l4", level:2, q:"A bakery is open from 4 a.m. for night-shift workers. Which concept is most specific to it?", options:[
       {t:"Fresh bread before sunrise", ok:true, why:"It comes from what makes this bakery different."},
       {t:"Delicious food", why:"That fits every bakery and café."},
-      {t:"Quality and tradition", why:"General words that fit almost any business."},
-      {t:"A wheat stalk, like many bakeries use", why:"A common picture, not a concept from this brief."}]},
+      {t:"Quality and tradition", why:"These are general words that fit almost any business."},
+      {t:"A wheat stalk, like many bakeries use", why:"It is a common picture, not a concept from this brief."}]},
     {id:"d1u15-q27", lesson:"d1u15-l4", level:2, q:"Why test a mark at about 1 cm on a phone?", options:[
       {t:"Profile pictures and stamps can be that small", ok:true, why:"The mark must survive its smallest real use."},
       {t:"Because 1 cm is the standard logo size", why:"There is no standard; it depends on the uses."},
@@ -2236,9 +2236,9 @@ ICA.addUnit({
       {t:"Draw a cream box over the square", why:"It would cover the mark too."},
       {t:"Leave it; nobody will notice", why:"A visible square is a craft slip."}]},
     {id:"d1u15-q36", lesson:"d1u15-l11", level:2, q:"What should a mini guide for a small identity include?", options:[
-      {t:"Mark rules, colors with codes and text pairs, and typefaces", ok:true, why:"Enough for the next item to match."},
+      {t:"Mark rules, colors with codes and text pairs, and typefaces", ok:true, why:"That is enough for the next item to match."},
       {t:"Only the logo file", why:"Without colors and type rules, the next item can drift."},
-      {t:"A 40-page document with every possible case", why:"Far more than a small identity needs."},
+      {t:"A 40-page document with every possible case", why:"That is far more than a small identity needs."},
       {t:"A list of the designer’s favorite colors to use in future projects", why:"It is about this identity, not your taste."}]},
     {id:"d1u15-q37", lesson:"d1u15-l5", level:1, q:"What are set rules in a set of posts or screens?", options:[
       {t:"The things that stay the same in every piece", ok:true, why:"Examples are the margins, the place of the mark, the type, the colors and the button style."},
@@ -2252,7 +2252,7 @@ ICA.addUnit({
       {t:"Square sketches always look better", why:"The shape must match the format."}]},
     {id:"d1u15-q39", lesson:"d1u15-l5", level:2, q:"On a phone event screen, where should the main button usually go?", options:[
       {t:"In the bottom third, within easy thumb reach", ok:true, why:"The thumb zone makes the main action easy."},
-      {t:"In the top corner, small", why:"Hard to reach with one hand."},
+      {t:"In the top corner, small", why:"It is hard to reach with one hand."},
       {t:"Anywhere, as long as it is red", why:"Color alone doesn’t make it reachable."},
       {t:"Hidden in a menu", why:"The main action should be visible."}]},
     {id:"d1u15-q40", lesson:"d1u15-l5", level:1, q:"What are the shaded bands in the lab’s story Safe zones?", options:[
@@ -2286,10 +2286,10 @@ ICA.addUnit({
       {t:"Ask the tester to rate the colors", why:"The test is about whether they can do the task."},
       {t:"Do the task for the tester to save time", why:"Then there is no test."}]},
     {id:"d1u15-q46", lesson:"d1u15-l12", level:1, q:"Which file name follows the naming habit from this lesson?", options:[
-      {t:"latepage-nightreaders-2-portrait.png", ok:true, why:"Lowercase, hyphens, a number for order, and what it is."},
-      {t:"Night Readers portrait post FINAL version (2).png", why:"Spaces, capitals and no project name."},
-      {t:"image.png", why:"Says nothing about what it is."},
-      {t:"new new new.png", why:"Impossible to find or sort later."}]},
+      {t:"latepage-nightreaders-2-portrait.png", ok:true, why:"It uses lowercase, hyphens and a number for order, and it says what the file is."},
+      {t:"Night Readers portrait post FINAL version (2).png", why:"It has spaces and capitals, and no project name."},
+      {t:"image.png", why:"It says nothing about what the file is."},
+      {t:"new new new.png", why:"It is impossible to find or sort later."}]},
     {id:"d1u15-q47", lesson:"d1u15-l12", level:3, q:"A post’s image contains the words “Free tea, Saturday 3 p.m.” The poster’s author writes alt text: “A nice poster.” What is wrong, and how should it be fixed?", options:[
       {t:"It misses the words in the image; add them", ok:true, why:"Screen reader users can’t read words inside the image."},
       {t:"It is too short; alt text should be at least 50 words", why:"Length isn’t the rule; the important content is."},
@@ -2306,20 +2306,20 @@ ICA.addUnit({
       {t:"At least 3,000 words", why:"Most readers won’t read that much."},
       {t:"As many words as possible, with no images", why:"Images show the work; words explain it."}]},
     {id:"d1u15-q50", lesson:"d1u15-l6", level:2, q:"Which result is honest to include in a case study?", options:[
-      {t:"“In a test, three of four people found the date within five seconds.”", ok:true, why:"An observed, counted result."},
-      {t:"“The event doubled its visitors this year, all thanks to my new poster.”", why:"No count, and a poster rarely causes a change alone."},
-      {t:"“Everyone loved it.”", why:"Not something you can show."},
-      {t:"“It is the best poster the library has ever had.”", why:"A claim nobody can check."}]},
+      {t:"“In a test, three of four people found the date within five seconds.”", ok:true, why:"It is an observed, counted result."},
+      {t:"“The event doubled its visitors this year, all thanks to my new poster.”", why:"There is no count, and a poster rarely causes a change alone."},
+      {t:"“Everyone loved it.”", why:"That is not something you can show."},
+      {t:"“It is the best poster the library has ever had.”", why:"It is a claim nobody can check."}]},
     {id:"d1u15-q51", lesson:"d1u15-l6", level:1, q:"What is process work in a portfolio?", options:[
       {t:"Images that show how a design was made", ok:true, why:"It includes plans, thumbnails, roughs, tests and before-and-afters."},
       {t:"Work you haven’t finished yet", why:"Process work goes with finished projects."},
       {t:"The final design printed several times", why:"That is the result."},
       {t:"A list of the software you used", why:"Tools belong in the role section."}]},
     {id:"d1u15-q52", lesson:"d1u15-l6", level:2, q:"Which caption explains a decision best?", options:[
-      {t:"“I moved the lane number to 48 pt, because parents read from three meters.”", ok:true, why:"What changed and why, linked to the audience."},
-      {t:"“Final version.”", why:"Names the image, no reason."},
+      {t:"“I moved the lane number to 48 pt, because parents read from three meters.”", ok:true, why:"It says what changed and why, linked to the audience."},
+      {t:"“Final version.”", why:"It names the image but gives no reason."},
       {t:"“This took me ages to make.”", why:"It describes effort, not a decision."},
-      {t:"“I used Inter, which is a very nice, modern and popular typeface for posters.”", why:"A choice with no reason linked to the brief."}]},
+      {t:"“I used Inter, which is a very nice, modern and popular typeface for posters.”", why:"It names a choice with no reason linked to the brief."}]},
     {id:"d1u15-q53", lesson:"d1u15-l6", level:3, q:"Olu helped with the photos, and Mira wrote the text for a project. How should the case study handle this?", options:[
       {t:"Say clearly who did the photos and the text, and what you did", ok:true, why:"Readers need to know which work is yours."},
       {t:"Leave them out, so the project looks like yours alone", why:"That misleads readers."},
@@ -2351,8 +2351,8 @@ ICA.addUnit({
       {t:"Printed posters often show the designer’s home address on the back", why:"They don’t; the risk is in the photo itself."},
       {t:"Phone cameras send photos to the poster’s audience", why:"They don’t; the risk is in the photo itself."}]},
     {id:"d1u15-q59", lesson:"d1u15-l7", level:2, q:"Which free format is best for attaching a portfolio to an application email?", options:[
-      {t:"A PDF", ok:true, why:"One file that opens the same almost everywhere."},
-      {t:"Fifteen separate PNG attachments", why:"Hard to read in order."},
+      {t:"A PDF", ok:true, why:"It is one file that opens the same almost everywhere."},
+      {t:"Fifteen separate PNG attachments", why:"They are hard to read in order."},
       {t:"A link to a lab task", why:"Lab work stays on your device; others can’t open it."},
       {t:"A screenshot of your phone’s gallery", why:"It is too small and in no order."}]},
     {id:"d1u15-q60", lesson:"d1u15-l7", level:3, q:"A photo for Leilani’s portfolio shows her poster on a school gate, with two children and the school’s sign. What should she do?", options:[

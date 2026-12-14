@@ -1,7 +1,7 @@
 /* Track 1 · Unit 2 · Files, folders, cloud and backups */
 ICA.addUnit({
   id:"t1u2", track:"t1", n:2, title:"Files, folders, cloud and backups", icon:"🗂️",
-  blurb:"What a file really is, and what its name and extension tell you. How folders and paths work on your phone and computer, and how to copy, move and get deleted files back. How cloud sync differs from a backup, and how to build a backup you have actually tested. Ten short lessons, each with tasks you do on your own device, most of them on a phone.",
+  blurb:"What a file really is, and what its name and extension tell you. How folders and paths work on your phone and computer, and how to copy, move and get deleted files back. How cloud sync differs from a backup, and how to build a backup you have actually tested. Ten short lessons, each with tasks you do on your own device.",
   goals:[
     "Explain what a file is and read its extension to know what it is and what opens it",
     "Find your way around the folder tree, read a path, and move, copy and recover files on purpose",
@@ -24,9 +24,9 @@ ICA.addUnit({
       {lead:"Everything you keep on a phone or computer, such as a photo, a letter, a song or a spreadsheet, is stored as a **file**."},
       "Think of a file as a sealed envelope. Inside the envelope is the content. On the outside is a label with its name. The post office has also stamped a few notes on the outside: when it was sent, how heavy it is. You can read the outside without opening the envelope.",
       "The precise version: a [[file]] is a named collection of data kept on [[storage]], such as your phone’s storage, a laptop’s drive or a USB stick. It has three parts:",
-      {list:["**The data:** the content itself, stored as bytes (Unit 1, Lesson 5). A 3 MB photo is about 3 million bytes of color information.","**The name:** what you see in a list of files, such as `garden-club-minutes.docx`. The last part, after the final dot, is the **extension**.","**The [[metadata]]:** data *about* the data. Size, the date it was made, the date it was last changed. A phone photo usually also records the camera model, and sometimes the place where it was taken."]},
+      {list:["**The data:** the content itself, stored as bytes (Unit 1, Lesson 5). A 3 MB photo is about 3 million bytes of color information.","**The name:** what you see in a list of files, such as `garden-club-minutes.docx`. The last part, after the final dot, is the **extension**.","**The [[metadata]]:** data *about* the data. It includes the size, the date the file was made and the date it was last changed. A phone photo usually also records the camera model, and sometimes the place where it was taken."]},
       {"fig":"<svg viewBox=\"0 0 340 312\"><rect class=\"d-panel\" x=\"5.7\" y=\"6\" width=\"328.7\" height=\"298\" rx=\"12\" stroke-width=\"2\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\">One file = name + data + metadata</text><rect class=\"d-lup\" x=\"37.8\" y=\"44\" width=\"188.9\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"132.2\" y=\"69\" text-anchor=\"middle\">vacation-beach</text><rect class=\"d-gold\" x=\"226.7\" y=\"44\" width=\"75.6\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text x=\"264.4\" y=\"69\" text-anchor=\"middle\">.jpg</text><text class=\"s\" x=\"132.2\" y=\"102\" text-anchor=\"middle\">name you choose</text><text class=\"s\" x=\"264.4\" y=\"102\" text-anchor=\"middle\">extension = type</text><rect class=\"d-sage\" x=\"20.8\" y=\"116\" width=\"298.4\" height=\"56\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"140\" text-anchor=\"middle\">Data: about 3 million bytes</text><text class=\"s\" x=\"170\" y=\"160\" text-anchor=\"middle\">the picture itself, as numbers</text><rect class=\"d-rose\" x=\"20.8\" y=\"184\" width=\"298.4\" height=\"106\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"206\" text-anchor=\"middle\">Metadata</text><text class=\"s\" x=\"35.9\" y=\"230\">Size: 3 MB</text><text class=\"s\" x=\"35.9\" y=\"252\">Created: 2026-07-14</text><text class=\"s\" x=\"35.9\" y=\"274\">Modified: 2026-07-15</text><text class=\"s\" x=\"188.9\" y=\"230\">Camera: phone</text><text class=\"s\" x=\"188.9\" y=\"252\">Location: maybe!</text></svg>","alt":"A file drawn as three parts. Part one is a name made of “vacation-beach” plus the extension “.jpg”. Part two is the data, about 3 million bytes of picture. Part three is metadata that lists size, created and modified dates, camera and possibly location.","cap":"The name and metadata travel with the data. Metadata can reveal more than you expect, such as where a photo was taken."},
-      {key:"File = data + a name + metadata. Renaming changes only the name. Copying makes a second envelope. Sending a file sends its metadata too."}
+      {key:"A file is data plus a name plus metadata. Renaming changes only the name. Copying makes a second envelope. Sending a file sends its metadata too."}
     ]},
     {h:"Look at a file’s details", body:[
       "Every system can show you a file’s metadata without opening the file. The menu is usually called **Info**, **Details** or **Properties**.",
@@ -81,7 +81,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l1-x9", after:1, type:"sort", q:"Lucía’s photo file is called `beach-day.jpg`. Is each item part of the file’s **name**, its **data** or its **metadata**?", buckets:["Name","Data","Metadata"], items:[
-      {t:"beach-day", b:0, why:"The words chosen by a person or an app. You can change them by renaming."},
+      {t:"beach-day", b:0, why:"These are the words chosen by a person or an app. You can change them by renaming."},
       {t:".jpg", b:0, why:"The extension is the last part of the name, after the final dot."},
       {t:"The colors of the sand and the sea", b:1, why:"That is the content itself: the picture stored as bytes."},
       {t:"Taken July 12, 2025", b:2, why:"The date is stored alongside the picture. You can see it in the details without opening the image."},
@@ -89,13 +89,13 @@ ICA.addUnit({
       {t:"A map pin at the beach", b:2, why:"The location is metadata, recorded by the camera when the photo was taken."}
     ]},
     {id:"t1u2-l1-x5", after:2, type:"mcq", q:"Which of these are metadata about a photo file (not the picture itself)? Choose all that apply.", options:[
-      {t:"The date and time it was taken", ok:true, why:"Stored alongside the picture data; you can see it in the file’s info without opening the image."},
+      {t:"The date and time it was taken", ok:true, why:"It is stored alongside the picture data. You can see it in the file’s info without opening the image."},
       {t:"The location where it was taken, if the camera recorded it", ok:true, why:"GPS location is a common piece of photo metadata, and a privacy concern."},
       {t:"The file size", ok:true, why:"Size is metadata the file system keeps about every file."},
       {t:"The colors of the pixels in the sunset", why:"That is the data: the content of the picture itself."}]},
     {id:"t1u2-l1-x3", after:4, type:"spot", q:"Ana gets an email attachment from someone she doesn’t know. Her computer shows extensions. Which parts of the file name should worry her?", ask:"is a warning sign", mono:true, parts:[
-      {t:"delivery", flag:false, why:"An ordinary word. Names can say anything, so it neither proves nor disproves anything."},"_",
-      {t:"2026-05", flag:false, why:"A normal date. Not suspicious on its own."},
+      {t:"delivery", flag:false, why:"It is an ordinary word. Names can say anything, so it neither proves nor disproves anything."},"_",
+      {t:"2026-05", flag:false, why:"It is a normal date, and not suspicious on its own."},
       {t:".pdf", flag:true, why:"This is a decoy. It is not the extension; it’s part of the name, placed there so that with extensions hidden the file looks like a PDF."},
       {t:".scr", flag:true, why:"The real extension is always after the last dot. `.scr` is a Windows program type (a screen saver). A delivery note should never be a program."}]}
    ],
@@ -149,7 +149,7 @@ ICA.addUnit({
     ]},
     {h:"Which format is your camera using?", body:[
       "Phone cameras save photos as `.jpg` or `.heic`. **HEIC** (also called HEIF) stores the same quality in about half the space. iPhones use it by default, and some Android phones offer it. But some websites and older programs don’t accept it.",
-      {ex:"Priya uploads an iPhone photo to a job website. The site says “Only JPG or PNG files”. Her photo is `IMG_2041.heic`.\nShe shares the photo by email instead, and the copy that arrives is a `.jpg`: iPhones often convert to JPEG automatically when the other side may not support HEIC.\nFor the future, she sets **Settings → Camera → Formats → Most Compatible**. New photos are then saved as JPEG.", label:"Worked example"},
+      {ex:"Priya uploads an iPhone photo to a job website. The site says “Only JPG or PNG files”. Her photo is `IMG_2041.heic`.\nShe emails the photo to herself, and the copy that arrives is a `.jpg`. iPhones often convert photos to JPEG when they share them, in case the other side doesn’t support HEIC. She uploads that copy.\nFor the future, she sets **Settings → Camera → Formats → Most Compatible**. New photos are then saved as JPEG.", label:"Worked example"},
       {h:"Your turn 2"},
       "Find out which format your camera uses.",
       {list:[
@@ -188,11 +188,11 @@ ICA.addUnit({
       [".heic","A space-saving photo format, the iPhone default","HEIC (HEIF) stores photos in about half the space of JPEG. Some older software can’t open it."],
       [".png","An image that keeps every pixel exactly","PNG is lossless: good for screenshots and logos where sharp edges matter."]]},
     {id:"t1u2-l1-x4", after:2, type:"sort", q:"Send as a PDF, or as an editable file?", buckets:["PDF","Editable file"], items:[
-      {t:"Oluwaseun’s finished résumé for a job application", b:0, why:"Finished and must look identical on the employer’s screen. PDF keeps the layout fixed."},
+      {t:"Oluwaseun’s finished résumé for a job application", b:0, why:"It is finished and must look identical on the employer’s screen. PDF keeps the layout fixed."},
       {t:"A draft report Mei wants her colleague to correct", b:1, why:"The colleague needs to change text and add comments. A PDF makes that awkward."},
       {t:"A household budget with formulas the family will keep updating", b:1, why:"A PDF freezes formulas into plain numbers. A spreadsheet file keeps them working."},
       {t:"A flyer going to a print shop", b:0, why:"Print shops want PDF so fonts and layout print exactly as designed."},
-      {t:"A signed invoice for a customer", b:0, why:"A finished record that shouldn’t change. PDF is the usual choice."},
+      {t:"A signed invoice for a customer", b:0, why:"It is a finished record that shouldn’t change. PDF is the usual choice."},
       {t:"A slide deck that three volunteers will each add slides to", b:1, why:"Several people need to edit, so send the editable .pptx or share an online version."}]},
     {id:"t1u2-l1-x7", after:3, type:"mcq", q:"Priya saves her club’s membership spreadsheet, full of formulas, as `members.csv` and closes it. What happens to the formulas?", options:[
       {t:"They are lost; CSV stores only the values as plain text", ok:true, why:"Right. CSV has no place for formulas, colors or extra sheets. Keep a .xlsx or .ods master copy and export CSV only when someone needs the raw data."},
@@ -220,7 +220,7 @@ ICA.addUnit({
       {lead:"Changing a file’s extension changes the label. It does not change what is inside."},
       "A very common belief: “The website only accepts JPG, so I’ll rename `photo.heic` to `photo.jpg`.” The name changes. The data does not. It is still HEIC data with a JPG label, like orange juice poured into a milk carton. Apps that trust the label may refuse the file or show an error.",
       "**Converting** means an app reads the data and writes it out again in the new arrangement. That makes a new file, usually next to the old one.",
-      {ex:"Wrong: rename photo.heic → photo.jpg\n       (label changed, data unchanged)\nRight: open photo.heic in an app\n       → Export or Save As → JPEG\n       → a new file, photo.jpg", label:"Worked example", mono:true},
+      {ex:"Wrong: rename photo.heic to photo.jpg.\n       The label changes, but the data does not.\nRight: open photo.heic in an app.\n       Choose Export or Save As, then JPEG.\n       The app makes a new file, photo.jpg.", label:"Worked example", mono:true},
       {tip:"If you rename an extension by accident, rename it back. Nothing inside was harmed."}
     ]},
     {h:"Three ways to convert", body:[
@@ -310,10 +310,10 @@ ICA.addUnit({
       "A phone has the same tree, but it shows you less of it. There are two kinds of places:",
       {list:[
         "**Your file app.** Android: **Files by Google** or Samsung **My Files**, which show **Internal storage** with folders such as **Download**, **Pictures** and **DCIM** (camera photos). iPhone: the **Files** app, with **On My iPhone** (kept on the phone) and **iCloud Drive** (kept online).",
-        "**Inside apps.** Photos on an iPhone are in the **Photos** library, not in Files. Messages, notes and many app files are kept inside their app. To get one out as a separate file, use the app’s **Share** → **Save to Files** (iPhone) or **Download** / **Save** (Android)."
+        "**Inside apps.** Photos on an iPhone are in the **Photos** library, not in Files. Messages, notes and many app files are kept inside their app. To get one out as a separate file, use the app’s **Share** → **Save to Files** (iPhone) or **Download** or **Save** (Android)."
       ]},
       "Some Android phones also take a memory card (an **SD card**). It shows as a second top-level place next to **Internal storage**.",
-      {ex:"Fatima’s Android phone, in Files by Google → Internal storage:\nDCIM / Camera → her photos\nDownload → files from the web and from chat apps\nPictures / Screenshots → her screenshots\nDocuments → files she saved there", label:"Worked example"},
+      {ex:"Fatima’s Android phone, in Files by Google, under Internal storage:\nDCIM › Camera holds her photos.\nDownload holds files from the web and from chat apps.\nPictures › Screenshots holds her screenshots.\nDocuments holds files she saved there.", label:"Worked example"},
       {h:"Your turn 1"},
       "Make a folder called `practice`. You will use it for the rest of this unit.",
       {tip:"**Quick refresher (skip it if you know this).** To make a folder, look for **New folder** (or **Create folder**) in the app’s **⋮** or **⋯** menu, or in a computer’s right-click menu. **Save** keeps a file where it already is. **Save As** (or **Save to Files**) lets you choose a new name and folder."},
@@ -389,15 +389,15 @@ ICA.addUnit({
       {t:"Garden club", why:"A subfolder she made inside Documents."},
       {t:"minutes.docx", why:"The file itself comes last: it’s the leaf at the end of the route."}]},
     {id:"t1u2-l2-x4", after:3, type:"mcq", q:"Which of these is a correctly written Mac path?", options:[
-      {t:"`/Users/sione/Pictures/2026/fale.jpg`", ok:true, why:"Starts at the root `/`, uses forward slashes, and runs from Users to the home folder to the file."},
-      {t:"`C:\\Users\\sione\\Pictures\\fale.jpg`", why:"That’s a Windows path: drive letter and backslashes."},
+      {t:"`/Users/sione/Pictures/2026/fale.jpg`", ok:true, why:"It starts at the root `/`, uses forward slashes, and runs from Users to the home folder to the file."},
+      {t:"`C:\\Users\\sione\\Pictures\\fale.jpg`", why:"That’s a Windows path, with a drive letter and backslashes."},
       {t:"Users > sione > Pictures > fale.jpg", why:"That’s a breadcrumb, the way some apps display a location, not a path a program can use."},
       {t:"`sione/Pictures:fale.jpg`", why:"It doesn’t start at the root and mixes in a colon, which isn’t a folder separator."}]},
     {id:"t1u2-l2-x6", after:2, type:"match", q:"Match each place to what it’s best used for.", pairs:[
       ["Downloads","A landing spot to sort out regularly","Browsers save here by default; move things on to where they belong."],
-      ["Documents","Organized subfolders for lasting work","The standard place for your own files."],
-      ["Desktop","Today’s work only","Visible all the time, so it quickly becomes cluttered."],
-      ["Home folder","The folder that holds all your personal folders","Named after your user account; Documents, Desktop and Downloads are inside it."],
+      ["Documents","Organized subfolders for lasting work","It is the standard place for your own files."],
+      ["Desktop","Today’s work only","It is visible all the time, so it quickly becomes cluttered."],
+      ["Home folder","The folder that holds all your personal folders","It is named after your user account, and Documents, Desktop and Downloads are inside it."],
       ["Photos library (iPhone)","Camera photos, kept inside the Photos app","Photos are kept in the app’s library, not in the Files app, until you save a copy to Files."]]},
     {id:"t1u2-l2-x8", after:4, type:"explain", q:"A colleague says “the file’s in Documents”, but you can’t find it. Explain why that isn’t enough, and how a path fixes the problem.", size:"2–3 sentences", hint:"How many folders called Documents might you have?", model:"“Documents” is vague, because there may be several folders with that name: one on the computer, one in OneDrive, one on a USB stick. A path is the file’s full address. It lists every folder from the top down to the file itself, in order, with a separator between each. The top is a drive letter such as `C:` on Windows, or `/` on a Mac or Chromebook. A path is like a postal address from country to apartment number. It points to exactly one place, so a person or a program can find it.", points:["Says several folders can share the same name","Says a path lists every folder from the top down to the file","Says a path points to exactly one place (or compares it to a postal address)"]}
    ],
@@ -486,7 +486,7 @@ ICA.addUnit({
         "**Chromebook:** right-click → **Move to trash**. Open **Trash**, select it → **Restore from trash**."
       ]},
       "**Check:** the file is back in `practice` with its old name. Restored files return to the folder they were deleted from.",
-      {warn:"Some deletions skip the bin. On Windows: [[kbd:Shift]] + [[kbd:Delete]], and files deleted from many USB sticks and memory cards. On a Mac: **Delete Immediately**. On any device: emptying the bin, or deleting from the bin itself. Cloud services have their own separate bins (Lesson 9)."},
+      {warn:"Some deletions skip the bin. On Windows, [[kbd:Shift]] + [[kbd:Delete]] skips it, and so does deleting files from many USB sticks and memory cards. On a Mac, **Delete Immediately** skips it. On any device, emptying the bin, or deleting from the bin itself, removes files for good. Cloud services have their own separate bins (Lesson 9)."},
       {key:"The bin is a safety net for recent mistakes. It is on the same device, so it doesn’t help if the device is lost, stolen or broken."}
     ]}
    ],
@@ -610,7 +610,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u2-l3-x8", after:1, type:"explain", q:"Explain why naming files with dates written as YYYY-MM-DD (for example `2026-04-03_minutes.docx`) works better than dates like `03-04-2026`.", hint:"Think about two things: what the date means in different countries, and what happens when a folder sorts names alphabetically.", model:"A date like `03-04-2026` is ambiguous. It is the 3rd of April in some countries and the 4th of March in others. Writing year, then month, then day (the ISO 8601 standard) means the same thing everywhere. It also sorts properly. The biggest unit comes first, and leading zeros keep every date the same length. So sorting the names as plain text puts them in time order. With the day first, sorting mixes up different months and years.", points:["Says day-and-month order means different things in different countries","Names the year-month-day order (ISO 8601)","Explains that biggest-unit-first makes alphabetical order match time order","Mentions leading zeros (keeping the parts the same length)"]},
+    {id:"t1u2-l3-x8", after:1, type:"explain", q:"Explain why naming files with dates written as YYYY-MM-DD (for example `2026-04-03_minutes.docx`) works better than dates like `03-04-2026`.", hint:"Think about two things: what the date means in different countries, and what happens when a folder sorts names alphabetically.", model:"A date like `03-04-2026` is ambiguous. It is April 3 in some countries and March 4 in others. Writing year, then month, then day (the ISO 8601 standard) means the same thing everywhere. It also sorts properly. The biggest unit comes first, and leading zeros keep every date the same length. So sorting the names as plain text puts them in time order. With the day first, sorting mixes up different months and years.", points:["Says day-and-month order means different things in different countries","Names the year-month-day order (ISO 8601)","Explains that biggest-unit-first makes alphabetical order match time order","Mentions leading zeros (keeping the parts the same length)"]},
     {id:"t1u2-l3-x2", after:2, type:"mcq", q:"Kenji saved 12 drafts named `plan_v1.docx` to `plan_v12.docx`. He uploads them to a website that sorts names character by character. What appears directly after `plan_v1.docx`?", options:[
       {t:"plan_v10.docx", ok:true, why:"Character by character, “v1” followed by “0” comes before “v2”. Naming them v01–v12 would fix it."},
       {t:"plan_v2.docx", why:"That’s numeric order, which Windows File Explorer and macOS Finder use. But this site compares one character at a time, so v10, v11 and v12 come first."},
@@ -621,18 +621,18 @@ ICA.addUnit({
       {v:4, tol:0, why:"Four digits (0001) work, but they aren’t the smallest that does. Three are enough for up to 999."},
       {v:250, tol:0, why:"250 is the number of samples, not the number of digits. Count the digits in 250."}], hint2:"Count the digits in the biggest number you’ll need."},
     {id:"t1u2-l3-x1", after:3, type:"spot", q:"This is a shared folder on a community project. Tap the parts of the file names that break good naming practice.", ask:"breaks good naming practice", mono:true, parts:[
-      {t:"2026-03-04", flag:false, why:"An ISO 8601 date: unambiguous and sorts in time order."},"_survey-results_",
+      {t:"2026-03-04", flag:false, why:"This is an ISO 8601 date. It is unambiguous and sorts in time order."},"_survey-results_",
       {t:"v03", flag:false, why:"A version number with a leading zero sorts correctly everywhere."},".csv\n","report ",
       {t:"final FINAL (2)", flag:true, why:"The final_FINAL problem: nobody can tell which version is which. Use version numbers and record the agreed one separately. It also has spaces and parentheses."},".docx\n","minutes ",
-      {t:"03-04-26", flag:true, why:"Ambiguous date: 3 April or 4 March? Two-digit years add more doubt. Use 2026-04-03 (or whichever is meant) in ISO 8601 form."},".docx\n",
-      {t:"Copy of ", flag:true, why:"An automatic name that says nothing about why the copy exists. Rename it to say what it is, or delete it."},"budget.xlsx\n",
+      {t:"03-04-26", flag:true, why:"This date is ambiguous: is it April 3 or March 4? Two-digit years add more doubt. Use 2026-04-03 (or whichever is meant) in ISO 8601 form."},".docx\n",
+      {t:"Copy of ", flag:true, why:"This is an automatic name that says nothing about why the copy exists. Rename it to say what it is, or delete it."},"budget.xlsx\n",
       {t:"what-do-you-think?", flag:true, why:"The question mark is banned in Windows file names and has a special meaning in web addresses. The name also doesn’t say what the file is."},".docx\n","2026-02-11_",
-      {t:"food-bank", flag:false, why:"A clear project name, with a hyphen joining the words: readable by people and machines."},"_schedule_v01.xlsx"]},
+      {t:"food-bank", flag:false, why:"This is a clear project name, with a hyphen joining the words, so people and machines can read it."},"_schedule_v01.xlsx"]},
     {id:"t1u2-l3-x4", after:3, type:"mcq", q:"Fatima needs to name the minutes of the residents’ association meeting held on February 9, 2026, second draft. Which name follows the guidance best?", options:[
-      {t:"`2026-02-09_residents-assoc_minutes_v02.docx`", ok:true, why:"ISO date first, clear project and content, padded version number, no spaces or special characters."},
-      {t:"Minutes 9 Feb (draft 2).docx", why:"Spaces and parentheses, a date that won’t sort, and “draft 2” without a leading zero."},
+      {t:"`2026-02-09_residents-assoc_minutes_v02.docx`", ok:true, why:"It has the ISO date first, a clear project and content, a padded version number, and no spaces or special characters."},
+      {t:"Minutes 9 Feb (draft 2).docx", why:"It has spaces and parentheses, a date that won’t sort, and “draft 2” without a leading zero."},
       {t:"`09-02-2026_minutes_v2.docx`", why:"Day-month-year is ambiguous internationally and doesn’t sort in time order; v2 needs a leading zero."},
-      {t:"`residents_association_minutes_final.docx`", why:"No date at all, and “final” will stop being true the moment someone suggests a change."}]},
+      {t:"`residents_association_minutes_final.docx`", why:"It has no date at all, and “final” will stop being true the moment someone suggests a change."}]},
     {id:"t1u2-l3-x6", after:3, type:"order", q:"Build a name following the recipe in this lesson. Put the parts in the recommended order.", items:[
       {t:"2026-05-30", why:"The ISO 8601 date goes first, so files sort into time order."},
       {t:"grant-application", why:"Next, the project or subject."},
@@ -644,11 +644,11 @@ ICA.addUnit({
       {t:"The survey responses exactly as downloaded", b:1, why:"Original data goes in raw-data and is never edited, so you can always start again."},
       {t:"A spreadsheet where you are cleaning the survey data", b:2, why:"Work in progress belongs in working, separate from the untouched original."},
       {t:"The final report sent to the community board", b:3, why:"Finished, shared products go in outputs."},
-      {t:"A draft chart you’re still adjusting", b:2, why:"Still changing, so it’s working material. Once final, a copy goes to outputs."},
+      {t:"A draft chart you’re still adjusting", b:2, why:"It is still changing, so it’s working material. Once final, a copy goes to outputs."},
       {t:"The project budget", b:0, why:"Budgets are admin."}]},
     {id:"t1u2-l3-x7", after:5, type:"mcq", q:"Lucía has a photo of her grandmother at the beach. She wants to find it when browsing “Grandma” and when browsing “Beach 2025”. What’s the best approach?", options:[
       {t:"Keep one copy and give it two tags or albums", ok:true, why:"Keep it in one folder and give it two tags (or put it in two albums in her photo app). One file, many groups: edits show up everywhere, and there’s no duplicate to drift apart."},
-      {t:"Copy it into both folders", why:"Two separate files: crop or rotate one and the other stays unchanged, and backups store it twice."},
+      {t:"Copy it into both folders", why:"That makes two separate files: crop or rotate one and the other stays unchanged, and backups store it twice."},
       {t:"Rename it to “Grandma Beach 2025” so search finds it", why:"A good name helps search, but it doesn’t put the photo in two browsing groups. Spaces in the name also break naming practice."},
       {t:"Put the Beach 2025 folder inside the Grandma folder", why:"Then every beach photo, even of other people, is filed under Grandma. Folders can’t express “belongs to both”."}]}
    ],
@@ -671,7 +671,7 @@ ICA.addUnit({
   },
   /* ================= LESSON 7 · The cloud and sync ================= */
   {id:"t1u2-l4", title:"The cloud and sync", minutes:75,
-   hook:{q:"Your laptop’s cloud folder shows a 2 GB video, yet it takes up almost no space on the laptop. How can that be?", options:["The cloud app squeezes it down to almost nothing","It’s only a placeholder, and the real file stays in the cloud until you open it","The laptop leaves cloud files out of its storage count","The video file is damaged"], answer:1, reveal:"It’s a **placeholder**. Modern sync apps can keep files online-only: you see something that looks like the file, and the real thing downloads when you open it. Handy for saving space, but those files need the internet, and deleting one can delete it everywhere. This lesson explains which cloud you have, how sync works and how to free space safely."},
+   hook:{q:"Your laptop’s cloud folder shows a 2 GB video, yet it takes up almost no space on the laptop. How can that be?", options:["The cloud app squeezes it down to almost nothing","It’s only a placeholder, and the real file stays in the cloud until you open it","The laptop leaves cloud files out of its storage count","The video file is damaged"], answer:1, reveal:"It’s a **placeholder**. Modern sync apps can keep files online-only: you see something that looks like the file, and the real thing downloads when you open it. This is handy for saving space, but those files need the internet, and deleting one can delete it everywhere. This lesson explains which cloud you have, how sync works and how to free space safely."},
    goals:["Find out which cloud storage you already use, and how full it is","Explain how sync keeps copies identical, including deletions","Free space on a phone or computer without deleting the cloud copy","Recognize and fix a sync conflict"],
    learn:[
     {h:"Which cloud do you already have?", body:[
@@ -811,7 +811,7 @@ ICA.addUnit({
         ["Editor (Can edit)","Change and delete content; in Google Drive, also reshare","Real co-authors"]
       ]},
       "Give the **lowest level that does the job**. In Google Drive, editors can also share the file with others and change its settings, unless the owner turns that off. So “edit” hands over more than people expect.",
-      {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\n→ Invite the five by email as Commenters.\n→ Invite the treasurer as Editor.\n→ Don’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Worked example"},
+      {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\nHe invites the five by email as Commenters.\nHe invites the treasurer as Editor.\nHe doesn’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Worked example"},
       {h:"Your turn 1"},
       "Share one harmless file (for example, a screenshot from `practice`, uploaded to your cloud) with your second email address, as a **Viewer**.",
       {list:[
@@ -850,11 +850,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l10-x1", after:0, type:"sort", q:"For each file, should the owner invite named people, or is an “anyone with the link” link fine?", buckets:["Invite named people","An anyone-link is fine"], items:[
-      {t:"A scan of Amara’s passport for a travel agent", b:0, why:"An ID document. If the link is forwarded, anyone could open it. Invite the one person who needs it."},
+      {t:"A scan of Amara’s passport for a travel agent", b:0, why:"It is an ID document. If the link is forwarded, anyone could open it. Invite the one person who needs it."},
       {t:"A flyer for the neighborhood clean-up day", b:1, why:"It is meant to be seen widely. Nothing private is inside, so a view-only anyone-link is fine."},
-      {t:"A family’s medical insurance papers for a sister", b:0, why:"Private and sensitive. Invite the sister’s account, so only she can open it."},
-      {t:"A public reading list for a book club", b:1, why:"Nothing private, and the more people find it, the better."},
-      {t:"A spreadsheet of club members’ phone numbers", b:0, why:"Personal details of other people. Invite only the organizers who need it."}]},
+      {t:"A family’s medical insurance papers for a sister", b:0, why:"It is private and sensitive. Invite the sister’s account, so only she can open it."},
+      {t:"A public reading list for a book club", b:1, why:"It holds nothing private, and the more people find it, the better."},
+      {t:"A spreadsheet of club members’ phone numbers", b:0, why:"It holds other people’s personal details. Invite only the organizers who need it."}]},
     {id:"t1u2-l4-x4", after:1, type:"match", q:"Match each sharing need to the right permission.", pairs:[
       ["The final school newsletter for every family","Viewer","They need to read it, not change it."],
       ["Feedback on a draft from five committee members","Commenter","They can suggest and comment while you keep control of the text."],
@@ -940,7 +940,7 @@ ICA.addUnit({
       {"fig":"<svg viewBox=\"0 0 340 372\"><text x=\"170\" y=\"22\" text-anchor=\"middle\">3 copies · 2 kinds of storage · 1 off-site</text><rect class=\"d-panel\" x=\"9.4\" y=\"36\" width=\"321.1\" height=\"220\" rx=\"12\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"56\" text-anchor=\"middle\">At home or the office</text><rect class=\"d-sage\" x=\"20.8\" y=\"68\" width=\"141.7\" height=\"70\" rx=\"8\" stroke-width=\"2\"/><text x=\"91.6\" y=\"98\" text-anchor=\"middle\">1 · Original</text><text class=\"s\" x=\"91.6\" y=\"120\" text-anchor=\"middle\">laptop drive</text><rect class=\"d-gold\" x=\"177.6\" y=\"68\" width=\"141.7\" height=\"70\" rx=\"8\" stroke-width=\"2\"/><text x=\"248.4\" y=\"98\" text-anchor=\"middle\">2 · Backup</text><text class=\"s\" x=\"248.4\" y=\"120\" text-anchor=\"middle\">external drive</text><text class=\"s\" x=\"248.4\" y=\"156\" text-anchor=\"middle\">storage type A</text><text class=\"s\" x=\"248.4\" y=\"172\" text-anchor=\"middle\">unplugged when</text><text class=\"s\" x=\"248.4\" y=\"188\" text-anchor=\"middle\">not in use</text><rect class=\"d-rose\" x=\"20.8\" y=\"204\" width=\"298.4\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"220\" text-anchor=\"middle\">a fire here destroys copies 1 and 2…</text><text class=\"s\" x=\"170\" y=\"236\" text-anchor=\"middle\">but not 3</text><rect class=\"d-lup\" x=\"89.7\" y=\"270\" width=\"160.6\" height=\"70\" rx=\"30\" stroke-width=\"2\"/><text x=\"170\" y=\"300\" text-anchor=\"middle\">3 · Backup</text><text class=\"s\" x=\"170\" y=\"322\" text-anchor=\"middle\">cloud backup</text><text class=\"s\" x=\"170\" y=\"360\" text-anchor=\"middle\">storage type B · off-site</text></svg>","alt":"Three copies: the original on a laptop and a backup on an external drive, both at home; a third copy in a cloud backup, off-site. The external drive and the cloud are two different kinds of storage. A note says a fire at home would destroy copies 1 and 2 but not copy 3.","cap":"The 3-2-1 rule protects against one disaster taking every copy at once."},
       {h:"How to count your copies"},
       "Use one counting rule: **a copy counts only if it keeps its contents when the original is deleted or damaged.** A synced copy (iCloud Photos, Google Photos, a OneDrive folder) follows the original, deletions included. So it is linked to the original. It protects you well against a lost or broken phone. It does not protect against a deletion, because the deletion reaches it within minutes.",
-      {ex:"Kenji’s photos:\n1. On his phone: the original. Count 1.\n2. Google Photos, synced: protects against a lost phone, but a deletion reaches it. Not an independent copy.\n3. A copy on an external drive, made each month: independent, at home. Count 2.\nResult: 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Worked example: counting"},
+      {ex:"Kenji’s photos:\n1. The photos on his phone are the original. Count 1.\n2. Google Photos is synced. It protects against a lost phone, but a deletion reaches it, so it is not an independent copy.\n3. He copies the photos to an external drive each month. That copy is independent and at home. Count 2.\nResult: he has 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Worked example: counting"},
       "The rule fits any life:",
       {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a long essay on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
       {h:"Your turn 3"},
@@ -956,12 +956,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l5-x1", after:3, type:"sort", q:"Is each one a backup on its own?", buckets:["A backup","Not a backup on its own"], items:[
-      {t:"Time Machine copying a Mac to an external drive", b:0, why:"A separate copy, on separate storage, with older versions kept."},
+      {t:"Time Machine copying a Mac to an external drive", b:0, why:"It is a separate copy, on separate storage, with older versions kept."},
       {t:"A Documents folder synced to cloud storage, with no other copies", b:1, why:"Sync mirrors deletions and damage. Version history and bins help for a while, but it’s one linked set of copies in one account."},
-      {t:"A second copy of a file in another folder on the same laptop", b:1, why:"Same drive, same device: one theft or failure takes both."},
-      {t:"An iPhone’s iCloud Backup", b:0, why:"A separate copy of the phone’s data, stored off the device, that you can restore to a new phone."},
+      {t:"A second copy of a file in another folder on the same laptop", b:1, why:"It is on the same drive and device, so one theft or failure takes both."},
+      {t:"An iPhone’s iCloud Backup", b:0, why:"It is a separate copy of the phone’s data, stored off the device, that you can restore to a new phone."},
       {t:"The Recycle Bin", b:1, why:"It’s on the same device and gets emptied. It undoes recent deletions; it doesn’t protect against losing the device."},
-      {t:"File History saving to an external drive", b:0, why:"A separate copy on separate storage, with versions you can restore."}]},
+      {t:"File History saving to an external drive", b:0, why:"It is a separate copy on separate storage, with versions you can restore."}]},
     {id:"t1u2-l5-x4", after:1, type:"number", q:"Fatima deleted a file from Google Drive 26 days ago. Google empties the Drive Trash automatically after 30 days. How many days does she have left to restore it?", answer:4, tol:0, unit:"days", why:"30 − 26 = 4 days. After that it’s gone from Drive for good, so she should restore it today.", wrongs:[
       {v:26, tol:0, why:"26 is how long ago she deleted it. Subtract it from the 30-day limit."},
       {v:30, tol:0, why:"The 30 days started when she deleted it, not today."},
@@ -1056,10 +1056,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l5-x6", after:2, type:"match", q:"Match each built-in tool to what it does.", pairs:[
-      ["Time Machine","Backs up a Mac to an external drive, with hourly, daily and weekly versions","Apple’s built-in Mac backup."],
-      ["File History","Copies a Windows PC’s files to an external or network drive, keeping versions","Found in Control Panel → System and Security."],
-      ["Windows Backup","Syncs main Windows folders and settings to OneDrive","Convenient off-site copy, but it works by sync."],
-      ["iCloud Backup","Backs up an iPhone when charging, on Wi-Fi and locked","Needs enough iCloud storage."],
+      ["Time Machine","Backs up a Mac to an external drive, with hourly, daily and weekly versions","It is Apple’s built-in backup for Macs."],
+      ["File History","Copies a Windows PC’s files to an external or network drive, keeping versions","You find it in Control Panel → System and Security."],
+      ["Windows Backup","Syncs main Windows folders and settings to OneDrive","It gives a convenient off-site copy, but it works by sync."],
+      ["iCloud Backup","Backs up an iPhone when charging, on Wi-Fi and locked","It needs enough iCloud storage."],
       ["Google backup on Android","Backs up apps, contacts, call history, settings and texts","Photos are handled separately by a photo app."]]},
     {id:"t1u2-l5-x2", after:3, type:"order", q:"Put the steps of a restore test in a sensible order.", items:[
       {t:"Choose one or two files you know well", why:"You need files you can recognize, to judge whether the restore is right."},
@@ -1082,7 +1082,7 @@ ICA.addUnit({
        chromeos:["Make sure files you care about are in **Google Drive**, not only in **My files**.","Plug in a drive. In **Files**, copy your important folders from **My files** to it.","Select **Eject** next to the drive, then unplug it."],
        phone:["This task needs a computer. On a phone, make sure Your turns 1 and 2 are done: phone backup on, and photos visible on the web."]
      }, write:"Your backup tool, the drive you used, and the date of the first backup."},
-     {t:"Do a restore test on the computer ", how:{
+     {t:"Do a restore test on the computer", how:{
        win:["Put a test file in a folder that File History backs up (for example **Documents › practice › restore-me.txt**). Plug in the drive and wait for the next backup (or select **Run now** in File History).","Delete the test file. Then right-click the **practice** folder → **Restore previous versions** (Windows 11: right-click → **Show more options** → **Restore previous versions**).","Choose the newest version, select the arrow next to **Restore** → **Restore to…**, and pick a new folder called `restore-test`.","Open `restore-test`: `restore-me.txt` is there and opens."],
        mac:["Put a test file called `restore-me.txt` in your **practice** folder. Plug in the drive and wait for a backup (Time Machine menu → **Back Up Now**).","Delete the test file and empty it from the Trash.","Open the **practice** folder. Open Time Machine with Spotlight ([[kbd:Cmd]] + [[kbd:Space]], type **Time Machine**).","Go back to a time before you deleted it, select `restore-me.txt` and click **Restore**. Restored items return to their original folder. Open it."],
        chromeos:["Open the drive in **Files** and copy one important file from it back to **My files › restore-test**.","Open it and check it is the right version."],
@@ -1157,7 +1157,7 @@ ICA.addUnit({
     {id:"t1u2-cp10", lesson:"t1u2-l5", level:3, q:"Ifeoma keeps her music recordings on her desktop PC at home. Which setup meets the 3-2-1 rule?", options:[
       {t:"The PC, plus two external drives that both stay on her desk", why:"That is three copies, but none is off-site. A fire, flood or burglary at home could take all three."},
       {t:"The PC, plus a second folder on the PC, plus a USB stick kept in the same room", why:"The second folder is on the same drive as the original, and the stick is in the same room. Nothing is off-site."},
-      {t:"The PC, a cloud backup service, and a backup drive she plugs in each Friday", ok:true, why:"Three copies, two kinds of storage (an external drive and the cloud) and one off-site (the cloud backup). That is 3-2-1."},
+      {t:"The PC, a cloud backup service, and a backup drive she plugs in each Friday", ok:true, why:"She has three copies, on two kinds of storage (an external drive and the cloud), with one off-site (the cloud backup). That is 3-2-1."},
       {t:"The PC and a cloud folder that syncs with it, and nothing else", why:"That is only two copies, and they are linked: a deletion or ransomware on one reaches the other."}
     ]},
     {id:"t1u2-cp11", lesson:"t1u2-l4", level:3, q:"Hugo’s laptop has been switched off for a week. Meanwhile, on his phone, he deleted a folder from his synced cloud storage. He now regrets it. What happens when the laptop goes online?", options:[
@@ -1180,19 +1180,19 @@ ICA.addUnit({
       "A **file** is one item you keep on a device: a photo, a letter, a song, a spreadsheet. Think of it as a sealed envelope. Inside is the content. On the outside is a label with its name, plus a few notes stamped on automatically: when it was made, when it was last changed, how big it is.",
       "Those outside notes are called [[metadata]]. You can see them without opening the file: right-click it and choose **Properties** (Windows) or **Get Info** (Mac).",
       "Files are kept on [[storage]]: the drive inside your computer or phone, a USB stick, or a company’s servers in the cloud. They stay there when the power is off, which is what makes them different from the work you have open in an app but haven’t saved yet.",
-      {key:"File = data + a name + metadata."},
+      {key:"A file is data plus a name plus metadata."},
       "Why it matters: once you see files as data plus a name plus labels, everyday puzzles make sense. Renaming changes only the name. Copying makes a second, separate envelope. Deleting removes the envelope from its drawer. And sending a file sends its labels too, which is why a photo can reveal where it was taken."
      ],
      builder:[
       "Precisely, a [[file]] is a sequence of bytes stored by the [[operating-system]] under a name, inside a [[folder]]. The OS keeps a record (in the **file system**) of where on the drive those bytes are, so it can find them again.",
       {list:[
-        "**Data** — the content, as bytes. A plain-text file with the word `hello` is 5 bytes; a phone photo is a few million.",
-        "**Name** — chosen by you or the app, ending in an [[file-extension|extension]] that hints at the format.",
-        "**Metadata** — size, created and modified dates, owner and permissions; often format-specific details too. Photos can carry camera settings and GPS location; documents can carry the author’s name."
+        "**Data:** the content, as bytes. A plain-text file with the word `hello` is 5 bytes; a phone photo is a few million.",
+        "**Name:** chosen by you or the app, ending in an [[file-extension|extension]] that hints at the format.",
+        "**Metadata:** size, created and modified dates, owner and permissions; often format-specific details too. Photos can carry camera settings and GPS location; documents can carry the author’s name."
       ]},
-      "Where to see metadata: Windows File Explorer’s **Details** view or right-click → **Properties** → **Details**; Mac Finder’s **Get Info** ([[kbd:Cmd]] + [[kbd:I]]); the info or details view in phone file and photo apps.",
+      "You can see metadata in Windows File Explorer’s **Details** view, or with right-click → **Properties** → **Details**. On a Mac, use Finder’s **Get Info** ([[kbd:Cmd]] + [[kbd:I]]). On phones, use the info or details view in file and photo apps.",
       {warn:"Metadata can reveal more than you intend: a photo’s location, or the previous author of a document you reuse. Many apps have an option to remove personal information before sharing (for example Word’s Document Inspector, or turning off location when sharing a photo on a phone)."},
-      "A useful habit: before you share an important file, look at its properties. Check the size (will it fit as an attachment?), the modified date (is this really the latest version?) and, for photos, whether location is included. Thirty seconds of checking prevents the two most common sharing mistakes: sending an old version and sending more information than you meant to."
+      "A useful habit: before you share an important file, look at its properties. Check the size (will it fit as an attachment?), the modified date (is this really the latest version?) and, for photos, whether location is included. A quick check prevents the two most common sharing mistakes: sending an old version and sending more information than you meant to."
      ],
      pro:[
       "File systems store a file’s metadata separately from its content. Unix-like systems use an **inode** per file holding size, timestamps, owner, permissions and pointers to data blocks; the file’s name is just a directory entry pointing at that inode. That’s why a single file can have several names (hard links) on such systems, and why renaming within one drive is instant: only the directory entry changes, not the data. Windows NTFS uses a similar Master File Table.",
@@ -1223,7 +1223,7 @@ ICA.addUnit({
       {h:"Renaming is not converting"},
       "Changing `.heic` to `.jpg` changes only the label; the data stays HEIC, and apps that trust the label may fail. Convert with an app instead: **Export** or **Save As** and choose the new format. Your computer warns before you change an extension. If you didn’t mean to, cancel.",
       {warn:"Be wary of attachments ending in `.exe`, `.msi`, `.bat`, `.cmd`, `.js`, `.vbs`, `.scr` (Windows), `.app`, `.pkg`, `.dmg` (Mac) or `.apk` (Android). These run or install programs. An invoice, résumé or photo should never be one."},
-      "Common pairs worth recognizing: `.docx` (Word), `.xlsx` (Excel), `.pptx` (PowerPoint), `.pdf`, `.txt`, `.csv`, `.jpg`/`.jpeg`, `.png`, `.heic`, `.mp4`, `.mov`, `.mp3`, `.zip`. If a file has an extension you don’t recognize, search the extension on a reputable site before opening it, and don’t install software just because a stranger’s file needs it."
+      "Common pairs worth recognizing: `.docx` (Word), `.xlsx` (Excel), `.pptx` (PowerPoint), `.pdf`, `.txt`, `.csv`, `.jpg` or `.jpeg`, `.png`, `.heic`, `.mp4`, `.mov`, `.mp3`, `.zip`. If a file has an extension you don’t recognize, search the extension on a reputable site before opening it, and don’t install software just because a stranger’s file needs it."
      ],
      pro:[
       "Extensions are a convention, not a guarantee. Systems also identify files by content: many formats begin with a **magic number** (PDF starts with `%PDF`, PNG with the bytes `89 50 4E 47`, ZIP-based formats with `PK`). That’s why `.docx`, `.xlsx`, `.pptx`, `.odt` and `.epub` files are all zip containers inside. Rename a `.docx` to `.zip` and you can browse its XML parts (do it on a copy).",
@@ -1240,7 +1240,7 @@ ICA.addUnit({
      starter:[
       "A [[file-format]] is the agreed way the data inside a file is arranged, like the grammar of a language. The extension is the label on the outside; the format is what’s really inside.",
       "Everyday formats: `.docx` (documents), `.xlsx` (spreadsheets), `.pptx` (slides), `.pdf` (fixed-layout documents), `.txt` and `.csv` (plain text and simple tables), `.jpg`, `.png` and `.heic` (images), `.mp4` (video), `.zip` (a bundle of files).",
-      "Some formats are **open** — anyone may read the rules and make software for them. Others are **proprietary** — owned by one company. Open, widely used formats are safer for things you want to read in 20 years or share with anyone.",
+      "Some formats are **open**: anyone may read the rules and make software for them. Others are **proprietary**, which means one company owns them. Open, widely used formats are safer for things you want to read in 20 years or share with anyone.",
       {tip:"Send finished things as PDF; send things others must edit in the editable format."},
       "A quick test before you send: will the other person be able to open this, and do they need to change it? If they only need to read it, a PDF is safest. If they need to edit it, send the editable file, or share an online document. If you don’t know what software they have, choose a widely supported format."
      ],
@@ -1248,9 +1248,9 @@ ICA.addUnit({
       {table:[
         ["Format","Best for","Keep in mind"],
         ["PDF","Finished documents, forms, print","Layout fixed; not fully secure; editing is awkward"],
-        ["DOCX / ODT","Documents to edit","Complex layouts can shift between apps"],
-        ["XLSX / ODS","Spreadsheets with formulas","CSV loses formulas, formatting and extra sheets"],
-        ["CSV / TXT","Simple data and notes","Opens anywhere; no formatting"],
+        ["DOCX, ODT","Documents to edit","Complex layouts can shift between apps"],
+        ["XLSX, ODS","Spreadsheets with formulas","CSV loses formulas, formatting and extra sheets"],
+        ["CSV, TXT","Simple data and notes","Opens anywhere; no formatting"],
         ["JPEG","Photos","Lossy: re-saving many times loses quality"],
         ["PNG","Screenshots, logos, diagrams","Lossless; large for photos"],
         ["HEIC","iPhone photos (space-saving)","Not every app or website accepts it"]
@@ -1316,7 +1316,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[
-        ["","Windows","macOS / Linux"],
+        ["","Windows","macOS and Linux"],
         ["Top of tree","A drive letter, such as `C:\\`","The root `/`"],
         ["Separator","Backslash `\\`","Forward slash `/`"],
         ["Home folder","`C:\\Users\\name`","`/Users/name` (Mac), `/home/name` (Linux)"],
@@ -1324,7 +1324,7 @@ ICA.addUnit({
       ]},
       "ChromeOS’s Files app shows locations as a breadcrumb (My files › Downloads) rather than a typed path. Files in **My files** are kept only on the Chromebook; **Google Drive** is online.",
       {h:"Moving vs copying"},
-      "Dragging within the same drive **moves**; dragging to another drive **copies**. Force a copy with [[kbd:Ctrl]] (Windows) or [[kbd:Option]] (Mac) while dragging; force a move with [[kbd:Shift]] (Windows) or [[kbd:Cmd]] (Mac). Keyboard: copy with Ctrl/Cmd + C then V; move with Ctrl + X then V on Windows, or Cmd + C then Option + Cmd + V on a Mac.",
+      "Dragging within the same drive **moves**; dragging to another drive **copies**. Force a copy with [[kbd:Ctrl]] (Windows) or [[kbd:Option]] (Mac) while dragging; force a move with [[kbd:Shift]] (Windows) or [[kbd:Cmd]] (Mac). With the keyboard, copy with Ctrl + C and then Ctrl + V (on a Mac, Cmd + C and then Cmd + V). To move, use Ctrl + X and then Ctrl + V on Windows, or Cmd + C and then Option + Cmd + V on a Mac.",
       {h:"Shortcuts"},
       "A [[shortcut]] (Mac: alias) points to a file elsewhere. Deleting it doesn’t delete the file; copying it to a USB stick copies only the pointer.",
       "Windows forbids `\\ / : * ? \" < > |` in names. Mac Finder forbids the colon. Keep names free of these everywhere for safety.",
@@ -1364,7 +1364,7 @@ ICA.addUnit({
       "Tip: the Windows Recycle Bin has a maximum size per drive (right-click → **Properties**). If you often delete big files, the oldest deleted items are removed sooner than you might expect."
      ],
      pro:[
-      "Deleting usually removes only the file system’s pointer; the data blocks stay until overwritten. On hard drives this is why recovery tools sometimes work after the bin is emptied. On SSDs, the TRIM command lets the drive erase freed blocks in the background, so emptied-bin recovery is much less likely, so don’t count on it.",
+      "Deleting usually removes only the file system’s pointer; the data blocks stay until overwritten. On hard drives this is why recovery tools sometimes work after the bin is emptied. On SSDs, the TRIM command lets the drive erase freed blocks in the background, which makes recovery after emptying the bin much less likely. Don’t count on it.",
       "Conversely, “deleted” doesn’t mean “gone” for privacy: before selling or giving away a device, use the system’s full reset (which on modern encrypted devices discards the encryption key) rather than just emptying the bin.",
       "Organizations often add their own retention: Microsoft 365 administrators can change OneDrive’s retention, and some cloud services have a second-stage bin that administrators can restore from after the user’s bin is emptied. Apple suggests checking iCloud.com’s **Data Recovery** page (**Restore Files**) if a file isn’t in iCloud Drive’s Recently Deleted.",
       "Cleaning tools (Storage Sense on Windows, “empty Trash automatically” on Mac) shorten your safety window without telling you. Know whether they’re on.",
@@ -1378,7 +1378,7 @@ ICA.addUnit({
      starter:[
       "A good file name tells you what a file is, when it’s from, and which version it is, without opening it.",
       {list:[
-        "Dates as **YYYY-MM-DD** ([[iso-8601]]): `2026-04-03`. No confusion between countries, and files sort in time order.",
+        "Dates as **YYYY-MM-DD** ([[iso-8601]]): `2026-04-03`. There is no confusion between countries, and files sort in time order.",
         "Versions with leading zeros: `v01`, `v02` … `v10`.",
         "No spaces or special characters: use hyphens and underscores.",
         "Short but meaningful words, not codes only you understand."
@@ -1405,7 +1405,7 @@ ICA.addUnit({
      pro:[
       "Design names to be **parseable**: if every name is `date_project_content_version.ext`, a script (or a spreadsheet formula) can split on underscores into columns. That’s why guides reserve underscores as field separators and use hyphens inside fields. Keep fields in a fixed order and define controlled vocabularies (site codes, sample types) in the README.",
       "Separate **identity** from **status**: a name should say what a file is, not whether it’s approved. Track status through folders (`working/`, `submitted/`), version history, or a log. For collaborative work, a version-control system (such as Git, for code and text) or the version history in cloud editors records who changed what, which file names never can.",
-      "Edge cases: avoid leading dots (hidden on Mac/Linux), trailing spaces or dots (Windows strips them), reserved Windows names (`CON`, `PRN`, `AUX`, `NUL`, `COM1`…) and names differing only by case (collide on Windows and Mac). Non-ASCII characters can be stored in different Unicode normalization forms on different systems, so `café` may not match `café` after syncing between Mac and Linux.",
+      "Edge cases: avoid leading dots (hidden on Mac and Linux), trailing spaces or dots (Windows strips them), reserved Windows names (`CON`, `PRN`, `AUX`, `NUL`, `COM1`…) and names differing only by case (collide on Windows and Mac). Non-ASCII characters can be stored in different Unicode normalization forms on different systems, so `café` may not match `café` after syncing between Mac and Linux.",
       "For photos and scanned records, camera names (`IMG_4821`) are unique-ish but meaningless; batch-rename tools (built into Finder, PowerToys on Windows, photo managers) can prefix ISO dates taken from metadata.",
       "For large collections, consider a short code list in the README (site codes, people’s initials, sample types) and validate names automatically: a simple pattern such as `^\\d{4}-\\d{2}-\\d{2}_[a-z0-9-]+_[a-z0-9-]+_v\\d{2}\\.[a-z]+$` can flag names that break the convention before they spread."
      ]},
@@ -1426,7 +1426,7 @@ ICA.addUnit({
       {table:[
         ["Free tier (checked Nov 2026)","Shared with"],
         ["Google: up to 15 GB","Gmail, Google Drive and Google Photos together"],
-        ["Apple iCloud: 5 GB","iPhone/iPad backups, iCloud Photos, iCloud Drive, other app data"],
+        ["Apple iCloud: 5 GB","iPhone and iPad backups, iCloud Photos, iCloud Drive, other app data"],
         ["Microsoft OneDrive: 5 GB","OneDrive files and photos, Outlook.com attachments and Microsoft 365 apps"]
       ]},
       "Plans and prices change, so check your provider. When an account is full, uploads and syncing stop; with Google, Gmail can stop receiving mail. Look at what uses your space before paying: videos and old phone backups are common culprits, and cloud bins often still count.",
@@ -1515,10 +1515,10 @@ ICA.addUnit({
       {table:[
         ["Service","Link options","Roles"],
         ["Google Drive","**Restricted** (only people added) or **Anyone with the link**; some files can be **Public** on the web","Viewer, Commenter, Editor"],
-        ["OneDrive","**Anyone**, **People in your organization** (work/school), **Only people added** (older screens: **Specific people**)","Can view, Can review, Can edit"]
+        ["OneDrive","**Anyone**, **People in your organization** (work or school), **Only people added** (older screens: **Specific people**)","Can view, Can review, Can edit"]
       ]},
       "Things people don’t expect: Google Drive editors can reshare and change permissions by default (the owner can turn this off); viewers and commenters can download unless you turn that off; anyone who opens a link you shared can see your name and email as owner; and people who open an anyone-link without signing in appear anonymously.",
-      "On OneDrive, **expiry dates** and **passwords** on links are available to Microsoft 365 subscribers. To stop sharing: OneDrive → select the item → **Share** → remove the link or person, or choose **Remove access** to make it private again (older screens: details pane → **Manage access**). Google Drive → **Share** → change General access to **Restricted** or remove people.",
+      "On OneDrive, **expiry dates** and **passwords** on links are available to Microsoft 365 subscribers. To stop sharing in OneDrive, select the item, choose **Share**, and remove the link or person, or choose **Remove access** to make it private again (older screens: details pane → **Manage access**). In Google Drive, open **Share** and change General access to **Restricted**, or remove people.",
       {tip:"Review your **Shared** list a few times a year and remove links you no longer need."},
       "Teaching example: a parents’ group sharing a fundraising spreadsheet. The treasurer gets **Editor**; committee members get **Commenter**; everyone else gets a separate PDF summary, or **Viewer**. When the fundraiser ends, the owner removes access or changes the link to **Restricted**, so the list of families and payments doesn’t stay open indefinitely."
      ],
@@ -1568,7 +1568,7 @@ ICA.addUnit({
       "A [[backup]] is a copy of your important data kept in a separate, safe place. If your device is lost, stolen, broken or hit by [[ransomware]], you can get your files back.",
       "Things that *aren’t* backups on their own: a synced folder (deletions sync too), the Recycle Bin, a second copy on the same drive.",
       {list:["Mac: **Time Machine** to an external drive.","Windows: **File History** to an external drive, and **Windows Backup** to OneDrive.","iPhone: **iCloud Backup**.","Android: **Google backup**, plus a photo backup app."]},
-      {key:"Back up anything you’d miss — and unplug the backup drive when it’s done."},
+      {key:"Back up anything you’d miss, and unplug the backup drive when it’s done."},
       "Where to start if you have nothing: turn on your phone’s backup and photo backup today, then set up Time Machine or File History with an inexpensive external drive this week. Those two steps alone cover most of what people lose: photos, documents and contacts."
      ],
      builder:[
@@ -1601,7 +1601,7 @@ ICA.addUnit({
       "The [[rule-321]] is a simple test for your backups:",
       {list:["**3** copies of important files (the original and two backups)","**2** different kinds of storage (for example, an external drive and the cloud)","**1** copy off-site, away from where you live or work"]},
       "Why? So that no single disaster (a broken laptop, a burglary, a fire, a cloud account problem) can take every copy at once. The US agency CISA calls it “a trusted guideline”.",
-      {ex:"Photos on your phone (1) · copied every month to an external drive at home (2) · a second drive kept at a relative’s house, swapped a few times a year (3, off-site). A synced cloud photo service adds protection against a lost phone, but it follows deletions, so it doesn’t count as an independent copy.", label:"Example"},
+      {ex:"Photos on your phone (1). A copy made every month to an external drive at home (2). A second drive kept at a relative’s house and swapped a few times a year (3, off-site). A synced cloud photo service adds protection against a lost phone, but it follows deletions, so it doesn’t count as an independent copy.", label:"Example"},
       "The point is to spread risk. Any one place can fail: a laptop gets dropped, a drive dies, a house floods, an account gets locked. With three copies in different places, it takes several unlucky events at once to lose everything.",
       "You don’t need to reach 3-2-1 on day one. Two good copies is far better than one; add the third when you can."
      ],
@@ -1614,7 +1614,7 @@ ICA.addUnit({
       ]},
       {table:[
         ["Situation","Copy 1","Copy 2","Copy 3 (off-site)"],
-        ["Student","Laptop","Time Machine / File History drive","University or personal cloud backup"],
+        ["Student","Laptop","Time Machine or File History drive","University or personal cloud backup"],
         ["Family","Phone and computer","External drive at home","Cloud photo service, or a drive at a relative’s"],
         ["Small business","Office PC","Nightly external-drive backup","Cloud backup service or a rotated drive taken home"]
       ]},
@@ -1625,7 +1625,7 @@ ICA.addUnit({
       "3-2-1 was popularized in digital-photography and IT practice and is now standard guidance; some backup vendors extend it to **3-2-1-1-0**: add one **offline, air-gapped or immutable** copy (which ransomware can’t alter) and **zero** errors on verified restore tests.",
       "Immutable options include write-once object storage with retention locks, backup services with deletion delays, and drives physically disconnected. Rotation schemes (for example, two drives alternating weekly, one always off-site) give both off-site and offline copies cheaply.",
       "Count copies by **failure domain**, not by file count: same account, same device, same building, same credentials and same ransomware reach are each domains. A cloud backup tied to the same compromised account as your sync service may share a failure domain. CISA’s guidance adds: encrypt and physically secure backups, keep offline copies, and ensure you can roll back at least seven days and restore both fully and partially.",
-      "For small organizations, document the scheme: what is backed up, by which tool, how often, where each copy lives, who checks it and when restores were last tested. Auditors, insurers and incident responders will ask, and the document is what lets someone else restore the business if the usual person is unavailable.",
+      "For small organizations, document the scheme: what is backed up, by which tool, how often, where each copy is kept, who checks it and when restores were last tested. Auditors, insurers and incident responders will ask, and the document is what lets someone else restore the business if the usual person is unavailable.",
       "Review the scheme whenever equipment, staff or providers change."
      ]},
     related:["backup","restore-test","cloud-storage"], read:[{book:"ncsc", where:"“Backing up your data”"}],
@@ -1656,7 +1656,7 @@ ICA.addUnit({
      ],
      pro:[
       "Test at three levels: **file** (single item, frequently), **folder or app** (a project or photo library, occasionally) and **full system** (a whole device onto spare hardware or a virtual machine, rarely but realistically). CISA advises being able to restore both fully and partially, and to roll back at least seven days.",
-      "Measure what matters: time taken, data loss window (age of the newest restorable version), and whether you could do it without the original device, e.g., do you know the encryption password for the backup drive and the cloud account’s recovery codes if your phone (the second factor) is the thing that’s lost?",
+      "Measure what matters: time taken, data loss window (age of the newest restorable version), and whether you could do it without the original device. For example, do you know the encryption password for the backup drive and the cloud account’s recovery codes if your phone (the second factor) is the thing that’s lost?",
       "Keep a restore runbook: where backups are, credentials stored safely (a password manager plus an offline copy), steps for each tool, and contacts. For small organizations, schedule tests and record results; an untested backup should be treated as failed.",
       "For phones, a realistic test is restoring a backup onto a spare or reset device, or at least confirming in the provider’s web interface that backups are recent and include the expected data types. Because phone restores are usually all-or-nothing, rehearse the sign-in and two-factor steps you would need on a new phone, including where your recovery codes are."
      ]},
@@ -1668,7 +1668,7 @@ ICA.addUnit({
    {id:"folder", term:"Folder", def:"A container for files and other folders, also called a directory. Folders inside folders form a tree.", codex:"folders-paths"},
    {id:"file-extension", term:"File extension", def:"The letters after the last dot in a file name, such as `.pdf` or `.jpg`. They tell the system what kind of file it is and which app should open it.", codex:"file-extensions"},
    {id:"file-format", term:"File format", def:"The agreed way data is arranged inside a file. The extension is the label; the format is the actual arrangement.", codex:"file-formats"},
-   {id:"pdf", term:"PDF", def:"Portable Document Format: a fixed-layout document that looks the same on every device. An international standard (ISO 32000).", codex:"file-formats"},
+   {id:"pdf", term:"PDF", def:"Portable Document Format: a fixed-layout document that looks the same on every device. It is an international standard (ISO 32000).", codex:"file-formats"},
    {id:"path", term:"Path", def:"The full address of a file: every folder from the top of the tree down to the file, such as `/Users/amara/Documents/minutes.docx`.", codex:"folders-paths"},
    {id:"file-explorer", term:"File Explorer", def:"The Windows app for browsing, opening, moving and organizing files and folders.", codex:"folders-paths"},
    {id:"finder", term:"Finder", def:"The Mac app for browsing, opening, moving and organizing files and folders.", codex:"folders-paths"},
@@ -1684,7 +1684,7 @@ ICA.addUnit({
    {id:"restore", term:"Restore", def:"Getting files back from a backup, a bin or version history.", codex:"restore-test"},
    {id:"rule-321", term:"3-2-1 rule", def:"Keep 3 copies of important data, on 2 different kinds of storage, with 1 copy off-site.", codex:"rule-321"},
    {id:"external-drive", term:"External drive", def:"A hard drive or SSD in a small case that plugs into a computer, often by USB. Commonly used for backups.", codex:"backup"},
-   {id:"iso-8601", term:"ISO 8601", def:"The international standard for writing dates as year-month-day, such as 2026-04-03. Unambiguous, and sorts in time order.", codex:"file-naming"},
+   {id:"iso-8601", term:"ISO 8601", def:"The international standard for writing dates as year-month-day, such as 2026-04-03. It is unambiguous and sorts in time order.", codex:"file-naming"},
    {id:"metadata", term:"Metadata", def:"Data about data: a file’s size, dates, owner, and for photos sometimes the camera and location.", codex:"files"},
    {id:"open-format", term:"Open format", def:"A file format whose specification is published so anyone may build software to read and write it, such as CSV, PNG or PDF.", codex:"file-formats"},
    {id:"proprietary-format", term:"Proprietary format", def:"A file format controlled by one company, which may not publish full details, so it opens well mainly in that company’s apps.", codex:"file-formats"},
@@ -1722,7 +1722,7 @@ ICA.addUnit({
      {t:"Shrink photos to the smallest size", why:"That’s a job for image formats such as JPEG or HEIC."}]},
    {id:"t1u2-q05", lesson:"t1u2-l7", level:2, q:"Which file is the best example of an open format to keep a simple table readable for decades?", options:[
      {t:"inventory.csv", ok:true, why:"CSV is plain text with a widely documented layout; almost any software, now or later, can read it."},
-     {t:"inventory.pages", why:"A single-company format that opens properly mainly in Apple’s apps."},
+     {t:"inventory.pages", why:"It is a single-company format that opens properly mainly in Apple’s apps."},
      {t:"inventory.exe", why:"That’s a program, not a data format at all."},
      {t:"inventory.zip with no information about what’s inside", why:"A zip is just a container. What matters for the long term is the format of the files inside it."}]},
    {id:"t1u2-q06", lesson:"t1u2-l8", level:3, q:"Priya’s iPhone photos are .heic, and a city website rejects them. What’s the most reliable fix?", options:[
@@ -1741,23 +1741,23 @@ ICA.addUnit({
      {t:"Her document turned into a PDF", why:"Nothing converts the format. The issue is where the saved copy went."},
      {t:"Windows can’t open documents inside zips at all", why:"It can open them for reading; saving is where the trouble starts."}]},
    {id:"t1u2-q09", lesson:"t1u2-l7", level:3, q:"Tomás must send a volunteer schedule that three coordinators will keep updating, and a finished poster for a printer. What should he send?", options:[
-     {t:"The schedule as an editable or shared file; the poster as a PDF", ok:true, why:"Editable for things others will change; PDF for finished things that must look exact."},
+     {t:"The schedule as an editable or shared file; the poster as a PDF", ok:true, why:"Send an editable file for things others will change, and a PDF for finished things that must look exact."},
      {t:"Both as PDFs, so that nobody can change either of them by mistake", why:"The coordinators need to change the schedule, which PDFs make awkward."},
      {t:"Both as editable files", why:"A printer needs fixed layout and fonts; an editable file may shift or lack fonts."},
      {t:"Both as .txt files", why:"Plain text loses the poster’s design and the schedule’s layout."}]},
    /* Lesson 2 */
    {id:"t1u2-q10", lesson:"t1u2-l2", level:1, q:"What is a path?", options:[
-     {t:"The full address of a file on the computer", ok:true, why:"For example `C:\\Users\\Amara\\Documents\\minutes.docx`."},
+     {t:"The full address of a file on the computer", ok:true, why:"A path lists every folder down to the file, for example `C:\\Users\\Amara\\Documents\\minutes.docx`."},
      {t:"The app that opens a file when you double-click it", why:"That’s the default app, chosen from the extension."},
      {t:"A shortcut on the desktop", why:"A shortcut points to a path, but it’s a separate small file."},
      {t:"The size of a file in bytes", why:"Size is metadata, not location."}]},
    {id:"t1u2-q11", lesson:"t1u2-l2", level:2, q:"Which is a Windows path?", options:[
-     {t:"`C:\\Users\\Kenji\\Documents\\shop\\prices.xlsx`", ok:true, why:"Drive letter at the start, backslashes between folders: Windows style."},
-     {t:"`/Users/kenji/Documents/shop/prices.xlsx`", why:"Starts at / with forward slashes: macOS style."},
+     {t:"`C:\\Users\\Kenji\\Documents\\shop\\prices.xlsx`", ok:true, why:"It has a drive letter at the start and backslashes between folders, which is the Windows style."},
+     {t:"`/Users/kenji/Documents/shop/prices.xlsx`", why:"It starts at / and uses forward slashes, which is the macOS style."},
      {t:"`/home/kenji/Documents/shop/prices.xlsx`", why:"That’s the Linux style, with home folders under /home."},
      {t:"`https://kenji/Documents/prices.xlsx`", why:"That’s shaped like a web address, not a file path on a computer."}]},
    {id:"t1u2-q12", lesson:"t1u2-l9", level:1, q:"By default, what happens when you drag a file to another folder on the same drive?", options:[
-     {t:"It moves", ok:true, why:"Same drive: the file changes location and there’s still only one."},
+     {t:"It moves", ok:true, why:"On the same drive, the file changes location and there’s still only one."},
      {t:"It copies", why:"Copying is the default when dragging to a different drive."},
      {t:"A shortcut is made", why:"Shortcuts are only made if you ask (for example, holding Alt on Windows)."},
      {t:"A copy is made, and the original is renamed", why:"Dragging never renames anything. On the same drive the file simply moves to the new folder."}]},
@@ -1792,10 +1792,10 @@ ICA.addUnit({
      {t:"Ctrl + Z", why:"That undoes the last action."},
      {t:"Ctrl + S", why:"That saves an open document."}]},
    /* Lesson 3 */
-   {id:"t1u2-q19", lesson:"t1u2-l3", level:1, q:"How is 3 April 2026 written in ISO 8601?", options:[
+   {id:"t1u2-q19", lesson:"t1u2-l3", level:1, q:"How is April 3, 2026, written in ISO 8601?", options:[
      {t:"2026-04-03", ok:true, why:"Year, month, day, each with leading zeros."},
-     {t:"03-04-2026", why:"Day-month-year: ambiguous between countries, and doesn’t sort in time order."},
-     {t:"04-03-2026", why:"Month-day-year: also ambiguous and doesn’t sort correctly."},
+     {t:"03-04-2026", why:"This is day-month-year. It is ambiguous between countries and doesn’t sort in time order."},
+     {t:"04-03-2026", why:"This is month-day-year. It is also ambiguous and doesn’t sort correctly."},
      {t:"2026-4-3", why:"ISO 8601 uses two digits for month and day: 04 and 03."}]},
    {id:"t1u2-q20", lesson:"t1u2-l3", level:2, q:"Why do research data guides recommend `v01`, `v02` … instead of `v1`, `v2`?", options:[
      {t:"So versions sort in the right order in every program", ok:true, why:"Some programs compare names character by character and list v1, v10, v11, v2. With padding, the order is right everywhere."},
@@ -1803,9 +1803,9 @@ ICA.addUnit({
      {t:"So the newest version is always listed first", why:"Padding makes the order right, oldest to newest. It doesn’t put the newest at the top."},
      {t:"Because Windows doesn’t allow single-digit numbers in names", why:"Windows allows any digits in names."}]},
    {id:"t1u2-q21", lesson:"t1u2-l3", level:1, q:"Which file name follows the naming guidance best?", options:[
-     {t:"`2026-02-11_choir_concert-program_v03.pdf`", ok:true, why:"ISO date, project, content, padded version, no spaces or special characters."},
-     {t:"Choir program FINAL!!.pdf", why:"Spaces, exclamation marks, no date, and “final”."},
-     {t:"cp3.pdf", why:"Machine-friendly but meaningless to people."},
+     {t:"`2026-02-11_choir_concert-program_v03.pdf`", ok:true, why:"It has an ISO date, the project, the content, a padded version number, and no spaces or special characters."},
+     {t:"Choir program FINAL!!.pdf", why:"It has spaces, exclamation marks, no date, and “final”."},
+     {t:"cp3.pdf", why:"It is machine-friendly but meaningless to people."},
      {t:"11/02/2026 choir.pdf", why:"Slashes aren’t allowed in names and the date format is ambiguous."}]},
    {id:"t1u2-q22", lesson:"t1u2-l3", level:3, q:"Fatima’s folder has `notes final.docx`, `notes final2.docx` and `notes FINAL use this.docx`. What change would stop this happening again?", options:[
      {t:"Number the versions and note which one was sent", ok:true, why:"Version numbers (v01, v02…) always move forward, unlike “final”. Status like “sent” belongs in a note, a folder or the version history."},
@@ -1873,7 +1873,7 @@ ICA.addUnit({
      {t:"Nothing else, because each Google service has its own free storage", why:"It’s one shared allowance."},
      {t:"His phone’s camera", why:"The camera keeps working; only cloud uploads stop."},
      {t:"He can no longer see the photos already backed up", why:"Photos already in his library stay visible. What stops is new uploads, and mail and Drive that share the space."}]},
-   {id:"t1u2-q35", lesson:"t1u2-l4", level:3, q:"Mei edits the family’s shared `holiday-plan.xlsx` on her phone with no signal, while her brother edits it on his laptop. Afterwards the folder holds two copies, one with her phone’s name added. What should she do?", options:[
+   {id:"t1u2-q35", lesson:"t1u2-l4", level:3, q:"Mei edits the family’s shared `vacation-plan.xlsx` on her phone with no signal, while her brother edits it on his laptop. Afterwards the folder holds two copies, one with her phone’s name added. What should she do?", options:[
      {t:"Compare the two and merge the changes into one", ok:true, why:"That’s a sync conflict: both versions were kept so no work is lost. Merging by hand, then deleting the extra copy, completes it."},
      {t:"Delete the one with her phone’s name", why:"That throws away her own changes."},
      {t:"Delete both and start again", why:"That loses everyone’s work."},
@@ -1895,20 +1895,20 @@ ICA.addUnit({
      {t:"Back up 3 times a day, 2 days a week, 1 week a month", why:"The numbers count copies, storage types and off-site copies, not schedules."},
      {t:"3 external drives, all kept next to the computer", why:"Three drives in one place fail the off-site part."}]},
    {id:"t1u2-q39", lesson:"t1u2-l11", level:2, q:"Which built-in tool backs up a Mac to an external drive?", options:[
-     {t:"Time Machine", ok:true, why:"Found in System Settings → General → Time Machine."},
+     {t:"Time Machine", ok:true, why:"You find it in System Settings → General → Time Machine."},
      {t:"File History", why:"That’s the Windows tool."},
      {t:"iCloud Backup", why:"That backs up iPhones and iPads to iCloud."},
      {t:"Finder", why:"Finder browses files; it doesn’t schedule backups."}]},
    {id:"t1u2-q40", lesson:"t1u2-l5", level:2, q:"On a personal OneDrive account, how long can you usually restore a deleted file from the recycle bin?", options:[
      {t:"30 days", ok:true, why:"Microsoft states 30 days for personal accounts (93 days by default for work or school). Check your plan."},
      {t:"Forever", why:"Bins are emptied automatically after a set time."},
-     {t:"24 hours", why:"Much longer than that, but not unlimited."},
+     {t:"24 hours", why:"It is much longer than that, but not unlimited."},
      {t:"One year", why:"Personal accounts keep deleted items for 30 days."}]},
    {id:"t1u2-q41", lesson:"t1u2-l5", level:3, q:"A fire destroys a small store overnight, including its computer and the backup drive next to it. Which copy most likely survives?", options:[
      {t:"A second backup drive kept at the owner’s home", ok:true, why:"It is off-site: in a different building, so one fire can’t reach it. That is the “1” in 3-2-1."},
-     {t:"A USB stick in the store’s desk drawer", why:"Same building, so the same fire reaches it."},
+     {t:"A USB stick in the store’s desk drawer", why:"It is in the same building, so the same fire reaches it."},
      {t:"The Recycle Bin on the store computer", why:"It is part of the computer that burned."},
-     {t:"A copy in another folder on the same computer’s drive", why:"Same drive, same building: it is lost with the original."}]},
+     {t:"A copy in another folder on the same computer’s drive", why:"It is on the same drive in the same building, so it is lost with the original."}]},
    {id:"t1u2-q42", lesson:"t1u2-l5", level:3, q:"Sione’s only copies of his family photos are on his phone and in a cloud photo service that syncs with it. He accidentally deletes an album and doesn’t notice for three months. Why might the photos be gone?", options:[
      {t:"The deletion synced and the cloud bin’s time limit passed", ok:true, why:"Sync removed them everywhere, and recently-deleted bins only keep items for a limited time (often 30 days). An independent backup would still have them."},
      {t:"Cloud services automatically delete photos older than three months", why:"They don’t delete photos on their own; the deletion came from him and synced."},
@@ -1993,8 +1993,8 @@ ICA.addUnit({
    {id:"t1u2-q58", lesson:"t1u2-l10", level:1, q:"A colleague only needs to read the final version of a report. Which permission should she get?", options:[
      {t:"Viewer", ok:true, why:"Viewers can open and read. Give the lowest level that does the job."},
      {t:"Commenter", why:"She doesn’t need to suggest changes, so commenting is more than she needs."},
-     {t:"Editor", why:"Editors can change and delete content, and in Google Drive usually reshare it. Far more than reading needs."},
-     {t:"Owner", why:"Ownership is full control, and moves the file to her account. Not needed to read it."}]},
+     {t:"Editor", why:"Editors can change and delete content, and in Google Drive usually reshare it. That is far more than reading needs."},
+     {t:"Owner", why:"Ownership is full control, and moves the file to her account. She doesn’t need that to read it."}]},
    {id:"t1u2-q59", lesson:"t1u2-l10", level:2, q:"Kenji wants to send 300 vacation photos (1.5 GB) to his family. What works best?", options:[
      {t:"Share a cloud folder or album with them as Viewers", ok:true, why:"A link sends no copy, so size doesn’t matter, and they can see the photos straight away."},
      {t:"Attach all the photos to one email", why:"Many email services limit attachments to about 20 to 25 MB. 1.5 GB is far too big."},

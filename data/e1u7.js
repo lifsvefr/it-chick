@@ -344,7 +344,7 @@ ICA.addUnit({
     {id:"e1u7-l3-x2", type:"sort", q:"Is each sentence a **直接引用** (direct) or a **間接引用** (indirect)?", buckets:["直接引用","間接引用"], items:[
       {t:"佐藤（2019）は、「地域の図書館は、情報の入り口である」（p. 42）と述べている。", b:0, why:"Exact words in 「」 with a page number."},
       {t:"佐藤（2019）によると、地域の図書館は住民が情報に出会う場所だという。", b:1, why:"The idea in the writer’s words with ～によると…という, no 「」."},
-      {t:"地域の図書館の役割は、近年広がっていると指摘されている（佐藤 2019）。", b:1, why:"An idea reported with 指摘されている and a citation in brackets, no exact words."},
+      {t:"地域の図書館の役割は、近年広がっていると指摘されている（佐藤 2019）。", b:1, why:"An idea reported with 指摘されている and a citation in parentheses, no exact words."},
       {t:"佐藤（2019）が指摘するように、図書館は住民の学習を支えている。", b:1, why:"～が指摘するように introduces a reported idea, in the writer’s own words."},
       {t:"佐藤（2019）は図書館を「まちの居間」（p. 45）と呼んでいる。", b:0, why:"A short phrase copied exactly in 「」 with its page: still a direct quotation."}
     ]},
@@ -427,14 +427,14 @@ ICA.addUnit({
     ]},
     {h:"Citing in the text", body:[
       "Most Japanese reports in the humanities and social sciences use an **author–year** system ([[author-date]]), with the author’s family name only:",
-      {table:[["Situation","Common forms"],["Author in your sentence","山田（2020）は、～と述べている。"],["Author in brackets","～と指摘されている（山田 2020）。"],["With a page","（山田 2020: 45） or （山田 2020, p. 45）"],["Two authors","山田・佐藤（2019）"],["Three or more (in many styles)","山田ほか（2018）"],["Non-Japanese author","Smith（2019） or スミス（2019）, as the list has it"]]},
-      "In Japanese, brackets around the year are usually full-width （）, and ほか replaces the English “et al.” ([[et-al]]). Sciences and engineering often use **numbered** citations instead: a number in brackets or superscript after the sentence, and a list in order of first citation.",
+      {table:[["Situation","Common forms"],["Author in your sentence","山田（2020）は、～と述べている。"],["Author in parentheses","～と指摘されている（山田 2020）。"],["With a page","（山田 2020: 45） or （山田 2020, p. 45）"],["Two authors","山田・佐藤（2019）"],["Three or more (in many styles)","山田ほか（2018）"],["Non-Japanese author","Smith（2019） or スミス（2019）, as the list has it"]]},
+      "In Japanese, parentheses around the year are usually full-width （）, and ほか replaces the English “et al.” ([[et-al]]). Sciences and engineering often use **numbered** citations instead: a number in brackets or superscript after the sentence, and a list in order of first citation.",
       {ex:"…と報告されている[3]。\n…と報告されている3)。", label:"Two numbered forms you may see in science papers"}
     ]},
     {h:"Reference entries: one common pattern", body:[
       "Here is one common pattern in Japanese humanities and social sciences. Its key marks: 『』 for books and journal names, 「」 for articles and chapters. (The works are invented.)",
       {table:[["Type","Example entry"],["Book","山田花子（2020）『大学で学ぶということ』〇〇出版。"],["Journal article","佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。"],["Chapter in an edited book","田中一郎（2019）「地域の図書館の役割」鈴木明編『学びの場を考える』〇〇書房、23–41頁。"],["Web page","〇〇市（2024）「外国人住民のための生活ガイド」https://www.example.jp/guide（2026年10月1日閲覧）"]]},
-      "Look at what is fixed and what varies. Fixed in almost every Japanese style: author, year, title, where it appeared (publisher, or journal with volume, issue and pages). For web pages, add the URL with the date you viewed it ([閲覧日]{えつらんび} or 参照日). What varies: whether the year goes in brackets or at the end, commas or periods between parts, 頁 or pp., and whether 『』「」 are used at all.",
+      "Look at what is fixed and what varies. Fixed in almost every Japanese style: author, year, title, where it appeared (publisher, or journal with volume, issue and pages). For web pages, add the URL with the date you viewed it ([閲覧日]{えつらんび} or 参照日). What varies: whether the year goes in parentheses or at the end, commas or periods between parts, 頁 or pp., and whether 『』「」 are used at all.",
       "For comparison, entries in the style of SIST 02 put the parts in a fixed order, separated by periods and commas. They look roughly like this (check the guide itself before using it):",
       {ex:"山田花子. 大学で学ぶということ. 〇〇出版, 2020, 210p.\n佐藤健. 大学生の学習時間とアルバイト. 〇〇大学教育研究紀要. 2021, no.12, p.45-60.", label:"SIST 02-style entries (approximate)", mono:true},
       "Sources in other languages are usually listed in their own conventions. For example, list an English book in APA form, with half-width punctuation. List Japanese books in Japanese conventions.",
@@ -451,14 +451,14 @@ ICA.addUnit({
       {table:[["Pair","Where you often see it"],["、。","Most general writing, newspapers, humanities and social sciences"],["，．","Many science and engineering papers and journals"],["，。","Some textbooks and official documents (the older official guideline, 公用文作成の要領 of 1952, said to use 「，」 as the comma in horizontal writing)"]]},
       "Japan’s current official guidance, **公用文作成の考え方** (Council for Cultural Affairs, 2022), says to use 「。」 and 「、」 as the rule. In horizontal writing, 「，」 may be used for the comma, but **a document should not mix the two**. It adds that 「．」 is not used as a period except where academic or specialist needs call for it, and that text in Western languages uses 「,」 and 「.」. This is guidance for government writing, but it reflects wider practice.",
       {key:"Pick one pair (the one your teacher, department or journal uses) and use it everywhere in the document, including captions and notes."},
-      "Other marks ([[kakko|括弧]] and more) you will use. 「」 is for quotations and article titles. 『』 is for book and journal titles and for quotations inside quotations. Full-width （） is for brackets in Japanese text. 「・」 (中黒, *nakaguro*) separates parallel nouns or the parts of a foreign name (ジョン・スミス). 「～」 is for ranges (10～20人). Japanese text has no spaces between words, and none after 「、」 or 「。」.",
+      "Other marks ([[kakko|括弧]] and more) you will use. 「」 is for quotations and article titles. 『』 is for book and journal titles and for quotations inside quotations. Full-width （） is for parentheses in Japanese text. 「・」 (中黒, *nakaguro*) separates parallel nouns or the parts of a foreign name (ジョン・スミス). 「～」 is for ranges (10～20人). Japanese text has no spaces between words, and none after 「、」 or 「。」.",
       {tip:"Most Japanese input methods let you choose which punctuation pair your keyboard types. Look for a setting named 句読点 in your keyboard or IME settings, and set it once instead of fixing every mark by hand."}
     ]},
     {h:"Full-width and half-width: 全角 and 半角", body:[
       "Computers draw Japanese characters in squares of equal width: **[[zenkaku-hankaku|全角]]**（ぜんかく, *zenkaku*, full-width）. Latin letters and digits normally take half that width: **[半角]{はんかく}** (*hankaku*, half-width). Many characters exist in both forms: ２０２６ and 2026, ＡＩ and AI.",
       {fig:'<svg viewBox="0 0 340 210"><text x="170" y="20" text-anchor="middle">全角 vs 半角</text><text class="s" x="20" y="50">全角 (each in a full square)</text><rect class="d-lup" x="20" y="58" width="30" height="30" stroke-width="1.5"/><rect class="d-lup" x="50" y="58" width="30" height="30" stroke-width="1.5"/><rect class="d-lup" x="80" y="58" width="30" height="30" stroke-width="1.5"/><rect class="d-lup" x="110" y="58" width="30" height="30" stroke-width="1.5"/><rect class="d-lup" x="140" y="58" width="30" height="30" stroke-width="1.5"/><text x="35" y="78" text-anchor="middle">２</text><text x="65" y="78" text-anchor="middle">０</text><text x="95" y="78" text-anchor="middle">２</text><text x="125" y="78" text-anchor="middle">６</text><text x="155" y="78" text-anchor="middle">年</text><text class="s" x="20" y="120">半角 digits (half a square each)</text><rect class="d-sage" x="20" y="128" width="15" height="30" stroke-width="1.5"/><rect class="d-sage" x="35" y="128" width="15" height="30" stroke-width="1.5"/><rect class="d-sage" x="50" y="128" width="15" height="30" stroke-width="1.5"/><rect class="d-sage" x="65" y="128" width="15" height="30" stroke-width="1.5"/><rect class="d-lup" x="80" y="128" width="30" height="30" stroke-width="1.5"/><text x="27.5" y="148" text-anchor="middle">2</text><text x="42.5" y="148" text-anchor="middle">0</text><text x="57.5" y="148" text-anchor="middle">2</text><text x="72.5" y="148" text-anchor="middle">6</text><text x="95" y="148" text-anchor="middle">年</text><text class="s" x="20" y="186">Choose one for digits and keep it.</text><text class="s" x="20" y="202">Kanji, kana and 、。 are always 全角.</text></svg>', alt:"Two rows of boxes. Top: 2026年 written with full-width digits, each digit in a full square. Bottom: the same with half-width digits, each digit in half a square, and 年 in a full square. Notes: choose one width for digits and keep it; kanji, kana and 、。 are always full-width.", cap:"Full-width digits look like kanji-sized blocks; half-width digits are narrow."},
       "The rules most guides agree on:",
-      {list:["**Kanji, kana and Japanese punctuation** are always full-width.","**Katakana** is always full-width. Half-width katakana (ﾚﾎﾟｰﾄ) is for old systems, not reports.","**Digits and Latin letters**: many guides and journals prefer half-width (2026年, 45%, SNS), and some prefer full-width, especially for single digits. Either way, **be consistent**.","**Brackets** in Japanese text are usually full-width （）."]},
+      {list:["**Kanji, kana and Japanese punctuation** are always full-width.","**Katakana** is always full-width. Half-width katakana (ﾚﾎﾟｰﾄ) is for old systems, not reports.","**Digits and Latin letters**: many guides and journals prefer half-width (2026年, 45%, SNS), and some prefer full-width, especially for single digits. Either way, **be consistent**.","**Parentheses** in Japanese text are usually full-width （）."]},
       "公用文作成の考え方 (2022) sets no fixed rule for full-width or half-width digits. It asks writers to be consistent within a document, and it notes that mixing them can look uneven. It recommends half-width digits for data and amounts, partly because computers may not read full-width digits as numbers.",
       {ex:"✗ ２０２６年の調査では、45％の学生が…\n✓ 2026年の調査では、45%の学生が…", label:"Mixed widths, then consistent half-width"}
     ]},
@@ -501,7 +501,7 @@ ICA.addUnit({
     {id:"e1u7-l4-x5", type:"match", q:"Match each mark to its main use in Japanese academic writing.", pairs:[
       ["「」","Quotations, and titles of articles or chapters","「」 is the basic quotation mark, also used for shorter works such as articles."],
       ["『』","Book and journal titles, and quotations inside quotations","『』 marks whole publications and replaces 「」 inside a quotation."],
-      ["（）","Notes and in-text citations such as （山田 2020）","Full-width round brackets hold supplementary information and citations."],
+      ["（）","Notes and in-text citations such as （山田 2020）","Full-width parentheses hold supplementary information and citations."],
       ["・","Separating parallel nouns or parts of a foreign name","中黒 separates items (日本・韓国・中国) and names (ジョン・スミス)."]
     ]},
     {id:"e1u7-l4-x6", type:"mcq", q:"Raúl is writing a 横書き report and has to give a statistic. Which sentence follows the common advice for numbers?", options:[
@@ -511,7 +511,7 @@ ICA.addUnit({
       {t:"2023年の調査では、回答者の三十八%がオンライン授業を希望した。", why:"Kanji numerals mixed with Arabic digits and a % sign: inconsistent and hard to read."}
     ]},
     {id:"e1u7-l4-x7", type:"spot", q:"Kofi’s teacher asked for the common humanities pattern with 、。 throughout. Tap each part of his reference list that **breaks the pattern or is inconsistent**. Some parts are fine. (The works are invented.)", ask:"problem", parts:[
-      {t:"山田花子（2020）『大学で学ぶということ』〇〇出版。", flag:false, why:"Author, year in brackets, book title in 『』, publisher, 。: fine."},
+      {t:"山田花子（2020）『大学で学ぶということ』〇〇出版。", flag:false, why:"Author, year in parentheses, book title in 『』, publisher, 。: fine."},
       "\n",
       {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号，45–60頁．", flag:true, why:"This entry uses ，． while the rest uses 、。. Use one pair throughout, here 、。."},
       "\n",
@@ -811,7 +811,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Japanese reports end with a list of sources, usually headed **参考文献**. There is no single national style: your teacher, department or journal decides the format.",
-      "A common pattern in the humanities and social sciences: author, year in brackets, then the title, with **『』 for books and journals** and **「」 for articles and chapters**: 山田花子（2020）『大学で学ぶということ』〇〇出版。 In the text you cite 山田（2020） or （山田 2020）.",
+      "A common pattern in the humanities and social sciences: author, year in parentheses, then the title, with **『』 for books and journals** and **「」 for articles and chapters**: 山田花子（2020）『大学で学ぶということ』〇〇出版。 In the text you cite 山田（2020） or （山田 2020）.",
       "Japanese entries are often listed in **五十音順**, the あいうえお order of the authors’ names by their reading, followed by other-language works in alphabetical order.",
       {key:"Find your rules, follow one format consistently, and make the list match the citations in the text."}
      ],
@@ -824,7 +824,7 @@ ICA.addUnit({
      ],
      pro:[
       "**SIST 02** (参照文献の書き方), one of the SIST standards issued by the Japan Science and Technology Agency (JST) for science and technology information, was last revised in 2007. JST states that the SIST project ended at the end of fiscal year 2011 and that the documents will not be updated. Many university libraries still cite it in guides, and some journals’ rules derive from it, but it is no longer maintained; refer to it only when your rules point to it.",
-      "Japanese journals publish their own 執筆要領 or 投稿規定, which often differ in small details: year in brackets after the author or at the end; commas, periods or 、。 between elements; 頁 or pp.; whether 『』 and 「」 are used. Many fields use an international style (APA in psychology, for example), sometimes with a Japanese adaptation. A reference manager with the right citation style file (CSL) helps, but Japanese metadata often comes out with errors: missing readings, wrong name order, wrong brackets.",
+      "Japanese journals publish their own 執筆要領 or 投稿規定, which often differ in small details: year in parentheses after the author or at the end; commas, periods or 、。 between elements; 頁 or pp.; whether 『』 and 「」 are used. Many fields use an international style (APA in psychology, for example), sometimes with a Japanese adaptation. A reference manager with the right citation style file (CSL) helps, but Japanese metadata often comes out with errors: missing readings, wrong name order, wrong brackets.",
       "Mixed-language lists: one common practice lists Japanese works first in 五十音順 and then other-language works alphabetically; another sorts everything alphabetically by romanized name. Romanization itself varies (Hepburn and other systems; long vowels marked or not), which is one reason guides prefer 五十音順 for Japanese works.",
       "Web sources need a date of access (閲覧日 or 参照日) in most Japanese styles, because pages change. Where a DOI exists (J-STAGE articles often have one), many styles prefer it to a URL."
      ]},
@@ -842,11 +842,11 @@ ICA.addUnit({
      builder:[
       {table:[["Pair","Common in"],["、。","most writing, humanities, social sciences"],["，．","many science and engineering papers"],["，。","some textbooks and official documents"]]},
       "Japan’s current guidance for official writing, 公用文作成の考え方 (2022), uses 「。」 and 「、」 as the rule, allows 「，」 in horizontal writing, and asks that a document not mix them. It also says 「．」 is not used as a period except where academic or specialist needs require it.",
-      "Other marks: 「」 is for quotations and article titles; 『』 is for book and journal titles and for quotations inside quotations; （） are full-width brackets; ・ (中黒) goes between parallel nouns and between parts of foreign names; ～ marks ranges. Japanese has no spaces between words or after 、。.",
+      "Other marks: 「」 is for quotations and article titles; 『』 is for book and journal titles and for quotations inside quotations; （） are full-width parentheses; ・ (中黒) goes between parallel nouns and between parts of foreign names; ～ marks ranges. Japanese has no spaces between words or after 、。.",
       "Widths: kanji, kana and Japanese punctuation are full-width; never use half-width katakana (ｱｲｳ) in reports. For digits and Latin letters, many guides prefer half-width (2026年, 45%), some full-width; be consistent. In 縦書き, use kanji numerals (二〇二六年) and always 、。."
      ],
      pro:[
-      "公用文作成の考え方 (文化審議会建議, 7 January 2022) replaced 公用文作成の要領 (a 1951 recommendation, sent to ministries by the Cabinet Secretariat in 1952) as the government’s reference for official documents; a Cabinet notice of 11 January 2022 abolished the old guideline. Part Ⅰ, 5 (1) of the 建議 states: 句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。横書きでは、読点に「，」（コンマ）を用いてもよい。ただし、一つの文書内でどちらかに統一する。 Its explanation adds that 「，」 may be used in horizontal writing depending on circumstances, that the two should not be mixed, that 「．」 is not used as a period except where academic or specialist needs require it, and that Western-language text uses 「,」 and 「.」. The old 要領 had said that horizontal official writing uses 「，」 as the comma (with 「。」), which is one reason the ，。 combination is still seen in official documents and some textbooks.",
+      "公用文作成の考え方 (文化審議会建議, January 7, 2022) replaced 公用文作成の要領 (a 1951 recommendation, sent to ministries by the Cabinet Secretariat in 1952) as the government’s reference for official documents; a Cabinet notice of January 11, 2022, abolished the old guideline. Part Ⅰ, 5 (1) of the 建議 states: 句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。横書きでは、読点に「，」（コンマ）を用いてもよい。ただし、一つの文書内でどちらかに統一する。 Its explanation adds that 「，」 may be used in horizontal writing depending on circumstances, that the two should not be mixed, that 「．」 is not used as a period except where academic or specialist needs require it, and that Western-language text uses 「,」 and 「.」. The old 要領 had said that horizontal official writing uses 「，」 as the comma (with 「。」), which is one reason the ，。 combination is still seen in official documents and some textbooks.",
       "On digits (item 4「数字の使い方」), the guidance uses Arabic numerals in horizontal writing, sets no fixed rule for full-width or half-width, asks for consistency within a document, notes that mixing can produce uneven spacing depending on the font, and recommends half-width digits for data and amounts, partly because full-width digits may not be processed as numbers.",
       "These are rules for government writing, not for universities or journals, but they show the current official view and are widely referenced. Science and engineering journals often specify ，． in their 投稿規定; humanities journals more often specify 、。. Japanese input methods have a setting for the punctuation pair (look for 句読点 in the IME settings), which prevents accidental mixing.",
       "In 縦書き, fonts draw rotated forms of brackets and dashes, numbers are written in kanji (either 二〇二六 digit by digit or 二千二十六 with place values; styles differ), and short Latin sequences may be set upright with 縦中横. Word processors do not convert digits to kanji automatically."
@@ -1118,7 +1118,7 @@ ICA.addUnit({
    {id:"e1u7-q33", lesson:"e1u7-l4", level:2, q:"Which is never appropriate in a Japanese report?", options:[
      {t:"Half-width katakana such as ﾚﾎﾟｰﾄ", ok:true, why:"Half-width katakana is a leftover from old systems; reports use full-width katakana."},
      {t:"Half-width digits such as 2026年", why:"Many guides and journals prefer half-width digits."},
-     {t:"Full-width brackets （） around a citation", why:"Full-width brackets are normal in Japanese text."},
+     {t:"Full-width parentheses （） around a citation", why:"Full-width parentheses are normal in Japanese text."},
      {t:"「」 around a short quotation", why:"That is the standard quotation mark."}
    ]},
    {id:"e1u7-q34", lesson:"e1u7-l4", level:1, q:"In 縦書き (vertical writing), how are numbers usually written?", options:[

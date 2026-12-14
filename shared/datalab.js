@@ -89,7 +89,7 @@ DL.explainSql = function(msg, code){
   }
   if ((x = /no such table: (\S+)/.exec(m))) return "There’s no table called “" + x[1] + "”. The tables here are listed above the editor (check the spelling, including any final s).";
   if ((x = /no such function: (\S+)/.exec(m))) return "SQLite has no function called " + x[1] + ". Check the spelling; SQLite’s functions include COUNT, SUM, AVG, MIN, MAX, ROUND, LENGTH, UPPER, LOWER and SUBSTR.";
-  if (/wrong number of arguments to function/.test(m)) return "A function has the wrong number of values in its brackets. For example ROUND(x, 1) takes two, COUNT(*) and SUM(kg) take one.";
+  if (/wrong number of arguments to function/.test(m)) return "A function has the wrong number of values in its parentheses. For example ROUND(x, 1) takes two, COUNT(*) and SUM(kg) take one.";
   if (/ORDER BY term out of range/.test(m)) return "ORDER BY with a number means “sort by that column of the result” (ORDER BY 2 is the second column), and there aren’t that many columns.";
   if (/do not have the same number of result columns/.test(m)) return "Both sides of UNION must select the same number of columns.";
   if (/misuse of aggregate|aggregate functions are not allowed in the GROUP BY/.test(m)) return "COUNT, SUM, AVG, MIN and MAX can’t go in WHERE (or GROUP BY). WHERE works on single rows, before grouping. To filter on a total, use HAVING after GROUP BY, for example … GROUP BY crop HAVING AVG(kg) > 3.";
@@ -290,13 +290,13 @@ DL.explainR = function(err, ctx){
   if (err.kind === "parse"){
     if (/unexpected end of input/.test(m)) return "R reached the end while still waiting for something: a closing bracket ) ] }, or a closing quote.";
     if (/INCOMPLETE_STRING/.test(m)) return "A quote isn’t closed: text needs a quote at both ends, like \"Yes\".";
-    if (/pipe operator requires a function call/.test(m)) return "After |> R needs a function call with brackets: d |> head(), not d |> head.";
-    if (/unexpected ','/.test(m)) return "There’s a comma where R didn’t expect one. R writes decimals with a period (12.5, not 12,5), and commas only go between the arguments inside brackets.";
+    if (/pipe operator requires a function call/.test(m)) return "After |> R needs a function call with parentheses: d |> head(), not d |> head.";
+    if (/unexpected ','/.test(m)) return "There’s a comma where R didn’t expect one. R writes decimals with a period (12.5, not 12,5), and commas only go between the arguments inside parentheses.";
     if (/unexpected symbol/.test(m)) return "Two things are next to each other with nothing between them. Often a missing comma between arguments, a missing operator (+, *), a missing bracket on the line before, or two commands on one line without a ; between them.";
     if (/unexpected string constant/.test(m)) return "There’s a piece of text in quotes where R didn’t expect one. Usually a comma is missing before it.";
     if (/unexpected numeric constant/.test(m)) return "There’s a number where R didn’t expect one. Usually a comma or an operator is missing before it.";
-    if (/unexpected '\)'/.test(m)) return "There’s a closing bracket ) with no matching opening one, or a comma right before it.";
-    if (/unexpected '\]'/.test(m)) return "There’s a ] with no matching [, or brackets of the wrong kind: c( ) uses round brackets, d[ ] uses square ones.";
+    if (/unexpected '\)'/.test(m)) return "There’s a closing parenthesis ) with no matching opening one, or a comma right before it.";
+    if (/unexpected '\]'/.test(m)) return "There’s a ] with no matching [, or brackets of the wrong kind: c( ) uses parentheses, d[ ] uses square brackets.";
     if (/unexpected '\}'/.test(m)) return "There’s a closing brace } that doesn’t match an opening {.";
     if (/unexpected '='/.test(m)) return "An = is in the wrong place. To store a value, use <- (or =) at the start of a line; to compare, use ==.";
     if (/'=>' is disabled|unexpected '=>'/.test(m)) return "=> isn’t an R operator. “Greater than or equal to” is written >= (and “less than or equal to” is <=).";

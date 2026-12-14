@@ -36,7 +36,7 @@ ICA.addUnit({id:"e3u8",
          body:[
             {lead:"You already know the 80 N5 kanji from Unit 4. Common JLPT N4 lists add about 170 more. The list used in this course and its Kanji Lab has exactly 167, so by the end of this unit you will have met about 250 kanji."},
             "What does N4 reading look like? The JLPT describes it like this: at N4 you can “read and understand passages on familiar daily topics written in basic vocabulary and kanji”. That means notices, short emails, simple stories and instructions. You will read all four near the end of this unit.",
-            "The new kanji are friendly. According to the kanji dictionary KANJIDIC, 150 of the 167 are taught in the first three years of Japanese primary school. Many of them write words you can already say: [私]{わたし} (I), [家]{いえ} (house), [駅]{えき} (station), [魚]{さかな} (fish), [映]{えい}[画]{が} (movie). Learning the kanji for a word you already know is the easiest kind of kanji study."
+            "The new kanji are friendly. According to the kanji dictionary KANJIDIC, 150 of the 167 are taught in the first three years of Japanese elementary school. Many of them write words you can already say: [私]{わたし} (I), [家]{いえ} (house), [駅]{えき} (station), [魚]{さかな} (fish), [映]{えい}[画]{が} (movie). Learning the kanji for a word you already know is the easiest kind of kanji study."
           ]},
         {h:"How this unit is organized",
          body:[
@@ -299,11 +299,11 @@ ICA.addUnit({id:"e3u8",
               "For each one, circle the part you think is the meaning part, and write its hint (person, water, moving…).",
               "Check the radical on Jisho.org: type the kanji, then “#kanji” (for example, “住 #kanji”). Note any surprises, like 問 under 口.",
               "Model line: 「住: meaning part 亻 (person). Jisho: radical 人. No surprise.」",
-              "Check: one line per kanji; the part you chose, its hint, the dictionary’s radical, and a note when they differ."
+              "Check yours. Write one line per kanji, with the part you chose, its hint, the dictionary’s radical, and a note when they differ."
             ],
            write:"Kanji… my meaning part… Jisho’s radical… surprise?"},
           {t:"Make a look-alike page",
-           how:["Choose three look-alike sets from this lesson (for example 待・持・特, 貸・借, 犬・大).", "Write each kanji three times, and next to it one word with its reading: [待]{ま}つ, [持]{も}つ, [特]{とく}に.", "Model line: 「貸 (かす, lend: 貝 at the bottom) · 借 (かりる, borrow: 亻 on the left)」", "Check: every kanji has a word and a reading; you wrote the part that tells it apart."],
+           how:["Choose three look-alike sets from this lesson (for example 待・持・特, 貸・借, 犬・大).", "Write each kanji three times, and next to it one word with its reading: [待]{ま}つ, [持]{も}つ, [特]{とく}に.", "Model line: 「貸 (かす, lend: 貝 at the bottom) · 借 (かりる, borrow: 亻 on the left)」", "Check yours. Every kanji has a word and a reading, and you wrote the part that tells it apart."],
            write:"Set 1… Set 2… Set 3…"},
           {t:"Start the N4 deck",
            how:["Open the Kanji Lab and choose the N4 kanji deck. Keep the default of 10 new cards a day.", "Do one session today and one tomorrow. Choose Again whenever you didn’t really know a card."],
@@ -428,7 +428,7 @@ ICA.addUnit({id:"e3u8",
             "Write two sentences in Japanese: (a) My older brother is a doctor. (b) He works at a hospital. Use [働]{はたら}いています for “works”. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 3",
-         body:["**Answers to Your turn 3.** (a) 「[兄]{あに}は[医]{い}[者]{しゃ}です。」 (b) 「[病]{びょう}[院]{いん}で[働]{はたら}いています。」 Check: [兄]{あに} for your own brother; で for the place where someone works; びょういん with a small ょ. You can join the two with で: 「[兄]{あに}は[医]{い}[者]{しゃ}で、[病]{びょう}[院]{いん}で[働]{はたら}いています。」"]},
+         body:["**Answers to Your turn 3.** (a) 「[兄]{あに}は[医]{い}[者]{しゃ}です。」 (b) 「[病]{びょう}[院]{いん}で[働]{はたら}いています。」 Check that you used [兄]{あに} for your own brother, で for the place where someone works, and びょういん with a small ょ. You can join the two with で: 「[兄]{あに}は[医]{い}[者]{しゃ}で、[病]{びょう}[院]{いん}で[働]{はたら}いています。」"]},
         {h:"Read it: Rui’s family",
          body:[
             "Read this short text about a family. It uses many of the kanji in this lesson.",
@@ -570,11 +570,11 @@ ICA.addUnit({id:"e3u8",
               "Use at least four kanji from this lesson, with furigana where you’re unsure.",
               "Then write one question you could ask a friend about their family, using お[兄]{にい}さん, お[姉]{ねえ}さん, [弟]{おとうと}さん or [妹]{いもうと}さん.",
               "Model: 「[私]{わたし}の[家]{か}[族]{ぞく}は[四]{よ}[人]{にん}です。[姉]{あね}は[会]{かい}[社]{しゃ}[員]{いん}です。[弟]{おとうと}は[大]{だい}[学]{がく}[生]{せい}です。」 Question: 「[妹]{いもうと}さんは[何]{なん}[歳]{さい}ですか。」",
-              "Check: plain words ([兄]{あに}, [姉]{あね}, [弟]{おとうと}, [妹]{いもうと}) for your own family; お[兄]{にい}さん, お[姉]{ねえ}さん, [弟]{おとうと}さん, [妹]{いもうと}さん for a friend’s; 〜人 read にん after a number (四人 is よにん)."
+              "Check yours. Use the plain words ([兄]{あに}, [姉]{あね}, [弟]{おとうと}, [妹]{いもうと}) for your own family, and お[兄]{にい}さん, お[姉]{ねえ}さん, [弟]{おとうと}さん, [妹]{いもうと}さん for a friend’s. After a number, 〜人 is read にん (四人 is よにん)."
             ],
            write:"Sentence 1… 2… 3… 4… My question…"},
           {t:"People you meet this week",
-           how:["List five people you meet or see this week by their job, using 〜員, 〜者 or 〜家 where you can: [駅]{えき}[員]{いん}, [店]{てん}[員]{いん}, [医]{い}[者]{しゃ}…", "Write one sentence about each: [駅]{えき}の[店]{てん}[員]{いん}は[親]{しん}[切]{せつ}でした。", "Check: each word has its reading; you used です or でした at the end."],
+           how:["List five people you meet or see this week by their job, using 〜員, 〜者 or 〜家 where you can: [駅]{えき}[員]{いん}, [店]{てん}[員]{いん}, [医]{い}[者]{しゃ}…", "Write one sentence about each: [駅]{えき}の[店]{てん}[員]{いん}は[親]{しん}[切]{せつ}でした。", "Check yours. Each word has its reading, and each sentence ends in です or でした."],
            write:"1 … 2 … 3 … 4 … 5 …"}
         ],
        proof:"Four sentences about a family and one question about a friend’s family. Five people described with 〜員, 〜者 or 〜家."},
@@ -815,7 +815,7 @@ ICA.addUnit({id:"e3u8",
               "Add one time word to each: [朝]{あさ}, [昼]{ひる}, [夕]{ゆう}[方]{がた} or [夜]{よる}.",
               "If you live somewhere without four seasons, write about the seasons you do have, or about a place you would like to visit.",
               "Model: 「[夏]{なつ}は[夜]{よる}も[暑]{あつ}いです。[冬]{ふゆ}は[朝]{あさ}[早]{はや}く[起]{お}きるのが[大]{たい}[変]{へん}です。」",
-              "Check: は after each season; an adjective or verb at the end in the polite form; furigana where you are unsure."
+              "Check yours. Each season takes は, each sentence ends in an adjective or verb in the polite form, and you added furigana where you are unsure."
             ],
            write:"[春]{はる}は… [夏]{なつ}は… [秋]{あき}は… [冬]{ふゆ}は…"},
           {t:"Read a real calendar or schedule",
@@ -959,8 +959,8 @@ ICA.addUnit({id:"e3u8",
              why:"青 covers blue and some greens, and the “go” light is called [青]{あお}[信]{しん}[号]{ごう}."},
             {t:"Wait: 青 means blue, and blue means stop",
              why:"There is no blue stop light. The red light, [赤]{あか}[信]{しん}[号]{ごう}, means stop."},
-            {t:"Get ready to stop: it is the amber light",
-             why:"The amber light is yellow, [黄]{き}[色]{いろ}. [青]{あお}[信]{しん}[号]{ごう} is the go light."},
+            {t:"Get ready to stop: it is the yellow light",
+             why:"The yellow light is [黄]{き}[色]{いろ}, not 青. [青]{あお}[信]{しん}[号]{ごう} is the go light."},
             {t:"Nothing: it is the name of a street",
              why:"[信]{しん}[号]{ごう} is a traffic light, and [青]{あお}[信]{しん}[号]{ごう} is its go signal."}
           ]},
@@ -1032,7 +1032,7 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Use the nature, color and animal kanji to describe what you see.",
        tasks:[
           {t:"Five things outside",
-           how:["Look out of a window or go for a short walk. Write five sentences about what you see, with at least one color and one nature kanji in each.", "Model: 「[空]{そら}が[青]{あお}いです。[赤]{あか}い[花]{はな}がさいています。[黒]{くろ}い[犬]{いぬ}が[歩]{ある}いています。」", "Check: い-adjectives straight before the noun ([赤]{あか}い[花]{はな}); が for what you see happening; furigana on every N4 kanji."],
+           how:["Look out of a window or go for a short walk. Write five sentences about what you see, with at least one color and one nature kanji in each.", "Model: 「[空]{そら}が[青]{あお}いです。[赤]{あか}い[花]{はな}がさいています。[黒]{くろ}い[犬]{いぬ}が[歩]{ある}いています。」", "Check yours. い-adjectives go straight before the noun ([赤]{あか}い[花]{はな}), what you see happening takes が, and every N4 kanji has furigana."],
            write:"1 … 2 … 3 … 4 … 5 …"},
           {t:"Food words with animals",
            how:["Find four food words with 牛, 鳥, 魚 or 肉 on a menu, a package or a store website.", "Write each word with its reading, and mark the animal kanji on or kun."],
@@ -1098,7 +1098,7 @@ ICA.addUnit({id:"e3u8",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["室", "room", "On シツ", "[教]{きょう}[室]{しつ} classroom · [和]{わ}[室]{しつ} Japanese-style room · [会]{かい}[議]{ぎ}[室]{しつ} meeting room"],
                 ["館", "large building, hall", "On カン", "[図]{と}[書]{しょ}[館]{かん} library · [映]{えい}[画]{が}[館]{かん} movie theater · [旅]{りょ}[館]{かん} Japanese-style inn"],
-                ["院", "institution", "On イン", "[病]{びょう}[院]{いん} hospital · [大]{だい}[学]{がく}[院]{いん} graduate school · [入]{にゅう}[院]{いん} going into hospital"],
+                ["院", "institution", "On イン", "[病]{びょう}[院]{いん} hospital · [大]{だい}[学]{がく}[院]{いん} graduate school · [入]{にゅう}[院]{いん} being admitted to the hospital"],
                 ["堂", "hall", "On ドウ", "[食]{しょく}[堂]{どう} cafeteria, dining hall · [講]{こう}[堂]{どう} auditorium"]
               ]},
             "These four kanji usually end a word, and they tell you the kind of building or room: a room (室), a large public building (館), an institution (院) or a hall (堂)."
@@ -1111,7 +1111,7 @@ ICA.addUnit({id:"e3u8",
                 ["会", "meet; meeting", "On カイ · Kun あ(う)", "[会]{あ}う meet · [会]{かい}[議]{ぎ} meeting · [会]{かい}[話]{わ} conversation"],
                 ["公", "public", "On コウ", "[公]{こう}[園]{えん} park · [公]{こう}[立]{りつ} public (school etc.)"]
               ]},
-            "Two of these kanji make a famous pair: [会]{かい}[社]{しゃ} is a company, and [社]{しゃ}[会]{かい}, with the same kanji the other way round, is society. In kanji words the order matters, just as “house boat” and “boat house” are different things in English."
+            "Two of these kanji make a famous pair: [会]{かい}[社]{しゃ} is a company, and [社]{しゃ}[会]{かい}, with the same kanji the other way round, is society. In kanji words the order matters, just as “houseboat” and “boathouse” are different things in English."
           ]},
         {h:"Work and industry",
          body:[
@@ -1309,10 +1309,10 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Bring the place kanji into your own neighborhood.",
        tasks:[
           {t:"Label your neighborhood",
-           how:["List six places near your home or work and write each one in kanji: [駅]{えき}, [銀]{ぎん}[行]{こう}, [病]{びょう}[院]{いん}, [図]{と}[書]{しょ}[館]{かん}, [本]{ほん}[屋]{や}, [公]{こう}[園]{えん}…", "Write where each is: 「[駅]{えき}の[近]{ちか}くに[銀]{ぎん}[行]{こう}があります。」", "Circle the last kanji of each place word and say what kind of place it is (store, large building, institution, room).", "Check: に after the location and が after the place that is there; あります, not います."],
+           how:["List six places near your home or work and write each one in kanji: [駅]{えき}, [銀]{ぎん}[行]{こう}, [病]{びょう}[院]{いん}, [図]{と}[書]{しょ}[館]{かん}, [本]{ほん}[屋]{や}, [公]{こう}[園]{えん}…", "Write where each is: 「[駅]{えき}の[近]{ちか}くに[銀]{ぎん}[行]{こう}があります。」", "Circle the last kanji of each place word and say what kind of place it is (store, large building, institution, room).", "Check yours. The location takes に, the place that is there takes が, and the verb is あります, not います."],
            write:"1 … 2 … 3 … 4 … 5 … 6 …"},
           {t:"Read a sign or a map",
-           how:["Find a Japanese map of a station or a shopping street online, or a sign near you.", "List every place word you can read, and the kind of place its last kanji tells you.", "Write one word you could not read, and look it up in Lesson 13’s way later."],
+           how:["Find a Japanese map of a station or a shopping street online, or a sign near you.", "List every place word you can read, and the kind of place its last kanji tells you.", "Write one word you could not read, and look it up later in the ways Lesson 13 shows."],
            write:"Place words… kinds of place… one word to look up…"}
         ],
        proof:"Six labeled places in sentences, and a list of place words from a real map or sign."},
@@ -1402,7 +1402,7 @@ ICA.addUnit({id:"e3u8",
                 ["注", "pour; pay attention", "On チュウ · Kun そそ(ぐ)", "[注]{ちゅう}[意]{い} care, warning · [注]{ちゅう}[文]{もん} order (in a store or restaurant) · [注]{そそ}ぐ pour"],
                 ["用", "use; business", "On ヨウ · Kun もち(いる)", "[用]{よう}[事]{じ} errand, something to do · [用]{よう}[意]{い} preparation · [利]{り}[用]{よう} use (of a service)"]
               ]},
-            "[用]{よう}[事]{じ} is “something I have to do”: [用]{よう}[事]{じ}があるので、[先]{さき}に[帰]{かえ}ります (I have something to do, so I’ll go home first)."
+            "[用]{よう}[事]{じ} is “something I have to do”: [用]{よう}[事]{じ}があるので、[先]{さき}に[帰]{かえ}ります (I have something to do, so I’ll head home before you)."
           ]},
         {h:"する verbs made from kanji words",
          body:[
@@ -1591,10 +1591,10 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Use the study kanji to write about how you learn.",
        tasks:[
           {t:"How you learn",
-           how:["Write three sentences about your own learning, using [勉]{べん}[強]{きょう}する, [習]{なら}う or [教]{おし}える, and one sentence with 〜と[思]{おも}います.", "Model: 「[毎]{まい}[晩]{ばん}[日本]{にほん}[語]{ご}を[勉]{べん}[強]{きょう}しています。[友]{とも}だちに[料]{りょう}[理]{り}を[習]{なら}っています。[漢]{かん}[字]{じ}は[面]{おも}[白]{しろ}いと[思]{おも}います。」", "Check: one を per verb; the teacher takes に with [習]{なら}う, and the learner takes に with [教]{おし}える; 〜と[思]{おも}います after a plain form ([面]{おも}[白]{しろ}い, not [面]{おも}[白]{しろ}いです)."],
+           how:["Write three sentences about your own learning, using [勉]{べん}[強]{きょう}する, [習]{なら}う or [教]{おし}える, and one sentence with 〜と[思]{おも}います.", "Model: 「[毎]{まい}[晩]{ばん}[日本]{にほん}[語]{ご}を[勉]{べん}[強]{きょう}しています。[友]{とも}だちに[料]{りょう}[理]{り}を[習]{なら}っています。[漢]{かん}[字]{じ}は[面]{おも}[白]{しろ}いと[思]{おも}います。」", "Check yours. Each verb has only one を. With [習]{なら}う the teacher takes に, and with [教]{おし}える the learner takes に. 〜と[思]{おも}います follows a plain form ([面]{おも}[白]{しろ}い, not [面]{おも}[白]{しろ}いです)."],
            write:"1 … 2 … 3 … 4 …"},
           {t:"Collect eight する verbs",
-           how:["In the Kanji Lab’s N4 words deck (or a textbook), find eight kanji words that take する. The Lab’s word cards show the tag “takes する” after you answer.", "Write each one in a short sentence about yourself.", "Model: 「[週]{しゅう}[末]{まつ}に[料]{りょう}[理]{り}をします。」 「[来]{らい}[年]{ねん}、[留]{りゅう}[学]{がく}したいです。」", "Check: each word really takes する (check the tag); the particle before it fits (を for the object, に for a person or a place you go to)."],
+           how:["In the Kanji Lab’s N4 words deck (or a textbook), find eight kanji words that take する. The Lab’s word cards show the tag “takes する” after you answer.", "Write each one in a short sentence about yourself.", "Model: 「[週]{しゅう}[末]{まつ}に[料]{りょう}[理]{り}をします。」 「[来]{らい}[年]{ねん}、[留]{りゅう}[学]{がく}したいです。」", "Check yours. Each word really takes する (check the tag), and the particle before it fits: を for the object, に for a person or a place you go to."],
            write:"1 … 2 … 3 … 4 … 5 … 6 … 7 … 8 …"}
         ],
        proof:"Four sentences about how you learn, and eight する verbs in your own sentences."},
@@ -1826,10 +1826,10 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Use the hand and home kanji to write about your own things and days.",
        tasks:[
           {t:"Borrowing, lending and buying",
-           how:["Write three sentences about things you borrowed, lent or bought recently.", "Model: 「[図]{と}[書]{しょ}[館]{かん}で[本]{ほん}を[借]{か}りました。[姉]{あね}にかさを[貸]{か}しました。[駅]{えき}で[水]{みず}を[買]{か}いました。」", "Check: the direction is right ([借]{か}りる comes to you, [貸]{か}す goes away); に for the other person; で for the place where you bought something."],
+           how:["Write three sentences about things you borrowed, lent or bought recently.", "Model: 「[図]{と}[書]{しょ}[館]{かん}で[本]{ほん}を[借]{か}りました。[姉]{あね}にかさを[貸]{か}しました。[駅]{えき}で[水]{みず}を[買]{か}いました。」", "Check yours. The direction is right ([借]{か}りる comes to you, and [貸]{か}す goes away). The other person takes に, and the place where you bought something takes で."],
            write:"1 … 2 … 3 …"},
           {t:"A morning at home",
-           how:["Write five short sentences about your morning with verbs from this lesson: [着]{き}る, [飲]{の}む, [持]{も}つ, [作]{つく}る, [使]{つか}う…", "Model: 「シャツを[着]{き}て、コーヒーを[飲]{の}みます。それから、かばんを[持]{も}って[出]{で}かけます。」", "Check: [着]{き}る for clothes on the body, はく for shoes and pants; the て-form joins actions in order."],
+           how:["Write five short sentences about your morning with verbs from this lesson: [着]{き}る, [飲]{の}む, [持]{も}つ, [作]{つく}る, [使]{つか}う…", "Model: 「シャツを[着]{き}て、コーヒーを[飲]{の}みます。それから、かばんを[持]{も}って[出]{で}かけます。」", "Check yours. Use [着]{き}る for clothes on the body and はく for shoes and pants. The て-form joins actions in order."],
            write:"1 … 2 … 3 … 4 … 5 …"}
         ],
        proof:"Three sentences about borrowing, lending or buying, and five about your morning."},
@@ -1937,7 +1937,7 @@ ICA.addUnit({id:"e3u8",
          body:[
             {ex:"[先]{せん}[生]{せい}が[授]{じゅ}[業]{ぎょう}を[始]{はじ}めます。 The teacher starts the class.\n[授]{じゅ}[業]{ぎょう}が[始]{はじ}まります。 The class starts.\n[駅]{えき}の[前]{まえ}に[車]{くるま}を[止]{と}めました。 I stopped the car in front of the station.\n[車]{くるま}が[止]{と}まりました。 The car stopped.",
              label:"Same kanji, different verb"},
-            {tip:"When you learn one verb of a pair, learn the other with it, each in a short phrase with its particle: ドアを[開]{あ}ける / ドアが[開]{あ}く. The particle is the part people forget."},
+            {tip:"When you learn one verb of a pair, learn the other with it, each in a short phrase with its particle: ドアを[開]{あ}ける and ドアが[開]{あ}く. The particle is the part people forget."},
             {h:"Your turn 2"},
             "Choose the particle (を or が) and the verb: (a) 「[先]{せん}[生]{せい}が[授]{じゅ}[業]{ぎょう}＿＿」 (starts) (b) 「[電]{でん}[車]{しゃ}＿＿」 (stops) (c) 「[友]{とも}だち＿[駅]{えき}に＿＿」 (gather) (d) 「[私]{わたし}は[弟]{おとうと}＿＿」 (wake him up). The answers are at the start of the next part."
           ]},
@@ -1952,7 +1952,7 @@ ICA.addUnit({id:"e3u8",
         {h:"Check Your turn 3",
          body:[
             "**Model for Your turn 3** (yours will be different): 「[朝]{あさ}、[窓]{まど}を[開]{あ}けます。[風]{かぜ}で[窓]{まど}が[開]{あ}きました。」 「[九]{く}[時]{じ}に[仕]{し}[事]{ごと}を[始]{はじ}めます。[会]{かい}[議]{ぎ}は[十]{じゅう}[時]{じ}に[始]{はじ}まります。」",
-            {list:["Each pair: one を sentence with a person doing it, one が sentence where it happens.", "The okurigana match the table: [開]{あ}ける / [開]{あ}く, [始]{はじ}める / [始]{はじ}まる.", "Read each sentence aloud and listen for the particle."]}
+            {list:["Each pair has one を sentence with a person doing it, and one が sentence where it happens.", "The okurigana match the table: [開]{あ}ける and [開]{あ}く, [始]{はじ}める and [始]{はじ}まる.", "Read each sentence aloud and listen for the particle."]}
           ]},
         {h:"Read it: Aoi’s day",
          body:[
@@ -1977,7 +1977,7 @@ ICA.addUnit({id:"e3u8",
             ["[借]{か}りる", "borrow", "[借]{か}りる: the thing comes to you. It has 亻 on the left."],
             ["[貸]{か}す", "lend", "[貸]{か}す: the thing goes away from you. It has 貝 (shell money) at the bottom."],
             ["[売]{う}る", "sell", "[売]{う}る: you give something and get money. [売]{う}り[場]{ば} is a sales counter."],
-            ["[送]{おく}る", "send", "[送]{おく}る: send a letter or a parcel, or see someone off. It has 辶 (moving)."],
+            ["[送]{おく}る", "send", "[送]{おく}る: send a letter or a package, or see someone off. It has 辶 (moving)."],
             ["[待]{ま}つ", "wait", "[待]{ま}つ has 彳 (going, roads) on the left: waiting by the road."],
             ["[運]{はこ}ぶ", "carry", "[運]{はこ}ぶ: carry or transport something. Its on reading ウン appears in [運]{うん}[転]{てん} and [運]{うん}[動]{どう}."]
           ]},
@@ -2084,7 +2084,7 @@ ICA.addUnit({id:"e3u8",
              why:"〜て joins the actions in order: [起]{お}きて, then [公]{こう}[園]{えん}を[走]{はし}ります."},
             {t:"She makes breakfast.", why:"それから (after that) she showers and makes breakfast."},
             {t:"She walks to the station.", why:"At eight she leaves home and walks to the station."},
-            {t:"She eats lunch in the canteen.", why:"[昼]{ひる}[休]{やす}み: in the lunch break."},
+            {t:"She eats lunch in the cafeteria.", why:"[昼]{ひる}[休]{やす}み: in the lunch break."},
             {t:"She goes to her English class (on Tuesdays and Thursdays).",
              why:"After her research, [帰]{かえ}る前に: before going home."}
           ]}
@@ -2092,10 +2092,10 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Use the action kanji to describe your own routine. Paper or a notes app is fine.",
        tasks:[
           {t:"Your day in ten verbs",
-           how:["Write your usual day in eight to ten short sentences, using verbs from Lessons 7 and 8: [起]{お}きる, [着]{き}る, [飲]{の}む, [作]{つく}る, [歩]{ある}く, [使]{つか}う, [待]{ま}つ, [帰]{かえ}る…", "Join some of them with 〜て, as Aoi’s text does: [起]{お}きて、[朝]{あさ}ご[飯]{はん}を[作]{つく}ります。", "Model: 「[七]{しち}[時]{じ}に[起]{お}きて、コーヒーを[飲]{の}みます。[八]{はち}[時]{じ}に[家]{いえ}を[出]{で}て、[駅]{えき}まで[歩]{ある}きます。[六]{ろく}[時]{じ}に[仕]{し}[事]{ごと}が[終]{お}わります。」", "Check: の/を/に/が fit each verb; the last verb of each sentence is in the ます form; underline every kanji you used from this unit."],
+           how:["Write your usual day in eight to ten short sentences, using verbs from Lessons 7 and 8: [起]{お}きる, [着]{き}る, [飲]{の}む, [作]{つく}る, [歩]{ある}く, [使]{つか}う, [待]{ま}つ, [帰]{かえ}る…", "Join some of them with 〜て, as Aoi’s text does: [起]{お}きて、[朝]{あさ}ご[飯]{はん}を[作]{つく}ります。", "Model: 「[七]{しち}[時]{じ}に[起]{お}きて、コーヒーを[飲]{の}みます。[八]{はち}[時]{じ}に[家]{いえ}を[出]{で}て、[駅]{えき}まで[歩]{ある}きます。[六]{ろく}[時]{じ}に[仕]{し}[事]{ごと}が[終]{お}わります。」", "Check yours. Each particle (の, を, に or が) fits its verb, and the last verb of each sentence is in the ます form. Underline every kanji you used from this unit."],
            write:"[毎]{まい}[朝]{あさ}… それから… …"},
           {t:"Four verb pairs at home",
-           how:["Choose four pairs from the table ([開]{あ}ける/[開]{あ}く, [始]{はじ}める/[始]{はじ}まる, [止]{と}める/[止]{と}まる, [集]{あつ}める/[集]{あつ}まる…).", "Write one sentence with を and one with が for each pair, about something in your home or your day.", "Read them aloud. Check each particle against the table."],
+           how:["Choose four pairs from the table ([開]{あ}ける・[開]{あ}く, [始]{はじ}める・[始]{はじ}まる, [止]{と}める・[止]{と}まる, [集]{あつ}める・[集]{あつ}まる…).", "Write one sentence with を and one with が for each pair, about something in your home or your day.", "Read them aloud. Check each particle against the table."],
            write:"ドアを[開]{あ}けます。/ ドアが[開]{あ}きます。 …"}
         ],
        proof:"A day described in eight to ten sentences, and four verb pairs with the right particles."},
@@ -2119,7 +2119,7 @@ ICA.addUnit({id:"e3u8",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["新", "new", "On シン · Kun あたら(しい)", "[新]{あたら}しい new · [新]{しん}[聞]{ぶん} newspaper · [新]{しん}[年]{ねん} the New Year"],
-                ["古", "old", "On コ · Kun ふる(い)", "[古]{ふる}い old · [中]{ちゅう}[古]{こ} second-hand · [古]{ふる}[本]{ほん} second-hand book"],
+                ["古", "old", "On コ · Kun ふる(い)", "[古]{ふる}い old · [中]{ちゅう}[古]{こ} used, secondhand · [古]{ふる}[本]{ほん} used book"],
                 ["多", "many, much", "On タ · Kun おお(い)", "[多]{おお}い many · [多]{た}[分]{ぶん} probably · [多]{た}[少]{しょう} a little, somewhat"],
                 ["少", "few, a little", "On ショウ · Kun すく(ない), すこ(し)", "[少]{すこ}し a little · [少]{すく}ない few · [少]{しょう}[年]{ねん} boy"]
               ]}
@@ -2201,10 +2201,10 @@ ICA.addUnit({id:"e3u8",
                 ["[十]{じゅう}[八]{はっ}[歳]{さい}[未]{み}[満]{まん}", "no", "under 18 (17 and younger)"]
               ]},
             {h:"Your turn 2"},
-            "A sign at a museum says 「[小]{しょう}[学]{がく}[生]{せい}[以]{い}[下]{か}は[無]{む}[料]{りょう}」 ([無]{む}[料]{りょう}: free). (a) Does a 6-year-old get in free? (b) A primary school student of 12? (c) A junior high student of 13? Then (d) write “20 and over” in Japanese. The answers are at the start of the next part."
+            "A sign at a museum says 「[小]{しょう}[学]{がく}[生]{せい}[以]{い}[下]{か}は[無]{む}[料]{りょう}」 ([無]{む}[料]{りょう}: free). (a) Does a 6-year-old get in free? (b) An elementary school student of 12? (c) A junior high student of 13? Then (d) write “20 and over” in Japanese. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) Yes: a 6-year-old is in primary school or younger, and both are included. (b) Yes: [以]{い}[下]{か} includes primary school students themselves. (c) No: a junior high student is above the limit. (d) [二]{に}[十]{じゅう}[歳]{さい}[以]{い}[上]{じょう}. 二十歳 is often read はたち, a special reading for age 20; にじゅっさい is also used."]},
+         body:["**Answers to Your turn 2.** (a) Yes: a 6-year-old is in elementary school or younger, and both are included. (b) Yes: [以]{い}[下]{か} includes elementary school students themselves. (c) No: a junior high student is above the limit. (d) [二]{に}[十]{じゅう}[歳]{さい}[以]{い}[上]{じょう}. 二十歳 is often read はたち, a special reading for age 20; にじゅっさい is also used."]},
         {h:"Un- and -ic: 不 and 的",
          body:[
             "不 works like “un-” or “in-” in English: [不]{ふ}[便]{べん} (inconvenient), [不]{ふ}[安]{あん} (worried), [不]{ふ}[足]{そく} (shortage), [不]{ふ}[親]{しん}[切]{せつ} (unkind), [不]{ふ}[思]{し}[議]{ぎ} (strange, mysterious).",
@@ -2321,7 +2321,7 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Use the describing kanji on the things and signs around you.",
        tasks:[
           {t:"Describe things around you",
-           how:["Choose five objects or places near you and describe each with an adjective from this lesson: この[部]{へ}[屋]{や}は[明]{あか}るいです。", "Use at least one opposite pair, and one word with 不.", "Model: 「このかばんは[重]{おも}いです。あのかばんは[軽]{かる}いです。この[町]{まち}はバスが[少]{すく}なくて、[不]{ふ}[便]{べん}です。」", "Check: い-adjectives end in い before です; [不]{ふ}[便]{べん} is a な-adjective ([不]{ふ}[便]{べん}な[町]{まち}); [多]{おお}くの before a noun, not おおい."],
+           how:["Choose five objects or places near you and describe each with an adjective from this lesson: この[部]{へ}[屋]{や}は[明]{あか}るいです。", "Use at least one opposite pair, and one word with 不.", "Model: 「このかばんは[重]{おも}いです。あのかばんは[軽]{かる}いです。この[町]{まち}はバスが[少]{すく}なくて、[不]{ふ}[便]{べん}です。」", "Check yours. い-adjectives end in い before です, and [不]{ふ}[便]{べん} is a な-adjective ([不]{ふ}[便]{べん}な[町]{まち}). Before a noun, use [多]{おお}くの, not おおい."],
            write:"1 … 2 … 3 … 4 … 5 …"},
           {t:"Three signs with limits",
            how:["Find or imagine three signs with [以]{い}[上]{じょう}, [以]{い}[下]{か} or [未]{み}[満]{まん} (ages, prices, heights).", "For each, write who or what is included, and who is not.", "Check: [以]{い}[上]{じょう} and [以]{い}[下]{か} include the number; [未]{み}[満]{まん} does not."],
@@ -2543,7 +2543,7 @@ ICA.addUnit({id:"e3u8",
            how:["Write labels for ten things around you, with kanji where you can: [紙]{かみ}, [服]{ふく}, お[茶]{ちゃ}, [肉]{にく}, [時]{と}[計]{けい}…", "Add the reading to each label, and stick some of them on the real things for a week.", "Check: the reading of each label matches the table; words with ★ have special readings."],
            write:"1 … 2 … 3 … 4 … 5 … 6 … 7 … 8 … 9 … 10 …"},
           {t:"Food and music you like",
-           how:["Write four sentences about the food, drinks and music you like.", "Model: 「[和]{わ}[食]{しょく}が[好]{す}きです。[特]{とく}に[魚]{さかな}[料]{りょう}[理]{り}が[好]{す}きです。お[茶]{ちゃ}をよく[飲]{の}みます。[音]{おん}[楽]{がく}を[聞]{き}きながら、[料]{りょう}[理]{り}をします。」", "Check: が before [好]{す}き; を before verbs like [飲]{の}む and [聞]{き}く; furigana on any N4 kanji you are not sure of."],
+           how:["Write four sentences about the food, drinks and music you like.", "Model: 「[和]{わ}[食]{しょく}が[好]{す}きです。[特]{とく}に[魚]{さかな}[料]{りょう}[理]{り}が[好]{す}きです。お[茶]{ちゃ}をよく[飲]{の}みます。[音]{おん}[楽]{がく}を[聞]{き}きながら、[料]{りょう}[理]{り}をします。」", "Check yours. [好]{す}き takes が, and verbs like [飲]{の}む and [聞]{き}く take を. Add furigana to any N4 kanji you are not sure of."],
            write:"1 … 2 … 3 … 4 …"}
         ],
        proof:"Ten labels with readings, and four sentences about food and music."},
@@ -2828,7 +2828,7 @@ ICA.addUnit({id:"e3u8",
           ]},
         {h:"Scanning the notice for one answer",
          body:[
-            {list:["**When is the pool closed?** On Mondays ([休]{きゅう}[館]{かん}[日]{び}: closing day), and on the first Sunday morning of every month, because of a children’s swimming class (〜のため: because of).", "**How much does it cost?** Adults 400 yen; junior high school students and younger 200 yen; people aged 65 and over are free. [以]{い}[上]{じょう} and [以]{い}[下]{か} include the number (Lesson 9).", "**Can a primary school child swim alone?** No: 〜てください asks them to come in with an adult.", "**What is not allowed?** Eating and drinking in the pool: 〜たり〜たりしないでください."]},
+            {list:["**When is the pool closed?** On Mondays ([休]{きゅう}[館]{かん}[日]{び}: closing day), and on the first Sunday morning of every month, because of a children’s swimming class (〜のため: because of).", "**How much does it cost?** Adults 400 yen; junior high school students and younger 200 yen; people aged 65 and over are free. [以]{い}[上]{じょう} and [以]{い}[下]{か} include the number (Lesson 9).", "**Can an elementary school child swim alone?** No: 〜てください asks them to come in with an adult.", "**What is not allowed?** Eating and drinking in the pool: 〜たり〜たりしないでください."]},
             "To answer “How much for a 70-year-old?”, you only needed the line with [料]{りょう}[金]{きん} and the word [以]{い}[上]{じょう}. You didn’t need [第]{だい}[一]{いち} or [水]{すい}[泳]{えい} for that question. That is scanning: you know what you are looking for, and you skip the rest.",
             {h:"Your turn 2"},
             "Use the notice. (a) How much do two adults and a 13-year-old junior high student pay in total? (b) Can they swim on Monday at 10 a.m.? The answers are at the start of the next part."
@@ -2868,7 +2868,7 @@ ICA.addUnit({id:"e3u8",
          body:[
             {ex:"[件]{けん}[名]{めい}：[金]{きん}[曜]{よう}[日]{び}の[授]{じゅ}[業]{ぎょう}について\n\n[林]{はやし}[先]{せん}[生]{せい}\n\n[日本]{にほん}[語]{ご}クラスのミンです。\n[金]{きん}[曜]{よう}[日]{び}は[病]{びょう}[院]{いん}に[行]{い}かなければならないので、[授]{じゅ}[業]{ぎょう}を[休]{やす}みます。[申]{もう}し[訳]{わけ}ありません。\n[宿]{しゅく}[題]{だい}は[来]{らい}[週]{しゅう}の[月]{げつ}[曜]{よう}[日]{び}に[出]{だ}してもいいですか。\n\nよろしくお[願]{ねが}いします。\nミン",
              label:"Model for Your turn 3"},
-            {list:["Subject line first, then the teacher’s name with [先]{せん}[生]{せい}, then who you are.", "The reason with 〜ので before the main point, and an apology: [申]{もう}し[訳]{わけ}ありません.", "One clear request with 〜てもいいですか.", "A closing (よろしくお[願]{ねが}いします) and your name."]}
+            {list:["The subject line comes first, then the teacher’s name with [先]{せん}[生]{せい}, then who you are.", "The reason comes with 〜ので before the main point, with an apology: [申]{もう}し[訳]{わけ}ありません.", "There is one clear request with 〜てもいいですか.", "The email ends with a closing (よろしくお[願]{ねが}いします) and your name."]}
           ]},
         {h:"A short story",
          body:[
@@ -2922,11 +2922,11 @@ ICA.addUnit({id:"e3u8",
         {id:"e3u8-l5-x2",
          after:7,
          type:"number",
-         q:"At the sports center pool, Megumi-san comes with her son Sōta, who is nine and in primary school, and her mother, Fumiko-san, who is over 65. Using the notice, how much do they pay in total?",
+         q:"At the sports center pool, Megumi-san comes with her son Sōta, who is nine and in elementary school, and her mother, Fumiko-san, who is over 65. Using the notice, how much do they pay in total?",
          answer:600,
          tol:0,
          unit:"yen",
-         why:"Megumi-san pays the adult price, 400 yen. Her son is a primary school student, so [中]{ちゅう}[学]{がく}[生]{せい}[以]{い}[下]{か} applies: 200 yen. Her mother is 65 or over: [無]{む}[料]{りょう}, free. 400 + 200 + 0 = 600 yen.",
+         why:"Megumi-san pays the adult price, 400 yen. Her son is an elementary school student, so [中]{ちゅう}[学]{がく}[生]{せい}[以]{い}[下]{か} applies: 200 yen. Her mother is 65 or over: [無]{む}[料]{りょう}, free. 400 + 200 + 0 = 600 yen.",
          wrongs:[
             {v:1000, tol:0, why:"You charged Fumiko-san the adult price. 65[歳]{さい}[以]{い}[上]{じょう} is free."},
             {v:800,
@@ -2939,9 +2939,9 @@ ICA.addUnit({id:"e3u8",
          type:"mcq",
          q:"An 8-year-old wants to swim at the pool alone. According to the notice, can she?",
          options:[
-            {t:"No: primary school children and younger must come in with an adult",
+            {t:"No: elementary school children and younger must come in with an adult",
              ok:true,
-             why:"[小]{しょう}[学]{がく}[生]{せい}[以]{い}[下]{か}のお[子]{こ}さんは、[大人]{おとな}といっしょに[入]{はい}ってください. An 8-year-old is a primary school student."},
+             why:"[小]{しょう}[学]{がく}[生]{せい}[以]{い}[下]{か}のお[子]{こ}さんは、[大人]{おとな}といっしょに[入]{はい}ってください. An 8-year-old is an elementary school student."},
             {t:"Yes, if she pays 200 yen",
              why:"The price is 200 yen, but the rule about coming in with an adult still applies."},
             {t:"Yes, except on Mondays",
@@ -3021,7 +3021,7 @@ ICA.addUnit({id:"e3u8",
            how:["Find a Japanese notice, a schedule or the instructions on a product (a photo or a website is fine).", "Write the question you want answered first, then read in two passes: gist, then details.", "Write what it says in English, and underline every N4 kanji you recognized."],
            write:"My question… the gist… the details… N4 kanji I knew…"},
           {t:"Write an email like Aoi’s",
-           how:["Write a short email to a teacher or a colleague (real or imaginary) saying you will miss something, with a reason using 〜ので.", "Ask permission for one thing with 〜てもいいですか, and finish with よろしくお[願]{ねが}いします.", "Use the model in Lesson 12 as a pattern, but change the reason and the request.", "Check: subject, name, who you are, message, closing, your name; one reason with 〜ので; one request with 〜てもいいですか."],
+           how:["Write a short email to a teacher or a colleague (real or imaginary) saying you will miss something, with a reason using 〜ので.", "Ask permission for one thing with 〜てもいいですか, and finish with よろしくお[願]{ねが}いします.", "Use the model in this lesson as a pattern, but change the reason and the request.", "Check yours. The email has a subject, the teacher’s name, who you are, the message, a closing and your name. It gives one reason with 〜ので and makes one request with 〜てもいいですか."],
            write:"[件]{けん}[名]{めい}：… 〇〇[先]{せん}[生]{せい} …"}
         ],
        proof:"One real text read in two passes, and a short email with a reason and a request."},
@@ -3092,12 +3092,12 @@ ICA.addUnit({id:"e3u8",
          body:[
             "The plan from Unit 4 still works: a little every day, honest answers, and some real reading. At N4 there is simply more to review, so keep the daily habit small enough to keep.",
             {table:[
-                ["When", "What", "Time"],
-                ["Every day", "Kanji Lab: the N4 kanji deck, then the N4 words deck", "10–20 min"],
-                ["Every day", "Read something short: a notice, a message, a page of a graded reader", "5–10 min"],
-                ["Twice a week", "Write five kanji by hand in words; practice one look-alike set", "10 min"],
-                ["Once a week", "Read one longer text (a story or an email) in two passes", "15 min"],
-                ["Before the test", "The official sample questions on jlpt.jp", "1 hour"]
+                ["When", "What"],
+                ["Every day", "Kanji Lab: the N4 kanji deck, then the N4 words deck"],
+                ["Every day", "Read something short: a notice, a message, a page of a graded reader"],
+                ["Twice a week", "Write five kanji by hand in words; practice one look-alike set"],
+                ["Once a week", "Read one longer text (a story or an email) in two passes"],
+                ["Before the test", "The official sample questions on jlpt.jp"]
               ]}
           ]},
         {h:"Free reading at your level",
@@ -3114,7 +3114,7 @@ ICA.addUnit({id:"e3u8",
         {h:"Check Your turn 3",
          body:[
             "**Model for Your turn 3** (yours will be different): (a) Every day after dinner: N4 kanji at 10 new cards a day, then N4 words at 5. (b) One page of a Tadoku reader on the train. (c) On Sundays, one longer text in two passes, and five kanji written by hand. (d) The December test, after a look at the official sample questions.",
-            {list:["Small enough to keep on a busy day.", "Both decks, kanji and words.", "Some real reading as well as cards.", "A time of day, so the habit has a place."]},
+            {list:["The plan is small enough to keep on a busy day.", "It uses both decks, kanji and words.", "It has some real reading as well as cards.", "It names a time of day, so the habit has a place."]},
             {key:"Forgetting is part of learning. Press Again without guilt, come back tomorrow, and the kanji will stay."},
             {lab:"kl-n4", t:"Practice: today’s N4 kanji review"},
             {lab:"kl-n4-vocab", t:"Practice: today’s N4 words review"}
@@ -3227,7 +3227,7 @@ ICA.addUnit({id:"e3u8",
            how:["Find five words you don’t know in a real Japanese text (a website, a product package, a graded reader).", "Look up each one by reading if you can, by handwriting, and by parts. Use Jisho.org or another dictionary you trust.", "Note which method was fastest for each word, and what the dictionary’s tags told you."],
            write:"Word… how I found it… the meaning that fits… tags…"},
           {t:"Try the N4 sample questions and set your plan",
-           how:["On jlpt.jp, open “Let’s Try Sample Questions!” and choose N4. Try the vocabulary and reading items first. (If the site doesn’t open, do this step later.)", "Choose your daily time and your new cards a day in the Kanji Lab (N4 kanji, then N4 words).", "After one week, write how many days you managed, and adjust the plan.", "Check: your plan names a time of day, both decks, and some real reading; after a week, it still feels small enough."],
+           how:["On jlpt.jp, open “Let’s Try Sample Questions!” and choose N4. Try the vocabulary and reading items first. (If the site doesn’t open, do this step later.)", "Choose your daily time and your new cards a day in the Kanji Lab (N4 kanji, then N4 words).", "After one week, write how many days you managed, and adjust the plan.", "Check yours. Your plan names a time of day, both decks and some real reading, and after a week it still feels small enough."],
            write:"Sample questions: easy… hard… My time… my decks… after one week…"}
         ],
        proof:"Five words you looked up, with notes on each method. Notes on the official N4 samples. A written study plan, with your first week’s result."},
@@ -3274,7 +3274,7 @@ ICA.addUnit({id:"e3u8",
          why:"空港 is an airport: 空 (sky) + 港 (port). You may leave from one, but it doesn’t mean “abroad”."},
         {t:"[海外]{かいがい}", ok:true, why:"海外 is “abroad, overseas”: 海 (sea) + 外 (outside), the places beyond the sea."},
         {t:"[世界]{せかい}", why:"世界 means “the world”. [世界中]{せかいじゅう} is “all over the world”."},
-        {t:"[地下]{ちか}", why:"地下 means “underground”, as in [地下鉄]{ちかてつ} (the underground railway)."}
+        {t:"[地下]{ちか}", why:"地下 means “underground”, as in [地下鉄]{ちかてつ} (the subway)."}
       ]},
     {id:"e3u8-cp03",
      lesson:"e3u8-l9",
@@ -3420,7 +3420,7 @@ ICA.addUnit({id:"e3u8",
      summary:"The 167 kanji that common JLPT N4 lists add to the 80 N5 kanji, grouped by meaning, with how they build on what you know.",
      levels:{starter:[
           "Common JLPT N4 lists add about 170 kanji to the 80 of N5. The list used in this course and its Kanji Lab has exactly 167, so at N4 you know about 250 kanji in all. With them you can read short, everyday texts: notices, messages, simple stories and instructions.",
-          "They are friendly kanji. Most are taught in the first three years of Japanese primary school, and many write words you can already say in Japanese: [私]{わたし}, [家]{いえ}, [駅]{えき}, [魚]{さかな}, [映]{えい}[画]{が}. Learning the kanji for a word you know is the fastest kind of kanji study.",
+          "They are friendly kanji. Most are taught in the first three years of Japanese elementary school, and many write words you can already say in Japanese: [私]{わたし}, [家]{いえ}, [駅]{えき}, [魚]{さかな}, [映]{えい}[画]{が}. Learning the kanji for a word you know is the fastest kind of kanji study.",
           "Learn them in groups of meaning (people, time, town, actions, descriptions), through words rather than alone, and with their parts: many N4 kanji are an N5 kanji plus a part such as 亻 (person) or 氵 (water) ({{kanji-by-component}}).",
           "The JLPT itself has published no official kanji list since 2010, so other lists differ by a few kanji ({{jlpt-overview|The JLPT}}).",
           {key:"Learn N4 kanji in meaning groups, through words, and review them a little every day."}
@@ -3448,9 +3448,9 @@ ICA.addUnit({id:"e3u8",
           "Each kanji’s main readings and two or three common words are in Lessons 2–10 of Japanese Foundations Unit 8. Special readings to know at N4 include ★[今朝]{けさ} (this morning), [七夕]{たなばた} (the Star Festival), [田舎]{いなか} (the countryside), [景色]{けしき} (scenery), [部屋]{へや} (room), [時計]{とけい} (clock) and [明日]{あした} (tomorrow), and the family words お[兄]{にい}さん and お[姉]{ねえ}さん."
         ],
        pro:[
-          "**Numbers.** In the KANJIDIC dictionary data, 150 of the 167 are taught in grades 1–3 of Japanese primary school (19 in grade 1, 73 in grade 2, 58 in grade 3) and the other 17 in grades 4–6. Stroke counts run from 2 (力) to 18 (曜, 題 and 験). The most common radicals in the set are 人 (亻), 口, 日, 辶 and 心.",
+          "**Numbers.** In the KANJIDIC dictionary data, 150 of the 167 are taught in grades 1–3 of Japanese elementary school (19 in grade 1, 73 in grade 2, 58 in grade 3) and the other 17 in grades 4–6. Stroke counts run from 2 (力) to 18 (曜, 題 and 験). The most common radicals in the set are 人 (亻), 口, 日, 辶 and 心.",
           "**Where the lists come from.** The JLPT published official kanji and word lists for its old four-level test, and stopped with the 2010 revision. The lists used today, including the one behind this course’s Kanji Lab, are estimates based on the old lists and on textbooks. A few kanji move between N4 and N3 from list to list, and real test passages can contain words and kanji that a given list does not include.",
-          "**Look-alikes.** The classic N4 confusions are 待/持/特, 体/休, 牛/午, 犬/大, 目/自, 字/学, 貸/借 and the 門 family 問/間/開/聞. Practice them side by side, in words.",
+          "**Look-alikes.** The classic N4 confusions are 待・持・特, 体・休, 牛・午, 犬・大, 目・自, 字・学, 貸・借 and the 門 family 問・間・開・聞. Practice them side by side, in words.",
           "**Readings that need care.** 物 (もの, ブツ, モツ), 家 (いえ, うち, カ, ケ, や), 重 (おも(い), ジュウ, チョウ) and 明 (あか(るい), メイ, ミョウ, and the special [明日]{あした}) each have several common readings; learn them in words. Words such as 人気 (にんき or ひとけ), 市場 (いちば or しじょう) and 空いて (あいて or すいて) change reading with meaning.",
           "**Kana for grammar words.** When 事, 物, 時 and 方 are grammar words rather than real things, they are usually written in kana: 〜ことができる, 〜ものです, 〜とき. Reading N4 texts means expecting both."
         ]},
@@ -3525,7 +3525,7 @@ ICA.addUnit({id:"e3u8",
               ["Kanji words (on readings)", "[会]{かい}[議]{ぎ}, [料]{りょう}[金]{きん}, [問]{もん}[題]{だい}", "Learn the parts: 料 is fees, 題 is a topic"],
               ["する verbs", "[勉]{べん}[強]{きょう}する, [出]{しゅっ}[発]{ぱつ}する, [注]{ちゅう}[意]{い}する", "Not every kanji word takes する; the dictionary says"],
               ["Verb pairs", "[開]{あ}ける / [開]{あ}く, [集]{あつ}める / [集]{あつ}まる", "Learn both, each with を or が"],
-              ["Words with prefixes and endings", "[不]{ふ}[便]{べん}, [具]{ぐ}[体]{たい}[的]{てき}, [本]{ほん}[屋]{や}, [図]{と}[書]{しょ}[館]{かん}", "不 = not; 〜的 = -ic; 〜屋 = store; 〜館 = building"],
+              ["Words with prefixes and endings", "[不]{ふ}[便]{べん}, [具]{ぐ}[体]{たい}[的]{てき}, [本]{ほん}[屋]{や}, [図]{と}[書]{しょ}[館]{かん}", "不 means “not”, 〜的 “-ic”, 〜屋 “store” and 〜館 “building”"],
               ["Katakana words", "コンビニ, アルバイト, パソコン", "Often shortened from English or other languages"]
             ]},
           "[[homophone|Homophones]] grow at N4: [以]{い}[外]{がい} (except) and [意]{い}[外]{がい} (unexpected), [早]{はや}い (early) and [速]{はや}い (fast). Learn them as pairs, with one sentence each.",
@@ -3618,12 +3618,12 @@ ICA.addUnit({id:"e3u8",
         ],
        builder:[
           {table:[
-              ["When", "What", "Time"],
-              ["Every day", "Kanji Lab: N4 kanji, then N4 words", "10–20 min"],
-              ["Every day", "Short reading: a notice, a message, a graded reader page", "5–10 min"],
-              ["Twice a week", "Write five kanji in words; one look-alike set", "10 min"],
-              ["Once a week", "One longer text in two passes", "15 min"],
-              ["Before the test", "Official sample questions on jlpt.jp", "1 hour"]
+              ["When", "What"],
+              ["Every day", "Kanji Lab: N4 kanji, then N4 words"],
+              ["Every day", "Short reading: a notice, a message, a graded reader page"],
+              ["Twice a week", "Write five kanji in words; one look-alike set"],
+              ["Once a week", "One longer text in two passes"],
+              ["Before the test", "Official sample questions on jlpt.jp"]
             ]},
           "At 10 new cards a day, the 167 kanji take 17 days and the 697 words about ten weeks. Reviews grow as you add cards: if your daily reviews start to feel too long, add fewer new cards for a while.",
           "The JLPT N4 has three sections: Vocabulary (25 minutes), Grammar · Reading (55 minutes) and Listening (35 minutes). There are two scoring sections, Language Knowledge (Vocabulary/Grammar) · Reading (0–120) and Listening (0–60). To pass you need 90 of 180 overall, at least 38 in the first and at least 19 in Listening."
@@ -3868,7 +3868,7 @@ ICA.addUnit({id:"e3u8",
      level:2,
      q:"Cheska reads a sign in a station: 「[地]{ち}[下]{か}[鉄]{てつ}→」. Where does the arrow lead?",
      options:[
-        {t:"To the underground (subway) trains",
+        {t:"To the subway trains",
          ok:true,
          why:"[地]{ち}[下]{か} is underground and 鉄 is iron: [地]{ち}[下]{か}[鉄]{てつ} is the subway."},
         {t:"To the exit", why:"An exit is [出]{で}[口]{ぐち}."},
@@ -4062,7 +4062,7 @@ ICA.addUnit({id:"e3u8",
         {t:"Whether you are free next Wednesday", ok:true, why:"A time that is [空]{あ}いている is free."},
         {t:"Whether the office is open next Wednesday", why:"A store or office being open is [開]{あ}いている, with 開."},
         {t:"Whether next Wednesday will be crowded",
-         why:"Not crowded is すいている, and it describes trains or stores, not a day in your diary."},
+         why:"Not crowded is すいている, and it describes trains or stores, not a day on your calendar."},
         {t:"Whether the sky will be clear", why:"空 alone, read そら, is the sky, but [空]{あ}いていますか is about free time."}
       ]},
     {id:"e3u8-q36",

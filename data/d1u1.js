@@ -71,7 +71,7 @@ ICA.addUnit({
     ]},
     {h:"They often work together", body:[
       "Real pieces often mix all three. Here is a poster for an invented lantern festival.",
-      {fig:'<svg viewBox="0 0 340 250"><rect class="d-gold" x="14" y="10" width="150" height="228" rx="4" stroke-width="5" stroke-dasharray="2 6"/><rect class="d-panel" x="24" y="20" width="130" height="208" stroke-width="1.5"/><circle class="d-rose" cx="62" cy="70" r="16" stroke-width="2"/><circle class="d-rose" cx="104" cy="58" r="12" stroke-width="2"/><circle class="d-rose" cx="124" cy="92" r="14" stroke-width="2"/><path class="d-soft" d="M62 54 V34 M104 46 V30 M124 78 V40" stroke-width="1.5"/><text transform="translate(89 142) scale(1.3)" text-anchor="middle" font-weight="bold">LANTERN</text><text transform="translate(89 162) scale(1.3)" text-anchor="middle" font-weight="bold">NIGHT</text><text x="89" y="186" text-anchor="middle">Sat 14 Sept · 7 pm</text><text class="s" x="89" y="204" text-anchor="middle">Riverside Park</text><text class="s" x="89" y="220" text-anchor="middle">Free · all ages</text><path class="d-ink" d="M146 70 H196" stroke-width="1.5"/><text x="200" y="66" font-weight="bold">Illustration</text><text class="s" x="200" y="82">art</text><path class="d-ink" d="M164 30 H196" stroke-width="1.5"/><text x="200" y="26" font-weight="bold">Border</text><text class="s" x="200" y="42">decoration</text><path class="d-ink" d="M150 170 H196" stroke-width="1.5"/><text x="200" y="152" font-weight="bold">Choice of what</text><text x="200" y="168" font-weight="bold">is big, and where</text><text class="s" x="200" y="184">design</text></svg>', alt:"A poster with three drawn lanterns at the top, a dotted gold border, the words LANTERN NIGHT in large letters, then the date, place and price in smaller text. Labels point to the lanterns (art), the border (decoration) and the choice of sizes and positions (design).", cap:"One poster, three kinds of work. The design decisions make the art and decoration useful."},
+      {fig:'<svg viewBox="0 0 340 250"><rect class="d-gold" x="14" y="10" width="150" height="228" rx="4" stroke-width="5" stroke-dasharray="2 6"/><rect class="d-panel" x="24" y="20" width="130" height="208" stroke-width="1.5"/><circle class="d-rose" cx="62" cy="70" r="16" stroke-width="2"/><circle class="d-rose" cx="104" cy="58" r="12" stroke-width="2"/><circle class="d-rose" cx="124" cy="92" r="14" stroke-width="2"/><path class="d-soft" d="M62 54 V34 M104 46 V30 M124 78 V40" stroke-width="1.5"/><text transform="translate(89 142) scale(1.3)" text-anchor="middle" font-weight="bold">LANTERN</text><text transform="translate(89 162) scale(1.3)" text-anchor="middle" font-weight="bold">NIGHT</text><text x="89" y="186" text-anchor="middle">Sat, Sept 14 · 7 pm</text><text class="s" x="89" y="204" text-anchor="middle">Riverside Park</text><text class="s" x="89" y="220" text-anchor="middle">Free · all ages</text><path class="d-ink" d="M146 70 H196" stroke-width="1.5"/><text x="200" y="66" font-weight="bold">Illustration</text><text class="s" x="200" y="82">art</text><path class="d-ink" d="M164 30 H196" stroke-width="1.5"/><text x="200" y="26" font-weight="bold">Border</text><text class="s" x="200" y="42">decoration</text><path class="d-ink" d="M150 170 H196" stroke-width="1.5"/><text x="200" y="152" font-weight="bold">Choice of what</text><text x="200" y="168" font-weight="bold">is big, and where</text><text class="s" x="200" y="184">design</text></svg>', alt:"A poster with three drawn lanterns at the top, a dotted gold border, the words LANTERN NIGHT in large letters, then the date, place and price in smaller text. Labels point to the lanterns (art), the border (decoration) and the choice of sizes and positions (design).", cap:"One poster, three kinds of work. The design decisions make the art and decoration useful."},
       {ex:"**The illustration** of the lanterns was drawn by an artist. It sets a warm, magical mood. On its own, it would be art.\n\n**The dotted border** makes the poster feel festive. It is decoration.\n\n**The design** is in the decisions around them: the name of the event is the biggest text, the date and place come next, and “Free · all ages” answers a question people will have. The illustration is placed at the top, where it catches the eye and leads down to the words.", label:"Worked example: the lantern poster"},
       "So the question is not “is this art or design?” but “which parts do which job?” A designer can use art and decoration, as long as they help the design do its job. If the border made the date hard to read, it would have to change."
     ]},
@@ -243,12 +243,12 @@ ICA.addUnit({
     ]},
     {h:"Same message, three ways", body:[
       {h:"Your turn 2"},
-      "A hostel wants a sign above a tap that says the water is safe to drink. Many guests don’t read the local language. On paper, draw three small boxes. In the first, write the message in words only. In the second, draw a simple picture or symbol only (a tap, a glass, a drop, a check mark: anything simple). In the third, combine the two.",
+      "A hostel wants a sign above a faucet that says the water is safe to drink. Many guests don’t read the local language. On paper, draw three small boxes. In the first, write the message in words only. In the second, draw a simple picture or symbol only (a faucet, a glass, a drop, a check mark: anything simple). In the third, combine the two.",
       "Then write two sentences in your notes: which version would work best for these guests, and why? What could go wrong with the symbol-only version?",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Words only: “Drinking water. Safe to drink.”\nSymbol only: a tap with a drop falling into a glass, and a check mark.\nBoth: the symbol on top, “Drinking water” under it, and the same words in one or two other common languages.\n\nBest for these guests: both. The symbol works fast for everyone, and the words remove doubt.\nWhat could go wrong: a guest might read a tap-and-glass symbol as “wash your glass here”, or think the check mark means “the tap works”.", label:"Model answer to Your turn 2"},
+      {ex:"Words only: “Drinking water. Safe to drink.”\nSymbol only: a faucet with a drop falling into a glass, and a check mark.\nBoth: the symbol on top, “Drinking water” under it, and the same words in one or two other common languages.\n\nBest for these guests: both. The symbol works fast for everyone, and the words remove doubt.\nWhat could go wrong: a guest might read a faucet-and-glass symbol as “wash your glass here”, or think the check mark means “the faucet works”.", label:"Model answer to Your turn 2"},
       "Your drawings don’t need to be good. They only need to show the idea. If you used a cross or a red circle, think again: in many places those mean “no”, which is the opposite of the message."
     ]},
     {h:"A square post", body:[
@@ -256,13 +256,13 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u1-l2-s1", start:"social-square", textLabel:"Your brief", t:"Your turn 3: new library hours",
        prompt:"Make a square social media post for a public library’s new opening hours. Use words and one simple shape or symbol. People will see it for about two seconds while scrolling.",
-       text:"**New library hours.**\n\nThe Eastside Public Library is changing its hours from 1 March.\n\n**New hours:** Monday to Friday 9 a.m. to 8 p.m. Saturday 10 a.m. to 4 p.m. Closed on Sunday.\n\n**Who will see it:** people of all ages who follow the library online, scrolling fast on a phone.\n\n**Must include:** the library’s name, “New hours from 1 March”, and the hours.\n\nThe post in the lab starts with sample words and a picture for another event. Replace the words with these, and change or remove the picture.",
+       text:"**New library hours.**\n\nThe Eastside Public Library is changing its hours from March 1.\n\n**New hours:** Monday to Friday 9 a.m. to 8 p.m. Saturday 10 a.m. to 4 p.m. Closed on Sunday.\n\n**Who will see it:** people of all ages who follow the library online, scrolling fast on a phone.\n\n**Must include:** the library’s name, “New hours from March 1”, and the hours.\n\nThe post in the lab starts with sample words and a picture for another event. Replace the words with these, and change or remove the picture.",
        rubric:["“New hours” is the first thing people see","The hours are grouped together and easy to scan","The library’s name is there, but it doesn’t compete with the message","One simple shape or symbol supports the message","The text is still readable when the post is small on a phone screen"]},
       "For the symbol, use the lab’s Symbol button and choose a simple icon, such as a clock. You can recolor it and resize it. An emoji such as ⏰ in a text block works too. If the lab warns that some text is hard to read, make that text darker.",
       "Look at your post at the size of a phone feed: use the lab’s zoom control to make the post about as wide as your thumb is long. What do you see first? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {fig:'<svg viewBox="0 0 340 250"><rect class="d-panel" x="80" y="10" width="180" height="180" rx="4" stroke-width="2"/><circle class="d-gold" cx="122" cy="48" r="20" stroke-width="2.5"/><path class="d-ink" d="M122 36 V48 L131 54" stroke-width="2.5"/><text transform="translate(186 46) scale(1.4)" text-anchor="middle" font-weight="bold">New</text><text transform="translate(186 66) scale(1.4)" text-anchor="middle" font-weight="bold">hours</text><text x="170" y="94" text-anchor="middle">from 1 March</text><path class="d-soft" d="M98 106 H242" stroke-width="1"/><text class="s" x="98" y="126">Mon–Fri</text><text x="242" y="126" text-anchor="end">9 a.m.–8 p.m.</text><text class="s" x="98" y="146">Sat</text><text x="242" y="146" text-anchor="end">10 a.m.–4 p.m.</text><text class="s" x="98" y="166">Sun</text><text x="242" y="166" text-anchor="end">Closed</text><text class="s" x="170" y="184" text-anchor="middle">Eastside Public Library</text><text class="s" x="170" y="214" text-anchor="middle">Model: a clock symbol, the message,</text><text class="s" x="170" y="230" text-anchor="middle">then the hours in a neat list.</text></svg>', alt:"A square post. At the top left, a simple clock symbol. Beside it, New hours in large bold letters, then from 1 March. Below a thin line, the days and hours in a two-column list. At the bottom, the library’s name in small text.", cap:"A model answer to Your turn 3."},
+      {fig:'<svg viewBox="0 0 340 250"><rect class="d-panel" x="80" y="10" width="180" height="180" rx="4" stroke-width="2"/><circle class="d-gold" cx="122" cy="48" r="20" stroke-width="2.5"/><path class="d-ink" d="M122 36 V48 L131 54" stroke-width="2.5"/><text transform="translate(186 46) scale(1.4)" text-anchor="middle" font-weight="bold">New</text><text transform="translate(186 66) scale(1.4)" text-anchor="middle" font-weight="bold">hours</text><text x="170" y="94" text-anchor="middle">from March 1</text><path class="d-soft" d="M98 106 H242" stroke-width="1"/><text class="s" x="98" y="126">Mon–Fri</text><text x="242" y="126" text-anchor="end">9 a.m.–8 p.m.</text><text class="s" x="98" y="146">Sat</text><text x="242" y="146" text-anchor="end">10 a.m.–4 p.m.</text><text class="s" x="98" y="166">Sun</text><text x="242" y="166" text-anchor="end">Closed</text><text class="s" x="170" y="184" text-anchor="middle">Eastside Public Library</text><text class="s" x="170" y="214" text-anchor="middle">Model: a clock symbol, the message,</text><text class="s" x="170" y="230" text-anchor="middle">then the hours in a neat list.</text></svg>', alt:"A square post. At the top left, a simple clock symbol. Beside it, New hours in large bold letters, then from March 1. Below a thin line, the days and hours in a two-column list. At the bottom, the library’s name in small text.", cap:"A model answer to Your turn 3."},
       "The clock symbol and “New hours” work together: even before reading, people sense “time has changed”. The hours are in a short list, with days on the left and times on the right, so they are easy to scan. The library’s name is small, because followers already know whose post it is. Your version may look very different. Check it against the rubric."
     ]},
     {h:"Common mistakes", body:[
@@ -372,7 +372,7 @@ ICA.addUnit({
       "Anything else is extra. Extra can be good: a friendly line or a picture can make people care. But extra must never push the main message or the facts out of sight."
     ]},
     {h:"Worked example: a choir concert", body:[
-      {ex:"Rosa sings in a community choir. The choir asks her to make a flyer for its winter concert.\n\n**Purpose:** After seeing this, people who live near the church hall will come to the concert on 12 December.\n**Audience:** neighbors of all ages, including families and older people; many walk past the hall’s noticeboard and the local store. They glance for a few seconds. Some read English as a second language.\n**Main message:** “Free winter concert, 12 December.”\n**Facts:** Saturday 12 December, 6 p.m.; St. Mark’s Church Hall, Hill Street; free, donations welcome; about one hour; children welcome; step-free entrance.\n**Call to action:** “Just come. No tickets needed.”\n**Extra:** one line about the songs (“songs from six countries”); a simple drawing of a music note.", label:"Worked example: Rosa’s plan"},
+      {ex:"Rosa sings in a community choir. The choir asks her to make a flyer for its winter concert.\n\n**Purpose:** After seeing this, people who live near the church hall will come to the concert on December 12.\n**Audience:** neighbors of all ages, including families and older people; many walk past the hall’s bulletin board and the local store. They glance for a few seconds. Some read English as a second language.\n**Main message:** “Free winter concert, December 12.”\n**Facts:** Saturday, December 12, 6 p.m.; St. Mark’s Church Hall, Hill Street; free, donations welcome; about one hour; children welcome; step-free entrance.\n**Call to action:** “Just come. No tickets needed.”\n**Extra:** one line about the songs (“songs from six countries”); a simple drawing of a music note.", label:"Worked example: Rosa’s plan"},
       "Rosa hasn’t chosen a single color yet, but she already knows a lot about the design. “Free winter concert” must be the biggest text. The date must be easy to find. “No tickets needed” answers a question that might stop people coming. And the step-free entrance matters to some of her audience, so it goes on the flyer."
     ]},
     {h:"Write the three answers", body:[
@@ -399,19 +399,19 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2.** A stranger would ask:",
       {list:["What is it? A school fair, a festival, a fundraiser?","Who is organizing it?","When: which day and time?","Where?","Does it cost anything?","Who is it for: children, adults, everyone?","Do I need to sign up or bring anything?"]},
-      "The flyer has energy but no facts. Its only message is “fun”, and every event says that. A better main message names the event and the date: “Maple Street Summer Fair, Saturday 6 July.” Then the facts: time, place, cost, who it is for. “Games, food and music” can stay as a short line under the facts, because it helps people picture the day."
+      "The flyer has energy but no facts. Its only message is “fun”, and every event says that. A better main message names the event and the date: “Maple Street Summer Fair, Saturday, July 6.” Then the facts: time, place, cost, who it is for. “Games, food and music” can stay as a short line under the facts, because it helps people picture the day."
     ]},
     {h:"Plan, then arrange", body:[
       "Now plan and arrange a notice in the Design Lab. Write your purpose, audience and main message in your notes first.",
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u1-l3-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: free bike repair afternoon",
        prompt:"Write the purpose, audience and main message first. Then arrange a notice for a free bike repair afternoon, so that a passer-by gets the main message first and finds the facts easily.",
-       text:"**Free bike repair afternoon.**\n\nVolunteers at the Northside Community Center fix bikes for free.\n\n**When:** Sunday 18 May, 1 p.m. to 4 p.m.\n**Where:** the parking lot of the Northside Community Center, 22 Elm Road.\n**Cost:** free. Donations of old bike parts are welcome.\n**Who for:** anyone with a bike that needs a small repair: flat tires, brakes, chains.\n**What to do:** bring your bike. No need to sign up.\n\nThe notice will hang on noticeboards in stores and at the library. People glance at it while walking past.",
+       text:"**Free bike repair afternoon.**\n\nVolunteers at the Northside Community Center fix bikes for free.\n\n**When:** Sunday, May 18, 1 p.m. to 4 p.m.\n**Where:** the parking lot of the Northside Community Center, 22 Elm Road.\n**Cost:** free. Donations of old bike parts are welcome.\n**Who for:** anyone with a bike that needs a small repair: flat tires, brakes, chains.\n**What to do:** bring your bike. No need to sign up.\n\nThe notice will hang on bulletin boards in stores and at the library. People glance at it while walking past.",
        rubric:["The main message (free bike repair) is the first thing people see","Date, time and place are grouped and easy to find","The call to action (bring your bike, no sign-up) is clear","Nothing extra competes with the main message","I wrote the purpose, audience and main message before I started"]},
       "Look at your notice from a step back, or set the lab’s zoom to 50% so it is small. What do you notice first? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Purpose: after seeing this, people with broken bikes will bring them on 18 May.\nAudience: neighbors of all ages who walk past noticeboards; a few seconds; some read slowly.\nMain message: “Free bike repair.”\n\nLayout from top to bottom:\n1. “FREE BIKE REPAIR” very large, on two lines.\n2. A simple bike shape made from two circles and a few lines.\n3. “Sunday 18 May · 1–4 p.m.” in bold, then “Northside Community Center, 22 Elm Road”.\n4. “Flat tires, brakes, chains: our volunteers fix them for free.”\n5. At the bottom, in a colored band: “Just bring your bike. No sign-up needed.”", label:"Model answer to Your turn 3"},
+      {ex:"Purpose: after seeing this, people with broken bikes will bring them on May 18.\nAudience: neighbors of all ages who walk past bulletin boards; a few seconds; some read slowly.\nMain message: “Free bike repair.”\n\nLayout from top to bottom:\n1. “FREE BIKE REPAIR” very large, on two lines.\n2. A simple bike shape made from two circles and a few lines.\n3. “Sunday, May 18 · 1–4 p.m.” in bold, then “Northside Community Center, 22 Elm Road”.\n4. “Flat tires, brakes, chains: our volunteers fix them for free.”\n5. At the bottom, in a colored band: “Just bring your bike. No sign-up needed.”", label:"Model answer to Your turn 3"},
       "The order matches what a passer-by needs: what is it, when and where, what is fixed, what to do. The donation request could go in small text at the very bottom, or be left out. It is a secondary purpose, so it must not compete."
     ]},
     {h:"Common mistakes", body:[
@@ -464,7 +464,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l3-x7", after:8, type:"order", q:"Put the parts of a flyer in order, from most important (biggest) to least important (smallest).", items:[
       {t:"The main message: “Free bike repair”", why:"People must get this even if they read nothing else."},
-      {t:"When and where: “Sunday 18 May, 1–4 p.m., Northside Community Center”", why:"The facts people need to come."},
+      {t:"When and where: “Sunday, May 18, 1–4 p.m., Northside Community Center”", why:"The facts people need to come."},
       {t:"What to do: “Bring your bike. No sign-up needed.”", why:"The call to action follows the facts."},
       {t:"Extras: “Donations of old bike parts welcome”", why:"This is a secondary request, so it is smallest and must not compete with the main message."}
     ]}
@@ -501,7 +501,7 @@ ICA.addUnit({
       {table:[["Part","Question it answers"],["Background","Who is this for, and what is happening?"],["Purpose","What should change after people see it?"],["Audience","Who will see it, where and for how long?"],["Message and content","What is the main message? Which facts, logos or images must appear?"],["[[deliverable|Deliverables]]","What exactly do you hand over? Format, size, file type, how many."],["[[design-constraint|Constraints]]","What are the limits? Deadline, budget, printing, colors, languages, accessibility."],["Success","How will we know it worked?"],["Approval and contact","Who decides, and how do we reach them?"]]}
     ]},
     {h:"Worked example: a seed swap", body:[
-      {ex:"**Background:** Hillside Community Garden holds a free seed swap every spring. Last year only 15 people came.\n**Purpose:** After seeing this, local gardeners will come to the seed swap and bring seeds to share.\n**Audience:** people who garden at home or on balconies, all ages; they see it on the library noticeboard and in a neighborhood group online.\n**Main message:** “Free seed swap, Saturday 5 April.”\n**Must include:** 10 a.m. to 1 p.m.; Hillside Community Garden, Oak Lane; free; bring seeds in labeled envelopes, or come without and take some; the garden’s logo.\n**Deliverables:** one A5 flyer (148 × 210 mm) as a PDF for printing, and one square PNG image for the online group.\n**Constraints:** printed on the library’s black-and-white printer; ready by 20 March; the garden has no budget.\n**Success:** more than 30 people come.\n**Approval:** Malia, the garden coordinator, by message.", label:"Worked example: a brief for a seed swap flyer"},
+      {ex:"**Background:** Hillside Community Garden holds a free seed swap every spring. Last year only 15 people came.\n**Purpose:** After seeing this, local gardeners will come to the seed swap and bring seeds to share.\n**Audience:** people who garden at home or on balconies, all ages; they see it on the library bulletin board and in a neighborhood group online.\n**Main message:** “Free seed swap, Saturday, April 5.”\n**Must include:** 10 a.m. to 1 p.m.; Hillside Community Garden, Oak Lane; free; bring seeds in labeled envelopes, or come without and take some; the garden’s logo.\n**Deliverables:** one A5 flyer (148 × 210 mm) as a PDF for printing, and one square PNG image for the online group.\n**Constraints:** printed on the library’s black-and-white printer; ready by March 20; the garden has no budget.\n**Success:** more than 30 people come.\n**Approval:** Malia, the garden coordinator, by message.", label:"Worked example: a brief for a seed swap flyer"},
       "Look at what this brief tells the designer before any sketching. The flyer must work **in black and white**, so color can’t carry important information. It must fit **A5**, which is small, so the text must be short. And “come without and take some” matters: it removes a reason not to come."
     ]},
     {h:"Questions that make a brief", body:[
@@ -574,7 +574,7 @@ ICA.addUnit({
    try:[
     {id:"d1u1-l4-x1", after:1, type:"match", q:"Match each brief line to its part.", pairs:[
       ["“One A4 poster and one square image, as PNG files”","Deliverables","It says what you hand over."],
-      ["“Must be ready by 2 June; printed in black and white”","Constraints","These are limits on time and printing."],
+      ["“Must be ready by June 2; printed in black and white”","Constraints","These are limits on time and printing."],
       ["“At least 40 people register”","Success","It says how you will know it worked."],
       ["“After seeing this, parents will register their children for swimming lessons”","Purpose","It names the people and the result."]
     ]},
@@ -613,7 +613,7 @@ ICA.addUnit({
     {id:"d1u1-l4-x7", after:8, type:"mcq", q:"Which line would make a good “Success” part of a brief for a club’s recruitment poster?", options:[
       {t:"“The poster looks beautiful.”", why:"That is a matter of taste. It doesn’t say whether the poster did its job."},
       {t:"“The club president likes it a lot.”", why:"Approval is a different part of the brief."},
-      {t:"“At least 10 new people come to the open evening on 3 October.”", ok:true, why:"It is linked to the purpose, and you can check it."},
+      {t:"“At least 10 new people come to the open evening on October 3.”", ok:true, why:"It is linked to the purpose, and you can check it."},
       {t:"“It uses the club colors, the club logo and the new club slogan.”", why:"That describes content and constraints, not success."}
     ]}
    ],
@@ -662,7 +662,7 @@ ICA.addUnit({
       "For a flyer or a post, research can take 20 minutes, not weeks.",
       {list:[
         "**Read the brief again.** Underline the main message and the constraints.",
-        "**Visit the place, or picture it.** Where will the flyer hang? What else is on that noticeboard? Is the light good?",
+        "**Visit the place, or picture it.** Where will the flyer hang? What else is on that bulletin board? Is the light good?",
         "**Collect five examples** of similar designs. Note what works and what doesn’t. These are references to learn from, not designs to copy (lesson 9 explains why).",
         "**Ask two people from the audience** one question: “What would make you stop and read a notice about this?”"
       ]},
@@ -685,7 +685,7 @@ ICA.addUnit({
       "When do you stop? When the design meets the brief and the tests show people get the main message. It doesn’t have to be perfect. It has to work."
     ]},
     {h:"Worked example: a repair café poster", body:[
-      {ex:"**Brief:** A monthly repair café, where volunteers fix lamps, clothes and toasters for free. Poster for the supermarket noticeboard.\n\n**Research:** Tomás visits the noticeboard. It is crowded with small white notices. Two shoppers tell him they would stop for “something that says free” and “a picture of what they fix”.\n\n**Sketch:** six thumbnails in ten minutes. He picks one with a large photo of a toaster and “REPAIR CAFÉ” on top.\n\n**Make, version 1:** the photo fills half the poster. The date and place are in small text at the bottom.", label:"Worked example: Tomás’s first round"},
+      {ex:"**Brief:** A monthly repair café, where volunteers fix lamps, clothes and toasters for free. Poster for the supermarket bulletin board.\n\n**Research:** Tomás visits the bulletin board. It is crowded with small white notices. Two shoppers tell him they would stop for “something that says free” and “a picture of what they fix”.\n\n**Sketch:** six thumbnails in ten minutes. He picks one with a large photo of a toaster and “REPAIR CAFÉ” on top.\n\n**Make, version 1:** the photo fills half the poster. The date and place are in small text at the bottom.", label:"Worked example: Tomás’s first round"},
       "Version 1 is made. Next comes the part most beginners skip."
     ]},
     {h:"Test, revise, test again", body:[
@@ -777,7 +777,7 @@ ICA.addUnit({
     {id:"d1u1-l5-x7", after:7, type:"mcq", q:"In the worked example, what did Tomás’s first test show?", options:[
       {t:"People liked the colors", why:"The test was about what people remembered, not what they liked."},
       {t:"The photo was winning attention, while “free” and the date were missed", ok:true, why:"All three remembered the toaster; one remembered “free”; none remembered the date."},
-      {t:"The poster was too small for the supermarket noticeboard", why:"Size wasn’t the problem the test found."},
+      {t:"The poster was too small for the supermarket bulletin board", why:"Size wasn’t the problem the test found."},
       {t:"The poster needed many more objects, so he added a long list of everything the volunteers can fix", why:"He did show three objects, but the main fix was making “free” and the date stronger."}
     ]}
    ],
@@ -832,7 +832,7 @@ ICA.addUnit({
         "**Direction:** a tall page or a wide one, if the brief allows it."
       ]},
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-panel" x="10" y="10" width="92" height="112" stroke-width="1.5"/><path class="d-ink" d="M20 26 H92" stroke-width="7"/><rect class="d-panel" x="20" y="38" width="72" height="44" stroke-width="1"/><path class="d-ink" d="M20 38 L92 82 M92 38 L20 82" stroke-width="1"/><path class="d-ink" d="M20 94 H92 M20 104 H76" stroke-width="1.5"/><rect class="d-panel" x="124" y="10" width="92" height="112" stroke-width="1.5"/><rect class="d-panel" x="124" y="10" width="92" height="70" stroke-width="1"/><path class="d-ink" d="M124 10 L216 80 M216 10 L124 80" stroke-width="1"/><path class="d-ink" d="M134 94 H206" stroke-width="7"/><path class="d-ink" d="M134 108 H190" stroke-width="1.5"/><rect class="d-panel" x="238" y="10" width="92" height="112" stroke-width="1.5"/><path class="d-ink" d="M248 36 H320 M248 52 H310 M248 68 H320" stroke-width="7"/><path class="d-ink" d="M248 92 H320 M248 102 H300" stroke-width="1.5"/><rect class="d-inkf" x="10" y="132" width="92" height="112"/><path class="d-gold" d="M24 168 H88 M24 184 H76" stroke-width="7"/><path class="d-gold" d="M24 214 H88 M24 224 H70" stroke-width="1.5"/><rect class="d-panel" x="124" y="132" width="92" height="112" stroke-width="1.5"/><rect class="d-panel" x="124" y="132" width="40" height="112" stroke-width="1"/><path class="d-ink" d="M124 132 L164 244 M164 132 L124 244" stroke-width="1"/><path class="d-ink" d="M172 156 H208" stroke-width="7"/><path class="d-ink" d="M172 180 H208 M172 190 H200 M172 200 H208" stroke-width="1.5"/><rect class="d-panel" x="238" y="132" width="92" height="112" stroke-width="1.5"/><circle class="d-ink" cx="262" cy="160" r="12" stroke-width="1"/><circle class="d-ink" cx="300" cy="166" r="10" stroke-width="1"/><circle class="d-ink" cx="280" cy="194" r="9" stroke-width="1"/><path class="d-ink" d="M248 222 H320" stroke-width="7"/><path class="d-ink" d="M248 236 H300" stroke-width="1.5"/></svg>', alt:"Six small thumbnails for the same poster. Headline on top with a picture under it. A big picture on top with the headline under it. Three lines of big words and no picture. Light words on a dark background. A tall picture on the left with text on the right. Three small circles for pictures, with the headline at the bottom.", cap:"Six thumbnails for a night market poster. Each one changes one big thing."},
-      "The thumbnails in the figure took about a minute each. None is finished. But comparing them shows quickly that, for example, the dark version stands out on a busy noticeboard, and the three-pictures version feels crowded."
+      "The thumbnails in the figure took about a minute each. None is finished. But comparing them shows quickly that, for example, the dark version stands out on a busy bulletin board, and the three-pictures version feels crowded."
     ]},
     {h:"If you think you can’t draw", body:[
       "Many adults stopped drawing as children and believe they “can’t”. For design sketching, you only need boxes, lines and words. These habits make it easier:",
@@ -1021,7 +1021,7 @@ ICA.addUnit({
       "Notice the tone. The critique starts with what works, gives reasons, and ends with two questions the designer can act on."
     ]},
     {h:"Describe only", body:[
-      {fig:'<svg viewBox="0 0 340 270"><rect class="d-rose" x="70" y="6" width="200" height="256" stroke-width="6" stroke-dasharray="4 4"/><rect class="d-panel" x="80" y="16" width="180" height="236" stroke-width="1"/><text transform="translate(170 50) skewX(-12) scale(1.7)" text-anchor="middle" font-weight="bold">WELCOME!!!</text><text transform="translate(170 74) skewX(-12)" text-anchor="middle">to our annual</text><text x="170" y="94" text-anchor="middle">School Book Fair</text><rect class="d-panel" x="110" y="104" width="120" height="64" stroke-width="1.5"/><path class="d-soft" d="M110 104 L230 168 M230 104 L110 168" stroke-width="1"/><path class="d-soft" d="M92 184 H248 M92 194 H248 M92 204 H248 M92 214 H220" stroke-width="3"/><text class="s" x="252" y="228" text-anchor="end">Thu 3 Oct, 3–6 p.m.,</text><text class="s" x="252" y="243" text-anchor="end">school hall</text></svg>', alt:"Poster D, with a thick dashed red border. WELCOME!!! is the largest text, in italic capitals. Below it, to our annual in italic, then School Book Fair in regular text, a photo box, four lines of body text, and in the bottom corner, in small gray text, Thu 3 Oct, 3 to 6 p.m., school hall.", cap:"Poster D: a school book fair."},
+      {fig:'<svg viewBox="0 0 340 270"><rect class="d-rose" x="70" y="6" width="200" height="256" stroke-width="6" stroke-dasharray="4 4"/><rect class="d-panel" x="80" y="16" width="180" height="236" stroke-width="1"/><text transform="translate(170 50) skewX(-12) scale(1.7)" text-anchor="middle" font-weight="bold">WELCOME!!!</text><text transform="translate(170 74) skewX(-12)" text-anchor="middle">to our annual</text><text x="170" y="94" text-anchor="middle">School Book Fair</text><rect class="d-panel" x="110" y="104" width="120" height="64" stroke-width="1.5"/><path class="d-soft" d="M110 104 L230 168 M230 104 L110 168" stroke-width="1"/><path class="d-soft" d="M92 184 H248 M92 194 H248 M92 204 H248 M92 214 H220" stroke-width="3"/><text class="s" x="252" y="228" text-anchor="end">Thu, Oct 3, 3–6 p.m.,</text><text class="s" x="252" y="243" text-anchor="end">school hall</text></svg>', alt:"Poster D, with a thick dashed red border. WELCOME!!! is the largest text, in italic capitals. Below it, to our annual in italic, then School Book Fair in regular text, a photo box, four lines of body text, and in the bottom corner, in small gray text, Thu, Oct 3, 3 to 6 p.m., school hall.", cap:"Poster D: a school book fair."},
       {h:"Your turn 1"},
       "Look at poster D. In your notes, write **five** sentences that only describe it. No opinions: no “too”, “nice”, “bad”, “messy”. Say where things are, how big they are, and what they look like.",
       "Then check each sentence: could someone who disagrees with you about the poster still agree with this sentence? If not, it has an opinion in it.",
@@ -1033,13 +1033,13 @@ ICA.addUnit({
     ]},
     {h:"Analyze and judge", body:[
       {h:"Your turn 2"},
-      "Here is the brief for poster D: *“After seeing this, parents and children will come to the book fair on Thursday 3 October after school.”* The poster will hang at the school gate.",
+      "Here is the brief for poster D: *“After seeing this, parents and children will come to the book fair on Thursday, October 3 after school.”* The poster will hang at the school gate.",
       "In your notes, write the next two steps for poster D:",
       {ol:["**Analyze:** what do people see first, second and last? What does the poster seem to say?","**Judge:** does it do its job for parents and children at the school gate? Name one thing that works, then give two suggestions as questions."]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"**Analyze:** My eye goes first to the red border and “WELCOME!!!”, then to the photo, and last to the small gray line in the corner. The poster seems to say “welcome”, but not to what. The event name is small, so it is easy to miss. The three text styles make it hard to tell what is most important.\n\n**Judge:** The photo works: it shows books, so people can guess the topic. But a parent walking past at the gate might see only “WELCOME!!!”. And if people miss the small gray date and time, they can’t come, which is the poster’s purpose. Could “Book Fair” be the biggest words, in place of “WELCOME!!!”? Could “Thursday 3 October, 3–6 p.m.” move up under it, in dark bold text?", label:"Model answer to Your turn 2"},
+      {ex:"**Analyze:** My eye goes first to the red border and “WELCOME!!!”, then to the photo, and last to the small gray line in the corner. The poster seems to say “welcome”, but not to what. The event name is small, so it is easy to miss. The three text styles make it hard to tell what is most important.\n\n**Judge:** The photo works: it shows books, so people can guess the topic. But a parent walking past at the gate might see only “WELCOME!!!”. And if people miss the small gray date and time, they can’t come, which is the poster’s purpose. Could “Book Fair” be the biggest words, in place of “WELCOME!!!”? Could “Thursday, October 3, 3–6 p.m.” move up under it, in dark bold text?", label:"Model answer to Your turn 2"},
       "The judgment is linked to the brief: parents at the gate, the date, coming after school. That is what makes it fair. Someone who likes red borders can still agree with it."
     ]},
     {h:"Receiving critique", body:[
@@ -1396,12 +1396,12 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u1-l9-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: credit where it’s due",
        prompt:"Make a small poster for a free photo walk that uses one CC BY photo. Use an image placeholder for the photo. Add a correct, readable credit line that doesn’t compete with the message.",
-       text:"**Free photo walk.**\n\nThe Riverside Library runs a free photo walk for beginners.\n\n**When:** Saturday 9 August, 10 a.m. to noon.\n**Where:** meet at the library’s front door.\n**Bring:** any phone or camera.\n\n**The photo:** “Old bridge in fog” by Mei Lin, from Wikimedia Commons, license CC BY 4.0. Use an image placeholder in the lab where the photo would go.\n\nThe credit must be on the poster.",
+       text:"**Free photo walk.**\n\nThe Riverside Library runs a free photo walk for beginners.\n\n**When:** Saturday, August 9, 10 a.m. to noon.\n**Where:** meet at the library’s front door.\n**Bring:** any phone or camera.\n\n**The photo:** “Old bridge in fog” by Mei Lin, from Wikimedia Commons, license CC BY 4.0. Use an image placeholder in the lab where the photo would go.\n\nThe credit must be on the poster.",
        rubric:["The main message (free photo walk) is clearly first","The photo placeholder supports the message","The credit line has title, author, source and license","The credit is small but readable, close to the photo or at the bottom","The credit doesn’t compete with the main message"]},
       "Zoom out to phone size. Can you still read the credit if you look for it? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Top: a large photo placeholder across the full width.\nJust under the photo, at the right edge, in small text: “Photo: “Old bridge in fog” by Mei Lin, Wikimedia Commons, CC BY 4.0”.\nThen: “FREE PHOTO WALK” in large letters.\n“For beginners · bring any phone or camera”\n“Saturday 9 August, 10 a.m.–noon · Meet at the front door of Riverside Library”", label:"Model answer to Your turn 3"},
+      {ex:"Top: a large photo placeholder across the full width.\nJust under the photo, at the right edge, in small text: “Photo: “Old bridge in fog” by Mei Lin, Wikimedia Commons, CC BY 4.0”.\nThen: “FREE PHOTO WALK” in large letters.\n“For beginners · bring any phone or camera”\n“Saturday, August 9, 10 a.m.–noon · Meet at the front door of Riverside Library”", label:"Model answer to Your turn 3"},
       "The credit is next to the photo, which makes clear what it refers to. It is the smallest text on the page, but still readable. That is the right balance: honest and complete, without stealing attention from the message."
     ]},
     {h:"Common mistakes", body:[
@@ -1432,10 +1432,10 @@ ICA.addUnit({
       {t:"Use it after changing its colors, so it is different enough to count as a new image", why:"Changing it makes a derivative work. That still needs permission."}
     ]},
     {id:"d1u1-l9-x4", after:3, type:"order", q:"Put the four parts of a TASL credit line in order.", items:[
-      {t:"Title", why:"T: the name of the work, if it has one."},
+      {t:"Title", why:"T stands for the title: the name of the work, if it has one."},
       {t:"Author", why:"A stands for the author: who made it."},
-      {t:"Source", why:"S: where you found it."},
-      {t:"License", why:"L: the license that allows your use."}
+      {t:"Source", why:"S stands for the source: where you found the work."},
+      {t:"License", why:"L stands for the license that allows your use."}
     ]},
     {id:"d1u1-l9-x5", after:6, type:"mcq", q:"Bilal wants to use a CC BY-ND photo on his club’s free flyer. He plans to recolor it purple and draw the club’s mascot into it. Is that OK?", options:[
       {t:"Yes, because the flyer is free", why:"Free or not, ND forbids sharing adaptations."},
@@ -1501,7 +1501,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Model answer to Your turn 1.** The facts on your flyer may be different. Check the shape of your answer.",
-      {ex:"Purpose: After seeing this, people who live or work nearby will come to the event.\nAudience: adults and families passing a noticeboard or a store window; they glance for a few seconds; some read slowly or in a second language.\nMain message: the event’s name, plus one word that says why to come (for example, “free”).\nMust include: event name, date, time, place, the details, what to do (the call to action).\nDeliverable and constraints: one flyer in the lab’s format; every fact kept; main message readable at phone size; passes the gray test; no color-only meaning.", label:"Model brief"},
+      {ex:"Purpose: After seeing this, people who live or work nearby will come to the event.\nAudience: adults and families passing a bulletin board or a store window; they glance for a few seconds; some read slowly or in a second language.\nMain message: the event’s name, plus one word that says why to come (for example, “free”).\nMust include: event name, date, time, place, the details, what to do (the call to action).\nDeliverable and constraints: one flyer in the lab’s format; every fact kept; main message readable at phone size; passes the gray test; no color-only meaning.", label:"Model brief"},
       "Notice that the main message is short. Everything else on the flyer supports it."
     ]},
     {h:"Step 2: thumbnails", body:[
@@ -1524,7 +1524,7 @@ ICA.addUnit({
         "**Leave space.** Empty space around the main message makes it stand out. Don’t fill every gap.",
         "**Keep it simple:** one or two fonts, a few colors, dark text on a light background (or the reverse) with strong contrast."
       ]},
-      {fig:'<svg viewBox="0 0 340 270"><rect class="d-panel" x="8" y="8" width="150" height="230" stroke-width="2"/><text class="s" x="83" y="40" text-anchor="middle">Community Picnic</text><text class="s" x="83" y="60" text-anchor="middle">Sunday 8 June</text><text class="s" x="83" y="80" text-anchor="middle">12 noon to 4 p.m.</text><text class="s" x="83" y="100" text-anchor="middle">Willow Park, by the lake</text><text class="s" x="83" y="120" text-anchor="middle">Free. Bring a dish to</text><text class="s" x="83" y="136" text-anchor="middle">share if you can.</text><text class="s" x="83" y="156" text-anchor="middle">Games for children.</text><text class="s" x="83" y="176" text-anchor="middle">Everyone welcome.</text><text class="s" x="83" y="196" text-anchor="middle">Questions: 555-0162</text><rect class="d-panel" x="182" y="8" width="150" height="230" stroke-width="2"/><text transform="translate(194 46) scale(1.5)" font-weight="bold">Community</text><text transform="translate(194 70) scale(1.5)" font-weight="bold">Picnic</text><text x="194" y="92">Free · all welcome</text><rect class="d-gold" x="182" y="104" width="150" height="54" stroke-width="0"/><text x="194" y="126" font-weight="bold">Sunday 8 June</text><text x="194" y="146">12 noon–4 p.m.</text><text x="194" y="180" font-weight="bold">Willow Park,</text><text x="194" y="196" font-weight="bold">by the lake</text><text class="s" x="194" y="214">Games for children</text><text class="s" x="194" y="230">Questions: 555-0162</text><text x="83" y="260" text-anchor="middle" font-weight="bold">Before</text><text x="257" y="260" text-anchor="middle" font-weight="bold">After</text></svg>', alt:"Two versions of a flyer for an example event, a community picnic. Before: every line is the same small size, centered in one long column. After: Community Picnic is large and bold at the top left, followed by Free, all welcome; the date and time are together in a colored band; the place is in bold; the smaller details are below, all lined up on the left edge.", cap:"An example event. The same facts, with the five habits applied."},
+      {fig:'<svg viewBox="0 0 340 270"><rect class="d-panel" x="8" y="8" width="150" height="230" stroke-width="2"/><text class="s" x="83" y="40" text-anchor="middle">Community Picnic</text><text class="s" x="83" y="60" text-anchor="middle">Sunday, June 8</text><text class="s" x="83" y="80" text-anchor="middle">12 noon to 4 p.m.</text><text class="s" x="83" y="100" text-anchor="middle">Willow Park, by the lake</text><text class="s" x="83" y="120" text-anchor="middle">Free. Bring a dish to</text><text class="s" x="83" y="136" text-anchor="middle">share if you can.</text><text class="s" x="83" y="156" text-anchor="middle">Games for children.</text><text class="s" x="83" y="176" text-anchor="middle">Everyone welcome.</text><text class="s" x="83" y="196" text-anchor="middle">Questions: 555-0162</text><rect class="d-panel" x="182" y="8" width="150" height="230" stroke-width="2"/><text transform="translate(194 46) scale(1.5)" font-weight="bold">Community</text><text transform="translate(194 70) scale(1.5)" font-weight="bold">Picnic</text><text x="194" y="92">Free · all welcome</text><rect class="d-gold" x="182" y="104" width="150" height="54" stroke-width="0"/><text x="194" y="126" font-weight="bold">Sunday, June 8</text><text x="194" y="146">12 noon–4 p.m.</text><text x="194" y="180" font-weight="bold">Willow Park,</text><text x="194" y="196" font-weight="bold">by the lake</text><text class="s" x="194" y="214">Games for children</text><text class="s" x="194" y="230">Questions: 555-0162</text><text x="83" y="260" text-anchor="middle" font-weight="bold">Before</text><text x="257" y="260" text-anchor="middle" font-weight="bold">After</text></svg>', alt:"Two versions of a flyer for an example event, a community picnic. Before: every line is the same small size, centered in one long column. After: Community Picnic is large and bold at the top left, followed by Free, all welcome; the date and time are together in a colored band; the place is in bold; the smaller details are below, all lined up on the left edge.", cap:"An example event. The same facts, with the five habits applied."},
       "In the “after” version, the name comes first, then the reason to come (free), then the date in a band, then the place. Everything lines up on the left. The empty space on the right isn’t wasted: it makes the name stand out."
     ]},
     {h:"Step 3: make it", body:[
@@ -1570,7 +1570,7 @@ ICA.addUnit({
     {id:"d1u1-l10-x2", after:2, type:"mcq", q:"Which main message is best for a flyer about a free community picnic?", options:[
       {t:"“Welcome, everyone, to a very special day for all of us!”", why:"It doesn’t say what the event is."},
       {t:"“Community Picnic: free”", ok:true, why:"It names the event and the main reason to come."},
-      {t:"“Sunday 8 June, 12 noon to 4 p.m., Willow Park, by the lake”", why:"These are facts. They support the main message but aren’t it."},
+      {t:"“Sunday, June 8, 12 noon to 4 p.m., Willow Park, by the lake”", why:"These are facts. They support the main message but aren’t it."},
       {t:"“Bring a dish to share if you can”", why:"A useful detail, but not what people must get first."}
     ]},
     {id:"d1u1-l10-x3", after:5, type:"sort", q:"Does each choice follow the five starter habits?", buckets:["Follows the habits","Breaks them"], items:[
@@ -1579,7 +1579,7 @@ ICA.addUnit({
       {t:"All text blocks line up on the left edge", b:0, why:"All the blocks line up on one edge."},
       {t:"Five different fonts for five lines", b:1, why:"One or two fonts are enough."},
       {t:"Empty space around the main message", b:0, why:"Space makes the main message stand out."},
-      {t:"Light yellow text on a white background", b:1, why:"Weak contrast; it fails the gray test."}
+      {t:"Light yellow text on a white background", b:1, why:"The contrast is too weak, so the text almost disappears in the gray test."}
     ]},
     {id:"d1u1-l10-x4", after:5, type:"mcq", q:"Look at the “before” and “after” flyers in the part “Five starter habits”. What changed most?", options:[
       {t:"The facts: the “after” version has new information", why:"The facts are the same. Only how they look and where they go changed."},
@@ -1628,8 +1628,8 @@ ICA.addUnit({
      {t:"Move the sign to a less busy place in the museum so it is less crowded", why:"Fewer people would see it."}
    ]},
    {id:"d1u1-cp03", lesson:"d1u1-l3", level:2, q:"Which is the best main message for a poster about a free flu-shot day?", options:[
-     {t:"“Health matters!”", why:"Too vague: it doesn’t say what is offered."},
-     {t:"“Free flu shots, Saturday 4 November”", ok:true, why:"It names the offer and the day."},
+     {t:"“Health matters!”", why:"It is too vague: it doesn’t say what is offered."},
+     {t:"“Free flu shots, Saturday, November 4”", ok:true, why:"It names the offer and the day."},
      {t:"“Our pharmacy has served the town for 30 years and cares about every one of you”", why:"That is background, not the main message."},
      {t:"“Call us”", why:"A call to action without the message."}
    ]},
@@ -1724,7 +1724,7 @@ ICA.addUnit({
      ],
      builder:[
       "Common purposes are to inform, to persuade, to invite people to act, to instruct and to identify. Many designs do two, but one is usually the main purpose. A clear purpose names the people and a result you could check, and it tells you what to leave out.",
-      "The audience is never “everyone”. Describe the people and their moment: a passer-by at a noticeboard has a few seconds; a customer reading a menu has minutes; someone scrolling a feed has a second or two on a small screen. Note anything that makes reading harder: distance, poor light, small screens, tired eyes, a second language.",
+      "The audience is never “everyone”. Describe the people and their moment: a passer-by at a bulletin board has a few seconds; a customer reading a menu has minutes; someone scrolling a feed has a second or two on a small screen. Note anything that makes reading harder: distance, poor light, small screens, tired eyes, a second language.",
       "The message has layers. The **main message** is the one thing people should get even if they read nothing else. The **facts** are usually what, when, where, cost, who it is for and how to take part. The **call to action** is the one thing to do next. Extras, such as a friendly line or a picture, are welcome as long as they don’t push the message aside."
      ],
      pro:[
@@ -1955,7 +1955,7 @@ ICA.addUnit({
      {t:"Wayfinding", ok:true, why:"Wayfinding helps people find their way through a place."},
      {t:"Layout and publications", why:"That covers flyers, menus and magazines."}
    ]},
-   {id:"d1u1-q10", lesson:"d1u1-l2", level:2, q:"A gym wants a sign in the changing room: “Please wipe the machines after use.” Members speak many languages. What is the best approach?", options:[
+   {id:"d1u1-q10", lesson:"d1u1-l2", level:2, q:"A gym wants a sign in the locker room: “Please wipe the machines after use.” Members speak many languages. What is the best approach?", options:[
      {t:"Words only, in the local language, in small polite text", why:"Many members may not read it quickly."},
      {t:"A simple symbol of wiping a machine, with short words in the main languages", ok:true, why:"The symbol works fast; the words remove doubt."},
      {t:"A large photo of the gym’s logo", why:"The logo doesn’t carry the message."},
@@ -1993,7 +1993,7 @@ ICA.addUnit({
      {t:"An exclamation mark", why:"It already has two."}
    ]},
    {id:"d1u1-q16", lesson:"d1u1-l3", level:2, q:"Which audience note is the most useful for designing a parking sign?", options:[
-     {t:"“Drivers.”", why:"Too vague: it doesn’t describe their moment."},
+     {t:"“Drivers.”", why:"It is too vague: it doesn’t describe their moment."},
      {t:"“Drivers moving slowly, reading for two seconds from 10 meters away.”", ok:true, why:"It tells you about time and distance, which decide size and how much text."},
      {t:"“People who like cars and read car magazines, both young and old.”", why:"Their taste doesn’t matter much for a parking sign."},
      {t:"“Everyone in the city, of every age and background.”", why:"“Everyone” isn’t a useful audience."}
@@ -2002,7 +2002,7 @@ ICA.addUnit({
      {t:"Agree, and remove all text", why:"Dates, times and places need words or numbers. Pictures alone can’t say them."},
      {t:"Treat it as a question: ask which languages people read, and test with a few of them", ok:true, why:"Facts about an audience should lead to questions, not stereotypes."},
      {t:"Use long text in the local language only, since that is the official language", why:"That may exclude the very people the poster is for."},
-     {t:"Make the poster as small as possible, so it fits on more noticeboards around town", why:"Size doesn’t answer the language question."}
+     {t:"Make the poster as small as possible, so it fits on more bulletin boards around town", why:"Size doesn’t answer the language question."}
    ]},
    {id:"d1u1-q18", lesson:"d1u1-l3", level:2, q:"On a flyer, which should usually be largest?", options:[
      {t:"The phone number for questions", why:"It is important, but it is usually a supporting fact."},
@@ -2144,7 +2144,7 @@ ICA.addUnit({
      {t:"“Make the date red.”", why:"It is an order with no reason."},
      {t:"“Could the date be larger? I found it last, and people need it to come.”", ok:true, why:"It gives a reason and leaves the choice with the designer."},
      {t:"“Everything is wrong.”", why:"It is not specific, and it doesn’t help."},
-     {t:"“Use the same style as my favorite poster from last year’s summer festival.”", why:"Taste, not a reason linked to the brief."}
+     {t:"“Use the same style as my favorite poster from last year’s summer festival.”", why:"That is taste, not a reason linked to the brief."}
    ]},
    {id:"d1u1-q41", lesson:"d1u1-l7", level:3, q:"Priya receives critique: “I wasn’t sure if this event was free.” She wants to explain that the price is in the small text at the bottom. What should she do?", options:[
      {t:"Explain it, so the person understands", why:"Explaining shows the poster doesn’t explain itself."},
@@ -2177,7 +2177,7 @@ ICA.addUnit({
      {t:"Use blue and purple instead of green and red", why:"Color would still carry the meaning alone."},
      {t:"Remove the colors completely and use only the clinic’s logo next to each time slot", why:"The logo carries no meaning about open or full."}
    ]},
-   {id:"d1u1-q46", lesson:"d1u1-l8", level:3, q:"A store poster says “EVERYTHING 70% OFF!” in huge letters. At the bottom, in tiny gray text: “on selected items while stocks last”. What is wrong?", options:[
+   {id:"d1u1-q46", lesson:"d1u1-l8", level:3, q:"A store poster says “EVERYTHING 70% OFF!” in huge letters. At the bottom, in tiny gray text: “on selected items while supplies last”. What is wrong?", options:[
      {t:"Nothing: the conditions are on the poster", why:"They are there, but hidden by size and contrast."},
      {t:"Only the color: gray is unfashionable", why:"Fashion isn’t the issue."},
      {t:"The conditions are hidden by size and contrast, so the poster misleads", ok:true, why:"Honest design puts conditions next to the offer, readable."},
@@ -2204,7 +2204,7 @@ ICA.addUnit({
    ]},
    {id:"d1u1-q50", lesson:"d1u1-l9", level:1, q:"What does copyright protect?", options:[
      {t:"Ideas, such as “a poster with lanterns”", why:"Ideas are free."},
-     {t:"Expression, such as one particular lantern drawing", ok:true, why:"WIPO: protection covers expressions, not ideas."},
+     {t:"Expression, such as one particular lantern drawing", ok:true, why:"WIPO explains that copyright protects expressions, not ideas."},
      {t:"Every layout that uses a large photo at the top and a headline under it", why:"A general layout approach is an idea."},
      {t:"Colors", why:"Single colors aren’t protected by copyright."}
    ]},
@@ -2252,7 +2252,7 @@ ICA.addUnit({
      {t:"“I spent longer on the final version, about forty minutes in total, compared with twenty.”", why:"That is about time, not how the design works."}
    ]},
    {id:"d1u1-q58", lesson:"d1u1-l10", level:3, q:"Mei’s final flyer passes the five-second test, but in the gray test the date band and its text become the same gray. What should she do?", options:[
-     {t:"Nothing, since the five-second test passed", why:"Some people see the flyer in conditions like the gray test."},
+     {t:"Nothing, since the five-second test passed", why:"The five-second test doesn’t check contrast. People with low vision, and anyone reading in poor light, need the lightness difference that the gray test shows."},
      {t:"Change the text or band color so they differ more in lightness", ok:true, why:"Contrast depends on lightness, which the gray test shows."},
      {t:"Remove the date band and the date", why:"The date is essential."},
      {t:"Add a second color band below it to make the date stand out", why:"More bands don’t fix the contrast problem."}

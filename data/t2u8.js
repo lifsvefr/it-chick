@@ -6,11 +6,11 @@ ICA.addUnit({
     "Run Python in the Python Lab (or on a computer), write a first program with `print()`, and read your first error messages calmly",
     "Work with `int`, `float` and `str` values, calculate with `/`, `//`, `%` and `**`, and predict what `round()` gives",
     "Store values in variables, put them into text with f-strings, and turn typed `input()` answers into numbers",
-    "Make decisions with comparisons, `if`/`elif`/`else`, `and`/`or`/`not` and correct indentation",
+    "Make decisions with comparisons, `if`, `elif` and `else`, the logic words `and`, `or` and `not`, and correct indentation",
     "Clean and inspect text with string methods, `in`, `len()`, indexes and slices",
     "Store data in lists and dictionaries, and repeat work with `for`, `range()` and `while` loops that are sure to stop",
     "Write functions with parameters, defaults and `return`, and borrow tools from the standard library with `import`",
-    "Read a traceback from the bottom up, fix the most common errors, and catch an expected error with `try`/`except`"
+    "Read a traceback from the bottom up, fix the most common errors, and catch an expected error with `try` and `except`"
   ],
   read:[
     {book:"atbs", where:"Introduction; Chapter 1, “Python Basics”; Chapter 2, “if-else and Flow Control”; Chapter 3, “Loops”; Chapter 4, “Functions”; Chapter 6, “Lists”; Chapter 7, “Dictionaries and Structuring Data”; Chapter 8, “Strings and Text Editing”", note:"Practical and gentle, with small programs in every chapter. The book uses the Mu editor; IDLE, Thonny, VS Code or the Python Lab work just as well."},
@@ -38,7 +38,7 @@ ICA.addUnit({
         ["Websites and apps","The server code behind sign-up forms and online stores"]
       ]},
       "[[python|Python]] is **general-purpose**: one language, many uses. This unit starts from zero, so you don’t need to know any other programming language first.",
-      "Python is free, and its official home is **python.org**. A new version comes out every October: 3.14 in 2025, 3.15 in 2026. Any recent Python 3 works for this unit. If an old tutorial writes `print \"Hi\"` without brackets, it is the old Python 2, which ended in 2020. Skip it.",
+      "Python is free, and its official home is **python.org**. A new version comes out every October: 3.14 in 2025, 3.15 in 2026. Any recent Python 3 works for this unit. If an old tutorial writes `print \"Hi\"` without parentheses, it is the old Python 2, which ended in 2020. Skip it.",
       {key:"You write instructions in Python. A program called the Python interpreter reads them and carries them out."}
     ]},
     {h:"Where to run Python", body:[
@@ -61,7 +61,7 @@ ICA.addUnit({
       {ex:"Hello! I am learning Python.\n2 + 3 = 5\n\nBye for now.", label:"What it prints", mono:true},
       {ol:[
         "`# hello.py: my first program` starts with `#`, so it is a **comment**: a note for people. Python skips it. (More about comments below.)",
-        "`print(\"Hello! I am learning Python.\")` shows the text on the screen. `print` is a **[[py-function|function]]**: a named action. You **call** it by writing its name and then round brackets `( )`. What you put inside the brackets is called an **[[py-argument|argument]]**. The text is in double quotes, so it is a **[[py-string|string]]**: a piece of text. Python shows the characters inside the quotes, but not the quotes.",
+        "`print(\"Hello! I am learning Python.\")` shows the text on the screen. `print` is a **[[py-function|function]]**: a named action. You **call** it by writing its name and then parentheses `( )`. What you put inside the parentheses is called an **[[py-argument|argument]]**. The text is in double quotes, so it is a **[[py-string|string]]**: a piece of text. Python shows the characters inside the quotes, but not the quotes.",
         "`print(\"2 + 3 =\", 2 + 3)` has **two** arguments, with a comma between them. The first is text, shown as it is. The second, `2 + 3`, has no quotes, so Python works it out and shows 5. `print()` puts one space between its arguments.",
         "`print()` with nothing inside shows an empty line.",
         "`print(\"Bye for now.\")` shows the last line. Lines run **from top to bottom**, one after another."
@@ -114,7 +114,7 @@ ICA.addUnit({
       {table:[
         ["Change line 2 to…","What you should see"],
         ["`Print(\"Bye\")` (capital P)","`Hello` is printed, then `NameError` on line 2. Python says: `name 'Print' is not defined. Did you mean: 'print'?`"],
-        ["`print(\"Bye\"` (no closing bracket)","**Nothing** is printed. `SyntaxError` on line 2. Python says: `'(' was never closed`"],
+        ["`print(\"Bye\"` (no closing parenthesis)","**Nothing** is printed. `SyntaxError` on line 2. Python says: `'(' was never closed`"],
         ["`print(\"Bye)` (no closing quote)","**Nothing** is printed. `SyntaxError` on line 2. Python says: `unterminated string literal (detected at line 2)`"]
       ]},
       "Notice a difference. With the `NameError`, line 1 ran first, so `Hello` appeared. With a `SyntaxError`, nothing at all was printed, not even line 1. Python reads the **whole file** before it runs any of it. A **SyntaxError** means the grammar of the code is broken, so Python refuses to start. Other errors, such as `NameError`, appear only when Python reaches that line.",
@@ -192,7 +192,7 @@ ICA.addUnit({
    apply:{intro:"Write a first program of your own. If you have a computer, you can also install Python there (optional).", tasks:[
      {t:"Your own first program", how:["Open the Scratchpad in the Python Lab (or an editor on a computer).","Write a comment on line 1 that says what the program does.","Add three `print()` lines. Line 1: a greeting in your own words. Line 2: an empty `print()`. Line 3: the number of days in 3 weeks, worked out with `*` (`3 * 7`).","Press **▶ Run**. For a greeting “Hi, I am Ana.” you should see that line, an empty line, then `Days in 3 weeks: 21` if you wrote `print(\"Days in 3 weeks:\", 3 * 7)`."], write:"Paste your program and its output."},
      {t:"Optional: install Python on a computer (needs a computer)", how:{
-       win:["These steps are for Windows 10 and Windows 11. Go to **python.org/downloads** and get the **Python install manager**, or install “Python Install Manager” from the Microsoft Store.","Open **Terminal** (or PowerShell) from the Start menu.","Type `py --version` and press [[kbd:Enter]]. The first time, it may download the latest Python, which can take a minute. You should see something like `Python 3.15.2`. Any 3.x number is fine.","Type `py` to open the REPL. Try `2 + 3`, then type `exit()` to leave."],
+       win:["These steps are for Windows 10 and Windows 11. Go to **python.org/downloads** and get the **Python install manager**, or install “Python Install Manager” from the Microsoft Store.","Open **Terminal** (or PowerShell) from the Start menu.","Type `py --version` and press [[kbd:Enter]]. The first time, it may download the latest Python before it answers. You should see something like `Python 3.15.2`. Any 3.x number is fine.","Type `py` to open the REPL. Try `2 + 3`, then type `exit()` to leave."],
        mac:["Go to **python.org/downloads** and download the macOS installer. Open it and follow the steps.","Open **Terminal** (Applications → Utilities, or search with Spotlight, [[kbd:Cmd]] + [[kbd:Space]]).","Type `python3 --version` and press [[kbd:Return]]. You should see something like `Python 3.15.2`. Any 3.x number is fine.","Type `python3` to open the REPL. Try `2 + 3`, then `exit()` to leave."],
        chromeos:["Open **Settings → About ChromeOS → Developers** and turn on the **Linux development environment**. (On a school or work Chromebook this may be blocked; use the Python Lab instead.)","Open the **Terminal** app and choose **penguin** (the Linux container).","Type `python3 --version`. Python 3 is usually already there.","Type `python3` to open the REPL. Try `2 + 3`, then `exit()` to leave."],
        phone:["Phones don’t include Python, so there is nothing to install. Keep using the Python Lab: it runs real Python inside the page."]
@@ -226,10 +226,10 @@ ICA.addUnit({
         ["`NoneType`","`None`","“No value here” ([[py-none|None]], Lesson 9)"]
       ]},
       "Look at `'42'`: the quotes make it text, even though it holds digits. And `2.0` is a float, not an int, because it has a decimal point. `\"\"` is an **empty string**: text with no characters in it. `True`, `False` and `None` start with a capital letter and have no quotes. You’ll use them later in this unit.",
-      "The `type()` function tells you a value’s type. Put the value in the brackets, and put the whole thing inside `print()` so you can see the answer:",
+      "The `type()` function tells you a value’s type. Put the value in the parentheses, and put the whole thing inside `print()` so you can see the answer:",
       {code:['print(type(42))','print(type(3.5))','print(type("42"))'].join("\n"), lang:"py", label:"Checking types", pylab:"pl-hello"},
       {ex:"<class 'int'>\n<class 'float'>\n<class 'str'>", label:"What it prints", mono:true},
-      "“Class” is Python’s word for a type. Notice the brackets inside brackets: `type(42)` is worked out first, and `print()` then shows its answer. Every opening bracket needs its own closing bracket.",
+      "“Class” is Python’s word for a type. Notice the parentheses inside parentheses: `type(42)` is worked out first, and `print()` then shows its answer. Every opening parenthesis needs its own closing parenthesis.",
       {h:"Decimals use a dot, never a comma"},
       "Many countries write two and a half as `2,5`. Python always writes it `2.5`, with a dot. In Python, a comma **separates** values, so `2,5` means “the number 2, then the number 5”. This gives no error, which makes it easy to miss:",
       {code:['print(2.5 * 2)','print(2,5 * 2)'].join("\n"), lang:"py", label:"Dot or comma?", pylab:"pl-hello"},
@@ -275,12 +275,12 @@ ICA.addUnit({
     {h:"Which part is worked out first", body:[
       "Python follows the same order as school math. Inside a line:",
       {ol:[
-        "Anything in round brackets `( )` comes first.",
+        "Anything in parentheses `( )` comes first.",
         "Then powers, `**`.",
         "Then `*`, `/`, `//` and `%`, from left to right.",
         "Then `+` and `-`, from left to right."
       ]},
-      "So `2 + 3 * 4` is 14: Python multiplies 3 × 4 first, then adds 2. If you want the addition first, use brackets: `(2 + 3) * 4` is 20. When you are not sure, add brackets. They never hurt.",
+      "So `2 + 3 * 4` is 14: Python multiplies 3 × 4 first, then adds 2. If you want the addition first, use parentheses: `(2 + 3) * 4` is 20. When you are not sure, add parentheses. They never hurt.",
       {h:"Your turn 3"},
       "Work out each answer on paper first. Then type the lines in the Scratchpad and check:",
       {code:['print(1 + 2 * 5)','print((1 + 2) * 5)','print(2 ** 3 * 2)'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
@@ -311,7 +311,7 @@ ICA.addUnit({
         "**“`'42'` is a number.”** Quotes make it a string. `type('42')` is `str`.",
         "**“`/` gives a whole number when it divides evenly.”** `/` always gives a float: `6 / 2` is `3.0`. Use `//` for a whole-number result.",
         "**“I can write 2,5 for two and a half.”** In Python the decimal point is always a dot. A comma separates two values.",
-        "**“Python works from left to right.”** It follows math order: brackets, then `**`, then `*` `/` `//` `%`, then `+` `-`.",
+        "**“Python works from left to right.”** It follows math order: parentheses, then `**`, then `*` `/` `//` `%`, then `+` `-`.",
         "**“`round()` is broken.”** `round(2.5)` being 2 is on purpose (halves go to the even neighbor), and `round(2.675, 2)` being 2.67 comes from binary storage."
       ]}
     ]}
@@ -340,7 +340,7 @@ ICA.addUnit({
       {v:6, tol:0, why:"6 is the box size. The remainder after filling 8 boxes is 50 − 48."}
     ]},
     {id:"t2u8-l2-x9", type:"number", q:"What does `print(2 + 3 * 4)` show? Work it out first, then check in the Scratchpad.", answer:14, tol:0, unit:"", why:"Multiplication comes before addition: 3 × 4 = 12, then 2 + 12 = **14**.", wrongs:[
-      {v:20, tol:0, why:"That adds first: (2 + 3) × 4. Python multiplies first unless brackets say otherwise."},
+      {v:20, tol:0, why:"That adds first: (2 + 3) × 4. Python multiplies first unless parentheses say otherwise."},
       {v:24, tol:0, why:"That multiplies all three numbers. The `+` adds 2."},
       {v:9, tol:0, why:"That adds all three numbers. The `*` multiplies 3 by 4."}
     ]},
@@ -430,7 +430,7 @@ ICA.addUnit({
       "Now delete the `f` before the quote and run it again. You should see the braces printed as they are: `{name} buys {cups} cups for {cups * price:.2f}`. Put the `f` back.",
       {lab:"pl-variables", t:"The **Variables and f-strings** challenge: make two variables and print a sentence with them"},
       {lab:"pl-math", t:"The **Split the bill** challenge: work out a share with `/` and `round()`, using variables"},
-      {key:"**Halfway: a good place for a break.** So far: `=` ties a name to a value, names use snake_case, and an f-string puts values into text, with `:.2f` for money. Next: asking questions with `input()` and turning the answers into numbers. If you stop here, the app remembers this card."}
+      {key:"**Halfway: a good place for a break.** So far you have learned that `=` ties a name to a value, that names use snake_case, and that an f-string puts values into text, with `:.2f` for money. Next comes asking questions with `input()` and turning the answers into numbers. If you stop here, the app remembers this card."}
     ]},
     {h:"input(): asking the user", body:[
       "`input()` shows a question, waits for the person to type an answer and press [[kbd:Enter]], and gives back what they typed. You usually keep the answer in a variable:",
@@ -486,7 +486,7 @@ ICA.addUnit({
       {t:"`print(f\"Total: {3 * 2.25:.2f}\")`", ok:true, why:"Right. The `f` before the quote makes it an f-string; the calculation in braces is worked out, and `:.2f` shows exactly two decimals."},
       {t:"`print(\"Total: {3 * 2.25:.2f}\")`", why:"Without the `f`, the braces are just characters, so it prints them as they are."},
       {t:"`print(\"Total: \" + 3 * 2.25)`", why:"`+` can’t join a string and a float: this is a TypeError. An f-string turns the number into text for you."},
-      {t:"`print(f\"Total: (3 * 2.25)\")`", why:"Values go in curly braces `{ }`, not round brackets. This prints the brackets and the sum as text."}
+      {t:"`print(f\"Total: (3 * 2.25)\")`", why:"Values go in curly braces `{ }`, not parentheses. This prints the parentheses and the sum as text."}
     ]},
     {id:"t2u8-l2-x6", type:"mcq", q:"Kaito writes a program that asks for two numbers with `input()` and prints `a + b`. He types 3 and 4 and gets `34`. What’s going on?", options:[
       {t:"`input()` gave back strings, and `+` joins strings", ok:true, why:"Right. Convert them with `int()` first. `input()` always returns text. `\"3\" + \"4\"` is `\"34\"`. `int(a) + int(b)` gives 7."},
@@ -496,7 +496,7 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l2-x8", type:"explain", q:"A program runs `price = 4`, then `old_price = price`, then `price = price + 1`. Explain why `old_price` is still 4, using the idea of a variable as a label.", hint:"Does `=` copy a box, or tie a name to a value? Which side does Python work out first?", model:"A variable is a label tied to a value, not a box that holds it, and `=` means “make this name refer to this value”. `price = 4` ties the label `price` to 4. `old_price = price` ties a second label to that same value, 4. In `price = price + 1`, Python first works out the right-hand side, 4 + 1 = 5, then moves the `price` label to 5. Only that label moves; `old_price` is still tied to 4.", points:["Describes a variable as a name (label) tied to a value", "Says `=` makes the name refer to a value", "Says the right-hand side is worked out first", "Says moving one label doesn’t move the other"]}
    ],
-   apply:{intro:"Write two small programs with variables, f-strings and input. Both work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Write two small programs with variables, f-strings and input. You can do both in the Python Lab.", tasks:[
      {t:"A receipt with f-strings", how:["Make three variables: an item’s name, its price and how many were bought. For example `item = \"notebook\"`, `price = 3.20`, `qty = 4`.","Work out the total in a new variable: `total = price * qty`.","Print a line with an f-string and `:.2f`. For the example, `print(f\"{qty} x {item} = {total:.2f}\")` shows `4 x notebook = 12.80`.","Change the quantity to 5 and run again. Expected: `5 x notebook = 16.00`."], write:"Paste your program and its output."},
      {t:"Ask, convert, answer", how:["Write a program that asks for a name and a number of minutes with `input()`.","Convert the minutes with `int()`, then work out hours and minutes with `//` and `%`.","Print something like `Kenji, 135 minutes is 2 h 15 min.` With `Kenji` and `135` in the input box, check that you see exactly that.","Now put `two hours` on the second line of the input box instead of a number. Run it and read the error. Expected: `ValueError`, and Python says `invalid literal for int() with base 10: 'two hours'`."], write:"Paste your program, one run, and the error message from the last step."}
    ], proof:"A receipt program with a two-decimal total. A program that converts typed minutes, plus the ValueError it gives for words."},
@@ -511,7 +511,7 @@ ICA.addUnit({
    hook:{q:"What does Python say to `\"apple\" < \"Banana\"`? (For text, `<` means “comes earlier in order”.)", options:["True, because a comes before b","False","An error: you can’t compare words","It depends on the computer’s language settings"], answer:1, reveal:"It says False. Python compares text one character at a time, using a code number for each character. Every capital letter (A–Z) has a smaller code than every small letter (a–z). So \"B\" comes before \"a\", and \"Banana\" comes first. This lesson covers comparisons like this one and how a program uses them to make decisions."},
    goals:[
      "Compare values with `==`, `!=`, `<`, `>`, `<=` and `>=`, and get `True` or `False`",
-     "Write `if`, `if`/`else` and `if`/`elif`/`else` with a colon and four-space indentation",
+     "Write `if` statements, with `else` and `elif` when needed, using a colon and four-space indentation",
      "Read and fix the three IndentationErrors",
      "Combine conditions with `and`, `or` and `not`"
    ],
@@ -557,7 +557,7 @@ ICA.addUnit({
       "`else:` lines up with `if`, at the left edge, and ends with a colon too. Exactly one of the two blocks runs, never both.",
       {tip:"**How the Lab indents for you.** When you press [[kbd:Enter]] after a line that ends with a colon, the Lab starts the next line with four spaces. When you press [[kbd:Enter]] after an indented line, the new line keeps the same spaces. So **don’t type the spaces you see in the lesson**: the Lab adds them. To end a block, press [[kbd:Backspace]] once (on a phone, tap **⌫** once): inside an indent, it removes all four spaces. The **⇤** key above the keyboard does the same, and **⇥** adds four spaces."},
       {h:"Your turn 2"},
-      "Type the `if`/`else` program above in the Scratchpad, key by key:",
+      "Type the `if` and `else` program above in the Scratchpad, key by key:",
       {ol:[
         "Type `temp = 18` and press [[kbd:Enter]].",
         "Type `if temp > 30:` and press [[kbd:Enter]]. The Lab adds four spaces for you.",
@@ -642,7 +642,7 @@ ICA.addUnit({
       ["`1 == 1.0`","`True` (same value)","An int and a float with the same value are equal."]
     ]},
     {id:"t2u8-l3-x3", type:"spot", q:"Ana’s program won’t run. Tap every line with an **indentation or colon** problem.", ask:"breaks the rules", mono:true, parts:[
-      {t:"score = 72", flag:false, why:"A normal line at the left edge. Fine."}, "\n", {t:"if score >= 50", flag:true, why:"The colon is missing. Every `if`, `elif` and `else` line must end with `:` (Python says `SyntaxError: expected ':'`)."}, "\n", {t:"    print(\"Pass\")", flag:false, why:"Indented four spaces under the `if`: correct."}, "\n", {t:"else:", flag:false, why:"At the same level as the `if`, with a colon: correct."}, "\n", {t:"print(\"Try again\")", flag:true, why:"This line belongs to the `else`, so it must be indented. Without indentation Python says `IndentationError: expected an indented block after 'else' statement`."}, "\n", {t:"print(\"Done\")", flag:false, why:"Meant to run every time, so it is correctly at the left edge, outside the `if`/`else`."}
+      {t:"score = 72", flag:false, why:"A normal line at the left edge. Fine."}, "\n", {t:"if score >= 50", flag:true, why:"The colon is missing. Every `if`, `elif` and `else` line must end with `:` (Python says `SyntaxError: expected ':'`)."}, "\n", {t:"    print(\"Pass\")", flag:false, why:"Indented four spaces under the `if`: correct."}, "\n", {t:"else:", flag:false, why:"At the same level as the `if`, with a colon: correct."}, "\n", {t:"print(\"Try again\")", flag:true, why:"This line belongs to the `else`, so it must be indented. Without indentation Python says `IndentationError: expected an indented block after 'else' statement`."}, "\n", {t:"print(\"Done\")", flag:false, why:"Meant to run every time, so it is correctly at the left edge, outside the `if` and `else` blocks."}
     ]},
     {id:"t2u8-l3-x2", type:"number", q:"What does this program print? Work it out first, then check in the Scratchpad.\n\n`age = 70`\n`if age < 12:`\n`    price = 3`\n`elif age < 18:`\n`    price = 5`\n`elif age >= 65:`\n`    price = 4`\n`else:`\n`    price = 8`\n`print(price)`", answer:4, tol:0, unit:"", why:"70 isn’t under 12 or under 18, so the first two tests are False. `70 >= 65` is True, so price is **4**, and the `else` is skipped.", wrongs:[
       {v:8, tol:0, why:"The `else` only runs when every test is False. `age >= 65` is True for 70, so that branch runs first."},
@@ -657,7 +657,7 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l3-x8", type:"explain", q:"Explain why indentation matters in Python in a way it doesn’t in many other languages. Use an `if` block as your example.", hint:"What marks which lines belong to an `if` in Python?", model:"In many languages, indentation is only tidiness. In Python, the indentation itself is the grammar. The lines indented under a line ending in a colon form a block. The block ends when the indentation goes back. Take `if temp > 30:` followed by two indented `print` lines and one unindented one. The indented lines run only when the test is True. The last line runs every time. Moving a line in or out changes what the program does. Inconsistent indentation causes an IndentationError. The standard is four spaces.", points:["Says that in Python indentation decides which lines belong to a block", "Mentions the colon at the end of the `if` line", "Uses an example to show indented lines run only when the test is True", "Mentions IndentationError or the four-space standard"]}
    ],
-   apply:{intro:"Write two decision programs and test them at their edges. Both work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Write two decision programs and test them at their edges. You can do both in the Python Lab.", tasks:[
      {t:"A grade chooser", how:["Start with `score = 72` on line 1.","Write one `if`, two `elif`s and an `else`: 80 or more prints `A`, 65 or more prints `B`, 50 or more prints `C`, anything else prints `Not yet`. Put the highest band first.","Test by changing line 1. Expected: 80 → `A`, 79 → `B`, 65 → `B`, 50 → `C`, 49 → `Not yet`.","Now swap the `>= 80` and `>= 50` lines and test 90 again. What does it print, and why?"], write:"Paste your program, your five tests, and what went wrong when the order changed."},
      {t:"Free delivery", how:["Make two variables: `total = 35` and `is_member = False`.","Print `Free delivery` when the total is at least 50 **or** the customer is a member. Otherwise print `Delivery costs 4.99`.","Test four cases: 35 and False → `Delivery costs 4.99`; 60 and False → `Free delivery`; 35 and True → `Free delivery`; 50 and False → `Free delivery`."], write:"Paste your program and the four results."}
    ], proof:"Two working decision programs, each tested on its edges, and a note on what changing the order of tests broke."},
@@ -678,7 +678,7 @@ ICA.addUnit({
    learn:[
     {h:"Methods: actions that belong to text", body:[
       {lead:"Python text comes with ready-made tools for common jobs, such as removing extra spaces or changing capitals."},
-      "These tools are called **[[py-method|methods]]**. A method is a function that belongs to a value. You call it by writing the value, a **dot**, the method’s name and round brackets: `\"Tea\".lower()`. The most useful ones for text:",
+      "These tools are called **[[py-method|methods]]**. A method is a function that belongs to a value. You call it by writing the value, a **dot**, the method’s name and parentheses: `\"Tea\".lower()`. The most useful ones for text:",
       {table:[
         ["Method","Does","Example → result"],
         ["`upper()` `lower()`","Change to all capitals, or all small letters","`\"Tea\".lower()` → `'tea'`"],
@@ -686,7 +686,7 @@ ICA.addUnit({
         ["`strip()`","Remove spaces at both ends","`\"  hi  \".strip()` → `'hi'`"],
         ["`replace(old, new)`","Swap every match","`\"a-b-c\".replace(\"-\", \"/\")` → `'a/b/c'`"]
       ]},
-      "`replace()` needs two arguments in its brackets: what to find, and what to put instead.",
+      "`replace()` needs two arguments in its parentheses: what to find, and what to put instead.",
       {h:"Strings never change: keep the result"},
       "A method doesn’t change the text you call it on. It gives you **new** text and leaves the original as it was. So you must keep the result, usually by tying the name to it again. Read this sample line by line:",
       {code:['answer = "  YES "','answer.strip().lower()','print(answer)','answer = answer.strip().lower()','print(answer)','print(answer == "yes")'].join("\n"), lang:"py", label:"Keep the result", pylab:"pl-hello"},
@@ -712,9 +712,9 @@ ICA.addUnit({
       {code:['words = "red green blue".split()','print(words)','print(len(words))','print("-".join(words))'].join("\n"), lang:"py", label:"split() and join()", pylab:"pl-hello"},
       {ex:"['red', 'green', 'blue']\n3\nred-green-blue", label:"What it prints", mono:true},
       {list:[
-        "`split()` with nothing in the brackets cuts wherever there are spaces. `split(\",\")` cuts at commas instead.",
+        "`split()` with nothing in the parentheses cuts wherever there are spaces. `split(\",\")` cuts at commas instead.",
         "`len(words)` counts the pieces: 3. (`len()` is short for length.)",
-        "`\"-\".join(words)` glues the pieces together with `-` between them. It looks back to front at first: the glue comes before the dot, and the list goes inside the brackets."
+        "`\"-\".join(words)` glues the pieces together with `-` between them. It looks back to front at first: the glue comes before the dot, and the list goes inside the parentheses."
       ]},
       "`split(\",\")` keeps everything except the commas. So `\"tea, cake\".split(\",\")` gives `['tea', ' cake']`, with a space at the start of the second piece. `split(\", \")`, with a comma and a space, gives `['tea', 'cake']`."
     ]},
@@ -790,7 +790,7 @@ ICA.addUnit({
       ["`len(word)`","`6`","Six characters. The last index is 5."]
     ]}
    ],
-   apply:{intro:"Investigate a piece of text of your choice. Both tasks work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Investigate a piece of text of your choice. You can do both tasks in the Python Lab.", tasks:[
      {t:"Text detective", how:["Store a sentence in a variable, such as a line from a song or a recipe: `line = \"Add two cups of rice\"`.","Print its length, its first and last characters, and its first five characters with a slice. For the example: `20`, `A`, `e`, `Add t`.","Use `in` to check whether a word appears, before and after `.lower()`. For the example, `\"add\" in line` is `False` and `\"add\" in line.lower()` is `True`.","Use `.split()` to make a list of its words, then `\"-\".join()` to glue them with hyphens. For the example: `Add-two-cups-of-rice`."], write:"Paste the results. Did anything surprise you?"},
      {t:"A username maker", how:["Ask for a first name and a last name with two `input()` lines.","Clean both with `.strip().lower()`.","Print a username: the first letter of the first name, then the whole last name. Use `first[0]`.","With ` Amara ` and `OKAFOR` in the input box, you should see `aokafor`."], write:"Paste your program and two test runs."}
    ], proof:"A string investigation with slices, `in`, `split()` and `join()`, and a username maker that cleans messy typing."},
@@ -821,7 +821,7 @@ ICA.addUnit({
         "`len(basket)` counts the items: 3.",
         "`basket.append(\"milk\")` adds an item to the **end**. `append` is a list method. Unlike text, a list **can** change: the same list grows.",
         "`basket[1] = \"brown rice\"` replaces the item at index 1.",
-        "`print(basket)` shows the whole list, with brackets and quotes."
+        "`print(basket)` shows the whole list, with square brackets and quotes."
       ]},
       {fig:'<svg viewBox="0 0 340 204"><text class="mono" x="10" y="18">basket = ["eggs", "rice",</text><text class="mono" x="104" y="36">"tea", "milk"]</text><text class="s" x="10" y="62">index:</text><text class="mono" x="62" y="84" text-anchor="middle">0</text><text class="mono" x="134" y="84" text-anchor="middle">1</text><text class="mono" x="206" y="84" text-anchor="middle">2</text><text class="mono" x="278" y="84" text-anchor="middle">3</text><rect class="d-lup" x="26" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="98" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="170" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><rect class="d-lup" x="242" y="92" width="72" height="40" rx="4" stroke-width="1.5"/><text class="mono" x="62" y="117" text-anchor="middle">"eggs"</text><text class="mono" x="134" y="117" text-anchor="middle">"rice"</text><text class="mono" x="206" y="117" text-anchor="middle">"tea"</text><text class="mono" x="278" y="117" text-anchor="middle">"milk"</text><text class="mono" x="62" y="152" text-anchor="middle">-4</text><text class="mono" x="134" y="152" text-anchor="middle">-3</text><text class="mono" x="206" y="152" text-anchor="middle">-2</text><text class="mono" x="278" y="152" text-anchor="middle">-1</text><text class="s" x="10" y="176">len(basket) is 4; the last index is 3.</text><text class="s" x="10" y="194">basket[4] is an IndexError.</text></svg>', alt:"A list named basket holding \"eggs\", \"rice\", \"tea\" and \"milk\" in four boxes. Above the boxes are their indexes 0, 1, 2 and 3; below them the negative indexes -4, -3, -2 and -1. The note says len(basket) is 4, the last index is 3, and basket[4] is an IndexError.", cap:"A list finds items by position, counted from 0."},
       "Asking for an index that doesn’t exist, such as `basket[4]` in a four-item list, stops the program with `IndexError: list index out of range`.",
@@ -842,7 +842,7 @@ ICA.addUnit({
       {list:[
         "`sorted(prices)` gives back a **new**, sorted list and leaves `prices` as it was.",
         "`prices.sort()` sorts the list itself **in place**, and gives back `None` (Python’s value for “nothing”). So `prices = prices.sort()` throws your list away and leaves `prices` as `None`.",
-        "Add `reverse=True` inside the brackets for largest first: `sorted(prices, reverse=True)`."
+        "Add `reverse=True` inside the parentheses for largest first: `sorted(prices, reverse=True)`."
       ]},
       {lab:"pl-list", t:"The **Total and average** challenge: work out a total, a count and an average from a list"}
     ]},
@@ -927,7 +927,7 @@ ICA.addUnit({
       {v:16, tol:0, why:"`-=` subtracts. `+=` would add."}
     ]}
    ],
-   apply:{intro:"Build two small list programs. Both work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Build two small list programs. You can do both in the Python Lab.", tasks:[
      {t:"Your own shopping total", how:["Make a list of five prices from your own shopping, in your own currency, such as `prices = [3.20, 1.10, 4.50, 2.00, 0.80]`.","Use a `for` loop with `total += price` to add them up, and print the total with `:.2f`. For the example: `Total: 11.60`.","Check your loop against `sum(prices)`, also printed with `:.2f`: both should show the same total. (Printed without `:.2f`, the loop may show a tiny difference, such as `11.600000000000001` instead of `11.6`. That is the binary storage from Lesson 2.)","Add a count of the prices over 2, with an `if` inside the loop. For the example: `2`."], write:"Paste your program and its output."},
      {t:"Sorted guest list", how:["Make a list of five names, out of order.","Print them in alphabetical order with `sorted()`, one name per line, using a `for` loop.","Then add one more name with `append()` and print the list again, sorted. Is the new name in the right place?"], write:"Paste your program and its output."}
    ], proof:"A shopping total worked out with a loop (and checked with `sum()`), plus a count made with an `if` inside the loop. A sorted guest list."},
@@ -1050,7 +1050,7 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l4-x8", type:"explain", q:"A store keeps its prices in Python. Explain why a dictionary suits looking up “the price of tea” better than a list, and how to avoid a KeyError when an item is missing.", hint:"A list finds things by position. What does a dictionary find things by?", model:"A list finds things by position, counting from 0, so to get the price of tea you would need to know or search for tea’s place in the list. A dictionary stores pairs of keys and values, such as `prices = {\"tea\": 2.5, \"rice\": 3}`, so `prices[\"tea\"]` looks the price up directly by name, and each key appears only once. Asking for a key that isn’t there, such as `prices[\"milk\"]`, stops the program with a KeyError. Check first with `\"milk\" in prices`, which checks the keys, or use `prices.get(\"milk\", 0)`, which gives a default instead of an error.", points:["Says a list finds items by position (index)", "Says a dictionary looks values up by key (name)", "Says a missing key causes a KeyError", "Gives a way to avoid it: `in` or `get()` with a default"]}
    ],
-   apply:{intro:"Build two dictionary programs. Both work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Build two dictionary programs. You can do both in the Python Lab.", tasks:[
      {t:"Your own grocery total", how:["Copy `grocery.py` from this lesson.","Change the prices dictionary to five things you buy, in your own currency. Spread it over two or three lines inside the braces.","Put six items in the basket, including one item twice and one item with no price.","Run it and check the total on paper. Then add a line that also prints how many items had a price (count them in the loop)."], write:"Paste your program and its output."},
      {t:"Count the words in a paragraph", how:["Copy `wordcount.py` and replace the text with a paragraph you like (a recipe, a news paragraph, song lyrics).","Add `.lower()` before `.split()`.","After the loop, print only the words that appear more than once: loop over `counts.items()` with an `if` inside.","Look for words that are counted separately because of punctuation, such as “day” and “day.”."], write:"Which word was most common? What problems did punctuation cause?"}
    ], proof:"A grocery program with your own prices that handles a missing price. A word count of a real paragraph, with the repeated words listed."},
@@ -1172,7 +1172,7 @@ ICA.addUnit({
       {v:50, tol:0, why:"50 is the limit for n, not the number of rounds."}
     ]}
    ],
-   apply:{intro:"Two short loop programs. Both work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Two short loop programs. You can do both in the Python Lab.", tasks:[
      {t:"A study planner with while", how:["Pick a goal, such as 40 hours of study, and a weekly amount, such as 6 hours.","Write a `while` loop that adds the weekly amount until the goal is reached, counting the weeks.","Print the result with an f-string. For 40 and 6: `7 weeks, 42 hours`.","Before running, point to the line that makes the loop end. Then delete it and run again: the Lab stops the program after 4 seconds. Put the line back."], write:"Paste your program, its output, and what happened without the update line."},
      {t:"Countdown and step sizes", how:["Use `for` and `range()` to print the even numbers from 2 to 20. Expected: ten lines, `2` to `20`.","Use `range()` with a negative step to count down from 10 to 1, then print `Lift off!`.","Check that each loop prints exactly the first and last numbers you wanted. If not, fix the stop number."], write:"Paste both programs and say which stop numbers you used."}
    ], proof:"A `while` loop with a clear ending (and what happened without it). Two `range()` loops with the right first and last numbers."},
@@ -1307,7 +1307,7 @@ ICA.addUnit({
       {t:"`randint` only works with `range()`", why:"`randint` takes two numbers and needs no `range()`."}
     ]}
    ],
-   apply:{intro:"Write and test your own functions, then borrow from the standard library. Both tasks work in the Python Lab on a phone.", tasks:[
+   apply:{intro:"Write and test your own functions, then borrow from the standard library. You can do both tasks in the Python Lab.", tasks:[
      {t:"Three small functions", how:["Write `def area(width, height):` that **returns** the area of a rectangle. `print(area(3, 4))` should show `12`.","Write `def greeting(name, time=\"morning\"):` that returns a string such as `Good morning, Kenji!`. `print(greeting(\"Kenji\"))` should show that, and `print(greeting(\"Kenji\", time=\"evening\"))` should show `Good evening, Kenji!`.","Write `def average(numbers):` that returns the average, and returns 0 for an empty list (check `if not numbers:` first). `print(average([2, 4, 9]))` should show `5.0`, and `print(average([]))` should show `0`.","Call each one at least twice and print the results."], write:"Paste your functions and their outputs."},
      {t:"Borrow from the standard library", how:["Use `random` to roll two dice 10 times in a `for` loop and print each total. Every total should be between 2 and 12.","Use `math.ceil()` to work out how many buses of 40 seats you need for 130 people. Expected: `4`.","Optional: find one more function for one of these modules on the official page, docs.python.org/3/library. Try it in the Lab."], write:"Paste your code and outputs."}
    ], proof:"Three tested functions that return values (one with a default), and a program that uses `random` and `math`."},
@@ -1440,7 +1440,7 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l5-x8", type:"explain", q:"A program stops with a traceback whose last line is `KeyError: 'milk'`. Explain how to read the traceback to find the problem, and why the cause may not be on the line Python points to.", hint:"“Most recent call last”: which end do you start from?", model:"A traceback lists the steps Python was taking, “most recent call last”, so I read it from the bottom up. The last line names the error and the message. Here, a dictionary was asked for the key `'milk'`, which isn’t there. Just above is the line where it happened. Further up are the lines that called it, back to the main program. The line Python names is only where it noticed the problem. The cause may be in one of those earlier steps. For example, “milk” may arrive in a shopping list passed in from higher up. I fix the first error, then run again.", points:["Says to read the traceback from the bottom up", "Says the last line gives the error type and message", "Says the line above shows where it happened, and the lines higher up show who called it", "Says the cause can be higher up than where Python noticed it"]}
    ],
-   apply:{intro:"Practice reading and fixing errors on purpose. Both tasks work in the Python Lab on a phone; on a computer you’ll also see the full traceback.", tasks:[
+   apply:{intro:"Practice reading and fixing errors on purpose. You can do both tasks in the Python Lab. On a computer you’ll also see the full traceback.", tasks:[
      {t:"A traceback scavenger hunt", how:["Start from your fixed `scores.py`. Change the fix so Kenji gets the message `Kenji: no scores yet` instead of `Kenji: 0.0`. (One way: in `report`, check `if not scores:` before calling `average`.)","Then cause, read and fix three different errors on purpose: a KeyError, a NameError and an IndentationError.","For each one, write down the error type, Python’s message and the line number it points to.","On a computer, run the broken `scores.py` in a terminal and find the four parts of the full traceback, from the bottom up."], write:"For each error: the type, the message, the line number, the cause and your fix."},
      {t:"A program that asks again", how:["Write a program that asks for an age with `int(input(\"Age? \"))` inside `try`, and prints `Next year you will be …` with the age plus 1.","In the `except ValueError:` block, print `Please type your age in digits, such as 30.`","Test it with `30` (expected: `Next year you will be 31`) and with `thirty` (expected: the friendly message)."], write:"Paste your program and both test runs."}
    ], proof:"Four errors read and fixed, each with its type, message, line and cause. A program that handles a typed word without crashing."},
@@ -1487,14 +1487,14 @@ ICA.addUnit({
       "Check the version with `python3 --version` (Windows: `py --version`). Leave the REPL with `exit()` (plain `exit` since Python 3.13).",
       "To run a script, open a [[terminal]] in the folder that holds it and type `python3 hello.py` (Windows: `py hello.py`). Editors do the same when you press Run: **IDLE** comes with python.org’s installers (**Run → Run Module**, F5); **Thonny** is built for beginners and includes its own Python; **VS Code** needs Microsoft’s Python extension.",
       "Differences between REPL and script trip people up. In the REPL, the value of every expression is echoed, and strings are shown with quotes (`'Hello'`). In a script, bare expressions produce no output; use `print()`, which shows strings without quotes.",
-      "A new Python version arrives every October (3.14 in 2025, 3.15 in 2026); Python 2 ended in 2020, so ignore tutorials that write `print \"x\"` without brackets.",
+      "A new Python version arrives every October (3.14 in 2025, 3.15 in 2026); Python 2 ended in 2020, so ignore tutorials that write `print \"x\"` without parentheses.",
       "**Saving scripts.** Write code in a code editor or a plain-text editor, never a word processor: Word and similar apps add formatting and curly quotes that Python can’t read. Keep your scripts in one folder you can find again, such as a `python-practice` folder in Documents, and give files names without spaces, such as `grocery_total.py`."
      ],
      pro:[
       "The reference interpreter is **CPython**, written in C. It compiles your source to bytecode (cached in `__pycache__` folders for imported modules) and runs that on a virtual machine. Other implementations exist; the Python Lab uses **Pyodide**, CPython compiled to WebAssembly so it runs inside a browser. It has no access to your own files or a real terminal: programs read and write files in a temporary folder inside the browser, which goes back to its starting files on every Run or Check, typed answers come from a box filled in before the run, and a program still running after 4 seconds is stopped.",
       "On Windows, the **Python install manager** (from python.org or the Microsoft Store; python.org recommends the Store for most users) installs and updates runtimes and provides the `python`, `py` and `pymanager` commands. Its first launch runs a configuration check, and if no runtime is installed yet, the first `python` or `py` installs the latest one. python.org says the traditional executable installer will stop being released with Python 3.16. Windows also ships “app execution aliases” named `python` and `python3` that open the Microsoft Store if no Python is installed; they’re managed under **Manage app execution aliases** in Settings.",
       "On macOS, `/usr/bin/python3` is an Apple-controlled Python that comes with Xcode or the Command Line Tools (running it first offers to install them); Python’s documentation calls it usually older and incomplete, and warns never to modify or delete it. The python.org installer adds its own `python3` alongside, plus IDLE in Applications. On Debian-based Linux (including ChromeOS’s container), `python` may not exist unless the `python-is-python3` package is installed, and the system Python is used by the operating system itself, so add libraries in a virtual environment (Unit 11) rather than system-wide.",
-      "The REPL was rewritten in 3.13 (color, multi-line editing, `exit` without brackets) and 3.14 adds syntax highlighting. `python3 -i script.py` runs a script and then drops into the REPL with its variables available, handy for exploring."
+      "The REPL was rewritten in 3.13 (color, multi-line editing, `exit` without parentheses) and 3.14 adds syntax highlighting. `python3 -i script.py` runs a script and then drops into the REPL with its variables available, handy for exploring."
      ]
     },
     related:["py-values-types","py-errors-tracebacks","what-a-shell-is","shell-on-your-device"],
@@ -1518,7 +1518,7 @@ ICA.addUnit({
         ["`%`","Remainder","`7 % 2` → `1`"],
         ["`**` (as in `2 ** 3`)","Power","`8`"]
       ]},
-      "Precedence follows math: powers, then `* / // %`, then `+ -`; brackets first. Mixing int and float gives a float.",
+      "Precedence follows math: powers, then `* / // %`, then `+ -`; parentheses first. Mixing int and float gives a float.",
       "Names: letters, digits and underscores, not starting with a digit, case-sensitive, not a keyword. PEP 8 style is `snake_case`; `ALL_CAPS` signals a constant by convention only. Don’t reuse built-in names such as `list`, `sum` or `print`.",
       "**Conversion:** `int(\"30\")` → 30; `int(3.9)` → 3 (truncates); `int(\"3.5\")` and `int(\"thirty\")` raise ValueError; `float(\"3.5\")` → 3.5; `str(30)` → '30'.",
       "**Rounding:** `round(x, n)` rounds halves to the even neighbor (`round(2.5)` is 2, `round(3.5)` is 4), and binary storage means `round(2.675, 2)` is 2.67. For display, an f-string such as `f\"{x:.2f}\"` is usually simplest.",
@@ -1665,7 +1665,7 @@ ICA.addUnit({
       "Any value can be a condition. **Falsy** values: `False`, `None`, `0`, `0.0`, `\"\"`, and empty lists, tuples and dicts. Everything else is truthy, including `\"0\"`, `\"False\"` and `\" \"`. So `if items:` means “if the list isn’t empty”.",
       {table:[
         ["Message","Fix"],
-        ["`expected ':'`","Add the colon to the `if`/`elif`/`else`/`for`/`def` line"],
+        ["`expected ':'`","Add the colon at the end of the `if`, `elif`, `else`, `for` or `def` line"],
         ["`expected an indented block`","Indent the body under the colon"],
         ["`unexpected indent`","Remove indentation where no block was opened"],
         ["`unindent does not match any outer indentation level`","Line up with an existing level (4, 8… spaces)"]
@@ -1707,7 +1707,7 @@ ICA.addUnit({
       "Loop over a dictionary’s pairs with `for key, value in d.items():`, over a string’s characters with `for ch in text:`, and over positions and items together with `enumerate()`.",
       "`break` leaves a loop immediately; `continue` skips to the next round. `while True:` with a `break` is a clear way to write “keep asking until the answer is valid”.",
       "Off-by-one errors come from the stop value: `range(1, 10)` stops at 9. When a loop does one round too many or too few, check the end number first, then whether you used `<` or `<=`.",
-      "A classic `while` job is checking what someone typed:",{code:['age = input("Age: ")','while not age.isdigit():','    age = input("Digits only, please: ")','age = int(age)'].join("\n"), lang:"py"},"The loop keeps asking until the answer is all digits, so `int()` can’t fail afterwards. A loop inside another loop (nesting) runs the inner loop completely for each round of the outer one."
+      "A classic `while` job is checking what someone typed:",{code:['age = input("Age: ")','while not age.isdigit():','    age = input("Digits only, please: ")','age = int(age)'].join("\n"), lang:"py"},"The loop keeps asking until the answer is all digits, so `int()` can’t fail afterward. A loop inside another loop (nesting) runs the inner loop completely for each round of the outer one."
      ],
      pro:[
       "A `for` loop works on any **iterable**: lists, strings, dicts, files (line by line), and lazy objects like `range()` that produce values on demand without building a list. `range(1_000_000_000)` costs almost no memory.",
@@ -1726,7 +1726,7 @@ ICA.addUnit({
     summary:"def creates a named, reusable block; parameters receive arguments, and return hands a value back (or None).",
     levels:{
      starter:[
-      "A **function** is a named job you can run again and again. You define it once with `def`, then **call** it by name with brackets:",
+      "A **function** is a named job you can run again and again. You define it once with `def`, then **call** it by name with parentheses:",
       {code:['def greet(name):','    print(f"Hello, {name}!")','','greet("Ana")'].join("\n"), lang:"py"},
       "`name` is a **parameter**, a placeholder; \"Ana\" is the **argument**, the actual value for this call.",
       "The big idea: **`print()` shows a value; `return` hands it back.** A function that returns its answer lets the rest of the program store it, add to it or print it. A function with no `return` gives back `None`, Python’s “nothing”.",
@@ -1777,7 +1777,7 @@ ICA.addUnit({
         ["ZeroDivisionError","Dividing by zero, often `len()` of an empty list"]
       ]},
       "A runtime traceback has a frame per call, outermost first, each with file, line number and function name (`<module>` is the main program). Since Python 3.11, `^` and `~` marks point at the exact sub-expression. SyntaxErrors appear before anything runs and have no call frames.",
-      "Handle **expected** problems with `try`/`except SpecificError:`, for example asking again when `int(input())` raises ValueError. Never write a bare `except:` that hides every error.",
+      "Handle **expected** problems with `try` and `except SpecificError:`, for example asking again when `int(input())` raises ValueError. Never write a bare `except:` that hides every error.",
       "Good habits when stuck: copy the last line of the traceback, minus your own file and variable names, into a search engine, because many people have met the same message. Change one thing at a time and run again, so you know what fixed it. And when an error seems to point at a perfectly good line, look at the line before: an unclosed bracket on line 4 is often reported on line 5."
      ],
      pro:[
@@ -1798,7 +1798,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "You don’t have to write everything yourself. A **module** is a file of ready-made tools, and Python comes with hundreds of them, called the **standard library**: tools for math, random numbers, dates, files, the internet and much more.",
-      "To use a module, write `import` and its name at the top of your program, then use its tools with a dot: `import math` and then `math.sqrt(81)` gives 9.0. `import random` and then `random.randint(1, 6)` rolls a dice.",
+      "To use a module, write `import` and its name at the top of your program, then use its tools with a dot: `import math` and then `math.sqrt(81)` gives 9.0. `import random` and then `random.randint(1, 6)` gives a dice roll.",
       "If you forget the import, Python says something like `NameError: name 'math' is not defined. Did you forget to import 'math'?`.",
       {key:"import first, then module.tool()."},
       "There are modules for so many jobs that experienced programmers usually check the standard library before writing something from scratch."
@@ -1849,11 +1849,11 @@ ICA.addUnit({
    {id:"py-slice", term:"Slice", def:"A range of a string or list, written [start:stop]. It includes start and stops before stop: \"Python\"[0:3] is 'Pyt'.", codex:"py-strings"},
    {id:"indentation", term:"Indentation", def:"Spaces at the start of a line. In Python they’re part of the grammar: lines indented under a colon form a block. The standard is four spaces.", codex:"py-conditionals"},
    {id:"py-list", term:"List (Python)", def:"An ordered, changeable collection in square brackets, such as [\"eggs\", \"tea\"]. Items are numbered from 0.", codex:"py-lists"},
-   {id:"py-tuple", term:"Tuple", def:"An ordered collection in round brackets, such as (3, 4), that can’t be changed once made. Useful for fixed pairs.", codex:"py-lists"},
+   {id:"py-tuple", term:"Tuple", def:"An ordered collection in parentheses, such as (3, 4), that can’t be changed once made. Useful for fixed pairs.", codex:"py-lists"},
    {id:"py-dict", term:"Dictionary (dict)", def:"A collection of key–value pairs in curly braces, such as {\"tea\": 3.0}. You look values up by key, not by position.", codex:"py-dicts"},
    {id:"py-for-loop", term:"for loop (Python)", def:"A loop that runs its indented body once for each item in a list, string, dictionary or range().", codex:"py-loops"},
    {id:"py-while-loop", term:"while loop", def:"A loop that repeats as long as its condition is True. Something inside must change the condition, or it never ends.", codex:"py-loops"},
-   {id:"py-function", term:"Function (Python)", def:"A named, reusable block of code, defined with def and run by calling its name with brackets, such as greet(\"Ana\").", codex:"py-functions"},
+   {id:"py-function", term:"Function (Python)", def:"A named, reusable block of code, defined with def and run by calling its name with parentheses, such as greet(\"Ana\").", codex:"py-functions"},
    {id:"py-argument", term:"Argument", def:"A value you pass into a function when you call it, such as \"Ana\" in greet(\"Ana\"). The function receives it in a parameter.", codex:"py-functions"},
    {id:"py-return", term:"Return value", def:"The value a function hands back to its caller with return. Without return, a Python function gives back None.", codex:"py-functions"},
    {id:"traceback", term:"Traceback", def:"Python’s error report: the chain of calls that led to an error, most recent last, ending with the error type and message. Read it from the bottom up.", codex:"py-errors-tracebacks"},
@@ -1912,8 +1912,8 @@ ICA.addUnit({
      {t:"Download a `.py` file and tap it", why:"Phones don’t include a Python interpreter, and running files from unknown sources is risky."}
    ]},
    {id:"t2u8-q09", lesson:"t2u8-l1", level:2, q:"Each line below is a whole Python 3 program. Which one runs without an error and shows `Hello`?", options:[
-     {t:"`print(\"Hello\")`", ok:true, why:"`print` is lowercase and needs brackets, with the text in quotes. It shows `Hello`."},
-     {t:"`print \"Hello\"`", why:"That’s Python 2 style, which ended in 2020. Python 3 needs brackets, so this is a SyntaxError and nothing runs."},
+     {t:"`print(\"Hello\")`", ok:true, why:"`print` is lowercase and needs parentheses, with the text in quotes. It shows `Hello`."},
+     {t:"`print \"Hello\"`", why:"That’s Python 2 style, which ended in 2020. Python 3 needs parentheses, so this is a SyntaxError and nothing runs."},
      {t:"`Print(\"Hello\")`, with a capital P", why:"Python is case-sensitive. When this line runs, Python stops with a NameError: `name 'Print' is not defined`."},
      {t:"`print(Hello)`", why:"Without quotes, `Hello` is treated as a variable name. No variable has that name, so when the line runs Python stops with a NameError."}
    ]},
@@ -1973,7 +1973,7 @@ ICA.addUnit({
      {t:"Use `+` instead: `\"Total: \" + price * qty`", why:"`+` can’t join text and a float: that’s a TypeError."}
    ]},
    {id:"t2u8-q19", lesson:"t2u8-l6", level:3, q:"Hana writes `str = \"hello\"` near the top of her program. Later, `label = str(5)` fails with `TypeError: 'str' object is not callable`. Why?", options:[
-     {t:"Her variable hid Python’s built-in `str()` function", ok:true, why:"After `str = \"hello\"`, the name `str` means that text, which can’t be called with brackets. Choose names like `greeting` instead, then run again."},
+     {t:"Her variable hid Python’s built-in `str()` function", ok:true, why:"After `str = \"hello\"`, the name `str` means that text, which can’t be called with parentheses. Choose names like `greeting` instead, then run again."},
      {t:"`str()` can’t turn a number into text", why:"Normally `str(5)` gives `'5'`. The name was taken over by her variable."},
      {t:"Text can’t be stored in a variable called `label`", why:"`label` is a fine name. The problem is the earlier `str = …` line."},
      {t:"She needs `import str`", why:"`str` is built in; nothing needs importing. The variable name is the problem."}
@@ -2102,7 +2102,7 @@ ICA.addUnit({
      {t:"An error, because `word` already has a default", why:"A parameter with a default can still be given a value, by position or by name."}
    ]},
    {id:"t2u8-q40", lesson:"t2u8-l10", level:3, q:"A traceback has three “File …” lines and ends with `ValueError: invalid literal for int() with base 10: 'ten'`. Where should Mei look first?", options:[
-     {t:"The last line, then the “File” line just above it", ok:true, why:"That “File” line is where `int()` was given 'ten'. Read from the bottom: the error message, then the deepest frame, then upwards to see where 'ten' came from."},
+     {t:"The last line, then the “File” line just above it", ok:true, why:"That “File” line is where `int()` was given 'ten'. Read from the bottom: the error message, then the deepest frame, then upward to see where 'ten' came from."},
      {t:"The very first “File” line, because it happened first", why:"The top frame is where the program started. The failure is at the bottom."},
      {t:"Every line in her program, from the top", why:"The traceback already points to the exact line; start there."},
      {t:"The `Traceback (most recent call last):` heading", why:"That line only announces the report. The useful information starts at the bottom."}
@@ -2132,7 +2132,7 @@ ICA.addUnit({
      {t:"`30`, then `6.0`", why:"`return` hands 30 back to the program; it doesn’t show it. Only `Adding up` and the tax are printed."}
    ]},
    {id:"t2u8-q45", lesson:"t2u8-l10", level:3, q:"Oluwaseun’s program asks “How many guests?” and crashes when someone types `twelve`. What’s a kind way to handle it?", options:[
-     {t:"Catch `ValueError` with `try`/`except` and explain", ok:true, why:"Wrap the `int(input(...))` in `try`/`except ValueError` and print a friendly message. The ValueError is expected when people type words; catching that specific error lets the program explain the format instead of crashing."},
+     {t:"Catch `ValueError` with `try` and `except`, and explain", ok:true, why:"Put the `int(input(...))` in a `try` block, add `except ValueError:` and print a friendly message. The ValueError is expected when people type words; catching that specific error lets the program explain the format instead of crashing."},
      {t:"Use `except:` with no error type around the whole program", why:"A bare `except` hides every error, including real bugs. Catch only ValueError."},
      {t:"Use `float()` instead of `int()`", why:"`float(\"twelve\")` is a ValueError too."},
      {t:"Delete the `int()` so it never fails", why:"Then the answer stays a string and any arithmetic with it fails later."}
@@ -2146,7 +2146,7 @@ ICA.addUnit({
    ]},
    {id:"t2u8-q47", lesson:"t2u8-l2", level:2, q:"What does `print(20 - 4 // 2)` show?", options:[
      {t:"18", ok:true, why:"`//` comes before `-`: 4 // 2 is 2, then 20 − 2 is 18."},
-     {t:"8", why:"That works left to right, as `(20 - 4) // 2`. Division-type operators come first unless brackets say otherwise."},
+     {t:"8", why:"That works left to right, as `(20 - 4) // 2`. Division-type operators come first unless parentheses say otherwise."},
      {t:"18.0", why:"`//` with two whole numbers gives a whole number, so the answer is an int."},
      {t:"10", why:"That divides 20 by 2 and ignores the 4. Python works out `4 // 2` first."}
    ]},

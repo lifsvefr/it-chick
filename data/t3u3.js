@@ -185,7 +185,7 @@ ICA.addUnit({
       "So compare the length before and after TRIM. If the numbers differ, the cell has extra spaces:",
       {ex:"A2: ␣␣Port␣␣Ellis␣        (14 characters)\n=TRIM(A2)                →  Port Ellis\n=LEN(TRIM(A2))           →  10\n=LEN(A2)-LEN(TRIM(A2))   →  4 extra spaces", label:"Worked example: counting hidden spaces", mono:true},
       "Read the last formula from the inside out. `TRIM(A2)` cleans the text. `LEN(TRIM(A2))` counts the cleaned text: 10. `LEN(A2)` counts the original: 14. The minus sign gives the difference: 4 spaces that TRIM removes (2 at the start, 1 extra in the middle, 1 at the end).",
-      {warn:"Phone keyboards often turn two spaces in a row into a period and a space. For this lesson, switch that off. **Gboard (most Android phones):** tap ⚙ on the keyboard → **Text correction** → turn off **Double-space period**. **iPhone:** **Settings → General → Keyboard** → turn off **“.” Shortcut**. **Samsung Keyboard:** look in the keyboard’s settings for a similar switch; the name varies. Switch it back on later if you like it. **iPhone, one more setting:** formulas need straight quotes (`\"`). If a formula with quotes shows an error in the Sheets or Excel app, the keyboard may have typed curly ones (“ ”). Turn off **Settings → General → Keyboard → Smart Punctuation**."},
+      {warn:"Phone keyboards often turn two spaces in a row into a period and a space. For this lesson, switch that off. **Gboard (most Android phones):** tap ⚙ on the keyboard, open **Text correction** and turn off **Double-space period**. **iPhone:** open **Settings → General → Keyboard** and turn off **“.” Shortcut**. **Samsung Keyboard:** look in the keyboard’s settings for a similar switch; the name varies. Switch it back on later if you like it. **iPhone, one more setting:** formulas need straight quotes (`\"`). If a formula with quotes shows an error in the Sheets or Excel app, the keyboard may have typed curly ones (“ ”). Turn off **Settings → General → Keyboard → Smart Punctuation**."},
       {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Type these four values, with the spaces exactly as described. Tap **Enter** after each cell; the cell below is selected for you.",
       {ol:["A1: `Kerrow`","A2: `Kerrow` followed by one space","A3: two spaces, then `Port`, two spaces, `Ellis`, and one space at the end","A4: `Port Ellis`"]},
@@ -233,7 +233,7 @@ ICA.addUnit({
     ]},
     {h:"Freeze the result: paste values", body:[
       "Your trimmed column still depends on column A: delete column A, and the formulas break with an error. When you’re happy with a cleaned column, turn its formulas into plain values. Copy the column, then paste **values only** into a new column:",
-      {table:[["App","Paste values"],["Excel (computer)","**Home → Paste → Paste Values**"],["Google Sheets (computer)","Right-click → **Paste special → Values only**"],["LibreOffice Calc","**Edit → Paste Special → Paste Only Text**"],["Numbers","**Edit → Paste Formula Results**"],["Google Sheets app (Android, iPhone)","Copy the cells. Tap the first cell where you paste, tap it again, and choose **Paste special → Paste values only**"],["Excel app","Copy the cells, tap and hold where you paste, and look for **Paste Values** among the paste options. The names vary between app versions"]]},
+      {table:[["App","Paste values"],["Excel (computer)","**Home → Paste → Paste Values**"],["Google Sheets (computer)","Right-click and choose **Paste special → Values only**"],["LibreOffice Calc","**Edit → Paste Special → Paste Only Text**"],["Numbers","**Edit → Paste Formula Results**"],["Google Sheets app (Android, iPhone)","Copy the cells. Tap the first cell where you paste, tap it again, and choose **Paste special → Paste values only**"],["Excel app","Copy the cells, tap and hold where you paste, and look for **Paste Values** among the paste options. The names vary between app versions"]]},
       "Keep the raw column, or a copy of the whole raw sheet, so you can always check what changed.",
       {tip:"Some apps also have one-tap tools that clean in place, such as Google Sheets’ **Data → Data cleanup → Trim whitespace** on a computer. They are quick, but they overwrite the original. Use them on a copy of the sheet."},
       {key:"Clean in a helper column, check it with LEN, then paste values. The raw column stays as evidence."}
@@ -282,7 +282,7 @@ ICA.addUnit({
       {table:[["Formula","Result","What it does"],["`=UPPER(\"port ellis\")`","PORT ELLIS","Every letter a capital"],["`=LOWER(\"PORT ELLIS\")`","port ellis","Every letter small"],["`=PROPER(\"pORT eLLIS\")`","Port Ellis","A capital at the start of each word, the rest small"]]},
       "They combine with TRIM from the last lesson. `=PROPER(TRIM(A2))` removes the extra spaces first, then fixes the capitals. Read it from the inside out, as before.",
       "LibreOffice Calc can also change case with a menu: select the cells and choose **Format → Text → UPPERCASE** (or lowercase). A menu command like this changes the selected cells themselves, as the one-tap trim tool in the last lesson does. The original text is gone, so use it only on a copy. A formula leaves the original where it is and puts the result in another cell.",
-      "For **categories**, such as towns, teams or yes/no answers, choosing one case is a safe rule. COUNTIF already ignores capitals, but other tools, such as Google Sheets’ UNIQUE, don’t. So `Kerrow` and `KERROW` can still appear as two groups in a list or a chart.",
+      "For **categories**, such as towns, teams or yes-or-no answers, choosing one case is a safe rule. COUNTIF already ignores capitals, but other tools, such as Google Sheets’ UNIQUE, don’t. So `Kerrow` and `KERROW` can still appear as two groups in a list or a chart.",
       {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. In A1:A4 type `port ellis`, then two spaces followed by `PORT ELLIS`, then `KERROW` and `Kerrow`. Tap **Enter** after each. (Keep the double-space shortcut switched off, as in the last lesson.)",
       "Tap B1, type `=PROPER(TRIM(A1))` and tap **Enter**. Tap B1 again and tap **Copy down ↓** three times. Expected in B1:B4: **Port Ellis**, **Port Ellis**, **Kerrow**, **Kerrow**. Four spellings are now two values. Then type these in C1, C2 and C3, and tap **Enter** after each:",
@@ -311,7 +311,7 @@ ICA.addUnit({
     ]},
     {h:"Safer: replace in a helper column", body:[
       "For anything more than a quick one-off, use SUBSTITUTE in a helper column instead. You met it in the last lesson: `SUBSTITUTE(text, old, new)`. The difference from find and replace is that you can see every result before you keep it.",
-      "Write down your **agreed spellings** first: a short list of each wrong form and the form that replaces it, such as `Pt. Ellis` → `Port Ellis`. That list becomes part of your cleaning notes.",
+      "Write down your **agreed spellings** first: a short list of each wrong form and the form that replaces it, such as `Port Ellis` in place of `Pt. Ellis`. That list becomes part of your cleaning notes.",
       {h:"Your turn 3"},
       "Go back to the first sheet of your Cleaning practice spreadsheet, where column C holds the trimmed towns from the last lesson. Then:",
       {ol:[
@@ -346,10 +346,10 @@ ICA.addUnit({
    apply:{intro:"Use a real list of categories or names, or the towns in your Cleaning practice sheet.", tasks:[
      {t:"Agree one form for each value", how:["Pick a column of categories, such as Town, Team or Status. List its distinct values with `=UNIQUE(` and the column’s range `)`.","Write your agreed spellings: each wrong form, an arrow, and the form that replaces it.","In helper columns, apply them: `=PROPER(TRIM(A2))` for case and spaces, then one `=SUBSTITUTE(` for each short form or typo.","Run UNIQUE on the last helper column. Every value should now be one of your agreed forms."], write:"Your agreed spellings, and how many distinct values you had before and after"},
      {t:"Try find and replace on a copy (a computer is easier)", app:{
-       ms:["Duplicate the sheet: right-click its tab → **Move or Copy…** → check **Create a copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Type the text to find and its replacement. Click **Options** and check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find All** first and read every match. Then click **Replace All** and read how many replacements were made."],
-       google:["Duplicate the sheet: right-click its tab → **Duplicate**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]] (or **Edit → Find and replace**).","Set **Search** to **Specific range**. Check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find** a few times to see the matches, then **Replace all**, and read how many were changed."],
-       libre:["Duplicate the sheet: right-click its tab → **Move or Copy Sheet…** → **Copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Check **Current selection only**, and **Match case** and **Entire cells** if they fit your data.","Click **Find All** to see the matches, then **Replace All**."],
-       apple:["Duplicate the sheet: click its tab’s arrow → **Duplicate**.","On the copy, choose **Edit → Find → Find and Replace**.","Open the options (the gear or the pop-up menu) and choose **Match Case** and **Whole Words** if they fit your data.","Step through the matches with the arrows, then click **Replace All**."]},
+       ms:["Duplicate the sheet: right-click its tab, choose **Move or Copy…** and check **Create a copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Type the text to find and its replacement. Click **Options** and check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find All** first and read every match. Then click **Replace All** and read how many replacements were made."],
+       google:["Duplicate the sheet: right-click its tab and choose **Duplicate**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]] (or **Edit → Find and replace**).","Set **Search** to **Specific range**. Check **Match case** and **Match entire cell contents** if they fit your data.","Click **Find** a few times to see the matches, then **Replace all**, and read how many were changed."],
+       libre:["Duplicate the sheet: right-click its tab, choose **Move or Copy Sheet…** and pick **Copy**.","On the copy, select the column and press [[kbd:Ctrl]] + [[kbd:H]].","Check **Current selection only**, and **Match case** and **Entire cells** if they fit your data.","Click **Find All** to see the matches, then **Replace All**."],
+       apple:["Duplicate the sheet: click the arrow on its tab and choose **Duplicate**.","On the copy, choose **Edit → Find → Find and Replace**.","Open the options (the gear or the pop-up menu) and choose **Match Case** and **Whole Words** if they fit your data.","Step through the matches with the arrows, then click **Replace All**."]},
       write:"How many replacements were made? Did any change a value you didn’t mean to change?"}
    ], proof:"A column where every value is written in one agreed form, your written list of agreed spellings, and a check with UNIQUE."},
    read:[{book:"dcss", where:"Background reading: Data Organization in Spreadsheets for Social Scientists → “Quality Control”", note:"Ways to keep categories consistent from the start, so there is less to clean later."}]
@@ -452,7 +452,7 @@ ICA.addUnit({
 
   /* ===================== LESSON 5 · OpenRefine: start it and make a project (old id l3) ===================== */
   {id:"t3u3-l3", title:"OpenRefine: start it and make a project", minutes:85,
-   hook:{q:"OpenRefine opens in your web browser, at an address like `http://127.0.0.1:3333`. Where is your data while you work on it?", options:["On OpenRefine’s servers on the internet","In your browser’s history","On your own computer: OpenRefine runs a small server there, and the browser is just its screen","In a cloud spreadsheet linked to your account"], answer:2, reveal:"**On your own computer.** `127.0.0.1` (also called `localhost`) always means “this computer”. OpenRefine runs as a small web server on your machine, and your browser talks to it there. No internet connection is needed, and your data stays on your computer unless you use a feature that contacts a web service. This lesson explains how that works and how to get started."},
+   hook:{q:"OpenRefine opens in your web browser, at an address like `http://127.0.0.1:3333`. Where is your data while you work on it?", options:["On OpenRefine’s servers on the internet","In your browser’s history","On your own computer, inside the OpenRefine program","In a cloud spreadsheet linked to your account"], answer:2, reveal:"**On your own computer.** `127.0.0.1` (also called `localhost`) always means “this computer”. OpenRefine runs as a small web server on your machine, and your browser talks to it there. No internet connection is needed, and your data stays on your computer unless you use a feature that contacts a web service. This lesson explains how that works and how to get started."},
    goals:[
      "Explain what OpenRefine is for, and how it differs from a spreadsheet",
      "Describe how it runs: a small server on your own computer, used through a browser",
@@ -481,7 +481,7 @@ ICA.addUnit({
       {h:"Your turn 1 · needs a computer"},
       {ol:[
         "In a browser on the computer, go to **openrefine.org/download** and download the Windows version. Choose the installer (an .exe file) or the zip file that includes Java.",
-        "Installer: open it and follow the steps. Zip file: right-click it → **Extract All…**, and extract it to a folder of its own, such as `C:\\OpenRefine`.",
+        "If you chose the installer, open it and follow the steps. If you chose the zip file, right-click it, choose **Extract All…** and extract it to a folder of its own, such as `C:\\OpenRefine`.",
         "Start **OpenRefine** from the Start menu, or open `openrefine.exe` in the extracted folder. If a black console window opens, leave it open: closing it stops OpenRefine.",
         "Wait. The first start can take a minute or more. If no browser tab opens, type `http://127.0.0.1:3333/` in the browser’s address bar yourself."
       ]},
@@ -839,7 +839,7 @@ ICA.addUnit({
 
   /* ===================== LESSON 9 · Duplicates and near matches (old id l5) ===================== */
   {id:"t3u3-l5", title:"Duplicates and near matches", minutes:80,
-   hook:{q:"In a food bank’s shift sheet, one row is one shift. Fatima appears on three rows: 3, 10 and 17 October. How many of those rows are duplicates to remove?", options:["0","1","2","3"], answer:0, reveal:"**0.** Each row is a different shift, so all three are real. They are **repeats**, not duplicates. “Remove duplicates” sounds simple until you ask: duplicate of what? This lesson starts with that question, then shows how to find and remove real duplicates safely, and how to handle names that are only nearly the same."},
+   hook:{q:"In a food bank’s shift sheet, one row is one shift. Fatima appears on three rows: 3, October 10 and 17. How many of those rows are duplicates to remove?", options:["0","1","2","3"], answer:0, reveal:"**0.** Each row is a different shift, so all three are real. They are **repeats**, not duplicates. “Remove duplicates” sounds simple until you ask: duplicate of what? This lesson starts with that question, then shows how to find and remove real duplicates safely, and how to handle names that are only nearly the same."},
    goals:[
      "Tell exact duplicates, duplicate records and real repeats apart, and choose the column (or columns) that identify a record",
      "Flag duplicates with COUNTIF before removing anything",
@@ -942,12 +942,12 @@ ICA.addUnit({
    learn:[
     {h:"Undo / Redo: every step is listed", body:[
       {lead:"Every change you make in OpenRefine is listed in the **Undo / Redo** tab, on the left of the screen, starting from step 0, “Create project”."},
-      "Your turn 1 and 2 **need a computer**; Your turn 2 has a **Phone only?** version.",
+      "Your turns 1 and 2 **need a computer**; Your turn 2 has a **Phone only?** version.",
       "Click any earlier step and the project goes back to how it was at that point. The later steps turn gray. Click a gray step and it comes back. Nothing is lost while you only look around.",
       {warn:"If you go back several steps and then make a **new** change, the gray steps are erased for good. OpenRefine asks you to confirm before it overwrites them."},
       {h:"Your turn 1 · needs a computer"},
       "Open your **Sign-ups practice** project and click the **Undo / Redo** tab. Expected: a numbered list that starts with **0. Create project** and includes your Trim, To titlecase and To number steps from Lesson 6. Click step **0**. Expected: the town column shows the original values again, with `port ellis` and `PORT ELLIS`. Now click the **last** step to bring everything back. Don’t make any change while you are on an earlier step.",
-      "**Phone only?** Skip this task and read on. Your turn 3 and 4 work on any device."
+      "**Phone only?** Skip this task and read on. Your turns 3 and 4 work on any device."
     ]},
     {h:"The history is a recipe: Extract and Apply", body:[
       "The history is also a **recipe** you can reuse. Click **Extract…** and check the steps you want. OpenRefine shows them as [[sw-json|JSON]] text, a [[cleaning-script|cleaning script]]. JSON is a plain-text format that labels every value. Copy it into a plain text file.",
@@ -998,7 +998,7 @@ ICA.addUnit({
       {t:"Nothing: history is only a log and doesn’t affect the data", why:"The history is the project’s state; clicking a step really undoes the later changes."}]},
     {id:"t3u3-l5-x5", after:1, type:"order", q:"Put Hana’s monthly routine for a new file with the same columns as last month’s in order.", items:[
       {t:"Create a new OpenRefine project from the new raw file", why:"The raw file stays untouched; the project is a copy."},
-      {t:"Undo / Redo → Apply…, paste last month’s JSON, Run operations", why:"Replays the saved steps."},
+      {t:"In Undo / Redo, click Apply…, paste last month’s JSON and click Run operations", why:"This replays the saved steps."},
       {t:"Look at the facets for new problems the recipe didn’t cover", why:"A recipe repeats what it knew; new misspellings need new decisions."},
       {t:"Fix the new problems and add them to the cleaning log", why:"Record each new step and its reason."},
       {t:"Remove all facets, check the row count, and export a CSV", why:"Exports use the current selection, so clear facets first."}]},
@@ -1013,7 +1013,7 @@ ICA.addUnit({
     {id:"t3u3-l5-x8", after:5, type:"explain", q:"OpenRefine already records every step in its Undo / Redo history. Explain why you still need a cleaning log.", model:"The history records **what** was done, such as “removed 9 rows” or “mass edit of 16 cells”, but not **why**. The log records the reasons and judgment calls: why Kerrow North was kept separate, why age 214 became blank, which key defined a duplicate and which row was kept. It also lists files, row counts in and out, and the checks run. Some steps, like single-cell edits, can’t even be extracted from the history. Without the reasons, nobody can judge or properly repeat the work later.", points:["Says the history records what was done, not why", "Gives an example of a judgment call the log should explain", "Mentions other log contents: files, row counts or checks", "Explains that reasons let others (or you later) check and repeat the work"]},
    ],
    apply:{intro:"Make one real cleaning job repeatable and documented: your own data, or the Sign-ups list.", tasks:[
-     {t:"Save the recipe and the clean file (needs a computer)", how:["In OpenRefine: **Undo / Redo → Extract…**, check your cleaning steps, copy the JSON and save it in a plain text file named `clean_steps.json`.","Optional: create a second project from the original raw data, then **Apply…** that JSON and **Run operations**. Compare the result with your first project.","Remove all facets, check the row count, and choose **Export → Comma-separated value**.","**Phone only?** In your spreadsheet, keep the raw column, the helper columns and a final column of pasted values side by side. They are your recipe."]},
+     {t:"Save the recipe and the clean file (needs a computer)", how:["In OpenRefine, click **Undo / Redo → Extract…**, check your cleaning steps, copy the JSON and save it in a plain text file named `clean_steps.json`.","Optional: create a second project from the original raw data, then **Apply…** that JSON and **Run operations**. Compare the result with your first project.","Remove all facets, check the row count, and choose **Export → Comma-separated value**.","**Phone only?** In your spreadsheet, keep the raw column, the helper columns and a final column of pasted values side by side. They are your recipe."]},
      {t:"Write the cleaning log", how:["Start with the file (or sheet) names and the row counts in and out.","List each step with its rule and how many cells or rows it changed.","Add each judgment call with its reason, such as what you kept separate and why.","Finish with your checks: rows, distinct values and at least one total, before and after."], write:"Your cleaning log"}
    ], proof:"A clean file, and a cleaning log that someone else could follow, with numbers that check out (plus `clean_steps.json` if you used OpenRefine)."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Using undo and redo”, then “Using scripts” and “Exporting and Saving Data from OpenRefine”", note:"In OpenRefine 3.10 the Apply button is called “Run operations” rather than “Perform operations”."}]
@@ -1127,7 +1127,7 @@ ICA.addUnit({
       "Think of it as a workshop for tables: you bring a copy of the data in, use its tools on whole columns at a time, and take a clean copy out, with a full list of everything you did."
      ],
      builder:[
-      {table:[["Task","Where"],["Start a project","Create project → This Computer / Clipboard / Web Addresses (URLs)"],["Import options","Character encoding, separator, header lines, trim whitespace, parse numbers, store blanks as nulls"],["Explore a column","Column arrow → Facet → Text facet (or Numeric, Timeline, Customized facets)"],["Bulk fixes","Edit cells → Common transforms, Transform…, Cluster and edit…, Replace…"],["Undo anything","Undo / Redo tab on the left"],["Get data out","Export (top right)"]]},
+      {table:[["Task","Where"],["Start a project","Create project, then This Computer, Clipboard or Web Addresses (URLs)"],["Import options","Character encoding, separator, header lines, trim whitespace, parse numbers, store blanks as nulls"],["Explore a column","Column arrow → Facet → Text facet (or Numeric, Timeline, Customized facets)"],["Bulk fixes","Edit cells → Common transforms, Transform…, Cluster and edit…, Replace…"],["Undo anything","Undo / Redo tab on the left"],["Get data out","Export (top right)"]]},
       "Projects save automatically; **Open project** on the start screen lists them, and **Browse workspace directory** shows where they’re stored. Quit by closing the tab and pressing Ctrl + C in the console window (Windows, Linux) or quitting the app (Mac).",
       "Facets and filters select rows, and later operations and most exports apply only to the selected rows. Check the “matching rows” count before exporting.",
       "Install notes: on Windows, use the installer or extract the zip to a folder of its own; on a Mac, if the first launch is blocked, use System Settings → Privacy & Security → Open Anyway (Control-click → Open on older macOS); on ChromeOS, use the Linux version inside the Linux development environment and open localhost:3333 in Chrome.",
@@ -1156,7 +1156,7 @@ ICA.addUnit({
       "A typical session: open a text facet on a messy column, sort it by name to see the variants, click Cluster, merge the groups you’re sure about, then look at the facet again. Values that are left over can be fixed one by one with the facet’s edit link."
      ],
      builder:[
-      {table:[["Facet","Shows"],["Text","Distinct values and counts"],["Numeric","Range, plus numeric / non-numeric / blank / error counts"],["Timeline","Spread of dates"],["Text length","Number of characters per value"],["Duplicates","true for values in more than one row (case-sensitive)"],["Facet by blank","Rows with no value"]]},
+      {table:[["Facet","Shows"],["Text","Distinct values and counts"],["Numeric","Range, plus counts of numeric, non-numeric, blank and error cells"],["Timeline","Spread of dates"],["Text length","Number of characters per value"],["Duplicates","true for values in more than one row (case-sensitive)"],["Facet by blank","Rows with no value"]]},
       "Clustering methods, from strict to lax (the manual’s recommended order):",
       {list:["**Key collision → fingerprint**: trim, lowercase, remove punctuation, strip accents, sort the words. Catches case, spacing, punctuation and word-order differences.","**Key collision → n-Gram fingerprint**: keys from runs of n characters (default 2). n = 1 catches small typos but also anagram-like false matches.","**Key collision → phonetic** (Metaphone3 for English, Cologne for German, Daitch-Mokotoff for Slavic and Yiddish names, and Beider-Morse, a stricter variant of it): similar sounds.","**Nearest neighbor → Levenshtein**: pairs within an edit distance (Radius, default 1.0; Block chars, default 6).","**Nearest neighbor → PPM**: compression-based, very lax, a last resort."]},
       "Click **Merge selected & re-cluster** after each round, try the next method, and check the text facet at the end.",
@@ -1216,7 +1216,7 @@ ICA.addUnit({
      builder:[
       {table:[["App","Command"],["Excel","Data → Remove Duplicates"],["Google Sheets","Data → Data cleanup → Remove duplicates"],["LibreOffice Calc","Data → Duplicates… (25.2 and later); Standard Filter → No duplications (older)"],["Numbers","No built-in command: COUNTIF helper, sort, delete"],["OpenRefine","Duplicates facet; All → Edit rows → Remove duplicate rows (3.9+)"]]},
       "These keep the first row of each group, so sort first to put the best row on top (in OpenRefine, make the sort permanent with Reorder rows permanently). Clean whitespace and case before comparing.",
-      "**Fuzzy matching** catches near duplicates (`Fatima Haddad` / `Fatima Hadad`) with a similarity score and a threshold. Too low a threshold merges different things; too high misses real matches. Review the borderline cases and confirm with other fields.",
+      "**Fuzzy matching** catches near duplicates (`Fatima Haddad` and `Fatima Hadad`) with a similarity score and a threshold. Too low a threshold merges different things; too high misses real matches. Review the borderline cases and confirm with other fields.",
       "Tools for each step: COUNTIF helper columns or OpenRefine’s Duplicates facet to **find**; sorting to choose which row **survives**; the remove commands to **delete**; and a separate sheet or OpenRefine’s star flags to **keep evidence** of what was removed.",
       "Counting check: if a duplicates flag marks 14 rows made up of 5 distinct keys, removing duplicates should remove 14 − 5 = 9 rows. Compare that with the number the app reports.",
       "Merging duplicate records is more than deleting: the kept row may need details from the removed one (a newer phone number, a missing email). Decide which value wins for each column, and keep the removed rows in a separate sheet or file so the decision can be checked."
@@ -1310,7 +1310,7 @@ ICA.addUnit({
      {t:"The spreadsheet removed the accents", why:"The accents aren’t removed; they’re shown as two wrong characters each."}]},
    {id:"t3u3-q06", lesson:"t3u3-l1", level:1, q:"Why should you keep the raw data file untouched while cleaning?", options:[
      {t:"So you can redo or check the cleaning later if a mistake is found", ok:true, why:"Right. With the raw file and a log, any step can be repeated or corrected."},
-     {t:"Because spreadsheet apps can’t safely edit a file that holds raw data", why:"They can; that’s exactly the risk."},
+     {t:"Because spreadsheet apps can’t safely edit a file that holds raw data", why:"Apps can edit a raw file without any trouble, and that is exactly the risk: a change is easy to make by accident."},
      {t:"Because raw files are always correct", why:"Raw files are often messy. They are kept as evidence, not because they’re right."},
      {t:"To save storage space", why:"Keeping a copy uses more space, not less; it’s worth it."}]},
    {id:"t3u3-q07", lesson:"t3u3-l1", level:2, q:"Why is trimming whitespace usually done before standardizing spellings?", options:[

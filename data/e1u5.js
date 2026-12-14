@@ -63,7 +63,7 @@ ICA.addUnit({
       "Academic writing leans on 漢語, because they are compact and precise. But notice that the formal 和語 明らかにする fits naturally in the middle of this academic sentence. Lesson 4 explains why 和語 are not “wrong” in academic writing."
     ]},
     {h:"Reading kanji: furigana and yomigana", body:[
-      "[[furigana|Furigana]] (振り仮名) are small kana printed next to kanji to show how to read them. In horizontal text they are printed above the kanji, like this: [考察]{こうさつ}. [[yomigana|Yomigana]] (読み仮名) is the general word for a reading written in kana, wherever it appears, for example in brackets after a word or in a name field on a form: 氏名（よみがな）.",
+      "[[furigana|Furigana]] (振り仮名) are small kana printed next to kanji to show how to read them. In horizontal text they are printed above the kanji, like this: [考察]{こうさつ}. [[yomigana|Yomigana]] (読み仮名) is the general word for a reading written in kana, wherever it appears, for example in parentheses after a word or in a name field on a form: 氏名（よみがな）.",
       "In these units, furigana appear over kanji words above roughly N3 level the first time they appear in a lesson, and over every kanji in the warm-up questions. After that, the furigana disappear, so you practice reading the word on its own. If you forget a reading, the glossary and the Codex have it.",
       "Real academic texts for adults rarely have furigana. Textbooks, 論文 and reports assume the reader knows the kanji. Unit 6 shows free tools that add readings or look words up as you read ({{japanese-reading-tools}}).",
       {tip:"Learn new academic words as **whole compounds with their readings**: 考察 (こうさつ), not 考 + 察 separately. Many academic kanji have several readings, and the compound tells you which one is used."},
@@ -1004,7 +1004,7 @@ ICA.addUnit({
    {id:"shukuyakukei", term:"縮約形 (shukuyakukei)", def:"Shortened spoken forms, such as ～てる for ～ている, ～じゃない for ～ではない and ～なきゃ for ～なければ.", codex:"written-vs-spoken-japanese"},
    {id:"renyou-chuushi", term:"連用中止 (ren’yō chūshi)", def:"Joining two clauses with a verb’s ます-stem (or an い-adjective’s く form) and a comma instead of the て-form, as in 調査を行い、結果をまとめた. Typical of written style.", codex:"written-vs-spoken-japanese"},
    {id:"furigana", term:"Furigana (振り仮名)", def:"Small kana printed next to kanji (above them in horizontal text) to show their reading.", codex:"academic-japanese"},
-   {id:"yomigana", term:"Yomigana (読み仮名)", def:"A reading of a word written in kana, wherever it is shown: as furigana, in brackets, or in a separate field on a form.", codex:"academic-japanese"}
+   {id:"yomigana", term:"Yomigana (読み仮名)", def:"A reading of a word written in kana, wherever it is shown: as furigana, in parentheses, or in a separate field on a form.", codex:"academic-japanese"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */

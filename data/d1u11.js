@@ -75,7 +75,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**What learners often find in Your turn 2.** From a few steps away, most people can read only one or two things: a large headline, a picture and maybe a date. Everything else needs a closer look.",
       "The posters that work best from a distance usually have one very large element, strong contrast between text and background, and few words. Posters that fail often use the same size for everything, light gray text, or text over a busy photo.",
-      {ex:"Poster 1 (concert): from 3 m, I read “Jazz Night” and “Friday”. The place and time were too small.\nPoster 2 (lost cat): photo and “LOST” readable; the phone number was not.\nPoster 3 (yoga class): pale text on a photo; I read nothing from 3 m.\nBest: the lost cat poster. One big photo, one big word, high contrast.", label:"Example notes"}
+      {ex:"Poster 1 (concert): from 3 m, I read “Jazz Night” and “Friday”. The place and time were too small.\nPoster 2 (lost cat): the photo and “LOST” were readable; the phone number was not.\nPoster 3 (yoga class): pale text on a photo; I read nothing from 3 m.\nBest: the lost cat poster. It has one big photo, one big word and high contrast.", label:"Example notes"}
     ]},
     {h:"What a poster and a flyer must say", body:[
       "Posters and flyers usually answer the same questions: **what** it is, **when**, **where**, **who** it is for or from, and **what to do next** (buy, call, come, scan). On a poster, the first one or two answers must be readable from a distance. The rest can be smaller, for people who come closer.",
@@ -95,11 +95,11 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {fig:'<svg viewBox="0 0 340 220"><rect class="d-panel" x="20" y="10" width="140" height="198" stroke-width="2"/><rect class="d-inkf" x="32" y="24" width="116" height="26"/><rect class="d-sage" x="32" y="60" width="116" height="74" stroke-width="1.5"/><rect class="d-inkf" x="32" y="144" width="80" height="12"/><rect class="d-softf" x="32" y="164" width="96" height="6"/><rect class="d-softf" x="32" y="176" width="70" height="6"/><rect class="d-gold" x="122" y="168" width="26" height="26" stroke-width="1.5"/><text class="s" x="90" y="218" text-anchor="middle">A3 poster</text><rect class="d-panel" x="190" y="30" width="62" height="88" stroke-width="2"/><rect class="d-inkf" x="196" y="38" width="50" height="11"/><rect class="d-sage" x="196" y="54" width="50" height="34" stroke-width="1.5"/><rect class="d-inkf" x="196" y="94" width="34" height="6"/><text class="s" x="221" y="134" text-anchor="middle">A6 front</text><rect class="d-panel" x="264" y="30" width="62" height="88" stroke-width="2"/><rect class="d-softf" x="270" y="40" width="44" height="4"/><rect class="d-softf" x="270" y="50" width="50" height="4"/><rect class="d-softf" x="270" y="60" width="38" height="4"/><rect class="d-lup" x="270" y="72" width="50" height="26" stroke-width="1.5"/><rect class="d-gold" x="270" y="102" width="12" height="12" stroke-width="1.5"/><text class="s" x="295" y="134" text-anchor="middle">A6 back</text></svg>', alt:"Three thumbnail sketches. An A3 poster with a large headline bar, a big picture, a date line, two small lines of details and a small QR square. An A6 flyer front with the same headline and picture, smaller. An A6 back with lines of details, a map box and a small QR square.", cap:"A model: the poster leads with the headline and picture; the flyer repeats them and moves details to the back."},
-      {ex:"Event: Book swap, Saturday 13 June, 10 a.m.–1 p.m., Hillside Library hall. Bring a book, take a book.\nPoster from 3 m: “BOOK SWAP” and “Sat 13 June” in large letters, one picture of a stack of books.\nPoster up close: the time, the place, one line of rules and a web address with a QR code.\nFlyer front: headline, picture, date.\nFlyer back: time, address, a small map, the rules, the web address.", label:"Model answer to Your turn 3"},
+      {ex:"Event: Book swap, Saturday, June 13, 10 a.m.–1 p.m., Hillside Library hall. Bring a book, take a book.\nPoster from 3 m: “BOOK SWAP” and “Sat, June 13” in large letters, one picture of a stack of books.\nPoster up close: the time, the place, one line of rules and a web address with a QR code.\nFlyer front: headline, picture, date.\nFlyer back: time, address, a small map, the rules, the web address.", label:"Model answer to Your turn 3"},
       "Notice that the poster says less than the flyer, not more. Distance takes words away."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Judging a poster on a phone screen only","Make a test print at real size and step back"],["Putting every detail on the poster","Big: what and when. Small: the rest. Online: everything else"],["Ordering 1,000 copies “to be safe”","Count where they will go, then add a few"],["Only a QR code, with no web address","Print both, and test the code first"],["Choosing offset for 50 copies","Ask a copy shop for a digital price"]]}
+      {table:[["Mistake","Better"],["Judging a poster on a phone screen only","Make a test print at real size and step back"],["Putting every detail on the poster","Make what and when big and the rest small; put everything else online"],["Ordering 1,000 copies “to be safe”","Count where they will go, then add a few"],["Only a QR code, with no web address","Print both, and test the code first"],["Choosing offset for 50 copies","Ask a copy shop for a digital price"]]}
     ]},
     {h:"Key words", body:[
       {terms:["print-run","digital-printing","offset-printing","viewing-distance","test-print"]},
@@ -148,7 +148,7 @@ ICA.addUnit({
       {t:"A note asking people to email for the link", why:"A printed address is simpler for the reader."}
     ]},
     {id:"d1u11-l1-x8", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 180"><rect class="d-panel" x="30" y="10" width="110" height="156" stroke-width="2"/><rect class="d-softf" x="40" y="22" width="90" height="8"/><rect class="d-softf" x="40" y="36" width="90" height="8"/><rect class="d-softf" x="40" y="50" width="90" height="8"/><rect class="d-softf" x="40" y="64" width="90" height="8"/><rect class="d-softf" x="40" y="78" width="90" height="8"/><rect class="d-softf" x="40" y="92" width="90" height="8"/><rect class="d-softf" x="40" y="106" width="90" height="8"/><rect class="d-softf" x="40" y="120" width="90" height="8"/><text x="85" y="160" text-anchor="middle">A</text><rect class="d-panel" x="200" y="10" width="110" height="156" stroke-width="2"/><rect class="d-inkf" x="210" y="22" width="90" height="26"/><rect class="d-sage" x="210" y="56" width="90" height="50" stroke-width="1.5"/><rect class="d-inkf" x="210" y="114" width="60" height="10"/><rect class="d-softf" x="210" y="132" width="70" height="5"/><rect class="d-softf" x="210" y="142" width="50" height="5"/><text x="255" y="160" text-anchor="middle">B</text></svg>', alt:"Two poster sketches. A has eight lines of text, all the same size. B has a large dark headline, a picture, a medium date line and two small lines of details.", q:"Which poster will work better on a lamppost, seen from a few steps away?", options:[
-      {t:"A", why:"Eight lines of the same size: from a distance it looks like gray stripes, and nothing leads."},
+      {t:"A", why:"With eight lines of the same size, it looks like gray stripes from a distance, and nothing leads."},
       {t:"B", ok:true, why:"One large headline and a picture can be read from a distance; the details reward people who come closer."}
     ]}
    ],
@@ -221,7 +221,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u11-l2-s3", start:"spread-blank", textLabel:"Your brief", t:"Your turn 3: the outside of a folded program",
        prompt:"Design the outside of a 4-page concert program, folded from one A3 sheet. Put the back cover on the left page and the front cover on the right page. Keep words away from the fold. Then save.",
-       text:"**The outside of a folded program.**\n\nA community choir is printing a 4-page program: one A3 sheet folded once to A4. The lab opens two A4 pages side by side, with the fold marked in the middle. This is the **outside** of the sheet, as the printer prints it.\n\n**Right page = page 1, the front cover:** “Voices of the Valley”, “Spring Concert”, “Saturday 11 April, 7 p.m.”, “St Mark’s Hall”.\n\n**Left page = page 4, the back cover:** “Thank you to our volunteers”, a short list of four invented names, and “Free program · Please recycle”.\n\nAdd one symbol, such as **Music note**, on the front, and give it one of the colors you already use (a new symbol starts in orange). Make sure **Grid** is on, and keep all words away from the dashed fold line.\n\n**On a phone:** the two pages are drawn small, so 10–12 pt text is hard to judge. Tap **+** beside Zoom to look closely at the small text and the space beside the fold, then tap **Fit** to see both pages again. Turning the phone sideways also helps.",
+       text:"**The outside of a folded program.**\n\nA community choir is printing a 4-page program: one A3 sheet folded once to A4. The lab opens two A4 pages side by side, with the fold marked in the middle. This is the **outside** of the sheet, as the printer prints it.\n\n**Right page = page 1, the front cover:** “Voices of the Valley”, “Spring Concert”, “Saturday, April 11, 7 p.m.”, “St Mark’s Hall”.\n\n**Left page = page 4, the back cover:** “Thank you to our volunteers”, a short list of four invented names, and “Free program · Please recycle”.\n\nAdd one symbol, such as **Music note**, on the front, and give it one of the colors you already use (a new symbol starts in orange). Make sure **Grid** is on, and keep all words away from the dashed fold line.\n\n**On a phone:** the two pages are drawn small, so 10–12 pt text is hard to judge. Tap **+** beside Zoom to look closely at the small text and the space beside the fold, then tap **Fit** to see both pages again. Turning the phone sideways also helps.",
        rubric:["The front cover is on the right page and the back cover is on the left","The title is the first thing I notice on the front","No words cross or touch the fold","Both pages use the same typefaces and colors","I saved my design in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -271,7 +271,7 @@ ICA.addUnit({
       {t:"Get the printer’s template for that fold", why:"It has the exact panel widths."},
       {t:"Make a paper dummy and number the panels", why:"The dummy shows the reading order."},
       {t:"Design each panel on the template", why:"Now you know where each part goes."},
-      {t:"Print the design at home, fold it and check it", why:"A last check before you send the file."}
+      {t:"Print the design at home, fold it and check it", why:"It is a last check before you send the file."}
     ]},
     {id:"d1u11-l2-x8", after:10, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="14" width="150" height="110" stroke-width="2"/><rect class="d-panel" x="170" y="14" width="150" height="110" stroke-width="2"/><path class="d-ink" d="M170 14 V124" stroke-width="1.5" stroke-dasharray="5 3"/><rect class="d-inkf" x="110" y="36" width="120" height="14"/><rect class="d-softf" x="190" y="66" width="110" height="6"/><rect class="d-softf" x="190" y="78" width="96" height="6"/><rect class="d-softf" x="36" y="66" width="110" height="6"/><rect class="d-softf" x="36" y="78" width="90" height="6"/><text class="s" x="170" y="144" text-anchor="middle">The dashed line is the fold</text></svg>', alt:"A two-page spread with a dashed fold line in the middle. A heavy headline bar runs across the fold from the left page to the right page. Lines of text are inside each page.", q:"What is the main problem with this spread for a stapled booklet?", options:[
       {t:"The headline runs across the fold, into the binding", ok:true, why:"Words across a fold are hard to read, and unless this is the center spread, the two halves print on different sheets."},
@@ -339,7 +339,7 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. 100 × 1.48 ≈ 148 gsm.\n2. 24 × 3.76 ≈ 90 gsm.\n3. 65 lb cover × 2.70 ≈ 176 gsm; 110 lb text × 1.48 ≈ 163 gsm. The 65 lb cover is heavier, although its number is smaller.\n4. A3 → two A4 → four A5. So 4 (before trimming for bleed; see lesson 5).\n5. A C5 envelope: A4 folded once is A5.", label:"Answers to Your turn 2"},
+      {ex:"1. 100 × 1.48 ≈ 148 gsm.\n2. 24 × 3.76 ≈ 90 gsm.\n3. 65 lb cover × 2.70 ≈ 176 gsm; 110 lb text × 1.48 ≈ 163 gsm. The 65 lb cover is heavier, although its number is smaller.\n4. One A3 sheet makes two A4 sheets, and those make four A5 sheets. So the answer is 4 (before trimming for bleed; see lesson 5).\n5. A C5 envelope: A4 folded once is A5.", label:"Answers to Your turn 2"},
       "Question 3 is the US trap again: compare papers in gsm, not by the number in pounds."
     ]},
     {h:"Thickness, finish and grain", body:[
@@ -373,7 +373,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u11-l3-x1", after:1, type:"number", q:"How many A5 sheets can be cut from one A3 sheet, with no waste?", answer:4, tol:0, unit:"sheets", why:"Each A size is half of the one before: A3 → 2 × A4 → 4 × A5.", wrongs:[{v:2, tol:0, why:"That is the number of A4 sheets. Halve once more for A5."}, {v:8, tol:0, why:"That would be A6. A5 is two halvings from A3."}]},
+    {id:"d1u11-l3-x1", after:1, type:"number", q:"How many A5 sheets can be cut from one A3 sheet, with no waste?", answer:4, tol:0, unit:"sheets", why:"Each A size is half of the one before: one A3 sheet makes two A4 sheets, and four A5 sheets.", wrongs:[{v:2, tol:0, why:"That is the number of A4 sheets. Halve once more for A5."}, {v:8, tol:0, why:"That would be A6. A5 is two halvings from A3."}]},
     {id:"d1u11-l3-x2", after:2, type:"match", q:"Match each US paper size to its measurements.", pairs:[
       ["Letter","8.5 × 11 inches","It is the standard office size in the US and Canada."],
       ["Legal","8.5 × 14 inches","As wide as Letter, but 3 inches taller."],
@@ -484,7 +484,7 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. 50 + 40 + 40 + 100 = 230%. Under 280%.\n2. 40 + 70 + 80 + 60 = 250%. Under 280%.\n3. (a) Rich black. (b) Plain black (100K). (c) Plain black. (d) Either; plain black is safe, rich black looks deeper. Ask the printer.\n4. No. Fluorescent colors are outside CMYK’s gamut. It needs a spot fluorescent ink, which costs more.", label:"Answers to Your turn 2"},
+      {ex:"1. 50 + 40 + 40 + 100 = 230%. This is under 280%.\n2. 40 + 70 + 80 + 60 = 250%. This is under 280%.\n3. (a) Rich black. (b) Plain black (100K). (c) Plain black. (d) Either; plain black is safe, rich black looks deeper. Ask the printer.\n4. No. Fluorescent colors are outside CMYK’s gamut. It needs a spot fluorescent ink, which costs more.", label:"Answers to Your turn 2"},
       "For (d), many printers accept rich black in very large type, where a tiny shift of inks doesn’t show. Below about 20 points, most designers keep text in plain black."
     ]},
     {h:"A two-ink poster", body:[
@@ -492,7 +492,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u11-l4-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a two-ink poster",
        prompt:"Design an A4 poster that could be printed with only two inks: black and one spot color. Make lighter tints of the color as solid colors with their own codes. Then save.",
-       text:"**A two-ink poster.**\n\nA neighborhood swimming pool reopens after repairs. The poster will be printed with **two inks only: black and one blue spot ink.**\n\n**Text:** “The pool is open again”, “From Monday 1 June”, “Lane swimming 7–9 a.m. · Families 10 a.m.–6 p.m.”, “Westbrook Pool, River Road”.\n\n**Rules for two inks:**\n1. Use one blue, **#1C64A8**, typed in the hex box under **Custom color**, and black (#111111). White is the paper.\n2. For a lighter blue, use a **tint**: the same blue mixed with white. Type it as its own code: the **50% tint is #8EB2D4** and the **25% tint is #C6D8E9**. Keep **Opacity** at 100%, so each color on the page is exactly the color you typed.\n3. Add one symbol, such as **Water drop** or **Sun**, in blue or black.\n\nMake sure **Grid** is on. Select each text and symbol and check its contrast under **Color**: text needs a **✓**, and symbols need at least 3 : 1. Black passes on white and on both tints. The full blue passes on white. On the 25% tint it passes only for symbols and large text (4.19 : 1), and on the 50% tint it fails.\n\nThe lab shows screen colors. For a real job, the printer would match your blue to a numbered ink from a printed guide.",
+       text:"**A two-ink poster.**\n\nA neighborhood swimming pool reopens after repairs. The poster will be printed with **two inks only: black and one blue spot ink.**\n\n**Text:** “The pool is open again”, “From Monday, June 1”, “Lane swimming 7–9 a.m. · Families 10 a.m.–6 p.m.”, “Westbrook Pool, River Road”.\n\n**Rules for two inks:**\n1. Use one blue, **#1C64A8**, typed in the hex box under **Custom color**, and black (#111111). White is the paper.\n2. For a lighter blue, use a **tint**: the same blue mixed with white. Type it as its own code: the **50% tint is #8EB2D4** and the **25% tint is #C6D8E9**. Keep **Opacity** at 100%, so each color on the page is exactly the color you typed.\n3. Add one symbol, such as **Water drop** or **Sun**, in blue or black.\n\nMake sure **Grid** is on. Select each text and symbol and check its contrast under **Color**: text needs a **✓**, and symbols need at least 3 : 1. Black passes on white and on both tints. The full blue passes on white. On the 25% tint it passes only for symbols and large text (4.19 : 1), and on the 50% tint it fails.\n\nThe lab shows screen colors. For a real job, the printer would match your blue to a numbered ink from a printed guide.",
        rubric:["My poster uses only one blue, black and white","I used at least one tint of the blue, typed as its own code","The first thing I notice is that the pool is open again","Every text passes the contrast check","I saved my poster in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -537,7 +537,7 @@ ICA.addUnit({
       {t:"A barcode", b:0, why:"Barcodes need sharp edges to scan."},
       {t:"Thin lines in a map", b:0, why:"Thin lines in four inks may show colored edges."},
       {t:"A full-page black background", b:1, why:"Large areas in 100K look gray; rich black looks deep."},
-      {t:"A large black band behind a photo", b:1, why:"A big area, where a small shift of inks doesn’t show."}
+      {t:"A large black band behind a photo", b:1, why:"It is a big area, where a small shift of inks doesn’t show."}
     ]},
     {id:"d1u11-l4-x6", after:6, type:"number", q:"What is the total ink of C60 M40 Y40 K100?", answer:240, tol:0, unit:"%", why:"60 + 40 + 40 + 100 = 240%.", wrongs:[{v:140, tol:0, why:"You left out the black: add all four inks."}, {v:100, tol:0, why:"Add all four percentages, not only the black."}]},
     {id:"d1u11-l4-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 90"><rect class="d-panel" x="20" y="10" width="300" height="70" stroke-width="1"/><text x="42" y="52" class="s">Open 9–5 daily</text><text x="40" y="50" font-weight="bold">Open 9–5 daily</text><text x="170" y="52" class="s">Tel. 555 0137</text><text x="168" y="50" font-weight="bold">Tel. 555 0137</text></svg>', alt:"Two short lines of small text, each with a slightly shifted lighter copy behind it, so the edges look doubled and blurry.", q:"A printed flyer’s small text has blurry, colored edges, like this. What is the most likely cause?", options:[
@@ -681,7 +681,7 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l5-x8", after:5, type:"mcq", q:"Tomás will print 30 flyers on his office printer, which can’t print to the edge of the paper. What is the best design choice?", options:[
       {t:"A design with a white border, and no color to the edges", ok:true, why:"The printer’s own margin becomes part of the design, and no bleed or cutting is needed."},
-      {t:"A full-color background with 3 mm bleed, printed and cut by hand at home", why:"Possible, but slow and uneven for 30 copies; a white border is simpler."},
+      {t:"A full-color background with 3 mm bleed, printed and cut by hand at home", why:"This is possible, but cutting 30 copies by hand is slow and uneven; a white border is simpler."},
       {t:"A full-color background without bleed, hoping the printer manages it", why:"The printer will leave white edges anyway."},
       {t:"Text right up to the edges to use all the paper", why:"The printer can’t print there, so text would be cut off."}
     ]}
@@ -743,18 +743,18 @@ ICA.addUnit({
         "**Check names, numbers, dates, times, prices and addresses** one by one, against the original source.",
         "**Ask someone else to read it.** You see what you meant to write.",
         "**Test every web address and QR code** with a phone.",
-        "**Check the day and date match**: “Saturday 13 June” must really be a Saturday that year."
+        "**Check the day and date match**: “Saturday, June 13” must really be a Saturday that year."
       ]},
       {key:"Preflight is two checks: the file (size, images, fonts, colors, lines) and the facts (every word and number)."}
     ]},
     {h:"Preflight a job on paper", body:[
       {h:"Your turn 2"},
       "A designer sends you these notes about an A5 flyer before it goes to a copy shop. Mark each line **OK** or **Problem**, and for each problem write the fix.",
-      {ol:["Document 148 × 210 mm, no bleed; the photo fills the page to every edge.","Photo: 1200 × 1700 pixels, printed across the whole flyer.","Logo pasted in as a small screenshot from the club’s website.","Fonts: Open Sans and EB Garamond, both embedded.","Body text 9 pt, plain black. A 0.1 pt line under the headline.","Event date: “Sunday 31 June”."]},
+      {ol:["Document 148 × 210 mm, no bleed; the photo fills the page to every edge.","Photo: 1200 × 1700 pixels, printed across the whole flyer.","Logo pasted in as a small screenshot from the club’s website.","Fonts: Open Sans and EB Garamond, both embedded.","Body text 9 pt, plain black. A 0.1 pt line under the headline.","Event date: “Sunday, June 31”."]},
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Problem: the photo touches the edges, so it needs bleed. Make the document 154 × 216 mm and extend the photo.\n2. Problem: 1200 pixels across 148 mm (5.83 in) ≈ 206 ppi. Soft for a flyer read up close. Find a larger original, or print the photo smaller.\n3. Problem: a screenshot of a logo is low resolution. Ask the club for a vector logo (SVG or PDF).\n4. OK.\n5. Text OK. The 0.1 pt line is a hairline; make it at least 0.25 pt.\n6. Problem: June has only 30 days. Check the date with the organizers.", label:"Answers to Your turn 2"},
+      {ex:"1. Problem: the photo touches the edges, so it needs bleed. Make the document 154 × 216 mm and extend the photo.\n2. Problem: 1200 pixels across 148 mm (5.83 in) ≈ 206 ppi. Soft for a flyer read up close. Find a larger original, or print the photo smaller.\n3. Problem: a screenshot of a logo is low resolution. Ask the club for a vector logo (SVG or PDF).\n4. OK.\n5. The text is OK. The 0.1 pt line is a hairline; make it at least 0.25 pt.\n6. Problem: June has only 30 days. Check the date with the organizers.", label:"Answers to Your turn 2"},
       "Item 6 is the one software would never catch, and the one that would cost the most."
     ]},
     {h:"Preflight a business card", body:[
@@ -803,13 +803,13 @@ ICA.addUnit({
       {t:"A page size that is wrong for the job", why:"The page size doesn’t change when images move."}
     ]},
     {id:"d1u11-l6-x6", after:5, type:"mcq", q:"Which line weight is safest for a thin rule on a printed menu?", options:[
-      {t:"0.5 pt", ok:true, why:"Above the common minimum of 0.25 pt, so it prints as a solid line."},
+      {t:"0.5 pt", ok:true, why:"It is above the common minimum of 0.25 pt, so it prints as a solid line."},
       {t:"0.1 pt", why:"That is a hairline; it may print broken or not at all."},
       {t:"0.05 pt", why:"That is far too thin to print."},
       {t:"Whatever the app calls “hairline”", why:"A “hairline” setting can print almost invisibly on a high-resolution press."}
     ]},
-    {id:"d1u11-l6-x7", after:6, type:"spot", q:"Tap the details on this flyer proof that need checking before printing. (In the year of this event, 13 June is a Saturday.)", ask:"need checking", parts:[
-      {t:"Sunday 13 June", flag:true, why:"13 June is a Saturday that year, so the day or the date is wrong."},
+    {id:"d1u11-l6-x7", after:6, type:"spot", q:"Tap the details on this flyer proof that need checking before printing. (In the year of this event, June 13 is a Saturday.)", ask:"need checking", parts:[
+      {t:"Sunday, June 13", flag:true, why:"June 13 is a Saturday that year, so the day or the date is wrong."},
       " · ",
       {t:"10 a.m.–1 p.m.", flag:false, why:"It is a clear time range."},
       " · ",
@@ -817,9 +817,9 @@ ICA.addUnit({
       " · ",
       {t:"Free entry", flag:false, why:"It is clear and short."},
       " · ",
-      {t:"Tickets $5.0", flag:true, why:"A price with a missing zero, and it contradicts “Free entry”."},
+      {t:"Tickets $5.0", flag:true, why:"It is a price with a missing zero, and it contradicts “Free entry”."},
       " · ",
-      {t:"hillsidelibrary.example", flag:false, why:"A web address to test with a phone, but nothing looks wrong."}
+      {t:"hillsidelibrary.example", flag:false, why:"It is a web address to test with a phone, but nothing looks wrong."}
     ]},
     {id:"d1u11-l6-x8", after:6, type:"mcq", q:"Which mistake can preflight software NOT find?", options:[
       {t:"The wrong date for the event", ok:true, why:"Software checks the file, not the facts. People must check every word and number."},
@@ -878,7 +878,7 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. 154 × 216 mm: 148 + 6 by 210 + 6. (Crop marks go outside this, in the margin the app adds.)\n2. PDF/X-4. PDF/X-1a would flatten the shadow.\n3. Single pages in reading order: “pages in reading order”. The printer does the imposition.\n4. Both. The guide says “Black text: 100% K only”, so the 60 pt headline and the 10 pt body text must both be plain black (100% K). Lesson 4 said some printers accept rich black in very large type, but this printer’s guide doesn’t, and the guide wins.", label:"Answers to Your turn 1"},
+      {ex:"1. 154 × 216 mm: 148 + 6 by 210 + 6. (Crop marks go outside this, in the margin the app adds.)\n2. PDF/X-4. PDF/X-1a would flatten the shadow.\n3. Single pages in reading order, because the guide says “pages in reading order”. The printer does the imposition.\n4. Both. The guide says “Black text: 100% K only”, so the 60 pt headline and the 10 pt body text must both be plain black (100% K). Lesson 4 said some printers accept rich black in very large type, but this printer’s guide doesn’t, and the guide wins.", label:"Answers to Your turn 1"},
       "Every print shop’s guide is a little different. Read it before you start designing, not after: the bleed and safe area change your layout."
     ]},
     {h:"Three routes to a print file", body:[
@@ -975,7 +975,7 @@ ICA.addUnit({
       {t:"Place the images and text in frames", why:"Build the layout on the right page."},
       {t:"Run the Preflight Verifier and fix the warnings", why:"Check the file before export."},
       {t:"Export as PDF with the PDF/X version the printer asks for", why:"Make the file the printer wants."},
-      {t:"Open the PDF and check every page", why:"A final check of the file you will send."}
+      {t:"Open the PDF and check every page", why:"This is a final check of the file you will send."}
     ]},
     {id:"d1u11-l7-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="20" y="14" width="300" height="70" rx="10" stroke-width="2"/><text x="44" y="44">poster.png</text><path class="d-ink" d="M150 40 H190" stroke-width="2"/><path class="d-inkf" d="M190 40 l-8 -5 v10 z"/><text x="206" y="44">poster.pdf</text><text class="s" x="170" y="70" text-anchor="middle">“renamed”</text><text class="s" x="170" y="108" text-anchor="middle">Only the name changed</text></svg>', alt:"A file called poster.png with an arrow to a file called poster.pdf, labeled renamed. A note says only the name changed.", q:"Kemal renamed his poster file like this. What will a print shop most likely find?", options:[
       {t:"The file is still a PNG picture with a wrong name", ok:true, why:"Renaming changes only the name. Use Print to PDF, or export from a layout app."},
@@ -1019,22 +1019,22 @@ ICA.addUnit({
       "Read a proof slowly, in several passes, each looking for one kind of problem. Your preflight checklist from lesson 6 is a good start.",
       {ol:["**Words:** read every word, name, number, date and price. Read slowly, out loud if you can.","**Size and edges:** measure it. Is it the right size? Is anything important near a cut or a fold?","**Order and folds:** fold it. Are pages and panels in the right order and the right way up?","**Pictures:** are they the right pictures, sharp, and not stretched or cut badly?","**Color:** is it close to what you expected, on this paper? Ask before printing if not."]},
       "Mark corrections so they can’t be misunderstood. Number each one, and say **where** it is and **what** should change.",
-      {ex:"1. Page 1, date line: “Sunday 13 June” → “Saturday 13 June”.\n2. Page 2, second paragraph, last line: delete the repeated word “the”.\n3. Back cover, phone number: “555 0173” → “555 0137”.", label:"Clear corrections"},
+      {ex:"1. Page 1, date line: change “Sunday, June 13” to “Saturday, June 13”.\n2. Page 2, second paragraph, last line: delete the repeated word “the”.\n3. Back cover, phone number: change “555 0173” to “555 0137”.", label:"Clear corrections"},
       "Avoid vague notes like “the date is wrong” or “make it pop”. The printer is not your designer, and a vague note costs another round."
     ]},
     {h:"Mark up a proof", body:[
       {h:"Your turn 1"},
-      "Here is the text of a soft proof for a market flyer. The correct facts are: Saturday 8 August, 8 a.m. to 1 p.m., Old Station Square, about 40 stalls, free entry, website stationsquaremarket.example. Find the mistakes and write numbered corrections, as in the example above.",
+      "Here is the text of a soft proof for a market flyer. The correct facts are: Saturday, August 8, 8 a.m. to 1 p.m., Old Station Square, about 40 stalls, free entry, website stationsquaremarket.example. Find the mistakes and write numbered corrections, as in the example above.",
       {ex:"FRONT\nStation Square Farmers Market\nSaturday 8 Agust · 8 a.m. to 1 p.m.\nOld Station Square\nOver 400 stalls of fresh food and crafts\nBACK\nEntry: free\nBring your own bag\nstationsquaremarket.example\nSee you on Sunday!", label:"Soft proof text", mono:true},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. Front, date line: “Agust” → “August”.\n2. Front, last line: “Over 400 stalls” → “About 40 stalls”.\n3. Back, last line: “See you on Sunday!” → “See you on Saturday!”", label:"Answer to Your turn 1"},
+      {ex:"1. Front, date line: change “Agust” to “August”.\n2. Front, last line: change “Over 400 stalls” to “About 40 stalls”.\n3. Back, last line: change “See you on Sunday!” to “See you on Saturday!”", label:"Answer to Your turn 1"},
       "Did you check the website address letter by letter? It is correct here, but addresses are a common place for errors. Mistakes in numbers, like 40 and 400, are easy to read past, because the eye reads what it expects."
     ]},
     {h:"Talking to a printer", body:[
       "Printers need the same facts for every job. Put them in one clear message, called a **[[print-spec|print specification]]** (spec). With it, the printer can give you an exact price, called a quote, and you can compare quotes from different shops fairly.",
-      {table:[["Item","Example"],["Product and quantity","A3 posters, 150 copies"],["Trim size and pages","297 × 420 mm, one sided"],["Colors","4/0: full color on one side, nothing on the back"],["Paper","170 gsm silk (coated)"],["Bleed","3 mm, in the PDF"],["Finishing","None (or: folded, scored, stapled)"],["Proof","PDF proof"],["Deadline and delivery","Ready by Thursday 6 August, collection from the shop"]]},
+      {table:[["Item","Example"],["Product and quantity","A3 posters, 150 copies"],["Trim size and pages","297 × 420 mm, one sided"],["Colors","4/0: full color on one side, nothing on the back"],["Paper","170 gsm silk (coated)"],["Bleed","3 mm, in the PDF"],["Finishing","None (or: folded, scored, stapled)"],["Proof","PDF proof"],["Deadline and delivery","Ready by Thursday, August 6, collection from the shop"]]},
       "Printers write colors as two numbers: the front, then the back. **4/4** means full color (CMYK) on both sides; **4/0** means full color on the front only; **1/1** means one ink, usually black, on both sides.",
       {tip:"Ask two or three shops for a quote on the same spec. Ask what is included: proofs, delivery, tax, and the cost of a second proof if you need corrections."}
     ]},
@@ -1045,7 +1045,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Hello,\nCould you please quote for this job?\nProduct: posters for a night market, 150 copies\nSize: A3 (297 × 420 mm), one sided\nColors: 4/0 (full color, front only)\nPaper: 170 gsm silk\nBleed: yes, 3 mm, included in the PDF\nFinishing: trimmed only\nFile: PDF/X-4 (or your preferred format)\nProof: PDF proof, please\nNeeded by: Thursday 6 August, collection from the shop\nThank you,\nA. Organizer, Riverside Night Market committee", label:"Model spec and request"},
+      {ex:"Hello,\nCould you please quote for this job?\nProduct: posters for a night market, 150 copies\nSize: A3 (297 × 420 mm), one sided\nColors: 4/0 (full color, front only)\nPaper: 170 gsm silk\nBleed: yes, 3 mm, included in the PDF\nFinishing: trimmed only\nFile: PDF/X-4 (or your preferred format)\nProof: PDF proof, please\nNeeded by: Thursday, August 6, collection from the shop\nThank you,\nA. Organizer, Riverside Night Market committee", label:"Model spec and request"},
       "Your choices can differ. Thinner paper is fine for posters in store windows; heavier paper lasts longer on notice boards. What matters is that every item is there, so the printer has nothing to guess."
     ]},
     {h:"A round of corrections", body:[
@@ -1088,7 +1088,7 @@ ICA.addUnit({
       {t:"No proof; the photos looked fine on screen", why:"Color on paper often differs from the screen (lesson 4)."}
     ]},
     {id:"d1u11-l8-x4", after:2, type:"mcq", q:"Which correction note is the clearest for a printer?", options:[
-      {t:"“Back page, phone number: 555 0173 → 555 0137”", ok:true, why:"It says where the problem is and exactly what it should say."},
+      {t:"“Back page, phone number: change 555 0173 to 555 0137”", ok:true, why:"It says where the problem is and exactly what it should say."},
       {t:"“The number is wrong somewhere, please fix it”", why:"The printer can’t know which number, or what it should be."},
       {t:"“Make the back page look better and more modern”", why:"That is a design request, not a correction a printer can follow."},
       {t:"“See my earlier email”", why:"Corrections should be complete in one place."}
@@ -1096,9 +1096,9 @@ ICA.addUnit({
     {id:"d1u11-l8-x5", after:2, type:"order", q:"Put these passes for reading a proof in a sensible order.", items:[
       {t:"Read every word, name, number and date", why:"Words are the most common and costly errors."},
       {t:"Measure the size and check the edges", why:"Next, you check the physical size and the safe areas."},
-      {t:"Fold it and check the page or panel order", why:"Then how it works in the hand."},
-      {t:"Check the pictures and the color", why:"Last, the look, compared with what you expected."},
-      {t:"Send numbered corrections, or sign off", why:"Only after all the passes."}
+      {t:"Fold it and check the page or panel order", why:"Then you check how it works in the hand."},
+      {t:"Check the pictures and the color", why:"Last, you compare the look with what you expected."},
+      {t:"Send numbered corrections, or sign off", why:"Do this only after all the passes."}
     ]},
     {id:"d1u11-l8-x6", after:5, type:"mcq", q:"What does “4/0” mean in a print spec?", options:[
       {t:"Full color on the front, nothing on the back", ok:true, why:"The first number is the front, the second the back: four inks, then none."},
@@ -1108,17 +1108,17 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l8-x7", after:5, type:"spot", q:"Tap the items that are missing or too vague in this quote request.", ask:"are missing or too vague", parts:[
       "“Hi, please quote for ",
-      {t:"some flyers", flag:true, why:"How many? The quantity changes the price and maybe the printing method."},
+      {t:"some flyers", flag:true, why:"It doesn’t say how many. The quantity changes the price and maybe the printing method."},
       ", ",
       {t:"A5 (148 × 210 mm)", flag:false, why:"It gives a clear trim size."},
       ", ",
       {t:"good paper", flag:true, why:"Give a weight in gsm and a finish, such as 150 gsm silk."},
       ", ",
-      {t:"4/4", flag:false, why:"Full color on both sides: clear."},
+      {t:"4/4", flag:false, why:"It clearly means full color on both sides."},
       ", ",
-      {t:"3 mm bleed in the PDF", flag:false, why:"Clear: the printer knows the file includes bleed."},
+      {t:"3 mm bleed in the PDF", flag:false, why:"It is clear: the printer knows the file includes bleed."},
       ", ",
-      {t:"needed soon", flag:true, why:"Give a date: “ready by Friday 11 September”."},
+      {t:"needed soon", flag:true, why:"Give a date: “ready by Friday, September 11”."},
       ". Thanks!”"
     ]},
     {id:"d1u11-l8-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="20" y="10" width="140" height="90" stroke-width="2"/><text x="90" y="40" text-anchor="middle">Shop A</text><text class="s" x="90" y="62" text-anchor="middle">500 flyers, 115 gsm</text><text class="s" x="90" y="80" text-anchor="middle">4/0 · $95</text><rect class="d-panel" x="180" y="10" width="140" height="90" stroke-width="2"/><text x="250" y="40" text-anchor="middle">Shop B</text><text class="s" x="250" y="62" text-anchor="middle">500 flyers, 170 gsm</text><text class="s" x="250" y="80" text-anchor="middle">4/4 · $140</text><text class="s" x="170" y="122" text-anchor="middle">Two quotes</text></svg>', alt:"Two quotes. Shop A: 500 flyers, 115 gsm, 4/0, 95 dollars. Shop B: 500 flyers, 170 gsm, 4/4, 140 dollars.", q:"Ines compares these two quotes. What should she do before choosing?", options:[
@@ -1188,7 +1188,7 @@ ICA.addUnit({
       "**[[greenwashing|Greenwashing]]** means making something look better for the environment than it is, with vague words, irrelevant symbols or claims that can’t be backed up. It misleads people, and in more and more places it breaks the law.",
       {list:[
         "In the US, the Federal Trade Commission’s **Green Guides** say broad claims such as “green” or “eco-friendly” should be avoided, because they are hard or impossible to prove. Claims should be specific, such as “made from 30% recycled material”.",
-        "In the European Union, Directive (EU) 2024/825 has applied since 27 September 2026. It targets generic claims such as “eco-friendly” that aren’t backed by recognized proof. It also bans sustainability labels that aren’t based on a certification scheme or set by public authorities.",
+        "In the European Union, Directive (EU) 2024/825 has applied since September 27, 2026. It targets generic claims such as “eco-friendly” that aren’t backed by recognized proof. It also bans sustainability labels that aren’t based on a certification scheme or set by public authorities.",
         "The same EU directive bans claims that a product has a neutral, reduced or positive effect on the climate because of carbon offsets. Elsewhere, regulators look closely at such claims, because offsets vary a lot in quality."
       ]},
       {table:[["Vague or risky","Specific and honest (if true)"],["“Eco-friendly flyer”","“Printed on 100% recycled paper”"],["A leaf symbol with no meaning","The FSC or PEFC label, printed by a certified printer with its license code"],["“Zero impact”","“Please pass this on or recycle it”"],["“Climate neutral printing”","Leave it out, or explain exactly what was measured and done"]]},
@@ -1225,8 +1225,8 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u11-l9-x1", after:1, type:"mcq", q:"A theater group plans 2,000 programs for a show with about 600 seats over three nights. What is the most sustainable change?", options:[
-      {t:"Count the real audience and print close to that number", ok:true, why:"About 1,800 seats at most, and not every seat sells: printing near real demand avoids boxes of waste."},
+    {id:"d1u11-l9-x1", after:1, type:"mcq", q:"A theater group plans 2,000 programs for a show in a 600-seat hall that runs for three nights. What is the most sustainable change?", options:[
+      {t:"Count the real audience and print close to that number", ok:true, why:"There are 1,800 seats at most, and not every seat sells. Printing near real demand avoids boxes of waste."},
       {t:"Keep the order at 2,000 copies, but switch to recycled paper", why:"Recycled paper helps, but hundreds of unused programs are still waste."},
       {t:"Add “eco-friendly” to the back cover", why:"A vague claim changes nothing and may mislead."},
       {t:"Print 3,000 because the price per copy falls", why:"A lower price per copy doesn’t make unused copies useful."}
@@ -1238,7 +1238,7 @@ ICA.addUnit({
     {id:"d1u11-l9-x3", after:4, type:"match", q:"Match each label to what it means.", pairs:[
       ["FSC 100%","All fiber comes from FSC-certified forests","The fiber is entirely from certified forests."],
       ["FSC Mix","Certified fiber mixed with recycled or controlled material","A mix of certified fiber with recycled or controlled material."],
-      ["FSC Recycled","All fiber is recycled","Made from 100% recycled fiber."],
+      ["FSC Recycled","All fiber is recycled","It is made from 100% recycled fiber."],
       ["PEFC","An umbrella system that endorses national certification schemes","PEFC endorses national systems that meet its standards."]
     ]},
     {id:"d1u11-l9-x4", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-sage" x="6" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="36" y="54" text-anchor="middle">Forest ✓</text><rect class="d-sage" x="74" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="104" y="54" text-anchor="middle">Mill ✓</text><rect class="d-sage" x="142" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="172" y="54" text-anchor="middle">Seller ✓</text><rect class="d-rose" x="210" y="30" width="60" height="40" rx="6" stroke-width="2"/><text class="s" x="240" y="54" text-anchor="middle">Printer ✗</text><rect class="d-panel" x="278" y="30" width="56" height="40" rx="6" stroke-width="2"/><text class="s" x="306" y="54" text-anchor="middle">Flyer</text><text class="s" x="170" y="100" text-anchor="middle">✓ certified · ✗ not certified</text></svg>', alt:"A chain of five boxes from left to right: forest, certified; mill, certified; seller, certified; printer, not certified; flyer.", q:"Leila buys FSC-certified paper and asks a printer without FSC certification to print her flyers. May she print the FSC logo on them?", options:[
@@ -1250,7 +1250,7 @@ ICA.addUnit({
     {id:"d1u11-l9-x5", after:5, type:"sort", q:"Sort each finish: is it likely to make recycling harder, or not?", buckets:["Can make recycling harder","Usually fine to recycle"], items:[
       {t:"Plastic lamination", b:0, why:"A plastic film is bonded to the paper fibers."},
       {t:"Glitter", b:0, why:"Glitter is usually plastic or metal."},
-      {t:"Plain uncoated paper", b:1, why:"Widely recycled."},
+      {t:"Plain uncoated paper", b:1, why:"It is widely recycled."},
       {t:"Plain coated (silk or gloss) paper", b:1, why:"Its mineral coating is widely accepted, though rules differ by place."},
       {t:"Some metallic foils", b:0, why:"Foil adds metal or plastic to the paper."}
     ]},
@@ -1263,15 +1263,15 @@ ICA.addUnit({
     {id:"d1u11-l9-x7", after:6, type:"spot", q:"Tap the parts of this brochure footer that are greenwashing.", ask:"are greenwashing", parts:[
       {t:"100% sustainable", flag:true, why:"No printed item is 100% sustainable; the claim can’t be proven."},
       " · ",
-      {t:"Printed on 50% recycled paper", flag:false, why:"Specific, and true in this example."},
+      {t:"Printed on 50% recycled paper", flag:false, why:"It is specific, and true in this example."},
       " · ",
-      {t:"Planet-friendly inks", flag:true, why:"Vague: what is friendly about them, and compared with what?"},
+      {t:"Planet-friendly inks", flag:true, why:"It is vague: what is friendly about them, and compared with what?"},
       " · ",
       {t:"Please recycle", flag:false, why:"It is a request, not a claim."},
       " · ",
       {t:"Climate neutral (offset)", flag:true, why:"The EU bans product claims like this when they rest on offsets. This one also says nothing about what was measured or done."}
     ]},
-    {id:"d1u11-l9-x8", after:6, type:"mcq", q:"From 27 September 2026, what does the EU Directive 2024/825 do about sustainability labels?", options:[
+    {id:"d1u11-l9-x8", after:6, type:"mcq", q:"From September 27, 2026, what does the EU Directive 2024/825 do about sustainability labels?", options:[
       {t:"It bans labels not based on a certification scheme or public authority", ok:true, why:"Self-made “eco” labels without a certification scheme behind them are no longer allowed."},
       {t:"It requires every printed item to carry an FSC label", why:"It doesn’t require any particular label."},
       {t:"It bans all paper flyers in the EU", why:"It is about claims and labels, not about paper."},
@@ -1308,11 +1308,11 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Spec: 100 posters (about 90 places plus spares), A4, 4/0, 170 gsm silk. Copy shop, digital press.\nFile setup: trim 210 × 297 mm, 3 mm bleed (document 216 × 303 mm), safe area 5 mm. The dark background runs into the bleed; all words stay inside the safe area and the margins.\nColor and black: the background is a deep navy, not black, so no rich black is needed. Small text is white on navy, at least 12 pt and not thin. If any small text were black, it would be 100K.\nRoute: the copy shop’s A4 poster template, because the background needs bleed and the template has it. Backup: rebuild in Scribus on the library computer and export PDF/X-4.\nProof: a PDF proof, read in passes by me and one committee member; one hard copy taped to a store window to check from 3 m.\nHonest line: “Please take this poster down after 21 August.” No eco claims.", label:"Model print plan"},
+      {ex:"Spec: 100 posters (about 90 places plus spares), A4, 4/0, 170 gsm silk, printed at a copy shop on a digital press.\nFile setup: trim 210 × 297 mm, 3 mm bleed (document 216 × 303 mm), safe area 5 mm. The dark background runs into the bleed; all words stay inside the safe area and the margins.\nColor and black: the background is a deep navy, not black, so no rich black is needed. Small text is white on navy, at least 12 pt and not thin. If any small text were black, it would be 100K.\nRoute: the copy shop’s A4 poster template, because the background needs bleed and the template has it. Backup: rebuild in Scribus on the library computer and export PDF/X-4.\nProof: a PDF proof, read in passes by me and one committee member; one hard copy taped to a store window to check from 3 m.\nHonest line: “Please take this poster down after August 21.” No eco claims.", label:"Model print plan"},
       "Your plan can choose differently, such as A3, white background and the phone route. What matters is that each choice fits the others: a dark background to the edges needs bleed, so it rules out the phone route."
     ]},
     {h:"Test the plan’s colors and sizes", body:[
-      "Printers test colors before a long run. You can do the same on screen in a few minutes: try your plan’s background, your headline and your smallest text before you build the whole poster. If something fails, it is cheap to change now.",
+      "Printers test colors before a long run. You can do the same quickly on screen: try your plan’s background, your headline and your smallest text before you build the whole poster. If something fails, it is cheap to change now.",
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u11-l10-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: test the plan’s colors and sizes",
        prompt:"Try the background color, the headline and the smallest text from your print plan on an A4 page. Check their contrast, write the ratios into your plan, and save.",
@@ -1344,7 +1344,7 @@ ICA.addUnit({
       {t:"Design inside the trim size, with bleed and a safe area", why:"You design within the job’s limits."},
       {t:"Preflight the file and check every fact", why:"Find problems before the printer does."},
       {t:"Make the PDF the printer asks for", why:"You make the right file, in the right version."},
-      {t:"Read the proof in passes and sign off", why:"The last check before printing."}
+      {t:"Read the proof in passes and sign off", why:"It is the last check before printing."}
     ]},
     {id:"d1u11-l10-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 220"><rect class="d-rose" x="84" y="6" width="172" height="208" stroke-width="1"/><rect class="d-panel" x="92" y="14" width="156" height="192" stroke-width="0"/><rect class="d-lup" x="92" y="14" width="156" height="120" stroke-width="0"/><rect class="d-ink" x="92" y="14" width="156" height="192" stroke-width="1.5" stroke-dasharray="6 4"/><rect class="d-sage" x="102" y="24" width="136" height="172" stroke-width="1.5" stroke-dasharray="4 3" fill-opacity="0"/><rect class="d-inkf" x="110" y="146" width="110" height="14"/><rect class="d-softf" x="110" y="168" width="100" height="6"/><rect class="d-inkf" x="96" y="196" width="90" height="7"/></svg>', alt:"A poster with its bleed band, dashed trim line and green safe area. A blue picture fills the top part up to the trim line but not into the bleed. A headline and a line of text are inside the safe area. A dark line of text at the very bottom is outside the safe area, next to the trim.", q:"This poster is about to go to print. Which two problems must be fixed?", options:[
       {t:"Picture not in the bleed; bottom line outside the safe area", ok:true, why:"The picture needs to run into the bleed, and the words must move inside the green line."},
@@ -1379,8 +1379,8 @@ ICA.addUnit({
       {t:"B", ok:true, why:"One large headline and a clear date can be read from steps away."}
     ]},
     {id:"d1u11-l10-x8", after:2, type:"mcq", q:"Which line is best for the bottom of the night market poster?", options:[
-      {t:"“Please take this poster down after 21 August”", ok:true, why:"A useful, honest request that keeps old posters from becoming litter."},
-      {t:"“This poster is 100% eco-friendly”", why:"A vague claim that can’t be proven."},
+      {t:"“Please take this poster down after August 21”", ok:true, why:"It is a useful, honest request that keeps old posters from becoming litter."},
+      {t:"“This poster is 100% eco-friendly”", why:"It is a vague claim that can’t be proven."},
       {t:"“Printer: 100 copies, 170 gsm, 3 mm bleed”", why:"Notes to the printer go in your message, not on the poster."},
       {t:"A small leaf symbol with no words, in the corner of the poster", why:"It suggests an environmental benefit without saying what it is."}
     ]}
@@ -1419,11 +1419,11 @@ ICA.addUnit({
     {h:"Preflight and a real-size test", body:[
       {h:"Your turn 2"},
       "Check your final poster as a printer would, then test it the way people will see it.",
-      {ol:["**Preflight:** go through the checklist from lesson 6 for your poster: size, images, fonts, color, lines and small text, edges, and every fact (is 21 August really a Friday in your plan’s year? If not, note it for the committee).","**Test:** tap **⤓ PNG** and look at the image at real size on a screen, or print it on a home printer, from three steps away. What can you read?","**Fix** anything you found in the lab, and save again."]},
+      {ol:["**Preflight:** go through the checklist from lesson 6 for your poster: size, images, fonts, color, lines and small text, edges, and every fact (is August 21 really a Friday in your plan’s year? If not, note it for the committee).","**Test:** tap **⤓ PNG** and look at the image at real size on a screen, or print it on a home printer, from three steps away. What can you read?","**Fix** anything you found in the lab, and save again."]},
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Preflight: A4; background into the bleed; no photos; lab fonts are open fonts, so embedding is allowed; no small text in black; every word inside the safe area. The date: I checked a calendar for the year of the market. If 21 August isn’t a Friday that year, the committee must fix the day or the date.\nTest: from three steps, I could read the name, the date and the time. The details needed a closer look, as planned.\nFixed: nothing in the file. One question for the committee about the date.", label:"Example preflight"},
+      {ex:"Preflight: the poster is A4, and the background runs into the bleed. There are no photos. The lab fonts are open fonts, so embedding is allowed. There is no small text in black, and every word is inside the safe area. The date: I checked a calendar for the year of the market. If August 21 isn’t a Friday that year, the committee must fix the day or the date.\nTest: from three steps, I could read the name, the date and the time. The details needed a closer look, as planned.\nFixed: nothing in the file. One question for the committee about the date.", label:"Example preflight"},
       "Some findings are yours to fix in the file, such as a word too near the trim. Others belong to the client, such as a wrong date. A printer would send those back as questions, and so should you."
     ]},
     {h:"Compare, and write to the printer", body:[
@@ -1434,7 +1434,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Compare: the start was a white page with seven equal lines and a note to the printer at the bottom. The final poster has one big headline, the date second, and a dark background to the edges.\nWhy it is better for print: the color runs into the bleed, so no white edges after cutting, and every word is safe from the cut.\nNext: rebuild it in the copy shop’s template with 3 mm bleed, ask for a PDF proof, and order 100.", label:"Example comparison"},
-      {ex:"Hello, we would like 100 A4 posters, 4/0, on 170 gsm silk. I will send a PDF made from your A4 poster template, with 3 mm bleed. Please send a PDF proof first; two of us will check it. We need the posters by 14 August. Can you print 100 on silk by then, and what would it cost?", label:"Example message to the printer"},
+      {ex:"Hello, we would like 100 A4 posters, 4/0, on 170 gsm silk. I will send a PDF made from your A4 poster template, with 3 mm bleed. Please send a PDF proof first; two of us will check it. We need the posters by August 14. Can you print 100 on silk by then, and what would it cost?", label:"Example message to the printer"},
       "If your first poster already did some of this well, that is good news: it shows what you knew before. Note what you learned in this unit that you didn’t know then."
     ]},
     {h:"Where to go next", body:[
@@ -1466,7 +1466,7 @@ ICA.addUnit({
       {t:"A word 2 mm from the trim", b:0, why:"Move it inside the safe area."},
       {t:"A line of details at 7 pt", b:0, why:"Raise it to 8 pt or more."},
       {t:"A 0.1 pt line under the headline", b:0, why:"Make it at least 0.25 pt, or remove it."},
-      {t:"21 August isn’t a Friday in the market’s year", b:1, why:"Only the committee knows which is right, the day or the date."},
+      {t:"August 21 isn’t a Friday in the market’s year", b:1, why:"Only the committee knows which is right, the day or the date."},
       {t:"The park’s name is spelled two different ways in their text", b:1, why:"Ask which spelling is correct."}
     ]},
     {id:"d1u11-l11-x5", after:3, type:"match", q:"Match each check to the way you did it in this lesson.", pairs:[
@@ -1476,9 +1476,9 @@ ICA.addUnit({
       ["The date is right","A calendar for the market’s year","Software can’t check facts."]
     ]},
     {id:"d1u11-l11-x6", after:5, type:"mcq", q:"Which message to the copy shop gives them what they need?", options:[
-      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by 14 August.”", ok:true, why:"It gives the full spec: quantity, size, colors, paper, file, proof and deadline."},
+      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by August 14.”", ok:true, why:"It gives the full spec: quantity, size, colors, paper, file, proof and deadline."},
       {t:"“Hello! Please print our night market poster nicely, on good paper, in your usual poster size, as soon as you can. Thank you so much for your help.”", why:"It gives no quantity, size or paper, and no real deadline."},
-      {t:"“A4, 170 gsm silk, PDF attached, by 14 August.”", why:"It is missing the quantity and the proof."},
+      {t:"“A4, 170 gsm silk, PDF attached, by August 14.”", why:"It is missing the quantity and the proof."},
       {t:"“100 posters, file attached. Thanks!”", why:"It is missing the size, the paper and the deadline."}
     ]},
     {id:"d1u11-l11-x7", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 220"><rect class="d-panel" x="100" y="8" width="140" height="196" stroke-width="2"/><rect class="d-softf" x="125" y="40" width="90" height="8"/><rect class="d-softf" x="125" y="56" width="90" height="8"/><rect class="d-softf" x="125" y="72" width="90" height="8"/><rect class="d-softf" x="125" y="88" width="90" height="8"/><rect class="d-softf" x="125" y="104" width="90" height="8"/><rect class="d-softf" x="125" y="120" width="90" height="8"/><rect class="d-rose" x="112" y="176" width="116" height="16" stroke-width="1.5"/><text class="s" x="170" y="188" text-anchor="middle">Note to the printer…</text></svg>', alt:"A starting poster: six equal gray lines in the middle of a white page and, at the bottom, a highlighted small line that begins “Note to the printer”.", q:"Your starting poster had a note to the printer at the bottom. Why is that a problem?", options:[
@@ -1546,7 +1546,7 @@ ICA.addUnit({
      {t:"Tagged for screen readers, for long-term archiving", why:"That describes PDF/UA and PDF/A, not PDF/X."},
      {t:"Fonts left out, so the printer can choose its own", why:"Every PDF/X must embed its fonts."}
    ]},
-   {id:"d1u11-cp09", lesson:"d1u11-l8", level:3, q:"You approved a proof with “Saturday 31 June” on it, and 1,000 flyers were printed. What usually happens?", options:[
+   {id:"d1u11-cp09", lesson:"d1u11-l8", level:3, q:"You approved a proof with “Saturday, June 31” on it, and 1,000 flyers were printed. What usually happens?", options:[
      {t:"You pay for the reprint: the error was in the approved proof", ok:true, why:"After sign-off, mistakes in the approved proof are usually the customer’s."},
      {t:"The printer pays, because printers must check every date and fact", why:"Printers check the file, not the facts in it."},
      {t:"Nobody pays, because June dates are often confused", why:"The flyers are still wrong."},
@@ -1599,12 +1599,12 @@ ICA.addUnit({
      related:["page-format-margins","pdf-for-print","print-resolution-preflight"], sources:[{t:"Wikipedia: PDF/X (trim and bleed boxes)", url:"https://en.wikipedia.org/wiki/PDF/X"}], checked:"2026-12"},
    {id:"print-resolution-preflight", title:"Resolution and preflight", aka:["effective resolution","effective ppi","preflight check","missing fonts","linked images","hairlines"], tags:["print","files"], summary:"How to work out the effective resolution of a placed image, and the checks a print file needs before it goes to the printer.", levels:{
      starter:["**Preflight** is the checklist a print file gets before printing: size and bleed, images, fonts, colors, lines and small text, edges, and every fact.", "Software can check the file; only people can check the words. Read names, dates, numbers and prices on paper, and ask someone else to read them too."],
-     builder:["**Effective resolution** = pixels ÷ printed inches. Scaling a photo up to 200% halves it; cropping lowers it too. Aim for about 300 ppi for close reading and 150 ppi or more for posters seen from a distance.", "Layout apps link to image files; moving or renaming them breaks links. PDFs must embed every font, and the font license must allow it (the SIL Open Font License does). Lines should be at least about 0.25 pt; text below about 6 pt is hard to print."],
+     builder:["**Effective resolution** = pixels ÷ printed inches. Scaling a photo up to 200% halves it; cropping lowers it too. Aim for about 300 ppi for close reading and 150 ppi or more for posters seen from a distance.", "Layout apps link to image files; moving or renaming them breaks links. PDFs must embed every font, and the font license must allow it (the SIL Open Font License does). Lines should be at least about 0.25 pt; text below about 8 pt is hard to read, and thin letters may print broken."],
      pro:["Printers’ preflight software checks file format, color management, fonts, spot colors, page structure, thin lines, black overprint and trapping, and flags transparency and poor fonts, which cause RIP errors (Graphic Design and Print Production Fundamentals, 5.7).", "Scribus has a Preflight Verifier that reports missing glyphs, text overflow, objects off the page, missing images, low image resolution and transparency.", "White text reversed out of dark or rich-black areas needs extra size and weight, because ink spreads into thin white strokes."]},
      related:["image-resolution-size","raster-vs-vector","pdf-for-print","proofs-and-printers"], read:[{book:"gdppf", where:"Chapter 5 “Pre-press”, Section 5.7 “Preflight”"}], sources:[{t:"Graphic Design and Print Production Fundamentals, 5.7 Preflight", url:"https://opentextbc.ca/graphicdesign/chapter/5-7-preflight/"}, {t:"FLOSS Manuals: Scribus, Quality control", url:"https://archive.flossmanuals.net/scribus-2/quality-control.html"}], checked:"2026-12"},
    {id:"pdf-for-print", title:"PDF for print", aka:["print-ready PDF","PDF/X","PDF/X-1a","PDF/X-4","output intent","transparency flattening","Scribus"], tags:["print","files","pdf"], summary:"What a print-ready PDF contains, how PDF/X-1a and PDF/X-4 differ, and three routes to a print file: a shop’s template, a phone, or a layout app such as Scribus.", levels:{
-     starter:["Printers ask for PDF because it keeps the layout, fonts and pictures fixed. A **print-ready PDF** has the trim size as its page, bleed around it, crop marks if wanted, every font embedded and images at full resolution.", "Renaming a picture file to “.pdf” doesn’t make a PDF. Use Print → Save as PDF, or export from a layout app."],
-     builder:["**PDF/X** (ISO 15930) is a family of PDF standards for print. **PDF/X-1a** allows only CMYK and spot colors, with transparency flattened and fonts embedded (based on PDF 1.3 or 1.4). **PDF/X-4** also allows color-managed RGB, live transparency and layers (based on PDF 1.6). Every PDF/X states its **output intent**, the printing conditions the colors were prepared for. Use the version the printer asks for.", "Three routes: the print shop’s template or online editor; the phone route (image → Print → Save as PDF) for simple white-border jobs, with no bleed and screen colors; or a layout app such as Scribus (needs a computer) for bleed, PDF/X and multi-page work."],
+     starter:["Printers ask for PDF because it keeps the layout, fonts and pictures fixed. A **print-ready PDF** has the trim size as its page, bleed around it, crop marks if wanted, every font embedded and images at full resolution.", "Renaming a picture file to “.pdf” doesn’t make a PDF. Use Print, then Save as PDF, or export from a layout app."],
+     builder:["**PDF/X** (ISO 15930) is a family of PDF standards for print. **PDF/X-1a** allows only CMYK and spot colors, with transparency flattened and fonts embedded (based on PDF 1.3 or 1.4). **PDF/X-4** also allows color-managed RGB, live transparency and layers (based on PDF 1.6). Every PDF/X states its **output intent**, the printing conditions the colors were prepared for. Use the version the printer asks for.", "Three routes: the print shop’s template or online editor; the phone route (open the image, choose Print, then Save as PDF) for simple white-border jobs, with no bleed and screen colors; or a layout app such as Scribus (needs a computer) for bleed, PDF/X and multi-page work."],
      pro:["PDF/X forbids active content such as forms and video, and comments on the printed area. PDF/X-3 is between X-1a and X-4 (color-managed RGB allowed, transparency flattened); PDF/X-6 is based on PDF 2.0.", "In Scribus, set the bleed in the document settings, turn on color management for PDF/X, run the Preflight Verifier, then File > Export > Save as PDF, choose the PDF/X version under Compatibility, set crop marks and bleed on the Pre-Press tab, and fill in the info text PDF/X requires. Menu names change between versions.", "PDF/A (archiving) and PDF/UA (accessibility) are different standards with different goals."]},
      related:["pdf-export","bleed-trim-safe","print-resolution-preflight","proofs-and-printers"], read:[{book:"gdppf", where:"Chapter 6 “Imaging”, Section 6.6 “Page Description Languages”"}], sources:[{t:"Graphic Design and Print Production Fundamentals, 6.6 Page Description Languages", url:"https://opentextbc.ca/graphicdesign/chapter/6-6-page-description-languages-pdl/"}, {t:"Wikipedia: PDF/X", url:"https://en.wikipedia.org/wiki/PDF/X"}, {t:"FLOSS Manuals: Scribus, The final output", url:"https://archive.flossmanuals.net/scribus-2/the-final-output.html"}], checked:"2026-12"},
    {id:"proofs-and-printers", title:"Proofs and working with a printer", aka:["soft proof","hard proof","contract proof","press check","sign-off","print specification","quote","4/4","4/0"], tags:["print","process"], summary:"The kinds of proof, how to read one and mark corrections, what approval means, and how to write a print specification.", levels:{
@@ -1615,7 +1615,7 @@ ICA.addUnit({
    {id:"sustainable-print", title:"Sustainable print choices", aka:["print less","print on demand","recycled paper","FSC","PEFC","chain of custody","greenwashing","Green Guides"], tags:["print","ethics","sustainability"], summary:"Lower-impact print choices (quantity, size, design, paper and finishes) and how to make honest environmental claims.", levels:{
      starter:["The biggest choice is often the number of copies: unused copies have the same impact as useful ones. Count where they will go, add about 10%, and reprint if needed.", "Say only what is specific and true: “Printed on 100% recycled paper”, not “eco-friendly”.", {key:"Print what will be used, and say exactly what is true."}],
      builder:["Sizes that fit the press sheet (two A5 on A4) waste less paper. White-background designs use less ink and need no bleed. Undated wording (“every first Saturday”) keeps leftovers useful. **Print on demand** means printing in small batches when needed.", "**Recycled content** may be post-consumer or pre-consumer. **FSC** (founded 1993) labels: FSC 100%, FSC Mix, FSC Recycled. **PEFC** (founded 1999, Geneva) endorses national certification systems. The label needs an unbroken **chain of custody**, so it must be applied by a certified company, usually the printer, with that company’s license code."],
-     pro:["Plastic lamination, glitter and some foils can make paper harder to recycle in many local systems; use them only where they do a job.", "The US FTC Green Guides say broad claims such as “green” or “eco-friendly” should be avoided and that claims must be qualified and substantiated. In the EU, Directive (EU) 2024/825 has applied since 27 September 2026: it targets generic environmental claims without recognized proof and bans sustainability labels not based on a certification scheme or set by public authorities. It also bans product claims of a neutral, reduced or positive climate effect based on carbon offsets.", "Both FSC and PEFC have been criticized by environmental groups for weak audits in some regions; certification lowers risk but is not proof of zero impact."]},
+     pro:["Plastic lamination, glitter and some foils can make paper harder to recycle in many local systems; use them only where they do a job.", "The US FTC Green Guides say broad claims such as “green” or “eco-friendly” should be avoided and that claims must be qualified and substantiated. In the EU, Directive (EU) 2024/825 has applied since September 27, 2026: it targets generic environmental claims without recognized proof and bans sustainability labels not based on a certification scheme or set by public authorities. It also bans product claims of a neutral, reduced or positive climate effect based on carbon offsets.", "Both FSC and PEFC have been criticized by environmental groups for weak audits in some regions; certification lowers risk but is not proof of zero impact."]},
      related:["paper-sizes-weights","print-flyers-posters","design-ethics-accessibility"], sources:[{t:"US FTC: Environmental Claims, Summary of the Green Guides", url:"https://ftc.gov/business-guidance/resources/environmental-claims-summary-green-guides"}, {t:"European Commission: Directive (EU) 2024/825", url:"https://transition-pathways.europa.eu/legislation/directive-eu-2024825-empowering-consumer-green-transition"}, {t:"FSC US: What do the FSC labels mean?", url:"https://us.fsc.org/what-is-fsc/what-do-the-fsc-labels-mean"}], checked:"2026-12"},
    {id:"print-ready-poster", title:"A print-ready poster plan", aka:["print plan","print checklist","production checklist"], tags:["print","practice"], summary:"A one-page plan that takes a poster from idea to printed copies: spec, file setup, color and black, route to PDF, proof and honest choices.", levels:{
      starter:["Before designing a print job, write a short plan: quantity, size, colors, paper, bleed, the route to a PDF, the proof, and any honest line for the bottom of the page.", "Then design inside that plan, preflight the file, and read the proof in passes."],
@@ -1692,8 +1692,8 @@ ICA.addUnit({
    ]},
    {id:"d1u11-q02", lesson:"d1u11-l1", level:2, q:"A museum needs 8,000 identical brochures with even, high-quality color. Which method usually fits best?", options:[
      {t:"Offset printing", ok:true, why:"Setup is paid once, then each of the 8,000 copies is cheap and even."},
-     {t:"A copy shop’s digital press", why:"Possible, but for 8,000 copies offset is usually cheaper per copy."},
-     {t:"An office printer, a few hundred copies at a time over several weeks", why:"Far too slow, and the quality would vary."},
+     {t:"A copy shop’s digital press", why:"This is possible, but for 8,000 copies offset is usually cheaper per copy."},
+     {t:"An office printer, a few hundred copies at a time over several weeks", why:"This is far too slow, and the quality would vary."},
      {t:"A large-format inkjet printer", why:"Those are for big single prints such as banners."}
    ]},
    {id:"d1u11-q03", lesson:"d1u11-l1", level:3, q:"Priya’s poster for a yoga class will hang at a bus stop. People see it from about three meters, while waiting or walking past. What should be biggest?", options:[
@@ -1734,7 +1734,7 @@ ICA.addUnit({
    ]},
    {id:"d1u11-q09", lesson:"d1u11-l2", level:2, q:"In a 16-page saddle-stitched booklet, which page is printed next to page 5?", options:[
      {t:"Page 12", ok:true, why:"Pages on one side of a sheet add up to 17: 5 + 12."},
-     {t:"Page 6", why:"5 and 6 are on different sheets, or back to back."},
+     {t:"Page 6", why:"Pages 5 and 6 are back to back on the same sheet, not side by side."},
      {t:"Page 11", why:"5 + 11 is 16, not 17."},
      {t:"Page 4", why:"4 and 5 face each other when reading, but they are on different sheets here."}
    ]},
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      {t:"Use it as it is; logos are small", why:"Even a small logo on A2 needs far more pixels."}
    ]},
    {id:"d1u11-q37", lesson:"d1u11-l6", level:1, q:"What is preflight?", options:[
-     {t:"Checking a print file for problems before printing", ok:true, why:"Size, images, fonts, colors, lines, edges and facts."},
+     {t:"Checking a print file for problems before printing", ok:true, why:"It covers size, images, fonts, colors, lines, edges and facts."},
      {t:"Printing the first copy of a job and throwing it away", why:"That is not preflight."},
      {t:"Choosing paper samples", why:"Paper choice is part of the spec."},
      {t:"Sending the file to the printer by plane", why:"The word comes from pilots’ checklists."}
@@ -1925,7 +1925,7 @@ ICA.addUnit({
      {t:"Make all the text bigger, so any errors are easier to see on screen", why:"Errors are found by careful reading, not size."}
    ]},
    {id:"d1u11-q41", lesson:"d1u11-l7", level:1, q:"What is PDF/X?", options:[
-     {t:"A family of PDF standards for files sent to print", ok:true, why:"ISO 15930, with rules such as embedded fonts and an output intent."},
+     {t:"A family of PDF standards for files sent to print", ok:true, why:"It is ISO 15930, with rules such as embedded fonts and an output intent."},
      {t:"A PDF that can only be opened on the computer that made it", why:"PDF/X files open anywhere."},
      {t:"An extra-large PDF for posters", why:"The X isn’t about size."},
      {t:"A PDF with its fonts removed to save space", why:"PDF/X requires embedded fonts."}
@@ -1979,7 +1979,7 @@ ICA.addUnit({
      {t:"A list of every font she used, with their version numbers", why:"Fonts are embedded in the PDF; the spec is about the order."}
    ]},
    {id:"d1u11-q50", lesson:"d1u11-l8", level:2, q:"What does “1/1” mean in a print spec?", options:[
-     {t:"One ink, usually black, on both sides", ok:true, why:"Front, then back: one ink each."},
+     {t:"One ink, usually black, on both sides", ok:true, why:"The numbers are front, then back: one ink on each side."},
      {t:"One copy of one page", why:"The numbers are inks, not copies."},
      {t:"Full color on the front only", why:"That is 4/0: four inks on the front, none on the back."},
      {t:"One proof, sent by email before printing", why:"Proofs are listed separately."}
@@ -1997,7 +1997,7 @@ ICA.addUnit({
      {t:"The file will lose its bleed", why:"Not usually; the bigger risk is an accidental change."}
    ]},
    {id:"d1u11-q53", lesson:"d1u11-l9", level:1, q:"What is greenwashing?", options:[
-     {t:"Making something seem greener than it really is", ok:true, why:"With vague words, empty symbols or claims that can’t be proven."},
+     {t:"Making something seem greener than it really is", ok:true, why:"It uses vague words, empty symbols or claims that can’t be proven."},
      {t:"Washing the printing plates with a green cleaner after each job", why:"That is not what the word means."},
      {t:"Printing with green ink", why:"Ink color is not greenwashing."},
      {t:"Recycling paper twice", why:"That is recycling."}
@@ -2040,7 +2040,7 @@ ICA.addUnit({
    ]},
    {id:"d1u11-q60", lesson:"d1u11-l10", level:3, q:"Your poster has a white border and nothing touches the edges. Which route can work for a copy shop?", options:[
      {t:"The phone route: PNG to PDF, sent as “RGB PDF, no bleed”", ok:true, why:"No bleed is needed, so a simple PDF can be enough."},
-     {t:"Only a PDF/X-1a made in a layout app, with crop marks and bleed", why:"Possible, but not necessary for this simple job."},
+     {t:"Only a PDF/X-1a made in a layout app, with crop marks and bleed", why:"This is possible, but not necessary for this simple job."},
      {t:"Only a press check", why:"A press check is a kind of proof, not a route to a file."},
      {t:"Renaming the PNG to .pdf", why:"Renaming doesn’t make a PDF."}
    ]},
@@ -2074,7 +2074,7 @@ ICA.addUnit({
      {t:"Nothing; the lab has no bleed", why:"Bleed and trim shows the bleed band around the page."},
      {t:"Every shape on the page, stretched to the edge", why:"Shapes stay where you put them."}
    ]},
-   {id:"d1u11-q66", lesson:"d1u11-l11", level:3, q:"While preflighting, you find that 21 August is a Thursday in the market’s year, but the poster says Friday. What should you do?", options:[
+   {id:"d1u11-q66", lesson:"d1u11-l11", level:3, q:"While preflighting, you find that August 21 is a Thursday in the market’s year, but the poster says Friday. What should you do?", options:[
      {t:"Ask the committee which is right, the day or the date", ok:true, why:"Facts belong to the client. Ask before anything is printed."},
      {t:"Change it to Thursday yourself", why:"Maybe the date is wrong, not the day. Only the committee knows."},
      {t:"Leave it; readers will work it out", why:"A wrong date on 100 posters is the most expensive kind of mistake."},
@@ -2086,14 +2086,14 @@ ICA.addUnit({
      {t:"Look at the final version only, and remember the first", why:"Memory misses small changes."},
      {t:"Export both as PNGs and print them on the same sheet", why:"It can work, but the wipe in the lab is quicker and more exact."}
    ]},
-   {id:"d1u11-q68", lesson:"d1u11-l11", level:2, q:"Which part of the message to the printer is missing here? “100 A4 posters on 170 gsm silk. PDF with 3 mm bleed attached. We need them by 14 August.”", options:[
+   {id:"d1u11-q68", lesson:"d1u11-l11", level:2, q:"Which part of the message to the printer is missing here? “100 A4 posters on 170 gsm silk. PDF with 3 mm bleed attached. We need them by August 14.”", options:[
      {t:"The proof you want", ok:true, why:"Ask for a proof, such as a PDF proof, before the run is printed."},
      {t:"The quantity", why:"It says 100."},
      {t:"The paper", why:"It says 170 gsm silk."},
-     {t:"The deadline", why:"It says 14 August."}
+     {t:"The deadline", why:"It says August 14."}
    ]},
    {id:"d1u11-q69", lesson:"d1u11-l11", level:1, q:"In this unit’s final poster, why does every word stay inside the green safe line?", options:[
-     {t:"The cut can move a little, and words near the edge may be cut", ok:true, why:"The safe area keeps words away from where the knife may land."},
+     {t:"The cut can move a little, and words near the edge may be cut", ok:true, why:"The safe area keeps words away from where the blade may cut."},
      {t:"The green line is the edge of the paper", why:"That is the dashed trim line."},
      {t:"Printers can’t print near the edge at all", why:"With bleed, color can go right to the edge."},
      {t:"It makes the poster use less ink", why:"The safe area is about the cut, not ink."}

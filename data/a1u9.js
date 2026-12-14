@@ -1168,7 +1168,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 1: stronger checks", body:[
       {h:"Your turn 1"},
-      "Rewrite each weak check as a strong one. The topic is in brackets.",
+      "Rewrite each weak check as a strong one. The topic is in parentheses.",
       {ol:["“Is that clear?” (how to book a meeting room in the calendar app)","“Any questions?” (the new break schedule at work)","“Do you understand?” (how to use the washing machines, from lesson 4)","“Makes sense?” (why the bus leaves from a different stop this week)","“OK, you got it?” (how to save a file to the shared folder)"]},
       "Models are at the start of the next part."
     ]},

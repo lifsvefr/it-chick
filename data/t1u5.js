@@ -163,12 +163,12 @@ ICA.addUnit({
     ]},
     {h:"A cookie: a note the site leaves in your browser", body:[
       "Unit 4’s lesson “Cookies, the cache and private windows” introduced the [[cookie]]: a small piece of text that a website asks your [[web-browser|browser]] to store and send back later. It works like a coat-check ticket. The site gives you a ticket, and next time it sees the ticket, it knows you are the same visitor.",
-      "You can make a cookie yourself, with a short script of two lines. The **Web Lab** in this app runs real web pages, even on a phone. Its **Blank page** is a scratch page. It has a tab for each part of a page, **HTML**, **CSS** and **JavaScript**, and a **Preview** of the page. Under the Preview, the **Console** shows the messages that a script writes.",
+      "You can make a cookie yourself, with a short script of two lines. The **Web Lab** in this app runs real web pages. Its **Blank page** is a scratch page. It has a tab for each part of a page, **HTML**, **CSS** and **JavaScript**, and a **Preview** of the page. Under the Preview, the **Console** shows the messages that a script writes.",
       {code:'document.cookie = "visits=1";\nconsole.log("Cookies: " + document.cookie);', lang:"js", label:"Type these two lines in the JavaScript tab"},
       "Here is what each line does.",
       {ol:[
         "`document.cookie = \"visits=1\";` asks the browser to store a cookie called `visits` with the value `1`, for this website. The semicolon `;` ends the instruction, like a period ends a sentence.",
-        "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. Inside the brackets, `+` joins the words `Cookies: ` and all the cookies this site can read."
+        "`console.log(...)` writes a line to the **Console**, a place where scripts can show messages. Inside the parentheses, `+` joins the words `Cookies: ` and all the cookies this site can read."
       ]},
       "In a normal web page, a script goes between two **tags**, `<script>` and `<\/script>`. Tags are labels in angle brackets that tell the browser what each part of a page is: these two say where JavaScript starts and ends. The Blank page’s **JavaScript** tab adds them for you.",
       {h:"Your turn 1"},
@@ -250,7 +250,7 @@ ICA.addUnit({
     {id:"t1u5-l1-x5", after:4, type:"order", q:"Put the steps of behavioral ad targeting in order, from the first visit to the ad.", items:[
       {t:"Ana reads an article about hiking on a news site", why:"Everything starts with a visit to a site that carries an ad company’s code."},
       {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The tracker on the page sees the visit and what it was about."},
-      {t:"She later looks at walking boots in an online store that uses the same ad company", why:"The same company sees the same ID on another site."},
+      {t:"She later looks at hiking boots in an online store that uses the same ad company", why:"The same company sees the same ID on another site."},
       {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"Visits are linked and a guess is made."},
       {t:"A boot ad appears when she visits a third, unrelated site", why:"The profile is used to choose the ad: this is behavioral targeting."}
     ]},
@@ -293,7 +293,7 @@ ICA.addUnit({
         ["Chrome (Google)","**Allowed** in normal windows, and blocked in private (Incognito) windows. You can block them in **Settings**."],
         ["Edge (Microsoft)","**Partly blocked**. The default, **Balanced**, blocks some known trackers. **Strict** blocks more."]
       ]},
-      "Chrome is the most used browser in the world, so third-party cookies still work for a large share of people. If you use Chrome, the setting below is worth a minute.",
+      "Chrome is the most used browser in the world, so third-party cookies still work for a large share of people. If you use Chrome, consider changing the setting below.",
       {warn:"Blocking third-party cookies helps, but it doesn’t make you invisible. Fingerprinting, pixels and signing in still work (Lesson 2). Think of it as closing one door, not locking the house."},
       {h:"Your turn 1"},
       "Find your browser’s setting, and write down what it says now.",
@@ -320,7 +320,7 @@ ICA.addUnit({
       {ol:[
         "Tap the link. A panel opens with your current choices.",
         "Turn off every group except the necessary one, or tap **Reject all**.",
-        "Tap **Save** or **Confirm choices**, then use the site for a minute."
+        "Tap **Save** or **Confirm choices**, then use the site as usual."
       ]},
       "**Expected:** the site still works: you can read, search and use your cart. If a site has no such link, try another; most large sites in Europe and the UK have one."
     ]},
@@ -357,7 +357,7 @@ ICA.addUnit({
     {id:"t1u5-l1-x3", after:0, type:"mcq", q:"As of late 2026, which statement about third-party cookies is accurate?", options:[
       {t:"Safari blocks them by default, but Chrome still allows them.", ok:true, why:"Right. Safari blocks them by default. Chrome allows them in normal windows, blocks them in Incognito, and has a setting to block them everywhere."},
       {t:"All major browsers removed third-party cookies in 2024.", why:"Chrome still allows them in normal windows by default."},
-      {t:"Chrome blocks them by default, but Safari still allows them.", why:"It’s the other way round: Safari blocks them; Chrome allows them unless you change the setting or use Incognito."},
+      {t:"Chrome blocks them by default, but Safari still allows them.", why:"It’s the other way around: Safari blocks them; Chrome allows them unless you change the setting or use Incognito."},
       {t:"Third-party cookies have never been used for tracking.", why:"Linking your visits across sites for advertising is their best-known use. That is exactly why browsers limit them."}
     ]},
     {id:"t1u5-l7-x1", after:1, type:"mcq", q:"A cookie banner on a news site has a big blue **Accept all** button and a small gray **Manage** link. Kenji wants to read the article without advertising cookies. What should he do?", options:[
@@ -405,7 +405,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Start with the accounts that know the most", body:[
-      {lead:"A handful of big accounts hold most of your data. Each one has a guided privacy review. Twenty minutes in them does more than hours of worrying."},
+      {lead:"A handful of big accounts hold most of your data. Each one has a guided privacy review. A short visit to each does more than hours of worrying."},
       "Think of these reviews like a home safety check. Walk through each room once, decide what should be locked, and then look again only now and then. Most large providers offer a [[two-step-privacy-checkup|privacy checkup]]: a step-by-step tour of the settings that matter most.",
       {table:[
         ["Account","Where to find the review","What it helps you check"],
@@ -444,7 +444,7 @@ ICA.addUnit({
     {h:"Ads chosen from your profile", body:[
       "Lesson 2 showed how tracking builds a profile that chooses your ads. **Ad personalization** is the setting that lets a company use that profile. You can usually turn it off. Two things to expect:",
       {list:[
-        "You see **about the same number of ads**. They just aren’t chosen from your profile any more.",
+        "You see **about the same number of ads**. They just aren’t chosen from your profile anymore.",
         "It changes how that company chooses ads. It doesn’t stop other companies’ trackers."
       ]},
       "Phones add one more thing. An [[advertising-id|advertising ID]] is a code that your phone gives to every app. Different apps can read the same ID, so an ad company can link what you do in a game with what you do in a shopping app. You can delete it on Android, and refuse it on iPhone.",
@@ -520,11 +520,11 @@ ICA.addUnit({
       {t:"Facebook posts: Friends", b:0, why:"Only friends see what he posts."},
       {t:"Birth date on his public profile: Everyone", b:1, why:"A full birth date helps strangers guess security answers and pretend to be him."}
     ]},
-    {id:"t1u5-l2-x6", after:4, type:"mcq", q:"Fatima has 20 minutes this evening for her privacy. Which job should she do first, and why?", options:[
+    {id:"t1u5-l2-x6", after:4, type:"mcq", q:"Fatima has a little time this evening for her privacy. Which job should she do first, and why?", options:[
       {t:"The privacy checkup on her main email account, because it holds the most and can reset her other accounts", ok:true, why:"Right. The main account connects to her phone, searches, maps and photos, and it can reset other passwords. That makes it the biggest single gain."},
       {t:"Turning off ad personalization, because ads are the most visible part of tracking", why:"Useful, but it changes how ads are chosen, not what is collected. It comes after the main account."},
       {t:"Deleting every app she hasn’t opened this week", why:"That may remove apps she needs, and it doesn’t touch the account that holds the most data."},
-      {t:"Reading the privacy policy of every app she uses", why:"That would take far more than 20 minutes. The guided checkup in her main account does more in less time."}
+      {t:"Reading the privacy policy of every app she uses", why:"That would take far longer than she has. The guided checkup in her main account does more in less time."}
     ]}
    ],
    apply:{intro:"Repeat the most useful steps for your second account and your computer.", tasks:[
@@ -553,7 +553,7 @@ ICA.addUnit({
       {lead:"A record of where your phone has been shows where you live, work, worship, get medical care and sleep."},
       "Your device’s [[location-services|location services]] work out where you are from GPS satellites, nearby Wi-Fi networks and cell towers. Then they share that position with the apps you allow. For each app you choose:",
       {list:[
-        "**When.** **While using the app** shares your location only when the app is open on screen. **Always** shares it in the background too. **Never** shares nothing. Use “always” only for apps that really need it in the background, such as a family-safety app that shows relatives where you are. A navigation app needs only **while using**, because it is open on screen while it gives you directions.",
+        "**When.** **While using the app** shares your location only when the app is open on screen. **Always** shares it in the background too. **Never** doesn’t share it at all. Use “always” only for apps that really need it in the background, such as a family-safety app that shows relatives where you are. A navigation app needs only **while using**, because it is open on screen while it gives you directions.",
         "**How exact.** **Precise** location is your exact spot. **Approximate** is a general area of a few kilometers, enough for a weather forecast. iPhone and Android both let you turn precise location off for one app."
       ]},
       {h:"Your turn 1"},
@@ -768,11 +768,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l3-x2", after:1, type:"sort", q:"Under the GDPR, which of these sign-up designs collect valid consent for marketing emails?", buckets:["Valid consent","Not valid consent"], items:[
-      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"A clear action by her, for one specific purpose, with no pressure: valid."},
+      {t:"An unchecked box: “Send me offers by email”, which Priya checks herself", b:0, why:"It is a clear action by her, for one specific purpose, with no pressure, so it is valid."},
       {t:"A box for marketing that is already checked when the page loads", b:1, why:"Pre-checked boxes aren’t a clear action by the person."},
       {t:"“By using this site you agree to marketing emails”", b:1, why:"Simply using a service isn’t a clear, specific choice."},
-      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"Not freely given: there’s a penalty (no account) for saying no to something unrelated."},
-      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"Specific, informed and requiring action: valid."},
+      {t:"An account can only be created if you accept marketing emails, which the service doesn’t need", b:1, why:"It isn’t freely given: there’s a penalty (no account) for saying no to something unrelated."},
+      {t:"Separate unchecked boxes for “newsletter” and “partner offers”, with a link explaining each", b:0, why:"It is specific and informed, and it needs an action from the person, so it is valid."},
       {t:"One box covering marketing, profiling and selling data to partners", b:1, why:"Putting different purposes into one box isn’t specific consent."}
     ]},
     {id:"t1u5-l3-x8", after:1, type:"explain", q:"A website’s sign-up form has one box, already checked, that says “I agree to newsletters, profiling and sharing my data with partners.” Explain why this wouldn’t count as valid consent under the GDPR.", hint:"Valid consent must be freely given, specific, informed and unambiguous.", model:"Under the GDPR, valid consent must be freely given, specific, informed and unambiguous. This box fails in two clear ways. A pre-checked box isn’t unambiguous, because consent needs a clear action from you, not a choice made for you. And one box covering newsletters, profiling and sharing isn’t specific, because separate purposes need separate consent. If you couldn’t sign up without agreeing, it wouldn’t be freely given either.", points:["Names the conditions for valid consent (freely given, specific, informed, unambiguous)", "Says a pre-checked box is not a clear action from you", "Says one box for several purposes is not specific", "Says that making agreement a condition of signing up would mean it isn’t freely given"]},
@@ -812,7 +812,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Privacy policies and data requests ===================== */
   {id:"t1u5-l9", title:"Privacy policies and data requests", minutes:80,
-   hook:{q:"Under Europe’s data-protection law, the GDPR, you can ask a company for a copy of the personal data it holds about you. What can it normally charge for that first copy?", options:["Nothing: it’s free","A small admin fee","A fee based on how much data it holds","You must pay a lawyer to ask for you"], answer:0, reveal:"**Nothing.** The first copy is free, the company normally has one month to reply, and you don’t need a lawyer, special wording or a reason. This lesson shows how to read a privacy policy in five minutes, how to download your data yourself, and how to write a request when there is no download button."},
+   hook:{q:"Under Europe’s data-protection law, the GDPR, you can ask a company for a copy of the personal data it holds about you. What can it normally charge for that first copy?", options:["Nothing: it’s free","A small admin fee","A fee based on how much data it holds","You must pay a lawyer to ask for you"], answer:0, reveal:"**Nothing.** The first copy is free, the company normally has one month to reply, and you don’t need a lawyer, special wording or a reason. This lesson shows how to read a privacy policy quickly, how to download your data yourself, and how to write a request when there is no download button."},
    goals:[
      "Read a privacy policy quickly for the six things that matter",
      "Download a copy of your data from a big account",
@@ -820,7 +820,7 @@ ICA.addUnit({
      "Say how long an organization has to reply, and what to do if it doesn’t"
    ],
    learn:[
-    {h:"Reading a privacy policy in five minutes", body:[
+    {h:"Reading a privacy policy quickly", body:[
       {lead:"Privacy policies are long, but you don’t need to read every word."},
       "A data download can take a few hours or days to arrive.",
       "A [[privacy-policy|privacy policy]] (or privacy notice) is the document where an organization says what personal data it collects and why. Look for the answers to six questions:",
@@ -833,7 +833,7 @@ ICA.addUnit({
         "**How** do I use my rights: download, delete, opt out?"
       ]},
       "Search the page instead of scrolling. On a phone, open the browser menu and choose **Find in page**. On a computer, press [[kbd:Ctrl]] + [[kbd:F]] (Mac: [[kbd:⌘]] + [[kbd:F]]). Search for **sell**, **share**, **partners**, **advertising**, **retain** and **delete**.",
-      {ex:"“We share information with our trusted partners for advertising and analytics.”\n→ Who are the partners? Look for a list or a link.\n“We retain your data for as long as necessary.”\n→ Vague. Look for a table of how long each kind is kept.\n“You can download or delete your data at Settings → Your data.”\n→ Useful: note where.\n“By using this app you consent to all processing described here.”\n→ Under the GDPR, simply using a service isn’t valid consent for things like marketing.", label:"Worked example: decoding four sentences", mono:true},
+      {ex:"“We share information with our trusted partners for advertising and analytics.”\nYour note: Who are the partners? Look for a list or a link.\n“We retain your data for as long as necessary.”\nYour note: This is vague. Look for a table of how long each kind is kept.\n“You can download or delete your data at Settings → Your data.”\nYour note: This is useful. Write down where the setting is.\n“By using this app you consent to all processing described here.”\nYour note: Under the GDPR, simply using a service isn’t valid consent for things like marketing.", label:"Worked example: decoding four sentences", mono:true},
       {h:"Your turn 1"},
       "Open the privacy policy of an app or site you use every day. It is usually linked at the bottom of the website, or in the app’s settings under **Privacy** or **About**. Use **Find in page** for the six search words, and write one line for each of the six questions.",
       "**Expected:** most large services answer at least questions 1, 2, 4 and 6 clearly: a contact, a list of what they collect, who gets it, and a link to download or delete. Question 5 (how long) is the one most often left vague."
@@ -888,7 +888,7 @@ ICA.addUnit({
       " ",
       {t:"“We may sell your information to partners.”", flag:true, why:"Selling data is a key thing to find. Check who the partners are and whether you can opt out."},
       " ",
-      {t:"“We keep your data for as long as we consider useful.”", flag:true, why:"Vague retention. Under the GDPR, data should be kept no longer than necessary, and good policies give periods."},
+      {t:"“We keep your data for as long as we consider useful.”", flag:true, why:"This retention period is vague. Under the GDPR, data should be kept no longer than necessary, and good policies give periods."},
       " ",
       {t:"“Our Data Protection Officer can be reached at privacy@example.com.”", flag:false, why:"A clear contact for rights requests is exactly what you want to find."},
       " ",
@@ -897,7 +897,7 @@ ICA.addUnit({
     {id:"t1u5-l9-x1", after:2, type:"mcq", q:"Hiro wants a copy of his data from a small gym. He doesn’t know which data-protection law applies where he lives. Which opening sentence is the best choice?", options:[
       {t:"“Under the data-protection law that applies to me, please send me a copy of the personal data you hold about me.”", ok:true, why:"Right. It asks clearly for a copy, and it works in any country, because it doesn’t name a law that may not apply."},
       {t:"“Under Article 15 of the GDPR, send me my data.”", why:"The GDPR covers people in the EU. If Hiro lives elsewhere, the gym may reply that the law doesn’t apply. It also doesn’t say what “my data” includes."},
-      {t:"“Could you tell me roughly what kind of information you might have?”", why:"Too vague. He should ask for a copy of the data itself, plus why it’s used, who got it, how long it’s kept and where it came from."},
+      {t:"“Could you tell me roughly what kind of information you might have?”", why:"This is too vague. He should ask for a copy of the data itself, plus why it’s used, who got it, how long it’s kept and where it came from."},
       {t:"“I will pay a fee if you send me my data quickly.”", why:"Using your rights is normally free. Offering money isn’t needed, and it doesn’t make the request clearer."}
     ]},
     {id:"t1u5-l3-x3", after:3, type:"number", q:"Amara sends a GDPR data access request. Within the first month, the company tells her that her request is complex and it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The basic deadline is one month. It can be extended by two further months for complex or numerous requests: 1 + 2 = 3 months in total.", wrongs:[
@@ -944,20 +944,20 @@ ICA.addUnit({
     ]},
     {h:"How long copyright lasts", body:[
       "The Berne Convention sets a minimum of the author’s life plus 50 years for most works. Many countries go further. EU countries, the UK and Japan use **life plus 70 years** for most works, and so does the US for works made since 1978. Older US works follow different rules.",
-      "In countries that count from the author’s death, protection usually runs **to the end of the last year**. The work enters the public domain on **1 January** of the next year. So the method has two steps:",
+      "In countries that count from the author’s death, protection usually runs **to the end of the last year**. The work enters the public domain on **January 1** of the next year. So the method has two steps:",
       {ol:[
         "Add the term to the year the author died.",
-        "Add one more year. The work becomes free on 1 January of that year."
+        "Add one more year. The work becomes free on January 1 of that year."
       ]},
-      {ex:"An author died in 1955. The country uses life plus 70 years.\nStep 1: 1955 + 70 = 2025. The work is protected until the end of 2025.\nStep 2: 2025 + 1 = 2026. It enters the public domain on 1 January 2026.", label:"Worked example: one author, one country", mono:true},
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t1u5l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="40" y="8" width="260" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">The author dies</text><text class="s" x="170" y="50" text-anchor="middle">in 1955</text><path class="d-ink" d="M170 62 L170 88" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-rose" x="40" y="92" width="260" height="88" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Still protected</text><text class="s" x="170" y="138" text-anchor="middle">for 70 more years:</text><text class="s" x="170" y="158" text-anchor="middle">to the end of 2025</text><path class="d-ink" d="M170 180 L170 206" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-sage" x="40" y="210" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="234" text-anchor="middle">Public domain</text><text class="s" x="170" y="256" text-anchor="middle">from 1 January 2026</text></svg>', alt:"A timeline from top to bottom. The author dies in 1955. The work is still protected for 70 more years, to the end of 2025. It is in the public domain from 1 January 2026.", cap:"In a life-plus-70 country, a 1955 death means public domain on 1 January 2026."},
+      {ex:"An author died in 1955. The country uses life plus 70 years.\nStep 1: 1955 + 70 = 2025. The work is protected until the end of 2025.\nStep 2: 2025 + 1 = 2026. It enters the public domain on January 1, 2026.", label:"Worked example: one author, one country", mono:true},
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="t1u5l4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="40" y="8" width="260" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">The author dies</text><text class="s" x="170" y="50" text-anchor="middle">in 1955</text><path class="d-ink" d="M170 62 L170 88" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-rose" x="40" y="92" width="260" height="88" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Still protected</text><text class="s" x="170" y="138" text-anchor="middle">for 70 more years:</text><text class="s" x="170" y="158" text-anchor="middle">to the end of 2025</text><path class="d-ink" d="M170 180 L170 206" stroke-width="2" marker-end="url(#t1u5l4a)"/><rect class="d-sage" x="40" y="210" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="234" text-anchor="middle">Public domain</text><text class="s" x="170" y="256" text-anchor="middle">from January 1, 2026</text></svg>', alt:"A timeline from top to bottom. The author dies in 1955. The work is still protected for 70 more years, to the end of 2025. It is in the public domain from January 1, 2026.", cap:"In a life-plus-70 country, a 1955 death means public domain on January 1, 2026."},
       {h:"Your turn 1"},
       "A poet died in 1950. Her country uses life plus 70 years. In which year did her poems enter the public domain? Work it out with the two steps, on paper or with a calculator.",
       {h:"Your turn 2"},
       "A novelist died in 1980. Work out the public-domain year twice: once for a country that uses life plus 50 years, and once for a country that uses life plus 70 years. The next card has both answers."
     ]},
     {h:"The public domain", body:[
-      "**Check your answers to Your turns 1 and 2.** Your turn 1: 1950 + 70 = 2020, so the poems were protected to the end of 2020 and entered the public domain on **1 January 2021**. Your turn 2: life plus 50 gives 1980 + 50 + 1 = **2031**; life plus 70 gives 1980 + 70 + 1 = **2051**. One book, two dates, depending on the country.",
+      "**Check your answers to Your turns 1 and 2.** Your turn 1: 1950 + 70 = 2020, so the poems were protected to the end of 2020 and entered the public domain on **January 1, 2021**. Your turn 2: life plus 50 gives 1980 + 50 + 1 = **2031**; life plus 70 gives 1980 + 70 + 1 = **2051**. One book, two dates, depending on the country.",
       "Works in the [[public-domain|public domain]] are not protected by copyright, so anyone may use them for any purpose. Works get there in three main ways:",
       {list:[
         "**Copyright has ended**, as in your calculations. Because terms differ, a work can be public domain in one country and not yet in another.",
@@ -992,15 +992,15 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u5-l4-x10", after:2, type:"number", q:"A songwriter died in 1960. Her country protects works for the author’s life plus 70 years. In which year do her songs enter the public domain (on 1 January)?", answer:2031, tol:0, unit:"", why:"1960 + 70 = 2030, so the songs are protected to the end of 2030. They enter the public domain on 1 January of the next year: 2031.", wrongs:[
-      {v:2030, tol:0, why:"2030 is the last year of protection. The work becomes free on 1 January of the year after: 2031."},
+    {id:"t1u5-l4-x10", after:2, type:"number", q:"A songwriter died in 1960. Her country protects works for the author’s life plus 70 years. In which year do her songs enter the public domain (on January 1)?", answer:2031, tol:0, unit:"", why:"1960 + 70 = 2030, so the songs are protected to the end of 2030. They enter the public domain on January 1 of the next year: 2031.", wrongs:[
+      {v:2030, tol:0, why:"2030 is the last year of protection. The work becomes free on January 1 of the year after: 2031."},
       {v:2011, tol:0, why:"That is the answer for a life-plus-50 country. This country uses life plus 70."},
-      {v:2010, tol:0, why:"That uses 50 years instead of 70, and also forgets that the work becomes free on 1 January of the following year."}
+      {v:2010, tol:0, why:"That uses 50 years instead of 70, and also forgets that the work becomes free on January 1 of the following year."}
     ]},
     {id:"t1u5-l4-x4", after:2, type:"sort", q:"Sort each work: free for anyone to reuse, or does it still need permission (or a license or an exception)?", buckets:["Free to reuse (public domain or CC0)","Needs permission, a license or an exception"], items:[
       {t:"A novel whose author died in 1850", b:0, why:"Copyright terms are counted from the author’s death and have long ended for this work in practically every country."},
       {t:"A photo marked CC0 by its photographer", b:0, why:"CC0 gives up the creator’s rights as far as the law allows."},
-      {t:"A song released last year by a band", b:1, why:"It’s under copyright for many decades."},
+      {t:"A song released last year by a band", b:1, why:"It will be under copyright for many decades."},
       {t:"A recipe blog’s photos, with no © symbol shown", b:1, why:"Copyright is automatic; no symbol is needed."},
       {t:"A friend’s photo posted publicly on social media", b:1, why:"Public to view isn’t the same as free to reuse. Ask your friend."},
       {t:"A report written by a US federal government agency, used in the United States", b:0, why:"Works by US federal government employees as part of their jobs aren’t protected by copyright in the US. (Other countries’ governments often keep copyright.)"}
@@ -1251,13 +1251,13 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l5-x5", after:1, type:"spot", q:"Ana tries to cancel a streaming subscription. Tap the parts of this screen that are dark patterns.", ask:"dark patterns", parts:[
       "Cancel your plan? ",
-      {t:"Your price is locked in until 30 June.", flag:false, why:"Plain, useful information about her current price."},
+      {t:"Your price is locked in until June 30.", flag:false, why:"This is plain, useful information about her current price."},
       " ",
       {t:"[ Keep my plan ] (large, bright button)", flag:true, why:"Making the company’s preferred option big and bright, while the other is hard to see, is an unequal-choice pattern."},
       " ",
-      {t:"(small gray link) I don’t care about my favorite shows, cancel anyway", flag:true, why:"Confirmshaming: guilt-laden wording on the option she actually wants."},
+      {t:"(small gray link) I don’t care about my favorite shows, cancel anyway", flag:true, why:"This is confirmshaming: the option she actually wants is worded to make her feel guilty."},
       " ",
-      {t:"You can restart at any time.", flag:false, why:"A fair, true statement that helps her decide."},
+      {t:"You can restart at any time.", flag:false, why:"This is a fair, true statement that helps her decide."},
       " ",
       {t:"To finish canceling, call us Monday–Friday, 9–5.", flag:true, why:"Making canceling harder than signing up online is a classic dark pattern, named in the EU’s Digital Services Act."}
     ]},
@@ -1378,7 +1378,7 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l5-x7", after:4, type:"mcq", q:"Sione’s friend says she’s being mocked in a group chat. What’s the most helpful first response?", options:[
       {t:"Listen, believe her, and ask what would help", ok:true, why:"Support starts with believing her and letting her lead. Offering practical help to save evidence and use the report tools comes next."},
-      {t:"Post in the chat defending her loudly", why:"Well meant, but replying can make things worse and spread the content further. Ask her first."},
+      {t:"Post in the chat defending her loudly", why:"It is well meant, but replying can make things worse and spread the content further. Ask her first."},
       {t:"Tell her to leave the internet for good", why:"That punishes the person being harmed. She can choose to step back, but it shouldn’t be the price of safety."},
       {t:"Forward the messages to everyone so people see what’s happening", why:"Sharing the content spreads the harm further. Evidence should be saved, not passed around."}
     ]}
@@ -1561,8 +1561,8 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Where","Setting"],
-        ["Google Account","myadcenter.google.com: personalized ads on/off; limit sensitive topics"],
-        ["iPhone/iPad","Settings → Privacy & Security → Tracking: Allow Apps to Request to Track off. Apple Advertising → Personalized Ads off"],
+        ["Google Account","myadcenter.google.com: turn personalized ads on or off; limit sensitive topics"],
+        ["iPhone and iPad","Settings → Privacy & Security → Tracking: Allow Apps to Request to Track off. Apple Advertising → Personalized Ads off"],
         ["Android","Settings → Security & privacy → More privacy settings → Ads, or Settings → Google → Ads (varies): Delete advertising ID"],
         ["Windows 11","Settings → Privacy & security → Recommendations & offers (older: General): advertising ID setting off"],
         ["Mac","System Settings → Privacy & Security → Apple Advertising → Personalized Ads off"],
@@ -1597,7 +1597,7 @@ ICA.addUnit({
         "**Meta:** Privacy Checkup in Facebook’s Settings & privacy, and Accounts Center for settings across Facebook and Instagram."
       ]},
       "In each, look at: what activity is saved, who can see your profile and posts, which apps are connected, and ad settings. Start with your main email account.",
-      {key:"Twenty minutes in the right places beats hours of worrying."}
+      {key:"A short visit to the right places beats hours of worrying."}
      ],
      builder:[
       {h:"Google"},
@@ -1640,8 +1640,8 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Device","Location settings"],
-        ["iPhone","Settings → Privacy & Security → Location Services: per app While Using / Never; Precise Location on/off; System Services for system history"],
-        ["Android","Settings → Location → App location permissions: Allow only while using / Don’t allow; Use precise location (names vary)"],
+        ["iPhone","Settings → Privacy & Security → Location Services: for each app, While Using or Never; Precise Location on or off; System Services for system history"],
+        ["Android","Settings → Location → App location permissions: Allow only while using, or Don’t allow; Use precise location (names vary)"],
         ["Windows 11","Settings → Privacy & security → Location"],
         ["Mac","System Settings → Privacy & Security → Location Services"],
         ["ChromeOS","Settings → Privacy and security → Privacy controls → Location access (varies)"]
@@ -1654,7 +1654,7 @@ ICA.addUnit({
      pro:[
       "EXIF GPS tags store latitude, longitude, often altitude and direction. Some large social platforms strip EXIF from public copies, but originals sent by email, cloud links, file transfer or some messengers keep it. Don’t rely on a platform’s behavior; remove location yourself when it matters.",
       "Location can also leak from: Wi-Fi and Bluetooth scanning (used to improve location even when Wi-Fi is “off” on some devices), IP addresses (city-level), mobile networks (the operator always knows which cell tower you use), fitness apps with public route maps, and smart-home devices.",
-      "Phones offer **approximate location** permissions (iOS 14+, Android 12+), which give apps only a general area, not an exact spot. Android can auto-reset permissions for unused apps; iPhone’s App Privacy Report shows actual access frequency.",
+      "Phones offer **approximate location** permissions (iOS 14 or later, Android 12 or later), which give apps only a general area, not an exact spot. Android can auto-reset permissions for unused apps; iPhone’s App Privacy Report shows actual access frequency.",
       {warn:"Unwanted tracking can involve shared accounts (a partner who knows your Apple or Google password), family-sharing features, or item trackers. Apple’s Safety Check, Google’s location-sharing list in Maps, and Android’s and iPhone’s alerts for unknown trackers traveling with you are the starting points. Changing settings can alert the other person; support services can help plan."},
       "For high-risk people, consider a separate account and device for public activity, and turning off location history entirely.",
       "Location data is often collected by software development kits inside apps and sold onward, which is why limiting app access matters more than any single setting."
@@ -1670,7 +1670,7 @@ ICA.addUnit({
       "Every major browser has a private mode: **Incognito** (Chrome), **InPrivate** (Edge), **Private Window** (Firefox, Safari).",
       "Private browsing hides your activity from **other people using the same device**. When you close the window, the browser forgets the history, cookies and site data from that session, and you start signed out.",
       "It does **not** hide your activity from the websites you visit, your employer’s or school’s network, or your internet provider. If you sign in to an account, that account knows it’s you.",
-      {ex:"Chrome/Edge (Windows, ChromeOS): Ctrl + Shift + N\nChrome/Safari (Mac): ⌘ + Shift + N\nFirefox: Ctrl + Shift + P (Mac ⌘ + Shift + P)", label:"Shortcuts", mono:true},
+      {ex:"Chrome or Edge (Windows, ChromeOS): Ctrl + Shift + N\nChrome or Safari (Mac): ⌘ + Shift + N\nFirefox: Ctrl + Shift + P (Mac ⌘ + Shift + P)", label:"Shortcuts", mono:true},
       {key:"Private browsing is about the device, not the internet."},
       "It’s handy on shared computers, but it isn’t a shield against tracking or a substitute for good settings."
      ],
@@ -1719,8 +1719,8 @@ ICA.addUnit({
       "It must give reasons and tell you about your right to complain. You can complain to your national Data Protection Authority, go to court, or have a qualifying non-profit act for you. The European Commission notes the authority should update you within three months.",
       {table:[
         ["Place","Example law"],
-        ["UK","UK GDPR + Data Protection Act 2018 (amended by the Data (Use and Access) Act 2025)"],
-        ["California, US","CCPA: know, delete, correct, opt out of sale/sharing, limit sensitive data, equal treatment"],
+        ["UK","UK GDPR and the Data Protection Act 2018 (amended by the Data (Use and Access) Act 2025)"],
+        ["California, US","CCPA: rights to know, delete, correct, opt out of sale or sharing, limit sensitive data, and equal treatment"],
         ["Brazil","LGPD"],
         ["India","Digital Personal Data Protection Act 2023 (phased in)"],
         ["Canada","PIPEDA plus provincial laws"]
@@ -1740,7 +1740,7 @@ ICA.addUnit({
     sources:[{t:"European Commission: Information for individuals (your rights)", url:"https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en"},{t:"GDPR Chapter III, Rights of the data subject (legislation.gov.uk copy)", url:"https://www.legislation.gov.uk/eur/2016/679/chapter/III/adopted/data.html"},{t:"California Privacy Protection Agency: Rights under the CCPA", url:"https://privacy.ca.gov/california-privacy-rights/rights-under-the-california-consumer-privacy-act/"}], checked:"2026-11"},
 
    {id:"privacy-policies", title:"Reading a privacy policy quickly", aka:["privacy notice","privacy statement","terms"], tags:["privacy","skills"],
-    summary:"Six questions and a handful of search words that let you get the useful parts of a privacy policy in five minutes.",
+    summary:"Six questions and a handful of search words that let you get the useful parts of a privacy policy quickly.",
     levels:{
      starter:[
       "A **privacy policy** (or privacy notice) is where an organization explains what personal data it collects, why, who gets it and how you can use your rights. You don’t need to read every word. Look for answers to six questions:",
@@ -1753,7 +1753,7 @@ ICA.addUnit({
         "How do I download, delete or opt out?"
       ]},
       "Use Find (Ctrl + F, Mac ⌘ + F, or Find in page on a phone) for: **sell**, **share**, **partners**, **advertising**, **retain**, **delete**.",
-      {key:"Five minutes with the right questions tells you most of what matters."},
+      {key:"A short look with the right questions tells you most of what matters."},
       "If a policy is impossible to understand, that tells you something too."
      ],
      builder:[
@@ -1839,7 +1839,7 @@ ICA.addUnit({
       {h:"Fair use (US)"},
       "Courts weigh four factors: purpose and character of the use (including whether commercial or non-profit educational, and whether it’s transformative); nature of the work; amount and substantiality used; and effect on the market. The US Copyright Office says there is no formula and each case is decided on its facts.",
       {h:"Fair dealing (UK and others)"},
-      "Allowed only for listed purposes, such as research and private study, criticism, review and quotation, news reporting, parody, caricature and pastiche, or illustration for teaching, and only if the dealing is fair. Usually requires sufficient acknowledgment.",
+      "It is allowed only for listed purposes, such as research and private study, criticism, review and quotation, news reporting, parody, caricature and pastiche, or illustration for teaching, and only if the dealing is fair. It usually requires sufficient acknowledgment.",
       {h:"How long"},
       "The UK government notes that in most countries copyright lasts at least life plus 50 years for most written, dramatic and artistic works, and at least 25 years for photographs. Many countries go further. Because terms differ, a work can be public domain in one country but not another.",
       {warn:"Common traps: “I credited it”, “it’s under 30 seconds”, “it’s non-profit”, “there was no © symbol”, “I changed it a bit”. None of these alone makes a use lawful."},
@@ -1847,7 +1847,7 @@ ICA.addUnit({
       "When in doubt, ask: many creators are happy to grant permission if you explain the use and offer credit."
      ],
      pro:[
-      "Berne Convention principles: national treatment (foreign works protected as domestic ones), automatic protection without formalities, and independence of protection from the country of origin. Minimum terms: life + 50 years generally; 50 years for anonymous works and cinematographic works; 25 years for photographic works and applied art.",
+      "Berne Convention principles: national treatment (foreign works protected as domestic ones), automatic protection without formalities, and independence of protection from the country of origin. Minimum terms: life plus 50 years generally; 50 years for anonymous works and cinematographic works; 25 years for photographic works and applied art.",
       "Ownership: employers often own works made by employees in the course of employment; commissioned work depends on contract and country. **Moral rights** (to be named and to object to derogatory treatment) exist in many countries and can survive a sale of the copyright.",
       "Related rights protect performances, sound recordings and broadcasts separately from the underlying work. A public-domain composition can still be in a protected recording.",
       "Public domain subtleties: US federal government works have no US copyright, but may be protected abroad; faithful photographs of public-domain 2D artworks are treated differently in different countries; and databases can have their own protection in the EU.",
@@ -1892,7 +1892,7 @@ ICA.addUnit({
      pro:[
       "Version 4.0 (2013) is international: no country “ports” are needed, it covers sui generis database rights, automatically restores your rights if you fix a violation within 30 days of discovering it, and makes title optional in attribution. Older 2.0, 2.5 and 3.0 licenses are still in use on many works; their attribution rules differ slightly.",
       "**ShareAlike compatibility:** CC BY-SA 4.0 adaptations can be licensed under later BY-SA versions and certain approved compatible licenses. Combining BY-SA and BY-NC-SA material in one adaptation is generally not possible, because their conditions conflict.",
-      "**ND nuance:** under 4.0, you may make adaptations for private use, but may not share them. Format shifting (e.g., PDF to print) isn’t an adaptation.",
+      "**ND nuance:** under 4.0, you may make adaptations for private use, but may not share them. Format shifting (for example, PDF to print) isn’t an adaptation.",
       "Licenses apply to **copyright and similar rights**, not to privacy, publicity or trademark rights, so a CC BY photo of an identifiable person doesn’t automatically clear use in an ad.",
       {tip:"When choosing a license for your own work, consider what you want: CC BY maximizes reuse; SA keeps adaptations open; NC and ND restrict reuse and can block inclusion in projects such as Wikipedia, which needs free licenses."},
       "A licensor can offer the same work under several licenses, or sell separate permission for uses a CC license doesn’t cover (for example, commercial use of NC material)."
@@ -1914,7 +1914,7 @@ ICA.addUnit({
       ]},
       {ex:"“Creative Commons 10th Birthday Celebration San Francisco” by Timothy Vollmer is licensed under CC BY 4.0", label:"Ideal (with links on the title and license)"},
       "“Photo: Creative Commons” is wrong: Creative Commons is an organization, not a license, and there’s no title, author or source.",
-      {key:"T-A-S-L. If you changed it, say so."},
+      {key:"Credit with title, author, source and license (TASL). If you changed the work, say so."},
       "If you changed the work, add what you did, such as “cropped” or “adapted”. Put the credit near the work or in a credits list, so readers can find the original."
      ],
      builder:[
@@ -1937,7 +1937,7 @@ ICA.addUnit({
       "If the licensor asks you to remove attribution, 4.0 requires you to do so to the extent reasonably practicable. Attribution must not imply endorsement by the creator.",
       "**Collections** (a slide deck with many images) should credit each item; a credits slide listing TASL per image is acceptable. **Adaptations** of SA material must carry the SA license; adaptations of BY material can use any license for your contribution, but the original’s attribution stays.",
       {tip:"For open textbooks, OpenStax and similar publishers often provide a ready-made attribution statement on the book’s page or in its preface. Use it as written."},
-      "Get the license version right (CC BY 2.0 vs 4.0), since conditions differ; copy it from the work’s page rather than from memory.",
+      "Get the license version right (CC BY 2.0 or 4.0), since conditions differ; copy it from the work’s page rather than from memory.",
       "Under 4.0 you may also satisfy attribution by linking to a page that contains the required information."
      ]
     },
@@ -1963,7 +1963,7 @@ ICA.addUnit({
       {table:[
         ["Device","Where","Highlights"],
         ["Android","Settings → Digital Wellbeing (often “Digital Wellbeing & parental controls”)","Usage overview (screen time, times opened, notifications), App timers that reset at midnight, Bedtime mode (grayscale, silence), Focus mode with schedules and breaks"],
-        ["iPhone/iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (many versions call them App Limits and Downtime; iOS 27 added app schedules and Time Allowances for children’s accounts)"],
+        ["iPhone and iPad","Settings → Screen Time","Reports, limits, schedules, Always Allowed; names vary by version (many versions call them App Limits and Downtime; iOS 27 added app schedules and Time Allowances for children’s accounts)"],
         ["Mac","System Settings → Screen Time","App & Website Activity, limits, schedules"],
         ["Windows 11","Settings → System → Focus; Notifications","Focus timer that silences notifications; Family Safety at account.microsoft.com/family"],
         ["ChromeOS","Select the time → Focus","Timer plus Do Not Disturb; Family Link for child accounts"]
@@ -2030,9 +2030,9 @@ ICA.addUnit({
       {ol:[
         "If you’re in danger, contact your local emergency number.",
         "Don’t reply, retaliate or forward the messages.",
-        "Document: screenshots showing content, account name and date; links.",
+        "Save evidence: take screenshots that show the content, the account name and the date, and copy the links.",
         "Block, mute or restrict, after saving evidence.",
-        "Report to the platform; to police if there are threats or stalking.",
+        "Report it to the platform, and to the police if there are threats or stalking.",
         "Get support from people you trust."
       ]},
       {key:"Safety, evidence, block, report, support."},
@@ -2117,7 +2117,7 @@ ICA.addUnit({
      {t:"The record of which pages you visited on a shopping site", ok:true, why:"It was collected as a side effect of browsing, not shared deliberately."},
      {t:"A review you wrote of a restaurant", why:"You chose to publish it, so it’s part of your active footprint."},
      {t:"Your profile photo on a social network", why:"You uploaded it on purpose: active footprint."},
-     {t:"A comment you posted on a video", why:"A deliberate post is active footprint."}
+     {t:"A comment you posted on a video", why:"A deliberate post is part of your active footprint."}
    ]},
    {id:"t1u5-q02", lesson:"t1u5-l6", level:1, q:"What makes a cookie “third-party”?", options:[
      {t:"It’s set by a company other than the site you’re visiting", ok:true, why:"Its code is embedded in the page, but it isn’t the site in the address bar. That’s why one company can recognize you across many sites."},
@@ -2145,9 +2145,9 @@ ICA.addUnit({
    ]},
    {id:"t1u5-q06", lesson:"t1u5-l6", level:2, q:"Which example is contextual rather than behavioral advertising?", options:[
      {t:"An ad for hiking boots on an article about mountain trails", ok:true, why:"The ad matches the page content, not a profile of the reader."},
-     {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"That uses your history: behavioral."},
-     {t:"An ad based on a guess that you’re a new parent", why:"An inference from your profile: behavioral."},
-     {t:"An ad shown because you visited a store yesterday", why:"Based on your past behavior: behavioral."}
+     {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"That uses your history, so it is behavioral."},
+     {t:"An ad based on a guess that you’re a new parent", why:"It is based on an inference from your profile, so it is behavioral."},
+     {t:"An ad shown because you visited a store yesterday", why:"It is based on your past behavior, so it is behavioral."}
    ]},
    {id:"t1u5-q07", lesson:"t1u5-l1", level:3, q:"Amara never told a website she was pregnant, but she starts seeing baby-product ads after browsing vitamins and loose clothing. What does this show?", options:[
      {t:"Companies can infer sensitive facts she never shared", ok:true, why:"They work them out from patterns of behavior. Inferred data is calculated from observed data; it can be sensitive and sometimes wrong."},
@@ -2297,7 +2297,7 @@ ICA.addUnit({
      {t:"New copies must use the same license", why:"That’s SA (ShareAlike)."}
    ]},
    {id:"t1u5-q31", lesson:"t1u5-l10", level:1, q:"What does TASL stand for in attribution?", options:[
-     {t:"Title, Author, Source, License", ok:true, why:"Creative Commons’ recommended parts of an attribution."},
+     {t:"Title, Author, Source, License", ok:true, why:"These are the four parts of an attribution that Creative Commons recommends."},
      {t:"Text, Audio, Software, Link", why:"These aren’t the parts of an attribution."},
      {t:"Title, Address, Signature, Logo", why:"An attribution doesn’t need an address, signature or logo."},
      {t:"Time, Author, Size, Location", why:"Size and time aren’t attribution elements."}
@@ -2306,7 +2306,7 @@ ICA.addUnit({
      {t:"“Harbor at dawn” by Mei Lin is licensed under CC BY 4.0 (title linked to the photo’s page, license linked)", ok:true, why:"It includes title, author, source link and license with version."},
      {t:"Photo: Creative Commons", why:"Creative Commons is an organization, not a license, and nothing else is given."},
      {t:"Image from Google", why:"A search engine isn’t the source, and author and license are missing."},
-     {t:"Photo by Mei Lin", why:"Author only; no source or license."}
+     {t:"Photo by Mei Lin", why:"It gives only the author: there is no title, source or license."}
    ]},
    {id:"t1u5-q33", lesson:"t1u5-l10", level:3, q:"A charity wants to use a CC BY-NC photo on posters for its paid-ticket fundraising dinner. What is the safest plan?", options:[
      {t:"Ask the photographer for permission, or choose a CC BY or CC0 photo", ok:true, why:"Selling tickets to raise money may count as commercial, which NC doesn’t allow. Asking, or picking a license without NC, removes the doubt."},
@@ -2317,7 +2317,7 @@ ICA.addUnit({
    {id:"t1u5-q34", lesson:"t1u5-l4", level:2, q:"Which work is in the public domain in practically every country?", options:[
      {t:"A play by an author who died more than 300 years ago", ok:true, why:"Copyright terms based on the author’s life have long expired for such works."},
      {t:"A film released this year", why:"It’s protected for decades."},
-     {t:"A friend’s blog post from last week", why:"Protected automatically."},
+     {t:"A friend’s blog post from last week", why:"It is protected automatically."},
      {t:"A song by a living musician", why:"Protected during the musician’s life and long after."}
    ]},
    {id:"t1u5-q35", lesson:"t1u5-l10", level:2, q:"What does CC0 do?", options:[
@@ -2353,13 +2353,13 @@ ICA.addUnit({
    ]},
    {id:"t1u5-q40", lesson:"t1u5-l5", level:2, q:"On an Android phone, which built-in tool sets a daily limit for one app?", options:[
      {t:"App timers in Digital Wellbeing", ok:true, why:"App timers set a daily limit per app, resetting at midnight."},
-     {t:"Google Play Protect", why:"A security scanner, not a time limit."},
-     {t:"Chrome Incognito", why:"A private browsing mode, unrelated to app limits."},
+     {t:"Google Play Protect", why:"Play Protect is a security scanner, not a time limit."},
+     {t:"Chrome Incognito", why:"Incognito is a private browsing mode. It has nothing to do with app limits."},
      {t:"Advertising ID settings", why:"These affect ad personalization."}
    ]},
    {id:"t1u5-q41", lesson:"t1u5-l5", level:3, q:"Dmitri’s weekly report shows 6 hours a day and he feels ashamed. Which response best fits a healthy, nonjudgmental approach?", options:[
      {t:"See which time he valued, and change one thing about the rest", ok:true, why:"Look at which time he valued and which left him feeling worse, then change one thing about the second. Not all screen time is equal; small targeted changes work better than guilt."},
-     {t:"Delete every app on his phone right away, so that he can’t use any of them", why:"Drastic and likely to remove things he values, such as calls with family."},
+     {t:"Delete every app on his phone right away, so that he can’t use any of them", why:"That is drastic and likely to remove things he values, such as calls with family."},
      {t:"Ignore the report forever", why:"The report is useful information when used without judgment."},
      {t:"Assume he has no self-control", why:"These designs work on everyone; blame doesn’t help."}
    ]},

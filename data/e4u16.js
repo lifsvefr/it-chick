@@ -210,7 +210,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u16l2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 Z"/></marker></defs><rect class="d-gold" x="90" y="10" width="160" height="66" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">NDC submitted</text><text class="s" x="170" y="52" text-anchor="middle">every five years</text><text class="s" x="170" y="67" text-anchor="middle">(2020, 2025, 2030…)</text><rect class="d-soft" x="190" y="130" width="144" height="70" rx="10" stroke-width="2"/><text x="262" y="154" text-anchor="middle">Implement</text><text x="262" y="172" text-anchor="middle">and report</text><text class="s" x="262" y="190" text-anchor="middle">transparency rules</text><rect class="d-rose" x="90" y="254" width="160" height="66" rx="10" stroke-width="2"/><text x="170" y="278" text-anchor="middle">Global stocktake</text><text class="s" x="170" y="296" text-anchor="middle">2023, then 2028…</text><text class="s" x="170" y="311" text-anchor="middle">collective progress</text><rect class="d-sage" x="6" y="130" width="144" height="70" rx="10" stroke-width="2"/><text x="78" y="154" text-anchor="middle">Next NDC</text><text class="s" x="78" y="172" text-anchor="middle">a progression,</text><text class="s" x="78" y="188" text-anchor="middle">highest ambition</text><path class="d-ink" d="M232,78 Q262,98 262,126" fill="none" stroke-width="2" marker-end="url(#e4u16l2a)"/><path class="d-ink" d="M262,204 Q262,234 234,252" fill="none" stroke-width="2" marker-end="url(#e4u16l2a)"/><path class="d-ink" d="M106,252 Q78,234 78,204" fill="none" stroke-width="2" marker-end="url(#e4u16l2a)"/><path class="d-ink" d="M78,126 Q78,98 108,78" fill="none" stroke-width="2" marker-end="url(#e4u16l2a)"/></svg>', alt:"A cycle of four boxes joined by arrows. NDC submitted every five years (2020, 2025, 2030 and so on) leads to implement and report under transparency rules, which leads to the global stocktake (2023, then 2028) of collective progress, which leads to the next NDC, a progression reflecting highest possible ambition, which leads back to a new NDC.", cap:"The Paris cycle. Each party’s NDC should be a progression on the last (Article 4.3), informed by the stocktake (Article 14)."},
       "Under the [[enhanced-transparency-framework|enhanced transparency framework]] (Article 13) parties report emissions and progress under common rules. The first [[global-stocktake|global stocktake]] concluded at COP28 in Dubai (2023). Its decision called on parties to contribute to tripling renewable energy capacity and doubling energy efficiency by 2030. It also called on them to contribute to “transitioning away from fossil fuels in energy systems”. Article 6 allows countries to trade emission reductions ([[article-6-carbon-markets|Article 6 carbon markets]]). Its rules were completed at COP29 in 2024. Japan’s Joint Crediting Mechanism is one example of trading under Article 6.2. It is a bilateral scheme with partner countries in Asia, Africa and Latin America.",
       "Robert Falkner (*International Affairs*, 2016) called this a “new logic”. In his account, it combines universal participation through national pledges with ambition raised by transparency and peer pressure. Skeptics answer that the sum of pledges still falls far short (see below). Others, following William Nordhaus’s “Climate Clubs” (*American Economic Review*, 2015), argue that a small group of ambitious states imposing penalties on outsiders would do better than universal pledges. Such groups are called [[climate-club|climate clubs]] (see also [[club-governance]]).",
-      "Participation shifts. The United States left Paris again with effect from 27 January 2026. Its notice of withdrawal from the UNFCCC itself takes effect, under the Convention’s one-year rule, on 27 February 2027."
+      "Participation shifts. The United States left Paris again with effect from January 27, 2026. Its notice of withdrawal from the UNFCCC itself takes effect, under the Convention’s one-year rule, on February 27, 2027."
     ]},
     {h:"The IPCC: science that governments sign off", body:[
       "The [[ipcc|Intergovernmental Panel on Climate Change]] (IPCC), set up in 1988 by the WMO and UNEP, does no new research. Volunteer authors assess published studies in three working groups (physical science; impacts and adaptation; mitigation). Each report has a Summary for Policymakers that government delegates approve line by line with the authors. So the summary is both scientific and diplomatic. Peter Haas’s idea of an [[epistemic-community|epistemic community]] (Unit 13) fits it well.",
@@ -313,7 +313,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e4u16-l3", title:"Climate justice, finance and the law", minutes:60,
-   hook:{q:"On 23 July 2025 the International Court of Justice gave its advisory opinion on states’ obligations in respect of climate change. How did the judges divide on its main conclusions?", options:["They were unanimous","9 votes to 6","12 votes to 3","There was no vote: the Court declined to answer"], answer:0, reveal:"**Unanimous.** The request came from the UN General Assembly in 2023. Law students from Pacific island countries had begun a campaign for it in 2019, and Vanuatu’s government took it up. The opinion is not binding, but a unanimous statement of the law by the world court carries great weight. This lesson covers who should pay for climate change, how climate finance and loss and damage evolved, and what the Court actually said."},
+   hook:{q:"On July 23, 2025, the International Court of Justice gave its advisory opinion on states’ obligations in respect of climate change. How did the judges divide on its main conclusions?", options:["They were unanimous","9 votes to 6","12 votes to 3","There was no vote: the Court declined to answer"], answer:0, reveal:"**Unanimous.** The request came from the UN General Assembly in 2023. Law students from Pacific island countries had begun a campaign for it in 2019, and Vanuatu’s government took it up. The opinion is not binding, but a unanimous statement of the law by the world court carries great weight. This lesson covers who should pay for climate change, how climate finance and loss and damage evolved, and what the Court actually said."},
    goals:[
      "Distinguish four views of responsibility: historical, current, per-person and consumption-based. Distinguish the principles built on them",
      "Trace climate finance from the 100 billion dollar goal to the New Collective Quantified Goal and the COP30 outcome",
@@ -351,7 +351,7 @@ ICA.addUnit({
       "Small states turned to law. In 2021 Antigua and Barbuda and Tuvalu set up a Commission of Small Island States on Climate Change and International Law. The Commission asked the International Tribunal for the Law of the Sea ([[itlos|ITLOS]]) for an opinion. In May 2024 ITLOS advised that greenhouse gas emissions are marine pollution under [[unclos|UNCLOS]]. It added that states must take all necessary measures with stringent due diligence. Movement is part of the picture too. The migration primer covered Tuvalu’s Falepili Union with Australia and why “climate refugee” is not a legal category (see {{climate-and-mobility}})."
     ]},
     {h:"What the ICJ said in July 2025", body:[
-      "The UN General Assembly requested the opinion by consensus in March 2023 (resolution 77/276). States and organizations filed 91 written statements, and hearings ran from 2 to 13 December 2024. On 23 July 2025 the Court answered unanimously. Its main points:",
+      "The UN General Assembly requested the opinion by consensus in March 2023 (resolution 77/276). States and organizations filed 91 written statements, and hearings ran from December 2 to 13, 2024. On July 23, 2025, the Court answered unanimously. Its main points:",
       {list:[
         "**Treaties bind.** The UNFCCC, the Kyoto Protocol and Paris impose real obligations. The Court called 1.5 °C the agreed primary temperature goal under Paris.",
         "**NDCs are not a free choice.** Their content is not entirely at a party’s discretion. Each must reflect its highest possible ambition, and together they must be capable of meeting the temperature goal.",
@@ -421,7 +421,7 @@ ICA.addUnit({
     intro:"Work with primary legal and financial sources.",
     tasks:[
      {t:"Read the ICJ’s own summary", how:[
-       "On the ICJ website, open the case “Obligations of States in respect of Climate Change” and its summary of the advisory opinion of 23 July 2025.",
+       "On the ICJ website, open the case “Obligations of States in respect of Climate Change” and its summary of the advisory opinion of July 23, 2025.",
        "Pick three findings and restate each in one plain sentence.",
        "Note one question the Court left open."
      ], write:"Finding 1… Finding 2… Finding 3… A question left open…"},
@@ -484,13 +484,13 @@ ICA.addUnit({
       "COP17 in Yerevan, Armenia (October 2026) held the first global review. The CBD reported that the world is “off track” to meet the 23 targets. Parties adopted the Yerevan Pathway, with priorities to 2030 such as reforming harmful subsidies and more support for developing countries. Japan’s Satoyama Initiative, launched with UN partners at COP10 in Nagoya (2010), is one example of the landscapes-shaped-by-people approach the framework now encourages."
     ]},
     {h:"Oceans: high seas, fish and the seabed", body:[
-      "Unit 10 covered UNCLOS and the [[bbnj-agreement|BBNJ Agreement]] (see {{law-of-the-sea}}). Its four parts cover marine genetic resources, area-based tools such as high-seas marine protected areas, environmental impact assessments, and capacity-building and technology transfer. It entered into force on 17 January 2026 and passed 100 parties in September 2026. Its first Conference of the Parties is scheduled for 11–22 January 2027 in New York. Climate and ocean law meet here too. Sea-level rise could shift the baselines from which maritime zones are measured. In 2021 Pacific Islands Forum leaders declared that their zones, once established, would not be reduced by it (Unit 10 lists this among open questions).",
-      "Fisheries are governed in layers. One layer is regional fisheries management organizations such as the Western and Central Pacific Fisheries Commission (Unit 13). Another is the FAO’s Port State Measures Agreement (2009) against [[iuu-fishing|illegal, unreported and unregulated (IUU) fishing]]. A third is the WTO’s [[fisheries-subsidies-agreement|Agreement on Fisheries Subsidies]], adopted in 2022 and in force since 15 September 2025. It bans subsidies to IUU fishing, to fishing overfished stocks and to fishing on the unregulated high seas.",
+      "Unit 10 covered UNCLOS and the [[bbnj-agreement|BBNJ Agreement]] (see {{law-of-the-sea}}). Its four parts cover marine genetic resources, area-based tools such as high-seas marine protected areas, environmental impact assessments, and capacity-building and technology transfer. It entered into force on January 17, 2026, and passed 100 parties in September 2026. Its first Conference of the Parties is scheduled for January 11–22, 2027, in New York. Climate and ocean law meet here too. Sea-level rise could shift the baselines from which maritime zones are measured. In 2021 Pacific Islands Forum leaders declared that their zones, once established, would not be reduced by it (Unit 10 lists this among open questions).",
+      "Fisheries are governed in layers. One layer is regional fisheries management organizations such as the Western and Central Pacific Fisheries Commission (Unit 13). Another is the FAO’s Port State Measures Agreement (2009) against [[iuu-fishing|illegal, unreported and unregulated (IUU) fishing]]. A third is the WTO’s [[fisheries-subsidies-agreement|Agreement on Fisheries Subsidies]], adopted in 2022 and in force since September 15, 2025. It bans subsidies to IUU fishing, to fishing overfished stocks and to fishing on the unregulated high seas.",
       "The deep seabed beyond national jurisdiction is managed by the International Seabed Authority, whose rules for commercial mining were still unfinished as of November 2026. A group of states calls for a precautionary pause; others, and some companies, want mining to start, to supply minerals for batteries. In April 2025 the US government ordered faster permits under its own law. Many ISA members criticized this as bypassing the international system. The US argues its law is consistent with international law."
     ]},
     {h:"Plastics: a treaty still being negotiated", body:[
       "In March 2022 the UN Environment Assembly (resolution 5/14) launched talks on a legally binding [[plastics-treaty|instrument on plastic pollution]], “including in the marine environment”. The instrument is to cover the full life cycle of plastic. The plan was to finish by the end of 2024.",
-      {ol:["2022–2024: five sessions, from Punta del Este to Busan.","August 2025: the resumed session in Geneva ends without agreement.","October 2025: the chair resigns.","February 2026: a one-day session in Geneva elects Julio Cordano of Chile as chair.","June–September 2026: informal heads-of-delegation meetings in Nairobi (30 June–3 July) and Bangkok (27–30 September), using a chair’s paper to aid the negotiations. No treaty text had been agreed as of November 2026."]},
+      {ol:["2022–2024: five sessions, from Punta del Este to Busan.","August 2025: the resumed session in Geneva ends without agreement.","October 2025: the chair resigns.","February 2026: a one-day session in Geneva elects Julio Cordano of Chile as chair.","June–September 2026: informal heads-of-delegation meetings in Nairobi (June 30–July 3) and Bangkok (September 27–30), using a chair’s paper to aid the negotiations. No treaty text had been agreed as of November 2026."]},
       "The divisions are clear and should be attributed. A group of countries, including a High Ambition Coalition co-chaired by Norway and Rwanda, wants global limits on plastic production and controls on harmful chemicals. Other countries, many of them oil and petrochemical producers such as Saudi Arabia, argue that the treaty should focus on waste management and recycling. In their view, production should be left to national choices. Parties also disagree on whether to decide by consensus or allow voting, and on finance. Plastics are hard to govern for several reasons. Production is tied to the petrochemical industry, most plastic is cheap and short-lived, and waste systems differ hugely between countries. Millions of informal waste pickers in Asia, Africa and Latin America collect much of what is recycled. They have asked for a just transition of their own."
     ]},
     {h:"Comparing regimes", body:[
@@ -534,7 +534,7 @@ ICA.addUnit({
       ["Target 19","Mobilize at least 200 billion dollars a year from all sources by 2030","Finance."]
     ]},
     {id:"e4u16-l4-x5", type:"mcq", q:"Fatima writes in November 2026: “The High Seas Treaty is still waiting for ratifications.” What should she write instead?", options:[
-      {t:"It entered into force on 17 January 2026", ok:true, why:"Right: the dated, accurate status. It passed 100 parties in September 2026, and its first COP is scheduled for January 2027."},
+      {t:"It entered into force on January 17, 2026", ok:true, why:"Right: the dated, accurate status. It passed 100 parties in September 2026, and its first COP is scheduled for January 2027."},
       {t:"It was abandoned in 2023", why:"It was adopted in June 2023, not abandoned."},
       {t:"It entered into force in 1994, together with UNCLOS", why:"1994 is UNCLOS; BBNJ is a separate, later agreement."},
       {t:"It only covers fishing quotas", why:"It covers genetic resources, protected areas, impact assessments and capacity-building. Fishing quotas stay with fisheries bodies."}
@@ -552,8 +552,8 @@ ICA.addUnit({
     ]},
     {id:"e4u16-l4-x7", type:"sort", q:"What is the status of each instrument as of November 2026?", buckets:["Binding and in force","Adopted, but not a binding treaty","Still under negotiation"], items:[
       {t:"Montreal Protocol", b:0, why:"In force since 1989, ratified by every country."},
-      {t:"BBNJ Agreement", b:0, why:"In force since 17 January 2026."},
-      {t:"WTO Agreement on Fisheries Subsidies", b:0, why:"In force since 15 September 2025."},
+      {t:"BBNJ Agreement", b:0, why:"In force since January 17, 2026."},
+      {t:"WTO Agreement on Fisheries Subsidies", b:0, why:"In force since September 15, 2025."},
       {t:"Kunming-Montreal Global Biodiversity Framework", b:1, why:"A COP decision under the CBD: politically agreed, not a separate binding treaty."},
       {t:"Global plastics instrument", b:2, why:"No text agreed as of November 2026."},
       {t:"International Seabed Authority rules for commercial mining", b:2, why:"Still unfinished as of November 2026."}
@@ -629,7 +629,7 @@ ICA.addUnit({
       {list:[
         "**China**: long-running support for solar, batteries and electric vehicles.",
         "**United States**: the Inflation Reduction Act (2022) offered large clean-energy tax credits; a 2025 law cut many of them back.",
-        "**European Union**: the Green Deal Industrial Plan (2023), the Net-Zero Industry Act (2024) and the [[cbam|Carbon Border Adjustment Mechanism]] (CBAM). The CBAM’s definitive period began on 1 January 2026. It covers cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
+        "**European Union**: the Green Deal Industrial Plan (2023), the Net-Zero Industry Act (2024) and the [[cbam|Carbon Border Adjustment Mechanism]] (CBAM). The CBAM’s definitive period began on January 1, 2026. It covers cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
         "**Japan**: the GX (Green Transformation) Promotion Act (2023), with 20 trillion yen of GX transition bonds over a decade. Japan’s approach also includes a mandatory emissions trading scheme from fiscal year 2026 for companies emitting 100,000 tonnes of CO₂ or more a year.",
         "**India**: production-linked incentives for solar modules and batteries."
       ]},
@@ -642,7 +642,7 @@ ICA.addUnit({
       "A seven-step checklist for a seminar paper:",
       {ol:["**Text.** Which agenda item and draft decision? Track the [[bracketed-text|brackets]] (unagreed wording) from draft to final text.","**Coalitions.** Which groups spoke (see {{climate-negotiating-coalitions}})?","**Interests.** Vulnerability and costs: pushers, draggers and the rest.","**Domestic politics.** Elections, industries, courts: what limits each win-set?","**Institutions.** The UNFCCC never adopted its voting rule, so decisions need [[consensus-rule|consensus]]; the [[cop-presidency|presidency]] drafts compromise texts, and “nothing is agreed until everything is agreed”.","**Ideas and science.** IPCC findings, the 1.5 °C norm, justice frames.","**Outcome.** Ambition, legal force, finance, follow-up: who gained what?"]},
       {ex:"**Task:** in a fictional finance negotiation, donor Norland and a coalition of recipient countries bargain over a yearly finance goal. Find whether a deal is possible, then see what a domestic change does.\n1. First I estimate each side’s **win-set**: the deals it could get approved at home. Norland’s parliament would approve any goal from 150 to 250 (billions, invented units). The recipient coalition’s members would accept nothing below 220.\n2. Next I find the **overlap**: 220 to 250. A deal is possible only in that range.\n3. Then I ask **where in the range** it lands. Putnam noted a paradox: a negotiator with a small win-set can bargain harder, because she can say “my parliament will not accept more”. If Norland’s negotiator persuades the other side that her limit is really 225, the deal may land near 225.\n4. Then I add a **domestic change**. After an election, Norland’s new parliament will accept at most 200. The overlap disappears: no deal is possible as the issue is framed.\n5. Then I look for ways to **re-open the overlap**: count a broader set of sources (public and private) so that a larger number costs Norland’s budget less; add a longer deadline; or link the deal to another issue that Norland’s voters value.\n6. Finally I connect it to the checklist above: domestic politics (step 4) and text (step 1), where the counting rules are in the [[bracketed-text|brackets]].\n**Result:** “Before the election, a deal between 220 and 250 was possible; afterwards, none was, unless negotiators changed what counted toward the goal or extended its timeline. Domestic politics, not only bargaining skill, decided whether agreement was possible.”\n**Common mistake:** analyzing only what happens in the conference hall. In a two-level game, the limits are often set at home before talks begin.", label:"Worked example: a two-level game with win-sets (invented figures)"},
-      {ex:"COP31 opened on 9 November 2026 in Antalya, Türkiye, and was scheduled to close on 20 November. Under a compromise reached in 2025, Türkiye holds the presidency (COP31 President Murat Kurum, its environment minister) and Australia’s climate minister Chris Bowen leads the negotiations. The partners call it an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. The talks ran two days past the deadline and closed on 22 November. The main cover decision, sometimes called the “Antalya pact”, was not adopted. The EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027 (UN News, 22 November 2026; Carbon Brief).", label:"Recent case: COP31 (Antalya, November 2026)"},
+      {ex:"COP31 opened on November 9, 2026, in Antalya, Türkiye, and was scheduled to close on November 20. Under a compromise reached in 2025, Türkiye holds the presidency (COP31 President Murat Kurum, its environment minister) and Australia’s climate minister Chris Bowen leads the negotiations. The partners call it an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. The talks ran two days past the deadline and closed on November 22. The main cover decision, sometimes called the “Antalya pact”, was not adopted. The EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027 (UN News, November 22, 2026; Carbon Brief).", label:"Recent case: COP31 (Antalya, November 2026)"},
       "Good sources are the decision texts on the UNFCCC website, the daily *Earth Negotiations Bulletin* (IISD) and statements by each group. Read at least one statement from a group you disagree with.",
       {terms:["energy-transition","stranded-assets","transition-away-from-fossil-fuels","just-transition","jetp","green-industrial-policy","cbam","carbon-pricing","carbon-leakage","two-level-game","consensus-rule","cop-presidency"]}
     ]}
@@ -686,12 +686,12 @@ ICA.addUnit({
       {t:"Belém: a roadmap is left out of the decision; the presidency launches roadmaps outside it", why:"COP30, 2025."},
       {t:"Santa Marta: 57 countries meet at the first conference on transitioning away from fossil fuels", why:"April 2026."}
     ]},
-    {id:"e4u16-l5-x7", type:"spot", q:"A draft seminar paper, written on 12 November 2026. Tap each sentence that is **wrong or premature**.", ask:"is wrong or premature", parts:[
-      {t:"COP31 opened in Antalya, Türkiye, on 9 November 2026.", flag:false, why:"Correct."},
+    {id:"e4u16-l5-x7", type:"spot", q:"A draft seminar paper, written on November 12, 2026. Tap each sentence that is **wrong or premature**.", ask:"is wrong or premature", parts:[
+      {t:"COP31 opened in Antalya, Türkiye, on November 9, 2026.", flag:false, why:"Correct."},
       " ",
       {t:"Türkiye holds the presidency, while Australia leads the negotiations.", flag:false, why:"Correct: the compromise reached in 2025."},
       " ",
-      {t:"COP31 has already adopted a global phase-out of fossil fuels.", flag:true, why:"Premature and unsupported. As of 12 November the conference was under way and its outcomes were not known."},
+      {t:"COP31 has already adopted a global phase-out of fossil fuels.", flag:true, why:"Premature and unsupported. As of November 12 the conference was under way and its outcomes were not known."},
       " ",
       {t:"Because UNFCCC decisions are taken by majority vote, producer states cannot block outcomes.", flag:true, why:"Wrong. The UNFCCC never adopted its voting rule, so decisions are taken by consensus, which gives any determined group leverage."},
       " ",
@@ -950,7 +950,7 @@ ICA.addUnit({
       ]},
       "**Paris cycle.** NDCs are communicated every five years and should be a progression (Article 4). The enhanced transparency framework (Article 13) sets common reporting rules. The global stocktake (Article 14) assesses collective progress; the first concluded at COP28 (2023) and the second is due in 2028. The compliance committee (Article 15) is facilitative, not punitive.",
       "**Differentiation.** Paris keeps CBDR-RC but adds “in the light of different national circumstances”, wording from the 2014 US–China joint announcement.",
-      "**Membership.** The United States’ second withdrawal from Paris took effect on 27 January 2026; its withdrawal from the UNFCCC takes effect on 27 February 2027, one year after notification."
+      "**Membership.** The United States’ second withdrawal from Paris took effect on January 27, 2026; its withdrawal from the UNFCCC takes effect on February 27, 2027, one year after notification."
      ],
      pro:[
       "**Legal form.** Paris is a treaty, but many provisions use “should” rather than “shall”; parties must prepare and maintain NDCs and pursue domestic measures, but are not legally bound to achieve them. The ICJ’s 2025 opinion added that NDC content is not entirely discretionary (see {{icj-climate-advisory-opinion}}).",
@@ -979,7 +979,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Structure.** Working Group I (physical science), II (impacts, adaptation, vulnerability), III (mitigation), a Task Force on greenhouse gas inventories, and a synthesis report. The IPCC shared the 2007 Nobel Peace Prize with Al Gore.",
-      "**AR7 deadlock.** Governments failed six times between 2024 and October 2026 to agree when AR7’s working-group reports should appear. Supporters of a 2028 timeline want the science to inform the second global stocktake; Saudi Arabia, India, Russia and others favored a later schedule, citing rigor and inclusiveness. The 65th session in Addis Ababa (12–16 October 2026) was suspended without agreement; the resumed online session (1–3 December 2026) agreed a budget but left the timeline unresolved. A special report on cities is scheduled for March 2027 and the Synthesis Report for late 2029.",
+      "**AR7 deadlock.** Governments failed six times between 2024 and October 2026 to agree when AR7’s working-group reports should appear. Supporters of a 2028 timeline want the science to inform the second global stocktake; Saudi Arabia, India, Russia and others favored a later schedule, citing rigor and inclusiveness. The 65th session in Addis Ababa (October 12–16, 2026) was suspended without agreement; the resumed online session (December 1–3, 2026) agreed a budget but left the timeline unresolved. A special report on cities is scheduled for March 2027 and the Synthesis Report for late 2029.",
       {table:[
         ["Year","WMO (vs 1850–1900)","Copernicus ERA5"],
         ["2024","1.55 °C ± 0.13","1.60 °C"],
@@ -1084,11 +1084,11 @@ ICA.addUnit({
     checked:"2026-11"},
 
    {id:"icj-climate-advisory-opinion", title:"The ICJ advisory opinion on climate change (2025)", aka:["Obligations of States in respect of Climate Change","Vanuatu ICJ initiative","resolution 77/276"], tags:["climate","international law","courts"],
-    summary:"What the International Court of Justice said, unanimously, on 23 July 2025 about states’ climate obligations, and what it left open.",
+    summary:"What the International Court of Justice said, unanimously, on July 23, 2025, about states’ climate obligations, and what it left open.",
     levels:{
      starter:[
       "In 2019 law students from Pacific island countries began a campaign to ask the world’s highest court for its view on climate change. Vanuatu’s government took it up, and in March 2023 the UN General Assembly, by consensus, asked the International Court of Justice two questions: what are states’ obligations to protect the climate system, and what follows if they breach them?",
-      "On 23 July 2025 the Court answered **unanimously**. It said climate obligations are real legal duties, under the climate treaties and under general international law, and that breaking them can make a state legally responsible.",
+      "On July 23, 2025, the Court answered **unanimously**. It said climate obligations are real legal duties, under the climate treaties and under general international law, and that breaking them can make a state legally responsible.",
       "Advisory opinions are not binding judgments, but they are authoritative statements of the law.",
       {key:"The opinion turned many climate arguments from politics into law, without naming any state as responsible."}
      ],
@@ -1100,7 +1100,7 @@ ICA.addUnit({
       "**Statehood.** Once a state is established, the loss of one of its constituent elements, such as territory, would not necessarily mean the loss of its statehood."
      ],
      pro:[
-      "**Process.** 91 written statements were filed and hearings ran from 2 to 13 December 2024, among the largest participation in the Court’s advisory history. Several large emitters argued that the climate treaties form a special regime (*lex specialis*) displacing general rules; the Court did not accept this.",
+      "**Process.** 91 written statements were filed and hearings ran from December 2 to 13, 2024, among the largest participation in the Court’s advisory history. Several large emitters argued that the climate treaties form a special regime (*lex specialis*) displacing general rules; the Court did not accept this.",
       "**Separate opinions.** Judges attached twelve declarations and separate opinions (individual and joint), which show differences of emphasis among the judges.",
       "**Effects.** The opinion is already cited in domestic litigation and negotiations. Its effect depends on courts, governments and negotiators; skeptics note that advisory opinions have not always changed state behavior.",
       "**Related opinions.** ITLOS (May 2024) on UNCLOS and greenhouse gases; the Inter-American Court of Human Rights (2025) on the climate emergency and human rights.",
@@ -1228,8 +1228,8 @@ ICA.addUnit({
       {key:"Ocean governance is layered: one convention (UNCLOS), many specialized bodies, and gaps where new rules are still being written."}
      ],
      builder:[
-      "**BBNJ.** Adopted June 2023; in force 17 January 2026; more than 100 parties by September 2026; first COP scheduled for January 2027 in New York. It covers marine genetic resources, area-based tools including high-seas protected areas, environmental impact assessments, and capacity-building and technology transfer.",
-      "**Fisheries.** Regional fisheries management organizations set catch limits; the FAO Port State Measures Agreement (2009) targets IUU fishing; the WTO Agreement on Fisheries Subsidies (in force 15 September 2025) bans subsidies to IUU fishing, overfished stocks and the unregulated high seas, with talks continuing on further rules.",
+      "**BBNJ.** Adopted June 2023; in force January 17, 2026; more than 100 parties by September 2026; first COP scheduled for January 2027 in New York. It covers marine genetic resources, area-based tools including high-seas protected areas, environmental impact assessments, and capacity-building and technology transfer.",
+      "**Fisheries.** Regional fisheries management organizations set catch limits; the FAO Port State Measures Agreement (2009) targets IUU fishing; the WTO Agreement on Fisheries Subsidies (in force September 15, 2025) bans subsidies to IUU fishing, overfished stocks and the unregulated high seas, with talks continuing on further rules.",
       "**Seabed.** The International Seabed Authority’s commercial mining rules were still unfinished as of November 2026. Some states call for a precautionary pause; others and some companies want mining for battery minerals. A US executive order of April 2025 sought faster permits under US law, which many ISA members criticized.",
       "**Plastics.** UNEA resolution 5/14 (2022) launched talks; sessions in Busan (2024) and Geneva (2025) ended without agreement; a new chair, Julio Cordano (Chile), was elected in February 2026; informal meetings followed in Nairobi and Bangkok."
      ],
@@ -1291,7 +1291,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Cases.** China’s long-running support for solar, batteries and EVs; the US Inflation Reduction Act (2022), much of it cut back by a 2025 law; the EU Green Deal Industrial Plan (2023) and Net-Zero Industry Act (2024); Japan’s GX Promotion Act (2023), with 20 trillion yen of transition bonds over a decade and a mandatory emissions trading scheme from fiscal 2026 for firms emitting 100,000 tonnes of CO₂ or more; India’s production-linked incentives.",
-      "**CBAM.** Transitional reporting from 2023 to 2025; the definitive period began on 1 January 2026, covering cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
+      "**CBAM.** Transitional reporting from 2023 to 2025; the definitive period began on January 1, 2026, covering cement, iron and steel, aluminum, fertilizers, electricity and hydrogen.",
       "**Minerals.** The IEA’s 2026 outlook: excluding rare earths, the top refining country’s average share of key minerals reached 72 percent in 2025; China leads most refining, Indonesia leads nickel.",
       "**Trade dialogue.** COP30 launched a climate and trade dialogue with the WTO, UNCTAD and the International Trade Centre."
      ],
@@ -1324,7 +1324,7 @@ ICA.addUnit({
       "**Consensus.** The UNFCCC’s rules of procedure were never adopted because parties could not agree on the voting rule, so decisions are taken by consensus; presidencies sometimes gavel through texts over objections, which then become controversies (as in Belém, 2025)."
      ],
      pro:[
-      "**COP31 (Antalya, November 2026).** Opened on 9 November in Antalya, Türkiye, and was scheduled to end on 20 November, but talks ran two days past the deadline; Türkiye holds the presidency (Murat Kurum) and Australia’s Chris Bowen leads the negotiations under a 2025 compromise; billed as an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. It closed on 22 November without adopting its main cover decision: the EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027. The *Earth Negotiations Bulletin* summary report lists all the decisions.",
+      "**COP31 (Antalya, November 2026).** Opened on November 9 in Antalya, Türkiye, and was scheduled to end on November 20, but talks ran two days past the deadline; Türkiye holds the presidency (Murat Kurum) and Australia’s Chris Bowen leads the negotiations under a 2025 compromise; billed as an “implementation COP”. The US administration sent no officials, though a congressional delegation was due to attend. It closed on November 22 without adopting its main cover decision: the EU and several other countries rejected the final draft, which did not mention fossil fuels. Narrower decisions were adopted, for example on adaptation indicators and a just transition work programme. COP32 will meet in Addis Ababa, Ethiopia, in 2027. The *Earth Negotiations Bulletin* summary report lists all the decisions.",
       "**Sources.** Decision texts and submissions on the UNFCCC website; the IISD *Earth Negotiations Bulletin*; group statements; national delegations’ press releases; specialist media. Triangulate, and quote at least one position you disagree with.",
       "**Pitfalls.** Treating announcements as decisions; ignoring what happens outside the COP (G20, courts, markets); reading outcomes only as wins and losses rather than as steps in a long cycle.",
       {tip:"Write the analysis in the past tense only after the closing plenary; before that, describe positions and possible outcomes."}
@@ -1397,7 +1397,7 @@ ICA.addUnit({
    {id:"thirty-by-thirty", term:"30 by 30", def:"Target 3 of the Kunming-Montreal framework: at least 30 percent of land, inland waters and coastal and marine areas effectively conserved by 2030.", codex:"biodiversity-governance"},
    {id:"digital-sequence-information", term:"Digital sequence information (DSI)", def:"Genetic sequence data stored digitally; countries disagree on how benefits from using it should be shared, and COP16 created the Cali Fund for this.", codex:"biodiversity-governance"},
    {id:"iuu-fishing", term:"IUU fishing", def:"Illegal, unreported and unregulated fishing, which undermines fisheries management and is targeted by port-state controls and WTO subsidy rules.", codex:"ocean-governance"},
-   {id:"fisheries-subsidies-agreement", term:"WTO Agreement on Fisheries Subsidies", def:"A WTO agreement adopted in 2022 and in force since 15 September 2025 that bans subsidies to IUU fishing, overfished stocks and the unregulated high seas.", codex:"ocean-governance"},
+   {id:"fisheries-subsidies-agreement", term:"WTO Agreement on Fisheries Subsidies", def:"A WTO agreement adopted in 2022 and in force since September 15, 2025, that bans subsidies to IUU fishing, overfished stocks and the unregulated high seas.", codex:"ocean-governance"},
    {id:"plastics-treaty", term:"Plastics treaty negotiations", def:"Talks launched by UNEA resolution 5/14 (2022) on a legally binding instrument on plastic pollution across its life cycle; no text had been agreed as of November 2026.", codex:"ocean-governance"},
    {id:"energy-transition", term:"Energy transition", def:"The shift of energy systems from fossil fuels to low-carbon sources such as renewables, with changes in grids, industry and consumption.", codex:"energy-transition-politics"},
    {id:"stranded-assets", term:"Stranded assets", def:"Fossil-fuel reserves, plants or infrastructure that lose their value early because climate policy or market change means they can no longer be used profitably.", codex:"energy-transition-politics"},
@@ -1405,7 +1405,7 @@ ICA.addUnit({
    {id:"just-transition", term:"Just transition", def:"A shift to a low-carbon economy that protects workers and communities who depend on high-carbon industries, an idea that began in trade unions.", codex:"energy-transition-politics"},
    {id:"jetp", term:"Just Energy Transition Partnership (JETP)", def:"A finance package from a group of donor governments and banks supporting one emerging economy’s plan to move away from coal, as in South Africa, Indonesia, Viet Nam and Senegal.", codex:"energy-transition-politics"},
    {id:"green-industrial-policy", term:"Green industrial policy", def:"Government measures, such as subsidies, tax credits, procurement and trade rules, to build clean-technology industries.", codex:"green-industrial-policy"},
-   {id:"cbam", term:"CBAM", def:"The EU’s Carbon Border Adjustment Mechanism, which charges importers for the embedded emissions of certain goods; its definitive period began on 1 January 2026.", codex:"green-industrial-policy"},
+   {id:"cbam", term:"CBAM", def:"The EU’s Carbon Border Adjustment Mechanism, which charges importers for the embedded emissions of certain goods; its definitive period began on January 1, 2026.", codex:"green-industrial-policy"},
    {id:"carbon-leakage", term:"Carbon leakage", def:"The shift of production and emissions to countries with weaker climate policies, which carbon border measures aim to prevent.", codex:"green-industrial-policy"},
    {id:"two-level-game", term:"Two-level game", def:"Putnam’s model (1988) in which negotiators bargain internationally while any deal must also win approval at home.", codex:"analysing-climate-negotiations"},
    {id:"consensus-rule", term:"Consensus (UNFCCC practice)", def:"Decision-making without formal objection; the UNFCCC uses it because its rules of procedure, including a voting rule, were never adopted.", codex:"analysing-climate-negotiations"},
@@ -1578,8 +1578,8 @@ ICA.addUnit({
      {t:"The framework was abandoned", why:"Parties reaffirmed and prioritized it."},
      {t:"The United States joined the CBD", why:"The United States remains outside the Convention."}]},
    {id:"e4u16-q33", lesson:"e4u16-l4", level:1, q:"When did the BBNJ Agreement (High Seas Treaty) enter into force?", options:[
-     {t:"17 January 2026", ok:true, why:"Right; its first COP is scheduled for January 2027."},
-     {t:"19 June 2023", why:"That was the date of adoption."},
+     {t:"January 17, 2026", ok:true, why:"Right; its first COP is scheduled for January 2027."},
+     {t:"June 19, 2023", why:"That was the date of adoption."},
      {t:"1994", why:"1994 is when UNCLOS entered into force."},
      {t:"It has not entered into force", why:"It passed the ratification threshold in 2025 and entered into force in January 2026."}]},
    {id:"e4u16-q34", lesson:"e4u16-l4", level:3, q:"A minister says: “The plastics treaty failed because countries disagree about recycling technology.” Which description of the divisions is more accurate and neutral?", options:[
@@ -1638,10 +1638,10 @@ ICA.addUnit({
      {t:"Because the UN Charter requires consensus for all treaties", why:"The Charter sets no such rule for COPs."},
      {t:"Because the Paris Agreement bans voting", why:"Paris says nothing to that effect."},
      {t:"Because the COP president decides alone", why:"The president facilitates, but decisions need consensus."}]},
-   {id:"e4u16-q45", lesson:"e4u16-l5", level:3, q:"On 12 November 2026 a student writes about COP31. Which sentence is accurate and appropriately dated?", options:[
-     {t:"COP31 opened in Antalya on 9 November 2026; its outcomes are not yet known", ok:true, why:"Right: settled facts only, with the outcome left open. It is held under a Turkish presidency, with Australia leading the negotiations."},
-     {t:"COP31 agreed a fossil fuel phase-out on 10 November 2026, a day after opening", why:"No such outcome had been agreed; the conference was under way."},
+   {id:"e4u16-q45", lesson:"e4u16-l5", level:3, q:"On November 12, 2026, a student writes about COP31. Which sentence is accurate and appropriately dated?", options:[
+     {t:"COP31 opened in Antalya on November 9, 2026; its outcomes are not yet known", ok:true, why:"Right: settled facts only, with the outcome left open. It is held under a Turkish presidency, with Australia leading the negotiations."},
+     {t:"COP31 agreed a fossil fuel phase-out on November 10, 2026, a day after opening", why:"No such outcome had been agreed; the conference was under way."},
      {t:"COP31 is being held in Australia", why:"It is held in Antalya, Türkiye; Australia leads the negotiations."},
-     {t:"COP31 was canceled", why:"It opened on 9 November 2026."}]}
+     {t:"COP31 was canceled", why:"It opened on November 9, 2026."}]}
   ]
 });

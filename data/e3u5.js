@@ -144,7 +144,7 @@ ICA.addUnit({
                 ["[忘]{わす}れないでください", "[忘]{わす}れないで (please don’t forget)"],
                 ["行きませんか", "行かない？ (won’t you come?)"],
                 ["わかりました", "わかった (I see; got it)"],
-                ["あります / いません", "ある / いない (there is / isn’t)"]
+                ["あります / いません", "ある / いない (there is, there isn’t)"]
               ]
             }
           ]
@@ -490,7 +490,7 @@ ICA.addUnit({
               ex:"[十月]{じゅうがつ}[三日]{みっか}\n今日は[朝]{あさ}から雨だった。[午前]{ごぜん}は[家]{いえ}で[本]{ほん}を[読]{よ}んだ。[午後]{ごご}、[友]{とも}だちのまりやさんと[駅]{えき}の[近]{ちか}くの[喫茶店]{きっさてん}に行った。コーヒーはおいしかった。でも、ケーキはあまり[甘]{あま}くなかった。[明日]{あした}は[日本語]{にほんご}の[宿題]{しゅくだい}をする。",
               label:"Cheska’s diary (plain style)"
             },
-            "In English: “3 October. It rained from the morning today. In the morning I read a book at home. In the afternoon I went to a café near the station with my friend Mariya. The coffee was good. But the cake wasn’t very sweet. Tomorrow I’ll do my Japanese homework.”"
+            "In English: “October 3. It rained from the morning today. In the morning I read a book at home. In the afternoon I went to a café near the station with my friend Mariya. The coffee was good. But the cake wasn’t very sweet. Tomorrow I’ll do my Japanese homework.”"
           ]
         },
         {
@@ -1481,7 +1481,7 @@ ICA.addUnit({
             how:[
               "Watch or listen to one short video or one scene of ordinary Japanese conversation. Choose a TV drama, a vlog, an interview between friends, or a podcast with subtitles.",
               "Write down ten short casual sentences you hear.",
-              "For each, note which casual features it has: plain ending, dropped particle, contraction, よ/ね/よね, or a question without か."
+              "For each, note which casual features it has: plain ending, dropped particle, contraction, よ, ね or よね, or a question without か."
             ],
             write:"1… (features) 2… …"
           },
@@ -1499,7 +1499,7 @@ ICA.addUnit({
             how:[
               "Read Rodrigo and Cheska’s chat from this lesson aloud, both parts. If you like, record yourself; the recording is only for you.",
               "Make your voice rise clearly on every question without か ([暇]{ひま}？, もう行った？, [何時]{なんじ}にする？), and let it fall on the answers with よ and ね.",
-              "Then change the chat: invite your partner to a different place and time, and read your version aloud the same way. Check: no か and no だ in the questions; だ before よ after a noun."
+              "Then change the chat: invite your partner to a different place and time, and read your version aloud the same way. Check that the questions have no か and no だ, and that a noun takes だ before よ."
             ],
             write:"My version of the chat…"
           }
@@ -1531,7 +1531,7 @@ ICA.addUnit({
       },
       goals:[
         "Drop は, が and を (and に with verbs of going) where the meaning stays clear, and keep the particles that carry meaning",
-        "Recognize and use the contractions ～てる, ～とく, ～ちゃう/～じゃう, ～なきゃ and ～ちゃ/～じゃ",
+        "Recognize and use the contractions ～てる, ～とく, ～ちゃう and ～じゃう, ～なきゃ, and ～ちゃ and ～じゃ",
         "Turn a polite message into natural casual speech for a friend",
         "Keep contractions and dropped particles out of polite writing"
       ],
@@ -1795,7 +1795,7 @@ ICA.addUnit({
             t:"Hunt for contractions",
             how:[
               "Choose one scene of everyday Japanese conversation with Japanese subtitles. A TV drama, a vlog or a podcast with a transcript works well.",
-              "Write down five contractions you hear (～てる, ～とく, ～ちゃう/～じゃう, ～なきゃ, ～ちゃ) and three sentences with a dropped particle.",
+              "Write down five contractions you hear (～てる, ～とく, ～ちゃう or ～じゃう, ～なきゃ, ～ちゃ) and three sentences with a dropped particle.",
               "Next to each, write the full form: 見てる → 見ている, [映画]{えいが}、見た？ → [映画]{えいが}を見た？"
             ],
             write:"Heard… → Full form…"
@@ -1947,7 +1947,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "Turn each sentence into a noun phrase about the noun in brackets. Move that noun to the end.",
+            "Turn each sentence into a noun phrase about the noun in parentheses. Move that noun to the end.",
             {
               ol:[
                 "母がケーキを[作]{つく}った。 (ケーキ)",
@@ -2011,7 +2011,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Pick three objects around you. Describe each one with a clause + もの (thing) or [機械]{きかい} (machine), as if you didn’t know its name. Check: the verb inside is plain; the noun comes last; the object of the verb takes を.",
+            "Pick three objects around you. Describe each one with a clause + もの (thing) or [機械]{きかい} (machine), as if you didn’t know its name. Check that the verb inside is plain, the noun comes last, and the object of the verb takes を.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -2229,7 +2229,7 @@ ICA.addUnit({
             how:[
               "Choose a photo with several people or things in it.",
               "Write five sentences that pick out each one with a clause, such as [真]{ま}ん[中]{なか}で[笑]{わら}っている人は友だちです。",
-              "Check: at least one ～ている, one past form and one な-adjective with な; every verb inside a clause is plain; the doer inside a clause takes が."
+              "Check yours. Use at least one ～ている, one past form and one な-adjective with な. Every verb inside a clause is plain, and the doer inside a clause takes が."
             ],
             write:"1… 2… 3… 4… 5…"
           },
@@ -2246,7 +2246,7 @@ ICA.addUnit({
             t:"Your favorites",
             how:[
               "Write five sentences about favorite things with [好]{す}きな and a clause, such as 子どものころよく読んだ本は…",
-              "Check: plain forms inside, な after な-adjectives, の after nouns, the noun last. Then read them aloud, pausing before the noun at the end of each clause."
+              "Check yours. The forms inside are plain, な-adjectives take な, nouns take の, and the noun comes last. Then read them aloud, pausing before the noun at the end of each clause."
             ],
             write:"1… 2… 3… 4… 5…"
           }
@@ -2564,7 +2564,7 @@ ICA.addUnit({
               why:"You have noticed something and want the story: [旅行]{りょこう}に行くんですか."
             },
             {t:"Asking a stranger the way, with ～んですが…", b:0, why:"～んですが gives background before a request."},
-            {t:"Introducing yourself", b:1, why:"Nobody asked for an explanation: [名前]{なまえ}です is enough."},
+            {t:"Introducing yourself", b:1, why:"Nobody asked for an explanation, so your name with です is enough."},
             {t:"Answering a new classmate who asks where you are from", b:1, why:"A plain fact, nothing to explain: ブラジルです."},
             {t:"Saying the date when someone asks what day it is", b:1, why:"A simple fact: [三日]{みっか}です."}
           ]
@@ -3042,7 +3042,7 @@ ICA.addUnit({
           h:"～たり in sentences",
           body:[
             {
-              ex:"[週末]{しゅうまつ}は、[本]{ほん}を読んだり、[映画]{えいが}を見たりします。\nAt weekends I read books, watch movies and so on.\n\n[昨日]{きのう}は、[部屋]{へや}を[掃除]{そうじ}したり、[洗濯]{せんたく}をしたりしました。\nYesterday I cleaned my room, did the laundry and that sort of thing.\n\nA：[休]{やす}みの[日]{ひ}は[何]{なに}してるの？\nB：ゲームしたり、[寝]{ね}たりしてる。\nA: What do you do on your days off?\nB: Play games, sleep, that kind of thing.",
+              ex:"[週末]{しゅうまつ}は、[本]{ほん}を読んだり、[映画]{えいが}を見たりします。\nOn weekends I read books, watch movies and so on.\n\n[昨日]{きのう}は、[部屋]{へや}を[掃除]{そうじ}したり、[洗濯]{せんたく}をしたりしました。\nYesterday I cleaned my room, did the laundry and that sort of thing.\n\nA：[休]{やす}みの[日]{ひ}は[何]{なに}してるの？\nB：ゲームしたり、[寝]{ね}たりしてる。\nA: What do you do on your days off?\nB: Play games, sleep, that kind of thing.",
               label:"～たり～たりする"
             }
           ]
@@ -3254,7 +3254,7 @@ ICA.addUnit({
               "Write five sentences about things you have done at least once: places, food, sports, jobs. Use ～たことがあります.",
               "Write two things you have never done, with ～たことがありません (add [一度]{いちど}も if you like).",
               "Turn three of them into questions you could ask a friend: ～たことがありますか。",
-              "Check: た-form before ことがあります; no word such as [昨日]{きのう} or [先週]{せんしゅう}. A model: [着物]{きもの}を[着]{き}たことがあります。 / [一度]{いちど}も[雪]{ゆき}を見たことがありません。"
+              "Check yours. The た-form comes before ことがあります, and there is no word such as [昨日]{きのう} or [先週]{せんしゅう}. A model: [着物]{きもの}を[着]{き}たことがあります。 / [一度]{いちど}も[雪]{ゆき}を見たことがありません。"
             ],
             write:"…たことがあります。…たことがありません。…"
           },
@@ -3724,7 +3724,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Write four sentences about a normal day: two with ～前に and two with ～た後で. Use at least one noun with の. Check: dictionary form before 前, た-form before 後, the politeness only at the end.",
+            "Write four sentences about a normal day: two with ～前に and two with ～た後で. Use at least one noun with の. Check that the dictionary form comes before 前, the た-form before 後, and the politeness only at the end.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -3878,7 +3878,7 @@ ICA.addUnit({
             t:"How long since…?",
             how:[
               "Write two sentences with ～てから about how long it has been since you started something: 日本語の[勉強]{べんきょう}を[始]{はじ}めてから、～になります.",
-              "Add one sentence that uses 後で on its own, meaning “later”. Check: て-form before から ([始]{はじ}めて, 来て), and a length of time + になります."
+              "Add one sentence that uses 後で on its own, meaning “later”. Check that the て-form comes before から ([始]{はじ}めて, 来て), and that a length of time comes before になります."
             ],
             write:"…てから、…になります。"
           }
@@ -3929,7 +3929,7 @@ ICA.addUnit({
           h:"～ので in sentences",
           body:[
             {
-              ex:"雨が[降]{ふ}っているので、[今日]{きょう}は[出]{で}かけません。\nIt’s raining, so I’m not going out today.\n\n[頭]{あたま}が[痛]{いた}いので、[早]{はや}く[帰]{かえ}ってもいいですか。\nI have a headache, so may I go home early?\n\n[明日]{あした}は休みなので、ゆっくり[寝]{ね}ます。\nTomorrow is a day off, so I’ll have a lie-in.\n\n[道]{みち}が分からなかったので、[遅]{おく}れました。すみません。\nI didn’t know the way, so I was late. I’m sorry.",
+              ex:"雨が[降]{ふ}っているので、[今日]{きょう}は[出]{で}かけません。\nIt’s raining, so I’m not going out today.\n\n[頭]{あたま}が[痛]{いた}いので、[早]{はや}く[帰]{かえ}ってもいいですか。\nI have a headache, so may I go home early?\n\n[明日]{あした}は休みなので、ゆっくり[寝]{ね}ます。\nTomorrow is a day off, so I’ll sleep in.\n\n[道]{みち}が分からなかったので、[遅]{おく}れました。すみません。\nI didn’t know the way, so I was late. I’m sorry.",
               label:"～ので"
             },
             "In very polite speech, such as at a store counter or in a business email, ので can even follow ます and です: すぐ[戻]{もど}りますので、[少々]{しょうしょう}お[待]{ま}ちください (I’ll be right back, so please wait a moment).",
@@ -4051,7 +4051,7 @@ ICA.addUnit({
           id:"e3u5-l7-x3",
           after:0,
           type:"type",
-          q:"Type the reason part in hiragana, using ので. Tomorrow is a holiday, so you’ll have a lie-in: 「[明日]{あした}は休み＿＿＿、ゆっくり[寝]{ね}ます。」",
+          q:"Type the reason part in hiragana, using ので. Tomorrow is a day off, so you’ll sleep in: 「[明日]{あした}は休み＿＿＿、ゆっくり[寝]{ね}ます。」",
           answer:"なので",
           hint:"休み is a noun. What happens to だ before ので?",
           wrongs:[
@@ -4087,7 +4087,7 @@ ICA.addUnit({
             {t:"She is too busy.", why:"Busy is [忙]{いそが}しい. You heard [痛]{いた}い, hurts."},
             {t:"It is late.", why:"The reason is her head: [頭]{あたま}が[痛]{いた}い."}
           ],
-          why:"Transcript: 「[頭]{あたま}が[痛]{いた}いので、[先]{さき}に[帰]{かえ}ります。」 (I have a headache, so I’ll go home first.)",
+          why:"Transcript: 「[頭]{あたま}が[痛]{いた}いので、[先]{さき}に[帰]{かえ}ります。」 (I have a headache, so I’ll head home before you.)",
           book:"In the app you hear: あたまがいたいので、さきにかえります。(頭が痛いので、先に帰ります。) Why is the speaker leaving?"
         },
         {
@@ -4417,12 +4417,12 @@ ICA.addUnit({
           {h:"Using だ"},
           "In writing, だ is neutral. In conversation, a bare だ at the end of a sentence can sound firm or blunt, so speakers often drop it or add よ or ね: [雨]{あめ}だよ, [暇]{ひま}だね. In casual questions it disappears: [暇]{ひま}？",
           {h:"Converting a sentence"},
-          "Only the final predicate changes. [昨日]{きのう}は[友]{とも}だちと[映画]{えいが}を[見]{み}ました becomes [昨日]{きのう}は友だちと[映画]{えいが}を見た; particles, word order and vocabulary stay the same. To convert any sentence, ask two questions about its last word: which family is it (verb, い-adjective, or noun/な-adjective), and which box is it in (non-past or past, positive or negative)? The answer gives you the plain form directly.",
+          "Only the final predicate changes. [昨日]{きのう}は[友]{とも}だちと[映画]{えいが}を[見]{み}ました becomes [昨日]{きのう}は友だちと[映画]{えいが}を見た; particles, word order and vocabulary stay the same. To convert any sentence, ask two questions about its last word: which family is it (a verb, an い-adjective, or a noun or な-adjective), and which box is it in (non-past or past, positive or negative)? The answer gives you the plain form directly.",
           "In a text, convert every sentence ending, so that the whole piece is in one style. Plain forms inside a sentence, before から or a noun, need no change at all."
         ],
         pro:[
           "**Names.** Japanese teaching materials call the plain form of a word [普通形]{ふつうけい} and the polite form [丁寧形]{ていねいけい}. The style of a whole text or conversation is [普通体]{ふつうたい} or [丁寧体]{ていねいたい} (also called [常体]{じょうたい} and [敬体]{けいたい}). This track uses “plain form” for the word and “plain style” for the text.",
-          "**Two polite negatives.** [高]{たか}くないです and 高くありません are both polite. The ありません forms are traditionally more formal; ～ないです is very common in speech (studies of conversation find it more often than ～ません, especially after adjectives) and widely accepted. The same pair exists for verbs ([食]{た}べないです / 食べません) and nouns ([学生]{がくせい}じゃないです / 学生じゃありません). In formal writing and careful speech, ～ません and ～ありません are the safe choice. All of them share the same plain form.",
+          "**Two polite negatives.** [高]{たか}くないです and 高くありません are both polite. The ありません forms are traditionally more formal; ～ないです is very common in speech (studies of conversation find it more often than ～ません, especially after adjectives) and widely accepted. The same pair exists for verbs ([食]{た}べないです and 食べません) and nouns ([学生]{がくせい}じゃないです and 学生じゃありません). In formal writing and careful speech, ～ません and ～ありません are the safe choice. All of them share the same plain form.",
           "**だ, である and nothing.** Written plain style uses だ or, in reports and academic writing, である (学生である). Casual speech often uses neither: 学生？, きれい！, [雨]{あめ}。 In noun-modifying clauses だ changes to な or の, and before ～んです to な, while before と[思]{おも}う it stays. (In formal writing you may also see a noun or な-adjective before と[考]{かんが}える or と[思]{おも}われる without だ, as in [必要]{ひつよう}と[考]{かんが}える; in everyday Japanese, keep だ: 学生だと[思]{おも}う.) Knowing where だ appears, changes or vanishes is most of the battle at N4.",
           "**じゃない？ as a tag.** With a rising voice, じゃない？ can be a real negative question (“Isn’t it rain?”) or a tag that offers a guess (“It’s rain, isn’t it?”). 雨じゃない？ often means “Looks like rain, doesn’t it?”. Intonation and context decide. To offer a guess about a verb or い-adjective, use ～んじゃない？: 高いんじゃない？ (I think it might be expensive, don’t you?), [来]{こ}ないんじゃない？ (Maybe they won’t come.)",
           "**Why plain forms matter so much.** Nearly every N4 and N3 pattern is built on plain forms: noun-modifying clauses, ～んです, ～と[思]{おも}う, ～でしょう, ～かもしれない, ～そうだ (hearsay), ～らしい and many more. Learners who make the four boxes automatic find the rest of N4 much easier."
@@ -4499,7 +4499,7 @@ ICA.addUnit({
             ]
           },
           "Use casual speech only with people you would speak plainly to. You will hear it constantly in dramas, videos and real life, so learn to recognize it even before you use it.",
-          {key:"Casual speech = plain forms + fewer particles + contractions + よ/ね + rising questions."},
+          {key:"Casual speech is plain forms with fewer particles, contractions, よ and ね, and questions that rise at the end."},
           "Why learn it early? Because it is what you will hear most from friends, on TV and online, and it is often hard to follow if you only know textbook です・ます. Recognizing casual speech comes first; using it comes naturally once you have heard it many times."
         ],
         builder:[
@@ -4546,7 +4546,7 @@ ICA.addUnit({
       title:"Noun-modifying clauses",
       aka:["relative clauses", "昨日買った本", "連体修飾", "rentai shushoku", "describing nouns", "noun modification"],
       tags:["japanese", "grammar", "n4"],
-      summary:"Describing a noun with a whole clause placed in front of it: plain forms, だ → な/の, が or の for the doer, and how to read long noun phrases.",
+      summary:"Describing a noun with a whole clause placed in front of it: plain forms, だ changing to な or の, が or の for the doer, and how to read long noun phrases.",
       levels:{
         starter:[
           "In English, a long description follows the noun: “the book **that I bought yesterday**”. In Japanese it comes **before** the noun, like an adjective: [昨日]{きのう}[買]{か}った[本]{ほん}.",
@@ -4649,7 +4649,7 @@ ICA.addUnit({
           "In casual speech the same contrast is between 行く？ (neutral) and 行くの？ (curious about the background)."
         ],
         pro:[
-          "**What の does.** Grammatically, の turns the clause into a noun (“the fact that…”), and です/だ says “it is”. So [電車]{でんしゃ}が[止]{と}まったんです is roughly “It is (a case of) the train stopping”. This is why it presents information as an explanation of something already in view, and why nouns and な-adjectives take な, exactly as they do before the noun の elsewhere ([静]{しず}かなの, [学生]{がくせい}なの).",
+          "**What の does.** Grammatically, の turns the clause into a noun (“the fact that…”), and です or だ says “it is”. So [電車]{でんしゃ}が[止]{と}まったんです is roughly “It is (a case of) the train stopping”. This is why it presents information as an explanation of something already in view, and why nouns and な-adjectives take な, exactly as they do before the noun の elsewhere ([静]{しず}かなの, [学生]{がくせい}なの).",
           "**のだ in writing.** In essays and reports, ～のである and ～のだ mark a conclusion or the writer’s main point, often after つまり (in other words): つまり、[問題]{もんだい}は[時間]{じかん}なのである. Overusing it makes writing sound insistent, just as in speech.",
           "**Casual の statements.** A statement ending in の with a falling voice ([頭]{あたま}が[痛]{いた}いの) explains softly. It is used by many speakers, especially to close friends and children, and in some contexts it is associated with softer or feminine speech. ～んだ is the neutral casual statement.",
           "**Related patterns.** ～んじゃない？ offers a guess (“isn’t it that…?”): [休]{やす}みなんじゃない？ ～んだって reports what you heard: [明日]{あした}休みなんだって (I hear tomorrow is a day off). ～んですけど is a slightly more casual ～んですが. ～わけです, an N3 pattern, gives a logical explanation (“that’s why”).",
@@ -4730,7 +4730,7 @@ ICA.addUnit({
         starter:[
           "These three patterns all start from forms you know: the た-form and the plain forms that go before nouns.",
           {
-            ex:"[沖縄]{おきなわ}に[行]{い}ったことがあります。\nI’ve been to Okinawa.\n\n[週末]{しゅうまつ}は、[本]{ほん}を[読]{よ}んだり、[映画]{えいが}を[見]{み}たりします。\nAt weekends I read books, watch movies and so on.\n\n[暇]{ひま}なとき、[音楽]{おんがく}を[聞]{き}きます。\nWhen I’m free, I listen to music.",
+            ex:"[沖縄]{おきなわ}に[行]{い}ったことがあります。\nI’ve been to Okinawa.\n\n[週末]{しゅうまつ}は、[本]{ほん}を[読]{よ}んだり、[映画]{えいが}を[見]{み}たりします。\nOn weekends I read books, watch movies and so on.\n\n[暇]{ひま}なとき、[音楽]{おんがく}を[聞]{き}きます。\nWhen I’m free, I listen to music.",
             label:"Examples"
           },
           {
@@ -4815,7 +4815,7 @@ ICA.addUnit({
           {h:"Forms"},
           {
             table:[
-              ["Pattern", "Verb", "Noun / time"],
+              ["Pattern", "Verb", "Noun or time"],
               ["～[前]{まえ}に", "dictionary form: [来]{く}る前に", "noun + の前に; [三年前]{さんねんまえ} (ago)"],
               ["～[後]{あと}で", "た-form: [来]{き}た後で", "noun + の後で; [一時間後]{いちじかんご} (later)"],
               ["～ので", "plain form: [行]{い}くので, [高]{たか}いので", "な + ので: [雨]{あめ}なので, [静]{しず}かなので"]
@@ -5090,7 +5090,7 @@ ICA.addUnit({
       id:"e3u5-q11",
       lesson:"e3u5-l2",
       level:2,
-      q:"You are in a clothing store and want to ask the assistant if they have this shirt in size M. Which is best?",
+      q:"You are in a clothing store and want to ask the salesclerk if they have this shirt in size M. Which is best?",
       options:[
         {t:"すみません、これのMサイズはありますか。", ok:true, why:"Store staff are outside your circle, so you use polite speech."},
         {t:"これのMサイズ、ある？", why:"Correct casual Japanese, but too familiar for a salesclerk you don’t know."},

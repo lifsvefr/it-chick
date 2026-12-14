@@ -6,7 +6,7 @@ ICA.addUnit({
   title:"Chance and distributions",
   icon:"🎯",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"Put numbers on uncertainty. Learn what a probability means, simulate chance in a spreadsheet and in R, combine chances with two-way tables and trees, and work out what to expect on average from a bet or a policy. Then use the binomial and normal distributions to judge claims and find areas. Thirteen lessons;. This is the groundwork for confidence intervals and tests in Unit 7.",
+  blurb:"Put numbers on uncertainty. Learn what a probability means, simulate chance in a spreadsheet and in R, combine chances with two-way tables and trees, and work out what to expect on average from a bet or a policy. Then use the binomial and normal distributions to judge claims and find areas. There are thirteen lessons. This is the groundwork for confidence intervals and tests in Unit 7.",
   goals:[
     "Explain probability as a long-run share, count equally likely outcomes, and spot the gambler’s fallacy",
     "Simulate chance with RAND and RANDBETWEEN, and write short R programs with <-, c(), sample() and mean()",
@@ -52,7 +52,7 @@ ICA.addUnit({
         {
           h:"Putting a number on chance",
           body:[
-            {lead:"Chance is part of all data: who happened to be asked, how a measurement wobbled, whether a parcel arrived late. Probability is the language for it."},
+            {lead:"Chance is part of all data: who happened to be asked, how a measurement wobbled, whether a package arrived late. Probability is the language for it."},
             "You need your phone’s calculator and the Formula Lab in this app.",
             "A [[probability]] is a number from 0 to 1 that says how likely something is. 0 means it can’t happen. 1 means it is certain. 0.5 is an even chance, like a coin landing heads.",
             {
@@ -150,8 +150,8 @@ ICA.addUnit({
         {
           h:"Probability as a long-run share",
           body:[
-            "Most real probabilities don’t come from equally likely outcomes. Nobody can list equally likely outcomes for “this parcel arrives late”. Instead, you look at what happened many times before.",
-            "If 6% of a delivery firm’s parcels arrived late last year, then 0.06 is a sensible estimate of the chance that a similar parcel arrives late. That 6% is a [[relative-frequency|relative frequency]]: a count divided by the number of cases. OpenStax puts the idea in one sentence: “The probability of any outcome is the long-term relative frequency of that outcome.”",
+            "Most real probabilities don’t come from equally likely outcomes. Nobody can list equally likely outcomes for “this package arrives late”. Instead, you look at what happened many times before.",
+            "If 6% of a delivery company’s packages arrived late last year, then 0.06 is a sensible estimate of the chance that a similar package arrives late. That 6% is a [[relative-frequency|relative frequency]]: a count divided by the number of cases. OpenStax puts the idea in one sentence: “The probability of any outcome is the long-term relative frequency of that outcome.”",
             {
               table:[
                 ["Where it comes from", "How you get it", "Example"],
@@ -246,9 +246,9 @@ ICA.addUnit({
             {t:"The chance a fair die shows 6", b:0, why:"Six equally likely faces, one of which is a 6: 1/6 by counting."},
             {t:"The chance your name is drawn when 5 of 500 tickets are yours", b:0, why:"A random draw makes every ticket equally likely: 5 ÷ 500 = 0.01."},
             {
-              t:"A delivery firm’s 6% chance that a parcel is late, from last year’s records",
+              t:"A delivery company’s 6% chance that a package is late, from last year’s records",
               b:1,
-              why:"It is a relative frequency: late parcels ÷ all parcels in the past."
+              why:"It is a relative frequency: late packages ÷ all packages in the past."
             },
             {
               t:"The share of patients readmitted within 30 days last year, used to plan next year",
@@ -331,7 +331,7 @@ ICA.addUnit({
         {
           h:"Random numbers in a spreadsheet",
           body:[
-            {lead:"A computer can flip a thousand coins in a blink. That lets you see what chance does over many repeats."},
+            {lead:"A computer can flip a thousand coins in less than a second. That lets you see what chance does over many repeats."},
             "One Apply task also has a bigger version for a computer.",
             "A [[chance-simulation|simulation]] uses random numbers to imitate a chance process many times, then counts what happens. Three spreadsheet formulas do most of the work:",
             {
@@ -604,7 +604,7 @@ ICA.addUnit({
         {
           h:"Meet the Data Lab",
           body:[
-            {lead:"R is a free programming language made for statistics. In this lesson you type your first R code and run it on your phone."},
+            {lead:"R is a free programming language made for statistics. In this lesson you type your first R code and run it in the app."},
             "The first time R starts, the Data Lab downloads up to 46 MB, so use Wi-Fi if you can.",
             "[[r-language|R]] is the language this track teaches fully in Unit 8. This unit uses only the small part you need for chance: about ten pieces, each explained here. You run R in the app’s **Data Lab**. It has a box for code, a **▶ Run** button and an **Output** area below.",
             "For trying code, the Data Lab has a blank page called the **R scratchpad**. Nothing there is checked or graded, and your code is saved on this device. Its link is under Your turn 1 below, and in every lesson that uses it. Delete the note line in the box before you type. To come back here, use your browser’s Back button. Every Your turn in this unit that uses R runs in the R scratchpad.",
@@ -658,7 +658,7 @@ ICA.addUnit({
             {code:"c(2, 4, 9)\nc(2, 4, 9) * 10\nmean(c(2, 4, 9))\nsum(c(2, 4, 9))\nlength(c(2, 4, 9))", lang:"r", label:"Vectors and three functions"},
             {ex:"[1] 2 4 9\n[1] 20 40 90\n[1] 5\n[1] 15\n[1] 3", label:"Output", mono:true},
             "`* 10` multiplied every value. `mean()` gives the average, `sum()` the total and `length()` the number of values.",
-            "Next, comparing. Two equals signs, `==`, ask “is this equal to?”. R answers TRUE or FALSE for every value. (One `=` is not a comparison, so always type two.) And here is a trick you will use all through this unit: **R counts TRUE as 1 and FALSE as 0.** So `sum()` of TRUE/FALSE values counts the TRUEs, and `mean()` gives the share that are TRUE.",
+            "Next, comparing. Two equals signs, `==`, ask “is this equal to?”. R answers TRUE or FALSE for every value. (One `=` is not a comparison, so always type two.) And here is a trick you will use all through this unit: **R counts TRUE as 1 and FALSE as 0.** So `sum()` of TRUE and FALSE values counts the TRUEs, and `mean()` gives the share that are TRUE.",
             {h:"Your turn 3"},
             "Five rolls of a die gave 6, 2, 6, 3 and 1. Type and run:",
             {code:"rolls <- c(6, 2, 6, 3, 1)\nrolls == 6\nsum(rolls == 6)\nmean(rolls == 6)", lang:"r", label:"Type this"},
@@ -676,7 +676,7 @@ ICA.addUnit({
               list:[
                 "The first argument, `c(\"H\", \"T\")`, is what to draw from: a coin’s two sides.",
                 "The second, `10`, is how many draws.",
-                "`replace = TRUE` puts each result back before the next draw, so H and T stay possible every time. Without it, R would stop after 2 draws, because a two-item vector runs out. An argument written as `name = value` is a **named argument**. The single `=` is not in the Data Lab’s key row: use your phone’s symbol keys (on an iPhone, tap **123**, then **#+=**)."
+                "`replace = TRUE` puts each result back before the next draw, so H and T stay possible every time. Without it, R would stop after 2 draws, because a two-item vector runs out. An argument written as `name = value` is a **named argument**. The single `=` is not in the Data Lab’s key row. On a phone, use the symbol keys (on an iPhone, tap **123**, then **#+=**)."
               ]
             },
             "Run that line twice and you get different flips. That is right for chance, but awkward when you want to check someone’s work. So computers make **pseudo-random** numbers: numbers that look random but come from a fixed recipe. The recipe starts from a number called the [[random-seed|seed]]. `set.seed(2)` sets the seed to 2. After it, the same code gives the same flips every time, on every device.",
@@ -813,7 +813,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Two more small programs. Both **work on a phone** in the R scratchpad.",
+        intro:"Two more small programs, both in the R scratchpad.",
         tasks:[
           {
             t:"Three seeds, three runs",
@@ -872,7 +872,7 @@ ICA.addUnit({
             {h:"Your turn 1"},
             "Write each answer down, then compare with the answers on the next card.",
             {
-              ex:"a) A bus is late with probability 0.15. P(not late)?\nb) A fair die. P(not 1 or 2)?\nc) 8% of parcels are damaged. P(a parcel arrives undamaged)?",
+              ex:"a) A bus is late with probability 0.15. P(not late)?\nb) A fair die. P(not 1 or 2)?\nc) 8% of packages are damaged. P(a package arrives undamaged)?",
               label:"Your turn 1",
               mono:true
             }
@@ -1085,8 +1085,8 @@ ICA.addUnit({
             t:"COUNTIFS on a bigger list",
             how:[
               "In the practice sheet, use **Load example data** (tap twice if it asks). It fills a small Name, Team, Score, Date table.",
-              "The example sheet has only five columns, so tap **+ Column** once to add column F. In F1 type `=COUNTIFS(B2:B7,\"Red\",C2:C7,\">70\")`: people in the Red team with a score above 70. You should see 1. (`\">70\"` means “more than 70”.)",
-              "In F2 type `=COUNTIF(C2:C7,\">70\")` (4) and in F3 type `=COUNTIF(B2:B7,\"Red\")` (3). For one person picked at random from the six, work out P(Red or score above 70) with the addition rule: 3/6 + 4/6 − 1/6. You should get 1: each of the six is in the Red team, scored above 70, or both."
+              "The example sheet has only five columns, so tap **+ Column** once to add column F. In F1 type `=COUNTIFS(B2:B7,\"Red\",C2:C7,\">70\")`: people on the Red team with a score above 70. You should see 1. (`\">70\"` means “more than 70”.)",
+              "In F2 type `=COUNTIF(C2:C7,\">70\")` (4) and in F3 type `=COUNTIF(B2:B7,\"Red\")` (3). For one person picked at random from the six, work out P(Red or score above 70) with the addition rule: 3/6 + 4/6 − 1/6. You should get 1: each of the six is on the Red team, scored above 70, or both."
             ],
             write:"F1… F2… P(Red or above 70)…"
           }
@@ -1418,7 +1418,7 @@ ICA.addUnit({
           {
             t:"Draw a tree from your own records (on paper)",
             how:[
-              "Choose a two-step situation you can count. For example: did it rain on a commute day (yes/no), then were you late (yes/no)? Or did a plant get fertilizer, then did it flower?",
+              "Choose a two-step situation you can count. For example: did it rain on a commute day (yes or no), then were you late (yes or no)? Or did a plant get fertilizer, then did it flower?",
               "Use at least 20 past cases from a diary, your photos or memory. Count each of the four paths. If you can’t find 20, keep a short daily note and finish this task later, when you have them.",
               "Draw the tree with counts at the ends and conditional proportions on the branches.",
               "Is “late” independent of “rain” in your data? Compare P(late | rain) with P(late | no rain), and say why a small sample might mislead you."
@@ -1657,7 +1657,7 @@ ICA.addUnit({
       title:"Spread, insurance and many repeats",
       minutes:85,
       hook:{
-        q:"Two roulette bets both lose about 2.7% of the stake on average: 1 on red, or 1 on a single number (which pays 35 to 1). Which gives the wilder ride?",
+        q:"Two roulette bets both lose about 2.7% of the stake on average: 1 on red, or 1 on a single number (which pays 35 to 1). Which bet’s results swing more widely from game to game?",
         options:[
           "The bet on red",
           "The bet on a single number",
@@ -1703,7 +1703,7 @@ ICA.addUnit({
               label:"SD of a random variable in R"
             },
             {ex:"[1] 0.380250 0.225625 0.000875 0.220500 0.420250\n[1] 1.116915", label:"Output", mono:true},
-            "For the two roulette bets, the same code gives SDs of about **1.00** (red) and **5.84** (single number): the same average loss, very different rides.",
+            "For the two roulette bets, the same code gives SDs of about **1.00** (red) and **5.84** (single number): the same average loss, but very different swings.",
             {h:"Your turn 1"},
             "In the R scratchpad, type and run the five lines above. Then work out the SD of the bet on a single number. Replace the first two lines with these and run again:",
             {code:"x <- c(35, -1)\np <- c(1, 36) / 37", lang:"r", label:"Type this"},
@@ -1774,7 +1774,7 @@ ICA.addUnit({
             "A player makes 400 bets of 1 on a single number (one bet: μ = −1/37, σ = 5.84). In R or the practice sheet, work out:",
             {code:"400 * -1/37\n5.84 * sqrt(400)", lang:"r", label:"Type this"},
             {ex:"[1] -10.81081\n[1] 116.8", label:"Expected output", mono:true},
-            "The expected loss (about 11) is tiny next to the SD of the total (about 117). After 400 such bets, plenty of players are still ahead: single-number bets are a much wilder ride than bets on red."
+            "The expected loss (about 11) is tiny next to the SD of the total (about 117). After 400 such bets, plenty of players are still ahead: single-number bets swing much more widely than bets on red."
           ]
         },
         {
@@ -1947,7 +1947,7 @@ ICA.addUnit({
           h:"Counting successes: the binomial setting",
           body:[
             {
-              lead:"Many questions count how often something happens in a fixed number of tries: right answers when guessing, seeds that sprout, customers who buy, parcels that arrive late."
+              lead:"Many questions count how often something happens in a fixed number of tries: right answers when guessing, seeds that sprout, customers who buy, packages that arrive late."
             },
             "Each single try with two possible outcomes is a [[bernoulli-trial|Bernoulli trial]]. Call the outcome you are counting a **success** and the other a **failure**, even when the “success” is something bad, like a faulty part. The number of successes X in n trials follows a [[binomial-distribution|binomial distribution]] when four conditions hold. A memory aid is **BINS**:",
             {
@@ -2070,7 +2070,7 @@ ICA.addUnit({
             "In the R scratchpad, type and run:",
             {code:"choose(10, 2)\n0.75^8\nchoose(10, 2) * 0.25^2 * 0.75^8\ndbinom(2, 10, 0.25)", lang:"r", label:"Type this"},
             {ex:"[1] 45\n[1] 0.1001129\n[1] 0.2815676\n[1] 0.2815676", label:"Expected output", mono:true},
-            "The last line does the whole formula in one step. `dbinom(2, 10, 0.25)` takes three arguments in this order: number of successes (2), number of trials (10), probability of success (0.25). The `d` stands for “one exact value”."
+            "The last line does the whole formula in one step. `dbinom(2, 10, 0.25)` takes three arguments in this order: number of successes (2), number of trials (10), probability of success (0.25). The `d` comes from “density”. For a count, it gives the chance of one exact value."
           ]
         },
         {
@@ -2127,7 +2127,7 @@ ICA.addUnit({
               b:1,
               why:"Cards aren’t put back, so after each red card the chance of red changes (26/52, then 25/51…)."
             },
-            {t:"Total minutes of 10 phone calls", b:1, why:"A total of times isn’t a count of successes in yes/no trials."}
+            {t:"Total minutes of 10 phone calls", b:1, why:"A total of times isn’t a count of successes in yes-or-no trials."}
           ],
           after:0
         },
@@ -2150,7 +2150,7 @@ ICA.addUnit({
         {
           id:"t3u11-l4-x2",
           type:"number",
-          q:"A courier’s parcels are each late with probability 0.1, independently. In a round of 12 parcels, what is the probability that **exactly 2** are late? Use the Formula Lab, a spreadsheet or the Data Lab, and give a decimal to three places.",
+          q:"A courier’s packages are each late with probability 0.1, independently. In a round of 12 packages, what is the probability that **exactly 2** are late? Use the Formula Lab, a spreadsheet or the Data Lab, and give a decimal to three places.",
           answer:0.23,
           tol:0.001,
           unit:"",
@@ -2228,7 +2228,7 @@ ICA.addUnit({
         {
           h:"Cumulative: this many or fewer",
           body:[
-            {lead:"Lesson 8 found the chance of exactly k successes. Most real questions ask about a range: at most 4 late parcels, at least 15 seeds sprouting."},
+            {lead:"Lesson 8 found the chance of exactly k successes. Most real questions ask about a range: at most 4 late packages, at least 15 seeds sprouting."},
             "A [[cumulative-probability|cumulative]] probability adds up everything **up to and including** k: P(X ≤ k), read “X is k or less”. In a spreadsheet, the last argument of BINOM.DIST becomes TRUE. In R, the function is `pbinom()`, with the same three arguments as `dbinom()`:",
             {ex:"At most 4 right of 10 (0, 1, 2, 3 or 4)\n  → 0.9219\n=BINOM.DIST(4,10,0.25,TRUE)\npbinom(4, 10, 0.25)", label:"Cumulative: at most k", mono:true},
             "`pbinom` simply adds the `dbinom` bars from 0 to k. You can see that in R. `0:4` makes the vector 0, 1, 2, 3, 4, so `dbinom(0:4, 10, 0.25)` gives five bars at once.",
@@ -2339,7 +2339,7 @@ ICA.addUnit({
         {
           id:"t3u11-l4-x3",
           type:"mcq",
-          q:"Same courier: 12 parcels, each late with probability 0.1. Which formula gives the probability that **at least 3** are late?",
+          q:"Same courier: 12 packages, each late with probability 0.1. Which formula gives the probability that **at least 3** are late?",
           options:[
             {t:"=1-BINOM.DIST(2,12,0.1,TRUE)", ok:true, why:"“At least 3” is everything except 0, 1 and 2, so subtract P(X ≤ 2) from 1. The answer is 0.111."},
             {t:"=1-BINOM.DIST(3,12,0.1,TRUE)", why:"That subtracts P(X ≤ 3), so it gives P(4 or more) = 0.026. The off-by-one trap."},
@@ -2367,7 +2367,7 @@ ICA.addUnit({
         {
           id:"t3u11-l10-x9",
           type:"mcq",
-          q:"12 parcels, each late with probability 0.1. Which R line gives P(**fewer than 3** late)?",
+          q:"12 packages, each late with probability 0.1. Which R line gives P(**fewer than 3** late)?",
           options:[
             {t:"`pbinom(2, 12, 0.1)`", ok:true, why:"“Fewer than 3” means 0, 1 or 2, so it is “at most 2”. The answer is 0.889."},
             {t:"`pbinom(3, 12, 0.1)`", why:"That is at most 3, which includes exactly 3. “Fewer than 3” stops at 2."},
@@ -2425,7 +2425,7 @@ ICA.addUnit({
           {
             t:"A binomial count from your own life",
             how:[
-              "Choose something with a yes/no result that repeats: a bus on time, a plant seed sprouting, a free throw going in. Estimate p from past experience, for example “my bus is on time 80% of the time”.",
+              "Choose something with a yes-or-no result that repeats: a bus on time, a plant seed sprouting, a free throw going in. Estimate p from past experience, for example “my bus is on time 80% of the time”.",
               "Count the next (or last) 15 tries. That is your X. Counting the next 15 can take days: write down your p now and come back to finish this task later.",
               "In R, work out the chance of a result **this low or lower** if your p were right: `pbinom(X, 15, p)`, with your own numbers in place of X and p. Lesson 10 explains what a small answer means."
             ],
@@ -2582,9 +2582,9 @@ ICA.addUnit({
         {
           id:"t3u11-l4-x8",
           type:"explain",
-          q:"A courier claims that 95% of its parcels arrive on time. Of 40 parcels you sent, 34 arrived on time. Explain how a binomial probability helps you judge the claim, and why the result isn’t proof.",
+          q:"A courier claims that 95% of its packages arrive on time. Of 40 packages you sent, 34 arrived on time. Explain how a binomial probability helps you judge the claim, and why the result isn’t proof.",
           hint:"Assume the claim is true. How often would 34 or fewer happen?",
-          model:"Assume the claim is true and ask how often a result this bad would happen. If each parcel is on time independently with p = 0.95, the number on time out of 40 is binomial, B(40, 0.95), with mean 38. The chance of **34 or fewer** is `pbinom(34, 40, 0.95)` ≈ 0.014, about 1 time in 70. That’s surprising enough to doubt the claim. But it’s evidence, not proof: a rare result can still happen, and the conditions may fail, for example if parcels on one delayed van aren’t independent.",
+          model:"Assume the claim is true and ask how often a result this bad would happen. If each package is on time independently with p = 0.95, the number on time out of 40 is binomial, B(40, 0.95), with mean 38. The chance of **34 or fewer** is `pbinom(34, 40, 0.95)` ≈ 0.014, about 1 time in 70. That’s surprising enough to doubt the claim. But it’s evidence, not proof: a rare result can still happen, and the conditions may fail, for example if packages on one delayed van aren’t independent.",
           points:[
             "Assumes the claim is true and models the count as binomial (n = 40, p = 0.95)",
             "Calculates the chance of 34 or fewer (not exactly 34), about 0.014",
@@ -3059,7 +3059,7 @@ ICA.addUnit({
               b:1,
               why:"Strongly skewed right with a long tail; a normal model would badly misdescribe the top and could predict negative incomes."
             },
-            {t:"Minutes waited at a walk-in clinic", b:1, why:"Skewed right with a floor at zero; Unit 5’s clinic data would give 7% negative waits under a normal model."},
+            {t:"Minutes waited at a walk-in clinic", b:1, why:"Waiting times are skewed right, with a floor at zero. In this lesson’s clinic example, a normal model put 7% of waits below zero."},
             {t:"Number of heads in 4 coin flips", b:1, why:"Only five possible values (0 to 4), and np = 2 is far below 10. Use the binomial directly."}
           ],
           after:3
@@ -3162,8 +3162,8 @@ ICA.addUnit({
             "A shortfall of 2 g is ordinary for one bag but rare for an average of 25. That is why a sample average can pin down a population mean, and it is the whole idea behind Unit 7.",
             "The shape gets better too. Averages of many independent values are close to normal **even when single values aren’t**: the average of 50 rolls of a die is bell-shaped, although one roll is flat (each face 1/6). This result is the [[central-limit|central limit theorem]], which Unit 7 builds by simulation.",
             {h:"Your turn 2"},
-            "Parcels weigh 2 kg on average, with SD 0.6 kg, independently. A van carries 36 of them. Work out both SDs with your calculator, then compare with the answers on the next card.",
-            {ex:"a) The SD of the total weight of the 36 parcels\nb) The SD of their average weight", label:"Your turn 2", mono:true}
+            "Packages weigh 2 kg on average, with SD 0.6 kg, independently. A van carries 36 of them. Work out both SDs with your calculator, then compare with the answers on the next card.",
+            {ex:"a) The SD of the total weight of the 36 packages\nb) The SD of their average weight", label:"Your turn 2", mono:true}
           ]
         },
         {
@@ -3177,7 +3177,7 @@ ICA.addUnit({
                 ["b) SD of the average", "0.6 ÷ √36 = 0.6 ÷ 6", "0.1 kg"]
               ]
             },
-            "The expected total is 36 × 2 = 72 kg, so most vans carry about 72 ± 7 kg (2 SDs). The average parcel weight hardly moves: 2 ± 0.2 kg.",
+            "The expected total is 36 × 2 = 72 kg, so most vans carry about 72 ± 7 kg (2 SDs). The average package weight hardly moves: 2 ± 0.2 kg.",
             "You can watch the rule work. `rnorm(25, mean = 1010, sd = 6)` draws 25 random values from a normal curve: 25 imaginary bags. Take their `mean()`, and repeat that 10,000 times with `replicate()` (Lesson 8):",
             {
               code:"set.seed(6)\nmeans <- replicate(10000, mean(rnorm(25, mean = 1010, sd = 6)))\nsd(means)\nmean(means < 1008)\nhist(means)",
@@ -3393,7 +3393,7 @@ ICA.addUnit({
       id:"t3u11-cp06",
       lesson:"t3u11-l9",
       level:3,
-      q:"A fair-ground game costs 2. A wheel has 10 equal sectors; landing on the 1 gold sector pays 15. The owner says, “Over 500 games today I’m almost certain to come out ahead.” Is that right?",
+      q:"A carnival game costs 2. A wheel has 10 equal sectors; landing on the 1 gold sector pays 15. The owner says, “Over 500 games today I’m almost certain to come out ahead.” Is that right?",
       options:[
         {
           t:"No: each game is a gamble, so 500 games are too",
@@ -3429,7 +3429,7 @@ ICA.addUnit({
           ok:true,
           why:"Fixed n = 12, cracked or not, independent, same p = 0.03 for each egg: all four BINS conditions hold."
         },
-        {t:"The total weight of the 12 eggs in a box", why:"A total weight isn’t a count of successes in yes/no trials."},
+        {t:"The total weight of the 12 eggs in a box", why:"A total weight isn’t a count of successes in yes-or-no trials."},
         {
           t:"How many cracked eggs you get taking 4 from a box of 6 that holds 2 cracked",
           why:"Taking eggs without putting them back from such a small box changes the chance each time."
@@ -3440,7 +3440,7 @@ ICA.addUnit({
       id:"t3u11-cp08",
       lesson:"t3u11-l10",
       level:2,
-      q:"Tomás guesses all 6 questions on a true/false quiz. What is the probability that he gets **at least 5** right?",
+      q:"Tomás guesses all 6 questions on a true-or-false quiz. What is the probability that he gets **at least 5** right?",
       options:[
         {t:"About 0.094", why:"That is P(exactly 5) = 6/64. “At least 5” also includes all 6 right (1/64)."},
         {t:"About 0.016", why:"That is P(all 6 right) = 1/64 only."},
@@ -3530,7 +3530,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "A [[probability]] is a number from 0 to 1 that says how likely something is: 0 is impossible, 1 is certain, 0.5 is an even chance. You can write it as a fraction (1/4), a decimal (0.25), a percentage (25%) or “1 in 4”.",
-          "When outcomes are equally likely, count: a fair die shows an even number with probability 3 ÷ 6 = 0.5. Most real probabilities come instead from **long-run frequency**: if 6% of a firm’s parcels were late last year, 0.06 is a sensible estimate for the next parcel.",
+          "When outcomes are equally likely, count: a fair die shows an even number with probability 3 ÷ 6 = 0.5. Most real probabilities come instead from **long-run frequency**: if 6% of a company’s packages were late last year, 0.06 is a sensible estimate for the next package.",
           "The [[law-of-large-numbers|law of large numbers]] says that over many repeats, the share of times something happens settles close to its probability. But it says nothing about the next try. Believing a result is “due” after a run of the opposite (red after five blacks) is the [[gamblers-fallacy|gambler’s fallacy]]: a fair coin or wheel has no memory.",
           {key:"Probability describes the long run. Single results, and small samples, can be far from it."}
         ],
@@ -3759,7 +3759,7 @@ ICA.addUnit({
       summary:"When a count of successes is binomial (BINS), the formula, BINOM.DIST and R’s dbinom and pbinom, mean np and SD √(np(1 − p)), and using it to judge a claim.",
       levels:{
         starter:[
-          "Many questions count successes in a fixed number of tries: right answers when guessing, seeds that sprout, parcels that arrive late. If four conditions hold, the count follows a [[binomial-distribution|binomial distribution]]. Remember **BINS**: **B**inary outcomes, **I**ndependent trials, a fixed **N**umber of trials, the **S**ame probability each time.",
+          "Many questions count successes in a fixed number of tries: right answers when guessing, seeds that sprout, packages that arrive late. If four conditions hold, the count follows a [[binomial-distribution|binomial distribution]]. Remember **BINS**: **B**inary outcomes, **I**ndependent trials, a fixed **N**umber of trials, the **S**ame probability each time.",
           "Guessing 10 questions with 4 options each: X ~ B(10, 0.25). The most likely result is 2 right (probability 0.28); the average is 2.5; 5 or more right happens only about 8% of the time.",
           "Spreadsheets give these directly: `=BINOM.DIST(2,10,0.25,FALSE)` for exactly 2, and `=BINOM.DIST(4,10,0.25,TRUE)` for at most 4.",
           "Why it matters: binomial counts are behind polls (how many say yes), quality checks (how many parts are faulty) and online experiments (how many click), and their spread is the starting point for a poll’s margin of error.",
@@ -3838,7 +3838,7 @@ ICA.addUnit({
           "**Sums and averages.** The average of n independent values has SD σ ÷ √n and, by the central limit theorem, is close to normal for large enough n even when single values aren’t ({{central-limit-theorem}}). Normal data give exactly normal averages for any n.",
           "**Normal approximation to the binomial.** With np and n(1 − p) both at least 10, a binomial count is close to N(np, √(np(1 − p))); use k − 0.5 or k + 0.5 as the cut-off for counts.",
           "**Precision.** Spreadsheet and R functions compute these areas to many more digits than printed tables, and also handle extreme tails that tables omit.",
-          "**Inverse limits.** NORM.INV and qnorm need a probability strictly between 0 and 1. Spreadsheets return an error for 0 or 1, and R returns -Inf or Inf, because the normal curve’s tails go on for ever."
+          "**Inverse limits.** NORM.INV and qnorm need a probability strictly between 0 and 1. Spreadsheets return an error for 0 or 1, and R returns -Inf or Inf, because the normal curve’s tails go on forever."
         ]
       },
       related:["distributions", "z-scores", "binomial-model", "central-limit-theorem", "standard-error-ci"],
@@ -4403,7 +4403,7 @@ ICA.addUnit({
       id:"t3u11-q21",
       lesson:"t3u11-l3",
       level:2,
-      q:"A small theater sells x late tickets per day with these probabilities: 0: 0.1, 1: 0.3, 2: 0.4, 3: 0.2. What is the expected number of late tickets per day?",
+      q:"A small theater sells x last-minute tickets per day with these probabilities: 0: 0.1, 1: 0.3, 2: 0.4, 3: 0.2. What is the expected number of last-minute tickets per day?",
       options:[
         {t:"1.7", ok:true, why:"0 × 0.1 + 1 × 0.3 + 2 × 0.4 + 3 × 0.2 = 0 + 0.3 + 0.8 + 0.6 = 1.7."},
         {t:"1.5", why:"1.5 is the plain average of 0, 1, 2 and 3. Weight each value by its probability."},

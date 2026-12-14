@@ -38,29 +38,29 @@ ICA.addUnit({
       "A [[subject-line]] is the short title of the email. It helps the reader decide whether to open it now. It also helps both of you find it again months later. A good subject names the topic and, where it helps, the action and the date.",
       {table:[
         ["Weak subject","Better subject"],
-        ["Hi","Garden schedule for November: can you take 14 Nov?"],
+        ["Hi","Garden schedule for November: can you take Nov 14?"],
         ["Question","Invoice 0147: is the delivery charge correct?"],
-        ["Meeting","Choose a time for the budget call (reply by Fri 13 Nov)"],
-        ["URGENT!!!","Shift swap needed for Tue 17 Nov night shift"]
+        ["Meeting","Choose a time for the budget call (reply by Fri, Nov 13)"],
+        ["URGENT!!!","Shift swap needed for Tue, Nov 17 night shift"]
       ]},
       "Then keep to **one ask per email**. If you ask three unrelated things, people often answer the easiest one. Separate topics deserve separate emails: they are easier to answer, forward and find.",
-      "Make the ask specific: what you need, from whom, and by when. “Any thoughts?” is easy to put off. “Could you confirm the hall booking for Saturday 21 November by Wednesday?” is easy to answer.",
-      {tip:"Write dates so nobody can misread them. 11/12 means 11 December in many countries and November 12 in others. “Thursday 12 November” or 2026-11-12 is clear everywhere."},
+      "Make the ask specific: what you need, from whom, and by when. “Any thoughts?” is easy to put off. “Could you confirm the hall booking for Saturday, November 21 by Wednesday?” is easy to answer.",
+      {tip:"Write dates so nobody can misread them. 11/12 means 11 December in many countries and November 12 in others. “Thursday, November 12” or 2026-11-12 is clear everywhere."},
       {h:"Your turn 1"},
       "Open your phone’s notes app, or start an email draft to yourself. Write a better subject line for each of these three emails. Each one should name the topic and the action.",
       {ol:[
-        "Lucía asks her neighbor to water her plants while she is away from 3 to 10 December. Her draft subject: **“Favor”**.",
-        "Kenji asks his manager whether he can work from home on Friday 11 December. Draft subject: **“Question”**.",
-        "Amara tells a club that the 8 December meeting moves from the café to the library. Draft subject: **“Update!!!”**."
+        "Lucía asks her neighbor to water her plants while she is away from December 3 to 10. Her draft subject: **“Favor”**.",
+        "Kenji asks his manager whether he can work from home on Friday, December 11. Draft subject: **“Question”**.",
+        "Amara tells a club that the December 8 meeting moves from the café to the library. Draft subject: **“Update!!!”**."
       ]}
     ]},
     {h:"Answer to Your turn 1", body:[
       "Your words will differ. Check that each subject names the topic and the action, and has a date where the date matters.",
       {table:[
         ["Email","A model subject line"],
-        ["Lucía","Can you water my plants 3–10 Dec?"],
-        ["Kenji","Working from home on Fri 11 Dec: is that OK?"],
-        ["Amara","8 Dec meeting moves to the library"]
+        ["Lucía","Can you water my plants Dec 3–10?"],
+        ["Kenji","Working from home on Fri, Dec 11: is that OK?"],
+        ["Amara","Dec 8 meeting moves to the library"]
       ]},
       "If your subject is still a single word, add what you want the reader to do. If it is longer than about ten words, cut it: the inbox on a phone shows only the first few words."
     ]},
@@ -68,12 +68,12 @@ ICA.addUnit({
       "Most good emails follow the same shape. It works for a job inquiry, a note to a teacher, a complaint to a supplier or a message to a volunteer team:",
       {ol:[
         "**A greeting** that fits the reader (more on tone later in this lesson).",
-        "**One line saying why you’re writing**, ideally with the ask: “I’m writing to ask whether you can cover the 14 November shift.”",
+        "**One line saying why you’re writing**, ideally with the ask: “I’m writing to ask whether you can cover the November 14 shift.”",
         "**Only the context the reader needs** to answer. Short paragraphs; a list if there are several items.",
         "**The ask again, with a deadline**, if the email is longer than a few lines.",
         "**A close and your name**, plus a [[signature|signature]]: a short block with how to reach you, which the app can add for you."
       ]},
-      {ex:"Subject: Garden schedule for November: can you take 14 Nov?\n\nHi Sione,\n\nCould you take the watering shift on Saturday 14 November, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday 11 November.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Worked example: one ask, easy to answer"},
+      {ex:"Subject: Garden schedule for November: can you take Nov 14?\n\nHi Sione,\n\nCould you take the watering shift on Saturday, November 14, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday, November 11.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Worked example: one ask, easy to answer"},
       "Notice what makes it easy. The ask is in the subject and the first line. The context is two sentences. Saying no is easy, and there is a deadline.",
       "Keep your signature short: name, role or group, and one or two ways to reach you. Leave out big images and details you wouldn’t want forwarded to strangers, such as a home address.",
       {h:"Your turn 2"},
@@ -111,7 +111,7 @@ ICA.addUnit({
         "**Keep it short and kind.** Don’t blame (“You didn’t answer…”). Repeat the ask and, if needed, a new deadline.",
         "**After a second reminder, change the channel.** Phone, send a chat message, or ask someone else who can help."
       ]},
-      {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday 11 December? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Worked example: a follow-up in the same thread"},
+      {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday, December 11? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Worked example: a follow-up in the same thread"},
       {h:"Your turn 3"},
       "In your notes or draft, write a follow-up to the heater email from Your turn 2. It is now the next Monday, and Mr. Okafor hasn’t replied. Keep it to three or four lines, and give a new deadline."
     ]},
@@ -120,7 +120,7 @@ ICA.addUnit({
       "Check: it is a reply in the same thread (the subject starts with “Re:”), it is short, it doesn’t blame, and it gives a new deadline. If there is still no answer by Wednesday, Priya can phone."
     ]},
     {h:"Before you press Send", body:[
-      "A last check takes thirty seconds and catches most embarrassing mistakes:",
+      "A last check catches most embarrassing mistakes:",
       {ol:[
         "**Recipients:** right people? [[autocomplete|Autocomplete]], the list of suggested addresses that appears as you type a name, often offers the wrong Kenji.",
         "**Subject:** does it still describe the email?",
@@ -147,11 +147,11 @@ ICA.addUnit({
       {t:"Hello from Priya", why:"Friendly, but it hides the reason for writing. The subject should carry the topic and the ask."}
     ]},
     {id:"t1u11-l1-x4", after:4, type:"order", q:"Put the parts of Kenji’s email to a new client in the order that works best.", items:[
-      {t:"Subject: Quote for your café website: please choose an option by 20 Nov", why:"The subject comes first and already carries the topic, the ask and the deadline."},
+      {t:"Subject: Quote for your café website: please choose an option by Nov 20", why:"The subject comes first and already carries the topic, the ask and the deadline."},
       {t:"Dear Ms. Mensah,", why:"A greeting that matches a first contact: fairly formal, using the name she signs with."},
       {t:"I’m writing to ask you to choose one of the two website options below.", why:"The first line says why he’s writing and what he needs."},
       {t:"Option A: four pages, ready in two weeks. Option B: four pages plus online ordering, ready in five weeks.", why:"Only the context she needs to decide, kept short and easy to compare."},
-      {t:"Could you let me know your choice by Friday 20 November?", why:"The ask again, with a clear deadline, near the end."},
+      {t:"Could you let me know your choice by Friday, November 20?", why:"The ask again, with a clear deadline, near the end."},
       {t:"Kind regards,\nKenji Watanabe · Web designer · kenji@example.com", why:"A close, his full name and a short signature."}
     ]},
     {id:"t1u11-l1-x7", after:5, type:"mcq", q:"Oluwaseun is writing to a supplier contact in another country for the first time. He doesn’t know their workplace’s habits. What’s the best approach to tone?", options:[
@@ -186,7 +186,7 @@ ICA.addUnit({
        google:["**On a computer** (a library or borrowed computer is fine; the setting is stored in your account): select **Settings** (gear) → **See all settings**.","On the **General** tab, next to **Undo Send**, choose 5, 10, 20 or 30 seconds. Scroll down and select **Save Changes**.","**On a phone:** right after you tap Send, **Undo** appears for a moment at the bottom of the screen. Try it once with an email to yourself."],
        apple:["**On an iPhone:** open **Settings → Apps → Mail** (iOS 17 and earlier: **Settings → Mail**) and set **Undo Send Delay**. Right after sending, tap **Undo Send** at the bottom of the screen.","**On a Mac:** choose **Mail → Settings → Composing** and set **Undo send delay**."]
      }, appNote:"Thunderbird has no built-in Undo Send. To check an email later, choose **File → Send Later** in the message window. The email waits in the **Outbox** until you choose **File → Send Unsent Messages**."},
-     {t:"Rewrite one real email you need to send", write:"Subject (topic + action + date): …\nFirst line (my ask): …\nContext the reader needs (2–3 lines): …\nThe ask again, with a deadline: …", how:["Pick an email you need to send this week, or rewrite one you sent recently.","Fill in the four lines below, then turn them into the email.","Do the five-point check from the lesson before you send it."]}
+     {t:"Rewrite one real email you need to send", write:"Subject (topic, action and date): …\nFirst line (my ask): …\nContext the reader needs (2–3 lines): …\nThe ask again, with a deadline: …", how:["Pick an email you need to send this week, or rewrite one you sent recently.","Fill in the four lines below, then turn them into the email.","Do the five-point check from the lesson before you send it."]}
    ], proof:"A signature that appears on new emails, Undo Send set up (or Send Later in Thunderbird), and one real email rewritten with a clear subject, one ask and a deadline."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.3 “Communication and Calendar Applications”: “Essentials of Business Communication” and “Email”"}
@@ -245,12 +245,12 @@ ICA.addUnit({
       {tip:"Forwarding a suspicious email to friends to ask “is this real?” can spread a dangerous link. Use the **Report** option in your email app instead. Unit 3 shows how to recognize these emails: {{phishing}}."},
       {h:"Your turn 2"},
       "Kenji wants to forward this thread to Hana, a new volunteer, so she can book the hall. Read it, then write (in your notes) what Kenji should delete and the one line he should add at the top.",
-      {ex:"From: Mei: The hall is free on Saturday 12 December, 10:00–14:00. Booking code HALL-226.\nFrom: Kenji: Great. Note that Tomás can’t lift heavy tables since his back operation.\nFrom: Mei: OK. The booking must be made by Wednesday 9 December.", label:"The thread", mono:true}
+      {ex:"From: Mei: The hall is free on Saturday, December 12, 10:00–14:00. Booking code HALL-226.\nFrom: Kenji: Great. Note that Tomás can’t lift heavy tables since his back operation.\nFrom: Mei: OK. The booking must be made by Wednesday, December 9.", label:"The thread", mono:true}
     ]},
     {h:"Answer to Your turn 2", body:[
       "**Delete:** Kenji’s note about Tomás’s back operation. It is private health information, and Hana doesn’t need it to book a hall.",
       "**Keep:** the date, the time, the booking code and the deadline.",
-      "**Add at the top**, something like: “Hana, could you book the hall for Saturday 12 December, 10:00–14:00? The code is below. It must be booked by Wednesday 9 December.”",
+      "**Add at the top**, something like: “Hana, could you book the hall for Saturday, December 12, 10:00–14:00? The code is below. It must be booked by Wednesday, December 9.”",
       "Many people find it easier to write a fresh email with the three facts than to clean up a long thread. That is fine too."
     ]},
     {h:"Attachments or links?", body:[
@@ -264,10 +264,10 @@ ICA.addUnit({
       "Links have their own traps. A link set to “specific people” won’t open for someone you forgot to add. A link set to “anyone with the link” works for anyone it’s forwarded to. Check the setting before you paste it.",
       "Mention attachments in the text (“I’ve attached the signed form”). It reminds you to attach it, and many apps warn you if you write “attached” and forget the file. Name files so they make sense to the reader: `2026-12-04_garden-schedule.pdf`, not `scan0003.pdf`.",
       {h:"Your turn 3"},
-      "Ana needs four club members to add comments to a draft newsletter by Friday 11 December. The file is called `Document (3).docx`. Write two things in your notes: a better file name, and the two or three sentences of her email that go with the share link."
+      "Ana needs four club members to add comments to a draft newsletter by Friday, December 11. The file is called `Document (3).docx`. Write two things in your notes: a better file name, and the two or three sentences of her email that go with the share link."
     ]},
     {h:"Answer to Your turn 3", body:[
-      {ex:"File name: 2026-12_club-newsletter-draft.docx\n\nHi all,\nHere is the link to the December newsletter draft. You can add comments, but not change the text. Could you add your comments by Friday 11 December?\n[link]", label:"A model answer"},
+      {ex:"File name: 2026-12_club-newsletter-draft.docx\n\nHi all,\nHere is the link to the December newsletter draft. You can add comments, but not change the text. Could you add your comments by Friday, December 11?\n[link]", label:"A model answer"},
       "Check yours: the file name says what it is and when, without “final” or “(3)”; the email says what the link is, what people can do with it, and by when. It sends a link, not an attachment, because four people will comment on one copy."
     ]}
    ],
@@ -292,7 +292,7 @@ ICA.addUnit({
       "\n\n",{t:"Hello everyone,", flag:false, why:"A friendly greeting for a club is fine."},
       "\n\n",{t:"Saturday’s hike now starts at 10:00, not 9:00, because the parking lot opens later.", flag:false, why:"Clear and specific: the change, the new time and the reason, in one sentence."},
       " ",{t:"Also, can someone bring a first-aid kit, who wants to organize December, and has anyone seen my blue water bottle?", flag:true, why:"Three unrelated asks in one sentence. People will answer the easiest one. The December question deserves its own email."},
-      "\n\nPlease reply ",{t:"by 11/12", flag:true, why:"11/12 means 11 December in many countries and November 12 in others. “by Thursday 12 November” can’t be misread."},
+      "\n\nPlease reply ",{t:"by 11/12", flag:true, why:"11/12 means 11 December in many countries and November 12 in others. “by Thursday, November 12” can’t be misread."},
       " if you need a ride.\n\n",{t:"See you there,\nTomás", flag:false, why:"A normal, friendly close with his name."}
     ]},
     {id:"t1u11-l6-x1", after:3, type:"mcq", q:"Sione was in Bcc on an email from the club secretary to the whole committee. He wants to say “Thanks, noted” to the secretary. What should he do?", options:[
@@ -376,13 +376,13 @@ ICA.addUnit({
         ["`subject:invoice`","Emails with “invoice” in the subject"],
         ["`has:attachment` · `filename:pdf`","Emails with attachments · with PDF attachments"],
         ["`larger:10M`","Emails bigger than 10 MB, useful when storage is full"],
-        ["`older_than:1y` · `after:2026/01/01` · `before:2026/06/01`","Older than a year · received after 1 January 2026 · received before 1 June 2026"],
+        ["`older_than:1y` · `after:2026/01/01` · `before:2026/06/01`","Older than a year · received after January 1, 2026 · received before June 1, 2026"],
         ["`\"hall booking\"` · `-newsletter`","That exact phrase · without that word"],
         ["`in:anywhere`","Search everything, including Spam and Trash"]
       ]},
       "You can combine operators: `from:landlord has:attachment after:2026/01/01` finds every attachment your landlord sent this year.",
       "Other apps do the same job in other ways. **Outlook** has a **Filters** button next to the search box (From, Subject, dates, a **Has attachments** box). **Apple Mail** offers suggestions as you type, such as “From: Mei” or “Subject contains: invoice”. **Thunderbird** has a Quick Filter bar for the current folder. If you use one of these, try the same searches with its own buttons.",
-      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. Total time: 20 seconds, no folders needed.", label:"Worked example: finding instead of filing"},
+      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. It takes him about 20 seconds, and he needs no folders.", label:"Worked example: finding instead of filing"},
       {h:"Your turn 3"},
       "In your email app’s search box, run two searches and write down how many results each one gives:",
       {ol:[
@@ -509,14 +509,14 @@ ICA.addUnit({
       "An [[out-of-office|out-of-office]] reply answers incoming emails for you while you’re away. Gmail calls it a **vacation responder**, and Outlook calls it **automatic replies**. Gmail, for example, sends it to each sender the first time they write. It sends it again only if they write after four days, or if you edit the message.",
       "A good out-of-office message says three things:",
       {ol:["When you’re back.","Who to contact for urgent matters (with that person’s permission).","That replies will be slower, without a long apology."]},
-      {ex:"Subject: Away until Monday 30 November\n\nThanks for your email. I’m away until Monday 30 November and will reply after that.\nFor urgent schedule questions, please contact Mei Chen at schedule@example.org.\n\nAna", label:"A short out-of-office reply"},
+      {ex:"Subject: Away until Monday, November 30\n\nThanks for your email. I’m away until Monday, November 30 and will reply after that.\nFor urgent schedule questions, please contact Mei Chen at schedule@example.org.\n\nAna", label:"A short out-of-office reply"},
       "Leave out where you are and why. An automatic reply goes to anyone who writes, including strangers and scammers. “I’m on vacation abroad for three weeks” tells them your home may be empty. Work accounts often let you send a fuller message inside your organization and a shorter one to outsiders.",
       "Set it in your provider’s app or website, so it works while your devices are off. The Gmail and Outlook phone apps can do it. Thunderbird and Apple Mail on a Mac can only reply while the computer is on and the app is open, so iCloud Mail users set an **Auto-Reply** at icloud.com instead.",
       {h:"Your turn 3"},
-      "Write an out-of-office message for yourself in your notes. You will be away from Monday 21 December to Monday 4 January, and back on Tuesday 5 January. Choose a real or made-up person for urgent questions. Use the three parts: when you’re back, who to contact for urgent matters, and that replies will be slower."
+      "Write an out-of-office message for yourself in your notes. You will be away from Monday, December 21 to Monday, January 4, and back on Tuesday, January 5. Choose a real or made-up person for urgent questions. Use the three parts: when you’re back, who to contact for urgent matters, and that replies will be slower."
     ]},
     {h:"Answer to Your turn 3", body:[
-      {ex:"Subject: Away until Tuesday 5 January\n\nThanks for your email. I’m away until Tuesday 5 January and will reply after that.\nFor anything urgent, please contact Kenji Mori at kenji.mori@example.org.\n\nFatima", label:"A model answer"},
+      {ex:"Subject: Away until Tuesday, January 5\n\nThanks for your email. I’m away until Tuesday, January 5 and will reply after that.\nFor anything urgent, please contact Kenji Mori at kenji.mori@example.org.\n\nFatima", label:"A model answer"},
       "Check yours: it gives the return date, an urgent contact, and nothing about where you are or that your home is empty. No personal phone number either: an automatic reply goes to everyone, including spammers."
     ]},
     {h:"Notifications and a routine you can keep", body:[
@@ -562,12 +562,12 @@ ICA.addUnit({
       {t:"A weekly newsletter from a bookstore you joined years ago and no longer read", b:1, why:"You signed up, so unsubscribing is the honest fix and stops it at the source."},
       {t:"An email from a stranger offering cheap watches, sent to thousands of addresses", b:2, why:"Unwanted bulk mail you never asked for: report it as spam so the filter improves for everyone."},
       {t:"An “account suspended” email from a fake address asking you to sign in through a link", b:3, why:"It’s trying to steal your password, so report it as phishing (not just spam) and don’t click."},
-      {t:"A finished conversation with your landlord agreeing the repair date", b:0, why:"You might need it later as a record, so archive rather than delete."},
+      {t:"A finished conversation with your landlord agreeing on the repair date", b:0, why:"You might need it later as a record, so archive rather than delete."},
       {t:"A charity mailing list you joined at an event but don’t want any more", b:1, why:"It’s a real list you joined; unsubscribe through the app’s button or the email’s footer."}
     ]},
     {id:"t1u11-l2-x5", after:5, type:"spot", q:"Kenji is setting up an out-of-office reply that goes to anyone who emails him. Tap the parts he should change.", ask:"should change", parts:[
       {t:"Thanks for your email.", flag:false, why:"A polite, neutral opening."},
-      " ",{t:"I’m back on Monday 30 November", flag:false, why:"The return date is the most useful information in an out-of-office reply."},
+      " ",{t:"I’m back on Monday, November 30", flag:false, why:"The return date is the most useful information in an out-of-office reply."},
       " ",{t:"after three weeks backpacking in Peru, so the apartment is empty until then.", flag:true, why:"This tells strangers, including scammers, that his home is empty and for how long. Leave out where and why."},
       "\n",{t:"For urgent invoices, contact Lucía at accounts@example.com.", flag:false, why:"A named contact for urgent matters (with her agreement) helps people and protects his work."},
       "\n",{t:"My personal cell is 555-0146, call any time.", flag:true, why:"An automatic reply goes to everyone, including spammers. Don’t publish a personal number, and “any time” defeats the point of a break."},
@@ -635,7 +635,7 @@ ICA.addUnit({
         "**Android:** **Settings → System → Date & time**, and turn on the automatic time zone (Samsung: **Settings → General management → Date and time**).",
         "**iPhone:** **Settings → General → Date & Time → Set Automatically**.",
         "**Windows 11:** **Settings → Time & language → Date & time**, and turn on **Set time zone automatically**.",
-        "**Google Calendar app:** **Settings → General**, and check **Use device time zone** is on."
+        "**Google Calendar app:** **Settings → General**, and check that **Use device time zone** is on."
       ]},
       {h:"Your turn 2"},
       "Make a practice event that repeats every week, called “Weekly practice”. Then open next week’s copy only and move it one hour later. On a phone: tap the event, tap **Edit** (or the pencil icon), change the start and end times, and tap **Save** (iPhone: **Done**). When the app asks, choose **This event** (iPhone: **Save for This Event Only**). Finally, check that the week after that is still at the old time."
@@ -670,10 +670,10 @@ ICA.addUnit({
       ]},
       "When most people can make one option, send the invitation for that time.",
       {h:"Your turn 3"},
-      "In your notes, write the invitation for this event. Sione’s book club meets on Thursday 14 January 2027, 19:00–20:30, at the town library, room 2. They will choose the next three books, and members should bring one suggestion. Write the **title**, the **place** and a **description** of two or three lines."
+      "In your notes, write the invitation for this event. Sione’s book club meets on Thursday, January 14, 2027, 19:00–20:30, at the town library, room 2. They will choose the next three books, and members should bring one suggestion. Write the **title**, the **place** and a **description** of two or three lines."
     ]},
     {h:"Answer to Your turn 3", body:[
-      {ex:"Title: Book club: choose the next three books\nWhen: Thursday 14 January 2027, 19:00–20:30\nWhere: Town library, room 2\nDescription: We’ll choose the next three books. Please bring one suggestion, with a sentence on why you like it. Reply Yes or No so I know how many chairs to set out.", label:"A model answer"},
+      {ex:"Title: Book club: choose the next three books\nWhen: Thursday, January 14, 2027, 19:00–20:30\nWhere: Town library, room 2\nDescription: We’ll choose the next three books. Please bring one suggestion, with a sentence on why you like it. Reply Yes or No so I know how many chairs to set out.", label:"A model answer"},
       "Check yours: the title says what the meeting is for, the place is exact, and the description says what to bring and asks people to answer."
     ]}
    ],
@@ -714,7 +714,7 @@ ICA.addUnit({
    apply:{intro:"Choose your calendar app with the buttons below. Each step says when it needs a computer.", tasks:[
      {t:"Check your calendar’s time zone", app:{
        ms:["**Outlook app:** the app uses your phone’s time zone. Check it in your phone’s settings (see the lesson).","**On a computer:** **Settings** (gear) → **Calendar → View**, and check **Display my calendar in time zone** is your own zone."],
-       google:["**Google Calendar app:** tap **☰ → Settings → General** and check **Use device time zone** is on.","**On a computer:** **Settings** (gear) → **Settings → General → Time zone**, and check **Primary time zone**."],
+       google:["**Google Calendar app:** tap **☰ → Settings → General** and check that **Use device time zone** is on.","**On a computer:** **Settings** (gear) → **Settings → General → Time zone**, and check **Primary time zone**."],
        libre:["Thunderbird’s calendar is a computer app: open **Settings** → **Calendar** and check the **Time zone** setting."],
        apple:["**iPhone:** **Settings → General → Date & Time** and check **Set Automatically** is on.","**On a Mac:** **System Settings → General → Date & Time**."]
      }},
@@ -750,7 +750,7 @@ ICA.addUnit({
       "This lesson writes times on the [[24-hour-clock]]. The hours go from 00:00 (midnight) to 23:59. Morning hours look the same as on a 12-hour clock: 09:00 is 9 am. From 13:00 onward, take away 12 to get the afternoon or evening time: 14:00 is 2 pm, and 19:30 is 7:30 pm.",
       "A [[time-zone]] is a region that uses the same clock time. Because the Earth turns, places see the sun at different times. The reference clock is [[utc|UTC]] (Coordinated Universal Time). UTC doesn’t belong to any country, and it never changes for summer.",
       "Every local time has a [[utc-offset]]: how many hours it is ahead of UTC (written +) or behind UTC (written −). Tokyo is UTC+9: its clocks show 9 hours later than UTC. New York in winter is UTC−5: 5 hours earlier. Most offsets are whole hours, but not all: India is UTC+5:30 and Nepal is UTC+5:45.",
-      {fig:'<svg viewBox="0 0 340 404"><rect class="d-lup" x="10" y="10" width="320" height="50" rx="9" stroke-width="2"/><text x="170" y="31" text-anchor="middle">One call at 14:00 UTC</text><text class="s" x="170" y="50" text-anchor="middle">Tuesday 17 November 2026</text><text class="s" x="18" y="80">City</text><text class="s" x="200" y="80" text-anchor="middle">Offset</text><text class="s" x="322" y="80" text-anchor="end">Local time</text><rect class="d-panel" x="10" y="88" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="110">Los Angeles</text><text class="s" x="200" y="110" text-anchor="middle">UTC−8</text><text x="322" y="110" text-anchor="end">Tue 06:00</text><rect class="d-panel" x="10" y="126" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="148">New York</text><text class="s" x="200" y="148" text-anchor="middle">UTC−5</text><text x="322" y="148" text-anchor="end">Tue 09:00</text><rect class="d-gold" x="10" y="164" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="186">London</text><text class="s" x="200" y="186" text-anchor="middle">UTC+0</text><text x="322" y="186" text-anchor="end">Tue 14:00</text><rect class="d-panel" x="10" y="202" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="224">Lagos</text><text class="s" x="200" y="224" text-anchor="middle">UTC+1</text><text x="322" y="224" text-anchor="end">Tue 15:00</text><rect class="d-panel" x="10" y="240" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="262">Mumbai</text><text class="s" x="200" y="262" text-anchor="middle">UTC+5:30</text><text x="322" y="262" text-anchor="end">Tue 19:30</text><rect class="d-panel" x="10" y="278" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="300">Tokyo</text><text class="s" x="200" y="300" text-anchor="middle">UTC+9</text><text x="322" y="300" text-anchor="end">Tue 23:00</text><rect class="d-rose" x="10" y="316" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="338">Auckland</text><text class="s" x="200" y="338" text-anchor="middle">UTC+13</text><text x="322" y="338" text-anchor="end">Wed 03:00</text><text class="s" x="170" y="374" text-anchor="middle">Offsets shown are for this date. They change</text><text class="s" x="170" y="392" text-anchor="middle">where clocks move for daylight saving.</text></svg>', alt:"One call at 14:00 UTC on Tuesday 17 November 2026, shown in seven cities. Los Angeles UTC−8, Tuesday 06:00. New York UTC−5, Tuesday 09:00. London UTC+0, Tuesday 14:00 (highlighted). Lagos UTC+1, Tuesday 15:00. Mumbai UTC+5:30, Tuesday 19:30. Tokyo UTC+9, Tuesday 23:00. Auckland UTC+13, Wednesday 03:00 (highlighted: the next day). Offsets are for this date. They change where clocks move for daylight saving.", cap:"The same moment in seven places. Places ahead of UTC show a later time; places behind show an earlier one."}
+      {fig:'<svg viewBox="0 0 340 404"><rect class="d-lup" x="10" y="10" width="320" height="50" rx="9" stroke-width="2"/><text x="170" y="31" text-anchor="middle">One call at 14:00 UTC</text><text class="s" x="170" y="50" text-anchor="middle">Tuesday, November 17, 2026</text><text class="s" x="18" y="80">City</text><text class="s" x="200" y="80" text-anchor="middle">Offset</text><text class="s" x="322" y="80" text-anchor="end">Local time</text><rect class="d-panel" x="10" y="88" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="110">Los Angeles</text><text class="s" x="200" y="110" text-anchor="middle">UTC−8</text><text x="322" y="110" text-anchor="end">Tue 06:00</text><rect class="d-panel" x="10" y="126" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="148">New York</text><text class="s" x="200" y="148" text-anchor="middle">UTC−5</text><text x="322" y="148" text-anchor="end">Tue 09:00</text><rect class="d-gold" x="10" y="164" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="186">London</text><text class="s" x="200" y="186" text-anchor="middle">UTC+0</text><text x="322" y="186" text-anchor="end">Tue 14:00</text><rect class="d-panel" x="10" y="202" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="224">Lagos</text><text class="s" x="200" y="224" text-anchor="middle">UTC+1</text><text x="322" y="224" text-anchor="end">Tue 15:00</text><rect class="d-panel" x="10" y="240" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="262">Mumbai</text><text class="s" x="200" y="262" text-anchor="middle">UTC+5:30</text><text x="322" y="262" text-anchor="end">Tue 19:30</text><rect class="d-panel" x="10" y="278" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="300">Tokyo</text><text class="s" x="200" y="300" text-anchor="middle">UTC+9</text><text x="322" y="300" text-anchor="end">Tue 23:00</text><rect class="d-rose" x="10" y="316" width="320" height="34" rx="6" stroke-width="1.5"/><text x="18" y="338">Auckland</text><text class="s" x="200" y="338" text-anchor="middle">UTC+13</text><text x="322" y="338" text-anchor="end">Wed 03:00</text><text class="s" x="170" y="374" text-anchor="middle">Offsets shown are for this date. They change</text><text class="s" x="170" y="392" text-anchor="middle">where clocks move for daylight saving.</text></svg>', alt:"One call at 14:00 UTC on Tuesday, November 17, 2026, shown in seven cities. Los Angeles UTC−8, Tuesday 06:00. New York UTC−5, Tuesday 09:00. London UTC+0, Tuesday 14:00 (highlighted). Lagos UTC+1, Tuesday 15:00. Mumbai UTC+5:30, Tuesday 19:30. Tokyo UTC+9, Tuesday 23:00. Auckland UTC+13, Wednesday 03:00 (highlighted: the next day). Offsets are for this date. They change where clocks move for daylight saving.", cap:"The same moment in seven places. Places ahead of UTC show a later time; places behind show an earlier one."}
     ]},
     {h:"Converting in two steps", body:[
       "To convert a time from one place to another, go through UTC in two steps. Use words first:",
@@ -760,7 +760,7 @@ ICA.addUnit({
         ["2. From UTC to the second place","Add the hours","Take the hours away"]
       ]},
       "A memory aid: places ahead of UTC have later clocks, so going **to** UTC moves the clock back.",
-      {ex:"Priya is in Mumbai (UTC+5:30). A webinar is at 09:00 in New York (UTC−5) on 17 November.\n\nStep 1, New York to UTC: New York is 5 hours behind UTC, so add 5 hours.\n09:00 + 5 hours = 14:00 UTC.\n\nStep 2, UTC to Mumbai: Mumbai is 5½ hours ahead, so add 5 hours 30 minutes.\n14:00 + 5:30 = 19:30.\n\nThe webinar starts at 19:30 (7:30 pm) Priya’s time, the same evening.", label:"Worked example: converting through UTC"},
+      {ex:"Priya is in Mumbai (UTC+5:30). A webinar is at 09:00 in New York (UTC−5) on November 17.\n\nStep 1, New York to UTC: New York is 5 hours behind UTC, so add 5 hours.\n09:00 + 5 hours = 14:00 UTC.\n\nStep 2, UTC to Mumbai: Mumbai is 5½ hours ahead, so add 5 hours 30 minutes.\n14:00 + 5:30 = 19:30.\n\nThe webinar starts at 19:30 (7:30 pm) Priya’s time, the same evening.", label:"Worked example: converting through UTC"},
       "If you like formulas, the same two steps are: **UTC = local time − offset**, then **other local time = UTC + other offset**. With a minus offset, “− (−5)” means adding 5. The words in the table do the same job.",
       {h:"Your turn 1"},
       "Amara is in Lagos (UTC+1). She has a call at 15:00 her time. Her colleague Kenji is in Tokyo (UTC+9). Work out the time for Kenji, in two steps. Write both steps in your notes."
@@ -775,12 +775,12 @@ ICA.addUnit({
         "**If your answer is 24:00 or more**, take away 24. It is that time on the **next** day.",
         "**If your answer is below 00:00** (you had to take away more hours than you had), add 24. It is that time on the **day before**."
       ]},
-      {ex:"Tomás is in Los Angeles (UTC−8 in November). He wants to call Hana in Tokyo (UTC+9) at 20:00 on Tuesday 17 November, his time.\n\nStep 1, Los Angeles to UTC: 8 hours behind, so add 8.\n20:00 + 8 hours = 28:00. That is 24:00 or more, so take away 24: 04:00 UTC on Wednesday 18 November.\n\nStep 2, UTC to Tokyo: 9 hours ahead, so add 9.\n04:00 + 9 hours = 13:00 on Wednesday 18 November.\n\nFor Hana, the call is at 13:00 (1 pm) on Wednesday, the day after Tomás’s Tuesday evening.", label:"Worked example: a call on the next day"},
+      {ex:"Tomás is in Los Angeles (UTC−8 in November). He wants to call Hana in Tokyo (UTC+9) at 20:00 on Tuesday, November 17, his time.\n\nStep 1, Los Angeles to UTC: 8 hours behind, so add 8.\n20:00 + 8 hours = 28:00. That is 24:00 or more, so take away 24: 04:00 UTC on Wednesday, November 18.\n\nStep 2, UTC to Tokyo: 9 hours ahead, so add 9.\n04:00 + 9 hours = 13:00 on Wednesday, November 18.\n\nFor Hana, the call is at 13:00 (1 pm) on Wednesday, the day after Tomás’s Tuesday evening.", label:"Worked example: a call on the next day"},
       {h:"Your turn 2"},
-      "Sione is in Auckland (UTC+13 in December). He sends a message at 08:00 on Tuesday 8 December, his time. What time and day is it for Lucía in London (UTC+0)? Write both steps."
+      "Sione is in Auckland (UTC+13 in December). He sends a message at 08:00 on Tuesday, December 8, his time. What time and day is it for Lucía in London (UTC+0)? Write both steps."
     ]},
     {h:"Answer to Your turn 2", body:[
-      {ex:"Step 1, Auckland to UTC: 13 hours ahead, so take 13 hours away.\n08:00 − 13 hours: there are only 8 hours to take, so the answer is below 00:00.\n8 − 13 = −5. Add 24: −5 + 24 = 19. That is 19:00 UTC on the day before, Monday 7 December.\n\nStep 2, UTC to London: London is UTC+0 in December, so nothing changes.\n\nFor Lucía it is 19:00 (7 pm) on Monday 7 December.", label:"Answer"},
+      {ex:"Step 1, Auckland to UTC: 13 hours ahead, so take 13 hours away.\n08:00 − 13 hours: there are only 8 hours to take, so the answer is below 00:00.\n8 − 13 = −5. Add 24: −5 + 24 = 19. That is 19:00 UTC on the day before, Monday, December 7.\n\nStep 2, UTC to London: London is UTC+0 in December, so nothing changes.\n\nFor Lucía it is 19:00 (7 pm) on Monday, December 7.", label:"Answer"},
       "Sione’s Tuesday morning is Lucía’s Monday evening. If you got 21:00 on Tuesday, you added 13 hours instead of taking them away."
     ]},
     {h:"Daylight saving: the clocks that move", body:[
@@ -791,22 +791,22 @@ ICA.addUnit({
         "**Places that use it change on different dates.** The United States changes on the second Sunday of March and the first Sunday of November. The European Union and the UK change on the last Sunday of March and the last Sunday of October.",
         "**The southern half of the world does it in the opposite season.** Places such as New Zealand, Chile and most of south-eastern Australia move clocks forward around September or October and back around April."
       ]},
-      {fig:'<svg viewBox="0 0 340 384"><text x="170" y="22" text-anchor="middle">How far is New York behind London?</text><text class="s" x="170" y="40" text-anchor="middle">2026 · segments not to scale</text><rect class="d-sage" x="10" y="54" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="87" text-anchor="middle">5 h</text><text x="84" y="76">1 Jan – 7 Mar</text><text class="s" x="84" y="96">both on winter time</text><rect class="d-rose" x="10" y="118" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="151" text-anchor="middle">4 h</text><text x="84" y="140">8 Mar – 28 Mar</text><text class="s" x="84" y="160">US clocks forward; UK not yet</text><rect class="d-sage" x="10" y="182" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="215" text-anchor="middle">5 h</text><text x="84" y="204">29 Mar – 24 Oct</text><text class="s" x="84" y="224">both on summer time</text><rect class="d-rose" x="10" y="246" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="279" text-anchor="middle">4 h</text><text x="84" y="268">25 Oct – 31 Oct</text><text class="s" x="84" y="288">UK clocks back; US not yet</text><rect class="d-sage" x="10" y="310" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="343" text-anchor="middle">5 h</text><text x="84" y="332">1 Nov – 31 Dec</text><text class="s" x="84" y="352">both on winter time</text></svg>', alt:"Five stacked segments for 2026 showing how many hours New York is behind London. Segment 1, 1 January to 7 March: 5 hours, both on winter time. Segment 2, 8 to 28 March: 4 hours, because US clocks have gone forward but UK clocks have not. Segment 3, 29 March to 24 October: 5 hours, both on summer time. Segment 4, 25 to 31 October: 4 hours, because UK clocks have gone back but US clocks have not. Segment 5, 1 November to 31 December: 5 hours, both on winter time.", cap:"Because the US and UK change clocks on different Sundays, the gap is 4 hours for about four weeks a year."},
+      {fig:'<svg viewBox="0 0 340 384"><text x="170" y="22" text-anchor="middle">How far is New York behind London?</text><text class="s" x="170" y="40" text-anchor="middle">2026 · segments not to scale</text><rect class="d-sage" x="10" y="54" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="87" text-anchor="middle">5 h</text><text x="84" y="76">Jan 1 – Mar 7</text><text class="s" x="84" y="96">both on winter time</text><rect class="d-rose" x="10" y="118" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="151" text-anchor="middle">4 h</text><text x="84" y="140">Mar 8 – Mar 28</text><text class="s" x="84" y="160">US clocks forward; UK not yet</text><rect class="d-sage" x="10" y="182" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="215" text-anchor="middle">5 h</text><text x="84" y="204">Mar 29 – Oct 24</text><text class="s" x="84" y="224">both on summer time</text><rect class="d-rose" x="10" y="246" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="279" text-anchor="middle">4 h</text><text x="84" y="268">Oct 25 – Oct 31</text><text class="s" x="84" y="288">UK clocks back; US not yet</text><rect class="d-sage" x="10" y="310" width="62" height="56" rx="6" stroke-width="2"/><text x="41" y="343" text-anchor="middle">5 h</text><text x="84" y="332">Nov 1 – Dec 31</text><text class="s" x="84" y="352">both on winter time</text></svg>', alt:"Five stacked segments for 2026 showing how many hours New York is behind London. Segment 1, January 1 to March 7: 5 hours, both on winter time. Segment 2, March 8 to 28: 4 hours, because US clocks have gone forward but UK clocks have not. Segment 3, March 29 to October 24: 5 hours, both on summer time. Segment 4, October 25 to 31: 4 hours, because UK clocks have gone back but US clocks have not. Segment 5, November 1 to December 31: 5 hours, both on winter time.", cap:"Because the US and UK change clocks on different Sundays, the gap is 4 hours for about four weeks a year."},
       "So a weekly call fixed at 10:00 New York time is 15:00 in London most of the year, but 14:00 for those few weeks. People in places without daylight saving see their meetings move by an hour twice a year, because someone else’s clocks moved.",
       {h:"Your turn 3"},
       "Mei runs a call at 16:00 London time. What time is it in New York on these two days? Use the offsets given, and write both steps for each.",
       {ol:[
-        "Wednesday 15 July 2026: London UTC+1, New York UTC−4.",
-        "Wednesday 28 October 2026: London UTC+0 (UK clocks went back on 25 October), New York still UTC−4."
+        "Wednesday, July 15, 2026: London UTC+1, New York UTC−4.",
+        "Wednesday, October 28, 2026: London UTC+0 (UK clocks went back on October 25), New York still UTC−4."
       ]}
     ]},
     {h:"Answer to Your turn 3", body:[
       {table:[
         ["Day","Step 1: London to UTC","Step 2: UTC to New York"],
-        ["15 July","16:00 − 1 hour = 15:00 UTC","15:00 − 4 hours = 11:00"],
-        ["28 October","16:00 − 0 hours = 16:00 UTC","16:00 − 4 hours = 12:00"]
+        ["July 15","16:00 − 1 hour = 15:00 UTC","15:00 − 4 hours = 11:00"],
+        ["October 28","16:00 − 0 hours = 16:00 UTC","16:00 − 4 hours = 12:00"]
       ]},
-      "The call is at 11:00 in July but 12:00 on 28 October. The UK changed its clocks on 25 October, and the US didn’t change until 1 November, so for that week the gap was 4 hours instead of 5."
+      "The call is at 11:00 in July but 12:00 on October 28. The UK changed its clocks on October 25, and the US didn’t change until November 1, so for that week the gap was 4 hours instead of 5."
     ]},
     {h:"Check with a tool, and schedule fairly", body:[
       "The two-step method helps you understand what is happening. In daily life, let a tool check your sums:",
@@ -818,7 +818,7 @@ ICA.addUnit({
       "When you do write a time for people in different places:",
       {list:[
         "**Name the zone with a city or UTC, not an abbreviation.** “CST” can mean US Central Standard Time or China Standard Time, which are 14 hours apart. “16:00 UTC” or “10:00 Mexico City time” can’t be misread.",
-        "**Write the date in words** when the date might change: “Wednesday 18 November”.",
+        "**Write the date in words** when the date might change: “Wednesday, November 18”.",
         "**Share the early and late slots.** If there’s no comfortable time for everyone, take turns."
       ]},
       {ex:"Mei (Singapore, UTC+8), Tomás (Mexico City, UTC−6, no daylight saving) and Fatima (Berlin, UTC+1 in November) need a monthly call.\n\nTry 14:00 UTC: Tomás 08:00 · Fatima 15:00 · Mei 22:00.\nTry 13:00 UTC: Tomás 07:00 · Fatima 14:00 · Mei 21:00.\n\nNo slot is perfect. 13:00 UTC is early for Tomás and evening for Mei, but nobody has to join in the middle of the night. They choose it. In summer Berlin moves to UTC+2, so Fatima’s time becomes 15:00, while Tomás’s and Mei’s stay the same. After a few months, they ask Tomás and Mei whether the early and late times still work.", label:"Worked example: a fair time across three zones"},
@@ -849,9 +849,9 @@ ICA.addUnit({
     {id:"t1u11-l8-x3", after:4, type:"number", q:"Kenji is in New York (UTC−5). He sends a message at 21:00 on Friday. What time is it in Singapore (UTC+8)? Give the hour on the 24-hour clock. (Think about the day too.)", answer:10, tol:0, unit:"(hour, Singapore)", why:"Step 1: New York is 5 hours behind, so add 5: 21:00 + 5 = 26:00. That is 24 or more, so take away 24: 02:00 UTC on Saturday. Step 2: Singapore is 8 hours ahead, so add 8: 02:00 + 8 = 10:00. It is 10:00 on Saturday morning in Singapore.", wrongs:[
       {v:34, tol:0, why:"21 + 5 + 8 = 34 is past 24. Take away 24: 34 − 24 = 10, on the next day."},
       {v:26, tol:0, why:"26:00 isn’t a time on the clock. Take away 24 to get 02:00 UTC on the next day, then add Singapore’s 8 hours."},
-      {v:8, tol:0, why:"You went the wrong way in one step. New York is behind UTC (add 5), and Singapore is ahead of UTC (add 8)."}
+      {v:8, tol:0, why:"You went the wrong way in both steps (21 − 5 − 8 = 8). New York is behind UTC, so add 5, and Singapore is ahead of UTC, so add 8."}
     ]},
-    {id:"t1u11-l3-x2", after:6, type:"number", q:"On Wednesday 28 October 2026, how many hours ahead of New York is London? (UK clocks went back on Sunday 25 October; US clocks go back on Sunday 1 November.)", answer:4, tol:0, unit:"hours", why:"After 25 October, London is back on winter time, UTC+0. New York is still on summer time until 1 November, UTC−4. So the gap is 4 hours, not the usual 5.", wrongs:[
+    {id:"t1u11-l3-x2", after:6, type:"number", q:"On Wednesday, October 28, 2026, how many hours ahead of New York is London? (UK clocks went back on Sunday, October 25; US clocks go back on Sunday, November 1.)", answer:4, tol:0, unit:"hours", why:"After October 25, London is back on winter time, UTC+0. New York is still on summer time until November 1, UTC−4. So the gap is 4 hours, not the usual 5.", wrongs:[
       {v:5, tol:0, why:"5 hours is the usual gap, but this week the UK has changed its clocks and the US hasn’t yet, so the gap is 4."},
       {v:6, tol:0, why:"The gap never reaches 6 hours. In this week London is UTC+0 and New York UTC−4: a difference of 4."}
     ]},
@@ -901,28 +901,28 @@ ICA.addUnit({
     ]},
     {h:"An agenda people can use", body:[
       "If it does need to be a meeting, write an [[agenda]]: the purpose, the topics with rough times, any decisions needed, and what to read beforehand. Put it in the invitation. It helps people decide whether they need to come, lets them prepare, and keeps the meeting on track.",
-      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree the December schedule and who leads each Saturday.\n1. Changes since November (5 min), Hana\n2. Saturday leads: volunteers needed (15 min)\n3. Holiday opening hours: decision (10 min)\nBefore the call: add your availability to the shared schedule sheet.", label:"An agenda in the invitation"},
+      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree on the December schedule and who leads each Saturday.\n1. Changes since November (5 min), Hana\n2. Saturday leads: volunteers needed (15 min)\n3. Holiday opening hours: decision (10 min)\nBefore the call: add your availability to the shared schedule sheet.", label:"An agenda in the invitation"},
       "Invite only people who need to be there. Others can read the notes.",
       {h:"Your turn 1"},
-      "Write an agenda in your notes for this meeting. A neighborhood group has 45 minutes on a video call to plan a street cleanup in January. They must choose a date, decide who brings bags and gloves, and agree how to tell the neighbors. Write a title with the length, a one-line purpose, the topics with times, and what to do before the call."
+      "Write an agenda in your notes for this meeting. A neighborhood group has 45 minutes on a video call to plan a street cleanup in January. They must choose a date, decide who brings bags and gloves, and agree on how to tell the neighbors. Write a title with the length, a one-line purpose, the topics with times, and what to do before the call."
     ]},
     {h:"Answer to Your turn 1", body:[
       {ex:"Title: Street cleanup planning (45 min)\nPurpose: choose the date, the supplies and how we tell neighbors.\n1. Choose a date in January: decision (15 min)\n2. Bags and gloves: who brings what (15 min)\n3. Telling neighbors: flyer, group chat or both (15 min)\nBefore the call: check which January Saturdays you are free.", label:"A model answer"},
       "Check yours: the times add up to the length, each decision is named, and people know what to prepare. Your topics may be in a different order. That is fine."
     ]},
     {h:"End with decisions and actions", body:[
-      "The last minutes of a meeting matter most. Agree two things out loud:",
+      "The last minutes of a meeting matter most. Agree on two things out loud:",
       {list:[
         "**Decisions:** what the group agreed.",
-        "**Actions:** who does what, by when. An [[action-item]] has three parts: a person, a task and a date. “Someone should print flyers” is not an action. “Kenji prints 50 flyers by Friday 8 January” is."
+        "**Actions:** who does what, by when. An [[action-item]] has three parts: a person, a task and a date. “Someone should print flyers” is not an action. “Kenji prints 50 flyers by Friday, January 8” is."
       ]},
       "Then send short notes: a few lines with the decisions and actions. Send them by email, or keep them in a shared document everyone can find (Lesson 10 helps you choose).",
       {h:"Your turn 2"},
       "Here is what happened in the cleanup meeting. Write the notes: the decisions, then the actions, each with a person, a task and a date.",
-      {ex:"They chose Saturday 16 January, 10:00–12:00. Ana said she would ask the city office for 40 bags by 9 January. Sione offered to bring gloves. They agreed to use both a flyer and the group chat. Fatima will make the flyer by 6 January, and Kenji will post it in the chat.", label:"What happened"}
+      {ex:"They chose Saturday, January 16, 10:00–12:00. Ana said she would ask the city office for 40 bags by January 9. Sione offered to bring gloves. They agreed to use both a flyer and the group chat. Fatima will make the flyer by January 6, and Kenji will post it in the chat.", label:"What happened"}
     ]},
     {h:"Answer to Your turn 2", body:[
-      {ex:"Street cleanup: notes\n\nDecisions\n· Cleanup on Saturday 16 January, 10:00–12:00.\n· We tell neighbors with a flyer and in the group chat.\n\nActions\n· Ana: ask the city office for 40 bags, by 9 January.\n· Sione: bring gloves, by 16 January.\n· Fatima: make the flyer, by 6 January.\n· Kenji: post the flyer in the group chat, after 6 January.", label:"A model answer"},
+      {ex:"Street cleanup: notes\n\nDecisions\n· Cleanup on Saturday, January 16, 10:00–12:00.\n· We tell neighbors with a flyer and in the group chat.\n\nActions\n· Ana: ask the city office for 40 bags, by January 9.\n· Sione: bring gloves, by January 16.\n· Fatima: make the flyer, by January 6.\n· Kenji: post the flyer in the group chat, after January 6.", label:"A model answer"},
       "Notice that Sione and Kenji had no date in the meeting. A good note-taker adds a sensible one, or asks. Every action needs a person, a task and a date."
     ]},
     {h:"Video calls on a phone and a computer", body:[
@@ -987,8 +987,8 @@ ICA.addUnit({
       {t:"Decide the meeting is needed: there’s a decision to discuss", why:"First check a meeting is the right tool; information-only updates don’t need one."},
       {t:"Send an invitation with the agenda and what to read beforehand", why:"The agenda lets people prepare and decide whether they need to attend."},
       {t:"Start on time and confirm the purpose", why:"Repeating the purpose keeps the discussion focused."},
-      {t:"Work through the agenda and agree decisions", why:"The middle of the meeting is for the discussion and decisions the agenda planned."},
-      {t:"Agree actions: who does what by when", why:"Decisions without a person and a date tend not to happen."},
+      {t:"Work through the agenda and agree on decisions", why:"The middle of the meeting is for the discussion and decisions the agenda planned."},
+      {t:"Agree on actions: who does what by when", why:"Decisions without a person and a date tend not to happen."},
       {t:"Share short notes with decisions and actions afterward", why:"Notes inform people who couldn’t attend and are a record to check later."}
     ]},
     {id:"t1u11-l3-x6", after:6, type:"mcq", q:"Kenji is about to share his screen in a call with a client, from his laptop. Which is the best preparation?", options:[
@@ -1007,7 +1007,7 @@ ICA.addUnit({
    apply:{intro:"Practice with your real tools before your next real meeting.", tasks:[
      {t:"Turn on captions in a test call", how:["If you didn’t finish Your turn 3, start a meeting with only yourself in your video app (the steps for Google Meet, Zoom and Teams are in Your turn 3). If you have no video app, do this task the next time you join a real call.","Find **Captions** or **CC** (on a phone often under **More**, **⋯**). Turn them on and check the caption language.","Say two sentences, including a name. Look at how well the captions handled the name: names and special words are where captions most often make mistakes."]},
      {t:"Share a single window (needs a computer)", how:["In a meeting with only yourself, select **Share** (or **Present now** in Google Meet).","Choose one window or one browser tab, not the entire screen.","Notice what the app shows to others. Stop sharing when you’re done."]},
-     {t:"Write an agenda for your next real meeting", write:"Title (topic + length): …\nPurpose (one sentence): …\nTopics with rough times and who leads: …\nDecisions needed: …\nRead before the meeting: …", how:["Pick a real meeting you’ll run or attend, or one you’d like to suggest.","Fill in the lines below.","If you’re the organizer, paste the agenda into the invitation."]}
+     {t:"Write an agenda for your next real meeting", write:"Title (topic and length): …\nPurpose (one sentence): …\nTopics with rough times and who leads: …\nDecisions needed: …\nRead before the meeting: …", how:["Pick a real meeting you’ll run or attend, or one you’d like to suggest.","Fill in the lines below.","If you’re the organizer, paste the agenda into the invitation."]}
    ], proof:"You know where mute, camera, captions and share are in your video app, and you have tried captions. You have a written agenda with a purpose, timings and decisions."},
    read:[
      {book:"wss", where:"Chapter 2, Section 2.6 “Collaboration”: “Collaborative Meetings”, “Professional Meeting Etiquette” and “Ethical Considerations for Recording”"}
@@ -1074,14 +1074,14 @@ ICA.addUnit({
       {list:[
         "**Describe the content, not the status.** `2026-11_garden-budget.xlsx` will stay true; `budget_FINAL_final2.xlsx` won’t. Version history does the job that “v2” and “final” try to do.",
         "**Don’t add your name to make your own copy.** `plan_Kenji-edits.docx` creates exactly the mess you’re trying to avoid. Edit the shared copy with suggestions turned on instead (Lesson 9).",
-        "**Agree where files go.** A short list of folders everyone uses (for example `01_admin`, `02_working`, `03_final`) and a one-page “read me” note save hours of searching."
+        "**Agree on where files go.** A short list of folders everyone uses (for example `01_admin`, `02_working`, `03_final`) and a one-page “read me” note save hours of searching."
       ]},
       {ex:"Before: Document (3).docx · minutes new.docx · Copy of schedule FINAL.xlsx\nAfter: 2026-11-04_committee-minutes.docx · 2026-12_volunteer-schedule.xlsx", label:"Renaming files in a shared folder", mono:true},
       {h:"Your turn 3"},
       "Write better names for these four files in a choir’s shared folder. Start each with a date (year first) where a date helps.",
       {ol:[
         "`scan0001.pdf`: the signed hall contract for 2027.",
-        "`concert stuff FINAL.docx`: the program for the concert on 12 December 2026.",
+        "`concert stuff FINAL.docx`: the program for the concert on December 12, 2026.",
         "`Copy of Copy of members.xlsx`: the current member list.",
         "`budget_Ana-edits.xlsx`: Ana’s changes to the 2027 budget."
       ]}
@@ -1295,7 +1295,7 @@ ICA.addUnit({
    learn:[
     {h:"Email, chat, meeting or document?", body:[
       {lead:"Many communication problems aren’t about writing badly. They’re about using the wrong channel."},
-      "One of them uses a group chat in a messaging app such as WhatsApp or Signal, or your team’s chat tool.",
+      "One Your turn in this lesson uses a group chat: your team’s chat tool, or a messaging app such as WhatsApp or Signal.",
       "Each kind of tool is good at something different:",
       {table:[
         ["Tool","Good for","Weak at"],
@@ -1307,11 +1307,11 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m115" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="10" y="10" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="34" text-anchor="middle">Disagreement, sensitive,</text><text class="s" x="104" y="52" text-anchor="middle">or needs live discussion?</text><path class="d-ink" d="M199,39 L240,39" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="31" text-anchor="middle">yes</text><rect class="d-rose" x="244" y="14" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="35" text-anchor="middle">Call or</text><text class="s" x="287" y="52" text-anchor="middle">meeting</text><path class="d-ink" d="M104,69 L104,92" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="85">no</text><rect class="d-gold" x="10" y="94" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="118" text-anchor="middle">Quick question or update</text><text class="s" x="104" y="136" text-anchor="middle">for your team?</text><path class="d-ink" d="M199,123 L240,123" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="115" text-anchor="middle">yes</text><rect class="d-lup" x="244" y="98" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="119" text-anchor="middle">Chat, in</text><text class="s" x="287" y="136" text-anchor="middle">a thread</text><path class="d-ink" d="M104,153 L104,176" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="169">no</text><rect class="d-gold" x="10" y="178" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="202" text-anchor="middle">Needs a record, or goes</text><text class="s" x="104" y="220" text-anchor="middle">outside your group?</text><path class="d-ink" d="M199,207 L240,207" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="199" text-anchor="middle">yes</text><rect class="d-panel" x="244" y="182" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="211" text-anchor="middle">Email</text><path class="d-ink" d="M104,237 L104,260" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="118" y="253">no</text><rect class="d-gold" x="10" y="262" width="188" height="58" rx="9" stroke-width="2"/><text class="s" x="104" y="286" text-anchor="middle">Will many people build</text><text class="s" x="104" y="304" text-anchor="middle">or keep it?</text><path class="d-ink" d="M199,291 L240,291" stroke-width="2" marker-end="url(#m115)"/><text class="s" x="219" y="283" text-anchor="middle">yes</text><rect class="d-sage" x="244" y="266" width="86" height="50" rx="9" stroke-width="2"/><text class="s" x="287" y="287" text-anchor="middle">Shared</text><text class="s" x="287" y="304" text-anchor="middle">document</text><text class="s" x="170" y="344" text-anchor="middle">A rule of thumb, not a law: teams agree their own.</text></svg>', alt:"A decision ladder. Is it a disagreement or a sensitive topic, or does it need live discussion? Yes: call or meeting. No: is it a quick question or update for your team? Yes: chat, in a thread. No: does it need a record, or go outside your group? Yes: email. No: will many people build or keep it? Yes: shared document. A note says this is a rule of thumb, not a law; teams agree their own.", cap:"Ask the questions in order. Many messages move between tools: a chat question can end in a decision recorded in a document."},
       "Often the answer is a combination. A chat discussion reaches a decision; someone records it in the shared plan; an email tells the funder. Moving information to the right place is part of the job.",
       {h:"Your turn 1"},
-      "Tomás posted this in his volunteer team’s chat channel: “To the furniture company: you delivered the wrong table on 3 December and nobody answers the phone. I want a refund.” The company isn’t in the chat. Decide which tool he should have used, and write its **subject line** and **first line** in your notes."
+      "Tomás posted this in his volunteer team’s chat channel: “To the furniture company: you delivered the wrong table on December 3 and nobody answers the phone. I want a refund.” The company isn’t in the chat. Decide which tool he should have used, and write its **subject line** and **first line** in your notes."
     ]},
     {h:"Answer to Your turn 1", body:[
       "**Email.** It is formal, it goes outside the group, and Tomás needs a record.",
-      {ex:"Subject: Wrong table delivered on 3 December: refund request\n\nDear customer service team,\nI’m writing to ask for a refund for the table you delivered on Thursday 3 December, which was not the one I ordered.", label:"A model answer"},
+      {ex:"Subject: Wrong table delivered on December 3: refund request\n\nDear customer service team,\nI’m writing to ask for a refund for the table you delivered on Thursday, December 3, which was not the one I ordered.", label:"A model answer"},
       "Check yours: the subject names the problem and the ask (Lesson 1), and the first line makes the request. The team chat could get a short update afterward: “I’ve emailed the furniture company about the wrong table.”"
     ]},
     {h:"How chat tools are organized", body:[
@@ -1332,7 +1332,7 @@ ICA.addUnit({
       "Messaging apps have a simpler version: **Reply**. In WhatsApp and Signal, touch and hold a message (or swipe it sideways) and choose **Reply**. Your answer then shows the message it answers.",
       "An [[mention|@mention]] (type @ and a name) notifies that person even if they don’t follow the group closely. Use it when you need **a specific person** to see or do something, and say what: “@Priya can you confirm the room by Thursday?”",
       "Most team tools also have mentions that notify many people at once. In Slack, **@channel** notifies everyone in the channel, and **@here** notifies only the members who are active right now. Teams has **@team** and **@channel**, and Google Chat has **@all**. Some other apps, such as Discord, use **@everyone**. These interrupt people, often on their phones. Save them for things that people need to know soon: “The hall is closed tomorrow, don’t come in.”",
-      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due 1 Dec. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true},
+      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due Dec 1. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true},
       "Notice the ✅. An [[emoji-reaction]] is a small picture added to someone’s message, such as 👍 or ✅. It says “seen” or “agreed” without adding another message for everyone to read.",
       {h:"Your turn 2"},
       "Use a real group: your team’s chat tool, or a family or friends group in WhatsApp, Signal or another messaging app. Find a recent message that needs an answer from one person. Reply to **that message** (thread or Reply), and @mention one person with a clear ask and a day. If the group wouldn’t welcome it, write the message in your notes instead."
@@ -1352,10 +1352,10 @@ ICA.addUnit({
       ]},
       "Decisions made in chat get buried under newer messages, and free plans may hide old ones. When a chat reaches a decision, write it where it lasts (a shared plan or a decisions list), then post a link back in the chat.",
       {h:"Your turn 3"},
-      "After 40 messages in the #choir channel, the group agreed: rehearsals move from Tuesday to Wednesday, 19:00–21:00, starting 13 January 2027, because the hall is booked on Tuesdays. Write two things in your notes: (1) the line for the choir’s shared decisions list, (2) the short chat message that points people to it."
+      "After 40 messages in the #choir channel, the group agreed: rehearsals move from Tuesday to Wednesday, 19:00–21:00, starting January 13, 2027, because the hall is booked on Tuesdays. Write two things in your notes: (1) the line for the choir’s shared decisions list, (2) the short chat message that points people to it."
     ]},
     {h:"Answer to Your turn 3", body:[
-      {ex:"(1) Decisions list\n2026-12-16 · Rehearsals move to Wednesdays, 19:00–21:00, from 13 January 2027. Reason: the hall is booked on Tuesdays. Agreed in #choir.\n\n(2) Chat message\nDecision recorded: rehearsals move to Wednesdays from 13 January. Details in the decisions list: [link]", label:"A model answer", mono:true},
+      {ex:"(1) Decisions list\n2026-12-16 · Rehearsals move to Wednesdays, 19:00–21:00, from January 13, 2027. Reason: the hall is booked on Tuesdays. Agreed in #choir.\n\n(2) Chat message\nDecision recorded: rehearsals move to Wednesdays from January 13. Details in the decisions list: [link]", label:"A model answer", mono:true},
       "Check yours: the record has the date of the decision, what changed, from when, and why. The chat message is short and links to the record, so nobody has to scroll through 40 messages.",
       {h:"Common misconceptions"},
       {list:[
@@ -1387,7 +1387,7 @@ ICA.addUnit({
       " ",{t:"Can you book the van for Saturday 10:00–14:00?", flag:false, why:"A clear ask with the date and times."},
       " ",{t:"Also, Kenji still owes money for the raffle tickets and hasn’t paid.", flag:true, why:"Discussing one person’s money problem in front of 60 people is unkind and unprofessional. Raise it with Kenji privately."}
     ]},
-      {id:"t1u11-l5-x8", after:6, type:"explain", q:"A volunteer team agrees a new Saturday schedule in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried under newer ones, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared schedule document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost under newer messages (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it is"]}
+      {id:"t1u11-l5-x8", after:6, type:"explain", q:"A volunteer team agrees on a new Saturday schedule in a busy chat channel. Two weeks later, nobody can find what was decided. Explain what went wrong and what should have happened.", hint:"What is chat good at, and what is it weak at?", model:"Chat is good for quick questions and updates inside a team. It is weak for big decisions or anything that must be found weeks later. Messages get buried under newer ones, and free plans may hide older history. The channel was fine for reaching the decision. But someone should then have recorded it where it lasts, such as the shared schedule document, and posted a link in the channel. If people outside the group needed to know, an email would tell them. Moving information to the right place is part of the job.", points:["Says chat is good for quick discussion but weak for lasting decisions", "Says decisions get lost under newer messages (or hidden on free plans)", "Says the decision should be recorded in a shared document", "Mentions using email or a link to tell people where it is"]}
    ],
    apply:{intro:"Use the chat tool your team, class or group uses. If you don’t use a team tool, a family or friends group in a messaging app works for most tasks.", tasks:[
      {t:"Reply in a thread and mention one person", how:["If you didn’t do it in Your turn 2, do it now in a real group.","**Slack or Teams:** open the message and choose **Reply in thread** (Slack) or **Reply** (Teams). **WhatsApp or Signal:** touch and hold the message, then **Reply**.","Type @ and choose one person from the list. Write what you need and by when."]},
@@ -1405,7 +1405,7 @@ ICA.addUnit({
      "Write messages that work across time zones without an instant reply",
      "Schedule a message for a better time",
      "Set your status and notifications to protect focus and rest",
-     "Agree simple communication norms with a team"
+     "Agree on simple communication norms with a team"
    ],
    learn:[
     {h:"Messages people can answer later", body:[
@@ -1427,14 +1427,14 @@ ICA.addUnit({
       "Rewrite these two messages in your notes so they can be answered later without a follow-up question.",
       {ol:[
         "Ana to Kenji, who is in another time zone: “Hey, got a sec?” (She needs him to approve the 2027 budget file, which is in the shared drive, before she sends it on Monday at 09:00 London time.)",
-        "Sione to his team: “Did anyone do the thing for Saturday?” (He means: has anyone booked the van for the Saturday 9 January food collection?)"
+        "Sione to his team: “Did anyone do the thing for Saturday?” (He means: has anyone booked the van for the Saturday, January 9 food collection?)"
       ]}
     ]},
     {h:"Answer to Your turn 1", body:[
       {table:[
         ["Original","A model rewrite"],
         ["Hey, got a sec?","Hi Kenji, could you approve the 2027 budget (link)? I’ll send it on Monday at 09:00 London time. If it looks fine, a 👍 is enough."],
-        ["Did anyone do the thing for Saturday?","Has anyone booked the van for the food collection on Saturday 9 January? If not, I’ll book it on Thursday."]
+        ["Did anyone do the thing for Saturday?","Has anyone booked the van for the food collection on Saturday, January 9? If not, I’ll book it on Thursday."]
       ]},
       "Check yours: each rewrite has the ask, the context or a link, and a deadline, so the reader can answer in one go. The second one also says what happens if nobody answers."
     ]},
@@ -1459,7 +1459,7 @@ ICA.addUnit({
       "[[do-not-disturb|Do not disturb]] silences notifications while you focus, present or rest. Messages still arrive; you see them when you’re ready. Slack calls the same idea **pausing notifications**. A [[notification-schedule]] goes further: alerts arrive only during the hours you choose, such as 08:00–18:00 on weekdays. Your phone has its own version: **Do Not Disturb** on Android (on newer Android versions it is under **Modes**) and **Focus** on iPhone. Both let calls from a few chosen people come through.",
       {list:[
         "**Put your working hours and time zone in your profile** if your team spans places.",
-        "**Agree what “urgent” means** and how to reach someone in a real emergency (often a phone call). Then everyone else can turn notifications off without worry.",
+        "**Agree on what “urgent” means** and how to reach someone in a real emergency (often a phone call). Then everyone else can turn notifications off without worry.",
         "**Don’t treat a green dot as a promise.** Someone shown as Available may be busy. A message sent at 22:00 doesn’t need an answer at 22:00."
       ]},
       {h:"Your turn 3"},
@@ -1469,7 +1469,7 @@ ICA.addUnit({
       "You should now have a schedule that turns Do Not Disturb (or Focus) on and off by itself, with a few people allowed through. Names vary between phones; if you couldn’t find **Schedules**, search for “Do Not Disturb” in the Settings search box.",
       "Tomorrow evening, check that the schedule turned on. If someone keeps messaging you late, it’s reasonable to say so kindly: “I’ve set quiet hours, so I’ll see messages after 7:00. For emergencies, please call.”"
     ]},
-    {h:"Agree how your team communicates", body:[
+    {h:"Agree on how your team communicates", body:[
       "Most chat frustration comes from expectations nobody said out loud: one person expects replies within minutes, another checks twice a day. A short written agreement, made together and kept in a shared document, prevents a lot of it.",
       {ex:"How our volunteer team communicates\n· Chat (#volunteers): quick questions and updates. Reply within a day.\n· Email: anything for funders, partners or the public.\n· Shared drive: schedules, minutes, policies. The latest version is kept there, not in chat.\n· Monthly call: decisions and planning, with an agenda.\n· Urgent on the day (closures, safety): phone the coordinator.\n· Quiet hours: no reply expected 20:00–08:00 or on weekends unless it’s urgent.", label:"A team communication agreement", mono:true},
       {h:"Common misconceptions"},
@@ -1501,7 +1501,7 @@ ICA.addUnit({
       ["Channel","A shared room for one topic or group, with a readable history","New members can read back and catch up."]
     ]},
     {id:"t1u11-l5-x7", after:5, type:"mcq", q:"Hana’s team chat sends notifications to her phone late in the evening with questions that aren’t urgent. What is the most effective change?", options:[
-      {t:"Set a notification schedule and agree an emergency route", ok:true, why:"A notification schedule or Do not disturb outside her working hours stops the alerts. Agreeing how the team can reach her in a real emergency means nobody worries that urgent things will be missed."},
+      {t:"Set a notification schedule and agree on an emergency route", ok:true, why:"A notification schedule or Do not disturb outside her working hours stops the alerts. Agreeing how the team can reach her in a real emergency means nobody worries that urgent things will be missed."},
       {t:"Reply to everything immediately so the questions stop sooner", why:"Instant replies teach people to expect them and make the evenings worse."},
       {t:"Leave the team channel", why:"She would miss important information. Notification settings solve the problem without cutting her off."},
       {t:"Ask everyone to stop using chat", why:"Chat is useful for quick questions; the issue is notifications and expectations, not the tool."}
@@ -1612,13 +1612,13 @@ ICA.addUnit({
     levels:{
      starter:[
       "Busy people skim. Most emails that go unanswered weren’t ignored on purpose: the reader couldn’t tell what was needed.",
-      {list:["**Subject line:** say the topic and the action. “Schedule for 14 Nov: can you cover?” beats “Hi”.","**One ask per email**, with a deadline: “Could you confirm by Wednesday 11 November?”","**Short structure:** greeting, why you’re writing, the context they need, the ask, your name.","**Dates nobody can misread:** “Thursday 12 November”, not 11/12."]},
+      {list:["**Subject line:** say the topic and the action. “Schedule for Nov 14: can you cover?” beats “Hi”.","**One ask per email**, with a deadline: “Could you confirm by Wednesday, November 11?”","**Short structure:** greeting, why you’re writing, the context they need, the ask, your name.","**Dates nobody can misread:** “Thursday, November 12”, not 11/12."]},
       "Before sending, check the recipients, the attachment and the tone. Many email apps have **Undo Send**, which holds an email for a few seconds so you can stop it.",
       {key:"Put what you need, and by when, where the reader will see it first: the subject and the first line."}
      ],
      builder:[
-      "A reliable structure: **greeting** → **purpose in one line** (ideally the ask) → **only the context needed** → **the ask again with a deadline** (for longer emails) → **close and signature**.",
-      {table:[["Element","Tip"],["Subject","Topic + action + date where useful. Update it if the thread changes topic."],["First line","The ask or the purpose. Don’t open with a long apology."],["Body","Short paragraphs, lists for several items, links instead of long explanations"],["Ask","Specific, with who, what and by when; make “no” easy to say"],["Signature","Name, role or group, one or two contact routes; no home address"]]},
+      "A reliable structure has five parts, in this order: a **greeting**, the **purpose in one line** (ideally the ask), **only the context needed**, **the ask again with a deadline** (for longer emails), and a **close and signature**.",
+      {table:[["Element","Tip"],["Subject","The topic, the action and, where useful, the date. Update it if the thread changes topic."],["First line","The ask or the purpose. Don’t open with a long apology."],["Body","Short paragraphs, lists for several items, links instead of long explanations"],["Ask","Specific, with who, what and by when; make “no” easy to say"],["Signature","Name, role or group, one or two contact routes; no home address"]]},
       "**Tone across cultures:** formality depends on workplace, sector, country, relationship and person, so don’t guess from names or nationality. Start a little formal with someone new, use the name as they write it, avoid idioms, sarcasm and jokes that don’t translate, and mirror their style once they reply.",
       "**Undo Send** settings differ: Gmail offers 5, 10, 20 or 30 seconds (Settings → See all settings → General); Outlook on the web and the new Outlook for Windows a chosen delay, up to 30 seconds in current versions (Settings → Mail → Compose and reply); Apple Mail 10, 20 or 30 seconds (Mail → Settings → Composing, or Settings → Apps → Mail on iPhone). Thunderbird has no built-in Undo Send; **Send Later** holds a message in the Outbox."
      ],
@@ -1645,7 +1645,7 @@ ICA.addUnit({
       {key:"Each line sends a message of its own: To says “act”, Cc says “know”, Bcc says “hidden”."}
      ],
      builder:[
-      {table:[["Action","Reaches","Typical mistake"],["Reply","Sender only","Answering only the sender when the group needed your input"],["Reply All","Sender + all To and Cc (never Bcc)","“Thanks!” to 200 people"],["Forward","Anyone you add, with the thread","Passing on earlier comments or personal data the new reader shouldn’t see"]]},
+      {table:[["Action","Reaches","Typical mistake"],["Reply","Sender only","Answering only the sender when the group needed your input"],["Reply All","The sender and everyone in To and Cc (never Bcc)","“Thanks!” to 200 people"],["Forward","Anyone you add, with the thread","Passing on earlier comments or personal data the new reader shouldn’t see"]]},
       "**What Bcc recipients see:** their copy shows the To and Cc lines; some apps add “bcc: me”. If **all** recipients are in Bcc, the To line may show “undisclosed recipients”. If a Bcc recipient clicks **Reply All**, their reply goes to the visible recipients, revealing that they had a copy.",
       "**Showing the Bcc field:** Outlook on the web: **Bcc** at the right of the To line (new Outlook also: Options → Show fields → Show Bcc). Gmail: **Bcc** at the right of the To line. Thunderbird: the **Bcc** button above the To field. Apple Mail on Mac: **Header Fields** button → **Bcc Address Field**.",
       "**Forwarding well:** trim the thread, add one line saying why you’re forwarding and what you need, and ask before forwarding anything sent in confidence.",
@@ -1684,7 +1684,7 @@ ICA.addUnit({
       "Attachments are the most common way malware arrives by email, which is why many organizations block certain file types and why unexpected attachments, even from known senders, deserve suspicion (Unit 3: {{phishing}}). Links have the mirror risk: a fake “shared document” notification leading to a look-alike sign-in page is a common phishing pattern. If a share notification is unexpected, open the service directly rather than clicking.",
       "Links keep control with the owner: you can change permissions, revoke access, and see the current version. Attachments give up control permanently once sent. A sent attachment can be forwarded, edited and kept indefinitely, and there is no way to withdraw it. For confidential material, a named-people link (with expiry, where your plan supports it) is usually safer than an attachment, because access can be withdrawn and is tied to the recipient’s sign-in.",
       "A link also depends on the owner’s account. If the owner leaves an organization or deletes their account, links can break (see {{shared-file-workflow}}). For records that must survive, such as signed agreements, store a final copy (often PDF, or PDF/A for archiving) in the recipient’s own system.",
-      {tip:"For external partners, agree once how you’ll exchange files (a shared folder both sides can reach, or PDFs by email) rather than deciding per email."}
+      {tip:"For external partners, agree once on how you’ll exchange files (a shared folder both sides can reach, or PDFs by email) rather than deciding per email."}
      ]
     },
     related:["sharing-permissions","shared-file-workflow","phishing","file-naming"],
@@ -1702,7 +1702,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["App","Archive goes to","Organize with"],["Gmail","All Mail (`in:archive`)","Labels (several per email)"],["Outlook","Archive folder","Folders and categories"],["Thunderbird","Archives folder (key A), by year or month","Folders and tags"],["Apple Mail","Archive mailbox","Mailboxes and flags"]]},
-      "**Useful Gmail search operators:** `from:` `to:` `subject:` `has:attachment` `filename:pdf` `larger:10M` `older_than:1y` `after:2026/01/01` `before:` `\"exact phrase\"` `-word` `OR` `label:` `in:anywhere` (includes Spam and Trash). Dates for `after:`/`before:` use YYYY/MM/DD (or MM/DD/YYYY).",
+      "**Useful Gmail search operators:** `from:` `to:` `subject:` `has:attachment` `filename:pdf` `larger:10M` `older_than:1y` `after:2026/01/01` `before:` `\"exact phrase\"` `-word` `OR` `label:` `in:anywhere` (includes Spam and Trash). Dates for `after:` and `before:` use YYYY/MM/DD (or MM/DD/YYYY).",
       "**Outlook** offers a Filters button (From, To, Subject, dates, attachments) and keywords such as `HasAttachment:yes`. **Thunderbird** has a Quick Filter bar for the current folder and a global search. **Apple Mail** builds searches from suggestions such as “From:” and “Subject contains:”.",
       "**Unsubscribe vs spam vs block:** unsubscribe from lists you joined; report spam for unsolicited bulk mail; report phishing for scams; block a single sender (blocking doesn’t unsubscribe you). Gmail’s **Manage subscriptions** page lists frequent senders with an Unsubscribe button.",
       "**A simple routine:** at set times, go through new mail once and decide for each email: **do** it (if it takes a couple of minutes), **defer** it (flag, star or snooze it and put time in your calendar), **delegate** it (forward with a clear ask, then move it to Waiting), or **drop** it (archive, delete or unsubscribe). Three folders or labels, Action, Waiting and Reference, are enough for most people.",
@@ -1726,7 +1726,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "A **filter** (Outlook and Apple Mail call it a **rule**) is an instruction your email app follows for every new email: **if** it matches a condition, **then** do something.",
-      {ex:"If the email is from news@bakery.example → add the label “Newsletters” and skip the inbox.", label:"Example filter"},
+      {ex:"If the email is from news@bakery.example, then add the label “Newsletters” and skip the inbox.", label:"Example filter"},
       "Start with filters that **move or label** mail, not ones that delete it, so nothing important disappears.",
       "Good first filters sort newsletters, store offers and app notifications out of the inbox.",
       "An **out-of-office reply** (Gmail: vacation responder; Outlook: automatic replies) answers emails while you’re away. Say when you’re back and who to contact for urgent matters. Don’t say where you are or that your home is empty: the reply goes to strangers too.",
@@ -1761,11 +1761,11 @@ ICA.addUnit({
      ],
      builder:[
       "Invitations use the iCalendar standard (`.ics`), so they work between Google Calendar, Outlook, Thunderbird and Apple Calendar. You can invite anyone with an email address, even if they don’t use Google Calendar; they can answer from the invitation email.",
-      {table:[["Task","Google Calendar","Outlook (web / new Windows)"],["Invite","Edit the event → add people under **Guests** → Save → Send","New event → add attendees → Send"],["Find a time","**Find a time** (needs shared calendars or the same organization)","**Scheduling Assistant**"],["Propose another time","Arrow next to **Maybe** → propose a new time","**Propose new time**"]]},
+      {table:[["Task","Google Calendar","Outlook (web and new Windows app)"],["Invite","Edit the event → add people under **Guests** → Save → Send","New event → add attendees → Send"],["Find a time","**Find a time** (needs shared calendars or the same organization)","**Scheduling Assistant**"],["Propose another time","Arrow next to **Maybe** → propose a new time","**Propose new time**"]]},
       "Thunderbird’s calendar (built in since Thunderbird 38): New Event → **Invite Attendees** → check **Notify attendees**. Apple Calendar: open the event → **Add Invitees**.",
       "**Recurring events:** responding or editing asks whether the change applies to this event or all events. **Free/busy** sharing lets colleagues see when you’re busy without seeing details; mark private events as private.",
       "End meetings with **decisions and actions** (who, what, by when) and share brief notes.",
-      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree the December schedule and Saturday leads\n1. Changes since November (5 min)\n2. Saturday leads (15 min)\n3. Holiday hours: decision (10 min)\nBefore: add your availability to the schedule sheet", label:"An agenda inside an invitation", mono:true}
+      {ex:"Title: Food bank volunteers: December schedule (30 min)\nPurpose: agree on the December schedule and Saturday leads\n1. Changes since November (5 min)\n2. Saturday leads (15 min)\n3. Holiday hours: decision (10 min)\nBefore: add your availability to the schedule sheet", label:"An agenda inside an invitation", mono:true}
      ],
      pro:[
       "Calendars store events with a time zone (internally in UTC) and display them in each viewer’s zone, so the organizer’s zone setting matters: an event created in the wrong zone shows at the wrong time for everyone. Google notes that events far in the past or future may not reflect daylight-saving rule changes. See {{time-zones}}.",
@@ -1792,8 +1792,8 @@ ICA.addUnit({
      ],
      builder:[
       "Not all offsets are whole hours: India is UTC+5:30, Nepal UTC+5:45. And a conversion can change the date: 14:00 UTC on a Tuesday is 03:00 on Wednesday in Auckland in November (UTC+13).",
-      {table:[["Where","Daylight saving 2026"],["United States (most states)","Second Sunday of March (8 Mar) to first Sunday of November (1 Nov), changing at 02:00 local time. Hawaii and most of Arizona don’t change."],["European Union and UK","Last Sunday of March (29 Mar) to last Sunday of October (25 Oct), at 01:00 UTC"],["Southern hemisphere places that use it (e.g. New Zealand, parts of Australia, Chile)","Roughly September/October to April"],["Many places (e.g. Nigeria, Kenya, India, China, Japan)","No daylight saving"]]},
-      "Because the US and Europe change on different dates, the London–New York gap is 4 hours instead of 5 for about four weeks each year (in 2026, 8–28 March and 25–31 October).",
+      {table:[["Where","Daylight saving 2026"],["United States (most states)","Second Sunday of March (Mar 8) to first Sunday of November (Nov 1), changing at 02:00 local time. Hawaii and most of Arizona don’t change."],["European Union and UK","Last Sunday of March (Mar 29) to last Sunday of October (Oct 25), at 01:00 UTC"],["Southern hemisphere places that use it (such as New Zealand, parts of Australia and Chile)","Roughly from September or October to April"],["Many places (such as Nigeria, Kenya, India, China and Japan)","No daylight saving"]]},
+      "Because the US and Europe change on different dates, the London–New York gap is 4 hours instead of 5 for about four weeks each year (in 2026, March 8–28 and October 25–31).",
       "**Abbreviations are ambiguous:** CST is used for US Central Standard Time and China Standard Time, among others. Use a city name or UTC. In calendars, set your primary time zone correctly and add a secondary zone or world clock for places you work with.",
       "Google Calendar: Settings → General → Time zone → Show additional time zones. Outlook (web and new Windows app): Settings → Calendar → View → Add time zone. Apple Calendar on Mac: Calendar → Settings → Advanced → Turn on time zone support."
      ],
@@ -1802,7 +1802,7 @@ ICA.addUnit({
       "Time-zone rules are set by governments and change: countries have abolished, adopted or moved daylight saving, sometimes at short notice. Software uses the IANA time zone database (zone names such as `America/Mexico_City`, `Asia/Kolkata`), updated several times a year; device and app updates carry these changes. Events created before a rule change may display at the wrong time, which Google Calendar’s help warns about.",
       "For data and logs, store timestamps in UTC with an explicit offset (ISO 8601, e.g. `2026-11-17T14:00:00Z` or `2026-11-17T09:00:00-05:00`) and convert only for display. For recurring meetings, decide which zone “owns” the time: a 10:00 New York meeting shifts by an hour for London participants for a few weeks each spring and fall, while an event fixed in UTC moves for everyone who observes daylight saving.",
       "Ambiguous local times exist: when clocks go back, a time such as 01:30 happens twice; when they go forward, some times don’t exist at all. Avoid scheduling in those hours on change days.",
-      {tip:"When an important deadline crosses zones, state it three ways: local time with city, UTC, and the date in words, e.g. “17:00 Lagos time (16:00 UTC), Friday 20 November”."}
+      {tip:"When an important deadline crosses zones, state it three ways: local time with city, UTC, and the date in words, e.g. “17:00 Lagos time (16:00 UTC), Friday, November 20”."}
      ]
     },
     related:["calendar-invites","video-meetings","collaboration-norms"],
@@ -1819,7 +1819,7 @@ ICA.addUnit({
       {key:"Everyone in a call should be able to hear, follow and take part, and nobody should be recorded without agreeing."}
      ],
      builder:[
-      {table:[["Action","Zoom (Win · Mac)","Teams (Windows)","Google Meet (Win/ChromeOS · Mac)"],["Mute / unmute","Alt+A · Cmd+Shift+A","Ctrl+Shift+M","Ctrl+D · Cmd+D"],["Camera on/off","Alt+V · Cmd+Shift+V","Ctrl+Shift+O","Ctrl+E · Cmd+E"],["Other","Share button","Share screen Ctrl+Shift+E; raise hand Ctrl+Shift+K","Captions C; raise hand Ctrl+Alt+H · Ctrl+Cmd+H"]]},
+      {table:[["Action","Zoom (Win · Mac)","Teams (Windows)","Google Meet (Windows and ChromeOS · Mac)"],["Mute or unmute","Alt+A · Cmd+Shift+A","Ctrl+Shift+M","Ctrl+D · Cmd+D"],["Camera on or off","Alt+V · Cmd+Shift+V","Ctrl+Shift+O","Ctrl+E · Cmd+E"],["Other","Share button","Share screen Ctrl+Shift+E; raise hand Ctrl+Shift+K","Captions C; raise hand Ctrl+Alt+H · Ctrl+Cmd+H"]]},
       "Zoom’s shortcuts work when Zoom is the active window; some can be made global (working even when Zoom isn’t in front) in its keyboard-shortcut settings. Teams sets your status to Do not disturb while you share your screen by default.",
       "**Before an important call:** check the link and time zone in the invitation; test the microphone, speakers and camera in the app’s preview; close apps that might pop up notifications; plug in your laptop; and have a phone number or chat ready in case the connection fails. If you’ll present, open the file you’ll share in its own window.",
       "**Captions:** Google Meet turns captions on with [[kbd:C]]; Teams and Zoom have captions or CC buttons, sometimes under More. Automatic captions make mistakes with names and jargon, so spell out key terms in the chat.",
@@ -1847,7 +1847,7 @@ ICA.addUnit({
       {key:"One copy, clear roles, visible changes, and an owner who isn’t about to leave."}
      ],
      builder:[
-      {table:[["App","Read","Comment/suggest","Edit"],["Google Docs, Sheets, Slides","Viewer","Commenter","Editor"],["Word, Excel, PowerPoint (OneDrive)","Can view","Can review (Word; work or school OneDrive)","Can edit"],["Pages, Numbers, Keynote (iCloud)","View only","(no separate role)","Can make changes"]]},
+      {table:[["App","Read","Comment or suggest","Edit"],["Google Docs, Sheets, Slides","Viewer","Commenter","Editor"],["Word, Excel, PowerPoint (OneDrive)","Can view","Can review (Word; work or school OneDrive)","Can edit"],["Pages, Numbers, Keynote (iCloud)","View only","(no separate role)","Can make changes"]]},
       "LibreOffice Writer has no built-in sharing; share the file from a cloud service and agree that one person edits at a time, or exchange copies with **Edit → Track Changes → Record** turned on.",
       "**Ownership rules (Google):** personal accounts can transfer ownership only to someone the file is already shared with, who must accept, and not to a work or school account; after transfer the old owner becomes an Editor. Work and school accounts transfer within the organization, and admins can transfer a departing user’s files. **Shared drives** belong to the organization: files people added stay when they leave.",
       "**Microsoft 365:** when a user is deleted, their manager gets access to the OneDrive by default; after the retention period (30 days by default) it is deleted, and shared content stops being available. Team files belong in Teams or SharePoint sites, not a personal OneDrive.",
@@ -1894,13 +1894,13 @@ ICA.addUnit({
     sources:[{t:"Slack Help Center: Usage limits for free workspaces", url:"https://slack.com/help/articles/115002422943"},{t:"Microsoft Support: Change your status in Microsoft Teams", url:"https://support.microsoft.com/en-US/teams/notifications-settings/change-your-status-in-microsoft-teams"},{t:"Google Chat Help: Change your availability status in Google Chat", url:"https://support.google.com/chat/answer/9093489"}], checked:"2026-11"},
 
    {id:"collaboration-norms", title:"Choosing channels and team norms", aka:["asynchronous communication","async work","working across time zones","notification boundaries","team agreement"], tags:["collaboration","communication","wellbeing"],
-    summary:"Use the right tool for each message, write so people can answer later, and agree reply times, quiet hours and an urgent route.",
+    summary:"Use the right tool for each message, write so people can answer later, and agree on reply times, quiet hours and an urgent route.",
     levels:{
      starter:[
       "Pick the tool by what the message needs:",
       {list:["**Call or meeting:** urgent, needs discussion, or sensitive.","**Chat:** quick questions and updates inside a team.","**Email:** formal, external, or needs a record.","**Shared document:** something many people build or keep."]},
       "Much teamwork is **asynchronous**: people reply when they can. Write messages that can be answered without follow-up questions: context, the ask, the deadline (with time zone), a link.",
-      "Protect focus and rest with **Do not disturb** or a notification schedule, and agree how to reach someone in a real emergency.",
+      "Protect focus and rest with **Do not disturb** or a notification schedule, and agree on how to reach someone in a real emergency.",
       "Teams work better when these expectations are written down together: which tool for what, how fast people reply, quiet hours, and the route for genuine emergencies.",
       {key:"Most friction comes from unspoken expectations. Write them down together."}
      ],
@@ -2006,7 +2006,7 @@ ICA.addUnit({
      {t:"Saves the email as a draft automatically", why:"Drafts are saved separately; Undo Send is about the moments after pressing Send."}
    ]},
    {id:"t1u11-q04", lesson:"t1u11-l1", level:2, q:"Which date is clearest in an email to people in several countries?", options:[
-     {t:"Thursday 12 November 2026", ok:true, why:"The weekday and month name can’t be misread, whatever date format the reader is used to."},
+     {t:"Thursday, November 12, 2026", ok:true, why:"The weekday and month name can’t be misread, whatever date format the reader is used to."},
      {t:"11/12/26", why:"Many countries read this as 11 December; others as November 12."},
      {t:"12/11", why:"Also ambiguous: 12 November or December 11, and no year."},
      {t:"Next Thursday", why:"“Next” is ambiguous (this week or the following?), and the email may be read days later."}
@@ -2036,7 +2036,7 @@ ICA.addUnit({
      {t:"Write in the style she has read is typical for his country", why:"Ideas about what a whole country is “like” are often wrong. His own reply is the best guide."}
    ]},
    {id:"t1u11-q09", lesson:"t1u11-l6", level:2, q:"Before forwarding a long email thread to a new volunteer, what should Ana do first?", options:[
-     {t:"Read the whole thread and remove anything private", ok:true, why:"Forwarding sends everything below; earlier messages may contain details the volunteer shouldn’t see. A one-line note saying why she’s forwarding it says what she needs."},
+     {t:"Read the whole thread and remove anything private", ok:true, why:"Forwarding sends everything below; earlier messages may contain details the volunteer shouldn’t see. She should also add a one-line note at the top saying why she is forwarding it and what she needs."},
      {t:"Nothing, because forwarding only sends the latest message", why:"Forwarding includes the thread below the latest message, often many earlier emails."},
      {t:"Change the subject to “FW”", why:"Apps add “Fw:” automatically; it doesn’t make the content safe or clear."},
      {t:"Reply All and add the volunteer", why:"That sends her reply to everyone and still includes the whole thread, without checking it."}
@@ -2072,8 +2072,8 @@ ICA.addUnit({
      {t:"A list of the only people who are allowed to send you email", why:"That’s closer to an allow list. A filter is an if-then action on incoming mail."}
    ]},
    {id:"t1u11-q15", lesson:"t1u11-l7", level:3, q:"Mei’s out-of-office reply goes to everyone who emails her. Which line should she take out?", options:[
-     {t:"“Our whole family is abroad until 4 January.”", ok:true, why:"It tells strangers, including scammers, that her home is empty and for how long. Leave out where you are and why."},
-     {t:"“I’m back on Monday 4 January.”", why:"The return date is the most useful line in an out-of-office reply. Keep it."},
+     {t:"“Our whole family is abroad until January 4.”", ok:true, why:"It tells strangers, including scammers, that her home is empty and for how long. Leave out where you are and why."},
+     {t:"“I’m back on Monday, January 4.”", why:"The return date is the most useful line in an out-of-office reply. Keep it."},
      {t:"“For urgent orders, please contact orders@example.com.”", why:"A contact for urgent matters helps people while she is away. Keep it."},
      {t:"“Thanks for your email.”", why:"A short, polite opening does no harm."}
    ]},
@@ -2113,8 +2113,8 @@ ICA.addUnit({
      {t:"It changes UTC by one hour", why:"UTC never changes; local offsets do."},
      {t:"Southern places that use it move their clocks forward in March, like the north", why:"Where they use it, they move clocks forward around September or October, the start of their summer, and back around April."}
    ]},
-   {id:"t1u11-q22", lesson:"t1u11-l8", level:3, q:"A weekly call is set for 10:00 New York time. Normally that’s 15:00 for Ana in London. On Wednesday 11 March 2026, what time is it for her, and why?", options:[
-     {t:"14:00, because US and UK clocks change on different dates", ok:true, why:"US clocks went forward on 8 March but UK clocks don’t change until 29 March. For those weeks New York is UTC−4 and London still UTC+0, so the gap is 4 hours."},
+   {id:"t1u11-q22", lesson:"t1u11-l8", level:3, q:"A weekly call is set for 10:00 New York time. Normally that’s 15:00 for Ana in London. On Wednesday, March 11, 2026, what time is it for her, and why?", options:[
+     {t:"14:00, because US and UK clocks change on different dates", ok:true, why:"US clocks went forward on March 8 but UK clocks don’t change until March 29. For those weeks New York is UTC−4 and London still UTC+0, so the gap is 4 hours."},
      {t:"15:00, because the time difference never changes", why:"The two countries change clocks on different Sundays, so the gap changes for a few weeks."},
      {t:"16:00, because daylight saving adds an extra hour for everyone", why:"Only places that observe it change, and here the US change narrows the gap."},
      {t:"10:00, because calendars show the organizer’s time", why:"Calendars show each person’s local time, so Ana sees London time."}
@@ -2173,7 +2173,7 @@ ICA.addUnit({
      {t:"Suggesting new people that you could share the file with", why:"Sharing is managed on the Share screen, not in Suggesting mode."},
      {t:"Locking the document so nobody else can edit", why:"Suggesting mode doesn’t lock anything; others can keep working."}
    ]},
-   {id:"t1u11-q32", lesson:"t1u11-l4", level:2, q:"Which is the clearest name for the photos from a club’s summer picnic on 18 July 2026, in a shared folder?", options:[
+   {id:"t1u11-q32", lesson:"t1u11-l4", level:2, q:"Which is the clearest name for the photos from a club’s summer picnic on July 18, 2026, in a shared folder?", options:[
      {t:"`2026-07-18_summer-picnic-photos`", ok:true, why:"Year-first date, then what it is. It sorts by date and needs no explanation."},
      {t:"`IMG_4471 to 4530`", why:"Camera numbers say nothing about the content."},
      {t:"`picnic pics FINAL`", why:"“FINAL” is a status that soon becomes untrue, and there’s no date."},
@@ -2240,7 +2240,7 @@ ICA.addUnit({
      {t:"Post it, then delete the message after an hour", why:"People may already have seen or copied it, and notifications may show it. Deleting isn’t reliable."}
    ]},
    {id:"t1u11-q43", lesson:"t1u11-l11", level:3, q:"Lucía’s team members keep getting non-urgent chat pings late at night and feel they must reply. What’s the best fix?", options:[
-     {t:"Agree quiet hours and an urgent route; set notification schedules", ok:true, why:"Agree team quiet hours and an urgent route (such as a phone call), and have people set notification schedules. Settings stop the pings; the shared agreement removes the pressure to reply and keeps emergencies covered."},
+     {t:"Agree on quiet hours, an urgent route and notification schedules", ok:true, why:"Agree on team quiet hours and an urgent route (such as a phone call), and have people set notification schedules. Settings stop the pings; the shared agreement removes the pressure to reply and keeps emergencies covered."},
      {t:"Tell everyone to reply faster so conversations finish sooner", why:"That increases pressure and late-night work."},
      {t:"Ban chat and use only email", why:"Chat is useful; the problem is expectations and notifications, not the tool."},
      {t:"Ask members to leave the channel at night and rejoin each morning", why:"This is clumsy and easy to forget. Notification schedules do the same job automatically."}
@@ -2301,7 +2301,7 @@ ICA.addUnit({
      {t:"04:00 on Monday", why:"The time is right, but the date changed: 28:00 is past midnight, so it is Tuesday."}
    ]},
    {id:"t1u11-q53", lesson:"t1u11-l9", level:2, q:"Which of these is a complete action item from a meeting?", options:[
-     {t:"“Ana books the hall for 16 January by Friday 8 January.”", ok:true, why:"It has a person, a task and a date."},
+     {t:"“Ana books the hall for January 16 by Friday, January 8.”", ok:true, why:"It has a person, a task and a date."},
      {t:"“Someone should book the hall.”", why:"No person and no date, so nobody is sure it is their job."},
      {t:"“Hall booking: important!”", why:"A topic, not an action. Who does what, by when?"},
      {t:"“Ana will look into the hall soon.”", why:"“Look into” and “soon” are too vague to check later."}

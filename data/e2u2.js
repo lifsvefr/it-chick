@@ -1619,7 +1619,7 @@ ICA.addUnit({
      {t:"Horticultural", ok:true, why:"Right. Growing crops in garden plots with hand tools, without plows, defines a horticultural society."},
      {t:"Pastoral", why:"Pastoral societies live mainly by herding animals. These families grow crops."},
      {t:"Hunter-gatherer", why:"Hunter-gatherers rely on wild plants and animals. Planting and tending gardens is farming of a simple kind: horticulture."}]},
-   {id:"e2u2-cp03", lesson:"e2u2-l5", level:1, q:"Which term best describes “everyone in a country who was born on 29 February”?", options:[
+   {id:"e2u2-cp03", lesson:"e2u2-l5", level:1, q:"Which term best describes “everyone in a country who was born on February 29”?", options:[
      {t:"An aggregate", why:"An aggregate is people in the same place at the same time who don’t interact, like a line at a bus stop. These people are scattered across the country."},
      {t:"A primary group", why:"A primary group is small, lasting and personal, like a family. These people don’t even know each other."},
      {t:"A secondary group", why:"A secondary group still interacts regularly around a task, like a class. These people never meet as a group."},

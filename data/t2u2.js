@@ -311,7 +311,7 @@ ICA.addUnit({
    learn:[
     {h:"The smallest complete page", body:[
       {lead:"Every web page, from a one-line note to a huge store, starts from the same skeleton of about ten lines."},
-      "The third needs an internet connection.",
+      "Your turn 3 in this lesson needs an internet connection.",
       "In Unit 1, Lesson 4, you saw a page with a `<head>` and a `<body>`. Here is the full skeleton. Read it once; the sections below explain every line.",
       {code:'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8">\n    <meta name="viewport"\n      content="width=device-width, initial-scale=1">\n    <title>Opening hours · Riverside Café</title>\n  </head>\n  <body>\n    <h1>Opening hours</h1>\n    <p>Monday to Saturday, 8 am to 4 pm.</p>\n  </body>\n</html>', lang:"html", label:"HTML · index.html", weblab:"wl-scratch"},
       {fig:'<svg viewBox="0 0 340 352"><text x="8" y="18" font-family="monospace">&lt;!doctype html&gt;</text><text class="s" x="332" y="18" text-anchor="end">first line</text><rect class="d-panel" x="8" y="30" width="324" height="314" rx="8" stroke-width="2"/><text x="18" y="50" font-family="monospace">&lt;html lang="en"&gt;</text><text class="s" x="322" y="50" text-anchor="end">the root</text><rect class="d-lup" x="20" y="62" width="300" height="130" rx="6" stroke-width="2"/><text x="30" y="82" font-family="monospace">&lt;head&gt;</text><text class="s" x="310" y="82" text-anchor="end">about the page,</text><text class="s" x="310" y="96" text-anchor="end">not shown in it</text><text x="34" y="118" font-family="monospace">&lt;meta charset="utf-8"&gt;</text><text x="34" y="140" font-family="monospace">&lt;meta name="viewport" …&gt;</text><text x="34" y="162" font-family="monospace">&lt;title&gt;…&lt;/title&gt;</text><text x="34" y="184" font-family="monospace">&lt;link rel="stylesheet" …&gt;</text><rect class="d-sage" x="20" y="204" width="300" height="128" rx="6" stroke-width="2"/><text x="30" y="224" font-family="monospace">&lt;body&gt;</text><text class="s" x="310" y="224" text-anchor="end">everything people</text><text class="s" x="310" y="238" text-anchor="end">see and use</text><text x="34" y="262" font-family="monospace">&lt;h1&gt;Opening hours&lt;/h1&gt;</text><text x="34" y="286" font-family="monospace">&lt;p&gt;Monday to …&lt;/p&gt;</text><text x="34" y="310" font-family="monospace">&lt;img src="…" alt="…"&gt;</text></svg>', alt:"Nested boxes. The doctype line is on top, outside everything. A large box labeled <html lang=\"en\">, the root, contains two boxes. The first, in lupine, is <head>, about the page and not shown in it, holding meta charset, meta viewport, title and link stylesheet. The second, in sage, is <body>, everything people see and use, holding an h1, a p and an img.", cap:"The page as boxes: one root, containing the head (information about the page) and the body (the page itself)."},
@@ -345,7 +345,7 @@ ICA.addUnit({
       "If one phrase is in a different language, mark just that phrase:",
       {code:'<p>Our motto: <span lang="fr">joie de vivre</span>.</p>', lang:"html"},
       "`<span>` is an element with no meaning of its own. It only marks a few words, so that you can give them an attribute. Lesson 8 says more about it.",
-      "Setting the page language is part of WCAG 2.2, the Web Content Accessibility Guidelines: the international rules for making web pages usable by disabled people. WCAG is a list of numbered rules called **success criteria**. This one is success criterion 3.1.1, “Language of Page”.",
+      "Setting the page language is part of WCAG 2.2, the Web Content Accessibility Guidelines: the international rules for making web pages usable by people with disabilities. WCAG is a list of numbered rules called **success criteria**. This one is success criterion 3.1.1, “Language of Page”.",
       {h:"Your turn 2"},
       "Turn your skeleton into a page for Lucía’s bakery, in Spanish. On your Blank page, change three things:",
       {ol:[
@@ -388,7 +388,7 @@ ICA.addUnit({
         ["Weak","Better"],
         ["Home","Riverside Café · Fresh bread in Hilltown"],
         ["Page 2","Opening hours · Riverside Café"],
-        ["Untitled document","Quiz night, 14 March · Hilltop Library"]
+        ["Untitled document","Quiz night, March 14 · Hilltop Library"]
       ]},
       "Giving each page a title that describes its topic is WCAG 2.2 success criterion 2.4.2, “Page Titled”. The title is different from the `<h1>`. The title names the page from the outside (tabs, search results); the `<h1>` is the main heading inside it. They are often similar, and that is normal."
     ]},
@@ -715,7 +715,7 @@ ICA.addUnit({
     {h:"Abbreviations, dates and times", body:[
       "`<abbr>` marks an abbreviation, such as `<abbr>WCAG</abbr>`. Spell it out in the text the first time it appears: “the Web Content Accessibility Guidelines (WCAG)”.",
       "`<time>` marks a date or a time. Its `datetime` attribute gives a version that software can read without guessing. Dates are written year, month, day:",
-      {code:'<p>Seed swap: <time datetime="2026-04-11">Saturday 11 April</time>.</p>', lang:"html"},
+      {code:'<p>Seed swap: <time datetime="2026-04-11">Saturday, April 11</time>.</p>', lang:"html"},
       "Calendars and search engines can then read the date. They don’t have to guess whether “04/05” means April or May.",
       {h:"Your turn 4"},
       {ol:[
@@ -1431,7 +1431,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"What a validator can’t check", body:[
-      "A validator checks the rules, not the sense. It can tell that an image has an `alt` attribute. It can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that your headings don’t describe their sections. So after validating, spend five minutes on these checks:",
+      "A validator checks the rules, not the sense. It can tell that an image has an `alt` attribute. It can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that your headings don’t describe their sections. So after validating, go through these checks:",
       {ol:[
         "**Title and language:** a specific `<title>` and the right `lang`.",
         "**Headings:** one `<h1>`, levels in order, and the headings alone work as a table of contents.",
@@ -1487,7 +1487,7 @@ ICA.addUnit({
        "Paste it into **Validate by Direct Input** and press **Check**.",
        "Fix the first error, check again, and repeat until it reports no errors. Read any warnings."
      ], write:"Which errors did the validator find, and what caused them?"},
-     {t:"Five-minute accessibility check", how:{
+     {t:"A quick accessibility check", how:{
        win:["Read only your headings, top to bottom: do they make sense as a table of contents?","Read only your link texts: does each make sense alone?","Save the page as a file and open it in your browser. Press [[kbd:Tab]] again and again from the top: can you reach every link and field, and see where you are?","Press [[kbd:Ctrl]] + [[kbd:+]] until the browser shows 200%: is everything still readable?"],
        mac:["Read only your headings, then only your link texts: do they make sense alone?","Open the page in your browser and press [[kbd:Tab]] again and again: can you reach every link and field? (In Safari, links are skipped unless you turn on **Settings → Advanced → Press Tab to highlight each item on a webpage**, or use [[kbd:Option]] + [[kbd:Tab]].)","Press [[kbd:Cmd]] + [[kbd:+]] until the browser shows 200%: is everything still readable?"],
        chromeos:["Read only your headings, then only your link texts: do they make sense alone?","Open the page in Chrome and press [[kbd:Tab]] again and again: can you reach every link and field, and see where you are?","Press [[kbd:Ctrl]] + [[kbd:+]] until Chrome shows 200%: is everything still readable?"],
@@ -1508,7 +1508,7 @@ ICA.addUnit({
     {id:"t2u2-cp05", lesson:"t2u2-l2", level:3, q:"Tomás put `<h1>Spring fair</h1>` inside the `<head>` by mistake. The heading still shows on the page. Why does it still matter?", options:[{t:"The browser silently moved it, changing his structure", ok:true, why:"Visible content can’t stay in the head, so the browser ends the head early and moves the heading into the body. The page is no longer what he wrote, and a validator reports it."}, {t:"It doesn’t matter, because headings are allowed in the head", why:"Nothing in the head is shown. The heading only appears because the browser moved it into the body."}, {t:"The heading will disappear on phones", why:"The repair works the same on every device. The problem is hidden structure, not missing text."}, {t:"The whole page will switch to quirks mode", why:"Quirks mode comes from a missing doctype, not from a heading in the wrong place."}]},
     {id:"t2u2-cp06", lesson:"t2u2-l2", level:2, q:"The page `events/quiz.html` has `<link rel=\"stylesheet\" href=\"style.css\">`, but `style.css` is at the top of the site. The quiz page shows only default styles. What’s the fix?", options:[{t:"`href=\"events/style.css\"`", why:"From inside `events/`, this asks for `events/events/style.css`. The path must go up, not down."}, {t:"`href=\"../style.css\"`", ok:true, why:"Stylesheet paths work like links: they start from the page’s own folder. `../` goes up from `events/` to where `style.css` is."}, {t:"`rel=\"style\"` instead of `rel=\"stylesheet\"`", why:"`rel=\"stylesheet\"` is already right. The browser found no file because the path is wrong."}, {t:"Moving the `<link>` line into the `<body>`", why:"Stylesheet links belong in the head. Moving the line wouldn’t change where the browser looks for the file."}]},
     {id:"t2u2-cp07", lesson:"t2u2-l7", level:1, q:"Mira writes “I asked for green tea, not black.” She wants to mark the stress on “green”, the way she would say it aloud. Which element fits?", options:[{t:"`<em>`", ok:true, why:"`<em>` is stress emphasis: the words you would stress when speaking, which can change the meaning."}, {t:"`<strong>`", why:"`<strong>` means seriousness or urgency, such as a warning. This is spoken stress, not importance."}, {t:"`<b>`", why:"`<b>` draws attention without extra meaning, like a keyword. It doesn’t mark spoken stress."}, {t:"`<i>`", why:"`<i>` is for text in a different voice, such as a foreign phrase or a scientific name."}]},
-    {id:"t2u2-cp08", lesson:"t2u2-l7", level:2, q:"Kemi’s quiz night is on 4 May 2026. She wrote the date as “04/05”, which some readers take as 5 April. Which markup lets calendars and search engines read it correctly?", options:[{t:"`<abbr>04/05</abbr>`", why:"`<abbr>` marks an abbreviation. It gives software no date it can read."}, {t:"`<strong>04/05</strong>`", why:"Marking it as important doesn’t say which date it is. It stays ambiguous."}, {t:"`<cite>4 May</cite>`", why:"`<cite>` holds the title of a work, such as a book or a film, not a date."}, {t:"`<time datetime=\"2026-05-04\">4 May</time>`", ok:true, why:"`<time>` with a machine-readable `datetime` lets software read the date without guessing. “4 May” is also clearer for people."}]},
+    {id:"t2u2-cp08", lesson:"t2u2-l7", level:2, q:"Kemi’s quiz night is on May 4, 2026. She wrote the date as “04/05”, which some readers take as April 5. Which markup lets calendars and search engines read it correctly?", options:[{t:"`<abbr>04/05</abbr>`", why:"`<abbr>` marks an abbreviation. It gives software no date it can read."}, {t:"`<strong>04/05</strong>`", why:"Marking it as important doesn’t say which date it is. It stays ambiguous."}, {t:"`<cite>May 4</cite>`", why:"`<cite>` holds the title of a work, such as a book or a film, not a date."}, {t:"`<time datetime=\"2026-05-04\">May 4</time>`", ok:true, why:"`<time>` with a machine-readable `datetime` lets software read the date without guessing. “May 4” is also clearer for people."}]},
     {id:"t2u2-cp09", lesson:"t2u2-l4", level:1, q:"A UK bakery’s number is 020 7946 0555. Which link lets phones call it from any country?", options:[{t:"`href=\"tel:020 7946 0555\"`", why:"Without `+` and the country code, it fails from other countries. Write the number with `+`, the country code and no spaces."}, {t:"`href=\"+442079460555\"`", why:"Without `tel:`, this is a relative path: the browser looks for a file with that name on the site."}, {t:"`href=\"tel:+442079460555\"`", ok:true, why:"`tel:` makes phones offer to call. International format, with `+`, the country code and no spaces, works from anywhere."}, {t:"`href=\"phone:+442079460555\"`", why:"The scheme is `tel:`, not `phone:`. Phones won’t treat this as a number to call."}]},
     {id:"t2u2-cp10", lesson:"t2u2-l8", level:2, q:"Pedro’s 6000-pixel camera photo has `width=\"600\" height=\"400\"`. It looks small on the page, but the page loads slowly on phones. Why?", options:[{t:"The full-size file still downloads; he should resize the photo first", ok:true, why:"`width` and `height` reserve space; they don’t shrink the file. Resizing in a photo app can turn megabytes into a few hundred kilobytes."}, {t:"`width` and `height` make the browser download the photo twice", why:"The file downloads once, but at full size. The attributes only reserve a space of the right shape."}, {t:"He should delete `width` and `height` to make it faster", why:"Those attributes are useful: they prevent layout shift. The slow part is the huge file."}, {t:"He should save it as PNG, which is always smaller", why:"PNG is lossless and usually larger for photos. Resizing is the fix, and JPEG suits photos."}]},
     {id:"t2u2-cp11", lesson:"t2u2-l8", level:3, q:"Amira finds a CC BY photo on another club’s site. She plans `<img src=\"https://other-club.example/lake.jpg\">` with a credit underneath. What should she do instead?", options:[{t:"Nothing, because the credit makes hotlinking fine", why:"The credit meets the license, but hotlinking still uses their bandwidth, and the picture can change or vanish."}, {t:"Serve her own copy, with the credit, as the license allows", ok:true, why:"Pointing `src` at someone else’s site is hotlinking: it uses their bandwidth, and they can change or remove the image at any time."}, {t:"Drop the credit, because linking to it isn’t copying the file", why:"CC BY requires credit however the image is shown. And hotlinking has problems of its own."}, {t:"Take a screenshot of the photo and upload that", why:"A screenshot is still their photo, at lower quality. Download the original, as the license allows, and credit it."}]},
@@ -1724,7 +1724,7 @@ ICA.addUnit({
       {table:[["Element","Use when","Landmark"],["`<article>`","Self-contained: a post, event, card, comment","(none by default)"],["`<section>`","A themed part with a heading","region, if it has an accessible name"],["`<div>`","Only a wrapper for styling or layout","none"],["`<span>`","A wrapper inside a line of text","none"]]},
       "Tests: would you give it a heading? Then `<section>` or `<article>`. Would it make sense on its own, even elsewhere? `<article>`. Neither? `<div>`.",
       "`<header>` and `<footer>` can also appear inside an `<article>` or `<section>` (for a post’s title and date, say). There they’re ordinary groupings, not page-level landmarks.",
-      {code:'<main>\n  <article>\n    <header>\n      <h2>Seed swap on Saturday</h2>\n      <p><time datetime="2026-04-11">11 April</time></p>\n    </header>\n    <p>Bring seeds, take seeds.</p>\n  </article>\n</main>', lang:"html"},
+      {code:'<main>\n  <article>\n    <header>\n      <h2>Seed swap on Saturday</h2>\n      <p><time datetime="2026-04-11">April 11</time></p>\n    </header>\n    <p>Bring seeds, take seeds.</p>\n  </article>\n</main>', lang:"html"},
       "Here the `<header>` belongs to the article (its title and date), so it isn’t the page’s banner. One article can have its own header and footer.",
       "Don’t wrap everything in `<section>` either. A section without a heading is usually a sign that a `<div>` (for styling) or no wrapper at all is the better choice.",
       "A habit worth building: before typing `<div>`, ask what the content is. A heading with its text is a section; a stand-alone item is an article; a group of links to other pages is a nav; an image with a caption is a `<figure>`; contact details for the page’s owner can go in `<address>`. Only when the honest answer is “a box for styling” is `<div>` the right element."
@@ -1853,7 +1853,7 @@ ICA.addUnit({
       "Typical errors: stray or missing end tags, misnested elements, a missing `<title>`, an `<img>` without `alt`, duplicate `id`s, a list inside a list without an `<li>`, unknown attributes, bad `lang` values. It also reports a skipped heading level going down (an `<h2>` followed by an `<h4>`).",
       {tip:"Fix the first error, then re-check. One unclosed element can produce many later messages that vanish once it’s fixed."},
       "Messages come as **Error**, **Warning** or **Info**. Errors break the rules; warnings and info notes are advice. Each message gives the line and column, and a snippet of your code.",
-      "Each message says what’s wrong in words, gives the line number and highlights your code. For a published page, Validate by URI checks exactly what the server sends, which can differ from your local file.",
+      "For a published page, Validate by URI checks exactly what the server sends, which can differ from your local file.",
       "Validate early and often, not only once at the end: a page with three errors is quick to fix; a page with forty, all caused by one early mistake, is discouraging. If a message makes no sense, search for its exact wording on MDN or a web search; many people have met it before."
      ],
      pro:[
@@ -1912,7 +1912,7 @@ ICA.addUnit({
      {t:"`<p>Open <strong>every day</p>`", why:"`<strong>` is never closed, so the browser has to guess where the importance ends."}
    ]},
    {id:"t2u2-q08", lesson:"t2u2-l1", level:3, q:"Priya’s paragraph reads `<p>Order online at <a href=\"https://example.org/order>our store</a>. Delivery is free.</p>` Everything after “Order online at” disappears, including the next sentence. Why?", options:[
-     {t:"The `href` value is missing its closing quote, so the rest of the file is swallowed into the attribute", ok:true, why:"Without the second `\"`, the browser keeps reading the attribute value until it finds one, taking the link and text with it. Adding the quote fixes it."},
+     {t:"The `href` value is missing its closing quote", ok:true, why:"Without the second `\"`, the browser keeps reading the attribute value until it finds one, taking the link and text with it. Adding the quote fixes it."},
      {t:"Links can’t appear inside paragraphs", why:"Links inside paragraphs are completely normal."},
      {t:"The word “Delivery” is reserved in HTML", why:"Ordinary words are never reserved; HTML only reacts to markup characters."},
      {t:"The address must be relative", why:"Absolute addresses are fine in `href`; the problem is the missing quote."}
@@ -2101,8 +2101,8 @@ ICA.addUnit({
      {t:"`<time>WCAG</time>`", why:"`<time>` is for dates and times."},
      {t:"`<q>WCAG</q>`", why:"`<q>` is for a short quotation, and it would add quotation marks around the word."}
    ]},
-   {id:"t2u2-q53", lesson:"t2u2-l7", level:2, q:"Kemi’s event page says `Doors open: <time datetime=\"2026-10-03\">3 October</time>`. What does `datetime` add?", options:[
-     {t:"A version of the date that software, such as a calendar, can read", ok:true, why:"The page still shows “3 October”. `datetime` gives software the exact date, written year, month, day."},
+   {id:"t2u2-q53", lesson:"t2u2-l7", level:2, q:"Kemi’s event page says `Doors open: <time datetime=\"2026-10-03\">October 3</time>`. What does `datetime` add?", options:[
+     {t:"A version of the date that software, such as a calendar, can read", ok:true, why:"The page still shows “October 3”. `datetime` gives software the exact date, written year, month, day."},
      {t:"It shows the date in each visitor’s own local date format and language", why:"The attribute isn’t displayed at all. Visitors see the text between the tags."},
      {t:"It makes the date bold", why:"`<time>` doesn’t change the look; it adds meaning for software."},
      {t:"It counts down to the event", why:"HTML alone can’t count. `datetime` is only a label for software."}
@@ -2194,7 +2194,7 @@ ICA.addUnit({
      {t:"`<header>`", why:"The header is for introductory content such as the site name."},
      {t:"`<table>`", why:"Tables are for data in rows and columns, not a box of links."}
    ]},
-   {id:"t2u2-q57", lesson:"t2u2-l5", level:2, q:"A blog post is wrapped in `<article>`, and it starts with `<header><h2>Seed swap</h2><p>11 April</p></header>`. Is this header the page’s banner landmark?", options:[
+   {id:"t2u2-q57", lesson:"t2u2-l5", level:2, q:"A blog post is wrapped in `<article>`, and it starts with `<header><h2>Seed swap</h2><p>April 11</p></header>`. Is this header the page’s banner landmark?", options:[
      {t:"No: a header inside an article belongs to that article", ok:true, why:"Only a header that isn’t inside main, article, section, aside or nav becomes the banner. Here it is the article’s own title area."},
      {t:"Yes: every header is the banner", why:"Only the page’s top-level header is the banner. A page can have many headers."},
      {t:"Yes, because it contains a heading", why:"Containing a heading doesn’t matter. Where the header is decides whether it’s the banner."},

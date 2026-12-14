@@ -260,7 +260,7 @@ ICA.addUnit({
             {t:"のために", why:"のために follows a noun ([健康]{けんこう}のために). After a verb, の is not used, and the meaning here needs ように anyway."},
             {
               t:"ようになる",
-              why:"～ようになる describes a change over time and ends a clause or sentence. Here the first half is the reason for writing big: ように."
+              why:"～ようになる describes a change over time and ends a clause or sentence. Here the first half is the purpose of writing big: ように."
             }
           ]
         },
@@ -365,9 +365,9 @@ ICA.addUnit({
           {
             t:"Run the test on your sentences",
             how:[
-              "Beside each of your six sentences, write “Q1 yes/no, Q2 yes/no”.",
+              "Beside each of your six sentences, write whether the answer to each question is yes or no, for example “Q1 no, Q2 yes”.",
               "If a ために sentence has “no” anywhere, change it to ように and read both versions aloud.",
-              "Model: 漢字が読めるように (Q1 no: 読める is a potential form → ように)."
+              "Model: 漢字が読めるように (Q1 is no, because 読める is a potential form, so the answer is ように)."
             ],
             write:"1 Q1… Q2… 2 …"
           }
@@ -422,7 +422,7 @@ ICA.addUnit({
                 ["～ようになる", "nobody: a change that came about", "come to, become able to", "[泳]{およ}げるようになりました。"]
               ]
             },
-            "The same する/なる pair comes back in Lesson 3 with こと (～ことにする, ～ことになる), so learn the idea now: する is something you steer, なる is something that happens."
+            "The same pair, する and なる, comes back in Lesson 3 with こと (～ことにする, ～ことになる), so learn the idea now: する is something you steer, なる is something that happens."
           ]
         },
         {
@@ -482,7 +482,7 @@ ICA.addUnit({
               ex:"[最近]{さいきん}、父はよく運動するようになりました。\nRecently my father has started exercising regularly.\n\nこのアプリで、駅の[混]{こ}み[具合]{ぐあい}が分かるようになりました。\nWith this app, you can now see how crowded the station is.",
               label:"Started to"
             },
-            "To say that something **stopped**, use ～なくなる with the ない-form: drop the い of ない and add くなる. [最近]{さいきん}、テレビを見なくなりました (I’ve stopped watching TV recently). [納豆]{なっとう}が[嫌]{きら}いじゃなくなりました (I don’t dislike natto any more). ～ないようになる also exists, but ～なくなる is the everyday way.",
+            "To say that something **stopped**, use ～なくなる with the ない-form: drop the い of ない and add くなる. [最近]{さいきん}、テレビを見なくなりました (I’ve stopped watching TV recently). [納豆]{なっとう}が[嫌]{きら}いじゃなくなりました (I don’t dislike natto anymore). ～ないようになる also exists, but ～なくなる is the everyday way.",
             {
               table:[
                 ["Before", "Now", "Pattern"],
@@ -628,7 +628,7 @@ ICA.addUnit({
           id:"e3u9-l1-x7",
           after:7,
           type:"mcq",
-          q:"Rodrigo moved into a share house with a big kitchen. He didn’t plan it, but now he cooks every day. Which sentence describes this change?",
+          q:"Rodrigo moved into a shared house with a big kitchen. He didn’t plan it, but now he cooks every day. Which sentence describes this change?",
           options:[
             {t:"毎日料理するようになりました。", ok:true, why:"～ようになる describes a new habit that came about, without stressing a decision or an effort."},
             {t:"毎日料理するようにしました。", why:"～ようにする stresses a deliberate effort: “I made a point of cooking”. Rodrigo didn’t plan it, so ～ようになる fits."},
@@ -657,7 +657,7 @@ ICA.addUnit({
           after:7,
           type:"type",
           hint2:"Drop the い of しない and add くなりました: しなく + なりました. Type only the part after し.",
-          q:"Kaito used to play games every night. Since he started night shifts, he doesn’t any more. Type the ending: 「[最近]{さいきん}、ゲームをし（　）。」 (“Recently I’ve stopped playing games.”)",
+          q:"Kaito used to play games every night. Since he started night shifts, he doesn’t anymore. Type the ending: 「[最近]{さいきん}、ゲームをし（　）。」 (“Recently I’ve stopped playing games.”)",
           answer:["なくなりました", "なくなった"],
           hint:"“Stopped” is the ない-form with くなる: しない → しなく + なる.",
           wrongs:[
@@ -793,7 +793,7 @@ ICA.addUnit({
           body:[
             "[[koto-ni-suru|～ことにする]] reports a decision by the speaker (or by “we”, a group the speaker belongs to). The past ～ことにしました is the most common form: “I decided to”, “I’ve decided to”.",
             {
-              ex:"来年、大学院に[進]{すす}むことにしました。\nI’ve decided to go on to graduate school next year.\n\n[今日]{きょう}は早く[寝]{ね}ることにします。\nI think I’ll go to bed early today. (deciding now)\n\nもうお[酒]{さけ}は飲まないことにしました。\nI’ve decided not to drink alcohol any more.",
+              ex:"来年、大学院に[進]{すす}むことにしました。\nI’ve decided to go on to graduate school next year.\n\n[今日]{きょう}は早く[寝]{ね}ることにします。\nI think I’ll go to bed early today. (deciding now)\n\nもうお[酒]{さけ}は飲まないことにしました。\nI’ve decided not to drink alcohol anymore.",
               label:"ことにする"
             },
             "The non-past ～ことにします often means you are deciding right now, as you speak: [今日]{きょう}は早く[寝]{ね}ることにします sounds like “Right, I’ll go to bed early today.”",
@@ -840,7 +840,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "ことにした or ことになった? Write the ending that fits the context in brackets.",
+            "ことにした or ことになった? Write the ending that fits the context in parentheses.",
             {
               ol:[
                 "来月から[夜勤]{やきん}をする（　）。 (The manager told me.)",
@@ -955,7 +955,7 @@ ICA.addUnit({
             {v:"ことをした", why:"The pattern is ことにする, with に."},
             {v:"ことをしました", why:"The pattern is ことにする, with に: ことにしました."}
           ],
-          why:"～ことにした reports a decision the speaker made. With the ない-form before こと, it is a decision not to do something: “I’ve decided not to drink them any more.”",
+          why:"～ことにした reports a decision the speaker made. With the ない-form before こと, it is a decision not to do something: “I’ve decided not to drink them anymore.”",
           book:"Write the ending: もうエナジードリンクは飲まない（　）。(Kaito has made up his own mind: no more energy drinks on night shifts.)",
           hint:"Who made the decision?"
         },
@@ -1139,7 +1139,7 @@ ICA.addUnit({
               ol:[
                 "You are just about to eat dinner. ([晩]{ばん}ご飯を食べる)",
                 "You are in the middle of taking a bath. (お[風呂]{ふろ}に入っている)",
-                "You have just this moment got home. (家に帰った)",
+                "You have just this moment gotten home. (家に帰った)",
                 "You are just about to go to bed. ([寝]{ね}る)"
               ]
             },
@@ -1149,7 +1149,7 @@ ICA.addUnit({
         {
           h:"～ところだった: it almost happened",
           body:[
-            "**Answers to Your turn 1.** 1 （今から）[晩]{ばん}ご飯を食べるところです。 2 （今）お[風呂]{ふろ}に入っているところです。 3 （ちょうど今）家に帰ったところです。 4 （これから）[寝]{ね}るところです。 The time words in brackets are natural but optional.",
+            "**Answers to Your turn 1.** 1 （今から）[晩]{ばん}ご飯を食べるところです。 2 （今）お[風呂]{ふろ}に入っているところです。 3 （ちょうど今）家に帰ったところです。 4 （これから）[寝]{ね}るところです。 The time words in parentheses are natural but optional.",
             "The dictionary form + ところだった (polite ところでした) means something **almost** happened, but didn’t. It often comes with もう少しで (a little more and…) or あぶなく (nearly).",
             {
               ex:"もう少しで電車に[乗]{の}り[遅]{おく}れるところでした。\nI very nearly missed the train.\n\nあぶなく大事なメールを[消]{け}すところだった。\nI nearly deleted an important email.",
@@ -2078,7 +2078,7 @@ ICA.addUnit({
           id:"e3u9-l3-x3",
           after:9,
           type:"sort",
-          q:"はず, わけ or べき? The context is in brackets.",
+          q:"はず, わけ or べき? The context is in parentheses.",
           buckets:["はず", "わけ", "べき"],
           items:[
             {t:"[鍵]{かぎ}はかけた（　）です。 (I remember doing it.)", b:0, why:"An expectation from memory: はず."},
@@ -2166,7 +2166,7 @@ ICA.addUnit({
           h:"Wishes about people, weather and events",
           body:[
             {
-              ex:"母にはいつまでも元気でいてほしいです。\nI want my mother to stay well for ever.\n\n[友達]{ともだち}に、もっと早く[連絡]{れんらく}してほしかった。\nI wish my friend had got in touch sooner.\n\n子どもには、うそをつかないでほしい。\nI don’t want my children to tell lies.\n\n早く春が[来]{き}てほしいなあ。\nI wish spring would hurry up and come.",
+              ex:"母にはいつまでも元気でいてほしいです。\nI want my mother to stay well forever.\n\n[友達]{ともだち}に、もっと早く[連絡]{れんらく}してほしかった。\nI wish my friend had gotten in touch sooner.\n\n子どもには、うそをつかないでほしい。\nI don’t want my children to tell lies.\n\n早く春が[来]{き}てほしいなあ。\nI wish spring would hurry up and come.",
               label:"てほしい"
             },
             "The last example shows that the “other” doesn’t have to be a person. For weather, seasons and events, the thing takes が: 雨がやんでほしい (I want the rain to stop)."
@@ -2980,7 +2980,7 @@ ICA.addUnit({
           h:"Checking your contrasts",
           body:[
             "**A model answer for Your turn 3.** 1 アナさんの町は夏が[暑]{あつ}いのに[対]{たい}して、ミンさんの町は[涼]{すず}しい。 2 姉は[朝]{あさ}が[好]{す}きなのに[対]{たい}して、[私]{わたし}は[夜]{よる}が[好]{す}きだ。",
-            "Check yours. Use a plain form + の + に[対]{たい}して, and keep な before の with な-adjectives ([好]{す}きなのに[対]{たい}して). The two halves describe opposite things. This is a written style, so the sentence ends in the plain form or in です・ます."
+            "Check yours. Use a plain form + の + に[対]{たい}して, and keep な before の with な-adjectives ([好]{す}きなのに[対]{たい}して). The two halves describe opposite things. The pattern is most common in writing, where the sentence usually ends in the plain form; in polite speech, end it with です or ます."
           ]
         },
         {
@@ -3548,7 +3548,7 @@ ICA.addUnit({
             how:[
               "Open a Japanese news site for learners or a short news article and find three compound particles from Lessons 9 and 10.",
               "Copy each phrase with the noun before it and the word after it, and write which meaning it has.",
-              "Model: 台風による[被害]{ひがい} (による: caused by) · 外国人に[対]{たい}する[説明会]{せつめいかい} (に[対]{たい}する: aimed at) · [地域]{ちいき}によっては (によっては: in some areas).",
+              "Model: 台風による[被害]{ひがい} (による: caused by); 外国人に[対]{たい}する[説明会]{せつめいかい} (に[対]{たい}する: aimed at); [地域]{ちいき}によっては (によっては: in some areas).",
               "Check yours. Is the noun the content, the target, the role, the judge, or the thing everything depends on?"
             ],
             write:"～について… ～によって…"
@@ -3764,7 +3764,7 @@ ICA.addUnit({
       title:"Purpose: ～ように and ～ために (with ～ようにする, ～ようになる)",
       aka:["purpose", "so that", "in order to", "～ように", "～ために", "～のために", "～ようにする", "～ようになる", "you ni", "tame ni"],
       tags:["japanese", "grammar", "n3"],
-      summary:"Two ways to say “so that / in order to”: ために for the aim of a deliberate action, ように for a result you hope to bring about; plus ～ようにする (make a point of) and ～ようになる (come to, become able to).",
+      summary:"Two ways to say “so that” and “in order to”: ために for the aim of a deliberate action, ように for a result you hope to bring about; plus ～ようにする (make a point of) and ～ようになる (come to, become able to).",
       levels:{
         starter:[
           "Japanese has two common ways to give a purpose, and the choice depends on the verb before them.",
@@ -3784,18 +3784,18 @@ ICA.addUnit({
               ["a different person in the second half", "usually ように", "子どもが読めるように、ふりがなをつける"]
             ]
           },
-          "**Real overlaps.** With なる, both appear: 医者になるために (a goal you work toward) is standard, and [上手]{じょうず}になるように / [上手]{じょうず}になるために are both common. Use ように for negative purposes; a past ～なかったために is usually a cause.",
+          "**Real overlaps.** With なる, both appear: 医者になるために (a goal you work toward) is standard, and both [上手]{じょうず}になるように and [上手]{じょうず}になるために are common. Use ように for negative purposes; a past ～なかったために is usually a cause.",
           "**ために as a cause.** After a past form or a state, ために means “because of” (formal): [事故]{じこ}のために電車が[遅]{おく}れています. Context decides with nouns.",
           "**Other ように.** “Like” (noun + のように, Unit 7), “as follows” ([次]{つぎ}のように), reported requests (～ように言う), and wishes (～ますように).",
-          "**～ようにする / ～ようにしている** is a continuing effort or making sure: [遅]{おく}れないようにしてください. Not the same as ～てみる (try and see) or ～ようとする (attempt at one moment).",
+          "**～ようにする and ～ようにしている** describe a continuing effort or making sure: [遅]{おく}れないようにしてください. Not the same as ～てみる (try and see) or ～ようとする (attempt at one moment).",
           "**～ようになる** follows verbs, often potential forms: 読めるようになった, 毎朝歩くようになった. For “no longer”, use ～なくなる. With adjectives, just なる: [上手]{じょうず}になった."
         ],
         pro:[
-          "**Volitional and non-volitional verbs.** Textbooks describe the choice as [意志動詞]{いしどうし} (volitional verbs) → ために and [無意志動詞]{むいしどうし} (non-volitional verbs, including potentials) → ように, with the same subject for ために. Umeoka and Iori (2000) show that this holds as a general principle but that the boundary is fuzzy, and that dictionaries rarely mark which verbs are which. Their pair [間]{ま}に[合]{あ}う (non-volitional) and [遅刻]{ちこく}する (volitional) shows that the line isn’t always intuitive.",
+          "**Volitional and non-volitional verbs.** Textbooks describe the choice like this: [意志動詞]{いしどうし} (volitional verbs) take ために, and [無意志動詞]{むいしどうし} (non-volitional verbs, including potentials) take ように, with the same subject in both halves for ために. Umeoka and Iori (2000) show that this holds as a general principle but that the boundary is fuzzy, and that dictionaries rarely mark which verbs are which. Their pair [間]{ま}に[合]{あ}う (non-volitional) and [遅刻]{ちこく}する (volitional) shows that the line isn’t always intuitive.",
           "**ように with another person’s action.** 子どもが食べるように、パンを[机]{つくえ}の上に[置]{お}いた is natural: ように presents the child’s eating as an event the speaker arranged, not as the child’s will. When the other person’s will matters, a causative + ために is used: 子どもに食べさせるために.",
           "**Negatives.** The same study treats ✗ [花瓶]{かびん}を[割]{わ}らないために as unacceptable for purpose: ～ないために tends to be read as a cause, as in メンバーが[全員]{ぜんいん}[来]{こ}なかったために、[試合]{しあい}に出られなかった. You will still meet ～ないために for purpose in real writing, but ように is the safe choice.",
           "**Purpose のに.** A third purpose pattern, dictionary form + のに, goes with 使う, [必要]{ひつよう}だ, [便利]{べんり}だ and いい: このはさみは紙を切るのに使います (I use these scissors for cutting paper). It is different from the “even though” のに of Unit 7 ([[noni]]).",
-          "**ように in commands.** Teachers, notices and announcements use ～ように as an indirect order: [廊下]{ろうか}は走らないように (No running in the corridors). In reported speech, ～ように言う／[頼]{たの}む／[伝]{つた}える report requests and instructions.",
+          "**ように in commands.** Teachers, notices and announcements use ～ように as an indirect order: [廊下]{ろうか}は走らないように (No running in the hallways). In reported speech, ～ように言う／[頼]{たの}む／[伝]{つた}える report requests and instructions.",
           "**Gradual change.** ～ようになってきた adds a sense of a change still in progress: 日本語が少し話せるようになってきた (I’m gradually becoming able to speak a little Japanese)."
         ]
       },
@@ -3821,7 +3821,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "こと turns a verb into “the matter of doing it”. Add する (do) or なる (become), and you can say who made a decision.",
-          "**～ことにする**: the speaker decides. 来年、[留学]{りゅうがく}することにしました (I’ve decided to study abroad next year). もうお[酒]{さけ}は飲まないことにしました (I’ve decided not to drink any more).",
+          "**～ことにする**: the speaker decides. 来年、[留学]{りゅうがく}することにしました (I’ve decided to study abroad next year). もうお[酒]{さけ}は飲まないことにしました (I’ve decided not to drink anymore).",
           "**～ことになる**: the decision comes from outside, from other people or circumstances. 来月から[大阪]{おおさか}で[働]{はたら}くことになりました (I’m going to be working in Osaka from next month: the company decided).",
           "People also announce big personal news with ～ことになりました, to sound modest: [結婚]{けっこん}することになりました (We’re getting married).",
           "Add ～ている for things that hold over time. **～ことにしている** is your own rule: 毎朝歩くことにしています. **～ことになっている** is an official rule or plan: [会議]{かいぎ}は三時に始まることになっています."
@@ -3843,7 +3843,7 @@ ICA.addUnit({
           "**Rules without a rule-maker.** ～ことになっている lets you explain rules politely without saying who made them, which is common in schools, offices and websites."
         ],
         pro:[
-          "**Literal meanings.** Tae Kim glosses ～ことにする as “I did toward the event of…”, and ～ことになる as “it’s been decided that…”. The same する/なる contrast runs through ～ようにする and ～ようになる, and through noun + にする (choose) and noun + になる (become).",
+          "**Literal meanings.** Tae Kim glosses ～ことにする as “I did toward the event of…”, and ～ことになる as “it’s been decided that…”. The same contrast between する and なる runs through ～ようにする and ～ようになる, and through noun + にする (choose) and noun + になる (become).",
           "**The modest ことになる.** A reference site for Japanese teachers lists two meanings: plans decided regardless of the speaker’s will, and a way to state one’s own decision indirectly ([婉曲]{えんきょく}的に). It adds that for stating a decision you made yourself, ～ことにする is the form to use. In practice, you will hear ～ことになりました in speeches, letters and workplace announcements (このたび、[退職]{たいしょく}することになりました) even when the speaker chose.",
           "**Other uses of ことになる.** It also states a logical consequence, “that means”, “it amounts to”: [三回]{さんかい}休むと、試験を[受]{う}けられないことになる (If you miss three times, that means you can’t take the exam). This is close to ～わけだ ({{hazu-wake-beki}}).",
           "**Other uses of ことにする.** With a past form, ～たことにする means “treat as if”, “pretend”: 聞かなかったことにします (I’ll pretend I didn’t hear that). [今日]{きょう}の話はなかったことにしてください (Please forget we had this conversation).",
@@ -4030,8 +4030,8 @@ ICA.addUnit({
               ["～ないでほしい", "ない-form + でほしい", "うそをつかないでほしい"],
               ["～ばいい", "ば-form + いい", "ここを[押]{お}せばいい"],
               ["～ばいいのに", "ば-form + いいのに", "もっと休めばいいのに"],
-              ["おかげで", "noun の / plain / な-adj な", "駅が近いおかげで"],
-              ["せいで", "noun の / plain / な-adj な", "[寝]{ね}不足のせいで"],
+              ["おかげで", "noun + の, a plain form, or な-adjective + な", "駅が近いおかげで"],
+              ["せいで", "noun + の, a plain form, or な-adjective + な", "[寝]{ね}不足のせいで"],
               ["～ば～ほど", "ば-form + plain form + ほど", "高ければ高いほど"]
             ]
           },
@@ -4152,14 +4152,14 @@ ICA.addUnit({
               ["～ようになる", "come to; become able to", "読めるようになった"],
               ["～ことにする", "decide to", "やめることにした"],
               ["～ことになる", "it is decided", "[転勤]{てんきん}することになった"],
-              ["～ところ", "about to / in the middle / just did", "出かけるところだ"],
+              ["～ところ", "about to; in the middle of; just did", "出かけるところだ"],
               ["～たばかり", "only just", "[来]{き}たばかりだ"],
               ["～はず", "should (expectation)", "着くはずだ"],
               ["～わけ", "it follows; no wonder", "それで[寒]{さむ}いわけだ"],
               ["～べき", "ought to", "[守]{まも}るべきだ"],
               ["～てほしい", "want someone to", "[来]{き}てほしい"],
               ["～ばいい", "all you need to do; I hope", "聞けばいい"],
-              ["おかげで / せいで", "thanks to / because of", "[雪]{ゆき}のせいで"],
+              ["おかげで / せいで", "thanks to; because of", "[雪]{ゆき}のせいで"],
               ["～ば～ほど", "the more…, the more", "すればするほど"],
               ["について, に[対]{たい}して, として, にとって, によって", "about, toward, as, for, depending on", "国によって[違]{ちが}う"]
             ]
@@ -4418,7 +4418,7 @@ ICA.addUnit({
       id:"e3u9-q07",
       lesson:"e3u9-l6",
       level:3,
-      q:"Yến used to drink coffee every day. Recently she has lost interest and doesn’t drink it any more. She didn’t decide this; it just happened. Which sentence fits?",
+      q:"Yến used to drink coffee every day. Recently she has lost interest and doesn’t drink it anymore. She didn’t decide this; it just happened. Which sentence fits?",
       options:[
         {t:"[最近]{さいきん}、コーヒーを飲まなくなりました。", ok:true, why:"～なくなる is the everyday way to say a habit has stopped by itself."},
         {
@@ -4641,7 +4641,7 @@ ICA.addUnit({
       id:"e3u9-q24",
       lesson:"e3u9-l8",
       level:3,
-      q:"Kaito has always been a great cook. Today he tells you his family runs a soba shop. You say: “So that’s why you’re such a good cook!” 「それで料理が[上手]{じょうず}な（　）ね。」",
+      q:"Kaito has always been a great cook. Today he tells you his family runs a soba restaurant. You say: “So that’s why you’re such a good cook!” 「それで料理が[上手]{じょうず}な（　）ね。」",
       options:[
         {t:"わけです", ok:true, why:"You knew the fact (he cooks well) and have just learned the reason: わけだ, “that explains it”."},
         {t:"べきです", why:"べき would say he ought to be a good cook, as a duty."},
@@ -4701,7 +4701,7 @@ ICA.addUnit({
       id:"e3u9-q29",
       lesson:"e3u9-l4",
       level:2,
-      q:"Complete the wish: “I want my parents to stay well for ever.” 「[両親]{りょうしん}にはいつまでも元気で（　）。」",
+      q:"Complete the wish: “I want my parents to stay well forever.” 「[両親]{りょうしん}にはいつまでも元気で（　）。」",
       options:[
         {t:"いてほしい", ok:true, why:"いる in the て-form + ほしい: you want someone else to be or do something."},
         {t:"いたい", why:"～たい is about yourself: “I want to stay well”."},
@@ -5033,7 +5033,7 @@ ICA.addUnit({
       id:"e3u9-q56",
       lesson:"e3u9-l4",
       level:2,
-      q:"Your roommate always leaves her dishes in the sink. You tell a friend: “I want her to wash up.” 「ルームメイトにお[皿]{さら}を[洗]{あら}って（　）。」",
+      q:"Your roommate always leaves her dishes in the sink. You tell a friend: “I want her to wash the dishes.” 「ルームメイトにお[皿]{さら}を[洗]{あら}って（　）。」",
       options:[
         {t:"ほしい", ok:true, why:"て-form + ほしい: you want someone else to do something."},
         {t:"ほしがっている", why:"～てほしがっている describes a third person’s wish, not your own."},

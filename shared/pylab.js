@@ -86,7 +86,7 @@ PL.lint = function(code){
     var n = k + 1, l = x.code;
     if (x.startStr && x.endStr) return;
     if (/[“”‘’]/.test(l) || x.openStr && /[“”‘’]/.test(x.raw)) out.push({line:n, msg:"Curly quotes (“ ” ‘ ’) found. Python needs straight quotes: \"…\" or '…'. Phones and word processors often swap them in."});
-    if (x.startDepth === 0 && !x.startStr && /^\s*print\s+["'a-zA-Z0-9]/.test(l)) out.push({line:n, msg:"In Python 3, print needs brackets: print(\"…\")."});
+    if (x.startDepth === 0 && !x.startStr && /^\s*print\s+["'a-zA-Z0-9]/.test(l)) out.push({line:n, msg:"In Python 3, print needs parentheses: print(\"…\")."});
     if (/(^|[^.\w])(true|false|null|none)\b/.test(l)) out.push({line:n, msg:"Python writes these with a capital letter: True, False and None.", soft:true});
     if (x.startDepth === 0 && !x.startStr && spaceIndented && /^[ ]*\t/.test(x.raw) && /\S/.test(x.raw)) out.push({line:n, msg:"This line is indented with a tab while others use spaces. Mixing them confuses Python: use 4 spaces everywhere.", soft:true});
   });
@@ -122,7 +122,7 @@ PL.explain = function(err){
     if (/expected ':'/.test(m)) return /^\s*else\s+if\b/.test(err.text || "") ? "Python writes “else if” as one word: elif. For example: elif temp < 25:" : "Python expected a colon “:” at the end of this line. Lines starting with if, elif, else, for, while and def end with “:”.";
     if (/was never closed/.test(m)) return "A bracket or quote opened here is never closed. Count them: every ( needs a ), every [ needs a ], every \" needs another \".";
     if (/unterminated (triple-quoted )?string/.test(m)) return /'/.test(err.text || "") && /\w'\w/.test(err.text || "") ? "A piece of text in quotes is never closed. An apostrophe inside text in single quotes ends the text early: use double quotes around it instead, like \"It's here\"." : "A piece of text in quotes is never closed. Add the matching closing quote" + (/triple/.test(m) ? " (three quotes: \"\"\")." : " on the same line.");
-    if (/Missing parentheses in call to 'print'/.test(m)) return "In Python 3, print needs brackets: print(\"hello\").";
+    if (/Missing parentheses in call to 'print'/.test(m)) return "In Python 3, print needs parentheses: print(\"hello\").";
     if (/Maybe you meant '==' or ':=' instead of '='|Maybe you meant '==' instead of '='/.test(m)) return "A single = stores a value; to compare two things (for example in an if), use ==.";
     if (/cannot assign to (True|False|None)/.test(m)) return "True, False and None are fixed values in Python, so they can’t be used as variable names. Pick another name.";
     if (/cannot assign to|cannot delete/.test(m)) return "The left side of = must be a name (like total = 5). Here it’s something else, so Python can’t store a value in it. To compare two things, use == instead.";
@@ -153,8 +153,8 @@ PL.explain = function(err){
     if ((x = /unsupported operand type\(s\) for ([+\-*/%]+=?|\*\*|\/\/): '(int|float)' and 'str'|unsupported operand type\(s\) for ([+\-*/%]+=?|\*\*|\/\/): 'str' and '(int|float)'/.exec(m))) return "You’re doing math with a number and text. input() always gives you text, so convert it first: int(…) or float(…)." + (/^\+/.test(x[1] || x[3]) ? " (To build a sentence instead, turn the number into text with str(…), or use an f-string.)" : "");
     if (/can't multiply sequence by non-int of type 'str'/.test(m)) return "You’re multiplying by text. If it came from input(), convert it with int(…) or float(…) first.";
     if (/can't multiply sequence by non-int of type 'float'/.test(m)) return "Text (or a list) can only be repeated a whole number of times, and here it’s multiplied by a decimal. If the text is a number from input(), convert it with float(…) first.";
-    if (/'NoneType' object is not callable/.test(m)) return "Something that is None (no value) is being called with ( ). Check the name before the brackets holds a function.";
-    if ((x = /'(\w+)' object is not callable/.exec(m))) return "A " + kind(x[1]) + " is being called with ( ), as if it were a function. Often a variable has the same name as a function (for example a variable called list, str, sum or input), or a * is missing before a bracket, like 2(x + 1) instead of 2 * (x + 1).";
+    if (/'NoneType' object is not callable/.test(m)) return "Something that is None (no value) is being called with ( ). Check the name before the parentheses holds a function.";
+    if ((x = /'(\w+)' object is not callable/.exec(m))) return "A " + kind(x[1]) + " is being called with ( ), as if it were a function. Often a variable has the same name as a function (for example a variable called list, str, sum or input), or a * is missing before a parenthesis, like 2(x + 1) instead of 2 * (x + 1).";
     if (/takes (\d+) positional arguments? but (\d+) (were|was) given/.test(m)) return "The function is called with a different number of values than its def line has parameters. Match them up.";
     if (/missing (\d+) required positional argument/.test(m)) return "The function needs more values than it was given. Check the def line and the call.";
     if (/NoneType/.test(m)) return "Something is None (no value). A common cause: a function that prints instead of using return, or a list method like .sort() that changes the list and returns None.";

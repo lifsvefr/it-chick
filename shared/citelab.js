@@ -125,7 +125,7 @@ function cands(P, seg){
   }
   return out;
 }
-var MARKS = {".":"a period", ",":"a comma", ":":"a colon", ";":"a semicolon", "\"":"a quotation mark", "'":"a quotation mark", "(":"a bracket", ")":"a bracket"};
+var MARKS = {".":"a period", ",":"a comma", ":":"a colon", ";":"a semicolon", "\"":"a quotation mark", "'":"a quotation mark", "(":"a parenthesis", ")":"a parenthesis"};
 function show(s){ s = s.trim(); return MARKS[s] || "“" + curly(s) + "”"; }
 function lab(seg){
   var l = seg.label.replace(/\s*\(.*\)\s*$/, "");

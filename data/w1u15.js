@@ -343,7 +343,7 @@ ICA.addUnit({
       ]},
       {h:"Make three notes useful", body:[
         {h:"Your turn 2"},
-        "Each writer below wrote a weak note. The brackets say what they really changed. In your notes, rewrite each note so it names the change, the rubric part and the reason.",
+        "Each writer below wrote a weak note. The parentheses say what they really changed. In your notes, rewrite each note so it names the change, the rubric part and the reason.",
         {ol:["**Kofi:** “I made the guide better.” (He turned a paragraph of borrowing rules into five numbered steps.)","**Lucía:** “I fixed the email.” (She moved her request from the last line to the first, because her landlord reads messages on his phone.)","**Bongani:** “I changed a lot of words.” (He replaced “facilitate,” “utilize” and “endeavor” with “help,” “use” and “try,” because the page is for new volunteers.)"]},
         "Model notes are at the start of the next part."
       ]},

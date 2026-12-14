@@ -486,7 +486,7 @@ JLAB.mocks.push({
     },
     {
      "instr": "もんだい３　（　　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-     "en": "Problem 3: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 3: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4a-v11",
@@ -603,7 +603,7 @@ JLAB.mocks.push({
    "parts": [
     {
      "instr": "もんだい１　（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
-     "en": "Problem 1: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 1: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4a-g01",
@@ -889,7 +889,7 @@ JLAB.mocks.push({
     },
     {
      "instr": "もんだい３　（　　）に なにを いれますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-     "en": "Problem 3: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 3: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4b-v11",
@@ -1006,7 +1006,7 @@ JLAB.mocks.push({
    "parts": [
     {
      "instr": "もんだい１　（　　）に 何を 入れますか。１・２・３・４から いちばん いい ものを 一つ えらんで ください。",
-     "en": "Problem 1: What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+     "en": "Problem 1: What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
      "items": [
       {
        "id": "n4b-g01",
@@ -1228,7 +1228,7 @@ sections:[
    why:"はなしました (talked) is 話しました: the verb 話す is written 話 + す. 「語」 (language, as in 日本語) and 「読」 (read) share the 言 side and look alike, but they aren’t read はな. 「話りました」 has the wrong okurigana: the kana after 話 is し, not り."}
  ]},
  {instr:"もんだい３　（　　）に なにが はいりますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-  en:"What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5a-v11", q:"さむいですから、（　　）を きて 出かけます。", options:["スプーン","ノート","テープ","セーター"], ok:3,
    why:"It’s cold, so you put on (きて) a セーター (sweater). You can’t wear 「スプーン」 (a spoon), 「ノート」 (a notebook) or 「テープ」 (tape), and きる is the verb for clothes on the upper body."},
@@ -1258,7 +1258,7 @@ sections:[
 ]},
 {id:"bunpo-dokkai", title:"言語知識（文法）・読解", en:"Grammar and reading", minutes:25, parts:[
  {instr:"もんだい１　（　　）に [何]{なに}を [入]{い}れますか。１・２・３・４から いちばん いい ものを [一]{ひと}つ えらんで ください。",
-  en:"What do you put in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What do you put in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5a-g01", q:"わたしは まいにち としょかん（　）べんきょうします。", options:["に","を","で","へ"], ok:2,
    why:"で marks the place where an action happens: としょかんで べんきょうします (study at the library). 「に」 is for where something is (あります/います) or where you go, 「へ」 is for direction (としょかんへ 行きます), and 「を」 marks the object."},
@@ -1363,7 +1363,7 @@ sections:[
    why:"まいにち (every day) is 毎日. 毎 (every) has a short stroke and a line on top of the shape that 母 (mother) has, so 「母日」 is a common slip. 日 (day) and 白 (white) differ by the small stroke on top of 白."}
  ]},
  {instr:"もんだい３　（　　）に なにが はいりますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
-  en:"What goes in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What goes in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5b-v11", q:"くらいですから、でんきを （　　） ください。", options:["けして","しめて","つけて","あけて"], ok:2,
    why:"It’s dark, so please turn the light on: でんきを つけて ください. 「けして」 (turn off) is the opposite, and 「しめて」 (close) and 「あけて」 (open) are for doors and windows, not lights."},
@@ -1393,7 +1393,7 @@ sections:[
 ]},
 {id:"bunpo-dokkai", title:"言語知識（文法）・読解", en:"Grammar and reading", minutes:25, parts:[
  {instr:"もんだい１　（　　）に [何]{なに}を [入]{い}れますか。１・２・３・４から いちばん いい ものを [一]{ひと}つ えらんで ください。",
-  en:"What do you put in the brackets? Choose the best answer from 1, 2, 3 and 4.",
+  en:"What do you put in the parentheses? Choose the best answer from 1, 2, 3 and 4.",
   items:[
   {id:"n5b-g01", q:"わたしは まいあさ ６[時]{じ}（　）おきます。", options:["に","で","を","が"], ok:0,
    why:"A clock time takes に: ６時に おきます (I get up at six). 「で」 marks a place or a means, 「を」 an object and 「が」 a subject; none of them marks a point in time."},

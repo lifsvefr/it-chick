@@ -81,7 +81,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Look at the six icons below. **Before you read on,** write down what you think each one means in an app. If someone is with you, show them the picture and write down their answers too, without explaining anything first. If not, you can ask someone later this week (see Apply).",
       {fig:'<svg viewBox="0 0 340 226"><path class="d-ink" d="M36 60 L60 38 L84 60 M42 55 V82 H78 V55 M54 82 V68 H66 V82" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="164" cy="52" r="15" stroke-width="4"/><path class="d-ink" d="M175 63 L190 78" stroke-width="5" stroke-linecap="round"/><path class="d-ink" d="M258 42 H302 M258 58 H302 M258 74 H302" stroke-width="5" stroke-linecap="round"/><path class="d-ink" d="M60 182 C40 168 34 156 40 148 C46 140 56 142 60 150 C64 142 74 140 80 148 C86 156 80 168 60 182 Z" stroke-width="4" stroke-linejoin="round"/><circle class="d-ink" cx="170" cy="162" r="13" stroke-width="4"/><circle class="d-ink" cx="170" cy="162" r="4" stroke-width="3"/><path class="d-ink" d="M170 138 V145 M170 179 V186 M146 162 H153 M187 162 H194 M153 145 L158 150 M182 174 L187 179 M187 145 L182 150 M158 174 L153 179" stroke-width="5" stroke-linecap="round"/><path class="d-ink" d="M280 140 V168 M269 158 L280 169 L291 158 M262 168 V182 H298 V168" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="108" text-anchor="middle" font-weight="bold">1</text><text x="170" y="108" text-anchor="middle" font-weight="bold">2</text><text x="280" y="108" text-anchor="middle" font-weight="bold">3</text><text x="60" y="214" text-anchor="middle" font-weight="bold">4</text><text x="170" y="214" text-anchor="middle" font-weight="bold">5</text><text x="280" y="214" text-anchor="middle" font-weight="bold">6</text></svg>', alt:"Six line icons numbered 1 to 6: 1 a house, 2 a magnifying glass, 3 three horizontal lines, 4 a heart outline, 5 a gear, 6 an arrow pointing down into a tray.", cap:"What does each icon do in an app? Write your guesses first."},
-      "Then answer: which icons got the same answer from everyone? Which got different answers? What common answers are is at the start of the next part."
+      "Then answer: which icons got the same answer from everyone? Which got different answers? Common answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Icon","Common answers"],["1 House","Home, the start screen. Almost everyone agrees."],["2 Magnifying glass","Search. Some say zoom."],["3 Three lines","Menu. Some people have no idea."],["4 Heart","Like, favorite, save, or health. Answers split."],["5 Gear","Settings. Some say tools."],["6 Arrow into a tray","Download, save, or import. Answers split."]]},
@@ -105,7 +105,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Idea 1 (pictogram): a tap with a drop falling into a glass. Problem: it is a lot of detail for a small sign.\nIdea 2 (association): a glass alone, with three wavy lines inside for water. Problem: it could mean “drinks for sale” or “bar”.\nIdea 3: a single water drop. Problem: on a map it could mean rain, a lake or a laundry. Too open.\nStarred: idea 1, drawn simply (tap, one drop, glass) with the words “Drinking water” under it.", label:"Model answer to Your turn 2"},
+      {ex:"Idea 1 (pictogram): a tap with a drop falling into a glass. Problem: it is a lot of detail for a small sign.\nIdea 2 (association): a glass alone, with three wavy lines inside for water. Problem: it could mean “drinks for sale” or “bar”.\nIdea 3: a single water drop. Problem: on a map it could mean rain, a lake or a laundry. Its meaning is too open.\nStarred: idea 1, drawn simply (tap, one drop, glass) with the words “Drinking water” under it.", label:"Model answer to Your turn 2"},
       "Notice how each simpler idea is easier to draw but has more possible meanings. Good pictograms find a balance: enough of the scene to be clear, not so much that it is hard to read when small. Lesson 2 shows how to draw them with simple shapes."
     ]},
     {h:"A sign strip in the lab", body:[
@@ -284,7 +284,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","The triangles are the leaves, the box is the trunk."],["Person","A circle, a pill and two lines","The shapes make the head, body and legs."],["Umbrella","A half circle, a line and an arc","Top, shaft and hooked handle."],["Bicycle","Two circles and a frame of lines","The circles are the wheels, and the lines are the frame between them."]]},
+    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","The triangles are the leaves, the box is the trunk."],["Person","A circle, a pill and two lines","The shapes make the head, body and legs."],["Umbrella","A half circle, a line and an arc","They make the top, the shaft and the hooked handle."],["Bicycle","Two circles and a frame of lines","The circles are the wheels, and the lines are the frame between them."]]},
     {id:"d1u9-l2-x2", after:1, type:"order", q:"Put these steps for simplifying a drawing in order.", items:[
       {t:"Write down what makes the object recognizable", why:"You need to know what to keep before you remove anything."},
       {t:"Draw it from basic shapes", why:"Construction gives you a clean starting point."},
@@ -413,7 +413,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u9-l3-s2", start:"icon-grid", textLabel:"Your brief", t:"Your turn 2: an outline clock from strokes",
        prompt:"Build an outline clock icon from strokes only: two Arcs for the ring and two Lines for the hands, all with the same thickness and round ends. Then compare it with the lab’s own Clock symbol.",
-       text:"**An outline clock from strokes.**\n\nThe lab opens the **Icon grid (24 units)**: 24 × 24 units, each 20 px. A stroke 2 units thick is 40 px. Make sure **Grid** is on. Type the numbers below into each shape’s settings.\n\n1. **Top of the ring:** ＋ Shape, choose **Arc**. Width 400, Height 200, **Thickness** 40, X 40, Y 40.\n2. **Bottom of the ring:** select the arc and tap **⧉ Duplicate**. The copy may land a little down and to the right, so type its numbers: **Angle °** 180, X 40, Y 240. The two halves now meet and make a full ring.\n3. **Hands:** two **Lines**, both **Thickness 40**, with **round ends** (choose round if your lab asks). One **↕ Up and down**, Length 140, at X 220, Y 120. One **↔ Across**, Length 100, at X 220, Y 220. Their ends meet at the center of the ring.\n4. Use one dark color for all four strokes.\n5. **Compare:** ＋ Symbol, choose **Clock**, Size 480, X 0, Y 0, in a light color such as light gray. Tap **↓ Send backward** until it is behind your clock. Where your strokes cover it exactly, your numbers match the lab’s. Save.\n6. Write two sentences: how are the two clocks alike, and how are they different?",
+       text:"**An outline clock from strokes.**\n\nThe lab opens the **Icon grid (24 units)**: 24 × 24 units, each 20 px. A stroke 2 units thick is 40 px. Make sure **Grid** is on. Type the numbers below into each shape’s settings.\n\n1. **Top of the ring:** ＋ Shape, choose **Arc**. Width 400, Height 200, **Thickness** 40, X 40, Y 40.\n2. **Bottom of the ring:** select the arc and tap **⧉ Duplicate**. The copy may appear a little down and to the right, so type its numbers: **Angle °** 180, X 40, Y 240. The two halves now meet and make a full ring.\n3. **Hands:** two **Lines**, both **Thickness 40**, with **round ends** (choose round if your lab asks). One **↕ Up and down**, Length 140, at X 220, Y 120. One **↔ Across**, Length 100, at X 220, Y 220. Their ends meet at the center of the ring.\n4. Use one dark color for all four strokes.\n5. **Compare:** ＋ Symbol, choose **Clock**, Size 480, X 0, Y 0, in a light color such as light gray. Tap **↓ Send backward** until it is behind your clock. Where your strokes cover it exactly, your numbers match the lab’s. Save.\n6. Write two sentences: how are the two clocks alike, and how are they different?",
        rubric:["My clock uses only Arcs and Lines","All four strokes have the same Thickness","The two arcs meet and make a closed ring","The hands meet near the center","I compared my clock with the lab’s Clock symbol"]},
       "A model is at the start of the next part."
     ]},
@@ -465,7 +465,7 @@ ICA.addUnit({
       {t:"A circle", b:1, why:"Its end joins its start."},
       {t:"The hook of an umbrella handle", b:0, why:"A hook has two ends."},
       {t:"A filled triangle", b:1, why:"A fill needs a closed shape."},
-      {t:"A check mark", b:0, why:"Three nodes, no closing segment."}
+      {t:"A check mark", b:0, why:"It has three nodes and no closing segment."}
     ]},
     {id:"d1u9-l3-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><path class="d-ink" d="M30 110 C40 70 130 70 140 110" stroke-width="4"/><path class="d-soft" d="M30 110 L40 70 M140 110 L130 70" stroke-width="2"/><circle class="d-gold" cx="40" cy="70" r="5" stroke-width="2"/><circle class="d-gold" cx="130" cy="70" r="5" stroke-width="2"/><path class="d-ink" d="M200 110 C210 10 300 10 310 110" stroke-width="4"/><path class="d-soft" d="M200 110 L210 10 M310 110 L300 10" stroke-width="2"/><circle class="d-gold" cx="210" cy="10" r="5" stroke-width="2"/><circle class="d-gold" cx="300" cy="10" r="5" stroke-width="2"/><text x="85" y="126" text-anchor="middle" font-weight="bold">A</text><text x="255" y="126" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two curves between the same kind of nodes. In A the handles are short and the arch is low. In B the handles are long and the arch is much taller.", q:"What makes curve B taller than curve A?", options:[
       {t:"Its handles are longer", ok:true, why:"Longer handles pull the curve further in their direction before it turns."},
@@ -493,7 +493,7 @@ ICA.addUnit({
       {t:"It moves to a new point without drawing anything", why:"That is M, the move command."}
     ]},
     {id:"d1u9-l3-x8", after:5, type:"mcq", q:"In the Design Lab, which shapes are strokes with a Thickness setting?", options:[
-      {t:"Line and Arc", ok:true, why:"All other shapes are fills."},
+      {t:"Line and Arc", ok:true, why:"They are the only strokes in the lab; all other shapes are fills."},
       {t:"Box and Circle", why:"These are fills; the lab gives them no outline."},
       {t:"Star and Drop", why:"These are fills too."},
       {t:"All shapes", why:"Only Line and Arc have a Thickness."}
@@ -554,7 +554,7 @@ ICA.addUnit({
       {list:[
         "**No order.** Letters A–D name parts, but nothing says which step comes first. Fix: number the steps 1, 2, 3, 4 in reading order.",
         "**A legend instead of labels.** The reader has to jump between the letters and the list. Fix: put short labels next to each part.",
-        "**Arrows with mixed meanings.** One plain, one dashed, one thick, and none explained. Fix: one kind of arrow for “next”, in a clear line.",
+        "**Arrows with mixed meanings.** There is one plain, one dashed and one thick arrow, and none of them is explained. Fix: one kind of arrow for “next”, in a clear line.",
         "**Shapes that mean nothing.** The pink blob and the gold circles could be anything, and the house shape is not a coin slot. Fix: draw each part simply but recognizably, or cut it.",
         "**Mixed styles** (a fifth problem if you found it): tinted, solid and outline shapes together. Fix: one style."
       ]},
@@ -593,7 +593,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Page: Square post, 3 columns, Grid on.\nTitle: “Rent a bike in 3 steps”, Inter 700, 64 px, top left.\nNumbers: “1”, “2”, “3” in Inter 800, 90 px, centered above each column.\nSymbols: Phone, Check mark (green #1B7F3B), Bicycle, each Size 200, centered in their columns at the same height.\nArrows: Arrow right, Size 80, in gray #555555, in the gutters between columns.\nLabels: “Scan the code”, “Wait for the green light”, “Pull the bike out”, Inter 400, 40 px, centered under each symbol.\nThe green check mark shows ✓ Contrast with what’s behind it: 5.07 : 1 on white.", label:"Model answer to Your turn 3"},
+      {ex:"Page: Square post, 3 columns, Grid on.\nTitle: “Rent a bike in 3 steps”, Inter 700, 64 px, top left.\nNumbers: “1”, “2”, “3” in Inter 800, 90 px, centered above each column.\nSymbols: Phone, Check mark (green #1B7F3B), Bicycle, each Size 200, centered in their columns at the same height.\nArrows: Arrow right, Size 80, in gray #555555, in the gutters between columns.\nLabels: “Scan the code”, “Wait for the green light”, “Pull the bike out”, Inter 400, 40 px, centered under each symbol.\nContrast check for the green check mark on white: ✓, 5.07 : 1.", label:"Model answer to Your turn 3"},
       "The steps are equal in size because they are equal in importance. The arrows are smaller and gray because they connect the steps; they are not steps themselves. That is [[visual-hierarchy|hierarchy]] from Unit 3, applied to a diagram."
     ]},
     {h:"Common mistakes", body:[
@@ -634,7 +634,7 @@ ICA.addUnit({
       {t:"A very large version of a small part", why:"That is an enlarged detail."}
     ]},
     {id:"d1u9-l4-x7", after:10, type:"mcq", q:"In a three-step diagram, why should the arrows between the steps be smaller than the step symbols?", options:[
-      {t:"They connect steps; they aren’t steps", ok:true, why:"Hierarchy: the main content gets the most weight."},
+      {t:"They connect steps; they aren’t steps", ok:true, why:"This is hierarchy: the main content gets the most weight."},
       {t:"Small arrows print faster", why:"Printing speed doesn’t depend on arrow size."},
       {t:"The lab can’t make big arrows", why:"It can; the reason is hierarchy."},
       {t:"Arrows should always be exactly the same size as the text near them", why:"There is no such rule."}
@@ -673,7 +673,7 @@ ICA.addUnit({
       "Good wayfinding is a chain. It starts before people arrive (a website, a map in a message), continues at the entrance, and has a link at every decision point until the destination says “you are here”."
     ]},
     {h:"Four kinds of signs", body:[
-      {table:[["Kind","Answers","Example"],["Identification","Is this the place?","“Library” over a door"],["[[directional-sign|Directional]]","Which way?","“← Lifts · Café →”"],["Orientation","Where am I, and what is around me?","A map with “You are here”"],["Rules and safety","What must or mustn’t I do?","No smoking; the exit sign"]]},
+      {table:[["Kind","Answers","Example"],["Identification","Is this the place?","“Library” over a door"],["[[directional-sign|Directional]]","Which way?","“← Elevators · Café →”"],["Orientation","Where am I, and what is around me?","A map with “You are here”"],["Rules and safety","What must or mustn’t I do?","No smoking; the exit sign"]]},
       "A sign system uses all four, and uses them consistently: the same names, the same symbols and the same colors on every sign. If one sign says “Exit” and the next says “Way out”, people wonder whether they are two different places.",
       {key:"Use exactly the same name for a place on every sign, map and web page."}
     ]},
@@ -686,7 +686,7 @@ ICA.addUnit({
         "**Keep it short.** A few places per sign, with the nearest or most important first.",
         "**Pictograms plus words.** Lesson 1 showed why."
       ]},
-      {fig:'<svg viewBox="0 0 340 236"><text x="10" y="18" font-weight="bold">A</text><rect class="d-inkf" x="10" y="26" width="320" height="86" rx="6"/><text x="26" y="52" class="d-panel" stroke-width="0" font-weight="bold">Café →</text><text x="26" y="74" class="d-panel" stroke-width="0" font-weight="bold">← Lifts</text><text x="26" y="96" class="d-panel" stroke-width="0" font-weight="bold">Library →</text><text x="190" y="74" class="d-panel" stroke-width="0" font-weight="bold">← Exit</text><text x="10" y="138" font-weight="bold">B</text><rect class="d-inkf" x="10" y="146" width="320" height="86" rx="6"/><text x="26" y="174" class="d-panel" stroke-width="0" font-weight="bold">← Lifts</text><text x="26" y="200" class="d-panel" stroke-width="0" font-weight="bold">← Exit</text><text x="314" y="174" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Café →</text><text x="314" y="200" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Library →</text></svg>', alt:"Two dark signs with light text. A mixes the places: Café right, Lifts left, Library right and Exit left, scattered with arrows on both sides of the words. B puts Lifts and Exit with left arrows on the left side, and Café and Library with right arrows on the right side.", cap:"Sign B groups places by direction, with each arrow on the side it points."},
+      {fig:'<svg viewBox="0 0 340 236"><text x="10" y="18" font-weight="bold">A</text><rect class="d-inkf" x="10" y="26" width="320" height="86" rx="6"/><text x="26" y="52" class="d-panel" stroke-width="0" font-weight="bold">Café →</text><text x="26" y="74" class="d-panel" stroke-width="0" font-weight="bold">← Elevators</text><text x="26" y="96" class="d-panel" stroke-width="0" font-weight="bold">Library →</text><text x="190" y="74" class="d-panel" stroke-width="0" font-weight="bold">← Exit</text><text x="10" y="138" font-weight="bold">B</text><rect class="d-inkf" x="10" y="146" width="320" height="86" rx="6"/><text x="26" y="174" class="d-panel" stroke-width="0" font-weight="bold">← Elevators</text><text x="26" y="200" class="d-panel" stroke-width="0" font-weight="bold">← Exit</text><text x="314" y="174" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Café →</text><text x="314" y="200" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Library →</text></svg>', alt:"Two dark signs with light text. A mixes the places: Café right, Elevators left, Library right and Exit left, scattered with arrows on both sides of the words. B puts Elevators and Exit with left arrows on the left side, and Café and Library with right arrows on the right side.", cap:"Sign B groups places by direction, with each arrow on the side it points."},
       "Signs also need enough size for the reading distance (Unit 6) and enough contrast (Unit 4). Place them where people look: at the decision point, before they must turn, not after."
     ]},
     {h:"Find the decision points", body:[
@@ -739,7 +739,7 @@ ICA.addUnit({
     {h:"Maps and signs for everyone", body:[
       "Wayfinding is part of accessibility. A route with stairs is no route at all for a person using a wheelchair or pushing a stroller. Good systems:",
       {list:[
-        "show **step-free routes** (lifts and ramps) on maps and signs, with the same symbol everywhere;",
+        "show **step-free routes** (elevators and ramps) on maps and signs, with the same symbol everywhere;",
         "offer **tactile maps**, with raised lines and braille, and audio directions for blind and low-vision visitors;",
         "use plain place names, pictograms with words, and strong contrast;",
         "avoid relying on color alone, such as “follow the green line”, without also naming or numbering the line (lesson 9 says more)."
@@ -776,18 +776,18 @@ ICA.addUnit({
       {t:"“Room 104” next to a door", b:0, why:"It names the place you are at."},
       {t:"“Parking ↑”", b:1, why:"An arrow and a destination make it directional."}
     ]},
-    {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">B</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">A</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. B lists Lifts right, Café left, Exit right in one column. A puts Café with a left arrow at the left, and Lifts and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
+    {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">B</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Elevators →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">A</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Elevators →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. B lists Elevators right, Café left, Exit right in one column. A puts Café with a left arrow at the left, and Elevators and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
       {t:"A", ok:true, why:"Places are grouped by direction, and each arrow is on the side it points."},
       {t:"B", why:"Directions are mixed, so the reader has to check every line."}
     ]},
     {id:"d1u9-l5-x3", after:2, type:"mcq", q:"In most sign systems, what does an arrow pointing straight up mean?", options:[
       {t:"Go straight ahead", ok:true, why:"Up means forward, the way the reader is facing."},
-      {t:"Go upstairs only", why:"Stairs and lifts usually have their own symbols; an up arrow alone means ahead."},
+      {t:"Go upstairs only", why:"Stairs and elevators usually have their own symbols; an up arrow alone means ahead."},
       {t:"The place is behind you", why:"Up means ahead, the way you are facing."},
       {t:"You have arrived", why:"An identification sign says that."}
     ]},
     {id:"d1u9-l5-x4", after:0, type:"mcq", q:"What is a decision point in wayfinding?", options:[
-      {t:"A place where a person must choose a direction", ok:true, why:"Junctions, entrances, stairs and lifts. Each needs information."},
+      {t:"A place where a person must choose a direction", ok:true, why:"Examples are junctions, entrances, stairs and elevators. Each one needs information."},
       {t:"The place where the designer decides the colors", why:"It is a place on the route, not a design step."},
       {t:"The final destination", why:"The destination needs an identification sign; decision points are on the way."},
       {t:"Any place with a landmark", why:"Landmarks help, but a decision point is about choosing a way."}
@@ -926,7 +926,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u9-l6-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: an honest stat panel",
        prompt:"Make a square stat panel with three key numbers for a repair café, each with a symbol of the same size, a short label, and a source line.",
-       text:"**An honest stat panel.**\n\nA repair café wants a square post with its numbers for 2026:\n\n- **412** items brought in\n- **287** items fixed (that is **70%**)\n- **1.2 tonnes** of things kept out of the trash\n\n**Source line:** Source: Riverside Repair Café volunteer log, January–December 2026.\n\n1. Under **Page and grid**, set **Format** to **Square post**, and **Columns** to **3**. Make sure **Grid** is on.\n2. Add a headline that says what the numbers show, without overselling.\n3. In each column, put one symbol (for example **Wrench**, **Check mark** and **Leaf**), the number very large, and a short label under it.\n4. **Make all three symbols the same size.** Size shows importance here, not amount.\n5. Put the source line at the bottom, small but readable. Save.",
+       text:"**An honest stat panel.**\n\nA repair café wants a square post with its numbers for 2026:\n\n- **412** items brought in\n- **287** items fixed (that is **70%**)\n- **1.2 metric tons** of things kept out of the trash\n\n**Source line:** Source: Riverside Repair Café volunteer log, January–December 2026.\n\n1. Under **Page and grid**, set **Format** to **Square post**, and **Columns** to **3**. Make sure **Grid** is on.\n2. Add a headline that says what the numbers show, without overselling.\n3. In each column, put one symbol (for example **Wrench**, **Check mark** and **Leaf**), the number very large, and a short label under it.\n4. **Make all three symbols the same size.** Size shows importance here, not amount.\n5. Put the source line at the bottom, small but readable. Save.",
        rubric:["The three numbers are the largest text on the page","The three symbols are the same size","Each number has a label that says what it counts","The headline matches the data and doesn’t oversell","There is a source line with a date range"]},
       "A model is at the start of the next part."
     ]},
@@ -945,7 +945,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l6-x1", after:1, type:"sort", q:"Would an infographic help, or is a table or text better?", buckets:["An infographic helps","A table or text is better"], items:[
-      {t:"Three key numbers for a fundraising poster", b:0, why:"A few numbers to remember, read quickly."},
+      {t:"Three key numbers for a fundraising poster", b:0, why:"There are only a few numbers to remember, and people read posters quickly."},
       {t:"The opening hours of 40 libraries", b:1, why:"Readers look up exact values; a table is clearer."},
       {t:"The five steps of a recycling process", b:0, why:"A process is easy to show as a diagram."},
       {t:"A legal contract’s conditions", b:1, why:"Conditions and exceptions need exact words."},
@@ -1116,7 +1116,7 @@ ICA.addUnit({
       {t:"A", why:"A figure drawn bigger exaggerates the change, because area grows faster than height."},
       {t:"B", ok:true, why:"Three same-size figures against one: you can count the change."}
     ]},
-    {id:"d1u9-l7-x3", after:1, type:"number", q:"In an Isotype chart, each symbol stands for 10 tonnes. A row must show 45 tonnes. How many symbols does it need? (Write halves as .5.)", answer:4.5, tol:0, unit:"symbols", why:"45 ÷ 10 = 4.5: four whole symbols and half a symbol.", wrongs:[{v:45, tol:0, why:"That is one symbol per tonne. Divide by what one symbol stands for."},{v:5, tol:0, why:"Rounding up to 5 shows 50 tonnes. Use half a symbol for the remainder."}]},
+    {id:"d1u9-l7-x3", after:1, type:"number", q:"In an Isotype chart, each symbol stands for 10 metric tons. A row must show 45 metric tons. How many symbols does it need? (Write halves as .5.)", answer:4.5, tol:0, unit:"symbols", why:"45 ÷ 10 = 4.5: four whole symbols and half a symbol.", wrongs:[{v:45, tol:0, why:"That is one symbol per metric ton. Divide by what one symbol stands for."},{v:5, tol:0, why:"Rounding up to 5 shows 50 metric tons. Use half a symbol for the remainder."}]},
     {id:"d1u9-l7-x4", after:2, type:"mcq", q:"What was the transformer’s job in Isotype?", options:[
       {t:"Deciding what a chart should say and how to arrange it", ok:true, why:"Marie Neurath did this step between the experts and the artists."},
       {t:"Changing the colors of symbols when they were printed in another country", why:"The role was about the message and the arrangement, not reprinting."},
@@ -1287,12 +1287,12 @@ ICA.addUnit({
       {t:"Make the circle a darker color", why:"Color doesn’t fix the size difference."}
     ]},
     {id:"d1u9-l8-x4", after:3, type:"sort", q:"Sort these Design Lab symbols by style.", buckets:["Line symbols","Solid symbols"], items:[
-      {t:"Clock", b:0, why:"Drawn with strokes."},
-      {t:"Heart", b:1, why:"A filled shape."},
-      {t:"Globe", b:0, why:"Drawn with strokes."},
-      {t:"House", b:1, why:"A filled shape."},
+      {t:"Clock", b:0, why:"It is drawn with strokes."},
+      {t:"Heart", b:1, why:"It is a filled shape."},
+      {t:"Globe", b:0, why:"It is drawn with strokes."},
+      {t:"House", b:1, why:"It is a filled shape."},
       {t:"Check mark", b:0, why:"It is drawn with a single stroke."},
-      {t:"Person", b:1, why:"Filled head and body."}
+      {t:"Person", b:1, why:"Its head and body are filled shapes."}
     ]},
     {id:"d1u9-l8-x5", after:3, type:"mcq", q:"A tab bar shows outline icons, and the selected tab’s icon is solid. Is the set inconsistent?", options:[
       {t:"No: it follows one clear rule everywhere (solid means selected)", ok:true, why:"Consistency means the same rule everywhere, and here the rule carries meaning."},
@@ -1301,7 +1301,7 @@ ICA.addUnit({
       {t:"No, because users never notice icons", why:"Users do notice; the point is that the rule is consistent."}
     ]},
     {id:"d1u9-l8-x6", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><path class="d-ink" d="M30 60 L50 42 L70 60 M36 56 V80 H64 V56" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><circle class="d-ink" cx="130" cy="60" r="18" stroke-width="4"/><path class="d-ink" d="M130 50 V60 L138 66" stroke-width="4" stroke-linecap="round"/><path class="d-ink" d="M196 48 H236 V78 H196 Z M196 48 L216 64 L236 48" stroke-width="4" stroke-linejoin="round"/><circle class="d-ink" cx="294" cy="60" r="18" stroke-width="1.5"/><path class="d-ink" d="M286 66 Q294 74 302 66" stroke-width="1.5"/><circle class="d-inkf" cx="288" cy="55" r="2"/><circle class="d-inkf" cx="300" cy="55" r="2"/><text x="50" y="104" text-anchor="middle" class="s">1</text><text x="130" y="104" text-anchor="middle" class="s">2</text><text x="216" y="104" text-anchor="middle" class="s">3</text><text x="294" y="104" text-anchor="middle" class="s">4</text></svg>', alt:"Four line icons: 1 a house, 2 a clock, 3 an envelope, all with the same thick line; 4 a smiling face with a much thinner line.", q:"Which icon breaks the family?", options:[
-      {t:"4, because its line is much thinner", ok:true, why:"One stroke weight for the whole set."},
+      {t:"4, because its line is much thinner", ok:true, why:"A set should use one stroke weight, and this line is much thinner than the others."},
       {t:"1, because houses are bigger than clocks", why:"Icons are drawn at the same size whatever their real size."},
       {t:"3, because envelopes are rectangles", why:"Different shapes are fine; the keyline shapes handle that."},
       {t:"2, because it shows a time", why:"Meaning doesn’t break the style."}
@@ -1396,7 +1396,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u9-l9-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: an accessible status board",
        prompt:"Make a bus status board where each status has a symbol and a word as well as a color, and every symbol and every line of text passes its contrast check.",
-       text:"**An accessible status board.**\n\nA station shows today’s bus services on a screen:\n\n- **Bus 12:** on time\n- **Bus 7:** delayed 15 minutes\n- **Bus 3:** cancelled\n\n1. Under **Page and grid**, set **Format** to **Square post**. Keep a white or very light background. Make sure **Grid** is on.\n2. Add a title: “Buses today”.\n3. For each bus, make one row: a symbol (**Check mark** for on time, **Warning** for delayed, **Cross** for cancelled), the bus number in bold, and the status in words.\n4. Give each status its own color. Basic colors has no green or red dark enough, and bright greens and oranges fail on white. So select each symbol, open **Custom color** and type its code in the hex box: green **#1B7F3B** for on time, dark orange **#B45309** for delayed, red **#C62828** for cancelled. Then read each symbol’s contrast: it must show **✓** (3 : 1 or more). Select each line of text too: it must pass AA.\n5. Tap **Squint test**: can you still tell the three rows apart by shape? Save.",
+       text:"**An accessible status board.**\n\nA station shows today’s bus services on a screen:\n\n- **Bus 12:** on time\n- **Bus 7:** delayed 15 minutes\n- **Bus 3:** cancelled\n\n1. Under **Page and grid**, set **Format** to **Square post**. Keep a white or very light background. Make sure **Grid** is on.\n2. Add a title: “Buses today”.\n3. For each bus, make one row: a symbol (**Check mark** for on time, **Warning** for delayed, **Cross** for cancelled), the bus number in bold, and the status in words.\n4. Give each status its own color. The **Basic colors** palette has no green or red dark enough, and bright greens and oranges fail on white. So select each symbol, open **Custom color** and type its code in the hex box: green **#1B7F3B** for on time, dark orange **#B45309** for delayed, red **#C62828** for cancelled. Then read each symbol’s contrast: it must show **✓** (3 : 1 or more). Select each line of text too: it must pass AA.\n5. Tap **Squint test**: can you still tell the three rows apart by shape? Save.",
        rubric:["Each status has a symbol and words as well as a color","Every symbol shows ✓ for contrast (3 : 1 or more)","Every line of text passes AA","The three symbols have different shapes","The rows line up and use one typeface"]},
       "A model is at the start of the next part."
     ]},
@@ -1589,7 +1589,7 @@ ICA.addUnit({
     ]},
     {id:"d1u9-l10-x5", after:4, type:"order", q:"Put these steps for making an explainer in a sensible order.", items:[
       {t:"Write the one message and think about the readers", why:"Everything else depends on it."},
-      {t:"Choose the rules for the icon set", why:"Style, stroke, size and color before you pick symbols."},
+      {t:"Choose the rules for the icon set", why:"Decide the style, stroke, size and color before you pick symbols."},
       {t:"Lay out the page on a grid", why:"Place the parts once you know what they are."},
       {t:"Check contrast and the squint test", why:"Check the result against the rules."},
       {t:"Test with a reader and improve", why:"Real readers show what still doesn’t work."}
@@ -1612,7 +1612,7 @@ ICA.addUnit({
   }
   ],
   cpBank:[
-   {id:"d1u9-cp01", lesson:"d1u9-l1", level:2, q:"A museum wants one sign for its cloakroom that visitors from many countries understand. What should the designer do before printing?", options:[
+   {id:"d1u9-cp01", lesson:"d1u9-l1", level:2, q:"A museum wants one sign for its coat check that visitors from many countries understand. What should the designer do before printing?", options:[
      {t:"Test the symbol with visitors and add a short word", ok:true, why:"Public symbols are not universal; testing and labels make them clear."},
      {t:"Use the most detailed drawing of a coat on a hanger that the designer can make", why:"Detail can make a small sign harder to read."},
      {t:"Use a color that means “coats” everywhere", why:"No color means “coats”."},
@@ -1636,7 +1636,7 @@ ICA.addUnit({
      {t:"Panels in mixed styles, some photos and some drawings", why:"Mixed styles look like different diagrams."},
      {t:"Arrows of three kinds with no key", why:"Arrows need one meaning each."}
    ]},
-   {id:"d1u9-cp05", lesson:"d1u9-l5", level:2, q:"A station sign lists “Trains ←”, “Taxis →”, “Toilets ←” and “Exit →” in that order. What is the best improvement?", options:[
+   {id:"d1u9-cp05", lesson:"d1u9-l5", level:2, q:"A station sign lists “Trains ←”, “Taxis →”, “Restrooms ←” and “Exit →” in that order. What is the best improvement?", options:[
      {t:"Group the left places on the left and the right places on the right", ok:true, why:"Grouping by direction, with arrows on their side, makes it fast to read."},
      {t:"Sort the places in alphabetical order, from top to bottom, so that each one is easy to find", why:"Alphabetical order mixes the directions."},
      {t:"Make the words bigger", why:"Size helps reading distance, not the mixed directions."},
@@ -1738,7 +1738,7 @@ ICA.addUnit({
      starter:[
       "Pictures can be stored as **pixels** (a grid of colored squares, like a photo) or as **vectors** (instructions such as “line from here to there, fill it blue”). Vectors are redrawn at any size, so they stay sharp. Icons, logos and diagrams are usually vectors.",
       "A vector shape is a **path** through points called **nodes**. A **closed** path can be filled with color (its **fill**). Any path can have a line drawn along it (its **stroke**).",
-      {key:"Few nodes, closed shapes for fills, one stroke for a set."}
+      {key:"Use few nodes, closed shapes for fills, and one stroke for a set."}
      ],
      builder:[
       "Segments between nodes are straight or curved. Curves are **Bézier curves**, named after Pierre Bézier, a Renault engineer who used them for car bodies in the 1960s; Paul de Casteljau found the same mathematics a little earlier at Citroën. Each curved segment is shaped by **handles**: the curve leaves a node in the direction of its handle, and a longer handle pulls it further that way. **Smooth nodes** keep their two handles in line; **corner nodes** let them point different ways.",
@@ -1783,7 +1783,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Wayfinding** is design that helps people find their way: signs, maps, names and landmarks. People decide one step at a time, so every **decision point** (an entrance, a junction, a stair) needs information.",
-      "Signs do four jobs: **identification** (this is the library), **direction** (← lifts), **orientation** (a map with “You are here”) and **rules** (no smoking, exit).",
+      "Signs do four jobs: **identification** (this is the library), **direction** (← elevators), **orientation** (a map with “You are here”) and **rules** (no smoking, exit).",
       {key:"A sign at every decision point, and the same name for a place everywhere."}
      ],
      builder:[
@@ -1806,7 +1806,7 @@ ICA.addUnit({
      starter:[
       "An **infographic** combines words, numbers, pictures and small charts to explain one topic at a glance. It works best for a few key numbers, a process or a small comparison, and worst for many exact values that readers need to look up.",
       "Infographics mislead most often by accident: bars that don’t start at zero, pictures that grow in two directions, and only the two years that tell the best story.",
-      {key:"Every number honest, every size proportional, the source on the graphic."}
+      {key:"Keep every number honest and every size proportional, and put the source on the graphic."}
      ],
      builder:[
       "History has strong examples: Florence Nightingale’s 1858 diagrams showed that more soldiers in the Crimean War died of preventable disease than of wounds; W. E. B. Du Bois and a team at Atlanta University made hand-drawn charts of African American life for the 1900 Paris Exposition.",
@@ -1814,7 +1814,7 @@ ICA.addUnit({
       "When a picture is scaled by width, its **area** grows with the square: twice as wide and tall is four times the area. Tufte’s **lie factor** is the change shown in the graphic divided by the change in the data, each measured as a percent increase; honest graphics are close to 1."
      ],
      pro:[
-      "Fixes: start bars at zero (the principle of proportional ink); scale picture areas, not widths, or better, repeat same-size pictures (Isotype); avoid 3D; show full time periods or explain the choice; put the source and date on the graphic; make the headline match the size of the effect.",
+      "Each trick has a fix. Start bars at zero (the principle of proportional ink). Scale picture areas, not widths, or better, repeat same-size pictures (Isotype). Avoid 3D. Show full time periods, or explain the choice. Put the source and date on the graphic, and make the headline match the size of the effect.",
       "Data Literacy covers chart choice and the drawing side of misleading charts in depth; designers working on infographics should use those rules unchanged and limit their own changes to type, color roles, layout and annotation.",
       "Read your own graphic as a doubter: would another reasonable designer, with the same numbers, give readers a different impression?"
      ]
@@ -1832,7 +1832,7 @@ ICA.addUnit({
      ],
      builder:[
       "The team called its work the Vienna Method of Picture Statistics. Marie Reidemeister was the **transformer**: she turned data and arguments into chart plans. Gerd Arntz drew the symbols as linocuts so they could be repeated exactly. After the team left Vienna in 1934, the method was renamed Isotype (International System Of TYpographic Picture Education) around 1935. Otto Neurath’s *International Picture Language* appeared in 1936; Otto and Marie founded the Isotype Institute in England in 1942, and Marie continued the work after Otto’s death in 1945. The archive is at the University of Reading.",
-      "Rules: same-size symbols; a fixed value per symbol with part symbols for remainders; rows aligned at one edge; flat, simple symbols; sparing color for groups; symbols combined for meaning."
+      "The rules are simple. All symbols are the same size, and each stands for a fixed value, with part symbols for remainders. Rows line up at one edge. Symbols are flat and simple, color is used sparingly to separate groups, and symbols can be combined to make a meaning."
      ],
      pro:[
       "**Icon arrays** apply the idea to risk: a grid of 100 or 1,000 figures, some colored. Galesic, García-Retamero and Gigerenzer (2009) found that icon arrays helped people with low numeracy understand medical risks more accurately. Group the colored icons and keep the total visible; scattered icons are hard to count.",
@@ -1848,7 +1848,7 @@ ICA.addUnit({
      starter:[
       "An icon set looks like one family when every icon follows the same rules: the same grid and size, one line thickness, the same corners and line ends, one style (all line or all solid), one view and similar detail.",
       "Icons that look alike are seen as a group (the Gestalt principle of similarity), which makes a screen or sign system calm and easy to scan.",
-      {key:"Same grid, same stroke, same style."}
+      {key:"Use the same grid, the same stroke and the same style."}
      ],
      builder:[
       "Icons are drawn on an **icon grid**, often 24 × 24 units for screens (Google’s Material icons use one; so do the Design Lab’s own symbols, with 2-unit lines). The **live area** leaves padding, often 2 units, so icons don’t touch their surroundings. **Keyline shapes** (a circle, a square and upright and wide rectangles) guide icons of different shapes to the same visual size.",
@@ -1954,7 +1954,7 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u9-q01", lesson:"d1u9-l1", level:1, q:"What is a pictogram?", options:[
-     {t:"A picture that looks like the thing it means", ok:true, why:"A bus for a bus stop, a bicycle for bike parking."},
+     {t:"A picture that looks like the thing it means", ok:true, why:"Examples are a bus for a bus stop and a bicycle for bike parking."},
      {t:"A symbol people agreed on, like ✓", why:"That is a symbol by agreement; a pictogram resembles its meaning."},
      {t:"A word written in a decorative typeface", why:"Pictograms are pictures, not words."},
      {t:"A photo used on a sign", why:"Pictograms are simplified drawings, not photos."}
@@ -1991,7 +1991,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u9-q07", lesson:"d1u9-l2", level:1, q:"What is geometric construction in drawing?", options:[
-     {t:"Building a drawing from basic shapes", ok:true, why:"Circles, boxes, triangles and lines."},
+     {t:"Building a drawing from basic shapes", ok:true, why:"It builds the drawing from circles, boxes, triangles and lines."},
      {t:"Copying an object’s exact size", why:"Construction means building from simple shapes, not copying measurements."},
      {t:"Drawing buildings", why:"It can be any object."},
      {t:"Using a 3D app", why:"It works on paper and in 2D apps."}
@@ -2065,19 +2065,19 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u9-q19", lesson:"d1u9-l4", level:1, q:"What does a cutaway drawing show?", options:[
-     {t:"An object with part of its outside removed", ok:true, why:"So you can see inside it."},
+     {t:"An object with part of its outside removed", ok:true, why:"This lets you see inside the object."},
      {t:"Its parts pulled apart", why:"That is an exploded view."},
      {t:"A drawing cut out of paper", why:"It is a kind of technical drawing."},
      {t:"A drawing that was cropped", why:"Cropping changes the frame, not the object."}
    ]},
    {id:"d1u9-q20", lesson:"d1u9-l4", level:2, q:"A diagram of a coffee machine puts numbers on the parts and the names in a list at the bottom. What change would most help readers?", options:[
-     {t:"Put each name next to its part", ok:true, why:"Spatial contiguity: words near the parts they describe."},
+     {t:"Put each name next to its part", ok:true, why:"This is spatial contiguity: words go near the parts they describe."},
      {t:"Make the list bigger and put it at the top of the page, where people start reading", why:"The reader still has to jump between list and drawing."},
      {t:"Use letters instead of numbers", why:"It is the same problem."},
      {t:"Add a photo", why:"A photo doesn’t fix the labels."}
    ]},
    {id:"d1u9-q21", lesson:"d1u9-l4", level:1, q:"What is the first step in planning a diagram?", options:[
-     {t:"Write its one message", ok:true, why:"“After looking, the reader can …”."},
+     {t:"Write its one message", ok:true, why:"Start with one sentence: “After looking, the reader can …”."},
      {t:"Choose the colors and the typeface that will make the diagram look attractive", why:"Style comes after the message."},
      {t:"Draw every part in detail", why:"First decide what the diagram must explain."},
      {t:"Add arrows", why:"Arrows come once you know the steps."}
@@ -2089,7 +2089,7 @@ ICA.addUnit({
      {t:"Kevin Lynch", why:"Lynch studied how people see cities."}
    ]},
    {id:"d1u9-q23", lesson:"d1u9-l4", level:3, q:"An instruction sheet uses a thick arrow both for “turn the handle this way” and for “go to the next step”. What should the designer do?", options:[
-     {t:"Give each meaning its own arrow style", ok:true, why:"One kind of arrow for one meaning."},
+     {t:"Give each meaning its own arrow style", ok:true, why:"Each kind of arrow should have only one meaning."},
      {t:"Make all the arrows thicker and darker so that readers can see them more easily", why:"The problem is the double meaning, not visibility."},
      {t:"Remove all arrows", why:"Arrows are useful when each has one job."},
      {t:"Color the arrows red", why:"Color alone doesn’t separate the meanings clearly."}
@@ -2120,7 +2120,7 @@ ICA.addUnit({
      {t:"The connections between lines", why:"Showing connections was its main strength."}
    ]},
    {id:"d1u9-q28", lesson:"d1u9-l5", level:3, q:"A you-are-here map in a park has north at the top, but people reading it face south. What will many of them do?", options:[
-     {t:"Walk the wrong way", ok:true, why:"They assume up on the map means ahead; Levine’s alignment rule."},
+     {t:"Walk the wrong way", ok:true, why:"They assume that up on the map means ahead. Levine’s alignment rule says to turn the map to match the view."},
      {t:"Turn it in their mind easily", why:"Many people can’t do this reliably."},
      {t:"Ignore the map", why:"They read it, but misread directions."},
      {t:"Look for north", why:"Most people don’t check north first."}
@@ -2139,7 +2139,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u9-q31", lesson:"d1u9-l6", level:1, q:"What is chartjunk, in Tufte’s sense?", options:[
-     {t:"Decoration in a chart that carries no data", ok:true, why:"Heavy grids, 3D effects, pictures behind bars."},
+     {t:"Decoration in a chart that carries no data", ok:true, why:"Examples are heavy grids, 3D effects and pictures behind bars."},
      {t:"A chart with unreliable data", why:"That is a data problem, not chartjunk."},
      {t:"Any chart with color", why:"Color can carry data."},
      {t:"An old chart", why:"Age doesn’t make a chart junk."}
@@ -2157,7 +2157,7 @@ ICA.addUnit({
      {t:"Anywhere", why:"A non-zero start misleads."}
    ]},
    {id:"d1u9-q34", lesson:"d1u9-l6", level:2, q:"What did Bateman and colleagues (2010) find?", options:[
-     {t:"Decorated charts were remembered better weeks later", ok:true, why:"And they were read about as accurately. It was a small study of 20 people."},
+     {t:"Decorated charts were remembered better weeks later", ok:true, why:"They were also read about as accurately. It was a small study of 20 people."},
      {t:"Decorated charts were always misread by people, so decoration should never be used", why:"Accuracy was about the same as for plain charts."},
      {t:"3D charts are the most accurate", why:"The study didn’t test 3D, and 3D distorts."},
      {t:"Color makes no difference", why:"The study was about illustrations, not color."}
@@ -2206,7 +2206,7 @@ ICA.addUnit({
      {t:"Making the 7 icons bigger", why:"Size changes distort the comparison."}
    ]},
    {id:"d1u9-q42", lesson:"d1u9-l7", level:3, q:"A designer restyles a bar chart for a poster and starts the bars at 50 to “make it fit”. What is wrong?", options:[
-     {t:"Style changed the data’s picture", ok:true, why:"Bars must start at zero; restyling must never change the scale."},
+     {t:"The restyling changed the scale", ok:true, why:"Bars must start at zero; restyling must never change the scale."},
      {t:"Nothing, as long as the typefaces and colors match the rest of the poster", why:"Matching style doesn’t excuse a misleading scale."},
      {t:"Posters can’t have charts", why:"Posters can show charts, honestly drawn."},
      {t:"Bars should be gray", why:"Color is not the problem here."}
@@ -2225,7 +2225,7 @@ ICA.addUnit({
      {t:"Optical overshoot", why:"Overshoot is about round shapes."}
    ]},
    {id:"d1u9-q45", lesson:"d1u9-l8", level:1, q:"Why does a round icon go slightly past the keyline square?", options:[
-     {t:"So it looks the same size as square icons", ok:true, why:"Round shapes look smaller at the same height: optical overshoot."},
+     {t:"So it looks the same size as square icons", ok:true, why:"Round shapes look smaller at the same height, so designers draw them a little bigger. This is optical overshoot."},
      {t:"Because round shapes are always drawn first and the other shapes are made to fit them", why:"The reason is how the eye sees size."},
      {t:"To save space", why:"It uses a little more space."},
      {t:"To leave room for a text label inside the icon", why:"Labels go outside icons; the overshoot is about how the eye sees size."}
@@ -2305,7 +2305,7 @@ ICA.addUnit({
      {t:"Remove all labels", why:"Labels help; style is the issue."}
    ]},
    {id:"d1u9-q58", lesson:"d1u9-l10", level:1, q:"Which free tool is best for drawing your own scalable icon set?", options:[
-     {t:"Inkscape", ok:true, why:"A free vector app; it needs a computer and saves SVG."},
+     {t:"Inkscape", ok:true, why:"It is a free vector app. It needs a computer, and it saves SVG files."},
      {t:"A photo editor", why:"Pixel pictures blur when enlarged."},
      {t:"A spreadsheet", why:"Spreadsheets make charts."},
      {t:"A word processor", why:"It isn’t made for drawing icons."}

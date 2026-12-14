@@ -65,7 +65,7 @@ ICA.addUnit({
         ["Android phone","Install the free **Termux** app (below), then open it","bash"],
         ["iPhone","No terminal is built in. The free a-Shell app gives a similar shell, but some commands differ","Varies"]
       ]},
-      "On a Chromebook, Google’s help page says Linux setup can take 10 minutes or more. On a school or work Chromebook, the administrator may have switched Linux off.",
+      "On a Chromebook, Google’s help page says Linux setup can take some time. On a school or work Chromebook, the administrator may have switched Linux off.",
       {h:"Termux: a terminal on an Android phone"},
       "**Termux** is a free, open-source app from the Termux project. It gives your phone a small Linux system with bash and the same basic tools as this unit, so the lesson’s commands work in it. It needs **Android 11 or newer** if you install it from **Google Play**. (The project also offers it on F-Droid, which works from Android 7, but needs an extra app store.)",
       {list:[
@@ -178,7 +178,7 @@ ICA.addUnit({
      {t:"Open a terminal and run four commands (on a computer, or Termux on Android)", how:{
        win:["**Windows 10:** click the search box on the taskbar, type `PowerShell`, and open **Windows PowerShell**. **Windows 11:** right-click **Start** and choose **Terminal**. Don’t choose an option marked **(Admin)**: nothing in this unit needs it.","Find the prompt. It looks like `PS C:\\Users\\yourname>`.","Type `echo \"Hello from the shell\"` (with the quotes), then `date`, then `whoami`. Press Enter after each one.","Now type `echo Hello from the shell` **without** quotes. Count the lines PowerShell prints.","Type `clear`."],
        mac:["Press [[kbd:Cmd]] + [[kbd:Space]], type `Terminal` and press [[kbd:Return]].","Find the prompt. It ends in `%`. If you see a message about zsh being the default shell, your account still uses bash; either is fine for this unit.","Type `echo Hello from the shell`, then `date`, then `whoami`. Press Return after each one.","Type `clear`."],
-       chromeos:["Select the time at the bottom right, then **Settings → About ChromeOS → Developers**.","Next to **Linux development environment**, select **Set up** and follow the steps. It can take 10 minutes or more.","When it finishes, a Terminal window opens with a prompt ending in `$`. Later, open it from the Launcher by searching for Terminal.","Type `echo Hello from the shell`, then `date`, then `whoami`, then `clear`.","If the Developers option is missing or grayed out, your administrator may have turned Linux off. Use the Phone or tablet steps."],
+       chromeos:["Select the time at the bottom right, then **Settings → About ChromeOS → Developers**.","Next to **Linux development environment**, select **Set up** and follow the steps. Setup can take some time.","When it finishes, a Terminal window opens with a prompt ending in `$`. Later, open it from the Launcher by searching for Terminal.","Type `echo Hello from the shell`, then `date`, then `whoami`, then `clear`.","If the Developers option is missing or grayed out, your administrator may have turned Linux off. Use the Phone or tablet steps."],
        phone:["**Android:** open Google Play, search for **Termux**, and install the app called Termux. It needs Android 11 or newer. Open it. After a short welcome text, you see the prompt `~ $`.","Tap the screen to show the keyboard. Type `echo Hello from the shell`, then `date`, then `whoami`. Tap the keyboard’s Enter key after each one.","Type `clear`.","**iPhone, or no app:** write the four commands in your notes app, and next to each one the reply you expect. Check them against the lesson’s **What you see** boxes."]
      }, write:"Copy one command and its output. What does `whoami` show on your device?"}
    ], proof:"A terminal open on your device (or the four commands written out with their expected replies), and the output of `echo`, `date` and `whoami`."},
@@ -326,7 +326,7 @@ ICA.addUnit({
    learn:[
     {h:"Folders form a tree", body:[
       {lead:"Every file is inside a folder, which is inside another folder, all the way up to one folder at the top."},
-      "The last one is on paper.",
+      "The last Your turn is done on paper.",
       "Draw your folders and they look like an upside-down tree, with the trunk at the top. The top folder is called the **root**. In the shell world, folders are usually called **directories**. The two words mean the same thing.",
       "A **[[path]]** is the list of folders you pass through to reach something, with a **separator** between the names. On Linux, ChromeOS, Android and Macs, the separator is `/`, and the root is just `/`. So `/home/amara/Documents` means: start at the root, go into `home`, then `amara`, then `Documents`.",
       {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="10" y="12" width="80" height="26" rx="6" stroke-width="1.5"/><text x="50" y="30" text-anchor="middle">/ (root)</text><path class="d-ink" d="M30,38 L30,65 L40,65" stroke-width="1.5" fill="none"/><rect class="d-panel" x="40" y="52" width="70" height="26" rx="6" stroke-width="1.5"/><text x="75" y="70" text-anchor="middle">home</text><text class="s" x="120" y="70">On a Mac: /Users</text><path class="d-ink" d="M60,78 L60,105 L70,105" stroke-width="1.5" fill="none"/><rect class="d-lup" x="70" y="92" width="110" height="26" rx="6" stroke-width="1.5"/><text x="125" y="110" text-anchor="middle">amara (~)</text><path class="d-ink" d="M90,118 L90,265 M90,145 L100,145 M90,225 L100,225 M90,265 L100,265" stroke-width="1.5" fill="none"/><rect class="d-gold" x="100" y="132" width="110" height="26" rx="6" stroke-width="2.5"/><text x="155" y="150" text-anchor="middle">Documents</text><text x="216" y="150">◀ you are here</text><path class="d-ink" d="M120,158 L120,185 L130,185" stroke-width="1.5" fill="none"/><rect class="d-panel" x="130" y="172" width="90" height="26" rx="6" stroke-width="1.5"/><text x="175" y="190" text-anchor="middle">recipes</text><rect class="d-panel" x="100" y="212" width="100" height="26" rx="6" stroke-width="1.5"/><text x="150" y="230" text-anchor="middle">Pictures</text><rect class="d-panel" x="100" y="252" width="110" height="26" rx="6" stroke-width="1.5"/><text x="155" y="270" text-anchor="middle">Downloads</text><text x="10" y="306">Absolute path, from the root:</text><text class="s" x="10" y="322">/home/amara/Documents/recipes</text><text x="10" y="340">Relative path, from Documents: recipes</text></svg>', alt:"A folder tree. At the top is the root, written as a slash. Inside it is home (on a Mac this is /Users). Inside home is amara, marked with a tilde as the home folder. Inside amara are Documents, Pictures and Downloads; Documents is highlighted with the label you are here, and it contains recipes. Below, the absolute path from the root is /home/amara/Documents/recipes, and the relative path from Documents is just recipes.", cap:"The file system as a tree. An absolute path starts at the root; a relative path starts where you are."},
@@ -410,7 +410,7 @@ ICA.addUnit({
       ["`C:\\Users\\mei`","Windows","Windows starts with a drive letter and uses backslashes."],
       ["`/data/data/com.termux/files/home`","Termux on an Android phone","Termux keeps its home folder inside the app’s own private storage."]
     ]},
-    {id:"t2u6-l2-x10", type:"number", after:4, q:"How many folders do you pass through, counting from the root, to reach `/home/amara/Documents/recipes`? Count `home`, `amara`, `Documents` and `recipes`, but not the root itself.", answer:4, tol:0, unit:"folders", why:"After the root `/`, the path names four folders: `home`, `amara`, `Documents`, `recipes`. So **4**.", wrongs:[
+    {id:"t2u6-l2-x10", type:"number", after:4, q:"How many folders do you pass through to reach `/home/amara/Documents/recipes`? Start counting after the root, and don’t count the root itself.", answer:4, tol:0, unit:"folders", why:"After the root `/`, the path names four folders: `home`, `amara`, `Documents`, `recipes`. So **4**.", wrongs:[
       {v:5, tol:0, why:"That counts the root as well. The question counts only the named folders after it."},
       {v:3, tol:0, why:"Count every name between the slashes: home, amara, Documents and recipes."}
     ]}
@@ -419,7 +419,7 @@ ICA.addUnit({
      {t:"Map your home folder (on a computer, or Termux on Android)", how:{
        win:["Open PowerShell. Type `pwd`. You should see something like `C:\\Users\\yourname` under **Path**.","Type `ls` to see your folders, and `ls Downloads` to look inside one.","Type `ls C:\\Users\\yourname\\Downloads` with your own user name. It should list the same files.","In your notes, draw your home folder and three folders inside it as a small tree."],
        mac:["Open Terminal. Type `pwd`: you should see `/Users/yourname`.","Type `ls`, then `ls Documents`. If macOS asks whether Terminal may access your Documents folder, that’s a normal privacy check; allow it if you’re happy to.","Type `ls /Users/yourname/Documents` with your own user name.","Draw your home folder and three folders inside it as a small tree."],
-       chromeos:["Open Terminal. Type `pwd`: you’ll see `/home/yourname`. The Files app shows this folder as **Linux files**.","If you haven’t yet, type `mkdir -p Documents/recipes Pictures Downloads`.","Type `ls`, then `ls Documents`, then the same folder as an absolute path.","Open the Files app → **Linux files** and find the same folders."],
+       chromeos:["Open Terminal. Type `pwd`: you’ll see `/home/yourname`. The Files app shows this folder as **Linux files**.","If you haven’t yet, type `mkdir -p Documents/recipes Pictures Downloads`.","Type `ls`, then `ls Documents`, then the same folder as an absolute path.","Open the Files app, select **Linux files**, and find the same folders."],
        phone:["**Android (Termux):** type `pwd`, then `mkdir -p Documents/recipes Pictures Downloads` if you haven’t yet.","Type `ls`, then `ls Documents`, then `ls /data/data/com.termux/files/home/Documents`.","**No app:** open your phone’s Files app and find a folder with a folder inside it. Write the path to the inner one in shell style, like `Download/recipes`."]
      }, write:"What is your home folder’s full path? Write one relative and one absolute path to a folder inside it."}
    ], proof:"The full path of your home folder, and one folder written both as a relative and as an absolute path."},
@@ -556,7 +556,7 @@ ICA.addUnit({
        win:["Open PowerShell. Type `cd ~`, then `cd Dow` and press [[kbd:Tab]], then Enter.","Type `pwd`, then `cd ..`, then `pwd`.","Type `cd C:\\`, then `pwd`, then `cd ~` to go home.","Press [[kbd:↑]] a few times to see your commands again, then type `history`."],
        mac:["Open Terminal. Type `cd ~`, then `cd Doc` and press [[kbd:Tab]], then Return.","Type `pwd`, then `cd ..`, then `pwd`.","Type `cd /`, then `ls`, then `cd` on its own to go home.","Press [[kbd:↑]] to see your commands again, then type `history`."],
        chromeos:["Open Terminal. Type `cd ~`, then `cd Doc` and press [[kbd:Tab]], then Enter.","Type `cd recipes`, `pwd`, `cd ../..`, `pwd`.","Type `cd /`, then `ls`, then `cd` on its own to go home.","Type `history`."],
-       phone:["**Android (Termux):** type `cd ~`, then `cd Doc` and tap **TAB**, then Enter.","Type `cd recipes`, `pwd`, `cd ../..`, `pwd`. Then go into Documents again with `cd Documents`, and across with `cd ../Pictures` and `pwd`.","Type `cd` on its own to go home, then `history`.","**No app:** in Amara’s tree, write the `cd` command for each move: Documents → recipes, recipes → Documents, Documents → Pictures, anywhere → home."]
+       phone:["**Android (Termux):** type `cd ~`, then `cd Doc` and tap **TAB**, then Enter.","Type `cd recipes`, `pwd`, `cd ../..`, `pwd`. Then go into Documents again with `cd Documents`, and across with `cd ../Pictures` and `pwd`.","Type `cd` on its own to go home, then `history`.","**No app:** in Amara’s tree, write the `cd` command for each move: from Documents into recipes, from recipes back to Documents, from Documents to Pictures, and from anywhere to home."]
      }, write:"Write one route you took, as a list of `cd` commands and the `pwd` after each one."}
    ], proof:"A route of at least four `cd` commands that uses `..` and `~`, with the folder you ended in."},
    read:[
@@ -799,7 +799,7 @@ ICA.addUnit({
    learn:[
     {h:"Deleting: rm and rmdir", body:[
       {lead:"Deleting in the shell is fast and final. So this lesson is as much about checking as about deleting."},
-      "Do every one of them **inside your `shell-practice` folder**, and nowhere else.",
+      "Do every deletion in this lesson **inside your `shell-practice` folder**, and nowhere else.",
       "[[rm|`rm`]] (remove) deletes files. `rmdir` (remove directory) deletes **empty** folders.",
       {code:['rm old.txt','rmdir music','rm -r drafts-copy'].join("\n"), lang:"sh", label:"Command line (bash, zsh, Termux)"},
       {list:[
@@ -1157,7 +1157,7 @@ ICA.addUnit({
    learn:[
     {h:"Nobody remembers it all: --help", body:[
       {lead:"Experienced people look things up all the time. The skill is knowing where to look and how to read what you find."},
-      "Your turn 2 has a version for each.",
+      "Your turn 2 has a version for each kind of device.",
       "Most commands on Linux, ChromeOS and Termux print a short summary of their flags when you add `--help`:",
       {code:['$ wc --help','Usage: wc [OPTION]... [FILE]...','  or:  wc [OPTION]... --files0-from=F','Print newline, word, and byte counts for each FILE, and a total line if','more than one FILE is specified.  …'].join("\n"), lang:"txt", label:"What you see (Linux, ChromeOS, Termux)", cap:"A list of flags follows. If it scrolls past, use a pipe from Lesson 9: `wc --help | less`."},
       "The first line is the **usage line**, a short grammar for the command:",
@@ -1207,9 +1207,9 @@ ICA.addUnit({
         ["`command not found`","No program by that name: a typo, or it isn’t installed","Spelling. Then whether the tool needs installing"],
         ["`No such file or directory`","The name or path doesn’t exist from where you are","`pwd`, `ls`, capitals, spaces; use Tab"],
         ["`Permission denied`","Your account isn’t allowed to do that here","Are you in the right place? Should you change this at all?"],
-        ["`Not a directory` / `Is a directory`","A file where a folder was expected, or the other way round","`ls -l` (`d` means folder)"],
-        ["`File exists` / `Directory not empty`","A safety refusal from `mkdir` or `rmdir`","Usually good news: nothing was replaced"],
-        ["`invalid option` / `missing operand`","A flag the command doesn’t know, or a missing name","`--help` or `man` for the right form"]
+        ["`Not a directory` or `Is a directory`","A file where a folder was expected, or the other way round","`ls -l` (`d` means folder)"],
+        ["`File exists` or `Directory not empty`","A safety refusal from `mkdir` or `rmdir`","Usually good news: nothing was replaced"],
+        ["`invalid option` or `missing operand`","A flag the command doesn’t know, or a missing name","`--help` or `man` for the right form"]
       ]},
       "`Permission denied` often appears when you try to change something that belongs to the system or to another account, such as `touch /etc/test`. That protection is usually right. Lesson 11 explains why adding `sudo` is rarely the answer.",
       "`command not found` right after you installed a tool usually means the shell doesn’t know where to look for it yet. Close the terminal and open a new one. If that doesn’t help, check the tool’s install guide.",
@@ -1362,7 +1362,7 @@ ICA.addUnit({
       "Microsoft recommends using full names (`Get-ChildItem`, not `ls`) in scripts, and keeping the short names for typing at the prompt.",
       {h:"Your turn 3"},
       "On paper or in your notes, translate each bash command into PowerShell, using the table. Then compare with the next card.",
-      {ex:"a) ls -a\nb) cp -r photos photos-backup\nc) tail -n 3 log.txt\nd) wc -l list.txt", label:"bash → PowerShell", mono:true}
+      {ex:"a) ls -a\nb) cp -r photos photos-backup\nc) tail -n 3 log.txt\nd) wc -l list.txt", label:"From bash to PowerShell", mono:true}
     ]},
     {h:"Common misconceptions", body:[
       {h:"Answers to Your turn 3"},
@@ -1481,10 +1481,10 @@ ICA.addUnit({
       "On a school or work computer, an administrator may have switched the terminal or Linux off. That’s a policy choice, not a fault."
      ],
      builder:[
-      {table:[["Device","Default shell","Notes"],["Windows 10","Windows PowerShell 5.1","Open it from the search box on the taskbar"],["Windows 11","PowerShell in the Terminal app","Also: Command Prompt (older); Git Bash with Git for Windows; WSL for full Linux"],["macOS","zsh (since 10.15)","Terminal is in Applications → Utilities"],["ChromeOS","bash (Debian Linux)","Setup can take 10 minutes or more; your Linux files appear as **Linux files** in Files"],["Linux","Usually bash","Many desktops open a terminal with Ctrl + Alt + T"]]},
-      "**Windows choices.** PowerShell is enough for basic file work, and its aliases make `ls`, `cd`, `pwd`, `cp`, `mv` and `rm` work. When a course or tool expects bash, two options: **Git Bash** (installed with Git for Windows, a small bash with common tools) and the **Windows Subsystem for Linux** (WSL), which runs a real Linux distribution alongside Windows and needs administrator rights to install.",
+      {table:[["Device","Default shell","Notes"],["Windows 10","Windows PowerShell 5.1","Open it from the search box on the taskbar"],["Windows 11","PowerShell in the Terminal app","Also: Command Prompt (older); Git Bash with Git for Windows; WSL for full Linux"],["macOS","zsh (since 10.15)","Terminal is in Applications → Utilities"],["ChromeOS","bash (Debian Linux)","Setup can take some time; your Linux files appear as **Linux files** in Files"],["Linux","Usually bash","Many desktops open a terminal with Ctrl + Alt + T"]]},
+      "**Windows choices.** PowerShell is enough for basic file work, and its aliases make `ls`, `cd`, `pwd`, `cp`, `mv` and `rm` work. When a course or tool expects bash, there are two options: **Git Bash** (installed with Git for Windows, a small bash with common tools) and the **Windows Subsystem for Linux** (WSL), which runs a real Linux distribution alongside Windows and needs administrator rights to install.",
       "**Phones and tablets.** On Android, **Termux** is a free, open-source app (GPLv3) that gives you bash and the GNU tools this unit uses, so the lessons’ commands and messages match. The Google Play version needs Android 11 or newer; the F-Droid version works from Android 7. Install only the app called Termux from one of those two places: the two versions are signed differently and shouldn’t be mixed. Its files are in its own private folder, not your whole phone, and it needs no permissions for this unit. On iPhone and iPad, the free a-Shell app offers a similar shell, but some commands differ or are missing.",
-      "**Copy and paste** differ in terminals because [[kbd:Ctrl]] + [[kbd:C]] means “stop”: use [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:C]] / [[kbd:V]] on Linux and ChromeOS, [[kbd:Cmd]] + [[kbd:C]] / [[kbd:V]] on Mac; Windows Terminal copies with [[kbd:Ctrl]] + [[kbd:C]] when text is selected."
+      "**Copy and paste** differ in terminals because [[kbd:Ctrl]] + [[kbd:C]] means “stop”: use [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:C]] to copy and [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:V]] to paste on Linux and ChromeOS, and [[kbd:Cmd]] + [[kbd:C]] and [[kbd:Cmd]] + [[kbd:V]] on a Mac; Windows Terminal copies with [[kbd:Ctrl]] + [[kbd:C]] when text is selected."
      ],
      pro:[
       "**ChromeOS** runs Linux in a container inside a lightweight virtual machine, so it can’t harm ChromeOS itself. Google’s help page notes that work and school Chromebooks may not allow it. Share Chromebook folders with Linux from the Files app (right-click → **Share with Linux**) when you need to reach them from the terminal.",
@@ -1510,7 +1510,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Path","Means"],["`/home/amara/Pictures`","Absolute: from the root, works anywhere"],["`Pictures`","Relative: inside the current folder"],["`..`","The parent folder"],["`.`","This folder"],["`~`","Your home folder"],["`../Pictures`","Up one, then into Pictures"]]},
-      "`ls -l` shows one item per line: type and permissions (`d` = directory, `-` = file), links, owner, group, size in bytes, last-modified date, name. `ls -a` adds hidden names that start with a dot, plus `.` and `..`. Flags combine: `ls -la`.",
+      "`ls -l` shows one item per line: type and permissions (`d` for a directory, `-` for a file), links, owner, group, size in bytes, last-modified date, name. `ls -a` adds hidden names that start with a dot, plus `.` and `..`. Flags combine: `ls -la`.",
       "Names with spaces need quotes or backslashes: `cd \"Garden club\"` or `cd Garden\\ club`. Without them bash says `cd: too many arguments`. Tab completion inserts the backslashes for you.",
       "**History:** [[kbd:↑]] and [[kbd:↓]] step through previous commands; `history` lists them; [[kbd:Ctrl]] + [[kbd:R]] searches them in bash and zsh.",
       "**PowerShell:** `pwd`, `cd`, `cd ..` and `cd ~` work; `ls` shows a table and uses `-Force` for hidden items rather than `-a`; paths use `\\` but `/` is accepted. Absolute paths start with a drive letter, such as `C:\\Users\\amara`, and `pwd` answers with a small table headed Path.",
@@ -1541,8 +1541,8 @@ ICA.addUnit({
      builder:[
       {list:[
         "`mkdir -p a/b/c` makes a whole chain of folders. `mkdir` refuses if the folder exists (`File exists`).",
-        "`touch` updates a file’s modified time, creating it empty if it doesn’t exist. PowerShell: `New-Item name -ItemType File`.",
-        "`cp -r` copies folders. Without `-r`: `cp: -r not specified; omitting directory`.",
+        "`touch` updates a file’s modified time, creating it empty if it doesn’t exist. In PowerShell, use `New-Item name -ItemType File`.",
+        "`cp -r` copies folders. Without `-r`, `cp` says `cp: -r not specified; omitting directory`.",
         "`mv` works on files and folders alike. If the destination isn’t an existing folder, it’s treated as a new name, so a typo in a folder name renames your file. A slash at the end (`drafts/`) makes it fail safely instead.",
         "In bash and zsh, `cp` and `mv` **overwrite an existing destination silently**. `-i` asks first. In PowerShell, `cp` (Copy-Item) also overwrites, but `mv` (Move-Item) refuses unless you add `-Force`.",
         "`rm -r` deletes a folder and everything in it. `rm -f` (force) never asks and ignores missing files; `rm -rf` combines both and is the command most often behind shell disasters."
@@ -1577,9 +1577,9 @@ ICA.addUnit({
         "`cat a.txt b.txt` prints files one after another (concatenates). Running `cat` with no file waits for keyboard input: [[kbd:Ctrl]] + [[kbd:C]] to stop.",
         "`head` and `tail` default to 10 lines. `tail` suits log files, where new entries go at the end.",
         "`wc` prints lines, words and bytes. Accented letters take more than one byte in UTF-8, so bytes can exceed characters.",
-        "grep flags: `-i` ignore case, `-n` line numbers, `-c` count matching lines, `-v` invert (non-matching lines), `-w` whole words only. With several files (`grep -n beans *.txt`) each result starts with the file name."
+        "Useful grep flags: `-i` ignores case, `-n` adds line numbers, `-c` counts matching lines, `-v` shows the lines that don’t match, and `-w` matches whole words only. With several files (`grep -n beans *.txt`) each result starts with the file name."
       ]},
-      "**PowerShell:** `Get-Content` (alias `cat`) with `-Head`/`-Tail`; `(Get-Content file).Count` or `Measure-Object -Line` to count; `Select-String` (alias `sls`) to search. Select-String **ignores case by default** (use `-CaseSensitive`; `-NotMatch` for grep’s `-v`) and shows file name and line number with each match.",
+      "**PowerShell:** `Get-Content` (alias `cat`) with `-Head` or `-Tail`; `(Get-Content file).Count` or `Measure-Object -Line` to count; `Select-String` (alias `sls`) to search. Select-String **ignores case by default** (use `-CaseSensitive`; `-NotMatch` for grep’s `-v`) and shows file name and line number with each match.",
       {code:['$ grep -n beans harvest.txt','2:Mon beans 2 Kenji','6:Thu beans 5 Mei'].join("\n"), lang:"txt", label:"What you see"},
       "grep’s patterns are regular expressions: `^Wed` matches lines starting with Wed; `.` matches any character, so search for a literal dot with `-F` (fixed strings) or `\\.`."
      ],
@@ -1637,8 +1637,8 @@ ICA.addUnit({
       "A web page that tells you to open a terminal or the Run box and paste something to prove you’re human is a scam."
      ],
      builder:[
-      "**Usage lines:** CAPITALS are placeholders, `[ ]` optional, `...` repeatable. `cp [OPTION]... SOURCE DEST` means options are optional and both names are required.",
-      {table:[["Error","First check"],["command not found","Spelling; is the tool installed? Just installed: open a new terminal"],["No such file or directory","`pwd`, `ls`, capitals, spaces"],["Permission denied","Right place? Should you be changing this?"],["Is a directory / Not a directory","Folder versus file"],["File exists / Directory not empty","Safety refusals: usually good news"]]},
+      "**Usage lines:** CAPITALS are placeholders, `[ ]` marks an optional part, and `...` means the part can be repeated. `cp [OPTION]... SOURCE DEST` means options are optional and both names are required.",
+      {table:[["Error","First check"],["command not found","Spelling; is the tool installed? Just installed: open a new terminal"],["No such file or directory","`pwd`, `ls`, capitals, spaces"],["Permission denied","Right place? Should you be changing this?"],["Is a directory or Not a directory","Folder versus file"],["File exists or Directory not empty","Safety refusals: usually good news"]]},
       "**Before running a copied command:** know what each word does; find what it changes and where; prefer official sources; check it matches your shell and system; try it in a practice folder, with `echo`, `-i` or `-WhatIf` first.",
       "**Red flags:** `curl … | sh` or `irm … | iex` (download and run unseen), `sudo`, `rm -rf`, `chmod -R 777`, encoded commands (`-enc`, `base64 -d`), and edits to start-up files.",
       "On a Mac, many tools are BSD versions that may not accept `--help`; `man` is the reliable reference there. In bash, built-in commands such as `cd` are explained by `help cd`.",
@@ -1666,9 +1666,9 @@ ICA.addUnit({
       "When a tutorial is written for bash, either translate it, or use Git Bash or WSL on Windows to get bash itself. When you ask an AI tool or search for help, say which shell you’re using."
      ],
      builder:[
-      "PowerShell commands are **cmdlets** named Verb-Noun: `Get-ChildItem`, `Set-Location`, `Copy-Item`, `Move-Item`, `Remove-Item`, `Get-Content`. Microsoft’s compatibility aliases map Unix and Command Prompt names onto them: `ls`/`dir` → Get-ChildItem, `cd` → Set-Location, `cp`/`copy` → Copy-Item, `mv`/`move` → Move-Item, `rm`/`del` → Remove-Item, `cat`/`type` → Get-Content, `pwd` → Get-Location, `echo` → Write-Output.",
+      "PowerShell commands are **cmdlets** named Verb-Noun: `Get-ChildItem`, `Set-Location`, `Copy-Item`, `Move-Item`, `Remove-Item`, `Get-Content`. Microsoft’s compatibility aliases map Unix and Command Prompt names onto them. For example, `ls` and `dir` run Get-ChildItem, `cd` runs Set-Location, `cp` and `copy` run Copy-Item, `mv` and `move` run Move-Item, `rm` and `del` run Remove-Item, `cat` and `type` run Get-Content, `pwd` runs Get-Location, and `echo` runs Write-Output.",
       "Parameters are words (`-Recurse`, `-Force`) and can be shortened while unambiguous; several values are separated by commas (`mkdir a, b`). Names and parameters ignore case.",
-      "Useful extras with no direct bash twin: `-WhatIf` (describe without doing), `-Confirm` (ask per item), and `Get-Command`/`Get-Alias` to discover what a name really runs (`Get-Alias ls`).",
+      "Useful extras with no direct bash twin: `-WhatIf` (describe without doing), `-Confirm` (ask per item), and `Get-Command` and `Get-Alias` to discover what a name really runs (`Get-Alias ls`).",
       "Discovering commands is built in: `Get-Command *-Item` lists the commands that work on items (New-Item, Copy-Item, Move-Item, Remove-Item…), and `Get-Help Copy-Item -Examples` shows worked examples. Tab completes command names and parameter names too: type `Get-ChildItem -` and press Tab repeatedly.",
       "Microsoft’s advice: aliases are for typing at the prompt; use full cmdlet names in scripts, which are clearer and don’t depend on settings."
      ],

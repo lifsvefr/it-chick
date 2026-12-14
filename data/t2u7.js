@@ -196,7 +196,7 @@ ICA.addUnit({
       {h:"Your turn 1 · needs a computer"},
       {ol:[
         "**Windows:** open **git-scm.com** and go to the **Windows** download page. Download the installer for 64-bit Windows and run it. The default choices are fine: keep selecting **Next**, then **Install**.",
-        "**Mac:** open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type Terminal). Type `git --version` and press [[kbd:Return]]. If a window offers to install the **command line developer tools**, select **Install** and wait. It can take several minutes.",
+        "**Mac:** open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type Terminal). Type `git --version` and press [[kbd:Return]]. If a window offers to install the **command line developer tools**, select **Install** and wait until it finishes.",
         "**Chromebook:** open **Settings → About ChromeOS → Developers**. Next to **Linux development environment**, select **Set up** and follow the steps. Open the **Terminal** app and choose **penguin**. Type `sudo apt update`, press [[kbd:Enter]], then `sudo apt install git` and answer `Y`.",
         "Open a terminal (on Windows: **PowerShell**, found by searching in Start). Type `git --version` and press [[kbd:Enter]]."
       ]},
@@ -313,14 +313,14 @@ ICA.addUnit({
    learn:[
     {h:"Three places your work is kept", body:[
       {lead:"Making a commit is like mailing a package: you choose what goes in the box, close it, and write a label."},
-      "Three **Your turn** tasks **need a computer** with Git set up (Lesson 2). Phone-only today? Do the phone tasks, and read the computer ones with their outputs.",
+      "Three **Your turn** tasks **need a computer** with Git set up (Lesson 2). If you have only a phone today, do the phone tasks, and read the computer ones with their outputs.",
       "On a computer, Git keeps your work in three places:",
       {list:[
         "The **[[working-tree|working tree]]** is your project folder as you see it: the files you open and edit. Saving a file in your editor changes the working tree, and nothing else.",
-        "The **[[staging-area|staging area]]** is the open parcel: the exact contents of the **next** commit. You put files in with [[git-add|`git add`]]. (Some guides call it the **index**.)",
-        "The **repository** is the hidden `.git` folder, which holds every commit ever made. `git commit` closes the parcel, labels it with your message, and adds it to the history."
+        "The **[[staging-area|staging area]]** is the open package: the exact contents of the **next** commit. You put files in with [[git-add|`git add`]]. (Some guides call it the **index**.)",
+        "The **repository** is the hidden `.git` folder, which holds every commit ever made. `git commit` closes the package, labels it with your message, and adds it to the history."
       ]},
-      {fig:'<svg viewBox="0 0 340 380"><defs><marker id="t2u7a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Working tree</text><text class="s" x="170" y="56" text-anchor="middle">the files in your folder</text><text class="s" x="170" y="73" text-anchor="middle">what you see and edit</text><path class="d-ink" d="M110,88 L110,148" stroke-width="2" marker-end="url(#t2u7a2)"/><text class="mono" x="120" y="122">git add</text><rect class="d-gold" x="10" y="152" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="178" text-anchor="middle">Staging area</text><text class="s" x="170" y="198" text-anchor="middle">the next commit, being packed</text><text class="s" x="170" y="215" text-anchor="middle">(also called the index)</text><path class="d-ink" d="M110,230 L110,290" stroke-width="2" marker-end="url(#t2u7a2)"/><text class="mono" x="120" y="264">git commit</text><rect class="d-sage" x="10" y="294" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="320" text-anchor="middle">Repository (.git)</text><text class="s" x="170" y="340" text-anchor="middle">every commit, kept safely</text><text class="s" x="170" y="357" text-anchor="middle">git log lists them</text></svg>', alt:"Three stacked boxes. Top: the working tree, the files in your folder, what you see and edit. Middle: the staging area, the next commit being packed, also called the index. Bottom: the repository, the .git folder, where every commit is kept; git log lists them. An arrow labeled git add goes from the working tree to the staging area. An arrow labeled git commit goes from the staging area to the repository.", cap:"`git add` puts work in the parcel; `git commit` closes it and adds it to the history."},
+      {fig:'<svg viewBox="0 0 340 380"><defs><marker id="t2u7a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Working tree</text><text class="s" x="170" y="56" text-anchor="middle">the files in your folder</text><text class="s" x="170" y="73" text-anchor="middle">what you see and edit</text><path class="d-ink" d="M110,88 L110,148" stroke-width="2" marker-end="url(#t2u7a2)"/><text class="mono" x="120" y="122">git add</text><rect class="d-gold" x="10" y="152" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="178" text-anchor="middle">Staging area</text><text class="s" x="170" y="198" text-anchor="middle">the next commit, being packed</text><text class="s" x="170" y="215" text-anchor="middle">(also called the index)</text><path class="d-ink" d="M110,230 L110,290" stroke-width="2" marker-end="url(#t2u7a2)"/><text class="mono" x="120" y="264">git commit</text><rect class="d-sage" x="10" y="294" width="320" height="74" rx="8" stroke-width="2"/><text x="170" y="320" text-anchor="middle">Repository (.git)</text><text class="s" x="170" y="340" text-anchor="middle">every commit, kept safely</text><text class="s" x="170" y="357" text-anchor="middle">git log lists them</text></svg>', alt:"Three stacked boxes. Top: the working tree, the files in your folder, what you see and edit. Middle: the staging area, the next commit being packed, also called the index. Bottom: the repository, the .git folder, where every commit is kept; git log lists them. An arrow labeled git add goes from the working tree to the staging area. An arrow labeled git commit goes from the staging area to the repository.", cap:"`git add` puts work in the package; `git commit` closes it and adds it to the history."},
       "Why have a staging area at all? Because it lets you **choose**. Suppose you fixed a typo in the menu and, in the same hour, started a half-finished new page. You can stage just the typo fix and commit it with a clear message. The unfinished page stays out until it’s ready. Each commit then holds one sensible change.",
       "GitHub’s website hides the staging area: when you tap **Commit changes**, it stages and commits in one step. On a computer you do the two steps yourself."
     ]},
@@ -472,7 +472,7 @@ ICA.addUnit({
       {v:5, tol:0, why:"His two new commits are added to the history, newest first."},
       {v:2, tol:0, why:"The log shows the whole history, not just today’s commits."}
     ]},
-    {id:"t2u7-l2-x8", type:"explain", after:5, q:"Rosa fixed a broken link in `about.html` and has also half-rewritten `contact.html`. Explain how Git’s staging area lets her commit just the link fix, and why that is useful.", hint:"Think of packing a parcel: what goes in the box before you close and label it?", model:"Git keeps work in three places. The working tree is the files she edits. The staging area is the contents of the next commit, like an open parcel. The repository is every commit made. Saving a file only changes the working tree. Rosa can run `git add about.html` to put just the link fix in the parcel and leave `contact.html` out. Then she runs `git commit -m \"Fix broken link on about page\"` to close and label it. Each commit then holds one sensible change with a clear message. This makes the history easy to read and to undo.", points:["Names the working tree, staging area and repository", "Says `git add` stages only the chosen file’s changes", "Says the unfinished file is left out of the commit", "Says this keeps one logical change per commit"]}
+    {id:"t2u7-l2-x8", type:"explain", after:5, q:"Rosa fixed a broken link in `about.html` and has also half-rewritten `contact.html`. Explain how Git’s staging area lets her commit just the link fix, and why that is useful.", hint:"Think of packing a box to mail: what goes in it before you close and label it?", model:"Git keeps work in three places. The working tree is the files she edits. The staging area is the contents of the next commit, like an open package. The repository is every commit made. Saving a file only changes the working tree. Rosa can run `git add about.html` to put just the link fix in the package and leave `contact.html` out. Then she runs `git commit -m \"Fix broken link on about page\"` to close and label it. Each commit then holds one sensible change with a clear message. This makes the history easy to read and to undo.", points:["Names the working tree, staging area and repository", "Says `git add` stages only the chosen file’s changes", "Says the unfinished file is left out of the commit", "Says this keeps one logical change per commit"]}
    ],
    apply:{intro:"Build a small repository with a real history, then read it. The computer steps use Git; the phone steps use GitHub’s website.", tasks:[
      {t:"A third commit, and the history ", how:{
@@ -530,7 +530,7 @@ ICA.addUnit({
     {h:"Unstage: git restore --staged", body:[
       "Amara wrote some notes in `notes.txt` and staged them by mistake. She wants to keep the file, but not in the next commit. `git status` shows the way out in its hint:",
       {code:"$ git add notes.txt\n$ git status\nOn branch main\nChanges to be committed:\n  (use \"git restore --staged <file>...\" to unstage)\n\tnew file:   notes.txt", lang:"txt", label:"Output"},
-      {code:"$ git restore --staged notes.txt\n$ git status\nOn branch main\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tnotes.txt\n\nnothing added to commit but untracked files present (use \"git add\" to track)", lang:"txt", label:"Output", cap:"`notes.txt` is out of the parcel, and still in her folder with all its text."},
+      {code:"$ git restore --staged notes.txt\n$ git status\nOn branch main\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tnotes.txt\n\nnothing added to commit but untracked files present (use \"git add\" to track)", lang:"txt", label:"Output", cap:"`notes.txt` is out of the package, and still in her folder with all its text."},
       {h:"Before the very first commit"},
       "In a brand-new repository with no commits, this command fails, because there is no last commit to copy from:",
       {code:"$ git restore --staged notes.txt\nfatal: could not resolve HEAD", lang:"txt", label:"Output"},
@@ -873,7 +873,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Backing out: git merge --abort", body:[
-      "Changed your mind halfway? Merged the wrong branch? `git merge --abort` puts everything back exactly as it was before the merge started. Any resolving you typed is thrown away:",
+      "Maybe you changed your mind halfway, or started merging the wrong branch. `git merge --abort` puts everything back exactly as it was before the merge started. Any resolving you typed is thrown away:",
       {code:"$ git merge summer-hours\nAuto-merging index.html\nCONFLICT (content): Merge conflict in index.html\nAutomatic merge failed; fix conflicts and then commit the result.\n$ git merge --abort\n$ git status\nOn branch main\nnothing to commit, working tree clean", lang:"txt", label:"Output"},
       {h:"Your turn 2 · needs a computer"},
       {ol:[
@@ -1145,7 +1145,7 @@ ICA.addUnit({
       "[[pull|`git pull`]] is two steps in one. First it **fetches**: it downloads the remote’s new commits into your repository. Then it **merges** them into your current branch, as in Lesson 5. You can also fetch alone, with `git fetch`. That is always safe: it changes no files, so you can look before you merge.",
       "`git status` compares your branch with what Git last fetched from GitHub. After Kenji made a commit on his laptop, it said:",
       {code:"$ git status\nOn branch main\nYour branch is ahead of 'origin/main' by 1 commit.\n  (use \"git push\" to publish your local commits)\n\nnothing to commit, working tree clean", lang:"txt", label:"Output", cap:"**Ahead** means: you have commits that GitHub doesn’t have yet. Push them."},
-      "And after `git fetch` brought in two commits that Amara had pushed:",
+      "Later, `git fetch` brought in two commits that Amara had pushed. Then Kenji’s `git status` said:",
       {code:"$ git fetch\nFrom https://github.com/amara-m/garden-club\n   9e58ca2..689a1bc  main       -> origin/main\n$ git status\nOn branch main\nYour branch is behind 'origin/main' by 2 commits, and can be fast-forwarded.\n  (use \"git pull\" to update your local branch)", lang:"txt", label:"Output", cap:"**Behind** means: GitHub has commits you don’t have. Pull them. (Tested with a stand-in for GitHub; the address has been replaced.)"},
       {warn:"`git status` only knows what Git last fetched. “Up to date” can be out of date if a teammate pushed a minute ago. Run `git pull` (or `git fetch`) when you start work."}
     ]},
@@ -1166,7 +1166,7 @@ ICA.addUnit({
     {h:"Practice with a pretend teammate", body:[
       "You can meet a rejected push safely on your own: GitHub’s website plays your teammate.",
       {h:"Your turn 1"},
-      "Play Kenji. In your browser, open your `garden-club` repository on GitHub. (Phone only, with no computer? Use `git-practice` for all the phone tasks.)",
+      "Play Kenji. In your browser, open your `garden-club` repository on GitHub. (If you have only a phone, use `git-practice` for all the phone tasks.)",
       {ol:[
         "Open `index.html` and tap the **pencil**.",
         "Under the `<h1>` line, add `<p>New members are always welcome.</p>`.",
@@ -1175,7 +1175,7 @@ ICA.addUnit({
       {h:"Your turn 2 · needs a computer"},
       "Now be Amara, on your computer. **Don’t pull yet.**",
       {ol:[
-        "In `garden-club`, open `style.css`, add the line `p { line-height: 1.5; }` and save. (A different file from Kenji’s, so there will be no conflict.)",
+        "In `garden-club`, open `style.css`, add the line `p { line-height: 1.5; }` and save. (This is a different file from Kenji’s, so there will be no conflict.)",
         "Run `git commit -am \"Space out paragraphs\"`.",
         "Run `git push`. You should see `! [rejected]` and the hint about `git pull`.",
         "Run `git config --global pull.rebase false`, then `git pull`. If an editor opens, save and close it. You should see `Merge made by the 'ort' strategy.`",
@@ -1185,7 +1185,7 @@ ICA.addUnit({
       {ol:[
         "Open the commit list of `garden-club` on GitHub. The newest commit is **Merge branch 'main' of https://github.com/…**. Tap it.",
         "Near the top, find **2 parents**, with two short hashes: Kenji’s commit and yours.",
-        "Phone only? In `git-practice`, open the commit **Merge pull request #1 from …** (Lesson 5). It has 2 parents too: every merge commit does."
+        "If you have only a phone, go to `git-practice` and open the commit **Merge pull request #1 from …** (Lesson 5). It has 2 parents too: every merge commit does."
       ]}
     ]},
     {h:"Publishing your Pages site with Git", body:[
@@ -1196,7 +1196,7 @@ ICA.addUnit({
         "Open your Unit 5 site’s repository and open `index.html`.",
         "Tap the **pencil**, make one small change, such as a sentence in a paragraph.",
         "Commit directly to `main`, with a clear message.",
-        "Tap the **Actions** tab. Wait until the newest run shows a green check mark. It usually takes a minute or two.",
+        "Tap the **Actions** tab. Wait until the newest run shows a green check mark.",
         "Open your live site and reload it. Your change is there."
       ]},
       {h:"Your turn 5 · needs a computer"},
@@ -1244,7 +1244,7 @@ ICA.addUnit({
     {id:"t2u7-l4-x7", type:"mcq", after:3, q:"Tomás pushes a commit to his GitHub Pages repository’s `main` branch, which is the publishing source. What happens next?", options:[
       {t:"Pages starts a new deploy, and the live site updates", ok:true, why:"Right. When the run in the Actions tab gets a green check mark, the live site shows the new version. A push is a new commit on the publishing branch, exactly like a commit made on the website."},
       {t:"Nothing until he presses Publish in Settings → Pages", why:"Once Pages is set up, every new commit on the publishing branch deploys automatically."},
-      {t:"The site updates instantly, with no deploy", why:"There is a deploy run, which usually takes a few minutes."},
+      {t:"The site updates instantly, with no deploy", why:"A deploy runs first. The live site changes only when that run finishes."},
       {t:"Only files edited on the website are published; pushed files are ignored", why:"Pages doesn’t care how a commit was made. Pushed commits deploy the same way."}
     ]}
    ],
@@ -1293,7 +1293,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 1"},
       {ol:[
-        "Open `garden-club` on GitHub (phone only: `git-practice`). From the branch menu, create a branch `add-contact`.",
+        "Open `garden-club` on GitHub (if you have only a phone, use `git-practice`). From the branch menu, create a branch `add-contact`.",
         "On `add-contact`, open `index.html`, tap the **pencil**, and add `<p>Contact: hello@example.com</p>` before `</body>`. Commit to `add-contact` with the message `Add contact line`.",
         "Tap **Compare & pull request** (or **Pull requests → New pull request**, with **base: main** and **compare: add-contact**).",
         "Title: `Add contact line to home page`. Description: `Visitors asked how to reach us. Check: the home page shows the address at the bottom.`",
@@ -1332,7 +1332,7 @@ ICA.addUnit({
         "**Squash and merge** combines all the PR’s commits into one commit on `main`.",
         "**Rebase and merge** copies the commits onto `main` one by one, without a merge commit."
       ]},
-      "For beginners, the default, **Create a merge commit**, is fine. After merging, GitHub offers **Delete branch**. On a computer, then run `git switch main` and `git pull` to get the merged result.",
+      "For beginners, the default, **Create a merge commit**, is fine. After merging, GitHub offers **Delete branch**. Then, on a computer, run `git switch main` and `git pull` to get the merged result.",
       "A merged PR has one more button: **Revert**. It creates a **new** pull request that undoes the merge. Merge that one, and the change is gone, with the history kept, just like `git revert` (Lesson 4).",
       {h:"Your turn 3"},
       {ol:[
@@ -1461,7 +1461,7 @@ ICA.addUnit({
       {code:"$ git check-ignore -v .env\n.gitignore:6:.env\t.env", lang:"txt", label:"Output", cap:"Line 6 of `.gitignore`, the rule `.env`, matches the file `.env`."},
       {h:"Your turn 1"},
       {ol:[
-        "Open `garden-club` on GitHub (phone only: `git-practice`). Tap **Add file → Create new file**.",
+        "Open `garden-club` on GitHub (if you have only a phone, use `git-practice`). Tap **Add file → Create new file**.",
         "Name it `.gitignore` (with the dot at the start).",
         "Type the lines of the `.gitignore` above: the three comments, `.DS_Store`, `Thumbs.db`, `.env` and `drafts/`.",
         "Commit directly to `main` with the message `Ignore clutter, drafts and secrets`."
@@ -1475,7 +1475,7 @@ ICA.addUnit({
       {code:"$ git rm --cached settings.json\nrm 'settings.json'\n$ git commit -am \"Stop tracking settings.json\"\n[main 425d9a2] Stop tracking settings.json\n 2 files changed, 1 insertion(+), 1 deletion(-)\n delete mode 100644 settings.json", lang:"txt", label:"Output", cap:"“delete mode” means Git no longer tracks the file. It is still in Amara’s folder, and `.gitignore` now applies to it. Its old versions stay in the history."},
       {h:"Your turn 2 · needs a computer"},
       {ol:[
-        "In `garden-club`, run `git pull` to get the `.gitignore` from Your turn 1. (No phone task done? Create `.gitignore` in your editor with the same lines, and commit it.)",
+        "In `garden-club`, run `git pull` to get the `.gitignore` from Your turn 1. (If you skipped Your turn 1, create `.gitignore` in your editor with the same lines, and commit it.)",
         "Create an empty `.env` file. In PowerShell: `New-Item .env -ItemType File` (it prints a short table about the file; that’s fine). In bash or zsh (Mac, Chromebook, Git Bash): `touch .env`.",
         "Make a folder `drafts` with `mkdir drafts`, and create a file inside it the same way (for example `touch drafts/plan.txt`).",
         "Run `git status --short`. Neither `.env` nor `drafts/` should appear.",
@@ -1668,7 +1668,7 @@ ICA.addUnit({
         "`pull.rebase false` makes `git pull` merge when histories have diverged, instead of stopping to ask.",
         "Git shows setting names in lower case (`init.defaultbranch`); they’re case-insensitive."
       ]},
-      "GitHub’s noreply address looks like `ID+username@users.noreply.github.com` for accounts created after 18 July 2017. Changing your email only affects new commits.",
+      "GitHub’s noreply address looks like `ID+username@users.noreply.github.com` for accounts created after July 18, 2017. Changing your email only affects new commits.",
       "If a commit opens Vim unexpectedly: press [[kbd:Esc]], type `:wq` and press [[kbd:Enter]] to save, or `:q!` to abandon. You can set another editor with `core.editor`.",
       "On Windows, the commands are the same in PowerShell and in Git Bash, the bash terminal that comes with Git for Windows. On ChromeOS, the Linux container is Debian, so `sudo apt install git` installs it; `sudo` asks for administrator rights for that one command."
      ],
@@ -2317,7 +2317,7 @@ ICA.addUnit({
    ]},
    {id:"t2u7-q46", lesson:"t2u7-l5", level:3, q:"A reviewer writes on Priya’s PR: “This is wrong.” Which rewrite would be most helpful?", options:[
      {t:"“The link says `Events.html` but the file is `events.html`, so it gives a 404. Could you fix the E?”", ok:true, why:"It names the line, says why it matters, and suggests a fix, kindly."},
-     {t:"“This is very wrong, and I think it needs a lot more work before anyone can merge it.”", why:"Longer, but no more useful: it still doesn’t say what is wrong or why."},
+     {t:"“This is very wrong, and I think it needs a lot more work before anyone can merge it.”", why:"It adds words but no help: it still doesn’t say what is wrong or why."},
      {t:"“Did you even test this before you opened the pull request? Please be more careful.”", why:"Unkind and unspecific. Reviews are about the change, not the person."},
      {t:"Approve it without comment, and fix the problem later yourself", why:"The problem would go live, and Priya wouldn’t learn what was wrong."}
    ]},

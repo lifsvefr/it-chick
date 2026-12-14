@@ -259,7 +259,7 @@ ICA.addUnit({
             "Find one short line of Japanese: on a food package, a product label, a website or a picture of a sign.",
             "Copy it into your notes. Under each piece, write K, H or KA, as in Your turn 1.",
             "Check your work: every kanji is K; small curvy grammar words (は, を, の, に) are H; words with long-vowel bars (ー) or straight, angular shapes are usually KA.",
-            "Model: お[茶]{ちゃ} (H + K) · と (H) · クッキー (KA). “Tea and cookies”: お is a polite hiragana prefix, [茶]{ちゃ} is kanji, と is a grammar word, and クッキー is a loanword."
+            "Model: お[茶]{ちゃ}とクッキー (“tea and cookies”). お is a polite hiragana prefix (H), [茶]{ちゃ} is a kanji (K), と is a hiragana grammar word (H), and クッキー is a katakana loanword (KA)."
           ]
         }
       ]
@@ -467,7 +467,7 @@ ICA.addUnit({
           how:[
             "Open the Kanji Lab’s hiragana deck (the link in the part “Four habits that work”).",
             "Do today’s new cards (10 is a good start). Say each sound aloud before you answer.",
-            "Come back tomorrow for your reviews. Write down when in your day you will do it (for example, on the bus, after breakfast)."
+            "Come back tomorrow for your reviews. Write down when in your day you will do it (for example, on the bus or after breakfast)."
           ]
         },
         {t:"Draw your own [五十音]{ごじゅうおん} grid", write:"Rows I have filled in so far… Kana I keep mixing up…",
@@ -686,7 +686,7 @@ ICA.addUnit({
             "Take the か and さ rows today and the た and な rows tomorrow. Write each kana five times in its own square, copying the shape from this lesson’s tables and saying the sound aloud. This unit shows the full stroke order only for the vowels. For the other kana, the general rule (top to bottom, left to right) gets most strokes right; if a shape puzzles you, check a kana chart that numbers the strokes.",
             "Add the kana to the grid you drew in the last lesson.",
             "The next day, cover the kana and write each row from memory before you look.",
-            "Check: し, ち and つ have the right romaji next to them; ぬ and ね end in a clear loop."
+            "Check yours. し, ち and つ have the right romaji next to them, and ぬ and ね end in a clear loop."
           ]
         },
         {t:"Read ten words aloud and record yourself", write:"Words I read… Sounds I want to improve…",
@@ -711,7 +711,7 @@ ICA.addUnit({
   },
   /* ===================== Hiragana II: は to ん, and three particles ===================== */
   {id:"e3u1-l7", title:"Hiragana II: は to ん, and three particles", minutes:60,
-    hook:{q:"The everyday greeting こんにちは (“hello”) ends with the kana は, which is normally read *ha*. How do people actually say the last sound?", options:["*ha*","*wa*","*ho*","It is silent"], answer:1, reveal:"**It is read wa,** so こんにちは is *konnichiwa*. The kana は is read *ha* in words such as はな (*hana*, flower), but it is read *wa* when it works as the grammar word (particle) that marks a topic. こんにちは began as a phrase meaning “as for today…”, so it keeps that particle は. Two other kana have the same kind of habit: へ and を. This lesson teaches all 46 hiragana and those three special cases."},
+    hook:{q:"The everyday greeting こんにちは (“hello”) ends with the kana は, which is normally read *ha*. How do people actually say the last sound?", options:["*ha*","*wa*","*ho*","It is silent"], answer:1, reveal:"**It is read wa,** so こんにちは is *konnichiwa*. The kana は is read *ha* in words such as はな (*hana*, flower), but it is read *wa* when it works as the grammar word (particle) that marks a topic. こんにちは began as a phrase meaning “as for today…”, so it keeps that particle は. Two other kana have the same kind of habit: へ and を. This lesson completes the 46 basic hiragana and explains those three special cases."},
     goals:[
       "Read and write the kana of the は, ま, や, ら and わ rows, and ん",
       "Pronounce ふ (*fu*), the ら row and ん",
@@ -891,7 +891,7 @@ ICA.addUnit({
             "Take one or two rows a day: は, ま, や, ら, わ and ん. Write each kana five times in its own square, saying the sound aloud.",
             "Cross out the empty places (*yi*, *ye*, *wu* and so on).",
             "Next day, cover the grid and write each row from memory before you look.",
-            "Check: ふ is written *fu*; を is marked “particle only”; ぬ, ね and る end in loops, and め and ろ don’t."
+            "Check yours. ふ is written *fu*, and を is marked “particle only”. ぬ, ね and る end in loops, and め and ろ don’t."
           ]
         },
         {t:"Find hiragana in the wild", write:"Where I looked… Five things I could read… Two meanings I found…",
@@ -1105,7 +1105,7 @@ ICA.addUnit({
         ]
       }
     ],
-    apply:{intro:"Practice the new sounds with your eyes, your voice and your keyboard.", proof:"Ten words typed correctly in hiragana and a private recording of five minimal pairs.",
+    apply:{intro:"Practice the new sounds with your eyes, your voice and your keyboard.", proof:"Ten words typed correctly in hiragana and a private recording of five word pairs that differ by one sound or one beat.",
       tasks:[
         {t:"Type ten words", write:"Words that came out wrong first… What I typed instead…",
           how:[
@@ -1114,7 +1114,7 @@ ICA.addUnit({
             "If a word comes out wrong, compare what you typed with the lesson and try again. On a computer, press [[kbd:Enter]] to keep the hiragana without turning it into kanji. On a phone, tap the hiragana suggestion."
           ]
         },
-        {t:"Read minimal pairs aloud", write:"Pairs that were easy… Pairs I need to practice…",
+        {t:"Read word pairs aloud", write:"Pairs that were easy… Pairs I need to practice…",
           how:[
             "Read each pair slowly, with your fingers on your throat: かき / かぎ, てんき / でんき, ふた / ぶた.",
             "Then read the size pairs: きゃく / きやく, いしゃ / いしや. The first word in each pair has one beat fewer.",
@@ -1555,7 +1555,7 @@ ICA.addUnit({
           how:[
             "Write five things you might order at a café, in katakana, one per line.",
             "Model: コーヒー (coffee), ケーキ (cake), サンドイッチ (sandwich), ジュース (juice), トースト (toast).",
-            "Check each line: long vowels have the bar ー; small ッ and ュ are clearly smaller; シ and ン rise, ツ and ソ fall."
+            "Check each line. Long vowels have the bar ー, and small ッ and ュ are clearly smaller. シ and ン rise, and ツ and ソ fall."
           ]
         },
         {t:"Start the katakana deck",
@@ -1942,7 +1942,7 @@ ICA.addUnit({
           how:[
             "Read Bashō’s haiku from this lesson aloud, slowly, tapping once per beat: 5, then 7, then 5.",
             "Record yourself privately. Then read it again a little faster, keeping every beat.",
-            "Check: ふるいけや is five taps; かわずとびこむ is seven; みずのおと is five. No beat is rushed or dropped."
+            "Check yours. ふるいけや is five taps, かわずとびこむ is seven, and みずのおと is five. No beat is rushed or dropped."
           ]
         }
       ]
@@ -2221,7 +2221,7 @@ ICA.addUnit({
       ],
       builder:[
         "How the scripts share the work in one sentence:",
-        {ex:"トビーさんは[毎朝]{まいあさ}コーヒーを[飲]{の}みます。\nkatakana name + hiragana title and particle + kanji word + katakana loanword + hiragana particle + kanji stem + hiragana ending", label:"Example"},
+        {ex:"トビーさんは[毎朝]{まいあさ}コーヒーを[飲]{の}みます。\nIn order: a katakana name, a hiragana title and particle, a kanji word, a katakana loanword, a hiragana particle, a kanji stem and a hiragana ending.", label:"Example"},
         {table:[["Script","Typical jobs","Examples"],["Kanji","Nouns; stems of verbs and adjectives","[山]{やま}, [飲]{の}む"],["Hiragana","Particles, endings (okurigana), native words without common kanji, furigana","は, を, ～ます, ありがとう"],["Katakana","Loanwords, foreign names, many sound words, emphasis","パン, イエン, ワンワン"],["Romaji","Signs, maps, passports, typing input","Tōkyō, *toukyou* on a keyboard"]]},
         "**Furigana** are small kana printed beside or above kanji to show the reading, common in learner and children’s materials. **Okurigana** are the hiragana endings written after a kanji stem, as in [飲]{の}**みます**.",
         "Japanese can be written **horizontally** (left to right, as in most websites and science texts) or **vertically** (top to bottom, with columns running right to left, as in many novels and newspapers). The characters are the same; a few marks, such as the long-vowel bar ー, turn to fit.",
@@ -2307,7 +2307,7 @@ ICA.addUnit({
       builder:[
         {table:[["Sound","What to do","Example"],["う *u*","Lips relaxed, not pushed forward","くつ (*kutsu*, shoes)"],["ふ *fu*","Blow through nearly closed lips","ふね (*fune*, ship)"],["ら row","One quick tongue tap behind the top teeth","さくら (*sakura*)"],["ん before m, b, p","Sounds like *m*","さんぽ (*sanpo*, walk)"],["ん before k, g","Sounds like “ng”","ぎんこう (*ginkō*, bank)"],["Small っ","Hold the next consonant for one beat","きって (*kitte*, stamp)"]]},
         "**Whispered vowels.** In standard Tokyo speech, い and う are often whispered (devoiced) between or after voiceless sounds such as k, s, t, h and p: です sounds like “dess”, すき like “ski”. How much speakers do this varies by region and speed.",
-        "**Voiced sounds.** The marks ゛ and ゜ turn k→g, s→z, t→d, h→b and h→p. じ/ぢ (*ji*) and ず/づ (*zu*) sound the same in standard Japanese.",
+        "**Voiced sounds.** The mark ゛ turns k into g, s into z, t into d and h into b; the mark ゜ turns h into p. じ/ぢ (*ji*) and ず/づ (*zu*) sound the same in standard Japanese.",
         "**More listening.** Beyond the app’s own audio, use free sources such as OJAD (recordings of verbs and adjectives; nouns have accent marks only), the IRODORI course audio, or kana apps with sound. Copy rhythm first, then melody.",
         "**Particles with old spellings.** は, へ and を as particles are said *wa*, *e* and *o*. This is a spelling rule, not a sound rule: inside other words は and へ keep the sounds *ha* and *he*.",
         "**Rhythm.** Give ん, small っ and each half of a long vowel a full beat. Many learners shorten these; tapping a finger for each beat while speaking is a quick fix."
@@ -2391,8 +2391,8 @@ ICA.addUnit({
         {tip:"Ten new kana a day is a comfortable pace for many adults, but go at your own speed. Steady beats fast."}
       ],
       builder:[
-        "**A sample plan.** Days 1–5: two hiragana rows a day, plus reviews. Days 6–8: ゛ ゜, small ゃゅょ, っ and long vowels. Then katakana in the same way, reading menus and labels as you go. Keep daily reviews of both decks long after you “know” them.",
-        "**Spaced review.** The Kanji Lab uses boxes: a card you answer correctly comes back after longer gaps (1, 3, 7, 14, 30 days); a card you miss comes back tomorrow. Try to recall the answer before you reveal it.",
+        "**A sample plan.** On days 1 to 5, learn two hiragana rows a day and do your reviews. On days 6 to 8, learn the marks ゛ and ゜, small ゃ, ゅ and ょ, small っ and long vowels. Then katakana in the same way, reading menus and labels as you go. Keep daily reviews of both decks long after you “know” them.",
+        "**Spaced review.** The Kanji Lab uses boxes: a card you answer correctly comes back after longer and longer gaps (1, 3, 7, 14 and 30 days, and later even longer); a card you miss comes back tomorrow. Try to recall the answer before you reveal it.",
         "**Free help, checked November 2026:**",
         {list:["**HIRAGANA Memory Hint** and **KATAKANA Memory Hint**: free apps from the Japan Foundation Kansai Japanese-Language Institute (iPhone and Android, in English, Thai and Indonesian) with a picture and sound for each kana and quizzes, including one on look-alikes.","**Tae Kim’s Guide to Learning Japanese**: a free website whose hiragana page has a chart with sound for each kana.","**IRODORI: Japanese for Life in Japan** (Japan Foundation): a course with textbooks and audio you can download at no cost. Its Starter Lessons 1 and 2 have kana charts with audio; the rest of the course is for after kana."]},
         "**Common traps:** relying on romaji too long; skipping stroke order; learning only from a chart without reading words; cramming the night before and then stopping."
@@ -2415,7 +2415,7 @@ ICA.addUnit({
     {id:"kanji-term", term:"Kanji (漢字)", def:"Characters that Japanese took from Chinese. Each one carries a meaning and has one or more readings, such as [山]{やま} (mountain, read やま).", codex:"japanese-writing-system"},
     {id:"romaji", term:"Romaji (ローマ字)", def:"Japanese written in the Latin alphabet, used on signs for visitors, on passports and for typing. Ordinary Japanese texts don’t use it.", codex:"japanese-writing-system"},
     {id:"hepburn", term:"Hepburn romanization", def:"The most widely used way of writing Japanese in Latin letters, with spellings such as *shi*, *chi*, *tsu*, *fu* and *ji*, and long vowels marked ō, ū. Japan’s 2025 official romaji rules are close to it, with a few differences (for example, ん is always *n*).", codex:"japanese-writing-system"},
-    {id:"gojuuon", term:"Gojūon (五十音)", def:"The “fifty sounds” table that arranges kana in five vowel columns (a i u e o) and consonant rows (–, k, s, t, n, h, m, y, r, w). It is also the order of Japanese dictionaries.", codex:"hiragana"},
+    {id:"gojuuon", term:"Gojūon (五十音)", def:"The “fifty sounds” table that arranges kana in five vowel columns (a i u e o) and ten rows: the vowel row, then the consonant rows k, s, t, n, h, m, y, r and w. It is also the order of Japanese dictionaries.", codex:"hiragana"},
     {id:"dakuten", term:"Dakuten (濁点, ゛)", def:"The two short strokes added to a kana to make its consonant voiced: か→が, さ→ざ, た→だ, は→ば. Informally called てんてん.", codex:"hiragana"},
     {id:"handakuten", term:"Handakuten (半濁点, ゜)", def:"The small circle added to the は row to make a *p* sound: は→ぱ, ひ→ぴ. Informally called まる.", codex:"hiragana"},
     {id:"youon", term:"Yōon (拗音)", def:"A combined sound written with an *i*-column kana plus a small ゃ, ゅ or ょ, such as きゃ (*kya*) or しょ (*sho*). It counts as one beat.", codex:"hiragana"},

@@ -99,7 +99,7 @@ ICA.addUnit({
       "An example answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Paper: the café’s printed menu. Screen: its ordering app.\nLight: the app’s photos glow; in the sun the gray prices were hard to read.\nSize: on my phone the menu is one long column; on the café’s tablet it is two columns.\nPixels: text that was small on the paper menu is bigger in the app.\nPeople act: I tap a dish to see allergens, and tap + to add it.\nThings change: the basket shows a number after I add a dish; a dish that has sold out turns gray.\nPaper is better: I can see the whole menu at once.\nThe screen is better: allergen details and sold-out dishes are always up to date.", label:"Example answer to Your turn 1"},
+      {ex:"Paper: the café’s printed menu. Screen: its ordering app.\nLight: the app’s photos glow; in the sun the gray prices were hard to read.\nSize: on my phone the menu is one long column; on the café’s tablet it is two columns.\nPixels: text that was small on the paper menu is bigger in the app.\nPeople act: I tap a dish to see allergens, and tap + to add it.\nThings change: the cart shows a number after I add a dish; a dish that has sold out turns gray.\nPaper is better: I can see the whole menu at once.\nThe screen is better: allergen details and sold-out dishes are always up to date.", label:"Example answer to Your turn 1"},
       "Your answers will be different. What matters is noticing that the screen version is used as well as read, and that it changes."
     ]},
     {h:"Dark mode and changing light", body:[
@@ -167,9 +167,9 @@ ICA.addUnit({
       {t:"390 is a mistake in the phone’s settings", why:"It is how screens are meant to work."},
       {t:"Web pages can only use one color for every three dots", why:"Each dot can show any color."}
     ]},
-    {id:"d1u12-l1-x3", after:4, type:"match", q:"Match each word to what it means.", pairs:[["User interface (UI)","What people see and touch: screens, buttons, menus","It is the part people can see and touch."],["User experience (UX)","The whole experience, from finding the product to getting help","It is much wider than the screens."],["Usability","How well specific people reach their goals with it","Measured for real people and real tasks."]]},
+    {id:"d1u12-l1-x3", after:4, type:"match", q:"Match each word to what it means.", pairs:[["User interface (UI)","What people see and touch: screens, buttons, menus","It is the part people can see and touch."],["User experience (UX)","The whole experience, from finding the product to getting help","It is much wider than the screens."],["Usability","How well specific people reach their goals with it","It is measured for real people and real tasks."]]},
     {id:"d1u12-l1-x4", after:4, type:"mcq", q:"ISO 9241-11 describes usability with three qualities. Which list is it?", options:[
-      {t:"Effectiveness, efficiency and satisfaction", ok:true, why:"Can people do it, with how much effort, and how does it feel?"},
+      {t:"Effectiveness, efficiency and satisfaction", ok:true, why:"They ask whether people can do it, how much effort it takes, and how it feels."},
       {t:"Color, type and layout", why:"These are design tools, not measures of usability."},
       {t:"Speed, price and size", why:"These are not the qualities in the standard."},
       {t:"Beauty, fashion and a strong, memorable brand", why:"A beautiful screen can still be hard to use."}
@@ -185,7 +185,7 @@ ICA.addUnit({
       {t:"Use the brightest, most saturated colors you can find for buttons", why:"Very saturated colors can glare on a dark background."}
     ]},
     {id:"d1u12-l1-x7", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="40" y="38" width="80" height="8"/><rect class="d-gold" x="40" y="66" width="90" height="18" rx="9" stroke-width="1.5"/><rect class="d-rose" x="40" y="90" width="90" height="18" rx="9" stroke-width="1.5"/><rect class="d-sage" x="40" y="114" width="90" height="18" rx="9" stroke-width="1.5"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="12" stroke-width="2"/><rect class="d-softf" x="210" y="38" width="80" height="8"/><rect class="d-inkf" x="210" y="92" width="90" height="20" rx="10"/><rect class="d-softf" x="230" y="122" width="50" height="5"/></svg>', alt:"Two phone screens. B has three buttons of equal size in three different colors. A has one dark button and, under it, a small plain text link.", q:"Which screen answers “what can I do here?” at a glance?", options:[
-      {t:"A", ok:true, why:"One strong main action, with a quieter second choice under it."},
+      {t:"A", ok:true, why:"It has one strong main action, with a quieter second choice under it."},
       {t:"B", why:"Three equal buttons compete, so people must read all three to choose."}
     ]}
    ],
@@ -258,7 +258,7 @@ ICA.addUnit({
       "Model answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1 Submit → Get my library card\n2 OK / Cancel → Delete photos / Keep photos\n3 Go → Unlock this bike\n4 Continue → Pay $18.00 (the real amount)\n5 Yes / No → Keep editing / Leave without saving\n6 Click here → Read the full report", label:"Model answers to Your turn 1"},
+      {ex:"1 Instead of Submit: Get my library card\n2 Instead of OK and Cancel: Delete photos and Keep photos\n3 Instead of Go: Unlock this bike\n4 Instead of Continue: Pay $18.00 (the real amount)\n5 Instead of Yes and No: Keep editing and Leave without saving\n6 Instead of Click here: Read the full report", label:"Model answers to Your turn 1"},
       "In number 2, both buttons now make sense without the question. A person who reads only the buttons, which many people do, can still choose safely. In number 4, the amount on the button prevents surprises."
     ]},
     {h:"Buttons change: states", body:[
@@ -332,16 +332,16 @@ ICA.addUnit({
       {t:"Pay $24.50", b:0, why:"It is the main action of the screen."},
       {t:"Change payment card", b:1, why:"It is useful, but it is a side choice."},
       {t:"Add a discount code", b:1, why:"Only some people need it."},
-      {t:"Back to basket", b:1, why:"A way out; quieter, but easy to find."},
-      {t:"Read the terms", b:1, why:"A small text link."}
+      {t:"Back to cart", b:1, why:"It is a way out, so it is quieter, but easy to find."},
+      {t:"Read the terms", b:1, why:"It is a small text link."}
     ]},
     {id:"d1u12-l2-x4", after:2, type:"mcq", q:"A message asks: “Remove Daniyar from the group?” Which pair of buttons is clearest?", options:[
-      {t:"Remove Daniyar / Keep in group", ok:true, why:"Each button says what it does, even without reading the question."},
-      {t:"OK / Cancel", why:"People must read the question to know what OK does."},
-      {t:"Yes / No", why:"Yes and No only make sense together with the question."},
-      {t:"Continue / Go back to the previous screen", why:"Neither label says what happens to Daniyar."}
+      {t:"“Remove Daniyar” and “Keep in group”", ok:true, why:"Each button says what it does, even without reading the question."},
+      {t:"“OK” and “Cancel”", why:"People must read the question to know what OK does."},
+      {t:"“Yes” and “No”", why:"Yes and No only make sense together with the question."},
+      {t:"“Continue” and “Go back to the previous screen”", why:"Neither label says what happens to Daniyar."}
     ]},
-    {id:"d1u12-l2-x5", after:5, type:"match", q:"Match each button state to its job.", pairs:[["Pressed","Shows at once that the tap was felt","A quick change the moment it is tapped."],["Loading","Shows that something is happening and stops a second tap","The answer to the double-payment problem."],["Focus","Shows where the keyboard is","Required by WCAG 2.4.7."],["Disabled","Shows that the action is not available yet","It works best with a note that says why."]]},
+    {id:"d1u12-l2-x5", after:5, type:"match", q:"Match each button state to its job.", pairs:[["Pressed","Shows at once that the tap was felt","It is a quick change the moment it is tapped."],["Loading","Shows that something is happening and stops a second tap","It answers the double-payment problem."],["Focus","Shows where the keyboard is","WCAG 2.4.7 requires it."],["Disabled","Shows that the action is not available yet","It works best with a note that says why."]]},
     {id:"d1u12-l2-x6", after:6, type:"mcq", q:"What is the minimum target size in WCAG 2.2 Success Criterion 2.5.8, level AA?", options:[
       {t:"24 × 24 CSS px, or enough spacing", ok:true, why:"44 × 44 is the stricter AAA rule, 2.5.5."},
       {t:"44 × 44 CSS px for every target on every page", why:"That is 2.5.5 Target Size (Enhanced), level AAA."},
@@ -644,7 +644,7 @@ ICA.addUnit({
       {t:"What color, what size, what font?", why:"Those are design choices, not what people ask."}
     ]},
     {id:"d1u12-l3-x6", after:1, type:"mcq", q:"An app has four main sections that people use every day. Where should they go on a phone?", options:[
-      {t:"In a tab bar at the bottom, with icons and labels", ok:true, why:"Visible, within thumb reach, and always shows where you are."},
+      {t:"In a tab bar at the bottom, with icons and labels", ok:true, why:"It is visible, within thumb reach, and always shows where you are."},
       {t:"Behind a ☰ menu button in a top corner of the screen", why:"Hidden navigation is used less; keep daily sections visible."},
       {t:"In a long list on the first screen only", why:"Then people must go back to the first screen to switch."},
       {t:"In the settings", why:"Settings are for preferences, not for main sections."}
@@ -670,12 +670,12 @@ ICA.addUnit({
       {t:"Move Hub behind the ☰ menu", why:"That hides it even more."}
     ]},
     {id:"d1u12-l12-x4", after:4, type:"sort", q:"Sort these tab names for a library app: easy to guess, or vague?", buckets:["Easy to guess","Vague"], items:[
-      {t:"My loans", b:0, why:"Says exactly what is inside."},
-      {t:"Events", b:0, why:"A word people use."},
+      {t:"My loans", b:0, why:"It says exactly what is inside."},
+      {t:"Events", b:0, why:"It is a word people use."},
       {t:"Opening hours", b:0, why:"It is concrete and familiar."},
       {t:"Hub", b:1, why:"It could mean anything."},
       {t:"Stuff", b:1, why:"People must open it to find out."},
-      {t:"More things", b:1, why:"Says nothing about what is inside."}
+      {t:"More things", b:1, why:"It says nothing about what is inside."}
     ]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -692,7 +692,7 @@ ICA.addUnit({
   /* ===================== LESSON 4 · Usability heuristics ===================== */
   {id:"d1u12-l4", title:"Usability heuristics: ten rules of thumb", minutes:75,
    hook:{q:"You have finished a screen, but you can’t test it with users this week. What is a good way to find problems now?", options:["Check it against a list of well-tested rules of thumb","Ask a friend if they like the colors","Wait until users complain"], answer:0,
-     reveal:"**Use rules of thumb.** In 1990 Jakob Nielsen and Rolf Molich wrote down rules for spotting usability problems by inspection, and Nielsen refined them into a list of ten in 1994. Designers around the world still use them. They don’t replace real users, but they find many problems in an hour."},
+     reveal:"**Use rules of thumb.** In 1990 Jakob Nielsen and Rolf Molich wrote down rules for spotting usability problems by inspection, and Nielsen refined them into a list of ten in 1994. Designers around the world still use them. They don’t replace real users, but they find many problems quickly."},
    goals:[
      "Name Nielsen’s ten usability heuristics and give a screen example of each",
      "Match a usability problem to the heuristic it breaks",
@@ -731,7 +731,7 @@ ICA.addUnit({
       {ol:[
         "After you tap Buy, the screen stays the same for ten seconds, with no message.",
         "The menu calls tickets “fare products”.",
-        "There is no way to remove a ticket from the basket. You must start again.",
+        "There is no way to remove a ticket from the cart. You must start again.",
         "The Buy button is green on one screen and gray on the next.",
         "You must type the bus stop’s six-digit number from memory; there is no list or map.",
         "When a card is declined, the app shows “Error 402”."
@@ -768,7 +768,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Problems found:\n• Reserve is gray and looks disabled: consistency and standards (4), severity 3.\n• No way back, only “Cancel” at the bottom: user control and freedom (3), severity 3.\n• Date, time and people look like plain text, so people don’t see they can change them: recognition rather than recall (6), severity 3.\n• “Cancel” is unclear when nothing is booked yet: match with the real world (2), severity 2.\n• The information line is pale gray: not one of the ten, but a contrast problem (lesson 7), severity 2.\nFixed: Reserve filled #1F5F5B with white words; Arrow left at X 16 in the top bar; three rows (Date / Fri, June 12, Time / 7:30 p.m., People / 2), each with an Arrow right symbol at the end, and thin #DDDDDD lines between them (turn Grid off for a moment to see such thin lines clearly). Cancel deleted, because the back arrow does its job.", label:"Model answer to Your turn 2"},
+      {ex:"Problems found:\n• Reserve is gray and looks disabled: consistency and standards (4), severity 3.\n• No way back, only “Cancel” at the bottom: user control and freedom (3), severity 3.\n• Date, time and people look like plain text, so people don’t see they can change them: recognition rather than recall (6), severity 3.\n• “Cancel” is unclear when nothing is booked yet: match with the real world (2), severity 2.\n• The information line is pale gray: not one of the ten, but a contrast problem (lesson 7), severity 2.\nFixed: Reserve filled #1F5F5B with white words; Arrow left at X 16 in the top bar; three rows (Date: Fri, June 12; Time: 7:30 p.m.; People: 2), each with an Arrow right symbol at the end, and thin #DDDDDD lines between them (turn Grid off for a moment to see such thin lines clearly). Cancel deleted, because the back arrow does its job.", label:"Model answer to Your turn 2"},
       "Notice that the most serious problems are the ones that stop people from booking at all. The pale information line matters too, but people can still book, so it comes later."
     ]},
     {h:"Review a real app", body:[
@@ -801,7 +801,7 @@ ICA.addUnit({
       {t:"They were replaced in 2020 by a new, longer list of twenty rules", why:"The ten rules haven’t changed since 1994."}
     ]},
     {id:"d1u12-l4-x2", after:2, type:"match", q:"Match each problem to the heuristic it breaks.", pairs:[["A file uploads with no progress shown","Visibility of system status","People can’t tell if anything is happening."],["A delete has no Undo","User control and freedom","People need a way out of mistakes."],["The app says “SKU” instead of “item”","Match between the system and the real world","Use people’s words."],["You must remember a code from the last screen","Recognition rather than recall","Show it instead."]]},
-    {id:"d1u12-l4-x3", after:2, type:"match", q:"Match each fix to the heuristic it follows.", pairs:[["A calendar that grays out full days","Error prevention","Stops the mistake before it happens."],["“Book again” on past bookings","Flexibility and efficiency of use","It is a shortcut for frequent users."],["Removing three decorative icons","Aesthetic and minimalist design","Fewer things compete with the main action."],["“No tables at 7:30. Try 7:00 or 8:15.”","Help users recognize, diagnose and recover from errors","Says what went wrong and how to fix it."]]},
+    {id:"d1u12-l4-x3", after:2, type:"match", q:"Match each fix to the heuristic it follows.", pairs:[["A calendar that grays out full days","Error prevention","It stops the mistake before it happens."],["“Book again” on past bookings","Flexibility and efficiency of use","It is a shortcut for frequent users."],["Removing three decorative icons","Aesthetic and minimalist design","Fewer things compete with the main action."],["“No tables at 7:30. Try 7:00 or 8:15.”","Help users recognize, diagnose and recover from errors","It says what went wrong and how to fix it."]]},
     {id:"d1u12-l4-x4", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="76" rx="8" stroke-width="1.5"/><text x="85" y="62" text-anchor="middle">Sending…</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="76" rx="8" stroke-width="1.5"/><text x="255" y="54" text-anchor="middle">Sending 3 of 12</text><rect class="d-soft" x="196" y="66" width="118" height="10" rx="5" stroke-width="1.5"/><rect class="d-inkf" x="196" y="66" width="30" height="10" rx="5"/><text x="255" y="94" text-anchor="middle" class="s">Cancel</text></svg>', alt:"A: a box with only the word Sending followed by dots. B: Sending 3 of 12, a progress bar about a quarter full, and a Cancel link.", q:"Kwame is sending 12 large videos. Which screen follows heuristics 1 and 3 better?", options:[
       {t:"A", why:"It says something is happening, but not how far it has got, and offers no way out."},
       {t:"B", ok:true, why:"It shows progress (heuristic 1) and offers a way out (heuristic 3)."}
@@ -816,7 +816,7 @@ ICA.addUnit({
       {t:"It finds what experts expect, and can miss real users’ problems", ok:true, why:"That is why you also test with people."},
       {t:"It can only be done by Jakob Nielsen", why:"Anyone can do one."},
       {t:"It needs expensive equipment, such as eye-trackers and a special room", why:"It needs only the design and the list."},
-      {t:"It takes several months for one screen", why:"A review of a few screens can take an hour."}
+      {t:"It takes several months for one screen", why:"A review of a few screens is quick."}
     ]},
     {id:"d1u12-l4-x7", after:6, type:"mcq", q:"Which use of Hick’s law is the most accurate?", options:[
       {t:"Make the next step obvious, and group the other choices", ok:true, why:"Choice time grows with the number of equal options, but grouping and familiarity help."},
@@ -830,7 +830,7 @@ ICA.addUnit({
     ]},
     {id:"d1u12-l4-x8", after:5, type:"order", q:"Put the steps of a heuristic review in order.", items:[
       {t:"Choose real tasks", why:"You review while doing something real."},
-      {t:"Go through each task twice", why:"Once for a feel, once in detail."},
+      {t:"Go through each task twice", why:"You go through once for a feel, and once in detail."},
       {t:"Note each problem with its heuristic", why:"Say where, what and why."},
       {t:"Rate the severity of each problem", why:"You rate each problem from 0 to 4."},
       {t:"Fix the worst problems first", why:"Severity sets the order."}
@@ -964,14 +964,14 @@ ICA.addUnit({
       {t:"A", ok:true, why:"The button is in the lower part, within thumb reach, and not on the very edge."},
       {t:"B", why:"A button at the top is a stretch for a thumb on a large phone."}
     ]},
-    {id:"d1u12-l5-x3", after:2, type:"mcq", q:"A store’s website shows the delivery price only when the pointer rests over the basket. What is the problem?", options:[
+    {id:"d1u12-l5-x3", after:2, type:"mcq", q:"A store’s website shows the delivery price only when the pointer rests over the cart. What is the problem?", options:[
       {t:"Phones have no hover, so many never see it", ok:true, why:"Hover is a bonus on desktops; important information must be visible."},
       {t:"Hover effects are banned by WCAG 2.2", why:"They are allowed; they just can’t be the only way."},
       {t:"Delivery prices should never be shown before payment", why:"People need the price before they decide."},
       {t:"Hover makes the page load slowly", why:"Speed is not the problem."}
     ]},
     {id:"d1u12-l5-x4", after:5, type:"sort", q:"Sort each pattern: is it more typical of phones or of desktops?", buckets:["Phone","Desktop"], items:[
-      {t:"A tab bar at the bottom", b:0, why:"Within thumb reach on a narrow screen."},
+      {t:"A tab bar at the bottom", b:0, why:"It is within thumb reach on a narrow screen."},
       {t:"A side panel of links", b:1, why:"Wide screens have room for it."},
       {t:"A full-width button at the bottom", b:0, why:"It is easy for a thumb, but too big on a wide screen."},
       {t:"Several columns side by side", b:1, why:"Phones usually show one column."},
@@ -1223,7 +1223,7 @@ ICA.addUnit({
     ]},
     {h:"Design tokens", body:[
       "A **[[design-token|design token]]** is a named value that the whole team uses instead of typing the value each time.",
-      {table:[["Token","Value","Used for"],["color-primary","#1F5F5B","Primary buttons, links, current tab"],["color-on-primary","#FFFFFF","Words on primary buttons"],["color-text","#222222","Body text"],["color-text-muted","#555555","Secondary text"],["space-8 / space-16 / space-24","8 / 16 / 24 px","Gaps and padding"],["radius-button","26 px","Corners of buttons"]]}
+      {table:[["Token","Value","Used for"],["color-primary","#1F5F5B","Primary buttons, links, current tab"],["color-on-primary","#FFFFFF","Words on primary buttons"],["color-text","#222222","Body text"],["color-text-muted","#555555","Secondary text"],["space-8, space-16, space-24","8, 16 and 24 px","Gaps and padding"],["radius-button","26 px","Corners of buttons"]]}
     ]},
     {h:"Using tokens well", body:[
       {list:[
@@ -1305,13 +1305,13 @@ ICA.addUnit({
         "**States:** the six from lesson 2.",
         "**Tokens:** colors, height, corners, spacing.",
         "**Content:** rules for the label.",
-        "**Do / Don’t:** one of each.",
+        "**Do and don’t:** one example of each.",
         "**Accessibility:** name, focus, target size, contrast."
       ]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Button\nPurpose: lets people take an action on a screen.\nVariants: Primary for the main action (one per screen). Secondary for other useful actions. Text for small or rare choices, such as Cancel.\nStates: default, hover (mouse only), pressed, focus, loading, disabled (with a note saying why).\nTokens: color-primary / color-on-primary; color-secondary-bg; height 52 (large) or 44 (small); radius-button 26; 16 px between stacked buttons.\nContent: start with a verb; one to three words; say what will happen (“Reserve table”, not “OK”).\nDo: one primary button per screen. Don’t: two primary buttons side by side.\nAccessibility: the name includes the visible words; focus ring 3 px, 2 px outside; at least 44 × 44 px; label at least 4.5 : 1.", label:"Model answer to Your turn 3"},
+      {ex:"Button\nPurpose: lets people take an action on a screen.\nVariants: Primary for the main action (one per screen). Secondary for other useful actions. Text for small or rare choices, such as Cancel.\nStates: default, hover (mouse only), pressed, focus, loading, disabled (with a note saying why).\nTokens: color-primary and color-on-primary; color-secondary-bg; height 52 (large) or 44 (small); radius-button 26; 16 px between stacked buttons.\nContent: start with a verb; one to three words; say what will happen (“Reserve table”, not “OK”).\nDo: one primary button per screen. Don’t: two primary buttons side by side.\nAccessibility: the name includes the visible words; focus ring 3 px, 2 px outside; at least 44 × 44 px; label at least 4.5 : 1.", label:"Model answer to Your turn 3"},
       "A page like this saves arguments. When someone asks “Can we have two green buttons here?”, the team can point to the guidance."
     ]},
     {h:"Common mistakes", body:[
@@ -1324,11 +1324,11 @@ ICA.addUnit({
    try:[
     {id:"d1u12-l7-x1", after:0, type:"mcq", q:"Which description fits a design system best?", options:[
       {t:"Shared rules and ready-made parts", ok:true, why:"It includes tokens, components, patterns and guidance."},
-      {t:"A folder of nice photos and logos that the company likes", why:"That is an asset library, at most one small part."},
+      {t:"A folder of nice photos and logos that the company likes", why:"That is an asset library, which is at most one small part of a system."},
       {t:"The computer that runs an app", why:"That is hardware, not design."},
       {t:"One designer’s personal style", why:"A system is shared by many people."}
     ]},
-    {id:"d1u12-l7-x2", after:1, type:"match", q:"Match each token to what it is used for.", pairs:[["color-primary","Primary buttons and the current tab","It is the main action color."],["color-on-primary","Words on primary buttons","Paired with color-primary for contrast."],["space-16","The gap between stacked buttons","It is a step on the spacing scale."],["radius-button","The corners of buttons","It gives the same corners everywhere."]]},
+    {id:"d1u12-l7-x2", after:1, type:"match", q:"Match each token to what it is used for.", pairs:[["color-primary","Primary buttons and the current tab","It is the main action color."],["color-on-primary","Words on primary buttons","It is paired with color-primary for contrast."],["space-16","The gap between stacked buttons","It is a step on the spacing scale."],["radius-button","The corners of buttons","It gives the same corners everywhere."]]},
     {id:"d1u12-l7-x3", after:2, type:"mcq", q:"Why name a token “color-primary” instead of “teal-dark”?", options:[
       {t:"The name still fits if the brand color changes", ok:true, why:"Names by purpose survive a redesign."},
       {t:"Short names load faster", why:"Both names are short; speed isn’t the reason."},
@@ -1350,7 +1350,7 @@ ICA.addUnit({
       {t:"How to ask for a date", b:2, why:"It is a common task with a proven solution."}
     ]},
     {id:"d1u12-l7-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-inkf" x="10" y="24" width="150" height="30" rx="15"/><rect class="d-lup" x="10" y="62" width="150" height="30" rx="15" stroke-width="1.5"/><text x="85" y="118" text-anchor="middle" font-weight="bold">Cancel</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-inkf" x="180" y="24" width="150" height="30" rx="15"/><rect class="d-lup" x="190" y="62" width="130" height="36" rx="3" stroke-width="1.5"/><text x="255" y="126" text-anchor="middle" font-weight="bold">Cancel</text></svg>', alt:"Two sets of three buttons. In A, a dark pill and a pale pill with exactly the same width and corners, and the word Cancel. In B, a dark pill, a pale square-cornered box of a different width and height, and the word Cancel.", q:"Which set looks like one button component with variants?", options:[
-      {t:"A", ok:true, why:"The same width, height and corners; only the emphasis changes."},
+      {t:"A", ok:true, why:"They have the same width, height and corners; only the emphasis changes."},
       {t:"B", why:"Different corners, sizes and styles look like parts from different apps."}
     ]},
     {id:"d1u12-l7-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="10" y="24" width="150" height="140" rx="8" stroke-width="1.5"/><rect class="d-softf" x="22" y="36" width="100" height="20" rx="4"/><rect class="d-softf" x="22" y="72" width="100" height="20" rx="4"/><rect class="d-softf" x="22" y="108" width="100" height="20" rx="4"/><text x="152" y="68" class="s" text-anchor="end">16</text><text x="152" y="104" class="s" text-anchor="end">16</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="180" y="24" width="150" height="140" rx="8" stroke-width="1.5"/><rect class="d-softf" x="192" y="36" width="100" height="20" rx="4"/><rect class="d-softf" x="192" y="63" width="100" height="20" rx="4"/><rect class="d-softf" x="192" y="112" width="100" height="20" rx="4"/><text x="322" y="64" class="s" text-anchor="end">7</text><text x="322" y="102" class="s" text-anchor="end">29</text></svg>', alt:"Two columns of three fields. In A, the gaps between the fields are both 16. In B, the gaps are 7 and 29.", q:"Which column follows a spacing scale of 8, 16, 24 and 32?", options:[
@@ -1459,7 +1459,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Goal: can people book a table for a given day and time, and get back if they opened the screen by mistake?\nPeople: a neighbor in her sixties who usually books by phone, a colleague who orders food in apps, and my nephew, 17. All of them eat out sometimes.\nTasks: 1 book for Friday at 7:30; 2 change the time to 8:15; 3 get back to where you were.\nPrototype: my exported booking screen, then the confirmation screen I will make in the next lesson, in order in the photo app on my phone.\nAt the start: “Thanks for helping. We’re testing the screen, not you. Please say what you’re looking at and thinking. May I take notes? You can stop at any time.”\nNotes: one page per person, with the task, what they did and what they said.", label:"Model plan"},
-      "The plan takes ten minutes to write and keeps the session calm. Notice the mix of people: different ages and habits, but all of them could be customers."
+      "A short plan like this keeps the session calm. Notice the mix of people: different ages and habits, but all of them could be customers."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Asking “Do you like it?”","Give real tasks and watch"],["Tasks that name the buttons","Scenarios with a goal, in everyday words"],["Testing only with designer friends","Find people like your real users"],["Believing that five people find everything","Five is a start; test again after fixes"],["Recording without asking","Explain, get a clear yes, collect only what you need"]]}
@@ -1506,7 +1506,7 @@ ICA.addUnit({
       {t:"Groups of five found about a third of the problems on average", why:"The average was 85%."},
       {t:"Each group of five found exactly 85% of the problems", why:"85% was the average; single groups ranged from 55% to almost 100%."}
     ]},
-    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example from the booking test.", pairs:[["Goal","Can people book a table for a given day and time?","What you want to learn."],["People","Customers of different ages who sometimes eat out","People like the real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","A real situation that doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","Asked before the session starts."]]}
+    {id:"d1u12-l8-x11", after:3, type:"match", q:"Match each part of a test plan to an example from the booking test.", pairs:[["Goal","Can people book a table for a given day and time?","It says what you want to learn."],["People","Customers of different ages who sometimes eat out","They are people like the real users."],["Task scenario","“You’d like dinner here on Friday at 7:30. Arrange it.”","It is a real situation that doesn’t name the button."],["Consent","“May I take notes? You can stop at any time.”","It is asked before the session starts."]]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"One task for something you run", how:["Think of something people use that you can change: a club sign-up form, a shared spreadsheet, a notice.","Write one task scenario for it, in everyday words that don’t name its buttons."]},
@@ -1610,11 +1610,11 @@ ICA.addUnit({
       {t:"End the test at once", why:"Moments of hesitation are often the most useful."}
     ]},
     {id:"d1u12-l8-x8", after:0, type:"sort", q:"Which notes describe behavior, and which are opinions or guesses?", buckets:["Behavior you saw","Opinion or guess"], items:[
-      {t:"Tapped the photo twice, then scrolled down", b:0, why:"What she did."},
-      {t:"Said “I’m looking for the time”", b:0, why:"What he said while working."},
+      {t:"Tapped the photo twice, then scrolled down", b:0, why:"It is what she did."},
+      {t:"Said “I’m looking for the time”", b:0, why:"It is what he said while working."},
       {t:"Finished the booking in about 40 seconds", b:0, why:"It is something you saw."},
-      {t:"“She was confused”", b:1, why:"A guess about her feelings; note what she did instead."},
-      {t:"“He liked the green”", b:1, why:"An opinion, not about whether he could book."}
+      {t:"“She was confused”", b:1, why:"It is a guess about her feelings; note what she did instead."},
+      {t:"“He liked the green”", b:1, why:"It is an opinion, and it says nothing about whether he could book."}
     ]},
     {id:"d1u12-l13-x1", after:0, type:"mcq", q:"Which opening sentence puts a participant at ease without leading?", options:[
       {t:"“We’re testing the design, not you. If something is hard, that helps us.”", ok:true, why:"It is calm and honest, and it gives no hints."},
@@ -1624,15 +1624,15 @@ ICA.addUnit({
     ]},
     {id:"d1u12-l8-x7", after:5, type:"order", q:"Put the steps of a small test in order.", items:[
       {t:"Decide the goal and write task scenarios", why:"Know what you want to learn."},
-      {t:"Find people like your users and get consent", why:"Before the session starts."},
+      {t:"Find people like your users and get consent", why:"This comes before the session starts."},
       {t:"Watch them do the tasks while thinking aloud", why:"This is the session itself."},
       {t:"List problems with counts and severity", why:"Turn notes into a ranked list."},
       {t:"Fix the worst problems and test again", why:"You close the loop with a new round."}
     ]},
     {id:"d1u12-l8-x9", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="22" font-weight="bold">A</text><text x="30" y="22">Couldn’t change the time</text><rect class="d-rose" x="30" y="30" width="180" height="16" stroke-width="1.5"/><text x="220" y="43" class="s">3 of 5, severity 3</text><text x="10" y="74" font-weight="bold">B</text><text x="30" y="74">Wished the green were darker</text><rect class="d-gold" x="30" y="82" width="60" height="16" stroke-width="1.5"/><text x="100" y="95" class="s">1 of 5, severity 1</text><text x="10" y="126" font-weight="bold">C</text><text x="30" y="126">Read the price twice</text><rect class="d-gold" x="30" y="134" width="120" height="12" stroke-width="1.5"/><text x="160" y="145" class="s">2 of 5, severity 1</text></svg>', alt:"Three findings with bars. A: couldn’t change the time, 3 of 5 people, severity 3, the longest bar. B: wished the green were darker, 1 of 5, severity 1. C: read the price twice, 2 of 5, severity 1.", q:"After a round of five, which finding should be fixed first?", options:[
       {t:"A", ok:true, why:"It is the most common and the most serious: it stops people from finishing."},
-      {t:"B", why:"One person’s opinion about a color, with low severity."},
-      {t:"C", why:"Worth watching, but it didn’t stop anyone."}
+      {t:"B", why:"It is one person’s opinion about a color, with low severity."},
+      {t:"C", why:"Keep an eye on it, but it didn’t stop anyone."}
     ]},
     {id:"d1u12-l13-x2", after:5, type:"mcq", q:"In a round of five, one person couldn’t book at all; the other four could. What should you do?", options:[
       {t:"Find out why, because it may affect many real users", ok:true, why:"One person’s problem can stand for many people like them."},
@@ -1669,7 +1669,7 @@ ICA.addUnit({
       "Digital Foundations explained how they affect you and the laws starting to limit them ({{attention-design|attention design and dark patterns}}), and Articulation looked at pressure tactics such as [[false-urgency|false urgency]] ({{pressure-tactics|pressure tactics}}). Here you are the designer. Someone may one day ask you to build one."
     ]},
     {h:"Common deceptive patterns", body:[
-      {table:[["Pattern","Example"],["**[[confirmshaming|Confirmshaming]]**","“No thanks, I don’t like saving money.”"],["**[[preselection|Preselection]]**","“Send me offers” is already checked."],["**[[basket-sneaking|Sneaking]]**","A “protection plan” appears in the basket without being chosen."],["**[[hard-to-cancel|Hard to cancel]]**","Sign up in one tap; cancel only by phone, in office hours."],["**False urgency**","“Only 2 minutes left!” The timer restarts when you reload."],["**[[disguised-ad|Disguised ads]]**","An ad styled like a “Download” button."],["**[[trick-wording|Trick wording]]**","“Uncheck this box if you don’t want to not receive emails.”"],["**[[visual-interference|Visual interference]]**","The option the company prefers is bright; the other is pale gray and tiny."]]},
+      {table:[["Pattern","Example"],["**[[confirmshaming|Confirmshaming]]**","“No thanks, I don’t like saving money.”"],["**[[preselection|Preselection]]**","“Send me offers” is already checked."],["**[[basket-sneaking|Sneaking]]**","A “protection plan” appears in the cart without being chosen."],["**[[hard-to-cancel|Hard to cancel]]**","Sign up in one tap; cancel only by phone, in office hours."],["**False urgency**","“Only 2 minutes left!” The timer restarts when you reload."],["**[[disguised-ad|Disguised ads]]**","An ad styled like a “Download” button."],["**[[trick-wording|Trick wording]]**","“Uncheck this box if you don’t want to not receive emails.”"],["**[[visual-interference|Visual interference]]**","The option the company prefers is bright; the other is pale gray and tiny."]]},
       "Many of these are about words. But **visual interference** is pure visual design, and it appears inside most of the others: the choice the business wants is big and bright, the person’s other choice is hidden by size, color or position."
     ]},
     {h:"Fair emphasis or deceptive emphasis?", body:[
@@ -1703,7 +1703,7 @@ ICA.addUnit({
       "If you found none, look at an email with an “unsubscribe” link and see how hard it is to find."
     ]},
     {h:"Honest alternatives", body:[
-      {table:[["Deceptive","Honest"],["Confirmshaming: “No, I prefer paying more”","Neutral: “No thanks”"],["A box checked for the person","Unticked, with the benefit explained"],["Extra items added without asking","Offer them; add only if chosen"],["Cancel by phone only","Cancel where you signed up, in about as many steps"],["A countdown that restarts","A real deadline, or none"],["“Accept” bright, “Reject” hidden","Equal buttons for equal choices"],["Double negatives","One plain question: “Email me news?”"]]},
+      {table:[["Deceptive","Honest"],["Confirmshaming: “No, I prefer paying more”","Neutral: “No thanks”"],["A box checked for the person","Unchecked, with the benefit explained"],["Extra items added without asking","Offer them; add only if chosen"],["Cancel by phone only","Cancel where you signed up, in about as many steps"],["A countdown that restarts","A real deadline, or none"],["“Accept” bright, “Reject” hidden","Equal buttons for equal choices"],["Double negatives","One plain question: “Email me news?”"]]},
       "Honest design is not boring design. It still uses hierarchy to make the next step easy. It only refuses to use hierarchy against the person."
     ]},
     {h:"An honest choice in the lab", body:[
@@ -1760,7 +1760,7 @@ ICA.addUnit({
     {id:"d1u12-l9-x2", after:1, type:"match", q:"Match each example to its pattern.", pairs:[["“Send me offers” is already checked","Preselection","A choice is made for the person."],["“No thanks, I like paying full price”","Confirmshaming","It uses guilt when people say no."],["An ad that looks like a Download button","Disguised ad","It pretends to be part of the page."],["Join online, cancel only by phone","Hard to cancel","Leaving is much harder than joining."]]},
     {id:"d1u12-l9-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="88" rx="8" stroke-width="1.5"/><rect class="d-lup" x="20" y="34" width="130" height="30" rx="15" stroke-width="2"/><text x="85" y="54" text-anchor="middle" class="s">Allow</text><rect class="d-lup" x="20" y="74" width="130" height="30" rx="15" stroke-width="2"/><text x="85" y="94" text-anchor="middle" class="s">Don’t allow</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="88" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="190" y="38" width="130" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="255" y="60" text-anchor="middle" font-weight="bold">Allow</text><text x="255" y="100" text-anchor="middle" class="s" opacity="0.5">not now</text></svg>', alt:"Two permission requests for notifications. A has two buttons of equal size and style, Allow and Don’t allow. B has a big dark Allow button and, below it, the words not now in tiny faded gray.", q:"An app asks whether it may send notifications. Which design is honest?", options:[
       {t:"A", ok:true, why:"Both answers are fine for the person, so they look equal."},
-      {t:"B", why:"Visual interference: the answer the app prefers is big, the other is nearly hidden."}
+      {t:"B", why:"This is visual interference: the answer the app prefers is big, the other is nearly hidden."}
     ]},
     {id:"d1u12-l9-x4", after:2, type:"mcq", q:"On a booking screen, Reserve is a big dark button and Cancel is a quieter text button. Is this a dark pattern?", options:[
       {t:"No: booking is what people came to do", ok:true, why:"Fair emphasis serves the person’s own goal, and Cancel is still easy to find."},
@@ -1771,13 +1771,13 @@ ICA.addUnit({
     {id:"d1u12-l9-x5", after:1, type:"spot", q:"Oluwaseun is about to pay for a concert ticket. Tap the parts of this checkout that are deceptive patterns.", ask:"deceptive patterns", parts:[
       {t:"Ticket: $45.00", flag:false, why:"The price is shown clearly."},
       " · ",
-      {t:"“Ticket protection $6.99” already added", flag:true, why:"Sneaking or preselection: an extra he didn’t choose."},
+      {t:"“Ticket protection $6.99” already added", flag:true, why:"This is sneaking or preselection: an extra he didn’t choose."},
       " · ",
       {t:"“Only 4:59 left to buy!” (restarts on reload)", flag:true, why:"False urgency: the timer isn’t real."},
       " · ",
       {t:"Total: $51.99", flag:false, why:"A total is fine; the problem is what was added to it."},
       " · ",
-      {t:"Button: “Pay $51.99”", flag:false, why:"A clear label that names the amount."},
+      {t:"Button: “Pay $51.99”", flag:false, why:"It is a clear label that names the amount."},
       " · ",
       {t:"Link: “No, I don’t care about my safety”", flag:true, why:"This is confirmshaming: it makes people feel guilty for saying no."}
     ]},
@@ -1788,17 +1788,17 @@ ICA.addUnit({
       {t:"Hide the end date so that people hurry", why:"Hiding information people need is deceptive."}
     ]},
     {id:"d1u12-l9-x7", after:5, type:"mcq", q:"Which question is the honest version of “Uncheck this box if you don’t want to not receive emails”?", options:[
-      {t:"“Email me news?” with an unchecked box", ok:true, why:"One plain question, nothing chosen for the person."},
+      {t:"“Email me news?” with an unchecked box", ok:true, why:"It is one plain question, with nothing chosen for the person."},
       {t:"“Check to opt out of not being excluded from news”", why:"It is still a tangle of negatives."},
       {t:"“Don’t uncheck this box” with the box already checked for the person", why:"It uses preselection and trick wording together."},
       {t:"No question; send emails to everyone", why:"That removes the choice altogether."}
     ]},
     {id:"d1u12-l9-x9", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="96" rx="8" stroke-width="1.5"/><rect class="d-ink" x="22" y="44" width="16" height="16" rx="2" stroke-width="2"/><path class="d-ink" d="M25 52 L29 57 L36 47" stroke-width="2.5" stroke-linecap="round"/><text x="46" y="57" class="s">Add insurance</text><text x="46" y="73" class="s">$6.99</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="96" rx="8" stroke-width="1.5"/><rect class="d-ink" x="192" y="44" width="16" height="16" rx="2" stroke-width="2"/><text x="216" y="57" class="s">Add insurance</text><text x="216" y="73" class="s">$6.99</text><text x="216" y="97" class="s">Covers lost bags</text></svg>', alt:"Two checkout options for insurance at 6.99 dollars. In A, the box is already checked. In B, the box is empty, with a short line explaining what it covers.", q:"Which checkout option is honest?", options:[
-      {t:"A", why:"Preselection: the extra cost is chosen for the person."},
+      {t:"A", why:"This is preselection: the extra cost is chosen for the person."},
       {t:"B", ok:true, why:"Nothing is chosen for the person, and the benefit is explained."}
     ]},
     {id:"d1u12-l9-x8", after:8, type:"mcq", q:"Your manager asks for a cancel link in pale gray, 10 px. What is the strongest first reply?", options:[
-      {t:"Explain the risks and offer an honest design", ok:true, why:"Reasons plus an alternative that still helps the business."},
+      {t:"Explain the risks and offer an honest design", ok:true, why:"It gives reasons, plus an alternative that still helps the business."},
       {t:"Do it, because the manager decides everything", why:"Designers share responsibility for what they build."},
       {t:"Build it now, and raise concerns if complaints come in", why:"Once built, tricks tend to stay; raise the concern before building."},
       {t:"Make the link pale but a little bigger, 12 px", why:"It still hides the way out; the pale gray is the main problem."}
@@ -1900,7 +1900,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Grid: 4 columns, margin 24, gutter 16, baseline 8.\nTop bar: X 0, Y 0, 390 × 96. Arrow left, white, Size 24, at X 24, Y 56. Title at X 64, Y 56, Width 302.\nPhoto: X 24, Y 120, 342 × 184, corners 16 (24 below the top bar).\nName: X 24, Y 328, 20 px (24 below the photo). Information line: X 24, Y 360, 14 px, #555555 (its top 32 below the top of the name).\nDetails: X 24, Y 432, 16 px, line height 1.5 (72 below the top of the two-line information line).\nReserve: X 24, Y 728, 342 × 56, #1F5F5B; words white, 17 px, 600, centered at Y 745. Its bottom edge is at 784, 60 px above the bottom.\nCancel: replaced by the back arrow.\nSpec, tokens: color-primary #1F5F5B, color-on-primary #FFFFFF, color-text #222222, color-text-muted #555555, space 8 / 16 / 24 / 32, radius 16 (photo) and 28 (button).\nSpacing: 24 between the top bar, the photo and the name; text tops 32 and 72 apart; the button’s words centered.", label:"Model answer to Your turn 2"},
+      {ex:"Grid: 4 columns, margin 24, gutter 16, baseline 8.\nTop bar: X 0, Y 0, 390 × 96. Arrow left, white, Size 24, at X 24, Y 56. Title at X 64, Y 56, Width 302.\nPhoto: X 24, Y 120, 342 × 184, corners 16 (24 below the top bar).\nName: X 24, Y 328, 20 px (24 below the photo). Information line: X 24, Y 360, 14 px, #555555 (its top 32 below the top of the name).\nDetails: X 24, Y 432, 16 px, line height 1.5 (72 below the top of the two-line information line).\nReserve: X 24, Y 728, 342 × 56, #1F5F5B; words white, 17 px, 600, centered at Y 745. Its bottom edge is at 784, 60 px above the bottom.\nCancel: replaced by the back arrow.\nSpec, tokens: color-primary #1F5F5B, color-on-primary #FFFFFF, color-text #222222, color-text-muted #555555, space 8, 16, 24 and 32, radius 16 (photo) and 28 (button).\nSpacing: 24 between the top bar, the photo and the name; text tops 32 and 72 apart; the button’s words centered.", label:"Model answer to Your turn 2"},
       "Notice two numbers that are not multiples of 8. The width 342: the screen is 390 px wide, which is not a multiple of 8, so a block with equal 24-px margins must be 342 px wide, and the developer will simply say “full width, 24-px margins”. And the words on Reserve, at Y 745: in code, the developer centers them inside the button instead of placing them. A spec makes small choices like these visible, so that nobody has to guess."
     ]},
     {h:"Inspect, then talk", body:[
@@ -1968,7 +1968,7 @@ ICA.addUnit({
     {id:"d1u12-l10-x7", after:6, type:"sort", q:"Which of these must a screen design plan for?", buckets:["Plan for it","Not needed"], items:[
       {t:"A name 60 characters long", b:0, why:"Real names can be long."},
       {t:"The screen at 200% text size", b:0, why:"WCAG 1.4.4 asks for it, and many people use it."},
-      {t:"No internet connection", b:0, why:"An error state people will meet."},
+      {t:"No internet connection", b:0, why:"It is an error state people will meet."},
       {t:"A list with no items yet", b:0, why:"This is an empty state."},
       {t:"The color of the phone in a mockup picture", b:1, why:"The phone frame in a mockup is not part of the screen."}
     ]},
@@ -2081,7 +2081,7 @@ ICA.addUnit({
       {t:"Review with heuristics and test with a person", why:"Check the result with rules and with real behavior."}
     ]},
     {id:"d1u12-l11-x3", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 196"><text x="10" y="16" font-weight="bold">B</text><rect class="d-panel" x="30" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-rose" x="40" y="36" width="90" height="40" stroke-width="1.5"/><circle class="d-rose" cx="118" cy="80" r="14" stroke-width="1.5"/><rect class="d-softf" x="40" y="96" width="70" height="6"/><rect class="d-softf" x="40" y="108" width="80" height="5"/><rect class="d-gold" x="40" y="124" width="90" height="26" rx="13" stroke-width="2"/><rect class="d-inkf" x="40" y="160" width="90" height="16" rx="8"/><text x="180" y="16" font-weight="bold">A</text><rect class="d-panel" x="200" y="24" width="110" height="166" rx="14" stroke-width="2"/><rect class="d-soft" x="210" y="36" width="90" height="32" rx="4" stroke-width="1.5"/><rect class="d-softf" x="210" y="78" width="70" height="6"/><rect class="d-softf" x="210" y="90" width="80" height="5"/><rect class="d-lup" x="210" y="100" width="56" height="5" stroke-width="0"/><path class="d-soft" d="M210 118 H300 M210 132 H300 M210 146 H300" stroke-width="1"/><rect class="d-inkf" x="210" y="156" width="90" height="22" rx="11"/></svg>', alt:"Two redesigns of the booking screen. B has the big red photo and badge, a large bright yellow button, and a small dark button at the bottom. A has a calm, shorter photo, text, a small colored link, three thin rows, and one large dark button near the bottom.", q:"Which redesign makes Reserve the focal point?", options:[
-      {t:"A", ok:true, why:"One strong button; the photo and other choices are quieter."},
+      {t:"A", ok:true, why:"It has one strong button, and the photo and other choices are quieter."},
       {t:"B", why:"The photo, the badge and the big yellow button still beat the small dark button."}
     ]},
     {id:"d1u12-l11-x4", after:5, type:"mcq", q:"What is the best thing to do with the big “ORDER DELIVERY INSTEAD” button?", options:[
@@ -2091,7 +2091,7 @@ ICA.addUnit({
       {t:"Hide it behind a swipe", why:"Gestures are invisible; it would be hard to find."}
     ]},
     {id:"d1u12-l11-x5", after:5, type:"mcq", q:"The restaurant really does offer 20% off food before 6 p.m. How should the redesign show it?", options:[
-      {t:"As a short line that doesn’t compete", ok:true, why:"True information, at the right weight for this screen."},
+      {t:"As a short line that doesn’t compete", ok:true, why:"It is true information, at the right weight for this screen."},
       {t:"As a huge red circle on the photo", why:"That beats Reserve for attention."},
       {t:"With a countdown that restarts every visit", why:"That would be false urgency."},
       {t:"Not at all, because offers are always dark patterns", why:"A real offer, shown honestly, is useful information."}
@@ -2129,12 +2129,12 @@ ICA.addUnit({
    ]},
    {id:"d1u12-cp02", lesson:"d1u12-l2", level:2, fig:'<svg viewBox="0 0 340 110"><text x="10" y="18" font-weight="bold">A</text><rect class="d-panel" x="10" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="22" y="48" width="58" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="51" y="70" text-anchor="middle" font-weight="bold">OK</text><rect class="d-inkf" x="90" y="48" width="58" height="34" rx="17"/><text class="d-panel" stroke-width="0" x="119" y="70" text-anchor="middle" font-weight="bold">Cancel</text><text x="180" y="18" font-weight="bold">B</text><rect class="d-panel" x="180" y="26" width="150" height="78" rx="8" stroke-width="1.5"/><rect class="d-inkf" x="190" y="40" width="130" height="30" rx="15"/><text class="d-panel" stroke-width="0" x="255" y="60" text-anchor="middle" font-weight="bold">Delete photos</text><text x="255" y="92" text-anchor="middle" class="s">Keep photos</text></svg>', alt:"Two dialogs for deleting photos. A has two identical dark buttons, OK and Cancel. B has one dark button, Delete photos, and under it a quieter text button, Keep photos.", q:"Which dialog follows the advice on button labels and button hierarchy?", options:[
      {t:"B", ok:true, why:"Labels say what happens, and one button leads while the other is quieter."},
-     {t:"A", why:"Two equal buttons with labels that need the question to make sense."},
+     {t:"A", why:"It has two equal buttons, with labels that need the question to make sense."},
      {t:"Both are equally clear", why:"In A, OK and Cancel only make sense with the question."},
      {t:"Neither; dialogs should have no buttons", why:"People need buttons to answer the question."}
    ]},
    {id:"d1u12-cp03", lesson:"d1u12-l3", level:2, q:"A form shows “Invalid” in red at the top when Iman types her date of birth in the wrong format. What is the best fix?", options:[
-     {t:"A message next to the field showing the format", ok:true, why:"Next to the field, in words, with how to fix it."},
+     {t:"A message next to the field showing the format", ok:true, why:"It is next to the field, in words, and says how to fix it."},
      {t:"Make the red brighter and the word larger", why:"It still doesn’t say what is wrong or where."},
      {t:"Empty the form so she can start again", why:"Never throw away what people typed."},
      {t:"Remove the label so the field looks cleaner and more modern", why:"Labels must stay visible."}
@@ -2152,7 +2152,7 @@ ICA.addUnit({
      {t:"Phones don’t allow buttons at the bottom of the screen at all", why:"They do, inside the safe area."}
    ]},
    {id:"d1u12-cp06", lesson:"d1u12-l6", level:2, q:"Which set of changes fixes the most WCAG problems on a typical screen?", options:[
-     {t:"Contrast, names for icon buttons, and visible focus", ok:true, why:"Three common failures, from 1.4.3, 1.1.1 and 2.4.7."},
+     {t:"Contrast, names for icon buttons, and visible focus", ok:true, why:"These fix three common failures, from 1.4.3, 1.1.1 and 2.4.7."},
      {t:"A new logo, a new font and a new photo", why:"These don’t fix accessibility problems."},
      {t:"An overlay widget and nothing else", why:"Overlays don’t replace accessible design."},
      {t:"Thinner text so that more words fit on the screen at once", why:"Thin text is harder to read."}
@@ -2386,7 +2386,7 @@ ICA.addUnit({
       {key:"If people saw exactly what was happening, would they still choose this?"}
      ],
      builder:[
-      "Harry Brignull coined the term “dark patterns” in 2010. Common types include **confirmshaming**, **preselection**, **sneaking** extra items into a basket, **hard to cancel**, **false urgency**, **disguised ads**, **trick wording** and **visual interference**, where styling hides the option the business doesn’t want people to choose.",
+      "Harry Brignull coined the term “dark patterns” in 2010. Common types include **confirmshaming**, **preselection**, **sneaking** extra items into a cart, **hard to cancel**, **false urgency**, **disguised ads**, **trick wording** and **visual interference**, where styling hides the option the business doesn’t want people to choose.",
       "Emphasis is fair when it serves the person’s own goal, such as Reserve on a booking screen. Equal choices, such as Accept and Reject on a cookie notice, deserve equal weight. Information needed to decide, such as the price or the end date, must be visible.",
       "Honest alternatives: neutral “No thanks”; unchecked boxes with the benefit explained; extras added only if chosen; canceling where you signed up; real deadlines; one plain question."
      ],
@@ -2421,7 +2421,7 @@ ICA.addUnit({
     read:[{book:"mdn", where:"Core learning modules → Accessibility → “HTML: A good basis for accessibility”"}],
     checked:"2026-12"},
    {id:"app-screen-practice", title:"Practice: redesigning an app screen", aka:["screen redesign","before and after"], tags:["screens","practice"],
-    summary:"A step-by-step way to redesign a cluttered app screen: main task, keep/change/remove, hierarchy, tokens, honesty and access, then review and test.",
+    summary:"A step-by-step way to redesign a cluttered app screen: main task, what to keep, change and remove, hierarchy, tokens, honesty and access, then review and test.",
     levels:{
      starter:[
       "Start with one sentence: what do people come to this screen to do? Then go through every part: keep it, change it, or remove it. Make the main action the clear focal point.",
@@ -2538,7 +2538,7 @@ ICA.addUnit({
      {t:"Underline it twice and make it blink so people notice", why:"Blinking is distracting and doesn’t fix contrast."}
    ]},
    {id:"d1u12-q06", lesson:"d1u12-l1", level:1, q:"Which three qualities does ISO 9241-11 use to describe usability?", options:[
-     {t:"Effectiveness, efficiency, satisfaction", ok:true, why:"For specified users, goals and context."},
+     {t:"Effectiveness, efficiency, satisfaction", ok:true, why:"The standard measures them for specified users, goals and context."},
      {t:"Speed, color, size", why:"These are not the standard’s qualities."},
      {t:"Style, brand, trend", why:"These are about looks, not use."},
      {t:"Price, profit and the total number of downloads in the store", why:"These are business numbers, not usability."}
@@ -2590,7 +2590,7 @@ ICA.addUnit({
    {id:"d1u12-q14", lesson:"d1u12-l3", level:2, q:"A form asks “How did you hear about us?” with five choices, and only one answer allowed. Which control fits best?", options:[
      {t:"Five radio buttons", ok:true, why:"All five choices are visible, and only one can be chosen."},
      {t:"Five checkboxes", why:"Checkboxes allow several answers."},
-     {t:"A free text field", why:"Harder to answer and to count."},
+     {t:"A free text field", why:"It is harder to answer and to count."},
      {t:"A switch", why:"A switch is on or off, for one setting."}
    ]},
    {id:"d1u12-q15", lesson:"d1u12-l3", level:2, q:"After an error, a form clears every field. What does this break?", options:[
@@ -2661,8 +2661,8 @@ ICA.addUnit({
      {t:"A kind of font", why:"A heuristic is not related to type."},
      {t:"A test with a thousand users", why:"A heuristic review needs no users."}
    ]},
-   {id:"d1u12-q20", lesson:"d1u12-l4", level:2, q:"A shopping app calls the basket “Order staging area”. Which heuristic does this break?", options:[
-     {t:"Match between the system and the real world", ok:true, why:"People say basket or cart."},
+   {id:"d1u12-q20", lesson:"d1u12-l4", level:2, q:"A shopping app calls the cart “Order staging area”. Which heuristic does this break?", options:[
+     {t:"Match between the system and the real world", ok:true, why:"People say “cart” or “basket”."},
      {t:"Error prevention", why:"No error is being prevented or caused here."},
      {t:"Flexibility and efficiency of use", why:"It is about words, not shortcuts."},
      {t:"Help and documentation", why:"The problem is the label itself."}
@@ -2694,7 +2694,7 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"d1u12-q25", lesson:"d1u12-l5", level:1, q:"On a large phone held in one hand, which area is easiest to reach?", options:[
      {t:"The lower middle", ok:true, why:"A thumb moves in an arc from the bottom."},
-     {t:"The top corner on the far side", why:"The hardest place to reach."},
+     {t:"The top corner on the far side", why:"That is the hardest place to reach."},
      {t:"The status bar", why:"It belongs to the phone, and it is at the top."},
      {t:"All areas are equally easy", why:"Reach depends on the thumb’s arc."}
    ]},
@@ -2730,7 +2730,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u12-q31", lesson:"d1u12-l6", level:1, q:"What do the letters POUR stand for in WCAG?", options:[
-     {t:"Perceivable, operable, understandable, robust", ok:true, why:"The four principles of WCAG."},
+     {t:"Perceivable, operable, understandable, robust", ok:true, why:"These are the four principles of WCAG."},
      {t:"Public, open, usable, readable", why:"These are not WCAG’s principles."},
      {t:"Polite, orderly, useful, reliable", why:"These are not WCAG’s principles."},
      {t:"Pixels, outlines, units, ratios", why:"These are not WCAG’s principles."}
@@ -2877,7 +2877,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u12-q49", lesson:"d1u12-l9", level:1, q:"What is preselection?", options:[
-     {t:"A choice already made for the person", ok:true, why:"Such as a checked box for offers or insurance."},
+     {t:"A choice already made for the person", ok:true, why:"An example is a checked box for offers or insurance."},
      {t:"Choosing a typeface before designing", why:"That is not what preselection means here."},
      {t:"A fair default for a safety setting", why:"The term names a deceptive pattern."},
      {t:"A list of items in a menu", why:"That is not what preselection means here."}
@@ -2886,7 +2886,7 @@ ICA.addUnit({
      {t:"Visual interference", ok:true, why:"Styling hides the other choice."},
      {t:"Confirmshaming", why:"There is no guilt-trip wording."},
      {t:"Disguised ad", why:"Nothing is pretending to be page content."},
-     {t:"Sneaking, because extra items are added to a basket without asking", why:"No items are added."}
+     {t:"Sneaking, because extra items are added to a cart without asking", why:"No items are added."}
    ]},
    {id:"d1u12-q51", lesson:"d1u12-l9", level:2, q:"On a booking screen, Reserve is the primary button. Is that deceptive emphasis?", options:[
      {t:"No: it serves what people came to do", ok:true, why:"Fair emphasis follows the person’s goal."},
@@ -2901,14 +2901,14 @@ ICA.addUnit({
      {t:"Remove the newsletter completely", why:"An honest opt-in is better."}
    ]},
    {id:"d1u12-q53", lesson:"d1u12-l9", level:1, q:"What is confirmshaming?", options:[
-     {t:"Guilt on the “no” option", ok:true, why:"Such as “No thanks, I don’t like saving money.”"},
+     {t:"Guilt on the “no” option", ok:true, why:"An example is “No thanks, I don’t like saving money.”"},
      {t:"Confirming an email address", why:"That is normal verification."},
      {t:"Showing a check mark after booking", why:"That is good feedback."},
      {t:"Asking people to confirm before deleting their account", why:"That is reasonable error prevention."}
    ]},
    {id:"d1u12-q54", lesson:"d1u12-l9", level:2, q:"Which canceling flow is honest?", options:[
-     {t:"Cancel in the app, one confirm, an end date", ok:true, why:"About as easy as joining, with the facts people need."},
-     {t:"Cancel only by phone in office hours", why:"Hard to cancel."},
+     {t:"Cancel in the app, one confirm, an end date", ok:true, why:"It is about as easy as joining, and it gives the facts people need."},
+     {t:"Cancel only by phone in office hours", why:"This is the hard-to-cancel pattern."},
      {t:"Five screens of offers before the cancel button", why:"This is obstruction."},
      {t:"A big “Keep my membership” and a tiny gray “continue”", why:"This is visual interference."}
    ]},
@@ -2938,7 +2938,7 @@ ICA.addUnit({
      {t:"It can’t be styled", why:"It can be styled freely."}
    ]},
    {id:"d1u12-q59", lesson:"d1u12-l10", level:3, q:"The team changes color-primary to a light yellow. White button words now fail contrast. What should the system do?", options:[
-     {t:"Also change color-on-primary, e.g. to dark", ok:true, why:"Token pairs must be checked together."},
+     {t:"Also change color-on-primary, for example to dark", ok:true, why:"Token pairs must be checked together."},
      {t:"Nothing; tokens update automatically", why:"They update, but contrast isn’t checked automatically."},
      {t:"Make the words smaller", why:"Smaller text needs more contrast, not less."},
      {t:"Remove the words from every button and use colored shapes only", why:"Buttons need labels."}
@@ -2981,7 +2981,7 @@ ICA.addUnit({
      {t:"Because the first try is always the best", why:"The first try is not usually the best."}
    ]},
    {id:"d1u12-q66", lesson:"d1u12-l11", level:2, q:"The “20% OFF” badge is a real offer. What is the honest, well-designed way to show it?", options:[
-     {t:"A short line of text near the details", ok:true, why:"True information at the right weight for this screen."},
+     {t:"A short line of text near the details", ok:true, why:"It is true information, at the right weight for this screen."},
      {t:"A big red circle over the photo", why:"It competes with Reserve."},
      {t:"A flashing banner", why:"Flashing distracts and can harm some people."},
      {t:"A countdown that starts again on every visit", why:"That is false urgency."}

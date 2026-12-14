@@ -704,7 +704,7 @@ ICA.addUnit({
               "Next to each, write what it signals: contrast, example, result, adding, summing up, exception.",
               "Then list every ending that shows a view (〜と思う, 〜べきだ, 〜のではないだろうか) and every reported view (〜そうだ, 〜と言われている)."
             ],
-            write:"Connector → signal… Writer’s views… Reported views…"
+            write:"Connectors and what they signal… Writer’s views… Reported views…"
           },
           {
             t:"Write a 200-character opinion in the [尾括型]{びかつがた} shape",
@@ -828,8 +828,8 @@ ICA.addUnit({
               table:[
                 ["Word", "Meaning", "Example"],
                 ["〜に[限]{かぎ}り", "only, limited to", "[今日]{きょう}に[限]{かぎ}り[半額]{はんがく}"],
-                ["[要]{よう}[予約]{よやく} / [予約]{よやく}[不要]{ふよう}", "booking needed / no booking needed", "見学は[要]{よう}[予約]{よやく}"],
-                ["〜[可]{か} / 〜[不可]{ふか}", "allowed / not allowed", "写真[撮影]{さつえい}[不可]{ふか}"],
+                ["[要]{よう}[予約]{よやく} / [予約]{よやく}[不要]{ふよう}", "booking needed; no booking needed", "見学は[要]{よう}[予約]{よやく}"],
+                ["〜[可]{か} / 〜[不可]{ふか}", "allowed; not allowed", "写真[撮影]{さつえい}[不可]{ふか}"],
                 ["[雨天]{うてん}中止", "canceled if it rains", "[雨天]{うてん}中止の[場合]{ばあい}は…"],
                 ["[初回]{しょかい}", "the first session", "[初回]{しょかい}に[払]{はら}う"]
               ]
@@ -856,7 +856,7 @@ ICA.addUnit({
             },
             {
               list:[
-                "**When:** 20 July to 31 August, 9:00 to 17:00, but the last entry ([入場]{にゅうじょう}) is at 16:30.",
+                "**When:** July 20 to August 31, 9:00 to 17:00, but the last entry ([入場]{にゅうじょう}) is at 16:30.",
                 "**How much:** 400 yen for adults; 200 yen for junior high school students and younger (以下 includes the level named).",
                 "**The notes:** open on rainy days, ただし closed for a while in a thunderstorm; children in the third grade or younger come in with an adult; closed on Mondays in August."
               ]
@@ -1087,7 +1087,7 @@ ICA.addUnit({
               list:[
                 "**What changed:** the day and the times. Thursday 13:00–17:00 becomes Friday 10:00–15:00, lunch break included.",
                 "**What stayed the same:** the place, the meeting room on the third floor of the head office (会場は[変]{か}わらず).",
-                "**What you must do:** reply to this email by Monday 5 April, saying whether you can attend.",
+                "**What you must do:** reply to this email by Monday, April 5, saying whether you can attend.",
                 "**What else:** bring or buy your own lunch."
               ]
             }
@@ -1130,7 +1130,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "You are a new employee, and you **can’t** attend on 9 April because you have a hospital appointment. Write a short reply to Hiroyuki-san.",
+            "You are a new employee, and you **can’t** attend on April 9 because you have a hospital appointment. Write a short reply to Hiroyuki-san.",
             "Check yours. The subject starts with Re:. Begin with お[疲]{つか}れさまです and your name, and thank the sender for the message. Give a clear answer with an apology ([申]{もう}し[訳]{わけ}ありませんが) and a short reason. End with よろしくお[願]{ねが}いいたします.",
             "A model answer is at the start of the next part."
           ]
@@ -1203,7 +1203,7 @@ ICA.addUnit({
         {
           h:"Your turn 3",
           body:[
-            "Say each sentence in Japanese with the pattern in brackets.",
+            "Say each sentence in Japanese with the pattern in parentheses.",
             {
               ol:[
                 "I could eat it (but I’m not keen). (〜ないことはない, 食べられる)",
@@ -1238,14 +1238,14 @@ ICA.addUnit({
           id:"e3u12-l2-x5",
           after:4,
           type:"mcq",
-          q:"In Hiroyuki-san’s email, what must the new employees do by 5 April?",
+          q:"In Hiroyuki-san’s email, what must the new employees do by April 5?",
           options:[
             {
               t:"Reply to the email, saying whether they can attend",
               ok:true,
               why:"[参加]{さんか}できるかどうか、4月5日（月）までにこのメールにご[返信]{へんしん}いただけますでしょうか is the request, with its deadline."
             },
-            {t:"Come to the training", why:"The training is on 9 April. The 5 April deadline is for the reply."},
+            {t:"Come to the training", why:"The training is on April 9. The April 5 deadline is for the reply."},
             {t:"Book the meeting room", why:"The room stays the same (会場は[変]{か}わらず). Nobody is asked to book it."},
             {t:"Order lunch from Hiroyuki-san", why:"昼食は[各自]{かくじ}でご用意ください: each person arranges their own lunch."}
           ]
@@ -1257,7 +1257,7 @@ ICA.addUnit({
           q:"In the email, which details changed and which stayed the same?",
           buckets:["Changed", "Stayed the same"],
           items:[
-            {t:"The day of the training", b:0, why:"Thursday 8 April became Friday 9 April."},
+            {t:"The day of the training", b:0, why:"Thursday, April 8 became Friday, April 9."},
             {t:"The start time", b:0, why:"13:00 became 10:00."},
             {t:"The finishing time", b:0, why:"17:00 became 15:00."},
             {t:"The meeting room", b:1, why:"会場は[変]{か}わらず: the place has not changed."},
@@ -1379,7 +1379,7 @@ ICA.addUnit({
           {
             t:"Read a story and note what it leaves out",
             how:[
-              "Read one free graded reader at your level (for example from NPO多言語多読, Lesson 11), or a short story in a textbook.",
+              "Read one free graded reader at your level (for example from NPO多言語多読, described in Lesson 11), or a short story in a textbook.",
               "Write the gist in two English sentences.",
               "Write one thing the story makes you infer, and the clue: an action, a way of speaking, a grammar ending or the last line."
             ],
@@ -2236,7 +2236,7 @@ ICA.addUnit({
             {t:"A polite no", ok:true, why:"うーん shows hesitation, and それはちょっと…… left unfinished is a common soft refusal."},
             {t:"Yes, for a short time (ちょっと = a little)", why:"ちょっと does mean “a little”, but それはちょっと…… left unfinished is a set way of declining."},
             {
-              t:"She needs a moment to check her diary, then she will say yes",
+              t:"She needs a moment to check her calendar, then she will say yes",
               why:"Nothing promises a yes. A request to check would be something like [確認]{かくにん}してみます."
             },
             {t:"She is asking which Saturday you mean", why:"土曜日ですか repeats your words to buy time; she doesn’t ask a new question."}
@@ -2485,7 +2485,7 @@ ICA.addUnit({
           id:"e3u12-l4-x4",
           after:5,
           type:"spot",
-          q:"Aoi says: tap the casual contractions (the shortened forms of a longer grammar form).",
+          q:"Read what Aoi says, and tap the casual contractions (the shortened forms of longer grammar forms).",
           ask:"casual contractions",
           parts:[
             {t:"土曜は", flag:false, why:"土曜 is a normal short word for 土曜日, and は is a normal particle. Not a grammar contraction."},
@@ -3125,7 +3125,7 @@ ICA.addUnit({
             {
               t:"〜てしまう can show that an action is finished, or that the speaker regrets it.",
               flag:false,
-              why:"No mistake: Both uses are standard (Unit 6, Lesson 11)."
+              why:"No mistake: both uses are standard (Unit 6, Lesson 11)."
             },
             " ",
             {
@@ -3139,7 +3139,7 @@ ICA.addUnit({
             {
               t:"です・ます is a safe choice with someone you have just met.",
               flag:false,
-              why:"No mistake: Polite speech is the safe default with people you don’t know well (Unit 5, Lesson 3)."
+              why:"No mistake: polite speech is the safe default with people you don’t know well (Unit 5, Lesson 3)."
             },
             " ",
             {
@@ -3620,7 +3620,7 @@ ICA.addUnit({
               lead:"The [[jlpt-n3|N3]] is the middle level of the JLPT: “the ability to understand Japanese used in everyday situations to a certain degree”, in the official words. The table shows the sections and times of the December 2026 test, as published by the JLPT and by JEES, the body that runs the test in Japan. Times can change, so check them before you apply."
             },
             {
-              warn:"In late November 2026, the Japan Foundation took the official JLPT website, jlpt.jp, offline after it found signs of unauthorized access, and said the site would stay closed until its security was confirmed. It said the 6 December 2026 test would go ahead as planned. If jlpt.jp doesn’t open when you try it, try again later. For the test in Japan, the JEES JLPT site (info.jees-jlpt.jp) has dates and test-day times."
+              warn:"In late November 2026, the Japan Foundation took the official JLPT website, jlpt.jp, offline after it found signs of unauthorized access, and said the site would stay closed until its security was confirmed. It said the December 6, 2026, test would go ahead as planned. The site was still closed in mid-December 2026. If jlpt.jp doesn’t open when you try it, try again later. For the test in Japan, the JEES JLPT site (info.jees-jlpt.jp) has dates and test-day times."
             },
             {
               table:[
@@ -4184,7 +4184,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "At N3 you read longer texts with a view in them: essays, explanations, brochures, work emails and short stories. Many questions now ask what the writer thinks.",
-          "Japanese puts the verb, the negative and the writer’s attitude at the end of a sentence, so the end is where meaning lives. With a long sentence, find the topic (〜は) and the main verb first, then add the details.",
+          "Japanese puts the verb, the negative and the writer’s attitude at the end of a sentence, so the end is where the meaning is. With a long sentence, find the topic (〜は) and the main verb first, then add the details.",
           "Many essays put their main point at the end. So read the last paragraph carefully, and look for the turn after しかし. The part before しかし is often something the writer accepts and puts aside.",
           "For brochures and notices, read the question first and check one condition at a time. For stories, notice actions and the last line: they tell you what the words don’t.",
           {key:"Question first, point at the end, the turn after しかし, and always find the line that proves your answer."}
@@ -4244,7 +4244,7 @@ ICA.addUnit({
             ]
           },
           "**Predict.** Before a conversation, read the question and any printed options, and decide what you are listening for: a time, an action, a reason, an opinion. Then you know which words matter and which you can let go past.",
-          "**Notes:** numbers and names at once; arrows for changes (→), crosses for what was ruled out (✗), check marks for the final decision (✓). Stop writing when you hear でも or [実]{じつ}は.",
+          "**Notes.** Write numbers and names at once. Use arrows for changes (→), crosses for what was ruled out (✗) and check marks for the final decision (✓). Stop writing when you hear でも or [実]{じつ}は.",
           "**Real speech** is full of fillers (えーと, あのう, まあ, なんか), aizuchi (はい, うん, へえ: “I’m following”, not “I agree”), casual contractions (〜てる, 〜ちゃう, 〜とく, 〜って, わかんない) and unfinished sentences (それはちょっと……: a soft no).",
           "**Practice:** use recordings with scripts, such as the free IRODORI audio. Listen for the gist, then for details, then check with the script; then shadow a short part."
         ],
@@ -4281,7 +4281,7 @@ ICA.addUnit({
           {key:"Headline, first sentence, then details: and notice where each fact comes from."}
         ],
         builder:[
-          "**The confirmation screen.** Since NHK’s online services became NHK ONE on 1 October 2025, the site shows a notice. You check a box to confirm you have read it and choose a use (household, business or school) and a region; NHK says this guidance keeps appearing until its contract check is completed. The notice says that NHK ONE is open to everyone, that households with a reception contract pay nothing extra, and that under Japan’s Broadcast Act a household without one that uses the service needs a contract.",
+          "**The confirmation screen.** Since NHK’s online services became NHK ONE on October 1, 2025, the site shows a notice. You check a box to confirm you have read it and choose a use (household, business or school) and a region; NHK says this guidance keeps appearing until its contract check is completed. The notice says that NHK ONE is open to everyone, that households with a reception contract pay nothing extra, and that under Japan’s Broadcast Act a household without one that uses the service needs a contract.",
           {
             table:[
               ["In news", "Meaning"],
@@ -4289,7 +4289,7 @@ ICA.addUnit({
               ["〜ということです / 〜そうです", "It is reported that… (hearsay)"],
               ["〜と話していました / 〜と話しています", "…said (a comment)"],
               ["〜ため", "Because of… (a written reason)"],
-              ["〜[予定]{よてい}です / 〜[方針]{ほうしん}です", "…is planned / …is the policy"]
+              ["〜[予定]{よてい}です / 〜[方針]{ほうしん}です", "…is planned; …is the policy"]
             ]
           },
           "**How to use it:** read an article once for the gist, then again more slowly (without furigana, if the site lets you hide them); if the article has audio, listen and read along; note three new words. One article a day is plenty."
@@ -4353,9 +4353,9 @@ ICA.addUnit({
           "**What each section needs.** Vocabulary: kanji readings, the right kanji for a word, and words in context, which daily Kanji Lab review builds. Grammar・Reading: the N3 grammar of Units 9 and 10 and reading at speed, since four reading item types share the 70 minutes with the grammar. Listening: catching plans, reasons and the speaker’s idea in natural speech with fillers and casual forms (Lessons 5–8 of Unit 12)."
         ],
         pro:[
-          "**Missing a section** is a fail, and the Score Report then shows asterisks instead of scores for every section, even the ones you sat. Everyone who sits the test gets a Score Report; those who pass also get a Certificate of Proficiency.",
+          "**Missing a section** is a fail, and the Score Report then shows asterisks instead of scores for every section, even the ones you took. Everyone who takes the test gets a Score Report; those who pass also get a Certificate of Proficiency.",
           "**CEFR reference.** From the December 2025 test, score reports of people who pass show a CEFR level as reference information. For N3, a total of 95–103 is shown as A2 and 104 or above as B1; people who do not pass see an asterisk. The level covers only reading and listening (CEFR reception and linguistic competence), not speaking, writing or interaction.",
-          "**Times can change.** The section times on jlpt.jp may change, and the Listening time can vary slightly with the recordings. Times have changed before at other levels (N4 and N5 from December 2020), so check them before you plan. The times above match the JEES test-day schedule for 6 December 2026. In late November 2026 the official site, jlpt.jp, was taken offline for a while after signs of unauthorized access; in Japan, the JEES JLPT site has test information whenever jlpt.jp is closed.",
+          "**Times can change.** The section times on jlpt.jp may change, and the Listening time can vary slightly with the recordings. Times have changed before at other levels (N4 and N5 from December 2020), so check them before you plan. The times above match the JEES test-day schedule for December 6, 2026. In late November 2026 the official site, jlpt.jp, was taken offline after signs of unauthorized access, and it was still closed in mid-December 2026; in Japan, the JEES JLPT site has test information whenever jlpt.jp is closed.",
           "**Practice.** “Let’s Try Sample Questions!” on jlpt.jp gives one free sample for each item type; the official practice workbooks give full tests. The JLPT publishes no official vocabulary, kanji or grammar lists, so all N3 lists are estimates ({{jlpt-overview}})."
         ]
       },
@@ -4553,8 +4553,8 @@ ICA.addUnit({
             label:"A request that keeps you working"
           },
           "Tell it your level and what to avoid, as with any [[ai-prompt|prompt]] ({{prompting-well}}). “N3 level” is only the tool’s guess, because the JLPT has published no official word or kanji lists since its 2010 revision.",
-          "**Signs of a confident error:** “always” and “never” rules; a reading you can’t find in a dictionary; an explanation that contradicts your textbook; keigo on the wrong person. Asking “Are you sure?” is not a check.",
-          "**Signs of translated-sounding Japanese:** 私は or 私の in every sentence, あなた for someone you know, [彼]{かれ} and [彼女]{かのじょ} for people you would call by name."
+          "**Signs of a confident error** include “always” and “never” rules, a reading you can’t find in a dictionary, an explanation that contradicts your textbook, and keigo on the wrong person. Asking “Are you sure?” is not a check.",
+          "**Signs of translated-sounding Japanese** include 私は or 私の in every sentence, あなた for someone you know, and [彼]{かれ} and [彼女]{かのじょ} for people you would call by name."
         ],
         pro:[
           "**Over-reliance.** In a field experiment with nearly 1,000 high school math students in Turkey, Bastani and colleagues (*PNAS*, 2025) found that a GPT-4 chatbot raised scores during practice, but students who had used the plain version scored about 17% lower than a control group once it was taken away. A version designed to give hints rather than answers largely removed that harm. The study was about math, not language learning, but it shows why the order “try, hint, fix” matters.",
@@ -5060,7 +5060,7 @@ ICA.addUnit({
         },
         {t:"That the customer agrees to buy the plan", why:"Aizuchi don’t mean “yes, I’ll buy it”. Wait for the customer’s actual answer."},
         {t:"That the customer is angry", why:"はい as aizuchi is neutral and polite."},
-        {t:"That the customer wants the assistant to stop", why:"That would need words like もう[結構]{けっこう}です."}
+        {t:"That the customer wants the salesclerk to stop", why:"That would need words like もう[結構]{けっこう}です."}
       ]
     },
     {

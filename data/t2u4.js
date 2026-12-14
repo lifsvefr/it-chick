@@ -5,7 +5,7 @@ ICA.addUnit({
   goals:[
     "Explain what JavaScript does on a web page, write a script with `console.log`, and read an error message without panic",
     "Store text, numbers and true-or-false values in well-named `const` and `let` variables, and predict surprises such as `0.1 + 0.2` and `\"5\" + 1`",
-    "Make decisions with `===`, `if`/`else` and `&&`, `||`, `!`, and repeat work over arrays with `for...of`, `for` and `while` loops without getting stuck",
+    "Make decisions with `===`, `if` and `else`, and the operators `&&`, `||` and `!`, and repeat work over arrays with `for...of`, `for` and `while` loops without getting stuck",
     "Write functions that take parameters and return values, and organize data as objects and arrays of objects",
     "Find elements, change text safely with `textContent`, switch classes, respond to clicks and read inputs, then debug with `console.log`"
   ],
@@ -44,7 +44,7 @@ ICA.addUnit({
       {code:'console.log("Hello from JavaScript");', lang:"js", label:"One line of JavaScript"},
       {ol:[
         "`console.log` is the name of a command that is built into every browser. It is all lower case.",
-        "The round brackets `( )` hold what to show.",
+        "The parentheses `( )` hold what to show.",
         "The double quotes `\" \"` mark a piece of text. A piece of text in quotes is called a **[[string]]**. The quotes are not shown; only the text between them is.",
         "The semicolon `;` ends the instruction, like a period ends a sentence."
       ]},
@@ -162,7 +162,7 @@ ICA.addUnit({
       {t:"// Greet the visitor", flag:true, why:"A line comment: everything from `//` to the end of the line is skipped."}, "\n", {t:"console.log(\"Hi there\");", flag:false, why:"A normal statement. It runs and logs Hi there."}, "\n", {t:"/* console.log(\"Old greeting\"); */", flag:true, why:"This statement is inside `/* … */`, so it’s commented out and never runs. A handy way to switch a line off."}, "\n", {t:"console.log(\"Visit https://example.com\");", flag:false, why:"The `//` is inside quotes, so it’s just part of the text. This line runs and logs the whole address."}, "\n", {t:"console.log(2 + 3);", flag:false, why:"A normal statement: it runs and logs 5."}, " ", {t:"// shows 5", flag:true, why:"A comment can follow code on the same line. Everything from `//` onwards is skipped; the statement before it still runs."}
     ]}
    ],
-   apply:{intro:"Write a short script of your own and check every line of its output. It works in the Web Lab on a phone.", tasks:[
+   apply:{intro:"Write a short script of your own and check every line of its output.", tasks:[
      {t:"A script about your day", how:[
        "Open the **Blank page** and go to the **JavaScript** tab. Delete what’s there.",
        "On the first line, write a comment that says what the script is for.",
@@ -224,7 +224,7 @@ ICA.addUnit({
       "A **[[syntax-error|syntax error]]** is different. It means the code breaks the grammar of the language, for example with a missing bracket. The engine reads the whole script before it runs any of it. So with a syntax error, **nothing in the script runs**, not even the lines before the mistake.",
       {h:"Your turn 2"},
       {ol:[
-        "In the JavaScript tab, change line 2 to `console.log(\"Middle\";`: the text Middle in quotes, but with **no closing bracket** `)`.",
+        "In the JavaScript tab, change line 2 to `console.log(\"Middle\";`: the text Middle in quotes, but with **no closing parenthesis** `)`.",
         "The Console now shows only a ⚠ message. Tap **Check my code**. You should see the error below, and **no Console output at all**. Even line 1 didn’t run.",
         "Add the missing `)` before the semicolon. The error is gone, and the Console shows `Start`, `Middle` and `End`."
       ]},
@@ -334,7 +334,7 @@ ICA.addUnit({
      {t:"The same three mistakes in a script file (needs a computer)", how:{
        win:["Use the `js-practice` folder from Your turn 4 (Windows 10 or 11).","Make the same three mistakes in `script.js`, one at a time. Save and press [[kbd:F5]] after each change, with the Console open ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]).","Compare the Console’s message with the Lab’s. Look for the file name and line number, such as `script.js:2`."],
        mac:["Make a `js-practice` folder with `index.html` and `script.js` as in Your turn 4, using a code editor such as VS Code. (TextEdit works only after **Format → Make Plain Text**.)","Make the three mistakes one at a time. Save, reload the page and read the Console ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome or Edge)."],
-       chromeos:["ChromeOS has no built-in editor for this. If Linux is turned on (Settings → About ChromeOS → Developers), you can install a code editor there and follow the Windows steps. Otherwise, do the phone task in the Web Lab."],
+       chromeos:["ChromeOS has no built-in editor for this. If Linux is turned on (Settings → About ChromeOS → Developers), you can install a code editor there and follow the Windows steps. Otherwise, do the first task in the Web Lab."],
        phone:["This task needs a computer. On a phone, the first task covers the same skills."]
      }, write:"Which message was clearer, the Lab’s or the Console’s?"}
    ], proof:"Notes on three errors you caused: each one’s type, its line, and which lines ran before it."},
@@ -374,7 +374,7 @@ ICA.addUnit({
       {ex:"number\nstring\nboolean\nstring", label:"Expected Console output", mono:true}
     ]},
     {h:"Variables: names for values", body:[
-      "A **[[js-variable|variable]]** is a name you give to a value, so you can use it later. Picture a **name tag on a string**: the tag is the name, and the string ties it to a value. (Eloquent JavaScript calls variables “bindings”. It’s the same idea.)",
+      "A **[[js-variable|variable]]** is a name you give to a value, so you can use it later. Picture a **name tag on a cord**: the tag is the name, and the cord ties it to a value. (Eloquent JavaScript calls variables “bindings”. It’s the same idea.)",
       "Creating a variable is called **declaring** it. Modern JavaScript declares variables with two words, called **keywords**: `const` and `let`.",
       {code:'const siteName = "Garden club";\nlet visitors = 3;\n\nvisitors = visitors + 1;\nconsole.log(visitors);\nconsole.log(siteName);', lang:"js", label:"const and let"},
       {ex:"4\nGarden club", label:"Console output", mono:true},
@@ -458,11 +458,11 @@ ICA.addUnit({
       {v:5, tol:0, why:"That stops after the second line. The third line runs too, doubling 5 to 10."},
       {v:6, tol:0, why:"That doubles the starting value and forgets the + 2 line. Each line uses the value left by the line before."}
     ]},
-    {id:"t2u4-l2-x3", type:"mcq", after:2, q:"Fatima’s page will keep a **running total** of a basket that changes as items are added, and a **shop name** that never changes. Which declarations fit best?", options:[
-      {t:"`let basketTotal = 0;` and `const shopName = \"Fatima’s Fabrics\";`", ok:true, why:"Right. The total is reassigned every time an item is added, so it needs `let`. The name is never reassigned, so `const` protects it and tells readers it won’t change."},
-      {t:"`const basketTotal = 0;` and `const shopName = \"Fatima’s Fabrics\";`", why:"The first `basketTotal = basketTotal + 5` would throw `TypeError: Assignment to constant variable.` A value you reassign needs `let`."},
-      {t:"`var basketTotal = 0;` and `var shopName = \"Fatima’s Fabrics\";`", why:"`var` still runs, but it’s the older, error-prone keyword. Modern code uses `let` and `const`, which catch mistakes `var` hides."},
-      {t:"`let basketTotal = 0;` and `let shopName = \"Fatima’s Fabrics\";`", why:"It works, but `const` is the better choice for a value that never changes: it prevents accidental reassignment and documents your intent."}
+    {id:"t2u4-l2-x3", type:"mcq", after:2, q:"Fatima’s page will keep a **running total** of a basket that changes as items are added, and a **store name** that never changes. Which declarations fit best?", options:[
+      {t:"`let basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", ok:true, why:"Right. The total is reassigned every time an item is added, so it needs `let`. The name is never reassigned, so `const` protects it and tells readers it won’t change."},
+      {t:"`const basketTotal = 0;` and `const storeName = \"Fatima’s Fabrics\";`", why:"The first `basketTotal = basketTotal + 5` would throw `TypeError: Assignment to constant variable.` A value you reassign needs `let`."},
+      {t:"`var basketTotal = 0;` and `var storeName = \"Fatima’s Fabrics\";`", why:"`var` still runs, but it’s the older, error-prone keyword. Modern code uses `let` and `const`, which catch mistakes `var` hides."},
+      {t:"`let basketTotal = 0;` and `let storeName = \"Fatima’s Fabrics\";`", why:"It works, but `const` is the better choice for a value that never changes: it prevents accidental reassignment and documents your intent."}
     ]},
     {id:"t2u4-l2-x7", type:"mcq", after:3, q:"Dmitri writes `let nextMeeting;` and then `console.log(nextMeeting);`. What appears?", options:[
       {t:"`undefined`", ok:true, why:"Right. A `let` created without a value holds `undefined` until something is assigned."},
@@ -484,7 +484,7 @@ ICA.addUnit({
       "let ", {t:"2ndPlace", flag:true, why:"Names can’t start with a digit. `secondPlace` or `place2` would work."}, " = \"Ana\";\nlet ", {t:"firstName", flag:false, why:"Valid, and in the recommended lower camel case."}, " = \"Lucía\";\nlet ", {t:"first-name", flag:true, why:"A hyphen is the minus sign, so this reads as `first` minus `name`. Use `firstName`."}, " = \"Lucía\";\nlet ", {t:"total_cost", flag:false, why:"Underscores are allowed. Camel case (`totalCost`) is the usual JavaScript style, but this is valid."}, " = 12;\nlet ", {t:"let", flag:true, why:"`let` is a keyword in this position, so it can’t be used as a variable name."}, " = 5;\nlet ", {t:"$price", flag:false, why:"`$` is allowed anywhere in a name, so this is valid (if unusual)."}, " = 4;"
     ]}
    ],
-   apply:{intro:"Write two short programs with variables, and check every line of output. Both work in the Web Lab on a phone; on a computer you can use `script.js` from Lesson 2 instead.", tasks:[
+   apply:{intro:"Write two short programs with variables, and check every line of output. Use the Web Lab, or `script.js` from Lesson 2 on a computer.", tasks:[
      {t:"A small profile", how:[
        "On the Blank page, in the **JavaScript** tab, delete the old lines. Declare `const myTown` with the name of any town you like, in quotes.",
        "Declare `let visits = 0;`.",
@@ -549,8 +549,8 @@ ICA.addUnit({
     {h:"Properties and methods of text", body:[
       "Strings come with ready-made tools. You reach them with a **dot** after the string or its name.",
       {list:[
-        "A **[[js-property|property]]** is a value that belongs to something. `length` is a property of every string: how many characters it has. You read it without brackets: `word.length`.",
-        "A **[[js-method|method]]** is an action that belongs to something. You call it with a dot and round brackets: `word.toUpperCase()`. The brackets are needed even when they are empty."
+        "A **[[js-property|property]]** is a value that belongs to something. `length` is a property of every string: how many characters it has. You read it without parentheses: `word.length`.",
+        "A **[[js-method|method]]** is an action that belongs to something. You call it with a dot and parentheses: `word.toUpperCase()`. The parentheses are needed even when they are empty."
       ]},
       {code:'const word = "  Garden ";\nconsole.log(word.length);\nconsole.log(`|${word.trim()}|`);\nconsole.log(word.toUpperCase());\nconsole.log("Garden".toLowerCase());\nconsole.log("garden".includes("den"));', lang:"js", label:"A few string tools"},
       {ex:"9\n|Garden|\n  GARDEN \ngarden\ntrue", label:"Console output", mono:true},
@@ -594,7 +594,7 @@ ICA.addUnit({
         "**“`+` adds a space between words.”** It joins exactly what it is given. Put the spaces inside the quotes.",
         "**“Quotes and backticks are the same.”** Only backticks fill in `${…}`.",
         "**“`trim()` changes the original string.”** It gives back a new string. Store it if you want to keep it.",
-        "**“`length` needs brackets.”** `length` is a property, so no brackets. Methods such as `trim()` need them.",
+        "**“`length` needs parentheses.”** `length` is a property, so no parentheses. Methods such as `trim()` need them.",
         "**“`includes` ignores capitals.”** It is case-sensitive. Make both sides lower case first if capitals shouldn’t matter."
       ]}
     ]}
@@ -659,7 +659,7 @@ ICA.addUnit({
         ["`%`","Remainder after dividing","`7 % 2` → 1"],
         ["`**`","Power","`2 ** 3` → 8 (2 × 2 × 2)"]
       ]},
-      "As in math, `*`, `/` and `%` happen before `+` and `-`, and round brackets go first:",
+      "As in math, `*`, `/` and `%` happen before `+` and `-`, and parentheses go first:",
       {code:'console.log(2 + 3 * 4);\nconsole.log((2 + 3) * 4);\nconsole.log(135 % 60);\nconsole.log(2 ** 3);', lang:"js", label:"Order of operations"},
       {ex:"14\n20\n15\n8", label:"Console output", mono:true},
       "The remainder operator `%` is more useful than it looks. `135 % 60` is 15: 135 minutes is 2 hours and **15** minutes left over. And any number `% 2` is 0 when the number is even, and 1 when it is odd.",
@@ -671,14 +671,14 @@ ICA.addUnit({
       {table:[
         ["Line","Output","Why"],
         ["`10 - 2 * 3`","`4`","Multiply first: 2 × 3 = 6, then 10 − 6"],
-        ["`(10 - 2) * 3`","`24`","Brackets first: 8, then 8 × 3"],
+        ["`(10 - 2) * 3`","`24`","Parentheses first: 8, then 8 × 3"],
         ["`17 % 5`","`2`","17 ÷ 5 is 3, with 2 left over"],
         ["`9 / 2`","`4.5`","Division gives a decimal when it needs one"]
       ]}
     ]},
     {h:"Decimals are approximate", body:[
       "`0.1 + 0.2` gives `0.30000000000000004`, as the **Guess first** question showed. The tiny error comes from storing decimals in binary. It is not a JavaScript bug: Python and most other languages give the same answer.",
-      "For display, round the result with the method `toFixed(…)`. The number in the brackets is how many decimal places you want:",
+      "For display, round the result with the method `toFixed(…)`. The number in the parentheses is how many decimal places you want:",
       {code:'const total = 0.1 + 0.2;\nconsole.log(total);\nconsole.log(total.toFixed(2));\nconsole.log(typeof total.toFixed(2));\nconsole.log((19.99 * 3).toFixed(2));', lang:"js", label:"Rounding for display"},
       {ex:"0.30000000000000004\n0.30\nstring\n59.97", label:"Console output", mono:true},
       "Notice line 3: `toFixed` gives back a **string**, `\"0.30\"`. That is fine for showing to people. Do your math with the numbers, and use `toFixed` only at the end, for display. For money, many programs count in whole cents (or yen, or pence) and divide only for display.",
@@ -737,7 +737,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l8-x1", type:"number", q:"What does `console.log(20 - 4 * 3);` show?", after:0, answer:8, tol:0, unit:"", why:"Multiplication comes first: 4 × 3 = 12. Then 20 − 12 = **8**.", wrongs:[
-      {v:48, tol:0, why:"That works from left to right: (20 − 4) × 3. But `*` happens before `-`, unless there are brackets."},
+      {v:48, tol:0, why:"That works from left to right: (20 − 4) × 3. But `*` happens before `-`, unless there are parentheses."},
       {v:12, tol:0, why:"12 is only the 4 × 3 part. Then it is taken away from 20."}
     ]},
     {id:"t2u4-l8-x2", type:"number", q:"A film is 135 minutes long. What does `135 % 60` give: the minutes left over after the whole hours?", after:0, answer:15, tol:0, unit:"minutes", why:"60 goes into 135 twice (120), with **15** left over. So the film is 2 hours and 15 minutes.", wrongs:[
@@ -759,7 +759,7 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l2-x8", type:"explain", after:3, q:"Kenji’s page adds the numbers typed into two boxes. He types 3 and 2 and the page shows 32. Explain why, and how to fix it.", hint:"What type is a value typed into a form box? What does `+` do with that type?", model:"Whatever someone types into a form box reaches JavaScript as a string, even if it is digits, so the values are `\"3\"` and `\"2\"`. The `+` operator prefers joining strings, so it glues them together as text: `\"32\"`. This quiet conversion is called type coercion; other operators such as `*` and `-` convert to numbers instead, which is why the bug is easy to miss. The fix is to convert each value on purpose with `Number(…)` before adding, then check the result isn’t `NaN` (and that the box wasn’t empty).", points:["Says values from form boxes are strings", "Says `+` joins strings instead of adding", "Fixes it by converting with `Number(…)` before adding", "Mentions checking for NaN or empty boxes"]}
    ],
-   apply:{intro:"Use numbers for a real job, and catch the surprises. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
+   apply:{intro:"Use numbers for a real job, and catch the surprises. Use the Web Lab, or `script.js` on a computer.", tasks:[
      {t:"Split a restaurant bill", how:[
        "On the Blank page, in the **JavaScript** tab, declare `const bill = 84.5;`, `const tipPercent = 10;` and `const people = 3;`.",
        "Declare `const total`, the bill plus the tip: `bill + bill * tipPercent / 100`. Log it. Expected: `92.95`.",
@@ -810,7 +810,7 @@ ICA.addUnit({
       {code:'const temp = 31;\nif (temp > 30) {\n  console.log("Hot today.");\n  console.log("Drink some water.");\n}\nconsole.log("Have a nice day.");', lang:"js", label:"An if with two lines inside"},
       {ex:"Hot today.\nDrink some water.\nHave a nice day.", label:"Console output", mono:true},
       {list:[
-        "The condition goes in round brackets `( )` after the word `if`.",
+        "The condition goes in parentheses `( )` after the word `if`.",
         "The code to run goes in curly braces `{ }`. Lines inside a pair of braces are called a **block**.",
         "The last line is after the closing `}`, so it is not part of the `if`. It runs every time.",
         "With `temp = 20`, the condition is false. JavaScript skips the block, and only `Have a nice day.` appears."
@@ -820,7 +820,7 @@ ICA.addUnit({
       {ex:"Not too hot.", label:"Console output", mono:true},
       {tip:"**Spaces at the start of a line.** The two spaces before the lines inside a block don’t change what JavaScript does. They only show which lines belong to the block. The Web Lab doesn’t add them for you: tap the **⇥** key once to type two spaces. You may also leave them out; the code still works."},
       {h:"Your turn 2"},
-      "Type the `if`/`else` program above in the **JavaScript** tab, in place of the old lines, from top to bottom:",
+      "Type the `if … else` program above in the **JavaScript** tab, in place of the old lines, from top to bottom:",
       {ol:[
         "Type `const temp = 18;` and start a new line.",
         "Type `if (temp > 30) {` and start a new line.",
@@ -919,7 +919,7 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l3-x8", type:"explain", after:4, q:"A quiz checks `if (answer == 0)`, where `answer` is read from a text box. Someone leaves the box empty and is marked as answering 0. Explain why, and how `===` helps.", hint:"What does an empty box give you? What does `==` do before it compares?", model:"A text box’s value is a string, and an empty box gives the empty string `\"\"`. Loose equality, `==`, converts values before comparing, using rules few people remember, and `\"\" == 0` is true, so the empty answer counts as 0. Strict equality, `===`, asks whether the type and the value are both the same, without converting: `\"\" === 0` is false. So use `===`, convert on purpose with `Number(…)` when you need a number, and check for an empty box first, since `Number(\"\")` is also 0.", points:["Says the empty box gives the empty string", "Says `==` converts before comparing, so `\"\" == 0` is true", "Says `===` compares type and value without converting", "Suggests converting on purpose and checking for an empty box"]}
    ],
-   apply:{intro:"Write two decision programs and test them at their edges. Both work in the Web Lab on a phone.", tasks:[
+   apply:{intro:"Write two decision programs and test them at their edges.", tasks:[
      {t:"Your own price rules", how:[
        "Invent a pricing rule with three cases, for example a bus fare or a workshop: children, adults and a discount group.",
        "On the Blank page, in the **JavaScript** tab, write `const age = …;` and an `if … else if … else` chain that sets `let price`. Log the price with a template literal.",
@@ -988,7 +988,7 @@ ICA.addUnit({
       "Type the basket program in the **JavaScript** tab, from top to bottom, and type the closing `}` last. (Why this order matters is explained at the end of the lesson.) Use your own four prices. Before you type the last line, trace it on paper with a table like the one above. Your last `total` should match the Console."
     ]},
     {h:"The classic for loop", body:[
-      "Sometimes you need the position number too, for example to number the steps of a recipe. The **classic `for` loop** has three parts in its brackets, separated by semicolons:",
+      "Sometimes you need the position number too, for example to number the steps of a recipe. The **classic `for` loop** has three parts in its parentheses, separated by semicolons:",
       {code:'const steps = ["Wash", "Chop", "Fry"];\n\nfor (let i = 0; i < steps.length; i++) {\n  console.log(`${i + 1}. ${steps[i]}`);\n}', lang:"js", label:"Numbered steps"},
       {ex:"1. Wash\n2. Chop\n3. Fry", label:"Console output", mono:true},
       {ol:[
@@ -1001,7 +1001,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Type the numbered steps in the **JavaScript** tab, from top to bottom, with your own four recipe steps. The Console should show four numbered lines. Then make the off-by-one mistake on purpose:",
       {ol:[
-        "Change `<` to `<=` in the loop’s brackets. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”.)",
+        "Change `<` to `<=` in the loop’s parentheses. There is now a fifth line: `5. undefined`. The loop ran with `i` equal to 4, and `steps[4]` doesn’t exist. (Inside a template literal, `undefined` becomes the word “undefined”.)",
         "Change `<=` back to `<`."
       ]}
     ]},
@@ -1089,7 +1089,7 @@ ICA.addUnit({
       {t:"let count = 0;", flag:false, why:"Starting a counter at 0 is fine."}, "\n", {t:"while (count < 5) {", flag:false, why:"A sensible condition, as long as something inside makes count grow."}, "\n  ", {t:"console.log(count);", flag:false, why:"Logging doesn’t change anything, so it isn’t the cause."}, "\n  ", {t:"count + 1;", flag:true, why:"This works out count + 1 and throws the answer away: nothing is assigned. `count` stays 0 forever. It should be `count = count + 1;` (or `count++;`)."}, "\n}"
     ]}
    ],
-   apply:{intro:"Write loops of your own and check them against a trace. Both tasks work in the Web Lab on a phone. Type every loop from top to bottom, closing `}` last.", tasks:[
+   apply:{intro:"Write loops of your own and check them against a trace. Type every loop from top to bottom, closing `}` last.", tasks:[
      {t:"Your shopping total", how:[
        "On the Blank page, in the **JavaScript** tab, make an array of five prices from a real shopping trip or receipt.",
        "Add them up with `for...of` and a running total. Log the total with `toFixed(2)`.",
@@ -1124,10 +1124,10 @@ ICA.addUnit({
       {ex:"Hello, Amara!\nHello, Kenji!", label:"Console output", mono:true},
       {list:[
         "The keyword `function` **declares** a function: it creates it and gives it a name, here `greet`.",
-        "`person` in round brackets is a **[[parameter]]**: a name for the value the function will receive.",
+        "`person` in parentheses is a **[[parameter]]**: a name for the value the function will receive.",
         "The **body** is the code in curly braces. It can use `person` like any variable.",
-        "Declaring a function shows nothing. It runs only when it is **called**: its name followed by round brackets, such as `greet(\"Amara\")`. Calling it twice runs the body twice.",
-        "The name alone, `greet` without brackets, is the function itself, used as a value. Nothing runs. Lesson 11 uses this to hand a function to a button."
+        "Declaring a function shows nothing. It runs only when it is **called**: its name followed by parentheses, such as `greet(\"Amara\")`. Calling it twice runs the body twice.",
+        "The name alone, `greet` without parentheses, is the function itself, used as a value. Nothing runs. Lesson 11 uses this to hand a function to a button."
       ]},
       "Functions also give an idea a **name**. A line like `splitBill(60, 4)` says what it does. The details are in one place, so a fix there fixes every use.",
       {h:"Your turn 1"},
@@ -1147,7 +1147,7 @@ ICA.addUnit({
         "Declare the function with two parameters. In its body, log `price * count`.",
         "Call it three times: `ticketCost(8, 3)`, `ticketCost(12, 2)` and `ticketCost(5, 10)`.",
         "Look at the Console. Expected: `24`, `24` and `50`.",
-        "Give `count` a default of 1: write `count = 1` in the brackets. Add the call `ticketCost(8)`. Expected: a fourth line, `8`."
+        "Give `count` a default of 1: write `count = 1` in the parentheses. Add the call `ticketCost(8)`. Expected: a fourth line, `8`."
       ]}
     ]},
     {h:"Return values", body:[
@@ -1186,7 +1186,7 @@ ICA.addUnit({
       {code:'const double = (n) => n * 2;\nconsole.log(double(21));\n\nconst splitBill = (total, people) => {\n  const share = total / people;\n  return share;\n};\nconsole.log(splitBill(60, 4));', lang:"js", label:"Arrow functions"},
       {ex:"42\n15", label:"Console output", mono:true},
       {list:[
-        "The parameters go in brackets, then `=>`: an equals sign and a greater-than sign, read as “goes to”.",
+        "The parameters go in parentheses, then `=>`: an equals sign and a greater-than sign, read as “goes to”.",
         "With one expression and no braces, the result is returned for you: `(n) => n * 2` returns `n * 2`.",
         "With braces, it is an ordinary body, and you need `return`, just like a declared function. Forget it and you get `undefined` again.",
         "Here each arrow function is stored in a `const`. It is called the same way as any function: `double(21)`."
@@ -1197,7 +1197,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“Declaring a function runs it.”** It only creates it. It runs when you call it with round brackets.",
+        "**“Declaring a function runs it.”** It only creates it. It runs when you call it with parentheses.",
         "**“`console.log` inside a function gives the answer back.”** It only shows it. Use `return` to give it back.",
         "**“Parameters and arguments are the same thing.”** Parameters are the names in the definition; arguments are the values in the call.",
         "**“A variable made inside a function can be used anywhere.”** It exists only inside that function (its scope).",
@@ -1211,10 +1211,10 @@ ICA.addUnit({
       ["`total` and `people`","Parameters","Placeholder names in the definition, which receive values when it’s called."],
       ["`60` and `4`","Arguments","The actual values passed in the call, matched to parameters by position."],
       ["`return total / people;`","Sends the result back to the caller","`return` hands the result back, and `share` stores it (15)."],
-      ["`splitBill(60, 4)`","A call that runs the function","A name followed by round brackets runs the function."]
+      ["`splitBill(60, 4)`","A call that runs the function","A name followed by parentheses runs the function."]
     ]},
     {id:"t2u4-l4-x2", type:"number", after:2, q:"What does `price(3, 4)` return?\n\n`function price(qty, each) {`\n`  return qty * each + 2;`\n`}`", answer:14, tol:0, unit:"", why:"`qty` is 3 and `each` is 4. Multiplication comes first: 3 × 4 = 12, then + 2 = **14**.", wrongs:[
-      {v:18, tol:0, why:"That adds first: 3 × (4 + 2). Without brackets, `*` happens before `+`, so it’s 3 × 4 + 2 = 14."},
+      {v:18, tol:0, why:"That adds first: 3 × (4 + 2). Without parentheses, `*` happens before `+`, so it’s 3 × 4 + 2 = 14."},
       {v:9, tol:0, why:"That adds everything: 3 + 4 + 2. The function multiplies qty by each."},
       {v:12, tol:0, why:"That’s 3 × 4 without the + 2. The `return` line adds 2 after multiplying."}
     ]},
@@ -1229,7 +1229,7 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l4-x8", type:"explain", after:2, q:"Explain the difference between a function that `return`s its result and one that only `console.log`s it. Use `splitBill(60, 4)` as your example.", hint:"Can the rest of the program use what appears in the Console?", model:"`console.log` only shows a value to a human in the Console. The program can’t use it. Suppose `splitBill` only logged its answer. Then `const share = splitBill(60, 4)` would give `undefined`, because a function with no `return` hands back `undefined`. The code couldn’t show 15 on the page or add a tip to it. `return` sends the value back to the code that called the function, and ends the function straight away. With `return total / people`, `share` holds 15 and the program can use it however it likes.", points:["Says console.log only displays a value for a person", "Says a function without `return` gives back `undefined`", "Says `return` hands the value back to the calling code", "Uses the example to show the returned value (15) can be stored or reused"]}
    ],
-   apply:{intro:"Write three small functions that return values, and use their results. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
+   apply:{intro:"Write three small functions that return values, and use their results. Use the Web Lab, or `script.js` on a computer.", tasks:[
      {t:"Three small functions", how:[
        "Write `function splitBill(total, people)` that **returns** the share. Call it with three different bills, and log each result in a template literal.",
        "Add a third parameter, `tipPercent`, with a default of 10, and include the tip in the result: `total + total * tipPercent / 100`, divided by `people`. Expected: `splitBill(60, 4)` is now 16.5, and `splitBill(60, 4, 0)` is 15.",
@@ -1318,7 +1318,7 @@ ICA.addUnit({
         "**“A missing property causes an error.”** It gives `undefined`, without a warning. Check the spelling.",
         "**“A `const` object can’t change.”** Its properties can change. Only the name can’t point to a different object.",
         "**“`book.title` and `book[\"title\"]` are different.”** They read the same property.",
-        "**“A method is a different kind of thing from a property.”** It is a property whose value is a function. Call it with round brackets.",
+        "**“A method is a different kind of thing from a property.”** It is a property whose value is a function. Call it with parentheses.",
         "**“`this` means the function.”** Inside a method, `this` means the object before the dot."
       ]},
       {key:"Arrays answer “which one, in what order?”; objects answer “which part?”. Arrays of objects answer both."}
@@ -1335,10 +1335,10 @@ ICA.addUnit({
       {t:"An empty string", why:"Nothing is created automatically. A missing property reads as `undefined`."}
     ]},
     {id:"t2u4-l4-x5", type:"sort", after:2, q:"Each line works with `const book = { title: \"Atlas\", describe() { … } }` or with strings and arrays. Is it reading a property or calling a method?", buckets:["Reads a property","Calls a method"], items:[
-      {t:"`book.title`", b:0, why:"No round brackets: it just reads the value stored under `title`."},
-      {t:"`book.describe()`", b:1, why:"The round brackets call the function stored in `describe`."},
-      {t:"`\"hi\".toUpperCase()`", b:1, why:"`toUpperCase` is a string method; the brackets call it."},
-      {t:"`guests.length`", b:0, why:"`length` is a property of arrays (and strings), read without brackets."},
+      {t:"`book.title`", b:0, why:"No parentheses: it just reads the value stored under `title`."},
+      {t:"`book.describe()`", b:1, why:"The parentheses call the function stored in `describe`."},
+      {t:"`\"hi\".toUpperCase()`", b:1, why:"`toUpperCase` is a string method; the parentheses call it."},
+      {t:"`guests.length`", b:0, why:"`length` is a property of arrays (and strings), read without parentheses."},
       {t:"`guests.push(\"Mei\")`", b:1, why:"`push` is an array method, called with the value to add."},
       {t:"`book[\"title\"]`", b:0, why:"Bracket notation reads a property by its name as a string; no call happens."}
     ]},
@@ -1348,7 +1348,7 @@ ICA.addUnit({
       {v:2, tol:0, why:"Check Basil again: 2 > 1 is true. Only Cactus fails the test."}
     ]}
    ],
-   apply:{intro:"Model a small list of your own as an array of objects. Works in the Web Lab on a phone, or in `script.js` on a computer.", tasks:[
+   apply:{intro:"Model a small list of your own as an array of objects. Use the Web Lab, or `script.js` on a computer.", tasks:[
      {t:"An array of objects of your choice", how:[
        "Pick a small list: books you want to read, plants, a club’s events, a week of meals.",
        "Make an array of at least four objects, each with the same two or three properties (for example `title`, `pages`, `finished`).",
@@ -1381,7 +1381,7 @@ ICA.addUnit({
       "Almost every interactive page follows the cycle in the diagram: **find** an element, **listen** for something to happen, **change** the DOM in response. This lesson covers finding and changing. Lesson 11 adds listening."
     ]},
     {h:"Finding elements with querySelector", body:[
-      "`document.querySelector(…)` is a method that finds an element. In the brackets you write a **[[selector|CSS selector]]**, as a string: the same kind of selector you write in a style sheet. It gives back the **first** element that matches.",
+      "`document.querySelector(…)` is a method that finds an element. In the parentheses you write a **[[selector|CSS selector]]**, as a string: the same kind of selector you write in a style sheet. It gives back the **first** element that matches.",
       {table:[
         ["Selector","Finds"],
         ["`\"h1\"`","The first `<h1>` element"],
@@ -1482,8 +1482,8 @@ ICA.addUnit({
       {t:"The last paragraph with that class", why:"It searches from the top of the document and returns the first match, not the last."},
       {t:"`null`, because more than one element matches", why:"`null` means **no** element matched. Several matches is fine: you get the first."}
     ]},
-    {id:"t2u4-l5-x2", type:"spot", after:2, q:"Kenji’s community noticeboard runs this code. Tap every line that could let a visitor’s typing run as code (an XSS risk).", ask:"is an XSS risk", mono:true, parts:[
-      {t:"title.textContent = \"Noticeboard\";", flag:false, why:"Fixed text, and `textContent` never treats text as HTML. Safe."}, "\n", {t:"note.innerHTML = noteBox.value;", flag:true, why:"Whatever the visitor typed is parsed as HTML, so typed HTML with an event handler would run. Use `textContent`."}, "\n", {t:"list.innerHTML = \"\";", flag:false, why:"Setting it to an empty string just clears the list. Nothing from a visitor is involved."}, "\n", {t:"banner.innerHTML = \"<strong>New!</strong>\";", flag:false, why:"Fixed HTML written by Kenji himself, with no outside data. That’s the one acceptable use."}, "\n", {t:"author.innerHTML = `By ${nameBox.value}`;", flag:true, why:"A template literal doesn’t make it safe: the visitor’s name still goes into `innerHTML` and is parsed as HTML. Use `textContent`."}, "\n", {t:"count.textContent = noteBox.value.length;", flag:false, why:"`textContent` shows the number as plain text. Safe."}
+    {id:"t2u4-l5-x2", type:"spot", after:2, q:"Kenji’s community bulletin board runs this code. Tap every line that could let a visitor’s typing run as code (an XSS risk).", ask:"is an XSS risk", mono:true, parts:[
+      {t:"title.textContent = \"Bulletin board\";", flag:false, why:"Fixed text, and `textContent` never treats text as HTML. Safe."}, "\n", {t:"note.innerHTML = noteBox.value;", flag:true, why:"Whatever the visitor typed is parsed as HTML, so typed HTML with an event handler would run. Use `textContent`."}, "\n", {t:"list.innerHTML = \"\";", flag:false, why:"Setting it to an empty string just clears the list. Nothing from a visitor is involved."}, "\n", {t:"banner.innerHTML = \"<strong>New!</strong>\";", flag:false, why:"Fixed HTML written by Kenji himself, with no outside data. That’s the one acceptable use."}, "\n", {t:"author.innerHTML = `By ${nameBox.value}`;", flag:true, why:"A template literal doesn’t make it safe: the visitor’s name still goes into `innerHTML` and is parsed as HTML. Use `textContent`."}, "\n", {t:"count.textContent = noteBox.value.length;", flag:false, why:"`textContent` shows the number as plain text. Safe."}
     ]},
     {id:"t2u4-l5-x8", type:"explain", after:2, q:"A guestbook page shows each visitor’s typed name. Explain why it should use `textContent` rather than `innerHTML` to display the name.", hint:"What does `innerHTML` do with a string that contains tags?", model:"`innerHTML` reads the string it is given as HTML and builds elements from it. Suppose a visitor types HTML instead of a name, for example an image tag with an `onerror` attribute. `innerHTML` turns it into a real element, and its code runs. On a guestbook, that code would then run in every other visitor’s browser, with their login. This is cross-site scripting (XSS). `textContent` never treats text as HTML. It shows exactly the characters typed, so it is safe with anything. Keep `innerHTML` for fixed HTML you wrote yourself.", points:["Says `innerHTML` turns the string into real HTML elements", "Says typed HTML can run code (cross-site scripting)", "Says it could affect other visitors", "Says `textContent` shows the text as plain characters, so it is safe"]},
     {id:"t2u4-l5-x5", type:"match", after:3, q:"`panel` currently has the class `open`. Match each line with what it does.", pairs:[
@@ -1501,8 +1501,8 @@ ICA.addUnit({
     ]},
     {id:"t2u4-l1-x8", type:"explain", after:4, q:"A script linked in the `<head>` without `defer` tries to change a paragraph in the `<body>` and fails with “Cannot set properties of null”. Explain why, and what adding `defer` changes.", hint:"The browser reads HTML from top to bottom. What has it read when the script runs?", model:"A browser reads HTML from top to bottom. When it meets a plain `<script>` without `defer`, it stops reading, downloads the script and runs it straight away. At that moment the `<body>` hasn’t been read, so the paragraph doesn’t exist yet. `querySelector` finds nothing and returns `null`. Setting a property on `null` causes the error. With `defer`, the browser downloads the script while it keeps reading the HTML. It runs the script only once the whole page has been read, so the paragraph is there to find.", points:["Says a plain script runs as soon as the browser reaches it", "Says the body (the paragraph) doesn’t exist yet at that point", "Links the error to `querySelector` returning `null`", "Says `defer` runs the script after the whole page has been read"]}
    ],
-   apply:{intro:"Make a page that JavaScript changes as it opens. It works in the Web Lab on a phone; on a computer you can also use the `js-practice` folder from Lesson 2.", tasks:[
-     {t:"A garden notice board", how:[
+   apply:{intro:"Make a page that JavaScript changes as it opens. Use the Web Lab, or the `js-practice` folder from Lesson 2 on a computer.", tasks:[
+     {t:"A garden bulletin board", how:[
        "On the Blank page, in the **HTML** tab, keep the heading and the first paragraph. Delete anything else, including any `<script>` element. Under them, add a paragraph with `id=\"today\"` and a list of three jobs, each `<li class=\"job\">…</li>`.",
        "In the **CSS** tab, add a rule for a class called `done`, for example `.done { text-decoration: line-through; }` (a line through the text).",
        "In the **JavaScript** tab, in place of the old lines, set the text of `#today` with a template literal, such as `Today: 3 jobs`. Use `querySelectorAll(\".job\")` and its `length` for the number, so it stays right when you add a job.",
@@ -1512,7 +1512,7 @@ ICA.addUnit({
      {t:"Optional, needs a computer: the same page from files (Windows 10 or 11)", how:{
        win:["In your `js-practice` folder from Lesson 2, put the HTML in the `<body>` of `index.html`, the CSS rule in a `<style>` element in the `<head>`, and the JavaScript in `script.js`. Keep `<script src=\"script.js\" defer><\/script>` in the head.","Open `index.html` and check that it looks the same as in the Lab.","Delete `defer`, save, and reload with [[kbd:F5]]. Read the TypeError in the Console ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]). Then put `defer` back."],
        mac:["Do the same in your `js-practice` folder, with a code editor such as VS Code.","Delete `defer`, save, reload, and read the error in the Console ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] in Chrome or Edge). Put `defer` back."],
-       chromeos:["If Linux and a code editor are set up (Settings → About ChromeOS → Developers), follow the Windows steps. Otherwise, the phone task covers the same skills."],
+       chromeos:["If Linux and a code editor are set up (Settings → About ChromeOS → Developers), follow the Windows steps. Otherwise, the first task covers the same skills."],
        phone:["This part needs a computer. The first task covers the same skills."]
      }, write:"Copy the error you saw without `defer`."}
    ], proof:"A page whose script sets a count from `querySelectorAll` and adds a class to one element, with the Preview showing both changes."},
@@ -1542,7 +1542,7 @@ ICA.addUnit({
       {list:[
         "The CSS rule `.hidden { display: none; }` hides any element with the class `hidden`. Without this rule, toggling the class would change nothing you can see.",
         "`addEventListener` takes two arguments: the event’s name as a string (`\"click\"`, not `\"onclick\"`), and the function to run.",
-        "The function here is an arrow function written in place: `() => { … }`. It has no parameters, so its brackets are empty.",
+        "The function here is an arrow function written in place: `() => { … }`. It has no parameters, so its parentheses are empty.",
         "The arrow function doesn’t run now. The browser keeps it, and calls it on **every** click. Each click toggles `hidden`, so the specials appear and disappear.",
         "`\"click\"` works for taps on a phone too. Use a real `<button>`: it also works with a keyboard and with screen readers."
       ]},
@@ -1567,10 +1567,10 @@ ICA.addUnit({
       {lab:"wl-js-toggle", t:"Challenge: Toggle a class"}
     ]},
     {h:"Pass the function, don’t call it", body:[
-      "A listener can also be a function declared with a name. Then you pass its **name**, without round brackets:",
+      "A listener can also be a function declared with a name. Then you pass its **name**, without parentheses:",
       {code:'function showTotal() {\n  total.textContent = "Total: 12";\n}\nbutton.addEventListener("click", showTotal);    // right\nbutton.addEventListener("click", showTotal());  // wrong', lang:"js", label:"Passing versus calling"},
-      {fig:'<svg viewBox="0 0 340 292"><text x="10" y="18">Pass the function (right)</text><rect class="d-sage" x="10" y="28" width="320" height="32" rx="6" stroke-width="2"/><text class="s mono" x="22" y="49">addEventListener("click", showTotal)</text><text class="s" x="10" y="82">The browser keeps showTotal and runs it</text><text class="s" x="10" y="98">on every click:</text><rect class="d-sage" x="10" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="58" y="126" text-anchor="middle">click 1 ✓</text><rect class="d-sage" x="122" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="170" y="126" text-anchor="middle">click 2 ✓</text><rect class="d-sage" x="234" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="282" y="126" text-anchor="middle">click 3 ✓</text><text x="10" y="166">Call it with ( ) (wrong)</text><rect class="d-rose" x="10" y="176" width="320" height="32" rx="6" stroke-width="2"/><text class="s mono" x="22" y="197">addEventListener("click", showTotal())</text><text class="s" x="10" y="230">showTotal runs once, now, as the page loads.</text><text class="s" x="10" y="246">Its result, undefined, is all the listener gets:</text><rect class="d-soft" x="10" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="58" y="274" text-anchor="middle">click 1 ✗</text><rect class="d-soft" x="122" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="170" y="274" text-anchor="middle">click 2 ✗</text><rect class="d-soft" x="234" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="282" y="274" text-anchor="middle">click 3 ✗</text></svg>', alt:"Top, marked right: addEventListener(\"click\", showTotal). The browser keeps showTotal and runs it on every click: click 1, 2 and 3 all have a check mark. Bottom, marked wrong: addEventListener(\"click\", showTotal()). showTotal runs once, as the page loads. Its result, undefined, is all the listener gets, so clicks 1, 2 and 3 all have a cross.", cap:"Without brackets you hand over the function itself. With brackets you run it at once and hand over its result."},
-      "With the brackets, `showTotal()` runs **at once**, while the page loads, and its return value (here `undefined`) is what the listener gets. Then clicks do nothing. Lesson 8 showed the same idea: `double` is the function, and `double(5)` is its result.",
+      {fig:'<svg viewBox="0 0 340 292"><text x="10" y="18">Pass the function (right)</text><rect class="d-sage" x="10" y="28" width="320" height="32" rx="6" stroke-width="2"/><text class="s mono" x="22" y="49">addEventListener("click", showTotal)</text><text class="s" x="10" y="82">The browser keeps showTotal and runs it</text><text class="s" x="10" y="98">on every click:</text><rect class="d-sage" x="10" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="58" y="126" text-anchor="middle">click 1 ✓</text><rect class="d-sage" x="122" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="170" y="126" text-anchor="middle">click 2 ✓</text><rect class="d-sage" x="234" y="108" width="96" height="26" rx="5" stroke-width="1.5"/><text x="282" y="126" text-anchor="middle">click 3 ✓</text><text x="10" y="166">Call it with ( ) (wrong)</text><rect class="d-rose" x="10" y="176" width="320" height="32" rx="6" stroke-width="2"/><text class="s mono" x="22" y="197">addEventListener("click", showTotal())</text><text class="s" x="10" y="230">showTotal runs once, now, as the page loads.</text><text class="s" x="10" y="246">Its result, undefined, is all the listener gets:</text><rect class="d-soft" x="10" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="58" y="274" text-anchor="middle">click 1 ✗</text><rect class="d-soft" x="122" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="170" y="274" text-anchor="middle">click 2 ✗</text><rect class="d-soft" x="234" y="256" width="96" height="26" rx="5" stroke-width="1.5"/><text x="282" y="274" text-anchor="middle">click 3 ✗</text></svg>', alt:"Top, marked right: addEventListener(\"click\", showTotal). The browser keeps showTotal and runs it on every click: click 1, 2 and 3 all have a check mark. Bottom, marked wrong: addEventListener(\"click\", showTotal()). showTotal runs once, as the page loads. Its result, undefined, is all the listener gets, so clicks 1, 2 and 3 all have a cross.", cap:"Without parentheses you hand over the function itself. With parentheses you run it at once and hand over its result."},
+      "With the parentheses, `showTotal()` runs **at once**, while the page loads, and its return value (here `undefined`) is what the listener gets. Then clicks do nothing. Lesson 8 showed the same idea: `double` is the function, and `double(5)` is its result.",
       {h:"A value that lasts between clicks"},
       "A counter must remember its number from one click to the next. Declare the variable **outside** the listener, once, with `let`, because it changes:",
       {code:'let count = 0;\nconst out = document.querySelector("#count");\n\ndocument.querySelector("#add").addEventListener("click", () => {\n  count = count + 1;\n  out.textContent = count;\n});', lang:"js", label:"A counter"},
@@ -1637,7 +1637,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       {list:[
         "**“The listener’s code runs when the page loads.”** It runs on each event. The page only sets it up.",
-        "**“`addEventListener(\"click\", show())` is the same as passing `show`.”** The brackets call it once, at once.",
+        "**“`addEventListener(\"click\", show())` is the same as passing `show`.”** The parentheses call it once, at once.",
         "**“A counter variable can go inside the listener.”** Then it restarts on every click. Declare it outside, once.",
         "**“A number box gives a number.”** `value` is always a string. Convert with `Number(…)`.",
         "**“The error line is always where the mistake is.”** It is where the bad value was used. Look back to where it came from."
@@ -1646,8 +1646,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"t2u4-l5-x3", type:"mcq", after:2, q:"Kaito writes `button.addEventListener(\"click\", showTotal());`. When the page loads, the total appears straight away, and later clicks do nothing. Why?", options:[
-      {t:"The brackets call `showTotal` immediately", ok:true, why:"Right. The listener receives its result instead of the function. `showTotal()` runs once, now, and returns `undefined`, so there’s no function left to run on clicks. Pass the function itself: `addEventListener(\"click\", showTotal)`."},
-      {t:"The event name should be `\"onclick\"`", why:"The event is called `\"click\"`; `onclick` is the name of the old HTML attribute. The problem is the brackets."},
+      {t:"The parentheses call `showTotal` immediately", ok:true, why:"Right. The listener receives its result instead of the function. `showTotal()` runs once, now, and returns `undefined`, so there’s no function left to run on clicks. Pass the function itself: `addEventListener(\"click\", showTotal)`."},
+      {t:"The event name should be `\"onclick\"`", why:"The event is called `\"click\"`; `onclick` is the name of the old HTML attribute. The problem is the parentheses."},
       {t:"A button can only be clicked once", why:"Listeners run on every click. This one never got a function to run."},
       {t:"`addEventListener` only works with arrow functions", why:"Any function works: a named one like `showTotal`, or an arrow function. It just has to be passed, not called."}
     ]},
@@ -1668,7 +1668,7 @@ ICA.addUnit({
       {t:"Headings can’t be changed by JavaScript", why:"JavaScript can change any element’s text. The problem is timing, not permission."}
     ]},
     {id:"t2u4-l1-x5", type:"match", after:5, q:"Match each error message with its most likely cause.", pairs:[
-      ["SyntaxError: missing ) after argument list","A bracket was left out, so the script couldn’t start at all","A SyntaxError means the grammar is broken. Nothing in the script runs until it’s fixed."],
+      ["SyntaxError: missing ) after argument list","A parenthesis was left out, so the script couldn’t start at all","A SyntaxError means the grammar is broken. Nothing in the script runs until it’s fixed."],
       ["ReferenceError: totl is not defined","A name was misspelled, or the variable was never created","ReferenceError means JavaScript doesn’t know that name. Compare it with where you created the variable."],
       ["TypeError: Cannot set properties of null (setting 'textContent')","`querySelector` found no matching element","`null` is what `querySelector` gives back when nothing matches, and `null` has no `textContent`. Check the selector and that the script runs after the page is read."],
       ["TypeError: button.addeventListener is not a function","A method name has the wrong capitals","It’s `addEventListener`. JavaScript is case-sensitive, so the misspelled name doesn’t exist."]
@@ -1681,7 +1681,7 @@ ICA.addUnit({
       {t:"Fix one thing, test again, then remove the extra logs", why:"One change at a time shows which change fixed it."}
     ]}
    ],
-   apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. Everything works in the Web Lab on a phone; the last task is for a computer.", tasks:[
+   apply:{intro:"Finish the bill splitter, then break it on purpose and use the clues to fix it. The first task uses the Web Lab; the last task is for a computer.", tasks:[
      {t:"Break it and debug it", how:[
        "Use your bill splitter from Your turn 6. Make each change below, test in the Preview, write down the symptom and the clue, then undo the change.",
        "Change `\"#bill\"` to `\"#bil\"` on the first line of the script. Tap **Split the bill**: nothing appears on the page, and the Console shows a ⚠ TypeError. Clue: the first line inside the listener uses `billInput.value`, and `billInput` is `null`, so the listener stops there.",
@@ -1692,7 +1692,7 @@ ICA.addUnit({
      {t:"Optional, needs a computer: the bill splitter from files (Windows 10 or 11)", how:{
        win:["In a new folder, create `index.html` with the usual skeleton from Lesson 2, the Part 1 HTML in the body, and `<script src=\"split.js\" defer><\/script>` in the head.","Create `split.js` with the Part 2 script **without** the `<script>` tags.","Open `index.html`, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]] for the Console, and repeat the three bugs. For `#bil`, the Console shows the same error, `Cannot read properties of null (reading 'value')`, and also names the file and the line.","Add `console.log(bill, tip, people, share);` before the last line of the listener, and watch the values appear on each click."],
        mac:["Do the same with a code editor such as VS Code, and open the Console with [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]] (Chrome or Edge)."],
-       chromeos:["If Linux and a code editor are set up, follow the Windows steps. Otherwise, the phone task covers the same skills."],
+       chromeos:["If Linux and a code editor are set up, follow the Windows steps. Otherwise, the first task covers the same skills."],
        phone:["This part needs a computer. The first task covers the same skills."]
      }, write:"Which error message did the Console show for `#bil`, and on which line?"}
    ], proof:"A working bill splitter that shows 30.98 for 84.50, 10% and 3 people. It rejects an empty bill, a negative tip and impossible numbers of people. Plus notes on three bugs you caused on purpose."},
@@ -1723,7 +1723,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "A web page has three layers. **HTML** is the content, **CSS** is the look, and **JavaScript** is the behavior: what happens when you tap a button, type in a box or wait for a countdown.",
-      "JavaScript comes with the page, like a set of instructions tucked inside a parcel. Your browser opens the parcel and follows the instructions **on your own device**. That’s why a menu can still open after your connection drops, and why heavy pages can feel slow on an older phone.",
+      "JavaScript comes with the page, like a set of instructions tucked inside a package. Your browser opens the package and follows the instructions **on your own device**. That’s why a menu can still open after your connection drops, and why heavy pages can feel slow on an older phone.",
       "Despite the name, JavaScript has almost nothing to do with the language Java. The name was chosen in 1995 for marketing reasons.",
       {key:"HTML is what’s there, CSS is how it looks, JavaScript is what it does."},
       "You don’t need to install anything to start: every browser can run JavaScript, and this app’s Web Lab lets you write and test it on a phone."
@@ -1757,7 +1757,7 @@ ICA.addUnit({
     summary:"A variable is a name for a value; use const for names that won’t be reassigned and let for those that will, and avoid the older var.",
     levels:{
      starter:[
-      "A **variable** is a name you give a value so you can use it later, like a name tag tied to something with a piece of string. `const siteName = \"Garden club\";` ties the name `siteName` to the text “Garden club”.",
+      "A **variable** is a name you give a value so you can use it later, like a name tag tied to something with a cord. `const siteName = \"Garden club\";` ties the name `siteName` to the text “Garden club”.",
       "Modern JavaScript has two ways to make one:",
       {list:["`const` for a name that will always point at the same value (most names).","`let` for a name you’ll point at new values, such as a score or a running total."]},
       "The `=` sign doesn’t mean “equals” here. It means “make this name refer to this value”. So `score = score + 1` is perfectly sensible: work out the new number, then move the tag to it.",
@@ -1765,7 +1765,7 @@ ICA.addUnit({
       "Good names save time: `ticketPrice` says what it holds; `x` doesn’t."
      ],
      builder:[
-      {code:['const shop = "Fatima’s Fabrics";','let basketTotal = 0;','basketTotal = basketTotal + 12;  // fine','shop = "Other";  // TypeError: Assignment to constant variable.'].join("\n"), lang:"js"},
+      {code:['const store = "Fatima’s Fabrics";','let basketTotal = 0;','basketTotal = basketTotal + 12;  // fine','store = "Other";  // TypeError: Assignment to constant variable.'].join("\n"), lang:"js"},
       {list:[
         "A `const` must be given its value immediately; `const x;` is a SyntaxError. A `let` can start empty and holds `undefined` until assigned.",
         "Neither can be declared twice in the same scope: a second `let basketTotal` is a SyntaxError, which catches copy-paste mistakes.",
@@ -1773,19 +1773,19 @@ ICA.addUnit({
         "Using either before its declaration line throws a ReferenceError (“Cannot access … before initialization”)."
       ]},
       "`const` protects the **name**, not the contents. `const guests = [];` can still `guests.push(\"Mei\")`, and `const book = {}` can gain properties. What you can’t do is point `guests` at a different array.",
-      "**Naming rules:** letters, digits, `_` and `$`; no digit at the start; no spaces or hyphens; case-sensitive; not a reserved word such as `let`, `if` or `function`. **Convention:** lower camel case (`firstName`), booleans starting with `is`/`has`, and short names only for tiny jobs (`i` in a loop).",
+      "**Naming rules:** letters, digits, `_` and `$`; no digit at the start; no spaces or hyphens; case-sensitive; not a reserved word such as `let`, `if` or `function`. **Convention:** lower camel case (`firstName`), booleans starting with `is` or `has`, and short names only for tiny jobs (`i` in a loop).",
       "A common pattern: declare with `const` everything that won’t be reassigned (elements you find, settings, lists), and use `let` only for the few values that change, such as a score. If you later need to reassign a `const`, the TypeError points to the exact line, and switching to `let` becomes a deliberate choice rather than an accident."
      ],
      pro:[
       "`var` is the pre-2015 keyword. Its differences are why style guides and MDN recommend against it:",
       {table:[
-        ["Behavior","var","let / const"],
+        ["Behavior","var","let and const"],
         ["Scope","Whole function (ignores blocks)","The enclosing block"],
         ["Redeclare in same scope","Allowed silently","SyntaxError"],
         ["Use before declaration","`undefined` (hoisted)","ReferenceError (temporal dead zone)"],
         ["Top level of a classic script","Creates a property on `window`","No `window` property"]
       ]},
-      "The “temporal dead zone” is the stretch between entering a scope and reaching the `let`/`const` line; the name exists but can’t be touched. This turns order mistakes into loud errors rather than silent `undefined`s.",
+      "The “temporal dead zone” is the stretch between entering a scope and reaching the `let` or `const` line; the name exists but can’t be touched. This turns order mistakes into loud errors rather than silent `undefined`s.",
       "A classic loop bug that `let` fixes: with `for (var i = 0; i < 3; i++) { buttons[i].addEventListener(\"click\", () => console.log(i)); }` every button logs 3, because all three functions share one `i`. With `let`, each round gets a fresh binding, so they log 0, 1 and 2.",
       "Constants that are true configuration values are sometimes written in UPPER_SNAKE_CASE (`MAX_GUESTS`). `Object.freeze(obj)` makes an object’s own properties read-only (shallowly), which is different from `const`. The Chrome Console relaxes some rules for convenience: re-running a `let` declaration in a new Console input is allowed there, but not in a script.",
       "Code-checking tools called linters (ESLint is a common one) can flag `var`, unused variables, and `let` declarations that are never reassigned (its `prefer-const` rule)."
@@ -1850,7 +1850,7 @@ ICA.addUnit({
      pro:[
       "`&&` and `||` don’t always return booleans; they return one of their operands and **short-circuit**. `a || b` returns `a` if it’s truthy, otherwise `b`; `a && b` returns `a` if it’s falsy, otherwise `b`. The right side is evaluated only if needed, so `user && user.name` avoids reading a property of `null`.",
       "The old default-value idiom `const n = input || 10;` replaces **every** falsy value, including a legitimate 0 or empty string. Modern code uses the nullish coalescing operator `??`, which only falls back for `null` and `undefined`, and optional chaining `?.` to read through possibly missing objects (`user?.name`).",
-      "Precedence: `!` binds tightest, then comparisons, then `&&`, then `||`. `a || b && c` means `a || (b && c)`. Add brackets when mixing them; the next reader will thank you.",
+      "Precedence: `!` binds tightest, then comparisons, then `&&`, then `||`. `a || b && c` means `a || (b && c)`. Add parentheses when mixing them; the next reader will thank you.",
       "`==` has one widely accepted use: `x == null` is true for both `null` and `undefined`. Everything else is clearer with `===`. `Object.is(a, b)` is like `===` but treats `NaN` as equal to itself and distinguishes `0` from `-0`.",
       "Relational comparisons between a string and a number convert the string to a number (`\"10\" < 9` is false), but two strings compare by UTF-16 code units. For human-friendly ordering use `localeCompare`, optionally with `{ numeric: true }` so “item 10” sorts after “item 9”."
      ]
@@ -1865,7 +1865,7 @@ ICA.addUnit({
      starter:[
       "Real rules have cases: children pay less, members get in free, the store is closed on Mondays. An `if` statement lets a program follow such rules:",
       {code:['if (age < 12) {','  price = 4;','} else {','  price = 10;','}'].join("\n"), lang:"js"},
-      "The question (the **condition**) goes in round brackets. The code to run when it’s true goes in curly braces. `else` says what to do otherwise.",
+      "The question (the **condition**) goes in parentheses. The code to run when it’s true goes in curly braces. `else` says what to do otherwise.",
       "Add more cases with `else if`. JavaScript asks the questions **in order** and runs only the first block whose answer is yes; the rest are skipped.",
       {key:"In an if … else if … else chain, exactly one block runs: the first one whose condition is true."},
       "A condition is a question with a yes-or-no answer, such as `age < 12` or `day === \"Mon\"`. You can try one on its own in the Console: type it and the Console answers `true` or `false`."
@@ -1885,7 +1885,7 @@ ICA.addUnit({
      pro:[
       "`switch` compares one value against many cases using strict equality, falling through to the next case unless you `break` (or `return`):",
       {code:['switch (day) {','  case "Sat":','  case "Sun":','    hours = "10–16";','    break;','  default:','    hours = "9–18";','}'].join("\n"), lang:"js"},
-      "Forgetting `break` is a classic bug; many teams prefer a lookup object (`const hours = { Sat: \"10–16\", Sun: \"10–16\" }[day] ?? \"9–18\";`) or `if`/`else if` for readability.",
+      "Forgetting `break` is a classic bug; many teams prefer a lookup object (`const hours = { Sat: \"10–16\", Sun: \"10–16\" }[day] ?? \"9–18\";`) or an `if … else if` chain for readability.",
       "Conditions are evaluated with truthiness, so `if (items.length)` means “if the array isn’t empty”. It’s idiomatic but slightly implicit; `items.length > 0` reads more clearly to newcomers.",
       "Keep conditions readable by naming them: `const isWeekend = day === \"Sat\" || day === \"Sun\";` then `if (isWeekend)`. Deeply nested `if`s are a sign to extract a function or use guard clauses.",
       "Floating-point comparisons deserve care: `0.1 + 0.2 === 0.3` is false. Compare with a tolerance, such as `Math.abs(a - b) < 1e-9`, or work in integers.",
@@ -1903,7 +1903,7 @@ ICA.addUnit({
       "A **function** is like a recipe card: write the steps once, give them a name, and use the name whenever you need them.",
       {code:['function splitBill(total, people) {','  return total / people;','}','const share = splitBill(60, 4);  // 15'].join("\n"), lang:"js"},
       {list:["`total` and `people` are **parameters**: placeholders for the values the function needs.","`60` and `4` are **arguments**: the actual values passed in when it’s called, matched in order.","`return` sends the answer back to where the function was called, so `share` becomes 15."]},
-      "A function does nothing until it’s **called**, with its name and round brackets. Then the same steps can run again and again with different values.",
+      "A function does nothing until it’s **called**, with its name and parentheses. Then the same steps can run again and again with different values.",
       {key:"`console.log` shows a value to you; `return` gives it to the program. A function without `return` gives back `undefined`."},
       "Name functions with verbs that say what they do: `splitBill`, `showMenu`, `countLateLoans`. A good name makes the code that calls it read almost like a sentence."
      ],
@@ -1914,7 +1914,7 @@ ICA.addUnit({
       {list:[
         "**Missing arguments** are `undefined`; give defaults with `function greet(name = \"friend\")`.",
         "**`return` ends the function** immediately; lines after it in the same block never run. A bare `return;` just stops early.",
-        "**Scope:** variables declared inside a function (or inside any `{ }` block with `let`/`const`) exist only there. Code inside can see outer variables; code outside can’t see in.",
+        "**Scope:** variables declared inside a function (or inside any `{ }` block with `let` or `const`) exist only there. Code inside can see outer variables; code outside can’t see in.",
         "**Functions are values:** you can store them in variables and pass them to other functions, which is exactly what `addEventListener(\"click\", showMenu)` does. Pass the function’s name without `()`; with `()` you’d call it immediately and pass its result."
       ]},
       "Good functions do one job, have a name that is a verb (`splitBill`, `showMenu`), take what they need as parameters and return a result instead of changing outside variables.",
@@ -1957,7 +1957,7 @@ ICA.addUnit({
       "To build a new list from an old one, start with an empty array and `push` inside a loop: `const cheap = []; for (const p of prices) { if (p < 3) cheap.push(p); }`. The original array is left untouched."
      ],
      pro:[
-      "**Array methods** often replace hand-written loops: `forEach` runs a function per item; `map` makes a new array of transformed items; `filter` keeps the items that pass a test; `find` returns the first match; `reduce` folds the array into one value; `some`/`every` answer yes-or-no questions. `sort` sorts **in place** and compares as strings by default, so `[10, 9, 1].sort()` gives `[1, 10, 9]`; pass a compare function: `arr.sort((a, b) => a - b)`.",
+      "**Array methods** often replace hand-written loops: `forEach` runs a function per item; `map` makes a new array of transformed items; `filter` keeps the items that pass a test; `find` returns the first match; `reduce` folds the array into one value; `some` and `every` answer yes-or-no questions. `sort` sorts **in place** and compares as strings by default, so `[10, 9, 1].sort()` gives `[1, 10, 9]`; pass a compare function: `arr.sort((a, b) => a - b)`.",
       "**`for...in` is not for arrays**: it loops over property **names** (as strings), can include inherited ones and doesn’t guarantee the order you expect. Use `for...of` for values, or `arr.entries()` to get index and value together: `for (const [i, item] of arr.entries())`.",
       "`break` leaves a loop early; `continue` skips to the next round. Both work in `for`, `for...of` and `while`, but not inside `forEach` callbacks.",
       "Mutating an array while iterating it (pushing to it, or removing items by index) causes skipped or repeated items. Build a new array instead (`filter`), or loop backwards when removing.",
@@ -1988,7 +1988,7 @@ ICA.addUnit({
       ]},
       "A **method** is a property whose value is a function. Inside it, `this` refers to the object it was called on:",
       {code:['const counter = {','  count: 0,','  add() {','    this.count++;','    return this.count;','  }','};','counter.add();  // 1'].join("\n"), lang:"js"},
-      "Strings and arrays have built-in methods (`\"hi\".toUpperCase()`, `list.push(4)`), and so do DOM elements (`button.addEventListener(…)`). The round brackets are the difference between calling a method and just reading a property.",
+      "Strings and arrays have built-in methods (`\"hi\".toUpperCase()`, `list.push(4)`), and so do DOM elements (`button.addEventListener(…)`). The parentheses are the difference between calling a method and just reading a property.",
       "Looping over an array of objects with an `if` inside (to count, total or pick out matches) is one of the most common patterns in all programming.",
       "Use the same property names for every object in an array (always `title`, never sometimes `name`): loops and checks rely on each object having the same shape. To see what an object really contains, `console.log(book)` shows every property, and `console.table(loans)` shows an array of objects as a table."
      ],
@@ -1998,7 +1998,7 @@ ICA.addUnit({
       "`Object.keys(obj)`, `Object.values(obj)` and `Object.entries(obj)` turn an object into arrays you can loop over with `for...of`. `\"title\" in book` checks whether a property exists (including inherited ones); `Object.hasOwn(book, \"title\")` checks only its own.",
       "`this` is decided by **how** a function is called, not where it is written. `counter.add()` sets `this` to `counter`, but passing `counter.add` as a callback loses it. Arrow functions don’t have their own `this`, so don’t use them as methods that rely on it.",
       "**JSON** (JavaScript Object Notation) is the text format for sending objects between programs: `JSON.stringify(obj)` and `JSON.parse(text)`. It looks like object literals but requires double-quoted property names and allows no functions, `undefined` or comments.",
-      "Every object has a **prototype** it inherits properties from; that’s where methods such as `push` live. Classes (`class Book { … }`) are a cleaner syntax over prototypes (Eloquent JavaScript Chapter 6, “The Secret Life of Objects”)."
+      "Every object has a **prototype** it inherits properties from; that’s where methods such as `push` are stored. Classes (`class Book { … }`) are a cleaner syntax over prototypes (Eloquent JavaScript Chapter 6, “The Secret Life of Objects”)."
      ]
     },
     related:["js-arrays-loops","js-functions","dom-basics"],
@@ -2027,7 +2027,7 @@ ICA.addUnit({
      pro:[
       "The DOM is defined by the WHATWG DOM and HTML standards. Nodes include elements, text nodes and comments; `children` gives element children only, while `childNodes` includes text nodes (often whitespace).",
       "`querySelectorAll` returns a **static** NodeList (a snapshot), while older methods such as `getElementsByClassName` return **live** HTMLCollections that update as the document changes. `element.querySelector` searches only inside that element. `getElementById` is a fast alternative for ids (no `#`).",
-      "`textContent` vs `innerText`: `textContent` returns all text, including hidden elements and the text of `<script>`/`<style>`, and doesn’t trigger layout. `innerText` is aware of CSS (skips hidden text) and forces a reflow when read, so it is slower.",
+      "`textContent` vs `innerText`: `textContent` returns all text, including hidden elements and the text of `<script>` and `<style>`, and doesn’t trigger layout. `innerText` is aware of CSS (skips hidden text) and forces a reflow when read, so it is slower.",
       "Defense in depth against XSS: never build HTML by concatenating untrusted strings; prefer DOM methods (`createElement`, `textContent`, `setAttribute` on safe attributes); be careful with URLs in `href` (a `javascript:` URL runs code); and on real sites use a **Content Security Policy**, and Trusted Types where supported, to block injected scripts. Note that `<script>` elements inserted via `innerHTML` don’t run, but event-handler attributes do.",
       "Performance: each DOM change can trigger style recalculation and layout. Batch changes (build a list in a `DocumentFragment` or a string you control, then insert once), and avoid reading layout values (`offsetHeight`) between writes in a loop."
      ]
@@ -2076,7 +2076,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Every desktop browser has **developer tools**, and the **Console** is the panel where JavaScript talks back. It shows errors, shows anything your code logs, and runs lines you type.",
-      {table:[["Where","Open the Console"],["Chrome or Edge, Windows/Linux/ChromeOS","[[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]"],["Chrome or Edge, Mac","[[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]]"],["Firefox","[[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:K]] ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:K]] on Mac)"],["Safari","Turn on Settings → Advanced → Show features for web developers, then Develop → Show Web Inspector"]]},
+      {table:[["Where","Open the Console"],["Chrome or Edge, Windows, Linux or ChromeOS","[[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:J]]"],["Chrome or Edge, Mac","[[kbd:Cmd]] + [[kbd:Option]] + [[kbd:J]]"],["Firefox","[[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:K]] ([[kbd:Cmd]] + [[kbd:Option]] + [[kbd:K]] on Mac)"],["Safari","Turn on Settings → Advanced → Show features for web developers, then Develop → Show Web Inspector"]]},
       "Phone browsers have no Console; this app’s Web Lab shows Console output and errors instead.",
       "`console.log(\"total is\", total);` prints values so you can see what’s really happening inside your code.",
       {warn:"Don’t paste code into the Console because a stranger asked you to. It runs with your login on that site."}
@@ -2113,7 +2113,7 @@ ICA.addUnit({
       "Two kinds behave differently. A **syntax error** (broken grammar, such as a missing bracket) stops the whole script before any of it runs. A **runtime error** (such as an unknown name) stops it at that line, after the earlier lines have already run."
      ],
      builder:[
-      {table:[["Type","Usually means","Check"],["SyntaxError","The code breaks the language’s grammar","Brackets, quotes, commas on that line and the line before"],["ReferenceError","An unknown name","Spelling, capitals, whether it was declared, scope"],["TypeError","A value used the wrong way (often `null`/`undefined`, or calling something that isn’t a function)","Did `querySelector` find anything? Is the method name exact?"],["RangeError","A number out of the allowed range","`toFixed(200)`; in Chrome, endless recursion"]]},
+      {table:[["Type","Usually means","Check"],["SyntaxError","The code breaks the language’s grammar","Brackets, quotes, commas on that line and the line before"],["ReferenceError","An unknown name","Spelling, capitals, whether it was declared, scope"],["TypeError","A value used the wrong way (often `null` or `undefined`, or calling something that isn’t a function)","Did `querySelector` find anything? Is the method name exact?"],["RangeError","A number out of the allowed range","`toFixed(200)`; in Chrome, endless recursion"]]},
       "**Syntax errors** are found when the engine first reads the script, so **nothing in that script runs**, not even the lines above the mistake. **Runtime errors** happen while running: everything before the failing line has already happened, and nothing after it runs.",
       "Browsers word errors differently. For a misspelled id, Chrome says `Cannot set properties of null (setting 'textContent')` while Firefox says something like `can't access property \"textContent\", … is null`. The type and line number are what matter. MDN’s JavaScript error reference explains each message.",
       "A **logic error** produces no message at all, just a wrong result. Those need `console.log` and careful predictions (see {{js-console-debugging}}).",
@@ -2146,7 +2146,7 @@ ICA.addUnit({
    {id:"array", term:"Array", def:"An ordered list of values in square brackets, such as [\"Mon\", \"Tue\"]. Items are numbered from 0, and length says how many there are.", codex:"js-arrays-loops"},
    {id:"js-array-index", term:"Index (array)", def:"An item’s position number in an array, counted from 0. The last item’s index is length − 1.", codex:"js-arrays-loops"},
    {id:"object", term:"Object", def:"A group of named values (properties) in curly braces, such as { title: \"Atlas\", pages: 120 }. Read a property with a dot: book.title.", codex:"js-objects"},
-   {id:"js-method", term:"Method", def:"A function stored in an object’s property and called with a dot and round brackets, such as \"hi\".toUpperCase() or list.push(4).", codex:"js-objects"},
+   {id:"js-method", term:"Method", def:"A function stored in an object’s property and called with a dot and parentheses, such as \"hi\".toUpperCase() or list.push(4).", codex:"js-objects"},
    {id:"function-js", term:"Function (JavaScript)", def:"A named, reusable block of code that runs when it is called. It can take values in through parameters and give one back with return.", codex:"js-functions"},
    {id:"parameter", term:"Parameter", def:"A placeholder name in a function’s definition that receives a value when the function is called. The value passed in is called an argument.", codex:"js-functions"},
    {id:"return-value", term:"Return value", def:"The value a function sends back to the code that called it, using return. A function without return gives back undefined.", codex:"js-functions"},
@@ -2333,7 +2333,7 @@ ICA.addUnit({
    ]},
    {id:"t2u4-q56", lesson:"t2u4-l8", level:1, q:"What does `console.log(2 + 3 * 4);` show?", options:[
      {t:"14", ok:true, why:"Multiplication comes before addition: 3 × 4 = 12, then 2 + 12 = 14."},
-     {t:"20", why:"That adds first: (2 + 3) × 4. Without brackets, `*` happens first."},
+     {t:"20", why:"That adds first: (2 + 3) × 4. Without parentheses, `*` happens first."},
      {t:"24", why:"That multiplies everything: 2 × 3 × 4. The first operator is `+`."},
      {t:"`2 + 3 * 4`", why:"There are no quotes, so JavaScript calculates the answer."}
    ]},
@@ -2472,15 +2472,15 @@ ICA.addUnit({
      {t:"It logs `undefined`", why:"A `const` used outside its block doesn’t give `undefined`; the name simply doesn’t exist there, which is a ReferenceError."},
      {t:"A SyntaxError", why:"The grammar is fine; the name simply isn’t in scope where it’s used."}
    ]},
-   {id:"t2u4-q36", lesson:"t2u4-l4", level:2, q:"`function greet() { return \"Hi!\"; }` What does `const x = greet;` (no brackets) store in `x`?", options:[
-     {t:"The function itself; it hasn’t run", ok:true, why:"Without brackets you refer to the function as a value. `x()` would now call it. This is how functions are passed to `addEventListener`."},
-     {t:"The string \"Hi!\"", why:"That needs a call: `greet()`. Without brackets, nothing runs."},
+   {id:"t2u4-q36", lesson:"t2u4-l4", level:2, q:"`function greet() { return \"Hi!\"; }` What does `const x = greet;` (no parentheses) store in `x`?", options:[
+     {t:"The function itself; it hasn’t run", ok:true, why:"Without parentheses you refer to the function as a value. `x()` would now call it. This is how functions are passed to `addEventListener`."},
+     {t:"The string \"Hi!\"", why:"That needs a call: `greet()`. Without parentheses, nothing runs."},
      {t:"`undefined`", why:"`greet` exists, so `x` gets the function."},
      {t:"An error", why:"Referring to a function without calling it is allowed and common."}
    ]},
    /* ---- Lesson 9 · Objects ---- */
    {id:"t2u4-q33", lesson:"t2u4-l10", level:1, q:"What is a method?", options:[
-     {t:"A function stored in an object’s property", ok:true, why:"It’s called with a dot and brackets, for example `\"hi\".toUpperCase()` or `list.push(4)`."},
+     {t:"A function stored in an object’s property", ok:true, why:"It’s called with a dot and parentheses, for example `\"hi\".toUpperCase()` or `list.push(4)`."},
      {t:"Any variable that is declared with `const`", why:"That’s just a constant variable; it may or may not hold a function."},
      {t:"A comment that explains a function", why:"Comments are ignored by JavaScript; a method is runnable code."},
      {t:"The value a function returns", why:"That’s a return value."}
@@ -2500,7 +2500,7 @@ ICA.addUnit({
    {id:"t2u4-q63", lesson:"t2u4-l10", level:1, q:"`const book = { title: \"Atlas\", pages: 120 };` Which expression gives the same value as `book.title`?", options:[
      {t:"`book[\"title\"]`", ok:true, why:"Bracket notation, with the property name as a string, reads the same property."},
      {t:"`book[title]`", why:"Without quotes, `title` would be read as a variable name, and there is no variable called `title`."},
-     {t:"`book.title()`", why:"The brackets would try to call `title` as a method, but it is a string, not a function."},
+     {t:"`book.title()`", why:"The parentheses would try to call `title` as a method, but it is a string, not a function."},
      {t:"`book[0]`", why:"Objects don’t number their properties. Index numbers are for arrays."}
    ]},
    {id:"t2u4-q64", lesson:"t2u4-l10", level:3, q:"Priya’s page shows `Seats left: undefined`. Her object is `{ name: \"Quiz night\", seats: 40 }`, and her template uses `${event.seat}`. Why?", options:[
@@ -2510,8 +2510,8 @@ ICA.addUnit({
      {t:"The object needs `let` instead of `const`", why:"`const` doesn’t stop you reading properties. The missing `s` is the problem."}
    ]},
    {id:"t2u4-q65", lesson:"t2u4-l10", level:2, q:"`const lamp = { on: false, switchOn: function () { this.on = true; } };` Which line turns the lamp on?", options:[
-     {t:"`lamp.switchOn();`", ok:true, why:"The round brackets call the method, and inside it `this` is `lamp`, so `lamp.on` becomes true."},
-     {t:"`lamp.switchOn;`", why:"Without brackets, this only refers to the function. Nothing runs."},
+     {t:"`lamp.switchOn();`", ok:true, why:"The parentheses call the method, and inside it `this` is `lamp`, so `lamp.on` becomes true."},
+     {t:"`lamp.switchOn;`", why:"Without parentheses, this only refers to the function. Nothing runs."},
      {t:"`switchOn();`", why:"`switchOn` is a property of `lamp`, not a variable of its own. Call it with `lamp.` in front."},
      {t:"`lamp.on();`", why:"`on` holds a boolean, not a function, so it can’t be called."}
    ]},
@@ -2560,8 +2560,8 @@ ICA.addUnit({
      {t:"She needs `innerHTML` instead of `value`", why:"An input’s typed text is in `value`. The timing is the problem, not the property."}
    ]},
    {id:"t2u4-q42", lesson:"t2u4-l11", level:2, q:"Which line makes `save` run on every click of `saveBtn`?", options:[
-     {t:"`saveBtn.addEventListener(\"click\", save);`", ok:true, why:"The function is passed by its name, without brackets, so the browser keeps it and calls it on each click."},
-     {t:"`saveBtn.addEventListener(\"click\", save());`", why:"The brackets run `save` once, at once, and hand its result (usually `undefined`) to the listener."},
+     {t:"`saveBtn.addEventListener(\"click\", save);`", ok:true, why:"The function is passed by its name, without parentheses, so the browser keeps it and calls it on each click."},
+     {t:"`saveBtn.addEventListener(\"click\", save());`", why:"The parentheses run `save` once, at once, and hand its result (usually `undefined`) to the listener."},
      {t:"`saveBtn.addEventListener(\"onclick\", save);`", why:"The event’s name is `\"click\"`. `onclick` is the old HTML attribute, so this listener never runs."},
      {t:"`saveBtn.addEventListener(save, \"click\");`", why:"The event name comes first, then the function."}
    ]},
@@ -2584,9 +2584,9 @@ ICA.addUnit({
      {t:"`Number(…)` around the name", why:"Names are text; converting to a number would give NaN."}
    ]},
    {id:"t2u4-q67", lesson:"t2u4-l11", level:1, q:"Which line runs `addOne` every time the button `plus` is clicked?", options:[
-     {t:"`plus.addEventListener(\"click\", addOne);`", ok:true, why:"The event name `\"click\"` comes first, then the function itself, without brackets."},
+     {t:"`plus.addEventListener(\"click\", addOne);`", ok:true, why:"The event name `\"click\"` comes first, then the function itself, without parentheses."},
      {t:"`plus.addEventListener(\"onclick\", addOne);`", why:"The event is called `\"click\"`. `onclick` is the name of an old HTML attribute, so this listener never runs."},
-     {t:"`plus.addEventListener(\"click\", addOne());`", why:"The brackets call `addOne` once, at once, and pass its result instead of the function."},
+     {t:"`plus.addEventListener(\"click\", addOne());`", why:"The parentheses call `addOne` once, at once, and pass its result instead of the function."},
      {t:"`plus.addEventListener(addOne, \"click\");`", why:"The order matters: the event name first, then the function."}
    ]}
   ]

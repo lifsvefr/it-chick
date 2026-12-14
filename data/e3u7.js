@@ -718,7 +718,7 @@ ICA.addUnit({
             {t:"先生にほめられて、うれしかったです。", b:0, why:"The teacher (に) praised me: “I was praised, and I was happy.” A passive."},
             {t:"この[漢字]{かんじ}は[子]{こ}どもでも[覚]{おぼ}えられます。", b:1, why:"でも means “even”: “Even children can learn this kanji.” A potential."},
             {t:"[知]{し}らない人に[写真]{しゃしん}を見られました。", b:0, why:"A stranger (に) saw my photos, and I minded. A passive."},
-            {t:"ここから[富士山]{ふじさん}が見られます。", b:1, why:"“You can see Mt Fuji from here.” が marks what can be seen: a potential."}
+            {t:"ここから[富士山]{ふじさん}が見られます。", b:1, why:"“You can see Mount Fuji from here.” が marks what can be seen: a potential."}
           ]
         },
         {
@@ -846,7 +846,7 @@ ICA.addUnit({
           h:"Two forms to watch",
           body:[
             {
-              key:"From the ない-form: godan ない → せる (書かない → 書かせる); ichidan ない → させる (食べない → 食べさせる). It is the passive pattern with せ for れ: 書かれる / 書かせる, 食べられる / 食べさせる, される / させる, [来]{こ}られる / [来]{こ}させる."
+              key:"From the ない-form: godan ない → せる (書かない → 書かせる); ichidan ない → させる (食べない → 食べさせる). It is the passive pattern with せ for れ: 書かれる and 書かせる, 食べられる and 食べさせる, される and させる, [来]{こ}られる and [来]{こ}させる."
             },
             "Like the passive, every causative verb is an ichidan verb: 書かせます, 書かせました, 書かせて, 書かせない.",
             "話させる looks as if it has an extra さ, but it doesn’t: the さ belongs to the stem, as in 話さない. Only ichidan verbs, する and [来]{く}る add さ themselves.",
@@ -919,7 +919,7 @@ ICA.addUnit({
         {
           h:"Asking more politely",
           body:[
-            "To ask more politely, for example a manager or a teacher, use ～させていただけませんか (“could you possibly let me…?”), with いただく, the humble verb for “receive”:",
+            "To ask more politely, for example to a manager or a teacher, use ～させていただけませんか (“could you possibly let me…?”), with いただく, the humble verb for “receive”:",
             {ex:"[明日]{あした}、[休]{やす}ませていただけませんか。\nCould I possibly take tomorrow off?", label:"More polite"},
             "Compare ～てもいいですか from Unit 3: [帰]{かえ}ってもいいですか asks “May I go home?”. [帰]{かえ}らせてください is a request to be allowed, and it sounds a little more insistent. Both are polite.",
             "You will also hear ～させていただきます in formal speech: [説明]{せつめい}させていただきます (“allow me to explain”). It is correct, but used too often it sounds stiff."
@@ -1782,7 +1782,7 @@ ICA.addUnit({
             {t:"まりやさんは[元気]{げんき}そうです。", b:0, why:"The bare stem [元気]{げんき} + そう: Mariya looks well."},
             {t:"まりやさんは[元気]{げんき}だそうです。", b:1, why:"[元気]{げんき}だ + そうです: I hear Mariya is well."},
             {t:"その[本]{ほん}、よさそうですね。", b:0, why:"いい → よさそう: that book looks good."},
-            {t:"[来週]{らいしゅう}は休みだそうです。", b:1, why:"Noun + だ + そうです: I hear next week is a holiday."}
+            {t:"[来週]{らいしゅう}は休みだそうです。", b:1, why:"Noun + だ + そうです: I hear next week is a break."}
           ]
         },
         {
@@ -1921,7 +1921,7 @@ ICA.addUnit({
           h:"“Like”: ような and みたいな",
           body:[
             "**Answers to Your turn 1.** 1 [留守]{るす}のようです・[留守]{るす}みたいです. 2 [静]{しず}かなようです・[静]{しず}かみたいです. 3 [疲]{つか}れているようです・[疲]{つか}れているみたいです. 4 高いようです・高いみたいです. Only nouns and な-adjectives change: の and な with よう, nothing with みたい.",
-            "Both also mean **“like”**, for comparisons. Before a noun they become ような / みたいな, and before a verb or adjective ように / みたいに:",
+            "Both also mean **“like”**, for comparisons. Before a noun they become ような or みたいな, and before a verb or adjective ように or みたいに:",
             {
               ex:"[夢]{ゆめ}のようです。／[夢]{ゆめ}みたいです。\nIt’s like a dream.\n\n[雪]{ゆき}のような[白]{しろ}い[花]{はな}\n[雪]{ゆき}みたいな白い[花]{はな}\na flower as white as snow\n\nロドリゴさんは[歌手]{かしゅ}みたいに[上手]{じょうず}に[歌]{うた}います。\nRodrigo sings beautifully, like a professional singer.",
               label:"よう and みたい for “like”"
@@ -1974,10 +1974,10 @@ ICA.addUnit({
               table:[
                 ["Pattern", "Based on", "Attaches to"],
                 ["～そう (appearance)", "what you see now; a prediction", "ます stem; adjective stem"],
-                ["～そうだ (hearsay)", "what you were told or read", "plain form; noun / な-adj + だ"],
+                ["～そうだ (hearsay)", "what you were told or read", "plain form; nouns and な-adjectives + だ"],
                 ["～ようだ", "your conclusion from clues; “like”", "plain form; な-adj + な; noun + の"],
-                ["～みたい", "the same as ようだ, in conversation", "plain form; noun / な-adj directly"],
-                ["～らしい", "what you heard or read suggests; “typical of”", "plain form; noun / な-adj directly"]
+                ["～みたい", "the same as ようだ, in conversation", "plain form; nouns and な-adjectives directly"],
+                ["～らしい", "what you heard or read suggests; “typical of”", "plain form; nouns and な-adjectives directly"]
               ]
             },
             "The patterns overlap in real use, especially ようだ, みたい and らしい, and native speakers don’t always agree on the borders. Go by how you know: what you see now (そう), what you were told (そうだ), what you worked out (ようだ, みたい), what people say (らしい)."
@@ -2419,12 +2419,12 @@ ICA.addUnit({
           type:"match",
           q:"Match each transitive verb to its intransitive partner.",
           pairs:[
-            ["[閉]{し}める (close something)", "[閉]{し}まる", "-eru / -aru: [閉]{し}める・[閉]{し}まる."],
+            ["[閉]{し}める (close something)", "[閉]{し}まる", "-eru and -aru: [閉]{し}める・[閉]{し}まる."],
             ["[出]{だ}す (take out)", "[出]{で}る", "The reading changes: だす・でる."],
             ["[壊]{こわ}す (break something)", "[壊]{こわ}れる", "～す / ～れる: [壊]{こわ}す・[壊]{こわ}れる."],
             ["[入]{い}れる (put in)", "[入]{はい}る", "The reading changes: いれる・はいる."],
-            ["[起]{お}こす (wake someone up)", "[起]{お}きる", "-osu / -iru: [起]{お}こす・[起]{お}きる."],
-            ["見つける (find)", "見つかる", "-eru / -aru: 見つける・見つかる."]
+            ["[起]{お}こす (wake someone up)", "[起]{お}きる", "-osu and -iru: [起]{お}こす・[起]{お}きる."],
+            ["見つける (find)", "見つかる", "-eru and -aru: 見つける・見つかる."]
           ]
         },
         {
@@ -2469,7 +2469,7 @@ ICA.addUnit({
           id:"e3u7-l4-x9",
           after:7,
           type:"type",
-          q:"Type the verb in hiragana, polite past: “The door closed in the wind.” 「[風]{かぜ}で、ドアが（　）。」 ([閉]{し}める / [閉]{し}まる)",
+          q:"Type the verb in hiragana, polite past: “The door closed in the wind.” 「[風]{かぜ}で、ドアが（　）。」 ([閉]{し}める or [閉]{し}まる)",
           answer:"しまりました",
           wrongs:[
             {
@@ -2537,7 +2537,7 @@ ICA.addUnit({
           id:"e3u7-l4-x11",
           after:10,
           type:"type",
-          q:"Cheska takes a glass out of the cupboard: “Oh, this glass is broken.” Type the て-form in hiragana: 「あ、このコップ、（　）いますね。」 ([割]{わ}る / [割]{わ}れる)",
+          q:"Cheska takes a glass out of the cupboard: “Oh, this glass is broken.” Type the て-form in hiragana: 「あ、このコップ、（　）いますね。」 ([割]{わ}る or [割]{わ}れる)",
           answer:"われて",
           wrongs:[
             {
@@ -2760,7 +2760,7 @@ ICA.addUnit({
           id:"e3u7-l4-x10",
           after:1,
           type:"type",
-          q:"Before a trip, Mariya checks her bag: “The map is already in the bag (I put it there).” Type the て-form in hiragana: 「[地図]{ちず}は、もうかばんに（　）あります。」 ([入]{い}れる / [入]{はい}る)",
+          q:"Before a trip, Mariya checks her bag: “The map is already in the bag (I put it there).” Type the て-form in hiragana: 「[地図]{ちず}は、もうかばんに（　）あります。」 ([入]{い}れる or [入]{はい}る)",
           answer:"いれて",
           wrongs:[
             {v:"はいって", why:"～てある needs a transitive verb, one that someone does to something: [入]{い}れる. With [入]{はい}る, say かばんに[入]{はい}っています."},
@@ -2916,7 +2916,7 @@ ICA.addUnit({
             write:"ここに「…」と書いてあります。"
           }
         ],
-        proof:"Three ～ておきました / ～てあります pairs about real preparations, and three signs you read with ～と書いてあります."
+        proof:"Three pairs of ～ておきました and ～てあります sentences about real preparations, and three signs you read with ～と書いてあります."
       }
     },
     {
@@ -2956,7 +2956,7 @@ ICA.addUnit({
           h:"One stem, several patterns",
           body:[
             {
-              lead:"Each pattern in this lesson attaches to the ます stem you know from Unit 2: [書]{か}きます → 書き. Learn the stem once and you have all five."
+              lead:"Each pattern in this lesson and the next attaches to the ます stem you know from Unit 2: [書]{か}きます → 書き. Learn the stem once and you have all five."
             },
             {
               fig:"<svg viewBox=\"0 0 340 294\"><defs><marker id=\"e3u7a9\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"20\" text-anchor=\"middle\">One stem, five patterns</text><rect class=\"d-gold\" x=\"6\" y=\"124\" width=\"100\" height=\"60\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"148\" text-anchor=\"middle\">かきます</text><text x=\"56\" y=\"170\" text-anchor=\"middle\">→ かき</text><path class=\"d-ink\" d=\"M106 136L148 58\" stroke-width=\"1.5\" marker-end=\"url(#e3u7a9)\"/><path class=\"d-ink\" d=\"M106 146L148 108\" stroke-width=\"1.5\" marker-end=\"url(#e3u7a9)\"/><path class=\"d-ink\" d=\"M106 154L148 160\" stroke-width=\"1.5\" marker-end=\"url(#e3u7a9)\"/><path class=\"d-ink\" d=\"M106 162L148 210\" stroke-width=\"1.5\" marker-end=\"url(#e3u7a9)\"/><path class=\"d-ink\" d=\"M106 172L148 262\" stroke-width=\"1.5\" marker-end=\"url(#e3u7a9)\"/><rect class=\"d-panel\" x=\"150\" y=\"34\" width=\"184\" height=\"44\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"160\" y=\"52\">かきすぎる</text><text class=\"s\" x=\"160\" y=\"70\">write too much</text><rect class=\"d-panel\" x=\"150\" y=\"86\" width=\"184\" height=\"44\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"160\" y=\"104\">かきやすい</text><text class=\"s\" x=\"160\" y=\"122\">easy to write</text><rect class=\"d-panel\" x=\"150\" y=\"138\" width=\"184\" height=\"44\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"160\" y=\"156\">かきにくい</text><text class=\"s\" x=\"160\" y=\"174\">hard to write</text><rect class=\"d-panel\" x=\"150\" y=\"190\" width=\"184\" height=\"44\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"160\" y=\"208\">かきかた</text><text class=\"s\" x=\"160\" y=\"226\">the way to write (a noun)</text><rect class=\"d-panel\" x=\"150\" y=\"242\" width=\"184\" height=\"44\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"160\" y=\"260\">かきたがる</text><text class=\"s\" x=\"160\" y=\"278\">someone wants to write</text></svg>",
@@ -3335,7 +3335,7 @@ ICA.addUnit({
         {
           h:"を, not が, and other がる verbs",
           body:[
-            "With たい, the object can take が or を ([水]{みず}が[飲]{の}みたい / 水を[飲]{の}みたい). With たがる it is always を: 水を[飲]{の}みたがっている (✗ 水が[飲]{の}みたがっている). The same がる turns some feeling adjectives into verbs: [寒]{さむ}がる (feel cold, act cold), [欲]{ほ}しがる (want something): そうたくんは[新]{あたら}しいゲームを[欲]{ほ}しがっています."
+            "With たい, the object can take が or を ([水]{みず}が[飲]{の}みたい or 水を[飲]{の}みたい). With たがる it is always を: 水を[飲]{の}みたがっている (✗ 水が[飲]{の}みたがっている). The same がる turns some feeling adjectives into verbs: [寒]{さむ}がる (feel cold, act cold), [欲]{ほ}しがる (want something): そうたくんは[新]{あたら}しいゲームを[欲]{ほ}しがっています."
           ]
         },
         {
@@ -3377,7 +3377,7 @@ ICA.addUnit({
           body:[
             {
               list:[
-                "**[切]{き}りにくい / [切]{き}りやすい**: hard and easy to cut, on the ます stem [切]{き}り.",
+                "**[切]{き}りにくい and [切]{き}りやすい**: hard and easy to cut, on the ます stem [切]{き}り.",
                 "**[持]{も}ち[方]{かた}**: the way of holding; **[作]{つく}り[方]{かた}**: the way of making, here “the recipe”.",
                 "**[太]{ふと}すぎる？**: too thick, with a rising voice as a casual question.",
                 "**食べたがってる**: Rodrigo describes his mother’s wish with ～たがっている (casual ～たがってる), not ～たい."
@@ -3591,13 +3591,13 @@ ICA.addUnit({
       hook:{
         q:"Aoi posts in the house group chat: 「コンビニ[行]{い}ってくるね。」 What does she mean?",
         options:[
-          "I’m popping out to the convenience store (and I’ll be back).",
+          "I’m stepping out to the convenience store (and I’ll be back).",
           "Please come to the convenience store.",
           "I’ve just come back from the convenience store.",
           "I’m going to the convenience store and staying there."
         ],
         answer:0,
-        reveal:"**I’m popping out to the convenience store.** ～てくる after a verb can mean “go and do something, then come back”. It is the same くる as in いってきます, which literally means “I’ll go and come back”. This lesson covers ～てくる and ～ていく, which add direction to a verb, and also describe change over time."
+        reveal:"**I’m stepping out to the convenience store.** ～てくる after a verb can mean “go and do something, then come back”. It is the same くる as in いってきます, which literally means “I’ll go and come back”. This lesson covers ～てくる and ～ていく, which add direction to a verb, and also describe change over time."
       },
       goals:[
         "Use ～てくる and ～ていく for direction: toward you ([持]{も}ってくる) and away ([持]{も}っていく)",
@@ -3673,7 +3673,7 @@ ICA.addUnit({
         {
           h:"Stepping out at work, and buying on the way",
           body:[
-            "At work you will hear the same pattern when someone steps out for a short while: [昼]{ひる}ご[飯]{はん}を[食]{た}べてきます (I’m going to get lunch), ちょっと[銀行]{ぎんこう}に[行]{い}ってきます (I’m just popping to the bank). Both promise that the speaker will be back, which is exactly what ～てくる says.",
+            "At work you will hear the same pattern when someone steps out for a short while: [昼]{ひる}ご[飯]{はん}を[食]{た}べてきます (I’m going to get lunch), ちょっと[銀行]{ぎんこう}に[行]{い}ってきます (I’m just running to the bank). Both promise that the speaker will be back, which is exactly what ～てくる says.",
             "Compare [買]{か}ってくる (go and buy, then come back) with [買]{か}っていく (buy and take it with you, somewhere else): ケーキを[買]{か}っていきます means you will buy a cake on the way and take it there."
           ]
         },
@@ -3702,7 +3702,7 @@ ICA.addUnit({
                 ["direction: toward here", "本を[持]{も}ってきた", "brought a book"],
                 ["go, do, come back", "パンを[買]{か}ってくる", "go and buy bread"],
                 ["an action toward me", "メッセージを[送]{おく}ってきた", "sent me a message"],
-                ["change up to now", "日本の[生活]{せいかつ}に[慣]{な}れてきた", "have got used to life in Japan"],
+                ["change up to now", "日本の[生活]{せいかつ}に[慣]{な}れてきた", "have gotten used to life in Japan"],
                 ["a start", "雨が[降]{ふ}ってきた", "it’s started to rain"]
               ]
             },
@@ -4012,7 +4012,7 @@ ICA.addUnit({
           body:[
             "Two other ways you will meet: どうか can be left out ([来]{く}るか、分かりません), and you can list both answers: [来]{く}るか[来]{こ}ないか、分かりません (whether they’ll come or not).",
             "Any plain form can go inside, including the past and the negative: [宿題]{しゅくだい}を[出]{だ}したかどうか[覚]{おぼ}えていません (I don’t remember whether I handed in the homework), [誰]{だれ}が[来]{こ}なかったか[知]{し}っていますか (Do you know who didn’t come?).",
-            {key:"A question word inside → ～か. No question word (yes or no) → ～かどうか. Never both: ✗ 何時かどうか."}
+            {key:"With a question word inside, use ～か. With no question word (a yes-or-no question), use ～かどうか. Never use both: ✗ 何時かどうか."}
           ]
         },
         {
@@ -4296,10 +4296,10 @@ ICA.addUnit({
             "Join each pair of actions with ～ながら. The main action is given second, so it goes last.",
             {
               ol:[
-                "listen to the radio / cook (聞く; [料理]{りょうり}する)",
-                "walk / talk (let’s…) ([歩]{ある}く; 話す)",
-                "work / study at a language school ([働]{はたら}く; [日本語学校]{にほんごがっこう}で[勉強]{べんきょう}する)",
-                "drink coffee / read the newspaper ([飲]{の}む; [新聞]{しんぶん}を[読]{よ}む)"
+                "listen to the radio, and cook (聞く; [料理]{りょうり}する)",
+                "walk, and talk (let’s…) ([歩]{ある}く; 話す)",
+                "work, and study at a language school ([働]{はたら}く; [日本語学校]{にほんごがっこう}で[勉強]{べんきょう}する)",
+                "drink coffee, and read the newspaper ([飲]{の}む; [新聞]{しんぶん}を[読]{よ}む)"
               ]
             },
             "The answers are at the start of the next part."
@@ -4396,7 +4396,7 @@ ICA.addUnit({
           h:"A single し, and polite し",
           body:[
             "Notice the だ after nouns and な-adjectives, the opposite of のに, which takes な. And notice も: it often appears with し, meaning “also”.",
-            "A single し hints that there are other reasons you aren’t saying: [時間]{じかん}もないし、今日はやめておきます (I don’t have time anyway, so I’ll give it a miss today). It sounds softer than giving one reason with から.",
+            "A single し hints that there are other reasons you aren’t saying: [時間]{じかん}もないし、今日はやめておきます (I don’t have time anyway, so I’ll skip it today). It sounds softer than giving one reason with から.",
             "In polite speech you can use です and ます before し: [安]{やす}いですし、[駅]{えき}からも[近]{ちか}いですし…"
           ]
         },
@@ -4481,7 +4481,7 @@ ICA.addUnit({
           id:"e3u7-l5-x2",
           after:4,
           type:"mcq",
-          q:"Complete the sentence: [一生懸命]{いっしょうけんめい}[勉強]{べんきょう}した（　）、[試験]{しけん}に[落]{お}ちました。 ([一生懸命]{いっしょうけんめい} = very hard; [落]{お}ちる = fail)",
+          q:"Complete the sentence: [一生懸命]{いっしょうけんめい}[勉強]{べんきょう}した（　）、[試験]{しけん}に[落]{お}ちました。 ([一生懸命]{いっしょうけんめい}, very hard; [落]{お}ちる, fail)",
           options:[
             {t:"のに", ok:true, why:"“Even though I studied very hard, I failed the exam”: the result is the opposite of what was expected."},
             {t:"から", why:"から gives a reason: “I failed because I studied hard”, which makes no sense."},
@@ -4539,7 +4539,7 @@ ICA.addUnit({
           id:"e3u7-l5-x5",
           after:9,
           type:"mcq",
-          q:"「このアパートは[駅]{えき}から[近]{ちか}いし、[家賃]{やちん}も[安]{やす}いし、いいですね。」 ([家賃]{やちん} = rent) What is the speaker doing?",
+          q:"「このアパートは[駅]{えき}から[近]{ちか}いし、[家賃]{やちん}も[安]{やす}いし、いいですね。」 ([家賃]{やちん}, rent) What is the speaker doing?",
           options:[
             {t:"Giving several reasons why the apartment is good", ok:true, why:"し lists reasons one after another, and も adds “also”."},
             {t:"Saying the apartment is close but expensive", why:"[安]{やす}い means cheap, and し lists points that point the same way."},
@@ -4610,7 +4610,7 @@ ICA.addUnit({
       title:"Polite speech basics: respectful and humble verbs",
       minutes:55,
       read:[
-        {book:"taekim", where:"Special Expressions, “Honorific and Humble Forms”", note:"Tables of the special verbs and the お～になる / お～する patterns."},
+        {book:"taekim", where:"Special Expressions, “Honorific and Humble Forms”", note:"Tables of the special verbs and the お～になる and お～する patterns."},
         {
           book:"irodori",
           where:"Pre-Intermediate, Lessons 8, 11, 12, 16 and 18 on respectful and humble expressions",
@@ -4798,10 +4798,10 @@ ICA.addUnit({
           body:[
             "Keigo also depends on **groups**. When you speak to someone outside your group, such as a customer or a caller from another company, you treat your own colleagues, your boss and your family as part of your side. That means no respectful verbs and no さん for them. This is the idea of [[uchi-soto|ウチ・ソト]] (inside and outside).",
             {
-              ex:"[浜田]{はまだ}はただいま[出]{で}かけております。\nMrs. Hamada is out at the moment.\n(said by Aoi at her grandmother's tea shop, to a supplier on the phone)",
+              ex:"[浜田]{はまだ}はただいま[出]{で}かけております。\nMrs. Hamada is out at the moment.\n(said by Aoi at her grandmother’s tea shop, to a supplier on the phone)",
               label:"ウチ・ソト"
             },
-            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on store business, the owner is on Aoi's side, so the name goes bare and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
+            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on store business, the owner is on Aoi’s side, so the name goes bare and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
           ]
         },
         {
@@ -4978,7 +4978,7 @@ ICA.addUnit({
             how:[
               "Write a self-introduction with humble verbs, and three polite questions for a teacher, host or customer with respectful verbs.",
               "Model: [私]{わたし}は…と[申]{もう}します。…から[参]{まい}りました。どうぞよろしくお[願]{ねが}いいたします。 何を[召]{め}し[上]{あ}がりますか。いついらっしゃいますか。",
-              "Check every verb against the table: respectful for them, humble for you · いらっしゃいます, not いらっしゃります.",
+              "Check every verb against the table: respectful verbs for them, humble verbs for you. Write いらっしゃいます, not いらっしゃります.",
               "Read them aloud until they feel natural."
             ],
             write:"Self-introduction… Three questions…"
@@ -5353,7 +5353,7 @@ ICA.addUnit({
         builder:[
           {
             table:[
-              ["Pattern", "Verb", "い-adjective", "な-adjective / noun"],
+              ["Pattern", "Verb", "い-adjective", "な-adjective or noun"],
               ["そう (looks)", "[降]{ふ}りそう", "[高]{たか}そう", "[元気]{げんき}そう / (none)"],
               ["そうだ (I hear)", "[降]{ふ}るそうだ", "高いそうだ", "[元気]{げんき}だそうだ / [雨]{あめ}だそうだ"],
               ["ようだ", "[降]{ふ}るようだ", "高いようだ", "[元気]{げんき}なようだ / 雨のようだ"],
@@ -5363,7 +5363,7 @@ ICA.addUnit({
           },
           "**Appearance そう:** いい → よさそう, ない → なさそう, 高くない → 高くなさそう. It conjugates like a な-adjective (おいしそうなパン, [楽]{たの}しそうに). Not with nouns, and usually not for what you can plainly see (この[花]{はな}はきれいです rather than きれいそう). かわいそう is a separate word: “poor thing”.",
           "**Hearsay そうだ:** name the source with によると or の[話]{はなし}では. そうだ itself never changes: [降]{ふ}ったそうです, [降]{ふ}らないそうです, never [降]{ふ}るそうでした.",
-          "**ようだ and みたい:** your conclusion from clues; also “like” in comparisons ([夢]{ゆめ}のようです, [夢]{ゆめ}みたいです; ような / みたいな before nouns). みたい is conversational, ようだ more formal.",
+          "**ようだ and みたい:** your conclusion from clues; also “like” in comparisons ([夢]{ゆめ}のようです, [夢]{ゆめ}みたいです; ような or みたいな before nouns). みたい is conversational, ようだ more formal.",
           "**らしい:** a conclusion from what you heard or read, said with some distance; after a noun, also “typical of” ([春]{はる}らしい[天気]{てんき}). It conjugates like an い-adjective.",
           "**Before nouns and verbs.** そう and みたい work like な-adjectives (おいしそうなパン, [楽]{たの}しそうに, [夢]{ゆめ}みたいな話); よう does too ([夢]{ゆめ}のような話, [雪]{ゆき}のように); らしい works like an い-adjective ([春]{はる}らしい天気, らしくない).",
           "**How to choose.** Ask how you know. If you are looking at it, use appearance そう. If someone told you, use hearsay そうだ. If you worked it out from clues, use ようだ (or みたい in conversation). If it is something going around, or you want some distance, use らしい."
@@ -5553,7 +5553,7 @@ ICA.addUnit({
           "**What they share.** Most of these patterns attach to plain forms or to verb stems, which is why Unit 5’s plain forms matter so much at this level. Nouns and な-adjectives are the usual trouble spots: check whether the pattern wants だ, な, の or nothing."
         ],
         pro:[
-          "**Near neighbors to keep apart.** Passive and potential ([食]{た}べられる), appearance and hearsay (おいしそう / おいしいそう), ～ている and ～てある, ～のに and ～けど, ～ながら (one person) and ～[間]{あいだ} (two people), and respectful and humble verbs. JLPT grammar questions ask you to choose the right form for a gap or to put parts of a sentence in order ({{jlpt-overview}}), so practice choosing between such pairs in context.",
+          "**Near neighbors to keep apart.** Passive and potential ([食]{た}べられる), appearance and hearsay (おいしそう and おいしいそう), ～ている and ～てある, ～のに and ～けど, ～ながら (one person) and ～[間]{あいだ} (two people), and respectful and humble verbs. JLPT grammar questions ask you to choose the right form for a gap or to put parts of a sentence in order ({{jlpt-overview}}), so practice choosing between such pairs in context.",
           "**Form families.** The passive, causative and potential are all built on verb stems in similar ways and all become ichidan verbs: [書]{か}かれる, 書かせる, 書ける. Practicing them side by side, verb by verb, is more efficient than learning them one at a time.",
           "**Particles before のに and し.** Nouns and な-adjectives take な before のに (and ので) but だ before し (and から). It is a small detail that tests like to check.",
           "**Edges of the list.** Some patterns appear at N4 in one source and at N3 in another, for example the causative-passive, ～らしい meaning “typical of”, and keigo beyond the basic verbs. This track teaches them at N4 at a recognition level. Don’t worry if your textbook draws the line elsewhere.",
@@ -5614,7 +5614,7 @@ ICA.addUnit({
           {
             list:[
               "**～すぎる**: too much. Also after adjectives: [高]{たか}すぎる, [静]{しず}かすぎる.",
-              "**～やすい / ～にくい**: easy / hard to. They work like い-adjectives.",
+              "**～やすい and ～にくい**: easy to and hard to. They work like い-adjectives.",
               "**～[方]{かた}**: the way to. It makes a noun, so を becomes の.",
               "**～たがる**: someone else wants to. Not for yourself."
             ]
@@ -5638,14 +5638,14 @@ ICA.addUnit({
           "～やすい also means “tends to”: [割]{わ}れやすい (breaks easily), [風邪]{かぜ}をひきやすい. ～にくい is “hard but possible”; the potential negative (読めない) is “can’t”. Don’t confuse やすい with [安]{やす}い (cheap) or [易]{やさ}しい (easy).",
           "～[方]{かた} (かた) is not ～ほう in ～たほうがいい. A destination keeps its particle and adds の: [駅]{えき}への[行]{い}き[方]{かた}.",
           {h:"Talking about other people’s wishes"},
-          "Japanese avoids stating someone else’s feelings as fact. Use ～たがっている (signs you can see), ～たいと[言]{い}っていました (what they said) or ～たいそうです / ～たいらしいです (what you heard). ～たがる sounds as if you are describing a child, so avoid it about people above you, and never use it to the person themselves.",
+          "Japanese avoids stating someone else’s feelings as fact. Use ～たがっている (signs you can see), ～たいと[言]{い}っていました (what they said) or ～たいそうです and ～たいらしいです (what you heard). ～たがる sounds as if you are describing a child, so avoid it about people above you, and never use it to the person themselves.",
           "The same がる appears with some feeling adjectives: [寒]{さむ}がる, [怖]{こわ}がる, [欲]{ほ}しがる. With all of them, the object takes を: [新]{あたら}しいゲームを[欲]{ほ}しがっている."
         ],
         pro:[
           "**すぎる with negatives.** For a verb, “not … enough” is usually said another way ([野菜]{やさい}が[足]{た}りない, not enough vegetables), though ～なさすぎる exists in speech ([寝]{ね}なさすぎ, not sleeping enough). With adjectives, なさすぎる is standard: [自信]{じしん}がなさすぎる (far too little confidence).",
           "**Slang praise.** Younger speakers use ～すぎる as an intensifier: かわいすぎる, おいしすぎ. It is informal and can sound childish in serious contexts.",
           "**～づらい and ～がたい.** Two more “hard to” endings appear at N3. ～づらい adds discomfort for the speaker: [言]{い}いづらい (awkward to say), [歩]{ある}きづらい (uncomfortable to walk in). ～がたい is formal and means “almost impossible”, mostly with verbs of thinking and feeling: [信]{しん}じがたい (hard to believe).",
-          "**[方]{かた} in compounds.** [仕方]{しかた}がない / しかたない (it can’t be helped) and やり[方]{かた} (way of doing it) are everyday words. In formal writing, ～[方法]{ほうほう} (method) replaces ～[方]{かた} for procedures: [申請]{しんせい}の[方法]{ほうほう} (how to apply).",
+          "**[方]{かた} in compounds.** [仕方]{しかた}がない (or しかたない; it can’t be helped) and やり[方]{かた} (way of doing it) are everyday words. In formal writing, ～[方法]{ほうほう} (method) replaces ～[方]{かた} for procedures: [申請]{しんせい}の[方法]{ほうほう} (how to apply).",
           "**たがる and the speaker.** ～たがる can describe yourself only when you look at yourself from outside, for example when you retell what others said about you as a child: [子]{こ}どものころ、[私]{わたし}はいつも[外]{そと}で[遊]{あそ}びたがっていたそうです (I’m told I always wanted to play outside). In everyday speech, keep it for others.",
           "**Respect.** About someone above you, report their wish with keigo: ～たいとおっしゃっていました. To the listener, ask ～たいですか only in casual or neutral situations; with guests, offer instead: お[茶]{ちゃ}はいかがですか, [何]{なに}かお[飲]{の}みになりますか."
         ]
@@ -5709,7 +5709,7 @@ ICA.addUnit({
         ],
         builder:[
           {h:"Direction"},
-          "[持]{も}ってくる / [持]{も}っていく (bring / take a thing), [連]{つ}れてくる / [連]{つ}れていく (bring / take a person), [帰]{かえ}ってくる (come back here). Japanese follows the speaker’s position more strictly than English: to a friend’s party you are going to, お[菓子]{かし}を[持]{も}っていきます, even where English says “I’ll bring”. ～てくる also marks actions toward you: [電話]{でんわ}をかけてきた (called me).",
+          "[持]{も}ってくる and [持]{も}っていく (bring and take a thing), [連]{つ}れてくる and [連]{つ}れていく (bring and take a person), [帰]{かえ}ってくる (come back here). Japanese follows the speaker’s position more strictly than English: to a friend’s party you are going to, お[菓子]{かし}を[持]{も}っていきます, even where English says “I’ll bring”. ～てくる also marks actions toward you: [電話]{でんわ}をかけてきた (called me).",
           {h:"Go and come back"},
           "[買]{か}ってくる, [見]{み}てくる, [行]{い}ってくる: do something elsewhere and return. Compare [買]{か}っていく: buy on the way and take it with you.",
           {h:"Change over time"},
@@ -5720,7 +5720,7 @@ ICA.addUnit({
               ["Kind", "Form", "Example"],
               ["question word", "plain form + か", "どこに[置]{お}いたか[覚]{おぼ}えていない"],
               ["yes-no", "plain form + かどうか", "行けるかどうか分からない"],
-              ["noun / な-adj", "no だ", "[何時]{なんじ}か, [大丈夫]{だいじょうぶ}かどうか"]
+              ["noun or な-adjective", "no だ", "[何時]{なんじ}か, [大丈夫]{だいじょうぶ}かどうか"]
             ]
           },
           "Inside the question, は often becomes が. どうか can be dropped ([来]{く}るか[分]{わ}からない), or both answers can be listed ([来]{く}るか[来]{こ}ないか)."
@@ -5851,7 +5851,7 @@ ICA.addUnit({
     },
     {
       id:"yasui-nikui",
-      term:"～やすい / ～にくい (easy / hard to)",
+      term:"～やすい and ～にくい (easy and hard to)",
       def:"The ます stem + やすい (easy to, tends to) or にくい (hard to): [読]{よ}みやすい, [書]{か}きにくい, [割]{わ}れやすい. The result is an い-adjective. にくい means hard but possible, unlike the potential negative.",
       codex:"degree-ease-way-wants"
     },
@@ -5870,7 +5870,7 @@ ICA.addUnit({
     {
       id:"te-kuru-te-iku",
       term:"～てくる / ～ていく",
-      def:"The て-form + くる (toward here, or a change up to now) or いく (away from here, or a change from now on): [持]{も}ってくる (bring), [持]{も}っていく (take), [寒]{さむ}くなってきた (it has got colder). ～てくる also means “go and do, then come back”.",
+      def:"The て-form + くる (toward here, or a change up to now) or いく (away from here, or a change from now on): [持]{も}ってくる (bring), [持]{も}っていく (take), [寒]{さむ}くなってきた (it has gotten colder). ～てくる also means “go and do, then come back”.",
       codex:"direction-and-embedded-questions"
     },
     {
@@ -6489,7 +6489,7 @@ ICA.addUnit({
       id:"e3u7-q47",
       lesson:"e3u7-l12",
       level:3,
-      q:"Aoi is answering the phone at her grandmother's tea shop. A supplier asks for the owner, Mrs. Hamada ([浜田]{はまだ}さん). She is out. What is the right reply?",
+      q:"Aoi is answering the phone at her grandmother’s tea shop. A supplier asks for the owner, Mrs. Hamada ([浜田]{はまだ}さん). She is out. What is the right reply?",
       options:[
         {
           t:"[浜田]{はまだ}はただいま[出]{で}かけております。",
@@ -6690,7 +6690,7 @@ ICA.addUnit({
       level:2,
       q:"Rodrigo says: 「[日本]{にほん}の[生活]{せいかつ}に、だいぶ[慣]{な}れてきました。」 What does he mean?",
       options:[
-        {t:"I’ve got quite used to life in Japan (over time, up to now).", ok:true, why:"～てきた with a change: it has been happening up to now."},
+        {t:"I’ve gotten quite used to life in Japan (over time, up to now).", ok:true, why:"～てきた with a change: it has been happening up to now."},
         {t:"I will get used to life in Japan from now on.", why:"That would be [慣]{な}れていくでしょう. ～てきた looks back to now."},
         {t:"I came to Japan to get used to life here.", why:"きました here is the helper ～てくる, not the verb “come” with a purpose."},
         {t:"I can’t get used to life in Japan.", why:"That would be [慣]{な}れられません. [慣]{な}れてきました is positive."}
@@ -6780,7 +6780,7 @@ ICA.addUnit({
       options:[
         {t:"に", ok:true, why:"書く already has an object with を ([報告書]{ほうこくしょ}を), so the person who writes takes に."},
         {t:"を", why:"There is already a を. Japanese avoids two を in one clause."},
-        {t:"が", why:"が would make Toby the one causing it."},
+        {t:"が", why:"が would make Tanaka-san the one causing it."},
         {t:"で", why:"で marks a place or a means, not the person who does the action."}
       ]
     },

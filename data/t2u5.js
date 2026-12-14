@@ -15,8 +15,8 @@ ICA.addUnit({
     {book:"ghdocs", where:"GitHub Pages → “What is GitHub Pages?”, “Creating a GitHub Pages site” and “GitHub Pages limits”", note:"The official articles. Lessons 3 to 6 name the exact troubleshooting and custom-domain articles."}
   ],
   lessons:[
-  /* ===================== LESSON 1 · Where websites live ===================== */
-  {id:"t2u5-l1", title:"Where websites live", minutes:60,
+  /* ===================== LESSON 1 · Where websites are kept ===================== */
+  {id:"t2u5-l1", title:"Where websites are kept", minutes:60,
    hook:{q:"Which of these could you host for free on GitHub Pages?", options:["A portfolio made of HTML, CSS and JavaScript files","An online store that takes card payments","A blog that runs on PHP and a database","All three, as long as the repository is public"], answer:0,
      reveal:"Only the portfolio. GitHub Pages hosts **static** sites: ready-made files that it sends as they are. It doesn’t run server languages such as PHP, and its rules say it isn’t for online businesses or stores. This lesson explains what hosting is and what static and dynamic mean. You also build three small pages that show what a static site can and can’t do."},
    goals:[
@@ -62,7 +62,7 @@ ICA.addUnit({
         "Look at the **Preview**. You should see the heading, the paragraph and a button: **Opening hours**.",
         "Tap the button. A new line appears under it: **Saturdays, 9:00 to 13:00**."
       ]},
-      "Your phone did all the work. If this page were on a static host, the host would only send the file once. The button would still work, even if the visitor lost the connection after the page loaded."
+      "Your device did all the work. If this page were on a static host, the host would only send the file once. The button would still work, even if the visitor lost the connection after the page loaded."
     ]},
     {h:"What a static site can’t keep", body:[
       "A static site can’t **keep** what visitors do or send, by itself. A count of likes, messages from a contact form, accounts and logins, comments, orders: all of these need to be stored somewhere, so that the next visitor can see them too. A static host only sends files. It never changes them.",
@@ -76,7 +76,7 @@ ICA.addUnit({
         "Now type a space at the end of any line of your code. The Preview builds the page again, just as a browser does when you reload a page.",
         "Look at the Preview: **Likes: 0**. The three likes are gone."
       ]},
-      "The number `3` was only in your browser’s memory, on your phone. It was never sent anywhere. A friend who opened the same page would see **Likes: 0** too.",
+      "The number `3` was only in your browser’s memory, on your device. It was never sent anywhere. A friend who opened the same page would see **Likes: 0** too.",
       {h:"Your turn 3"},
       "Now try a guestbook. Replace the counter’s lines in both tabs with these:",
       {code:'<label for="guest">Your name</label>\n<input id="guest">\n<button id="sign" type="button">Sign</button>\n<p id="signed">Signed by:</p>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
@@ -141,7 +141,7 @@ ICA.addUnit({
       {t:"A visitor’s browser loads the page and gets the new version once its cached copy expires", why:"Browsers may reuse saved copies for a while, so the change can take a little longer to appear for people who visited recently."}
     ]}
    ],
-   apply:{intro:"Plan the site you will publish in Lessons 3 and 4. This works with a notes app or paper, on a phone or a computer.", tasks:[
+   apply:{intro:"Plan the site you will publish in Lessons 3 and 4. Use a notes app or paper.", tasks:[
      {t:"Plan your site", how:[
        "Pick a real, small project. It could be a portfolio, a page for a club or class, a recipe collection, a family history page, or the garden page from this unit.",
        "List the pages it needs, for example: home and about. Two or three pages are enough for a first site.",
@@ -323,7 +323,7 @@ ICA.addUnit({
       ]},
       "A new repository can also have a **README**: a file called `README.md` that describes the project. GitHub shows it on the repository’s main page.",
       "Developers often send commits from their computer with a tool called Git. That comes in a later unit. Everything in this lesson works through the GitHub website.",
-      {warn:"On GitHub’s free plan, a repository must be **public** to publish with Pages. Anyone can read every file in it, and every earlier version of every file. Don’t upload anything you wouldn’t pin to a public noticeboard: no passwords, no member lists, no private notes."}
+      {warn:"On GitHub’s free plan, a repository must be **public** to publish with Pages. Anyone can read every file in it, and every earlier version of every file. Don’t upload anything you wouldn’t pin to a public bulletin board: no passwords, no member lists, no private notes."}
     ]},
     {h:"Write the page in the Lab first", body:[
       "Your first published page is the garden page you know, as a complete HTML file. Unit 2 showed the parts of a full page: the doctype, `<html lang=\"en\">`, a `<head>` with information about the page, and a `<body>` with the content.",
@@ -446,7 +446,7 @@ ICA.addUnit({
        "On GitHub, open `index.html` and select the pencil.",
        "Change the heading and paragraphs to your own project from the Lesson 1 plan. Change the `<title>` too.",
        "Commit with a clear message, such as `Use my own project text`.",
-       "Watch the run in **Actions** turn green, then open your site in a private tab on your phone. If you can, open it on a computer too."
+       "Watch the run in **Actions** turn green, then open your site in a private tab. If you can, check it on a phone and on a computer too."
      ], write:"Your site’s address, and how long the deploy took."}
    ], proof:"A live page at `https://your-username.github.io/garden-club/` (or your own repository name) with your own heading, title and text, and a commit history that shows at least three commits."},
    read:[
@@ -700,7 +700,7 @@ ICA.addUnit({
       {t:"The browser cached an old version", why:"The difference depends on the address’s depth, which points to path resolution, not caching."}
     ]}
    ],
-   apply:{intro:"Make your site sturdy against the mistakes from this lesson. Everything works through the GitHub website, on a phone or a computer.", tasks:[
+   apply:{intro:"Make your site sturdy against the mistakes from this lesson. You do everything through the GitHub website.", tasks:[
      {t:"A 404 page and a path check", how:[
        "If you haven’t yet, add `404.html` to your site, with paths that start with `/` and your repository’s name.",
        "Visit three made-up addresses on your site, one of them two folders deep (such as `…/a/b/c`). Your 404 page should appear with its styles each time.",
@@ -726,7 +726,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Read now, do it when you own a domain", body:[
-      {lead:"Your github.io address works and costs nothing. A domain of your own is like having your own street address instead of “care of a friend”."},
+      {lead:"Your github.io address works and costs nothing. A domain of your own is like having your own street address instead of using a friend’s address."},
       "You **don’t need to buy a domain**. Come back to the last Apply task on the day you own a domain.",
       "A [[domain-name|domain name]] such as `riverside-garden.org` is shorter and easier to say than `your-username.github.io/garden-club/`. It also **moves with you**: if you change host, you point the name at the new place, and every link, business card and bookmark keeps working. You can use it for email at the same name, too (with an email provider).",
       "It also costs money every year, and it brings a small responsibility. If you forget to renew it, or leave its settings pointing at a site you have deleted, things can go wrong. This lesson shows how to avoid both."
@@ -807,7 +807,7 @@ ICA.addUnit({
     ]},
     {h:"Waiting for DNS, and checking it", body:[
       "DNS answers are kept by computers around the world for up to each record’s TTL. So after a change, some people see the new answer at once and others see the old one for a while. GitHub allows up to 24 hours.",
-      "To see what the world sees, use an online DNS lookup tool, such as the one at `dns.google`. It works in a phone’s browser. Type the name and choose the record type (`A`, `CNAME` or `TXT`). If the answer matches what you created, DNS is done, even if your own phone still remembers the old answer. To check from your phone, switch from Wi-Fi to mobile data or ask someone on another network.",
+      "To see what the world sees, use an online DNS lookup tool, such as the one at `dns.google`. Type the name and choose the record type (`A`, `CNAME` or `TXT`). If the answer matches what you created, DNS is done, even if your own device still remembers the old answer. To check from your phone, switch from Wi-Fi to mobile data or ask someone on another network.",
       {table:[
         ["Message or symptom","What it usually means"],
         ["GitHub says the domain doesn’t point to GitHub Pages","Records missing, mistyped, or still spreading"],
@@ -828,7 +828,7 @@ ICA.addUnit({
     {id:"t2u5-l3-x2", type:"match", after:2, q:"Match each DNS record type with what it does.", pairs:[
       ["A","Points a name to an IPv4 address","GitHub Pages gives four IPv4 addresses for an apex domain."],
       ["AAAA","Points a name to an IPv6 address","Optional, alongside A records."],
-      ["CNAME","Makes a name an alias of another name","Used for `www` → `your-username.github.io`."],
+      ["CNAME","Makes a name an alias of another name","Used to make `www` an alias for `your-username.github.io`."],
       ["TXT","Holds text, for example to prove you control a domain","GitHub’s domain verification uses one."]
     ]},
     {id:"t2u5-l3-x5", type:"number", after:2, q:"A record has a TTL of 14400 seconds. After Lucía changes it, how many **hours** might a resolver keep giving out the old answer, at most?", answer:4, tol:0, unit:"hours", why:"14400 seconds ÷ 60 = 240 minutes; 240 ÷ 60 = **4 hours**. A resolver that cached the record just before the change may reuse it for that long.", wrongs:[
@@ -905,7 +905,7 @@ ICA.addUnit({
     {h:"How fast is your site? Measure first", body:[
       {lead:"People leave slow pages, especially on phones and on slow or expensive mobile data. Before you change anything, measure."},
       "The Lighthouse panel in a browser’s developer tools **needs a computer**.",
-      "**PageSpeed Insights** (`pagespeed.web.dev`) is a free tool from Google that works in any browser, including on a phone. Paste your page’s address and select **Analyze**. It tests the page as a phone and as a computer, and shows two kinds of results:",
+      "**PageSpeed Insights** (`pagespeed.web.dev`) is a free tool from Google that works in any browser. Paste your page’s address and select **Analyze**. It tests the page as a phone and as a computer, and shows two kinds of results:",
       {list:[
         "**Lab data** comes from [[lighthouse|Lighthouse]], a test that loads your page in a pretend phone or computer. It gives scores out of 100, for example for Performance and Accessibility. Google calls **90 or above good**, 50 to 89 “needs improvement”, and below 50 poor.",
         "**Field data** comes from real visitors who use Chrome, over the last 28 days. A small new site usually has none yet. That is normal."
@@ -925,7 +925,7 @@ ICA.addUnit({
     {h:"Resize, compress, choose a format", body:[
       {ol:[
         "**Resize** the photo to about the largest size the page shows it. MDN notes that very few people see any gain beyond twice the shown size, even on sharp screens. So twice the shown size is a sensible most.",
-        "**Compress** it: save it at a sensible quality. MDN suggests that a JPEG quality around 75% gives good results. Free tools such as **Squoosh** (`squoosh.app`) work in the browser, even on a phone, and show the result next to the original.",
+        "**Compress** it: save it at a sensible quality. MDN suggests that a JPEG quality around 75% gives good results. Free tools such as **Squoosh** (`squoosh.app`) work in the browser and show the result next to the original.",
         "**Choose the format** for the kind of picture:"
       ]},
       {table:[
@@ -990,13 +990,13 @@ ICA.addUnit({
       ["A photo where you want the smallest file current browsers support","AVIF, with a fallback","AVIF compresses better still; a `<picture>` fallback covers older browsers."]
     ]}
    ],
-   apply:{intro:"Use your site from Lessons 3 and 4. Make each change on GitHub (pencil → edit → commit) and check the live site after each deploy.", tasks:[
+   apply:{intro:"Use your site from Lessons 3 and 4. Make each change on GitHub (open the file, select the pencil, edit it and commit) and check the live site after each deploy.", tasks:[
      {t:"Measure your site", how:[
        "Open pagespeed.web.dev in any browser and paste your site’s address. Select **Analyze**.",
        "Note the **Mobile** Performance and Accessibility scores. Look at **Desktop** too.",
        "Read the first three suggestions under Performance. Which of them mention images?"
      ], write:"Your scores and the top suggestions, before you change anything."},
-     {t:"Shrink your photo and add it properly ", how:{
+     {t:"Shrink your photo and add it properly", how:{
        win:["**Windows 10 or 11:** open squoosh.app in your browser and drop in your large photo.","Under **Resize**, set the width to about twice the size your page shows it (for example 1600). Choose **WebP** or **MozJPEG** and a quality around 75. Compare the two halves of the preview. Note the new height.","Download it, rename it in lower case with hyphens (such as `raised-beds-1600.webp`), and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at (half the file’s size). Add the CSS rule for `img` to `style.css`."],
        mac:["Open squoosh.app in your browser and drop in your large photo.","Under **Resize**, set the width to about twice the size your page shows it (for example 1600). Choose **WebP** or **MozJPEG** and a quality around 75. Compare the two halves of the preview. Note the new height.","Download it, rename it in lower case with hyphens, and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at (half the file’s size). Add the CSS rule for `img` to `style.css`."],
        chromeos:["Open squoosh.app in Chrome and drop in your large photo from the Files app.","Under **Resize**, set the width to about twice the size your page shows it. Choose **WebP** or **MozJPEG**, quality around 75. Note the new height.","Download it, rename it in lower case with hyphens, and upload it to your `images` folder on GitHub.","Edit your page: change the `src`, and add `width` and `height` for the size it is **shown** at. Add the CSS rule for `img` to `style.css`."],
@@ -1254,7 +1254,7 @@ ICA.addUnit({
       "A [[broken-link|broken link]] leads to an error, usually a 404. Links to your **own** pages break when you rename or move a file, or change its capitals. Links to **other** sites break when those sites change or close.",
       {list:[
         "**Small site:** tap through every link yourself once a month.",
-        "**Bigger site:** use a link checker. The W3C Link Checker (`validator.w3.org/checklink`) is free and checks a page’s links for you; it works in a phone’s browser.",
+        "**Bigger site:** use a link checker. The W3C Link Checker (`validator.w3.org/checklink`) is free and checks a page’s links for you.",
         "**Fix** a broken link by updating the address, by linking to an archived copy, or by removing the link if the page is gone for good."
       ]},
       "**Renaming your own page?** Other sites, search engines and people’s bookmarks may still use the old address. GitHub Pages doesn’t let you set up automatic forwarding on the server. So the kind solution is to leave a small page at the old name that links to the new one:",
@@ -1287,7 +1287,7 @@ ICA.addUnit({
         "Open the file’s **History** and find the version you want, by its message and date.",
         "On that row, select the **<>** button (its label says something like “View code at this point”). GitHub shows the files as they were then.",
         "Open the file and copy all of it. The **Copy raw file** button above the file (two overlapping squares) copies the whole file at once, which is easiest on a phone. (On a narrow screen, it may be inside a **⋯** menu.)",
-        "Go back to the repository’s main page, so you are on the `main` branch again (GitHub won’t let you edit an old version). Open the current file, select the pencil, select all the text and paste over it. Commit with a message such as `Restore home page from 3 May`."
+        "Go back to the repository’s main page, so you are on the `main` branch again (GitHub won’t let you edit an old version). Open the current file, select the pencil, select all the text and paste over it. Commit with a message such as `Restore home page from May 3`."
       ]},
       "The mistake stays in the history too, and that is fine: history is a record, not a judgment.",
       {h:"Your turn 3"},
@@ -1348,7 +1348,7 @@ ICA.addUnit({
        "Tap every link on your site, or paste a page’s address into the W3C Link Checker (validator.w3.org/checklink). Fix anything broken.",
        "Add repeating reminders to your calendar. Every month: links, dates and events. Every three months: PageSpeed Insights, WAVE and a backup. Every year: the domain renewal, account access and the privacy note."
      ], write:"Broken links you found and fixed, and the reminders you set."},
-     {t:"Make a backup copy ", how:{
+     {t:"Make a backup copy", how:{
        win:["**Windows 10 or 11:** on your repository’s main page, select **Code → Download ZIP**.","Move the ZIP into a cloud storage folder (such as OneDrive) or onto a USB drive."],
        mac:["On your repository’s main page, select **Code → Download ZIP**.","Move the ZIP into a cloud storage folder (such as iCloud Drive) or onto an external drive."],
        chromeos:["On your repository’s main page, select **Code → Download ZIP**.","In the Files app, move the ZIP into Google Drive or onto an external drive."],
@@ -1473,7 +1473,7 @@ ICA.addUnit({
     ]},
     {id:"t2u5-l5-x8", type:"explain", after:4, q:"Someone commits a file containing an API key to a public GitHub repository, notices, and deletes the file in the next commit. Explain why the key is still exposed and what they must do.", size:"2–3 sentences", hint:"What does a repository remember?", model:"A public repository shows every file and every past version. Deleting a file only adds a new commit. The old version, key included, stays in the history where anyone can find it. So the key must be treated as stolen. They should revoke or change it at the service straight away, so the leaked key stops working. From then on, they should keep secrets out of the repository.", points:["Says the repository keeps every past version in its history", "Says deleting the file doesn’t remove the old version", "Says to treat the key as stolen and revoke or change it at the service", "Says never to commit secrets"]}
    ],
-   apply:{intro:"Check your own site for privacy and safety. All of this works in a browser on a phone or a computer.", tasks:[
+   apply:{intro:"Check your own site for privacy and safety. You can do all of it in a browser.", tasks:[
      {t:"A privacy and security check", how:[
        "Open every file in your repository, and the README. Remove anything personal or secret. If you find a secret, turn it off at its service first, then remove the file.",
        "Make sure two-factor authentication is on for GitHub, and for your registrar and any form service you use.",
@@ -1504,7 +1504,7 @@ ICA.addUnit({
   ],
   codex:[
    {id:"hosting-options", title:"Web hosting options", aka:["hosting","web host","free hosting","GitHub Pages","Netlify","Cloudflare Pages","shared hosting"], tags:["web","publishing"],
-    summary:"Where a website’s files live: free static hosts, paid hosting for dynamic sites, and how to compare them by limits, rules and real costs.",
+    summary:"Where a website’s files are kept: free static hosts, paid hosting for dynamic sites, and how to compare them by limits, rules and real costs.",
     levels:{
      starter:[
       "A website’s files have to be stored on a computer that is always on and connected, so anyone can visit at any time. Renting space on such a computer is called [[hosting]].",
@@ -1520,7 +1520,7 @@ ICA.addUnit({
       "Compare hosts on four things: what they can run, their limits, their rules, and their costs over time.",
       {table:[
         ["Host (free plan)","Publishing","Notable limits (as published, December 2026)"],
-        ["GitHub Pages","From a repository; web upload or Git","Public repositories on GitHub Free; site up to 1 GB; soft 100 GB/month bandwidth; 10-minute deploy timeout"],
+        ["GitHub Pages","From a repository; web upload or Git","Public repositories on GitHub Free; site up to 1 GB; a soft limit of 100 GB of bandwidth a month; deploys stop after 10 minutes"],
         ["Netlify","Git repository or file upload","300 credits a month; when they run out, the account’s projects pause until the next billing cycle. The pricing page lists form submissions among the things credits cover"],
         ["Cloudflare Pages","Git repository or Direct Upload","500 builds a month; 20,000 files per site"]
       ]},
@@ -1530,7 +1530,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Kinds of hosting, from least to most control:** website builders (hosted editor, no server access); static hosting and edge platforms (files served from a [[cdn|CDN]], optional serverless functions); shared hosting (a slice of a server, often with PHP and a database, managed by the host); virtual private servers (your own virtual machine: you install and patch everything); dedicated servers. More control means more responsibility for updates and security.",
-      "**Serverless functions** blur the static/dynamic line: Netlify and Cloudflare let a static site call small server-side functions on demand, billed by use. GitHub Pages has no server-side execution at all.",
+      "**Serverless functions** blur the line between static and dynamic sites: Netlify and Cloudflare let a static site call small server-side functions on demand, billed by use. GitHub Pages has no server-side execution at all.",
       "**Usage limits are soft or hard.** GitHub describes its bandwidth and build limits as soft: exceeding them may lead to rate limiting (HTTP 429), an email suggesting a CDN, or a request to move. Netlify’s free plan pauses projects when its credits run out. Cloudflare Pages counts builds and files.",
       "**Portability.** Keep the site’s source in a repository you control and the domain at a registrar you control. Then changing host is a matter of deploying elsewhere and updating DNS. Avoid features that only one host supports (form handling, redirects syntax, functions) unless they’re worth the lock-in.",
       "**Privacy and logs.** Every host logs requests to some degree. GitHub states that it logs and stores visitors’ IP addresses for Pages sites, for security. Mention your host in your privacy notice if your visitors would expect it."
@@ -1695,7 +1695,7 @@ ICA.addUnit({
       "**Before changing anything,** note the current records (a screenshot works), so you can put them back if something goes wrong."
      ],
      pro:[
-      "**Why no CNAME at the apex.** A CNAME can’t coexist with other records for the same name, and the apex always has SOA and NS records. Hence A/AAAA records at the apex, or a provider’s **ALIAS/ANAME** record (sometimes called CNAME flattening), which the provider resolves to addresses behind the scenes. GitHub supports ALIAS/ANAME pointing at `your-username.github.io` as an alternative to the four A records.",
+      "**Why no CNAME at the apex.** A CNAME can’t coexist with other records for the same name, and the apex always has SOA and NS records. So the apex uses A and AAAA records, or a provider’s **ALIAS** or **ANAME** record (sometimes called CNAME flattening), which the provider turns into addresses for you. GitHub supports an ALIAS or ANAME record pointing at `your-username.github.io` as an alternative to the four A records.",
       "**Stability.** GitHub notes that `www` subdomains are the most stable kind of custom domain because a CNAME follows any change to GitHub’s server addresses; apex A records would need updating by hand if those addresses changed.",
       "**Propagation is caching.** Nothing is pushed around the world: resolvers keep answers for the TTL, then ask again. Lowering a record’s TTL a day before a planned change shortens the wait during the switch. GitHub’s guidance allows up to 24 hours.",
       "**IPv6.** If you add AAAA records, keep the A records: IPv6 isn’t available on every network.",
@@ -1724,7 +1724,7 @@ ICA.addUnit({
       {table:[
         ["Problem","Fix"],
         ["“Certificate not yet created” for a long time","Remove the domain, type it again and save, to restart"],
-        ["Certificate never issues","Check for extra A/AAAA/ALIAS records at the apex or stray CNAMEs; a CAA record must allow `letsencrypt.org`"],
+        ["Certificate never issues","Check for extra A, AAAA or ALIAS records at the apex or stray CNAMEs; a CAA record must allow `letsencrypt.org`"],
         ["Domain too long","The full domain must be under 64 characters"],
         ["Padlock warning on some pages","Mixed content: change `http://` addresses in your HTML to `https://`"]
       ]},
@@ -1769,15 +1769,15 @@ ICA.addUnit({
       "PageSpeed Insights shows **field data** (real Chrome users over 28 days, when there’s enough) and **lab data** from [[lighthouse|Lighthouse]] (a simulated mid-range phone or a desktop). Lab scores vary between runs; use the suggestions.",
       {ex:"Kenji’s home page scores 48 on mobile. The first suggestion is “Properly size images”: a 5 MB banner photo shown 800 px wide. He resizes it to 1600 px, saves it as WebP at quality 75 (about 180 KB), adds width and height, and re-tests: 89. The second suggestion, a slow third-party font, is next.", label:"Worked example"},
       {list:[
-        "Photos: JPEG or WebP; screenshots and flat graphics: PNG or WebP; logos and icons: SVG. AVIF is smaller still.",
+        "Use JPEG or WebP for photos, PNG or WebP for screenshots and flat graphics, and SVG for logos and icons. AVIF files are smaller still.",
         "Give every `<img>` `width` and `height` attributes so space is reserved (protects CLS), and CSS `max-width: 100%; height: auto;` so it fits small screens.",
         "Add `loading=\"lazy\"` to images further down the page, not to the main image at the top.",
         "Compress with a tool such as Squoosh; MDN suggests JPEG quality around 75%.",
-        "Show a 16:9 photo at most about 1,000 px wide? A 2,000 px version covers sharp screens; anything bigger is waste."
+        "If a photo is shown at most about 1,000 px wide, a 2,000 px version covers sharp screens. Anything bigger is waste."
       ]}
      ],
      pro:[
-      "**Lab vs field.** Lighthouse can’t measure INP (no real user interacts), so it reports Total Blocking Time as a lab stand-in. web.dev stresses that only field data captures real experience; lab data is for diagnosis and catching regressions.",
+      "**Lab data and field data.** Lighthouse can’t measure INP (no real user interacts), so it reports Total Blocking Time as a lab stand-in. web.dev stresses that only field data captures real experience; lab data is for diagnosis and catching regressions.",
       "**Responsive images.** `srcset` with width descriptors plus `sizes` lets the browser pick a file to suit the screen and pixel density; `<picture>` with `<source type>` offers modern formats with a fallback. MDN notes that beyond 2× density few people see a difference, and that high-density screens tolerate stronger compression.",
       "**Priority.** The LCP image should load early: never lazy-load it, and consider `fetchpriority=\"high\"`. Defer non-essential scripts. Each third-party script, font or embed adds requests and can block rendering.",
       "**Caching.** Static hosts set cache headers for you; on GitHub Pages you can’t change them. After a deploy, visitors with cached copies may see old files briefly; renaming changed files (for example `style-v2.css`) forces fresh downloads.",
@@ -1813,7 +1813,7 @@ ICA.addUnit({
         "Google says it may use the meta description when it describes the page more accurately than on-page text; there’s no length limit, but snippets are truncated to fit.",
         "Google Search doesn’t use the `keywords` meta tag.",
         "The Open Graph protocol’s required properties are `og:title`, `og:type`, `og:image` and `og:url`. Use full `https://` addresses.",
-        "Favicons: `.ico`, `.png` or `.gif` (MDN); link with `<link rel=\"icon\">`. On a project site keep the path relative.",
+        "MDN lists `.ico`, `.png` and `.gif` as favicon formats. Link the icon with `<link rel=\"icon\">`, and on a project site keep the path relative.",
         "To see whether Google has your site, search `site:` plus your address. Google’s guide notes changes can take hours to months to show."
       ]},
       "**Write for people first.** A good description reads like a sentence a friend would say about the page, mentioning what makes it useful (opening times, a price, a date). Keyword lists in descriptions are discouraged by Google. Titles and descriptions are also what people read when deciding whether to click, so they matter even where search engines rewrite them. Check your preview by sharing the link with yourself in a chat app; remember apps cache previews, so a changed preview may take time to update."
@@ -1841,7 +1841,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Accessibility means people can use your site however they use the web: with a [[screen-reader|screen reader]], a keyboard instead of a mouse, magnified text, or voice control.",
-      "A first check takes ten minutes:",
+      "A first check has three steps:",
       {ol:[
         "Paste your address into **WAVE** (`wave.webaim.org`). It marks missing alt text, empty links, low contrast and more.",
         "Press [[kbd:Tab]] through the page on a computer. Can you always see where you are, and reach every link and button? (In Safari on a Mac, use [[kbd:Option]] + [[kbd:Tab]] to reach links, or turn on Settings → Advanced → Press Tab to highlight each item on a webpage.)",
@@ -1942,19 +1942,19 @@ ICA.addUnit({
       "**Secrets.** Never commit passwords, API keys or tokens. A deleted file stays in the history, so a leaked secret must be revoked and replaced. GitHub may block some recognized secrets at upload (push protection); don’t rely on it.",
       "**When it breaks, outside in:**",
       {ol:[
-        "Just you? Private window, mobile data, another device.",
-        "GitHub incident? githubstatus.com.",
-        "Failed deploy? Actions tab, read the log, re-run.",
-        "Recent change? Compare commits; restore from History.",
-        "Domain? Renewal, DNS records, `CNAME` file, certificate.",
-        "Still stuck? GitHub Community discussions, Pages category, with details."
+        "Is it just you? Try a private window, mobile data or another device.",
+        "Is GitHub having problems? Check githubstatus.com.",
+        "Did the deploy fail? Open the Actions tab, read the log and run it again.",
+        "Did a recent change break it? Compare the commits, and restore the file from History.",
+        "Is it the domain? Check the renewal, the DNS records, the `CNAME` file and the certificate.",
+        "Still stuck? Ask in the Pages category of the GitHub Community discussions, with details."
       ]},
       "**Content.** A “Last updated” line on pages with time-sensitive facts helps visitors judge freshness. Remove past events or move them to an archive page, so the home page always shows what’s current. Ask a friend to read the site once a year with fresh eyes."
      ],
      pro:[
       "**Re-running deploys.** From the run’s page: **Re-run jobs → Re-run failed jobs** or **Re-run all jobs**. Re-runs use the original commit and the original actor’s privileges; a run can be re-run up to 50 times, within 30 days. A new commit starts a fresh run instead.",
       "**Rewriting history.** Removing a secret from every past commit needs Git tooling (a later unit) and doesn’t help once the secret has been copied, so revocation comes first.",
-      "**Account security.** Two-step verification on GitHub (which GitHub requires for many contributors), the registrar and DNS provider, and any form service. Store recovery codes in a password manager. Review collaborators and deploy keys on the repository yearly.",
+      "**Account security.** Use two-step verification on GitHub (which GitHub requires for many contributors), on the registrar and DNS provider, and on any form service. Store recovery codes in a password manager. Review collaborators and deploy keys on the repository yearly.",
       "**Dependencies.** Pin outside scripts to a specific version, prefer self-hosting small libraries, and consider Subresource Integrity (`integrity` attribute) for scripts from a CDN, so a changed file is refused.",
       "**Handover.** For club or community sites, document the setup and add a second trusted owner so the site survives a volunteer leaving. An organization account on GitHub helps here.",
       "**Retiring a site.** Unpublish Pages, then remove DNS records (to prevent takeovers), let the domain lapse or transfer it deliberately, and leave a note where visitors might look.",
@@ -1982,7 +1982,7 @@ ICA.addUnit({
    {id:"apex-domain", term:"Apex domain", def:"A domain with nothing in front of it, such as `example.com` (not `www.example.com`). Also called the root, bare or naked domain. In DNS settings it’s written `@`.", codex:"dns-for-sites"},
    {id:"dns-record", term:"DNS record", def:"One entry in a domain’s DNS settings, with a name, a type (such as A, AAAA, CNAME or TXT), a value and a TTL.", codex:"dns-for-sites"},
    {id:"a-record", term:"A record", def:"A DNS record that points a name to an IPv4 address, such as `185.199.108.153`. An AAAA record does the same for an IPv6 address.", codex:"dns-for-sites"},
-   {id:"cname", term:"CNAME record", def:"A DNS record that makes one name an alias for another, such as `www.example.com` → `your-username.github.io`. It holds a host name only, never a path.", codex:"dns-for-sites"},
+   {id:"cname", term:"CNAME record", def:"A DNS record that makes one name an alias for another. For example, `www.example.com` can be an alias for `your-username.github.io`. It holds a host name only, never a path.", codex:"dns-for-sites"},
    {id:"txt-record", term:"TXT record", def:"A DNS record that holds text. Services such as GitHub ask you to add one with a code to prove you control a domain.", codex:"dns-for-sites"},
    {id:"ttl", term:"TTL (time to live)", def:"How many seconds resolvers may cache a DNS answer before asking again. It’s why DNS changes take time to reach everyone.", codex:"dns-for-sites"},
    {id:"domain-verification", term:"Domain verification", def:"Proving to a service, usually with a TXT record, that you control a domain. On GitHub it stops other accounts publishing Pages sites at your domain.", codex:"custom-domains"},

@@ -211,7 +211,7 @@ ICA.addUnit({
       "Recurrence is common. A World Bank team led by Collier called it the [[conflict-trap|conflict trap]] (*Breaking the Conflict Trap*, 2003). In their account, war leaves poverty, armed groups and grievances that raise the risk of new war. Walter (2004) found that [[conflict-recurrence|recurrence]] is more likely where living conditions are poor and people have little access to politics."
     ]},
     {h:"Worked example: Nepal, 1996–2006", body:[
-      "In February 1996 the Communist Party of Nepal (Maoist) launched an armed insurgency against the monarchy and the state. By commonly cited estimates, more than 13,000 people were killed. The war ended with the Comprehensive Peace Agreement of 21 November 2006, after a mass movement in April 2006 forced the king to restore parliament.",
+      "In February 1996 the Communist Party of Nepal (Maoist) launched an armed insurgency against the monarchy and the state. By commonly cited estimates, more than 13,000 people were killed. The war ended with the Comprehensive Peace Agreement of November 21, 2006, after a mass movement in April 2006 forced the king to restore parliament.",
       {table:[
         ["Problem","How the process handled it"],
         ["Commitment: who disarms first?","Maoist fighters went into cantonments and the national army to barracks; weapons were stored under UN monitoring (UN Mission in Nepal, UNMIN, 2007–2011)"],
@@ -343,7 +343,7 @@ ICA.addUnit({
     ]},
     {h:"Peacekeeping since 2000, and as of 2026", body:[
       "After the Brahimi Report (2000), a High-Level Independent Panel on Peace Operations (2015) urged “primacy of politics”. Chaired by José Ramos-Horta of Timor-Leste, the panel argued that missions should serve a political strategy, not replace one. Regional and ad hoc operations grew too, notably the African Union’s missions in Somalia since 2007.",
-      "Since the early 2020s, UN peacekeeping has been shrinking. Host governments asked missions to leave, as Mali did with MINUSMA, which closed at the end of 2023. In August 2025 the Security Council extended the mission in Lebanon (UNIFIL) “for a final time”, to 31 December 2026, followed by a withdrawal within a year (resolution 2790). In October 2025 the UN faced unpaid contributions, above all from the United States. It said it would repatriate about a quarter of its troops and police across its 11 operations.",
+      "Since the early 2020s, UN peacekeeping has been shrinking. Host governments asked missions to leave, as Mali did with MINUSMA, which closed at the end of 2023. In August 2025 the Security Council extended the mission in Lebanon (UNIFIL) “for a final time”, to December 31, 2026, followed by a withdrawal within a year (resolution 2790). In October 2025 the UN faced unpaid contributions, above all from the United States. It said it would repatriate about a quarter of its troops and police across its 11 operations.",
       {warn:"Mission numbers and budgets change often. Check the UN peacekeeping website and SIPRI’s annual data, and give the date of any figure."}
     ]},
     {h:"Does peacekeeping work? The evidence", body:[
@@ -373,7 +373,7 @@ ICA.addUnit({
       "Critics of the local turn warn against romanticizing “the local”, which also has elites, armed men and exclusions. They also warn against using “local ownership” to shift responsibility and cost away from international actors."
     ]},
     {h:"Women, Peace and Security", body:[
-      "[[unscr-1325|Resolution 1325]] (31 October 2000) was the first Security Council resolution to link women’s experiences of conflict to international peace and security. The [[women-peace-and-security|Women, Peace and Security]] (WPS) agenda now rests on ten Security Council resolutions, from 1325 to 2493 (2019). They are organized around four pillars: **participation**, **protection**, **prevention**, and **relief and recovery**. Resolution 1820 (2008) recognized sexual violence as a tactic of war. More than 100 countries have adopted [[wps-national-action-plan|national action plans]].",
+      "[[unscr-1325|Resolution 1325]] (October 31, 2000) was the first Security Council resolution to link women’s experiences of conflict to international peace and security. The [[women-peace-and-security|Women, Peace and Security]] (WPS) agenda now rests on ten Security Council resolutions, from 1325 to 2493 (2019). They are organized around four pillars: **participation**, **protection**, **prevention**, and **relief and recovery**. Resolution 1820 (2008) recognized sexual violence as a tactic of war. More than 100 countries have adopted [[wps-national-action-plan|national action plans]].",
       "The evidence on participation is encouraging but young. Jana Krause, Werner Krause and Piia Bränfors (*International Interactions*, 2018) found that agreements signed by women delegates were associated with more durable peace and better implementation. The link was strongest, they found, where women signatories had ties to women’s civil society groups. In 2014 Miriam Coronel-Ferrer, chief negotiator for the government of the Philippines, signed the Comprehensive Agreement on the Bangsamoro. She was one of the first women to sign a final peace agreement with a rebel group. Yet in 2023, according to the UN Secretary-General, women made up fewer than one in ten negotiators in peace processes.",
       "Critics, including feminist scholars such as Laura Shepherd, raise three concerns. First, the agenda can cast women mainly as victims or as naturally peaceful (an [[essentialism|essentialist]] view). Second, states can use it to make militaries look progressive without changing what they do. Third, national action plans often lack money. A parallel Youth, Peace and Security agenda began with resolution 2250 (2015).",
       {terms:["local-turn","everyday-peace","women-peace-and-security","unscr-1325","wps-national-action-plan"]}
@@ -420,7 +420,7 @@ ICA.addUnit({
       {t:"Peacebuilding should be left to the great powers acting alone", why:"Nothing in his argument says this."}
     ]},
     {id:"e4u12-l3-x6", type:"spot", q:"A briefing on Women, Peace and Security. Tap each claim that **is inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"Resolution 1325 was adopted in October 2000.", flag:false, why:"Correct: 31 October 2000."},
+      {t:"Resolution 1325 was adopted in October 2000.", flag:false, why:"Correct: October 31, 2000."},
       " ",
       {t:"The agenda rests on a single resolution that has never been updated.", flag:true, why:"Inaccurate. There are ten WPS resolutions, from 1325 (2000) to 2493 (2019)."},
       " ",
@@ -467,7 +467,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 ===================== */
   {id:"e4u12-l4", title:"Weapons and arms control: from the NPT to autonomous weapons", minutes:65,
-   hook:{q:"The NPT’s parties review the treaty every five years. By May 2026, how many review conferences in a row had ended without an agreed final document?", options:["None: they always agree","One","Two","Three"], answer:3, reveal:"**Three**: 2015, 2022 and 2026. The 2026 conference in New York was presided over by Vietnam’s ambassador Do Hung Viet. It ended on 22 May without a consensus document, after disputes that included the United States and Iran. The treaty remains in force with almost every state in the world as a party. But its parties increasingly disagree about how to carry it out. This lesson explains the nuclear regime, the ban treaty, conventional arms treaties, autonomous weapons talks and counter-terrorism, as of November 2026."},
+   hook:{q:"The NPT’s parties review the treaty every five years. By May 2026, how many review conferences in a row had ended without an agreed final document?", options:["None: they always agree","One","Two","Three"], answer:3, reveal:"**Three**: 2015, 2022 and 2026. The 2026 conference in New York was presided over by Vietnam’s ambassador Do Hung Viet. It ended on May 22 without a consensus document, after disputes that included the United States and Iran. The treaty remains in force with almost every state in the world as a party. But its parties increasingly disagree about how to carry it out. This lesson explains the nuclear regime, the ban treaty, conventional arms treaties, autonomous weapons talks and counter-terrorism, as of November 2026."},
    goals:[
      "Explain the NPT’s three pillars and the record of its review conferences, including 2026",
      "Describe the TPNW and the humanitarian initiative. Give the supporters’ and opponents’ arguments",
@@ -493,19 +493,19 @@ ICA.addUnit({
         ["2010","Action plan of 64 actions"],
         ["2015","No agreed document; a dispute over the Middle East zone"],
         ["2022","No agreed document; Russia objected to language on the Zaporizhzhia nuclear plant in Ukraine"],
-        ["2026","No agreed document (22 May). The main dispute was between the United States and Iran over language on Iran. Russia again objected to text on Zaporizhzhia"]
+        ["2026","No agreed document (May 22). The main dispute was between the United States and Iran over language on Iran. Russia again objected to text on Zaporizhzhia"]
       ]},
       "Delegates and analysts read the 2026 result differently. Some stressed that states still reaffirmed the treaty’s importance. Others warned of an erosion of trust as New START, the last treaty limiting US and Russian strategic forces, expired in February 2026 without a successor. The next review conference is planned for 2031.",
       {terms:["nuclear-weapon-state","npt-review-conference"]}
     ]},
     {h:"The ban treaty and the humanitarian initiative", body:[
-      "Frustrated by slow disarmament, a group of states and NGOs reframed nuclear weapons around their **humanitarian consequences**. The [[humanitarian-initiative|humanitarian initiative]] held conferences in Oslo (2013), Nayarit, Mexico (2014) and Vienna (2014). It led to the [[tpnw|Treaty on the Prohibition of Nuclear Weapons]] (TPNW), adopted on 7 July 2017 by 122 votes and in force since 22 January 2021. It bans developing, possessing, using or threatening to use nuclear weapons. The International Campaign to Abolish Nuclear Weapons (ICAN) won the 2017 Nobel Peace Prize. Nihon Hidankyo, the Japanese organization of atomic bomb survivors (*hibakusha*), won it in 2024.",
+      "Frustrated by slow disarmament, a group of states and NGOs reframed nuclear weapons around their **humanitarian consequences**. The [[humanitarian-initiative|humanitarian initiative]] held conferences in Oslo (2013), Nayarit, Mexico (2014) and Vienna (2014). It led to the [[tpnw|Treaty on the Prohibition of Nuclear Weapons]] (TPNW), adopted on July 7, 2017, by 122 votes and in force since January 22, 2021. It bans developing, possessing, using or threatening to use nuclear weapons. The International Campaign to Abolish Nuclear Weapons (ICAN) won the 2017 Nobel Peace Prize. Nihon Hidankyo, the Japanese organization of atomic bomb survivors (*hibakusha*), won it in 2024.",
       {table:[
         ["","Supporters argue","Opponents argue"],
         ["Who","More than 70 states parties by 2026, many from Latin America, Africa, Southeast Asia and the Pacific","All nine nuclear-armed states and most of their allies, including NATO members, Japan, South Korea and Australia"],
         ["Claim","It fulfills Article VI of the NPT and stigmatizes the weapons","It ignores the security environment, lacks verification and may weaken the NPT"]
       ]},
-      "Japan’s government says it shares the goal of a world without nuclear weapons. But it says joining is not realistic while it relies on US [[extended-deterrence|extended deterrence]]. It has not attended TPNW meetings as an observer, which survivors’ groups have criticized. The TPNW’s first review conference met in New York from 30 November to 4 December 2026. It adopted a political declaration and set up a voluntary fund to help people harmed by nuclear testing.",
+      "Japan’s government says it shares the goal of a world without nuclear weapons. But it says joining is not realistic while it relies on US [[extended-deterrence|extended deterrence]]. It has not attended TPNW meetings as an observer, which survivors’ groups have criticized. The TPNW’s first review conference met in New York from November 30 to December 4, 2026. It adopted a political declaration and set up a voluntary fund to help people harmed by nuclear testing.",
       {ex:"**Task:** write a seminar paragraph on whether the [[tpnw|TPNW]] strengthens or weakens the NPT, without taking a side until the end.\n1. First I state the **question precisely**, because “is the TPNW good?” is too vague. The question is its effect on the NPT regime.\n2. Next I set out the **supporters’ argument and evidence**. They argue that it gives legal form to the NPT’s Article VI disarmament promise, and that stigma has worked before: the mine and cluster munition bans changed behavior even among some non-parties. Evidence: entry into force in 2021 and more than 70 states parties by 2026.\n3. Then the **opponents’ argument and evidence**. All nine nuclear-armed states and most of their allies reject it. They argue that it ignores security threats, lacks verification and could create a rival forum that divides NPT members. Japan’s government says joining is not realistic while it relies on US extended deterrence.\n4. Then I look for **common ground and testable claims**. Both sides say they support the NPT. One test: have NPT review conferences become harder since 2017? They failed in 2022 and 2026, but the stated disputes were about Ukraine and Iran, not the TPNW.\n5. Finally I add my judgment, separately.\n**Result:** “Supporters argue that the TPNW fulfills Article VI; opponents, including all nuclear-armed states, argue that it undermines the NPT. The recent review conferences failed over other disputes, so evidence that the ban treaty has damaged the NPT is so far weak, though its effect on nuclear-armed states’ behavior is also unproven.”\n**Common mistake:** counting states as evidence. That 122 states adopted the treaty shows support, not effects.", label:"Worked example: a balanced paragraph on the ban treaty"}
     ]},
     {h:"Deterrence debates", body:[
@@ -533,7 +533,7 @@ ICA.addUnit({
     ]},
     {h:"Autonomous weapons, as of November 2026", body:[
       "[[lethal-autonomous-weapons|Lethal autonomous weapons systems]] (LAWS) are weapons that, once activated, select and engage targets without further human intervention. Talks have been held under the CCW since 2014, and a Group of Governmental Experts (GGE) since 2017, which agreed eleven guiding principles in 2019. In 2023 the UN Secretary-General and the International Committee of the Red Cross jointly called for a legally binding instrument by 2026.",
-      "On 5 September 2026 the GGE adopted by consensus a report on elements of a possible instrument, “without prejudging its nature”. It uses a **two-tier approach**: prohibit some systems and regulate the rest. It speaks of “context-appropriate human judgment and control”, wording chosen instead of the campaigners’ phrase [[meaningful-human-control|meaningful human control]]. The report went to the CCW’s Seventh Review Conference in Geneva in November 2026.",
+      "On September 5, 2026, the GGE adopted by consensus a report on elements of a possible instrument, “without prejudging its nature”. It uses a **two-tier approach**: prohibit some systems and regulate the rest. It speaks of “context-appropriate human judgment and control”, wording chosen instead of the campaigners’ phrase [[meaningful-human-control|meaningful human control]]. The report went to the CCW’s Seventh Review Conference in Geneva in November 2026.",
       "Positions differ. The ICRC, the Stop Killer Robots campaign and many states want a binding treaty. Some major military powers have argued that existing [[international-humanitarian-law|international humanitarian law]] is sufficient or have preferred non-binding measures. The Review Conference did not agree to negotiate a binding treaty, because the United States and Russia opposed it. Instead it gave the GGE a two-year mandate (2027–2028) to develop an instrument, and left open whether that instrument will be binding."
     ]},
     {h:"Terrorism and counter-terrorism, in brief", body:[
@@ -574,17 +574,17 @@ ICA.addUnit({
       ["Assurance","Convincing allies that a protector’s promise is credible","The other half of extended deterrence."]
     ]},
     {id:"e4u12-l4-x4", type:"mcq", q:"Which statement about the TPNW is accurate as of December 2026?", options:[
-      {t:"It has been in force since 2021, but no nuclear-armed state has joined it", ok:true, why:"Right. It entered into force on 22 January 2021; all nine nuclear-armed states and most of their allies remain outside."},
+      {t:"It has been in force since 2021, but no nuclear-armed state has joined it", ok:true, why:"Right. It entered into force on January 22, 2021; all nine nuclear-armed states and most of their allies remain outside."},
       {t:"It replaced the NPT in 2021", why:"The NPT remains in force; TPNW supporters say the two are complementary, opponents say the ban may weaken the NPT."},
       {t:"Japan joined it in 2024 after Nihon Hidankyo won the Nobel Prize", why:"Japan has not joined; its government cites reliance on US extended deterrence."},
       {t:"It was adopted unanimously by the UN General Assembly", why:"It was adopted at a UN negotiating conference by 122 votes in 2017; many states did not take part."}
     ]},
     {id:"e4u12-l4-x5", type:"spot", q:"A news summary of the autonomous weapons talks. Tap each claim that **is inaccurate**.", ask:"is inaccurate", parts:[
-      {t:"In September 2026 the CCW’s expert group adopted a report by consensus.", flag:false, why:"Correct: on 5 September 2026."},
+      {t:"In September 2026 the CCW’s expert group adopted a report by consensus.", flag:false, why:"Correct: on September 5, 2026."},
       " ",
       {t:"The report is a binding treaty that bans all autonomous weapons.", flag:true, why:"Inaccurate. It sets out elements of a possible instrument “without prejudging its nature”, with a two-tier approach of prohibitions and regulations."},
       " ",
-      {t:"It went to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"Correct: 16–20 November 2026."},
+      {t:"It went to the CCW Review Conference in Geneva in November 2026.", flag:false, why:"Correct: November 16–20, 2026."},
       " ",
       {t:"The report adopts the phrase “meaningful human control”.", flag:true, why:"Inaccurate. It uses “context-appropriate human judgment and control” instead."},
       " ",
@@ -668,13 +668,13 @@ ICA.addUnit({
       "Unit 13 discusses [[minilateralism]] in general ({{clubs-and-minilateralism}}). This means cooperation in small groups of states. Two groupings dominate security debates:",
       {list:[
         "The [[quad|Quad]] (Australia, India, Japan, the United States) began as a core group coordinating relief after the 2004 Indian Ocean tsunami. It met in 2007, lapsed, was revived in 2017 and held its first leaders’ summit in 2021. Its stated agenda covers health, technology, infrastructure and maritime awareness. It is not an alliance.",
-        "[[aukus|AUKUS]] (Australia, the United Kingdom, the United States) was announced on 15 September 2021. Its first pillar aims to give Australia nuclear-powered (not nuclear-armed) submarines, starting with US Virginia-class boats from the early 2030s. Its second pillar aims to develop advanced technologies. A Pentagon review completed in December 2025 said it had “identified opportunities to put AUKUS on the strongest possible footing”."
+        "[[aukus|AUKUS]] (Australia, the United Kingdom, the United States) was announced on September 15, 2021. Its first pillar aims to give Australia nuclear-powered (not nuclear-armed) submarines, starting with US Virginia-class boats from the early 2030s. Its second pillar aims to develop advanced technologies. A Pentagon review completed in December 2025 said it had “identified opportunities to put AUKUS on the strongest possible footing”."
       ]},
       "Members describe both as supporting a stable, rules-based region. China’s government has criticized them as exclusive blocs reflecting a “Cold War mentality”, and called AUKUS a proliferation risk. In 2021 the governments of Indonesia and Malaysia expressed concern about an arms race. Supporters answer that the submarines will carry no nuclear weapons and that arrangements with the IAEA will cover the fuel.",
       {terms:["hub-and-spoke","asean-regional-forum","east-asia-summit","admm-plus","quad","aukus"]}
     ]},
     {h:"The Korean Peninsula, as of November 2026", body:[
-      "The Korean War ended in the [[korean-armistice|Armistice Agreement]] of 27 July 1953. It was signed by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. South Korea did not sign. There is still no peace treaty.",
+      "The Korean War ended in the [[korean-armistice|Armistice Agreement]] of July 27, 1953. It was signed by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. South Korea did not sign. There is still no peace treaty.",
       "North Korea conducted six nuclear tests between 2006 and 2017 and is subject to UN Security Council sanctions. The [[six-party-talks|Six-Party Talks]] (2003–2009) and the US–North Korea summits in Singapore (2018) and Hanoi (2019) produced statements but no lasting agreement. In 2024 a Russian veto ended the mandate of the UN panel of experts that monitored sanctions.",
       {table:[
         ["Government","Stated position (as of November 2026)"],
@@ -698,14 +698,14 @@ ICA.addUnit({
     {h:"The South China Sea, as of November 2026", body:[
       "Six governments make overlapping claims to islands, reefs and waters. They are the PRC and Taiwan, Vietnam, the Philippines, Malaysia and Brunei. The PRC and Taiwan both claim on the basis of a dashed line first drawn in the 1940s, often called the [[nine-dash-line|nine-dash line]]. Indonesia does not claim any features but objects to the line where it overlaps its exclusive economic zone.",
       "In 2016 an arbitral tribunal in a case brought by the Philippines ruled that China had no legal basis to claim historic rights to resources within the line. The Philippines’ government calls the award final and binding. China’s government did not take part, and rejects it as null and void (Unit 10 covers the law of the sea and the award: {{south-china-sea-arbitration}}). Much of the friction since has been [[grey-zone|gray-zone]] activity, below the threshold of armed conflict. It involves coast guard and maritime militia vessels, water cannon and blockades, with each side accusing the other.",
-      "ASEAN and China signed a non-binding Declaration on the Conduct of Parties in 2002 and have negotiated a binding [[code-of-conduct-scs|code of conduct]] for years. The Philippines, chairing ASEAN in 2026, aimed to conclude it that year. As of early November 2026 it had not been concluded. ASEAN leaders had renewed calls for self-restraint in May. Officials hoped to finalize the code at the ASEAN meetings in Manila in mid-November. They did not. On 15 November the Philippine foreign minister said there was “no conclusion yet”. About 80% of a draft was tentatively agreed, Al Jazeera reported, but key issues were still open, including whether the code would be legally binding. No new deadline was set (Al Jazeera, 16 November 2026).",
+      "ASEAN and China signed a non-binding Declaration on the Conduct of Parties in 2002 and have negotiated a binding [[code-of-conduct-scs|code of conduct]] for years. The Philippines, chairing ASEAN in 2026, aimed to conclude it that year. As of early November 2026 it had not been concluded. ASEAN leaders had renewed calls for self-restraint in May. Officials hoped to finalize the code at the ASEAN meetings in Manila in mid-November. They did not. On November 15 the Philippine foreign minister said there was “no conclusion yet”. About 80% of a draft was tentatively agreed, Al Jazeera reported, but key issues were still open, including whether the code would be legally binding. No new deadline was set (Al Jazeera, November 16, 2026).",
       {tip:"For any of these three issues, write: “X’s government states that…”, give the date, and use both or all names on first mention."},
       {ex:"**Task:** a draft says: “Taiwan’s pro-independence president provokes Beijing, while China threatens to invade.” Rewrite it for a seminar paper.\n1. First I mark every **loaded word**, because each one carries a position. “Pro-independence” is how the PRC government describes him; President Lai Ching-te says the ROC is already sovereign. “Provokes” and “threatens to invade” judge intentions.\n2. Next I replace labels with **stated positions, attributed and dated**. The PRC says Taiwan is part of China, seeks peaceful reunification and has not renounced force (Anti-Secession Law, 2005). Lai says the ROC is sovereign and not subordinate to the PRC, and that Taiwan’s future must be decided by its people.\n3. Then I separate **actions** from **interpretations**. Military exercises, statements and laws are facts with dates; whether they “provoke” or “deter” is an interpretation, and I give it to the people who hold it.\n4. Finally I check the **vocabulary list** from this section: “reunification”, “unification”, “status quo”, “independence”. If I use one, I attribute it.\n**Result:** “As of November 2026, the PRC government states that Taiwan is part of China and seeks peaceful reunification without renouncing the use of force; Taiwan’s President Lai Ching-te states that the Republic of China is sovereign and not subordinate to the PRC. Each side describes the other’s actions as the main threat to stability.”\n**Common mistake:** thinking neutrality means vagueness. The rewrite is more precise than the original: it names who said what and when.", label:"Worked example: rewriting a sentence on a disputed issue"},
       {terms:["korean-armistice","six-party-talks","one-china-policy","one-china-principle","code-of-conduct-scs","grey-zone"]}
     ]}
     ,{h:"Reading the architecture through theory", body:[
       "The same facts support different readings, and a seminar answer should weigh them. A [[realism|realist]] sees balancing: US allies drawing closer as China’s power grows, and smaller states hedging. A [[liberalism-ir|liberal]] sees institutions such as the ARF and ADMM-Plus reducing uncertainty and building habits of cooperation. A [[constructivism|constructivist]] sees norms of consultation (the ASEAN way) and identities shaping who counts as a partner or a threat.",
-      {ex:"**Task:** explain the Japan–Philippines Reciprocal Access Agreement (signed 8 July 2024, in force since 11 September 2025), which eases the movement of each country’s forces for joint training, using three IR theories.\n1. First I state the facts neutrally, because every lens must explain the same thing. Two US allies, neither allied with each other, created a legal framework for their forces to train on each other’s territory.\n2. Next the **realist** reading: balancing. Both governments face pressure in nearby seas from China’s growing maritime power, so they pool capabilities. Evidence a realist would cite: the timing, as gray-zone incidents rose, and the emphasis on maritime exercises.\n3. Then the **liberal** reading: institutions reduce uncertainty. A standing legal framework makes cooperation routine, cheaper and more predictable, and links the two states into a wider “latticework” of US partners.\n4. Then the **constructivist** reading: identity. Both governments describe themselves as defenders of a “rules-based” maritime order, and the agreement expresses a shared identity as much as a calculation.\n5. Finally I ask what evidence would **separate** the readings. If cooperation grows only when tensions rise, realism gains; if it continues and widens to disaster relief whatever the tension, liberal and constructivist readings gain.\n**Result:** “The agreement fits a realist story of balancing against China’s maritime power, but its legal, routine form also fits liberal accounts of institution-building. After it was signed on 8 July 2024, China’s foreign ministry said the Asia-Pacific needs no military blocs; on 10 July the Philippine defense secretary replied that the pact was ‘none of China’s business’.”\n**Common mistake:** listing three theories as a menu. A good answer says which reading the evidence supports best and what would change your mind.", label:"Worked example: three lenses on one agreement"},
+      {ex:"**Task:** explain the Japan–Philippines Reciprocal Access Agreement (signed July 8, 2024, in force since September 11, 2025), which eases the movement of each country’s forces for joint training, using three IR theories.\n1. First I state the facts neutrally, because every lens must explain the same thing. Two US allies, neither allied with each other, created a legal framework for their forces to train on each other’s territory.\n2. Next the **realist** reading: balancing. Both governments face pressure in nearby seas from China’s growing maritime power, so they pool capabilities. Evidence a realist would cite: the timing, as gray-zone incidents rose, and the emphasis on maritime exercises.\n3. Then the **liberal** reading: institutions reduce uncertainty. A standing legal framework makes cooperation routine, cheaper and more predictable, and links the two states into a wider “latticework” of US partners.\n4. Then the **constructivist** reading: identity. Both governments describe themselves as defenders of a “rules-based” maritime order, and the agreement expresses a shared identity as much as a calculation.\n5. Finally I ask what evidence would **separate** the readings. If cooperation grows only when tensions rise, realism gains; if it continues and widens to disaster relief whatever the tension, liberal and constructivist readings gain.\n**Result:** “The agreement fits a realist story of balancing against China’s maritime power, but its legal, routine form also fits liberal accounts of institution-building. After it was signed on July 8, 2024, China’s foreign ministry said the Asia-Pacific needs no military blocs; on July 10 the Philippine defense secretary replied that the pact was ‘none of China’s business’.”\n**Common mistake:** listing three theories as a menu. A good answer says which reading the evidence supports best and what would change your mind.", label:"Worked example: three lenses on one agreement"},
       "Critical approaches ask whose security the architecture serves. Pacific Island leaders, for example, have called climate change the single greatest threat to their peoples (the Boe Declaration of 2018, which Lesson 1 analyzed). That priority is largely absent from the alliance agenda.",
       {key:"Describe the facts with dates and attributions first; then argue which lens explains them best, and what evidence would change your mind."}
     ]}
@@ -749,7 +749,7 @@ ICA.addUnit({
       {t:"Delete all mention of the resolution, because any sentence about Taiwan’s status will end up taking one side", why:"It is central to the history; the fix is accuracy and attribution, not omission."}
     ]},
     {id:"e4u12-l5-x6", type:"order", q:"Put these events in chronological order.", items:[
-      {t:"The Korean War armistice is signed.", why:"27 July 1953."},
+      {t:"The Korean War armistice is signed.", why:"July 27, 1953."},
       {t:"SEATO is dissolved.", why:"1977."},
       {t:"The ASEAN Regional Forum is founded.", why:"1994."},
       {t:"ASEAN and China sign the Declaration on the Conduct of Parties in the South China Sea.", why:"2002."},
@@ -1012,7 +1012,7 @@ ICA.addUnit({
       "**Reform reports.** The Brahimi Report (2000) came first. The High-Level Independent Panel on Peace Operations (2015), chaired by José Ramos-Horta, stressed the primacy of politics."
      ],
      pro:[
-      "**As of 2026.** Host-state consent has weakened in several places (MINUSMA in Mali closed at the end of 2023). In August 2025 resolution 2790 extended UNIFIL in Lebanon for a final time to 31 December 2026, with withdrawal within a year. In October 2025 the UN announced it would repatriate about a quarter of troops and police across 11 operations because of unpaid contributions.",
+      "**As of 2026.** Host-state consent has weakened in several places (MINUSMA in Mali closed at the end of 2023). In August 2025 resolution 2790 extended UNIFIL in Lebanon for a final time to December 31, 2026, with withdrawal within a year. In October 2025 the UN announced it would repatriate about a quarter of troops and police across 11 operations because of unpaid contributions.",
       "**Robust mandates.** MONUSCO’s Force Intervention Brigade (2013) raised the question of whether peacekeepers who fight remain impartial and protected.",
       "**Regional and ad hoc missions.** The AU’s missions in Somalia, and coalitions authorized by the Security Council, are a growing share of operations; SIPRI’s Yearbook tracks them.",
       "**Harms.** Sexual exploitation and abuse, and harms such as the cholera outbreak in Haiti, shape local legitimacy and are part of any evaluation.",
@@ -1090,7 +1090,7 @@ ICA.addUnit({
       "**Pillars.** The three pillars are non-proliferation (Articles I–III, with IAEA safeguards), disarmament (Article VI) and peaceful uses (Article IV). Article X allows withdrawal on three months’ notice; Article VIII provides for review conferences.",
       "**Outside the treaty.** India, Israel and Pakistan never joined; North Korea announced its withdrawal in 2003.",
       "**Record.** In 1995 the parties extended the treaty indefinitely and adopted a Middle East resolution. The 2000 conference agreed 13 practical steps, and the 2010 conference a 64-point action plan. The 2005, 2015, 2022 and 2026 conferences ended without a final document; in 2015 the dispute was over the Middle East zone, and in 2022 Russia objected to language on Zaporizhzhia.",
-      "**2026.** The conference was held in New York, 28 April to 22 May 2026, presided over by Do Hung Viet of Vietnam. According to the Arms Control Association, the main obstacle was a dispute between the United States and Iran over the draft’s language on Iran, while Russia objected to references to the Zaporizhzhia plant; the next conference is planned for 2031, with a preparatory meeting in 2028."
+      "**2026.** The conference was held in New York, April 28 to May 22, 2026, presided over by Do Hung Viet of Vietnam. According to the Arms Control Association, the main obstacle was a dispute between the United States and Iran over the draft’s language on Iran, while Russia objected to references to the Zaporizhzhia plant; the next conference is planned for 2031, with a preparatory meeting in 2028."
      ],
      pro:[
       "**Safeguards.** Non-nuclear-weapon states have comprehensive safeguards agreements with the IAEA. Many have also accepted the stricter Additional Protocol (1997), developed after Iraq’s secret program was discovered in 1991.",
@@ -1108,14 +1108,14 @@ ICA.addUnit({
     summary:"The 2017 treaty that bans nuclear weapons outright, the humanitarian movement behind it, and the arguments of its supporters and opponents.",
     levels:{
      starter:[
-      "The **Treaty on the Prohibition of Nuclear Weapons** (TPNW) bans developing, testing, possessing, using or threatening to use nuclear weapons. It was adopted on 7 July 2017 by 122 votes at a UN negotiating conference and entered into force on 22 January 2021.",
+      "The **Treaty on the Prohibition of Nuclear Weapons** (TPNW) bans developing, testing, possessing, using or threatening to use nuclear weapons. It was adopted on July 7, 2017, by 122 votes at a UN negotiating conference and entered into force on January 22, 2021.",
       "None of the nine nuclear-armed states has joined, nor have most of their allies. Supporters see it as a moral and legal milestone; opponents see it as unrealistic and possibly harmful to the NPT.",
       "The International Campaign to Abolish Nuclear Weapons (ICAN) won the 2017 Nobel Peace Prize for its work on the treaty.",
       {key:"The TPNW changes the law for its parties and tries to change the norm for everyone else."}
      ],
      builder:[
       "**Origins.** The humanitarian initiative’s conferences in Oslo (2013), Nayarit (2014) and Vienna (2014) shifted debate from strategy to the consequences of use.",
-      "**Meetings.** States parties met in Vienna (2022) and New York (2023 and 2025). The first review conference met in New York from 30 November to 4 December 2026 (UNODA).",
+      "**Meetings.** States parties met in Vienna (2022) and New York (2023 and 2025). The first review conference met in New York from November 30 to December 4, 2026 (UNODA).",
       "**Supporters.** They include many states in Latin America, Africa, Southeast Asia and the Pacific, often with direct experience of testing or nuclear-weapon-free zones. They argue it implements Article VI of the NPT.",
       "**Opponents.** Nuclear-armed states and allies such as NATO members, Japan, South Korea and Australia argue it ignores security realities, lacks strong verification and may divide the NPT community."
      ],
@@ -1170,7 +1170,7 @@ ICA.addUnit({
       "**CCW (1980).** It is a framework convention with protocols on specific weapons (for example, blinding lasers, 1995), and it is the forum for the autonomous weapons talks.",
       "**Mine Ban Convention.** It was promoted by Canada and a coalition of NGOs (the International Campaign to Ban Landmines, Nobel Peace Prize 1997). Estonia, Latvia and Lithuania withdrew with effect from December 2025, and Finland and Poland in early 2026, citing the threat from Russia (Arms Control Association). About 160 states remain parties. Ukraine announced in 2025 that it would “suspend the operation” of the treaty; states parties replied that the treaty allows no suspension.",
       "**Cluster munitions.** The 2008 convention entered into force in 2010; Lithuania withdrew in 2025.",
-      "**ATT.** It was adopted in 2013 and has been in force since 24 December 2014. It prohibits transfers that would breach embargoes or be used for genocide, crimes against humanity or certain war crimes, and requires risk assessments. The US signed but announced in 2019 that it would not ratify; China joined in 2020."
+      "**ATT.** It was adopted in 2013 and has been in force since December 24, 2014. It prohibits transfers that would breach embargoes or be used for genocide, crimes against humanity or certain war crimes, and requires risk assessments. The US signed but announced in 2019 that it would not ratify; China joined in 2020."
      ],
      pro:[
       "**Small arms.** The UN Programme of Action (2001) is politically, not legally, binding; small arms cause a large share of deaths in conflicts and crime.",
@@ -1195,7 +1195,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Timeline.** Informal expert meetings were held in 2014–16, and a Group of Governmental Experts (GGE) has met since 2017. It agreed eleven guiding principles in 2019. In 2023 the UN Secretary-General and the ICRC jointly called for a legally binding instrument by 2026, and the UN General Assembly began adopting resolutions on the subject.",
-      "**The 2026 report.** The GGE adopted it by consensus on 5 September 2026. It sets out elements of an instrument “without prejudging its nature”, using a two-tier approach of prohibitions and regulations, and speaks of “context-appropriate human judgment and control” rather than “meaningful human control”, according to an analysis on Opinio Juris.",
+      "**The 2026 report.** The GGE adopted it by consensus on September 5, 2026. It sets out elements of an instrument “without prejudging its nature”, using a two-tier approach of prohibitions and regulations, and speaks of “context-appropriate human judgment and control” rather than “meaningful human control”, according to an analysis on Opinio Juris.",
       "**Positions.** The ICRC, Stop Killer Robots and many states seek a binding treaty; others argue existing international humanitarian law suffices or favor non-binding measures."
      ],
      pro:[
@@ -1246,7 +1246,7 @@ ICA.addUnit({
       {key:"Describe each government’s position in its own terms, with the date."}
      ],
      builder:[
-      "**Armistice.** It was signed on 27 July 1953 by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers; South Korea did not sign.",
+      "**Armistice.** It was signed on July 27, 1953, by the commanders of the UN Command, the Korean People’s Army and the Chinese People’s Volunteers; South Korea did not sign.",
       "**Talks.** The Six-Party Talks (2003–2009) brought together the two Koreas, China, Japan, Russia and the United States. US and North Korean leaders met at summits in Singapore (June 2018) and Hanoi (February 2019).",
       "**Sanctions.** Security Council sanctions have applied since resolution 1718 (2006). In 2024 a Russian veto ended the panel of experts’ mandate.",
       "**Positions.** North Korea says its nuclear weapons deter US hostility and are not negotiable. South Korea’s President Lee Jae-myung (since June 2025) seeks to reduce military tensions and restore dialogue; in October 2026 he urged the North to resume talks while pledging a stronger military. The United States and Japan state that their goal is complete denuclearization, and Japan also stresses the abductions. China calls for dialogue and stability and opposes war or chaos on the peninsula."
@@ -1301,7 +1301,7 @@ ICA.addUnit({
      builder:[
       "**Claims.** The PRC and Taiwan claim on the basis of the dashed line. Vietnam claims the Paracels and Spratlys, and the Philippines claims parts of the Spratlys and Scarborough Shoal. Malaysia and Brunei claim features and waters off Borneo. Indonesia claims no features but objects where the line overlaps its EEZ.",
       "**Law.** UNCLOS and the 2016 award are covered in Unit 10.",
-      "**Diplomacy.** ASEAN and China signed the non-binding Declaration on the Conduct of Parties (2002) and have negotiated a code of conduct for years. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship; at the May 2026 summit leaders renewed calls for self-restraint (GMA News), and officials hoped to finalize the code at the Manila summit in November 2026, but on 15 November the talks ended without a conclusion: about 80% of a draft was tentatively agreed, whether the code would be binding was still disputed, and no new deadline was set (Al Jazeera).",
+      "**Diplomacy.** ASEAN and China signed the non-binding Declaration on the Conduct of Parties (2002) and have negotiated a code of conduct for years. The Philippines aimed to conclude it during its 2026 ASEAN chairmanship; at the May 2026 summit leaders renewed calls for self-restraint (GMA News), and officials hoped to finalize the code at the Manila summit in November 2026, but on November 15 the talks ended without a conclusion: about 80% of a draft was tentatively agreed, whether the code would be binding was still disputed, and no new deadline was set (Al Jazeera).",
       "**Positions.** China’s government says it has sovereignty over the islands and adjacent waters and rejects the 2016 award; the Philippines’ government calls the award final and binding. The Philippines and Vietnam reject China’s claims and accuse China of coercion; China accuses them of provocation. The United States says it takes no position on sovereignty but supports freedom of navigation and the 2016 award."
      ],
      pro:[
@@ -1436,9 +1436,9 @@ ICA.addUnit({
    {id:"local-turn", term:"Local turn", def:"The shift in peace research toward local actors, conflicts and everyday practices, rather than national elites and international templates.", codex:"liberal-peace-debate"},
    {id:"everyday-peace", term:"Everyday peace", def:"Mac Ginty’s term for the small, routine acts by which people avoid or reduce violence in divided societies.", codex:"liberal-peace-debate"},
    {id:"women-peace-and-security", term:"Women, Peace and Security (WPS)", def:"The UN Security Council agenda, begun with resolution 1325 (2000), on women’s participation and protection in conflict and peace processes.", codex:"women-peace-and-security"},
-   {id:"unscr-1325", term:"Resolution 1325", def:"UN Security Council resolution of 31 October 2000, the first to link women’s experiences of conflict to international peace and security.", codex:"women-peace-and-security"},
+   {id:"unscr-1325", term:"Resolution 1325", def:"UN Security Council resolution of October 31, 2000, the first to link women’s experiences of conflict to international peace and security.", codex:"women-peace-and-security"},
    {id:"wps-national-action-plan", term:"National action plan (WPS)", def:"A government’s plan for implementing the Women, Peace and Security resolutions; more than 100 countries have one.", codex:"women-peace-and-security"},
-   {id:"nuclear-weapon-state", term:"Nuclear-weapon state (NPT)", def:"In the NPT, a state that manufactured and exploded a nuclear device before 1 January 1967: the United States, Russia (as the Soviet Union’s successor), the United Kingdom, France and China.", codex:"npt-regime"},
+   {id:"nuclear-weapon-state", term:"Nuclear-weapon state (NPT)", def:"In the NPT, a state that manufactured and exploded a nuclear device before January 1, 1967: the United States, Russia (as the Soviet Union’s successor), the United Kingdom, France and China.", codex:"npt-regime"},
    {id:"npt-review-conference", term:"NPT review conference", def:"The meeting held every five years by NPT parties to review the treaty and agree, by consensus, on a final document.", codex:"npt-regime"},
    {id:"humanitarian-initiative", term:"Humanitarian initiative", def:"The movement of states and NGOs that reframed nuclear weapons around their humanitarian consequences, leading to the TPNW.", codex:"tpnw"},
    {id:"tpnw", term:"TPNW", def:"The Treaty on the Prohibition of Nuclear Weapons: adopted 2017, in force 2021; bans nuclear weapons for its parties. No nuclear-armed state has joined.", codex:"tpnw"},
@@ -1457,7 +1457,7 @@ ICA.addUnit({
    {id:"admm-plus", term:"ADMM-Plus", def:"The ASEAN Defence Ministers’ Meeting with eight partner countries, since 2010, for practical cooperation such as disaster relief and maritime security.", codex:"asia-pacific-security-architecture"},
    {id:"quad", term:"Quad", def:"The Quadrilateral Security Dialogue of Australia, India, Japan and the United States, revived in 2017; a grouping, not an alliance.", codex:"asia-pacific-security-architecture"},
    {id:"aukus", term:"AUKUS", def:"A partnership of Australia, the United Kingdom and the United States, announced in 2021, to provide Australia with nuclear-powered submarines and develop advanced technologies.", codex:"asia-pacific-security-architecture"},
-   {id:"korean-armistice", term:"Korean Armistice Agreement", def:"The agreement of 27 July 1953 that halted the Korean War, signed by the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. No peace treaty has followed.", codex:"korean-peninsula-security"},
+   {id:"korean-armistice", term:"Korean Armistice Agreement", def:"The agreement of July 27, 1953, that halted the Korean War, signed by the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. No peace treaty has followed.", codex:"korean-peninsula-security"},
    {id:"six-party-talks", term:"Six-Party Talks", def:"Negotiations from 2003 to 2009 on North Korea’s nuclear program among the two Koreas, China, Japan, Russia and the United States.", codex:"korean-peninsula-security"},
    {id:"one-china-principle", term:"One-China principle", def:"The PRC’s position that there is one China, that Taiwan is part of it, and that the PRC government is China’s sole legitimate government.", codex:"cross-strait-relations"},
    {id:"one-china-policy", term:"One China policy", def:"The policy of the United States and others of recognizing the PRC while acknowledging or noting its position on Taiwan. It differs from country to country and from the PRC’s principle.", codex:"cross-strait-relations"},
@@ -1599,7 +1599,7 @@ ICA.addUnit({
      {t:"Women’s participation had no link to how long peace lasted", why:"The opposite of their finding."},
      {t:"Only women mediators matter", why:"Their study focused on signatories and civil society links."}]},
    {id:"e4u12-q27", lesson:"e4u12-l3", level:2, q:"As of 2026, which statement about UNIFIL in Lebanon is accurate?", options:[
-     {t:"Its mandate was extended a final time, to 31 December 2026", ok:true, why:"Right: resolution 2790 (August 2025) extended it for a final time, with withdrawal within a year."},
+     {t:"Its mandate was extended a final time, to December 31, 2026", ok:true, why:"Right: resolution 2790 (August 2025) extended it for a final time, with withdrawal within a year."},
      {t:"It was expanded in 2025 into a transitional administration for the south", why:"No such decision was taken; it is winding down."},
      {t:"It closed in 2023 at Lebanon’s request", why:"That describes MINUSMA in Mali."},
      {t:"It has no end date", why:"Resolution 2790 set one."}]},
@@ -1615,8 +1615,8 @@ ICA.addUnit({
      {t:"Russia and the United States", why:"Both are parties."},
      {t:"Japan and South Korea", why:"Both are non-nuclear-weapon states party to the NPT."}]},
    {id:"e4u12-q30", lesson:"e4u12-l4", level:1, q:"When did the TPNW enter into force?", options:[
-     {t:"22 January 2021", ok:true, why:"Right, 90 days after the 50th ratification."},
-     {t:"7 July 2017", why:"That is when it was adopted."},
+     {t:"January 22, 2021", ok:true, why:"Right, 90 days after the 50th ratification."},
+     {t:"July 7, 2017", why:"That is when it was adopted."},
      {t:"1970", why:"That is the NPT."},
      {t:"It has not entered into force", why:"It has, since 2021."}]},
    {id:"e4u12-q31", lesson:"e4u12-l4", level:3, q:"Dmitri writes: “The TPNW proves that nuclear deterrence is immoral.” How should he revise it for a neutral seminar paper?", options:[
@@ -1676,7 +1676,7 @@ ICA.addUnit({
      {t:"Aircraft carriers", why:"Not part of AUKUS."},
      {t:"A seat on the Security Council", why:"Unrelated: AUKUS is about capabilities."}]},
    {id:"e4u12-q42", lesson:"e4u12-l5", level:2, q:"Which statement about the Korean Armistice Agreement is accurate?", options:[
-     {t:"It was signed in July 1953; South Korea did not sign it", ok:true, why:"Right: signed on 27 July 1953 by the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. It is an armistice, with no peace treaty since."},
+     {t:"It was signed in July 1953; South Korea did not sign it", ok:true, why:"Right: signed on July 27, 1953, by the UN Command, the Korean People’s Army and the Chinese People’s Volunteers. It is an armistice, with no peace treaty since."},
      {t:"It was a full peace treaty", why:"It is an armistice; no peace treaty has followed."},
      {t:"South Korea and North Korea signed it alone, without outside powers", why:"South Korea did not sign."},
      {t:"It was signed in 1950", why:"The war began in 1950; the armistice came in 1953."}]},

@@ -42,7 +42,7 @@ ICA.addUnit({
       "In the Google Docs phone app, the buttons you need most are at the top of the screen while you edit. **A** (with small lines) is **Format**: it opens a panel with a **Text** tab and a **Paragraph** tab. **+** is **Insert**. **⋮** (three dots) is **More**, with settings such as page setup. Icons move a little between app versions, so look for these names if a picture looks different."
     ]},
     {h:"Styles: say what it is", body:[
-      "Think of moving house. You could write “KITCHEN” in big red letters on one box, “kitchen” in small blue letters on the next, and draw a fork on the third. People would probably work it out. Or you could put the same printed label on every kitchen box. Then anyone, including a machine sorting boxes, knows exactly what each one is.",
+      "Think of moving to a new home. You could write “KITCHEN” in big red letters on one box, “kitchen” in small blue letters on the next, and draw a fork on the third. People would probably work it out. Or you could put the same printed label on every kitchen box. Then anyone, including a machine sorting boxes, knows exactly what each one is.",
       "Documents work the same way. When you make a line big and bold by hand, you change how it **looks**. When you give it the label **Heading 1**, you say what it **is**. Your app can do far more with the second.",
       "A [[style]] is a named set of formatting (font, size, color, spacing) that you apply in one step. Every word processor has built-in styles such as **Normal text**, **Title**, **Heading 1** and **Heading 2**. Formatting you add by hand, such as selecting a line and tapping Bold, is called [[direct-formatting|direct formatting]].",
       {table:[
@@ -103,7 +103,7 @@ ICA.addUnit({
       {list:[
         "**“Styles are only for long documents.”** Even a one-page letter benefits: consistent spacing, a quick change of font, and a real title for people using a screen reader.",
         "**“A heading is any big, bold line.”** To your app, a big bold line is an ordinary paragraph with direct formatting. Only a heading style makes it a heading.",
-        "**“Pick the heading level that looks right.”** Pick the level that matches the outline, then change the style’s look if needed.",
+        "**“The right heading level is the one that looks right.”** Pick the level that matches the outline, then change the style’s look if needed.",
         "**“Changing one heading’s color changes the style.”** It changes only that heading, until you update the style to match it."
       ]}
     ]}
@@ -243,15 +243,15 @@ ICA.addUnit({
    try:[
     {id:"t1u8-l1-x3", after:0, type:"order", q:"Put the steps for making a reliable table of contents in order.", items:[
       {t:"Apply heading styles (Heading 1, Heading 2…) to every section title", why:"First, because the TOC is built from heading styles. Without them there’s nothing to list."},
-      {t:"Open the outline or navigation pane and check every heading is there at the right level", why:"Second: the map is a quick test. Missing or misplaced headings are fixed now, before they reach the TOC."},
-      {t:"Insert an automatic table of contents built from those checked headings", why:"Third: the app builds it from the headings you have just checked."},
-      {t:"Keep writing and editing", why:"Fourth: page numbers will drift as you add and remove text. That’s fine; the TOC isn’t final yet."},
-      {t:"Update the table of contents just before printing, exporting or sending", why:"Last: in most apps the TOC only changes when you update it, so do it at the end."}
+      {t:"Open the outline or navigation pane and check every heading is there at the right level", why:"Second, because the map is a quick test. Missing or misplaced headings are fixed now, before they reach the TOC."},
+      {t:"Insert an automatic table of contents built from those checked headings", why:"Third, the app builds it from the headings you have just checked."},
+      {t:"Keep writing and editing", why:"Fourth, you keep working. Page numbers will drift as you add and remove text, but that’s fine, because the TOC isn’t final yet."},
+      {t:"Update the table of contents just before printing, exporting or sending", why:"Last, because in most apps the TOC only changes when you update it, so you do it at the end."}
     ]},
     {id:"t1u8-l1-x6", after:1, type:"mcq", q:"Kenji is writing a numbered list of instructions on his laptop. In step 3 he wants a second line (“Tip: wear gloves.”) without creating a new number. What should he press at the end of the first line?", options:[
       {t:"Shift+Enter, for a line break in the same item", ok:true, why:"A line break starts a new line in the same paragraph, so the list item keeps one number."},
       {t:"Enter", why:"Enter starts a new paragraph, which in a list means a new item with the next number."},
-      {t:"Space until the cursor wraps round to the next line", why:"Typed spaces only look right at one width. Change the font or the window and the line breaks somewhere else."},
+      {t:"Space until the cursor wraps around to the next line", why:"Typed spaces only look right at one width. Change the font or the window and the line breaks somewhere else."},
       {t:"Tab", why:"Tab in a list usually moves the item down a level, or adds a gap. It doesn’t start a new line."}
     ]},
     {id:"t1u8-l1-x4", after:2, type:"match", q:"With formatting marks turned on, match each mark to its meaning.", pairs:[
@@ -263,15 +263,15 @@ ICA.addUnit({
     {id:"t1u8-l1-x5", after:3, type:"spot", q:"This is what Tomás sees with formatting marks on. Tap every habit that will break when the text changes.", ask:"will break", mono:true, parts:[
       {t:"Price List¶", flag:false, why:"A title on its own paragraph is fine, especially if it uses the Title style."},
       "\n",
-      {t:"········Opening hours: 7–15¶", flag:true, why:"Eight typed spaces used to indent. Change the font or size and the indent changes too. Use a paragraph indent instead."},
+      {t:"········Opening hours: 7–15¶", flag:true, why:"These are eight typed spaces used to indent. Change the font or size and the indent changes too. Use a paragraph indent instead."},
       "\n",
-      {t:"Bread→→→→→3.50¶", flag:true, why:"Several tabs to push the price across. If the item name gets longer, the price jumps to the next tab position. One tab with a tab stop (Lesson 4), or a table, is reliable."},
+      {t:"Bread→→→→→3.50¶", flag:true, why:"These are several tabs used to push the price across. If the item name gets longer, the price jumps to the next tab position. One tab with a tab stop (Lesson 4), or a table, is reliable."},
       "\n",
       {t:"Mill Lane Bakery↵Mill Lane 4¶", flag:false, why:"A line break between the lines of an address is a good use: they stay together as one paragraph."},
       "\n",
-      {t:"¶ ¶ ¶ ¶ ¶ ¶", flag:true, why:"Six empty paragraphs to push the next heading down. Add one line above and it moves; add many and it leaves a gap at the top of a page. Use paragraph spacing, or a page break (Lesson 3)."},
+      {t:"¶ ¶ ¶ ¶ ¶ ¶", flag:true, why:"These are six empty paragraphs used to push the next heading down. Add one line above and it moves; add many and it leaves a gap at the top of a page. Use paragraph spacing, or a page break (Lesson 3)."},
       "\n",
-      {t:"Cakes¶  (style: Heading 1)", flag:false, why:"A section title with a heading style: exactly right."}
+      {t:"Cakes¶  (style: Heading 1)", flag:false, why:"This is a section title with a heading style, which is exactly right."}
     ]}
    ],
    apply:{intro:"Use your practice document, or a real document of your own. These tasks need a computer, because the phone apps can’t add a table of contents or show formatting marks. **Phone only?** Read the steps now and do them next time you’re at a computer, such as a library computer.", tasks:[
@@ -318,7 +318,7 @@ ICA.addUnit({
     {h:"Margins and the text area", body:[
       "The margins decide how wide your lines of text can be. Many apps start with margins of about 2.5 cm (1 inch) on every side. Take the left and right margins away from the paper width, and you get the width of the **text area**: the space where text and pictures go.",
       {ex:"A4 paper is 210 mm wide. With 25 mm margins on the left and right:\n210 − 25 − 25 = 160 mm of text width.\n\nUS Letter is 8.5 in wide. With 1 in margins:\n8.5 − 1 − 1 = 6.5 in of text width.", label:"Worked example: how wide is the text?", mono:true},
-      "Why it matters: a picture or table wider than the text area sticks out into the margin, or the app shrinks it. Very narrow margins can also be cut off, because most printers can’t print right to the edge of the paper.",
+      "This matters because a picture or table wider than the text area sticks out into the margin, or the app shrinks it. Very narrow margins can also be cut off, because most printers can’t print right to the edge of the paper.",
       {h:"Your turn 1"},
       "Work these out on paper or with your phone’s calculator. **(a)** US Letter (8.5 in wide) with margins of 0.75 in on the left and right. **(b)** A4 (210 mm wide) with a left margin of 25 mm and a right margin of 20 mm.",
       {h:"Pages or pageless"},
@@ -351,7 +351,7 @@ ICA.addUnit({
       "**Expected result:** “Looking after your plot” starts at the top of page 2. After you add the sentence on page 1, it **still** starts at the top of page 2. With empty lines instead, it would have moved down."
     ]},
     {h:"Headers, footers and page numbers", body:[
-      "A [[header-footer|header and footer]] are areas in the top and bottom margins. They repeat on every page. They often hold the document title, the author or group, a date, and very often the page number.",
+      "The [[header-footer|header and footer]] are areas in the top and bottom margins. They repeat on every page. They often hold the document title, the author or group, a date, and very often the page number.",
       "Never type page numbers. Insert a page-number **field** instead. A field is a placeholder that the app fills in for you: here, with the right number on each page. It stays correct as pages move. Most apps can also show the total (“Page 3 of 8”).",
       {table:[
         ["App","Header or footer","Page numbers"],
@@ -362,7 +362,7 @@ ICA.addUnit({
         ["Pages (Mac)","Turn on **Header** and **Footer** in the **Document** sidebar","Click in a header or footer and add the page number"]
       ]},
       "A common setting is **Different first page**, so a cover page has no number. In Google Docs on a computer, it is a checkbox that appears when you click in a header or footer.",
-      {h:"Your turn 4 in most versions"},
+      {h:"Your turn 4"},
       "In your practice document (Print layout on), tap **+** (Insert) → **Page number** and choose a position at the bottom of the page. If your app doesn’t offer it, do this on a computer: **Insert → Page elements → Page number**.",
       "**Expected result:** page 1 shows **1** and page 2 shows **2** in the footer. You typed neither number: the field filled them in. If you remove the page break from Your turn 3, page 2 disappears and its number goes with it."
     ]},
@@ -497,7 +497,7 @@ ICA.addUnit({
         ["Where","What and why"],
         ["Before page 6 and before page 7","**Next page** section breaks, so page 6 can be landscape and the pages after it go back to portrait"],
         ["The cover","Usually no section break: the **Different first page** setting hides its number"],
-        ["Between text pages","No section breaks needed; text flows, and page breaks only where a new chapter must start a page"]
+        ["Between text pages","No section breaks are needed. Text flows, and you add page breaks only where a new chapter must start a page"]
       ]}
     ]},
     {h:"Common misconceptions", body:[
@@ -519,7 +519,7 @@ ICA.addUnit({
     {id:"t1u8-l2-x3", after:2, type:"sort", q:"Which break does each situation need?", buckets:["Page break","Section break"], items:[
       {t:"Each chapter of a novel should start on a new page", b:0, why:"Only “new page” is needed; all chapters share the same page settings. (Even simpler: set Heading 1 to start on a new page.)"},
       {t:"One page with a wide table must be landscape in a portrait report", b:1, why:"Orientation is a section setting, so the landscape page needs its own section."},
-      {t:"The appendix should start on a new page", b:0, why:"Same settings, new page: a page break is enough."},
+      {t:"The appendix should start on a new page", b:0, why:"The settings stay the same and only a new page is needed, so a page break is enough."},
       {t:"The introduction is numbered i, ii, iii and the main text 1, 2, 3", b:1, why:"Restarting and changing the number style needs a new section."},
       {t:"Halfway down page 2, the text switches from one column to two", b:1, why:"Columns are a section setting. A continuous section break changes them without starting a new page."},
       {t:"A cover letter and the form that follows should be on separate pages", b:0, why:"Nothing about the page setup changes, so a page break does it."}
@@ -640,7 +640,7 @@ ICA.addUnit({
       ["Steps that people will refer to as “step 4”","A numbered list","Numbers show order and let people refer to one step."],
       ["Things to bring to a picnic, in any order","A bulleted list","No order matters, so bullets fit."],
       ["A detail that belongs under one item","A sub-item (increase the indent)","A sub-item is pushed in under its item and gets its own marker."],
-      ["You typed “1. ” and didn’t want a list","Undo right after it turns into a list","Undo straight away turns the automatic list back into plain text."]
+      ["You typed “1. ” and didn’t want a list","Undo right after it turns into a list","Undoing straight away turns the automatic list back into plain text."]
     ]},
     {id:"t1u8-l3-x10", after:1, type:"number", q:"Fatima’s table lists 12 volunteers. It has a header row and four columns: name, phone, day and time. How many cells does the table have?", answer:52, tol:0, unit:"cells", why:"There are 12 data rows plus 1 header row, so 13 rows. 13 rows × 4 columns = 52 cells.", wrongs:[
       {v:48, tol:0, why:"That’s 12 × 4: the data rows only. Add the header row: 13 × 4 = 52."},
@@ -650,10 +650,10 @@ ICA.addUnit({
     {id:"t1u8-l3-x1", after:2, type:"sort", q:"Should each of these be a table?", buckets:["Yes, a table (data)","No, use something else"], items:[
       {t:"Twelve volunteers with their phone number, shift day and shift time", b:0, why:"Each row is a volunteer and each column a detail: classic data. Give it a header row."},
       {t:"A photo on the left and a paragraph about it on the right", b:1, why:"That’s layout. Use image wrapping (or columns) instead, so the reading order stays right."},
-      {t:"A price list of 30 items with size and price", b:0, why:"Items sharing the same details (name, size, price) are data. A table, or tab stops for a simple two-column list."},
+      {t:"A price list of 30 items with size and price", b:0, why:"Items sharing the same details (name, size, price) are data. Use a table, or tab stops for a simple two-column list."},
       {t:"A two-column résumé with skills down the left side", b:1, why:"That’s visual layout. Screen readers and job-application systems can read table-based résumés out of order. Use headings and lists, or real columns."},
       {t:"A newsletter with text flowing between two columns", b:1, why:"Text that flows from one column to the next needs columns. Table cells don’t flow into each other."},
-      {t:"Monthly rainfall for each of four garden plots", b:0, why:"Rows (plots) and columns (months) of numbers: data, with a header row."}
+      {t:"Monthly rainfall for each of four garden plots", b:0, why:"Rows (plots) and columns (months) of numbers are data, so use a table with a header row."}
     ]}
    ],
    apply:{intro:"Add a real list and a data table to your practice document or a real document, and make both work for everyone.", tasks:[
@@ -663,7 +663,7 @@ ICA.addUnit({
        libre:["Select some lines and choose **Format → Bullets and Numbering**, or click the bullet or numbering button on the toolbar.","Press [[kbd:Tab]] to make an item a sub-item.","Add an item in the middle and check the numbers update."],
        apple:["Select some lines, click **Format** in the toolbar, click **Text**, then choose from the **Bullets & Lists** menu.","Press [[kbd:Tab]] to make an item a sub-item.","Add an item in the middle and check the numbers update."]
      }},
-     {t:"Make a data table with a marked header row (phone for the table; computer for the header row)", app:{
+     {t:"Make a data table with a marked header row (marking the header row needs a computer)", app:{
        google:["**Phone:** tap **+** → **Table**, choose columns and rows, and type column names in the top row.","**Computer:** right-click the table → **Table properties**, or choose **Format → Table → Table options** (the name depends on the version), and pin 1 header row."],
        ms:["Choose **Insert → Table** and drag over the grid to make a small table (for example 3 columns × 4 rows). Type column names in the top row.","With the cursor in the table, open **Table Design** and make sure **Header Row** is checked.","Desktop only: select the top row, open the second **Layout** tab (next to Table Design) and choose **Repeat Header Rows**."],
        libre:["Choose **Table → Insert Table**, set columns and rows, check **Heading** and **Repeat heading rows on new pages**, and click **Insert**.","Type column names in the heading row."],
@@ -697,7 +697,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 380"><rect class="d-panel" x="10" y="10" width="90" height="110" rx="3" stroke-width="2"/><rect class="d-softf" x="18" y="22" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="32" width="74" height="5" rx="2"/><rect class="d-lup" x="18" y="44" width="34" height="30" stroke-width="1.5"/><rect class="d-softf" x="56" y="69" width="36" height="5" rx="2"/><rect class="d-softf" x="18" y="84" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="94" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="104" width="56" height="5" rx="2"/><text x="115" y="40">In line</text><text class="s" x="115" y="60">Stays in a line like a big letter</text><text class="s" x="115" y="76">and moves with the text.</text><text class="s" x="115" y="92">The safest choice for most</text><text class="s" x="115" y="108">pictures, charts and photos.</text><rect class="d-panel" x="10" y="135" width="90" height="110" rx="3" stroke-width="2"/><rect class="d-softf" x="18" y="147" width="74" height="5" rx="2"/><rect class="d-lup" x="18" y="161" width="36" height="36" stroke-width="1.5"/><rect class="d-softf" x="58" y="163" width="34" height="5" rx="2"/><rect class="d-softf" x="58" y="173" width="34" height="5" rx="2"/><rect class="d-softf" x="58" y="183" width="34" height="5" rx="2"/><rect class="d-softf" x="58" y="193" width="34" height="5" rx="2"/><rect class="d-softf" x="18" y="207" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="217" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="227" width="50" height="5" rx="2"/><text x="115" y="165">Wrapped (square)</text><text class="s" x="115" y="185">Text flows around the sides.</text><text class="s" x="115" y="201">Fine for a small side picture,</text><text class="s" x="115" y="217">but it can shift when the</text><text class="s" x="115" y="233">text above it changes.</text><rect class="d-panel" x="10" y="260" width="90" height="110" rx="3" stroke-width="2"/><rect class="d-softf" x="18" y="272" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="282" width="74" height="5" rx="2"/><rect class="d-lup" x="33" y="294" width="44" height="34" stroke-width="1.5"/><rect class="d-softf" x="18" y="336" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="346" width="74" height="5" rx="2"/><rect class="d-softf" x="18" y="356" width="50" height="5" rx="2"/><text x="115" y="290">Top and bottom</text><text class="s" x="115" y="310">Text stops above the picture</text><text class="s" x="115" y="326">and carries on below it.</text><text class="s" x="115" y="342">Good for figures with</text><text class="s" x="115" y="358">a caption underneath.</text></svg>', alt:"Three small pages, one above the other, each with gray lines for text and a blue box for a picture. First, In line: the picture is in a line of text like a big letter, with a short line of text beside its bottom edge. It moves with the text and is the safest choice. Second, Wrapped (square): short lines of text run down the right side of the picture. This is fine for a small side picture, but it can shift when text above changes. Third, Top and bottom: text stops above the picture and continues below. This is good for figures with a caption underneath.", cap:"Three common ways to place a picture. In line is the most predictable."},
       "**In line** is the most predictable: the picture behaves like part of the text, stays in reading order, and never ends up on top of a paragraph. That’s why it is usually the starting choice, and a good one for most photos and charts.",
       "A wrapped picture is attached to a paragraph by an invisible [[image-anchor|anchor]]. The anchor decides which page the picture is on: if its paragraph moves to the next page, the picture follows. In Word, you can see the anchor (a small anchor icon) when formatting marks are on. Pictures that are in line have no anchor at all.",
-      {tip:"Picture jumps to another page, or hides behind text? Switch it to **In line** and put it in its own paragraph. That usually ends the trouble."},
+      {tip:"If a picture jumps to another page or hides behind text, switch it to **In line** and put it in its own paragraph. That usually ends the trouble."},
       {h:"Your turn 1"},
       "In your practice document, tap at the end of the sentence under **Tools** and press Enter. Tap **+** (Insert) → **Image** → **From photos** (or **Photos**) and choose any photo. Then tap at the end of the heading **Tools**, press Enter and type a new sentence: “The shed is open every day.”",
       "**Expected result:** the photo appears on its own line, in line with the text. When you add the sentence above, the photo moves down with the text. It never covers any words."
@@ -767,7 +767,7 @@ ICA.addUnit({
    try:[
     {id:"t1u8-l3-x3", after:0, type:"match", q:"Match each wrapping choice with what it does.", pairs:[
       ["In line with text","The picture is in a line of text and moves with it like a big letter","In-line pictures have no separate anchor; they’re part of the text flow."],
-      ["Square (Wrap text)","Text flows around the sides of the picture","Wrapping fits text beside the picture; good for small side pictures."],
+      ["Square (Wrap text)","Text flows around the sides of the picture","Wrapping fits text beside the picture, which is good for small side pictures."],
       ["Top and bottom (Break text)","Text stops above the picture and continues below it","The picture gets its own band across the page, which suits figures with captions."],
       ["Behind text","The picture is under the text, like a watermark","The text is printed over it, so the text can be harder to read. Use it with care."]
     ]},
@@ -793,7 +793,7 @@ ICA.addUnit({
       {t:"A chart showing this year’s membership numbers", b:0, why:"It carries information. Give the main message in the alt text and the numbers in the text or a table."},
       {t:"A thin swirl line between two sections", b:1, why:"It’s purely visual. Mark it as decorative (or leave the description empty) so screen readers skip it."},
       {t:"A photo of the venue entrance in an event invitation", b:0, why:"It helps people find the place, so describe what matters (for example, the blue door beside the café)."},
-      {t:"A background watercolor wash behind the title", b:1, why:"Decoration only. Make sure the title text itself is easy to read on it."},
+      {t:"A background watercolor wash behind the title", b:1, why:"It is decoration only. Make sure the title text itself is easy to read on it."},
       {t:"A screenshot of the settings screen in a how-to guide", b:0, why:"It shows the reader what to look for. Describe the key part (which option, where) in the alt text or the steps."}
     ]},
     {id:"t1u8-l3-x8", after:2, type:"explain", q:"In a report, the alt text for a bar chart says only “Image of a chart”. Explain why that isn’t enough, and what good alt text would do instead.", hint:"Who reads alt text, and what do they need to get from the chart?", model:"Alt text is what a screen reader reads out for people who can’t see the picture, so it has to do the picture’s job. “Image of a chart” tells them nothing. Also, “image of” is wasted words, because the screen reader already says that it is an image. Good alt text says what the chart means in this document, in a sentence or two. For example: “Water use peaked in July at about twice the January level.” For a detailed chart, the full numbers can go in a table or the text nearby.", points:["Says screen readers read alt text aloud for people who can’t see the picture", "Says it should give the picture’s meaning or message, not just name it", "Says not to start with “Image of”", "Suggests putting the full data in a table or the text"]}
@@ -879,7 +879,7 @@ ICA.addUnit({
     {h:"Reviewing kindly and clearly", body:[
       "Reviewing is a conversation. A few habits keep it useful:",
       {list:[
-        "**Be specific.** “Unclear” helps nobody. “Who is ‘they’ here: the council or the volunteers?” can be fixed in a minute.",
+        "**Be specific.** “Unclear” helps nobody. “Who is ‘they’ here: the council or the volunteers?” can be fixed quickly.",
         "**Explain big changes.** If you rewrite a paragraph, add a comment saying why.",
         "**Separate must-fix from nice-to-have.** For example, start comments with “Must:” or “Optional:”.",
         "**Respect the author’s voice.** Suggest; don’t rewrite everything in your own style.",
@@ -908,10 +908,10 @@ ICA.addUnit({
     {id:"t1u8-l4-x1", after:0, type:"sort", q:"Comment, or tracked change (suggestion)?", buckets:["Comment","Tracked change or suggestion"], items:[
       {t:"The date says 2025 but should clearly be 2026", b:1, why:"You know the exact fix and it’s small. A tracked change lets the author accept it with one tap."},
       {t:"You’re not sure whether the budget figure includes tax", b:0, why:"That’s a question only the author can answer, so it’s a comment."},
-      {t:"“recieve” is misspelled", b:1, why:"A clear, specific correction: make it as a tracked change or suggestion."},
+      {t:"“recieve” is misspelled", b:1, why:"This is a clear, specific correction, so make it as a tracked change or suggestion."},
       {t:"You think the whole section on fees might be better near the start", b:0, why:"A big idea about structure is something to discuss first. Comment, and let the author decide."},
-      {t:"A missing word: “the plot be renewed” should be “the plot will be renewed”", b:1, why:"A specific small edit. Suggest it."},
-      {t:"The tone of a paragraph seems too harsh for volunteers", b:0, why:"A judgment call worth discussing. A comment explains your concern without forcing your wording."}
+      {t:"A missing word: “the plot be renewed” should be “the plot will be renewed”", b:1, why:"This is a specific small edit, so suggest it."},
+      {t:"The tone of a paragraph seems too harsh for volunteers", b:0, why:"This is a judgment call worth discussing. A comment explains your concern without forcing your wording."}
     ]},
     {id:"t1u8-l4-x2", after:1, type:"mcq", q:"Tomás finishes reviewing, switches Word to **No Markup** so the document looks clean, and emails it to a client. What’s the risk?", options:[
       {t:"The changes and comments are still in the file", ok:true, why:"The client can display them again. No Markup only changes the view. Deleted text and comments travel with the file. He should accept or reject every change, remove comments, and ideally send a PDF of the clean version."},
@@ -943,7 +943,7 @@ ICA.addUnit({
      }},
      {t:"Accept, reject and clean up", app:{
        google:["Tap or click a suggestion and choose ✓ (accept) or ✗ (reject). Do at least one of each.","Reply to the comment, then resolve it.","Computer: **Tools → Review suggested edits** steps through any that are left."],
-       ms:["Go to the start of the document and click **Review → Next** to jump to the first change.","Accept one and reject one (**Review → Accept** / **Reject**).","Reply to the comment, then resolve it (or delete it).","With **All Markup** showing, check there’s nothing left."],
+       ms:["Go to the start of the document and click **Review → Next** to jump to the first change.","Accept one and reject one (**Review → Accept** or **Reject**).","Reply to the comment, then resolve it (or delete it).","With **All Markup** showing, check there’s nothing left."],
        libre:["Choose **Edit → Track Changes → Manage**.","Select each change in the list and click **Accept** or **Reject**.","Right-click the comment to reply, then resolve or delete it."],
        apple:["Hover over a change and click **Accept** or **Reject**.","Reply to or delete the comment.","Apple says every change must be accepted or rejected before you can turn tracking off."]
      }}
@@ -1101,7 +1101,7 @@ ICA.addUnit({
     {h:"Who reads your document, and how", body:[
       {lead:"You picture someone reading your document the way you do. But many readers meet it differently, and small choices decide whether it works for them."},
       "Some readers are blind and use a screen reader, such as NVDA or Narrator on Windows, VoiceOver on Apple devices, or TalkBack on Android. Some readers have low vision and zoom in a long way, or use high-contrast colors. Some are color-blind. Some read on a phone, through a translation tool, or on a black-and-white printout. Some have dyslexia or are reading in a second language.",
-      "An **accessible** document works for all of them. The good news: you’ve already learned most of it. Heading styles, real lists, simple tables with header rows, in-line pictures with alt text: every one of those is an accessibility skill. Accessible documents are also easier for **everyone** to skim, search and reuse.",
+      "An **accessible** document works for all of them. You’ve already learned most of it. Heading styles, real lists, simple tables with header rows, in-line pictures with alt text: every one of those is an accessibility skill. Accessible documents are also easier for **everyone** to skim, search and reuse.",
       {key:"Accessibility isn’t an extra layer added at the end. It’s what you get when the structure is real."}
     ]},
     {h:"The checklist", body:[
@@ -1117,7 +1117,7 @@ ICA.addUnit({
         ["Color is never the only signal","Color-blind readers, and black-and-white printouts, lose it"],
         ["The document has a title and its language is set","Screen readers announce the title, and use the language to pronounce words correctly"]
       ]},
-      "The first four rows are Lessons 1 to 6. The rest of this lesson covers the last four."
+      "Lessons 1 to 6 covered the first four rows. The rest of this lesson covers the last four."
     ]},
     {h:"Link text that makes sense alone", body:[
       "**Link text** is the words you tap to follow a link. Google’s advice is to use the name of the page as the link text: for example, “my profile” rather than “click here”. Compare “To apply, [click here]” with “Read the [plot application guide]”. The second makes sense on its own, in a list of links.",
@@ -1204,22 +1204,22 @@ ICA.addUnit({
       "\n",
       {t:"Photo’s alt text: “IMG_2231.jpg”", flag:true, why:"A file name tells a listener nothing. Describe what the photo shows and why it’s there."},
       "\n",
-      {t:"Sections use Heading 1, then Heading 2", flag:false, why:"Headings in order, no skipped levels: good structure."},
+      {t:"Sections use Heading 1, then Heading 2", flag:false, why:"The headings are in order with no skipped levels, which is good structure."},
       "\n",
       {t:"Link text: “click here”", flag:true, why:"Out of context it says nothing. Use the destination, such as “booking form”."},
       "\n",
-      {t:"Pale yellow text on white", flag:true, why:"Very low contrast, far below WCAG’s 4.5:1 for normal text. Use a darker color."},
+      {t:"Pale yellow text on white", flag:true, why:"This is very low contrast, far below WCAG’s 4.5:1 for normal text. Use a darker color."},
       "\n",
       {t:"Table of session times with a marked header row", flag:false, why:"A data table with a real header row is accessible."},
       "\n",
       {t:"“Sold-out sessions are shown in red”", flag:true, why:"Color is the only signal. Add the words “sold out”."},
       "\n",
-      {t:"Decorative border marked as decorative", flag:false, why:"Correct: screen readers skip it."}
+      {t:"Decorative border marked as decorative", flag:false, why:"This is correct, because screen readers skip it."}
     ]},
     {id:"t1u8-l5-x7", after:5, type:"mcq", q:"Word’s accessibility checker reports no issues for Tomás’s report. Every picture’s alt text is “picture”. What’s true?", options:[
       {t:"It still isn’t accessible: “picture” describes nothing", ok:true, why:"The checker can only see that alt text exists, not whether it’s useful. “picture” tells a listener nothing; each picture needs a real description (or to be marked decorative)."},
       {t:"It’s fully accessible, because the checker passed it", why:"Checkers can’t judge meaning. A human read-through is still needed."},
-      {t:"Alt text doesn’t matter if there are captions", why:"Captions and alt text do different jobs; and he doesn’t have captions either."},
+      {t:"Alt text doesn’t matter if there are captions", why:"Captions and alt text do different jobs, so captions can’t replace alt text."},
       {t:"He should delete the alt text so the checker reports an error", why:"That makes things worse. Write useful descriptions instead."}
     ]},
     {id:"t1u8-l5-x8", after:5, type:"explain", q:"Explain what it means to say that accessibility “isn’t an extra layer added at the end”. Use examples from this unit.", hint:"What do screen readers and other tools rely on? Where did that come from?", model:"Readers who use screen readers and other tools rely on the structure inside the document, not on how it looks. If the structure is real, most of the accessibility is already there. Heading styles let a listener jump between sections. Real lists are announced with how many items they have. Table header rows let a screen reader name each column. Pictures carry alt text. If headings are just big bold text and lists are typed hyphens, the document looks fine but doesn’t work for these readers. That is hard to fix at the end.", points:["Says assistive tools rely on the document’s real structure", "Gives heading styles as an example", "Gives another example, such as lists, table header rows or alt text", "Says faked formatting looks right but doesn’t work for these readers"]}
@@ -1268,7 +1268,7 @@ ICA.addUnit({
         ["(a) “In Word format”","**.docx**: they asked for an editable Word file"],
         ["(b) Final program to print","**PDF**: it looks the same everywhere and can’t change by accident"],
         ["(c) Minutes kept for 20 years","**PDF/A**, plus the editable original"],
-        ["(d) Draft for three people","A **shared online document** (or .docx/.odt if you can’t share one)"]
+        ["(d) Draft for three people","A **shared online document** (or .docx or .odt if you can’t share one)"]
       ]}
     ]},
     {h:"Exporting a good PDF", body:[
@@ -1303,7 +1303,7 @@ ICA.addUnit({
     {h:"PDF/A, and scanned pages", body:[
       "[[pdf-a|PDF/A]] is a version of PDF designed for long-term storage. Everything needed to show the file, including the fonts, is stored inside it, and features that could stop it opening in the future, such as passwords, aren’t allowed. Organizations that keep official records often ask for it. Word’s PDF options and LibreOffice’s export dialog each have a PDF/A checkbox. [[pdf-ua|PDF/UA]] is a related standard for accessible PDFs: everything meaningful is tagged, in a sensible reading order.",
       {warn:"A scanned page saved as PDF is a **picture** of text. Screen readers can’t read it, and search can’t find words in it. If you have the original document, export that instead. If not, some apps can run [[ocr|OCR]] (optical character recognition), which turns the picture of text into real text. Check the result: OCR makes mistakes, especially with handwriting."},
-      {tip:"After exporting, open the PDF and test it: can you select and search the text? Do links work? Does the bookmarks (or outline) panel show your headings? A minute of checking catches most export problems."}
+      {tip:"After exporting, open the PDF and test it: can you select and search the text? Do links work? Does the bookmarks (or outline) panel show your headings? A quick check catches most export problems."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1320,7 +1320,7 @@ ICA.addUnit({
       {t:"The final event program for people to read and print", b:1, why:"Readers shouldn’t change it, and it must look the same everywhere."},
       {t:"Signed minutes that the association must keep for many years", b:2, why:"Long-term records are what PDF/A is for: everything needed to display them is inside the file."},
       {t:"A résumé that a recruiter asked for “in Word format”", b:0, why:"They asked for an editable format; .docx is what they mean."},
-      {t:"A final price list that customers will download and print", b:1, why:"A fixed, final document to print: PDF. (For reading on phones only, a web page reflows better.)"}
+      {t:"A final price list that customers will download and print", b:1, why:"It is a fixed, final document to print, so PDF fits. (For reading on phones only, a web page reflows better.)"}
     ]},
     {id:"t1u8-l10-x1", after:2, type:"mcq", q:"Kofi’s club sends a one-page notice that members will only read on their phones, never print. Which choice is easiest for them to read?", options:[
       {t:"The text in the email itself, or a shared document set to Viewer", ok:true, why:"Both reflow: the lines rewrap to fit a small screen. A PDF of an A4 or Letter page needs zooming and sideways scrolling on a phone."},
@@ -1462,10 +1462,10 @@ ICA.addUnit({
       {t:"Finish the merge, then print or send", why:"Only now does the app make one letter per row."}
     ]},
     {id:"t1u8-l11-x3", after:3, type:"sort", q:"Template or mail merge?", buckets:["Template","Mail merge"], items:[
-      {t:"Monthly meeting minutes that should always look the same", b:0, why:"One new document each month, written by a person: a template gives the same styles and layout every time."},
-      {t:"Name badges for 120 people at a conference", b:1, why:"The same layout filled with a different name from a list: mail merge."},
-      {t:"A standard letterhead for any letter the club writes", b:0, why:"A clean starting copy with the logo and styles: a template."},
-      {t:"Renewal letters to 80 plot holders, each with their own plot and date", b:1, why:"One letter plus a list with one row per person: mail merge."}
+      {t:"Monthly meeting minutes that should always look the same", b:0, why:"It is one new document each month, written by a person, so a template gives the same styles and layout every time."},
+      {t:"Name badges for 120 people at a conference", b:1, why:"It is the same layout filled with a different name from a list, so use mail merge."},
+      {t:"A standard letterhead for any letter the club writes", b:0, why:"It needs a clean starting copy with the logo and styles, so use a template."},
+      {t:"Renewal letters to 80 plot holders, each with their own plot and date", b:1, why:"It is one letter plus a list with one row per person, so use mail merge."}
     ]}
    ],
    apply:{intro:"Set up two time-savers you’ll use again.", tasks:[
@@ -1516,7 +1516,7 @@ ICA.addUnit({
     {id:"t1u8-cp05", lesson:"t1u8-l7", level:2, q:"In Word, Anil’s report has a cover page and a contents page. These should show no page numbers, and numbering should start at 1 on the Introduction. What should he do?", options:[
       {t:"Type the page numbers into the footer by hand, starting at 1 on the Introduction", why:"Typed numbers are wrong as soon as pages move. Page numbers should be fields the app keeps up to date."},
       {t:"Check “Different first page” and nothing else", why:"That only removes the number from the cover. The contents page would still be numbered, and the Introduction wouldn’t start at 1."},
-      {t:"Add a section break before the Introduction, unlink its footer, start at 1", ok:true, why:"A next-page section break starts a new section, which can have its own footer and restart page numbers at 1. Turning off “Link to Previous” keeps the earlier pages unnumbered."},
+      {t:"Add a section break before the Introduction, unlink its footer and restart at 1", ok:true, why:"A next-page section break starts a new section, which can have its own footer and restart page numbers at 1. Turning off “Link to Previous” keeps the earlier pages unnumbered."},
       {t:"Delete the footer on the cover and contents pages", why:"While the footers are linked, deleting one deletes it everywhere. A section break separates the two parts."}
     ]},
     {id:"t1u8-cp06", lesson:"t1u8-l3", level:2, q:"Elena’s volunteer table runs over four pages. On pages 2 to 4, readers can’t tell which column is which, and a screen-reader user hears cell contents with no column names. What fixes both problems?", options:[
@@ -1581,7 +1581,7 @@ ICA.addUnit({
      ],
      pro:[
       "Technically, each heading style carries an **outline level** (1–9 in Word and LibreOffice; Google Docs offers Heading 1–6). The navigation pane, TOC, PDF bookmarks and tagged PDF structure all read that level, not the font size. You can also give a custom style an outline level, or (in LibreOffice’s TOC dialog) assign extra styles to TOC levels with **Additional Styles**.",
-      {list:["**Style inheritance:** in Word and LibreOffice, styles are usually based on other styles (Heading 2 on Heading 1, or headings on a common base). Change the base font and everything built on it follows.","**Paragraph vs character styles:** paragraph styles apply to whole paragraphs; character styles (such as Emphasis or Strong) to selected words. Using Strong instead of direct bold makes emphasis consistent and changeable.","**Pagination settings in styles:** set Heading 1 to “page break before” and all headings to “keep with next”, so chapters start on new pages and headings never end up alone at the bottom of a page.","**Heading numbering:** numbered headings (1, 1.1, 1.2) should come from the app’s heading-numbering feature (LibreOffice: **Tools → Heading Numbering**; Word: multilevel lists linked to heading styles), not typed numbers, so they renumber when sections move.","**Templates carry styles:** define the styles once in a template and every document made from it inherits them (see {{templates}})."]},
+      {list:["**Style inheritance:** in Word and LibreOffice, styles are usually based on other styles (Heading 2 on Heading 1, or headings on a common base). Change the base font and everything built on it follows.","**Paragraph and character styles:** paragraph styles apply to whole paragraphs, and character styles (such as Emphasis or Strong) apply to selected words. Using Strong instead of direct bold makes emphasis consistent and changeable.","**Pagination settings in styles:** set Heading 1 to “page break before” and all headings to “keep with next”, so chapters start on new pages and headings never end up alone at the bottom of a page.","**Heading numbering:** numbered headings (1, 1.1, 1.2) should come from the app’s heading-numbering feature (LibreOffice: **Tools → Heading Numbering**; Word: multilevel lists linked to heading styles), not typed numbers, so they renumber when sections move.","**Templates carry styles:** define the styles once in a template and every document made from it inherits them (see {{templates}})."]},
       {tip:"When documents are pasted together from many sources, they collect stray styles and direct formatting. Pasting as plain text, then applying your own styles, is often faster than cleaning up."}
      ]
     },
@@ -1598,7 +1598,7 @@ ICA.addUnit({
       "Page numbers go in the [[header-footer|header or footer]] as an automatic field, never typed by hand. And don’t line things up with spaces: their width changes with the font. Use tab stops, tables or columns."
      ],
      builder:[
-      {table:[["App","Size, orientation, margins","Section break","Page numbers"],["Word","**Layout → Size / Orientation / Margins**","**Layout → Breaks** (desktop only)","**Insert → Page Number**"],["Google Docs","**File → Page setup** (Pages, not Pageless)","**Insert → Break → Section break**","**Insert → Page elements → Page number**"],["LibreOffice Writer","**Format → Page Style → Page**","Manual break with another page style","**Insert → Page Number**"],["Pages","**Document** sidebar → **Document** tab","**Insert → Section Break**","In the header or footer"]]},
+      {table:[["App","Size, orientation, margins","Section break","Page numbers"],["Word","**Layout → Size**, **Orientation** or **Margins**","**Layout → Breaks** (desktop only)","**Insert → Page Number**"],["Google Docs","**File → Page setup** (Pages, not Pageless)","**Insert → Break → Section break**","**Insert → Page elements → Page number**"],["LibreOffice Writer","**Format → Page Style → Page**","Manual break with another page style","**Insert → Page Number**"],["Pages","**Document** sidebar → **Document** tab","**Insert → Section Break**","In the header or footer"]]},
       "A page break is [[kbd:Ctrl]]+[[kbd:Enter]] in Word, Google Docs and LibreOffice on Windows, or **Insert → Page Break** (Google Docs: **Insert → Break → Page break**) in all four apps.",
       "Section breaks: **Next page** starts the new section on a new page; **Continuous** starts it on the same page (handy for changing the number of columns). Each section can have its own orientation, margins, columns, headers and footers, and page numbering.",
       "In Word, a new section’s headers and footers start linked to the previous section (“Link to Previous”); unlink them before making them different. In Google Docs, headers, footers, page numbers, columns and page setup options aren’t available in **pageless** format.",
@@ -1607,7 +1607,7 @@ ICA.addUnit({
      ],
      pro:[
       "LibreOffice handles page settings through **page styles** rather than section breaks: each page style (Default Page Style, First Page, Left Page, Right Page, Landscape, and any you create) holds paper size, margins, headers, footers and columns. A manual page break can switch to another page style, and a page style can name its **Next style** (First Page → Default Page Style), which is how a different first page works.",
-      {list:["**Different first page / odd and even pages:** Word and Google Docs have checkboxes in the header options; Google’s different odd and even option applies to the whole document. Pages and LibreOffice use per-section or per-page-style settings.","**Restarting numbers:** usually needs a new section (Word, Pages, Google Docs). In LibreOffice, a paragraph’s **Text Flow** settings can insert a break with a page style and a new page number.","**Mirror margins and gutters** add space on the binding side for printed booklets.","**Printer limits:** most printers can’t print to the very edge, so very small margins can clip text.","**Widow and orphan control** and **keep with next / keep lines together** stop single lines or headings being stranded at a page boundary; they’re paragraph settings, best set in styles.","**Paper size and PDF:** a PDF keeps its page size. A Letter PDF printed on A4 needs “fit to page” (slight shrinking) or loses an edge."]},
+      {list:["**Different first page, and odd and even pages:** Word and Google Docs have checkboxes in the header options; Google’s different odd and even option applies to the whole document. Pages and LibreOffice use per-section or per-page-style settings.","**Restarting numbers:** usually needs a new section (Word, Pages, Google Docs). In LibreOffice, a paragraph’s **Text Flow** settings can insert a break with a page style and a new page number.","**Mirror margins and gutters** add space on the binding side for printed booklets.","**Printer limits:** most printers can’t print to the very edge, so very small margins can clip text.","**Widow and orphan control**, **keep with next** and **keep lines together** stop single lines or headings being stranded at a page boundary; they’re paragraph settings, best set in styles.","**Paper size and PDF:** a PDF keeps its page size. A Letter PDF printed on A4 needs “fit to page” (slight shrinking) or loses an edge."]},
       {tip:"When a layout misbehaves, turn on formatting marks (and, in Google Docs, **View → Show section breaks**). Most mysteries are a hidden break, a typed space or an empty paragraph."}
      ]
     },
@@ -1653,7 +1653,7 @@ ICA.addUnit({
      builder:[
       {table:[["App","Where"],["Word","Right-click → **View Alt Text**, or **Picture Format → Alt Text**; **Mark as decorative** checkbox"],["Google Docs","Select the image → **Image options → Alt text** ([[kbd:Ctrl]]+[[kbd:Alt]]+[[kbd:Y]]; Mac [[kbd:Cmd]]+[[kbd:Option]]+[[kbd:Y]])"],["LibreOffice Writer","**Format → Alt Text** (older versions: **Format → Image → Properties → Options**): **Text** (short), **Alt Text** (longer), **Decorative**"],["Pages","**Format** sidebar → **Image** tab → **Description**"]]},
       {list:["**Don’t start with “image of”**: screen readers already say it’s an image.","**Context decides.** The same photo of a shed might be “The tool shed by the main gate” in a handbook and “The shed after the storm, roof missing” in an insurance claim.","**Text in images:** include it in the alt text, or better, put it in the document as real text.","**Charts and diagrams:** give the main message; put full data in a table or the text.","**Links on images:** describe where the link goes, not the picture.","**AI suggestions:** some apps can generate alt text. Microsoft lets you approve it in the Alt Text pane; check it’s accurate and fits your purpose first."]},
-      "**Test it yourself.** Turn on your device’s screen reader for a minute and listen to your document: Narrator on Windows ([[kbd:Win]]+[[kbd:Ctrl]]+[[kbd:Enter]]), VoiceOver on a Mac ([[kbd:Cmd]]+[[kbd:F5]]). Hearing “IMG_4021.jpg” read aloud makes the point better than any rule. Press the same keys to turn it off."
+      "**Test it yourself.** Turn on your device’s screen reader for a short time and listen to your document: Narrator on Windows ([[kbd:Win]]+[[kbd:Ctrl]]+[[kbd:Enter]]), VoiceOver on a Mac ([[kbd:Cmd]]+[[kbd:F5]]). Hearing “IMG_4021.jpg” read aloud makes the point better than any rule. Press the same keys to turn it off."
      ],
      pro:[
       "The W3C’s images guidance sorts images by job: **informative** (convey a fact or idea: describe it), **decorative** (no information: mark decorative, or an empty alt in web pages), **functional** (a linked image or button: describe the action), **images of text** (repeat the text), and **complex images** such as charts and maps (short alt text plus a longer description nearby).",
@@ -1674,7 +1674,7 @@ ICA.addUnit({
       "Comments can be **replied** to, making a thread, and **resolved** when they’re dealt with. Resolving hides a comment but keeps it in the document’s history; deleting removes it."
      ],
      builder:[
-      {table:[["App","Turn on","Review"],["Word","**Review → Track Changes → For Everyone / Just Mine**","**Review → Next**, **Accept**, **Reject**"],["Google Docs","Mode menu (top right) → **Suggesting**","Click ✓ or ✗; **Tools → Review suggested edits**"],["LibreOffice Writer","**Edit → Track Changes → Record**","**Edit → Track Changes → Manage**"],["Pages","**Edit → Track Changes**","Hover → **Accept** / **Reject**; review toolbar"]]},
+      {table:[["App","Turn on","Review"],["Word","**Review → Track Changes → For Everyone** or **Just Mine**","**Review → Next**, **Accept**, **Reject**"],["Google Docs","Mode menu (top right) → **Suggesting**","Click ✓ or ✗; **Tools → Review suggested edits**"],["LibreOffice Writer","**Edit → Track Changes → Record**","**Edit → Track Changes → Manage**"],["Pages","**Edit → Track Changes**","Hover, then **Accept** or **Reject**, or use the review toolbar"]]},
       "Accept or reject one by one with **Next**. **Accept All** is fine for a trusted proofreader’s typo fixes, but one accepted change can alter a number or a meaning.",
       "**Compare** finds differences between two files when tracking wasn’t on: Word desktop **Review → Compare**, Google Docs **Tools → Compare documents** (which makes a third document of suggestions), LibreOffice **File → Compare Document**. Microsoft lists Compare as desktop-only.",
       "In Google Docs, people with **commenter** access can suggest; only editors can accept. Version history ({{version-history}}) is different again: it keeps snapshots of the whole document you can restore.",
@@ -1682,7 +1682,7 @@ ICA.addUnit({
      ],
      pro:[
       {list:["**Filtering:** Word’s **Show Markup → Specific People** lets an author deal with one reviewer at a time; in Google Docs, each suggestion card names its reviewer.","**Locking tracking:** Word can lock Track Changes with a password (**Review → Track Changes → Lock Tracking**, desktop), so reviewers can’t switch it off; a document shared for review may already be locked.","**Formatting changes** can be tracked too, and in long documents create a lot of noise. Word’s Show Markup lets you hide formatting revisions while reviewing text.","**Pages and iCloud:** Apple notes that when a shared document has tracking on, people using Pages for iCloud can only view it, and you must resolve all changes before turning tracking off.","**Hidden data:** comments, tracked changes, document properties and earlier text can all travel with an editable file. Word’s **Inspect Document** (desktop: **File → Info → Check for Issues**) finds and removes them; exporting a clean PDF is another safeguard.","**Compare limits:** compare tools concentrate on text. Check layout details (columns, table widths, picture positions) by eye, and in Google Docs convert Word files to Google Docs before comparing."]},
-      {tip:"Agree the rules of a review at the start: who edits directly, who only suggests, who decides, and the deadline. Most review chaos is a missing agreement, not a missing feature."},
+      {tip:"Agree on the rules of a review at the start: who edits directly, who only suggests, who decides, and the deadline. Most review chaos is a missing agreement, not a missing feature."},
       "**Who decides:** agree in advance that one person (usually the author or an editor) accepts and rejects, so two people don’t undo each other’s decisions."
      ]
     },
@@ -1749,13 +1749,13 @@ ICA.addUnit({
       "Every app in this unit can export PDFs for free: Word (desktop and web), Google Docs, LibreOffice Writer and Pages. What differs is how much structure the PDF keeps, so check your app’s options."
      ],
      builder:[
-      {table:[["App","How","Useful options"],["Word desktop (Windows)","**File → Save a Copy / Save As → PDF → More options → Options**","**Document structure tags for accessibility**; **Create bookmarks using: Headings**; **ISO 19005-1 compliant (PDF/A)**; **Document showing markup** prints tracked changes"],["Word for the web","**File → Export → Download as PDF**","Or **Download as PDF with comments**"],["Google Docs","**File → Download → PDF document (.pdf)**","Check the result’s bookmarks and links"],["LibreOffice Writer","**File → Export As → Export as PDF**","**Universal Accessibility (PDF/UA)**; **Archive (PDF/A, ISO 19005)**; image compression"],["Pages","**File → Export To → PDF**","**Image Quality**; include comments; **Require password to open**; descriptions export automatically"]]},
+      {table:[["App","How","Useful options"],["Word desktop (Windows)","**File → Save a Copy** (or **Save As**) **→ PDF → More options → Options**","**Document structure tags for accessibility**; **Create bookmarks using: Headings**; **ISO 19005-1 compliant (PDF/A)**; **Document showing markup** prints tracked changes"],["Word for the web","**File → Export → Download as PDF**","Or **Download as PDF with comments**"],["Google Docs","**File → Download → PDF document (.pdf)**","Check the result’s bookmarks and links"],["LibreOffice Writer","**File → Export As → Export as PDF**","**Universal Accessibility (PDF/UA)**; **Archive (PDF/A, ISO 19005)**; image compression"],["Pages","**File → Export To → PDF**","**Image Quality**; include comments; **Require password to open**; descriptions export automatically"]]},
       "Microsoft recommends running the Accessibility Checker before saving as PDF and keeping **Document structure tags for accessibility** checked. LibreOffice runs its accessibility check automatically when PDF/UA is checked.",
       "**What to check after exporting:**",
       {list:["The bookmarks or outline panel lists your headings.","You can select and search the text.","Links work and go to the right places.","Images are sharp enough but the file isn’t huge (lower the image quality if it is).","No tracked changes or comments were exported by mistake (Word’s **Publish what** setting, Pages’ comments checkbox)."]}
      ],
      pro:[
-      {list:["**PDF/UA** (ISO 14289) is the standard for accessible PDFs: everything meaningful tagged, a logical reading order, alt text for figures, a document title and language.","**PDF/A** (ISO 19005) is for archiving: fonts embedded, no encryption, no dependence on outside resources. It can be combined with PDF/UA in some tools.","**Password protection** stops casual opening, but it isn’t compatible with PDF/A, and it can get in the way of assistive technology if it restricts copying text. Use it only when needed.","**Tracked changes in exports:** Word can export “Document showing markup”, which prints the changes and comments into the PDF. Make sure that’s what you want.","**Print to PDF vs export:** a system “print to PDF” option may produce a PDF without tags or bookmarks. Prefer the app’s own export when accessibility matters, and check the result.","**Scanned PDFs** contain images of text; they need OCR to become searchable, and even then need checking for accessibility."]},
+      {list:["**PDF/UA** (ISO 14289) is the standard for accessible PDFs: everything meaningful tagged, a logical reading order, alt text for figures, a document title and language.","**PDF/A** (ISO 19005) is for archiving: fonts embedded, no encryption, no dependence on outside resources. It can be combined with PDF/UA in some tools.","**Password protection** stops casual opening, but it isn’t compatible with PDF/A, and it can get in the way of assistive technology if it restricts copying text. Use it only when needed.","**Tracked changes in exports:** Word can export “Document showing markup”, which prints the changes and comments into the PDF. Make sure that’s what you want.","**Print to PDF or export:** a system “print to PDF” option may produce a PDF without tags or bookmarks. Prefer the app’s own export when accessibility matters, and check the result.","**Scanned PDFs** contain images of text; they need OCR to become searchable, and even then need checking for accessibility."]},
       {tip:"Name exported PDFs so they can’t be confused with the editable file: `2026-11-05 garden handbook.pdf` beside `garden handbook.docx`."},
       "**Accessibility checks on PDFs:** dedicated PDF tools can check tags and reading order. LibreOffice runs its own document check when you check PDF/UA, which catches many problems before the PDF is even made. Fixing the source document and exporting again is almost always easier than repairing a PDF."
      ]
@@ -1995,7 +1995,7 @@ ICA.addUnit({
    {id:"t1u8-q24", lesson:"t1u8-l8", level:2, q:"What should you do with a purely decorative border image?", options:[
      {t:"Mark it as decorative so screen readers skip it", ok:true, why:"Decorative images carry no information. Word and LibreOffice have a Decorative checkbox."},
      {t:"Write a long description of its pattern", why:"That wastes listeners’ time; it adds no information."},
-     {t:"Leave the alt text as the file name", why:"Screen readers would read the file name aloud: noise."},
+     {t:"Leave the alt text as the file name", why:"Screen readers would read the file name aloud, which is just noise."},
      {t:"Delete it, because decorative images aren’t allowed", why:"Decoration is fine; it just shouldn’t be announced."}
    ]},
    {id:"t1u8-q25", lesson:"t1u8-l8", level:1, q:"How is a caption different from alt text?", options:[
@@ -2113,8 +2113,8 @@ ICA.addUnit({
      {t:"Headings add megabytes; remove them", why:"Headings add almost nothing, and they’re needed for structure."}
    ]},
    {id:"t1u8-q44", lesson:"t1u8-l11", level:3, q:"Hana must send 60 personalized award certificates, each with a name and an achievement. What’s the best approach?", options:[
-     {t:"Mail merge: one certificate plus a list of names", ok:true, why:"One certificate with merge fields, plus a list with one row per person. Mail merge makes one personalized copy per row and avoids typing errors."},
-     {t:"Copy and paste the certificate 60 times and edit each by hand", why:"Slow and error-prone: names end up on the wrong certificates."},
+     {t:"Mail merge: one certificate plus a list of names", ok:true, why:"She needs one certificate with merge fields, plus a list with one row per person. Mail merge makes one personalized copy per row and avoids typing errors."},
+     {t:"Copy and paste the certificate 60 times and edit each by hand", why:"That is slow and error-prone, and names can end up on the wrong certificates."},
      {t:"Use track changes to edit each name", why:"Track changes records edits; it doesn’t generate copies."},
      {t:"Make a template and open it 60 times", why:"A template helps, but she’d still type every name; mail merge fills them in automatically."}
    ]},
@@ -2182,7 +2182,7 @@ ICA.addUnit({
    {id:"t1u8-q55", lesson:"t1u8-l9", level:1, q:"Which role should you give people who only need to read the final version of a shared document?", options:[
      {t:"Viewer", ok:true, why:"Viewers can read but not change or comment, which is all a final version needs."},
      {t:"Commenter", why:"Commenters can add comments and suggestions, which a final version doesn’t need."},
-     {t:"Editor", why:"Editors can change anything, including the sharing settings. Too much for readers."},
+     {t:"Editor", why:"Editors can change anything, including the sharing settings. That is too much for readers."},
      {t:"Owner", why:"There is one owner, and readers don’t need that control."}
    ]},
    {id:"t1u8-q56", lesson:"t1u8-l9", level:3, q:"Tomás must send the final report to an outside funder who can’t open his club’s shared files. What should he send?", options:[

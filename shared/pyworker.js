@@ -270,7 +270,7 @@ def _out_hint(got, want, code):
 
 def _call_failed(name, args, cerr):
     if cerr["type"] == "_OutOfInput":
-        return "Calling %s(%s) stopped because the function asked for input(). It should use its parameters instead: the values arrive in the brackets." % (name, args)
+        return "Calling %s(%s) stopped because the function asked for input(). It should use its parameters instead: the values arrive in the parentheses." % (name, args)
     return "Calling %s(%s) stopped with %s%s." % (name, args, cerr["type"], " on line %s" % cerr["line"] if cerr.get("line") else "")
 
 def _check(code, tests_json):

@@ -1,7 +1,7 @@
 /* Track 1 · Unit 4 · Networks and the internet */
 ICA.addUnit({
   id:"t1u4", track:"t1", n:4, title:"Networks and the internet", icon:"🌐",
-  blurb:"What happens between your device and the rest of the world, in ten lessons. You follow packets through routers and undersea cables, find your own IP addresses, watch DNS work and fail, look after your home Wi-Fi and router, see how a web page loads, and measure what “fast internet” means. On the way you use the Python Lab as a calculator and write your first lines of HTML in the Web Lab, all on a phone.",
+  blurb:"What happens between your device and the rest of the world, in ten lessons. You follow packets through routers and undersea cables, find your own IP addresses, watch DNS work and fail, look after your home Wi-Fi and router, see how a web page loads, and measure what “fast internet” means. On the way you use the Python Lab as a calculator and write your first lines of HTML in the Web Lab.",
   goals:[
     "Explain how data crosses the internet in packets, through routers, ISPs, cables and data centers",
     "Find your own public and private IP addresses, and explain what DNS does and how it fails",
@@ -66,7 +66,7 @@ ICA.addUnit({
       "The method is always the same: turn the file size into **bytes**, then divide by the bytes in one packet."
     ]},
     {h:"Use the Python Lab as a calculator", body:[
-      "You can do this sum on any calculator. But this academy has a better tool: the **Python Lab**, which runs real Python code inside this app, even on a phone. Python is a programming language. One line of it can work as a calculator.",
+      "You can do this sum on any calculator. But this academy has a better tool: the **Python Lab**, which runs real Python code inside this app. Python is a programming language. One line of it can work as a calculator.",
       {code:"print(3000000 / 1500)", lang:"py", label:"Amara’s photo in Python", pylab:"pl-hello"},
       {ex:"2000.0", label:"What it shows", mono:true},
       {list:[
@@ -232,7 +232,7 @@ ICA.addUnit({
       "When your photos are “in the cloud” (see {{cloud-storage}}), they aren’t floating anywhere. [[cloud|The cloud]] means computers owned by a company, which you use over the internet instead of your own device. Those computers are in [[data-center|data centers]]: large, secure buildings full of racks of servers and storage drives.",
       {list:[
         "**Power and cooling.** Thousands of computers make a lot of heat, so data centers have strong cooling and backup power, such as batteries and generators.",
-        "**Copies in more than one place.** Big providers keep data on several drives, often in more than one building. So one broken drive or one power cut doesn’t lose your files.",
+        "**Copies in more than one place.** Big providers keep data on several drives, often in more than one building. So one broken drive or one power outage doesn’t lose your files.",
         "**Fast links.** Data centers have very fast connections, often near places where many networks meet."
       ]},
       {ex:"Mei opens a shared document on her phone in Lisbon. Her request travels over mobile data to her ISP, through several networks and perhaps an undersea cable, to a data center in another country. A server there reads the file from its drives, splits it into packets and sends them back. The round trip usually takes a fraction of a second.", label:"Worked example: opening a cloud document"},
@@ -254,9 +254,9 @@ ICA.addUnit({
       "1  ", {t:"1 ms  192.168.0.1", flag:false, why:"Hop 1 is the home router. 1 ms is normal for a device in the same room."},
       "\n2  ", {t:"9 ms  203.0.113.1", flag:false, why:"From 1 to 9 ms: a jump of 8 ms. This is the line from the home to the ISP. It is a clear step up, but a bigger one comes later."},
       "\n3  ", {t:"*  Request timed out.", flag:false, why:"This router chose not to answer. That is normal, and packets still passed through it."},
-      "\n4  ", {t:"10 ms  198.51.100.20", flag:false, why:"About the same as hop 2. A short step inside the ISP’s network."},
+      "\n4  ", {t:"10 ms  198.51.100.20", flag:false, why:"This is about the same as hop 2: a short step inside the ISP’s network."},
       "\n5  ", {t:"24 ms  198.51.100.66", flag:true, why:"From 10 to 24 ms: a jump of 14 ms, the biggest in this trace. Something between hop 4 and hop 5 is slow or far away."},
-      "\n6  ", {t:"25 ms  192.0.2.80", flag:false, why:"Only 1 ms more than hop 5. This is the server."}
+      "\n6  ", {t:"25 ms  192.0.2.80", flag:false, why:"This is only 1 ms more than hop 5. It is the server."}
     ], why:"Compare each hop with the one before it. The biggest increase shows where the delay is added."},
     {id:"t1u4-l1-x2", after:3, type:"order", q:"Kenji’s phone uploads a photo to his cloud storage. Put the steps in order.", items:[
       {t:"The phone splits the photo into numbered packets, each addressed to the cloud server.", why:"Data is always split into packets first; each packet gets a header with addresses and a piece number."},
@@ -281,12 +281,12 @@ ICA.addUnit({
    ],
    apply:{intro:"See the physical internet for yourself. None of this changes any settings.", tasks:[
      {t:"Trace the route to a website (needs a computer; phone route included)", how:{
-       win:["These steps are for Windows 10 and 11. Select **Start**, type **cmd** and open **Command Prompt**.","Type `tracert example.org` and press [[kbd:Enter]]. It can take one or two minutes to finish. Wait for **Trace complete**.","Count the hops. Find the biggest jump in ms between one line and the next. Lines of `*` are normal."],
-       mac:["Open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type **Terminal**).","Type `traceroute example.org` and press [[kbd:Return]]. It can take a minute or two.","Count the hops and find the biggest jump in ms. Lines of `*` are normal."],
+       win:["These steps are for Windows 10 and 11. Select **Start**, type **cmd** and open **Command Prompt**.","Type `tracert example.org` and press [[kbd:Enter]]. It can take a while to finish. Wait for **Trace complete**.","Count the hops. Find the biggest jump in ms between one line and the next. Lines of `*` are normal."],
+       mac:["Open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type **Terminal**).","Type `traceroute example.org` and press [[kbd:Return]]. It can take a while to finish.","Count the hops and find the biggest jump in ms. Lines of `*` are normal."],
        chromeos:["ChromeOS has no simple trace tool. Use the sample trace in the lesson: count its hops and find the biggest jump, or do this on another computer."],
        phone:["Phones don’t include a trace tool, and you don’t need to install one. Use the sample trace in Learn: write down its number of hops and the hops where the biggest jump happens. If you have a Windows computer, do the Windows steps later."]
      }, write:"Number of hops, and where the biggest jump in time happens"},
-     {t:"Work out how your home or phone connects", how:["Look at where your internet line enters your home, if you have one: is it fiber, a cable-TV style cable, a phone line, or a 4G/5G box?","Check your ISP’s app or account page, or the label on the box, for the connection type.","On your phone, turn Wi-Fi off for a moment and note the symbol at the top of the screen (for example **4G**, **LTE** or **5G**). Lesson 10 explains these symbols. Turn Wi-Fi back on."], write:"Your home connection type and your phone’s mobile symbol"}
+     {t:"Work out how your home or phone connects", how:["Look at where your internet line enters your home, if you have one: is it fiber, a cable-TV style cable, a phone line, or a 4G or 5G box?","Check your ISP’s app or account page, or the label on the box, for the connection type.","On your phone, turn Wi-Fi off for a moment and note the symbol at the top of the screen (for example **4G**, **LTE** or **5G**). Lesson 10 explains these symbols. Turn Wi-Fi back on."], write:"Your home connection type and your phone’s mobile symbol"}
    ], proof:"You can read a route trace: count its hops and find the slow step. You also know what kind of connection carries your data out of your home or phone."},
    read:[
      {book:"wss", where:"Section 1.2 “Computer Hardware and Networks”, subsection “Network Hardware”"},
@@ -398,7 +398,7 @@ ICA.addUnit({
       {t:"`8.8.8.8`", b:1, why:"This is a well-known public address, reachable from anywhere on the internet."}
     ]},
     {id:"t1u4-l2-x9", after:3, type:"match", q:"Each person sees their public IP address change. Match each situation to the reason.", pairs:[
-      ["Ana’s public address is different the morning after a power cut","Her ISP gave the router a new dynamic address","Many home connections get dynamic public addresses, which can change after a restart."],
+      ["Ana’s public address is different the morning after a power outage","Her ISP gave the router a new dynamic address","Many home connections get dynamic public addresses, which can change after a restart."],
       ["Kenji’s phone shows a new public address when he leaves home","He switched from Wi-Fi to mobile data","On mobile data, his traffic comes from his mobile provider’s public addresses."],
       ["Lucía’s laptop shows a new public address at a café","She joined a different network","The café’s router has its own public address."],
       ["Tomás’s public address shows another country after he presses a button in an app","He turned on a VPN","Websites see the VPN company’s address instead of his own."]
@@ -445,7 +445,7 @@ ICA.addUnit({
         "Type `https://example.invalid` exactly, including `https://`. Without it, the browser may search for the words instead of opening them as an address.",
         "Look at the error page and write down its main message and any code."
       ]},
-      "**What you should see:** in Chrome, **This site can’t be reached**, with a code that contains the letters **DNS**, such as `DNS_PROBE_FINISHED_NXDOMAIN`. (NXDOMAIN means “no such domain”.) Some phones show `ERR_NAME_NOT_RESOLVED` instead, which means the same: the name could not be turned into an address. Safari says it **can’t find the server**. Other browsers show something similar. No server was ever contacted, because DNS found no address to send anything to.",
+      "**What you should see:** in Chrome, **This site can’t be reached**, with a code that contains the letters **DNS**, such as `DNS_PROBE_FINISHED_NXDOMAIN`. (NXDOMAIN means “no such domain”.) Some phones show `ERR_NAME_NOT_RESOLVED` instead, which means the same: the name could not be turned into an address. Safari says it **can’t find the server**. Other browsers show something similar. The website’s server was never contacted, because DNS found no address to send anything to.",
       "On a computer, you can also ask DNS directly. In **Command Prompt** on Windows, or **Terminal** on a Mac, type `nslookup example.org` and press [[kbd:Enter]]. Here is a sample of what it shows, with example numbers:",
       {ex:"Server:  router.home\nAddress:  192.168.1.1\n\nNon-authoritative answer:\nName:    example.org\nAddresses:  2001:db8::10\n          192.0.2.10", label:"A sample nslookup result", mono:true},
       {list:[
@@ -513,7 +513,7 @@ ICA.addUnit({
     {id:"t1u4-l2-x6", after:3, type:"mcq", q:"Ana’s laptop and phone both show “Server not found” for every website on her home Wi-Fi. A video call she started earlier is still working, and everything loads on her phone when she switches to mobile data. What’s the most likely cause?", options:[
       {t:"Her home connection’s DNS isn’t answering.", ok:true, why:"So new names can’t be looked up. The running call already knew its address, so it continues. New lookups fail on Wi-Fi but work on mobile data, which uses a different resolver. Restarting the router, or waiting for the ISP to fix its resolver, are the usual fixes."},
       {t:"Her Wi-Fi signal is too weak.", why:"A weak signal would also disrupt the running call. The pattern (old connections fine, new names failing) points to DNS."},
-      {t:"Every website she tried is down at the same moment.", why:"Very unlikely, and the sites load fine over mobile data."},
+      {t:"Every website she tried is down at the same moment.", why:"That is very unlikely, and the sites load fine over mobile data."},
       {t:"Her laptop has a virus.", why:"Her phone shows the same problem on the same Wi-Fi, so it isn’t one device. It’s something they share: the home connection’s DNS."}
     ]},
     {id:"t1u4-l2-x8", after:3, type:"explain", q:"Every website shows “Server not found”, yet the Wi-Fi has full bars and a video call that was already running carries on. Explain why DNS is a likely cause.", hint:"What has to happen before your browser can contact a site by name? Why doesn’t the running call need it?", model:"Almost everything online starts with a DNS lookup, which turns a name like `example.org` into an IP address. Your device asks a DNS resolver, usually run by your ISP, to do this. If the resolver stops answering, the browser can’t find the address of any new site, so it says “Server not found”, even though the connection itself is fine. That is why the Wi-Fi bars look normal and the video call keeps going: it already knows the address it needs. Trying mobile data, which uses a different resolver, is a quick test.", points:["Says DNS turns names into IP addresses", "Says a resolver does the lookup for your device", "Explains that the connection works but new names can’t be looked up", "Explains why the running call is unaffected (it already has the address)"]},
@@ -522,10 +522,10 @@ ICA.addUnit({
       ".", {t:"example", flag:false, why:"`example` is the registered name, not the TLD."},
       ".", {t:"org", flag:true, why:"`.org` is the generic top-level domain, the right-most part."},
       "\n", {t:"shop", flag:false, why:"`shop` here is a subdomain. (There is also a `.shop` TLD, but only the right-most label is the TLD.)"},
-      ".", {t:"example", flag:false, why:"The registered name."},
+      ".", {t:"example", flag:false, why:"This is the registered name."},
       ".", {t:"de", flag:true, why:"`.de` is Germany’s country-code TLD."},
       "\n", {t:"www", flag:false, why:"`www` is a subdomain."},
-      ".", {t:"example", flag:false, why:"The registered name."},
+      ".", {t:"example", flag:false, why:"This is the registered name."},
       ".", {t:"co", flag:false, why:"`co` is a second level that Japan’s registry uses for companies. It’s part of the ending `.co.jp`, but it isn’t the top level."},
       ".", {t:"jp", flag:true, why:"`.jp` is the country-code TLD for Japan. The top level is always the right-most label."}
     ], why:"Read from the right: the last label is always the top-level domain."},
@@ -551,7 +551,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Your home network and Wi-Fi (id l3) ===================== */
   {id:"t1u4-l3", title:"Your home network and Wi-Fi", minutes:75,
-   hook:{q:"Where in a home does a Wi-Fi router usually work best?", options:["Inside a cupboard, out of sight","Near the middle of the home and up high","On the floor by the front door, where the line comes in","Next to the microwave in the kitchen"], answer:1, reveal:"**Near the middle, and up high.** Wi-Fi is radio. Walls, floors and big metal objects weaken it, and microwaves crowd one of its bands. This lesson explains what each box at home does and how the Wi-Fi bands differ. It ends with five checks, in order, for the day nothing loads."},
+   hook:{q:"Where in a home does a Wi-Fi router usually work best?", options:["Inside a closet, out of sight","Near the middle of the home and up high","On the floor by the front door, where the line comes in","Next to the microwave in the kitchen"], answer:1, reveal:"**Near the middle, and up high.** Wi-Fi is radio. Walls, floors and big metal objects weaken it, and microwaves crowd one of its bands. This lesson explains what each box at home does and how the Wi-Fi bands differ. It ends with five checks, in order, for the day nothing loads."},
    goals:[
      "Tell apart a modem, a router, a Wi-Fi access point and a mesh system",
      "Choose between the 2.4, 5 and 6 GHz Wi-Fi bands, and find which one you use",
@@ -596,7 +596,7 @@ ICA.addUnit({
     {h:"Better coverage: placement, mesh and cables", body:[
       "Where you put the router matters as much as which router you have. Microsoft’s advice, which matches what router makers say:",
       {list:[
-        "Put it **near the middle** of your home and **up high**, not in a corner, under a desk or in a cupboard.",
+        "Put it **near the middle** of your home and **up high**, not in a corner, under a desk or in a closet.",
         "Reduce the walls and objects between it and where you use devices. Large metal objects, such as a filing cabinet or a fridge, block signals.",
         "Keep it away from things that crowd the 2.4 GHz band, such as microwaves and cordless phones."
       ]},
@@ -604,7 +604,7 @@ ICA.addUnit({
       {table:[
         ["Option","How it works","Best for"],
         ["[[mesh-wifi|Mesh Wi-Fi]]","Several matching units make one network. Devices move between them without dropping.","Larger homes, or homes with several floors"],
-        ["Wi-Fi extender","Plugs into a socket and repeats the signal; sometimes makes a second network name","One weak room, on a small budget"],
+        ["Wi-Fi extender","Plugs into a wall outlet and repeats the signal; sometimes makes a second network name","One weak room, on a small budget"],
         ["Ethernet cable","A wired connection from the router to a device or to a second access point","Desktops, TVs, game consoles, video calls"]
       ]},
       {tip:"For the steadiest connection, especially for video calls or big uploads, use a cable if you can. Wi-Fi shares the airwaves; a cable doesn’t."},
@@ -635,7 +635,7 @@ ICA.addUnit({
       {list:[
         "**“Full Wi-Fi bars means the internet works.”** Bars only show your link to the router. The router’s link to the ISP may be down.",
         "**“5 GHz is always better.”** It is faster close up, but 2.4 GHz may give a steadier connection two walls away.",
-        "**“An extender doubles my speed.”** It extends coverage, often at some cost to speed. Mesh or a cable usually do better.",
+        "**“An extender doubles my speed.”** It extends coverage, often at some cost to speed. Mesh or a cable usually does better.",
         "**“Restarting means pressing the reset button.”** Restarting means switching off and on. A **reset** button often wipes all settings back to the factory defaults. Don’t press it unless your ISP tells you to."
       ]},
       {key:"Wi-Fi is the short radio link to your router. When nothing loads, check other devices, then the lights, then restart, then the ISP."}
@@ -645,7 +645,7 @@ ICA.addUnit({
     {id:"t1u4-l3-x1", after:2, type:"match", q:"Match each piece of equipment to its job.", pairs:[
       ["Modem","Translates between the provider’s line and ordinary network data","It’s the interpreter between your home and the type of line you have."],
       ["Router","Joins the home network to the internet and directs traffic","It also hands out private addresses to your devices."],
-      ["Wi-Fi access point","Creates the radio signal devices join","Often built into the router."],
+      ["Wi-Fi access point","Creates the radio signal devices join","It is often built into the router."],
       ["Mesh unit","Works with other units to spread one network across a big home","Mesh units share one name, so devices move between them smoothly."],
       ["Ethernet cable","Gives the most stable, wired connection","Cables don’t share airwaves or suffer from walls."]
     ]},
@@ -665,11 +665,11 @@ ICA.addUnit({
       {t:"He should switch from the 5 GHz band to the 2.4 GHz band.", why:"Band choice affects the link to the router, which is working. It won’t fix a problem further along."}
     ]},
     {id:"t1u4-l3-x9", after:3, type:"order", q:"Nothing loads on Kenji’s laptop at home. Put the five checks in the order the lesson recommends.", items:[
-      {t:"Try another device on the same Wi-Fi.", why:"Quickest: it tells him at once whether the problem is one device or the whole connection."},
-      {t:"Look at the lights on the router and modem.", why:"Also quick. A red or missing light points to the line to the ISP."},
-      {t:"Restart the modem, wait for its lights to settle, then restart the router.", why:"Takes a few minutes and fixes many stuck connections. Modem first, so the router finds a working line."},
+      {t:"Try another device on the same Wi-Fi.", why:"This is the quickest check: it tells him at once whether the problem is one device or the whole connection."},
+      {t:"Look at the lights on the router and modem.", why:"This is also quick. A red or missing light points to the line to the ISP."},
+      {t:"Restart the modem, wait for its lights to settle, then restart the router.", why:"This fixes many stuck connections. The modem goes first, so the router finds a working line."},
       {t:"Check the ISP’s status page on mobile data.", why:"If there is an outage in his area, nothing he does at home will fix it."},
-      {t:"Call the ISP and say which checks he already did.", why:"Most effort, so it comes last. Listing his checks saves time on the call."}
+      {t:"Call the ISP and say which checks he already did.", why:"This takes the most effort, so it comes last. Listing his checks saves time on the call."}
     ]}
    ],
    apply:{intro:"Look at your own connection. If you rent the router or live with others, check with whoever manages it before you change anything.", tasks:[
@@ -697,7 +697,7 @@ ICA.addUnit({
    learn:[
     {h:"Getting into your router’s settings", body:[
       {lead:"Your router is the front door of your home network. It is a small computer with its own software, and it needs looking after like one."},
-      "Changing real settings needs access to your router, or the person who manages it.",
+      "Changing real settings needs access to your router, or help from the person who manages it.",
       "A router has **two** passwords. The **Wi-Fi password** (also called the passphrase or network key) lets devices join your network. The **admin password** lets someone sign in to the router’s settings and change anything, including where your device looks up names (Lesson 4). This lesson draws on CISA’s guide to securing home Wi-Fi, the US National Security Agency’s (NSA) advice for home networks, and Apple’s recommended router settings. CISA is the US government’s agency for computer security.",
       "There are two ways into the settings:",
       {list:[
@@ -752,7 +752,7 @@ ICA.addUnit({
       "Your router also has a **firewall**: it blocks connections that start on the internet and that no device inside your home asked for. Leave it on. Remote management and UPnP make holes in this wall, which is why they are on the “off” list."
     ]},
     {h:"The network name and the guest network", body:[
-      "**Change the network name** (the SSID) from the default. Don’t put personal details in it, such as your surname or apartment number: everyone nearby can see it.",
+      "**Change the network name** (the SSID) from the default. Don’t put personal details in it, such as your last name or apartment number: everyone nearby can see it.",
       {warn:"Hiding the network name is not real protection. Apple and the NSA both say it doesn’t stop anyone finding the network. The password and WPA3 or WPA2 security are what protect it."},
       "**Use a guest network** with its own password. Devices on it can reach the internet, but not the devices on your main network. Use it for visitors, and for smart gadgets that only need the internet, such as smart bulbs, plugs and cameras. If one of those gadgets is attacked, it can’t reach your laptop or phone.",
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-gold" x="90" y="10" width="160" height="50" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Home router</text><text class="s" x="170" y="50" text-anchor="middle">one box, two networks</text><path class="d-ink" d="M130 60 L88 96" stroke-width="2"/><path class="d-ink" d="M210 60 L252 96" stroke-width="2"/><rect class="d-lup" x="8" y="96" width="150" height="176" rx="10" stroke-width="2"/><text x="83" y="118" text-anchor="middle">Main network</text><text class="s" x="83" y="146" text-anchor="middle">laptop</text><text class="s" x="83" y="168" text-anchor="middle">phones</text><text class="s" x="83" y="190" text-anchor="middle">printer</text><text class="s" x="83" y="212" text-anchor="middle">TV you cast to</text><text class="s" x="83" y="244" text-anchor="middle">can reach each other</text><rect class="d-sage" x="182" y="96" width="150" height="176" rx="10" stroke-width="2"/><text x="257" y="118" text-anchor="middle">Guest network</text><text class="s" x="257" y="146" text-anchor="middle">visitors’ phones</text><text class="s" x="257" y="168" text-anchor="middle">smart bulbs</text><text class="s" x="257" y="190" text-anchor="middle">smart plugs</text><text class="s" x="257" y="212" text-anchor="middle">cameras</text><text class="s" x="257" y="244" text-anchor="middle">internet only</text><path class="d-ink" d="M170 100 L170 270" stroke-width="3" stroke-dasharray="6 5"/><text class="s" x="170" y="296" text-anchor="middle">The dashed wall: guest devices</text><text class="s" x="170" y="314" text-anchor="middle">can’t reach the main network.</text></svg>', alt:"One home router makes two networks. The main network holds a laptop, phones, a printer and a TV you cast to; these can reach each other. The guest network holds visitors’ phones, smart bulbs, smart plugs and cameras; these get internet only. A dashed wall between them shows that guest devices can’t reach the main network.", cap:"A guest network keeps visitors and simple gadgets away from your own devices. More in {{router-security}}."},
@@ -763,7 +763,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“My router is secure out of the box.”** Default admin passwords and old firmware are common weak points. A few minutes of changes fixes most of them.",
+        "**“My router is secure out of the box.”** Default admin passwords and old firmware are common weak points. A few changes fix most of them.",
         "**“A strong Wi-Fi password is enough.”** Anyone already on your network, or a hacked gadget, could still use a default admin password.",
         "**“Hiding the network name keeps people out.”** It doesn’t. Security comes from WPA3 or WPA2 and a long passphrase.",
         "**“Everything should go on the guest network.”** Only devices that need nothing except the internet."
@@ -779,10 +779,10 @@ ICA.addUnit({
       {t:"Her admin password changes to the same new password", why:"The Wi-Fi password and the admin password are separate. Changing one doesn’t change the other."}
     ]},
     {id:"t1u4-l8-x1", after:2, type:"sort", q:"Kenji opens his router’s security list. Sort each name: fine to use, or replace?", buckets:["Fine to use","Replace"], items:[
-      {t:"WPA3 Personal", b:0, why:"The current, strongest setting for home Wi-Fi."},
+      {t:"WPA3 Personal", b:0, why:"This is the current, strongest setting for home Wi-Fi."},
       {t:"WPA2/WPA3 Personal (transition mode)", b:0, why:"Newer devices use WPA3; older ones can still join with WPA2."},
-      {t:"WPA2 Personal (AES)", b:0, why:"Older, but still acceptable when nothing better is offered."},
-      {t:"WEP", b:1, why:"Broken many years ago; it can be cracked quickly."},
+      {t:"WPA2 Personal (AES)", b:0, why:"It is older, but still acceptable when nothing better is offered."},
+      {t:"WEP", b:1, why:"WEP was broken many years ago, and it can be cracked quickly."},
       {t:"WPA2 with TKIP", b:1, why:"TKIP is the old, weak method. Use AES or WPA3 instead."},
       {t:"Open (no password)", b:1, why:"Anyone nearby can join, and nothing is encrypted by the Wi-Fi."}
     ]},
@@ -851,7 +851,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="u4a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="6" y="8" width="110" height="40" rx="8" stroke-width="2"/><text x="61" y="33" text-anchor="middle">Browser</text><rect class="d-sage" x="224" y="8" width="110" height="40" rx="8" stroke-width="2"/><text x="279" y="33" text-anchor="middle">Web server</text><path class="d-ink" d="M61 48 L61 290" stroke-width="1" stroke-dasharray="4 4"/><path class="d-ink" d="M279 48 L279 290" stroke-width="1" stroke-dasharray="4 4"/><text x="170" y="74" text-anchor="middle">1. Request: GET /menu</text><path class="d-ink" d="M63 84 L275 84" stroke-width="2" marker-end="url(#u4a6)"/><text class="s" x="170" y="100" text-anchor="middle">“please send the menu page”</text><text x="170" y="132" text-anchor="middle">2. Response: 200 OK</text><path class="d-ink" d="M277 142 L65 142" stroke-width="2" marker-end="url(#u4a6)"/><text class="s" x="170" y="158" text-anchor="middle">the page’s HTML</text><text x="170" y="190" text-anchor="middle">3. GET logo, styles, scripts</text><path class="d-ink" d="M63 200 L275 200" stroke-width="2" marker-end="url(#u4a6)"/><text class="s" x="170" y="216" text-anchor="middle">one request for each file</text><text x="170" y="248" text-anchor="middle">4. 200 OK + the files</text><path class="d-ink" d="M277 258 L65 258" stroke-width="2" marker-end="url(#u4a6)"/><text class="s" x="170" y="274" text-anchor="middle">a response for each file</text><text class="s" x="170" y="314" text-anchor="middle">Then the browser draws the page.</text></svg>', alt:"A browser and a web server exchange messages. Step 1: the browser requests GET /menu. Step 2: the server responds 200 OK with the page’s HTML. Step 3: the browser requests the logo, styles and scripts, one request for each file. Step 4: the server sends 200 OK and the files. Then the browser draws the page.", cap:"Requests and responses. One page usually means many of them. More in {{how-the-web-works}}."}
     ]},
     {h:"What the server sends: HTML", body:[
-      "**HTML** (HyperText Markup Language) is plain text with **tags** in angle brackets. Tags tell the browser what each part of the text is. `<h1>` starts a main heading and `</h1>` ends it; the slash means “end”. `<p>` starts a paragraph and `</p>` ends it. The browser reads the tags and draws the page. You can see this happen in the **Web Lab**, which shows a live preview of any HTML you type, even on a phone.",
+      "**HTML** (HyperText Markup Language) is plain text with **tags** in angle brackets. Tags tell the browser what each part of the text is. `<h1>` starts a main heading and `</h1>` ends it; the slash means “end”. `<p>` starts a paragraph and `</p>` ends it. The browser reads the tags and draws the page. You can see this happen in the **Web Lab**, which shows a live preview of any HTML you type.",
       {code:"<h1>My first page</h1>\n<p>A server sent this text, and my browser drew it.</p>", lang:"html", label:"Two lines of HTML", weblab:"wl-first-page"},
       {h:"Your turn 1"},
       {ol:[
@@ -903,17 +903,17 @@ ICA.addUnit({
       {t:"Her home router", why:"The router passes packets along. It isn’t either end of the conversation."},
       {t:"The recipe website’s domain name", why:"A domain name is just a name, which DNS turns into the server’s address. It isn’t a computer."}
     ]},
-    {id:"t1u4-l4-x1", after:1, type:"order", q:"Mei types `example.org/timetable` and presses Go. Put what happens in order.", items:[
+    {id:"t1u4-l4-x1", after:1, type:"order", q:"Mei types `example.org/schedule` and presses Go. Put what happens in order.", items:[
       {t:"The browser finds example.org’s IP address using DNS (or its cache).", why:"Nothing can be sent until the browser knows where the server is."},
       {t:"It connects to the server and sets up HTTPS encryption.", why:"The secure connection comes before any page content is exchanged."},
-      {t:"It sends an HTTP request: GET /timetable.", why:"The request asks for one specific page."},
+      {t:"It sends an HTTP request: GET /schedule.", why:"The request asks for one specific page."},
       {t:"The server responds with 200 OK and the page’s HTML.", why:"The status code says it worked; the HTML is the page’s main file."},
       {t:"The browser requests the images, styles and scripts the HTML mentions.", why:"Each extra file is its own request."},
       {t:"The browser draws the finished page on screen.", why:"Drawing happens as the files arrive, and finishes once they’re all in."}
     ]},
     {id:"t1u4-l4-x2", after:3, type:"match", q:"Match each HTTP status code to what it means for you.", pairs:[
       ["200","Everything worked: this is the page","200 OK is the normal, successful response."],
-      ["301","The page has moved; your browser follows to the new address","A permanent redirect. You usually don’t notice it."],
+      ["301","The page has moved; your browser follows to the new address","This is a permanent redirect. You usually don’t notice it."],
       ["404","The page doesn’t exist: a broken link or a typo","The server is fine and answered; that particular page isn’t there."],
       ["403","You’re not allowed to see this","Forbidden: the server understood but refuses, because you don’t have permission to see that page."],
       ["503","The site is overloaded or under maintenance; try later","A 5xx code is a problem on the server’s side, usually temporary."]
@@ -1029,7 +1029,7 @@ ICA.addUnit({
     ]},
     {id:"t1u4-l4-x4", after:2, type:"mcq", q:"After a store updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
       {t:"A hard refresh, then clearing cached files", ok:true, why:"The pattern (broken for her, fine for others, right after an update) suggests her browser is mixing old cached files with the new page. A hard refresh or clearing the cache fetches fresh copies without signing her out."},
-      {t:"Reinstall the operating system", why:"Far too drastic. The problem is a few old files in one browser."},
+      {t:"Reinstall the operating system", why:"That is far too drastic. The problem is a few old files in one browser."},
       {t:"Clear all cookies, history and passwords for all time", why:"Deleting everything would sign her out of every site and could lose saved data. Start with the gentlest fix."},
       {t:"Assume the store’s website is down and try tomorrow", why:"Her colleague can use it, so the site is up. Something on her side is different: her cache."}
     ]},
@@ -1048,7 +1048,7 @@ ICA.addUnit({
     ]},
     {id:"t1u4-l4-x7", after:3, type:"mcq", q:"Hana uses a private window on a library computer to check her email, then closes it. Who could still know which sites she visited?", options:[
       {t:"The library’s network and its ISP, and the websites she visited", ok:true, why:"Private windows only stop the computer keeping history and cookies afterwards. The network and the sites themselves still see the connections."},
-      {t:"Nobody: private windows make browsing invisible", why:"A common mistake. Private mode affects only what’s stored on that device."},
+      {t:"Nobody: private windows make browsing invisible", why:"This is a common mistake. Private mode affects only what’s stored on that device."},
       {t:"Only the next person who uses the computer", why:"The opposite: the next user is the one person private mode protects her from (as long as she closed the window)."},
       {t:"Only her email provider, because she signed in", why:"Her email provider knows, but so do other sites she visited and the network she used."}
     ]}
@@ -1061,7 +1061,7 @@ ICA.addUnit({
        phone:["iPhone: **Settings → Apps → Safari → Advanced → Website Data** (on older iOS versions, **Settings → Safari → Advanced**). Each site storing data is listed.","Android Chrome: open the site, tap the icon at the left end of the address bar, then **Cookies and site data** (wording varies)."]
      }},
      {t:"Fix a misbehaving page, gently (do it when a page misbehaves)", how:{
-       win:["First, a hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (or [[kbd:Ctrl]] + [[kbd:F5]]).","Chrome: **⋮ → Delete browsing data**. Pick a time range. **Untick everything except Cached images and files**, then select **Delete data**.","Edge: **Settings and more (…) → Settings → Privacy, search, and services**, then under **Clear browsing data**, **Choose what to clear**. Pick a time range, check **only Cached images and files**, and select **Clear now**."],
+       win:["First, a hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (or [[kbd:Ctrl]] + [[kbd:F5]]).","Chrome: **⋮ → Delete browsing data**. Pick a time range. **Uncheck everything except Cached images and files**, then select **Delete data**.","Edge: **Settings and more (…) → Settings → Privacy, search, and services**, then under **Clear browsing data**, **Choose what to clear**. Pick a time range, check **only Cached images and files**, and select **Clear now**."],
        mac:["Chrome, Edge or Firefox: hard refresh with [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:R]], or clear only cached files from the browser’s settings as on Windows.","Safari: **Safari → Settings → Privacy → Manage Website Data**, select the problem site and choose **Remove**. (This removes its cookies too, so you may need to sign in again.)"],
        chromeos:["Hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]].","Or **⋮ → Delete browsing data**, check **only Cached images and files**, and select **Delete data**."],
        phone:["iPhone Safari: **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete** (you may need to sign in to that site again). Use **Remove All Website Data** only if that doesn’t fix it.","Android Chrome: **⋮ → Delete browsing data**, then tap **More options** (the first screen deletes more than the cache). Check **only Cached images and files**, then tap **Delete data**."]
@@ -1127,7 +1127,7 @@ ICA.addUnit({
       "(kbps means kilobits per second: 1,000 kbps = 1 Mbps. So audio needs less than a tenth of 1 Mbps.)",
       {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Worked example: when upload is the bottleneck"},
       {h:"Your turn 2"},
-      "Lucía joins a **30-minute** group call in 1080p HD, which uploads about **3.8 Mbps**. How many **megabytes** does she upload? Steps: Mbps × seconds = megabits; then ÷ 8 = megabytes. 30 minutes is 1,800 seconds. Type one `print( )` line in the Python Lab.",
+      "Lucía joins a **30-minute** group call in 1080p HD, which uploads about **3.8 Mbps**. How many **megabytes** does she upload? First multiply Mbps by seconds to get megabits. Then divide by 8 to get megabytes. 30 minutes is 1,800 seconds. Type one `print( )` line in the Python Lab.",
       "Write your answer down. It is on the next card."
     ]},
     {h:"Reading a speed test", body:[
@@ -1163,7 +1163,7 @@ ICA.addUnit({
         "**Turn off your camera.** Video uses many times more data than audio, so this frees the most upload at once.",
         "**Stop other traffic.** Pause cloud backups, big downloads and streaming on your devices, and ask others at home to pause theirs for a few minutes.",
         "**Improve the link.** Move closer to the router, or plug in a cable.",
-        "**Change route.** If home Wi-Fi is the problem, try your phone’s mobile data, or the other way round.",
+        "**Change route.** If home Wi-Fi is the problem, try your phone’s mobile data, or the other way around.",
         "**Fall back to audio.** Many meeting services let you join by phone call instead."
       ]},
       {h:"Common misconceptions"},
@@ -1179,9 +1179,9 @@ ICA.addUnit({
     {id:"t1u4-l5-x2", after:0, type:"sort", q:"Is each problem mainly about bandwidth (how much at once) or latency (delay)?", buckets:["Bandwidth","Latency"], items:[
       {t:"A 4K film drops to blurry quality when everyone at home streams at once", b:0, why:"Several streams share the connection’s capacity; there isn’t enough for all at full quality."},
       {t:"In a call, people keep talking over each other because replies arrive late", b:1, why:"That’s delay on each round trip: latency."},
-      {t:"A full laptop backup takes all night", b:0, why:"Lots of data; the limit is how much can move per second."},
+      {t:"A full laptop backup takes all night", b:0, why:"There is a lot of data, so the limit is how much can move per second."},
       {t:"In an online game, actions happen a moment after you press the button", b:1, why:"Each action must make a round trip to the game server; that delay is latency."},
-      {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"A large upload, limited by upload bandwidth."},
+      {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"This is a large upload, limited by upload bandwidth."},
       {t:"A connection through a geostationary satellite feels slow when clicking links, even though big downloads are quick", b:1, why:"A geostationary satellite is about 36,000 km up, so every request waits for a long round trip, even when the bandwidth is high."}
     ]},
     {id:"t1u4-l5-x9", after:0, type:"explain", q:"Hana upgraded from a 100 Mbps plan to a 500 Mbps plan, but her online game still feels laggy. Explain why, and what is more likely to help.", hint:"A wider road versus a shorter trip.", model:"There are two kinds of “fast”. Bandwidth is how much data a connection carries per second, like the width of a road, and it is what plans advertise. Latency is the delay for a small piece of data to get there and back, like the length of the trip, measured in milliseconds. A game sends small amounts of data and needs quick replies, so it depends on latency and steady timing (jitter), not bandwidth. A bigger plan widened the road but didn’t shorten the trip. A cable instead of Wi-Fi, or pausing busy uploads, is more likely to help.", points:["Explains bandwidth as how much data per second", "Explains latency as the delay of a round trip", "Says games depend on latency (or jitter), not bandwidth", "Suggests a fix that targets latency, such as using a cable"]},
@@ -1191,12 +1191,12 @@ ICA.addUnit({
       {v:16000, tol:1, why:"16,000 is the size in megabits. Divide by the speed (50 megabits per second) to get the time."},
       {v:5.33, tol:0.05, why:"That is the time in minutes. The question asks for seconds: 320."}
     ], hint2:"Turn gigabytes into megabytes, megabytes into megabits (× 8), then divide by the speed."},
-    {id:"t1u4-l5-x4", after:4, type:"number", q:"A one-to-one HD video call uses about 1.2 Mbps in each direction. How many **megabytes** does one hour of the call **download**? (1 byte = 8 bits; 1 hour = 3,600 seconds.)", answer:540, tol:5, unit:"MB", why:"1.2 megabits per second × 3,600 seconds = 4,320 megabits. ÷ 8 = 540 megabytes. In Python: `print(1.2 * 3600 / 8)`. Uploading your own video uses about the same again, so roughly 1 GB per hour in total, which matters on a mobile data plan.", wrongs:[
+    {id:"t1u4-l5-x4", after:4, type:"number", q:"A one-to-one HD video call uses about 1.2 Mbps in each direction. How many **megabytes** does one hour of the call **download**? (1 byte = 8 bits; 1 hour = 3,600 seconds.)", answer:540, tol:5, unit:"MB", why:"1.2 megabits per second × 3,600 seconds = 4,320 megabits. Divided by 8, that is 540 megabytes. In Python: `print(1.2 * 3600 / 8)`. Uploading your own video uses about the same again, so roughly 1 GB per hour in total, which matters on a mobile data plan.", wrongs:[
       {v:4320, tol:10, why:"That’s megabits. Divide by 8 to turn bits into bytes."},
       {v:1080, tol:10, why:"That adds upload and download together. The question asks only for the download side."},
       {v:72, tol:1, why:"That multiplies by 60 (minutes) instead of 3,600 (seconds). Mbps means megabits per **second**."},
-      {v:9, tol:0.5, why:"That divides 72 by 8: two slips, using minutes instead of seconds. Use 3,600 seconds."}
-    ], hint2:"Megabits per second × seconds = megabits. Then ÷ 8."},
+      {v:9, tol:0.5, why:"That uses 60 (minutes) instead of 3,600 (seconds), then divides by 8: 1.2 × 60 ÷ 8 = 9. Mbps means megabits per second, so use 3,600 seconds."}
+    ], hint2:"Multiply megabits per second by seconds to get megabits. Then divide by 8."},
     {id:"t1u4-l5-x8", after:4, type:"mcq", q:"Which of these activities depends **most** on upload speed?", options:[
       {t:"Backing up 500 phone photos to cloud storage", ok:true, why:"Backups send data from your device to the cloud, so upload speed sets the pace."},
       {t:"Streaming a film", why:"Streaming is almost entirely download."},
@@ -1204,10 +1204,10 @@ ICA.addUnit({
       {t:"Downloading a game update", why:"That’s download, by definition."}
     ]},
     {id:"t1u4-l5-x3", after:4, type:"spot", q:"Oluwaseun runs a small video-editing business from home. He uploads large files and is on video calls all day, and says his internet is “slow”. Here is his speed test, taken on a laptop next to the router. Tap the results that explain his problem.", ask:"explains his problem", parts:[
-      "Download: ", {t:"350 Mbps", flag:false, why:"Plenty for downloading and streaming. His complaint isn’t about receiving data."},
-      "\nUpload: ", {t:"8 Mbps", flag:true, why:"Very low for uploading large video files, and a group HD call alone can need several Mbps up. This is his main bottleneck."},
-      "\nPing: ", {t:"14 ms", flag:false, why:"Low delay: good for calls."},
-      "\nJitter: ", {t:"2 ms", flag:false, why:"Steady: good for calls."},
+      "Download: ", {t:"350 Mbps", flag:false, why:"This is plenty for downloading and streaming. His complaint isn’t about receiving data."},
+      "\nUpload: ", {t:"8 Mbps", flag:true, why:"This is very low for uploading large video files, and a group HD call alone can need several Mbps up. This is his main bottleneck."},
+      "\nPing: ", {t:"14 ms", flag:false, why:"This is a low delay, which is good for calls."},
+      "\nJitter: ", {t:"2 ms", flag:false, why:"The delay is steady, which is good for calls."},
       "\nLoaded latency while uploading: ", {t:"420 ms", flag:true, why:"When his upload is busy, delay shoots up. That’s why calls break up while files are uploading."},
       "\nTest server: ", {t:"in his own city", flag:false, why:"A nearby server is normal and gives a fair reading."}
     ], why:"His fix is about upload. He could get a plan with faster upload (fiber plans are often the same in both directions). Or he could schedule big uploads outside call times."},
@@ -1331,11 +1331,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l10-x1", after:0, type:"sort", q:"Sort each symbol you might see at the top of a phone screen.", buckets:["Older and slower","Newer and faster"], items:[
-      {t:"E", b:0, why:"A very old, slow standard. Fine for messages, painful for web pages."},
-      {t:"3G", b:0, why:"The third generation: older and slower, and switched off in many countries."},
-      {t:"H+", b:0, why:"A faster kind of 3G, but still older than 4G."},
+      {t:"E", b:0, why:"E is a very old, slow standard. It is fine for messages but painful for web pages."},
+      {t:"3G", b:0, why:"3G is the third generation. It is older and slower, and it has been switched off in many countries."},
+      {t:"H+", b:0, why:"H+ is a faster kind of 3G, but still older than 4G."},
       {t:"LTE", b:1, why:"LTE is the usual name for 4G, which is fine for video."},
-      {t:"5G", b:1, why:"The newest generation, fastest where coverage is good."}
+      {t:"5G", b:1, why:"5G is the newest generation, and the fastest where coverage is good."}
     ]},
     {id:"t1u4-l5-x6", after:2, type:"match", q:"Each person wants to save data. Match each one to the setting that fits.", pairs:[
       ["Priya’s iPhone is on mobile data and close to its monthly limit","Low Data Mode in the Cellular (Mobile Data) settings","On iPhone, Low Data Mode for mobile data is under Settings → Cellular (or Mobile Data) → Cellular Data Options."],
@@ -1446,7 +1446,7 @@ ICA.addUnit({
     {id:"t1u4-cp11", lesson:"t1u4-l4", level:3, q:"Niamh sees two different errors. On every site: “This site can’t be reached” with the code `DNS_PROBE_FINISHED_NXDOMAIN`. Later, on one old link: “404 Not Found”. Which statement is correct?", options:[
       {t:"Both mean her internet connection is broken", why:"A 404 means the server answered, so the connection worked. Only the first error stopped her reaching any server."},
       {t:"Both mean the websites are down", why:"A 404 means the server is up but that page doesn’t exist. The first error happens before any server is reached."},
-      {t:"The first is a problem at the website’s server; the second means DNS failed", why:"It is the other way round. A code containing DNS means the name lookup failed; 404 is the server’s answer."},
+      {t:"The first is a problem at the website’s server; the second means DNS failed", why:"It is the other way around. A code containing DNS means the name lookup failed; 404 is the server’s answer."},
       {t:"The first is a failed name lookup; the second is a missing page", ok:true, why:"Without DNS the browser can’t find any server. A 404 comes from a server that was reached but has no page at that address."}
     ]},
     {id:"t1u4-cp12", lesson:"t1u4-l8", level:3, q:"Paulo buys cheap smart bulbs. Their maker rarely releases firmware updates. What is the best way to protect the laptops and phones on his home network?", options:[
@@ -1476,7 +1476,7 @@ ICA.addUnit({
         ["[[protocol|Protocol]]","An agreed set of rules for communicating"]
       ]},
       "Data travels as small [[packet|packets]] (see {{packets-routing}}). From your device, packets go to your home router, then to your ISP, then through other networks’ routers to the destination: often a server in a data center (see {{cables-data-centres}}). Replies come back the same way.",
-      "How you reach your ISP varies: fiber, cable, a phone line (DSL), cell towers (4G/5G) or satellite. Usually only the first stretch is wireless; after that, the data travels almost entirely on cables.",
+      "How you reach your ISP varies: fiber, cable, a phone line (DSL), cell towers (4G or 5G) or satellite. Usually only the first stretch is wireless; after that, the data travels almost entirely on cables.",
       "Useful diagnosis: if one website fails but other apps work, the internet is fine and that site has a problem. If nothing works on any device at home, the problem is between your router and the internet (see {{home-network}}). If websites fail but things already running continue, suspect DNS (see {{dns}}).",
       "Organizations publish their own networks’ rules for joining, but the core protocols are open standards, published by bodies such as the Internet Engineering Task Force (IETF). That openness is why devices from different makers, running different software, can all exchange data."
      ],
@@ -1485,7 +1485,7 @@ ICA.addUnit({
       "Routes between autonomous systems are announced with the **Border Gateway Protocol (BGP)**. Each network tells its neighbors which address ranges it can reach. Mistakes or deliberate false announcements can send traffic the wrong way for a while; such incidents are why large outages sometimes affect services far from where the error happened.",
       "The protocols are usually described in layers: physical links (fiber, radio), local delivery (Ethernet, Wi-Fi), **IP** for addressing and routing across networks, **TCP** or **UDP** for delivering data between programs (TCP adds reliability and ordering; UDP is lighter, suited to live audio and video), and application protocols such as HTTP, DNS and email protocols on top.",
       "IP is a **best-effort** service: it doesn’t promise delivery. Reliability is added at the ends, by the devices themselves. This “smart edges, simple core” design is a big reason the internet scaled so well and survives failures.",
-      {tip:"When troubleshooting, think in layers: is the device connected (Wi-Fi/cable)? Does it have an address? Can it reach the router? Can it resolve names (DNS)? Does the particular service answer? Each “yes” narrows the problem."}
+      {tip:"When troubleshooting, think in layers: is the device connected (by Wi-Fi or cable)? Does it have an address? Can it reach the router? Can it resolve names (DNS)? Does the particular service answer? Each “yes” narrows the problem."}
      ]
     },
     related:["packets-routing","cables-data-centres","home-network","how-the-web-works"],
@@ -1496,7 +1496,7 @@ ICA.addUnit({
     summary:"How data is split into addressed, numbered packets and passed router by router to its destination.",
     levels:{
      starter:[
-      "Everything you send online is split into small chunks called [[packet|packets]]. Imagine posting a long manuscript as many numbered envelopes: each has the destination and return address on it, they may travel in different vans, and the receiver puts them back in order and asks for any missing ones.",
+      "Everything you send online is split into small chunks called [[packet|packets]]. Imagine mailing a long manuscript as many numbered envelopes: each has the destination and return address on it, they may travel in different vans, and the receiver puts them back in order and asks for any missing ones.",
       "Each packet has a **header** (addresses, a sequence number and other details) and a **payload** (a piece of your actual data).",
       "A [[router]] reads the destination in the header and sends the packet one step closer. The next router does the same. No router knows the whole route, only the best next step, so traffic can flow around broken links.",
       {key:"Your photo doesn’t travel as one piece. It travels as thousands of packets, possibly by different paths, and is rebuilt at the end."}
@@ -1539,12 +1539,12 @@ ICA.addUnit({
       {table:[
         ["Link","How it works","Notes"],
         ["Fiber","Light pulses in glass","Highest capacity; used for most long-distance links"],
-        ["Cable / DSL","Electrical signals on cable-TV or phone lines","Common for homes"],
-        ["Mobile (4G/5G)","Radio to a cell tower, then cables","Works on the move"],
+        ["Cable or DSL","Electrical signals on cable-TV or phone lines","Common for homes"],
+        ["Mobile (4G or 5G)","Radio to a cell tower, then cables","Works on the move"],
         ["Satellite","Radio to a satellite and back down","Reaches remote places; small share of international traffic"]
       ]},
       "According to TeleGeography, submarine cables suffer roughly 200 faults a year worldwide, most caused by fishing gear and ship anchors; sabotage and shark bites are very rare. Because traffic can be rerouted, most faults go unnoticed, but regions with few cables can see slowdowns until a repair ship mends the break.",
-      "Inside data centers, providers usually keep several copies of data, often in separate buildings or regions, so a broken drive or local power cut doesn’t lose your files. This is also why a provider outage can affect millions of people at once, and why cloud files need a connection unless you’ve made them available offline (see {{cloud-storage}}).",
+      "Inside data centers, providers usually keep several copies of data, often in separate buildings or regions, so a broken drive or local power outage doesn’t lose your files. This is also why a provider outage can affect millions of people at once, and why cloud files need a connection unless you’ve made them available offline (see {{cloud-storage}}).",
       "A data center’s location matters for latency (nearer is quicker; see {{bandwidth-latency}}) and sometimes for law: rules about personal data can depend on which country stores it.",
       "Cell towers are themselves linked to the provider’s network by fiber or point-to-point radio, so even mobile data spends most of its journey on cables."
      ],
@@ -1611,7 +1611,7 @@ ICA.addUnit({
         "The `.org` servers point it to the **name servers** for `example.org`.",
         "Those servers give the address. The resolver passes it on and caches it for the time the domain owner set."
       ]},
-      "Signs of a DNS problem: errors mentioning DNS or “server not found” on every site; full Wi-Fi bars; a call or stream that was already running keeps going; everything works on mobile data.",
+      "Signs of a DNS problem: every site shows an error that mentions DNS or “server not found”, the Wi-Fi bars are full, a call or stream that was already running keeps going, and everything works on mobile data.",
       "What to do: try another device; restart the router (Microsoft suggests unplugging the router and modem for at least 30 seconds); check your ISP’s status page using mobile data. Advanced users can switch to a different resolver: several organizations run free public ones, and Android’s **Settings → Network & internet → Private DNS** (location varies by phone maker) lets you choose an encrypted DNS provider.",
       {tip:"Caching explains why a website that just moved can work for one person and not another: their resolvers remembered the old address for different lengths of time."},
       "Your home router often acts as a middleman, passing your devices’ questions to the ISP’s resolver and caching the answers itself. That’s one reason restarting it can clear a stuck DNS problem."
@@ -1754,7 +1754,7 @@ ICA.addUnit({
         "Use a **guest network** for visitors and for smart gadgets that only need the internet."
       ]},
       "You usually make these changes in the router’s app, or on its settings page at an address printed on the router.",
-      {key:"Default passwords and old software are the router’s biggest weak points. Both take minutes to fix."},
+      {key:"Default passwords and old software are the router’s biggest weak points. Both are quick to fix."},
       "If someone else manages the router, such as a landlord, your ISP or a family member, ask them to make these changes or to explain how they keep it updated."
      ],
      builder:[
@@ -1762,7 +1762,7 @@ ICA.addUnit({
         ["Setting","Recommended","Why"],
         ["Admin password","Long, random, unique","Defaults may be published online"],
         ["Wi-Fi security","[[wpa3|WPA3 Personal]]; WPA2/WPA3 for older devices; WPA2-AES acceptable","WEP, WPA and WPA2-TKIP are weak"],
-        ["Wi-Fi passphrase","Several random words: CISA says 16+ characters, the NSA 20+","Stops guessing"],
+        ["Wi-Fi passphrase","Several random words: CISA says at least 16 characters, the NSA at least 20","Stops guessing"],
         ["Firmware","Automatic updates on","Fixes known flaws"],
         ["Remote management","Off","Keeps settings off the internet"],
         ["WPS","Off","CISA says it raises the risk of unauthorized access"],
@@ -1797,10 +1797,10 @@ ICA.addUnit({
      ],
      builder:[
       {ol:[
-        "DNS lookup finds the server’s IP address (see {{dns}}).",
+        "A DNS lookup finds the server’s IP address (see {{dns}}).",
         "The browser connects and sets up HTTPS encryption.",
         "It sends `GET /page` with headers (browser type, language, cookies).",
-        "The server replies: status code, headers, HTML.",
+        "The server replies with a status code, headers and the HTML.",
         "The browser requests the other files the HTML mentions, then draws the page."
       ]},
       {table:[
@@ -1812,7 +1812,7 @@ ICA.addUnit({
         ["500","Server error"],
         ["503","Service unavailable, usually temporary"]
       ]},
-      "**Extensions** add features but can be given broad access to every page. Install from official stores only, check permissions, keep few. **Private windows** stop the device saving history and cookies afterwards; they don’t hide you from sites, networks, ISPs or managed-device administrators. **Tabs** use memory; modern browsers put idle tabs to sleep, but closing unused ones still helps a slow computer.",
+      "**Extensions** add features but can be given broad access to every page. Install them only from official stores, check their permissions and keep only a few. **Private windows** stop the device saving history and cookies afterwards; they don’t hide you from sites, networks, ISPs or managed-device administrators. **Tabs** use memory; modern browsers put idle tabs to sleep, but closing unused ones still helps a slow computer.",
       "These ideas apply on every device: phone browsers work the same way underneath, and most apps that show online content use the same request-and-response pattern even when you never see a web address. When a page fails, the status code (if shown) and whether other sites still work are your two quickest clues. If only one site fails, the problem is almost always on that site’s side.",
       "Developer tools in desktop browsers show each of these requests as it happens."
      ],
@@ -1928,9 +1928,9 @@ ICA.addUnit({
       ]},
       {table:[
         ["Pattern","Likely cause","Next step"],
-        ["Cable good, far room slow","Wi-Fi coverage","Move the router, mesh, or cable"],
-        ["Cable well below plan","Line or ISP","Restart modem and router; contact ISP with results"],
-        ["Fine at noon, slow at night","Congestion","Raise with ISP; schedule big downloads"],
+        ["Cable good, far room slow","Wi-Fi coverage","Move the router, add mesh, or use a cable"],
+        ["Cable well below plan","Line or ISP","Restart the modem and router; contact your ISP with your results"],
+        ["Fine at noon, slow at night","Congestion","Tell your ISP; schedule big downloads for quieter times"],
         ["Good download, poor upload","Asymmetric plan","Schedule uploads; consider a plan with faster upload"]
       ]},
       "Streaming needs, from the services’ help pages: Netflix recommends 3 Mbps for HD (720p), 5 Mbps for Full HD (1080p) and 15 Mbps for 4K; YouTube recommends 20 Mbps sustained for 4K. Multiply by the number of simultaneous streams.",
@@ -1955,13 +1955,13 @@ ICA.addUnit({
       "A [[data-cap|data cap]] is how much data your plan includes each month. Video uses by far the most: Netflix says up to 3 GB per hour in HD and up to 7 GB in 4K.",
       "Your devices have data-saving switches: **Low Data Mode** on iPhone, iPad and Mac, **Data Saver** on Android, and **Metered connection** on Windows.",
       "To work with no connection, use [[offline-mode|offline mode]]: download maps, music, podcasts and files **before** you lose signal. Airplane mode just turns the radios off; it doesn’t save anything for you.",
-      {key:"Saving data = lower video quality, fewer background downloads. Working offline = download first."},
+      {key:"To save data, lower video quality and cut background downloads. To work offline, download things first."},
       "Most phones also show how much data each app has used this month, so you can see what is eating your allowance."
      ],
      builder:[
       {table:[
         ["Device","Where","Effect"],
-        ["iPhone/iPad","Settings → Cellular (Mobile Data) → Cellular Data Options → Low Data Mode; also per Wi-Fi network","Pauses background refresh, automatic downloads and backups; lowers streaming quality; FaceTime uses a lower bitrate"],
+        ["iPhone and iPad","Settings → Cellular (Mobile Data) → Cellular Data Options → Low Data Mode; also per Wi-Fi network","Pauses background refresh, automatic downloads and backups; lowers streaming quality; FaceTime uses a lower bitrate"],
         ["Android","Settings → Network & internet → Data Saver","Most apps get background data only on Wi-Fi"],
         ["Windows 11","Settings → Network & internet → Wi-Fi → network → Metered connection","Only priority Windows updates download; Store downloads and offline-file sync may pause"],
         ["Mac","System Settings → Wi-Fi → Details → Low Data Mode","Reduces data use on that network"]
@@ -2011,7 +2011,7 @@ ICA.addUnit({
    {id:"ssid", term:"SSID (network name)", def:"The name of a Wi-Fi network, the one you pick from the list. Avoid personal details in it.", codex:"wifi-mobile-data"},
    {id:"mobile-data", term:"Mobile data", def:"Internet access through your mobile provider’s cell towers using 4G, 5G or similar. Also called cellular data.", codex:"wifi-mobile-data"},
    {id:"hotspot", term:"Hotspot", def:"A device or place that shares an internet connection over Wi-Fi. A phone’s personal hotspot shares its mobile data with other devices.", codex:"wifi-mobile-data"},
-   {id:"modem", term:"Modem", def:"The device that translates between your provider’s line (fiber, cable, phone line or 5G) and ordinary network data. Often built into the router.", codex:"home-network"},
+   {id:"modem", term:"Modem", def:"The device that translates between your provider’s line (fiber, cable, phone line or 5G) and ordinary network data. It is often built into the router.", codex:"home-network"},
    {id:"mesh-wifi", term:"Mesh Wi-Fi", def:"Several matching units that work together to spread one Wi-Fi network across a large home.", codex:"home-network"},
    {id:"wpa3", term:"WPA3", def:"The current, strongest security for Wi-Fi networks. WPA2 with AES is the older acceptable option; WEP is broken and the original WPA is outdated and weak.", codex:"router-security"},
    {id:"web-browser", term:"Web browser", def:"The app that requests web pages and displays them, such as Chrome, Edge, Safari or Firefox.", codex:"how-the-web-works"},
@@ -2021,8 +2021,8 @@ ICA.addUnit({
    {id:"browser-extension", term:"Browser extension", def:"A small add-on program that adds features to a browser. Some can read and change every page, so install few, from official stores.", codex:"how-the-web-works"},
    {id:"cookie", term:"Cookie", def:"A small piece of text a website asks your browser to store and send back later, used to keep you signed in, remember settings, and sometimes to track you.", codex:"cookies-cache"},
    {id:"cache", term:"Cache", def:"A store of saved copies so things load faster. Your browser’s cache keeps files such as images and style sheets from sites you visit.", codex:"cookies-cache"},
-   {id:"bandwidth", term:"Bandwidth", def:"How much data a connection can carry per second, usually in Mbps. The width of the road.", codex:"bandwidth-latency"},
-   {id:"latency", term:"Latency", def:"The delay for data to make a round trip, in milliseconds; shown as “ping” in speed tests. The length of the trip.", codex:"bandwidth-latency"},
+   {id:"bandwidth", term:"Bandwidth", def:"How much data a connection can carry per second, usually in Mbps. Think of it as the width of the road.", codex:"bandwidth-latency"},
+   {id:"latency", term:"Latency", def:"The delay for data to make a round trip, in milliseconds; shown as “ping” in speed tests. Think of it as the length of the trip.", codex:"bandwidth-latency"},
    {id:"download", term:"Download", def:"Receiving data from the internet: opening pages, streaming, getting files.", codex:"bandwidth-latency"},
    {id:"upload", term:"Upload", def:"Sending data to the internet: backups, posting photos, sending files, your camera in a video call.", codex:"bandwidth-latency"},
    {id:"data-cap", term:"Data cap", def:"The amount of data a plan includes each month, after which you may pay more or be slowed down.", codex:"saving-data-offline"},
@@ -2051,7 +2051,7 @@ ICA.addUnit({
    {id:"t1u4-q04", lesson:"t1u4-l1", level:2, q:"Which statement about the internet and the web is correct?", options:[
      {t:"The web is one of many services that run over the internet", ok:true, why:"The internet is the delivery system; the web (pages in a browser) is one kind of traffic on it, alongside email, calls and apps."},
      {t:"They are just two different names for exactly the same network", why:"A common mix-up. The internet carries many services besides the web."},
-     {t:"The internet runs over the web", why:"It’s the other way round: the web runs over the internet."},
+     {t:"The internet runs over the web", why:"It’s the other way around: the web runs over the internet."},
      {t:"Email and video calls are part of the web", why:"They use their own protocols over the internet; the web is pages in a browser."}
    ]},
    {id:"t1u4-q05", lesson:"t1u4-l6", level:2, q:"How does most data travel between continents?", options:[
@@ -2086,7 +2086,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"t1u4-q10", lesson:"t1u4-l7", level:1, q:"What does DNS do?", options:[
-     {t:"Turns domain names such as example.org into IP addresses", ok:true, why:"DNS is the internet’s contacts list: names in, numbers out."},
+     {t:"Turns domain names such as example.org into IP addresses", ok:true, why:"DNS is the internet’s contacts list: you give it a name, and it gives back a number."},
      {t:"Encrypts your web traffic", why:"That’s HTTPS. DNS looks up addresses."},
      {t:"Gives each device in your home its own private IP address", why:"Your router does that. DNS translates names."},
      {t:"Measures your internet speed", why:"Speed tests do that."}
@@ -2110,7 +2110,7 @@ ICA.addUnit({
      {t:"Yes, because 10.x.x.x addresses are always public", why:"The opposite: the whole 10.x.x.x range is one of the three private ranges."}
    ]},
    {id:"t1u4-q14", lesson:"t1u4-l3", level:3, q:"Sione’s family laptop and phone show errors for every website on home Wi-Fi. A music stream that was already playing stopped at the same moment. Everything works on mobile data. What should he do first?", options:[
-     {t:"Check the router’s lights, then restart the modem and then the router", ok:true, why:"Two devices fail and even the running stream stopped, so the whole connection beyond the router is down, not only name lookups. Lights first, then a restart; then the ISP’s status page."},
+     {t:"Check the router’s lights, then restart the modem and then the router", ok:true, why:"Two devices fail and even the running stream stopped, so the whole connection beyond the router is down, not only name lookups. Check the lights first, then restart the modem and router, then check the ISP’s status page."},
      {t:"Change the DNS resolver on the laptop", why:"With a DNS problem, things already running carry on. Here the running stream stopped too, so the connection itself is down."},
      {t:"Buy a faster internet plan", why:"Speed isn’t the issue: nothing is getting through at all."},
      {t:"Reset the laptop to factory settings", why:"The phone fails too, so the cause is something they share, not the laptop."}
@@ -2277,7 +2277,7 @@ ICA.addUnit({
    {id:"t1u4-q41", lesson:"t1u4-l10", level:3, q:"Tomás has 6 GB of mobile data left this month. Netflix says high-definition video uses up to 3 GB an hour. Roughly how much HD video could he stream?", options:[
      {t:"About 2 hours", ok:true, why:"6 GB ÷ 3 GB per hour = 2 hours, using the provider’s upper estimate."},
      {t:"About 18 hours", why:"That multiplies instead of dividing."},
-     {t:"About half an hour", why:"That divides 3 by 6 the wrong way round."},
+     {t:"About half an hour", why:"That divides 3 by 6, the wrong way around."},
      {t:"About 48 hours", why:"That treats gigabytes as gigabits (multiplying by 8), which doesn’t apply here: both figures are in GB."}
    ]},
    {id:"t1u4-q42", lesson:"t1u4-l10", level:2, q:"What does turning on Data Saver (Android) or Low Data Mode (iPhone) mainly do?", options:[
@@ -2299,7 +2299,7 @@ ICA.addUnit({
      {t:"Cloud files she has never opened or marked offline", why:"Online-only cloud files need a connection to download."}
    ]},
    {id:"t1u4-q45", lesson:"t1u4-l5", level:1, q:"What is uploading?", options:[
-     {t:"Sending data from your device to the internet", ok:true, why:"For example, a backup or a video you post. Upload is outbound; download is inbound."},
+     {t:"Sending data from your device to the internet", ok:true, why:"A backup and a video you post are examples. Uploading sends data out; downloading brings data in."},
      {t:"Receiving a film to watch", why:"That’s downloading or streaming."},
      {t:"Installing an update from the app store onto your phone", why:"That’s downloading."},
      {t:"Opening a web page", why:"Opening pages is mostly downloading."}

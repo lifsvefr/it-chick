@@ -27,7 +27,7 @@ ICA.addUnit({
    learn:[
     {h:"A club with a rulebook", body:[
       {lead:"Picture a residents’ association for a huge apartment building. Every apartment is independent, and nobody is the landlord. But the residents have signed a shared rulebook, meet in one hall and run some shared services."},
-      "That is roughly what the **[[united-nations|United Nations]]** (UN) is. It is an [[intergovernmental-organization|intergovernmental organization]]: its members are [[state|states]], not people. Its rulebook is the **[[un-charter|UN Charter]]**, a treaty signed in San Francisco on **26 June 1945**. A treaty is a written agreement between states that binds them under international law (Lesson 5 explains treaties). The Charter came into force on **24 October 1945**, now celebrated as United Nations Day.",
+      "That is roughly what the **[[united-nations|United Nations]]** (UN) is. It is an [[intergovernmental-organization|intergovernmental organization]]: its members are [[state|states]], not people. Its rulebook is the **[[un-charter|UN Charter]]**, a treaty signed in San Francisco on **June 26, 1945**. A treaty is a written agreement between states that binds them under international law (Lesson 5 explains treaties). The Charter came into force on **October 24, 1945**, now celebrated as United Nations Day.",
       "The UN was built after the Second World War, and after a failure. The **League of Nations** (founded in 1920) had not stopped aggression in the 1930s. Japan invaded Manchuria in 1931, and Italy invaded Ethiopia in 1935. The United States never joined the League, and several powers left it. The UN’s designers wanted an organization that the great powers would join and stay in.",
       "Article 1 of the Charter lists the UN’s purposes:",
       {list:[
@@ -295,8 +295,8 @@ ICA.addUnit({
     ], hint2:"Turn the percentage into a decimal by dividing by 100, then multiply by the budget."},
     {id:"e2u7-l1-x7", after:6, type:"order", q:"Put these events in the order they happened.", items:[
       {t:"The League of Nations is founded", why:"1920, after the First World War."},
-      {t:"The UN Charter is signed in San Francisco", why:"26 June 1945."},
-      {t:"The Charter enters into force", why:"24 October 1945, once enough states, including the five permanent members, had ratified it."},
+      {t:"The UN Charter is signed in San Francisco", why:"June 26, 1945."},
+      {t:"The Charter enters into force", why:"October 24, 1945, once enough states, including the five permanent members, had ratified it."},
       {t:"The Security Council grows from 11 to 15 members", why:"1965, the Council’s only enlargement so far."},
       {t:"The Trusteeship Council suspends its work", why:"1994, after Palau, the last trust territory, became independent."},
       {t:"South Sudan becomes the 193rd member", why:"2011, the most recent new member."}
@@ -368,7 +368,7 @@ ICA.addUnit({
     ]},
     {h:"The European Union: pooling sovereignty", body:[
       "**Answer to Your turn 3.** A1 shows **1200** (the tariff through Q), A2 shows **400** (through P), and A3 shows **800**. The importer saves **US$800** by using P’s door. That lost tax is why free trade areas need rules of origin, and why some members move up to a customs union.",
-      "Europe’s project began with coal and steel, the raw materials of war. On 9 May 1950 the French foreign minister Robert Schuman proposed putting French and German coal and steel under a shared authority. The aim was to make war between them “materially impossible”. In 1951 six states (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands) created the European Coal and Steel Community.",
+      "Europe’s project began with coal and steel, the raw materials of war. On May 9, 1950, the French foreign minister Robert Schuman proposed putting French and German coal and steel under a shared authority. The aim was to make war between them “materially impossible”. In 1951 six states (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands) created the European Coal and Steel Community.",
       {list:[
         "**1957**: the Treaties of Rome create the European Economic Community.",
         "**1979**: the first direct elections to the European Parliament.",
@@ -439,7 +439,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at regional cooperation from where you are. Official sites are free to read and need no account.", tasks:[
      {t:"Map your country’s regional memberships", how:["Search for your country’s foreign ministry page that lists the regional organizations it belongs to. Or look at the member lists on the organizations’ own sites.","Pick two of them.","For each, note when it was founded, how many members it has, and whether it works mainly by consensus or has institutions that can bind members.","Place each one on the ladder of economic integration, if it has a trade side."], write:"Organization 1: founded, members, design, step on the ladder… Organization 2: the same…"},
-     {t:"Read the Schuman Declaration", how:["Search for “Schuman Declaration 9 May 1950 full text” on the EU’s own website (european-union.europa.eu).","It is about one page. Read it once for the main idea.","Find the sentence that says war should become “materially impossible”. Then find one sentence about the shared authority."], write:"The main aim in my words… The sentence about war… What the shared authority would do…"}
+     {t:"Read the Schuman Declaration", how:["Search for “Schuman Declaration May 9, 1950, full text” on the EU’s own website (european-union.europa.eu).","It is about one page. Read it once for the main idea.","Find the sentence that says war should become “materially impossible”. Then find one sentence about the shared authority."], write:"The main aim in my words… The sentence about war… What the shared authority would do…"}
    ], proof:"Notes that describe two regional organizations your country belongs to, their design and their step on the ladder. The aims of the Schuman Declaration in your own words."},
    read:[
      {book:"ospol", where:"Section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"Read it after this lesson and the next one, for more on the EU, the AU and ASEAN."},
@@ -458,7 +458,7 @@ ICA.addUnit({
    learn:[
     {h:"The African Union: from non-interference to non-indifference", body:[
       {lead:"In Lesson 3 the EU pooled sovereignty. Many other regions chose to guard it. Their history explains a lot."},
-      "The **Organisation of African Unity (OAU)** was founded in Addis Ababa on 25 May 1963 by 32 independent African states. The date is still marked as Africa Day. Its great causes were ending colonial rule and apartheid. Having just won sovereignty, members guarded it closely. The OAU kept a strict rule of [[non-interference]] in each other’s internal affairs.",
+      "The **Organisation of African Unity (OAU)** was founded in Addis Ababa on May 25, 1963, by 32 independent African states. The date is still marked as Africa Day. Its great causes were ending colonial rule and apartheid. Having just won sovereignty, members guarded it closely. The OAU kept a strict rule of [[non-interference]] in each other’s internal affairs.",
       "That rule was tested by the tragedies of the 1990s, above all the 1994 genocide against the Tutsi in Rwanda (Lesson 8). African leaders replaced the OAU with the [[african-union|African Union (AU)]]. Its founding treaty, the Constitutive Act, was adopted in Lomé in 2000, and the AU was launched in Durban in 2002. It has **55** member states.",
       {list:[
         "Article 4(h) gives the Union the **right to intervene** in a member state, by decision of its Assembly of leaders, in grave circumstances: war crimes, genocide and crimes against humanity. It was one of the first treaty texts of its kind.",
@@ -469,7 +469,7 @@ ICA.addUnit({
       "The shift is often summed up as a move from **non-interference** to **non-indifference**. How far practice matches the text is debated. Interventions under Article 4(h) have been rare, and the AU often depends on outside funding for its peace operations."
     ]},
     {h:"ASEAN: the “ASEAN Way”", body:[
-      "The [[asean|Association of Southeast Asian Nations (ASEAN)]] was founded by the Bangkok Declaration of **8 August 1967**. Its founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand. The region was tense: Indonesia and Malaysia had just ended an armed confrontation, and war was raging in Vietnam. ASEAN grew to ten members by 1999. **Timor-Leste became the eleventh in October 2025.**",
+      "The [[asean|Association of Southeast Asian Nations (ASEAN)]] was founded by the Bangkok Declaration of **August 8, 1967**. Its founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand. The region was tense: Indonesia and Malaysia had just ended an armed confrontation, and war was raging in Vietnam. ASEAN grew to ten members by 1999. **Timor-Leste became the eleventh in October 2025.**",
       "ASEAN is known for the **“ASEAN Way”**. Members talk in private, decide by consensus and keep diplomacy informal. They also avoid interfering in each other’s internal affairs. ASEAN has a secretariat in Jakarta, but no court or commission above the states.",
       "**Critics** say consensus lets one member block action, and that non-interference has meant silence about human rights abuses. **Supporters** point out that no two ASEAN members have fought a full-scale war against each other since 1967. There has been deadly border fighting, though, for example between Cambodia and Thailand in 2008–2011 and again in 2025. Supporters also note that ASEAN brings great powers to its own meetings on its own terms. Amitav Acharya, whom you met in Unit 6 ({{global-ir}}), argues that ASEAN built a regional community through shared norms rather than strong institutions.",
       "The rules can bend. After the 2021 military takeover in Myanmar, ASEAN agreed on a “Five-Point Consensus” on ending the violence. From late 2021 it invited only a non-political representative of Myanmar to its summits. It kept that limit at its 2026 summits, after Myanmar’s elections. In November 2026, leaders said they might restore Myanmar’s full place step by step, but only if it makes real progress on the Five-Point Consensus. That was an unusual step for an organization built on non-interference.",
@@ -479,7 +479,7 @@ ICA.addUnit({
     {h:"Mercosur and the Pacific Islands Forum", body:[
       "**Answer to Your turn 1.** AU: (a) replaced the OAU in 2002, after the 1990s tragedies; (b) a treaty right to intervene over grave crimes; (c) suspends the government. ASEAN: (a) founded by five states in 1967, in a tense region; (b) non-interference, the “ASEAN Way”; (c) after Myanmar’s 2021 takeover, invited only a non-political representative to its summits.",
       {h:"Mercosur"},
-      "[[mercosur|Mercosur]] (Mercosul in Portuguese, the “Southern Common Market”) was created by the Treaty of Asunción on 26 March 1991. Its founders were Argentina, Brazil, Paraguay and Uruguay. It grew out of a reconciliation between Argentina and Brazil, long-time rivals, after both returned to civilian rule in the 1980s. It is a customs union with a common external tariff, though with many exceptions. Bolivia became a full member in 2024. Venezuela has been suspended since 2016, and indefinitely since 2017 under the bloc’s democracy clause. Chile, Colombia and several other states are associate members.",
+      "[[mercosur|Mercosur]] (Mercosul in Portuguese, the “Southern Common Market”) was created by the Treaty of Asunción on March 26, 1991. Its founders were Argentina, Brazil, Paraguay and Uruguay. It grew out of a reconciliation between Argentina and Brazil, long-time rivals, after both returned to civilian rule in the 1980s. It is a customs union with a common external tariff, though with many exceptions. Bolivia became a full member in 2024. Venezuela has been suspended since 2016, and indefinitely since 2017 under the bloc’s democracy clause. Chile, Colombia and several other states are associate members.",
       {h:"The Pacific Islands Forum"},
       "The [[pacific-islands-forum|Pacific Islands Forum]] began in 1971 as the South Pacific Forum and took its current name in 2000. It has **18 members**: Australia, New Zealand, island countries from Fiji to Tuvalu, and the French territories of New Caledonia and French Polynesia. Most members are small states spread across a huge ocean. So the Forum focuses on what they share: fisheries, the ocean and, in the past, nuclear testing (the 1985 Treaty of Rarotonga created a nuclear-free zone). Above all, it focuses on **climate change**, which its 2018 Boe Declaration calls the single greatest threat to the region. Its leaders also speak of a shared identity as the **“Blue Pacific”**: many islands joined, not divided, by one ocean. Their long-term plan is called the 2050 Strategy for the Blue Pacific Continent (2022).",
       {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">Full members, 2026</text><g class="s"><text x="12" y="54">AU</text><text x="12" y="94">EU</text><text x="12" y="134">PIF</text><text x="12" y="174">ASEAN</text><text x="12" y="214">Mercosur</text></g><g class="d-lup" stroke-width="1.5"><rect x="80" y="38" width="200" height="24" rx="3"/><rect x="80" y="78" width="98" height="24" rx="3"/><rect x="80" y="118" width="65" height="24" rx="3"/><rect x="80" y="158" width="40" height="24" rx="3"/><rect x="80" y="198" width="22" height="24" rx="3"/></g><text x="286" y="55">55</text><text x="184" y="95">27</text><text x="151" y="135">18</text><text x="126" y="175">11</text><text x="108" y="215">6</text><text class="s" x="170" y="256" text-anchor="middle">Mercosur: 6 full members, one of them</text><text class="s" x="170" y="274" text-anchor="middle">(Venezuela) suspended. More members does</text><text class="s" x="170" y="292" text-anchor="middle">not mean deeper integration.</text></svg>', alt:"Bar chart of full members in 2026. African Union: 55. European Union: 27. Pacific Islands Forum: 18. ASEAN: 11. Mercosur: 6, with Venezuela suspended.", cap:"Size and depth are different things. The EU has half the AU’s members but pools far more sovereignty."},
@@ -655,7 +655,7 @@ ICA.addUnit({
       {list:[
         "**Signing** usually shows an intention to join. Under Article 18 of the Vienna Convention, a state that has signed should not act to defeat the treaty’s main purpose, until it makes clear it will not join. But it is not yet bound by the treaty’s rules.",
         "**[[ratification|Ratification]]** is the formal act of agreeing to be bound, after the country’s own approval process. The state then deposits its ratification with a depositary, often the UN Secretary-General. A state that joins a treaty without signing it first does so by **accession**.",
-        "**Entry into force** often waits for a threshold. The [[paris-agreement|Paris climate agreement]] (December 2015) needed at least 55 parties covering at least 55% of world greenhouse gas emissions. It entered into force on 4 November 2016.",
+        "**Entry into force** often waits for a threshold. The [[paris-agreement|Paris climate agreement]] (December 2015) needed at least 55 parties covering at least 55% of world greenhouse gas emissions. It entered into force on November 4, 2016.",
         "States can sometimes add **reservations**: they opt out of particular clauses, if the treaty allows it. They can also **withdraw** under the treaty’s own rules."
       ]}
     ]},
@@ -790,7 +790,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"The International Criminal Court (ICC)", body:[
-      "The [[international-criminal-court|ICC]] was created by the **Rome Statute**, adopted on 17 July 1998, which entered into force on 1 July 2002. It is a separate treaty organization, not part of the UN. It tries **individuals**, including heads of state, for four crimes: [[genocide|genocide]], [[crimes-against-humanity|crimes against humanity]], [[war-crimes|war crimes]] and the crime of aggression.",
+      "The [[international-criminal-court|ICC]] was created by the **Rome Statute**, adopted on July 17, 1998, which entered into force on July 1, 2002. It is a separate treaty organization, not part of the UN. It tries **individuals**, including heads of state, for four crimes: [[genocide|genocide]], [[crimes-against-humanity|crimes against humanity]], [[war-crimes|war crimes]] and the crime of aggression.",
       {list:[
         "**[[complementarity|Complementarity]]**: the ICC acts only when national courts are unwilling or unable to genuinely investigate and prosecute. It is a court of last resort.",
         "**Jurisdiction**: it can act over crimes committed on the territory of a state party, or by a state party’s national. It can also act when the Security Council refers a situation to it, or when a non-member accepts its jurisdiction.",
@@ -899,7 +899,7 @@ ICA.addUnit({
     {h:"The Universal Declaration (1948)", body:[
       "**Answers to Your turn 1.** (1) Fulfill: the state takes steps so people can enjoy the right to health. (2) Respect: the state’s own police must stop violating free expression. (3) Protect: the state stops a private person violating workers’ rights.",
       "The UN’s Commission on Human Rights, chaired by Eleanor Roosevelt, drafted the [[universal-declaration-human-rights|Universal Declaration of Human Rights (UDHR)]]. Its drafters included P. C. Chang of China, Charles Malik of Lebanon, René Cassin of France, Hansa Mehta of India and John Humphrey of Canada, who prepared the first draft.",
-      "The General Assembly adopted it in Paris on **10 December 1948**, now Human Rights Day. The UN then had 58 members. The vote was 48 in favor, none against and 8 abstentions; two members did not vote. The abstainers were six communist states of Eastern Europe, including the USSR and Yugoslavia, plus Saudi Arabia and South Africa. Its 30 articles cover two broad families of rights:",
+      "The General Assembly adopted it in Paris on **December 10, 1948**, now Human Rights Day. The UN then had 58 members. The vote was 48 in favor, none against and 8 abstentions; two members did not vote. The abstainers were six communist states of Eastern Europe, including the USSR and Yugoslavia, plus Saudi Arabia and South Africa. Its 30 articles cover two broad families of rights:",
       {table:[
         ["Civil and political rights","Economic, social and cultural rights"],
         ["Life, liberty and security of person","Social security"],
@@ -984,7 +984,7 @@ ICA.addUnit({
     ]},
     {id:"e2u7-l4-x1", after:3, type:"order", q:"Put these milestones of the human rights system in order.", items:[
       {t:"The UN Charter names human rights among the UN’s purposes", why:"1945: the starting point."},
-      {t:"The General Assembly adopts the Universal Declaration", why:"10 December 1948, in Paris."},
+      {t:"The General Assembly adopts the Universal Declaration", why:"December 10, 1948, in Paris."},
       {t:"The two International Covenants are adopted", why:"1966; they entered into force in 1976."},
       {t:"The Convention on the Elimination of Discrimination against Women is adopted", why:"1979."},
       {t:"The Convention on the Rights of the Child is adopted", why:"1989; it became the most widely ratified human rights treaty."},
@@ -1019,7 +1019,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · The responsibility to protect ===================== */
   {id:"e2u7-l9", title:"When states fail: the responsibility to protect", minutes:80,
-   hook:{q:"*Content note: this lesson discusses genocide and mass killing. It describes them briefly and factually.* In April 1994, as mass killing spread in Rwanda, a small UN peacekeeping force was already in the country. What did the Security Council do with it?", options:["Sent thousands more troops at once","Cut it sharply, to a few hundred","Handed it to the African Union","Gave it new orders to stop the killing by force"], answer:1, reveal:"**It cut it sharply.** On 21 April 1994 the Council voted to reduce the force to about 270 people. Over about 100 days, hundreds of thousands of people were murdered. A UN-commissioned independent inquiry later described a failure of the whole UN system. This lesson asks the hard question that followed: what should the world do when a government fails to protect its people, or turns on them?"},
+   hook:{q:"*Content note: this lesson discusses genocide and mass killing. It describes them briefly and factually.* In April 1994, as mass killing spread in Rwanda, a small UN peacekeeping force was already in the country. What did the Security Council do with it?", options:["Sent thousands more troops at once","Cut it sharply, to a few hundred","Handed it to the African Union","Gave it new orders to stop the killing by force"], answer:1, reveal:"**It cut it sharply.** On April 21, 1994, the Council voted to reduce the force to about 270 people. Over about 100 days, hundreds of thousands of people were murdered. A UN-commissioned independent inquiry later described a failure of the whole UN system. This lesson asks the hard question that followed: what should the world do when a government fails to protect its people, or turns on them?"},
    goals:[
      "Explain the hard question that Rwanda, Srebrenica and Kosovo raised about sovereignty",
      "Explain where the responsibility to protect came from and the four crimes it covers",
@@ -1193,7 +1193,7 @@ ICA.addUnit({
     ]},
     {h:"Rules for trade: from GATT to the WTO", body:[
       "**Answer to Your turn 2.** The union uses **protecting jobs and communities** and **national security**; it leaves out higher costs for firms that use steel, and the risk of retaliation. The car maker uses **higher prices** for users of imports and **retaliation**; it leaves out the jobs in steel towns. Each speaker sees one side of the same policy.",
-      "In 1947, 23 countries signed the **[[gatt|General Agreement on Tariffs and Trade (GATT)]]**. Over eight rounds of talks, its members cut tariffs on manufactured goods sharply. The last round, the Uruguay Round, created the [[world-trade-organization|World Trade Organization (WTO)]], which opened on **1 January 1995**. It had 166 members at the time of writing; the newest, Comoros and Timor-Leste, joined in 2024.",
+      "In 1947, 23 countries signed the **[[gatt|General Agreement on Tariffs and Trade (GATT)]]**. Over eight rounds of talks, its members cut tariffs on manufactured goods sharply. The last round, the Uruguay Round, created the [[world-trade-organization|World Trade Organization (WTO)]], which opened on **January 1, 1995**. It had 166 members at the time of writing; the newest, Comoros and Timor-Leste, joined in 2024.",
       "Two rules of **non-discrimination** are at its heart:",
       {list:[
         "**[[most-favoured-nation|Most-favored-nation]] (MFN) treatment**: a lower tariff given to one member must be given to all members. There are agreed exceptions, such as free trade areas and customs unions (Lesson 3), and special preferences for developing countries.",
@@ -1525,7 +1525,7 @@ ICA.addUnit({
     ]},
     {h:"From the MDGs to the SDGs", body:[
       "In 2000 the UN agreed eight [[millennium-development-goals|Millennium Development Goals]] (MDGs) for 2015. They focused on poor countries: halving extreme poverty, schooling for all children, child and maternal health, and more.",
-      "On **25 September 2015** every UN member adopted the [[sustainable-development-goals|Sustainable Development Goals]] (SDGs): **17 goals and 169 targets** for 2030. They run from ending poverty and hunger to clean energy and climate action, with the promise to “leave no one behind”. Unlike the MDGs, the SDGs apply to **every** country, rich and poor. They are a political commitment, not a treaty.",
+      "On **September 25, 2015**, every UN member adopted the [[sustainable-development-goals|Sustainable Development Goals]] (SDGs): **17 goals and 169 targets** for 2030. They run from ending poverty and hunger to clean energy and climate action, with the promise to “leave no one behind”. Unlike the MDGs, the SDGs apply to **every** country, rich and poor. They are a political commitment, not a treaty.",
       "Each year the UN checks progress. Its *Sustainable Development Goals Report 2026* (July 2026) looked at the **139** targets with enough data to judge. It found that **36%** were on track or making moderate progress, **49%** were moving too slowly, and **15%** had gone backwards from their 2015 starting point.",
       {h:"Your turn 1"},
       "Turn those percentages into numbers of targets. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=139*36/100` and tap **Enter**. In A2 type `=139*49/100`. In A3 type `=139*15/100`. Round each to a whole number. Always start with `=`. Tap **Back to the lesson** to return. Then check in your notes that the three whole numbers add up to 139. The answer is at the start of the next part.",
@@ -1597,7 +1597,7 @@ ICA.addUnit({
     ]},
     {id:"e2u7-l5-x6", after:3, type:"spot", q:"Tap the mistakes in this explainer.", ask:"is a mistake", parts:[
       "“",
-      {t:"The Sustainable Development Goals, 17 goals adopted in 2015,", flag:false, why:"Correct: adopted on 25 September 2015."},
+      {t:"The Sustainable Development Goals, 17 goals adopted in 2015,", flag:false, why:"Correct: adopted on September 25, 2015."},
       " ",
       {t:"apply only to poor countries.", flag:true, why:"The SDGs are universal: they apply to every country. That was a key difference from the MDGs."},
       " ",
@@ -1702,7 +1702,7 @@ ICA.addUnit({
     summary:"The organization of almost every state, founded in 1945 to keep the peace and encourage cooperation. It works through six principal organs and a large family of agencies.",
     levels:{
      starter:[
-      "The United Nations is an organization whose members are countries: 193 of them. It was created at the end of the Second World War, when its founding treaty, the UN Charter, was signed in San Francisco on 26 June 1945. The Charter came into force on 24 October 1945.",
+      "The United Nations is an organization whose members are countries: 193 of them. It was created at the end of the Second World War, when its founding treaty, the UN Charter, was signed in San Francisco on June 26, 1945. The Charter came into force on October 24, 1945.",
       "Think of it as a shared meeting hall plus a rulebook. Every member has a seat in the General Assembly. A smaller Security Council deals with threats to peace. A staff led by the Secretary-General runs the organization, and many agencies, such as the World Health Organization and UNICEF, do practical work around the world.",
       {key:"The UN is not a world government. It can only do what its member states agree to let it do."},
       "Its main jobs are keeping peace, protecting human rights, helping development and coordinating action on shared problems such as disease, refugees and climate."
@@ -1836,7 +1836,7 @@ ICA.addUnit({
      starter:[
       "Human rights are rights every person has simply by being human: to life, to be free from torture, to a fair trial, to speak freely, to education, to health and more.",
       "Before 1945, how a government treated its own people was mostly seen as its own business. After the horrors of the Second World War, the new United Nations made human rights an international concern.",
-      "The founding text is the Universal Declaration of Human Rights, adopted by the UN General Assembly in Paris on 10 December 1948. It has been translated into more than 500 languages. It is a declaration, not a treaty, but later treaties turned its ideas into binding law.",
+      "The founding text is the Universal Declaration of Human Rights, adopted by the UN General Assembly in Paris on December 10, 1948. It has been translated into more than 500 languages. It is a declaration, not a treaty, but later treaties turned its ideas into binding law.",
       {key:"States make human rights law, and human rights law protects people, often against their own state."}
      ],
      builder:[
@@ -2006,7 +2006,7 @@ ICA.addUnit({
       "Arguments for protection include infant industries, national security, cushioning communities against shocks and bargaining leverage. Arguments against include higher prices, retaliation, inefficiency and trade wars, as in the 1930s after the US Smoot–Hawley tariffs.",
       {list:[
         "**GATT** (1947, 23 countries; in force 1948) cut tariffs through eight rounds.",
-        "**WTO** (from 1 January 1995): its core rules are most-favored-nation treatment, national treatment, decisions by consensus and binding dispute settlement.",
+        "**WTO** (from January 1, 1995): its core rules are most-favored-nation treatment, national treatment, decisions by consensus and binding dispute settlement.",
         "**Exceptions** include free trade areas and customs unions, preferences for developing countries, and exceptions for security and health."
       ]},
       "Much of today’s trade runs through **global value chains**: a product is designed in one country, its parts are made in several others and it is assembled somewhere else, so one phone crosses many borders. That is why tariffs on parts can raise costs for a country’s own manufacturers. Services (tourism, transport, finance, software) and digital trade are a growing share. Alongside the WTO, hundreds of regional and bilateral agreements set trade rules, some reaching far beyond tariffs into investment, labor and environmental standards."
@@ -2033,7 +2033,7 @@ ICA.addUnit({
       {key:"Development is unequal and contested: people disagree about what it means, who should pay and what works."}
      ],
      builder:[
-      "The Millennium Development Goals (2000–2015) had eight goals focused on poor countries. The SDGs (adopted 25 September 2015) are broader and universal, with the pledge to “leave no one behind”. The UN’s *Sustainable Development Goals Report 2026* found that of 139 targets with enough data, 36% were on track or making moderate progress, 49% were moving too slowly, and 15% had fallen below their 2015 baseline.",
+      "The Millennium Development Goals (2000–2015) had eight goals focused on poor countries. The SDGs (adopted September 25, 2015) are broader and universal, with the pledge to “leave no one behind”. The UN’s *Sustainable Development Goals Report 2026* found that of 139 targets with enough data, 36% were on track or making moderate progress, 49% were moving too slowly, and 15% had fallen below their 2015 baseline.",
       "The OECD’s Development Assistance Committee defines ODA as government aid that promotes and specifically targets the economic development and welfare of developing countries. Its preliminary 2025 figures show US$174.3 billion, down 23.1% in real terms from 2024 (the largest annual drop on record), about 0.26% of members’ combined GNI; Norway, Luxembourg, Sweden and Denmark met 0.7%.",
       "Debt relief came through the Heavily Indebted Poor Countries initiative (1996), the Multilateral Debt Relief Initiative (2005), and the G20 Common Framework (2020). Remittances from migrant workers now exceed aid for many low- and middle-income countries.",
       "Development finance comes from many sources besides aid: governments’ own tax revenues (usually the largest), private investment, remittances, development-bank loans and philanthropy. The 2015 Addis Ababa Action Agenda set out how to finance the SDGs, and the fourth UN conference on financing for development met in Seville, Spain, in 2025."
@@ -2052,7 +2052,7 @@ ICA.addUnit({
   ],
   terms:[
    {id:"united-nations", term:"United Nations (UN)", def:"The intergovernmental organization of 193 member states, founded in 1945 to maintain peace and security and promote cooperation and human rights.", codex:"united-nations"},
-   {id:"un-charter", term:"UN Charter", def:"The treaty that founded the United Nations, signed on 26 June 1945 and in force since 24 October 1945. It sets out the UN’s purposes, principles and organs.", codex:"united-nations"},
+   {id:"un-charter", term:"UN Charter", def:"The treaty that founded the United Nations, signed on June 26, 1945, and in force since October 24, 1945. It sets out the UN’s purposes, principles and organs.", codex:"united-nations"},
    {id:"general-assembly", term:"General Assembly", def:"The UN body where all 193 members sit with one vote each. Most of its resolutions are recommendations, but its budget decisions bind members.", codex:"united-nations"},
    {id:"security-council", term:"Security Council", def:"The 15-member UN body with primary responsibility for international peace and security; its decisions bind all members.", codex:"un-security-council"},
    {id:"veto", term:"veto", def:"The power of each of the Security Council’s five permanent members to block a non-procedural decision by voting against it. An abstention is not a veto.", codex:"un-security-council"},
@@ -2086,7 +2086,7 @@ ICA.addUnit({
    {id:"crimes-against-humanity", term:"crimes against humanity", def:"Serious acts such as murder, enslavement, torture or persecution committed as part of a widespread or systematic attack on a civilian population.", codex:"international-courts"},
    {id:"war-crimes", term:"war crimes", def:"Serious violations of the laws of armed conflict, such as deliberately attacking civilians or mistreating prisoners.", codex:"international-courts"},
    {id:"human-rights", term:"human rights", def:"Rights every person holds simply by being human, which states must respect, protect and fulfill.", codex:"human-rights-regime"},
-   {id:"universal-declaration-human-rights", term:"Universal Declaration of Human Rights (UDHR)", def:"The declaration of 30 articles adopted by the UN General Assembly in Paris on 10 December 1948. It is not a treaty, but it is the foundation of later human rights law.", codex:"human-rights-regime"},
+   {id:"universal-declaration-human-rights", term:"Universal Declaration of Human Rights (UDHR)", def:"The declaration of 30 articles adopted by the UN General Assembly in Paris on December 10, 1948. It is not a treaty, but it is the foundation of later human rights law.", codex:"human-rights-regime"},
    {id:"treaty-body", term:"treaty body", def:"A committee of independent experts that monitors how states carry out a UN human rights treaty, reviewing reports and sometimes individual complaints.", codex:"human-rights-regime"},
    {id:"human-rights-council", term:"Human Rights Council", def:"The UN body of 47 elected states, created in 2006, that debates human rights and runs the Universal Periodic Review.", codex:"human-rights-regime"},
    {id:"universal-periodic-review", term:"Universal Periodic Review", def:"A process in which other states review every UN member’s human rights record every few years. They make recommendations, which the state accepts or notes.", codex:"human-rights-regime"},
@@ -2103,7 +2103,7 @@ ICA.addUnit({
    {id:"protectionism", term:"protectionism", def:"Government policies that shield domestic producers from foreign competition, such as tariffs, quotas and subsidies.", codex:"global-trade"},
    {id:"tariff", term:"tariff", def:"A tax on imported goods, usually a percentage of their value, paid by the importer to its own country’s customs service.", codex:"global-trade"},
    {id:"most-favoured-nation", term:"most-favored-nation (MFN) treatment", def:"The WTO rule that a trade advantage given to one member must be given to all members, with agreed exceptions.", codex:"global-trade"},
-   {id:"world-trade-organization", term:"World Trade Organization (WTO)", def:"The organization, established on 1 January 1995, that runs global trade rules and settles trade disputes among its 166 members.", codex:"global-trade"},
+   {id:"world-trade-organization", term:"World Trade Organization (WTO)", def:"The organization, established on January 1, 1995, that runs global trade rules and settles trade disputes among its 166 members.", codex:"global-trade"},
    {id:"bretton-woods", term:"Bretton Woods", def:"The 1944 conference of 44 Allied countries that created the IMF and the World Bank. It also set up a system of fixed exchange rates tied to the US dollar and gold, which ended in 1971–1973.", codex:"bretton-woods-institutions"},
    {id:"imf", term:"International Monetary Fund (IMF)", def:"A Bretton Woods institution of 191 members that monitors the world economy, advises governments and lends to countries in balance-of-payments trouble.", codex:"bretton-woods-institutions"},
    {id:"world-bank", term:"World Bank", def:"A Bretton Woods institution that finances development with loans, and with grants and very cheap loans for the poorest countries.", codex:"bretton-woods-institutions"},
@@ -2111,7 +2111,7 @@ ICA.addUnit({
    {id:"structural-adjustment", term:"structural adjustment", def:"IMF and World Bank lending programs of the 1980s and 1990s that required budget cuts, privatization and market opening.", codex:"bretton-woods-institutions"},
    {id:"washington-consensus", term:"Washington Consensus", def:"John Williamson’s 1989 name for a package of market-oriented policies promoted by Washington-based institutions, later a label for structural adjustment in general.", codex:"bretton-woods-institutions"},
    {id:"millennium-development-goals", term:"Millennium Development Goals (MDGs)", def:"Eight UN development goals for 2000–2015, focused on developing countries; replaced by the SDGs.", codex:"development-ir"},
-   {id:"sustainable-development-goals", term:"Sustainable Development Goals (SDGs)", def:"The 17 goals and 169 targets for 2030 adopted by all UN members on 25 September 2015, applying to every country.", codex:"development-ir"},
+   {id:"sustainable-development-goals", term:"Sustainable Development Goals (SDGs)", def:"The 17 goals and 169 targets for 2030 adopted by all UN members on September 25, 2015, applying to every country.", codex:"development-ir"},
    {id:"official-development-assistance", term:"official development assistance (ODA)", def:"Government aid that promotes and specifically targets the economic development and welfare of developing countries, as defined by the OECD’s Development Assistance Committee.", codex:"development-ir"},
    {id:"common-market", term:"common market", def:"A customs union that also lets services, money and people move freely between its members, like the EU’s single market.", codex:"regional-organizations"},
    {id:"monetary-union", term:"monetary union", def:"A group of countries that share one currency and one central bank, such as the euro area. It is the deepest step of economic integration.", codex:"regional-organizations"},
@@ -2126,10 +2126,10 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"e2u7-q01", lesson:"e2u7-l1", level:1, q:"When did the UN Charter enter into force?", options:[
-     {t:"24 October 1945", ok:true, why:"Correct. It was signed on 26 June 1945 and entered into force on 24 October, now United Nations Day."},
-     {t:"26 June 1945", why:"That is when it was signed in San Francisco. It entered into force once enough states had ratified it."},
+     {t:"October 24, 1945", ok:true, why:"Correct. It was signed on June 26, 1945, and entered into force on October 24, now United Nations Day."},
+     {t:"June 26, 1945", why:"That is when it was signed in San Francisco. It entered into force once enough states had ratified it."},
      {t:"1920", why:"1920 is when the League of Nations, the UN’s predecessor, was founded."},
-     {t:"10 December 1948", why:"That is the day, three years later, when the General Assembly adopted the Universal Declaration of Human Rights."}
+     {t:"December 10, 1948", why:"That is the day, three years later, when the General Assembly adopted the Universal Declaration of Human Rights."}
    ]},
    {id:"e2u7-q02", lesson:"e2u7-l6", level:2, q:"A draft Security Council resolution gets 8 votes in favor, none against and 7 abstentions, including all five permanent members. What happens?", options:[
      {t:"It fails, because it has fewer than nine yes votes", ok:true, why:"Correct. A decision needs nine yes votes and no permanent “no”. There is no veto here, but 8 yes votes are not enough."},
@@ -2187,7 +2187,7 @@ ICA.addUnit({
      {t:"A secretariat that organizes meetings", why:"Almost every organization has one. A secretariat that makes no rules is not above the states."}
    ]},
    {id:"e2u7-q11", lesson:"e2u7-l7", level:1, q:"How was ASEAN founded?", options:[
-     {t:"By the Bangkok Declaration of 1967, signed by five states", ok:true, why:"Correct: 8 August 1967, signed by Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
+     {t:"By the Bangkok Declaration of 1967, signed by five states", ok:true, why:"Correct: August 8, 1967, signed by Indonesia, Malaysia, the Philippines, Singapore and Thailand."},
      {t:"By a treaty of all ten Southeast Asian states, signed in 1999", why:"1999 is when ASEAN reached ten members, with Cambodia joining."},
      {t:"By the UN Security Council in 1945", why:"ASEAN was created by its member states, not by the UN."},
      {t:"As part of the European Union’s expansion", why:"ASEAN is a separate Southeast Asian organization with no link to the EU’s membership."}
@@ -2265,7 +2265,7 @@ ICA.addUnit({
      {t:"The ICJ will try her instead", why:"The ICJ hears cases between states, not criminal cases against people."},
      {t:"Nobody can try her, because she is a national of a state party", why:"Being from a state party is what gives the ICC potential jurisdiction; here the national court is acting."}
    ]},
-   {id:"e2u7-q24", lesson:"e2u7-l3", level:2, q:"The Paris climate agreement was adopted in December 2015 but entered into force only on 4 November 2016. Why the gap?", options:[
+   {id:"e2u7-q24", lesson:"e2u7-l3", level:2, q:"The Paris climate agreement was adopted in December 2015 but entered into force only on November 4, 2016. Why the gap?", options:[
      {t:"Enough parties, covering enough global emissions, had to ratify or join first", ok:true, why:"Correct. It needed at least 55 parties covering at least 55% of global emissions. Many treaties set a threshold before they enter into force."},
      {t:"The Security Council had to approve it first, as it must for every major treaty on climate", why:"Treaties don’t need Council approval to enter into force."},
      {t:"All UN members had to ratify it first", why:"The threshold was 55 parties and 55% of emissions, not every member."},
@@ -2291,7 +2291,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 ---- */
    {id:"e2u7-q28", lesson:"e2u7-l4", level:1, q:"Who adopted the Universal Declaration of Human Rights, and when?", options:[
-     {t:"The General Assembly, in Paris, on 10 December 1948", ok:true, why:"Correct: the UN General Assembly adopted it with 48 votes in favor, none against, 8 abstentions."},
+     {t:"The General Assembly, in Paris, on December 10, 1948", ok:true, why:"Correct: the UN General Assembly adopted it with 48 votes in favor, none against, 8 abstentions."},
      {t:"The Security Council, in New York, in 1945", why:"1945 is the Charter; the Security Council didn’t adopt the UDHR."},
      {t:"The Council of Europe, in Strasbourg, in November 1950", why:"In 1950 the Council of Europe adopted the European Convention on Human Rights."},
      {t:"The International Court of Justice, in 1966", why:"1966 is when the two Covenants were adopted; courts don’t adopt declarations."}
@@ -2358,7 +2358,7 @@ ICA.addUnit({
      {t:"0.15%", why:"0.15 is the decimal. Multiply by 100 to get the percentage: 15%."}
    ]},
    {id:"e2u7-q39", lesson:"e2u7-l5", level:1, q:"When did the World Trade Organization begin, and what did it grow out of?", options:[
-     {t:"1995, growing out of the GATT", ok:true, why:"Correct. It began on 1 January 1995, growing out of the GATT of 1947. The Uruguay Round of GATT talks created the WTO."},
+     {t:"1995, growing out of the GATT", ok:true, why:"Correct. It began on January 1, 1995, growing out of the GATT of 1947. The Uruguay Round of GATT talks created the WTO."},
      {t:"1944, at the Bretton Woods conference", why:"Bretton Woods created the IMF and the World Bank."},
      {t:"1957, with the Treaties of Rome", why:"The Treaties of Rome created the European Economic Community."},
      {t:"2015, with the SDGs", why:"The SDGs are development goals, not the WTO."}
@@ -2382,7 +2382,7 @@ ICA.addUnit({
      {t:"The Human Rights Council", why:"The Council deals with human rights, not loans."}
    ]},
    {id:"e2u7-q43", lesson:"e2u7-l12", level:1, q:"Which statement about the Sustainable Development Goals is accurate?", options:[
-     {t:"There are 17 goals for every country", ok:true, why:"Correct. The 17 goals have 169 targets for 2030. They were adopted by all UN members on 25 September 2015."},
+     {t:"There are 17 goals for every country", ok:true, why:"Correct. The 17 goals have 169 targets for 2030. They were adopted by all UN members on September 25, 2015."},
      {t:"There are 8 goals, for poor countries only", why:"That describes the Millennium Development Goals (2000–2015)."},
      {t:"They are a binding treaty enforced by the ICJ", why:"The SDGs are a political commitment adopted by the General Assembly, not a treaty."},
      {t:"They were achieved in 2015", why:"2015 is when they were adopted; their deadline is 2030."}

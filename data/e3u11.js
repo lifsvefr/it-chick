@@ -37,7 +37,7 @@ ICA.addUnit({id:"e3u11",
          body:[
             {lead:"From Units 4 and 8 you know 247 kanji: 80 at N5 and 167 at N4. Common JLPT N3 lists add about 370 more. The list used in this course and its Kanji Lab has exactly 370, so by the end of this unit you will have met 617 kanji."},
             "What changes at N3? The JLPT’s official level summary describes N3 as “the ability to understand Japanese used in everyday situations to a certain degree”. In reading, an N3 learner can “read and understand written materials with specific contents concerning everyday topics” and “grasp summary information such as newspaper headlines”. That is why so many N3 kanji are about work, money, society and the news, as well as home and school.",
-            "The N3 kanji are still everyday kanji. According to the kanji dictionary KANJIDIC, 321 of the 370 are taught in Japanese primary school (most of them in grades 3 to 5), and the other 49 in secondary school. You can already say many of their words: [忙]{いそが}しい, [疲]{つか}れる, [約]{やく}[束]{そく}, [番]{ばん}[組]{ぐみ}. Learning the kanji for a word you already know is the easiest kanji study there is.",
+            "The N3 kanji are still everyday kanji. According to the kanji dictionary KANJIDIC, 321 of the 370 are taught in Japanese elementary school (most of them in grades 3 to 5), and the other 49 in middle school or high school. You can already say many of their words: [忙]{いそが}しい, [疲]{つか}れる, [約]{やく}[束]{そく}, [番]{ばん}[組]{ぐみ}. Learning the kanji for a word you already know is the easiest kanji study there is.",
             {warn:"The JLPT has published no official kanji list since 2010, so every “N3 list” is an estimate, and lists differ by a few kanji (more in {{jlpt-overview|the Codex page on the JLPT}}). If another book calls one of these kanji N2, you will still need it."}
           ]},
         {h:"How this unit is organized",
@@ -54,7 +54,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"How to read the kanji tables",
          body:[
-            "Each group comes as a table: the kanji, its core meanings, its main readings and one or two common words. The meanings, readings and words come from the dictionaries KANJIDIC2 and JMdict, the same sources as the Kanji Lab’s N3 cards. [[on-yomi|On readings]] are in katakana and [[kun-yomi|kun readings]] in hiragana, with the [[okurigana]] in brackets: つか(れる) means the word is [疲]{つか}れる. The tables list the readings you will meet in everyday words. Some kanji also have rare readings, kept for old words, names or the zodiac; the Kanji Lab cards show them, and you can leave them for later.",
+            "Each group comes as a table: the kanji, its core meanings, its main readings and one or two common words. The meanings, readings and words come from the dictionaries KANJIDIC2 and JMdict, the same sources as the Kanji Lab’s N3 cards. [[on-yomi|On readings]] are in katakana and [[kun-yomi|kun readings]] in hiragana, with the [[okurigana]] in parentheses: つか(れる) means the word is [疲]{つか}れる. The tables list the readings you will meet in everyday words. Some kanji also have rare readings, kept for old words, names or the zodiac; the Kanji Lab cards show them, and you can leave them for later.",
             {tip:"[[furigana|Furigana]] in this unit: N3 kanji, and anything harder, have furigana, except in exercises that ask you to read them. N5 and N4 kanji have none, because you know them. The exceptions are places where the reading is the point: the kanji tables, comparisons of readings, and special readings such as [今日]{きょう} or [二十歳]{はたち}."}
           ]},
         {h:"Three habits: words, parts and families",
@@ -310,7 +310,7 @@ ICA.addUnit({id:"e3u11",
              flag:true,
              why:"He means しっぱい (failure), which is [失]{しっ}[敗]{ぱい}. 失 has the extra stroke on the top left; 夫 is husband."},
             "して、今は",
-            {t:"小学校の先生", flag:false, why:"A primary-school teacher, all N5 kanji."},
+            {t:"小学校の先生", flag:false, why:"An elementary school teacher, all N5 kanji."},
             "です。とても",
             {t:"しあわせ", flag:false, why:"しあわせ, happy, in kana. Its kanji is the N3 kanji 幸: [幸]{しあわ}せ."},
             "そうです。"
@@ -355,7 +355,7 @@ ICA.addUnit({id:"e3u11",
               "Copy the kanji for each part from the tables in this lesson, with one word for each from the lessons ahead or a dictionary.",
               "Add the N4 and N5 kanji you know with the same part (for 扌: 持つ; for 辶: 近い, 通う, 道).",
               "Model (the start of the 忄 page): 情 ([情]{じょう}[報]{ほう}, information) · 慣 ([慣]{な}れる, get used to) · 忙 ([忙]{いそが}しい, busy) · 怖 ([怖]{こわ}い, scary)",
-              "Check: every kanji has 忄, 扌 or 辶 where you put it; every word has its reading; you added at least two N4 or N5 kanji to each page."
+              "Check yours. Every kanji has 忄, 扌 or 辶 where you put it, and every word has its reading. You added at least two N4 or N5 kanji to each page."
             ],
            write:"忄… 扌… 辶…"},
           {t:"Start the N3 deck",
@@ -394,7 +394,7 @@ ICA.addUnit({id:"e3u11",
             "Write one sentence for each in Japanese. (a) You tell a client: “My wife is a nurse.” (b) You ask a colleague: “Is your wife well?” Use [看]{かん}[護]{ご}[師]{し} for nurse. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) 「[妻]{つま}は[看]{かん}[護]{ご}[師]{し}です。」 Your own wife: the plain word [妻]{つま}. (b) 「[奥]{おく}さんはお元気ですか。」 Your colleague’s wife: the polite word [奥]{おく}さん. お元気ですか is the polite way to ask after someone. Check: no [奥]{おく}さん for your own wife, and no [妻]{つま} for someone else’s."]},
+         body:["**Answers to Your turn 1.** (a) 「[妻]{つま}は[看]{かん}[護]{ご}[師]{し}です。」 Your own wife: the plain word [妻]{つま}. (b) 「[奥]{おく}さんはお元気ですか。」 Your colleague’s wife: the polite word [奥]{おく}さん. お元気ですか is the polite way to ask after someone. Check yours. Never use [奥]{おく}さん for your own wife, or [妻]{つま} for someone else’s."]},
         {h:"Daughters, grandparents, young and old: 娘, 祖, 老 and 若",
          body:[
             {table:[
@@ -474,7 +474,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Answers: Nadia’s photo",
          body:[
-            {list:["**What is in the photo?** Her grandparents’ wedding ([結]{けっ}[婚]{こん}[式]{しき}).", "**What did her grandfather do?** He was the town doctor ([医]{い}[師]{し}), and her grandmother was a primary-school teacher.", "**How does Nadia describe them?** A couple ([夫]{ふう}[婦]{ふ}) who lived together for fifty years and were loved by everyone ([皆]{みな}に[愛]{あい}された)."]},
+            {list:["**What is in the photo?** Her grandparents’ wedding ([結]{けっ}[婚]{こん}[式]{しき}).", "**What did her grandfather do?** He was the town doctor ([医]{い}[師]{し}), and her grandmother was an elementary school teacher.", "**How does Nadia describe them?** A couple ([夫]{ふう}[婦]{ふ}) who lived together for fifty years and were loved by everyone ([皆]{みな}に[愛]{あい}された)."]},
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"}
           ]}
       ],
@@ -590,10 +590,10 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the people kanji to write about real people in your life.",
        tasks:[
           {t:"Write about people you know",
-           how:["Write four sentences about your family or friends, or about the people in a book or a movie, using words from this lesson: [夫]{おっと}, [妻]{つま}, [祖]{そ}[父]{ふ}, [娘]{むすめ}, [若]{わか}い, [皆]{みな}…", "Then write one question to a friend about their family.", "Model: 「[祖]{そ}[父]{ふ}と[祖]{そ}[母]{ぼ}は[結]{けっ}[婚]{こん}して五十年です。[祖]{そ}[母]{ぼ}は[若]{わか}いとき、[看]{かん}[護]{ご}[師]{し}でした。」 Question: 「[奥]{おく}さんはお元気ですか。」", "Check: plain words ([夫]{おっと}, [妻]{つま}, [娘]{むすめ}, [祖]{そ}[母]{ぼ}) for your own family; [奥]{おく}さん, ご[主]{しゅ}[人]{じん}, [娘]{むすめ}さん for a friend’s; furigana or a check in a dictionary for every N3 kanji you used."],
+           how:["Write four sentences about your family or friends, or about the people in a book or a movie, using words from this lesson: [夫]{おっと}, [妻]{つま}, [祖]{そ}[父]{ふ}, [娘]{むすめ}, [若]{わか}い, [皆]{みな}…", "Then write one question to a friend about their family.", "Model: 「[祖]{そ}[父]{ふ}と[祖]{そ}[母]{ぼ}は[結]{けっ}[婚]{こん}して五十年です。[祖]{そ}[母]{ぼ}は[若]{わか}いとき、[看]{かん}[護]{ご}[師]{し}でした。」 Question: 「[奥]{おく}さんはお元気ですか。」", "Check yours. Use plain words ([夫]{おっと}, [妻]{つま}, [娘]{むすめ}, [祖]{そ}[母]{ぼ}) for your own family, and [奥]{おく}さん, ご[主]{しゅ}[人]{じん} and [娘]{むすめ}さん for a friend’s. Add furigana to every N3 kanji you used, or check it in a dictionary."],
            write:"Sentence 1… 2… 3… 4… My question…"},
           {t:"People in your town",
-           how:["List five people you see this week by their role: [市]{し}[民]{みん}, [生]{せい}[徒]{と}, お[客]{きゃく}[様]{さま}, [警]{けい}[官]{かん}, [医]{い}[師]{し}…", "Write one short sentence about each: 「駅の前に[警]{けい}[官]{かん}がいました。」", "Check: each word has its reading; you used です, でした, いました or another full ending."],
+           how:["List five people you see this week by their role: [市]{し}[民]{みん}, [生]{せい}[徒]{と}, お[客]{きゃく}[様]{さま}, [警]{けい}[官]{かん}, [医]{い}[師]{し}…", "Write one short sentence about each: 「駅の前に[警]{けい}[官]{かん}がいました。」", "Check yours. Each word has its reading, and each sentence has a full ending such as です, でした or いました."],
            write:"1 … 2 … 3 … 4 … 5 …"}
         ],
        proof:"Four sentences about people you know, one question, and five people in your town."},
@@ -685,7 +685,7 @@ ICA.addUnit({id:"e3u11",
             "Write two sentences in Japanese, as if to a doctor. (a) I have a headache. (b) I’m tired, and I can’t sleep at night. Use [頭]{あたま}が[痛]{いた}い and [疲]{つか}れる. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) 「[頭]{あたま}が[痛]{いた}いです。」 (b) 「[疲]{つか}れていて、夜、[眠]{ねむ}れません。」 Check: が after the body part; [疲]{つか}れていて (the て-form of [疲]{つか}れている) to join the two ideas; [眠]{ねむ}れません, the potential of [眠]{ねむ}る, for “can’t sleep”. [寝]{ね}られません is also heard, but [眠]{ねむ}れません is the usual way to say you can’t fall asleep."]},
+         body:["**Answers to Your turn 2.** (a) 「[頭]{あたま}が[痛]{いた}いです。」 (b) 「[疲]{つか}れていて、夜、[眠]{ねむ}れません。」 Check yours. Put が after the body part. Use [疲]{つか}れていて (the て-form of [疲]{つか}れている) to join the two ideas, and [眠]{ねむ}れません, the potential of [眠]{ねむ}る, for “can’t sleep”. [寝]{ね}られません is also heard, but [眠]{ねむ}れません is the usual way to say you can’t fall asleep."]},
         {h:"Age and death: 歳 and 亡",
          body:[
             {table:[
@@ -758,7 +758,7 @@ ICA.addUnit({id:"e3u11",
             {v:"つかれいます", why:"The て-form is つかれて: つかれています."},
             {v:"つかれます", why:"That means “I (will) get tired”. For how you are now, say つかれています or つかれました."}
           ],
-         why:"つかれています (I’m tired, a state) and つかれました (I’ve got tired) both work. [疲]{つか}れる is a verb, so it needs a verb ending. In speech many people drop the い: つかれてます. In writing, keep the full つかれています.",
+         why:"つかれています (I’m tired, a state) and つかれました (I’ve gotten tired) both work. [疲]{つか}れる is a verb, so it needs a verb ending. In speech many people drop the い: つかれてます. In writing, keep the full つかれています.",
          accept:["疲れています", "疲れました", "疲れてます"],
          hint:"Start from the verb つかれる.",
          hint2:"The て-form plus います: つかれています.",
@@ -800,7 +800,7 @@ ICA.addUnit({id:"e3u11",
              ok:true,
              why:"なくなりました is the polite way to say someone died; きゅうじゅっさい is ninety years old."},
             {t:"He turned ninety last year", why:"Turning ninety would be きゅうじゅっさいになりました. You heard なくなりました, died."},
-            {t:"He went into hospital last year", why:"Going into hospital is にゅういんしました."},
+            {t:"He went into the hospital last year", why:"Going into the hospital is にゅういんしました."},
             {t:"He lost his wallet", why:"なくしました would be “lost (something)”. なくなりました about a person means died."}
           ],
          why:"Transcript: 「[祖]{そ}[父]{ふ}は[去]{きょ}[年]{ねん}、[九]{きゅう}[十]{じゅっ}[歳]{さい}で[亡]{な}くなりました。」 (My grandfather died last year, at ninety.)",
@@ -809,7 +809,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Practice the words you would need at a clinic or with a friend.",
        tasks:[
           {t:"At the doctor’s",
-           how:["Write a short note you could show a doctor: what hurts, since when, and how you sleep. Three or four sentences.", "Model: 「[三]{みっ}[日]{か}前から[頭]{あたま}と[首]{くび}が[痛]{いた}いです。[疲]{つか}れていて、夜あまり[眠]{ねむ}れません。[薬]{くすり}はまだ飲んでいません。」", "Check: が after the body part ([頭]{あたま}が[痛]{いた}い); から for “since”; [疲]{つか}れています, not ✗ つかれです; [眠]{ねむ}れません for “can’t sleep”; [薬]{くすり}を飲む for taking medicine."],
+           how:["Write a short note you could show a doctor: what hurts, since when, and how you sleep. Three or four sentences.", "Model: 「[三]{みっ}[日]{か}前から[頭]{あたま}と[首]{くび}が[痛]{いた}いです。[疲]{つか}れていて、夜あまり[眠]{ねむ}れません。[薬]{くすり}はまだ飲んでいません。」", "Check yours. Put が after the body part ([頭]{あたま}が[痛]{いた}い), and use から for “since”. Say [疲]{つか}れています, not ✗ つかれです, and [眠]{ねむ}れません for “can’t sleep”. For taking medicine, use [薬]{くすり}を飲む."],
            write:"What hurts… Since when… Sleep… Medicine…"},
           {t:"Ages in your family",
            how:["Write the ages of four people you know, or four famous people, in kanji and hiragana: [二十歳]{はたち} (はたち), [三]{さん}[十]{じゅう}[八]{はっ}[歳]{さい} (さんじゅうはっさい)…", "Check the small っ for ages that end in 1, 8 and 10."],
@@ -863,7 +863,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Feeling words you say every day",
          body:[
-            "[怒]{おこ}る (get angry) also means “scold”: 先生に[怒]{おこ}られた, I was told off by the teacher. [恥]{は}ずかしい covers both “embarrassed” and “shy”.",
+            "[怒]{おこ}る (get angry) also means “scold”: 先生に[怒]{おこ}られた, I got scolded by the teacher. [恥]{は}ずかしい covers both “embarrassed” and “shy”.",
             {h:"Your turn 1"},
             "Write the feeling word (the kun-reading word you would say) for each: (a) sad (b) scary (c) be glad (d) embarrassed (e) get angry. The answers are at the start of the next part."
           ]},
@@ -907,7 +907,7 @@ ICA.addUnit({id:"e3u11",
             "Join a feeling and its reason with から or ので, in one sentence each. (a) I was busy today, so I’m tired. (b) My exam is next week, so I’m worried. Use [忙]{いそが}しい, [疲]{つか}れる and [心]{しん}[配]{ぱい}. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) 「今日は[忙]{いそが}しかったので、[疲]{つか}れました。」 (b) 「来週試験があるので、[心]{しん}[配]{ぱい}です。」 から works in both too. Check: the reason comes first, then ので or から, then the feeling; [忙]{いそが}しい becomes [忙]{いそが}しかった for the past."]},
+         body:["**Answers to Your turn 2.** (a) 「今日は[忙]{いそが}しかったので、[疲]{つか}れました。」 (b) 「来週試験があるので、[心]{しん}[配]{ぱい}です。」 から works in both too. Check yours. The reason comes first, then ので or から, then the feeling. [忙]{いそが}しい becomes [忙]{いそが}しかった for the past."]},
         {h:"Love: 愛",
          body:[
             {table:[
@@ -1041,7 +1041,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Keep a short feelings diary for three days.",
        tasks:[
           {t:"A feelings diary",
-           how:["Each evening, write two or three sentences about how you felt today, with the feeling kanji: [忙]{いそが}しかった, [疲]{つか}れた, [悲]{かな}しかった, [困]{こま}った, [恥]{は}ずかしかった…", "Write the reason too, with から or ので.", "Model: 「今日は電車が[遅]{おく}れて、会社に[遅]{ち}[刻]{こく}した。[恥]{は}ずかしかった。でも、[友]{とも}[達]{だち}が[笑]{え}[顔]{がお}で「[大]{だい}[丈]{じょう}[夫]{ぶ}だよ」と言ってくれたので、[幸]{しあわ}せな気持ちになった。」", "Check: past forms for today ([悲]{かな}しかった, [困]{こま}った); the reason before から or ので; one style (plain or です・ます) all the way through."],
+           how:["Each evening, write two or three sentences about how you felt today, with the feeling kanji: [忙]{いそが}しかった, [疲]{つか}れた, [悲]{かな}しかった, [困]{こま}った, [恥]{は}ずかしかった…", "Write the reason too, with から or ので.", "Model: 「今日は電車が[遅]{おく}れて、会社に[遅]{ち}[刻]{こく}した。[恥]{は}ずかしかった。でも、[友]{とも}[達]{だち}が[笑]{え}[顔]{がお}で「[大]{だい}[丈]{じょう}[夫]{ぶ}だよ」と言ってくれたので、[幸]{しあわ}せな気持ちになった。」", "Check yours. Use past forms for today ([悲]{かな}しかった, [困]{こま}った), and put the reason before から or ので. Keep one style (plain or です・ます) all the way through."],
            write:"一日目… [二日]{ふつか}[目]{め}… 三日目…"}
         ],
        proof:"A three-day feelings diary with reasons."},
@@ -1156,7 +1156,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** Model answers: (a) 「わたしはIT会社に[勤]{つと}めています。」 (b) 「[営]{えい}[業]{ぎょう}[部]{ぶ}で、イベントの[係]{かかり}です。」 (I’m in charge of events in the sales department.) Check: に with [勤]{つと}める and で with [働]{はたら}く for the place; で for the department where you do the work.",
+            "**Answers to Your turn 3.** Model answers: (a) 「わたしはIT会社に[勤]{つと}めています。」 (b) 「[営]{えい}[業]{ぎょう}[部]{ぶ}で、イベントの[係]{かかり}です。」 (I’m in charge of events in the sales department.) Check yours. Use に with [勤]{つと}める and で with [働]{はたら}く for the place, and で for the department where you do the work.",
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"}
           ]}
       ],
@@ -1257,7 +1257,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the work kanji to describe real work.",
        tasks:[
           {t:"My work, or a job I would like",
-           how:["Write four sentences about your job, your studies or a job you would like: where, what role, what you are responsible for, and how you get there.", "Model: 「わたしは[病]{びょう}[院]{いん}で[働]{はたら}いています。[受付]{うけつけ}の[係]{かかり}です。[患]{かん}[者]{じゃ}さんの[予]{よ}[約]{やく}が私の[責]{せき}[任]{にん}です。[通]{つう}[勤]{きん}は電車で三十分です。」 ([患]{かん}[者]{じゃ}さん: patients.)", "Check: で with [働]{はたら}く, に with [勤]{つと}める; は for the topic; one style (です・ます) all the way through."],
+           how:["Write four sentences about your job, your studies or a job you would like: where, what role, what you are responsible for, and how you get there.", "Model: 「わたしは[病]{びょう}[院]{いん}で[働]{はたら}いています。[受付]{うけつけ}の[係]{かかり}です。[患]{かん}[者]{じゃ}さんの[予]{よ}[約]{やく}が私の[責]{せき}[任]{にん}です。[通]{つう}[勤]{きん}は電車で三十分です。」 ([患]{かん}[者]{じゃ}さん: patients.)", "Check yours. Use で with [働]{はたら}く, に with [勤]{つと}める, and は for the topic. Keep one style (です・ます) all the way through."],
            write:"Where… Role… Responsible for… Commute…"},
           {t:"Read a job ad",
            how:["Find a Japanese job ad online (search 「[求]{きゅう}[人]{じん}」), or use a job app in Japanese.", "Find three words from this lesson in it ([給]{きゅう}[与]{よ}, [職]{しょく}, [勤]{きん}[務]{む}, [部]{ぶ}…) and write what each one tells you."],
@@ -1376,7 +1376,7 @@ ICA.addUnit({id:"e3u11",
             "Write in Japanese: (a) Introduce yourself politely with [申]{もう}す. (b) Say “I applied for the course” with [申]{もう}し[込]{こ}む (course: コース). The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) 「(your name)と[申]{もう}します。」 For example: 「キムと[申]{もう}します。」 (b) 「コースに[申]{もう}し[込]{こ}みました。」 Check: [申]{もう}し[込]{こ}む takes に for what you apply for; the past is [申]{もう}し[込]{こ}みました."]},
+         body:["**Answers to Your turn 2.** (a) 「(your name)と[申]{もう}します。」 For example: 「キムと[申]{もう}します。」 (b) 「コースに[申]{もう}し[込]{こ}みました。」 Check yours. [申]{もう}し[込]{こ}む takes に for what you apply for, and the past is [申]{もう}し[込]{こ}みました."]},
         {h:"Showing, performing and broadcasting: 示, 表, 演 and 放",
          body:[
             {table:[
@@ -1403,7 +1403,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** Model: 「お[疲]{つか}れさまです。金曜日の[会]{かい}[議]{ぎ}に[参]{さん}[加]{か}できません。[資]{し}[料]{りょう}を送っていただけますか。よろしくお[願]{ねが}いします。」 Check: the colleague greeting first; に with [参]{さん}[加]{か}; a polite request (〜ていただけますか); the closing phrase.",
+            "**Answers to Your turn 3.** Model: 「お[疲]{つか}れさまです。金曜日の[会]{かい}[議]{ぎ}に[参]{さん}[加]{か}できません。[資]{し}[料]{りょう}を送っていただけますか。よろしくお[願]{ねが}いします。」 Check yours. Start with the colleague greeting, use に with [参]{さん}[加]{か}, make a polite request (〜ていただけますか), and end with the closing phrase.",
             {lab:"kl-n3-vocab", t:"Practice: the N3 words deck, with many of this lesson’s words"}
           ]}
       ],
@@ -1511,7 +1511,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the money and message kanji on real Japanese. A notes app or paper is fine.",
        tasks:[
           {t:"Write a short notice",
-           how:["Write a three- or four-sentence notice for a club, a class or a workplace (real or invented): a meeting has moved, or an event needs people.", "Use at least four words from this lesson or the email: [変]{へん}[更]{こう}, [参]{さん}[加]{か}, [連]{れん}[絡]{らく}, [資]{し}[料]{りょう}, [説]{せつ}[明]{めい}…", "Model: 「[皆]{みな}さん、土曜日の[練]{れん}[習]{しゅう}は、雨のため日曜日に[変]{へん}[更]{こう}になりました。[参]{さん}[加]{か}できない人は、金曜日までに[連]{れん}[絡]{らく}してください。よろしくお[願]{ねが}いします。」", "Check: [皆]{みな}さん at the start and よろしくお[願]{ねが}いします at the end; に with [変]{へん}[更]{こう}になる; までに for a deadline."],
+           how:["Write a three- or four-sentence notice for a club, a class or a workplace (real or invented): a meeting has moved, or an event needs people.", "Use at least four words from this lesson or the email: [変]{へん}[更]{こう}, [参]{さん}[加]{か}, [連]{れん}[絡]{らく}, [資]{し}[料]{りょう}, [説]{せつ}[明]{めい}…", "Model: 「[皆]{みな}さん、土曜日の[練]{れん}[習]{しゅう}は、雨のため日曜日に[変]{へん}[更]{こう}になりました。[参]{さん}[加]{か}できない人は、金曜日までに[連]{れん}[絡]{らく}してください。よろしくお[願]{ねが}いします。」", "Check yours. Start with [皆]{みな}さん and end with よろしくお[願]{ねが}いします. Use に with [変]{へん}[更]{こう}になる, and までに for a deadline."],
            write:"[件]{けん}[名]{めい}： … [皆]{みな}さん …"},
           {t:"Your monthly costs",
            how:["List five things you pay for each month, with the right ending: [家]{や}[賃]{ちん}, 電気代, [交]{こう}[通]{つう}[費]{ひ}, [食]{しょく}[費]{ひ}, スマホ代…", "Check each word in a dictionary: the ending is decided by habit, not by a rule."],
@@ -1593,7 +1593,7 @@ ICA.addUnit({id:"e3u11",
                 ["犯", "crime; commit", "On ハン · Kun おか(す)", "[犯]{はん}[罪]{ざい} crime · [犯]{はん}[人]{にん} criminal, culprit"],
                 ["罪", "crime, guilt", "On ザイ · Kun つみ", "[犯]{はん}[罪]{ざい} crime · [罪]{つみ} crime; sin"]
               ]},
-            "[警]{けい}[察]{さつ} (police) → [警]{けい}[官]{かん} (police officer); [犯]{はん}[罪]{ざい} (crime) → [犯]{はん}[人]{にん} (criminal). Once you know the pair, each kanji helps you read the next word."
+            "From [警]{けい}[察]{さつ} (police) you can read [警]{けい}[官]{かん} (police officer), and from [犯]{はん}[罪]{ざい} (crime), [犯]{はん}[人]{にん} (criminal). Once you know the pair, each kanji helps you read the next word."
           ]},
         {h:"Harm, killing and stealing: 害, 殺 and 盗",
          body:[
@@ -1747,8 +1747,8 @@ ICA.addUnit({id:"e3u11",
               "Open a news site for learners or a newspaper website, or use the headlines on a news app.",
               "Choose five headlines. For each one, find the noun at the end, then the を or が before it.",
               "Write what each one says in one English sentence, and list the N3 kanji you recognized.",
-              "Model: 「[市]{し}[民]{みん}の７[割]{わり}が[賛]{さん}[成]{せい}」 → “70% of residents are in favor.” Kanji I knew: 市, 民, 賛, 成.",
-              "Check: you started from the last noun; 〜[割]{わり} turned into tenths; any kanji you weren’t sure of is checked in a dictionary."
+              "Model: 「[市]{し}[民]{みん}の７[割]{わり}が[賛]{さん}[成]{せい}」 means “70% of residents are in favor.” Kanji I knew: 市, 民, 賛, 成.",
+              "Check yours. You started from the last noun, and you turned 〜[割]{わり} into tenths. Look up any kanji you weren’t sure of in a dictionary."
             ],
            write:"1… 2… 3… 4… 5…"}
         ],
@@ -1897,7 +1897,7 @@ ICA.addUnit({id:"e3u11",
             "Write the everyday verb (wago) for each kango. Look for the shared kanji. (a) 使用する (b) [到]{とう}[着]{ちゃく}する (c) [帰]{き}[宅]{たく}する (d) [確]{かく}[認]{にん}する. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) 使う (use). (b) 着く (arrive). (c) 帰る (go home). (d) [確]{たし}かめる (make sure, check). Each pair shares a kanji: 使, 着, 帰, 確. In (d), the kun reading of 確 is the one from [確]{たし}か (sure) in the first tables. Check: each answer is a dictionary form (使う, not 使います)."]},
+         body:["**Answers to Your turn 2.** (a) 使う (use). (b) 着く (arrive). (c) 帰る (go home). (d) [確]{たし}かめる (make sure, check). Each pair shares a kanji: 使, 着, 帰, 確. In (d), the kun reading of 確 is the one from [確]{たし}か (sure) in the first tables. Check yours. Each answer is a dictionary form (使う, not 使います)."]},
         {h:"Kango in opposite pairs",
          body:[
             "Kango also come in opposite pairs. Learning both at once halves the work:",
@@ -2021,7 +2021,7 @@ ICA.addUnit({id:"e3u11",
          options:[
             {t:"Three people were absent", ok:true, why:"けっせき is absence: three people did not come."},
             {t:"Three people came", why:"Coming would be しゅっせき. You heard けっせき."},
-            {t:"The meeting was cancelled", why:"Cancelled would be ちゅうし."},
+            {t:"The meeting was canceled", why:"Canceled would be ちゅうし."},
             {t:"Three people were late", why:"Late would be ちこく."}
           ],
          why:"Transcript: 「[今日]{きょう}の[会]{かい}[議]{ぎ}は、[三]{さん}[人]{にん}が[欠]{けっ}[席]{せき}しました。」 (Three people were absent from today’s meeting.)",
@@ -2047,11 +2047,11 @@ ICA.addUnit({id:"e3u11",
               "Start with the eight pairs in this lesson, then add three more from the Kanji Lab’s N3 words deck.",
               "Say a sentence with each wago, then write the same idea with the kango.",
               "Model: 「[会]{かい}[議]{ぎ}を始めます。」 → 「[会]{かい}[議]{ぎ}を開始します。」",
-              "Check: the two words share a kanji or a meaning; the kango takes する only if the dictionary says so."
+              "Check yours. The two words share a kanji or a meaning, and the kango takes する only if the dictionary says so."
             ],
            write:"始める → 開始する …"},
           {t:"Opposite pairs",
-           how:["Write five sentences with a kango from the opposite-pairs table, then the same sentence with its opposite.", "Model: 「パーティーに[出]{しゅっ}[席]{せき}します。」 / 「パーティーを[欠]{けっ}[席]{せき}します。」", "Check: [出]{しゅっ}[席]{せき} takes に, [欠]{けっ}[席]{せき} takes を."],
+           how:["Write five sentences with a kango from the opposite-pairs table, then the same sentence with its opposite.", "Model: 「パーティーに[出]{しゅっ}[席]{せき}します。」 / 「パーティーを[欠]{けっ}[席]{せき}します。」", "Check yours. [出]{しゅっ}[席]{せき} takes に, and [欠]{けっ}[席]{せき} takes を."],
            write:"1 … 2 … 3 … 4 … 5 …"}
         ],
        proof:"A wago–kango list with at least eleven pairs, and five opposite pairs in sentences."},
@@ -2195,7 +2195,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** Model: 「去年のマラソン大会で、[友]{とも}[達]{だち}に[負]{ま}けました。でも、今年は[勝]{か}ちたいです。」 Check: に for the person you lose to ([友]{とも}[達]{だち}に[負]{ま}ける); [勝]{か}つ in the たい-form is [勝]{か}ちたい; past forms for what happened.",
+            "**Answers to Your turn 3.** Model: 「去年のマラソン大会で、[友]{とも}[達]{だち}に[負]{ま}けました。でも、今年は[勝]{か}ちたいです。」 Check yours. Use に for the person you lose to ([友]{とも}[達]{だち}に[負]{ま}ける). [勝]{か}つ in the たい-form is [勝]{か}ちたい. Use past forms for what happened.",
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"}
           ]}
       ],
@@ -2280,7 +2280,7 @@ ICA.addUnit({id:"e3u11",
             {t:"They won, 3 to 1", ok:true, why:"さんたいいち is 3 to 1, and かちました is “won”."},
             {t:"They lost, 1 to 3", why:"Lost would be まけました. You heard かちました."},
             {t:"It was a draw", why:"A draw is ひきわけ."},
-            {t:"The game was cancelled", why:"Cancelled would be ちゅうし."}
+            {t:"The game was canceled", why:"Canceled would be ちゅうし."}
           ],
          why:"Transcript: 「[昨日]{きのう}の[試]{し}[合]{あい}は、[三]{さん}[対]{たい}[一]{いち}で[勝]{か}ちました。」 (We won yesterday’s game three to one.)",
          book:"In the app you hear: 「[昨日]{きのう}の[試]{し}[合]{あい}は、[三]{さん}[対]{たい}[一]{いち}で[勝]{か}ちました。」 How did the game go?"},
@@ -2301,7 +2301,7 @@ ICA.addUnit({id:"e3u11",
           {t:"Signs and buttons",
            how:["Look at doors, buttons, packages and machines around you (or photos of Japanese signs online).", "Find the one-kanji signs 押 (push) and 引 (pull), and words such as [取]{と}り[消]{け}し (cancel). Note where each appeared.", "If you have a Japanese-language setting on a device, look for 押 and [取]{と}り[消]{け}し."]},
           {t:"A match report",
-           how:["Write three or four sentences about a game, a race or a contest you saw or took part in.", "Model: 「日曜日にサッカーの[試]{し}[合]{あい}を見ました。前半は[負]{ま}けていましたが、後半に二点[取]{と}って、[逆]{ぎゃく}[転]{てん}で[勝]{か}ちました。」 ([逆]{ぎゃく}[転]{てん}: a comeback.)", "Check: [勝]{か}つ and [負]{ま}ける in the past; に for the team you lose to; one style all the way through."],
+           how:["Write three or four sentences about a game, a race or a contest you saw or took part in.", "Model: 「日曜日にサッカーの[試]{し}[合]{あい}を見ました。前半は[負]{ま}けていましたが、後半に二点[取]{と}って、[逆]{ぎゃく}[転]{てん}で[勝]{か}ちました。」 ([逆]{ぎゃく}[転]{てん}: a comeback.)", "Check yours. Put [勝]{か}つ and [負]{ま}ける in the past, and use に for the team you lose to. Keep one style all the way through."],
            write:"Who… What happened… Result…"}
         ],
        proof:"A list of hand signs you found, and a short match report."},
@@ -2346,7 +2346,7 @@ ICA.addUnit({id:"e3u11",
                 ["込", "go in; crowded", "Kun こ(む), こ(み), こ(める)", "[込]{こ}む to be crowded · [申]{もう}し[込]{こ}む to apply (for)"],
                 ["渡", "cross; hand over", "On ト · Kun わた(る), わた(す)", "[渡]{わた}る to cross · [渡]{わた}す to hand over"]
               ]},
-            "[越]{こ}える is to cross over a mountain, a border or a line: 山を[越]{こ}える. [引]{ひ}っ[越]{こ}す is to move house. [込]{こ}む is to be crowded: 電車が[込]{こ}んでいる."
+            "[越]{こ}える is to cross over a mountain, a border or a line: 山を[越]{こ}える. [引]{ひ}っ[越]{こ}す is to move to a new home. [込]{こ}む is to be crowded: 電車が[込]{こ}んでいる."
           ]},
         {h:"On the way, late and fast: 途, 遅, 速 and 到",
          body:[
@@ -2500,7 +2500,7 @@ ICA.addUnit({id:"e3u11",
             {t:"He withdrew money.",
              ok:true,
              why:"[引]{ひ}き出す is pull + take out: to withdraw money, or to pull something out of a drawer ([引]{ひ}き出し)."},
-            {t:"He paid money in.", why:"Paying in is [預]{あず}ける or 入金する. [引]{ひ}き出す takes money out."},
+            {t:"He deposited money.", why:"Depositing money is [預]{あず}ける or 入金する. [引]{ひ}き出す takes money out."},
             {t:"He sent money to someone.", why:"Sending money is 送金する or [振]{ふ}り[込]{こ}む."},
             {t:"He borrowed money.", why:"Borrowing is 借りる. [引]{ひ}き出す is taking out your own money."}
           ]},
@@ -2535,14 +2535,14 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the moving kanji to tell the story of a trip.",
        tasks:[
           {t:"A trip in six verbs",
-           how:["Write five or six sentences about a real or imagined trip, with at least five verbs from this lesson: [乗]{の}る, [降]{お}りる, [遅]{おく}れる, [迎]{むか}える, [渡]{わた}る, [戻]{もど}る…", "Join some sentences with 〜て.", "Model: 「朝八時の電車に[乗]{の}りました。電車が[十]{じゅっ}[分]{ぷん}[遅]{おく}れて、[心]{しん}[配]{ぱい}しました。駅で[降]{お}りると、[友]{とも}[達]{だち}が[迎]{むか}えに来ていました。二人で[橋]{はし}を[渡]{わた}って、町を歩きました。」", "Check: に with [乗]{の}る and を with [降]{お}りる and [渡]{わた}る; [戻]{もど}る only for going back to an earlier place."],
+           how:["Write five or six sentences about a real or imagined trip, with at least five verbs from this lesson: [乗]{の}る, [降]{お}りる, [遅]{おく}れる, [迎]{むか}える, [渡]{わた}る, [戻]{もど}る…", "Join some sentences with 〜て.", "Model: 「朝八時の電車に[乗]{の}りました。電車が[十]{じゅっ}[分]{ぷん}[遅]{おく}れて、[心]{しん}[配]{ぱい}しました。駅で[降]{お}りると、[友]{とも}[達]{だち}が[迎]{むか}えに来ていました。二人で[橋]{はし}を[渡]{わた}って、町を歩きました。」", "Check yours. Use に with [乗]{の}る, and を with [降]{お}りる and [渡]{わた}る. Use [戻]{もど}る only for going back to an earlier place."],
            write:"朝… それから… [最]{さい}[後]{ご}に…"}
         ],
        proof:"A short trip story with at least five moving verbs."},
      read:[
         {book:"irodori",
          where:"Pre-Intermediate, topic 「どこに住む？」 (where to live), Lesson 3 「[引]{ひ}っ[越]{こ}しの[準]{じゅん}[備]{び}はどうですか？」",
-         note:"Moving house and getting ready: many everyday action verbs."}
+         note:"Moving to a new home and getting ready: many everyday action verbs."}
       ]},
     {id:"e3u11-l12",
      title:"Kanji for everyday actions; verb pairs with が and を",
@@ -2551,7 +2551,7 @@ ICA.addUnit({id:"e3u11",
        options:["[窓]{まど}が[閉]{し}まる", "[窓]{まど}を[閉]{し}める", "[窓]{まど}が[閉]{し}める", "[窓]{まど}を[閉]{し}まる"],
        answer:0,
        reveal:"**[窓]{まど}が[閉]{し}まる.** Many N3 kanji make a pair of verbs: one says what happens (with が), the other what someone does (with を). This lesson brings the kanji for everyday actions, and the pairs they make."},
-     goals:["Read the N3 kanji for everyday actions, with their main readings and common words", "Use [寄]{よ}る, [訪]{たず}ねる and [頼]{たの}む in everyday sentences", "Use N3 verb pairs such as [閉]{し}まる / [閉]{し}める and [割]{わ}れる / [割]{わ}る with the right particle", "Read [留]{る}[守]{す} and other words with less common readings"],
+     goals:["Read the N3 kanji for everyday actions, with their main readings and common words", "Use [寄]{よ}る, [訪]{たず}ねる and [頼]{たの}む in everyday sentences", "Use N3 verb pairs such as [閉]{し}まる and [閉]{し}める, or [割]{わ}れる and [割]{わ}る, with the right particle", "Read [留]{る}[守]{す} and other words with less common readings"],
      learn:[
         {h:"Washing, closing and blowing: 洗, 閉, 吹 and 鳴",
          body:[
@@ -2595,7 +2595,7 @@ ICA.addUnit({id:"e3u11",
             "Write in Japanese: (a) On the way home, I’ll stop by the post office. (b) Could I ask you to do this? (polite) Use [寄]{よ}る and [頼]{たの}む. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) 「帰りに[郵]{ゆう}[便]{びん}[局]{きょく}に[寄]{よ}ります。」 (b) 「これを[頼]{たの}んでもいいですか。」 or 「これ、お[願]{ねが}いできますか。」 Check: に for the place you stop at; [頼]{たの}む in the て-form [頼]{たの}んで."]},
+         body:["**Answers to Your turn 1.** (a) 「帰りに[郵]{ゆう}[便]{びん}[局]{きょく}に[寄]{よ}ります。」 (b) 「これを[頼]{たの}んでもいいですか。」 or 「これ、お[願]{ねが}いできますか。」 Check yours. Use に for the place you stop at, and the て-form of [頼]{たの}む, [頼]{たの}んで."]},
         {h:"Attaching, putting and adding: 付, 置 and 加",
          body:[
             {table:[
@@ -2828,10 +2828,10 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Put the action kanji and verb pairs into your own week.",
        tasks:[
           {t:"Ten actions from your day",
-           how:["Write ten short sentences about what you did today with verbs from this lesson and the last two: [洗]{あら}う, [閉]{し}める, [寄]{よ}る, [頼]{たの}む, [消]{け}す, [払]{はら}う, [探]{さが}す…", "Join some of them with 〜て.", "Model: 「朝、[顔]{かお}を[洗]{あら}って、[窓]{まど}を[閉]{し}めました。帰りにパン[屋]{や}に[寄]{よ}りました。」", "Check: を for the object; に for the place with [寄]{よ}る; the past ending for today."],
+           how:["Write ten short sentences about what you did today with verbs from this lesson and the last two: [洗]{あら}う, [閉]{し}める, [寄]{よ}る, [頼]{たの}む, [消]{け}す, [払]{はら}う, [探]{さが}す…", "Join some of them with 〜て.", "Model: 「朝、[顔]{かお}を[洗]{あら}って、[窓]{まど}を[閉]{し}めました。帰りにパン[屋]{や}に[寄]{よ}りました。」", "Check yours. Use を for the object, に for the place with [寄]{よ}る, and the past ending for today."],
            write:"朝、… それから…"},
           {t:"Verb-pair cards",
-           how:["Choose six pairs from the table.", "For each pair, write two sentences: one with が and the intransitive verb, one with を and the transitive verb.", "Model: 「ドアが[閉]{し}まりました。」 / 「ドアを[閉]{し}めました。」", "Check: が for what happens, を for what someone does."],
+           how:["Choose six pairs from the table.", "For each pair, write two sentences: one with が and the intransitive verb, one with を and the transitive verb.", "Model: 「ドアが[閉]{し}まりました。」 / 「ドアを[閉]{し}めました。」", "Check yours. Use が for what happens, and を for what someone does."],
            write:"[窓]{まど}が[閉]{し}まる / [窓]{まど}を[閉]{し}める …"}
         ],
        proof:"Ten sentences about your day, and six pairs of sentences."},
@@ -2990,7 +2990,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** (a) 「[具]{ぐ}[体]{たい}[的]{てき}な[例]{れい}を[挙]{あ}げてください。」 (b) 「入場は[無]{む}[料]{りょう}です。」 Check: な between a 〜的 word and a noun, never ✗ ぐたいてきのれい.",
+            "**Answers to Your turn 3.** (a) 「[具]{ぐ}[体]{たい}[的]{てき}な[例]{れい}を[挙]{あ}げてください。」 (b) 「入場は[無]{む}[料]{りょう}です。」 Check yours. Use な between a 〜的 word and a noun, never ✗ ぐたいてきのれい.",
             {lab:"kl-n3-vocab", t:"Practice: today’s N3 words review"}
           ]}
       ],
@@ -3144,7 +3144,7 @@ ICA.addUnit({id:"e3u11",
            how:["Make four columns: 不, 無, 未, 非.", "Copy the words from this lesson, then add every new one you meet this week (on signs, in apps, in the Kanji Lab).", "For each word, write what it means without the prefix: [不]{ふ}[便]{べん} → [便]{べん}[利]{り}."],
            write:"不… 無… 未… 非…"},
           {t:"Five 〜的 sentences",
-           how:["Choose five 〜的 words from this lesson or a dictionary.", "Write a sentence with each, once with な before a noun and once with に before a verb.", "Model: 「[積]{せっ}[極]{きょく}[的]{てき}な人です。」 / 「[積]{せっ}[極]{きょく}[的]{てき}に話します。」 ([積]{せっ}[極]{きょく}[的]{てき}: active, positive.)", "Check: な before a noun, に before a verb; each word found in a dictionary."],
+           how:["Choose five 〜的 words from this lesson or a dictionary.", "Write a sentence with each, once with な before a noun and once with に before a verb.", "Model: 「[積]{せっ}[極]{きょく}[的]{てき}な人です。」 / 「[積]{せっ}[極]{きょく}[的]{てき}に話します。」 ([積]{せっ}[極]{きょく}[的]{てき}: active, positive.)", "Check yours. Use な before a noun and に before a verb, and find each word in a dictionary."],
            write:"1… 2… 3… 4… 5…"}
         ],
        proof:"A four-column prefix notebook, and five 〜的 sentence pairs."},
@@ -3203,7 +3203,7 @@ ICA.addUnit({id:"e3u11",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["類", "kind, sort", "On ルイ", "[人]{じん}[類]{るい} humankind · [書]{しょ}[類]{るい} documents, papers"],
                 ["種", "kind; seed", "On シュ · Kun たね", "[一]{いっ}[種]{しゅ} a kind (of) · [種]{たね} seed"],
-                ["様", "Mr./Ms. (very polite); manner", "On ヨウ · Kun さま", "[同]{どう}[様]{よう} the same, similar · [王]{おう}[様]{さま} king"]
+                ["様", "Mr. or Ms. (very polite); manner", "On ヨウ · Kun さま", "[同]{どう}[様]{よう} the same, similar · [王]{おう}[様]{さま} king"]
               ]},
             "〜[様]{さま} is the very polite form of 〜さん, on letters and in stores: お[客]{きゃく}[様]{さま} (customer), [皆]{みな}[様]{さま} (everyone). [種]{しゅ}[類]{るい} is a kind or type: [三]{さん}[種]{しゅ}[類]{るい}, three kinds."
           ]},
@@ -3385,7 +3385,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the order words and an idiom in your own Japanese.",
        tasks:[
           {t:"Your favorite [四]{よ}[字]{じ}[熟]{じゅく}[語]{ご}",
-           how:["Choose one idiom from the tables that fits your own life.", "Write two or three sentences about a time it was true for you.", "Model: 「自転車で[通]{つう}[勤]{きん}を始めました。お金も使わないし、[運]{うん}[動]{どう}にもなります。[一]{いっ}[石]{せき}[二]{に}[鳥]{ちょう}です。」", "Check: the idiom at the end with です or だ; the reading of each kanji checked in the tables."],
+           how:["Choose one idiom from the tables that fits your own life.", "Write two or three sentences about a time it was true for you.", "Model: 「自転車で[通]{つう}[勤]{きん}を始めました。お金も使わないし、[運]{うん}[動]{どう}にもなります。[一]{いっ}[石]{せき}[二]{に}[鳥]{ちょう}です。」", "Check yours. End with the idiom and です or だ, and check the reading of each kanji in the tables."],
            write:"私の[好]{す}きな[四]{よ}[字]{じ}[熟]{じゅく}[語]{ご}は…"}
         ],
        proof:"A short text with your favorite [四]{よ}[字]{じ}[熟]{じゅく}[語]{ご}."},
@@ -3670,7 +3670,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Bring the nature kanji and sound words into your own week.",
        tasks:[
           {t:"A weather diary for three days",
-           how:["Each day, write one or two sentences about the weather with kanji and an onomatopoeia.", "Add how you felt: のんびりした, いらいらした, わくわくした.", "Model: 「今日は朝から雨がザーザー[降]{ふ}っていた。[寒]{さむ}かったので、家でのんびりした。」", "Check: [寒]{さむ}い for the weather, [冷]{つめ}たい for things; the sound word before the verb, or with する; past forms for today."],
+           how:["Each day, write one or two sentences about the weather with kanji and an onomatopoeia.", "Add how you felt: のんびりした, いらいらした, わくわくした.", "Model: 「今日は朝から雨がザーザー[降]{ふ}っていた。[寒]{さむ}かったので、家でのんびりした。」", "Check yours. Use [寒]{さむ}い for the weather and [冷]{つめ}たい for things. Put the sound word before the verb, or use it with する, and use past forms for today."],
            write:"一日目… [二日]{ふつか}[目]{め}… 三日目…"},
           {t:"An onomatopoeia page",
            how:["Copy ten words from the tables, each with its example sentence.", "Mark each one: sound, manner or feeling.", "Whenever you hear or read a new one (in a show, a manga, an ad), add it with the sentence you found it in."],
@@ -3792,7 +3792,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** (a) 「[窓]{まど}[側]{がわ}の[席]{せき}をお[願]{ねが}いします。」 (b) 「[通]{つう}[路]{ろ}[側]{がわ}の[席]{せき}に[変]{か}えていただけますか。」 Check: の between [窓]{まど}[側]{がわ} and [席]{せき}; に for what you change it to.",
+            "**Answers to Your turn 3.** (a) 「[窓]{まど}[側]{がわ}の[席]{せき}をお[願]{ねが}いします。」 (b) 「[通]{つう}[路]{ろ}[側]{がわ}の[席]{せき}に[変]{か}えていただけますか。」 Check yours. Put の between [窓]{まど}[側]{がわ} and [席]{せき}, and use に for what you change it to.",
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"}
           ]}
       ],
@@ -3891,7 +3891,7 @@ ICA.addUnit({id:"e3u11",
      apply:{intro:"Use the time and place kanji for real plans.",
        tasks:[
           {t:"My plans for next week",
-           how:["Write four sentences about next week: one [予]{よ}[定]{てい}, one [予]{よ}[約]{やく}, one [約]{やく}[束]{そく}, and one place you will go.", "Model: 「月曜日は仕事の[予]{よ}[定]{てい}があります。水曜日に[歯]{は}[医]{い}[者]{しゃ}を[予]{よ}[約]{やく}しました。金曜日は[友]{とも}[達]{だち}と会う[約]{やく}[束]{そく}があります。土曜日は[公]{こう}[園]{えん}に行きます。」", "Check: [予]{よ}[約]{やく}する for bookings; [約]{やく}[束]{そく} with a person; に for the place you go to."],
+           how:["Write four sentences about next week: one [予]{よ}[定]{てい}, one [予]{よ}[約]{やく}, one [約]{やく}[束]{そく}, and one place you will go.", "Model: 「月曜日は仕事の[予]{よ}[定]{てい}があります。水曜日に[歯]{は}[医]{い}[者]{しゃ}を[予]{よ}[約]{やく}しました。金曜日は[友]{とも}[達]{だち}と会う[約]{やく}[束]{そく}があります。土曜日は[公]{こう}[園]{えん}に行きます。」", "Check yours. Use [予]{よ}[約]{やく}する for bookings, [約]{やく}[束]{そく} with a person, and に for the place you go to."],
            write:"月曜日… 水曜日… 金曜日… 土曜日…"}
         ],
        proof:"Four sentences about next week’s plans."},
@@ -4016,7 +4016,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Answers to Your turn 3.** Any honest plan is right. A model: (a) 「毎朝、電車の中で十五分。」 (b) 「新しい漢字は一日十。」 (c) 「一月十日から、N3の[言]{こと}[葉]{ば}も始める。」 Check: a fixed time of day, a number you can keep on a busy day, and a real date.",
+            "**Answers to Your turn 3.** Any honest plan is right. A model: (a) 「毎朝、電車の中で十五分。」 (b) 「新しい漢字は一日十。」 (c) 「一月十日から、N3の[言]{こと}[葉]{ば}も始める。」 Check yours. Your plan has a fixed time of day, a number you can keep on a busy day, and a real date.",
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"},
             {lab:"kl-n3-vocab", t:"Practice: add the N3 words deck"}
           ]}
@@ -4117,7 +4117,7 @@ ICA.addUnit({id:"e3u11",
            how:["In the Kanji Lab, set new cards to 10 a day (or 5 if your weeks are busy) and start the N3 kanji deck.", "Decide when you will add the N3 words deck, and write the date down.", "Choose a fixed daily time for reviews, such as after breakfast or on the train."],
            write:"Daily time… N3 kanji: … a day · N3 words from (date)…"},
           {t:"A thank-you message",
-           how:["Write a short message thanking someone for a meal or a gift, with three words from this lesson: お[礼]{れい}, [一]{いっ}[緒]{しょ}, [一]{いっ}[杯]{ぱい}, [偶]{ぐう}[然]{ぜん}…", "Model: 「[昨日]{きのう}はごちそうさまでした。[一]{いっ}[緒]{しょ}に食べられて、とても楽しかったです。お[礼]{れい}に、[今]{こん}[度]{ど}コーヒーを[一]{いっ}[杯]{ぱい}ごちそうさせてください。」", "Check: past forms for yesterday; お[礼]{れい}に for “as thanks”; one polite style."],
+           how:["Write a short message thanking someone for a meal or a gift, with three words from this lesson: お[礼]{れい}, [一]{いっ}[緒]{しょ}, [一]{いっ}[杯]{ぱい}, [偶]{ぐう}[然]{ぜん}…", "Model: 「[昨日]{きのう}はごちそうさまでした。[一]{いっ}[緒]{しょ}に食べられて、とても楽しかったです。お[礼]{れい}に、[今]{こん}[度]{ど}コーヒーを[一]{いっ}[杯]{ぱい}ごちそうさせてください。」", "Check yours. Use past forms for yesterday and お[礼]{れい}に for “as thanks”, and keep one polite style."],
            write:"[昨日]{きのう}は…"}
         ],
        proof:"A written plan with a daily time, and a short thank-you message."},
@@ -4311,7 +4311,7 @@ ICA.addUnit({id:"e3u11",
      summary:"The 370 kanji that common JLPT N3 lists add to the N5 and N4 sets, grouped by meaning, with where to find their readings and words.",
      levels:{starter:[
           "Common JLPT N3 lists add about 370 kanji to the 80 of N5 and the 167 of N4. The list used in this course and its Kanji Lab has exactly 370, so at N3 you know 617 kanji in all. With them you can read everyday texts on familiar topics and get the gist of news headlines, which is how the JLPT’s official level summary describes N3 reading.",
-          "They are still everyday kanji: most are taught in Japanese primary school, and many write words you can already say, such as [忙]{いそが}しい (busy), [約]{やく}[束]{そく} (promise) and [番]{ばん}[組]{ぐみ} (TV program). Compared with N4, many more are about work, money, society and the news.",
+          "They are still everyday kanji: most are taught in Japanese elementary school, and many write words you can already say, such as [忙]{いそが}しい (busy), [約]{やく}[束]{そく} (promise) and [番]{ばん}[組]{ぐみ} (TV program). Compared with N4, many more are about work, money, society and the news.",
           "Learn them through words, in meaning groups, with their parts, and a little every day in the Kanji Lab ({{n3-kanji-strategies}}). The JLPT itself has published no kanji list since 2010, so other N3 lists differ by a few kanji ({{jlpt-overview}}).",
           {key:"370 new kanji, 617 in all: learn them in groups, through words, ten a day."}
         ],
@@ -4330,18 +4330,18 @@ ICA.addUnit({id:"e3u11",
               ["L10: moving, coming and going", "追 chase · 進 move forward · 返 return · 逃 run away · 迎 welcome · 越 cross · 込 go in · 渡 cross · 途 way · 遅 late · 速 fast · 到 arrive · 降 get off · 乗 ride · 登 climb · 退 withdraw · 過 pass · 達 reach · 戻 go back · 倒 fall down · 落 fall · 浮 float · 飛 fly · 遊 play · 泳 swim · 座 sit · 舞 dance · 連 take along"],
               ["L11: everyday actions", "洗 wash · 閉 close · 吹 blow · 鳴 ring · 寄 come near · 訪 visit · 招 invite · 頼 ask · 守 protect · 助 help · 留 stay · 付 attach · 置 put · 加 add · 消 put out · 散 scatter · 積 pile up · 割 divide · 束 bundle · 配 hand out · 参 take part · 備 prepare · 除 remove"],
               ["L12: Not, without, not yet: 不・無・未・非, 〜的・〜性・〜化, and describing words", "化 change · 性 nature · 無 no · 未 not yet · 非 non- · 可 possible · 否 no · 良 good · 優 gentle · 偉 great · 易 easy · 難 difficult · 危 dangerous · 険 steep · 雑 mixed · 精 spirit · 絶 cut off · 完 complete · 全 whole · 単 single · 両 both · 最 most · 適 suitable · 直 straight · 似 resemble · 違 differ"],
-              ["L13: kind, order and degree", "数 number · 等 equal · 番 number · 次 next · 初 first · 末 end · 位 rank · 程 extent · 段 step · 格 rank · 類 kind · 種 kind · 様 Mr./Ms. · 形 shape · 式 style · 状 condition · 容 contain · 内 inside · 面 face · 側 side · 具 tool · 列 line · 限 limit"],
+              ["L13: kind, order and degree", "数 number · 等 equal · 番 number · 次 next · 初 first · 末 end · 位 rank · 程 extent · 段 step · 格 rank · 類 kind · 種 kind · 様 Mr. or Ms. · 形 shape · 式 style · 状 condition · 容 contain · 内 inside · 面 face · 側 side · 具 tool · 列 line · 限 limit"],
               ["L14: nature and weather", "石 stone · 草 grass · 葉 leaf · 原 field · 雪 snow · 晴 clear up · 陽 sun · 光 light · 景 scenery · 候 climate · 煙 smoke · 球 ball · 米 rice · 馬 horse · 猫 cat · 流 flow · 深 deep · 静 quiet · 冷 cold · 寒 cold · 熱 heat · 暗 dark · 遠 far · 太 fat · 平 flat · 美 beauty"],
               ["L15: time and places", "昔 long ago · 昨 last · 晩 evening · 暮 get dark · 期 period · 刻 carve · 予 in advance · 定 fix · 約 promise · 園 garden · 港 harbor · 路 road · 庭 garden · 窓 window · 宅 home · 居 be · 所 place · 宿 inn · 席 seat · 横 side · 向 face · 対 opposite · 相 mutual · 頂 top"],
               ["L16: things, culture and small words", "箱 box · 靴 shoes · 杯 cupful · 酒 sake · 絵 picture · 船 ship · 曲 bend · 神 god · 礼 bow · 御 honorable · 和 peace · 術 art · 回 times · 合 fit · 交 cross · 点 point · 由 reason · 緒 cord · 利 use · 便 convenience · 因 cause · 幾 how many · 偶 by chance · 更 change"]
             ]},
           "Special readings to know at N3 include [二十歳]{はたち} (twenty years old), [景色]{けしき} (scenery), [今朝]{けさ} (this morning), 大[丈]{じょう}[夫]{ぶ} (all right), [留]{る}[守]{す} (being out) and [一]{いち}[期]{ご}[一]{いち}[会]{え} (a once-in-a-lifetime meeting)."
         ],
-       pro:["**Numbers.** In the KANJIDIC2 dictionary data, 321 of the 370 are taught in Japanese primary school (4 in grade 1, 33 in grade 2, 89 in grade 3, 82 in grade 4, 70 in grade 5 and 43 in grade 6) and the other 49 at secondary school. Stroke counts run from 3 (与, 亡 and 才) to 20 (議), with an average of about 10. The most common classical radicals are 人 (亻, 22 kanji), 辵 (辶, 19), 水 (氵, 16), 心 (忄, 16) and 宀 (15).", "**Where the list comes from.** The JLPT published official kanji and word lists for its old four-level test and stopped with the 2010 revision; its FAQ on jlpt.jp said that publishing lists was “not necessarily appropriate”. (jlpt.jp was taken offline in late November 2026 after signs of unauthorized access, so this quote is from the FAQ as last published.) Today’s N3 lists, including the one behind the Kanji Lab, are estimates built from the old lists and from textbooks. N3 is between the old levels 3 and 2, so lists differ most at this level, and a kanji that one list calls N3 may be N2 in another.", "**The data.** The meanings, readings and example words in the lesson tables are taken from the Kanji Lab, which builds them from KANJIDIC2 and JMdict by the Electronic Dictionary Research and Development Group (EDRDG), used under CC BY-SA 4.0. The “main readings” are the readings found in common words, most used first; dictionaries list more, including rare and name readings. Example words prefer words on the N5–N3 learner lists.", "**After N3.** N2 lists add several hundred more kanji, many of them for abstract, formal and technical words. The habits that work at N3 (parts, families, words and daily review) work there too."]},
+       pro:["**Numbers.** In the KANJIDIC2 dictionary data, 321 of the 370 are taught in Japanese elementary school (4 in grade 1, 33 in grade 2, 89 in grade 3, 82 in grade 4, 70 in grade 5 and 43 in grade 6) and the other 49 in middle school or high school. Stroke counts run from 3 (与, 亡 and 才) to 20 (議), with an average of about 10. The most common classical radicals are 人 (亻, 22 kanji), 辵 (辶, 19), 水 (氵, 16), 心 (忄, 16) and 宀 (15).", "**Where the list comes from.** The JLPT published official kanji and word lists for its old four-level test and stopped with the 2010 revision; its FAQ on jlpt.jp said that publishing lists was “not necessarily appropriate”. (jlpt.jp was taken offline in late November 2026 after signs of unauthorized access, and it was still closed in mid-December 2026, so this quote is from the FAQ as last published.) Today’s N3 lists, including the one behind the Kanji Lab, are estimates built from the old lists and from textbooks. N3 is between the old levels 3 and 2, so lists differ most at this level, and a kanji that one list calls N3 may be N2 in another.", "**The data.** The meanings, readings and example words in the lesson tables are taken from the Kanji Lab, which builds them from KANJIDIC2 and JMdict by the Electronic Dictionary Research and Development Group (EDRDG), used under CC BY-SA 4.0. The “main readings” are the readings found in common words, most used first; dictionaries list more, including rare and name readings. Example words prefer words on the N5–N3 learner lists.", "**After N3.** N2 lists add several hundred more kanji, many of them for abstract, formal and technical words. The habits that work at N3 (parts, families, words and daily review) work there too."]},
      related:["n4-kanji", "kanji-families-n3", "n3-kanji-strategies", "n3-vocabulary", "jlpt-overview"],
      sources:[
-        {t:"JLPT: N1–N5 level summary (jlpt.jp; taken offline for a time in late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"},
-        {t:"JLPT FAQ (no official kanji or vocabulary lists since 2010; jlpt.jp taken offline for a time in late November 2026)", url:"https://www.jlpt.jp/e/faq/index.html"},
+        {t:"JLPT: N1–N5 level summary (jlpt.jp; offline since late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"},
+        {t:"JLPT FAQ (no official kanji or vocabulary lists since 2010; jlpt.jp offline since late November 2026)", url:"https://www.jlpt.jp/e/faq/index.html"},
         {t:"Japan Foundation: Temporary suspension of the JLPT official website (27 November 2026)", url:"https://www.jpf.go.jp/e/information/2026/notice_jlpt20261127.html"},
         {t:"EDRDG license statement (KANJIDIC2 and JMdict, CC BY-SA 4.0)",
          url:"https://www.edrdg.org/edrdg/licence.html"}
@@ -4376,7 +4376,7 @@ ICA.addUnit({id:"e3u11",
               ["未", "ミ", "味 (N4)", "意味"],
               ["化", "カ", "花 (N4)", "花[瓶]{びん}"]
             ]},
-          "Meaning-part families are just as useful. At N3, 亻 (person) has 21 kanji, 辶 (moving) 19, 氵 (water) and 忄/心 (heart) 15 each, 宀 (roof) 15 and 扌 (hand) 12. A part page in your notebook (the part, its name, its hint and its kanji with one word each) is a good way to review a whole family at once.",
+          "Meaning-part families are just as useful. At N3, 亻 (person) has 21 kanji, 辶 (moving) 19, 氵 (water) and 忄 or 心 (heart) 15 each, 宀 (roof) 15 and 扌 (hand) 12. A part page in your notebook (the part, its name, its hint and its kanji with one word each) is a good way to review a whole family at once.",
           "**How to build a family page:** write the shared part at the top; add each kanji with its on reading and one word; mark the exceptions in another color. Add new members as you meet them at N2."
         ],
        pro:["**Phono-semantic compounds.** Kanji made of a meaning part and a sound part are called [形]{けい}[声]{せい}[文]{も}[字]{じ}, phono-semantic compounds. They are by far the largest group of Chinese characters, far more than pictographs such as 山 or 木. The sound part came from the Chinese reading of the time, so it predicts the Japanese on reading, which was borrowed from Chinese, and not the kun reading, which is native Japanese.", "**Why families break.** Sounds have changed over many centuries in both Chinese and Japanese, and many characters have been simplified, which can hide or change a shared part. So families keep a common core but drift: 皮 gives ヒ in [疲]{ひ} and [彼]{ひ}, but ハ in [破]{は}. Some on readings also vary inside one kanji: 情 is ジョウ in most words ([感]{かん}[情]{じょう}) and セイ in a few (with a sound change in 風[情]{ぜい}, charm, atmosphere), 静 is セイ ([冷]{れい}[静]{せい}) and sometimes ジョウ.", "**Meaning parts drift too.** 違 has 辶 (moving) although [違]{ちが}う means “be different”, and 才 is filed under 手 in dictionaries although it shows no hand. Dictionaries file a kanji under one radical, which is usually but not always its meaning part.", "**In practice:** use the family to guess, use the dictionary or the Kanji Lab to confirm, and remember the exceptions as exceptions. Even an imperfect hint makes a kanji easier to remember than no hint at all."]},
@@ -4415,7 +4415,7 @@ ICA.addUnit({id:"e3u11",
        pro:["**Counting words.** There is no official N3 word list: the JLPT stopped publishing lists in 2010. Learner lists, such as the widely used tanos.co.uk lists (which the Kanji Lab uses to order its new cards), are based on the old test, and they differ from each other and from textbooks. Treat any number (1,500, 2,000, 3,700 words in all) as an estimate.", "**How the Lab’s deck is built.** The N3 words deck follows a common unofficial N3 word list, with meanings and readings from JMdict. Cards for words on the tanos.co.uk learner lists come first, so newspaper compounds that are rarely used in daily life (marked “News word” in the Lab) come late.", "**Register.** Many N3 kango have a spoken equivalent, and choosing the right one is part of sounding natural: in conversation you say [調]{しら}べる, in a report [調]{ちょう}[査]{さ}する. The Academic Japanese track covers this in depth ({{kango-and-wago}}).", "**Spacing works.** Reviewing words at growing intervals gives much better long-term recall than massed study; Cepeda and colleagues’ 2006 review of hundreds of experiments is the standard reference."]},
      related:["n3-kanji", "kango-for-n3", "onomatopoeia", "n4-vocabulary"],
      sources:[
-        {t:"JLPT FAQ (lists of vocabulary, kanji and grammar; jlpt.jp taken offline for a time in late November 2026)", url:"https://www.jlpt.jp/e/faq/index.html"},
+        {t:"JLPT FAQ (lists of vocabulary, kanji and grammar; jlpt.jp offline since late November 2026)", url:"https://www.jlpt.jp/e/faq/index.html"},
         {t:"jmdict-simplified: JMdict data in JSON (EDRDG, CC BY-SA 4.0)",
          url:"https://github.com/scriptin/jmdict-simplified"},
         {t:"Cepeda et al. (2006), “Distributed practice in verbal recall tasks”, Psychological Bulletin 132(3) (PubMed)",
@@ -4452,7 +4452,7 @@ ICA.addUnit({id:"e3u11",
        pro:["**Which prefix?** The four negative prefixes are not interchangeable, and each word has its own by convention. Some bases take two prefixes with different meanings: [未]{み}[定]{てい} (not decided yet) and 不[定]{てい}[期]{き} (irregular, not on a fixed schedule). A few words with 不 are read ブ (不気味, eerie), and 無 is ブ in [無]{ぶ}事.", "**Suffixes have limits.** 〜的 attaches mainly to kango nouns, and only some combinations are established words; an invented 〜的 word can sound odd or comic, and the casual [私]{わたし}[的]{てき}には (as for me) is slang. 〜[化]{か} words are common in the news for social trends: 少子[化]{か} (falling birth rate), 高[齢]{れい}[化]{か} (aging population).", "**Reading new kango.** For a new two-kanji word, try the most common on reading of each kanji, then check: on readings change at the join (sound changes such as [失]{しっ}[敗]{ぱい}, 一[杯]{ぱい}), and some words use a less common reading ([無]{ぶ}事, [留]{る}[守]{す}).", "**Register.** Kango are the backbone of written Japanese. Overusing them in conversation sounds stiff; using wago in a formal report sounds too casual. At N3, read the kango and speak with the wago; the Academic Japanese track ({{kango-and-wago}}) teaches when to write which."]},
      related:["kango-and-wago", "n3-vocabulary", "reading-kanji-compounds", "n3-kanji"],
      sources:[
-        {t:"JLPT: N1–N5 level summary (jlpt.jp; taken offline for a time in late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"},
+        {t:"JLPT: N1–N5 level summary (jlpt.jp; offline since late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"},
         {t:"jmdict-simplified: JMdict data in JSON (EDRDG, CC BY-SA 4.0)",
          url:"https://github.com/scriptin/jmdict-simplified"}
       ],
@@ -4510,12 +4510,12 @@ ICA.addUnit({id:"e3u11",
           {key:"Patterns, words and a little every day."}
         ],
        builder:["**A week with the Kanji Lab.** Each day: reviews first (they are what keep old kanji), then 10 new cards. Once a week, read a short real text and collect five new words with N3 kanji. At 10 a day, the 370 N3 kanji take 37 days to introduce; the reviews keep going and get shorter as cards settle.", "**Write a little, too.** You do not need to write every kanji from memory at N3 (the JLPT asks you to recognize the right kanji, not to write it by hand), but writing a new kanji a few times, in the right stroke order, helps you see its parts.", "**Memory stories** work best when they use the real parts and a vivid image: 困 is a tree (木) stuck in a box; 忘 is a heart (心) that is lost (亡): forget; 鳴 is a bird (鳥) with a mouth (口): to cry. They are memory aids, not the history of the kanji, so keep them short and drop them once the kanji is familiar.", "**When you forget:** that is normal. A card you miss comes back sooner, and each time you relearn it, it lasts longer. If you miss several days, do the reviews first and cut new cards to 5 a day until you have caught up."],
-       pro:["**Why spacing works.** Reviewing material at growing intervals gives better long-term retention than the same amount of study massed together; this “spacing effect” is one of the best-replicated findings in memory research (see Cepeda et al., 2006, a review of hundreds of studies). Card systems such as the Kanji Lab’s bring each card back after growing gaps (in the Lab, 1, 3, 7, 14, 30, 60 and 120 days).", "**Recall first, then check.** Many memory studies find that trying to recall an answer before you see it (the “testing effect”) helps long-term memory more than simply reading the material again. That is why the Lab asks first and shows the full card afterwards.", "**Interference.** Similar items learned together can blur (未/末, 識/職). Two fixes: learn the pair deliberately with a contrast (“short line on top: not yet”), and tie each one to a different word you know well.", "**Readings at scale.** Do not try to learn every reading in a dictionary. Learn the main readings through words, and add a reading when you meet it in a word. The Kanji Lab shows the readings found in common words, most used first, for that reason."]},
+       pro:["**Why spacing works.** Reviewing material at growing intervals gives better long-term retention than the same amount of study massed together; this “spacing effect” is one of the best-replicated findings in memory research (see Cepeda et al., 2006, a review of hundreds of studies). Card systems such as the Kanji Lab’s bring each card back after growing gaps (in the Lab, 1, 3, 7, 14, 30, 60 and 120 days).", "**Recall first, then check.** Many memory studies find that trying to recall an answer before you see it (the “testing effect”) helps long-term memory more than simply reading the material again. That is why the Lab asks first and shows the full card afterwards.", "**Interference.** Similar items learned together can blur (未 and 末, 識 and 職). Two fixes: learn the pair deliberately with a contrast (“short line on top: not yet”), and tie each one to a different word you know well.", "**Readings at scale.** Do not try to learn every reading in a dictionary. Learn the main readings through words, and add a reading when you meet it in a word. The Kanji Lab shows the readings found in common words, most used first, for that reason."]},
      related:["n3-kanji", "kanji-families-n3", "n4-study-plan", "kanji-by-component"],
      sources:[
         {t:"Cepeda et al. (2006), “Distributed practice in verbal recall tasks”, Psychological Bulletin 132(3) (PubMed)",
          url:"https://pubmed.ncbi.nlm.nih.gov/16719566/"},
-        {t:"JLPT: N1–N5 level summary (jlpt.jp; taken offline for a time in late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"}
+        {t:"JLPT: N1–N5 level summary (jlpt.jp; offline since late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"}
       ],
      checked:"2026-12"}
   ],
@@ -4596,7 +4596,7 @@ ICA.addUnit({id:"e3u11",
         {t:"ご[主]{しゅ}[人]{じん}", ok:true, why:"For someone else’s husband, use the polite ご主人 ([[uchi-soto]])."},
         {t:"[夫]{おっと}", why:"[夫]{おっと} is for your own husband. Ms. Endo used it correctly for hers."},
         {t:"[夫]{ふ}[妻]{さい}",
-         why:"[夫]{ふ}[妻]{さい} is a married couple (Mr and Mrs, after a family name), not the husband."},
+         why:"[夫]{ふ}[妻]{さい} is a married couple (Mr. and Mrs., after a family name), not the husband."},
         {t:"[彼]{かれ}",
          why:"[彼]{かれ} (he) can also mean boyfriend, and is not a polite way to refer to a teacher’s husband."}
       ]},
@@ -4846,9 +4846,9 @@ ICA.addUnit({id:"e3u11",
      level:2,
      q:"Dewi writes: 「来月、新しいアパートに（　）ます」 (Next month I’m moving to a new apartment). Which verb fits?",
      options:[
-        {t:"[引]{ひ}っ[越]{こ}し", ok:true, why:"[引]{ひ}っ[越]{こ}す is to move house."},
+        {t:"[引]{ひ}っ[越]{こ}し", ok:true, why:"[引]{ひ}っ[越]{こ}す is to move to a new home."},
         {t:"[追]{お}い[越]{こ}し", why:"[追]{お}い[越]{こ}す is to overtake (a car, a runner)."},
-        {t:"[乗]{の}り[越]{こ}え", why:"[乗]{の}り[越]{こ}える is to get over (a wall, a problem), not to move house."},
+        {t:"[乗]{の}り[越]{こ}え", why:"[乗]{の}り[越]{こ}える is to get over (a wall, a problem), not to move to a new home."},
         {t:"[飛]{と}び出し", why:"[飛]{と}び出す is to rush or jump out."}
       ]},
     {id:"e3u11-q28",
@@ -5298,7 +5298,7 @@ ICA.addUnit({id:"e3u11",
         {t:"Bicycle thefts near the station",
          ok:true,
          why:"盗 is steal: [盗]{とう}[難]{なん} is theft. [相]{あい}[次]{つ}ぐ is “one after another”."},
-        {t:"A new bicycle shop", why:"A store would be 店."},
+        {t:"A new bicycle store", why:"A store would be 店."},
         {t:"A bicycle race", why:"A race would be レース."},
         {t:"Free bicycle parking at the station", why:"Free would be [無]{む}[料]{りょう}."}
       ]},

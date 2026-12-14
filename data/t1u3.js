@@ -1,7 +1,7 @@
 /* Track 1 · Unit 3 · Staying safe: security basics */
 ICA.addUnit({
   id:"t1u3", track:"t1", n:3, title:"Staying safe: security basics", icon:"🔐",
-  blurb:"How real attacks on ordinary people work, and the small set of habits that stop most of them: strong, separate passwords, a password manager, two-step verification and passkeys, reading web addresses, spotting scams, updates, locks and a plan for when something goes wrong. Twelve short lessons, each with hands-on tasks you do on your own phone.",
+  blurb:"How real attacks on ordinary people work, and the small set of habits that stop most of them: strong, separate passwords, a password manager, two-step verification and passkeys, reading web addresses, spotting scams, updates, locks and a plan for when something goes wrong. Twelve short lessons, each with hands-on tasks you do on your own device.",
   goals:[
     "Explain why ordinary people are targeted and name the main threats in plain words",
     "Make a strong passphrase, use a password manager and check your email address for breaches",
@@ -64,7 +64,7 @@ ICA.addUnit({
         "**Trust:** chat apps and social media, because people trust messages from you there.",
         "**Things you can’t replace:** online photo storage, work or school accounts."
       ]},
-      "Expected: most people end up with 8 to 15 accounts. If your email is not at the top, move it there. You will use this list in every lesson of this unit."
+      "**What to expect:** most people end up with 8 to 15 accounts. If your email is not at the top, move it there. You will use this list in every lesson of this unit."
     ]},
     {h:"The habits that stop most attacks", body:[
       "Government security agencies publish basic advice for the public, and it is very similar from country to country. In the United States, CISA (the Cybersecurity and Infrastructure Security Agency) runs a campaign called **Secure Our World** with four steps. Use strong passwords and a password manager (an app that remembers them for you). Turn on multifactor authentication (another name for two-step verification). Recognize and report phishing (fake messages that try to trick you; Lesson 2 explains). Update software. Notice what is **not** on the list: changing every password on a schedule, or avoiding public Wi-Fi completely (Lessons 3 and 11 explain why). The UK NCSC’s **Top tips for staying secure online** cover the same ground and add backups and “three random words” for passwords.",
@@ -84,7 +84,7 @@ ICA.addUnit({
         "**Same password as another account?** Yes, No or Not sure.",
         "**Second check on?** Yes, No or Not sure. (If a code or a phone prompt is needed when you sign in on a new device, it is on.)"
       ]},
-      "Count the accounts with “Yes” or “Not sure” in the first column. Expected: for most people starting this unit, it is at least half. That is normal. Lessons 3 to 6 fix these, one account at a time, starting with email."
+      "Count the accounts with “Yes” or “Not sure” in the first column. **What to expect:** for most people starting this unit, it is at least half. That is normal. Lessons 3 to 6 fix these, one account at a time, starting with email."
     ]},
     {h:"Look at your main account’s security page", body:[
       "Big account providers have a **security page** that shows how you sign in, which devices are signed in, and the phone number and email used to get you back in. Looking at it is a quick health check.",
@@ -97,7 +97,7 @@ ICA.addUnit({
         "**Others:** look for **Security**, **Login & security** or **Privacy & security** in the account settings."
       ]},
       "Write down three things: whether two-step verification is on, the recovery phone number shown (only the last digits are shown), and how many devices are listed as signed in.",
-      "Expected: you see a sign-in section, a recovery phone or email, and a list of your devices. If you see a device you don’t recognize, or a phone number that isn’t yours, note it. Don’t change anything yet: Lessons 5 and 12 show what to do."
+      "**What to expect:** you see a sign-in section, a recovery phone or email, and a list of your devices. If you see a device you don’t recognize, or a phone number that isn’t yours, note it. Don’t change anything yet: Lessons 5 and 12 show what to do."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -135,7 +135,7 @@ ICA.addUnit({
    apply:{intro:"Finish your picture of where you stand. You don’t need to fix anything yet; later lessons cover the fixes.", tasks:[
      {t:"Complete your account list", how:["Add any accounts you forgot in Your turn 1: an old shopping site, a streaming service, a school or work account.","Keep email at the top, then money, trust and things you can’t replace.","Do **not** write passwords on this list. It is a list of names only. Keep it somewhere private."], write:"Your account names in the four groups (no passwords)"},
      {t:"Run your main account’s security checkup", how:["Google accounts: on **myaccount.google.com → Security & sign-in** (older screens: **Security**), tap **Security Checkup** and follow it.","Microsoft accounts: on **account.microsoft.com → Security**, read each section.","Apple Account: **Settings → [your name] → Sign-In & Security** on iPhone; on a Mac, **System Settings → [your name] → Sign-In & Security**.","Note anything that looks wrong, such as a device you don’t know or a recovery phone number that isn’t yours."], write:"What the checkup found"},
-     {t:"Check your devices too", how:["For your phone and any computer, note: Are updates automatic? Is there a screen lock? To look on a phone: iPhone, **Settings → General → Software Update**; Android, search Settings for **Software update**. If the phone asks for a PIN, pattern, face or fingerprint when you wake it, it has a screen lock. Not sure? Write “Not sure”: Lessons 9 and 10 show where to check.","Note whether your important photos and files have a backup (Unit 2)."]}
+     {t:"Check your devices too", how:["For your phone and any computer, note: Are updates automatic? Is there a screen lock? To check on an iPhone, open **Settings → General → Software Update**. On Android, search Settings for **Software update**. If the phone asks for a PIN, pattern, face or fingerprint when you wake it, it has a screen lock. Not sure? Write “Not sure”: Lessons 9 and 10 show where to check.","Note whether your important photos and files have a backup (Unit 2)."]}
    ], proof:"A private list of your key accounts (no passwords), with a note beside each of what is already protected and what isn’t. You will fix the gaps in Lessons 3 to 12."},
    read:[
      {book:"ncsc", where:"“Top tips for staying secure online” (collection overview)"},
@@ -175,7 +175,7 @@ ICA.addUnit({
         "Which threat from the table it is (most will be phishing or a scam).",
         "What it wants you to do: click, sign in, pay, reply or call."
       ]},
-      "Expected: most messages there want you to click a link or pay. If your folder is empty, that is good news; use the examples in the table instead. Close the message without replying."
+      "**What to expect:** most messages there want you to click a link or pay. If your folder is empty, that is good news; use the examples in the table instead. Close the message without replying."
     ]},
     {h:"Confidentiality, integrity, availability", body:[
       "Professionals describe what an attack damages with three words, often called the [[cia-triad|CIA triad]] (nothing to do with any intelligence agency). They give you a quick way to think about any security problem.",
@@ -203,7 +203,7 @@ ICA.addUnit({
         "**iPhone:** **Settings → [your name] → iCloud → iCloud Backup**.",
         "**Android:** **Settings → Google → All services → Backup**, or **Settings → System → Backup** (on Samsung phones: **Settings → Accounts and backup**). Names vary by phone maker and Android version; if you can’t find it, search Settings for **Backup**."
       ]},
-      "Expected: the screen shows that backup is on and the date and time of the last backup. If it says off, or the date is weeks old, write that down. Unit 2 shows how to fix it."
+      "**What to expect:** the screen shows that backup is on and the date and time of the last backup. If it says off, or the date is weeks old, write that down. Unit 2 shows how to fix it."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -336,7 +336,7 @@ ICA.addUnit({
       {warn:"Never type a real password into the Lab, a quiz, a “how strong is my password?” website you don’t know, or a form someone sent you. Practice only with made-up passphrases that you won’t use."},
       {h:"Your turn 3"},
       "Make a **practice** passphrase of four random words. Use a generator, real dice with the EFF list (search for “EFF large wordlist”), or a dice app. Keep the words in the order they came. Then type it into the Lab inside `len( )` and run it.",
-      "Expected: four words with spaces between them are almost always over 15 characters, often 20 to 30. If yours is under 15, your words were short: that is fine for a practice run, and adding a fifth word fixes it. You will make your real passphrase in Lesson 4, inside your password manager."
+      "**What to expect:** four words with spaces between them are almost always over 15 characters, often 20 to 30. If yours is under 15, your words were short: that is fine for a practice run, and adding a fifth word fixes it. You will make your real passphrase in Lesson 4, inside your password manager."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -351,7 +351,7 @@ ICA.addUnit({
     {id:"t1u3-l2-x1", after:1, type:"mcq", q:"Which of these passwords is strongest?", options:[
       {t:"`kettle orbit maple lantern` (four words picked at random)", ok:true, why:"It is long, and the words were chosen at random, so it isn’t on any guess list. Length plus randomness is what makes a password strong."},
       {t:"`P@ssw0rd2025!`", why:"It looks complicated, but it is the word “password” with common swaps and a year. Guessing programs try exactly these patterns first."},
-      {t:"`Xq7#t`", why:"Random characters, but only five of them. Short passwords have too few possibilities, so they fall quickly."},
+      {t:"`Xq7#t`", why:"It uses random characters, but only five of them. Short passwords have too few possibilities, so they fall quickly."},
       {t:"`Tomas1990Lisbon`", why:"Name, birth year and city are personal details that can often be found online, and this pattern is common."}
     ]},
     {id:"t1u3-l2-x2", after:1, type:"sort", q:"Sort each rule by what NIST SP 800-63B (2025) says services should do.", buckets:["Recommended","Not recommended"], items:[
@@ -363,7 +363,7 @@ ICA.addUnit({
       {t:"Ask “What was the name of your first pet?” as a security question", b:1, why:"Answers to such questions are often guessable or findable online. The guidance says services must not ask security questions."},
       {t:"Force a password change when there is evidence it was leaked", b:0, why:"This is the one time a change is required: when the password may be known to someone else."}
     ]},
-    {id:"t1u3-l2-x3", after:3, type:"number", q:"A different generator picks words at random from a smaller list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"Each word is a separate choice from 2,000 options. Three words: 2,000 × 2,000 × 2,000. Four words: one more × 2,000. So four words give exactly 2,000 times as many. As in the worked example with 7,776 words, one extra random word multiplies the attacker’s work by the size of the list.", wrongs:[
+    {id:"t1u3-l2-x3", after:3, type:"number", q:"A different generator picks words at random from a smaller list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"Each word is a separate choice from 2,000 options. Three words give 2,000 × 2,000 × 2,000 possibilities. A fourth word multiplies that by 2,000 once more. So four words give exactly 2,000 times as many. As in the worked example with 7,776 words, one extra random word multiplies the attacker’s work by the size of the list.", wrongs:[
       {v:1.33, tol:0.01, why:"That compares the number of words (4 ÷ 3). But possibilities multiply with each word; they don’t just add up."},
       {v:8000, tol:0, why:"That multiplies 2,000 by the number of words (4). The extra word multiplies the total by 2,000 once."},
       {v:2001, tol:0, why:"Close, but possibilities multiply, they don’t add. Every existing combination can be followed by any of the 2,000 words, so it is exactly 2,000 times as many."},
@@ -378,7 +378,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Practice with made-up passphrases only. Your real one comes in Lesson 4.", tasks:[
      {t:"Find your pattern passwords", how:["Open your account list from Lesson 1. For each account, think about (don’t write down) whether its password is a pattern from this lesson’s table (a name plus a year, a word with symbols swapped in, a keyboard row).","Mark those accounts. Lesson 4 replaces them first, starting with email."], write:"How many of your passwords follow a common pattern"},
-     {t:"Try one more word in code", how:["In the Scratchpad, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. Expected: `901.5185194675831`, about 900 years."]}
+     {t:"Try one more word in code", how:["In the Scratchpad, change the last line of Your turn 2 to use `7776 ** 5` and divide by 365 as well: `print(7776 ** 5 / 1000000000 / 60 / 60 / 24 / 365)`.","Run it. **What to expect:** `901.5185194675831`, about 900 years."]}
    ], proof:"You can explain why length and randomness beat symbols, you made a practice passphrase, and you used code to count how many guesses each extra word adds."},
    read:[
      {book:"ncsc", where:"“Three random words”"},
@@ -427,20 +427,20 @@ ICA.addUnit({
         "**Android:** open **Chrome**, tap **⋮** (the three dots), then **Settings**, and find **Google Password Manager** (on some versions it is under **Autofill and passwords**, or called **Password Manager**). You can also open **Settings** on the phone and search for “passwords”. Some phone makers add their own manager too, such as Samsung Pass.",
         "**iPhone with iOS 18 or later:** open the **Passwords** app. On older versions: **Settings → Passwords**."
       ]},
-      "Your phone asks for your fingerprint, face or screen PIN. Expected: you see a list of websites and apps with saved passwords. Write down how many there are. If the list is empty, that is fine: it fills as you sign in.",
+      "Your phone asks for your fingerprint, face or screen PIN. **What to expect:** you see a list of websites and apps with saved passwords. Write down how many there are. If the list is empty, that is fine: it fills as you sign in.",
       {h:"Your turn 2"},
       "Now find its security check:",
       {list:[
         "**Google Password Manager:** tap **Checkup** (or **Password Checkup**).",
         "**Apple Passwords:** tap **Security**."
       ]},
-      "Write the numbers it shows for **reused**, **weak** and **compromised** (leaked) passwords. Expected: most people see at least a few reused passwords. Don’t try to fix them all today. Circle the ones that match your top accounts from Lesson 1."
+      "Write the numbers it shows for **reused**, **weak** and **compromised** (leaked) passwords. **What to expect:** most people see at least a few reused passwords. Don’t try to fix them all today. Circle the ones that match your top accounts from Lesson 1."
     ]},
     {h:"Has my email been in a breach?", body:[
       "[Have I Been Pwned](https://haveibeenpwned.com/) is a free service that collects data from public breaches. You type your email address and it lists the known breaches that included it. (“Pwned” is internet slang for “taken over”.) The NCSC mentions it as one option, and many password managers offer a similar check.",
       {h:"Your turn 3"},
       "Type **haveibeenpwned.com** into your browser yourself. Enter your main email address (**never a password**) and read the results.",
-      "Expected: many people see one or more breaches, often of sites they forgot they joined. Each one shows the company’s name, the date and what leaked (for example email addresses and passwords). If no breach is found, the page says so.",
+      "**What to expect:** many people see one or more breaches, often of sites they forgot they joined. Each one shows the company’s name, the date and what leaked (for example email addresses and passwords). If no breach is found, the page says so.",
       "If your address shows up, don’t panic: it is very common. It means some details you gave that site are out there. Then:",
       {ol:[
         "Change the password for that service if you still use it.",
@@ -492,7 +492,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Two-step verification ===================== */
   {id:"t1u3-l3", title:"Two-step verification", minutes:75,
-   hook:{q:"Cash machines use a security idea that many online accounts now copy. What is it?", options:["Needing two different things: your card and your PIN","Changing your PIN every month","Printing a receipt for every action","Only working during the day"], answer:0, reveal:"**Two different kinds of proof**: something you have (the card) and something you know (the PIN). A thief with only one of them gets nothing. Online this is called two-step verification. This lesson shows which second steps are strongest, the two tricks attackers use against them, and how to keep a way back in if you lose your phone."},
+   hook:{q:"ATMs (cash machines) use a security idea that many online accounts now copy. What is it?", options:["Needing two different things: your card and your PIN","Changing your PIN every month","Printing a receipt for every action","Only working during the day"], answer:0, reveal:"**Two different kinds of proof**: something you have (the card) and something you know (the PIN). A thief with only one of them gets nothing. Online this is called two-step verification. This lesson shows which second steps are strongest, the two tricks attackers use against them, and how to keep a way back in if you lose your phone."},
    goals:[
      "Explain what two-step verification adds and why it stops most password attacks",
      "Rank text codes, app codes, phone prompts and security keys by strength",
@@ -531,7 +531,7 @@ ICA.addUnit({
       {ex:"10000", label:"Output", mono:true},
       "So a 4-digit code has 10,000 possibilities: 10 × 10 × 10 × 10, from 0000 to 9999. Codes also expire quickly, and services allow only a few wrong tries. That is why attackers try to trick you into sharing a code instead of guessing it.",
       {h:"Your turn 1"},
-      "Open the Python Lab and choose **Scratchpad** (or tap any **Try in Python Lab** button and press **Clear**). Type `print(10 ** 4)`. Run it and check you see `10000`. Then change the 4 to 3 and run again. Expected: `1000`. Each extra digit multiplies the possibilities by 10."
+      "Open the Python Lab and choose **Scratchpad** (or tap any **Try in Python Lab** button and press **Clear**). Type `print(10 ** 4)`. Run it and check you see `10000`. Then change the 4 to 3 and run again. **What to expect:** `1000`. Each extra digit multiplies the possibilities by 10."
     ]},
     {h:"The attacks on second steps, and how to beat them", body:[
       "Because two-step verification works, attackers try to get around it. Two tricks are common, and both depend on you.",
@@ -548,7 +548,7 @@ ICA.addUnit({
         "**Microsoft:** **account.microsoft.com → Security → Manage how I sign in**. Look under **Additional security**.",
         "**Apple Account:** **Settings → [your name] → Sign-In & Security**. Two-factor authentication is on by default for most accounts."
       ]},
-      "Write down whether it is on and which methods are listed. Expected: you see “2-Step Verification” or “Two-step verification” with **On** or **Off**, and a list such as a phone number, an authenticator app or a passkey. If it is off, the Apply task turns it on."
+      "Write down whether it is on and which methods are listed. **What to expect:** you see “2-Step Verification” or “Two-step verification” with **On** or **Off**, and a list such as a phone number, an authenticator app or a passkey. If it is off, the Apply task turns it on."
     ]},
     {h:"Keep a way back in", body:[
       "Strong sign-in creates a new risk: locking **yourself** out. Phones get lost, broken or stolen. Plan for that before it happens.",
@@ -561,7 +561,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 3"},
       "On the same security page, find your recovery options. Look for **Backup codes**, **Recovery code**, **Recovery phone**, **Recovery email**, **Account Recovery** or **Recovery Contacts**. Write down where you will keep your codes or who your recovery contact will be. Don’t create codes yet if you aren’t ready to store them: the Apply task does that.",
-      "Expected: you find at least a recovery phone or email. Check that each one is yours and still in use."
+      "**What to expect:** you find at least a recovery phone or email. Check that each one is yours and still in use."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -598,12 +598,12 @@ ICA.addUnit({
       {t:"Call back on the number the caller gives him.", why:"That number may lead straight back to the scammer. Use a number from the card, a statement or the official app."}
     ]},
     {id:"t1u3-l3-x6", after:4, type:"sort", q:"Amara just turned on two-step verification and got 10 recovery codes. Where is it sensible to keep them?", buckets:["Sensible","Not sensible"], items:[
-      {t:"Printed and kept with important papers at home", b:0, why:"Reachable even if her phone is lost, and not online for anyone to steal."},
-      {t:"In her password manager (they’re for her email, not for the manager itself)", b:0, why:"Fine, as long as she can open the manager without the account the codes protect."},
+      {t:"Printed and kept with important papers at home", b:0, why:"They are reachable even if her phone is lost, and not online for anyone to steal."},
+      {t:"In her password manager (they’re for her email, not for the manager itself)", b:0, why:"That is fine, as long as she can open the manager without the account the codes protect."},
       {t:"Only in a note on the phone she uses for the second step", b:1, why:"If she loses that phone, she loses the codes at the same moment she needs them."},
       {t:"In a draft email inside the same email account", b:1, why:"She’d need to get into the account to read the codes that are meant to get her into the account."},
       {t:"On a sticky note on her laptop", b:1, why:"Anyone near the laptop can see them, and they are lost with the laptop."},
-      {t:"In a sealed envelope with a trusted family member", b:0, why:"A safe, offline backup she can ask for if she is locked out."}
+      {t:"In a sealed envelope with a trusted family member", b:0, why:"It is a safe, offline backup she can ask for if she is locked out."}
     ]}
    ],
    apply:{intro:"Turn on stronger sign-in for your most important account, and make sure you can still get in if you lose your phone.", tasks:[
@@ -665,12 +665,12 @@ ICA.addUnit({
       "Not every site offers passkeys yet. Where they don’t, use a separate password and two-step verification.",
       {h:"Your turn 2"},
       "See whether your main account offers passkeys. **Google:** **myaccount.google.com → Security & sign-in → How you sign in to Google → Passkeys and security keys** (wording varies). **Microsoft:** **account.microsoft.com → Security → Manage how I sign in**. **Apple Account:** Apple uses your device sign-in already; look in the **Passwords** app for passkeys saved for other sites.",
-      "Expected: a page with a **Create a passkey** or **Add a passkey** button, or a list of passkeys you already have, each with a device name and date."
+      "**What to expect:** a page with a **Create a passkey** or **Add a passkey** button, or a list of passkeys you already have, each with a device name and date."
     ]},
     {h:"Make and test your first passkey", body:[
       {h:"Your turn 3"},
       "On the page from Your turn 2, tap **Create a passkey**. Your phone asks for your face, fingerprint or screen PIN. (If your only account is an Apple Account, use a Google, Microsoft or shopping account for this task.) To test it, open a private tab (**Incognito** in Chrome, **Private** in Safari), go to the same site, and sign in, choosing the passkey option. Some sites, Google among them, ask for your email first and then show a password box. If that happens on a site you typed in yourself, tap **Try another way** and choose your passkey. That is normal here; the warning sign in this lesson is a password box on a page you reached from a link or message. Don’t sign the account out of your phone itself.",
-      "Expected: when you create it, the passkey appears in the list with your phone’s name. When you sign in again, you are asked only to unlock your phone, not to type a password. If your phone offers to save the passkey in a different manager, either choice works; pick the one you use for passwords.",
+      "**What to expect:** when you create it, the passkey appears in the list with your phone’s name. When you sign in again, you are asked only to unlock your phone, not to type a password. If your phone offers to save the passkey in a different manager, either choice works; pick the one you use for passwords.",
       {h:"Common misconceptions"},
       {list:[
         "**“Passkeys send my fingerprint to the company.”** They don’t. Your face or fingerprint only unlocks your own device.",
@@ -769,14 +769,14 @@ ICA.addUnit({
       "Tap **Try in Python Lab** above the code and run it. Then try typing the two lines yourself: press **Clear** first. Watch the quotes: use the Lab’s own `\"` key, and put the dot straight after the closing quote. You should see:",
       {ex:"['https:', '', 'northwindbank.com.account-check.net', 'login']\n['northwindbank', 'com', 'account-check', 'net']", label:"Expected output", mono:true},
       "The first line cut at every `/`. The third piece is the host name. (The empty piece `''` is the gap between the two slashes.) The second line cut the host name at every dot. Now read it from the right: `net`, then `account-check`. The real domain is **account-check.net**, not the bank.",
-      "Change the text in both lines to `https://help.northwindbank.com/cards` and `help.northwindbank.com`, then run again. Expected: the last list is `['help', 'northwindbank', 'com']`. From the right: `com`, then `northwindbank`. This one is the bank."
+      "Change the text in both lines to `https://help.northwindbank.com/cards` and `help.northwindbank.com`, then run again. **What to expect:** the last list is `['help', 'northwindbank', 'com']`. From the right: `com`, then `northwindbank`. This one is the bank."
     ]},
     {h:"Tricks with addresses", body:[
       {list:[
         "**[[lookalike-domain|Look-alike]] characters.** `rn` looks like `m`, `vv` like `w`, `0` like `o`, `1` or `I` like `l`. Some letters from other alphabets look the same as English ones; browsers sometimes show such addresses in a coded form starting with `xn--`.",
         "**Extra words.** `northwindbank-login.com`, `northwindbank-support.com` and `northwindbank.help` are all different domains, and may belong to anyone.",
         "**Link text vs real link.** The words you tap can show one address while the link goes somewhere else.",
-        "**[[url-shortener|Short links]].** Services such as link shorteners turn a long address into a short one. Real organizations use them too, so they aren’t proof of a scam, but you can’t see where they go. Go to the organization’s site or app yourself instead.",
+        "**[[url-shortener|Short links]].** Link-shortening services turn a long address into a short one. Real organizations use them too, so they aren’t proof of a scam, but you can’t see where they go. Go to the organization’s site or app yourself instead.",
         "**The padlock.** A padlock or `https://` means the connection is scrambled ([[https|HTTPS]]). It does **not** mean the site is honest. Scam sites use HTTPS too."
       ]},
       {tip:"The safest habit doesn’t involve reading links at all: don’t use links in unexpected messages to sign in or pay. Open the app, use a bookmark, or type the address you already know."},
@@ -786,7 +786,7 @@ ICA.addUnit({
         "**Android (Gmail or Chrome):** touch and hold the link. A menu opens with the full address at the top. Tap outside it to cancel.",
         "**iPhone (Mail, Messages or Safari):** touch and hold the link. If a picture of the page appears, tap **Hide preview** (or the small arrow) at its top to show the address. Seeing the preview doesn’t sign you in or send anything; you only go to the page if you tap the preview. Tap outside to cancel."
       ]},
-      "Find the host name and read it from the right. Expected: the real domain matches the company that sent the email, or a mailing service it uses (newsletters often send links through a tracking address). If you can’t tell, that is the right moment to go to the company’s site yourself."
+      "Find the host name and read it from the right. **What to expect:** the real domain matches the company that sent the email, or a mailing service it uses (newsletters often send links through a tracking address). If you can’t tell, that is the right moment to go to the company’s site yourself."
     ]}
    ],
    try:[
@@ -858,7 +858,7 @@ ICA.addUnit({
       ]},
       {key:"The feeling of “I must act right now” is itself the warning sign. Real organizations can wait while you check."},
       {h:"Your turn 1"},
-      "Open your **Spam** or **Junk** folder again (Lesson 2). Pick two messages, open them without tapping anything inside, and write which of the five tricks each one uses. Expected: urgency and authority appear in almost every one."
+      "Open your **Spam** or **Junk** folder again (Lesson 2). Pick two messages, open them without tapping anything inside, and write which of the five tricks each one uses. **What to expect:** urgency and authority appear in almost every one."
     ]},
     {h:"Emails: names, addresses and attachments", body:[
       "Every email has a **display name** and an **address**. The display name is just text the sender typed. The address after the `@` shows the domain the email came from. It is much harder to fake convincingly, though it can use a look-alike domain (Lesson 7).",
@@ -866,19 +866,19 @@ ICA.addUnit({
       {list:[
         "The display name says the bank, but the address’s domain is `northwind-bank-support.com`, not `northwindbank.com`.",
         "“Dear Customer” is general. (A greeting with your name isn’t proof of safety, though: names leak in breaches.)",
-        "Urgency and a threat: 24 hours, suspension.",
-        "A button that hides where it goes.",
-        "An attachment ending in `.html`, which opens a web page from your device, often a fake sign-in form."
+        "It uses urgency and a threat: 24 hours, then suspension.",
+        "A button hides where it goes.",
+        "The attachment ends in `.html`, which opens a web page from your device, often a fake sign-in form."
       ]},
       {warn:"Be careful with attachments you didn’t expect: files that open web pages (`.html`, `.htm`), programs (`.exe`, `.msi`, `.apk`, `.dmg`), packed files that hide what is inside (`.zip`, `.iso`), and documents that ask you to “enable editing” or “enable content”. If it is unexpected, check with the sender another way before you open it."},
       "Scams at work often skip links and attachments. A message that seems to come from a manager or supplier asks for an urgent payment, gift cards, or a change of bank details. The defense is a rule: check any payment or bank-detail change by calling a number you already have, never one in the message.",
       {h:"Your turn 2"},
-      "See a sender’s real address on your phone. Open any email. **Gmail app:** tap the sender’s name or picture. **iPhone Mail:** tap the sender’s name at the top. Expected: the full address appears, such as `news@shop.example.com`. Read its domain from the right."
+      "See a sender’s real address on your phone. Open any email. **Gmail app:** tap the sender’s name or picture. **iPhone Mail:** tap the sender’s name at the top. **What to expect:** the full address appears, such as `news@shop.example.com`. Read its domain from the right."
     ]},
     {h:"Texts, calls, QR codes and cloned voices", body:[
       {list:[
-        "**Texts.** Messages about parcels, unpaid tolls or fines, tax refunds or bank alerts, with a link. The same rules apply as for email; the address is just harder to check on a small screen.",
-        "**Calls.** A caller claims to be your bank, the police, a tech company or the tax office. The number shown on your screen (**caller ID**) can be faked, so a familiar number proves nothing. Common asks: read out a code, move money to a “safe account”, or install an app that lets them control your device. Real organizations don’t do any of these.",
+        "**Texts.** Scam texts are often about parcels, unpaid tolls or fines, tax refunds or bank alerts, and they include a link. The same rules apply as for email; the address is just harder to check on a small screen.",
+        "**Calls.** A caller claims to be your bank, the police, a tech company or the tax office. The number shown on your screen (**caller ID**) can be faked, so a familiar number proves nothing. Common requests are to read out a code, move money to a “safe account”, or install an app that lets them control your device. Real organizations don’t do any of these.",
         "**QR codes.** A QR code is a link you can’t read. Fake stickers on parking meters, posters or restaurant tables can lead to fake payment pages. After scanning, your phone usually shows the address before opening it: check the domain.",
         "**Cloned voices and [[deepfake|deepfakes]].** A short clip of someone’s voice, for example from a video they posted, can be enough for AI tools to copy it. A call that sounds exactly like a relative in trouble may not be them. The US Federal Trade Commission (FTC) advises: don’t trust the voice. Hang up and call the person on a number you know is theirs.",
         "**“New number” messages.** A chat message from an unknown number says “Hi Mom, it’s me. I dropped my phone, this is my new number.” Soon it asks for money for an urgent bill, and says the person can’t talk on the phone. Check by calling your child or relative on their **old, known** number.",
@@ -911,7 +911,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 3"},
       "Find your report button and your country’s reporting service. In the **Gmail app** on a phone, open a message, tap **⋮** (at the top right) and find **Report spam**; that is the option to use on a phone. **Report phishing** is in Gmail on a computer: open the message, select **⋮** beside **Reply**, and choose **Report phishing**. If a message pretends to be your bank, you can also forward it to the bank’s official reporting address, which you find on the bank’s own website. In **iPhone Mail**, tap the reply arrow or the folder icon and choose **Move to Junk**. Then search your government’s website for its scam-reporting service and save its address as a bookmark or contact.",
-      "Expected: you know which button to press, and you have one saved address or number for reporting."
+      "**What to expect:** you know which button to press, and you have one saved address or number for reporting."
     ]}
    ],
    try:[
@@ -919,8 +919,8 @@ ICA.addUnit({
       "From: ", {t:"Northwind Bank", flag:false, why:"A display name matching the bank isn’t a warning sign by itself. It just isn’t proof, because anyone can type any display name. Check the address."},
       " <alerts@", {t:"northwind-bank-support.com", flag:true, why:"The sender’s domain isn’t `northwindbank.com`. A look-alike domain is a classic phishing sign."},
       ">\nTo: ", {t:"fatima.k@example.com", flag:false, why:"It is her real address, which is normal. Scammers often have real addresses from breaches, so it proves nothing either way."},
-      "\nSubject: ", {t:"Final notice: account suspension", flag:true, why:"Threat plus urgency in the subject line, made to make her act before thinking."},
-      "\n\n", {t:"Dear valued customer,", flag:true, why:"A general greeting. Her bank normally knows her name. (A greeting with her name wouldn’t prove it is real, though.)"},
+      "\nSubject: ", {t:"Final notice: account suspension", flag:true, why:"The subject line uses a threat and urgency, to make her act before thinking."},
+      "\n\n", {t:"Dear valued customer,", flag:true, why:"It is a general greeting. Her bank normally knows her name. (A greeting with her name wouldn’t prove it is real, though.)"},
       "\nWe noticed a sign-in from a new device. ", {t:"If this was you, no action is needed.", flag:false, why:"Real security alerts often say this. On its own it isn’t suspicious."},
       " Otherwise ", {t:"confirm your card number and PIN within 12 hours", flag:true, why:"No bank asks for your PIN, and the deadline is pressure. This is the real goal of the email."},
       " using the attached form: ", {t:"Secure_Form.html", flag:true, why:"An `.html` attachment opens a web page from her device, often a fake sign-in or card form."}
@@ -936,7 +936,7 @@ ICA.addUnit({
       {t:"Hi Dad, it’s me!", flag:true, why:"From an unknown number, a greeting that never says who is writing is the usual opening of this scam. Notice that “me” is never named."},
       " ", {t:"I dropped my phone, this is my new number.", flag:true, why:"A “new number” story explains why the message isn’t from the usual contact. It is the opening of a very common family scam."},
       " ", {t:"Can you pay a bill for me today? I’ll pay you back tomorrow.", flag:true, why:"An urgent request for money is the goal."},
-      " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"An excuse to stop you checking by voice, which would show the scam."},
+      " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"It is an excuse to stop you checking by voice, which would show the scam."},
       " ", {t:"Love you x", flag:false, why:"Affection is normal and also used by scammers, so on its own it proves nothing."}
     ], why:"The check: call the child on their **old, known** number, or ask a question only they could answer."},
     {id:"t1u3-l4-x7", after:2, type:"mcq", q:"Ana’s phone rings. It sounds exactly like her nephew: he has been in an accident, is scared, and needs money sent now by gift card. What should she do?", options:[
@@ -994,10 +994,10 @@ ICA.addUnit({
         "**Android:** **Settings → About phone → Android version**, then look for **Android security update** (on Samsung: **Settings → About phone → Software information**; names vary).",
         "**iPhone:** **Settings → General → About**, and look at **iOS Version**. Then **Settings → General → Software Update** shows whether a newer version is waiting."
       ]},
-      "Expected: Android shows a date such as “November 1, 2026”; iPhone shows a version number. If the Android date is more than about three months old and no update is waiting, your phone may be near or past end of support. Search for your phone’s model name with “security updates” on the maker’s website.",
+      "**What to expect:** Android shows a date such as “November 1, 2026”; iPhone shows a version number. If the Android date is more than about three months old and no update is waiting, your phone may be near or past end of support. Search for your phone’s model name with “security updates” on the maker’s website.",
       {tip:"**Still on Windows 10?** Microsoft ended normal support for Windows 10 on October 14, 2025. Home users can still get security fixes through Microsoft’s Extended Security Updates (ESU) program, but only if they **enroll**. At the time of writing (late 2026), Microsoft says the home ESU program runs until **October 12, 2027**, and one way to enroll is free (back up your PC settings to your Microsoft account). Open **Settings → Update & Security → Windows Update** on that computer. If it shows **Enroll now**, enroll. If it says the PC no longer gets security updates, treat it as **unprotected**: do your banking and email on a phone or computer that still gets updates. Either way, ESU is only a short extension, so plan to move to a newer computer or system."},
       {h:"Your turn 2 · needs a computer"},
-      "On a Windows laptop, open **Settings → System → About** and write the **Edition** (such as Windows 10 Home) and **Version** (such as 22H2). If it says Windows 10, open **Settings → Update & Security → Windows Update** and read the message at the top. Expected: for a home computer, a message that Windows 10 has reached end of support, plus either an **Enroll now** option, a note that the PC is enrolled in Extended Security Updates, or a note that it no longer gets security updates. Write down what it says. Unless it clearly says your PC still gets security updates, treat this laptop as unprotected: move banking and email to a device that still gets updates."
+      "On a Windows laptop, open **Settings → System → About** and write the **Edition** (such as Windows 10 Home) and **Version** (such as 22H2). If it says Windows 10, open **Settings → Update & Security → Windows Update** and read the message at the top. **What to expect:** for a home computer, a message that Windows 10 has reached end of support, plus either an **Enroll now** option, a note that the PC is enrolled in Extended Security Updates, or a note that it no longer gets security updates. Write down what it says. Unless it clearly says your PC still gets security updates, treat this laptop as unprotected: move banking and email to a device that still gets updates."
     ]},
     {h:"Built-in protection, and where apps come from", body:[
       "Every major system now includes malware protection, switched on. You don’t need to buy anything for a good starting point:",
@@ -1033,7 +1033,7 @@ ICA.addUnit({
         "**Android:** **Settings → Security & privacy → Privacy → Permission manager → Location** (names vary by phone maker; you can also search Settings for “permission”).",
         "**iPhone:** **Settings → Privacy & Security → Location Services**."
       ]},
-      "Find one app set to **Allow all the time** (Android) or **Always** (iPhone) that doesn’t need it. Change it to **Allow only while using the app** or **While Using the App**. Expected: the list shows each app with its setting. Most people find at least one app with more access than it needs."
+      "Find one app set to **Allow all the time** (Android) or **Always** (iPhone) that doesn’t need it. Change it to **Allow only while using the app** or **While Using the App**. **What to expect:** the list shows each app with its setting. Most people find at least one app with more access than it needs."
     ]}
    ],
    try:[
@@ -1050,7 +1050,7 @@ ICA.addUnit({
       {t:"Close the tab or browser and don’t call the number.", ok:true, why:"This is scareware, a tech-support scam. Real protection warns through its own app or system notifications, not a web page with a phone number. He can run a scan with his built-in security app if he is worried."},
       {t:"Call the number, since it might be real Microsoft or Apple support.", why:"Real companies don’t put phone numbers in pop-up warnings. The caller would likely ask for payment or for control of his device."},
       {t:"Download the cleaning tool the page offers.", why:"The “tool” is often the malware itself."},
-      {t:"Turn the computer off and never use that browser again.", why:"Too much. Closing the browser removes the page. The browser isn’t infected by a page like this."}
+      {t:"Turn the computer off and never use that browser again.", why:"That goes too far. Closing the browser removes the page. The browser isn’t infected by a page like this."}
     ]},
     {id:"t1u3-l5-x3", after:2, type:"match", q:"Match each device to where you check its built-in protection.", pairs:[
       ["A Windows 10 laptop","The Windows Security app, from the Start menu","Windows Security includes Microsoft Defender Antivirus on both Windows 10 and 11."],
@@ -1067,7 +1067,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Check your phone and computer. You can do the phone today and the computer tomorrow.", tasks:[
      {t:"Check that updates are automatic", how:{
-       win:["**Windows 10:** **Start → Settings → Update & Security → Windows Update**. **Windows 11:** **Start → Settings → Windows Update**.","Select **Check for updates** and install anything waiting. Restart if asked.","On Windows 10: a home computer gets security fixes only if it is enrolled in Extended Security Updates (at the time of writing, Microsoft says the program runs until October 12, 2027). If you see **Enroll now**, enroll. Read the Windows 10 note in this lesson."],
+       win:["**Windows 10:** **Start → Settings → Update & Security → Windows Update**. **Windows 11:** **Start → Settings → Windows Update**.","Select **Check for updates** and install anything waiting. Restart if asked.","On Windows 10, a home computer gets security fixes only if it is enrolled in Extended Security Updates (at the time of writing, Microsoft says the program runs until October 12, 2027). If you see **Enroll now**, enroll. Read the Windows 10 note in this lesson."],
        mac:["Open **Apple menu → System Settings → General → Software Update**. Install any update shown.","Select the info button next to **Automatic Updates**, and make sure security responses and system files install automatically.","On recent macOS versions, also open **System Settings → Privacy & Security → Background Security Improvements** and turn on **Automatically Install**."],
        chromeos:["Open **Settings → About ChromeOS → Check for updates**. Restart when the update arrow appears.","This page also shows if your Chromebook has stopped getting updates."],
        phone:["iPhone: **Settings → General → Software Update**. Turn on **Automatic Updates**.","Android: usually **Settings → System → Software update** (Samsung: **Settings → Software update**; names vary).","Apps: in the App Store or Google Play, turn on automatic app updates."]
@@ -1133,7 +1133,7 @@ ICA.addUnit({
         "**iPhone:** **Settings → Face ID & Passcode** (or **Touch ID & Passcode**). Near the bottom it says **Data protection is enabled**. Then **Settings → Display & Brightness → Auto-Lock**.",
         "**Android:** **Settings → Security** (or **Security & privacy**) **→ Screen lock**. Then **Settings → Display → Screen timeout**."
       ]},
-      "Expected: a PIN or password is set, and auto-lock is 1 minute or less. If your PIN has 4 digits, change it to 6 or more now. If auto-lock is longer than a minute, shorten it."
+      "**What to expect:** a PIN or password is set, and auto-lock is 1 minute or less. If your PIN has 4 digits, change it to 6 or more now. If auto-lock is longer than a minute, shorten it."
     ]},
     {h:"A plan for a lost or stolen phone", body:[
       "Your phone holds your second step, your password manager and your chat apps. If it goes missing, act in this order:",
@@ -1151,7 +1151,7 @@ ICA.addUnit({
         "**iPhone:** **Settings → [your name] → Find My → Find My iPhone**.",
         "**Android:** **Settings → Security → Find Hub** (on some phones **Security & privacy**, or **Settings → Google → All services → Find Hub**) and check that **Allow device to be located** is on (on Samsung, also **Settings → Security and privacy → Lost device protection**; names vary, so you can also search Settings for “Find”)."
       ]},
-      "Expected: the setting is **On**. Then write the two web addresses from the plan on the paper with your recovery codes, because you can’t look them up on a phone you have lost."
+      "**What to expect:** the setting is **On**. Then write the two web addresses from the plan on the paper with your recovery codes, because you can’t look them up on a phone you have lost."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1171,22 +1171,22 @@ ICA.addUnit({
     ]},
     {id:"t1u3-l10-x2", after:1, type:"sort", q:"Ifeoma turns on FileVault on her Mac and gets a recovery key. Where is it sensible to keep it?", buckets:["Sensible","Not sensible"], items:[
       {t:"Printed and kept with her important papers at home", b:0, why:"She can reach it if the Mac won’t open, and it isn’t stored online."},
-      {t:"In her password manager, which she can open on her phone", b:0, why:"Fine: it is away from the Mac and protected by her primary passphrase."},
+      {t:"In her password manager, which she can open on her phone", b:0, why:"That is fine: it is away from the Mac and protected by her primary passphrase."},
       {t:"Only in a text file on the Mac’s desktop", b:1, why:"If the Mac is locked, the file is locked inside it. The key must be kept away from the device it opens."},
       {t:"On a sticky note inside the laptop bag", b:1, why:"A thief who takes the bag gets the laptop and the key together."}
     ]},
     {id:"t1u3-l10-x3", after:2, type:"order", q:"Lin’s phone is stolen on the bus. Put her first steps in order.", items:[
       {t:"Lock or erase the phone from another device using Find My or Find Hub", why:"First stop anyone using the phone itself."},
-      {t:"Call her phone company to block the SIM", why:"Next stop text codes going to the thief’s hands."},
+      {t:"Call her phone company to block the SIM", why:"Next, stop text codes from reaching the thief."},
       {t:"Change her main email password from another device", why:"Email resets other accounts, so it comes before the rest."},
-      {t:"Sign the phone out of her other accounts and tell her bank", why:"Finally remove the phone’s access everywhere else."}
+      {t:"Sign the phone out of her other accounts and tell her bank", why:"Finally, remove the phone’s access everywhere else."}
     ]}
    ],
-   apply:{intro:"Lock and encrypt your devices. About 20 minutes.", tasks:[
+   apply:{intro:"Lock and encrypt your devices.", tasks:[
      {t:"Lock your computer too", how:{
        win:["**Windows 10:** **Settings → Accounts → Sign-in options**. **Windows 11:** the same path. Set up a PIN or Windows Hello.","Set the screen to turn off and lock after a few minutes: **Settings → System → Power & sleep** (Windows 10) or **Power & battery** (Windows 11)."],
-       mac:["**System Settings → Lock Screen**: require a password soon after sleep or the screen saver starts."],
-       chromeos:["**Settings → Privacy and security → Lock screen and sign-in**: require a password or PIN when waking from sleep."],
+       mac:["In **System Settings → Lock Screen**, require a password soon after sleep or after the screen saver starts."],
+       chromeos:["In **Settings → Privacy and security → Lock screen and sign-in**, require a password or PIN when waking from sleep."],
        phone:["You did this in Your turn 2. If you have a tablet, do the same there."]
      }},
      {t:"Check computer encryption (needs a computer)", how:{
@@ -1217,18 +1217,18 @@ ICA.addUnit({
       "On public Wi-Fi, the network owner, or anyone spying on it, can generally see **which sites** you connect to and when. They can’t see the pages you read, what you type or your passwords. The US Federal Trade Commission’s consumer advice says public Wi-Fi is usually safe to use for this reason.",
       {fig:'<svg viewBox="0 0 340 398"><defs><marker id="t1u3-l5-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="18.9" y="8" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="33" text-anchor="middle">Your device</text><path class="d-ink" d="M103.9,49 L103.9,71" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-gold" x="18.9" y="74" width="170" height="52" rx="10" stroke-width="2"/><text x="103.9" y="96" text-anchor="middle">Café Wi-Fi</text><text class="s" x="103.9" y="115" text-anchor="middle">sees: site name, time</text><path class="d-ink" d="M103.9,127 L103.9,147" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-panel" x="18.9" y="150" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="175" text-anchor="middle">Internet</text><path class="d-ink" d="M103.9,191 L103.9,213" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-sage" x="18.9" y="216" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="241" text-anchor="middle">Website</text><path class="d-rose" d="M194.6,28 H209.7 M209.7,28 V236 M194.6,236 H209.7" stroke-width="3"/><text x="219.1" y="100">HTTPS: pages,</text><text x="219.1" y="118">typing and</text><text x="219.1" y="136">passwords are</text><text x="219.1" y="154">encrypted</text><text x="219.1" y="172">end to end</text><text x="13.2" y="286">With a VPN:</text><rect class="d-soft" x="13.2" y="298" width="188.9" height="46" rx="23" stroke-width="2"/><text class="s" x="107.7" y="317" text-anchor="middle">encrypted tunnel:</text><text class="s" x="107.7" y="334" text-anchor="middle">Wi-Fi sees only “VPN”</text><rect class="d-panel" x="213.4" y="300" width="113.3" height="42" rx="8" stroke-width="2"/><text class="s" x="270.1" y="325" text-anchor="middle">VPN company</text><text class="s" x="170" y="368" text-anchor="middle">The VPN company can now see which sites</text><text class="s" x="170" y="386" text-anchor="middle">you visit instead of the Wi-Fi owner.</text></svg>', alt:"Your device connects through café Wi-Fi and the internet to a website. HTTPS encrypts the content all the way from device to website. The Wi-Fi can see only the site name and time. With a VPN, an encrypted tunnel runs from the device to the VPN company. The Wi-Fi then sees only the VPN, but the VPN company can see which sites you visit.", cap:"HTTPS protects what you send. A VPN also hides where you are going from the local network, and moves that view to the VPN company."},
       {h:"Your turn 1"},
-      "Open any website you use, such as your bank or a news site. Tap the icon at the left of the address bar (a padlock, or a small settings icon in newer Chrome). Expected: a message such as **Connection is secure**. On a page without HTTPS, browsers say **Not secure** instead. Don’t type anything private on such a page."
+      "Open any website you use, such as your bank or a news site. Tap the icon at the left of the address bar (a padlock, or a small settings icon in newer Chrome). **What to expect:** a message such as **Connection is secure**. On a page without HTTPS, browsers say **Not secure** instead. Don’t type anything private on such a page."
     ]},
     {h:"The risks that remain", body:[
       {list:[
         "**Fake hotspots.** Anyone can name a network “Airport Free WiFi”. A [[fake-hotspot|fake hotspot]] can show a sign-in page asking for personal or card details. Ask staff for the real network name. Be suspicious of a Wi-Fi sign-in page that wants more than an email address or a room number.",
-        "**Sites and apps without HTTPS.** Rare now, but anything sent without encryption can be read on the network. Browsers mark these pages as “Not secure”.",
+        "**Sites and apps without HTTPS.** These are rare now, but anything sent without encryption can be read on the network. Browsers mark these pages as “Not secure”.",
         "**Sharing on laptops.** Make sure file sharing isn’t open to everyone. On Windows, set any network outside your home to **Public network**, which turns off sharing (Your turn 3 shows how).",
         "**Phishing still works anywhere.** HTTPS protects the connection, not your judgment. A scam site has a padlock too (Lesson 7)."
       ]},
       "A simple alternative on public Wi-Fi is your phone’s own mobile data, or its **hotspot** (sharing your phone’s connection with your laptop).",
       {h:"Your turn 2"},
-      "Look at the Wi-Fi networks your phone remembers. **iPhone:** **Settings → Wi-Fi**, then tap **Edit** (top right). **Android:** **Settings → Network & internet → Internet** (or **Connections → Wi-Fi**), then **Saved networks**. Remove (**Forget**) any public network you won’t use again. Expected: a list of networks, often with old cafés, hotels or airports. Fewer saved public networks means fewer automatic joins to a network with the same name."
+      "Look at the Wi-Fi networks your phone remembers. **iPhone:** **Settings → Wi-Fi**, then tap **Edit** (top right). **Android:** **Settings → Network & internet → Internet** (or **Connections → Wi-Fi**), then **Saved networks**. Remove (**Forget**) any public network you won’t use again. **What to expect:** a list of networks, often with old cafés, hotels or airports. Fewer saved public networks means fewer automatic joins to a network with the same name."
     ]},
     {h:"What a VPN does and doesn’t do", body:[
       "A [[vpn|VPN (virtual private network)]] creates an encrypted tunnel from your device to the VPN company’s servers. Your traffic then goes out to the internet from there.",
@@ -1241,7 +1241,7 @@ ICA.addUnit({
       ]},
       "So a VPN is a tool for particular needs, not a must-have shield. If you use one, choose a well-known provider, and be careful with free VPNs when you can’t see how they make money.",
       {h:"Your turn 3 · needs a computer"},
-      "On a Windows laptop, connect to Wi-Fi, then check the network type. **Windows 10:** **Settings → Network & Internet → Wi-Fi**, select the network name, and look under **Network profile**. **Windows 11:** **Settings → Network & internet → Wi-Fi → [network] properties**. Expected: **Public** for any network outside your home. **Private** is only for your home network. Change it if it is wrong."
+      "On a Windows laptop, connect to Wi-Fi, then check the network type. **Windows 10:** **Settings → Network & Internet → Wi-Fi**, select the network name, and look under **Network profile**. **Windows 11:** **Settings → Network & internet → Wi-Fi → [network] properties**. **What to expect:** **Public** for any network outside your home. **Private** is only for your home network. Change it if it is wrong."
     ]}
    ],
    try:[
@@ -1253,7 +1253,7 @@ ICA.addUnit({
     ]},
     {id:"t1u3-l11-x1", after:1, type:"sort", q:"Femi joins a hotel’s Wi-Fi and sees a sign-in page. Which requests are normal, and which are warning signs?", buckets:["Normal for Wi-Fi sign-in","Warning sign"], items:[
       {t:"Your room number and last name", b:0, why:"Hotels often check that you are a guest this way."},
-      {t:"Accept the network’s terms of use", b:0, why:"A common, harmless step on public networks."},
+      {t:"Accept the network’s terms of use", b:0, why:"It is a common, harmless step on public networks."},
       {t:"Your card number “to confirm you are a guest”", b:1, why:"A Wi-Fi page that wants card details may be a fake hotspot. Ask reception for the real network name."},
       {t:"Your email password", b:1, why:"No Wi-Fi network needs your email password. This is phishing."},
       {t:"An access code printed on your key card", b:0, why:"A code the hotel gave you directly is a normal way to join."}
@@ -1310,7 +1310,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 1 · easiest on a computer"},
       "Check your main email for forwarding and filters. On a phone, open your browser, go to the address above, then turn on the desktop view: in **Chrome**, tap **⋮** and check **Desktop site**; in **Safari**, tap the page menu in the address bar (the **ᴀA** icon, or **⋯** on newer versions) and choose **Request Desktop Website**.",
-      "Expected: forwarding says **Disable forwarding** is selected (Gmail) or forwarding is off, and every filter or rule is one you made yourself. Most people have none. If you find forwarding to an address you don’t know, write the address down, then follow the plan in this lesson."
+      "**What to expect:** forwarding says **Disable forwarding** is selected (Gmail) or forwarding is off, and every filter or rule is one you made yourself. Most people have none. If you find forwarding to an address you don’t know, write the address down, then follow the plan in this lesson."
     ]},
     {h:"See who is signed in", body:[
       "Your account’s security page lists every device and browser that is signed in, usually with the place and time it was last used.",
@@ -1320,7 +1320,7 @@ ICA.addUnit({
         "**Microsoft:** **account.microsoft.com → Security**. Open **Sign-in activity** to see recent sign-ins. Microsoft doesn’t list devices to sign out one by one; to sign out everywhere, open **Manage how I sign in** and look for **Sign out everywhere**.",
         "**Apple Account:** **Settings → [your name]**, and scroll down to the list of devices. Tap one to remove it."
       ]},
-      "Expected: a list of your phone, your computer and perhaps a tablet or an old phone. Write down any device you don’t recognize, and any old phone you no longer have. Sign out old devices you no longer use."
+      "**What to expect:** a list of your phone, your computer and perhaps a tablet or an old phone. Write down any device you don’t recognize, and any old phone you no longer have. Sign out old devices you no longer use."
     ]},
     {h:"Your first-hour plan", body:[
       "If you see the signs, work through this list **in order**. It follows the UK NCSC’s guidance on recovering a hacked account. Use the same list if you only typed your password into a fake page: you can still sign in, so step 1 is quick.",
@@ -1349,7 +1349,7 @@ ICA.addUnit({
       {warn:"Beware of “recovery” offers afterwards. Someone who contacts you promising to get your money back for a fee is very often the same scammers trying again."},
       {h:"Your turn 3 · on paper"},
       "Write your own first-hour plan on one sheet of paper: the nine steps in short words, your bank’s phone number from your card, where your recovery codes are, the Find My or Find Hub address from Lesson 10, and your country’s reporting service from Lesson 8. Keep it with your important papers.",
-      "Expected: one page you could follow without your phone. Check it against the list above: is “sign out other devices” after “change the password”?"
+      "**What to expect:** one page you could follow without your phone. Check it against the list above: is “sign out other devices” after “change the password”?"
     ]}
    ],
    try:[
@@ -1420,7 +1420,7 @@ ICA.addUnit({
       {t:"She should copy the password from her vault and paste it in", why:"Copying it by hand gets around the very check that just warned her."},
       {t:"She should turn off the password manager, because it blocks some sites", why:"The manager wasn’t blocking anything. It didn’t recognize the address, which is useful information."}
     ]},
-    {id:"t1u3-cp06", lesson:"t1u3-l9", level:2, q:"Joaquín scans a QR sticker on a car-park pay machine. His phone shows the address `parkpay-citycentre.help` before opening it. He doesn’t recognize it. What should he do?", options:[
+    {id:"t1u3-cp06", lesson:"t1u3-l9", level:2, q:"Joaquín scans a QR sticker on a parking lot pay machine. His phone shows the address `parkpay-citycenter.help` before opening it. He doesn’t recognize it. What should he do?", options:[
       {t:"Open it, because QR codes on official pay machines are always safe", why:"Fake stickers can be placed over real codes. A QR code is just a link you can’t read."},
       {t:"Open it but pay only a small amount to test it", why:"Any card details typed into a fake page are at risk, whatever the amount."},
       {t:"Don’t open it; pay at the machine itself or in the official app", ok:true, why:"An address he doesn’t recognize is a warning sign. Use a route he already trusts instead of the sticker."},
@@ -1445,7 +1445,7 @@ ICA.addUnit({
       {t:"It doesn’t matter, because attackers never guess patterns like this", why:"Cracking programs try common tweaks such as adding or changing a final number. `Kettle2!` is easy to predict."}
     ]},
     {id:"t1u3-cp10", lesson:"t1u3-l11", level:3, q:"In a hotel lobby, Femi joins a network called “Hotel_Guest_Free_Fast”. A page asks for his card number “to confirm you are a guest”. He has a VPN app. What is the best judgment?", options:[
-      {t:"It’s safe if he turns on the VPN before typing his card number", why:"A VPN encrypts traffic but can’t stop a fake page collecting what he types. A VPN doesn’t stop fake pages."},
+      {t:"It’s safe if he turns on the VPN before typing his card number", why:"A VPN encrypts traffic, but it can’t stop a fake page from collecting what he types."},
       {t:"It may be a fake hotspot; he should ask reception for the real network name", ok:true, why:"Anyone can give a network a hotel’s name. A Wi-Fi sign-in page that wants card details is a warning sign, and a VPN doesn’t change that. Mobile data is another safe choice."},
       {t:"Public Wi-Fi is never safe, so he should never use any hotel network again", why:"That advice is out of date. With HTTPS, public Wi-Fi is usually fine. The problem here is a suspicious sign-in page."},
       {t:"It’s fine as long as the sign-in page shows a padlock", why:"Scam pages can have padlocks too. HTTPS protects the connection; it doesn’t prove who runs the page."}
@@ -1483,7 +1483,7 @@ ICA.addUnit({
         ["Data breaches","A company you use is hacked","Unique passwords, two-step verification"],
         ["Credential stuffing","Leaked passwords tried on other sites","Unique passwords, two-step verification"]
       ]},
-      "CISA’s Secure Our World campaign boils the response down to four steps: strong passwords and a password manager, multifactor authentication, recognizing and reporting phishing, and updating software. The UK NCSC’s Top tips add backups and three-random-word passwords. Both lists are short on purpose: these steps close the doors most attacks try.",
+      "CISA’s Secure Our World campaign sums up the response in four steps: strong passwords and a password manager, multifactor authentication, recognizing and reporting phishing, and updating software. The UK NCSC’s Top tips add backups and three-random-word passwords. Both lists are short on purpose: these steps close the doors most attacks try.",
       "A quick way to judge any new warning you hear about: ask **what does the attacker need from me?** Usually it’s one of three things: that you click or open something, that you hand over a secret (password, code, card number), or that you skip an update. Each of the core habits takes one of those away."
      ],
      pro:[
@@ -1503,9 +1503,9 @@ ICA.addUnit({
      starter:[
       "Security professionals describe what they protect with three words, called the **CIA triad** (nothing to do with any intelligence agency).",
       {list:[
-        "**Confidentiality**: only the right people can see the information. Like a sealed letter.",
-        "**Integrity**: the information is correct and hasn’t been changed without permission. Like a signed contract nobody can secretly edit.",
-        "**Availability**: you can get to it when you need it. Like having the key to your own filing cabinet."
+        "**Confidentiality**: only the right people can see the information. It is like a sealed letter.",
+        "**Integrity**: the information is correct and hasn’t been changed without permission. It is like a signed contract nobody can secretly edit.",
+        "**Availability**: you can get to it when you need it. It is like having the key to your own filing cabinet."
       ]},
       "Every attack harms at least one of these. Someone reading your messages breaks confidentiality. Someone changing the bank details on an invoice breaks integrity. [[ransomware|Ransomware]] locking your photos breaks availability.",
       "You can use the three words to think about any worry: “Could someone see this? Could someone change it? Could I lose it?” Each answer points to a different defense."
@@ -1586,7 +1586,7 @@ ICA.addUnit({
         ["Part","Example","Can a scammer choose it freely?"],
         ["Scheme","`https://`","Yes: any site can have HTTPS"],
         ["Subdomain","`login.`, `secure.`, `northwindbank.com.`","Yes, on their own domain"],
-        ["Domain name + ending","`account-check.net`","Only one they’ve registered"],
+        ["Domain name and ending","`account-check.net`","Only one they’ve registered"],
         ["Path","`/northwindbank/login`","Yes"],
         ["Query","`?user=you`","Yes"]
       ]},
@@ -1629,7 +1629,7 @@ ICA.addUnit({
         ["Voice clone","A relative’s voice in distress","Hang up, call them on a known number."],
         ["Tech support","“Your computer is infected, call us”","Close the page. Real warnings don’t include phone numbers."],
         ["Invoice change","A supplier’s “new bank details”","Confirm by phone on a number you already have."],
-        ["Investment or job","Easy profits, tasks for pay, upfront fees","Moving you to a private chat app and asking for crypto or fees is the tell."]
+        ["Investment or job","Easy profits, tasks for pay, upfront fees","Moving you to a private chat app and asking for crypto or fees is the warning sign."]
       ]},
       "Payment methods are a strong signal. Requests for gift cards, cryptocurrency, wire transfers or payment-app transfers to strangers are favored by scammers because the money is hard to trace or recover.",
       {warn:"After a scam, beware of “recovery” services that contact you offering to get your money back for a fee. They’re frequently run by the same criminals."},
@@ -1659,12 +1659,12 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Type","What it does"],
-        ["Virus / worm","Spreads by copying itself; worms spread across networks on their own"],
+        ["Virus or worm","Spreads by copying itself; worms spread across networks on their own"],
         ["Trojan","Pretends to be something useful while doing harm"],
-        ["Spyware / stalkerware","Secretly records activity, location or messages"],
+        ["Spyware or stalkerware","Secretly records activity, location or messages"],
         ["Infostealer","Grabs saved passwords, browser sessions and crypto wallets"],
         ["Ransomware","Locks files and demands payment"],
-        ["Adware / scareware","Floods you with ads or fake virus warnings"]
+        ["Adware or scareware","Floods you with ads or fake virus warnings"]
       ]},
       "Signs of infection can include a suddenly slow device, pop-ups, new browser toolbars or a changed home page, unknown apps, or accounts showing activity you didn’t do. If you suspect malware: disconnect from the internet, run a full scan with your built-in security software, update everything, remove unknown apps, and change important passwords **from a different, clean device**.",
       {warn:"Fake virus warnings on web pages with phone numbers are scams. Real protection alerts appear in its own app or as system notifications."},
@@ -1871,7 +1871,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Where passkeys are stored","Notes"],
-        ["Apple Passwords / iCloud Keychain","Syncs across your Apple devices, end-to-end encrypted"],
+        ["Apple Passwords (iCloud Keychain)","Syncs across your Apple devices, end-to-end encrypted"],
         ["Google Password Manager","Syncs across Android and Chrome where you’re signed in"],
         ["Windows Hello","Saved on that Windows device"],
         ["Separate password managers","Many now store and sync passkeys across systems"],
@@ -1910,7 +1910,7 @@ ICA.addUnit({
         ["Windows 11","Start → Settings → Windows Update (Windows 10: Settings → Update & Security → Windows Update)"],
         ["macOS","System Settings → General → Software Update"],
         ["ChromeOS","Settings → About ChromeOS"],
-        ["iPhone / iPad","Settings → General → Software Update"],
+        ["iPhone and iPad","Settings → General → Software Update"],
         ["Android","Usually Settings → System → Software update (varies by maker)"]
       ]},
       "Don’t forget apps (through their stores), browsers (most update themselves; restart them occasionally), and your home router, whose firmware (built-in software) may need updating through its app or admin page.",
@@ -1959,7 +1959,7 @@ ICA.addUnit({
      pro:[
       "HTTPS is HTTP over **TLS**. TLS encrypts content and authenticates the server with a certificate issued for its domain name. On a shared network, metadata can still leak: the destination IP address, timing and volume, DNS lookups if they aren’t encrypted, and the server name in the TLS handshake (SNI) unless **Encrypted Client Hello** is in use. Encrypted DNS (DNS over HTTPS) is now built into major browsers and systems.",
       "**HSTS** tells browsers to use HTTPS only for a site, defeating attempts to downgrade connections to plain HTTP; many popular sites are preloaded into browsers. Certificate errors on public Wi-Fi are a real warning sign: never click through them for sites where you sign in.",
-      "Wi-Fi’s own encryption (WPA2/WPA3) protects the radio link from people nearby, but everyone who knows a shared café password is on the same network. Wi-Fi Enhanced Open (OWE), a companion certification to WPA3, encrypts the radio link even on passwordless networks when both the network and device support it. A VPN adds a layer against local snooping and hides destinations from the network operator; it doesn’t change what the destination site, or the VPN operator, can see.",
+      "Wi-Fi’s own encryption (WPA2 or WPA3) protects the radio link from people nearby, but everyone who knows a shared café password is on the same network. Wi-Fi Enhanced Open (OWE), a companion certification to WPA3, encrypts the radio link even on passwordless networks when both the network and device support it. A VPN adds a layer against local snooping and hides destinations from the network operator; it doesn’t change what the destination site, or the VPN operator, can see.",
       {tip:"A certificate warning on a site you use every day, appearing only on one network, is a reason to disconnect, not to click “continue”."}
      ]
     },
@@ -1980,7 +1980,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Device","Where to review"],
-        ["iPhone / iPad","Settings → Privacy & Security, then each permission"],
+        ["iPhone and iPad","Settings → Privacy & Security, then each permission"],
         ["Android","Settings → Security & privacy → Privacy → Permission manager (names vary)"],
         ["Windows 11","Settings → Privacy & security → App permissions"],
         ["macOS","System Settings → Privacy & Security"],
@@ -2019,12 +2019,12 @@ ICA.addUnit({
         ["Device","How"],
         ["Windows 11","Settings → Privacy & security → Device encryption. BitLocker controls are in Pro, Enterprise and Education editions."],
         ["Mac","System Settings → Privacy & Security → FileVault"],
-        ["iPhone / iPad","Automatic when a passcode is set"],
+        ["iPhone and iPad","Automatic when a passcode is set"],
         ["Android","Automatic on most recent phones with a screen lock"],
         ["Chromebook","Automatic for each user"]
       ]},
       "**Recovery keys** matter. On Windows with a Microsoft account, the recovery key is saved to that account. FileVault lets you use your iCloud account or a recovery key; Apple advises storing a recovery key somewhere other than the Mac. If you lose both your password and the recovery key, your data cannot be recovered.",
-      "Pair encryption with a good screen lock: 6+ digit PIN or a passphrase, short auto-lock, and **find my device** turned on so you can locate, lock or erase a lost device.",
+      "Pair encryption with a good screen lock: a PIN of 6 or more digits or a passphrase, short auto-lock, and **find my device** turned on so you can locate, lock or erase a lost device.",
       "If someone steals an encrypted, locked device, they can usually only erase and resell it; your data stays unreadable. That’s why encryption matters most for laptops, which hold years of documents and saved sign-ins.",
       "Encryption has no noticeable effect on speed on modern devices, so there’s rarely a reason to leave it off. Check it once, store the recovery key, and you’re done."
      ],
@@ -2067,7 +2067,7 @@ ICA.addUnit({
         ["Ransomware","Disconnect, don’t connect backups, get help, restore from backup"],
         ["Can’t recover the account","Create a new one and tell contacts, banks and services the new details"]
       ]},
-      "Reporting: UK, forward emails to `report@phishing.gov.uk` and texts to 7726. US, report at ReportFraud.ftc.gov and use IdentityTheft.gov if personal details were stolen. Elsewhere, use your national service.",
+      "To report in the UK, forward emails to `report@phishing.gov.uk` and texts to 7726. In the US, report at ReportFraud.ftc.gov, and use IdentityTheft.gov if personal details were stolen. Elsewhere, use your national service.",
       "Signs an account has been hacked, according to the NCSC, include being unable to sign in, changed security settings, messages or notifications you don’t recognize, sign-ins from strange places or times, and unauthorized payments. Checking your account’s recent activity page is the fastest way to confirm."
      ],
      pro:[
@@ -2101,7 +2101,7 @@ ICA.addUnit({
    {id:"data-breach", term:"Data breach", def:"When information stored by an organization, such as emails and passwords, is stolen or seen without permission.", codex:"data-breach"},
    {id:"credential-stuffing", term:"Credential stuffing", def:"Trying email addresses and passwords leaked from one site on many other sites. It only works where a password was reused.", codex:"data-breach"},
    {id:"password", term:"Password", def:"A secret you share with a service to prove who you are. A strong one is long, unpredictable and used in only one place.", codex:"passwords"},
-   {id:"passphrase", term:"Passphrase", def:"A password made of several randomly chosen words, such as `kettle orbit maple lantern`. Long, strong and easier to remember.", codex:"passwords"},
+   {id:"passphrase", term:"Passphrase", def:"A password made of several randomly chosen words, such as `kettle orbit maple lantern`. It is long, strong and easier to remember.", codex:"passwords"},
    {id:"password-manager", term:"Password manager", def:"An app or built-in tool that creates, stores and fills in separate passwords (and passkeys), protected by one strong primary passphrase.", codex:"password-manager"},
    {id:"mfa", term:"Multi-factor authentication (MFA)", def:"Signing in with more than one kind of proof, such as a password plus a code or a passkey. Also called two-factor authentication (2FA) or 2-step verification (2SV).", codex:"mfa"},
    {id:"authenticator-app", term:"Authenticator app", def:"A phone app that shows a short sign-in code that changes about every 30 seconds, used as a second step.", codex:"mfa"},
@@ -2119,7 +2119,7 @@ ICA.addUnit({
    {id:"domain", term:"Domain", def:"The registered name that says who runs a website, such as `example.com`. Find it at the right-hand end of the host name, just before the first single slash.", codex:"url-anatomy"},
    {id:"subdomain", term:"Subdomain", def:"Extra words to the left of a domain, such as `help.` in `help.example.com`. Whoever owns the domain chooses them, so they prove nothing.", codex:"url-anatomy"},
    {id:"lookalike-domain", term:"Look-alike domain", def:"A domain made to look like a real one, using swapped characters (`0` for `o`, `rn` for `m`) or extra words (`example-secure.com`).", codex:"url-anatomy"},
-   {id:"url-shortener", term:"Link shortener", def:"A service that turns a long web address into a short one. Useful, but it hides where the link goes.", codex:"url-anatomy"},
+   {id:"url-shortener", term:"Link shortener", def:"A service that turns a long web address into a short one. It is useful, but it hides where the link goes.", codex:"url-anatomy"},
    {id:"https", term:"HTTPS", def:"The secure way a browser talks to a website. The padlock means the connection is encrypted, not that the site is honest.", codex:"public-wifi-https"},
    {id:"encryption", term:"Encryption", def:"Scrambling information so only someone with the right key can read it. It protects data being sent (HTTPS) and data stored on devices.", codex:"device-encryption"},
    {id:"public-wifi", term:"Public Wi-Fi", def:"A wireless network shared by the public, such as in a café, hotel or airport. Usually fine for HTTPS sites; watch out for fake hotspots.", codex:"public-wifi-https"},
@@ -2134,7 +2134,7 @@ ICA.addUnit({
    {id:"app-permissions", term:"App permissions", def:"The access you give an app to sensitive things such as your location, camera, microphone, contacts or photos. You can review and change them in Settings.", codex:"app-permissions"},
    {id:"screen-lock", term:"Screen lock", def:"The PIN, password, pattern, fingerprint or face that opens your device. The PIN or password behind it is the real protection.", codex:"device-encryption"},
    {id:"recovery-key", term:"Recovery key", def:"A long code that opens an encrypted computer’s data if you forget your password. Keep it away from the device.", codex:"device-encryption"},
-   {id:"find-my-device", term:"Find My / Find Hub", def:"The built-in service (Find My on Apple devices, Find Hub on Android) that shows a lost device on a map and can lock or erase it from another device.", codex:"device-encryption"},
+   {id:"find-my-device", term:"Find My or Find Hub", def:"The built-in service (Find My on Apple devices, Find Hub on Android) that shows a lost device on a map and can lock or erase it from another device.", codex:"device-encryption"},
    {id:"forwarding-rule", term:"Forwarding rule", def:"An email setting that automatically sends copies of your mail to another address. Attackers add them to keep reading your mail.", codex:"incident-response"},
    {id:"sign-in-session", term:"Session", def:"A device or browser that stays signed in to your account. You can see and sign out sessions in the account’s security settings.", codex:"incident-response"}
   ],
@@ -2211,7 +2211,7 @@ ICA.addUnit({
      {t:"A backup copy kept separately from the computer", ok:true, why:"Ransomware damages availability. A separate backup restores it."},
      {t:"Encrypting the list", why:"Encryption protects confidentiality. It doesn’t bring back files that are already locked."},
      {t:"A VPN on the club’s computer", why:"A VPN protects the connection. It does nothing for locked files."},
-     {t:"Changing the club’s email password and the computer’s password", why:"Worth doing if an account was involved, but it doesn’t unlock the files."}
+     {t:"Changing the club’s email password and the computer’s password", why:"That is worth doing if an account was involved, but it doesn’t unlock the files."}
    ]},
    /* ---- Lesson 3 (t1u3-l2) · Passwords and passphrases ---- */
    {id:"t1u3-q10", lesson:"t1u3-l2", level:2, q:"A website refuses passwords longer than 12 characters and won’t let you paste. What does that tell you?", options:[
@@ -2252,7 +2252,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 (t1u3-l7) · Password managers and breaches ---- */
    {id:"t1u3-q13", lesson:"t1u3-l7", level:2, q:"How does a password manager help protect you from phishing?", options:[
-     {t:"It fills in passwords only on the exact site they were saved for", ok:true, why:"So it offers nothing on a look-alike site. When autofill stays quiet, that is a strong hint you are not on the real site."},
+     {t:"It fills in passwords only on the exact site they were saved for", ok:true, why:"That means it offers nothing on a look-alike site. When autofill stays quiet, that is a strong hint you are not on the real site."},
      {t:"It blocks all emails that contain links", why:"Password managers don’t filter email."},
      {t:"It makes fake websites show a red warning screen before they load", why:"That is a browser or security feature, not the password manager’s main protection."},
      {t:"It changes all your passwords every day", why:"Password managers don’t do this, and it wouldn’t stop phishing."}
@@ -2273,7 +2273,7 @@ ICA.addUnit({
      {t:"A strong passphrase used nowhere else, plus two-step verification", ok:true, why:"The manager guards everything, so it deserves a separate passphrase and a second step."},
      {t:"The same password she uses for her email, so it is easy to remember", why:"Reusing the email password means one leak could open both."},
      {t:"No password, since it is already encrypted", why:"The encryption depends on her primary passphrase. Without a strong one the vault is weak."},
-     {t:"A 4-digit PIN", why:"Far too short to protect a vault holding every password."}
+     {t:"A 4-digit PIN", why:"That is far too short to protect a vault holding every password."}
    ]},
    {id:"t1u3-q50", lesson:"t1u3-l7", level:3, q:"Ana’s Google account is her email and also holds all her saved passwords in Google Password Manager. What kind of password should the Google account have?", options:[
      {t:"A passphrase of random words she remembers, also written down at home", ok:true, why:"This password opens the safe. If it exists only inside the manager, she could be locked out on a new phone."},
@@ -2301,7 +2301,7 @@ ICA.addUnit({
      {t:"Turning off phone notifications at night so the prompts can’t wake her", why:"The prompts would still wait for her in the morning, and the attacker still has her password."}
    ]},
    {id:"t1u3-q23", lesson:"t1u3-l3", level:1, q:"What are recovery codes for?", options:[
-     {t:"Signing in if you lose your usual second step", ok:true, why:"For example, if you lose your phone. Each one-time code replaces your second step once."},
+     {t:"Signing in if you lose your usual second step", ok:true, why:"For example, they help if you lose your phone. Each one-time code replaces your second step once."},
      {t:"Recovering deleted files", why:"That is what backups are for."},
      {t:"Unlocking your phone if you forget its PIN", why:"Recovery codes belong to online accounts, not your phone’s screen lock."},
      {t:"Proving your identity to your bank over the phone", why:"Never read out codes on the phone. Recovery codes are only for signing in to the service that gave them."}
@@ -2309,7 +2309,7 @@ ICA.addUnit({
    {id:"t1u3-q24", lesson:"t1u3-l3", level:2, q:"Which is the main weakness of codes sent by text message?", options:[
      {t:"Your number can be moved to a criminal’s SIM card", ok:true, why:"This is a SIM swap. Text codes depend on your phone number, which can be taken over through the phone company. They can also be tricked out of you."},
      {t:"They need an internet connection", why:"Text messages arrive over the mobile network; that isn’t their weakness."},
-     {t:"They are too long to type", why:"Usually 6 digits. The issue is security, not length."},
+     {t:"They are too long to type", why:"They are usually 6 digits. The issue is security, not length."},
      {t:"They don’t work as a second step for most accounts", why:"They do work and are much better than nothing. They are just the weakest option."}
    ]},
    {id:"t1u3-q25", lesson:"t1u3-l3", level:3, q:"Sione gets a text: “Your bank: a code is on its way. Our agent will call to confirm it.” Then someone calls asking for the code. Why does the caller need it?", options:[
@@ -2493,7 +2493,7 @@ ICA.addUnit({
    ]},
    {id:"t1u3-q62", lesson:"t1u3-l10", level:2, q:"Mia’s phone is stolen. What should she do first?", options:[
      {t:"Lock or erase it from another device with Find My or Find Hub", ok:true, why:"First stop anyone using the phone itself. Then call the phone company and change her email password."},
-     {t:"Change every password on every account, one by one, starting now", why:"Important, but slow. Locking the phone and changing her email password come first."},
+     {t:"Change every password on every account, one by one, starting now", why:"That is important, but slow. Locking the phone and changing her email password come first."},
      {t:"Wait a day to see if it turns up", why:"Waiting gives a thief time. Lock it now; she can unlock it if it comes back."},
      {t:"Buy a new phone with the same number", why:"Blocking the SIM comes soon, but first lock the phone from another device."}
    ]},
@@ -2556,7 +2556,7 @@ ICA.addUnit({
    {id:"t1u3-q44", lesson:"t1u3-l12", level:3, q:"Priya’s email account was hacked, and she has just got back in. Following this lesson’s plan, what should she check before changing the password?", options:[
      {t:"Forwarding rules, filters and recovery details she doesn’t recognize", ok:true, why:"Attackers add these to keep access. Removing them first means nothing is secretly copied to the attacker. (The NCSC lists checking for rules and forwarding before changing passwords; checking recovery details is a sensible addition.)"},
      {t:"Whether her antivirus is up to date", why:"Updating devices matters, but it comes later in the plan. First remove the attacker’s hidden access."},
-     {t:"Her social media privacy settings", why:"Worth reviewing another day, but they don’t stop an attacker who set up forwarding on her email."},
+     {t:"Her social media privacy settings", why:"They are worth reviewing another day, but they don’t stop an attacker who set up forwarding on her email."},
      {t:"Whether her new password meets all of the site’s length and symbol rules", why:"The new password matters, but if forwarding rules remain, the attacker keeps reading her mail."}
    ]},
    {id:"t1u3-q69", lesson:"t1u3-l12", level:2, q:"Why does the plan say to sign out other devices **after** changing the password, not before?", options:[

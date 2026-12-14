@@ -1,7 +1,7 @@
 /* Track 1 · Unit 1 · How computers work */
 ICA.addUnit({
   id:"t1u1", track:"t1", n:1, title:"How computers work", icon:"🖥️",
-  blurb:"What is inside the phone, laptop or tablet you use every day. How it stores and measures information. What the operating system does, and how to install apps safely. How to give your device first aid when something goes wrong. Ten short lessons, each with tasks you do on your own device, mostly on a phone.",
+  blurb:"What is inside the phone, laptop or tablet you use every day. How it stores and measures information. What the operating system does, and how to install apps safely. How to give your device first aid when something goes wrong. Ten short lessons, each with tasks you do on your own device.",
   goals:[
     "Describe any device as input, processing, storage and output, and tell hardware from software",
     "Explain what the CPU, RAM, storage and GPU each do, and read a real spec sheet with confidence",
@@ -253,7 +253,7 @@ ICA.addUnit({
           ["What you see","Likely cause","What helps"],
           ["Slow with many apps or tabs open; apps restart when you go back","RAM is full","Close tabs and apps you are not using"],
           ["“Storage full”; can’t take photos, install apps or update","Storage is full","Remove apps and files you don’t need (Lesson 10)"],
-          ["Slow even with almost nothing open, and storage is nearly full","Both: no room left for swap","Free up storage first, then restart"]
+          ["Slow even with almost nothing open, and storage is nearly full","Storage is so full that there is no room for swap","Free up storage first, then restart"]
         ]},
         {ex:"Kenji’s laptop has **16 GB** of RAM. In this example, the operating system uses about **4 GB**, his video call about **2 GB**, and each browser tab about **0.5 GB**. (Real tabs vary a lot.)\nRoom left for tabs: 16 − 4 − 2 = 10 GB.\nNumber of tabs: 10 ÷ 0.5 = **20 tabs** before RAM is full.", label:"Worked example: a RAM budget"},
         {h:"Your turn 3"},
@@ -324,7 +324,6 @@ ICA.addUnit({
     learn:[
       {h:"Two kinds of storage drive", body:[
         {lead:"Storage comes in two main kinds: drives with spinning disks, and drives made of memory chips."},
-        "Your turn 3 is quicker with a laptop, but a phone works too.",
         {list:[
           "A [[hdd|hard disk drive (HDD)]] stores data on spinning metal disks. A tiny arm moves across them to read and write, a little like a record player. The moving parts make it slower and easier to damage. But it gives a lot of space for the price.",
           "A [[ssd|solid-state drive (SSD)]] stores data in **flash memory** chips with no moving parts. USB sticks and phone storage use the same kind of chips. An SSD is much faster and silent, and it survives bumps better."
@@ -377,7 +376,7 @@ ICA.addUnit({
         "Find how your device gets rid of heat.",
         {list:[
           "**Laptop or desktop:** look at the bottom, the sides and the back for vents (rows of small slots or holes). Note where they are. With the computer on, hold your hand near one for a few seconds.",
-          "**Phone or tablet:** look all around the edges. You will find holes for the speaker, the microphone and the charger, but no vents. Feel the back after a few minutes of video."
+          "**Phone or tablet:** look all around the edges. You will find holes for the speaker, the microphone and the charger, but no vents. Feel the back after you have watched a video for a while."
         ]},
         "**What you should find:** most laptops have vents underneath or at the back, and you may feel warm air. If the vents are underneath, the laptop needs a hard, flat surface, not a cushion. A phone has no vents and no fan: it cools through its case. So it slows down if it gets very hot, for example in a hot car or in direct sun."
       ]}
@@ -385,8 +384,8 @@ ICA.addUnit({
     try:[
       {id:"t1u1-l2-x3", type:"match", q:"Match each part to the kitchen job it is most like.", pairs:[
         ["CPU","The cook who follows the recipe","The CPU carries out instructions, one tiny step at a time."],
-        ["RAM","The countertop where today’s ingredients are laid out","RAM holds what is in use right now and is cleared at the end of the day."],
-        ["SSD or hard disk","The pantry that keeps food for later","Storage keeps things when the power (the cook) is gone."],
+        ["RAM","The countertop where today’s ingredients are laid out","RAM holds what is in use right now. Like a countertop wiped at the end of the day, it is cleared when the power goes off."],
+        ["SSD or hard disk","The pantry that keeps food for later","Storage keeps things even when the power is off, like food kept in the pantry overnight."],
         ["Motherboard","The corridors and wiring that connect every room","It connects every part so they can pass data and power."],
         ["Fan and heat pipes","The kitchen’s ventilation","Cooling carries away heat so the processor doesn’t have to slow down."]
       ]},
@@ -456,7 +455,7 @@ ICA.addUnit({
       {h:"Wireless connections", body:[
         "Two connections need no plug at all. Both use short-range radio.",
         {list:[
-          "[[wifi|Wi-Fi]] connects your device to a nearby router, which joins it to the internet. Spec sheets show its version: **Wi-Fi 5**, **6**, **6E** or **7**. A higher number is newer and usually faster. Wi-Fi 7 is the newest. Wi-Fi 6 and 6E are still recent and fine.",
+          "[[wifi|Wi-Fi]] connects your device to a nearby router, which joins it to the internet. Spec sheets show its version: **Wi-Fi 5**, **6**, **6E** or **7**. A higher number is newer and usually faster. Wi-Fi 7 is the newest version in most devices you can buy. Wi-Fi 6 and 6E are still recent and fine.",
           "[[bluetooth|Bluetooth]] connects devices that are close together: wireless headphones, mice, keyboards, watches, car systems. Two devices must be **paired** once, which means introduced to each other. To pair new headphones, you usually put them in **pairing mode** first (often by holding a button, as their instructions say), then choose them in your Bluetooth settings. After that they connect by themselves when both are on. Spec sheets show its version too, such as **Bluetooth 5.3**."
         ]},
         {h:"Your turn 2"},
@@ -500,14 +499,14 @@ ICA.addUnit({
         {key:"For everyday work, the usual order is: the right operating system, enough RAM, an SSD with room to spare, and the ports you need. The processor’s GHz is rarely the deciding number."},
         {h:"Your turn 3"},
         "First read how Amara judges a laptop. Then judge one yourself.",
-        {ex:"OS: Windows 11 Home → her course software runs on Windows. ✓\nRAM: 16 GB → comfortable. ✓\nStorage: 512 GB SSD → SSD, plenty of room. ✓\nPorts: USB-C with display, HDMI → her monitor fits. ✓\nVerdict: suits her everyday work.", label:"Worked example: Amara checks the spec sheet above"},
+        {ex:"OS: Windows 11 Home. Her course software runs on Windows. ✓\nRAM: 16 GB is comfortable. ✓\nStorage: 512 GB SSD. It is an SSD, with plenty of room. ✓\nPorts: USB-C with display, and HDMI. Her monitor fits. ✓\nVerdict: it suits her everyday work.", label:"Worked example: Amara checks the spec sheet above"},
         "Now check this tablet for Kenji. He needs to write essays, join weekly video calls and keep about 2,000 photos (about 8 GB).",
         {ex:"OS:        Android 16\nMemory:    4 GB RAM\nStorage:   64 GB (eMMC, can’t be upgraded)\nDisplay:   11-inch, 1920 × 1200\nPorts:     1 × USB-C\nWireless:  Wi-Fi 6, Bluetooth 5.3", label:"Kenji’s tablet", mono:true},
         "Write one line for each of OS, RAM, storage and ports, with ✓ or ✗, then a verdict. Write your answer before you go to the next card."
       ]},
       {h:"Check your answer: Kenji’s tablet", body:[
         "Compare your lines with these. Your words can differ; the ✓ and ✗ marks should match.",
-        {ex:"OS: Android runs writing and video-call apps. ✓\nRAM: 4 GB is low for many tabs plus calls; it may feel slow. ✗\nStorage: 64 GB, can’t be upgraded. The photos fit, but the system, apps and updates take a large share, so space will run out. ✗\nPorts: one USB-C, enough for charging and a keyboard. ✓\nVerdict: it works, but it will feel cramped. A model with more RAM and storage is a better buy.", label:"Check your answer"}
+        {ex:"OS: Android runs writing and video-call apps. ✓\nRAM: 4 GB is low for many tabs plus calls; it may feel slow. ✗\nStorage: 64 GB, can’t be upgraded. The photos fit, but the system, apps and updates take a large share, so space will run out. ✗\nPorts: one USB-C. That is enough for charging, and a keyboard can connect by Bluetooth. ✓\nVerdict: it works, but it will feel cramped. A model with more RAM and storage is a better buy.", label:"Check your answer"}
       ]}
     ],
     try:[
@@ -562,7 +561,7 @@ ICA.addUnit({
     learn:[
       {h:"Why computers count in twos", body:[
         {lead:"Inside a computer, every piece of information is stored as a long row of tiny switches that are either off or on."},
-        "You need its calculator app for Your turn 3.",
+        "You need a calculator app on your phone or computer for Your turn 3.",
         "Electronics are very good at telling two states apart: current or no current, charged or not charged. So computers use [[binary]]: a number system with only two digits, **0** and **1**. One binary digit is called a [[bit]] (short for “binary digit”).",
         "One bit can only say two things: yes or no, on or off. But bits combine quickly. Two bits give four patterns (00, 01, 10, 11). Every extra bit doubles the number of patterns:",
         {table:[
@@ -621,7 +620,7 @@ ICA.addUnit({
         {list:[
           "**Forgetting to convert GB to MB.** Dividing 32 by 8 gives 4, which is clearly not how many photos fit on a phone.",
           "**Multiplying instead of dividing.** 32,000 × 8 = 256,000 is far too many. To find how many fit, divide.",
-          "**Bringing in ×8.** Bits only matter for speeds. Here both sizes are already in bytes."
+          "**Multiplying or dividing by 8 when you don’t need to.** Bits only matter for speeds. Here both sizes are already in bytes."
         ]},
         {h:"Your turn 3"},
         "Open your phone’s calculator app. Use your free space from Lesson 2 (in GB) and your photo size from Your turn 2 (in MB).",
@@ -693,7 +692,7 @@ ICA.addUnit({
           ["kibibyte","KiB","1,024","2.4% more than 1 kB"],
           ["mebibyte","MiB","1,048,576","4.9% more than 1 MB"],
           ["[[gibibyte]]","GiB","1,073,741,824","7.4% more than 1 GB"],
-          ["tebibyte","TiB","1,099,511,627,776","10% more than 1 TB"]
+          ["tebibyte","TiB","1,099,511,627,776","about 10% more than 1 TB"]
         ]},
         "The trouble is that not every system uses these names:",
         {list:[
@@ -847,7 +846,7 @@ ICA.addUnit({
           ["macOS","Apple","Mac computers only","Works closely with iPhone and iPad"],
           ["ChromeOS","Google","Chromebooks from many makers","Built around the Chrome browser and web apps; many models also run Android apps"],
           ["Linux","A worldwide community and companies","PCs, most web servers, many devices with no screen","Free and open source; comes in many versions, such as Ubuntu and Fedora"],
-          ["iOS / iPadOS","Apple","iPhone / iPad","Apps come from Apple’s App Store (with some regional exceptions)"],
+          ["iOS and iPadOS","Apple","iPhone and iPad","Apps come from Apple’s App Store (with some regional exceptions)"],
           ["Android","Google, with phone makers","Phones and tablets from many makers","Each maker adds its own look, so menu names vary"]
         ]},
         "**Open source** means that anyone may read the program’s code, change it and share it. Linux and the core of Android are open source.",
@@ -928,7 +927,7 @@ ICA.addUnit({
         {t:"Calculates totals in a budget spreadsheet", b:1, why:"That’s the spreadsheet app’s job."}
       ]},
       {id:"t1u1-l4-x6", type:"mcq", q:"Dmitri uses an **administrator** account every day. He opens an email attachment that tries to install software for all users. If he had been using a **standard** account, what would most likely happen?", options:[
-        {t:"Windows would ask for an administrator password first", ok:true, why:"Standard accounts can’t make system-wide changes without an administrator’s password. An administrator only sees a Yes / No box, which is easy to click through. The password prompt gives him a real chance to stop."},
+        {t:"Windows would ask for an administrator password first", ok:true, why:"Standard accounts can’t make system-wide changes without an administrator’s password. An administrator only sees a box with Yes and No buttons, which is easy to click through. The password prompt gives him a real chance to stop."},
         {t:"Nothing different: account type makes no difference to security", why:"Account type decides what programs running as you are allowed to change. That is exactly what limits harmful software."},
         {t:"The attachment couldn’t have opened at all", why:"Standard accounts can open files normally. The protection applies to system-wide changes."},
         {t:"He would be completely protected from all harm", why:"A standard account limits damage but isn’t a full shield. Harmful software could still reach his own files, which is why backups matter."}
@@ -1223,10 +1222,10 @@ ICA.addUnit({
           ["Windows","**Settings → Windows Update → Check for updates** (Windows 11). On Windows 10: **Settings → Update & Security → Windows Update**. Windows 10 support ended on October 14, 2025 (Lesson 7)."],
           ["Mac","**Apple menu → System Settings → General → Software Update**"],
           ["Chromebook","**Settings → About ChromeOS → Check for updates**"],
-          ["iPhone / iPad","**Settings → General → Software Update**"],
+          ["iPhone and iPad","**Settings → General → Software Update**"],
           ["Android","Often **Settings → System → Software updates**; on some phones **Settings → Software update**. Use the Settings search if you can’t find it."]
         ]},
-        "Updates usually need a restart to finish. Before a big one, connect to Wi-Fi and plug in the charger. Google suggests charging an Android device to at least 75% first. A large update can take 20 minutes or more. Apps update separately, through the app store (Lesson 8). Updates also need free storage, so if an update keeps failing, check your storage next."
+        "Updates usually need a restart to finish. Before a big one, connect to Wi-Fi and plug in the charger. Google suggests charging an Android device to at least 75% first. A large update can take a while. Apps update separately, through the app store (Lesson 8). Updates also need free storage, so if an update keeps failing, check your storage next."
       ]},
       {h:"Free up storage", body:[
         "When storage is nearly full, many things break. Updates fail, the camera won’t save, and apps crash. The system also slows down because it has no room for its temporary files. Try to keep at least a tenth free (Lesson 3).",
@@ -1235,7 +1234,7 @@ ICA.addUnit({
           ["Windows","**Settings → System → Storage**. Try **Cleanup recommendations**. **Storage Sense** can clean up automatically."],
           ["Mac","**Apple menu → System Settings → General → Storage**"],
           ["Chromebook","**Settings → System preferences → Storage management**. If you can’t see it, type “storage” in the search box in Settings."],
-          ["iPhone / iPad","**Settings → General → iPhone Storage** (or **iPad Storage**)"],
+          ["iPhone and iPad","**Settings → General → iPhone Storage** (or **iPad Storage**)"],
           ["Android","**Settings → Storage** (Samsung: **Settings → Device care → Storage**). Many phones also have a cleaning tool, often called **Free up space** or **Device care**."]
         ]},
         "Usually safe to remove: apps you don’t use (you can reinstall them), and old installers and files in your Downloads folder that you no longer need. Duplicate or failed photos and videos can go too. Also empty the **Recycle Bin** or **Trash**: until you do, the space isn’t freed. On a phone, the photos app keeps deleted photos for a while (often 30 days) in an album such as **Recently Deleted** or **Trash**, so empty that too. Phones can also offload unused apps (Lesson 8).",
@@ -1355,7 +1354,7 @@ ICA.addUnit({
       ]}
     ],
     apply:{
-      intro:"Do this last, after the rest of the lesson. It installs updates, which can take up to an hour and will restart your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
+      intro:"Do this last, after the rest of the lesson. It installs updates, which can take a long time and will restart your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
       tasks:[
         {t:"Check for updates and install them", how:{
           phone:["**Do this last.** Connect to Wi-Fi and plug in your charger. Your place in the lesson is saved, so you can come back when the phone is on again. If an update is large, you can let it run overnight.","**iPhone:** **Settings → General → Software Update**. If an update is offered, tap **Update Now** (or **Install Now**).","**Android:** **Settings → System → Software updates** (or search Settings for “update”). Follow the steps on screen.","Then update your apps. **iPhone:** **App Store → your profile picture → Update All**. **Android:** **Google Play → your profile picture → Manage apps & device → Update all**."],
@@ -1462,7 +1461,7 @@ ICA.addUnit({
          {table:[["Job","Parts that do it"],["Input","Keyboard, touchscreen, microphone, camera, sensors, network"],["Processing","CPU and GPU, using RAM as working space"],["Storage","SSD, hard disk, flash storage, memory cards"],["Output","Screen, speakers, printer, vibration, network"]]},
          "What makes a computer different from a fixed machine is that it is **programmable**. Load a different program and the same hardware becomes a word processor, a map, a music player or a game. And it works on any kind of **data**, because text, images and sound are all turned into numbers (see {{bits-bytes}}).",
          "Some parts do two jobs: a touchscreen is input and output; a network connection carries data both ways. That is fine. The model describes what is happening, not which box a part belongs in.",
-         "When something goes wrong, ask which job is failing. Keyboard does nothing? Input. “Storage full”? Storage. Sound but black screen? Output. Freezing under load? Processing and memory. That question alone points you to the right first fix (see {{device-first-aid}}).",
+         "When something goes wrong, ask which job is failing. If the keyboard does nothing, input is failing. If you see “Storage full”, it is storage. If you hear sound but the screen is black, it is output. If the device freezes when many things are open, it is processing and memory. That question alone points you to the right first fix (see {{device-first-aid}}).",
          "Two more terms you will see: a [[server]] is a computer that serves others over a network, and a [[motherboard]] is the board that wires the parts together. Both fit the same model: a server does input (requests), processing, storage and output (responses), just at a much larger scale."
        ],
        pro:[
@@ -1519,7 +1518,7 @@ ICA.addUnit({
      levels:{
        starter:[
          "The [[cpu|CPU]] (central processing unit), or processor, is the part of a computer that actually carries out instructions. If a computer were a kitchen, the CPU would be the cook, working through the recipe one tiny step at a time, billions of times a second.",
-         "Two words appear on spec sheets. A [[core]] is one complete cook inside the chip; four cores can work on four things at once. [[clock-speed|Clock speed]], in gigahertz (GHz), is how many steps per second each core can take; 1 GHz is a billion.",
+         "Two words appear on spec sheets. A [[core]] is one complete cook inside the chip; four cores can work on four things at once. [[clock-speed|Clock speed]], in gigahertz (GHz), is how many steps per second each core can take; 1 GHz is a billion steps per second.",
          {warn:"Don’t compare processors by GHz alone. A newer chip at a lower GHz can be faster than an older one at a higher GHz, because it does more work in each step."},
          "For documents, browsing and video calls, almost any current processor is enough. More RAM or an SSD often makes a bigger difference."
        ],
@@ -1527,7 +1526,7 @@ ICA.addUnit({
          "The CPU repeats a simple cycle: **fetch** the next instruction from memory, **decode** what it means, **execute** it (add, compare, move data, jump to another step), and move on. Everything from scrolling to video calls is built from these simple steps.",
          {list:[
            "**Cores.** Each core runs its own stream of instructions. More cores help when many things run at once or when software splits work up (video export, big spreadsheets). Many current chips mix **performance cores** for heavy work with **efficiency cores** for light tasks, to save battery.",
-           "**Clock speed.** Shown as a base and a boost (“up to 4.5 GHz”). Chips speed up for short bursts and slow down when hot or on battery.",
+           "**Clock speed.** It is shown as a base speed and a boost speed (“up to 4.5 GHz”). Chips speed up for short bursts and slow down when hot or on battery.",
            "**Cache.** A small, very fast memory on the chip that holds data the cores are likely to need next."
          ]},
          "In phones, tablets and many laptops, the CPU is part of a **system on a chip (SoC)** with the GPU and other processors. To compare processors, use the full model name and generation, and look at independent reviews or benchmark results for the tasks you care about.",
@@ -1739,7 +1738,7 @@ ICA.addUnit({
          {table:[["Decimal (SI)","Bytes","Binary (IEC)","Bytes"],["kB","1,000","KiB","1,024"],["MB","1,000,000","MiB","1,048,576"],["GB","1,000,000,000","GiB","1,073,741,824"],["TB","10¹²","TiB","1,099,511,627,776"]]},
          "Who uses which: drive makers and current Apple systems (macOS, iOS, iPadOS) use decimal. Windows calculates in binary units but labels them KB, MB and GB. Linux tools and apps vary; some show GiB explicitly. RAM sizes are counted in binary units.",
          {ex:"How many 4 MB photos fit in 64 GB?  64 × 1,000 = 64,000 MB; 64,000 ÷ 4 = 16,000.\nHow long does 5 GB take at 50 Mbps?  5,000 MB × 8 = 40,000 Mb; 40,000 ÷ 50 = 800 s ≈ 13 min 20 s.\nWhat does Windows show for 512 GB?  512,000,000,000 ÷ 1,073,741,824 ≈ 476.8.", label:"Three calculations", mono:true},
-         "Method: put both sides in the same unit, convert bits↔bytes (×8 or ÷8) for speeds, divide, then sanity-check. Real downloads are slower than the best case because of Wi-Fi, shared connections, servers and network overhead.",
+         "Method: put both sides in the same unit, convert between bits and bytes (×8 or ÷8) for speeds, divide, then sanity-check. Real downloads are slower than the best case because of Wi-Fi, shared connections, servers and network overhead.",
          "A useful cross-check for speeds: Mbps ÷ 8 ≈ MB/s, so 100 Mbps ≈ 12.5 MB/s, 300 Mbps ≈ 37.5 MB/s and 1,000 Mbps (1 Gbps) ≈ 125 MB/s. If a calculation gives an answer far from these, look for a missing ×8 or a GB that wasn’t converted to MB.",
          "When in doubt, state which convention you used."
        ],
@@ -1790,7 +1789,7 @@ ICA.addUnit({
            "**Virtual memory:** each process sees its own address space; the kernel maps it onto physical RAM and, when needed, onto storage (paging).",
            "**Drivers** often run with kernel privileges, so a faulty driver can crash the whole system. That is why driver updates come through vetted channels.",
            "**Sandboxing:** mobile systems (and increasingly desktop ones) confine each app to its own data and require explicit permission for sensors and personal data.",
-           "**Boot chain:** firmware → boot loader → kernel → system services → sign-in. Secure Boot and similar mechanisms check each stage’s signature."
+           "**Boot chain:** the firmware starts the boot loader, the boot loader loads the kernel, and the kernel starts the system services and then the sign-in screen. Secure Boot and similar mechanisms check each stage’s signature."
          ]},
          "Mobile operating systems are tightly controlled by their makers, which simplifies security but limits what you can change. Desktop operating systems allow more freedom, and more risk."
        ]
@@ -1850,7 +1849,7 @@ ICA.addUnit({
          {tip:"Think about the next few years as well as today. RAM and storage that feel generous now will feel normal later, and many devices can’t be upgraded."}
        ],
        builder:[
-         {ex:"Processor:  8-core, up to 4.4 GHz        → fine for everyday work\nMemory:     16 GB RAM                    → room for many tabs + video calls\nStorage:    512 GB NVMe SSD              → fast, space to grow\nGraphics:   Integrated                   → fine unless you game or edit video\nPorts:      2 × USB-C (charging + display), USB-A, HDMI\nBattery:    up to 12 h (maker’s claim)  → expect less in real use", label:"Annotated spec sheet", mono:true},
+         {ex:"Processor:  8-core, up to 4.4 GHz        – fine for everyday work\nMemory:     16 GB RAM                    – room for many tabs and video calls\nStorage:    512 GB NVMe SSD              – fast, with space to grow\nGraphics:   Integrated                   – fine unless you game or edit video\nPorts:      2 × USB-C (charging + display), USB-A, HDMI\nBattery:    up to 12 h (maker’s claim)  – expect less in real use", label:"Annotated spec sheet", mono:true},
          "A checklist:",
          {list:[
            "**Requirements of your software:** look up the recommended (not minimum) requirements for the apps your course or job uses.",
@@ -1890,16 +1889,16 @@ ICA.addUnit({
          {ol:["Save your work and note any message on screen.","Close and reopen the app.","[[restart|Restart]] the device.","Check for updates.","Check you have free storage.","See what is using the device ({{task-manager}}).","Search the exact error message, or ask for help."]},
          "Change one thing at a time and check whether it helped.",
          {warn:"Stop and get help right away if there’s smoke, a burning smell, a swollen battery, liquid damage, or a message demanding payment to unlock your files."},
-         "Most of these steps take less than five minutes, and none of them risks your files. Save anything risky (resets, repairs, deleting system files) for when you have a backup and proper guidance."
+         "Most of these steps are quick, and none of them risks your files. Save anything risky (resets, repairs, deleting system files) for when you have a backup and proper guidance."
        ],
        builder:[
          "**Why restart works:** it empties RAM, ends stuck programs, reloads drivers and finishes pending updates, giving a clean start.",
          "**Windows Fast Startup:** with [[fast-startup|Fast Startup]] on (the default on many PCs), Shut down saves the Windows kernel session to storage like hibernation, so some stuck states survive. Microsoft states that Restart performs a full boot cycle and that Fast Startup doesn’t apply to it. On Windows, choose **Restart** to fix problems.",
          {table:[["Task","Windows","Mac"],["Restart","Start → Power → Restart","Apple menu → Restart"],["Updates","Settings → Windows Update","System Settings → General → Software Update"],["Storage","Settings → System → Storage","System Settings → General → Storage"],["Resources","Task Manager (Ctrl + Shift + Esc)","Activity Monitor"]]},
-         "On Chromebooks: **Settings → About ChromeOS → Check for updates**; storage in **Settings → System preferences → Storage management**. On phones: updates and storage are in Settings (iPhone: **General**; Android: varies by maker; use the Settings search).",
+         "On a Chromebook, updates are in **Settings → About ChromeOS → Check for updates**, and storage is in **Settings → System preferences → Storage management**. On phones, updates and storage are in Settings: under **General** on an iPhone, and in different places on Android phones, so use the Settings search.",
          "**Describe the problem:** device and system, what you did, what you expected, what happened, the exact message, when it started, what you’ve tried. Search the exact error in quotation marks with your system name, and prefer official support sites.",
-         "**What to do with a frozen app:** wait a minute, then close it normally; if that fails, end it with Task Manager (Windows) or Force Quit (Mac: [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]]). Unsaved work in that app is lost, so give it a chance first. On a phone: iPhone, swipe up from the bottom, pause, then swipe the app’s card up; Android, open the app switcher and swipe the card up, or use **Settings → Apps → Force stop**; Chromebook, Task Manager (**Search + Esc**) → **End process**.",
-         "**When the whole screen is frozen,** force a restart. iPhone: press and release volume up, then volume down, then hold the side button until the Apple logo appears. Android: hold the power button until it restarts (Google says up to about a minute); Samsung: side key and volume down together. Mac: hold the power button up to 10 seconds. Windows PC or Chromebook: hold the power button until it turns off, then press it again. Unsaved work is lost."
+         "**What to do with a frozen app:** wait a minute, then close it normally; if that fails, end it with Task Manager (Windows) or Force Quit (Mac: [[kbd:Option]] + [[kbd:Cmd]] + [[kbd:Esc]]). Unsaved work in that app is lost, so give it a chance first. On an iPhone, swipe up from the bottom, pause, then swipe the app’s card up. On Android, open the app switcher and swipe the card up, or use **Settings → Apps → Force stop**. On a Chromebook, open Task Manager (**Search + Esc**) and select **End process**.",
+         "**When the whole screen is frozen,** force a restart. On an iPhone, press and release volume up, then volume down, then hold the side button until the Apple logo appears. On Android, hold the power button until the phone restarts (Google says this can take up to about a minute). On a Samsung phone, hold the side key and volume down together. On a Mac, hold the power button for up to 10 seconds. On a Windows PC or a Chromebook, hold the power button until it turns off, then press it again. Unsaved work is lost."
        ],
        pro:[
          "Professional troubleshooting follows a cycle: identify the problem (and its scope), form a theory of probable cause, test it, plan and apply a fix, verify full functionality, and document what you found. The first-aid routine is the simple, safe end of that cycle.",
@@ -1934,7 +1933,7 @@ ICA.addUnit({
            "**Memory:** how much RAM each app holds. If total memory is near full, close apps or tabs.",
            "**Disk:** how busy storage is. Constant 100% disk on a hard-disk PC explains a lot of slowness.",
            "**Network:** data sent and received; useful when the internet feels slow.",
-           "**Energy / battery:** which apps cost the most battery."
+           "**Energy or battery:** which apps cost the most battery."
          ]},
          "Windows Task Manager also has **Performance** (live graphs, including total RAM and how many cores) and **Startup apps** (programs that launch at sign-in; turning off unneeded ones speeds up start-up). On a Mac, Activity Monitor has CPU, Memory, Energy, Disk and Network tabs; the Memory tab’s **Memory Pressure** graph is a better guide than raw usage. On a Chromebook, the browser’s **⋮ → More tools → Task manager** shows tabs, extensions and apps.",
          {warn:"Long lists of system processes are normal. Ending unknown system processes can crash the device; restarting is the safer fix."},
@@ -1963,7 +1962,7 @@ ICA.addUnit({
          "Windows and macOS have two main types. A **standard** account can do everyday work. An [[admin-account|administrator]] account can also install software for everyone, change security settings and manage other accounts.",
          "Microsoft, the US agency CISA and the Australian Signals Directorate all advise using a **standard account for day-to-day work**. If something harmful runs while you’re signed in, it gets only a standard account’s limited powers, and system changes trigger a password prompt that gives you a chance to stop.",
          {warn:"Don’t switch your only administrator account to standard. Create a second administrator account first."},
-         "Setting this up takes about ten minutes and is one of the simplest security improvements you can make."
+         "Setting this up is quick, and it is one of the simplest security improvements you can make."
        ],
        builder:[
          "Setting it up on Windows 11: open **Settings → Accounts → Other users**, add an account, then use **Change account type** to make it an Administrator. Sign in to it to confirm it works, then change your everyday account to Standard. On a Mac: **System Settings → Users & Groups**, where each account shows Admin or Standard.",
@@ -2034,7 +2033,7 @@ ICA.addUnit({
     {id:"web-app", term:"web app", def:"An app that runs inside a web browser, loaded from a server, with nothing to install.", codex:"installing-apps"},
     {id:"app-store", term:"app store", def:"An operating system’s official place to get apps, such as the Microsoft Store, Apple’s App Store or Google Play. Apps there are checked before listing.", codex:"installing-apps"},
     {id:"driver", term:"driver", def:"A small piece of software that lets the operating system control a particular piece of hardware, such as a printer or graphics chip.", codex:"operating-system"},
-    {id:"firmware", term:"firmware", def:"Software stored inside a piece of hardware to control it at a low level, such as a computer’s start-up firmware (UEFI/BIOS) or a router’s software.", codex:"hardware-software"},
+    {id:"firmware", term:"firmware", def:"Software stored inside a piece of hardware to control it at a low level, such as a computer’s start-up firmware (UEFI or BIOS) or a router’s software.", codex:"hardware-software"},
     {id:"boot", term:"boot (start up)", def:"The process of starting a computer: firmware checks the hardware, then loads the operating system from storage into memory.", codex:"operating-system"},
     {id:"user-account", term:"user account", def:"Your identity on a device: your sign-in, files and settings, plus the rights that decide what you can change.", codex:"user-accounts"},
     {id:"admin-account", term:"administrator account", def:"An account that can make system-wide changes, such as installing software for everyone or changing security settings. Best used only when needed.", codex:"user-accounts"},
@@ -2215,7 +2214,7 @@ ICA.addUnit({
     {id:"t1u1-q21", lesson:"t1u1-l3", level:1, q:"In decimal (SI) units, 1 GB equals…", options:[
       {t:"1,000 MB", ok:true, why:"Decimal prefixes go up by 1,000 at each step."},
       {t:"1,024 MB", why:"That’s the binary relationship, 1 GiB = 1,024 MiB."},
-      {t:"100 MB", why:"Ten times too small."},
+      {t:"100 MB", why:"That is ten times too small. Each decimal step is 1,000, so 1 GB is 1,000 MB."},
       {t:"8 MB", why:"8 is the bits-per-byte factor, not a size prefix."}
     ]},
     {id:"t1u1-q23", lesson:"t1u1-l3", level:3, q:"Mei has 32 GB free. Her videos average 500 MB each. Using decimal units, how many more fit?", options:[
@@ -2239,7 +2238,7 @@ ICA.addUnit({
     {id:"t1u1-q56", lesson:"t1u1-l3", level:2, q:"Dmitri’s external drive holds **2 TB**. In decimal units, how many GB is that?", options:[
       {t:"2,000 GB", ok:true, why:"Each decimal step is ×1,000, so 1 TB = 1,000 GB and 2 TB = 2,000 GB."},
       {t:"2,048 GB", why:"That uses 1,024, the binary step. In decimal units, use 1,000."},
-      {t:"200 GB", why:"Ten times too small: 1 TB is 1,000 GB, not 100."},
+      {t:"200 GB", why:"That is ten times too small: 1 TB is 1,000 GB, not 100."},
       {t:"16 GB", why:"That multiplies by 8, the bits-per-byte factor, which has nothing to do with GB and TB."}
     ]},
     /* ---- Lesson 6 · Sizes on screen and internet speeds (t1u1-l8) ---- */
@@ -2429,7 +2428,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q44", lesson:"t1u1-l10", level:2, q:"Which situation means you should stop first aid and get professional help?", options:[
       {t:"The battery is swollen and the case is bulging", ok:true, why:"A swollen battery is a physical safety risk; stop using and charging the device."},
-      {t:"An app froze once and then worked after a restart", why:"Close and reopen it, or restart: normal first aid."},
+      {t:"An app froze once and then worked after a restart", why:"That is normal first aid: close and reopen the app, or restart the device."},
       {t:"An update is waiting to install", why:"Install it; that’s routine maintenance."},
       {t:"Storage is 80% full", why:"Tidying up storage is normal first aid."}
     ]},

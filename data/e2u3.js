@@ -807,7 +807,7 @@ ICA.addUnit({
     ]},
     {h:"Income groups", body:[
       "The World Bank sorts countries by **[[gni-per-capita|GNI per capita]]**. GNI (gross national income) is the total income earned by a country’s residents in a year. Per capita means per person: GNI divided by the population.",
-      "It puts every country into one of four groups. The thresholds change every 1 July. These are the groups for the World Bank’s fiscal year 2027, which started on 1 July 2026. They are based on 2025 GNI per capita in US dollars.",
+      "It puts every country into one of four groups. The thresholds change every July 1. These are the groups for the World Bank’s fiscal year 2027, which started on July 1, 2026. They are based on 2025 GNI per capita in US dollars.",
       {table:[
         ["Income group","GNI per capita (US$)"],
         ["Low income","1,175 or less"],
@@ -815,7 +815,7 @@ ICA.addUnit({
         ["Upper-middle income","4,636 to 14,375"],
         ["High income","more than 14,375"]
       ]},
-      {fig:'<svg viewBox="0 0 340 280"><text class="s" x="170" y="16" text-anchor="middle">GNI per person, US$ (from 1 July 2026)</text><rect class="d-gold" x="20" y="28" width="60" height="58" stroke-width="2"/><rect class="d-lup" x="20" y="90" width="60" height="58" stroke-width="2"/><rect class="d-sage" x="20" y="152" width="60" height="58" stroke-width="2"/><rect class="d-rose" x="20" y="214" width="60" height="58" stroke-width="2"/><text x="94" y="54">High</text><text class="s" x="94" y="72">more than 14,375</text><text x="94" y="116">Upper-middle</text><text class="s" x="94" y="134">4,636 to 14,375</text><text x="94" y="178">Lower-middle</text><text class="s" x="94" y="196">1,176 to 4,635</text><text x="94" y="240">Low</text><text class="s" x="94" y="258">1,175 or less</text></svg>', alt:"Four stacked blocks, from top to bottom. High income: more than 14,375 US dollars of GNI per person. Upper-middle: 4,636 to 14,375. Lower-middle: 1,176 to 4,635. Low: 1,175 or less.", cap:"The World Bank’s four income groups for fiscal year 2027. The blocks are not drawn to scale."},
+      {fig:'<svg viewBox="0 0 340 280"><text class="s" x="170" y="16" text-anchor="middle">GNI per person, US$ (from July 1, 2026)</text><rect class="d-gold" x="20" y="28" width="60" height="58" stroke-width="2"/><rect class="d-lup" x="20" y="90" width="60" height="58" stroke-width="2"/><rect class="d-sage" x="20" y="152" width="60" height="58" stroke-width="2"/><rect class="d-rose" x="20" y="214" width="60" height="58" stroke-width="2"/><text x="94" y="54">High</text><text class="s" x="94" y="72">more than 14,375</text><text x="94" y="116">Upper-middle</text><text class="s" x="94" y="134">4,636 to 14,375</text><text x="94" y="178">Lower-middle</text><text class="s" x="94" y="196">1,176 to 4,635</text><text x="94" y="240">Low</text><text class="s" x="94" y="258">1,175 or less</text></svg>', alt:"Four stacked blocks, from top to bottom. High income: more than 14,375 US dollars of GNI per person. Upper-middle: 4,636 to 14,375. Lower-middle: 1,176 to 4,635. Low: 1,175 or less.", cap:"The World Bank’s four income groups for fiscal year 2027. The blocks are not drawn to scale."},
       "GNI per capita is an **average**. It can rise while many people stay poor, because it says nothing about how income is shared. It also says nothing about health or schooling.",
       {h:"Your turn 1"},
       "Use the table to place each invented country in an income group. Write your answers in your notes app. The answers are at the start of the next part.",
@@ -921,7 +921,7 @@ ICA.addUnit({
       " ",
       {t:"So every family in the country is now 8% better off.", flag:true, why:"GNI per capita is an average. It can rise while many households stay the same or get poorer."},
       " ",
-      {t:"The World Bank moved it from low income to lower-middle income this July.", flag:false, why:"A factual report of the annual reclassification, which happens every 1 July."},
+      {t:"The World Bank moved it from low income to lower-middle income this July.", flag:false, why:"A factual report of the annual reclassification, which happens every July 1."},
       " ",
       {t:"That means extreme poverty there has ended.", flag:true, why:"Income groups are about average income. A lower-middle-income country can still have many people below the $3.00 line."},
       " ",
@@ -1518,7 +1518,7 @@ ICA.addUnit({
       "Global figures, each from its own source:",
       {list:[
         "The World Economic Forum’s *Global Gender Gap Report 2026* says the gap is about 69% closed across the economies it covers. Education and health are near parity. Political power is far behind, at about 22%.",
-        "Women held about 27.5% of seats in national parliaments on 1 January 2026 (Inter-Parliamentary Union).",
+        "Women held about 27.5% of seats in national parliaments on January 1, 2026 (Inter-Parliamentary Union).",
         "For each dollar of labor income men earn worldwide, women earn about 51 cents (ILO, 2023)."
       ]},
       {h:"Your turn 3"},
@@ -2016,13 +2016,13 @@ ICA.addUnit({
      ],
      builder:[
       {table:[
-        ["World Bank group (FY2027, from 1 July 2026)","GNI per capita, Atlas method (2025 data)"],
+        ["World Bank group (FY2027, from July 1, 2026)","GNI per capita, Atlas method (2025 data)"],
         ["Low income","US$1,175 or less"],
         ["Lower-middle income","US$1,176 to 4,635"],
         ["Upper-middle income","US$4,636 to 14,375"],
         ["High income","Above US$14,375"]
       ]},
-      "The World Bank updates the groups every 1 July using the previous year’s income. The textbook’s thresholds come from 2019 data, so they are out of date.",
+      "The World Bank updates the groups every July 1 using the previous year’s income. The textbook’s thresholds come from 2019 data, so they are out of date.",
       "UNDP’s HDI uses life expectancy at birth, expected and mean years of schooling, and GNI per capita (PPP). Its groups are very high (0.800 and above), high (0.700–0.799), medium (0.550–0.699) and low (below 0.550).",
       "The World Bank’s June 2025 update set the extreme poverty line at **$3.00** a day (2021 PPP), replacing $2.15 (2017 PPP), with higher lines of **$4.20** and **$8.30** for lower-middle and upper-middle-income countries. It estimated about **838 million** people lived in extreme poverty in 2022 using the new line. The World Bank’s *Poverty, Prosperity, and Planet Report 2026* (October 2026) put the number at about **811 million** in 2026, roughly one person in ten, and warned that without stronger growth the number could be higher in 2030 than it is today.",
       "The labels “Global North” and “Global South” are about economic and political position more than geography, and they hide great diversity: the “South” includes both very rich and very poor countries. Income groups are more precise but say nothing about how income is shared."
@@ -2227,7 +2227,7 @@ ICA.addUnit({
       "Current figures from international sources:",
       {list:[
         "The World Economic Forum’s *Global Gender Gap Report 2026* says the global gap is **69.2%** closed and parity is about **120 years** away.",
-        "Women held **27.5%** of national parliamentary seats on 1 January 2026 (Inter-Parliamentary Union).",
+        "Women held **27.5%** of national parliamentary seats on January 1, 2026 (Inter-Parliamentary Union).",
         "Women and girls spend **more than 2.5 times** as many hours a day on unpaid care work as men (UN Women, 2024)."
       ]},
       {key:"Gaps are smallest in education and health and largest in political power."},
@@ -2691,7 +2691,7 @@ ICA.addUnit({
      {t:"Military power, trade and population", why:"None of these are HDI dimensions."},
      {t:"Happiness, freedom and trust", why:"Those appear in other indices, not the HDI."}
    ]},
-   {id:"e2u3-q21", lesson:"e2u3-l3", level:2, q:"Using the World Bank thresholds in force from 1 July 2026, a country with GNI per capita of US$12,000 is:", options:[
+   {id:"e2u3-q21", lesson:"e2u3-l3", level:2, q:"Using the World Bank thresholds in force from July 1, 2026, a country with GNI per capita of US$12,000 is:", options:[
      {t:"Upper-middle income", ok:true, why:"Upper-middle runs from $4,636 to $14,375."},
      {t:"High income", why:"High income starts above $14,375."},
      {t:"Lower-middle income", why:"Lower-middle tops out at $4,635."},

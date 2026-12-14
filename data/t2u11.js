@@ -46,7 +46,7 @@ ICA.addUnit({
           {list:["The loop takes each name in `members` in turn.", "`not in` is True when the name is missing from `paid`. Kenji and Priya are in `paid`, so they are skipped.", "Only the missing names reach `print()`."]},
           {tip:"If you can’t see how to write a step in code, it isn’t small enough yet. Break it down again."},
           {h:"Your turn 1"},
-          "Use the Lab’s **Scratchpad**, as in Units 8 and 9. **Try in Python Lab** on the code above opens it with that code already in it. Here, press **Clear** and type it yourself. The Lab indents for you after a colon, so **don’t type the spaces at the start of a line**. Inside an indent, **⌫** removes four spaces at a time. Type it key by key, then press **▶ Run**. Tap **‹ Back to the lesson** at the top to return.",
+          "Use the Lab’s **Scratchpad**, as in Unit 8. **Try in Python Lab** on the code above opens it with that code already in it. Here, press **Clear** and type it yourself. The Lab indents for you after a colon, so **don’t type the spaces at the start of a line**. Inside an indent, **⌫** removes four spaces at a time. Type it key by key, then press **▶ Run**. Tap **‹ Back to the lesson** at the top to return.",
           {ol:["Type `members = [\"Amara\", \"Kenji\", \"Lucía\", \"Priya\", \"Tomás\"]` and press [[kbd:Enter]].", "Type `paid = [\"Kenji\", \"Tomás\"]` and press [[kbd:Enter]] twice.", "Type `for name in members:` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `if name not in paid:` and press [[kbd:Enter]]. The Lab adds four more spaces.", "Type `print(name, \"has not paid\")`."]},
           "Press **▶ Run**. Tomás has joined the list and paid, so you should see:",
           {ex:"Amara has not paid\nLucía has not paid\nPriya has not paid", label:"Expected output", mono:true},
@@ -239,7 +239,7 @@ ICA.addUnit({
           "The search for 70 takes exactly the four checks in the diagram and returns 12, the position of 70. The search for 4 also takes four checks: 4 is smaller than every middle item, so `high` keeps moving left until nothing is left.",
           "Those `+ 1` and `- 1` matter. Write `low = mid` instead and, when two items are left, `mid` can land on the same position again and again: the loop never ends. Write `while low < high` and the very last candidate is never checked. Binary search is short but easy to get slightly wrong, so trace it on a tiny list before you trust it.",
           {h:"Your turn 3"},
-          "This code is long to type on a phone, so open `binary_search.py` with **Try in Python Lab**. Run it and compare with the output above.",
+          "This code is long to type, so open `binary_search.py` with **Try in Python Lab**. Run it and compare with the output above.",
           "Then **predict** before you run: how many `low=… high=… mid=…` lines will `binary_search(ages, 91)` print? 91 is the last item. Change the last line to `print(binary_search(ages, 91))` and run it. You should see **5** lines, then `15`. That is the most binary search ever needs for 16 items."
         ]},
       {h:"Returning two values", body:[
@@ -350,7 +350,7 @@ ICA.addUnit({
       {id:"t2u11-l2-x8", type:"explain", after:6, q:"Explain why binary search can find a name in a sorted list of a million names in about 20 checks. Linear search might need a million. Also explain why the list must be sorted.", hint:"How much does one look at the middle rule out? How many times can you halve a million?", model:"Linear search checks items one at a time, so in the worst case it looks at every one of the million names. Binary search looks at the middle item first. Because the list is sorted, that one comparison tells it which half the name must be in, so the other half is thrown away. Each check halves what is left, and a million can only be halved about 20 times before one item remains, so doubling the list adds just one check. On unsorted data, ruling out half is no longer safe, so binary search gives wrong answers.", points:["Says linear search may check every item (n checks)", "Says binary search checks the middle and rules out half", "Says each check halves what is left (about 20 halvings for a million)", "Says it relies on sorted data and gives wrong answers otherwise"]}
     ],
    apply:{intro:"Count the checks yourself, and play the halving game.", tasks:[
-        {t:"Count the checks of a linear search", how:["Open `linear_search` from the lesson with **Try in Python Lab**. Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in round brackets. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to the Lab’s **Binary search: count the checks** challenge on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
+        {t:"Count the checks of a linear search", how:["Open `linear_search` from the lesson with **Try in Python Lab**. Delete the two `shelf` and `print` lines at the bottom.", "Tap at the end of the line `def linear_search(items, target):` and press [[kbd:Enter]]. The Lab adds four spaces. Type `checks = 0`.", "Tap at the end of the line `for i in range(len(items)):` and press [[kbd:Enter]]. The Lab adds eight spaces. Type `checks += 1`.", "Change `return i` to `return i, checks`, and `return None` to `return None, checks`, so the function returns two values.", "At the left edge at the bottom, type `numbers = list(range(1, 1001))` (the numbers 1 to 1,000, in order). Then four lines: `print(linear_search(numbers, 1))`, and the same with 500, 1000 and 1001.", "Run it. Python shows each pair of values in parentheses. Expected: `(0, 1)`, `(499, 500)`, `(999, 1000)` and `(None, 1000)`. The second number is the checks. For binary search, run your answer to the Lab’s **Binary search: count the checks** challenge on the same list: 9, 1, 10 and 10 checks."], write:"Make a small table: target, linear checks, binary checks. Which target is the worst case for each?"},
         {t:"Play the guessing game by hand", how:["Ask someone to think of a number from 1 to 100 (or write one down and hide it).", "Always guess the middle of what is still possible, and write down each guess and each “higher” or “lower”.", "Repeat three times. Did you ever need more than 7 guesses?"], write:"Write down your guesses for one round, and how many it took."}
       ], proof:"A table of linear and binary search checks for four targets. A record of a guessing game that took 7 guesses or fewer."},
    read:[
@@ -488,7 +488,7 @@ ICA.addUnit({
           {t:"[1, 5, 8, 7, 9]", why:"That looks like selection sort, which picks the smallest (1) first. Insertion sort takes items in order from the left."},
           {t:"[5, 8, 7, 1, 9]", why:"That’s after only one insertion. The second insertion moves 7 in front of 8."}
         ]},
-      {id:"t2u11-l3-x3", type:"number", after:5, q:"How many comparisons does selection sort make on a list of **6** items, whatever order they start in?", answer:15, tol:0, unit:"comparisons", why:"Pass 1 compares the first item’s spot against the other 5, pass 2 against 4, then 3, 2 and 1: 5 + 4 + 3 + 2 + 1 = **15**. That’s n × (n − 1) ÷ 2 = 6 × 5 ÷ 2.", wrongs:[
+      {id:"t2u11-l3-x3", type:"number", after:5, q:"How many comparisons does selection sort make on a list of **6** items, whatever order they start in?", answer:15, tol:0, unit:"comparisons", why:"Pass 1 makes 5 comparisons, one for each of the other 5 items. Pass 2 makes 4, then 3, 2 and 1: 5 + 4 + 3 + 2 + 1 = **15**. That’s n × (n − 1) ÷ 2 = 6 × 5 ÷ 2.", wrongs:[
           {v:36, tol:0, why:"That’s 6 × 6. Each pass compares only against the items not yet sorted, and that number shrinks by one each pass."},
           {v:30, tol:0, why:"That’s 6 × 5, which counts every pair twice. Each pair is compared at most once: divide by 2."},
           {v:6, tol:0, why:"That’s one comparison per item. Finding the smallest of the rest needs a comparison with each of the remaining items."},
@@ -537,13 +537,13 @@ ICA.addUnit({
           "Text is sorted character by character, by each character’s code number. That gives two surprises:",
           {code:['print(sorted(["pear", "apple", "Banana"]))','print(sorted(["10", "9", "100"]))'].join("\n"), lang:"py", label:"Two surprises", pylab:"pl-hello"},
           {ex:"['Banana', 'apple', 'pear']\n['10', '100', '9']", label:"What it prints", mono:true},
-          {list:["**Capitals come first.** Every capital letter A to Z comes before every lowercase letter, so `\"Banana\"` comes before `\"apple\"`.", "**Numbers stored as text sort as text.** The first characters are compared first: “1” comes before “9”, just as “ant” comes before “bee”. “10” comes before “100” because it is shorter and otherwise the same. Data read from files often arrives as text, so this catches people out (Unit 10’s CSV lesson converts values for exactly this reason)."]},
+          {list:["**Capitals come first.** Every capital letter A to Z comes before every lowercase letter, so `\"Banana\"` comes before `\"apple\"`.", "**Numbers stored as text sort as text.** The first characters are compared first: “1” comes before “9”, just as “ant” comes before “bee”. “10” comes before “100” because it is shorter and otherwise the same. Data read from files often arrives as text, so this often surprises people (Unit 10’s CSV lesson converts values for exactly this reason)."]},
           {h:"Your turn 2"},
           "Predict first, then type and run: `print(sorted([\"cat\", \"Dog\", \"ant\", \"Bee\"]))`. Capitals first, then lowercase, so you should see `['Bee', 'Dog', 'ant', 'cat']`."
         ]},
       {h:"Sorting by what you choose: key functions", body:[
           "To sort by something other than the plain value, give `sorted()` a [[alg-key-function|key function]]: a function that takes one item and returns the value to sort it by. Python calls it once for each item and sorts by the results. The items themselves don’t change.",
-          "You pass the function’s **name**, without brackets. `len` is the function you know. `str.lower` is the `.lower()` method from Unit 8, written with `str.` in front so it can be passed by name. `int` turns text into a number:",
+          "You pass the function’s **name**, without parentheses. `len` is the function you know. `str.lower` is the `.lower()` method from Unit 8, written with `str.` in front so it can be passed by name. `int` turns text into a number:",
           {code:['fruit = ["pear", "apple", "Banana"]','print(sorted(fruit))','print(sorted(fruit, key=str.lower))','print(sorted(fruit, key=len))','print(sorted(["10", "9", "100"], key=int))'].join("\n"), lang:"py", label:"Four keys", pylab:"pl-hello"},
           {ex:"['Banana', 'apple', 'pear']\n['apple', 'Banana', 'pear']\n['pear', 'apple', 'Banana']\n['9', '10', '100']", label:"What it prints", mono:true},
           {list:["`key=str.lower` compares `\"banana\"`, `\"apple\"` and `\"pear\"`, but the result keeps the original words with their capitals.", "`key=len` compares the lengths 4, 5 and 6, so the shortest word comes first.", "`key=int` compares the numbers 10, 9 and 100. The result is still a list of strings."]},
@@ -559,10 +559,10 @@ ICA.addUnit({
           {h:"Your turn 3"},
           "Write a key function that sorts words by their **last letter**. `word[-1]` is the last character of a string (Unit 8). Type it in the Scratchpad:",
           {ol:["Type `def last_letter(word):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `return word[-1]` and press [[kbd:Enter]] twice.", "Tap **⌫** once. Type `words = [\"kiwi\", \"plum\", \"fig\", \"lime\"]` and press [[kbd:Enter]].", "Type `print(sorted(words, key=last_letter))`."]},
-          "Run it. The last letters are i, m, g and e, so you should see `['lime', 'fig', 'kiwi', 'plum']`. If you see a `TypeError`, check that you wrote `key=last_letter` with no brackets after the name."
+          "Run it. The last letters are i, m, g and e, so you should see `['lime', 'fig', 'kiwi', 'plum']`. If you see a `TypeError`, check that you wrote `key=last_letter` with no parentheses after the name."
         ]},
       {h:"Tuples and stable sorting", body:[
-          "Pairs of values are often stored as **tuples**. A {{py-lists|tuple}} is written with round brackets, such as `(\"Hana\", 31)`. It works like a list that can’t be changed: you read its items by position, starting at 0.",
+          "Pairs of values are often stored as **tuples**. A {{py-lists|tuple}} is written with parentheses, such as `(\"Hana\", 31)`. It works like a list that can’t be changed: you read its items by position, starting at 0.",
           {code:['runner = ("Hana", 31)','print(runner[0])','print(runner[1])'].join("\n"), lang:"py", label:"Reading a tuple", pylab:"pl-hello"},
           {ex:"Hana\n31", label:"What it prints", mono:true},
           "Python’s sorting is [[alg-stable-sort|stable]]: items with equal keys keep the order they had before. Watch Tomás and Mei, who both ran 28 minutes, and Hana and Sione, who both ran 31:",
@@ -576,7 +576,7 @@ ICA.addUnit({
           {lab:"pl-sortkey", t:"The **Sort books by pages** challenge: longest first, ties in their original order"}
         ]},
       {h:"Common misconceptions", body:[
-          {list:["**“`sorted()` and `.sort()` are the same.”** `sorted()` returns a new list and leaves the old one alone; `.sort()` changes the list and returns `None`.", "**“Sorting text is alphabetical.”** It’s by character codes: capitals first, and digits compared one character at a time. Use `key=str.lower` or `key=int` to get the order people expect.", "**“`key=len()` with brackets.”** Pass the function itself, `key=len`. With brackets, Python tries to call `len` straight away, with nothing to measure, and stops with a TypeError.", "**“A key function changes the items.”** It only decides the order. The result holds the original items.", "**“Sorting scrambles items that tie.”** Python’s sort is stable: ties keep their original order."]}
+          {list:["**“`sorted()` and `.sort()` are the same.”** `sorted()` returns a new list and leaves the old one alone; `.sort()` changes the list and returns `None`.", "**“Sorting text is alphabetical.”** It’s by character codes: capitals first, and digits compared one character at a time. Use `key=str.lower` or `key=int` to get the order people expect.", "**“The key needs parentheses: `key=len()`.”** Pass the function itself, `key=len`. With parentheses, Python tries to call `len` straight away, with nothing to measure, and stops with a TypeError.", "**“A key function changes the items.”** It only decides the order. The result holds the original items.", "**“Sorting scrambles items that tie.”** Python’s sort is stable: ties keep their original order."]}
         ]}
     ],
    try:[
@@ -612,7 +612,7 @@ ICA.addUnit({
           "\n    ",
           {t:"return person[2]", flag:true, why:"Positions start at 0, so the age is `person[1]`. A two-item tuple has no position 2: IndexError."},
           "\n",
-          {t:"print(sorted(people, key=by_age()))", flag:true, why:"With brackets, Python calls `by_age` straight away with no person, and stops with a TypeError. Pass the name: `key=by_age`."}
+          {t:"print(sorted(people, key=by_age()))", flag:true, why:"With parentheses, Python calls `by_age` straight away with no person, and stops with a TypeError. Pass the name: `key=by_age`."}
         ]}
     ],
    apply:{intro:"Sort real data the Python way.", tasks:[
@@ -699,7 +699,7 @@ ICA.addUnit({
           {ex:"1000 0.019 seconds\n2000 0.071 seconds\n4000 0.279 seconds", label:"One run (your times will differ)", mono:true},
           "Work out the ratio of each time to the one before it: 0.071 ÷ 0.019 is about 3.7, and 0.279 ÷ 0.071 is about 3.9. Each time the list doubles, the time goes up about **four** times, just as the n² step count predicts. Real timings wobble, so the ratios are close to 4 rather than exactly 4.",
           {h:"Your turn 5"},
-          "Open `doubling_test.py` with **Try in Python Lab** and run it twice. Work out your ratios with a calculator. Are they near 4? On a slow phone, if the Lab stops the program after 4 seconds, change the sizes to `[500, 1000, 2000]`."
+          "Open `doubling_test.py` with **Try in Python Lab** and run it twice. Work out your ratios with a calculator. Are they near 4? On a slow device, if the Lab stops the program after 4 seconds, change the sizes to `[500, 1000, 2000]`."
         ]},
       {h:"Hidden loops and sets", body:[
           "You can often see the growth just by looking at the loops:",
@@ -715,7 +715,7 @@ ICA.addUnit({
           {code:['def has_duplicate_slow(items):','    for i in range(len(items)):','        for j in range(i + 1, len(items)):','            if items[i] == items[j]:','                return True','    return False','','def has_duplicate_fast(items):','    seen = set()','    for item in items:','        if item in seen:','            return True','        seen.add(item)','    return False'].join("\n"), lang:"py", label:"Two duplicate checkers"},
           "Both give the same answers. The first compares every pair: a nested loop, O(n²). The second remembers what it has seen in a set, and each `in` check is O(1), so the whole function is O(n). One run on a laptop, with the same Python the Lab uses and lists that had no duplicates (the worst case), gave these times. Yours will differ:",
           {table:[["Items", "Slow (nested loops)", "Fast (set)"], ["1,000", "0.014 s", "0.0001 s"], ["2,000", "0.066 s", "0.0003 s"], ["4,000", "0.367 s", "0.0003 s"]]},
-          "The slow one roughly quadruples each time; the fast one barely moves. Same answers, very different futures.",
+          "The slow one roughly quadruples each time; the fast one barely moves. Both give the same answers, but only the slow one gets much worse as the data grows.",
           {tip:"When you see `if x in big_list:` inside a loop, ask: could `big_list` be a set or a dictionary instead? It is one of the most common speed fixes in real Python code."},
           {lab:"pl-duplicates", t:"The **Spot a duplicate, fast** challenge: replace a nested loop with a set"}
         ]},
@@ -763,7 +763,7 @@ ICA.addUnit({
           {t:"`start = time.perf_counter()`, then load the file, then `clean(rows)`, then `print(time.perf_counter() - start)`", why:"This also times loading the file, so the result isn’t the time for `clean` alone."},
           {t:"`print(len(rows))` before and after `clean(rows)`", why:"That shows how many rows there are, not how long anything took."}
         ]},
-      {id:"t2u11-l4-x5", type:"spot", after:5, q:"Kenji’s script finds which new sign-ups were already members. With 50,000 of each it takes ages. Tap the line that makes it slow.", ask:"the slow part", mono:true, parts:[
+      {id:"t2u11-l4-x5", type:"spot", after:5, q:"Kenji’s script finds which new sign-ups were already members. With 50,000 of each it takes a very long time. Tap the line that makes it slow.", ask:"the slow part", mono:true, parts:[
           {t:"old = load_members()   # a list", flag:false, why:"Loading the list happens once: O(n). Not the problem on its own."},
           "\n",
           {t:"common = []", flag:false, why:"Making an empty list takes no time worth measuring."},
@@ -937,15 +937,14 @@ ICA.addUnit({
    learn:[
       {h:"Simulation: let the computer roll the dice", body:[
           {lead:"A simulation is a program that imitates a real process, often one with chance in it. You see what tends to happen without doing it thousands of times for real."},
-          "The π section is optional.",
           "That is a [[alg-simulation|simulation]]. You met the `random` module in {{py-modules|Unit 8}}: `random.randint(1, 6)` rolls a die, and it includes both 1 and 6.",
           "Computers can’t really be random. Python’s random numbers are [[alg-pseudo-random|pseudo-random]]: a formula produces a long sequence of numbers that looks random. The [[alg-seed|seed]] decides where in that sequence Python starts. `random.seed(7)` sets the seed to 7. **Same seed, same “random” numbers, every run:**",
           {code:['import random','','random.seed(7)','print(random.randint(1, 6), random.randint(1, 6), random.randint(1, 6))','random.seed(7)','print(random.randint(1, 6), random.randint(1, 6), random.randint(1, 6))'].join("\n"), lang:"py", label:"A seed repeats the numbers", pylab:"pl-hello"},
           {ex:"3 2 4\n3 2 4", label:"What it prints (Python 3.13 and 3.14)", mono:true},
-          "Setting the seed to 7 again restarts the same sequence, so the second line repeats the first. That is useful for testing and for sharing results: anyone who runs your program on the same Python version gets your numbers. (Python’s documentation warns that most `random` functions can change between versions, so a newer Python may give different numbers for the same seed.) Without a seed, Python picks a different starting point each run.",
+          "Setting the seed to 7 again restarts the same sequence, so the second line repeats the first. That is useful for testing and for sharing results: anyone who runs your program on the same Python version gets your numbers. Without a seed, Python picks a different starting point each run.",
           {h:"Your turn 1"},
           "Type the program in the Scratchpad and run it twice. Both runs should show `3 2 4` twice. Then delete **both** `random.seed(7)` lines and run it a few more times: now the numbers change every run.",
-          {tip:"Python’s documentation says its `random` module can change its formulas between versions, so a seed gives the same numbers on the same Python version. The Lab runs Python 3.14."},
+          {tip:"Python’s documentation says its `random` module can change its formulas between versions, so a seed gives the same numbers only on the same Python version. A newer Python may give different numbers for the same seed. The Lab runs Python 3.14."},
           {warn:"Python’s documentation also warns that the `random` module must not be used for security, such as passwords or secret links. Use the `secrets` module for that."}
         ]},
       {h:"Counting the results", body:[
@@ -956,7 +955,7 @@ ICA.addUnit({
           {h:"Your turn 2"},
           "Type `dice.py` in the Scratchpad:",
           {ol:["Type `import random` and press [[kbd:Enter]] twice. Type `random.seed(7)` and press [[kbd:Enter]].", "Type `counts = {}` and press [[kbd:Enter]].", "Type `for roll in range(6000):` and press [[kbd:Enter]]. The Lab adds four spaces.", "Type `face = random.randint(1, 6)` and press [[kbd:Enter]].", "Type `counts[face] = counts.get(face, 0) + 1` and press [[kbd:Enter]] twice.", "Tap **⌫** once. Type `for face in range(1, 7):` and press [[kbd:Enter]].", "Type `print(face, counts[face])`."]},
-          "Run it and compare with the output above. Then change `6000` to `60` and run again. With only 60 rolls, the counts are much further from even. Fewer rolls, more chance."
+          "Run it and compare with the output above. Then change `6000` to `60` and run again. With only 60 rolls, the counts are much further from even. With fewer rolls, chance has a bigger effect."
         ]},
       {h:"Monte Carlo: estimate by trying many times", body:[
           "The [[alg-monte-carlo|Monte Carlo method]] estimates an answer by running a random experiment many times and counting the results. The question from the warm-up: if you roll a die 4 times, what is the chance of at least one six?",
@@ -1015,7 +1014,7 @@ ICA.addUnit({
           {t:"Run many more trials, such as 100,000, and see where the estimate settles", ok:true, why:"Right. More trials usually bring a Monte Carlo estimate closer to the true value, as the “at least one six” example showed."},
           {t:"Switch to recursion, which is more accurate", why:"Recursion is a way of structuring code; it doesn’t change how good the estimate is."}
         ]},
-      {id:"t2u11-l5-x7", type:"number", after:4, q:"Optional (π section). In a Monte Carlo run, 1,572 of 2,000 random points in the square land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
+      {id:"t2u11-l5-x7", type:"number", after:4, q:"This question is about the optional π section. In a Monte Carlo run, 1,572 of 2,000 random points in the square land inside the quarter circle. What estimate of π does that give? Give three decimal places.", answer:3.144, tol:0.005, unit:"", why:"The share inside is 1,572 ÷ 2,000 = 0.786, which estimates π ÷ 4. So π ≈ 4 × 0.786 = **3.144**.", wrongs:[
           {v:0.786, tol:0.001, why:"That’s the share of points inside, which estimates π ÷ 4. Multiply by 4."},
           {v:1.572, tol:0.001, why:"That’s the share times 2. The quarter circle is π ÷ 4 of the square, so multiply the share by 4."}
         ]},
@@ -1169,7 +1168,7 @@ ICA.addUnit({
               ["`sorted(rows, key=by_price, reverse=True)`", "Most expensive first, with your own key function"],
               ["`sorted(d, key=d.get, reverse=True)`", "Dictionary keys, largest value first"]
             ]},
-          "A **key function** takes one item and returns what to sort it by; pass its name without brackets. `items.sort()` returns `None`, so never write `items = items.sort()`.",
+          "A **key function** takes one item and returns what to sort it by; pass its name without parentheses. `items.sort()` returns `None`, so never write `items = items.sort()`.",
           "Selection sort always makes n(n − 1)/2 comparisons. Insertion sort makes about half that on random data, the same on reversed data, and only n − 1 on data that’s already sorted. Both are O(n²): ten times the data, about a hundred times the work.",
           "Python’s sort is **stable**: items with equal keys keep their original order. That lets you sort by several things in turn: sort by the less important key first, then by the more important one."
         ], pro:["Python’s documentation (“Sorting Techniques”) guarantees stability, says the key function is called exactly once per item, and notes that `reverse=True` keeps stability. It says the Timsort algorithm Python uses can take advantage of order already present in the data. Python’s page on the time complexity of built-in types lists `list.sort()` as O(n log n) in the worst case and O(n) comparisons for input that is already sorted or reverse-sorted.", "O(n log n) is the best possible worst case for any sort that works only by comparing items. Classic O(n log n) algorithms are merge sort and heapsort; quicksort is O(n log n) on average but O(n²) in its worst case. Insertion sort is still used inside fast hybrids, because it beats them on short or nearly sorted runs.", "Comparison keys: tuples compare item by item, so `key=lambda r: (r[\"year\"], r[\"name\"])` sorts by year, then name. For descending numbers inside an ascending sort you can negate a numeric key. `functools.cmp_to_key` adapts an old-style comparison function.", "Mixed types can’t be compared in Python 3: `sorted([3, \"2\"])` raises a TypeError. Text order is by Unicode code point, not dictionary order in any language; for language-aware ordering (accents, local alphabets) look at `locale.strxfrm` or a library such as PyICU."]}, related:["searching-algorithms", "algorithm-efficiency", "py-lists", "py-dicts", "py-functions"], read:[{book:"ics", where:"Chapter 3, Section 3.5 “Sample Algorithms by Problem”: “Sorting”"}, {book:"thinkpy", where:"Chapter 9, “Lists”"}], sources:[
@@ -1203,7 +1202,7 @@ ICA.addUnit({
       ], checked:"2026-11"},
 
    {id:"recursion-basics", title:"Recursion: functions that call themselves", aka:["recursion", "recursive function", "base case", "recursive case", "call stack", "RecursionError", "factorial"], tags:["algorithms", "python", "functions"], summary:"A recursive function solves a smaller copy of its own problem; it needs a base case, and Python limits how deep the calls can go.", levels:{starter:[
-          "**Recursion** is when a function calls itself to solve a smaller version of the same problem. Like asking the person in front of you in a line for their place, who asks the person in front of them, until the first person says “1”.",
+          "**Recursion** is when a function calls itself to solve a smaller version of the same problem. It is like asking the person in front of you in a line for their place, who asks the person in front of them, until the first person says “1”.",
           "Every recursive function needs a **base case**, a simple input it answers directly (such as 0, 1 or an empty list), and a **recursive case** that calls the function on a smaller input, getting closer to the base case each time.",
           "Without a base case, the calls never stop, and Python ends the program with a `RecursionError`.",
           "Recursion is natural for things inside things: lists inside lists, folders inside folders, family trees. For simple repetition, a loop is usually clearer.",
@@ -1271,7 +1270,7 @@ ICA.addUnit({
    {id:"alg-call-stack", term:"Call stack", def:"Python’s record of the function calls in progress. Each call adds a frame with its own variables; the newest call finishes first.", codex:"recursion-basics"},
    {id:"alg-simulation", term:"Simulation", def:"A program that imitates a real process, often using random numbers, to see what tends to happen. Its results depend on its assumptions.", codex:"simulation-random"},
    {id:"alg-pseudo-random", term:"Pseudo-random numbers", def:"Numbers made by a formula that look random but come from a fixed sequence. Python’s random module makes them; they are not safe for passwords.", codex:"simulation-random"},
-   {id:"alg-seed", term:"Seed (random)", def:"The starting value for a pseudo-random sequence. Using the same seed, such as random.seed(7), gives the same numbers every run.", codex:"simulation-random"},
+   {id:"alg-seed", term:"Seed (random)", def:"The starting value for a pseudo-random sequence. Using the same seed, such as random.seed(7), gives the same numbers every run on the same Python version.", codex:"simulation-random"},
    {id:"alg-monte-carlo", term:"Monte Carlo method", def:"Estimating an answer by running a random experiment many times and counting the results. More trials usually give a closer estimate.", codex:"simulation-random"}
   ],
   bank:[
@@ -1414,7 +1413,7 @@ ICA.addUnit({
         {t:"Neither: sorted data makes both slower", why:"Sorted data is insertion sort’s best case."}
       ]},
    {id:"t2u11-q24", lesson:"t2u11-l6", level:2, q:"`def by_price(item): return item[\"price\"]`. Which line sorts the list `menu` of dictionaries from cheapest to most expensive?", options:[
-        {t:"`sorted(menu, key=by_price())`", why:"With brackets, Python calls `by_price` straight away, with no item, and stops with a TypeError. Pass the function itself."},
+        {t:"`sorted(menu, key=by_price())`", why:"With parentheses, Python calls `by_price` straight away, with no item, and stops with a TypeError. Pass the function itself."},
         {t:"`sorted(menu[\"price\"])`", why:"`menu` is a list, so it can’t be indexed with `\"price\"`: TypeError."},
         {t:"`sorted(menu, key=by_price)`", ok:true, why:"Right. Python calls `by_price` on each dictionary and sorts by the prices it returns."},
         {t:"`menu.sort(by_price)`", why:"`.sort()` only accepts `key` and `reverse` by name. It must be `menu.sort(key=by_price)`."}

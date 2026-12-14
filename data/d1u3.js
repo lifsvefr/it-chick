@@ -380,7 +380,7 @@ ICA.addUnit({
   /* ===================== LESSON 3 · Value and texture ===================== */
   {id:"d1u3-l3", title:"Value and texture", minutes:80,
    hook:{q:"A poster uses red text on a green background. The two colors look very different. When it is photocopied in black and white, what is most likely to happen to the text?", options:["It nearly disappears","It becomes easier to read","It stays exactly as clear as before"], answer:0,
-     reveal:"**It nearly disappears**, if the red and the green are about equally light or dark. A photocopier keeps only lightness, and so does the eye of someone who can’t tell red from green. Designers call lightness **value**. This lesson shows why value matters more for reading than the colors themselves, and how to use texture without losing clarity."},
+     reveal:"**It nearly disappears**, if the red and the green are about equally light or dark. A photocopier keeps only lightness. Someone who can’t tell red from green also has to rely mostly on lightness to tell these two colors apart. Designers call lightness **value**. This lesson shows why value matters more for reading than the colors themselves, and how to use texture without losing clarity."},
    goals:[
      "Explain value and value contrast, and why value matters for reading",
      "Check a design with a grayscale test and a contrast checker",
@@ -492,7 +492,7 @@ ICA.addUnit({
     ]},
     {id:"d1u3-l3-x2", after:1, type:"mcq", q:"A poster has red text on a green background, and both colors are about equally dark. Who is likely to have trouble reading it?", options:[
       {t:"Only people reading it in a hurry", why:"The problem is the colors’ values, not the reader’s speed."},
-      {t:"People with red–green color blindness, and anyone with a gray copy", ok:true, why:"Both see mainly value, and the two values are almost the same."},
+      {t:"People with red–green color blindness, and anyone with a gray copy", ok:true, why:"A gray copy shows only value, and people with red–green color blindness must rely mostly on value to tell these colors apart. Here the two values are almost the same."},
       {t:"Nobody, because red and green are opposite colors on the color wheel", why:"Different hues can still have the same value, and then the contrast is weak."},
       {t:"Only people who read it on a phone screen", why:"The problem appears in print and on screens."}
     ]},
@@ -503,7 +503,7 @@ ICA.addUnit({
       {t:"A very pale gray with a ratio of 1.6:1", why:"This is close to no contrast at all."}
     ]},
     {id:"d1u3-l3-x4", after:3, type:"sort", q:"Sort each pair by its value contrast.", buckets:["Strong value contrast","Weak value contrast"], items:[
-      {t:"Black text on white", b:0, why:"The darkest and the lightest values."},
+      {t:"Black text on white", b:0, why:"These are the darkest and the lightest values."},
       {t:"Yellow text on white", b:1, why:"Yellow is a very light color, close to white."},
       {t:"White text on dark green", b:0, why:"It puts very light text on a very dark color."},
       {t:"Red text on a green of the same darkness", b:1, why:"The hues are different, but the value is the same."},
@@ -829,7 +829,7 @@ ICA.addUnit({
     ]},
     {id:"d1u3-l5-x6", after:6, type:"mcq", q:"An online form shows required fields only by making their labels red. What does WCAG 2.2 say about this?", options:[
       {t:"It is fine if the red is bright enough", why:"The problem is using color as the only signal, however bright."},
-      {t:"Color can’t be the only signal; add a word or a symbol", ok:true, why:"Success Criterion 1.4.1, Use of Color."},
+      {t:"Color can’t be the only signal; add a word or a symbol", ok:true, why:"This is Success Criterion 1.4.1, Use of Color. Add a word or a symbol, such as “required” or a star with a note."},
       {t:"Required fields must always be green", why:"WCAG doesn’t set colors for this."},
       {t:"WCAG has no rules about forms", why:"Several WCAG rules apply to forms, including this one."}
     ]},
@@ -962,7 +962,7 @@ ICA.addUnit({
     {id:"d1u3-l6-x2", after:0, type:"order", q:"For a typical concert poster, put these in a sensible order of hierarchy, from first seen to last.", items:[
       {t:"The band’s name", why:"It is what most people decide on."},
       {t:"The date and the place", why:"People who are interested need these next."},
-      {t:"Ticket price and website", why:"Useful for people who stop and read."},
+      {t:"Ticket price and website", why:"These are useful for people who stop and read."},
       {t:"Sponsors’ logos", why:"They are usually the least important part for the reader."}
     ]},
     {id:"d1u3-l6-x3", after:1, type:"mcq", q:"On a poster, the date is lost among the small details. You want it at level 2, but not bigger than the title. What is the best change?", options:[
@@ -1142,13 +1142,13 @@ ICA.addUnit({
       {t:"Each line aligned differently, for interest", why:"That makes reading very hard."}
     ]},
     {id:"d1u3-l7-x4", after:3, type:"mcq", q:"A play triangle is centered in a round button by its box, but it looks too far to the left. What should you do?", options:[
-      {t:"Nudge it a little to the right, toward its point", ok:true, why:"Optical alignment: the triangle’s weight is on its flat side."},
+      {t:"Nudge it a little to the right, toward its point", ok:true, why:"This is optical alignment. Most of the triangle’s area is near its flat side, so centering its box makes it look too far left."},
       {t:"Leave it, because the numbers say it is centered", why:"People see the design, not the numbers."},
       {t:"Make the button square instead of round", why:"The triangle would still look off-center."},
       {t:"Replace the triangle with the word “Play”", why:"The symbol is fine; it just needs nudging."}
     ]},
     {id:"d1u3-l7-x5", after:6, type:"mcq", q:"On a paper form, the label “Phone” is exactly halfway between the phone box and the email box. What is the problem?", options:[
-      {t:"People can’t tell which box the label belongs to", ok:true, why:"Proximity: a label must be clearly closer to its own box."},
+      {t:"People can’t tell which box the label belongs to", ok:true, why:"This breaks proximity. A label must be clearly closer to its own box than to any other."},
       {t:"The label should be in capital letters so that it stands out more clearly from the boxes", why:"Capitals don’t solve the grouping problem."},
       {t:"The boxes should be larger", why:"Box size doesn’t fix which label belongs where."},
       {t:"There is no problem, because people can guess", why:"Guessing causes errors on forms."}
@@ -1274,7 +1274,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u3-l8-s1", start:"social-square", textLabel:"Your brief", t:"Your turn 3: a series of three posts",
        prompt:"Turn the repair café post into a weekly template, then make three posts with it. Keep the layout, typeface, sizes and colors the same, and change only the week’s topic, its symbol and one accent. Save each post as a version.",
-       text:"**A series of three posts.**\n\nThe Repair Café posts every week about what volunteers can fix.\n\n**Every post keeps:** Repair Café · Sunday · 1 to 4 p.m. · Library hall\n\n**Week 1:** “This week: lamps and radios”, with the light bulb symbol.\n**Week 2:** “This week: bicycles”, with the bicycle symbol.\n**Week 3:** “This week: clothes and bags”, with the shopping bag symbol.\n\n**Your job:**\n1. Design week 1. Decide where the title, the topic, the symbol and the facts go, and keep that layout for all three.\n2. Use **＋ Symbol** for the symbol, in the same size and position every week.\n3. Change only the topic line, the symbol, and one accent color if you like (for example the band: select the picture and use **Pattern colors → Custom**).\n4. Tap **☆ Save version** after each week, and name it *Week 1*, *Week 2* or *Week 3*.\n5. Compare: under one version, choose **Compare with…** and pick another. Do they look like one family? For all three at once, look at the small pictures in the version list, or tap **Export PNG** for each week and view them together in your phone’s gallery.",
+       text:"**A series of three posts.**\n\nThe Repair Café posts every week about what volunteers can fix.\n\n**Every post keeps:** Repair Café · Sunday · 1 to 4 p.m. · Library hall\n\n**Week 1:** “This week: lamps and radios”, with the light bulb symbol.\n**Week 2:** “This week: bicycles”, with the bicycle symbol.\n**Week 3:** “This week: clothes and bags”, with the shopping bag symbol.\n\n**Your job:**\n1. Design week 1. Decide where the title, the topic, the symbol and the facts go, and keep that layout for all three.\n2. Use **＋ Symbol** for the symbol, in the same size and position every week.\n3. Change only the topic line, the symbol, and one accent color if you like (for example the band: select the picture, and under **Pattern colors** tap **Custom**).\n4. Tap **☆ Save version** after each week, and name it *Week 1*, *Week 2* or *Week 3*.\n5. Compare: under one version, choose **Compare with…** and pick another. Do they look like one family? For all three at once, look at the small pictures in the version list, or tap **Export PNG** for each week and view them together in your phone’s gallery.",
        rubric:["All three posts use the same layout, typeface and sizes","The title and facts stay in the same places every week","The symbol is the same size and in the same place every week","Only the topic, the symbol and at most one accent color change","I saved all three posts as versions"]},
       "A model is at the start of the next part."
     ]},
@@ -1311,7 +1311,7 @@ ICA.addUnit({
     ]},
     {id:"d1u3-l8-x4", after:4, type:"mcq", q:"Which description fits “unity with variety”?", options:[
       {t:"Nine identical squares in a grid", why:"That is unity with no variety: monotony."},
-      {t:"Circles of several sizes in one color, with one accent", ok:true, why:"One family of shapes, varied in size, with one break."},
+      {t:"Circles of several sizes in one color, with one accent", ok:true, why:"It is one family of shapes, varied in size, with one break."},
       {t:"A circle, a triangle, a wavy line and a star, each in a different color and at a different angle", why:"Nothing is shared, so it is chaotic."},
       {t:"A blank page", why:"A blank page has neither unity nor variety to judge."}
     ]},
@@ -1431,7 +1431,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Ratio 1.5: 12 → 18 → 27 → 40.5 pt\nRatio 1.25: 12 → 15 → 18.75 → about 23.4 pt\n\nCheck: 40.5 ÷ 12 = 3.375, so yes, more than three times.", label:"Answers to Your turn 2"},
+      {ex:"Ratio 1.5: 12, 18, 27 and 40.5 pt\nRatio 1.25: 12, 15, 18.75 and about 23.4 pt\n\nCheck: 40.5 ÷ 12 = 3.375, so yes, more than three times.", label:"Answers to Your turn 2"},
       "The 1.5 scale suits a festival poster, with bold steps that work from a distance. The 1.25 scale suits a museum guide, which people read up close and where calm matters more than drama. If you got 18, 24 and 30 for the first scale, you **added** 6 each time instead of **multiplying** by 1.5. A ratio multiplies, so the steps grow as the sizes grow. In practice you round to easy numbers, such as 40 instead of 40.5."
     ]},
     {h:"Scale for drama", body:[
@@ -1445,7 +1445,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Background: pale cream.\nA huge green leaf symbol, about two thirds of the page wide, cut off by the right and top edges.\nLeft side, lower half: “Tiny Plants Fair” in bold, 40 pt, on two lines.\nBelow it, 18 pt: “Cactus, moss, succulents and miniature gardens”.\nBottom left, 12 pt, grouped: “Sunday, May 3 · 10 a.m.–3 p.m.”, “Glasshouse Hall, Botanic Gardens”, “Free entry”.\nOne very small leaf symbol, the size of the small text, next to the date: a tiny joke against the huge leaf.", label:"Model answer to Your turn 3"},
-      "The scale contrast does three jobs. It makes the leaf the focal point. It tells a playful story: a huge leaf for tiny plants. And the cut-off edge makes the leaf feel even bigger. The text uses three steps of a 1.5 scale (12, 18, 27, 40): 40 for the title, 18 for the subtitle and 12 for the facts. Skipping 27 makes the jump to the title even bigger, so the levels are clear."
+      "The scale contrast does three jobs. It makes the leaf the focal point. It tells a playful story: a huge leaf for tiny plants. And the cut-off edge makes the leaf feel even bigger. The text uses three sizes from a 1.5 scale (12, 18, 27, 40): 40 for the title, 18 for the subtitle and 12 for the facts. Skipping 27 makes the jump to the title even bigger, so the levels are clear."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Making everything about the same size","Make one thing much bigger"],["Checking only at a zoomed-in size on screen","Check at real size and real viewing distance"],["Fine detail in something that will be seen small","Simplify for small sizes"],["Growing a picture in width and height to show double","Match the area to the value, or use bars"],["Adding the same amount to each size step","Multiply by a ratio, so the steps stay clear"]]}
@@ -1489,7 +1489,7 @@ ICA.addUnit({
     ]},
     {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what its size and distance call for.", pairs:[
       ["A billboard seen from a moving car","Very few words, very large","People have only seconds, from far away."],
-      ["A poster on a noticeboard","A title readable from a few steps away","People pass at walking distance."],
+      ["A poster on a bulletin board","A title readable from a few steps away","People pass at walking distance."],
       ["A phone app icon","One simple shape with no fine detail","It is tiny on the screen."],
       ["A museum label read up close","Longer text at a normal reading size","People stand close and read."]
     ]}
@@ -1759,7 +1759,7 @@ ICA.addUnit({
       {t:"Diagonal lines running from corner to corner", why:"Nothing in the figure lines up on a diagonal."}
     ]},
     {id:"d1u3-l12-x2", after:2, type:"mcq", q:"Which corrected sentence about Gestalt is the most accurate?", options:[
-      {t:"The principles describe how most people tend to group what they see", ok:true, why:"Tendencies, not guarantees: that is how researchers describe them."},
+      {t:"The principles describe how most people tend to group what they see", ok:true, why:"Researchers describe them as tendencies, not guarantees."},
       {t:"The principles were proven wrong, so designers shouldn’t use them", why:"Only Köhler’s brain-field theory was not supported; the grouping effects are."},
       {t:"The principles work the same way for every person, every time", why:"They vary between people and compete with each other."},
       {t:"The principles come from Gestalt therapy in the 1950s", why:"They come from perception research that began in 1912."}
@@ -1889,12 +1889,12 @@ ICA.addUnit({
       {t:"So the final poster can combine all three versions on one page", why:"You choose and improve one; you don’t paste three together."}
     ]},
     {id:"d1u3-l11-x3", after:1, type:"sort", q:"Review: is each one an element or a principle?", buckets:["Element","Principle"], items:[
-      {t:"Texture", b:0, why:"A surface quality you can see or feel."},
-      {t:"Hierarchy", b:1, why:"An order of importance, which arranges elements."},
+      {t:"Texture", b:0, why:"Texture is a surface quality you can see or feel, so it is an element."},
+      {t:"Hierarchy", b:1, why:"Hierarchy is an order of importance that arranges elements, so it is a principle."},
       {t:"Shape", b:0, why:"A shape is an area with an edge, so it is an element."},
       {t:"Proximity", b:1, why:"Proximity is a way of grouping by distance, so it is a principle."},
-      {t:"Value", b:0, why:"How light or dark something is."},
-      {t:"Rhythm", b:1, why:"Repetition with timing, which arranges elements."}
+      {t:"Value", b:0, why:"Value is how light or dark something is, so it is an element."},
+      {t:"Rhythm", b:1, why:"Rhythm is repetition with timing that arranges elements, so it is a principle."}
     ]},
     {id:"d1u3-l11-x4", after:3, type:"mcq", q:"A library needs a notice about its new rules. Which kind of composition usually suits it best?", options:[
       {t:"Calm and symmetrical, with clear hierarchy", ok:true, why:"Rules need a calm, trustworthy, readable layout."},
@@ -1903,9 +1903,9 @@ ICA.addUnit({
       {t:"None: rules notices don’t need composition", why:"Every design has a composition, planned or not."}
     ]},
     {id:"d1u3-l11-x5", after:5, type:"order", q:"Put these steps for comparing your three versions in a sensible order.", items:[
-      {t:"Squint test each version", why:"A quick check of what stands out, with no one else needed."},
+      {t:"Squint test each version", why:"It is a quick check of what stands out, and you need no one else for it."},
       {t:"Five-second test with another person", why:"Then check what real people remember."},
-      {t:"Go through the rubric and the toolbox table", why:"A detailed check, row by row."},
+      {t:"Go through the rubric and the toolbox table", why:"This is a detailed check, row by row."},
       {t:"Star the strongest and write why", why:"You judge last, against the job, and give a reason."}
     ]},
     {id:"d1u3-l11-x6", after:5, type:"mcq", q:"In a five-second test, your tester remembers “Community Fridge” but not “Take what you need”, which you meant as level 1. What should you do?", options:[
@@ -2067,11 +2067,11 @@ ICA.addUnit({
      {t:"The copier is broken", why:"Any gray copy shows the same problem."},
      {t:"The text is too large", why:"Size isn’t the problem; value contrast is."}
    ]},
-   {id:"d1u3-cp04", lesson:"d1u3-l4", level:3, q:"A poster has a large photo on the left and nothing on the right, so it tips left. The designer can’t add another photo. What is a good fix?", options:[
+   {id:"d1u3-cp04", lesson:"d1u3-l4", level:3, q:"A poster has a large photo on the left and nothing on the right, so it tips left. The photo must stay on the left, and the designer can’t add another photo. What is a good fix?", options:[
      {t:"Place a compact, dark block of text toward the right edge", ok:true, why:"A smaller dark element far from the center can balance a big pale one."},
      {t:"Make the photo bigger so that it fills more of the left side", why:"That adds weight to the heavy side."},
      {t:"Add a thin pale line on the right", why:"It is too light to balance the photo."},
-     {t:"Center the photo and leave both sides empty", why:"That can work, but it isn’t balancing the existing layout."}
+     {t:"Center the photo and leave both sides empty", why:"The photo must stay on the left, so this breaks the brief."}
    ]},
    {id:"d1u3-cp05", lesson:"d1u3-l5", level:2, q:"An app screen has a gray “Pay now” button that looks just like the gray “Back” button. What should change first?", options:[
      {t:"Make “Pay now” stronger in several ways, and “Back” quieter", ok:true, why:"The main action should be the focal point, with more than one kind of contrast."},
@@ -2593,7 +2593,7 @@ ICA.addUnit({
      {t:"Ask the parent to use another device", why:"The design should work for everyone."}
    ]},
    {id:"d1u3-q29", lesson:"d1u3-l5", level:2, q:"Which emphasis plan is best for a short notice?", options:[
-     {t:"One line very large and bold; one line medium bold; the rest plain", ok:true, why:"Clear levels, with one focal point."},
+     {t:"One line very large and bold; one line medium bold; the rest plain", ok:true, why:"It gives clear levels, with one focal point."},
      {t:"Every line in bold capitals", why:"When everything shouts, nothing stands out."},
      {t:"Bold, italic, underline and red on the most important line", why:"Piling up signals looks like shouting."},
      {t:"No emphasis at all, so it looks calm", why:"Without emphasis, readers don’t know where to start."}
@@ -2680,7 +2680,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u3-q43", lesson:"d1u3-l8", level:1, q:"What is rhythm in design?", options:[
-     {t:"Repetition with timing: the spacing and size of repeated elements", ok:true, why:"Like beats in music."},
+     {t:"Repetition with timing: the spacing and size of repeated elements", ok:true, why:"It works like beats in music."},
      {t:"Music played with a design", why:"Visual rhythm is about repeated elements."},
      {t:"Using each element only once, so that nothing on the page ever repeats", why:"Rhythm needs repetition."},
      {t:"A random scatter of shapes", why:"Rhythm is organized, not random."}
@@ -2778,7 +2778,7 @@ ICA.addUnit({
      {t:"Balance and rhythm", why:"These are design principles, not grouping principles."}
    ]},
    {id:"d1u3-q59", lesson:"d1u3-l12", level:3, q:"Mei’s price table has columns close together and rows far apart, but she wants people to read across rows. Which fix uses the Gestalt principles best?", options:[
-     {t:"Put each row on a pale band and reduce the gaps between rows", ok:true, why:"Strengthen the grouping you want."},
+     {t:"Put each row on a pale band and reduce the gaps between rows", ok:true, why:"Common region and proximity both strengthen the row grouping you want."},
      {t:"Move the columns even closer", why:"That strengthens the wrong grouping."},
      {t:"Use a different color for every cell", why:"Random colors add noise."},
      {t:"Center all the text in every cell so that the rows look more even", why:"Alignment alone won’t fix the grouping."}
@@ -2892,7 +2892,7 @@ ICA.addUnit({
      {t:"Radial balance", why:"Nothing spreads from a center."},
      {t:"Texture", why:"Texture is a surface quality, not a way of grouping."}
    ]},
-   {id:"d1u3-q78", lesson:"d1u3-l13", level:3, q:"Your final poster: light gold text on deep navy, about 10:1. What can you say?", options:[
+   {id:"d1u3-q78", lesson:"d1u3-l13", level:3, q:"Your final poster has light gold text on deep navy, with a contrast of about 10:1. What can you say?", options:[
      {t:"It passes the 4.5:1 that WCAG asks for normal text", ok:true, why:"10:1 is well above 4.5:1."},
      {t:"It fails, because gold and navy are different hues", why:"Contrast depends on lightness, not hue."},
      {t:"It passes only if the text is very large", why:"10:1 passes for text of any size."},

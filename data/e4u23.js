@@ -180,7 +180,7 @@ ICA.addUnit({
    learn:[
     {h:"What national accounts measure", body:[
       {lead:"When a minister says “the economy grew by 4% last year”, a whole system of statistics stands behind that sentence. Graduate seminars, IMF reports and news stories all assume you can read it."},
-      "That system is the [[national-accounts|national accounts]], set out in an international manual, the [[system-of-national-accounts|System of National Accounts]] (SNA). The first version appeared in 1953. The current one, the **2025 SNA**, was adopted by the UN Statistical Commission on 5 March 2025. Countries are expected to bring it in over the following years. Its headline number is [[gdp|gross domestic product]] (GDP). GDP is the market value of all **final** goods and services produced within a country in a period, usually a year or a quarter.",
+      "That system is the [[national-accounts|national accounts]], set out in an international manual, the [[system-of-national-accounts|System of National Accounts]] (SNA). The first version appeared in 1953. The current one, the **2025 SNA**, was adopted by the UN Statistical Commission on March 5, 2025. Countries are expected to bring it in over the following years. Its headline number is [[gdp|gross domestic product]] (GDP). GDP is the market value of all **final** goods and services produced within a country in a period, usually a year or a quarter.",
       "“Final” matters. Wheat that becomes flour that becomes bread is counted once, as bread. Statisticians do this by adding up each producer’s [[value-added|value added]]: what it sells minus what it bought from other producers.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u23-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="20" y="10" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="33">Farmer sells wheat: 30</text><text class="s" x="34" y="53">bought nothing · value added 30</text><path class="d-ink" d="M170 66 V86" stroke-width="2" marker-end="url(#e4u23-l2-a)"/><rect class="d-gold" x="20" y="90" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="113">Miller sells flour: 50</text><text class="s" x="34" y="133">bought wheat 30 · value added 20</text><path class="d-ink" d="M170 146 V166" stroke-width="2" marker-end="url(#e4u23-l2-a)"/><rect class="d-lup" x="20" y="170" width="300" height="54" rx="8" stroke-width="2"/><text x="34" y="193">Baker sells bread: 90</text><text class="s" x="34" y="213">bought flour 50 · value added 40</text><rect class="d-panel" x="20" y="240" width="300" height="80" rx="8" stroke-width="2"/><text x="170" y="264" text-anchor="middle">GDP = 30 + 20 + 40 = 90</text><text class="s" x="170" y="286" text-anchor="middle">= the value of the final bread</text><text class="s" x="170" y="306" text-anchor="middle">Adding all sales (170) double-counts</text></svg>', alt:"Three boxes linked by downward arrows. The farmer sells wheat for 30, having bought nothing, so value added is 30. The miller buys the wheat for 30 and sells flour for 50, adding 20. The baker buys the flour for 50 and sells bread for 90, adding 40. A summary box says GDP equals 30 plus 20 plus 40, which is 90, the value of the final bread; adding all sales, 170, would double-count.", cap:"Value added along a chain (invented figures). GDP counts each stage’s contribution once."}
     ]},
@@ -498,9 +498,9 @@ ICA.addUnit({
     {h:"Case: the Asian crisis of 1997–98", body:[
       "Unit 2 read the 1997–98 crisis through rival IR theories, and Unit 16 compares it with other crises. Here are the economic mechanics. In the early 1990s Thailand, Indonesia, Korea and their neighbors grew fast. They kept their currencies pegged or tightly managed against the dollar. Banks and firms borrowed heavily abroad to fund property and investment. Much of it was **short-term and in dollars**, and much of it was unhedged. Thailand ran a large current account deficit.",
       {ol:[
-        "**Mid-1997**: speculative attacks on the baht. Thailand’s reserves ran low, and on 2 July it let the baht float. It fell sharply.",
+        "**Mid-1997**: speculative attacks on the baht. Thailand’s reserves ran low, and on July 2 it let the baht float. It fell sharply.",
         "**Contagion**: investors pulled money out of economies with similar weaknesses. These were Indonesia, Malaysia, the Philippines and Korea (see [[financial-contagion]] and [[sudden-stop]]). By early October the rupiah had lost about 30% of its value.",
-        "**Rescues**: IMF-supported packages for Thailand (approved 20 August 1997; about 17.2 billion dollars in all) and Indonesia (5 November 1997). Korea’s followed on 4 December 1997: about 58 billion dollars in all, about 21 billion of it from the IMF.",
+        "**Rescues**: IMF-supported packages for Thailand (approved August 20, 1997; about 17.2 billion dollars in all) and Indonesia (November 5, 1997). Korea’s followed on December 4, 1997: about 58 billion dollars in all, about 21 billion of it from the IMF.",
         "**Balance sheets**: as currencies fell, dollar debts swelled in local currency; firms and banks failed. In 1998 Indonesia’s GDP fell by about 13–14% and Korea’s by about 5–7%. The IMF’s early estimates were at the higher end; later revised data are lower.",
         "**Adjustment**: imports collapsed and current accounts swung into surplus within a year. Afterwards, the region built large reserves and the Chiang Mai swap network (Unit 13)."
       ]},
@@ -549,7 +549,7 @@ ICA.addUnit({
     {id:"e4u23-l4-x7", type:"spot", q:"A student’s account of the Asian crisis. Tap each sentence that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Before 1997 many banks and firms in the region had borrowed short-term in dollars.", flag:false, why:"Correct, and much of that borrowing was unhedged."},
       " ",
-      {t:"Thailand floated the baht on 2 July 1997, and it fell sharply.", flag:false, why:"Correct."},
+      {t:"Thailand floated the baht on July 2, 1997, and it fell sharply.", flag:false, why:"Correct."},
       " ",
       {t:"As local currencies fell, dollar debts became smaller in local currency, easing the crisis.", flag:true, why:"Wrong. A falling currency makes dollar debts larger in local currency. That balance-sheet effect deepened the crisis."},
       " ",
@@ -602,7 +602,7 @@ ICA.addUnit({
       {lead:"Almost every economic figure you quote in a seminar starts with a national statistics office or central bank. An international organization then collects it, checks it and sometimes adjusts it."},
       "Two databases cover most needs:",
       {list:[
-        "The IMF’s **[[world-economic-outlook|World Economic Outlook]]** (WEO) database is updated twice a year, in April and October, with the report of the same name. It covers GDP, inflation, unemployment, the current account and public finances from 1980. It adds **projections** for about five years ahead. The October 2026 edition was published on 13 October 2026.",
+        "The IMF’s **[[world-economic-outlook|World Economic Outlook]]** (WEO) database is updated twice a year, in April and October, with the report of the same name. It covers GDP, inflation, unemployment, the current account and public finances from 1980. It adds **projections** for about five years ahead. The October 2026 edition was published on October 13, 2026.",
         "The World Bank’s **[[world-development-indicators|World Development Indicators]]** (WDI) hold about 1,600 indicators for 217 economies, from GDP to school enrollment and emissions (see {{political-economic-datasets}}). WDI reports past values and not projections.",
         "For one country in depth, read the IMF’s [[article-iv-consultation|Article IV]] report, the regular check-up the Fund carries out with each member, usually every year. It contains tables, projections and the staff’s view of risks."
       ]},
@@ -905,7 +905,7 @@ ICA.addUnit({
      builder:[
       "**Nominal and real.** Nominal GDP uses current prices; real GDP uses the prices of a base year, so it moves only with quantities. The GDP deflator (nominal ÷ real) is a broad price index. Real growth ≈ nominal growth minus inflation for small numbers; divide for precision (1.10 ÷ 1.06 − 1 = 3.8%).",
       "**GDP and GNI.** GNI adds income residents receive from abroad and subtracts income paid to non-residents. It is lower than GDP where foreign owners take profits home and higher where residents earn a lot abroad.",
-      "**The manual.** National accounts follow the UN **System of National Accounts**. The first SNA appeared in 1953. The UN Statistical Commission adopted the 2025 SNA on 5 March 2025. It was released together with the IMF’s new balance of payments manual (BPM7), and countries are asked to bring both in by 2029–2030.",
+      "**The manual.** National accounts follow the UN **System of National Accounts**. The first SNA appeared in 1953. The UN Statistical Commission adopted the 2025 SNA on March 5, 2025. It was released together with the IMF’s new balance of payments manual (BPM7), and countries are asked to bring both in by 2029–2030.",
       "**Recession** is a broad fall in activity; two consecutive quarters of falling real GDP is a common rule of thumb, not a universal official definition."
      ],
      pro:[
@@ -1129,7 +1129,7 @@ ICA.addUnit({
     summary:"The economic mechanics of the 1997–98 crisis in Thailand, Indonesia and Korea, the IMF programs, and the debates about them.",
     levels:{
      starter:[
-      "In 1997 fast-growing economies in East and Southeast Asia were hit by a sudden flight of money. It began in Thailand, which let its currency, the baht, float on 2 July 1997 after its reserves ran low. The baht fell sharply, and panic spread to Indonesia, Malaysia, the Philippines and South Korea.",
+      "In 1997 fast-growing economies in East and Southeast Asia were hit by a sudden flight of money. It began in Thailand, which let its currency, the baht, float on July 2, 1997, after its reserves ran low. The baht fell sharply, and panic spread to Indonesia, Malaysia, the Philippines and South Korea.",
       "Picture a bank run on whole countries: lenders who had lent short-term in dollars all asked for their money back at once.",
       {key:"Pegged currencies plus short-term dollar debt turned a currency fall into a banking and economic collapse."}
      ],
@@ -1137,9 +1137,9 @@ ICA.addUnit({
       "**Vulnerabilities.** Currencies were pegged or tightly managed against the dollar. Banks and firms had borrowed heavily in foreign currency, short-term and unhedged. Financial supervision was weak. Thailand also had a large current account deficit.",
       {table:[
         ["Country","IMF-supported package","1998 output"],
-        ["Thailand","Approved 20 August 1997; total about 17.2 billion dollars","Sharp fall"],
-        ["Indonesia","Stand-by arrangement signed 5 November 1997","About −13% to −14%"],
-        ["Korea","Approved 4 December 1997; total about 58 billion dollars","About −5% to −7% (estimates differ)"]
+        ["Thailand","Approved August 20, 1997; total about 17.2 billion dollars","Sharp fall"],
+        ["Indonesia","Stand-by arrangement signed November 5, 1997","About −13% to −14%"],
+        ["Korea","Approved December 4, 1997; total about 58 billion dollars","About −5% to −7% (estimates differ)"]
       ]},
       "As currencies fell, dollar debts ballooned in local currency, firms and banks failed, and imports collapsed, so current accounts swung into surplus. The rupiah had lost about 30% of its value by early October 1997."
      ],
@@ -1163,7 +1163,7 @@ ICA.addUnit({
      builder:[
       {table:[
         ["Source","Best for","Note"],
-        ["IMF WEO","GDP, inflation, current account, debt; projections","Twice a year; October 2026 edition published 13 October 2026"],
+        ["IMF WEO","GDP, inflation, current account, debt; projections","Twice a year; October 2026 edition published October 13, 2026"],
         ["World Bank WDI","Long series on economy, society, environment","Free, CC BY 4.0; DataBank and API"],
         ["IMF Article IV reports","One country in depth, with staff views","Usually yearly"]
       ]},
@@ -1227,7 +1227,7 @@ ICA.addUnit({
    {id:"market-failure", term:"Market failure", def:"A situation in which a market left to itself does not use resources efficiently, for example because of pollution, public goods, market power or missing information.", codex:"price-interventions"},
    {id:"public-good", term:"Public good", def:"A good that people cannot easily be stopped from using and that one person’s use does not use up, such as street lighting or national defense. Markets tend to under-supply it.", codex:"price-interventions"},
    {id:"national-accounts", term:"National accounts", def:"The system of statistics that measures a country’s production, income and spending, including GDP.", codex:"national-accounts-gdp"},
-   {id:"system-of-national-accounts", term:"System of National Accounts (SNA)", def:"The UN’s international manual for national accounts. The 2025 SNA was adopted by the UN Statistical Commission on 5 March 2025.", codex:"national-accounts-gdp"},
+   {id:"system-of-national-accounts", term:"System of National Accounts (SNA)", def:"The UN’s international manual for national accounts. The 2025 SNA was adopted by the UN Statistical Commission on March 5, 2025.", codex:"national-accounts-gdp"},
    {id:"value-added", term:"Value added", def:"What a producer sells minus what it bought from other producers; GDP is the sum of value added across the economy.", codex:"national-accounts-gdp"},
    {id:"net-exports", term:"Net exports", def:"Exports minus imports: the part of the expenditure approach to GDP that reflects trade with the rest of the world.", codex:"national-accounts-gdp"},
    {id:"nominal-gdp", term:"Nominal GDP", def:"GDP measured at the prices of the time, so it rises with inflation as well as with output.", codex:"national-accounts-gdp"},

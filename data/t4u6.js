@@ -79,10 +79,10 @@ ICA.addUnit({
       ]},
       "**Novel** doesn’t mean nobody has ever studied anything like it. Testing a known finding with a different population, in another country or with a better method adds real knowledge. Replications are valuable.",
       "**Feasible** is where most student projects fail. Before you commit, list what you need: people who will take part, permission to enter a site, data that actually exists, equipment, a translator. If one of these is doubtful, narrow again or change the design.",
-      {ex:"First draft: “Does social media harm young people’s mental health worldwide?”\nF: not feasible for one person; “worldwide” and “harm” are huge.\nI and R: yes, very.\nN: thousands of studies exist; what would this add?\nE: involves young people, so extra safeguards are needed.\nrevised: “Among 16–18-year-olds at three schools in one city, is time spent on social media after 10 p.m. associated with self-reported sleep quality?”\nNarrower, measurable, feasible, still relevant, and honest that it’s relational, not causal.", label:"Worked example: a FINER check"}
+      {ex:"First draft: “Does social media harm young people’s mental health worldwide?”\nF: It isn’t feasible for one person, because “worldwide” and “harm” are both huge.\nI and R: It is very interesting and relevant.\nN: Thousands of studies already exist, so what would this one add?\nE: It involves young people, so extra safeguards are needed.\nRevised: “Among 16–18-year-olds at three schools in one city, is time spent on social media after 10 p.m. associated with self-reported sleep quality?”\nThe revised question is narrower, measurable and feasible. It is still relevant, and it is honest that it asks about a relationship, not a cause.", label:"Worked example: a FINER check"}
     ]},
     {h:"Structured questions: PICO and its relatives", body:[
-      "In health research, questions are often broken into parts with **[[pico-framework|PICO]]**. The University of Oxford’s Center for Evidence-Based Medicine credits a 1995 paper by W. Scott Richardson and colleagues in *ACP Journal Club* as the first use of PICO to build a clinical question.",
+      "In health research, questions are often broken into parts with **[[pico-framework|PICO]]**. The University of Oxford’s Centre for Evidence-Based Medicine credits a 1995 paper by W. Scott Richardson and colleagues in *ACP Journal Club* as the first use of PICO to build a clinical question.",
       {list:[
         "**P**: Population, patient or problem. Who are we asking about?",
         "**I**: Intervention. What treatment, program or action?",
@@ -168,7 +168,7 @@ ICA.addUnit({
     {id:"t4u6-l1-x8", type:"explain", q:"Luis’s draft research question is “Does technology help farmers?” Explain what’s weak about it, and show how you would narrow it into a question evidence could answer.", size:"3–4 sentences", hint:"Add who, what exactly, where and when, and watch the verb.", model:"It’s really a topic: “technology” and “help” could mean almost anything, and there’s no population, place or time, so no study could ever finish answering it. “Help” also implies cause, which needs a strong design. I’d narrow it by adding who, what exactly, where and when, for example: “Among smallholder maize farmers in two districts, is using a mobile weather-alert service associated with planting dates in the 2026 season?” That names the people, the technology and the outcome, and is honest that it’s relational.", points:["Says the draft is too broad (vague terms, no population, place or time)", "Notes that “help” is a causal verb", "Narrows by adding who, what, where or when", "Gives a revised question that evidence could answer"]}
    ],
    apply:{intro:"Use a topic you care about, from work, study, your community or your curiosity. You will build on it through the rest of this unit.", tasks:[
-     {t:"Narrow your topic in four steps", how:["Write your topic in two to five words.","Add who, what aspect, where and when, one at a time, rewriting the topic after each.","Do a five-minute search (any free search tool) to see whether people have studied your version. Note one thing that seems unknown.","Write your research question in one sentence, then an aim and two or three objectives."], write:"Topic… After who… after what… after where and when… What seems unknown… My question… Aim… Objectives…"},
+     {t:"Narrow your topic in four steps", how:["Write your topic in two to five words.","Add who, what aspect, where and when, one at a time, rewriting the topic after each.","Do a quick search (any free search tool) to see whether people have studied your version. Note one thing that seems unknown.","Write your research question in one sentence, then an aim and two or three objectives."], write:"Topic… After who… after what… after where and when… What seems unknown… My question… Aim… Objectives…"},
      {t:"Name the type and run a FINER check", how:["Decide whether your question is descriptive, comparative, relational, causal or exploratory.","Check that its verbs match: is it claiming cause?","Go through F, I, N, E and R, writing one honest sentence for each.","Revise the question if any letter is weak."], write:"Type… F… I… N… E… R… Revised question…"},
      {t:"Structure it", how:["If your question is about an intervention, write it as PICO. If it’s about an exposure, use PECO. If it’s about experiences, use SPIDER. If you want to map a whole field, use PCC.","If none fits, list the people, the thing you’re studying, the comparison (if any) and the outcome or focus.","Turn the parts into a list of search words you could use later (Unit 2)."], write:"Framework… Each part… Search words…"}
    ], proof:"In your notes: your topic, each narrowing step, a one-sentence research question with its type, an aim and objectives, a FINER check, and the question broken into its parts."},
@@ -233,7 +233,7 @@ ICA.addUnit({
         ["Confounding variable","Affects both the presumed cause and the effect, creating a misleading link","Age affects both reading glasses and income; it can make the two look related"],
         ["Control variable","Measured so its influence can be held constant in the analysis","Recording age and income in a study of exercise and health"],
         ["Mediator","The route by which a cause has its effect","Mentoring raises attendance **because** it raises students’ sense of belonging"],
-        ["Moderator","Changes how strong an effect is, or for whom it occurs","A tutoring scheme helps younger students more than older ones"]
+        ["Moderator","Changes how strong an effect is, or for whom it occurs","A tutoring program helps younger students more than older ones"]
       ]},
       "A [[confounder|confounding variable]] is the third variable behind a [[spurious-correlation|spurious correlation]], like the one between ice cream and sunscreen in the sociology unit. Good designs either neutralize confounders (random assignment, Lesson 4) or measure the confounders they can think of and control for them. Controls never cover confounders that nobody measured."
     ]},
@@ -346,10 +346,10 @@ ICA.addUnit({
       "Two long words do most of the work. They ask ordinary questions:",
       {table:[
         ["Word","The plain question","Two contrasting answers"],
-        ["[[ontology|Ontology]]","What is there to study? What is the social world made of?","Social facts exist “out there”, like rivers / Social reality is made by what people believe and do"],
-        ["[[epistemology|Epistemology]]","How can we know about it? What counts as good evidence?","Careful, neutral measurement / Interpreting meanings, with the researcher’s role made visible"],
-        ["[[methodology|Methodology]]","What logic links evidence to claims?","Testing predictions / Building understanding from cases"],
-        ["Methods","Which tools collect and analyze the data?","Surveys, experiments, records / Interviews, observation, documents"]
+        ["[[ontology|Ontology]]","What is there to study? What is the social world made of?","Social facts exist “out there”, like rivers. Or: social reality is made by what people believe and do"],
+        ["[[epistemology|Epistemology]]","How can we know about it? What counts as good evidence?","Careful, neutral measurement. Or: interpreting meanings, with the researcher’s role made visible"],
+        ["[[methodology|Methodology]]","What logic links evidence to claims?","Testing predictions. Or: building understanding from cases"],
+        ["Methods","Which tools collect and analyze the data?","Surveys, experiments, records. Or: interviews, observation, documents"]
       ]},
       "A fifth word, **[[axiology|axiology]]**, asks what role **values** play: should researchers try to keep their values out, declare them, or openly pursue change?",
       "An analogy: a river and a national border. The river is there whether or not anyone names it, and you can measure its flow. The border is real too (try crossing one without the right papers), but it exists because people agree that it does and act on that agreement. Much of social life, from money to what counts as a “good school”, is more like the border: a [[social-construction|social construction]], which doesn’t mean unreal. Researchers disagree about how far this goes, and that shapes their methods.",
@@ -395,7 +395,7 @@ ICA.addUnit({
       "Lesson 2 described deduction (theory-testing) and induction (theory-building). Peirce named a third kind, **abduction**. This is reasoning from a surprise to the most plausible explanation, and then testing that explanation. Real projects often go around all three in turn ({{logics-of-inquiry}})."
     ]},
     {h:"From stance to study", body:[
-      "The invented nursing example, two ways and then four:",
+      "Here is the invented nursing example, done first in two ways and then in four:",
       {fig:'<svg viewBox="0 0 340 472"><defs><marker id="t4u6-l6-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text class="s" x="170" y="16" text-anchor="middle">One topic: leaving a course early</text><text x="86" y="40" text-anchor="middle">Post-positivist</text><text x="254" y="40" text-anchor="middle">Interpretivist</text><rect class="d-lup" x="8" y="52" width="156" height="58" rx="8" stroke-width="1.5"/><text x="86" y="72" text-anchor="middle">Stance</text><text class="s" x="86" y="89" text-anchor="middle">Patterns and causes</text><text class="s" x="86" y="104" text-anchor="middle">can be measured</text><rect class="d-gold" x="176" y="52" width="156" height="58" rx="8" stroke-width="1.5"/><text x="254" y="72" text-anchor="middle">Stance</text><text class="s" x="254" y="89" text-anchor="middle">Meanings are made;</text><text class="s" x="254" y="104" text-anchor="middle">understand them</text><path class="d-ink" d="M86 112 L86 123" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><path class="d-ink" d="M254 112 L254 123" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><rect class="d-lup" x="8" y="126" width="156" height="58" rx="8" stroke-width="1.5"/><text x="86" y="146" text-anchor="middle">Question</text><text class="s" x="86" y="163" text-anchor="middle">Which factors</text><text class="s" x="86" y="178" text-anchor="middle">predict leaving?</text><rect class="d-gold" x="176" y="126" width="156" height="58" rx="8" stroke-width="1.5"/><text x="254" y="146" text-anchor="middle">Question</text><text class="s" x="254" y="163" text-anchor="middle">How do leavers</text><text class="s" x="254" y="178" text-anchor="middle">make sense of it?</text><path class="d-ink" d="M86 186 L86 197" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><path class="d-ink" d="M254 186 L254 197" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><rect class="d-lup" x="8" y="200" width="156" height="58" rx="8" stroke-width="1.5"/><text x="86" y="220" text-anchor="middle">Design</text><text class="s" x="86" y="237" text-anchor="middle">Survey all first-years,</text><text class="s" x="86" y="252" text-anchor="middle">link to records</text><rect class="d-gold" x="176" y="200" width="156" height="58" rx="8" stroke-width="1.5"/><text x="254" y="220" text-anchor="middle">Design</text><text class="s" x="254" y="237" text-anchor="middle">In-depth interviews</text><text class="s" x="254" y="252" text-anchor="middle">with 15 leavers</text><path class="d-ink" d="M86 260 L86 271" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><path class="d-ink" d="M254 260 L254 271" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><rect class="d-lup" x="8" y="274" width="156" height="58" rx="8" stroke-width="1.5"/><text x="86" y="294" text-anchor="middle">Data</text><text class="s" x="86" y="311" text-anchor="middle">Scores, counts,</text><text class="s" x="86" y="326" text-anchor="middle">left: yes or no</text><rect class="d-gold" x="176" y="274" width="156" height="58" rx="8" stroke-width="1.5"/><text x="254" y="294" text-anchor="middle">Data</text><text class="s" x="254" y="311" text-anchor="middle">Words, stories,</text><text class="s" x="254" y="326" text-anchor="middle">context</text><path class="d-ink" d="M86 334 L86 345" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><path class="d-ink" d="M254 334 L254 345" stroke-width="2" fill="none" marker-end="url(#t4u6-l6-ar)"/><rect class="d-lup" x="8" y="348" width="156" height="58" rx="8" stroke-width="1.5"/><text x="86" y="368" text-anchor="middle">Judged by</text><text class="s" x="86" y="385" text-anchor="middle">Validity, reliability,</text><text class="s" x="86" y="400" text-anchor="middle">generalizability</text><rect class="d-gold" x="176" y="348" width="156" height="58" rx="8" stroke-width="1.5"/><text x="254" y="368" text-anchor="middle">Judged by</text><text class="s" x="254" y="385" text-anchor="middle">Credibility,</text><text class="s" x="254" y="400" text-anchor="middle">transferability</text><text class="s" x="170" y="440" text-anchor="middle">Invented example. Each choice should</text><text class="s" x="170" y="458" text-anchor="middle">follow from the one above it.</text></svg>', alt:"Two columns of five boxes joined by downward arrows, for one invented topic, students leaving a course early. Post-positivist column: stance, patterns and causes can be measured; question, which factors predict leaving?; design, survey all first-years and link to records; data, scores, counts and whether each student left; judged by validity, reliability and generalizability. Interpretivist column: stance, meanings are made, so understand them; question, how do leavers make sense of it?; design, in-depth interviews with 15 leavers; data, words, stories and context; judged by credibility and transferability.", cap:"The same topic, two stances. Each choice should follow from the one above it."},
       {table:[
         ["Stance","Question","Design and data","Judged mainly by"],
@@ -416,7 +416,7 @@ ICA.addUnit({
       ]},
       "Every stance also has critics. They say post-positivist research misses what things mean to people. They say interpretive research gives findings that are hard to check or generalize. They say critical research lets values steer the conclusions. They say pragmatism skips the philosophical questions. If you know the criticisms of your own stance, you can answer them in a proposal.",
       {ex:"This study takes an interpretivist position: it treats students’ decisions to leave as shaped by the meanings they give to placements, money and belonging. It therefore asks an open “how” question and uses in-depth interviews with 15 recent leavers. Quality will be judged by credibility and transferability: participants will comment on a summary of the findings, and the setting will be described in enough detail for readers to judge fit. Because the researcher once studied nursing, she will keep a reflexive journal.", label:"Worked example: a position statement for a proposal (invented)"},
-      {warn:"Common slips are: naming a paradigm and never using it again. Promising to be “completely objective” in an interview study of your own workplace. Treating your own position as the only scientific one."}
+      {warn:"Watch for three common slips. Some writers name a paradigm and never use it again. Some promise to be “completely objective” in an interview study of their own workplace. Some treat their own position as the only scientific one."}
     ]}
    ],
    try:[
@@ -451,15 +451,15 @@ ICA.addUnit({
     {id:"t4u6-l6-x5", type:"spot", q:"Kenji drafted the philosophy paragraph of his proposal. Tap each part that **doesn’t fit** the rest.", ask:"doesn’t fit", parts:[
       {t:"This study takes an interpretivist position, focusing on what caring for a parent means to adult children.", flag:false, why:"A clear statement of the stance and the focus. Everything else should follow from it."},
       " ",
-      {t:"I will interview 12 carers in depth, chosen purposively for a range of situations.", flag:false, why:"In-depth interviews with a purposive sample fit an interpretive question about meanings."},
+      {t:"I will interview 12 caregivers in depth, chosen purposively for a range of situations.", flag:false, why:"In-depth interviews with a purposive sample fit an interpretive question about meanings."},
       " ",
-      {t:"The aim is to find the single objective truth about carers’ experience, free of any influence from me.", flag:true, why:"An interpretive study expects several valid accounts and treats the researcher as part of the process. A single objective truth is a different stance."},
+      {t:"The aim is to find the single objective truth about caregivers’ experience, free of any influence from me.", flag:true, why:"An interpretive study expects several valid accounts and treats the researcher as part of the process. A single objective truth is a different stance."},
       " ",
-      {t:"I will keep a reflexive journal, because my own experience as a carer will shape what I notice.", flag:false, why:"Reflexivity is exactly what an interpretive study should plan for."},
+      {t:"I will keep a reflexive journal, because my own experience as a caregiver will shape what I notice.", flag:false, why:"Reflexivity is exactly what an interpretive study should plan for."},
       " ",
-      {t:"Quality will be judged mainly by whether the 12 carers statistically represent all carers in the country.", flag:true, why:"Statistical representativeness is a post-positivist standard. People judge an interpretive study by credibility and transferability."}
+      {t:"Quality will be judged mainly by whether the 12 caregivers statistically represent all caregivers in the country.", flag:true, why:"Statistical representativeness is a post-positivist standard. People judge an interpretive study by credibility and transferability."}
     ]},
-    {id:"t4u6-l6-x6", type:"mcq", q:"Tomás wants to find out whether a free breakfast scheme raised attendance in 40 schools, and also why some principals embraced it while others didn’t. Which stance most naturally justifies a design that uses both attendance records and interviews?", options:[
+    {id:"t4u6-l6-x6", type:"mcq", q:"Tomás wants to find out whether a free breakfast program raised attendance in 40 schools, and also why some principals embraced it while others didn’t. Which stance most naturally justifies a design that uses both attendance records and interviews?", options:[
       {t:"Pragmatism: choose the mix of methods that best answers each part of the problem.", ok:true, why:"Yes. His two questions need different evidence, and pragmatism is the usual justification for combining them in one mixed methods design."},
       {t:"Strict positivism: only the attendance figures count as knowledge.", why:"That would rule out the interviews, yet his second question is about principals’ reasons, which records can’t show."},
       {t:"Constructivism: attendance is a construction, so it can’t be measured.", why:"A constructivist needn’t deny that attendance can be counted. And this answer would rule out his first question."},
@@ -473,7 +473,7 @@ ICA.addUnit({
       {t:"Transferability: enough detail for readers to judge whether findings fit their setting", b:1, why:"Transferability replaces statistical generalization in interpretive research."},
       {t:"Catalytic validity: the research helps participants understand and change their situation", b:2, why:"Patti Lather proposed catalytic validity for research that openly aims at change."}
     ]},
-    {id:"t4u6-l6-x8", type:"explain", q:"Two researchers study why people stop using a city’s bike-share scheme. One is post-positivist, the other interpretivist. Explain how their questions and methods would probably differ, and why neither is simply wrong.", size:"3–4 sentences", hint:"What does each count as knowledge, and how would each judge quality?", model:"The post-positivist assumes there are patterns that can be measured, so might survey many users and link the answers to usage records to find which factors predict stopping, judged by validity, reliability and generalizability. The interpretivist focuses on meanings, so might interview a few people who stopped about what the decision meant to them, judged by credibility and transferability. They answer different questions, so neither is wrong; what matters is that each study’s stance, question, design and quality criteria fit together.", points:["Describes a post-positivist approach (measuring patterns or predictors, many cases)", "Describes an interpretivist approach (meanings, interviews, few cases)", "Mentions that they are judged by different quality criteria", "Says what matters is consistency or fit, not one right paradigm"]}
+    {id:"t4u6-l6-x8", type:"explain", q:"Two researchers study why people stop using a city’s bike-share program. One is post-positivist, the other interpretivist. Explain how their questions and methods would probably differ, and why neither is simply wrong.", size:"3–4 sentences", hint:"What does each count as knowledge, and how would each judge quality?", model:"The post-positivist assumes there are patterns that can be measured, so might survey many users and link the answers to usage records to find which factors predict stopping, judged by validity, reliability and generalizability. The interpretivist focuses on meanings, so might interview a few people who stopped about what the decision meant to them, judged by credibility and transferability. They answer different questions, so neither is wrong; what matters is that each study’s stance, question, design and quality criteria fit together.", points:["Describes a post-positivist approach (measuring patterns or predictors, many cases)", "Describes an interpretivist approach (meanings, interviews, few cases)", "Mentions that they are judged by different quality criteria", "Says what matters is consistency or fit, not one right paradigm"]}
    ],
    apply:{intro:"Keep working with the research question from Lessons 1 and 2. This is thinking on paper; no data collection.", tasks:[
      {t:"Find the stance in a real study", how:["Use the open-access study you found in Lesson 2, or find another with any free search tool.","Read the methods section. Look for words that show a stance: “hypothesis”, “objective”, “generalize”, “lived experience”, “interpretive”, “constructivist”, “participatory”, “pragmatic”.","Decide whether the authors name a stance, imply one, or leave it unclear.","Check whether the question, design and quality checks fit that stance."], write:"Study… Stance named or implied… Signal words… Does the design fit?…"},
@@ -517,12 +517,12 @@ ICA.addUnit({
     {h:"Quasi-experiments and natural experiments", body:[
       "When random assignment isn’t possible, researchers use a **[[quasi-experiment|quasi-experiment]]**: there is still a comparison, but groups are formed some other way. Bhattacherjee puts it simply: if random assignment is not followed, the design becomes quasi-experimental. Common forms:",
       {list:[
-        "**Comparison group with before-and-after measures:** a school that starts a reading scheme is compared with a similar school that doesn’t. Both are measured before and after.",
+        "**Comparison group with before-and-after measures:** a school that starts a reading program is compared with a similar school that doesn’t. Both are measured before and after.",
         "**Interrupted time series:** many measurements before and after a change, such as monthly road deaths for years before and after a new speed limit. You look to see whether the trend breaks.",
         "**Cut-off designs (regression discontinuity):** a program is given to everyone just above a threshold (a test score, an income line). People just above and just below the threshold are compared, because they are otherwise very similar.",
         "**[[natural-experiment|Natural experiments]]:** an event or rule creates comparable groups, not the researcher. Examples are Snow’s water companies or a lottery for school places."
       ]},
-      "The main weakness is **selection**: groups may differ before the intervention. The school that chose the reading scheme may have keener teachers. Good quasi-experiments measure groups beforehand and choose comparisons carefully, but they can never fully rule out differences nobody measured."
+      "The main weakness is **selection**: groups may differ before the intervention. The school that chose the reading program may have keener teachers. Good quasi-experiments measure groups beforehand and choose comparisons carefully, but they can never fully rule out differences nobody measured."
     ]},
     {h:"Observing over time: cross-sectional and longitudinal designs", body:[
       "Most research can’t change anything; it observes. The key design choice is **time**:",
@@ -716,7 +716,7 @@ ICA.addUnit({
       {t:"A computer picks 300 numbers at random from a complete list of a city’s 12,000 licensed taxi drivers.", b:0, why:"Simple random sampling: every driver on the list had the same known chance."},
       {t:"A researcher interviews the first 50 shoppers who agree to stop outside one supermarket.", b:1, why:"Convenience: whoever was there and willing. Their chance of selection isn’t known."},
       {t:"Ten villages are chosen at random from a district list, and every household in them is visited.", b:0, why:"Cluster sampling: the villages were chosen by chance."},
-      {t:"A health worker asks each participant to introduce other carers they know.", b:1, why:"Snowball sampling: selection depends on people’s networks, not chance."},
+      {t:"A health worker asks each participant to introduce other caregivers they know.", b:1, why:"Snowball sampling: selection depends on people’s networks, not chance."},
       {t:"Schools are split by region, and 5 schools are randomly chosen in each region.", b:0, why:"Stratified random sampling: random selection within each region."},
       {t:"An interviewer must find 40 people under 30 and 40 over 30, choosing anyone willing.", b:1, why:"Quota sampling: the groups are fixed, but people within them aren’t chosen randomly."}
     ]},
@@ -803,7 +803,7 @@ ICA.addUnit({
         ["Maturation","People change naturally over time","Children’s vocabulary grows over a school year with or without the new app"],
         ["Testing","Taking a test changes later scores","People do better on the second quiz because they’ve seen the first"],
         ["Instrumentation","The measure changes","A new data system starts recording more minor injuries"],
-        ["Regression to the mean","Extreme scores drift back toward average","A support scheme for the worst-scoring students “works” partly because unusually low scores tend to rise anyway"],
+        ["Regression to the mean","Extreme scores drift back toward average","A support program for the worst-scoring students “works” partly because unusually low scores tend to rise anyway"],
         ["Selection","Groups differed from the start","Keen volunteers join the program; the comparison group didn’t want to"],
         ["Attrition","People drop out unevenly","The least satisfied participants leave the study before the end"],
         ["Unclear time order","It’s unclear which came first","Do lonely people use social media more, or does use make them lonelier?"]
@@ -817,7 +817,7 @@ ICA.addUnit({
         "**Settings:** a program run by enthusiastic researchers in well-resourced schools may work differently when busy staff run it in every school.",
         "**Times:** findings about technology use, prices or attitudes can date quickly."
       ]},
-      "One well-known warning came from Joseph Henrich, Steven Heine and Ara Norenzayan in 2010. Much behavioral science has relied on participants from Western, educated, industrialized, rich and democratic (“WEIRD”) societies. These people are often unusual compared with the rest of humanity. Three things improve external validity: samples from more places, replications in different settings, and random samples of real populations.",
+      "One well-known warning came from Joseph Henrich, Steven Heine and Ara Norenzayan in 2010. Much behavioral science has relied on participants from Western, educated, industrialized, rich and democratic (“WEIRD”) societies. They argued that these people are often unusual compared with the rest of humanity. Three things improve external validity: samples from more places, replications in different settings, and random samples of real populations.",
       {tip:"Statistical generalization (from a random sample to its population) is only one kind. Case studies and qualitative work generalize to **theory**. Qualitative researchers also talk about **transferability**. This means giving enough detail about the setting, so that readers can judge whether the findings fit their own setting."}
     ]},
     {h:"Measures you can trust", body:[
@@ -958,10 +958,10 @@ ICA.addUnit({
      {t:"A cut-off (regression discontinuity) design", why:"That compares people just above and just below a threshold. Here the comparison is before and after a change over time."},
      {t:"An interrupted time series", ok:true, why:"Many measurements before and after a change show whether the trend breaks, and reveal any existing trend."},
      {t:"A case-control study", why:"A case-control study starts from people with and without an outcome and looks back at exposures."}]},
-   {id:"t4u6-cp08", lesson:"t4u6-l3", level:3, q:"One school chooses to adopt a new math scheme; a similar nearby school doesn’t. Both are tested before and after the year, and the scheme school improves more. Which threat to internal validity remains the biggest?", options:[
+   {id:"t4u6-cp08", lesson:"t4u6-l3", level:3, q:"One school chooses to adopt a new math program; a similar nearby school doesn’t. Both are tested before and after the year, and the program school improves more. Which threat to internal validity remains the biggest?", options:[
      {t:"Maturation", why:"Students in both schools mature over the year. A comparison group handles that."},
      {t:"Testing", why:"Both schools sat the same tests twice, so any practice effect affects both groups."},
-     {t:"Selection", ok:true, why:"The school chose the scheme, so it may differ from the start (keener teachers, say). Without random assignment, this quasi-experiment can’t rule that out."},
+     {t:"Selection", ok:true, why:"The school chose the program, so it may differ from the start (keener teachers, say). Without random assignment, this quasi-experiment can’t rule that out."},
      {t:"Regression to the mean", why:"That applies when a group is picked for extreme scores. Nothing says the schools were chosen that way."}]},
    {id:"t4u6-cp09", lesson:"t4u6-l4", level:3, q:"A national survey draws 1,000 adults at random. Ravi wants to use it to compare opinion across the country’s 10 regions. What is the main problem?", options:[
      {t:"None: 1,000 people give about ±3 points for every region", why:"±3 applies to the whole sample. Each region has only about 100 people, so its own margin is much wider."},
@@ -989,7 +989,7 @@ ICA.addUnit({
     summary:"How a broad topic becomes a focused, answerable question, and how the kind of question shapes the rest of a study.",
     levels:{
      starter:[
-      "A topic is an area (“plastic waste”). A [[research-question|research question]] is one specific thing you will find out, written so that evidence could answer it (“How much plastic do households in two neighbourhoods throw away in a week, and of what kinds?”).",
+      "A topic is an area (“plastic waste”). A [[research-question|research question]] is one specific thing you will find out, written so that evidence could answer it (“How much plastic do households in two neighborhoods throw away in a week, and of what kinds?”).",
       "You get from one to the other by narrowing: adding **who**, **what exactly**, **where** and **when**. Reading what others have already found helps you spot a gap worth filling.",
       "A good test: can you imagine what an answer would look like? If not, keep narrowing.",
       {ex:"Topic: youth unemployment\nNarrower: young people who left school at 16 in one town\nNarrower still: how they looked for their first job\nQuestion: How did school leavers aged 16–18 in one town look for their first job in the past two years, and which routes led to work?", label:"Example (invented)"},
@@ -1023,7 +1023,7 @@ ICA.addUnit({
     },
     related:["finer-pico","theory-hypotheses","research-designs","research-proposal"],
     read:[{book:"bhatt", where:"Chapter 3, “The Research Process”"}],
-    sources:[{t:"Center for Evidence-Based Medicine, University of Oxford: What makes a good clinical question?", url:"https://www.cebm.ox.ac.uk/resources/top-tips/what-makes-a-good-clinical-question"},{t:"Regatieri, Alves & Rocha (2019), Medical acumen and scientific approach meet the FINER method, Arquivos Brasileiros de Oftalmologia", url:"https://new.scielo.br/j/abo/a/hnPLjgHmYvvbkZdPsFh8Fdc/?lang=en"}], checked:"2026-11"},
+    sources:[{t:"Centre for Evidence-Based Medicine, University of Oxford: What makes a good clinical question?", url:"https://www.cebm.ox.ac.uk/resources/top-tips/what-makes-a-good-clinical-question"},{t:"Regatieri, Alves & Rocha (2019), Medical acumen and scientific approach meet the FINER method, Arquivos Brasileiros de Oftalmologia", url:"https://new.scielo.br/j/abo/a/hnPLjgHmYvvbkZdPsFh8Fdc/?lang=en"}], checked:"2026-11"},
 
    {id:"finer-pico", title:"FINER, PICO and other question frameworks", aka:["FINER criteria","PICO","PICOT","PECO","SPIDER","PCC"], tags:["research","design","health"],
     summary:"A checklist for judging a research question (FINER) and templates for breaking one into parts (PICO, PECO, SPIDER, PCC).",
@@ -1046,7 +1046,7 @@ ICA.addUnit({
       ]},
       "In FINER, **novel** includes confirming, refuting or extending earlier findings, so a careful replication in a new population counts. **Feasible** covers participants, skills, time, money and access; it is where most small projects run into trouble.",
       "PICO parts also become search blocks (Unit 2): synonyms for each part are joined with OR, and the parts are joined with AND. Many search guides advise building the search mainly from the population and intervention blocks and leaving outcome terms out, at least at first, because outcomes are often not mentioned in titles and abstracts, so outcome terms can make you miss relevant studies.",
-      {ex:"P: secondary-school students\nI: peer tutoring in mathematics\nC: usual lessons\nO: mathematics test scores\nSearch blocks: (students OR students OR adolescents) AND (“peer tutoring” OR “peer-assisted learning”) AND (mathematics OR math OR math)", label:"Example (invented): PICO in education"}
+      {ex:"P: secondary-school students\nI: peer tutoring in mathematics\nC: usual lessons\nO: mathematics test scores\nSearch blocks: (students OR pupils OR adolescents) AND (“peer tutoring” OR “peer-assisted learning”) AND (mathematics OR math OR maths)", label:"Example (invented): PICO in education. “Pupils” and “maths” are the UK words, included so the search also finds UK studies."}
      ],
      pro:[
       "The frameworks were built mainly to structure searches and reviews. The SPIDER authors, in their 2012 *Qualitative Health Research* article, concluded that their tool needed further testing before it could be considered a viable alternative to PICO, and many review teams still search with PICO-style terms plus qualitative filters. Use frameworks as aids, not rules.",
@@ -1113,9 +1113,9 @@ ICA.addUnit({
         ["[[quasi-experiment|Quasi-experiment]]","Tests change in real settings","Groups may differ beforehand (selection)"],
         ["[[natural-experiment|Natural experiment]]","Chance-like groups created by events or rules","Rare; must argue the groups are comparable"],
         ["Cross-sectional","Quick, describes a population","Can’t establish time order"],
-        ["[[panel-study|Panel]] / [[cohort-study|cohort]]","Follows change; time order","Slow, costly; attrition"],
+        ["[[panel-study|Panel]] or [[cohort-study|cohort]]","Follows change; time order","Slow, costly; attrition"],
         ["[[case-control-study|Case-control]]","Efficient for rare outcomes","Recall and selection of controls can bias results"],
-        ["Case study / ethnography","Depth, context, mechanisms","Can’t estimate how common something is"]
+        ["Case study or ethnography","Depth, context, mechanisms","Can’t estimate how common something is"]
       ]},
       "Quasi-experimental forms include a comparison group with before-and-after measures, interrupted time series and cut-off (regression discontinuity) designs. A classic natural experiment is John Snow’s 1854 comparison of cholera deaths among London households supplied by two water companies.",
       "Bhattacherjee’s Chapter 5 lists experimental studies, field surveys, secondary data analysis, case research, focus group research, action research and ethnography as popular designs.",
@@ -1300,8 +1300,8 @@ ICA.addUnit({
       {table:[
         ["Stance","What counts as knowledge","Typical design","Judged by"],
         ["Post-positivist","Tested, fallible claims about patterns and causes","Experiments, surveys, statistics","Validity, reliability, generalizability, replication"],
-        ["Interpretivist / constructivist","Understanding of meanings in context; several valid accounts","Interviews, observation, documents","Trustworthiness: credibility, transferability, dependability, confirmability"],
-        ["Critical / transformative","Knowledge that exposes power and supports change","Participatory and action research; any method","Voice of participants; catalytic validity"],
+        ["Interpretivist or constructivist","Understanding of meanings in context; several valid accounts","Interviews, observation, documents","Trustworthiness: credibility, transferability, dependability, confirmability"],
+        ["Critical or transformative","Knowledge that exposes power and supports change","Participatory and action research; any method","Voice of participants; catalytic validity"],
         ["Pragmatist","Whatever answers the problem in ways that work","Mixed methods","Usefulness; fit of each strand to its part of the question"]
       ]},
       "**Positivism** (Comte) restricted knowledge to what can be observed and measured. **Post-positivism** keeps the aim of explanation but accepts that knowledge is fallible: Karl Popper argued that theories can be tested and rejected but never finally proved, so good hypotheses must be [[falsifiability|falsifiable]]. **[[critical-realism|Critical realism]]** (Roy Bhaskar) adds that real but unobservable structures and mechanisms do causal work.",
@@ -1361,8 +1361,8 @@ ICA.addUnit({
    {id:"unit-of-analysis", term:"Unit of analysis", def:"The “who” or “what” a study draws conclusions about: people, households, schools, countries, documents and so on.", codex:"theory-hypotheses"},
    {id:"ecological-fallacy", term:"Ecological fallacy", def:"Wrongly concluding something about individuals from data about groups, such as regions or countries.", codex:"theory-hypotheses"},
    {id:"research-design-term", term:"Research design", def:"The overall plan linking a research question to evidence: what data, from whom, when, how often, and whether anything is changed on purpose.", codex:"research-designs"},
-   {id:"quantitative-research", term:"Quantitative research", def:"Research that collects and analyses numerical data to measure, compare and test relationships, usually across many cases.", codex:"research-designs"},
-   {id:"qualitative-research", term:"Qualitative research", def:"Research that collects and analyses words, observations and images to understand meanings, experiences and processes in depth.", codex:"research-designs"},
+   {id:"quantitative-research", term:"Quantitative research", def:"Research that collects and analyzes numerical data to measure, compare and test relationships, usually across many cases.", codex:"research-designs"},
+   {id:"qualitative-research", term:"Qualitative research", def:"Research that collects and analyzes words, observations and images to understand meanings, experiences and processes in depth.", codex:"research-designs"},
    {id:"mixed-methods-term", term:"Mixed methods research", def:"Research that collects both quantitative and qualitative data and deliberately integrates them to answer a question.", codex:"mixed-methods"},
    {id:"experiment-design", term:"Experimental design", def:"A design in which the researcher introduces a change for some participants, ideally assigned at random, and compares outcomes with a group that didn’t get it.", codex:"research-designs"},
    {id:"random-assignment", term:"Random assignment", def:"Using chance to decide which group each participant joins in an experiment, so the groups are alike on average in everything except the intervention.", codex:"research-designs"},
@@ -1418,7 +1418,7 @@ ICA.addUnit({
      {t:"PICO", why:"PICO suits interventions someone deliberately provides. Noise is an exposure, which is what PECO was designed for."},
      {t:"SPIDER", why:"SPIDER is for finding qualitative and mixed methods studies about experiences."},
      {t:"PCC", why:"PCC is for scoping reviews that map a field; this question asks about an exposure–outcome link."}]},
-   {id:"t4u6-q05", lesson:"t4u6-l1", level:1, q:"Which source does Oxford’s Center for Evidence-Based Medicine credit as the first use of PICO to build a clinical question?", options:[
+   {id:"t4u6-q05", lesson:"t4u6-l1", level:1, q:"Which source does Oxford’s Centre for Evidence-Based Medicine credit as the first use of PICO to build a clinical question?", options:[
      {t:"A 1995 article by W. Scott Richardson and colleagues in ACP Journal Club", ok:true, why:"Yes: “The well-built clinical question: a key to evidence-based decisions”."},
      {t:"The JBI manual for scoping reviews", why:"JBI recommends PCC for scoping reviews; PICO came earlier."},
      {t:"A 2012 article in Qualitative Health Research", why:"That 2012 article proposed SPIDER as an alternative to PICO."},
@@ -1449,7 +1449,7 @@ ICA.addUnit({
      {t:"Deciding which theory to use", why:"Choosing a theory comes earlier; operationalization is about measurement."},
      {t:"Running the statistical analysis", why:"Analysis happens after data are collected."},
      {t:"Getting ethics approval", why:"Important, but a different step."}]},
-   {id:"t4u6-q11", lesson:"t4u6-l2", level:2, q:"Mei records each participant’s highest education level as “none / primary / secondary / university”. What level of measurement is this?", options:[
+   {id:"t4u6-q11", lesson:"t4u6-l2", level:2, q:"Mei records each participant’s highest education level as “none”, “primary”, “secondary” or “university”. What level of measurement is this?", options:[
      {t:"Ordinal", ok:true, why:"The categories have a clear order, but the gaps between them aren’t equal units."},
      {t:"Nominal", why:"Nominal categories have no order; education levels do."},
      {t:"Interval", why:"Interval data have equal steps between values; these categories don’t."},
@@ -1460,7 +1460,7 @@ ICA.addUnit({
      {t:"The chapter of a thesis that contains the analysis", why:"Not a research design term."},
      {t:"The software used to analyze data", why:"Software is a tool; the unit of analysis is what conclusions are about."}]},
    {id:"t4u6-q13", lesson:"t4u6-l2", level:3, q:"Regions with more doctors per person have higher recorded rates of cancer. Ana concludes that seeing a doctor gives people cancer. What is the best explanation for the pattern?", options:[
-     {t:"More doctors find more cancers, and older populations have more of both", ok:true, why:"The link more likely reflects detection and confounding than cause: older populations need more doctors and have more cancer. Detection and population age can link the two. Region-level data also can’t show anything about individual patients."},
+     {t:"More doctors find more cancers, and older populations have more of both", ok:true, why:"The link more likely reflects detection and confounding than cause: older populations need more doctors and have more cancer. Region-level data also can’t show anything about individual patients."},
      {t:"Doctors spread cancer between patients", why:"There’s no evidence for this; the pattern has obvious alternative explanations."},
      {t:"The correlation proves cause because it’s based on data from whole regions", why:"Group-level correlations are especially risky for conclusions about individuals."},
      {t:"Cancer causes doctors to move to a region, so the study is fine", why:"Reverse causation may play a small part, but it doesn’t support Ana’s claim."}]},
@@ -1474,7 +1474,7 @@ ICA.addUnit({
      {t:"Dependent variable", why:"Grades are the dependent variable here."},
      {t:"Mediator", why:"A mediator lies on the path from cause to effect; income is suggested as a cause of both."},
      {t:"Unit of analysis", why:"The unit of analysis is the student."}]},
-   {id:"t4u6-q16", lesson:"t4u6-l2", level:2, q:"A mentoring scheme raises attendance mainly by making students feel they belong at school. Here, “sense of belonging” is a…", options:[
+   {id:"t4u6-q16", lesson:"t4u6-l2", level:2, q:"A mentoring program raises attendance mainly by making students feel they belong at school. Here, “sense of belonging” is a…", options:[
      {t:"Mediator", ok:true, why:"It is the route through which mentoring affects attendance."},
      {t:"Moderator", why:"A moderator changes how strong an effect is for different groups; belonging is the pathway itself."},
      {t:"Confounder", why:"A confounder causes both variables independently; here belonging is caused by mentoring."},
@@ -1647,8 +1647,8 @@ ICA.addUnit({
      {t:"Students given daily reading time will outscore similar students on the year-end test", ok:true, why:"A clear result (no difference, or lower scores) would count against it. That is what Popper meant by falsifiable."},
      {t:"Some students may benefit from extra reading time in some ways at some point", why:"So hedged that no result could count against it."},
      {t:"Reading time is good for students’ souls and inner lives", why:"Neither “soul” nor “inner life” is defined or measurable, so no evidence could test it."},
-     {t:"Whatever the results show, the reading program will have worked somehow", why:"It rules out every possible counter-evidence in advance, the opposite of falsifiable."}]},
-   {id:"t4u6-q50", lesson:"t4u6-l6", level:3, q:"A youth group asks Oluwaseun to study why young people on their estate are stopped by police so often. They want to help set the questions, collect stories and use the results to campaign. Which approach fits best?", options:[
+     {t:"Whatever the results show, the reading program will have worked somehow", why:"It rules out in advance any evidence that could count against it, which is the opposite of falsifiable."}]},
+   {id:"t4u6-q50", lesson:"t4u6-l6", level:3, q:"A youth group asks Oluwaseun to study why young people in their neighborhood are stopped by police so often. They want to help set the questions, collect stories and use the results to campaign. Which approach fits best?", options:[
      {t:"A critical, participatory approach with the group as partners", ok:true, why:"Shared control, attention to power and an aim of change are what critical and participatory research are for. Ethics review and care for participants’ safety still apply."},
      {t:"An experiment that randomly assigns police stops to young people", why:"Assigning police stops would be unethical and impossible, and it ignores the group’s aims."},
      {t:"A survey designed without the group, to keep the study neutral", why:"Excluding the group throws away their knowledge and their purpose. Critical research declares its values instead of claiming neutrality."},

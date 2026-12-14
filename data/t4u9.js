@@ -29,11 +29,11 @@ ICA.addUnit({
       {lead:"Every study that involves people asks them for something: their time, their stories, their data, sometimes their bodies."},
       "Think of research participants as people doing researchers a favor. A favor comes with obligations. You tell people honestly what you’re asking. You don’t put them at needless risk. You don’t pick people just because they are easy to pressure. And you keep your promises about what happens to their information.",
       "**Research ethics** is the set of principles and rules that turns those obligations into practice. It covers the people taking part (consent, harm, privacy), and it overlaps with **research integrity**: honesty in how research is done and reported. You’ll meet integrity in Lesson 4.",
-      "Ethics isn’t only for medical trials. Four examples: a student interviews nurses about burnout, a council surveys residents, a historian records older people’s memories, and a data scientist scrapes public social media posts. All four raise the same questions. Did people agree? Could they be harmed? Who can see what they said?",
+      "Ethics isn’t only for medical trials. A student interviews nurses about burnout. A council surveys residents. A historian records older people’s memories. A data scientist collects public social media posts with a program. All four raise the same questions. Did people agree? Could they be harmed? Who can see what they said?",
       {key:"Ethics rules exist because research has seriously harmed people in the past, often people with the least power to say no."}
     ]},
     {h:"Nuremberg, 1947: consent comes first", body:[
-      "After the Second World War, an American military tribunal at Nuremberg tried 23 German physicians and administrators. The crimes included experiments on concentration camp prisoners. These were done without consent and were often fatal. The trial is known as the **Doctors’ Trial**. Its verdict, delivered on 19 August 1947, set out ten points now called the **Nuremberg Code**.",
+      "After the Second World War, an American military tribunal at Nuremberg tried 23 German physicians and administrators. The crimes included experiments on concentration camp prisoners. These were done without consent and were often fatal. The trial is known as the **Doctors’ Trial**. Its verdict, delivered on August 19, 1947, set out ten points now called the **Nuremberg Code**.",
       "Its first point says the voluntary consent of the human subject is “absolutely essential”. The person must have the legal capacity to consent, be free of force, fraud or coercion, and understand what the experiment involves and its risks. The other points include:",
       {list:[
         "The research should be expected to produce valuable results that can’t be obtained another way.",
@@ -52,11 +52,11 @@ ICA.addUnit({
       "Abuses didn’t stop in 1947. The **US Public Health Service Untreated Syphilis Study at Tuskegee** ran in Alabama from **1932 to 1972**, with the Tuskegee Institute. It enrolled **600 Black men**: 399 who had syphilis and 201 who did not. The men were not asked for informed consent. They were told they were being treated for “bad blood”, a local term for several conditions, and received free medical exams, meals and burial insurance.",
       "By **1943** penicillin was the usual treatment for syphilis, but the men were not offered it. The study continued until a **1972** Associated Press news story led to an advisory panel. The panel judged the study “ethically unjustified”, and it ended that year. A class-action lawsuit (a case brought by a whole group) led to a $10 million settlement in 1974. A health benefit program was set up for the men and, later, their wives, widows and children. In **1997** President Bill Clinton made a formal apology.",
       "**Henrietta Lacks** was a 30-year-old Black woman treated for cervical cancer at Johns Hopkins Hospital in Baltimore in **1951**. Samples of her tumor were taken without her knowledge or consent. Her cells, known as **HeLa** cells, were the first human cells to be grown continuously in a laboratory. They have been used in countless studies. Her family learned of this only much later. In 2013 the US National Institutes of Health (NIH) reached an agreement with members of the Lacks family. It gives them a say in who may access the HeLa genome data.",
-      {warn:"These are stories about real people and families. They are more than case studies. When you write about them, name the institutions responsible. Use the people’s own names where families have made them public. Avoid language that blames or exoticizes the people who were harmed."},
+      {warn:"These are stories about real people and families. They are more than case studies. When you write about them, name the institutions responsible. Use the people’s own names where families have made them public. Avoid language that blames the people who were harmed or treats them as strange or exotic."},
       "Abuses happened in many countries and eras. This is why ethics review now exists almost everywhere that research is done."
     ]},
     {h:"Belmont, 1979: three principles", body:[
-      "Public anger over Tuskegee led the US Congress to pass the **National Research Act** in 1974. It created a national commission that published **The Belmont Report** on 18 April 1979. Its three principles are short enough to remember and broad enough to use anywhere:",
+      "Public anger over Tuskegee led the US Congress to pass the **National Research Act** in 1974. It created a national commission that published **The Belmont Report** on April 18, 1979. Its three principles are short enough to remember and broad enough to use anywhere:",
       {table:[
         ["Principle","What it means","Applied as"],
         ["Respect for persons","Treat people as able to decide for themselves; protect those with reduced ability to decide","Informed consent"],
@@ -68,8 +68,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 516"><path class="d-ink" d="M62 18 V 466" stroke-width="2"/><text x="8" y="44">1932</text><circle class="d-rose" cx="62" cy="40" r="6" stroke-width="2"/><rect class="d-rose" x="78" y="14" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="34">PHS study at Tuskegee begins</text><text class="s" x="88" y="52">runs until 1972</text><text x="8" y="100">1947</text><circle class="d-sage" cx="62" cy="96" r="6" stroke-width="2"/><rect class="d-sage" x="78" y="70" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="90">Nuremberg Code</text><text class="s" x="88" y="108">voluntary consent is essential</text><text x="8" y="156">1951</text><circle class="d-rose" cx="62" cy="152" r="6" stroke-width="2"/><rect class="d-rose" x="78" y="126" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="146">Henrietta Lacks’s cells taken</text><text class="s" x="88" y="164">without her knowledge or consent</text><text x="8" y="212">1964</text><circle class="d-sage" cx="62" cy="208" r="6" stroke-width="2"/><rect class="d-sage" x="78" y="182" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="202">Declaration of Helsinki</text><text class="s" x="88" y="220">World Medical Association</text><text x="8" y="268">1972</text><circle class="d-rose" cx="62" cy="264" r="6" stroke-width="2"/><rect class="d-rose" x="78" y="238" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="258">News report; Tuskegee</text><text class="s" x="88" y="276">study finally stopped</text><text x="8" y="324">1974</text><circle class="d-sage" cx="62" cy="320" r="6" stroke-width="2"/><rect class="d-sage" x="78" y="294" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="314">US National Research Act</text><text class="s" x="88" y="332">creates a national commission</text><text x="8" y="380">1979</text><circle class="d-sage" cx="62" cy="376" r="6" stroke-width="2"/><rect class="d-sage" x="78" y="350" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="370">Belmont Report</text><text class="s" x="88" y="388">respect, beneficence, justice</text><text x="8" y="436">2024</text><circle class="d-sage" cx="62" cy="432" r="6" stroke-width="2"/><rect class="d-sage" x="78" y="406" width="256" height="48" rx="8" stroke-width="1.5"/><text x="88" y="426">Helsinki revised again</text><text class="s" x="88" y="444">“participants”, vulnerability</text><rect class="d-rose" x="40" y="482" width="16" height="16" rx="3" stroke-width="1.5"/><text class="s" x="62" y="495">harm</text><rect class="d-sage" x="150" y="482" width="16" height="16" rx="3" stroke-width="1.5"/><text class="s" x="172" y="495">response</text></svg>', alt:"A vertical timeline. 1932: the Public Health Service study at Tuskegee begins and runs until 1972. 1947: the Nuremberg Code says voluntary consent is essential. 1951: Henrietta Lacks’s cells are taken without her knowledge or consent. 1964: the World Medical Association’s Declaration of Helsinki. 1972: a news report; the Tuskegee study is finally stopped. 1974: the US National Research Act creates a national commission. 1979: the Belmont Report sets out respect for persons, beneficence and justice. 2024: Helsinki is revised again, using the word participants and stressing vulnerability. Harms are shaded one color, responses another.", cap:"Harms and responses overlap: the study at Tuskegee kept running for 25 years after the Nuremberg Code. Written principles needed independent review and law behind them."}
     ]},
     {h:"Using the principles on a real plan", body:[
-      "The principles are tools for thinking, not a checklist to check. Try them on a small study.",
-      {ex:"Plan: Oluwaseun, a teacher, wants to survey his own Year 10 students about how they use phones for homework, during class time.\n\nRespect for persons: students are minors, and he is their teacher, so a “yes” may not be free. Fix: parents’ permission plus the students’ own agreement, an anonymous online form, and a colleague collects the forms.\n\nBeneficence: low risk, but questions about phone use at night could reveal family problems. Fix: drop questions he doesn’t need; give a contact for support.\n\nJustice: is it fair to use one class just because it’s convenient? Here yes, if results help these students; he shares a summary with them.", label:"Worked example"},
+      "The principles are tools for thinking, not a checklist to fill in. Try them on a small study.",
+      {ex:"Plan: Oluwaseun, a teacher, wants to survey his own 10th-grade students about how they use phones for homework, during class time.\n\nRespect for persons: students are minors, and he is their teacher, so a “yes” may not be free. Fix: ask for parents’ permission and the students’ own agreement, use an anonymous online form, and let a colleague handle the responses.\n\nBeneficence: low risk, but questions about phone use at night could reveal family problems. Fix: drop questions he doesn’t need, and give a contact for support.\n\nJustice: is it fair to use one class just because it’s convenient? Here it is, if the results help these students and he shares a summary with them.", label:"Worked example"},
       "Notice that every fix makes the study a little harder to run. That trade-off is normal. An ethics committee’s job is to check that the trade-offs have been made well.",
       {h:"Common misconceptions"},
       {list:[
@@ -83,11 +83,11 @@ ICA.addUnit({
    try:[
     {id:"t4u9-l1-x1", type:"order", q:"Put these events in the order they happened, earliest first.", items:[
       {t:"The US Public Health Service study at Tuskegee begins", why:"It began in 1932, years before the Nuremberg trials."},
-      {t:"The Nuremberg Code is set out in the Doctors’ Trial verdict", why:"The verdict was delivered on 19 August 1947."},
-      {t:"The World Medical Association adopts the Declaration of Helsinki", why:"First adopted in 1964."},
+      {t:"The Nuremberg Code is set out in the Doctors’ Trial verdict", why:"The verdict was delivered on August 19, 1947."},
+      {t:"The World Medical Association adopts the Declaration of Helsinki", why:"It was first adopted in 1964."},
       {t:"A news report leads to the Tuskegee study being stopped", why:"The Associated Press story and the advisory panel came in 1972."},
-      {t:"The Belmont Report is published", why:"It was published on 18 April 1979 by the commission the 1974 National Research Act created."},
-      {t:"The Declaration of Helsinki’s latest revision", why:"Adopted in October 2024, 60 years after the original."}
+      {t:"The Belmont Report is published", why:"It was published on April 18, 1979, by the commission the 1974 National Research Act created."},
+      {t:"The latest revision of the Declaration of Helsinki is adopted", why:"It was adopted in October 2024, 60 years after the original."}
     ]},
     {id:"t4u9-l1-x2", type:"match", q:"Match each document to what it’s best known for.", pairs:[
       ["Nuremberg Code (1947)","Voluntary consent is “absolutely essential”","Its first and longest point is about consent, written after the Doctors’ Trial."],
@@ -115,10 +115,10 @@ ICA.addUnit({
       " Its legacy ",
       {t:"helped lead to the 1974 National Research Act and the Belmont Report.", flag:false, why:"Correct: the Act created the commission that wrote the Belmont Report, which names Tuskegee as an example of injustice."},
       " ",
-      {t:"The US President apologized formally in 1997.", flag:false, why:"Correct: President Bill Clinton issued the apology on 16 May 1997."}
+      {t:"The US President apologized formally in 1997.", flag:false, why:"Correct: President Bill Clinton issued the apology on May 16, 1997."}
     ]},
     {id:"t4u9-l1-x5", type:"mcq", q:"Kenji wants to analyze posts from a public online support forum for people with depression, quoting some posts word for word. The posts are visible to anyone. What is the best view?", options:[
-      {t:"It still raises ethical questions, so he should seek ethics review.", ok:true, why:"Right. People didn’t expect to be studied, and exact quotes can be searched to find them. He should also think about consent and paraphrasing. “Public” isn’t the same as “fair to use any way you like”. A quoted sentence can be pasted into a search engine and lead straight to the person, on a sensitive topic."},
+      {t:"It still raises ethical questions, so he should seek ethics review.", ok:true, why:"Right. People didn’t expect to be studied, and exact quotes can be searched to find them. He should also think about consent and paraphrasing. “Public” isn’t the same as “fair to use any way you like”, especially on a sensitive topic."},
       {t:"No ethics issue: anything that is posted publicly is free to use in research.", why:"This is a common misconception. Being visible online doesn’t remove the risk of harm. Many ethics codes ask for care with online communities, especially on health topics."},
       {t:"It’s fine as long as he removes the usernames.", why:"Removing usernames helps. But exact quotes can still be searched, so people may still be identified."},
       {t:"He can’t study online posts at all.", why:"Online research is common. It can be done ethically if you get review, take care with quotes and respect what the community expects."}
@@ -129,7 +129,7 @@ ICA.addUnit({
       {t:"It replaced the Belmont Report in 1979.", why:"Helsinki (1964) is older than Belmont (1979), and neither replaced the other. They are separate documents with different authors."},
       {t:"It has never been changed since 1964.", why:"It has been revised many times, most recently in 2024."}
     ]},
-    {id:"t4u9-l1-x7", type:"explain", q:"Amira, a nurse, plans to interview patients on her own ward about the care they receive. Use the three Belmont principles to explain the ethical issues her plan raises, with one fix for each.", size:"3–5 sentences", hint:"Respect for persons, beneficence, justice: who can say no freely, what could harm them, and is the burden fair?", model:"Respect for persons: patients depend on her for care, so a “yes” may not be free; someone without power over them should recruit, and patients must know saying no won’t affect their care. Beneficence: talking about care could cause distress or fear of consequences for complaints, so she should keep answers confidential, ask only what she needs and offer support contacts. Justice: using her own patients just because they’re convenient needs a reason, such as results that benefit this ward, shared with them.", points:["Applies respect for persons (dependent relationship, voluntary consent)", "Applies beneficence (possible harm or distress, and a way to reduce it)", "Applies justice (fair selection, not just convenience)", "Gives a concrete fix for each issue"]}
+    {id:"t4u9-l1-x7", type:"explain", q:"Amira, a nurse, plans to interview patients on her own ward about the care they receive. Use the three Belmont principles to explain the ethical issues her plan raises, with one fix for each.", size:"3–5 sentences", hint:"Ask one question for each principle. Respect for persons: who can say no freely? Beneficence: what could harm them? Justice: is the burden fair?", model:"Respect for persons: patients depend on her for care, so a “yes” may not be free; someone without power over them should recruit, and patients must know saying no won’t affect their care. Beneficence: talking about care could cause distress or fear of consequences for complaints, so she should keep answers confidential, ask only what she needs and offer support contacts. Justice: using her own patients just because they’re convenient needs a reason, such as results that benefit this ward, shared with them.", points:["Applies respect for persons (dependent relationship, voluntary consent)", "Applies beneficence (possible harm or distress, and a way to reduce it)", "Applies justice (fair selection, not just convenience)", "Gives a concrete fix for each issue"]}
    ],
    apply:{intro:"These tasks need only a web browser and a notebook. They don’t involve collecting data from anyone.", tasks:[
      {t:"Read one founding document yourself", how:["Choose the Nuremberg Code (it fits on one page), the Belmont Report, or the 2024 Declaration of Helsinki. All are free online. Official sources include the World Medical Association, the US Department of Health and Human Services and the US Holocaust Memorial Museum.","Read it, or its first section, slowly.","Write down one idea that surprised you and one that still sounds hard to do in practice."], write:"Document I read… One surprising idea… One idea that is hard in practice, and why…"},
@@ -190,7 +190,7 @@ ICA.addUnit({
         "“More detail is always better.” Very long forms reduce understanding. Put the key points first, then the detail, and check people have understood.",
         "“If they agreed once, they agreed to everything.” New procedures, new risks or new uses of their data need fresh consent."
       ]},
-      {ex:"Information sheet, in plain words:\n“We are studying how people in our town choose where to shop. You’ll answer 12 questions; it takes about 10 minutes. Some questions ask about money, and you can skip any of them. We will not ask your name. You can stop at any time. Once you press Submit, we can’t remove your answers, because we won’t know which are yours. Questions? Contact Hana at the community centre.”", label:"Worked example"}
+      {ex:"Information sheet, in plain words:\n“We are studying how people in our town choose where to shop. You’ll answer 12 questions; it takes about 10 minutes. Some questions ask about money, and you can skip any of them. We will not ask your name. You can stop at any time. Once you press Submit, we can’t remove your answers, because we won’t know which are yours. Questions? Contact Hana at the community center.”", label:"Worked example"}
     ]},
     {h:"Who reviews research, and what they’re called", body:[
       "In most countries, an independent committee must approve research with people before it starts. The committee checks the risks, the consent process and data protection. It also checks whether the study can answer its question at all. Badly designed research wastes participants’ time, which is itself an ethical problem. The committee’s name depends on where you are:",
@@ -209,7 +209,7 @@ ICA.addUnit({
       {tip:"A typical application includes these documents: a protocol (aims, methods, recruitment, analysis), information sheets and consent forms, questionnaires or interview guides, a data management plan and a risk assessment. Committees often send applications back because documents are unclear, not because the study is unethical. Write for a non-expert reader and review usually goes faster."}
     ]},
     {h:"People in vulnerable situations", body:[
-      "[[vulnerable-participants|Vulnerable participants]] are people who may have less ability to protect their own interests, or who face extra risk from taking part. Vulnerability is often about the **situation**, not the person. India’s ICMR guidelines, for example, list three kinds. Legal status (children). Clinical conditions (such as cognitive impairment or unconsciousness). Situations (economic or social disadvantage, hierarchical relationships, living in institutions, humanitarian emergencies, language barriers).",
+      "[[vulnerable-participants|Vulnerable participants]] are people who may have less ability to protect their own interests, or who face extra risk from taking part. Vulnerability is often about the **situation**, not the person. India’s ICMR guidelines, for example, list three kinds. The first is legal status, such as being a child. The second is a clinical condition, such as cognitive impairment or unconsciousness. The third is a person’s situation, such as economic or social disadvantage, a hierarchical relationship, living in an institution, a humanitarian emergency or a language barrier.",
       {table:[
         ["Situation","Extra protection often used"],
         ["Children","Parent or guardian permission plus the child’s own **[[assent]]** (agreement in words they understand)"],
@@ -255,16 +255,16 @@ ICA.addUnit({
     ]},
     {id:"t4u9-l2-x5", type:"mcq", q:"Megumi, a nurse at the city hospital, wants to interview patients on her own ward about their experience of care. What is the main ethical concern, and the best fix?", options:[
       {t:"Patients may feel unable to refuse; someone not involved in their care should recruit.", ok:true, why:"Right. There should also be a clear promise that saying no won’t affect treatment. A dependent relationship threatens voluntariness. Separating recruitment from care, and saying so, protects free choice."},
-      {t:"There’s no concern, because patients like Megumi and will want to help her with the study.", why:"Wanting to please a carer is exactly what makes a “yes” less free."},
+      {t:"There’s no concern, because patients like Megumi and will want to help her with the study.", why:"Wanting to please a caregiver is exactly what makes a “yes” less free."},
       {t:"Patients can’t take part in research at all.", why:"Patients take part in research all the time. The answer is safeguards, not exclusion."},
       {t:"The concern is only that interviews take time from her shifts.", why:"That’s a practical issue. The ethical issue is pressure on patients."}
     ]},
     {id:"t4u9-l2-x6", type:"spot", q:"Here is part of a draft information sheet. Tap each sentence an ethics committee would ask to change.", ask:"needs changing", parts:[
-      {t:"This study looks at how families plan meals on a tight budget.", flag:false, why:"A clear, plain statement of purpose. Good."},
+      {t:"This study looks at how families plan meals on a tight budget.", flag:false, why:"This is a clear, plain statement of purpose."},
       " ",
       {t:"The interview will take about 45 minutes.", flag:false, why:"Telling people the expected time is required and helpful."},
       " ",
-      {t:"Data will be processed pursuant to applicable regulatory frameworks.", flag:true, why:"Jargon that tells people nothing. Say plainly who will see the data, where it is stored and when it will be deleted."},
+      {t:"Data will be processed pursuant to applicable regulatory frameworks.", flag:true, why:"This is jargon that tells people nothing. Say plainly who will see the data, where it is stored and when it will be deleted."},
       " ",
       {t:"There are no risks of any kind.", flag:true, why:"Talking about money and food can be upsetting or embarrassing. Be honest about possible discomfort, and say people can skip questions."},
       " ",
@@ -277,7 +277,7 @@ ICA.addUnit({
    apply:{intro:"Practice the paperwork side of ethics. Nothing here involves recruiting anyone.", tasks:[
      {t:"Write a one-page information sheet", how:["Imagine a small, low-risk study: for example, interviewing two friends about how they learned to cook.","Write a plain-language information sheet. Use the elements in the table: purpose, what they will do, time, risks, benefits, privacy, withdrawal (and until when) and contact.","Read it aloud. Cut any sentence a 12-year-old wouldn’t follow."], write:"Title… What we’re asking… Risks… Privacy… How to withdraw, and until when… Contact…"},
      {t:"Map who would review your study", how:["Using what you found in Lesson 1, find the page for your institution’s or country’s ethics review process.","Note whether there is a lighter route for low-risk studies, how long review usually takes, and what documents you must submit.","If you have no institution, note which body would review a health study in your country."], write:"Review body… Low-risk route? … Typical time… Documents required…"},
-     {t:"Spot the vulnerable situation", how:["Think of three groups you might want to study in your field. For example: gig workers, secondary school students, or people who recently arrived in a country.","For each, write what could make it hard for them to say no, or what extra risk they face.","Write one protection for each that does not exclude them."], write:"Group 1: risk… protection… Group 2… Group 3…"}
+     {t:"Spot the vulnerable situation", how:["Think of three groups you might want to study in your field. For example: gig workers, high school students, or people who recently arrived in a country.","For each, write what could make it hard for them to say no, or what extra risk they face.","Write one protection for each that does not exclude them."], write:"Group 1: risk… protection… Group 2… Group 3…"}
    ], proof:"A plain-language information sheet for a small imaginary study. Notes on how ethics review works where you are. Protections for three groups."},
    read:[
      {book:"bhatt", where:"Chapter 16, “Research Ethics”", note:"See its parts on voluntary participation and harmlessness, and on institutional review boards (some adapted online copies call them human research ethics committees)."},
@@ -317,7 +317,7 @@ ICA.addUnit({
     ]},
     {h:"Why removing names isn’t enough", body:[
       "**Direct identifiers** point straight to a person: name, email, phone number, ID number, face, voice. **Indirect identifiers** (sometimes called quasi-identifiers) are harmless alone but identify a person when put together. Examples are exact age, job, small town, rare illness, dates of events and an unusual story.",
-      {ex:"Dataset: “P12, 41, the only female principal in a village of 800, diagnosed with MS in 2023.”\nNo name, yet anyone from that village knows exactly who this is.\n\nFixes: age band (40–49); “school leader”; “rural district”; drop the diagnosis year unless it’s essential to the research question.", label:"Worked example"},
+      {ex:"Dataset: “P12, 41, the only female principal in a village of 800, diagnosed with MS in 2023.”\nNo name, yet anyone from that village knows exactly who this is.\n\nFixes: use an age band (40–49), write “school leader” and “rural district”, and drop the diagnosis year unless it’s essential to the research question.", label:"Worked example"},
       "Re-identification really happens. In 2006 a search company released “anonymized” search logs, and journalists identified at least one user from what she had searched for. Combining datasets, small numbers in tables and detailed free-text answers are the usual weak points.",
       {list:[
         "**Qualitative data** (interviews, fieldnotes) is hardest, because the stories themselves identify people. Change or remove details. Ask participants how they want to be described.",
@@ -338,20 +338,21 @@ ICA.addUnit({
         ["Integrity and confidentiality","Secure storage, access control, encryption"],
         ["Accountability","Be able to show what you did and why"]
       ]},
-      {ex:"Lucía’s draft survey on commuting asked for full date of birth, home address and employer.\nHer research question needs only: age band, district and job sector.\nCutting the rest means less risk for participants, a shorter survey and less data to secure.", label:"Worked example: data minimization"},
+      {ex:"Lucía’s draft survey on commuting asked for full date of birth, home address and employer.\nHer research question needs only each person’s age band, district and job sector.\nCutting the rest means less risk for participants, a shorter survey and less data to secure.", label:"Worked example: data minimization"},
       "**[[special-category-data|Special category data]]** need extra protection. Under the GDPR (Article 9) they are data that reveal racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership. They also include genetic data, biometric data used to identify someone, health data, and data about a person’s sex life or sexual orientation. Processing them is banned unless a listed condition applies. One condition covers scientific research with safeguards set by law. Criminal records have separate rules.",
       "One subtle point: **consent to take part** (an ethical requirement) and the **lawful basis** for using the data (a legal one) are separate. In some countries, universities rely on a basis such as “public task” for the data while still asking for ethical consent to take part. Your institution’s data protection officer can tell you which applies.",
-      "Laws vary. Here are some examples. The **GDPR** (EU). The **UK GDPR** with the Data Protection Act 2018 (both amended by the Data (Use and Access) Act 2025). In the US, the **HIPAA Privacy Rule** covers health information held by health plans, most health care providers and their contractors, alongside the Common Rule. **Brazil’s LGPD**. **South Africa’s POPIA**. **India’s Digital Personal Data Protection Act 2023**. **Japan’s APPI**. **Australia’s Privacy Act 1988**. See {{data-protection-laws}} for more, and check the rules where you and your participants are."
+      "Laws vary. Examples include the EU’s **GDPR**, and the **UK GDPR** with the Data Protection Act 2018 (both UK laws were amended by the Data (Use and Access) Act 2025). In the US, the **HIPAA Privacy Rule** covers health information held by health plans, most health care providers and their contractors, alongside the Common Rule. Other examples are **Brazil’s LGPD**, **South Africa’s POPIA**, **India’s Digital Personal Data Protection Act 2023**, **Japan’s APPI** and **Australia’s Privacy Act 1988**. See {{data-protection-laws}} for more, and check the rules where you and your participants are."
     ]},
     {h:"Managing research data: plans and FAIR", body:[
-      "**Research data management** means looking after data from collection to deletion or archiving. It includes naming and organizing files, writing down what each variable means, storing data safely, backing up, and deciding what to share. A **[[data-management-plan-term|data management plan]]** (DMP) writes all this down at the start. Many funders require one. The US NIH has required a data management and sharing plan since 25 January 2023 for applications that produce scientific data. EU Horizon Europe projects must submit a DMP within their first six months. Free tools such as DMPonline and DMPTool offer templates.",
+      "**Research data management** means looking after data from collection to deletion or archiving. It includes naming and organizing files, writing down what each variable means, storing data safely, backing up, and deciding what to share. A **[[data-management-plan-term|data management plan]]** (DMP) writes all this down at the start. Many funders require one. The US NIH has required a data management and sharing plan since January 25, 2023, for applications that produce scientific data. EU Horizon Europe projects must submit a DMP within their first six months. Free tools such as DMPonline and DMPTool offer templates.",
       "Good everyday habits make a DMP easy to follow. Use consistent file names with dates (for example `2026-03-14_interview-P07.docx`). Keep one master copy of the data. Add a README that explains each file. Keep backups in more than one place (see {{file-naming}} and {{backup}}).",
+      "A DMP usually answers six questions:",
       {list:[
         "What data will you collect, in what formats, and how much?",
         "How will you document it (a codebook, a README, metadata)?",
-        "Ethics and law: consent for sharing, anonymization, special category data",
-        "Storage, backup and security during the project (for example, encrypted storage at your institution, not a personal USB stick)",
-        "What will be kept long term, shared, where, and under what license?",
+        "How will you handle ethics and law, such as consent for sharing, anonymization and special category data?",
+        "How will you store, back up and secure the data during the project (for example, encrypted storage at your institution, not a personal USB stick)?",
+        "What will you keep long term and share, where, and under what license?",
         "Who is responsible, and what will it cost?"
       ]},
       "The **[[fair-principles|FAIR principles]]**, published by Wilkinson and colleagues in *Scientific Data* in 2016, describe data that are **Findable**, **Accessible**, **Interoperable** and **Reusable**. Findable means the data have a persistent identifier such as a DOI, and rich metadata. Accessible means people can retrieve them by a standard method, and the metadata stay available even if the data are restricted. Interoperable means the data use common formats and vocabularies. Reusable means there is a clear license, a record of where the data came from (provenance) and documentation. The principles ask that machines, as well as people, can use the data.",
@@ -385,15 +386,15 @@ ICA.addUnit({
       " ",
       {t:"After my son’s accident at the harbor in March 2024,", flag:true, why:"A specific, datable event that local people would remember can identify the speaker. Remove or blur it unless essential."},
       " ",
-      {t:"I started ordering extra stock.”", flag:false, why:"An ordinary action that doesn’t single anyone out."}
+      {t:"I started ordering extra stock.”", flag:false, why:"This is an ordinary action that doesn’t single anyone out."}
     ]},
     {id:"t4u9-l3-x3", type:"sort", q:"Under the GDPR, is each item **special category data** or **ordinary personal data**?", buckets:["Special category","Ordinary personal data"], items:[
       {t:"A participant’s HIV status", b:0, why:"Data concerning health is a special category."},
       {t:"Membership of a trade union", b:0, why:"Trade union membership is listed in Article 9."},
       {t:"A fingerprint scan used to sign people in", b:0, why:"Biometric data used to uniquely identify someone is a special category."},
-      {t:"A participant’s email address", b:1, why:"Personal data, but not in the Article 9 list."},
+      {t:"A participant’s email address", b:1, why:"It is personal data, but not in the Article 9 list."},
       {t:"Which political party someone supports", b:0, why:"Political opinions are a special category."},
-      {t:"Someone’s job title and employer", b:1, why:"Personal data that needs protecting, but not special category."}
+      {t:"Someone’s job title and employer", b:1, why:"It is personal data that needs protecting, but it isn’t special category data."}
     ]},
     {id:"t4u9-l3-x4", type:"match", q:"Match each FAIR letter to a practice that supports it.", pairs:[
       ["Findable","Give the dataset a DOI and describe it with rich metadata","Persistent identifiers and metadata let people and machines find data."],
@@ -463,7 +464,7 @@ ICA.addUnit({
         "**[[p-hacking|P-hacking]]:** trying analyses (outcomes, exclusions, control variables, when to stop collecting data) until a result passes p < 0.05, then reporting it as if it had been the plan. In 2011 Simmons, Nelson and Simonsohn showed that a few such flexible choices can make false positives far more likely than the stated 5%.",
         "**[[harking|HARKing]]** (“Hypothesizing After the Results are Known”) was named by Norbert Kerr in 1998. It means presenting a hypothesis that you invented after seeing the results as if you had predicted it in advance.",
         "**Selective reporting:** publishing only the studies, outcomes or subgroups that “worked”. Across a field this creates **[[publication-bias|publication bias]]**: the literature looks more certain than the evidence is.",
-        "Others: splitting one study into many small papers (“salami slicing”), citing only some sources, and misusing statistics to suggest significance."
+        "Other questionable practices include splitting one study into many small papers (“salami slicing”), citing only some sources, and misusing statistics to suggest significance."
       ]},
       "Exploring data isn’t wrong. Exploration is how new ideas start. The problem is **presenting** exploration as confirmation. Label exploratory findings clearly and treat them as hypotheses for the next study.",
       {h:"Common misconceptions"},
@@ -477,7 +478,7 @@ ICA.addUnit({
       "**[[preregistration|Preregistration]]** means writing down your hypotheses, design, sample size and analysis plan. You time-stamp them in a public registry **before** you collect or analyze the data. Later, readers can compare the plan with the paper. You may make changes, but you must report and explain them.",
       {list:[
         "Clinical trials: you are expected to register a trial before you enroll the first participant. This is the international norm. Examples are ClinicalTrials.gov and the registries in the WHO’s International Clinical Trials Registry Platform. Major medical journals require it.",
-        "Other fields: free platforms such as OSF Registries and AsPredicted.",
+        "In other fields, researchers use free platforms such as OSF Registries and AsPredicted.",
         "Systematic reviews: [[review-protocol|protocols]] are often registered too (see {{systematic-reviews|Unit 5}})."
       ]},
       "A **[[registered-report|registered report]]** goes further. A journal peer-reviews the question and methods **before** the data exist (Stage 1). If they’re sound, it gives **in-principle acceptance**: a promise to publish whatever the results, provided the authors follow the plan. Stage 2 reviews the finished paper and checks the plan was followed, not whether the results are exciting. That removes the reward for p-hacking and helps null results get published."
@@ -501,14 +502,14 @@ ICA.addUnit({
     {id:"t4u9-l4-x1", type:"sort", q:"Classify each situation.", buckets:["Misconduct (FFP)","Questionable practice","Honest error or acceptable"], items:[
       {t:"Inventing survey responses to reach the promised sample size", b:0, why:"Making up data is fabrication."},
       {t:"Digitally removing a band from a lab image so the result looks cleaner", b:0, why:"Manipulating materials or images so the research is misrepresented is falsification."},
-      {t:"Trying five ways of handling outliers and reporting only the one that gives p < 0.05", b:1, why:"Classic p-hacking: the analysis choice depended on the result and the other attempts are hidden."},
+      {t:"Trying five ways of handling outliers and reporting only the one that gives p < 0.05", b:1, why:"This is classic p-hacking: the analysis choice depended on the result and the other attempts are hidden."},
       {t:"Writing the introduction as if a surprise finding had been predicted all along", b:1, why:"That’s HARKing. Kerr named it as a questionable practice because it misleads readers about how strong the evidence is."},
-      {t:"Discovering a spreadsheet formula error after publication and asking the journal to publish a correction", b:2, why:"An honest error, handled exactly as it should be. Misconduct excludes honest error."},
+      {t:"Discovering a spreadsheet formula error after publication and asking the journal to publish a correction", b:2, why:"This is an honest error, handled exactly as it should be. Misconduct excludes honest error."},
       {t:"Reporting an unplanned analysis and labeling it clearly as exploratory", b:2, why:"Exploration is fine when it is presented honestly as exploration."}
     ]},
     {id:"t4u9-l4-x2", type:"number", q:"A team runs 10 independent tests where no real effect exists, each at p < 0.05. What is the probability, as a percentage, of getting at least one false positive? (Round to the nearest whole percent.)", answer:40, tol:1, unit:"%", why:"The chance a single test avoids a false positive is 0.95. For all 10 to avoid one: 0.95¹⁰ ≈ 0.599. So at least one false positive: 1 − 0.599 ≈ 0.401, about 40%.", wrongs:[
       {v:50, tol:0.5, why:"10 × 5% = 50% adds the probabilities, which double-counts the cases where more than one test is a false positive. Use 1 − 0.95¹⁰ instead."},
-      {v:5, tol:0.5, why:"5% is the false-positive rate for one test. With 10 tests the chances add up."},
+      {v:5, tol:0.5, why:"5% is the false-positive rate for one test. With 10 tests, the chance of at least one false positive is much higher."},
       {v:60, tol:1, why:"About 60% is the chance of **no** false positives (0.95¹⁰). The question asks for at least one, so subtract from 1."}
     ], hint2:"Work out the chance that all 10 tests avoid a false positive, then subtract it from 1."},
     {id:"t4u9-l4-x3", type:"mcq", q:"Lucía’s preregistered plan said she would compare two groups on reading scores. After collecting data she finds no difference, but a big difference in math scores. What is the honest way to report this?", options:[
@@ -528,19 +529,19 @@ ICA.addUnit({
     {id:"t4u9-l4-x5", type:"mcq", q:"Under the ICMJE criteria, which person should be an **author** rather than acknowledged?", options:[
       {t:"Dmitri, who designed the analysis, revised the draft critically, approved the final version and agreed to answer for the work", ok:true, why:"He meets all four criteria: substantial contribution, drafting or critical revision, final approval and accountability."},
       {t:"The head of department, who secured the lab space but didn’t see the paper", why:"General support or leadership alone doesn’t meet the criteria. Adding them would be gift authorship."},
-      {t:"A translator who translated the questionnaire into Swahili", why:"Valuable help that belongs in the acknowledgments, unless they also meet all four criteria."},
+      {t:"A translator who translated the questionnaire into Swahili", why:"This is valuable help that belongs in the acknowledgments, unless they also meet all four criteria."},
       {t:"A friend who proofread the final draft", why:"Proofreading is acknowledged, not authorship."}
     ]},
     {id:"t4u9-l4-x6", type:"spot", q:"Here is a draft “Declarations” section. Tap each sentence that is a problem.", ask:"is a problem", parts:[
-      {t:"This study was preregistered on OSF before data collection; deviations are listed in the supplement.", flag:false, why:"Transparent: the plan is public and changes are reported."},
+      {t:"This study was preregistered on OSF before data collection; deviations are listed in the supplement.", flag:false, why:"This is transparent: the plan is public and changes are reported."},
       " ",
       {t:"Professor Y is listed as an author as a courtesy because she leads the department.", flag:true, why:"That is gift authorship. Leading a department doesn’t meet the authorship criteria."},
       " ",
-      {t:"The study was funded by a company that sells the app we tested; the funder had no role in the analysis.", flag:false, why:"A clear conflict-of-interest disclosure. Declaring it is what integrity requires."},
+      {t:"The study was funded by a company that sells the app we tested; the funder had no role in the analysis.", flag:false, why:"This is a clear conflict-of-interest disclosure. Declaring it is what integrity requires."},
       " ",
-      {t:"We excluded participants whose results did not fit the expected pattern.", flag:true, why:"Excluding data because of the result is falsification territory. Exclusions must follow rules set in advance and be reported."},
+      {t:"We excluded participants whose results did not fit the expected pattern.", flag:true, why:"Excluding data because of the result can amount to falsification. Exclusions must follow rules set in advance and be reported."},
       " ",
-      {t:"Data and code are available in a repository under a CC BY license.", flag:false, why:"Good practice that supports reuse and checking."}
+      {t:"Data and code are available in a repository under a CC BY license.", flag:false, why:"This is good practice that supports reuse and checking."}
     ]},
     {id:"t4u9-l4-x7", type:"explain", q:"Explain how trying several analyses and reporting only the one with p < 0.05 can make a chance result look like a discovery, and how preregistration helps prevent this.", size:"3–4 sentences", hint:"Think about the garden of forking paths.", model:"Every analysis involves choices, such as which outcome to use, whether to drop outliers or when to stop collecting data. Each is defensible, but if you try many and report only the one that crosses p < 0.05, you greatly raise the chance of a false positive: that’s p-hacking. Preregistration means writing down and time-stamping your hypotheses and analysis plan before seeing the data, so readers can compare the plan with the paper, and any extra analyses must be labeled as exploratory.", points:["Describes making several analysis choices after seeing the data", "Says reporting only the significant one inflates false positives", "Defines preregistration as a time-stamped plan made before seeing the data", "Says it lets readers compare plan and paper or forces exploratory analyses to be labeled"]}
    ],
@@ -565,8 +566,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What AI tools can and can’t do for research", body:[
-      {lead:"[[generative-ai|Generative AI]] tools can save real time in research, and they can also introduce errors without you noticing that are hard to spot."},
-      "Think of an AI chatbot as a very fast, very fluent assistant who has read a lot, remembers it imperfectly, and never says “I’m not sure” unless asked. Useful for some jobs, risky for others:",
+      {lead:"[[generative-ai|Generative AI]] tools can save real time in research, and they can also introduce errors that are hard to spot."},
+      "Think of an AI chatbot as a very fast, very fluent assistant who has read a lot, remembers it imperfectly, and never says “I’m not sure” unless asked. It is useful for some jobs and risky for others.",
       {table:[
         ["Often helpful","Needs great care"],
         ["Brainstorming search terms and angles","Finding sources (may invent them)"],
@@ -574,11 +575,11 @@ ICA.addUnit({
         ["Improving grammar and clarity of your own text","Writing arguments or interpretations for you"],
         ["Drafting or debugging analysis code you test","Analyzing confidential participant data"]
       ]},
-      "The common thread: AI output is a **draft to check**, never a source. AI tools can produce confident, false content, called [[hallucination|hallucination]], and their output reflects biases in what they were trained on. Models also change over time, so the same prompt may give different answers next month, which matters for reproducibility.",
+      "In every case, AI output is a **draft to check**, never a source. AI tools can produce confident, false content, called [[hallucination|hallucination]], and their output reflects biases in what they were trained on. Models also change over time, so the same prompt may give different answers next month, which matters for reproducibility.",
       {key:"You can delegate tasks to AI. You can’t delegate responsibility. Whatever ends up in your work is your claim."}
     ]},
     {h:"Why AI can’t be an author", body:[
-      "In February 2023 the **Committee on Publication Ethics (COPE)**, whose guidance many journals follow, published a position statement on authorship and AI tools. Its points:",
+      "In February 2023 the **Committee on Publication Ethics (COPE)**, whose guidance many journals follow, published a position statement on authorship and AI tools. Here are its main points.",
       {list:[
         "AI tools **cannot meet the requirements for authorship**. They cannot take responsibility for the submitted work.",
         "They are not legal entities. So they can’t declare conflicts of interest or manage copyright and license agreements.",
@@ -591,7 +592,7 @@ ICA.addUnit({
     ]},
     {h:"Disclosing AI use", body:[
       "[[ai-disclosure|Disclosure]] means saying openly which AI tools you used, what you used them for, and how you checked the output. Europe’s research integrity code (2023) lists **hiding the use of AI or automated tools** as an unacceptable practice. This applies to creating content or drafting publications. The code also asks reviewers to disclose their AI use.",
-      "A good disclosure answers four questions. **Which tool?** Give the name, the version or model if you know it, and the dates you used it. **What for?** **How was the output checked?** **Who is responsible?**",
+      "A good disclosure answers four questions. **Which tool?** Give the name, the version or model if you know it, and the dates you used it. **What for?** Say which tasks it helped with. **How was the output checked?** Say what you did to check it. **Who is responsible?** The authors are.",
       {ex:"AI use statement: We used ChatGPT (OpenAI; accessed March–April 2026) to suggest alternative search terms and to improve the grammar of the Introduction and Discussion. All suggested terms were tested in the databases, and all edits were reviewed by the authors. No AI tool was used to analyze data or generate references. The authors take full responsibility for the content.", label:"Worked example"},
       "Where it goes depends on the venue: a methods section, the acknowledgments, a dedicated declaration, or a cover letter. Some publishers don’t require disclosure for basic spelling and grammar checkers; others do. For coursework, your course or institution decides what is allowed at all; some assignments permit AI for brainstorming but not for writing.",
       {warn:"AI-text “detectors” are unreliable. Research has found they can wrongly flag human writing, particularly by people writing in a second language. Honest disclosure protects you far better than trying to avoid detection."}
@@ -623,7 +624,7 @@ ICA.addUnit({
       {list:[
         "Before you start, find the policies that apply to you. Look at your course or institution, your ethics approval, your funder, and the author and reviewer guidelines of the journal you aim for.",
         "Note the **date** you read each policy; they change.",
-        "Keep a simple log of AI use: tool, date, purpose, what you kept. Writing the disclosure then takes minutes.",
+        "Keep a simple log of AI use, with the tool, the date, the purpose and what you kept. Then the disclosure is quick to write.",
         "When rules conflict, follow the strictest one that applies, and ask."
       ]},
       {key:"Used openly and checked carefully, AI tools can be a legitimate part of research. Used secretly, or trusted without checking, they put participants, readers and your own reputation at risk."}
@@ -642,7 +643,7 @@ ICA.addUnit({
       {t:"Full interview transcripts, to ask for themes", b:1, why:"Transcripts are personal and often sensitive data. His consent forms almost certainly didn’t cover a public AI service."},
       {t:"A manuscript he has been sent to peer review", b:1, why:"Manuscripts under review are confidential. Many journals and funders forbid uploading them to AI tools."},
       {t:"A participant’s email complaining about the study", b:1, why:"It is personal data and identifies the sender."},
-      {t:"A list of search terms he plans to use", b:0, why:"Nothing is confidential, and AI can suggest synonyms, which he then tests in the databases."}
+      {t:"A list of search terms he plans to use", b:0, why:"Nothing here is confidential, and AI can suggest synonyms, which he then tests in the databases."}
     ]},
     {id:"t4u9-l5-x3", type:"order", q:"Put these steps for checking an AI-suggested reference in a sensible order.", items:[
       {t:"Search for the title yourself in a database or library catalog", why:"First, confirm independently that the work exists, without asking the AI again."},
@@ -652,13 +653,13 @@ ICA.addUnit({
       {t:"Cite it, and record in your notes that you checked it", why:"Only verified sources go into your reference list."}
     ]},
     {id:"t4u9-l5-x4", type:"spot", q:"Here is a draft AI-use statement. Tap each sentence that is a problem.", ask:"is a problem", parts:[
-      {t:"We used an AI writing assistant (named, with the dates used) to improve the clarity of the Discussion.", flag:false, why:"Names the tool, the dates and the purpose. Good."},
+      {t:"We used an AI writing assistant (named, with the dates used) to improve the clarity of the Discussion.", flag:false, why:"This names the tool, the dates and the purpose, which is good."},
       " ",
       {t:"ChatGPT is listed as a co-author in recognition of its contribution.", flag:true, why:"COPE and the ICMJE say AI tools can’t be authors, because they can’t be accountable."},
       " ",
       {t:"The AI tool generated the reference list, which we did not need to check because it provided DOIs.", flag:true, why:"DOIs can be invented too. Every reference must be verified against the real source."},
       " ",
-      {t:"All AI-assisted text was reviewed and edited by the authors.", flag:false, why:"Says how the output was checked."},
+      {t:"All AI-assisted text was reviewed and edited by the authors.", flag:false, why:"This says how the output was checked."},
       " ",
       {t:"The AI tool is responsible for any errors in the sections it wrote.", flag:true, why:"Authors are fully responsible for everything in the manuscript, including AI-produced parts."}
     ]},
@@ -723,7 +724,7 @@ ICA.addUnit({
      {t:"The flag proves he used AI", why:"Detectors are unreliable. A flag is not proof."},
      {t:"He should add some mistakes on purpose so detectors don’t flag him", why:"Trying to avoid detection is the wrong goal. Honest disclosure, and keeping drafts and notes, protect him far better."},
      {t:"A flag isn’t proof; detectors misjudge second-language writing", ok:true, why:"Research has found detectors wrongly flag human writing, particularly by people writing in a second language. Honest disclosure protects writers far better."},
-     {t:"Detectors are reliable once a text is long enough", why:"The unit gives no length at which detectors become reliable. Their errors are a known problem."}]},
+     {t:"Detectors are reliable once a text is long enough", why:"Length doesn’t make detectors reliable. Their errors on human writing are a known problem, so a flag is never proof."}]},
    {id:"t4u9-cp08", lesson:"t4u9-l5", level:3, q:"An AI tool writes: “Okoro (2021) found that peer tutoring halves school dropout.” Mehmet resolves the DOI it gave, and it leads to a real 2021 paper by Okoro on peer tutoring. What should he do next?", options:[
      {t:"Cite it now: the DOI works, so the reference is fully verified", why:"A real paper is only half the check. AI tools can attach real references to claims those papers don’t make."},
      {t:"Ask the AI tool to confirm that the paper says this", why:"Asking the AI again isn’t independent checking. The paper itself is the evidence."},
@@ -748,7 +749,7 @@ ICA.addUnit({
      {t:"He is right: the Nuremberg Code covers all research with people", why:"The Code was never clearly given legal force, and it had no independent review. Later standards added review."},
      {t:"Committee review is only needed for medical trials", why:"Ethics review covers research with people or their identifiable data in many fields, including interview studies."},
      {t:"He can start now and apply for approval later", why:"Never recruit or collect data before approval. Data collected without it may be unusable."},
-     {t:"Helsinki’s later revisions added independent committee review", ok:true, why:"The Declaration of Helsinki’s revisions added review by an independent research ethics committee before research begins. Written principles needed independent review to support them."}]},
+     {t:"No: later standards such as Helsinki added committee review", ok:true, why:"The Declaration of Helsinki’s revisions added review by an independent research ethics committee before research begins. Written principles needed independent review to support them."}]},
   ],
   codex:[
    {id:"ethics-history", title:"How research ethics began", aka:["Nuremberg Code","Declaration of Helsinki","Tuskegee","Henrietta Lacks","HeLa"], tags:["research","ethics","history"],
@@ -757,7 +758,7 @@ ICA.addUnit({
      starter:[
       "Rules for research with people grew out of real harm. After the Second World War, German doctors were tried at Nuremberg for deadly experiments on prisoners. The judges’ verdict in August 1947 listed ten principles, the **Nuremberg Code**. The first says a person’s voluntary consent is “absolutely essential”.",
       "In 1964 the World Medical Association adopted the **Declaration of Helsinki**, principles for medical research written by doctors. It was revised most recently in October 2024.",
-      "Harm continued even after these documents. In the United States, the Public Health Service’s study at Tuskegee followed 600 Black men from 1932 to 1972 without informed consent, and did not offer the men with syphilis penicillin once it became the standard treatment. In 1951, cells were taken from Henrietta Lacks without her knowledge or consent and used in research worldwide.",
+      "Harm continued even after these documents. In the United States, the Public Health Service’s study at Tuskegee followed 600 Black men from 1932 to 1972 without informed consent, and did not offer penicillin to the men with syphilis once it became the standard treatment. In 1951, cells were taken from Henrietta Lacks without her knowledge or consent and used in research worldwide.",
       {key:"Each rule you meet in research ethics today exists because someone was harmed without it."},
       "You don’t need to memorize every date. Remember the pattern: harm came to light, people protested, and rules followed. Today that history shows up in everyday rules: people must agree freely, an independent committee checks studies first, and researchers must think about who carries the risks."
      ],
@@ -766,13 +767,13 @@ ICA.addUnit({
       {table:[
         ["Year","Event"],
         ["1932","US Public Health Service study at Tuskegee begins, with the Tuskegee Institute"],
-        ["1947","Doctors’ Trial verdict (19 August) sets out the Nuremberg Code"],
-        ["1951","Henrietta Lacks’s tumour cells taken at Johns Hopkins Hospital; HeLa cell line follows"],
+        ["1947","Doctors’ Trial verdict (August 19) sets out the Nuremberg Code"],
+        ["1951","Henrietta Lacks’s tumor cells taken at Johns Hopkins Hospital; HeLa cell line follows"],
         ["1964","Declaration of Helsinki adopted by the World Medical Association"],
         ["1972","Associated Press story; advisory panel calls the Tuskegee study “ethically unjustified”; it ends"],
         ["1974","US National Research Act creates the national commission"],
-        ["1979","Belmont Report published (18 April)"],
-        ["1997","Formal US presidential apology for the Tuskegee study (16 May)"],
+        ["1979","Belmont Report published (April 18)"],
+        ["1997","Formal US presidential apology for the Tuskegee study (May 16)"],
         ["2024","Declaration of Helsinki revised in Helsinki (October)"]
       ]},
       "The study at Tuskegee enrolled 399 men with syphilis and 201 without. The men were told they were being treated for “bad blood” and received free exams, meals and burial insurance. Penicillin was the treatment of choice by 1943 but was not offered. A 1973 class-action lawsuit led to a $10 million settlement in 1974 and a health benefit program, later extended to wives, widows and children.",
@@ -795,7 +796,7 @@ ICA.addUnit({
     summary:"Respect for persons, beneficence and justice: the three principles of the 1979 Belmont Report, and how they’re applied.",
     levels:{
      starter:[
-      "The **Belmont Report** (1979) boiled research ethics down to three principles:",
+      "The **Belmont Report** (1979) summed up research ethics in three principles:",
       {list:[
         "**Respect for persons:** let people decide for themselves, and protect people who can’t fully decide.",
         "**Beneficence:** don’t harm; make benefits as large and risks as small as possible.",
@@ -814,12 +815,12 @@ ICA.addUnit({
         ["Justice","Selection of subjects","Fair recruitment; no exploiting convenient groups"]
       ]},
       "Respect for persons rests on two convictions: people should be treated as autonomous agents, and people with diminished autonomy are entitled to protection. Beneficence is framed as an obligation with two rules: do not harm, and maximize possible benefits while minimizing possible harms. Justice concerns who receives the benefits and who bears the burdens.",
-      "Other countries use close cousins. Canada’s TCPS 2 (2022) has three core principles: respect for persons, concern for welfare, and justice. Australia’s National Statement (2023) rests on research merit and integrity, justice, beneficence and respect.",
+      "Other countries use similar principles. Canada’s TCPS 2 (2022) has three core principles: respect for persons, concern for welfare, and justice. Australia’s National Statement (2023) rests on research merit and integrity, justice, beneficence and respect.",
       "Committees read a protocol with the three principles in mind: consent documents against respect for persons, the risk–benefit section against beneficence, and recruitment plans against justice. A study can pass two and fail the third, for example a well-consented, low-risk study that recruits only from a group already overburdened by research.",
       "The principles also guide researchers after approval: if a participant becomes distressed, beneficence comes before finishing the interview."
      ],
      pro:[
-      "The report’s full title is *The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research*, published on 18 April 1979 by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, which the National Research Act of 1974 created. It names the study at Tuskegee as an example of injustice: disadvantaged, rural Black men were used to study a disease’s untreated course, and effective treatment was withheld.",
+      "The report’s full title is *The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research*, published on April 18, 1979, by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, which the National Research Act of 1974 created. It names the study at Tuskegee as an example of injustice: disadvantaged, rural Black men were used to study a disease’s untreated course, and effective treatment was withheld.",
       "The principles can pull against each other. Respect for persons suggests letting a competent adult accept high risk; beneficence may say no. Justice once meant shielding groups from research; it now also means not excluding them from its benefits (for example, children and pregnant people need evidence about the medicines they take). Committees weigh these tensions case by case.",
       "Belmont’s principles underpin the US Common Rule (45 CFR 46), the regulation that puts them into practice for federally funded research. Critics note its focus on individuals; community-level concerns, such as research with Indigenous peoples, are addressed more directly by later frameworks such as the CARE principles and national guidelines for research with Indigenous communities.",
       "Belmont also separates research from practice: routine care meant to benefit one patient isn’t research, but trying an approach in order to produce generalizable knowledge is, even when the same clinician does both."
@@ -877,7 +878,7 @@ ICA.addUnit({
         ["United States","IRB","Common Rule (45 CFR 46)"],
         ["United Kingdom","REC (HRA Research Ethics Service for health and social care; university RECs)","HRA and institutional policies"],
         ["Canada","REB","TCPS 2 (2022)"],
-        ["Australia","HREC","National Statement 2023 (in effect from 1 January 2024)"],
+        ["Australia","HREC","National Statement 2023 (in effect from January 1, 2024)"],
         ["India","EC","ICMR National Ethical Guidelines (2017)"]
       ]},
       "Committees look at the protocol, recruitment materials, information sheets, consent forms, data management and interview guides or questionnaires. They include members from outside the research team, and often lay members.",
@@ -901,12 +902,12 @@ ICA.addUnit({
     summary:"The difference between confidential, anonymous, pseudonymized and anonymized data, and how to reduce the risk of re-identification.",
     levels:{
      starter:[
-      "Four words, four different promises:",
+      "These four words make four different promises:",
       {list:[
         "**Confidential:** the researcher knows who said what, but won’t tell.",
         "**[[anonymity|Anonymous]]:** nobody, not even the researcher, can tell who said what.",
-        "**[[pseudonymisation|Pseudonymized]]:** names swapped for codes, with a key kept separately.",
-        "**[[anonymisation-term|Anonymized]]:** changed so that no one can reasonably identify anyone."
+        "**[[pseudonymisation|Pseudonymized]]:** names are swapped for codes, and a key is kept separately.",
+        "**[[anonymisation-term|Anonymized]]:** the data are changed so that no one can reasonably identify anyone."
       ]},
       "Removing names isn’t enough. Age, job and town together can point to one person, like a jigsaw with only one picture that fits.",
       {key:"Under the GDPR, pseudonymized data are still personal data for a researcher who holds the key. Only truly anonymized data fall outside it."},
@@ -948,7 +949,7 @@ ICA.addUnit({
       "Example: a study of exercise habits probably doesn’t need participants’ full date of birth, home address or employer. Leaving them out protects people and leaves less data to secure."
      ],
      builder:[
-      "GDPR Article 5 principles applied to research: lawfulness, fairness and transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Research gets some flexibility (for example, on further use and longer storage) when safeguards such as pseudonymization are in place.",
+      "The GDPR’s Article 5 principles apply to research: lawfulness, fairness and transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Research gets some flexibility (for example, on further use and longer storage) when safeguards such as pseudonymization are in place.",
       "Article 9 lists special categories: racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic data, biometric data used to identify someone, health, and sex life or sexual orientation. Processing is prohibited unless a condition applies; one covers scientific research with appropriate safeguards based on law.",
       {table:[
         ["Place","Example law"],
@@ -977,14 +978,14 @@ ICA.addUnit({
     levels:{
      starter:[
       "A **[[data-management-plan-term|data management plan]]** (DMP) is a short document, written before a project starts, saying what data you’ll collect and how you’ll look after it: file formats, naming and folders, documentation, storage and backup, security, what you’ll share, and when you’ll delete or archive it.",
-      "It’s like a packing list for a long trip. Writing it takes an hour; not having one can cost weeks when files go missing or a funder asks where the data are.",
+      "It’s like a packing list for a long trip. Writing one is a small job, but not having one can cause big problems when files go missing or a funder asks where the data are.",
       "**[[fair-principles|FAIR]]** data are **Findable, Accessible, Interoperable and Reusable**: others (and your future self) can find them, get them, combine them and understand them.",
       {key:"FAIR doesn’t mean open. Sensitive data can be FAIR with access controls."},
       "Good everyday habits support any plan: consistent file names with dates, one master copy of the data, a README explaining each file, and backups in more than one place."
      ],
      builder:[
       "Typical DMP sections: data description (types, formats, volume); documentation and metadata (codebook, README); ethics and legal issues (consent for sharing, anonymization, licenses); storage, backup and security during the project; selection, preservation and sharing (which repository, which license, any embargo); responsibilities and resources.",
-      "Funders increasingly require DMPs. Two examples: the US NIH has required a data management and sharing plan for applications generating scientific data since 25 January 2023 (with an updated plan format for application due dates from 25 May 2026), and Horizon Europe projects must submit a DMP as a deliverable within their first six months. Free tools such as DMPonline and DMPTool provide funder templates.",
+      "Funders increasingly require DMPs. Two examples: the US NIH has required a data management and sharing plan for applications generating scientific data since January 25, 2023 (with an updated plan format for application due dates from May 25, 2026), and Horizon Europe projects must submit a DMP as a deliverable within their first six months. Free tools such as DMPonline and DMPTool provide funder templates.",
       {table:[
         ["FAIR","Practical step"],
         ["Findable","Deposit in a repository that gives a DOI; write rich metadata"],
@@ -992,7 +993,7 @@ ICA.addUnit({
         ["Interoperable","Open, common formats (CSV, plain text); standard vocabularies"],
         ["Reusable","License (for example CC BY or CC0), README, provenance"]
       ]},
-      "Treat the DMP as a working document: update it when plans change and share it with the team, so everyone knows where files live and who may access them. Many university libraries have research data specialists who will review a DMP for free; ask well before a funding deadline."
+      "Treat the DMP as a working document: update it when plans change and share it with the team, so everyone knows where files are kept and who may access them. Many university libraries have research data specialists who will review a DMP for free; ask well before a funding deadline."
      ],
      pro:[
       "The principles were published by Mark Wilkinson and many co-authors as “The FAIR Guiding Principles for scientific data management and stewardship” in *Scientific Data* (2016, article 160018). Their distinctive emphasis is on **machine-actionability**: helping computers find and use data automatically, not only humans.",
@@ -1032,7 +1033,7 @@ ICA.addUnit({
         "splitting results into many papers just to increase the count (“salami” publication)."
       ]},
       "Errors are fixed through corrections; serious problems through retractions (see {{retractions}}). A retraction isn’t always a sign of misconduct: honest researchers retract papers when they find fatal errors.",
-      "Why problems happen: pressure to publish, competition for jobs and funding, and weak supervision create temptations. Good systems make honest work easier: clear records, shared data and code, a second person checking key analyses, and a culture where mistakes can be admitted without shame.",
+      "Problems have several causes. Pressure to publish, competition for jobs and funding, and weak supervision create temptations. Good systems make honest work easier: clear records, shared data and code, a second person checking key analyses, and a culture where mistakes can be admitted without shame.",
       "Many countries and institutions have their own integrity codes or concordats, such as the UK’s Concordat to Support Research Integrity or national codes in Australia, Canada and elsewhere. They differ in detail but share the FFP core."
      ],
      pro:[
@@ -1065,18 +1066,18 @@ ICA.addUnit({
      builder:[
       "With one test at p < 0.05 and no real effect, a false positive happens about 5% of the time. With many tests, the chance of at least one rises fast: for 20 independent tests it’s 1 − 0.95²⁰ ≈ 64%. Flexible choices (outcomes, exclusions, control variables, when to stop collecting data) act like extra tests, as Simmons, Nelson and Simonsohn showed in 2011 (“False-positive psychology”).",
       "Norbert Kerr named HARKing in 1998 (*Personality and Social Psychology Review*, vol. 2, no. 3) as presenting a hypothesis formed after the results as if it had been predicted.",
-      "Prevention:",
+      "Three practices help prevent these problems:",
       {list:[
         "**Preregistration:** a time-stamped public plan (hypotheses, design, sample size, analysis, exclusion rules), for example on OSF Registries, AsPredicted or, for trials, a clinical trial registry.",
         "**[[registered-report|Registered reports]]:** peer review of the plan before data collection, with in-principle acceptance regardless of results.",
         "**Transparency:** report all measures and conditions, share data and code, label exploratory analyses."
       ]},
-      "Related practices: optional stopping (checking results as data arrive and stopping once p < 0.05), rounding p-values down (reporting p = 0.054 as “p < 0.05”), dropping conditions or measures that didn’t work, and citing only supportive studies.",
+      "Related practices include optional stopping (checking results as data arrive and stopping once p < 0.05), rounding p-values down (reporting p = 0.054 as “p < 0.05”), dropping conditions or measures that didn’t work, and citing only supportive studies.",
       "None of these require bad intent. Pressure to publish and the human tendency to see patterns we hoped for are enough, which is why safeguards beat good intentions."
      ],
      pro:[
       "Across a literature, selective publication produces **publication bias**: effects look larger and more consistent than they are. Meta-analysts use tools such as funnel plots to look for it, but prevention is better than detection.",
-      "Preregistration isn’t a straitjacket. Deviations are often necessary (a measure fails, recruitment falls short) and are fine when reported with reasons. A vague preregistration, though, leaves room for flexibility; good ones specify the exact model, variables and exclusion rules.",
+      "Preregistration doesn’t lock you in. Deviations are often necessary (a measure fails, recruitment falls short) and are fine when reported with reasons. A vague preregistration, though, leaves room for flexibility; good ones specify the exact model, variables and exclusion rules.",
       "In registered reports, Stage 1 review covers the question, rationale and methods; in-principle acceptance commits the journal to publish if the protocol is followed; Stage 2 decisions aren’t based on the importance or novelty of the results. This also helps null results reach print.",
       "Qualitative research has its own transparency practices (audit trails, [[reflexivity]], clear accounts of analysis) rather than hypothesis preregistration, although some qualitative researchers preregister study plans too.",
       "Statistical habits help as well: correcting for multiple comparisons, reporting [[effect-size|effect sizes]] and [[confidence-interval|confidence intervals]] rather than only p-values, and replicating important findings. The American Statistical Association’s 2016 statement on p-values warns that scientific conclusions shouldn’t rest only on whether a p-value passes a threshold."
@@ -1100,14 +1101,14 @@ ICA.addUnit({
       "The ICMJE’s four criteria, all required: (1) substantial contributions to conception or design, or to acquisition, analysis or interpretation of data; (2) drafting or critically revising for important intellectual content; (3) final approval of the published version; (4) agreement to be accountable for all aspects of the work.",
       "CRediT’s 14 roles: Conceptualization; Data curation; Formal analysis; Funding acquisition; Investigation; Methodology; Project administration; Resources; Software; Supervision; Validation; Visualization; Writing – original draft; Writing – review & editing. It became an ANSI/NISO standard (Z39.104-2022). CRediT describes contributions; it doesn’t decide who qualifies as an author.",
       "Problems to avoid: **gift or guest authorship** (adding non-contributors, often senior people), **ghost authorship** (omitting people who did substantial work, such as paid writers), and **coercive authorship** (demanding a place because of power).",
-      "Writing a CRediT statement: list each contributor with their roles, optionally with a degree (lead, equal or supporting). Some journals collect roles in the submission system and print them automatically. Acknowledgments name people who helped but aren’t authors, with their permission, and say how they helped, for example “We thank Kofi Mensah for translating the questionnaire.”"
+      "To write a CRediT statement, list each contributor with their roles, optionally with a degree (lead, equal or supporting). Some journals collect roles in the submission system and print them automatically. Acknowledgments name people who helped but aren’t authors, with their permission, and say how they helped, for example “We thank Kofi Mensah for translating the questionnaire.”"
      ],
      pro:[
-      "Order conventions differ by field and country: first author as main contributor and last as senior author in many lab sciences; alphabetical order common in economics and mathematics; equal-contribution notes where needed. Write the agreement down and revisit it if roles change.",
+      "Order conventions differ by field and country. In many lab sciences the first author is the main contributor and the last is the senior author. Alphabetical order is common in economics and mathematics. Equal-contribution notes are added where needed. Write the agreement down and revisit it if roles change.",
       "Conflicts of interest can be financial (grants, salaries, shares, patents, consulting, speaker fees) or non-financial (personal relationships, academic rivalry, strongly held beliefs). Disclosure lets readers judge; it doesn’t make the conflict disappear, so some situations also need management (for example, an independent analyst). The ICMJE offers a standard disclosure form used by many journals.",
       "Reviewers and editors have conflicts too and should decline or declare them. Funders’ roles should be described: did they influence design, analysis or the decision to publish?",
       "AI tools can’t meet authorship criteria because they can’t be accountable (see {{ai-research-policies}}).",
-      "Disputes: many institutions have procedures for authorship disagreements, and COPE publishes flowcharts editors use. Changing the author list after submission usually needs every author’s agreement and the editor’s approval.",
+      "For disputes, many institutions have procedures for authorship disagreements, and COPE publishes flowcharts editors use. Changing the author list after submission usually needs every author’s agreement and the editor’s approval.",
       "Some fields with very large teams (for example particle physics or genomics consortia) list hundreds of authors or a group name; CRediT and contribution statements help readers see who did what in such teams."
      ]
     },
@@ -1149,18 +1150,18 @@ ICA.addUnit({
     sources:[{t:"COPE: Authorship and AI tools (position statement)", url:"https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools"},{t:"ICMJE: AI use by reviewers", url:"https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-reviewers.html"},{t:"NIH notice NOT-OD-23-149: generative AI prohibited in NIH peer review", url:"https://grants.nih.gov/grants/guide/notice-files/NOT-OD-23-149.html"}], checked:"2026-11"}
   ],
   terms:[
-   {id:"ethics-review-board", term:"Research ethics committee or board", def:"An independent group that reviews research with people before it starts. Called an IRB in the US, a REC in the UK, an HREC in Australia, a REB in Canada and an ethics committee in many countries.", codex:"ethics-review"},
+   {id:"ethics-review-board", term:"Research ethics committee or board", def:"An independent group that reviews research with people before it starts. It is called an IRB in the US, a REC in the UK, an HREC in Australia, a REB in Canada and an ethics committee in many countries.", codex:"ethics-review"},
    {id:"vulnerable-participants", term:"Vulnerable participants", def:"People who may be less able to protect their own interests in research, or who face extra risk from it, such as children or people in a dependent relationship with the researcher. Vulnerability is often about the situation, not the person.", codex:"consent-process"},
    {id:"anonymisation-term", term:"Anonymization", def:"Changing data so that no one can be identified by any means reasonably likely to be used. Anonymized data fall outside laws like the GDPR.", codex:"anonymisation"},
    {id:"pseudonymisation", term:"Pseudonymization", def:"Replacing identifiers with codes while keeping a separate, protected key that can re-link them. Under the GDPR, pseudonymized data are still personal data for whoever holds the key.", codex:"anonymisation"},
    {id:"special-category-data", term:"Special category data", def:"Under the GDPR, especially sensitive personal data: racial or ethnic origin, political opinions, religious or philosophical beliefs, trade union membership, genetic and identifying biometric data, health, and sex life or sexual orientation.", codex:"research-data-protection"},
    {id:"data-management-plan-term", term:"Data management plan (DMP)", def:"A document written at the start of a project describing what data will be collected and how they will be documented, stored, protected, shared and preserved. Many funders require one.", codex:"data-management-plan"},
    {id:"fair-principles", term:"FAIR principles", def:"Guidelines (Wilkinson et al., 2016) for making research data Findable, Accessible, Interoperable and Reusable, by people and machines. FAIR doesn’t require data to be open.", codex:"data-management-plan"},
-   {id:"fabrication", term:"Fabrication", def:"Making up data or results and recording or reporting them as if they were real. One of the three core forms of research misconduct.", codex:"research-integrity"},
+   {id:"fabrication", term:"Fabrication", def:"Making up data or results and recording or reporting them as if they were real. It is one of the three core forms of research misconduct.", codex:"research-integrity"},
    {id:"falsification", term:"Falsification", def:"Manipulating research materials, equipment, processes, data or images, or changing or omitting results, so the research record is misleading.", codex:"research-integrity"},
    {id:"research-misconduct", term:"Research misconduct", def:"Fabrication, falsification or plagiarism (FFP) in proposing, doing, reviewing or reporting research. It does not include honest error or differences of opinion.", codex:"research-integrity"},
    {id:"p-hacking", term:"P-hacking", def:"Trying different analyses or data choices until a result becomes statistically significant, then reporting it as if it had been planned.", codex:"questionable-research-practices"},
-   {id:"harking", term:"HARKing", def:"“Hypothesising After the Results are Known”: presenting a hypothesis formed after seeing the results as if it had been predicted in advance. Named by Norbert Kerr in 1998.", codex:"questionable-research-practices"},
+   {id:"harking", term:"HARKing", def:"“Hypothesizing After the Results are Known”: presenting a hypothesis formed after seeing the results as if it had been predicted in advance. Named by Norbert Kerr in 1998.", codex:"questionable-research-practices"},
    {id:"preregistration", term:"Preregistration", def:"Publicly recording a study’s hypotheses, design and analysis plan, with a time stamp, before collecting or analyzing the data.", codex:"questionable-research-practices"},
    {id:"registered-report", term:"Registered report", def:"A publishing format in which a journal reviews and provisionally accepts a study’s plan before the data are collected, then publishes it whatever the results if the plan is followed.", codex:"questionable-research-practices"},
    {id:"authorship", term:"Authorship", def:"Being named as an author of a work, which brings both credit and responsibility. Criteria such as the ICMJE’s require real contribution, writing or revising, final approval and accountability.", codex:"authorship-credit"},
@@ -1198,7 +1199,7 @@ ICA.addUnit({
      {t:"1979", why:"1979 is the year of the Belmont Report, a different document."},
      {t:"It has never been revised.", why:"It has been revised many times."}
    ]},
-   {id:"t4u9-q05", lesson:"t4u9-l1", level:3, q:"A health charity plans to test a new app only with people living in one low-income housing estate, because they are easy to reach and unlikely to complain. Which Belmont principle is most clearly at risk?", options:[
+   {id:"t4u9-q05", lesson:"t4u9-l1", level:3, q:"A health charity plans to test a new app only with people living in one low-income housing development, because they are easy to reach and unlikely to complain. Which Belmont principle is most clearly at risk?", options:[
      {t:"Justice", ok:true, why:"Belmont warns about this injustice: choosing participants because they are convenient or less able to object, so that one group carries the burden."},
      {t:"Respect for persons", why:"Consent could still be properly obtained. The core problem is who was selected and why."},
      {t:"Beneficence", why:"The app’s risks aren’t described. The described problem is the unfair choice of participants."},
@@ -1257,7 +1258,7 @@ ICA.addUnit({
      {t:"A parent’s permission plus the child’s own assent, with the right to stop.", ok:true, why:"Children usually need both: a parent’s permission and their own agreement. Ask for the child’s assent in words they understand."},
      {t:"Only the children’s agreement, since it is their own experience being studied.", why:"Most rules also require a parent’s or guardian’s permission for minors."},
      {t:"Only the parents’ permission; children can’t decide.", why:"Children’s own assent is required too, respecting their developing autonomy."},
-     {t:"The school head’s permission covers everyone.", why:"A school’s permission to access students doesn’t replace parents’ permission and children’s assent."}
+     {t:"The school principal’s permission covers everyone.", why:"A school’s permission to access students doesn’t replace parents’ permission and children’s assent."}
    ]},
    {id:"t4u9-q15", lesson:"t4u9-l2", level:2, q:"Which statement about vulnerability in research is most accurate?", options:[
      {t:"It often depends on the situation as well as on who the person is.", ok:true, why:"For example, a dependent relationship or a crisis. Guidelines such as India’s ICMR list vulnerability from the situation next to legal status and health conditions."},
@@ -1286,9 +1287,9 @@ ICA.addUnit({
    ]},
    {id:"t4u9-q19", lesson:"t4u9-l3", level:1, q:"Which of these is special category data under the GDPR?", options:[
      {t:"A participant’s religious beliefs", ok:true, why:"Religious or philosophical beliefs are listed in Article 9."},
-     {t:"A participant’s postal code", why:"Personal data, but not a special category."},
-     {t:"A participant’s favorite food", why:"Personal data at most, not a special category."},
-     {t:"A participant’s job title", why:"Personal data, but not in the Article 9 list."}
+     {t:"A participant’s postal code", why:"It is personal data, but not a special category."},
+     {t:"A participant’s favorite food", why:"At most this is personal data, not a special category."},
+     {t:"A participant’s job title", why:"It is personal data, but not in the Article 9 list."}
    ]},
    {id:"t4u9-q20", lesson:"t4u9-l3", level:3, q:"Kenji’s anonymized spreadsheet lists: age 58, retired lighthouse keeper, island of 300 people, has a rare blood disorder. What is the main problem?", options:[
      {t:"Together, the indirect identifiers point to one person.", ok:true, why:"Job, place and rare condition together can identify someone even without a name. So it isn’t really anonymous."},
@@ -1298,9 +1299,9 @@ ICA.addUnit({
    ]},
    {id:"t4u9-q21", lesson:"t4u9-l3", level:1, q:"What do the letters of FAIR stand for?", options:[
      {t:"Findable, Accessible, Interoperable, Reusable", ok:true, why:"From Wilkinson and colleagues’ 2016 principles."},
-     {t:"Free, Anonymous, Instant, Reliable", why:"Not the FAIR principles; FAIR data needn’t be free, anonymous or instant."},
-     {t:"Fair, Accurate, Independent, Reviewed", why:"Not what the acronym stands for."},
-     {t:"Filed, Archived, Indexed, Released", why:"Not what the acronym stands for."}
+     {t:"Free, Anonymous, Instant, Reliable", why:"These aren’t the FAIR principles; FAIR data needn’t be free, anonymous or instant."},
+     {t:"Fair, Accurate, Independent, Reviewed", why:"That isn’t what the acronym stands for."},
+     {t:"Filed, Archived, Indexed, Released", why:"That isn’t what the acronym stands for."}
    ]},
    {id:"t4u9-q22", lesson:"t4u9-l3", level:2, q:"Which statement about FAIR data is correct?", options:[
      {t:"Sensitive data can be FAIR, with public metadata and controlled access.", ok:true, why:"For example, access might be only under an agreement. FAIR isn’t the same as open: “as open as possible, as closed as necessary”."},
@@ -1322,10 +1323,10 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t4u9-q25", lesson:"t4u9-l4", level:1, q:"What does FFP stand for in research integrity?", options:[
-     {t:"Fabrication, falsification, plagiarism", ok:true, why:"The three core forms of research misconduct."},
-     {t:"Funding, findings, publication", why:"Not what FFP means."},
-     {t:"False positives, false negatives, p-values", why:"Statistical terms, not the misconduct categories."},
-     {t:"Findable, fair, published", why:"Not what FFP means."}
+     {t:"Fabrication, falsification, plagiarism", ok:true, why:"These are the three core forms of research misconduct."},
+     {t:"Funding, findings, publication", why:"That isn’t what FFP means."},
+     {t:"False positives, false negatives, p-values", why:"These are statistical terms, not the misconduct categories."},
+     {t:"Findable, fair, published", why:"That isn’t what FFP means."}
    ]},
    {id:"t4u9-q26", lesson:"t4u9-l4", level:2, q:"Which situation is NOT research misconduct under the US ORI definition?", options:[
      {t:"A researcher finds a coding error after publication and publishes a correction.", ok:true, why:"Misconduct excludes honest error; correcting it is responsible practice."},
@@ -1358,7 +1359,7 @@ ICA.addUnit({
      {t:"Acceptable if she is listed last.", why:"Position in the list doesn’t change whether someone qualifies."}
    ]},
    {id:"t4u9-q31", lesson:"t4u9-l4", level:1, q:"How many contributor roles does CRediT define?", options:[
-     {t:"14", ok:true, why:"From Conceptualization to Writing – review & editing."},
+     {t:"14", ok:true, why:"The roles run from Conceptualization to Writing – review & editing."},
      {t:"4", why:"Four is the number of ICMJE authorship criteria, not CRediT roles."},
      {t:"3", why:"Three is the number of Belmont principles."},
      {t:"10", why:"Ten is the number of points in the Nuremberg Code."}
@@ -1408,7 +1409,7 @@ ICA.addUnit({
    ]},
    {id:"t4u9-q39", lesson:"t4u9-l5", level:2, q:"Which is the best AI-use statement?", options:[
      {t:"“We used [tool name] in March 2026 to edit grammar; we checked all edits and take responsibility.”", ok:true, why:"It names the tool, the date and the purpose, says how output was checked and who is responsible."},
-     {t:"“AI was used.”", why:"Too vague to tell readers anything."},
+     {t:"“AI was used.”", why:"It is too vague to tell readers anything."},
      {t:"“The AI is responsible for any errors.”", why:"Authors remain responsible."},
      {t:"“No disclosure is needed because we didn’t copy and paste any text from [tool name] into the paper.”", why:"Disclosure depends on how the tool was used, not on copying."}
    ]},
