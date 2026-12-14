@@ -14,7 +14,7 @@ ICA.addUnit({
    {id:"a1u7-cp02", lesson:"a1u7-l1", level:3, q:"Which situation should NOT be handled in a private one-to-one talk?", options:[
      {t:"A teammate often forgets to update the shared calendar", why:"This is a safe, everyday issue to raise directly."},
      {t:"A friend is always a little late", why:"It is safe to raise directly."},
-     {t:"A supervisor hints you’ll lose shifts if you report an injury", ok:true, why:"A threat of punishment from someone with power: get support first."},
+     {t:"A supervisor hints you’ll lose shifts if you report an injury", ok:true, why:"This is a threat of punishment from someone with power, so get support first."},
      {t:"A roommate plays music loudly on Sundays", why:"It is safe to raise directly."}]},
    {id:"a1u7-cp03", lesson:"a1u7-l2", level:2, q:"A child runs toward a busy road while two parents are discussing who should watch him. Which style fits?", options:[
      {t:"Collaborating", why:"There is no time to explore both concerns."},
@@ -22,17 +22,17 @@ ICA.addUnit({
      {t:"Competing: act now", ok:true, why:"In an emergency, one firm decision is right."},
      {t:"Avoiding", why:"Avoiding leaves the child in danger."}]},
    {id:"a1u7-cp04", lesson:"a1u7-l3", level:2, q:"Which note on a preparation card is an interest rather than a position?", options:[
-     {t:"“I want the corner desk.”", why:"A position: what is asked for."},
+     {t:"“I want the corner desk.”", why:"This is a position, because it says what is asked for."},
      {t:"“I need daylight to avoid headaches.”", ok:true, why:"It explains why, and could be met in other ways."},
      {t:"“Move my desk by Friday.”", why:"This is a position with a deadline."},
      {t:"“The corner desk should be mine.”", why:"It is a claim, so it is still a position."}]},
    {id:"a1u7-cp05", lesson:"a1u7-l4", level:2, q:"Which is the strongest “I” statement?", options:[
      {t:"“I feel like you never listen to me, and it’s been like this for months.”", why:"This is a judgment with “never”."},
-     {t:"“When I was interrupted twice, I lost my point. Could you let me finish first?”", ok:true, why:"Behavior, effect and request; nothing the other person can honestly deny."},
+     {t:"“When I was interrupted twice, I lost my point. Could you let me finish first?”", ok:true, why:"It names the behavior, the effect and a request, and the other person can’t honestly deny any of it."},
      {t:"“I think you’re rude.”", why:"This is a character label."},
      {t:"“I just feel that you don’t respect me.”", why:"This is a thought about their mind."}]},
    {id:"a1u7-cp06", lesson:"a1u7-l5", level:2, q:"Which request leaves the other person free to say no?", options:[
-     {t:"“Would you be willing to send the agenda the day before?”", ok:true, why:"Specific, doable, and a no is allowed."},
+     {t:"“Would you be willing to send the agenda the day before?”", ok:true, why:"It is specific and doable, and it allows a no."},
      {t:"“Send the agenda earlier from now on, or I’ll tell the boss about it.”", why:"It contains a threat, and that makes it a demand."},
      {t:"“You need to be more organized.”", why:"It is vague and judging."},
      {t:"“Stop sending agendas late.”", why:"It is negative, and it sounds like an order."}]},
@@ -40,7 +40,7 @@ ICA.addUnit({
      {t:"“No.”", why:"It is clear, but without the two “yes” parts it can sound cold."},
      {t:"“My projects come first, so I can’t join. I could review the plan next month.”", ok:true, why:"It has a Yes! to an interest, a clear No, and a Yes? proposal."},
      {t:"“Maybe, I’ll see how busy the next few weeks get and let you know.”", why:"It is unclear: it sounds like a maybe."},
-     {t:"“Why do you always ask me? Go and ask someone else on the team for a change.”", why:"Aggressive: it attacks the person asking."}]},
+     {t:"“Why do you always ask me? Go and ask someone else on the team for a change.”", why:"This is aggressive, because it attacks the person asking."}]},
    {id:"a1u7-cp08", lesson:"a1u7-l7", level:2, q:"Which apology starts with acknowledgment of responsibility?", options:[
      {t:"“I’m sorry if anyone was upset.”", why:"This is a non-apology."},
      {t:"“I sent the wrong price list to the client; that was my mistake.”", ok:true, why:"It names what the speaker did and owns it."},
@@ -1880,16 +1880,16 @@ ICA.addUnit({
      {t:"“You’re unreliable.”", why:"This is a character label."},
      {t:"“You didn’t send the file you promised on Friday.”", ok:true, why:"It is specific, recent and checkable."},
      {t:"“You never think of others when you make plans for the team.”", why:"It uses “never” and makes a claim about how someone thinks."},
-     {t:"“You have a bad attitude.”", why:"A judgment that a camera can’t see."}]},
+     {t:"“You have a bad attitude.”", why:"This is a judgment, and a camera can’t see it."}]},
    {id:"a1u7-q20", lesson:"a1u7-l4", level:2, q:"Mona says: “I feel that you’re being unfair.” Why is this not a real “I” statement?", options:[
      {t:"It doesn’t start with “I”, so it can’t be an “I” statement", why:"It does start with “I”."},
-     {t:"It judges their fairness, which they can deny", ok:true, why:"Rose’s test: if they can say “No, you’re not”, it isn’t a real “I” statement."},
+     {t:"It judges their fairness, which they can deny", ok:true, why:"By Rose’s test, if they can say “No, you’re not”, it isn’t a real “I” statement."},
      {t:"It is too short", why:"Length isn’t the issue."},
      {t:"It contains a feeling, and feelings don’t belong at work", why:"It actually contains a judgment, not a feeling."}]},
    {id:"a1u7-q21", lesson:"a1u7-l4", level:2, q:"Which version is a gentle start-up, in Gottman’s sense?", options:[
      {t:"“You always leave me to do everything in this house, and you never say thanks.”", why:"“Always” and blame make it criticism."},
      {t:"“Why are you so lazy about the house?”", why:"This is an attack on character."},
-     {t:"“I’m tired after cleaning alone. Could we split the bathroom and kitchen?”", ok:true, why:"A concern and a need, with an “I” statement and no blame."},
+     {t:"“I’m tired after cleaning alone. Could we split the bathroom and kitchen?”", ok:true, why:"It states a concern and a need with an “I” statement, and it doesn’t blame."},
      {t:"“Forget it, I’ll do it myself as usual.”", why:"It is sarcastic and passive."}]},
    {id:"a1u7-q22", lesson:"a1u7-l4", level:3, q:"Kaveh’s teammate missed a deadline. Kaveh thinks “He’s careless,” but when he himself missed one last month, he thought, “The client changed the brief.” What would help Kaveh most before he talks to his teammate?", options:[
      {t:"Remember he only sees the behavior, and ask about the situation", ok:true, why:"This counters the fundamental attribution error."},
@@ -1921,15 +1921,15 @@ ICA.addUnit({
    {id:"a1u7-q27", lesson:"a1u7-l5", level:2, q:"Sung-min says: “I feel betrayed.” Which real feeling might be behind it?", options:[
      {t:"“That you lied to me.”", why:"This is a thought about the other person."},
      {t:"Hurt", ok:true, why:"“Betrayed” describes what he thinks was done to him; “hurt” is the feeling."},
-     {t:"Used", why:"Also a word about what was done to him."},
+     {t:"Used", why:"This is also a word about what was done to him, not a feeling."},
      {t:"“Like you don’t value me.”", why:"This is a thought about the other person."}]},
    {id:"a1u7-q28", lesson:"a1u7-l5", level:2, q:"Which is a need, not a strategy?", options:[
      {t:"“You must text me when you arrive.”", why:"This is a strategy, one way to meet a need."},
      {t:"“We should eat together every night.”", why:"This is a strategy, one way to meet a need."},
-     {t:"Reassurance that you are safe", ok:true, why:"A need that many strategies could meet."},
-     {t:"“Call me at lunch.”", why:"This is a strategy: a specific action, not the need."}]},
+     {t:"Reassurance that you are safe", ok:true, why:"This is a need, and many different strategies could meet it."},
+     {t:"“Call me at lunch.”", why:"This is a strategy, a specific action, and not the need itself."}]},
    {id:"a1u7-q29", lesson:"a1u7-l5", level:3, q:"Ilse asks her roommate to turn the music down at 11. He says no, he has friends over. Ilse wants her request to stay a request, not a demand. What should she do next?", options:[
-     {t:"Ask what makes it hard, and look for another option", ok:true, why:"Rosenberg: when the answer is no, find out what stops them."},
+     {t:"Ask what makes it hard, and look for another option", ok:true, why:"Rosenberg says that when the answer is no, you should find out what stops the other person."},
      {t:"Tell him she will report him to the landlord unless he agrees", why:"A threat after a no turns the request into a demand."},
      {t:"Give up and say nothing more", why:"A no is a starting point for finding other options, not the end."},
      {t:"Repeat the request louder", why:"That is pressure."}]},
@@ -1948,13 +1948,13 @@ ICA.addUnit({
    {id:"a1u7-q32", lesson:"a1u7-l6", level:2, q:"Which reply is passive-aggressive?", options:[
      {t:"“No, I can’t this weekend.”", why:"It is clear and direct."},
      {t:"“Okay…” then doing the task slowly and badly", ok:true, why:"It is a yes in words and a no in actions."},
-     {t:"“How dare you ask me that?”", why:"Aggressive: it attacks the person asking."},
-     {t:"“I guess I could, if I really have to, I suppose.”", why:"This is passive: a reluctant yes."}]},
+     {t:"“How dare you ask me that?”", why:"This is aggressive, because it attacks the person asking."},
+     {t:"“I guess I could, if I really have to, I suppose.”", why:"This is passive, because it is a reluctant yes."}]},
    {id:"a1u7-q33", lesson:"a1u7-l6", level:2, q:"Davi’s friend keeps asking him to invest in her business. Davi has said no twice. She asks again: “Just think about it!” Which reply fits the lesson?", options:[
      {t:"“I’ve thought about it. I know it matters to you. My answer is still no.”", ok:true, why:"Acknowledge, then repeat calmly, without new excuses."},
      {t:"“Fine, I’ll think about it.” (He won’t.)", why:"This gives false hope."},
      {t:"“Your business idea is bad anyway.”", why:"This attacks her."},
-     {t:"“My bank won’t let me, my wife says no, and my car needs repairs…”", why:"Over-explaining, with reasons she can argue with."}]},
+     {t:"“My bank won’t let me, my wife says no, and my car needs repairs…”", why:"He over-explains, and he gives reasons she can argue with."}]},
    {id:"a1u7-q34", lesson:"a1u7-l6", level:2, q:"Which is a personal limit rather than an attempt to control someone else?", options:[
      {t:"“You can’t text me after ten.”", why:"It tries to control their behavior."},
      {t:"“You have to stop asking me for money every time we meet.”", why:"It is a demand on them."},
@@ -1998,7 +1998,7 @@ ICA.addUnit({
      {t:"They needed different parts", why:"The six parts were valued in the same way."},
      {t:"They were not studied", why:"Half the participants read about each type of mistake."}]},
    {id:"a1u7-q42", lesson:"a1u7-l7", level:1, q:"A friend waited for you while you finished a call that was not your fault. Which reply avoids an unnecessary apology?", options:[
-     {t:"“Sorry, sorry, I’m so sorry!”", why:"Repeated sorry for something that isn’t your fault."},
+     {t:"“Sorry, sorry, I’m so sorry!”", why:"This repeats sorry for something that isn’t your fault."},
      {t:"“Thanks for waiting!”", ok:true, why:"“Thank you” recognizes their time."},
      {t:"“You could have left.”", why:"This sounds cold."},
      {t:"Say nothing about it", why:"A thank-you is kinder."}]},
@@ -2006,7 +2006,7 @@ ICA.addUnit({
    /* ---- Lesson 8 ---- */
    {id:"a1u7-q43", lesson:"a1u7-l8", level:1, q:"What does SBI stand for?", options:[
      {t:"Speak, Breathe, Insist", why:"That is not the model."},
-     {t:"Situation, Behavior, Impact", ok:true, why:"When and where, what they did, what it changed."},
+     {t:"Situation, Behavior, Impact", ok:true, why:"It covers when and where it happened, what the person did and what it changed."},
      {t:"Summary, Benefit, Idea", why:"That is not the model."},
      {t:"Strength, Balance, Improvement", why:"That is not the model."}]},
    {id:"a1u7-q44", lesson:"a1u7-l8", level:2, q:"Pablo’s manager says, “Good job this week.” Pablo wants to know if he is on track for a promotion. What kind of feedback is Pablo looking for?", options:[
@@ -2042,7 +2042,7 @@ ICA.addUnit({
      {t:"Identity", why:"Identity is about how you see yourself."},
      {t:"Impact on the team", why:"This is not one of the three triggers."}]},
    {id:"a1u7-q50", lesson:"a1u7-l9", level:2, q:"A mentor tells Zainab her presentation was “unfocused”. What is the most useful first question?", options:[
-     {t:"“Unfocused? Says who?”", why:"Defensive, and it doesn’t clarify."},
+     {t:"“Unfocused? Says who?”", why:"This is defensive, and it doesn’t clarify anything."},
      {t:"“Where did you lose the thread, and what would focused look like?”", ok:true, why:"It asks for an example and for what good would look like."},
      {t:"“Okay, I’ll redo all of it.”", why:"This accepts the feedback without understanding it."},
      {t:"“You weren’t really paying attention to the second half, were you?”", why:"It switches the topic to the mentor."}]},
@@ -2121,8 +2121,8 @@ ICA.addUnit({
      {t:"Nothing; the real conversation will be different anyway", why:"Practice still helps, especially the opening."},
      {t:"Writing a full script", why:"A script brings new problems of its own."}]},
    {id:"a1u7-q65", lesson:"a1u7-l11", level:2, q:"During the conversation, the other person says, “Well, it’s not my fault, the system is slow.” Which plan line from the map fits?", options:[
-     {t:"“If pushback: ‘The system is slow, and the report still has to go out. What could we try?’”", ok:true, why:"An “and” sentence that keeps both points and moves to options."},
-     {t:"“If pushback: repeat the facts louder.”", why:"Louder adds heat."},
+     {t:"“If pushback: ‘The system is slow, and the report still has to go out. What could we try?’”", ok:true, why:"It uses an “and” sentence that keeps both points and moves to options."},
+     {t:"“If pushback: repeat the facts louder.”", why:"Saying the facts louder only adds heat."},
      {t:"“If pushback: end the talk.”", why:"Pushback is expected; plan for it."},
      {t:"“If pushback: agree that it’s nobody’s problem, since the system is to blame.”", why:"That drops your concern."}]},
    {id:"a1u7-q66", lesson:"a1u7-l11", level:1, q:"Why do most hard conversations need a short second conversation?", options:[

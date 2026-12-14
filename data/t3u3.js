@@ -944,7 +944,7 @@ ICA.addUnit({
       {lead:"Every change you make in OpenRefine is listed in the **Undo / Redo** tab, on the left of the screen, starting from step 0, “Create project”."},
       "Your turns 1 and 2 **need a computer**; Your turn 2 has a **Phone only?** version.",
       "Click any earlier step and the project goes back to how it was at that point. The later steps turn gray. Click a gray step and it comes back. Nothing is lost while you only look around.",
-      {warn:"If you go back several steps and then make a **new** change, the gray steps are erased for good. OpenRefine asks you to confirm before it overwrites them."},
+      {warn:"If you go back several steps and then make a **new** change, the gray steps are erased for good. Don’t count on a warning first: to keep them, extract them as JSON before you make the change."},
       {h:"Your turn 1 · needs a computer"},
       "Open your **Sign-ups practice** project and click the **Undo / Redo** tab. Expected: a numbered list that starts with **0. Create project** and includes your Trim, To titlecase and To number steps from Lesson 6. Click step **0**. Expected: the town column shows the original values again, with `port ellis` and `PORT ELLIS`. Now click the **last** step to bring everything back. Don’t make any change while you are on an earlier step.",
       "**Phone only?** Skip this task and read on. Your turns 3 and 4 work on any device."
@@ -992,7 +992,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t3u3-l5-x4", after:0, type:"mcq", q:"In OpenRefine, Dmitri clicks back to step 3 of 8 in Undo / Redo, then trims a column. What happens to steps 4–8?", options:[
-      {t:"They are erased and can’t be redone, after OpenRefine asks him to confirm", ok:true, why:"Right. A new operation after going back replaces everything that came after that point. To keep them, he could first extract them as JSON."},
+      {t:"They are erased and can’t be redone", ok:true, why:"Right. A new operation after going back replaces everything that came after that point. To keep them, he could first extract them as JSON."},
       {t:"They move after the new step automatically", why:"OpenRefine doesn’t reorder history; the grayed-out steps are discarded."},
       {t:"They stay gray and can be redone later", why:"They stay redoable only as long as he doesn’t make a new change."},
       {t:"Nothing: history is only a log and doesn’t affect the data", why:"The history is the project’s state; clicking a step really undoes the later changes."}]},

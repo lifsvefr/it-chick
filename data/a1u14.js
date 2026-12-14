@@ -1329,7 +1329,7 @@ ICA.addUnit({
    {id:"a1u14-cp06", lesson:"a1u14-l4", level:3, q:"Inés wants to answer the worry “Who pays?” in her talk about a Friday gym night. Which answer follows the lesson’s four moves?", options:[
      {t:"“Money isn’t important when children’s safety is at stake, so let’s not talk about it.”", why:"It avoids the question."},
      {t:"“Some of you are asking who pays. Fair question. It’s lights and one staff member, and parents will volunteer. So the cost is small.”", ok:true, why:"It names the worry, agrees with what is true, answers it and returns to the claim."},
-     {t:"“The people asking about money just don’t like teenagers.”", why:"An attack on people, not an answer."},
+     {t:"“The people asking about money just don’t like teenagers.”", why:"This is an attack on people, not an answer."},
      {t:"She should leave the cost out of the talk completely, so that nobody in the room starts to think about it", why:"Listeners who already worry about it will keep the worry."}]},
    {id:"a1u14-cp07", lesson:"a1u14-l5", level:2, q:"Which opening fits the question “Tell me about a mistake you made at work”?", options:[
      {t:"“I don’t really make mistakes.”", why:"That is not believable, and it avoids the question."},
@@ -1338,7 +1338,7 @@ ICA.addUnit({
      {t:"“Can we skip this one?”", why:"Most interviewers expect an answer."}]},
    {id:"a1u14-cp08", lesson:"a1u14-l6", level:2, q:"Which invitation to a quiet member works best?", options:[
      {t:"“Anyone else?”", why:"Quiet people often stay quiet."},
-     {t:"“Ngozi, you handled last year’s bookings. What do you think about the dates?”", ok:true, why:"Her name, a reason, and a clear question."},
+     {t:"“Ngozi, you handled last year’s bookings. What do you think about the dates?”", ok:true, why:"It uses her name, a reason and a clear question."},
      {t:"“Ngozi, you haven’t said a word all meeting.”", why:"It points at her silence."},
      {t:"Wait for her to speak up on her own, because pushing quiet people can make them uncomfortable", why:"She may never speak."}]},
    {id:"a1u14-cp09", lesson:"a1u14-l7", level:2, q:"According to Hattie and Timperley, useful feedback answers three questions. Which set is it?", options:[
@@ -1357,7 +1357,7 @@ ICA.addUnit({
      {t:"It explained none of the differences", why:"It explained a part."},
      {t:"It proved that the 10,000-hour rule is correct in every area of life it studied", why:"It questioned the simple rule."}]},
    {id:"a1u14-cp12", lesson:"a1u14-l9", level:3, q:"Omar wants to keep improving his speaking after the course. He has 45 minutes a week. Which plan fits the lesson best?", options:[
-     {t:"One 45-minute session every Sunday evening, rereading all of the course notes from the very beginning", why:"Not spaced, and reading isn’t speaking."},
+     {t:"One 45-minute session every Sunday evening, rereading all of the course notes from the very beginning", why:"It is not spaced, and reading isn’t speaking."},
      {t:"Three 15-minute sessions with one goal each, a line in a practice log, and one real-life use", ok:true, why:"The practice is short, spaced, focused and used in real life."},
      {t:"Watch famous speakers for 45 minutes", why:"Watching isn’t practicing his own speaking."},
      {t:"Wait until he has more time", why:"Small, regular practice is enough to keep growing."}]}
@@ -1467,7 +1467,7 @@ ICA.addUnit({
    {id:"a1u14-q02", lesson:"a1u14-l1", level:2, q:"A listener says: “After one listen, I couldn’t tell you the main idea, and most points were opinions with nothing behind them.” Which level fits content and purpose?", options:[
      {t:"3, Strong", why:"Strong means the main idea is clear early and every point has support."},
      {t:"2, Developing", why:"At level 2, a listener can find the main idea, even if late."},
-     {t:"1, Not yet", ok:true, why:"No main idea a listener can say, and claims with no support."},
+     {t:"1, Not yet", ok:true, why:"There is no main idea a listener can say, and the claims have no support."},
      {t:"It can’t be scored without a video", why:"Content can be scored from audio."}]},
    {id:"a1u14-q03", lesson:"a1u14-l1", level:1, q:"In a rubric, what is a descriptor?", options:[
      {t:"The name of one part, such as “organization”", why:"That is a criterion."},
@@ -1476,7 +1476,7 @@ ICA.addUnit({
      {t:"A person who listens to your talk and then describes it to other people afterward", why:"That is not the meaning here."}]},
    {id:"a1u14-q04", lesson:"a1u14-l1", level:2, q:"Which note about voice and clarity gives the best evidence?", options:[
      {t:"“Sounded a bit nervous overall.”", why:"It is a feeling, not evidence."},
-     {t:"“From 1:20 to 1:50 the pace rose to about 170 words per minute, and two numbers were lost.”", ok:true, why:"What was heard, when, and with a measure."},
+     {t:"“From 1:20 to 1:50 the pace rose to about 170 words per minute, and two numbers were lost.”", ok:true, why:"It says what was heard and when, and it gives a measure."},
      {t:"“Good voice.”", why:"It is too vague to check."},
      {t:"“I think the voice part was probably fine, but I’m not sure, because I didn’t really listen for it.”", why:"It gives no evidence at all."}]},
    {id:"a1u14-q05", lesson:"a1u14-l1", level:3, q:"Zhou speaks with a strong accent. On playback, every word is clear and his pace is steady, with pauses before key points. What level fits voice and clarity?", options:[
@@ -1528,22 +1528,22 @@ ICA.addUnit({
    {id:"a1u14-q14", lesson:"a1u14-l2", level:3, q:"Mi-rae wants to use her real upcoming meeting for lesson 6. What should she do with the details?", options:[
      {t:"Type everyone’s real names into the lesson’s notes box", why:"Never enter personal data into a website."},
      {t:"Change names and private details, and keep notes in her own notebook or notes app", ok:true, why:"It gives real practice and keeps her details private."},
-     {t:"Share the recording with everyone who was in the real meeting first, so they can check it", why:"Not needed, and may not be welcome."},
+     {t:"Share the recording with everyone who was in the real meeting first, so they can check it", why:"That is not needed, and it may not be welcome."},
      {t:"She can’t use a real meeting", why:"The lesson says she can."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u14-q15", lesson:"a1u14-l3", level:1, q:"What is a time budget?", options:[
      {t:"The money you spend preparing a talk", why:"That is not the meaning here."},
-     {t:"A plan that gives each part of a talk a number of seconds", ok:true, why:"So the whole talk fits the time."},
+     {t:"A plan that gives each part of a talk a number of seconds", ok:true, why:"It helps the whole talk fit the time."},
      {t:"The time listeners spend asking questions", why:"That is only one part."},
      {t:"A rule that says every talk, whatever its topic, must last exactly five minutes", why:"The budget fits whatever time you have."}]},
    {id:"a1u14-q16", lesson:"a1u14-l3", level:2, q:"In the lesson’s time budget for a 4 to 5 minute informative talk, about how long is the opening?", options:[
      {t:"About 10 seconds", why:"It is too short for attention, purpose and a preview."},
-     {t:"About 40 seconds", ok:true, why:"Enough for an attention line, why it matters, and a preview."},
+     {t:"About 40 seconds", ok:true, why:"That is enough for an attention line, why it matters and a preview."},
      {t:"About two minutes", why:"That would leave little time for the points."},
      {t:"Half of the whole talk, so that the listeners have plenty of time to settle in", why:"The points need most of the time."}]},
    {id:"a1u14-q17", lesson:"a1u14-l3", level:2, q:"Which parts of the planning card should you write in full?", options:[
      {t:"Every sentence, so nothing is forgotten", why:"A full script makes you read instead of speak."},
-     {t:"The first and last sentences", ok:true, why:"A strong start and end; keywords for the rest."},
+     {t:"The first and last sentences", ok:true, why:"Write a strong start and end, and use keywords for the rest."},
      {t:"Only the numbers", why:"Numbers help, but the start and end matter most."},
      {t:"Nothing at all; speak without any notes", why:"A card with keywords helps most speakers."}]},
    {id:"a1u14-q18", lesson:"a1u14-l3", level:3, q:"Gabriel’s rehearsal of a 4 to 5 minute talk took 6 minutes 10 seconds. What should he cut first?", options:[
@@ -1573,8 +1573,8 @@ ICA.addUnit({
      {t:"Visualization", ok:true, why:"It helps listeners see the result."},
      {t:"Attention", why:"Attention opens the talk."}]},
    {id:"a1u14-q23", lesson:"a1u14-l4", level:2, q:"Which evidence is fairest for a talk to your own team?", options:[
-     {t:"“Experts agree this is the best way.”", why:"Which experts? It can’t be checked."},
-     {t:"“Three of the last eight new people left within a year; two said they didn’t know who to ask.”", ok:true, why:"Specific evidence from the team that listeners can check."},
+     {t:"“Experts agree this is the best way.”", why:"It names no experts, so it can’t be checked."},
+     {t:"“Three of the last eight new people left within a year; two said they didn’t know who to ask.”", ok:true, why:"This is specific evidence from the team that listeners can check."},
      {t:"“Everyone knows this is true.”", why:"Popularity isn’t evidence."},
      {t:"“Studies show huge improvements.”", why:"No study is named."}]},
    {id:"a1u14-q24", lesson:"a1u14-l4", level:2, q:"Which phrase is loaded language?", options:[
@@ -1583,13 +1583,13 @@ ICA.addUnit({
      {t:"“Here is what the trial cost last year.”", why:"It is neutral evidence."},
      {t:"“I’m asking you to sign the request.”", why:"It is a clear, fair ask."}]},
    {id:"a1u14-q25", lesson:"a1u14-l4", level:3, q:"Petra’s talk ends: “So, yeah, think about it.” What should she change?", options:[
-     {t:"Nothing: listeners know what to do", why:"They don’t: there is no action."},
+     {t:"Nothing: listeners know what to do", why:"They don’t, because there is no action."},
      {t:"End with one specific step, with where and when, and a written last line", ok:true, why:"A clear action is easier to follow."},
      {t:"Add another reason at the very end, so the listeners have one more thing to think about", why:"New content at the end confuses the close."},
      {t:"End with “You have no choice”", why:"That is pressure."}]},
    {id:"a1u14-q26", lesson:"a1u14-l4", level:1, q:"What are the four moves for answering an objection?", options:[
      {t:"Ignore it, repeat your claim, speak louder, move on", why:"These don’t answer it."},
-     {t:"Name it fairly, agree with what is true, answer it, return to your claim", ok:true, why:"The four moves from the lesson."},
+     {t:"Name it fairly, agree with what is true, answer it, return to your claim", ok:true, why:"These are the four moves from the lesson."},
      {t:"Attack the person, change the topic, joke, end", why:"These are unfair moves."},
      {t:"Apologize, agree completely, drop your claim, thank them", why:"That gives up the claim without checking the evidence."}]},
    {id:"a1u14-q27", lesson:"a1u14-l4", level:2, q:"Where should you slow down most in a persuasive talk?", options:[
@@ -1631,7 +1631,7 @@ ICA.addUnit({
    {id:"a1u14-q34", lesson:"a1u14-l5", level:2, q:"Which is the most useful question to ask the interviewer at the end?", options:[
      {t:"“Did I get the job?”", why:"They usually can’t say yet."},
      {t:"“What does success look like in this role in the first three months?”", ok:true, why:"It shows interest and helps you decide."},
-     {t:"“How many days off do I get?”", why:"Fair to ask later, but not the strongest first question."},
+     {t:"“How many days off do I get?”", why:"It is fair to ask later, but it is not the strongest first question."},
      {t:"“No, I think you’ve covered absolutely everything I could possibly want to know.”", why:"It is a missed chance."}]},
    {id:"a1u14-q35", lesson:"a1u14-l5", level:3, q:"Dina’s review: in answer 2 she said “we” in almost every sentence. Which rubric part does this affect most, and why?", options:[
      {t:"Content: the interviewer can’t hear what she did herself", ok:true, why:"Her own actions are the evidence an interviewer needs."},
@@ -1672,7 +1672,7 @@ ICA.addUnit({
    {id:"a1u14-q42", lesson:"a1u14-l6", level:3, q:"A meeting ends with: “Good, so we’re agreed. Thanks, all!” A week later, nothing has happened. What was missing from the close?", options:[
      {t:"Who does what, and by when", ok:true, why:"Without owners and dates, decisions often stay on paper."},
      {t:"A longer thank-you", why:"Thanks are fine; next steps were missing."},
-     {t:"A summary of each person’s view", why:"Useful earlier, but it doesn’t make anything happen."},
+     {t:"A summary of each person’s view", why:"It is useful earlier, but it doesn’t make anything happen."},
      {t:"Another meeting, booked for the following week to discuss it again", why:"Clear owners and dates may make another meeting unnecessary."}]},
    /* ---- Lesson 7 ---- */
    {id:"a1u14-q43", lesson:"a1u14-l7", level:1, q:"Why is it hard to judge your own talk while you give it?", options:[
@@ -1702,8 +1702,8 @@ ICA.addUnit({
      {t:"Everything at once", why:"One priority works better."}]},
    {id:"a1u14-q48", lesson:"a1u14-l7", level:2, q:"Which feedback answers “Where to next?”", options:[
      {t:"“Next time, pause after each step of the plan.”", ok:true, why:"It gives one clear change."},
-     {t:"“You were working on your pace.”", why:"That is the goal: where you are going."},
-     {t:"“At 2:10, you rushed the plan.”", why:"That is evidence: how you are going."},
+     {t:"“You were working on your pace.”", why:"That is the goal, which tells you where you are going."},
+     {t:"“At 2:10, you rushed the plan.”", why:"That is evidence, which tells you how you are going."},
      {t:"“Nice job overall.”", why:"It gives no next step."}]},
    {id:"a1u14-q49", lesson:"a1u14-l7", level:2, q:"Ana rushes her openings. Which of these is an if–then plan for her?", options:[
      {t:"“If I stand up to speak, then I breathe once and say my first line slowly.”", ok:true, why:"It has a situation and an action."},
@@ -1722,7 +1722,7 @@ ICA.addUnit({
      {t:"To make the task easier", why:"The point is comparison, not ease."},
      {t:"Because the Unit 1 take is deleted from the Lab as soon as this lesson starts", why:"Takes are kept."}]},
    {id:"a1u14-q52", lesson:"a1u14-l8", level:2, q:"Which Speaking Lab takes are kept for each task?", options:[
-     {t:"Your first take, your best take and your ten latest takes", ok:true, why:"So your starting point is always there."},
+     {t:"Your first take, your best take and your ten latest takes", ok:true, why:"This means your starting point is always there."},
      {t:"Only the latest take", why:"The first take is kept too."},
      {t:"Every take you have ever made, forever, saved online in an account", why:"Takes stay on the device, and older extras are removed."},
      {t:"None: you must download them", why:"The Lab keeps them in the browser."}]},
@@ -1745,7 +1745,7 @@ ICA.addUnit({
      {t:"His introduction now covers the whole task, with far fewer fillers", ok:true, why:"The checklist and the Lab numbers both show it."},
      {t:"He only got better because his talk was longer, and length is what the checklist rewards", why:"Length alone doesn’t explain the checklist change."},
      {t:"He has nothing left to work on", why:"There is always a next step."},
-     {t:"The numbers can’t be compared", why:"Same task, so they can."}]},
+     {t:"The numbers can’t be compared", why:"It is the same task, so they can be compared."}]},
    /* ---- Lesson 9 ---- */
    {id:"a1u14-q57", lesson:"a1u14-l9", level:1, q:"Which of these is a feature of purposeful practice?", options:[
      {t:"A specific goal and feedback", ok:true, why:"Both appear in Ericsson and Pool’s description."},
@@ -1768,7 +1768,7 @@ ICA.addUnit({
      {t:"Your full transcript", why:"It is too long for a log."},
      {t:"A score out of 100", why:"Evidence is more useful than one number."}]},
    {id:"a1u14-q61", lesson:"a1u14-l9", level:3, q:"Chiara wants to keep practicing but has little time. Which plan fits the lesson best?", options:[
-     {t:"Use her priority in real meetings and calls, and add two short Lab sessions a week", ok:true, why:"Real use plus short, spaced practice."},
+     {t:"Use her priority in real meetings and calls, and add two short Lab sessions a week", ok:true, why:"It combines real use with short, spaced practice."},
      {t:"Wait until she has a completely free weekend, and then practice for most of the day on Saturday", why:"Long, rare sessions are less useful."},
      {t:"Join three clubs at once", why:"It is too much to keep up."},
      {t:"Stop until her next big presentation", why:"Skills grow with regular use."}]},

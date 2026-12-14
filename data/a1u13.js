@@ -1594,7 +1594,7 @@ ICA.addUnit({
      {t:"“So, last Monday I started calling the venues on our list.”", why:"This is story order, so the point comes later."},
      {t:"“The venue is booked for June 3, and it’s within budget.”", ok:true, why:"The main facts come first."},
      {t:"“There’s quite a lot to tell you about the venue situation.”", why:"It delays the point."},
-     {t:"“I hope everyone had a good weekend and is ready for a busy week.”", why:"Friendly, but it carries no update."}]},
+     {t:"“I hope everyone had a good weekend and is ready for a busy week.”", why:"It is friendly, but it carries no update."}]},
    {id:"a1u13-cp04", lesson:"a1u13-l4", level:2, q:"In a STAR answer, which part should usually take most of the time?", options:[
      {t:"The situation, so the interviewer knows all the background", why:"Keep it to a sentence or two."},
      {t:"The task", why:"It is usually one sentence."},
@@ -1609,7 +1609,7 @@ ICA.addUnit({
      {t:"A clear ask", ok:true, why:"The listener doesn’t know how to help."},
      {t:"A longer description of the speaker’s education and every job they have had", why:"History doesn’t replace an ask."},
      {t:"More buzzwords", why:"Buzzwords weaken a pitch."},
-     {t:"A joke", why:"Not needed, and it doesn’t replace an ask."}]},
+     {t:"A joke", why:"A joke is not needed, and it doesn’t replace an ask."}]},
    {id:"a1u13-cp07", lesson:"a1u13-l7", level:2, q:"Ten minutes into an online talk, nobody has done anything except listen. What does the lesson suggest?", options:[
      {t:"Keep going: there is a proven ten-minute limit, so you are still safe for now", why:"That limit isn’t supported by the evidence."},
      {t:"Add a simple interaction now, such as a chat question", ok:true, why:"It keeps you in touch with listeners you can’t see."},
@@ -1859,7 +1859,7 @@ ICA.addUnit({
      {t:"“Did everyone enjoy the meeting?”", why:"It is friendly, but it gives no next step."},
      {t:"“Who will do this, and by when?”", ok:true, why:"It names an owner and a date."},
      {t:"“Should we meet again sometime?”", why:"It is vague, with no owner, task or date."},
-     {t:"“Does anyone have anything else at all that they would like to say before we finish?”", why:"Open, but it doesn’t fix next steps."}]},
+     {t:"“Does anyone have anything else at all that they would like to say before we finish?”", why:"It is open, but it doesn’t fix next steps."}]},
    {id:"a1u13-q06", lesson:"a1u13-l1", level:2, q:"Why does the lesson suggest that a nervous speaker might say the proposal first?", options:[
      {t:"It is the only polite order", why:"Other orders are polite too."},
      {t:"A proposal at the start is easy for listeners to follow", ok:true, why:"Listeners know at once what you want."},
@@ -1874,11 +1874,11 @@ ICA.addUnit({
    {id:"a1u13-q08", lesson:"a1u13-l2", level:3, q:"Halfway through a 30-minute meeting, a long side discussion about office parking starts. The agenda question is the holiday schedule. What should the chair say?", options:[
      {t:"“Parking matters, but it’s a separate question. Let’s park it and go back to the holidays.”", ok:true, why:"It respects the topic and returns to the agenda."},
      {t:"Nothing: discussions should flow freely", why:"The agenda item may not be finished."},
-     {t:"“Parking is not important, stop talking about it.”", why:"Dismissive: the person may stop contributing."},
+     {t:"“Parking is not important, stop talking about it.”", why:"It is dismissive, and the person may stop contributing."},
      {t:"“Parking is clearly what everyone cares about today, so let’s spend the rest of the meeting on it.”", why:"The planned decision is lost."}]},
    {id:"a1u13-q09", lesson:"a1u13-l2", level:1, q:"What is a time-box?", options:[
      {t:"A short break between two agenda items", why:"That is a break, not a fixed amount of time for one item."},
-     {t:"A fixed amount of time for one item", ok:true, why:"“We have ten minutes for this.”"},
+     {t:"A fixed amount of time for one item", ok:true, why:"For example, the chair says, “We have ten minutes for this.”"},
      {t:"A calendar invitation", why:"That is not the meaning."},
      {t:"The time a meeting ends, even if it ran long", why:"That is not the meaning."}]},
    {id:"a1u13-q10", lesson:"a1u13-l2", level:2, q:"Why might a chair use brainwriting instead of brainstorming out loud?", options:[
@@ -1919,20 +1919,20 @@ ICA.addUnit({
      {t:"“The client liked the colors.”", why:"This is good news, not a blocker."}]},
    {id:"a1u13-q17", lesson:"a1u13-l3", level:2, q:"What did the 2020 Scrum Guide change about the Daily Scrum?", options:[
      {t:"It made it one hour long", why:"It is still 15 minutes."},
-     {t:"It removed the three example questions, leaving the structure to the team", ok:true, why:"To make the guide less prescriptive."},
-     {t:"It required managers to run it", why:"No: the people doing the work run it."},
-     {t:"It replaced the daily meeting with a weekly written report sent to the whole team", why:"No: it is still a daily 15-minute event."}]},
+     {t:"It removed the three example questions, leaving the structure to the team", ok:true, why:"The change made the guide less prescriptive."},
+     {t:"It required managers to run it", why:"No. The people who do the work run it."},
+     {t:"It replaced the daily meeting with a weekly written report sent to the whole team", why:"No. It is still a daily 15-minute event."}]},
    {id:"a1u13-q18", lesson:"a1u13-l3", level:3, q:"Andrés gives this update: “We sent 3,214 forms, got 1,089 back, 112 were incomplete, 47 were duplicates and 9 were lost.” How could he improve it?", options:[
      {t:"Add more exact numbers, so that the update is complete and nobody can say anything is missing", why:"Listeners already can’t hold five numbers."},
-     {t:"Give one or two rounded numbers with a comparison, and put the rest in writing", ok:true, why:"For example: “About a third came back: roughly 1,100 of 3,200.”"},
+     {t:"Give one or two rounded numbers with a comparison, and put the rest in writing", ok:true, why:"For example, he could say, “About a third came back: roughly 1,100 of 3,200.”"},
      {t:"Leave out all the numbers", why:"Listeners need some sense of size."},
      {t:"Speak faster", why:"Faster makes numbers harder to hear."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u13-q19", lesson:"a1u13-l4", level:1, q:"What does the T in STAR stand for?", options:[
-     {t:"Team", why:"That is not the T: the T is the task."},
+     {t:"Team", why:"The T stands for the task, not the team."},
      {t:"Task", ok:true, why:"The task is your responsibility or goal."},
-     {t:"Time", why:"That is not the T: the T is the task."},
-     {t:"Talent", why:"That is not the T: the T is the task."}]},
+     {t:"Time", why:"The T stands for the task, not time."},
+     {t:"Talent", why:"The T stands for the task, not talent."}]},
    {id:"a1u13-q20", lesson:"a1u13-l4", level:3, q:"Ngozi’s STAR answer spends a minute describing her company and its history, then says “so I fixed it” and gives the result. What should she change?", options:[
      {t:"Nothing: a long background shows that she knows the company and its history well", why:"The interviewer wants her actions."},
      {t:"Shorten the situation to a sentence or two and describe her actions step by step", ok:true, why:"The action should be the longest part."},
@@ -1946,7 +1946,7 @@ ICA.addUnit({
    {id:"a1u13-q22", lesson:"a1u13-l4", level:2, q:"Why do many employers use structured interviews?", options:[
      {t:"They are shorter and cheaper to run than any other way of choosing new staff", why:"That is not the reason given."},
      {t:"They are fairer and predict job performance better than unstructured ones", ok:true, why:"Every candidate gets the same questions, scored against a guide."},
-     {t:"They don’t need interviewers", why:"They do: interviewers ask and score."},
+     {t:"They don’t need interviewers", why:"They do need interviewers, who ask the questions and score the answers."},
      {t:"They avoid all questions about the past", why:"Many are about the past."}]},
    {id:"a1u13-q23", lesson:"a1u13-l4", level:3, q:"Mohammed has no paid work experience. What does the lesson suggest for his STAR stories?", options:[
      {t:"He can’t answer behavioral questions", why:"He can, with other experience."},
@@ -1975,7 +1975,7 @@ ICA.addUnit({
      {t:"“What religion are you?”", why:"This is often treated as unfair."},
      {t:"“How old are you?”", why:"It is usually unfair unless the law sets an age requirement."}]},
    {id:"a1u13-q28", lesson:"a1u13-l5", level:2, q:"According to the lesson, what is a reasonable way to answer “What are your salary expectations?”", options:[
-     {t:"Name a number far above anything you have seen, just to see the reaction", why:"Unrelated to research; it may end the talk."},
+     {t:"Name a number far above anything you have seen, just to see the reaction", why:"It isn’t based on research, and it may end the talk."},
      {t:"Give a range based on research, or ask for the range for the role", ok:true, why:"Both are reasonable starting points."},
      {t:"Refuse to discuss pay at any stage", why:"Pay is a normal topic."},
      {t:"Say you will accept anything", why:"It gives away your position."}]},
@@ -2003,16 +2003,16 @@ ICA.addUnit({
    {id:"a1u13-q33", lesson:"a1u13-l6", level:2, q:"What is true about the claim that human attention lasts eight seconds?", options:[
      {t:"It comes from a well-known brain study that tested thousands of adults in several countries", why:"No such study was found."},
      {t:"No published study supports it; it traces to a website with no confirmed source", ok:true, why:"The BBC and the WSJ traced it in 2017."},
-     {t:"It was measured in a goldfish experiment", why:"No: goldfish weren’t tested either."},
+     {t:"It was measured in a goldfish experiment", why:"No. Goldfish weren’t tested either."},
      {t:"It is true only for online videos", why:"The review made no such finding."}]},
    {id:"a1u13-q34", lesson:"a1u13-l6", level:2, q:"Which ask fits a possible client best?", options:[
      {t:"“Could we have a 15-minute call next week?”", ok:true, why:"It is a small, specific next step."},
-     {t:"“Please give me a job.”", why:"Not what a client can offer."},
-     {t:"“Remember me!”", why:"Not something they can act on."},
-     {t:"“What do you think of my pitch, and could you give me some detailed feedback on it?”", why:"Not an ask that builds business."}]},
+     {t:"“Please give me a job.”", why:"That is not something a client can offer."},
+     {t:"“Remember me!”", why:"That is not something they can act on."},
+     {t:"“What do you think of my pitch, and could you give me some detailed feedback on it?”", why:"That is not an ask that builds business."}]},
    {id:"a1u13-q35", lesson:"a1u13-l6", level:1, q:"How long is the shorter version of a pitch the lesson suggests preparing?", options:[
      {t:"About 5 seconds", why:"It is too short for who, what and an ask."},
-     {t:"About 30 seconds", ok:true, why:"Who, what and an ask."},
+     {t:"About 30 seconds", ok:true, why:"That is enough for who, what and an ask."},
      {t:"About 3 minutes", why:"That is a short talk."},
      {t:"About 10 minutes", why:"That is much too long."}]},
    {id:"a1u13-q36", lesson:"a1u13-l6", level:3, q:"Halfway through Kofi’s pitch, the listener asks, “Oh, do you work with schools too?” What does this mean?", options:[
@@ -2037,7 +2037,7 @@ ICA.addUnit({
      {t:"Because online audiences are slower", why:"That is not the reason."},
      {t:"So the recording is shorter", why:"Pauses make it longer."}]},
    {id:"a1u13-q40", lesson:"a1u13-l7", level:2, q:"Which instruction for an interaction is clearest?", options:[
-     {t:"“Maybe think about it for a moment and, if you want to, share something with the group somehow.”", why:"Vague: people don’t know what to do or where."},
+     {t:"“Maybe think about it for a moment and, if you want to, share something with the group somehow.”", why:"It is vague, so people don’t know what to do or where."},
      {t:"“Type one word in the chat: how do you feel about the change? One word, in the chat.”", ok:true, why:"It gives one clear action and repeats it."},
      {t:"“Interact!”", why:"It gives no instruction."},
      {t:"“Let’s discuss.”", why:"It is unclear online."}]},
@@ -2060,7 +2060,7 @@ ICA.addUnit({
    {id:"a1u13-q44", lesson:"a1u13-l8", level:3, q:"Dae-jung needs to send a client the address of a new office. Which is the best choice?", options:[
      {t:"A three-minute voice message with directions from the nearest train station", why:"It is hard to copy an address from audio."},
      {t:"A text with the address, perhaps with a short voice note for tone", ok:true, why:"Details people must copy belong in text."},
-     {t:"A recorded video of the building", why:"Nice, but they still need the address in writing."},
+     {t:"A recorded video of the building", why:"It is nice, but they still need the address in writing."},
      {t:"Nothing: they can search for it online", why:"Make it easy for them."}]},
    {id:"a1u13-q45", lesson:"a1u13-l8", level:2, q:"How should you plan a short recorded video?", options:[
      {t:"Three or four keywords, main point first", ok:true, why:"It gives natural speech in a clear order."},
@@ -2079,7 +2079,7 @@ ICA.addUnit({
      {t:"Send it only to people she trusts, and ask them not to look at the background", why:"It can still be forwarded."}]},
    {id:"a1u13-q48", lesson:"a1u13-l8", level:2, q:"Why does the lesson suggest saying a phone number twice?", options:[
      {t:"So the listener can write it down without replaying", ok:true, why:"They can’t ask you to repeat it."},
-     {t:"It is a legal requirement", why:"No: it is about helping the listener."},
+     {t:"It is a legal requirement", why:"No. It is about helping the listener."},
      {t:"It makes the message longer", why:"That is not the reason."},
      {t:"So the messaging app can recognize it as a phone number and make it a link", why:"That is not the reason."}]},
    /* ---- Lesson 9 ---- */
@@ -2092,10 +2092,10 @@ ICA.addUnit({
      {t:"Toss a coin", why:"That chooses a position; it doesn’t meet both interests."},
      {t:"Look for options, like a timer for the night hours, and split the costs fairly", ok:true, why:"It looks for options that meet both interests: warmth and cost."},
      {t:"The louder one wins", why:"It is pressure, not interests."},
-     {t:"Keep the heating at exactly half power all the time, day and night, all winter", why:"A compromise between positions that may meet neither interest."}]},
+     {t:"Keep the heating at exactly half power all the time, day and night, all winter", why:"This is a compromise between positions, and it may meet neither interest."}]},
    {id:"a1u13-q51", lesson:"a1u13-l9", level:1, q:"What is the ZOPA?", options:[
      {t:"The first offer in a negotiation", why:"That is an opening offer."},
-     {t:"The range where both sides’ walk-away points overlap", ok:true, why:"Where a deal is possible."},
+     {t:"The range where both sides’ walk-away points overlap", ok:true, why:"That is where a deal is possible."},
      {t:"Your best alternative if there’s no deal", why:"That is your BATNA."},
      {t:"A fair standard", why:"That is an objective criterion."}]},
    {id:"a1u13-q52", lesson:"a1u13-l9", level:2, q:"What did Galinsky and Mussweiler (2001) find about first offers?", options:[
@@ -2111,14 +2111,14 @@ ICA.addUnit({
    {id:"a1u13-q54", lesson:"a1u13-l9", level:2, q:"Why do Fisher and Ury warn against a fixed bottom line?", options:[
      {t:"It can make you too rigid to see good options", ok:true, why:"A BATNA lets you compare real alternatives."},
      {t:"It is always too high", why:"That is not their argument."},
-     {t:"It is illegal in some countries", why:"No: it is about flexibility, not law."},
+     {t:"It is illegal in some countries", why:"No. Their warning is about flexibility, not law."},
      {t:"The other side can always see it", why:"That is not their argument."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u13-q55", lesson:"a1u13-l10", level:1, q:"How many scales does Erin Meyer’s culture map have?", options:[
      {t:"Two", why:"There are more than two."},
      {t:"Four", why:"There are more than four."},
      {t:"Eight", ok:true, why:"They run from communicating to scheduling."},
-     {t:"Twelve", why:"Fewer: the map has eight scales."}]},
+     {t:"Twelve", why:"There are fewer. The map has eight scales."}]},
    {id:"a1u13-q56", lesson:"a1u13-l10", level:3, q:"Jae-won’s new colleagues want to have lunch together before discussing a project. He thinks it wastes time. Which idea from the lesson helps most?", options:[
      {t:"Relationship-based trust: for some people, trust grows from time together", ok:true, why:"Lunch may be how this team builds trust."},
      {t:"Linear time: plans are firm, and lunch is taking time away from the schedule", why:"The issue is trust, not schedules."},
@@ -2130,7 +2130,7 @@ ICA.addUnit({
      {t:"Cultures change position every year", why:"That is not the meaning."},
      {t:"Every team should move to the middle of each scale", why:"The map describes differences; it doesn’t ask anyone to change."}]},
    {id:"a1u13-q58", lesson:"a1u13-l10", level:2, q:"Which message is easiest for a team that shares English as a second language?", options:[
-     {t:"“Let’s circle back on this once we’re all on the same page about the figures.”", why:"Two idioms that may confuse."},
+     {t:"“Let’s circle back on this once we’re all on the same page about the figures.”", why:"It has two idioms that may confuse people."},
      {t:"“Let’s talk again on Friday, when we all have the numbers.”", ok:true, why:"It is short and plain."},
      {t:"“We’ll touch base down the road.”", why:"It has two idioms and no date."},
      {t:"“Ballpark, it’s a no-brainer.”", why:"It has two idioms and no information."}]},
@@ -2156,7 +2156,7 @@ ICA.addUnit({
      {t:"“Perfect, nothing to change.”", why:"There is one useful fix."},
      {t:"“Rewrite all my stories.”", why:"The stories worked."}]},
    {id:"a1u13-q63", lesson:"a1u13-l11", level:2, q:"In the mock interview, what is the review order the lesson suggests?", options:[
-     {t:"Content first, then delivery", ok:true, why:"What you said matters most; then how."},
+     {t:"Content first, then delivery", ok:true, why:"What you said matters most, and then how you said it."},
      {t:"Delivery only", why:"Content matters too."},
      {t:"Only how long each answer took", why:"Timing is one rubric point."},
      {t:"Ask a friend to listen instead", why:"It is helpful, but you review first."}]},

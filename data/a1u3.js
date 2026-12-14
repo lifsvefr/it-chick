@@ -1612,7 +1612,7 @@ ICA.addUnit({
      {t:"Add “I think” before each point", why:"That makes points sound less certain."},
      {t:"End each finished point with a clear fall", ok:true, why:"A fall signals a finished, certain point; a rise can sound like checking."}]},
    {id:"a1u3-cp06", lesson:"a1u3-l6", level:1, q:"A 260-word script takes 2 minutes to read. What is the pace?", options:[
-     {t:"130 wpm", ok:true, why:"260 ÷ 2 = 130 words per minute."},
+     {t:"130 wpm", ok:true, why:"Divide the words by the minutes: 260 ÷ 2 is 130 words per minute."},
      {t:"520 wpm", why:"That multiplies instead of dividing."},
      {t:"65 wpm", why:"That divides by 4. The reading took 2 minutes, so divide by 2."},
      {t:"262 wpm", why:"Adding the minutes doesn’t give a rate."}]},
@@ -1849,7 +1849,7 @@ ICA.addUnit({
      {t:"Where you take breaths", ok:true, why:"Breath, pace, pauses and emphasis are habits you can practice."},
      {t:"The size of your larynx", why:"That is fixed in an adult."}]},
    {id:"a1u3-q05", lesson:"a1u3-l1", level:3, q:"Ioana’s recording shows: she runs out of air on long sentences, her pitch hardly moves, and she hardly opens her mouth, so “t” and “d” are unclear. Which parts of the voice system do these point to, in order?", options:[
-     {t:"Power, source, articulators", ok:true, why:"Running out of air is power; little pitch movement is how she uses the source; unclear consonants come from the articulators."},
+     {t:"Power, source, articulators", ok:true, why:"Running out of air is a power problem, and little pitch movement is about how she uses the source. Unclear consonants come from the articulators."},
      {t:"Filter, power, source", why:"Running out of air is about breath (power), not resonance."},
      {t:"Source, filter, power", why:"Air supply is power, and unclear consonants come from the articulators."},
      {t:"Articulators, articulators, articulators", why:"Breath and pitch belong to other parts of the system."}]},
@@ -1984,13 +1984,13 @@ ICA.addUnit({
      {t:"With a whisper", why:"Whispering isn’t an intonation pattern."}]},
    /* ---- Lesson 6 ---- */
    {id:"a1u3-q31", lesson:"a1u3-l6", level:1, q:"How do you calculate words per minute from seconds?", options:[
-     {t:"words × 60 ÷ seconds", ok:true, why:"Example: 104 words in 45 seconds is 104 × 60 ÷ 45, about 139 wpm."},
+     {t:"words × 60 ÷ seconds", ok:true, why:"For example, 104 words in 45 seconds is 104 × 60 ÷ 45, which is about 139 wpm."},
      {t:"words ÷ seconds", why:"That gives words per second. Multiply by 60."},
      {t:"seconds ÷ words × 60", why:"That is upside down."},
      {t:"words + seconds", why:"Adding doesn’t give a rate."}]},
    {id:"a1u3-q32", lesson:"a1u3-l6", level:2, q:"Bao reads a 90-word message in 30 seconds. What is his pace, and is it likely to feel rushed in a talk?", options:[
      {t:"90 wpm; on the slow side", why:"90 words in half a minute is 180 wpm."},
-     {t:"180 wpm; likely rushed", ok:true, why:"90 × 60 ÷ 30 = 180, well above the 125–150 Rose gives for speeches."},
+     {t:"180 wpm; likely rushed", ok:true, why:"90 × 60 ÷ 30 is 180, which is well above the 125–150 wpm that Rose gives for speeches."},
      {t:"3 wpm; very slow", why:"That is words per second. Multiply by 60."},
      {t:"150 wpm; ideal for any setting", why:"The calculation gives 180, and no single pace fits every setting."}]},
    {id:"a1u3-q33", lesson:"a1u3-l6", level:1, q:"You will give a talk in a hall. Which pace is a sensible starting target?", options:[
@@ -2005,7 +2005,7 @@ ICA.addUnit({
      {t:"Talks are always read from scripts, and reading aloud is naturally slower than talking", why:"Many talks aren’t scripted. The listener’s situation is the reason."}]},
    {id:"a1u3-q35", lesson:"a1u3-l6", level:3, q:"Olga has 5 minutes for a talk and a 900-word script. She speaks at about 140 wpm. What should she do?", options:[
      {t:"Speak at 180 wpm to fit it in", why:"Rushing is the most common pace problem; listeners can’t slow her down."},
-     {t:"Cut the script to about 700 words", ok:true, why:"5 × 140 = 700 words. Cut words, not pace."},
+     {t:"Cut the script to about 700 words", ok:true, why:"At 140 wpm, 5 minutes holds about 700 words. She should cut words instead of speaking faster."},
      {t:"Keep the script and skip all pauses", why:"Pauses help listeners; removing them makes the talk harder to follow."},
      {t:"Keep it as it is; 900 words fits 5 minutes at 140 wpm", why:"900 ÷ 140 is about 6.4 minutes, too long."}]},
    {id:"a1u3-q36", lesson:"a1u3-l6", level:1, q:"Many people in your audience use English as a second language. What should you change about your pace?", options:[
@@ -2120,7 +2120,7 @@ ICA.addUnit({
    {id:"a1u3-q57", lesson:"a1u3-l10", level:1, q:"What causes a plosive pop?", options:[
      {t:"Air from sounds like p and b hitting the mic", ok:true, why:"That burst of air makes the thump. Angle the microphone slightly below or to the side."},
      {t:"Speaking too quietly into the microphone", why:"Pops come from air bursts, not quiet speech."},
-     {t:"A loudspeaker feeding back into the microphone", why:"That is feedback, a squeal."},
+     {t:"A loudspeaker feeding back into the microphone", why:"That causes feedback, which is a squeal, not a pop."},
      {t:"A weak internet connection during a call", why:"That causes dropouts, not pops."}]},
    {id:"a1u3-q58", lesson:"a1u3-l10", level:2, q:"Which room is likely to make your voice sound best on a laptop microphone?", options:[
      {t:"An empty room with bare walls and a tiled floor", why:"Hard surfaces make echo."},

@@ -1660,34 +1660,34 @@ ICA.addUnit({
      {t:"Keep it, but add “according to some researchers” to be safe", why:"That doesn’t fix the problem."}]},
    {id:"a1u12-cp02", lesson:"a1u12-l2", level:2, q:"“I was so scared I couldn’t move.” Which part of a story is this, in Labov’s terms?", options:[
      {t:"Orientation", why:"Orientation gives who, when and where."},
-     {t:"Evaluation", ok:true, why:"A feeling that shows why the moment matters."},
+     {t:"Evaluation", ok:true, why:"It is a feeling that shows why the moment matters."},
      {t:"Coda", why:"A coda returns the story to the present."},
      {t:"Abstract", why:"An abstract says what the story is about."}]},
    {id:"a1u12-cp03", lesson:"a1u12-l3", level:2, q:"Which version of the turning point is slowed down best?", options:[
-     {t:"“Then the dog ate the cake and we went home.”", why:"Rushed: one sentence for the key moment."},
-     {t:"“I turned around. The plate was empty. And Max was licking his nose.”", ok:true, why:"Short sentences and a specific, funny detail."},
+     {t:"“Then the dog ate the cake and we went home.”", why:"This is rushed, with only one sentence for the key moment."},
+     {t:"“I turned around. The plate was empty. And Max was licking his nose.”", ok:true, why:"It uses short sentences and a specific, funny detail."},
      {t:"“Then, which was a Tuesday, I think, though my brother says it was a Wednesday, the dog ate the cake.”", why:"An aside at the key moment breaks the tension."},
-     {t:"“The dog was naughty.”", why:"A claim, not a scene."}]},
+     {t:"“The dog was naughty.”", why:"This is a claim, not a scene."}]},
    {id:"a1u12-cp04", lesson:"a1u12-l4", level:2, q:"Which opening line is kind humor that works in a group from many countries?", options:[
      {t:"A clever pun that depends on two English words that sound almost exactly alike", why:"Wordplay rarely survives translation."},
-     {t:"“Who else’s train was late this morning? Good, so we’re all equally awake.”", ok:true, why:"A shared situation, with no target."},
-     {t:"A joke about how people from one country always arrive late", why:"A stereotype about a group."},
-     {t:"A joke about a colleague who isn’t in the room", why:"A real person who can’t answer."}]},
+     {t:"“Who else’s train was late this morning? Good, so we’re all equally awake.”", ok:true, why:"It is about a shared situation, and it has no target."},
+     {t:"A joke about how people from one country always arrive late", why:"This is a stereotype about a group."},
+     {t:"A joke about a colleague who isn’t in the room", why:"It targets a real person who can’t answer."}]},
    {id:"a1u12-cp05", lesson:"a1u12-l5", level:2, q:"Your manager asks without warning, “How has our team changed since last year?” Which framework fits best?", options:[
      {t:"What, so what, now what", why:"That fits news or a problem."},
      {t:"Past, present, future", ok:true, why:"The question asks about change over time."},
      {t:"A toast", why:"That is not an occasion speech."},
      {t:"No framework; list everything that happened, in the order you remember it", why:"A shape helps listeners."}]},
    {id:"a1u12-cp06", lesson:"a1u12-l6", level:2, q:"Some guests at a party don’t drink alcohol. How should you end your toast?", options:[
-     {t:"“Everyone, finish your wine!”", why:"Pressure to drink."},
+     {t:"“Everyone, finish your wine!”", why:"This puts pressure on people to drink."},
      {t:"“Please raise your glasses, whatever is in them: to Amara!”", ok:true, why:"It includes everyone."},
      {t:"Skip the invitation, so that nobody feels left out, and sit down quietly", why:"The invitation is part of the toast; it can include everyone."},
-     {t:"Say “Cheers, everyone, bottoms up!” and empty your glass in one go", why:"Unkind and unnecessary."}]},
+     {t:"Say “Cheers, everyone, bottoms up!” and empty your glass in one go", why:"This is unkind to guests who don’t drink, and it is unnecessary."}]},
    {id:"a1u12-cp07", lesson:"a1u12-l7", level:2, q:"Before a talk, Bo’s mouth goes dry and his stomach feels upset. What explains both?", options:[
      {t:"He ate something at lunch that didn’t agree with him", why:"Both are typical of the stress response."},
-     {t:"The stress response puts digestion on hold", ok:true, why:"Less saliva and less blood to the gut."},
+     {t:"The stress response puts digestion on hold", ok:true, why:"It means less saliva and less blood to the gut."},
      {t:"He is getting ill and should cancel the talk to rest", why:"Probably not; both are normal stress reactions. New or worrying symptoms should be checked by a doctor."},
-     {t:"Cortisol makes his voice shake", why:"Not related to these two feelings."}]},
+     {t:"Cortisol makes his voice shake", why:"This is not related to these two feelings."}]},
    {id:"a1u12-cp08", lesson:"a1u12-l8", level:2, q:"Just before her talk, Zainab’s heart is racing. Based on Brooks (2014), what should she say to herself?", options:[
      {t:"“Calm down.”", why:"Trying to calm down was less helpful."},
      {t:"“I’m excited.”", ok:true, why:"Calling the arousal excitement led to better-rated speeches."},
@@ -1695,22 +1695,22 @@ ICA.addUnit({
      {t:"Nothing; she should cancel", why:"Avoidance keeps fear going."}]},
    {id:"a1u12-cp09", lesson:"a1u12-l8", level:3, q:"Felipe wants to get over his fear of speaking. Which plan best fits the research in lesson 8?", options:[
      {t:"Wait until he feels no fear, then give a big talk", why:"Fear drops with practice, not before it."},
-     {t:"Climb a ladder of small speaking steps, often, using slow breathing and reappraisal", ok:true, why:"Graded exposure plus two other methods with evidence."},
+     {t:"Climb a ladder of small speaking steps, often, using slow breathing and reappraisal", ok:true, why:"It uses graded exposure plus two other methods with evidence behind them."},
      {t:"Give one very hard talk to get it over with, and then avoid speaking in public for good", why:"One talk a year doesn’t let fear come down."},
      {t:"Hold a power pose for two minutes before every talk", why:"A larger study didn’t find the hormone effect."}]},
    {id:"a1u12-cp10", lesson:"a1u12-l9", level:2, q:"Which rehearsal plan best fits the research in lesson 9?", options:[
-     {t:"Reading the full script silently ten times in bed, late on the night before the talk", why:"Silent, crowded and from the page."},
-     {t:"Speaking from keywords on three different days, with one run in front of friends", ok:true, why:"Retrieval, spacing and an audience."},
+     {t:"Reading the full script silently ten times in bed, late on the night before the talk", why:"This practice is silent, crowded into one night and read from the page."},
+     {t:"Speaking from keywords on three different days, with one run in front of friends", ok:true, why:"It uses retrieval, spacing and an audience."},
      {t:"Learning the whole talk word for word", why:"One lost word can stop you."},
      {t:"Not practicing, to sound natural on the day", why:"Practice predicted better ratings."}]},
    {id:"a1u12-cp11", lesson:"a1u12-l10", level:2, q:"In the middle of an update, your mind goes blank. What is the best first move?", options:[
      {t:"“I’m so sorry, I’m terrible at this, I knew this would happen.”", why:"A long apology makes the blank bigger."},
-     {t:"Pause, breathe, and repeat your last sentence", ok:true, why:"The first recovery moves; they often bring back what came next."},
+     {t:"Pause, breathe, and repeat your last sentence", ok:true, why:"These are the first recovery moves, and they often bring back what came next."},
      {t:"Start the whole update again from the beginning", why:"Repeating or summarizing works better."},
      {t:"Fill the silence with “um” until you remember", why:"A quiet pause looks better than fillers."}]},
    {id:"a1u12-cp12", lesson:"a1u12-l11", level:3, q:"You get an impromptu topic: “The town wants to close the library on Sundays. What do you think?” Which first ten seconds use the unit best?", options:[
-     {t:"Start talking at once and see where it goes", why:"No shape, and no plan for nerves."},
-     {t:"A slow breath, “I’m excited,” then PREP: point first", ok:true, why:"A plan for nerves and a framework for an opinion."},
+     {t:"Start talking at once and see where it goes", why:"This has no shape and no plan for nerves."},
+     {t:"A slow breath, “I’m excited,” then PREP: point first", ok:true, why:"It uses a plan for nerves and a framework for an opinion."},
      {t:"Tell a long story about your childhood library, without saying what you think", why:"A story needs a point; this question asks for your view."},
      {t:"Say, “I haven’t prepared, sorry,” and pass the question on", why:"Impromptu answers need a shape, not preparation."}]}
   ],
@@ -1926,17 +1926,17 @@ ICA.addUnit({
      {t:"It is longer than three sentences", why:"Length doesn’t decide it."},
      {t:"A person, a time, and something that happens or changes", ok:true, why:"That is the unit’s working definition."},
      {t:"It makes listeners laugh or smile at least once along the way", why:"Stories can be serious."},
-     {t:"It includes at least one number and one quotation from an expert", why:"Not needed for a story."}]},
+     {t:"It includes at least one number and one quotation from an expert", why:"A story doesn’t need numbers or expert quotes."}]},
    {id:"a1u12-q02", lesson:"a1u12-l1", level:2, q:"Rania wants her team to back up their files. Which opening uses a story with a point?", options:[
-     {t:"“Backups are important. Data loss is common. Please back up.”", why:"Claims only; nothing happens."},
-     {t:"“Last Friday, Joel’s laptop died with three weeks of work on it, all unsaved. Let’s set up backups today.”", ok:true, why:"One person, one moment, an ending, then the point."},
-     {t:"“Did you know that hard drives have moving parts?”", why:"A fact, not a story or a point."},
-     {t:"“I’m going to talk about backups for a few minutes, so please put your phones away and listen carefully.”", why:"An announcement, not a story."}]},
+     {t:"“Backups are important. Data loss is common. Please back up.”", why:"These are only claims, and nothing happens to anyone."},
+     {t:"“Last Friday, Joel’s laptop died with three weeks of work on it, all unsaved. Let’s set up backups today.”", ok:true, why:"It has one person, one moment and an ending, and then it makes the point."},
+     {t:"“Did you know that hard drives have moving parts?”", why:"This is a fact. It is not a story, and it makes no point."},
+     {t:"“I’m going to talk about backups for a few minutes, so please put your phones away and listen carefully.”", why:"This is an announcement, not a story."}]},
    {id:"a1u12-q03", lesson:"a1u12-l1", level:1, q:"What did Green and Brock (2000) call the experience of being absorbed in a story?", options:[
      {t:"Coupling", why:"That word comes from the brain-scan study."},
-     {t:"Transportation", ok:true, why:"Being “transported” into the story."},
-     {t:"Evaluation", why:"A part of a story in Labov’s model."},
-     {t:"Retrieval", why:"A memory term from lesson 9."}]},
+     {t:"Transportation", ok:true, why:"Listeners feel “transported” into the story."},
+     {t:"Evaluation", why:"Evaluation is a part of a story in Labov’s model."},
+     {t:"Retrieval", why:"Retrieval is a memory term from lesson 9."}]},
    {id:"a1u12-q04", lesson:"a1u12-l1", level:2, q:"Why does lesson 1 warn that a vivid story can mislead?", options:[
      {t:"Because stories are always invented", why:"Many stories are true."},
      {t:"Because one case shows that something happened, not how often it happens", ok:true, why:"A vivid case can push out the numbers that matter."},
@@ -1949,7 +1949,7 @@ ICA.addUnit({
      {t:"Yes, because any story is fine in a persuasive talk if the cause is good", why:"Honesty matters whatever the cause; here it is honest because it is marked."}]},
    {id:"a1u12-q06", lesson:"a1u12-l1", level:2, q:"In the 2010 study by Stephens, Silbert and Hasson, when did the speaker–listener coupling disappear?", options:[
      {t:"When the story was very long and had too many characters to follow", why:"The story was about 15 minutes, and coupling was found."},
-     {t:"When listeners heard a story in a language they didn’t know", ok:true, why:"No understanding, no coupling."},
+     {t:"When listeners heard a story in a language they didn’t know", ok:true, why:"When listeners didn’t understand the story, the coupling disappeared."},
      {t:"When the speaker was nervous and spoke a little faster than usual", why:"The study didn’t test this."},
      {t:"When listeners took notes", why:"The study didn’t test this."}]},
    /* ---- Lesson 2 ---- */
@@ -1959,39 +1959,39 @@ ICA.addUnit({
      {t:"Resolution", why:"The resolution says what finally happened."},
      {t:"Coda", why:"The coda connects to now."}]},
    {id:"a1u12-q08", lesson:"a1u12-l2", level:2, q:"Which line is a coda?", options:[
-     {t:"“It was a cold night in January, and I was home alone with the cat.”", why:"Orientation."},
+     {t:"“It was a cold night in January, and I was home alone with the cat.”", why:"This line sets the scene, so it is orientation."},
      {t:"“Ever since, I check the gas before I leave the house.”", ok:true, why:"It brings the story back to the present."},
-     {t:"“Then the smoke alarm went off.”", why:"Complicating action."},
-     {t:"“I was so scared that I couldn’t move or even shout for help.”", why:"Evaluation: a feeling."}]},
+     {t:"“Then the smoke alarm went off.”", why:"Something happens in this line, so it is complicating action."},
+     {t:"“I was so scared that I couldn’t move or even shout for help.”", why:"This line shows a feeling, so it is evaluation."}]},
    {id:"a1u12-q09", lesson:"a1u12-l2", level:2, q:"Babajide’s story takes 90 seconds before anything happens. What is the most likely fix?", options:[
      {t:"Add more evaluation at the start, before anything happens", why:"The problem is the slow start."},
      {t:"Cut the orientation to one or two sentences", ok:true, why:"A long orientation is the most common problem."},
      {t:"Remove the turning point", why:"The turning point is why the story is worth telling."},
      {t:"Tell it faster all the way through, without any pauses, so it fits", why:"Speed alone doesn’t fix a long setup."}]},
    {id:"a1u12-q10", lesson:"a1u12-l2", level:1, q:"What did Labov call the turning point of a story?", options:[
-     {t:"The abstract", why:"The opening summary."},
-     {t:"The coda", why:"The ending link to now."},
-     {t:"The most reportable event", ok:true, why:"The most unusual moment, with the biggest effect."},
-     {t:"The orientation", why:"The scene-setting."}]},
+     {t:"The abstract", why:"The abstract is the opening summary."},
+     {t:"The coda", why:"The coda links the ending to now."},
+     {t:"The most reportable event", ok:true, why:"It is the most unusual moment, and it has the biggest effect."},
+     {t:"The orientation", why:"The orientation sets the scene."}]},
    {id:"a1u12-q11", lesson:"a1u12-l2", level:3, q:"Two friends tell the same story about a lost wallet. Pilar’s version lists the events. Ama’s adds, “My heart stopped. My passport was in there.” Why is Ama’s version better?", options:[
      {t:"It is longer", why:"Length isn’t the reason."},
      {t:"It adds evaluation: why the moment mattered", ok:true, why:"Without evaluation, a story is a list of events."},
      {t:"It adds a coda that links the story to the present day", why:"That line isn’t a coda."},
      {t:"It removes the orientation, which listeners never need in a short story", why:"The orientation is still useful."}]},
    {id:"a1u12-q12", lesson:"a1u12-l2", level:2, q:"In the Pixar pattern, which line marks the turning point?", options:[
-     {t:"“Once upon a time there was…”", why:"The opening."},
-     {t:"“Every day…”", why:"What was normal."},
+     {t:"“Once upon a time there was…”", why:"This line opens the story."},
+     {t:"“Every day…”", why:"This line shows what was normal."},
      {t:"“One day…”", ok:true, why:"Something changes."},
-     {t:"“Until finally…”", why:"The resolution."}]},
+     {t:"“Until finally…”", why:"This line leads to the resolution."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u12-q13", lesson:"a1u12-l3", level:1, q:"Which is a specific detail rather than a claim?", options:[
-     {t:"“He was very patient.”", why:"A claim, with no detail."},
+     {t:"“He was very patient.”", why:"This is a claim with no detail."},
      {t:"“He waited forty minutes in the rain without checking his phone.”", ok:true, why:"A camera could record it."},
-     {t:"“He was a wonderful, patient person, and everyone who met him said so.”", why:"Still claims: adjectives and opinions."},
-     {t:"“Everyone liked him.”", why:"A general claim."}]},
+     {t:"“He was a wonderful, patient person, and everyone who met him said so.”", why:"These are still claims, made of adjectives and opinions."},
+     {t:"“Everyone liked him.”", why:"This is a general claim."}]},
    {id:"a1u12-q14", lesson:"a1u12-l3", level:2, q:"Which is the best line of direct speech for a story told at work?", options:[
-     {t:"“The manager told us that the deadline had been moved to an earlier date, which was a surprise.”", why:"Reported speech: flatter."},
-     {t:"“The manager walked in and said, ‘It’s due Monday.’”", ok:true, why:"Short, direct, with a small action."},
+     {t:"“The manager told us that the deadline had been moved to an earlier date, which was a surprise.”", why:"This is reported speech, which sounds flatter."},
+     {t:"“The manager walked in and said, ‘It’s due Monday.’”", ok:true, why:"It is short and direct, and it adds a small action."},
      {t:"“And he goes, ‘Monday!’ and we’re all like, ‘No way!’”", why:"Fine with friends, but too casual at work."},
      {t:"A full conversation of eight lines", why:"It is too long to follow."}]},
    {id:"a1u12-q15", lesson:"a1u12-l3", level:2, q:"In a story, where should you usually slow down?", options:[
@@ -2001,45 +2001,45 @@ ICA.addUnit({
      {t:"At the coda", why:"The ending is usually quick."}]},
    {id:"a1u12-q16", lesson:"a1u12-l3", level:1, q:"“So I’m standing at the door, and the lights go out.” What is this use of the present tense called?", options:[
      {t:"Reported speech", why:"No one’s words are reported."},
-     {t:"The historical present", ok:true, why:"The present tense for a past event."},
+     {t:"The historical present", ok:true, why:"It uses the present tense for a past event."},
      {t:"A coda", why:"A coda returns to now."},
      {t:"A summary", why:"This is a scene."}]},
    {id:"a1u12-q17", lesson:"a1u12-l3", level:3, q:"Kalani is writing a tribute for her uncle. Her draft says he was “kind, funny and hard-working.” What is the best advice from this lesson?", options:[
      {t:"Add more adjectives, such as “generous” and “loyal”, to make it richer", why:"Adjectives are claims; more of them don’t help."},
-     {t:"Replace them with one or two short stories that show these qualities", ok:true, why:"Rose: tributes work when they tell stories, not lists."},
+     {t:"Replace them with one or two short stories that show these qualities", ok:true, why:"Rose says that tributes work when they tell stories, not lists."},
      {t:"Make it shorter by removing everything personal", why:"The personal details are what make it work."},
      {t:"Use humor only, all the way through, to keep the mood light for everyone there", why:"One lighter moment can help; humor only may not fit."}]},
    {id:"a1u12-q18", lesson:"a1u12-l3", level:2, q:"In Jack’s story in Rose’s textbook, why does the room with two beds matter?", options:[
      {t:"It shows that the setting was comfortable and that Tom had a nice home", why:"Comfort isn’t the point."},
-     {t:"It sets up the surprise: someone else was in the room, listening", ok:true, why:"A detail that pays off at the turning point."},
+     {t:"It sets up the surprise: someone else was in the room, listening", ok:true, why:"It is a detail that pays off at the turning point."},
      {t:"It is the point of the story", why:"The point is that help can reach unexpected people."},
      {t:"It shows that Jack lived there too", why:"Jack only visited."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u12-q19", lesson:"a1u12-l4", level:1, q:"In McGraw and Warren’s theory, what three things make something funny?", options:[
      {t:"Surprise, speed and a punchline", why:"That is not their theory."},
-     {t:"A violation, that feels harmless, at the same time", ok:true, why:"The benign violation idea."},
+     {t:"A violation, that feels harmless, at the same time", ok:true, why:"This is their benign violation idea."},
      {t:"A target, an insult and a laugh", why:"That describes aggressive humor."},
      {t:"Length, wordplay and timing", why:"That is not their theory."}]},
    {id:"a1u12-q20", lesson:"a1u12-l4", level:2, q:"Which opening line is the safest kind humor for a training session?", options:[
      {t:"“I see the sales team is late again, as usual. Some things never change, do they?”", why:"It targets a group in the room."},
-     {t:"“Who else has typed their password wrong three times today? Just me? Great start.”", ok:true, why:"A shared situation and light self-deprecation."},
-     {t:"“Women and computers, am I right?”", why:"A stereotype."},
-     {t:"A joke with a pun in English", why:"May not work for everyone."}]},
+     {t:"“Who else has typed their password wrong three times today? Just me? Great start.”", ok:true, why:"It uses a shared situation and light self-deprecation."},
+     {t:"“Women and computers, am I right?”", why:"This is a stereotype."},
+     {t:"A joke with a pun in English", why:"A pun may not work for everyone."}]},
    {id:"a1u12-q21", lesson:"a1u12-l4", level:1, q:"Which humor style is linked in survey studies with better relationships?", options:[
-     {t:"Aggressive", why:"Linked with worse."},
-     {t:"Affiliative", ok:true, why:"Humor that brings people together."},
-     {t:"Self-defeating", why:"Linked with worse well-being."},
-     {t:"Sarcastic", why:"A form of aggressive humor."}]},
+     {t:"Aggressive", why:"Aggressive humor is linked with worse relationships."},
+     {t:"Affiliative", ok:true, why:"Affiliative humor brings people together."},
+     {t:"Self-defeating", why:"Self-defeating humor is linked with worse well-being."},
+     {t:"Sarcastic", why:"Sarcasm is a form of aggressive humor."}]},
    {id:"a1u12-q22", lesson:"a1u12-l4", level:2, q:"What does *Exploring Public Speaking* advise when a joke falls flat?", options:[
      {t:"Explain it", why:"That makes it worse."},
      {t:"Repeat it more slowly, in case people missed it", why:"That draws attention to it."},
      {t:"Move on to the next part of the talk", ok:true, why:"Don’t repeat or explain it."},
-     {t:"Apologize and promise the next one will be better, so the audience stays on your side", why:"Draws more attention to it."}]},
+     {t:"Apologize and promise the next one will be better, so the audience stays on your side", why:"An apology draws more attention to it."}]},
    {id:"a1u12-q23", lesson:"a1u12-l4", level:3, q:"Seo-yeon will speak at a conference with people from 30 countries. She plans a joke based on an English idiom. What is the best advice?", options:[
      {t:"Keep it, but explain the idiom first", why:"An explained joke rarely works."},
      {t:"Replace it with an observation about something everyone there has just experienced", ok:true, why:"Situational humor travels across languages."},
      {t:"Tell it louder", why:"Volume doesn’t help understanding."},
-     {t:"Drop all humor, since humor never works in international groups of any kind or size", why:"It is too far: kind situational humor can work."}]},
+     {t:"Drop all humor, since humor never works in international groups of any kind or size", why:"That goes too far, because kind situational humor can work."}]},
    {id:"a1u12-q24", lesson:"a1u12-l4", level:2, q:"Why is “Ask Lin, she always loses her keys, right, Lin?” a risky line in a talk?", options:[
      {t:"It is too long for a spoken talk, and it slows down the start too much", why:"Length isn’t the problem."},
      {t:"It puts a real person on the spot, and it may not feel harmless to her", ok:true, why:"For the target, the “benign” part may be missing."},
@@ -2048,9 +2048,9 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"a1u12-q25", lesson:"a1u12-l5", level:1, q:"What does PREP stand for?", options:[
      {t:"Plan, Research, Edit, Present", why:"These are writing steps, not PREP."},
-     {t:"Point, Reason, Example, Point", ok:true, why:"From Unit 8, lesson 5."},
-     {t:"Pause, Repeat, Explain, Pause", why:"Not what the letters stand for."},
-     {t:"Problem, Result, Effect, Plan", why:"Not what the letters stand for."}]},
+     {t:"Point, Reason, Example, Point", ok:true, why:"This is PREP, from Unit 8, lesson 5."},
+     {t:"Pause, Repeat, Explain, Pause", why:"That is not what the letters stand for."},
+     {t:"Problem, Result, Effect, Plan", why:"That is not what the letters stand for."}]},
    {id:"a1u12-q26", lesson:"a1u12-l5", level:2, q:"A colleague asks, “The printer contract ends next week. What’s happening?” Which framework fits best?", options:[
      {t:"Past, present and future", why:"It is news and a next step."},
      {t:"What, so what, now what", ok:true, why:"The facts, why they matter, and what to do."},
@@ -2058,17 +2058,17 @@ ICA.addUnit({
      {t:"No shape is needed for such a short answer to a simple question", why:"A shape helps, even for short answers."}]},
    {id:"a1u12-q27", lesson:"a1u12-l5", level:1, q:"Which is a good holding phrase?", options:[
      {t:"“Um, well, so, yeah, that’s a really, really good question, thank you so much for asking it…”", why:"Too many fillers; it sounds like stalling."},
-     {t:"“Good question. Let me think for a second.”", ok:true, why:"Short and honest."},
-     {t:"“I don’t know.”", why:"Ends the answer."},
+     {t:"“Good question. Let me think for a second.”", ok:true, why:"It is short and honest."},
+     {t:"“I don’t know.”", why:"This ends the answer before it starts."},
      {t:"Silence for twenty seconds", why:"A short pause helps; this is too long."}]},
    {id:"a1u12-q28", lesson:"a1u12-l5", level:2, q:"Which question fits past, present, future best?", options:[
-     {t:"“Should we buy a new van?”", why:"A decision: PREP."},
-     {t:"“How has our neighborhood changed?”", ok:true, why:"Change over time."},
-     {t:"“The van broke down. What happened?”", why:"An update: what, so what, now what."},
-     {t:"“Is remote work good?”", why:"An opinion: PREP."}]},
+     {t:"“Should we buy a new van?”", why:"This asks for a decision, so PREP fits better."},
+     {t:"“How has our neighborhood changed?”", ok:true, why:"It asks about change over time."},
+     {t:"“The van broke down. What happened?”", why:"This asks for an update, so “what, so what, now what” fits better."},
+     {t:"“Is remote work good?”", why:"This asks for an opinion, so PREP fits better."}]},
    {id:"a1u12-q29", lesson:"a1u12-l5", level:3, q:"In a job interview, Oluwaseun hears, “Tell us about yourself.” He starts with his childhood and is still talking about school after a minute. Which framework would help most?", options:[
-     {t:"What, so what, now what, with his childhood as the “what”", why:"Better for updates and news."},
-     {t:"Past, present, future, with one or two sentences each", ok:true, why:"A short, clear time shape for “about you” questions."},
+     {t:"What, so what, now what, with his childhood as the “what”", why:"That framework is better for updates and news."},
+     {t:"Past, present, future, with one or two sentences each", ok:true, why:"It gives a short, clear time shape for “about you” questions."},
      {t:"A long story with every detail", why:"That is the current problem."},
      {t:"No framework; just answer as things come to mind, in the order you remember them", why:"That led to the long answer."}]},
    {id:"a1u12-q30", lesson:"a1u12-l5", level:2, q:"Why does a framework help when a question surprises you?", options:[
@@ -2083,22 +2083,22 @@ ICA.addUnit({
      {t:"At least five minutes", why:"It is too long for a toast."},
      {t:"As long as the speaker likes", why:"Short is better."}]},
    {id:"a1u12-q32", lesson:"a1u12-l6", level:2, q:"Which is the strongest one detail for a farewell toast to a colleague?", options:[
-     {t:"“She was always great to work with, and everyone in the office liked her very much.”", why:"Claims, not a detail."},
-     {t:"“She kept a box of spare umbrellas by the door for anyone caught in the rain.”", ok:true, why:"A specific object that shows who she is."},
+     {t:"“She was always great to work with, and everyone in the office liked her very much.”", why:"These are claims, not a detail."},
+     {t:"“She kept a box of spare umbrellas by the door for anyone caught in the rain.”", ok:true, why:"It is a specific object that shows who she is."},
      {t:"“She worked here for a long time.”", why:"It is too general."},
      {t:"“She had a desk near the window.”", why:"Specific, but it shows nothing about her."}]},
    {id:"a1u12-q33", lesson:"a1u12-l6", level:1, q:"What does “L’chaim” mean?", options:[
      {t:"“Health!”", why:"That is “¡Salud!”"},
-     {t:"“To life!”", ok:true, why:"Used in Hebrew-speaking and many Jewish communities."},
+     {t:"“To life!”", ok:true, why:"It is used in Hebrew-speaking and many Jewish communities."},
      {t:"“Dry the cup!”", why:"That is the literal meaning of “Kanpai” and “Gānbēi”."},
      {t:"“Thank you!”", why:"That is not what this toast means."}]},
    {id:"a1u12-q34", lesson:"a1u12-l6", level:2, q:"Which thank-you line follows this lesson’s advice?", options:[
-     {t:"“Thanks to everyone, you know who you are.”", why:"No specific people or actions."},
-     {t:"“Thank you, Ravi, for driving the equipment across town at six in the morning.”", ok:true, why:"A specific person and a specific action."},
+     {t:"“Thanks to everyone, you know who you are.”", why:"It names no specific people or actions."},
+     {t:"“Thank you, Ravi, for driving the equipment across town at six in the morning.”", ok:true, why:"It names a specific person and a specific action."},
      {t:"“I’d like to thank Ravi, Sara, Tom, Uma, Vic, Wen, Xavi, Yara, Zoe and Alejandro.”", why:"A list of names says little."},
-     {t:"“Thanks, I guess.”", why:"Unclear and half-hearted."}]},
+     {t:"“Thanks, I guess.”", why:"It is unclear, and it sounds half-hearted."}]},
    {id:"a1u12-q35", lesson:"a1u12-l6", level:3, q:"Hamid is asked to give a eulogy for a colleague. He doesn’t know the family’s customs. What should he do first?", options:[
-     {t:"Prepare a long, funny speech to lift the mood", why:"Humor may not fit; check first."},
+     {t:"Prepare a long, funny speech to lift the mood", why:"Humor may not fit, so he should check first."},
      {t:"Ask the family or organizer about length, tone and any religious parts", ok:true, why:"Customs vary between families and faiths."},
      {t:"Use the same speech he gave at a wedding last year, with a few names changed", why:"A wedding speech doesn’t fit a funeral."},
      {t:"Politely turn it down, since he doesn’t know the family well enough yet", why:"He can do it well with preparation."}]},
@@ -2109,8 +2109,8 @@ ICA.addUnit({
      {t:"Describe the award, its history and its rules", why:"Those are not the steps given."}]},
    /* ---- Lesson 7 ---- */
    {id:"a1u12-q37", lesson:"a1u12-l7", level:1, q:"In the 1973 Bruskin survey, what percentage picked “speaking before a group” as a fear?", options:[
-     {t:"About 19%", why:"That was death."},
-     {t:"About 41%", ok:true, why:"The most often picked item."},
+     {t:"About 19%", why:"That was the figure for death."},
+     {t:"About 41%", ok:true, why:"It was the item picked most often."},
      {t:"About 90%", why:"It is far too high."},
      {t:"About 5%", why:"It is far too low."}]},
    {id:"a1u12-q38", lesson:"a1u12-l7", level:2, q:"A blog says, “Science proves people fear public speaking more than death.” What is the best correction?", options:[
@@ -2120,13 +2120,13 @@ ICA.addUnit({
      {t:"It comes from a scientific experiment that the comedian Jerry Seinfeld ran in the 1990s", why:"Seinfeld made a joke from it."}]},
    {id:"a1u12-q39", lesson:"a1u12-l7", level:1, q:"Which hormone acts within moments on the fast path of the stress response?", options:[
      {t:"Cortisol", why:"Cortisol is on the slower path."},
-     {t:"Adrenaline", ok:true, why:"Released by the adrenal glands within moments."},
-     {t:"Insulin", why:"Not part of this lesson."},
-     {t:"Melatonin", why:"Not part of the stress response."}]},
+     {t:"Adrenaline", ok:true, why:"The adrenal glands release it within moments."},
+     {t:"Insulin", why:"Insulin is not part of this lesson."},
+     {t:"Melatonin", why:"Melatonin is not part of the stress response."}]},
    {id:"a1u12-q40", lesson:"a1u12-l7", level:2, q:"Why might your hands shake before a talk?", options:[
      {t:"You are cold", why:"Possible, but the usual reason before a talk is stress."},
-     {t:"Your muscles are tense and ready for action", ok:true, why:"Part of the stress response."},
-     {t:"Your brain has stopped working because of the pressure", why:"Not what happens."},
+     {t:"Your muscles are tense and ready for action", ok:true, why:"Tense muscles are part of the stress response."},
+     {t:"Your brain has stopped working because of the pressure", why:"That is not what happens."},
      {t:"You drank too much water, and your body is getting rid of it", why:"That is not the reason."}]},
    {id:"a1u12-q41", lesson:"a1u12-l7", level:3, q:"Lucas often feels sleepy and flat before talks, not wired. What fits this lesson?", options:[
      {t:"Something must be wrong with him", why:"Rose notes that some people react this way."},
@@ -2135,20 +2135,20 @@ ICA.addUnit({
      {t:"He doesn’t really care about the talk, so he should hand it to a more motivated colleague", why:"Sleepiness can be a stress reaction too."}]},
    {id:"a1u12-q42", lesson:"a1u12-l7", level:2, q:"What does the spotlight effect describe?", options:[
      {t:"Stage lights that make speakers sweat", why:"That is not the meaning."},
-     {t:"Overestimating how much others notice about us", ok:true, why:"For example, our nerves or a small mistake."},
+     {t:"Overestimating how much others notice about us", ok:true, why:"For example, we think others notice our nerves or a small mistake more than they do."},
      {t:"Speaking only to one person in the audience", why:"That is not the meaning."},
      {t:"The calming branch of the nervous system", why:"That is the parasympathetic nervous system."}]},
    /* ---- Lesson 8 ---- */
    {id:"a1u12-q43", lesson:"a1u12-l8", level:1, q:"Who developed systematic desensitization?", options:[
      {t:"Alison Wood Brooks", why:"She studied reappraisal."},
-     {t:"Joseph Wolpe", ok:true, why:"In the 1950s."},
+     {t:"Joseph Wolpe", ok:true, why:"Wolpe developed it in the 1950s."},
      {t:"William Labov", why:"He studied stories."},
-     {t:"Jerry Seinfeld", why:"A comedian, from lesson 7."}]},
+     {t:"Jerry Seinfeld", why:"Seinfeld is a comedian, from lesson 7."}]},
    {id:"a1u12-q44", lesson:"a1u12-l8", level:2, q:"Which is an example of reappraisal before a talk?", options:[
-     {t:"“I must not be nervous.”", why:"Trying to suppress the feeling."},
-     {t:"“My racing heart means my body is ready. I’m excited.”", ok:true, why:"Same feeling, more useful meaning."},
+     {t:"“I must not be nervous.”", why:"This tries to suppress the feeling."},
+     {t:"“My racing heart means my body is ready. I’m excited.”", ok:true, why:"It keeps the same feeling but gives it a more useful meaning."},
      {t:"“I’ll cancel the talk if I feel any worse than I do now.”", why:"Avoidance keeps fear going."},
-     {t:"“It will definitely go badly, so I’d better lower my hopes.”", why:"Fortune telling."}]},
+     {t:"“It will definitely go badly, so I’d better lower my hopes.”", why:"This is fortune telling, which means predicting a bad result."}]},
    {id:"a1u12-q45", lesson:"a1u12-l8", level:2, q:"In Savitsky and Gilovich (2003), what were the most helpful speakers told?", options:[
      {t:"That feeling nervous is normal, and that most speakers feel it too", why:"That group didn’t do as well."},
      {t:"That their nervousness was much less visible than they thought", ok:true, why:"The informed group did best."},
@@ -2160,14 +2160,14 @@ ICA.addUnit({
      {t:"Fear ladders should only have one step", why:"They have several."},
      {t:"She should rate it 0 out of 10, so that she doesn’t worry about it before the big day", why:"Ratings should be honest."}]},
    {id:"a1u12-q47", lesson:"a1u12-l8", level:2, q:"What is a fair summary of the 2023 cyclic sighing study?", options:[
-     {t:"It proves breathing cures speaking anxiety", why:"It is too strong: it wasn’t about speaking."},
-     {t:"Five minutes a day for a month improved mood more than mindfulness meditation", ok:true, why:"One study, not about speaking, but promising."},
-     {t:"Breathing exercises are dangerous", why:"Not its finding."},
+     {t:"It proves breathing cures speaking anxiety", why:"That is too strong, and the study wasn’t about speaking."},
+     {t:"Five minutes a day for a month improved mood more than mindfulness meditation", ok:true, why:"It is one study, and it wasn’t about speaking, but the result is promising."},
+     {t:"Breathing exercises are dangerous", why:"That was not its finding."},
      {t:"It found no effect at all, for any of the breathing exercises or for meditation", why:"It found effects."}]},
    {id:"a1u12-q48", lesson:"a1u12-l8", level:2, q:"A friend asks whether she should take something to calm her nerves before a big speech. What is the best reply, following this lesson?", options:[
      {t:"Recommend a medicine that a friend once took before her own speech", why:"This course gives no advice about medicine."},
-     {t:"“Ask a doctor. Meanwhile, try small steps and slow breathing.”", ok:true, why:"Refers medicine questions to a doctor and offers methods from the lesson."},
-     {t:"“Have a glass of wine first; it will relax you.”", why:"Not advice from this lesson."},
+     {t:"“Ask a doctor. Meanwhile, try small steps and slow breathing.”", ok:true, why:"It sends medicine questions to a doctor and offers methods from the lesson."},
+     {t:"“Have a glass of wine first; it will relax you.”", why:"This is not advice from this lesson."},
      {t:"“That sounds like an anxiety disorder; you should get it treated.”", why:"We can’t diagnose anyone."}]},
    /* ---- Lesson 9 ---- */
    {id:"a1u12-q49", lesson:"a1u12-l9", level:1, q:"What is retrieval practice?", options:[
@@ -2176,17 +2176,17 @@ ICA.addUnit({
      {t:"Recording yourself, then watching the video ten times in a row", why:"That is not retrieval practice."},
      {t:"Practicing with your slides only, without saying the words", why:"That is not the meaning."}]},
    {id:"a1u12-q50", lesson:"a1u12-l9", level:2, q:"Hye-jin has a talk on Friday. Which plan best uses spaced practice?", options:[
-     {t:"Three hours on Thursday night", why:"All at once."},
-     {t:"One run on Tuesday, one on Wednesday, one on Thursday", ok:true, why:"Practice spread over days."},
-     {t:"Six runs in a row on Friday morning, just before she leaves home for the talk", why:"Crowded together."},
-     {t:"No practice, to sound natural", why:"Not supported."}]},
+     {t:"Three hours on Thursday night", why:"This puts all the practice in one block."},
+     {t:"One run on Tuesday, one on Wednesday, one on Thursday", ok:true, why:"The practice is spread over several days."},
+     {t:"Six runs in a row on Friday morning, just before she leaves home for the talk", why:"The runs are crowded together in one morning."},
+     {t:"No practice, to sound natural", why:"The research doesn’t support skipping practice."}]},
    {id:"a1u12-q51", lesson:"a1u12-l9", level:2, q:"According to Smith and Frymier (2006), which practice audience helped most?", options:[
      {t:"No audience", why:"Practicing alone did worse."},
      {t:"One person", why:"Larger audiences helped more."},
      {t:"Four or more people", ok:true, why:"Larger practice audiences went with higher scores."},
      {t:"A pet", why:"Not tested; and *Exploring Public Speaking* suggests a human listener."}]},
    {id:"a1u12-q52", lesson:"a1u12-l9", level:1, q:"What does Rose mean by preparing “like a car, not a train”?", options:[
-     {t:"Practice while driving, so the talk becomes automatic", why:"A picture, not a place."},
+     {t:"Practice while driving, so the talk becomes automatic", why:"The car is a picture, not a place to practice."},
      {t:"Know the route and turns, and be able to adjust", ok:true, why:"A train can’t go around a rock; a car can."},
      {t:"Speak quickly", why:"That is not the meaning."},
      {t:"Learn every word of the script so you never have to think while you are speaking", why:"That is the train."}]},
@@ -2196,25 +2196,25 @@ ICA.addUnit({
      {t:"Cut the ending", why:"Every talk needs a clear ending."},
      {t:"Stop rehearsing, because rehearsing makes some parts of a talk better than others", why:"Rehearsal helps; it needs to cover the hard parts."}]},
    {id:"a1u12-q54", lesson:"a1u12-l9", level:2, q:"Which is part of a dress rehearsal for a video talk?", options:[
-     {t:"Practicing while lying on the sofa, reading from your phone screen", why:"Not like the real conditions."},
+     {t:"Practicing while lying on the sofa, reading from your phone screen", why:"This is not like the real conditions."},
      {t:"Using the same camera, headset and screen sharing as on the day", ok:true, why:"Copy the real conditions."},
      {t:"Skipping the slides", why:"Use them if you will use them."},
      {t:"Reading silently", why:"That is not practice out loud."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u12-q55", lesson:"a1u12-l10", level:1, q:"What is a backtrack summary?", options:[
-     {t:"Starting the talk again from the beginning", why:"Not needed, and not a summary."},
+     {t:"Starting the talk again from the beginning", why:"This is not needed, and it is not a summary."},
      {t:"Summing up what you’ve said so far", ok:true, why:"It helps listeners and helps you find your place."},
      {t:"A list of sources at the end of a talk", why:"That is not the meaning."},
      {t:"An apology", why:"That is not the meaning."}]},
    {id:"a1u12-q56", lesson:"a1u12-l10", level:2, q:"Ivan loses his place. Which response follows this lesson best?", options:[
      {t:"“Sorry, sorry, I’m so bad at this, I knew this would happen to me.”", why:"A long apology makes it bigger."},
-     {t:"[pause, breath] “So, as I was saying, the hall is booked for June.”", ok:true, why:"Pause, breathe, repeat."},
-     {t:"“Um, um, um, um…”", why:"Fillers instead of a calm pause."},
+     {t:"[pause, breath] “So, as I was saying, the hall is booked for June.”", ok:true, why:"He pauses, breathes and picks up from his last point."},
+     {t:"“Um, um, um, um…”", why:"These are fillers instead of a calm pause."},
      {t:"He walks off the stage", why:"Recovery moves usually work."}]},
    {id:"a1u12-q57", lesson:"a1u12-l10", level:2, q:"You forget the word “stapler” in a meeting. What is the best move?", options:[
      {t:"Stop and wait until you remember", why:"That can take a while."},
      {t:"“the small machine that joins papers with a metal clip”", ok:true, why:"Describe it and keep going."},
-     {t:"Change the subject completely and hope that nobody notices", why:"Not needed; describe the word instead."},
+     {t:"Change the subject completely and hope that nobody notices", why:"Changing the subject is not needed. Describe the word instead."},
      {t:"Apologize for your English and explain that you are tired today", why:"Describing words is normal for everyone."}]},
    {id:"a1u12-q58", lesson:"a1u12-l10", level:1, q:"To the audience, what does a three-second pause usually look like?", options:[
      {t:"A disaster", why:"That is how it can feel to you."},
@@ -2223,28 +2223,28 @@ ICA.addUnit({
      {t:"The end of the talk", why:"That is not usually what it shows."}]},
    {id:"a1u12-q59", lesson:"a1u12-l10", level:3, q:"Nour likes to memorize her talks word for word, but she often goes blank. What does this lesson suggest?", options:[
      {t:"Memorize them even more carefully", why:"One lost word can still break the chain."},
-     {t:"Learn the route with keywords and a clear structure, plus the opening and closing by heart", ok:true, why:"Easier to find your way back."},
+     {t:"Learn the route with keywords and a clear structure, plus the opening and closing by heart", ok:true, why:"With keywords and a structure, it is easier to find your way back."},
      {t:"Read every talk from a script", why:"That loses contact with listeners."},
      {t:"Stop giving talks, since memory problems show that she isn’t suited to speaking in public", why:"Blanks can happen to anyone."}]},
    {id:"a1u12-q60", lesson:"a1u12-l10", level:2, q:"In the middle of your talk, a loud phone rings. What should you do?", options:[
      {t:"Keep talking over it", why:"People can’t hear you."},
-     {t:"Pause, smile, wait, then repeat your last sentence", ok:true, why:"Calm, and it brings everyone back."},
-     {t:"Stop and ask, politely, who owns the phone that is ringing", why:"Puts someone on the spot."},
+     {t:"Pause, smile, wait, then repeat your last sentence", ok:true, why:"It is calm, and it brings everyone back."},
+     {t:"Stop and ask, politely, who owns the phone that is ringing", why:"That puts someone on the spot."},
      {t:"Start the talk again from the beginning, so that everyone can follow", why:"Not needed; repeating your last sentence is enough."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u12-q61", lesson:"a1u12-l11", level:1, q:"In this unit’s practice, how long can you plan before each impromptu topic?", options:[
-     {t:"Up to 20 seconds", ok:true, why:"Enough to choose a shape and a few keywords."},
+     {t:"Up to 20 seconds", ok:true, why:"That is enough to choose a shape and a few keywords."},
      {t:"Five minutes", why:"That is not impromptu."},
      {t:"No time at all", why:"A short plan helps."},
      {t:"A day", why:"That is prepared speaking."}]},
    {id:"a1u12-q62", lesson:"a1u12-l11", level:2, q:"Topic: “Your sports club won the league. Say a few words to the players.” Which shape fits best?", options:[
-     {t:"What, so what, now what", why:"Better for updates and problems."},
+     {t:"What, so what, now what", why:"That framework is better for updates and problems."},
      {t:"A short thank-you or toast: specific actions, the rest grouped, what it meant", ok:true, why:"It is an occasion speech."},
-     {t:"Past, present, future, starting with the history of the club since it was founded", why:"Too long and not the focus."},
+     {t:"Past, present, future, starting with the history of the club since it was founded", why:"The club’s history is too long, and it is not the focus."},
      {t:"PREP", why:"There is no opinion to argue."}]},
    {id:"a1u12-q63", lesson:"a1u12-l11", level:2, q:"Your nerves were 8 on topic 1 and 5 on topic 5. What does lesson 8 suggest is happening?", options:[
      {t:"Chance: ratings always go up and down from one take to the next", why:"It may be partly chance, but it fits a known pattern."},
-     {t:"Repeated exposure: fear tends to drop as you keep speaking", ok:true, why:"The same pattern as graded exposure, in one sitting."},
+     {t:"Repeated exposure: fear tends to drop as you keep speaking", ok:true, why:"It is the same pattern as graded exposure, in one sitting."},
      {t:"You stopped caring", why:"That is not the likely reason."},
      {t:"The later topics were easier, so the ratings don’t mean anything at all", why:"Some topics may be easier, but the pattern is common."}]},
    {id:"a1u12-q64", lesson:"a1u12-l11", level:1, q:"Why repeat the starting recording at the end of the unit?", options:[
@@ -2254,12 +2254,12 @@ ICA.addUnit({
      {t:"To replace the first take", why:"Keep both to compare."}]},
    {id:"a1u12-q65", lesson:"a1u12-l11", level:3, q:"Comparing your two takes, you hear a clearer ending but the same rushed turning point. What is the best next step?", options:[
      {t:"Decide that the unit didn’t work for you, since your nerves are still there today", why:"A clearer ending is real progress."},
-     {t:"Choose one goal, such as slowing down at the turning point, and practice it", ok:true, why:"One specific goal at a time."},
-     {t:"Start the whole unit again from lesson 1, and redo every task before trying anything new", why:"Not needed; focus on one thing."},
+     {t:"Choose one goal, such as slowing down at the turning point, and practice it", ok:true, why:"It works on one specific goal at a time."},
+     {t:"Start the whole unit again from lesson 1, and redo every task before trying anything new", why:"That is not needed. Focus on one thing."},
      {t:"Stop recording yourself", why:"Recordings show progress."}]},
    {id:"a1u12-q66", lesson:"a1u12-l11", level:2, q:"Which habit does lesson 11 suggest for keeping impromptu skills?", options:[
      {t:"Waiting for real situations only", why:"Regular practice helps more."},
-     {t:"Using the Speaking Lab’s “Impromptu topic” card two or three times a week", ok:true, why:"Short, regular practice."},
+     {t:"Using the Speaking Lab’s “Impromptu topic” card two or three times a week", ok:true, why:"It gives short, regular practice."},
      {t:"Memorizing ten good answers word for word, so you always have one ready to use", why:"Impromptu means unplanned; learn shapes instead."},
      {t:"Avoiding unplanned questions for a few months, until you feel more confident", why:"Avoidance keeps nerves high."}]}
   ]

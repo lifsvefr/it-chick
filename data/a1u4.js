@@ -37,24 +37,24 @@ ICA.addUnit({
      {t:"“It’s on Friday, not THURS-day.”", why:"This contrasts two days."},
      {t:"“It’s the SPRING sale, not the summer one.”", why:"This contrasts two sales."}]},
    {id:"a1u4-cp07", lesson:"a1u4-l7", level:2, q:"Which detail most needs careful speech?", options:[
-     {t:"“Nice to see you!”", why:"Predictable."},
-     {t:"“Have a good one.”", why:"Predictable."},
+     {t:"“Nice to see you!”", why:"This greeting is predictable, so listeners can follow it even when it is said quickly."},
+     {t:"“Have a good one.”", why:"This goodbye is predictable, so listeners can follow it even when it is said quickly."},
      {t:"“Your code is X7Q.”", ok:true, why:"A code can’t be predicted from context."},
-     {t:"“How are things?”", why:"Predictable small talk."}]},
+     {t:"“How are things?”", why:"This is predictable small talk, so relaxed speech is fine here."}]},
    {id:"a1u4-cp08", lesson:"a1u4-l8", level:2, q:"A trainer says, “You’ll need a laptop, a charger, and a notebook,” with a rise on “notebook”. What might listeners think?", options:[
      {t:"That the list is complete", why:"A fall would show that."},
      {t:"That there may be more items", ok:true, why:"A rise on the last item makes the list sound open."},
      {t:"That the trainer is angry", why:"Pitch at the end of a list doesn’t show anger."},
      {t:"That it is a choice question", why:"It is a list, not a question."}]},
    {id:"a1u4-cp09", lesson:"a1u4-l9", level:1, q:"Which practice plan fits lesson 9?", options:[
-     {t:"Five minutes most days: warm-up, two drills, one twister, one real sentence", ok:true, why:"Short, regular and aimed at your own risks."},
+     {t:"Five minutes most days: warm-up, two drills, one twister, one real sentence", ok:true, why:"This is right because the practice is short, regular and aimed at your own risks."},
      {t:"One long session a month", why:"Spread-out practice works better."},
      {t:"Only tongue twisters, as fast as possible, for half an hour once a week before work", why:"Speed comes after accuracy."},
      {t:"Only listening, no speaking", why:"Articulation needs the mouth to practice."}]},
    {id:"a1u4-cp10", lesson:"a1u4-l10", level:3, q:"On a phone call, Sven spells his booking code “B-D-P-3”, and the agent writes “D-B-T-3”. What would have prevented this?", options:[
      {t:"Saying the code faster", why:"Speed makes letters harder to tell apart."},
      {t:"Saying it louder", why:"Loudness doesn’t separate similar letter names."},
-     {t:"Bravo, Delta, Papa, three, then a check-back", ok:true, why:"A word for each letter, then the agent reads it back."},
+     {t:"Bravo, Delta, Papa, three, then a check-back", ok:true, why:"A word for each letter keeps similar letters apart, and the check-back catches any mistake."},
      {t:"Writing it in an email after the call, so the agent can check it later", why:"That may help later, but doesn’t fix the call."}]},
    {id:"a1u4-cp11", lesson:"a1u4-l11", level:2, q:"Which three things should you check in your marked news brief?", options:[
      {t:"Every word is in capitals, and there are no breaks", why:"Then nothing stands out and there are no groups."},
@@ -1892,7 +1892,7 @@ ICA.addUnit({
      {t:"The -ed endings: walked (t) and waited (id)", ok:true, why:"The missing endings make the verbs sound present."}]},
    {id:"a1u4-q15", lesson:"a1u4-l3", level:1, q:"What is back-chaining?", options:[
      {t:"Reading a whole sentence backward, from the last word to the first", why:"Back-chaining builds a word from its last sound, not a sentence backward."},
-     {t:"Building a word from the last sound toward the start", ok:true, why:"s, ks, sks, asks: the ending gets the most practice."},
+     {t:"Building a word from the last sound toward the start", ok:true, why:"For example, you build “asks” as s, ks, sks, asks, so the ending gets the most practice."},
      {t:"Repeating after a model", why:"That is shadowing."},
      {t:"Linking a consonant to the next vowel", why:"That is linking."}]},
    {id:"a1u4-q16", lesson:"a1u4-l3", level:2, q:"Haruka says “desk” as “desuku”. Which tip from the lesson helps most?", options:[
@@ -1913,7 +1913,7 @@ ICA.addUnit({
    /* ---- Lesson 4 ---- */
    {id:"a1u4-q19", lesson:"a1u4-l4", level:1, q:"In “banana”, which syllable has a full vowel?", options:[
      {t:"The first", why:"It is a weak schwa."},
-     {t:"The middle", ok:true, why:"ba-NA-na: the stressed syllable gets the full vowel."},
+     {t:"The middle", ok:true, why:"The word is said ba-NA-na, and only the stressed syllable gets the full vowel."},
      {t:"The last", why:"It is a weak schwa."},
      {t:"All three", why:"Only the stressed syllable is full."}]},
    {id:"a1u4-q20", lesson:"a1u4-l4", level:2, q:"Nadia’s vowels all sound alike when she is tired, and people ask her to repeat. What is most likely happening?", options:[
@@ -1982,14 +1982,14 @@ ICA.addUnit({
      {t:"On “Breakfast”", why:"Breakfast was in the question; it isn’t new."},
      {t:"On “eight”", ok:true, why:"The time is the new, contrasting information."},
      {t:"On “is”", why:"“is” is not the contrast here."},
-     {t:"On “at”", why:"A function word, not the contrast."}]},
+     {t:"On “at”", why:"“At” is a function word, and it is not the contrast."}]},
    {id:"a1u4-q33", lesson:"a1u4-l6", level:1, q:"Which word is usually the focus of a thought group when everything is new?", options:[
      {t:"The first word", why:"The first word is often a function word."},
      {t:"The last function word", why:"Function words are usually light."},
      {t:"The longest word", why:"Length doesn’t decide focus."},
      {t:"The last content word", ok:true, why:"By default, the last content word carries the focus."}]},
    {id:"a1u4-q34", lesson:"a1u4-l6", level:2, q:"Which version is marked best for reading aloud?", options:[
-     {t:"Our OF-fice / will be CLOSED / on MON-day, / May the FIFTH.", ok:true, why:"Breaks between meaningful parts, one focus each, and the date kept together."},
+     {t:"Our OF-fice / will be CLOSED / on MON-day, / May the FIFTH.", ok:true, why:"The breaks come between meaningful parts, each part has one focus word, and the date stays together."},
      {t:"Our / office will be closed on / Monday May the / fifth.", why:"Breaks split units and there are no focus words."},
      {t:"Every word in capitals, with no breaks", why:"Every word stressed means none stands out, and there are no groups."},
      {t:"Our office will be closed on Monday, May the fifth.", why:"There are no marks at all."}]},
@@ -2005,13 +2005,13 @@ ICA.addUnit({
      {t:"Between two clauses", why:"That is a good place."}]},
    /* ---- Lesson 7 ---- */
    {id:"a1u4-q37", lesson:"a1u4-l7", level:1, q:"Which is an example of a reduced form?", options:[
-     {t:"“wanna” for “want to”", ok:true, why:"A short, relaxed form of a group of words."},
+     {t:"“wanna” for “want to”", ok:true, why:"This is right because “wanna” is a short, relaxed form of a group of words."},
      {t:"“want” said with a full vowel", why:"That is a full form."},
      {t:"“cannot” as one word", why:"That is a full form."},
      {t:"Spelling “want” aloud", why:"That is spelling, not reduction."}]},
    {id:"a1u4-q38", lesson:"a1u4-l7", level:2, q:"Which part of this sentence needs careful speech? “Hey, the dentist can’t see you on Monday.”", options:[
      {t:"“Hey”", why:"It is a predictable greeting."},
-     {t:"“the dentist”", why:"Known information; the negative matters more."},
+     {t:"“the dentist”", why:"This is known information, so it needs less care than the negative."},
      {t:"“can’t”", ok:true, why:"If the negative is lost, the meaning flips."},
      {t:"“you”", why:"It is a function word, so it is usually light."}]},
    {id:"a1u4-q39", lesson:"a1u4-l7", level:3, q:"On a weak phone line, Emre says “I can’t make the eight o’clock meeting.” His manager replies “Great, see you at eight!” What is the best next step?", options:[
@@ -2023,7 +2023,7 @@ ICA.addUnit({
      {t:"A sound disappears", why:"That is elision."},
      {t:"A small word gets a weak vowel", why:"That is a weak form."},
      {t:"A sound changes to fit the next sound", why:"That is assimilation."},
-     {t:"A final sound joins the next word", ok:true, why:"“turn_it_off”."}]},
+     {t:"A final sound joins the next word", ok:true, why:"For example, in “turn it off” the n joins “it” and the t joins “off”, so the words run together."}]},
    {id:"a1u4-q41", lesson:"a1u4-l7", level:2, q:"Which situation suits relaxed speech best?", options:[
      {t:"Giving a new client your account number", why:"Numbers need careful speech."},
      {t:"Chatting about the weekend with a coworker", ok:true, why:"Predictable small talk can be relaxed."},
@@ -2031,7 +2031,7 @@ ICA.addUnit({
      {t:"Telling a patient not to drive after a medicine", why:"A negative instruction needs care."}]},
    {id:"a1u4-q42", lesson:"a1u4-l7", level:2, q:"Is relaxed connected speech a sign of lazy or unclear speech?", options:[
      {t:"Yes, always", why:"It is how fluent speakers of many accents talk."},
-     {t:"No: it is normal, but key details still need care", ok:true, why:"Relax where listeners can predict; keep where they must catch it."},
+     {t:"No: it is normal, but key details still need care", ok:true, why:"Relaxed speech is fine where listeners can predict the words, but key details need careful speech."},
      {t:"Only in American English", why:"Connected speech happens in all accents."},
      {t:"Only when the speaker is tired or not paying attention to the listener", why:"It is a normal feature of fluent speech."}]},
    /* ---- Lesson 8 ---- */
@@ -2056,10 +2056,10 @@ ICA.addUnit({
      {t:"A clear final fall and a closing phrase", ok:true, why:"She keeps her accent and signals clearly when she has finished."},
      {t:"Speak more quietly at the end", why:"That makes the last words harder to hear."}]},
    {id:"a1u4-q47", lesson:"a1u4-l8", level:2, q:"Which line most likely rises in the middle and falls at the end?", options:[
-     {t:"“Where’s the station?”", why:"A short wh-question, usually one fall."},
-     {t:"“If it rains, we’ll meet inside.”", ok:true, why:"“If it rains” rises (more to come), and the end falls."},
-     {t:"“Thank you all for coming.”", why:"A short statement, usually one fall."},
-     {t:"“Are you ready to order?”", why:"A short yes/no question, usually one rise."}]},
+     {t:"“Where’s the station?”", why:"This is a short wh-question, so it usually has one fall."},
+     {t:"“If it rains, we’ll meet inside.”", ok:true, why:"“If it rains” rises to show that more is coming, and the end falls."},
+     {t:"“Thank you all for coming.”", why:"This is a short statement, so it usually has one fall."},
+     {t:"“Are you ready to order?”", why:"This is a short yes/no question, so it usually has one rise."}]},
    {id:"a1u4-q48", lesson:"a1u4-l8", level:2, q:"Are rise and fall patterns in English fixed rules?", options:[
      {t:"Yes: every yes/no question must rise", why:"Yes/no questions can also fall."},
      {t:"No: they are tendencies that vary", ok:true, why:"Focus on the cases where the pattern changes the meaning."},
@@ -2068,7 +2068,7 @@ ICA.addUnit({
    /* ---- Lesson 9 ---- */
    {id:"a1u4-q49", lesson:"a1u4-l9", level:1, q:"What is the first step of the speed ladder?", options:[
      {t:"Say the line as fast as possible", why:"Speed comes last."},
-     {t:"Say the line slowly, with every sound correct", ok:true, why:"Accuracy first, then speed."},
+     {t:"Say the line slowly, with every sound correct", ok:true, why:"The ladder starts with accuracy, and speed comes later."},
      {t:"Whisper the line", why:"Whispering isn’t a step of the ladder."},
      {t:"Listen to a model ten times before saying anything at all", why:"Listening helps, but the ladder starts with slow, correct speech."}]},
    {id:"a1u4-q50", lesson:"a1u4-l9", level:2, q:"Mei’s endings are clear but her l and r merge. Which drill should she choose?", options:[
@@ -2088,7 +2088,7 @@ ICA.addUnit({
      {t:"A copy of the whole recording, saved with the date and time", why:"The log is short notes, not recordings."}]},
    {id:"a1u4-q53", lesson:"a1u4-l9", level:3, q:"Femi practices “Red leather, yellow leather” for 30 minutes once a week, as fast as he can. His l and r are no better. What should he change?", options:[
      {t:"Choose a harder twister with even more l and r sounds, and keep practicing it as fast as he can", why:"Difficulty isn’t the problem; the method is."},
-     {t:"Five minutes most days, slow and correct first, stepping down when a sound slips", ok:true, why:"Short, regular, correct practice on the speed ladder."},
+     {t:"Five minutes most days, slow and correct first, stepping down when a sound slips", ok:true, why:"This is right because it is short, regular, correct practice that follows the speed ladder."},
      {t:"Stop practicing l and r", why:"The sounds can improve with better practice."},
      {t:"Practice even faster", why:"Fast, wrong practice trains the wrong movement."}]},
    {id:"a1u4-q54", lesson:"a1u4-l9", level:2, q:"When shadowing a model line, what should you copy?", options:[
@@ -2114,13 +2114,13 @@ ICA.addUnit({
      {t:"“hash”", why:"That is “#”."}]},
    {id:"a1u4-q58", lesson:"a1u4-l10", level:2, q:"Which is the clearest way to give the phone number 555-0163?", options:[
      {t:"“Five hundred fifty-five, one six three”", why:"Phone numbers are said digit by digit."},
-     {t:"“Five five five / oh one six three”", ok:true, why:"Digits in groups, with a short break."},
+     {t:"“Five five five / oh one six three”", ok:true, why:"It says the digits in groups with a short break, which makes the number easy to follow."},
      {t:"“Five, five, five, zero, one, six, three”, each after a long pause", why:"Long pauses remove the helpful groups."},
      {t:"“Fivefivefiveohonesixthree”", why:"One stream is hard to remember."}]},
    {id:"a1u4-q59", lesson:"a1u4-l10", level:3, q:"A caller reads back “Fifty guests, Saturday the twelfth”. It should be fifteen guests, on Saturday the twelfth. What is the best correction?", options:[
      {t:"“No, that’s wrong.”", why:"It doesn’t say what is wrong."},
      {t:"“Fifteen guests, Saturday the twelfth.” said with equal stress", why:"The caller has to compare everything to find the change."},
-     {t:"“Almost: fif-TEEN guests. One five.”", ok:true, why:"Focus on the change, plus the digits as a check."},
+     {t:"“Almost: fif-TEEN guests. One five.”", ok:true, why:"It puts the focus on the change, and the digits give the caller a second check."},
      {t:"“Never mind, fifty is fine.”", why:"That accepts a wrong number."}]},
    {id:"a1u4-q60", lesson:"a1u4-l10", level:2, q:"Why does the lesson suggest saying “Kim is my family name”?", options:[
      {t:"Because family names are always first", why:"The order differs between languages."},
@@ -2134,7 +2134,7 @@ ICA.addUnit({
      {t:"Keep the ending, which sounds like t", ok:true, why:"Bold letters are a reminder to keep an ending."},
      {t:"Say it with rising pitch, as if asking a question", why:"Arrows show pitch."}]},
    {id:"a1u4-q62", lesson:"a1u4-l11", level:2, q:"Before the final take, Kenji rehearses the news brief eight times and sounds flat. What would have helped?", options:[
-     {t:"Two or three rehearsals, then the take", ok:true, why:"Enough to fix problems while the reading still sounds fresh."},
+     {t:"Two or three rehearsals, then the take", ok:true, why:"Two or three rehearsals are enough to fix problems while the reading still sounds fresh."},
      {t:"More rehearsals, until every word is perfect", why:"He already did too many."},
      {t:"No warm-up", why:"A warm-up helps."},
      {t:"Reading it silently a few more times", why:"Silent reading doesn’t train the mouth."}]},

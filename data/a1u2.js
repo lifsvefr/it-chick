@@ -1943,9 +1943,9 @@ ICA.addUnit({
      {t:"“I won’t have any wandering thoughts during the call.”", why:"Nobody can promise that; the skill is noticing and returning."}]},
    /* Lesson 3 */
    {id:"a1u2-q13", lesson:"a1u2-l3", level:1, q:"Which of these is NOT one of Rogers and Farson’s three habits of active listening?", options:[
-     {t:"Listen for total meaning", why:"This is one of their three: content and feeling."},
-     {t:"Respond to the feelings you hear", why:"This is one of their three."},
-     {t:"Note all cues", why:"This is one of their three: tone, hesitation, face."},
+     {t:"Listen for total meaning", why:"This is one of their three habits: you listen for both the content and the feeling."},
+     {t:"Respond to the feelings you hear", why:"This is one of their three habits."},
+     {t:"Note all cues", why:"This is one of their three habits: you notice cues like tone, hesitation and facial expression."},
      {t:"Correct mistakes", ok:true, why:"Correcting is not part of their method; it can block the speaker."}]},
    {id:"a1u2-q14", lesson:"a1u2-l3", level:2, q:"Ming says: “I’ve been doing two people’s jobs since Carla left, and nobody has said thank you.” Which response reflects **both** content and feeling?", options:[
      {t:"“Two jobs since Carla left, and no thanks. That must feel really unfair.”", ok:true, why:"It restates the facts and names a likely feeling."},
@@ -2146,7 +2146,7 @@ ICA.addUnit({
    {id:"a1u2-q52", lesson:"a1u2-l9", level:3, q:"A meeting ends with: “Great, so the video will be done soon.” You’re the note-taker. What should you do?", options:[
      {t:"Write “video soon” and close the meeting", why:"It has no owner or date, which is how tasks get lost."},
      {t:"Ask: “Who’s doing the video, and by when?”", ok:true, why:"It turns a vague intention into an action item."},
-     {t:"Assume the person who mentioned it will do it", why:"That is an assumption; ask."},
+     {t:"Assume the person who mentioned it will do it", why:"That is an assumption, so it is better to ask."},
      {t:"Leave it out of the notes", why:"It was discussed; recording it as an open question is better than losing it."}]},
    {id:"a1u2-q53", lesson:"a1u2-l9", level:2, q:"What is the main risk of the “verbatim trap”?", options:[
      {t:"You fall behind and stop thinking about meaning", ok:true, why:"Copying words takes the place of understanding them, and you miss what comes next."},

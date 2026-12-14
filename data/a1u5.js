@@ -1585,8 +1585,8 @@ ICA.addUnit({
      {t:"“It works, but only with staff who are new.”", why:"No research supports that."},
      {t:"“It’s true, but only in Western countries.”", why:"The cue doesn’t work reliably anywhere."}]},
    {id:"a1u5-cp04", lesson:"a1u5-l3", level:2, q:"At a farewell party, Malik tells a funny story about a retiring colleague with a completely blank face. Guests aren’t sure whether to laugh. Why?", options:[
-     {t:"His face gave no signal to laugh", ok:true, why:"Face helps show the message is a joke."},
-     {t:"Blank faces are rude in every culture", why:"Not always rude; here it simply didn’t fit."},
+     {t:"His face gave no signal to laugh", ok:true, why:"A face helps show that a story is a joke."},
+     {t:"Blank faces are rude in every culture", why:"Blank faces are not always rude. Here, a blank face simply didn’t fit a funny story."},
      {t:"Stories shouldn’t be told at parties", why:"Stories fit parties well."},
      {t:"He used a Duchenne smile", why:"He didn’t smile at all."}]},
    {id:"a1u5-cp05", lesson:"a1u5-l4", level:2, q:"Which gesture would help a listener most when you say, “Fold the paper in half, then in half again”?", options:[
@@ -1617,7 +1617,7 @@ ICA.addUnit({
    {id:"a1u5-cp10", lesson:"a1u5-l8", level:3, q:"A nervous, honest employee is questioned about missing money. Her fear makes her look guilty to the manager. What is this called, and what helps?", options:[
      {t:"The Othello error; look at facts", ok:true, why:"Fear of not being believed can look like guilt."},
      {t:"A display rule; ask her to smile", why:"The problem is the manager’s reading, not her face."},
-     {t:"Postural congruence; copy her posture", why:"Unrelated to the error."},
+     {t:"Postural congruence; copy her posture", why:"Postural congruence is about matching posture, and it has nothing to do with this error."},
      {t:"Expectancy violation; stand further away from her while asking", why:"Distance isn’t the issue."}]},
    {id:"a1u5-cp11", lesson:"a1u5-l9", level:2, q:"At 4 p.m., Dalia’s office window shines straight into her camera from behind her. What should she do for her 4:30 call?", options:[
      {t:"Face the window or close the blind", ok:true, why:"This removes the backlighting."},
@@ -1756,7 +1756,7 @@ ICA.addUnit({
      {t:"A written note to the speaker", why:"That is verbal."},
      {t:"A recording of your voice", why:"That is a sound file, not a body signal."}]},
    {id:"a1u5-q04", lesson:"a1u5-l1", level:2, q:"Nikos is giving directions by phone. Which sentence should he change?", options:[
-     {t:"“Turn right at the post office, then keep going.”", why:"Clear without seeing him."},
+     {t:"“Turn right at the post office, then keep going.”", why:"The listener can follow this sentence without seeing him."},
      {t:"“The entrance is a bit further, over that way.”", ok:true, why:"“Over that way” needs a pointing hand. He should name a direction or landmark."},
      {t:"“Walk for about three minutes along the main road.”", why:"A distance in minutes works on the phone."},
      {t:"“It’s opposite the park, next to the bakery.”", why:"A landmark works without seeing him."}]},
@@ -1814,7 +1814,7 @@ ICA.addUnit({
      {t:"Rolling her eyes", why:"That would suggest she doesn’t take it seriously."}]},
    {id:"a1u5-q15", lesson:"a1u5-l3", level:2, q:"A student frowns while the teacher explains a formula. What is the best first reading?", options:[
      {t:"The student is angry with the teacher", why:"A frown has many causes."},
-     {t:"Maybe concentration or confusion; ask", ok:true, why:"Faces need context; a question checks."},
+     {t:"Maybe concentration or confusion; ask", ok:true, why:"A frown needs context before you can read it, and a question lets you check."},
      {t:"The student is bored and has stopped listening", why:"A frown doesn’t usually show boredom."},
      {t:"The student understands it all perfectly", why:"Nothing in a frown shows that."}]},
    {id:"a1u5-q16", lesson:"a1u5-l3", level:1, q:"Before a hard phone call, Bilal smiles on purpose for a minute to feel better. What can he realistically expect?", options:[
@@ -1825,7 +1825,7 @@ ICA.addUnit({
    {id:"a1u5-q17", lesson:"a1u5-l3", level:3, q:"An app claims to tell a job candidate’s feelings from a short video of their face. What is the main problem with this claim?", options:[
      {t:"Video cameras can’t show faces clearly enough to judge", why:"Cameras show faces well; the problem is what faces mean."},
      {t:"A face alone isn’t a reliable readout of feelings", ok:true, why:"The same face can mean different things in different situations."},
-     {t:"Candidates always smile in interviews, whatever they feel", why:"Not always; and smiles have many meanings anyway."},
+     {t:"Candidates always smile in interviews, whatever they feel", why:"Candidates don’t always smile, and a smile can have many meanings anyway."},
      {t:"Faces hardly move at all during job interviews", why:"Faces move; the movements are hard to interpret."}]},
    {id:"a1u5-q18", lesson:"a1u5-l3", level:2, q:"Colleagues think Pita looks bored when he presents on video, though he enjoys it. What should he try?", options:[
      {t:"Turn off his camera", why:"That hides the problem but loses all face signals."},
@@ -1866,9 +1866,9 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"a1u5-q25", lesson:"a1u5-l5", level:1, q:"What is a home base for a speaker?", options:[
      {t:"The room where you practice your talk before the day", why:"In this unit, it is a body position."},
-     {t:"A balanced position you start from and return to", ok:true, why:"Feet hip-width, weight even, knees soft."},
+     {t:"A balanced position you start from and return to", ok:true, why:"You stand with your feet hip-width apart, your weight even and your knees soft."},
      {t:"The lectern you stand behind to speak", why:"A lectern is furniture, not a stance."},
-     {t:"The first slide you show at the start of a talk", why:"Not related to slides."}]},
+     {t:"The first slide you show at the start of a talk", why:"A home base has nothing to do with slides."}]},
    {id:"a1u5-q26", lesson:"a1u5-l5", level:2, q:"Bongani paces back and forth across the stage the whole talk. What should he do?", options:[
      {t:"Stand completely frozen", why:"Locked stillness also looks unnatural."},
      {t:"Move on transitions; be still for key lines", ok:true, why:"Purposeful movement shows structure."},
@@ -1903,13 +1903,13 @@ ICA.addUnit({
    {id:"a1u5-q32", lesson:"a1u5-l6", level:2, q:"In Hall’s zones, which is the usual distance for asking a store clerk a question?", options:[
      {t:"Intimate", why:"That is for close relationships."},
      {t:"Personal", why:"That is for friends."},
-     {t:"Social", ok:true, why:"About 4 to 12 feet (1.2 to 3.7 meters); everyday dealings with people you don’t know well."},
+     {t:"Social", ok:true, why:"The social zone is about 4 to 12 feet (1.2 to 3.7 meters). It is for everyday dealings with people you don’t know well."},
      {t:"Public", why:"That is for speaking to a group."}]},
    {id:"a1u5-q33", lesson:"a1u5-l6", level:3, q:"At a party, Kaveh keeps stepping closer and his new acquaintance keeps stepping back. What should Kaveh do?", options:[
      {t:"Keep following so the conversation stays friendly", why:"Following makes the other person more uncomfortable."},
      {t:"Stay put and let them set the distance", ok:true, why:"Letting them lead respects their comfort."},
-     {t:"Ask where they are from to explain the difference", why:"Assuming a cultural reason may stereotype; just adjust."},
-     {t:"End the conversation", why:"No need; a small adjustment solves it."}]},
+     {t:"Ask where they are from to explain the difference", why:"Guessing at a cultural reason may lead to a stereotype. It is better to simply adjust."},
+     {t:"End the conversation", why:"There is no need to end the conversation. A small adjustment solves the problem."}]},
    {id:"a1u5-q34", lesson:"a1u5-l6", level:2, q:"A study found that average comfortable distances with strangers differ between countries. How should you use a finding like this when you meet someone new?", options:[
      {t:"As a rough guide, while watching what this person does", ok:true, why:"Averages hide big differences between individuals."},
      {t:"To predict how close each person from a country will stand", why:"People inside every country differ."},
@@ -1922,7 +1922,7 @@ ICA.addUnit({
      {t:"You at a desk, volunteers in a corridor", why:"That blocks discussion."}]},
    {id:"a1u5-q36", lesson:"a1u5-l6", level:1, q:"What does expectancy violations theory say?", options:[
      {t:"Breaking distance expectations always ends badly, whoever does it", why:"It can end well or badly."},
-     {t:"It depends on how people see each other", ok:true, why:"From a friend, closeness can feel warm; from a rival, threatening."},
+     {t:"It depends on how people see each other", ok:true, why:"Closeness from a friend can feel warm, but the same closeness from a rival can feel threatening."},
      {t:"People never notice distance", why:"The theory says we do notice."},
      {t:"Distance matters only at work", why:"It applies everywhere."}]},
    /* ---- Lesson 7 ---- */
@@ -1969,7 +1969,7 @@ ICA.addUnit({
      {t:"Trust the video, as trained officers can do it", why:"Reviews found trained people also detect lies at about chance level."}]},
    {id:"a1u5-q45", lesson:"a1u5-l8", level:3, q:"Zainab, usually lively, is quiet in a meeting the day after her team lost a big client. What should her colleague do first?", options:[
      {t:"Decide she is angry at the team", why:"That is a guess about her feelings."},
-     {t:"Notice the change, then ask openly", ok:true, why:"Baseline, cluster, context, change, check."},
+     {t:"Notice the change, then ask openly", ok:true, why:"It follows the steps from the lesson. The colleague notices the baseline, the cluster, the context and the change, and then checks by asking."},
      {t:"Tell the manager she seems negative", why:"That turns a guess into a judgment."},
      {t:"Ignore it, since body signals never mean anything useful", why:"Signals are useful clues to check."}]},
    {id:"a1u5-q46", lesson:"a1u5-l8", level:2, q:"A colleague says, “I saw a tiny flash of fear on his face, so he’s hiding something.” What is the best reply?", options:[
@@ -1981,7 +1981,7 @@ ICA.addUnit({
      {t:"“You’re clearly upset with me about the meeting.”", why:"This states a guess as fact."},
      {t:"“You’ve been quiet. How are you?”", ok:true, why:"It describes what was seen and asks."},
      {t:"“Why are you sulking?”", why:"This names a feeling and accuses."},
-     {t:"“I know you don’t agree.”", why:"Mind-reading, not asking."}]},
+     {t:"“I know you don’t agree.”", why:"This guesses what the other person thinks instead of asking."}]},
    {id:"a1u5-q48", lesson:"a1u5-l8", level:1, q:"What is a cue cluster?", options:[
      {t:"Several signals together", ok:true, why:"Clusters tell you more than one cue."},
      {t:"A group of people standing together", why:"That is not the meaning."},
@@ -1995,7 +1995,7 @@ ICA.addUnit({
      {t:"A blurred background", why:"That is a background setting, not light."}]},
    {id:"a1u5-q50", lesson:"a1u5-l9", level:2, q:"Colleagues say Owen looks far away and tiny on calls, with lots of empty space above his head. What should he change?", options:[
      {t:"Raise the camera far above his head and tilt it down", why:"That makes him look smaller."},
-     {t:"Move closer; eyes one-third down", ok:true, why:"Less headroom, more face."},
+     {t:"Move closer; eyes one-third down", ok:true, why:"Moving closer leaves less empty space above his head and shows more of his face."},
      {t:"Turn on a virtual background", why:"That doesn’t change his size in the frame."},
      {t:"Hide self-view", why:"That changes what he sees, not what they see."}]},
    {id:"a1u5-q51", lesson:"a1u5-l9", level:2, q:"Before an important call, what should you check in your background?", options:[
@@ -2014,9 +2014,9 @@ ICA.addUnit({
      {t:"Behind you", why:"You couldn’t see them."},
      {t:"On a second screen to the side", why:"You would look away from the lens."}]},
    {id:"a1u5-q54", lesson:"a1u5-l9", level:2, q:"Why sit about an arm’s length from the camera?", options:[
-     {t:"So your face is readable, not huge", ok:true, why:"Too close looks big and jumpy; too far looks small."},
+     {t:"So your face is readable, not huge", ok:true, why:"If you sit too close, your face looks big and jumpy. If you sit too far away, it looks small."},
      {t:"To improve the internet connection", why:"Distance doesn’t affect the connection."},
-     {t:"Because most cameras can’t focus on anything closer than that", why:"Most can; the issue is how you look."},
+     {t:"Because most cameras can’t focus on anything closer than that", why:"Most cameras can focus closer than that. The real issue is how you look on screen."},
      {t:"To hide the background", why:"Sitting back usually shows more background."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u5-q55", lesson:"a1u5-l10", level:2, q:"In the two-take experiment, Ines had fewer mid-phrase “um”s with free hands. What does this most likely show?", options:[
@@ -2036,7 +2036,7 @@ ICA.addUnit({
      {t:"Because the tasks are different", why:"The task is the same."}]},
    {id:"a1u5-q58", lesson:"a1u5-l10", level:3, q:"Comparing his two takes, Teo finds he still shifts his weight but uses far better words for direction. What is the best next step?", options:[
      {t:"Work on everything from the unit at once, starting tomorrow", why:"One habit at a time is more realistic."},
-     {t:"Practice a home base for a week", ok:true, why:"One clear habit, practiced and checked."},
+     {t:"Practice a home base for a week", ok:true, why:"It focuses on one clear habit that he can practice and check."},
      {t:"Stop recording himself", why:"Recording shows progress."},
      {t:"Try a power pose instead", why:"It won’t fix shifting weight."}]},
    {id:"a1u5-q59", lesson:"a1u5-l10", level:2, q:"With free hands, Ruth said “the sink is about here” several times. What should she add?", options:[
