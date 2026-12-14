@@ -26,3 +26,8 @@ so the lab keeps them upright instead of faking a slant.
 
 All files are subsets (Latin letters and punctuation; for Noto, the script's own blocks) made from the Google Fonts
 OFL sources (the same sources the @fontsource packages use), converted to WOFF2. Subsetting is allowed by the OFL.
+
+Site fonts (Dec 2026, shared/fonts.css): Bricolage Grotesque (The Bricolage Grotesque Project Authors), JetBrains Mono
+(The JetBrains Mono Project Authors), Silkscreen (Jason Kottke), VT323 (Peter Hull), plus the Atkinson Hyperlegible
+(Braille Institute of America) and Comic Relief files above. All SIL Open Font License 1.1, subset to Latin ranges and
+converted to WOFF from the Google Fonts OFL sources.
