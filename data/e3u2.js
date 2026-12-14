@@ -31,7 +31,7 @@ ICA.addUnit({id:"e3u2",
             {lead:"In Unit 1 you learned the [[kana]]. From now on, Japanese is written the way Japanese people write it: hiragana, katakana and kanji, without romaji."},
             "Every kanji in this unit has small kana over it, called [[furigana]], so you can always read it: [学生]{がくせい} is read がくせい and means “student”. You don’t need to learn the kanji yet. Unit 4 teaches the N5 kanji, and the Kanji Lab has daily review decks.",
             "If reading kana still feels slow, that is normal. Go back to {{hiragana}} and {{katakana}} whenever you need to, and do a short kana review in the Kanji Lab each day. Speed comes from short, regular practice, not from one long session.",
-            "This unit teaches the polite style that ends in です and ます ([[desu-masu-tai]]). It is the safe choice with anyone you don’t know well: shop staff, teachers, colleagues, new neighbors. The casual style comes in Units 3 and 5.",
+            "This unit teaches the polite style that ends in です and ます ([[desu-masu-tai]]). It is the safe choice with anyone you don’t know well: store staff, teachers, colleagues, new neighbors. The casual style comes in Units 3 and 5.",
             {tip:"Forgetting is part of learning. You will meet every pattern in this unit again in exercises, in the Check questions and in later units. Each time you meet it again, it sticks a little better."}
           ]},
         {h:"The basic sentence: X は Y です",
@@ -159,7 +159,7 @@ ICA.addUnit({id:"e3u2",
           book:"In the app you hear: 「トビーさんは[学生]{がくせい}です。オーストラリア[人]{じん}です。」 What does the speaker say about Toby?"},
         {id:"e3u2-l1-x1",
           type:"mcq",
-          q:"Yến is meeting her new housemates for the first time. Which self-introduction is correct?",
+          q:"Yến is meeting her new roommates for the first time. Which self-introduction is correct?",
           options:[
             {t:"はじめまして。イエンです。よろしくおねがいします。", ok:true, why:"はじめまして for a first meeting, her name with です, and よろしくおねがいします to close."},
             {t:"はじめまして。イエンさんです。よろしくおねがいします。", why:"さん is only for other people’s names. About yourself, say イエンです."},
@@ -347,12 +347,12 @@ ICA.addUnit({id:"e3u2",
         {h:"Putting it together: at the dinner table",
           body:[
             "Here is a short conversation at Kamome House. Mariya and Rodrigo are getting to know each other at dinner.",
-            {ex:"まりや: 「ロドリゴさんはメキシコ[人]{じん}ですね。」\nロドリゴ: 「はい、そうです。まりやさんは[学生]{がくせい}ですか。」\nまりや: 「はい。[大学]{だいがく}の[二年生]{にねんせい}です。」\nロドリゴ: 「そうですか。[専攻]{せんこう}は[何]{なん}ですか。」\nまりや: 「[英語]{えいご}です。ロドリゴさんは？」\nロドリゴ: 「[私]{わたし}は[日本語]{にほんご}[学校]{がっこう}の[学生]{がくせい}です。」\n\nMariya: “You’re Mexican, right?” Rodrigo: “Yes, that’s right. Are you a student, Mariya?” Mariya: “Yes. I’m a second-year student at university.” Rodrigo: “I see. What’s your major?” Mariya: “English. And you?” Rodrigo: “I’m a student at a Japanese language school.”", label:"A conversation"}
+            {ex:"まりや: 「ロドリゴさんはメキシコ[人]{じん}ですね。」\nロドリゴ: 「はい、そうです。まりやさんは[学生]{がくせい}ですか。」\nまりや: 「はい。[大学]{だいがく}の[二年生]{にねんせい}です。」\nロドリゴ: 「そうですか。[専攻]{せんこう}は[何]{なん}ですか。」\nまりや: 「[英語]{えいご}です。ロドリゴさんは？」\nロドリゴ: 「[私]{わたし}は[日本語]{にほんご}[学校]{がっこう}の[学生]{がくせい}です。」\n\nMariya: “You’re Mexican, right?” Rodrigo: “Yes, that’s right. Are you a student, Mariya?” Mariya: “Yes. I’m a second-year college student.” Rodrigo: “I see. What’s your major?” Mariya: “English. And you?” Rodrigo: “I’m a student at a Japanese language school.”", label:"A conversation"}
           ]},
         {h:"What the dinner conversation shows",
           body:[
             "Mariya already thinks Rodrigo is Mexican, so she checks with **ね**, and he agrees with **はい、そうです**. Rodrigo’s **そうですか** means “I see”, not a question. In 「[専攻]{せんこう}は[何]{なん}ですか」 the question word [何]{なん} (what) stands where the answer goes: 「[英語]{えいご}です」. ([専攻]{せんこう} means a major, the main subject you study.)",
-            "「ロドリゴさんは？」 is a short way to ask “And you?”: the topic with は and a rising voice. Notice too the two uses of の: [大学]{だいがく}の[二年生]{にねんせい} (a second-year student at university) and [日本語]{にほんご}[学校]{がっこう}の[学生]{がくせい} (a student of a Japanese language school)."
+            "「ロドリゴさんは？」 is a short way to ask “And you?”: the topic with は and a rising voice. Notice too the two uses of の: [大学]{だいがく}の[二年生]{にねんせい} (a second-year college student) and [日本語]{にほんご}[学校]{がっこう}の[学生]{がくせい} (a student of a Japanese language school)."
           ]},
         {h:"Common mistakes",
           body:[
@@ -403,7 +403,7 @@ ICA.addUnit({id:"e3u2",
           book:"On paper: write the missing particle in the gap."},
         {id:"e3u2-l1-x5",
           type:"mcq",
-          q:"A new housemate asks you 「イエンさんは[先生]{せんせい}ですか。」. You are Yến, and you are a student, not a teacher. Which answer is right?",
+          q:"A new roommate asks you 「イエンさんは[先生]{せんせい}ですか。」. You are Yến, and you are a student, not a teacher. Which answer is right?",
           options:[
             {t:"いいえ、[先生]{せんせい}じゃありません。[学生]{がくせい}です。", ok:true, why:"いいえ, then the negative, then the correct information."},
             {t:"はい、そうです。", why:"This means “Yes, that’s right”: you would be saying you are a teacher."},
@@ -440,7 +440,7 @@ ICA.addUnit({id:"e3u2",
           book:"In the app you hear: 「まりやさんは[大学生]{だいがくせい}ですか。」 What is the speaker doing?"},
         {id:"e3u2-l1-x7",
           type:"spot",
-          q:"Mariya is at the bus stop, waiting for a new housemate she hasn’t met. Tap the lines with **a mistake**.",
+          q:"Mariya is at the bus stop, waiting for a new roommate she hasn’t met. Tap the lines with **a mistake**.",
           ask:"has a mistake",
           parts:[
             "Mariya: ",
@@ -583,7 +583,7 @@ ICA.addUnit({id:"e3u2",
             {ex:"「すみません、トイレはどこですか。」\n「あそこです。」\n“Excuse me, where’s the toilet?” “It’s over there.”", label:"Asking the way"},
             {ex:"「[駅]{えき}はどこですか。」\n「あの[銀行]{ぎんこう}の[隣]{となり}です。」\n“Where is the station?” “It’s next to that bank over there.”", label:"Another answer"},
             "The pattern X は どこですか (“Where is X?”) is one of the most useful in the language. Put the place you’re looking for before は, and listen for ここ, そこ or あそこ in the answer.",
-            "You will also hear こちら, そちら, あちら and どちら. They are politer words for direction and place, and shop staff use them all the time: 「こちらへどうぞ。」 (“This way, please.”)."
+            "You will also hear こちら, そちら, あちら and どちら. They are politer words for direction and place, and store staff use them all the time: 「こちらへどうぞ。」 (“This way, please.”)."
           ]},
         {h:"Your turn 3: ask and say where",
           body:[
@@ -626,7 +626,7 @@ ICA.addUnit({id:"e3u2",
           after:4},
         {id:"e3u2-l2-x2",
           type:"mcq",
-          q:"In a shop, the assistant is holding up a bag to show you. You ask the price: 「＿＿かばんはいくらですか。」",
+          q:"In a store, the assistant is holding up a bag to show you. You ask the price: 「＿＿かばんはいくらですか。」",
           options:[
             {t:"その", ok:true, why:"The bag is near the listener (the assistant), and a noun (かばん) follows, so その."},
             {t:"この", why:"この is for things near you, the speaker. The bag is in the assistant’s hands."},
@@ -735,13 +735,13 @@ ICA.addUnit({id:"e3u2",
             ["そこ", "there, near you", "The そ-word for places: near the listener."],
             ["あそこ", "over there", "The あ-word for places: far from both people."],
             ["どこ", "where?", "The ど-word asks the question."],
-            ["こちら", "this way (polite)", "A politer word for direction, used by shop staff: こちらへどうぞ."]
+            ["こちら", "this way (polite)", "A politer word for direction, used by store staff: こちらへどうぞ."]
           ]}
       ],
       apply:{intro:"Use the things around you. You can do these tasks anywhere: at home, at work or on a walk.",
         tasks:[
           {t:"Label five things around you", how:["Pick five things: some within reach, one across the room, one you can see through a window.", "For each, write a sentence with これ, それ or あれ. Imagine a friend sitting across from you.", "Rewrite two of them with この, その or あの and a noun.", "Model: 「これはスマホです。」「それはかさです。」「あれは[山]{やま}です。」「この[本]{ほん}は[私]{わたし}のです。」", "Check yours. これ・それ・あれ stand alone before は. この・その・あの always have a noun after them. Each word fits how far the thing is from you and from your friend."], write:"これは…です。それは…です。あれは…です。この…は…です。"},
-          {t:"Ask about places", how:["Write three questions with X はどこですか about places you know: a station, a shop, the toilet.", "Write an answer for each with ここ, そこ or あそこ.", "Model: 「すみません、[駅]{えき}はどこですか。」「あそこです。」", "Check yours. The place you ask about comes first, with は. どこ stands where the answer goes."], write:"…はどこですか。—…です。"}
+          {t:"Ask about places", how:["Write three questions with X はどこですか about places you know: a station, a store, the toilet.", "Write an answer for each with ここ, そこ or あそこ.", "Model: 「すみません、[駅]{えき}はどこですか。」「あそこです。」", "Check yours. The place you ask about comes first, with は. どこ stands where the answer goes."], write:"…はどこですか。—…です。"}
         ],
         proof:"Five labeled things (three with これ・それ・あれ and two with この・その・あの + noun), and three where-questions with answers."},
       read:[
@@ -1638,7 +1638,7 @@ ICA.addUnit({id:"e3u2",
       apply:{intro:"Turn the particles into sentences about your own week.",
         tasks:[
           {t:"Write your week with particles", how:["Write five sentences about your week. Use each of these at least once: に (time), に or へ (destination), で (place of action) and で (means).", "Circle every particle and write its job above it.", "Model: 「[月曜日]{げつようび}に[大学]{だいがく}へ[行]{い}きます。」「バスで[行]{い}きます。」「[図書館]{としょかん}で[本]{ほん}を[読]{よ}みます。」「[七時]{しちじ}にうちに[帰]{かえ}ります。」", "Check yours. Put に after clock times and days, but not after [明日]{あした} or [毎日]{まいにち}. Use で for the place of an action, and に or へ for where you go."], write:"[月曜日]{げつようび}に… …で… …へ…"},
-          {t:"Spot に and で in real Japanese", how:["Find any short Japanese text: a sign, a shop’s website, or a free graded reader.", "Copy two sentences with に and two with で, and say which job each one has (time, destination, place of action, means)."], write:"に: … (job) で: … (job)"}
+          {t:"Spot に and で in real Japanese", how:["Find any short Japanese text: a sign, a store’s website, or a free graded reader.", "Copy two sentences with に and two with で, and say which job each one has (time, destination, place of action, means)."], write:"に: … (job) で: … (job)"}
         ],
         proof:"Five sentences about your week with the particles circled and their jobs named, and four particles you found in real Japanese."},
       read:[{book:"taekim", where:"Basic Grammar, “Particles used with verbs”", note:"を, に, へ and で with verbs."}]},
@@ -1704,7 +1704,7 @@ ICA.addUnit({id:"e3u2",
         {h:"Your turn 3: from and until",
           body:[
             "Write in Japanese:",
-            {ol:["“Class is from nine to twelve.” (class: [授業]{じゅぎょう}; nine o’clock: [九時]{くじ}; twelve o’clock: [十二時]{じゅうにじ})", "“I walk from the station to school.” (walk: [歩]{ある}きます)", "“The shop is open until eight.” (shop: [店]{みせ}; eight o’clock: [八時]{はちじ})"]},
+            {ol:["“Class is from nine to twelve.” (class: [授業]{じゅぎょう}; nine o’clock: [九時]{くじ}; twelve o’clock: [十二時]{じゅうにじ})", "“I walk from the station to school.” (walk: [歩]{ある}きます)", "“The store is open until eight.” (store: [店]{みせ}; eight o’clock: [八時]{はちじ})"]},
             "The answers are at the start of the next part."
           ]},
         {h:"Putting it together: Yến’s weekend",
@@ -3003,7 +3003,7 @@ ICA.addUnit({id:"e3u2",
               ["いくら", "how much (price)"]
             ]},
           "A question word as subject takes が: 「どれがイエンさんのかさですか。」 ({{particles-wa-ga}}).",
-          "**Asking politely.** Start with すみません (excuse me), and use the polite partners where they exist: どなた for だれ, こちら, そちら and どちら for places and directions. Shop and station staff use them with you all the time: 「お[手洗]{てあら}いはあちらです。」 (“The toilets are over there.”).",
+          "**Asking politely.** Start with すみません (excuse me), and use the polite partners where they exist: どなた for だれ, こちら, そちら and どちら for places and directions. Store and station staff use them with you all the time: 「お[手洗]{てあら}いはあちらです。」 (“The toilets are over there.”).",
           "**Answers.** For nouns, そうです and ちがいます work. For verbs and adjectives, repeat the verb or adjective: 「[行]{い}きますか。」「はい、[行]{い}きます。」「[寒]{さむ}いですか。」「いいえ、[寒]{さむ}くないです。」"
         ],
         pro:[
@@ -3155,7 +3155,7 @@ ICA.addUnit({id:"e3u2",
           "**ある’s irregular negative.** ある is a regular godan verb in the ます form (あります, ありません), but its plain negative is ない, never ✗ あらない. いる’s plain negative is the regular いない. Units 3 and 5 teach the plain forms ({{nai-and-ta-forms}}).",
           "**に versus で again.** The existence pattern is the clearest case of the に/で test: being somewhere takes に (「[図書館]{としょかん}にいます」), doing something there takes で (「[図書館]{としょかん}で[勉強]{べんきょう}します」). Events are the one twist: they take あります, but their place takes で, because an event is something that happens.",
           "**State, not action.** あります and います describe a state, so their non-past already means “now”: 「[今]{いま}、[部屋]{へや}にいます。」 (I’m in my room now). With action verbs, “now” needs ～ています (Unit 3).",
-          "**Polite and humble partners.** In shops, offices and announcements you will hear more formal forms: ございます for あります (「トイレは[二階]{にかい}にございます。」), おります as a humble form of います, and いらっしゃいます as a respectful form for other people (「[先生]{せんせい}はいらっしゃいますか。」). You don’t need to use them yet; they belong to keigo ({{keigo-system}}).",
+          "**Polite and humble partners.** In stores, offices and announcements you will hear more formal forms: ございます for あります (「トイレは[二階]{にかい}にございます。」), おります as a humble form of います, and いらっしゃいます as a respectful form for other people (「[先生]{せんせい}はいらっしゃいますか。」). You don’t need to use them yet; they belong to keigo ({{keigo-system}}).",
           "**Counting what exists.** To say how many, put the number and counter before the verb, with no particle: 「[犬]{いぬ}が[二匹]{にひき}います。」 (There are two dogs). Counters and their sound changes are in Unit 3."
         ]},
       related:["particles-o-ni-de", "particles-wa-ga", "verb-groups", "question-sentences"],
@@ -3501,7 +3501,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q17",
       lesson:"e3u2-l7",
       level:3,
-      q:"Rodrigo is in a clothes shop holding a shirt he likes. He wants to know the price. What does he ask?",
+      q:"Rodrigo is in a clothing store holding a shirt he likes. He wants to know the price. What does he ask?",
       options:[
         {t:"このシャツはいくらですか。", ok:true, why:"The shirt is near him (この + noun), and いくら asks the price."},
         {t:"このシャツはどれですか。", why:"どれ asks “which one”; he already has the shirt."},

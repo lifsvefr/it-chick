@@ -90,7 +90,7 @@ ICA.addUnit({
     ]},
     {h:"Paper and screen side by side", body:[
       {h:"Your turn 1"},
-      "Find one thing that exists both on paper and on a screen. Examples: a restaurant menu and its ordering app, a bus timetable and the transport app, or a paper ticket and an e-ticket.",
+      "Find one thing that exists both on paper and on a screen. Examples: a restaurant menu and its ordering app, a bus schedule and the transport app, or a paper ticket and an e-ticket.",
       {ol:[
         "Look at both versions, or remember the paper one well.",
         "For each of the five differences in this lesson (light, size, pixels, people act, things change), write one sentence about what you see.",
@@ -115,7 +115,7 @@ ICA.addUnit({
     ]},
     {h:"Look at a real app", body:[
       {h:"Your turn 2"},
-      "Take a screenshot of one screen in an app you use often: a shop, a bank, a map, a messaging app.",
+      "Take a screenshot of one screen in an app you use often: a store, a bank, a map, a messaging app.",
       {ol:[
         "What is the **main action** on this screen? How do you know?",
         "Tap two or three things. What changes on the screen when you tap?",
@@ -204,7 +204,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Buttons and states ===================== */
   {id:"d1u12-l2", title:"Buttons and states", minutes:75,
    hook:{q:"You tap a “Pay” button and nothing seems to happen for three seconds. What do most people do next?", options:["Tap it again, maybe several times","Wait calmly, because they trust the app","Close the app at once"], answer:0,
-     reveal:"**They tap again.** With no sign that anything is happening, people assume the tap didn’t work. In a shop app that can mean paying twice. A button must show that it was pressed and that something is happening. This lesson is about buttons: how people know what to tap, what the words should say, and how a button changes."},
+     reveal:"**They tap again.** With no sign that anything is happening, people assume the tap didn’t work. In a store app that can mean paying twice. A button must show that it was pressed and that something is happening. This lesson is about buttons: how people know what to tap, what the words should say, and how a button changes."},
    goals:[
      "Explain affordances and signifiers, and make buttons look tappable",
      "Give a screen one primary button and quieter secondary buttons",
@@ -237,7 +237,7 @@ ICA.addUnit({
     ]},
     {h:"Labels that say what happens", body:[
       "A button label is a promise. People should know what will happen **before** they tap.",
-      {table:[["Weak label","Stronger label","Why"],["OK","Delete 3 photos","Says what OK will do"],["Submit","Send my application","Names the action and the thing"],["Continue","Pay $24.50","Warns that money will move"],["Click here","Download the timetable","Works for screen readers, which can list links alone"]]},
+      {table:[["Weak label","Stronger label","Why"],["OK","Delete 3 photos","Says what OK will do"],["Submit","Send my application","Names the action and the thing"],["Continue","Pay $24.50","Warns that money will move"],["Click here","Download the schedule","Works for screen readers, which can list links alone"]]},
       {list:[
         "Start with a **verb**, then add the object if it helps: “Book table”, “Save address”.",
         "Keep it short: usually one to three words. On a phone, long labels wrap onto two lines.",
@@ -575,7 +575,7 @@ ICA.addUnit({
     ]},
     {h:"Three questions on a real app", body:[
       {h:"Your turn 1"},
-      "Choose an app you use less often, such as a transport, bank or shop app.",
+      "Choose an app you use less often, such as a transport, bank or store app.",
       {ol:[
         "Go three screens deep: tap something, then something inside that, then once more.",
         "On the third screen, answer the three questions: Where am I? Where can I go? How do I get back? For each one, write what told you: a title, a marked tab, an arrow, or nothing.",
@@ -964,7 +964,7 @@ ICA.addUnit({
       {t:"A", ok:true, why:"The button is in the lower part, within thumb reach, and not on the very edge."},
       {t:"B", why:"A button at the top is a stretch for a thumb on a large phone."}
     ]},
-    {id:"d1u12-l5-x3", after:2, type:"mcq", q:"A shop’s website shows the delivery price only when the pointer rests over the basket. What is the problem?", options:[
+    {id:"d1u12-l5-x3", after:2, type:"mcq", q:"A store’s website shows the delivery price only when the pointer rests over the basket. What is the problem?", options:[
       {t:"Phones have no hover, so many never see it", ok:true, why:"Hover is a bonus on desktops; important information must be visible."},
       {t:"Hover effects are banned by WCAG 2.2", why:"They are allowed; they just can’t be the only way."},
       {t:"Delivery prices should never be shown before payment", why:"People need the price before they decide."},
@@ -1065,7 +1065,7 @@ ICA.addUnit({
       "Spend ten minutes using your phone or computer in a different way.",
       {ol:[
         "**On a phone:** set the text size to the largest setting (under **Display** or **Accessibility**; if your phone looks different, search the settings for “text size”). Use two apps you know: send a message, look something up. Write what broke and what worked.",
-        "**On a computer (optional):** open a shop or a news website. Without the mouse, press **Tab** to move from link to link, and **Enter** to follow one. Can you always see where you are? Can you reach the main button?",
+        "**On a computer (optional):** open a store or a news website. Without the mouse, press **Tab** to move from link to link, and **Enter** to follow one. Can you always see where you are? Can you reach the main button?",
         "**If you want to try a screen reader**, first look up how to turn it off on your device. VoiceOver and TalkBack change how taps work while they are on.",
         "Write three things you noticed."
       ]},
@@ -1781,7 +1781,7 @@ ICA.addUnit({
       " · ",
       {t:"Link: “No, I don’t care about my safety”", flag:true, why:"This is confirmshaming: it makes people feel guilty for saying no."}
     ]},
-    {id:"d1u12-l9-x6", after:5, type:"mcq", q:"A shop wants urgency for a real sale that ends on Sunday. What is the honest design?", options:[
+    {id:"d1u12-l9-x6", after:5, type:"mcq", q:"A store wants urgency for a real sale that ends on Sunday. What is the honest design?", options:[
       {t:"Show the real end date", ok:true, why:"A real, checkable deadline is information, not a trick."},
       {t:"A 10-minute countdown that restarts on every visit", why:"That is false urgency."},
       {t:"“Only 1 left!” on every item", why:"Fake scarcity is deceptive unless it is true."},
@@ -2642,8 +2642,8 @@ ICA.addUnit({
      {t:"A longer, more exciting version of the tab’s name", why:"Different words make people wonder if they are in the right place."},
      {t:"Nothing; titles are only for desktop websites", why:"Phone screens need titles too."}
    ]},
-   {id:"d1u12-q71", lesson:"d1u12-l12", level:2, q:"A shop app has 40 product categories. Where should they go on a phone?", options:[
-     {t:"In a list or a search inside a Shop tab", ok:true, why:"A tab bar holds a few main sections; long lists go inside one of them."},
+   {id:"d1u12-q71", lesson:"d1u12-l12", level:2, q:"A store app has 40 product categories. Where should they go on a phone?", options:[
+     {t:"In a list or a search inside a Store tab", ok:true, why:"A tab bar holds a few main sections; long lists go inside one of them."},
      {t:"In a tab bar with 40 tabs", why:"A tab bar fits three to five tabs."},
      {t:"Only on the first screen, in tiny text", why:"People would have to go back to the start, and tiny text is hard to read."},
      {t:"Behind a swipe that people have to discover", why:"Gestures are hidden; people may never find it."}

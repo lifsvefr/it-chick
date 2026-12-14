@@ -382,7 +382,7 @@ ICA.addUnit({
       ]},
       "You can combine operators: `from:landlord has:attachment after:2026/01/01` finds every attachment your landlord sent this year.",
       "Other apps do the same job in other ways. **Outlook** has a **Filters** button next to the search box (From, Subject, dates, a **Has attachments** box). **Apple Mail** offers suggestions as you type, such as “From: Mei” or “Subject contains: invoice”. **Thunderbird** has a Quick Filter bar for the current folder. If you use one of these, try the same searches with its own buttons.",
-      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the shop, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. Total time: 20 seconds, no folders needed.", label:"Worked example: finding instead of filing"},
+      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. Total time: 20 seconds, no folders needed.", label:"Worked example: finding instead of filing"},
       {h:"Your turn 3"},
       "In your email app’s search box, run two searches and write down how many results each one gives:",
       {ol:[
@@ -456,7 +456,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 (id l7) · Filters, unwanted mail and time away ===================== */
   {id:"t1u11-l7", title:"Filters, unwanted mail and time away", minutes:75,
-   hook:{q:"You once signed up for a shop’s newsletter and now you don’t want it. Which button is the right one?", options:["Report spam","Unsubscribe","Block","Delete each one as it arrives"], answer:1, reveal:"**Unsubscribe.** You joined the list, so asking the sender to stop is the honest fix. Report spam is for mail you never asked for. This lesson sorts out the four buttons for unwanted mail, then shows filters that sort mail for you, out-of-office replies and a short daily routine."},
+   hook:{q:"You once signed up for a store’s newsletter and now you don’t want it. Which button is the right one?", options:["Report spam","Unsubscribe","Block","Delete each one as it arrives"], answer:1, reveal:"**Unsubscribe.** You joined the list, so asking the sender to stop is the honest fix. Report spam is for mail you never asked for. This lesson sorts out the four buttons for unwanted mail, then shows filters that sort mail for you, out-of-office replies and a short daily routine."},
    goals:[
      "Describe a filter (rule) as a condition and an action, and create one",
      "Choose between Unsubscribe, Report spam, Report phishing and Block, and rescue real mail from Spam",
@@ -470,17 +470,17 @@ ICA.addUnit({
       "An [[email-filter|email filter]] is an instruction that your email app follows by itself for every new email. Outlook and Apple Mail call it a **rule**. It has two parts. The **condition** says which emails it matches. The **action** says what happens to them. **If** an email matches the condition, **then** the app does the action.",
       {fig:'<svg viewBox="0 0 340 352"><defs><marker id="m112" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="56" rx="9" stroke-width="2"/><text x="170" y="33" text-anchor="middle">A new email arrives</text><text class="s" x="170" y="53" text-anchor="middle">From: news@bakery.example</text><path class="d-ink" d="M170,67 L170,88" stroke-width="2" marker-end="url(#m112)"/><rect class="d-gold" x="25" y="90" width="290" height="58" rx="9" stroke-width="2"/><text x="170" y="113" text-anchor="middle">The filter checks its condition</text><text class="s" x="170" y="134" text-anchor="middle">Is it from news@bakery.example?</text><path class="d-ink" d="M120,149 L90,182" stroke-width="2" marker-end="url(#m112)"/><path class="d-ink" d="M220,149 L250,182" stroke-width="2" marker-end="url(#m112)"/><text class="s" x="88" y="170" text-anchor="middle">yes</text><text class="s" x="254" y="170" text-anchor="middle">no</text><rect class="d-sage" x="10" y="184" width="152" height="82" rx="9" stroke-width="2"/><text x="86" y="206" text-anchor="middle">Actions run</text><text class="s" x="86" y="226" text-anchor="middle">label: Newsletters</text><text class="s" x="86" y="242" text-anchor="middle">skip the inbox</text><text class="s" x="86" y="258" text-anchor="middle">(kept, searchable)</text><rect class="d-lup" x="178" y="184" width="152" height="82" rx="9" stroke-width="2"/><text x="254" y="206" text-anchor="middle">No match</text><text class="s" x="254" y="226" text-anchor="middle">goes to the</text><text class="s" x="254" y="242" text-anchor="middle">inbox as usual</text><rect class="d-panel" x="10" y="282" width="320" height="60" rx="9" stroke-width="2"/><text x="170" y="305" text-anchor="middle">Nothing is deleted</text><text class="s" x="170" y="325" text-anchor="middle">Read the Newsletters label when you choose</text></svg>', alt:"A new email from news@bakery.example arrives. The filter checks its condition: is it from news@bakery.example? If yes, actions run: add the label Newsletters and skip the inbox; the email is kept and searchable. If no, it goes to the inbox as usual. A note at the bottom: nothing is deleted; read the Newsletters label when you choose.", cap:"A filter is an if-then instruction. Matching emails are sorted before you ever see them."},
       "In Gmail on a computer, you make a filter in five steps: open **Show search options** in the search box; type the sender in **From** (the condition); select **Create filter**; check the actions, such as **Skip the Inbox** and **Apply the label**; select **Create filter** again to save it. The Apply tasks give the steps for each app.",
-      "Good first filters move **newsletters and shop offers**, or **automatic notifications** from an app, out of the inbox into a label or folder. Start with move or label actions, not delete, so nothing important disappears.",
+      "Good first filters move **newsletters and store offers**, or **automatic notifications** from an app, out of the inbox into a label or folder. Start with move or label actions, not delete, so nothing important disappears.",
       "Some limits: Gmail filters affect only **new** emails unless you check the option to apply them to existing ones. Apple Mail’s rules run only while Mail is open on that Mac.",
       {warn:"People who break into an email account sometimes add a rule that forwards copies of your mail to them, or hides replies. Look through your rules and forwarding settings now and then. Remove any you didn’t create. If you find one, change your password and turn on two-step verification ({{mfa}})."},
       {h:"Your turn 1"},
-      "Before you make a real filter, write three as plain sentences in your notes, in the form “If [condition], then [action]”. Use these three kinds of email: (1) a weekly newsletter from a bookshop, (2) delivery notices from a shop you use, (3) emails from your child’s school, which you must never miss."
+      "Before you make a real filter, write three as plain sentences in your notes, in the form “If [condition], then [action]”. Use these three kinds of email: (1) a weekly newsletter from a bookstore, (2) delivery notices from a store you use, (3) emails from your child’s school, which you must never miss."
     ]},
     {h:"Answer to Your turn 1", body:[
       {table:[
         ["Email","A model filter"],
-        ["Bookshop newsletter","If it is from the bookshop’s address, then add the label “Newsletters” and skip the inbox."],
-        ["Delivery notices","If it is from the shop and the subject contains “delivery”, then add the label “Orders” and skip the inbox."],
+        ["Bookstore newsletter","If it is from the bookstore’s address, then add the label “Newsletters” and skip the inbox."],
+        ["Delivery notices","If it is from the store and the subject contains “delivery”, then add the label “Orders” and skip the inbox."],
         ["School emails","If it is from the school’s address, then star it (or add the label “School”). Don’t skip the inbox."]
       ]},
       "Check yours: each one has a condition you could type (a sender, a word) and an action that keeps the email. The school filter makes mail stand out instead of hiding it. None of them deletes anything."
@@ -489,7 +489,7 @@ ICA.addUnit({
       "Four different buttons deal with unwanted mail, and they mean different things:",
       {table:[
         ["Button","Use it for","What happens"],
-        ["[[unsubscribe|Unsubscribe]]","Mailing lists you joined and no longer want: a shop, a charity, a club","The sender is asked to stop. Honest senders do."],
+        ["[[unsubscribe|Unsubscribe]]","Mailing lists you joined and no longer want: a store, a charity, a club","The sender is asked to stop. Honest senders do."],
         ["Report [[spam]]","Bulk mail you never asked for","It moves to Spam (called Junk in Outlook and Apple Mail), and your provider learns to catch similar mail"],
         ["Report phishing","Fake messages trying to trick you ({{phishing}})","Your provider is warned that it is a scam"],
         ["Block","One sender you never want to hear from","Their future emails go to Spam or Trash. It doesn’t unsubscribe you"]
@@ -559,7 +559,7 @@ ICA.addUnit({
     ]},
     {id:"t1u11-l2-x1", after:3, type:"sort", q:"What’s the best thing to do with each email?", buckets:["Archive","Unsubscribe","Report spam","Report phishing"], items:[
       {t:"A delivery confirmation for a package that has already arrived", b:0, why:"Dealt with, but you may need it if something goes wrong. Archive keeps it searchable."},
-      {t:"A weekly newsletter from a bookshop you joined years ago and no longer read", b:1, why:"You signed up, so unsubscribing is the honest fix and stops it at the source."},
+      {t:"A weekly newsletter from a bookstore you joined years ago and no longer read", b:1, why:"You signed up, so unsubscribing is the honest fix and stops it at the source."},
       {t:"An email from a stranger offering cheap watches, sent to thousands of addresses", b:2, why:"Unwanted bulk mail you never asked for: report it as spam so the filter improves for everyone."},
       {t:"An “account suspended” email from a fake address asking you to sign in through a link", b:3, why:"It’s trying to steal your password, so report it as phishing (not just spam) and don’t click."},
       {t:"A finished conversation with your landlord agreeing the repair date", b:0, why:"You might need it later as a record, so archive rather than delete."},
@@ -1587,13 +1587,13 @@ ICA.addUnit({
       {t:"Write “3 pm my time” and let the partner work out what that means", why:"“My time” leaves the partner to guess her zone and do the sums. Name the zone with a city or UTC (“15:00 Johannesburg time”), or send an invite that converts for them."},
       {t:"Add an exclamation mark so it stands out", why:"Exclamation marks don’t fix an unclear date or a missing time zone."}
     ]},
-    {id:"t1u11-cp11", lesson:"t1u11-l5", level:3, q:"Three weeks ago, Ines’s team agreed in chat to change the shop’s opening hours. Now nobody can find the decision, and the free chat plan may hide old messages. What should they do from now on?", options:[
+    {id:"t1u11-cp11", lesson:"t1u11-l5", level:3, q:"Three weeks ago, Ines’s team agreed in chat to change the store’s opening hours. Now nobody can find the decision, and the free chat plan may hide old messages. What should they do from now on?", options:[
       {t:"Repeat important decisions every week with @channel so nobody forgets", why:"Frequent @channel pings make people mute the channel, and the decision is still lost in the scroll."},
       {t:"Screenshot the chat and email it to everyone", why:"Screenshots scatter across inboxes and go out of date. One shared place is easier to find."},
       {t:"Record decisions in the shared plan document, and link it from the channel", ok:true, why:"Chat is good for quick discussion but weak as a record. A shared document keeps decisions findable."},
       {t:"Make all decisions in direct messages instead", why:"Direct messages are even harder for the team to find. Decisions belong in a shared record."}
     ]},
-    {id:"t1u11-cp12", lesson:"t1u11-l7", level:3, q:"Bilal misses emails from his daughter’s school among about 50 shop newsletters each day. Some he wants to keep reading; most he doesn’t. Which plan works best?", options:[
+    {id:"t1u11-cp12", lesson:"t1u11-l7", level:3, q:"Bilal misses emails from his daughter’s school among about 50 store newsletters each day. Some he wants to keep reading; most he doesn’t. Which plan works best?", options:[
       {t:"Mark all the newsletters as spam", why:"He signed up for them, so this hides real mail and trains the filter wrongly. Unsubscribing asks the sender to stop."},
       {t:"Create a rule that deletes every email with “offer” in its subject line", why:"Delete rules can hide something important. Start with label or move actions."},
       {t:"Unsubscribe from most, filter the rest, and star the school’s emails", ok:true, why:"Unsubscribing from the ones he doesn’t read cuts the volume. A filter moves the rest out of the inbox. A star or label makes the important sender stand out."},
@@ -1728,7 +1728,7 @@ ICA.addUnit({
       "A **filter** (Outlook and Apple Mail call it a **rule**) is an instruction your email app follows for every new email: **if** it matches a condition, **then** do something.",
       {ex:"If the email is from news@bakery.example → add the label “Newsletters” and skip the inbox.", label:"Example filter"},
       "Start with filters that **move or label** mail, not ones that delete it, so nothing important disappears.",
-      "Good first filters sort newsletters, shop offers and app notifications out of the inbox.",
+      "Good first filters sort newsletters, store offers and app notifications out of the inbox.",
       "An **out-of-office reply** (Gmail: vacation responder; Outlook: automatic replies) answers emails while you’re away. Say when you’re back and who to contact for urgent matters. Don’t say where you are or that your home is empty: the reply goes to strangers too.",
       {key:"Let the computer sort the routine mail, so your inbox shows what needs a human."}
      ],
@@ -2059,8 +2059,8 @@ ICA.addUnit({
      {t:"`landlord -attachment`", why:"The minus sign excludes emails containing the word “attachment”."},
      {t:"`subject:landlord larger:10M`", why:"This finds emails with “landlord” in the subject that are over 10 MB, which isn’t the same thing."}
    ]},
-   {id:"t1u11-q13", lesson:"t1u11-l7", level:2, q:"A clothing shop you bought from once keeps emailing offers. You did check a box to receive them. What’s the best action?", options:[
-     {t:"Unsubscribe, using the app’s button or the shop’s link", ok:true, why:"You signed up, so unsubscribing (with the app’s Unsubscribe button or the shop’s link) is the honest fix, and reputable senders stop."},
+   {id:"t1u11-q13", lesson:"t1u11-l7", level:2, q:"A clothing store you bought from once keeps emailing offers. You did check a box to receive them. What’s the best action?", options:[
+     {t:"Unsubscribe, using the app’s button or the store’s link", ok:true, why:"You signed up, so unsubscribing (with the app’s Unsubscribe button or the store’s link) is the honest fix, and reputable senders stop."},
      {t:"Report every email as phishing", why:"It isn’t a scam, just marketing you agreed to. Phishing reports are for fraud."},
      {t:"Reply to each email asking them to stop sending offers", why:"Replies often go to an unmonitored address. Unsubscribing is the mechanism built for this."},
      {t:"Delete them one by one forever", why:"That works but costs time every week. Unsubscribing removes the cause."}

@@ -211,7 +211,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"A walk-past test", how:["Find three posters or notices in your street, station or building.","Walk past each one at a normal speed. Write what you read in that time.","For the one that worked best, write which 1890s habit it uses: few words, large letters, one strong image or bright colors."]},
-     {t:"Printing around you", how:["Find one thing printed from a stamp or block, such as a rubber stamp or a printed fabric. Then find one thing printed by a machine, such as a box, a ticket or a leaflet.","Write one sentence about how each was probably made."]},
+     {t:"Printing around you", how:["Find one thing printed from a stamp or block, such as a rubber stamp or a printed fabric. Then find one thing printed by a machine, such as a box, a ticket or a flyer.","Write one sentence about how each was probably made."]},
      {t:"Reflect", how:["Which fact in this lesson surprised you most?","Which question will you ask about old designs from now on: what problem, what tools or what look?"]}
    ], proof:"A starting poster saved in the Design Lab, a photo of your tool test, and notes on three posters near you."},
    sources:[
@@ -269,7 +269,7 @@ ICA.addUnit({
       "Repetition is one of the principles you will meet again in Unit 3. A good repeat feels calm, because the eye knows what comes next."
     ]},
     {h:"Art Nouveau: the new art", body:[
-      "From about 1890 to about 1910, a new style spread across Europe and beyond. It was called **[[art-nouveau|Art Nouveau]]**, “new art”, after a shop in Paris, the Maison de l’Art Nouveau, opened by the dealer Siegfried Bing in 1895. It had other names in other places:",
+      "From about 1890 to about 1910, a new style spread across Europe and beyond. It was called **[[art-nouveau|Art Nouveau]]**, “new art”, after a store in Paris, the Maison de l’Art Nouveau, opened by the dealer Siegfried Bing in 1895. It had other names in other places:",
       {table:[["Name","Where"],["Jugendstil (“youth style”), after the magazine *Jugend*","Germany"],["Secession style","Vienna, Austria"],["Modernisme","Catalonia, Spain"],["Stile Liberty","Italy"]]},
       "Art Nouveau designers wanted one style for everything: posters, books, jewelry, furniture and whole buildings. In Brussels, Victor Horta designed houses with iron and glass shaped like plants. In Paris, Hector Guimard designed the green iron entrances to the new Métro stations in 1900.",
       "Its typical features are **long, curving lines** taken from plants and flowing hair. It also uses flat areas of color with outlines, decorative frames, and **lettering drawn to match the picture**."
@@ -358,7 +358,7 @@ ICA.addUnit({
       ["Jugendstil","Germany","Named after the magazine *Jugend* (“youth”)."],
       ["Secession style","Vienna","Named after the artists’ group that broke away in Vienna."],
       ["Modernisme","Catalonia","The Catalan form, seen in Barcelona’s buildings."],
-      ["Stile Liberty","Italy","Named after a London shop that sold the style."]
+      ["Stile Liberty","Italy","Named after a London store that sold the style."]
     ]},
     {id:"d1u2-l2-x5", after:6, type:"mcq", q:"Which idea did many European artists take from Japanese prints?", options:[
       {t:"Heavy shading and careful perspective to make everything look three-dimensional", why:"The prints used flat color. That was what felt new."},
@@ -371,7 +371,7 @@ ICA.addUnit({
       {t:"A tall theater poster with a halo-like arch behind the actor", b:1, why:"That describes Mucha’s *Gismonda* poster."},
       {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard designed them."},
       {t:"The belief that work should give the maker pleasure and pride", b:0, why:"Morris took this idea from Ruskin."},
-      {t:"A name taken from a Paris shop opened in 1895", b:1, why:"Siegfried Bing’s Maison de l’Art Nouveau."},
+      {t:"A name taken from a Paris store opened in 1895", b:1, why:"Siegfried Bing’s Maison de l’Art Nouveau."},
       {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"This was Morris’s firm."}
     ]},
     {id:"d1u2-l2-x7", after:12, type:"mcq", q:"A volunteer wants a notice about a changed bus route in full Art Nouveau style, with a curly frame around every line. What is the best advice?", options:[
@@ -744,7 +744,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Grid spotting", how:["Look at the home screen of your phone, a timetable and a menu.","For each, count the columns and say whether edges line up."]},
+     {t:"Grid spotting", how:["Look at the home screen of your phone, a schedule and a menu.","For each, count the columns and say whether edges line up."]},
      {t:"Put your notes on a grid", how:["Take one page you wrote, such as a list or a notice, and redo it on a simple two- or three-column grid.","Compare the two versions. Which is quicker to scan?"]},
      {t:"Reflect", how:["Where in your life would a strict grid help? Where would it feel too cold?"]}
    ], proof:"Your grid calculations, a page with a grid drawn over it, and a concert poster saved in the Design Lab."},
@@ -1081,7 +1081,7 @@ ICA.addUnit({
       {t:"The letters don’t print at all", why:"They print; they are just reversed."}
     ]},
     {id:"d1u2-l6-x4", after:6, type:"mcq", q:"How did OSPAAAL’s posters reach people in many countries?", options:[
-      {t:"They were sold in shops in Havana only, mainly to visitors and tourists from abroad", why:"They were spread far beyond Havana."},
+      {t:"They were sold in stores in Havana only, mainly to visitors and tourists from abroad", why:"They were spread far beyond Havana."},
       {t:"They were folded into the magazine *Tricontinental*, with text in four languages", ok:true, why:"Readers could take them out and put them up."},
       {t:"They were painted by hand on flour sacks", why:"That describes Ghanaian movie posters."},
       {t:"They were sent by email", why:"OSPAAAL began in 1966."}
@@ -1281,7 +1281,7 @@ ICA.addUnit({
       {t:"A sign showing the way to a hospital’s emergency room", why:"People need it instantly. Clarity comes first."},
       {t:"The cover of a magazine for fans of experimental music", ok:true, why:"The audience wants a mood and has time to look."},
       {t:"A medicine label showing the dose for children", why:"A mistake could be dangerous."},
-      {t:"A train timetable at a station that many people use every day", why:"Travelers need facts quickly."}
+      {t:"A train schedule at a station that many people use every day", why:"Travelers need facts quickly."}
     ]},
     {id:"d1u2-l7-x7", after:13, type:"mcq", q:"Your gig poster uses vibrating red-on-blue for the title. What should you do about the date, place and price?", options:[
       {t:"Use the same vibrating colors so the whole poster looks consistent from top to bottom", why:"Then nobody can read the facts."},
@@ -1291,7 +1291,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Find a rule-breaker", how:["Find one design near you that breaks a common rule on purpose: an album cover, a festival poster, a shop sign.","Write which rule it breaks, who its audience is, and whether the key facts are still usable."]},
+     {t:"Find a rule-breaker", how:["Find one design near you that breaks a common rule on purpose: an album cover, a festival poster, a store sign.","Write which rule it breaks, who its audience is, and whether the key facts are still usable."]},
      {t:"Check the facts", how:["For one busy poster you see, find its date, place and price. Time how long it takes you.","If it takes more than a few seconds, write how you would fix it without losing the style."]},
      {t:"Reflect", how:["When is it fine for a design to be hard to read? Write one example from your own life."]}
    ], proof:"A photo of your zine page, your two critiques, and a gig poster saved in the Design Lab."},
@@ -1306,7 +1306,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · The computer and the web ===================== */
   {id:"d1u2-l8", title:"The computer and the web", minutes:70,
-   hook:{q:"In 1999, a designer in Japan drew 176 tiny pictures, each 12 by 12 pixels, for a mobile phone service. What were they?", options:["One of the first widely used sets of emoji","The first app icons","The first web fonts","The first QR codes"], answer:0,
+   hook:{q:"In 1999, a designer in Japan drew 176 tiny pictures, each 12 by 12 pixels, for a cell phone service. What were they?", options:["One of the first widely used sets of emoji","The first app icons","The first web fonts","The first QR codes"], answer:0,
      reveal:"**One of the first widely used sets of emoji.** Shigetaka Kurita designed them for NTT DOCOMO’s i-mode phone service. In 2016, the Museum of Modern Art in New York added them to its collection. Computers changed both the tools of design and the things designers make. This lesson follows that change, from paste-up boards to phones."},
    goals:[
      "Explain how layouts were made before computers, and what desktop publishing changed",
@@ -1329,7 +1329,7 @@ ICA.addUnit({
     {h:"Desktop publishing", body:[
       "In 1985, three products came together. The first was Apple’s **LaserWriter** printer. The second was **PostScript**, a language from the company Adobe that describes a page, including outline letters, so a printer can draw it sharply. The third was **PageMaker**, a page-layout program from the company Aldus. Its founder, Paul Brainerd, called this **[[desktop-publishing|desktop publishing]]**: making pages ready for printing on a computer on your desk.",
       "The screen now showed the page as it would print. People called this **[[wysiwyg|WYSIWYG]]**, “what you see is what you get”.",
-      "The effects were huge. Designers could try ten layouts in an hour. Small groups, shops and clubs could make their own newsletters. Many professional designers worried that amateurs would fill the world with badly designed pages, and many did. Others saw new possibilities: *Emigre* magazine, from lesson 7, was made on the Macintosh, and Zuzana Ličko designed typefaces built for its rough screen and printer pixels."
+      "The effects were huge. Designers could try ten layouts in an hour. Small groups, stores and clubs could make their own newsletters. Many professional designers worried that amateurs would fill the world with badly designed pages, and many did. Others saw new possibilities: *Emigre* magazine, from lesson 7, was made on the Macintosh, and Zuzana Ličko designed typefaces built for its rough screen and printer pixels."
     ]},
     {h:"Chinese type goes digital", body:[
       "For writing systems with many thousands of characters, the move to computers was much harder. A Chinese font needs thousands of characters, at many sizes, and early computers had very little memory.",
@@ -1898,7 +1898,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "The **Arts and Crafts movement** in Britain objected to cheap, carelessly made factory goods and dull factory work. Its best-known member, William Morris (1834–1896), designed patterns of leaves, flowers and birds, and in 1891 founded the Kelmscott Press to print beautiful books by hand.",
-      "**Art Nouveau** (about 1890–1910) was a new style for everything from posters to buildings. Its features: long curving lines from plants and hair, flat color with outlines, decorative frames, and lettering drawn to match the picture. It took its name from a Paris shop opened in 1895.",
+      "**Art Nouveau** (about 1890–1910) was a new style for everything from posters to buildings. Its features: long curving lines from plants and hair, flat color with outlines, decorative frames, and lettering drawn to match the picture. It took its name from a Paris store opened in 1895.",
       {key:"Both treated image and lettering as one designed whole. Use their mood where mood is part of the job, and keep facts readable."}
      ],
      builder:[
@@ -2193,7 +2193,7 @@ ICA.addUnit({
      {t:"Make the vines thicker", why:"That makes the address harder to read."}
    ]},
    {id:"d1u2-q11", lesson:"d1u2-l2", level:1, q:"Where does the name “Art Nouveau” come from?", options:[
-     {t:"A Paris shop, the Maison de l’Art Nouveau, opened in 1895", ok:true, why:"Siegfried Bing’s shop sold the new style."},
+     {t:"A Paris store, the Maison de l’Art Nouveau, opened in 1895", ok:true, why:"Siegfried Bing’s store sold the new style."},
      {t:"A German magazine called *Jugend*", why:"That gave the German name, Jugendstil."},
      {t:"A London exhibition society founded in 1887 by a group of designers and craftspeople", why:"That named the Arts and Crafts movement."},
      {t:"A school in Weimar", why:"That was the Bauhaus."}
@@ -2208,14 +2208,14 @@ ICA.addUnit({
    {id:"d1u2-q13", lesson:"d1u2-l3", level:1, q:"Where and when was the Bauhaus founded?", options:[
      {t:"In Weimar, Germany, in 1919", ok:true, why:"Walter Gropius founded it there."},
      {t:"In Basel, Switzerland, in the 1950s, as a school of typography and layout", why:"That was a center of Swiss Style."},
-     {t:"In Paris, in 1895", why:"That is the date of Bing’s Art Nouveau shop."},
+     {t:"In Paris, in 1895", why:"That is the date of Bing’s Art Nouveau store."},
      {t:"In Chicago, in 1937", why:"That was the New Bauhaus, founded by Moholy-Nagy."}
    ]},
    {id:"d1u2-q14", lesson:"d1u2-l3", level:2, q:"Which phrase is often used to sum up modernist design, and who first wrote a version of it?", options:[
      {t:"“Less is a bore”, by Robert Venturi in 1966", why:"Venturi wrote this to mock the modernist motto “less is more”."},
      {t:"“Form follows function”, from Louis Sullivan in 1896", ok:true, why:"He wrote “form ever follows function”."},
      {t:"“Have nothing in your houses that you do not know to be useful, or believe to be beautiful”, by William Morris", why:"That is Morris’s rule from 1880, not the modernist slogan."},
-     {t:"“Art Nouveau”, from Siegfried Bing’s Paris shop", why:"That is the name of a style, not a modernist slogan."}
+     {t:"“Art Nouveau”, from Siegfried Bing’s Paris store", why:"That is the name of a style, not a modernist slogan."}
    ]},
    {id:"d1u2-q15", lesson:"d1u2-l3", level:3, q:"Kofi wants a poster for a robotics club to feel modern, bold and simple. Which approach fits the Bauhaus manner?", options:[
      {t:"Basic shapes, lowercase sans serif, few colors, asymmetric layout", ok:true, why:"Those are the main Bauhaus habits."},
@@ -2309,7 +2309,7 @@ ICA.addUnit({
      {t:"It is free for anyone to copy, because it is old", why:"Many designs are crests owned by families or clans."},
      {t:"It was invented by a European art historian, who then taught it to Northwest Coast artists", why:"Holm named and analyzed it; the artists created it."}
    ]},
-   {id:"d1u2-q30", lesson:"d1u2-l5", level:3, q:"A shop sign uses shapes that look like Chinese characters but are made up. A customer who reads Chinese laughs. What went wrong?", options:[
+   {id:"d1u2-q30", lesson:"d1u2-l5", level:3, q:"A store sign uses shapes that look like Chinese characters but are made up. A customer who reads Chinese laughs. What went wrong?", options:[
      {t:"Nothing: decoration doesn’t need to mean anything", why:"For readers of the script, it does mean something, or nonsense."},
      {t:"The designer used a script they can’t read as decoration, without checking", ok:true, why:"Use real text checked by a fluent reader, or leave it out."},
      {t:"The colors were wrong", why:"Color isn’t the problem."},

@@ -151,7 +151,7 @@ ICA.addUnit({
     {h:"Your turn 3: now, later, or with support?", body:[
       {h:"Your turn 3"},
       "For each situation, write **N** (talk now, or soon, directly), **L** (wait for a better time, then talk) or **S** (get support first; don’t handle it alone).",
-      {ol:["A housemate leaves dirty dishes in the sink most days.","Your manager has made comments about your body several times and told you to “relax, it’s a joke”.","A friend is very upset about something else today, and you want to talk about money she owes you.","A neighbor shouted at you and said he would “make you pay” for parking in front of his house.","A teammate keeps interrupting you in meetings."]},
+      {ol:["A roommate leaves dirty dishes in the sink most days.","Your manager has made comments about your body several times and told you to “relax, it’s a joke”.","A friend is very upset about something else today, and you want to talk about money she owes you.","A neighbor shouted at you and said he would “make you pay” for parking in front of his house.","A teammate keeps interrupting you in meetings."]},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -405,7 +405,7 @@ ICA.addUnit({
       "Once Ines knows her interests, she can see many solutions: Maya pays part of the bills, a bathroom schedule, two guest-free evenings a week. “Maya can’t stay” is only one of them."
     ]},
     {h:"Their side, and your purpose", body:[
-      "Before you talk, think for a moment about the other person’s side. What might Yusuf say? (“You never said anything!”) What might he feel? (Embarrassed, defensive.) What is his identity question? (“Am I a bad housemate?”)",
+      "Before you talk, think for a moment about the other person’s side. What might Yusuf say? (“You never said anything!”) What might he feel? (Embarrassed, defensive.) What is his identity question? (“Am I a bad roommate?”)",
       "Then decide your **purpose**. Stone and his co-authors suggest three good purposes: to learn the other person’s story, to share yours, and to solve the problem together. Some purposes usually fail: to make the other person admit they are bad, to win, or to punish.",
       {tip:"If your main purpose is to make the other person feel bad, wait. Talk when you want a solution more than a victory."}
     ]},
@@ -1512,7 +1512,7 @@ ICA.addUnit({
       "Plan for three possible turns too: **pushback** (an “and” sentence, or a calm repeat), **heat** (a lower voice, an acknowledgment, or a break), and **your own part** (a short, real apology if you contributed)."
     ]},
     {h:"A worked plan: Ines and Yusuf", body:[
-      "In lesson 3, Ines prepared to talk with her housemate Yusuf about his partner staying over most nights. Here is her full plan.",
+      "In lesson 3, Ines prepared to talk with her roommate Yusuf about his partner staying over most nights. Here is her full plan.",
       {ex:"Open: “Can we talk about how we share the apartment? I think we’ve seen the last month differently.”\nWhat happened and its impact: Maya has stayed 24 of 30 nights. Water bill up 40%. I feel crowded, and I’m worried about money. My part: I didn’t say anything for a month.\nListen: “How has it been for you?” Paraphrase what he says.\nSolve: my interests are fair bills, the bathroom before work, quiet evenings. Options: Maya pays a share; bathroom schedule; two guest-free nights.\nNext step: try it for a month, check on the 1st.\nIf pushback (“You never said anything!”): “That’s true, and I’m sorry I waited. I’m saying it now because it matters to me.”\nIf heat: “I don’t want to argue. Can we take a break and talk again after dinner?”", label:"Ines’s conversation map"},
       "The whole plan fits on one phone screen. Only the opening is written word for word. The rest is short notes."
     ]},
@@ -1928,7 +1928,7 @@ ICA.addUnit({
      {t:"“We should eat together every night.”", why:"This is a strategy, one way to meet a need."},
      {t:"Reassurance that you are safe", ok:true, why:"A need that many strategies could meet."},
      {t:"“Call me at lunch.”", why:"This is a strategy: a specific action, not the need."}]},
-   {id:"a1u7-q29", lesson:"a1u7-l5", level:3, q:"Ilse asks her housemate to turn the music down at 11. He says no, he has friends over. Ilse wants her request to stay a request, not a demand. What should she do next?", options:[
+   {id:"a1u7-q29", lesson:"a1u7-l5", level:3, q:"Ilse asks her roommate to turn the music down at 11. He says no, he has friends over. Ilse wants her request to stay a request, not a demand. What should she do next?", options:[
      {t:"Ask what makes it hard, and look for another option", ok:true, why:"Rosenberg: when the answer is no, find out what stops them."},
      {t:"Tell him she will report him to the landlord unless he agrees", why:"A threat after a no turns the request into a demand."},
      {t:"Give up and say nothing more", why:"A no is a starting point for finding other options, not the end."},

@@ -1212,7 +1212,7 @@ ICA.addUnit({
             },
             "Without replacement, the first draw changes the box, so the second chance changes too. With replacement, the box is the same each time.",
             {h:"Your turn 3"},
-            "A bag holds 12 sweets, and 4 are lemon. You take two without putting the first back. Draw the tree on paper: first sweet lemon or not, then second sweet lemon or not, with a probability on each of the six branches. Then answer, and compare with the answers on the next card.",
+            "A bag holds 12 candies, and 4 are lemon. You take two without putting the first back. Draw the tree on paper: first candy lemon or not, then second candy lemon or not, with a probability on each of the six branches. Then answer, and compare with the answers on the next card.",
             {ex:"a) P(both lemon)\nb) P(exactly one lemon)\nc) P(both lemon) if you DID put the first back", label:"Your turn 3", mono:true}
           ]
         },
@@ -1228,7 +1228,7 @@ ICA.addUnit({
                 ["c) Both, with replacement", "4/12 × 4/12 = 1/9", "0.111"]
               ]
             },
-            "In b), two paths end with exactly one lemon: lemon then other, and other then lemon. Multiply along each path, then **add** the ends of the paths. Your tree’s branches: first 4/12 and 8/12; after a lemon 3/11 and 8/11; after another sweet 4/11 and 7/11.",
+            "In b), two paths end with exactly one lemon: lemon then other, and other then lemon. Multiply along each path, then **add** the ends of the paths. Your tree’s branches: first 4/12 and 8/12; after a lemon 3/11 and 8/11; after another candy 4/11 and 7/11.",
             "What is the chance of **at least one** 6 in four rolls of a die? Counting one, two, three or four 6s is slow. The complement is a single case: **no 6 at all**. Each roll avoids a 6 with probability 5/6. The rolls are independent, so multiply (more on that below):",
             {
               ex:"P(no 6 in 4 rolls) = (5/6)^4 = 0.482\nP(at least one 6)  = 1 − 0.482 = 0.518\n\nIn a spreadsheet: =1-(5/6)^4\nIn R:            1 - (5/6)^4",
@@ -2547,7 +2547,7 @@ ICA.addUnit({
         {
           id:"t3u11-l4-x7",
           type:"mcq",
-          q:"A shop’s website claims that 30% of visitors buy something. In a random sample of 50 visitors, only 5 bought. If the claim were true, P(X ≤ 5) = `pbinom(5, 50, 0.3)` = 0.0007. What is the best conclusion?",
+          q:"A store’s website claims that 30% of visitors buy something. In a random sample of 50 visitors, only 5 bought. If the claim were true, P(X ≤ 5) = `pbinom(5, 50, 0.3)` = 0.0007. What is the best conclusion?",
           options:[
             {
               t:"The data cast serious doubt on the 30% claim.",
@@ -4956,7 +4956,7 @@ ICA.addUnit({
       id:"t3u11-q59",
       lesson:"t3u11-l9",
       level:3,
-      q:"A phone shop sells 400 independent repair plans. Each costs it 20 on average, with an SD of 90. What is the SD of the shop’s total repair cost?",
+      q:"A phone store sells 400 independent repair plans. Each costs it 20 on average, with an SD of 90. What is the SD of the store’s total repair cost?",
       options:[
         {t:"1,800", ok:true, why:"SD of a total = σ × √n = 90 × √400 = 90 × 20 = 1,800. The expected total is 400 × 20 = 8,000."},
         {t:"36,000", why:"36,000 is 90 × 400, adding up the SDs. For independent plans the variances add, so the SD grows with √n."},

@@ -317,7 +317,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "In your notes, write:",
       {ol:[
-        "Two situations where you speak English often (for example: video calls with colleagues in other countries, a shop counter, a classroom, phone calls).",
+        "Two situations where you speak English often (for example: video calls with colleagues in other countries, a store counter, a classroom, phone calls).",
         "What makes listening hard in each one: noise, a phone line, mixed first languages, a fast pace, something else.",
         "From the table of seven reasons, the two that are the biggest risk for you. Use your notes on your starting recording from lesson 1."
       ]},

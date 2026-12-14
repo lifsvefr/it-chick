@@ -165,7 +165,7 @@ ICA.addUnit({
         ["A finished résumé, invoice, form or flyer","PDF","The layout stays fixed"],
         ["A draft for a colleague to correct","Editable file or shared document","They need to change it"],
         ["A budget others will keep using","Spreadsheet (`.xlsx`)","Formulas keep working"],
-        ["Something to print at a shop","PDF","The printer sees exactly what you see"]
+        ["Something to print at a print shop","PDF","The printer sees exactly what you see"]
       ]},
       {warn:"A PDF is **not** secret just because it is hard to edit. Text can be copied, and many apps can edit PDFs. A black box drawn over a number may leave the number underneath, where anyone can copy it. Remove private details from the original **before** you make the PDF."},
       {h:"Your turn 3"},
@@ -174,7 +174,7 @@ ICA.addUnit({
     ]},
     {h:"Why a CSV file loses your formulas", body:[
       "Two formats confuse people: `.csv` and `.txt` hold **only text**. A CSV opened in a spreadsheet app looks like a spreadsheet. But colors, formulas and extra sheets are not saved in it. Only the values are.",
-      {ex:"Kenji builds a shop budget with a formula: the total cell adds the column above it.\nSaved as `budget.xlsx`: the total updates when he changes a price.\nSaved as `budget.csv`: the total is stored as a plain number, such as 1240. Change a price, and the total stays 1240.", label:"Worked example"},
+      {ex:"Kenji builds a store budget with a formula: the total cell adds the column above it.\nSaved as `budget.xlsx`: the total updates when he changes a price.\nSaved as `budget.csv`: the total is stored as a plain number, such as 1240. Change a price, and the total stays 1240.", label:"Worked example"},
       "So keep your working copy as `.xlsx` (or `.ods`, the open format that LibreOffice uses). Save a CSV copy only when someone asks for the raw table, for example to load it into another program.",
       {key:"For files you want to open in 10 or 20 years, or send to people whose software you don’t know, choose widely supported formats: PDF for finished documents, CSV or plain text for simple data, JPEG or PNG for images."},
       "Some formats are published openly, so anyone may build apps for them: plain text, CSV, PNG, PDF and the OpenDocument formats. Others belong to one company, such as Apple Pages’ `.pages`, and open fully only in that company’s apps. The Codex entry {{file-formats}} has the details."
@@ -972,7 +972,7 @@ ICA.addUnit({
       {t:"Nothing; two copies is enough", why:"3-2-1 asks for three copies with one off-site. His setup fails against any disaster at his home."},
       {t:"A faster external drive", why:"Speed doesn’t matter to the rule. Location and number of copies do."}]},
     {id:"t1u2-l5-x8", after:3, type:"explain", q:"A friend says: “All my photos sync to the cloud, so I don’t need a backup.” Explain why that is risky, and what they should add.", hint:"Sync makes copies identical. What happens to the cloud copy if the original is deleted or scrambled?", model:"Sync is not a backup. Sync keeps the copies identical, so mistakes travel too. If a photo is deleted on the phone, it is deleted from the cloud. If ransomware scrambles the files, sync uploads the scrambled versions. A backup is a separate copy that does not change when the original does, so you can go back. Following the 3-2-1 rule, my friend should add an independent copy. An example is a backup to an external drive kept unplugged, plus one copy somewhere else. Then there are three copies on two kinds of storage, with one off-site.", points:["Says sync makes copies identical, including mistakes","Gives an example: a deletion or ransomware spreads to the cloud copy","Says a backup is a separate copy that doesn’t change with the original","Suggests an independent copy or the 3-2-1 rule"]},
-    {id:"t1u2-l5-x5", after:4, type:"mcq", q:"Ransomware scrambles every file on Kenji’s shop computer, including the OneDrive folder, which syncs. Which copy is most likely to be safe?", options:[
+    {id:"t1u2-l5-x5", after:4, type:"mcq", q:"Ransomware scrambles every file on Kenji’s store computer, including the OneDrive folder, which syncs. Which copy is most likely to be safe?", options:[
       {t:"An external drive that was unplugged and in a drawer", ok:true, why:"Malware can’t reach a disconnected drive. This is why the NCSC says to unplug backup drives when not in use."},
       {t:"The OneDrive copy, because it’s safely stored in the cloud", why:"Sync uploads the scrambled files. Version history may help roll back, but the synced copy itself is scrambled."},
       {t:"An external drive that’s always plugged in", why:"Ransomware can spread to attached drives automatically."},
@@ -1449,7 +1449,7 @@ ICA.addUnit({
       "[[sync]] (short for synchronize) keeps the same files identical on all your devices. Change a file on your laptop, and the change appears on your phone and in the cloud.",
       "It’s like several assistants who watch every copy of your notebook and update the others whenever one changes.",
       {warn:"Sync copies **everything**, including deletions and mistakes. Delete a photo on one device and it disappears from all of them. That’s why sync is not a backup."},
-      "Sync is wonderful when it works: write a shopping list on the laptop, see it on the phone at the shop. Just remember what it is: a mirror, not a safe. A mirror shows every change, good or bad.",
+      "Sync is wonderful when it works: write a shopping list on the laptop, see it on the phone at the store. Just remember what it is: a mirror, not a safe. A mirror shows every change, good or bad.",
       "Keep the sync app running, and check its icon now and then for warnings."
      ],
      builder:[
@@ -1904,10 +1904,10 @@ ICA.addUnit({
      {t:"Forever", why:"Bins are emptied automatically after a set time."},
      {t:"24 hours", why:"Much longer than that, but not unlimited."},
      {t:"One year", why:"Personal accounts keep deleted items for 30 days."}]},
-   {id:"t1u2-q41", lesson:"t1u2-l5", level:3, q:"A fire destroys a small shop overnight, including its computer and the backup drive next to it. Which copy most likely survives?", options:[
+   {id:"t1u2-q41", lesson:"t1u2-l5", level:3, q:"A fire destroys a small store overnight, including its computer and the backup drive next to it. Which copy most likely survives?", options:[
      {t:"A second backup drive kept at the owner’s home", ok:true, why:"It is off-site: in a different building, so one fire can’t reach it. That is the “1” in 3-2-1."},
-     {t:"A USB stick in the shop’s desk drawer", why:"Same building, so the same fire reaches it."},
-     {t:"The Recycle Bin on the shop computer", why:"It is part of the computer that burned."},
+     {t:"A USB stick in the store’s desk drawer", why:"Same building, so the same fire reaches it."},
+     {t:"The Recycle Bin on the store computer", why:"It is part of the computer that burned."},
      {t:"A copy in another folder on the same computer’s drive", why:"Same drive, same building: it is lost with the original."}]},
    {id:"t1u2-q42", lesson:"t1u2-l5", level:3, q:"Sione’s only copies of his family photos are on his phone and in a cloud photo service that syncs with it. He accidentally deletes an album and doesn’t notice for three months. Why might the photos be gone?", options:[
      {t:"The deletion synced and the cloud bin’s time limit passed", ok:true, why:"Sync removed them everywhere, and recently-deleted bins only keep items for a limited time (often 30 days). An independent backup would still have them."},

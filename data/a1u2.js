@@ -994,7 +994,7 @@ ICA.addUnit({
       {t:"Both rely mainly on experience and anecdotes, not data.", ok:true, why:"Nomvula uses what she has seen and a friend’s report; Ignacio uses his own customers and three closures."},
       {t:"Both give official traffic figures.", why:"Neither speaker gives figures for traffic."},
       {t:"Both agree that the charge would raise money for buses.", why:"Only Nomvula mentions buses."},
-      {t:"Neither has any point worth considering.", why:"Both raise real concerns: safety and traffic, and small shops. A fair listener notes this."}
+      {t:"Neither has any point worth considering.", why:"Both raise real concerns: safety and traffic, and small stores. A fair listener notes this."}
     ]}
    ],
    apply:{

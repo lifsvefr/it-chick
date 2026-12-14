@@ -47,7 +47,7 @@ ICA.addUnit({
       "Before you learn anything new, make one poster quickly, without any process. In lesson 12 you will make the same poster again, with research, many ideas, critique and saved versions. The Design Lab will then show the two side by side.",
       {lab:"design", tool:"poster", task:"d1u14-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: an open studios poster",
        prompt:"Make a poster for Kiln Street Open Studios in about 20 minutes, without research or sketches. Then save it.",
-       text:"**Starting task: an open studios poster.**\n\nAma Owusu coordinates Kiln Street Studios, a group of 18 artists who share an old pottery factory. Once a year they open their studios to the public. Ama says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and shop windows.\n\n**Words to use:**\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:** make a poster that makes a neighbor stop, understand and want to come. Work quickly, in about 20 minutes. Use **＋ Text**, **＋ Shape**, **＋ Image** and **＋ Symbol** (there is a flag). Make sure **Grid** is on.\n\nWhen you finish, tap **☆ Save** and name the version **Starting poster**. Then tap **☆ Mark best** on it in **Saved versions**.",
+       text:"**Starting task: an open studios poster.**\n\nAma Owusu coordinates Kiln Street Studios, a group of 18 artists who share an old pottery factory. Once a year they open their studios to the public. Ama says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use:**\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:** make a poster that makes a neighbor stop, understand and want to come. Work quickly, in about 20 minutes. Use **＋ Text**, **＋ Shape**, **＋ Image** and **＋ Symbol** (there is a flag). Make sure **Grid** is on.\n\nWhen you finish, tap **☆ Save** and name the version **Starting poster**. Then tap **☆ Mark best** on it in **Saved versions**.",
        rubric:["The event name is the first thing people see","The days, dates and times are easy to find","“Free, and everyone is welcome” is easy to see","The poster feels open and friendly, not only for art experts","All text shows ✓ for contrast in the lab","I saved my poster as Starting poster and marked it ★ best"]},
       "Keep this version, even if you don’t like it. Later tasks open it by its name, **Starting poster**, and the last lesson compares your final poster with it."
     ]},
@@ -233,7 +233,7 @@ ICA.addUnit({
     ]},
     {h:"Look at the places", body:[
       {h:"Your turn 1"},
-      "Choose three places where a poster like Ama’s could hang: a café, a library, a shop window, a bus stop, a school gate. Visit them if you can. If you can’t, use photos you have taken, or picture places you know well.",
+      "Choose three places where a poster like Ama’s could hang: a café, a library, a store window, a bus stop, a school gate. Visit them if you can. If you can’t, use photos you have taken, or picture places you know well.",
       {ol:["For each place, write two **observations**: the light, the distance people stand from the poster, what else is nearby, who passes.","Choose the two most useful observations, and write an **insight** for each: what it means for the design."]},
       "An example answer is at the start of the next part."
     ]},
@@ -329,7 +329,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Five-person research", how:["Ask five people one open question about something you want to design, such as “What would make you stop and read a notice about this?”","Write their answers in their own words, then write two insights."]},
-     {t:"One place, two observations", how:["Choose a noticeboard, shop window or screen you pass every day.","Write two observations and one insight: what would a notice need to work there?"]},
+     {t:"One place, two observations", how:["Choose a noticeboard, store window or screen you pass every day.","Write two observations and one insight: what would a notice need to work there?"]},
      {t:"Reflect", how:["Did any answer surprise you?","Which insight would change a design the most?"]}
    ], proof:"Notes from three places, an audit of five designs, and a one-page research summary saved in the lab as Research summary."},
    read:[{book:"gdppf", where:"Chapter 2 “Design Process”", note:"Optional. Its research part matches this lesson."}]
@@ -416,7 +416,7 @@ ICA.addUnit({
       {t:"Storing every image you like", why:"A board full of everything gives no direction."},
       {t:"Choosing which artwork to copy into the design", why:"References are for feeling, not copying."}
     ]},
-    {id:"d1u14-l2-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" rx="6" stroke-width="1.5"/><rect class="d-sage" x="16" y="32" width="60" height="44" stroke-width="1"/><rect class="d-lup" x="82" y="32" width="68" height="44" stroke-width="1"/><rect class="d-sage" x="16" y="84" width="22" height="22" stroke-width="1"/><rect class="d-lup" x="42" y="84" width="22" height="22" stroke-width="1"/><rect class="d-panel" x="68" y="84" width="22" height="22" stroke-width="1"/><text class="s" x="16" y="132">calm · clean · trust</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="120" rx="6" stroke-width="1.5"/><circle class="d-rose" cx="204" cy="52" r="18" stroke-width="1"/><rect class="d-gold" x="230" y="32" width="40" height="40" stroke-width="1" transform="rotate(12 250 52)"/><path class="d-lup" d="M282 34 L320 70 L282 70 Z" stroke-width="1"/><rect class="d-rose" x="186" y="84" width="22" height="22" stroke-width="1"/><rect class="d-gold" x="212" y="84" width="22" height="22" stroke-width="1"/><rect class="d-inkf" x="238" y="84" width="22" height="22"/><text class="s" x="186" y="132">loud · wild · party</text></svg>', alt:"Two moodboards. A has calm rectangles in green and blue, three soft swatches and the words calm, clean, trust. B has a tilted square, a circle and a triangle in rose and gold, bright swatches and the words loud, wild, party.", q:"The brief is a leaflet for a new dental clinic that wants nervous patients to feel safe. Which board fits better?", options:[
+    {id:"d1u14-l2-x5", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="8" y="16" font-weight="bold">A</text><rect class="d-panel" x="8" y="24" width="150" height="120" rx="6" stroke-width="1.5"/><rect class="d-sage" x="16" y="32" width="60" height="44" stroke-width="1"/><rect class="d-lup" x="82" y="32" width="68" height="44" stroke-width="1"/><rect class="d-sage" x="16" y="84" width="22" height="22" stroke-width="1"/><rect class="d-lup" x="42" y="84" width="22" height="22" stroke-width="1"/><rect class="d-panel" x="68" y="84" width="22" height="22" stroke-width="1"/><text class="s" x="16" y="132">calm · clean · trust</text><text x="178" y="16" font-weight="bold">B</text><rect class="d-panel" x="178" y="24" width="154" height="120" rx="6" stroke-width="1.5"/><circle class="d-rose" cx="204" cy="52" r="18" stroke-width="1"/><rect class="d-gold" x="230" y="32" width="40" height="40" stroke-width="1" transform="rotate(12 250 52)"/><path class="d-lup" d="M282 34 L320 70 L282 70 Z" stroke-width="1"/><rect class="d-rose" x="186" y="84" width="22" height="22" stroke-width="1"/><rect class="d-gold" x="212" y="84" width="22" height="22" stroke-width="1"/><rect class="d-inkf" x="238" y="84" width="22" height="22"/><text class="s" x="186" y="132">loud · wild · party</text></svg>', alt:"Two moodboards. A has calm rectangles in green and blue, three soft swatches and the words calm, clean, trust. B has a tilted square, a circle and a triangle in rose and gold, bright swatches and the words loud, wild, party.", q:"The brief is a flyer for a new dental clinic that wants nervous patients to feel safe. Which board fits better?", options:[
       {t:"A", ok:true, why:"Calm shapes, soft colors and the words calm, clean, trust match nervous patients."},
       {t:"B", why:"Loud, wild and party could make nervous patients more anxious."}
     ]},
@@ -870,7 +870,7 @@ ICA.addUnit({
     {h:"Log and decide", body:[
       {h:"Your turn 2"},
       "Here are five comments on Ama’s poster draft. Make a feedback log in your notes with four columns: **who**, **said**, **problem**, **decision** (act, test, park or decline), and add a short **reason** for each decision.",
-      {ex:"Ama (client): “Lovely! But can we say ‘18 artists’ bigger? The artists want to feel included.”\nMr. Haddad (neighbor, never visited): “Is it a shop? Do I have to buy something?”\nKeiko (artist in the group): “Use a photo of my ceramics, it will look more professional.”\nYour friend Dario: “I’d use purple, I love purple.”\nSione (neighbor, parent): “Can kids come? It looks like a gallery.”", label:"Your turn 2: five comments"},
+      {ex:"Ama (client): “Lovely! But can we say ‘18 artists’ bigger? The artists want to feel included.”\nMr. Haddad (neighbor, never visited): “Is it a store? Do I have to buy something?”\nKeiko (artist in the group): “Use a photo of my ceramics, it will look more professional.”\nYour friend Dario: “I’d use purple, I love purple.”\nSione (neighbor, parent): “Can kids come? It looks like a gallery.”", label:"Your turn 2: five comments"},
       "An example log is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -976,7 +976,7 @@ ICA.addUnit({
     {h:"Clients are partners", body:[
       {lead:"A client is anyone you design for: a friend, a club, a small business, a manager at work."},
       "Clients know their goals, their audience and their business. You know how design can reach those goals. A good project uses both kinds of knowledge. Most problems come from expectations that were never said out loud.",
-      "This lesson follows four invented clients: **Leila Rahimi**, who runs Margin Notes, a small bookshop; **Tavita Faleolo**, who leads a Pacific dance group; **Rafael Oliveira**, from a bicycle repair cooperative; and **Grace Mwangi**, who runs a catering business.",
+      "This lesson follows four invented clients: **Leila Rahimi**, who runs Margin Notes, a small bookstore; **Tavita Faleolo**, who leads a Pacific dance group; **Rafael Oliveira**, from a bicycle repair cooperative; and **Grace Mwangi**, who runs a catering business.",
       {warn:"This lesson describes pricing and agreements in general terms only. It is not legal, tax or financial advice. Rules differ between countries and change over time. For a real agreement, ask a qualified local adviser or a small-business advice service."}
     ]},
     {h:"The first conversation", body:[
@@ -984,7 +984,7 @@ ICA.addUnit({
       {table:[["Group","Example questions"],["Goal and problem","What should be different after this? Why now? What happens if we do nothing?"],["Audience","Who must notice it? What do they already know or believe?"],["Message","If people remember one thing, what is it?"],["Deliverables","What exactly do you need: sizes, formats, how many?"],["Constraints","Deadline? Budget? Printing? Colors or logos that must be used?"],["Decisions","Who approves the design? Who else must be happy?"],["Success","How will we know it worked?"]]},
       "Repeat back what you heard: “So the main goal is …, for …, by … Is that right?” Clients often change a sentence when they hear it said back. That is the point."
     ]},
-    {h:"Questions for a bookshop", body:[
+    {h:"Questions for a bookstore", body:[
       {h:"Your turn 1"},
       "Leila Rahimi sends you this message: *“Margin Notes turns ten next month! We need something for the birthday. Make it pop. Not too expensive.”*",
       "In your notes, write **eight** questions for your first conversation with Leila, at least one from each group in the table (goal, audience, message, deliverables, constraints, decisions, success). Then circle the two you think matter most.",
@@ -1038,7 +1038,7 @@ ICA.addUnit({
     ]},
     {h:"Write it back", body:[
       {h:"Your turn 2"},
-      "In the conversation, Leila answered: the goal is to bring new neighbors into the shop; the party is on Saturday, May 15, from 4 to 7 p.m.; she needs an A4 poster for the window and a square post for social media; the shop colors are dark green and cream; she wants the files in three weeks; her business partner, Omar, also approves.",
+      "In the conversation, Leila answered: the goal is to bring new neighbors into the store; the party is on Saturday, May 15, from 4 to 7 p.m.; she needs an A4 poster for the window and a square post for social media; the store colors are dark green and cream; she wants the files in three weeks; her business partner, Omar, also approves.",
       "In your notes, write the summary you would send to Leila, using the list in “Write the brief back”. Include two revision rounds and one thing that is **not** included.",
       "An example is at the start of the next part."
     ]},
@@ -1254,7 +1254,7 @@ ICA.addUnit({
     {id:"d1u14-l7-x2", after:4, type:"sort", q:"Is each sentence a design rationale or only an adjective?", buckets:["Rationale","Only an adjective"], items:[
       {t:"“The date is bold because people must find it in two seconds.”", b:0, why:"It names a choice, a reason and the audience."},
       {t:"“It’s clean and modern.”", b:1, why:"These are opinions, with no reason."},
-      {t:"“I used green because the bookshop’s sign is green, so people connect them.”", b:0, why:"Linked to recognition by the audience."},
+      {t:"“I used green because the bookstore’s sign is green, so people connect them.”", b:0, why:"Linked to recognition by the audience."},
       {t:"“The layout is fun.”", b:1, why:"It is an adjective, not a reason."},
       {t:"“The photo shows families because families are the audience.”", b:0, why:"Linked to the audience."}
     ]},
@@ -1419,9 +1419,9 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l8-x1", after:1, type:"mcq", q:"Which file name follows the pattern from this lesson?", options:[
-      {t:"bookshop_poster_v04_2027-05-02.png", ok:true, why:"It has the project, the item, a version with a leading zero and an ISO date."},
+      {t:"bookstore_poster_v04_2027-05-02.png", ok:true, why:"It has the project, the item, a version with a leading zero and an ISO date."},
       {t:"poster final NEW.png", why:"“Final” and “new” say nothing about order."},
-      {t:"bookshop_poster_v4_05-02-27_final_ok.png", why:"No leading zero, and the date is in a local order that doesn’t sort."},
+      {t:"bookstore_poster_v4_05-02-27_final_ok.png", why:"No leading zero, and the date is in a local order that doesn’t sort."},
       {t:"2.png", why:"It has no project, item or date."}
     ]},
     {id:"d1u14-l8-x2", after:1, type:"order", q:"Put these file names in the order a computer sorts them by name.", items:[
@@ -1847,7 +1847,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u14-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: an open studios poster",
        prompt:"Make the final Kiln Street poster, using your newest version and your feedback log. Save it as Final, and compare it with your starting poster from lesson 1.",
-       text:"**Final task: an open studios poster.**\n\nThis is the same task as in lesson 1. Ama Owusu coordinates Kiln Street Studios, a group of 18 artists in an old pottery factory. She says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and shop windows.\n\n**Words to use** (you may use the neighbors’ headline from lesson 10 as well):\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:**\n1. Under **Start from a saved version…**, find the group **Your turn 3: a co-designed round** and open **Co-design round**. (Not a ★ version from an earlier task: those miss the later changes.) If you have none on this device, add the words above quickly.\n2. Make the “act” changes from your plan, one at a time. After each one, tap **☆ Save** and use the name from your plan, such as **Act 1 dates**.\n3. Do the final checks: read every line aloud, check the dates, and make sure all text and every symbol show ✓ for contrast (symbols need 3 : 1).\n4. Tap **☆ Save**, name the version **Final**, then tap **☆ Mark best** on it.\n5. Look at **Before and after**, and drag the line between your starting poster and this one.",
+       text:"**Final task: an open studios poster.**\n\nThis is the same task as in lesson 1. Ama Owusu coordinates Kiln Street Studios, a group of 18 artists in an old pottery factory. She says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use** (you may use the neighbors’ headline from lesson 10 as well):\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:**\n1. Under **Start from a saved version…**, find the group **Your turn 3: a co-designed round** and open **Co-design round**. (Not a ★ version from an earlier task: those miss the later changes.) If you have none on this device, add the words above quickly.\n2. Make the “act” changes from your plan, one at a time. After each one, tap **☆ Save** and use the name from your plan, such as **Act 1 dates**.\n3. Do the final checks: read every line aloud, check the dates, and make sure all text and every symbol show ✓ for contrast (symbols need 3 : 1).\n4. Tap **☆ Save**, name the version **Final**, then tap **☆ Mark best** on it.\n5. Look at **Before and after**, and drag the line between your starting poster and this one.",
        rubric:["The event name, or the neighbors’ headline with the name close by, is the first thing people see","The days, dates and times are easy to find","“Free, and everyone is welcome” is easy to see","The poster feels open and friendly, not only for art experts","All text and symbols show ✓ for contrast in the lab","I saved my final poster as Final and marked it ★ best"]},
       "A model is at the start of the next part."
     ]},
@@ -1952,7 +1952,7 @@ ICA.addUnit({
      {t:"“It’s nice, but it could be better somehow, maybe with more of something.”", why:"It is not specific."}
    ]},
    {id:"d1u14-cp05", lesson:"d1u14-l5", level:2, q:"A client says, “Make the photo bigger.” You ask why, and they say, “People don’t see that we sell bikes.” What is the problem to solve?", options:[
-     {t:"People can’t tell what the shop sells", ok:true, why:"A bigger photo is one solution; a clearer headline might be another."},
+     {t:"People can’t tell what the store sells", ok:true, why:"A bigger photo is one solution; a clearer headline might be another."},
      {t:"The photo is too small", why:"That was the prescription, not the problem."},
      {t:"The client doesn’t like the layout", why:"They named a specific problem."},
      {t:"The photo should be replaced by a different, more expensive one from a stock site", why:"Nothing suggests the photo is wrong."}
@@ -2411,7 +2411,7 @@ ICA.addUnit({
      {t:"A type-only poster, a big-photo poster and a big-symbol poster", ok:true, why:"Each changes what leads."},
      {t:"The same poster in three slightly different blues", why:"Versions of one idea."},
      {t:"The same poster with the title 2 mm, 4 mm and 6 mm higher", why:"Small moves, not new ideas."},
-     {t:"The same poster printed on three different kinds of paper from the shop", why:"That is a production choice, not variety in ideas."}
+     {t:"The same poster printed on three different kinds of paper from the store", why:"That is a production choice, not variety in ideas."}
    ]},
    {id:"d1u14-q17", lesson:"d1u14-l3", level:2, q:"In Dow and colleagues’ study, which group made better final ads?", options:[
      {t:"The group that made three prototypes before feedback on all three", ok:true, why:"Their ads got more clicks and higher expert ratings."},

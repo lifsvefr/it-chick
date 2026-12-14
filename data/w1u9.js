@@ -118,13 +118,13 @@ ICA.addUnit({
       "Now write a full summary in the lab. The text to summarize is in the brief.",
       {lab:"write", tool:"draft", task:"w1u9-l1-s3", words:[60,110], textLabel:"Your brief", t:"Your turn 3: a fair summary for a newsletter",
        prompt:"Summarize the bike-share report in the brief in 60 to 110 words for your neighborhood newsletter. Start with a one-sentence summary. Keep both sides, the hedges, and the numbers with what they count. Write from notes, then check your summary against the source.",
-       text:"**A fair summary for a newsletter.**\n\nYour neighborhood newsletter wants a short, fair summary of this report. Readers have different views on bike-share, so fairness matters.\n\n**The source:** a first-year report from the Port Ellis city transport office.\n\nPort Ellis started a bike-share program last April, with 300 bikes at 40 stations. In its first year, riders took about 210,000 trips. Most trips were short: the average was 12 minutes.\n\nThe city says the program is a success. Use was highest near the train station and the university. In a survey of 1,200 riders, one in four said they had used a bike instead of a car at least once a week.\n\nNot everyone agrees. Some shop owners on Harbor Street say the stations took parking spaces their customers needed. Bikes were also often missing from stations on the hilly east side. Riders there said they could find a bike to ride down, but not one to ride back.\n\nThe program cost $1.1 million in its first year. Fares covered about 40 percent; the rest came from the city and a sponsor. The city council will decide in March whether to add 20 stations.\n\n**Your job:** 60 to 110 words. Start with one sentence that gives the point. Then add what the reader needs. Name the source (the city transport office’s report).",
-       rubric:["My first sentence gives the point of the report, not only the topic","I kept the city’s view and the shop owners’ and riders’ problems","Numbers say what they count (for example, riders surveyed, not all residents)","I kept the source’s hedges and added no opinion of my own","I used my own words and said where the facts come from","My summary is 60 to 110 words"]},
+       text:"**A fair summary for a newsletter.**\n\nYour neighborhood newsletter wants a short, fair summary of this report. Readers have different views on bike-share, so fairness matters.\n\n**The source:** a first-year report from the Port Ellis city transport office.\n\nPort Ellis started a bike-share program last April, with 300 bikes at 40 stations. In its first year, riders took about 210,000 trips. Most trips were short: the average was 12 minutes.\n\nThe city says the program is a success. Use was highest near the train station and the university. In a survey of 1,200 riders, one in four said they had used a bike instead of a car at least once a week.\n\nNot everyone agrees. Some store owners on Harbor Street say the stations took parking spaces their customers needed. Bikes were also often missing from stations on the hilly east side. Riders there said they could find a bike to ride down, but not one to ride back.\n\nThe program cost $1.1 million in its first year. Fares covered about 40 percent; the rest came from the city and a sponsor. The city council will decide in March whether to add 20 stations.\n\n**Your job:** 60 to 110 words. Start with one sentence that gives the point. Then add what the reader needs. Name the source (the city transport office’s report).",
+       rubric:["My first sentence gives the point of the report, not only the topic","I kept the city’s view and the store owners’ and riders’ problems","Numbers say what they count (for example, riders surveyed, not all residents)","I kept the source’s hedges and added no opinion of my own","I used my own words and said where the facts come from","My summary is 60 to 110 words"]},
       "A model is at the start of the next part."
     ]},
     /* 13 */
     {h:"Check Your turn 3", body:[
-      {ex:"Port Ellis’s bike-share had a busy first year, with about 210,000 trips, but also complaints, says the city transport office’s first-year report. The city calls the program a success. Riders used it most around the train station and the university, and a quarter of 1,200 riders surveyed said they used a bike instead of a car at least once a week. Some Harbor Street shop owners say the stations cost their customers parking spaces, and east-side riders often found no bike for the ride back up the hill. Fares paid about 40% of the $1.1 million cost. In March, the council decides whether to add 20 stations.", label:"A model (107 words)"},
+      {ex:"Port Ellis’s bike-share had a busy first year, with about 210,000 trips, but also complaints, says the city transport office’s first-year report. The city calls the program a success. Riders used it most around the train station and the university, and a quarter of 1,200 riders surveyed said they used a bike instead of a car at least once a week. Some Harbor Street store owners say the stations cost their customers parking spaces, and east-side riders often found no bike for the ride back up the hill. Fares paid about 40% of the $1.1 million cost. In March, the council decides whether to add 20 stations.", label:"A model (107 words)"},
       {list:["**The first sentence gives the point** (a busy first year, with problems) and names the report.","**“The city calls the program a success”** keeps the claim as the city’s view.","**“A quarter of 1,200 riders surveyed”** says who was counted. “A quarter of residents” would be wrong.","**The sentences are new,** not the report’s sentences with words swapped.","**Both problems are there,** in about the same space the source gave them.","**The decision in March** is at the end, because it is what a reader can still influence. If your summary is different, check it against the rubric."]}
     ]},
     /* 14 */
@@ -453,7 +453,7 @@ ICA.addUnit({
    try:[
     {id:"w1u9-l3-x1", after:0, type:"match", q:"Match each situation with the kind of report it needs.", pairs:[
       ["A project is halfway done, and the committee wants to know where it stands","Progress report","It says what is done, what is next and what is in the way."],
-      ["A customer slipped on a wet floor in the shop","Incident report","It records what happened and what will prevent it."],
+      ["A customer slipped on a wet floor in the store","Incident report","It records what happened and what will prevent it."],
       ["You went to a two-day course on food safety for your team","Trip or event report","It says what you learned that matters to the team."],
       ["The club must choose between three new meeting places","Recommendation report","It compares the options and recommends one."]]},
     {id:"w1u9-l3-x2", after:1, type:"order", q:"Put the parts of a short report in the usual order.", items:[
@@ -854,9 +854,9 @@ ICA.addUnit({
       {t:"Because you should not look at the source again once you have read it", why:"You open the source again afterward to check."},
       {t:"To leave out the numbers", why:"Numbers that matter stay, and you check them against the source."},
       {t:"To avoid copying the source’s sentences and words", ok:true, why:"With the source closed, you write what you understood, in your own words."}]},
-    {id:"w1u9-cp03", lesson:"w1u9-l1", level:3, q:"A source says: “In a survey of 50 shop owners on Main Street, 30 supported the new bike lane.” Lou writes: “60% of local businesses support the bike lane.” What is the main problem?", options:[
+    {id:"w1u9-cp03", lesson:"w1u9-l1", level:3, q:"A source says: “In a survey of 50 store owners on Main Street, 30 supported the new bike lane.” Lou writes: “60% of local businesses support the bike lane.” What is the main problem?", options:[
       {t:"The percentage is wrong, so the survey result is misreported", why:"30 of 50 is 60%. The problem is what it counts."},
-      {t:"The base: 50 shop owners on one street became all local businesses", ok:true, why:"The base of a number matters as much as the number."},
+      {t:"The base: 50 store owners on one street became all local businesses", ok:true, why:"The base of a number matters as much as the number."},
       {t:"Percentages are not allowed in summaries", why:"They are fine if they are exact and say what they count."},
       {t:"It should say “most businesses hate the bike lane,” to show the other side", why:"That is the opposite of the source."}]},
     {id:"w1u9-cp04", lesson:"w1u9-l2", level:1, q:"What makes a summary informative rather than descriptive?", options:[
@@ -875,7 +875,7 @@ ICA.addUnit({
       {t:"A full history of the thread, message by message, in the order it was written", why:"That is the thread again, only shorter."},
       {t:"What is decided, what is still open, and what you need from them by when", ok:true, why:"A short summary lets them act without reading the whole thread."}]},
     {id:"w1u9-cp07", lesson:"w1u9-l3", level:2, q:"Which sentence is an interpretation, not a finding?", options:[
-      {t:"The shop sold 120 umbrellas in March, twice as many as in February.", why:"These are counts from the records, so this is a finding."},
+      {t:"The store sold 120 umbrellas in March, twice as many as in February.", why:"These are counts from the records, so this is a finding."},
       {t:"Sales fell on the three days the card reader was down.", why:"It is a fact from the records."},
       {t:"We recommend a second card reader.", why:"This is a recommendation."},
       {t:"The rainy weather probably explains the higher umbrella sales.", ok:true, why:"It is a likely explanation, hedged with “probably.”"}]},
@@ -1051,7 +1051,7 @@ ICA.addUnit({
       {t:"What is done, and what is next", why:"These are core parts."},
       {t:"Problems, and the help needed", why:"This is often the most useful part."},
       {t:"A day-by-day diary of the writer’s work", ok:true, why:"Readers need results and status, not a diary."}]},
-    {id:"w1u9-q16", lesson:"w1u9-l3", level:2, q:"“This suggests that the new shop layout confused some customers.” What kind of statement is this?", options:[
+    {id:"w1u9-q16", lesson:"w1u9-l3", level:2, q:"“This suggests that the new store layout confused some customers.” What kind of statement is this?", options:[
       {t:"A finding", why:"It isn’t a checked fact; “suggests” marks it as a reading of the facts."},
       {t:"An interpretation", ok:true, why:"It explains the facts, and it is hedged."},
       {t:"A recommendation", why:"It doesn’t say what should happen."},

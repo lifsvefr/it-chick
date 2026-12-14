@@ -341,7 +341,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Requests and replies ===================== */
   {id:"w1u7-l3", title:"Requests that get answers, and replies that help", minutes:60,
-   hook:{q:"Which request is most likely to get a quick, useful answer?", options:["Any thoughts on the schedule for next month’s shifts at the shop?","Can you take the 9 a.m. shift on May 3? Please tell me by Wednesday.","Can you look at the new schedule when you have time and let me know?"], answer:1,
+   hook:{q:"Which request is most likely to get a quick, useful answer?", options:["Any thoughts on the schedule for next month’s shifts at the store?","Can you take the 9 a.m. shift on May 3? Please tell me by Wednesday.","Can you look at the new schedule when you have time and let me know?"], answer:1,
      reveal:"**“Can you take the 9 a.m. shift on May 3? Please tell me by Wednesday.”** The reader knows exactly what you need, can answer yes or no, and knows when. The other two are easy to put off: the first doesn’t say what kind of thoughts are needed, and the third doesn’t say what to report or by when. This lesson shows how to write requests like the second one, and how to reply well when you are the one being asked."},
    goals:["Write a request that says what, who, by when and why","Make a request easy to answer, including easy to say no to","Ask several questions in one email so none gets lost","Reply by answering first, in the order the questions were asked, and send a short holding reply when you need time"],
    learn:[

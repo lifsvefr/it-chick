@@ -571,7 +571,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three pictures of the regional order", body:[
-      "Imagine three photographs of the same street. One shows rival shops eyeing each other; one shows a big store that the smaller ones follow; one shows shopkeepers chatting at a weekly meeting. East Asia’s order has been described in all three ways.",
+      "Imagine three photographs of the same street. One shows rival stores eyeing each other; one shows a big store that the smaller ones follow; one shows store owners chatting at a weekly meeting. East Asia’s order has been described in all three ways.",
       {table:[
         ["Picture","Key works","What it expects to see"],
         ["Balance of power","Aaron Friedberg, “Ripe for Rivalry” (*International Security*, 1993/94)","Arms races, alliances against a rising China, crises over territory"],

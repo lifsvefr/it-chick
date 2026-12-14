@@ -45,7 +45,7 @@ ICA.addUnit({
       "Before you learn anything new, set one page. In lesson 14 you will do the same task again, and the Design Lab will show the two versions together, with a line you drag to compare them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u6-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: set a one-page article",
        prompt:"Set this short article on an A4 page so that it is comfortable to read. Put every part on the page and decide sizes, spacing and line lengths yourself. Work quickly and don’t polish. Then save.",
-       text:"**Starting task: set a one-page article.**\n\nA neighborhood newsletter needs this article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
+       text:"**Starting task: set a one-page article.**\n\nA neighborhood newsletter needs this article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "In the lab, tap **＋ Text** and paste a paragraph into the **Words** box. The **Size**, **Line height** and **Tracking** sliders are under it. Keep your first version, even if you don’t like it. It shows where you started."
     ]},
@@ -104,14 +104,14 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Choose a body text size for each job below. Think about the job, the reading distance and the readers. Write each size with one sentence of reasons.",
       {ol:[
-        "A medicine leaflet for older readers, printed and read at about 35 cm, often in poor light.",
-        "A timetable at a bus stop, read standing about 1 meter away.",
+        "A medicine information sheet for older readers, printed and read at about 35 cm, often in poor light.",
+        "A schedule at a bus stop, read standing about 1 meter away.",
         "A sign on a door, read from about 3 meters away. Start from text that is comfortable on paper at 30 cm: how many times farther is the reader?"
       ]},
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"1. Medicine leaflet: about 12–14 pt, above the usual 10–12 pt, because the readers are older and the light may be poor. A typeface with tall small letters helps too.\n2. Bus stop timetable: 1 meter is about three times 30 cm, so about three times a comfortable 12 pt: roughly 36–40 pt, and bigger for the route numbers people look for first.\n3. Door sign: 3 meters is ten times 30 cm, so about ten times 12 pt: roughly 120 pt. Its capitals are then about 3 cm tall, which matches the wall test in Your turn 1.", label:"Models for Your turn 3"},
+      {ex:"1. Medicine information sheet: about 12–14 pt, above the usual 10–12 pt, because the readers are older and the light may be poor. A typeface with tall small letters helps too.\n2. Bus stop schedule: 1 meter is about three times 30 cm, so about three times a comfortable 12 pt: roughly 36–40 pt, and bigger for the route numbers people look for first.\n3. Door sign: 3 meters is ten times 30 cm, so about ten times 12 pt: roughly 120 pt. Its capitals are then about 3 cm tall, which matches the wall test in Your turn 1.", label:"Models for Your turn 3"},
       "Your numbers may differ a little. What matters is the reasoning: start from the job and the distance, then think about the readers and the light."
     ]},
     {h:"Common mistakes", body:[
@@ -422,7 +422,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Fix one document", how:["Open a document you made: a letter, a notice, a CV or a worksheet.","Set the body line spacing to about 1.3–1.5 and headings to about 1.1. Choose an indent or a gap between paragraphs, and use only that."]},
+     {t:"Fix one document", how:["Open a document you made: a letter, a notice, a résumé or a worksheet.","Set the body line spacing to about 1.3–1.5 and headings to about 1.1. Choose an indent or a gap between paragraphs, and use only that."]},
      {t:"Compare two books", how:["Find two books or magazines at home. Which one feels easier to read?","Look at the space between the lines. Does leading explain part of the difference?"]},
      {t:"Reflect", how:["What line height felt best to you in Your turn 1?","Which spacing problem do you see most often in notices around you?"]}
    ], proof:"Your chosen line heights from the Type tester, your list of fixes for the choir notice and a saved article page with good leading."},
@@ -599,7 +599,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Tracking and kerning ===================== */
   {id:"d1u6-l4", title:"Tracking and kerning", minutes:75,
-   hook:{q:"A shop sign says “modern” in lowercase letters, but the r and the n are set so close that they touch. What do some people read instead?", options:["modem","modern","model"], answer:0,
+   hook:{q:"A store sign says “modern” in lowercase letters, but the r and the n are set so close that they touch. What do some people read instead?", options:["modem","modern","model"], answer:0,
      reveal:"**“modem”.** When r and n touch, they look like an m. Designers joke about this problem and call it “keming”. The space between letters is part of every word’s shape. This lesson is about two ways to control it: tracking, for whole words and lines, and kerning, for single pairs of letters."},
    goals:[
      "Tell tracking and kerning apart",
@@ -741,7 +741,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Spacing hunt", how:["Look at signs, packages and shop fronts. Find one word in capitals that looks crowded, and one big word with an uneven gap.","Photograph them, and write what you would change."]},
+     {t:"Spacing hunt", how:["Look at signs, packages and storefronts. Find one word in capitals that looks crowded, and one big word with an uneven gap.","Photograph them, and write what you would change."]},
      {t:"Fix a label", how:["Find something you made with a heading or label in capitals: a slide, a poster, a sign.","Add a little tracking to the capitals, and set any lowercase body text back to 0."]},
      {t:"Reflect", how:["Which pair in Your turn 2 surprised you most?","Where will you use negative tracking, and where positive?"]}
    ], proof:"Your tracking values from the Type tester, two photos of WAVY (equal distances and kerned by eye) and a saved social post with good spacing."},
@@ -1254,7 +1254,7 @@ ICA.addUnit({
       {t:"A pull quote is always longer than a block quote, and it is always placed at the end of the article", why:"Pull quotes are short, and can go anywhere in the layout."},
       {t:"A block quote must use straight quotation marks", why:"A block quote usually needs no quotation marks at all."}
     ]},
-    {id:"d1u6-l7-x7", after:8, type:"mcq", q:"A shop in Germany sees the price “1.500” on a website made in the US. What might a German reader think it means?", options:[
+    {id:"d1u6-l7-x7", after:8, type:"mcq", q:"A store in Germany sees the price “1.500” on a website made in the US. What might a German reader think it means?", options:[
       {t:"One thousand five hundred", ok:true, why:"In Germany, the period groups thousands; the decimal mark is a comma."},
       {t:"One and a half", why:"That is what a US reader would mean by 1.500."},
       {t:"Fifteen", why:"No common format reads it as fifteen."},
@@ -1269,7 +1269,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Punctuation clean-up", how:["Open a document or sign you made.","Fix straight quotes, dashes in ranges and apostrophes. Use one dash style throughout."]},
-     {t:"Number check", how:["Find a price list, timetable or table you use.","Do the numbers line up? Are dates clear for someone from another country?"]},
+     {t:"Number check", how:["Find a price list, schedule or table you use.","Do the numbers line up? Are dates clear for someone from another country?"]},
      {t:"Reflect", how:["Which mark was hardest to find on your keyboard?","Which number format is normal where you live?"]}
    ], proof:"Three lines typed with the right marks, a saved price list with aligned prices and a recipe card with two kinds of list."},
    sources:[
@@ -1687,7 +1687,7 @@ ICA.addUnit({
     ]},
     {h:"Find text in two scripts", body:[
       {h:"Your turn 2"},
-      "Collect real examples. Look at home, on a walk, or online: product packages, instruction leaflets, signs in stations or airports, or a website with a language switch.",
+      "Collect real examples. Look at home, on a walk, or online: product packages, instruction sheets, signs in stations or airports, or a website with a language switch.",
       {ol:[
         "Find **three** examples where two or more scripts appear together. Photograph or screenshot them.",
         "For each, write down: which scripts, which one is bigger or comes first, and whether they look balanced in size and weight.",
@@ -1699,7 +1699,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**What learners often find in Your turn 2.**",
       {list:[
-        "**Packages and leaflets** often list many languages one after another, with each script in a different font. Some match well; others mix a strong Latin font with a thin fallback for another script.",
+        "**Packages and instruction sheets** often list many languages one after another, with each script in a different font. Some match well; others mix a strong Latin font with a thin fallback for another script.",
         "**Signs in transport hubs** often put the local script first and biggest, then one or two others. The best ones match weight and visual size, so no language looks like an afterthought.",
         "**Websites** with a language switch sometimes mirror the whole layout for Arabic or Hebrew. Weaker ones only translate the words, so the text is right-aligned inside a left-to-right layout."
       ]},
@@ -1763,7 +1763,7 @@ ICA.addUnit({
     ]},
     {id:"d1u6-l9-x8", after:8, type:"mcq", q:"A café wants a sign that says “Russian tea” in Latin letters, with the R replaced by Я “to look Russian”. What is the problem?", options:[
       {t:"Я is a different letter, so Russian readers see nonsense; it plays on a stereotype", ok:true, why:"Use real Russian text, checked by a reader, or plain English."},
-      {t:"There is no problem: it is a common style that shops all over the world use for fun", why:"Common doesn’t make it readable or respectful."},
+      {t:"There is no problem: it is a common style that stores all over the world use for fun", why:"Common doesn’t make it readable or respectful."},
       {t:"Я is too hard to type", why:"Typing is not the issue; meaning and respect are."},
       {t:"Cyrillic letters can’t be printed", why:"Cyrillic prints like any script."}
     ]}
@@ -1859,7 +1859,7 @@ ICA.addUnit({
     ]},
     {h:"Audit a real document", body:[
       {h:"Your turn 2"},
-      "Choose a real document you have: a letter from a bank or school, a medicine leaflet, a menu, a notice at work, or a web page. Check it against this list. Write yes or no for each point, with a note.",
+      "Choose a real document you have: a letter from a bank or school, a medicine information sheet, a menu, a notice at work, or a web page. Check it against this list. Write yes or no for each point, with a note.",
       {ol:[
         "Is the body text big enough for its readers and reading distance?",
         "Is the line spacing comfortable, about 1.3–1.5?",
@@ -1912,7 +1912,7 @@ ICA.addUnit({
       {t:"That all text is at least 18 px", why:"1.4.12 is about spacing, not size."},
       {t:"That text is justified", why:"WCAG’s advice points away from justified text."}
     ]},
-    {id:"d1u6-l10-x4", after:2, type:"mcq", q:"A town posts its bus timetable on its website as a photo of the printed timetable. Which problems does this cause?", options:[
+    {id:"d1u6-l10-x4", after:2, type:"mcq", q:"A town posts its bus schedule on its website as a photo of the printed schedule. Which problems does this cause?", options:[
       {t:"Readers can’t enlarge, reflow or listen to it", ok:true, why:"Images of text fail 1.4.5 and make other needs hard to meet."},
       {t:"None, as long as the photo is sharp and taken in good light", why:"Sharpness doesn’t make a picture behave like text."},
       {t:"Only that it loads a little slowly", why:"Speed is a small issue; the access problems are bigger."},
@@ -1998,7 +1998,7 @@ ICA.addUnit({
     ]},
     {h:"Fix a weak type plan", body:[
       {h:"Your turn 2"},
-      "A volunteer wrote this plan for a printed A4 leaflet. Critique it.",
+      "A volunteer wrote this plan for a printed A4 flyer. Critique it.",
       {ex:"Body: Open Sans 9 pt, line height 1.1, one column across the whole page (about 110 characters per line), justified.\nParagraphs: a first-line indent and an empty line between them.\nHeadline 20 pt. Standfirst 18 pt. Subheadings 17 pt. Byline 10 pt.\nDetails: \"straight quotes\", opening hours written 9-5, a label in capitals with tracking 0.", label:"A weak type plan"},
       {ol:[
         "Find at least five problems. For each one, name the lesson that covers it.",
@@ -2092,7 +2092,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and check **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and check **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -2647,7 +2647,7 @@ ICA.addUnit({
      {t:"Indents are only allowed in Japanese", why:"Indents are common in many languages."},
      {t:"There is no issue: more signals always help readers find paragraphs", why:"Doubled signals make the page look full of holes."}
    ]},
-   {id:"d1u6-q11", lesson:"d1u6-l2", level:3, q:"A Hindi version of a leaflet uses the same line height as the English one, 1.2, and vowel signs from one line almost touch the next. What is the best fix?", options:[
+   {id:"d1u6-q11", lesson:"d1u6-l2", level:3, q:"A Hindi version of a flyer uses the same line height as the English one, 1.2, and vowel signs from one line almost touch the next. What is the best fix?", options:[
      {t:"Increase the line height for the Hindi text", ok:true, why:"Devanagari has marks above and below and needs more leading."},
      {t:"Make the Hindi text smaller", why:"Smaller text is harder to read; add leading instead."},
      {t:"Add tracking to the Hindi text", why:"Tracking breaks the headline that joins Devanagari letters."},
@@ -2740,7 +2740,7 @@ ICA.addUnit({
      {t:"The gap between paragraphs", why:"That is paragraph spacing."},
      {t:"A white path of gaps running down justified text", why:"That is a river."}
    ]},
-   {id:"d1u6-q26", lesson:"d1u6-l5", level:2, q:"A Hebrew leaflet is designed by someone used to English, and its paragraphs are set flush left. What should change?", options:[
+   {id:"d1u6-q26", lesson:"d1u6-l5", level:2, q:"A Hebrew flyer is designed by someone used to English, and its paragraphs are set flush left. What should change?", options:[
      {t:"Set the Hebrew paragraphs flush right", ok:true, why:"Hebrew readers return to the right edge."},
      {t:"Center them", why:"Centered long text is hard to read in any language."},
      {t:"Justify them, with no hyphens", why:"Flush right is the natural, safer choice."},
@@ -2906,7 +2906,7 @@ ICA.addUnit({
      {t:"After the consonant, in the order it is said, as in most alphabets", why:"The i-sign is written before."},
      {t:"Nowhere: Devanagari has no vowel signs", why:"Vowel signs are central to Devanagari."}
    ]},
-   {id:"d1u6-q53", lesson:"d1u6-l9", level:3, q:"A health leaflet must be in English, Arabic and Urdu. What is the best plan?", options:[
+   {id:"d1u6-q53", lesson:"d1u6-l9", level:3, q:"A health flyer must be in English, Arabic and Urdu. What is the best plan?", options:[
      {t:"Fonts for each script, Arabic and Urdu flush right, checked by native readers", ok:true, why:"That covers fonts, direction and accuracy."},
      {t:"One Latin font for all three, all flush left", why:"A Latin font may not contain Arabic script, and the direction would be wrong."},
      {t:"Machine-translate and print without checking", why:"Unchecked translations and shaping often contain errors."},

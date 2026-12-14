@@ -921,7 +921,7 @@ ICA.addUnit({
     {id:"t1u4-l4-x10", after:3, type:"sort", q:"Whose problem is it? Sort each error by where the problem most likely is.", buckets:["The request (address or permission)","The website’s server"], items:[
       {t:"404 Not Found after Priya clicks a link in an old email", b:0, why:"A 4xx code: the page at that address doesn’t exist. The link is out of date."},
       {t:"403 Forbidden on a staff-only page Tomás opened by mistake", b:0, why:"A 4xx code: he doesn’t have permission for that page."},
-      {t:"500 Internal Server Error when Ana presses Pay", b:1, why:"A 5xx code: something broke on the shop’s server."},
+      {t:"500 Internal Server Error when Ana presses Pay", b:1, why:"A 5xx code: something broke on the store’s server."},
       {t:"503 Service Unavailable on concert-ticket day", b:1, why:"A 5xx code: the server is overloaded. Waiting and trying again is the fix."}
     ]}
    ],
@@ -945,7 +945,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Cookies: the site’s ticket", body:[
-      {lead:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. So how does a shop remember your cart?"},
+      {lead:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. So how does a store remember your cart?"},
       "A [[cookie]] is a small piece of text that a website asks your browser to store. Your browser sends it back with every later request to the same site. Think of a coat-check ticket: the site gives you a numbered ticket, you show it each time you come back, and the site finds your coat. Here, the coat is your cart, your sign-in or your settings.",
       {table:[
         ["What cookies do","Example"],
@@ -988,7 +988,7 @@ ICA.addUnit({
       "Practice the gentle fix safely.",
       {list:[
         "**Android:** in Chrome, tap **⋮ → Delete browsing data → More options**. Set the time range to **Last hour** and check only **Cached images and files**. Tap **Delete data**.",
-        "**iPhone:** in **Website Data**, find a site you are **not** signed in to (an old news or shop site). Swipe left on it and tap **Delete**."
+        "**iPhone:** in **Website Data**, find a site you are **not** signed in to (an old news or store site). Swipe left on it and tap **Delete**."
       ]},
       "**Check:** open an app or site you were signed in to, such as your email in the browser. You should still be signed in. That shows clearing the cache (or one other site’s data) didn’t touch your other sign-ins."
     ]},
@@ -1027,11 +1027,11 @@ ICA.addUnit({
       {t:"The items in a shopping cart on a site where Ana hasn’t signed in", b:1, why:"Without an account, a cookie (or similar site storage) links the cart to her browser."},
       {t:"A copy of a script that makes a menu open", b:0, why:"Scripts are files, cached like images and styles."}
     ]},
-    {id:"t1u4-l4-x4", after:2, type:"mcq", q:"After a shop updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
+    {id:"t1u4-l4-x4", after:2, type:"mcq", q:"After a store updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
       {t:"A hard refresh, then clearing cached files", ok:true, why:"The pattern (broken for her, fine for others, right after an update) suggests her browser is mixing old cached files with the new page. A hard refresh or clearing the cache fetches fresh copies without signing her out."},
       {t:"Reinstall the operating system", why:"Far too drastic. The problem is a few old files in one browser."},
       {t:"Clear all cookies, history and passwords for all time", why:"Deleting everything would sign her out of every site and could lose saved data. Start with the gentlest fix."},
-      {t:"Assume the shop’s website is down and try tomorrow", why:"Her colleague can use it, so the site is up. Something on her side is different: her cache."}
+      {t:"Assume the store’s website is down and try tomorrow", why:"Her colleague can use it, so the site is up. Something on her side is different: her cache."}
     ]},
     {id:"t1u4-l4-x5", after:2, type:"mcq", q:"Dmitri clears **cookies and site data** in his browser. What will he notice?", options:[
       {t:"He’s signed out, and some site settings are reset.", ok:true, why:"Cookies hold sign-ins and choices, such as language. Without them, sites treat him as a new visitor."},
@@ -1419,9 +1419,9 @@ ICA.addUnit({
       {t:"Move the router out of the cabinet, to a central, higher spot", ok:true, why:"Metal blocks signals, and corners waste coverage. Better placement is free and often fixes weak rooms."},
       {t:"Switch every device to the 6 GHz band", why:"Higher bands carry more data but reach less far through walls. That would likely make the bedroom worse."}
     ]},
-    {id:"t1u4-cp07", lesson:"t1u4-l9", level:2, q:"Yuki adds shoes to a cart on a shop website without signing in. She closes the tab. The next day the shoes are still in her cart. What made this possible?", options:[
+    {id:"t1u4-cp07", lesson:"t1u4-l9", level:2, q:"Yuki adds shoes to a cart on a store website without signing in. She closes the tab. The next day the shoes are still in her cart. What made this possible?", options:[
       {t:"A cookie her browser stored and then sent back on her next visit", ok:true, why:"A cookie works like a coat-check ticket. The browser shows it on each visit, so the site can find her cart."},
-      {t:"The browser cache saved a copy of the shop’s logo and pages", why:"The cache stores copies of files such as images and style sheets to load pages faster. It doesn’t tell the site who she is."},
+      {t:"The browser cache saved a copy of the store’s logo and pages", why:"The cache stores copies of files such as images and style sheets to load pages faster. It doesn’t tell the site who she is."},
       {t:"The site recognized her IP address", why:"IP addresses change and are often shared, so they are a poor way to recognize one person. Cookies do this job."},
       {t:"DNS remembered what she put in the cart for the next visit", why:"DNS only turns names into IP addresses. It knows nothing about carts."}
     ]},
@@ -1650,7 +1650,7 @@ ICA.addUnit({
       "Domains are rented, not bought. You pay a **registrar** for the right to use a name, usually yearly, and renew to keep it. If an organization lets a domain lapse, someone else may register it, and old links or email addresses at that domain may then lead to the new owner.",
       "What a TLD does **not** tell you: whether a site is trustworthy (scams use every ending), or where a business is based (`.tv` is Tuvalu’s code and `.io` the British Indian Ocean Territory’s, yet both are used worldwide).",
       "Domain labels can be up to 63 characters and are case-insensitive: `Example.ORG` and `example.org` are the same domain.",
-      "When you see an unfamiliar domain, ask whether it’s the one you expected for that organization. Banks, governments and shops usually keep the same registered domain everywhere, with subdomains for different services (`help.`, `login.`, `shop.`). A different registered domain, even one containing the brand’s name, belongs to someone else until proven otherwise."
+      "When you see an unfamiliar domain, ask whether it’s the one you expected for that organization. Banks, governments and stores usually keep the same registered domain everywhere, with subdomains for different services (`help.`, `login.`, `shop.`). A different registered domain, even one containing the brand’s name, belongs to someone else until proven otherwise."
      ],
      pro:[
       "The DNS is a tree. The root is above all TLDs; each TLD is run by a **registry**, which keeps the authoritative list of registered names and their name servers. Registrars sell registrations to the public and pass them to the registry. ICANN coordinates the root and the policies for generic TLDs; country-code TLDs set many of their own rules.",
@@ -2382,7 +2382,7 @@ ICA.addUnit({
       {t:"His internet connection is completely down", why:"The text arrived, so his connection works."},
       {t:"The page arrived as one single file, and the end of that file was cut off", why:"Pages aren’t sent as one file. The HTML and each image are separate requests."}
     ]},
-    {id:"t1u4-q59", lesson:"t1u4-l4", level:1, q:"A shop changes the address of its sale page. When you open the old address, your browser goes to the new one by itself. Which status code did the server send?", options:[
+    {id:"t1u4-q59", lesson:"t1u4-l4", level:1, q:"A store changes the address of its sale page. When you open the old address, your browser goes to the new one by itself. Which status code did the server send?", options:[
       {t:"301", ok:true, why:"301 means “moved permanently”. The browser follows to the new address without you doing anything."},
       {t:"404", why:"404 means the page wasn’t found. The browser would show an error instead of moving on."},
       {t:"503", why:"503 means the server is overloaded or down for repairs."},

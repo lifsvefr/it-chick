@@ -845,7 +845,7 @@ ICA.addUnit({
      h:"CSV: a table written as plain text",
      body:[
       {lead:"A CSV file is a table with everything except the values taken away: one row per line, commas between the cells."},
-      "You met [[csv|CSV]] files in Digital Foundations ({{csv-files}}). Banks, shops, survey tools and club membership systems all export them, so “read this CSV and work something out” is one of the most useful jobs for a short Python program. Here is a community bake sale’s record, saved as `sales.csv`:",
+      "You met [[csv|CSV]] files in Digital Foundations ({{csv-files}}). Banks, stores, survey tools and club membership systems all export them, so “read this CSV and work something out” is one of the most useful jobs for a short Python program. Here is a community bake sale’s record, saved as `sales.csv`:",
       {
        code:"date,item,qty,price\n2026-11-01,banana bread,3,4.50\n2026-11-01,\"cookies, oat\",12,1.25\n2026-11-02,banana bread,2,4.50\n2026-11-02,samosa,10,1.50",
        lang:"txt",

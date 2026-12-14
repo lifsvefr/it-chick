@@ -39,7 +39,7 @@ ICA.addUnit({
         "Everyone living in Ghana, linked by its laws, schools and markets",
         "The custom of bowing to greet people",
         "A religion followed in more than 50 countries",
-        "All the people in one city who depend on the same buses, shops and hospital"
+        "All the people in one city who depend on the same buses, stores and hospital"
       ]}
     ]},
     {h:"Personal troubles and public issues", body:[
@@ -223,7 +223,7 @@ ICA.addUnit({
         "The **[[proletariat]]** are the workers, who own no means of production and must sell their labor for a wage."
       ]},
       "In Marx’s view, history is driven by conflict between classes. Under capitalism, he argued, owners profit from the work of the workers, so their interests clash.",
-      {ex:"A bakery owner owns the ovens, the shop and the flour. Five bakers own none of these. They work for a wage.\n\nIn Marx’s terms: the owner is the bourgeoisie, the bakers are the proletariat. The bread sells for more than the cost of wages and flour, and the owner keeps the difference.", label:"Worked example: Marx’s terms in a bakery"},
+      {ex:"A bakery owner owns the ovens, the store and the flour. Five bakers own none of these. They work for a wage.\n\nIn Marx’s terms: the owner is the bourgeoisie, the bakers are the proletariat. The bread sells for more than the cost of wages and flour, and the owner keeps the difference.", label:"Worked example: Marx’s terms in a bakery"},
       "Marx’s ideas are still debated. Critics point out that the revolutions he expected did not happen in the most industrial countries, and that many workers later gained a middle-class standard of living. Supporters reply that his questions about ownership and power still explain a great deal. Sociologists across this debate use his question **who owns, and who gains?** (Lesson 4).",
       {h:"Your turn 3"},
       "Apply Marx’s terms to a modern case. In your notes, write 2–3 sentences about a food delivery app. Check your answer against this list:",
@@ -494,7 +494,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Common misconceptions", body:[
-      "**Answer to Your turn 3 (a model).** A functionalist would note the manifest function: faster travel links the neighborhood to jobs in the center. A latent function may be new shops and cafés near the stops. A conflict theorist would ask who gains and who pays: landlords and newcomers gain, while long-time renters may be pushed out by higher rents. Using both lenses shows the benefits and also who carries the costs.",
+      "**Answer to Your turn 3 (a model).** A functionalist would note the manifest function: faster travel links the neighborhood to jobs in the center. A latent function may be new stores and cafés near the stops. A conflict theorist would ask who gains and who pays: landlords and newcomers gain, while long-time renters may be pushed out by higher rents. Using both lenses shows the benefits and also who carries the costs.",
       {list:[
         "**“Functionalists think everything is good.”** Merton’s dysfunctions are harmful effects.",
         "**“Conflict theory is only about violence.”** “Conflict” means competing interests, such as rents and wages, as well as open fights.",
@@ -653,7 +653,7 @@ ICA.addUnit({
     ]},
     {id:"e2u1-l3-x2", after:4, type:"match", q:"Match each concept to the example that shows it.", pairs:[
       ["Manifest function","A university’s stated aim of teaching students a profession","It is the intended, recognized purpose."],
-      ["Latent function","Students meet their future business partners at university","It’s a real but unintended consequence."],
+      ["Latent function","Students meet their future business partners in college","It’s a real but unintended consequence."],
       ["Dysfunction","A strict exam system leads many students to drop out and leaves them without qualifications","It has undesirable consequences for how society works."],
       ["Front stage","A salesclerk’s cheerful greeting to customers","Goffman’s front stage is where we perform for an audience."],
       ["Backstage","Staff relaxing and joking in the break room","Backstage is out of the audience’s view, where people drop the performance."],
@@ -802,7 +802,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Correlation, cause and rates ===================== */
   {id:"e2u1-l8", title:"Correlation, cause and rates", minutes:70,
-   hook:{q:"Through the year, ice cream sales and sunscreen sales rise and fall together. What is the best explanation?", options:["Eating ice cream makes people want sunscreen","People who buy sunscreen treat themselves to ice cream","Hot weather drives both","Shops display them side by side"], answer:2, reveal:"**Hot weather drives both.** Two things can move together without either causing the other. That happens when a hidden third variable pushes them both: a [[spurious-correlation|spurious correlation]]. This lesson shows how to tell [[correlation]] from [[causation]], and how to compare places fairly with rates."},
+   hook:{q:"Through the year, ice cream sales and sunscreen sales rise and fall together. What is the best explanation?", options:["Eating ice cream makes people want sunscreen","People who buy sunscreen treat themselves to ice cream","Hot weather drives both","Stores display them side by side"], answer:2, reveal:"**Hot weather drives both.** Two things can move together without either causing the other. That happens when a hidden third variable pushes them both: a [[spurious-correlation|spurious correlation]]. This lesson shows how to tell [[correlation]] from [[causation]], and how to compare places fairly with rates."},
    goals:[
      "Say what a correlation is, positive or negative",
      "Use three tests to judge a claim that one thing causes another",
@@ -1374,7 +1374,7 @@ ICA.addUnit({
         "**History:** how has it changed over time, and what would it have looked like a generation ago or in another country?"
       ]},
       {ex:"Mei struggles to afford housing near her job. As a personal trouble, she could look for cheaper apartments or ask for a raise. Using the sociological imagination, she notices that many workers in her city face the same problem, that housing costs have risen faster than wages, and that planning rules and investment patterns play a part. Her trouble is real, and it is also a public issue.", label:"Worked example"},
-      "The tool works for good news as well as bad. More women going to university, or people living longer, are also patterns with social causes that the sociological imagination can explain."
+      "The tool works for good news as well as bad. More women going to college, or people living longer, are also patterns with social causes that the sociological imagination can explain."
      ],
      pro:[
       "Mills wrote *The Sociological Imagination* partly as a critique of his own discipline. He attacked what he called “grand theory” (abstract system-building, with Talcott Parsons as his main target) and “abstracted empiricism” (narrow statistical studies that lost sight of big questions). He wanted sociology to address the major issues of its time in ways ordinary people could use.",

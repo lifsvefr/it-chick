@@ -150,11 +150,11 @@ ICA.addUnit({
       {t:"A cultural universal is at work.", why:"A cultural universal is a feature found in every society. This is one company’s gap between words and practice."},
       {t:"The company has no culture.", why:"It has a culture; it just isn’t the one its website describes. The real culture rewards late-night work."}
     ]},
-    {id:"e2u2-l1-x11", after:3, type:"mcq", q:"A visitor gives a thumbs-up to thank a shop owner. The owner looks offended. What best explains this?", options:[
+    {id:"e2u2-l1-x11", after:3, type:"mcq", q:"A visitor gives a thumbs-up to thank a store owner. The owner looks offended. What best explains this?", options:[
       {t:"The meaning of a symbol is learned, so it can differ between cultures.", ok:true, why:"Right. A gesture is a symbol. Its meaning comes from shared agreement in a group, and groups agree on different meanings."},
-      {t:"The shop owner doesn’t understand gestures.", why:"The owner understood the gesture in their own culture’s way. The meanings differ; neither person lacks understanding."},
+      {t:"The store owner doesn’t understand gestures.", why:"The owner understood the gesture in their own culture’s way. The meanings differ; neither person lacks understanding."},
       {t:"A thumbs-up has one true meaning that the visitor got wrong.", why:"Symbols have no meaning outside the groups that use them. That is what makes them symbols."},
-      {t:"The shop owner is rude to visitors.", why:"Nothing suggests rudeness. The owner reacted to what the gesture means in their own culture."}
+      {t:"The store owner is rude to visitors.", why:"Nothing suggests rudeness. The owner reacted to what the gesture means in their own culture."}
     ]},
     {id:"e2u2-l1-x4", after:5, type:"spot", q:"A blog post summarizes language research. Tap each claim that goes beyond what the evidence shows.", ask:"overstates the evidence", parts:[
       "In a 2007 experiment, ",
@@ -287,7 +287,7 @@ ICA.addUnit({
     {id:"e2u2-l6-x3", after:3, type:"explain", q:"At 3 a.m. on an empty street, with no police and no cameras, most drivers still stop at a red light. Explain why, using the ideas of norms, sanctions and internalization.", size:"3–4 sentences", model:"Stopping at a red light is a formal norm, a law, and it also carries some moral weight because it protects other people. At 3 a.m. there is almost no chance of a formal sanction such as a fine. But most drivers have internalized the norm: it has become part of how they feel, so running the light would feel wrong or make them anxious. That inner sanction, together with habit, keeps them following the norm when nobody is watching.", points:["Identifies the red-light rule as a norm (a law)", "Notes that outside sanctions are unlikely at that time", "Explains internalization: the norm has become part of how people feel", "Concludes that inner sanctions or habit keep people following it"]}
    ],
    apply:{intro:"Notice norms around you. This is observation only. Don’t record or photograph people, and do nothing that could embarrass anyone. You don’t have to do it now: save your notes and come back to finish this task later.", tasks:[
-     {t:"Spend some time in a public place (a café, bus, park or a line in a shop) and list five unwritten rules people follow.", how:["Sit somewhere comfortable and watch. Don’t take photos or notes about people who could be identified.","Write down five behaviors that almost everyone follows without being told.","For each, decide: is it a folkway, or one of the mores? Then note any sanction you saw (a look, a thank-you, a comment)."], write:"Where you were… Rule 1… Rule 2… Rule 3… Rule 4… Rule 5… Folkway or mores for each… Sanctions you noticed…"}
+     {t:"Spend some time in a public place (a café, bus, park or a line in a store) and list five unwritten rules people follow.", how:["Sit somewhere comfortable and watch. Don’t take photos or notes about people who could be identified.","Write down five behaviors that almost everyone follows without being told.","For each, decide: is it a folkway, or one of the mores? Then note any sanction you saw (a look, a thank-you, a comment)."], write:"Where you were… Rule 1… Rule 2… Rule 3… Rule 4… Rule 5… Folkway or mores for each… Sanctions you noticed…"}
    ], proof:"Notes with five observed norms, each classified as a folkway or one of the mores, and any sanctions you saw."},
    read:[
      {book:"soc", where:"Chapter 3 “Culture”, Section 3.2 “Elements of Culture” (norms and sanctions)"}
@@ -563,7 +563,7 @@ ICA.addUnit({
       ]},
       {ex:"A school of 800 students starts a new homework app. By Rogers’s model, innovators are 2.5% of 800 = 0.025 × 800 = 20 students. Early adopters are 13.5% of 800 = 108 students. So about 20 + 108 = 128 students would be using it before the majority starts.", label:"Worked example: how many adopt early?"},
       {h:"Your turn 1"},
-      "A town of 2,000 people gets a new bike-sharing scheme. Use Rogers’s model.",
+      "A town of 2,000 people gets a new bike-sharing program. Use Rogers’s model.",
       {ol:[
         "How many people are innovators and early adopters together?",
         "How many are laggards?",
@@ -603,7 +603,7 @@ ICA.addUnit({
       "A model answer is on the next card."
     ]},
     {h:"Common mistakes", body:[
-      "**Answer to Your turn 3 (a model).** “Globalization makes some things more alike: the same brands and apps appear in many cities, and some small languages are losing speakers. This supports the homogenization view. But people also rework what arrives. Burger chains in India change their menus, which is glocalization, and K-pop mixes Korean and global styles, which is hybridity. So the answer depends on which part of culture we mean. Shops may look more alike, while music and food keep producing new mixtures.”",
+      "**Answer to Your turn 3 (a model).** “Globalization makes some things more alike: the same brands and apps appear in many cities, and some small languages are losing speakers. This supports the homogenization view. But people also rework what arrives. Burger chains in India change their menus, which is glocalization, and K-pop mixes Korean and global styles, which is hybridity. So the answer depends on which part of culture we mean. Stores may look more alike, while music and food keep producing new mixtures.”",
       {list:[
         "**“Diffusion means copying.”** Borrowed things are almost always selected and reworked.",
         "**“Culture only flows from the West.”** Music, film, food and sports travel from many regions.",
@@ -796,7 +796,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Reality as a shared agreement ===================== */
   {id:"e2u2-l9", title:"Reality as a shared agreement", minutes:80,
-   hook:{q:"A banknote is printed paper. Why can you buy food with it?", options:["The paper itself is valuable","The government keeps gold for every note","People agree to treat it as money","Banks force shops to accept it"], answer:2, reveal:"**People agree to treat it as money.** Most money today isn’t backed by gold. It works because everyone expects everyone else to accept it. Sociologists call things like this **socially constructed**. That doesn’t make them fake: try paying rent without money. This lesson shows how shared agreements become the reality we live in."},
+   hook:{q:"A banknote is printed paper. Why can you buy food with it?", options:["The paper itself is valuable","The government keeps gold for every note","People agree to treat it as money","Banks force stores to accept it"], answer:2, reveal:"**People agree to treat it as money.** Most money today isn’t backed by gold. It works because everyone expects everyone else to accept it. Sociologists call things like this **socially constructed**. That doesn’t make them fake: try paying rent without money. This lesson shows how shared agreements become the reality we live in."},
    goals:[
      "Explain what it means that something is socially constructed, and why constructed doesn’t mean unreal",
      "Describe how habits become institutions that later generations take for granted",
@@ -831,7 +831,7 @@ ICA.addUnit({
       "A message spreads in a town: “Sugar will run out next week.” In fact, supplies are normal. In your notes, write: (1) how people define the situation, (2) what they do, and (3) the real consequence. The answers are on the next card."
     ]},
     {h:"Self-fulfilling prophecies", body:[
-      "**Answer to Your turn 2.** (1) People define the situation as a coming shortage. (2) They rush to the shops and buy extra sugar. (3) Shelves empty, and some people can’t buy any: a real shortage, caused by the belief.",
+      "**Answer to Your turn 2.** (1) People define the situation as a coming shortage. (2) They rush to the stores and buy extra sugar. (3) Shelves empty, and some people can’t buy any: a real shortage, caused by the belief.",
       "The sociologist Robert K. Merton (1948) named a special case of this: the **[[self-fulfilling-prophecy|self-fulfilling prophecy]]**. It is a **false** belief that leads people to act in ways that make it come true. Merton’s example was the bank rush above: a sound bank fails because people believe it will.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u2-l9-sf1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-rose" x="20" y="8" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="31" text-anchor="middle">A false belief</text><text class="s" x="150" y="51" text-anchor="middle">“The bank will fail.”</text><path class="d-ink" d="M150 66 L150 90" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-lup" x="20" y="92" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="115" text-anchor="middle">People act on it</text><text class="s" x="150" y="135" text-anchor="middle">everyone takes their money out</text><path class="d-ink" d="M150 150 L150 174" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-gold" x="20" y="176" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="199" text-anchor="middle">The belief comes true</text><text class="s" x="150" y="219" text-anchor="middle">the bank runs out of cash</text><path class="d-ink" d="M150 234 L150 258" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-sage" x="20" y="260" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="283" text-anchor="middle">“We were right!”</text><text class="s" x="150" y="303" text-anchor="middle">the result seems to prove it</text><path class="d-ink" d="M282 288 L318 288 L318 36 L286 36" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/></svg>', alt:"Four boxes in a loop. A false belief (“the bank will fail”) leads people to act on it (everyone takes their money out), so the belief comes true (the bank runs out of cash), and the result seems to prove it (“we were right!”). An arrow returns to the top.", cap:"Merton’s self-fulfilling prophecy. The result seems to prove the belief, which makes the next false belief easier to believe."},
       "Expectations in classrooms have been studied too. In *Pygmalion in the Classroom* (1968), Robert Rosenthal and Lenore Jacobson reported that when teachers were told some students would “bloom”, those students’ test scores later rose more. Later reviews found that teacher-expectation effects are real but usually small, and they vary a lot. Treat famous findings like this: interesting, influential, and often weaker than the headline.",
@@ -863,17 +863,17 @@ ICA.addUnit({
       {t:"Marriage isn’t constructed, because every society has it.", why:"Something can be found everywhere and still be made by people. Its forms and rules differ widely between societies."},
       {t:"Constructed things stop mattering as soon as you change your own mind about them.", why:"Institutions are backed by laws and other people’s expectations. One person changing their mind doesn’t change them."}
     ]},
-    {id:"e2u2-l3-x6", after:2, type:"mcq", q:"A false rumor spreads that a town’s water supply is unsafe. Shops quickly run out of bottled water, and some families who can’t buy any start using an unsafe well. Which idea best explains how the rumor created a real problem?", options:[
+    {id:"e2u2-l3-x6", after:2, type:"mcq", q:"A false rumor spreads that a town’s water supply is unsafe. Stores quickly run out of bottled water, and some families who can’t buy any start using an unsafe well. Which idea best explains how the rumor created a real problem?", options:[
       {t:"The Thomas theorem", ok:true, why:"Situations people define as real are real in their consequences. People acted on their definition of the situation. Their actions produced real shortages and real risks, even though the original claim was false."},
       {t:"Organic solidarity", why:"Organic solidarity describes how specialized people who need each other hold modern society together. It doesn’t explain how a false belief causes real results."},
       {t:"Alienation", why:"Alienation is Marx’s idea about workers being cut off from their work. It doesn’t explain how a false belief causes real results."},
       {t:"Cultural lag", why:"Cultural lag is norms trailing behind technology. Here the problem comes from people acting on a false belief."}
     ]},
-    {id:"e2u2-l9-x3", after:3, type:"order", q:"Put the steps of a self-fulfilling prophecy in order, using a rumor about a healthy shop.", items:[
-      {t:"A false rumor says a healthy local shop is about to close.", why:"It starts with a false definition of the situation."},
+    {id:"e2u2-l9-x3", after:3, type:"order", q:"Put the steps of a self-fulfilling prophecy in order, using a rumor about a healthy store.", items:[
+      {t:"A false rumor says a healthy local store is about to close.", why:"It starts with a false definition of the situation."},
       {t:"Regular customers believe it and start shopping elsewhere.", why:"People act on the belief."},
-      {t:"The shop’s sales fall sharply.", why:"Their actions change the real situation."},
-      {t:"The shop closes, and people say the rumor was right.", why:"The false belief has come true, and the result seems to prove it."}
+      {t:"The store’s sales fall sharply.", why:"Their actions change the real situation."},
+      {t:"The store closes, and people say the rumor was right.", why:"The false belief has come true, and the result seems to prove it."}
     ]},
     {id:"e2u2-l3-x8", after:3, type:"explain", q:"A rumor spreads on social media that gas will run out next week. Thousands of drivers rush to fill their tanks, and stations run dry. Explain what happened using the Thomas theorem and Merton’s self-fulfilling prophecy.", size:"3–4 sentences", model:"The Thomas theorem says that situations defined as real are real in their consequences. At first there was no shortage, but because people defined the situation as one, they acted on that belief: they rushed to fill up and bought extra. Their actions created the shortage they feared. This is Robert K. Merton’s self-fulfilling prophecy: a false belief that makes itself come true, like a rumor that empties a sound bank. It shows that what people believe about a situation, not only the facts, shapes what happens.", points:["States the Thomas theorem", "Explains that people acted on their definition of the situation", "Names the self-fulfilling prophecy as a false belief that makes itself true", "Concludes that shared beliefs shape real outcomes"]}
    ],
@@ -975,7 +975,7 @@ ICA.addUnit({
     ]},
     {id:"e2u2-l3-x5", after:2, type:"sort", q:"Role conflict or role strain? Ask whether the tension is between two different statuses or inside one.", buckets:["Role conflict (between statuses)","Role strain (within one status)"], items:[
       {t:"Kenji’s manager wants him to work late on the night of his daughter’s school concert.", b:0, why:"Employee and parent are different statuses making incompatible demands: role conflict."},
-      {t:"As a teacher, Ana must be both friendly with students and a strict, fair marker.", b:1, why:"Both demands come from the single status of teacher: role strain."},
+      {t:"As a teacher, Ana must be both friendly with students and a strict, fair grader.", b:1, why:"Both demands come from the single status of teacher: role strain."},
       {t:"Sione is a police officer called to an incident involving his own cousin.", b:0, why:"Officer and family member are different statuses that pull in opposite directions. This is role conflict."},
       {t:"A new manager must keep her team happy while cutting their budget.", b:1, why:"Both expectations come from the one status of manager: role strain."},
       {t:"Rodrigo, who studies at a language school and works part-time at the town’s seafood plant, has an exam on the same day as a compulsory staff training.", b:0, why:"Student and employee are two statuses with clashing demands: role conflict."},
@@ -1158,7 +1158,7 @@ ICA.addUnit({
     {h:"Socialization never stops", body:[
       "**Answer to Your turn 1 (an example).** Family: “Always greet older relatives first.” Peers: “Don’t try too hard in class or you’ll look like a show-off.” School: “Hand work in on time.” Media: “Success means having expensive things.” A clash: school rewarded effort, while peers mocked it.",
       "Socialization continues all through the **life course**, the stages from birth to old age. Many societies mark the move from one stage to the next with a ceremony, or **rite of passage**: a quinceañera at 15 in many Latin American families, Japan’s Coming of Age Day for young adults, a graduation, a wedding, a retirement party.",
-      "Before people take on a new role, they often practice it. This is **[[anticipatory-socialization|anticipatory socialization]]**: preparing for a role before you hold it. A student nurse on hospital placements, a teenager practicing for a first job interview, and a couple taking a class before their baby is born are all examples.",
+      "Before people take on a new role, they often practice it. This is **[[anticipatory-socialization|anticipatory socialization]]**: preparing for a role before you hold it. A student nurse training on hospital wards, a teenager practicing for a first job interview, and a couple taking a class before their baby is born are all examples.",
       {h:"Your turn 2"},
       "An invented diary study asks teenagers how many hours a week they spend with each agent. Here are one teenager’s totals.",
       {table:[
@@ -1189,7 +1189,7 @@ ICA.addUnit({
         ["Example","A medical student shadows doctors","A new recruit gets a uniform, haircut and strict schedule"]
       ]},
       {h:"Your turn 3"},
-      "In your notes app, write 3 to 5 sentences about a big transition you or someone you know went through: starting work, moving country, retiring, becoming a parent. Check that you:",
+      "In your notes app, write 3 to 5 sentences about a big transition you or someone you know went through: starting work, moving to another country, retiring, becoming a parent. Check that you:",
       {list:[
         "name the transition;",
         "say what had to be learned, and from whom;",
@@ -1458,13 +1458,13 @@ ICA.addUnit({
       {t:"The studies showed that nobody obeys authority.", why:"The opposite: in his best-known version about two-thirds of participants obeyed to the end. And that finding isn’t the ethics issue."}
     ]},
     {id:"e2u2-l5-x6", after:2, type:"spot", q:"Read these notes from a planning meeting. Tap each sign of **groupthink**.", ask:"is a sign of groupthink", parts:[
-      {t:"The team leader opens by saying she is “certain this launch can’t fail”.", flag:true, why:"An illusion of invulnerability, especially when the leader states it first, is a classic symptom. It discourages doubt."},
+      {t:"The team leader opens by saying she is “certain this launch can’t fail”.", flag:true, why:"A feeling that the group can’t fail is a classic warning sign, especially when the leader says it first. It discourages doubt."},
       " ",
       {t:"Members review last year’s sales figures together.", flag:false, why:"Looking at evidence together is good practice, not a symptom."},
       " ",
       {t:"Ana has doubts about the budget but keeps quiet so she won’t seem negative.", flag:true, why:"Self-censorship of doubts is a core sign of groupthink."},
       " ",
-      {t:"When Kenji raises a risk, others say he’s “not a team player”.", flag:true, why:"Direct pressure on dissenters to fall into line is a groupthink symptom."},
+      {t:"When Kenji raises a risk, others say he’s “not a team player”.", flag:true, why:"Putting pressure on people who disagree is a warning sign of groupthink."},
       " ",
       {t:"The rival company is described as “too slow and stupid to react”.", flag:true, why:"Stereotyping outsiders as weak or foolish is one of Janis’s symptoms."},
       " ",
@@ -1553,7 +1553,7 @@ ICA.addUnit({
       {list:[
         "**“Bureaucracy just means slow paperwork.”** In sociology it means a type of organization with hierarchy, specialized jobs, written rules and impersonal treatment. It can be fast and fair, or slow and rigid.",
         "**“An ideal type is the ideal, best version.”** It is a simplified model for comparing real cases.",
-        "**“McDonaldization is only about restaurants.”** Ritzer applied it to universities, hospitals, shops and apps.",
+        "**“McDonaldization is only about restaurants.”** Ritzer applied it to universities, hospitals, stores and apps.",
         "**“Michels proved democracy in organizations is impossible.”** He described a strong tendency. Term limits and member votes can push against it."
       ]}
     ]}
@@ -1561,11 +1561,11 @@ ICA.addUnit({
    try:[
     {id:"e2u2-l5-x2", after:0, type:"sort", q:"Classify each organization using Etzioni’s three types.", buckets:["Normative (voluntary)","Coercive","Utilitarian"], items:[
       {t:"A community choir", b:0, why:"People join because they love singing together; the rewards are non-material: normative."},
-      {t:"A prison", b:1, why:"Inmates are compelled to be there: coercive."},
+      {t:"A prison", b:1, why:"Prisoners are forced to be there: coercive."},
       {t:"A factory where people work for wages", b:2, why:"People join for a material reward, their pay: utilitarian."},
       {t:"An animal rescue charity run by volunteers", b:0, why:"Joined out of shared values with no pay: normative."},
       {t:"A university that students attend to earn a degree", b:2, why:"Students join to gain a qualification that brings material benefits: utilitarian."},
-      {t:"A military unit in a country with compulsory national service", b:1, why:"Conscripts are required by law to serve: coercive. (Where service is voluntary and paid, the military is closer to utilitarian.)"}
+      {t:"A military unit in a country with compulsory national service", b:1, why:"People called up by law must serve: coercive. (Where service is voluntary and paid, the military is closer to utilitarian.)"}
     ]},
     {id:"e2u2-l13-x1", after:1, type:"mcq", q:"In a hospital, nurses report to a ward manager, who reports to a director. Each staff member has a specialized job, and every procedure follows a written protocol. Which idea do these features match?", options:[
       {t:"Weber’s ideal-type bureaucracy", ok:true, why:"Right. A hierarchy of authority, a division of labor and written rules are features of Weber’s ideal-type bureaucracy."},
@@ -1629,11 +1629,11 @@ ICA.addUnit({
      {t:"A folkway", why:"Breaking a folkway, like a greeting custom, is merely awkward. Months of shunning show this norm carries real moral weight."},
      {t:"A law", why:"A law is a formal norm enforced by the state. The question says no law requires attending."},
      {t:"A formal norm", why:"Formal norms are written down and officially enforced. This one is unwritten and enforced by neighbors."}]},
-   {id:"e2u2-cp05", lesson:"e2u2-l8", level:2, q:"When a phone payment app first launched, a few tech fans tried it. Years later most shops accepted it. Leon only started using it last month, after almost everyone around him had. In Rogers’s terms, Leon is…", options:[
+   {id:"e2u2-cp05", lesson:"e2u2-l8", level:2, q:"When a phone payment app first launched, a few tech fans tried it. Years later most stores accepted it. Leon only started using it last month, after almost everyone around him had. In Rogers’s terms, Leon is…", options:[
      {t:"an innovator", why:"Innovators are the first few to try something new. Leon was one of the very last."},
      {t:"an early adopter", why:"Early adopters follow soon after the innovators, before the majority. Leon came after the majority."},
      {t:"a laggard", ok:true, why:"Right. Rogers called the last people to take up an innovation, after the majority, the laggards."},
-     {t:"part of the majority", why:"The majority adopted the app years earlier, when most shops started to accept it. Leon came after them."}]},
+     {t:"part of the majority", why:"The majority adopted the app years earlier, when most stores started to accept it. Leon came after them."}]},
    {id:"e2u2-cp06", lesson:"e2u2-l9", level:2, q:"A false rumor says a small, successful bakery is about to close. Regular customers stop placing large orders for events, so its income falls, and within months it does close. Which idea fits best?", options:[
      {t:"Role strain", why:"Role strain is tension within the demands of one status. This case is about a belief that changed many people’s actions."},
      {t:"A self-fulfilling prophecy", ok:true, why:"Yes. A false belief (the bakery will close) led people to act in ways that made it come true. This is Merton’s self-fulfilling prophecy."},
@@ -1740,7 +1740,7 @@ ICA.addUnit({
         ["Formal","Awards, promotions, certificates","Fines, suspensions, prison"]
       ]},
       "Norms are always relative to a setting. Shouting is expected at a football match and forbidden in a hospital ward. The same act can follow one norm and break another.",
-      {ex:"Mei eats a sandwich on a metro train where eating is banned by posted rules.\n• Norm type: formal (written rule), low moral weight (a folkway-like rule made official).\n• Likely sanctions: annoyed looks from passengers (negative, informal) and possibly a fine from staff (negative, formal).\n• The same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Worked example: classifying one norm and its sanctions"},
+      {ex:"Mei eats a sandwich on a metro train where eating is banned by posted rules.\n• The norm is formal, because it is a written rule. It has low moral weight: it is like a folkway that has been made official.\n• The likely sanctions are annoyed looks from passengers (negative and informal) and perhaps a fine from staff (negative and formal).\n• The same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Worked example: classifying one norm and its sanctions"},
       "Most people follow most norms without thinking. Sociologists say norms are **internalized**: they become part of how we feel, so we feel embarrassment or guilt even when nobody is watching. That inner sanction is often stronger than any outside one."
      ],
      pro:[
@@ -1881,7 +1881,7 @@ ICA.addUnit({
         "**Subcultures**: groups with their own style, slang or values who still take part in mainstream life, such as gamers, surfers or skateboarders.",
         "**Countercultures**: groups that reject major mainstream values and live by alternatives, such as the 1960s Western youth counterculture."
       ]},
-      "The lines move. Something rebellious today can be sold in shops tomorrow, and yesterday’s popular entertainment can become today’s classical art.",
+      "The lines move. Something rebellious today can be sold in stores tomorrow, and yesterday’s popular entertainment can become today’s classical art.",
       "Most people move between several of these at once: a fan of popular music who also belongs to a hobby subculture and occasionally goes to the opera."
      ],
      builder:[
@@ -2123,7 +2123,7 @@ ICA.addUnit({
       "Across the **life course**, key ideas are:",
       {table:[
         ["Concept","Meaning","Example"],
-        ["Anticipatory socialization","Preparing for a future role","A trainee teacher on placement"],
+        ["Anticipatory socialization","Preparing for a future role","A student teacher practicing in a classroom"],
         ["Resocialization","Replacing old norms with new ones","A migrant learning workplace norms in a new country"],
         ["Total institution","A place cutting people off from wider society under one authority","Prisons, military training camps, monasteries"],
         ["Degradation ceremony","Stripping an old identity on entry","Uniforms, haircuts, numbers instead of names"]
@@ -2329,12 +2329,12 @@ ICA.addUnit({
         ["Principle","Example outside fast food"],
         ["Efficiency","Self-checkout; online booking; drive-through services"],
         ["Calculability","Rankings, targets, “calls per hour”, word counts"],
-        ["Predictability","Chain hotels and shops that look the same in every city"],
+        ["Predictability","Chain hotels and stores that look the same in every city"],
         ["Control","Scripted conversations; apps that set workers’ pace"]
       ]},
       "The **irrationality of rationality** is Ritzer’s term for when rational systems produce irrational results: long lines at “fast” food outlets, automated phone menus that waste hours, standardized tests that reward test practice rather than learning.",
-      "Notice who does the work in McDonaldized systems. Customers increasingly do unpaid tasks (scanning their own shopping, clearing their own tables, filling in their own forms), while workers’ tasks are broken into small, controlled steps. Ritzer links this to Weber’s fear of an “iron cage” in which efficiency becomes an end in itself.",
-      {ex:"Online grocery delivery: one-click ordering (efficiency), delivery-time targets and star ratings (calculability), the same app layout in every city (predictability), and algorithms that assign routes and time each delivery (control). Irrationality: the rider who is penalized for a delay caused by a broken lift.", label:"Worked example: an app through Ritzer’s lens"}
+      "Notice who does the work in McDonaldized systems. Customers increasingly do unpaid tasks (scanning their own groceries, clearing their own tables, filling in their own forms), while workers’ tasks are broken into small, controlled steps. Ritzer links this to Weber’s fear of an “iron cage” in which efficiency becomes an end in itself.",
+      {ex:"Take online grocery delivery. One-click ordering shows efficiency. Delivery-time targets and star ratings show calculability. The same app layout in every city shows predictability. Algorithms that assign routes and time each delivery show control. The irrationality of rationality appears when a rider is penalized for a delay caused by a broken elevator.", label:"Worked example: an app through Ritzer’s lens"}
      ],
      pro:[
       "Ritzer’s argument has been applied to universities (“McUniversity”), health care, tourism and religion, and more recently to digital platforms, where algorithms set the pace of gig workers and quantify everything from deliveries to likes.",
@@ -2342,7 +2342,7 @@ ICA.addUnit({
       {list:[
         "**Consumers value it.** Predictability and speed are useful, especially for people with little time or money.",
         "**Local adaptation.** Global chains constantly modify products and practices to fit local cultures ({{cultural-change|glocalization}}), so outcomes are less uniform than the argument implies.",
-        "**Resistance and alternatives** such as slow-food movements, independent shops and craft production show that rationalization is contested.",
+        "**Resistance and alternatives** such as slow-food movements, independent stores and craft production show that rationalization is contested.",
         "**Pessimism.** Like Weber’s “iron cage”, the argument can underplay human agency."
       ]},
       "The concept is most useful as a lens: when you meet a service or institution, ask where efficiency, calculability, predictability and control are at work, who benefits from them, and who bears their costs (often workers whose tasks become tightly controlled).",
@@ -2402,7 +2402,7 @@ ICA.addUnit({
       "Erving Goffman (1922–1982) was born in Mannville, Alberta, Canada, and studied sociology at the University of Chicago. He spent his career watching ordinary interaction very closely: how people greet, apologize, save face and manage embarrassment.",
       "His big idea, **dramaturgy**, compares social life to theater. We perform on a **front stage** for audiences, relax and prepare on a **back stage**, and use costumes, props and scripts to manage the impression we make.",
       "Goffman wasn’t saying people are fake. He was showing how much skilled, cooperative work goes into making everyday life run smoothly.",
-      "Think of a job interview: the clothes, the handshake, the careful answers, then the relief of talking freely to a friend afterwards. That is front stage and back stage."
+      "Think of a job interview: the clothes, the handshake, the careful answers, then the relief of talking freely to a friend afterward. That is front stage and back stage."
      ],
      builder:[
       "Key works and concepts:",
@@ -2418,7 +2418,7 @@ ICA.addUnit({
       "Sociologists use Goffman to study service work, medicine, online self-presentation, stigma and the ritual side of everyday life.",
       "Other key ideas: **teams** (people who cooperate to sustain a performance, like restaurant staff), **face** (the positive image a person claims in an interaction) and **face-work** (the tact people use to save their own and others’ face, such as pretending not to notice a mistake).",
       "Goffman’s method was close observation: he watched and noted small details of conduct that most people never consciously notice, then built concepts that let others see them too.",
-      "His writing is famously readable, full of examples from hotels, hospitals, shops and casinos."
+      "His writing is famously readable, full of examples from hotels, hospitals, stores and casinos."
      ],
      pro:[
       "Goffman’s *Asylums* drew on participant observation in a large US psychiatric hospital in the mid-1950s and became influential in debates about institutional care and deinstitutionalization. *Stigma* shaped research on disability, mental illness and health (see [[stigma]]).",
@@ -2489,7 +2489,7 @@ ICA.addUnit({
    {id:"generalized-other", term:"Generalized other", def:"George Herbert Mead’s term for the shared expectations of society as a whole, which we learn to take into account.", codex:"george-herbert-mead"},
    {id:"agent-of-socialization", term:"Agent of socialization", def:"A person, group or institution that teaches us culture, such as family, peers, school, the workplace, religion, government or media.", codex:"agents-of-socialization"},
    {id:"peer-group", term:"Peer group", def:"A group of people similar in age and social status who share interests, such as school friends.", codex:"agents-of-socialization"},
-   {id:"anticipatory-socialization", term:"Anticipatory socialization", def:"Preparing for a role before you hold it, such as a student nurse on placement.", codex:"agents-of-socialization"},
+   {id:"anticipatory-socialization", term:"Anticipatory socialization", def:"Preparing for a role before you hold it, such as a student nurse training in a hospital.", codex:"agents-of-socialization"},
    {id:"resocialization", term:"Resocialization", def:"Unlearning old norms and behaviors and learning new ones, for example after migrating or entering the military.", codex:"agents-of-socialization"},
    {id:"total-institution", term:"Total institution", def:"Goffman’s term (1961) for a place where people live cut off from wider society. One authority controls daily life there, as in a prison or a military training camp.", codex:"agents-of-socialization"},
    {id:"primary-group", term:"Primary group", def:"A small, close, long-lasting group based on personal and emotional ties, such as a family or close friends.", codex:"groups"},
@@ -2654,10 +2654,10 @@ ICA.addUnit({
      {t:"Being an elected mayor", why:"Won through an election: achieved."},
      {t:"Being a university graduate", why:"Earned through study: achieved."}
    ]},
-   {id:"e2u2-q23", lesson:"e2u2-l10", level:3, q:"Lucía is a head teacher. She must support her staff’s wellbeing while also enforcing strict new performance targets on them. Separately, her mother is in hospital on the day of a school inspection. Which is which?", options:[
-     {t:"The staff dilemma is role strain; the hospital clash is role conflict.", ok:true, why:"Supporting and pressuring staff are both demands of one status (head teacher): role strain. Daughter and head teacher are two statuses with clashing demands: role conflict."},
+   {id:"e2u2-q23", lesson:"e2u2-l10", level:3, q:"Lucía is a principal. She must support her staff’s wellbeing while also enforcing strict new performance targets on them. Separately, her mother is in hospital on the day of a school inspection. Which is which?", options:[
+     {t:"The staff dilemma is role strain; the hospital clash is role conflict.", ok:true, why:"Supporting and pressuring staff are both demands of one status (principal): role strain. Daughter and principal are two statuses with clashing demands: role conflict."},
      {t:"Both are role conflict.", why:"Only the second involves two different statuses. The first is tension inside one status."},
-     {t:"Both are role strain.", why:"The hospital clash involves two statuses (daughter and head teacher), which makes it role conflict."},
+     {t:"Both are role strain.", why:"The hospital clash involves two statuses (daughter and principal), which makes it role conflict."},
      {t:"The staff dilemma is role conflict; the hospital clash is role strain.", why:"This reverses them. Conflict is between statuses; strain is within one."}
    ]},
    {id:"e2u2-q24", lesson:"e2u2-l10", level:2, q:"After winning an international award, a novelist finds that people introduce her only as “the famous writer”, whatever the setting. Which concept fits?", options:[
@@ -2825,7 +2825,7 @@ ICA.addUnit({
      {t:"A law; a negative formal sanction", why:"No law forbids it, and no official body punished her."},
      {t:"A formal norm; a negative informal sanction", why:"The sanction is right, but the norm is unwritten, so it is informal, not formal."}
    ]},
-   {id:"e2u2-q51", lesson:"e2u2-l6", level:3, q:"Ana feels guilty for taking an extra free sample at a shop, even though nobody saw her. What does this show about norms?", options:[
+   {id:"e2u2-q51", lesson:"e2u2-l6", level:3, q:"Ana feels guilty for taking an extra free sample at a store, even though nobody saw her. What does this show about norms?", options:[
      {t:"She has internalized the norm, so she sanctions herself.", ok:true, why:"Right. Internalized norms become part of how we feel, so guilt works as an inner sanction even when nobody is watching."},
      {t:"The norm is a law, so she fears a fine.", why:"No law is involved, and nobody saw her. Her guilt comes from inside."},
      {t:"Norms only work when someone is watching.", why:"Her guilt shows the opposite: internalized norms work without an audience."},

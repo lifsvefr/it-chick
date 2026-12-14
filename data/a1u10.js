@@ -352,8 +352,8 @@ ICA.addUnit({
     {h:"Worked example: one idea, three audiences", body:[
       "The town council will discuss closing Main Street to cars on Sunday mornings. This is a real kind of local debate, and reasonable people disagree. Supporters talk about safe walking, outdoor café tables and less noise. Opponents talk about deliveries, customers who drive, and neighbors who need a car to get around. We use it here only as practice material.",
       "Valentina supports the idea. She has to speak to three groups, so she sets three different goals.",
-      {table:[["Audience","Where most stand","Her goal"],["The walking club","+2: they like it, but haven’t done anything","Reinforce: come to the council meeting on the 12th and say so"],["Parents at the school fair","0: they haven’t thought about it","Create: see why it matters to families, and support a trial"],["Main Street shop owners","−2: worried about losing customers","Change one step: agree to a one-month trial with delivery hours"]]},
-      "Her central idea is the same in all three talks. Her request is different, because each group starts in a different place. Asking the shop owners to “love the plan” would put it far outside what they can accept today."
+      {table:[["Audience","Where most stand","Her goal"],["The walking club","+2: they like it, but haven’t done anything","Reinforce: come to the council meeting on the 12th and say so"],["Parents at the school fair","0: they haven’t thought about it","Create: see why it matters to families, and support a trial"],["Main Street store owners","−2: worried about losing customers","Change one step: agree to a one-month trial with delivery hours"]]},
+      "Her central idea is the same in all three talks. Her request is different, because each group starts in a different place. Asking the store owners to “love the plan” would put it far outside what they can accept today."
     ]},
     {h:"Your turn 1: place the listeners", body:[
       {h:"Your turn 1"},
@@ -394,12 +394,12 @@ ICA.addUnit({
     {h:"Your turn 3: open for doubters", body:[
       {h:"Your turn 3"},
       "Read the card, then record the opening of a talk to listeners who mostly disagree with you.",
-      {lab:"speak", task:"a1u10-l3-s1", t:"Your turn 3: opening for the shop owners", prompt:"In about 45 seconds, open a talk to Main Street shop owners who are worried about a car-free Sunday morning. Start with common ground, name their concern fairly, give one reason that matters to them, and ask for a small step: a one-month trial. Don’t tell them they are wrong.", seconds:45, textLabel:"Your card", text:"**Your listeners:** about 20 shop and café owners on Main Street. Most are worried (about −2 on the scale).\n\n**Their concern:** customers who drive won’t come, and deliveries will be harder.\n\n**Facts you can use:**\n\n- The plan: Main Street closed to cars on Sundays from 8 a.m. to 1 p.m. Deliveries allowed before 8.\n\n- A town nearby tried the same thing. Their café owners’ group reported more Sunday customers, not fewer. (Results in another town may differ here.)\n\n- The parking lot behind the library, two minutes away, stays open.\n\n**Your request:** support a one-month trial in May, then vote again.\n\n**Your task (about 45 seconds):** open the talk. Don’t try to win everything.", rubric:["I started with common ground we really share","I named their concern fairly, in words they would accept","I gave one reason that matters to shop owners","I asked for a small step: a one-month trial","I didn’t tell them they were wrong","It took about 45 seconds"], model:"We all want Main Street to be busy on Sundays. I do too: I shop here every weekend."},
-      "Play it back. Would a worried shop owner keep listening after your first two sentences? A model is at the start of the next part."
+      {lab:"speak", task:"a1u10-l3-s1", t:"Your turn 3: opening for the store owners", prompt:"In about 45 seconds, open a talk to Main Street store owners who are worried about a car-free Sunday morning. Start with common ground, name their concern fairly, give one reason that matters to them, and ask for a small step: a one-month trial. Don’t tell them they are wrong.", seconds:45, textLabel:"Your card", text:"**Your listeners:** about 20 store and café owners on Main Street. Most are worried (about −2 on the scale).\n\n**Their concern:** customers who drive won’t come, and deliveries will be harder.\n\n**Facts you can use:**\n\n- The plan: Main Street closed to cars on Sundays from 8 a.m. to 1 p.m. Deliveries allowed before 8.\n\n- A town nearby tried the same thing. Their café owners’ group reported more Sunday customers, not fewer. (Results in another town may differ here.)\n\n- The parking lot behind the library, two minutes away, stays open.\n\n**Your request:** support a one-month trial in May, then vote again.\n\n**Your task (about 45 seconds):** open the talk. Don’t try to win everything.", rubric:["I started with common ground we really share","I named their concern fairly, in words they would accept","I gave one reason that matters to store owners","I asked for a small step: a one-month trial","I didn’t tell them they were wrong","It took about 45 seconds"], model:"We all want Main Street to be busy on Sundays. I do too: I shop here every weekend."},
+      "Play it back. Would a worried store owner keep listening after your first two sentences? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“We all want Main Street to be busy on Sundays. I do too: I shop here every weekend. Many of you are worried: if customers can’t drive to your door, will they still come? And how do deliveries get in? Those are fair questions. A town near us tried this, and their café owners reported more Sunday customers, not fewer. I can’t promise that will happen here. So I’m not asking you to agree with the whole plan tonight. I’m asking for one month, in May, with deliveries before eight. Then we look at the numbers together and vote again.”", label:"Model answer (about 45 seconds)"},
-      "The model starts from shared ground, states the worry in the shop owners’ own terms, admits the evidence comes from somewhere else, and asks for one month, not a permanent change. The same approach would work for a speaker on the other side, talking to supporters of the plan."
+      "The model starts from shared ground, states the worry in the store owners’ own terms, admits the evidence comes from somewhere else, and asks for one month, not a permanent change. The same approach would work for a speaker on the other side, talking to supporters of the plan."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Trying to move people from −3 to +3 in one talk","Ask for the next step"],["Guessing positions from age, job or background","Ask, and listen for reasons"],["Arguing with supporters who already agree","Give them an action"],["Starting with “You’re wrong”","Start with common ground and their concern"],["An extreme or vague proposition","Specific, limited and positive"]]}
@@ -1235,7 +1235,7 @@ ICA.addUnit({
     ]},
     {h:"Ask for the right size", body:[
       "Lesson 3 showed that people move one step at a time. The same is true for action.",
-      {table:[["Listeners are…","A fitting ask"],["Unsure or doubtful","A small first step: read the leaflet, come to an information session, try it once"],["Supportive but inactive","A real action with a date: sign, attend, give"],["Already active","A bigger role: lead, organize, bring a friend"]]},
+      {table:[["Listeners are…","A fitting ask"],["Unsure or doubtful","A small first step: read the flyer, come to an information session, try it once"],["Supportive but inactive","A real action with a date: sign, attend, give"],["Already active","A bigger role: lead, organize, bring a friend"]]},
       "An honest small step is fine. A small step that is really a trap for a hidden, bigger request is not. Lesson 11 shows how that trick works, so that you can notice it.",
       {tip:"Offer a second, smaller option for people who can’t do the main one: “If you can’t come, share the date with one friend.” More people take part, and nobody feels shut out."}
     ]},
@@ -1364,7 +1364,7 @@ ICA.addUnit({
     {h:"Your turn 1: name the principle", body:[
       {h:"Your turn 1"},
       "In your notes, name the main principle in each line: reciprocity, commitment and consistency, social proof, authority, liking, scarcity or unity.",
-      {ol:["A supermarket gives you a free sample, and the staff member smiles and waits while you taste it.","An online shop shows: “14 people are looking at this item right now.”","A petition volunteer asks, “Do you agree that clean air matters?”, and then, “Great, so you’ll sign?”","An ad for toothpaste shows a dentist recommending it.","A charity letter begins, “As a member of our town, you know we look after our own.”","A salesperson says, “I love your jacket! You clearly have great taste.”"]},
+      {ol:["A supermarket gives you a free sample, and the staff member smiles and waits while you taste it.","An online store shows: “14 people are looking at this item right now.”","A petition volunteer asks, “Do you agree that clean air matters?”, and then, “Great, so you’ll sign?”","An ad for toothpaste shows a dentist recommending it.","A charity letter begins, “As a member of our town, you know we look after our own.”","A salesperson says, “I love your jacket! You clearly have great taste.”"]},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -1441,7 +1441,7 @@ ICA.addUnit({
       {t:"“Would I want it if there were plenty left?”", ok:true, why:"It separates the product’s value from the pressure of scarcity."},
       {t:"“How fast can I pay?”", why:"That is exactly the reaction the cue is designed to cause."},
       {t:"“Does the seller like me?”", why:"That is a different principle."},
-      {t:"“How many have already been sold today to other people in this shop?”", why:"That is social proof, and it doesn’t test whether the scarcity is real."}]},
+      {t:"“How many have already been sold today to other people in this store?”", why:"That is social proof, and it doesn’t test whether the scarcity is real."}]},
     {id:"a1u10-l10-x6", after:8, type:"mcq", q:"When is Sione most likely to decide by shortcut instead of by arguments?", options:[
       {t:"On a quiet morning, comparing two written offers", why:"That is when people use the central route."},
       {t:"Late at night, tired, with a countdown clock on the screen", ok:true, why:"Low ability (tired) and pressure (rushed) push people to the peripheral route."},
@@ -1462,7 +1462,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in real life this week. You can do it at any time and come back to the lesson later.",
     tasks:[
      {t:"Spot the principles", how:[
-       "Over a few days, notice persuasion around you: ads, shops, apps, emails, sales calls.",
+       "Over a few days, notice persuasion around you: ads, stores, apps, emails, sales calls.",
        "Find at least three of the seven principles.",
        "For each one, ask its question: is the cue true and relevant?"],
       write:"Where I saw it… Principle… True and relevant? …"},
@@ -1486,7 +1486,7 @@ ICA.addUnit({
    learn:[
     {h:"Tactics built on shortcuts", body:[
       {lead:"Lesson 10 showed the shortcuts. A tactic is a planned sequence that uses them to get a yes before you have thought it through."},
-      "Some tactics are harmless and common. Others cross the line from lesson 1: they trick, they pressure, or they skip your judgment. *Communication in Practice* has a short list of sales techniques for selling a used car, and warns that some of them are close to manipulation. This lesson covers five tactics that you will meet in shops, on the phone, online and in political messages, and the tricks that some websites and apps build into their design.",
+      "Some tactics are harmless and common. Others cross the line from lesson 1: they trick, they pressure, or they skip your judgment. *Communication in Practice* has a short list of sales techniques for selling a used car, and warns that some of them are close to manipulation. This lesson covers five tactics that you will meet in stores, on the phone, online and in political messages, and the tricks that some websites and apps build into their design.",
       "The aim is not to suspect everyone. It is to notice the pattern, so that you decide on the facts."
     ]},
     {h:"Foot in the door", body:[
@@ -1513,11 +1513,11 @@ ICA.addUnit({
       {list:["**A pre-checked box:** “Yes, send me offers from partners” is already checked, so you get the offers unless you notice the box and uncheck it.","**A hidden exit:** “Cancel subscription” is small gray text at the bottom of the page, while “Stay” is a big, bright button.","**A guilt button:** the way to say no reads “No thanks, I don’t like saving money.”"]},
       "The answer is the same as with a pushy seller: slow down, read every box before you click, and look for the choice the design is hiding."
     ]},
-    {h:"Worked example: two leaflets", body:[
+    {h:"Worked example: two flyers", body:[
       "An invented town will vote on Measure 4: a library expansion paid for by a property tax increase. The town’s official information says it would add about $38 a year to the average home’s tax bill for ten years. Reasonable people disagree about it: supporters value the new reading rooms and children’s space; opponents worry about costs for people on fixed incomes, and about whether the town can afford it. We use it only as practice.",
-      {ex:"“Every child who can’t read is a child we failed. Don’t let a greedy few vote against our children’s future. Only a heartless neighbor would say no!”", label:"A leaflet for Measure 4"},
-      {ex:"“Your money, their vanity project! City Hall wants another blank check, and they’ll be back for more next year. Wake up before it’s too late!”", label:"A leaflet against Measure 4"},
-      "Both leaflets use the same kinds of tactics: loaded words (“greedy”, “heartless”, “vanity project”, “blank check”), guilt or fear, and claims with no evidence (“they’ll be back for more next year”). Neither one mentions the $38 a year, or what the expansion would include. A fair listener asks the same questions of both."
+      {ex:"“Every child who can’t read is a child we failed. Don’t let a greedy few vote against our children’s future. Only a heartless neighbor would say no!”", label:"A flyer for Measure 4"},
+      {ex:"“Your money, their vanity project! City Hall wants another blank check, and they’ll be back for more next year. Wake up before it’s too late!”", label:"A flyer against Measure 4"},
+      "Both flyers use the same kinds of tactics: loaded words (“greedy”, “heartless”, “vanity project”, “blank check”), guilt or fear, and claims with no evidence (“they’ll be back for more next year”). Neither one mentions the $38 a year, or what the expansion would include. A fair listener asks the same questions of both."
     ]},
     {h:"Your turn 1: name the tactic", body:[
       {h:"Your turn 1"},
@@ -1562,7 +1562,7 @@ ICA.addUnit({
       "The model never argues and never explains. It asks for the facts (the total, the terms), refuses details, answers the false urgency calmly, and ends the call. The emotional question about the family gets a factual answer."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Feeling you must explain your “no”","“No, thank you” is a full answer"],["Comparing with their “was” price","Compare with your own budget and other offers"],["Judging the second request by the first","Judge each request on its own"],["Checking only one side’s leaflet for tricks","Ask the same questions of every side"],["Giving details to a caller who is rushing you","Hang up; call back on a number you know"]]}
+      {table:[["Mistake","Better"],["Feeling you must explain your “no”","“No, thank you” is a full answer"],["Comparing with their “was” price","Compare with your own budget and other offers"],["Judging the second request by the first","Judge each request on its own"],["Checking only one side’s flyer for tricks","Ask the same questions of every side"],["Giving details to a caller who is rushing you","Hang up; call back on a number you know"]]}
     ]},
     {h:"Key words", body:[
       {terms:["foot-in-the-door","anchoring-effect","false-urgency","loaded-language","dark-pattern"]}
@@ -1596,11 +1596,11 @@ ICA.addUnit({
       {t:"Anchoring, because the big green button is the first thing he sees on the page", why:"Anchoring is about a first number pulling your judgment."},
       {t:"Low-balling, because the deals look cheap at first and cost more later on", why:"Nothing here adds a cost after a decision."},
       {t:"Fair persuasion, because both choices are still there on the page", why:"Both are there, but the design hides one and shames him for choosing it."}]},
-    {id:"a1u10-l11-x5", after:5, type:"mcq", q:"After reading the two Measure 4 leaflets, what is the fairest conclusion?", options:[
-      {t:"The leaflet against the measure is manipulative, and the one for it is fine", why:"Both use loaded words and claims without evidence."},
+    {id:"a1u10-l11-x5", after:5, type:"mcq", q:"After reading the two Measure 4 flyers, what is the fairest conclusion?", options:[
+      {t:"The flyer against the measure is manipulative, and the one for it is fine", why:"Both use loaded words and claims without evidence."},
       {t:"Both use pressure tactics; check the facts for both sides", ok:true, why:"The same questions apply to every side."},
-      {t:"The measure must be bad, because its supporters use guilt", why:"A weak leaflet doesn’t make the measure itself good or bad."},
-      {t:"Leaflets are never worth reading", why:"Some leaflets give useful facts. These two don’t."}]},
+      {t:"The measure must be bad, because its supporters use guilt", why:"A weak flyer doesn’t make the measure itself good or bad."},
+      {t:"Flyers are never worth reading", why:"Some flyers give useful facts. These two don’t."}]},
     {id:"a1u10-l11-x6", after:9, type:"mcq", q:"What did Roozenbeek, van der Linden and colleagues find when they showed short prebunking videos as YouTube ads?", options:[
       {t:"Viewers became completely immune to manipulation", why:"The effect was small, about 5% better recognition."},
       {t:"Viewers spotted the techniques somewhat better", ok:true, why:"Compared with people who didn’t see a video, recognition improved a little: a small but measurable effect."},
@@ -2366,11 +2366,11 @@ ICA.addUnit({
      {t:"“The project, which costs $3 million”", ok:true, why:"It states the fact without a judgment."},
      {t:"“A bold, exciting vision for our town’s future”", why:"Loaded in the other direction."},
      {t:"“A scandal”", why:"Still loaded: a judgment, not a fact."}]},
-   {id:"a1u10-q65", lesson:"a1u10-l11", level:3, q:"Leila supports a ballot measure. She finds loaded language in a leaflet from her own side. What is the fairest response?", options:[
+   {id:"a1u10-q65", lesson:"a1u10-l11", level:3, q:"Leila supports a ballot measure. She finds loaded language in a flyer from her own side. What is the fairest response?", options:[
      {t:"Ignore it, because her side is right", why:"The same questions should apply to every side."},
      {t:"Notice it, translate it into neutral words, and judge the facts", ok:true, why:"Fair listeners check their own side too."},
-     {t:"Change her vote immediately", why:"A weak leaflet doesn’t make a measure good or bad."},
-     {t:"Share the leaflet more widely with friends, because it seems to work", why:"That spreads the tactic."}]},
+     {t:"Change her vote immediately", why:"A weak flyer doesn’t make a measure good or bad."},
+     {t:"Share the flyer more widely with friends, because it seems to work", why:"That spreads the tactic."}]},
    {id:"a1u10-q66", lesson:"a1u10-l11", level:2, q:"A friend says, “I watched a short video about manipulation tricks, so nobody can fool me now.” Based on the 2022 prebunking research, what is a fair reply?", options:[
      {t:"“That’s right: those videos make people immune to manipulation for good.”", why:"The effect was small, and nobody measured how long it lasted."},
      {t:"“It may help you spot tricks a bit more often, so keep checking.”", ok:true, why:"Recognition went up by about 5%: a real but small help."},

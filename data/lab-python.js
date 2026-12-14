@@ -83,7 +83,7 @@ window.PLAB = [
  explain:"`input()` waits for the person to type, then gives back what they typed as **text**. `\"29\" + 1` makes no sense to Python, so `int()` turns the text into a whole number first. When you press ▶ Run, the questions and answers appear in the output as they would on screen; Check only looks at what your program prints."},
 
 {id:"pl-if-one", group:"basics", title:"Free delivery?", lesson:"t2u8-l3",
- task:"A shop gives free delivery on orders of **30 or more**. Ask for the order total, then use one `if` (no `else`) so that:\n\n- for 30 or more, it prints `Free delivery!` and then `Thanks for your order.`\n- for less than 30, it prints only `Thanks for your order.`\n\nThe thank-you line is already there. It runs every time.",
+ task:"A store gives free delivery on orders of **30 or more**. Ask for the order total, then use one `if` (no `else`) so that:\n\n- for 30 or more, it prints `Free delivery!` and then `Thanks for your order.`\n- for less than 30, it prints only `Thanks for your order.`\n\nThe thank-you line is already there. It runs every time.",
  start:"total = float(input(\"Order total? \"))\n\n# Add an if here: print Free delivery! for 30 or more\n\n\nprint(\"Thanks for your order.\")\n",
  runInputs:["45"],
  solution:"total = float(input(\"Order total? \"))\n\nif total >= 30:\n    print(\"Free delivery!\")\n\nprint(\"Thanks for your order.\")",

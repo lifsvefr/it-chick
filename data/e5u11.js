@@ -8,7 +8,7 @@ ICA.addUnit({
   blurb:"Why English spelling looks so odd, and which patterns still help. You learn the short history behind silent letters and the Great Vowel Shift, the spelling rules that work and their real exceptions, and how US and UK spelling differ. Then you look at commas, quotation marks, apostrophes and capital letters as grammar and as style choices, and at how speech and writing follow different rules.",
   goals:[
     "Explain, with accurate history, why English spelling and pronunciation disagree: Old English, French and Latin influence, printing, the Great Vowel Shift and dictionaries",
-    "Use spelling patterns (magic e, doubling, -tion/-sion, soft and hard c and g) together with their common exceptions, and compare US and UK spelling sets",
+    "Use spelling patterns (magic e, doubling, -tion and -sion, soft and hard c and g) together with their common exceptions, and compare US and UK spelling sets",
     "Place commas, semicolons, colons, hyphens and quotation marks in US style, treat the serial comma as a style choice, and compare UK practice",
     "Use apostrophes, capital letters, title case and sentence case correctly, and explain the greengrocer’s apostrophe kindly",
     "Describe how spoken grammar (fragments, markers, vague language, heads and tails) differs from written grammar, and choose a register for a reader"
@@ -137,7 +137,7 @@ ICA.addUnit({
      "Use the magic *e* pattern, doubling rules and the *e*-drop rule to spell *-ing* and *-ed* forms",
      "Choose *-tion*, *-sion* and *-cian* by the usual tendencies, and read soft and hard *c* and *g*",
      "Know the real exceptions (*have, give, get, weird*) and why they are not “rules broken”",
-     "Compare US and UK spelling sets (*-or/-our, -ize/-ise, -er/-re, -l-/-ll-*), and hear words spelled the same but said differently in GA and SSBE"
+     "Compare US and UK spelling sets (*-or* and *-our*, *-ize* and *-ise*, *-er* and *-re*, *-l-* and *-ll-*), and hear words spelled the same but said differently in GA and SSBE"
    ],
    learn:[
     {h:"Patterns, not laws", body:[
@@ -182,7 +182,7 @@ ICA.addUnit({
       "Some notes make these sets more accurate.",
       {list:[
         "**-ize / -ise.** In the UK, *-ise* is very common, but the Oxford University Press house style uses *-ize* in many words, as the US does. Both are found in British writing. A few words end in *-ise* everywhere: *advertise, exercise, surprise, revise, supervise, compromise.* And *analyze* is *analyse* in UK English.",
-        "**-l- / -ll-.** The US doubles *l* only in words stressed on the last syllable (*control → controlling*). The UK doubles it after a single vowel letter whatever the stress (*travelling*). The two sets also differ in *fulfill/fulfil*, *enroll/enrol* and *skillful/skilful* (US first).",
+        "**-l- / -ll-.** The US doubles *l* only in words stressed on the last syllable (*control → controlling*). The UK doubles it after a single vowel letter whatever the stress (*travelling*). The two sets also differ in *fulfill* and *fulfil*, *enroll* and *enrol*, and *skillful* and *skilful* (US first).",
         "**-er / -re.** US English keeps *-re* in words such as *acre* and *mediocre*, and uses *theater* and *theatre* both, especially in names.",
         "**Other places.** Canada writes *colour* and *centre* like the UK, but often uses *-ize* like the US. Australia follows UK spelling in most words. A learner who mixes sets will be understood. Mixing in one document looks careless, so choose one set and keep it."
       ]},
@@ -198,7 +198,7 @@ ICA.addUnit({
         "**Learn word parts.** *Un-, dis-, mis-, -ful, -ness* keep their spelling: *unnecessary* has *nn*, because *un-* + *necessary*. *Disappear* has one *s*, because *dis-* + *appear*.",
         "**Make a personal list.** Write the five words that you misspell most. Check them once a week.",
         "**Look at the whole word, not letter by letter.** Most skilled spellers see a word as a shape. Reading widely helps more than drilling.",
-        "**Use the dictionary and spellchecker as tools.** A spellchecker will not catch *their / there*, so read your text once more, or have a friend read it."
+        "**Use the dictionary and spellchecker as tools.** A spellchecker will not catch *their* used for *there*, so read your text once more, or have a friend read it."
       ]},
       "Many native speakers also find spelling hard. It is normal to check a word. The goal is a text where the spelling does not distract your reader, and a quick way to fix it when it does."
     ]}
@@ -211,12 +211,12 @@ ICA.addUnit({
       ["*taping* and *taping*","They must be spelled differently, because the vowels differ. *Tap* has a short vowel, so the consonant doubles."]
     ]),
     {id:"e5u11-l2-x2", type:"sort", q:"Which words double the final consonant before *-ing*?", buckets:["Doubles","Does not double"], items:[
-      {t:"stop", b:0, why:"*stopping*: one vowel letter + one consonant letter, and *stop* has one syllable (stressed)."},
+      {t:"stop", b:0, why:"*stopping*: one vowel letter and one consonant letter, and *stop* has one syllable (stressed)."},
       {t:"visit", b:1, why:"*visiting*: the stress is on the first syllable, not the last."},
-      {t:"begin", b:0, why:"*beginning*: the last syllable is stressed, with one vowel letter + one consonant letter."},
+      {t:"begin", b:0, why:"*beginning*: the last syllable is stressed, with one vowel letter and one consonant letter."},
       {t:"open", b:1, why:"*opening*: the last syllable is not stressed."},
       {t:"fix", b:1, why:"*fixing*: *x* is never doubled."},
-      {t:"plan", b:0, why:"*planning*: one vowel letter + one consonant letter, stressed."},
+      {t:"plan", b:0, why:"*planning*: one vowel letter and one consonant letter, stressed."},
       {t:"help", b:1, why:"*helping*: the word ends in two consonants, so nothing doubles."}
     ]},
     {id:"e5u11-l2-x3", type:"sort", q:"Which spelling set does each word belong to? Sort by the US spelling used on this site.", buckets:["US spelling","UK spelling"], items:[
@@ -230,7 +230,7 @@ ICA.addUnit({
     ]},
     {id:"e5u11-l2-x4", type:"match", q:"Match each word to the spelling idea that explains it.", pairs:[
       ["*cute* (not *cut*)","Magic e: the final e makes the vowel long.","*Cut* has a short vowel; *cute* has a long one."],
-      ["*stopped*","Doubling: one vowel letter + one consonant letter, stressed.","The doubled *p* keeps the vowel short."],
+      ["*stopped*","Doubling: one vowel letter and one consonant letter, stressed.","The doubled *p* keeps the vowel short."],
       ["*hoping*","The e is dropped before a vowel ending.","The *e* of *hope* goes before *-ing*."],
       ["*city* /s/ and *cat* /k/","Soft c before e, i, y; hard c elsewhere.","*I* is a front vowel, so *c* is soft."],
       ["*have* (not *hav*)","A common word that does not follow the pattern.","It is an exception, kept from older spelling."]
@@ -240,7 +240,7 @@ ICA.addUnit({
     ]},
     {id:"e5u11-l2-x6", type:"ipa", q:"Transcribe *tomato* in SSBE. Mark the stress.", answer:["təˈmɑːtəʊ"], why:"SSBE /təˈmɑːtəʊ/. The GA form is /təˈmeɪtoʊ/. The spelling is the same, but the vowels differ.", wrongs:[{v:"təˈmeɪtoʊ", why:"This is the GA pronunciation."}], stress:true},
     {id:"e5u11-l2-x7", type:"number", q:"How many of these words double the final consonant before *-ing*? *stop, visit, begin, open, plan, fix, refer, listen*", answer:4, tol:0, unit:"words", why:"*Stop, begin, plan* and *refer* double (*stopping, beginning, planning, referring*). *Visit, open* and *listen* are stressed on the first syllable, and *fix* ends in *x*.", wrongs:[{v:5, tol:0, why:"One of your five does not double. Check the stress: *visit, open* and *listen* are stressed on the first syllable."},{v:3, tol:0, why:"You missed one. *Refer* is stressed on the last syllable (*reFER*), so it doubles: *referring*."}], hint2:"Say each word and listen for the stressed syllable. Is it the last one? Does the word end in one vowel and one consonant?"},
-    {id:"e5u11-l2-x8", type:"explain", q:"Hana, who is learning English, writes: “My book says *magic e* makes the vowel say its name. Then why do *have* and *give* have an e but a short vowel?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that patterns have exceptions, and give a reason.", model:"The magic *e* pattern is a tendency, not a law, and *have* and *give* are common exceptions. Words like these are very old and very frequent, so they kept older spellings. In English, a word does not usually end in *v*, so *have* and *give* get an *e* to avoid that. It does not show a long vowel here. I would teach the pattern and the exceptions together: *cake, bike, home*, but *have, give, love*. Learning them as a short list is easier than looking for a rule.", points:["Says the pattern is a tendency with exceptions", "Names the common exceptions (have, give, love)", "Gives a reason (old, frequent words; no word ends in v)", "Suggests learning the exceptions as a short list"]}
+    {id:"e5u11-l2-x8", type:"explain", q:"Hana, who is learning English, writes: “My book says *magic e* makes the vowel say its name. Then why do *have* and *give* have an e but a short vowel?” Explain what you would tell her.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say that patterns have exceptions, and give a reason.", model:"The magic *e* pattern is a tendency, not a law, and *have* and *give* are common exceptions. Words like these are very old and very frequent, so they kept older spellings. In English, a word does not usually end in *v*, so *have* and *give* get an *e* to avoid that. It does not show a long vowel here. I would teach the pattern and the exceptions together: *cake, bike, home*, but *have, give, love*. Learning them as a short list is easier than looking for a rule.", points:["Says the pattern is a tendency with exceptions", "Names the common exceptions (have, give, love)", "Gives a reason (old, frequent words; English words rarely end in v)", "Suggests learning the exceptions as a short list"]}
    ],
    apply:{
     intro:"These tasks use a free dictionary that shows both US and UK spelling. Nothing needs an account. Use Merriam-Webster or Cambridge Dictionary.",
@@ -275,7 +275,7 @@ ICA.addUnit({
     {h:"What commas do", body:[
       {lead:"A comma is a small mark with five main jobs. They come down to three actions: it separates, it joins, and it sets apart."},
       "Many comma questions have one answer: grammar. A comma follows the structure of the sentence. Unlike a breath mark, it is not placed where you pause to take a breath. People often say “put a comma where you pause,” but pauses and commas do not always match. Use grammar first.",
-      {table:[["Job","Example"],["Separate items in a list","*We bought tea, rice, and bread.*"],["After an introductory phrase or clause","*After the meeting, we went home.* / *If it rains, we will stay.*"],["Before a conjunction that joins two full clauses","*I called Mei, but she did not answer.*"],["Around extra information","*My brother, who lives in Sendai, is a pilot.*"],["Between adjectives that equally describe a noun","*a long, difficult climb* (but not *a small red car*)"]]},
+      {table:[["Job","Example"],["Separate items in a list","*We bought tea, rice, and bread.*"],["After an introductory phrase or clause","*After the meeting, we went home.* or *If it rains, we will stay.*"],["Before a conjunction that joins two full clauses","*I called Mei, but she did not answer.*"],["Around extra information","*My brother, who lives in Sendai, is a pilot.*"],["Between adjectives that equally describe a noun","*a long, difficult climb* (but not *a small red car*)"]]},
       "To check two adjectives, put *and* between them or swap them. If it still sounds natural (*a long and difficult climb*, *a difficult, long climb*), use a comma. If not (*a red small car*), do not.",
       "Avoid a comma between a subject and its verb (*The students in my class, are tired*) and between a verb and its object. A comma alone cannot join two full sentences; that is a [[hew-comma-splice|comma splice]] (Unit 10, Lesson 1). Use a period, a semicolon, or a comma with *and*, *but* or *so*.",
       {h:"Commas that change meaning"},
@@ -374,7 +374,7 @@ ICA.addUnit({
    hook:{q:"Which sentence is correct?", options:["The dog wagged it’s tail.","The dog wagged its tail.","The dog wagged its’ tail.","The dog wagged it tail."], answer:1, reveal:"**The dog wagged its tail.** *Its* with no apostrophe is the possessive, like *his* and *her*. *It’s* means *it is* or *it has*. The two look almost the same, and even experienced writers mix them up, so this lesson gives you a quick test."},
    goals:[
      "Place the apostrophe in singular and plural possessives (*the student’s, the students’, the children’s*)",
-     "Tell *its/it’s*, *whose/who’s*, *your/you’re* and *their/there/they’re* apart, and use contractions in the right register",
+     "Tell apart *its* and *it’s*, *whose* and *who’s*, *your* and *you’re*, and *their*, *there* and *they’re*, and use contractions in the right register",
      "Explain the “greengrocer’s apostrophe” kindly, and know when plurals do take an apostrophe",
      "Use capital letters for names, days, languages and titles, and compare US title case, sentence case and date order"
    ],
@@ -400,7 +400,7 @@ ICA.addUnit({
     ]},
     {h:"Look-alike words", body:[
       "Some words sound the same (they are [[hew-homophone|homophones]]) but are spelled differently. The apostrophe versions are contractions. Use the “full words” test: replace the word with the full form. If the sentence still makes sense, use the apostrophe.",
-      {table:[["Possessive (no apostrophe)","Contraction (apostrophe)","Test"],["*its* (the dog wagged its tail)","*it’s* (it is / it has)","*It is raining.* works, so *It’s raining.*"],["*whose* (Whose bag is this?)","*who’s* (who is / who has)","*Who is there?* works, so *Who’s there?*"],["*your* (your book)","*you’re* (you are)","*You are late.* works, so *You’re late.*"],["*their* (their house)","*they’re* (they are)","*There* is a place: *over there*."]]},
+      {table:[["Possessive (no apostrophe)","Contraction (apostrophe)","Test"],["*its* (the dog wagged its tail)","*it’s* (it is or it has)","*It is raining.* works, so *It’s raining.*"],["*whose* (Whose bag is this?)","*who’s* (who is or who has)","*Who is there?* works, so *Who’s there?*"],["*your* (your book)","*you’re* (you are)","*You are late.* works, so *You’re late.*"],["*their* (their house)","*they’re* (they are)","*They are late.* works, so *They’re late.* (*There* is a place: *over there*.)"]]},
       {ex:"**GA:** its. it’s. their. there. they’re. your. you’re.", label:"Listen (GA)", listen:"e5u11-l4-a2"},
       "The words *its, hers, ours* and *theirs* look like they should take an apostrophe, because nouns do (*the dog’s tail*). Pronouns do not. There is one more trap: *it’s* can also mean *it has* (*It’s been a long day*). The full-words test still works.",
       {h:"The greengrocer’s apostrophe"},
@@ -413,7 +413,7 @@ ICA.addUnit({
     {h:"Capital letters", body:[
       "In English, a capital letter marks the start of a sentence, the pronoun *I*, and proper names. A [[hew-proper-noun|proper noun]] names a particular person, place or thing. Japanese has no capital letters, so this habit takes effort.",
       {table:[["Capitalize","Examples","Do not capitalize"],["Names of people, places, organizations","*Amara, Nara, Kobe University*","common nouns: *the city, the university*"],["Days, months, holidays","*Monday, March, New Year’s Day*","seasons: *spring, fall* (UK: *autumn*)"],["Languages, nationalities, adjectives made from proper names","*English, Japanese, Filipino, Victorian*","school subjects (except languages): *biology, math*"],["A title before a name","*Professor Lee, Dr. Silva*","a title after a name or alone: *Ana Silva, a doctor*; *the professor*"],["Compass directions as regions or names","*the South, Southeast Asia*","directions: *go north*"]]},
-      "Days, months and languages are lowercase in Spanish and French but capitalized in English, and this is a frequent error for speakers of those languages. Also, job titles are lowercase in general use: *She is a professor.*, but capitalized before a name: *Professor Lee*.",
+      "Days, months and languages are lowercase in Spanish and French but capitalized in English, and this is a frequent error for speakers of those languages. Also, job titles are lowercase in general use: *She is a professor*. But a title is capitalized before a name: *Professor Lee*.",
       {h:"Title case and sentence case"},
       "A [[hew-title-case|title case]] heading capitalizes the main words. [[hew-sentence-case|Sentence case]] capitalizes only the first word, proper nouns, and (in most styles) the first word after a colon. Both are styles.",
       {table:[["Style","Example","Where you see it"],["Title case (Chicago)","*Letters from the City: A Study of Urban Life*","Book titles; many US headlines"],["Title case (AP)","*Letters From the City: A Study of Urban Life*","Titles of books, films and songs in AP-style news stories"],["Sentence case","*Letters from the city: A study of urban life*","AP-style news headlines; APA article titles in reference lists; many websites; this site’s lesson titles"]]},
@@ -568,7 +568,7 @@ ICA.addUnit({
     tasks:[
      {t:"Spot spoken features in a short talk", how:[
        "Find a short video or podcast of a conversation in English, with a transcript if possible.",
-       "Listen for two minutes. Write down three fragments, two discourse markers and one example of vague language.",
+       "Listen to a short part of it. Write down three fragments, two discourse markers and one example of vague language.",
        "Write each one as it would look in a formal email."
      ], write:"My examples and their formal versions…"},
      {t:"Check a usage in real English", how:[
@@ -602,15 +602,15 @@ ICA.addUnit({
      ["*Mine* is the American form, and *machine* is the British form.","Both words are said this way in GA and SSBE."],
      ["Webster respelled *mine* in 1828 to show its American sound.","The spelling of *mine* is much older, and Webster did not change it."]]),
    Q("e5u11-cp04","e5u11-l2",1,"Which is the correct *-ing* form of *swim*?",1,[
-     ["*swiming*","*Swim* ends in one vowel letter + one consonant letter and is stressed, so the *m* doubles."],
-     ["*swimming*","Right. One vowel letter + one consonant letter, stressed: double the *m*."],
+     ["*swiming*","*Swim* ends in one vowel letter and one consonant letter and is stressed, so the *m* doubles."],
+     ["*swimming*","Right. One vowel letter and one consonant letter, stressed: double the *m*."],
      ["*swimmming*","Only one extra *m* is added."],
      ["*swimeing*","There is no *e* to keep or drop in *swim*."]]),
    Q("e5u11-cp05","e5u11-l2",2,"Lena writes *occured* in a report. Which correction and reason fit?",3,[
      ["Keep *occured*: two-syllable words do not double.","*Begin* and *refer* double. The stress decides, not the number of syllables."],
      ["Keep *occured*: the stress is on the first syllable.","*Occur* is stressed on the last syllable: *ocCUR*."],
-     ["*occurred* in British English only; US writes *occured*.","The US/UK difference is about *l* (*traveled*). Both write *occurred*."],
-     ["*occurred*: the stress is on the last syllable, so the *r* doubles.","Right. One vowel letter + one consonant letter, stressed: *occurring, occurred*."]]),
+     ["*occurred* in British English only; US writes *occured*.","The difference between US and UK spelling is about *l* (*traveled*). Both write *occurred*."],
+     ["*occurred*: the stress is on the last syllable, so the *r* doubles.","Right. One vowel letter and one consonant letter, stressed: *occurring, occurred*."]]),
    Q("e5u11-cp06","e5u11-l2",2,"Your company uses US spelling. A UK colleague writes: *The organisation cancelled the programme on monday.* Which version is right?",3,[
      ["*The organisation canceled the program on Monday.*","*Organisation* is UK spelling. US writes *organization*."],
      ["*The organization canceled the programme on Monday.*","*Programme* is UK spelling. US writes *program*."],
@@ -734,7 +734,7 @@ ICA.addUnit({
      ["Leave it. Most readers do not notice mixed spellings.","Mixed sets look careless to many readers."],
      ["Choose one set, here US: *center* and *behavior*.","Right. Keep one set through the whole report."],
      ["Change everything to UK spelling for consistency.","Either set is consistent, but the report is meant for a US reader."],
-     ["Use only words with no US/UK spelling difference.","This is impossible and not needed."]]),
+     ["Use only words that are spelled the same in the US and the UK.","This is impossible and not needed."]]),
    Q("e5u11-q18","e5u11-l2",3,"A teacher says, “There are no spelling rules in English.” How would you reply most accurately?",0,[
      ["There are useful patterns, such as doubling, with some real exceptions.","Right. Patterns such as magic *e* and doubling help, and exceptions should be learned too."],
      ["The teacher is correct: English has no spelling rules at all.","Many patterns work most of the time."],
@@ -817,7 +817,7 @@ ICA.addUnit({
      ["March 4, 2026","Right. US style is month/day/year."],
      ["2026 March 4","This is a year-first order."],
      ["It is not a valid date.","It is valid in both systems, with different meanings."]]),
-   Q("e5u11-q34","e5u11-l4",3,"A friend’s shop sign says *Fresh egg’s*. How should you respond kindly?",2,[
+   Q("e5u11-q34","e5u11-l4",3,"A friend’s store sign says *Fresh egg’s*. How should you respond kindly?",2,[
      ["Tell the friend that this is a serious, embarrassing error.","This is harsh, and the error is common."],
      ["Say nothing to the friend, but mention it to other people.","This is not kind."],
      ["Say that a plural needs only *s* (*eggs*), and the mistake is common.","Right. It explains the rule briefly and kindly. The apostrophe is for owners and missing letters."],
@@ -902,21 +902,21 @@ ICA.addUnit({
      ]},
     related:["spelling-patterns-english","punctuation-us-uk","spoken-and-written-english"], read:[{book:"eling", where:"The Historical Linguistics chapter, section “Phonological change”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Merriam-Webster", url:"https://www.merriam-webster.com/"},{t:"Oxford English Dictionary", url:"https://www.oed.com/"}], checked:"2026-11"},
-   {id:"spelling-patterns-english", title:"Spelling patterns and US/UK spelling sets", aka:["magic e","doubling rule","US and UK spelling"], tags:["spelling","patterns"],
-    summary:"English has real spelling patterns, such as magic e, doubling and soft c/g, each with common exceptions, and regular US/UK sets.",
+   {id:"spelling-patterns-english", title:"Spelling patterns and US and UK spelling sets", aka:["magic e","doubling rule","US and UK spelling"], tags:["spelling","patterns"],
+    summary:"English has real spelling patterns, such as magic e, doubling and soft c and g, each with common exceptions. US and UK spelling differ in a few regular sets.",
     levels:{
      starter:[
       "English spelling has patterns that work most of the time. *Cap* becomes *cape* with a final *e*. *Hop* becomes *hopping*, but *hope* becomes *hoping*. A *c* before *e, i* or *y* usually sounds like /s/ (*city*), and a *g* often like /dʒ/ (*gem*).",
       "Every pattern has exceptions, mostly in common old words: *have, give, get, love*. Learn the pattern and its short list of exceptions together.",
-      "US and UK spelling also differ in a few regular sets: *color / colour*, *center / centre*, *organize / organise*, *traveling / travelling*."
+      "US and UK spelling also differ in a few regular sets: *color* and *colour*, *center* and *centre*, *organize* and *organise*, *traveling* and *travelling*."
      ],
      builder:[
       "The **-ing rule**: drop a final *e* before a vowel ending (*hoping*). Double a final consonant after one vowel letter when the last syllable is stressed (*beginning*, *referring*). Do not double when the stress is earlier (*visiting*), or after *w, x, y*.",
-      "The **-tion/-sion** tendencies: *-tion* is the default for /ʃən/; *-sion* is common after consonants (*tension*), and /ʒən/ is spelled *-sion* after vowels (*vision*). *-cian* names skilled people (*musician*).",
-      "US/UK sets: *-or/-our*, *-ize/-ise* (British publishers use both), *-er/-re*, *-l-/-ll-*, *-ense/-ence*, and single words (*gray/grey, program/programme, tire/tyre*). Canada mixes (*colour, centre, -ize*), and Australia follows the UK in most. Choose one set and keep it."
+      "The **-tion and -sion** tendencies: *-tion* is the default for /ʃən/; *-sion* is common after consonants (*tension*), and /ʒən/ is spelled *-sion* after vowels (*vision*). *-cian* names skilled people (*musician*).",
+      "The main sets that differ between US and UK spelling are *-or* and *-our*, *-ize* and *-ise* (British publishers use both), *-er* and *-re*, *-l-* and *-ll-*, *-ense* and *-ence*, and single words such as *gray* and *grey*, *program* and *programme*, and *tire* and *tyre*. Canada mixes (*colour, centre, -ize*), and Australia follows the UK in most. Choose one set and keep it."
      ],
      pro:[
-      "Scope and caution. The doubling rule is stress-dependent in US English (*controlling* but *traveling*), but UK English doubles *l* after a single vowel letter whatever the stress (*travelling*). Some words vary within a country (*judgment/judgement*, *acknowledgment/acknowledgement*). Dictionaries show variants, and style guides choose among them.",
+      "Scope and caution. The doubling rule is stress-dependent in US English (*controlling* but *traveling*), but UK English doubles *l* after a single vowel letter whatever the stress (*travelling*). Some words vary within a country (*judgment* and *judgement*, *acknowledgment* and *acknowledgement*). Dictionaries show variants, and style guides choose among them.",
       "On *-ize/-ise*: the *-ize* spelling comes from Greek via Latin and French. In British usage, *-ise* is now the more common choice, but Oxford University Press keeps *-ize* (“Oxford spelling”). Some verbs end in *-ise* in all varieties because they are not from the Greek *-izein* source (*advertise, revise, supervise, surprise*), and *analyse* is the UK form of *analyze*.",
       "The popular rule “*i* before *e* except after *c*” is reliable only for the /iː/ sound after a consonant. It misses *weird, seize, protein, species, science*. A teacher who gives a rule should give the sound condition and the short list of exceptions.",
       "Same spelling, different accents: *schedule, tomato, vase, herb, leisure* differ between GA and SSBE and should be shown with both transcriptions, not marked as errors."
@@ -947,7 +947,7 @@ ICA.addUnit({
     summary:"The apostrophe marks missing letters and possession, never a plain plural; capital letters follow rules for names, titles and headings that depend on style.",
     levels:{
      starter:[
-      "An apostrophe has two jobs. It shows missing letters (*it’s* = *it is*) and it shows possession (*the student’s book*). It does not make plurals. The sign *Apple’s 50p* is called a greengrocer’s apostrophe, and it is a very common error.",
+      "An apostrophe has two jobs. It shows missing letters (*it’s* for *it is*) and it shows possession (*the student’s book*). It does not make plurals. The sign *Apple’s 50p* is called a greengrocer’s apostrophe, and it is a very common error.",
       "For a possessive, first write the noun in the form that you mean, then add *’s*. If the plural already ends in *-s*, add only the apostrophe: *the students’ books*. For irregular plurals, add *’s*: *the children’s toys*.",
       "*Its, hers, ours, yours, theirs* and *whose* never take an apostrophe.",
       "Capitalize names, days, months, languages and nationalities, and the pronoun *I*."

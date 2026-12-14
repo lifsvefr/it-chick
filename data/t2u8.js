@@ -35,7 +35,7 @@ ICA.addUnit({
         ["Automating chores","Renaming 300 vacation photos, or merging a folder of spreadsheets"],
         ["Working with data","Totaling a community group’s membership fees, or charting survey results"],
         ["Science and research","Analyzing lab measurements, or cleaning a dataset for a research project"],
-        ["Websites and apps","The server code behind sign-up forms and online shops"]
+        ["Websites and apps","The server code behind sign-up forms and online stores"]
       ]},
       "[[python|Python]] is **general-purpose**: one language, many uses. This unit starts from zero, so you don’t need to know any other programming language first.",
       "Python is free, and its official home is **python.org**. A new version comes out every October: 3.14 in 2025, 3.15 in 2026. Any recent Python 3 works for this unit. If an old tutorial writes `print \"Hi\"` without brackets, it is the old Python 2, which ended in 2020. Skip it.",
@@ -649,7 +649,7 @@ ICA.addUnit({
       {v:5, tol:0, why:"`70 < 18` is False, so that branch doesn’t run."},
       {v:3, tol:0, why:"`70 < 12` is False, so the first branch is skipped."}
     ]},
-    {id:"t2u8-l3-x4", type:"mcq", q:"A shop gives free delivery when `total >= 50 or is_member`. Which customer does **not** get it?", options:[
+    {id:"t2u8-l3-x4", type:"mcq", q:"A store gives free delivery when `total >= 50 or is_member`. Which customer does **not** get it?", options:[
       {t:"Total 30, not a member", ok:true, why:"Right. `30 >= 50` is False and `is_member` is False. `or` needs at least one True, so the result is False."},
       {t:"Total 60, not a member", why:"`60 >= 50` is True, and one True side is enough for `or`."},
       {t:"Total 20, a member", why:"`is_member` is True, which is enough for `or`."},
@@ -1048,7 +1048,7 @@ ICA.addUnit({
       {v:5.5, tol:0.001, why:"That counts tea only once. The loop runs once for each item in the basket, and tea is in it twice."},
       {v:11.5, tol:0.001, why:"Bread has no price, so nothing is added for it. Did you add 3.0 for bread?"}
     ]},
-      {id:"t2u8-l4-x8", type:"explain", q:"A shop keeps its prices in Python. Explain why a dictionary suits looking up “the price of tea” better than a list, and how to avoid a KeyError when an item is missing.", hint:"A list finds things by position. What does a dictionary find things by?", model:"A list finds things by position, counting from 0, so to get the price of tea you would need to know or search for tea’s place in the list. A dictionary stores pairs of keys and values, such as `prices = {\"tea\": 2.5, \"rice\": 3}`, so `prices[\"tea\"]` looks the price up directly by name, and each key appears only once. Asking for a key that isn’t there, such as `prices[\"milk\"]`, stops the program with a KeyError. Check first with `\"milk\" in prices`, which checks the keys, or use `prices.get(\"milk\", 0)`, which gives a default instead of an error.", points:["Says a list finds items by position (index)", "Says a dictionary looks values up by key (name)", "Says a missing key causes a KeyError", "Gives a way to avoid it: `in` or `get()` with a default"]}
+      {id:"t2u8-l4-x8", type:"explain", q:"A store keeps its prices in Python. Explain why a dictionary suits looking up “the price of tea” better than a list, and how to avoid a KeyError when an item is missing.", hint:"A list finds things by position. What does a dictionary find things by?", model:"A list finds things by position, counting from 0, so to get the price of tea you would need to know or search for tea’s place in the list. A dictionary stores pairs of keys and values, such as `prices = {\"tea\": 2.5, \"rice\": 3}`, so `prices[\"tea\"]` looks the price up directly by name, and each key appears only once. Asking for a key that isn’t there, such as `prices[\"milk\"]`, stops the program with a KeyError. Check first with `\"milk\" in prices`, which checks the keys, or use `prices.get(\"milk\", 0)`, which gives a default instead of an error.", points:["Says a list finds items by position (index)", "Says a dictionary looks values up by key (name)", "Says a missing key causes a KeyError", "Gives a way to avoid it: `in` or `get()` with a default"]}
    ],
    apply:{intro:"Build two dictionary programs. Both work in the Python Lab on a phone.", tasks:[
      {t:"Your own grocery total", how:["Copy `grocery.py` from this lesson.","Change the prices dictionary to five things you buy, in your own currency. Spread it over two or three lines inside the braces.","Put six items in the basket, including one item twice and one item with no price.","Run it and check the total on paper. Then add a line that also prints how many items had a price (count them in the loop)."], write:"Paste your program and its output."},

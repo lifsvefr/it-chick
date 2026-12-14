@@ -85,7 +85,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Use your phone for five minutes and watch what moves.",
       {ol:[
-        "Open three apps you use often: for example a chat app, a map and a shop.",
+        "Open three apps you use often: for example a chat app, a map and a store.",
         "Find five things that move: a button, a menu, a loading sign, a screen change, an icon.",
         "For each one, write which job it does: feedback, change of state, where am I going, attention, or story. Write “none” if it has no job.",
         "Mark the one that helped you most, and the one that annoyed you or slowed you down."
@@ -93,7 +93,7 @@ ICA.addUnit({
       "An example answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Chat app: the message slides up after Send. Job: feedback; it shows where my message went.\nChat app: three dots bounce while my friend types. Job: change of state.\nMap: the map zooms smoothly to my search result. Job: where am I going.\nShop: a red dot pops onto the basket icon. Job: attention.\nShop: the home page has a big banner that slides every few seconds. Job: none for me; it pulled my eyes away while I was reading.\nMost helpful: the map zoom. Most annoying: the sliding banner.", label:"Example answer to Your turn 1"},
+      {ex:"Chat app: the message slides up after Send. Job: feedback; it shows where my message went.\nChat app: three dots bounce while my friend types. Job: change of state.\nMap: the map zooms smoothly to my search result. Job: where am I going.\nStore app: a red dot pops onto the basket icon. Job: attention.\nStore app: the home page has a big banner that slides every few seconds. Job: none for me; it pulled my eyes away while I was reading.\nMost helpful: the map zoom. Most annoying: the sliding banner.", label:"Example answer to Your turn 1"},
       "Your list will be different. Notice that motion you didn’t ask for, such as a sliding banner, is the kind people find annoying. Lesson 9 shows that it can also make some people unwell."
     ]},
     {h:"A flipbook on paper", body:[
@@ -524,7 +524,7 @@ ICA.addUnit({
     ]},
     {h:"Write a beat script", body:[
       {h:"Your turn 1"},
-      "Choose a short message from your own life: a birthday, a club meeting, a sale at a small shop, a reminder for a family event.",
+      "Choose a short message from your own life: a birthday, a club meeting, a sale at a small store, a reminder for a family event.",
       {ol:[
         "Write the whole message in one sentence.",
         "Split it into 3 to 5 beats. Each beat is one idea of 1 to 7 words; only the last beat may be longer.",
@@ -598,7 +598,7 @@ ICA.addUnit({
     {id:"d1u13-l3-x1", after:0, type:"mcq", q:"Which of these is kinetic typography?", options:[
       {t:"Lyrics that appear word by word with the music", ok:true, why:"The words move and change over time to show meaning."},
       {t:"A printed poster with a bold headline", why:"Nothing moves on a printed poster."},
-      {t:"A photo of a shop sign", why:"A still photo has no motion."},
+      {t:"A photo of a store sign", why:"A still photo has no motion."},
       {t:"A video of a landscape, with no words in it at all", why:"Kinetic typography needs text."}
     ]},
     {id:"d1u13-l3-x2", after:1, type:"mcq", q:"Which designer’s titles for North by Northwest (1959) are often named as an early feature-film use of kinetic type?", options:[
@@ -1592,7 +1592,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Plan an announcement for real", how:["Choose something real: a club event, a family celebration, a small shop’s opening hours.","Plan it as beats and keyframes, with a hold for each beat and a last frame that holds the whole message."]},
+     {t:"Plan an announcement for real", how:["Choose something real: a club event, a family celebration, a small store’s opening hours.","Plan it as beats and keyframes, with a hold for each beat and a last frame that holds the whole message."]},
      {t:"Reflect", how:["Which lesson in this unit changed your plan most?","Which beat was hardest to keep to one idea?"]}
    ], proof:"A motion plan, final keyframes saved in the lab and compared with your starting frame, and a timing sheet."},
    read:[{book:"gdppf", where:"Chapter 2 “Design Process”", note:"Optional. The loop of research, sketching, making, testing and revising, the same loop as these two practice lessons."}]
@@ -1705,7 +1705,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"An announcement for real", how:["Make the announcement you planned in lesson 10’s practice, or a new one: a club event, a family celebration, a small shop’s opening hours.","Make it move, test it with one person, and share it with the checklist from this lesson."]},
+     {t:"An announcement for real", how:["Make the announcement you planned in lesson 10’s practice, or a new one: a club event, a family celebration, a small store’s opening hours.","Make it move, test it with one person, and share it with the checklist from this lesson."]},
      {t:"Reflect", how:["What did your test person notice first?","What will you check first before you share anything that moves?"]}
    ], proof:"A short animation, notes from one test viewer, and a revised last frame compared with your final-task frame."},
    read:[{book:"gdppf", where:"Chapter 2, Section 2.7 “Summary”", note:"Optional. A short look back at the design loop: make, test, revise."}],

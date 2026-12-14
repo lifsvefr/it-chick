@@ -38,7 +38,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Looks that people recognize", body:[
-      {lead:"A corner shop, a market stall, a yoga studio and a repair café all need the same thing: people must recognize them and remember them."},
+      {lead:"A corner store, a market stall, a yoga studio and a repair café all need the same thing: people must recognize them and remember them."},
       "In this unit you design for small businesses like these. You will make logos, choose colors and type, build them into a system, write a short guide, and show the result on cards, signs and phone screens. You will also learn the basic rules about trademarks and copying.",
       {table:[["Lesson","Question"],["1 What an identity is","What is a brand, an identity and a logo?"],["2 Logo types","What kinds of logo are there?"],["3 Brief to sketches","How do I find ideas?"],["4 Simple and small","Does my logo work at every size?"],["5 Color and type","Which colors and letters fit this business?"],["6 The system","How does a logo become a whole look?"],["7 A brand guide","How do others use it correctly?"],["8 Finishing the guide","How do I show colors, type and don’ts?"],["9 Mockups","How does it look in real life?"],["10 Trademarks","Is it original, and is it safe to use?"],["11 Practice: the card","Can I redo my first card better?"],["12 Practice: the system","Can I grow it into a system and check it?"]]},
       "You don’t need to draw well. Most good small logos are built from a few shapes and well-chosen letters."
@@ -64,14 +64,14 @@ ICA.addUnit({
     ]},
     {h:"Where people meet a business", body:[
       "Every place where someone meets a business is a **[[brand-touchpoint|touchpoint]]**: the sign, the door, the bag, the receipt, the menu, the website, the profile picture on a map app, a sticker, an email.",
-      {fig:'<svg viewBox="0 0 340 250"><g class="d-soft" stroke-width="1.5"><path d="M170 125 L62 40"/><path d="M170 125 L278 40"/><path d="M170 125 L36 125"/><path d="M170 125 L304 125"/><path d="M170 125 L62 210"/><path d="M170 125 L278 210"/></g><circle class="d-panel" cx="170" cy="125" r="44" stroke-width="2"/><circle class="d-rose" cx="170" cy="128" r="24" stroke-width="2.5"/><path class="d-rose" d="M160 106 L164 96 L170 104 L176 96 L180 106 Z" stroke-width="2"/><g class="d-panel" stroke-width="1.5"><rect x="12" y="24" width="100" height="32" rx="6"/><rect x="228" y="24" width="100" height="32" rx="6"/><rect x="6" y="109" width="96" height="32" rx="6"/><rect x="238" y="109" width="96" height="32" rx="6"/><rect x="12" y="194" width="100" height="32" rx="6"/><rect x="228" y="194" width="100" height="32" rx="6"/></g><text x="62" y="45" text-anchor="middle" class="s">Shop sign</text><text x="278" y="45" text-anchor="middle" class="s">Cups</text><text x="54" y="130" text-anchor="middle" class="s">Menu</text><text x="286" y="130" text-anchor="middle" class="s">Profile photo</text><text x="62" y="215" text-anchor="middle" class="s">Loyalty card</text><text x="278" y="215" text-anchor="middle" class="s">Receipt</text></svg>', alt:"A round pomegranate mark in the center, joined by lines to six boxes: shop sign, cups, menu, profile photo, loyalty card and receipt.", cap:"Anar Juice Bar (invented): one mark, six touchpoints. “Anar” means pomegranate in Persian."},
-      "Shirin Rahimi runs Anar Juice Bar. Her customers see the sign from the street, hold the cup in their hand, read the menu on the wall, and find her shop on a map app, where her logo appears as a tiny circle.",
+      {fig:'<svg viewBox="0 0 340 250"><g class="d-soft" stroke-width="1.5"><path d="M170 125 L62 40"/><path d="M170 125 L278 40"/><path d="M170 125 L36 125"/><path d="M170 125 L304 125"/><path d="M170 125 L62 210"/><path d="M170 125 L278 210"/></g><circle class="d-panel" cx="170" cy="125" r="44" stroke-width="2"/><circle class="d-rose" cx="170" cy="128" r="24" stroke-width="2.5"/><path class="d-rose" d="M160 106 L164 96 L170 104 L176 96 L180 106 Z" stroke-width="2"/><g class="d-panel" stroke-width="1.5"><rect x="12" y="24" width="100" height="32" rx="6"/><rect x="228" y="24" width="100" height="32" rx="6"/><rect x="6" y="109" width="96" height="32" rx="6"/><rect x="238" y="109" width="96" height="32" rx="6"/><rect x="12" y="194" width="100" height="32" rx="6"/><rect x="228" y="194" width="100" height="32" rx="6"/></g><text x="62" y="45" text-anchor="middle" class="s">Store sign</text><text x="278" y="45" text-anchor="middle" class="s">Cups</text><text x="54" y="130" text-anchor="middle" class="s">Menu</text><text x="286" y="130" text-anchor="middle" class="s">Profile photo</text><text x="62" y="215" text-anchor="middle" class="s">Loyalty card</text><text x="278" y="215" text-anchor="middle" class="s">Receipt</text></svg>', alt:"A round pomegranate mark in the center, joined by lines to six boxes: store sign, cups, menu, profile photo, loyalty card and receipt.", cap:"Anar Juice Bar (invented): one mark, six touchpoints. “Anar” means pomegranate in Persian."},
+      "Shirin Rahimi runs Anar Juice Bar. Her customers see the sign from the street, hold the cup in their hand, read the menu on the wall, and find her store on a map app, where her logo appears as a tiny circle.",
       "When the same mark, colors and letters appear at each touchpoint, people connect them without thinking. This is the principle of [[design-repetition|repetition]] from Unit 3, used across many objects instead of one page. When each touchpoint looks different, every one of them feels like a new business.",
       {tip:"Small businesses have few touchpoints, so each one matters. A sticker, a receipt or a profile picture is often seen more often than the sign."}
     ]},
     {h:"A touchpoint walk", body:[
       {h:"Your turn 1"},
-      "Choose one small business that you use: a café, a shop, a pharmacy, a hairdresser, a club. Then:",
+      "Choose one small business that you use: a café, a store, a pharmacy, a hairdresser, a club. Then:",
       {ol:[
         "List every place where you met it in the last month: the sign, a bag, a receipt, the website, a social profile, a map listing, a flyer.",
         "Photograph or screenshot three of these touchpoints. Photograph only the business’s things, not people.",
@@ -81,7 +81,7 @@ ICA.addUnit({
       "An example from another learner is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Business: the pharmacy near my home.\nTouchpoints: the sign (green cross and the name in white capitals), the paper bag (plain white, the name stamped in blue), the receipt (no logo, name in the printer’s font), the map listing (a photo of the shop front as the profile picture), the website (blue and gray, a different typeface).\nSame: the sign and the bag show the name. Different: the colors (green on the sign, blue on the bag and the website) and the lettering.\nLeast like the others: the website. It looks like a different company.", label:"Example from a learner"},
+      {ex:"Business: the pharmacy near my home.\nTouchpoints: the sign (green cross and the name in white capitals), the paper bag (plain white, the name stamped in blue), the receipt (no logo, name in the printer’s font), the map listing (a photo of the storefront as the profile picture), the website (blue and gray, a different typeface).\nSame: the sign and the bag show the name. Different: the colors (green on the sign, blue on the bag and the website) and the lettering.\nLeast like the others: the website. It looks like a different company.", label:"Example from a learner"},
       "This is typical. Most small businesses have one or two touchpoints that were designed, and many that just happened: a receipt from the till, a photo someone chose quickly, a website template. Those accidental touchpoints are where a clear identity helps most."
     ]},
     {h:"What an identity can and can’t do", body:[
@@ -90,7 +90,7 @@ ICA.addUnit({
       "Be honest with clients about this. A new logo is not a cure. A clear identity makes good work easier to find and to remember.",
     ]},
     {h:"Marks are old", body:[
-      "People marked their work long before the word “logo” existed. Potters stamped their pots, stonemasons cut marks into the stones they shaped, and in many countries silversmiths stamped their silver. In China, a bronze printing plate from the Song dynasty, for a needle shop of the Liu family in Jinan, shows a white rabbit and asks buyers to look for the white rabbit at the door. It is often called one of the oldest known printed advertisements. In Japan, family crests called **kamon** were used on clothing and, by merchants, on the curtains that hang in a shop’s doorway.",
+      "People marked their work long before the word “logo” existed. Potters stamped their pots, stonemasons cut marks into the stones they shaped, and in many countries silversmiths stamped their silver. In China, a bronze printing plate from the Song dynasty, for a needle shop of the Liu family in Jinan, shows a white rabbit and asks buyers to look for the white rabbit at the door. It is often called one of the oldest known printed advertisements. In Japan, family crests called **kamon** were used on clothing and, by merchants, on the curtains that hang in a store’s doorway.",
       "The first mark in the UK’s trade mark register, opened in 1876, was a brewery’s red triangle. It is still registered today. Lesson 10 explains what that registration means."
     ]},
     {h:"Rosa’s touchpoints", body:[
@@ -104,15 +104,15 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Shop sign above the door. Long and thin, about 2 m × 50 cm.\n2. Profile picture on map and social apps. A circle, about 1 cm on a phone.\n3. Business card. 3.5 × 2 inches.\n4. Sticker on every repaired bike. A circle, about 4 cm.\n5. Receipt or invoice. The top of an A4 page, or a narrow till roll.\n6. Social posts. Squares, 1080 × 1080 pixels.", label:"Model answer to Your turn 2"},
+      {ex:"1. Store sign above the door. Long and thin, about 2 m × 50 cm.\n2. Profile picture on map and social apps. A circle, about 1 cm on a phone.\n3. Business card. 3.5 × 2 inches.\n4. Sticker on every repaired bike. A circle, about 4 cm.\n5. Receipt or invoice. The top of an A4 page, or a narrow till roll.\n6. Social posts. Squares, 1080 × 1080 pixels.", label:"Model answer to Your turn 2"},
       "Look at the shapes and sizes. The same logo must work on a 2-meter sign and in a 1-centimeter circle, on a wide strip and in a square. That is why designers test logos at many sizes and shapes before they decide. Lesson 4 is about this.",
       "The sticker is a smart idea for a repair shop: every fixed bike becomes a small moving advertisement."
     ]},
     {h:"One look, three touchpoints", body:[
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u10-l1-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: one look, three touchpoints",
-       prompt:"Make three small touchpoints for Hoshi Bakery that look like one business: a shop sign, a round profile picture and a bag label.",
-       text:"**One look, three touchpoints.**\n\nHoshi Bakery (an invented bakery run by Aiko Mori) needs a shop sign, a round profile picture and a label for its paper bags. Make all three on one A4 page, so you can see them together.\n\n1. Make sure **Grid** is on. Add three **＋ Shape** blocks: a wide **Box** for the sign near the top, a **Circle** for the profile picture, and a tall **Box** for the bag label.\n2. Choose **two colors** for Hoshi Bakery, for example a warm cream and a deep plum. Use only these two colors, plus white if you need it, on all three.\n3. Put the same symbol (**Bread** or **Star**) on all three with **＋ Symbol**.\n4. Add the name **Hoshi Bakery** with **＋ Text** in one typeface. Keep it on **one line** inside the sign: if it breaks onto a second line, make the Size smaller or the text box wider. In the small circle you may use only the symbol, or the symbol and the word HOSHI.\n5. Zoom out with **Zoom −** until the page is small. Can you still tell the three belong together? Save.",
+       prompt:"Make three small touchpoints for Hoshi Bakery that look like one business: a store sign, a round profile picture and a bag label.",
+       text:"**One look, three touchpoints.**\n\nHoshi Bakery (an invented bakery run by Aiko Mori) needs a store sign, a round profile picture and a label for its paper bags. Make all three on one A4 page, so you can see them together.\n\n1. Make sure **Grid** is on. Add three **＋ Shape** blocks: a wide **Box** for the sign near the top, a **Circle** for the profile picture, and a tall **Box** for the bag label.\n2. Choose **two colors** for Hoshi Bakery, for example a warm cream and a deep plum. Use only these two colors, plus white if you need it, on all three.\n3. Put the same symbol (**Bread** or **Star**) on all three with **＋ Symbol**.\n4. Add the name **Hoshi Bakery** with **＋ Text** in one typeface. Keep it on **one line** inside the sign: if it breaks onto a second line, make the Size smaller or the text box wider. In the small circle you may use only the symbol, or the symbol and the word HOSHI.\n5. Zoom out with **Zoom −** until the page is small. Can you still tell the three belong together? Save.",
        rubric:["All three touchpoints use the same symbol","All three use the same two colors","The name uses one typeface everywhere","The name or symbol is readable on each touchpoint","The profile picture is still clear when the page is small","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -152,13 +152,13 @@ ICA.addUnit({
       {t:"The brand of coffee machine in the kitchen", why:"Customers may never see it; it is equipment, not part of the café’s look."},
       {t:"The owner’s private phone wallpaper", why:"It is not where customers meet the café."}
     ]},
-    {id:"d1u10-l1-x5", after:6, type:"mcq", q:"Tomás has a small shop. His service is slow and his prices are unclear. He asks for a new logo “to bring customers back”. What is the most honest advice?", options:[
+    {id:"d1u10-l1-x5", after:6, type:"mcq", q:"Tomás has a small store. His service is slow and his prices are unclear. He asks for a new logo “to bring customers back”. What is the most honest advice?", options:[
       {t:"A logo helps people recognize him; it won’t fix the slow service", ok:true, why:"An identity helps people find and remember a business. The experience builds the brand."},
       {t:"A new logo will bring customers back within a month, because people judge by looks", why:"No logo can make up for a bad experience."},
       {t:"He should change his colors every season to look fresh", why:"Changing all the time makes a business harder to recognize."},
       {t:"He doesn’t need any logo at all, because only service counts", why:"Service matters most, but a clear identity still helps people find and remember him."}
     ]},
-    {id:"d1u10-l1-x6", after:7, type:"mcq", q:"Why did potters, masons and shops mark their work long before modern logos?", options:[
+    {id:"d1u10-l1-x6", after:7, type:"mcq", q:"Why did potters, masons and workshops mark their work long before modern logos?", options:[
       {t:"So people could tell who made it", ok:true, why:"A mark connects a product with its maker. That is still the main job of a logo."},
       {t:"Because the law in every country required it", why:"Some marks were required in some places, such as on silver, but many were simply useful."},
       {t:"To decorate the object with a pretty picture", why:"Some marks are pretty, but their job was to identify the maker."},
@@ -285,7 +285,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Lettermark 1: “AD” in heavy capitals, the right side of the A shared with the left side of the D.\nLettermark 2: “A&D” with a small ampersand, the three letters close together.\nLettermark 3: “AD” inside a circle drawn like a loop of thread.\nEmblem: a round badge. Around the top, ADE & DAUGHTERS; around the bottom, TAILORING; in the middle, a needle crossing a spool.\nSmall test at 1.5 cm: the needle and spool were still visible; the words around the edge were not readable at all.", label:"Model answer to Your turn 3"},
-      "The small test shows the emblem’s main risk. A real identity would keep the emblem for the shop sign and the clothing labels, and use the lettermark or the needle alone at small sizes. That is a logo system, the subject of lesson 6."
+      "The small test shows the emblem’s main risk. A real identity would keep the emblem for the store sign and the clothing labels, and use the lettermark or the needle alone at small sizes. That is a logo system, the subject of lesson 6."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Using a symbol alone for a new business","Show the name until people know the symbol"],["Typing the name in a default font and calling it a wordmark","Change something: spacing, a letter, a joined pair"],["Using a font whose license doesn’t allow logos","Check the license, or use an open font such as an OFL font"],["Putting small words in an emblem that must work tiny","Plan a simpler version for small sizes"],["Choosing an obvious picture that every rival uses","Look for a less expected link to the name or the work"]]}
@@ -333,7 +333,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Sort the logos in one street", how:["Walk along one shopping street, in person or on a map app with street photos.","Count how many logos of each kind you see. Which kind is most common for small shops there?"]},
+     {t:"Sort the logos in one street", how:["Walk along one shopping street, in person or on a map app with street photos.","Count how many logos of each kind you see. Which kind is most common for small stores there?"]},
      {t:"Help a friend choose", how:["If a friend has a club, a stall or a small business, show them the six kinds.","Ask which kind fits their name and their touchpoints, and why."]},
      {t:"Reflect", how:["Which kind of logo do you like most as a viewer?","Which kind would you choose for a business you might run one day?"]}
    ], proof:"Your logo safari notes, three logos for Nami Swim School saved in the lab, and your lettermark and emblem sketches."},
@@ -406,7 +406,7 @@ ICA.addUnit({
       "Write your brief in your notes. A model brief is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"The business: Tala Print Shop, a small print shop. Posters, invitations, T-shirts, stickers. Small orders, fast. Helps people who have never designed anything. Tala means star in Tagalog; it came from the owner’s grandmother.\nThe people: students, small businesses, families planning parties. Many come through friends.\nThe feeling: welcoming, helpful, crafted. Not: an office, cold or corporate.\nRivals: two big print chains nearby, both with blue logos that feel formal.\nTouchpoints: shop sign, website, package stickers, T-shirts.\nMust-haves and limits: no clip-art stars; avoid looking like the blue chains. Small budget. Ready before spring wedding season.", label:"Model brief"},
+      {ex:"The business: Tala Print Shop, a small print shop. Posters, invitations, T-shirts, stickers. Small orders, fast. Helps people who have never designed anything. Tala means star in Tagalog; it came from the owner’s grandmother.\nThe people: students, small businesses, families planning parties. Many come through friends.\nThe feeling: welcoming, helpful, crafted. Not: an office, cold or corporate.\nRivals: two big print chains nearby, both with blue logos that feel formal.\nTouchpoints: store sign, website, package stickers, T-shirts.\nMust-haves and limits: no clip-art stars; avoid looking like the blue chains. Small budget. Ready before spring wedding season.", label:"Model brief"},
       "Notice two things. First, the brief keeps Marisol’s words where they matter: “walk in and ask anything” became **welcoming** and **helpful**. Second, the “no clip-art stars” limit is important: the name invites a star, so the challenge is to find a star idea that doesn’t look like clip art, or a different idea that still connects to the name."
     ]},
     {h:"Twelve fast thumbnails", body:[
@@ -604,7 +604,7 @@ ICA.addUnit({
     {id:"d1u10-l4-x1", after:0, type:"mcq", q:"Which of these is usually the smallest place a logo appears?", options:[
       {t:"The favicon in a browser tab", ok:true, why:"A favicon can be just 16 × 16 pixels."},
       {t:"A business card handed to a customer", why:"A card is small, but much bigger than a favicon."},
-      {t:"A shop sign seen from across the road", why:"Signs are among the largest uses."},
+      {t:"A store sign seen from across the road", why:"Signs are among the largest uses."},
       {t:"A poster", why:"Posters give the logo plenty of space."}
     ]},
     {id:"d1u10-l4-x2", after:1, type:"mcq", q:"Henderson and Cote’s 1998 study of 195 logos found that the best-recognized logos were…", options:[
@@ -792,14 +792,14 @@ ICA.addUnit({
       {t:"So the colors can be changed a little every month", why:"Codes keep the colors the same."},
       {t:"Because the law requires color codes", why:"No law requires them; they are a practical tool."}
     ]},
-    {id:"d1u10-l5-x6", after:4, type:"sort", q:"A shop’s customers read English and Arabic. Which checks matter when choosing its brand typefaces?", buckets:["Important check","Not a real concern"], items:[
+    {id:"d1u10-l5-x6", after:4, type:"sort", q:"A store’s customers read English and Arabic. Which checks matter when choosing its brand typefaces?", buckets:["Important check","Not a real concern"], items:[
       {t:"The family covers Arabic as well as Latin letters", b:0, why:"Both scripts appear on signs and menus."},
       {t:"The license allows use on the website and in the logo", b:0, why:"Some licenses charge extra for web or logo use."},
       {t:"The text face is readable at small sizes", b:0, why:"Receipts, labels and phones use small text."},
       {t:"The typeface has the most decorative capitals", b:1, why:"Decoration is not a requirement; fit and readability are."},
       {t:"The typeface is the newest one released this year", b:1, why:"Newness says nothing about fit, coverage or license."}
     ]},
-    {id:"d1u10-l5-x7", after:4, type:"mcq", q:"A bookshop’s brand words are “curious, warm, unhurried”. Which pair fits best?", options:[
+    {id:"d1u10-l5-x7", after:4, type:"mcq", q:"A bookstore’s brand words are “curious, warm, unhurried”. Which pair fits best?", options:[
       {t:"An old-style serif for headings, a humanist sans for small text", ok:true, why:"The serif feels bookish and calm; the sans stays readable when small."},
       {t:"A tall display face for everything", why:"A display face is hard to read in long or small text."},
       {t:"A script face for both the headings and the body text", why:"Script is hard to read at small sizes."},
@@ -833,7 +833,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A kit of parts", body:[
-      {lead:"A logo alone can’t fill a menu, a website or a shop window. The rest comes from the system around it."},
+      {lead:"A logo alone can’t fill a menu, a website or a store window. The rest comes from the system around it."},
       "An **[[identity-system|identity system]]** is a set of parts that work together, with rules for using them. A small business needs only a few parts, but each one should be decided once and then repeated.",
       {fig:'<svg viewBox="0 0 340 246"><g class="d-panel" stroke-width="1.5"><rect x="6" y="6" width="160" height="72" rx="6"/><rect x="174" y="6" width="160" height="72" rx="6"/><rect x="6" y="86" width="160" height="72" rx="6"/><rect x="174" y="86" width="160" height="72" rx="6"/><rect x="6" y="166" width="160" height="72" rx="6"/><rect x="174" y="166" width="160" height="72" rx="6"/></g><text x="16" y="24" class="s">Logo versions</text><circle class="d-rose" cx="34" cy="52" r="12" stroke-width="2.5"/><text x="52" y="57" font-weight="bold" letter-spacing="1">ANAR</text><circle class="d-rose" cx="140" cy="52" r="12" stroke-width="2.5"/><text x="184" y="24" class="s">Colors</text><g stroke-width="1.5"><rect class="d-rose" x="186" y="34" width="44" height="32"/><rect class="d-gold" x="234" y="34" width="30" height="32"/><rect class="d-sage" x="268" y="34" width="22" height="32"/><rect class="d-panel" x="294" y="34" width="30" height="32"/></g><text x="16" y="104" class="s">Typefaces</text><text transform="translate(18 140) scale(1.8)" font-weight="bold">Aa</text><text x="84" y="138" class="s">Aa text</text><text x="184" y="104" class="s">Graphic device</text><g class="d-rose" stroke-width="1"><circle cx="200" cy="126" r="5"/><circle cx="218" cy="126" r="5"/><circle cx="236" cy="126" r="5"/><circle cx="254" cy="126" r="5"/><circle cx="209" cy="142" r="5"/><circle cx="227" cy="142" r="5"/><circle cx="245" cy="142" r="5"/><circle cx="263" cy="142" r="5"/></g><text x="16" y="184" class="s">Picture style</text><rect class="d-gold" x="18" y="192" width="60" height="38" rx="3" stroke-width="1.5"/><circle class="d-rose" cx="48" cy="212" r="10" stroke-width="2"/><rect class="d-gold" x="88" y="192" width="60" height="38" rx="3" stroke-width="1.5"/><circle class="d-rose" cx="118" cy="212" r="10" stroke-width="2"/><text x="184" y="184" class="s">Voice</text><path class="d-panel" d="M188 194 H320 V222 H214 L204 232 V222 H188 Z" stroke-width="1.5"/><text x="196" y="213" class="s">Fresh, fast, kind.</text></svg>', alt:"Six tiles of one identity system for Anar Juice Bar. Logo versions: the pomegranate with ANAR, and the pomegranate alone. Colors: four swatches. Typefaces: a large Aa and a small Aa text. Graphic device: rows of small seed circles. Picture style: two photos with the same warm background and a round fruit. Voice: a speech bubble that says Fresh, fast, kind.", cap:"One identity system, six parts. Each is decided once and reused."},
       {table:[["Part","What it includes"],["Logo versions","Full logo, other lockups, the symbol alone, one-color and reversed versions"],["Colors","The brand palette with roles and codes (lesson 5)"],["Typefaces","One or two families, with sizes for headings and text"],["Graphic device","A shape or pattern taken from the logo"],["Pictures","How photos, illustrations and icons look"],["Voice","How the business writes and speaks"]]},
@@ -862,7 +862,7 @@ ICA.addUnit({
         "**Illustrations:** one style: line or solid, one line weight, the brand colors.",
         "**Icons:** one family, drawn with the rules from Unit 9 ({{consistent-icon-sets|consistent icon sets}})."
       ]},
-      {ex:"Photo rules for Anar Juice Bar.\n• Daylight, warm, never dark or moody.\n• Fruit and drinks close up, on the shop’s clay-colored counter.\n• Hands and real customers, of many ages and backgrounds, with permission.\n• No stock photos of models drinking juice.", label:"Example of picture rules"}
+      {ex:"Photo rules for Anar Juice Bar.\n• Daylight, warm, never dark or moody.\n• Fruit and drinks close up, on the store’s clay-colored counter.\n• Hands and real customers, of many ages and backgrounds, with permission.\n• No stock photos of models drinking juice.", label:"Example of picture rules"}
     ]},
     {h:"How the brand sounds", body:[
       "A **[[brand-voice|brand voice]]** is how a business writes and speaks: its words, its tone, how formal it is. The same message can sound very different.",
@@ -879,7 +879,7 @@ ICA.addUnit({
       "Here are six things Anar Juice Bar made last month. Its system: the pomegranate logo, rose and gold colors, one rounded sans typeface, warm daylight photos, a seed-dot pattern, and a fresh, fast, kind voice.",
       {ol:[
         "A cup with the stacked lockup and a band of seed dots.",
-        "A price list on the wall in a tall, narrow display typeface that the shop doesn’t use anywhere else.",
+        "A price list on the wall in a tall, narrow display typeface that the store doesn’t use anywhere else.",
         "A social post with a dark, moody stock photo of a model holding a green smoothie.",
         "A loyalty card with the submark and the words “Ten juices, the eleventh is on us.”",
         "A sign on the door: “Customers are advised that the premises will close at 18:00.”",
@@ -890,7 +890,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ol:[
         "**Fits.** The stacked lockup suits a cup, and the seed dots are the graphic device.",
-        "**Breaks: type.** A display face that appears nowhere else looks like another shop. Use the brand typeface.",
+        "**Breaks: type.** A display face that appears nowhere else looks like another store. Use the brand typeface.",
         "**Breaks: pictures.** Dark, moody and stock photography go against the picture rules: warm daylight, real fruit and real customers.",
         "**Fits.** The submark suits a small card, and the words are in the brand voice.",
         "**Breaks: voice.** It is stiff and formal. In the brand voice: “We close at 6 p.m. See you tomorrow!”",
@@ -965,11 +965,11 @@ ICA.addUnit({
       {t:"Nothing stays the same from year to year", why:"Then people can’t recognize it."}
     ]},
     {id:"d1u10-l6-x7", after:3, type:"spot", q:"Here are Baraka Plants’ notes for new photos. Tap the notes that break its picture rules: real plants and people, daylight, warm and natural.", ask:"break the picture rules", parts:[
-      {t:"Plants on the shop’s wooden table, in daylight", flag:false, why:"It shows real products in daylight, in a natural setting."},
+      {t:"Plants on the store’s wooden table, in daylight", flag:false, why:"It shows real products in daylight, in a natural setting."},
       " · ",
       {t:"Amina’s hands repotting a plant", flag:false, why:"Real people at work fit the rules."},
       " · ",
-      {t:"A stock photo of a jungle at night", flag:true, why:"It is a dark stock photo, and it doesn’t show the shop’s own plants."},
+      {t:"A stock photo of a jungle at night", flag:true, why:"It is a dark stock photo, and it doesn’t show the store’s own plants."},
       " · ",
       {t:"A customer (with permission) holding her first plant", flag:false, why:"Real customers, with permission, fit the rules."},
       " · ",
@@ -1315,7 +1315,7 @@ ICA.addUnit({
     {h:"Each touchpoint is a design job", body:[
       {lead:"In lesson 1 you listed touchpoints. Now each one becomes a small design job, using the system from lessons 5 to 8."},
       "Putting the identity on a real object is called a **[[brand-application|brand application]]**. Every application has its own limits: its shape, its size, its material, how far away people stand, and how it will be printed or shown.",
-      {table:[["Touchpoint","Main limits","What usually works"],["Shop sign","Seen from far away, often at an angle","Horizontal lockup, large name, strong contrast"],["Business card","Small; read in the hand","Name first; clear groups; enough margin"],["Profile picture","A tiny circle that cuts off the corners","Submark centered, no small text"],["Social post","A square; the app covers parts of the edges","Big words, the graphic device, safe margins"]]}
+      {table:[["Touchpoint","Main limits","What usually works"],["Store sign","Seen from far away, often at an angle","Horizontal lockup, large name, strong contrast"],["Business card","Small; read in the hand","Name first; clear groups; enough margin"],["Profile picture","A tiny circle that cuts off the corners","Submark centered, no small text"],["Social post","A square; the app covers parts of the edges","Big words, the graphic device, safe margins"]]}
     ]},
     {h:"Print, stitching and receipts", body:[
       "Some touchpoints limit color and detail even more:",
@@ -1332,7 +1332,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"What a mockup is for", body:[
-      "A **[[mockup|mockup]]** is a picture of a design in a realistic setting: a card on a table, a sign on a shop front, a post on a phone screen, a logo on a bag. Mockups do two jobs:",
+      "A **[[mockup|mockup]]** is a picture of a design in a realistic setting: a card on a table, a sign on a storefront, a post on a phone screen, a logo on a bag. Mockups do two jobs:",
       {list:[
         "**For the client:** most people find it hard to imagine a flat logo on a real object. A mockup helps them judge it.",
         "**For you:** putting the design in its setting shows problems early: a sign too small for the wall, a color that disappears on brown paper, a name too thin to read on a cap."
@@ -1360,12 +1360,12 @@ ICA.addUnit({
     ]},
     {h:"Plan the applications", body:[
       {h:"Your turn 1"},
-      "Kenji at Nami Swim School needs his identity on five touchpoints. They are the sign above the pool door, swim caps, the profile picture on a messaging app, a printed timetable for the notice board, and stickers for children who pass a level.",
+      "Kenji at Nami Swim School needs his identity on five touchpoints. They are the sign above the pool door, swim caps, the profile picture on a messaging app, a printed schedule for the notice board, and stickers for children who pass a level.",
       "For each touchpoint, write: **which logo version** (horizontal, stacked, submark or tiny), **which colors**, and **one limit** to watch. Use the Nami logo from lesson 2 (waves and the word nami) and the flexible rule from lesson 6 if you like.",
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {table:[["Touchpoint","Version and colors","Limit to watch"],["Door sign","Horizontal lockup; deep blue on white","Read from the parking lot: big, no thin tracking"],["Swim caps","Submark (waves); white on blue caps","Printed on a curved, stretchy surface: bold and simple"],["Profile picture","Submark centered","Round crop; tiny size"],["Timetable","Horizontal lockup, small, at the top; blue and black","Often photocopied in black: needs the one-color version"],["Level stickers","Stacked lockup; seasonal wave color","Small and round; children should enjoy it"]]},
+      {table:[["Touchpoint","Version and colors","Limit to watch"],["Door sign","Horizontal lockup; deep blue on white","Read from the parking lot: big, no thin tracking"],["Swim caps","Submark (waves); white on blue caps","Printed on a curved, stretchy surface: bold and simple"],["Profile picture","Submark centered","Round crop; tiny size"],["Schedule","Horizontal lockup, small, at the top; blue and black","Often photocopied in black: needs the one-color version"],["Level stickers","Stacked lockup; seasonal wave color","Small and round; children should enjoy it"]]},
       "Notice how often the **submark** and the **one-color version** appear. These are the versions people forget to design, and the ones real life uses most."
     ]},
     {h:"A launch post", body:[
@@ -1406,13 +1406,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","Use the one-color version."],["Embroidered cap","No fine lines or small text","Use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Center the submark so the corners don’t cut it off."],["Shop sign","Seen from far away","Make the name large, with strong contrast."]]},
+    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","Use the one-color version."],["Embroidered cap","No fine lines or small text","Use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Center the submark so the corners don’t cut it off."],["Store sign","Seen from far away","Make the name large, with strong contrast."]]},
     {id:"d1u10-l8-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><circle class="d-panel" cx="85" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="85" cy="74" r="24" stroke-width="3"/><path class="d-rose" d="M75 52 L79 42 L85 50 L91 42 L95 52 Z" stroke-width="2"/><text x="180" y="18" font-weight="bold">B</text><circle class="d-panel" cx="255" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="215" cy="70" r="14" stroke-width="2.5"/><rect class="d-inkf" x="234" y="64" width="84" height="12"/></svg>', alt:"Two round profile pictures. A shows the pomegranate symbol alone, centered with space around it. B shows the symbol with a wide block of words beside it; the words run off the right edge of the circle.", q:"Which profile picture follows this lesson’s advice?", options:[
       {t:"A", ok:true, why:"The submark is centered and whole inside the round crop."},
       {t:"B", why:"The wide lockup is cut off by the circle, and the words are too small."}
     ]},
     {id:"d1u10-l8-x3", after:3, type:"mcq", q:"What is a mockup?", options:[
-      {t:"A design shown in a realistic setting", ok:true, why:"Examples are a card on a table or a sign on a shop front."},
+      {t:"A design shown in a realistic setting", ok:true, why:"Examples are a card on a table or a sign on a storefront."},
       {t:"A joke version of a rival’s logo", why:"That would be a parody, not a mockup."},
       {t:"The first thumbnail sketch of a logo", why:"Thumbnails come at the start; mockups show a developed design in place."},
       {t:"A list of all the touchpoints that a business needs", why:"That is a plan; a mockup is a picture of the design in use."}
@@ -1423,13 +1423,13 @@ ICA.addUnit({
       {t:"The logo floating in space with a glow, so it looks exciting", why:"It hides how the logo will really look on the bag."},
       {t:"No mockup, only the logo file", why:"That is not dishonest, but it misses the chance to test the bag."}
     ]},
-    {id:"d1u10-l8-x5", after:3, type:"mcq", q:"Fatima downloads a free mockup photo of a shop window to show her client’s sign. What should she check before using it in a presentation?", options:[
+    {id:"d1u10-l8-x5", after:3, type:"mcq", q:"Fatima downloads a free mockup photo of a store window to show her client’s sign. What should she check before using it in a presentation?", options:[
       {t:"The license, and whether it asks for credit", ok:true, why:"“Free” files often have conditions, such as personal use only or credit."},
       {t:"Nothing: anything free online may be used for work", why:"Free to download doesn’t mean free for every use."},
       {t:"Only that the photo is high resolution", why:"Resolution matters, but the license comes first."},
       {t:"Whether the window is the same color as the logo", why:"The license is the first thing to check."}
     ]},
-    {id:"d1u10-l8-x6", after:4, type:"mcq", q:"What is the best way to check that a new shop sign will be readable?", options:[
+    {id:"d1u10-l8-x6", after:4, type:"mcq", q:"What is the best way to check that a new store sign will be readable?", options:[
       {t:"Tape up a real-size print and look from the street", ok:true, why:"A real-size test in the real place shows distance and angle problems before the sign is made."},
       {t:"Look at the design at 400% zoom on a big monitor", why:"That shows details nobody will see from the street."},
       {t:"Ask the designer if it looks good", why:"Test with the real distance and real people, not opinions alone."},
@@ -1441,7 +1441,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l8-x8", after:3, type:"sort", q:"Sort these mockups for a small café with a one-color print budget.", buckets:["Honest","Misleading"], items:[
       {t:"The one-color logo on a plain paper cup", b:0, why:"It shows what the budget really allows."},
-      {t:"The sign shown at its real size on a photo of the real shop front", b:0, why:"It shows the real size in the real place."},
+      {t:"The sign shown at its real size on a photo of the real storefront", b:0, why:"It shows the real size in the real place."},
       {t:"The profile picture shown at its tiny real size on a phone", b:0, why:"Real conditions show real problems."},
       {t:"The logo pressed in gold foil on black card", b:1, why:"Gold foil is not in the budget."},
       {t:"The sign filling a whole photo of the street, much bigger than the real wall", b:1, why:"It hides how small the real sign will look."}
@@ -1811,7 +1811,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Start: delete all four blocks of the repair café post. Page and grid → Background → Custom color #FBF6EE. Sizes in pixels.\nBand: a navy #1F3A5F Box at X 0, Y 0, Width 1080, Height 360.\nSubmark: a yellow #F4B942 Circle at X 72, Y 72, Width 216, Height 216. On it, two navy Pills, Fill: none, Thickness 14, Width 96, Height 54, at X 104, Y 138 and X 160, Y 168.\nHeading: “Free bike” Enter “safety check”, in Jost 600, Size 96, Line height 1.05, navy, at X 72, Y 420, Width 936.\nDetail: “Brakes, tires and lights checked” Enter “in 10 minutes”, in Inter 400, Size 40, Line height 1.30, navy, at X 72, Y 660, Width 936.\nWhen and where: “Every Saturday in May · 10 a.m. to noon” Enter “Spoke & Chain, 18 Harbor Street”, in Inter 600, Size 34, Line height 1.30, navy, at X 72, Y 820, Width 936. It ends at about Y 908.\nNo yellow text: navy on warm white passes easily, and yellow is for shapes only.", label:"Model answer to Your turn 1"},
-      "Put your card and your post side by side. Would a stranger know at once that they come from the same shop? If yes, the system works."
+      "Put your card and your post side by side. Would a stranger know at once that they come from the same store? If yes, the system works."
     ]},
     {h:"Five rules", body:[
       {h:"Your turn 2"},
@@ -1887,9 +1887,9 @@ ICA.addUnit({
       {t:"Zoom in on the design on a big screen", why:"A screen up close shows nothing about reading from the street."},
       {t:"Ask the sign maker whether it looks good", why:"Test with the real distance, not an opinion."}
     ]},
-    {id:"d1u10-l12-x6", after:6, type:"mcq", q:"Rosa’s reverse image search finds a chain-link logo for a jewelry shop in another country. What does this most likely mean?", options:[
+    {id:"d1u10-l12-x6", after:6, type:"mcq", q:"Rosa’s reverse image search finds a chain-link logo for a jewelry store in another country. What does this most likely mean?", options:[
       {t:"Lower risk: different goods, different place, but note it", ok:true, why:"Similar marks matter most when the goods are related and the place overlaps."},
-      {t:"High risk: she must change the logo at once", why:"Jewelry and bike repair are unrelated, and the shop is in another country."},
+      {t:"High risk: she must change the logo at once", why:"Jewelry and bike repair are unrelated, and the store is in another country."},
       {t:"No risk at all, ever, so she can stop checking", why:"She still needs to check her own country and her own kind of business."},
       {t:"She should add ® so that her logo is protected", why:"® is only for registered marks."}
     ]},
@@ -1999,7 +1999,7 @@ ICA.addUnit({
       "The OpenStax textbook Principles of Marketing calls a brand “an intangible asset with tangible value”. It is built by service, prices, staff, words and the look together. A visual identity supports the brand by making the business easy to recognize, remember and tell apart from rivals.",
       "Start any identity job by listing touchpoints, from the largest (a sign) to the smallest (a 16-pixel browser icon). Rank them by how often customers see them. For small businesses, accidental touchpoints such as receipts, profile pictures and stickers are often seen more than the sign.",
       "Be honest about limits. An identity helps people find and remember a business; it can’t fix poor service or unclear prices.",
-      "Marking goods is old. Potters, masons and silversmiths marked their work; a Song dynasty printing plate from a needle shop in Jinan, China, asks buyers to look for a white rabbit; Japanese merchants used crests on shop curtains. The UK trade mark register opened in 1876, and its first entry, a brewery’s red triangle, is still registered."
+      "Marking goods is old. Potters, masons and silversmiths marked their work; a Song dynasty printing plate from a needle shop in Jinan, China, asks buyers to look for a white rabbit; Japanese merchants used crests on store curtains. The UK trade mark register opened in 1876, and its first entry, a brewery’s red triangle, is still registered."
      ],
      pro:[
       "Professionals separate three levels of work: **strategy** (what the brand stands for, its audience and position), **identity** (the visual and verbal system) and **expression** (each application). A logo designed without the first level is guesswork.",
@@ -2259,7 +2259,7 @@ ICA.addUnit({
    {id:"clear-space", term:"Clear space", def:"The empty area that must stay around a logo, often measured with a part of the logo itself so the rule works at any size. Also called the exclusion zone.", codex:"brand-guidelines-guide"},
    {id:"logo-misuse", term:"Logo misuse", def:"Any change to a logo that its brand guide doesn’t allow, such as stretching, recoloring, adding effects, turning it or putting it on a busy background.", codex:"brand-guidelines-guide"},
    {id:"brand-template", term:"Template (brand)", def:"A ready-made file with the logo, colors and type already in place, where people change only the words, such as a business card or social post template.", codex:"brand-guidelines-guide"},
-   {id:"mockup", term:"Mockup", def:"A picture that shows a design in a realistic setting, such as a card on a table or a sign on a shop front, used to judge and test it.", codex:"brand-mockups"},
+   {id:"mockup", term:"Mockup", def:"A picture that shows a design in a realistic setting, such as a card on a table or a sign on a storefront, used to judge and test it.", codex:"brand-mockups"},
    {id:"brand-application", term:"Brand application", def:"The use of an identity on one real touchpoint, such as a sign, a cup, a receipt or a social post, designed for that object’s limits.", codex:"brand-mockups"},
    {id:"trademark", term:"Trademark", def:"A sign, such as a name, logo or slogan, that tells customers which business goods or services come from. WIPO: “a sign capable of distinguishing the goods or services of one enterprise from those of other enterprises.”", codex:"trademarks-originality"},
    {id:"trademark-registration", term:"Trademark registration", def:"Recording a trademark with a country’s or region’s trademark office, for particular goods and services. It gives stronger rights, only in that territory, usually for renewable ten-year periods.", codex:"trademarks-originality"},
@@ -2302,7 +2302,7 @@ ICA.addUnit({
      {t:"She uses a new color on each touchpoint to keep it fresh", why:"Repetition, not novelty, builds recognition."},
      {t:"She waits until the bakery opens to think about touchpoints", why:"Touchpoints should shape the design from the start."}
    ]},
-   {id:"d1u10-q06", lesson:"d1u10-l1", level:1, q:"Why did makers put marks on pots, silver and shop curtains long ago?", options:[
+   {id:"d1u10-q06", lesson:"d1u10-l1", level:1, q:"Why did makers put marks on pots, silver and store curtains long ago?", options:[
      {t:"To show who made or sold the goods", ok:true, why:"Connecting goods with a maker is still a logo’s main job."},
      {t:"To make the objects heavier and stronger", why:"Marks don’t change strength."},
      {t:"Because marks were the only way to show prices", why:"Marks identified makers, not prices."},
@@ -2321,7 +2321,7 @@ ICA.addUnit({
      {t:"A combination mark can only ever be printed in one single color", why:"Color has nothing to do with the difference."},
      {t:"There is no difference; the words mean the same", why:"They are separate kinds."}
    ]},
-   {id:"d1u10-q09", lesson:"d1u10-l2", level:3, q:"Priya is opening “Rangoli Sweets”, a small shop. Many customers will read the name only in passing on a busy street and on a tiny profile picture. Which kind of logo fits best?", options:[
+   {id:"d1u10-q09", lesson:"d1u10-l2", level:3, q:"Priya is opening “Rangoli Sweets”, a small store. Many customers will read the name only in passing on a busy street and on a tiny profile picture. Which kind of logo fits best?", options:[
      {t:"A combination mark with a simple symbol", ok:true, why:"The name can be read on the sign, and the symbol can work alone in the tiny circle."},
      {t:"An abstract mark with no name, to look like a global brand", why:"New customers wouldn’t know what it stands for."},
      {t:"An emblem with the full name, address and year in a ring", why:"The small words would fail in the profile picture."},
@@ -2340,10 +2340,10 @@ ICA.addUnit({
      {t:"Lettermarks are not allowed as trademarks in most countries", why:"Letters can be trademarks."}
    ]},
    {id:"d1u10-q12", lesson:"d1u10-l2", level:1, q:"Which of these is an example of a mascot?", options:[
-     {t:"A friendly cartoon owl used by a bookshop", ok:true, why:"A character with a personality is a mascot."},
+     {t:"A friendly cartoon owl used by a bookstore", ok:true, why:"A character with a personality is a mascot."},
      {t:"Three overlapping circles", why:"That is an abstract mark."},
      {t:"The initials “LCB” in a circle", why:"That is a lettermark, perhaps in an emblem."},
-     {t:"The name “La Ceiba” drawn in custom letters for the shop", why:"That is a wordmark."}
+     {t:"The name “La Ceiba” drawn in custom letters for the store", why:"That is a wordmark."}
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u10-q13", lesson:"d1u10-l3", level:1, q:"What are brand attributes?", options:[
@@ -2368,7 +2368,7 @@ ICA.addUnit({
      {t:"Small, fast sketches for exploring ideas", ok:true, why:"They are rough and for the designer’s own thinking."},
      {t:"Finished logos shown to the client", why:"Those come much later."},
      {t:"Tiny versions of a finished logo, used for favicons", why:"That is a tiny logo version, not a sketch stage."},
-     {t:"Photos of the client’s shop", why:"Photos can be research, but they are not thumbnails."}
+     {t:"Photos of the client’s store", why:"Photos can be research, but they are not thumbnails."}
    ]},
    {id:"d1u10-q17", lesson:"d1u10-l3", level:3, q:"Hana draws 20 thumbnails for a café. Her first six are all coffee cups. What does this most likely show?", options:[
      {t:"The obvious ideas came first", ok:true, why:"Many sketches help you get past the ideas every rival has."},
@@ -2537,11 +2537,11 @@ ICA.addUnit({
      {t:"They must use a completely different logo from the sign", why:"They use a version of the same logo."},
      {t:"They can’t show any color", why:"They can show color."}
    ]},
-   {id:"d1u10-q44", lesson:"d1u10-l8", level:2, q:"Tomás shows a client a mockup of a sign as large as the whole shop front. The real sign will be much smaller. What is wrong?", options:[
+   {id:"d1u10-q44", lesson:"d1u10-l8", level:2, q:"Tomás shows a client a mockup of a sign as large as the whole storefront. The real sign will be much smaller. What is wrong?", options:[
      {t:"It misleads about the real size", ok:true, why:"Honest mockups show the real size in the real place."},
      {t:"Nothing; mockups should look impressive", why:"An impressive but false mockup misleads the client."},
      {t:"The sign should be shown in black and white", why:"The problem is the size, not the color."},
-     {t:"Mockups should never show shop fronts", why:"Shop fronts are a good setting; the size is wrong."}
+     {t:"Mockups should never show storefronts", why:"Storefronts are a good setting; the size is wrong."}
    ]},
    {id:"d1u10-q45", lesson:"d1u10-l8", level:1, q:"What is a brand application?", options:[
      {t:"Using the identity on one real touchpoint", ok:true, why:"Examples are a sign, a cup or a social post."},
@@ -2658,9 +2658,9 @@ ICA.addUnit({
      {t:"A short sample set in the font itself, with its name and use", ok:true, why:"It lets people recognize the font, not only read its name."},
      {t:"A list of every font that is installed on the designer’s computer", why:"A guide shows only the brand fonts."},
      {t:"The license file of the font", why:"The license matters, but a specimen is a visible sample."},
-     {t:"A photo of the shop sign", why:"That is an application, not a specimen."}
+     {t:"A photo of the store sign", why:"That is an application, not a specimen."}
    ]},
-   {id:"d1u10-q64", lesson:"d1u10-l11", level:2, q:"Staff write the shop’s emails in an office program that doesn’t have the brand fonts. What should the guide give them?", options:[
+   {id:"d1u10-q64", lesson:"d1u10-l11", level:2, q:"Staff write the store’s emails in an office program that doesn’t have the brand fonts. What should the guide give them?", options:[
      {t:"A named fallback font for headings and one for text", ok:true, why:"A named fallback keeps the look steady when the brand fonts are missing."},
      {t:"Permission to use any font they like", why:"Then every email looks different."},
      {t:"A rule that emails must never contain text", why:"That is not practical."},

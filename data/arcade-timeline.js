@@ -56,7 +56,7 @@ var E = [
   {id:"b-moon", s:"Moon", d:"big", t:"Moon landing", h:"Apollo 11: people walk on the Moon", lo:1969, hi:1969, yl:"1969", ic:"rocket", reg:"am", src:"https://www.nasa.gov/missions/apollo/apollo-11-mission-overview/"},
   {id:"b-hoku", s:"Canoe", d:"big", t:"Hōkūleʻa reaches Tahiti", h:"Hawaiʻi: a voyaging canoe sails south", lo:1976, hi:1976, yl:"1976", ic:"ship", reg:"oc", src:"https://ocean.si.edu/human-connections/hokulea-welcomed-tahiti-1976"},
   {id:"b-wiki", s:"Wiki", d:"big", t:"Wikipedia begins", h:"an encyclopedia anyone can edit", lo:2001, hi:2001, yl:"2001", ic:"web", reg:"gl", src:"https://library.tc.columbia.edu/blog/content/2024/january/today-in-history-wikipedia-debuts.php"},
-  {id:"b-mpesa", s:"M-Pesa", d:"big", t:"M-Pesa launches", h:"Kenya: sending money by mobile phone", lo:2007, hi:2007, yl:"2007", ic:"phone", reg:"af", src:"https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created"},
+  {id:"b-mpesa", s:"M-Pesa", d:"big", t:"M-Pesa launches", h:"Kenya: sending money by cell phone", lo:2007, hi:2007, yl:"2007", ic:"phone", reg:"af", src:"https://www.vodafone.com/news/newsroom/digital-society/m-pesa-created"},
 
   /* ---------- Design history (Visual Design, Unit 2) ---------- */
   {id:"g-bish", s:"Bi Sheng", d:"des", t:"Bi Sheng's clay type", h:"China: movable type of baked clay", lo:1039, hi:1048, yl:"1040s", ic:"type", reg:"as", l:"d1u2-l1", src:"https://www.citeco.fr/10000-years-history-economics/antiquity-to-middle-ages/first-use-of-movable-type-made-in-terra-cotta"},

@@ -1584,7 +1584,7 @@ ICA.addUnit({
               table:[
                 ["Before そうです", "Example", "English"],
                 ["verb", "雨が[降]{ふ}るそうです。\n雨が[降]{ふ}ったそうです。", "I hear it will rain.\nI hear it rained."],
-                ["い-adjective", "あの[店]{みせ}は高いそうです。", "I hear that shop is expensive."],
+                ["い-adjective", "あの[店]{みせ}は高いそうです。", "I hear that store is expensive."],
                 ["な-adjective + だ", "まりやさんは[元気]{げんき}だそうです。", "I hear Mariya is well."],
                 ["noun + だ", "[明日]{あした}は[休]{やす}みだそうです。", "I hear tomorrow is a day off."]
               ]
@@ -1596,7 +1596,7 @@ ICA.addUnit({
           body:[
             "To name the source, start with **によると** (according to) or **の[話]{はなし}では** (from what … says):",
             {
-              ex:"[天気予報]{てんきよほう}によると、[明日]{あした}は雨が[降]{ふ}るそうです。\nAccording to the forecast, it will rain tomorrow.\n\nチェスカさんの話では、あの[店]{みせ}のラーメンはとてもおいしいそうです。\nCheska says the ramen at that shop is very good.",
+              ex:"[天気予報]{てんきよほう}によると、[明日]{あした}は雨が[降]{ふ}るそうです。\nAccording to the forecast, it will rain tomorrow.\n\nチェスカさんの話では、あの[店]{みせ}のラーメンはとてもおいしいそうです。\nCheska says the ramen at that store is very good.",
               label:"Naming the source"
             }
           ]
@@ -1643,7 +1643,7 @@ ICA.addUnit({
             "Write one sentence for each situation, with appearance ～そう or hearsay ～そうです.",
             {
               ol:[
-                "You see a cake in a shop window. (おいしい)",
+                "You see a cake in a store window. (おいしい)",
                 "A friend told you that the cake shop by the station is good. (おいしい)",
                 "The sky is dark and heavy. (雨が[降]{ふ}る)",
                 "The radio said it will snow tomorrow. ([雪]{ゆき}が[降]{ふ}る)"
@@ -1684,7 +1684,7 @@ ICA.addUnit({
           id:"e3u7-l3-x1",
           after:2,
           type:"mcq",
-          q:"You see a beautiful cake in a shop window. How do you say “It looks delicious”?",
+          q:"You see a beautiful cake in a store window. How do you say “It looks delicious”?",
           options:[
             {t:"おいしそうですね。", ok:true, why:"Appearance そう attaches to the adjective stem: おいし + そう."},
             {t:"おいしいそうですね。", why:"After the full adjective, そうです means “I hear”: “I hear it’s delicious”."},
@@ -1778,7 +1778,7 @@ ICA.addUnit({
             {t:"雨が[降]{ふ}りそうです。", b:0, why:"The ます stem [降]{ふ}り + そう: it looks like rain."},
             {t:"雨が[降]{ふ}るそうです。", b:1, why:"The dictionary form [降]{ふ}る + そうです: I hear it will rain."},
             {t:"高そうな[時計]{とけい}ですね。", b:0, why:"高 + そう: an expensive-looking watch."},
-            {t:"あの[店]{みせ}は高いそうです。", b:1, why:"The full adjective 高い + そうです: I hear that shop is expensive."},
+            {t:"あの[店]{みせ}は高いそうです。", b:1, why:"The full adjective 高い + そうです: I hear that store is expensive."},
             {t:"まりやさんは[元気]{げんき}そうです。", b:0, why:"The bare stem [元気]{げんき} + そう: Mariya looks well."},
             {t:"まりやさんは[元気]{げんき}だそうです。", b:1, why:"[元気]{げんき}だ + そうです: I hear Mariya is well."},
             {t:"その[本]{ほん}、よさそうですね。", b:0, why:"いい → よさそう: that book looks good."},
@@ -2909,7 +2909,7 @@ ICA.addUnit({
           {
             t:"Read the signs",
             how:[
-              "Find three signs, labels or notices with Japanese on them: on packages, in a shop, in photos online.",
+              "Find three signs, labels or notices with Japanese on them: on packages, in a store, in photos online.",
               "For each, ask yourself ここに何と書いてありますか, and write down what it says and what it means.",
               "Model: [箱]{はこ}に「われもの」と書いてあります。 (“Fragile” is written on the box.)"
             ],
@@ -4023,7 +4023,7 @@ ICA.addUnit({
               ol:[
                 "I don’t know whether it will rain tomorrow. ([雨]{あめ}が[降]{ふ}る)",
                 "Please tell me what time it is now. ([今]{いま}、何時)",
-                "I’ll check whether the shop is open. ([店]{みせ}が[開]{あ}いている; [確]{たし}かめる)",
+                "I’ll check whether the store is open. ([店]{みせ}が[開]{あ}いている; [確]{たし}かめる)",
                 "Do you know who made this? (これ; だれが[作]{つく}った)"
               ]
             },
@@ -4166,7 +4166,7 @@ ICA.addUnit({
             {v:"つかえるどうか", why:"You need か before どうか: [使]{つか}えるかどうか."}
           ],
           why:"There is no question word, so: [使]{つか}える + かどうか, “whether (or not) I can use a card”.",
-          book:"Write the missing part in hiragana: この店でカードが（　）、聞いてみます。(使える, can use: “I’ll ask whether I can use a card in this shop.”)"
+          book:"Write the missing part in hiragana: この店でカードが（　）、聞いてみます。(使える, can use: “I’ll ask whether I can use a card in this store.”)"
         },
         {
           id:"e3u7-l14-x4",
@@ -4222,7 +4222,7 @@ ICA.addUnit({
           {
             t:"Ask politely",
             how:[
-              "Think of three questions you might ask a stranger, a teacher or a shop clerk.",
+              "Think of three questions you might ask a stranger, a teacher or a store clerk.",
               "Write each one twice: as a direct question, and as a softer one with ～か、[教]{おし}えてもらえませんか.",
               "Model: [駅]{えき}はどこですか。 → [駅]{えき}がどこか、[教]{おし}えてもらえませんか。"
             ],
@@ -4359,7 +4359,7 @@ ICA.addUnit({
             {
               ol:[
                 "It’s Sunday. / I have to go to work. ([日曜日]{にちようび}; [仕事]{しごと}に[行]{い}かなければならない)",
-                "I went to the shop. / It was closed. ([店]{みせ}に[行]{い}く; [閉]{し}まっていた)",
+                "I went to the store. / It was closed. ([店]{みせ}に[行]{い}く; [閉]{し}まっていた)",
                 "This room is big. / It’s cheap. ([広]{ひろ}い; [安]{やす}い)",
                 "It’s cold. / Let’s go for a walk. ([寒]{さむ}い; [散歩]{さんぽ}する)"
               ]
@@ -4618,7 +4618,7 @@ ICA.addUnit({
         }
       ],
       hook:{
-        q:"When you walk into a shop in Japan, the staff call out 「いらっしゃいませ！」. The word comes from the verb いらっしゃる. What does いらっしゃる mean?",
+        q:"When you walk into a store in Japan, the staff call out 「いらっしゃいませ！」. The word comes from the verb いらっしゃる. What does いらっしゃる mean?",
         options:["to buy (said politely)", "to come, go or be (said with respect)", "to thank (said humbly)", "to sell (said politely)"],
         answer:1,
         reveal:"**To come, go or be, said with respect.** いらっしゃる is the respectful verb for [来]{く}る, [行]{い}く and いる, used for the actions of people you want to honor, such as customers. いらっしゃいませ is a very polite “please come in”, or in effect “welcome”. It is part of [[keigo|[敬語]{けいご}]], Japan’s system of respectful language. This lesson teaches the keigo verbs you will hear most, and the regular patterns for other verbs."
@@ -4801,7 +4801,7 @@ ICA.addUnit({
               ex:"[浜田]{はまだ}はただいま[出]{で}かけております。\nMrs. Hamada is out at the moment.\n(said by Aoi at her grandmother's tea shop, to a supplier on the phone)",
               label:"ウチ・ソト"
             },
-            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on shop business, the owner is on Aoi's side, so the name goes bare and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
+            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on store business, the owner is on Aoi's side, so the name goes bare and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
           ]
         },
         {
@@ -4911,7 +4911,7 @@ ICA.addUnit({
           type:"mcq",
           q:"A salesclerk needs a customer to wait a moment. What is the polite thing to say?",
           options:[
-            {t:"[少々]{しょうしょう}お[待]{ま}ちください。", ok:true, why:"お + stem + ください is the respectful request you hear in every shop."},
+            {t:"[少々]{しょうしょう}お[待]{ま}ちください。", ok:true, why:"お + stem + ください is the respectful request you hear in every store."},
             {t:"[少々]{しょうしょう}お[待]{ま}ちします。", why:"お～する is humble: this means “I will wait a moment”."},
             {t:"[少々]{しょうしょう}お[待]{ま}ちになります。", why:"This describes the customer waiting, as a statement; it isn’t a request."},
             {t:"[少々]{しょうしょう}[待]{ま}たれてください。", why:"The passive-form respect doesn’t combine with ください. Use お[待]{ま}ちください."}
@@ -4984,9 +4984,9 @@ ICA.addUnit({
             write:"Self-introduction… Three questions…"
           },
           {
-            t:"Collect shop and station keigo",
+            t:"Collect store and station keigo",
             how:[
-              "Next time you watch a Japanese video, visit a shop or read a notice, collect five keigo phrases: いらっしゃいませ, お[待]{ま}ちください, ご[注意]{ちゅうい}ください…",
+              "Next time you watch a Japanese video, visit a store or read a notice, collect five keigo phrases: いらっしゃいませ, お[待]{ま}ちください, ご[注意]{ちゅうい}ください…",
               "For each, write the plain verb it comes from and whether it is respectful or humble."
             ],
             write:"Phrase… plain verb… respectful or humble…"
@@ -5466,7 +5466,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "Besides です and ます, Japanese has **keigo**: special verbs and patterns that show respect. Traditionally there are three kinds. [丁寧語]{ていねいご} (polite language) is です・ます, polite to the listener. [尊敬語]{そんけいご} (respectful language) raises the other person when **they** act: いらっしゃる (come, go, be). [謙譲語]{けんじょうご} (humble language) lowers **your** actions toward them: [参]{まい}る (come, go).",
-          "You hear keigo in shops (いらっしゃいませ, [少々]{しょうしょう}お[待]{ま}ちください), at work, on the phone and with teachers.",
+          "You hear keigo in stores (いらっしゃいませ, [少々]{しょうしょう}お[待]{ま}ちください), at work, on the phone and with teachers.",
           "The golden rule: respectful forms for what others do, humble forms for what you do, and never respectful forms about yourself.",
           "Keigo is hard for Japanese speakers too, and people forgive mistakes when your respect is clear. At N4, aim to recognize the common forms and use a few safely."
         ],
@@ -5488,14 +5488,14 @@ ICA.addUnit({
           "**Regular patterns:** お + stem + になる (お[帰]{かえ}りになる) and the passive form ([来]{こ}られる) for respect; お + stem + ください (お[待]{ま}ちください) and ご + noun + ください (ご[注意]{ちゅうい}ください) for respectful requests; お + stem + する (お[持]{も}ちします) and ご + noun + する (ご[案内]{あんない}します) for humble actions that affect the other person.",
           "**Limits:** one-syllable stems ([見]{み}る, [寝]{ね}る, いる) use special verbs, not お～になる. お generally goes with native words and ご with Chinese-origin words, with exceptions such as お[電話]{でんわ}.",
           "**ウチ・ソト:** to outsiders, treat your own colleagues and family as your side: [浜田]{はまだ}はただいま[出]{で}かけております.",
-          "**Where you hear it.** Shops and restaurants (いらっしゃいませ, かしこまりました, [少々]{しょうしょう}お[待]{ま}ちください), stations and announcements (ご[注意]{ちゅうい}ください), the phone, offices and schools. Start by understanding these set phrases; using them comes later.",
+          "**Where you hear it.** Stores and restaurants (いらっしゃいませ, かしこまりました, [少々]{しょうしょう}お[待]{ま}ちください), stations and announcements (ご[注意]{ちゅうい}ください), the phone, offices and schools. Start by understanding these set phrases; using them comes later.",
           "**A ladder for requests.** From casual to very polite: [待]{ま}って → [待]{ま}ってください → お[待]{ま}ちください → お[待]{ま}ちいただけますか. The higher you go, the more respect you show, and the more distance."
         ],
         pro:[
           "**Five categories.** The 2007 guidelines [敬語]{けいご}の[指針]{ししん} split [謙譲語]{けんじょうご} into [謙譲語]{けんじょうご}Ⅰ, which raises the person your action is directed at ([伺]{うかが}う, お[送]{おく}りする), and [謙譲語]{けんじょうご}Ⅱ or [丁重語]{ていちょうご}, which is polite to the listener about your own actions ([参]{まい}る, [申]{もう}す, いたす, おる); and they separate [美化語]{びかご} (お[茶]{ちゃ}, ご[飯]{はん}) from [丁寧語]{ていねいご}. {{keigo-system}} in the Academic Japanese track explains them.",
           "**Double keigo.** Stacking two respectful forms, as in おっしゃられる (おっしゃる + られる), is generally treated as a mistake ([[nijuu-keigo|[二重敬語]{にじゅうけいご}]]), although a few such forms are accepted by custom.",
           "**The lightest respect.** The passive-form [尊敬語]{そんけいご} ([行]{い}かれる, [書]{か}かれる) is common in speech and news, and it is usually felt to be lighter than お～になる. Because it looks like the passive, choose お～になる or a special verb when there could be confusion.",
-          "**Fixed phrases first.** Many keigo forms are best learned as set phrases: お[待]{ま}たせしました, [失礼]{しつれい}いたします, よろしくお[願]{ねが}いいたします, かしこまりました (certainly, I understand), [少々]{しょうしょう}お[待]{ま}ちください. They are used every day at work and in shops.",
+          "**Fixed phrases first.** Many keigo forms are best learned as set phrases: お[待]{ま}たせしました, [失礼]{しつれい}いたします, よろしくお[願]{ねが}いいたします, かしこまりました (certainly, I understand), [少々]{しょうしょう}お[待]{ま}ちください. They are used every day at work and in stores.",
           "**Writing to teachers and offices** brings its own conventions; the Academic Japanese unit on emailing professors covers them ({{emailing-japanese-professors}}).",
           "**くださる and ください.** ください, which you have used since N5, is the imperative of くださる, the respectful verb for くれる. So ～てください is already a little keigo: a respectful way of asking someone to do something for you. お～ください raises it one step further."
         ]
@@ -6494,7 +6494,7 @@ ICA.addUnit({
         {
           t:"[浜田]{はまだ}はただいま[出]{で}かけております。",
           ok:true,
-          why:"To an outsider, the owner of your own shop is on your side (ウチ): no さん, and a humble form (おります)."
+          why:"To an outsider, the owner of your own store is on your side (ウチ): no さん, and a humble form (おります)."
         },
         {t:"[浜田]{はまだ}さんはいらっしゃいません。", why:"To an outside caller, you don’t raise your own side, so leave out both さん and the respectful verb."},
         {t:"[浜田]{はまだ}さんはおりません。", why:"The verb is humble, but さん still raises your own side in front of an outsider."},
@@ -6676,7 +6676,7 @@ ICA.addUnit({
       id:"e3u7-q62",
       lesson:"e3u7-l14",
       level:2,
-      q:"How do you say “I’ll ask whether the shop is open tomorrow”?",
+      q:"How do you say “I’ll ask whether the store is open tomorrow”?",
       options:[
         {t:"[明日]{あした}、[店]{みせ}が[開]{あ}いているかどうか、[聞]{き}いてみます。", ok:true, why:"A yes-no question in the plain form + かどうか."},
         {t:"[明日]{あした}、[店]{みせ}が[開]{あ}いていますかどうか、[聞]{き}いてみます。", why:"Inside a sentence, use the plain form: [開]{あ}いているかどうか."},

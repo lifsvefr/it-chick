@@ -98,7 +98,7 @@ ICA.addUnit({
       {t:"The difference must be due to a small sample.", why:"A 23-point gap isn’t chance. The difference comes from the question format, which is the lesson of the study."}
     ]},
     {id:"t4u8-l1-x3", type:"match", q:"Match each answering problem to the step of the answering process where it happens.", pairs:[
-      ["Lucía isn’t sure whether “household” includes her student son who lives away in term time","Understand","She is unsure what the question means, so it fails at the first step."],
+      ["Lucía isn’t sure whether “household” includes her student son who lives away during the school year","Understand","She is unsure what the question means, so it fails at the first step."],
       ["Tomás reports a hospital visit from 14 months ago as being “in the last year”","Recall","Placing an event in the wrong period is a memory problem."],
       ["Asked for monthly spending on transport, Mei guesses rather than adding up dozens of fares","Judge","Turning memories into a number is the judgment step; hard sums lead to guesses."],
       ["Oluwaseun’s true answer is “twice a month”, but the options only offer “weekly” or “never”","Report","He knows his answer but can’t fit it into the options offered."]
@@ -931,7 +931,7 @@ ICA.addUnit({
       "**Cognitive interviews** use two techniques: **thinking aloud** (people narrate as they answer) and **probing** (comprehension: “What does this question mean to you?”; recall: “How did you work out that number?”; paraphrase: “Can you put the question in your own words?”; confidence: “How sure are you?”). Keep probes neutral. Interview a handful of people in rounds, revising between rounds.",
       "**Pilot checks**: completion time on a phone and a computer; where people stop; which questions are skipped; whether skip logic works; whether open answers suggest a missing option; and whether the exported data has the columns and codes you expect.",
       "Pilot participants normally aren’t included in the final results if questions changed afterwards.",
-      {ex:"Question: “How many people live in your household?”\nProbe: “Who did you include when you counted?”\nAnswer: “Me, my partner, our daughter… and my son, who’s at university most of the year. I wasn’t sure about him.”\nFix: add a definition, e.g. “Include people who usually live here, including students who live here outside term time.”", label:"Worked example: a probe that found a problem"},
+      {ex:"Question: “How many people live in your household?”\nProbe: “Who did you include when you counted?”\nAnswer: “Me, my partner, our daughter… and my son, who’s away at college most of the year. I wasn’t sure about him.”\nFix: add a definition, e.g. “Include people who usually live here, including students who live here during school breaks.”", label:"Worked example: a probe that found a problem"},
       "Keep a simple log for each question: what testers said, what you changed, and why. It makes the methods section of your report easy to write."
      ],
      pro:[

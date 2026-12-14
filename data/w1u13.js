@@ -93,7 +93,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"The first drops hit the tarp at four. Comfort pulled the crates of tomatoes under cover, then stopped with one bag of mangoes still in her hand.\n\n“Last one,” she called to the street. “Sweet as sugar. Half price.”\n\nTwo schoolgirls ran past with their bags over their heads. A man in a suit slowed down, looked at the sky, and kept walking.\n\nComfort counted the coins in her apron without looking at them. Bus fare, and a little more. She tied the mango bag closed, then opened it again and polished the top mango on her sleeve, so it would shine.\n\nAcross the road, old Mr. Adeyemi was locking his shop. He had no umbrella.\n\nComfort looked at the mangoes, at the coins, at the rain. Then she crossed the road and held out the bag.\n\n“For your wife,” she said. “Tell her I said they are the last good ones this week.”", label:"A model scene (154 words)"},
+      {ex:"The first drops hit the tarp at four. Comfort pulled the crates of tomatoes under cover, then stopped with one bag of mangoes still in her hand.\n\n“Last one,” she called to the street. “Sweet as sugar. Half price.”\n\nTwo schoolgirls ran past with their bags over their heads. A man in a suit slowed down, looked at the sky, and kept walking.\n\nComfort counted the coins in her apron without looking at them. Bus fare, and a little more. She tied the mango bag closed, then opened it again and polished the top mango on her sleeve, so it would shine.\n\nAcross the road, old Mr. Adeyemi was locking his store. He had no umbrella.\n\nComfort looked at the mangoes, at the coins, at the rain. Then she crossed the road and held out the bag.\n\n“For your wife,” she said. “Tell her I said they are the last good ones this week.”", label:"A model scene (154 words)"},
       {list:["**The want** is clear in the first lines: to sell the last bag before the rain.","**Actions show her:** she counts coins without looking, which shows practice, and she polishes the mango, which shows pride in her work.","**The choice** at the end changes the want. She gives the mangoes away, and the reader learns more about her than any label could say.","**No labels:** the scene never says *hardworking* or *kind*.","Your scene may be quieter or funnier. Check it against the rubric, not against this model."]}
     ]},
     {h:"Find the labels", body:[
@@ -159,12 +159,12 @@ ICA.addUnit({
     {id:"w1u13-l1-x8", after:3, type:"mcq", q:"Which sentence shows the most about a character?", options:[
       {t:"Farid was honest, even when honesty was hard for him.", why:"It is a label, with a hint of difficulty. The reader still sees nothing."},
       {t:"Farid found a wallet with $300 and drove forty minutes to return it, though his own rent was late.", ok:true, why:"It is a choice under pressure. The cost (his late rent) makes the honesty real."},
-      {t:"Everyone who met Farid, from his landlord to the boys at the corner shop, agreed that he was a very honest man.", why:"Other people’s opinion is still a label, unless we see them react to something he did."},
+      {t:"Everyone who met Farid, from his landlord to the boys at the corner store, agreed that he was a very honest man.", why:"Other people’s opinion is still a label, unless we see them react to something he did."},
       {t:"Farid believed that honesty was the most important value of all.", why:"It only states a belief. A choice would show whether he lives by it."}]}
    ],
    apply:{intro:"Use this lesson in your own reading and writing this week. You can do it at any time and come back to the lesson later. If you share your writing online, don’t include private details about real people.",
      tasks:[
-      {t:"Collect three characters", how:["For a few days, notice people in public places: a bus, a shop, a park. Don’t stare, and don’t write down anything that could identify them.","For three of them, invent a specific want, as if they were characters: “She wants to finish the crossword before her stop.”","Add one contradiction to one of them."]},
+      {t:"Collect three characters", how:["For a few days, notice people in public places: a bus, a store, a park. Don’t stare, and don’t write down anything that could identify them.","For three of them, invent a specific want, as if they were characters: “She wants to finish the crossword before her stop.”","Add one contradiction to one of them."]},
       {t:"Read one story for its want", how:["Read a short story or a folk tale you like, in any language.","Write one sentence: “[Character] wants [specific thing].”","Note one action or choice that shows who the character is."]},
       {t:"Reflect", how:["Was it easy or hard to write a specific want?","Which of the five ways to show a character do you use most? Which one could you try next?"]}
      ],
@@ -213,7 +213,7 @@ ICA.addUnit({
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**Selin:** Outside: the bride’s mother has already asked a professional singer. Inside: Selin hasn’t sung in public since her voice broke at school. Stakes: if she doesn’t sing, she breaks a promise she made to her cousin when they were children.","**Mr. Lungu:** Outside: the landlord will double the rent in June. Inside: he won’t ask his daughter for help, because she told him to close years ago. Stakes: the shop is the last place where he still feels useful.","**Pita:** Outside: the dog has no tag, and the shelter is closed for the holiday. Inside: Pita already wants to keep the dog. Stakes: if he finds the owner, he loses the first friend he has made in this town."]},
+      {list:["**Selin:** Outside: the bride’s mother has already asked a professional singer. Inside: Selin hasn’t sung in public since her voice broke at school. Stakes: if she doesn’t sing, she breaks a promise she made to her cousin when they were children.","**Mr. Lungu:** Outside: the landlord will double the rent in June. Inside: he won’t ask his daughter for help, because she told him to close years ago. Stakes: the store is the last place where he still feels useful.","**Pita:** Outside: the dog has no tag, and the shelter is closed for the holiday. Inside: Pita already wants to keep the dog. Stakes: if he finds the owner, he loses the first friend he has made in this town."]},
       "Your answers will be different. Check that each inside obstacle belongs to the character’s own mind, and that each set of stakes matters to that character, not only to the world."
     ]},
     {h:"Story shapes from many traditions", body:[
@@ -436,7 +436,7 @@ ICA.addUnit({
       {t:"The building had been built in 1962 by a famous architect.", why:"It is background that Nikolai probably doesn’t know or notice, and it reads like a guidebook."}]},
     {id:"w1u13-l3-x7", after:6, type:"sort", q:"A close-third story follows Thandi, who is late for her sister’s wedding. Sort each setting detail.", buckets:["Does work in the story","Only decoration"], items:[
       {t:"Every traffic light on Main Street turned red as she reached it.", b:0, why:"The setting pushes against her want: to arrive on time."},
-      {t:"The street had many shops, some red and some white.", b:1, why:"It is a list with no link to Thandi or to her lateness."},
+      {t:"The street had many stores, some red and some white.", b:1, why:"It is a list with no link to Thandi or to her lateness."},
       {t:"From the church steps she heard the organ start.", b:0, why:"It is a sound that tells her, and us, that she is too late."},
       {t:"The town was founded in the eighteenth century.", b:1, why:"It is a fact for a guidebook, not something a sister running late would notice."},
       {t:"Her new shoes rubbed a blister with every running step.", b:0, why:"It adds touch, and another obstacle."}]},
@@ -449,7 +449,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your reading and writing this week. You can do it at any time and come back to the lesson later.",
      tasks:[
       {t:"Notice point of view as you read", how:["In the next story, novel or long article you read, find the point of view in the first paragraph.","Look for a moment where the writer shows another character’s feelings from the outside.","If the point of view changes, where does it change: at a break, or mid-scene?"]},
-      {t:"Write a place you know, through a stranger", how:["Choose a place you pass every day: a bus stop, a shop, a corner.","Write 80 to 120 words about it from the point of view of an invented character who sees it for the first time and wants something there.","Use at least two senses, and don’t name the real place if it could identify you."]},
+      {t:"Write a place you know, through a stranger", how:["Choose a place you pass every day: a bus stop, a store, a corner.","Write 80 to 120 words about it from the point of view of an invented character who sees it for the first time and wants something there.","Use at least two senses, and don’t name the real place if it could identify you."]},
       {t:"Reflect", how:["Which point of view feels most natural to you? Which one would you like to try?","Did your setting push on the character’s want, or was it only decoration?"]}
      ],
      proof:"Two paragraphs about one place in the Writing Lab, each from a different character’s point of view."},
@@ -468,8 +468,8 @@ ICA.addUnit({
     {h:"Dialogue is not a recording", body:[
       {lead:"Written dialogue gives the feeling of real speech. It is not a recording of it."},
       "Real conversation is full of greetings, “um,” small talk and repeated words. Copied exactly, it would bore the reader. Good dialogue keeps the rhythm of speech and cuts the rest.",
-      {ex:"“Hi.”\n“Hi, how are you?”\n“Good. So, um, did you, did you hear about the shop?”\n“The shop? What about it?”\n“It’s closing. Yeah. Closing.”", label:"Like a recording"},
-      {ex:"“Did you hear about the shop?”\n“Mr. Park’s? What about it?”\n“Closing. End of the month.”\n“But he was going to give me my job back.”", label:"Dialogue"},
+      {ex:"“Hi.”\n“Hi, how are you?”\n“Good. So, um, did you, did you hear about the store?”\n“The store? What about it?”\n“It’s closing. Yeah. Closing.”", label:"Like a recording"},
+      {ex:"“Did you hear about the store?”\n“Mr. Park’s? What about it?”\n“Closing. End of the month.”\n“But he was going to give me my job back.”", label:"Dialogue"},
       "The second version skips the greetings, keeps the short spoken rhythm, and ends with a line that raises a problem. Every line of dialogue should do at least one job.",
       {list:["**Show character:** how someone speaks shows who they are.","**Raise conflict:** characters want different things, and talk shows it.","**Move the plot:** a line can bring news, a decision or a refusal.","**Give information naturally:** a character says only what they would really tell the other person."]},
       {warn:"Watch out for lines where characters tell each other what they both already know (“As you know, we have been married for ten years”). Writers sometimes call this the “as you know” problem. Find another way to give the reader the fact, or trust them to work it out."}

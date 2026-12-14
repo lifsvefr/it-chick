@@ -44,7 +44,7 @@ ICA.addUnit({
       "Narrowing is the skill most new researchers find hardest. The usual instinct is to keep the topic big so nothing interesting is left out. But a big question needs a big study, and a small project with a big question ends up answering nothing well.",
       "You narrow by adding detail. Ask:",
       {list:[
-        "**Who?** Which people, organizations or things: first-year nursing students, family-owned shops, primary schools, wells.",
+        "**Who?** Which people, organizations or things: first-year nursing students, family-owned stores, primary schools, wells.",
         "**What exactly?** Which aspect: not “mental health” but “sleep”, not “technology” but “mobile money for paying school fees”.",
         "**Where?** A country, a region, a city, one hospital.",
         "**When?** A period, a season, before and after a change.",
@@ -136,10 +136,10 @@ ICA.addUnit({
       {t:"Does part-time work cause lower grades among students worldwide?", why:"A worldwide causal question would need huge data and a strong causal design. Not feasible here, and the causal claim would be hard to support."},
       {t:"What have students thought about work throughout history?", why:"Far too broad: no clear group, place, period or sources."}
     ]},
-    {id:"t4u6-l1-x4", type:"match", q:"A study asks: “In adults with long-term back pain (1), does a weekly online exercise class (2), compared with an exercise leaflet (3), reduce pain scores after three months (4)?” Match each numbered part to its PICO letter.", pairs:[
+    {id:"t4u6-l1-x4", type:"match", q:"A study asks: “In adults with long-term back pain (1), does a weekly online exercise class (2), compared with an exercise handout (3), reduce pain scores after three months (4)?” Match each numbered part to its PICO letter.", pairs:[
       ["(1) Adults with long-term back pain","P: population","These are the people the question is about."],
       ["(2) A weekly online exercise class","I: intervention","This is the action being tested."],
-      ["(3) An exercise leaflet","C: comparison","This is what the intervention is compared with."],
+      ["(3) An exercise handout","C: comparison","This is what the intervention is compared with."],
       ["(4) Pain scores after three months","O: outcome","This is the result that will be measured."]
     ]},
     {id:"t4u6-l1-x5", type:"mcq", q:"Lucía wants to review what is known about how long-distance truck drivers experience fatigue, using interview and focus-group studies. Which framework fits her search best?", options:[
@@ -221,7 +221,7 @@ ICA.addUnit({
       "You can’t sensibly average nominal categories. The “average language” means nothing. Researchers disagree about whether you may average [[ordinal-data|ordinal]] answers, such as agreement scales. Unit 8 returns to this."
     ]},
     {h:"Units of analysis and the ecological fallacy", body:[
-      "The [[unit-of-analysis|unit of analysis]] is the “who” or “what” your study draws conclusions about: individual people, households, classrooms, firms, villages, countries, news articles, social media posts, laws. It isn’t always the same as the thing you collect data from. You might interview head teachers (people) to learn about schools (the unit of analysis).",
+      "The [[unit-of-analysis|unit of analysis]] is the “who” or “what” your study draws conclusions about: individual people, households, classrooms, firms, villages, countries, news articles, social media posts, laws. It isn’t always the same as the thing you collect data from. You might interview principals (people) to learn about schools (the unit of analysis).",
       "Mixing up levels leads to a classic error, the **[[ecological-fallacy|ecological fallacy]]**. This means drawing a conclusion about individuals from data about groups. In 1950 the sociologist W. S. Robinson used US census data to show a problem. A correlation across states can be very different from the correlation among the individuals who live in them. It can even be the opposite.",
       {ex:"Finding: districts with more internet cafés have higher average exam scores.\nTempting conclusion: students who use internet cafés score higher.\nProblem: the data are about districts, not students. Wealthier districts may have both more cafés and better-funded schools, while the students who actually use the cafés may score lower.", label:"Worked example: the ecological fallacy (invented)"},
       "The opposite error, assuming that what is true of individuals is true of groups or whole societies, also happens. The cure for both is the same: keep your conclusions at the level of your data."
@@ -278,7 +278,7 @@ ICA.addUnit({
     {id:"t4u6-l2-x4", type:"sort", q:"Sort each hypothesis: is it testable as written, or does it need work?", buckets:["Testable as written","Needs work"], items:[
       {t:"In two cities, households with a rainwater tank use less piped water per person than households without one.", b:0, why:"Named population, two measurable variables and a direction. Data could show it’s wrong."},
       {t:"Art is good for the soul.", b:1, why:"“Good for the soul” isn’t defined or measurable, and no population is named."},
-      {t:"Among small shops in one region, those that accept mobile payments have higher monthly sales than those that don’t.", b:0, why:"Clear groups, a measurable outcome and a direction."},
+      {t:"Among small stores in one region, those that accept mobile payments have higher monthly sales than those that don’t.", b:0, why:"Clear groups, a measurable outcome and a direction."},
       {t:"Some teachers might sometimes find some training useful.", b:1, why:"So hedged that no result could contradict it."},
       {t:"Nurses on 12-hour shifts report more fatigue at the end of a shift than nurses on 8-hour shifts.", b:0, why:"Measurable variables, a comparison and a direction."},
       {t:"Climate affects everything.", b:1, why:"No specific variables, population or direction, so nothing could count against it."}
@@ -289,9 +289,9 @@ ICA.addUnit({
       {t:"Lung disease is a mediator between lighters and smoking.", why:"A mediator is the route from cause to effect. Here lung disease is the outcome, not a route."},
       {t:"Carrying a lighter is a moderator.", why:"A moderator changes the strength of an effect. It doesn’t explain a misleading link."}
     ]},
-    {id:"t4u6-l2-x6", type:"mcq", q:"Hana is studying whether schools with sports clubs have fewer students leaving early. She interviews each school’s head teacher. What is her unit of analysis?", options:[
-      {t:"The school", ok:true, why:"Yes. Her conclusions are about schools (having clubs, early-leaving rates). Head teachers are her source of information, not what she draws conclusions about."},
-      {t:"The head teacher", why:"Head teachers provide the data, but the question is about schools, not about head teachers themselves."},
+    {id:"t4u6-l2-x6", type:"mcq", q:"Hana is studying whether schools with sports clubs have fewer students leaving early. She interviews each school’s principal. What is her unit of analysis?", options:[
+      {t:"The school", ok:true, why:"Yes. Her conclusions are about schools (having clubs, early-leaving rates). Principals are her source of information, not what she draws conclusions about."},
+      {t:"The principal", why:"Principals provide the data, but the question is about schools, not about principals themselves."},
       {t:"Each student", why:"She isn’t collecting data about individual students; early-leaving is measured as a school rate."},
       {t:"The sports club", why:"Having a club is a variable describing each school, not the unit being studied."}
     ]},
@@ -459,9 +459,9 @@ ICA.addUnit({
       " ",
       {t:"Quality will be judged mainly by whether the 12 carers statistically represent all carers in the country.", flag:true, why:"Statistical representativeness is a post-positivist standard. People judge an interpretive study by credibility and transferability."}
     ]},
-    {id:"t4u6-l6-x6", type:"mcq", q:"Tomás wants to find out whether a free breakfast scheme raised attendance in 40 schools, and also why some head teachers embraced it while others didn’t. Which stance most naturally justifies a design that uses both attendance records and interviews?", options:[
+    {id:"t4u6-l6-x6", type:"mcq", q:"Tomás wants to find out whether a free breakfast scheme raised attendance in 40 schools, and also why some principals embraced it while others didn’t. Which stance most naturally justifies a design that uses both attendance records and interviews?", options:[
       {t:"Pragmatism: choose the mix of methods that best answers each part of the problem.", ok:true, why:"Yes. His two questions need different evidence, and pragmatism is the usual justification for combining them in one mixed methods design."},
-      {t:"Strict positivism: only the attendance figures count as knowledge.", why:"That would rule out the interviews, yet his second question is about head teachers’ reasons, which records can’t show."},
+      {t:"Strict positivism: only the attendance figures count as knowledge.", why:"That would rule out the interviews, yet his second question is about principals’ reasons, which records can’t show."},
       {t:"Constructivism: attendance is a construction, so it can’t be measured.", why:"A constructivist needn’t deny that attendance can be counted. And this answer would rule out his first question."},
       {t:"Critical theory, which every study of schools must use.", why:"Critical approaches fit questions about power and change. No stance is required for a whole field."}
     ]},
@@ -863,7 +863,7 @@ ICA.addUnit({
       ["The researchers ran 60 tests and reported only the 3 that came out significant.","Statistical conclusion validity","Running many tests and reporting only the “hits” makes chance findings look real."]
     ]},
     {id:"t4u6-l5-x2", type:"sort", q:"Each invented study has an internal validity problem. Which threat is it mainly?", buckets:["History","Maturation","Selection","Attrition"], items:[
-      {t:"Sales rose after a shop redesigned its window, but a big festival opened in town the same week.", b:0, why:"An outside event happened at the same time as the change."},
+      {t:"Sales rose after a store redesigned its window, but a big festival opened in town the same week.", b:0, why:"An outside event happened at the same time as the change."},
       {t:"Toddlers’ speech improved over six months of a parenting program, with no comparison group.", b:1, why:"Toddlers’ speech develops fast anyway. Without a comparison you can’t separate the program from natural growth."},
       {t:"Staff who signed up for a wellbeing course reported less stress than staff who didn’t.", b:2, why:"People chose themselves; those who signed up may have differed from the start."},
       {t:"Half the participants in a diet study left before the end, mostly those who weren’t losing weight.", b:3, why:"Uneven drop-out makes the remaining group look more successful than the whole group was."},

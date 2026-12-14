@@ -920,7 +920,7 @@ ICA.addUnit({
      starter:[
       "Albert Hirschman was an economist born in Berlin who fled Nazi Germany, helped refugees escape from France in 1940, and later worked on development in Latin America. His ideas cross economics, politics and history.",
       "His first book, *National Power and the Structure of Foreign Trade* (1945), asked how a big country can use trade as a weapon. His answer: if a small country depends on you for most of its exports, and you depend on it for very little, you hold power over it.",
-      "Picture a corner shop that sells nearly all its bread to one hotel. If the hotel threatens to buy elsewhere, the shop has little choice but to listen.",
+      "Picture a corner store that sells nearly all its bread to one hotel. If the hotel threatens to buy elsewhere, the store has little choice but to listen.",
       {key:"Asymmetric dependence is power: the side that would lose less from cutting a tie can use the tie to influence the other."}
      ],
      builder:[

@@ -521,7 +521,7 @@ ICA.addUnit({
     ]},
     {id:"e4u17-l4-x2", type:"sort", q:"Which dimension of food security does each problem mainly concern?", buckets:["Availability","Access","Utilization","Stability"], items:[
       {t:"A national harvest falls by a third", b:0, why:"Less food is produced: availability."},
-      {t:"Food is in the shops, but a family’s income has collapsed", b:1, why:"Economic access: Sen’s central question."},
+      {t:"Food is in the stores, but a family’s income has collapsed", b:1, why:"Economic access: Sen’s central question."},
       {t:"Children eat enough calories but suffer from diarrhea from unsafe water", b:2, why:"The body cannot use the food well: utilization."},
       {t:"Every few years a price spike pushes households into hunger", b:3, why:"Food security varies over time: stability."},
       {t:"A remote village has no road, so its people cannot reach the nearest market", b:1, why:"Physical access: the food exists, but people cannot get to it."}
@@ -800,7 +800,7 @@ ICA.addUnit({
      {t:"Redistribute", why:"Redistributing care means shifting it from women to men, or from households to the state and employers."},
      {t:"Reduce", ok:true, why:"Yes. Infrastructure such as water, electricity and transport reduces the drudgery of unpaid care."},
      {t:"Regulate", why:"This is not one of the three Rs. They are recognize, reduce and redistribute."}]},
-   {id:"e4u17-cp08", lesson:"e4u17-l3", level:2, q:"A cash transfer pays mothers if their children attend health checks. Evaluations show better child health, and also that mothers spend many extra hours queuing at clinics. Which question would a GAD scholar such as Molyneux raise?", options:[
+   {id:"e4u17-cp08", lesson:"e4u17-l3", level:2, q:"A cash transfer pays mothers if their children attend health checks. Evaluations show better child health, and also that mothers spend many extra hours waiting in line at clinics. Which question would a GAD scholar such as Molyneux raise?", options:[
      {t:"Whether the transfers were large enough to raise GDP", why:"GDP is not the GAD question. GAD asks about gender relations, voice and who carries extra work."},
      {t:"Whether it adds to women’s unpaid work and treats them as tools for their children", ok:true, why:"Right. Molyneux asked exactly this about Progresa and Bolsa Família."},
      {t:"Whether the mothers formed groups with joint liability", why:"Joint liability belongs to group microcredit, not to cash transfers."},

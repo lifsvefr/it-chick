@@ -114,8 +114,8 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Now write something new in the Writing Lab: a short paragraph that explains a routine you know.",
       {lab:"write", tool:"draft", task:"w1u2-l1-s1", words:[80,140], textLabel:"Your brief", t:"Your turn 3: explain a routine",
-       prompt:"Write 80 to 140 words that explain a routine you know well, such as recycling day in a building, opening a small shop in the morning, or how a club books a room. Make people or groups the subjects, and put each main action in a verb.",
-       text:"**Explain a routine.**\n\nChoose a routine you know well. For example:\n- recycling or trash day in a building or street\n- opening a small shop or café in the morning\n- how a club or team books a room\n- how a family gets ready for a trip\n\n**Write 80 to 140 words.** Tell the reader who does what, in order.\n\n**Rules for this task:**\n- Make a person or a group the subject of most sentences.\n- Put each main action in a verb, not a noun.\n- Keep each subject close to its verb.\n\nInvent details if you like. Don’t use real names, addresses or private details.",
+       prompt:"Write 80 to 140 words that explain a routine you know well, such as recycling day in a building, opening a small store in the morning, or how a club books a room. Make people or groups the subjects, and put each main action in a verb.",
+       text:"**Explain a routine.**\n\nChoose a routine you know well. For example:\n- recycling or trash day in a building or street\n- opening a small store or café in the morning\n- how a club or team books a room\n- how a family gets ready for a trip\n\n**Write 80 to 140 words.** Tell the reader who does what, in order.\n\n**Rules for this task:**\n- Make a person or a group the subject of most sentences.\n- Put each main action in a verb, not a noun.\n- Keep each subject close to its verb.\n\nInvent details if you like. Don’t use real names, addresses or private details.",
        rubric:["Most of my sentences have a person or group as the subject","Each main action is a verb, not a noun such as “completion”","No subject is far from its verb","A reader could follow the routine without asking who does what","I used no real names, addresses or private details"]},
       "When you finish, read your paragraph and underline the subjects. A model is at the start of the next part."
     ]},
@@ -179,7 +179,7 @@ ICA.addUnit({
       ["“A failure of the printer occurred.”","“The printer stopped working.”","The character (the printer) becomes the subject, and *fail* becomes a verb."],
       ["“There was a request by Joon for a day off.”","“Joon asked for a day off.”","*Request* hides the action *ask*; Joon becomes the subject."],
       ["“The arrival of the guests is expected at noon.”","“We expect the guests at noon.”","The writer is the hidden character who expects."],
-      ["“An improvement in sales was seen by the shop.”","“The shop sold more.”","*Improvement in sales* hides the action *sell more*."]
+      ["“An improvement in sales was seen by the store.”","“The store sold more.”","*Improvement in sales* hides the action *sell more*."]
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -215,11 +215,11 @@ ICA.addUnit({
     {h:"Passive or not?", body:[
       "Two traps catch many writers:",
       {list:[
-        "**Not every *was* is passive.** In *Amaru was hungry* or *The shop was busy*, the word after *was* describes the subject. Nobody did anything to Amaru or the shop. That is not a passive.",
+        "**Not every *was* is passive.** In *Amaru was hungry* or *The store was busy*, the word after *was* describes the subject. Nobody did anything to Amaru or the store. That is not a passive.",
         "**Past tense is not passive.** *We delivered your package* is past and active. *Your package is delivered on Fridays* is present and passive."
       ]},
       {tip:"A quick test: can you add “by someone” after the verb, and does the sentence still make sense? “The bins are emptied *by someone* every Monday” works, so it is passive. “Amaru was hungry *by someone*” doesn’t, so it isn’t."},
-      "Because the Check tool only looks for these patterns, it sometimes marks a sentence like *The shop was closed* that you meant as a description. Use the test above."
+      "Because the Check tool only looks for these patterns, it sometimes marks a sentence like *The store was closed* that you meant as a description. Use the test above."
     ]},
     {h:"Why guides prefer the active", body:[
       "Almost every plain-language guide gives the same advice. The Federal Plain Language Guidelines start their advice on verbs with “Use active voice” (Section III.a.1.i). The UK government’s guide, *Writing to GOV.UK standards*, also says to use the active voice.",
@@ -261,7 +261,7 @@ ICA.addUnit({
       "The first version is correct English, but the customer can’t tell who made the mistake or what anyone did about it. The second version names the doer, *we*, and the reader trusts it more. The How English Works lesson {{agentless-passive-responsibility}} looks at the grammar of this.",
       "When you read official letters and news, ask: **who did this?** If the passive hides an answer the reader needs, name the doer.",
       {h:"Your turn 2"},
-      "Rewrite this reply from a small shop so that it takes responsibility clearly. Keep one passive if you think it fits, and say why.",
+      "Rewrite this reply from a small store so that it takes responsibility clearly. Keep one passive if you think it fits, and say why.",
       {ex:"Dear Ms. Santos,\nWe regret that the wrong size was sent to you. Your first email was not answered for a week. A replacement has now been mailed, and a refund of the delivery cost has been made. It is hoped that this is acceptable.", label:"The reply to rewrite"},
       "A model answer is at the start of the next part."
     ]},
@@ -566,7 +566,7 @@ ICA.addUnit({
     {h:"Variety: a mix of lengths", body:[
       "Clear writing is not all short sentences. It is mostly short and medium sentences, with a few longer ones and a few very short ones. The mix is called **[[sentence-variety|sentence variety]]**.",
       "Here are two versions of the same paragraph. The chart shows how long each sentence is.",
-      {ex:"Passage A: “The community kitchen opens every Saturday morning and serves a hot meal to anyone who comes. Volunteers start cooking at eight o’clock and they usually prepare enough food for about sixty people. The meal is free for everyone but visitors can leave a small donation in a box. Most of the food comes from local farms and shops that give away what they cannot sell. New volunteers are always welcome and they do not need any experience in a kitchen before they start.”\n\nPassage B: “Every Saturday morning, the community kitchen serves a hot meal to anyone who comes. Volunteers start cooking at eight and usually make enough for about sixty people, using food that local farms and shops can’t sell. The meal is free. Visitors can leave a donation in the box by the door, but nobody has to. New volunteers are always welcome. You don’t need any kitchen experience: just bring an apron.”", label:"Two versions"},
+      {ex:"Passage A: “The community kitchen opens every Saturday morning and serves a hot meal to anyone who comes. Volunteers start cooking at eight o’clock and they usually prepare enough food for about sixty people. The meal is free for everyone but visitors can leave a small donation in a box. Most of the food comes from local farms and stores that give away what they cannot sell. New volunteers are always welcome and they do not need any experience in a kitchen before they start.”\n\nPassage B: “Every Saturday morning, the community kitchen serves a hot meal to anyone who comes. Volunteers start cooking at eight and usually make enough for about sixty people, using food that local farms and stores can’t sell. The meal is free. Visitors can leave a donation in the box by the door, but nobody has to. New volunteers are always welcome. You don’t need any kitchen experience: just bring an apron.”", label:"Two versions"},
       {fig:'<svg viewBox="0 0 340 324"><text x="8" y="16" font-weight="bold">Passage A: all about the same</text><text class="s" x="22" y="39" text-anchor="middle">1</text><rect class="d-lup" x="36" y="28" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="39">16</text><text class="s" x="22" y="59" text-anchor="middle">2</text><rect class="d-lup" x="36" y="48" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="59">16</text><text class="s" x="22" y="79" text-anchor="middle">3</text><rect class="d-lup" x="36" y="68" width="128" height="14" rx="2" stroke-width="1.5"/><text class="s" x="170" y="79">16</text><text class="s" x="22" y="99" text-anchor="middle">4</text><rect class="d-lup" x="36" y="88" width="136" height="14" rx="2" stroke-width="1.5"/><text class="s" x="178" y="99">17</text><text class="s" x="22" y="119" text-anchor="middle">5</text><rect class="d-lup" x="36" y="108" width="144" height="14" rx="2" stroke-width="1.5"/><text class="s" x="186" y="119">18</text><text x="8" y="150" font-weight="bold">Passage B: a mix</text><text class="s" x="22" y="173" text-anchor="middle">1</text><rect class="d-lup" x="36" y="162" width="112" height="14" rx="2" stroke-width="1.5"/><text class="s" x="154" y="173">14</text><text class="s" x="22" y="193" text-anchor="middle">2</text><rect class="d-lup" x="36" y="182" width="176" height="14" rx="2" stroke-width="1.5"/><text class="s" x="218" y="193">22</text><text class="s" x="22" y="213" text-anchor="middle">3</text><rect class="d-lup" x="36" y="202" width="32" height="14" rx="2" stroke-width="1.5"/><text class="s" x="74" y="213">4</text><text class="s" x="22" y="233" text-anchor="middle">4</text><rect class="d-lup" x="36" y="222" width="120" height="14" rx="2" stroke-width="1.5"/><text class="s" x="162" y="233">15</text><text class="s" x="22" y="253" text-anchor="middle">5</text><rect class="d-lup" x="36" y="242" width="40" height="14" rx="2" stroke-width="1.5"/><text class="s" x="82" y="253">5</text><text class="s" x="22" y="273" text-anchor="middle">6</text><rect class="d-lup" x="36" y="262" width="80" height="14" rx="2" stroke-width="1.5"/><text class="s" x="122" y="273">10</text><path class="d-rose" d="M236 24 V128 M236 158 V282" stroke-width="2" stroke-dasharray="4 3"/><text class="s" x="236" y="298" text-anchor="middle">25 words</text><text class="s" x="170" y="316" text-anchor="middle">One bar per sentence; numbers are word counts.</text></svg>', alt:"Bar chart. Passage A has five sentences of 16, 16, 16, 17 and 18 words, all about the same length. Passage B has six sentences of 14, 22, 4, 15, 5 and 10 words. A dashed line marks 25 words; no bar reaches it.", cap:"Passage A is all the same length. Passage B mixes lengths, and its short sentences stand out."},
       "Passage A isn’t wrong, but every sentence has the same shape, so nothing stands out. In Passage B, the short sentences, *The meal is free* and *New volunteers are always welcome*, carry the most important news. A short sentence after longer ones gets attention.",
       {h:"Vary the openings too"},
@@ -654,11 +654,11 @@ ICA.addUnit({
       {t:"“Unless it rains, which it may, the picnic is in Elm Park on Sunday at noon.”", why:"The exception comes first, with an extra comment."},
       {t:"“In case of rain, which is possible, the hall will be used for the picnic instead.”", why:"This gives only the exception, and the main news is missing."}
     ]},
-    {id:"w1u2-l4-x3", after:2, type:"mcq", q:"What does “It is not unusual for the shop to not have bread after 4 p.m.” mean?", options:[
-      {t:"The shop often has no bread after 4 p.m.", ok:true, why:"*Not unusual* means *often*, and *not have bread* means it has none. Two negatives make the reader work this out."},
-      {t:"The shop always has bread after 4 p.m.", why:"The two negatives don’t cancel out into *always*."},
-      {t:"The shop rarely runs out of bread", why:"It says the opposite: running out is common."},
-      {t:"The shop closes at 4 p.m.", why:"The sentence doesn’t say when the shop closes."}
+    {id:"w1u2-l4-x3", after:2, type:"mcq", q:"What does “It is not unusual for the store to not have bread after 4 p.m.” mean?", options:[
+      {t:"The store often has no bread after 4 p.m.", ok:true, why:"*Not unusual* means *often*, and *not have bread* means it has none. Two negatives make the reader work this out."},
+      {t:"The store always has bread after 4 p.m.", why:"The two negatives don’t cancel out into *always*."},
+      {t:"The store rarely runs out of bread", why:"It says the opposite: running out is common."},
+      {t:"The store closes at 4 p.m.", why:"The sentence doesn’t say when the store closes."}
     ]},
     {id:"w1u2-l4-x4", after:3, type:"mcq", q:"Join: “The library is closed on Monday. The book drop is open.” Which link word shows the right connection?", options:[
       {t:"because", why:"The book drop isn’t open *because* the library is closed."},
@@ -843,9 +843,9 @@ ICA.addUnit({
    try:[
     {id:"w1u2-l5-x1", after:0, type:"mcq", q:"Which sentence ends on the important news?", options:[
       {t:"“The new opening time is 8 a.m., starting next week, just so you know.”", why:"It ends on *just so you know*, a weak phrase."},
-      {t:"“8 a.m. is when the shop will open next week, which is new.”", why:"It ends on *which is new*, and the time comes first with no link."},
-      {t:"“Starting next week, the shop will open at 8 a.m.”", ok:true, why:"It ends on the news: the new time."},
-      {t:"“The shop will open at 8 a.m. next week, more or less.”", why:"*More or less* weakens the end and makes the time sound unsure."}
+      {t:"“8 a.m. is when the store will open next week, which is new.”", why:"It ends on *which is new*, and the time comes first with no link."},
+      {t:"“Starting next week, the store will open at 8 a.m.”", ok:true, why:"It ends on the news: the new time."},
+      {t:"“The store will open at 8 a.m. next week, more or less.”", why:"*More or less* weakens the end and makes the time sound unsure."}
     ]},
     {id:"w1u2-l5-x2", after:0, type:"mcq", q:"Improve the ending of “Please send your forms to Lin by Tuesday, if possible.” What is the best rewrite?", options:[
       {t:"“If possible, please send your forms to Lin by Tuesday.”", ok:true, why:"The sentence now ends on the deadline."},
@@ -893,7 +893,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Read one real message aloud before you send it", how:["Before you send an important email or message, read it aloud once.","Mark each place where you stumble, and fix it.","Check the last words of your key sentences: do they carry the news?"]},
-     {t:"Rewrite one notice for the ear", how:["Find a notice or sign near you: at home, at work, in a shop or a station.","Rewrite it as a short announcement that someone could read aloud.","Don’t copy names, phone numbers or private details."]},
+     {t:"Rewrite one notice for the ear", how:["Find a notice or sign near you: at home, at work, in a store or a station.","Rewrite it as a short announcement that someone could read aloud.","Don’t copy names, phone numbers or private details."]},
      {t:"Reflect", how:["Compare your two rewrites of the renewal letter. What changed most in how I write sentences?","Which of the six questions will I use most?"]}
    ], proof:"An announcement for the ear, four fixed sentences, and a second rewrite of the renewal letter compared with your first."},
    read:[{book:"wfs", where:"Chapter 7, section 7.3 “Parallelism”", note:"How to make lists and pairs parallel, with practice."},{book:"fplg", where:"Section III.b.5 “Place words carefully”", note:"Where words go in a sentence, and how their place changes the meaning."}]

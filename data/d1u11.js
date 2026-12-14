@@ -4,7 +4,7 @@ ICA.addUnit({
   blurb:"A design on a screen is made of light. A design on paper is made of ink, and it can’t be changed once it is printed. This unit follows a poster and a flyer from your screen to a print shop and back. You learn how print jobs are made, how folds and booklets work, how to choose paper sizes and weights, why print colors and blacks behave differently from screen colors, and how to set up bleed, trim and a safe area. Then you check a file before it goes out, make a PDF a printer can use, read a proof, and make greener choices without falling for empty claims. You start and finish the unit with the same poster, and you end with a print-ready plan.",
   goals:[
     "Choose a printing method, a size and a quantity that suit a poster or flyer",
-    "Plan folded leaflets and small booklets, and explain why their pages print out of order",
+    "Plan folded brochures and small booklets, and explain why their pages print out of order",
     "Choose paper by size (A sizes and US sizes), weight (gsm or pounds) and finish",
     "Prepare colors for print: CMYK, spot colors, rich black and the total ink limit",
     "Set up bleed, trim and a safe area, and check a design against them",
@@ -46,7 +46,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u11-l1-s0", start:"poster-messy", textLabel:"Your brief", t:"Starting task: a poster for print",
        prompt:"Get this night market poster ready to be printed at a copy shop. Change anything you think it needs. Add a short note to the printer as a text block at the bottom of the page. Then save.",
-       text:"**Starting task: a poster for print.**\n\nThe committee of a riverside night market wants **150 posters** for shop windows, notice boards and lampposts. A local copy shop will print them. The page opens as an A4 poster where every line is the same size and centered.\n\n**Your job:**\n1. Make the poster ready to print, as well as you can today. Change sizes, colors, positions and the background if you want.\n2. Add a small text block at the bottom of the page: your **note to the printer**. What would you tell them about the job? (A new text block may start in a different typeface from the poster’s; change it if you like.)\n\nWork quickly. You will improve this poster in lesson 11, and the lab will show both versions.",
+       text:"**Starting task: a poster for print.**\n\nThe committee of a riverside night market wants **150 posters** for store windows, notice boards and lampposts. A local copy shop will print them. The page opens as an A4 poster where every line is the same size and centered.\n\n**Your job:**\n1. Make the poster ready to print, as well as you can today. Change sizes, colors, positions and the background if you want.\n2. Add a small text block at the bottom of the page: your **note to the printer**. What would you tell them about the job? (A new text block may start in a different typeface from the poster’s; change it if you like.)\n\nWork quickly. You will improve this poster in lesson 11, and the lab will show both versions.",
        rubric:["Someone could read the name of the event from a few steps away","The date, time and place are easy to find","I thought about what happens near the edges of the paper","My note tells the printer at least two facts about the job","I saved my poster in the lab"]},
       "There is no model answer for a starting task. Keep it as it is. You will compare it with your final version in lesson 11. By then you will also know where a note to the printer really belongs."
     ]},
@@ -57,7 +57,7 @@ ICA.addUnit({
       "**[[offset-printing|Offset printing]]** is the modern form of [[lithography|lithography]] from Unit 2. The press needs printing plates and a setup run before it can print. That makes a short run expensive. After setup, each extra copy is cheap.",
       {fig:'<svg viewBox="0 0 340 210"><path class="d-ink" d="M40 18 V172 H326" stroke-width="2"/><text class="s" x="46" y="16">Cost per copy</text><text class="s" x="326" y="194" text-anchor="end">More copies →</text><path class="d-ink" d="M44 96 H322" stroke-width="3"/><text x="230" y="88">Digital</text><path class="d-soft" d="M46 26 L80 70 L110 96 L150 120 L200 138 L260 150 L322 156" stroke-width="3" stroke-dasharray="7 4"/><text x="214" y="132">Offset</text><path class="d-soft" d="M110 104 V172" stroke-width="1.5" stroke-dasharray="3 3"/><text class="s" x="116" y="168">where the costs cross</text></svg>', alt:"A graph of cost per copy against the number of copies. The digital line is flat. The offset line starts high and falls as the number of copies grows, crossing the digital line. A dashed mark shows where the costs cross.", cap:"A sketch of the usual pattern, not real prices. Where the lines cross depends on the job, the size and the shop."},
       "Where the two costs cross depends on the size, the paper, the colors and the shop. For many small jobs it is somewhere between a few hundred and a few thousand copies. When you are not sure, ask for a price for both.",
-      {tip:"Most copy shops print digitally. Most posters for a local event, a club or a small shop are digital jobs."}
+      {tip:"Most copy shops print digitally. Most posters for a local event, a club or a small store are digital jobs."}
     ]},
     {h:"Read from a distance", body:[
       "A flyer is read in the hand, about 30 to 40 cm (12 to 16 inches) from the eyes. A poster on a wall is read from a few steps away, often by someone walking past. This **[[viewing-distance|viewing distance]]** decides how big the words must be.",
@@ -68,7 +68,7 @@ ICA.addUnit({
     ]},
     {h:"A poster walk", body:[
       {h:"Your turn 2"},
-      "Find three posters or notices in a public place: a shop window, a notice board, a bus stop or a hallway at work.",
+      "Find three posters or notices in a public place: a store window, a notice board, a bus stop or a hallway at work.",
       {ol:["Stand where most people pass. Take a photo of each poster from there.","For each one, write what you could read from that spot: the event? the date? the place?","Walk closer. What could you only read up close?","Choose the poster that worked best from a distance. Write one reason why."]},
       "What learners often find is at the start of the next part."
     ]},
@@ -79,7 +79,7 @@ ICA.addUnit({
     ]},
     {h:"What a poster and a flyer must say", body:[
       "Posters and flyers usually answer the same questions: **what** it is, **when**, **where**, **who** it is for or from, and **what to do next** (buy, call, come, scan). On a poster, the first one or two answers must be readable from a distance. The rest can be smaller, for people who come closer.",
-      "A flyer is held in the hand, so it can carry more detail. It can have a back side too. A common plan is the same headline and picture as the poster on the front, and the details, a map or a timetable on the back.",
+      "A flyer is held in the hand, so it can carry more detail. It can have a back side too. A common plan is the same headline and picture as the poster on the front, and the details, a map or a schedule on the back.",
       {list:[
         "**A web address or QR code** helps people act later. Print the web address as text too, because not everyone can or will scan a code.",
         "**Test the QR code** from the real distance with two different phones before you print. A code that is too small or too low in contrast won’t scan.",
@@ -173,12 +173,12 @@ ICA.addUnit({
    learn:[
     {h:"Paper that folds", body:[
       {lead:"Fold a sheet once and it has four faces. Fold it twice and it has six. Each face is called a panel."},
-      "Leaflets, menus, programs and small booklets are made by folding. The reader opens them in a certain order. So the designer must know which panel the reader sees first, which they see next, and which panels are on the same side of the paper.",
+      "Brochures, menus, programs and small booklets are made by folding. The reader opens them in a certain order. So the designer must know which panel the reader sees first, which they see next, and which panels are on the same side of the paper.",
       "This matters because you design flat, on a screen, but people read the folded result. A panel that is upside down or in the wrong place is a common and costly mistake. The fix is simple: fold a piece of paper before you design anything."
     ]},
     {h:"Four common folds", body:[
       {fig:'<svg viewBox="0 0 340 240"><rect class="d-panel" x="14" y="14" width="140" height="80" stroke-width="2"/><path class="d-ink" d="M84 14 V94" stroke-width="1.5" stroke-dasharray="5 3"/><text x="84" y="112" text-anchor="middle">Half fold</text><text class="s" x="84" y="126" text-anchor="middle">4 panels</text><rect class="d-panel" x="186" y="14" width="140" height="80" stroke-width="2"/><path class="d-ink" d="M231 14 V94 M279 14 V94" stroke-width="1.5" stroke-dasharray="5 3"/><path class="d-soft" d="M300 40 Q312 30 318 44" stroke-width="2"/><text x="256" y="112" text-anchor="middle">Letter fold</text><text class="s" x="256" y="126" text-anchor="middle">rolls inward</text><rect class="d-panel" x="14" y="140" width="140" height="80" stroke-width="2"/><path class="d-ink" d="M61 140 V220 M107 140 V220" stroke-width="1.5" stroke-dasharray="5 3"/><path class="d-soft" d="M24 170 L40 160 L56 170" stroke-width="2"/><text x="84" y="236" text-anchor="middle">Z-fold</text><rect class="d-panel" x="186" y="140" width="140" height="80" stroke-width="2"/><path class="d-ink" d="M221 140 V220 M291 140 V220" stroke-width="1.5" stroke-dasharray="5 3"/><text x="256" y="236" text-anchor="middle">Gatefold</text></svg>', alt:"Four flat sheets with dashed fold lines. Half fold: one fold in the middle. Letter fold: two folds making three panels that roll inward. Z-fold: two folds making three panels that zigzag. Gatefold: two folds near the edges, so two narrow panels close over a wide middle like gates.", cap:"Dashed lines are folds. The same sheet can be folded in different ways."},
-      {table:[["Fold","How it works","Typical use"],["Half fold (bifold)","One fold in the middle: 4 panels","Cards, programs, simple menus"],["Letter fold (tri-fold)","Two folds; the panels roll inward","Brochures, leaflets"],["Z-fold","Two folds that zigzag like the letter Z","Maps, leaflets that open in one move"],["Gatefold","Two side panels close over a wide middle","Special invitations, menus"]]}
+      {table:[["Fold","How it works","Typical use"],["Half fold (bifold)","One fold in the middle: 4 panels","Cards, programs, simple menus"],["Letter fold (tri-fold)","Two folds; the panels roll inward","Brochures, flyers"],["Z-fold","Two folds that zigzag like the letter Z","Maps, brochures that open in one move"],["Gatefold","Two side panels close over a wide middle","Special invitations, menus"]]}
     ]},
     {h:"Panel widths", body:[
       "A **[[half-fold|half fold]]** is the simplest. In a **[[letter-fold|letter fold]]**, one end panel folds inside the others. That inside panel is made a little narrower, often about 2 to 3 mm (about 1/16 to 1/8 inch), so it doesn’t buckle against the fold. In a **[[z-fold|Z-fold]]**, all panels are the same width.",
@@ -230,7 +230,7 @@ ICA.addUnit({
       "The pages read “backwards” only on the flat sheet. Fold it in your mind, or print it and fold it: the front cover is on top and the thank-you is on the back."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Designing a folded leaflet without a paper dummy","Fold paper first, number the panels"],["Making every panel of a letter fold the same width","Use the printer’s template; the inside flap is narrower"],["A 10-page stapled booklet","Plan 12 pages: stapled booklets come in fours"],["Sending pages already imposed in printer spreads","Send single pages in reading order unless the printer asks otherwise"],["Text close to the fold or the outer edge","Leave room for the fold and for creep"]]}
+      {table:[["Mistake","Better"],["Designing a folded brochure without a paper dummy","Fold paper first, number the panels"],["Making every panel of a letter fold the same width","Use the printer’s template; the inside flap is narrower"],["A 10-page stapled booklet","Plan 12 pages: stapled booklets come in fours"],["Sending pages already imposed in printer spreads","Send single pages in reading order unless the printer asks otherwise"],["Text close to the fold or the outer edge","Leave room for the fold and for creep"]]}
     ]},
     {h:"Key words", body:[
       {terms:["half-fold","letter-fold","z-fold","saddle-stitch","perfect-binding"]}
@@ -247,9 +247,9 @@ ICA.addUnit({
       ["Z-fold","Two folds that zigzag","It opens in one move, like a map."],
       ["Gatefold","Two side panels close over a wide middle","The two sides open like gates."]
     ]},
-    {id:"d1u11-l2-x2", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="36" y="14" width="80" height="66" stroke-width="2"/><rect class="d-panel" x="120" y="14" width="100" height="66" stroke-width="2"/><rect class="d-panel" x="224" y="14" width="100" height="66" stroke-width="2"/><text x="76" y="48" text-anchor="middle">A</text><text class="s" x="76" y="68" text-anchor="middle">narrower</text><text x="170" y="54" text-anchor="middle">B</text><text x="274" y="54" text-anchor="middle">C</text><text class="s" x="170" y="102" text-anchor="middle">The outside of a letter-fold sheet, laid flat</text></svg>', alt:"The outside of a letter-fold sheet laid flat, with three panels labeled A (narrower than the others and marked “narrower”, on the left), B (middle) and C (right).", q:"This is the outside of a letter-fold leaflet. The narrow panel A folds inside. Which panel is the **back** cover?", options:[
+    {id:"d1u11-l2-x2", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="36" y="14" width="80" height="66" stroke-width="2"/><rect class="d-panel" x="120" y="14" width="100" height="66" stroke-width="2"/><rect class="d-panel" x="224" y="14" width="100" height="66" stroke-width="2"/><text x="76" y="48" text-anchor="middle">A</text><text class="s" x="76" y="68" text-anchor="middle">narrower</text><text x="170" y="54" text-anchor="middle">B</text><text x="274" y="54" text-anchor="middle">C</text><text class="s" x="170" y="102" text-anchor="middle">The outside of a letter-fold sheet, laid flat</text></svg>', alt:"The outside of a letter-fold sheet laid flat, with three panels labeled A (narrower than the others and marked “narrower”, on the left), B (middle) and C (right).", q:"This is the outside of a letter-fold brochure. The narrow panel A folds inside. Which panel is the **back** cover?", options:[
       {t:"A", why:"A is the flap that folds inside; readers see it when they lift the front cover."},
-      {t:"B", ok:true, why:"The middle outside panel ends up on the back when the leaflet is closed."},
+      {t:"B", ok:true, why:"The middle outside panel ends up on the back when the brochure is closed."},
       {t:"C", why:"C is the front cover."}
     ]},
     {id:"d1u11-l2-x3", after:5, type:"number", q:"Your content fills 13 pages. How many pages will the saddle-stitched (stapled) booklet have?", answer:16, tol:0, unit:"pages", why:"Stapled booklets come in multiples of four. The next multiple of four after 13 is 16, so plan three extra pages.", wrongs:[{v:14, tol:0, why:"Pages come in fours, not twos: each folded sheet adds four pages."}, {v:13, tol:0, why:"A folded sheet always gives four pages, so 13 can’t be made."}]},
@@ -266,7 +266,7 @@ ICA.addUnit({
       {t:"Imposition; send the pages in printer spreads yourself", why:"Imposition is the page order. Creep is a size effect that printers adjust for."},
       {t:"Misregistration; ask for a slower press run", why:"Misregistration is about inks not lining up (lesson 4)."}
     ]},
-    {id:"d1u11-l2-x7", after:10, type:"order", q:"Put the steps for a folded leaflet in a sensible order.", items:[
+    {id:"d1u11-l2-x7", after:10, type:"order", q:"Put the steps for a folded brochure in a sensible order.", items:[
       {t:"Choose the fold and the finished size with the printer", why:"Everything else depends on the fold and size."},
       {t:"Get the printer’s template for that fold", why:"It has the exact panel widths."},
       {t:"Make a paper dummy and number the panels", why:"The dummy shows the reading order."},
@@ -281,7 +281,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Unfold a leaflet", how:["Find a folded leaflet or menu at home, at a shop or at a clinic.","Unfold it flat and work out its fold and its panel order. Where is the back cover?"]},
+     {t:"Unfold a brochure", how:["Find a folded brochure or menu at home, at a store or at a clinic.","Unfold it flat and work out its fold and its panel order. Where is the back cover?"]},
      {t:"Count the pages", how:["Find a stapled booklet or magazine.","Count its pages, including the covers. Is it a multiple of four? Find the center spread."]},
      {t:"Reflect", how:["Which fold would suit a menu for a small café?","What surprised you most about printer spreads?"]}
    ], proof:"A numbered letter-fold dummy, an 8-page dummy with its four printer spreads, and a saved program cover in the lab."},
@@ -318,7 +318,7 @@ ICA.addUnit({
     {h:"Paper detective", body:[
       {h:"Your turn 1"},
       "Look at paper you already have: printer paper, a flyer, a postcard, a magazine, an envelope.",
-      {ol:["Find the size and weight on a pack of printer paper. Look for “g/m²” or “gsm”, or for “lb”.","Measure one flyer or leaflet with a ruler. Which A or US size is it, or is it something else?","Feel a magazine page and a page of printer paper. Which is smooth and shiny, and which absorbs a pen mark faster?","Hold each paper up to a window or a lamp. Through which can you see printing on the back?"]},
+      {ol:["Find the size and weight on a pack of printer paper. Look for “g/m²” or “gsm”, or for “lb”.","Measure one flyer or brochure with a ruler. Which A or US size is it, or is it something else?","Feel a magazine page and a page of printer paper. Which is smooth and shiny, and which absorbs a pen mark faster?","Hold each paper up to a window or a lamp. Through which can you see printing on the back?"]},
       "What learners often find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -347,7 +347,7 @@ ICA.addUnit({
       "**Finish.** **[[coated-paper|Coated paper]]** has a smooth surface layer, so ink stays on top. Photos look sharp and colors look brighter. Coatings come as gloss (shiny), silk or satin (soft sheen) and matte (no shine). **[[uncoated-paper|Uncoated paper]]** absorbs ink, so colors look softer and darker, but it feels natural and people can write on it. Forms, coupons and notepads should be uncoated.",
       "**Show-through.** A paper’s **[[paper-opacity|opacity]]** is how well it hides what is printed on the back. For a flyer printed on both sides, choose a heavier or more opaque paper, or the back will show as a gray ghost.",
       {fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="20" y="20" width="130" height="100" stroke-width="2"/><path class="d-soft" d="M30 36 H140 M30 50 H140 M30 64 H140 M30 78 H140 M30 92 H140 M30 106 H140" stroke-width="1.5"/><path class="d-ink" d="M85 14 V126" stroke-width="2.5" stroke-dasharray="6 3"/><text x="85" y="146" text-anchor="middle">Across the grain</text><text class="s" x="85" y="162" text-anchor="middle">may crack: score first</text><rect class="d-panel" x="190" y="20" width="130" height="100" stroke-width="2"/><path class="d-soft" d="M200 36 H310 M200 50 H310 M200 64 H310 M200 78 H310 M200 92 H310 M200 106 H310" stroke-width="1.5"/><path class="d-ink" d="M184 70 H326" stroke-width="2.5" stroke-dasharray="6 3"/><text x="255" y="146" text-anchor="middle">With the grain</text><text class="s" x="255" y="162" text-anchor="middle">folds cleanly</text></svg>', alt:"Two sheets with thin lines showing the direction of the paper fibers, running left to right. On the left, a dashed fold line crosses the fibers: labeled across the grain, may crack, score first. On the right, the fold line runs along the fibers: labeled with the grain, folds cleanly.", cap:"Fibers in paper mostly run one way. Folds along them are cleaner."},
-      "**Grain.** During papermaking, most fibers line up in one direction: the **[[paper-grain|grain]]**. A fold along the grain is smooth. A fold across it can crack, especially on thick or coated paper, so printers press a crease line first. This is **[[paper-scoring|scoring]]**. For a folded leaflet on paper over about 170 gsm, ask whether the printer will score it."
+      "**Grain.** During papermaking, most fibers line up in one direction: the **[[paper-grain|grain]]**. A fold along the grain is smooth. A fold across it can crack, especially on thick or coated paper, so printers press a crease line first. This is **[[paper-scoring|scoring]]**. For a folded brochure on paper over about 170 gsm, ask whether the printer will score it."
     ]},
     {h:"One poster, two paper sizes", body:[
       {h:"Your turn 3"},
@@ -442,7 +442,7 @@ ICA.addUnit({
     ]},
     {h:"Look closer", body:[
       {h:"Your turn 1"},
-      "You need a printed color magazine, a cereal box or a leaflet, and your phone’s camera (or a magnifying glass).",
+      "You need a printed color magazine, a cereal box or a flyer, and your phone’s camera (or a magnifying glass).",
       {ol:["Zoom the camera as far as it goes on a color photo in the print. Take a photo. Can you see colored dots?","Find a small black text. Zoom in again. Is it made of dots, or solid?","On a package, look for a large area of one bright color, such as a logo. Zoom in. Dots, or solid?","Write one sentence for each."]},
       "What learners often find is at the start of the next part."
     ]},
@@ -451,7 +451,7 @@ ICA.addUnit({
       "If your phone can’t zoom far enough, try a cheap magnifying glass, or look at a newspaper, where the dots are larger."
     ]},
     {h:"Spot colors and Pantone", body:[
-      "A [[spot-color|spot color]] is an ink mixed to one exact color before printing, like paint mixed in a shop. It prints as a solid layer, not as CMYK dots. It is used when:",
+      "A [[spot-color|spot color]] is an ink mixed to one exact color before printing, like paint mixed in a store. It prints as a solid layer, not as CMYK dots. It is used when:",
       {list:[
         "**a color must match exactly every time**, such as a brand color on signs, packages and cards;",
         "**the color is outside CMYK’s gamut**, such as a very bright orange, a fluorescent or a metallic ink;",
@@ -1046,7 +1046,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Hello,\nCould you please quote for this job?\nProduct: posters for a night market, 150 copies\nSize: A3 (297 × 420 mm), one sided\nColors: 4/0 (full color, front only)\nPaper: 170 gsm silk\nBleed: yes, 3 mm, included in the PDF\nFinishing: trimmed only\nFile: PDF/X-4 (or your preferred format)\nProof: PDF proof, please\nNeeded by: Thursday 6 August, collection from the shop\nThank you,\nA. Organizer, Riverside Night Market committee", label:"Model spec and request"},
-      "Your choices can differ. Thinner paper is fine for posters in shop windows; heavier paper lasts longer on notice boards. What matters is that every item is there, so the printer has nothing to guess."
+      "Your choices can differ. Thinner paper is fine for posters in store windows; heavier paper lasts longer on notice boards. What matters is that every item is there, so the printer has nothing to guess."
     ]},
     {h:"A round of corrections", body:[
       {h:"Your turn 3"},
@@ -1151,7 +1151,7 @@ ICA.addUnit({
       {lead:"Print uses wood fiber, water, energy, ink and transport. Some of that is the cost of being useful."},
       "A poster that brings people to a market does its job. A box of 300 leftover flyers in a cupboard does nothing, and it has the same impact as 300 useful ones. So the first sustainable choice is not a kind of paper. It is the number of copies, and whether paper is the right medium at all.",
       "Ask three questions before any print job:",
-      {ol:["**Does this need to be on paper?** A notice for people who walk past, yes. A timetable that changes every week may be better online, with one printed sign that points to it.","**How many will really be used?** Count the places and people, then add a few spares.","**Will it still be useful later?** Dates and prices make leftovers useless. A flyer that says “every Saturday” can be used for months."]}
+      {ol:["**Does this need to be on paper?** A notice for people who walk past, yes. A schedule that changes every week may be better online, with one printed sign that points to it.","**How many will really be used?** Count the places and people, then add a few spares.","**Will it still be useful later?** Dates and prices make leftovers useless. A flyer that says “every Saturday” can be used for months."]}
     ]},
     {h:"Print less, waste less", body:[
       "**Quantity.** Offset printing makes extra copies cheap (lesson 1), which tempts people to order “a few hundred more, just in case”. Digital printing makes short runs affordable, so you can print 100 now and 100 more next month if you need them. Printing in small batches when they are needed is called **[[print-on-demand|print on demand]]**.",
@@ -1162,11 +1162,11 @@ ICA.addUnit({
     {h:"Count before you print", body:[
       {h:"Your turn 1"},
       "Plan the quantity for the night market posters from lesson 1. The committee first said “1,000, to be safe”.",
-      {ol:["List where the posters will go: shops, notice boards, lampposts (if allowed), the market itself. Estimate a number for each place.","Add spares: about 10%.","Decide the print method for that number (lesson 1).","Write one sentence to the committee explaining your number."]},
+      {ol:["List where the posters will go: stores, notice boards, lampposts (if allowed), the market itself. Estimate a number for each place.","Add spares: about 10%.","Decide the print method for that number (lesson 1).","Write one sentence to the committee explaining your number."]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Shops on the main street: 40. Cafés and the library: 15. Notice boards: 20. Bus shelters with community boards: 10. The market entrances: 6. Total: 91.\nSpares, about 10%: 9. Order: 100.\nMethod: a copy shop’s digital press.\nTo the committee: “We can place about 90 posters, so 100 is enough; we can print more in a day if we find new places.”", label:"Model plan"},
+      {ex:"Stores on the main street: 40. Cafés and the library: 15. Notice boards: 20. Bus shelters with community boards: 10. The market entrances: 6. Total: 91.\nSpares, about 10%: 9. Order: 100.\nMethod: a copy shop’s digital press.\nTo the committee: “We can place about 90 posters, so 100 is enough; we can print more in a day if we find new places.”", label:"Model plan"},
       "Your numbers will be different. The point is the method: count real places, add a small margin, and use a print method that lets you reorder quickly."
     ]},
     {h:"Paper: recycled and certified", body:[
@@ -1279,7 +1279,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Claim check", how:["Look at three packages or leaflets at home for environmental claims.","For each claim, ask: is it specific? Could someone check it?"]},
+     {t:"Claim check", how:["Look at three packages or flyers at home for environmental claims.","For each claim, ask: is it specific? Could someone check it?"]},
      {t:"Ask a printer", how:["Ask a local print shop whether they are FSC or PEFC certified, and which recycled papers they stock.","Note the answers for your next job."]},
      {t:"Reflect", how:["How many copies of your starting poster would really be used?","Which honest line could you add to it?"]}
    ], proof:"A counted quantity plan, rewritten claims for a brochure, and a saved A5 repair café flyer."},
@@ -1303,12 +1303,12 @@ ICA.addUnit({
     ]},
     {h:"Write the print plan", body:[
       {h:"Your turn 1"},
-      "Write a print plan for the night market poster. The committee wants posters for shop windows and notice boards, printed at a local copy shop. Decide each item yourself.",
+      "Write a print plan for the night market poster. The committee wants posters for store windows and notice boards, printed at a local copy shop. Decide each item yourself.",
       {ol:["**Spec:** quantity (count real places, lesson 9), size, colors (such as 4/0), paper (gsm and finish).","**File setup:** trim size, bleed, safe area, and which parts need bleed.","**Color and black:** which black for the background and for the small text.","**Route to PDF:** the shop’s template, the phone route or a layout app, and why.","**Proof:** which kind, and who will read it.","**Honest line:** one true sentence for the bottom of the poster, or none."]},
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Spec: 100 posters (about 90 places plus spares), A4, 4/0, 170 gsm silk. Copy shop, digital press.\nFile setup: trim 210 × 297 mm, 3 mm bleed (document 216 × 303 mm), safe area 5 mm. The dark background runs into the bleed; all words stay inside the safe area and the margins.\nColor and black: the background is a deep navy, not black, so no rich black is needed. Small text is white on navy, at least 12 pt and not thin. If any small text were black, it would be 100K.\nRoute: the copy shop’s A4 poster template, because the background needs bleed and the template has it. Backup: rebuild in Scribus on the library computer and export PDF/X-4.\nProof: a PDF proof, read in passes by me and one committee member; one hard copy taped to a shop window to check from 3 m.\nHonest line: “Please take this poster down after 21 August.” No eco claims.", label:"Model print plan"},
+      {ex:"Spec: 100 posters (about 90 places plus spares), A4, 4/0, 170 gsm silk. Copy shop, digital press.\nFile setup: trim 210 × 297 mm, 3 mm bleed (document 216 × 303 mm), safe area 5 mm. The dark background runs into the bleed; all words stay inside the safe area and the margins.\nColor and black: the background is a deep navy, not black, so no rich black is needed. Small text is white on navy, at least 12 pt and not thin. If any small text were black, it would be 100K.\nRoute: the copy shop’s A4 poster template, because the background needs bleed and the template has it. Backup: rebuild in Scribus on the library computer and export PDF/X-4.\nProof: a PDF proof, read in passes by me and one committee member; one hard copy taped to a store window to check from 3 m.\nHonest line: “Please take this poster down after 21 August.” No eco claims.", label:"Model print plan"},
       "Your plan can choose differently, such as A3, white background and the phone route. What matters is that each choice fits the others: a dark background to the edges needs bleed, so it rules out the phone route."
     ]},
     {h:"Test the plan’s colors and sizes", body:[
@@ -1407,7 +1407,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u11-l1-s0-after", start:"poster-messy", textLabel:"Your brief", t:"Final task: a poster for print",
        prompt:"Make the night market poster again, ready for print, using your plan. Check it with Bleed and trim and Safe area. Then save, and compare it with your starting version.",
-       text:"**Final task: a poster for print.**\n\nThis is the same task as in lesson 1. The committee of a riverside night market wants posters for shop windows and notice boards, printed at a local copy shop. The page opens as the same flat A4 poster.\n\n**Text:** Night Market by the River · Friday, August 21 · 6 p.m. to 11 p.m. · Riverside Park, East Gate · Street food from 30 stalls · Live music and a lantern walk · Free entry · Everyone welcome\n\n**Use your print plan from lesson 10.**\n1. Turn on **Bleed and trim** and **Safe area** (a pressed button is already on). Make sure **Grid** is on.\n2. Make the event name and the date readable from a few steps away.\n3. If color reaches the edges, let it fill the page to every edge (the lab fills the bleed with the page Background).\n4. Keep every word inside the green safe line and inside your margins.\n5. Check that every text has a **✓** contrast badge.\n6. This time, the note to the printer goes in your plan and your message, not on the poster.\n\nThe lab shows your starting version and this one together.",
+       text:"**Final task: a poster for print.**\n\nThis is the same task as in lesson 1. The committee of a riverside night market wants posters for store windows and notice boards, printed at a local copy shop. The page opens as the same flat A4 poster.\n\n**Text:** Night Market by the River · Friday, August 21 · 6 p.m. to 11 p.m. · Riverside Park, East Gate · Street food from 30 stalls · Live music and a lantern walk · Free entry · Everyone welcome\n\n**Use your print plan from lesson 10.**\n1. Turn on **Bleed and trim** and **Safe area** (a pressed button is already on). Make sure **Grid** is on.\n2. Make the event name and the date readable from a few steps away.\n3. If color reaches the edges, let it fill the page to every edge (the lab fills the bleed with the page Background).\n4. Keep every word inside the green safe line and inside your margins.\n5. Check that every text has a **✓** contrast badge.\n6. This time, the note to the printer goes in your plan and your message, not on the poster.\n\nThe lab shows your starting version and this one together.",
        rubric:["The event name and date can be read from a few steps away","Color that touches the edges fills them, with no white gaps","Every word is inside the safe area","Every text passes the contrast check","The poster carries no note to the printer and no vague eco claim","I saved my poster in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -1698,7 +1698,7 @@ ICA.addUnit({
    ]},
    {id:"d1u11-q03", lesson:"d1u11-l1", level:3, q:"Priya’s poster for a yoga class will hang at a bus stop. People see it from about three meters, while waiting or walking past. What should be biggest?", options:[
      {t:"The name of the class and the day", ok:true, why:"From three meters, people need to know what it is and when, so they decide to come closer."},
-     {t:"The full timetable for the whole term", why:"A timetable is detail for people who come closer, or for a flyer or website."},
+     {t:"The full schedule for the whole term", why:"A schedule is detail for people who come closer, or for a flyer or website."},
      {t:"The teacher’s qualifications and the studio’s history", why:"Useful, but not what makes people stop."},
      {t:"Every line the same size, so nothing is left out", why:"With everything the same size, nothing can be read from a distance."}
    ]},
@@ -1966,7 +1966,7 @@ ICA.addUnit({
      {t:"Evidence that the printer is certified to print the job", why:"That is a certificate."},
      {t:"The first box of finished copies", why:"Proofs come before the full run."}
    ]},
-   {id:"d1u11-q48", lesson:"d1u11-l8", level:2, q:"You want to check that the panels of a letter-fold leaflet are in the right order. Which proof helps most?", options:[
+   {id:"d1u11-q48", lesson:"d1u11-l8", level:2, q:"You want to check that the panels of a letter-fold brochure are in the right order. Which proof helps most?", options:[
      {t:"A hard proof, folded by hand", ok:true, why:"Folding a printout shows the real panel order."},
      {t:"A soft proof, viewed on a phone or laptop", why:"A flat screen view doesn’t show how panels fold."},
      {t:"A contract proof", why:"It is made for color; a simple printout is enough for folds."},

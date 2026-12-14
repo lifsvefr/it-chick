@@ -1219,7 +1219,7 @@ ICA.addUnit({
      {t:"Delete the letters, leaving 5, 3.2 and 800 in the same column", why:"Now the entries are numbers, but 800 is meters among kilometers. One unit per column must hold, or the sum is wrong."},
      {t:"One `distance_km` column of plain numbers: 5, 3.2 and 0.8", ok:true, why:"Text like `5 km` is skipped by SUM. Plain numbers in one unit add up correctly; the unit goes in the name and the data dictionary."},
      {t:"Add a comment to each cell explaining its unit", why:"Most analysis software can’t see cell comments, and the values are still text that SUM skips."}]},
-   {id:"t3u2-cp06", lesson:"t3u2-l3", level:2, q:"A shop records daily visitors: 14, 0, (blank), 22, 9. The shop was open with no visitors on the day typed 0. The counter broke on the blank day. What does `=AVERAGE()` of the five cells return?", options:[
+   {id:"t3u2-cp06", lesson:"t3u2-l3", level:2, q:"A store records daily visitors: 14, 0, (blank), 22, 9. The store was open with no visitors on the day typed 0. The counter broke on the blank day. What does `=AVERAGE()` of the five cells return?", options:[
      {t:"9", why:"9 divides by 5 (45 ÷ 5), treating the blank as a zero. AVERAGE skips blank cells, so it divides by 4."},
      {t:"15", why:"15 divides by 3, as if the 0 were skipped too. A 0 is a real value, and AVERAGE includes it."},
      {t:"An error, because one cell is empty", why:"AVERAGE doesn’t fail on blanks; it skips them silently. That is why blank and 0 must be used carefully."},

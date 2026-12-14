@@ -128,7 +128,7 @@ ICA.addUnit({
         {t:"The friend’s roommate, who cooks from a screenshot of it", b:1, why:"The roommate gets the text second-hand."}]},
       {id:"w1u1-l1-x4", after:5, type:"match", q:"Match each text to its main purpose.", pairs:[
         ["A notice that the water will be off","Inform","Residents need to know something."],
-        ["An email asking a shop for a refund","Ask","The writer wants the shop to do something."],
+        ["An email asking a store for a refund","Ask","The writer wants the store to do something."],
         ["A review of a new café","Persuade","The writer wants readers to believe or choose something."],
         ["Notes from a club meeting","Record","Members can check later what was decided."],
         ["A thank-you card to a neighbor","Connect","It builds the relationship."]]},
@@ -669,7 +669,7 @@ ICA.addUnit({
       {t:"Send two completely different reports without telling her manager", why:"That causes confusion. She can write one report that both readers can follow."},
       {t:"Use more technical words to look expert", why:"That makes it harder for the second reader."},
       {t:"Explain project names so the finance team can follow too", ok:true, why:"Plan for the second reader as well as the main one."}]},
-    {id:"w1u1-q07", lesson:"w1u1-l1", level:2, q:"A notice will be read by people walking past a shop window. Which context problem matters most?", options:[
+    {id:"w1u1-q07", lesson:"w1u1-l1", level:2, q:"A notice will be read by people walking past a store window. Which context problem matters most?", options:[
       {t:"Readers have only a few seconds", ok:true, why:"So the notice needs very few words, with the main fact first."},
       {t:"Readers will want to print it", why:"That is unlikely for a window notice."},
       {t:"Readers will read it many times slowly", why:"People walking past read quickly, once."},
@@ -851,8 +851,8 @@ ICA.addUnit({
       {t:"An apology for the trouble the change may cause", why:"It is nice, but the facts come first."},
       {t:"Her full name and her job title at the school", why:"The reader needs the class details more."}]},
     {id:"w1u1-cp02", lesson:"w1u1-l1", level:2, q:"Which sentence is a purpose sentence?", options:[
-      {t:"This email is about the order I placed with your shop last week.", why:"It names a topic, not what the reader should do."},
-      {t:"After reading this, the shop will replace my broken lamp.", ok:true, why:"It names what the reader will do."},
+      {t:"This email is about the order I placed with your store last week.", why:"It names a topic, not what the reader should do."},
+      {t:"After reading this, the store will replace my broken lamp.", ok:true, why:"It names what the reader will do."},
       {t:"I am writing because I have a problem with something I bought.", why:"It doesn’t say what should happen."},
       {t:"My order number is 4471, and it arrived on Monday.", why:"These are useful facts, but they are not a purpose."}]},
     {id:"w1u1-cp03", lesson:"w1u1-l1", level:3, q:"A sign at a busy bus stop says: “Please be advised that due to ongoing road maintenance activities, this stop has been temporarily relocated.” What fits the context better?", options:[

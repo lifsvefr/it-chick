@@ -458,7 +458,7 @@ ICA.addUnit({id:"e3u11",
                 ["徒", "on foot; student", "On ト", "[生]{せい}[徒]{と} student"],
                 ["客", "guest, customer", "On キャク, カク", "[乗]{じょう}[客]{きゃく} passenger · [客]{きゃく} guest, customer"]
               ]},
-            "Four kanji make words for people in society: 民 (the people of a place: [市]{し}[民]{みん}, [住]{じゅう}[民]{みん}), 師 (an expert: [医]{い}[師]{し}, a formal word for doctor), 徒 (a school student: [生]{せい}[徒]{と}) and 官 (an official: [警]{けい}[官]{かん}, police officer). 客 is a guest or a customer: shops say お[客]{きゃく}[様]{さま} (customer), with the very polite 〜[様]{さま}.",
+            "Four kanji make words for people in society: 民 (the people of a place: [市]{し}[民]{みん}, [住]{じゅう}[民]{みん}), 師 (an expert: [医]{い}[師]{し}, a formal word for doctor), 徒 (a school student: [生]{せい}[徒]{と}) and 官 (an official: [警]{けい}[官]{かん}, police officer). 客 is a guest or a customer: stores say お[客]{きゃく}[様]{さま} (customer), with the very polite 〜[様]{さま}.",
             {h:"Your turn 3"},
             "Which kanji completes each word? (a) 市＿ citizen (b) 医＿ doctor (formal) (c) 生＿ school student (d) 警＿ police officer (e) 乗＿ passenger. The answers are at the start of the next part."
           ]},
@@ -1798,7 +1798,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Checking and saying no: [確]{かく}[認]{にん} and [断]{ことわ}る",
          body:[
-            "[確]{かく}[認]{にん} (checking) is everywhere at N3: on forms, in emails and in shops. ご[確]{かく}[認]{にん}ください means “please check”, and [確]{かく}[認]{にん}しました means “I have checked”. [断]{ことわ}る is to say no politely: [誘]{さそ}いを[断]{ことわ}る, turn down an invitation.",
+            "[確]{かく}[認]{にん} (checking) is everywhere at N3: on forms, in emails and in stores. ご[確]{かく}[認]{にん}ください means “please check”, and [確]{かく}[認]{にん}しました means “I have checked”. [断]{ことわ}る is to say no politely: [誘]{さそ}いを[断]{ことわ}る, turn down an invitation.",
             {h:"Your turn 1"},
             "Write the reading of each word and say what it means: (a) 確認 (b) 判断 (c) 常識 (d) 誤解. Write your answers before you tap any ▶: the recordings are for checking yourself afterwards. The full answers are at the start of the next part."
           ]},
@@ -1955,10 +1955,10 @@ ICA.addUnit({id:"e3u11",
          type:"mcq",
          q:"A colleague asks your boss: 「この店をご[存]{ぞん}じですか。」 What is she asking?",
          options:[
-            {t:"Do you know this shop?", ok:true, why:"ご[存]{ぞん}じですか is the respectful form of 知っていますか."},
-            {t:"Does this shop exist?", why:"[存]{そん}[在]{ざい} is existence, but ご[存]{ぞん}じ is about knowing."},
-            {t:"Is this shop open now?", why:"Open would be 開いていますか."},
-            {t:"Did you choose this shop?", why:"Choose is [選]{えら}ぶ."}
+            {t:"Do you know this store?", ok:true, why:"ご[存]{ぞん}じですか is the respectful form of 知っていますか."},
+            {t:"Does this store exist?", why:"[存]{そん}[在]{ざい} is existence, but ご[存]{ぞん}じ is about knowing."},
+            {t:"Is this store open now?", why:"Open would be 開いていますか."},
+            {t:"Did you choose this store?", why:"Choose is [選]{えら}ぶ."}
           ]},
         {id:"e3u11-l2-x2",
          after:15,
@@ -2203,13 +2203,13 @@ ICA.addUnit({id:"e3u11",
         {id:"e3u11-l3-x1",
          after:5,
          type:"mcq",
-         q:"Rodrigo wants to leave a shop. The glass door has a sticker with one kanji: 押. What should he do?",
+         q:"Rodrigo wants to leave a store. The glass door has a sticker with one kanji: 押. What should he do?",
          options:[
             {t:"Push the door.", ok:true, why:"押 is from [押]{お}す, push. Its partner sign is 引, from [引]{ひ}く, pull."},
             {t:"Pull the door.", why:"Pull is 引, from [引]{ひ}く. 押 has the hand part 扌 and means push."},
             {t:"Wait: the door opens by itself.", why:"An automatic door is a 自動ドア. 押 tells you to push."},
             {t:"Use another door: this one is closed.",
-             why:"Closed is [閉]{へい}[店]{てん} (for a shop) or [閉]{し}まっています. 押 only tells you how to open it."}
+             why:"Closed is [閉]{へい}[店]{てん} (for a store) or [閉]{し}まっています. 押 only tells you how to open it."}
           ]},
         {id:"e3u11-l3-x9",
          after:5,
@@ -2559,7 +2559,7 @@ ICA.addUnit({id:"e3u11",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["洗", "wash", "On セン · Kun あら(う)", "[洗]{せん}[濯]{たく} laundry · [洗]{あら}う to wash"],
-                ["閉", "close", "On ヘイ · Kun し(める), し(まる), と(じる)", "[閉]{し}める to close · [閉]{し}まる (a door, a shop) closes"],
+                ["閉", "close", "On ヘイ · Kun し(める), し(まる), と(じる)", "[閉]{し}める to close · [閉]{し}まる (a door, a store) closes"],
                 ["吹", "blow", "Kun ふ(く)", "[吹]{ふ}く to blow"],
                 ["鳴", "ring; (an animal) cries", "On メイ · Kun な(る), な(く), な(らす)", "[鳴]{な}る to ring, to sound · [鳴]{な}く (an animal) cries, sings"]
               ]}
@@ -2727,7 +2727,7 @@ ICA.addUnit({id:"e3u11",
              why:"よって is “stop by, and…”, and ぎゅうにゅうをかってきます is “buy milk (and come back)”."},
             {t:"Visit a friend", why:"Visiting a person would be たずねる. You heard スーパーによって."},
             {t:"Go straight home", why:"You heard スーパーによって: a stop on the way."},
-            {t:"Return milk to the shop", why:"Returning would be かえす. You heard かってきます, buy."}
+            {t:"Return milk to the store", why:"Returning would be かえす. You heard かってきます, buy."}
           ],
          why:"Transcript: 「[帰]{かえ}りにスーパーに[寄]{よ}って、[牛]{ぎゅう}[乳]{にゅう}を[買]{か}ってきます。」 (I’ll stop by the supermarket on the way home and buy some milk.)",
          book:"In the app you hear: 「[帰]{かえ}りにスーパーに[寄]{よ}って、[牛]{ぎゅう}[乳]{にゅう}を[買]{か}ってきます。」 What will the speaker do on the way home?"},
@@ -3038,15 +3038,15 @@ ICA.addUnit({id:"e3u11",
         {id:"e3u11-l4-x8",
          after:6,
          type:"number",
-         q:"A sign in a shop says 「２０[歳]{さい}[未]{み}[満]{まん}の方にはお[酒]{さけ}を売りません」 (We do not sell alcohol to people under 20). What is the youngest age at which the shop will sell alcohol to you?",
+         q:"A sign in a store says 「２０[歳]{さい}[未]{み}[満]{まん}の方にはお[酒]{さけ}を売りません」 (We do not sell alcohol to people under 20). What is the youngest age at which the store will sell alcohol to you?",
          answer:20,
          tol:0,
          unit:"years old",
-         why:"[未]{み}[満]{まん} means “under”, not including the number: ２０[歳]{さい}[未]{み}[満]{まん} is 19 and younger. So the shop sells to people aged 20 and older.",
+         why:"[未]{み}[満]{まん} means “under”, not including the number: ２０[歳]{さい}[未]{み}[満]{まん} is 19 and younger. So the store sells to people aged 20 and older.",
          wrongs:[
             {v:21,
              why:"That would be the answer if the sign said ２０[歳]{さい}[以]{い}[下]{か} (20 and under). [未]{み}[満]{まん} does not include 20, so 20-year-olds can buy."},
-            {v:19, why:"19-year-olds are under 20, so they are exactly the people the shop will not sell to."},
+            {v:19, why:"19-year-olds are under 20, so they are exactly the people the store will not sell to."},
             {v:18,
              why:"18 is the age of adulthood in Japan, but this sign is about alcohol, and it says ２０[歳]{さい}[未]{み}[満]{まん}. The answer is 20."}
           ]},
@@ -3205,7 +3205,7 @@ ICA.addUnit({id:"e3u11",
                 ["種", "kind; seed", "On シュ · Kun たね", "[一]{いっ}[種]{しゅ} a kind (of) · [種]{たね} seed"],
                 ["様", "Mr./Ms. (very polite); manner", "On ヨウ · Kun さま", "[同]{どう}[様]{よう} the same, similar · [王]{おう}[様]{さま} king"]
               ]},
-            "〜[様]{さま} is the very polite form of 〜さん, on letters and in shops: お[客]{きゃく}[様]{さま} (customer), [皆]{みな}[様]{さま} (everyone). [種]{しゅ}[類]{るい} is a kind or type: [三]{さん}[種]{しゅ}[類]{るい}, three kinds."
+            "〜[様]{さま} is the very polite form of 〜さん, on letters and in stores: お[客]{きゃく}[様]{さま} (customer), [皆]{みな}[様]{さま} (everyone). [種]{しゅ}[類]{るい} is a kind or type: [三]{さん}[種]{しゅ}[類]{るい}, three kinds."
           ]},
         {h:"Shapes, styles and conditions: 形, 式 and 状",
          body:[
@@ -3231,7 +3231,7 @@ ICA.addUnit({id:"e3u11",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["側", "side", "On ソク · Kun がわ, そば", "[側]{がわ} side · [右]{みぎ}[側]{がわ} the right side"],
                 ["具", "tool; ingredient", "On グ", "[具]{ぐ}[体]{たい} concrete (form) · [具]{ぐ}[合]{あい} condition (of health, of a machine)"],
-                ["列", "line, row", "On レツ", "[列]{れっ}[車]{しゃ} train · [列]{れつ} line, queue"],
+                ["列", "line, row", "On レツ", "[列]{れっ}[車]{しゃ} train · [列]{れつ} line (of people)"],
                 ["限", "limit", "On ゲン · Kun かぎ(る), かぎ(り)", "[制]{せい}[限]{げん} limit, restriction · [限]{かぎ}る to limit"]
               ]}
           ]},
@@ -3307,7 +3307,7 @@ ICA.addUnit({id:"e3u11",
          after:9,
          type:"mcq",
          say:"このケーキは三種類あります。どれにしますか。",
-         q:"Listen. What does the shop assistant say?",
+         q:"Listen. What does the salesclerk say?",
          options:[
             {t:"There are three kinds; which one do you want?",
              ok:true,
@@ -3317,7 +3317,7 @@ ICA.addUnit({id:"e3u11",
             {t:"The cake is sold out", why:"Sold out is うりきれ."}
           ],
          why:"Transcript: 「このケーキは[三]{さん}[種]{しゅ}[類]{るい}あります。どれにしますか。」 (There are three kinds of this cake. Which one would you like?)",
-         book:"In the app you hear: 「このケーキは[三]{さん}[種]{しゅ}[類]{るい}あります。どれにしますか。」 What does the shop assistant say?"},
+         book:"In the app you hear: 「このケーキは[三]{さん}[種]{しゅ}[類]{るい}あります。どれにしますか。」 What does the salesclerk say?"},
         {id:"e3u11-l14-x4",
          after:9,
          type:"type",
@@ -3710,7 +3710,7 @@ ICA.addUnit({id:"e3u11",
                 ["期", "period, term", "On キ, ゴ", "[時]{じ}[期]{き} time, period · [学]{がっ}[期]{き} school term"],
                 ["刻", "carve; a moment of time", "On コク · Kun きざ(む), きざ(み)", "[深]{しん}[刻]{こく} serious · [刻]{きざ}む to chop finely; to carve"]
               ]},
-            "[時]{じ}[刻]{こく} is a clock time, as in a schedule: [時]{じ}[刻]{こく}[表]{ひょう}, a timetable. 〜[期]{き} is a period: [学]{がっ}[期]{き} (school term)."
+            "[時]{じ}[刻]{こく} is a clock time, as in a schedule: [時]{じ}[刻]{こく}[表]{ひょう}, a schedule. 〜[期]{き} is a period: [学]{がっ}[期]{き} (school term)."
           ]},
         {h:"Plans and promises: 予, 定 and 約",
          body:[
@@ -3911,7 +3911,7 @@ ICA.addUnit({id:"e3u11",
      learn:[
         {h:"Boxes, shoes and drinks: 箱, 靴, 杯 and 酒",
          body:[
-            {lead:"Shops, menus and homes use these kanji."},
+            {lead:"Stores, menus and homes use these kanji."},
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["箱", "box", "Kun はこ", "[箱]{はこ} box"],
@@ -4262,7 +4262,7 @@ ICA.addUnit({id:"e3u11",
     {id:"e3u11-cp10",
      lesson:"e3u11-l14",
      level:2,
-     q:"Kaito helps a friend choose an apartment. One is near the station but noisy; the other is quiet but far from the shops. Which idiom fits? 「どっちも（　）だね。」",
+     q:"Kaito helps a friend choose an apartment. One is near the station but noisy; the other is quiet but far from the stores. Which idiom fits? 「どっちも（　）だね。」",
      options:[
         {t:"[一長一短]{いっちょういったん}",
          ok:true,
@@ -5298,7 +5298,7 @@ ICA.addUnit({id:"e3u11",
         {t:"Bicycle thefts near the station",
          ok:true,
          why:"盗 is steal: [盗]{とう}[難]{なん} is theft. [相]{あい}[次]{つ}ぐ is “one after another”."},
-        {t:"A new bicycle shop", why:"A shop would be 店."},
+        {t:"A new bicycle shop", why:"A store would be 店."},
         {t:"A bicycle race", why:"A race would be レース."},
         {t:"Free bicycle parking at the station", why:"Free would be [無]{む}[料]{りょう}."}
       ]},
@@ -5461,7 +5461,7 @@ ICA.addUnit({id:"e3u11",
      level:2,
      q:"How is お[客]{きゃく}[様]{さま} different from お[客]{きゃく}さん?",
      options:[
-        {t:"〜[様]{さま} is more polite, used by shops and on letters",
+        {t:"〜[様]{さま} is more polite, used by stores and on letters",
          ok:true,
          why:"〜[様]{さま} is the very polite form of 〜さん."},
         {t:"〜[様]{さま} is for children", why:"It is for customers and on letters."},

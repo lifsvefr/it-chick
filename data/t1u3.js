@@ -60,7 +60,7 @@ ICA.addUnit({
       "On paper or in a private note, list your most important accounts. Write **names only, never passwords**. Use four groups, in this order:",
       {ol:[
         "**Email:** your main email account or accounts. They can reset most others.",
-        "**Money:** banking, payment apps, and shops that keep your card.",
+        "**Money:** banking, payment apps, and stores that keep your card.",
         "**Trust:** chat apps and social media, because people trust messages from you there.",
         "**Things you can’t replace:** online photo storage, work or school accounts."
       ]},
@@ -160,7 +160,7 @@ ICA.addUnit({
         ["[[phishing|Phishing]]","A fake message that tricks you into clicking, signing in or paying.","An email “from your bank” links to a copy of its sign-in page."],
         ["[[malware|Malware]]","Any harmful software. A [[virus]] is one kind.","A “free” copy of a paid app that also steals saved passwords."],
         ["[[ransomware|Ransomware]]","Malware that locks your files and asks for payment.","Family photos renamed and unreadable, with a payment note."],
-        ["[[scam|Scam]]","Any trick that uses lies to take money or information.","A fake online shop, a fake prize, a fake job that asks for a fee."],
+        ["[[scam|Scam]]","Any trick that uses lies to take money or information.","A fake online store, a fake prize, a fake job that asks for a fee."],
         ["[[social-engineering|Social engineering]]","Tricking people instead of breaking technology.","A caller pretends to be from “IT support” and asks for a code."]
       ]},
       "You met two more words in Lesson 1: a **data breach** (a company’s stored data is stolen) and **credential stuffing** (stolen passwords tried on other sites).",
@@ -192,7 +192,7 @@ ICA.addUnit({
     {h:"Check your examples, then check your backup", body:[
       {table:[
         ["Corner","Example answers"],
-        ["Confidentiality","Someone reads my chats; a shop leaks my address; a colleague sees my bank app over my shoulder."],
+        ["Confidentiality","Someone reads my chats; a store leaks my address; a colleague sees my bank app over my shoulder."],
         ["Integrity","Someone changes the amount on a shared bill; a fake invoice has different bank details; a club’s shared list is edited wrongly."],
         ["Availability","My phone is stolen with the only copy of my photos; ransomware locks my files; my account is taken over and I can’t sign in."]
       ]},
@@ -218,7 +218,7 @@ ICA.addUnit({
     {id:"t1u3-l1-x2", after:0, type:"match", q:"Match each situation to the threat it shows.", pairs:[
       ["A text says your parcel is held and links to a page asking for a small fee and your card details.","Phishing","A fake message that tricks you into entering information or paying is phishing."],
       ["Your files suddenly have strange names and a note demands payment to unlock them.","Ransomware","Locking files and asking for payment is ransomware, a kind of malware."],
-      ["A shop you used years ago announces that criminals copied its customer list.","Data breach","Stolen data held by an organization is a data breach. You didn’t do anything wrong, but your details are now out there."],
+      ["A store you used years ago announces that criminals copied its customer list.","Data breach","Stolen data held by an organization is a data breach. You didn’t do anything wrong, but your details are now out there."],
       ["Someone signs in to your account using a password that leaked from a different website.","Credential stuffing","Trying leaked email and password pairs on other sites is credential stuffing. It only works because the password was reused."],
       ["A caller says they’re from your internet provider’s “security team” and asks you to read out a code you just received.","Social engineering","Tricking a person, using authority and urgency, is social engineering. That code is probably the key to your account."]
     ]},
@@ -398,7 +398,7 @@ ICA.addUnit({
     {h:"Why reuse is the real danger", body:[
       {lead:"You can’t control whether a company you once used gets breached. You can control what a stolen password opens."},
       "Data breaches happen to big and small organizations all the time. When one happens, lists of email addresses and passwords are sold. Attackers then run credential stuffing: programs that try each leaked pair on hundreds of other services.",
-      {fig:'<svg viewBox="0 0 340 312"><defs><marker id="t1u3-l2-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="85" y="8" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Breached site</text><text class="s" x="170" y="50" text-anchor="middle">e.g. an old forum</text><path class="d-ink" d="M170,63 L170,87" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-panel" x="85" y="90" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Leaked list</text><text class="s" x="170" y="132" text-anchor="middle">email + password</text><path class="d-ink" d="M170,145 L170,166 M60.4,166 L279.6,166" stroke-width="2" fill="none"/><path class="d-ink" d="M60.4,166 L60.4,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M170,166 L170,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M279.6,166 L279.6,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-rose" x="9.4" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="60.4" y="214" text-anchor="middle">Email</text><text class="s" x="60.4" y="234" text-anchor="middle">same</text><text class="s" x="60.4" y="250" text-anchor="middle">password:</text><text class="s" x="60.4" y="266" text-anchor="middle">opened</text><rect class="d-sage" x="119" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="170" y="214" text-anchor="middle">Bank</text><text class="s" x="170" y="234" text-anchor="middle">different</text><text class="s" x="170" y="250" text-anchor="middle">password:</text><text class="s" x="170" y="266" text-anchor="middle">fails</text><rect class="d-rose" x="228.6" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="279.6" y="214" text-anchor="middle">Shop</text><text class="s" x="279.6" y="234" text-anchor="middle">same</text><text class="s" x="279.6" y="250" text-anchor="middle">password:</text><text class="s" x="279.6" y="266" text-anchor="middle">opened</text><text class="s" x="170" y="300" text-anchor="middle">Programs try each pair on many sites</text></svg>', alt:"A breached site leaks a list of emails and passwords. The list is tried on an email account and a shop. They open because the same password was reused. It is also tried on a bank, which stays closed because its password was different.", cap:"Credential stuffing: one leak opens every account that shares the password."},
+      {fig:'<svg viewBox="0 0 340 312"><defs><marker id="t1u3-l2-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="85" y="8" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Breached site</text><text class="s" x="170" y="50" text-anchor="middle">e.g. an old forum</text><path class="d-ink" d="M170,63 L170,87" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-panel" x="85" y="90" width="170" height="54" rx="10" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Leaked list</text><text class="s" x="170" y="132" text-anchor="middle">email + password</text><path class="d-ink" d="M170,145 L170,166 M60.4,166 L279.6,166" stroke-width="2" fill="none"/><path class="d-ink" d="M60.4,166 L60.4,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M170,166 L170,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><path class="d-ink" d="M279.6,166 L279.6,189" stroke-width="2" marker-end="url(#t1u3-l2-mk)"/><rect class="d-rose" x="9.4" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="60.4" y="214" text-anchor="middle">Email</text><text class="s" x="60.4" y="234" text-anchor="middle">same</text><text class="s" x="60.4" y="250" text-anchor="middle">password:</text><text class="s" x="60.4" y="266" text-anchor="middle">opened</text><rect class="d-sage" x="119" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="170" y="214" text-anchor="middle">Bank</text><text class="s" x="170" y="234" text-anchor="middle">different</text><text class="s" x="170" y="250" text-anchor="middle">password:</text><text class="s" x="170" y="266" text-anchor="middle">fails</text><rect class="d-rose" x="228.6" y="192" width="102" height="84" rx="10" stroke-width="2"/><text x="279.6" y="214" text-anchor="middle">Store</text><text class="s" x="279.6" y="234" text-anchor="middle">same</text><text class="s" x="279.6" y="250" text-anchor="middle">password:</text><text class="s" x="279.6" y="266" text-anchor="middle">opened</text><text class="s" x="170" y="300" text-anchor="middle">Programs try each pair on many sites</text></svg>', alt:"A breached site leaks a list of emails and passwords. The list is tried on an email account and a store. They open because the same password was reused. It is also tried on a bank, which stays closed because its password was different.", cap:"Credential stuffing: one leak opens every account that shares the password."},
       "Some companies store passwords badly, in a form that can be read directly. Then no cracking is needed at all: the breach hands over the password itself. You can’t know how each company stores yours. So a long, clever password used in five places is weaker in practice than five different ordinary ones. The weakest site you ever joined decides the safety of every account that shares its password.",
       {key:"Reuse turns one company’s breach into your problem. A separate password for every account keeps the damage in one place."}
     ]},
@@ -459,11 +459,11 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u3-l2-x4", after:0, type:"mcq", q:"Kenji uses one 20-character random password for every account. A small online shop he once used is breached, and the shop had stored passwords in a readable form. What is the real risk?", options:[
+    {id:"t1u3-l2-x4", after:0, type:"mcq", q:"Kenji uses one 20-character random password for every account. A small online store he once used is breached, and the store had stored passwords in a readable form. What is the real risk?", options:[
       {t:"That exact password now works everywhere he used it.", ok:true, why:"Right. The breach handed over the password itself, so attackers can try it on his email and other accounts. Its length doesn’t matter once it is known."},
-      {t:"There is little risk, because a 20-character password can’t be cracked.", why:"No cracking is needed: the shop stored it readably. Length only protects against guessing."},
-      {t:"Only his account at that shop is at risk.", why:"That would be true only if the password were used only at the shop. Because it is reused, every account that shares it is exposed."},
-      {t:"He should only worry if the shop had his credit card.", why:"Card details matter, but the bigger danger is the reused password opening his email and other accounts."}
+      {t:"There is little risk, because a 20-character password can’t be cracked.", why:"No cracking is needed: the store stored it readably. Length only protects against guessing."},
+      {t:"Only his account at that store is at risk.", why:"That would be true only if the password were used only at the store. Because it is reused, every account that shares it is exposed."},
+      {t:"He should only worry if the store had his credit card.", why:"Card details matter, but the bigger danger is the reused password opening his email and other accounts."}
     ]},
     {id:"t1u3-l2-x7", after:0, type:"explain", q:"Explain why one long, clever password used on five websites is weaker in practice than five different, ordinary passwords.", hint:"What happens to passwords after a data breach at one of those sites?", model:"You can’t control whether a website gets breached. When one does, lists of email addresses and passwords are sold, and some companies store passwords so badly that they can be read directly. Attackers run credential stuffing: programs that try those same pairs on many other sites. If the clever password is used on all five sites, one leak at the weakest site opens the other four, and its length doesn’t help once it is known. With five different passwords, a breach exposes only that one account.", points:["Mentions a data breach leaking the password", "Explains credential stuffing (trying the leaked pair on other sites)", "Says strength doesn’t help once the password is known", "Says separate passwords limit the damage to one account"]},
     {id:"t1u3-l2-x5", after:1, type:"order", q:"Priya is moving to a password manager. Put the steps in a sensible order.", items:[
@@ -522,7 +522,7 @@ ICA.addUnit({
         ["Prompt on your phone","Your phone asks “Is this you signing in?” and you tap Approve.","Attackers with your password can send prompt after prompt, hoping you tap Approve by mistake."],
         ["[[security-key|Security key]]","A small device you plug in or tap against your phone to confirm a sign-in.","Very hard to trick. Keep a second key or another method in case you lose it."]
       ]},
-      "A **SIM swap** happens when a criminal persuades your mobile company to move your number to their SIM card, often by pretending to be you. Then your calls and text codes go to them. Two defenses: ask your mobile company for an account PIN or a “number transfer lock” (the name varies by company), and use an app or a passkey instead of text codes for your most important accounts.",
+      "A **SIM swap** happens when a criminal persuades your phone company to move your number to their SIM card, often by pretending to be you. Then your calls and text codes go to them. Two defenses: ask your phone company for an account PIN or a “number transfer lock” (the name varies by company), and use an app or a passkey instead of text codes for your most important accounts.",
       {key:"Any second step beats none. App codes beat text codes. Passkeys and security keys are strongest, because there is no code you could be tricked into giving away (Lesson 6)."}
     ]},
     {h:"How many codes are there?", body:[
@@ -574,7 +574,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l3-x3", after:3, type:"match", q:"Match each sign-in method to its main weakness.", pairs:[
-      ["Code by text message","A criminal can move your phone number to their SIM (a SIM swap)","Text codes depend on your phone number, which can be taken over through the mobile company."],
+      ["Code by text message","A criminal can move your phone number to their SIM (a SIM swap)","Text codes depend on your phone number, which can be taken over through the phone company."],
       ["Phone prompt without number matching","Repeated prompts can wear you down until you tap Approve","This is MFA fatigue, also called push bombing."],
       ["Code from an authenticator app","You could still type it into a fake website","The code works for whoever types it in within its short life, including a fake site."],
       ["A single security key","If you lose it without a backup, you could be locked out","Security keys are very hard to trick, so the main risk is losing your only one. Register two."]
@@ -609,7 +609,7 @@ ICA.addUnit({
    apply:{intro:"Turn on stronger sign-in for your most important account, and make sure you can still get in if you lose your phone.", tasks:[
      {t:"Turn on two-step verification for your main email", how:["Sign in to your email provider’s website or app by typing its address yourself.","Google: **myaccount.google.com → Security & sign-in** (older screens: **Security**). Under **How you sign in to Google**, choose **Turn on 2-Step Verification** and follow the steps.","Microsoft: **account.microsoft.com → Security → Manage how I sign in**. Under **Additional security**, find **Two-step verification** and turn it on.","Apple Account: two-factor authentication is on by default for most accounts. Check under **Settings → [your name] → Sign-In & Security**.","Other providers: search their help pages for “2-step verification” or “two-factor”.","Choose the strongest method offered: a passkey or security key, then an authenticator app, then text message."]},
      {t:"Save recovery codes or add a recovery contact", how:["Google: on the 2-Step Verification page, find **Backup codes**, create them, and print them or save them in your password manager.","Microsoft: under **Manage how I sign in**, find **Recovery code** and generate it. Write it on paper at home.","Apple Account: **Settings → [your name] → Sign-In & Security → Account Recovery** (or **Recovery Contacts**), then **Add Recovery Contact**. The person gets a message and accepts it.","Check that every recovery phone number and email listed is yours and still in use."]},
-     {t:"Protect your phone number", how:["Open your mobile company’s app or website and search for “account PIN”, “port-out PIN” or “number lock”.","Set it if offered, and store it with your recovery codes.","If your company offers nothing, note it, and prefer an authenticator app or passkey over text codes for email and banking."]}
+     {t:"Protect your phone number", how:["Open your phone company’s app or website and search for “account PIN”, “port-out PIN” or “number lock”.","Set it if offered, and store it with your recovery codes.","If your company offers nothing, note it, and prefer an authenticator app or passkey over text codes for email and banking."]}
    ], proof:"Your main email has two-step verification turned on, and you have recovery codes or a recovery contact you can reach without your phone."},
    read:[
      {book:"ncsc", where:"“Turn on 2-step verification (2SV)”"},
@@ -898,7 +898,7 @@ ICA.addUnit({
       {table:[
         ["If a message says…","Check by…"],
         ["Your bank account has a problem","Opening the bank’s app or calling the number on your card"],
-        ["A parcel needs a fee","Using the tracking page from the shop you ordered from"],
+        ["A parcel needs a fee","Using the tracking page from the store you ordered from"],
         ["Your manager wants an urgent payment","Calling or messaging them on a known number, or in person"],
         ["A relative needs money now","Calling them on the number you already have"],
         ["Your device is infected (pop-up or call)","Closing the page, then running your device’s own security scan (Lesson 9)"]
@@ -931,7 +931,7 @@ ICA.addUnit({
       ". ", {t:"Pay within 12 hours", flag:true, why:"A short deadline creates urgency so you don’t stop to check."},
       " or it will be returned: ", {t:"parcelpost.redelivery-fee.top/p/88", flag:true, why:"The real domain is `redelivery-fee.top`, not the delivery company’s. “parcelpost” is only a subdomain."},
       ". ", {t:"Reply STOP to opt out.", flag:false, why:"Real marketing texts include this too, so it isn’t a warning sign. (Don’t reply to a suspected scam, though; replying shows your number is active.)"}
-    ], why:"If Mei is expecting a parcel, she can check it on the shop’s or courier’s own site or app, not through this link."},
+    ], why:"If Mei is expecting a parcel, she can check it on the store’s or courier’s own site or app, not through this link."},
     {id:"t1u3-l4-x5", after:2, type:"spot", q:"A message arrives in a chat app from an unknown number. Tap the warning signs.", ask:"is a warning sign", parts:[
       {t:"Hi Dad, it’s me!", flag:true, why:"From an unknown number, a greeting that never says who is writing is the usual opening of this scam. Notice that “me” is never named."},
       " ", {t:"I dropped my phone, this is my new number.", flag:true, why:"A “new number” story explains why the message isn’t from the usual contact. It is the opening of a very common family scam."},
@@ -1139,7 +1139,7 @@ ICA.addUnit({
       "Your phone holds your second step, your password manager and your chat apps. If it goes missing, act in this order:",
       {ol:[
         "**Find, lock or erase it from another device.** Use **Find My** (iPhone) at icloud.com/find, or **Find Hub** (Android) at google.com/android/find. You can show it on a map, lock it with a message, or erase it if it won’t come back.",
-        "**Call your mobile company** to block the SIM, so nobody can receive your text codes.",
+        "**Call your phone company** to block the SIM, so nobody can receive your text codes.",
         "**Change your main email password** from another device, and check that your second step still works (use recovery codes if needed, Lesson 5).",
         "**Sign the lost phone out** of your accounts from another device (Lesson 12 shows where).",
         "**Tell your bank** if banking apps were on the phone."
@@ -1177,7 +1177,7 @@ ICA.addUnit({
     ]},
     {id:"t1u3-l10-x3", after:2, type:"order", q:"Lin’s phone is stolen on the bus. Put her first steps in order.", items:[
       {t:"Lock or erase the phone from another device using Find My or Find Hub", why:"First stop anyone using the phone itself."},
-      {t:"Call her mobile company to block the SIM", why:"Next stop text codes going to the thief’s hands."},
+      {t:"Call her phone company to block the SIM", why:"Next stop text codes going to the thief’s hands."},
       {t:"Change her main email password from another device", why:"Email resets other accounts, so it comes before the rest."},
       {t:"Sign the phone out of her other accounts and tell her bank", why:"Finally remove the phone’s access everywhere else."}
     ]}
@@ -2109,7 +2109,7 @@ ICA.addUnit({
    {id:"passkey", term:"Passkey", def:"A way to sign in without a password, using a pair of digital keys that your device’s face, fingerprint or PIN lets you use. It only works on the real website, so a fake site can’t use it.", codex:"passkeys"},
    {id:"phishing-resistant", term:"Phishing-resistant MFA", def:"Sign-in methods, such as passkeys and security keys, that check the real website automatically and give you nothing to type or read out, so they can’t be tricked out of you.", codex:"mfa"},
    {id:"mfa-fatigue", term:"MFA fatigue", def:"An attack where someone with your password sends repeated “Approve sign-in?” prompts, hoping you tap Approve. Also called push bombing.", codex:"mfa"},
-   {id:"sim-swap", term:"SIM swap", def:"When a criminal persuades a mobile company to move your phone number to their SIM card, so they receive your calls and text codes.", codex:"mfa"},
+   {id:"sim-swap", term:"SIM swap", def:"When a criminal persuades a phone company to move your phone number to their SIM card, so they receive your calls and text codes.", codex:"mfa"},
    {id:"recovery-code", term:"Recovery code", def:"A one-time backup code that lets you sign in if you lose your usual second step. Keep them somewhere you can reach without your phone.", codex:"mfa"},
    {id:"number-matching", term:"Number matching", def:"A safer kind of phone prompt: the sign-in screen shows a number, and you must type or pick the same number on your phone before it approves.", codex:"mfa"},
    {id:"private-key", term:"Private key", def:"The half of a passkey that stays on your device or in your password manager. Only it can answer the website’s puzzle.", codex:"passkeys"},
@@ -2263,7 +2263,7 @@ ICA.addUnit({
      {t:"Only his email account, and nothing else", why:"Email is the most important, but every account sharing a leaked password needs a change."},
      {t:"None of them, because breaches from years ago no longer matter at all", why:"Old leaked passwords are still tried for years if they were reused."}
    ]},
-   {id:"t1u3-q15", lesson:"t1u3-l7", level:3, q:"Kenji used one long, random password for every account, and a small shop that stored it readably was breached. Which single change would have kept the damage to the shop alone?", options:[
+   {id:"t1u3-q15", lesson:"t1u3-l7", level:3, q:"Kenji used one long, random password for every account, and a small store that stored it readably was breached. Which single change would have kept the damage to the store alone?", options:[
      {t:"A different password for every account", ok:true, why:"Then the leaked password would open nothing else. Reuse is what spread one leak to every account."},
      {t:"An even longer password", why:"Length doesn’t help once the password itself has leaked."},
      {t:"Adding a symbol to the password", why:"A symbol doesn’t change anything once the real password is known."},
@@ -2307,7 +2307,7 @@ ICA.addUnit({
      {t:"Proving your identity to your bank over the phone", why:"Never read out codes on the phone. Recovery codes are only for signing in to the service that gave them."}
    ]},
    {id:"t1u3-q24", lesson:"t1u3-l3", level:2, q:"Which is the main weakness of codes sent by text message?", options:[
-     {t:"Your number can be moved to a criminal’s SIM card", ok:true, why:"This is a SIM swap. Text codes depend on your phone number, which can be taken over through the mobile company. They can also be tricked out of you."},
+     {t:"Your number can be moved to a criminal’s SIM card", ok:true, why:"This is a SIM swap. Text codes depend on your phone number, which can be taken over through the phone company. They can also be tricked out of you."},
      {t:"They need an internet connection", why:"Text messages arrive over the mobile network; that isn’t their weakness."},
      {t:"They are too long to type", why:"Usually 6 digits. The issue is security, not length."},
      {t:"They don’t work as a second step for most accounts", why:"They do work and are much better than nothing. They are just the weakest option."}
@@ -2352,7 +2352,7 @@ ICA.addUnit({
    {id:"t1u3-q53", lesson:"t1u3-l8", level:1, q:"Where is the private key of a passkey kept?", options:[
      {t:"On your device or in your password manager", ok:true, why:"It never leaves your side. The website only gets the public key."},
      {t:"On the website’s server", why:"The website keeps only the public key, which can check answers but not make them."},
-     {t:"With your mobile company", why:"Mobile companies have nothing to do with passkeys."},
+     {t:"With your phone company", why:"Phone companies have nothing to do with passkeys."},
      {t:"In an email the website sends you", why:"Passkeys are never sent by email."}
    ]},
    {id:"t1u3-q54", lesson:"t1u3-l8", level:2, q:"Mateo loses his Android phone. His passkeys were saved in Google Password Manager. What happens to them?", options:[
@@ -2409,13 +2409,13 @@ ICA.addUnit({
      {t:"The address your phone shows after scanning, read from the right", ok:true, why:"A QR code is a link you can’t read. Fake stickers can cover real ones, so check the domain before you open it."},
      {t:"That the sticker looks new and clean", why:"A fake sticker can look brand new. Only the address tells you where it goes."},
      {t:"That the payment page has a padlock", why:"Scam pages have padlocks too."},
-     {t:"Nothing: QR codes in shops and cafés are checked by the shop itself", why:"Anyone can put a sticker on a table."}
+     {t:"Nothing: QR codes in stores and cafés are checked by the store itself", why:"Anyone can put a sticker on a table."}
    ]},
    {id:"t1u3-q32", lesson:"t1u3-l9", level:2, q:"Which of the NCSC’s scam tricks are used in “Only 3 tickets left at this price, buy in the next 10 minutes!”?", options:[
      {t:"Scarcity and urgency", ok:true, why:"“Only 3 left” is scarcity; “in the next 10 minutes” is urgency."},
      {t:"Authority", why:"Nothing here claims to be from an official body."},
      {t:"Current events", why:"No news event or season is mentioned."},
-     {t:"No trick; it is a normal offer", why:"Real shops can run offers, but this pressure pattern is what scams rely on. Pause and check."}
+     {t:"No trick; it is a normal offer", why:"Real stores can run offers, but this pressure pattern is what scams rely on. Pause and check."}
    ]},
    {id:"t1u3-q33", lesson:"t1u3-l9", level:3, q:"A caller who sounds exactly like Dmitri’s sister asks for money by cryptocurrency, right now. Why do scammers ask for cryptocurrency or gift cards?", options:[
      {t:"The money is very hard to trace or get back", ok:true, why:"That is why these payment methods are a strong scam signal, whoever seems to be asking."},
@@ -2492,7 +2492,7 @@ ICA.addUnit({
      {t:"1,000,000 times", why:"1,000,000 is the number of 6-digit PINs, not how many times more."}
    ]},
    {id:"t1u3-q62", lesson:"t1u3-l10", level:2, q:"Mia’s phone is stolen. What should she do first?", options:[
-     {t:"Lock or erase it from another device with Find My or Find Hub", ok:true, why:"First stop anyone using the phone itself. Then call the mobile company and change her email password."},
+     {t:"Lock or erase it from another device with Find My or Find Hub", ok:true, why:"First stop anyone using the phone itself. Then call the phone company and change her email password."},
      {t:"Change every password on every account, one by one, starting now", why:"Important, but slow. Locking the phone and changing her email password come first."},
      {t:"Wait a day to see if it turns up", why:"Waiting gives a thief time. Lock it now; she can unlock it if it comes back."},
      {t:"Buy a new phone with the same number", why:"Blocking the SIM comes soon, but first lock the phone from another device."}
@@ -2501,7 +2501,7 @@ ICA.addUnit({
      {t:"It can’t be switched on from another device once the phone is gone", ok:true, why:"The setting is on the phone itself, so check it now (Your turn 3)."},
      {t:"It only works in the first hour after it is turned on", why:"It keeps working as long as it is on."},
      {t:"It slows the phone down if turned on later", why:"Turning it on doesn’t affect speed."},
-     {t:"The mobile company turns it on only for new phones", why:"You control the setting, not the mobile company."}
+     {t:"The phone company turns it on only for new phones", why:"You control the setting, not the phone company."}
    ]},
    {id:"t1u3-q64", lesson:"t1u3-l10", level:1, q:"Your phone opens with your fingerprint. What is the real lock behind it?", options:[
      {t:"The PIN or password the fingerprint falls back to", ok:true, why:"If the fingerprint fails, the phone asks for the PIN or password, so that is what must be strong."},

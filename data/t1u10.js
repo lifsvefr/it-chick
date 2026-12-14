@@ -735,7 +735,7 @@ ICA.addUnit({
       {
        "t": "“everyone”",
        "flag": true,
-       "why": "Too vague to plan with. Who exactly: shop owners, their staff, how many, what do they already know?"
+       "why": "Too vague to plan with. Who exactly: store owners, their staff, how many, what do they already know?"
       },
       ". Purpose: ",
       {
@@ -745,7 +745,7 @@ ICA.addUnit({
       },
       ". Main message: ",
       {
-       "t": "sharing one van cuts each shop’s delivery costs",
+       "t": "sharing one van cuts each store’s delivery costs",
        "flag": false,
        "why": "A clear claim in one sentence that supports the purpose (he’ll need his figures to back it up)."
       },
@@ -2376,7 +2376,7 @@ ICA.addUnit({
       {
        "t": "“Sales data”",
        "flag": true,
-       "why": "A topic, not a point. A headline such as “Online orders overtook shop sales in June” tells people what to see."
+       "why": "A topic, not a point. A headline such as “Online orders overtook store sales in June” tells people what to see."
       },
       ". Chart: ",
       {
@@ -6721,7 +6721,7 @@ ICA.addUnit({
    "id": "t1u10-q43",
    "lesson": "t1u10-l5",
    "level": 3,
-   "q": "Kenji’s line chart shows two shops, one as a blue line and one as an orange line. It will be printed in black and white. What is the best fix?",
+   "q": "Kenji’s line chart shows two stores, one as a blue line and one as an orange line. It will be printed in black and white. What is the best fix?",
    "options": [
     {
      "t": "Label each line directly and make one of them dashed",

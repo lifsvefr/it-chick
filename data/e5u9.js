@@ -21,7 +21,7 @@ ICA.addUnit({
   {id:"e5u9-l1", title:"Count and noncount nouns", minutes:55,
    hook:{q:"Which sentence is correct in standard English?", options:["She gave me a good advice.","She gave me good advice.","She gave me good advices.","She gave me a good advices."], answer:1, reveal:"**She gave me good advice.** *Advice* is a noncount noun: no *a*, no plural. Many learners expect it to be countable, because *a suggestion* and *two suggestions* are fine. This lesson shows how English decides, and why the decision is about grammar, not about the world."},
    goals:[
-     "Test a noun with *a/an*, plural *-s* and *many/much* to find out if it is count or noncount",
+     "Test a noun with *a/an*, plural *-s* and *many* or *much* to find out if it is count or noncount",
      "Explain why countability is a grammar fact and not a fact about things (*furniture, luggage, information*)",
      "Use nouns that are both, and say how the meaning changes (*coffee / a coffee*, *experience / an experience*)",
      "Use unit nouns (*a piece of advice*) and know some US and UK differences"
@@ -219,7 +219,7 @@ ICA.addUnit({
     {id:"e5u9-l2-x6", type:"number", q:"How many articles must change to make this text correct? “A sun rose over the mountains. I ate an egg and drank the coffee. Then I took the umbrella.” Assume the listener knows the mountains, but has not heard about the egg, the coffee or the umbrella.", answer:3, tol:0, unit:"changes", why:"*A sun* becomes *The sun* (unique). *The coffee* becomes *a coffee* or *coffee*, because it is new. *The umbrella* becomes *an umbrella*, because it is new. *An egg* is correct, and *the mountains* is correct because the listener knows them.", wrongs:[{v:2, tol:0, why:"This finds two. Check *sun*, *coffee* and *umbrella*."},{v:4, tol:0, why:"This changes one phrase that is already correct. *An egg* is new information, so *an* is right. *The mountains* are known to the listener, so *the* is right."}], hint2:"Ask for each noun: can the listener identify it?"},
     M("e5u9-l2-x7","Which statement about *the* and *a* is correct?",1,[
       ["*The* means the speaker is sure about the noun, and *a* means the speaker is not sure about it.","The article is about what the listener can identify, not the speaker’s certainty."],
-      ["*The*: the listener can identify it. *A/an*: one count noun the listener cannot identify yet.","Right. This is the core idea. *A/an* is also used to classify (*She is a nurse*)."],
+      ["*The* means the listener can identify it, and *a/an* means one count noun the listener cannot identify yet.","Right. This is the core idea. *A/an* is also used to classify (*She is a nurse*)."],
       ["*A* is used for small or unimportant things, and *the* for large or important ones.","Size and importance do not matter."],
       ["*A* is only for the first mention in a story, and *the* is for every later mention.","*A* is also used for classification (*She is a nurse*) and for “per” (*twice a week*)."]
     ]),
@@ -252,7 +252,7 @@ ICA.addUnit({
      "Use no article (zero article) with plural and noncount nouns for general statements",
      "Compare *Cats are…*, *The cat is…* and *A cat is…*, and say when each is used",
      "Recognize common zero-article patterns: meals, transport, times, most names",
-     "Explain *go to school / the school* and US and UK differences (*in the hospital / in hospital*, *go to college / university*)"
+     "Explain *go to school* and *go to the school*, and US and UK differences such as *in the hospital* and *in hospital*, or *go to college* and *go to university*"
    ],
    learn:[
     {h:"No article is a real choice", body:[
@@ -364,7 +364,7 @@ ICA.addUnit({
    hook:{q:"What is the difference between *I have few friends here* and *I have a few friends here*?", options:["None. The meaning is the same.","*Few* means almost none (a negative feeling). *A few* means some (a positive feeling).","*Few* is British and *a few* is American.","*A few* means exactly three."], answer:1, reveal:"**Few** is “not many,” and the speaker sounds disappointed. **A few** is “some,” and the speaker sounds pleased. One small word *a* changes the attitude. The same pair exists for *little* and *a little*. This lesson sorts out the quantifiers and the other words that stand before nouns."},
    goals:[
      "Match quantifiers to count, noncount and both kinds of noun (*many, much, a lot of, some*)",
-     "Explain *few / a few* and *little / a little*",
+     "Explain the difference between *few* and *a few*, and between *little* and *a little*",
      "Use *some* and *any* by meaning, not by the rule “positive and negative”",
      "Use *each, every, all, both, whole* and the order of words before a noun"
    ],
@@ -379,18 +379,18 @@ ICA.addUnit({
     ]},
     {h:"Few, a few, little and a little", body:[
       "These four words are about small amounts. The article *a* changes the attitude as well as the number.",
-      {table:[["","Count nouns","Noncount nouns"],["Not many / not much (a problem)","*few* : *Few people came.*","*little* : *There is little hope.*"],["Some (enough, a positive view)","*a few* : *A few people came.*","*a little* : *Add a little salt.*"],["Very small","*very few* : *Very few people came.*","*very little* : *There is very little time.*"],["Larger than expected","*quite a few, a good few* (UK)","*quite a lot of, a good deal of*"]]},
+      {table:[["","Count nouns","Noncount nouns"],["Not many / not much (a problem)","*few*, as in *Few people came.*","*little*, as in *There is little hope.*"],["Some (enough, a positive view)","*a few*, as in *A few people came.*","*a little*, as in *Add a little salt.*"],["Very small","*very few*, as in *Very few people came.*","*very little*, as in *There is very little time.*"],["Larger than expected","*quite a few, a good few* (UK)","*quite a lot of, a good deal of*"]]},
       "Compare: *I have a few friends here, so I am not lonely.* and *I have few friends here, so I am lonely.* The number may be the same. The speaker’s feeling is different. *Few* and *little* are formal in many places. In ordinary speech, people often say *not many* and *not much*, or *hardly any*.",
       "*Quite a few* means a fairly large number, not a small one: *Quite a few people came* means a good turnout. And *only a few* is small: *Only a few came.*",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
       "Japanese 少し (*sukoshi*, “a little, a few”) is close to *a little* and *a few*: it is neutral or positive. The English words for the negative view, *few* and *little*, are closer to 少ない (*sukunai*, “few, not much”). So 友達が少しいます (*tomodachi ga sukoshi imasu*) is *I have a few friends*, and 友達が少ない (*tomodachi ga sukunai*) is *I have few friends*. ほとんどいません (*hotondo imasen*, “there are hardly any”) is stronger: *I have hardly any friends*. This pair helps many learners.",
       {h:"Less and fewer"},
-      "Traditional advice: *fewer* for count nouns (*fewer mistakes*), *less* for noncount (*less time*). Careful writing keeps this. In speech people often use *less* for count nouns, and supermarket signs may say *10 items or less*. Use *fewer* in formal writing."
+      "Traditional advice says to use *fewer* with count nouns (*fewer mistakes*) and *less* with noncount nouns (*less time*). Careful writing keeps this. In speech people often use *less* for count nouns, and supermarket signs may say *10 items or less*. Use *fewer* in formal writing."
     ]},
     {h:"Some and any", body:[
       "Many books say: “*Some* is for positive sentences, *any* is for negative sentences and questions.” It is a useful first rule, but it is not accurate. What matters is meaning.",
-      {table:[["Word","Typical use","Examples that break “positive / negative”"],["*some*","Positive statements; offers and requests that expect “yes”","*Would you like some tea? Can I have some water?* (questions)"],["*any*","Negatives, ordinary questions, *if* clauses, words such as *hardly* and *without*","*I don’t have any. Do you have any questions? If you have any problems, call me. She left without any money.*"],["*any* (free choice)","Any one you like","*You can take any book. Any day is fine.* (positive)"]]},
+      {table:[["Word","Typical use","Examples that break the “positive and negative” rule"],["*some*","Positive statements; offers and requests that expect “yes”","*Would you like some tea? Can I have some water?* (questions)"],["*any*","Negatives, ordinary questions, *if* clauses, words such as *hardly* and *without*","*I don’t have any. Do you have any questions? If you have any problems, call me. She left without any money.*"],["*any* (free choice)","Any one you like","*You can take any book. Any day is fine.* (positive)"]]},
       "Look at the questions. *Do you have any questions?* is a neutral question: the speaker does not know the answer. *Would you like some coffee?* is an offer. The speaker expects or hopes for “yes.” That is why we say *some*. The same happens in a request (*Could I have some more rice?*).",
       "*Any* has a second meaning, **free choice**. *Any student can apply* means every student can. *You can ask any question* means it does not matter which. This meaning works in positive sentences. In speech, *any* is often stressed in this meaning: *ANY day is fine.*",
       "*Some* refers to an amount or number that the speaker does not state: *I need some help. Some students were late.* With singular count nouns, *some* can show that the speaker does not know or care about the identity: *Some guy called* (informal). *Some of the* + noun is a part of a known set: *some of the students*.",
@@ -432,7 +432,7 @@ ICA.addUnit({
       ["He has exactly three friends, which is a small number.","*Few* does not give a number."],
       ["He has quite a lot of friends, but they are busy.","That would be *quite a few*."],
       ["He has only a small number, and he sees this as a problem.","Right. *Few* is negative in feeling. *A few* would sound positive."],
-      ["He has no friends at all in the city.","*No friends* would be *none*. *Few* means not many."]
+      ["He has no friends at all in the city.","That would be *no friends*. *Few* means not many."]
     ]),
     {id:"e5u9-l4-x3", type:"match", q:"Match each sentence to the reason for the choice of *some* or *any*.", pairs:[
       ["Would you like some tea?","An offer that expects “yes”","*Some* is normal in offers and requests."],
@@ -457,7 +457,7 @@ ICA.addUnit({
       ["“We have a few time before the train.”","*A few* is for count nouns. Use *a little time*."]
     ]),
     {id:"e5u9-l4-x7", type:"number", q:"How many of these quantifiers can go with a **noncount** noun such as *water*? *much, many, a little, a few, a lot of, several, less, fewer*", answer:4, tol:0, unit:"words", why:"*Much, a little, a lot of* and *less* go with noncount nouns. *Many, a few, several* and *fewer* need plural count nouns.", wrongs:[{v:3, tol:0, why:"This leaves one out. *A lot of* goes with both kinds."},{v:5, tol:0, why:"This includes a count-only word. *Several* and *fewer* need plural count nouns."}], hint2:"Say each one with *water*: *much water*, *several water*."},
-    {id:"e5u9-l4-x8", type:"explain", q:"A student says: “My book says *some* is for positive sentences and *any* is for negatives. But a waiter asked me *Would you like some coffee?* That is a question!” Explain what you would tell the student.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what the real contexts are for *some* and *any*, and give an example of each.", model:"The book gives a first rule that is not complete. *Any* is common in negatives, neutral questions and *if* sentences, such as *Do you have any questions?* But *some* is normal in offers and requests when the speaker expects or hopes for “yes”: *Would you like some coffee?* *Any* can also be positive when it means free choice: *Any day is fine.* So the rule depends on the meaning of the sentence, and positive or negative form is only a rough guide.", points:["Says that the positive/negative rule is only a rough guide", "Explains that offers and requests take some", "Explains that neutral questions, negatives and if-clauses take any", "Mentions free-choice any, or gives a correct example"]}
+    {id:"e5u9-l4-x8", type:"explain", q:"A student says: “My book says *some* is for positive sentences and *any* is for negatives. But a waiter asked me *Would you like some coffee?* That is a question!” Explain what you would tell the student.", size:"3–5 sentences", prompt:"I would say: …", hint:"Say what the real contexts are for *some* and *any*, and give an example of each.", model:"The book gives a first rule that is not complete. *Any* is common in negatives, neutral questions and *if* sentences, such as *Do you have any questions?* But *some* is normal in offers and requests when the speaker expects or hopes for “yes”: *Would you like some coffee?* *Any* can also be positive when it means free choice: *Any day is fine.* So the rule depends on the meaning of the sentence, and positive or negative form is only a rough guide.", points:["Says that the positive and negative rule is only a rough guide", "Explains that offers and requests take some", "Explains that neutral questions, negatives and if-clauses take any", "Mentions free-choice any, or gives a correct example"]}
    ],
    apply:{
     intro:"These tasks use real texts and COCA, a free collection of real American English. COCA at english-corpora.org is free with a registered account, and daily search limits apply.",
@@ -473,7 +473,7 @@ ICA.addUnit({
        "Find one that does not fit the “positive and negative” rule, and copy it."
      ], write:"My underlined words… their contexts… The one that breaks the rule…"}
     ],
-    proof:"A list of COCA lines for *few / a few* with notes on attitude, and a table of *some* and *any* contexts from your text."
+    proof:"A list of COCA lines for *few* and *a few* with notes on attitude, and a table of *some* and *any* contexts from your text."
    },
    read:[
     {book:"eling", where:"Background reading: the Syntax chapter, section “Functional categories”", note:"Look for how the book describes determiners as a closed category of small words that stand before nouns."},
@@ -505,7 +505,7 @@ ICA.addUnit({
     ]},
     {h:"Common errors and kind explanations", body:[
       "These patterns are common for learners whose first language has no articles, such as Japanese. Each one has a reason, and the reason is the best thing to share. Give the explanation as well as the correction.",
-      {table:[["Learner sentence","What is going on","A short explanation"],["*I like dog.*","In many languages, such as Japanese, the noun has no number.","“For dogs in general, English uses the plural: *I like dogs*.”"],["*I have cat.*","The count noun has no word before it.","“One cat: *a cat*. Two or more: *cats*.”"],["*He is teacher.*","Job names take no article in many languages.","“A job is a kind of person, so use *a*: *a teacher*.”"],["*I need an advice.* / *informations*","The noun is noncount in English.","“Use *some advice* or *a piece of advice*.”"],["*The Japanese people like the rice.*","Too much *the* for a general idea.","“You mean people and rice in general: *Japanese people like rice*.”"],["*I went to the school to study.*","The place and the purpose are mixed up.","“For the purpose, no article: *go to school*.”"],["*Please open window.*","The listener can see which window.","“You both know which one: *the window*.”"]]},
+      {table:[["Learner sentence","What is going on","A short explanation"],["*I like dog.*","In many languages, such as Japanese, the noun has no number.","“For dogs in general, English uses the plural: *I like dogs*.”"],["*I have cat.*","The count noun has no word before it.","“One cat: *a cat*. Two or more: *cats*.”"],["*He is teacher.*","Job names take no article in many languages.","“A job is a kind of person, so use *a*: *a teacher*.”"],["*I need an advice.* or *many informations*","The noun is noncount in English.","“Use *some advice* or *a piece of advice*.”"],["*The Japanese people like the rice.*","Too much *the* for a general idea.","“You mean people and rice in general: *Japanese people like rice*.”"],["*I went to the school to study.*","The place and the purpose are mixed up.","“For the purpose, no article: *go to school*.”"],["*Please open window.*","The listener can see which window.","“You both know which one: *the window*.”"]]},
       "Notice the last two rows. Some errors are *missing* articles, and some are *extra* ones. Many learners know that *the* is important and then use it too much. This is a normal stage. It shows that the learner is working on the system.",
       {tip:"Praise the correct part first: “Your idea is right. English wants a plural here.” Learners who feel safe notice patterns faster, and they take risks."},
       "Do not tell a learner that speakers of a language without articles “cannot” learn them. That is false and discouraging. They can, with time, noticing and feedback.",
@@ -523,7 +523,7 @@ ICA.addUnit({
         "**Count test:** “Can you say *two* ___? If yes, it needs *a/an* (one) or *-s* (more than one).”",
         "**Sound rule:** “Say it aloud. A vowel sound takes *an*: *an hour*, *a university*.”"
       ]},
-      "Give one or two explanations at a time, with a model sentence. Then give the learner a chance to produce a sentence of their own. Corrections work best when the learner writes first and you comment, or when you repeat it back correctly in conversation, a **recast** (*I like dog.* → *Oh, you like dogs? Me too.*).",
+      "Give one or two explanations at a time, with a model sentence. Then give the learner a chance to produce a sentence of their own. Corrections work best when the learner writes first and you comment, or when you repeat it back correctly in conversation, a **recast**. The learner says *I like dog*, and you answer *Oh, you like dogs? Me too.*",
       {h:"Plan what to teach"},
       {list:[
         "**First:** count and noncount, and the plural for general statements. These errors change the meaning most often.",
@@ -573,8 +573,8 @@ ICA.addUnit({
       {t:"Underline every noun in a sentence.", why:"You need to see them all before you can check them."},
       {t:"Ask: count or noncount?", why:"Question 1 decides if a singular needs a word before it."},
       {t:"Ask: particular, or in general?", why:"General statements use the plural or noncount with no article. Particular nouns go on to the next question."},
-      {t:"Ask: can the listener identify it? Choose the or a/an.", why:"The last question sets the choice for a particular noun."},
-      {t:"Check the sound of a/an, and look up any doubt in a dictionary.", why:"The final check catches *a university* and *an hour*."}
+      {t:"Ask: can the listener identify it? Choose *the* or *a/an*.", why:"The last question sets the choice for a particular noun."},
+      {t:"Check the sound for *a* or *an*, and look up any doubt in a dictionary.", why:"The final check catches *a university* and *an hour*."}
     ]},
     M("e5u9-l5-x6","Which statement about learners whose first language has no articles is the most accurate?",2,[
       ["Their language has no way at all to show what the listener knows.","Languages without articles use other means, such as word order, particles or words like *that*."],
@@ -695,7 +695,7 @@ ICA.addUnit({
      ["“Two experiences” and “three experiences”","Both are count uses."],
      ["“ten years of experience” and “an amazing experience”","Right. The first is skill over time and the second is one event."],
      ["“an experience” and “a experience”","The second has the wrong article. Neither shows a noncount sense."],
-     ["“more experience” and “too much experience” of teaching","Both are noncount uses."]]),
+     ["“more experience” and “too much experience”","Both are noncount uses."]]),
    Q("e5u9-q06","e5u9-l1",2,"Why is “The news are bad” wrong?",2,[
      ["*News* is a verb here, so it cannot be the subject.","It is a noun."],
      ["*News* is plural, so the problem is the article *the*.","It ends in *-s* but is singular and noncount, and *the* is fine."],
@@ -705,7 +705,7 @@ ICA.addUnit({
      ["Two kinds of beans only.","In a café it usually means cups."],
      ["Two cups or servings of coffee.","Right. A serving makes the drink noun count."],
      ["It is a mistake.","It is normal English."],
-     ["Two shops that sell coffee.","This would need a different context."]]),
+     ["Two stores that sell coffee.","This would need a different context."]]),
    Q("e5u9-q08","e5u9-l1",3,"Kaito writes: “I bought two furnitures.” What is the best correction and reason?",3,[
      ["“I bought two furniture.” Remove the *s* only, because *two* already shows the number.","The number still does not fit a noncount noun."],
      ["“I bought a furniture.” Singular is fine.","*Furniture* does not take *a*."],
@@ -903,7 +903,7 @@ ICA.addUnit({
   ],
   codex:[
    {id:"countability-english", title:"Count and noncount nouns in English", aka:["countable and uncountable nouns","mass nouns","unit nouns"], tags:["grammar","nouns"],
-    summary:"Whether a noun is count or noncount is a grammar fact about the word or sense, shown by a/an, plural -s and much/many.",
+    summary:"Whether a noun is count or noncount is a grammar fact about the word or sense, shown by a/an, plural -s and much or many.",
     levels:{
      starter:[
       "English nouns come in two main groups. A **count noun** can be one or many: *a chair, two chairs*. A **noncount noun** (also called mass or uncountable) has no plural and takes no *a/an*: *furniture, advice, rice*.",
@@ -935,7 +935,7 @@ ICA.addUnit({
       "Use *the* when the noun was mentioned before (*I bought a hat. The hat was cheap.*), when it is clear from the situation (*Please close the door*), when it is unique (*the sun*), or when the rest of the phrase points to one (*the girl who called*).",
       "Use *a/an* for a new singular count noun (*A man called*) and to say what kind of thing something is (*She is a nurse*). The choice of *a* or *an* depends on the **sound** of the next word: *a university, an hour*.",
       "What matters is the **listener’s** knowledge, as the speaker imagines it, not how important the thing is or how well the speaker knows it.",
-      {key:"The: you can identify it. A/an: one, not yet identified. No article: general plural or noncount."}
+      {key:"*The* means you can identify it. *A/an* means one that is not identified yet. No article means a general plural or noncount noun."}
      ],
      builder:[
       "A noun phrase is **definite** when the speaker expects the listener to identify its referent. Reasons include previous mention, shared situation, uniqueness in the context, and specification by modifiers (*the end of the film*). There are also bridging uses: *We stayed at a hotel. The receptionist was kind.*",
@@ -960,13 +960,13 @@ ICA.addUnit({
       "A singular noun can also be general. *The cat is a mammal* is formal or scientific. *A cat is a mammal* defines any one member. *Cats are mammals* is the most common.",
       "Some noun phrases take no article for regular reasons: most names (*Japan, Mount Fuji*), meals (*have breakfast*), transport with *by* (*by bus*), and times (*at night*). Some take *the*: *the Alps, the Pacific, the Philippines*.",
       "Institution nouns such as *school, church, bed, work* and *prison* take no article when they mean the purpose (*go to school*) and *the* when they mean the building (*go to the school*).",
-      {key:"No article is a meaning: in general. Look at whether you mean all of them or particular ones."}
+      {key:"No article has a meaning of its own: “in general.” Ask whether you mean all of them or particular ones."}
      ],
      builder:[
       "**Generic** statements are about a kind and allow exceptions: *Dogs bark.* The three singular and plural forms differ in register and in use. *The* + singular suits species and types (*The tiger is endangered*), inventions and instruments (*The telephone changed our lives. She plays the piano*). *A* + singular suits definitions. The plural without article is the usual choice in speech.",
       {table:[["Idea","US","UK"],["patient","*in the hospital*","*in hospital*"],["student","*go to college*","*go to university*"],["prisoner","*in prison, in jail*","*in prison*"],["weekend","*on the weekend*","*at the weekend*"]]},
       "A common learner error is *the* before a general noun: *The life is hard.* A general statement uses no article: *Life is hard.* If the noun is specific (*the life of a sailor*), use *the*.",
-      "Compare institution phrases with and without the article: *at school / at the school, in bed / on the bed, in prison / at the prison*."
+      "Compare institution phrases with and without the article: *at school* and *at the school*, *in bed* and *on the bed*, *in prison* and *at the prison*."
      ],
      pro:[
       "Many formal analyses treat generic sentences as containing a silent generic operator. Generic sentences tolerate exceptions in a way that universal quantification does not: *Mosquitoes carry malaria* is true, although most mosquitoes do not. Bare plurals and bare mass nouns are the unmarked generic forms in English, while *the* + singular is restricted to **kind-denoting** nouns, which is why *The cat is on the sofa* is not generic and *The dodo is extinct* is generic.",
@@ -994,7 +994,7 @@ ICA.addUnit({
      pro:[
       "*Any* is a **polarity-sensitive** item. Its distribution includes negation, interrogatives, conditionals, comparatives, and the scope of words such as *hardly, without* and *before*. A second use, **free-choice** *any*, occurs in modal and generic contexts (*Any student can apply*). Semantic theories explain these facts in terms of entailment and scale. Pedagogic rules that set *some* against *any* as positive and negative miss the offer, request and free-choice uses.",
       "The attitude contrast between *few* and *a few* is a matter of interpretation rather than quantity. Both can denote similar numbers. *Few* focuses attention on the shortfall (fewer than expected or hoped), while *a few* focuses on the ones that exist. Studies of quantifier meaning discuss this as a regular pragmatic effect.",
-      "*Less* with count nouns has a long history in English, and the *fewer*/*less* rule is a prescriptive tradition that goes back to a usage comment in the 1700s. Many descriptive grammars treat both as standard in different contexts. A style guide or exam may still require *fewer*."
+      "*Less* with count nouns has a long history in English, and the rule on *fewer* and *less* is a prescriptive tradition that goes back to a usage comment in the 1700s. Many descriptive grammars treat both as standard in different contexts. A style guide or exam may still require *fewer*."
      ]},
     related:["countability-english","articles-english","small-words-english"], read:[{book:"eling", where:"The Syntax chapter, section “Functional categories”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"},{t:"Merriam-Webster", url:"https://www.merriam-webster.com/"}], checked:"2026-11"},
@@ -1017,7 +1017,7 @@ ICA.addUnit({
      pro:[
       "Research on second language acquisition reports that learners with article-less first languages often show lasting variability with articles, including cases where they know the rule and still omit or misuse the article in fast production. Several explanations are discussed: the transfer of the first language’s features, the difficulty of the semantic distinction of definiteness and specificity, and the low salience of the unstressed article. Do not treat any one of these as settled.",
       "In feedback, direct correction, recasts and metalinguistic explanation have all been studied, and results depend on the learner, the task and the target. A reasonable course of action for teachers is to give brief explanations, give many examples from real texts, and revisit the same patterns over time.",
-      "Cautions: avoid claims about Japanese speakers as a group. Many learners from Japan use articles accurately, and errors differ by proficiency, task and text type. Treat error lists as common patterns, not predictions."
+      "Avoid claims about Japanese speakers as a group. Many learners from Japan use articles accurately, and errors differ by proficiency, task and text type. Treat error lists as common patterns, not predictions."
      ]},
     related:["articles-english","countability-english","generic-reference-english"], read:[{book:"eling", where:"The Syntax chapter, section “Functional categories”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"}

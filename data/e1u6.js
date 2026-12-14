@@ -133,7 +133,7 @@ ICA.addUnit({
       {t:"It can be read through the NDL’s transmission service: online after logging in as a registered user, or at a participating library", ok:true, why:"The NDL’s transmission services (送信サービス) send digitized material to participating libraries and to fully registered users. At present, only people living in Japan can be fully registered. Items anyone can read are marked as readable without login (ログインなしで閲覧可能)."},
       {t:"Anyone can read it online without logging in", why:"Items anyone can read are marked ログインなしで閲覧可能 (readable without login). 送信サービス items need a login or a participating library."},
       {t:"It can only be read inside the National Diet Library", why:"Items limited to the NDL buildings are marked 国立国会図書館内限定."},
-      {t:"It must be bought from a bookshop", why:"The marking is about the NDL’s digital services, not about buying the book."}
+      {t:"It must be bought from a bookstore", why:"The marking is about the NDL’s digital services, not about buying the book."}
     ]}
    ],
    apply:{intro:"You need a phone or computer with internet access. Everything here is free.", tasks:[
@@ -817,7 +817,7 @@ ICA.addUnit({
     summary:"The main kinds of Japanese academic text (論文, レポート, 新書, 白書, 学術雑誌, 紀要), how each is checked, and a reading order that saves time.",
     levels:{
      starter:[
-      "Japanese academic reading lists mix several kinds of text. Knowing which kind you hold tells you how to read it and how much weight it can carry, like knowing whether a map is a tourist leaflet or a survey map.",
+      "Japanese academic reading lists mix several kinds of text. Knowing which kind you hold tells you how to read it and how much weight it can carry, like knowing whether a map is a tourist brochure or a survey map.",
       {list:[
         "**論文** (*ronbun*): a research paper, in a journal or bulletin, or a thesis.",
         "**新書** (*shinsho*): a short paperback by a specialist for general readers: a good first read.",

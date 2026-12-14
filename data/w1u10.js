@@ -290,7 +290,7 @@ ICA.addUnit({
       {t:"Not for people who need step-free access: there are six steps at the door.", b:0, why:"It tells one kind of reader exactly why to look elsewhere."},
       {t:"We didn’t try the children’s menu.", b:0, why:"It shows where the review stops, so parents know to look further."},
       {t:"Amazing!!!!!", b:1, why:"It states a feeling with no reason or detail."},
-      {t:"The box arrived late, but that was the delivery company, not the shop.", b:0, why:"It separates bad luck from the thing being reviewed."},
+      {t:"The box arrived late, but that was the delivery company, not the store.", b:0, why:"It separates bad luck from the thing being reviewed."},
       {t:"Everything was perfect in every way.", b:1, why:"It gives no details and no drawback. Readers can’t check it or use it."},
       {t:"Comfortable for long calls, but thin sound for music.", b:0, why:"It is a balanced judgment that helps two kinds of reader."}]},
     {id:"w1u10-l2-x5", after:7, type:"mcq", q:"In which case should a reviewer add a disclosure?", options:[
@@ -300,7 +300,7 @@ ICA.addUnit({
       {t:"She used the blender every day for a month, so she knows it very well", why:"That is useful to say, but it isn’t a connection to the seller."}]},
     {id:"w1u10-l2-x6", after:7, type:"mcq", q:"Which of these is a **fake review**?", options:[
       {t:"A customer who had a slow meal writes a calm, detailed two-star review", why:"It is an honest opinion from a real customer, even if it is negative."},
-      {t:"A customer updates her review after the shop fixed a problem", why:"Updating a review is fair and helpful."},
+      {t:"A customer updates her review after the store fixed a problem", why:"Updating a review is fair and helpful."},
       {t:"A friend of the owner posts five stars for a restaurant she has never visited", ok:true, why:"She didn’t use it, and she hides her link to the owner."},
       {t:"A reviewer says at the top that she got a free sample", why:"That is an honest disclosure, not a fake."}]},
     {id:"w1u10-l2-x7", after:8, type:"spot", q:"Tap the parts of this critical review that are unfair.", ask:"unfair", parts:[
@@ -319,7 +319,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
-      {t:"Post one useful review", how:["Choose something you really used: a product, an app, a shop, a book or a course.","Write a verdict, three criteria with details, a drawback and who it suits.","If you have any connection to the seller, disclose it at the top.","Post it where it will help, if you want to. Check the site’s rules first."]},
+      {t:"Post one useful review", how:["Choose something you really used: a product, an app, a store, a book or a course.","Write a verdict, three criteria with details, a drawback and who it suits.","If you have any connection to the seller, disclose it at the top.","Post it where it will help, if you want to. Check the site’s rules first."]},
       {t:"Read before you buy", how:["Before your next purchase, read five reviews as an editor.","Note which one helped most, and why."]},
       {t:"Reflect", how:["Was it harder to find the details or the drawback?","How did writing a review change the way you read other people’s reviews?"]}
      ],
@@ -344,7 +344,7 @@ ICA.addUnit({
     {h:"One claim, stated early", body:[
       "An opinion piece makes one main claim, and states it in the first two or three sentences. Many newspaper readers scan, just as email readers do.",
       "Imagine the city plans to remove 12 old trees on Harbor Road to make room for 20 parking spaces. Hiroshi wants to argue against it.",
-      {ex:"Harbor Road has been part of my life for 30 years. I remember walking there with my grandmother. There are many things to think about in a city, such as parking, shops, buses, schools and safety. Some people say one thing and some say another. In this letter I would like to share some thoughts.", label:"Before: no claim yet"},
+      {ex:"Harbor Road has been part of my life for 30 years. I remember walking there with my grandmother. There are many things to think about in a city, such as parking, stores, buses, schools and safety. Some people say one thing and some say another. In this letter I would like to share some thoughts.", label:"Before: no claim yet"},
       {ex:"Your article on Monday reported that the city will remove 12 old trees on Harbor Road to make 20 parking spaces. The council should keep the trees and find parking elsewhere.", label:"After: the claim in the second sentence"},
       "The first version is warm, but after five sentences the reader still doesn’t know what Hiroshi thinks. The second names what the letter answers and states the claim. His 30 years on Harbor Road can still come later, as one short line that shows why he knows the street."
     ]},
@@ -380,8 +380,8 @@ ICA.addUnit({
     ]},
     {h:"The other side, fairly", body:[
       "When you state the other side, state its strongest version. That is a **[[steelman]]**. Its opposite, a weak or extreme version that is easy to knock down, is a **[[straw-man|straw man]]**.",
-      {ex:"Straw man: Supporters of the parking plan don’t care about trees at all.\nSteelman: Shop owners on Harbor Road say customers can’t find parking, and some shops are losing business.", label:"Two ways to state the other side"},
-      "Then answer it. You can admit what is true in it (a **[[concession]]**) and then show why your claim still holds (a **[[rebuttal]]**): “Parking is a real problem for the shops. But the new garage on Fifth Street, two minutes away, is half empty on weekdays.”",
+      {ex:"Straw man: Supporters of the parking plan don’t care about trees at all.\nSteelman: Store owners on Harbor Road say customers can’t find parking, and some stores are losing business.", label:"Two ways to state the other side"},
+      "Then answer it. You can admit what is true in it (a **[[concession]]**) and then show why your claim still holds (a **[[rebuttal]]**): “Parking is a real problem for the stores. But the new garage on Fifth Street, two minutes away, is half empty on weekdays.”",
       "Answering is the important step. In 1999, the communication researcher Daniel O’Keefe reviewed many studies. On topics other than advertising, messages that raised the other side **and answered it** were more persuasive than one-sided messages. Messages that raised it without answering were less persuasive. The Codex entry {{answering-objections|Answering objections}} has the details.",
       {tip:"A test for fairness: would a person who disagrees with you say, “Yes, that is our argument”? If not, you are answering a straw man."}
     ]},
@@ -393,14 +393,14 @@ ICA.addUnit({
     {h:"Cool a hot paragraph", body:[
       {h:"Your turn 2"},
       "Use paper or a notes app. Here is a paragraph from a letter, and the facts behind it.",
-      {ex:"Anyone who supports this parking plan obviously hates trees and only cares about their cars. The council has been bought by the shop owners. Destroying our beautiful street for a few lazy drivers is insane.", label:"The paragraph"},
-      {list:["The plan removes 12 trees to make 20 parking spaces.","Shop owners say their customers can’t find parking.","The trees are about 40 years old, and two of them shade the only bus stop on the street.","A parking garage two minutes away is often half empty on weekdays."]},
+      {ex:"Anyone who supports this parking plan obviously hates trees and only cares about their cars. The council has been bought by the store owners. Destroying our beautiful street for a few lazy drivers is insane.", label:"The paragraph"},
+      {list:["The plan removes 12 trees to make 20 parking spaces.","Store owners say their customers can’t find parking.","The trees are about 40 years old, and two of them shade the only bus stop on the street.","A parking garage two minutes away is often half empty on weekdays."]},
       "Rewrite it in three or four sentences. State the other side as a steelman, answer it with the facts, and keep a firm, fair tone.",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Shop owners say their customers can’t find parking, and that is a real problem for small businesses. But the plan would remove 12 trees that are about 40 years old, two of which shade the street’s only bus stop, to gain 20 spaces. The garage two minutes away is often half empty on weekdays. Better signs to the garage would help the shops without losing the trees.", label:"A model rewrite"},
-      {list:["**The shop owners’ point is stated fairly** and called real.","**The facts carry the force:** 12 trees, 40 years, the bus stop, 20 spaces.","**The motives and insults are gone.** No one is said to hate trees or to be bought.","**It ends with a solution**, which is harder to dismiss than an attack."]}
+      {ex:"Store owners say their customers can’t find parking, and that is a real problem for small businesses. But the plan would remove 12 trees that are about 40 years old, two of which shade the street’s only bus stop, to gain 20 spaces. The garage two minutes away is often half empty on weekdays. Better signs to the garage would help the stores without losing the trees.", label:"A model rewrite"},
+      {list:["**The store owners’ point is stated fairly** and called real.","**The facts carry the force:** 12 trees, 40 years, the bus stop, 20 spaces.","**The motives and insults are gone.** No one is said to hate trees or to be bought.","**It ends with a solution**, which is harder to dismiss than an attack."]}
     ]},
     {h:"Read an opinion piece closely", body:[
       {h:"Your turn 3"},
@@ -505,7 +505,7 @@ ICA.addUnit({
       "Customs differ between countries and fields. In some, a cover letter is formal and short; in others, it is warmer and a little longer. If you can, look at an example from the same country and field, or ask someone who works there."
     ]},
     {h:"Before and after: a body paragraph", body:[
-      "Sofía is applying for a customer support job at an online shop that sells bike parts. The posting asks for someone who can “solve customer problems by email, quickly and kindly.”",
+      "Sofía is applying for a customer support job at an online store that sells bike parts. The posting asks for someone who can “solve customer problems by email, quickly and kindly.”",
       {ex:"I am a hard-working, motivated team player with excellent communication skills and a passion for customer service. I believe I would be a great fit for your company.", label:"Before"},
       {ex:"Your posting asks for someone who can solve customer problems by email. At the hotel front desk where I work now, I answer about 30 guest emails a day. Last year I wrote reply templates for our ten most common questions, and our average reply time fell from one day to about four hours.", label:"After"},
       "The first paragraph could be about anyone, for any job. Every word in it is a claim with no proof. The second names the employer’s need, then gives two pieces of evidence: what Sofía does every day, and one result with numbers. It doesn’t need the words “hard-working” or “excellent.” The reader can see it."
@@ -553,14 +553,14 @@ ICA.addUnit({
     ]},
     {h:"Fix an opening and a closing", body:[
       {h:"Your turn 3"},
-      "Use paper or a notes app. Here are the first and last paragraphs of Diego’s letter for a job as a library assistant. He has worked for two years at a bookshop, where he runs a children’s story hour every Saturday.",
+      "Use paper or a notes app. Here are the first and last paragraphs of Diego’s letter for a job as a library assistant. He has worked for two years at a bookstore, where he runs a children’s story hour every Saturday.",
       {ex:"To whom it may concern,\n\nMy name is Diego and I am writing this letter to apply for a job at your organization. I am a passionate, hard-working person who loves books and I think I would be perfect for this role.\n\n…\n\nI really need this job because my rent is going up. I hope to hear from you soon. Sorry for the long letter.", label:"Diego’s opening and closing"},
       "Mark every phrase that is empty, about Diego’s needs, or unnecessary. Then rewrite both paragraphs. Use the posting’s contact name, Mr. Lee, and the job title, Library Assistant.",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Dear Mr. Lee,\n\nI am applying for the Library Assistant position. For two years I have worked at a bookshop, where I help customers find books and run a children’s story hour every Saturday.\n\n…\n\nI have attached my résumé, and I would be glad to talk about the position. Thank you for your time.", label:"A model rewrite"},
-      {list:["**A named person** replaces “To whom it may concern.”","**“My name is” is gone.** The signature gives his name.","**The job title** replaces “a job at your organization.”","**Proof replaces “passionate” and “perfect”:** two years at a bookshop and a weekly story hour.","**The rent is gone.** It is true, and it matters to Diego, but it gives the employer no reason to hire him.","**The apology is gone.** If the letter is too long, cut it; don’t apologize for it."]}
+      {ex:"Dear Mr. Lee,\n\nI am applying for the Library Assistant position. For two years I have worked at a bookstore, where I help customers find books and run a children’s story hour every Saturday.\n\n…\n\nI have attached my résumé, and I would be glad to talk about the position. Thank you for your time.", label:"A model rewrite"},
+      {list:["**A named person** replaces “To whom it may concern.”","**“My name is” is gone.** The signature gives his name.","**The job title** replaces “a job at your organization.”","**Proof replaces “passionate” and “perfect”:** two years at a bookstore and a weekly story hour.","**The rent is gone.** It is true, and it matters to Diego, but it gives the employer no reason to hire him.","**The apology is gone.** If the letter is too long, cut it; don’t apologize for it."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["One letter for every job","Match your evidence to this posting’s needs"],["Repeating the whole résumé","Choose two or three experiences and show why they matter"],["Empty claims: “hard-working,” “passionate”","Proof points: numbers, results, examples"],["Writing about what you need","Write about what you can do for them"],["Stretching titles, numbers or dates","Keep every fact exact"],["Ending with “Hope to hear from you”","Say that your résumé is attached and when you are free, and thank the reader"]]}
@@ -956,7 +956,7 @@ ICA.addUnit({
       {t:"Say the delivery was late, and judge the lamp itself", ok:true, why:"It separates bad luck from the thing being reviewed."},
       {t:"One star, because the whole experience was bad", why:"That punishes the lamp for the delivery company’s delay."},
       {t:"Nothing about the delivery", why:"Readers may want to know; just say whose problem it was."},
-      {t:"That the shop is dishonest", why:"A late delivery is no evidence of dishonesty."}]},
+      {t:"That the store is dishonest", why:"A late delivery is no evidence of dishonesty."}]},
     {id:"w1u10-q11", lesson:"w1u10-l2", level:3, q:"Elif’s uncle owns a new bakery. She has bought bread there twice, paid full price, and liked it. She wants to post a review. What is the most honest choice?", options:[
       {t:"Post five stars and say nothing about her uncle, because she paid", why:"Paying doesn’t remove the family link. Readers should know."},
       {t:"Ask friends who haven’t been there to post reviews too", why:"Reviews from people who didn’t visit are fake reviews."},
@@ -965,7 +965,7 @@ ICA.addUnit({
     {id:"w1u10-q12", lesson:"w1u10-l2", level:2, q:"Which sentence criticizes fairly?", options:[
       {t:"“The cashier was clearly lazy and stupid.”", why:"An insult and a guess about a person who could be identified."},
       {t:"“We waited 20 minutes to pay, with only one register open.”", ok:true, why:"Facts about the service that readers can use."},
-      {t:"“This shop is a total scam.”", why:"It makes a serious claim with no evidence."},
+      {t:"“This store is a total scam.”", why:"It makes a serious claim with no evidence."},
       {t:"“They obviously hate their customers.”", why:"It is a guess about feelings."}]},
     {id:"w1u10-q13", lesson:"w1u10-l2", level:1, q:"What is a fake review?", options:[
       {t:"Any negative review", why:"Honest negative reviews are real reviews."},
@@ -992,11 +992,11 @@ ICA.addUnit({
       {t:"“Plastic has been part of our lives for a very long time now.”", why:"It gives background, not news."},
       {t:"“Many people have opinions about plastic.”", why:"It is vague, and it is not timely."},
       {t:"“I have always disliked plastic bags.”", why:"It states a feeling, not a reason to publish now."}]},
-    {id:"w1u10-q18", lesson:"w1u10-l3", level:3, q:"Rosa’s letter argues for a car-free day downtown. Her draft ignores the shop owners who fear losing customers. What should she add?", options:[
-      {t:"A line saying the shop owners only care about their own money", why:"It guesses at motives, so it is a straw man."},
+    {id:"w1u10-q18", lesson:"w1u10-l3", level:3, q:"Rosa’s letter argues for a car-free day downtown. Her draft ignores the store owners who fear losing customers. What should she add?", options:[
+      {t:"A line saying the store owners only care about their own money", why:"It guesses at motives, so it is a straw man."},
       {t:"Nothing: mentioning the other side helps them", why:"Leaving it out makes the letter one-sided, and raising it without answering would be worse."},
       {t:"Three more reasons for her side", why:"More reasons don’t answer the strongest objection."},
-      {t:"The shop owners’ concern, stated fairly and answered", ok:true, why:"A steelman with an answer is more persuasive than ignoring the other side."}]},
+      {t:"The store owners’ concern, stated fairly and answered", ok:true, why:"A steelman with an answer is more persuasive than ignoring the other side."}]},
     {id:"w1u10-q19", lesson:"w1u10-l3", level:2, q:"Which sentence uses loaded language?", options:[
       {t:"“The plan would close the pool on weekdays.”", why:"It is a plain description."},
       {t:"“About 300 children use the pool in those months.”", why:"It gives a number in plain words, with no loaded words."},
@@ -1004,7 +1004,7 @@ ICA.addUnit({
       {t:"“The council should keep weekday hours.”", why:"It makes a firm claim in neutral words."}]},
     {id:"w1u10-q20", lesson:"w1u10-l3", level:2, q:"What does a concession do in an opinion piece?", options:[
       {t:"It asks readers to act", why:"That is the ending."},
-      {t:"It admits what is true in the other side before you answer it", ok:true, why:"For example: “Parking is a real problem for the shops. But…”"},
+      {t:"It admits what is true in the other side before you answer it", ok:true, why:"For example: “Parking is a real problem for the stores. But…”"},
       {t:"It gives up your claim", why:"You keep your claim; you only admit a fair point."},
       {t:"It names the source of each fact, such as a report or a city survey", why:"That is attribution, not a concession."}]},
     {id:"w1u10-q21", lesson:"w1u10-l3", level:2, q:"Why does a short letter with one claim often have a better chance of being printed?", options:[

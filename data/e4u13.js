@@ -165,7 +165,7 @@ ICA.addUnit({
     intro:"Test the concept on everyday objects and one real issue. You need only a browser; no accounts or purchases.",
     tasks:[
      {t:"Follow a label", how:[
-       "Find a product at home or in a shop with a sustainability or safety label. Examples are a forest, seafood, fair-trade or electrical safety mark.",
+       "Find a product at home or in a store with a sustainability or safety label. Examples are a forest, seafood, fair-trade or electrical safety mark.",
        "Look up who issues the label: a government, an intergovernmental body, a company or a non-profit? Who sits on its board?",
        "Note what gives it authority (law, expertise, reputation, market power) and who could change its rules."
      ], write:"The label… Who issues it… What gives it authority… Who can change the rules… Who is missing…"},

@@ -493,7 +493,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
-      {t:"Fix real instructions", how:["Find one set of instructions you have used recently: a recipe, a product leaflet, a sign by a machine, a help page.","Mark one step with two actions, one condition or warning that comes too late, and one missing result.","Rewrite those steps."]},
+      {t:"Fix real instructions", how:["Find one set of instructions you have used recently: a recipe, a product manual, a sign by a machine, a help page.","Mark one step with two actions, one condition or warning that comes too late, and one missing result.","Rewrite those steps."]},
       {t:"Write steps someone needs", how:["Think of something people often ask you how to do: at home, at work or in a club.","Do the task slowly and write the steps as you go.","Give the steps to the next person who asks, and notice where they stop."]},
       {t:"Reflect", how:["Which habit from this lesson was hardest: one action per step, conditions first, or saying the result?","What is the most confusing instruction you have ever followed? What would have fixed it?"]}
      ],
@@ -1034,7 +1034,7 @@ ICA.addUnit({
       {t:"Entry is forbidden to all persons at all times.", why:"It says only what not to do, in more words."},
       {t:"Please wait here until your name is called.", ok:true, why:"It tells people what to do."}]},
     {id:"w1u8-q25", lesson:"w1u8-l4", level:3, q:"Sione writes a letter refusing a request for a refund. Which order fits the lesson best?", options:[
-      {t:"The rules for refunds, the history of the shop, then the decision, and the phone number at the end", why:"The decision is hidden after background."},
+      {t:"The rules for refunds, the history of the store, then the decision, and the phone number at the end", why:"The decision is hidden after background."},
       {t:"The phone number, the decision, the options, the reason", why:"The reason should come right after the decision."},
       {t:"The decision, the reason, what the reader can do and by when, where to get help", ok:true, why:"The reader learns where they stand, why, and what to do next."},
       {t:"An apology, a second apology, the options, the decision", why:"A long warm-up delays the news."}]},

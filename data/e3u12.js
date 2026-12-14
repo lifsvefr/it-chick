@@ -87,7 +87,7 @@ ICA.addUnit({
           body:[
             "With a long sentence, find its skeleton first: the topic (〜は), the main verb at the very end, and any connector at the start. Everything in between is detail you can add afterwards.",
             {
-              ex:"駅の近くに先月できた小さな本屋は、本を読みながらコーヒーが飲めるので、学生に人気がある。\n\nSkeleton: 本屋は … 人気がある。(The bookshop is popular.)\nWhich bookshop? 駅の近くに先月できた小さな (the small one that opened near the station last month)\nWhy? 本を読みながらコーヒーが飲めるので (because you can drink coffee while you read)",
+              ex:"駅の近くに先月できた小さな本屋は、本を読みながらコーヒーが飲めるので、学生に人気がある。\n\nSkeleton: 本屋は … 人気がある。(The bookstore is popular.)\nWhich bookstore? 駅の近くに先月できた小さな (the small one that opened near the station last month)\nWhy? 本を読みながらコーヒーが飲めるので (because you can drink coffee while you read)",
               label:"Finding the skeleton"
             },
             {
@@ -112,7 +112,7 @@ ICA.addUnit({
         {
           h:"Answers to Your turn 1",
           body:[
-            "**Answers to Your turn 1.** 1 店は…ある (The shop is still in the same place.) Which shop? The one where my mother worked when she was young. 2 [田中]{たなか}さんは…出た (Tanaka-san ran a marathon.) Which Tanaka-san? The one who runs in the park early every morning. 3 私は…教えてあげた (I told my friend about this app.) Which friend? The one who has just started Japanese. In sentences 1 and 2, everything before the topic is a description of it. In sentence 3 the description comes before 友だち, not before the topic 私, so look for the noun each description ends on."
+            "**Answers to Your turn 1.** 1 店は…ある (The store is still in the same place.) Which store? The one where my mother worked when she was young. 2 [田中]{たなか}さんは…出た (Tanaka-san ran a marathon.) Which Tanaka-san? The one who runs in the park early every morning. 3 私は…教えてあげた (I told my friend about this app.) Which friend? The one who has just started Japanese. In sentences 1 and 2, everything before the topic is a description of it. In sentence 3 the description comes before 友だち, not before the topic 私, so look for the noun each description ends on."
           ]
         },
         {
@@ -239,13 +239,13 @@ ICA.addUnit({
           q:"「駅の近くに先月できた小さな本屋は、本を読みながらコーヒーが飲めるので、学生に人気がある。」 What is popular with students?",
           options:[
             {
-              t:"The small bookshop near the station",
+              t:"The small bookstore near the station",
               ok:true,
-              why:"The skeleton is 本屋は…人気がある. Everything before 本屋 describes which bookshop, and 〜ので gives the reason."
+              why:"The skeleton is 本屋は…人気がある. Everything before 本屋 describes which bookstore, and 〜ので gives the reason."
             },
             {t:"The station", why:"駅 is only part of the description 駅の近くに (near the station). The topic marked by は is 本屋."},
             {t:"Coffee", why:"Coffee is part of the reason (〜ので), not the thing that is popular. Find the topic with は and the verb at the end."},
-            {t:"Reading books", why:"本を読みながら (while reading) is inside the reason. The sentence says the bookshop is popular."}
+            {t:"Reading books", why:"本を読みながら (while reading) is inside the reason. The sentence says the bookstore is popular."}
           ]
         },
         {
@@ -495,7 +495,7 @@ ICA.addUnit({
               list:[
                 "**Topic:** eating lunch alone. The first sentence reports a trend (〜そうだ), not the writer’s view.",
                 "**そう思っていた:** そう points back to [一人]{ひとり}で食べるのはさびしい. The writer used to think so (〜ていた), and no longer does.",
-                "**The turn:** しかし opens paragraph 2. The writer’s view changed when work got busy, and the reasons follow: you can choose the shop, read or think, and you don’t have to worry about anyone (気をつかう).",
+                "**The turn:** しかし opens paragraph 2. The writer’s view changed when work got busy, and the reasons follow: you can choose the store, read or think, and you don’t have to worry about anyone (気をつかう).",
                 "**The concession:** もちろん opens paragraph 3. Lunch with colleagues has good points too.",
                 "**The point:** 大切なのは、どちらか一つに[決]{き}めることではない。その日の気分や[予定]{よてい}に[合]{あ}わせて[選]{えら}べばいいのだ。 Choose to suit the day. The last sentence gives the reason: both kinds of time are needed.",
                 "**Shape:** [尾括型]{びかつがた}. If you stopped after paragraph 2, you would think the writer prefers eating alone. The end corrects that."
@@ -1032,7 +1032,7 @@ ICA.addUnit({
           {
             t:"Solve a real information question",
             how:[
-              "Find a Japanese brochure, schedule, class list or price plan (a website, a leaflet or a photo).",
+              "Find a Japanese brochure, schedule, class list or price plan (a website, a flyer or a photo).",
               "Write a person with three conditions (a day, a time, a budget), like Hiroyuki-san.",
               "Find the right option by crossing out, then check the notes (※, のみ, ただし). Write which word decided it."
             ],
@@ -2088,7 +2088,7 @@ ICA.addUnit({
               ol:[
                 "You are asked the way and need a moment to think.",
                 "You stop a stranger politely to ask something.",
-                "You remind a friend of a shop you both know: “you know, the new one by the station”.",
+                "You remind a friend of a store you both know: “you know, the new one by the station”.",
                 "You soften a mild opinion: “well, it’s not bad”."
               ]
             },
@@ -2171,7 +2171,7 @@ ICA.addUnit({
               ol:[
                 "A colleague invites you to karaoke on Friday, but you have plans.",
                 "A friend asks you to help him move on Sunday, but you have to work.",
-                "A shop assistant suggests a more expensive phone."
+                "A salesclerk suggests a more expensive phone."
               ]
             },
             "A model answer is at the start of the next part."
@@ -2715,7 +2715,7 @@ ICA.addUnit({
           h:"Keigo, set phrases and names",
           body:[
             "**Keigo direction.** [拝見]{はいけん}する is humble ([[kenjougo]]): it is for your own looking. ご[覧]{らん}になる is respectful ([[sonkeigo]]): it is for the other person’s looking. English has one word, “see”, so a translation into English loses who is being raised. A tool or a learner writing Japanese can put the humble verb on the other person, and this lowers them. Unit 10, Lesson 10 practiced these forms ({{keigo-in-practice}}).",
-            "**Set phrases.** [結構]{けっこう}です can mean “that’s fine” or “no, thank you”, and いいです can also be a yes or a no. At a shop counter, when the clerk asks 「[袋]{ふくろ}はご[利用]{りよう}ですか」, 「[結構]{けっこう}です」 is a polite no. The situation decides, and a tool working sentence by sentence can choose the wrong meaning.",
+            "**Set phrases.** [結構]{けっこう}です can mean “that’s fine” or “no, thank you”, and いいです can also be a yes or a no. At a store counter, when the clerk asks 「[袋]{ふくろ}はご[利用]{りよう}ですか」, 「[結構]{けっこう}です」 is a polite no. The situation decides, and a tool working sentence by sentence can choose the wrong meaning.",
             "**Names.** さん and 先生 don’t show gender, and a name in kanji can often be read in several ways, like many kanji words (Unit 8, Lesson 11). A tool may guess “Mr.” for a woman, give the wrong reading, or even translate a name that is also an ordinary word. Ask the person, or check how they write their own name in romaji."
           ]
         },
@@ -2819,7 +2819,7 @@ ICA.addUnit({
             [
               "[袋]{ふくろ}は[結構]{けっこう}です。",
               "A set phrase with two meanings",
-              "[結構]{けっこう}です can mean “that’s fine” or “no, thank you”. At a shop counter it is a polite no."
+              "[結構]{けっこう}です can mean “that’s fine” or “no, thank you”. At a store counter it is a polite no."
             ],
             [
               "ぜひご[覧]{らん}ください。",
@@ -3647,7 +3647,7 @@ ICA.addUnit({
             {
               list:[
                 "**Scoring.** There are three scoring sections, each scored 0–60: Language Knowledge (Vocabulary/Grammar), Reading and Listening. The total is 0–180.",
-                "**Passing scores.** The JLPT’s published pass marks for N3 are at least 95 in total **and** at least 19 in each scoring section. A high total cannot make up for one section below 19.",
+                "**Passing scores.** The JLPT’s published passing scores for N3 are at least 95 in total **and** at least 19 in each scoring section. A high total cannot make up for one section below 19.",
                 "**Missing a section** means you fail, and the score report then shows no scores at all, even for the sections you took.",
                 "**CEFR for reference.** Since the December 2025 test, score reports of people who pass show a CEFR level as reference information. At N3, a total of 95–103 is shown as A2 and 104 or more as B1. It covers reading and listening only, the skills the test measures.",
                 "**Dates.** The JLPT is held in July and December, though some places hold only one of them. Apply through the host institution for your city, which [jlpt.jp](https://www.jlpt.jp/e/) lists, and check its dates and deadlines there."
@@ -4054,7 +4054,7 @@ ICA.addUnit({
           t:"Pleased, because the cake looks so good",
           why:"The cake box is there, but the sigh (ため[息]{いき}) and the unanswered call don’t fit a happy moment."
         },
-        {t:"Angry with the shop because of the cake", why:"Nothing in the story is about the shop. The problem is the person who hasn’t come."},
+        {t:"Angry with the store because of the cake", why:"Nothing in the story is about the store. The problem is the person who hasn’t come."},
         {t:"Relieved, because her friend has just called", why:"She calls and nobody answers (だれも出ない). Nobody has called her."}
       ]
     },
@@ -4760,7 +4760,7 @@ ICA.addUnit({
           why:"[日差]{ひざ}しが強い昼に水をまくと、水がすぐに[蒸発]{じょうはつ}して、かえってむし[暑]{あつ}く[感]{かん}じることがある."
         },
         {t:"The water gets too hot in the midday sun", why:"The text says nothing about the water’s temperature."},
-        {t:"Shops are busy, and the water gets in the way", why:"Shops are not mentioned in the paragraph about timing."},
+        {t:"Stores are busy, and the water gets in the way", why:"Stores are not mentioned in the paragraph about timing."},
         {t:"It wastes too much water on a hot day", why:"The reason given is about evaporation and humidity, not waste."}
       ]
     },
@@ -5247,7 +5247,7 @@ ICA.addUnit({
         },
         {t:"You must buy a membership to read them", why:"The free books are free to read; no purchase is needed."},
         {t:"They exist only at N1 level", why:"They start at the starter level, with many easy books."},
-        {t:"They are only sold as printed books in shops", why:"The free books are on the website, to read online or download as PDFs."}
+        {t:"They are only sold as printed books in stores", why:"The free books are on the website, to read online or download as PDFs."}
       ]
     },
     {
@@ -5523,7 +5523,7 @@ ICA.addUnit({
           why:"The topic is パン屋は and the main verb is at the end. Everything before パン屋 describes which bakery."
         },
         {t:"[祖母]{そぼ}が…[通]{かよ}っている (My grandmother goes there.)", why:"That clause describes the bakery. It is not the main statement."},
-        {t:"[祖母]{そぼ}は…[閉]{し}める (My grandmother will close it.)", why:"The grandmother is not the one closing the shop. が goes with [通]{かよ}っている."},
+        {t:"[祖母]{そぼ}は…[閉]{し}める (My grandmother will close it.)", why:"The grandmother is not the one closing the store. が goes with [通]{かよ}っている."},
         {t:"[近所]{きんじょ}の…パン屋 (A bakery nearby.)", why:"That is only the topic, without the main verb."}
       ]
     },
@@ -5595,7 +5595,7 @@ ICA.addUnit({
       options:[
         {t:"お[疲]{つか}れさまでした。", ok:true, why:"This is the usual reply when a colleague leaves work before you."},
         {t:"いただきます。", why:"That is said before eating."},
-        {t:"いらっしゃいませ。", why:"That welcomes customers into a shop."},
+        {t:"いらっしゃいませ。", why:"That welcomes customers into a store."},
         {t:"はい、[失礼]{しつれい}しました。", why:"That repeats her words and sounds like an apology."}
       ]
     },
@@ -5617,7 +5617,7 @@ ICA.addUnit({
       level:1,
       q:"Which filler points to something the speaker and listener both know (“you know”)?",
       options:[
-        {t:"ほら", ok:true, why:"ほら、駅前の新しい店: “you know, the new shop by the station”."},
+        {t:"ほら", ok:true, why:"ほら、駅前の新しい店: “you know, the new store by the station”."},
         {t:"えーと", why:"えーと is thinking time."},
         {t:"あのう", why:"あのう is polite hesitation, often before a request."},
         {t:"まあ", why:"まあ softens: “well, more or less”."}

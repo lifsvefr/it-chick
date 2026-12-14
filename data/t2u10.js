@@ -95,7 +95,7 @@ ICA.addUnit({
       {code:['a = 1200','b = a * 0.15','print(a - b)'].join("\n"), lang:"py", label:"Before", pylab:"pl-hello"},
       {code:['DISCOUNT_RATE = 0.15','','price = 1200','discount = price * DISCOUNT_RATE','print(price - discount)'].join("\n"), lang:"py", label:"After", pylab:"pl-hello"},
       {ex:"1020.0", label:"What both print", mono:true},
-      "`0.15` is now `DISCOUNT_RATE`, so a reader knows what it is. If the shop changes its discount, you change one line at the top instead of hunting for 0.15 everywhere. And `a` and `b` became `price` and `discount`.",
+      "`0.15` is now `DISCOUNT_RATE`, so a reader knows what it is. If the store changes its discount, you change one line at the top instead of hunting for 0.15 everywhere. And `a` and `b` became `price` and `discount`.",
       {h:"Your turn 3"},
       "This program works out one person’s pay for a few days of work, but its names explain nothing. Type it on the scratch page and run it. You should see `270.0`.",
       {code:['d = 3','h = 7.5','r = 12','print(d * h * r)'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
@@ -177,7 +177,7 @@ ICA.addUnit({
       "One change, three lines of output changed. That is what DRY buys you."
     ]},
     {h:"When not to merge", body:[
-      "DRY can be overdone. Two pieces of code that look alike today may need to change for different reasons tomorrow. Say a shop works out the tax on invoices and the tax on reports with the same formula, but the two rules are set by different people. If you merge them into one function, a change to one rule silently changes the other.",
+      "DRY can be overdone. Two pieces of code that look alike today may need to change for different reasons tomorrow. Say a store works out the tax on invoices and the tax on reports with the same formula, but the two rules are set by different people. If you merge them into one function, a change to one rule silently changes the other.",
       "So ask: is this the **same knowledge**, or does it only look the same? If it is the same rule, give it one home. If it only looks alike, leave the copies.",
       {warn:"A common rule of thumb is to wait until you see the same thing **three** times before you move it into a function. Never twist clear code into a puzzle just to save two lines."}
     ]},

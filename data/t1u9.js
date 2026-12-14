@@ -3266,7 +3266,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       ]
     },
     {id:"t1u9-cp06", lesson:"t1u9-l9", level:2,
-      q:'A shop gives a discount on orders of 50 or more. Ines writes `=IF(B2>50, "Discount", "None")`. What happens for an order of exactly 50, and what is the fix?',
+      q:'A store gives a discount on orders of 50 or more. Ines writes `=IF(B2>50, "Discount", "None")`. What happens for an order of exactly 50, and what is the fix?',
       options:[
         {t:"It shows “Discount”; the formula is correct", why:"50 is not greater than 50, so the condition is FALSE. The formula shows “None”."},
         {t:"It shows an error, because 50 is on the boundary", why:"IF works fine on the boundary. It simply follows the comparison you wrote."},
@@ -4004,7 +4004,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               "**Rows**: the categories to list down the side (Product)",
               "**Columns** (optional): categories across the top (Month)",
               "**Values**: what to calculate (Sum of Amount, or Count of sales)",
-              "**Filters** (optional): only include some records (one shop)"
+              "**Filters** (optional): only include some records (one store)"
             ]
           },
           "Pivot tables don’t change your data; they’re a separate summary you can rearrange freely.",

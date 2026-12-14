@@ -99,7 +99,7 @@ ICA.addUnit({
     {h:"Color constancy", body:[
       "Here is the opposite surprise. A white sheet of paper sends back yellowish light under a warm lamp and bluish light in the shade. Yet you still see it as white. The brain estimates the light in the scene and partly removes it. This is **[[color-constancy|color constancy]]**.",
       "Color constancy helps in daily life: a banana looks yellow at noon and at sunset. But it is not perfect, and cameras don’t have it in the same way. A phone camera guesses the light with its **white balance** setting, and it sometimes guesses wrong. That is why a photo taken under a warm lamp can look orange, even though the room looked normal to you.",
-      "For designers this means two things. Colors in photos are not always the colors of the real object. And a printed piece should be checked in the kind of light where people will see it: a shop under warm lamps, a bus stop in daylight, an office under white ceiling lights."
+      "For designers this means two things. Colors in photos are not always the colors of the real object. And a printed piece should be checked in the kind of light where people will see it: a store under warm lamps, a bus stop in daylight, an office under white ceiling lights."
     ]},
     {h:"Catch your camera guessing", body:[
       {h:"Your turn 3"},
@@ -391,14 +391,14 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Use the harmony modes in the Color Studio to make two palettes for two different jobs.",
       {lab:"design", tool:"color", task:"d1u4-l3-s1", textLabel:"Your brief", t:"Your turn 1: two palettes, two jobs",
-       prompt:"Make and save two palettes with the harmony modes: a calm one for a small bookshop, and an energetic one for a children’s sports day. Note which harmony and main hue you chose for each, and why.",
-       text:"**Two palettes, two jobs.**\n\n**Job A:** Ink & Leaf, a small, quiet bookshop with a reading corner. It wants to feel calm and welcoming.\n\n**Job B:** Sports Day at Hillside Primary, a children’s sports day. It should feel cheerful and full of energy.\n\n**Step 1.** Try each harmony under **Color wheel**: Complementary, Analogous, Triadic, Split, Tetradic and Monochrome. Drag the big dot to change the main hue. Move **Spread** where it appears.\n\n**Step 2.** For Job A, choose a harmony and hue that feel calm. Tap **♥ Save this palette**.\n\n**Step 3.** For Job B, choose a harmony and hue that feel energetic. Save it.\n\n**Step 4.** In your notes, write the harmony and main hue for each, and one reason.\n\n**Step 5.** Tap **🎲 Random harmony** a few times. Did any random palette suit one of the jobs better?",
-       rubric:["I tried all six harmony modes","I saved a calm palette for the bookshop","I saved an energetic palette for the sports day","I wrote the harmony, main hue and a reason for each","I tried Random harmony and compared"]},
+       prompt:"Make and save two palettes with the harmony modes: a calm one for a small bookstore, and an energetic one for a children’s sports day. Note which harmony and main hue you chose for each, and why.",
+       text:"**Two palettes, two jobs.**\n\n**Job A:** Ink & Leaf, a small, quiet bookstore with a reading corner. It wants to feel calm and welcoming.\n\n**Job B:** Sports Day at Hillside Primary, a children’s sports day. It should feel cheerful and full of energy.\n\n**Step 1.** Try each harmony under **Color wheel**: Complementary, Analogous, Triadic, Split, Tetradic and Monochrome. Drag the big dot to change the main hue. Move **Spread** where it appears.\n\n**Step 2.** For Job A, choose a harmony and hue that feel calm. Tap **♥ Save this palette**.\n\n**Step 3.** For Job B, choose a harmony and hue that feel energetic. Save it.\n\n**Step 4.** In your notes, write the harmony and main hue for each, and one reason.\n\n**Step 5.** Tap **🎲 Random harmony** a few times. Did any random palette suit one of the jobs better?",
+       rubric:["I tried all six harmony modes","I saved a calm palette for the bookstore","I saved an energetic palette for the sports day","I wrote the harmony, main hue and a reason for each","I tried Random harmony and compared"]},
       "Your saved palettes appear under **Saved palettes**. The Poster Desk’s **My palette (from the Color Studio)** shows the palette that is on screen in the Color Studio, saved or not. So before you open the Poster Desk, tap the saved palette you want to use. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Job A, Ink & Leaf: Analogous, main hue about 150° (green), Spread low. Greens and blue-greens, lowered Brightness a little. Reason: neighbors feel calm, and green suggests leaves and quiet.\n\nJob B, Sports Day: Triadic, main hue about 210° (blue), with orange-red and yellow-green. Reason: three very different hues feel lively, and the strong blue can lead.\n\nRandom harmony gave me a split palette with orange and two blues. It also suited the sports day.", label:"Model answer to Your turn 1"},
-      "Other choices can be just as good. A monochrome brown palette could suit a bookshop; a complementary orange and blue could suit a sports day. The test is your reason: does the pattern and the hue fit the feeling of the job?"
+      "Other choices can be just as good. A monochrome brown palette could suit a bookstore; a complementary orange and blue could suit a sports day. The test is your reason: does the pattern and the hue fit the feeling of the job?"
     ]},
     {h:"What harmony can and can’t do", body:[
       "Color harmonies are a tradition, not a scientific law. Research on color preferences has tested what people actually like. In one well-known set of studies, Karen Schloss and Stephen Palmer (2011) showed people pairs of colors. People rated pairs as more harmonious when the hues were similar, and they also liked those pairs a little more. But whether they **liked** a pair depended more than harmony did on whether they liked each color, and on the **lightness contrast** between them.",
@@ -499,7 +499,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Harmony hunt", how:["Find one analogous and one complementary color scheme around you: a market stall, a garden, a shop sign, clothes.","Photograph them and name the harmony and the leading color."]},
+     {t:"Harmony hunt", how:["Find one analogous and one complementary color scheme around you: a market stall, a garden, a store sign, clothes.","Photograph them and name the harmony and the leading color."]},
      {t:"Dress a table, a shelf or an outfit", how:["Choose a harmony for a real arrangement: plates and napkins, books on a shelf, or an outfit.","Let one color lead and use one small accent. Does it feel planned?"]},
      {t:"Reflect", how:["Which harmony do you like most? Which jobs would it not suit?"]}
    ], proof:"Two saved palettes with your notes, written answers for three palettes, and one drawing colored in two harmonies."},
@@ -667,7 +667,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Claim check", how:["Find one claim about color and mood: in an article, an advertisement, a video or a shop.","Find out whether it gives a source. Write which step of the evidence ladder it is on."]},
+     {t:"Claim check", how:["Find one claim about color and mood: in an article, an advertisement, a video or a store.","Find out whether it gives a source. Write which step of the evidence ladder it is on."]},
      {t:"Mood test at home", how:["Choose two colors for one real thing: a gift wrap, a party invitation, a desktop background.","Ask two people what feeling each color gives them, and why."]},
      {t:"Reflect", how:["Which color belief did you hold before this lesson? Do you still believe it? Why or why not?"]}
    ], proof:"Your answers to the five claims with one honest rewrite, notes from your small palette test, and two saved versions of the garden flyer."},
@@ -1095,7 +1095,7 @@ ICA.addUnit({
     ]},
     {h:"Audit something real", body:[
       {h:"Your turn 3"},
-      "Check the contrast of something you see every day: a sign, a menu, a bus timetable, a website, an app.",
+      "Check the contrast of something you see every day: a sign, a menu, a bus schedule, a website, an app.",
       {ol:[
         "Photograph it, or take a screenshot, with the text filling much of the picture.",
         "In the Color Studio, open **Palette from a photo** and choose the picture. The lab finds its main colors. The picture stays on your device.",
@@ -1214,7 +1214,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"color", task:"d1u4-l8-s1", textLabel:"Your brief", t:"Your turn 1: simulate your palettes",
        prompt:"Check two saved palettes and one photo of a real chart, map or sign in the Color-vision simulator. Note which colors become hard to tell apart for each type, then change one palette so that every pair stays distinct.",
-       text:"**Simulate your palettes.**\n\n**Step 1.** Load one of the palettes you saved in earlier lessons: tap it under **Saved palettes**. A loaded palette is **your own palette**: the wheel and the harmonies won’t replace it until you tap **↺ Use the wheel again**.\n\nAlso test a red–green pair. The Studio’s wheel puts red opposite cyan, not green, so add them yourself: tap **＋ Add my own colors**, then add **#C62828** (red) and **#2E7D32** (green).\n\n**Step 2.** Under **Color-vision simulator**, tap each type: **Protanopia**, **Deuteranopia**, **Tritanopia** and **Achromatopsia**. Compare the **Typical** strip with the **Simulated** strip.\n\n**Step 3.** For each type, write which colors look almost the same.\n\n**Step 4.** Under **Palette from a photo**, choose a photo of a real chart, map, timetable or sign. Then try the simulator again. The lab shows your photo simulated too. The photo stays on your device.\n\n**Step 5.** Go back to your loaded palette and fix it. Tap one of two colors that look the same. Under **Change color**, move that color’s own **Brightness** slider, or type a new code, until the two colors are clearly lighter and darker than each other. Run all four simulations again, because one fix can create a new close pair. When no two colors look the same in any simulation, tap **♥ Save this palette**.",
+       text:"**Simulate your palettes.**\n\n**Step 1.** Load one of the palettes you saved in earlier lessons: tap it under **Saved palettes**. A loaded palette is **your own palette**: the wheel and the harmonies won’t replace it until you tap **↺ Use the wheel again**.\n\nAlso test a red–green pair. The Studio’s wheel puts red opposite cyan, not green, so add them yourself: tap **＋ Add my own colors**, then add **#C62828** (red) and **#2E7D32** (green).\n\n**Step 2.** Under **Color-vision simulator**, tap each type: **Protanopia**, **Deuteranopia**, **Tritanopia** and **Achromatopsia**. Compare the **Typical** strip with the **Simulated** strip.\n\n**Step 3.** For each type, write which colors look almost the same.\n\n**Step 4.** Under **Palette from a photo**, choose a photo of a real chart, map, schedule or sign. Then try the simulator again. The lab shows your photo simulated too. The photo stays on your device.\n\n**Step 5.** Go back to your loaded palette and fix it. Tap one of two colors that look the same. Under **Change color**, move that color’s own **Brightness** slider, or type a new code, until the two colors are clearly lighter and darker than each other. Run all four simulations again, because one fix can create a new close pair. When no two colors look the same in any simulation, tap **♥ Save this palette**.",
        rubric:["I tested a palette in all four simulations","I wrote which colors became hard to tell apart","I tested a photo of a real chart, map or sign","I changed a palette until every pair stayed distinct, and saved it"]},
       "An example is at the start of the next part."
     ]},
@@ -1408,7 +1408,7 @@ ICA.addUnit({
         "**Contrast:** every pair that holds text passes 4.5 : 1 (or 3 : 1 for large text).",
         "**Grayscale:** turn the design gray. Do the important parts still stand out?",
         "**Color vision:** no two colors that carry different meanings collapse in the simulator, and meaning is backed up with words or shapes.",
-        "**Setting:** look at it where people will see it: on a phone, in print, under shop lights.",
+        "**Setting:** look at it where people will see it: on a phone, in print, under store lights.",
         "**Audience:** show it to a few people from the audience. Does it feel right to them?"
       ]},
       "You can also add **tints and shades** of the main color for extra variety (lesson 2) without adding new hues. A pale tint of the main color makes a good background for a box or a card."
@@ -1493,7 +1493,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Palette for something real", how:["Choose something you will make soon: a birthday invitation, a club logo, a slide deck, a shop sign.","Build a four-role palette for it and test the text pairs."]},
+     {t:"Palette for something real", how:["Choose something you will make soon: a birthday invitation, a club logo, a slide deck, a store sign.","Build a four-role palette for it and test the text pairs."]},
      {t:"Find the roles", how:["Look at an app or a website you use every day.","Which color is the background, the text, the main color and the accent? How much area does each take?"]},
      {t:"Reflect", how:["Which is harder for you: choosing colors you like, or giving them roles and testing them?"]}
    ], proof:"A saved palette from your own photo with roles, a photo of your object palette, and a saved business card with your palette notes."},
@@ -1845,7 +1845,7 @@ ICA.addUnit({
      pro:[
       "Practical consequences: choose colors at real size, next to their real neighbors; check printed work under the light where it will hang; check the white balance of photos before taking colors from them; and test on more than one screen.",
       "Cone sensitivities overlap a lot, so the brain works with differences between signals rather than three separate channels. That is also why changing one cone type, as in color vision deficiency, changes which colors look alike rather than removing a single color.",
-      "Context effects are strong enough to undo a careful color choice. A brand color chosen on a white screen can look duller on a dark website or warmer under shop lights. Professional workflows control this with standard viewing light for print, calibrated screens and proofs, but the simplest habit is to look at the real thing in the real setting."
+      "Context effects are strong enough to undo a careful color choice. A brand color chosen on a white screen can look duller on a dark website or warmer under store lights. Professional workflows control this with standard viewing light for print, calibrated screens and proofs, but the simplest habit is to look at the real thing in the real setting."
      ]
     },
     related:["hue-value-saturation","color-models-rgb-cmyk","designing-for-cvd","value-and-texture"],
@@ -2022,7 +2022,7 @@ ICA.addUnit({
       "The **60–30–10** rule of thumb from interior design (dominant, secondary, accent) is a starting point, not a research finding."
      ],
      pro:[
-      "Test: contrast for every text pair, grayscale for hierarchy, CVD simulation for pairs that carry meaning, the real setting (phone, print, shop light) and a few people from the audience.",
+      "Test: contrast for every text pair, grayscale for hierarchy, CVD simulation for pairs that carry meaning, the real setting (phone, print, store light) and a few people from the audience.",
       "Extend with tints and shades of the main color instead of new hues. Document the palette as a spec: name, HEX, RGB, role, and for print the CMYK or spot color agreed with the printer.",
       "Design systems for apps add state colors (error, warning, success) and dark-mode variants; each needs the same checks."
      ]
@@ -2129,7 +2129,7 @@ ICA.addUnit({
      {t:"Phone cameras can only see orange light", why:"Cameras capture all visible colors."},
      {t:"It is simultaneous contrast", why:"Simultaneous contrast is about neighboring colors, not the light in a scene."}
    ]},
-   {id:"d1u4-q05", lesson:"d1u4-l1", level:3, q:"A shop owner chose a soft green for signs by looking at a swatch on her laptop. The signs will hang on a bright red brick wall. What is the main risk?", options:[
+   {id:"d1u4-q05", lesson:"d1u4-l1", level:3, q:"A store owner chose a soft green for signs by looking at a swatch on her laptop. The signs will hang on a bright red brick wall. What is the main risk?", options:[
      {t:"The red wall may change how the green looks", ok:true, why:"Simultaneous contrast: neighbors change how a color looks."},
      {t:"Green signs are against the law", why:"There is no such rule."},
      {t:"Laptops show only gray", why:"Laptops show color; the issue is the real setting."},

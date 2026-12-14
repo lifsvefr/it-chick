@@ -544,8 +544,8 @@ ICA.addUnit({id:"e3u8",
             {t:"To a hospital",
              why:"A hospital is びょういん, with a small ょ: four morae. The haircut is your clue too."},
             {t:"To a library", why:"A library is [図]{と}[書]{しょ}[館]{かん}. It sounds quite different."},
-            {t:"To a beauty-products shop",
-             why:"Shops are often 〜屋 or 〜店. 〜院 is an institution, such as a hospital or a salon."}
+            {t:"To a beauty-products store",
+             why:"Stores are often 〜屋 or 〜店. 〜院 is an institution, such as a hospital or a salon."}
           ]},
         {id:"e3u8-l6-x6",
          after:14,
@@ -899,7 +899,7 @@ ICA.addUnit({id:"e3u8",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["鳥", "bird", "On チョウ · Kun とり", "[鳥]{とり} bird · [小]{こ}[鳥]{とり} small bird · [焼]{や}き[鳥]{とり} grilled chicken skewers"],
-                ["魚", "fish", "On ギョ · Kun さかな, うお", "[魚]{さかな} fish · [金]{きん}[魚]{ぎょ} goldfish · [魚]{さかな}[屋]{や} fish shop"]
+                ["魚", "fish", "On ギョ · Kun さかな, うお", "[魚]{さかな} fish · [金]{きん}[魚]{ぎょ} goldfish · [魚]{さかな}[屋]{や} fish market"]
               ]},
             {h:"Your turn 2"},
             "Write in Japanese: (a) a red flower (b) a black dog (c) a brown bag (d) the blue sky. The answers are at the start of the next part."
@@ -1026,7 +1026,7 @@ ICA.addUnit({id:"e3u8",
             {t:"[愛]{あい}[犬]{けん}", b:0, why:"ケン is on: a pet dog, a written word."},
             {t:"[子]{こ}[犬]{いぬ}", b:1, why:"いぬ is kun, with a kun partner 子."},
             {t:"[焼]{や}き[鳥]{とり}", b:1, why:"とり is kun: the word has kana in it."},
-            {t:"[魚]{さかな}[屋]{や}", b:1, why:"さかな is kun: a fish shop."}
+            {t:"[魚]{さかな}[屋]{や}", b:1, why:"さかな is kun: a fish market."}
           ]}
       ],
      apply:{intro:"Use the nature, color and animal kanji to describe what you see.",
@@ -1035,7 +1035,7 @@ ICA.addUnit({id:"e3u8",
            how:["Look out of a window or go for a short walk. Write five sentences about what you see, with at least one color and one nature kanji in each.", "Model: 「[空]{そら}が[青]{あお}いです。[赤]{あか}い[花]{はな}がさいています。[黒]{くろ}い[犬]{いぬ}が[歩]{ある}いています。」", "Check: い-adjectives straight before the noun ([赤]{あか}い[花]{はな}); が for what you see happening; furigana on every N4 kanji."],
            write:"1 … 2 … 3 … 4 … 5 …"},
           {t:"Food words with animals",
-           how:["Find four food words with 牛, 鳥, 魚 or 肉 on a menu, a package or a shop website.", "Write each word with its reading, and mark the animal kanji on or kun."],
+           how:["Find four food words with 牛, 鳥, 魚 or 肉 on a menu, a package or a store website.", "Write each word with its reading, and mark the animal kanji on or kun."],
            write:"Word… reading… on or kun…"}
         ],
        proof:"Five sentences about what you saw, and four food words with readings."},
@@ -1045,10 +1045,10 @@ ICA.addUnit({id:"e3u8",
     {id:"e3u8-l8",
      title:"Kanji for places in town, buildings and work",
      minutes:55,
-     hook:{q:"Which of these places is a shop?",
+     hook:{q:"Which of these places is a store?",
        options:["[本]{ほん}[屋]{や}", "[教]{きょう}[室]{しつ}", "[病]{びょう}[院]{いん}", "[公]{こう}[園]{えん}"],
        answer:0,
-       reveal:"**[本]{ほん}[屋]{や}**, a bookstore. 〜屋 at the end of a word often means a shop. [教]{きょう}[室]{しつ} is a classroom, [病]{びょう}[院]{いん} a hospital and [公]{こう}[園]{えん} a park. The last kanji of a place word often tells you what kind of place it is. This lesson shows the most useful endings, with the kanji for the town, buildings and work."},
+       reveal:"**[本]{ほん}[屋]{や}**, a bookstore. 〜屋 at the end of a word often means a store. [教]{きょう}[室]{しつ} is a classroom, [病]{びょう}[院]{いん} a hospital and [公]{こう}[園]{えん} a park. The last kanji of a place word often tells you what kind of place it is. This lesson shows the most useful endings, with the kanji for the town, buildings and work."},
      goals:["Read the N4 kanji for places in town", "Read the N4 kanji for buildings, companies and work", "Use endings such as 〜屋, 〜館, 〜院 and 〜室 to guess what a place is", "Read a short invitation that uses time and place kanji"],
      learn:[
         {h:"Town, capital, station and road",
@@ -1062,14 +1062,14 @@ ICA.addUnit({id:"e3u8",
               ]},
             "駅 combines with N5 kanji you know: [駅]{えき}[前]{まえ} (in front of the station), [北]{きた}[口]{ぐち} (north exit), [駅]{えき}[員]{いん} (station staff). 道 is a road or a way, and [水]{すい}[道]{どう} (water supply) shows its on reading ドウ."
           ]},
-        {h:"Shops: 店 and 屋",
+        {h:"Stores: 店 and 屋",
          body:[
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
-                ["店", "shop", "On テン · Kun みせ", "[店]{みせ} shop · [店]{てん}[員]{いん} salesclerk · [喫]{きっ}[茶]{さ}[店]{てん} café, coffee shop"],
-                ["屋", "shop; roof", "On オク · Kun や", "[本]{ほん}[屋]{や} bookstore · ★[部屋]{へや} room · [屋]{おく}[上]{じょう} rooftop"]
+                ["店", "store", "On テン · Kun みせ", "[店]{みせ} store · [店]{てん}[員]{いん} salesclerk · [喫]{きっ}[茶]{さ}[店]{てん} café, coffee shop"],
+                ["屋", "store; roof", "On オク · Kun や", "[本]{ほん}[屋]{や} bookstore · ★[部屋]{へや} room · [屋]{おく}[上]{じょう} rooftop"]
               ]},
-            "屋 and 店 both mean “shop”. 〜屋 joins everyday words for small shops: [本]{ほん}[屋]{や} (bookstore), [花]{はな}[屋]{や} (florist), パン[屋]{や} (bakery). With さん it can also mean the person who runs the shop: [本]{ほん}[屋]{や}さん. 〜店 is a little more formal and appears in on-reading words: [書]{しょ}[店]{てん} (bookstore), [喫]{きっ}[茶]{さ}[店]{てん} (café)."
+            "屋 and 店 both mean “store”. 〜屋 joins everyday words for small stores: [本]{ほん}[屋]{や} (bookstore), [花]{はな}[屋]{や} (florist), パン[屋]{や} (bakery). With さん it can also mean the person who runs the store: [本]{ほん}[屋]{や}さん. 〜店 is a little more formal and appears in on-reading words: [書]{しょ}[店]{てん} (bookstore), [喫]{きっ}[茶]{さ}[店]{てん} (café)."
           ]},
         {h:"Places and maps: 場 and 図",
          body:[
@@ -1128,7 +1128,7 @@ ICA.addUnit({id:"e3u8",
             "The last kanji of a place word often tells you what kind of place it is. That is a strong clue when you meet a new word on a sign.",
             {table:[
                 ["Ending", "Kind of place", "Examples"],
-                ["〜屋 / 〜店", "a shop, café or restaurant", "[本]{ほん}[屋]{や}, [魚]{さかな}[屋]{や}, [喫]{きっ}[茶]{さ}[店]{てん}"],
+                ["〜屋 / 〜店", "a store, café or restaurant", "[本]{ほん}[屋]{や}, [魚]{さかな}[屋]{や}, [喫]{きっ}[茶]{さ}[店]{てん}"],
                 ["〜館", "a large building for the public", "[図]{と}[書]{しょ}[館]{かん}, [映]{えい}[画]{が}[館]{かん}, [旅]{りょ}[館]{かん}, [大]{たい}[使]{し}[館]{かん}"],
                 ["〜院", "an institution, often medical", "[病]{びょう}[院]{いん}, [美]{び}[容]{よう}[院]{いん}, [大]{だい}[学]{がく}[院]{いん}"],
                 ["〜場", "a place or area for an activity", "[会]{かい}[場]{じょう}, [駐]{ちゅう}[車]{しゃ}[場]{じょう}, [売]{う}り[場]{ば}"],
@@ -1143,7 +1143,7 @@ ICA.addUnit({id:"e3u8",
             "You haven’t met these words. Guess what kind of place each one is from its last kanji: (a) [美]{び}[術]{じゅつ}[館]{かん} (b) [花]{はな}[屋]{や} (c) [会]{かい}[議]{ぎ}[室]{しつ} (d) [球]{きゅう}[場]{じょう}. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 2",
-         body:["**Answers to Your turn 2.** (a) A large public building: an art museum. (b) A shop: a florist. (c) A room: a meeting room. (d) A place for an activity: a ballpark, a baseball stadium. If you guessed the kind of place, the ending did its job, even without the exact word."]},
+         body:["**Answers to Your turn 2.** (a) A large public building: an art museum. (b) A store: a florist. (c) A room: a meeting room. (d) A place for an activity: a ballpark, a baseball stadium. If you guessed the kind of place, the ending did its job, even without the exact word."]},
         {h:"Common mistakes with place words",
          body:[
             {list:["**図書館 is としょかん.** 図 is usually ズ ([地]{ち}[図]{ず}), but here it is ト. ✗ ずしょかん is a common slip.", "**銀行 has a long こう.** ✗ ぎんこ is a different sound. Say ぎん・こ・う, four morae.", "**The order of 会社 and 社会.** ✗ しゃかいに つとめています would mean you work for “society”. You work for a [会]{かい}[社]{しゃ}: 「[会]{かい}[社]{しゃ}に[勤]{つと}めています。」"]},
@@ -1198,10 +1198,10 @@ ICA.addUnit({id:"e3u8",
          after:10,
          type:"sort",
          q:"Sort these place words by their last kanji.",
-         buckets:["〜屋 or 〜店: a shop or café", "〜館: a large public building", "〜院: an institution"],
+         buckets:["〜屋 or 〜店: a store or café", "〜館: a large public building", "〜院: an institution"],
          items:[
-            {t:"本[屋]{や}", b:0, why:"〜屋 is a shop: a bookshop."},
-            {t:"[喫]{きっ}[茶]{さ}[店]{てん}", b:0, why:"〜店 is a shop or café: a coffee shop."},
+            {t:"本[屋]{や}", b:0, why:"〜屋 is a store: a bookstore."},
+            {t:"[喫]{きっ}[茶]{さ}[店]{てん}", b:0, why:"〜店 is a store or café: a coffee shop."},
             {t:"パン[屋]{や}", b:0, why:"〜屋 again: a bakery."},
             {t:"[図]{と}[書]{しょ}[館]{かん}", b:1, why:"〜館 is a large building for the public: a library."},
             {t:"[旅]{りょ}[館]{かん}", b:1, why:"〜館 also names a Japanese-style inn: a building where guests stay."},
@@ -1309,7 +1309,7 @@ ICA.addUnit({id:"e3u8",
      apply:{intro:"Bring the place kanji into your own neighborhood.",
        tasks:[
           {t:"Label your neighborhood",
-           how:["List six places near your home or work and write each one in kanji: [駅]{えき}, [銀]{ぎん}[行]{こう}, [病]{びょう}[院]{いん}, [図]{と}[書]{しょ}[館]{かん}, [本]{ほん}[屋]{や}, [公]{こう}[園]{えん}…", "Write where each is: 「[駅]{えき}の[近]{ちか}くに[銀]{ぎん}[行]{こう}があります。」", "Circle the last kanji of each place word and say what kind of place it is (shop, large building, institution, room).", "Check: に after the location and が after the place that is there; あります, not います."],
+           how:["List six places near your home or work and write each one in kanji: [駅]{えき}, [銀]{ぎん}[行]{こう}, [病]{びょう}[院]{いん}, [図]{と}[書]{しょ}[館]{かん}, [本]{ほん}[屋]{や}, [公]{こう}[園]{えん}…", "Write where each is: 「[駅]{えき}の[近]{ちか}くに[銀]{ぎん}[行]{こう}があります。」", "Circle the last kanji of each place word and say what kind of place it is (store, large building, institution, room).", "Check: に after the location and が after the place that is there; あります, not います."],
            write:"1 … 2 … 3 … 4 … 5 … 6 …"},
           {t:"Read a sign or a map",
            how:["Find a Japanese map of a station or a shopping street online, or a sign near you.", "List every place word you can read, and the kind of place its last kanji tells you.", "Write one word you could not read, and look it up in Lesson 13’s way later."],
@@ -1399,7 +1399,7 @@ ICA.addUnit({id:"e3u8",
          body:[
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
-                ["注", "pour; pay attention", "On チュウ · Kun そそ(ぐ)", "[注]{ちゅう}[意]{い} care, warning · [注]{ちゅう}[文]{もん} order (in a shop or restaurant) · [注]{そそ}ぐ pour"],
+                ["注", "pour; pay attention", "On チュウ · Kun そそ(ぐ)", "[注]{ちゅう}[意]{い} care, warning · [注]{ちゅう}[文]{もん} order (in a store or restaurant) · [注]{そそ}ぐ pour"],
                 ["用", "use; business", "On ヨウ · Kun もち(いる)", "[用]{よう}[事]{じ} errand, something to do · [用]{よう}[意]{い} preparation · [利]{り}[用]{よう} use (of a service)"]
               ]},
             "[用]{よう}[事]{じ} is “something I have to do”: [用]{よう}[事]{じ}があるので、[先]{さき}に[帰]{かえ}ります (I have something to do, so I’ll go home first)."
@@ -1657,10 +1657,10 @@ ICA.addUnit({id:"e3u8",
          body:[
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
-                ["開", "open", "On カイ · Kun あ(ける), あ(く), ひら(く)", "[開]{あ}ける open (something) · [開]{あ}く (something) opens · [開]{かい}[店]{てん} opening (of a shop)"],
+                ["開", "open", "On カイ · Kun あ(ける), あ(く), ひら(く)", "[開]{あ}ける open (something) · [開]{あ}く (something) opens · [開]{かい}[店]{てん} opening (of a store)"],
                 ["集", "gather", "On シュウ · Kun あつ(まる), あつ(める)", "[集]{あつ}まる (people) gather · [集]{あつ}める collect · [集]{しゅう}[合]{ごう} meeting up (at a set place)"]
               ]},
-            "開 has two kun readings, あ and ひら. [開]{あ}く and [開]{あ}ける are the everyday “open” verbs, for doors, windows and shops. [開]{ひら}く means open or unfold. It is used for books, flowers and umbrellas, and for holding meetings: [会]{かい}を[開]{ひら}く (hold a party or meeting)."
+            "開 has two kun readings, あ and ひら. [開]{あ}く and [開]{あ}ける are the everyday “open” verbs, for doors, windows and stores. [開]{ひら}く means open or unfold. It is used for books, flowers and umbrellas, and for holding meetings: [会]{かい}を[開]{ひら}く (hold a party or meeting)."
           ]},
         {h:"Photos and movies: 写 and 映",
          body:[
@@ -1784,7 +1784,7 @@ ICA.addUnit({id:"e3u8",
             {t:"At the station", ok:true, why:"えきにつきました: the speaker has arrived at the station."},
             {t:"At home", why:"The speaker is about to go home: いまからかえります."},
             {t:"On the train", why:"つきました means they have arrived: they are at the station."},
-            {t:"At a clothes shop", why:"つきました here is arrive, not wear (きました)."}
+            {t:"At a clothing store", why:"つきました here is arrive, not wear (きました)."}
           ],
          why:"Transcript: 「[駅]{えき}に[着]{つ}きました。[今]{いま}から[帰]{かえ}ります。」 (I’ve arrived at the station. I’m going home now.)",
          book:"In the app you hear: 「[駅]{えき}に[着]{つ}きました。[今]{いま}から[帰]{かえ}ります。」 Where is the speaker?"},
@@ -1906,7 +1906,7 @@ ICA.addUnit({id:"e3u8",
             "Train types are written with these kanji. A [普]{ふ}[通]{つう} train usually stops at every station; an [急]{きゅう}[行]{こう} (express) skips some; a [特]{とっ}[急]{きゅう} (limited express) skips more, and on many lines, including JR, it needs an extra limited-express ticket. Rail companies use more names than these, so check the board at the station.",
             "[止]{と}まる is to come to a stop, as a bus or a clock does. With [止]{と}める, read the sentence: [車]{くるま}を[止]{と}める is to stop a car, but the same kanji is also read やめる, “to stop doing something”, which is usually written in kana: たばこをやめました (I gave up smoking).",
             {h:"Your turn 1"},
-            "Fill each gap: (a) 「[毎]{まい}[日]{にち}、[大]{だい}[学]{がく}に＿＿います。」 (I go to university every day.) (b) 「[公]{こう}[園]{えん}を＿＿、[駅]{えき}へ[行]{い}きます。」 (I go through the park to the station.) (c) A train that stops at every station is a ＿＿ train: write the kanji word. The answers are at the start of the next part."
+            "Fill each gap: (a) 「[毎]{まい}[日]{にち}、[大]{だい}[学]{がく}に＿＿います。」 (I go to college every day.) (b) 「[公]{こう}[園]{えん}を＿＿、[駅]{えき}へ[行]{い}きます。」 (I go through the park to the station.) (c) A train that stops at every station is a ＿＿ train: write the kanji word. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
          body:["**Answers to Your turn 1.** (a) [通]{かよ}って: going somewhere regularly. (b) [通]{とお}って: passing through a place, with を. (c) [普]{ふ}[通]{つう}, ふつう."]},
@@ -2403,7 +2403,7 @@ ICA.addUnit({id:"e3u8",
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["質", "quality, nature", "On シツ", "[質]{しつ}[問]{もん} question · [品]{ひん}[質]{しつ} quality (of a product)"],
                 ["題", "title, topic", "On ダイ", "[問]{もん}[題]{だい} problem · [宿]{しゅく}[題]{だい} homework · [話]{わ}[題]{だい} topic of conversation"],
-                ["文", "writing; sentence", "On ブン, モン · Kun ふみ", "[文]{ぶん} sentence · [文]{ぶん}[化]{か} culture · [注]{ちゅう}[文]{もん} order (in a shop)"],
+                ["文", "writing; sentence", "On ブン, モン · Kun ふみ", "[文]{ぶん} sentence · [文]{ぶん}[化]{か} culture · [注]{ちゅう}[文]{もん} order (in a store)"],
                 ["字", "character, letter", "On ジ", "[字]{じ} character, handwriting · [漢]{かん}[字]{じ} kanji · [文]{も}[字]{じ} letter, character"]
               ]}
           ]},
@@ -2620,7 +2620,7 @@ ICA.addUnit({id:"e3u8",
                 ["Spelling", "Readings", "Meanings"],
                 ["止める", "[止]{と}める · [止]{や}める", "stop (a car, a machine) · stop doing, give up (usually written やめる)"],
                 ["開く", "[開]{あ}く · [開]{ひら}く", "(a door) opens · open (a book); hold (a party)"],
-                ["空いている", "[空]{あ}いている · [空]{す}いている", "free, vacant (a seat, a time) · not crowded (a train, a shop)"]
+                ["空いている", "[空]{あ}いている · [空]{す}いている", "free, vacant (a seat, a time) · not crowded (a train, a store)"]
               ]}
           ]},
         {h:"How to choose the reading",
@@ -2733,7 +2733,7 @@ ICA.addUnit({id:"e3u8",
              ok:true,
              why:"A seat, a room or a time that is free is [空]{あ}いている, read あいている."},
             {t:"すいて: Is this seat not crowded?",
-             why:"すく (not crowded) describes a train, a shop or a road with few people. One seat can’t be crowded."},
+             why:"すく (not crowded) describes a train, a store or a road with few people. One seat can’t be crowded."},
             {t:"そらいて: Is the sky clear?", why:"そら is the noun “sky”. It isn’t a verb reading of 空."},
             {t:"からいて: Is this seat empty of things?", why:"から is the noun “empty” ([空]{から}の[箱]{はこ}). The verb here is あく."}
           ]},
@@ -2890,7 +2890,7 @@ ICA.addUnit({id:"e3u8",
         {h:"What the medicine label tells you",
          body:[
             {list:["**How much, and when?** Two tablets ([錠]{じょう}) at a time, three times a day, after meals, with water or hot water.", "**Who must not take it?** Anyone under 15: [未]{み}[満]{まん} does **not** include 15 itself, so a 15-year-old may take it.", "**What should you avoid after taking it?** Driving: [運]{うん}[転]{てん}をしないでください.", "**When should you see a doctor?** If you are no better after taking it for three days: 〜ても (even if) + よくならない (doesn’t get better)."]},
-            {warn:"This is a learning example, not medical advice. Always follow the instructions on your own medicine and ask a pharmacist when you are unsure. Some real labels and leaflets write rules with 〜こと instead, as in [飲]{の}まないこと (do not take), which means the same as 〜ないでください here."}
+            {warn:"This is a learning example, not medical advice. Always follow the instructions on your own medicine and ask a pharmacist when you are unsure. Some real labels and flyers write rules with 〜こと instead, as in [飲]{の}まないこと (do not take), which means the same as 〜ないでください here."}
           ]}
       ],
      try:[
@@ -2987,7 +2987,7 @@ ICA.addUnit({id:"e3u8",
             {t:"A station employee", why:"He walked with Yến to the station, but the text doesn’t say he worked there."},
             {t:"Yến’s new classmate", why:"The text doesn’t connect him with Yến’s university."},
             {t:"A customer at the bakery",
-             why:"He was in the shop, but the last sentence says he was its [主]{しゅ}[人]{じん}, the owner."}
+             why:"He was in the store, but the last sentence says he was its [主]{しゅ}[人]{じん}, the owner."}
           ]},
         {id:"e3u8-l5-x6",
          after:16,
@@ -3308,7 +3308,7 @@ ICA.addUnit({id:"e3u8",
      level:2,
      q:"A school map shows 「[音楽室]{おんがくしつ}」. What is it?",
      options:[
-        {t:"A music shop", why:"A shop usually ends in 〜屋 or 〜店, as in [本屋]{ほんや} and [喫茶店]{きっさてん}."},
+        {t:"A music store", why:"A store usually ends in 〜屋 or 〜店, as in [本屋]{ほんや} and [喫茶店]{きっさてん}."},
         {t:"A concert hall", why:"A public building usually ends in 〜館, as in [図書館]{としょかん}. 〜室 is a room."},
         {t:"A music company", why:"A company is [会社]{かいしゃ}, and 〜社 ends company words."},
         {t:"A room for music lessons",
@@ -3434,7 +3434,7 @@ ICA.addUnit({id:"e3u8",
               ["Calendar, eras, world", "曜 day of the week · 週 week · 早 early · 世 world · 界 world · 代 generation · 元 origin · 去 leave"],
               ["Nature", "空 sky · 海 sea · 風 wind · 野 field · 田 rice field · 地 ground · 花 flower"],
               ["Colors, animals", "赤 red · 青 blue · 黒 black · 色 color · 犬 dog · 牛 cow · 鳥 bird · 魚 fish"],
-              ["Places in town", "町 town · 京 capital · 駅 station · 道 road · 店 shop · 屋 shop · 場 place · 図 drawing · 台 stand · 銀 silver"],
+              ["Places in town", "町 town · 京 capital · 駅 station · 道 road · 店 store · 屋 store · 場 place · 図 drawing · 台 stand · 銀 silver"],
               ["Buildings, work", "室 room · 館 large building · 院 institution · 堂 hall · 社 company · 会 meet · 公 public · 工 craft · 仕 serve · 業 business"],
               ["Thinking, studying", "言 say · 思 think · 考 think · 知 know · 教 teach · 習 learn · 勉 effort · 研 polish · 究 research · 答 answer · 問 question · 試 try · 験 test"],
               ["Moving, stopping", "始 begin · 終 end · 起 get up · 帰 return home · 走 run · 歩 walk · 動 move · 運 carry · 転 roll · 送 send · 通 pass through · 急 hurry · 止 stop · 旅 travel"],
@@ -3525,7 +3525,7 @@ ICA.addUnit({id:"e3u8",
               ["Kanji words (on readings)", "[会]{かい}[議]{ぎ}, [料]{りょう}[金]{きん}, [問]{もん}[題]{だい}", "Learn the parts: 料 is fees, 題 is a topic"],
               ["する verbs", "[勉]{べん}[強]{きょう}する, [出]{しゅっ}[発]{ぱつ}する, [注]{ちゅう}[意]{い}する", "Not every kanji word takes する; the dictionary says"],
               ["Verb pairs", "[開]{あ}ける / [開]{あ}く, [集]{あつ}める / [集]{あつ}まる", "Learn both, each with を or が"],
-              ["Words with prefixes and endings", "[不]{ふ}[便]{べん}, [具]{ぐ}[体]{たい}[的]{てき}, [本]{ほん}[屋]{や}, [図]{と}[書]{しょ}[館]{かん}", "不 = not; 〜的 = -ic; 〜屋 = shop; 〜館 = building"],
+              ["Words with prefixes and endings", "[不]{ふ}[便]{べん}, [具]{ぐ}[体]{たい}[的]{てき}, [本]{ほん}[屋]{や}, [図]{と}[書]{しょ}[館]{かん}", "不 = not; 〜的 = -ic; 〜屋 = store; 〜館 = building"],
               ["Katakana words", "コンビニ, アルバイト, パソコン", "Often shortened from English or other languages"]
             ]},
           "[[homophone|Homophones]] grow at N4: [以]{い}[外]{がい} (except) and [意]{い}[外]{がい} (unexpected), [早]{はや}い (early) and [速]{はや}い (fast). Learn them as pairs, with one sentence each.",
@@ -3746,7 +3746,7 @@ ICA.addUnit({id:"e3u8",
         {t:"At a hair salon",
          why:"A hair salon is びよういん, with a full-size よ (five morae). The colleague said びょういん, and a nurse works at a hospital."},
         {t:"At a library", why:"A library is [図]{と}[書]{しょ}[館]{かん}."},
-        {t:"At a bookshop", why:"A bookshop is [本]{ほん}[屋]{や}."}
+        {t:"At a bookstore", why:"A bookstore is [本]{ほん}[屋]{や}."}
       ]},
     {id:"e3u8-q08",
      lesson:"e3u8-l1",
@@ -3797,7 +3797,7 @@ ICA.addUnit({id:"e3u8",
      q:"Yến wants to borrow a book for free. Which place should she look for?",
      options:[
         {t:"[図]{と}[書]{しょ}[館]{かん}", ok:true, why:"A library: 〜館 is a large public building."},
-        {t:"[本]{ほん}[屋]{や}", why:"A bookshop sells books; 〜屋 is a shop."},
+        {t:"[本]{ほん}[屋]{や}", why:"A bookstore sells books; 〜屋 is a store."},
         {t:"[映]{えい}[画]{が}[館]{かん}", why:"A movie theater shows movies."},
         {t:"[病]{びょう}[院]{いん}", why:"A hospital: 〜院 is an institution."}
       ]},
@@ -3809,7 +3809,7 @@ ICA.addUnit({id:"e3u8",
         {t:"It is an institution",
          ok:true,
          why:"It is an institution, such as a hospital or a graduate school: [病]{びょう}[院]{いん}, [大]{だい}[学]{がく}[院]{いん}, [美]{び}[容]{よう}[院]{いん}."},
-        {t:"It is a shop or a restaurant", why:"Shops are usually 〜屋 or 〜店."},
+        {t:"It is a store or a restaurant", why:"Stores are usually 〜屋 or 〜店."},
         {t:"It is a room in a building", why:"A room is 〜室: [教]{きょう}[室]{しつ}."},
         {t:"It is a park or a garden", why:"A park is [公]{こう}[園]{えん}."}
       ]},
@@ -3901,7 +3901,7 @@ ICA.addUnit({id:"e3u8",
     {id:"e3u8-q21",
      lesson:"e3u8-l9",
      level:2,
-     q:"Kaito says: 「[毎]{まい}[朝]{あさ}、[大]{だい}[学]{がく}まで[自]{じ}[転]{てん}[車]{しゃ}で＿＿います。」 (I go to university by bicycle every morning.) Which verb fits?",
+     q:"Kaito says: 「[毎]{まい}[朝]{あさ}、[大]{だい}[学]{がく}まで[自]{じ}[転]{てん}[車]{しゃ}で＿＿います。」 (I go to college by bicycle every morning.) Which verb fits?",
      options:[
         {t:"[通]{かよ}って", ok:true, why:"[通]{かよ}う is to go somewhere regularly, such as work or school."},
         {t:"[通]{とお}って",
@@ -4060,9 +4060,9 @@ ICA.addUnit({id:"e3u8",
      q:"A colleague asks: 「[来]{らい}[週]{しゅう}の[水]{すい}[曜]{よう}[日]{び}、[空]{あ}いていますか。」 What is she asking?",
      options:[
         {t:"Whether you are free next Wednesday", ok:true, why:"A time that is [空]{あ}いている is free."},
-        {t:"Whether the office is open next Wednesday", why:"A shop or office being open is [開]{あ}いている, with 開."},
+        {t:"Whether the office is open next Wednesday", why:"A store or office being open is [開]{あ}いている, with 開."},
         {t:"Whether next Wednesday will be crowded",
-         why:"Not crowded is すいている, and it describes trains or shops, not a day in your diary."},
+         why:"Not crowded is すいている, and it describes trains or stores, not a day in your diary."},
         {t:"Whether the sky will be clear", why:"空 alone, read そら, is the sky, but [空]{あ}いていますか is about free time."}
       ]},
     {id:"e3u8-q36",
@@ -4213,10 +4213,10 @@ ICA.addUnit({id:"e3u8",
      level:1,
      q:"What does [店]{てん}[員]{いん} mean?",
      options:[
-        {t:"A salesclerk", ok:true, why:"〜員 is a member of staff, and 店 is a shop: someone who works in a shop."},
+        {t:"A salesclerk", ok:true, why:"〜員 is a member of staff, and 店 is a store: someone who works in a store."},
         {t:"A customer", why:"A customer is お[客]{きゃく}さん. 〜員 means staff."},
-        {t:"A shop owner", why:"An owner would be [店]{てん}[主]{しゅ}. 〜員 is a staff member."},
-        {t:"A shop", why:"A shop is [店]{みせ} on its own. 〜員 makes it a person."}
+        {t:"A store owner", why:"An owner would be [店]{てん}[主]{しゅ}. 〜員 is a staff member."},
+        {t:"A store", why:"A store is [店]{みせ} on its own. 〜員 makes it a person."}
       ]},
     {id:"e3u8-q49",
      lesson:"e3u8-l6",
@@ -4312,7 +4312,7 @@ ICA.addUnit({id:"e3u8",
         {t:"It is a room",
          ok:true,
          why:"〜室 is a room: [教]{きょう}[室]{しつ}, [会]{かい}[議]{ぎ}[室]{しつ}, [研]{けん}[究]{きゅう}[室]{しつ}."},
-        {t:"It is a shop", why:"Shops are usually 〜屋 or 〜店."},
+        {t:"It is a store", why:"Stores are usually 〜屋 or 〜店."},
         {t:"It is an institution", why:"Institutions are usually 〜院."},
         {t:"It is a company", why:"Company words end in 〜社, as in [会]{かい}[社]{しゃ}."}
       ]},
@@ -4397,7 +4397,7 @@ ICA.addUnit({id:"e3u8",
         {t:"Ana’s older sister", ok:true, why:"[貸]{か}す is lend: the dictionary went from Ana to her sister."},
         {t:"Ana", why:"Ana lent it, so it went away from her. If she had borrowed it, she would say [借]{か}りました."},
         {t:"Ana’s younger sister", why:"A younger sister is [妹]{いもうと}. [姉]{あね} is an older sister."},
-        {t:"A shop", why:"Nobody sold or bought anything."}
+        {t:"A store", why:"Nobody sold or bought anything."}
       ]},
     {id:"e3u8-q66",
      lesson:"e3u8-l9",
@@ -4496,14 +4496,14 @@ ICA.addUnit({id:"e3u8",
     {id:"e3u8-q75",
      lesson:"e3u8-l11",
      level:3,
-     q:"An online shop says: 「[送]{そう}[料]{りょう}[無]{む}[料]{りょう}」. What does it mean?",
+     q:"An online store says: 「[送]{そう}[料]{りょう}[無]{む}[料]{りょう}」. What does it mean?",
      options:[
         {t:"Shipping is free",
          ok:true,
          why:"[送]{そう}[料]{りょう} is the cost of sending, and [無]{む}[料]{りょう} is free of charge."},
         {t:"You must pay for shipping", why:"That would be [送]{そう}[料]{りょう}[有]{ゆう}[料]{りょう}, or a price for 送料."},
         {t:"The item itself is free", why:"[無]{む}[料]{りょう} goes with [送]{そう}[料]{りょう}: only shipping is free."},
-        {t:"The shop doesn’t send items", why:"送料 is about the cost of sending, so the shop does send."}
+        {t:"The store doesn’t send items", why:"送料 is about the cost of sending, so the store does send."}
       ]},
     {id:"e3u8-q76",
      lesson:"e3u8-l12",

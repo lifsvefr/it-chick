@@ -43,7 +43,7 @@ ICA.addUnit({
       "Most newcomers in this town came from nearby. That is the kind of result Ravenstein found again and again. Notice what the method can’t show: it doesn’t tell you **when** someone moved, how many stops they made on the way, or whether they moved away and came back.",
       {h:"Your turn 2"},
       "Another invented town has 3,000 residents. Born in the town: 1,800. Born in a nearby county: 700. Born farther away in the country: 400. Born abroad: 100. In your notes, work out (a) how many newcomers there are, (b) the share of newcomers from a nearby county and (c) the share born abroad. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=700+400+100` and tap **Enter**. Expected: **1200**. In A2 type `=700/A1*100`, and in A3 type `=100/A1*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=700+400+100` and tap **Enter**. Expected: **1200**. In A2 type `=700/A1*100`, and in A3 type `=100/A1*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Ravenstein’s main patterns", body:[
@@ -143,7 +143,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Lee’s four sets of factors", body:[
-      "Eighty years later the American demographer **Everett S. Lee** turned these patterns into a simple model in “A Theory of Migration”, published in the journal *Demography* in 1966. It is the model most people mean when they talk about [[push-pull|push and pull factors]].",
+      "About eighty years after Ravenstein, the American demographer **Everett S. Lee** turned his patterns into a simple model in “A Theory of Migration”, published in the journal *Demography* in 1966. It is the model most people mean when they talk about [[push-pull|push and pull factors]].",
       "Lee said every decision to move involves four sets of factors:",
       {ol:[
         "**Factors at the origin**: things about the place you live now. Some hold people there (marked **+**: family land, a good school). Some repel them (marked **−**: failed harvests, violence). And many make no difference either way (marked **0**).",
@@ -172,7 +172,7 @@ ICA.addUnit({
       {ex:"In an invented district, 20% of adults finished secondary school.\nLast year 50 people left for jobs abroad, and 30 of them had finished secondary school.\n\nShare among the migrants: 30 ÷ 50 × 100 = 60%\nShare among all adults:   20%\n\n60% is three times 20%, so these migrants are positively selected on education.", label:"Worked example: is a group positively selected? (invented numbers)", mono:true},
       {h:"Your turn 2"},
       "In another invented district, 35% of adults finished secondary school. Of 80 people who left after a flood destroyed their homes, 24 had finished secondary school. In your notes, work out the share among the people who left. Then write one sentence: are they positively selected, and does that fit Lee’s idea about moves driven by strong minuses? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=24/80*100` and tap **Enter**. Expected: **30**. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=24/80*100` and tap **Enter**. Expected: **30**. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"The critiques", body:[
@@ -302,7 +302,7 @@ ICA.addUnit({
       "The chance at which moving and staying give the same income is the **break-even chance**. Divide the farm wage by the city wage. For Sami: 100 ÷ 300 = 0.33, or about 33%. If more than about a third of newcomers find a job, the model predicts a move.",
       {h:"Your turn 2"},
       "A farm worker earns **120** a month. City jobs pay **400** a month. In your notes, work out the expected city income if the chance of a job is 0.25, 0.35 and 0.5. Say for each one whether the model predicts a move. Then work out the break-even chance. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400*0.25` and tap **Enter**. In A2 type `=400*0.35`, and in A3 type `=400*0.5`. In A4 type `=120/400` for the break-even chance. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400*0.25` and tap **Enter**. In A2 type `=400*0.35`, and in A3 type `=400*0.5`. In A4 type `=120/400` for the break-even chance. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"What the wage-gap view misses", body:[
@@ -400,7 +400,7 @@ ICA.addUnit({
       {ex:"Nadia’s farm earns 1,500 in a good year and only 300 in a drought year. Lina sends home 900 a year.\n\nGood year: 1,500 + 900 = 2,400. Share from Lina: 900 ÷ 2,400 × 100 = 37.5%\nDrought year: 300 + 900 = 1,200. Share from Lina: 900 ÷ 1,200 × 100 = 75%\n\nIn the bad year, Lina’s money is three quarters of what the family has.", label:"Worked example: how much remittances matter (invented numbers)", mono:true},
       {h:"Your turn 2"},
       "Omar’s cousin’s family farm earns 1,600 in a good year and 400 in a drought year. A daughter working in the capital sends 1,000 a year. In your notes, work out the share of the family’s income that comes from her in each year. Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=1000/(1600+1000)*100` and tap **Enter**. In A2 type `=1000/(400+1000)*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=1000/(1600+1000)*100` and tap **Enter**. In A2 type `=1000/(400+1000)*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Feeling poorer than the neighbors", body:[
@@ -461,7 +461,7 @@ ICA.addUnit({
        "Write whether NELM’s picture of a family spreading risk fits, and where the family disagreed or had unequal power."
      ], write:"The move… Who decided… Who paid… Who received money or help… Does NELM fit?… Disagreements…"},
      {t:"Insurance and loans where you live", how:[
-       "Choose one country you know. Find out from a reliable source, such as a government or development bank page, whether small farmers or small shop owners can get insurance or small loans.",
+       "Choose one country you know. Find out from a reliable source, such as a government or development bank page, whether small farmers or small store owners can get insurance or small loans.",
        "Note the source and its date.",
        "Write one sentence on what NELM would predict if such insurance became cheaper."
      ], write:"Country… What insurance or loans exist… Source and date… NELM’s prediction…"}
@@ -640,7 +640,7 @@ ICA.addUnit({
       "But migration doesn’t grow for ever. Elizabeth Fussell and Douglas Massey (2004) found that cumulative causation was much weaker in large Mexican cities than in rural towns. The reason, they found, was that city people had other networks and options. Hein de Haas (2010) argued that network theories explain why migration continues but not why it slows or stops. Networks can also exclude: established migrants may act as gatekeepers, charge newcomers, or decide that their community abroad is “full”.",
       {h:"Your turn 2"},
       "In an invented village, 40 of 200 households had a member working abroad in 2010. In 2025, 90 of 210 households did. In your notes, work out the share in each year, rounded to one decimal place. Then write one sentence: which mechanism of cumulative causation could explain the change? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=40/200*100` and tap **Enter**. In A2 type `=90/210*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=40/200*100` and tap **Enter**. In A2 type `=90/210*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Phones, brokers and border technology", body:[
@@ -775,7 +775,7 @@ ICA.addUnit({
       {ex:"An invented survey asked 1,000 adults in 2020. 250 said they would like to move abroad. By 2025, 30 of those 250 had moved.\n\nShare who wished to move: 250 ÷ 1,000 × 100 = 25%\nShare of the wishers who moved: 30 ÷ 250 × 100 = 12%\n\nMost people who wanted to move had not moved five years later.", label:"Worked example: wishes and moves (invented numbers)", mono:true},
       {h:"Your turn 2"},
       "Another invented survey asked 2,000 adults. 380 said they would like to move abroad. Five years later, 46 of those 380 had moved. In your notes, work out (a) the share who wished to move and (b) the share of the wishers who moved. Round to one decimal place. Then write one sentence on what could explain the gap. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=380/2000*100` and tap **Enter**. In A2 type `=46/380*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=380/2000*100` and tap **Enter**. In A2 type `=46/380*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Two views of Omar", body:[
@@ -892,7 +892,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Read this invented table. In your notes, work out each country’s emigrants as a share of its population, rounded to one decimal place. Then write one sentence: do the three countries show a hump shape? The answer is at the start of the next part.",
       {table:[["Country","Income per person (PPP)","Population","People living abroad"],["A","1,500","20 million","0.6 million"],["B","7,000","15 million","1.8 million"],["C","30,000","30 million","1.2 million"]]},
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=0.6/20*100` and tap **Enter**. In A2 type `=1.8/15*100`, and in A3 type `=1.2/30*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=0.6/20*100` and tap **Enter**. In A2 type `=1.8/15*100`, and in A3 type `=1.2/30*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"The debate: across countries or over time?", body:[
@@ -975,7 +975,7 @@ ICA.addUnit({
       {ex:"Country S has 120 specialist doctors. Over five years, 35 leave for jobs abroad and 25 newly trained specialists start work.\n\nDoctors now: 120 − 35 + 25 = 110\nChange: 110 − 120 = −10\nPercentage change: −10 ÷ 120 × 100 = −8.3%", label:"Worked example: counting the loss (invented numbers)", mono:true},
       {h:"Your turn 1"},
       "Country T has 400 nurses in its public clinics. Over three years, 90 leave for jobs abroad and 60 new nurses start work. In your notes, work out how many nurses there are now and the percentage change, rounded to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400-90+60` and tap **Enter**. In A2 type `=(A1-400)/400*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=400-90+60` and tap **Enter**. In A2 type `=(A1-400)/400*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Brain waste", body:[
@@ -1112,7 +1112,7 @@ ICA.addUnit({
       {tip:"When you see “feminization of migration”, ask what the writer means. Is it women’s share of migrants, which has stayed close to half for decades? Or is it women’s growing role as independent labor migrants, the better-supported meaning?"},
       {h:"Your turn 2"},
       "Read these invented figures for one region. In 2000 it had 8.5 million international migrants, of whom 4.1 million were women and girls. In 2024 it had 13.2 million, of whom 6.0 million were women and girls. In your notes, work out the share of women and girls in each year, rounded to one decimal place. Then write one sentence: did the **number** of women rise? Did their **share** rise? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=4.1/8.5*100` and tap **Enter**. In A2 type `=6.0/13.2*100`. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=4.1/8.5*100` and tap **Enter**. In A2 type `=6.0/13.2*100`. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Global care chains", body:[
@@ -1190,7 +1190,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Environment and climate ===================== */
   {id:"e2u10-l11", title:"Environment, climate and mobility", minutes:50,
-   hook:{q:"Is “climate refugee” a legal status under the 1951 Refugee Convention?", options:["Yes, it has been since 1951","Yes, it was added by the Paris Agreement in 2015","No: the Convention’s definition does not include environmental reasons. Some people displaced in that context can still qualify on other grounds","Only for people from small island states"], answer:2, reveal:"**No.** The 1951 Convention protects people outside their country who fear persecution. The persecution must be for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental change isn’t on that list. So “climate refugee” is not a legal category, even though the phrase is common in the news. Some people fleeing disasters may still qualify, for example where persecution or conflict is also involved. And most people who move because of environmental change stay inside their own country. This lesson explains how environmental change shapes movement, and what protection exists."},
+   hook:{q:"Is “climate refugee” a legal status under the 1951 Refugee Convention?", options:["Yes, it has been since 1951","Yes, it was added by the Paris Agreement in 2015","No, the Convention’s reasons do not include it","Only for people from small island states"], answer:2, reveal:"**No.** The 1951 Convention protects people outside their country who fear persecution. The persecution must be for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental change isn’t on that list. So “climate refugee” is not a legal category, even though the phrase is common in the news. Some people fleeing disasters may still qualify, for example where persecution or conflict is also involved. And most people who move because of environmental change stay inside their own country. This lesson explains how environmental change shapes movement, and what protection exists."},
    goals:[
      "Explain how environmental change shapes mobility, and why most of it is internal",
      "Read displacement figures, and explain why they count movements, not people",
@@ -1210,7 +1210,7 @@ ICA.addUnit({
       "Some people do move across borders after disasters, and low-lying atolls face very serious long-term threats. But the picture of huge waves of “climate refugees” crossing oceans is misleading. Most climate-related mobility happens close to home.",
       {h:"Your turn 1"},
       "IDMC counted 29.9 million disaster displacements in 2025, and storms caused about 60% of them. In your notes, work out roughly how many displacements storms caused, in millions, rounded to one decimal place. Then write one sentence: why is this number **not** the number of people who had to leave home? The answer is at the start of the next part.",
-      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=29.9*0.6` and tap **Enter**. Use your browser’s Back button to return.",
+      "Use a calculator, or open the practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=29.9*0.6` and tap **Enter**. Tap **Back to the lesson** to return.",
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Why “climate refugee” isn’t a legal category", body:[
@@ -1412,7 +1412,7 @@ ICA.addUnit({
      {t:"acquiescent immobility", why:"Acquiescent immobility is neither wanting to move nor being able to. Mariam does want to move."},
      {t:"involuntary immobility", ok:true, why:"Correct. She has money and an offer, but a rule blocks her: a lack of negative liberty. Wanting to move without being able to is involuntary immobility, Carling’s term."},
      {t:"voluntary mobility", why:"Voluntary mobility means wanting to move and being able to. The exit rule means she isn’t able to go."}]},
-   {id:"e2u10-cp03", lesson:"e2u10-l12", level:1, q:"A 16-year-old girl is recruited in her country’s capital with a false promise of a shop job. She is taken to a factory in another city of the same country and forced to work without pay. How is this best described?", options:[
+   {id:"e2u10-cp03", lesson:"e2u10-l12", level:1, q:"A 16-year-old girl is recruited in her country’s capital with a false promise of a store job. She is taken to a factory in another city of the same country and forced to work without pay. How is this best described?", options:[
      {t:"Migrant smuggling", why:"Smuggling is procuring someone’s illegal entry into another country for profit. No border was crossed here."},
      {t:"Not a crime under the Palermo Protocols, because no border was crossed", why:"Trafficking doesn’t require crossing a border. It can happen entirely inside one country."},
      {t:"Irregular migration", why:"Irregular migration is about moving outside the rules on entry or exit. This case is about exploiting a person."},
@@ -1539,7 +1539,7 @@ ICA.addUnit({
      pro:[
       "**Critiques.** Neoclassical theory can’t explain why the poorest rarely move most, why migration persists after wage convergence, or why most people with large wage gains available stay; it underplays states and networks. NELM can idealize the household, ignoring gendered and generational power, and has been tested mostly in rural, lower-income settings. Dual labor market theory explains demand but not origins, and “temporary” migrants often settle; immigration levels also vary across similar economies because of policy. Historical-structural approaches risk structural determinism (migrants as pawns) and are hard to test.",
       "**Testing and synthesis.** Massey and colleagues (1993) argued the theories work at different levels and are not necessarily contradictory. A single corridor can show wage gaps, household strategy, sectoral demand and colonial ties all at once. Empirical work tests specific predictions: for example NELM’s claim that better local insurance or credit reduces migration, or Harris–Todaro’s claim about expected income.",
-      "**Terminology.** “Neoclassical” here refers to economic theory based on individual optimization in markets; it is not the same as neoclassical realism in IR. Some textbooks group dual labor market and world-systems theory together as “structural” theories."
+      "**Terminology.** “Neoclassical” here refers to economic theory based on individual optimization in markets; it is not the same as neoclassical realism in international relations. Some textbooks group dual labor market and world-systems theory together as “structural” theories."
      ]
     },
     related:["why-people-move","push-pull-theories","migration-networks","theories-global-inequality","remittances"],
@@ -1690,7 +1690,7 @@ ICA.addUnit({
       "**Human trafficking** is about **exploiting a person**: recruiting or moving someone by force, threats, fraud or deception, in order to exploit them, for example in forced labor or sexual exploitation. It can happen without crossing any border. For children, it counts as trafficking even without force or deception.",
       "**Migrant smuggling** is about **crossing a border illegally**: someone arranges another person’s illegal entry into a country, for money or another benefit. The migrant usually agrees, and the arrangement usually ends on arrival.",
       "The two can overlap: a smuggling journey can turn into trafficking if people are held or forced to work on arrival.",
-      {key:"Trafficking: a crime against a person. Smuggling: a crime about crossing a border."}
+      {key:"Trafficking is a crime against a person. Smuggling is a crime about crossing a border."}
      ],
      builder:[
       "Both are defined in protocols supplementing the UN Convention against Transnational Organized Crime, adopted by the UN General Assembly in resolution 55/25 on 15 November 2000 (the Palermo Protocols).",

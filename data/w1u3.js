@@ -169,7 +169,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Fix one real message", how:["Choose a message, email or note you need to send this week: a request, an invitation or an update.","Before you send it, find every vague word: *soon, some, stuff, thing, good, a lot, a bit*.","Replace each one the reader needs with a day, a time, a number, a name or an example.","Don’t paste private or work-confidential text into online tools to do this."]},
-     {t:"Collect concrete details", how:["Look at one place you know well, such as a kitchen, a bus stop or a shop.","Write five concrete details: things you can see, hear, smell, touch or count.","Choose the one detail that would help a stranger picture the place best."]},
+     {t:"Collect concrete details", how:["Look at one place you know well, such as a kitchen, a bus stop or a store.","Write five concrete details: things you can see, hear, smell, touch or count.","Choose the one detail that would help a stranger picture the place best."]},
      {t:"Reflect", how:["Which vague word do I use most?","Did my precise version get longer? Was that useful to the reader?","Where did an abstract word need a concrete example?"]}
    ], proof:"A starting revision of the café review, a precise book club message, and one real message with its vague words replaced."},
    read:[{book:"wfs", where:"Chapter 4, Section 4.3 “Word Choice”", note:"Read the part on specific and precise words and do one of its short exercises."}],
@@ -220,7 +220,7 @@ ICA.addUnit({
     ]},
     {h:"Jargon: who is reading?", body:[
       "**[[jargon|Jargon]]** is the special vocabulary of a group: a job, a field, a hobby. Nurses say *BP* and *NPO*. Programmers say *deploy* and *repo*. Gamers say *nerf* and *respawn*.",
-      "Jargon is not bad in itself. Among insiders it is fast and exact. A nurse who writes “BP 120/80” in a chart for other nurses is writing clearly. The same note on a leaflet for patients is not clear. So the question is never “Is this jargon?” It is “**Does this reader know this word?**”",
+      "Jargon is not bad in itself. Among insiders it is fast and exact. A nurse who writes “BP 120/80” in a chart for other nurses is writing clearly. The same note on a flyer for patients is not clear. So the question is never “Is this jargon?” It is “**Does this reader know this word?**”",
       {fig:'<svg viewBox="0 0 340 278"><rect class="d-lup" x="60" y="8" width="220" height="46" rx="8" stroke-width="2"/><text x="170" y="28" text-anchor="middle" font-weight="bold">Will this reader</text><text x="170" y="45" text-anchor="middle" font-weight="bold">know this word?</text><path class="d-ink" d="M120 54 L64 90 M220 54 L276 90" stroke-width="2"/><text class="s" x="80" y="72" text-anchor="end">yes</text><text class="s" x="262" y="72">no</text><rect class="d-sage" x="8" y="90" width="112" height="40" rx="8" stroke-width="2"/><text x="64" y="115" text-anchor="middle">Use it</text><rect class="d-soft" x="176" y="90" width="156" height="46" rx="8" stroke-width="2"/><text x="254" y="110" text-anchor="middle">Does the reader</text><text x="254" y="127" text-anchor="middle">need the idea?</text><path class="d-ink" d="M254 136 V160 M254 160 L150 186 M254 160 L279 186" stroke-width="2"/><rect class="d-gold" x="40" y="186" width="160" height="84" rx="8" stroke-width="2"/><text x="120" y="206" text-anchor="middle" font-weight="bold">Yes</text><text x="120" y="226" text-anchor="middle">Swap it for an</text><text x="120" y="243" text-anchor="middle">everyday word,</text><text x="120" y="260" text-anchor="middle">or define it</text><rect class="d-rose" x="226" y="186" width="106" height="84" rx="8" stroke-width="2"/><text x="279" y="206" text-anchor="middle" font-weight="bold">No</text><text x="279" y="226" text-anchor="middle">Skip it</text></svg>', alt:"A decision chart. Will this reader know this word? If yes, use it. If no, ask: does the reader need the idea? If yes, swap it for an everyday word or define it. If no, skip it.", cap:"Use, swap, define or skip: the choice depends on the reader."},
       {h:"Swap, define or skip"},
       {list:[
@@ -290,7 +290,7 @@ ICA.addUnit({
     ]},
     {id:"w1u3-l2-x4", after:4, type:"sort", q:"Is the technical term **fine for this reader**, or should the writer **swap or define** it?", buckets:["Fine for this reader","Swap or define it"], items:[
       {t:"A nurse writes “BP” in a patient chart for the next nurse.", b:0, why:"Both nurses know the term. It is fast and exact."},
-      {t:"A clinic leaflet for patients says “Monitor your BP daily.”", b:1, why:"Many patients won’t know *BP*. Write *blood pressure*."},
+      {t:"A clinic flyer for patients says “Monitor your BP daily.”", b:1, why:"Many patients won’t know *BP*. Write *blood pressure*."},
       {t:"A programmer writes “merged the branch” in a note to her team.", b:0, why:"Her team uses these words every day."},
       {t:"A bank’s letter to customers says “Your APR will change.”", b:1, why:"Many customers don’t know *APR*. Spell it out and explain it."},
       {t:"A cooking blog for beginners says “Deglaze the pan.”", b:1, why:"Beginners need a short explanation: pour in a little liquid and scrape up the brown bits."}
@@ -347,7 +347,7 @@ ICA.addUnit({
     {h:"Same facts, different voice", body:[
       {lead:"The words you choose show how you feel about your reader and your topic."},
       "**[[writing-tone|Tone]]** is the attitude that a text shows: friendly, cold, patient, annoyed, warm, worried, confident. In speech, your voice carries much of it. In writing, only the words can.",
-      "Read three versions of one message from a shop to a customer whose order is late:",
+      "Read three versions of one message from a store to a customer whose order is late:",
       {ex:"A: Your order is delayed. It will ship when stock arrives.\n\nB: Sorry, your order is running late. The jacket you chose is out of stock, but more arrive on Tuesday. We’ll ship it the same day and email you the tracking number.\n\nC: OMG so sorry!!! Your jacket is stuck somewhere lol. Should be on its way soonish!", label:"One fact, three tones"},
       "All three give the same news. **A** sounds cold: no apology, no date. **C** sounds careless: the customer doesn’t know when the jacket will come, and the jokes don’t fit a disappointed customer. **B** is warm and exact. It apologizes once, explains, gives a day and says what happens next.",
       "Tone is not decoration. A reader who feels respected is more likely to read to the end, believe you and do what you ask."
@@ -712,7 +712,7 @@ ICA.addUnit({
       "First, list the words that exclude people. Then ask: what does the job **really** need? In many countries, laws also forbid job ads that exclude people because of their age or sex. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Sales associate wanted for our busy phone store\n\nYou will help customers choose phones and plans, in the shop and by phone.\n\nYou need:\n- excellent spoken English\n- at least one year of experience in sales or customer service\n- a neat appearance (we provide a uniform)\n\nWe welcome applicants of all ages and backgrounds, including people returning to work after a break. You will join a friendly team of six.", label:"A model answer to Your turn 1"},
+      {ex:"Sales associate wanted for our busy phone store\n\nYou will help customers choose phones and plans, in the store and by phone.\n\nYou need:\n- excellent spoken English\n- at least one year of experience in sales or customer service\n- a neat appearance (we provide a uniform)\n\nWe welcome applicants of all ages and backgrounds, including people returning to work after a break. You will join a friendly team of six.", label:"A model answer to Your turn 1"},
       "**What changed.** *Young* and *energetic* went: age isn’t a skill. *Salesman* and *he* became *sales associate* and *you*. *Native English speaker* became the real skill, *excellent spoken English*. *Housewives … need not apply* became an open welcome to people returning to work. *Great guys* became *a friendly team of six*, which is also more precise. The model also adds what the job is, so the right people can recognize themselves."
     ]},
     {h:"Your final revision", body:[
@@ -867,7 +867,7 @@ ICA.addUnit({
      {t:"cheap", why:"It is usually negative about a person."},
      {t:"tight-fisted", why:"It is negative. It is an informal word for stingy."}
    ]},
-   {id:"w1u3-cp07", lesson:"w1u3-l3", level:2, q:"A shop must tell customers that a sale has ended early. Which message has the best tone?", options:[
+   {id:"w1u3-cp07", lesson:"w1u3-l3", level:2, q:"A store must tell customers that a sale has ended early. Which message has the best tone?", options:[
      {t:"“The sale is over. Deal with it. Check back some other time.”", why:"It is rude, and it gives no reason or real next step."},
      {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"It gives clear news, one apology, a reason and a next step."},
      {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"It is stiff, and it hides the reason."},
@@ -1101,11 +1101,11 @@ ICA.addUnit({
      {t:"When it means something different and more exact", ok:true, why:"The test is meaning, not length."},
      {t:"Whenever the text is longer than one or two pages", why:"Length of the text doesn’t change word choice."}
    ]},
-   {id:"w1u3-q10", lesson:"w1u3-l2", level:2, q:"A clinic leaflet for patients says “Avoid NSAIDs.” What is the best fix?", options:[
-     {t:"Keep it: patients can search the internet", why:"The leaflet should be clear on its own."},
+   {id:"w1u3-q10", lesson:"w1u3-l2", level:2, q:"A clinic flyer for patients says “Avoid NSAIDs.” What is the best fix?", options:[
+     {t:"Keep it: patients can search the internet", why:"The flyer should be clear on its own."},
      {t:"Write “Avoid painkillers such as ibuprofen and aspirin (called NSAIDs).”", ok:true, why:"It swaps in everyday words and defines the term the patient may see again."},
      {t:"Write it in bold so patients notice it", why:"Bold doesn’t explain the term."},
-     {t:"Remove the warning, because a short leaflet with fewer details is easier to read", why:"The warning matters for safety."}
+     {t:"Remove the warning, because a short flyer with fewer details is easier to read", why:"The warning matters for safety."}
    ]},
    {id:"w1u3-q11", lesson:"w1u3-l2", level:1, q:"What is a **buzzword**?", options:[
      {t:"A technical term that experts in a field share", why:"That is jargon, which can be useful among insiders."},
@@ -1165,7 +1165,7 @@ ICA.addUnit({
    {id:"w1u3-q20", lesson:"w1u3-l3", level:2, q:"Which euphemism **hides** information that readers need?", options:[
      {t:"“Our old cat was put to sleep last week.”", why:"It is gentle, and readers know what happened."},
      {t:"“He is between jobs at the moment.”", why:"It is gentle, and readers still understand that he has no job now."},
-     {t:"“The shop had a year of negative growth.”", ok:true, why:"It hides the plain fact: sales fell."},
+     {t:"“The store had a year of negative growth.”", ok:true, why:"It hides the plain fact: sales fell."},
      {t:"“She is expecting a baby.”", why:"It is gentle and clear."}
    ]},
    {id:"w1u3-q21", lesson:"w1u3-l3", level:1, q:"According to the Federal Plain Language Guidelines, what is true of contractions such as *don’t*?", options:[
@@ -1209,7 +1209,7 @@ ICA.addUnit({
      {t:"“I am a creative problem-solver.”", why:"It is only a label."},
      {t:"“I have excellent communication skills.”", why:"It is only a label."},
      {t:"“I am passionate about customer service and always put the customer first.”", why:"It states a feeling, not evidence."},
-     {t:"“I wrote the shop’s new returns guide, which cut return questions by half.”", ok:true, why:"It names a real task with a result."}
+     {t:"“I wrote the store’s new returns guide, which cut return questions by half.”", ok:true, why:"It names a real task with a result."}
    ]},
    {id:"w1u3-q28", lesson:"w1u3-l4", level:2, q:"“We’ll cross that bridge when it rains.” What is the problem?", options:[
      {t:"It is a simile", why:"There is no *like* or *as*."},

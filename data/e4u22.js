@@ -619,7 +619,7 @@ ICA.addUnit({
         "**Name the counter-argument.** Give the strongest version of the other side, then reply.",
         "**Write plainly.** Short sentences, defined terms, evidence close to each claim."
       ]},
-      "For longer pieces, return to Unit 3’s guide to the master’s dissertation ({{ir-thesis}}) and Unit 8’s guide to the policy brief ({{writing-a-policy-brief}})."
+      "For longer pieces, return to Unit 3’s guide to the master’s research paper ({{ir-thesis}}) and Unit 8’s guide to the policy brief ({{writing-a-policy-brief}})."
     ]},
     {h:"How to keep learning, for free", body:[
       "The field moves quickly. These resources were checked in November 2026 and were free to read or use then:",
@@ -1191,7 +1191,7 @@ ICA.addUnit({
       "**Free resources (checked November 2026).** *Global Studies Quarterly* (the International Studies Association’s fully open-access journal); *Africa Spectrum* and the *Journal of Politics in Latin America* (open access, GIGA); E-International Relations’ open textbooks; Crisis Group’s *CrisisWatch* (monthly, 70+ conflicts, back to 2003); V-Dem (version 16, March 2026, free) and UCDP; Afrobarometer, Latinobarómetro and Arab Barometer."
      ],
      pro:[
-      "**Moving between clusters** is what makes a strong dissertation: a concrete puzzle where two clusters meet, tested in places you know well, with a method you can defend (Unit 3: {{ir-thesis}}).",
+      "**Moving between clusters** is what makes a strong research paper: a concrete puzzle where two clusters meet, tested in places you know well, with a method you can defend (Unit 3: {{ir-thesis}}).",
       "**Staying current.** Build a weekly routine: one journal article, one primary document (a UN resolution, an AU communiqué, a court ruling), one report from a region you know less well. Track sources in a reference manager and date every changeable fact.",
       "**Critique of the map.** Cluster maps reflect how programs are organized, not the world. Global IR scholars argue that curricula still center Western theory and treat other regions as cases; a strong student notices whose questions the map puts at the center ({{global-ir}}).",
       {tip:"Check access terms on each resource’s own site before relying on it: journals, datasets and newsletters change their policies."}

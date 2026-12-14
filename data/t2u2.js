@@ -148,7 +148,7 @@ ICA.addUnit({
    apply:{intro:"Write a small page of your own and check that the browser builds what you meant.", tasks:[
      {t:"A mini page for a place you know", how:[
        "Open the Web Lab **Blank page**. In the **HTML** tab, delete everything.",
-       "Write a heading with `<h1>` and two paragraphs with `<p>` about a place you know: a café, a park, a shop.",
+       "Write a heading with `<h1>` and two paragraphs with `<p>` about a place you know: a café, a park, a store.",
        "In one paragraph, mark two or three words as important with `<strong>`, nested correctly.",
        "Add one image with `src` and a quoted `alt` of at least three words, such as `alt=\"The park gate in spring\"`.",
        "Press **Check my code**. You are done when you see **✓ No problems found**."
@@ -310,7 +310,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"The smallest complete page", body:[
-      {lead:"Every web page, from a one-line note to a huge shop, starts from the same skeleton of about ten lines."},
+      {lead:"Every web page, from a one-line note to a huge store, starts from the same skeleton of about ten lines."},
       "The third needs an internet connection.",
       "In Unit 1, Lesson 4, you saw a page with a `<head>` and a `<body>`. Here is the full skeleton. Read it once; the sections below explain every line.",
       {code:'<!doctype html>\n<html lang="en">\n  <head>\n    <meta charset="utf-8">\n    <meta name="viewport"\n      content="width=device-width, initial-scale=1">\n    <title>Opening hours · Riverside Café</title>\n  </head>\n  <body>\n    <h1>Opening hours</h1>\n    <p>Monday to Saturday, 8 am to 4 pm.</p>\n  </body>\n</html>', lang:"html", label:"HTML · index.html", weblab:"wl-scratch"},
@@ -1161,7 +1161,7 @@ ICA.addUnit({
    learn:[
     {h:"Tables are for data", body:[
       {lead:"A table is for information with rows and columns, where each cell is understood through its row and its column."},
-      "A bus timetable, a price comparison and sports results are all tables. If the information would make sense in a spreadsheet, with headings across the top or down the side, it is probably a data table.",
+      "A bus schedule, a price comparison and sports results are all tables. If the information would make sense in a spreadsheet, with headings across the top or down the side, it is probably a data table.",
       {h:"Not for layout"},
       "Before CSS layout was reliable, people built whole page designs out of invisible tables: a logo in one cell, a menu in another. Don’t. MDN gives three reasons. Screen readers announce layout tables as data, which is confusing. The code is hard to maintain. And tables don’t adapt to small screens. CSS layout (Unit 3) does the job properly."
     ]},
@@ -1911,7 +1911,7 @@ ICA.addUnit({
      {t:"`<strong><p>Open every day</strong></p>`", why:"`<strong>` opened first, so it must close last, after `</p>`. Here they cross."},
      {t:"`<p>Open <strong>every day</p>`", why:"`<strong>` is never closed, so the browser has to guess where the importance ends."}
    ]},
-   {id:"t2u2-q08", lesson:"t2u2-l1", level:3, q:"Priya’s paragraph reads `<p>Order online at <a href=\"https://example.org/order>our shop</a>. Delivery is free.</p>` Everything after “Order online at” disappears, including the next sentence. Why?", options:[
+   {id:"t2u2-q08", lesson:"t2u2-l1", level:3, q:"Priya’s paragraph reads `<p>Order online at <a href=\"https://example.org/order>our store</a>. Delivery is free.</p>` Everything after “Order online at” disappears, including the next sentence. Why?", options:[
      {t:"The `href` value is missing its closing quote, so the rest of the file is swallowed into the attribute", ok:true, why:"Without the second `\"`, the browser keeps reading the attribute value until it finds one, taking the link and text with it. Adding the quote fixes it."},
      {t:"Links can’t appear inside paragraphs", why:"Links inside paragraphs are completely normal."},
      {t:"The word “Delivery” is reserved in HTML", why:"Ordinary words are never reserved; HTML only reacts to markup characters."},

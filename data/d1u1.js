@@ -67,7 +67,7 @@ ICA.addUnit({
     {h:"Different aims, different tests", body:[
       {table:[["","Main aim","Judged by"],["**Art**","To express an idea, a feeling or a view of the world","What it makes people think and feel; the artist’s own vision"],["**Decoration**","To make a surface or object more pleasant","Whether it looks good and suits its place"],["**Design**","To do a job for particular people","Whether those people notice it, understand it and can act on it"]]},
       "A painting in a gallery doesn’t need to be understood in three seconds. Viewers can take their time, and each person may see something different. That freedom is part of what art is for.",
-      "A design is different. A bus timetable that only some people can read has failed, however beautiful it is. Design is made for other people, for a reason, and usually under limits of time, money and space."
+      "A design is different. A bus schedule that only some people can read has failed, however beautiful it is. Design is made for other people, for a reason, and usually under limits of time, money and space."
     ]},
     {h:"They often work together", body:[
       "Real pieces often mix all three. Here is a poster for an invented lantern festival.",
@@ -78,7 +78,7 @@ ICA.addUnit({
     {h:"Art, decoration or design?", body:[
       {h:"Your turn 1"},
       "For each item, write in your notes: (1) its main aim, (2) art, decoration or design, and (3) how you would judge whether it works. Some items mix two. Then say which part does which job.",
-      {ex:"a) A large painting with no words on the wall of a community center\nb) The sign above a fire exit\nc) Flowers printed around the edge of a birthday card\nd) A bus timetable at a bus stop\ne) A wedding invitation with a pattern of leaves around the names, the date and the address", label:"Your turn 1: five items"},
+      {ex:"a) A large painting with no words on the wall of a community center\nb) The sign above a fire exit\nc) Flowers printed around the edge of a birthday card\nd) A bus schedule at a bus stop\ne) A wedding invitation with a pattern of leaves around the names, the date and the address", label:"Your turn 1: five items"},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -140,7 +140,7 @@ ICA.addUnit({
     {id:"d1u1-l1-x1", after:3, type:"sort", q:"Sort each item by its main aim.", buckets:["Mainly art","Mainly decoration","Mainly design"], items:[
       {t:"A sculpture in a park that shows a mother and child", b:0, why:"It expresses an idea and invites people to feel something. No one has to use it."},
       {t:"A pattern of stars printed on wrapping paper", b:1, why:"It makes the paper pleasant. It has no message to understand."},
-      {t:"The labels on the buttons of a lift", b:2, why:"People must find their floor quickly. You judge the labels by whether they can."},
+      {t:"The labels on the buttons of an elevator", b:2, why:"People must find their floor quickly. You judge the labels by whether they can."},
       {t:"A medicine label that shows the dose", b:2, why:"Its job is to help people take the right amount safely."},
       {t:"A carved wooden frame around a mirror", b:1, why:"It makes the mirror look nicer, but it carries no message."},
       {t:"A self-portrait painted in bright, angry colors", b:0, why:"It expresses the painter’s feelings. Each viewer may read it differently."}
@@ -202,7 +202,7 @@ ICA.addUnit({
    learn:[
     {h:"Communication you can see", body:[
       {lead:"Visual communication is any message that people understand by seeing it."},
-      "A traffic light, a map of a train line, a chart in the news, a photo on a menu, a warning symbol on a bottle, a “Sale” sign in a shop window: all of these are visual communication. Some use words, some use pictures and symbols, and many use both.",
+      "A traffic light, a map of a train line, a chart in the news, a photo on a menu, a warning symbol on a bottle, a “Sale” sign in a store window: all of these are visual communication. Some use words, some use pictures and symbols, and many use both.",
       "Graphic design is one part of this big field. It is the planned arranging of type (letters and words), images, color and space so that a message reaches particular people. A graphic designer may not take the photo or draw the picture. The designer decides how the pieces work together.",
       {fig:'<svg viewBox="0 0 340 270"><rect class="d-panel" x="6" y="6" width="328" height="258" rx="14" stroke-width="2"/><text x="170" y="30" text-anchor="middle" font-weight="bold">Visual communication</text><text class="s" x="170" y="47" text-anchor="middle">any message people understand by seeing</text><rect class="d-gold" x="70" y="104" width="200" height="66" rx="10" stroke-width="2.5"/><text x="170" y="128" text-anchor="middle" font-weight="bold">Graphic design</text><text class="s" x="170" y="145" text-anchor="middle">arranging type, images,</text><text class="s" x="170" y="160" text-anchor="middle">color and space for a job</text><rect class="d-lup" x="18" y="60" width="96" height="34" rx="8" stroke-width="1.5"/><text x="66" y="82" text-anchor="middle">Photography</text><rect class="d-lup" x="226" y="60" width="96" height="34" rx="8" stroke-width="1.5"/><text x="274" y="82" text-anchor="middle">Illustration</text><rect class="d-sage" x="18" y="182" width="96" height="34" rx="8" stroke-width="1.5"/><text x="66" y="204" text-anchor="middle">Signs, maps</text><rect class="d-sage" x="122" y="182" width="96" height="34" rx="8" stroke-width="1.5"/><text x="170" y="204" text-anchor="middle">Charts</text><rect class="d-sage" x="226" y="182" width="96" height="34" rx="8" stroke-width="1.5"/><text x="274" y="204" text-anchor="middle">Screens</text><rect class="d-rose" x="122" y="222" width="96" height="34" rx="8" stroke-width="1.5"/><text x="170" y="244" text-anchor="middle">Motion</text><path class="d-soft" d="M114 86 L130 104 M226 86 L210 104 M66 182 L100 170 M170 182 V170 M274 182 L240 170" stroke-width="1.5"/></svg>', alt:"A large box labeled Visual communication. In the middle, a highlighted box labeled Graphic design: arranging type, images, color and space for a job. Around it, smaller boxes for photography, illustration, signs and maps, charts, screens and motion, each joined to graphic design by a line.", cap:"Graphic design is one part of visual communication. It often brings the other parts together."},
       "Photographers, illustrators, mapmakers and video makers all communicate visually. A graphic designer often combines their work: a photo, a headline and a map on one poster, for example."
@@ -214,7 +214,7 @@ ICA.addUnit({
     ]},
     {h:"Kinds of design work", body:[
       "Design work is often grouped by what it makes. One person may do several kinds. This track has a unit for most of them.",
-      {table:[["Kind of work","What it makes","In this track"],["Identity and branding","Logos, colors and styles that make a business or group recognizable","Unit 10"],["Layout and publications","Flyers, posters, menus, booklets, magazines","Units 7 and 11"],["[[information-design|Information design]]","Timetables, forms, instructions, charts, diagrams","Unit 9"],["[[wayfinding|Wayfinding]]","Signs and maps that help people find their way","Unit 9"],["Screens","Websites, app screens, slides","Units 12 and 13"],["Motion","Animated titles, short videos, moving graphics","Unit 13"]]}
+      {table:[["Kind of work","What it makes","In this track"],["Identity and branding","Logos, colors and styles that make a business or group recognizable","Unit 10"],["Layout and publications","Flyers, posters, menus, booklets, magazines","Units 7 and 11"],["[[information-design|Information design]]","Schedules, forms, instructions, charts, diagrams","Unit 9"],["[[wayfinding|Wayfinding]]","Signs and maps that help people find their way","Unit 9"],["Screens","Websites, app screens, slides","Units 12 and 13"],["Motion","Animated titles, short videos, moving graphics","Unit 13"]]}
     ]},
     {h:"Worked example: one tea house", body:[
       {ex:"Nadia and her brother open a small tea house. In the first month they need:\n\n• a name and a simple **logo** for the sign and the cups (identity)\n• a **menu** that customers read at the table (layout and information design)\n• a **sign** outside and a small arrow to the restrooms (wayfinding)\n• a **square post** for social media about the opening day (screens)\n• a short **video** of tea being poured, with the opening times (motion)\n\nOne business, five kinds of design work. Each piece has a different audience moment: a passer-by has two seconds, a customer at the table has two minutes.", label:"Worked example: one tea house, many designs"},
@@ -228,7 +228,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.** Here is one learner’s list. Yours will be different.",
-      {ex:"1. Rice cooker buttons. For me, every day, a few seconds. Information design. Words and small symbols.\n2. Bus stop sign. For travelers, a quick glance. Wayfinding. Words, a number and a bus symbol.\n3. Logo on a cereal box. For shoppers, a second in the shop. Identity. Letters and a picture.\n4. A weather app screen. For anyone, about ten seconds. Screens and information design. Numbers, words and icons.\n5. Poster for a dance class at the gym. For gym members, a few seconds while walking past. Layout. Big words, a photo, small details.", label:"Model list"},
+      {ex:"1. Rice cooker buttons. For me, every day, a few seconds. Information design. Words and small symbols.\n2. Bus stop sign. For travelers, a quick glance. Wayfinding. Words, a number and a bus symbol.\n3. Logo on a cereal box. For shoppers, a second in the store. Identity. Letters and a picture.\n4. A weather app screen. For anyone, about ten seconds. Screens and information design. Numbers, words and icons.\n5. Poster for a dance class at the gym. For gym members, a few seconds while walking past. Layout. Big words, a photo, small details.", label:"Model list"},
       "Notice the times. Most visual communication gets only seconds of attention. That is why designers think so much about what people see first."
     ]},
     {h:"Words, pictures and symbols", body:[
@@ -288,7 +288,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l2-x3", after:2, type:"match", q:"Match each piece to the kind of design work.", pairs:[
       ["Arrows and signs in a hospital","Wayfinding","They help people find their way."],
-      ["A train timetable","Information design","It organizes facts so people can find what they need."],
+      ["A train schedule","Information design","It organizes facts so people can find what they need."],
       ["The logo and colors of a small bakery","Identity and branding","They make the bakery recognizable."],
       ["A four-page newsletter","Layout and publications","It arranges text and images across pages."],
       ["A 10-second animated title for a video","Motion","It moves on screen."]
@@ -372,7 +372,7 @@ ICA.addUnit({
       "Anything else is extra. Extra can be good: a friendly line or a picture can make people care. But extra must never push the main message or the facts out of sight."
     ]},
     {h:"Worked example: a choir concert", body:[
-      {ex:"Rosa sings in a community choir. The choir asks her to make a flyer for its winter concert.\n\n**Purpose:** After seeing this, people who live near the church hall will come to the concert on 12 December.\n**Audience:** neighbors of all ages, including families and older people; many walk past the hall’s noticeboard and the local shop. They glance for a few seconds. Some read English as a second language.\n**Main message:** “Free winter concert, 12 December.”\n**Facts:** Saturday 12 December, 6 p.m.; St. Mark’s Church Hall, Hill Street; free, donations welcome; about one hour; children welcome; step-free entrance.\n**Call to action:** “Just come. No tickets needed.”\n**Extra:** one line about the songs (“songs from six countries”); a simple drawing of a music note.", label:"Worked example: Rosa’s plan"},
+      {ex:"Rosa sings in a community choir. The choir asks her to make a flyer for its winter concert.\n\n**Purpose:** After seeing this, people who live near the church hall will come to the concert on 12 December.\n**Audience:** neighbors of all ages, including families and older people; many walk past the hall’s noticeboard and the local store. They glance for a few seconds. Some read English as a second language.\n**Main message:** “Free winter concert, 12 December.”\n**Facts:** Saturday 12 December, 6 p.m.; St. Mark’s Church Hall, Hill Street; free, donations welcome; about one hour; children welcome; step-free entrance.\n**Call to action:** “Just come. No tickets needed.”\n**Extra:** one line about the songs (“songs from six countries”); a simple drawing of a music note.", label:"Worked example: Rosa’s plan"},
       "Rosa hasn’t chosen a single color yet, but she already knows a lot about the design. “Free winter concert” must be the biggest text. The date must be easy to find. “No tickets needed” answers a question that might stop people coming. And the step-free entrance matters to some of her audience, so it goes on the flyer."
     ]},
     {h:"Write the three answers", body:[
@@ -406,7 +406,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u1-l3-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: free bike repair afternoon",
        prompt:"Write the purpose, audience and main message first. Then arrange a notice for a free bike repair afternoon, so that a passer-by gets the main message first and finds the facts easily.",
-       text:"**Free bike repair afternoon.**\n\nVolunteers at the Northside Community Center fix bikes for free.\n\n**When:** Sunday 18 May, 1 p.m. to 4 p.m.\n**Where:** the parking lot of the Northside Community Center, 22 Elm Road.\n**Cost:** free. Donations of old bike parts are welcome.\n**Who for:** anyone with a bike that needs a small repair: flat tires, brakes, chains.\n**What to do:** bring your bike. No need to sign up.\n\nThe notice will hang on noticeboards in shops and at the library. People glance at it while walking past.",
+       text:"**Free bike repair afternoon.**\n\nVolunteers at the Northside Community Center fix bikes for free.\n\n**When:** Sunday 18 May, 1 p.m. to 4 p.m.\n**Where:** the parking lot of the Northside Community Center, 22 Elm Road.\n**Cost:** free. Donations of old bike parts are welcome.\n**Who for:** anyone with a bike that needs a small repair: flat tires, brakes, chains.\n**What to do:** bring your bike. No need to sign up.\n\nThe notice will hang on noticeboards in stores and at the library. People glance at it while walking past.",
        rubric:["The main message (free bike repair) is the first thing people see","Date, time and place are grouped and easy to find","The call to action (bring your bike, no sign-up) is clear","Nothing extra competes with the main message","I wrote the purpose, audience and main message before I started"]},
       "Look at your notice from a step back, or set the lab’s zoom to 50% so it is small. What do you notice first? A model is at the start of the next part."
     ]},
@@ -434,7 +434,7 @@ ICA.addUnit({
       ["A label that shows how to open a child-safe bottle","To instruct","People must do something correctly."],
       ["A notice that the swimming pool is closed on Monday","To inform","People need to know a fact."],
       ["A poster asking people to sign a petition for a new crossing","To persuade","It wants people to agree and act."],
-      ["The name and logo on the front of a shop","To identify","It helps people recognize the shop."]
+      ["The name and logo on the front of a store","To identify","It helps people recognize the store."]
     ]},
     {id:"d1u1-l3-x3", after:2, type:"mcq", q:"Kenji designs a poster for a community health day. His audience is mostly older adults. What is the best way to use that fact?", options:[
       {t:"Leave out the website, because older adults don’t use the internet", why:"That is a stereotype. Many older adults use the internet every day."},
@@ -524,7 +524,7 @@ ICA.addUnit({
       "A model brief is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"**Background:** Ines’s bakery turns five.\n**Purpose:** After seeing this, customers and neighbors will come to the bakery on Saturday the 14th.\n**Audience:** followers on social media, and people walking past the window. ASK: Who are most of your customers?\n**Main message:** “Our 5th birthday: free cupcake, Saturday 14th.”\n**Must include:** date; free cupcake for the first 50 people; the bakery’s name and logo. ASK: What time do you open? What is the address?\n**Deliverables:** a square post, and a window poster. ASK: What size is the window space? Will you print it at home or at a shop?\n**Constraints:** “not too pink”. ASK: Which colors does the bakery already use? When do you need it?\n**Success:** ASK: How many people would make you happy?\n**Approval:** Ines.", label:"Model answer to Your turn 1"},
+      {ex:"**Background:** Ines’s bakery turns five.\n**Purpose:** After seeing this, customers and neighbors will come to the bakery on Saturday the 14th.\n**Audience:** followers on social media, and people walking past the window. ASK: Who are most of your customers?\n**Main message:** “Our 5th birthday: free cupcake, Saturday 14th.”\n**Must include:** date; free cupcake for the first 50 people; the bakery’s name and logo. ASK: What time do you open? What is the address?\n**Deliverables:** a square post, and a window poster. ASK: What size is the window space? Will you print it at home or at a print shop?\n**Constraints:** “not too pink”. ASK: Which colors does the bakery already use? When do you need it?\n**Success:** ASK: How many people would make you happy?\n**Approval:** Ines.", label:"Model answer to Your turn 1"},
       "**The three most important questions:** the opening time and address (without them, nobody can come), the deadline (it tells you how much time you have), and the window size (it decides the whole layout of the poster). “Not too pink” is useful too. It is a constraint, and it suggests asking about the bakery’s existing colors."
     ]},
     {h:"Limits are useful", body:[
@@ -580,7 +580,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l4-x2", after:1, type:"mcq", q:"What is a deliverable?", options:[
       {t:"The exact thing you hand over: its format, size, file type and number", ok:true, why:"For example, “one A5 flyer as a PDF and one square PNG”."},
-      {t:"The person who delivers printed flyers to shops and libraries around town", why:"In a brief, a deliverable is the finished design file or object, not a person."},
+      {t:"The person who delivers printed flyers to stores and libraries around town", why:"In a brief, a deliverable is the finished design file or object, not a person."},
       {t:"The main message of the design", why:"That is the message part of the brief."},
       {t:"The deadline", why:"The deadline is a constraint."}
     ]},
@@ -1351,7 +1351,7 @@ ICA.addUnit({
       {tip:"Write the credit line the moment you download an image, and keep it in your notes with the file. Finding the source again a week later is much harder."}
     ]},
     {h:"Worked example: a market photo", body:[
-      {ex:"Leilani is making a free flyer for her neighborhood’s Saturday market. She wants a photo of fruit stalls.\n\n• **Option 1:** a beautiful photo from an image search. The source is unknown. **Answer: no.** She can’t check who owns it.\n• **Option 2:** a photo on a free stock site. Its license allows use on flyers without credit. **Answer: yes**, but she saves a copy of the license page with the date, in case the site changes it.\n• **Option 3:** a CC BY-NC photo on a photo-sharing site. Her flyer is free and non-commercial. **Answer: probably yes**, with credit. But if a shop later uses the same flyer as an ad, NC would no longer fit.\n• **Option 4:** she walks to the market on Saturday morning and takes her own photo. **Answer: yes**, and it shows the real market. She asks the stall holder before taking a photo where people’s faces show.\n\nShe chooses option 4. Her own photo is honest, free and shows the real place.", label:"Worked example: Leilani chooses an image"}
+      {ex:"Leilani is making a free flyer for her neighborhood’s Saturday market. She wants a photo of fruit stalls.\n\n• **Option 1:** a beautiful photo from an image search. The source is unknown. **Answer: no.** She can’t check who owns it.\n• **Option 2:** a photo on a free stock site. Its license allows use on flyers without credit. **Answer: yes**, but she saves a copy of the license page with the date, in case the site changes it.\n• **Option 3:** a CC BY-NC photo on a photo-sharing site. Her flyer is free and non-commercial. **Answer: probably yes**, with credit. But if a store later uses the same flyer as an ad, NC would no longer fit.\n• **Option 4:** she walks to the market on Saturday morning and takes her own photo. **Answer: yes**, and it shows the real market. She asks the stall holder before taking a photo where people’s faces show.\n\nShe chooses option 4. Her own photo is honest, free and shows the real place.", label:"Worked example: Leilani chooses an image"}
     ]},
     {h:"Allowed or not?", body:[
       {h:"Your turn 1"},
@@ -1501,7 +1501,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Model answer to Your turn 1.** The facts on your flyer may be different. Check the shape of your answer.",
-      {ex:"Purpose: After seeing this, people who live or work nearby will come to the event.\nAudience: adults and families passing a noticeboard or a shop window; they glance for a few seconds; some read slowly or in a second language.\nMain message: the event’s name, plus one word that says why to come (for example, “free”).\nMust include: event name, date, time, place, the details, what to do (the call to action).\nDeliverable and constraints: one flyer in the lab’s format; every fact kept; main message readable at phone size; passes the gray test; no color-only meaning.", label:"Model brief"},
+      {ex:"Purpose: After seeing this, people who live or work nearby will come to the event.\nAudience: adults and families passing a noticeboard or a store window; they glance for a few seconds; some read slowly or in a second language.\nMain message: the event’s name, plus one word that says why to come (for example, “free”).\nMust include: event name, date, time, place, the details, what to do (the call to action).\nDeliverable and constraints: one flyer in the lab’s format; every fact kept; main message readable at phone size; passes the gray test; no color-only meaning.", label:"Model brief"},
       "Notice that the main message is short. Everything else on the flyer supports it."
     ]},
     {h:"Step 2: thumbnails", body:[
@@ -1693,7 +1693,7 @@ ICA.addUnit({
     summary:"How design differs from art and decoration, and how visual communication and graphic design fit together.",
     levels:{
      starter:[
-      "Design is planning something to do a job for particular people. A fire-exit sign, a bus timetable and a medicine label are all designs. Each one is judged by a simple test: do the right people notice it, understand it and act on it?",
+      "Design is planning something to do a job for particular people. A fire-exit sign, a bus schedule and a medicine label are all designs. Each one is judged by a simple test: do the right people notice it, understand it and act on it?",
       "Art mainly expresses an idea or a feeling. Viewers can take their time, and each may see something different. Decoration mainly makes a surface pleasant, like flowers around the edge of a card.",
       "Real pieces often mix all three. A festival poster can have an illustration (art), a border (decoration) and careful choices about what is biggest and where things go (design).",
       {key:"Ask “what is it for, and for whom?” That question tells design apart from art and decoration."}
@@ -1878,7 +1878,7 @@ ICA.addUnit({
    {id:"decoration", term:"Decoration", def:"Patterns, borders and ornaments that make a surface or object more pleasant. Decoration carries no message of its own.", codex:"what-is-design"},
    {id:"visual-communication", term:"Visual communication", def:"Any message people understand by seeing it: signs, maps, charts, photos, icons, screens and moving images.", codex:"what-is-design"},
    {id:"graphic-design", term:"Graphic design", def:"The planned arrangement of type, images, color and space so that a message reaches particular people. Also called communication design.", codex:"what-is-design"},
-   {id:"information-design", term:"Information design", def:"Design that organizes facts so people can find and use them: timetables, forms, instructions, charts and diagrams.", codex:"what-is-design"},
+   {id:"information-design", term:"Information design", def:"Design that organizes facts so people can find and use them: schedules, forms, instructions, charts and diagrams.", codex:"what-is-design"},
    {id:"wayfinding", term:"Wayfinding", def:"Signs, maps and other design that help people find their way through a place, such as a station, a hospital or a city.", codex:"what-is-design"},
    {id:"intended-audience", term:"Intended audience", def:"The particular people a design is made for, including where they see it and how long they look. It is never simply “everyone”.", codex:"purpose-audience-message"},
    {id:"design-brief", term:"Design brief", def:"A short written description of a design job: its purpose, audience, message, content, deliverables, constraints, success measure and who approves it.", codex:"design-brief-guide"},
@@ -2177,11 +2177,11 @@ ICA.addUnit({
      {t:"Use blue and purple instead of green and red", why:"Color would still carry the meaning alone."},
      {t:"Remove the colors completely and use only the clinic’s logo next to each time slot", why:"The logo carries no meaning about open or full."}
    ]},
-   {id:"d1u1-q46", lesson:"d1u1-l8", level:3, q:"A shop poster says “EVERYTHING 70% OFF!” in huge letters. At the bottom, in tiny gray text: “on selected items while stocks last”. What is wrong?", options:[
+   {id:"d1u1-q46", lesson:"d1u1-l8", level:3, q:"A store poster says “EVERYTHING 70% OFF!” in huge letters. At the bottom, in tiny gray text: “on selected items while stocks last”. What is wrong?", options:[
      {t:"Nothing: the conditions are on the poster", why:"They are there, but hidden by size and contrast."},
      {t:"Only the color: gray is unfashionable", why:"Fashion isn’t the issue."},
      {t:"The conditions are hidden by size and contrast, so the poster misleads", ok:true, why:"Honest design puts conditions next to the offer, readable."},
-     {t:"The headline should be smaller so it fits better with the rest of the shop window", why:"The headline’s size isn’t the main problem; the hidden condition is."}
+     {t:"The headline should be smaller so it fits better with the rest of the store window", why:"The headline’s size isn’t the main problem; the hidden condition is."}
    ]},
    {id:"d1u1-q47", lesson:"d1u1-l8", level:1, q:"What is inclusive design?", options:[
      {t:"Designing from the start for the full range of people who might use it", ok:true, why:"It includes people with disabilities, and often helps everyone."},
@@ -2211,7 +2211,7 @@ ICA.addUnit({
    {id:"d1u1-q51", lesson:"d1u1-l9", level:2, q:"Which use fits a CC BY-NC license?", options:[
      {t:"An ad for a paid online course sold by a company", why:"That is commercial; NC rules it out."},
      {t:"A free flyer for a neighborhood cleanup, with credit", ok:true, why:"The use is non-commercial, and it gives credit."},
-     {t:"A T-shirt design sold in a shop", why:"Selling is commercial."},
+     {t:"A T-shirt design sold in a store", why:"Selling is commercial."},
      {t:"A free flyer for a community event, without any credit to the photographer", why:"BY requires credit."}
    ]},
    {id:"d1u1-q52", lesson:"d1u1-l9", level:2, q:"What is a derivative work?", options:[

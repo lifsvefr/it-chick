@@ -889,7 +889,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Notice register in your own week, and choose it on purpose once. You can come back later to finish your notes.", tasks:[
      {t:"Notice your switches", how:[
-       "For one day, notice three times you change how you speak: with a friend, at a shop, at work or school, on the phone.",
+       "For one day, notice three times you change how you speak: with a friend, at a store, at work or school, on the phone.",
        "For each one, write what changed: words, directness, names, voice."],
       write:"Situation 1… what changed… · Situation 2… · Situation 3…"},
      {t:"Choose a register on purpose", how:[

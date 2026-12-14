@@ -1,7 +1,7 @@
 /* International Studies · Unit 7 · Media, communication and world politics */
 ICA.addUnit({
   id:"e4u7", track:"e4", n:7, title:"Media, communication and world politics", icon:"📡",
-  blurb:"How news and platforms shape world politics. Media systems compared, press freedom indices and who owns the news. Agenda setting, framing, the CNN effect and the propaganda model. The public sphere, protest and platform regulation. Information disorder, state influence operations, fact-checking and AI. And how to research media for a seminar paper or dissertation.",
+  blurb:"How news and platforms shape world politics. Media systems compared, press freedom indices and who owns the news. Agenda setting, framing, the CNN effect and the propaganda model. The public sphere, protest and platform regulation. Information disorder, state influence operations, fact-checking and AI. And how to research media for a seminar paper or master’s research paper.",
   goals:[
     "Compare media systems with Hallin and Mancini’s models and their extensions beyond the West, and read press freedom indices critically",
     "Use agenda setting, framing, news values, the CNN effect and the propaganda model to analyze real coverage, and say who disagrees with each",
@@ -596,7 +596,7 @@ ICA.addUnit({
       "Two cases are still cited. In 2014 a Facebook study altered the news feeds of 689,003 users to test emotional contagion without their specific consent. It prompted wide criticism. In 2018 it emerged that data on up to 87 million Facebook users had reached the political consultancy Cambridge Analytica. The data had been gathered through a personality quiz app."
     ]},
     {h:"Writing it up", body:[
-      "A media chapter in a dissertation is judged on transparency: could another researcher repeat what you did and check your claims? The methods section should state the corpus: outlets, dates, search terms, number of items and how you removed duplicates. It should give the codebook and where readers can see it (often an appendix), reliability results, and limits.",
+      "A media chapter in a research paper is judged on transparency: could another researcher repeat what you did and check your claims? The methods section should state the corpus: outlets, dates, search terms, number of items and how you removed duplicates. It should give the codebook and where readers can see it (often an appendix), reliability results, and limits.",
       {ex:"“The corpus comprises 412 articles from four English-language dailies in Indonesia and Australia (two per country, selected for reach and contrasting editorial lines), published between 1 and 30 November, retrieved from a library news database with the search terms listed in Appendix A. Duplicate wire stories were removed. Two coders applied a five-frame codebook (Appendix B) adapted from Semetko and Valkenburg (2000); on a pilot sample of 60 articles, Krippendorff’s alpha ranged from 0.71 to 0.84 across frames. The design captures print-and-web coverage only and cannot speak to how readers interpreted it.”", label:"Worked example: a methods paragraph (invented figures)"},
       "Notice the final sentence. Framing analysis shows what texts offer. Claims about effects on audiences need audience data, such as surveys, experiments or interviews. Mixing them (Lesson 2’s framing with Lesson 3’s audience evidence) is a common and strong design.",
       {list:[
@@ -717,7 +717,7 @@ ICA.addUnit({
      {t:"Nothing more, because a computer model removes the coder bias that humans bring", why:"The lesson lists this as a misconception: automated tools inherit the biases of their training data and of the news they read."},
      {t:"Report only the English results, because Thai articles are harder for models to code", why:"Dropping one language would distort a comparative study. She should test and report accuracy in both."},
      {t:"Skip the codebook, because the model can define the frames itself from the articles", why:"A codebook makes the study replicable. Without it, no one can check what “conflict” meant."}]},
-   {id:"e4u7-cp11", lesson:"e4u7-l5", level:3, q:"A dissertation finds that 70% of articles about a neighboring country used the conflict frame, and concludes that readers became more hostile to that country. What is the best advice?", options:[
+   {id:"e4u7-cp11", lesson:"e4u7-l5", level:3, q:"A research paper finds that 70% of articles about a neighboring country used the conflict frame, and concludes that readers became more hostile to that country. What is the best advice?", options:[
      {t:"The claim stands, because 70% of articles is a clear and large majority", why:"A share of articles describes texts, not readers. However large, it can’t show what readers came to think."},
      {t:"The claim stands, because agenda setting shows media tell people what to think", why:"Cohen’s point was the reverse: media are better at telling people what to think about than what to think."},
      {t:"Recode the articles with inductive frames, which will then show the effect on readers", why:"Changing the coding method still only describes texts. Effects need evidence from the audience."},
@@ -1340,7 +1340,7 @@ ICA.addUnit({
      {t:"A subscription newspaper archive run by a publisher", why:"GDELT is free and open; subscription archives include Factiva and Nexis Uni."},
      {t:"A survey of news habits in 48 markets", why:"That is the *Digital News Report*."},
      {t:"Meta’s replacement for CrowdTangle", why:"That is the Meta Content Library."}]},
-   {id:"e4u7-q40", lesson:"e4u7-l5", level:3, q:"A dissertation uses GDELT to claim that a border region was “peaceful” for ten years because few events were recorded. What is the strongest methodological objection?", options:[
+   {id:"e4u7-q40", lesson:"e4u7-l5", level:3, q:"A research paper uses GDELT to claim that a border region was “peaceful” for ten years because few events were recorded. What is the strongest methodological objection?", options:[
      {t:"Low coverage may mean neglect, not peace", ok:true, why:"Correct. Event data built from news inherit news values, so validate with other sources. Absence in the data is not evidence of absence of events."},
      {t:"GDELT only covers Europe", why:"It monitors news from nearly every country."},
      {t:"GDELT has no data before 2020", why:"Its archives go back to 1979."},

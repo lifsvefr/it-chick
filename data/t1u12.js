@@ -59,7 +59,7 @@ ICA.addUnit({
       {ex:"Total: 10.0", label:"Expected output", mono:true},
       "4 × 2.50 is 10. Python shows `10.0` and not `10` because `price` has a decimal point, so the answer is a decimal number too. Lesson 2 of these four explains why.",
       {h:"Your turn 2"},
-      "Write your own version for a different shop. Five coffees cost 3.20 each. Change the comment and use the names `cups` and `price`. Type it without copying, then run it.",
+      "Write your own version for a different store. Five coffees cost 3.20 each. Change the comment and use the names `cups` and `price`. Type it without copying, then run it.",
       {ex:"Total: 16.0", label:"Expected output", mono:true},
       "If your version shows something else, compare it with `bus.py` line by line. A model answer: `# Cost of coffees`, `cups = 5`, `price = 3.20`, `total = cups * price`, `print(\"Total:\", total)`."
     ]},
@@ -287,7 +287,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use types and tracing on real things around you.", tasks:[
-     {t:"Name the data types in a real form", how:["Open any sign-up, booking or settings form: an online shop’s address form, a library account page, your phone’s alarm settings. Don’t submit anything.","List each field and write the data type it should be stored as: string, integer, float, Boolean, a date, or a choice from a fixed list.","Find at least one field made of digits that should be a string (a phone number, postal code, card or ID number) and explain why in one sentence."], write:"Each field and its data type"},
+     {t:"Name the data types in a real form", how:["Open any sign-up, booking or settings form: an online store’s address form, a library account page, your phone’s alarm settings. Don’t submit anything.","List each field and write the data type it should be stored as: string, integer, float, Boolean, a date, or a choice from a fixed list.","Find at least one field made of digits that should be a string (a phone number, postal code, card or ID number) and explain why in one sentence."], write:"Each field and its data type"},
      {t:"Trace your own program, then check it", how:["Write a program of four or five lines that stores two or three values and changes at least one of them, for example `steps = 4000`, `steps = steps + 2500`, `goal = 8000`, `left = goal - steps`, `print(left)`.","On paper, draw a trace table with one column per variable and one row per line. Fill it in.","Write down what you expect the program to show. Then run it in the Scratchpad. For the example, expect `1500`.","If the result differs, find the line where your table went wrong."], write:"Your program, your trace table and the output"}
    ], proof:"You’ve checked types with `type()`, seen why floats are approximate, and traced a program on paper before running it."},
    read:[
@@ -417,7 +417,7 @@ ICA.addUnit({
     ], hint2:"How many checks happen on one day? How many days are there?"}
    ],
    apply:{intro:"Plan on paper, then turn a plan into a program that runs.", tasks:[
-     {t:"Plan a routine with pseudocode and a flowchart (on paper)", how:["Pick a small routine with at least one decision and one repeat: packing a school bag, locking up a shop, sorting the mail, a weekly medicine schedule.","Write it as pseudocode using SET, IF … THEN … ELSE, and FOR EACH or WHILE. Indent the lines that belong inside.","Draw the same steps as a flowchart on paper. Use ovals to start and end, rectangles for steps, a diamond for each question, a slanted box for any output, and an arrow back for the loop.","Give it to someone else to follow exactly as written. Wherever they have to guess, your steps aren’t precise enough yet, so fix them."], write:"Your pseudocode, and one place where your tester had to guess"},
+     {t:"Plan a routine with pseudocode and a flowchart (on paper)", how:["Pick a small routine with at least one decision and one repeat: packing a school bag, locking up a store, sorting the mail, a weekly medicine schedule.","Write it as pseudocode using SET, IF … THEN … ELSE, and FOR EACH or WHILE. Indent the lines that belong inside.","Draw the same steps as a flowchart on paper. Use ovals to start and end, rectangles for steps, a diamond for each question, a slanted box for any output, and an arrow back for the loop.","Give it to someone else to follow exactly as written. Wherever they have to guess, your steps aren’t precise enough yet, so fix them."], write:"Your pseudocode, and one place where your tester had to guess"},
      {t:"Count the wet plants too", how:["Start from the garden program in Your turn 3.","Add a second counter, `wet = 0`, next to `watered = 0`.","Add an `else:` under the `if` (indented 4 spaces, at the same level as `if`), and under it `wet = wet + 1` (indented 8 spaces).","Add a last line, `print(wet, \"plants were wet\")`, with no indentation.","With the list `[\"wet\", \"dry\", \"wet\", \"wet\", \"dry\", \"dry\"]`, expect `3 plants watered`, then `3 plants were wet`."], write:"Your program and its output"}
    ], proof:"You’ve run a decision and two loops, traced a counter on paper, and planned a routine as pseudocode and a flowchart."},
    read:[
@@ -616,12 +616,12 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u12-l2-x9", after:0, type:"sort", q:"A small online shop holds these kinds of data. Which are critical?", buckets:["Critical","Non-critical"], items:[
-      {t:"Customer orders and invoices", b:0, why:"The shop can’t work or pay its taxes without them, and they can’t be recreated."},
+    {id:"t1u12-l2-x9", after:0, type:"sort", q:"A small online store holds these kinds of data. Which are critical?", buckets:["Critical","Non-critical"], items:[
+      {t:"Customer orders and invoices", b:0, why:"The store can’t work or pay its taxes without them, and they can’t be recreated."},
       {t:"Customers’ accounts and addresses", b:0, why:"Losing or leaking them harms customers and the business, and brings legal duties."},
       {t:"Staff payroll records", b:0, why:"Needed to pay people and required by law."},
       {t:"Copies of web pages saved for speed (a cache)", b:1, why:"They can simply be downloaded again."},
-      {t:"Old drafts of a newsletter that was already sent", b:1, why:"The shop can work without them; the final version exists."}
+      {t:"Old drafts of a newsletter that was already sent", b:1, why:"The store can work without them; the final version exists."}
     ]},
     {id:"t1u12-l2-x1", after:1, type:"sort", q:"Sort each example into its data category.", buckets:["Structured","Semi-structured","Unstructured"], items:[
       {t:"A class register: student ID, name, and present or absent for each date", b:0, why:"Every record has the same fields, so it fits rows and columns: structured."},
@@ -768,7 +768,7 @@ ICA.addUnit({
       {t:"Lucía’s list of the 40 books she owns", b:0, why:"Small, one kind of thing, one person editing: a spreadsheet does the job with no setting up."},
       {t:"Kenji’s weekly shopping list", b:0, why:"One person, one short list. A database would add work for no benefit."},
       {t:"A sign-up sheet for 25 people at one event", b:0, why:"One small, short-lived table: a flat file or a form’s spreadsheet is ideal."},
-      {t:"An online shop taking orders from thousands of customers at once", b:1, why:"Databases are built for exactly this: many users at the same time and linked data (customers, products, orders)."},
+      {t:"An online store taking orders from thousands of customers at once", b:1, why:"Databases are built for exactly this: many users at the same time and linked data (customers, products, orders)."},
       {t:"A clinic booking system used by five receptionists at the same time", b:1, why:"Concurrent users mustn’t overwrite each other’s bookings, and patients, staff and appointments all link together."},
       {t:"A school system linking students, classes, teachers and rooms", b:1, why:"There are several kinds of thing with many links between them. A relational design avoids endless repetition."}
     ]},
@@ -784,7 +784,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Asking a database ===================== */
   {id:"t1u12-l10", title:"Asking a database: queries and SQL", minutes:75,
-   hook:{q:"You filter an online shop by “size 38, under 50”. What have you just done?", options:["Nothing technical: you only tapped some buttons","Sent the shop’s database a query: a precise question it answers with matching rows","Downloaded the whole product catalog to your phone","Changed the prices in the shop’s database"], answer:1, reveal:"**You sent a query.** The app turned your taps into a precise question for its database, which sent back only the matching rows. Most relational databases understand a query language called SQL. In this lesson you read SQL queries and work out their answers by hand, on small tables, then write a few of your own."},
+   hook:{q:"You filter an online store by “size 38, under 50”. What have you just done?", options:["Nothing technical: you only tapped some buttons","Sent the store’s database a query: a precise question it answers with matching rows","Downloaded the whole product catalog to your phone","Changed the prices in the store’s database"], answer:1, reveal:"**You sent a query.** The app turned your taps into a precise question for its database, which sent back only the matching rows. Most relational databases understand a query language called SQL. In this lesson you read SQL queries and work out their answers by hand, on small tables, then write a few of your own."},
    goals:[
      "Explain what a query does and the four jobs of a database",
      "Read a SQL query with SELECT, FROM, WHERE and ORDER BY in plain English, and work out its result from a table",
@@ -795,7 +795,7 @@ ICA.addUnit({
     {h:"What a query does", body:[
       {lead:"Data is only useful if you can get the right part of it back."},
       "A [[database-query|query]] is a precise question (or instruction) sent to a database. Most relational databases understand [[sql|SQL]], the query language from the first lesson of this unit.",
-      "You run queries all the time without writing SQL: filtering a shop by size and price, or opening last month’s bank statement. The app builds the query from your taps.",
+      "You run queries all the time without writing SQL: filtering a store by size and price, or opening last month’s bank statement. The app builds the query from your taps.",
       "A database has four main jobs:",
       {table:[
         ["Job","What it means","Library example"],
@@ -1254,9 +1254,9 @@ ICA.addUnit({
       {t:"Drafting a polite reminder to a choir about a rehearsal change", b:0, why:"Low risk, easy to check, no private data: a good use."},
       {t:"Getting ten title ideas for a community newsletter", b:0, why:"Brainstorming where you choose and edit the result: a good use."},
       {t:"Asking what a spreadsheet formula does, then testing it on rows you know", b:0, why:"An explanation plus your own test is exactly the right pattern."},
-      {t:"Rewriting your own paragraph in plainer English for a public leaflet", b:0, why:"Your own text, a clear goal, and you can check that the meaning survived."},
+      {t:"Rewriting your own paragraph in plainer English for a public flyer", b:0, why:"Your own text, a clear goal, and you can check that the meaning survived."},
       {t:"Pasting a client’s medical notes into a free personal chatbot to summarize them", b:1, why:"That’s someone else’s sensitive personal data in an unapproved tool. Data-protection rules and confidentiality forbid it."},
-      {t:"Writing five-star reviews of your own shop under made-up names", b:1, why:"That deceives customers. Fake reviews break consumer-protection rules in many countries, however they’re written."},
+      {t:"Writing five-star reviews of your own store under made-up names", b:1, why:"That deceives customers. Fake reviews break consumer-protection rules in many countries, however they’re written."},
       {t:"Letting an AI tool reject job applicants with no person reviewing them", b:1, why:"Decisions about people need human judgment and accountability. An AI tool can’t carry that responsibility."}
     ]},
     {id:"t1u12-l4-x4", after:2, type:"match", q:"Match each part of this prompt to its job.", pairs:[
@@ -1477,7 +1477,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Watch an app talk to its back end, map one you use every day, then take stock of the whole track.", tasks:[
      {t:"Watch the front end ask the back end for data (needs a computer; phone route included)", how:{
-       win:["In Chrome or Edge, open a site with a search box (a library catalog, an online shop, a map). Press [[kbd:F12]] (or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]) and choose the **Network** tab.","Click the **Fetch/XHR** filter so that only data requests are listed. (In Firefox the filter is called **XHR**.)","Type a search and watch new rows appear: each is the front end asking the back end, through its API, for data. Click one and look at **Response** or **Preview**: you’ll often see JSON."],
+       win:["In Chrome or Edge, open a site with a search box (a library catalog, an online store, a map). Press [[kbd:F12]] (or [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]]) and choose the **Network** tab.","Click the **Fetch/XHR** filter so that only data requests are listed. (In Firefox the filter is called **XHR**.)","Type a search and watch new rows appear: each is the front end asking the back end, through its API, for data. Click one and look at **Response** or **Preview**: you’ll often see JSON."],
        mac:["In Chrome, open a site with a search box and press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]], then choose **Network**. In Safari, first turn on **Safari → Settings → Advanced → Show features for web developers**, then choose **Develop → Show Web Inspector** and its **Network** tab.","Filter the list to data requests: **Fetch/XHR** in Chrome, **XHR** in Firefox; Safari has a similar filter.","Type a search, watch new requests appear, and click one to see its response, often JSON."],
        chromeos:["Open a site with a search box in Chrome, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]] and choose **Network**.","Click **Fetch/XHR**, then type a search and watch requests appear. Click one and look at **Response** or **Preview**.","On a school or work Chromebook, the administrator may have turned developer tools off; if so, try the phone steps instead."],
        phone:["Phones can’t show this panel. If you did Your turn 3, repeat it with a different kind of app (for example a map if you used messaging). Otherwise, open an app you use and let it load fully.","Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings) and use the app again. Note what still works (it was cached on the front end) and what fails (it needed the back end).","Turn Airplane mode off and watch the app catch up."]
@@ -1671,7 +1671,7 @@ ICA.addUnit({
      {t:"Email the file around so only one person has it at a time", why:"That slows everyone down and still risks working on an old copy."},
      {t:"Use a bigger computer for the shared drive", why:"The problem is simultaneous editing, not the computer’s speed."}
    ]},
-   {id:"t1u12-q18", lesson:"t1u12-l10", level:3, q:"An online shop stores its products as documents: a shoe has sizes and colors, a fridge has an energy rating and dimensions. Why might it choose a document database here?", options:[
+   {id:"t1u12-q18", lesson:"t1u12-l10", level:3, q:"An online store stores its products as documents: a shoe has sizes and colors, a fridge has an energy rating and dimensions. Why might it choose a document database here?", options:[
      {t:"Each product can have its own set of fields", ok:true, why:"That suits flexible, semi-structured records. Document databases store self-contained records, often JSON, whose fields can differ from one record to the next."},
      {t:"Document databases can’t be searched, which keeps them private", why:"They can be searched and queried. Privacy comes from access controls."},
      {t:"Relational databases can’t store numbers", why:"Relational databases store numbers, text, dates and more."},
@@ -1800,7 +1800,7 @@ ICA.addUnit({
      {t:"A programming language", why:"APIs can be used from many languages; they aren’t a language."},
      {t:"The app’s list of privacy settings", why:"Settings control what the app does with your data. An API is how pieces of software ask each other for things."}
    ]},
-   {id:"t1u12-q39", lesson:"t1u12-l5", level:2, q:"A shop’s app hides its discount button from non-members. Someone changes what their phone sends and gets the discount anyway. What was the design mistake?", options:[
+   {id:"t1u12-q39", lesson:"t1u12-l5", level:2, q:"A store’s app hides its discount button from non-members. Someone changes what their phone sends and gets the discount anyway. What was the design mistake?", options:[
      {t:"The rule was checked only on the phone, not the server", ok:true, why:"The rule was enforced only on the front end. Users control their own devices, so important checks must be repeated on the back end."},
      {t:"The button should have been hidden more carefully on the phone", why:"Hiding it better is still a front-end change, and users control their own phones. The server has to check."},
      {t:"The database was too small", why:"Size wasn’t the problem; the missing server-side check was."},
@@ -2138,7 +2138,7 @@ ICA.addUnit({
       ]},
       {ex:"A bakery’s cash register data shows buns sell out by 11:00 on Saturdays and are left over on Mondays. The baker shifts production, and waste falls. The same records are critical: they’re also the business’s tax records.", label:"Example"},
       "Data has costs as well as value: storing, securing and backing it up takes money and effort, and personal data brings legal duties. Many organizations keep a simple register of the data they hold: who is responsible for each set, how critical it is, and how long it must be kept (a retention schedule). Then they delete what they no longer need.",
-      {list:["**Critical** for a small shop: orders, invoices, payroll, customer accounts.","**Important:** product photos, supplier contacts, marketing lists.","**Non-critical:** drafts, cached files, copies that can be downloaded again."]}
+      {list:["**Critical** for a small store: orders, invoices, payroll, customer accounts.","**Important:** product photos, supplier contacts, marketing lists.","**Non-critical:** drafts, cached files, copies that can be downloaded again."]}
      ],
      pro:[
       "Value and risk grow together. The more an organization knows, the more harm a breach or loss can cause, and data-protection laws (Unit 5) limit what personal data can be collected, for what purpose, and for how long. Collecting less (data minimization) is both a legal principle under laws such as the GDPR and a security strategy.",

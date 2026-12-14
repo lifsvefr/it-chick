@@ -321,7 +321,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
       {t:"Point first in a real message", how:["Before you send your next email or message that asks for something, read its first two sentences.","If the request or the news is not there, move it there.","Rewrite the subject line so it states the point."]},
-      {t:"Look at three notices", how:["Find three notices, signs or announcements around you: at work, in a shop window, in a building, or on a website.","For each one, ask: can I tell the point from the title and the first line?","Rewrite the title of the weakest one."]},
+      {t:"Look at three notices", how:["Find three notices, signs or announcements around you: at work, in a store window, in a building, or on a website.","For each one, ask: can I tell the point from the title and the first line?","Rewrite the title of the weakest one."]},
       {t:"Reflect", how:["Did putting the point first change any replies you got?","Which kind of writing in your life needs a different opening, and why?"]}
      ],
      proof:"A point-first building notice in the Writing Lab, three openings for the repair café post, three fixed openings, and one real message with the point first."},

@@ -50,7 +50,7 @@ sections: [
     why: "**通過** is passing through without stopping: a local train waits for the express to pass (「特急の通過を待つ」). 「通勤」 is commuting, 「通信」 is communication and 「通行」 is people or cars going along a road (as in 通行止め): all 通 words, but only 通過 fits a train passing a station."},
    {id: "n3a-v10", q: "旅行の（　　）が決まったら、早めに教えてね。",
     options: ["スケジュール", "スタイル", "サービス", "スイッチ"], ok: 0,
-    why: "A trip’s plan of days and times is its **スケジュール** (schedule), something you decide and tell people. 「スタイル」 is a style or figure, 「サービス」 is service (or something free from a shop) and 「スイッチ」 is a switch: none of them is “decided” for a trip."},
+    why: "A trip’s plan of days and times is its **スケジュール** (schedule), something you decide and tell people. 「スタイル」 is a style or figure, 「サービス」 is service (or something free from a store) and 「スイッチ」 is a switch: none of them is “decided” for a trip."},
    {id: "n3a-v11", q: "部屋がむしあつかったので、窓を開けて空気を（　　）。",
     options: ["取りかえた", "取り出した", "出し入れした", "入れかえた"], ok: 3,
     why: "「空気を**入れかえる**」 is the set phrase for airing a room: letting fresh air in for the old. 「取りかえる」 is exchanging an object (a broken cup for a new one), 「取り出す」 is taking something out of a bag or box, and 「出し入れする」 is putting things in and out of storage."},
@@ -301,7 +301,7 @@ sections: [
     why: "～**わりに** is “for (what you’d expect from)…”: cheap food is expected to be so-so, but it’s very good. 「かわりに」 (to make up for it) needs a minus balanced by a plus, as in 「安いかわりに、量が少ない」; here both facts are good. 「せいで」 blames a cause for something bad, and 「とおり」 means “as”."},
    {id: "n3b-g06", q: "コンビニへ行く（　　）、この手紙を出してきてくれない？",
     options: ["たびに", "ついでに", "うちに", "とおりに"], ok: 1,
-    why: "～**ついでに** is “while you’re at it”: since you’re going to the shop anyway, post this letter too. 「たびに」 (every time) makes a one-off request odd, 「うちに」 needs a lasting state (行っているうちに), and 「とおりに」 (just as) doesn’t fit."},
+    why: "～**ついでに** is “while you’re at it”: since you’re going to the store anyway, mail this letter too. 「たびに」 (every time) makes a one-off request odd, 「うちに」 needs a lasting state (行っているうちに), and 「とおりに」 (just as) doesn’t fit."},
    {id: "n3b-g07", q: "新しい計画（　　）質問がある方は、メールでお送りください。",
     options: ["に関して", "にとって", "として", "によって"], ok: 0,
     why: "～**に関して** (about, concerning) is a more formal について: questions about the new plan. 「にとって」 (for, from the point of view of) needs a judgment such as 大切だ; 「として」 (as) gives a role; 「によって」 (by, depending on) gives a means or a cause."}
@@ -528,7 +528,7 @@ JLAB.mocks.push({
        "q": "パソコンの （　　）を 入れましたが、動きません。",
        "options": ["スイッチ", "ガソリン", "テキスト", "ハンドル"],
        "ok": 0,
-       "why": "スイッチを 入れる means \"switch on\": \"I switched on the computer, but it doesn't work.\" ガソリン (petrol) goes in a car, テキスト is a textbook or text, and ハンドル is a steering wheel or handle."
+       "why": "スイッチを 入れる means \"switch on\": \"I switched on the computer, but it doesn't work.\" ガソリン (gasoline) goes in a car, テキスト is a textbook or text, and ハンドル is a steering wheel or handle."
       }
      ]
     },
@@ -896,14 +896,14 @@ JLAB.mocks.push({
        "q": "この シャツは 小さいので、もう 少し 大きい サイズと （　　） ください。",
        "options": ["のりかえて", "まちがえて", "つたえて", "とりかえて"],
        "ok": 3,
-       "why": "You exchange something in a shop: 大きい サイズと とりかえて ください (\"please exchange it for a bigger size\"). のりかえる is to change trains or buses, まちがえる is to make a mistake, and つたえる is to pass on a message."
+       "why": "You exchange something in a store: 大きい サイズと とりかえて ください (\"please exchange it for a bigger size\"). のりかえる is to change trains or buses, まちがえる is to make a mistake, and つたえる is to pass on a message."
       },
       {
        "id": "n4b-v12",
        "q": "サッカーを して いて、足に （　　）を しました。",
        "options": ["けが", "びょうき", "ねつ", "かぜ"],
        "ok": 0,
-       "why": "An injury is けが, and the expression is けがを する: \"I hurt my leg playing football.\" びょうき (illness), ねつ (fever) and かぜ (a cold) don't happen to a leg, and びょうきを する is not used like this."
+       "why": "An injury is けが, and the expression is けがを する: \"I hurt my leg playing soccer.\" びょうき (illness), ねつ (fever) and かぜ (a cold) don't happen to a leg, and びょうきを する is not used like this."
       },
       {
        "id": "n4b-v13",
@@ -1082,7 +1082,7 @@ JLAB.mocks.push({
        "q": "日本へ ＿＿ ★ ＿＿ ＿＿ この かばんを 買いました。",
        "options": ["来る", "国の", "店で", "とき"],
        "ok": 3,
-       "why": "The sentence is 日本へ 来る とき 国の 店で この かばんを 買いました (\"When I was coming to Japan, I bought this bag at a shop in my country\"). 来る とき (dictionary form) means the bag was bought before the trip. The ★ is the second slot: とき."
+       "why": "The sentence is 日本へ 来る とき 国の 店で この かばんを 買いました (\"When I was coming to Japan, I bought this bag at a store in my country\"). 来る とき (dictionary form) means the bag was bought before the trip. The ★ is the second slot: とき."
       },
       {
        "id": "n4b-g11",
@@ -1237,7 +1237,7 @@ sections:[
   {id:"n5a-v13", q:"えきで でんしゃの （　　）を かいました。", options:["きって","はがき","ふうとう","きっぷ"], ok:3,
    why:"At a station you buy a train きっぷ (ticket). 「きって」 (a stamp) sounds very close but is for letters, as are 「はがき」 (a postcard) and 「ふうとう」 (an envelope)."},
   {id:"n5a-v14", q:"あには めがねを （　　） います。", options:["かけて","きて","はいて","しめて"], ok:0,
-   why:"Glasses take the verb かける: めがねを かけて います (is wearing glasses). Japanese uses different verbs for wearing: 「きて」 for shirts and coats, 「はいて」 for shoes, trousers and skirts, 「しめて」 for a tie or belt."},
+   why:"Glasses take the verb かける: めがねを かけて います (is wearing glasses). Japanese uses different verbs for wearing: 「きて」 for shirts and coats, 「はいて」 for shoes, pants and skirts, 「しめて」 for a tie or belt."},
   {id:"n5a-v15", q:"わたしの へやは この ビルの ５（　　）に あります。", options:["ばん","かい","まい","ほん"], ok:1,
    why:"Floors of a building are counted with かい: ５かい is the fifth floor. 「ばん」 is for numbers in a list (５ばん, number five), 「まい」 for flat things like paper, and 「ほん」 for long thin things like pens."},
   {id:"n5a-v16", q:"しゅくだいは （　　） おわりました。いまから あそびに 行きます。", options:["まだ","よく","もう","あまり"], ok:2,

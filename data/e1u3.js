@@ -126,10 +126,10 @@ ICA.addUnit({
       {t:"Fewer visitors leads from smaller beaches.", flag:true, why:"The direction is reversed and the verb doesn’t agree. Write “Smaller beaches lead to fewer visitors” or “Fewer visitors result from smaller beaches”."}
     ]},
     {id:"e1u3-l1-x6", type:"order", q:"Put these sentences into a problem–solution paragraph, in the usual order: situation, problem, solution, evaluation.", items:[
-      {t:"Many small shops in the market now accept mobile payments.", why:"Situation: the background the reader needs before the problem makes sense."},
+      {t:"Many small stores in the market now accept mobile payments.", why:"Situation: the background the reader needs before the problem makes sense."},
       {t:"However, older customers without smartphones are finding it harder to shop there.", why:"Problem: “However” signals that the situation has created a difficulty."},
       {t:"One possible solution would be for the market association to keep a shared cash point open at the entrance.", why:"Solution: “would” marks it as a proposal, not something already done."},
-      {t:"This would cost little to run, although shops would still need to keep some change for cash payments.", why:"Evaluation: it weighs a benefit (“cost little”) against a limitation (“although…”)."}
+      {t:"This would cost little to run, although stores would still need to keep some change for cash payments.", why:"Evaluation: it weighs a benefit (“cost little”) against a limitation (“although…”)."}
     ]},
     {id:"e1u3-l1-x7", type:"mcq", q:"Which is the strongest thesis for an essay that asks: “Compare the use of public libraries in two cities you know” (Ana chose two towns she calls Riverton and Hillside)?", options:[
       {t:"Libraries in both cities are well used, but Riverton’s longer evening hours draw more working adults than Hillside’s, which suggests that opening times matter as much as book collections.", ok:true, why:"Right. It names the comparison, states a specific difference and makes a point about what the difference shows, with a fair hedge (“suggests”)."},

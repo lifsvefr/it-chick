@@ -253,7 +253,7 @@ ICA.addUnit({
           "**A real need:** a poster for your running club, a logo for a friend’s home bakery, posts for a library event. Real projects teach you the most, because real people give feedback and real limits apply.",
           "**An invented brief:** a client and a need you make up, or one of the briefs in this unit. This is a [[concept-project|concept project]]. It is a normal and respected way to build a first portfolio."
         ]},
-        {warn:"Always label a concept project as a concept, for example “Concept project: identity for an invented bookshop.” Never present an invented client as a real one, and never use a real company’s name and logo as if they hired you. That would mislead people, and it can break trademark law (Unit 10)."},
+        {warn:"Always label a concept project as a concept, for example “Concept project: identity for an invented bookstore.” Never present an invented client as a real one, and never use a real company’s name and logo as if they hired you. That would mislead people, and it can break trademark law (Unit 10)."},
         "Also avoid [[spec-work|spec work]]: designing for free for a real business in the hope of being paid later. Unit 14 explained why. A concept project for an invented business, or real work you agree on in writing, is better."
       ]},
       {h:"Worked example: Amara’s inventory", body:[
@@ -269,7 +269,7 @@ ICA.addUnit({
         "Aim for at least one of each kind: P, I and S. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ex:"Swimming club timetable poster for the pool notice board (P), real, parents and children\nRepair Café sign-up flyer (P), concept, neighbors\nMy brother’s cleaning business: a simple mark and card (I), real, home owners\nInvented bookshop identity (I), concept, readers\nThe swimming club’s three posts for the new term (S), real, parents\nA library app screen for event sign-ups (S), concept, library users",
+        {ex:"Swimming club schedule poster for the pool notice board (P), real, parents and children\nRepair Café sign-up flyer (P), concept, neighbors\nMy brother’s cleaning business: a simple mark and card (I), real, home owners\nInvented bookstore identity (I), concept, readers\nThe swimming club’s three posts for the new term (S), real, parents\nA library app screen for event sign-ups (S), concept, library users",
           label:"Model inventory"},
         "Check yours: does every item name an audience? An item without an audience isn’t a design project yet. It is only a thing to make."
       ]},
@@ -297,14 +297,14 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {table:[["Candidate","Result"],["Swimming club timetable poster","6 yes. Chosen: real audience, and I have all the times."],["Repair Café flyer","5 yes; range is weak, it is very like the poster."],["My brother’s cleaning mark and card","6 yes, if he agrees in writing to let me show it. Chosen."],["Invented bookshop","6 yes. Kept as a backup."],["Swimming club posts","6 yes. Chosen: they reuse the poster’s style."],["Library app screen","4 yes: I don’t have real event data yet."]]},
+        {table:[["Candidate","Result"],["Swimming club schedule poster","6 yes. Chosen: real audience, and I have all the times."],["Repair Café flyer","5 yes; range is weak, it is very like the poster."],["My brother’s cleaning mark and card","6 yes, if he agrees in writing to let me show it. Chosen."],["Invented bookstore","6 yes. Kept as a backup."],["Swimming club posts","6 yes. Chosen: they reuse the poster’s style."],["Library app screen","4 yes: I don’t have real event data yet."]]},
         "The privacy question changed one decision: the cleaning project needs the brother’s written OK before it goes in a public portfolio. A short message, such as “Is it OK if I show the logo and card in my portfolio?”, and his reply are enough."
       ]},
       {h:"If you have no real need: the unit’s briefs", body:[
         "Each project lesson gives a full brief you can use instead. All the clients and businesses are invented.",
         {list:[
           "**Project 1:** a poster for Board Game Night at Maple Library. The librarian, Kofi Mensah, wants new visitors.",
-          "**Project 2:** an identity for Late Page Books, a small secondhand bookshop with a reading café, run by Priya Raman.",
+          "**Project 2:** an identity for Late Page Books, a small secondhand bookstore with a reading café, run by Priya Raman.",
           "**Project 3:** either three social posts for Late Page Books’ new evening book club, or two phone screens for Maple Library’s events app."
         ]},
         "You may mix: your own poster, and the unit’s briefs for the other two. Whatever you choose, keep one notebook page or note for each project. You will need these notes for your case studies in lesson 9."
@@ -319,7 +319,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ex:"Title: My capstone projects (Inter Bold, 28 pt), across all six columns.\nColumns: two grid columns each. Small capitals label (9 pt): POSTER · IDENTITY · SOCIAL SET. Project name (16 pt bold): Swimming Club Timetable · Bright Home Cleaning · New Term Posts. Then three lines at 11 pt: Real · Parents and children · One A3 poster.\nSymbols: a calendar, a house and a speech bubble, all dark blue, 32 pt, at the top of each column.\nChecks: every block shows ✓; the three columns start on the same line.",
+        {ex:"Title: My capstone projects (Inter Bold, 28 pt), across all six columns.\nColumns: two grid columns each. Small capitals label (9 pt): POSTER · IDENTITY · SOCIAL SET. Project name (16 pt bold): Swimming Club Schedule · Bright Home Cleaning · New Term Posts. Then three lines at 11 pt: Real · Parents and children · One A3 poster.\nSymbols: a calendar, a house and a speech bubble, all dark blue, 32 pt, at the top of each column.\nChecks: every block shows ✓; the three columns start on the same line.",
           label:"Model answer to Your turn 3"},
         "Notice that the plan follows its own rubric: one typeface, a clear hierarchy, and repeated structure. Keep the PNG. It will remind you what you promised yourself when a project starts to grow."
       ]},
@@ -353,7 +353,7 @@ ICA.addUnit({
         ["“It’s my third poster.”","Range","It doesn’t show a new skill."],
         ["“It shows my client’s staff phone list.”","Privacy","Private details can’t go in a public portfolio."],
         ["“I’d need software I can’t get.”","Tools","Choose what you can make with the lab or a free app."]]},
-      {id:"d1u15-l2-x5", after:2, type:"mcq", q:"A local shop owner says: “Design me a logo for free, and if I like it, I’ll pay you next time.” What is this called?", options:[
+      {id:"d1u15-l2-x5", after:2, type:"mcq", q:"A local store owner says: “Design me a logo for free, and if I like it, I’ll pay you next time.” What is this called?", options:[
         {t:"Spec work", ok:true, why:"Work done for free in the hope of being paid later. Unit 14 explained the risks."},
         {t:"A concept project", why:"A concept project is for an invented or self-chosen brief, not unpaid work for a real business."},
         {t:"A design agreement", why:"A design agreement sets out scope and payment in writing before work starts."},
@@ -676,7 +676,7 @@ ICA.addUnit({
       "Build three marks on the icon grid and choose one with reasons"
     ],
     read:[{book:"gdppf", where:"Chapter 3, Section 3.2 “Visual Elements — Basic Things That Can be Seen”", note:"Optional. Point, line, shape and form: the parts every mark is made of."}],
-    hook:{q:"A new bookshop asks for “a logo with an owl, because owls mean books.” What is the biggest risk?", options:["Owls are hard to draw","Many bookshops and libraries already use owls, so the mark won’t stand out","Owls are only popular in some countries"], answer:1, reveal:"**It won’t stand out.** When a picture is the first idea everyone has, many others have used it already. A mark has to be different enough to be remembered, and different enough not to be confused with someone else’s (Unit 10). This lesson starts the identity with words, not pictures, so the mark grows from what is special about this business."},
+    hook:{q:"A new bookstore asks for “a logo with an owl, because owls mean books.” What is the biggest risk?", options:["Owls are hard to draw","Many bookstores and libraries already use owls, so the mark won’t stand out","Owls are only popular in some countries"], answer:1, reveal:"**It won’t stand out.** When a picture is the first idea everyone has, many others have used it already. A mark has to be different enough to be remembered, and different enough not to be confused with someone else’s (Unit 10). This lesson starts the identity with words, not pictures, so the mark grows from what is special about this business."},
     learn:[
       {h:"Project 2 at a glance", body:[
         {lead:"Your second project is a small identity: a mark, a palette, type, and one place where they all appear together."},
@@ -684,7 +684,7 @@ ICA.addUnit({
         "If you use your own client, such as a friend’s small business, write a brief with the same parts as the one below, and ask early whether you may show the result."
       ]},
       {h:"The brief: Late Page Books", body:[
-        {ex:"Client: Priya Raman, owner of Late Page Books (invented).\nThe business: a small secondhand bookshop with a reading café. Open until 9 p.m. on Thursday, Friday and Saturday. Cheap paperbacks, a children’s corner, tea, and quiet tables.\nCustomers: students, night-shift workers on their way home, retired people, and families on weekends.\nPriya says: “I want it to feel warm and calm, and a little playful. Not fancy. People should feel they can sit and read without buying.”\nWhere the identity goes: the sign above the door, a one-color stamp on paper bags, a small round profile picture online, a business card, and posts later.\nAvoid: owls, and anything that looks like a big chain.",
+        {ex:"Client: Priya Raman, owner of Late Page Books (invented).\nThe business: a small secondhand bookstore with a reading café. Open until 9 p.m. on Thursday, Friday and Saturday. Cheap paperbacks, a children’s corner, tea, and quiet tables.\nCustomers: students, night-shift workers on their way home, retired people, and families on weekends.\nPriya says: “I want it to feel warm and calm, and a little playful. Not fancy. People should feel they can sit and read without buying.”\nWhere the identity goes: the sign above the door, a one-color stamp on paper bags, a small round profile picture online, a business card, and posts later.\nAvoid: owls, and anything that looks like a big chain.",
           label:"Project 2 brief"},
         "The list of uses matters. A one-color stamp and a tiny round profile picture are hard tests for a mark: it must work in one color, and when it is only a few millimeters across."
       ]},
@@ -695,9 +695,9 @@ ICA.addUnit({
           "**A concept:** one sentence that the mark will show. It links the attributes to something you can draw.",
           "**Uses:** where the mark must work, from the biggest to the smallest."
         ]},
-        {ex:"Concept 1: “A light left on for readers.” (a late shop; a lamp, a moon, a lit window)\nConcept 2: “The next page is waiting.” (a turning page, a corner, a bookmark)\nConcept 3: “Sit and stay.” (a chair, a cup, an open book)",
+        {ex:"Concept 1: “A light left on for readers.” (a late store; a lamp, a moon, a lit window)\nConcept 2: “The next page is waiting.” (a turning page, a corner, a bookmark)\nConcept 3: “Sit and stay.” (a chair, a cup, an open book)",
           label:"Three possible concepts for Late Page"},
-        {tip:"A good concept is specific to this client. “Books” fits every bookshop. “A light left on for readers” fits a shop that is open late."}
+        {tip:"A good concept is specific to this client. “Books” fits every bookstore. “A light left on for readers” fits a store that is open late."}
       ]},
       {h:"Your turn 1: attributes, concept and uses", body:[
         {h:"Your turn 1"},
@@ -744,7 +744,7 @@ ICA.addUnit({
       {h:"Check for look-alikes", body:[
         "Before you build, search for marks like yours. Unit 10 explained why ({{trademarks-originality|trademarks and look-alikes}}): a mark that looks like another business’s mark can confuse customers, and in some cases it can break trademark law.",
         {ol:[
-          "Search images for your concept in words, such as “bookshop logo moon book”.",
+          "Search images for your concept in words, such as “bookstore logo moon book”.",
           "If you find a mark that looks close to yours, change something big: the shape, the idea or the arrangement, not just the color.",
           "For a real client who will use the mark in business, also search a trademark database, or suggest that the client asks an expert. A design course can’t give legal advice."
         ]},
@@ -763,7 +763,7 @@ ICA.addUnit({
         {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="70" y="6" width="200" height="188" stroke-width="1.5"/><rect class="d-soft" x="90" y="26" width="160" height="148" stroke-width="1" stroke-dasharray="4 3" fill="none"/><circle class="d-inkf" cx="170" cy="66" r="30"/><circle class="d-panel" cx="186" cy="54" r="30" stroke-width="0"/><rect class="d-inkf" x="100" y="118" width="64" height="34" rx="4" transform="rotate(15 132 135)"/><rect class="d-inkf" x="176" y="118" width="64" height="34" rx="4" transform="rotate(-15 208 135)"/><text class="s" x="300" y="70" text-anchor="middle">2 Circles</text><text class="s" x="300" y="140" text-anchor="middle">2 Boxes</text><text class="s" x="300" y="156" text-anchor="middle">15° and −15°</text></svg>', alt:"Mark A built on the icon grid. At the top, a dark crescent moon made from two circles: a dark one, and a second one in the page color moved up and to the right. Below it, an open book made from two dark boxes with rounded corners, the left one tilted down toward the middle and the right one tilted the other way, with a small gap at the spine.", cap:"Mark A, built from four shapes. The second circle and the gap between the pages are in the page color."},
         {ex:"Mark A, moon in a book. The book: two **Box** shapes, each 8 units wide and 4 tall, with small rounded **Corners**. Rotate the left one 15° and the right one 345° (that is, −15°), so both dip toward the middle, and leave 1 unit between them for the spine. The moon: a **Circle** 7 units across above the book, and a second Circle of the same size, moved 2 units right and 1 unit up, in the background color. If you change the background later, give that second Circle the new background color too. Clear in the small test.\nMark B, LP: thick rectangles for L and P, the P’s bowl from an Arc. Clear, but it looks like many other initials.\nMark C, lit window: a rectangle with a folded corner (a Triangle) and two small squares. At 1 cm the windows almost disappear.\nChosen: A. It shows the concept, it is the most distinctive, and it works small and in a circle.",
           label:"Model answer to Your turn 3"},
-        "If two marks are close, ask one person which one says “a bookshop that is open late”. Their answer, and the small test, are better reasons than “I like it more”. Keep all three saved: you will show them in your case study as the ideas you didn’t choose."
+        "If two marks are close, ask one person which one says “a bookstore that is open late”. Their answer, and the small test, are better reasons than “I like it more”. Keep all three saved: you will show them in your case study as the ideas you didn’t choose."
       ]},
       {h:"Common mistakes", body:[
         {table:[["Mistake","Better"],["Starting with a picture","Start with attributes and a concept"],["Using the first idea everyone has","Sketch twelve, and check for look-alikes"],["Fine lines and small details","A few bold shapes that survive at 1 cm"],["Shading and gradients in the mark","One flat color first; add color later"],["Using a lab symbol as the mark","Build your own shapes"]]}
@@ -774,10 +774,10 @@ ICA.addUnit({
     ],
     try:[
       {id:"d1u15-l4-x1", after:2, type:"mcq", q:"Which concept is most specific to Late Page Books?", options:[
-        {t:"A light left on for readers", ok:true, why:"It comes from what is special: the shop is open late."},
-        {t:"Books", why:"That fits every bookshop."},
-        {t:"Knowledge is power", why:"A general saying, not about this shop."},
-        {t:"A modern, professional and trustworthy shop", why:"These words fit almost any business."}]},
+        {t:"A light left on for readers", ok:true, why:"It comes from what is special: the store is open late."},
+        {t:"Books", why:"That fits every bookstore."},
+        {t:"Knowledge is power", why:"A general saying, not about this store."},
+        {t:"A modern, professional and trustworthy store", why:"These words fit almost any business."}]},
       {id:"d1u15-l4-x2", after:1, type:"mcq", q:"Why are a one-color paper bag stamp and a round profile picture “hard tests” for the mark?", options:[
         {t:"They remove color or detail, so only a strong shape survives", ok:true, why:"These uses remove color and detail, so only a strong shape survives."},
         {t:"They cost the most to make", why:"Cost isn’t the reason; the limits on color and size are."},
@@ -794,7 +794,7 @@ ICA.addUnit({
         {t:"Clear space inside the shapes", b:0, why:"Open counters don’t fill in when small."},
         {t:"Small text inside the picture", b:1, why:"Tiny text becomes unreadable."},
         {t:"Shading from light to dark", b:1, why:"Gradients turn to mud small, and a one-color stamp can’t print them."}]},
-      {id:"d1u15-l4-x5", after:8, type:"mcq", q:"Wei finds a bookshop logo online that is very close to his moon-and-book sketch. What should he do?", options:[
+      {id:"d1u15-l4-x5", after:8, type:"mcq", q:"Wei finds a bookstore logo online that is very close to his moon-and-book sketch. What should he do?", options:[
         {t:"Change something big: the shape, the idea or the arrangement", ok:true, why:"A small change, such as color, leaves the marks easy to confuse."},
         {t:"Change the color, so the two marks look different", why:"Color is the easiest thing to change and doesn’t make a mark distinctive."},
         {t:"Keep it, because he drew it himself", why:"Even an independent drawing can be confused with an existing mark."},
@@ -812,7 +812,7 @@ ICA.addUnit({
         {t:"B", why:"It depends on color, and the stamp has only one ink."}]}
     ],
     apply:{intro:"Look at marks around you this week. You can do these at any time and come back to the lesson later.", tasks:[
-      {t:"The small test in the street", how:["Photograph three shop signs or logos.","Look at each photo at about 1 cm on your phone. Which survive? Why?"]},
+      {t:"The small test in the street", how:["Photograph three store signs or logos.","Look at each photo at about 1 cm on your phone. Which survive? Why?"]},
       {t:"Find the concept", how:["Pick a local business mark you like.","Write one sentence for the concept you think it shows. Is it specific to that business?"]},
       {t:"Reflect", how:["Which sketch did you like most before the tests, and did it survive them?","What did the look-alike search teach you?"]}
     ], proof:"Attributes, three concepts and a chosen one, a photo of twelve sketches with three starred, and three saved marks named Mark A, Mark B and Mark C, one marked ★ best."}
@@ -826,7 +826,7 @@ ICA.addUnit({
       "Review the identity with the rubric, revise it, and write a mini guide"
     ],
     read:[{book:"gdppf", where:"Chapter 4, Section 4.2 “Colour Science”", note:"Optional. How we see color, as background to choosing a palette."}],
-    hook:{q:"Priya’s bookshop mark looks great in one dark color. Now she wants “lots of warm colors” everywhere. What is the risk?", options:["Warm colors cost more to print","With many colors and no roles, every item looks different, and text may fail contrast","Warm colors don’t work at night"], answer:1, reveal:"**No roles, no system.** A palette works when each color has a job: one for text, one for backgrounds, one accent for what matters most. Then every item looks related, and you can check contrast once for each text pair. This lesson adds color and type to your mark, puts them to work on one item, and checks the result with the rubric."},
+    hook:{q:"Priya’s bookstore mark looks great in one dark color. Now she wants “lots of warm colors” everywhere. What is the risk?", options:["Warm colors cost more to print","With many colors and no roles, every item looks different, and text may fail contrast","Warm colors don’t work at night"], answer:1, reveal:"**No roles, no system.** A palette works when each color has a job: one for text, one for backgrounds, one accent for what matters most. Then every item looks related, and you can check contrast once for each text pair. This lesson adds color and type to your mark, puts them to work on one item, and checks the result with the rubric."},
     learn:[
       {h:"From a mark to a system", body:[
         {lead:"A mark alone is a picture. A mark with set colors, set type and rules for using them is an identity."},
@@ -895,7 +895,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ex:"Card 1 scores: purpose 3 · hierarchy 2 (the email was bold and competed with the name) · type 2 (two clear faces, but the details at 7 pt were too small for a card in the hand) · color 3 · layout 2 (the address started 6 pt right of the name) · images 3 (the mark) · accessibility 2 (the 7 pt details again; every other check passed) · craft 3.\nChanges: email to regular weight; address moved to the name’s left edge; details up to 8.5 pt, with the shop line shortened.\nCard final: no part below 3. The 8.5 pt details in Atkinson Hyperlegible read clearly in a print test at real size. Night-blue text on cream, 13.13 : 1. The amber moon is the only warm color, so it is the first thing you see.",
+        {ex:"Card 1 scores: purpose 3 · hierarchy 2 (the email was bold and competed with the name) · type 2 (two clear faces, but the details at 7 pt were too small for a card in the hand) · color 3 · layout 2 (the address started 6 pt right of the name) · images 3 (the mark) · accessibility 2 (the 7 pt details again; every other check passed) · craft 3.\nChanges: email to regular weight; address moved to the name’s left edge; details up to 8.5 pt, with the store line shortened.\nCard final: no part below 3. The 8.5 pt details in Atkinson Hyperlegible read clearly in a print test at real size. Night-blue text on cream, 13.13 : 1. The amber moon is the only warm color, so it is the first thing you see.",
           label:"Model answer to Your turn 3"},
         "Small cards punish small slips: a few points out of line are easy to see when everything is close together. If you have a printer, print the PNG at real size (3.5 × 2 inches in the US; sizes differ by country, such as 85 × 55 mm in much of Europe) and look at it in your hand."
       ]},
@@ -1170,7 +1170,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {ex:"Route A. Scores: all three posts at 3 for type and color. Story: layout 2 (the mark is 40 px lower and further right than in the others); hierarchy 2 (the moon is as strong as “Tonight”).\nSet check: the story breaks “same margin” and “mark in the same place”.\nShrink test: “All from the bookshop. A book club, tonight.”\nChanges: 1. Story mark back to 72 px from the left, just under the top band. 2. Make the moon smaller and lower, so “Tonight” leads.",
+        {ex:"Route A. Scores: all three posts at 3 for type and color. Story: layout 2 (the mark is 40 px lower and further right than in the others); hierarchy 2 (the moon is as strong as “Tonight”).\nSet check: the story breaks “same margin” and “mark in the same place”.\nShrink test: “All from the bookstore. A book club, tonight.”\nChanges: 1. Story mark back to 72 px from the left, just under the top band. 2. Make the moon smaller and lower, so “Tonight” leads.",
           label:"Model review, route A"},
         {ex:"Route B. Scores: Event 1 color and contrast 1 and accessibility 1 (Add to calendar text is gray #9A9A9A on white, 2.81 : 1, so it fails); Done 1 all 3. (The designer skipped the ✓ check on button text in lesson 7.)\nThink-aloud: “Sign up… OK, signed up. I’d add it to my calendar, yes, that big button.” The tester missed the step-free note on screen 1.\nChanges: 1. Add to calendar text to night blue, which fixes both 1s. 2. Step-free note: its own line with a small symbol, not inside the place line.",
           label:"Model review, route B"}
@@ -1299,7 +1299,7 @@ ICA.addUnit({
       {h:"Honest claims", body:[
         "A case study is evidence about you. It only works if readers can trust it.",
         {list:[
-          "**Label concept projects** as concepts: “Concept project for an invented bookshop.”",
+          "**Label concept projects** as concepts: “Concept project for an invented bookstore.”",
           "**Claim only results you observed.** “In a five-second test, two of three people named the date” is honest. “Attendance went up 40%” is not, unless someone measured it. If you have no result yet, say what you tested.",
           "**Say what you did and what others did.** “The photos are by the client.” “I worked with a writer who wrote the text.”",
           "**Credit images and fonts** and their licenses (Unit 1, {{reuse-in-design|reuse and credit}}).",
@@ -1309,11 +1309,11 @@ ICA.addUnit({
       ]},
       {h:"A model case study, part 1", body:[
         "Here is a full model, for an invented project by an invented designer.",
-        {ex:"Tidewater Swim Club: a timetable you can read from the pool deck\nVolunteer project for a community swim club (the club and people are invented).\n\nThe brief\nThe club’s timetable was a printed table on A4 paper, taped by the pool door. Parents kept asking the coach, Lucía Ortiz, which lane and time their child had. Lucía asked for “a timetable people can read from the deck, without walking up to it”.\n\nMy role, tools and time\nDesign, from brief to print. Design Lab, printed at a copy shop. About six hours over two weeks.\n\nProcess\nI watched the door for twenty minutes on a Saturday. Most parents looked from about three meters away, often holding a child or a bag. That set the main rule: the key information had to be readable at three meters.\n[Image: my audit notes and a photo of the old table, with names blurred.]\nI sketched eight thumbnails in two directions: one big table, and one card per age group. I chose the cards, because a parent needs only one group.",
+        {ex:"Tidewater Swim Club: a schedule you can read from the pool deck\nVolunteer project for a community swim club (the club and people are invented).\n\nThe brief\nThe club’s schedule was a printed table on A4 paper, taped by the pool door. Parents kept asking the coach, Lucía Ortiz, which lane and time their child had. Lucía asked for “a schedule people can read from the deck, without walking up to it”.\n\nMy role, tools and time\nDesign, from brief to print. Design Lab, printed at a copy shop. About six hours over two weeks.\n\nProcess\nI watched the door for twenty minutes on a Saturday. Most parents looked from about three meters away, often holding a child or a bag. That set the main rule: the key information had to be readable at three meters.\n[Image: my audit notes and a photo of the old table, with names blurred.]\nI sketched eight thumbnails in two directions: one big table, and one card per age group. I chose the cards, because a parent needs only one group.",
           label:"Model case study (part 1 of 2)"}
       ]},
       {h:"A model case study, part 2", body:[
-        {ex:"[Image: the eight thumbnails, two starred.]\nI built both in the Design Lab. In the first test, a parent named the time for her son’s group in about five seconds, but she couldn’t tell lane 2 from lane 3, which were light blue and light green. I added the lane number in large type on each card, so the lane never depends on color alone.\n[Image: Before review and Final, side by side.]\n\nResult\nAn A3 timetable with five color-coded cards, each with the age group, the time and the lane number at 48 pt. In a second test with three parents, all three found their child’s time and lane from three meters. Lucía says fewer parents asked her about times in the first two weeks. We didn’t count, so I can’t give a number.\n[Image: the final timetable on the wall, with no people in the photo.]\n\nWhat I learned\nWatching people for twenty minutes gave me the most important rule. Next time I would test the colors earlier: I chose them before I checked them in the color-vision simulator.",
+        {ex:"[Image: the eight thumbnails, two starred.]\nI built both in the Design Lab. In the first test, a parent named the time for her son’s group in about five seconds, but she couldn’t tell lane 2 from lane 3, which were light blue and light green. I added the lane number in large type on each card, so the lane never depends on color alone.\n[Image: Before review and Final, side by side.]\n\nResult\nAn A3 schedule with five color-coded cards, each with the age group, the time and the lane number at 48 pt. In a second test with three parents, all three found their child’s time and lane from three meters. Lucía says fewer parents asked her about times in the first two weeks. We didn’t count, so I can’t give a number.\n[Image: the final schedule on the wall, with no people in the photo.]\n\nWhat I learned\nWatching people for twenty minutes gave me the most important rule. Next time I would test the colors earlier: I chose them before I checked them in the color-vision simulator.",
           label:"Model case study (part 2 of 2)"},
         "Notice what makes it work. The title says what and for whom. The brief is three sentences. Each process step has a reason linked to the people. The result says exactly what was tested, and the comment from Lucía is reported as her view, with a clear “we didn’t count”. And the last part admits a mistake and what the designer will do about it."
       ]},
@@ -1413,7 +1413,7 @@ ICA.addUnit({
       {id:"d1u15-l6-x3", after:3, type:"sort", q:"Sort each claim: honest to include, or a problem?", buckets:["Honest","Problem"], items:[
         {t:"“In a five-second test, two of three people named the date.”", b:0, why:"An observed result, with numbers you counted."},
         {t:"“Attendance went up 40%,” with no count", b:1, why:"An invented number."},
-        {t:"“Concept project for an invented bookshop.”", b:0, why:"It is a clear concept label."},
+        {t:"“Concept project for an invented bookstore.”", b:0, why:"It is a clear concept label."},
         {t:"“The photos are by the client.”", b:0, why:"Credits who did what."},
         {t:"A real company’s logo shown as if they hired you", b:1, why:"Misleading, and it may break trademark law."}]},
       {id:"d1u15-l6-x4", after:5, type:"mcq", q:"In the swim club model, Lucía says fewer parents asked about times. How does the case study report it?", options:[
@@ -1539,7 +1539,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {ex:"Format: PDF first, because I want to email it to a community college course. A Behance page later.\nOrder: Late Page identity · Night Readers posts · Board Game Night poster · before and after · about.\nLines: “Late Page Books: identity for an invented bookshop open late (concept)” · “Night Readers: three posts for a book club launch (concept)” · “Board Game Night: a poster for new library visitors (concept)”.\nAbout: “I design posters, small identities and social posts for local groups. I care about clear, readable design that works for everyone. I am finishing a visual design course.”\nContact: a separate email address for design work.",
+        {ex:"Format: PDF first, because I want to email it to a community college course. A Behance page later.\nOrder: Late Page identity · Night Readers posts · Board Game Night poster · before and after · about.\nLines: “Late Page Books: identity for an invented bookstore open late (concept)” · “Night Readers: three posts for a book club launch (concept)” · “Board Game Night: a poster for new library visitors (concept)”.\nAbout: “I design posters, small identities and social posts for local groups. I care about clear, readable design that works for everyone. I am finishing a visual design course.”\nContact: a separate email address for design work.",
           label:"Model answer to Your turn 2"},
         "The About text talks about the work, not the person’s private life. That is enough for anyone who wants to hire or teach you."
       ]},
@@ -1933,7 +1933,7 @@ ICA.addUnit({
     {id:"d1u15-cp02", lesson:"d1u15-l2", level:2, q:"Which set of three projects shows the most range for this capstone?", options:[
       {t:"A library poster, a café mark and card, and three posts", ok:true, why:"Print, identity and social: three kinds of skill."},
       {t:"Three posters for three different events", why:"Three of one kind show one skill."},
-      {t:"Three logos for three invented shops", why:"Again one kind only."},
+      {t:"Three logos for three invented stores", why:"Again one kind only."},
       {t:"One large brand identity with forty different applications", why:"It is too big to finish, and it is only one project."}]},
     {id:"d1u15-cp03", lesson:"d1u15-l3", level:2, q:"Kofi’s brief says the real problem is people who think board games are for experts. Where should “No experience needed” go in the fact order?", options:[
       {t:"Near the top, right after the event name", ok:true, why:"It answers the brief’s real problem."},
@@ -2095,7 +2095,7 @@ ICA.addUnit({
       {t:"A project for a famous brand, done without asking", why:"That would mislead people and may break trademark law."},
       {t:"An unfinished project that only has the first few rough sketches in it", why:"Concept projects are finished; the client is invented."},
       {t:"Unpaid work for a real business in the hope of being paid later", why:"That is spec work."}]},
-    {id:"d1u15-q08", lesson:"d1u15-l2", level:2, q:"Nikolai has a real club poster, a real club logo and an invented bookshop logo. Which set of three projects best fits the capstone?", options:[
+    {id:"d1u15-q08", lesson:"d1u15-l2", level:2, q:"Nikolai has a real club poster, a real club logo and an invented bookstore logo. Which set of three projects best fits the capstone?", options:[
       {t:"The club poster, one of the logos, and a screen or social set", ok:true, why:"One project of each kind shows range."},
       {t:"The two logos and the poster", why:"Two identities and no screen or social set: less range."},
       {t:"Only the poster, done three times in different colors", why:"Three versions of one piece show one skill."},

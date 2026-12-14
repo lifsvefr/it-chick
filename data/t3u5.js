@@ -131,7 +131,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Make a frequency table of numbers from your own life, then draw it.", tasks:[
      {t:"A frequency table of your own numbers", app:{all:[
-       "Collect 15 to 30 numbers of one kind. Examples: the minutes of each bus or train trip you take for two weeks, the prices of 20 items in one category of an online shop, or your daily step counts.",
+       "Collect 15 to 30 numbers of one kind. Examples: the minutes of each bus or train trip you take for two weeks, the prices of 20 items in one category of an online store, or your daily step counts.",
        "Type them in column A of a new sheet, with a heading in A1.",
        "Choose round bin edges that cover your smallest and largest values, with 4 to 8 bins. Type the bottoms in column C and the tops in column D.",
        "Use the COUNTIFS formula from the lesson in column E, with your own range (for 20 values, `$A$2:$A$21`). Copy it down.",
@@ -343,7 +343,7 @@ ICA.addUnit({
       {v:2.4, tol:0.01, why:"2.4 is the average distance from the mean without squaring (4 + 2 + 0 + 2 + 4 = 12, ÷ 5). The SD squares the deviations first."},
       {v:6, tol:0.01, why:"6 is the mean. The SD measures how far values are from it."}
     ], hint2:"Mean, deviations, square them, add, ÷ (n − 1), square root."},
-    {id:"t3u5-l2-x9", after:2, type:"mcq", q:"Ana records the ages of all 9 people who work in her small shop. She wants to describe these 9 people, and nobody else. Which SD should she use?", options:[
+    {id:"t3u5-l2-x9", after:2, type:"mcq", q:"Ana records the ages of all 9 people who work in her small store. She wants to describe these 9 people, and nobody else. Which SD should she use?", options:[
       {t:"The population SD (STDEV.P), because she has every member of the group", ok:true, why:"Right. Her data are the whole group she wants to describe, so there is nothing to correct for. She divides by n."},
       {t:"The sample SD (STDEV.S), because 9 people is too small a group for the other one", why:"The choice depends on whether you have the whole group, not on how many values there are. Here she has all 9."},
       {t:"Either: they always give the same answer", why:"They differ, most of all for small data sets. With 9 values, the sample SD is about 6% bigger."},
@@ -1014,7 +1014,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Compare two groups that matter to you.", tasks:[
      {t:"Compare two groups of your own", app:{all:[
-       "Collect one kind of number for two groups, at least 8 values each. Examples: two routes to work, two weeks of sleep, prices of the same items in two shops.",
+       "Collect one kind of number for two groups, at least 8 values each. Examples: two routes to work, two weeks of sleep, prices of the same items in two stores.",
        "Put each group in its own column. For each, find the five-number summary with the formulas from Lesson 6, using the same quartile function for both.",
        "Draw side-by-side boxplots on paper, on one shared scale.",
        "Use COUNTIF to count how many values in each group are above the other group’s median."
@@ -1122,7 +1122,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Look for a straight-line pattern in two things you can measure.", tasks:[
      {t:"r for two of your own variables", app:{all:[
-       "Collect pairs of numbers for at least 8 cases: for example, the distance and the time of each trip you make, or the price and the size of products in a shop.",
+       "Collect pairs of numbers for at least 8 cases: for example, the distance and the time of each trip you make, or the price and the size of products in a store.",
        "Put one variable in column A and the other in column B, one case per row.",
        "In an empty cell, type `=CORREL(…,…)` with your two ranges.",
        "Sketch a scatterplot on paper, or draw one in your app. Describe its direction, form, strength and any unusual points."
@@ -1295,7 +1295,7 @@ ICA.addUnit({
      {t:"Between P and Q, because their times vary more widely", why:"Wide spread makes a 2-minute gap small by comparison: P’s and Q’s boxes overlap a lot."},
      {t:"R and S: 2 minutes is large next to IQRs of 1 and 1.5", ok:true, why:"With such narrow middle halves, S’s median is well above R’s box. For P and Q the gap is small next to IQRs of 7 and 8."},
      {t:"Neither: only means can be compared, not medians", why:"Medians and IQRs are a fair way to compare groups, especially for skewed data."}]},
-   {id:"t3u5-cp09", lesson:"t3u5-l5", level:1, q:"The correlation between the hours a shop is open (x) and its daily sales (y) is r = 0.62. What is the correlation between sales (as x) and opening hours (as y)?", options:[
+   {id:"t3u5-cp09", lesson:"t3u5-l5", level:1, q:"The correlation between the hours a store is open (x) and its daily sales (y) is r = 0.62. What is the correlation between sales (as x) and opening hours (as y)?", options:[
      {t:"−0.62, because the axes are swapped", why:"Swapping axes doesn’t change the direction. Points high on one are still high on the other."},
      {t:"0.62", ok:true, why:"r is symmetric: the correlation of x with y equals that of y with x. That’s also why r alone can’t show which affects which."},
      {t:"0.38, because 1 − 0.62 = 0.38", why:"There is no such rule. Swapping the variables leaves r exactly the same."},
@@ -1924,11 +1924,11 @@ ICA.addUnit({
      {t:"x causes y to fall", why:"r describes a pattern. It can’t show cause."}
    ]},
    /* ---- Lesson 11 · When r misleads ---- */
-   {id:"t3u5-q39", lesson:"t3u5-l11", level:3, q:"Hana finds r = 0.9 between two variables measured on 12 shops. Her scatterplot shows 11 shops in a shapeless cloud and one very large shop far up and to the right. What should she report?", options:[
-     {t:"That one shop creates the correlation: give r with and without it, and show the plot", ok:true, why:"Without the far point there is no pattern. A single case can create a high r, as in Anscombe’s set IV."},
-     {t:"A strong relationship, because r = 0.9", why:"The plot shows that the 11 other shops have no pattern. r alone hides that."},
-     {t:"Delete the large shop and report only the new r", why:"Deleting it without saying so hides a real case. Report both values and explain."},
-     {t:"That bigger shops cause the other variable to rise", why:"A correlation can’t show cause, and here it rests on one shop."}
+   {id:"t3u5-q39", lesson:"t3u5-l11", level:3, q:"Hana finds r = 0.9 between two variables measured on 12 stores. Her scatterplot shows 11 stores in a shapeless cloud and one very large store far up and to the right. What should she report?", options:[
+     {t:"That one store creates the correlation: give r with and without it, and show the plot", ok:true, why:"Without the far point there is no pattern. A single case can create a high r, as in Anscombe’s set IV."},
+     {t:"A strong relationship, because r = 0.9", why:"The plot shows that the 11 other stores have no pattern. r alone hides that."},
+     {t:"Delete the large store and report only the new r", why:"Deleting it without saying so hides a real case. Report both values and explain."},
+     {t:"That bigger stores cause the other variable to rise", why:"A correlation can’t show cause, and here it rests on one store."}
    ]},
    {id:"t3u5-q40", lesson:"t3u5-l11", level:2, q:"Which change leaves r exactly the same?", options:[
      {t:"Converting x from kilograms to pounds", ok:true, why:"r has no units: changing units (multiplying by a positive constant, or adding one) doesn’t change it."},

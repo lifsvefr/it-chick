@@ -765,7 +765,7 @@ ICA.addUnit({
      pro:[
       "**Critiques.** (1) *Dilution*: as the concept travels it may be detached from Black feminist thought and used as a synonym for diversity. (2) *Additive misuse*: listing identities rather than analyzing how specific systems interact. (3) *Method*: which categories to include and how to measure interaction; quantitative scholars use interaction terms, qualitative scholars use life histories and comparison, and each loses something. (4) *Political*: some on the left argue it can obscure class; some conservatives call it divisive identity politics. Present these as debates, with the evidence each side gives.",
       "**Related ideas.** Strategic essentialism (Spivak, 1980s) means presenting a group as unified for a political goal while knowing it is diverse. Standpoint theory holds that knowledge differs by social position.",
-      "**In a dissertation.** State which systems you analyze and why, show how they interact in your case (not just that they co-exist), and avoid treating any group as having one shared experience. Crenshaw herself stresses intersectionality as a tool for seeing structures, not a theory of identity alone."
+      "**In a research paper.** State which systems you analyze and why, show how they interact in your case (not just that they co-exist), and avoid treating any group as having one shared experience. Crenshaw herself stresses intersectionality as a tool for seeing structures, not a theory of identity alone."
      ]},
     related:["kimberle-crenshaw","identity-and-difference","feminism-ir","race-and-ir"],
     read:[{book:"eirt", where:"Chapter 8 “Feminism”"}],

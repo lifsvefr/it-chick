@@ -619,7 +619,7 @@ ICA.addUnit({
       {t:"“Please reCORD the interview.”", b:1, why:"Verb (to record): second-syllable stress."},
       {t:"“Keep a REcord of your sources.”", b:0, why:"Noun (a record): first-syllable stress."}
     ]},
-    {id:"e1u4-l4-x6", type:"spot", hearAfter:"e1u4-l4-a6", q:"Aoi asks: “Is the deadline on Friday the tenth?” Toby, her housemate from Australia, replies: “No, it’s on Friday the twelfth.” Tap the word in Toby’s reply that should carry the **main stress**.", ask:"carries the main stress", parts:[
+    {id:"e1u4-l4-x6", type:"spot", hearAfter:"e1u4-l4-a6", q:"Aoi asks: “Is the deadline on Friday the tenth?” Toby, her roommate from Australia, replies: “No, it’s on Friday the twelfth.” Tap the word in Toby’s reply that should carry the **main stress**.", ask:"carries the main stress", parts:[
       "No, ",
       {t:"it’s", flag:false, why:"A function word with no new information. It is usually unstressed."},
       " ",

@@ -241,7 +241,7 @@ ICA.addUnit({
         ["cake.jpg","`image/jpeg`"]
       ]},
       "The browser trusts this label to decide what to do with the file. Hosting services set it for you from the file’s **extension**, the letters after the last dot (see {{file-extensions}}). So a file called `menu` with no extension may be labeled as unknown, and the browser downloads it instead of showing it. Keep extensions correct.",
-      "Sites that only hand out ready-made files like this are called **[[static-site|static]]** sites. On **[[dynamic-site|dynamic]]** sites, a program on the server builds each page when it is requested, such as an online shop that shows your cart. To the browser, both look the same: requests go out, files come back. Unit 5 returns to this when you publish your own site."
+      "Sites that only hand out ready-made files like this are called **[[static-site|static]]** sites. On **[[dynamic-site|dynamic]]** sites, a program on the server builds each page when it is requested, such as an online store that shows your cart. To the browser, both look the same: requests go out, files come back. Unit 5 returns to this when you publish your own site."
     ]},
     {h:"Status codes a maker meets", body:[
       "Every response starts with a three-digit [[http-status|status code]]. Visitors mostly notice them as error pages. As a maker, you’ll see them in your browser’s tools (Lesson 9), next to every file your page asked for.",
@@ -258,7 +258,7 @@ ICA.addUnit({
       {tip:"A 404 on your own page isn’t a disaster or a sign of hacking. It’s the server saying, precisely, “I looked where you told me and found nothing.” Compare the address with the real file name, letter by letter."},
       {h:"Your turn 2"},
       {ol:[
-        "Open a website you know in your phone’s browser, such as a news site or a shop.",
+        "Open a website you know in your phone’s browser, such as a news site or a store.",
         "Tap the address bar. At the end of the address, add `/no-such-page-2026` and go.",
         "You should see that site’s own “not found” page. It may say **Page not found**, **404** or something friendlier."
       ]},
@@ -334,7 +334,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Read real addresses like a maker, and meet a real 404 page.", tasks:[
      {t:"Read three addresses like a maker", how:[
-       "Open three different pages you use: a news article, a page of a shop or club, and a home page.",
+       "Open three different pages you use: a news article, a page of a store or club, and a home page.",
        "For each, tap or click the address bar and copy the full address into your notes.",
        "Mark the scheme (`https`), the domain, and the path after the first single `/`.",
        "Guess which file on the server each path points to. For a path ending in `/`, the answer is usually an index.html in that folder. Many big sites build pages with programs, so treat it as a guess."
@@ -1155,7 +1155,7 @@ ICA.addUnit({
     {h:"Every page is open to read", body:[
       {lead:"The quickest way to learn how the web is built is to look at how real pages are built. Browsers make that easy on purpose."},
       "Your turn 1 works on an **Android phone or a computer**. Your turns 2 and 5 **need a computer**. Your turns 3 and 4 **work on any phone**.",
-      "Everything that runs in your browser arrives as [[source-code|source code]]: HTML, CSS and JavaScript. Your browser can show you all of it. What you **can’t** see is anything that stays on the server: the programs that build pages, the databases behind a shop, other people’s data, passwords. Reading a page’s code is normal, legal and how many web developers learned.",
+      "Everything that runs in your browser arrives as [[source-code|source code]]: HTML, CSS and JavaScript. Your browser can show you all of it. What you **can’t** see is anything that stays on the server: the programs that build pages, the databases behind a store, other people’s data, passwords. Reading a page’s code is normal, legal and how many web developers learned.",
       "Reading isn’t copying, though. A site’s text, images and design are protected by copyright like any other creative work (see {{copyright-basics}}). Learn techniques from what you see, but don’t take whole pages, designs or articles. Small code samples that are clearly offered for reuse are different. MDN, for example, releases its code samples under CC0, so anyone may reuse them freely.",
       "Browsers give you two ways in. **View source** shows the HTML file exactly as the server sent it. The [[devtools|developer tools]] (DevTools) show the page as it is **now**, with panels for its HTML and CSS, its JavaScript, and every file it loaded. The main browsers on computers have both, built in and free. This lesson covers view source and the Inspector; Lesson 9 covers the Console and the Network panel."
     ]},
@@ -1255,10 +1255,10 @@ ICA.addUnit({
       {t:"View source is broken in his browser", why:"It’s working: it shows exactly what the server sent, which is a small file that relies on JavaScript."},
       {t:"News sites are made with images, not HTML", why:"The articles are HTML; they’re just added by JavaScript after loading."}
     ]},
-    {id:"t2u1-l5-x2", type:"mcq", q:"Hana uses the Inspector to change a shop’s price from 40 to 1, then takes a screenshot. What has she changed?", after:2, options:[
-      {t:"Only the copy of the page in her own browser, until she reloads", ok:true, why:"Right. The shop’s server and every other visitor see the real price. It also shows why a screenshot of a web page proves nothing."},
-      {t:"The price for everyone who visits the shop", why:"The Inspector edits the page your browser is showing, not the files on the server."},
-      {t:"The price for her own account, so that she can now buy the item at 1", why:"Prices are set on the shop’s server, which never sees her edit. Checkout uses the real price."},
+    {id:"t2u1-l5-x2", type:"mcq", q:"Hana uses the Inspector to change a store’s price from 40 to 1, then takes a screenshot. What has she changed?", after:2, options:[
+      {t:"Only the copy of the page in her own browser, until she reloads", ok:true, why:"Right. The store’s server and every other visitor see the real price. It also shows why a screenshot of a web page proves nothing."},
+      {t:"The price for everyone who visits the store", why:"The Inspector edits the page your browser is showing, not the files on the server."},
+      {t:"The price for her own account, so that she can now buy the item at 1", why:"Prices are set on the store’s server, which never sees her edit. Checkout uses the real price."},
       {t:"Nothing: you can’t edit pages in DevTools", why:"You can edit your local copy; that’s a feature for testing. It just doesn’t reach the server."}
     ]},
     {id:"t2u1-l5-x10", type:"sort", q:"Which tool shows each of these: view source, or the Inspector?", buckets:["View source","Inspector"], after:3, items:[
@@ -2048,9 +2048,9 @@ ICA.addUnit({
      {t:"The new color, but only if she uses the same browser", why:"The browser doesn’t matter: his change never left his computer."},
      {t:"A warning that the page was changed", why:"Nothing was changed on the site, so there is nothing to warn about."}
    ]},
-   {id:"t2u1-q40", lesson:"t2u1-l5", level:3, q:"Ana can see a product name on a shop’s page. She searches the view-source tab for it and finds nothing. What is the most likely reason, and where should she look?", options:[
+   {id:"t2u1-q40", lesson:"t2u1-l5", level:3, q:"Ana can see a product name on a store’s page. She searches the view-source tab for it and finds nothing. What is the most likely reason, and where should she look?", options:[
      {t:"JavaScript added it after loading; look in the Inspector", ok:true, why:"View source shows only the HTML file as it arrived. Content added later by scripts exists only in the live page, the DOM, which the Inspector shows."},
-     {t:"The shop has hidden it; it can’t be found anywhere", why:"Anything the browser shows can be found in the live page, through the Inspector."},
+     {t:"The store has hidden it; it can’t be found anywhere", why:"Anything the browser shows can be found in the live page, through the Inspector."},
      {t:"View source needs a minute to update; search again later", why:"View source always shows the original file, however long you wait."},
      {t:"The product name is in the Network panel’s waterfall", why:"The waterfall shows timing of requests, not the page’s current HTML."}
    ]},

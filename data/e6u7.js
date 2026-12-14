@@ -283,7 +283,7 @@ ICA.addUnit({
     ]},
     {h:"Australian Kriol, and a question from Toby", body:[
       {lead:"Australia has an English-based creole too, and it is a language in its own right."},
-      "Toby Whitlock, a master’s student in Japanese linguistics who comes from Australia, could tell the other housemates that his country has a creole. [[we-kriol|Australian Kriol]] is spoken by Aboriginal people in northern Australia. It grew from contact pidgins, and descriptions say that children began to learn it as a first language early in the 1900s, for example in mission communities such as Roper River. Accounts differ on details, and the numbers of speakers are estimates.",
+      "Toby Whitlock, a master’s student in Japanese linguistics who comes from Australia, could tell the other roommates that his country has a creole. [[we-kriol|Australian Kriol]] is spoken by Aboriginal people in northern Australia. It grew from contact pidgins, and descriptions say that children began to learn it as a first language early in the 1900s, for example in mission communities such as Roper River. Accounts differ on details, and the numbers of speakers are estimates.",
       "Kriol is not the same as Aboriginal English. Unit 4 described [[we-aboriginal-english|Aboriginal English]] as a variety of English ({{we-australian-nz-english}}). Linguists describe Kriol as a language with its own grammar. Many speakers use more than one of these ways of speaking, and move between them by setting and by listener. If a classmate says that Kriol is only bad English, Toby can point to this: it has its own rules, and its speakers also use other ways of speaking."
     ]},
     {h:"How do creoles form? Four ideas", body:[

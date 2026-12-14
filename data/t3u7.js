@@ -3395,7 +3395,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "[[r-language|R]] is a free programming language, and the program that runs it, made for statistics, data and charts. Instead of clicking through menus, you write short instructions such as `mean(walks$minutes)`, and R carries them out.",
-          "Think of R as a well-equipped kitchen. **Base R** is the kitchen as delivered: ovens, knives and pans, enough to cook almost anything. **Packages** are extra gadgets you can add for special jobs, and **[[cran|CRAN]]** is the shop where you get both the kitchen and the gadgets, all free.",
+          "Think of R as a well-equipped kitchen. **Base R** is the kitchen as delivered: ovens, knives and pans, enough to cook almost anything. **Packages** are extra gadgets you can add for special jobs, and **[[cran|CRAN]]** is the store where you get both the kitchen and the gadgets, all free.",
           "Why write code? Because the code is a record. Save it in a script, and anyone can rerun your analysis on new data, check each step, or find a mistake. That is much harder with a series of clicks.",
           "You can run R on a computer (usually with RStudio), in a browser with Posit Cloud, or in this app’s Data Lab, which runs base R inside the page.",
           {key:"R = a language for data. Base R does a lot; packages add more; CRAN is where both come from."}

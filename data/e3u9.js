@@ -444,7 +444,7 @@ ICA.addUnit({
               ex:"[明日]{あした}は八時までに[来]{く}るようにしてください。\nPlease make sure you come by eight tomorrow.\n\n[貴重品]{きちょうひん}は[置]{お}いていかないようにしてください。\nPlease make sure you don’t leave valuables behind.",
               label:"～ようにしてください"
             },
-            "In shops, offices and schools, you will often see the short written form ～ようにお[願]{ねが}いします: [携帯電話]{けいたいでんわ}はマナーモードにするようにお[願]{ねが}いします (Please make sure your phone is on silent)."
+            "In stores, offices and schools, you will often see the short written form ～ようにお[願]{ねが}いします: [携帯電話]{けいたいでんわ}はマナーモードにするようにお[願]{ねが}いします (Please make sure your phone is on silent)."
           ]
         },
         {
@@ -734,7 +734,7 @@ ICA.addUnit({
           {
             t:"Find ように in the wild",
             how:[
-              "Look at Japanese notices: a station or library website, a product manual, or the rules page of a gym or shop.",
+              "Look at Japanese notices: a station or library website, a product manual, or the rules page of a gym or store.",
               "Copy two examples of ～ようにしてください or ～ないようにしてください and translate them.",
               "Model: [貴重品]{きちょうひん}は[置]{お}いていかないようにしてください。 = Please make sure you don’t leave valuables behind.",
               "Check yours. Is it ～ように (do it) or ～ないように (don’t do it)? Who should make the effort?"
@@ -1269,7 +1269,7 @@ ICA.addUnit({
           after:1,
           type:"type",
           hint2:"One word, three kana. The dictionary form 出かける comes just before it.",
-          q:"Mariya is putting on her shoes by the door when a housemate asks her for help. Type the missing word: 「ごめん、今から出かける（　）なの。」 (“Sorry, I’m just about to go out.”)",
+          q:"Mariya is putting on her shoes by the door when a roommate asks her for help. Type the missing word: 「ごめん、今から出かける（　）なの。」 (“Sorry, I’m just about to go out.”)",
           answer:"ところ",
           wrongs:[
             {v:"ばかり", why:"ばかり follows a た-form and means “only just did”. For “just about to”, use the dictionary form + ところ."},
@@ -1661,7 +1661,7 @@ ICA.addUnit({
           after:5,
           type:"type",
           hint2:"はず + が + ない (or ありません in polite speech).",
-          q:"A friend says a T-shirt at your usual cheap shop costs ¥10,000. You don’t believe it. Type the ending: 「あの店で、Tシャツが一万円もする（　）。」 (“There’s no way a T-shirt costs ¥10,000 at that shop.”)",
+          q:"A friend says a T-shirt at your usual cheap store costs ¥10,000. You don’t believe it. Type the ending: 「あの店で、Tシャツが一万円もする（　）。」 (“There’s no way a T-shirt costs ¥10,000 at that store.”)",
           answer:["はずがない", "はずがありません", "はずはない", "はずはありません"],
           hint:"“No way” puts the negative on the whole judgment.",
           wrongs:[
@@ -1670,7 +1670,7 @@ ICA.addUnit({
             {v:"はずだ", why:"はずだ says you expect it to cost ¥10,000, the opposite of what you mean."}
           ],
           why:"～はずがない rules something out from what you know: 一万円もするはずがない, “there’s no way it costs that much”.",
-          book:"Write the ending: あの店で、Tシャツが一万円もする（　）。(There’s no way a T-shirt costs ¥10,000 at that shop.)"
+          book:"Write the ending: あの店で、Tシャツが一万円もする（　）。(There’s no way a T-shirt costs ¥10,000 at that store.)"
         },
         {
           id:"e3u9-l3-x2",
@@ -3067,7 +3067,7 @@ ICA.addUnit({
           after:8,
           type:"type",
           hint2:"に + [対]{たい}して: the target of an attitude.",
-          q:"Type the missing particle: 「[店員]{てんいん}は、お[客]{きゃく}さん（　）[丁寧]{ていねい}な[言葉]{ことば}を使います。」 (“Shop staff use polite language with customers.”)",
+          q:"Type the missing particle: 「[店員]{てんいん}は、お[客]{きゃく}さん（　）[丁寧]{ていねい}な[言葉]{ことば}を使います。」 (“Store staff use polite language with customers.”)",
           answer:["にたいして", "にたいし"],
           accept:["に対して", "に対し"],
           hint:"The customers are the people the polite manner is aimed at.",
@@ -3077,7 +3077,7 @@ ICA.addUnit({
             {v:"にたいする", why:"に[対]{たい}する goes straight before a noun. Here the verb phrase follows: に[対]{たい}して."}
           ],
           why:"に[対]{たい}して marks the target of an attitude or action: お[客]{きゃく}さんに[対]{たい}して[丁寧]{ていねい}な[言葉]{ことば}を使う.",
-          book:"Write the missing particle: 店員（てんいん）は、お客（きゃく）さん（　）丁寧（ていねい）な言葉を使います。(Shop staff use polite language with customers.)"
+          book:"Write the missing particle: 店員（てんいん）は、お客（きゃく）さん（　）丁寧（ていねい）な言葉を使います。(Store staff use polite language with customers.)"
         },
         {
           id:"e3u9-l5-x13",
@@ -3288,7 +3288,7 @@ ICA.addUnit({
         {
           h:"によっては, による and によると",
           body:[
-            "**によっては** means “in some cases, depending on”: 店によっては、カードが使えません (Some shops don’t take cards). It picks out some members of a group, not all.",
+            "**によっては** means “in some cases, depending on”: 店によっては、カードが使えません (Some stores don’t take cards). It picks out some members of a group, not all.",
             "Before a noun, によって becomes による: 台風による[被害]{ひがい} (damage from the typhoon), AIによる[翻訳]{ほんやく} (machine translation by AI).",
             "In everyday speech, “by means of” is usually just で: 電話で話す, バスで行く. によって for means and causes is typical of writing and the news.",
             {
@@ -3454,10 +3454,10 @@ ICA.addUnit({
           type:"mcq",
           q:"A sign at a tourist office says: 「店によっては、カードが使えません。」 What does it mean?",
           options:[
-            {t:"Some shops don’t accept cards.", ok:true, why:"によっては means “in some cases, depending on”: it picks out some shops, not all."},
-            {t:"No shops accept cards.", why:"によっては doesn’t cover the whole group. “No shops” would be どの店でもカードが使えません."},
-            {t:"Because of the shops, cards can’t be used.", why:"によっては isn’t a cause here. It means “depending on the shop”."},
-            {t:"You can’t use cards to pay for shops.", why:"The shops are the variable (“depending on the shop”), not the thing being paid for."}
+            {t:"Some stores don’t accept cards.", ok:true, why:"によっては means “in some cases, depending on”: it picks out some stores, not all."},
+            {t:"No stores accept cards.", why:"によっては doesn’t cover the whole group. “No stores” would be どの店でもカードが使えません."},
+            {t:"Because of the stores, cards can’t be used.", why:"によっては isn’t a cause here. It means “depending on the store”."},
+            {t:"You can’t use cards to pay for stores.", why:"The stores are the variable (“depending on the store”), not the thing being paid for."}
           ]
         },
         {
@@ -3481,7 +3481,7 @@ ICA.addUnit({
           answer:["によって", "により"],
           wrongs:[
             {v:"にとって", why:"にとって is “for, from someone’s point of view”, before an evaluation. “Depending on” is によって."},
-            {v:"について", why:"について means “about”. For things that vary from one person (or country, or shop) to the next, use によって."}
+            {v:"について", why:"について means “about”. For things that vary from one person (or country, or store) to the next, use によって."}
           ],
           why:"によって with a verb like [違]{ちが}う or [変]{か}わる means “depending on”: 人によって[違]{ちが}う, “it differs from person to person”. (により is the more formal, written form.)",
           hint:"Something that varies from one person to the next.",
@@ -3494,12 +3494,12 @@ ICA.addUnit({
           say:"店によって、値段が違います。",
           q:"Listen. What does the speaker say about prices?",
           options:[
-            {t:"They differ from shop to shop.", ok:true, why:"によって + [違]{ちが}う: “depending on the shop, the price differs”."},
-            {t:"The shops set them all the same.", why:"[違]{ちが}います means they are different."},
-            {t:"Some shops don’t show prices.", why:"Nothing is said about showing prices. によって goes with a verb of difference."},
-            {t:"According to the shop, prices will rise.", why:"“According to” would be によると, often with そうだ. You heard によって."}
+            {t:"They differ from store to store.", ok:true, why:"によって + [違]{ちが}う: “depending on the store, the price differs”."},
+            {t:"The stores set them all the same.", why:"[違]{ちが}います means they are different."},
+            {t:"Some stores don’t show prices.", why:"Nothing is said about showing prices. によって goes with a verb of difference."},
+            {t:"According to the store, prices will rise.", why:"“According to” would be によると, often with そうだ. You heard によって."}
           ],
-          why:"You heard: [店]{みせ}によって、[値段]{ねだん}が[違]{ちが}います。 (Prices differ from shop to shop.)",
+          why:"You heard: [店]{みせ}によって、[値段]{ねだん}が[違]{ちが}います。 (Prices differ from store to store.)",
           book:"In the app you hear: 店によって、値段が違います。(みせによって、ねだんがちがいます。) What does the speaker say about prices?"
         },
         {
@@ -3619,16 +3619,16 @@ ICA.addUnit({
       q:"Mariya writes: 「[汐浦]{しおうら}は店が多いのに[対]{たい}して、[潮島]{しおじま}は店が少ない。」 What does she mean?",
       options:[
         {
-          t:"Shioura has many shops, whereas Shiojima has few",
+          t:"Shioura has many stores, whereas Shiojima has few",
           ok:true,
           why:"After a plain form + の, ～のに[対]{たい}して sets two facts against each other: “whereas”."
         },
         {
-          t:"Shiojima has few shops because Shioura has so many",
+          t:"Shiojima has few stores because Shioura has so many",
           why:"のに[対]{たい}して puts two facts side by side. It doesn’t say that one causes the other."
         },
-        {t:"Shioura’s shops are aimed at people from Shiojima", why:"に[対]{たい}して can mark a target, but after a plain form + の it means “whereas”."},
-        {t:"Shiojima has about as many shops as Shioura", why:"多い and 少ない are opposites: the sentence contrasts the two places."}
+        {t:"Shioura’s stores are aimed at people from Shiojima", why:"に[対]{たい}して can mark a target, but after a plain form + の it means “whereas”."},
+        {t:"Shiojima has about as many stores as Shioura", why:"多い and 少ない are opposites: the sentence contrasts the two places."}
       ]
     },
     {
@@ -4593,10 +4593,10 @@ ICA.addUnit({
       id:"e3u9-q20",
       lesson:"e3u9-l3",
       level:2,
-      q:"The shop opens at ten, and it is now eleven. You say: 「もう十一時だから、店は開いている（　）です。」",
+      q:"The store opens at ten, and it is now eleven. You say: 「もう十一時だから、店は開いている（　）です。」",
       options:[
         {t:"はず", ok:true, why:"An expectation from what you know (the opening time): はず."},
-        {t:"べき", why:"べき is about what ought to be done. A shop being open isn’t a duty here."},
+        {t:"べき", why:"べき is about what ought to be done. A store being open isn’t a duty here."},
         {t:"ところ", why:"ところ marks a moment in an action; it doesn’t give your expectation."},
         {t:"ばかり", why:"ばかり after ～ている doesn’t express an expectation."}
       ]

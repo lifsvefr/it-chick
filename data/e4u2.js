@@ -1346,7 +1346,7 @@ ICA.addUnit({
     ]},
     {h:"What a theoretical framework is", body:[
       "**Answer to Your turn 2 (a model).** Realism sees power at work: the United States, through the IMF, blocked Japan’s Asian Monetary Fund. Constructivism sees a battle of ideas: the same economies went from “miracle” to “crony capitalism” in months, and Koreans still call it the “IMF crisis”. Realism misses why the region then built new cooperation through ASEAN+3; constructivism can underrate the hard force of money leaving the region. Using both shows the power behind the crisis and the meanings people gave it.",
-      "A dissertation or research paper in IR usually needs a [[theoretical-framework|theoretical framework]] (see {{theoretical-framework}}). It names the theories that guide the study, says what they lead you to expect, and says how you will observe their concepts. It is the bridge between the theories in this unit and your own evidence.",
+      "A research paper in IR usually needs a [[theoretical-framework|theoretical framework]] (see {{theoretical-framework}}). It names the theories that guide the study, says what they lead you to expect, and says how you will observe their concepts. It is the bridge between the theories in this unit and your own evidence.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u2-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="50" rx="8" stroke-width="2"/><text x="170" y="29" text-anchor="middle">1 A puzzle</text><text class="s" x="170" y="47" text-anchor="middle">Why did ASEAN+3 build a swap network?</text><path class="d-ink" d="M170 60 L170 74" stroke-width="2" marker-end="url(#e4u2-l5-a)"/><rect class="d-gold" x="20" y="76" width="300" height="50" rx="8" stroke-width="2"/><text x="170" y="97" text-anchor="middle">2 Rival theories</text><text class="s" x="170" y="115" text-anchor="middle">institutionalism vs realism vs identity</text><path class="d-ink" d="M170 128 L170 142" stroke-width="2" marker-end="url(#e4u2-l5-a)"/><rect class="d-sage" x="20" y="144" width="300" height="50" rx="8" stroke-width="2"/><text x="170" y="165" text-anchor="middle">3 Expectations</text><text class="s" x="170" y="183" text-anchor="middle">what we should see if each is right</text><path class="d-ink" d="M170 196 L170 210" stroke-width="2" marker-end="url(#e4u2-l5-a)"/><rect class="d-rose" x="20" y="212" width="300" height="50" rx="8" stroke-width="2"/><text x="170" y="233" text-anchor="middle">4 Concepts to indicators</text><text class="s" x="170" y="251" text-anchor="middle">e.g. “identity”: words in joint statements</text><path class="d-ink" d="M170 264 L170 278" stroke-width="2" marker-end="url(#e4u2-l5-a)"/><rect class="d-lup" x="20" y="280" width="300" height="44" rx="8" stroke-width="2"/><text x="170" y="307" text-anchor="middle">5 Evidence, then revise</text></svg>', alt:"Five stacked boxes with arrows. 1: a puzzle, for example why ASEAN+3 built a swap network. 2: rival theories, such as institutionalism, realism and identity. 3: expectations, meaning what we should see if each is right. 4: concepts turned into indicators, for example identity measured through words in joint statements. 5: evidence, then revise.", cap:"A framework turns theory into things you can look for. Rival theories make the test fair."}
     ]},
     {h:"Four rules for a framework", body:[
@@ -1474,7 +1474,7 @@ ICA.addUnit({
      {t:"Acharya’s; Kang replied that Southeast Asian states will reject any revived hierarchy around China", why:"This reverses the two scholars. Kang made the hierarchy argument and Acharya criticized it."},
      {t:"Qin Yaqing’s relational theory; Jackson and Nexon replied that it was wrong", why:"Qin’s theory is about actors-in-relations, not the tribute system. Jackson and Nexon are cited as making a similar relational move, not as rebutting him."},
      {t:"Mearsheimer’s offshore balancing; Glaser replied that conflict with a rising China is not inevitable", why:"Offshore balancing is about a distant power containing a rising one. Wei’s argument rests on East Asian historical hierarchy."}]},
-   {id:"e4u2-cp12", lesson:"e4u2-l12", level:3, q:"Mina’s dissertation asks why some Southeast Asian states balance against a rising power while others hedge. Which framework plan best follows the unit?", options:[
+   {id:"e4u2-cp12", lesson:"e4u2-l12", level:3, q:"Mina’s research paper asks why some Southeast Asian states balance against a rising power while others hedge. Which framework plan best follows the unit?", options:[
      {t:"Choose offensive realism because it is the most famous theory, then describe the cases", why:"A theory should be chosen for the puzzle, not for fame. One theory also can’t easily explain why states respond differently."},
      {t:"Summarize every IR paradigm in the theory chapter to show breadth, and let the cases speak", why:"This is theory as decoration: a framework chapter that the cases never use. It also states no expectations."},
      {t:"Test Walt’s balance of threat against Kuik’s hedging, with expectations, scope and a return at the end", ok:true, why:"This combines Lesson 3’s theories with Lesson 12’s steps: choose for the puzzle, state expectations, operationalize with scope conditions, and return to theory at the end."},
@@ -1659,7 +1659,7 @@ ICA.addUnit({
      pro:[
       "Critiques and newer work: early norm research tended to study norms its authors approved of, giving it a progressive bias; later work studies norm contestation, regression and “bad” norms. Scholars also ask whether norms cause behavior or are invoked after the fact, which raises measurement problems (speeches versus practice).",
       "Antje Wiener and others stress that norms are always interpreted and contested in use. Postcolonial scholars point out that many “international” norms, such as self-determination or racial equality, were pushed by actors in the Global South against resistance from powerful states, which reverses the usual picture of norms spreading outward from the West.",
-      "For a dissertation, norm dynamics offers clear stages to operationalize (adoption counts, treaty ratifications, official language), but a researcher must also show the mechanism, not just the timing."
+      "For a research paper, norm dynamics offers clear stages to operationalize (adoption counts, treaty ratifications, official language), but a researcher must also show the mechanism, not just the timing."
      ]
     },
     related:["constructivism","alexander-wendt","securitization-theory","global-ir"],
@@ -1754,7 +1754,7 @@ ICA.addUnit({
      pro:[
       "Critiques: Keohane (1988) asked “reflective” scholars to build research programs with testable claims; others charge relativism or say the approach has little to say about what should be done. Replies: post-structuralists study how claims to truth are produced, not whether anything is true, and their method (genealogy, discourse analysis) can be rigorous and transparent.",
       "The approach overlaps with critical constructivism, feminist and postcolonial work, and with securitization theory, which owes something to speech-act philosophy.",
-      "For a dissertation, Hansen’s work shows how to choose texts, map identity constructions and compare discourses systematically; Unit 3 of this track covers discourse analysis as a method."
+      "For a research paper, Hansen’s work shows how to choose texts, map identity constructions and compare discourses systematically; Unit 3 of this track covers discourse analysis as a method."
      ]
     },
     related:["robert-cox","securitization-theory","feminism-ir","postcolonialism-ir"],
@@ -1777,7 +1777,7 @@ ICA.addUnit({
      pro:[
       "Debates: can ecological problems be solved through ordinary cooperation (liberal institutionalism), or do they require transforming the state and the economy (green theory)? Critics call radical green positions utopian; greens reply that the costs of inaction fall unevenly, often on those least responsible.",
       "Green theory overlaps with postcolonial work on environmental injustice, with feminist work on care and social reproduction, and with Indigenous perspectives that challenge the separation of humans and nature.",
-      "In a dissertation, green theory can frame questions such as who sets the rules of climate finance, or how small island states use legal and diplomatic tools; it needs, like any framework, clear expectations and indicators."
+      "In a research paper, green theory can frame questions such as who sets the rules of climate finance, or how small island states use legal and diplomatic tools; it needs, like any framework, clear expectations and indicators."
      ]
     },
     related:["climate-politics","robert-cox","securitization-theory"],
@@ -1809,11 +1809,11 @@ ICA.addUnit({
     sources:[{t:"MCLC Resource Center (Ohio State University): review of Zhao Tingyang, All under Heaven (2021)", url:"https://u.osu.edu/mclc/?p=52058"},{t:"Acharya and Buzan, “Why is there no non-Western IR theory? Ten years on” (2017), LSE Research Online", url:"https://researchonline.lse.ac.uk/id/eprint/85924/1/Acharya_Buzan_Why%20is%20there%20no%20non-Western%20International.pdf"}], checked:"2026-11"},
 
    {id:"theoretical-framework", title:"Theoretical framework (in research)", aka:["conceptual framework","analytical framework"], tags:["international relations","research","theory"],
-    summary:"The part of a dissertation or research paper that says which theories guide the research, what they lead you to expect, and how their concepts will be observed. That way, evidence can speak to theory.",
+    summary:"The part of a research paper that says which theories guide the research, what they lead you to expect, and how their concepts will be observed. That way, evidence can speak to theory.",
     levels:{
      starter:[
       "A theoretical framework is like the brief you give a detective. It says what kind of case this is, which suspects to consider, and what clues would point to each one. Without it, you collect facts but cannot tell which ones matter.",
-      "In an IR dissertation or research paper, the framework names the theory or theories you use, explains why they suit your question, and says what you expect to find if each is right.",
+      "In an IR research paper, the framework names the theory or theories you use, explains why they suit your question, and says what you expect to find if each is right.",
       {key:"A good framework tells the reader what you will look for, and the rest of the work looks for it."}
      ],
      builder:[
@@ -1877,7 +1877,7 @@ ICA.addUnit({
    {id:"relational-theory", term:"Relational theory (Qin Yaqing)", def:"Qin Yaqing’s theory (2018) that actors are always actors-in-relations, so relationships, not separate units, are the starting point of analysis.", codex:"chinese-ir-theory"},
    {id:"asean-way", term:"ASEAN Way", def:"ASEAN’s style of diplomacy: non-interference, peaceful settlement, consensus and informal, quiet talks. Scholars debate whether it builds community or blocks results.", codex:"regional-organizations"},
    {id:"subaltern-realism", term:"Subaltern realism", def:"Mohammed Ayoob’s argument (2002) that many postcolonial states’ main security threats come from weak state-building at home, which mainstream realism misses.", codex:"global-ir"},
-   {id:"theoretical-framework", term:"Theoretical framework", def:"The part of a dissertation or research paper that names the guiding theories, states what they lead you to expect, and says how their concepts will be observed.", codex:"theoretical-framework"},
+   {id:"theoretical-framework", term:"Theoretical framework", def:"The part of a research paper that names the guiding theories, states what they lead you to expect, and says how their concepts will be observed.", codex:"theoretical-framework"},
    {id:"middle-range-theory", term:"Middle-range theory", def:"Robert Merton’s term for theory about a specific mechanism or kind of case, between grand theories and simple description.", codex:"theoretical-framework"}
   ],
   bank:[

@@ -17,8 +17,8 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Where websites live ===================== */
   {id:"t2u5-l1", title:"Where websites live", minutes:60,
-   hook:{q:"Which of these could you host for free on GitHub Pages?", options:["A portfolio made of HTML, CSS and JavaScript files","An online shop that takes card payments","A blog that runs on PHP and a database","All three, as long as the repository is public"], answer:0,
-     reveal:"Only the portfolio. GitHub Pages hosts **static** sites: ready-made files that it sends as they are. It doesn’t run server languages such as PHP, and its rules say it isn’t for online businesses or shops. This lesson explains what hosting is and what static and dynamic mean. You also build three small pages that show what a static site can and can’t do."},
+   hook:{q:"Which of these could you host for free on GitHub Pages?", options:["A portfolio made of HTML, CSS and JavaScript files","An online store that takes card payments","A blog that runs on PHP and a database","All three, as long as the repository is public"], answer:0,
+     reveal:"Only the portfolio. GitHub Pages hosts **static** sites: ready-made files that it sends as they are. It doesn’t run server languages such as PHP, and its rules say it isn’t for online businesses or stores. This lesson explains what hosting is and what static and dynamic mean. You also build three small pages that show what a static site can and can’t do."},
    goals:[
      "Explain what a web server and hosting are, with an everyday picture and in precise words",
      "Tell a static site from a dynamic one, and show in the Web Lab that a static page can still respond to taps",
@@ -47,7 +47,7 @@ ICA.addUnit({
       {table:[
         ["","Static site","Dynamic site"],
         ["What the server does","Sends stored files","Runs a program for each visit"],
-        ["Typical examples","Portfolio, café menu, club page","Online shop, social network, booking system"],
+        ["Typical examples","Portfolio, café menu, club page","Online store, social network, booking system"],
         ["Can it keep what visitors send?","Not by itself","Yes, in a database"],
         ["Hosting","Often free; little care","Usually paid; needs updates and security care"]
       ]},
@@ -131,7 +131,7 @@ ICA.addUnit({
       ["Hosting","Renting space on an always-on server that answers visitors","Hosting is the service; the server is the computer it runs on."],
       ["Deploy","Copying your files to the host and making that version live","Each deploy replaces what visitors see."],
       ["Static site","The server sends the same ready-made files to everyone","Nothing is built per request, which keeps it fast and simple."],
-      ["Dynamic site","A server program builds pages for each request","Shops, logins and social networks work this way."],
+      ["Dynamic site","A server program builds pages for each request","Stores, logins and social networks work this way."],
       ["Domain name","A name such as example.org that DNS links to a host","A name only: it doesn’t store any files itself."]
     ]},
     {id:"t2u5-l1-x4", type:"order", after:3, q:"Put the steps of updating a static site in order, from editing to the visitor seeing it.", items:[
@@ -146,7 +146,7 @@ ICA.addUnit({
        "Pick a real, small project. It could be a portfolio, a page for a club or class, a recipe collection, a family history page, or the garden page from this unit.",
        "List the pages it needs, for example: home and about. Two or three pages are enough for a first site.",
        "List the features you want. For each one, decide: does it only show things or respond to taps (static), or must it **keep** what visitors send (needs a server or a service)? Use Your turns 2 and 3 as a guide.",
-       "Check it’s a use that a free static host allows: personal, educational, a club or a project, not a shop. Lesson 2 has the rules."
+       "Check it’s a use that a free static host allows: personal, educational, a club or a project, not a store. Lesson 2 has the rules."
      ], write:"Your site’s purpose, its pages, and any feature that needs more than a static host."}
    ], proof:"A short written plan for a small static site, with any feature that needs a service marked. Three working pages in the Web Lab: a button, a counter and a guestbook."},
    read:[
@@ -190,7 +190,7 @@ ICA.addUnit({
         ["A personal site or portfolio","Yes: an intended use"],
         ["A club, a class or a community project","Yes"],
         ["Documentation for a software project","Yes: one of the most common uses"],
-        ["An online shop that takes orders","No: a shop needs a paid host or a shop platform"],
+        ["An online store that takes orders","No: an online store needs a paid host or an online store platform"],
         ["A form that asks for passwords or card numbers","No"]
       ]},
       "On the free plan, the repository that holds the site must be **public**: anyone can read every file in it. Lesson 3 says more about what that means."
@@ -231,14 +231,14 @@ ICA.addUnit({
       {ol:[
         "**Is it static?** If every page can be a ready-made file, a free static host will do.",
         "**What must visitors be able to send?** A contact form can use a form service (Lesson 11). Logins, payments, bookings or comments need a dynamic platform or a specialist service.",
-        "**Is it a business?** Check the host’s rules. A shop belongs on a paid host or a shop platform, not on GitHub Pages.",
+        "**Is it a business?** Check the host’s rules. An online store belongs on a paid host or an online store platform, not on GitHub Pages.",
         "**Who will look after it?** A host with a simple website suits a site that a club will pass from one volunteer to the next.",
         "**What happens if you move?** Static files are plain files: you can take them to another host at any time. With your own domain name, the address moves with you."
       ]},
       {table:[
         ["Project","Good fit","Why"],
         ["Kenji’s portfolio of design work","GitHub Pages","Static, personal, free"],
-        ["Fatima’s bakery taking online orders","A paid host or a shop platform","Orders and payments need a server, and shops are outside GitHub Pages’ rules"],
+        ["Fatima’s bakery taking online orders","A paid host or an online store platform","Orders and payments need a server, and stores are outside GitHub Pages’ rules"],
         ["A garden club with a contact form","Any free static host plus a form service","Static pages; the form service keeps the messages"]
       ]}
     ]},
@@ -260,10 +260,10 @@ ICA.addUnit({
       ["Cloudflare Pages","500 builds a month and up to 20,000 files per site","Cloudflare also suggests its Workers product for new projects."]
     ]},
     {id:"t2u5-l1-x6", type:"mcq", after:1, q:"Oluwaseun wants to sell hand-made jewelry with a basket and card payments. Which hosting choice fits?", options:[
-      {t:"A paid host or a shop platform that handles orders and payments", ok:true, why:"Orders and payments need server-side software, and a commercial shop is outside the free static hosts’ intended use."},
+      {t:"A paid host or an online store platform that handles orders and payments", ok:true, why:"Orders and payments need server-side software, and a commercial store is outside the free static hosts’ intended use."},
       {t:"GitHub Pages, because it’s free and supports custom domains", why:"GitHub’s rules say Pages isn’t for e-commerce or online businesses, and it can’t process payments."},
       {t:"Any static host, adding JavaScript to take card numbers", why:"Never collect card numbers in your own page script. Payments need a secure payment service, and GitHub says Pages sites shouldn’t be used for sensitive transactions such as sending card numbers."},
-      {t:"A domain name only; the registrar will host the shop", why:"A domain is a name. It needs hosting and shop software behind it."}
+      {t:"A domain name only; the registrar will host the store", why:"A domain is a name. It needs hosting and online store software behind it."}
     ]},
     {id:"t2u5-l1-x5", type:"number", after:2, q:"Tomás finds a domain for $2 in the first year. The renewal price is $14 a year. What will he pay in total over **four** years?", answer:44, tol:0, unit:"$", why:"First year $2, then three renewals at $14: 2 + 14 + 14 + 14 = **$44**.", wrongs:[
       {v:8, tol:0, why:"That’s 4 × $2, as if the first-year price lasted. Renewals cost $14 each."},
@@ -1508,10 +1508,10 @@ ICA.addUnit({
     levels:{
      starter:[
       "A website’s files have to be stored on a computer that is always on and connected, so anyone can visit at any time. Renting space on such a computer is called [[hosting]].",
-      "Think of it like a market stall: you could build your own shop (run your own server), but most people rent a stall in a market that already has a roof, power and opening hours.",
+      "Think of it like a market stall: you could build your own store (run your own server), but most people rent a stall in a market that already has a roof, power and opening hours.",
       {list:[
         "**Free static hosts**, such as GitHub Pages, Netlify and Cloudflare Pages, serve ready-made HTML, CSS, JavaScript and image files. Perfect for portfolios, clubs, class projects and documentation.",
-        "**Paid hosting** (MDN mentions around $5–10 a month for basic plans) runs programs and databases, for shops, logins and blogs that build pages on the server.",
+        "**Paid hosting** (MDN mentions around $5–10 a month for basic plans) runs programs and databases, for stores, logins and blogs that build pages on the server.",
         "**Website builders** let you make pages without code, usually with a monthly fee for your own domain."
       ]},
       {key:"Start with the simplest host that does the job. A static site can move to another host in minutes."}
@@ -1548,8 +1548,8 @@ ICA.addUnit({
     summary:"A static site sends the same ready-made files to everyone; a dynamic site runs a program to build each page, usually from a database.",
     levels:{
      starter:[
-      "A [[static-site|static site]] is like a printed leaflet: everyone who picks one up gets the same copy. The host just hands over files that already exist.",
-      "A [[dynamic-site|dynamic site]] is like a café that cooks each order: a program on the server builds a page for each visitor, often using a database. Online shops, social networks and banking sites work this way.",
+      "A [[static-site|static site]] is like a printed flyer: everyone who picks one up gets the same copy. The host just hands over files that already exist.",
+      "A [[dynamic-site|dynamic site]] is like a café that cooks each order: a program on the server builds a page for each visitor, often using a database. Online stores, social networks and banking sites work this way.",
       "Static doesn’t mean dull. JavaScript runs in the visitor’s browser, so quizzes, menus that open and close, and slideshows all work on a static site. What a static site can’t do by itself is **keep** what visitors send, such as messages, accounts or orders.",
       {key:"If every page can be a ready-made file, it can be a static site, and static sites are the cheapest, fastest and safest to run."}
      ],
@@ -1971,7 +1971,7 @@ ICA.addUnit({
   terms:[
    {id:"hosting", term:"Hosting (web hosting)", def:"Renting space on an always-on server that stores your site’s files and answers visitors’ browsers for you. Some static hosting is free.", codex:"hosting-options"},
    {id:"static-site", term:"Static site", def:"A website whose server sends the same ready-made files to every visitor. JavaScript can still make it interactive in the browser.", codex:"static-vs-dynamic"},
-   {id:"dynamic-site", term:"Dynamic site", def:"A website where a program on the server builds pages for each request, often from a database. Shops, logins and social networks work this way.", codex:"static-vs-dynamic"},
+   {id:"dynamic-site", term:"Dynamic site", def:"A website where a program on the server builds pages for each request, often from a database. Stores, logins and social networks work this way.", codex:"static-vs-dynamic"},
    {id:"deploy", term:"Deploy", def:"To copy a site’s files to its host and make that version the live one. Each new deploy replaces what visitors see.", codex:"hosting-options"},
    {id:"repository", term:"Repository (repo)", def:"A project folder that Git looks after: the files plus the history of every saved change. It can be stored on your computer, on a service such as GitHub, or both.", codex:"github-pages"},
    {id:"commit", term:"Commit", def:"A saved version of the project in a repository, with a short message saying what changed. On GitHub Pages, each commit to the publishing branch starts a new deploy.", codex:"github-pages"},
@@ -2024,7 +2024,7 @@ ICA.addUnit({
      {t:"Delete the old version forever", why:"A deploy replaces the live version, but a repository keeps the history."}
    ]},
    {id:"t2u5-q04", lesson:"t2u5-l6", level:1, q:"According to GitHub’s rules, which use of GitHub Pages is **not** allowed?", options:[
-     {t:"Running an online shop that takes orders", ok:true, why:"GitHub says Pages isn’t for online businesses, e-commerce or commercial software as a service."},
+     {t:"Running an online store that takes orders", ok:true, why:"GitHub says Pages isn’t for online businesses, e-commerce or commercial software as a service."},
      {t:"A personal portfolio", why:"Personal sites are an intended use."},
      {t:"A school club’s information page", why:"Clubs and projects are an intended use."},
      {t:"Documentation for an open-source project", why:"Project documentation is one of the most common uses."}

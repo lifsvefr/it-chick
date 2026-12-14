@@ -156,7 +156,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Two test cases ===================== */
   {id:"e2u6-l6", title:"Two test cases, and using lenses well", minutes:85,
-   hook:{q:"In 1985 British scientists reported a deep hole that opened each spring in the ozone layer over Antarctica. How long did governments take to agree a treaty to cut the chemicals that caused it?", options:["About two years","About ten years","About twenty-five years","They never agreed one"], answer:0, reveal:"**About two years.** The Montreal Protocol was agreed in September 1987. Today every country in the world is a party to it. In this unit it is the second test case, next to the 1962 missile crisis. One case is about war and fear; the other is about cooperation on a slow, invisible danger. A good lens should have something to say about both."},
+   hook:{q:"In 1985 British scientists reported a deep hole that opened each spring in the ozone layer over Antarctica. How long did governments take to agree on a treaty to cut the chemicals that caused it?", options:["About two years","About ten years","About twenty-five years","They never agreed one"], answer:0, reveal:"**About two years.** The Montreal Protocol was agreed in September 1987. Today every country in the world is a party to it. In this unit it is the second test case, next to the 1962 missile crisis. One case is about war and fear; the other is about cooperation on a slow, invisible danger. A good lens should have something to say about both."},
    goals:[
      "Outline the 1962 missile crisis and the ozone treaty, the two cases this unit uses",
      "Read a timeline and work out the years between events",
@@ -177,7 +177,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** The Soviet Union gave: it removed its missiles from Cuba. The United States gave: a public promise not to invade Cuba, and a **secret** promise to remove its missiles from Turkey (done in 1963).",
       "The second case is slower and quieter. High above the Earth, about 15 to 35 km up, is the **ozone layer**: a thin layer of a gas called ozone. It blocks most of the sun’s harmful ultraviolet light, which can cause skin cancer and damage crops.",
       "In 1974 two chemists, Mario Molina and F. Sherwood Rowland, warned of a danger. Chemicals called **CFCs** (chlorofluorocarbons) could destroy ozone. CFCs were used in fridges, air conditioners, spray cans and foam. They were cheap and safe to handle, so industry made them in huge amounts.",
-      "In 1985 scientists of the British Antarctic Survey reported a deep fall in ozone over Antarctica each spring: the “ozone hole”. Governments had already signed a general agreement in Vienna that year. In September 1987 they agreed the [[montreal-protocol|Montreal Protocol]], which set dates to cut CFCs and later to end them.",
+      "In 1985 scientists of the British Antarctic Survey reported a deep fall in ozone over Antarctica each spring: the “ozone hole”. Governments had already signed a general agreement in Vienna that year. In September 1987 they agreed on the [[montreal-protocol|Montreal Protocol]], which set dates to cut CFCs and later to end them.",
       {fig:'<svg viewBox="0 0 340 384"><path class="d-soft" d="M30 26 L30 352" stroke-width="3"/><circle class="d-lup" cx="30" cy="30" r="8" stroke-width="2"/><text x="50" y="35">1974</text><text class="s" x="50" y="52">Molina and Rowland warn that</text><text class="s" x="50" y="67">CFCs can destroy ozone</text><circle class="d-rose" cx="30" cy="86" r="8" stroke-width="2"/><text x="50" y="91">1985</text><text class="s" x="50" y="108">The “ozone hole” over Antarctica</text><text class="s" x="50" y="123">is reported; Vienna Convention</text><circle class="d-gold" cx="30" cy="142" r="8" stroke-width="2"/><text x="50" y="147">1987</text><text class="s" x="50" y="164">Montreal Protocol agreed:</text><text class="s" x="50" y="179">dates to cut CFCs</text><circle class="d-gold" cx="30" cy="198" r="8" stroke-width="2"/><text x="50" y="203">1990</text><text class="s" x="50" y="220">A fund to help developing</text><text class="s" x="50" y="235">countries pay to switch</text><circle class="d-sage" cx="30" cy="254" r="8" stroke-width="2"/><text x="50" y="259">2009</text><text class="s" x="50" y="276">Every country in the world</text><text class="s" x="50" y="291">is now a party</text><circle class="d-sage" cx="30" cy="310" r="8" stroke-width="2"/><text x="50" y="315">2016</text><text class="s" x="50" y="332">Kigali Amendment adds gases</text><text class="s" x="50" y="347">that warm the climate</text><text class="s" x="170" y="376" text-anchor="middle">Expected recovery over Antarctica: about 2066</text></svg>', alt:"A vertical timeline. In 1974, Molina and Rowland warn that CFCs can destroy ozone. In 1985, the ozone hole over Antarctica is reported, and the Vienna Convention is signed. In 1987, the Montreal Protocol is agreed, with dates to cut CFCs. In 1990, a fund is agreed to help developing countries pay to switch. By 2009, every country in the world is a party. In 2016, the Kigali Amendment adds gases that warm the climate. A note says the expected recovery over Antarctica is about 2066.", cap:"The ozone treaty in six dates. Molina, Rowland and Paul Crutzen shared the 1995 Nobel Prize in Chemistry for this research."},
       "Two features made the deal work for poorer countries. Developing countries got **ten extra years** to meet each deadline. And in 1990 the parties agreed to create a fund that pays for factories in those countries to switch to safer chemicals. In 2009 the Protocol and the Vienna agreement behind it became the first treaties in UN history that every country had joined.",
       "Has it worked? A UN-backed scientific assessment published in January 2023 found that nearly 99% of the banned chemicals had been phased out. It expected the ozone layer to return to its 1980 state by about 2040 over most of the world, about 2045 over the Arctic and about 2066 over Antarctica. The next big assessment is due at the end of 2026.",
@@ -244,12 +244,12 @@ ICA.addUnit({
       {t:"The quarantine begins, and the UN’s acting Secretary-General, U Thant, appeals to both sides.", why:"24 October, as Soviet ships approached the quarantine line."},
       {t:"A US spy plane is shot down over Cuba.", why:"27 October, often seen as the most dangerous day of the crisis."},
       {t:"Khrushchev announces that the missiles will be removed.", why:"28 October: the public end of the crisis."},
-      {t:"The two governments set up a direct “hotline” link.", why:"1963, a lesson learned: in the crisis, messages had taken hours to arrive."}
+      {t:"The two governments set up a direct “hotline” link.", why:"This came in 1963, as a lesson from the crisis. During the crisis, messages had taken hours to arrive."}
     ]},
     {id:"e2u6-l6-x1", after:1, type:"order", q:"Put these steps of the ozone story in the order they happened.", items:[
       {t:"Two chemists warn that CFCs can destroy ozone.", why:"1974: Molina and Rowland’s warning came more than ten years before the treaty."},
       {t:"Scientists report a deep “ozone hole” over Antarctica each spring.", why:"1985: the British Antarctic Survey’s report made the danger visible."},
-      {t:"Governments agree the Montreal Protocol, with dates to cut CFCs.", why:"September 1987, about two years after the hole was reported."},
+      {t:"Governments agree on the Montreal Protocol, with dates to cut CFCs.", why:"September 1987, about two years after the hole was reported."},
       {t:"The parties agree to create a fund that helps developing countries switch.", why:"1990: the fund helped bring poorer countries into the treaty."},
       {t:"The Protocol becomes one of the first UN treaties that every country has joined.", why:"2009: universal membership came more than twenty years after the treaty."}
     ]},
@@ -298,7 +298,7 @@ ICA.addUnit({
    learn:[
     {h:"A neighborhood with no police", body:[
       {lead:"Picture a neighborhood with no police, no courts and no one to call if a neighbor breaks into your house."},
-      "Most neighbors may be decent. But you can never be sure, and if you guess wrong, the cost could be terrible. So you fit stronger locks and perhaps team up with the family next door. You keep an eye on the person who has just bought a large dog. You are not evil. You are being careful in a place where no one else will protect you.",
+      "Most neighbors may be decent. But you can never be sure, and if you guess wrong, the cost could be terrible. So you put stronger locks on your doors and perhaps team up with the family next door. You keep an eye on the person who has just bought a large dog. You are not evil. You are being careful in a place where no one else will protect you.",
       "That is the realist picture of world politics. Unit 5 introduced [[anarchy]]: the lack of any government above states (see {{anarchy-ir}}). Anarchy does not mean chaos. It means each state must rely on itself in the end. Realists call this [[self-help]]. They draw four conclusions from it:",
       {list:[
         "**States are the main actors**, because they hold most of the organized force.",
@@ -385,7 +385,7 @@ ICA.addUnit({
       {t:"There must be a world government that requires them to keep armies.", why:"There is no world government; that absence (anarchy) is the realist starting point."},
       {t:"Armies are kept only for national pride and play no role in security.", why:"Pride can matter, but realists explain armies mainly by security under anarchy."}
     ]},
-    {id:"e2u6-l2-x9", after:1, type:"match", q:"Match each thinker that realists claim as an ancestor to the idea linked with them.", pairs:[
+    {id:"e2u6-l2-x9", after:1, type:"match", q:"Match each thinker or text that realists claim as an ancestor to the idea linked with it.", pairs:[
       ["Thucydides","The strong do what they can and the weak suffer what they must","The Melian Dialogue, in his history of the war between Athens and Sparta."],
       ["The Arthashastra","A neighboring kingdom is a likely enemy; the one beyond it a likely friend","Its “circle of states” advice on statecraft."],
       ["Machiavelli","A ruler may have to act against ordinary morality to keep the state safe","*The Prince* (written 1513)."],
@@ -413,7 +413,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Try the realist starting points on the world around you. There are no right or wrong conclusions here, only clear reasoning.", tasks:[
-     {t:"Realism in everyday life", how:["Think of a situation with no referee: a group of neighbors sharing a parking area, or shops competing on one street.","Describe how a realist would predict people behave there.","Note one way the prediction might be wrong, and why."], write:"The situation… What a realist would expect… Where that might be wrong…"},
+     {t:"Realism in everyday life", how:["Think of a situation with no referee: a group of neighbors sharing a parking area, or stores competing on one street.","Describe how a realist would predict people behave there.","Note one way the prediction might be wrong, and why."], write:"The situation… What a realist would expect… Where that might be wrong…"},
      {t:"Classical or structural in the news", how:["Find a news analysis that explains why a country chose a foreign policy.","Copy the sentence that gives the main reason.","Decide whether it sounds more classical (leaders, character, prudence) or structural (the country’s position in the system), and say why."], write:"The article… The key sentence… Classical or structural, because…"}
    ], proof:"Notes with an everyday realist prediction and its limits. One news explanation marked classical or structural, with a reason."},
    read:[
@@ -906,8 +906,8 @@ ICA.addUnit({
     {id:"e2u6-l4-x8", after:1, type:"explain", q:"Two pairs of neighboring states have similar armies. One pair leaves its border almost unguarded; the other pair is arming fast. Use Wendt’s idea that ‘anarchy is what states make of it’ to explain the difference.", size:"4–5 sentences", model:"Realists and liberals treat anarchy as a fixed fact that pushes all states in similar ways. Wendt argued that what anarchy means depends on the shared ideas and identities that states create through interaction. The same material facts can lead to very different behavior. Neighbors with similar armies may see each other as friends and leave their border open. Or they may see each other as enemies and arm. Wendt described three cultures of anarchy: Hobbesian (enemies), Lockean (rivals) and Kantian (friends). These understandings are made by people, so they can also change. Some regions have moved toward the Kantian culture.", points:["Contrasts Wendt with the view that anarchy has fixed effects", "Explains that shared ideas and identities shape how states see each other", "Applies this to the two pairs of states", "Mentions the three cultures or that these understandings can change"]},
     {id:"e2u6-l4-x3", after:3, type:"order", q:"Put the stages of the norm life cycle in order, using the end of empire as the example.", items:[
       {t:"Anti-colonial leaders and movements say that peoples have a right to self-determination.", why:"Emergence: norm entrepreneurs make the case for a new standard."},
-      {t:"After 1945, many colonies win independence and join the UN.", why:"Momentum builds as more states hold the new view; a tipping point approaches."},
-      {t:"In 1960 the UN General Assembly adopts Resolution 1514 with no votes against.", why:"Cascade: the norm spreads rapidly and becomes the expected position."},
+      {t:"After 1945, many colonies win independence and join the UN.", why:"Cascade: after the tipping point, more and more states hold the new view."},
+      {t:"In 1960 the UN General Assembly adopts Resolution 1514 with no votes against.", why:"Still the cascade: the norm has spread so far that no state votes against it."},
       {t:"Almost no government openly defends colonial rule.", why:"Internalization: the norm is taken for granted."}
     ]},
     {id:"e2u6-l4-x7", after:4, type:"spot", q:"A student’s paragraph on constructivism. Tap the claims that are wrong.", ask:"wrong", parts:[
@@ -1125,7 +1125,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 3"},
       "Read this invented case. Then write 3–4 sentences in your notes using a gendered lens. Checklist: (1) ask Enloe’s question; (2) name one kind of work or experience the official talks leave out; (3) say how ideas of “toughness” might shape the talks. A model answer is at the start of the next part.",
-      {ex:"After a civil war, twelve negotiators meet to agree a ceasefire. All twelve are army officers. During the war, local women’s groups arranged food deliveries and short local truces between villages. The talks focus on dividing territory and on which side looks stronger.", label:"Your turn 3: the case"}
+      {ex:"After a civil war, twelve negotiators meet to agree on a ceasefire. All twelve are army officers. During the war, local women’s groups arranged food deliveries and short local truces between villages. The talks focus on dividing territory and on which side looks stronger.", label:"Your turn 3: the case"}
      ]},
     {h:"Gender as a structure, and debates", body:[
       "**Answer to Your turn 3 (a model).** Where are the women? They are not at the table, although women’s groups kept people fed and arranged local truces during the war. That work, and knowledge of what villages need, is left out of the talks. If the negotiators fear looking weak, they may focus on territory and toughness. Then they may miss food, safety and return home, which matter most to ordinary people.",
@@ -1232,7 +1232,7 @@ ICA.addUnit({
       {ex:"“We are a peaceful, modern nation. They are a violent, backward regime. Our soldiers defend; their fighters terrorize. The choice is between order and chaos.”", label:"Your turn 3: the speech"}
      ]},
     {h:"Both cases through these lenses", body:[
-      "**Answer to Your turn 3.** Pairs: peaceful / violent, modern / backward, soldiers who defend / fighters who terrorize, order / chaos. They make strong action against “them” seem natural and even necessary, before any evidence about the dispute is given.",
+      "**Answer to Your turn 3.** The pairs are peaceful and violent, modern and backward, soldiers who defend and fighters who terrorize, and order and chaos. They make strong action against “them” seem natural and even necessary, before any evidence about the dispute is given.",
       "**October 1962, postcolonial.** In Cuba the event is the October Crisis, yet the island appears in most accounts mainly as a launch site. Cuba had lived under a US right to intervene (the Platt Amendment, 1901–1934), and the US base at Guantánamo remains. Fidel Castro publicly set out conditions of his own, including the return of Guantánamo. But the final deal was made between Washington and Moscow without Cuba.",
       "**October 1962, poststructural.** Words did work. Kennedy’s team called its naval action a “quarantine”, not a “blockade”, partly because a blockade is an act of war under international law. One word changed how the act could be read.",
       "**The ozone treaty.** A postcolonial reader notes that the rich countries that had made most CFCs set the first rules. Poorer countries won extra time and money only by pressing for them. A poststructural reader notes how the image of an “ozone hole” made an invisible thinning of gas easy to picture and urgent to fix.",
@@ -1250,7 +1250,7 @@ ICA.addUnit({
       {t:"It is an example of the security dilemma.", why:"The security dilemma is about arms spirals. This is about how a people is pictured."},
       {t:"It shows complex interdependence.", why:"Complex interdependence is about many channels between societies. This label is about images and power."}
     ]},
-    {id:"e2u6-l5-x1", after:1, type:"sort", q:"Which critical lens does each claim come from?", buckets:["Marxist / world-systems","Feminist","Postcolonial"], items:[
+    {id:"e2u6-l5-x1", after:1, type:"sort", q:"Which critical lens does each claim come from?", buckets:["Marxist or world-systems","Feminist","Postcolonial"], items:[
       {t:"Poorer countries sell raw materials cheaply and buy finished goods from richer countries at high prices.", b:0, why:"Unequal trade between periphery and core is the dependency and world-systems picture."},
       {t:"Women cleaned the tourist hotels and worked around the military bases, yet histories of foreign policy leave them out.", b:1, why:"Asking where the women are, and making their work visible, is Enloe’s feminist move."},
       {t:"Western scholarship long portrayed “the East” as exotic and backward, which helped justify ruling it.", b:2, why:"That is Said’s argument about Orientalism, the founding text of postcolonial studies."},
@@ -1410,7 +1410,7 @@ ICA.addUnit({
       {t:"The Soviet missiles were a cheap way to narrow a gap in long-range nuclear forces.", b:0, why:"Explaining the move by the balance of power is realist."},
       {t:"After the crisis, the hotline and the test ban treaty made communication and limits more reliable.", b:1, why:"Building institutions to make cooperation easier is the liberal reading."},
       {t:"US leaders saw missiles in Cuba as intolerable, but their own in Turkey as normal. This was because of how they understood their country’s role in the hemisphere.", b:2, why:"Explaining the reaction through identity and meaning is constructivist (Weldes’s argument)."},
-      {t:"The deal was struck between two great powers without the government of the island where the missiles stood.", b:3, why:"Pointing out that Cuba’s voice was left out is the postcolonial reading."},
+      {t:"The deal was struck between two great powers without the government of the island where the missiles were.", b:3, why:"Pointing out that Cuba’s voice was left out is the postcolonial reading."},
       {t:"Each superpower bargained from strength. Each accepted a deal because the alternative was mutual destruction.", b:0, why:"Bargaining backed by deterrence is the realist reading."},
       {t:"Cuba had lived for decades under a US right to intervene, which shaped how its leaders saw the crisis.", b:3, why:"Placing the crisis in a longer history of domination is postcolonial."}
     ]},
@@ -1536,7 +1536,7 @@ ICA.addUnit({
     summary:"The family of theories that sees world politics as a competition for power and security among states in a system with no government above them.",
     levels:{
      starter:[
-      "Picture a neighborhood with no police. Even decent neighbors fit stronger locks and watch each other, because no one else will protect them. Realism sees world politics this way: there is no world government, so each state must look after itself.",
+      "Picture a neighborhood with no police. Even decent neighbors put stronger locks on their doors and watch each other, because no one else will protect them. Realism sees world politics this way: there is no world government, so each state must look after itself.",
       "Realists say states care first about **survival**, rely on their own **power** (especially military power and the wealth behind it) and can never be fully sure what others intend. That makes trust scarce and competition common, even between countries that do not want war.",
       "Realism is not a single theory but a family. Its members agree on these starting points and disagree about why states seek power.",
       {key:"Realism: in a world without a referee, power and security come first."},
@@ -1611,7 +1611,7 @@ ICA.addUnit({
     summary:"The family of theories holding that interdependence, institutions and domestic politics can make cooperation common and conflict less likely, even without a world government.",
     levels:{
      starter:[
-      "Picture neighbors with no police who all draw water from one well. They agree a schedule, share repairs and keep a notebook of who has paid. No one forces them; the shared well and the habit of meeting make cooperation sensible.",
+      "Picture neighbors with no police who all draw water from one well. They agree on a schedule, share repairs and keep a notebook of who has paid. No one forces them; the shared well and the habit of meeting make cooperation sensible.",
       "Liberalism in IR says world politics can work like that. There is no world government, but trade, travel and communication tie countries together, international organizations and rules make promises easier to keep, and what happens inside countries, such as elections, shapes how they behave abroad.",
       {warn:"“Liberal” here is a theory of world politics, not a political party or a view on domestic issues."},
       {key:"Liberalism: cooperation is possible, and ties and rules make it easier."},
@@ -1634,7 +1634,7 @@ ICA.addUnit({
      pro:[
       "Keohane and Nye’s complex interdependence has three features: multiple channels connecting societies, no fixed hierarchy of issues, and a minor role for military force among the states concerned. They distinguished **sensitivity** from **vulnerability** interdependence, and noted that asymmetric interdependence is a source of power, a point that bridges liberal and realist thinking.",
       "The neoliberal–neorealist debate of the 1980s–90s narrowed the gap: both accepted anarchy and rational states, and argued over whether relative-gains concerns (Grieco, 1988) prevent cooperation. Snidal (1991) showed relative gains matter less with many players. Andrew Moravcsik (1997) set out a “liberal” theory centered on state preferences formed by domestic society.",
-      "Critiques: realists (Mearsheimer, “The False Promise of International Institutions”, 1994/95) argue institutions mostly reflect great-power interests; Marxist and postcolonial critics argue that the liberal international order has served rich states and was built while much of the world was colonized; and interdependence can be used as a weapon (sanctions, supply chains) rather than a brake on conflict.",
+      "Critiques: realists (Mearsheimer, “The False Promise of International Institutions”, 1994–95) argue institutions mostly reflect great-power interests; Marxist and postcolonial critics argue that the liberal international order has served rich states and was built while much of the world was colonized; and interdependence can be used as a weapon (sanctions, supply chains) rather than a brake on conflict.",
       "In the 1962 crisis a liberal emphasizes communication channels, the UN’s role and the institutions built afterwards: the hotline and the Partial Test Ban Treaty (1963), and later the Non-Proliferation Treaty (opened for signature 1968).",
       "Liberal ideas strongly shaped the institutions built after 1945, from the United Nations to the Bretton Woods institutions covered in Unit 7. Supporters credit this “liberal international order” with expanding trade and reducing great-power war; critics stress its unequal benefits and the gap between its universal language and its practice. The debate about whether that order is weakening is one of the liveliest in IR today, and different liberal scholars answer it differently."
      ]
@@ -1757,7 +1757,7 @@ ICA.addUnit({
     summary:"Lenses that explain world politics through capitalism, class and the global economy, including theories of imperialism, dependency and world-systems.",
     levels:{
      starter:[
-      "Think about the chocolate in a shop. The cocoa may be grown in one region, processed and branded in another, and most of the profit may end up far from the farms. Marxist lenses ask why the world economy works like this, and who gains.",
+      "Think about the chocolate in a store. The cocoa may be grown in one region, processed and branded in another, and most of the profit may end up far from the farms. Marxist lenses ask why the world economy works like this, and who gains.",
       "They build on Karl Marx’s idea that the way a society produces wealth shapes its politics, and that capitalism divides owners from workers. In IR, that division is traced across the whole globe: between rich **core** regions and poorer **periphery** regions, and between classes within every country.",
       {key:"Marxist lenses: follow the money, and ask who gains from the global economy."},
       "These lenses are critical: they ask how the world economy works, and also whom it works for, and how it could be organized differently."
@@ -1767,9 +1767,9 @@ ICA.addUnit({
       {table:[
         ["Strand","Main idea"],
         ["Theories of imperialism","Lenin (1917): capitalist rivalry for markets and colonies drove empire and war"],
-        ["Dependency theory","Peripheral economies are kept dependent by how they are tied to the core (Latin American scholars, from the 1950s–60s)"],
+        ["Dependency theory","Peripheral economies are kept dependent by how they are tied to the core (Latin American scholars in the 1950s and 1960s)"],
         ["World-systems theory","Wallerstein (1974): a world economy with core, semi-periphery and periphery"],
-        ["Gramscian / critical theory","Cox (1981): hegemony rests on consent and ideas as well as force"]
+        ["Gramscian and critical theory","Cox (1981): hegemony rests on consent and ideas as well as force"]
       ]},
       "These lenses explain lasting inequality between regions, the role of companies and finance in world politics, and why some states push for a different economic order. Unit 3 covers dependency and world-systems theory as sociology; IR adds questions about states, war and international institutions.",
       "Robert Cox’s line “theory is always for someone and for some purpose” comes from this tradition and underlies much critical IR.",

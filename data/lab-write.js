@@ -73,7 +73,7 @@ window.WLAB_PROMPTS = [
   "Describe rain from the point of view of a cat.",
   "Write about a job you would like to try for one day.",
   "What is something ordinary that you find beautiful?",
-  "Describe a market, a shop or a café you like.",
+  "Describe a market, a store or a café you like.",
   "Write about the first thing you remember reading.",
   "What would a town designed for walking look like?",
   "Describe a photo you like, real or imagined, without showing it.",

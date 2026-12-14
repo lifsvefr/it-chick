@@ -465,7 +465,7 @@ ICA.addUnit({
     ]},
     {h:"Type safari", body:[
       {h:"Your turn 2"},
-      "Find the groups in the world around you. Use your phone camera on a walk, in a shop or at home. This works best on another day, when you are out anyway; you can come back to the check later. Don’t photograph people or personal details.",
+      "Find the groups in the world around you. Use your phone camera on a walk, in a store or at home. This works best on another day, when you are out anyway; you can come back to the check later. Don’t photograph people or personal details.",
       {ol:[
         "Photograph text that matches as many of these as you can: **old-style or transitional serif**, **modern serif**, **slab serif**, **sans serif**, **script**, **display**, **monospace**. Six is a good result.",
         "Under each photo, write the group and the feature that told you.",
@@ -475,7 +475,7 @@ ICA.addUnit({
       "A model list is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Old-style serif: the text inside a paperback novel. Angled stress in the o, small x-height.\n2. Modern serif: a fashion magazine title. Very thick and hair-thin strokes.\n3. Slab serif: a hardware store sign. Block serifs as thick as the letters.\n4. Sans serif (grotesque): a bus stop timetable. Plain, even letters.\n5. Script: a bakery’s name on a paper bag. Joined letters like brush writing.\n6. Display: a cinema poster headline. Tall, narrow capitals.\n7. Monospace: a shop receipt. The prices line up in columns.\nNot sure: a phone app’s buttons. No serifs, but I couldn’t tell grotesque from humanist.\nMost common: sans serif, on signs, screens and packaging.", label:"Model answer to Your turn 2"},
+      {ex:"1. Old-style serif: the text inside a paperback novel. Angled stress in the o, small x-height.\n2. Modern serif: a fashion magazine title. Very thick and hair-thin strokes.\n3. Slab serif: a hardware store sign. Block serifs as thick as the letters.\n4. Sans serif (grotesque): a bus stop schedule. Plain, even letters.\n5. Script: a bakery’s name on a paper bag. Joined letters like brush writing.\n6. Display: a cinema poster headline. Tall, narrow capitals.\n7. Monospace: a store receipt. The prices line up in columns.\nNot sure: a phone app’s buttons. No serifs, but I couldn’t tell grotesque from humanist.\nMost common: sans serif, on signs, screens and packaging.", label:"Model answer to Your turn 2"},
       "Most people find that **sans serifs are everywhere** on signs, screens and packaging, while **serifs** appear most in books and newspapers. Receipts are a good place to find monospace, because they were printed by machines that gave every character the same width."
     ]},
     {h:"One word, four groups", body:[
@@ -533,7 +533,7 @@ ICA.addUnit({
       {t:"Helvetica, from 1957", b:0, why:"Helvetica is a neo-grotesque."},
       {t:"Johnston’s London Underground lettering, from 1916", b:2, why:"It is an early humanist sans."}
     ]},
-    {id:"d1u5-l3-x4", after:4, type:"mcq", q:"A shop prints receipts where prices must line up in a column. Which group of typeface was made for this?", options:[
+    {id:"d1u5-l3-x4", after:4, type:"mcq", q:"A store prints receipts where prices must line up in a column. Which group of typeface was made for this?", options:[
       {t:"Script", why:"Script letters vary in width and join up, so columns won’t line up."},
       {t:"Monospace", ok:true, why:"Every character takes the same width, so digits line up."},
       {t:"Display", why:"Display typefaces are for large headlines."},
@@ -634,7 +634,7 @@ ICA.addUnit({
       "**What to notice in Your turn 1.** With a fixed angle, every o gets its thin parts in the same two places, top left and bottom right. That is **angled stress**, and you made it without trying. Downstrokes come out thick, and the joins in n and m come out thinner. When you turned the pencils, the stress disappeared or wandered. Old-style typefaces such as EB Garamond keep this pen logic in every letter."
     ]},
     {h:"Posters, machines and modern sans", body:[
-      "In the 1800s, factories, trains and shops needed advertising. Printers wanted letters that shouted from walls, so they made new kinds of type:",
+      "In the 1800s, factories, trains and stores needed advertising. Printers wanted letters that shouted from walls, so they made new kinds of type:",
       {list:[
         "**Fat faces** (around 1810): modern serifs made extremely heavy.",
         "**Slab serifs** (1810s) and the first printing type in **sans serif**, from William Caslon IV’s London foundry in or before 1816.",
@@ -879,8 +879,8 @@ ICA.addUnit({
       {t:"Check the family, characters and license, then decide", why:"A beautiful typeface still fails if it lacks a style or a permission."}
     ]},
     {id:"d1u5-l5-x2", after:1, type:"sort", q:"Is each one a **text** job or a **display** job?", buckets:["Text","Display"], items:[
-      {t:"A three-page instruction leaflet", b:0, why:"Long reading needs a text typeface."},
-      {t:"A two-word shop sign", b:1, why:"A few large words can use a display typeface."},
+      {t:"A three-page instruction booklet", b:0, why:"Long reading needs a text typeface."},
+      {t:"A two-word store sign", b:1, why:"A few large words can use a display typeface."},
       {t:"A news article on a phone", b:0, why:"Paragraphs need comfortable text type."},
       {t:"A film poster title", b:1, why:"A title at a large size is a display job."},
       {t:"The terms and conditions of a ticket", b:0, why:"Small, long text needs a clear text typeface."}
@@ -1354,7 +1354,7 @@ ICA.addUnit({
     ]},
     {h:"The Comic Sans story", body:[
       "Comic Sans shows how a typeface’s reputation can come from how people use it. Vincent Connare designed it at Microsoft in 1994 for the speech bubbles of cartoon characters in a program for beginners. It shipped with Windows and became one of the most used typefaces in the world.",
-      "People used it everywhere: on school notices, birthday cards, shop signs, and also on serious things. In July 2012, scientists at CERN announced the discovery of the Higgs boson with slides set in Comic Sans. The choice got almost as much attention online as the physics.",
+      "People used it everywhere: on school notices, birthday cards, store signs, and also on serious things. In July 2012, scientists at CERN announced the discovery of the Higgs boson with slides set in Comic Sans. The choice got almost as much attention online as the physics.",
       "Comic Sans isn’t a “bad” typeface. It is informal and friendly, and many children and adults find it easy and pleasant to read. It is **wrong for some jobs**, where its casual voice clashes with a serious message. In the Design Lab, **Comic Relief** is a free typeface with the same look, so you can test its voice yourself.",
       {key:"There are no bad typefaces, only typefaces in the wrong job."}
     ]},
@@ -1383,13 +1383,13 @@ ICA.addUnit({
       "Hear the voices for yourself in the Type tester.",
       {lab:"design", tool:"type", task:"d1u5-l8-s1", textLabel:"Your brief", t:"Your turn 1: one message, five voices",
        prompt:"Type one short message into Your own text and look at it in five typefaces. Describe each voice with two adjectives. Then choose a typeface for three different businesses using the same words.",
-       text:"**One message, five voices.**\n\nType this into **Your own text**:\n\nGrand opening this Saturday\n\n**Steps:**\nFirst, set the size to about 40 px.\nThen look at the message in **Pacifico**, **Bebas Neue**, **Bodoni Moda**, **Comic Relief** and **Red Hat Mono**.\nNext, for each typeface write **two adjectives** that describe its voice (for example: elegant and calm, loud and sporty).\nFinally, choose one of the five for each business, and write one reason:\n1. a bakery for families,\n2. a jewelry shop,\n3. a computer repair shop.",
+       text:"**One message, five voices.**\n\nType this into **Your own text**:\n\nGrand opening this Saturday\n\n**Steps:**\nFirst, set the size to about 40 px.\nThen look at the message in **Pacifico**, **Bebas Neue**, **Bodoni Moda**, **Comic Relief** and **Red Hat Mono**.\nNext, for each typeface write **two adjectives** that describe its voice (for example: elegant and calm, loud and sporty).\nFinally, choose one of the five for each business, and write one reason:\n1. a bakery for families,\n2. a jewelry store,\n3. a computer repair shop.",
        rubric:["I set the message in all five typefaces","I wrote two adjectives for each voice","I chose a typeface for each of the three businesses","Each choice has a reason based on the typeface’s features"]},
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Typeface","Two adjectives"],["Pacifico","Cheerful, relaxed"],["Bebas Neue","Loud, sporty"],["Bodoni Moda","Elegant, luxurious"],["Comic Relief","Casual, childlike"],["Red Hat Mono","Technical, precise"]]},
-      {ex:"Bakery for families: Pacifico. Its round, joined letters feel warm and cheerful, like handwriting on a cake box.\nJewelry shop: Bodoni Moda. Its high contrast and fine lines feel elegant and costly.\nComputer repair shop: Red Hat Mono. Its even, typewriter-like letters suggest code and precision.", label:"Model answer to Your turn 1"},
+      {ex:"Bakery for families: Pacifico. Its round, joined letters feel warm and cheerful, like handwriting on a cake box.\nJewelry store: Bodoni Moda. Its high contrast and fine lines feel elegant and costly.\nComputer repair shop: Red Hat Mono. Its even, typewriter-like letters suggest code and precision.", label:"Model answer to Your turn 1"},
       "Other choices can work if your reason comes from the features. For example, Bebas Neue could suit the computer shop if it wants to feel bold and fast. Notice that the words never changed. Only the voice did."
     ]},
     {h:"Draw the word", body:[
@@ -1484,7 +1484,7 @@ ICA.addUnit({
     {id:"d1u5-l8-x8", after:13, type:"sort", q:"Is each choice a **good use** of personality or a **risk**?", buckets:["Good use","Risk"], items:[
       {t:"A playful script for the title of a child’s party invitation, calm text for the details", b:0, why:"Personality in one place, readable details."},
       {t:"A dripping-paint typeface for a whole page of safety instructions", b:1, why:"Novelty type ruins readability for important text."},
-      {t:"An elegant modern serif for a jewelry shop’s name", b:0, why:"The voice fits the business."},
+      {t:"An elegant modern serif for a jewelry store’s name", b:0, why:"The voice fits the business."},
       {t:"Fake chopstick letters for a family restaurant’s name", b:1, why:"It is a stereotype, and most owners don’t want it."},
       {t:"A trendy display face for a logo that must last 20 years", b:1, why:"Trendy looks can date quickly."}
     ]}
@@ -1649,7 +1649,7 @@ ICA.addUnit({
       {t:"Ask every user to pay you for the changes", why:"You may not sell the font on its own, and it must stay under the OFL."},
       {t:"Keep the name; reserved names only apply to printing", why:"Reserved names apply to the primary font name of changed versions."}
     ]},
-    {id:"d1u5-l9-x6", after:5, type:"mcq", q:"A bookshop’s website uses an OFL font. Does the OFL make the bookshop’s website content open or free to copy?", options:[
+    {id:"d1u5-l9-x6", after:5, type:"mcq", q:"A bookstore’s website uses an OFL font. Does the OFL make the bookstore’s website content open or free to copy?", options:[
       {t:"No; the OFL covers only the font files", ok:true, why:"Embedding an OFL font doesn’t change the license of the work."},
       {t:"Yes; everything that uses an OFL font becomes open", why:"The OFL says documents that use the font are not affected."},
       {t:"Only the headings become open", why:"No part of the content is affected."},
@@ -1881,7 +1881,7 @@ ICA.addUnit({
       "A model of what testers often say is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {table:[["Typeface","What testers often say"],["Pacifico","A party, a café opening, a children’s event"],["Zilla Slab","A fair, a farmers’ market, a workshop"],["Bodoni Moda","A fashion show, a concert, a gala"],["Bebas Neue","A sports match, a sale, an action film"],["Jost","A tech or design event, a modern shop"]]},
+      {table:[["Typeface","What testers often say"],["Pacifico","A party, a café opening, a children’s event"],["Zilla Slab","A fair, a farmers’ market, a workshop"],["Bodoni Moda","A fashion show, a concert, a gala"],["Bebas Neue","A sports match, a sale, an action film"],["Jost","A tech or design event, a modern store"]]},
       "Testers usually agree more than you expect, which shows that typeface personality is shared. When they disagree with you, take it seriously: **your audience’s first impression is the one that counts.** If two of three testers chose a different typeface than you did, look again at that one."
     ]},
     {h:"One audition, three events", body:[
@@ -2437,7 +2437,7 @@ ICA.addUnit({
    {id:"libre-font", term:"Open (libre) font", def:"A font under an open license that lets anyone use it, including commercially, and change and share it under stated conditions.", codex:"font-licenses-ofl"},
    {id:"sil-ofl", term:"SIL Open Font License (OFL)", def:"The most common open font license (version 1.1, 2007). It allows any use, changes and sharing, but not selling the font files on their own.", codex:"font-licenses-ofl"},
    {id:"reserved-font-name", term:"Reserved Font Name", def:"In the OFL, a font name that changed versions may not use, so they can’t be confused with the original.", codex:"font-licenses-ofl"},
-   {id:"tabular-figures", term:"Tabular figures", def:"Numbers that all have the same width, so the digits line up in columns of tables, prices and timetables. Many fonts can switch between these and proportional figures, whose widths fit each digit.", codex:"choosing-typefaces"},
+   {id:"tabular-figures", term:"Tabular figures", def:"Numbers that all have the same width, so the digits line up in columns of tables, prices and schedules. Many fonts can switch between these and proportional figures, whose widths fit each digit.", codex:"choosing-typefaces"},
    {id:"system-font", term:"System font", def:"A font that is already installed on a phone or computer, so a website or app can use it without downloading anything. It loads instantly, but different devices have different system fonts.", codex:"choosing-typefaces"},
    {id:"specialized-dyslexia-font", term:"Specialized dyslexia font", def:"A typeface sold or shared as made for readers with dyslexia, such as OpenDyslexic or Dyslexie. Studies such as Wery and Diliberto (2017), and a 2026 meta-analysis of 15 studies, found no reliable reading benefit over standard typefaces such as Arial.", codex:"legibility-readability"}
   ],
@@ -2629,7 +2629,7 @@ ICA.addUnit({
    ]},
    {id:"d1u5-q31", lesson:"d1u5-l5", level:2, q:"Which job is a **display** job?", options:[
      {t:"A 20-page user manual", why:"Long reading needs a text typeface."},
-     {t:"A three-word sign above a shop", ok:true, why:"A few large words suit a display typeface."},
+     {t:"A three-word sign above a store", ok:true, why:"A few large words suit a display typeface."},
      {t:"An online news article", why:"Paragraphs need text type."},
      {t:"A list of ingredients on a package", why:"Small text needs a clear text typeface."}
    ]},
@@ -2639,11 +2639,11 @@ ICA.addUnit({
      {t:"Choose a family that has a real italic", ok:true, why:"The family must have the styles the job needs."},
      {t:"Set the titles in a script typeface so that they stand out clearly", why:"A third, clashing typeface hurts readability."}
    ]},
-   {id:"d1u5-q33", lesson:"d1u5-l5", level:2, q:"Why are tabular figures useful in a train timetable?", options:[
+   {id:"d1u5-q33", lesson:"d1u5-l5", level:2, q:"Why are tabular figures useful in a train schedule?", options:[
      {t:"They are larger than other numbers", why:"Their size is the same; their widths are equal."},
      {t:"All digits have the same width, so times line up in columns", ok:true, why:"Columns stay straight."},
      {t:"They are always bold", why:"They come in any weight."},
-     {t:"They exist only in monospace typefaces, so the whole timetable must be mono", why:"Many proportional typefaces include tabular figures."}
+     {t:"They exist only in monospace typefaces, so the whole schedule must be mono", why:"Many proportional typefaces include tabular figures."}
    ]},
    {id:"d1u5-q34", lesson:"d1u5-l5", level:2, q:"What is a fair point about system fonts on a website?", options:[
      {t:"They must be downloaded first", why:"They are already on the device."},

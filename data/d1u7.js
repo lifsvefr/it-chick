@@ -44,7 +44,7 @@ ICA.addUnit({
       "Before you learn anything new, lay out one poster. In lesson 12 you will do the same task again, and the Design Lab will show the two versions side by side. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u7-l1-s0", start:"poster-messy", textLabel:"Your brief", t:"Starting task: lay out the night market poster",
        prompt:"The lab opens a poster where every line is centered and the same size. Give it a layout: decide where each part goes, how big it is, and how much space is around it. Keep every word. Work quickly, then save.",
-       text:"**Starting task: lay out the night market poster.**\n\nThe Riverside Night Market needs an A4 poster for shop windows and notice boards. The lab opens a version where every line is the same size and centered in the middle of the page.\n\n**Words on the poster (keep them all):** Night Market by the River · Friday, August 21 · 6 p.m. to 11 p.m. · Riverside Park, East Gate · Street food from 30 stalls · Live music and a lantern walk · Free entry · Everyone welcome\n\n**Your job:** move, resize and restyle the blocks so the poster is clear from across a street and pleasant up close. You may change sizes, weights, line breaks, colors and positions, and you may add shapes or symbols. Make sure **Grid** is on above the page.\n\nWork quickly and don’t polish. Then save a version.",
+       text:"**Starting task: lay out the night market poster.**\n\nThe Riverside Night Market needs an A4 poster for store windows and notice boards. The lab opens a version where every line is the same size and centered in the middle of the page.\n\n**Words on the poster (keep them all):** Night Market by the River · Friday, August 21 · 6 p.m. to 11 p.m. · Riverside Park, East Gate · Street food from 30 stalls · Live music and a lantern walk · Free entry · Everyone welcome\n\n**Your job:** move, resize and restyle the blocks so the poster is clear from across a street and pleasant up close. You may change sizes, weights, line breaks, colors and positions, and you may add shapes or symbols. Make sure **Grid** is on above the page.\n\nWork quickly and don’t polish. Then save a version.",
        rubric:["Every word from the brief is on my poster","Nothing touches the edges of the page","The first thing I notice is the name of the market","The date, time and place are easy to find","I saved a version"]},
       "Save even if you are not happy with it. You will compare it with your final version at the end of the unit."
     ]},
@@ -99,7 +99,7 @@ ICA.addUnit({
     ]},
     {h:"Measure real margins", body:[
       {h:"Your turn 2"},
-      "Find three things: a printed book, a printed flyer or leaflet, and a screenshot of an app on your phone.",
+      "Find three things: a printed book, a printed flyer, and a screenshot of an app on your phone.",
       {ol:[
         "On the book page, measure the four margins in millimeters: top, bottom, inside (near the spine) and outside.",
         "On the flyer, measure the margins on all four sides.",
@@ -258,7 +258,7 @@ ICA.addUnit({
     {h:"How much space is enough?", body:[
       "More white space is not always better. The right amount depends on the job:",
       {list:[
-        "**Dense on purpose:** a train timetable, a newspaper front page, a market flyer packed with weekly offers. Readers expect a lot of information. These designs still need space between groups, or the reader gets lost.",
+        "**Dense on purpose:** a train schedule, a newspaper front page, a market flyer packed with weekly offers. Readers expect a lot of information. These designs still need space between groups, or the reader gets lost.",
         "**Open on purpose:** a wedding invitation, a gallery poster, a product with one message. Space makes the one message stand out and feel calm.",
         "**Too much:** when spreading things out breaks the groups, or a short text is set so loosely that its lines no longer feel connected."
       ]},
@@ -295,7 +295,7 @@ ICA.addUnit({
       "Every gap is 0, 1, 2 or 3 lines, so the card has a calm rhythm. If you used 1 line between groups instead of 2, check that the groups are still clear: one line is a small step. The exact scale matters less than using the same few steps everywhere."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["The same gap everywhere","Small gaps inside groups, bigger gaps between them"],["A heading floating halfway between two paragraphs","Put it closer to the paragraph it introduces"],["Empty pockets in the middle of a page","Move spare space to the edges or around groups"],["Gaps of many slightly different sizes","Choose four or five steps and use only those"],["Filling every gap with clip art or extra text","Let white space frame the main message"],["Making a timetable airy until the rows fall apart","Dense content still needs space between groups, not everywhere"]]}
+      {table:[["Mistake","Better"],["The same gap everywhere","Small gaps inside groups, bigger gaps between them"],["A heading floating halfway between two paragraphs","Put it closer to the paragraph it introduces"],["Empty pockets in the middle of a page","Move spare space to the edges or around groups"],["Gaps of many slightly different sizes","Choose four or five steps and use only those"],["Filling every gap with clip art or extra text","Let white space frame the main message"],["Making a schedule airy until the rows fall apart","Dense content still needs space between groups, not everywhere"]]}
     ]},
     {h:"Key words", body:[
       {terms:["white-space","macro-white-space","micro-white-space","trapped-white-space","spacing-scale","proximity-principle"]},
@@ -340,7 +340,7 @@ ICA.addUnit({
       {t:"Any gap, as long as it looks fine on the designer’s own phone", why:"A scale is a short list of fixed steps."}
     ]},
     {id:"d1u7-l2-x7", after:5, type:"number", q:"Body text has a line height of 12 pt. You use a spacing scale of half a line, one line, two lines and three lines. What is the largest step, in points?", answer:36, tol:0, unit:"pt", why:"Three lines × 12 pt = 36 pt. The full scale is 6, 12, 24 and 36 pt.", wrongs:[{v:24, tol:0, why:"24 pt is two lines. The largest step is three lines: 36 pt."},{v:6, tol:0, why:"6 pt is the smallest step, half a line."}]},
-    {id:"d1u7-l2-x8", after:6, type:"mcq", q:"A bus timetable has many rows and columns of times. Which advice fits it best?", options:[
+    {id:"d1u7-l2-x8", after:6, type:"mcq", q:"A bus schedule has many rows and columns of times. Which advice fits it best?", options:[
       {t:"Keep it dense, with clear space between groups of rows", ok:true, why:"Dense content is expected here, but groups still need separating."},
       {t:"Spread it over several pages so that every page feels open and calm", why:"Readers need to compare times at a glance."},
       {t:"Remove all gaps so that it fits on a smaller sign", why:"Without gaps, readers lose their row."},
@@ -518,7 +518,7 @@ ICA.addUnit({
       {lead:"A column grid organizes a page from left to right. Add rows, and it organizes the page from top to bottom too."},
       "When a grid has both columns and rows, the cells where they cross are called **[[grid-module|modules]]**. Josef Müller-Brockmann called them “fields” in *Grid Systems in Graphic Design* (1981). A **[[modular-grid|modular grid]]** lets you place every block on modules: a picture over 4 modules, a short text in 1, a heading across a whole row.",
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="80" y="8" width="180" height="180" stroke-width="2"/><g class="d-rose"><rect x="90" y="18" width="50" height="50" stroke-width="1"/><rect x="145" y="18" width="50" height="50" stroke-width="1"/><rect x="200" y="18" width="50" height="50" stroke-width="1"/><rect x="90" y="73" width="50" height="50" stroke-width="1"/><rect x="145" y="73" width="50" height="50" stroke-width="1"/><rect x="200" y="73" width="50" height="50" stroke-width="1"/><rect x="90" y="128" width="50" height="50" stroke-width="1"/><rect x="145" y="128" width="50" height="50" stroke-width="1"/><rect x="200" y="128" width="50" height="50" stroke-width="1"/></g><rect class="d-soft" x="90" y="18" width="105" height="105" stroke-width="2"/><text class="s" x="142" y="74" text-anchor="middle">picture</text><rect class="d-inkf" x="200" y="18" width="50" height="14"/><rect class="d-softf" x="200" y="73" width="50" height="4"/><rect class="d-softf" x="200" y="81" width="50" height="4"/><rect class="d-softf" x="200" y="89" width="40" height="4"/><rect class="d-gold" x="90" y="128" width="50" height="50" stroke-width="1.5"/><rect class="d-gold" x="145" y="128" width="50" height="50" stroke-width="1.5"/><rect class="d-gold" x="200" y="128" width="50" height="50" stroke-width="1.5"/><text class="s" x="170" y="206" text-anchor="middle">3 columns × 3 rows = 9 modules</text></svg>', alt:"A square page with a grid of 3 columns and 3 rows, making 9 modules. A picture covers 4 modules at the top left. A heading and text fill the module at the top right and the one below it. Three gold boxes fill the three modules of the bottom row.", cap:"A modular grid: every block covers whole modules."},
-      "Modular grids suit pages made of many similar pieces. Examples are a catalog, an events program, a set of social posts, a timetable and a poster with several short facts. They also make it easy to keep pictures the same shape across many pages."
+      "Modular grids suit pages made of many similar pieces. Examples are a catalog, an events program, a set of social posts, a schedule and a poster with several short facts. They also make it easy to keep pictures the same shape across many pages."
     ]},
     {h:"Calculate a module", body:[
       "A module is one column wide and one row tall. Rows are calculated like columns, from the height of the page. In the Design Lab, the gap between rows is the same as the gutter.",
@@ -646,7 +646,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"A modular page of your own", how:["Choose something made of many similar pieces: a list of classes, a weekly menu, a set of photos.","Sketch it on a modular grid of 2 × 3 or 3 × 3 modules, one piece per module."]},
      {t:"Check the lines", how:["Look at a magazine or a newspaper with two or more columns.","Lay a ruler across the page. Are the lines of neighboring columns at the same height?"]},
-     {t:"Reflect", how:["Did you notice the difference when the two columns lined up?","Where would a modular grid help you most: posts, menus, timetables, photo pages?"]}
+     {t:"Reflect", how:["Did you notice the difference when the two columns lined up?","Where would a modular grid help you most: posts, menus, schedules, photo pages?"]}
    ], proof:"Your module calculations, a saved post on modules and a saved article page with matched baselines."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.4 “Organizational Principles”", note:"Optional. Read the parts on the modular grid and the baseline grid."}],
    sources:[
@@ -797,7 +797,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Add one break to something real", how:["Take a flyer, slide or post you made that feels too stiff.","Line everything up first. Then break the grid once, for the most important message."]},
-     {t:"Collect breaks", how:["Photograph three grid breaks you see this week: posters, magazine covers, shop windows, apps.","Sort them: clear decision or near miss?"]},
+     {t:"Collect breaks", how:["Photograph three grid breaks you see this week: posters, magazine covers, store windows, apps.","Sort them: clear decision or near miss?"]},
      {t:"Reflect", how:["Do you tend to break rules too much or too little?","Which kind of break do you like best, and for what kind of message?"]}
    ], proof:"A photo or sketch of a real grid break with notes, a saved post with one turned badge and two thumbnail versions with different breaks."},
    read:[{book:"gdppf", where:"Chapter 1 “Design History”, Section 1.8 “Post Modern”", note:"Optional. Weingart, Greiman and Carson broke Swiss grids on purpose."}],
@@ -1409,7 +1409,7 @@ ICA.addUnit({
     ]},
     {h:"Watch a site respond", body:[
       {h:"Your turn 1"},
-      "Watch a real website change its layout. Choose a news site, a shop or a public service website.",
+      "Watch a real website change its layout. Choose a news site, a store or a public service website.",
       {ol:[
         "**On a computer:** open the site in a wide browser window. Slowly drag the window’s edge to make it narrow. Watch for the moments when the layout jumps: those are breakpoints.",
         "**On a phone:** open the same site, held upright, then turned sideways. If you have no computer, compare your phone with a tablet or a friend’s larger phone.",
@@ -1450,7 +1450,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "A community sports club’s home page looks like this on a computer:",
       {list:[
-        "**Top:** the club logo at the left, and six menu links across the top: Home, Teams, Timetable, Join, News, Contact.",
+        "**Top:** the club logo at the left, and six menu links across the top: Home, Teams, Schedule, Join, News, Contact.",
         "**Left column (3 of 12):** “This week”: three training times.",
         "**Center (6 of 12):** a big photo of a junior team, the headline “Free taster sessions in March”, two paragraphs, and a “Book a taster” button.",
         "**Right column (3 of 12):** the latest news (three short items) and the club’s address with a small map."
@@ -1517,7 +1517,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Test a site at 400%", how:["On a computer, open a website you use and zoom to 400% (or make the window very narrow).","Can you read it without scrolling sideways? Note one thing that breaks."]},
-     {t:"Rank your own content", how:["Choose a page you manage or might make: a club page, a shop profile, an event page.","List its content and rank it for a phone user. What comes first?"]},
+     {t:"Rank your own content", how:["Choose a page you manage or might make: a club page, a store profile, an event page.","List its content and rank it for a phone user. What comes first?"]},
      {t:"Reflect", how:["Which sites work best for you on a phone? What do they do?","Did anything ever go missing for you on a phone version of a site?"]}
    ], proof:"Two sketches of a site at different widths, a saved desktop booking page and a phone order for the sports club page."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.4 “Organizational Principles”", note:"Optional. Its part on multi-column grids shows how columns combine, which is what responsive layouts do at each breakpoint."}],
@@ -1583,7 +1583,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"layout", task:"d1u7-l10-s1", start:"spread-blank", textLabel:"Your brief", t:"Your turn 2: build the main parts",
        prompt:"The lab opens a blank two-page spread. Build the main parts of the street trees feature from your plan: the picture on page 14, and the kicker, headline, standfirst, body, caption and running parts on page 15, on a 6-column, 14-point grid. Keep words away from the fold. Save a version named Spread.",
-       text:"**Build the main parts of the spread (pages 14 and 15).**\n\nThe lab opens two blank A4 pages side by side. The dashed line in the middle is the fold: page 14 is on the left (X 0 to 595), and page 15 is on the right (X 595 to 1190).\n\n**On a phone:** turn it sideways, and use **＋** in the zoom control to zoom in on one page at a time. Type the numbers into the boxes instead of dragging.\n\n**Content for this lesson** (copy and paste):\nKicker: City life\nHeadline: Why our street trees matter more than we think\nStandfirst: Shade, cleaner air and calmer streets: a short guide to the trees we walk past every day.\nBody, paragraph 1: On a hot afternoon, the pavement under a large tree can feel several degrees cooler than the open road a few steps away. Leaves shade the ground, and water evaporating from them cools the air around them.\nParagraph 2: Trees also catch dust on their leaves, slow down rainwater so drains overflow less often, and give birds and insects somewhere to live.\nParagraph 3: Street trees need care to do all this. Young trees need water in their first summers, and roots need space under the pavement.\nParagraph 4: Many cities now ask residents to help: adopting a tree, watering it in dry weeks and reporting damage. A few minutes a week can keep a tree healthy for decades.\nCaption: Left: a row of plane trees on Station Road, planted in the 1950s.\nRunning head: Common Ground · Autumn issue\nFolios: 14 and 15\nThe pull quote and the fact box come in lesson 11.\n\n**Do this:**\n1. Under **Page and grid**, set **Margin** 48, **Gutter** 14 and **Baseline** 14. Keep **Columns** at 6: on a spread, it counts the columns on each page. Make sure **Grid** is on.\n2. **Page 14:** add a **＋ Image** for the picture as your plan says, for example the whole page: X 0, Y 0, Width 595, Height 842. The lab fills it with a pattern, not with trees. It is a placeholder, so any pattern is fine. To use your own photo, tap **📷 Your photo**.\n3. **Page 15:** add the kicker, the headline (at least 4 columns wide) and the standfirst at the top. The columns of page 15 start at X 643, 728.5, 814, 899.5, 985 and 1070.5, each 71.5 wide.\n4. **Body:** two columns of 3 (Width 242.5, at X 643 and X 899.5), **Size 10, Line height 1.4**, both starting on the same blue line (turn on **Baseline**). Put paragraphs 1 and 2 in the left column and paragraphs 3 and 4 in the right one, with an empty line between paragraphs.\n5. **Caption** for page 14’s picture: under the left column of page 15, near the fold.\n6. **Running head** at the top margin of page 15. **Folios** at the outside corners: “14” at the bottom left of page 14, “15” at the bottom right of page 15. Give “14” a color that stands out from that corner of your picture: light on a dark corner, dark on a pale one. The contrast line can’t check this, because it ignores pictures.\n7. Check that no words are near the fold. Save a version named **Spread**.",
+       text:"**Build the main parts of the spread (pages 14 and 15).**\n\nThe lab opens two blank A4 pages side by side. The dashed line in the middle is the fold: page 14 is on the left (X 0 to 595), and page 15 is on the right (X 595 to 1190).\n\n**On a phone:** turn it sideways, and use **＋** in the zoom control to zoom in on one page at a time. Type the numbers into the boxes instead of dragging.\n\n**Content for this lesson** (copy and paste):\nKicker: City life\nHeadline: Why our street trees matter more than we think\nStandfirst: Shade, cleaner air and calmer streets: a short guide to the trees we walk past every day.\nBody, paragraph 1: On a hot afternoon, the sidewalk under a large tree can feel several degrees cooler than the open road a few steps away. Leaves shade the ground, and water evaporating from them cools the air around them.\nParagraph 2: Trees also catch dust on their leaves, slow down rainwater so drains overflow less often, and give birds and insects somewhere to live.\nParagraph 3: Street trees need care to do all this. Young trees need water in their first summers, and roots need space under the sidewalk.\nParagraph 4: Many cities now ask residents to help: adopting a tree, watering it in dry weeks and reporting damage. A few minutes a week can keep a tree healthy for decades.\nCaption: Left: a row of plane trees on Station Road, planted in the 1950s.\nRunning head: Common Ground · Autumn issue\nFolios: 14 and 15\nThe pull quote and the fact box come in lesson 11.\n\n**Do this:**\n1. Under **Page and grid**, set **Margin** 48, **Gutter** 14 and **Baseline** 14. Keep **Columns** at 6: on a spread, it counts the columns on each page. Make sure **Grid** is on.\n2. **Page 14:** add a **＋ Image** for the picture as your plan says, for example the whole page: X 0, Y 0, Width 595, Height 842. The lab fills it with a pattern, not with trees. It is a placeholder, so any pattern is fine. To use your own photo, tap **📷 Your photo**.\n3. **Page 15:** add the kicker, the headline (at least 4 columns wide) and the standfirst at the top. The columns of page 15 start at X 643, 728.5, 814, 899.5, 985 and 1070.5, each 71.5 wide.\n4. **Body:** two columns of 3 (Width 242.5, at X 643 and X 899.5), **Size 10, Line height 1.4**, both starting on the same blue line (turn on **Baseline**). Put paragraphs 1 and 2 in the left column and paragraphs 3 and 4 in the right one, with an empty line between paragraphs.\n5. **Caption** for page 14’s picture: under the left column of page 15, near the fold.\n6. **Running head** at the top margin of page 15. **Folios** at the outside corners: “14” at the bottom left of page 14, “15” at the bottom right of page 15. Give “14” a color that stands out from that corner of your picture: light on a dark corner, dark on a pale one. The contrast line can’t check this, because it ignores pictures.\n7. Check that no words are near the fold. Save a version named **Spread**.",
        rubric:["The picture is on page 14, and no words are near the fold","The kicker, headline and standfirst are at the top of page 15, and the headline is the first thing I see there","The body is two columns of 3, Size 10 and Line height 1.4, starting on the same baseline","The caption starts with “Left:” and is under the left column, near the fold","Both folios are at the outside corners and easy to see, and the running head is small and inside the margins","I saved a version named Spread"]},
       "A model is at the start of the next part."
     ]},
@@ -2031,7 +2031,7 @@ ICA.addUnit({
      builder:[
       "**Trapped white space** is an empty pocket closed in by content, such as a hole in the middle of a page. It looks accidental. Move the spare space to the edges or around a group instead.",
       "A **spacing scale** is a short list of gap sizes used everywhere. Screen designers often use steps of 4 or 8 px (8, 16, 24, 32, 48); print designers often use fractions and multiples of the body line height (6, 12, 24, 36 pt with 12-pt lines). With four or five steps, spacing stays consistent.",
-      "How much space depends on the job: a timetable is dense on purpose but still needs space between groups; an invitation can be open and calm."
+      "How much space depends on the job: a schedule is dense on purpose but still needs space between groups; an invitation can be open and calm."
      ],
      pro:[
       "Spacing decisions are easiest when they follow the type: a spacing scale based on the leading lines up with a baseline grid. Large type may need extra space around it optically.",
@@ -2069,7 +2069,7 @@ ICA.addUnit({
     summary:"Adding rows to make modules, lining up text lines with a baseline grid, and other kinds of grid.",
     levels:{
      starter:[
-      "Add rows to a column grid and the cells where columns and rows cross are **modules**. A **modular grid** lets you place pictures and text on whole modules. It suits catalogs, programs, social posts and timetables.",
+      "Add rows to a column grid and the cells where columns and rows cross are **modules**. A **modular grid** lets you place pictures and text on whole modules. It suits catalogs, programs, social posts and schedules.",
       "A **baseline grid** is a set of evenly spaced horizontal lines, usually at the body text’s leading. Every line of body text is on one, so lines in neighboring columns line up.",
       {key:"Columns and rows line up the blocks; the baseline grid lines up the lines of text."}
      ],

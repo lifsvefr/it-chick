@@ -678,7 +678,7 @@ ICA.addUnit({
         ["Research","Preparing for a research career; mostly an individual research project","MRes, MPhil, MLitt"],
         ["Professional or practice","Entry to, or advancement in, a profession; may include placements","e.g. MBA, LLM, MSW"]
       ]},
-      "In a [[taught-masters|taught master’s]], at least a third of the course is often a research project, leading to a dissertation or similar output. A [[research-masters|research master’s]] is assessed mainly on a thesis, which is commonly defended in an oral examination. An MPhil may also be linked to a doctorate, as a first stage or as an exit award.",
+      "In a [[taught-masters|taught master’s]], at least a third of the course is often a research project, leading to a master’s research paper (in the UK, often called a dissertation) or similar output. A [[research-masters|research master’s]] is assessed mainly on a thesis, which is commonly defended in an oral examination. An MPhil may also be linked to a doctorate, as a first stage or as an exit award.",
       "Length varies. In the UK a full-time taught master’s usually takes one year (QAA gives a typical minimum of 180 UK credits). In the European Higher Education Area, the Bologna Process organizes degrees into three cycles: bachelor’s, master’s and doctorate. They are measured in ECTS credits, and 60 credits is about one year of full-time study. A first-cycle degree usually carries 180–240 credits. A master’s usually carries 90–120 (at least 60). So many European master’s take one and a half to two years. Many North American master’s take two years. Part-time and online options are common in many countries."
     ]},
     {h:"Doctoral models: research first or coursework first", body:[
@@ -777,7 +777,7 @@ ICA.addUnit({
       {t:"A closed viva with an internal and an external examiner", b:0, why:"QAA describes a closed oral examination with internal and external examiners as the usual UK format."}
     ]},
     {id:"t4u10-l5-x3", type:"match", q:"Match each degree or term to what it usually means.", pairs:[
-      ["Taught master’s","Modules plus, often, a research project and dissertation","Taught master’s degrees are mostly coursework, often with a substantial project."],
+      ["Taught master’s","Modules plus, often, a research project and a research paper","Taught master’s degrees are mostly coursework, often with a substantial project."],
       ["Research master’s (e.g. MRes, MPhil)","Mostly an individual research project assessed by a thesis","QAA lists MPhil, MLitt and MRes as research master’s."],
       ["Professional doctorate","Taught elements plus a research project, often for mid-career professionals","QAA describes professional doctorates this way."],
       ["PhD by publication","Published peer-reviewed papers plus a linking commentary","QAA describes this route, usually followed by an oral exam."]
@@ -1352,7 +1352,7 @@ ICA.addUnit({
    {id:"dissertation", term:"Dissertation", def:"A long piece of research writing submitted for a degree. In the US usually the doctoral work; in the UK often a master’s project. Usage varies by university.", codex:"thesis-defence"},
    {id:"viva", term:"Viva (viva voce)", def:"An oral examination of a thesis, in which examiners who have read it question the candidate. In the UK it is usually held in private.", codex:"thesis-defence"},
    {id:"research-milestones", term:"Research milestones", def:"Formal checkpoints in a research degree, such as the proposal, an early review or qualifying exam, annual reviews, submission and examination.", codex:"supervision"},
-   {id:"taught-masters", term:"Taught master’s", def:"A master’s degree made up mainly of modules or courses, often with a research project or dissertation.", codex:"graduate-degrees"},
+   {id:"taught-masters", term:"Taught master’s", def:"A master’s degree made up mainly of modules or courses, often with a research project and a master’s research paper.", codex:"graduate-degrees"},
    {id:"research-masters", term:"Research master’s", def:"A master’s degree (for example an MRes or MPhil) based mainly on an individual research project and a thesis.", codex:"graduate-degrees"},
    {id:"qualifying-exam", term:"Qualifying exam", def:"An exam, common in North American doctoral programs, that tests a student’s grasp of their field before admission to candidacy. Also called a comprehensive or general exam.", codex:"supervision"},
    {id:"thesis-committee", term:"Dissertation committee", def:"A group of faculty, usually three to five in the US model, chaired by the main advisor, that guides and examines a doctoral dissertation.", codex:"supervision"}

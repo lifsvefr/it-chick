@@ -360,8 +360,8 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Transitions that tell the truth ===================== */
   {id:"w1u4-l3", title:"Transitions that tell the truth", minutes:60,
-   hook:{q:"Fill the gap: “The shop is small. ____, it has the best bread in town.”", options:["Therefore","However","For example"], answer:1,
-     reveal:"**However.** The second sentence goes against what you might expect from the first: small shop, but great bread. That is a contrast. “Therefore” would claim that the bread is good *because* the shop is small, and “For example” would make the bread an example of smallness. A transition is a small word with a big job: it tells the reader how two ideas relate. Choose the wrong one and you tell them something false."},
+   hook:{q:"Fill the gap: “The store is small. ____, it has the best bread in town.”", options:["Therefore","However","For example"], answer:1,
+     reveal:"**However.** The second sentence goes against what you might expect from the first: small store, but great bread. That is a contrast. “Therefore” would claim that the bread is good *because* the store is small, and “For example” would make the bread an example of smallness. A transition is a small word with a big job: it tells the reader how two ideas relate. Choose the wrong one and you tell them something false."},
    goals:[
      "Choose a transition by first naming the relationship between two ideas",
      "Prefer short, everyday transitions in everyday writing",

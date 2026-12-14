@@ -55,7 +55,7 @@ ICA.addUnit({
           body:[
             "“Can” covers two ideas, in Japanese as in English. One is **ability**: what a person is able to do. The other is **possibility**: what the situation allows.",
             {
-              ex:"イエンさんは[漢字]{かんじ}が[読]{よ}めます。\nYến can read kanji. (ability)\n\n[私]{わたし}は[泳]{およ}げません。\nI can’t swim. (ability)\n\nこの[店]{みせ}ではカードが[使]{つか}えます。\nYou can use a card in this shop. (possibility)\n\n[駅]{えき}まで[歩]{ある}いて[行]{い}けます。\nYou can walk to the station. (possibility)",
+              ex:"イエンさんは[漢字]{かんじ}が[読]{よ}めます。\nYến can read kanji. (ability)\n\n[私]{わたし}は[泳]{およ}げません。\nI can’t swim. (ability)\n\nこの[店]{みせ}ではカードが[使]{つか}えます。\nYou can use a card in this store. (possibility)\n\n[駅]{えき}まで[歩]{ある}いて[行]{い}けます。\nYou can walk to the station. (possibility)",
               label:"Ability and possibility"
             }
           ]
@@ -1022,7 +1022,7 @@ ICA.addUnit({
           id:"e3u6-l2-x4",
           after:8,
           type:"mcq",
-          q:"Your housemate Kaito is struggling with three heavy shopping bags. You want to offer, casually, to carry one. What do you say?",
+          q:"Your roommate Kaito is struggling with three heavy shopping bags. You want to offer, casually, to carry one. What do you say?",
           options:[
             {t:"[一]{ひと}つ[持]{も}とうか。", ok:true, why:"Volitional + か is a casual offer: “Shall I carry one?”"},
             {t:"[一]{ひと}つ[持]{も}てる？", why:"[持]{も}てる is the potential: “Can you carry one?” That asks about Kaito’s ability rather than offering help."},
@@ -1214,7 +1214,7 @@ ICA.addUnit({
           h:"Putting it together: talking about plans",
           body:[
             "**Answers to Your turn 2.** 1 [予定]{よてい}: a plane has a schedule, not an intention. 2 つもり: your own firm plan. 3 [予定]{よてい}: a class is scheduled. 4 つもり: ～つもりはありません firmly rules something out.",
-            "Here is how these patterns sound together in a polite conversation between two housemates.",
+            "Here is how these patterns sound together in a polite conversation between two roommates.",
             {
               ex:"イエン：[夏休]{なつやす}みは何をしますか。\nまりや：[北]{きた}の[方]{ほう}へ[旅行]{りょこう}に[行]{い}こうと[思]{おも}っています。イエンさんは？\nイエン：[国]{くに}へ[帰]{かえ}るつもりです。もう[飛行機]{ひこうき}を[予約]{よやく}しました。[八月]{はちがつ}[三日]{みっか}に[出発]{しゅっぱつ}する[予定]{よてい}です。\nまりや：いいですね。じゃあ、その[前]{まえ}に[一度]{いちど}、[一緒]{いっしょ}に[食事]{しょくじ}しませんか。\nイエン：ええ、そうしましょう。\n\nYến: What are you doing over summer vacation?\nMariya: I’m thinking of traveling up north. And you, Yến?\nYến: I intend to go back to my country. I’ve already booked the flight; I’m due to leave on August 3.\nMariya: Sounds good. Then shall we have a meal together once before that?\nYến: Yes, let’s do that.",
               label:"Worked example: summer plans"
@@ -2034,7 +2034,7 @@ ICA.addUnit({
           id:"e3u6-l3-x11",
           after:6,
           type:"type",
-          q:"Rodrigo wants to send his mother some Japanese tea and asks you where to buy it. Type the missing word in hiragana: 「お[茶]{ちゃ}___、つばめ[通]{どお}りのお[店]{みせ}がいいですよ。」 (“If it’s tea you’re after, the shop on Tsubame Street is good.”)",
+          q:"Rodrigo wants to send his mother some Japanese tea and asks you where to buy it. Type the missing word in hiragana: 「お[茶]{ちゃ}___、つばめ[通]{どお}りのお[店]{みせ}がいいですよ。」 (“If it’s tea you’re after, the store on Tsubame Street is good.”)",
           answer:["なら", "だったら"],
           wrongs:[
             {v:"と", why:"お[茶]{ちゃ}と would mean “tea and…” or “with tea”. To take up the topic Rodrigo raised, use なら."},
@@ -2046,7 +2046,7 @@ ICA.addUnit({
           ],
           why:"Noun + なら takes up what the other person mentioned (“if it’s tea you’re after”) and gives a recommendation, like ラーメンなら in the lesson. お[茶]{ちゃ}だったら also works.",
           accept:["なら", "だったら"],
-          book:"Write the missing word in hiragana: 「お茶___、つばめ通りのお店がいいですよ。」 (If it’s tea you’re after, the shop on Tsubame Street is good.)"
+          book:"Write the missing word in hiragana: 「お茶___、つばめ通りのお店がいいですよ。」 (If it’s tea you’re after, the store on Tsubame Street is good.)"
         },
         {
           id:"e3u6-l3-x8",
@@ -3798,7 +3798,7 @@ ICA.addUnit({
                 "**でしょう** is common in weather forecasts, the news and careful explanations. For their own guesses in everyday conversation, people often prefer ～と[思]{おも}います: [晴]{は}れると[思]{おも}います.",
                 "**だろう** is neutral in writing such as essays and articles. In speech, a bare だろう said to someone sounds rather blunt, and men use it more often. ～だろうと[思]{おも}う is neutral for everyone. So is だろう when you wonder aloud: どうしたんだろう (I wonder what happened).",
                 "**でしょう？** with a rising voice checks something you expect the listener to agree with, like “…, right?”: これ、おいしいでしょう？ In casual speech it shortens to でしょ？ This is not a guess. It is a check, and you will hear it all the time.",
-                "**でしょうか** is a softer, more polite ですか: すみません、[駅]{えき}はどこでしょうか (Excuse me, could you tell me where the station is?). It is common with strangers and in shops."
+                "**でしょうか** is a softer, more polite ですか: すみません、[駅]{えき}はどこでしょうか (Excuse me, could you tell me where the station is?). It is common with strangers and in stores."
               ]
             },
             {
@@ -4034,7 +4034,7 @@ ICA.addUnit({
             {lead:"～てみる means “do something to see what it’s like or what happens”: try it out."},
             "Take the て-form and add [[te-miru|みる]], which conjugates as an ichidan verb: ～てみます, ～てみた, ～てみたい, ～てみてください. It comes from [見]{み}る (see), but as a helper verb it is usually written in hiragana. That is a spelling convention (official and newspaper style write helper verbs in kana), not a grammar rule.",
             {
-              ex:"[納豆]{なっとう}を[初]{はじ}めて[食]{た}べてみました。おいしかったです。\nI tried nattō for the first time. It was good.\n\nこの[服]{ふく}、[着]{き}てみてもいいですか。\nMay I try this on? (in a shop)\n\nいつか、[富士山]{ふじさん}に[登]{のぼ}ってみたいです。\nI’d like to try climbing Mount Fuji someday.\n\nかいと：[新]{あたら}しいアプリ、ちょっと[使]{つか}ってみてくれない？\nKaito: Could you try out my new app?",
+              ex:"[納豆]{なっとう}を[初]{はじ}めて[食]{た}べてみました。おいしかったです。\nI tried nattō for the first time. It was good.\n\nこの[服]{ふく}、[着]{き}てみてもいいですか。\nMay I try this on? (in a store)\n\nいつか、[富士山]{ふじさん}に[登]{のぼ}ってみたいです。\nI’d like to try climbing Mount Fuji someday.\n\nかいと：[新]{あたら}しいアプリ、ちょっと[使]{つか}ってみてくれない？\nKaito: Could you try out my new app?",
               label:"～てみる"
             }
           ]
@@ -4208,7 +4208,7 @@ ICA.addUnit({
           q:"Listen. Where is the speaker most likely to be?",
           options:[
             {
-              t:"In a clothes store",
+              t:"In a clothing store",
               ok:true,
               why:"You heard: この[服]{ふく}、[着]{き}てみてもいいですか。 “May I try this on?” ～てみる + ～てもいいですか asks to try something."
             },
@@ -4495,7 +4495,7 @@ ICA.addUnit({
       id:"e3u6-cp11",
       lesson:"e3u6-l5",
       level:3,
-      q:"A city leaflet for foreign residents says 「[在留]{ざいりゅう}カードは、いつも[持]{も}っていなければなりません。」 What does it tell Rodrigo?",
+      q:"A city flyer for foreign residents says 「[在留]{ざいりゅう}カードは、いつも[持]{も}っていなければなりません。」 What does it tell Rodrigo?",
       options:[
         {t:"He doesn’t always have to carry the card", why:"“Don’t have to” is ～なくてもいい: [持]{も}っていなくてもいい. ～なければなりません is an obligation."},
         {t:"He must not carry the card with him", why:"“Must not” is ～てはいけない: [持]{も}っていてはいけない. Here the card has to be with him."},
@@ -4530,7 +4530,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "The **potential form** turns a verb into “can do it”. [話]{はな}す (speak) becomes 話せる (can speak); [食]{た}べる (eat) becomes 食べられる (can eat).",
-          "It covers ability (イエンさんは[漢字]{かんじ}が[読]{よ}めます, Yến can read kanji) and possibility (この[店]{みせ}ではカードが[使]{つか}えます, you can use a card in this shop).",
+          "It covers ability (イエンさんは[漢字]{かんじ}が[読]{よ}めます, Yến can read kanji) and possibility (この[店]{みせ}ではカードが[使]{つか}えます, you can use a card in this store).",
           "How you build it depends on the verb group. Godan verbs move their last kana to the え row and add る: [書]{か}く → 書ける, [行]{い}く → 行ける. Ichidan verbs swap る for られる: [見]{み}る → 見られる. する becomes できる, and [来]{く}る becomes [来]{こ}られる.",
           "Every potential verb then behaves like an ichidan verb: 書けます, 書けません, 書けない, 書けた.",
           "There is a second way to say “can”: dictionary form + ことができる, as in [漢字]{かんじ}を書くことができます. It means the same and sounds a little more formal."
@@ -5335,7 +5335,7 @@ ICA.addUnit({
       id:"e3u6-q24",
       lesson:"e3u6-l9",
       level:1,
-      q:"A friend says 「パソコンを[買]{か}いたいんです。」 You answer: “If it’s a computer you want, the shop in front of the station is cheap.” Which form starts your answer?",
+      q:"A friend says 「パソコンを[買]{か}いたいんです。」 You answer: “If it’s a computer you want, the store in front of the station is cheap.” Which form starts your answer?",
       options:[
         {t:"パソコンなら、", ok:true, why:"Noun + なら takes up the topic your friend raised."},
         {t:"パソコンだなら、", why:"なら follows a noun directly, without だ."},
@@ -5593,7 +5593,7 @@ ICA.addUnit({
       id:"e3u6-q43",
       lesson:"e3u6-l12",
       level:2,
-      q:"Before a party, you ask a housemate to put the drinks in the fridge so they are cold in time. Which do you say?",
+      q:"Before a party, you ask a roommate to put the drinks in the fridge so they are cold in time. Which do you say?",
       options:[
         {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れておいてください。", ok:true, why:"～ておく: do it now so it’s ready for later."},
         {t:"[飲]{の}み[物]{もの}を[冷蔵庫]{れいぞうこ}に[入]{い}れなくてもいいです。", why:"This says it isn’t necessary, the opposite of your request."},
@@ -5665,7 +5665,7 @@ ICA.addUnit({
       id:"e3u6-q49",
       lesson:"e3u6-l13",
       level:2,
-      q:"In a clothes shop, you want to try on a jacket. What do you ask?",
+      q:"In a clothing store, you want to try on a jacket. What do you ask?",
       options:[
         {t:"この[上着]{うわぎ}、[着]{き}てみてもいいですか。", ok:true, why:"～てみる (try and see) + てもいいですか (may I): May I try this on?"},
         {t:"この[上着]{うわぎ}、[着]{き}ようとしてもいいですか。", why:"～ようとする means “attempt, struggle to”, which sounds as if putting it on is a battle."},
@@ -5694,7 +5694,7 @@ ICA.addUnit({
       level:3,
       q:"Aoi has a presentation tomorrow and has hardly slept for two nights. Mariya wants to give her friendly advice. Which is best?",
       options:[
-        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"た-form + ほうがいい: friendly advice, in casual speech that suits two housemates."},
+        {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。", ok:true, why:"た-form + ほうがいい: friendly advice, in casual speech that suits two roommates."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}ないほうがいいよ。", why:"This advises the opposite: “you’d better not go to bed early”."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}てみたほうがいいよ。", why:"～てみる (try and see) adds an odd “experiment” feeling. Plain advice is [寝]{ね}たほうがいい."},
         {t:"[今日]{きょう}は[早]{はや}く[寝]{ね}なければなりません。", why:"This states an obligation in a formal style, which sounds stiff and bossy between friends."}

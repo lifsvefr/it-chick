@@ -355,7 +355,7 @@ ICA.addUnit({
     tasks:[
      {t:"Describe your own repertoire", how:[
        "Make a table with three columns: setting, language or variety, and reason.",
-       "Fill in at least five settings from your own week, such as home, work or study, friends, a shop and a message to a teacher.",
+       "Fill in at least five settings from your own week, such as home, work or study, friends, a store and a message to a teacher.",
        "Write two sentences about how you choose. Use the word *repertoire*."
      ], write:"Setting… language or variety… reason… two sentences with repertoire…"},
      {t:"Check claims about Singlish", how:[

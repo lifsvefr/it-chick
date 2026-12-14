@@ -492,7 +492,7 @@ ICA.addUnit({
        "Log `myTown`, `typeof myTown` and `typeof visits`.",
        "Look at the Console. Expected: `2`, your town’s name, `string` and `number`."
      ], write:"Paste your code and its Console output."},
-     {t:"Stock in a shop", how:[
+     {t:"Stock in a store", how:[
        "Declare `const item = \"notebooks\";` and `let stock = 12;`.",
        "Three customers buy 3, 2 and 4 notebooks. After each sale, write a line that takes the number away from `stock`, then log `stock`.",
        "Then a delivery brings 10 more. Add them, and log `stock` again.",
@@ -1803,7 +1803,7 @@ ICA.addUnit({
       {table:[["Type","Looks like","For"],["String","`\"Hana\"`, `\"42\"`","Text (in quotes)"],["Number","`42`, `3.5`","Amounts"],["Boolean","`true`, `false`","Yes or no"],["undefined","`undefined`","Not set yet"],["null","`null`","Deliberately empty"]]},
       "Quotes matter: `42` is a number you can calculate with, but `\"42\"` is text that happens to contain digits. Anything typed into a box on a web page arrives as text, so it must be converted before doing sums.",
       {key:"When a result looks strange, ask what type each value is. `typeof value` tells you."},
-      "Why it matters: a shop page that adds “15” and “25” typed into two boxes shows 1525 instead of 40, because both values are text and `+` joins text. Converting them to numbers first, with `Number(…)`, fixes it."
+      "Why it matters: a store page that adds “15” and “25” typed into two boxes shows 1525 instead of 40, because both values are text and `+` joins text. Converting them to numbers first, with `Number(…)`, fixes it."
      ],
      builder:[
       "**Strings** can use `\"…\"`, `'…'` or backticks. Backticks make a **template literal**, which can drop values in with `${…}` and span several lines. Useful string tools: `length`, `trim()`, `toUpperCase()`, `includes()`.",
@@ -1863,7 +1863,7 @@ ICA.addUnit({
     summary:"An if statement runs a block only when its condition is true; else if and else handle the other cases, checked from top to bottom.",
     levels:{
      starter:[
-      "Real rules have cases: children pay less, members get in free, the shop is closed on Mondays. An `if` statement lets a program follow such rules:",
+      "Real rules have cases: children pay less, members get in free, the store is closed on Mondays. An `if` statement lets a program follow such rules:",
       {code:['if (age < 12) {','  price = 4;','} else {','  price = 10;','}'].join("\n"), lang:"js"},
       "The question (the **condition**) goes in round brackets. The code to run when it’s true goes in curly braces. `else` says what to do otherwise.",
       "Add more cases with `else if`. JavaScript asks the questions **in order** and runs only the first block whose answer is yes; the rest are skipped.",
@@ -2318,7 +2318,7 @@ ICA.addUnit({
      {t:"`\"Hi,\" + name + \"!\"`", why:"This joins the pieces with no space after the comma: `Hi,Mei!`."},
      {t:"`\"Hi, \" + \"name\" + \"!\"`", why:"`\"name\"` in quotes is the word name, not the variable: `Hi, name!`."}
    ]},
-   {id:"t2u4-q55", lesson:"t2u4-l7", level:3, q:"A shop’s search box checks `item.includes(word)`. The item is `\"Garden gloves\"` and the visitor types `garden`. The result is `false`. What is the most likely reason, and a fix?", options:[
+   {id:"t2u4-q55", lesson:"t2u4-l7", level:3, q:"A store’s search box checks `item.includes(word)`. The item is `\"Garden gloves\"` and the visitor types `garden`. The result is `false`. What is the most likely reason, and a fix?", options:[
      {t:"`includes` is case-sensitive; compare lower-case copies: `item.toLowerCase().includes(word.toLowerCase())`", ok:true, why:"\"Garden\" has a capital G, so it doesn’t contain \"garden\" exactly. Making both sides lower case first ignores capitals."},
      {t:"`includes` only finds whole sentences", why:"It finds any part of the text, such as `\"den\"` inside `\"garden\"`. The problem is the capital G."},
      {t:"The visitor’s word needs `trim()`", why:"`trim()` removes spaces at the ends. Here there are none; the capital G is the difference."},

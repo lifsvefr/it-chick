@@ -771,7 +771,7 @@ ICA.addUnit({
           h:"ください with a noun, and with a て-form",
           body:[
             "You have probably met ください with a noun already: [水]{みず}をください (Water, please). With a noun, ください means “please give me”. With a て-form, it means “please do”. Compare [本]{ほん}をください (Please give me the book) with [本]{ほん}を[読]{よ}んでください (Please read the book).",
-            "～てください is polite, but it is still a request or an instruction. Teachers use it with students, shops use it on signs, and you can use it with friends, strangers and staff. When you ask a favor of a teacher or a boss, Japanese speakers often soften it, for example to ～てくださいませんか (“would you please…?”). You will meet more of these softer forms at N4. The glossary entry [[kudasai]] sums up the pattern."
+            "～てください is polite, but it is still a request or an instruction. Teachers use it with students, stores use it on signs, and you can use it with friends, strangers and staff. When you ask a favor of a teacher or a boss, Japanese speakers often soften it, for example to ～てくださいませんか (“would you please…?”). You will meet more of these softer forms at N4. The glossary entry [[kudasai]] sums up the pattern."
           ]
         },
         {
@@ -897,7 +897,7 @@ ICA.addUnit({
           id:"e3u3-l2-x8",
           after:3,
           type:"type",
-          q:"In a shop, Rodrigo can’t follow the assistant. Type the missing form of [話]{はな}す (speak): 「すみません、ゆっくり＿＿ください。」 (“Excuse me, please speak slowly.”)",
+          q:"In a store, Rodrigo can’t follow the assistant. Type the missing form of [話]{はな}す (speak): 「すみません、ゆっくり＿＿ください。」 (“Excuse me, please speak slowly.”)",
           answer:"はなして",
           wrongs:[
             {v:"はなす", why:"ください needs the て-form before it. The dictionary form can’t join it."},
@@ -1053,7 +1053,7 @@ ICA.addUnit({
           {
             t:"Practice asking permission",
             how:[
-              "Write four ～てもいいですか questions you might really need: in a class, at a friend’s home, in a shop, at work. A model: トイレを[使]{つか}ってもいいですか。",
+              "Write four ～てもいいですか questions you might really need: in a class, at a friend’s home, in a store, at work. A model: トイレを[使]{つか}ってもいいですか。",
               "For each, write one friendly yes (はい、どうぞ。) and one polite refusal (すみません、ちょっと…。).",
               "Check: the verb is in the て-form; the question ends in ですか; the refusal is soft, not ～てはいけません."
             ],
@@ -1171,7 +1171,7 @@ ICA.addUnit({
         {
           h:"Which ～ています is it? Working it out",
           body:[
-            "**Answer to Your turn 2.** 1 state: is married. 2 in progress: is singing a song. 3 state: lives in Yokohama. 4 in progress: is swimming in the pool. 5 state: knows that shop. [結婚]{けっこん}する, [住]{す}む and [知]{し}る are changes; [歌]{うた}う and [泳]{およ}ぐ are activities that last.",
+            "**Answer to Your turn 2.** 1 state: is married. 2 in progress: is singing a song. 3 state: lives in Yokohama. 4 in progress: is swimming in the pool. 5 state: knows that store. [結婚]{けっこん}する, [住]{す}む and [知]{し}る are changes; [歌]{うた}う and [泳]{およ}ぐ are activities that last.",
             "When you meet a ～ています sentence, ask what kind of verb it is, then let the context decide. Here are four worked examples."
           ]
         },
@@ -1279,7 +1279,7 @@ ICA.addUnit({
           id:"e3u3-l2-x4",
           after:7,
           type:"mcq",
-          q:"A housemate asks: ふみこさんのメールアドレスを[知]{し}っていますか。 You don’t know it. What is the correct polite answer?",
+          q:"A roommate asks: ふみこさんのメールアドレスを[知]{し}っていますか。 You don’t know it. What is the correct polite answer?",
           options:[
             {t:"いいえ、[知]{し}りません。", ok:true, why:"The negative of [知]{し}っています is [知]{し}りません."},
             {t:"いいえ、[知]{し}っていません。", why:"A very common mistake. With other verbs ～ていません is normal, but [知]{し}る uses [知]{し}りません for “I don’t know”."},
@@ -1291,13 +1291,13 @@ ICA.addUnit({
           id:"e3u3-l2-x10",
           after:7,
           type:"type",
-          q:"A housemate asks: 「トビーさんの[電話番号]{でんわばんごう}を[知]{し}っていますか。」 You don’t know it. Type the polite negative of [知]{し}っています: 「いいえ、＿＿。」",
+          q:"A roommate asks: 「トビーさんの[電話番号]{でんわばんごう}を[知]{し}っていますか。」 You don’t know it. Type the polite negative of [知]{し}っています: 「いいえ、＿＿。」",
           answer:"しりません",
           wrongs:[{v:"しっていません", why:"[知]{し}っています is special: “I don’t know” is [知]{し}りません, not [知]{し}っていません."}],
           why:"“I know” is [知]{し}っています, but “I don’t know” is [知]{し}りません. It is the one common verb whose negative drops ～ています.",
           accept:["知りません"],
           hint2:"[知]{し}る is the one verb whose negative drops ～ています.",
-          book:"A housemate asks: トビーさんの電話番号を知っていますか。 You don’t know it. Write the polite negative: いいえ、＿＿。"
+          book:"A roommate asks: トビーさんの電話番号を知っていますか。 You don’t know it. Write the polite negative: いいえ、＿＿。"
         },
         {
           id:"e3u3-l7-x2",
@@ -1954,7 +1954,7 @@ ICA.addUnit({
           id:"e3u3-l3-x10",
           after:6,
           type:"type",
-          q:"A sign by the door of a shop. Type the missing form of [吸]{す}う (smoke): 「ここでたばこを＿＿ください。」 (“Please don’t smoke here.”)",
+          q:"A sign by the door of a store. Type the missing form of [吸]{す}う (smoke): 「ここでたばこを＿＿ください。」 (“Please don’t smoke here.”)",
           answer:"すわないで",
           wrongs:[
             {v:"すあないで", why:"Verbs ending in う change う to わ in the ない-form, not to あ: [吸]{す}わない."},
@@ -1964,7 +1964,7 @@ ICA.addUnit({
           why:"～ないでください means “please don’t”. [吸]{す}う ends in う, so its ない-form is [吸]{す}わない (う → わ): [吸]{す}わないでください.",
           accept:["吸わないで"],
           hint2:"[吸]{す}う ends in う. In the ない-form, う becomes…",
-          book:"A sign by a shop door. Fill the gap with a form of 吸う (すう, smoke): ここでたばこを＿＿ください。"
+          book:"A sign by a store door. Fill the gap with a form of 吸う (すう, smoke): ここでたばこを＿＿ください。"
         },
         {
           id:"e3u3-l8-x2",
@@ -2085,7 +2085,7 @@ ICA.addUnit({
       title:"Numbers and prices",
       minutes:40,
       hook:{
-        q:"A price tag in a shop says ¥10,000. How do you read it?",
+        q:"A price tag in a store says ¥10,000. How do you read it?",
         options:["いちまんえん", "じゅうせんえん", "いっせんえん", "せんまんえん"],
         answer:0,
         reveal:"**いちまんえん.** English counts large numbers in thousands, but Japanese counts them in ten-thousands: 10,000 is one まん. じゅうせんえん is a natural guess (ten thousands), but Japanese never says it that way. This lesson gives you the numbers, the sound changes in hundreds and thousands, and how to ask and say prices."
@@ -2276,7 +2276,7 @@ ICA.addUnit({
           after:7,
           type:"number",
           say:"八千五百円です。",
-          q:"Listen to the shop assistant. Type the price as a number of yen.",
+          q:"Listen to the salesclerk. Type the price as a number of yen.",
           answer:8500,
           tol:0,
           unit:"yen",
@@ -2292,7 +2292,7 @@ ICA.addUnit({
           id:"e3u3-l4-x16",
           after:7,
           type:"mcq",
-          q:"In a shop, you point at a bag and want to know the price. What do you say?",
+          q:"In a store, you point at a bag and want to know the price. What do you say?",
           options:[
             {t:"このかばんはいくらですか。", ok:true, why:"いくら asks about money: “How much is this bag?”"},
             {t:"このかばんはいくつですか。", why:"いくつ asks how many things there are. For a price, ask いくら."},
@@ -3859,7 +3859,7 @@ ICA.addUnit({
               ["～てはいけません", "you must not", "ここで[食]{た}べてはいけません。"]
             ]
           },
-          "The first three are polite and useful almost anywhere: in shops, classes, offices and homes. ～てはいけません is firm. It is right for rules and signs, but it sounds like a telling-off if you use it to refuse a friend. A soft すみません、ちょっと… (“sorry, that’s a bit…”) is the usual polite refusal.",
+          "The first three are polite and useful almost anywhere: in stores, classes, offices and homes. ～てはいけません is firm. It is right for rules and signs, but it sounds like a telling-off if you use it to refuse a friend. A soft すみません、ちょっと… (“sorry, that’s a bit…”) is the usual polite refusal.",
           "With a noun, ください means “please give me”: [水]{みず}をください (Water, please)."
         ],
         builder:[

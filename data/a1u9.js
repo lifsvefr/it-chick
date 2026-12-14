@@ -685,7 +685,7 @@ ICA.addUnit({
       {t:"A manager says how many people visited the website last month", why:"“About twelve thousand” is fine for a spoken update."},
       {t:"A nurse tells a parent how much medicine to give a child", ok:true, why:"A dose must be exact. Rounding could cause harm."},
       {t:"A guide tells tourists how old a building is", why:"“About three hundred years old” is enough for listeners."},
-      {t:"A teacher says how many students took part in the school’s spring sports day", why:"A rounded figure is clear and enough here."}]},
+      {t:"A teacher says how many students took part in the school’s spring field day", why:"A rounded figure is clear and enough here."}]},
     {id:"a1u9-l5-x3", after:1, type:"match", q:"Match each written number to a good spoken version for an update.", pairs:[
       ["72.6% of members voted","Almost three in four members voted","72.6 percent is close to 75 percent, so “almost three in four” is honest."],
       ["2,847 visitors","Almost three thousand visitors","2,847 rounds up to “almost three thousand”."],

@@ -312,7 +312,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three places your work is kept", body:[
-      {lead:"Making a commit is like posting a parcel: you choose what goes in the box, close it, and write a label."},
+      {lead:"Making a commit is like mailing a package: you choose what goes in the box, close it, and write a label."},
       "Three **Your turn** tasks **need a computer** with Git set up (Lesson 2). Phone-only today? Do the phone tasks, and read the computer ones with their outputs.",
       "On a computer, Git keeps your work in three places:",
       {list:[

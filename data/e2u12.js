@@ -17,7 +17,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Who adapts to whom? ===================== */
   {id:"e2u12-l1", title:"Who adapts to whom? Assimilation and two-way integration", minutes:60,
-   hook:{q:"In 2004 the European Union agreed on principles for the integration of immigrants. The first one calls integration a “two-way process”. Who does that mean must adapt?", options:["Only the newcomers","The newcomers and the society they join, including its institutions and residents","Only the government","Only employers"], answer:1, reveal:"**Both sides.** The principle speaks of “mutual accommodation by all immigrants and residents”. Newcomers adapt, and so do schools, offices, employers and neighbors. That is a big change from the older idea that only newcomers should change. This lesson compares the two ideas and gives you a tool for seeing integration in different areas of life."},
+   hook:{q:"In 2004 the European Union agreed on principles for the integration of immigrants. The first one calls integration a “two-way process”. Who does that mean must adapt?", options:["Only the newcomers","Both the newcomers and the society","Only the government","Only employers"], answer:1, reveal:"**Both sides.** The principle speaks of “mutual accommodation by all immigrants and residents”. Newcomers adapt, and so do schools, offices, employers and neighbors. That is a big change from the older idea that only newcomers should change. This lesson compares the two ideas and gives you a tool for seeing integration in different areas of life."},
    goals:[
      "Explain what integration and belonging mean, and why “who adapts to whom?” is the main question",
      "Compare classic assimilation with Alba and Nee’s newer view of it",
@@ -259,7 +259,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Measuring integration ===================== */
   {id:"e2u12-l7", title:"Measuring integration, and places that don’t expect settlement", minutes:50,
-   hook:{q:"MIPEX, the Migrant Integration Policy Index, gives countries scores for their integration laws. Which of these can it tell you?", options:["Whether the laws give newcomers access to jobs, education and citizenship","Whether migrants feel at home","Why migrants earn less than others","Whether officials apply the laws fairly"], answer:0, reveal:"**What the laws say.** A policy index scores the rules on paper. It can’t tell you how people feel, why gaps exist, or how the rules are used. Those need other kinds of evidence. This lesson shows three kinds of measures and how to read a simple gap. It also asks why the classic models fit poorly where most migrants are not expected to stay."},
+   hook:{q:"MIPEX, the Migrant Integration Policy Index, gives countries scores for their integration laws. Which of these can it tell you?", options:["What rights the laws give newcomers","Whether migrants feel at home","Why migrants earn less than others","Whether officials apply the laws fairly"], answer:0, reveal:"**What the laws say.** A policy index scores the rules on paper. It can’t tell you how people feel, why gaps exist, or how the rules are used. Those need other kinds of evidence. This lesson shows three kinds of measures and how to read a simple gap. It also asks why the classic models fit poorly where most migrants are not expected to stay."},
    goals:[
      "Tell measures of integration policies, outcomes and feelings apart, and say what each can’t show",
      "Work out employment rates and the gap between them in percentage points",
@@ -377,7 +377,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Acculturation ===================== */
   {id:"e2u12-l2", title:"Acculturation: Berry’s four strategies", minutes:60,
-   hook:{q:"The psychologist John Berry asked how migrants combine their own culture with the culture around them. In large studies of young immigrants, which mix was most often linked with doing well?", options:["Keeping their own culture and also taking part in the wider society","Dropping their own culture","Keeping only their own culture","Belonging to neither culture"], answer:0, reveal:"**Keeping both**, on average. A study of young immigrants in 13 countries found this, and so did later reviews. But people differ, and whether they *can* keep both depends on how the wider society treats them. This lesson explains Berry’s model and its limits."},
+   hook:{q:"The psychologist John Berry asked how migrants combine their own culture with the culture around them. In large studies of young immigrants, which mix was most often linked with doing well?", options:["Keeping both cultures","Dropping their own culture","Keeping only their own culture","Belonging to neither culture"], answer:0, reveal:"**Keeping both**, on average. A study of young immigrants in 13 countries found this, and so did later reviews. But people differ, and whether they *can* keep both depends on how the wider society treats them. This lesson explains Berry’s model and its limits."},
    goals:[
      "Define acculturation and explain why it can change both newcomers and the society around them",
      "Use Berry’s two questions to place a situation in one of four acculturation strategies",
@@ -390,7 +390,7 @@ ICA.addUnit({
       "In 1936 the anthropologists Robert Redfield, Ralph Linton and Melville Herskovits defined [[acculturation]]. For them, it meant the changes that happen when groups with different cultures come into continuous first-hand contact. These changes affect the original cultural patterns of “either or both groups”. So acculturation was never meant to be one-way.",
       "Acculturation happens in food and music. It also happens in values, family roles, the languages used at home and at work, and how people see themselves. It is different from [[culture-shock]], the short-term confusion of a new place. It overlaps with [[socialization]], the lifelong learning of a culture’s ways.",
       "The society that receives them changes too. New words come into the language. New dishes become everyday food. New festivals appear on the calendar.",
-      {ex:"Priya grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the shop a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Worked example: acculturation on both sides"}
+      {ex:"Priya grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the store a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Worked example: acculturation on both sides"}
     ]},
     {h:"Berry’s two questions", body:[
       "The psychologist John W. Berry published an influential article in 1997, “Immigration, Acculturation, and Adaptation”. He said that people in contact with another culture face two basic questions:",
@@ -447,7 +447,7 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3** (a model, using Priya): “At work Priya speaks English and takes a full part. She keeps little of her own culture there, so work is close to assimilation. At home she keeps Tamil, family recipes and festivals while celebrating local holidays too, which is integration. A Tamil shop nearby helps her keep her heritage, and her neighbors’ interest helps her share it. The labels describe her situations, not her.”"
+      "**Answer to Your turn 3** (a model, using Priya): “At work Priya speaks English and takes a full part. She keeps little of her own culture there, so work is close to assimilation. At home she keeps Tamil, family recipes and festivals while celebrating local holidays too, which is integration. A Tamil store nearby helps her keep her heritage, and her neighbors’ interest helps her share it. The labels describe her situations, not her.”"
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Acculturation changes only migrants.","From the 1936 definition on, acculturation can change either or both groups in contact."],["Marginalization is a choice people make.","People rarely choose it. Exclusion and discrimination by the wider society often cause it."],["Each person has one strategy.","Strategies differ by area of life and change over time."],["Berry’s integration is a government policy.","It is a psychological strategy. Government policy is a related but different thing."]]},
@@ -646,7 +646,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Transnational lives ===================== */
   {id:"e2u12-l3", title:"Transnational lives: ties that cross borders", minutes:60,
-   hook:{q:"Many Filipino families know the *balikbayan* box. What is it?", options:["A large box of gifts and everyday goods that Filipinos abroad send home to family","A Filipino passport for people living overseas","A savings account for migrant workers","A wooden fishing boat"], answer:0, reveal:"**A box of gifts and goods sent home**: clothes, food, toiletries, toys, packed carefully over weeks and shipped to relatives. *Balikbayan* comes from Filipino words for “return” and “homeland” or “town”. The box is a small, everyday sign of something large. Many migrants live their lives across two or more countries at once, sending money, goods, ideas, care and news. This lesson explains how researchers study these lives."},
+   hook:{q:"Many Filipino families know the *balikbayan* box. What is it?", options:["A box of gifts that Filipinos abroad send home","A Filipino passport for people living overseas","A savings account for migrant workers","A wooden fishing boat"], answer:0, reveal:"**A box of gifts and goods sent home**: clothes, food, toiletries, toys, packed carefully over weeks and shipped to relatives. *Balikbayan* comes from Filipino words for “return” and “homeland” or “town”. The box is a small, everyday sign of something large. Many migrants live their lives across two or more countries at once, sending money, goods, ideas, care and news. This lesson explains how researchers study these lives."},
    goals:[
      "Explain how migrants keep real ties with two places at once, with examples from many regions",
      "Sort transnational ties into economic, political and social-cultural ties",
@@ -674,7 +674,7 @@ ICA.addUnit({
       "Ties also carry care. The unit on why people move met [[global-care-chain|global care chains]]. A mother who works abroad may care for her own children by phone. At home, someone else looks after them.",
       {h:"Your turn 1"},
       "Zainab lives abroad. In your notes, write the kind of tie (economic, political or social and cultural) for each thing she does:",
-      {ol:["She pays part of her brother’s rent back home every month.","She signs a petition to her home country’s parliament about a new law.","She joins her niece’s birthday party by video.","She buys a small shop in her home town and pays a cousin to run it."]},
+      {ol:["She pays part of her brother’s rent back home every month.","She signs a petition to her home country’s parliament about a new law.","She joins her niece’s birthday party by video.","She buys a small store in her hometown and pays a cousin to run it."]},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -741,7 +741,7 @@ ICA.addUnit({
     ], hint2:"Count four equal shares: the migrants plus three governments."},
     {id:"e2u12-l3-x3", after:5, type:"mcq", q:"Which of these is a **social remittance** in Levitt’s sense? Choose all that apply.", options:[
       {t:"A woman back from abroad gets her village’s women’s group to keep written notes of each meeting and to elect someone to look after its money.", ok:true, why:"A new way of organizing is a “system of practice”, one of Levitt’s types."},
-      {t:"A migrant’s time abroad changes his family’s views on daughters going to university.", ok:true, why:"Changed ideas and values are “normative structures”."},
+      {t:"A migrant’s time abroad changes his family’s views on daughters going to college.", ok:true, why:"Changed ideas and values are “normative structures”."},
       {t:"A migrant sends money every month to pay for his mother’s medicine.", why:"That is money sent home. Social remittances are ideas, ways of doing things, and contacts."},
       {t:"A returnee uses contacts she made abroad to help her town’s cooperative find buyers.", ok:true, why:"Connections and status gained abroad are social capital, Levitt’s third type."}
     ]},
@@ -769,7 +769,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Critiques and superdiversity ===================== */
   {id:"e2u12-l9", title:"Is transnationalism new? Critiques, and superdiversity", minutes:55,
-   hook:{q:"Around 1900, before phones and the internet, did immigrants in New York keep close ties with home?", options:["Yes: many sent money home, traveled back and followed politics at home","No: almost all of them cut every tie","Only rich immigrants wrote letters home","Nobody has studied this"], answer:0, reveal:"**Yes.** The historian and anthropologist Nancy Foner compared immigrants in New York around 1900 with immigrants today. Many back then sent money, traveled back and followed homeland politics. What changed is how fast and cheap it became. This lesson looks at the main critiques of transnationalism, and at superdiversity, a newer way of describing diverse places."},
+   hook:{q:"Around 1900, before phones and the internet, did immigrants in New York keep close ties with home?", options:["Yes: many sent money home, traveled back and followed politics at home","No: almost all of them cut every tie","Only rich immigrants wrote letters home","Nobody has studied this"], answer:0, reveal:"**Yes.** The sociologist Nancy Foner compared immigrants in New York around 1900 with immigrants today. Many back then sent money, traveled back and followed homeland politics. What changed is how fast and cheap it became. This lesson looks at the main critiques of transnationalism, and at superdiversity, a newer way of describing diverse places."},
    goals:[
      "Explain why some researchers limit “transnational” to regular, lasting activities",
      "Explain what is new and what is old about transnational lives",
@@ -1191,7 +1191,7 @@ ICA.addUnit({
     {h:"Reintegration: settling back in", body:[
       "[[reintegration|Reintegration]] is the process of settling back in: finding work and housing, rebuilding social ties, and sometimes facing stigma. It can be hard:",
       {list:["savings run out","qualifications earned abroad aren’t recognized","family and friends have changed","children raised abroad may not speak the language well","people sent back by force may face debt, shame or danger"]},
-      "Gender matters too. A woman back from house work abroad may meet different hopes and judgments than a man back from building work. Some programs offer advice, training or small grants to start a business. Studies differ on how much these help.",
+      "Gender matters too. A woman back from domestic work abroad may meet different hopes and judgments than a man back from building work. Some programs offer advice, training or small grants to start a business. Studies differ on how much these help.",
       {h:"Your turn 3"},
       "An invented friend, Rosa, plans to return home after ten years abroad with her two children. Write 3–5 sentences of advice. Check that your answer:",
       {list:["names at least two reintegration challenges from this lesson","includes one about her children","suggests one source of support","notes that her return may not be final"]},
@@ -1356,7 +1356,7 @@ ICA.addUnit({
       " according to residents. ",
       {t:"Council figures show the population grew by 3% between 2020 and 2025 through migration.", flag:false, why:"A specific figure with a source and period: the kind of claim you can check."},
       " ",
-      {t:"One shopkeeper’s shop was burgled, which proves migrants are behind rising crime.", flag:true, why:"One story can’t prove a pattern, and the paragraph doesn’t show who committed the crime or that crime rose."},
+      {t:"One store owner’s store was broken into, which proves migrants are behind rising crime.", flag:true, why:"One story can’t prove a pattern, and the paragraph doesn’t show who committed the crime or that crime rose."},
       " ",
       {t:"The council said it is hiring two more interpreters for the health center.", flag:false, why:"A plain, checkable statement of what an institution is doing."},
       " ",
@@ -1529,7 +1529,7 @@ ICA.addUnit({
       "Research with migrants can do real good. It can correct myths, improve services and let people speak for themselves. It can also do harm. Think of a list of names, an address, or a note about someone’s papers. In the wrong hands, it could lead to arrest, removal, lost jobs or danger to family back home."
     ]},
     {h:"Cheska’s first plan", body:[
-      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, an invented shared house in Shioura, an invented harbor town from this academy’s Japanese course. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her housemate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Worked example: a first research plan"},
+      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, an invented shared house in Shioura, an invented harbor town from this academy’s Japanese course. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her roommate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Worked example: a first research plan"},
       "This plan comes from good intentions. It also has problems. The next parts give you the tools to find them."
     ]},
     {h:"Vulnerability and consent", body:[
@@ -1565,7 +1565,7 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**Answer to Your turn 2** (a model): “As a foreign student who is also still learning the dialect, I may be trusted by workers who share that experience. But because my housemate works at the plant, some workers may worry that what they say will reach their supervisors. I will interview away from the plant, never share who took part, and tell people they can stop at any time.”"
+      "**Answer to Your turn 2** (a model): “As a foreign student who is also still learning the dialect, I may be trusted by workers who share that experience. But because my roommate works at the plant, some workers may worry that what they say will reach their supervisors. I will interview away from the plant, never share who took part, and tell people they can stop at any time.”"
     ]},
     {h:"A short ethics plan", body:[
       {tip:"A three-question check before any migration study, even a class project: Could anything I collect harm someone if it leaked? Does each person understand and freely agree? Who benefits, and how will I share what I learn with the people who took part?"},
@@ -1628,7 +1628,7 @@ ICA.addUnit({
      {t:"Look back over the primers", how:[
        "Write down three ideas that changed how you see the world: one from Sociology, one from International Relations and one from Migration Studies.",
        "Note one question you still want to explore."
-     ], write:"From Sociology… from IR… from Migration Studies… my question…"}
+     ], write:"From Sociology… from International Relations… from Migration Studies… my question…"}
     ],
     proof:"A one-page ethics plan with a positionality note, and a short reflection on the three primers."
    },
@@ -1743,7 +1743,7 @@ ICA.addUnit({
       "The psychologist John Berry suggested that people face two questions: do I keep my heritage culture? and do I take part in the wider society? The answers give four strategies:",
       {table:[["Keep heritage culture?","Take part in wider society: yes","Take part in wider society: no"],["Yes","Integration","Separation"],["No","Assimilation","Marginalization"]]},
       "People don’t choose freely. If the wider society discriminates or demands assimilation, some options close. And people may combine cultures differently at home, at work and with friends.",
-      "For example, a family may keep its language and religion at home while children pick up new slang, sports and music at school, and the neighborhood’s shops start selling the family’s favorite foods.",
+      "For example, a family may keep its language and religion at home while children pick up new slang, sports and music at school, and the neighborhood’s stores start selling the family’s favorite foods.",
       {key:"Acculturation is two-sided, and the options open to newcomers depend on how the wider society treats them."}
      ],
      builder:[
@@ -1754,7 +1754,7 @@ ICA.addUnit({
       "Acculturation can also be stressful. Researchers speak of **acculturative stress**: the strain of learning new rules, losing familiar support and facing prejudice. Social support, language learning and a welcoming environment tend to ease it."
      ],
      pro:[
-      "Critiques cluster around measurement and assumptions. Floyd Rudmin (2003) argued that the fourfold scheme is hard to measure cleanly, that items asking about two cultures at once confuse respondents, and that evidence for the benefits of integration was weaker than often claimed. Others note that acculturation orientations are **domain-specific** (private vs public life), change over time and differ between generations in one family.",
+      "Critiques cluster around measurement and assumptions. Floyd Rudmin (2003) argued that the fourfold scheme is hard to measure cleanly, that items asking about two cultures at once confuse respondents, and that evidence for the benefits of integration was weaker than often claimed. Others note that acculturation orientations are **domain-specific** (they can differ between private and public life), change over time and differ between generations in one family.",
       "The model treats “heritage” and “wider” cultures as two stable poles, while many people, especially young people in diverse cities, build hybrid or multiple identities and belong to several minorities at once. Power is also central: the larger society’s attitudes and policies, and [[discrimination]], shape which strategies are feasible. Marginalization in particular is rarely chosen.",
       "Acculturation research is mainly psychological; sociologists studying the same processes tend to speak of assimilation, integration and incorporation, and to emphasize structures (labor markets, schools, law). Reading across both literatures helps: Berry’s grid captures orientations, while segmented assimilation and integration frameworks capture opportunities and constraints.",
       "Acculturation also reaches the receiving society: the spread of foods, words, music and festivals, and changes in institutions, are acculturation in the wider society, a reminder of the 1936 phrase “either or both groups”. Studies of the majority’s own acculturation expectations, what locals want newcomers to do, show that mismatches between what migrants prefer and what the majority expects are linked with more conflict."
@@ -1946,7 +1946,7 @@ ICA.addUnit({
       {key:"The careful answer is usually “it depends, and the average effect is smaller than the headlines suggest”: always check place, group, period and method."}
      ],
      builder:[
-      {table:[["Question","Examples of major findings"],["Wages","US National Academies (2017): very small long-run effect on native-born wages overall; negative effects most likely for prior immigrants and native-born workers without a high-school diploma. UK Migration Advisory Committee (2018): little or no impact on UK-born workers’ overall employment; migration not a major determinant of their wages, with some evidence of small negative effects for the lower-skilled and positive effects for the higher-skilled"],["Public finances","OECD (2014): net fiscal impacts in OECD countries rarely exceed ±0.5% of GDP. US National Academies (2017): the first generation costs governments more than the native-born, largely through children’s education; the second generation are among the strongest fiscal contributors"],["Crime","Ousey and Kubrin (2018), meta-analysis of mainly US studies 1994–2014: immigration–crime association “negative—but very weak”. Bell, Fasani and Machin (2013), UK: a late-1990s/2000s asylum wave linked to a modest rise in property crime, the post-2004 EU accession wave to a small fall, neither to violent crime"]]},
+      {table:[["Question","Examples of major findings"],["Wages","US National Academies (2017): very small long-run effect on native-born wages overall; negative effects most likely for prior immigrants and native-born workers without a high-school diploma. UK Migration Advisory Committee (2018): little or no impact on UK-born workers’ overall employment; migration not a major determinant of their wages, with some evidence of small negative effects for the lower-skilled and positive effects for the higher-skilled"],["Public finances","OECD (2014): net fiscal impacts in OECD countries rarely exceed ±0.5% of GDP. US National Academies (2017): the first generation costs governments more than the native-born, largely through children’s education; the second generation are among the strongest fiscal contributors"],["Crime","Ousey and Kubrin (2018), meta-analysis of mainly US studies 1994–2014: immigration–crime association “negative—but very weak”. Bell, Fasani and Machin (2013), UK: an asylum wave of the late 1990s and early 2000s linked to a modest rise in property crime, the post-2004 EU accession wave to a small fall, neither to violent crime"]]},
       "Each finding is limited to its country, period and data. The UK crime study, for example, linked the difference between the two waves to the groups’ different labor market opportunities. And none of these findings speaks to every country: evidence from the Gulf, Africa, Asia and Latin America is growing but thinner, and conditions there can differ greatly."
      ],
      pro:[

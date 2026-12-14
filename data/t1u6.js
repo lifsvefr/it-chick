@@ -41,7 +41,7 @@ ICA.addUnit({
       "In a notes app or on paper, sort these three cases. For each one, answer the two questions (false? meant to harm?) and write the kind. The card after the next question has the answers.",
       {ol:[
         "Tomás forwards a warning about a “new virus in phone chargers”. He wants to protect his friends. There is no such virus.",
-        "A shop owner posts a screenshot of a real, private complaint email, with the customer’s full name, to shame her.",
+        "A store owner posts a screenshot of a real, private complaint email, with the customer’s full name, to shame her.",
         "An account makes up a quote from a mayor to make people angry before an election."
       ]}
     ]},
@@ -327,7 +327,7 @@ ICA.addUnit({
       ["You search the claim itself and find what health services and news organizations say.","Find better coverage","Looking past the original source to reliable coverage of the claim."],
       ["You follow a news article’s quote back to the full speech it came from.","Trace to the original","Going back to check the quote’s original context."]
     ]},
-    {id:"t1u6-l2-x1", after:3, type:"order", q:"Sione sees a post: “A new law bans cash in shops from next month.” Put his checks in SIFT order.", items:[
+    {id:"t1u6-l2-x1", after:3, type:"order", q:"Sione sees a post: “A new law bans cash in stores from next month.” Put his checks in SIFT order.", items:[
       {t:"He notices he feels alarmed, and doesn’t share it yet", why:"Stop: pause first, especially when a post makes you feel something strongly."},
       {t:"He searches the name of the account that posted it", why:"Investigate the source: who is behind the post?"},
       {t:"He searches the claim and checks what news sites and the government say", why:"Find better coverage: look past the post to reliable reporting on the claim."},
@@ -511,7 +511,7 @@ ICA.addUnit({
       "When a search doesn’t settle it, look at the picture closely, and at the account that posted it.",
       {list:[
         "**Who posted it first?** A person who was there, a news organization, or an account that reposts anything dramatic? Check the account’s other posts and when it was created.",
-        "**Where?** Look for signs, shop names, languages, car license plates, landmarks and hills. Compare with a map if you can.",
+        "**Where?** Look for signs, store names, languages, car license plates, landmarks and hills. Compare with a map if you can.",
         "**When?** Weather, seasons, clothing and shadows can contradict a claimed date. The date a post was uploaded is not the date the photo was taken.",
         "**Is there other coverage?** A big real event is usually photographed by many people from different angles. A single dramatic picture with no others is a warning sign."
       ]},
@@ -760,7 +760,7 @@ ICA.addUnit({
       {t:"`sweetener safety evidence review`", ok:true, why:"Neutral words, plus the words an answer would contain (“evidence”, “review”), lead to pages that weigh the evidence."},
       {t:"`why is this sweetener dangerous for you`", why:"A loaded question finds more pages that agree it is dangerous."},
       {t:"`sweetener is totally safe proof`", why:"Loaded the other way. It finds more pages that agree it is safe."},
-      {t:"`sweetener`", why:"Too general. She will mostly get shops and recipes."}
+      {t:"`sweetener`", why:"Too general. She will mostly get stores and recipes."}
     ]},
     {id:"t1u6-l4-x2", after:1, type:"match", q:"Match each goal to the search that does it.", pairs:[
       ["Find pages with this exact quote","`\"the only constant is change\"`","Quotation marks require the exact phrase, which is ideal for checking quotes."],

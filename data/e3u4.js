@@ -225,7 +225,7 @@ ICA.addUnit({
     tasks:[
       {t:"Find five kanji in your world",
        how:[
-         "Look at food packaging, a shop sign, a Japanese website or a photo of Japan. Copy five kanji you see.",
+         "Look at food packaging, a store sign, a Japanese website or a photo of Japan. Copy five kanji you see.",
          "For each one, guess its type: picture, sign, combined meanings, or meaning + sound.",
          "Look each one up on Jisho.org (type the kanji, then “#kanji”) and check your guess."
        ],
@@ -575,7 +575,7 @@ ICA.addUnit({
            ["時計", "とけい", "clock, watch"]
          ]}
       ]},
-     {h:"More special readings: skills, gifts, friends and shops",
+     {h:"More special readings: skills, gifts, friends and stores",
       body:[
         "Five more special readings you will meet early. Each one is read as a whole word.",
         {table:[
@@ -803,7 +803,7 @@ ICA.addUnit({
       ]},
      {h:"Where you will see kanji numbers",
       body:[
-        "Prices in shops are usually written in Arabic numerals (800円). You will meet kanji numbers in vertical writing, on some menus and signs, in dates on formal documents and in the JLPT.",
+        "Prices in stores are usually written in Arabic numerals (800円). You will meet kanji numbers in vertical writing, on some menus and signs, in dates on formal documents and in the JLPT.",
         {h:"Your turn 3"},
         "Write the reading of each price in hiragana: (a) 千八百円 (1,800 yen) (b) 三万六千円 (36,000 yen). There is no furigana on purpose. The answers are at the start of the next part."
       ]},
@@ -852,7 +852,7 @@ ICA.addUnit({
      {id:"e3u4-l2-x4",
       after:6,
       type:"number",
-      q:"A handwritten price card in a traditional shop says [二万五千円]{にまんごせんえん}. How many yen is that?",
+      q:"A handwritten price card in a traditional store says [二万五千円]{にまんごせんえん}. How many yen is that?",
       answer:25000,
       tol:0,
       unit:"yen",
@@ -1278,7 +1278,7 @@ ICA.addUnit({
            ["Kanji", "Meaning", "Main readings", "Common words"],
            ["生", "life; birth; raw", "On セイ, ショウ · Kun い(きる), う(まれる), なま", "[学生]{がくせい} student · [先生]{せんせい} teacher · [生]{う}まれる be born · [誕生日]{たんじょうび} birthday"],
            ["学", "study", "On ガク · Kun まな(ぶ)", "[大学]{だいがく} university · [学生]{がくせい} student · [学校]{がっこう} school"],
-           ["校", "school", "On コウ", "[学校]{がっこう} school · [高校]{こうこう} high school · [校長]{こうちょう} head teacher"]
+           ["校", "school", "On コウ", "[学校]{がっこう} school · [高校]{こうこう} high school · [校長]{こうちょう} principal"]
          ]},
         "生 has more readings than almost any other kanji, so learn it through words. At N5 you need three: セイ in [学生]{がくせい} and [先生]{せんせい}, う(まれる) in [生]{う}まれる, and じょう in [誕生日]{たんじょうび}, where the on reading ショウ becomes voiced after ん. This is exactly why readings are best learned word by word."
       ]},
@@ -1515,7 +1515,7 @@ ICA.addUnit({
         {table:[
            ["Word", "Meaning"],
            ["[駅]{えき}", "station"],
-           ["[店]{みせ}", "shop, store"],
+           ["[店]{みせ}", "store"],
            ["[銀行]{ぎんこう}", "bank"],
            ["[病院]{びょういん}", "hospital"],
            ["[図書館]{としょかん}", "library"],
@@ -1720,7 +1720,7 @@ ICA.addUnit({
         {fig:"<svg viewBox=\"0 0 340 150\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">The week: 〇曜日 (ようび)</text><rect class=\"d-lup\" x=\"8\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"29\" y=\"60\" text-anchor=\"middle\">月</text><text class=\"s\" x=\"29\" y=\"96\" text-anchor=\"middle\">Mon</text><text class=\"s\" x=\"29\" y=\"114\" text-anchor=\"middle\">moon</text><rect class=\"d-lup\" x=\"55.5\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"76.5\" y=\"60\" text-anchor=\"middle\">火</text><text class=\"s\" x=\"76.5\" y=\"96\" text-anchor=\"middle\">Tue</text><text class=\"s\" x=\"76.5\" y=\"114\" text-anchor=\"middle\">fire</text><rect class=\"d-lup\" x=\"103\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"124\" y=\"60\" text-anchor=\"middle\">水</text><text class=\"s\" x=\"124\" y=\"96\" text-anchor=\"middle\">Wed</text><text class=\"s\" x=\"124\" y=\"114\" text-anchor=\"middle\">water</text><rect class=\"d-lup\" x=\"150.5\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"171.5\" y=\"60\" text-anchor=\"middle\">木</text><text class=\"s\" x=\"171.5\" y=\"96\" text-anchor=\"middle\">Thu</text><text class=\"s\" x=\"171.5\" y=\"114\" text-anchor=\"middle\">wood</text><rect class=\"d-lup\" x=\"198\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"219\" y=\"60\" text-anchor=\"middle\">金</text><text class=\"s\" x=\"219\" y=\"96\" text-anchor=\"middle\">Fri</text><text class=\"s\" x=\"219\" y=\"114\" text-anchor=\"middle\">metal</text><rect class=\"d-sage\" x=\"245.5\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"266.5\" y=\"60\" text-anchor=\"middle\">土</text><text class=\"s\" x=\"266.5\" y=\"96\" text-anchor=\"middle\">Sat</text><text class=\"s\" x=\"266.5\" y=\"114\" text-anchor=\"middle\">earth</text><rect class=\"d-sage\" x=\"293\" y=\"32\" width=\"42\" height=\"44\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"314\" y=\"60\" text-anchor=\"middle\">日</text><text class=\"s\" x=\"314\" y=\"96\" text-anchor=\"middle\">Sun</text><text class=\"s\" x=\"314\" y=\"114\" text-anchor=\"middle\">sun</text><text class=\"s\" x=\"170\" y=\"140\" text-anchor=\"middle\">On calendars: (月) (火) (水) … for short</text></svg>",
          alt:"Seven boxes in a row: 月 Mon moon, 火 Tue fire, 水 Wed water, 木 Thu wood, 金 Fri metal, 土 Sat earth, 日 Sun sun. Saturday and Sunday are shaded differently.",
          cap:"Each day is one kanji + 曜日 (ようび)."},
-        "Calendars, schedules and shop signs often use just the first kanji in brackets: (月), (火), (水) and so on. A notice saying 「(土)・(日) [休]{やす}み」 means closed on Saturdays and Sundays.",
+        "Calendars, schedules and store signs often use just the first kanji in brackets: (月), (火), (水) and so on. A notice saying 「(土)・(日) [休]{やす}み」 means closed on Saturdays and Sundays.",
         {h:"Your turn 2"},
         "Write two sentences about your week with day words. Use ～から～まで (from… until…) in one of them. A model answer is at the start of the next part."
       ]},
@@ -1732,7 +1732,7 @@ ICA.addUnit({
       body:[
         "気 appears in many words about feelings and conditions as well as weather: [天気]{てんき} (weather), [元気]{げんき} (well, full of energy), [電気]{でんき} (electricity, the lights) and [人気]{にんき} (popularity). On its own, 気 is read き (its on reading), the same sound as 木 (tree, read with its kun reading). This is one of the places where kanji make reading clearer than kana.",
         {h:"Your turn 3"},
-        "Fill each gap with a 気 word: (a) お＿＿ですか。 (How are you?) (b) ＿＿をつけてください。 (Please turn on the lights.) (c) この[店]{みせ}は＿＿があります。 (This shop is popular.) The answers are at the start of the next part."
+        "Fill each gap with a 気 word: (a) お＿＿ですか。 (How are you?) (b) ＿＿をつけてください。 (Please turn on the lights.) (c) この[店]{みせ}は＿＿があります。 (This store is popular.) The answers are at the start of the next part."
       ]},
      {h:"Check Your turn 3",
       body:[
@@ -1862,7 +1862,7 @@ ICA.addUnit({
        write:"[月曜日]{げつようび}：… [火曜日]{かようび}：…"},
       {t:"Read a real calendar",
        how:[
-         "Find a Japanese calendar or a shop’s opening hours online, or in a photo.",
+         "Find a Japanese calendar or a store’s opening hours online, or in a photo.",
          "Find the weekdays in short form: (月), (火)… Note which days are closed ([休]{やす}み) or have special hours.",
          "Write two sentences about it: 「[水曜日]{すいようび}は[休]{やす}みです。」"
        ],
@@ -2161,16 +2161,16 @@ ICA.addUnit({
            ["小", "small", "On ショウ · Kun ちい(さい), こ, お", "[小]{ちい}さい small · [小学校]{しょうがっこう} primary school · [小川]{おがわ} stream"],
            ["高", "high; expensive", "On コウ · Kun たか(い)", "[高]{たか}い high, tall, expensive · [高校]{こうこう} high school"]
          ]},
-        "大 and 小 have a second adjective form that only goes before a noun: [大]{おお}きな[家]{いえ} (a big house), [小]{ちい}さな[店]{みせ} (a small shop). [大]{おお}きい[家]{いえ} means the same. At the end of a sentence, only 大きい and 小さい work: [家]{いえ}は[大]{おお}きいです."
+        "大 and 小 have a second adjective form that only goes before a noun: [大]{おお}きな[家]{いえ} (a big house), [小]{ちい}さな[店]{みせ} (a small store). [大]{おお}きい[家]{いえ} means the same. At the end of a sentence, only 大きい and 小さい work: [家]{いえ}は[大]{おお}きいです."
       ]},
      {h:"Long and white: 長 and 白",
       body:[
         {table:[
            ["Kanji", "Meaning", "Main readings", "Common words"],
-           ["長", "long; chief", "On チョウ · Kun なが(い)", "[長]{なが}い long · [社長]{しゃちょう} company president · [校長]{こうちょう} head teacher"],
+           ["長", "long; chief", "On チョウ · Kun なが(い)", "[長]{なが}い long · [社長]{しゃちょう} company president · [校長]{こうちょう} principal"],
            ["白", "white", "On ハク · Kun しろ, しろ(い)", "[白]{しろ}い white · [白]{しろ} white (the color) · [面白]{おもしろ}い interesting"]
          ]},
-        "長 is also a noun meaning “head, chief”, which is why it ends many job titles: [社長]{しゃちょう} (company president), [校長]{こうちょう} (head teacher). And 白 is hidden inside [面白]{おもしろ}い (interesting), a word you will use often."
+        "長 is also a noun meaning “head, chief”, which is why it ends many job titles: [社長]{しゃちょう} (company president), [校長]{こうちょう} (principal). And 白 is hidden inside [面白]{おもしろ}い (interesting), a word you will use often."
       ]},
      {h:"Adjectives in pairs: size, price and length",
       body:[
@@ -2224,7 +2224,7 @@ ICA.addUnit({
         {table:[["Word", "Meaning"], ["[電車]{でんしゃ}", "train"], ["[地下鉄]{ちかてつ}", "subway"], ["バス", "bus"], ["タクシー", "taxi"], ["[車]{くるま}", "car"], ["[自転車]{じてんしゃ}", "bicycle"]]},
         {tip:"Katakana words are some of the easiest N5 vocabulary, because many come from English: テレビ, バス, タクシー. But the meaning sometimes shifts. パソコン is a personal computer, and コンビニ is a convenience store: shortened words that English speakers might not guess."},
         {h:"Your turn 2"},
-        "Write two sentences about how you get to work, school or the shops. Use で for the means and に or へ for the place. A model answer is at the start of the next part."
+        "Write two sentences about how you get to work, school or the stores. Use で for the means and に or へ for the place. A model answer is at the start of the next part."
       ]},
      {h:"Check Your turn 2",
       body:[
@@ -2428,7 +2428,7 @@ ICA.addUnit({
            ["[立入禁止]{たちいりきんし}", "たちいりきんし", "no entry"]
          ]}
       ]},
-     {h:"Is it open? Signs on shops and restaurants",
+     {h:"Is it open? Signs on stores and restaurants",
       body:[
         {table:[
            ["Sign", "Reading", "Meaning"],
@@ -2439,7 +2439,7 @@ ICA.addUnit({
         "Look at what the N5 kanji tell you even in the harder signs. 中 in [営業中]{えいぎょうちゅう} and [準備中]{じゅんびちゅう} means “in the middle of”; [本日休業]{ほんじつきゅうぎょう} contains [本日]{ほんじつ} (today, formal) and 休 (rest); 入 in [立入禁止]{たちいりきんし} tells you the sign is about going in.",
         {warn:"[準備中]{じゅんびちゅう} on a restaurant door means it is **not** open, even if you can see people inside. It is often shown between lunch and dinner. [営業中]{えいぎょうちゅう} means you can go in."},
         {h:"Your turn 1"},
-        "Which sign do you look for? Write it in kanji (with furigana if you like): (a) the way out of a station; (b) the way into a shop; (c) the toilets; (d) a door you should pull. The answers are at the start of the next part."
+        "Which sign do you look for? Write it in kanji (with furigana if you like): (a) the way out of a station; (b) the way into a store; (c) the toilets; (d) a door you should pull. The answers are at the start of the next part."
       ]},
      {h:"Check Your turn 1", body:["**Answer to Your turn 1.** (a) [出口]{でぐち}. (b) [入口]{いりぐち}. (c) お[手洗]{てあら}い (or トイレ). (d) [引]{ひ}く."]},
      {h:"A message from a friend",
@@ -2645,7 +2645,7 @@ ICA.addUnit({
     tasks:[
       {t:"Read a real sign or notice",
        how:[
-         "Find a photo of a Japanese sign, a shop’s opening hours or a short notice (a travel site, a map’s street view, or a photo you took).",
+         "Find a photo of a Japanese sign, a store’s opening hours or a short notice (a travel site, a map’s street view, or a photo you took).",
          "Use the five steps: type, question, kanji and numbers, endings, check.",
          "Write what it says in English, and list the kanji you recognized."
        ],
@@ -2664,7 +2664,7 @@ ICA.addUnit({
    read:[
      {book:"irodori",
       where:"Starter, Lesson 15 “I need some batteries.”: [漢字]{かんじ}のことば (Kanji Words)",
-      note:"Signs you meet in shops and stations: [入口]{いりぐち}, [出口]{でぐち}, [押]{お}す, [引]{ひ}く."},
+      note:"Signs you meet in stores and stations: [入口]{いりぐち}, [出口]{でぐち}, [押]{お}す, [引]{ひ}く."},
      {book:"irodori",
       where:"Starter, Lesson 12 “Do you want to go for a drink together?”",
       note:"Inviting someone with ～ませんか, like Rodrigo’s message in this lesson."}
@@ -2964,10 +2964,10 @@ ICA.addUnit({
      level:2,
      q:"At 10 a.m. Toby finds 「[本日休業]{ほんじつきゅうぎょう}」 on the bakery door. What should he do?",
      options:[
-       {t:"Wait a little: they are preparing to open", why:"That would be 準備中 (preparing). 休業 contains 休 (rest): the shop is not working."},
-       {t:"Go in: the shop is open for business", why:"“Open for business” is 営業中. 本日休業 means closed today."},
+       {t:"Wait a little: they are preparing to open", why:"That would be 準備中 (preparing). 休業 contains 休 (rest): the store is not working."},
+       {t:"Go in: the store is open for business", why:"“Open for business” is 営業中. 本日休業 means closed today."},
        {t:"Come back another day: it is closed today", ok:true, why:"本日 is a formal word for “today”, and 休 means rest: 本日休業 means “closed today”."},
-       {t:"Push the door, because it is an entrance", why:"Push is 押す and entrance is 入口. This sign is about whether the shop is open."}
+       {t:"Push the door, because it is an entrance", why:"Push is 押す and entrance is 入口. This sign is about whether the store is open."}
      ]},
     {id:"e3u4-cp09",
      lesson:"e3u4-l5",
@@ -3555,12 +3555,12 @@ ICA.addUnit({
     {id:"e3u4-q17",
      lesson:"e3u4-l8",
      level:3,
-     q:"A shop sign says 「[午前]{ごぜん}[十時]{じゅうじ}から[午後]{ごご}[七時]{しちじ}まで」. Kaito arrives at 18:30. Is the shop open?",
+     q:"A store sign says 「[午前]{ごぜん}[十時]{じゅうじ}から[午後]{ごご}[七時]{しちじ}まで」. Kaito arrives at 18:30. Is the store open?",
      options:[
        {t:"Yes: it is open from 10 a.m. to 7 p.m., and 18:30 is 6:30 p.m.",
         ok:true,
         why:"[午後七時]{ごごしちじ} is 19:00, so at 18:30 there are 30 minutes left."},
-       {t:"No: it closes at 7 a.m.", why:"[午後]{ごご} means p.m. The shop closes at 7 p.m. (19:00)."},
+       {t:"No: it closes at 7 a.m.", why:"[午後]{ごご} means p.m. The store closes at 7 p.m. (19:00)."},
        {t:"No: it closes at 6 p.m.", why:"[七時]{しちじ} is seven o’clock, not six. Check the reading しちじ."},
        {t:"Only if it is a weekday", why:"The sign gives only the hours, with no weekday limit."}
      ]},
@@ -3635,7 +3635,7 @@ ICA.addUnit({
         ok:true,
         why:"(水) is short for [水曜日]{すいようび} (Wednesday), and [休]{やす}み means closed or a day off."},
        {t:"Go: (水) means water is served free", why:"In a calendar, a single kanji in brackets stands for the weekday: (水) = Wednesday."},
-       {t:"Go: 休み means there is a rest area", why:"On a shop calendar, [休]{やす}み means the shop is closed that day."},
+       {t:"Go: 休み means there is a rest area", why:"On a store calendar, [休]{やす}み means the store is closed that day."},
        {t:"Choose another day: the café is closed on Thursdays", why:"Thursday is (木). (水) is Wednesday."}
      ]},
     {id:"e3u4-q25",
@@ -3741,12 +3741,12 @@ ICA.addUnit({
     {id:"e3u4-q35",
      lesson:"e3u4-l11",
      level:3,
-     q:"Cheska wants to say “This town has few shops.” Which sentence is natural?",
+     q:"Cheska wants to say “This town has few stores.” Which sentence is natural?",
      options:[
-       {t:"この[町]{まち}は[店]{みせ}が[少]{すく}ないです。", ok:true, why:"少ない, like 多い, works as a predicate: [店]{みせ}が[少]{すく}ない (shops are few)."},
+       {t:"この[町]{まち}は[店]{みせ}が[少]{すく}ないです。", ok:true, why:"少ない, like 多い, works as a predicate: [店]{みせ}が[少]{すく}ない (stores are few)."},
        {t:"この[町]{まち}に[少]{すく}ない[店]{みせ}があります。", why:"少ない doesn’t normally go straight before a noun in this meaning. Say [店]{みせ}が[少]{すく}ないです."},
-       {t:"この[町]{まち}は[店]{みせ}が[小]{ちい}さいです。", why:"[小]{ちい}さい means small in size. This says the shops are small, not few."},
-       {t:"この[町]{まち}は[店]{みせ}が[短]{みじか}いです。", why:"[短]{みじか}い means short in length. It can’t describe how many shops there are."}
+       {t:"この[町]{まち}は[店]{みせ}が[小]{ちい}さいです。", why:"[小]{ちい}さい means small in size. This says the stores are small, not few."},
+       {t:"この[町]{まち}は[店]{みせ}が[短]{みじか}いです。", why:"[短]{みじか}い means short in length. It can’t describe how many stores there are."}
      ]},
     {id:"e3u4-q36",
      lesson:"e3u4-l11",
@@ -3764,7 +3764,7 @@ ICA.addUnit({
     {id:"e3u4-q37",
      lesson:"e3u4-l5",
      level:1,
-     q:"What does 営業中 on a shop door mean?",
+     q:"What does 営業中 on a store door mean?",
      options:[
        {t:"Open for business", ok:true, why:"営業中 (えいぎょうちゅう): in business, open."},
        {t:"Closed today", why:"Closed today is 本日休業 (ほんじつきゅうぎょう)."},
@@ -4068,11 +4068,11 @@ ICA.addUnit({
     {id:"e3u4-q66",
      lesson:"e3u4-l10",
      level:3,
-     q:"A shop sign says 「(月)～(金) [午前]{ごぜん}[九時]{くじ}～[午後]{ごご}[五時]{ごじ}」. Toby wants to go on Saturday morning. What should he do?",
+     q:"A store sign says 「(月)～(金) [午前]{ごぜん}[九時]{くじ}～[午後]{ごご}[五時]{ごじ}」. Toby wants to go on Saturday morning. What should he do?",
      options:[
        {t:"Go on a weekday instead: the hours are Monday to Friday", ok:true, why:"(月) is Monday and (金) is Friday. Saturday (土) is not listed."},
        {t:"Go on Saturday at 9 a.m.", why:"Saturday is (土), and it is not in the range (月)～(金)."},
-       {t:"Go on Saturday after 5 p.m.", why:"The shop closes at 5 p.m. on weekdays and isn’t open on Saturdays."},
+       {t:"Go on Saturday after 5 p.m.", why:"The store closes at 5 p.m. on weekdays and isn’t open on Saturdays."},
        {t:"Go any day: (月)～(金) means every month", why:"In a calendar or sign, (月) is Monday, not month."}
      ]},
     {id:"e3u4-q67",

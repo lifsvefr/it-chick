@@ -784,7 +784,7 @@ ICA.addUnit({
      {t:"Regime 1 is more likely to change behavior, because its problem is benign", ok:true, why:"Right. They found regimes often made a real difference, but success depended on how malign or benign the problem was."}]},
    {id:"e4u9-cp12", lesson:"e4u9-l5", level:3, q:"In the same year, one large member leaves an IO and three other states apply to join it. What does the unit suggest an analyst should conclude?", options:[
      {t:"Who wants in says as much about legitimacy as who wants out; study what triggered the exit and how the IO adapts, since withdrawal rarely kills an IO", ok:true, why:"Right. The lesson treats entry as the mirror image of exit and warns that many IOs survive large exits."},
-     {t:"The IO has lost all legitimacy, because a large member left", why:"One exit doesn’t settle legitimacy, especially when others are queuing to join."},
+     {t:"The IO has lost all legitimacy, because a large member left", why:"One exit doesn’t settle legitimacy, especially when others are lining up to join."},
      {t:"The applications prove the IO solves its problem well", why:"States join for voice, markets and status. Entry is a sign about legitimacy, not proof of effectiveness."},
      {t:"Exit and entry cancel out, so there is nothing to explain", why:"Both moves need explaining: what triggered the exit, and what draws the applicants."}]},
   ],
@@ -1437,7 +1437,7 @@ ICA.addUnit({
      {t:"Whether its budget comes from assessed or voluntary funds", why:"Funding type matters for control, but it is not the first question about effects."}]},
    {id:"e4u9-q43", lesson:"e4u9-l5", level:3, q:"Ana evaluates the Mekong River Commission. Which verdict is best written for a seminar?", options:[
      {t:"“Useful for shared data, weak on dams, given its design.”", ok:true, why:"Right. Conditional and specific; a full verdict would explain that it has no veto and key upstream states are not members."},
-     {t:"“A useless talking shop.”", why:"Loaded and unsupported; it ignores evidence of its data role."},
+     {t:"“A useless debating club.”", why:"Loaded and unsupported; it ignores evidence of its data role."},
      {t:"“A perfect model for every river.”", why:"Sweeping and unsupported; it ignores its known limits."},
      {t:"“Impossible to judge fairly, so no verdict of any kind is possible.”", why:"Evaluation is hard but possible with clear criteria and evidence."}]},
    {id:"e4u9-q44", lesson:"e4u9-l5", level:2, q:"In Hirschman’s vocabulary, a member that stays in an IO but cuts its voluntary funding to press for reform is mainly using…", options:[

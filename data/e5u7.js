@@ -52,7 +52,7 @@ ICA.addUnit({
       ]},
       "Lesson 4 looks at the differences. Here we ask a simpler question. Is *will* a future-tense form? Most descriptive grammars say no, for good reasons.",
       {list:[
-        "*Will* behaves like the other auxiliary verbs *can* and *must*. It has no *-s* (*she will*, not *she wills*). It is followed by a base form (*will go*). It passes the NICE tests, also from Unit 4 (Unit 6 returns to them): *won’t*, *Will she?*, *She will, and he will too*.",
+        "*Will* behaves like the other auxiliary verbs *can* and *must*. It has no *-s* (*she will*, not *she wills*). It is followed by a base form (*will go*). It passes the NICE tests from Unit 6: *won’t*, *Will she?*, *She will, and he will too*.",
         "*Will* has its own present and past forms: *will* and *would*. A verb shows only one tense at a time. If *will* marked a future tense, it could not also have a past-tense form. But it does: *would*, as in *She said she would call*.",
         "*Will* does not always talk about the future. *That will be the mail carrier* is a guess about now. *Accidents will happen* is a general truth. *The door won’t open* means the door refuses, and that is about now."
       ]},
@@ -109,7 +109,7 @@ ICA.addUnit({
     {id:"e5u7-l1-x5", type:"number", q:"How many verb forms in this sentence are in the **past tense**? “She said she would call if she had time.”", answer:3, tol:0, unit:"forms", why:"*Said*, *would* and *had* are all past-tense forms. *Would* is the past form of *will*. *Call* is a base form. The sentence is about a possible future call, but the tense of the verbs is past, because the sentence reports what she said earlier: *will* and *have* shift back to *would* and *had*.", wrongs:[
       {v:1, tol:0, why:"This counts only *said*, which talks about the past. *Would* and *had* are also past-tense forms, even though they do not point to a past time."},
       {v:2, tol:0, why:"This leaves out *would*, because *will* seems to be a future word. *Would* is the past tense of *will*."}
-    ], hint2:"Ask of each verb: is it *walk/walks*-type (present) or *walked*-type (past)? Time does not decide the answer."},
+    ], hint2:"Ask of each verb: is it a form like *walk* or *walks* (present), or a form like *walked* (past)? Time does not decide the answer."},
     {id:"e5u7-l1-x6", type:"order", q:"Put these steps in a sensible order when you decide the tense of a verb and the time of a sentence.", items:[
       {t:"Find the first verb in the verb phrase (the one that can change for tense).", why:"Tense is marked on this verb. In *will have gone*, it is *will*."},
       {t:"Look at its form: *walk(s)*, *can*, *will* (present) or *walked*, *could*, *would* (past).", why:"The form alone tells you the tense. Do not think about meaning yet."},
@@ -194,7 +194,7 @@ ICA.addUnit({
     {h:"Stative and dynamic verbs", body:[
       "Some verb senses describe **states**: they are not things that happen in steps. Others describe **events or activities**. The first kind is called [[hew-stative-verb|stative]]. The second is [[hew-dynamic-verb|dynamic]]. A stative sense does not normally take the progressive.",
       {table:[["Group","Stative examples","Natural"],["Knowing and believing","know, believe, understand, doubt, remember","*I know the answer.*"],["Feeling and wanting","like, love, hate, want, need, prefer","*She needs a break.*"],["Having and being","own, belong, contain, cost, be, have (possess)","*The box contains six cups.*"],["Seeming","seem, appear, resemble","*It seems easy.*"]]},
-      "Learners from many languages say *I’m knowing*, *I’m having a car* or *She’s owning a shop*. These are not standard English. The simple present is the right form for a state: *I know, I have, she owns*.",
+      "Learners from many languages say *I’m knowing*, *I’m having a car* or *She’s owning a store*. These are not standard English. The simple present is the right form for a state: *I know, I have, she owns*.",
       "There is no short rule that sorts every verb. The question is about the **sense** in the sentence, not the word. Two checks help: Does the sense describe something that goes on in steps, or something that just is? And can you stop it and start it again? You can stop eating lunch. You cannot stop knowing your name for a minute.",
       {key:"Stative or dynamic is a property of a verb’s sense in a sentence, not of the word itself. Many common verbs have both kinds of sense."}
     ]},
@@ -293,9 +293,9 @@ ICA.addUnit({
     {h:"What the perfect is", body:[
       {lead:"The [[hew-perfect|perfect]] is an aspect. It looks back from a point in time at something that came before."},
       "The form is **have + past participle**. The [[hew-past-participle|past participle]] is the form that follows *have*: *walked, seen, gone, been*. For regular verbs it looks like the past tense (*walked*). For many irregular verbs it is different (*saw* but *seen*).",
-      {table:[["Name","Form","Example"],["Present perfect","have/has + past participle","*I have lost my keys.*"],["Past perfect","had + past participle","*I had lost my keys before the meeting.*"],["Present perfect progressive","have/has been + *-ing*","*I have been looking for them.*"],["Past perfect progressive","had been + *-ing*","*I had been looking for an hour.*"]]},
+      {table:[["Name","Form","Example"],["Present perfect","have or has + past participle","*I have lost my keys.*"],["Past perfect","had + past participle","*I had lost my keys before the meeting.*"],["Present perfect progressive","have been or has been + *-ing*","*I have been looking for them.*"],["Past perfect progressive","had been + *-ing*","*I had been looking for an hour.*"]]},
       "In the descriptive view, *have* carries the tense. In *has walked*, *has* is present tense. In *had walked*, *had* is past tense. The perfect aspect adds a view from a time that is already past or present, looking at what came before it.",
-      "A note for teachers. Most teaching grammars call the perfect an aspect, and this unit does too. The *Cambridge Grammar of the English Language* treats the perfect as a kind of tense (“secondary tense”) and keeps the name *aspect* for the progressive. The facts are the same, and the labels differ. If you read both, you are not confused."
+      "A note for teachers. Most teaching grammars call the perfect an aspect, and this unit does too. The *Cambridge Grammar of the English Language* treats the perfect as a kind of tense (“secondary tense”) and keeps the name *aspect* for the progressive. The facts are the same, and the labels differ. If you know this, reading both will not confuse you."
     ]},
     {h:"The present perfect is not “the past”", body:[
       "The present perfect connects a past situation with now. The speaker is talking about the present, and the past is background.",
@@ -391,7 +391,7 @@ ICA.addUnit({
        "Open the Cambridge Dictionary grammar section (dictionary.cambridge.org) and find the pages on the present perfect and the past simple.",
        "Write the main uses of the present perfect that the page gives. Compare them with the table in this lesson.",
        "Note any US or UK comment on the page."
-     ], write:"Uses on the page… Same as the lesson? … US/UK note…"},
+     ], write:"Uses on the page… Same as the lesson? … US or UK note…"},
      {t:"Correct ten sentences kindly", how:[
        "Write five correct perfect sentences and five with the *I have seen him yesterday* error, in a mixed order. Ask a friend to find the errors, or check them yourself a day later.",
        "For each error, write one sentence of explanation that you would say to a learner, with no grammar term that the learner has not met.",
@@ -403,7 +403,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 ===================== */
   {id:"e5u7-l4", title:"Talking about the future", minutes:55,
-   hook:{q:"Which sentence is the usual choice for an arrangement you have already made? (a) *I will see my dentist at ten.* (b) *I’m seeing my dentist at ten.*", options:["Only (a)","Only (b)","Both are possible, but (b) is the more usual choice for an arrangement","Neither is possible"], answer:2, reveal:"**Both are possible, but (b) is the more usual choice for an arrangement.** English has no single future form. It has several, and each leans toward a different meaning. (a) is grammatical, but it sounds like a decision made just now, or a prediction. (b) sounds like a plan that is already fixed. This lesson shows the main forms and what each one leans toward. These are tendencies, not strict rules."},
+   hook:{q:"Which sentence is the usual choice for an arrangement you have already made? (a) *I will see my dentist at ten.* (b) *I’m seeing my dentist at ten.*", options:["Only (a), because a plan needs *will*","Only (b), because *will* is wrong here","Both, but (b) is more usual for a plan","Neither, because both need *going to*"], answer:2, reveal:"**Both are possible, but (b) is the more usual choice for an arrangement.** English has no single future form. It has several, and each leans toward a different meaning. (a) is grammatical, but it sounds like a decision made just now, or a prediction. (b) sounds like a plan that is already fixed. This lesson shows the main forms and what each one leans toward. These are tendencies, not strict rules."},
    goals:[
      "Name the main forms for future time: *will*, *be going to*, the present progressive, the present simple, and a few others",
      "Describe what each form tends to mean, and say why the differences are tendencies and not rules",
@@ -712,7 +712,7 @@ ICA.addUnit({
      ],
      builder:[
       "A descriptive grammar, such as the *Cambridge Grammar of the English Language* by Huddleston and Pullum, treats tense as a grammatical category marked on the verb by inflection. English has two tense forms: the **present tense** (base form, with *-s* in the third person singular) and the **past tense** (also called the **preterite**). Modal verbs have both too: *will* and *would*, *can* and *could*.",
-      {table:[["Sentence","Tense form","Time"],["*The train leaves at six tomorrow.*","present","future"],["*Water boils at 212 °F (100 °C).*","present","general"],["*So she walks in and says hello.*","present (story-telling)","past"],["*If I knew…* / *I wish I had…*","past","unreal now"],["*Could you open the window?*","past","polite request now"]]},
+      {table:[["Sentence","Tense form","Time"],["*The train leaves at six tomorrow.*","present","future"],["*Water boils at 212 °F (100 °C).*","present","general"],["*So she walks in and says hello.*","present (story-telling)","past"],["*If I knew…*, *I wish I had…*","past","unreal now"],["*Could you open the window?*","past","polite request now"]]},
       "The past tense is best seen as a form of **distance**: distance in time (*she left*), in reality (*if I knew*) or in politeness (*could you*).",
       "There are good reasons not to call *will + base* a future tense. *Will* is an auxiliary with the NICE properties (*won’t, Will she?*). It has present and past forms (*will, would*). And it does not always point to the future: *That’ll be the mail carrier* is a guess about now. The teaching label “future tense” remains common. A kind way to say it is: “Many books call it the future tense. In descriptive grammar it is the present tense of *will*, and *future* names the time.”",
       "Textbooks list 12 “tenses” (past, present and future with simple, progressive, perfect and perfect progressive). In the descriptive count, 2 tenses × perfect or not × progressive or not give 8 verb forms. *Will* adds 4 more combinations (*will walk, will be walking, will have walked, will have been walking*)."
@@ -739,14 +739,14 @@ ICA.addUnit({
      builder:[
       "English has two aspects that combine with tense: the **progressive** (*be* + *-ing*) and the **perfect** (*have* + past participle). The simple form is the form with neither. Aspect is not time. It describes the internal shape of a situation: complete or in progress.",
       {table:[["Contrast","Simple","Progressive"],["Duration","*I live in Lima.* (long-term)","*I’m living in Osaka.* (temporary)"],["Completion","*She crossed the street.* (finished)","*She was crossing the street.* (not stated)"],["Frame","*It rained.*","*It was raining when I left.* (background)"],["Feeling","*He loses his keys.*","*He’s always losing his keys.* (annoyance)"]]},
-      "The stative/dynamic distinction is about senses. Typical stative groups include mental states (*know, believe*), emotions and wants (*like, love, need*), possession and being (*own, belong, be*), and appearance (*seem, resemble*). One check is whether the situation goes on in stages or simply holds.",
+      "The distinction between stative and dynamic is about senses. Typical stative groups include mental states (*know, believe*), emotions and wants (*like, love, need*), possession and being (*own, belong, be*), and appearance (*seem, resemble*). One check is whether the situation goes on in stages or simply holds.",
       "Real exceptions include: a different sense (*I’m having lunch; she’s tasting the soup; he’s being rude*), change over time (*I’m understanding more every week*), emotion in the moment (*I’m loving it*), and politeness (*I was wondering; I’m hoping*). The progressive in politeness uses a general effect of distance and tentativeness.",
       "Teaching tip: do not say “stative verbs never take *-ing*.” Say “usually,” and give the main reasons for exceptions."
      ],
      pro:[
       "Grammarians separate **situation type** (also called *Aktionsart* or lexical aspect: states, activities, accomplishments, achievements) from **viewpoint aspect** (simple versus progressive). Situation types come from the verb together with its arguments: *run* is an activity, *run a mile* is an accomplishment, *know* is a state, *reach the top* is an achievement. The progressive combines most naturally with activities and accomplishments. With achievements it often gives a pre-stage (*She’s reaching the top* means she is close), and with states it forces a reinterpretation (a temporary or changing state, or an activity).",
       "The imperfective paradox is a well-known point. *She was crossing the street* is true even if she was interrupted, so it does not entail *She crossed the street*. But *She was walking* does entail *She walked* (an activity). The difference depends on whether the situation has a built-in endpoint.",
-      "Stative predicates are sometimes classified as **individual-level** (lasting properties, as in *be tall*) or **stage-level** (temporary, as in *be available*), a distinction that shows up in the semantics chapter of the *Essentials of Linguistics*. It overlaps with, but does not equal, the stative/dynamic distinction.",
+      "Stative predicates are sometimes classified as **individual-level** (lasting properties, as in *be tall*) or **stage-level** (temporary, as in *be available*), a distinction that shows up in the semantics chapter of the *Essentials of Linguistics*. It overlaps with, but does not equal, the distinction between stative and dynamic.",
       "Studies of large collections of real English show the progressive used with many verbs that textbooks list as stative, especially in spoken and informal registers. This supports a view of stativity as a tendency that depends on sense, register and pragmatic effect, and it explains why rules of the “never use *-ing* with *love*” type break down in real data."
      ]},
     related:["tense-and-time-english","perfect-present-perfect-english"], read:[{book:"eling", where:"The Semantics chapter, section “Individual- vs. stage-level predicates”"}],
@@ -790,7 +790,7 @@ ICA.addUnit({
       {key:"For future time, choose a form by its usual meaning: will (decision, prediction), going to (plan, evidence), present progressive (arrangement), present simple (schedule)."}
      ],
      builder:[
-      "The descriptive view: *will* is a modal auxiliary in the present tense, and *be going to* is a present-tense construction (*am/is/are* plus *going to*). The present progressive and the present simple are present-tense forms that can refer to the future when the context shows it. The future is a **time**, and English expresses it with a range of forms.",
+      "The descriptive view: *will* is a modal auxiliary in the present tense, and *be going to* is a present-tense construction (*am*, *is* or *are* plus *going to*). The present progressive and the present simple are present-tense forms that can refer to the future when the context shows it. The future is a **time**, and English expresses it with a range of forms.",
       {table:[["Form","Leans toward","Example"],["*will* (*’ll, won’t*)","offer, decision as you speak, prediction without evidence, willingness","*I’ll have the soup. It’ll be sunny tomorrow.*"],["*be going to* (*gonna*)","plan, or prediction from evidence now","*We’re going to move. It’s going to rain.*"],["present progressive","arrangement, with a time word","*I’m flying to Osaka on Friday.*"],["present simple","schedule or timetable (US: schedule)","*The train leaves at 6:40.*"]]},
       "Other forms include *will be -ing* (*I’ll be flying at this time tomorrow*), *will have + participle* (*By Friday I’ll have finished*), *be about to*, *be to* (formal) and *shall* (offers, common in the UK: *Shall I open the window?*). To refer to the future from a past time, English uses *was going to* and *would*.",
       "The time-clause rule: after *when, if, as soon as, before, after, until*, the verb is present for future time. A polite use of *will* in an *if* clause means *be willing*: *If you’ll wait here…*. Unit 8 covers it.",
@@ -817,7 +817,7 @@ ICA.addUnit({
      ],
      builder:[
       "Grammars of Japanese usually describe the plain form as non-past and *-ta* as the past or perfective form. In many sentences *-ta* matches the English past simple. But it also covers completion with a link to the present, which English expresses with the present perfect (or the American simple past with *already*).",
-      {table:[["Japanese","Meaning","English"],["*kinō tabeta* (昨日食べた)","past event","*I ate yesterday.*"],["*mō tabeta* (もう食べた)","completed, relevant now","*I’ve already eaten.* / *I already ate.*"],["*Nara ni itta koto ga aru* (奈良に行ったことがある)","experience","*I’ve been to Nara.*"],["*ima tabete iru* (今食べている)","in progress","*I’m eating now.*"],["*kekkon shite iru* (結婚している)","resulting state","*I’m married.*"],["*shitte iru* (知っている)","state","*I know.*"]]},
+      {table:[["Japanese","Meaning","English"],["*kinō tabeta* (昨日食べた)","past event","*I ate yesterday.*"],["*mō tabeta* (もう食べた)","completed, relevant now","*I’ve already eaten.* (US also *I already ate.*)"],["*Nara ni itta koto ga aru* (奈良に行ったことがある)","experience","*I’ve been to Nara.*"],["*ima tabete iru* (今食べている)","in progress","*I’m eating now.*"],["*kekkon shite iru* (結婚している)","resulting state","*I’m married.*"],["*shitte iru* (知っている)","state","*I know.*"]]},
       "The meaning of *-te iru* depends on the verb. Activity verbs (*taberu, hashiru*) give a progressive meaning. Verbs of change (*kekkon suru, shinu, aku*) give the state after the change (*shinde iru* “is dead,” *mado ga aite iru* “the window is open”). Movement verbs (*kuru, iku*) give the state of having arrived or left (*kite iru* “has come and is here”).",
       "For teachers: ask what the Japanese form means in the sentence before choosing an English form. Show real pairs. Do not teach “*-ta* equals past tense” or “*-te iru* equals the progressive.”",
       "In class, a short test helps: ask whether the learner means a finished time (past simple), up to now (present perfect), in progress (progressive) or a state (simple present)."
@@ -941,7 +941,7 @@ ICA.addUnit({
    /* ---- Lesson 3: the perfect ---- */
    Q("e5u7-q19","e5u7-l3",1,"What is the form of the present perfect?",1,[
      ["*be* + verb-*ing*","This is the progressive."],
-     ["*have/has* + past participle","Right. For example *has walked, have seen*."],
+     ["*have* + past participle","Right. For example *has walked, have seen*."],
      ["*had* + past participle","This is the past perfect."],
      ["*will have* + past participle","This is a future perfect."]]),
    Q("e5u7-q20","e5u7-l3",2,"Which time expression goes with the present perfect?",3,[
@@ -1036,11 +1036,11 @@ ICA.addUnit({
      ["*The window is opening.*","This is the change in progress."],
      ["*She opens the window every day.*","This is a habit."],
      ["*She opened the window at six.*","This is a past event."]]),
-   Q("e5u7-q38","e5u7-l5",2,"A learner writes *The shop is closing* and means that the shop is not open now. What is the natural English?",2,[
-     ["*The shop closes.*","This is a habit or a schedule."],
-     ["*The shop was closing.*","This is a change in progress in the past."],
-     ["*The shop is closed.*","Right. English names the state after the change with *be* + *closed*."],
-     ["*The shop has closing.*","This is not a form of English."]]),
+   Q("e5u7-q38","e5u7-l5",2,"A learner writes *The store is closing* and means that the store is not open now. What is the natural English?",2,[
+     ["*The store closes.*","This is a habit or a schedule."],
+     ["*The store was closing.*","This is a change in progress in the past."],
+     ["*The store is closed.*","Right. English names the state after the change with *be* + *closed*."],
+     ["*The store has closing.*","This is not a form of English."]]),
    Q("e5u7-q39","e5u7-l5",2,"A learner’s language uses one past form for *I ate yesterday* and for *I’ve already eaten*. What will this learner most likely find hard in English?",1,[
      ["Choosing between *a* and *the* before nouns","This is a different area of grammar."],
      ["Choosing between the past simple and the present perfect","Right. English splits what her language puts in one form. (Japanese *-ta* is an example.)"],

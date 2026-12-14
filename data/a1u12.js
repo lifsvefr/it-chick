@@ -672,7 +672,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**Model plans for Your turn 2.** Notes like these are enough to speak from.",
-      {ol:["P: practice a little every day. R: memory builds with repetition. E: guitar, ten minutes a day. P: little and often.","Past: markets, cash. Present: phone, delivery. Future: back to local shops?","What: last bus at 11, not 1. So what: night workers stuck. Now what: write to the council, share rides."]},
+      {ol:["P: practice a little every day. R: memory builds with repetition. E: guitar, ten minutes a day. P: little and often.","Past: markets, cash. Present: phone, delivery. Future: back to local stores?","What: last bus at 11, not 1. So what: night workers stuck. Now what: write to the council, share rides."]},
       "If you took longer than 30 seconds, practice the shapes until they come quickly. Speed comes from repetition."
     ]},
     {h:"Your turn 3: a 45-second impromptu answer", body:[

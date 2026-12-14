@@ -1911,7 +1911,7 @@ ICA.addUnit({
            "**Scams:** Microsoft says its error and warning messages never include a phone number and that it doesn’t make unsolicited support calls. Never grant remote access to someone who contacted you first.",
            "**Data first:** before resets, repairs or drive replacements, confirm a working backup exists. A fix that loses data isn’t a fix."
          ]},
-         "Know your escalation path in advance: who supports this device (the maker, a shop, a workplace IT team), where to find the warranty details, and where your backups are."
+         "Know your escalation path in advance: who supports this device (the maker, a store, a workplace IT team), where to find the warranty details, and where your backups are."
        ]
      },
      related:["task-manager","storage-drives","ram","operating-system"],

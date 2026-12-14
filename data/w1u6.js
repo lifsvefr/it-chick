@@ -95,7 +95,7 @@ ICA.addUnit({
       {h:"Revise a chat message", body:[
         {h:"Your turn 3"},
         "Kwame sends this to a group chat with two coworkers. Revise it in notes or on paper. Keep it short, because it is a chat. Fix the purpose, content and order; don’t worry about small things.",
-        {ex:"hey so I was looking at the calendar and realized I booked the dentist ages ago for that same afternoon, totally forgot, so annoying 😩 anyway can someone else open the shop on Saturday? I can do Sunday instead", label:"Kwame’s message"},
+        {ex:"hey so I was looking at the calendar and realized I booked the dentist ages ago for that same afternoon, totally forgot, so annoying 😩 anyway can someone else open the store on Saturday? I can do Sunday instead", label:"Kwame’s message"},
         {ex:"Kwame’s Saturday shift is the whole day, from 9 a.m., on Saturday, June 6. Kwame can work all day on Sunday, June 7, in return.", label:"Facts Kwame left out"},
         "A model is at the start of the next part."
       ]},

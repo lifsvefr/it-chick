@@ -171,7 +171,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Pictogram hunt", how:["On a walk, at a station or in a shop, photograph five pictograms or symbols on signs.","For each one, write: pictogram, association or agreement? Would a visitor from another country understand it?"]},
+     {t:"Pictogram hunt", how:["On a walk, at a station or in a store, photograph five pictograms or symbols on signs.","For each one, write: pictogram, association or agreement? Would a visitor from another country understand it?"]},
      {t:"Icon check on your phone", how:["Open one app you use often. Find two icons that have no text label.","Ask someone what they think each one does. Were they right?"]},
      {t:"Reflect", how:["Which sign in your photos depends most on learning?","What surprised you in the icon test?"]}
    ], proof:"A saved starting explainer, your icon test notes, three sketches for “drinking water”, and a saved sign strip."},
@@ -667,7 +667,7 @@ ICA.addUnit({
       "Unit 1 defined [[wayfinding|wayfinding]]: the signs, maps and other design that help people find their way through a place. The city planner Kevin Lynch used the word in his book *The Image of the City* (1960), which studied how people form a picture of a city in their minds from paths, edges, districts, nodes (meeting points) and landmarks.",
       "Two ideas from wayfinding are especially useful for designers:",
       {list:[
-        "**[[decision-point|Decision points]]**: the places where a person must choose a direction, such as an entrance, a junction, a stair or a lift. Every decision point on a route needs information.",
+        "**[[decision-point|Decision points]]**: the places where a person must choose a direction, such as an entrance, a junction, a staircase or an elevator. Every decision point on a route needs information.",
         "**[[wayfinding-landmark|Landmarks]]**: things that are easy to see and remember, such as a fountain, a red door or a big tree. People give directions with them (“turn left at the fountain”), so good signs and maps show them too."
       ]},
       "Good wayfinding is a chain. It starts before people arrive (a website, a map in a message), continues at the entrance, and has a link at every decision point until the destination says “you are here”."
@@ -770,7 +770,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u9-l5-x1", after:1, type:"sort", q:"Sort each sign by its main job.", buckets:["Identification","Directional","Orientation"], items:[
-      {t:"“Pharmacy” over a shop door", b:0, why:"It tells you that you have arrived."},
+      {t:"“Pharmacy” over a store door", b:0, why:"It tells you that you have arrived."},
       {t:"“← Platform 2”", b:1, why:"It tells you which way to go."},
       {t:"A map of the station with a red dot", b:2, why:"It shows where you are and what is around you."},
       {t:"“Room 104” next to a door", b:0, why:"It names the place you are at."},
@@ -995,7 +995,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Infographic check", how:["Find one infographic in the news, on social media or in a leaflet.","Go through the honesty checklist. Write one thing it does well and one problem, if any."]},
+     {t:"Infographic check", how:["Find one infographic in the news, on social media or in a flyer.","Go through the honesty checklist. Write one thing it does well and one problem, if any."]},
      {t:"Look at a classic", how:["Look up W. E. B. Du Bois’s 1900 charts on the Library of Congress website, or Florence Nightingale’s rose diagram.","What argument does the graphic make? How does the design help?"]},
      {t:"Reflect", how:["Which trick in this lesson had you seen before without noticing?","Would you now trust a graphic without a source line?"]}
    ], proof:"Your list of problems in the town graphic, the bike-shop calculation and two honest redraws, and a saved stat panel in the lab."},
@@ -1146,7 +1146,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Count something", how:["Count something small in your week: cups of coffee per day, steps, emails, plants watered.","Show it as an Isotype row on paper, with a key such as “each cup = 1”."]},
-     {t:"Find Isotype’s grandchildren", how:["Look for repeated-symbol charts or icon arrays in news, health leaflets or apps.","Do they follow the rules: same size, a key, aligned rows, a visible total?"]},
+     {t:"Find Isotype’s grandchildren", how:["Look for repeated-symbol charts or icon arrays in news, health flyers or apps.","Do they follow the rules: same size, a key, aligned rows, a visible total?"]},
      {t:"Reflect", how:["Was choosing the key harder than drawing?","Where could an icon array help someone you know understand a number?"]}
    ], proof:"Your Isotype plan with the two keys worked out, a saved Isotype chart in the lab, and a restyled chart sketch."},
    read:[{book:"wilke", where:"Chapter 16, “Visualizing uncertainty” (Section 16.1 “Framing probabilities as frequencies”)", note:"Optional. Shows grids of icons and dots used to show chance."}],
@@ -1315,7 +1315,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Audit an app", how:["Open an app you use and look at its main icons together.","Do they share one stroke weight, one style and one size? Find one that breaks the family, if any."]},
-     {t:"Signs in one place", how:["In a building you visit (a clinic, a school, a shop), look at its signs together.","Do they look like one system? What would make them match better?"]},
+     {t:"Signs in one place", how:["In a building you visit (a clinic, a school, a store), look at its signs together.","Do they look like one system? What would make them match better?"]},
      {t:"Reflect", how:["Which rule was easiest to see, and which was hardest?","Did drawing with one brush size make your set look more consistent?"]}
    ], proof:"Your audit of the six icons with a set of rules, a saved set of four in the lab, and three icons drawn on the lab’s icon grid or in ibisPaint X."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.3 “Compositional Principles — Strategies for Arranging Things Better”", note:"Optional. Read the parts on repetition and similarity: the principles behind a consistent set."}],
@@ -1347,7 +1347,7 @@ ICA.addUnit({
       "[[alt-text|Alt text]] is the short text alternative. Digital Foundations introduced it; here are the rules for graphics:",
       {list:[
         "Describe the **meaning**, not the look: “Bike parking”, not “a black bicycle icon”.",
-        "For a button, name the **action**: “Download the timetable”, not “arrow into a tray”.",
+        "For a button, name the **action**: “Download the schedule”, not “arrow into a tray”.",
         "Don’t start with “image of” or “picture of”. Screen readers already say it is an image.",
         "If a visible label already says it (“Bike parking” under the icon), the icon can be decorative, so the words aren’t read twice."
       ]},
@@ -1409,7 +1409,7 @@ ICA.addUnit({
       {list:[
         "Keep a **visible label** with icon buttons where you can (lesson 1). It helps people who don’t know the icon, people with memory difficulties, and screen-reader users.",
         "If an icon has a visible label, the accessible name should **include the same words**, so people who use voice control can say what they see.",
-        "In print, size pictograms for the reading distance, as Unit 6 did for text: a sign read from 5 meters needs much larger symbols than a leaflet."
+        "In print, size pictograms for the reading distance, as Unit 6 did for text: a sign read from 5 meters needs much larger symbols than a flyer."
       ]}
     ]},
     {h:"Test one of your graphics", body:[
@@ -2107,7 +2107,7 @@ ICA.addUnit({
      {t:"Names the place you have arrived at", why:"That is an identification sign."},
      {t:"States a rule", why:"That is a rules sign."}
    ]},
-   {id:"d1u9-q26", lesson:"d1u9-l5", level:2, q:"A directional sign lists the café to the right and the lifts to the left. Where should the left arrow go?", options:[
+   {id:"d1u9-q26", lesson:"d1u9-l5", level:2, q:"A directional sign lists the café to the right and the elevators to the left. Where should the left arrow go?", options:[
      {t:"At the left edge of the sign", ok:true, why:"Each arrow goes on the side it points."},
      {t:"At the right edge, so that all the arrows on the sign line up in one neat column", why:"Lined-up arrows that point the other way confuse readers."},
      {t:"In the middle", why:"The side should match the direction."},

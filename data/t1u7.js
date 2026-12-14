@@ -1893,7 +1893,7 @@ ICA.addUnit({
      {t:"“What exactly happens, and in which apps?”", ok:true, why:"It asks for the exact symptom and its scope, the first two step 1 questions. “Weird” could mean anything."},
      {t:"“How much did the laptop cost?”", why:"The price doesn’t describe the problem or point to a cause."},
      {t:"“Have you thought about buying a new one?”", why:"That jumps to a drastic fix before anyone knows what is wrong."},
-     {t:"“Which shop did you buy it from?”", why:"The shop doesn’t describe the problem. Step 1 asks what happens, where, when and what changed."}
+     {t:"“Which store did you buy it from?”", why:"The store doesn’t describe the problem. Step 1 asks what happens, where, when and what changed."}
    ]},
    {id:"t1u7-q47", lesson:"t1u7-l1", level:3, q:"Dmitri’s tablet shows an error when he opens a shared photo album. Which note captures the error best?", options:[
      {t:"The message copied word for word, with any code, or a screenshot of it", ok:true, why:"The exact wording and code are what official help pages and other people’s reports contain, so they make searching and asking for help much faster."},
@@ -2271,10 +2271,10 @@ ICA.addUnit({
      {t:"Yes, and he should also tell the agent his account password to speed it up", why:"Real support staff don’t need his password. He keeps it to himself."},
      {t:"Only if the agent first asks for payment by gift card", why:"Gift-card payment is a scam sign, not a sign of real support."}
    ]},
-   {id:"t1u7-q43", lesson:"t1u7-l11", level:1, q:"Ana’s laptop stopped working 14 months after she bought it. The shop says the maker’s one-year warranty has ended. What should she check?", options:[
+   {id:"t1u7-q43", lesson:"t1u7-l11", level:1, q:"Ana’s laptop stopped working 14 months after she bought it. The store says the maker’s one-year warranty has ended. What should she check?", options:[
      {t:"Her country’s legal rights for faulty goods, from its consumer organization", ok:true, why:"Many countries give buyers rights that last longer than the maker’s warranty, whatever the warranty says. In the EU, for example, the seller must give at least two years."},
      {t:"Nothing: once the warranty ends, she has no rights", why:"Legal rights often continue after the maker’s warranty ends."},
-     {t:"The shop’s 30-day return policy", why:"Fourteen months is far past a return period. Her legal rights for faulty goods are a separate thing."},
+     {t:"The store’s 30-day return policy", why:"Fourteen months is far past a return period. Her legal rights for faulty goods are a separate thing."},
      {t:"Whether she can buy an extended warranty now, to cover this fault after all", why:"Extended warranties don’t cover faults that already happened."}
    ]},
    {id:"t1u7-q44", lesson:"t1u7-l11", level:3, q:"Mei wants to factory reset her Windows laptop to fix stubborn problems. Which preparation matters most?", options:[

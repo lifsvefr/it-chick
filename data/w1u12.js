@@ -77,7 +77,7 @@ ICA.addUnit({
       "You choose what to share. Pick moments you are comfortable writing about, and keep the hardest memories for later, or never. If a painful memory comes up, it is fine to stop and do something else. Talking with someone you trust can help. Examples are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Moment: the day I lost my sister’s bracelet at the beach.\nQuestion: Why did she forgive me so fast, when I still haven’t forgiven myself?\n\nMoment: the first meal I cooked for my in-laws.\nQuestion: What was I really trying to prove with that soup?\n\nMoment: an old radio I took from my uncle’s shop when it closed.\nQuestion: Why do I keep a radio that doesn’t work?", label:"Three example moments and questions"},
+      {ex:"Moment: the day I lost my sister’s bracelet at the beach.\nQuestion: Why did she forgive me so fast, when I still haven’t forgiven myself?\n\nMoment: the first meal I cooked for my in-laws.\nQuestion: What was I really trying to prove with that soup?\n\nMoment: an old radio I took from my uncle’s store when it closed.\nQuestion: Why do I keep a radio that doesn’t work?", label:"Three example moments and questions"},
       {list:["**Each moment is small:** one day, one meal, one object.","**Each question has no quick answer.** “What was I trying to prove?” could take the whole essay to explore.","If your questions start with “What is the best…” or “Is it good to…,” they may be general opinion questions. Make them about you: “Why did I…?”, “What did I…?”"]}
     ]},
     {h:"Shapes a personal essay can take", body:[
@@ -200,7 +200,7 @@ ICA.addUnit({
     ]},
     {h:"Summary has jobs too", body:[
       "“Show, don’t tell” is too strong as a rule for personal essays. An essay that is all scene is tiring and slow. Summary does four useful jobs:",
-      {list:["**Background:** “My parents ran a small shop for twenty years.”","**Moving through time:** “The next three weeks were quiet.”","**Habits and repeated events:** “Every Sunday, my uncle called at exactly noon.”","**Joining scenes:** a sentence or two that carries readers from one moment to the next."]},
+      {list:["**Background:** “My parents ran a small store for twenty years.”","**Moving through time:** “The next three weeks were quiet.”","**Habits and repeated events:** “Every Sunday, my uncle called at exactly noon.”","**Joining scenes:** a sentence or two that carries readers from one moment to the next."]},
       {ex:"[Summary] For the rest of that fall, I sat by the radiator and said as little as I could.\n[Scene] Then, one Thursday in November, the teacher handed back our essays, and mine had only one word written on it.", label:"Summary leading into a scene"},
       "Notice the words that signal each speed. Summary uses words like “for the rest of,” “every Sunday,” “usually,” “for years.” A scene starts with a specific time: “one Thursday,” “at six in the morning,” “then.”"
     ]},
@@ -323,8 +323,8 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Reflection: what it means now ===================== */
   {id:"w1u12-l3", title:"Reflection: what it means now", minutes:65,
-   hook:{q:"Chidi’s essay is about the summer his family’s shop closed. Which ending is strongest?", options:["“And that summer taught me, more than anything else in my life, that hard work always pays off in the end.”","“In conclusion, life has its ups and downs, and as I learned that summer, we must all accept them.”","“The building sells phones now. I still can’t decide if my father failed, or knew when to stop.”"], answer:2,
-     reveal:"**The ending about the building that sells phones.** It returns to a real place, says what is true now, and shows Chidi still thinking. The first ending gives a lesson that the story doesn’t prove: the shop closed despite hard work. The “in conclusion” ending could end any essay at all. This lesson shows how to write reflection that grows out of your story."},
+   hook:{q:"Chidi’s essay is about the summer his family’s store closed. Which ending is strongest?", options:["“And that summer taught me, more than anything else in my life, that hard work always pays off in the end.”","“In conclusion, life has its ups and downs, and as I learned that summer, we must all accept them.”","“The building sells phones now. I still can’t decide if my father failed, or knew when to stop.”"], answer:2,
+     reveal:"**The ending about the building that sells phones.** It returns to a real place, says what is true now, and shows Chidi still thinking. The first ending gives a lesson that the story doesn’t prove: the store closed despite hard work. The “in conclusion” ending could end any essay at all. This lesson shows how to write reflection that grows out of your story."},
    goals:["Tell apart the you in the story and the you who is writing","Use four kinds of reflection: then, now, still wondering and something larger","Replace a tacked-on moral with honest thinking","Place reflection where it helps: at the start, in the middle or at the end"],
    learn:[
     {h:"Two of you in every personal essay", body:[

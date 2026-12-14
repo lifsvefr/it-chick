@@ -37,7 +37,7 @@ ICA.addUnit({
         ["Situation","Active footprint","Passive footprint"],
         ["Amara posts a photo of her new bakery","The photo, the caption and the tags","The time, her phone model, and maybe the location saved inside the photo"],
         ["Kenji searches for knee exercises","Nothing he chose to publish","The searches, the pages he opened, and a guess that his knee hurts"],
-        ["Lucía looks at cribs in an online shop but doesn’t buy","Nothing","The products she viewed, how long she looked, and a guess that she is expecting a baby"],
+        ["Lucía looks at cribs in an online store but doesn’t buy","Nothing","The products she viewed, how long she looked, and a guess that she is expecting a baby"],
         ["Tomás joins a running club’s chat group","His name, number and messages","Who he talks to, how often, and from where"]
       ]},
       {key:"Your active footprint is what you say. Your passive footprint is what can be seen and guessed. For most people, the passive part is much larger."},
@@ -53,7 +53,7 @@ ICA.addUnit({
         ["Observed","Pages and products viewed, taps, location, device type, [[ip-address|IP address]], when you use an app","Recorded automatically while you use the service"],
         ["Inferred","“Probably a parent”, “interested in running”, “likely to move soon”","Worked out from the first two kinds, usually by software"]
       ]},
-      "The word **inferred** means “worked out from other facts”. The inferred row surprises most people. You never told a shop you were expecting a baby, but a pattern of purchases can suggest it. Inferences can also be wrong, and you usually can’t see them. This is one reason the laws in Lesson 6 let you ask what an organization holds about you.",
+      "The word **inferred** means “worked out from other facts”. The inferred row surprises most people. You never told a store you were expecting a baby, but a pattern of purchases can suggest it. Inferences can also be wrong, and you usually can’t see them. This is one reason the laws in Lesson 6 let you ask what an organization holds about you.",
       {fig:'<svg viewBox="0 0 340 304"><defs><marker id="t1u5l1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="87" y="32" text-anchor="middle">Provided</text><text class="s" x="87" y="54" text-anchor="middle">you type or upload it</text><text class="s" x="87" y="74" text-anchor="middle">name, posts, photos</text><rect class="d-gold" x="174" y="8" width="158" height="86" rx="10" stroke-width="2"/><text x="253" y="32" text-anchor="middle">Observed</text><text class="s" x="253" y="54" text-anchor="middle">recorded as you use it</text><text class="s" x="253" y="74" text-anchor="middle">pages, taps, location</text><path class="d-ink" d="M87 94 L140 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><path class="d-ink" d="M253 94 L200 136" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-rose" x="40" y="140" width="260" height="70" rx="10" stroke-width="2"/><text x="170" y="164" text-anchor="middle">Inferred</text><text class="s" x="170" y="186" text-anchor="middle">guesses that software</text><text class="s" x="170" y="202" text-anchor="middle">works out from both</text><path class="d-ink" d="M170 210 L170 236" stroke-width="2" marker-end="url(#t1u5l1b)"/><rect class="d-panel" x="8" y="240" width="324" height="56" rx="10" stroke-width="2"/><text class="s" x="170" y="262" text-anchor="middle">“probably a parent” · “likes running”</text><text class="s" x="170" y="282" text-anchor="middle">can be wrong, and you rarely see them</text></svg>', alt:"Two boxes at the top: Provided data, which you type or upload, such as your name, posts and photos; and Observed data, recorded as you use a service, such as pages, taps and location. Arrows from both lead to a third box: Inferred data, guesses that software works out from both. Below it, examples: “probably a parent”, “likes running”. They can be wrong, and you rarely see them.", cap:"Three kinds of personal data. The guesses at the bottom are made from the other two."},
       {ex:"Priya installs a free fitness app. In one week it records these things.\nProvided: her email address and her age.\nObserved: her step counts, her running routes, and the times she opens the app.\nInferred: she runs early in the morning near one park, and is “likely interested in sports nutrition”.\nThe running routes alone show roughly where she lives, because they start and end at her home.", label:"Worked example: one free app, one week", mono:true},
       {h:"Your turn 2"},
@@ -70,7 +70,7 @@ ICA.addUnit({
       "**People-search sites** are the kind of data broker you can see. Type a name, and they sell a report with addresses, phone numbers and relatives. Most data brokers have no direct relationship with you. You’ve never heard of them, never signed up, and can’t easily see what they hold.",
       "Most people-search sites let you ask them to remove your listing for free (Lesson 11 shows the steps). The FTC warns that listings can come back when public records change, so check again every few months.",
       {h:"Old accounts are part of your footprint too"},
-      "A shop or forum you used years ago may still hold your name, email address, password and order history. If that company is hacked, your old details can leak. Closing accounts you no longer use makes your footprint smaller. Download anything you want to keep first.",
+      "A store or forum you used years ago may still hold your name, email address, password and order history. If that company is hacked, your old details can leak. Closing accounts you no longer use makes your footprint smaller. Download anything you want to keep first.",
       {h:"Your turn 3"},
       "Search for yourself, the way a stranger would. Use a **private window**: a browser window that doesn’t use your history or your sign-ins, so the results aren’t tailored to you. Lesson 3 explains private windows in detail.",
       {ol:[
@@ -92,7 +92,7 @@ ICA.addUnit({
       {list:[
         "**“I have nothing to hide.”** Privacy isn’t about hiding wrongdoing. It is about choosing who knows your address, your health, your money and where your children go to school.",
         "**“Deleting a post deletes it.”** It may already have been copied, screenshotted or shared. Treat anything public as possibly permanent.",
-        "**“Only social media collects data.”** Shops, apps, cars, smart TVs and loyalty cards do too.",
+        "**“Only social media collects data.”** Stores, apps, cars, smart TVs and loyalty cards do too.",
         "**“It’s hopeless, so why bother?”** A few settings (Lessons 3 to 5) cut a lot of collection. You don’t need to be perfect to be much better protected."
       ]},
       {key:"You can’t erase your footprint, but you can make it smaller and choose more of what goes into it. The next lesson shows how tracking adds to it, with code you run yourself."}
@@ -104,7 +104,7 @@ ICA.addUnit({
       {t:"The time of day she usually opens her banking app", b:1, why:"Recorded automatically as she uses the app: passive."},
       {t:"Her profile photo on a professional networking site", b:0, why:"She chose to upload it: active."},
       {t:"The location stored inside a photo she sent by email", b:1, why:"She chose to send the photo, but the hidden location data came along without her choosing it: passive."},
-      {t:"A list of products she looked at but didn’t buy", b:1, why:"Looking isn’t publishing. The shop recorded it as a side effect: passive."},
+      {t:"A list of products she looked at but didn’t buy", b:1, why:"Looking isn’t publishing. The store recorded it as a side effect: passive."},
       {t:"A comment she posted in a parents’ group", b:0, why:"A post she chose to write: active."}
     ]},
     {id:"t1u5-l1-x9", after:1, type:"sort", q:"A cooking app holds these facts about Dmitri. Sort each one by where it came from.", buckets:["Provided (he typed or uploaded it)","Observed (recorded as he used the app)","Inferred (worked out by the app)"], items:[
@@ -146,7 +146,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · How tracking follows you ===================== */
   {id:"t1u5-l6", title:"How tracking follows you", minutes:85,
-   hook:{q:"A shop sends you a marketing email. How can it know whether you opened it?", options:["It can’t know that","A tiny, invisible image in the email reports back when it loads","Your email provider sends the shop a list of readers","Only if you agree to send a read receipt"], answer:1, reveal:"Often through a **tracking pixel**: a tiny, usually invisible image. When your email app downloads it, the shop’s computer learns that this email was opened, and when. It is one of several ways your [[passive-footprint|passive footprint]] grows. In this lesson you set and delete a cookie with two lines of code, and see what your own browser tells every website it visits."},
+   hook:{q:"A store sends you a marketing email. How can it know whether you opened it?", options:["It can’t know that","A tiny, invisible image in the email reports back when it loads","Your email provider sends the store a list of readers","Only if you agree to send a read receipt"], answer:1, reveal:"Often through a **tracking pixel**: a tiny, usually invisible image. When your email app downloads it, the store’s computer learns that this email was opened, and when. It is one of several ways your [[passive-footprint|passive footprint]] grows. In this lesson you set and delete a cookie with two lines of code, and see what your own browser tells every website it visits."},
    goals:[
      "Explain what a tracker is, and how scripts from other companies get onto the pages you visit",
      "Set, read and delete a cookie in the Web Lab, and explain first-party and third-party cookies",
@@ -191,15 +191,15 @@ ICA.addUnit({
       "**Expected:** `Cookies: ` with nothing after it. The browser has deleted the cookie. Clearing cookies in your browser’s settings does the same thing for many sites at once.",
       {h:"First-party and third-party cookies"},
       "The cookie you made belongs to the site in the address bar. That is a [[first-party-cookie|first-party cookie]]. First-party cookies do useful jobs, such as keeping you signed in or remembering your cart.",
-      "A [[third-party-cookie|third-party cookie]] is set by a **different** company whose code is on the page, such as an ad network. Suppose the same ad network’s script is on a news site, a shop and a recipe blog. Its cookie goes back to the ad network from all three. So the ad network sees one browser visiting all three sites, and can link the visits into one profile.",
-      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t1u5l1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="10" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="33" text-anchor="middle">News site</text><text class="s" x="78" y="51" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="84" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="107" text-anchor="middle">Online shop</text><text class="s" x="78" y="125" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="158" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="181" text-anchor="middle">Recipe blog</text><text class="s" x="78" y="199" text-anchor="middle">loads tracker code</text><rect class="d-gold" x="196" y="56" width="136" height="104" rx="10" stroke-width="2"/><text x="264" y="84" text-anchor="middle">Ad network</text><text class="s" x="264" y="108" text-anchor="middle">reads the same</text><text class="s" x="264" y="126" text-anchor="middle">cookie on all</text><text class="s" x="264" y="144" text-anchor="middle">three sites</text><path class="d-ink" d="M148 37 L192 82" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 111 L192 111" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 185 L192 140" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M264 160 L264 226" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-rose" x="8" y="232" width="324" height="92" rx="10" stroke-width="2"/><text x="170" y="256" text-anchor="middle">One profile for one browser</text><text class="s" x="170" y="278" text-anchor="middle">read health news · viewed running shoes</text><text class="s" x="170" y="296" text-anchor="middle">and saved vegetarian recipes</text><text class="s" x="170" y="314" text-anchor="middle">guess: “fitness fan, aged 25–34?”</text><path class="d-ink" d="M170 324 L170 350" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-sage" x="40" y="354" width="260" height="38" rx="10" stroke-width="2"/><text x="170" y="378" text-anchor="middle">Shoe ads follow you to new sites</text></svg>', alt:"Three websites (a news site, an online shop and a recipe blog) each load code from the same ad network. The ad network reads the same cookie on all three sites. It links the visits into one profile for one browser, with a guess about the person’s interests and age. Then it shows shoe ads on other sites.", cap:"One company’s code on many sites can link your visits into a single profile."}
+      "A [[third-party-cookie|third-party cookie]] is set by a **different** company whose code is on the page, such as an ad network. Suppose the same ad network’s script is on a news site, a store and a recipe blog. Its cookie goes back to the ad network from all three. So the ad network sees one browser visiting all three sites, and can link the visits into one profile.",
+      {fig:'<svg viewBox="0 0 340 400"><defs><marker id="t1u5l1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="10" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="33" text-anchor="middle">News site</text><text class="s" x="78" y="51" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="84" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="107" text-anchor="middle">Online store</text><text class="s" x="78" y="125" text-anchor="middle">loads tracker code</text><rect class="d-lup" x="8" y="158" width="140" height="54" rx="10" stroke-width="2"/><text x="78" y="181" text-anchor="middle">Recipe blog</text><text class="s" x="78" y="199" text-anchor="middle">loads tracker code</text><rect class="d-gold" x="196" y="56" width="136" height="104" rx="10" stroke-width="2"/><text x="264" y="84" text-anchor="middle">Ad network</text><text class="s" x="264" y="108" text-anchor="middle">reads the same</text><text class="s" x="264" y="126" text-anchor="middle">cookie on all</text><text class="s" x="264" y="144" text-anchor="middle">three sites</text><path class="d-ink" d="M148 37 L192 82" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 111 L192 111" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M148 185 L192 140" stroke-width="2" marker-end="url(#t1u5l1a)"/><path class="d-ink" d="M264 160 L264 226" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-rose" x="8" y="232" width="324" height="92" rx="10" stroke-width="2"/><text x="170" y="256" text-anchor="middle">One profile for one browser</text><text class="s" x="170" y="278" text-anchor="middle">read health news · viewed running shoes</text><text class="s" x="170" y="296" text-anchor="middle">and saved vegetarian recipes</text><text class="s" x="170" y="314" text-anchor="middle">guess: “fitness fan, aged 25–34?”</text><path class="d-ink" d="M170 324 L170 350" stroke-width="2" marker-end="url(#t1u5l1a)"/><rect class="d-sage" x="40" y="354" width="260" height="38" rx="10" stroke-width="2"/><text x="170" y="378" text-anchor="middle">Shoe ads follow you to new sites</text></svg>', alt:"Three websites (a news site, an online store and a recipe blog) each load code from the same ad network. The ad network reads the same cookie on all three sites. It links the visits into one profile for one browser, with a guess about the person’s interests and age. Then it shows shoe ads on other sites.", cap:"One company’s code on many sites can link your visits into a single profile."}
     ]},
     {h:"Pixels, fingerprints and sign-ins", body:[
       "Cookies are only one way to track. Here are three more.",
       {h:"Tracking pixels"},
       "A [[tracking-pixel|tracking pixel]] is a tiny image, usually 1 pixel wide and invisible. Here is one, in the HTML of a marketing email. You don’t need to type it.",
       {code:'<img src="https://shop.example/open.gif?id=8841" width="1" height="1" alt="">', lang:"html", label:"A tracking pixel inside an email"},
-      "`<img>` shows an image. `src` says where to download it from. The `?id=8841` part is a label that the shop gave to **this one email**, sent to you. When your email app downloads the image, the shop’s computer records: “email 8841 was opened, at this time, from this [[ip-address|IP address]]”. The width and height of 1 make it a single dot that you never notice.",
+      "`<img>` shows an image. `src` says where to download it from. The `?id=8841` part is a label that the store gave to **this one email**, sent to you. When your email app downloads the image, the store’s computer records: “email 8841 was opened, at this time, from this [[ip-address|IP address]]”. The width and height of 1 make it a single dot that you never notice.",
       {h:"Device fingerprinting"},
       "[[fingerprinting|Device fingerprinting]] stores nothing on your device. Instead, a script reads many small details that your browser shares with every site anyway: screen size, language, time zone, fonts, browser version. Each detail is shared by millions of people. The **combination** can be unusual enough to pick out one device, like recognizing a person by height, coat, walk and voice together. Clearing cookies doesn’t remove a fingerprint.",
       {h:"Your turn 3"},
@@ -250,11 +250,11 @@ ICA.addUnit({
     {id:"t1u5-l1-x5", after:4, type:"order", q:"Put the steps of behavioral ad targeting in order, from the first visit to the ad.", items:[
       {t:"Ana reads an article about hiking on a news site", why:"Everything starts with a visit to a site that carries an ad company’s code."},
       {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The tracker on the page sees the visit and what it was about."},
-      {t:"She later looks at walking boots on a shop that uses the same ad company", why:"The same company sees the same ID on another site."},
+      {t:"She later looks at walking boots in an online store that uses the same ad company", why:"The same company sees the same ID on another site."},
       {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"Visits are linked and a guess is made."},
       {t:"A boot ad appears when she visits a third, unrelated site", why:"The profile is used to choose the ad: this is behavioral targeting."}
     ]},
-    {id:"t1u5-l1-x8", after:4, type:"explain", q:"Rahul looks at running shoes on an online shop. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The shop, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
+    {id:"t1u5-l1-x8", after:4, type:"explain", q:"Rahul looks at running shoes on an online store. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The store, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
    ],
    apply:{intro:"Use what you learned on your own devices: stop email pixels from reporting back, and look at the cookies one real site has stored.", tasks:[
      {t:"Stop email images loading by themselves", how:{
@@ -676,7 +676,7 @@ ICA.addUnit({
       {h:"Three words to know"},
       {list:[
         "**Data subject:** you, the person the data is about.",
-        "[[data-controller|Data controller]]: the organization that decides why and how your data is used, such as the shop, app or employer. You use your rights by contacting the controller.",
+        "[[data-controller|Data controller]]: the organization that decides why and how your data is used, such as the store, app or employer. You use your rights by contacting the controller.",
         "**Processing:** anything done with data: collecting, storing, using, sharing, deleting."
       ]},
       "The GDPR protects people in the EU. It also applies to organizations outside the EU that offer goods or services to people in the EU, or follow their behavior online. That is why websites far from Europe show cookie choices and offer tools to download your data."
@@ -685,7 +685,7 @@ ICA.addUnit({
       "Under the GDPR, an organization needs one of six legal reasons, called its [[lawful-basis|lawful basis]], for each use of your data:",
       {list:[
         "your **consent**;",
-        "a **contract** with you (a shop needs your address to deliver what you bought);",
+        "a **contract** with you (a store needs your address to deliver what you bought);",
         "a **legal obligation** (keeping tax records);",
         "protecting someone’s **vital interests**, meaning their life (a medical emergency);",
         "a **public task** (a public office doing its job);",
@@ -701,7 +701,7 @@ ICA.addUnit({
       ]},
       {key:"You can withdraw consent at any time, and the GDPR says withdrawing must be as easy as giving it."},
       {h:"Your turn 1"},
-      "Withdraw one consent you no longer want. Find a marketing email you didn’t ask for, from a shop or service you know (not a suspicious one).",
+      "Withdraw one consent you no longer want. Find a marketing email you didn’t ask for, from a store or service you know (not a suspicious one).",
       {ol:[
         "Scroll to the very bottom of the email and tap **Unsubscribe** (some say **Manage preferences** or **Email settings**).",
         "If a page opens, confirm. Don’t enter a password: unsubscribing never needs one.",
@@ -753,7 +753,7 @@ ICA.addUnit({
       "Find the data-protection authority for the country where you live, using the steps above. Open its website.",
       "**Expected:** an official site (often with a government address) with pages for the public. Write down the authority’s name, and whether it has a complaint form or template letters. If your country has no authority, write down the name of its consumer-protection office instead.",
       {h:"Your turn 3"},
-      "A shop keeps sending Mei marketing texts. Write two or three sentences she could send to object to direct marketing. Don’t name a law, so the message works in any country. A model answer comes after the next two questions."
+      "A store keeps sending Mei marketing texts. Write two or three sentences she could send to object to direct marketing. Don’t name a law, so the message works in any country. A model answer comes after the next two questions."
     ]},
     {h:"Common misconceptions", body:[
       "**Check your answer to Your turn 3.** A model answer: “Please stop using my personal data for direct marketing, and stop sending me marketing messages. My phone number is (number). Please confirm when this is done.” Yours should say **what** to stop (marketing), give enough detail to **find** her (her number), and ask for **confirmation**.",
@@ -780,7 +780,7 @@ ICA.addUnit({
       ["Kenji wants to see everything a gym holds about him","Right of access","Access gives him a copy of his data and how it’s used."],
       ["A credit agency lists a debt Ana already paid","Right to rectification","Rectification is for correcting wrong data."],
       ["Tomás wants an old account’s data deleted","Right to erasure","Erasure applies when data is no longer needed, among other grounds."],
-      ["Mei is tired of a shop using her data for marketing emails","Right to object","Objection to direct marketing must always be respected."],
+      ["Mei is tired of a store using her data for marketing emails","Right to object","Objection to direct marketing must always be respected."],
       ["Hana wants her listening history moved to a new music service","Right to data portability","Portability covers the data she provided. She gets it in a reusable format, or it is sent to another provider."]
     ]},
     {id:"t1u5-l3-x5", after:2, type:"mcq", q:"Fatima asks a social network to erase all her data. It deletes her profile and posts but keeps her payment records for several years. Under the GDPR, is that allowed?", options:[
@@ -795,10 +795,10 @@ ICA.addUnit({
       {t:"She must pay a lawyer before using it", why:"Built-in download tools are self-service and free."},
       {t:"Downloading her data deletes it from the service", why:"Download and deletion are separate. Downloading gives her a copy."}
     ]},
-    {id:"t1u5-l3-x9", after:3, type:"mcq", q:"Kwame lives outside the EU and the UK. A shop has ignored his request to delete his account for three months. Where should he look first for help?", options:[
+    {id:"t1u5-l3-x9", after:3, type:"mcq", q:"Kwame lives outside the EU and the UK. A store has ignored his request to delete his account for three months. Where should he look first for help?", options:[
       {t:"The website of his country’s data-protection authority", ok:true, why:"Right. The authority enforces the law where he lives. Its site explains his rights, and many have a complaint form for organizations that ignore requests."},
       {t:"The European Commission, because the GDPR covers everyone", why:"The GDPR covers people in the EU. Outside it, his own country’s law and authority apply, if there is one."},
-      {t:"The shop’s Data Protection Officer, by paying a fee to speed things up", why:"Using rights is normally free. He has already asked the shop; now he needs the office that enforces the law."},
+      {t:"The store’s Data Protection Officer, by paying a fee to speed things up", why:"Using rights is normally free. He has already asked the store; now he needs the office that enforces the law."},
       {t:"A website that offers to delete his data for him for a fee", why:"Paid services aren’t needed to use your own rights, and some are scams."}
     ]}
    ],
@@ -868,7 +868,7 @@ ICA.addUnit({
       {ex:"Subject: Data access request\n\nHello,\nI am making a request under Article 15 of the GDPR. Please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 1: GDPR or UK GDPR", mono:true},
       {ex:"Subject: Request for a copy of my personal data\n\nHello,\nUnder the data-protection law that applies to me, please send me a copy of the personal data you hold about me. Please also tell me why you use it, who it has been shared with, how long it will be kept, and its source.\nAccount email: priya@example.com\nThank you,\nPriya", label:"Version 2: any country", mono:true},
       {h:"Your turn 3"},
-      "Write a request of your own, in a notes app or as an email draft. Choose a smaller organization that has your data, such as a gym, a club, a school or a shop. Use version 2 if you aren’t sure which law applies. Change the details so they fit you. A checklist to compare with comes after the next question."
+      "Write a request of your own, in a notes app or as an email draft. Choose a smaller organization that has your data, such as a gym, a club, a school or a store. Use version 2 if you aren’t sure which law applies. Change the details so they fit you. A checklist to compare with comes after the next question."
     ]},
     {h:"What happens next", body:[
       "**Check your answer to Your turn 3.** Your request should have all five: a clear **subject line**; a request for a **copy** of your data; the four extras (**why**, **who** it was shared with, **how long**, **where from**); details to **find you**; and a **date** noted for your records. Send it only if you really want the data.",
@@ -1013,7 +1013,7 @@ ICA.addUnit({
     ]},
     {id:"t1u5-l4-x9", after:4, type:"sort", q:"Sort each plan: fine as described, or not fine as described?", buckets:["Fine as described","Not fine as described"], items:[
       {t:"A bakery uses an Unsplash photo on its menu, without a credit line", b:0, why:"The Unsplash license allows business use and doesn’t require credit."},
-      {t:"A shop adds a hit song from the radio to its video ad, with the singer credited", b:1, why:"Credit isn’t permission. Music in an ad needs a license from the owners."},
+      {t:"A store adds a hit song from the radio to its video ad, with the singer credited", b:1, why:"Credit isn’t permission. Music in an ad needs a license from the owners."},
       {t:"Mei adds a track from a video app’s own sound library to a video she posts on that app", b:0, why:"The library’s music is licensed for use on that app."},
       {t:"Tomás copies a photo from a news website into his club’s newsletter", b:1, why:"The photo is protected. He needs permission, or an image with a license that allows it."},
       {t:"Ana hands in her friend’s essay as her own, with her friend’s permission", b:1, why:"Permission doesn’t fix plagiarism. Presenting someone else’s work as your own is dishonest, whatever the copyright position."},
@@ -1423,11 +1423,11 @@ ICA.addUnit({
       {t:"The right to object", why:"Objecting asks the site to stop some uses. First she wants to find out what it holds."},
       {t:"The right to erasure", why:"Erasure asks for deletion in certain cases. Kerstin first wants to see what the site holds."}
     ]},
-    {id:"t1u5-cp06", lesson:"t1u5-l6", level:2, q:"Esi opens a marketing email from a clothing shop but doesn’t click anything. An hour later the shop emails again: “Still thinking about it?” How did the shop most likely know she opened the first email?", options:[
-      {t:"Her email provider sold the shop a list of opened emails", why:"The shop doesn’t need anyone’s help. Its own email can report back when it is opened."},
+    {id:"t1u5-cp06", lesson:"t1u5-l6", level:2, q:"Esi opens a marketing email from a clothing store but doesn’t click anything. An hour later the store emails again: “Still thinking about it?” How did the store most likely know she opened the first email?", options:[
+      {t:"Her email provider sold the store a list of opened emails", why:"The store doesn’t need anyone’s help. Its own email can report back when it is opened."},
       {t:"A hidden tracking pixel in the email loaded when she opened it", ok:true, why:"A tracking pixel is a tiny, usually invisible image. When it loads, it tells its owner the email was opened, on which device and when."},
       {t:"Device fingerprinting read her inbox", why:"Fingerprinting combines details a browser reveals to recognize a device. It can’t read your inbox."},
-      {t:"A third-party cookie on her phone told the shop", why:"Cookies are stored by websites in a browser. Opening an email is reported by a tracking pixel inside it."}
+      {t:"A third-party cookie on her phone told the store", why:"Cookies are stored by websites in a browser. Opening an email is reported by a tracking pixel inside it."}
     ]},
     {id:"t1u5-cp07", lesson:"t1u5-l4", level:2, q:"Femi wants a piece by a composer who died over 200 years ago in his video. The only recording he likes was made last year by a modern orchestra. Which plan avoids a copyright problem?", options:[
       {t:"Use last year’s recording, because the music is in the public domain", why:"The composition is old enough to be public domain, but a new recording of it can have its own copyright."},
@@ -1441,11 +1441,11 @@ ICA.addUnit({
       {t:"Delete his phone’s advertising ID", why:"That changes how ads are personalized. It doesn’t stop apps sending notifications."},
       {t:"Use private browsing for all of his online shopping", why:"Private browsing affects what the device keeps after a session. It doesn’t stop app notifications."}
     ]},
-    {id:"t1u5-cp09", lesson:"t1u5-l7", level:3, q:"Adwoa blocks third-party cookies and opens a private window. Then she signs in to her account on a shopping site and browses for an hour. Can the shop link what she viewed to her?", options:[
+    {id:"t1u5-cp09", lesson:"t1u5-l7", level:3, q:"Adwoa blocks third-party cookies and opens a private window. Then she signs in to her account on a shopping site and browses for an hour. Can the store link what she viewed to her?", options:[
       {t:"No, because private browsing hides her from websites", why:"Private browsing only stops her device keeping the session. Websites still see what she does."},
       {t:"No, because blocking third-party cookies stops all tracking", why:"Blocking third-party cookies closes one door. Signing in still tells the site exactly who she is."},
-      {t:"Only if she buys something", why:"Once she is signed in, the shop can record what she views on its own site, whether she buys or not."},
-      {t:"Yes, because signing in tells the shop who she is", ok:true, why:"Signing in identifies her on any device, so the shop can record what she views on its own site. Private windows and cookie blocking don’t hide that."}
+      {t:"Only if she buys something", why:"Once she is signed in, the store can record what she views on its own site, whether she buys or not."},
+      {t:"Yes, because signing in tells the store who she is", ok:true, why:"Signing in identifies her on any device, so the store can record what she views on its own site. Private windows and cookie blocking don’t hide that."}
     ]},
     {id:"t1u5-cp10", lesson:"t1u5-l3", level:3, q:"Imani signs up to a pharmacy app. A marketing box is already checked and says: “You must accept marketing emails to get home delivery.” What is true under the GDPR?", options:[
       {t:"This is valid consent, because she can uncheck the box", why:"Valid consent needs a clear action from her. A box checked in advance doesn’t count."},
@@ -1489,7 +1489,7 @@ ICA.addUnit({
         ["Held by others","Data brokers, people-search sites, friends’ posts, public records","Opt-out requests; ask friends before tagging; data-protection rights"]
       ]},
       "A quick footprint audit: search your name (in a private window) with and without your town, and search your email address and phone number. Check image results too. Then run the privacy checkup in your main accounts (see {{privacy-settings}}).",
-      "Old accounts are a hidden part of your footprint. A forum or shop you used years ago still holds your details, and could be breached (see {{data-breach}}). Closing accounts you no longer use, after downloading anything you want to keep, reduces that risk.",
+      "Old accounts are a hidden part of your footprint. A forum or store you used years ago still holds your details, and could be breached (see {{data-breach}}). Closing accounts you no longer use, after downloading anything you want to keep, reduces that risk.",
       "Children have footprints before they can choose: photos and stories shared by parents, schools and clubs. Asking before posting about others, especially children, is a simple courtesy that protects them.",
       "Your footprint also grows through other people: friends tag you in photos, colleagues mention you, and organizations publish lists that include your name. You can ask people not to tag you, and most platforms let you review tags before they appear on your profile."
      ],
@@ -2147,7 +2147,7 @@ ICA.addUnit({
      {t:"An ad for hiking boots on an article about mountain trails", ok:true, why:"The ad matches the page content, not a profile of the reader."},
      {t:"An ad for the exact boots you viewed last week, shown on a news site", why:"That uses your history: behavioral."},
      {t:"An ad based on a guess that you’re a new parent", why:"An inference from your profile: behavioral."},
-     {t:"An ad shown because you visited a shop yesterday", why:"Based on your past behavior: behavioral."}
+     {t:"An ad shown because you visited a store yesterday", why:"Based on your past behavior: behavioral."}
    ]},
    {id:"t1u5-q07", lesson:"t1u5-l1", level:3, q:"Amara never told a website she was pregnant, but she starts seeing baby-product ads after browsing vitamins and loose clothing. What does this show?", options:[
      {t:"Companies can infer sensitive facts she never shared", ok:true, why:"They work them out from patterns of behavior. Inferred data is calculated from observed data; it can be sensitive and sometimes wrong."},
@@ -2241,17 +2241,17 @@ ICA.addUnit({
      {t:"Yes, if the privacy policy explains the marketing", why:"Explaining it doesn’t turn a box someone else checked into a clear action by the person."},
      {t:"Only if the company is based inside the EU", why:"The GDPR can apply to companies outside the EU too, and a pre-checked box isn’t valid either way."}
    ]},
-   {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"A furniture shop keeps Kenji’s address so it can deliver the sofa he bought. Which lawful basis is that?", options:[
-     {t:"Contract", ok:true, why:"The shop needs his address to do what it agreed with him: deliver the sofa."},
+   {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"A furniture store keeps Kenji’s address so it can deliver the sofa he bought. Which lawful basis is that?", options:[
+     {t:"Contract", ok:true, why:"The store needs his address to do what it agreed with him: deliver the sofa."},
      {t:"Consent", why:"He didn’t need to check a box for this. Delivering what he bought is part of the contract."},
      {t:"Vital interests", why:"Vital interests means protecting someone’s life, as in a medical emergency."},
-     {t:"Public task", why:"Public task is for public offices doing their official work, not a shop’s delivery."}
+     {t:"Public task", why:"Public task is for public offices doing their official work, not a store’s delivery."}
    ]},
-   {id:"t1u5-q23", lesson:"t1u5-l3", level:3, q:"Kenji objects to a shop using his data for direct marketing. The shop says it has a “legitimate interest” in marketing and will continue. Under the GDPR, who is right?", options:[
+   {id:"t1u5-q23", lesson:"t1u5-l3", level:3, q:"Kenji objects to a store using his data for direct marketing. The store says it has a “legitimate interest” in marketing and will continue. Under the GDPR, who is right?", options:[
      {t:"Kenji: objections to direct marketing must always be respected", ok:true, why:"Article 21(3) says once you object to direct marketing, the data must no longer be used for it."},
-     {t:"The shop: legitimate interests always override objections to marketing", why:"For direct marketing, the objection is absolute."},
+     {t:"The store: legitimate interests always override objections to marketing", why:"For direct marketing, the objection is absolute."},
      {t:"Neither; objections only apply to government bodies", why:"The right to object applies to companies too."},
-     {t:"The shop, if it sends fewer emails", why:"Reducing marketing isn’t enough; it must stop for that purpose."}
+     {t:"The store, if it sends fewer emails", why:"Reducing marketing isn’t enough; it must stop for that purpose."}
    ]},
    {id:"t1u5-q24", lesson:"t1u5-l9", level:2, q:"When skimming a privacy policy, which search word is most useful for finding out whether your data is sold?", options:[
      {t:"sell", ok:true, why:"Searching for “sell” (and “share”) finds the sections on selling or sharing data."},
@@ -2268,7 +2268,7 @@ ICA.addUnit({
    {id:"t1u5-q26", lesson:"t1u5-l3", level:2, q:"Which example shows that the right to erasure is not absolute?", options:[
      {t:"After an account closes, a bank keeps records the law requires", ok:true, why:"The law requires it to keep some transaction records. Legal obligations are an exception to erasure."},
      {t:"A gym deletes an unused account when the member asks", why:"That’s erasure working normally."},
-     {t:"A shop sends a copy of a customer’s data", why:"That’s the right of access, not erasure."},
+     {t:"A store sends a copy of a customer’s data", why:"That’s the right of access, not erasure."},
      {t:"A company corrects a wrong address", why:"That’s rectification."}
    ]},
    {id:"t1u5-q27", lesson:"t1u5-l9", level:3, q:"Oluwaseun’s access request is ignored for two months with no extension notice. What’s the appropriate next step under the GDPR?", options:[
@@ -2393,11 +2393,11 @@ ICA.addUnit({
      {t:"Closing it deletes every copy of what he posted, everywhere online, at once", why:"Posts may already have been copied or archived elsewhere."},
      {t:"Forums sell old accounts after five years by law", why:"There’s no such law. The risk is that the details are still stored."}
    ]},
-   {id:"t1u5-q47", lesson:"t1u5-l6", level:2, q:"Esi wants shops to stop learning when she opens their marketing emails. Which setting helps most?", options:[
+   {id:"t1u5-q47", lesson:"t1u5-l6", level:2, q:"Esi wants stores to stop learning when she opens their marketing emails. Which setting helps most?", options:[
      {t:"Make her email app ask before showing images from outside the email", ok:true, why:"Tracking pixels report back only when the image loads. If images don’t load, the pixel can’t report."},
      {t:"Block third-party cookies in her browser", why:"The pixel loads in her email app, so a browser cookie setting doesn’t stop it."},
      {t:"Delete her phone’s advertising ID", why:"That stops apps linking ad activity. It doesn’t stop an image in an email loading."},
-     {t:"Read her email in a private window", why:"The image still loads in a private window, and the shop still learns that the email was opened."}
+     {t:"Read her email in a private window", why:"The image still loads in a private window, and the store still learns that the email was opened."}
    ]},
    {id:"t1u5-q48", lesson:"t1u5-l6", level:1, q:"A script sets a cookie with `max-age=0`. What happens to that cookie?", options:[
      {t:"The browser deletes it straight away", ok:true, why:"`max-age` is how many seconds to keep the cookie. Zero means remove it now."},
@@ -2477,7 +2477,7 @@ ICA.addUnit({
      {t:"A copy of his passport, sent before they ask", why:"Send ID only if they ask, through their official channel, and only as much as needed."},
      {t:"The name of his lawyer", why:"No lawyer is needed to use your own rights."}
    ]},
-   {id:"t1u5-q61", lesson:"t1u5-l4", level:2, q:"Kenji downloads a photo from a free stock photo site for his shop’s website. What should he check?", options:[
+   {id:"t1u5-q61", lesson:"t1u5-l4", level:2, q:"Kenji downloads a photo from a free stock photo site for his store’s website. What should he check?", options:[
      {t:"That site’s own license page, because stock sites set their own rules", ok:true, why:"Many stock sites use their own license, not Creative Commons. It says what business use and credit it needs."},
      {t:"Nothing: free stock photos are in the public domain", why:"Free to download isn’t public domain. The photos are licensed under the site’s rules."},
      {t:"Only whether it shows a © symbol", why:"Copyright is automatic. A missing symbol tells him nothing."},
@@ -2509,7 +2509,7 @@ ICA.addUnit({
    ]},
    {id:"t1u5-q66", lesson:"t1u5-l11", level:1, q:"Which of these is sextortion?", options:[
      {t:"Someone threatens to send intimate images to your family unless you pay", ok:true, why:"Sextortion is blackmail with intimate images, real or fake."},
-     {t:"A shop pressures you to pay with a countdown timer that keeps restarting", why:"That is false urgency, a dark pattern."},
+     {t:"A store pressures you to pay with a countdown timer that keeps restarting", why:"That is false urgency, a dark pattern."},
      {t:"Someone posts your home address after an argument", why:"That is doxxing."},
      {t:"A fake profile uses your photos and name", why:"That is impersonation."}
    ]}

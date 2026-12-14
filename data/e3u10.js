@@ -14,7 +14,7 @@ ICA.addUnit({
     "Say “instead of” with ～かわりに, compare with ～に[比]{くら}べて, and show degree with ～ほど and ～くらい",
     "Deny part of an idea with ～わけではない, say “no need” with ～ことはない, use ～ものだ for what is natural, advisable or remembered, and check facts with ～っけ",
     "Describe tendencies and signs with ～っぽい, ～がち and ～[気味]{ぎみ}",
-    "Use respectful and humble language in shops, on the phone, with visitors and in requests",
+    "Use respectful and humble language in stores, on the phone, with visitors and in requests",
     "Describe states and manner with ～まま, ～っぱなし, ～ずに, ～とおりに and ～ふりをする, and say “no choice but” and “I’m sure” with ～しかない, ～に[違]{ちが}いない and ～に[決]{き}まっている",
     "Link events and set a range or focus with ～たとたん, ～ついでに, ～て以来, ～から～にかけて, ～を中心に and ～に[関]{かん}して",
     "Weigh a result against expectations with ～わりに and ～にしては, and go further than ～だけでなく with ～ばかりか"
@@ -81,7 +81,7 @@ ICA.addUnit({
               lead:"You already know ～てもいいです (you may). Without いいです, the て-form + も means “even if” or “even though”: whatever happens in the first half, the second half stays the same."
             },
             {
-              ex:"雨が[降]{ふ}っても、サッカーの[練習]{れんしゅう}はあります。\nEven if it rains, there is football practice.\n\n高くても、この[辞書]{じしょ}を買います。\nEven if it’s expensive, I’ll buy this dictionary.\n\n[薬]{くすり}を飲んでも、[熱]{ねつ}が下がりません。\nEven though I’ve taken medicine, my fever won’t go down.",
+              ex:"雨が[降]{ふ}っても、サッカーの[練習]{れんしゅう}はあります。\nEven if it rains, there is soccer practice.\n\n高くても、この[辞書]{じしょ}を買います。\nEven if it’s expensive, I’ll buy this dictionary.\n\n[薬]{くすり}を飲んでも、[熱]{ねつ}が下がりません。\nEven though I’ve taken medicine, my fever won’t go down.",
               label:"～ても"
             }
           ]
@@ -168,7 +168,7 @@ ICA.addUnit({
                 ["Pattern", "Meaning", "Example"],
                 ["何を～ても", "whatever", "何を着ても、よく[似合]{にあ}いますね。\nWhatever you wear, it suits you."],
                 ["だれに～ても", "whoever", "だれに聞いても、答えは同じでした。\nWhoever I asked, the answer was the same."],
-                ["いつ～ても", "whenever", "いつ[来]{き}ても、この店は[混]{こ}んでいます。\nWhenever I come, this shop is crowded."]
+                ["いつ～ても", "whenever", "いつ[来]{き}ても、この店は[混]{こ}んでいます。\nWhenever I come, this store is crowded."]
               ]
             },
             "**たとえ** in front of ～ても adds weight. It is like saying “even if” with emphasis: たとえ[反対]{はんたい}されても、[留学]{りゅうがく}します (Even if they’re against it, I’m going to study abroad). たとえ doesn’t change the grammar; it warns the listener that a ～ても is coming."
@@ -1183,7 +1183,7 @@ ICA.addUnit({
         {book:"imabi", where:"Lesson “After II” (～て以来)", note:"For reference when you want more examples."}
       ],
       hook:{
-        q:"In a sweet shop you see the label 「[最中]{もなか}」. In a sentence like 「[会議]{かいぎ}の[最中]{さいちゅう}に電話が[鳴]{な}った」, the same two kanji are read さいちゅう. What is a もなか?",
+        q:"In a store that sells Japanese sweets, you see the label 「[最中]{もなか}」. In a sentence like 「[会議]{かいぎ}の[最中]{さいちゅう}に電話が[鳴]{な}った」, the same two kanji are read さいちゅう. What is a もなか?",
         options:["A crisp wafer filled with sweet bean paste", "A light midday meal", "A kind of green tea", "A summer festival"],
         answer:0,
         reveal:"**A crisp wafer filled with sweet bean paste.** Read もなか, [最中]{もなか} is a traditional Japanese sweet. Read さいちゅう, it means “right in the middle of”: [会議]{かいぎ}の[最中]{さいちゅう}に電話が[鳴]{な}った (the phone rang in the middle of the meeting). This lesson covers ～[最中]{さいちゅう}に and three more time patterns: ～たびに (every time), ～たとたん (the moment that) and ～て以来 (ever since)."
@@ -1849,7 +1849,7 @@ ICA.addUnit({
           {
             t:"For…, considering…",
             how:[
-              "Write two ～わりに sentences: one about a shop or a meal, one about a person.",
+              "Write two ～わりに sentences: one about a store or a meal, one about a person.",
               "Write one ～にしては sentence of praise for someone (… にしては、[上手]{じょうず}だ).",
               "Model: あの店は[値段]{ねだん}のわりに、[量]{りょう}が多い。[弟]{おとうと}はよく食べるわりに、[細]{ほそ}い。マリアさんは日本語を始めて半年にしては、[漢字]{かんじ}がよく読める。",
               "Check yours. わりに follows a noun + の, a verb or an adjective. にしては follows nouns and verbs, never adjectives. The result is different from what you would expect."
@@ -1960,7 +1960,7 @@ ICA.addUnit({
           body:[
             "For an **equal** comparison, use A は B くらい～ (also written ぐらい):",
             {
-              ex:"弟は父くらい[背]{せ}が高くなりました。\nMy younger brother has grown as tall as my father.\n\nこのパンは、お店のパンと同じくらいおいしいです。\nThis bread is just as good as bread from a shop.",
+              ex:"弟は父くらい[背]{せ}が高くなりました。\nMy younger brother has grown as tall as my father.\n\nこのパンは、お店のパンと同じくらいおいしいです。\nThis bread is just as good as bread from a store.",
               label:"～くらい: as … as"
             },
             "と同じくらい (“about the same as”) is very common. くらい and ぐらい mean the same in all the uses in this lesson; both are correct."
@@ -2175,7 +2175,7 @@ ICA.addUnit({
           id:"e3u10-l3-x10",
           after:9,
           type:"type",
-          q:"Kaito baked bread. Type the missing word: 「かいとさんのパンは、お店のパンと同じ（　）おいしいです。」 (“Kaito’s bread is just as good as bread from a shop.”)",
+          q:"Kaito baked bread. Type the missing word: 「かいとさんのパンは、お店のパンと同じ（　）おいしいです。」 (“Kaito’s bread is just as good as bread from a store.”)",
           answer:["くらい", "ぐらい"],
           wrongs:[
             {v:"ほど", why:"ほど means “as … as” only with a negative (not as … as). For a positive “just as good as”, use くらい."},
@@ -2183,7 +2183,7 @@ ICA.addUnit({
           ],
           why:"同じくらい (or ぐらい) + an adjective means “just as … as”. A positive “as … as” takes くらい.",
           hint:"The sentence is positive, and 同じ comes just before the gap.",
-          book:"Write the missing word: かいとさんのパンは、お店のパンと同じ（　）おいしいです。(Kaito’s bread is just as good as bread from a shop.)"
+          book:"Write the missing word: かいとさんのパンは、お店のパンと同じ（　）おいしいです。(Kaito’s bread is just as good as bread from a store.)"
         },
         {
           id:"e3u10-l3-x3",
@@ -3303,7 +3303,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l12",
-      title:"Keigo in real life: shops, phone calls and visitors",
+      title:"Keigo in real life: stores, phone calls and visitors",
       minutes:60,
       read:[
         {
@@ -3327,11 +3327,11 @@ ICA.addUnit({
           "さん is never used on the phone"
         ],
         answer:0,
-        reveal:"**Ms. Ono is her colleague, and to an outsider she lowers her own side.** In keigo, your own company is “inside” (ウチ) when you talk to someone outside it (ソト). So the receptionist drops さん and uses humble おります. This lesson puts keigo to work in shops, on the phone, with visitors and in requests."
+        reveal:"**Ms. Ono is her colleague, and to an outsider she lowers her own side.** In keigo, your own company is “inside” (ウチ) when you talk to someone outside it (ソト). So the receptionist drops さん and uses humble おります. This lesson puts keigo to work in stores, on the phone, with visitors and in requests."
       },
       goals:[
         "Recognize and use more respectful and humble verbs, and the pattern お～です",
-        "Follow and use keigo in shops, on the phone, with visitors and in announcements",
+        "Follow and use keigo in stores, on the phone, with visitors and in announcements",
         "Make requests at several levels of politeness, from ～てください to お～いただけないでしょうか"
       ],
       learn:[
@@ -3386,7 +3386,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"In shops and restaurants",
+          h:"In stores and restaurants",
           body:[
             "**Answers to Your turn 1.** 1 いつお[越]{こ}しになりますか。 (いらっしゃいますか and お見えになりますか also work.) 2 [明日]{あした}、[社長]{しゃちょう}にお目にかかります。 3 [田中]{たなか}さんをご[存]{ぞん}じですか。 4 このカタログを[差]{さ}し上げます。 1 and 3 are the client’s actions, so respectful; 2 and 4 are yours, so humble.",
             {
@@ -3405,9 +3405,9 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Shop phrases that bend the rules",
+          h:"Store phrases that bend the rules",
           body:[
-            "You will also hear shop phrases such as 「こちら、カレーになります」 for 「カレーでございます」 and 「千円からお[預]{あず}かりします」 for 「千円お[預]{あず}かりします」. They are very common, but many people and guides criticize them as “part-time-job keigo” (バイト[敬語]{けいご}). You don’t need to copy them: ～でございます and 千円お[預]{あず}かりします are always safe."
+            "You will also hear store phrases such as 「こちら、カレーになります」 for 「カレーでございます」 and 「千円からお[預]{あず}かりします」 for 「千円お[預]{あず}かりします」. They are very common, but many people and guides criticize them as “part-time-job keigo” (バイト[敬語]{けいご}). You don’t need to copy them: ～でございます and 千円お[預]{あず}かりします are always safe."
           ]
         },
         {
@@ -3488,7 +3488,7 @@ ICA.addUnit({
           h:"Climbing the ladder: ～ていただく and お～いただく",
           body:[
             "Step 3, ～ていただけますか, is the potential of humble いただく: “could I receive the favor of…?”.",
-            "**Step 4 uses a new form: お + ます stem + いただけますか.** Put お in front of the ます stem instead of using the て-form: 待って → お待ちいただけますか, [貸]{か}して → お[貸]{か}しいただけますか. It asks for the same favor, more formally; shops and offices use it all day. Many する-verbs take ご instead: ご[記入]{きにゅう}いただけますか (could you fill it in?).",
+            "**Step 4 uses a new form: お + ます stem + いただけますか.** Put お in front of the ます stem instead of using the て-form: 待って → お待ちいただけますか, [貸]{か}して → お[貸]{か}しいただけますか. It asks for the same favor, more formally; stores and offices use it all day. Many する-verbs take ご instead: ご[記入]{きにゅう}いただけますか (could you fill it in?).",
             "**Step 5 softens step 4** with a negative question and でしょうか: お待ちいただけないでしょうか. The て-form can take the same ending, too: [撮]{と}っていただけないでしょうか is also very polite, just a little less formal than お[撮]{と}りいただけないでしょうか.",
             "For a bigger request, add a cushion phrase ([[kushion-kotoba]]) in front: [恐]{おそ}れ入りますが、こちらにお名前をご[記入]{きにゅう}いただけますか (Excuse me, could you write your name here?).",
             "The steps are a guide, not a rule: tone, the size of the request and your relationship matter too. With friends, the top steps sound cold or even sarcastic."
@@ -3582,19 +3582,19 @@ ICA.addUnit({
           id:"e3u10-l12-x1",
           after:4,
           type:"type",
-          q:"A waiter brings the menu. Type the very polite word a shop uses instead of です: 「こちらがメニュー（　）。」",
+          q:"A waiter brings the menu. Type the very polite word a store uses instead of です: 「こちらがメニュー（　）。」",
           answer:"でございます",
           hint:"The very polite です, from the restaurant model.",
           wrongs:[
             {
               v:"になります",
-              why:"「～になります」 is very common in shops, but it is often criticized as “part-time-job keigo”. The safe standard form is でございます."
+              why:"「～になります」 is very common in stores, but it is often criticized as “part-time-job keigo”. The safe standard form is でございます."
             },
-            {v:"です", why:"です is polite, but shops and hotels use the very polite でございます."},
+            {v:"です", why:"です is polite, but stores and hotels use the very polite でございます."},
             {v:"でござる", why:"ござる is old-fashioned and isn’t used like this today. The form is でございます."}
           ],
           why:"でございます is the very polite です ([丁寧語]{ていねいご}): こちらがメニューでございます.",
-          book:"Write the very polite word a shop uses instead of です: こちらがメニュー（　）。"
+          book:"Write the very polite word a store uses instead of です: こちらがメニュー（　）。"
         },
         {
           id:"e3u10-l5-x5",
@@ -4128,7 +4128,7 @@ ICA.addUnit({
             t:"Left as it is",
             how:[
               "Write two ～たまま sentences about things you sometimes do with something still on, open or unfinished.",
-              "Write one ～っぱなし sentence, as a housemate or family member might complain to you (… がつけっぱなしだよ).",
+              "Write one ～っぱなし sentence, as a roommate or family member might complain to you (… がつけっぱなしだよ).",
               "Write one ～ずに sentence about something you did without something else (… を使わずに, … を食べずに).",
               "Model: よくメガネをかけたまま[寝]{ね}てしまいます。[窓]{まど}を開けたまま出かけたこともあります。「また[冷蔵庫]{れいぞうこ}が開けっぱなしだよ！」[今朝]{けさ}は朝ごはんを食べずに会社に行きました。",
               "Check yours. Use the た-form + まま and the ます stem + っぱなし. ない changes to ずに, with せずに and [来]{こ}ずに. A sentence can’t end in a request with ～ずに."
@@ -4213,7 +4213,7 @@ ICA.addUnit({
               lead:"First, a building block. [[shika-nai|しか]] means “only”, but it always comes with a **negative** verb: literally “nothing except”."
             },
             {
-              ex:"[財布]{さいふ}に、百円しかありません。\nI only have a hundred yen in my wallet.\n\nこの店では、[現金]{げんきん}しか使えません。\nThis shop only takes cash.\n\n[昨日]{きのう}は三時間しか[寝]{ね}ていません。\nI only slept three hours last night.",
+              ex:"[財布]{さいふ}に、百円しかありません。\nI only have a hundred yen in my wallet.\n\nこの店では、[現金]{げんきん}しか使えません。\nThis store only takes cash.\n\n[昨日]{きのう}は三時間しか[寝]{ね}ていません。\nI only slept three hours last night.",
               label:"しか～ない: only"
             },
             "しか replaces が and を, like さえ (Lesson 2). It comes after other particles: 日本でしか買えない (you can only buy it in Japan). だけ also means “only”, but with a positive verb: 百円だけあります. しか～ない adds the feeling “and that’s not enough”. だけ is neutral."
@@ -4239,7 +4239,7 @@ ICA.addUnit({
               ol:[
                 "I only have ten minutes. ([十分]{じゅっぷん})",
                 "Only Kaito came. (かいとさん)",
-                "The shop is closed. There’s no choice but to come back tomorrow. (店が[閉]{し}まっている, [明日]{あした}また[来]{く}る)"
+                "The store is closed. There’s no choice but to come back tomorrow. (店が[閉]{し}まっている, [明日]{あした}また[来]{く}る)"
               ]
             },
             "The answers are at the start of the next part."
@@ -4267,7 +4267,7 @@ ICA.addUnit({
           h:"A firm guess or an “obviously”",
           body:[
             {
-              ex:"[部屋]{へや}の電気がついている。トビーさんは、まだ起きているに[違]{ちが}いない。\nThe light is on in his room. Toby must still be awake.\n\nあの店は、いつも[行列]{ぎょうれつ}ができている。おいしいに[違]{ちが}いない。\nThere’s always a line at that shop. It must be good.\n\n一万円でブランドのバッグ？にせものに[決]{き}まってるよ。\nA designer bag for ten thousand yen? It’s obviously a fake.\n\n毎日[練習]{れんしゅう}しているんだから、[上手]{じょうず}になるに[決]{き}まっています。\nYou practice every day, so of course you’ll get better.",
+              ex:"[部屋]{へや}の電気がついている。トビーさんは、まだ起きているに[違]{ちが}いない。\nThe light is on in his room. Toby must still be awake.\n\nあの店は、いつも[行列]{ぎょうれつ}ができている。おいしいに[違]{ちが}いない。\nThere’s always a line at that store. It must be good.\n\n一万円でブランドのバッグ？にせものに[決]{き}まってるよ。\nA designer bag for ten thousand yen? It’s obviously a fake.\n\n毎日[練習]{れんしゅう}しているんだから、[上手]{じょうず}になるに[決]{き}まっています。\nYou practice every day, so of course you’ll get better.",
               label:"Being sure"
             },
             "Polite forms: ～に[違]{ちが}いありません, ～に[決]{き}まっています. ～に[違]{ちが}いない sounds a little written; in conversation people often say きっと～と思う, or ～に[決]{き}まってる."
@@ -4406,7 +4406,7 @@ ICA.addUnit({
           id:"e3u10-l6-x8",
           after:8,
           type:"match",
-          q:"Four housemates guess whether Toby is in his room. Match each sentence to how sure the speaker sounds.",
+          q:"Four roommates guess whether Toby is in his room. Match each sentence to how sure the speaker sounds.",
           pairs:[
             ["トビーさんは[部屋]{へや}にいるかもしれない。", "maybe", "～かもしれない: only a possibility."],
             ["トビーさんは[部屋]{へや}にいるでしょう。", "probably", "～でしょう: a fair guess."],
@@ -4582,7 +4582,7 @@ ICA.addUnit({
               lead:"Noun + [[ni-kanshite|に[関]{かん}して]] means “about”, “concerning”. It is a more formal relative of について. Before a noun, it becomes に[関]{かん}する."
             },
             {
-              ex:"この[件]{けん}に[関]{かん}して、ご質問があれば、メールでお[願]{ねが}いします。\nIf you have any questions about this matter, please email us.\n\n[市役所]{しやくしょ}で、[防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}をもらった。\nI got some leaflets on disaster preparedness at the city office.\n\n[料金]{りょうきん}に[関]{かん}しては、[受付]{うけつけ}にお問い[合]{あ}わせください。\nFor questions about fees, please ask at reception.",
+              ex:"この[件]{けん}に[関]{かん}して、ご質問があれば、メールでお[願]{ねが}いします。\nIf you have any questions about this matter, please email us.\n\n[市役所]{しやくしょ}で、[防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}をもらった。\nI got some flyers on disaster preparedness at the city office.\n\n[料金]{りょうきん}に[関]{かん}しては、[受付]{うけつけ}にお問い[合]{あ}わせください。\nFor questions about fees, please ask at reception.",
               label:"～にかんして・～にかんする"
             }
           ]
@@ -4770,7 +4770,7 @@ ICA.addUnit({
           id:"e3u10-l7-x10",
           after:9,
           type:"type",
-          q:"Type the missing words for a formal leaflet title: 「[防災]{ぼうさい}（　）[資料]{しりょう}」 (“Materials on disaster preparedness”)",
+          q:"Type the missing words for a formal flyer title: 「[防災]{ぼうさい}（　）[資料]{しりょう}」 (“Materials on disaster preparedness”)",
           answer:["にかんする", "についての", "にかんしての"],
           wrongs:[
             {v:"にかんして", why:"に[関]{かん}して goes before a verb phrase. Before a noun, use に[関]{かん}する."},
@@ -4778,7 +4778,7 @@ ICA.addUnit({
           ],
           why:"Noun + に[関]{かん}する + noun: [防災]{ぼうさい}に[関]{かん}する[資料]{しりょう}. It is the formal way to say “about” before a noun (についての is the everyday one).",
           hint:"Before a noun like [資料]{しりょう}, the form ends in る.",
-          book:"Write the missing words for a formal leaflet title: 防災（ぼうさい）（　）資料（しりょう）(Materials on disaster preparedness)"
+          book:"Write the missing words for a formal flyer title: 防災（ぼうさい）（　）資料（しりょう）(Materials on disaster preparedness)"
         },
         {
           id:"e3u10-l7-x6",
@@ -5304,12 +5304,12 @@ ICA.addUnit({
     },
     {
       id:"keigo-in-practice",
-      title:"Keigo in practice: shops, phone calls, visitors and requests",
+      title:"Keigo in practice: stores, phone calls, visitors and requests",
       aka:[
         "keigo in real life",
         "business Japanese",
         "phone Japanese",
-        "shop Japanese",
+        "customer service Japanese",
         "お～です",
         "お～いただく",
         "～ていただけますか",
@@ -5326,10 +5326,10 @@ ICA.addUnit({
         "manual keigo"
       ],
       tags:["japanese", "grammar", "n3", "politeness", "keigo"],
-      summary:"Keigo at N3 in the situations where you meet it: more special verbs, お～です, set phrases in shops and restaurants, a model business phone call, visitors and station announcements, a ladder of requests, and the slips to avoid.",
+      summary:"Keigo at N3 in the situations where you meet it: more special verbs, お～です, set phrases in stores and restaurants, a model business phone call, visitors and station announcements, a ladder of requests, and the slips to avoid.",
       levels:{
         starter:[
-          "Keigo is not only for formal speeches. You hear it every day in shops (いらっしゃいませ, 少々お待ちください), on the phone (はい、〇〇でございます), at work and in announcements (まもなく電車が[参]{まい}ります).",
+          "Keigo is not only for formal speeches. You hear it every day in stores (いらっしゃいませ, 少々お待ちください), on the phone (はい、〇〇でございます), at work and in announcements (まもなく電車が[参]{まい}ります).",
           "The rule from Unit 7 still holds: **respectful** forms ([尊敬語]{そんけいご}) for what others do, **humble** forms ([謙譲語]{けんじょうご}) for what you and your side do.",
           "Useful new forms: お見えになる and お[越]{こ}しになる (they come), お目にかかる (I meet you), [差]{さ}し上げる (I give), お待ちです (they are waiting).",
           "For requests, there is a ladder: 待って → 待ってください → 待っていただけますか → お待ちいただけないでしょうか. Each step adds respect and distance.",
@@ -5347,7 +5347,7 @@ ICA.addUnit({
             ]
           },
           "**お～です** (お待ちです, お持ちですか, お急ぎですか) is a respectful way to describe the other person’s state. It is a regular pattern, like お～になる: Tae Kim’s guide teaches it as “お + stem + です”, and IRODORI Pre-Intermediate teaches it in Lesson 12.",
-          "**Shops.** [何名様]{なんめいさま}ですか, ご注文はお[決]{き}まりですか, かしこまりました, お待たせいたしました, ～でございます. Common shop phrases such as 「～になります」 and 「～からお[預]{あず}かりします」 are often criticized as “part-time-job keigo”; the safe standard forms are ～でございます and 千円お[預]{あず}かりします.",
+          "**Stores.** [何名様]{なんめいさま}ですか, ご注文はお[決]{き}まりですか, かしこまりました, お待たせいたしました, ～でございます. Common store phrases such as 「～になります」 and 「～からお[預]{あず}かりします」 are often criticized as “part-time-job keigo”; the safe standard forms are ～でございます and 千円お[預]{あず}かりします.",
           "**The phone.** いつもお世話になっております; [松本]{まつもと}はただいま[席]{せき}を外しております (no さん for your colleague to an outsider); お電話いたしましょうか; [伺]{うかが}ってもよろしいでしょうか; [申]{もう}し[伝]{つた}えます.",
           "**Visitors.** お[越]{こ}しいただき、ありがとうございます; [担当]{たんとう}の者が[参]{まい}ります (者 for your side, [方]{かた} for theirs).",
           "**Requests.** ～ていただけますか (humble potential of いただく), ～ていただけませんか (softer), お～いただけますか, お～いただけないでしょうか, with a cushion phrase such as [恐]{おそ}れ入りますが ([[kushion-kotoba]])."
@@ -5358,7 +5358,7 @@ ICA.addUnit({
           "**Potential forms.** ご～できる is the potential of humble ご～する, so 「ご[利用]{りよう}できます」 for customers is a common slip. The guidelines’ fix is ご[利用]{りよう}になれます; ご[利用]{りよう}いただけます is also widely used.",
           "**[参]{まい}る for trains.** 電車が[参]{まい}ります uses [参]{まい}る as [丁重語]{ていちょうご} ([謙譲語]{けんじょうご}Ⅱ): polite to the listeners, raising no one. That is why it can describe a train.",
           "**～させていただく** has spread widely and is often felt to be overused. The guidelines treat it as fitting when you act with the other person’s permission and benefit from it; e1u8 covers this in {{keigo-mistakes}}.",
-          "**Manual keigo.** The set phrases taught in shop and call-center manuals (マニュアル[敬語]{けいご}), such as 「～になります」 for 「～でございます」, are widely discussed and often criticized in Japan. Learners can rely on the standard forms and simply recognize the others."
+          "**Manual keigo.** The set phrases taught in store and call-center manuals (マニュアル[敬語]{けいご}), such as 「～になります」 for 「～でございます」, are widely discussed and often criticized in Japan. Learners can rely on the standard forms and simply recognize the others."
         ]
       },
       related:["polite-speech-basics", "keigo-system", "keigo-mistakes", "emailing-japanese-professors", "giving-and-receiving", "n3-grammar-patterns-2"],

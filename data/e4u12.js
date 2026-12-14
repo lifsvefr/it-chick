@@ -1374,7 +1374,7 @@ ICA.addUnit({
      pro:[
       "**Influence.** Her work is central to the local turn and to debates on the culture of international organizations.",
       "**Critiques.** Some scholars warn that “local” approaches can idealize local actors; others ask how far ethnographic findings generalize. Pair her with quantitative studies of peacekeeping for a full picture.",
-      {tip:"*Peaceland* is a model of how to study an organization’s everyday practices for a dissertation."}
+      {tip:"*Peaceland* is a model of how to study an organization’s everyday practices for a research paper."}
      ]
     },
     related:["liberal-peace-debate","peace-operations","ir-fieldwork"],

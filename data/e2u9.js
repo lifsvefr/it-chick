@@ -303,7 +303,7 @@ ICA.addUnit({
     ]},
     {h:"Labor migration", body:[
       "**Answer to Your turn 1.** Rahim had at least four reasons: the business was failing, his sister’s school costs, a job offer through his cousin, and wanting to see the world. His visa shows only one of them: **work**. The visa category is true, but it tells only part of the story.",
-      "[[labour-migration|Labor migration]] is moving, within a country or across borders, for work. The ILO estimated that 167.7 million international migrants were in the labor force of their destination countries in 2022. That was 4.7% of all workers in the world. About two in three of them (68%) worked in services, such as care, cleaning, shops, hotels and transport.",
+      "[[labour-migration|Labor migration]] is moving, within a country or across borders, for work. The ILO estimated that 167.7 million international migrants were in the labor force of their destination countries in 2022. That was 4.7% of all workers in the world. About two in three of them (68%) worked in services, such as care, cleaning, stores, hotels and transport.",
       "Labor migration covers the whole range of jobs and incomes:",
       {list:[
         "Construction and domestic workers in the Gulf states. They come from Nepal, Bangladesh, India, Pakistan, the Philippines, Kenya and many other countries.",
@@ -503,7 +503,7 @@ ICA.addUnit({
     ]},
     {id:"e2u9-l7-x4", after:5, type:"mcq", q:"A government plans to use a computer program to sort visa applications. Which question reflects a concern raised by critics of border technology?", options:[
       {t:"How can an applicant find out about a mistake and get it corrected?", ok:true, why:"Right. Critics worry that errors by programs are hard to see and hard to challenge, especially for people far from home."},
-      {t:"Will the program make the queue shorter?", why:"That is a point supporters make: faster checks. It isn’t one of the critics’ concerns."},
+      {t:"Will the program make the wait shorter?", why:"That is a point supporters make: faster checks. It isn’t one of the critics’ concerns."},
       {t:"Can the program catch fake documents?", why:"Catching fraud is a benefit supporters point to."},
       {t:"Does the program need electricity?", why:"That is true of any computer and isn’t part of the debate about border technology."}
     ]}
@@ -540,7 +540,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Four time patterns", body:[
-      {lead:"Lessons 3 and 4 sorted moves by reason. The second way to sort them is by their shape over time."},
+      {lead:"Lessons 3 and 4 sorted moves by reason. Another way to sort them is by their shape over time."},
       {list:[
         "**[[temporary-migration|Temporary migration]]**: a stay for a limited period, often tied to a contract, a course or a visa. After it, the person plans to leave.",
         "**[[circular-migration|Circular migration]]**: repeated moves back and forth between places. Examples are seasonal farm work or rotating contracts.",
@@ -1618,10 +1618,10 @@ ICA.addUnit({
       "**Migration studies** looks at why people move from place to place, how they do it, and what happens to them, their families and the places they leave and join. It covers moves within a country as well as across borders, and moves of every length, from a seasonal job to a whole lifetime.",
       "No single subject owns it. Sociologists, geographers, economists, lawyers, political scientists, anthropologists, historians and demographers all study migration, each asking different questions. That mix is a strength: a move that looks like a simple job change to an economist may look like a family strategy to an anthropologist and a question of rights to a lawyer.",
       "The field also studies the words and numbers we use. Who counts as a migrant depends on who is asking, and migration studies helps you notice that.",
-      {key:"Migration studies = many disciplines looking at one very human activity: moving to live somewhere else."}
+      {key:"Migration studies brings many subjects together to look at one very human activity: moving to live somewhere else."}
      ],
      builder:[
-      {table:[["Discipline","Typical focus"],["Sociology","Integration, networks, identity, inequality"],["Geography","Routes, places, distance, cities"],["Economics","Wages, labor markets, remittances, public finances"],["Law","Status, rights, treaties, citizenship"],["Politics and IR","Policy making, borders, cooperation between states"],["Anthropology","Everyday life, culture, family across borders"],["History","Past migrations and how they are remembered"],["Demography","Population size, age structure, measurement"]]},
+      {table:[["Discipline","Typical focus"],["Sociology","Integration, networks, identity, inequality"],["Geography","Routes, places, distance, cities"],["Economics","Wages, labor markets, remittances, public finances"],["Law","Status, rights, treaties, citizenship"],["Politics and international relations","Policy making, borders, cooperation between states"],["Anthropology","Everyday life, culture, family across borders"],["History","Past migrations and how they are remembered"],["Demography","Population size, age structure, measurement"]]},
       "Early landmarks include E. G. Ravenstein’s “laws of migration” (1885, 1889), based on census birthplace data, first British and then from many countries, and W. I. Thomas and Florian Znaniecki’s *The Polish Peasant in Europe and America* (1918–1920). Stephen Castles and Mark Miller’s *The Age of Migration* (first edition 1993; later editions with Hein de Haas) helped define the modern field.",
       "Since the 1990s the field has grown rapidly, with dedicated journals, degree programs and research networks such as IMISCOE in Europe (since 2004), and research centers in Africa, Asia, Latin America and elsewhere. Its main themes include why people move (Unit 10), how states govern movement (Unit 11) and how migrants and societies change each other (Unit 12).",
       "Methods are just as varied. Researchers analyze censuses and large surveys, interview migrants about their life histories, spend months doing fieldwork in neighborhoods, workplaces or along routes, read archives and court decisions, and compare laws across countries. Many projects mix several methods: numbers to show a pattern, interviews to explain it.",
@@ -1683,7 +1683,7 @@ ICA.addUnit({
       ]},
       "The difference isn’t about who suffered more. It decides which laws apply and who is responsible. Refugees are protected by international refugee law; IDPs are mainly the responsibility of their own government.",
       "Most people forced from their homes never cross a border: at the end of 2025, UNHCR counted 68.7 million IDPs out of 117.8 million forcibly displaced people.",
-      {key:"Refugee = crossed a border + meets the 1951 definition. Asylum seeker = claim pending. IDP = displaced but still at home in their own country."}
+      {key:"A refugee has crossed a border and meets the 1951 definition. An asylum seeker’s claim has not been decided yet. An IDP has fled home but is still inside their own country."}
      ],
      builder:[
       "**1951 Convention, Article 1A(2):** a refugee is a person who, “owing to well-founded fear of being persecuted for reasons of race, religion, nationality, membership of a particular social group or political opinion, is outside the country of his nationality and is unable or, owing to such fear, is unwilling to avail himself of the protection of that country”. The **1967 Protocol** removed the original time limit (events before 1951) and the optional limit to Europe.",
@@ -1802,9 +1802,9 @@ ICA.addUnit({
      starter:[
       "The words we use for people who move shape how we think about them.",
       {list:[
-        "**“Illegal” vs “irregular”.** An act, such as crossing a border without permission, can break a law. A person can’t *be* illegal. Researchers, the UN and many newsrooms say “irregular” or “undocumented”.",
-        "**“Expat” vs “migrant”.** The two words describe the same move, but “expat” is often used for wealthier people from richer countries.",
-        "**“Refugee” vs “migrant”.** Refugees have a specific legal status. Calling everyone “migrants”, or everyone “refugees”, blurs important differences."
+        "**“Illegal” or “irregular”?** An act, such as crossing a border without permission, can break a law. A person can’t *be* illegal. Researchers, the UN and many newsrooms say “irregular” or “undocumented”.",
+        "**“Expat” or “migrant”?** The two words describe the same move, but “expat” is often used for wealthier people from richer countries.",
+        "**“Refugee” or “migrant”?** Refugees have a specific legal status. Calling everyone “migrants”, or everyone “refugees”, blurs important differences."
       ]},
       "A good habit is to put the person first: “a person with irregular status”, “a woman seeking asylum”.",
       {key:"Describe the situation, not the person: status can change, people remain people."}
@@ -1986,7 +1986,7 @@ ICA.addUnit({
      {t:"About 17 million", why:"Far too low: Germany alone hosted about 16.8 million international migrants in 2024."},
      {t:"About 304 million", why:"That is UN DESA’s figure for all international migrants in 2024, including children and people not working."},
      {t:"About 1 billion", why:"Far too high: there were 304 million international migrants in all in 2024."}]},
-   {id:"e2u9-q51", lesson:"e2u9-l2", level:3, q:"Kwame leaves after his shop is burned in an attack on his ethnic group. He also hopes to earn more abroad. Where would most researchers place his move on the scale from choice to force?", options:[
+   {id:"e2u9-q51", lesson:"e2u9-l2", level:3, q:"Kwame leaves after his store is burned in an attack on his ethnic group. He also hopes to earn more abroad. Where would most researchers place his move on the scale from choice to force?", options:[
      {t:"Near the force end, while noting his own choices and hopes", ok:true, why:"Right. The attack pushed him strongly, and the scale lets researchers show both the force and his own decisions."},
      {t:"At the choice end, because he also wants to earn more money abroad", why:"His hope for higher pay doesn’t cancel the violence that pushed him."},
      {t:"It can’t be placed, because he has two reasons", why:"The scale exists for cases like this: most moves combine choice and force."},

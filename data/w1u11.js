@@ -111,7 +111,7 @@ ICA.addUnit({
     ]},
     {h:"Watch yourself read", body:[
       {h:"Your turn 3"},
-      "This week, open one web page you need anyway: a bus timetable, a recipe, a product page or an opening-hours page. Before you start, write down your question. Then notice how you read. On paper, note:",
+      "This week, open one web page you need anyway: a bus schedule, a recipe, a product page or an opening-hours page. Before you start, write down your question. Then notice how you read. On paper, note:",
       {ol:["Where did your eyes go first?","Did you read any paragraph from start to end? Which one, and why?","Which pattern was closest: F, layer cake, spotted or commitment?","How long did it take to find the answer?","What one change would have made the answer faster to find?"]},
       "What people often notice is at the start of the next part."
     ]},
@@ -175,7 +175,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
-      {t:"Check one page you look after", how:["Choose a web page, a club page, a shop listing or a profile you write or help with.","Read only the title and the first two sentences. Do they answer the reader’s main question?","Find and cut one piece of marketese. Replace it with a fact.","Break one long paragraph into short ones, or into a list."]},
+      {t:"Check one page you look after", how:["Choose a web page, a club page, a store listing or a profile you write or help with.","Read only the title and the first two sentences. Do they answer the reader’s main question?","Find and cut one piece of marketese. Replace it with a fact.","Break one long paragraph into short ones, or into a list."]},
       {t:"Notice your own reading", how:["Do Your turn 3 on two different pages: one with clear headings and one without.","Note which pattern you used on each."]},
       {t:"Reflect", how:["Which habit from this lesson would help your own writing most?","Did any page make you read every word? What made you do it?"]}
      ],
@@ -308,7 +308,7 @@ ICA.addUnit({
       "To apply, ",
       {t:"click here", flag:true, why:"It is generic and doesn’t say where it goes."},
       ". You can ",
-      {t:"check the bus timetable", flag:false, why:"It says where the link goes."},
+      {t:"check the bus schedule", flag:false, why:"It says where the link goes."},
       " before you travel. For prices, ",
       {t:"read more", flag:true, why:"It is generic. “Read more” about what?"},
       ". ",
@@ -380,7 +380,7 @@ ICA.addUnit({
       {list:["**The title** is the task, in the words people use.","**The summary** gives the two rules most people need.","**The top task comes first,** then prices, then less common details.","**Each heading says what is under it,** so a reader with one question can jump to the answer.","Your page may group things differently. Check your heading map: could a visitor find the price at a glance?"]}
     ]},
     {h:"Don’t paste print onto the web", body:[
-      "Many web pages start life as a leaflet, a letter or a report. The Federal Plain Language Guidelines warn against moving print to the web unchanged (Section IV.e, “Repurpose print material for the web”) and against putting everything in PDFs (IV.f, “Avoid PDF overload”).",
+      "Many web pages start life as a flyer, a letter or a report. The Federal Plain Language Guidelines warn against moving print to the web unchanged (Section IV.e, “Repurpose print material for the web”) and against putting everything in PDFs (IV.f, “Avoid PDF overload”).",
       {list:["**A PDF is hard to use on a phone.** The reader has to download it, then zoom and scroll on a small screen. Write the content as a web page, and offer a PDF only when people need to print it.","**Print openings don’t fit the web.** A letter starts “Dear resident.” A report starts with background. A web page starts with the answer.","**Formal phrases waste the best place on the page.** Section IV.h of the guidelines is called “Avoid meaningless formal language.”"]},
       {table:[["Meaningless formal language","What to write instead"],["Welcome to the official website of the Water Office.","(Cut it. Start with the task.)"],["The purpose of this page is to provide information about…","(Cut it. Give the information.)"],["It should be noted that late payments may incur a fee.","If you pay late, you may have to pay a $10 fee."],["Please do not hesitate to contact us.","Questions? Call 555-0142, Monday to Friday."]]}
     ]},
@@ -519,7 +519,7 @@ ICA.addUnit({
       {list:["**The first line** gives what, when and the price (free) before the cut.","**The details** answer the next questions: what to bring, how many, where.","**The thrift store line** answers a question many people have: what happens to the rest?","**One CamelCase hashtag,** and no emoji. A post doesn’t need emoji, but one or two at the end are fine.","Your post may be shorter or warmer. Check it against the rubric."]}
     ]},
     {h:"Newsletters: one email, several short items", body:[
-      "A **[[newsletter]]** is a regular email, or post, to people who asked for it: a club’s monthly news, a shop’s updates, a school’s weekly letter. It is read in an inbox, among many other emails.",
+      "A **[[newsletter]]** is a regular email, or post, to people who asked for it: a club’s monthly news, a store’s updates, a school’s weekly letter. It is read in an inbox, among many other emails.",
       {list:["**The subject line names the most important item,** not only the newsletter’s name. “Riverside News, May: pool closes May 3 to 9” works better than “Riverside News, Issue 42.” Unit 7 covers {{subject-lines-point-first|subject lines}} and the [[email-preview-line|preview line]].","**The most important item comes first.** Many readers stop after one or two items.","**Each item is short:** a headline that tells, two or three sentences, and a link if there is more.","**One main action.** If you want readers to do one thing, such as sign up or vote, make it the easiest thing to find.","**Say why the reader is getting it, and how to stop.** In many countries, the law requires an easy way to unsubscribe from marketing emails, and it builds trust anyway."]}
     ]},
     {h:"Plan a newsletter", body:[
@@ -644,7 +644,7 @@ ICA.addUnit({
     ]},
     {h:"Write for the page, not the picture", body:[
       "The same photo can need different alt text on different pages. Imagine a photo of a woman in a long red coat at a bus stop in the rain, looking at her phone.",
-      {table:[["Where the photo is","Good alt text"],["A news story about a new bus app","A woman checks the bus app on her phone at a bus stop."],["A shop page for the coat","Long red wool coat with a hood, worn with the hood down."],["A weather page about a rainy week","Rain at a city bus stop."],["A blog post whose text already describes the same scene","Empty (`alt=\"\"`): the text already says it."]]},
+      {table:[["Where the photo is","Good alt text"],["A news story about a new bus app","A woman checks the bus app on her phone at a bus stop."],["A store page for the coat","Long red wool coat with a hood, worn with the hood down."],["A weather page about a rainy week","Rain at a city bus stop."],["A blog post whose text already describes the same scene","Empty (`alt=\"\"`): the text already says it."]]},
       "These habits help:",
       {list:["**Don’t start with “Image of” or “Picture of.”** Screen readers already say that it is an image.","**Put the most important information first,** and keep it short: usually a phrase or a sentence or two.","**Use the words in the image** when it shows text, such as a sign or a poster.","**Don’t repeat** the caption or the text next to the image.","**Describe people by what matters on this page.** Mention age, clothes or other features only when they are part of the information."]}
     ]},
@@ -720,7 +720,7 @@ ICA.addUnit({
       ["A swirl in the page border","Decorative","It only looks nice, so it gets an empty alt."],
       ["A photo of the new library entrance, on a page about its opening","Informative","It shows information the page is about."],
       ["A bar chart of rainfall by month","Complex","There is too much data for one sentence."],
-      ["A shop logo with the shop’s name","Image of text","The alt gives the same words."]]},
+      ["A store logo with the store’s name","Image of text","The alt gives the same words."]]},
     {id:"w1u11-l5-x3", after:2, type:"mcq", q:"A thin decorative line separates two sections. What should its alt be?", options:[
       {t:"alt=\"divider\"", why:"Screen reader users would hear “divider” for nothing."},
       {t:"An empty alt: alt=\"\"", ok:true, why:"Screen readers skip it, and nobody misses anything."},

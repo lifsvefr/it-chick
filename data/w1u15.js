@@ -322,7 +322,7 @@ ICA.addUnit({
         "Arash chose his Unit 10 request for a standing desk. His plan was to move the ask to the start (reader and purpose), cut the story about his old office (structure), and check the price (accuracy). These are short extracts.",
         {ex:"Dear Ms. Reyes,\n\nAt my old office we had standing desks, and I found that I felt much better in the afternoons. Since I joined this team, I have had some back pain, which my doctor says is common. I have looked at some options online. I was wondering if it might be possible to perhaps get one.", label:"Before (extract)"},
         {ex:"Dear Ms. Reyes,\n\nCould the team buy one standing desk converter for my desk? The model I found costs $189 and fits our current desks.\n\nI sit for most of the day, and standing for part of it helps my back. Two other people on the team have said they would like to try it too, so we could share it.", label:"After (extract)"},
-        {list:["**Reader and purpose:** the ask is now the first sentence, with a price. Ms. Reyes knows at once what to decide.","**Structure:** the old office story is gone. It explained his feelings, not her decision.","**Words and tone:** “I was wondering if it might be possible to perhaps” became “Could the team.” It is still polite.","**Accuracy:** he checked the price on the shop’s page and wrote it as a number.","**Privacy:** he left out his doctor. “Helps my back” is enough for this reader."]}
+        {list:["**Reader and purpose:** the ask is now the first sentence, with a price. Ms. Reyes knows at once what to decide.","**Structure:** the old office story is gone. It explained his feelings, not her decision.","**Words and tone:** “I was wondering if it might be possible to perhaps” became “Could the team.” It is still polite.","**Accuracy:** he checked the price on the store’s page and wrote it as a number.","**Privacy:** he left out his doctor. “Helps my back” is enough for this reader."]}
       ]},
       {h:"Plan and revise a short notice", body:[
         {h:"Your turn 1"},
@@ -568,12 +568,12 @@ ICA.addUnit({
       {h:"Choose a license", body:[
         {h:"Your turn 1"},
         "In your notes, choose a license for each writer, and give one reason.",
-        {ol:["**Felipe** writes a guide to fixing bicycles. He wants anyone to copy, translate and print it, even a shop that sells it, as long as his name stays on it.","**Noor** posts her poems on a blog. She is happy for people to share them with her name, but she doesn’t want anyone to change the words.","**Dae-jung** may send his story to a magazine next year. For now, he only wants his writing group to read it."]},
+        {ol:["**Felipe** writes a guide to fixing bicycles. He wants anyone to copy, translate and print it, even a store that sells it, as long as his name stays on it.","**Noor** posts her poems on a blog. She is happy for people to share them with her name, but she doesn’t want anyone to change the words.","**Dae-jung** may send his story to a magazine next year. For now, he only wants his writing group to read it."]},
         "Answers are at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
         {list:["**Felipe: CC BY.** It allows copying, changing (translation is a change) and selling, as long as he is credited.","**Noor: CC BY-ND** (or CC BY-NC-ND, if she also doesn’t want anyone to sell them). ND means no changed versions.","**Dae-jung: no license, and no public post.** All rights reserved is the default. Most magazines don’t count sharing with a small private group as publishing, but he should check the magazine’s guidelines."]},
-        "If you chose CC BY-NC for Felipe, check his wish again: he is happy for a shop to sell the guide, and NC would stop that."
+        "If you chose CC BY-NC for Felipe, check his wish again: he is happy for a store to sell the guide, and NC would stop that."
       ]},
       {h:"Magazines, contests and anthologies", body:[
         "Every publication has **[[submission-guidelines|submission guidelines]]**: its rules for what it accepts and how to send it. Read them all before you send anything. They usually cover:",
@@ -814,7 +814,7 @@ ICA.addUnit({
         "Don’t judge by length: more words can mean better details or just padding. And don’t write the task again to get a better result. The timer makes this version show what you now do naturally."
       ]},
       {h:"A model: Priyanka’s two pieces", body:[
-        {ex:"The station is very big and busy. There are many people and many trains. It is noisy and sometimes dirty but I like it. There are shops and cafés. In the morning it is very crowded. It is an important place in my city and I go there every day.", label:"Unit 1 (extract)"},
+        {ex:"The station is very big and busy. There are many people and many trains. It is noisy and sometimes dirty but I like it. There are stores and cafés. In the morning it is very crowded. It is an important place in my city and I go there every day.", label:"Unit 1 (extract)"},
         {ex:"At 7:40 the station floor shakes as the express pulls in. Doors open, and three hundred people walk the same way at once, like water through a gate. Near platform 4, a woman sells sweet tea from a steel urn; her line is longer than the ticket line. If you are new, stand by the clock until the crowd thins. Then follow the yellow signs: everyone else is following the people in front.", label:"Unit 15 (extract)"},
         {table:[["Part","Unit 1 → Unit 15"],["Reader and purpose","2 → 3: now written for a newcomer, with advice"],["Structure and flow","2 → 3: one order, a morning arrival"],["Sentences","2 → 3: varied lengths; each names who does what"],["Words and tone","1 → 3: “big,” “busy,” “many” became exact details"],["Form for the genre","2 → 3: shows the place instead of telling"],["Accuracy and finish","3 → 2: “platform 4” here, “Platform Four” in another part"]]},
         "Her blind comparison: her friend chose the new piece “because I could smell the tea.” Priyanka also noticed that accuracy went down a level. She was writing fast, and she says so. An honest comparison is more convincing than a perfect one."

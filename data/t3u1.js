@@ -175,7 +175,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Chaining and reversing changes ===================== */
   {id:"t3u1-l6", title:"Chaining and reversing percent changes", minutes:75,
-   hook:{q:"A shop raises a price by 50%, then a month later cuts the new price by 50%. Compared with where it started, the price is now…", options:["Back where it started","25% lower than at the start","25% higher than at the start","50% lower than at the start"], answer:1, reveal:"**25% lower.** Start at 100: up 50% is 150. Half of 150 is 75. The cut was 50% of a *bigger* number, so it took off more than the rise added. This lesson shows a simple tool that gets this right every time: the multiplier."},
+   hook:{q:"A store raises a price by 50%, then a month later cuts the new price by 50%. Compared with where it started, the price is now…", options:["Back where it started","25% lower than at the start","25% higher than at the start","50% lower than at the start"], answer:1, reveal:"**25% lower.** Start at 100: up 50% is 150. Half of 150 is 75. The cut was 50% of a *bigger* number, so it took off more than the rise added. This lesson shows a simple tool that gets this right every time: the multiplier."},
    goals:[
      "Turn a percent change into a multiplier, such as 1.10 for a 10% rise and 0.85 for a 15% fall",
      "Apply several changes one after another by multiplying",
@@ -275,7 +275,7 @@ ICA.addUnit({
        "Check: B2 220, B3 198, B4 207.9. In B6 type `=B4/B1-1` and show it as a percentage: 3.95%. That is the total change, and it isn’t 10 − 10 + 5 = 5%."
      ]}, write:"Your three results and the total change"},
      {t:"Check a sale price (optional)", how:[
-       "Find a price with a percent off, in a shop, an advert or an app.",
+       "Find a price with a percent off, in a store, an advert or an app.",
        "Work out the sale price with a multiplier and check it against the one shown.",
        "Then start from the sale price and divide by the multiplier. Do you get back the original price?"
      ], write:"The price, the discount, your two calculations"}
@@ -411,16 +411,16 @@ ICA.addUnit({
       ]},
       "A claim that gives only one of the two leaves out half the picture. A relative change alone hides how big the change is in real units. An absolute change alone hides how big it is *compared with the starting point*.",
       {h:"Your turn 1"},
-      "A small shop’s weekly sales go from 400 to 500. A large shop’s weekly sales go from 20,000 to 21,000. Work out the absolute change and the relative change for each shop. Which shop grew more? Write your answers, then compare with the answers on the next card."
+      "A small store’s weekly sales go from 400 to 500. A large store’s weekly sales go from 20,000 to 21,000. Work out the absolute change and the relative change for each store. Which store grew more? Write your answers, then compare with the answers on the next card."
     ]},
     {h:"Risk is a count out of a group, over a time", body:[
       {h:"Answers to Your turn 1"},
       {table:[
-        ["Shop","Absolute change","Relative change"],
+        ["Store","Absolute change","Relative change"],
         ["Small","500 − 400 = +100","100 ÷ 400 = +25%"],
         ["Large","21,000 − 20,000 = +1,000","1,000 ÷ 20,000 = +5%"]
       ]},
-      "The large shop grew more in sales; the small shop grew more compared with its size. Both are true.",
+      "The large store grew more in sales; the small store grew more compared with its size. Both are true.",
       "In everyday speech “risk” means danger. In statistics, a **risk** is a share of a group: how many people in a group had an outcome during a stated period.",
       "The clearest way to say a risk is as a [[natural-frequency|natural frequency]]: a count out of a round number of people. “20 in every 1,000 people over five years” is the same as 2%. But it is much easier to picture: imagine a crowd of 1,000 and count off 20.",
       {list:[
@@ -615,7 +615,7 @@ ICA.addUnit({
     {id:"t3u1-l3-x3", after:3, type:"match", q:"Match each question to the summary that answers it best.", pairs:[
       ["What does a typical home in this town cost?","The median price","House prices are skewed by a few expensive homes; the median shows the middle of the market."],
       ["How much water will the whole village use?","The mean use per household","Mean × number of households = total, which is what the supply must meet."],
-      ["Which shoe size should a shop stock most of?","The mode","The most common size is the one most customers need."],
+      ["Which shoe size should a store stock most of?","The mode","The most common size is the one most customers need."],
       ["Do the students’ scores vary a lot?","The range (highest minus lowest)","The range describes spread, which no average shows."]
     ]},
     {id:"t3u1-l3-x7", after:3, type:"explain", q:"A council reports that the average (mean) household income in its town is 52,000, but most households a resident knows earn well below that. Explain how both can be true, and which figure you would ask for.", prompt:"Incomes are…", model:"Incomes are skewed: most households earn modest amounts and a few earn very large ones. Those few big values drag the mean upwards, while the median, the income of the middle household, barely moves. So the mean can be above what most households earn, and most can earn “less than the average” without any contradiction. For a question about a typical household, I’d ask for the median, and ideally for both figures and the spread.", points:["Says income data are skewed (a long tail of high values)", "Explains that a few large values pull the mean up", "Says the median is the middle value and barely moves", "Recommends the median for a “typical household” question"]},
@@ -724,7 +724,7 @@ ICA.addUnit({
        "Work out the plain average of the three means (10, 30, 20) in your head: 20. Why is the weighted mean lower?"
      ]}, write:"Your two weighted means and the reason the weighted mean is lower than 20"},
      {t:"Spot a changing group (optional)", how:[
-       "Think of an average you have seen change: a team’s average age, a school’s average score, a shop’s average sale.",
+       "Think of an average you have seen change: a team’s average age, a school’s average score, a store’s average sale.",
        "Write down one way the group itself might have changed: who joined, who left, who was counted."
      ], write:"The average, and how the group may have changed"}
    ], proof:"A weighted mean of 14 for two clinics and 17 for three, and one example of a group that changed."},
@@ -887,7 +887,7 @@ ICA.addUnit({
       {t:"The vaccine prevents 70% of hospital stays", why:"A share of patients isn’t an effectiveness figure. You would need hospital rates in both vaccinated and unvaccinated groups."},
       {t:"Vaccinated people make up 30% of the population", why:"The 30% describes patients, not the population. The population share could be quite different."}
     ]},
-    {id:"t3u1-l10-x1", after:1, type:"number", q:"A shop’s security gate wrongly beeps for 0.5% of shoppers who have paid. In one week, 3,000 shoppers who have paid walk through it. About how many false alarms should the shop expect?", answer:15, tol:0, unit:"false alarms", why:"0.5% as a decimal is 0.005. 3,000 × 0.005 = 15. A small rate times many people still gives real false alarms.", wrongs:[
+    {id:"t3u1-l10-x1", after:1, type:"number", q:"A store’s security gate wrongly beeps for 0.5% of shoppers who have paid. In one week, 3,000 shoppers who have paid walk through it. About how many false alarms should the store expect?", answer:15, tol:0, unit:"false alarms", why:"0.5% as a decimal is 0.005. 3,000 × 0.005 = 15. A small rate times many people still gives real false alarms.", wrongs:[
       {v:150, tol:0, why:"150 would be 5% of 3,000. 0.5% is ten times smaller: 3,000 × 0.005 = 15."},
       {v:1.5, tol:0, why:"1.5 would be 0.05%. 0.5% of 3,000 is 3,000 × 0.005 = 15."},
       {v:0, tol:0, why:"0.5% is small but not zero. Across 3,000 shoppers it adds up to about 15 false alarms."}
@@ -1464,7 +1464,7 @@ ICA.addUnit({
      {t:"Less than 12%, because each year’s growth is smaller", why:"Each year’s growth is 4% of a **bigger** amount, so it is a little larger, not smaller."},
      {t:"64%, because 4 × 4 × 4 = 64", why:"Multiply the multipliers (1.04), not the percentages (4)."}
    ]},
-   {id:"t3u1-q51", lesson:"t3u1-l6", level:3, q:"A shop raises every price by 25%. Later it wants to go back to the old prices. By what percent must it cut the new prices?", options:[
+   {id:"t3u1-q51", lesson:"t3u1-l6", level:3, q:"A store raises every price by 25%. Later it wants to go back to the old prices. By what percent must it cut the new prices?", options:[
      {t:"20%", ok:true, why:"To undo × 1.25, divide by 1.25, which is the same as × 0.80. A multiplier of 0.80 is a 20% cut. Check: 100 → 125 → 125 × 0.80 = 100."},
      {t:"25%", why:"A 25% cut of the higher price goes too far: 1.25 × 0.75 = 0.9375, about 6% below the old price."},
      {t:"80%", why:"0.80 is the multiplier. The cut is what it takes away: 1 − 0.80 = 0.20, so 20%."},
@@ -1538,7 +1538,7 @@ ICA.addUnit({
      {t:"They are the same, because both cut the risk", why:"They cut it by very different amounts in absolute terms: 1 against 20 per 1,000."},
      {t:"It can’t be worked out without the risk ratios", why:"You have everything you need: subtract the treated risk from the untreated risk for each drug."}
    ]},
-   {id:"t3u1-q15", lesson:"t3u1-l2", level:3, q:"A leaflet for a medicine says: “Reduces hip fractures by 40%. Serious side effects in 1 in 200 users.” Before Dmitri can weigh the benefit against the harm, what does he most need?", options:[
+   {id:"t3u1-q15", lesson:"t3u1-l2", level:3, q:"An information sheet for a medicine says: “Reduces hip fractures by 40%. Serious side effects in 1 in 200 users.” Before Dmitri can weigh the benefit against the harm, what does he most need?", options:[
      {t:"His starting risk of a hip fracture over the same period", ok:true, why:"He needs it to turn 40% into a number per 1,000 people. The benefit is relative and the harm absolute. With a baseline of, say, 10 in 1,000, a 40% cut prevents 4 per 1,000, while side effects affect 5 per 1,000 (1 in 200). The baseline decides which is bigger."},
      {t:"Nothing more: a 40% cut is clearly bigger than a 1 in 200 risk", why:"That compares a relative change with an absolute risk. Put both in the same form first."},
      {t:"The side-effect rate given as a relative figure, like the benefit", why:"Converting the harm to relative terms would keep them comparable but still hide how many people are affected. The missing piece is the baseline fracture risk."},

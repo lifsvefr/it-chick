@@ -1309,11 +1309,11 @@ ICA.addUnit({
      {t:"Smokers, because their demand is inelastic", ok:true, why:"Right. Buyers who can’t or won’t cut back absorb most of the tax as a higher price."},
      {t:"Nobody, because the tax money comes back as public spending", why:"Spending the revenue doesn’t change who bears the tax in the market."},
      {t:"Tobacco farmers in other countries, always", why:"Foreign growers may bear some of the burden if they can’t sell elsewhere, but with inelastic demand most falls on smokers."}]},
-   {id:"e4u23-q06", lesson:"e4u23-l1", level:3, q:"Ana reads that a country capped the price of cooking oil below the market price. Within weeks shops ran out and an informal market appeared. What is the best analysis?", options:[
+   {id:"e4u23-q06", lesson:"e4u23-l1", level:3, q:"Ana reads that a country capped the price of cooking oil below the market price. Within weeks stores ran out and an informal market appeared. What is the best analysis?", options:[
      {t:"The cap created a shortage, which showed up as lines and informal sales", ok:true, why:"Right. At the low price buyers wanted more and sellers offered less. A binding ceiling below equilibrium creates a shortage, and the scarcity shows up as lines and black-market prices."},
      {t:"Sellers were simply greedy; the cap had no effect on how much they could offer", why:"The cap lowered the reward for supplying, so sellers offered less; this is the model’s prediction, not just a matter of character."},
      {t:"The cap must have been set above the market price", why:"A ceiling above the market price would not bind and would cause no shortage."},
-     {t:"Demand for cooking oil must have collapsed", why:"Shops running out points to more demand than supply at the capped price, not less."}]},
+     {t:"Demand for cooking oil must have collapsed", why:"Stores running out points to more demand than supply at the capped price, not less."}]},
    {id:"e4u23-q07", lesson:"e4u23-l1", level:1, q:"What is a **deadweight loss**?", options:[
      {t:"The revenue a government collects from a tax on a good", why:"Revenue is a transfer to the government; the deadweight loss is what nobody collects."},
      {t:"The fall in a firm’s profits when its costs rise after a tax", why:"That is a loss to one firm, not the economy-wide loss from trades that no longer happen."},

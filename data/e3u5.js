@@ -754,7 +754,7 @@ ICA.addUnit({
       },
       goals:[
         "Explain what decides the choice between polite and plain speech: closeness (ウチ・ソト) and rank (up and down)",
-        "Choose the right style for common situations: friends, family, teachers, colleagues, shops and strangers",
+        "Choose the right style for common situations: friends, family, teachers, colleagues, stores and strangers",
         "Recognize the moment when someone invites you to switch to plain speech, and respond naturally",
         "Know which kinds of writing use the plain style and which use です・ます",
         "Keep a sentence polite by ending it politely, even with plain forms inside"
@@ -790,7 +790,7 @@ ICA.addUnit({
                 ["classmates of your age", "plain, quite soon", "Often within a few meetings."],
                 ["a new acquaintance", "polite at first", "Even at the same age."],
                 ["teachers, bosses, older people", "polite", "Even when you know them well."],
-                ["shop staff, strangers, officials", "polite", "Also on the phone and by email."]
+                ["store staff, strangers, officials", "polite", "Also on the phone and by email."]
               ]
             }
           ]
@@ -825,8 +825,8 @@ ICA.addUnit({
             "**Answers to Your turn 1.** 1 plain (family). 2 polite at first, even at the same age; you may switch later. 3 polite (rank: a teacher, however well you know her). 4 plain (a close friend). 5 polite (a stranger in a public role). 6 plain (adults speak plainly to children).",
             "Books on Japanese language and culture often describe this with the words [[uchi-soto|ウチ and ソト]], which mean inside and outside. ウチ is your own circle, the people you treat as “us”. This includes family, close friends and sometimes your team. ソト is everyone outside it. Plain speech is the language of ウチ. Polite speech is the language of ソト.",
             {
-              fig:"<svg viewBox='0 0 340 400'><text x='170' y='20' text-anchor='middle'>Who usually gets which style</text><rect class='d-rose' x='6' y='34' width='328' height='250' rx='14' stroke-width='2'/><text class='s' x='170' y='54' text-anchor='middle'>ソト (outside): polite</text><text class='s' x='170' y='72' text-anchor='middle'>strangers, shop staff, customers</text><rect class='d-gold' x='34' y='84' width='272' height='164' rx='12' stroke-width='2'/><text class='s' x='170' y='104' text-anchor='middle'>in between: it depends</text><text class='s' x='170' y='122' text-anchor='middle'>classmates, colleagues, neighbors</text><rect class='d-sage' x='68' y='136' width='204' height='92' rx='10' stroke-width='2'/><text x='170' y='160' text-anchor='middle'>ウチ (inside): plain</text><text class='s' x='170' y='182' text-anchor='middle'>family, close friends,</text><text class='s' x='170' y='200' text-anchor='middle'>partner, children</text><text class='s' x='170' y='218' text-anchor='middle'>(the circle you call “us”)</text><text class='s' x='170' y='272' text-anchor='middle'>The circles move with the situation.</text><rect class='d-panel' x='6' y='296' width='328' height='96' rx='8' stroke-width='1.5'/><text x='20' y='318'>The second dial: up and down</text><text class='s' x='20' y='340'>Older people, seniors (せんぱい), teachers</text><text class='s' x='20' y='358'>and bosses get polite speech, even when</text><text class='s' x='20' y='376'>you are close. They may answer in plain.</text></svg>",
-              alt:"Three nested boxes. Outer box, ソト (outside): polite, for strangers, shop staff and customers. Middle box: it depends, for classmates, colleagues and neighbors. Inner box, ウチ (inside): plain, for family, close friends, a partner and children. The circles move with the situation. A panel below explains the second dial, up and down: older people, seniors, teachers and bosses get polite speech even when you are close, and they may answer in plain.",
+              fig:"<svg viewBox='0 0 340 400'><text x='170' y='20' text-anchor='middle'>Who usually gets which style</text><rect class='d-rose' x='6' y='34' width='328' height='250' rx='14' stroke-width='2'/><text class='s' x='170' y='54' text-anchor='middle'>ソト (outside): polite</text><text class='s' x='170' y='72' text-anchor='middle'>strangers, store staff, customers</text><rect class='d-gold' x='34' y='84' width='272' height='164' rx='12' stroke-width='2'/><text class='s' x='170' y='104' text-anchor='middle'>in between: it depends</text><text class='s' x='170' y='122' text-anchor='middle'>classmates, colleagues, neighbors</text><rect class='d-sage' x='68' y='136' width='204' height='92' rx='10' stroke-width='2'/><text x='170' y='160' text-anchor='middle'>ウチ (inside): plain</text><text class='s' x='170' y='182' text-anchor='middle'>family, close friends,</text><text class='s' x='170' y='200' text-anchor='middle'>partner, children</text><text class='s' x='170' y='218' text-anchor='middle'>(the circle you call “us”)</text><text class='s' x='170' y='272' text-anchor='middle'>The circles move with the situation.</text><rect class='d-panel' x='6' y='296' width='328' height='96' rx='8' stroke-width='1.5'/><text x='20' y='318'>The second dial: up and down</text><text class='s' x='20' y='340'>Older people, seniors (せんぱい), teachers</text><text class='s' x='20' y='358'>and bosses get polite speech, even when</text><text class='s' x='20' y='376'>you are close. They may answer in plain.</text></svg>",
+              alt:"Three nested boxes. Outer box, ソト (outside): polite, for strangers, store staff and customers. Middle box: it depends, for classmates, colleagues and neighbors. Inner box, ウチ (inside): plain, for family, close friends, a partner and children. The circles move with the situation. A panel below explains the second dial, up and down: older people, seniors, teachers and bosses get polite speech even when you are close, and they may answer in plain.",
               cap:"Closeness and rank together decide the style. Polite is never wrong in the outer circles."
             },
             "The circles move. Two colleagues may chat in plain speech over lunch. In a meeting with clients they switch to polite speech, because they speak as members of their company to outsiders. Polite speech marks the situation as public, plain speech as private."
@@ -952,7 +952,7 @@ ICA.addUnit({
           id:"e3u5-l2-x8",
           after:5,
           type:"type",
-          q:"Kaito and Mariya are housemates and close friends. Kaito asks her: “Are you going to the supermarket tomorrow?” Type the verb in hiragana, in the style he would use: 「[明日]{あした}、スーパーに＿＿？」 (行く, go)",
+          q:"Kaito and Mariya are roommates and close friends. Kaito asks her: “Are you going to the supermarket tomorrow?” Type the verb in hiragana, in the style he would use: 「[明日]{あした}、スーパーに＿＿？」 (行く, go)",
           answer:["いく", "いくの"],
           wrongs:[
             {
@@ -977,14 +977,14 @@ ICA.addUnit({
           options:[
             {t:"A close friend", ok:true, why:"It is a plain question with no か and no です: the language of the inner circle."},
             {
-              t:"A shop assistant",
-              why:"Shop staff speak politely to customers: [明日]{あした}、お[暇]{ひま}ですか would be the polite version, and even that is unusual from a shop."
+              t:"A salesclerk",
+              why:"Store staff speak politely to customers: [明日]{あした}、お[暇]{ひま}ですか would be the polite version, and even that is unusual from a store."
             },
             {t:"A client you have just met", why:"A new business contact would speak politely, with です."},
             {t:"A clerk at the city office", why:"Officials speak politely to the public."}
           ],
           why:"Transcript: 「[明日]{あした}、[暇]{ひま}？」 (Are you free tomorrow?) Plain form, rising voice, no か.",
-          book:"In the app you hear: あした、ひま？(明日、暇？ Are you free tomorrow?) Who would most naturally say this to you: a close friend, a shop assistant, a new client, or a city office clerk?"
+          book:"In the app you hear: あした、ひま？(明日、暇？ Are you free tomorrow?) Who would most naturally say this to you: a close friend, a salesclerk, a new client, or a city office clerk?"
         },
         {
           id:"e3u5-l2-x2",
@@ -1033,7 +1033,7 @@ ICA.addUnit({
           id:"e3u5-l2-x6",
           after:7,
           type:"mcq",
-          q:"Mariya, your housemate and a close friend, has spoken to you in plain form for months. You still always answer in です・ます. What effect does this most likely have?",
+          q:"Mariya, your roommate and a close friend, has spoken to you in plain form for months. You still always answer in です・ます. What effect does this most likely have?",
           options:[
             {
               t:"It can feel a little distant, but it isn’t rude.",
@@ -1140,7 +1140,7 @@ ICA.addUnit({
             t:"Map your own circles",
             how:[
               "Draw three circles like the diagram in this lesson.",
-              "Write the names (or roles) of ten people you talk to often: family, friends, classmates, colleagues, teachers, people in shops.",
+              "Write the names (or roles) of ten people you talk to often: family, friends, classmates, colleagues, teachers, people in stores.",
               "Mark each one with the Japanese style you would use if you spoke Japanese together, and note why: closeness, rank, or both."
             ],
             write:"Inside (plain)… In between… Outside (polite)…"
@@ -1420,7 +1420,7 @@ ICA.addUnit({
           id:"e3u5-l3-x4",
           after:5,
           type:"mcq",
-          q:"Cheska and Rodrigo both know that their favorite shop closes early on Sundays. Cheska wants to check: 「[日曜日]{にちようび}は[早]{はや}く[閉]{し}まる＿＿？」 What fills the gap?",
+          q:"Cheska and Rodrigo both know that their favorite store closes early on Sundays. Cheska wants to check: 「[日曜日]{にちようび}は[早]{はや}く[閉]{し}まる＿＿？」 What fills the gap?",
           options:[
             {t:"よね", ok:true, why:"よね checks something the speaker believes they both know: “It closes early on Sundays, right?”"},
             {t:"ねよ", why:"The two particles always come in the order よね."},
@@ -1937,7 +1937,7 @@ ICA.addUnit({
           h:"Past, negative, and a classic slip",
           body:[
             {
-              ex:"[子]{こ}どものころ[好]{す}きだった[歌]{うた}\na song I liked as a child\n\n[昔]{むかし}[有名]{ゆうめい}だった[店]{みせ}\na shop that used to be famous\n\n[日本人]{にほんじん}じゃない先生\na teacher who isn’t Japanese",
+              ex:"[子]{こ}どものころ[好]{す}きだった[歌]{うた}\na song I liked as a child\n\n[昔]{むかし}[有名]{ゆうめい}だった[店]{みせ}\na store that used to be famous\n\n[日本人]{にほんじん}じゃない先生\na teacher who isn’t Japanese",
               label:"Past and negative forms before nouns"
             },
             "Note that [医者]{いしゃ}の[兄]{あに} can also mean “the doctor’s older brother”, because の also joins nouns ([[particle-no]]). Context decides. If you need to be clear, say [医者]{いしゃ}をしている[兄]{あに} (my brother, who works as a doctor).",
@@ -1975,7 +1975,7 @@ ICA.addUnit({
           body:[
             "This is why Unit 2 said the doer of a describing clause takes が. は marks the topic of the **whole sentence**, so it belongs outside the clause. Compare: [私]{わたし}が[作]{つく}ったケーキはおいしい (The cake I made is delicious) has が inside the clause and は on the whole phrase.",
             "In short clauses you will also often hear の in place of が: 母の[作]{つく}ったケーキ (the cake my mother made), [私]{わたし}の[好]{す}きな食べ[物]{もの}. Both are correct. が is the safer choice in longer clauses.",
-            "The other particles inside a clause stay as they were in the sentence. The only exception is the one that belonged to the noun you moved: [駅]{えき}の[前]{まえ}でパンを[売]{う}っている[店]{みせ} (a shop selling bread in front of the station) keeps で and を; the shop’s own が has gone with it."
+            "The other particles inside a clause stay as they were in the sentence. The only exception is the one that belonged to the noun you moved: [駅]{えき}の[前]{まえ}でパンを[売]{う}っている[店]{みせ} (a store selling bread in front of the station) keeps で and を; the store’s own が has gone with it."
           ]
         },
         {
@@ -1983,7 +1983,7 @@ ICA.addUnit({
           body:[
             "Once it is built, a clause + noun is just a big noun. It can take any particle and fill any slot in a sentence:",
             {
-              ex:"[駅]{えき}の前にある[店]{みせ}で[靴]{くつ}を[買]{か}いました。\nI bought shoes at the shop in front of the station.\n\n[日本語]{にほんご}を[教]{おし}えている先生に[会]{あ}いました。\nI met a teacher who teaches Japanese.\n\nあの[赤]{あか}いセーターを[着]{き}ている人はだれですか。\nWho is that person wearing a red sweater?",
+              ex:"[駅]{えき}の前にある[店]{みせ}で[靴]{くつ}を[買]{か}いました。\nI bought shoes at the store in front of the station.\n\n[日本語]{にほんご}を[教]{おし}えている先生に[会]{あ}いました。\nI met a teacher who teaches Japanese.\n\nあの[赤]{あか}いセーターを[着]{き}ている人はだれですか。\nWho is that person wearing a red sweater?",
               label:"Clause + noun as subject, object and place"
             },
             "This is a real-life survival skill. When you don’t know a name or a word, describe it: [髪]{かみ}を[乾]{かわ}かす[機械]{きかい} (a machine that dries hair), [昨日]{きのう}[会議]{かいぎ}に来た人 (the person who came to the meeting yesterday). Japanese speakers do this all the time, and it lets a small vocabulary go a long way.",
@@ -2641,7 +2641,7 @@ ICA.addUnit({
           h:"Passing on messages and naming things",
           body:[
             "～と[言]{い}っていました (was saying) is the usual way to pass on a message: you are reporting what someone told you earlier.",
-            "Two more uses of と[言]{い}う you will need every day. To ask what something is called: これは[日本語]{にほんご}で[何]{なん}と[言]{い}いますか。 (What do you call this in Japanese?) And to name something: 「みどり」という[店]{みせ} (a shop called Midori). The glossary entry is [[to-iu]]."
+            "Two more uses of と[言]{い}う you will need every day. To ask what something is called: これは[日本語]{にほんご}で[何]{なん}と[言]{い}いますか。 (What do you call this in Japanese?) And to name something: 「みどり」という[店]{みせ} (a store called Midori). The glossary entry is [[to-iu]]."
           ]
         },
         {
@@ -3932,7 +3932,7 @@ ICA.addUnit({
               ex:"雨が[降]{ふ}っているので、[今日]{きょう}は[出]{で}かけません。\nIt’s raining, so I’m not going out today.\n\n[頭]{あたま}が[痛]{いた}いので、[早]{はや}く[帰]{かえ}ってもいいですか。\nI have a headache, so may I go home early?\n\n[明日]{あした}は休みなので、ゆっくり[寝]{ね}ます。\nTomorrow is a day off, so I’ll have a lie-in.\n\n[道]{みち}が分からなかったので、[遅]{おく}れました。すみません。\nI didn’t know the way, so I was late. I’m sorry.",
               label:"～ので"
             },
-            "In very polite speech, such as at a shop counter or in a business email, ので can even follow ます and です: すぐ[戻]{もど}りますので、[少々]{しょうしょう}お[待]{ま}ちください (I’ll be right back, so please wait a moment).",
+            "In very polite speech, such as at a store counter or in a business email, ので can even follow ます and です: すぐ[戻]{もど}りますので、[少々]{しょうしょう}お[待]{ま}ちください (I’ll be right back, so please wait a moment).",
             "You will also hear なので at the start of a sentence, meaning “so”: [明日]{あした}はテストです。なので、今日は[勉強]{べんきょう}します. It is very common in speech, but many teachers and writing guides find it too casual for formal writing, where writers prefer words such as そのため (for that reason)."
           ]
         },
@@ -4005,7 +4005,7 @@ ICA.addUnit({
             },
             {
               list:[
-                "Rodrigo gives a reason with から ([昨日]{きのう}[買]{か}ったから), which is natural between housemates. Cheska writes to an older person, so she uses ので.",
+                "Rodrigo gives a reason with から ([昨日]{きのう}[買]{か}ったから), which is natural between roommates. Cheska writes to an older person, so she uses ので.",
                 "[帰]{かえ}った後で and [作]{つく}る前に follow the rule: た-form before 後, dictionary form before 前, even though both are about the future.",
                 "With a clock time, 前 means “before”, not “ago”: 七時前に (before seven). With a length of time it means “ago”: [三年前]{さんねんまえ}に. The には in 七時前には adds “at the latest”."
               ]
@@ -4266,7 +4266,7 @@ ICA.addUnit({
       id:"e3u5-cp05",
       lesson:"e3u5-l3",
       level:2,
-      q:"Rodrigo is about to leave for a shop. Kaito knows it is closed today, but Rodrigo doesn’t. Which ending fits? 「[今日]{きょう}、あの[店]{みせ}[休]{やす}みだ＿＿。」",
+      q:"Rodrigo is about to leave for a store. Kaito knows it is closed today, but Rodrigo doesn’t. Which ending fits? 「[今日]{きょう}、あの[店]{みせ}[休]{やす}みだ＿＿。」",
       options:[
         {t:"ね", why:"ね checks or shares something both people already know. Rodrigo doesn’t know this yet."},
         {t:"よね", why:"よね checks something you think the listener also knows. Here Kaito is telling him news."},
@@ -4324,7 +4324,7 @@ ICA.addUnit({
       id:"e3u5-cp09",
       lesson:"e3u5-l4",
       level:3,
-      q:"Cheska bought her dictionary at this bookshop. How does she say “This is the bookshop where I bought my dictionary”? 「ここは＿＿です。」",
+      q:"Cheska bought her dictionary at this bookstore. How does she say “This is the bookstore where I bought my dictionary”? 「ここは＿＿です。」",
       options:[
         {
           t:"[辞書]{じしょ}を[買]{か}ったで[本屋]{ほんや}",
@@ -4445,7 +4445,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "Every time you end a Japanese sentence, you choose a style: polite ([行]{い}きます) or plain (行く). The choice depends on who you are talking to, not on what you are saying.",
-          "Plain speech is for people close to you: family, close friends, a partner, children. Polite speech is for everyone else: strangers, shop staff, customers, teachers, bosses, and people you have only just met.",
+          "Plain speech is for people close to you: family, close friends, a partner, children. Polite speech is for everyone else: strangers, store staff, customers, teachers, bosses, and people you have only just met.",
           "Two things decide: **closeness** (are they inside your circle?) and **rank** (are they older or senior to you?). A boss or teacher may speak plainly to you; you still answer politely. That is normal, not rude.",
           "With people of your own age, speech often starts polite and becomes plain as you get to know each other. Someone may invite you: タメ[口]{ぐち}でいいよ (You can talk casually with me).",
           {key:"When in doubt, be polite. Too polite sounds a little distant; too casual can sound rude."}
@@ -4572,7 +4572,7 @@ ICA.addUnit({
             ]
           },
           "No ます or です inside the clause, even in a polite sentence. The doer inside the clause takes が, or の in short clauses ([私]{わたし}が / [私]{わたし}の[作]{つく}ったケーキ), never は. Other particles inside stay as in the original sentence.",
-          "For example, [店]{みせ}が[駅]{えき}の[前]{まえ}でパンを[売]{う}っている (a shop sells bread in front of the station) becomes [駅]{えき}の前でパンを[売]{う}っている[店]{みせ}: で and を stay, and only the shop’s own が leaves with it. The finished phrase then takes whatever particle the new sentence needs: …[店]{みせ}で[買]{か}いました, …[店]{みせ}が[好]{す}きです, …[店]{みせ}に[行]{い}きました.",
+          "For example, [店]{みせ}が[駅]{えき}の[前]{まえ}でパンを[売]{う}っている (a store sells bread in front of the station) becomes [駅]{えき}の前でパンを[売]{う}っている[店]{みせ}: で and を stay, and only the store’s own が leaves with it. The finished phrase then takes whatever particle the new sentence needs: …[店]{みせ}で[買]{か}いました, …[店]{みせ}が[好]{す}きです, …[店]{みせ}に[行]{い}きました.",
           {h:"Tense"},
           "The clause has its own tense: [明日]{あした}[来]{く}る人 (people coming tomorrow), [昨日]{きのう}[来]{き}た人 (people who came yesterday).",
           {h:"Using it"},
@@ -4641,7 +4641,7 @@ ICA.addUnit({
               "**Reacting to new information:** そうなんですか (Oh, is that so?), casual そうなんだ."
             ]
           },
-          "～んですが… deserves practice of its own. It states your situation and stops, and the listener fills in the request: すみません、[財布]{さいふ}をなくしたんですが… (Excuse me, I’ve lost my wallet…). At a station, a shop counter or an office, it is often the most natural way to start. If you want to finish the sentence, add a request after it: …[駅]{えき}に行きたいんですが、どう行けばいいですか uses an N4 conditional you will meet in Unit 6; until then, the trailing version works well.",
+          "～んですが… deserves practice of its own. It states your situation and stops, and the listener fills in the request: すみません、[財布]{さいふ}をなくしたんですが… (Excuse me, I’ve lost my wallet…). At a station, a store counter or an office, it is often the most natural way to start. If you want to finish the sentence, add a request after it: …[駅]{えき}に行きたいんですが、どう行けばいいですか uses an N4 conditional you will meet in Unit 6; until then, the trailing version works well.",
           {h:"Overuse"},
           "Without a situation to connect to, ～んです sounds odd, and on every sentence it sounds like constant excuses. Why-questions with ～んですか can feel pressing in delicate moments; [何]{なに}かあったんですか is softer.",
           {h:"Comparing questions"},
@@ -4690,7 +4690,7 @@ ICA.addUnit({
         ],
         builder:[
           {h:"Saying"},
-          "Direct quotes keep the exact words in 「 」, polite or plain. Indirect quotes use plain forms. ～と[言]{い}っていました passes on a message (“was saying”). これは[日本語]{にほんご}で[何]{なん}と[言]{い}いますか asks what something is called; 「みどり」という[店]{みせ} names it (a shop called Midori).",
+          "Direct quotes keep the exact words in 「 」, polite or plain. Indirect quotes use plain forms. ～と[言]{い}っていました passes on a message (“was saying”). これは[日本語]{にほんご}で[何]{なん}と[言]{い}いますか asks what something is called; 「みどり」という[店]{みせ} names it (a store called Midori).",
           "Inside an indirect quote, the speaker’s politeness disappears: whether Cheska said [行]{い}きません or 行かない, you report チェスカさんは行かないと[言]{い}いました. The politeness of your own sentence is decided by its end, [言]{い}いました or [言]{い}った, according to who you are talking to.",
           "～という + noun is very useful for things the listener may not know: 「どら[焼]{や}き」というお[菓子]{かし} (a sweet called dorayaki), さとうさんという[人]{ひと} (a person called Satō). It politely signals “this may be new to you”.",
           {h:"Thinking"},
@@ -4889,7 +4889,7 @@ ICA.addUnit({
     {
       id:"to-iu",
       term:"と[言]{い}う (to iu)",
-      def:"The quotation particle と + [言]{い}う (say). It reports speech, as a direct quote in 「 」 or in your own words in the plain form, and names things: 「みどり」という[店]{みせ} (a shop called Midori).",
+      def:"The quotation particle と + [言]{い}う (say). It reports speech, as a direct quote in 「 」 or in your own words in the plain form, and names things: 「みどり」という[店]{みせ} (a store called Midori).",
       codex:"quoting-to-iu"
     },
     {
@@ -5090,11 +5090,11 @@ ICA.addUnit({
       id:"e3u5-q11",
       lesson:"e3u5-l2",
       level:2,
-      q:"You are in a clothes shop and want to ask the assistant if they have this shirt in size M. Which is best?",
+      q:"You are in a clothing store and want to ask the assistant if they have this shirt in size M. Which is best?",
       options:[
-        {t:"すみません、これのMサイズはありますか。", ok:true, why:"Shop staff are outside your circle, so you use polite speech."},
+        {t:"すみません、これのMサイズはありますか。", ok:true, why:"Store staff are outside your circle, so you use polite speech."},
         {t:"これのMサイズ、ある？", why:"Correct casual Japanese, but too familiar for a salesclerk you don’t know."},
-        {t:"これのMサイズはあるか。", why:"Plain with a bare か: rough, and too familiar for a shop."},
+        {t:"これのMサイズはあるか。", why:"Plain with a bare か: rough, and too familiar for a store."},
         {t:"これのMサイズはあるですか。", why:"です doesn’t follow a verb. The polite form of ある is あります."}
       ]
     },
@@ -5372,23 +5372,23 @@ ICA.addUnit({
       q:"What does this mean? 「[駅]{えき}の[前]{まえ}にある[店]{みせ}でパンを[買]{か}いました。」",
       options:[
         {
-          t:"I bought bread at the shop in front of the station.",
+          t:"I bought bread at the store in front of the station.",
           ok:true,
           why:"[駅]{えき}の前にある describes [店]{みせ}, and the whole phrase takes で (place of the action)."
         },
         {
-          t:"There is a bread shop in front of the station.",
-          why:"The main verb is [買]{か}いました (bought). ある is inside the clause, describing the shop."
+          t:"There is a bakery in front of the station.",
+          why:"The main verb is [買]{か}いました (bought). ある is inside the clause, describing the store."
         },
-        {t:"I bought bread in front of the station and went to a shop.", why:"There is only one action, buying. ある[店]{みせ} means “the shop that is”."},
-        {t:"The shop in front of the station bought bread.", why:"The shop is where the buying happened, marked by で, not the buyer."}
+        {t:"I bought bread in front of the station and went to a store.", why:"There is only one action, buying. ある[店]{みせ} means “the store that is”."},
+        {t:"The store in front of the station bought bread.", why:"The store is where the buying happened, marked by で, not the buyer."}
       ]
     },
     {
       id:"e3u5-q33",
       lesson:"e3u5-l4",
       level:2,
-      q:"How do you say “a shop that used to be famous”?",
+      q:"How do you say “a store that used to be famous”?",
       options:[
         {t:"[昔]{むかし}[有名]{ゆうめい}だった[店]{みせ}", ok:true, why:"The plain past だった stays unchanged before a noun."},
         {t:"[昔]{むかし}[有名]{ゆうめい}でした[店]{みせ}", why:"でした is polite. Use the plain form inside a clause."},
@@ -5400,7 +5400,7 @@ ICA.addUnit({
       id:"e3u5-q34",
       lesson:"e3u5-l4",
       level:3,
-      q:"Cheska can’t remember the word for “umbrella” (かさ) in a shop. Which description works best?",
+      q:"Cheska can’t remember the word for “umbrella” (かさ) in a store. Which description works best?",
       options:[
         {t:"[雨]{あめ}の[日]{ひ}に[使]{つか}うもの", ok:true, why:"“A thing you use on rainy days”: a non-past clause for a general description, then もの."},
         {t:"もの[雨]{あめ}の[日]{ひ}に[使]{つか}う", why:"The description must come before the noun."},

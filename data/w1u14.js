@@ -44,7 +44,7 @@ ICA.addUnit({
       "Before you learn anything new, write one short poem. In lesson 5 you will write about the same thing again, and the Writing Lab will show the two poems side by side. Don’t study first. Write what feels right today.",
       {lab:"write", tool:"draft", task:"w1u14-l1-s0", words:[20,150], textLabel:"Your brief", t:"Starting task: a short poem about a small thing",
        prompt:"Write a short poem of 6 to 14 lines about one small thing you see often: a cup, a bus stop, a plant, a window, a pair of shoes. Write quickly, don’t polish, then save.",
-       text:"**Starting task: a short poem about a small thing.**\n\nChoose one small thing that you see often. It can be at home, at work, on your way somewhere or in a shop.\n\n**Your job:** write a poem of 6 to 14 lines about it. It doesn’t need to rhyme. Write in the way that feels natural to you today.\n\nNote what you chose, because in lesson 5 you will write about the same thing again.\n\nThere is no wrong answer. Keep it free of private details about you or other people.",
+       text:"**Starting task: a short poem about a small thing.**\n\nChoose one small thing that you see often. It can be at home, at work, on your way somewhere or in a store.\n\n**Your job:** write a poem of 6 to 14 lines about it. It doesn’t need to rhyme. Write in the way that feels natural to you today.\n\nNote what you chose, because in lesson 5 you will write about the same thing again.\n\nThere is no wrong answer. Keep it free of private details about you or other people.",
        rubric:["My poem is about one small thing that I see often","It has 6 to 14 lines","I wrote quickly and didn’t polish","I noted what I wrote about, for lesson 5","I saved it in the lab"]},
       "The lab saves your poem on this device. You will not see a model for this task now. Lesson 5 has one."
     ]},
@@ -459,7 +459,7 @@ ICA.addUnit({
     {id:"w1u14-l3-x8", after:7, type:"spot", q:"Tap the line endings that waste the break by ending on a weak word. The slashes show where the lines break.", ask:"ends on a weak word", parts:[
       {t:"My grandfather fixed watches in the", flag:true, why:"*The* gives the reader nothing to hold at the end of the line."},
       " / ",
-      {t:"back room of his shop,", flag:false, why:"The line ends at a comma, on a real place, so it is a fine break."},
+      {t:"back room of his store,", flag:false, why:"The line ends at a comma, on a real place, so it is a fine break."},
       " / ",
       {t:"a lamp bent low over", flag:true, why:"*Over* is a small preposition, like *of*. End on *low* instead, and start the next line with *over*."},
       " / ",
@@ -792,8 +792,8 @@ ICA.addUnit({
       {t:"moon and spoon", why:"That is rhyme, not alliteration."},
       {t:"boat and coat", why:"That is rhyme. The first sounds differ."},
       {t:"kite and cup", ok:true, why:"Both start with a *k* sound, even with different letters."}]},
-    {id:"w1u14-cp04", lesson:"w1u14-l2", level:3, q:"A draft says: “To the shop I quickly went, / and all my money there I spent.” What is the best advice?", options:[
-      {t:"Use natural word order, with slant rhyme or no rhyme if needed", ok:true, why:"*To the shop I quickly went* is twisted for the rhyme. Natural sentences come first."},
+    {id:"w1u14-cp04", lesson:"w1u14-l2", level:3, q:"A draft says: “To the store I quickly went, / and all my money there I spent.” What is the best advice?", options:[
+      {t:"Use natural word order, with slant rhyme or no rhyme if needed", ok:true, why:"*To the store I quickly went* is twisted for the rhyme. Natural sentences come first."},
       {t:"Add more rhymes inside each line", why:"More rhyme doesn’t fix the twisted word order."},
       {t:"Keep it: poems are allowed to change word order however they like", why:"Readers notice forced rhyme. It makes the voice sound unnatural."},
       {t:"Make the lines longer so the rhymes are harder to hear", why:"Length doesn’t fix forced rhyme."}]},
@@ -853,7 +853,7 @@ ICA.addUnit({
      summary:"How poets use sound: full, slant and forced rhyme, repeated sounds inside lines, stress and meter, repetition and refrains, and wordplay.",
      levels:{
       starter:["Poems are made to be heard, so read every poem aloud.","A **full rhyme** matches the last stressed vowel and everything after it: *night* and *light*. A **slant rhyme** is close but not exact: *stone* and *sun*.","**Alliteration** repeats first consonant sounds (*wind worried the wires*). **Assonance** repeats vowel sounds. **Consonance** repeats consonant sounds, often at word ends.",{key:"Choose words for their sound as well as their meaning, and listen to the result."}],
-      builder:["A **forced rhyme** twists the word order or adds a weak word only to rhyme (*to the shop I quickly went*). Natural sentences come first; slant rhyme gives more choices.","Rhyme schemes are written with letters: a stanza whose lines end *night, rain, light, train* is *abab*.","Stressed syllables make a beat. A regular pattern is a **meter**. An **iamb** is weak-strong (*da-DUM*); five iambs make **iambic pentameter**. Many poems today use free rhythm instead.","Repetition, anaphora and refrains build rhythm. A repeated line with one change catches the ear."],
+      builder:["A **forced rhyme** twists the word order or adds a weak word only to rhyme (*to the store I quickly went*). Natural sentences come first; slant rhyme gives more choices.","Rhyme schemes are written with letters: a stanza whose lines end *night, rain, light, train* is *abab*.","Stressed syllables make a beat. A regular pattern is a **meter**. An **iamb** is weak-strong (*da-DUM*); five iambs make **iambic pentameter**. Many poems today use free rhythm instead.","Repetition, anaphora and refrains build rhythm. A repeated line with one change catches the ear."],
       pro:["Listen for sounds, not letters: *cat* and *kite* alliterate; *cat* and *city* don’t.","Good metrical poets vary the beat so it sounds like a voice. In *My mistress’ eyes are nothing like the sun*, *like* carries a beat in the pattern but is lighter in speech.","Wordplay includes puns (one word, two meanings), kennings from Old English and Old Norse (*whale-road* for the sea) and new compounds, like Hopkins’s *couple-colour*. Puns depend on one language and accent, so test them on readers.","The Writing Lab’s Read aloud tool uses a computer voice. It won’t perform the poem, but it shows where a line stumbles."]},
      related:["sentence-length-rhythm","rhetorical-devices","proofreading-techniques","poetic-images","lines-and-free-verse"],
      read:[{book:"ecw", where:"Poetry, Chapter 3 “Sound”"},{book:"ntu", where:"Chapter 6 “Acoustics”"}],
@@ -895,7 +895,7 @@ ICA.addUnit({
     {id:"imagism", term:"Imagism", def:"A movement of poets writing in English in the early 1910s, including Ezra Pound, H.D. and Amy Lowell, who built poems around clear, exact images.", codex:"poetic-images"},
     {id:"full-rhyme", term:"Full rhyme", def:"Two words whose last stressed vowel and all the sounds after it match, such as *night* and *light*.", codex:"sound-in-poems"},
     {id:"slant-rhyme", term:"Slant rhyme", def:"A rhyme that is close but not exact, keeping some sounds and changing others, such as *stone* and *sun*. Also called half rhyme or near rhyme.", codex:"sound-in-poems"},
-    {id:"forced-rhyme", term:"Forced rhyme", def:"A rhyme that makes the writer twist the word order or add a weak word, as in *to the shop I quickly went*.", codex:"sound-in-poems"},
+    {id:"forced-rhyme", term:"Forced rhyme", def:"A rhyme that makes the writer twist the word order or add a weak word, as in *to the store I quickly went*.", codex:"sound-in-poems"},
     {id:"rhyme-scheme", term:"Rhyme scheme", def:"The pattern of end rhymes in a poem, written with letters: lines ending *night, rain, light, train* rhyme *abab*.", codex:"sound-in-poems"},
     {id:"alliteration", term:"Alliteration", def:"Repeating the first consonant sound of nearby words, such as *wind worried the wires*.", codex:"sound-in-poems"},
     {id:"assonance", term:"Assonance", def:"Repeating vowel sounds in nearby words, such as the long *i* in *a high white kite*.", codex:"sound-in-poems"},

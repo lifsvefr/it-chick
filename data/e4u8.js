@@ -966,7 +966,7 @@ ICA.addUnit({
       "**Audiences.** Broadcasters matter most where local media are weak, censored or distrusted, and in languages that commercial media ignore."
      ],
      pro:[
-      "**Research questions.** Does international broadcasting change attitudes, or mainly reach people who already agree? Audience research is often commissioned by the broadcasters themselves, so read it critically. Comparative framing studies of the same event across broadcasters are a manageable dissertation design (see {{discourse-analysis}}).",
+      "**Research questions.** Does international broadcasting change attitudes, or mainly reach people who already agree? Audience research is often commissioned by the broadcasters themselves, so read it critically. Comparative framing studies of the same event across broadcasters are a manageable design for a master’s research paper (see {{discourse-analysis}}).",
       "**Platform shift.** Shortwave radio has largely given way to satellite, websites, social media and streaming, where broadcasters compete with influencers and algorithms. Platform labeling of “state-affiliated media” has itself become a site of dispute.",
       "**Neutral practice.** Describe a broadcaster by its ownership, funding and editorial rules, and attribute praise and criticism. Avoid labeling one country’s broadcaster “propaganda” and another’s “news” without the same test for both."
      ]
@@ -1112,7 +1112,7 @@ ICA.addUnit({
      pro:[
       "**Writing neutrally.** Use each side’s names, state who administers the site, quote official statements precisely, and separate what historians have established from how governments interpret it.",
       "**Intangible heritage.** The 2003 Convention on intangible cultural heritage (practices, foods, music) produces its own rivalries over who “owns” a shared tradition.",
-      "**Research sources.** Committee decisions, nomination files, advisory body evaluations and mission reports are public on the World Heritage Centre website: excellent primary sources for a dissertation on heritage diplomacy."
+      "**Research sources.** Committee decisions, nomination files, advisory body evaluations and mission reports are public on the World Heritage Centre website: excellent primary sources for a research paper on heritage diplomacy."
      ]
     },
     related:["japan-and-neighbours","sports-mega-events","cultural-diplomacy"],
@@ -1290,7 +1290,7 @@ ICA.addUnit({
      {t:"Closing all Confucius Institutes", why:"The opposite: the institutes were expanding at the time."},
      {t:"Joining the Soft Power 30 index", why:"Countries do not join indices; and that index began in 2015."},
      {t:"Replacing the term “soft power” with “sharp power”", why:"Sharp power was coined in 2017 by US-based authors and rejected by Chinese officials."}]},
-   {id:"e4u8-q09", lesson:"e4u8-l1", level:3, q:"Priya’s dissertation argues that a country’s rise in a soft power index caused its partners to support it in a vote. Which addition would most strengthen her design?", options:[
+   {id:"e4u8-q09", lesson:"e4u8-l1", level:3, q:"Priya’s research paper argues that a country’s rise in a soft power index caused its partners to support it in a vote. Which addition would most strengthen her design?", options:[
      {t:"Evidence of a mechanism and a comparison", ok:true, why:"Yes. For example, link specific audiences’ views to the partners’ decision through statements and timing, and compare partners whose publics’ views did not change. She needs a mechanism and a comparison, not just a correlation between a rank and a vote."},
      {t:"A second index showing the same rise", why:"That confirms the rise, not that it caused the vote."},
      {t:"A longer quotation from Nye defining soft power", why:"Definitions do not establish causation."},
@@ -1456,7 +1456,7 @@ ICA.addUnit({
      {t:"Soft power does not exist", why:"Too strong; the pattern shows that attraction varies by audience."}]},
    {id:"e4u8-q41", lesson:"e4u8-l5", level:2, q:"What should come first in a policy brief?", options:[
      {t:"The key messages or summary", ok:true, why:"Right. A brief puts the conclusion first for a busy reader."},
-     {t:"A literature review", why:"A brief summarizes evidence later and briefly; it is not a dissertation chapter."},
+     {t:"A literature review", why:"A brief summarizes evidence later and briefly; it is not a chapter of a research paper."},
      {t:"A detailed methods section", why:"Methods are kept short, often in a box or annex."},
      {t:"A historical introduction from ancient times", why:"Essay-style openings waste the reader’s time."}]},
    {id:"e4u8-q42", lesson:"e4u8-l5", level:2, q:"In a brief, why keep evidence and recommendations visibly separate?", options:[

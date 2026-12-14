@@ -124,7 +124,7 @@ ICA.addUnit({
     {id:"e5u12-l1-x8", type:"explain", q:"Hana, a learner from Japan (Japanese nouns do not mark plural), says: “I know that *two books* is correct. But I keep writing *two book*, and I do not see it. Why?” Explain what you would tell her.", size:"3–4 sentences", prompt:"I would say: …", hint:"Say what is common about this pattern, link it to Japanese kindly, and give her one thing to do.", model:"This is a very common pattern and it is not carelessness. In Japanese, nouns do not change for plural, and a number word or counter shows the number. So the plural *-s* carries little new information for you when *two* is already there, and it is easy to miss. Try checking only for this: after you write, look for number words and make sure the next noun ends in *-s*.", points:["Says the pattern is common and not carelessness", "Links it to Japanese nouns having no plural marking", "Explains why the -s is easy to miss after a number word", "Gives one practical editing step"]}
    ],
    apply:{
-    intro:"These tasks need only a text and a pencil or a note app. Use your own writing, or a short text that a friend gives you with permission.",
+    intro:"These tasks need only a short text. Use your own writing, or a short text that a friend gives you with permission.",
     tasks:[
      {t:"Diagnose five errors", how:[
        "Find five errors in your own recent English writing, or in a short text from a learner who agreed to share it.",
@@ -156,7 +156,7 @@ ICA.addUnit({
    learn:[
     {h:"Rule, example, contrast", body:[
       {lead:"A short explanation has three parts: one rule of thumb, one example, one contrast."},
-      "A [[hew-rule-of-thumb|rule of thumb]] is a short statement that is true in most cases and says so. The example shows the rule at work. The contrast shows the nearest wrong or different choice, so the learner sees the edge of the rule. Together they take about twenty seconds to say.",
+      "A [[hew-rule-of-thumb|rule of thumb]] is a short statement that is true in most cases and says so. The example shows the rule at work. The contrast shows the nearest wrong or different choice, so the learner sees the edge of the rule. Together they make a short answer.",
       {table:[["Part","Its job","Example: *for* and *since*"],["Rule of thumb","Gives the pattern","Use *for* with a length of time and *since* with a starting point."],["Example","Shows it in a real sentence","*I’ve lived here for two years.*"],["Contrast","Shows the nearest alternative","*I’ve lived here since 2024.* The time is a point, not a length."]]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e5u12b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="14" y="10" width="312" height="70" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">1 Rule of thumb</text><text class="s" x="170" y="56" text-anchor="middle">for + a length of time</text><text class="s" x="170" y="72" text-anchor="middle">since + a starting point</text><path class="d-ink" d="M170 84V104" stroke-width="2" marker-end="url(#e5u12b)"/><rect class="d-gold" x="14" y="108" width="312" height="70" rx="8" stroke-width="2"/><text x="170" y="132" text-anchor="middle">2 Example</text><text class="s" x="170" y="158" text-anchor="middle">I’ve lived here for two years.</text><path class="d-ink" d="M170 182V202" stroke-width="2" marker-end="url(#e5u12b)"/><rect class="d-lup" x="14" y="206" width="312" height="82" rx="8" stroke-width="2"/><text x="170" y="230" text-anchor="middle">3 Contrast</text><text class="s" x="170" y="254" text-anchor="middle">I’ve lived here since 2024.</text><text class="s" x="170" y="274" text-anchor="middle">A point in time, not a length</text></svg>', alt:"Three boxes joined by arrows. The first, rule of thumb, says for plus a length of time, since plus a starting point. The second, example, says I’ve lived here for two years. The third, contrast, says I’ve lived here since 2024, a point in time and not a length.", cap:"A short explanation in three steps."},
       "Most of the time, three sentences are enough. If the learner needs more, they will ask, and then you can add."
@@ -189,13 +189,13 @@ ICA.addUnit({
       {table:[["Too long or too technical","Works"],["“*Article choice depends on definiteness, which is a feature of the noun phrase and the shared knowledge of speaker and hearer.*”","“Use *the* when we both know which one. Use *a* when it is new.”"],["“*The verb is in the present perfect, which expresses current relevance.*”","“We use this form when the time reaches now: *since 2024*.”"],["“*That is irregular.*”","“*Go* has a special past form: *went*. Learn it as a pair.”"]]},
       "Start from the learner’s own sentence whenever you can. It shows you what the learner already controls, and the learner pays more attention to it. A grammar term can come later, if the learner will meet it in a book.",
       {h:"Compared with the learner’s first language"},
-      "A comparison works only if you know the other language well. If you do not, ask: “How do you say this in your language?” That is kind, and it gives you data for the diagnosis in Lesson 1. If you do know the language, a one-line contrast can save time: *Japanese leaves out the subject, English needs one.* Keep it short, and never say that the first language is the problem."
+      "A comparison works only if you know the other language well. If you do not, ask: “How do you say this in your language?” That is kind, and it gives you data for the diagnosis in Lesson 1. If you do know the language, a one-line contrast can save time: *Japanese leaves out the subject, but English needs one.* Keep it short, and never say that the first language is the problem."
     ]}
    ],
    try:[
     M("e5u12-l2-x1", "A learner asks: “Why do we say *on Monday* but *in July*?” Which answer is the best short explanation?", 1, [
       ["“It comes from Old English case endings, which marked days and months differently.”","This is not a usable explanation for a learner, and it is not what causes the pattern in modern English."],
-      ["“*On* for days and dates (*on Monday*), *in* for months and years (*in July*).”","Right. It gives a rule of thumb and an example, and a contrast with *at* for clock times (*at 7:30*) can follow."],
+      ["“Use *on* for days and dates (*on Monday*) and *in* for months and years (*in July*).”","Right. It gives a rule of thumb and an example, and a contrast with *at* for clock times (*at 7:30*) can follow."],
       ["“It’s just usage. Learn it as a chunk.”","There is a clear tendency here, so this answer withholds a useful pattern."],
       ["“*On* is for short times, and *in* is for long times.”","This is misleading: *in the morning* is short and takes *in*, and *on Monday* covers a whole day. Length does not decide."]
     ]),
@@ -237,7 +237,7 @@ ICA.addUnit({
     intro:"These tasks use your own questions and a free learner’s dictionary such as the Cambridge Dictionary or the Oxford Learner’s Dictionaries.",
     tasks:[
      {t:"Write three short explanations", how:[
-       "Choose three questions that learners often ask: for example *for/since*, *in/on/at* for time, *some/any*.",
+       "Choose three questions that learners often ask: for example *for* and *since*; *in*, *on* and *at* for time; or *some* and *any*.",
        "For each, write a rule of thumb, one example and one contrast, in about three sentences.",
        "Read your three explanations aloud. Cut any word that a B1 learner might not know."
      ], write:"Question 1… rule… example… contrast… (three times)"},
@@ -347,12 +347,12 @@ ICA.addUnit({
     {id:"e5u12-l3-x8", type:"explain", q:"Write two or three concept-checking questions, with the expected answers, to check the meaning of *I used to play the piano*.", size:"3–5 lines", prompt:"My questions: …", hint:"Ask about now and about the past. Use short words.", model:"Did I play the piano in the past? (Yes.) Do I play the piano now? (No.) Did I play it often, or one time? (Often.) These questions check that *used to* talks about a past habit or state that has ended.", points:["Asks about the past", "Asks about now", "Uses short questions with short answers", "Does not ask about grammar terms"]}
    ],
    apply:{
-    intro:"These tasks need paper or a note app. A friend who is willing to be the learner makes the second task better.",
+    intro:"A friend who is willing to be the learner makes the second task better.",
     tasks:[
      {t:"Write CCQs for four forms", how:[
        "Choose four forms from the course, for example *had better*, the present perfect, *if I were*, *be going to*.",
        "For each, write one example sentence and two or three CCQs with expected answers.",
-       "Check each CCQ against the five properties in this lesson: meaning, short, short answer, no echo, situation."
+       "Check each CCQ against the five properties in this lesson: it asks about meaning, it is short, its answer is short, it does not echo the sentence, and it asks about the situation."
      ], write:"Form 1… example sentence… CCQs and answers… (four times)"},
      {t:"Try one with a friend", how:[
        "Explain one form to a friend in three sentences (rule, example, contrast).",
@@ -371,9 +371,9 @@ ICA.addUnit({
    hook:{q:"A learner asks: “Why *an hour* but *a university*? Both start with a vowel letter.” Which answer is best?", options:["“*An* goes before vowel letters. *University* is an exception, so memorize it.”","“We choose *a* or *an* by the first **sound** of the next word. *Hour* starts with a vowel sound, and *university* starts with a /j/ sound, like *y*.”","“It’s just usage.”","“*An* is only for formal words.”"], answer:1, reveal:"**The second answer.** *A* or *an* depends on the sound, not the letter. In *hour* the *h* is silent, so the first sound is a vowel. In *university* the *u* is pronounced /j/, a consonant sound. A real reason exists here, and it explains many cases at once, so “memorize the exception” is the weaker answer. This lesson looks at which why-questions have reasons, which have history, and which have only usage."},
    goals:[
      "Sort a why-question into a reason, a piece of history, a matter of usage or a difference between varieties",
-     "Explain *a university / an hour* by sound, with examples and an IPA check",
+     "Explain *a university* and *an hour* by sound, with examples and an IPA check",
      "Explain *I’m loving it* as a marked use of a stative verb",
-     "Explain *Do you have / Have you got* as a difference of variety and register",
+     "Explain *Do you have* and *Have you got* as a difference of variety and register",
      "Check a dictionary or real examples in front of the learner, and say “I’ll check” without embarrassment"
    ],
    learn:[
@@ -401,7 +401,7 @@ ICA.addUnit({
     ]},
     {h:"Case 3: Do you have, Have you got", body:[
       "Both questions ask about possession. The difference is variety and register.",
-      {table:[["Form","Typical use","Register"],["*Do you have a pen?*","The usual question in American English. Also used in British English.","Neutral"],["*Have you got a pen?*","The usual question in British English. Also heard in American English, but less often in questions.","More informal"],["*I’ve got a cold.*","Common in both varieties.","Informal"],["*I don’t have time.* / *I haven’t got time.*","The first is the usual American form. The second is more British.","Neutral / more informal"]]},
+      {table:[["Form","Typical use","Register"],["*Do you have a pen?*","The usual question in American English. Also used in British English.","Neutral"],["*Have you got a pen?*","The usual question in British English. Also heard in American English, but less often in questions.","More informal"],["*I’ve got a cold.*","Common in both varieties.","Informal"],["*I don’t have time.* or *I haven’t got time.*","The first is the usual American form. The second is more British.","The first is neutral, and the second is more informal"]]},
       "There are two limits. First, *have got* is used for possession and similar states, not for actions: say *I have lunch at noon every day* (a habit), not *I’ve got lunch at noon every day*. For one planned event, *I’ve got lunch with Mei at noon* is fine. Second, *have got* is informal, so formal writing prefers *have*.",
       "For a learner, the short explanation is: **“Both are fine. *Do you have…?* works in the US and the UK and is the neutral choice. *Have you got…?* is common in British English and sounds informal. You will hear both.”** Do not say that one is correct and the other wrong."
     ]},
@@ -506,13 +506,13 @@ ICA.addUnit({
     ]},
     {h:"The course in one page", body:[
       "Each unit gave you one big idea. If a learner’s question seems hard, find the unit that it belongs to.",
-      {table:[["Unit","The idea to remember","A typical question"],["1 Rules, usage and myths","Grammar describes how people use English. Check evidence, not slogans.","“Is *ain’t* a word?”"],["2 Sounds","Letters are not sounds. Use IPA and minimal pairs.","“Why do *ship* and *sheep* sound the same to me?”"],["3 Stress and rhythm","Stress and weak forms make English sound like English.","“Why does *record* sound different as a noun?”"],["4 Word classes and word building","Test words by what they do, not by meaning.","“Is *destruction* a noun?”"],["5 Vocabulary in use","Words come in chunks, and register matters.","“Why *make a mistake* and not *do*?”"],["6 How a sentence is built","Phrases have heads, and English needs a subject.","“Why must I say *It’s cold*?”"],["7 Tense and aspect","Time is not tense. Aspect shows how a situation is seen.","“Why not *I have visited Nara last year*?”"],["8 Modality, conditionals and voice","Modals show strength and politeness. The passive hides or shows the doer.","“Is *You’d better* rude?”"],["9 Nouns, articles, determiners","Count or noncount is a grammar fact. Articles depend on what the listener knows.","“Why *information* and not *informations*?”"],["10 Joining ideas","Link ideas with clear structure and cohesion.","“Is a comma splice always wrong?”"],["11 Spelling, punctuation and style","Spelling carries history. Punctuation marks structure.","“Why is *knight* spelled that way?”"],["12 Explaining English","Diagnose, explain briefly, check, and be honest.","“Why?”"]]}
+      {table:[["Unit","The idea to remember","A typical question"],["1 Rules, usage and myths","Grammar describes how people use English. Check evidence, not slogans.","“Is *ain’t* a word?”"],["2 The sounds of English","Letters are not sounds. Use IPA and minimal pairs.","“Why do *ship* and *sheep* sound the same to me?”"],["3 Stress, rhythm and connected speech","Stress and weak forms make English sound like English.","“Why does *record* sound different as a noun?”"],["4 Word classes and word building","Test words by what they do, not by meaning.","“Is *destruction* a noun?”"],["5 Vocabulary in use","Words come in chunks, and register matters.","“Why *make a mistake* and not *do*?”"],["6 How a sentence is built","Phrases have heads, and English needs a subject.","“Why must I say *It’s cold*?”"],["7 Tense and aspect","Time is not tense. Aspect shows how a situation is seen.","“Why not *I have visited Nara last year*?”"],["8 Modality, conditionals and voice","Modals show strength and politeness. The passive hides or shows the doer.","“Is *You’d better* rude?”"],["9 Nouns, articles and determiners","Count or noncount is a grammar fact. Articles depend on what the listener knows.","“Why *information* and not *informations*?”"],["10 Joining ideas","Link ideas with clear structure and cohesion.","“Is a comma splice always wrong?”"],["11 Spelling, punctuation and style","Spelling carries history. Punctuation marks structure.","“Why is *knight* spelled that way?”"],["12 Explaining English","Diagnose, explain briefly, check, and be honest.","“Why?”"]]}
     ]},
     {h:"Worked questions", body:[
       "Toby, a master’s student in Japanese linguistics who taught English in the Japanese countryside for two years, answers five questions with the routine. Each answer names the kind of why.",
       {table:[["Question","Kind of why","Toby’s short answer"],["“Why is it *The news is good* and not *are*?”","Pattern (grammar)","*News* ends in *-s* but is a noncount noun, so it takes a singular verb. *Some news, a piece of news.* (Unit 9)"],["“Is *You’d better stop* rude?”","Pattern (meaning and politeness)","It can sound like a warning or a threat. For friendly advice, *you should* or *I think you should* is softer. (Unit 8)"],["“Why can’t I say *I have visited Nara last year*?”","Reason","The present perfect connects a time to now. *Last year* is a finished time, so use *I visited*. (Unit 7)"],["“My teacher wrote *comma splice*. Is that always wrong?”","Usage (a writing convention)","In formal writing, join two full sentences with a period, a semicolon or a joining word. Writers of fiction sometimes break the convention on purpose. (Unit 10)"],["“Why is it *colour* in my book and *color* in this app?”","Variety and history","British and American spelling sets differ. Choose one for each text and stay with it. (Units 1 and 11)"]]},
       "Look at what Toby does not do. He does not invent reasons, he does not list every exception, and he gives a usable sentence each time. He also names the unit, because the next step for a curious learner is to read more.",
-      {ex:"Kaito, a first-year undergraduate in information engineering, writes: “I am interesting in programming.” **Listen:** he means that he likes programming. **Diagnose:** he writes it this way in several texts, so it is a pattern, not a slip. Learners with many different first languages mix up these adjectives, so transfer is not the best guess. **Choose the kind of answer:** there is a clear pattern. **Explain briefly:** “An *-ed* adjective says how a person feels. An *-ing* adjective describes the thing that causes the feeling. So *I’m interested in programming*, and *Programming is interesting*.” **Check:** “Who feels the interest, you or programming?” (Me.) “Does programming give you the feeling?” (Yes.) Then Kaito writes a new sentence about his own life. **Follow up:** note that *bored/boring* and *tired/tiring* work the same way, for the next question.", label:"Worked example"}
+      {ex:"Kaito, a first-year undergraduate in information engineering, writes: “I am interesting in programming.” **Listen:** he means that he likes programming. **Diagnose:** he writes it this way in several texts, so it is a pattern, not a slip. Learners with many different first languages mix up these adjectives, so transfer is not the best guess. **Choose the kind of answer:** there is a clear pattern. **Explain briefly:** “An *-ed* adjective says how a person feels. An *-ing* adjective describes the thing that causes the feeling. So *I’m interested in programming*, and *Programming is interesting*.” **Check:** “Who feels the interest, you or programming?” (Me.) “Does programming give you the feeling?” (Yes.) Then Kaito writes a new sentence about his own life. **Follow up:** note that *bored* and *boring*, and *tired* and *tiring*, work the same way, for the next question.", label:"Worked example"}
     ]},
     {h:"Habits that keep you improving", body:[
       "A course ends, but explaining improves with practice. These habits take little time.",
@@ -641,7 +641,7 @@ ICA.addUnit({
    Q("e5u12-cp08","e5u12-l4",3,"A learner asks why English says *I’m loving this show*, when a stative verb should not take *-ing*. Which reply is the most accurate?",2,[
      ["“It is a mistake that has become common, so avoid it.”","It is not a mistake. It is a recognized informal use."],
      ["“It is only used in advertisements, never in conversation.”","People use it in ordinary talk too."],
-     ["“Stative is a tendency; *-ing* adds an informal, in-the-moment feel.”","Right. It names the exception and its meaning: a new or in-progress feeling."],
+     ["“That rule is a tendency; *-ing* adds an informal, in-the-moment feel.”","Right. It names the exception and its meaning: a new or in-progress feeling."],
      ["“*Love* is not a stative verb, so it can take *-ing*.”","*Love* is usually stative. The point is that the pattern has marked exceptions."]]),
    Q("e5u12-cp09","e5u12-l4",2,"Which source shows how often a phrase appears in real texts and speech?",1,[
      ["A thesaurus of words with similar meanings.","A thesaurus lists related words. It does not give frequency."],
@@ -693,7 +693,7 @@ ICA.addUnit({
      ["Possible transfer from the first language.","Right. It is a good first guess, and you can test it on other sentences."]]),
    Q("e5u12-q06","e5u12-l1",2,"A learner says *I went to the the station* and fixes it at once. What is the best response?",0,[
      ["Say nothing, or nod. It was a slip and the learner fixed it.","Right. Extra teaching would add nothing."],
-     ["Explain the rules for articles for five minutes.","The learner knows the article, so this is not helpful."],
+     ["Explain all the rules for articles in detail.","The learner knows the article, so this is not helpful."],
      ["Write the sentence on the board as an error.","Treating a slip as an error is unkind and unneeded."],
      ["Tell the learner to speak more slowly in all situations.","This is general advice that does not match one small slip."]]),
    Q("e5u12-q07","e5u12-l1",3,"A learner leaves out third-person *-s* in conversation but uses it correctly in a grammar test. Which statement fits best?",2,[
@@ -740,7 +740,7 @@ ICA.addUnit({
    Q("e5u12-q15","e5u12-l2",3,"A tutor answers the question “Why *a university*?” with a long lecture about vowel and consonant sounds in English. What is the best advice?",2,[
      ["Keep going: more detail is always better for curious learners.","Too much detail overloads the learner."],
      ["Say that it is usage, so the learner stops asking.","There is a reason, so this is not honest."],
-     ["Keep it short: “*University* starts with /j/, so *a*.”","Right. Rule of thumb, example and contrast, in about twenty seconds."],
+     ["Keep it short: “*University* starts with /j/, so *a*.”","Right. A rule of thumb, an example and a contrast are enough."],
      ["Give the learner a textbook chapter to read at home.","This avoids the question."]]),
    Q("e5u12-q16","e5u12-l2",1,"Which word helps to make a rule of thumb honest?",1,[
      ["*always*","*Always* claims there are no exceptions, which is rarely true."],
@@ -929,11 +929,11 @@ ICA.addUnit({
       "Example: *Use for with a length of time and since with a starting point. I’ve lived here for two years. I’ve lived here since 2024.*",
       "Some classroom rules are false: “use *the* for important things,” “use *an* before vowel letters,” “never start with *and*.” Replace them with true ones: *the* when the listener can tell which one, *a* or *an* by sound, and start with *and* when it helps the flow.",
       "Some questions have no neat rule. *In the morning* but *at night* is usage. Say so, give the chunk and say how to check.",
-      {key:"Short, true enough, honest about limits."}
+      {key:"Keep it short, true enough to help, and honest about its limits."}
      ],
      builder:[
       "Start from the learner’s own sentence, and use words that are simpler than the topic. Add a grammar term only if the learner will meet it in a book.",
-      "A good **usage** answer has four parts: look for a pattern; say plainly if there is none; give the chunk and an example; say how to check a learner dictionary or real examples.",
+      "A good **usage** answer has four parts: look for a pattern; say plainly if there is none; give the chunk and an example; say how to check, with a learner dictionary or real examples.",
       "A comparison with the learner’s first language helps only if you know it well. Otherwise, ask how the learner says the idea. Never say that the first language is the problem.",
       {table:[["Too long","Works"],["*Article choice depends on definiteness.*","*Use the when we both know which one.*"],["*That is irregular.*","*Go has a special past form: went. Learn them as a pair.*"]]}
      ],
@@ -975,14 +975,14 @@ ICA.addUnit({
       "Why-questions have four kinds of answers: a reason, history, usage, or a difference between varieties.",
       "**A or an.** Choose by the first sound of the next word, not the first letter. *A university* (starts with /j/), *an hour* (the *h* is silent).",
       "**I’m loving it.** Verbs of state such as *love* usually take the simple form (*I love it*). The progressive adds the idea of a new or developing feeling and sounds informal. It is not wrong, and it is rare in formal writing.",
-      "**Do you have / Have you got.** Both are good English. *Do you have…?* is the usual American question and also works in Britain. *Have you got…?* is common in British English and sounds informal.",
+      "**Do you have and Have you got.** Both are good English. *Do you have…?* is the usual American question and also works in Britain. *Have you got…?* is common in British English and sounds informal.",
       {key:"Name the kind of why, then give a short answer."}
      ],
      builder:[
       {table:[["Word","First sound","Article"],["*university*, *European*, *unit*","/j/","a"],["*hour*, *honest*","vowel","an"],["*MBA*, *FBI*","a letter name starting with a vowel sound","an"],["*one-time*","/w/","a"]]},
       "*A* and *an* come from the Old English word that became *one*. Some words vary: Americans often say *an herb* (silent *h*), while British speakers say *a herb*.",
-      "Stative verbs are a tendency. A **marked** use is a less usual choice that carries extra meaning, which is why an advertising slogan can use *I’m lovin’ it*. Note *I’m having lunch* (an action) and *I’m having a car* (not possible).",
-      "*Have got* is used for possession and similar states, not for actions (*I’m having lunch*, not *I’ve got lunch*). In formal writing, *have* is more usual.",
+      "Stative verbs are a tendency. A **marked** use is a less usual choice that carries extra meaning, which is why an advertising slogan can use *I’m lovin’ it*. Note *I’m having lunch* (an action) and *I’m having a car* (not used in standard US or UK English).",
+      "*Have got* is used for possession and similar states, not for actions or habits (*I have lunch at noon every day*, not *I’ve got lunch at noon every day*). In formal writing, *have* is more usual.",
       "To check, use a learner dictionary for labels and examples, and a collection such as COCA to read real lines."
      ],
      pro:[
@@ -1003,7 +1003,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Step","Question to ask","Unit 12 lesson"],["Listen","What did the learner mean?","Lesson 1"],["Diagnose","Slip or error? Which cause?","Lesson 1"],["Choose the kind of answer","Reason, history, usage or variety?","Lesson 4"],["Explain briefly","Rule of thumb, example, contrast?","Lesson 2"],["Check","Do the CCQ answers and the new sentence show understanding?","Lesson 3"],["Follow up","What do I need to look up?","Lesson 5"]]},
-      "Worked example. A learner writes *I am interesting in programming* in several texts. **Listen:** he means that he likes programming. **Diagnose:** it is a pattern, not a slip, and learners with many first languages mix up these adjectives. **Choose:** there is a clear pattern. **Explain:** “An *-ed* adjective says how a person feels; an *-ing* adjective describes the cause. *I’m interested in programming. Programming is interesting.*” **Check:** “Who feels the interest?” (Me.) Then ask for a new sentence. **Follow up:** note that *bored/boring* works the same way."
+      "Worked example. A learner writes *I am interesting in programming* in several texts. **Listen:** he means that he likes programming. **Diagnose:** it is a pattern, not a slip, and learners with many first languages mix up these adjectives. **Choose:** there is a clear pattern. **Explain:** “An *-ed* adjective says how a person feels; an *-ing* adjective describes the cause. *I’m interested in programming. Programming is interesting.*” **Check:** “Who feels the interest?” (Me.) Then ask for a new sentence. **Follow up:** note that *bored* and *boring* work the same way."
      ],
      pro:[
       "The routine combines ideas from error analysis (a cause is a working guess), from teaching practice (short explanations and concept-checking questions) and from descriptive linguistics (some why-questions have reasons, some have history, some are usage and some reflect variety). It is a practical checklist, not a research model.",

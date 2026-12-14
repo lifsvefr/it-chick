@@ -38,7 +38,7 @@ ICA.addUnit({
         "**The audience.** Swearing among close friends may be fine. The same words in a job interview are not."
       ]},
       {ex:"Lucía makes a loud phone call three times in one day.\n\n• On a busy street: nobody reacts. Not deviant here.\n• In a library: people stare and someone says “shh”. Deviant here.\n• At a funeral: relatives look shocked. Strongly deviant here.\n\nThe act is the same. The norms of each place are different.", label:"Worked example: one act, three places"},
-      "Deviant doesn’t mean bad. People who broke the norms of their time have sometimes changed society for the better. Women who first wore trousers in public, for example, were seen as deviant.",
+      "Deviant doesn’t mean bad. People who broke the norms of their time have sometimes changed society for the better. Women who first wore pants in public, for example, were seen as deviant.",
       {h:"Your turn 1"},
       "Open your notes app. For each act, write **deviant** or **not deviant** in that setting, and name the norm involved. The answers are at the start of the next part.",
       {ol:[
@@ -144,7 +144,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Look at deviance and social control in your own surroundings. Observe behavior in public, but never record, photograph or follow anyone, and never break a rule yourself to see what happens.", tasks:[
-     {t:"Notice sanctions in one everyday setting", how:["Choose somewhere public and ordinary, such as a bus, a café, a library, a park or a line in a shop, and watch for a short while.","Note small moments when someone breaks an unwritten rule (pushing in, talking loudly, blocking a doorway) and how others react.","Classify each reaction you see as positive or negative, formal or informal.","Note any signs of internalized control, such as people following a rule when nobody is watching."], write:"Where and when, each norm broken or followed, the reaction, and which of the four sanction types it was…"},
+     {t:"Notice sanctions in one everyday setting", how:["Choose somewhere public and ordinary, such as a bus, a café, a library, a park or a line in a store, and watch for a short while.","Note small moments when someone breaks an unwritten rule (cutting in line, talking loudly, blocking a doorway) and how others react.","Classify each reaction you see as positive or negative, formal or informal.","Note any signs of internalized control, such as people following a rule when nobody is watching."], write:"Where and when, each norm broken or followed, the reaction, and which of the four sanction types it was…"},
      {t:"Ask someone older about a norm that changed", how:["If someone older is happy to talk, ask them about something that was deviant when they were young and is accepted now, or the reverse. They can skip any question.","Ask how people reacted at the time, and what changed.","Compare their story with your own Your turn 3 answer."], write:"The norm, how reactions changed, and what they think caused the change…"}
    ], proof:"Notes classifying at least five sanctions you observed, and one norm that changed, with what changed it."},
    read:[
@@ -258,7 +258,7 @@ ICA.addUnit({
       {t:"Merton’s ritualism", why:"Ritualism is a response to strain: giving up the goal but following the rules. It says nothing about districts."},
       {t:"The power elite", why:"Mills’s idea is about who shapes the rules at the top of society, not about crime in one district."}
     ]},
-    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Two invented cases: a shop worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
+    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Two invented cases: a store worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
       {t:"Conflict theory", ok:true, why:"Right. Conflict theorists ask whose acts become crimes and whose crimes are punished hardest. This is the white-collar crime question Sutherland raised."},
       {t:"Control theory", why:"Control theory asks why people follow rules. It doesn’t focus on unequal punishment."},
       {t:"Strain theory", why:"Strain theory explains why people might break rules to reach a goal. It doesn’t ask why punishments differ."},
@@ -281,7 +281,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Labels and stigma ===================== */
   {id:"e2u3-l7", title:"Labels and stigma", minutes:85,
-   hook:{q:"Two teenagers do the same thing: they spray their names on a wall once. One is told off in private by a neighbor. The other is arrested, named in the local news and suspended from school. Could the reaction change what happens next?", options:["No: what matters is the act","Yes: the reaction can shape how others treat them and how they see themselves","Only if the second teenager is guilty","Only for adults, not teenagers"], answer:1, reveal:"**Yes, according to labeling theory.** The act was the same. The reaction was very different. Labeling theorists argue that a strong public label can change how others treat a person, and then how that person sees themselves. This lesson follows that process step by step, and asks what it means when the label comes from a computer score."},
+   hook:{q:"Two teenagers do the same thing: they spray their names on a wall once. One is scolded in private by a neighbor. The other is arrested, named in the local news and suspended from school. Could the reaction change what happens next?", options:["No: what matters is the act","Yes: the reaction can shape how others treat them and how they see themselves","Only if the second teenager is guilty","Only for adults, not teenagers"], answer:1, reveal:"**Yes, according to labeling theory.** The act was the same. The reaction was very different. Labeling theorists argue that a strong public label can change how others treat a person, and then how that person sees themselves. This lesson follows that process step by step, and asks what it means when the label comes from a computer score."},
    goals:[
      "Explain labeling theory and the difference between primary and secondary deviance",
      "Explain stigma and master status with an example",
@@ -293,7 +293,7 @@ ICA.addUnit({
       {lead:"The last lesson asked why people break rules. Labeling theory asks a different question: what happens after others react?"},
       "**[[labeling-theory|Labeling theory]]** is an interactionist idea. It says the reaction to an act, and the name people give it, can matter more than the act itself. Howard Becker (1963) put it this way: deviant behavior is “behavior that people so label”.",
       "Many people break small rules at some point. Most are never caught, and nothing changes. A few are caught and publicly named. Labeling theory asks whether that name changes their path.",
-      {ex:"Ana and Bea, both 16, take a lipstick from a shop without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The shop calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Worked example: same act, different reaction"}
+      {ex:"Ana and Bea, both 16, take a lipstick from a store without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The store calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Worked example: same act, different reaction"}
     ]},
     {h:"Primary and secondary deviance", body:[
       "Edwin Lemert (1951) split deviance into two kinds:",
@@ -368,7 +368,7 @@ ICA.addUnit({
       {t:"Further rule-breaking follows that fits the new identity (secondary deviance).", why:"Secondary deviance comes last. It follows from the adopted identity, which seems to confirm the original label."}
     ]},
     {id:"e2u3-l1-x3", after:1, type:"sort", q:"A teenager is caught shoplifting. Which theoretical lens does each explanation come from?", buckets:["Functionalist","Conflict","Interactionist"], items:[
-      {t:"The shop’s public prosecution reminds the whole community where the line is.", b:0, why:"Showing everyone the limits of acceptable behavior is one of Durkheim’s functions of deviance."},
+      {t:"The store’s public prosecution reminds the whole community where the line is.", b:0, why:"Showing everyone the limits of acceptable behavior is one of Durkheim’s functions of deviance."},
       {t:"She learned it from friends who treat shoplifting as a harmless game.", b:2, why:"Learning deviance from close friends and family is Sutherland’s differential association. It is an interactionist theory."},
       {t:"Shoplifting by poor teenagers is policed more heavily than tax evasion by wealthy people.", b:1, why:"Asking who is policed and who benefits is the conflict lens."},
       {t:"She wants the same brands everyone is told to own but can’t afford them.", b:0, why:"A gap between society’s goals and the means to reach them is Merton’s strain theory, part of the functionalist family."},
@@ -681,7 +681,7 @@ ICA.addUnit({
       "Label each case in your notes app: intergenerational or intragenerational, up or down. Add “structural” if a change in the economy moved many people at once. The answers are at the start of the next part.",
       {ol:[
         "Sione’s mother cleaned offices. Sione is now a nurse.",
-        "Ana was a bank clerk for 20 years. When most local branches closed, she took a lower-paid job in a shop.",
+        "Ana was a bank clerk for 20 years. When most local branches closed, she took a lower-paid job in a store.",
         "Dmitri started as a junior cook and now owns a restaurant.",
         "In one region, a car factory opens and thousands of farm workers’ children get factory jobs."
       ]}
@@ -995,16 +995,16 @@ ICA.addUnit({
       "Unlike classic dependency theory, it expects that countries **can** change position. A periphery country can rise to the semi-periphery, and a core country can decline. But the system as a whole stays unequal.",
       "The main critique: it looks so closely at the world economy that culture, local politics and people’s own choices fade from view. Critics also say it is hard to test, because placing a country in a zone is partly a judgment.",
       {h:"Your turn 2"},
-      "Here is an invented breakdown of where the money goes when a bag of coffee sells for 10.00 in a rich country. Cell A1 will show the grower’s share as a percentage of the price. Cell A2 will show the share kept by roasting and the shop together.",
+      "Here is an invented breakdown of where the money goes when a bag of coffee sells for 10.00 in a rich country. Cell A1 will show the grower’s share as a percentage of the price. Cell A2 will show the share kept by roasting and the store together.",
       {table:[
         ["Step (and where it happens)","Share of 10.00"],
         ["Growing the beans (periphery country)","0.90"],
         ["Export and shipping (both)","0.70"],
         ["Roasting and the brand (core country)","3.40"],
-        ["The shop (core country)","3.80"],
+        ["The store (core country)","3.80"],
         ["Taxes (core country)","1.20"]
       ]},
-      "In your notes app, write: (1) the grower’s share as a percentage, (2) the share kept by roasting and the shop together, (3) what this suggests in world-systems terms. The answers come after the next heading.",
+      "In your notes app, write: (1) the grower’s share as a percentage, (2) the share kept by roasting and the store together, (3) what this suggests in world-systems terms. The answers come after the next heading.",
       "Open the practice sheet with the button under these steps. Use your browser’s Back button to return here. On the sheet:",
       {ol:[
         "Tap **Clear the sheet**. If it changes to “Tap again to clear”, tap it again.",
@@ -1014,7 +1014,7 @@ ICA.addUnit({
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Weighing the evidence", body:[
-      "**Answer to Your turn 2.** (1) A1 shows **9**: the grower gets 9% of the price. (2) A2 shows **72**: roasting and the shop keep 72%. (3) Most of the value is added and kept in the core, where the brand, the roasting and the sale happen. The periphery supplies the raw material and keeps a small share. These numbers are invented, but real studies of coffee find a similar pattern.",
+      "**Answer to Your turn 2.** (1) A1 shows **9**: the grower gets 9% of the price. (2) A2 shows **72**: roasting and the store keep 72%. (3) Most of the value is added and kept in the core, where the brand, the roasting and the sale happen. The periphery supplies the raw material and keeps a small share. These numbers are invented, but real studies of coffee find a similar pattern.",
       "So which theory is right? Most researchers today combine them:",
       {list:[
         "**Modernization** ideas help explain why investment in schools, health and infrastructure matters.",
@@ -1222,7 +1222,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "In your notes app, label each example: stereotype, prejudice, discrimination or a rule with unequal effects. The answers are at the start of the next part.",
       {ol:[
-        "A shop guard follows only customers of one ethnic group around the store.",
+        "A store guard follows only customers of one ethnic group around the store.",
         "Thinking that all older people are bad with technology.",
         "A club requires a reference from two existing members, and almost all members are from one group.",
         "Feeling annoyed whenever you hear a particular accent."
@@ -1455,7 +1455,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Look at how gender and sexuality are shown and talked about around you. Keep notes about general patterns, not about identifiable people.", tasks:[
-     {t:"Gender in a toy or clothing aisle", how:["Visit a shop (or a shop’s website) that sells children’s toys or clothes.","Note how products are grouped, the colors, the words on packaging (“brave”, “pretty”, “builder”), and who appears in the pictures.","List what each kind of product teaches about gender roles.","Note any products that break the pattern."], write:"The shop, how products were grouped, words and images used, and what they teach…"},
+     {t:"Gender in a toy or clothing aisle", how:["Visit a store (or a store’s website) that sells children’s toys or clothes.","Note how products are grouped, the colors, the words on packaging (“brave”, “pretty”, “builder”), and who appears in the pictures.","List what each kind of product teaches about gender roles.","Note any products that break the pattern."], write:"The store, how products were grouped, words and images used, and what they teach…"},
      {t:"Check the words on one form", how:["Find any official or online form you use: a school, a clinic, a gym, a website sign-up.","Note how it asks about sex, gender, title or family members.","Write which assumptions it makes, and one change that would make it fit more people."], write:"The form, its questions, the assumptions, and one possible change…"}
    ], proof:"Notes on how one set of products teaches gender roles, and one form checked for its assumptions."},
    read:[
@@ -1479,7 +1479,7 @@ ICA.addUnit({
         "**Family**: which chores girls and boys are given, which toys they get.",
         "**School**: which subjects teachers expect each gender to like.",
         "**Peers**: teasing a child who “acts like a girl” or “acts like a boy”.",
-        "**Media**: who is shown as a leader, a scientist, a carer."
+        "**Media**: who is shown as a leader, a scientist, a caregiver."
       ]},
       "Candace West and Don Zimmerman (1987) added that gender is something we **do** as well as something we have. **[[doing-gender|Doing gender]]** means acting in everyday interaction while knowing we will be judged against what is expected of our gender.",
       {ex:"Two 12-year-olds lead their class projects in the same way: they give out tasks and check that everyone finishes.\n\n• The teacher calls Tomás “a natural leader”.\n• The teacher calls Hana “bossy”.\n\nThe behavior was the same. The teacher judged it against different expectations for each gender. That judgment is an informal sanction, and it teaches both children what each gender “should” do.", label:"Worked example: doing gender at school"},
@@ -1693,7 +1693,7 @@ ICA.addUnit({
       "Crime is a subset of deviance. Some crimes are barely seen as deviant (minor traffic offenses in some places); much deviance is not criminal.",
       "Deviance is studied with three classic lenses (see {{theories-of-deviance}}): what deviance does for society, who gets to define it, and how people learn it and get labeled. Societies respond through {{social-control}}: sanctions, formal and informal.",
       "Why it matters: debates about what should be banned, tolerated or encouraged are debates about where to draw the line of deviance. Knowing that lines are social helps you ask who drew them and why.",
-      "Definitions shift over time in both directions. Over the 20th and 21st centuries many countries decriminalized acts once treated as crimes, such as same-sex relationships, while creating new offenses or stronger norms against behavior that was once widely tolerated, such as drink-driving or online harassment. Each shift came from changes in values, evidence, campaigning and law."
+      "Definitions shift over time in both directions. Over the 20th and 21st centuries many countries decriminalized acts once treated as crimes, such as same-sex relationships, while creating new offenses or stronger norms against behavior that was once widely tolerated, such as drunk driving or online harassment. Each shift came from changes in values, evidence, campaigning and law."
      ],
      pro:[
       "Sociologists distinguish **normative** definitions (deviance as violating norms) from **reactivist** definitions (deviance as whatever an audience labels deviant). Labeling theory takes the reactivist line; most textbooks combine both.",
@@ -1727,7 +1727,7 @@ ICA.addUnit({
         ["Strain theory","Robert Merton (1938)","A gap between cultural goals and legitimate means produces conformity, innovation, ritualism, retreatism or rebellion"],
         ["Social disorganization","Chicago school (1920s–30s)","Weak community ties and turnover raise crime"],
         ["Control theory","Travis Hirschi (1969)","Bonds of attachment, commitment, involvement and belief keep people from deviance"],
-        ["Conflict / power elite","Marx; C. Wright Mills (1956)","Laws and enforcement reflect the interests of the powerful"],
+        ["Conflict and power elite","Marx; C. Wright Mills (1956)","Laws and enforcement reflect the interests of the powerful"],
         ["Differential association","Edwin Sutherland (1939)","Deviance is learned from close associates"],
         ["Labeling","Edwin Lemert (1951), Howard Becker (1963)","Reactions and labels can turn a single act into a deviant identity"]
       ]},
@@ -1758,7 +1758,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Labeling theory says that what matters most is not the rule-breaking act but how people **react** to it.",
-      "Imagine two children who each break a window once. One is told off and forgiven. The other is called “a vandal” by teachers and neighbors, and other parents keep their children away. The second child may start to believe the label, and may find that the only people who accept him are others already in trouble. Over time, the label can produce more of the behavior it describes.",
+      "Imagine two children who each break a window once. One is scolded and forgiven. The other is called “a vandal” by teachers and neighbors, and other parents keep their children away. The second child may start to believe the label, and may find that the only people who accept him are others already in trouble. Over time, the label can produce more of the behavior it describes.",
       "Edwin Lemert called the first act **primary deviance** and the behavior that grows from an accepted label **secondary deviance**. Erving Goffman’s word for the discrediting mark a label leaves is **stigma**.",
       {key:"A label can become a self-fulfilling prophecy."}
      ],
@@ -2243,8 +2243,8 @@ ICA.addUnit({
       ]},
       "The ILO (2023) estimated that for each dollar of labor income men earn worldwide, women earn 51 cents, driven both by lower employment among women and lower average earnings for those employed.",
       "The **raw pay gap** compares median earnings of all women and all men: (men’s − women’s) ÷ men’s. It differs from **unequal pay for equal work**. Part of the raw gap reflects occupation, hours and experience, but those factors are shaped by norms (care work is lower-paid; women do more unpaid care), and an “unexplained” part often remains.",
-      "Other patterns: **occupational segregation**, the **glass ceiling**, and earnings drops for mothers that many studies find are not matched for fathers. Some countries use quotas; Rwanda has had a majority of women in its lower house since 2008.",
-      "Political representation varies widely between countries. Some use legal or party **quotas** for candidates or seats; research finds these can raise women’s representation quickly, though effects depend on how they are designed and enforced. Rwanda’s majority of women in its lower house shows how far quotas and post-conflict institution-building can change representation."
+      "Other patterns: **occupational segregation**, the **glass ceiling**, and earnings drops for mothers that many studies find are not matched for fathers.",
+      "Political representation varies widely between countries. Some use legal or party **quotas** for candidates or seats; research finds these can raise women’s representation quickly, though effects depend on how they are designed and enforced. Rwanda, where women have held a majority of seats in the lower house since 2008, shows how far quotas and post-conflict institution-building can change representation."
      ],
      pro:[
       "Decomposition methods (such as Oaxaca–Blinder) split a pay gap into a part explained by measured characteristics and an unexplained remainder. The unexplained part is not automatically discrimination (some factors are unmeasured), and the explained part is not automatically fair (if women are steered into lower-paid jobs).",
@@ -2526,7 +2526,7 @@ ICA.addUnit({
    ]},
    {id:"e2u3-q51", lesson:"e2u3-l6", level:2, q:"Which of these is an example of white-collar crime?", options:[
      {t:"An accountant changes a company’s records to hide money taken from clients", ok:true, why:"Right. Fraud committed by someone in a business or professional role is white-collar crime, a term Sutherland introduced in 1939."},
-     {t:"A teenager takes a bicycle from outside a shop", why:"That is a street crime (theft), not a crime done through a business or professional role."},
+     {t:"A teenager takes a bicycle from outside a store", why:"That is a street crime (theft), not a crime done through a business or professional role."},
      {t:"Two strangers fight outside a bar", why:"Assault is a street crime."},
      {t:"A person sprays large, colorful graffiti on the side of a commuter train late at night", why:"Vandalism is a street crime."}
    ]},

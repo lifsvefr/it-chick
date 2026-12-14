@@ -46,7 +46,7 @@ ICA.addUnit({
       "**How to use the lab:** add things with the buttons under the page: **＋ Heading**, **＋ Text**, **＋ Shape** and **＋ Symbol** (simple pictures such as a moon or a music note). Tap a block to select it, and drag it to move it. If you get stuck, tap the **?** button for “How to use this studio”. When you finish, tap **☆ Save version**, then check only the rubric points that are really true.",
       {lab:"design", tool:"poster", task:"d1u3-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: a night market poster",
        prompt:"Make an A4 poster for a summer night market. Put every fact from the brief on it, and arrange them so people notice the poster and find the day, time and place quickly. Work quickly and don’t polish. Then save.",
-       text:"**Starting task: a night market poster.**\n\nThe town holds a night market by the harbor every Friday in August. Make an A4 poster for it, to put up in shops and cafés.\n\n**Title:** “Night Market”\n**Subtitle:** “Street food, live music and local crafts”\n**When:** “Every Friday in August, 6–11 p.m.”\n**Where:** “Harbor Square, by the old ferry pier”\n**Extra:** “Free entry · Bring your own cup”\n\n**Your task:** the lab opens a blank poster. Add the facts, and arrange them so people notice the poster and can find the day, time and place quickly. You may use any fonts, colors, shapes and symbols.\n\nThere is no wrong answer. In lesson 13 you will make the same poster again and compare the two.",
+       text:"**Starting task: a night market poster.**\n\nThe town holds a night market by the harbor every Friday in August. Make an A4 poster for it, to put up in stores and cafés.\n\n**Title:** “Night Market”\n**Subtitle:** “Street food, live music and local crafts”\n**When:** “Every Friday in August, 6–11 p.m.”\n**Where:** “Harbor Square, by the old ferry pier”\n**Extra:** “Free entry · Bring your own cup”\n\n**Your task:** the lab opens a blank poster. Add the facts, and arrange them so people notice the poster and can find the day, time and place quickly. You may use any fonts, colors, shapes and symbols.\n\nThere is no wrong answer. In lesson 13 you will make the same poster again and compare the two.",
        rubric:["Every fact from the brief is on my poster","One thing clearly stands out first","The day, time and place are easy to find together","Related facts are grouped, and edges line up","I saved my poster in the lab"]},
       "Keep this poster as it is. Don’t fix it later: it’s your “before”."
     ]},
@@ -244,7 +244,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Thing: a gym’s class timetable taped to a door.\nRed circles: the title touches the top edge. The class names run into the times. The phone number is squeezed under the last row. The logo touches the table.\nGreen: none. Every gap is about the same tiny size.\nThree changes: 1) a margin on all four sides, the same width as the logo; 2) a bigger gap between days than between classes in one day; 3) move the phone number to the bottom, with space above it.", label:"Model answer to Your turn 1"},
+      {ex:"Thing: a gym’s class schedule taped to a door.\nRed circles: the title touches the top edge. The class names run into the times. The phone number is squeezed under the last row. The logo touches the table.\nGreen: none. Every gap is about the same tiny size.\nThree changes: 1) a margin on all four sides, the same width as the logo; 2) a bigger gap between days than between classes in one day; 3) move the phone number to the bottom, with space above it.", label:"Model answer to Your turn 1"},
       "Your thing will be different. The pattern is usually the same: crowded designs have **no margins** and **equal small gaps everywhere**. Space works best when it is unequal: small inside a group, larger between groups, and largest around the edges. Lesson 7 looks closely at this idea, called proximity."
     ]},
     {h:"Figure and ground", body:[
@@ -286,7 +286,7 @@ ICA.addUnit({
       "There is no fixed amount of empty space that is “right”. It depends on the job and the audience:",
       {list:[
         "A perfume advertisement may show one bottle in a large empty page, because calm and luxury are the message.",
-        "A train timetable or a market price list holds a lot of information. It needs space mainly **between groups**, so people can find their line or their item.",
+        "A train schedule or a market price list holds a lot of information. It needs space mainly **between groups**, so people can find their line or their item.",
         "A newspaper front page is busy on purpose, because readers expect many stories at once."
       ]},
       "Different traditions value empty space in different ways. Chinese ink painting often leaves large areas of paper blank; painters call this “leaving white” (*liúbái*). Japanese has the word *ma*, often translated as “gap” or “interval”, and design writers often connect it with empty space. Be careful with such words, though. They describe ideas inside a rich tradition, and that tradition also has busy, crowded and colorful work. No culture is “minimal” by nature.",
@@ -679,7 +679,7 @@ ICA.addUnit({
       {t:"A printing rule about cutting paper into three equal parts", why:"It is a composition guide, not a printing rule."}
     ]},
     {id:"d1u3-l4-x7", after:8, type:"mcq", q:"When does putting all the weight in one corner on purpose make sense?", options:[
-      {t:"For a clear, calm bus timetable", why:"A timetable needs calm and order."},
+      {t:"For a clear, calm bus schedule", why:"A schedule needs calm and order."},
       {t:"When the design should feel tense, as in a poster about stress", ok:true, why:"Imbalance can express the message when the feeling is part of it."},
       {t:"Whenever the designer runs out of time", why:"Imbalance should be a choice, not an accident."},
       {t:"Never, because every design must be perfectly balanced, whatever its message", why:"Deliberate imbalance is a valid tool when it fits the message."}
@@ -697,7 +697,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Contrast and emphasis ===================== */
   {id:"d1u3-l5", title:"Contrast and emphasis", minutes:75,
-   hook:{q:"A shop notice has six different lines in bold red capital letters. What happens to the reader?", options:["Nothing stands out, because everything shouts","They read all six lines carefully","They notice the most important line first"], answer:0,
+   hook:{q:"A store notice has six different lines in bold red capital letters. What happens to the reader?", options:["Nothing stands out, because everything shouts","They read all six lines carefully","They notice the most important line first"], answer:0,
      reveal:"**Nothing stands out.** Emphasis works only by difference. When six lines shout, the reader can’t tell which one matters, and often reads none of them. This lesson is about **contrast**, the difference that makes something stand out, and **emphasis**, using contrast to make one thing the focus."},
    goals:[
      "Name the main kinds of contrast: size, value, color, shape, weight, texture, direction and position",
@@ -1188,7 +1188,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Repetition, rhythm and unity ===================== */
   {id:"d1u3-l8", title:"Repetition, rhythm and unity", minutes:80,
-   hook:{q:"You see a bus stop sign, a timetable and a ticket machine in a city you don’t know. How can you tell at once that they belong to the same transit company?", options:["They repeat the same colors, typeface and shapes","They are all made of metal","They are all near each other"], answer:0,
+   hook:{q:"You see a bus stop sign, a schedule and a ticket machine in a city you don’t know. How can you tell at once that they belong to the same transit company?", options:["They repeat the same colors, typeface and shapes","They are all made of metal","They are all near each other"], answer:0,
      reveal:"**They repeat the same colors, typeface and shapes.** Repetition ties separate things into one family, so people recognize it and trust it. Repeat with timing and you get **rhythm**. Get the mix of sameness and difference right and you get **unity**. This lesson shows all three."},
    goals:[
      "Use repetition to connect the parts of a design or a set of designs",
@@ -1979,7 +1979,7 @@ ICA.addUnit({
     {h:"Compare your two posters", body:[
       {h:"Your turn 3"},
       "Open the comparison in the Design Lab and drag the wipe slider, or tap **Export PNG** and look at the two pictures side by side in your gallery. In your notes, describe, analyze and judge **each** version:",
-      {ol:["**Describe:** what is biggest? Where are the day, time and place? What is the balance?","**Analyze:** what do people see first, second and third? Which principles from this unit can you name?","**Judge:** which does the job better for people walking past a shop window? Why?"]},
+      {ol:["**Describe:** what is biggest? Where are the day, time and place? What is the balance?","**Analyze:** what do people see first, second and third? Which principles from this unit can you name?","**Judge:** which does the job better for people walking past a store window? Why?"]},
       "Then answer two more questions: **which principle made the biggest difference?** And **which one do you still find hard?**",
       "A model is at the start of the next part."
     ]},
@@ -2167,7 +2167,7 @@ ICA.addUnit({
      ],
      pro:[
       "Logos often hide a second image in negative space. The FedEx logo by Lindon Leader (1994) has an arrow between the E and the x, and many people notice it only when someone points it out, which shows how easily the eye ignores ground.",
-      "The right amount of space depends on the job. A luxury advertisement may be mostly empty; a timetable needs space mainly between groups; a newspaper front page is dense on purpose. Different traditions also think about emptiness: Chinese ink painting speaks of “leaving white” (*liúbái*), and Japanese *ma* is often linked with intervals and empty space. Avoid turning such words into claims that a whole culture is “minimal”."
+      "The right amount of space depends on the job. A luxury advertisement may be mostly empty; a schedule needs space mainly between groups; a newspaper front page is dense on purpose. Different traditions also think about emptiness: Chinese ink painting speaks of “leaving white” (*liúbái*), and Japanese *ma* is often linked with intervals and empty space. Avoid turning such words into claims that a whole culture is “minimal”."
      ]
     },
     related:["elements-point-line-shape","alignment-and-proximity","gestalt-in-design"],
@@ -2288,7 +2288,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Repetition** reuses the same colors, typefaces, shapes, spacing and alignment, so parts of a design, or a set of designs, belong together. **Rhythm** is repetition with timing. **Unity** is the feeling that everything belongs; **variety** is the difference that keeps it interesting.",
-      "A transit company’s signs, timetables and tickets are recognized as one family because they repeat a few features strictly.",
+      "A transit company’s signs, schedules and tickets are recognized as one family because they repeat a few features strictly.",
       {key:"Repeat to unify, vary to keep interest, break the pattern once to point."}
      ],
      builder:[

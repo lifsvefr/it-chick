@@ -161,7 +161,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Look at real charts with the ideas from this lesson.", tasks:[
      {t:"Name the encodings in two real charts", how:["Find two charts in a news site, a report or an app you use (a fitness app, a bank app, a weather app).","For each chart, write what is encoded as a position, a length, an angle, an area or a shade.","Say whether the comparison that matters most uses a position on a shared scale. If it doesn’t, say what chart you would use instead."], write:"Two charts, their encodings, and one change you would make."},
-     {t:"Sort a bar chart of your own data", how:["Make a small table of something you count, with five to eight categories: books read by family members, money spent in different shops, steps on different days of the week.","Decide: do the categories have a natural order? Days of the week do; shops don’t.","If they have no natural order, sort the rows by value. Then insert a bar chart and check that the ranking is easy to see."], write:"Your categories, whether you sorted them, and why."}
+     {t:"Sort a bar chart of your own data", how:["Make a small table of something you count, with five to eight categories: books read by family members, money spent in different stores, steps on different days of the week.","Decide: do the categories have a natural order? Days of the week do; stores don’t.","If they have no natural order, sort the rows by value. Then insert a bar chart and check that the ranking is easy to see."], write:"Your categories, whether you sorted them, and why."}
    ], proof:"Two real charts with their encodings named, and a bar chart of your own data, sorted or in its natural order."},
    read:[
      {book:"wilke", where:"Chapter 2, “Visualizing data: Mapping data onto aesthetics”, and Chapter 5, “Directory of visualizations”", note:"The idea of encodings (Wilke’s “aesthetic mappings”), then a one-page visual menu of chart types."},
@@ -525,7 +525,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use the workflow on real charts and real data.", tasks:[
      {t:"Name the question behind five real charts", how:["Find five charts in news articles, reports, apps or your workplace.","For each, write the question it answers in one sentence and the chart family it belongs to.","Note one chart where a different type would answer the question better, and which type you would use."], write:"Five questions, and one chart you would redesign."},
-     {t:"Small multiples of your own", how:["Pick two or three groups you can count over five or six periods: steps per day for two people, spending per week in two shops, visitors on each weekday at two places.","Change the lists and names in `panels.py` and add a third `panel()` line if you have a third group.","Run it once with each panel’s own `max()`, then once with one shared top value. Write down which version tells the truth about the differences."], write:"Your groups, and what changed when the panels shared one scale."}
+     {t:"Small multiples of your own", how:["Pick two or three groups you can count over five or six periods: steps per day for two people, spending per week in two stores, visitors on each weekday at two places.","Change the lists and names in `panels.py` and add a third `panel()` line if you have a third group.","Run it once with each panel’s own `max()`, then once with one shared top value. Write down which version tells the truth about the differences."], write:"Your groups, and what changed when the panels shared one scale."}
    ], proof:"Five real charts with the questions they answer, and your own small multiples printed with separate and shared scales."},
    read:[
      {book:"wilke", where:"Chapter 12, “Visualizing associations among two or more quantitative variables” (Section 12.1 “Scatterplots”), and Chapter 13, “Visualizing time series and other functions of an independent variable” (Section 13.1 “Individual time series”)"},
@@ -1225,7 +1225,7 @@ ICA.addUnit({
     ]},
     {id:"t3u4-l4-x6", after:3, type:"match", q:"Match each situation with the most suitable way to show uncertainty.", pairs:[
       ["A scientific paper comparing six group averages","Error bars labeled “95% confidence intervals”","Experts read them quickly; the label says what they are."],
-      ["A public leaflet saying how likely a side effect is","100 icons with the affected number shaded","Frequency framing makes a chance concrete."],
+      ["A public flyer saying how likely a side effect is","100 icons with the affected number shaded","Frequency framing makes a chance concrete."],
       ["A trend line through 40 points","A shaded confidence band around the line","Shows the range of lines that fit, wider at the ends."],
       ["A news story on a poll lead of 3 points, where the lead’s margin is ±6","The range in words: “from 3 behind to 9 ahead”","3 − 6 = −3 and 3 + 6 = 9. Plain words stop readers treating the lead as exact, and show the race is too close to call."],
       ["A dashboard describing how much individual customers spend","Bars or a histogram of the spread of individuals","The question is about individuals, not the precision of an average."]
@@ -1872,7 +1872,7 @@ ICA.addUnit({
      {t:"Ordered, because 10115 comes before 20095 in every list", why:"The codes can be sorted, but a bigger code isn’t “more” of anything."},
      {t:"It isn’t data, because it has no unit", why:"Labels are data too. They are categorical data."}
    ]},
-   {id:"t3u4-q43", lesson:"t3u4-l1", level:3, q:"A shop wants one chart that shows, for each of five months, its total sales and how much came from online and from in-store. Readers care most about the totals. Which design fits best?", options:[
+   {id:"t3u4-q43", lesson:"t3u4-l1", level:3, q:"A store wants one chart that shows, for each of five months, its total sales and how much came from online and from in-store. Readers care most about the totals. Which design fits best?", options:[
      {t:"Stacked bars: one bar per month, with online and in-store stacked", ok:true, why:"When the totals matter most, stacked bars work: every total is read from the baseline. The top part is harder to compare, which is acceptable here."},
      {t:"A pie chart for each month", why:"Five pies are hard to compare with each other, and pies don’t show totals well."},
      {t:"Grouped bars only, with no totals", why:"Grouped bars compare the parts, but readers would have to add them up in their heads to see the totals."},
@@ -2014,7 +2014,7 @@ ICA.addUnit({
      {t:"It looks and is 1.25 times as big", why:"That would be true with a zero baseline. From 20, the visible lengths are 10 and 4."},
      {t:"It looks 6 times as long", why:"6 is the difference between the values, not a ratio."}
    ]},
-   {id:"t3u4-q57", lesson:"t3u4-l2", level:2, q:"A shop’s sales rose from 20,000 to 20,600, a 3% rise. The owner wants a chart that shows the rise honestly. Which is best?", options:[
+   {id:"t3u4-q57", lesson:"t3u4-l2", level:2, q:"A store’s sales rose from 20,000 to 20,600, a 3% rise. The owner wants a chart that shows the rise honestly. Which is best?", options:[
      {t:"A single bar of the change, +600, starting at zero", ok:true, why:"If the change is the story, chart the change. A bar of +600 from zero is honest proportional ink."},
      {t:"Two bars on an axis starting at 19,900", why:"From 19,900 the bars are 100 and 700 long, so the rise looks seven times as big."},
      {t:"Two 3D bars, so the difference stands out", why:"3D distorts lengths and doesn’t fix the baseline."},

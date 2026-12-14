@@ -1019,7 +1019,7 @@ ICA.addUnit({
           {v:0.786, tol:0.001, why:"That’s the share of points inside, which estimates π ÷ 4. Multiply by 4."},
           {v:1.572, tol:0.001, why:"That’s the share times 2. The quarter circle is π ÷ 4 of the square, so multiply the share by 4."}
         ]},
-      {id:"t2u11-l7-x2", type:"mcq", after:5, q:"A town simulates its new bus timetable. The model assumes every bus leaves exactly on time. It predicts that nobody waits more than 10 minutes. What is the main weakness?", options:[
+      {id:"t2u11-l7-x2", type:"mcq", after:5, q:"A town simulates its new bus schedule. The model assumes every bus leaves exactly on time. It predicts that nobody waits more than 10 minutes. What is the main weakness?", options:[
           {t:"The assumption that buses are always on time; real delays would make waits longer", ok:true, why:"Right. A simulation is only as good as its assumptions, and this one leaves out delays, which matter most for waiting times."},
           {t:"It should have used a seed", why:"A seed makes the run repeatable. It doesn’t fix an assumption that is wrong."},
           {t:"It ran too many trials", why:"More trials make an estimate steadier. The problem here is what the model leaves out."},

@@ -1865,7 +1865,7 @@ ICA.addUnit({
           {
             t: "Test a small question of your own",
             how: [
-              "Collect 8 to 12 numbers in each of two groups: for example the minutes of your phone calls on weekdays and at weekends, or the price of the same items in two shops.",
+              "Collect 8 to 12 numbers in each of two groups: for example the minutes of your phone calls on weekdays and at weekends, or the price of the same items in two stores.",
               "Write H₀ and H₁ in words before you look at the means.",
               "In the R scratchpad, put the groups in `a <- c(…)` and `b <- c(…)`, then use the shuffle code from Your turn 3. Change `old` and `new` to `a` and `b`, the 12s and 24 to your group sizes, and 3.5 to your own difference.",
               "Write one sentence with the difference and the p-value. Were your groups random samples? Say what that means for your conclusion."
@@ -2809,7 +2809,7 @@ ICA.addUnit({
         {
           id: "t3u6-l4-x9",
           type: "number",
-          q: "A chi-square test of independence uses a table with 2 rows (two shops) and 5 columns (five payment methods). How many degrees of freedom does it have?",
+          q: "A chi-square test of independence uses a table with 2 rows (two stores) and 5 columns (five payment methods). How many degrees of freedom does it have?",
           answer: 4,
           tol: 0,
           unit: "",
@@ -3162,7 +3162,7 @@ ICA.addUnit({
         {
           id: "t3u6-l10-x1",
           type: "number",
-          q: "For deliveries between 2 km and 15 km, a shop’s delivery time follows ŷ = 12 + 1.5x, where x is the distance in km and ŷ is in minutes. What delivery time does the line predict for 8 km?",
+          q: "For deliveries between 2 km and 15 km, a store’s delivery time follows ŷ = 12 + 1.5x, where x is the distance in km and ŷ is in minutes. What delivery time does the line predict for 8 km?",
           answer: 24,
           tol: 0.01,
           unit: "minutes",

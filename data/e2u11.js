@@ -145,7 +145,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Passports, visas and unequal mobility ===================== */
   {id:"e2u11-l6", title:"Passports, visas and unequal mobility", minutes:70,
-   hook:{q:"Before the First World War began in 1914, did travelers crossing most borders in western and central Europe need to show a passport?", options:["Yes: passports had been checked at every European border since the Middle Ages","Mostly no: in much of Europe passports were rarely demanded, though some states and some groups faced controls","No: passports had not been invented yet","Only people traveling by ship needed one"], answer:1, reveal:"**Mostly no.** In the decades before 1914 many European states rarely asked travelers for passports. Some, such as the Russian Empire, kept strict controls. And countries like the United States already restricted particular groups (the Chinese Exclusion Act of 1882). The war changed this: governments made passports compulsory as a wartime measure, and the controls stayed. This lesson looks at how passports and visas work, and why where you were born shapes how easily you can travel."},
+   hook:{q:"Before the First World War began in 1914, did travelers crossing most borders in western and central Europe need to show a passport?", options:["Yes: passports had been checked at every European border since the Middle Ages","Mostly no: they were rarely asked for","No: passports had not been invented yet","Only people traveling by ship needed one"], answer:1, reveal:"**Mostly no.** In the decades before 1914 many European states rarely asked travelers for passports. Some, such as the Russian Empire, kept strict controls. And countries like the United States already restricted particular groups (the Chinese Exclusion Act of 1882). The war changed this: governments made passports compulsory as a wartime measure, and the controls stayed. This lesson looks at how passports and visas work, and why where you were born shapes how easily you can travel."},
    goals:[
      "Tell a short history of the passport, from wartime controls to documents that machines can read",
      "Explain what a visa, a visa waiver, an online travel permission and a residence permit each do",
@@ -528,7 +528,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Who is a refugee ===================== */
   {id:"e2u11-l3", title:"Who is a refugee: the 1951 Convention and wider definitions", minutes:70,
-   hook:{q:"When the Refugee Convention was adopted in 1951, which refugees could it cover?", options:["Anyone in the world fleeing persecution, at any time","Only people who became refugees because of events before 1 January 1951. States could also limit it to events in Europe","Only refugees living in UN camps","Only people fleeing one named country"], answer:1, reveal:"**Only people displaced by events before 1951, and states could choose to limit it to Europe.** The Convention was written for the millions uprooted by the Second World War. As new refugee situations arose in Africa, Asia and elsewhere, those limits made less and less sense, and the 1967 Protocol removed them. This lesson applies the refugee definition to cases and shows how Africa, Latin America and Europe built their own rules on top."},
+   hook:{q:"When the Refugee Convention was adopted in 1951, which refugees could it cover?", options:["Anyone in the world fleeing persecution, at any time","Only people uprooted by events before 1951","Only refugees living in UN camps","Only people fleeing one named country"], answer:1, reveal:"**Only people displaced by events before 1951, and states could choose to limit it to Europe.** The Convention was written for the millions uprooted by the Second World War. As new refugee situations arose in Africa, Asia and elsewhere, those limits made less and less sense, and the 1967 Protocol removed them. This lesson applies the refugee definition to cases and shows how Africa, Latin America and Europe built their own rules on top."},
    goals:[
      "Explain why the refugee regime was created and how the 1967 Protocol changed the 1951 Convention",
      "Apply the five parts of the refugee definition to cases",
@@ -1128,7 +1128,7 @@ ICA.addUnit({
       " ",
       {t:"Passport rankings are official figures published by the UN every year.", flag:true, why:"Inaccurate. Private companies publish them, with differing methods."},
       " ",
-      {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"Accurate: that is the IR term, applied to borders as border securitization."}
+      {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"Accurate: that is the term from international relations, applied to borders as border securitization."}
     ]},
     {id:"e2u11-l10-x1", after:3, type:"sort", q:"Sort each invented policy: externalization, detention, or neither?", buckets:["Externalization","Immigration detention","Neither"], items:[
       {t:"A country pays a neighbor’s coastguard to stop boats from leaving.", b:0, why:"Acting beyond its own border to prevent departures: externalization."},
@@ -1801,7 +1801,7 @@ ICA.addUnit({
       "Free movement usually covers citizens of member states only, not everyone living there."
      ],
      builder:[
-      {table:[["Regime","Key dates","Main rights"],["EU / EEA and Switzerland","Treaty of Rome 1957; Directive 2004/38","Live, work and study; stays over three months need work, study or sufficient means and health cover"],["ECOWAS","Protocol of 29 May 1979","Visa-free entry up to 90 days; residence and establishment phases partly implemented"],["Mercosur Residence Agreement","Signed 2002, in force 2009","Two-year residence and work permit, convertible to permanent; based on nationality and a clean criminal record"],["AU Free Movement Protocol","Adopted 29 January 2018","Entry, residence, establishment; needs 15 ratifications; 4 by mid-2026 (Mali, Niger, Rwanda, São Tomé and Príncipe)"]]},
+      {table:[["Regime","Key dates","Main rights"],["EU, EEA and Switzerland","Treaty of Rome 1957; Directive 2004/38","Live, work and study; stays over three months need work, study or sufficient means and health cover"],["ECOWAS","Protocol of 29 May 1979","Visa-free entry up to 90 days; residence and establishment phases partly implemented"],["Mercosur Residence Agreement","Signed 2002, in force 2009","Two-year residence and work permit, convertible to permanent; based on nationality and a clean criminal record"],["AU Free Movement Protocol","Adopted 29 January 2018","Entry, residence, establishment; needs 15 ratifications; 4 by mid-2026 (Mali, Niger, Rwanda, São Tomé and Príncipe)"]]},
       "**Schengen** is about border checks. It has 29 members. Ireland and Cyprus are in the EU but not Schengen (in December 2026 the Commission said Cyprus was ready to join); Iceland, Liechtenstein, Norway and Switzerland are in Schengen but not the EU. Bulgaria and Romania became full members in January 2025. The UK’s free movement with the EU ended on 31 December 2020.",
       "Other arrangements: Gulf Cooperation Council citizens’ mobility, the Australia–New Zealand Trans-Tasman Travel Arrangement (1973), the East African Community common market and CARICOM’s free movement of skilled nationals. In January 2025 Burkina Faso, Mali and Niger formally left ECOWAS, which raised questions about future free-movement arrangements with them.",
       "**Why do states agree?** Common reasons include labor-market needs, regional trade and integration, historical ties and the wish to make cross-border life (traders, families, students) legal and simpler. **Why do they hesitate?** Concerns include security, pressure on public services, competition for jobs and the cost of building identity and border systems that make the rules work."
@@ -1826,7 +1826,7 @@ ICA.addUnit({
       "**Remittances** are money that migrants send home, usually to family in another country, often in small amounts every month.",
       "Added up, they are huge. The World Bank estimated about $685 billion in recorded remittances to low- and middle-income countries in 2024, more than foreign direct investment and official aid combined.",
       "Sending money costs a **fee** plus an **exchange-rate margin** (a worse rate than the market one). The UN goal is to cut the cost to under 3 percent by 2030; the World Bank’s latest global average (September 2025) was about 6.4 percent of a $200 transfer.",
-      {key:"True cost = fee + exchange-rate margin. Always compare both."},
+      {key:"The true cost is the fee plus the exchange-rate margin. Always compare both."},
       "Remittances are private money earned by workers and spent as families choose: on food, school fees, medicine, housing or a small business. They are not aid, and they don’t pass through governments."
      ],
      builder:[
