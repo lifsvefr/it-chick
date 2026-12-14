@@ -161,7 +161,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e5u5-l2", title:"Phrasal and multi-word verbs", minutes:60,
-   hook:{q:"Hana wants a heater switched off. Which of these is NOT possible in standard English?", options:["Turn the heater off.","Turn off the heater.","Turn it off.","Turn off it."], answer:3, reveal:"**“Turn off it.”** With a noun, you can put the object on either side of *off*: *turn off the heater* or *turn the heater off*. With a pronoun such as *it*, *them* or *her*, the pronoun must go in the middle: *turn it off*. Learners often meet this rule late. In this lesson you will see which verbs separate, which do not, and why the meaning of these verbs is so hard to guess."},
+   hook:{q:"Hana wants a heater switched off. Which of these is NOT possible in standard English?", options:["Turn the heater off.","Turn off the heater.","Turn it off.","Turn off it."], answer:3, reveal:"**“Turn off it.”** With a noun, you can put the object on either side of *off*: *turn off the heater* or *turn the heater off*. With a pronoun such as *it*, *them* or *her*, the pronoun must go in the middle: *turn it off*. Learners often meet this rule late. Below, you see which verbs separate, which do not, and why the meaning of these verbs is so hard to guess."},
    goals:[
      "Name the three types of multi-word verb and give an example of each",
      "Place a pronoun or noun object correctly with separable and inseparable verbs",
@@ -577,7 +577,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e5u5-l5", title:"Loanwords and false friends", minutes:60,
-   hook:{q:"Emma, an English speaker, is visiting Madrid. She wants to say that she feels embarrassed, so she tells her new friends in Spanish, “Estoy muy embarazada.” They look very surprised. What did she just tell them?", options:["She is very embarrassed","She is very pregnant","She is very angry","She is very lost"], answer:1, reveal:"**She is very pregnant.** Spanish *embarazada* means “pregnant.” It looks like English *embarrassed*, but the meaning is different. A word like this is called a false friend. In this lesson you will meet false friends from many languages, see where some English words came from, and learn to explain a false friend kindly."},
+   hook:{q:"Emma, an English speaker, is visiting Madrid. She wants to say that she feels embarrassed, so she tells her new friends in Spanish, “Estoy muy embarazada.” They look very surprised. What did she just tell them?", options:["She is very embarrassed","She is very pregnant","She is very angry","She is very lost"], answer:1, reveal:"**She is very pregnant.** Spanish *embarazada* means “pregnant.” It looks like English *embarrassed*, but the meaning is different. A word like this is called a false friend. Below, you meet false friends from many languages, see where some English words came from, and learn to explain a false friend kindly."},
    goals:[
      "Explain what a loanword and a false friend are, with examples from several languages",
      "Recognize common false friends, such as Spanish *embarazada*, German *Gift*, French *actuellement* and Italian *camera*, and give the English word to use",

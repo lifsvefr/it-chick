@@ -99,7 +99,7 @@ ICA.addUnit({
       {t:"Floods destroy part of the wheat harvest (market: wheat)", b:1, why:"Weather changes how much sellers can offer at each price."},
       {t:"Incomes rise in a large country that eats more meat as it gets richer (market: meat)", b:0, why:"Income changes how much buyers want at each price."},
       {t:"A cheaper way to make batteries is invented (market: batteries)", b:1, why:"Lower production costs let sellers offer more at each price."},
-      {t:"The price of tea rises (market: coffee, a substitute)", b:0, why:"A dearer substitute makes buyers want more coffee at every coffee price."},
+      {t:"The price of tea rises (market: coffee, a substitute)", b:0, why:"A more expensive substitute makes buyers want more coffee at every coffee price."},
       {t:"A new tax is charged to every seller per liter of fuel (market: fuel)", b:1, why:"A tax on sellers raises their cost of supplying each liter, shifting supply."},
       {t:"Tourists stop visiting after a travel warning (market: hotel rooms)", b:0, why:"Fewer would-be buyers shift demand for rooms to the left."}
     ]},
@@ -487,7 +487,7 @@ ICA.addUnit({
         ["Fall in the price of a main export","Less foreign demand: tends to depreciate","Months"],
         ["Political or financial risk","Investors leave: tends to depreciate","Can be sudden"]
       ]},
-      "Over long periods, currencies tend to move toward what relative inflation rates imply, a version of PPP. In the short run, capital flows and expectations dominate. Economists distinguish the nominal rate from the [[real-exchange-rate|real exchange rate]], which adjusts for price levels and measures competitiveness. A depreciation makes exports cheaper abroad and imports dearer at home. It can boost exporters, but it also raises inflation and the burden of debts owed in foreign currency (see [[original-sin-debt]])."
+      "Over long periods, currencies tend to move toward what relative inflation rates imply, a version of PPP. In the short run, capital flows and expectations dominate. Economists distinguish the nominal rate from the [[real-exchange-rate|real exchange rate]], which adjusts for price levels and measures competitiveness. A depreciation makes exports cheaper abroad and imports more expensive at home. It can boost exporters, but it also raises inflation and the burden of debts owed in foreign currency (see [[original-sin-debt]])."
     ]},
     {h:"Fixed, floating and in between", body:[
       "Governments choose an exchange-rate regime. The IMF classifies every member’s regime each year in its *Annual Report on Exchange Arrangements and Exchange Restrictions*. The range runs from free floats to giving up a national currency altogether:",
@@ -633,7 +633,7 @@ ICA.addUnit({
         ["Current PPP dollars","Living standards in one year","PPP rates are estimates, revised with each ICP round"],
         ["Constant PPP dollars (e.g. 2021)","Living standards across countries and years","Best for long comparisons; still an estimate"]
       ]},
-      "PPP figures are in [[international-dollar|international dollars]]. This unit buys in each country what one US dollar buys in the United States. For the poverty line and long-run comparisons, the World Bank now uses 2021 PPPs from the International Comparison Program (Lesson 2; see [[international-poverty-line]])."
+      "PPP figures are in [[international-dollar|international dollars]]. An international dollar buys in each country what one US dollar buys in the United States. For the poverty line and long-run comparisons, the World Bank now uses 2021 PPPs from the International Comparison Program (Lesson 2; see [[international-poverty-line]])."
     ]},
     {h:"Years, projections and revisions", body:[
       "Many countries measure their accounts over a [[fiscal-year|fiscal year]] rather than a calendar year. The IMF’s statistical appendix notes that Bangladesh’s national accounts run from July to June and India’s from April to March. Databases label these years in their own ways. That is one reason why IMF and World Bank figures for the same “year” rarely match exactly.",
@@ -781,7 +781,7 @@ ICA.addUnit({
      {t:"As direct investment in the financial account", ok:true, why:"Yes. A lasting stake of 10% or more of voting power is direct investment."},
      {t:"It is not recorded because it is a private deal", why:"Private cross-border transactions are what the balance of payments records."}]},
    {id:"e4u23-cp08", lesson:"e4u23-l4", level:2, q:"A country imports most of its fuel and much of its food. Its currency falls 30% against the dollar. What is the likely effect on its consumer price index?", options:[
-     {t:"It falls, because exports become cheaper", why:"Cheaper exports help foreign buyers; at home, imported goods become dearer."},
+     {t:"It falls, because exports become cheaper", why:"Cheaper exports help foreign buyers; at home, imported goods become more expensive."},
      {t:"It rises, as imported fuel and food cost more in local currency", ok:true, why:"Yes. A depreciation raises import prices, which feed into the CPI basket, hitting poorer households hardest."},
      {t:"It stays the same, because the CPI basket counts only goods made inside the country", why:"The CPI basket includes imported goods households buy, such as fuel and food."},
      {t:"It cannot change, because the CPI is fixed in a base year", why:"The basket is fixed, but its cost is measured every period, so the index moves."}]},
@@ -884,7 +884,7 @@ ICA.addUnit({
       "**Subsidies at scale.** The IMF estimated explicit fossil-fuel subsidies at about 1.3 trillion dollars in 2022, and 7 trillion (7.1% of world GDP) including unpriced environmental costs. It notes that fuel subsidies benefit richer households more than poorer ones."
      ],
      pro:[
-      "**Evidence tests the model.** Card and Krueger (*American Economic Review*, 1994) found no fall in fast-food jobs after New Jersey’s minimum-wage rise. One explanation is monopsony, where employers set wages. Neumark and Wascher (*American Economic Review*, 2000) re-examined the case with payroll data and found job losses. Diamond, McQuade and Qian (*American Economic Review*, 2019) found San Francisco’s rent-control expansion helped sitting tenants stay but reduced rental supply. Both are now standard seminar references for “it depends”.",
+      "**Evidence tests the model.** Card and Krueger (*American Economic Review*, 1994) found no fall in fast-food jobs after New Jersey’s minimum-wage rise. One explanation is monopsony, where employers set wages. Neumark and Wascher (*American Economic Review*, 2000) re-examined the case with payroll data and found job losses. Diamond, McQuade and Qian (*American Economic Review*, 2019) found San Francisco’s rent-control expansion helped sitting tenants stay but reduced rental supply. Both cases, minimum wages and rent control, are now standard seminar references for “it depends”.",
       "**Political economy.** Subsidies are easy to start and hard to stop because their benefits are visible and their costs spread out. Reforms are often paired with targeted cash transfers or phased in, and debated as matters of fairness and state legitimacy as much as efficiency.",
       "**Second-best cases.** Where a market already has a failure (pollution, market power), a tax or control can improve outcomes. A carbon tax is designed to correct an externality, not to raise prices for their own sake (Unit 17)."
      ]
@@ -983,7 +983,7 @@ ICA.addUnit({
       {key:"Trade usually raises total income and usually creates concentrated losers."}
      ],
      builder:[
-      "**Opportunity cost** decides comparative advantage. In Selu one worker-day makes 4 sacks of rice or 2 bicycles, so a bicycle costs 2 sacks. In Varn a day makes 1 sack or 1 bicycle, so a bicycle costs 1 sack. Varn should make bicycles and Selu rice. Unit 16 works through output before and after.",
+      "**Opportunity cost** decides comparative advantage. In Selu one worker-day makes 4 sacks of rice or 2 bicycles, so a bicycle costs 2 sacks. In Varn a day makes 1 sack or 1 bicycle, so a bicycle costs 1 sack. Varn should make bicycles and Selu rice. Lesson 3 of Unit 14 works through output before and after.",
       {table:[
         ["Theory","Explains","Names"],
         ["Ricardian","Trade from differences in productivity","Ricardo, 1817"],
@@ -1365,7 +1365,7 @@ ICA.addUnit({
      {t:"China, with 18.9% of world GDP", ok:true, why:"Right: about 28.8 trillion dollars in PPP terms."},
      {t:"India, with 7.2% of world GDP", why:"India was third at PPP."},
      {t:"The European Union as a single country", why:"The ICP ranks economies, and the EU is not one country; China ranked first."}]},
-   {id:"e4u23-q17", lesson:"e4u23-l2", level:3, q:"A minister says: “Our unemployment rate is only 3%, lower than in many rich countries. So our labour market is healthier.” Hana, a policy adviser, is unsure. What is the best question to ask next?", options:[
+   {id:"e4u23-q17", lesson:"e4u23-l2", level:3, q:"A minister says: “Our unemployment rate is only 3%, lower than in many rich countries. So our labor market is healthier.” Hana, a policy adviser, is unsure. What is the best question to ask next?", options:[
      {t:"What is the GDP deflator, and how fast did it rise?", why:"The deflator measures prices, not labor-market health."},
      {t:"How many work informally, and what is the participation rate?", ok:true, why:"Right. In many economies low measured unemployment hides informal work and underemployment, and people who stop looking drop out of the count."},
      {t:"Is the rate measured in PPP dollars or at market rates?", why:"Unemployment rates are percentages of the labor force, not money."},
@@ -1446,7 +1446,7 @@ ICA.addUnit({
      {t:"It helps exporters, hurts importers and raises foreign-currency debts", ok:true, why:"Right: it also raises the burden of any debts owed in foreign currency. Who gains and who loses depends on what people sell, buy and owe."},
      {t:"It helps everyone in the country, because exports become cheaper for foreign buyers", why:"Importers and foreign-currency borrowers lose."},
      {t:"It affects only foreign tourists", why:"It affects import prices, inflation, exporters and debtors at home."},
-     {t:"It has no effect on prices at home", why:"Imported goods become dearer in local currency, which pushes up inflation."}]},
+     {t:"It has no effect on prices at home", why:"Imported goods become more expensive in local currency, which pushes up inflation."}]},
    {id:"e4u23-q33", lesson:"e4u23-l4", level:1, q:"How does a central bank defend a pegged exchange rate when people are selling its currency?", options:[
      {t:"It sells its own currency and buys dollars", why:"That would push its currency down further."},
      {t:"It buys its own currency with reserves", ok:true, why:"Right: it buys its own currency with foreign-exchange reserves, and may raise interest rates. Higher rates make holding the currency more attractive."},

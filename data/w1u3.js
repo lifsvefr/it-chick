@@ -73,7 +73,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Work on paper or in your notes app. For each general word, write **three steps down the ladder**, each more specific than the last. Then write one sentence that uses your most specific step.",
       {ol:["a vehicle","a drink","bad weather","a problem at work"]},
-      "Example: *a building* → *a house* → *a wooden house* → *a two-story wooden house with a blue door*. Sentence: “We stayed in a two-story wooden house with a blue door.”",
+      "Example: *a building*, then *a house*, then *a wooden house*, then *a two-story wooden house with a blue door*. Sentence: “We stayed in a two-story wooden house with a blue door.”",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -121,26 +121,26 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l1-x1", after:2, type:"mcq", q:"A landlord writes to tenants: “Some work will be done on the building soon.” Which change makes it most **precise**?", options:[
-      {t:"“Workers from a local company will do some important work on the building soon.”", why:"*Important* and *very soon* are still vague. The tenant still doesn’t know what or when."},
+      {t:"“Workers from a local company will do some important work on the building soon.”", why:"*Some*, *important* and *soon* are still vague. Tenants still don’t know what work or when."},
       {t:"“Please be aware that maintenance work is scheduled for the near future.”", why:"This is more formal, not more precise. “The near future” is as vague as “soon.”"},
       {t:"“Workers will repaint the stairwell on June 3 and 4, from 9 a.m. to 4 p.m.”", ok:true, why:"It says what work, where and when, so tenants can plan."}
     ]},
     {id:"w1u3-l1-x2", after:2, type:"spot", q:"Ines wrote this note to a new colleague. Tap the words or phrases that are too **vague** for the colleague to act on.", ask:"too vague", parts:[
-      "Welcome! Please send me ", {t:"the stuff", flag:true, why:"Which documents? The colleague can’t act on “stuff.”"}, " for your contract ", {t:"soon", flag:true, why:"When is soon? Give a day."}, ". Your desk is ", {t:"on the second floor", flag:false, why:"A floor is a clear place."}, ", ", {t:"by the window", flag:false, why:"A landmark the colleague can find."}, ". Training starts ", {t:"on Monday at 9 a.m.", flag:false, why:"A day and a time: precise."}, " and lasts ", {t:"a while", flag:true, why:"An hour? A week? The colleague can’t plan."}, "."
+      "Welcome! Please send me ", {t:"the stuff", flag:true, why:"Which documents? The colleague can’t act on “stuff.”"}, " for your contract ", {t:"soon", flag:true, why:"When is soon? Give a day."}, ". Your desk is ", {t:"on the second floor", flag:false, why:"A floor is a clear place."}, ", ", {t:"by the window", flag:false, why:"It is a landmark the colleague can find."}, ". Training starts ", {t:"on Monday at 9 a.m.", flag:false, why:"It gives a day and a time, so it is precise."}, " and lasts ", {t:"a while", flag:true, why:"An hour? A week? The colleague can’t plan."}, "."
     ]},
     {id:"w1u3-l1-x3", after:3, type:"sort", q:"Is each word **concrete** (you can see, hear, touch or count it) or **abstract** (an idea or quality)?", buckets:["Concrete","Abstract"], items:[
       {t:"a cracked phone screen", b:0, why:"You can see and touch it."},
-      {t:"reliability", b:1, why:"A quality: you can’t photograph it."},
+      {t:"reliability", b:1, why:"It is a quality, and you can’t photograph it."},
       {t:"three missed calls", b:0, why:"You can count them."},
-      {t:"friendship", b:1, why:"An idea about a relationship."},
+      {t:"friendship", b:1, why:"It names an idea about a relationship."},
       {t:"the smell of fresh bread", b:0, why:"You can smell it."},
-      {t:"improvement", b:1, why:"An idea. You need a detail to show it."}
+      {t:"improvement", b:1, why:"It is an idea. You need a detail to show it."}
     ]},
     {id:"w1u3-l1-x4", after:3, type:"order", q:"Put these from the **most general** to the **most specific**.", items:[
-      {t:"an animal", why:"The most general: it covers every animal."},
-      {t:"a bird", why:"Narrower: only birds."},
-      {t:"a parrot", why:"One kind of bird."},
-      {t:"a gray parrot that whistles when the phone rings", why:"One parrot, with details you can picture and hear."}
+      {t:"an animal", why:"This is the most general: it covers every animal."},
+      {t:"a bird", why:"This is narrower: it covers only birds."},
+      {t:"a parrot", why:"It names one kind of bird."},
+      {t:"a gray parrot that whistles when the phone rings", why:"It names one parrot, with details you can picture and hear."}
     ]},
     {id:"w1u3-l1-x5", after:3, type:"mcq", q:"A school website says: “We are committed to excellence in student wellbeing.” What would improve it most?", options:[
       {t:"Add more abstract words, such as “holistic,” “inclusive” and “caring”", why:"More abstract words make it even harder to picture."},
@@ -151,12 +151,12 @@ ICA.addUnit({
     {id:"w1u3-l1-x6", after:6, type:"match", q:"Match each piled-up phrase to the single word that replaces it best.", pairs:[
       ["said in a quiet, secret voice","whispered","*Whispered* means speaking very quietly, often so others can’t hear."],
       ["very, very big","enormous","*Enormous* means extremely big."],
-      ["ate quickly and greedily","gulped","*Gulped* is swallowing fast and in large amounts."],
-      ["looked at it for a long time","stared","*Stared* is looking for a long time without looking away."]
+      ["ate quickly and greedily","gulped","*Gulp* means to swallow fast, in large amounts."],
+      ["looked at it for a long time","stared","*Stare* means to look at something for a long time without looking away."]
     ]},
     {id:"w1u3-l1-x7", after:6, type:"mcq", q:"Tomás writes: “The nurse **walked** to the room where the alarm was ringing.” He wants to show the nurse was in a hurry. Which verb is best?", options:[
       {t:"strolled", why:"*Strolled* means walking slowly and calmly: the opposite of a hurry."},
-      {t:"perambulated", why:"A rare, formal word for walking. It doesn’t show a hurry, and many readers won’t know it."},
+      {t:"perambulated", why:"It is a rare, formal word for walking. It doesn’t show a hurry, and many readers won’t know it."},
       {t:"rushed", ok:true, why:"*Rushed* shows speed and urgency in one common word."},
       {t:"proceeded", why:"*Proceeded* is formal and tells us nothing about speed."}
     ]},
@@ -224,7 +224,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 278"><rect class="d-lup" x="60" y="8" width="220" height="46" rx="8" stroke-width="2"/><text x="170" y="28" text-anchor="middle" font-weight="bold">Will this reader</text><text x="170" y="45" text-anchor="middle" font-weight="bold">know this word?</text><path class="d-ink" d="M120 54 L64 90 M220 54 L276 90" stroke-width="2"/><text class="s" x="80" y="72" text-anchor="end">yes</text><text class="s" x="262" y="72">no</text><rect class="d-sage" x="8" y="90" width="112" height="40" rx="8" stroke-width="2"/><text x="64" y="115" text-anchor="middle">Use it</text><rect class="d-soft" x="176" y="90" width="156" height="46" rx="8" stroke-width="2"/><text x="254" y="110" text-anchor="middle">Does the reader</text><text x="254" y="127" text-anchor="middle">need the idea?</text><path class="d-ink" d="M254 136 V160 M254 160 L150 186 M254 160 L279 186" stroke-width="2"/><rect class="d-gold" x="40" y="186" width="160" height="84" rx="8" stroke-width="2"/><text x="120" y="206" text-anchor="middle" font-weight="bold">Yes</text><text x="120" y="226" text-anchor="middle">Swap it for an</text><text x="120" y="243" text-anchor="middle">everyday word,</text><text x="120" y="260" text-anchor="middle">or define it</text><rect class="d-rose" x="226" y="186" width="106" height="84" rx="8" stroke-width="2"/><text x="279" y="206" text-anchor="middle" font-weight="bold">No</text><text x="279" y="226" text-anchor="middle">Skip it</text></svg>', alt:"A decision chart. Will this reader know this word? If yes, use it. If no, ask: does the reader need the idea? If yes, swap it for an everyday word or define it. If no, skip it.", cap:"Use, swap, define or skip: the choice depends on the reader."},
       {h:"Swap, define or skip"},
       {list:[
-        "**Swap** when an everyday word means the same: *hypertension* → *high blood pressure* for patients.",
+        "**Swap** when an everyday word means the same. For patients, write *high blood pressure* instead of *hypertension*.",
         "**Define** when the reader needs the term itself, for example because they will see it again on a form. Define it the first time, in plain words: “Your landlord must give you an **inventory**, a list of the furniture and items in the apartment.”",
         "**Skip** when the reader doesn’t need the idea at all. A customer needs to know the website is down until 6 p.m. They don’t need the name of the server that failed."
       ]},
@@ -240,7 +240,7 @@ ICA.addUnit({
       "Hints: *MFA* is multi-factor authentication: signing in with a password **and** a second step, such as a code from your phone. *SSO* (single sign-on) is one work account that opens many work apps. *EOD* means end of day. Invent any detail you need, such as a time or a phone extension. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"From Monday, signing in to your work account will take two steps: your password, and then a code from an app on your phone.\n\nPlease set this up before 5 p.m. on Friday:\n1. Install an authenticator app on your phone. Any free one works.\n2. Go to the account page on the staff website and choose “Set up two-step sign-in.”\n3. Follow the steps on the screen.\n\nIf you don’t set it up by Friday, you won’t be able to sign in on Monday.\n\nNeed help? Call the IT help desk on extension 4400.", label:"A model answer to Your turn 2"},
+      {ex:"From Monday, signing in to your work account will take two steps: your password, and then a code from an app on your phone.\n\nPlease set this up before 5 p.m. on Friday:\n1. Install an authenticator app on your phone. Any free one works.\n2. Go to the account page on the staff website and choose “Set up two-step sign-in.”\n3. Follow the steps on the screen.\n\nIf you don’t set it up by Friday, you won’t be able to sign in on Monday.\n\nNeed help? Call the IT help desk at extension 4400.", label:"A model answer to Your turn 2"},
       "**What changed.** *MFA* became a plain description of what staff will see: two steps, a password and a code. *SSO accounts* became *your work account*. The reader doesn’t need the term, so the model skips it. *Self-service portal* became *the account page on the staff website*. *EOD Friday* became a time, and *locked out* became what will actually happen. The steps are in a list, because readers will follow them one by one."
     ]},
     {h:"Clichés and stock phrases", body:[
@@ -285,8 +285,8 @@ ICA.addUnit({
     {id:"w1u3-l2-x3", after:1, type:"mcq", q:"Which sign at a swimming pool is clearer for most readers?", options:[
       {t:"“Prior to entering the pool, all patrons are required to shower.”", why:"*Prior to* and *patrons* are formal words that add nothing."},
       {t:"“Showering is necessary in the event that you enter the pool.”", why:"*In the event that* is a stock phrase for *if*, and the order is awkward."},
-      {t:"“Patrons must commence showering prior to pool usage.”", why:"Three formal words where plain ones would do: *start*, *before*, *using*."},
-      {t:"“Please shower before you get into the pool.”", ok:true, why:"Short, common words, and it speaks to the reader directly."}
+      {t:"“Patrons must commence showering prior to pool usage.”", why:"It uses three formal words where plain ones would do: *start*, *before* and *using*."},
+      {t:"“Please shower before you get into the pool.”", ok:true, why:"It uses short, common words, and it speaks to the reader directly."}
     ]},
     {id:"w1u3-l2-x4", after:4, type:"sort", q:"Is the technical term **fine for this reader**, or should the writer **swap or define** it?", buckets:["Fine for this reader","Swap or define it"], items:[
       {t:"A nurse writes “BP” in a patient chart for the next nurse.", b:0, why:"Both nurses know the term. It is fast and exact."},
@@ -302,24 +302,24 @@ ICA.addUnit({
       {t:"Put it in capital letters so readers notice it", why:"Capitals don’t explain anything."}
     ]},
     {id:"w1u3-l2-x6", after:7, type:"spot", q:"Tap the **clichés** in this message from a team leader.", ask:"cliché", parts:[
-      {t:"At the end of the day", flag:true, why:"A cliché that adds nothing. Cut it."}, ", ", {t:"the new schedule", flag:false, why:"A plain, specific phrase."}, " is ", {t:"a win-win", flag:true, why:"A worn-out phrase. Say who gains what."}, ". It gives us ", {t:"two free afternoons a month", flag:false, why:"A concrete fact. Keep it."}, ", so let’s ", {t:"hit the ground running", flag:true, why:"A cliché. Say what to do first."}, " ", {t:"on Monday", flag:false, why:"A clear time."}, "."
+      {t:"At the end of the day", flag:true, why:"It is a cliché that adds nothing. Cut it."}, ", ", {t:"the new schedule", flag:false, why:"This is a plain, specific phrase."}, " is ", {t:"a win-win", flag:true, why:"It is a worn-out phrase. Say who gains what."}, ". It gives us ", {t:"two free afternoons a month", flag:false, why:"It is a concrete fact. Keep it."}, ", so let’s ", {t:"hit the ground running", flag:true, why:"It is a cliché. Say what to do first."}, " ", {t:"on Monday", flag:false, why:"It gives a clear time."}, "."
     ]},
     {id:"w1u3-l2-x7", after:7, type:"mcq", q:"Which of these is a polite **convention** that a writer usually keeps, not a cliché to cut?", options:[
-      {t:"“Think outside the box”", why:"A cliché. Name the new method instead."},
-      {t:"“In this day and age”", why:"A cliché for *today*."},
-      {t:"“At the end of the day”", why:"A cliché that usually adds nothing."},
-      {t:"“Best regards”", ok:true, why:"A closing that readers expect in an email. It does a job."}
+      {t:"“Think outside the box”", why:"It is a cliché. Name the new method instead."},
+      {t:"“In this day and age”", why:"It is a cliché for *today*."},
+      {t:"“At the end of the day”", why:"It is a cliché that usually adds nothing."},
+      {t:"“Best regards”", ok:true, why:"It is a closing that readers expect in an email, and it does a job."}
     ]},
     {id:"w1u3-l2-x8", after:7, type:"mcq", q:"Ji-woo writes to partners in five countries. Which request is clearest for readers of English as a second language?", options:[
       {t:"“Could you give me a ballpark figure for the cost by EOD?”", why:"*Ballpark figure* is an idiom and *EOD* is an abbreviation. Both may confuse readers and translation tools."},
       {t:"“Can you touch base and give me a rough idea ASAP?”", why:"*Touch base* is an idiom, and *ASAP* gives no real deadline."},
-      {t:"“Could you send me a rough cost estimate by Friday?”", ok:true, why:"Literal words and a clear day. Easy to read and to translate."}
+      {t:"“Could you send me a rough cost estimate by Friday?”", ok:true, why:"It uses literal words and a clear day, so it is easy to read and to translate."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Plain-word pass", how:["Choose a message, form or notice you need to write this week.","Look for the words in this lesson’s swap table, and for stock phrases such as *please do not hesitate to*.","Swap each one for a plain word, or cut it. Keep the polite conventions.","Don’t paste private or work-confidential text into online tools."]},
      {t:"Explain your jargon", how:["Write down five words from your job, studies or hobby that outsiders might not know.","For each, decide: swap, define or skip?","Write a one-sentence plain definition for the two that outsiders need most."]},
-     {t:"Reflect", how:["Which formal word or stock phrase do I use most?","Did any swap change the meaning? If so, I kept the longer word.","Which cliché did I replace with a fact?"]}
+     {t:"Reflect", how:["Which formal word or stock phrase do I use most?","Did any swap change the meaning? If so, did I keep the longer word?","Which cliché did I replace with a fact?"]}
    ], proof:"A plain-word version of Dana’s email, a jargon-free IT message, and a cliché-free newsletter paragraph."},
    read:[
      {book:"fplg", where:"Section III.a.3 “Other word issues”: i. Use short, simple words; v. Avoid legal, foreign, and technical jargon", note:"Short sections with lists of plain swaps."},
@@ -369,7 +369,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Informal: Hey! Can’t do Wednesday, sorry. How about Thursday morning? Let me know by Monday.\n\nNeutral: Hi Amira, I’m sorry, I can’t make the meeting on Wednesday. Could we move it to Thursday morning? Please let me know by Monday.\n\nFormal: Dear Dr. Mensah, Unfortunately, I am unable to attend the meeting on Wednesday. Would it be possible to move it to Thursday morning? I would be grateful for a reply by Monday.", label:"A model answer to Your turn 1"},
-      "**What changed.** The greeting (*Hey!*, *Hi Amira*, *Dear Dr. Mensah*). Contractions (*can’t*, *I’m*) disappear in the formal version. *Can’t do* became *can’t make*, then *am unable to attend*. The request became more indirect: *How about*, *Could we*, *Would it be possible*. All three are polite in their setting. The informal one would sound rude to a senior stranger, and the formal one would sound strange to a friend."
+      "**What changed.** The greeting changed (*Hey!*, *Hi Amira*, *Dear Dr. Mensah*). Contractions (*can’t*, *I’m*) disappear in the formal version. *Can’t do* became *can’t make*, then *am unable to attend*. The request became more indirect: *How about*, *Could we*, *Would it be possible*. All three are polite in their setting. The informal one would sound rude to a senior stranger, and the formal one would sound strange to a friend."
     ]},
     {h:"Connotation: the feeling around a word", body:[
       "Every word has a core meaning, its **denotation** (see [[hew-denotation|denotation]]). Many words also carry feelings and associations: their **connotation** (see [[hew-connotation|connotation]]). *Home* and *house* can denote the same building, but *home* feels warm.",
@@ -400,7 +400,7 @@ ICA.addUnit({
       {list:[
         "**Say the news clearly.** Readers trust you more when you don’t hide it. “Your application was not successful this time” is kinder than three paragraphs before the point.",
         "**Give the reason, briefly.** One honest sentence is enough.",
-        "**Say what the reader can do now.** An option, a next step, a date, a person to contact."
+        "**Say what the reader can do now.** Give an option, a next step, a date or a person to contact."
       ]},
       {h:"Euphemisms: kind or hiding?"},
       "A **euphemism** is a gentler word used in place of a direct one (see [[hew-euphemism|euphemism]]). Some euphemisms are kind. “Her grandfather passed away” is gentle and still clear. Others hide information the reader needs. “We are rightsizing our workforce” hides the fact that people will lose their jobs. “Negative growth” hides “sales fell.”",
@@ -430,16 +430,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u3-l3-x1", after:1, type:"mcq", q:"Priya writes to a landlord she has never met about an apartment for rent. Which opening fits best?", options:[
-      {t:"“Hey! Quick question about the place.”", why:"Too informal for a first message to a stranger who may rent her a home."},
-      {t:"“To whom it may concern: I hereby write to inquire regarding the aforementioned property.”", why:"Very stiff. *Hereby* and *aforementioned* make it sound like a legal document, and there is nothing “aforementioned.”"},
-      {t:"“Hello Mr. Osei, I have a question about the apartment on Hill Road.”", ok:true, why:"Neutral and polite. It names the apartment, so the landlord knows which one."}
+      {t:"“Hey! Quick question about the place.”", why:"It is too informal for a first message to a stranger who may rent her a home."},
+      {t:"“To whom it may concern: I hereby write to inquire regarding the aforementioned property.”", why:"It is very stiff. *Hereby* and *aforementioned* make it sound like a legal document, and there is nothing “aforementioned.”"},
+      {t:"“Hello Mr. Osei, I have a question about the apartment on Hill Road.”", ok:true, why:"It is neutral and polite. It names the apartment, so the landlord knows which one."}
     ]},
     {id:"w1u3-l3-x2", after:1, type:"sort", q:"Is each request **informal**, **neutral** or **formal**?", buckets:["Informal","Neutral","Formal"], items:[
-      {t:"“Got a sec to look at this?”", b:0, why:"Short, casual words and no greeting: informal."},
-      {t:"“Could you look at this draft by Friday?”", b:1, why:"Polite and direct: the everyday neutral register."},
+      {t:"“Got a sec to look at this?”", b:0, why:"It uses short, casual words and no greeting, so it is informal."},
+      {t:"“Could you look at this draft by Friday?”", b:1, why:"It is polite and direct, which is the everyday neutral register."},
       {t:"“I would be most grateful if you could review the enclosed draft.”", b:2, why:"*Most grateful* and *enclosed* are formal."},
-      {t:"“Can you check this for me? Thanks!”", b:0, why:"Friendly and casual: informal."},
-      {t:"“Please send me your comments by Tuesday.”", b:1, why:"Clear and polite: neutral."},
+      {t:"“Can you check this for me? Thanks!”", b:0, why:"It is friendly and casual, so it is informal."},
+      {t:"“Please send me your comments by Tuesday.”", b:1, why:"It is clear and polite, so it is neutral."},
       {t:"“We respectfully request that you submit your response at your earliest convenience.”", b:2, why:"*Respectfully request* and *earliest convenience* are formal."}
     ]},
     {id:"w1u3-l3-x3", after:1, type:"mcq", q:"A colleague says: “Never use contractions such as *don’t* in a work email.” What does this lesson say?", options:[
@@ -448,12 +448,12 @@ ICA.addUnit({
       {t:"Contractions should be used in every document, including legal contracts", why:"Very formal documents, such as contracts, usually don’t use them."}
     ]},
     {id:"w1u3-l3-x4", after:4, type:"sort", q:"Does each word usually carry a **positive** or a **negative** connotation?", buckets:["Positive","Negative"], items:[
-      {t:"determined", b:0, why:"Sounds admirable: someone who keeps going."},
-      {t:"stubborn", b:1, why:"The same behavior, but it sounds unreasonable."},
-      {t:"curious", b:0, why:"Sounds like a wish to learn."},
-      {t:"nosy", b:1, why:"Sounds like interest in things that aren’t your business."},
-      {t:"relaxed", b:0, why:"Sounds calm and easy."},
-      {t:"lazy", b:1, why:"Sounds like a failure to try."}
+      {t:"determined", b:0, why:"It sounds admirable: it describes someone who keeps going."},
+      {t:"stubborn", b:1, why:"It is the same behavior, but it sounds unreasonable."},
+      {t:"curious", b:0, why:"It sounds like a wish to learn."},
+      {t:"nosy", b:1, why:"It sounds like interest in things that aren’t your business."},
+      {t:"relaxed", b:0, why:"It sounds calm and easy."},
+      {t:"lazy", b:1, why:"It sounds like a failure to try."}
     ]},
     {id:"w1u3-l3-x5", after:4, type:"mcq", q:"Hana writes the minutes of a club meeting. Which verb reports the treasurer’s words **without** taking sides? “The treasurer ___ that the club has $1,200 in the bank.”", options:[
       {t:"claimed", why:"*Claimed* suggests that the statement may not be true."},
@@ -463,12 +463,12 @@ ICA.addUnit({
     ]},
     {id:"w1u3-l3-x6", after:7, type:"mcq", q:"Which phrase is a euphemism that **hides** information the reader needs?", options:[
       {t:"“The company is rightsizing its workforce.”", ok:true, why:"It hides the fact that people will lose their jobs."},
-      {t:"“Her grandfather passed away in the spring.”", why:"Gentle, and the meaning is still clear."},
-      {t:"“The restroom is on the left.”", why:"A polite everyday word. Nobody is confused about what it means."},
-      {t:"“We have decided not to offer you the position.”", why:"Direct and clear: this isn’t a euphemism."}
+      {t:"“Her grandfather passed away in the spring.”", why:"It is gentle, and the meaning is still clear."},
+      {t:"“The restroom is on the left.”", why:"It is a polite everyday word, and nobody is confused about what it means."},
+      {t:"“We have decided not to offer you the position.”", why:"It is direct and clear: this isn’t a euphemism."}
     ]},
     {id:"w1u3-l3-x7", after:7, type:"spot", q:"A support agent wrote this reply. Tap the phrases that make the tone **cold or blaming**.", ask:"cold or blaming", parts:[
-      "Thank you for your message. ", {t:"As clearly stated in our policy", flag:true, why:"*Clearly* suggests the customer should have known. Just state the policy."}, ", refunds take ", {t:"5 to 7 business days", flag:false, why:"A clear, useful fact."}, ". ", {t:"You obviously failed to", flag:true, why:"*Obviously* and *failed* blame the customer."}, " include your order number, so ", {t:"please reply with it", flag:false, why:"A polite, clear next step."}, " and ", {t:"we’ll process the refund the same day", flag:false, why:"A helpful promise with a time."}, "."
+      "Thank you for your message. ", {t:"As clearly stated in our policy", flag:true, why:"*Clearly* suggests the customer should have known. Just state the policy."}, ", refunds take ", {t:"5 to 7 business days", flag:false, why:"This is a clear, useful fact."}, ". ", {t:"You obviously failed to", flag:true, why:"*Obviously* and *failed* blame the customer."}, " include your order number, so ", {t:"please reply with it", flag:false, why:"This is a polite, clear next step."}, " and ", {t:"we’ll process the refund the same day", flag:false, why:"This is a helpful promise with a time."}, "."
     ]},
     {id:"w1u3-l3-x8", after:7, type:"order", q:"Put the parts of a good bad-news message in the order this lesson suggests.", items:[
       {t:"The news, said clearly", why:"Readers want the point early."},
@@ -495,7 +495,7 @@ ICA.addUnit({
   /* ===================== LESSON 4 · Showing, telling and figures of speech ===================== */
   {id:"w1u3-l4", title:"Showing, telling and figures of speech", minutes:70,
    hook:{q:"Which sentence makes you **feel** the cold?", options:["My breath hung in the air, and the door handle stung my fingers.","It was extremely, unbelievably, terribly cold outside that morning.","The weather was very cold that morning."], answer:0,
-     reveal:"**The first one.** The other two **tell** you it was cold, and the second adds big words to make it stronger. The second **shows** the cold with details you can see and feel: your breath in the air, metal that hurts to touch. Your mind supplies the word *cold* by itself. This lesson is about when to show, when to tell, and how comparisons such as similes and metaphors can help."},
+     reveal:"**The first one.** The other two **tell** you it was cold, and the second adds big words to make it stronger. The first **shows** the cold with details you can see and feel: your breath in the air, metal that hurts to touch. Your mind supplies the word *cold* by itself. This lesson is about when to show, when to tell, and how comparisons such as similes and metaphors can help."},
    goals:[
      "Tell the difference between telling and showing, and choose each on purpose",
      "Use concrete evidence to show qualities in practical writing, such as a review or a cover letter",
@@ -575,7 +575,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"You can now book meeting rooms, order equipment and check your bookings in one place: the new booking system.\n\nPlease stop using the paper forms. From June 1, we will accept bookings only through the new system.\n\nIf you need help, call the help desk at extension 2200.", label:"A model answer to Your turn 3"},
-      "The figures were *a Swiss Army knife*, *gather dust*, *jump on board before the train leaves the station* and *your lighthouse in any storm*. The train and the lighthouse also mix with the knife: three different images in four lines. Each figure hid a fact. The knife meant “does several jobs.” The train meant “there is a deadline.” The lighthouse meant “ask for help.” The literal version gives the facts and the date."
+      "The figures were *a Swiss Army knife*, *gather dust*, *jump on board before the train leaves the station* and *your lighthouse in any storm*. The train and the lighthouse also mix with the knife: three different images in three short sentences. Each figure hid a fact. The knife meant “does several jobs.” The train meant “there is a deadline.” The lighthouse meant “ask for help.” The literal version gives the facts and the date."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Naming every feeling in a story","Show the important moments with actions and details"],["Treating “show, don’t tell” as a law","Tell to move fast; show what matters most"],["Listing labels such as *hard-working* in a cover letter","Give evidence: what you did, with numbers"],["Using a clichéd simile such as *busy as a bee*","Find a fresh image from your own experience"],["Mixing two images in one sentence","Choose one image and keep it, or say it literally"],["Using figures in instructions or safety notices","Use literal words that say exactly what to do"]]}
@@ -589,9 +589,9 @@ ICA.addUnit({
       {t:"Diego was angry.", b:0, why:"It names the feeling."},
       {t:"Diego shut the laptop so hard that the screen flickered.", b:1, why:"An action lets the reader work out the anger."},
       {t:"The hotel room was old.", b:0, why:"*Old* is a label."},
-      {t:"The hotel carpet was worn through by the door, and the TV had a dial.", b:1, why:"Details that let readers see the age."},
+      {t:"The hotel carpet was worn through by the door, and the TV had a dial.", b:1, why:"These details let readers see the age."},
       {t:"The children were excited.", b:0, why:"It names the feeling."},
-      {t:"The children pressed their faces to the window every time a car passed.", b:1, why:"Behavior that shows excitement."}
+      {t:"The children pressed their faces to the window every time a car passed.", b:1, why:"This behavior shows the excitement."}
     ]},
     {id:"w1u3-l4-x2", after:0, type:"mcq", q:"In which situation is **telling** the better choice?", options:[
       {t:"The most important moment of a short story", why:"The key moment is usually where showing helps most."},
@@ -600,14 +600,14 @@ ICA.addUnit({
       {t:"A cover letter that must prove you are reliable", why:"A label like *reliable* proves nothing. Evidence does."}
     ]},
     {id:"w1u3-l4-x3", after:1, type:"mcq", q:"Which sentence from a cover letter **shows** that the writer is organized?", options:[
-      {t:"“I am an extremely organized and detail-oriented person who always plans ahead carefully.”", why:"Labels only, made stronger with *extremely*. Any applicant can write this."},
-      {t:"“Organization is one of my greatest strengths.”", why:"Still a label. It tells; it doesn’t show."},
-      {t:"“My friends say I am very organized.”", why:"A label again, now from other people."},
-      {t:"“I planned the club’s yearly trip for 45 people, including buses, meals and tickets.”", ok:true, why:"Evidence: a real task that needed organizing, with a number."}
+      {t:"“I am an extremely organized and detail-oriented person who always plans ahead carefully.”", why:"It gives only labels, made stronger with *extremely*. Any applicant can write this."},
+      {t:"“Organization is one of my greatest strengths.”", why:"It is still a label. It tells; it doesn’t show."},
+      {t:"“My friends say I am very organized.”", why:"It is a label again, now from other people."},
+      {t:"“I planned the club’s yearly trip for 45 people, including buses, meals and tickets.”", ok:true, why:"It gives evidence: a real task that needed organizing, with a number."}
     ]},
     {id:"w1u3-l4-x4", after:5, type:"match", q:"Match each sentence to the figure of speech it uses.", pairs:[
       ["The wind knocked at the window all night.","Personification","The wind is given a human action: knocking."],
-      ["Her laugh was like a bell.","Simile","A comparison with *like*."],
+      ["Her laugh was like a bell.","Simile","It is a comparison with *like*."],
       ["The inbox was a swamp.","Metaphor","It says the inbox **is** a swamp, without *like*."],
       ["We waited at the foot of the hill.","Dead metaphor","Nobody pictures a real foot. It is a normal phrase now."]
     ]},
@@ -618,10 +618,10 @@ ICA.addUnit({
       {t:"There is no metaphor; these are literal", why:"Time isn’t really spent like coins. These are metaphors so common we don’t notice them."}
     ]},
     {id:"w1u3-l4-x6", after:5, type:"mcq", q:"Which sentence contains a **mixed metaphor**?", options:[
-      {t:"“The new manager is a breath of fresh air in our busy office.”", why:"A cliché, but one image only."},
-      {t:"“The town square was as quiet as a library.”", why:"A simile with one image."},
-      {t:"“The printer groaned and gave up.”", why:"Personification with one image."},
-      {t:"“The project is a ticking bomb that will sink the ship.”", ok:true, why:"A bomb and a sinking ship: two images that don’t fit together."}
+      {t:"“The new manager is a breath of fresh air in our busy office.”", why:"It is a cliché, but it has only one image."},
+      {t:"“The town square was as quiet as a library.”", why:"It is a simile with one image."},
+      {t:"“The printer groaned and gave up.”", why:"It is personification with one image."},
+      {t:"“The project is a ticking bomb that will sink the ship.”", ok:true, why:"It joins a bomb and a sinking ship, two images that don’t fit together."}
     ]},
     {id:"w1u3-l4-x7", after:5, type:"mcq", q:"Where would a vivid metaphor most likely **cause problems**?", options:[
       {t:"A personal essay about the house where you grew up", why:"Figures can help readers feel a place in an essay."},
@@ -630,7 +630,7 @@ ICA.addUnit({
       {t:"A speech at a friend’s wedding", why:"A fresh image can help listeners feel the moment."}
     ]},
     {id:"w1u3-l4-x8", after:5, type:"spot", q:"Tap the **clichéd** figures in this product description. Leave the fresh or literal parts.", ask:"clichéd", parts:[
-      "This backpack is ", {t:"as light as a feather", flag:true, why:"A worn-out simile. Give the weight instead."}, ": ", {t:"it weighs 600 grams", flag:false, why:"A literal fact the reader can check."}, ". The side pocket ", {t:"opens like a small mouth", flag:false, why:"A fresh simile that shows how it opens."}, ", and the fabric is ", {t:"tough as nails", flag:true, why:"A cliché. Say what it survives."}, ". It ", {t:"survived 200 washes in our tests", flag:false, why:"Evidence: a fact that shows toughness."}, "."
+      "This backpack is ", {t:"as light as a feather", flag:true, why:"It is a worn-out simile. Give the weight instead."}, ": ", {t:"it weighs 600 grams", flag:false, why:"It is a literal fact the reader can check."}, ". The side pocket ", {t:"opens like a small mouth", flag:false, why:"It is a fresh simile that shows how the pocket opens."}, ", and the fabric is ", {t:"tough as nails", flag:true, why:"It is a cliché. Say what the fabric survives."}, ". It ", {t:"survived 200 washes in our tests", flag:false, why:"It is evidence: a fact that shows how tough the fabric is."}, "."
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -708,12 +708,12 @@ ICA.addUnit({
     {h:"Fix a job ad", body:[
       {h:"Your turn 1"},
       "On paper or in your notes, rewrite this job ad so that it includes every suitable applicant. Keep the real requirements of the job. Invent any facts you need.",
-      {ex:"Young, energetic salesman wanted for our busy phone shop! He must be a native English speaker with a smart appearance. Housewives returning to work need not apply. The successful candidate will join a team of great guys.", label:"The job ad"},
+      {ex:"Young, energetic salesman wanted for our busy phone store! He must be a native English speaker with a smart appearance. Housewives returning to work need not apply. The successful candidate will join a team of great guys.", label:"The job ad"},
       "First, list the words that exclude people. Then ask: what does the job **really** need? In many countries, laws also forbid job ads that exclude people because of their age or sex. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Sales assistant wanted for our busy phone shop\n\nYou will help customers choose phones and plans, in the shop and by phone.\n\nYou need:\n- excellent spoken English\n- at least one year of experience in sales or customer service\n- a neat appearance (we provide a uniform)\n\nWe welcome applicants of all ages and backgrounds, including people returning to work after a break. You will join a friendly team of six.", label:"A model answer to Your turn 1"},
-      "**What changed.** *Young* and *energetic* went: age isn’t a skill. *Salesman* and *he* became *sales assistant* and *you*. *Native English speaker* became the real skill, *excellent spoken English*. *Housewives … need not apply* became an open welcome to people returning to work. *Great guys* became *a friendly team of six*, which is also more precise. The model also adds what the job is, so the right people can recognize themselves."
+      {ex:"Sales associate wanted for our busy phone store\n\nYou will help customers choose phones and plans, in the shop and by phone.\n\nYou need:\n- excellent spoken English\n- at least one year of experience in sales or customer service\n- a neat appearance (we provide a uniform)\n\nWe welcome applicants of all ages and backgrounds, including people returning to work after a break. You will join a friendly team of six.", label:"A model answer to Your turn 1"},
+      "**What changed.** *Young* and *energetic* went: age isn’t a skill. *Salesman* and *he* became *sales associate* and *you*. *Native English speaker* became the real skill, *excellent spoken English*. *Housewives … need not apply* became an open welcome to people returning to work. *Great guys* became *a friendly team of six*, which is also more precise. The model also adds what the job is, so the right people can recognize themselves."
     ]},
     {h:"Your final revision", body:[
       "Now go back to the café review from lesson 1. Before you write, read the checklist. It collects one question from each lesson of this unit.",
@@ -726,7 +726,7 @@ ICA.addUnit({
        prompt:"Rewrite the café review again, using everything from this unit. A stranger should be able to picture the café and decide whether to go. When you finish, tap ☆ Save a version, then tap ⇄ Before and after to compare it with your starting version.",
        text:"**Final task: revise the flat review.**\n\nThe review in the editor says “good” and “nice” again and again. A reader learns almost nothing from it.\n\n**Your task:** rewrite it for a review website. A stranger should be able to decide whether to visit the café.\n\n**You may invent** the details: what the writer ordered, what the room was like, the prices, the staff. Use invented details only, not a real café.\n\n**This time, use the checklist from the lesson:**\n1. precise and concrete details: prices, dishes, times;\n2. plain words, and no clichés;\n3. a fair tone for strangers;\n4. show the important parts with evidence;\n5. mention people’s traits only if they matter.\n\n**Length:** about 80 to 200 words.\n\nWhen you finish, tap **☆ Save a version**. Then tap **⇄ Before and after** at the top of the task: it shows your starting review beside this one (“Both texts”), then “Changes marked.”",
        rubric:["A reader can picture the café and decide whether to go","I used no “good” or “nice” where a detail would say more","My review has at least three details a reader could check","I used plain words and no clichés","My judgments are fair, with evidence for each one","I tapped ⇄ Before and after and looked at both versions"]},
-      "When you finish, tap ☆ Save a version. Then tap ⇄ Before and after at the top of the task to see your starting version beside the new one. A model is at the start of the next part."
+      "Don’t look at the model until you have saved your own version. The model is in the next part."
     ]},
     {h:"A model final review", body:[
       {ex:"Calm room, slow sandwich: the new café on Elm Street\n\nI visited on a Saturday at 11 a.m. It is a small room with eight wooden tables and plants on every windowsill. It was half full, so I got a seat by the window.\n\nThe flat white ($4.20) was strong and smooth, with no bitter taste. My chicken and avocado sandwich ($9.50) came on thick toasted sourdough with a small salad. The bread was the best part.\n\nService was friendly but slow. The sandwich took 20 minutes, because the one server was also making all the coffee.\n\nPrices are about a dollar higher than at the chain café across the street, but the food is fresh and the room is quiet. Come here to read, talk or work for an hour. If you are in a hurry, go somewhere else.\n\n4 out of 5", label:"A model final review"},
@@ -782,11 +782,11 @@ ICA.addUnit({
       {t:"Remove her name to protect her privacy", why:"She won a public award. Her name and her work are the point."}
     ]},
     {id:"w1u3-l5-x4", after:3, type:"sort", q:"Is each phrase **neutral and clear**, or **better rewritten**?", buckets:["Neutral and clear","Better rewritten"], items:[
-      {t:"uses a wheelchair", b:0, why:"States a fact, with no pity."},
+      {t:"uses a wheelchair", b:0, why:"It states a fact, with no pity."},
       {t:"is confined to a wheelchair", b:1, why:"*Confined* adds pity. A wheelchair gives freedom to move. Write *uses a wheelchair*."},
-      {t:"has diabetes", b:0, why:"A plain fact."},
+      {t:"has diabetes", b:0, why:"It states a plain fact."},
       {t:"suffers from diabetes", b:1, why:"*Suffers* assumes how the person feels. Write *has diabetes*."},
-      {t:"older adults", b:0, why:"The form many style guides prefer."},
+      {t:"older adults", b:0, why:"It is the form that many style guides prefer."},
       {t:"the elderly", b:1, why:"It lumps a wide age range into one group. Write *older adults*, or give the ages."}
     ]},
     {id:"w1u3-l5-x5", after:3, type:"mcq", q:"Kenji is writing an article about a local group of autistic adults. He isn’t sure whether to write “autistic adults” or “adults with autism.” What should he do?", options:[
@@ -797,18 +797,18 @@ ICA.addUnit({
     ]},
     {id:"w1u3-l5-x6", after:4, type:"mcq", q:"Which sentence is **both** inclusive **and** clear?", options:[
       {t:"“Our female engineer, Ana, fixed the problem.”", why:"Her gender has nothing to do with the repair."},
-      {t:"“A person of a certain age fixed the problem in two hours.”", why:"Vague, and it hints at age for no reason."},
-      {t:"“Someone fixed the problem.”", why:"Inclusive, but it removes the useful facts: who and how fast."},
+      {t:"“A person of a certain age fixed the problem in two hours.”", why:"It is vague, and it hints at age for no reason."},
+      {t:"“Someone fixed the problem.”", why:"It is inclusive, but it removes the useful facts: who fixed it and how fast."},
       {t:"“Our engineer, Ana, fixed the problem in two hours.”", ok:true, why:"It leaves out an irrelevant trait and adds a useful fact."}
     ]},
     {id:"w1u3-l5-x7", after:6, type:"spot", q:"Tap the words in this ad that **exclude** people without a real reason.", ask:"exclude", parts:[
-      "Wanted: a ", {t:"young", flag:true, why:"Age isn’t a skill. Leave it out."}, " ", {t:"cook", flag:false, why:"The job title. Fine."}, " with ", {t:"two years’ experience", flag:false, why:"A real requirement for the job."}, ". ", {t:"He", flag:true, why:"Assumes the cook is a man. Use *you* or *they*."}, " must have ", {t:"a food safety certificate", flag:false, why:"A real requirement."}, " and be a ", {t:"native English speaker", flag:true, why:"Name the real skill instead, such as *good spoken English*."}, "."
+      "Wanted: a ", {t:"young", flag:true, why:"Age isn’t a skill. Leave it out."}, " ", {t:"cook", flag:false, why:"This is the job title, and it is fine."}, " with ", {t:"two years’ experience", flag:false, why:"This is a real requirement for the job."}, ". ", {t:"He", flag:true, why:"It assumes the cook is a man. Use *you* or *they*."}, " must have ", {t:"a food safety certificate", flag:false, why:"This is a real requirement."}, " and be a ", {t:"native English speaker", flag:true, why:"Name the real skill instead, such as *good spoken English*."}, "."
     ]},
     {id:"w1u3-l5-x8", after:7, type:"mcq", q:"The café review says: “The staff was nice.” Which revision uses **lesson 1** (precise words) and **lesson 4** (showing) together?", options:[
-      {t:"“The staff was very, very nice.”", why:"Stronger, but still vague and still telling."},
-      {t:"“The staff was exceptionally pleasant, friendly and accommodating to us.”", why:"Fancier words, but still labels. Nothing shows it."},
-      {t:"“Our server remembered our oat milk without being asked.”", ok:true, why:"A concrete action that shows the kindness. Readers decide for themselves."},
-      {t:"“At the end of the day, the staff was great.”", why:"A cliché plus another label."}
+      {t:"“The staff was very, very nice.”", why:"It is stronger, but it is still vague and still telling."},
+      {t:"“The staff was exceptionally pleasant, friendly and accommodating to us.”", why:"The words are fancier, but they are still labels. Nothing shows the kindness."},
+      {t:"“Our server remembered our oat milk without being asked.”", ok:true, why:"It gives a concrete action that shows the kindness, so readers can decide for themselves."},
+      {t:"“At the end of the day, the staff was great.”", why:"It adds a cliché to another label."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -832,26 +832,26 @@ ICA.addUnit({
   ],
   cpBank:[
    {id:"w1u3-cp01", lesson:"w1u3-l1", level:2, q:"A gym notice says: “The pool will be closed for a while.” Which revision is most precise?", options:[
-     {t:"“The pool will be closed for some time.”", why:"Still vague."},
-     {t:"“The pool will be closed for an extended period.”", why:"More formal, equally vague."},
-     {t:"“From next month, the pool will be closed for a while for some work.”", why:"Longer, but still no dates: *a while* and *some work* stay vague."},
+     {t:"“The pool will be closed for some time.”", why:"It is still vague."},
+     {t:"“The pool will be closed for an extended period.”", why:"It is more formal, but just as vague."},
+     {t:"“From next month, the pool will be closed for a while for some work.”", why:"It is longer, but it still gives no dates: *a while* and *some work* stay vague."},
      {t:"“The pool will be closed from July 1 to July 14 for cleaning.”", ok:true, why:"Dates and a reason: members can plan."}
    ]},
    {id:"w1u3-cp02", lesson:"w1u3-l1", level:2, q:"Which sentence moves **down** the ladder from general to specific?", options:[
      {t:"“We bought a red kettle with a whistle.”", ok:true, why:"A specific object you can picture and hear."},
-     {t:"“We bought a few useful things for the kitchen.”", why:"General: *things* could be anything."},
-     {t:"“We bought an appliance.”", why:"Still high on the ladder: which appliance?"},
-     {t:"“We made a purchase.”", why:"The most general of all."}
+     {t:"“We bought a few useful things for the kitchen.”", why:"It is general: *things* could be anything."},
+     {t:"“We bought an appliance.”", why:"It is still high on the ladder. Which appliance?"},
+     {t:"“We made a purchase.”", why:"It is the most general of all."}
    ]},
    {id:"w1u3-cp03", lesson:"w1u3-l1", level:1, q:"Which verb gives the most exact picture of someone speaking quietly so others can’t hear?", options:[
-     {t:"said", why:"General: no picture of the voice."},
-     {t:"stated", why:"Formal, but still general."},
+     {t:"said", why:"It is general and gives no picture of the voice."},
+     {t:"stated", why:"It is formal, but still general."},
      {t:"whispered", ok:true, why:"It shows the quiet voice in one word."},
-     {t:"talked", why:"General: it says nothing about the voice."}
+     {t:"talked", why:"It is general: it says nothing about the voice."}
    ]},
    {id:"w1u3-cp04", lesson:"w1u3-l2", level:2, q:"Which version of this sentence uses plain words? “Prior to the commencement of works, residents are requested to vacate the premises.”", options:[
-     {t:"“Before work begins, residents are requested to vacate the premises.”", why:"Better, but *vacate the premises* is still formal."},
-     {t:"“Prior to work, please vacate.”", why:"Shorter, but *prior to* and *vacate* stay."},
+     {t:"“Before work begins, residents are requested to vacate the premises.”", why:"It is better, but *vacate the premises* is still formal."},
+     {t:"“Prior to work, please vacate.”", why:"It is shorter, but *prior to* and *vacate* stay."},
      {t:"“Residents must exit the building prior to commencement.”", why:"The formal words are still there."},
      {t:"“Please leave the building before the work starts.”", ok:true, why:"Every word is short and common, and the meaning is the same."}
    ]},
@@ -864,14 +864,14 @@ ICA.addUnit({
    {id:"w1u3-cp06", lesson:"w1u3-l3", level:2, q:"Which word gives a **positive** connotation for someone who spends little money?", options:[
      {t:"stingy", why:"Negative: it sounds mean."},
      {t:"thrifty", ok:true, why:"It sounds wise and careful."},
-     {t:"cheap", why:"Usually negative about a person."},
-     {t:"tight-fisted", why:"Negative: an informal word for stingy."}
+     {t:"cheap", why:"It is usually negative about a person."},
+     {t:"tight-fisted", why:"It is negative. It is an informal word for stingy."}
    ]},
    {id:"w1u3-cp07", lesson:"w1u3-l3", level:2, q:"A shop must tell customers that a sale has ended early. Which message has the best tone?", options:[
-     {t:"“The sale is over. Deal with it. Check back some other time.”", why:"Rude, and it gives no reason or real next step."},
+     {t:"“The sale is over. Deal with it. Check back some other time.”", why:"It is rude, and it gives no reason or real next step."},
      {t:"“Sorry, the sale ended early: we sold out. New stock arrives Monday.”", ok:true, why:"Clear news, one apology, a reason and a next step."},
-     {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"Stiff, and it hides the reason."},
-     {t:"“So, so sorry!!! We feel terrible!!! The sale ended early!!!”", why:"Too many apologies, and no reason or next step."}
+     {t:"“Due to unforeseen circumstances, the promotional period has been concluded.”", why:"It is stiff, and it hides the reason."},
+     {t:"“So, so sorry!!! We feel terrible!!! The sale ended early!!!”", why:"It has too many apologies, and no reason or next step."}
    ]},
    {id:"w1u3-cp08", lesson:"w1u3-l3", level:1, q:"In the minutes of a meeting, which reporting verb is neutral?", options:[
      {t:"explained", ok:true, why:"It reports the words without judging them."},
@@ -881,9 +881,9 @@ ICA.addUnit({
    ]},
    {id:"w1u3-cp09", lesson:"w1u3-l4", level:2, q:"Which review sentence **shows** that the service was slow?", options:[
      {t:"“The service was extremely slow, and we were very unhappy.”", why:"Labels, made stronger, but still telling."},
-     {t:"“The service was not fast.”", why:"Still a label."},
+     {t:"“The service was not fast.”", why:"It is still a label."},
      {t:"“We waited 35 minutes for two coffees.”", ok:true, why:"A number lets readers judge for themselves."},
-     {t:"“Service: bad.”", why:"A label with no evidence."}
+     {t:"“Service: bad.”", why:"It is a label with no evidence."}
    ]},
    {id:"w1u3-cp10", lesson:"w1u3-l4", level:2, q:"Where is a fresh simile most useful?", options:[
      {t:"In the numbered steps for resetting a home router", why:"Steps must be literal."},
@@ -892,8 +892,8 @@ ICA.addUnit({
      {t:"In a travel essay about a market", ok:true, why:"Essays and descriptions are where images help readers see and feel."}
    ]},
    {id:"w1u3-cp11", lesson:"w1u3-l5", level:2, q:"Which sentence is inclusive **and** precise?", options:[
-     {t:"“Nurses should check their patients’ charts every shift.”", ok:true, why:"Plural and gender-neutral, with an exact time."},
-     {t:"“Every nurse should check her patients’ charts at the start of each shift.”", why:"Precise, but *her* assumes all nurses are women."},
+     {t:"“Nurses should check their patients’ charts every shift.”", ok:true, why:"It is plural and gender-neutral, with an exact time."},
+     {t:"“Every nurse should check her patients’ charts at the start of each shift.”", why:"It is precise, but *her* assumes all nurses are women."},
      {t:"“Every nurse should check his or her charts sometimes.”", why:"Clumsy, and *sometimes* is vague."},
      {t:"“Nurses, male and female, should check charts.”", why:"Mentions gender for no reason, and it is vague."}
    ]},
@@ -914,8 +914,8 @@ ICA.addUnit({
       {key:"If a word matters, ask: can the reader picture it, count it or check it?"}
      ],
      builder:[
-      "Think of a ladder from general to specific: *food → fruit → an apple → a green apple with a bruise*. Good writing moves up the ladder to state an idea and down to give an example: “Waiting times fell. The average wait at the front desk fell from 14 minutes to 6.”",
-      "Strong verbs and exact nouns often replace piles of adjectives and adverbs: *walked slowly and quietly* → *crept*; *very tired* → *exhausted*. Choose the word that is true, not the most colorful: *strolled* and *crept* are both slow, but different.",
+      "Think of a ladder from general to specific: *food*, then *fruit*, then *an apple*, then *a green apple with a bruise*. Good writing moves up the ladder to state an idea and down to give an example: “Waiting times fell. The average wait at the front desk fell from 14 minutes to 6.”",
+      "Strong verbs and exact nouns often replace piles of adjectives and adverbs. *Crept* can replace *walked slowly and quietly*, and *exhausted* can replace *very tired*. Choose the word that is true, not the most colorful: *strolled* and *crept* are both slow, but different.",
       "Precise is not the same as rare. *Perambulated* is not more precise than *walked*. Choose words your reader knows."
      ],
      pro:[
@@ -938,7 +938,7 @@ ICA.addUnit({
      ],
      builder:[
       "For each technical term, ask whether this reader knows it. If yes, use it. If no and the reader needs the idea, **swap** it for an everyday word or **define** it the first time, in plain words. If the reader doesn’t need the idea, **skip** it. Spell out short forms the first time: “the World Health Organization (WHO).”",
-      "Stock phrases come in clusters: *in order to* (to), *due to the fact that* (because), *prior to* (before), *please do not hesitate to contact me* (please ask if you have questions). **Buzzwords** such as *synergy* and *best-in-class* sound important but say little; replace them with what actually happens.",
+      "Stock phrases often come in clusters, and most have a short replacement: *to* for *in order to*, *because* for *due to the fact that*, *before* for *prior to*, and “please ask if you have questions” for *please do not hesitate to contact me*. **Buzzwords** such as *synergy* and *best-in-class* sound important but say little; replace them with what actually happens.",
       "Keep conventions that do a job, such as *Thank you for your help* and *Best regards*. Avoid idioms such as *ballpark figure* when readers may have learned English as a second language or may use translation tools."
      ],
      pro:[
@@ -957,7 +957,7 @@ ICA.addUnit({
      starter:[
       "**Tone** is the attitude a text shows: friendly, cold, patient, annoyed. **Register** is how formal it is: informal, neutral or formal. **Connotation** is the feeling a word carries beyond its core meaning: *thrifty*, *careful with money* and *stingy* describe the same behavior with different feelings.",
       "**Neutral** register is the safe default for people you don’t know well: polite and clear, without being stiff.",
-      {key:"Same facts, different words, different reaction. Choose the words for the reader."}
+      {key:"The same facts in different words get a different reaction. Choose the words for the reader."}
      ],
      builder:[
       "More formal is not more polite. Very formal wording can sound cold or angry. Contractions are fine in most writing; the Federal Plain Language Guidelines say “Use contractions when appropriate” (III.a.1.v).",
@@ -1002,7 +1002,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Inclusive language** is wording that doesn’t leave out, label or talk down to groups of people. It is often just more precise: “Dear Sir” is inaccurate if the reader is a woman.",
-      "Four habits: mention a trait only when it matters; describe people, not categories; use the words people use for themselves; when unsure, ask or check a respected guide.",
+      "Four habits cover most cases: mention a trait only when it matters; describe people, not categories; use the words people use for themselves; when unsure, ask or check a respected guide.",
       {key:"Inclusive language is accurate language about people."}
      ],
      builder:[
@@ -1023,7 +1023,7 @@ ICA.addUnit({
   ],
   terms:[
    {id:"precise-language", term:"Precise language", def:"Words that narrow the meaning so the reader doesn’t have to guess, such as *Thursday at noon* instead of *soon*.", codex:"precise-concrete-words"},
-   {id:"vague-word", term:"Vague word", def:"A word that gives only a general idea, such as *good, nice, thing, soon* or *a lot*. A problem when the reader needs the detail.", codex:"precise-concrete-words"},
+   {id:"vague-word", term:"Vague word", def:"A word that gives only a general idea, such as *good, nice, thing, soon* or *a lot*. It is a problem when the reader needs the detail.", codex:"precise-concrete-words"},
    {id:"concrete-word", term:"Concrete word", def:"A word for something you can see, hear, touch, taste, smell or count, such as *a cracked cup* or *three missed calls*.", codex:"precise-concrete-words"},
    {id:"abstract-word", term:"Abstract word", def:"A word for an idea, quality or feeling, such as *safety, quality* or *support*. It usually needs a concrete example.", codex:"precise-concrete-words"},
    {id:"strong-verb", term:"Strong verb", def:"A verb that shows the exact action, such as *crept* or *snapped*, instead of a general verb plus adverbs.", codex:"precise-concrete-words"},
@@ -1056,29 +1056,29 @@ ICA.addUnit({
      {t:"loyalty", why:"An idea: you can’t see or touch it."},
      {t:"progress", why:"An idea about change over time."},
      {t:"a wet umbrella", ok:true, why:"You can see and touch it."},
-     {t:"convenience", why:"A quality, not a thing."}
+     {t:"convenience", why:"It names a quality, not a thing."}
    ]},
    {id:"w1u3-q03", lesson:"w1u3-l1", level:2, q:"Bilal’s message says: “The package will arrive soon.” What would make it most useful to the reader?", options:[
      {t:"“The package will arrive very soon.”", why:"*Very* doesn’t add a time."},
-     {t:"“The package will be arriving at your address in the near future.”", why:"Longer, but just as vague."},
-     {t:"“Good news: your package is on its way!”", why:"Friendly, but still no time."},
+     {t:"“The package will be arriving at your address in the near future.”", why:"It is longer, but just as vague."},
+     {t:"“Good news: your package is on its way!”", why:"It is friendly, but it still gives no time."},
      {t:"“The package will arrive on Wednesday between 2 and 5 p.m.”", ok:true, why:"A day and a time window let the reader plan."}
    ]},
    {id:"w1u3-q04", lesson:"w1u3-l1", level:2, q:"A hotel website says: “We offer a high level of comfort.” Which addition shows what *comfort* means here?", options:[
      {t:"“Every room has blackout curtains and a quiet air conditioner.”", ok:true, why:"Concrete details support the abstract word."},
      {t:"“Our comfort is truly second to none.”", why:"A cliché that adds no detail."},
-     {t:"“Our guests always tell us that they feel very comfortable here.”", why:"Still abstract, and *always* is hard to believe."},
-     {t:"“Comfort is our top priority.”", why:"Another abstract statement."}
+     {t:"“Our guests always tell us that they feel very comfortable here.”", why:"It is still abstract, and *always* is hard to believe."},
+     {t:"“Comfort is our top priority.”", why:"This is another abstract statement."}
    ]},
    {id:"w1u3-q05", lesson:"w1u3-l1", level:1, q:"Which single word best replaces “walked in a slow, relaxed way, for pleasure”?", options:[
      {t:"marched", why:"*Marched* is firm and regular, like soldiers."},
-     {t:"rushed", why:"The opposite: fast."},
+     {t:"rushed", why:"*Rushed* means the opposite: moving fast."},
      {t:"limped", why:"*Limped* means walking with an injury."},
      {t:"strolled", ok:true, why:"*Strolled* means walking slowly and calmly, for pleasure."}
    ]},
    {id:"w1u3-q06", lesson:"w1u3-l1", level:3, q:"Lucía’s report says only: “Customer satisfaction improved this year.” Her manager asks for more. What should she add?", options:[
      {t:"A fact, such as complaints falling from 40 to 12 a month", ok:true, why:"A number shows what *improved* means."},
-     {t:"Stronger words: “dramatically improved”", why:"Stronger, but still no evidence."},
+     {t:"Stronger words: “dramatically improved”", why:"It is stronger, but it still gives no evidence."},
      {t:"A longer sentence with more abstract words", why:"Abstract words make it harder to picture."},
      {t:"Nothing: abstract words are clearer and more professional in reports", why:"Reports need the idea and the evidence."}
    ]},
@@ -1090,10 +1090,10 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"w1u3-q08", lesson:"w1u3-l2", level:1, q:"Which is the plain swap for “approximately”?", options:[
-     {t:"about", ok:true, why:"Same meaning, short and common."},
-     {t:"roughly speaking", why:"Longer, not plainer."},
-     {t:"in the region of", why:"A stock phrase, not a swap."},
-     {t:"exactly", why:"The opposite meaning."}
+     {t:"about", ok:true, why:"It has the same meaning, and it is short and common."},
+     {t:"roughly speaking", why:"It is longer, not plainer."},
+     {t:"in the region of", why:"It is a stock phrase, not a plain swap."},
+     {t:"exactly", why:"It means the opposite."}
    ]},
    {id:"w1u3-q09", lesson:"w1u3-l2", level:2, q:"When should a writer keep a longer word instead of a plain one?", options:[
      {t:"When it sounds more professional", why:"Sounding professional isn’t a reason by itself; plain words can be professional."},
@@ -1111,11 +1111,11 @@ ICA.addUnit({
      {t:"A technical term that experts in a field share", why:"That is jargon, which can be useful among insiders."},
      {t:"A word that imitates a sound", why:"Words like *buzz* and *hiss* are a different idea."},
      {t:"A polite phrase such as *Best regards*", why:"That is a convention."},
-     {t:"A fashionable word that says little", ok:true, why:"For example *synergy* or *game-changer*."}
+     {t:"A fashionable word that says little", ok:true, why:"Examples are *synergy* and *game-changer*."}
    ]},
    {id:"w1u3-q12", lesson:"w1u3-l2", level:2, q:"A newsletter says: “Dev went above and beyond for the fundraiser.” What is the best revision?", options:[
      {t:"“Dev went the extra mile for the fundraiser.”", why:"One cliché swapped for another."},
-     {t:"“Dev was amazing at the fundraiser.”", why:"A label without evidence."},
+     {t:"“Dev was amazing at the fundraiser.”", why:"It gives a label without evidence."},
      {t:"“Dev baked 120 cupcakes and ran the ticket table all day.”", ok:true, why:"Facts replace the cliché."},
      {t:"“Dev truly and genuinely went above and beyond for everyone at the fundraiser.”", why:"Intensifiers don’t fix a cliché."}
    ]},
@@ -1159,14 +1159,14 @@ ICA.addUnit({
    {id:"w1u3-q19", lesson:"w1u3-l3", level:3, q:"Sofia’s landlord hasn’t fixed a leak for three weeks. Which email is most likely to get a repair?", options:[
      {t:"“Your so-called maintenance is useless. Fix it now!”", why:"Insults make the reader defensive."},
      {t:"“The leak under the kitchen sink, reported on May 2, is still there. Could someone repair it by Friday?”", ok:true, why:"Exact facts and a clear request: firm and polite."},
-     {t:"“So sorry to bother you again, I know you are very busy, but maybe if it’s possible, could someone look at it?”", why:"Too many apologies, no facts and no date."},
-     {t:"“It is hereby requested that attention be given to the matter of the leak.”", why:"Stiff, and no date."}
+     {t:"“So sorry to bother you again, I know you are very busy, but maybe if it’s possible, could someone look at it?”", why:"It has too many apologies, no facts and no date."},
+     {t:"“It is hereby requested that attention be given to the matter of the leak.”", why:"It is stiff, and it gives no date."}
    ]},
    {id:"w1u3-q20", lesson:"w1u3-l3", level:2, q:"Which euphemism **hides** information that readers need?", options:[
-     {t:"“Our old cat was put to sleep last week.”", why:"Gentle, and readers know what happened."},
-     {t:"“He is between jobs at the moment.”", why:"Gentle, and readers still understand that he has no job now."},
+     {t:"“Our old cat was put to sleep last week.”", why:"It is gentle, and readers know what happened."},
+     {t:"“He is between jobs at the moment.”", why:"It is gentle, and readers still understand that he has no job now."},
      {t:"“The shop had a year of negative growth.”", ok:true, why:"It hides the plain fact: sales fell."},
-     {t:"“She is expecting a baby.”", why:"Gentle and clear."}
+     {t:"“She is expecting a baby.”", why:"It is gentle and clear."}
    ]},
    {id:"w1u3-q21", lesson:"w1u3-l3", level:1, q:"According to the Federal Plain Language Guidelines, what is true of contractions such as *don’t*?", options:[
      {t:"Use them when appropriate", ok:true, why:"That is the guideline’s heading (III.a.1.v)."},
@@ -1177,8 +1177,8 @@ ICA.addUnit({
    /* ---- Lesson 4 ---- */
    {id:"w1u3-q22", lesson:"w1u3-l4", level:1, q:"Which sentence **shows** instead of tells?", options:[
      {t:"“The baby was tired.”", why:"It names the state."},
-     {t:"“The baby was very, very tired.”", why:"Stronger, but still telling."},
-     {t:"“Everyone in the room could tell the baby was very tired.”", why:"Still a label, just from other people."},
+     {t:"“The baby was very, very tired.”", why:"It is stronger, but it still tells."},
+     {t:"“Everyone in the room could tell the baby was very tired.”", why:"It is still a label, only from other people."},
      {t:"“The baby rubbed his eyes and dropped his spoon.”", ok:true, why:"Actions let the reader see the tiredness."}
    ]},
    {id:"w1u3-q23", lesson:"w1u3-l4", level:2, q:"Why is “Show, don’t tell” too strong as a rule?", options:[
@@ -1196,20 +1196,20 @@ ICA.addUnit({
    {id:"w1u3-q25", lesson:"w1u3-l4", level:2, q:"Which is a **dead metaphor** that writers can use freely?", options:[
      {t:"“Her smile was a sunrise.”", why:"A living metaphor: readers see the picture."},
      {t:"“the leg of the table”", ok:true, why:"Nobody pictures a real leg. It is a normal phrase now."},
-     {t:"“as busy as a bee”", why:"A clichéd simile, not a dead metaphor."},
-     {t:"“The engine coughed.”", why:"Personification, still alive."}
+     {t:"“as busy as a bee”", why:"It is a clichéd simile, not a dead metaphor."},
+     {t:"“The engine coughed.”", why:"It is personification, and it is still alive."}
    ]},
    {id:"w1u3-q26", lesson:"w1u3-l4", level:3, q:"Chloe writes the instructions for a new coffee machine: “Treat the steam wand like a sleeping dragon.” What should she do?", options:[
      {t:"Keep it: it is vivid and memorable", why:"Vivid, but readers don’t know what to do."},
      {t:"Add a second image, such as a storm, so the meaning of the first one is clearer", why:"That may create a mixed metaphor."},
      {t:"Use literal words: “The steam wand gets very hot. Don’t touch it.”", ok:true, why:"Instructions must say exactly what to do."},
-     {t:"Change it to a simile with *as*", why:"Still figurative, still unclear."}
+     {t:"Change it to a simile with *as*", why:"It is still figurative and still unclear."}
    ]},
    {id:"w1u3-q27", lesson:"w1u3-l4", level:2, q:"Which cover-letter sentence gives **evidence** instead of a label?", options:[
-     {t:"“I am a creative problem-solver.”", why:"A label only."},
-     {t:"“I have excellent communication skills.”", why:"A label only."},
-     {t:"“I am passionate about customer service and always put the customer first.”", why:"A feeling, not evidence."},
-     {t:"“I wrote the shop’s new returns guide, which cut return questions by half.”", ok:true, why:"A real task with a result."}
+     {t:"“I am a creative problem-solver.”", why:"It is only a label."},
+     {t:"“I have excellent communication skills.”", why:"It is only a label."},
+     {t:"“I am passionate about customer service and always put the customer first.”", why:"It states a feeling, not evidence."},
+     {t:"“I wrote the shop’s new returns guide, which cut return questions by half.”", ok:true, why:"It names a real task with a result."}
    ]},
    {id:"w1u3-q28", lesson:"w1u3-l4", level:2, q:"“We’ll cross that bridge when it rains.” What is the problem?", options:[
      {t:"It is a simile", why:"There is no *like* or *as*."},
@@ -1226,20 +1226,20 @@ ICA.addUnit({
    ]},
    {id:"w1u3-q30", lesson:"w1u3-l5", level:2, q:"A form says: “Each member should update his address.” Which revision is clear and inclusive?", options:[
      {t:"“Each member should update his/her address.”", why:"Clumsy, and it still leaves out some members."},
-     {t:"“Each member should update one’s address.”", why:"Stiff and unusual in modern English."},
+     {t:"“Each member should update one’s address.”", why:"It is stiff and unusual in modern English."},
      {t:"“Each man should update his address.”", why:"It excludes everyone who isn’t a man."},
      {t:"“Please update your address.”", ok:true, why:"Speaking to the reader as *you* is clear and includes everyone."}
    ]},
    {id:"w1u3-q31", lesson:"w1u3-l5", level:2, q:"Which phrase is **neutral**?", options:[
      {t:"“a victim of a stroke”", why:"*Victim* adds pity."},
      {t:"“suffers from epilepsy”", why:"*Suffers* assumes how the person feels."},
-     {t:"“uses a hearing aid”", ok:true, why:"A plain fact."},
+     {t:"“uses a hearing aid”", ok:true, why:"It states a plain fact."},
      {t:"“confined to bed”", why:"*Confined* adds pity."}
    ]},
    {id:"w1u3-q32", lesson:"w1u3-l5", level:1, q:"Which is an example of **identity-first** language?", options:[
      {t:"“a person with a visual impairment”", why:"Person-first: the person comes first."},
-     {t:"“people living with diabetes”", why:"Person-first."},
-     {t:"“a teacher who has hearing loss”", why:"Person-first."},
+     {t:"“people living with diabetes”", why:"This is person-first language."},
+     {t:"“a teacher who has hearing loss”", why:"This is person-first language."},
      {t:"“a Deaf teacher”", ok:true, why:"The identity comes first, as many Deaf people prefer."}
    ]},
    {id:"w1u3-q33", lesson:"w1u3-l5", level:3, q:"A job ad asks for a “native English speaker.” The job is answering customer emails. What is the best fix?", options:[

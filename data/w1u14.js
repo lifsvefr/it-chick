@@ -25,7 +25,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Images ===================== */
   {id:"w1u14-l1", title:"Images: help the reader see", minutes:60,
-   hook:{q:"Two first lines for a poem about missing someone. Which one makes you see something?", options:["“I feel so lonely and sad without you every single day.”","“Your blue mug still hangs on the second hook.”","Both work the same way, because both are about missing someone"], answer:1,
+   hook:{q:"Here are two first lines for a poem about missing someone. Which one makes you see something?", options:["“I feel so lonely and sad without you every single day.”","“Your blue mug still hangs on the second hook.”","Both work the same way, because both are about missing someone"], answer:1,
      reveal:"**The blue mug.** The first line names a feeling, so the reader has nothing to look at. The second line gives one object in one place, and the reader feels the missing person in it. That is an **image**. Poets in many languages build poems from images like this one. This lesson shows how."},
    goals:["Say what a poem is, and why it is not a puzzle or a list of rules","Write images that use the five senses","Turn abstract words into concrete images","Write fresh comparisons, and trust an image without explaining it"],
    learn:[
@@ -52,7 +52,7 @@ ICA.addUnit({
       "A **[[poetic-image|poetic image]]** is a group of words that lets the reader see, hear, touch, taste or smell something in their mind. It is a kind of [[sensory-detail|sensory detail]], chosen with care and placed where it matters.",
       {table:[["Sense","An image"],["Sight","a child’s red glove on the bus seat"],["Sound","the fridge clicks off, and the room gets bigger"],["Touch","a warm coin from someone else’s pocket"],["Taste","tea left too long, bitter at the edges"],["Smell","wet cardboard and oranges at the market"]]},
       "In the early 1910s, a group of poets writing in English made the image the center of the poem. They called themselves **[[imagism|Imagists]]**. Their ideas were simple: treat the thing directly, use no word that doesn’t help, and let the rhythm follow the phrase, not a fixed beat.",
-      "Two famous short poems from that time show the idea. In “In a Station of the Metro” (1913), Ezra Pound sets the faces of a crowd in a train station beside “petals on a wet, black bough.” The poem has two lines and no word like *like*. The reader makes the link. In William Carlos Williams’s “The Red Wheelbarrow” (1923), a few short lines show a red wheelbarrow, rain water and white chickens, and say that much depends on them.",
+      "Two famous short poems from that time show the idea. In “In a Station of the Metro” (1913), Ezra Pound sets the faces of a crowd in a train station beside “petals on a wet, black bough.” The poem has two lines, and it doesn’t use the word *like*. The reader makes the link. In William Carlos Williams’s “The Red Wheelbarrow” (1923), a few short lines show a red wheelbarrow, rain water and white chickens, and say that much depends on them.",
       "Poets in other traditions use images in the same way. Lesson 4 shows haiku, which often build a whole poem from two images side by side."
     ]},
     {h:"From abstract words to images", body:[
@@ -65,7 +65,7 @@ ICA.addUnit({
       "Ifeoma moved to a new city for work. Here is her first draft of a poem about it:",
       {ex:"Missing Home\n\nI miss my home so much.\nIt was beautiful and warm.\nNow I feel lonely and sad.\nI want to go back one day.", label:"Before"},
       {ex:"New Balcony\n\nI planted my mother’s chili seeds\nin a yogurt tub.\nEvery morning I check the soil\nthe way she checked the sky.", label:"After"},
-      "The first draft names four feelings and one idea: *miss, beautiful, warm, lonely, sad, home*. Each one is true, but the reader has nothing to see.",
+      "The first draft names feelings and ideas: *miss, beautiful, warm, lonely, sad, home*. Each one is true, but the reader has nothing to see.",
       "The second draft has no feeling words at all. It gives a plant, a yogurt tub, the soil and the sky. The last line links the speaker to her mother through one small daily habit, and the reader feels the distance between them. The poem also got shorter. Images often do more with fewer words."
     ]},
     {h:"Climb down the ladder", body:[
@@ -103,7 +103,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Laundromat, 10 p.m.\n\nThe machines hum in one long vowel.\nSomeone’s red sweater turns and turns\nlike a slow fish behind the glass.\nThe air tastes of soap and warm coins.\nA folded note on the bench says *back soon*.\nThe dryer stops. The quiet is warm.", label:"A model image poem"},
-      {list:["**One place, one time:** a laundromat at 10 p.m.","**Three senses or more:** sound (hum), sight (red sweater, note), taste and smell (soap, warm coins), touch (warm quiet).","**No feeling words.** The poem never says *lonely* or *peaceful*. The note and the quiet carry the mood.","**One fresh comparison:** a sweater like a slow fish. It comes from what you can see through the round glass.","**The ending is an image.** “The quiet is warm” mixes sound and touch, and stops there.","Your poem may be about a very different place. Check it against the rubric, not against this model."]}
+      {list:["**One place, one time:** a laundromat at 10 p.m.","**Three senses or more:** the poem uses sound (the hum), sight (the red sweater and the note), taste and smell (soap and warm coins) and touch (the warm quiet).","**No feeling words.** The poem never says *lonely* or *peaceful*. The note and the quiet carry the mood.","**One fresh comparison:** a sweater turns like a slow fish. It comes from what you can see through the round glass.","**The ending is an image.** “The quiet is warm” mixes sound and touch, and stops there.","Your poem may be about a very different place. Check it against the rubric, not against this model."]}
     ]},
     {h:"Fix the clichés", body:[
       {h:"Your turn 3"},
@@ -130,9 +130,9 @@ ICA.addUnit({
     {id:"w1u14-l1-x2", after:3, type:"sort", q:"Sort each line from a draft poem. Is it an image, or does it name a feeling or idea?", buckets:["Image","Names a feeling or idea"], items:[
       {t:"Rain ticks on the bus shelter roof.", b:0, why:"You can hear it, and you can picture the shelter."},
       {t:"I felt hopeful about the future.", b:1, why:"*Hopeful* and *future* are abstract. There is nothing to see."},
-      {t:"Her keys, still warm from her pocket.", b:0, why:"Touch and sight: one small thing, in one moment."},
-      {t:"Life is a beautiful mystery.", b:1, why:"Three abstract ideas, and no image."},
-      {t:"The smell of fried onions on the stairs.", b:0, why:"A smell in a place. The reader is there."},
+      {t:"Her keys, still warm from her pocket.", b:0, why:"It uses touch and sight: one small thing, in one moment."},
+      {t:"Life is a beautiful mystery.", b:1, why:"It has three abstract ideas and no image."},
+      {t:"The smell of fried onions on the stairs.", b:0, why:"It is a smell in a place, so the reader is there."},
       {t:"Our friendship meant so much to me.", b:1, why:"It names a feeling. An image would show the friendship."}]},
     {id:"w1u14-l1-x3", after:3, type:"mcq", q:"Ezra Pound’s two-line poem “In a Station of the Metro” sets the faces in a crowd beside “petals on a wet, black bough.” How does it make the comparison?", options:[
       {t:"It sets the images side by side; the reader links them", ok:true, why:"There is no *like* or *as*. The reader sees the faces and the petals together and connects them."},
@@ -140,31 +140,31 @@ ICA.addUnit({
       {t:"It uses a simile with *like* to join the faces and the petals", why:"The poem doesn’t use *like* or *as*. The images just stand next to each other."},
       {t:"It names the feeling the crowd gives the speaker", why:"No feeling is named. The images carry it."}]},
     {id:"w1u14-l1-x4", after:4, type:"order", q:"Put these steps down the ladder, from the most abstract to the image.", items:[
-      {t:"freedom", why:"An abstract idea. Readers understand it but can’t see it."},
-      {t:"a day off", why:"More general than abstract, but still nothing to see."},
-      {t:"a Sunday morning with nowhere to go", why:"Specific: a time, a situation."},
-      {t:"bare feet on the cool kitchen tiles at 10 a.m.", why:"An image: one thing, one place, one moment, and a sense of touch."}]},
+      {t:"freedom", why:"It is an abstract idea. Readers understand it but can’t see it."},
+      {t:"a day off", why:"It is more concrete than *freedom*, but it is still general, with nothing to see."},
+      {t:"a Sunday morning with nowhere to go", why:"It is specific: it gives a time and a situation."},
+      {t:"bare feet on the cool kitchen tiles at 10 a.m.", why:"It is an image: one thing, one place, one moment, and a sense of touch."}]},
     {id:"w1u14-l1-x5", after:5, type:"mcq", q:"In Ifeoma’s second draft, why does the line “the way she checked the sky” work better than “I miss my mother”?", options:[
       {t:"It is longer, and longer lines sound more poetic", why:"Length isn’t the reason. The second draft is shorter overall."},
       {t:"It uses a rare word that makes the whole poem sound serious and important", why:"Every word in it is plain. Its power comes from the picture, not the vocabulary."},
       {t:"It tells the reader exactly which feeling to have", why:"It doesn’t name any feeling. That is why it works."},
-      {t:"It shows a habit she shares with her mother, far away", ok:true, why:"The reader sees two people doing the same small thing far apart, and feels the missing without being told."}]},
+      {t:"It shows a habit she shares with her mother, far away", ok:true, why:"The reader sees two people doing the same small thing far apart, and feels the distance without being told."}]},
     {id:"w1u14-l1-x6", after:8, type:"spot", q:"Tap the clichés in this draft.", ask:"is a cliché", parts:[
-      {t:"The sun came up like a big ball of fire.", flag:true, why:"A comparison used so often that readers see nothing new."},
+      {t:"The sun came up like a big ball of fire.", flag:true, why:"It is a comparison used so often that readers see nothing new."},
       " ",
-      {t:"The street sweeper’s broom left curved lines in the dust.", flag:false, why:"A fresh image: exact, and you can see it."},
+      {t:"The street sweeper’s broom left curved lines in the dust.", flag:false, why:"It is a fresh image. It is exact, and you can see it."},
       " ",
-      {t:"My neighbor has a heart of gold.", flag:true, why:"A cliché. Show one thing the neighbor does instead."},
+      {t:"My neighbor has a heart of gold.", flag:true, why:"It is a cliché. Show one thing the neighbor does instead."},
       " ",
-      {t:"She leaves a bag of lemons on my door handle every Friday.", flag:false, why:"A concrete action that shows kindness without naming it."},
+      {t:"She leaves a bag of lemons on my door handle every Friday.", flag:false, why:"It is a concrete action that shows kindness without naming it."},
       " ",
-      {t:"Time flies when you’re having fun.", flag:true, why:"A saying, not an image."}]},
+      {t:"Time flies when you’re having fun.", flag:true, why:"It is a saying, not an image."}]},
     {id:"w1u14-l1-x7", after:8, type:"mcq", q:"Dmitri is writing a poem about his grandmother’s bakery. Which comparison fits the world of his poem best?", options:[
       {t:"The morning was as quiet as outer space.", why:"Outer space is far from a bakery, and the comparison breaks the mood."},
       {t:"The sky turned the gold of a good crust.", ok:true, why:"It comes from the bakery’s own world, so it keeps the reader inside the poem."},
-      {t:"The streetlights were shining like the stars in the night sky.", why:"A tired comparison, and not from the poem’s world."},
+      {t:"The streetlights were shining like the stars in the night sky.", why:"It is a tired comparison, and it is not from the poem’s world."},
       {t:"The morning was as busy as a beehive.", why:"A cliché that readers have seen many times."}]},
-    {id:"w1u14-l1-x8", after:9, type:"mcq", q:"Hana’s poem ends: “The empty swing still moves a little. / This shows that childhood is over.” What would improve the ending most?", options:[
+    {id:"w1u14-l1-x8", after:9, type:"mcq", q:"Hana’s poem ends: “The empty swing still moves a little. / This shows that childhood is over.” (The slash shows where the line breaks.) What would improve the ending most?", options:[
       {t:"Add a third line that explains the feeling in more detail", why:"More explanation takes even more of the reader’s work away."},
       {t:"Change “a little” to “very much”", why:"That changes the image but keeps the explaining line."},
       {t:"Cut the second line and end on the swing", ok:true, why:"The swing already carries the feeling. Ending on the image trusts the reader."},
@@ -196,9 +196,9 @@ ICA.addUnit({
       {key:"Read every poem aloud: the ones you read and the ones you write."}
     ]},
     {h:"Rhyme: full, slant and forced", body:[
-      "A **[[full-rhyme|full rhyme]]** repeats the last stressed vowel and every sound after it: *night / light*, *table / able*. A **[[slant-rhyme|slant rhyme]]** is close but not exact. It keeps some of those sounds and changes others: *stone / sun*, *home / room*, *rain / ran*.",
-      {table:[["Kind","Examples","Effect"],["Full rhyme","bread / said, rain / train","Clear and closed, like a click"],["Slant rhyme","bread / bird, rain / run","Softer, less expected"],["No rhyme","bread / table","Sounds like speech"]]},
-      "Poets describe a rhyme pattern with letters. Each new end sound gets the next letter. A four-line stanza that rhymes *night / rain / light / train* has the **[[rhyme-scheme|rhyme scheme]]** *abab*."
+      "A **[[full-rhyme|full rhyme]]** repeats the last stressed vowel and every sound after it: *night* and *light*, *table* and *able*. A **[[slant-rhyme|slant rhyme]]** is close but not exact. It keeps some of those sounds and changes others: *stone* and *sun*, *home* and *room*, *rain* and *ran*.",
+      {table:[["Kind","Examples","Effect"],["Full rhyme","bread and said, rain and train","Clear and closed, like a click"],["Slant rhyme","bread and bird, rain and run","Softer, less expected"],["No rhyme","bread and table","Sounds like speech"]]},
+      "Poets describe a rhyme pattern with letters. Each new end sound gets the next letter. A four-line stanza whose lines end *night, rain, light, train* has the **[[rhyme-scheme|rhyme scheme]]** *abab*."
     ]},
     {h:"When rhyme goes wrong", body:[
       "Rhyme can go wrong. A **[[forced-rhyme|forced rhyme]]** is a word chosen only because it rhymes, or word order twisted to put the rhyme at the end:",
@@ -208,7 +208,7 @@ ICA.addUnit({
     {h:"Sounds inside the line", body:[
       "Sound also repeats inside lines, not only at the ends.",
       {list:["**[[alliteration|Alliteration]]** repeats the first consonant sound of nearby words: *wind worried the wires*.","**[[assonance|Assonance]]** repeats vowel sounds: *the light of a high white kite*.","**[[consonance|Consonance]]** repeats consonant sounds, often at the ends of words: *a black truck parked in the dark*."]},
-      "Listen for sounds, not letters. *Cat* and *kite* alliterate, because both start with a /k/ sound. *Cat* and *city* don’t.",
+      "Listen for sounds, not letters. *Cat* and *kite* alliterate, because both start with a *k* sound. *Cat* and *city* don’t.",
       "Gerard Manley Hopkins, an English poet (1844–1889), filled his lines with sound. His poem “Pied Beauty” (written in 1877, published in 1918) praises spotted and many-colored things. Read these three lines aloud:",
       {ex:"Fresh-firecoal chestnut-falls; finches’ wings;\nLandscape plotted and pieced—fold, fallow, and plough;\n…\nWith swift, slow; sweet, sour; adazzle, dim;", label:"Lines 4, 5 and 9 of “Pied Beauty” (Hopkins, written 1877)"},
       "Notice the *f* sounds in the first two lines (*fresh, firecoal, falls, finches, fold, fallow*), the *p* and *l* sounds in *plotted and pieced*, and the pairs of opposites in the third line, each pair tied by sound: *swift, slow; sweet, sour*. The words seem to jump. That matches what the poem praises: things that change and sparkle. (*Plough* is the British spelling of *plow*.)",
@@ -228,7 +228,7 @@ ICA.addUnit({
       "Answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**1. the KET-tle SINGS, the WIN-dow FOGS** (4 stresses). A regular *da-DUM* beat: four iambs.","**2. she FOLD-ed the LET-ter and PUT it a-WAY** (4 stresses). Here two weak syllables often come between the strong ones: *da-DUM-da-da-DUM*. The line rocks like a rocking chair.","**3. RAIN. then MORE RAIN** (3 stresses). Strong syllables side by side, with a period between them. Each one lands like a drop. Some readers also stress *then*. Both readings are fine."]},
+      {list:["**1. the KET-tle SINGS, the WIN-dow FOGS** (4 stresses). It has a regular *da-DUM* beat: four iambs.","**2. she FOLD-ed the LET-ter and PUT it a-WAY** (4 stresses). Here two weak syllables often come between the strong ones: *da-DUM-da-da-DUM*. The line rocks like a rocking chair.","**3. RAIN. then MORE RAIN** (3 stresses). Strong syllables stand side by side, with a period between them. Each one lands like a drop. Some readers also stress *then*. Both readings are fine."]},
       "If you marked a syllable differently, say the line again in a normal speaking voice. Stress in poems follows the way people speak, and speakers vary a little."
     ]},
     {h:"Repetition and refrain", body:[
@@ -253,7 +253,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Washing Machine\n\nIt hums, it thumps, it hums again,\na drum of socks, a storm of shirts.\nThe floor shakes like a bus on gravel.\nRound and round the colors spin.\nIt hums, it thumps, it stops at last,\nand the whole house hears the quiet.", label:"A model sound poem"},
-      {list:["**Alliteration:** *socks, storm, shirts* and *hums, house, hears*.","**Assonance:** the short *u* sound in *hums, thumps, drum*, like the low noise of the machine.","**Slant rhyme:** *again / spin*. It doesn’t click shut, and the poem keeps turning.","**A line that comes back with a change:** *It hums, it thumps, it hums again* becomes *it hums, it thumps, it stops at last*.","**The ending** is quiet after all the noise. Sound can stop as well as start.","Your poem may sound very different. Check it against the rubric."]}
+      {list:["**Alliteration:** *socks, storm, shirts* and *hums, house, hears*.","**Assonance:** the short *u* sound in *hums, thumps, drum*, like the low noise of the machine.","**Slant rhyme:** *again* and *spin*. It doesn’t click shut, and the poem keeps turning.","**A line that comes back with a change:** *It hums, it thumps, it hums again* becomes *it hums, it thumps, it stops at last*.","**The ending** is quiet after all the noise. Sound can stop as well as start.","Your poem may sound very different. Check it against the rubric."]}
     ]},
     {h:"Free a forced rhyme", body:[
       {h:"Your turn 3"},
@@ -263,7 +263,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"The bus was late. I stood and stamped my feet.\nThe boy with the skateboard gave me his seat,\nthen stood all the way to the end of the line,\nhis headphones leaking a song I almost knew.", label:"A model rewrite"},
-      {list:["**“So there I stood”** turned the word order around for the rhyme. *I stood and stamped my feet* is how people talk, and it adds an image.","**“As cold as anyone ever could”** was there for the rhyme with *stood*. It is gone.","**“So kind”** is twisted word order and a named feeling. The rewrite shows the kindness: he stands for the whole ride.","**“That is what stays on my mind”** explained the poem. The new ending is an image instead.","**Rhyme:** *feet / seat* is a full rhyme in natural word order. *Line / knew* doesn’t rhyme, and that is fine."]}
+      {list:["**“So there I stood”** turned the word order around for the rhyme. *I stood and stamped my feet* is how people talk, and it adds an image.","**“As cold as anyone ever could”** was there for the rhyme with *stood*. It is gone.","**“So kind”** is twisted word order and a named feeling. The rewrite shows the kindness: he stands for the whole ride.","**“That is what stays on my mind”** explained the poem. The new ending is an image instead.","**Rhyme:** *feet* and *seat* are a full rhyme in natural word order. *Line* and *knew* don’t rhyme, and that is fine."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Forced rhyme: word order twisted for the rhyme","Natural word order; slant rhyme or no rhyme"],["A word chosen only because it rhymes","Choose for meaning first, then look for a rhyme"],["Sound piled into every line","Save strong sound for the lines that matter"],["Counting letters instead of sounds","Listen: *cat* and *kite* alliterate"],["A meter so strict it sounds like a machine","Let the beat bend to natural speech"],["Never reading the poem aloud","Read it, or play it in Read aloud, before you share it"]]}
@@ -273,31 +273,31 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u14-l2-x1", after:1, type:"mcq", q:"Which pair is a **slant rhyme**?", options:[
-      {t:"night / light", why:"A full rhyme: the vowel and the sounds after it are the same."},
-      {t:"cat / hat", why:"A full rhyme."},
-      {t:"stone / sun", ok:true, why:"The *s* and *n* sounds match, but the vowels differ. It is close, not exact."},
-      {t:"tree / sea", why:"A full rhyme: both end in the same *ee* sound."}]},
-    {id:"w1u14-l2-x2", after:2, type:"mcq", q:"A poem ends: “I opened the door, and there was she, / the friend I hoped again to see.” What is the problem?", options:[
+      {t:"night and light", why:"This is a full rhyme: the vowel and the sounds after it are the same."},
+      {t:"cat and hat", why:"This is a full rhyme."},
+      {t:"stone and sun", ok:true, why:"The *s* and *n* sounds match, but the vowels differ. It is close, not exact."},
+      {t:"tree and sea", why:"This is a full rhyme: both end in the same *ee* sound."}]},
+    {id:"w1u14-l2-x2", after:2, type:"mcq", q:"A poem ends with two lines: “I opened the door, and there was she, / the friend I hoped again to see.” What is the problem?", options:[
       {t:"The lines don’t rhyme", why:"*She* and *see* rhyme fully. The rhyme isn’t the problem."},
       {t:"Poems should never rhyme in their last two lines, only in the middle", why:"There is no such rule. Many poems end on a rhyming couplet."},
       {t:"The rhyme is too surprising for readers to hear", why:"The rhyme is very easy to hear."},
       {t:"The word order is twisted to fit the rhymes", ok:true, why:"Nobody says *there was she* or *hoped again to see*. That is forced rhyme. *There she was* would sound natural."}]},
     {id:"w1u14-l2-x3", after:3, type:"match", q:"Match each sound pattern with an example.", pairs:[
-      ["Alliteration","the big brown bus","Same first consonant sound: /b/."],
+      ["Alliteration","the big brown bus","The words share the same first consonant sound, a *b* sound."],
       ["Assonance","a high white kite in the light","The same long *i* vowel sound repeats."],
-      ["Consonance","a black truck parked in the dark","The /k/ sound repeats at the ends of words."],
-      ["Full rhyme","rain / train","The last vowel and every sound after it match."]]},
+      ["Consonance","a black truck parked in the dark","A *k* sound repeats at the ends of words."],
+      ["Full rhyme","rain and train","The last vowel and every sound after it match."]]},
     {id:"w1u14-l2-x4", after:3, type:"sort", q:"Listen to the sounds, not the letters. Which lines use alliteration?", buckets:["Alliteration","No alliteration"], items:[
-      {t:"cold coffee in a cracked cup", b:0, why:"*Cold, coffee, cracked, cup* all start with a /k/ sound."},
-      {t:"a kind cat came to the kitchen", b:0, why:"*Kind, cat, came, kitchen*: different letters, same /k/ sound."},
-      {t:"cats and cities", b:1, why:"Same letter, different sounds: /k/ and /s/."},
-      {t:"silver salt on the sidewalk", b:0, why:"*Silver, salt, sidewalk* all start with /s/."},
+      {t:"cold coffee in a cracked cup", b:0, why:"*Cold, coffee, cracked, cup* all start with a *k* sound."},
+      {t:"a kind cat came to the kitchen", b:0, why:"*Kind, cat, came* and *kitchen* use different letters but the same *k* sound."},
+      {t:"cats and cities", b:1, why:"They start with the same letter but different sounds: a *k* sound and an *s* sound."},
+      {t:"silver salt on the sidewalk", b:0, why:"*Silver, salt, sidewalk* all start with an *s* sound."},
       {t:"the old man opened a window", b:1, why:"*Old* and *opened* start with the same vowel sound, but alliteration, as this lesson defines it, repeats a first consonant sound. No first consonant sound repeats here."}]},
     {id:"w1u14-l2-x5", after:4, type:"mcq", q:"Which line is in **iambic** rhythm (da-DUM, da-DUM…)?", options:[
-      {t:"The bread is warm, the street is wet.", ok:true, why:"the BREAD is WARM, the STREET is WET: four weak-strong pairs."},
+      {t:"The bread is warm, the street is wet.", ok:true, why:"It reads the BREAD is WARM, the STREET is WET. That is four weak-strong pairs."},
       {t:"Hurry, hurry, nobody’s waiting.", why:"HUR-ry, HUR-ry starts strong-weak, the opposite pattern."},
-      {t:"Rain. Snow. Wind.", why:"Three strong syllables with no weak ones between them."},
-      {t:"Underneath the umbrella of trees", why:"Mostly two weak syllables before each strong one, not one."}]},
+      {t:"Rain. Snow. Wind.", why:"It has three strong syllables with no weak ones between them."},
+      {t:"Underneath the umbrella of trees", why:"It mostly has two weak syllables before each strong one, not one."}]},
     {id:"w1u14-l2-x6", after:7, type:"mcq", q:"A poem repeats “Before you leave” at the start of four lines. The last line is only “Before you leave, before you leave.” What does the change do?", options:[
       {t:"It shows the writer ran out of ideas", why:"The change is a choice. It breaks the pattern on purpose."},
       {t:"It fixes a rhyme that was missing", why:"The change has nothing to do with rhyme."},
@@ -309,10 +309,10 @@ ICA.addUnit({
       {t:"*sorry*, which sounds like another word", why:"*Sorry* has one meaning here and no sound-alike in play."},
       {t:"There is no pun, because every word in the card has only one meaning", why:"*Rooting* carries two meanings at once."}]},
     {id:"w1u14-l2-x8", after:8, type:"mcq", q:"Which is a **kenning**?", options:[
-      {t:"*the sky-candle* for the sun", ok:true, why:"A short compound name that describes a thing in a new way, as Old English and Old Norse poets did."},
+      {t:"*the sky-candle* for the sun", ok:true, why:"It is a short compound name that describes a thing in a new way, as Old English and Old Norse poets did."},
       {t:"*the sun is like a coin*", why:"That is a simile, with *like*."},
       {t:"*sun, sun, sun* at the start of three lines", why:"That is repetition, not a kenning."},
-      {t:"*sun / fun* at the ends of two lines", why:"That is rhyme."}]}
+      {t:"*sun* and *fun* at the ends of two lines", why:"That is rhyme."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -373,13 +373,13 @@ ICA.addUnit({
       "A **[[stanza]]** is a group of lines, with a blank line before the next group. Stanzas are a poem’s paragraphs. Two-line stanzas are called [[couplet|couplets]], three-line stanzas tercets, and four-line stanzas [[quatrain|quatrains]].",
       "A stanza break is a longer silence than a line break. Use it where the poem moves: to a new time, a new place or a new thought. Many poems keep the same stanza length all the way through. The regular shape gives the eye a pattern, so a break in it stands out.",
       "A pause can also come in the middle of a line. This is a **[[caesura]]**, usually made by a period, comma or dash: *It boils. I wait.* The line stops, then starts again.",
-      {tip:"Poems on screens: long lines wrap on a phone, and a wrap is not a line break. Before you post a poem, look at it on a phone. In some apps, Enter sends the message; on a keyboard, Shift+Enter usually starts a new line instead. Check that your line breaks and stanza breaks are still there."}
+      {tip:"On screens, long lines wrap on a phone, and a wrap is not a line break. Before you post a poem, look at it on a phone. In some apps, Enter sends the message; on a keyboard, Shift+Enter usually starts a new line instead. Check that your line breaks and stanza breaks are still there."}
     ]},
     {h:"Free verse has rules, too", body:[
       "**[[free-verse|Free verse]]** is poetry without a fixed meter or a regular rhyme scheme. Whitman’s poem above is free verse. Much of the poetry written in English today is free verse.",
       "*Free* doesn’t mean *no choices*. In free verse, the poet makes the rules for each poem: how long the lines are, where they break, how the stanzas look. A good free verse poem is consistent with its own rules, and breaks them only on purpose.",
       "When you decide where a line ends, ask these questions:",
-      {list:["**Which word should the reader hear most?** Put it at the end of the line, or at the start.","**Do I want a pause or a pull?** End-stop for a pause; enjamb for a pull forward.","**Does the line end on a weak word** such as *the*, *a*, *of* or *and*, or a small preposition such as *over*, *in* or *to*? That usually wastes the break. Do it only if you want the reader to hang in the air.","**Does the shape match the subject?** Long lines for crowds and talk; short lines for care, slowness or shock."]},
+      {list:["**Which word should the reader hear most?** Put it at the end of the line, or at the start.","**Do I want a pause or a pull?** End-stop for a pause; enjamb for a pull forward.","**Does the line end on a weak word** such as *the*, *a*, *of* or *and*, or a small preposition such as *over*, *in* or *to*? That usually wastes the break. Do it only if you want the reader to hang in the air.","**Does the shape match the subject?** Long lines suit crowds and talk; short lines suit care, slowness or shock."]},
       {key:"Free verse drops the fixed beat and rhyme, not the thinking. Every break needs a reason."}
     ]},
     {h:"Write free verse", body:[
@@ -393,7 +393,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Morning Tea\n\nI fill the kettle\nto the second line,\nenough for one.\n\nIt boils. I wait\nthe way my mother waited,\none hand flat on the counter\nas if the house might tip.\n\nThe steam writes nothing\non the window.\nI read it anyway.", label:"A model free verse poem"},
-      {list:["**End-stopped lines with strong pauses:** *enough for one.* and *as if the house might tip.* Each ends a stanza.","**Enjambment with a surprise:** *I wait* seems complete; the next line adds *the way my mother waited*, and the poem opens up. *The steam writes nothing* sounds final, then the next line places it *on the window*.","**A caesura:** *It boils. I wait.* Two short sentences in one line, like two ticks of a clock.","**Three stanzas** that move: filling, waiting, then the window.","**No weak line endings.** Every line ends on a word that matters.","Your poem may look very different. Check it against the rubric."]}
+      {list:["**End-stopped lines with strong pauses:** *enough for one.* and *as if the house might tip.* Each ends a stanza.","**Enjambment with a surprise:** *I wait* seems complete; the next line adds *the way my mother waited*, and the poem opens up. *The steam writes nothing* sounds final, then the next line places it *on the window*.","**A caesura:** *It boils. I wait.* There are two short sentences in one line, like two ticks of a clock.","**Three stanzas** move from filling to waiting, then to the window.","**No weak line endings.** Every line ends on a word that matters.","Your poem may look very different. Check it against the rubric."]}
     ]},
     {h:"Fix weak line breaks", body:[
       {h:"Your turn 3"},
@@ -425,7 +425,7 @@ ICA.addUnit({
       {t:"It shows where the poet stopped typing for the day", why:"A line break is part of the poem, not a record of the writing session."},
       {t:"The poet chooses it, so it adds a pause and weight", ok:true, why:"Page edges change with the screen. A line break stays, and the reader hears it."},
       {t:"It tells the reader that a new sentence starts on the next line", why:"Sentences often run across line breaks. That is enjambment."}]},
-    {id:"w1u14-l3-x2", after:1, type:"sort", q:"Is the first line in each pair end-stopped or enjambed?", buckets:["End-stopped","Enjambed"], items:[
+    {id:"w1u14-l3-x2", after:1, type:"sort", q:"Is the first line in each pair end-stopped or enjambed? The slash shows where the line breaks.", buckets:["End-stopped","Enjambed"], items:[
       {t:"The rain has stopped. / The street is shining.", b:0, why:"The first line ends with a period. The thought is complete."},
       {t:"I wanted to tell you / nothing at all.", b:1, why:"The sentence runs on, and the second line turns its meaning."},
       {t:"We ate in silence, / then we washed the plates.", b:0, why:"The comma marks a natural pause at the line end."},
@@ -447,29 +447,29 @@ ICA.addUnit({
       {t:"It rhymes with the line before", why:"*Time* and *stars* don’t rhyme."},
       {t:"It is the longest line in the poem", why:"It is one of the shortest."}]},
     {id:"w1u14-l3-x6", after:6, type:"mcq", q:"Which line has a **caesura**?", options:[
-      {t:"the light on the water moving all afternoon", why:"No pause inside the line."},
+      {t:"the light on the water moving all afternoon", why:"There is no pause inside the line."},
       {t:"We waited. Nobody came.", ok:true, why:"The period in the middle makes a strong pause inside the line."},
-      {t:"under the bridge where the pigeons sleep", why:"No pause inside the line."},
+      {t:"under the bridge where the pigeons sleep", why:"There is no pause inside the line."},
       {t:"and slowly the market folded its tents", why:"The line flows without a break."}]},
     {id:"w1u14-l3-x7", after:7, type:"mcq", q:"Which statement about free verse is accurate?", options:[
       {t:"Free verse is any prose with many line breaks", why:"Line breaks alone don’t make a poem. Each break needs a reason."},
       {t:"Free verse is a new style that started on the internet", why:"Whitman was writing free verse in the 1850s and 1860s."},
       {t:"It has no fixed meter or regular rhyme, and each break is chosen", ok:true, why:"It drops the fixed patterns, and the poet makes the rules for each poem."},
       {t:"Free verse is not allowed to use any rhyme, repetition or regular line length", why:"Free verse can use rhyme, sound and repetition. It just doesn’t follow a fixed scheme."}]},
-    {id:"w1u14-l3-x8", after:7, type:"spot", q:"Tap the line endings that waste the break by ending on a weak word.", ask:"ends on a weak word", parts:[
+    {id:"w1u14-l3-x8", after:7, type:"spot", q:"Tap the line endings that waste the break by ending on a weak word. The slashes show where the lines break.", ask:"ends on a weak word", parts:[
       {t:"My grandfather fixed watches in the", flag:true, why:"*The* gives the reader nothing to hold at the end of the line."},
       " / ",
-      {t:"back room of his shop,", flag:false, why:"The line ends at a comma, on a real place: a fine break."},
+      {t:"back room of his shop,", flag:false, why:"The line ends at a comma, on a real place, so it is a fine break."},
       " / ",
       {t:"a lamp bent low over", flag:true, why:"*Over* is a small preposition, like *of*. End on *low* instead, and start the next line with *over*."},
       " / ",
       {t:"each small heart of brass and", flag:true, why:"*And* wastes the break. End on *brass* instead."},
       " / ",
-      {t:"glass.", flag:false, why:"A strong last word, with a rhyme on *brass*."}]}
+      {t:"glass.", flag:false, why:"It is a strong last word, and it rhymes with *brass*."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
-      {t:"Lineate a found sentence", how:["Choose one sentence you read this week: on a sign, a label, a menu or in a message you wrote yourself (not someone else’s private text).","Break it into lines two ways: once end-stopped, once with enjambment.","Notice which words get the most weight each time."]},
+      {t:"Break a found sentence into lines", how:["Choose one sentence you read this week: on a sign, a label, a menu or in a message you wrote yourself (not someone else’s private text).","Break it into lines two ways: once end-stopped, once with enjambment.","Notice which words get the most weight each time."]},
       {t:"Watch line breaks in songs", how:["Look at the printed words of a song you know, in any language.","Where do the lines break? Do they follow the music or the sentences?","Keep your notes private; don’t copy the lyrics anywhere."]},
       {t:"Reflect", how:["Do you prefer long lines or short lines in your own poems? Why?","Which break in your free verse poem are you proudest of?"]}
      ],
@@ -503,10 +503,10 @@ ICA.addUnit({
     {h:"Pantun: shadow and meaning", body:[
       "The **[[pantun]]** is a Malay form. People in Malaysia, Indonesia, Singapore, Brunei and nearby regions have spoken and sung pantun for centuries: at weddings, in games and in everyday talk. In 2020, UNESCO added pantun to its list of the world’s intangible cultural heritage.",
       "A pantun is usually a [[quatrain]] that rhymes *abab*. It has two halves:",
-      {list:["**Lines 1 and 2, the shadow:** an image from nature or daily life.","**Lines 3 and 4, the meaning:** the message."]},
+      {list:["**Lines 1 and 2, the shadow,** give an image from nature or daily life.","**Lines 3 and 4, the meaning,** give the message."]},
       "The two halves don’t follow each other logically. They are joined by rhyme and by a feeling the reader senses. Here is a well-known traditional pantun, with a word-by-word English version:",
       {ex:"Pisang emas dibawa belayar,\nMasak sebiji di atas peti;\nHutang emas boleh dibayar,\nHutang budi dibawa mati.\n\nGolden bananas taken on a voyage,\none ripens on top of a chest;\na debt of gold can be paid back,\na debt of kindness is carried to the grave.", label:"A traditional Malay pantun, with an English version"},
-      "The shadow is a picture of a long sea journey. The meaning is about kindness that we can never fully repay. Notice how the Malay rhymes (*belayar / dibayar*, *peti / mati*) tie the halves together, and how the golden bananas echo the debt of gold.",
+      "The shadow is a picture of a long sea journey. The meaning is about kindness that we can never fully repay. Notice how the Malay rhymes (*belayar* and *dibayar*, *peti* and *mati*) tie the halves together, and how the golden bananas echo the debt of gold.",
       {ex:"Steam on the window of the night bus,\na child draws a door with one finger.\nWe said goodbye without a fuss,\nbut the words we left out still linger.", label:"A pantun in English (written for this lesson)"},
       "French and English poets later built a longer form from the pantun, the *pantoum*. In a pantoum, lines 2 and 4 of each stanza come back as lines 1 and 3 of the next one."
     ]},
@@ -519,7 +519,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ex:"bus stop at dawn —\na pigeon walks the schedule\nline by line\n\nfirst warm evening —\neveryone at the stop\nholding their coats", label:"Two model haiku about a bus stop"},
       {ex:"The tide goes out across the sand\nand leaves the shells it cannot keep;\nI never asked you for your hand,\nbut still I hold it in my sleep.", label:"A model pantun"},
-      {list:["**Haiku:** one moment each, present tense, a dash for the cut, *first warm evening* as a season word, no explanation.","**Pantun:** *sand / hand* and *keep / sleep* rhyme *abab*. The tide leaving shells (the shadow) and a love never spoken (the meaning) are linked by feeling, not by logic. (*Ask for someone’s hand* means ask them to marry you.)","Check yours: does each haiku have two images and a cut? Does your pantun have a shadow, a meaning and an *abab* pattern?"]}
+      {list:["**Haiku:** each one shows one moment in the present tense, uses a dash for the cut and explains nothing. *First warm evening* is a season word.","**Pantun:** *sand* and *hand*, and *keep* and *sleep*, rhyme *abab*. The tide leaving shells (the shadow) and a love never spoken (the meaning) are linked by feeling, not by logic. (*Ask for someone’s hand* means ask them to marry you.)","Check yours: does each haiku have two images and a cut? Does your pantun have a shadow, a meaning and an *abab* pattern?"]}
     ]},
     {h:"Ghazal: couplets and a returning word", body:[
       "The **[[ghazal]]** began in Arabic poetry in about the 600s. Persian poets such as Rumi and Hafiz made it famous in the 1200s and 1300s, and in the 1700s and 1800s Urdu poets took it up, with Ghalib as its best-known master. It also grew in Turkish, Hindi, Pashto and other languages. Poets have written ghazals in English since the 20th century, and many ghazals are sung.",
@@ -530,7 +530,7 @@ ICA.addUnit({
       "The English translations of Hafiz by Gertrude Bell (1897) are free to read online. Bell used her own rhymed stanzas rather than the couplet form, so read them for Hafiz’s voice and images, not as a model of the form."
     ]},
     {h:"The sonnet: fourteen lines and a turn", body:[
-      "The **[[sonnet]]** began in Italy. Its name comes from the Italian *sonetto*, a little sound or song. The Italian poet Petrarch (born in 1304) made it famous, and Thomas Wyatt brought it into English in the early 1500s.",
+      "The **[[sonnet]]** began in Italy. Its name comes from the Italian *sonetto*, a little sound or song. The Italian poet Petrarch (born in 1304) made it famous, and Thomas Wyatt brought it into English in the first half of the 1500s.",
       {list:["**The Italian (Petrarchan) sonnet** has an octave of eight lines and a sestet of six. Between them comes the **[[volta]]**, or turn: the sestet answers, questions or changes what the octave said.","**The English (Shakespearean) sonnet** has three quatrains and a final couplet, rhyming *abab cdcd efef gg*, usually in [[iambic-pentameter|iambic pentameter]]. The turn often comes in the couplet."]},
       "Shakespeare’s Sonnet 130, published in 1609, makes fun of the love poems of his time, which compared women to the sun, coral, snow and roses. Here are the first four lines and the final couplet:",
       {ex:"My mistress’ eyes are nothing like the sun;\nCoral is far more red than her lips’ red;\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.\n…\nAnd yet, by heaven, I think my love as rare\nAs any she belied with false compare.", label:"From Sonnet 130 (Shakespeare, 1609)"},
@@ -547,13 +547,13 @@ ICA.addUnit({
       "Now choose one form and write a poem in the lab.",
       {lab:"write", tool:"draft", task:"w1u14-l4-s2", words:[40,220], textLabel:"Your brief", t:"Your turn 2: a poem in a form",
        prompt:"Choose one form, a ghazal, a sonnet or a chain of three pantun, and write a poem that follows its main rules from the brief. Keep the word order natural, use images from lesson 1, and make sure the poem turns or shifts somewhere.",
-       text:"**A poem in a form.** Choose one.\n\n**A ghazal:** at least five couplets, each complete in itself. Choose a short radif (a returning word or phrase) and a rhyme before it. Both lines of the first couplet end with rhyme + radif; after that, only the second line of each couplet. You may name yourself, or the speaker, in the last couplet.\n\n**A sonnet:** fourteen lines with a turn. Either eight lines and six (with the turn between them) or three groups of four and a couplet (with the turn in the couplet). Rhyme and a regular beat are optional.\n\n**A chain of three pantun:** three four-line stanzas, each rhyming *abab*, each with a shadow (lines 1–2) and a meaning (lines 3–4), all about one subject.\n\n**For every form:** keep the word order natural, use images, and read it aloud before you save. Slant rhyme is fine. Don’t include private details.",
+       text:"**A poem in a form.** Choose one.\n\n**A ghazal:** at least five couplets, each complete in itself. Choose a short radif (a returning word or phrase) and a rhyme before it. Both lines of the first couplet end with the rhyme and then the radif. After that, only the second line of each couplet does. You may name yourself, or the speaker, in the last couplet.\n\n**A sonnet:** fourteen lines with a turn. Either eight lines and six (with the turn between them) or three groups of four and a couplet (with the turn in the couplet). Rhyme and a regular beat are optional.\n\n**A chain of three pantun:** three four-line stanzas, each rhyming *abab*, each with a shadow (lines 1–2) and a meaning (lines 3–4), all about one subject.\n\n**For every form:** keep the word order natural, use images, and read it aloud before you save. Slant rhyme is fine. Don’t include private details.",
        rubric:["I chose one form and followed its main rules from the brief","My rhymes and repeated words use natural word order","The poem has at least three concrete images","The poem turns or shifts: the volta, the last couplet or the meaning half","I read it aloud and fixed at least one line"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"The kettle starts to whisper like the rain at night.\nI hear the last few voices leave the train at night.\n\nMy father fixed the radio with tape and a spoon;\nits crackle reads the headlines once again at night.\n\nWe split our words between two languages at home.\nThe jokes that would not cross, I still explain at night.\n\nThe streetlight on the corner hums its orange song\nand lays its copper on the windowpane at night.\n\nMy neighbor plays the same three notes on her guitar;\nthey climb the stairs like someone with a cane at night.\n\nAmira, close the notebook now and let it rest.\nWhatever you left out will still remain at night.", label:"A model ghazal"},
-      {list:["**Six couplets,** each a small scene of its own: the kettle, the radio, two languages, the streetlight, the guitar, the notebook.","**The radif *at night*** ends every second line, after an *-ain* rhyme: *rain, train, again, explain, windowpane, cane, remain*.","**The signature:** the speaker, Amira, names herself in the last couplet.","**The turn:** the last couplet moves from things heard to the poem itself.","Your poem may be a sonnet or pantun instead. For a sonnet, compare its shape with Sonnet 130 in this lesson; for pantun, use the pantun models in Check Your turn 1. Check it against the rubric."]}
+      {list:["**There are six couplets,** and each is a small scene of its own: the kettle, the radio, two languages, the streetlight, the guitar, the notebook.","**The radif *at night*** ends every second line, after an *-ain* rhyme: *rain, train, again, explain, windowpane, cane, remain*.","**The signature:** the speaker, Amira, names herself in the last couplet.","**The turn:** the last couplet moves from things heard to the poem itself.","Your poem may be a sonnet or pantun instead. For a sonnet, compare its shape with Sonnet 130 in this lesson; for pantun, use the pantun models in Check Your turn 1. Check it against the rubric."]}
     ]},
     {h:"Carry a form across languages", body:[
       {h:"Your turn 3"},
@@ -595,25 +595,25 @@ ICA.addUnit({
       {t:"By rhyme and by a feeling the reader senses, not by logic", ok:true, why:"The *abab* rhymes tie them together, and the reader feels the link, as with the golden bananas and the debt of gold."},
       {t:"They are not connected at all, and readers shouldn’t look for a link", why:"There is a link. It is felt, not stated."}]},
     {id:"w1u14-l4-x5", after:5, type:"spot", q:"Here is the second couplet of a ghazal. Tap the radif.", ask:"is the radif", parts:[
-      {t:"My father", flag:false, why:"The start of the line. The radif comes at the end."},
+      {t:"My father", flag:false, why:"This is the start of the line. The radif comes at the end."},
       " ",
       {t:"fixed the radio with tape and a spoon;", flag:false, why:"The first line of a later couplet doesn’t end with the rhyme and radif."},
       " / ",
-      {t:"its crackle reads the headlines", flag:false, why:"The middle of the second line."},
+      {t:"its crackle reads the headlines", flag:false, why:"It falls in the middle of the second line."},
       " ",
       {t:"once again", flag:false, why:"*Again* holds the rhyme, the qafia, just before the radif."},
       " ",
       {t:"at night.", flag:true, why:"The returning phrase at the end of every second line is the radif."}]},
     {id:"w1u14-l4-x6", after:5, type:"mcq", q:"Which statement about the ghazal is accurate?", options:[
-      {t:"Every line of every couplet ends with the rhyme and the radif", why:"Only both lines of the first couplet do. After that, only the second line."},
+      {t:"Every line of every couplet ends with the rhyme and the radif", why:"Only the two lines of the first couplet do. After that, only the second line of each couplet does."},
       {t:"A ghazal tells one story from the first couplet to the last", why:"Each couplet is complete in itself."},
       {t:"The ghazal was invented by English poets in the 20th century and later spread to Persian", why:"It began in Arabic poetry centuries earlier, and grew in Persian, Urdu and other languages."},
       {t:"After the first couplet, only second lines end with rhyme and radif", ok:true, why:"That is the pattern the first couplet sets up."}]},
     {id:"w1u14-l4-x7", after:6, type:"order", q:"Put the parts of an English (Shakespearean) sonnet in order.", items:[
-      {t:"First quatrain (abab)", why:"Four lines that open the subject."},
-      {t:"Second quatrain (cdcd)", why:"Four more lines that develop it."},
-      {t:"Third quatrain (efef)", why:"Four lines that take it further."},
-      {t:"Final couplet (gg), often with the turn", why:"Two lines that end, sum up or turn the poem."}]},
+      {t:"First quatrain (abab)", why:"These four lines open the subject."},
+      {t:"Second quatrain (cdcd)", why:"These four lines develop it."},
+      {t:"Third quatrain (efef)", why:"These four lines take it further."},
+      {t:"Final couplet (gg), often with the turn", why:"These two lines end, sum up or turn the poem."}]},
     {id:"w1u14-l4-x8", after:6, type:"mcq", q:"In Sonnet 130, what happens in the final couplet?", options:[
       {t:"The speaker lists one more way his love is not like the sun", why:"The list ends before the couplet."},
       {t:"He turns: his love is as rare as any woman praised falsely", ok:true, why:"*And yet* marks the volta. The joke becomes a love poem."},
@@ -621,9 +621,9 @@ ICA.addUnit({
       {t:"Nothing changes; the couplet repeats the first line", why:"The couplet changes the meaning of everything before it."}]},
     {id:"w1u14-l4-x9", after:7, type:"match", q:"Match each form with a tradition it comes from.", pairs:[
       ["Haiku","Japanese","It grew from the opening verse of a group poem."],
-      ["Pantun","Malay","Spoken and sung for centuries; on UNESCO’s list since 2020."],
+      ["Pantun","Malay","People have spoken and sung it for centuries, and it has been on UNESCO’s list since 2020."],
       ["Ghazal","Arabic, then Persian and Urdu","Rumi, Hafiz and Ghalib wrote famous ghazals."],
-      ["Sijo","Korean","Three long lines with a twist in the third."],
+      ["Sijo","Korean","It has three long lines, with a twist in the third."],
       ["Sonnet","Italian, then English","Petrarch made it famous; Wyatt brought it into English."]]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
@@ -657,7 +657,7 @@ ICA.addUnit({
       {ex:"In the desert\nI saw a creature, naked, bestial,\nWho, squatting upon the ground,\nHeld his heart in his hands,\nAnd ate of it.\nI said, “Is it good, friend?”\n“It is bitter—bitter,” he answered;\n“But I like it\nBecause it is bitter,\nAnd because it is my heart.”", label:"“In the desert” (Stephen Crane, 1895)"}
     ]},
     {h:"Crane’s poem in five steps", body:[
-      {list:["**1. Read aloud, twice.** Notice how short the lines are, and how calm the voice is for such a strange scene.","**2. Paraphrase.** The speaker sees a wild, naked creature in the desert, eating its own heart. The speaker asks if it tastes good. The creature says it is bitter, but it likes it because it is bitter, and because it is its own heart.","**3. Notice.** Plain words and short lines. One shocking image. Repetition: *bitter—bitter*, *because… because*. *Bestial* means like an animal. The desert is empty, so nothing distracts from the creature.","**4. Ask.** The speaker is an observer, polite and curious: *friend*. The turn comes at *But I like it*, where we expect the creature to complain.","**5. Connect.** Many readers think of people who hold on to pain: grief, guilt, pride or a habit that hurts them, because it is theirs. Others read it as being about writing from your own hard experience. Both readings fit the words."]},
+      {list:["**1. Read aloud, twice.** Notice how short the lines are, and how calm the voice is for such a strange scene.","**2. Paraphrase.** The speaker sees a wild, naked creature in the desert, eating its own heart. The speaker asks if it tastes good. The creature says it is bitter, but it likes it because it is bitter, and because it is its own heart.","**3. Notice.** The words are plain and the lines are short. There is one shocking image. Words repeat: *bitter—bitter*, *because… because*. *Bestial* means like an animal. The desert is empty, so nothing distracts from the creature.","**4. Ask.** The speaker is an observer, polite and curious, who calls the creature *friend*. The turn comes at *But I like it*, where we expect the creature to complain.","**5. Connect.** Many readers think of people who hold on to pain: grief, guilt, pride or a habit that hurts them, because it is theirs. Others read it as being about writing from your own hard experience. Both readings fit the words."]},
       "Notice what a reading needs: words from the poem. A reader who says “this poem is about a picnic” can’t point to anything that supports it."
     ]},
     {h:"Speaker, tone and the turn", body:[
@@ -668,13 +668,13 @@ ICA.addUnit({
     ]},
     {h:"Read a poem closely", body:[
       {h:"Your turn 1"},
-      "On paper or in notes: read Whitman’s poem from lesson 3 aloud, twice. Then answer.",
+      "On paper or in a notes app, read Whitman’s poem from lesson 3 aloud, twice. Then answer these questions.",
       {ex:"When I heard the learn’d astronomer,\nWhen the proofs, the figures, were ranged in columns before me,\nWhen I was shown the charts and diagrams, to add, divide, and measure them,\nWhen I sitting heard the astronomer where he lectured with much applause in the lecture-room,\nHow soon unaccountable I became tired and sick,\nTill rising and gliding out I wander’d off by myself,\nIn the mystical moist night-air, and from time to time,\nLook’d up in perfect silence at the stars.", label:"“When I Heard the Learn’d Astronomer” (Walt Whitman, 1865)"},
       {ol:["Paraphrase it in one or two sentences.","Who is the speaker? Where are they at the start and the end?","Where is the turn? Which word marks it?","Which two words or sounds change after the turn?","Does the poem say science is bad? Give one reason from the words."]},
       "What many readers notice is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**1. Paraphrase:** The speaker listens to a famous astronomer’s lecture full of numbers and charts, gets tired, goes outside alone, and looks at the stars in silence.","**2. Speaker:** an *I* in the audience; inside a lecture room at the start, outside under the night sky at the end.","**3. The turn** comes in line 5, *How soon unaccountable I became tired and sick*. If you named *Till* (line 6), that is right too: *How soon* starts the change of feeling, and *Till* starts the movement out of the room. Either word is a good answer if you can say what changes there.","**4. Changes:** the crowded *proofs, figures, charts, diagrams* give way to soft sounds (*mystical moist night-air*), and *applause* gives way to *perfect silence*.","**5. Science:** many readers say no. The speaker doesn’t argue with the astronomer’s facts; the poem prefers looking at the stars directly to hearing them measured. Some readers find more criticism in *learn’d* and *much applause*. Either answer works if you point to the words."]}
+      {list:["**1. Paraphrase:** The speaker listens to a famous astronomer’s lecture full of numbers and charts, gets tired, goes outside alone, and looks at the stars in silence.","**2. Speaker:** the speaker is an *I* in the audience. They are inside a lecture room at the start, and outside under the night sky at the end.","**3. The turn** comes in line 5, *How soon unaccountable I became tired and sick*. If you named *Till* (line 6), that is right too: *How soon* starts the change of feeling, and *Till* starts the movement out of the room. Either word is a good answer if you can say what changes there.","**4. Changes:** the crowded *proofs, figures, charts, diagrams* give way to soft sounds (*mystical moist night-air*), and *applause* gives way to *perfect silence*.","**5. Science:** many readers say no. The speaker doesn’t argue with the astronomer’s facts; the poem prefers looking at the stars directly to hearing them measured. Some readers find more criticism in *learn’d* and *much applause*. Either answer works if you point to the words."]}
     ]},
     {h:"Writing about a poem", body:[
       "You may write about a poem for a class, a book club or a review. Use the same pattern as any argument: a point, evidence from the poem, and an explanation of how the evidence supports the point.",
@@ -702,7 +702,7 @@ ICA.addUnit({
     ]},
     {h:"A model poem", body:[
       {ex:"The Bench at Stop 14\n\nSomeone has carved two initials\nand a heart that never closed.\nThe paint is the green of old coins,\nrubbed gold where hands push up to stand.\n\nAt 7:40 it holds three strangers\nshoulder to shoulder, not touching,\neach one leaning toward the street\nas if the bus were a voice.", label:"A model poem about a bus stop bench"},
-      {list:["**The title** adds a place, *Stop 14*, so the bench is one real bench.","**Images from several senses:** carved letters, green paint rubbed gold (sight and touch), shoulders not touching.","**Sound:** *green… gold*, *strangers… shoulder to shoulder*, and the soft *s* sounds of a quiet morning.","**Line breaks:** *two initials / and a heart that never closed* pulls forward to a small surprise. Each stanza ends on a strong word: *stand*, *voice*.","**No explaining line.** The poem never says *lonely* or *together*. The last comparison, the bus as a voice, carries the feeling.","Your poem may be quite different and still work well. Check it against the rubric, not against this model."]}
+      {list:["**The title** adds a place, *Stop 14*, so the bench is one real bench.","**Images from several senses:** the poem shows carved letters, green paint rubbed gold (sight and touch) and shoulders not touching.","**Sound:** sounds repeat in *green… gold* and *strangers… shoulder to shoulder*, and the soft *s* sounds suggest a quiet morning.","**Line breaks:** *two initials / and a heart that never closed* pulls forward to a small surprise. Each stanza ends on a strong word: *stand*, *voice*.","**No explaining line.** The poem never says *lonely* or *together*. The last comparison, the bus as a voice, carries the feeling.","Your poem may be quite different and still work well. Check it against the rubric, not against this model."]}
     ]},
     {h:"Compare your two poems", body:[
       {h:"Your turn 3"},
@@ -734,7 +734,7 @@ ICA.addUnit({
       {t:"An invented speaker: an old sailor", ok:true, why:"The speaker is the voice that says the poem. Here it is clearly not the poet."}]},
     {id:"w1u14-l5-x3", after:2, type:"mcq", q:"Which is the best **paraphrase** of Crane’s “In the desert”?", options:[
       {t:"A poem about how deserts are dangerous places for travelers who get lost without water", why:"The desert is the setting, not what happens."},
-      {t:"A creature eats its own heart; it says the heart is bitter, but it likes it", ok:true, why:"A plain account of what happens, with no extra interpretation."},
+      {t:"A creature eats its own heart; it says the heart is bitter, but it likes it", ok:true, why:"It is a plain account of what happens, with no extra interpretation."},
       {t:"A poem that shows that all people secretly enjoy pain", why:"That is an interpretation, and a stronger one than the words support. A paraphrase says what happens."},
       {t:"The speaker eats a heart in the desert with a friend", why:"The creature eats the heart. The speaker only watches and asks."}]},
     {id:"w1u14-l5-x4", after:2, type:"mcq", q:"Which reading of “In the desert” is best supported by the words of the poem?", options:[
@@ -751,12 +751,12 @@ ICA.addUnit({
       {t:"The speaker “wander’d off by myself, In the mystical moist night-air.”", why:"The line break disappears, so readers can’t see the poem’s shape."},
       {t:"The speaker “wander’d off by myself, / In the mystical moist night-air.”", ok:true, why:"A slash with a space on each side shows where the line breaks."},
       {t:"The speaker “wander’d off by myself,// In the mystical moist night-air.”", why:"Two slashes mark a stanza break, and these lines are in the same stanza."},
-      {t:"The speaker “wander’d off by myself (new line) In the mystical moist night-air.”", why:"Not a standard way to show a line break."}]},
+      {t:"The speaker “wander’d off by myself (new line) In the mystical moist night-air.”", why:"This is not a standard way to show a line break."}]},
     {id:"w1u14-l5-x7", after:6, type:"mcq", q:"Which sentence about Sonnet 130 is best for a paragraph about the poem?", options:[
       {t:"Shakespeare hated his girlfriend, as you can see from the way the poem describes her face and hair.", why:"It treats the speaker as the poet and ignores the turn in the couplet."},
-      {t:"The poem was really good and I liked it a lot.", why:"An opinion with no evidence or explanation."},
+      {t:"The poem was really good and I liked it a lot.", why:"It is an opinion with no evidence or explanation."},
       {t:"The speaker compared his love to the sun, coral and snow.", why:"It uses the past tense. Write about a poem in the present: *the speaker compares*."},
-      {t:"In the couplet the speaker turns with *And yet*, calling his love *rare*.", ok:true, why:"Present tense, the speaker, short quotes and a clear point about the turn."}]},
+      {t:"In the couplet the speaker turns with *And yet*, calling his love *rare*.", ok:true, why:"It uses the present tense and *the speaker*, quotes short words and makes a clear point about the turn."}]},
     {id:"w1u14-l5-x8", after:7, type:"mcq", q:"Bao’s poem ends: “The kite caught in the wire all winter. / It reminds me that dreams can get stuck.” Which revision fits this lesson’s checklist best?", options:[
       {t:"Add a line explaining which dreams got stuck", why:"That adds more explanation, not less."},
       {t:"Change *kite* to *dream* so the meaning is clear", why:"That swaps the image for an abstract word."},
@@ -779,19 +779,19 @@ ICA.addUnit({
   cpBank:[
     {id:"w1u14-cp01", lesson:"w1u14-l1", level:2, q:"Which line is a poetic image?", options:[
       {t:"I felt peaceful and calm all afternoon.", why:"Two feeling words, and nothing to see or hear."},
-      {t:"Peace is the most important thing in life.", why:"An abstract statement with no image."},
+      {t:"Peace is the most important thing in life.", why:"It is an abstract statement with no image."},
       {t:"A cat asleep in one square of sun.", ok:true, why:"One thing in one place that a reader can see. The peace is in the picture."},
-      {t:"Afternoons can be very relaxing sometimes.", why:"General and abstract; there is nothing to picture."}]},
+      {t:"Afternoons can be very relaxing sometimes.", why:"It is general and abstract; there is nothing to picture."}]},
     {id:"w1u14-cp02", lesson:"w1u14-l1", level:3, q:"Lucía’s poem ends with a strong image of her grandmother’s sewing box, then adds: “This shows how much she loved us.” What should she do?", options:[
       {t:"Keep the line, because readers might miss the meaning", why:"The image already carries the love. The explanation takes away the reader’s part."},
       {t:"Cut the explaining line and end on the sewing box", ok:true, why:"Ending on the image trusts the reader to feel it."},
       {t:"Replace the sewing box with the word *love*", why:"That swaps a concrete image for an abstract word."},
       {t:"Add a second explaining line to make it clearer", why:"More explanation weakens the image further."}]},
     {id:"w1u14-cp03", lesson:"w1u14-l2", level:2, q:"Which pair of words alliterates?", options:[
-      {t:"city / cat", why:"Same letter, different sounds: /s/ and /k/."},
-      {t:"moon / spoon", why:"That is rhyme, not alliteration."},
-      {t:"boat / coat", why:"That is rhyme. The first sounds differ."},
-      {t:"kite / cup", ok:true, why:"Both start with the /k/ sound, even with different letters."}]},
+      {t:"city and cat", why:"They start with the same letter but different sounds: an *s* sound and a *k* sound."},
+      {t:"moon and spoon", why:"That is rhyme, not alliteration."},
+      {t:"boat and coat", why:"That is rhyme. The first sounds differ."},
+      {t:"kite and cup", ok:true, why:"Both start with a *k* sound, even with different letters."}]},
     {id:"w1u14-cp04", lesson:"w1u14-l2", level:3, q:"A draft says: “To the shop I quickly went, / and all my money there I spent.” What is the best advice?", options:[
       {t:"Use natural word order, with slant rhyme or no rhyme if needed", ok:true, why:"*To the shop I quickly went* is twisted for the rhyme. Natural sentences come first."},
       {t:"Add more rhymes inside each line", why:"More rhyme doesn’t fix the twisted word order."},
@@ -806,7 +806,7 @@ ICA.addUnit({
       {t:"He opened the door. / The room was empty.", why:"Two complete sentences; calm, with no surprise."},
       {t:"I have forgiven / no one.", ok:true, why:"The first line sounds generous; the second line reverses it."},
       {t:"The train arrived at / six o’clock on Monday.", why:"It ends on a weak word, *at*, with no effect."},
-      {t:"We walked along the river, / talking.", why:"A gentle pause, not a surprise."}]},
+      {t:"We walked along the river, / talking.", why:"It is a gentle pause, not a surprise."}]},
     {id:"w1u14-cp07", lesson:"w1u14-l4", level:2, q:"What is the radif in a ghazal?", options:[
       {t:"The pen name in the last couplet", why:"That is the poet’s signature."},
       {t:"The phrase that returns at the end of each couplet", ok:true, why:"It ends both lines of the first couplet, then every second line."},
@@ -828,7 +828,7 @@ ICA.addUnit({
       {t:"The voice may be a character, not the poet", ok:true, why:"A poet can write as an old sailor, a child or an animal."},
       {t:"Because poems never contain real experiences", why:"Many do. *The speaker* is safe either way."}]},
     {id:"w1u14-cp11", lesson:"w1u14-l5", level:3, q:"Amara writes: “Whitman says science is evil.” Her classmate asks for evidence. Which reply is strongest?", options:[
-      {t:"“Everyone knows Whitman didn’t like science, so the poem must say so too.”", why:"No evidence from the poem."},
+      {t:"“Everyone knows Whitman didn’t like science, so the poem must say so too.”", why:"It gives no evidence from the poem."},
       {t:"“He leaves for the stars ‘in perfect silence’; that is wonder, not hate.”", ok:true, why:"It quotes the poem, says what the words show, and drops *evil*, which the words don’t support."},
       {t:"“It’s my opinion, and nobody can say a reading of a poem is wrong.”", why:"A reading needs support from the words."},
       {t:"“The poem is old, and people back then were usually against science.”", why:"The date of a poem isn’t evidence of its meaning."}]},
@@ -852,8 +852,8 @@ ICA.addUnit({
     {id:"sound-in-poems", title:"Sound in poems: rhyme, rhythm and wordplay", aka:["rhyme","slant rhyme","alliteration","assonance","meter","iambic pentameter","refrain","pun","kenning","sound devices"], tags:["writing","poetry","creative writing"],
      summary:"How poets use sound: full, slant and forced rhyme, repeated sounds inside lines, stress and meter, repetition and refrains, and wordplay.",
      levels:{
-      starter:["Poems are made to be heard, so read every poem aloud.","A **full rhyme** matches the last stressed vowel and everything after it: *night / light*. A **slant rhyme** is close but not exact: *stone / sun*.","**Alliteration** repeats first consonant sounds (*wind worried the wires*). **Assonance** repeats vowel sounds. **Consonance** repeats consonant sounds, often at word ends.",{key:"Choose words for their sound as well as their meaning, and listen to the result."}],
-      builder:["A **forced rhyme** twists the word order or adds a weak word only to rhyme (*to the shop I quickly went*). Natural sentences come first; slant rhyme gives more choices.","Rhyme schemes are written with letters: a stanza ending *night / rain / light / train* is *abab*.","Stressed syllables make a beat. A regular pattern is a **meter**. An **iamb** is weak-strong (*da-DUM*); five iambs make **iambic pentameter**. Many poems today use free rhythm instead.","Repetition, anaphora and refrains build rhythm. A repeated line with one change catches the ear."],
+      starter:["Poems are made to be heard, so read every poem aloud.","A **full rhyme** matches the last stressed vowel and everything after it: *night* and *light*. A **slant rhyme** is close but not exact: *stone* and *sun*.","**Alliteration** repeats first consonant sounds (*wind worried the wires*). **Assonance** repeats vowel sounds. **Consonance** repeats consonant sounds, often at word ends.",{key:"Choose words for their sound as well as their meaning, and listen to the result."}],
+      builder:["A **forced rhyme** twists the word order or adds a weak word only to rhyme (*to the shop I quickly went*). Natural sentences come first; slant rhyme gives more choices.","Rhyme schemes are written with letters: a stanza whose lines end *night, rain, light, train* is *abab*.","Stressed syllables make a beat. A regular pattern is a **meter**. An **iamb** is weak-strong (*da-DUM*); five iambs make **iambic pentameter**. Many poems today use free rhythm instead.","Repetition, anaphora and refrains build rhythm. A repeated line with one change catches the ear."],
       pro:["Listen for sounds, not letters: *cat* and *kite* alliterate; *cat* and *city* don’t.","Good metrical poets vary the beat so it sounds like a voice. In *My mistress’ eyes are nothing like the sun*, *like* carries a beat in the pattern but is lighter in speech.","Wordplay includes puns (one word, two meanings), kennings from Old English and Old Norse (*whale-road* for the sea) and new compounds, like Hopkins’s *couple-colour*. Puns depend on one language and accent, so test them on readers.","The Writing Lab’s Read aloud tool uses a computer voice. It won’t perform the poem, but it shows where a line stumbles."]},
      related:["sentence-length-rhythm","rhetorical-devices","proofreading-techniques","poetic-images","lines-and-free-verse"],
      read:[{book:"ecw", where:"Poetry, Chapter 3 “Sound”"},{book:"ntu", where:"Chapter 6 “Acoustics”"}],
@@ -872,9 +872,9 @@ ICA.addUnit({
     {id:"poetic-forms-world", title:"Poetic forms from many traditions", aka:["haiku","pantun","ghazal","sonnet","sijo","tanka","pantoum","poetic form","radif","volta","fixed forms"], tags:["writing","poetry","creative writing"],
      summary:"What a poetic form is, and the main patterns of the haiku, pantun, ghazal and sonnet, with a few more forms to try.",
      levels:{
-      starter:["A **poetic form** is a pattern many poets share: a number of lines, a rhyme, a returning word or a turn. Working inside a form makes you search for words, and the search often finds something new.","**Haiku** (Japan): one moment, concrete images and a cut between two parts. **Pantun** (Malay): four lines rhyming *abab*, a shadow image and then the meaning. **Ghazal** (Arabic, Persian, Urdu): couplets ending in a rhyme and a returning phrase. **Sonnet** (Italy, England): fourteen lines with a turn.",{key:"Learn where a form comes from, then let it push you to new words."}],
-      builder:["**Haiku:** Japanese haiku count 5-7-5 sound units called *on*, which are shorter than English syllables. Many English haiku poets don’t count syllables. A season word (*kigo*) is traditional; a cut (*kireji* in Japanese, often a dash in English) divides two images.","**Pantun:** lines 1–2 are the shadow (*pembayang* or *sampiran*), lines 3–4 the meaning (*maksud* or *isi*), linked by rhyme and feeling, not logic. UNESCO added pantun to its intangible cultural heritage list in 2020.","**Ghazal:** at least five couplets, each complete in itself. Both lines of the first couplet end with a rhyme (*qafia*) and a refrain (*radif*); later couplets repeat them in the second line only. The poet often signs the last couplet.","**Sonnet:** the Italian (Petrarchan) sonnet has an octave and a sestet with a turn (*volta*) between them. The English (Shakespearean) sonnet has three quatrains and a couplet, *abab cdcd efef gg*, usually in iambic pentameter."],
-      pro:["The ghazal began in Arabic in about the 600s; Rumi and Hafiz made it famous in Persian in the 1200s and 1300s; Ghalib is its best-known Urdu master. Gertrude Bell’s 1897 translations of Hafiz keep his images but not the couplet form.","The sonnet takes its name from Italian *sonetto*. Petrarch made it famous; Thomas Wyatt brought it into English in the early 1500s. Claude McKay’s “If We Must Die” (1919) shows the form carrying an urgent modern subject. Many contemporary sonnets keep only the fourteen lines and the turn.","More forms: the Korean **sijo** (three long lines, each with a pause near the middle, a twist in the third), the Japanese **tanka** (five lines, traditionally 5-7-5-7-7 sound units) and the **pantoum** (stanzas linked by repeated lines, built from the pantun).","When you write in a form from another language, keep natural English word order, and read poems written in that form by poets from its tradition."]},
+      starter:["A **poetic form** is a pattern many poets share: a number of lines, a rhyme, a returning word or a turn. Working inside a form makes you search for words, and the search often finds something new.","A **haiku** (Japan) shows one moment, with concrete images and a cut between two parts. A **pantun** (Malay) has four lines rhyming *abab*: a shadow image, then the meaning. A **ghazal** (Arabic, Persian, Urdu) is made of couplets that end in a rhyme and a returning phrase. A **sonnet** (Italy, England) has fourteen lines with a turn.",{key:"Learn where a form comes from, then let it push you to new words."}],
+      builder:["**Haiku:** Japanese haiku count 5-7-5 sound units called *on*, which are shorter than English syllables. Many English haiku poets don’t count syllables. A season word (*kigo*) is traditional; a cut (*kireji* in Japanese, often a dash in English) divides two images.","**Pantun:** lines 1–2 are the shadow (*pembayang* or *sampiran*), lines 3–4 the meaning (*maksud* or *isi*), linked by rhyme and feeling, not logic. UNESCO added pantun to its intangible cultural heritage list in 2020.","**Ghazal:** a ghazal has at least five couplets, each complete in itself. Both lines of the first couplet end with a rhyme (*qafia*) and a refrain (*radif*); later couplets repeat them in the second line only. The poet often signs the last couplet.","**Sonnet:** the Italian (Petrarchan) sonnet has an octave and a sestet with a turn (*volta*) between them. The English (Shakespearean) sonnet has three quatrains and a couplet, *abab cdcd efef gg*, usually in iambic pentameter."],
+      pro:["The ghazal began in Arabic in about the 600s; Rumi and Hafiz made it famous in Persian in the 1200s and 1300s; Ghalib is its best-known Urdu master. Gertrude Bell’s 1897 translations of Hafiz keep his images but not the couplet form.","The sonnet takes its name from Italian *sonetto*. Petrarch made it famous; Thomas Wyatt brought it into English in the first half of the 1500s. Claude McKay’s “If We Must Die” (1919) shows the form carrying an urgent modern subject. Many contemporary sonnets keep only the fourteen lines and the turn.","Other forms include the Korean **sijo** (three long lines, each with a pause near the middle, and a twist in the third), the Japanese **tanka** (five lines, traditionally 5-7-5-7-7 sound units) and the **pantoum** (stanzas linked by repeated lines, built from the pantun).","When you write in a form from another language, keep natural English word order, and read poems written in that form by poets from its tradition."]},
      related:["poetic-images","sound-in-poems","lines-and-free-verse","close-reading-poems"],
      read:[{book:"ecw", where:"Poetry, Chapter 7 “Forms, Forms, Forms”"},{book:"ntu", where:"Chapter 7 “Experimenting with Forms”"}],
      sources:[{t:"Academy of American Poets glossary: Ghazal", url:"https://poets.org/glossary/ghazal"},{t:"Academy of American Poets glossary: Sonnet", url:"https://poets.org/glossary/sonnet"},{t:"Haiku Society of America: Definitions", url:"https://hsa-haiku.org/hsa-definitions.html"}],
@@ -882,9 +882,9 @@ ICA.addUnit({
     {id:"close-reading-poems", title:"Reading poems closely", aka:["close reading","how to read a poem","poetry analysis","speaker of a poem","writing about poetry","quoting poetry"], tags:["writing","poetry","reading"],
      summary:"Five steps for reading a poem closely, how to talk about the speaker, tone and turn, and how to write a short paragraph about a poem.",
      levels:{
-      starter:["Close reading means reading a short text slowly and noticing how its words, sounds and shape make its meaning.","Five steps: read aloud twice; paraphrase what happens; notice images, sounds, lines and form; ask who speaks, what the tone is and where it turns; connect it to your life and other poems. Then read it again.",{key:"Notice first. A good reading is one the words of the poem support."}],
+      starter:["Close reading means reading a short text slowly and noticing how its words, sounds and shape make its meaning.","Follow five steps: read it aloud twice; paraphrase what happens; notice images, sounds, lines and form; ask who speaks, what the tone is and where it turns; connect it to your life and other poems. Then read it again.",{key:"Notice first. A good reading is one the words of the poem support."}],
       builder:["The **speaker** is the voice that says the poem. It may be a character, so write *the speaker*, not *the poet*, unless you know more.","Most poems allow more than one reading. A reading is strong when you can point to words that support it; a reading with no support in the words is weak.","Look for the turn: *but*, *yet*, a stanza break, a change in line length or time."],
-      pro:["Writing about a poem follows the pattern of any argument: a point, short quotes as evidence and an explanation of what the words do. Use the present tense.","Show line breaks in a quote with a slash with a space on each side (*line one / line two*), and stanza breaks with two slashes, as in MLA style.","The same eyes help revision: image, explaining lines, sound, line breaks, the turn and the title."]},
+      pro:["Writing about a poem follows the pattern of any argument: a point, short quotes as evidence and an explanation of what the words do. Use the present tense.","Show line breaks in a quote with a slash with a space on each side (*line one / line two*), and stanza breaks with two slashes, as in MLA style.","The same eyes help with revision. Check the images, any explaining lines, the sound, the line breaks, the turn and the title."]},
      related:["poetic-images","lines-and-free-verse","poetic-forms-world","revision-strategies"],
      read:[{book:"ntu", where:"Chapter 2 “Welcome, Reader: Reading Poetry”"},{book:"ecw", where:"Poetry, Chapter 9 “The Difficult Simplicity of Short Poems and Revision”"}],
      sources:[{t:"Naming the Unnameable (Open SUNY Textbooks, CC BY-NC-SA 4.0)", url:"https://milnepublishing.geneseo.edu/naming-the-unnameable/"},{t:"The Black Riders and Other Lines, Stephen Crane (Project Gutenberg)", url:"https://www.gutenberg.org/ebooks/40786"}],
@@ -901,7 +901,7 @@ ICA.addUnit({
     {id:"assonance", term:"Assonance", def:"Repeating vowel sounds in nearby words, such as the long *i* in *a high white kite*.", codex:"sound-in-poems"},
     {id:"consonance", term:"Consonance", def:"Repeating consonant sounds, often at the ends of nearby words, such as *a black truck parked in the dark*.", codex:"sound-in-poems"},
     {id:"meter", term:"Meter", def:"A regular pattern of stressed and unstressed syllables in lines of poetry.", codex:"sound-in-poems"},
-    {id:"iamb", term:"Iamb", def:"A weak syllable followed by a strong one, *da-DUM*, as in *a-WAY*. The most common unit of meter in English.", codex:"sound-in-poems"},
+    {id:"iamb", term:"Iamb", def:"A weak syllable followed by a strong one, *da-DUM*, as in *a-WAY*. It is the most common unit of meter in English.", codex:"sound-in-poems"},
     {id:"iambic-pentameter", term:"Iambic pentameter", def:"A line of five iambs, ten syllables in a *da-DUM* pattern. Shakespeare used it in his plays and sonnets.", codex:"poetic-forms-world"},
     {id:"refrain", term:"Refrain", def:"A line or phrase that comes back in a poem or song, often at the end of each stanza, like a chorus.", codex:"sound-in-poems"},
     {id:"pun", term:"Pun", def:"A play on words that uses one word with two meanings, or two words that sound alike, such as a bakery sign that says *We knead you*.", codex:"sound-in-poems"},
@@ -914,7 +914,7 @@ ICA.addUnit({
     {id:"free-verse", term:"Free verse", def:"Poetry with no fixed meter and no regular rhyme scheme. The poet chooses the length and breaks of each line.", codex:"lines-and-free-verse"},
     {id:"poetic-form", term:"Poetic form", def:"A pattern of lines, sounds or parts that many poets share, such as the haiku, the ghazal or the sonnet.", codex:"poetic-forms-world"},
     {id:"haiku", term:"Haiku", def:"A short poem from Japan that shows one moment with concrete images and a cut between two parts. Japanese haiku count 5-7-5 sound units.", codex:"poetic-forms-world"},
-    {id:"kigo", term:"Kigo (season word)", def:"A word in a haiku that shows the season, such as *first snow*. Traditional in Japanese haiku; many modern haiku leave it out.", codex:"poetic-forms-world"},
+    {id:"kigo", term:"Kigo (season word)", def:"A word in a haiku that shows the season, such as *first snow*. It is traditional in Japanese haiku, but many modern haiku leave it out.", codex:"poetic-forms-world"},
     {id:"kireji", term:"Kireji (cutting word)", def:"A Japanese word that divides a haiku into two parts. In English, poets often show the cut with a dash or a line break.", codex:"poetic-forms-world"},
     {id:"pantun", term:"Pantun", def:"A Malay form, usually four lines rhyming *abab*. The first two lines give an image (the shadow); the last two give the meaning.", codex:"poetic-forms-world"},
     {id:"ghazal", term:"Ghazal", def:"A form from Arabic, Persian and Urdu poetry: at least five couplets, each complete in itself, linked by a rhyme and a returning phrase at the end of each couplet.", codex:"poetic-forms-world"},
@@ -928,7 +928,7 @@ ICA.addUnit({
     {id:"tanka", term:"Tanka", def:"A Japanese form of five lines, traditionally 5-7-5-7-7 sound units, older than the haiku.", codex:"poetic-forms-world"},
     {id:"close-reading", term:"Close reading", def:"Reading a short text slowly and carefully, noticing how its words, sounds and shape make its meaning.", codex:"close-reading-poems"},
     {id:"poem-speaker", term:"Speaker (of a poem)", def:"The voice that says a poem. It may be close to the poet, or a character the poet invented.", codex:"close-reading-poems"},
-    {id:"poem-paraphrase", term:"Paraphrase (of a poem)", def:"A plain account, in your own words, of what happens in a poem. A starting point for reading, not the poem’s meaning.", codex:"close-reading-poems"}
+    {id:"poem-paraphrase", term:"Paraphrase (of a poem)", def:"A plain account, in your own words, of what happens in a poem. It is a starting point for reading, not the poem’s meaning.", codex:"close-reading-poems"}
   ],
   bank:[
     /* ---- Lesson 1 ---- */
@@ -938,15 +938,15 @@ ICA.addUnit({
       {t:"A word that names a feeling, such as *sad*, *happy* or *lonely*", why:"That is an abstract word, not an image."},
       {t:"Any comparison that uses *like* or *as*", why:"That is a simile. Many images use no comparison."}]},
     {id:"w1u14-q02", lesson:"w1u14-l1", level:2, q:"Which line replaces the abstract word *hope* with an image?", options:[
-      {t:"Hope is a beautiful thing that never dies.", why:"Still abstract."},
+      {t:"Hope is a beautiful thing that never dies.", why:"It is still abstract."},
       {t:"I felt so hopeful that morning.", why:"It names the feeling."},
       {t:"Tomato seeds in an egg carton on the windowsill.", ok:true, why:"Planted seeds show hope without the word."},
       {t:"Hope and faith are important in difficult times.", why:"Two abstract words, no image."}]},
     {id:"w1u14-q03", lesson:"w1u14-l1", level:2, q:"Which comparison is freshest for a poem about a fish market?", options:[
       {t:"The ice on the trays was as cold as the North Pole.", why:"A tired comparison from far outside the poem’s world."},
       {t:"The morning was busy as a beehive.", why:"A cliché that readers have seen many times."},
-      {t:"The sea was blue like the sky.", why:"Tired and expected."},
-      {t:"Scales on the floor shone like spilled coins.", ok:true, why:"Fresh, exact and from the market’s own world of selling."}]},
+      {t:"The sea was blue like the sky.", why:"It is tired and expected."},
+      {t:"Scales on the floor shone like spilled coins.", ok:true, why:"It is fresh, exact and from the market’s own world of selling."}]},
     {id:"w1u14-q04", lesson:"w1u14-l1", level:1, q:"What did the Imagist poets of the early 1910s argue for?", options:[
       {t:"Long poems with strict rhyme and meter", why:"They favored short poems and rhythm that follows the phrase."},
       {t:"Treating the thing directly, with no extra words", ok:true, why:"That was their central idea."},
@@ -954,7 +954,7 @@ ICA.addUnit({
       {t:"Using rare and old-fashioned words", why:"They wanted plain, exact words."}]},
     {id:"w1u14-q05", lesson:"w1u14-l1", level:3, q:"Oluwaseun’s poem about his first winter abroad says: “It was so cold and I felt so alone.” Which revision best follows this lesson?", options:[
       {t:"“It was so very cold and I felt so very alone.”", why:"More intensifiers, still no image."},
-      {t:"“Winter is a cold and lonely season for everyone far from home.”", why:"More general, not more concrete."},
+      {t:"“Winter is a cold and lonely season for everyone far from home.”", why:"It is more general, not more concrete."},
       {t:"“Loneliness and coldness filled my heart.”", why:"Two abstract words and a cliché."},
       {t:"“I read the one letter in my mailbox with gloves on.”", ok:true, why:"Cold and loneliness both appear in one concrete moment."}]},
     {id:"w1u14-q06", lesson:"w1u14-l1", level:2, q:"Why do many poets cut a final line that explains the image?", options:[
@@ -970,7 +970,7 @@ ICA.addUnit({
     /* ---- Lesson 2 ---- */
     {id:"w1u14-q08", lesson:"w1u14-l2", level:1, q:"What is assonance?", options:[
       {t:"Repeating the first consonant sound of nearby words", why:"That is alliteration."},
-      {t:"Repeating vowel sounds in nearby words", ok:true, why:"For example, the long *i* in *a high white kite*."},
+      {t:"Repeating vowel sounds in nearby words", ok:true, why:"An example is the long *i* in *a high white kite*."},
       {t:"A line of five iambs", why:"That is iambic pentameter."},
       {t:"A word with two meanings", why:"That is a pun."}]},
     {id:"w1u14-q09", lesson:"w1u14-l2", level:2, q:"Lines end with *door, sky, floor, high*. What is the rhyme scheme?", options:[
@@ -980,13 +980,13 @@ ICA.addUnit({
       {t:"abcd", why:"There are two rhyming pairs."}]},
     {id:"w1u14-q10", lesson:"w1u14-l2", level:2, q:"Which pair is a **slant rhyme**?", options:[
       {t:"home / room", ok:true, why:"The *m* sounds match but the vowels differ: close, not exact."},
-      {t:"cake / lake", why:"A full rhyme: the vowel and the *k* sound match."},
+      {t:"cake / lake", why:"This is a full rhyme: the vowel and the *k* sound match."},
       {t:"blue / true", why:"A full rhyme: both end in the same *oo* sound."},
-      {t:"sing / ring", why:"A full rhyme: the vowel and the *ng* sound match."}]},
+      {t:"sing / ring", why:"This is a full rhyme: the vowel and the *ng* sound match."}]},
     {id:"w1u14-q11", lesson:"w1u14-l2", level:2, q:"How many stressed syllables does this line have in natural speech? “The river ran beneath the bridge.”", options:[
       {t:"Two", why:"Say it aloud: RIV, RAN, NEATH and BRIDGE all carry a beat."},
       {t:"Three", why:"Count again: there are four strong syllables."},
-      {t:"Six", why:"Too many: *the* and the second syllables of *river* and *beneath* are weak."},
+      {t:"Six", why:"That is too many: *the* and the second syllables of *river* and *beneath* are weak."},
       {t:"Four", ok:true, why:"the RIV-er RAN be-NEATH the BRIDGE: four iambs."}]},
     {id:"w1u14-q12", lesson:"w1u14-l2", level:3, q:"Priya’s poem about rain uses *drip, drop, drum, dark, damp, dull, dreary* in two lines. A friend says it sounds like a tongue twister. What is the best fix?", options:[
       {t:"Add more *d* words so the pattern is even stronger", why:"That makes the problem worse."},
@@ -996,13 +996,13 @@ ICA.addUnit({
     {id:"w1u14-q13", lesson:"w1u14-l2", level:1, q:"What is a refrain?", options:[
       {t:"A pause in the middle of a line", why:"That is a caesura."},
       {t:"A rhyme that is close but not exact, such as *stone* and *sun*", why:"That is a slant rhyme."},
-      {t:"The last word of a poem", why:"Not necessarily a refrain."},
+      {t:"The last word of a poem", why:"It is not necessarily a refrain."},
       {t:"A line or phrase that comes back, like a chorus", ok:true, why:"Like the chorus of a song."}]},
     {id:"w1u14-q14", lesson:"w1u14-l2", level:2, q:"Which is a kenning for a phone?", options:[
       {t:"The phone is like a small window.", why:"That is a simile, with *like*."},
       {t:"pocket-glow", ok:true, why:"A short compound name that describes the thing in a new way."},
       {t:"phone / stone", why:"That is a pair of rhyming words."},
-      {t:"ring, ring, ring", why:"Repetition and a sound word."}]},
+      {t:"ring, ring, ring", why:"This is repetition and a sound word."}]},
     /* ---- Lesson 3 ---- */
     {id:"w1u14-q15", lesson:"w1u14-l3", level:1, q:"What is an end-stopped line?", options:[
       {t:"A line ending at a natural pause", ok:true, why:"It feels calm and complete."},
@@ -1022,7 +1022,7 @@ ICA.addUnit({
     {id:"w1u14-q18", lesson:"w1u14-l3", level:2, q:"Which line ending wastes the break?", options:[
       {t:"The door was open. / Nobody was home.", why:"A strong end-stopped break."},
       {t:"I waited for the / bus in the rain.", ok:true, why:"It ends on *the*, a weak word, for no reason."},
-      {t:"I never told you / anything.", why:"A strong break with a turn."},
+      {t:"I never told you / anything.", why:"This is a strong break with a turn."},
       {t:"The snow fell all night, / quietly.", why:"*Quietly* gets its own line, on purpose."}]},
     {id:"w1u14-q19", lesson:"w1u14-l3", level:3, q:"Kenji’s poem is about a hospital night shift, where everything moves slowly and carefully. Which line shape fits it best?", options:[
       {t:"Very long lines packed with lists, like a busy lecture", why:"Long, crowded lines suggest busy talk, not slow care."},
@@ -1054,7 +1054,7 @@ ICA.addUnit({
       {t:"“and every window holds a small light.”", why:"No radif at the end."},
       {t:"“the city counts its coins again at night.”", ok:true, why:"The *-ain* rhyme (*again*) followed by the radif *at night*."},
       {t:"“at night, the city counts its coins.”", why:"The radif must come at the end of the line."},
-      {t:"“the city counts its coins all night long.”", why:"Neither the rhyme nor the exact radif."}]},
+      {t:"“the city counts its coins all night long.”", why:"It has neither the rhyme nor the exact radif."}]},
     {id:"w1u14-q25", lesson:"w1u14-l4", level:2, q:"What is the rhyme scheme of an English (Shakespearean) sonnet?", options:[
       {t:"abba abba cde cde", why:"That is one pattern of the Italian sonnet."},
       {t:"aa bb cc dd ee ff gg", why:"Seven couplets is not the sonnet pattern."},
@@ -1077,15 +1077,15 @@ ICA.addUnit({
       {t:"Four lines rhyming abab with a shadow and a meaning", why:"That is a pantun."}]},
     /* ---- Lesson 5 ---- */
     {id:"w1u14-q29", lesson:"w1u14-l5", level:1, q:"What is a paraphrase of a poem?", options:[
-      {t:"A plain account of what happens in the poem", ok:true, why:"A starting point for reading."},
+      {t:"A plain account of what happens in the poem", ok:true, why:"It is a starting point for reading."},
       {t:"The poem’s one true meaning", why:"Most poems allow more than one reading, and a paraphrase loses the music."},
       {t:"A copy of the poem with new line breaks", why:"That is relineation, not paraphrase."},
       {t:"A list of the poem’s rhymes", why:"That is a rhyme scheme."}]},
     {id:"w1u14-q30", lesson:"w1u14-l5", level:2, q:"Which sentence about a poem uses the right tense and voice?", options:[
       {t:"The poet felt very sad when he wrote these lines about the river.", why:"Past tense, and it assumes the speaker is the poet."},
-      {t:"In my opinion the poem was nice.", why:"Past tense and no evidence."},
+      {t:"In my opinion the poem was nice.", why:"It uses the past tense and gives no evidence."},
       {t:"The poem will show the river at night.", why:"Future tense; write about poems in the present."},
-      {t:"The speaker calls the river “a road nobody owns.”", ok:true, why:"Present tense, *the speaker* and a short quote."}]},
+      {t:"The speaker calls the river “a road nobody owns.”", ok:true, why:"It uses the present tense, *the speaker* and a short quote."}]},
     {id:"w1u14-q31", lesson:"w1u14-l5", level:2, q:"Which reading of Whitman’s “When I Heard the Learn’d Astronomer” is best supported by the words?", options:[
       {t:"The speaker wants to become an astronomer after hearing the lecture", why:"He leaves the lecture."},
       {t:"The speaker hates the night sky", why:"He looks at the stars *in perfect silence*, which suggests wonder."},
@@ -1095,12 +1095,12 @@ ICA.addUnit({
       {t:"*and*", why:"*And* usually adds; it rarely turns."},
       {t:"*but*", ok:true, why:"*But* (or *yet*) often marks a change of direction, as in Crane’s *But I like it*."},
       {t:"*the*", why:"An article doesn’t mark a turn."},
-      {t:"*very*", why:"An intensifier, not a turn."}]},
+      {t:"*very*", why:"It is an intensifier, not a turn."}]},
     {id:"w1u14-q33", lesson:"w1u14-l5", level:3, q:"Mei writes: “The poem is about sadness.” Her teacher asks her to make it stronger. What should she add?", options:[
       {t:"A longer list of other feelings the poem might be about", why:"More guesses aren’t stronger."},
       {t:"A statement that her reading is the only correct one", why:"Most poems allow more than one reading."},
       {t:"A summary of the poet’s whole life", why:"That may help, but the evidence should come from the poem."},
-      {t:"A short quote and how those words show sadness", ok:true, why:"A point, evidence and an explanation."}]},
+      {t:"A short quote and how those words show sadness", ok:true, why:"Together they give a point, evidence and an explanation."}]},
     {id:"w1u14-q34", lesson:"w1u14-l5", level:2, q:"Which title adds the most to a poem about a bench at a bus stop?", options:[
       {t:"“Bench”", why:"It only repeats the subject."},
       {t:"“Stop 14, 7:40 a.m.”", ok:true, why:"It adds a place and a time, so the bench becomes one real bench at one moment."},

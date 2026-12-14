@@ -86,7 +86,7 @@ ICA.addUnit({
       {lab:"speak", task:"a1u4-l1-s0", t:"Starting recording: the news brief", prompt:"Read the news brief aloud as if you were reading the local news on the radio, clearly enough for listeners to note the details. Read it once, without practicing first.", seconds:90, text:"Good evening. Here is the local news for Thursday, March sixteenth. The city library on Elm Street will reopen next Monday after six months of repairs. The new building has a quiet study room, a children’s corner and thirty computers. Library director Ngozi Adeyemi thanked the volunteers who moved more than fifteen thousand books.\n\nIn sports, the Riverside Hawks won their last game of the season, three goals to two. And finally, the weather: light rain in the morning and sunshine by the afternoon, with a high of nineteen degrees. To report a broken street light, call the city on 555-0142. That’s all for tonight. Thank you for listening.", rubric:["On playback, I could catch every word","Word endings were there: months, thanked, moved, computers","The numbers were clear: sixteenth, thirty, fifteen thousand, nineteen","The name Ngozi Adeyemi was slow enough to catch","The phone number came in clear groups","My sentences ended clearly; my voice didn’t fade away"]}
     ]},
     {h:"After the recording", body:[
-      "Play your take once and tick only the points you can really hear. Then leave it. You will come back to it at the end of this lesson, with new questions to ask.",
+      "Play your take once and check off only the points you can really hear. Then leave it. You will come back to it at the end of this lesson, with new questions to ask.",
       "Write down how long the reading took (the Speaking Lab shows the time). Unit 3 explained pace in words per minute. You will need this number in lesson 11.",
       {tip:"If you don’t like the sound of your recorded voice, you are not alone. Unit 3 explained why: you hear yourself partly through the bones of your head. Other people hear something close to the recording."}
     ]},
@@ -175,7 +175,7 @@ ICA.addUnit({
       {list:[
         "**CAPITALS** = a stressed syllable, and nothing else. Hyphens split the word into syllables: com-PU-ter, thir-TEEN, THIR-ty, DESK.",
         "**/** = a break between two thought groups: When you arrive / go to the front desk.",
-        "**↗ ↘** = the voice rises or falls at the end of a group. The arrow comes right after the word, before any comma or full stop: Is this seat free ↗? Thank you ↘.",
+        "**↗ ↘** = the voice rises or falls at the end of a group. The arrow comes right after the word, before any comma or period: Is this seat free ↗? Thank you ↘.",
         "**Bold** inside a marked line = don’t lose this. Bold letters are an ending to keep: six month**s**, thank**ed**. A bold number, name or code means: say every part fully and a little slower: **five five five**."
       ]},
       "In lessons 4 and 5, which are about words, every stressed syllable is in capitals. In a marked script for reading aloud (lesson 6 on), each thought group has exactly one focus: one syllable in capitals, or one bold number, name or code. The other words keep their normal stress; they just aren’t marked. Letters you say by name, like K-A-R-I-M-I or room 4C, are simply letters.",
@@ -270,8 +270,8 @@ ICA.addUnit({
     {h:"Some sound swaps matter more", body:[
       "Not every sound difference causes trouble. Researchers use the idea of [[functional-load|functional load]]: how many common words a pair of sounds keeps apart. The more words a pair separates, the more a swap can confuse.",
       {list:[
-        "**High functional load:** “l” and “r” (light/right, long/wrong, collect/correct), and short and long vowels (sit/seat, full/fool). Swapping these often produces a different real word.",
-        "**Lower functional load:** “th” and “d” (then/den). Few common words depend on this difference, and the context usually makes the word clear."
+        "**High functional load:** “l” and “r” (light and right, long and wrong, collect and correct), and short and long vowels (sit and seat, full and fool). Swapping these often produces a different real word.",
+        "**Lower functional load:** “th” and “d” (then and den). Few common words depend on this difference, and the context usually makes the word clear."
       ]},
       "In a small study, Munro and Derwing (2006) found that sentences with high functional load swaps were rated harder to understand than sentences with low functional load swaps. The study was small, but it fits what teachers see. If you have only a little practice time, spend it on the pairs that change many words. The How English Works track has a whole lesson on these pairs: {{minimal-pairs-practice|Minimal pairs and practicing hard contrasts}}."
     ]},
@@ -279,8 +279,8 @@ ICA.addUnit({
       "Eduardo left a voice message for his landlord about a repair. Here is what he said, and what the landlord wrote down.",
       {ex:"Eduardo said: “Hi, it’s Eduardo in apartment 6B. The plumber can’t come on the thirteenth. He can come on the thirtieth, in the morning. Can you leave the key with the front desk?”\n\nThe landlord wrote: “Plumber can come on 13th, morning. Leave key at desk.”", label:"What was said and what was heard"},
       {list:[
-        "**“can’t” → “can”**: Eduardo said “can’t” quickly with a weak vowel, and the final “t” disappeared. The most important word in the message flipped its meaning. Lesson 7 covers this pair.",
-        "**“thirtieth” → missing**: he rushed the second date, and the landlord stopped at the first one. Numbers need to be slower (lesson 10).",
+        "**“can’t” was heard as “can”.** Eduardo said “can’t” quickly with a weak vowel, and the final “t” disappeared. The most important word in the message flipped its meaning. Lesson 7 covers this pair.",
+        "**“thirtieth” was missing.** He rushed the second date, and the landlord stopped at the first one. Numbers need to be slower (lesson 10).",
         "**What worked:** “6B”, “key” and “front desk” were clear, because he slowed down and stressed them."
       ]},
       "Notice that the problems were not about Eduardo’s accent. They were about two words that carried the meaning."
@@ -294,10 +294,10 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1.**",
       {list:[
-        "“fifteenth” → “fiftieth”: the stress on “-TEENTH” was weak, or the number was rushed. Stress and numbers (lessons 5 and 10).",
-        "“ten forty” → “ten”: the voice faded on the second number, or it was rushed. Fading and numbers.",
-        "“cards” → “card”: the final “-s” was dropped. Endings (lesson 3).",
-        "“555-0187” → only “555”: the number was rushed in one stream, with no groups. Numbers and chunks (lessons 6 and 10)."
+        "“Fifteenth” was heard as “fiftieth”. The stress on “-TEENTH” was weak, or the number was rushed. Stress and numbers (lessons 5 and 10).",
+        "“Ten forty” was heard as “ten”. The voice faded on the second number, or it was rushed. Fading and numbers.",
+        "“Cards” was heard as “card”. The final “-s” was dropped. Endings (lesson 3).",
+        "Only “555” of “555-0187” was heard. The number was rushed in one stream, with no groups. Numbers and chunks (lessons 6 and 10)."
       ]},
       "A transcript like this is a useful tool. When a message goes wrong, compare what was said with what was heard, and the cause is usually easy to see."
     ]},
@@ -461,7 +461,7 @@ ICA.addUnit({
       "“Thanked the” is a hard spot for many speakers, because the t of “thanked” and the th of “the” meet. Try “thank-t-the”, slowly, then faster. In lesson 11 you will read the news brief again and check these words."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“ask-ed” with two syllables","“askt”: only t/d verbs get an extra syllable"],["Dropping the -s on plurals","Keep an ending, even if it is s instead of z"],["Adding a vowel after the last consonant","Stop cleanly, or link the consonant to the next vowel"],["Trying to say every cluster in full at high speed","Practice slowly; in fast speech, keep the endings that carry meaning"]]}
+      {table:[["Mistake","Better"],["“ask-ed” with two syllables","“askt”: only verbs that end in a t or d sound get an extra syllable"],["Dropping the -s on plurals","Keep an ending, even if it is s instead of z"],["Adding a vowel after the last consonant","Stop cleanly, or link the consonant to the next vowel"],["Trying to say every cluster in full at high speed","Practice slowly; in fast speech, keep the endings that carry meaning"]]}
     ]},
     {h:"Key words", body:[
       {terms:["final-consonant","grammatical-ending","added-vowel","consonant-cluster","back-chaining","elision"]},
@@ -721,7 +721,7 @@ ICA.addUnit({
       "Write down five longer words you use often in English: from your job, your studies, your hobby or your city. Look up the stress of each one in a dictionary and write it in capitals. Mark any word where the dictionary stress is different from how you usually say it. A model is in the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"IN-ven-to-ry (I said in-VEN-to-ry: different!)\nde-LIV-er-y\nCUS-tom-er\nre-CEIPT\nPHAR-ma-cy", label:"Model answer to Your turn 3 (a shop assistant’s list)"},
+      {ex:"IN-ven-to-ry (I said in-VEN-to-ry: different!)\nde-LIV-er-y\nCUS-tom-er\nre-CEIPT\nPHAR-ma-cy", label:"Model answer to Your turn 3 (a store clerk’s list)"},
       "Words you marked as different are the best ones to practice. Hum the pattern, tap it, then use the word in a real sentence this week."
     ]},
     {h:"Common mistakes", body:[
@@ -1154,11 +1154,11 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: say the patterns", body:[
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u4-l8-s1", t:"Your turn 2: questions, lists and endings", prompt:"Say the six lines aloud, following the arrows shown above the Record button, with falls that keep their volume. Then say the tea or coffee question twice: once as “choose one” (down at the end) and once as “any drink?” (up at the end). It takes about 30 to 40 seconds.", seconds:40, text:"1. Where’s the nearest pharmacy ↘?\n\n2. Is this seat free ↗?\n\n3. We need eggs ↗, flour ↗, and milk ↘.\n\n4. Do you want the window seat ↗ or the aisle seat ↘?\n\n5. The museum is closed on Mondays ↘.\n\n6. When you finish the form ↗, give it to the nurse ↘.\n\n**Twice:** Would you like tea ↗ or coffee ↘? · Would you like tea or coffee ↗?\n\n**Marks:** ↗ = rise · ↘ = fall (keep the volume up)", rubric:["Statements ended with a clear fall, without fading in volume","The list rose on eggs and flour and fell on milk","The window/aisle question fell on the last option","Line 6 rose in the middle and fell at the end","My two versions of the tea or coffee question sounded different"], model:"Do you want the window seat ↗ or the aisle seat ↘?"},
+      {lab:"speak", task:"a1u4-l8-s1", t:"Your turn 2: questions, lists and endings", prompt:"Say the six lines aloud, following the arrows shown above the Record button, with falls that keep their volume. Then say the tea or coffee question twice: once as “choose one” (down at the end) and once as “any drink?” (up at the end). It takes about 30 to 40 seconds.", seconds:40, text:"1. Where’s the nearest pharmacy ↘?\n\n2. Is this seat free ↗?\n\n3. We need eggs ↗, flour ↗, and milk ↘.\n\n4. Do you want the window seat ↗ or the aisle seat ↘?\n\n5. The museum is closed on Mondays ↘.\n\n6. When you finish the form ↗, give it to the nurse ↘.\n\n**Twice:** Would you like tea ↗ or coffee ↘? · Would you like tea or coffee ↗?\n\n**Marks:** ↗ = rise · ↘ = fall (keep the volume up)", rubric:["Statements ended with a clear fall, without fading in volume","The list rose on eggs and flour and fell on milk","The window-or-aisle question fell on the last option","Line 6 rose in the middle and fell at the end","My two versions of the tea or coffee question sounded different"], model:"Do you want the window seat ↗ or the aisle seat ↘?"},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"I first said “eggs, flour, and milk” on one flat note, and it sounded like I might go on. On the second try I let “milk” fall, and it sounded finished. The tea/coffee pair was hard: I needed to exaggerate the rise on “coffee” for the “any drink” version.", label:"Model: one learner’s notes on Your turn 2"},
+      {ex:"I first said “eggs, flour, and milk” on one flat note, and it sounded like I might go on. On the second try I let “milk” fall, and it sounded finished. The tea-or-coffee question was hard: I needed to exaggerate the rise on “coffee” for the “any drink” version.", label:"Model: one learner’s notes on Your turn 2"},
       "If your rises and falls are hard to hear, exaggerate them first, like singing. Then make them smaller until they sound natural."
     ]},
     {h:"Your turn 3: finish your points", body:[
@@ -1354,7 +1354,7 @@ ICA.addUnit({
       {t:"The model’s voice and pitch", why:"Your voice is your own; copy patterns, not the voice."}]},
     {id:"a1u4-l9-x5", after:7, type:"match", q:"Match each drill to the lesson it supports.", pairs:[
       ["Next month, Kurt asked for six desks.","Endings and clusters (lesson 3)","It packs -ed and -s endings and clusters."],
-      ["Will Lee leave, or will Liv live here?","Long and short vowels (lesson 4)","It contrasts leave/live and Lee/Liv."],
+      ["Will Lee leave, or will Liv live here?","Long and short vowels (lesson 4)","It contrasts “leave” with “live”, and “Lee” with “Liv”."],
       ["Red leather, yellow leather.","l and r (lesson 2)","It alternates l and r sounds."],
       ["Photograph, photographer, photographic.","Word stress (lesson 5)","The stress moves in each word."]]},
     {id:"a1u4-l9-x6", after:6, type:"mcq", q:"In American English, what is the main tongue difference between “l” and “r”?", options:[
@@ -1501,7 +1501,7 @@ ICA.addUnit({
     {id:"a1u4-l10-x3", after:3, type:"mcq", q:"Which is the safest way to say the date of a deadline to an international team?", options:[
       {t:"“Six seven”", why:"6/7 means June 7 in the US and 6 July in many other countries."},
       {t:"“The sixth”", why:"Without a month, the listener may not know which month."},
-      {t:"“Next week sometime”", why:"Not a date at all."},
+      {t:"“Next week sometime”", why:"That is not a date at all."},
       {t:"“July sixth”", ok:true, why:"The month’s name removes any doubt about the order."}]},
     {id:"a1u4-l10-x4", after:4, type:"match", q:"Match each letter to its word in the international spelling alphabet.", pairs:[
       ["B","Bravo","B and D sound alike on a phone; Bravo and Delta don’t."],
@@ -1677,8 +1677,8 @@ ICA.addUnit({
       "When people are asked to speak **clearly**, they slow down a little, hold sounds longer, open their vowels more and finish consonants. Picheny, Durlach and Braida (1985) found that this kind of clear speech raised the number of words listeners with hearing loss understood by about 17 percentage points on average.",
       {list:["Clear is not loud: a microphone “amplifies, it does not clarify”.","Clear is not slow everywhere: slow down for key words.","Clear is not theatrical: careful, not exaggerated."]}],
      pro:["Two findings help set priorities. First, speaking rate: Munro and Derwing (2001) changed the speed of second-language recordings with software and found listeners preferred a rate somewhat **faster** than the speakers’ own; very slow and very fast versions were rated lower. Slowing down everything is not the best plan.",
-      "Second, **functional load**: some sound contrasts separate many common words (l/r, short and long vowels), others few (th/d). In a small exploratory study, Munro and Derwing (2006) found high functional load errors lowered comprehensibility ratings more than low functional load errors.",
-      "Jennifer Jenkins’ research on English between speakers of different first languages proposed a “Lingua Franca Core”: features most needed for mutual intelligibility, such as most consonants, initial clusters, the long/short vowel contrast and nuclear stress. Features such as the th sounds, weak forms and word stress were outside the core. Other studies (for example Field 2005) found word stress does affect intelligibility, so the core is a debated guide, not a rule.",
+      "Second, **functional load**: some sound contrasts separate many common words (l and r, short and long vowels), others few (th and d). In a small exploratory study, Munro and Derwing (2006) found high functional load errors lowered comprehensibility ratings more than low functional load errors.",
+      "Jennifer Jenkins’ research on English between speakers of different first languages proposed a “Lingua Franca Core”: features most needed for mutual intelligibility, such as most consonants, initial clusters, the contrast between long and short vowels and nuclear stress. Features such as the th sounds, weak forms and word stress were outside the core. Other studies (for example Field 2005) found word stress does affect intelligibility, so the core is a debated guide, not a rule.",
       "Intelligibility also depends on the listener: familiarity with an accent, the topic, noise and fatigue all matter. Unfair judgments of accent (accent bias) are a listener-side problem that clear speech can’t solve alone."]},
     related:["pronunciation-intelligibility","we-elf-research","listening-to-accents","word-endings-clusters"],
     read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.3 “Preparing For Your Delivery” (“Using a Microphone”)"}],
@@ -1705,7 +1705,7 @@ ICA.addUnit({
       {key:"Find the stress, open the mouth on it, and let the other syllables be light."}],
      builder:["Make stress heard with **length**, a **full vowel** and a small **pitch step**. Loudness alone is not enough.",
       "Find stress in a dictionary: the mark ˈ comes before the stressed syllable. Patterns help but have exceptions: many two-syllable nouns stress the first syllable (TA-ble), many two-syllable verbs the second (de-CIDE), and words ending in -tion, -sion, -ic or -ity stress the syllable just before.",
-      "Watch out for **stress pairs** (a REC-ord, to re-CORD) and the **teen and -ty numbers** (thir-TEEN, THIR-ty). Long and short vowel pairs (sit/seat, live/leave, full/fool) also change words.",
+      "Watch out for **stress pairs** (a REC-ord, to re-CORD) and the **teen and -ty numbers** (thir-TEEN, THIR-ty). Long and short vowel pairs (sit and seat, live and leave, full and fool) also change words.",
       "To practice, tap on the stressed syllable or hum the pattern (ba-NA-na = da-DA-da)."],
      pro:["Field (2005) played two-syllable words with normal and moved stress to first-language and second-language listeners. Moved stress lowered intelligibility for both; moving it to the right did more harm; keeping full vowel quality made the effect smaller. Other researchers, including Cutler, have also reported rightward shifts as more damaging.",
       "Jenkins did not include word stress in her Lingua Franca Core, based on conversations between second-language users. Later work, including a 2021 analysis by Ghosh and Levis, suggests the effect of misplaced stress depends on its direction and on whether vowel quality changes. For a mixed audience, dictionary stress remains the safest choice.",
@@ -2100,8 +2100,8 @@ ICA.addUnit({
    {id:"a1u4-q55", lesson:"a1u4-l10", level:1, q:"In the international spelling alphabet, which word stands for D?", options:[
      {t:"Dog", why:"That is an everyday “as in” word, not the international alphabet."},
      {t:"Delta", ok:true, why:"D is Delta in the ICAO alphabet."},
-     {t:"David", why:"Not in the ICAO alphabet."},
-     {t:"Denver", why:"Not in the ICAO alphabet."}]},
+     {t:"David", why:"That is not in the ICAO alphabet."},
+     {t:"Denver", why:"That is not in the ICAO alphabet."}]},
    {id:"a1u4-q56", lesson:"a1u4-l10", level:2, q:"Tariq writes to a team in three countries: “The deadline is 02/03.” What should he say on the call?", options:[
      {t:"“Oh two, oh three”", why:"The order of day and month is still unclear."},
      {t:"“The second or the third, depending on where you live”", why:"That adds confusion."},

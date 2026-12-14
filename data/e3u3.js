@@ -1238,7 +1238,7 @@ ICA.addUnit({
           id:"e3u3-l2-x6",
           after:3,
           type:"mcq",
-          q:"A friend phones and asks: [今]{いま}、[何]{なに}をしていますか。 You are in the middle of making dinner. How do you answer?",
+          q:"A friend calls and asks: [今]{いま}、[何]{なに}をしていますか。 You are in the middle of making dinner. How do you answer?",
           options:[
             {t:"[晩]{ばん}ごはんを[作]{つく}っています。", ok:true, why:"[作]{つく}る is an activity that lasts, so ～ています says you are in the middle of it."},
             {t:"[晩]{ばん}ごはんを[作]{つく}ります。", why:"～ます describes a habit or a plan (“I make / I’ll make dinner”), not what you are doing at this moment."},
@@ -4818,7 +4818,7 @@ ICA.addUnit({
       id:"e3u3-q55",
       lesson:"e3u3-l8",
       level:3,
-      q:"Your friend is upset because she arrived late to meet you. You want to be kind. What do you say?",
+      q:"Your friend messages that she will be a few minutes late, and she is worried about it. You want to be kind. What do you say?",
       options:[
         {t:"[心配]{しんぱい}しないでください。", ok:true, why:"～ないでください is a soft request: “Please don’t worry.”"},
         {t:"[心配]{しんぱい}してはいけません。", why:"Grammatical, but ～てはいけません sounds like a rule or an order. It isn’t kind here."},

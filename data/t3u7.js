@@ -307,7 +307,7 @@ ICA.addUnit({
           h:"RStudio: a window around R",
           body:[
             {lead:"Most people who use R on a computer type it into RStudio, a free program that wraps R in a friendlier window."},
-            "The Apply task that installs R and RStudio **needs a computer** and takes about 30 minutes; if you have no computer, Posit Cloud works in a browser.",
+            "The Apply task that installs R and RStudio **needs a computer**. If you have no computer, Posit Cloud works in a browser.",
             "[[rstudio|RStudio]] is an **[[ide|IDE]]**, an integrated development environment: one program that puts a code editor, a place to run code, a list of your objects, a file browser, charts and help pages in one window. It is made by **Posit**, a company that was itself called RStudio until 2022.",
             "RStudio doesn’t do the calculating. R does. So you install **R first** (from CRAN), then **RStudio** (from Posit), and from then on you open RStudio, which starts R for you in the background. The Apply task at the end gives the steps for Windows 10 and 11, macOS and Chromebooks.",
             "When RStudio opens, you see up to four **panes**. Data Carpentry describes the default layout like this:",
@@ -668,7 +668,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Yes/no questions: comparisons",
+          h:"Yes-or-no questions: comparisons",
           body:[
             "Logical values come from questions. `5 > 3` asks “is 5 greater than 3?”, and R answers `TRUE`. These symbols are **comparison operators**:",
             {
@@ -1582,7 +1582,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Build a data frame about something you know. It **works on a phone** in the R scratchpad.",
+        intro:"Build a data frame about something you know, in the R scratchpad.",
         tasks:[
           {
             t:"A data frame of your own",
@@ -1914,7 +1914,7 @@ ICA.addUnit({
             t:"Read and check a CSV",
             how:{
               phone:[
-                "Works on a phone. In the R scratchpad, write a CSV of 4 to 6 rows about something you know with `read.csv(text = \"…\")`, as in Your turn 2. Include one number column and leave one cell empty (two commas next to each other).",
+                "In the R scratchpad, write a CSV of 4 to 6 rows about something you know with `read.csv(text = \"…\")`, as in Your turn 2. Include one number column and leave one cell empty (two commas next to each other).",
                 "Run `str()`, `summary()` on the number column, and `colSums(is.na())` on the whole data frame.",
                 "Check: the right number of rows, the types you expected, and one NA where you left the cell empty."
               ],
@@ -2194,7 +2194,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Pick rows from data of your own. It **works on a phone** in the R scratchpad.",
+        intro:"Pick rows from data of your own, in the R scratchpad.",
         tasks:[
           {
             t:"Questions for your own data",
@@ -2436,7 +2436,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Count, add a column and sort, in the R scratchpad. It **works on a phone**.",
+        intro:"Count, add a column and sort, in the R scratchpad.",
         tasks:[
           {
             t:"Counts and a sorted list",
@@ -2677,7 +2677,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Summarize and compare groups in data you choose. It **works on a phone** in the R scratchpad.",
+        intro:"Summarize and compare groups in data you choose, in the R scratchpad.",
         tasks:[
           {
             t:"Summarize and compare",
@@ -2924,7 +2924,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Chart data you choose. It **works on a phone** in the R scratchpad; save the charts with a screenshot.",
+        intro:"Chart data you choose, in the R scratchpad. Save the charts with a screenshot.",
         tasks:[
           {
             t:"Three labeled charts",
@@ -3157,7 +3157,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Correlate and fit a line to data you choose. It **works on a phone** in the R scratchpad.",
+        intro:"Correlate and fit a line to data you choose, in the R scratchpad.",
         tasks:[
           {
             t:"A correlation and a careful sentence",
@@ -3456,7 +3456,7 @@ ICA.addUnit({
             list:[
               "**RStudio Desktop**: install R, then RStudio, on your computer.",
               "**[[posit-cloud|Posit Cloud]]**: RStudio in your web browser, running on Posit’s computers. Free account; no installing.",
-              "**[[webr|webR]]**: R rebuilt to run inside a web page. This app’s **Data Lab** uses it, so R works on a phone."
+              "**[[webr|webR]]**: R rebuilt to run inside a web page. This app’s **Data Lab** uses it, so R runs in your browser with nothing to install."
             ]
           },
           "Whichever you choose, the R code is the same. Pick by convenience: what you can install, which device you have, and whether your data may leave your computer.",
@@ -4060,7 +4060,7 @@ ICA.addUnit({
       q:"What is CRAN?",
       options:[
         {t:"The official archive where you download R and most packages", ok:true, why:"CRAN, the Comprehensive R Archive Network, hosts R and thousands of packages."},
-        {t:"The company that makes RStudio", why:"That’s Posit."},
+        {t:"The company that makes RStudio and runs Posit Cloud", why:"That’s Posit."},
         {t:"R’s chart-drawing package", why:"Base R’s charts are in the graphics package."},
         {t:"A file type for R scripts", why:"R scripts end in `.R`."}
       ]
@@ -4418,7 +4418,7 @@ ICA.addUnit({
           why:"After an error, nothing more runs. After a warning, you get a result, which may not be what you wanted."
         },
         {t:"They are the same thing", why:"They behave differently: only an error stops R."},
-        {t:"A warning stops the code; an error doesn’t", why:"It is the other way round."},
+        {t:"A warning stops the code at once; an error lets it finish but flags a problem", why:"It is the other way round."},
         {t:"Warnings appear only in RStudio", why:"The Data Lab shows warnings too, under the output."}
       ],
       lesson:"t3u7-l8"
@@ -4847,7 +4847,7 @@ ICA.addUnit({
       q:"In `tapply(d$wait, d$clinic, mean)`, what does `d$clinic` do?",
       options:[
         {t:"It says which group each wait belongs to", ok:true, why:"The second argument splits the values into groups; `mean` is then applied to each group."},
-        {t:"It is the values that are averaged", why:"The values come first: `d$wait`."},
+        {t:"It is the values that are averaged for each clinic in turn", why:"The values come first: `d$wait`."},
         {t:"It is the function", why:"The function comes third: `mean`."},
         {t:"It removes missing values", why:"That is `na.rm = TRUE`, which would come after the function."}
       ],
@@ -4880,7 +4880,7 @@ ICA.addUnit({
           why:"A mean of 3 scores can move a lot with one student. Report the group sizes, and say the comparison is weak."
         },
         {t:"Right: 92 is much higher than 75", why:"The difference is large, but it rests on 3 students in group A."},
-        {t:"The means can’t be compared because the groups differ in size", why:"They can be compared, but the small group makes A’s mean unreliable. Say so."},
+        {t:"Means can never be compared when the two groups differ in size, so the claim is meaningless", why:"They can be compared, but the small group makes A’s mean unreliable. Say so."},
         {t:"Use the total score instead of the mean", why:"Totals would be even less fair: group B has many more students."}
       ],
       lesson:"t3u7-l5"
@@ -4956,7 +4956,7 @@ ICA.addUnit({
           why:"Without them, R builds the labels from the code. A clear title and an axis label with units are for the readers."
         },
         {t:"Use `barplot()` instead", why:"Age is a number column, so a histogram is the right chart. Only the labels need changing."},
-        {t:"Nothing: everyone understands `d$age`", why:"People at a meeting don’t read R code. Label the chart in plain words."},
+        {t:"Nothing: everyone at the meeting will understand what `d$age` means", why:"People at a meeting don’t read R code. Label the chart in plain words."},
         {t:"Add `col = \"gray\"`", why:"A color doesn’t fix the title or the axis label."}
       ],
       lesson:"t3u7-l11"

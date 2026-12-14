@@ -998,7 +998,7 @@ ICA.addUnit({
       "Whichever you choose, check its output: software formats whatever details it has."
      ],
      builder:[
-      "Reference managers do four things: **collect** (browser extensions, import from databases, add by DOI/ISBN), **organize** (folders or collections, tags, duplicates), **read and annotate** (built-in PDF readers), and **cite** (plugins for word processors, or export to BibTeX for LaTeX).",
+      "Reference managers do four things: **collect** (browser extensions, import from databases, add by DOI or ISBN), **organize** (folders or collections, tags, duplicates), **read and annotate** (built-in PDF readers), and **cite** (plugins for word processors, or export to BibTeX for LaTeX).",
       "Most use **[[csl|CSL]]**, an open style language, so the same styles are available in several tools. Because a style formats the data it receives, the quality of your library decides the quality of your citations.",
       "Choose based on: cost now and after you leave your institution, platforms you use, word processor support, export options (so you’re not locked in), and storage limits.",
       "**Cost and continuity.** Free tools such as Zotero and JabRef keep working after you leave a university. Paid tools provided by an institution may stop when your access ends, so check export options early.",
@@ -1009,7 +1009,7 @@ ICA.addUnit({
      pro:[
       "Moving between managers is usually possible through RIS, BibTeX or CSL-JSON exports, though notes and annotations may not transfer cleanly. Moving a document with live citations between word processors needs care; Zotero documents a procedure for it.",
       "Generated output fails in predictable ways: titles stored in title case (APA needs sentence case and can’t reliably convert), organizations parsed as personal names, wrong item types, missing DOIs, and outdated style versions. The MLA advises treating generator output as a starting point, not a final product.",
-      "For LaTeX users, BibTeX/BibLaTeX workflows (JabRef, or Zotero with an export add-on) keep a .bib file in sync with the library.",
+      "For LaTeX users, BibTeX and BibLaTeX workflows (JabRef, or Zotero with an export add-on) keep a .bib file in sync with the library.",
       "Data quality is the hidden work. Imported records often have problems: titles in Title Case or ALL CAPS, missing issue numbers, abbreviations for journal names, organization names split into personal names, and wrong item types. Fixing these once in the library fixes every future document.",
       "CSL styles describe how to format data; they can’t correct it. A style can apply title case, but sentence case can’t be produced reliably by software because it can’t know which words are proper nouns. That’s why it’s best to store titles in sentence case."
      ]},
@@ -1017,10 +1017,10 @@ ICA.addUnit({
     sources:[{t:"MLA Style Center: Citation Generators and MLA Style", url:"https://style.mla.org/citation-generators-and-mla-style/"},{t:"Citation Style Language styles repository", url:"https://github.com/citation-style-language/styles"}], checked:"2026-11"},
 
    {id:"zotero-basics", title:"Zotero: collecting and organizing", aka:["Zotero","Zotero Connector","add by identifier","collections"], tags:["tools","Zotero"],
-    summary:"Install Zotero and its Connector, save sources from the web or by DOI/ISBN, check their details, and organize them in collections.",
+    summary:"Install Zotero and its Connector, save sources from the web or by DOI or ISBN, check their details, and organize them in collections.",
     levels:{
      starter:[
-      "[[zotero|Zotero]] is a free, open-source reference manager from the nonprofit Corporation for Digital Scholarship. The desktop app runs on Windows, macOS and Linux (current version in November 2026: Zotero 10). There’s an iPhone/iPad app, an online library at zotero.org, and an official Android app in development (check its current status).",
+      "[[zotero|Zotero]] is a free, open-source reference manager from the nonprofit Corporation for Digital Scholarship. The desktop app runs on Windows, macOS and Linux (current version in November 2026: Zotero 10). There’s an app for iPhone and iPad, an online library at zotero.org, and an official Android app in development (check its current status).",
       "The [[zotero-connector|Zotero Connector]] is a browser extension for Chrome, Firefox, Safari and Edge. On an article or book page, one click saves it to your library.",
       "You can also click the magic wand, **Add Item(s) by Identifier**, and paste a DOI or ISBN.",
       "Zotero keeps your library on your computer, so it works offline. A free zotero.org account adds syncing between devices and an online copy of your library.",

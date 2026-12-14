@@ -386,7 +386,7 @@ ICA.addUnit({
               "Write five things you can do and three things you can’t do yet, each as a polite potential sentence.",
               "Use at least two godan verbs, two ichidan verbs and one する verb (with できる).",
               "Model: [自転車]{じてんしゃ}に[乗]{の}れます。[納豆]{なっとう}は[食]{た}べられません。[料理]{りょうり}できます。[朝]{あさ}[早]{はや}く[起]{お}きられません。",
-              "Check yours: godan verbs end in え row + る (読める) · ichidan verbs end in られる (食べられる) · する became できる · [来]{く}る became [来]{こ}られる, read こ.",
+              "Check yours. Godan verbs end in the え row + る (読める), and ichidan verbs end in られる (食べられる). する becomes できる, and [来]{く}る becomes [来]{こ}られる, read こ.",
               "Check each form in a dictionary that lists verb forms, such as Jisho.org (“Show inflections” lists the potential)."
             ],
             write:"できること… まだできないこと…"
@@ -712,7 +712,7 @@ ICA.addUnit({
               "Take three sentences from your “can and can’t” list in the last lesson.",
               "Rewrite each with ～ことができる, as you might in a job application.",
               "Model: [自転車]{じてんしゃ}に[乗]{の}れます。 → [自転車]{じてんしゃ}に[乗]{の}ることができます。 [日本語]{にほんご}が[話]{はな}せます。 → [日本語]{にほんご}を[話]{はな}すことができます。",
-              "Check yours: the verb before こと is in the dictionary form · が for the object became を · only one “can” in each sentence."
+              "Check yours. The verb before こと is in the dictionary form, and が for the object has become を. Each sentence has only one “can”."
             ],
             write:"…ことができます。"
           },
@@ -1073,7 +1073,7 @@ ICA.addUnit({
             how:[
               "Tonight, say your next actions to yourself in the volitional form as you do them: [晩]{ばん}ごはんを[作]{つく}ろう。お[風呂]{ふろ}に[入]{はい}ろう。[寝]{ね}よう。",
               "Write down five that you used.",
-              "Check yours: godan verbs end in the お row + う ([作]{つく}ろう) · ichidan verbs end in よう ([寝]{ね}よう) · する is しよう and [来]{く}る is [来]{こ}よう."
+              "Check yours. Godan verbs end in the お row + う ([作]{つく}ろう), and ichidan verbs end in よう ([寝]{ね}よう). する is しよう, and [来]{く}る is [来]{こ}よう."
             ],
             write:"[作]{つく}ろう、…"
           },
@@ -1083,7 +1083,7 @@ ICA.addUnit({
               "Write three polite invitations or offers with ～ませんか, ～ましょう and ～ましょうか.",
               "Rewrite each as you would say it to a close friend: ～ない？, the volitional, and the volitional + か.",
               "Model: [行]{い}きませんか → [行]{い}かない？ [食]{た}べましょう → [食]{た}べよう。 [手伝]{てつだ}いましょうか → [手伝]{てつだ}おうか。",
-              "Check yours: ～ませんか became ～ない？ · ～ましょう became the volitional · ～ましょうか became the volitional + か.",
+              "Check yours. ～ませんか has become ～ない？, ～ましょう has become the volitional, and ～ましょうか has become the volitional + か.",
               "Read both versions aloud, and notice how the casual ones are shorter."
             ],
             write:"行きませんか → 行かない？ …"
@@ -1254,7 +1254,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answer to Your turn 3.** [日本]{にほん}へ[行]{い}きたいです。 [来年]{らいねん}、[日本語]{にほんご}の[学校]{がっこう}に[入]{はい}ろうと[思]{おも}っています。 [毎日]{まいにち}、[漢字]{かんじ}を[五]{いつ}つ[覚]{おぼ}えるつもりです。 [来週]{らいしゅう}の[金曜日]{きんようび}に[試験]{しけん}を[受]{う}ける[予定]{よてい}です。 **Check yours:** the volitional comes before と[思]{おも}って · the dictionary form comes before つもり and [予定]{よてい} · the [予定]{よてい} sentence is about something already arranged.",
+            "**Model answer to Your turn 3.** [日本]{にほん}へ[行]{い}きたいです。 [来年]{らいねん}、[日本語]{にほんご}の[学校]{がっこう}に[入]{はい}ろうと[思]{おも}っています。 [毎日]{まいにち}、[漢字]{かんじ}を[五]{いつ}つ[覚]{おぼ}えるつもりです。 [来週]{らいしゅう}の[金曜日]{きんようび}に[試験]{しけん}を[受]{う}ける[予定]{よてい}です。 **Check yours.** The volitional comes before と[思]{おも}って, and the dictionary form comes before つもり and [予定]{よてい}. The [予定]{よてい} sentence is about something already arranged.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -1421,7 +1421,7 @@ ICA.addUnit({
               "Add one schedule sentence with [予定]{よてい}: a class, a meeting or a trip that is already arranged.",
               "Add one thing you have no intention of doing, with ～つもりはありません.",
               "Model: [日本]{にほん}へ[行]{い}きたいです。[料理]{りょうり}を[習]{なら}おうと[思]{おも}っています。[毎朝]{まいあさ}[走]{はし}るつもりです。[来月]{らいげつ}[引]{ひ}っ[越]{こ}す[予定]{よてい}です。[車]{くるま}を[買]{か}うつもりはありません。",
-              "Check yours: the volitional comes before と[思]{おも}って · the dictionary form or ない-form comes before つもり · [予定]{よてい} is for something already arranged · the sentence about another person uses ～と[思]{おも}っています."
+              "Check yours. The volitional comes before と[思]{おも}って, and the dictionary form or the ない-form comes before つもり. [予定]{よてい} is for something already arranged. The sentence about another person uses ～と[思]{おも}っています."
             ],
             write:"～たいです。～ようと[思]{おも}っています。～つもりです。～[予定]{よてい}です。"
           },
@@ -1509,7 +1509,7 @@ ICA.addUnit({
           h:"と in action",
           body:[
             {
-              ex:"[春]{はる}になると、[暖]{あたた}かくなります。\nWhen spring comes, it gets warm.\n\nこのボタンを[押]{お}すと、[切符]{きっぷ}が[出]{で}ます。\nWhen you press this button, a ticket comes out.\n\nまっすぐ[行]{い}くと、[右]{みぎ}に[銀行]{ぎんこう}があります。\nIf you go straight on, there’s a bank on the right.\n\n[眼鏡]{めがね}がないと、[何]{なに}も[見]{み}えません。\nWithout my glasses, I can’t see anything.",
+              ex:"[春]{はる}になると、[暖]{あたた}かくなります。\nWhen spring comes, it gets warm.\n\nこのボタンを[押]{お}すと、[切符]{きっぷ}が[出]{で}ます。\nWhen you press this button, a ticket comes out.\n\nまっすぐ[行]{い}くと、[右]{みぎ}に[銀行]{ぎんこう}があります。\nIf you go straight ahead, there’s a bank on the right.\n\n[眼鏡]{めがね}がないと、[何]{なに}も[見]{み}えません。\nWithout my glasses, I can’t see anything.",
               label:"と: natural results"
             }
           ]
@@ -1748,7 +1748,7 @@ ICA.addUnit({
               "Choose something you use every day: a kettle, a ticket machine, a phone app.",
               "Write three steps with と: このボタンを[押]{お}すと、～。",
               "Model: このボタンを[押]{お}すと、お[湯]{ゆ}が[出]{で}ます。[青]{あお}いボタンを[押]{お}すと、[止]{と}まります。",
-              "Check yours: the verb before と is in the dictionary or ない-form · each result happens by itself · no request (～てください) after と."
+              "Check yours. The verb before と is in the dictionary form or the ない-form. Each result happens by itself, and no request (～てください) follows と."
             ],
             write:"～と、～ます。"
           },
@@ -1758,7 +1758,7 @@ ICA.addUnit({
               "Write three small regrets with ～ばよかった: something you wish you had done this week.",
               "Write two conditions with ば about your plans: [時間]{じかん}があれば、～。[天気]{てんき}がよければ、～。",
               "Model: もっと[早]{はや}く[寝]{ね}ればよかった。[傘]{かさ}を[持]{も}っていけばよかった。[時間]{じかん}があれば、[映画]{えいが}を[見]{み}ます。",
-              "Check yours: godan verbs use the え row + ば · ichidan verbs use る → れば · いい becomes よければ · a request or plan follows only a state (ある, いい, an adjective, a ない-form)."
+              "Check yours. Godan verbs use the え row + ば, ichidan verbs change る to れば, and いい becomes よければ. A request or a plan follows only a state (ある, いい, an adjective or a ない-form)."
             ],
             write:"…ばよかった。…ば、…。"
           }
@@ -1905,7 +1905,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answers to Your turn 3.** 1 [海]{うみ}へ[行]{い}くなら、[帽子]{ぼうし}を[持]{も}っていってくださいね。 2 ギターなら、[駅]{えき}の[前]{まえ}の[教室]{きょうしつ}がいいですよ。 3 [寒]{さむ}いなら、エアコンをつけましょうか。 4 [日本]{にほん}の[本]{ほん}なら、この[図書館]{としょかん}にたくさんありますよ。 **Check yours:** なら comes straight after a noun, with no だ · after a verb or adjective, the plain form · your reply takes up what your friend said and adds advice, information or an offer.",
+            "**Model answers to Your turn 3.** 1 [海]{うみ}へ[行]{い}くなら、[帽子]{ぼうし}を[持]{も}っていってくださいね。 2 ギターなら、[駅]{えき}の[前]{まえ}の[教室]{きょうしつ}がいいですよ。 3 [寒]{さむ}いなら、エアコンをつけましょうか。 4 [日本]{にほん}の[本]{ほん}なら、この[図書館]{としょかん}にたくさんありますよ。 **Check yours.** なら comes straight after a noun, with no だ, and after the plain form of a verb or adjective. Your reply takes up what your friend said and adds advice, information or an offer.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -2081,7 +2081,7 @@ ICA.addUnit({
               "Imagine a friend tells you three things (“I’m going to the sea”, “I’m hungry”, “I want to learn guitar”). Answer each with なら and a piece of advice or an offer.",
               "Write one “once” sentence with たら about something that will surely happen today.",
               "Model: [晴]{は}れたら、[公園]{こうえん}を[走]{はし}ります。[雨]{あめ}だったら、[家]{いえ}で[本]{ほん}を[読]{よ}みます。 A：[海]{うみ}へ[行]{い}くんです。 B：[海]{うみ}へ[行]{い}くなら、[水]{みず}をたくさん[持]{も}っていってね。 [仕事]{しごと}が[終]{お}わったら、[買]{か}い[物]{もの}に[行]{い}きます。",
-              "Check yours: たら is the plain past + ら · nouns take だったら or なら, never だなら · each なら reply takes up what your friend said."
+              "Check yours. たら is the plain past + ら. Nouns take だったら or なら, never だなら. Each なら reply takes up what your friend said."
             ],
             write:"[晴]{は}れたら… 雨だったら… …なら、…"
           }
@@ -2233,7 +2233,7 @@ ICA.addUnit({
           h:"A model note",
           body:[
             "**Model answer to Your turn 3.** [今度]{こんど}の[土曜日]{どようび}、[晴]{は}れたら[山]{やま}に[登]{のぼ}ろうと[思]{おも}っています。[駅]{えき}から[北]{きた}へ[歩]{ある}くと、[登山口]{とざんぐち}があります。もし[一緒]{いっしょ}に[来]{く}るなら、[朝]{あさ}[七時]{しちじ}に[駅]{えき}で[会]{あ}いましょう。[雨]{あめ}だったら、[家]{いえ}で[映画]{えいが}を[見]{み}ます。",
-            "**Check yours:** と for what you find or what happens by itself · たら before a plan or an invitation · なら to take up your friend’s possible plan · no だ before なら · no request after と."
+            "**Check yours.** Use と for what you find or what happens by itself, たら before a plan or an invitation, and なら to take up your friend’s possible plan. There is no だ before なら, and no request after と."
           ]
         },
         {h:"Key words", body:[{terms:["conditional-to", "conditional-ba", "conditional-tara", "conditional-nara"]}]}
@@ -2360,7 +2360,7 @@ ICA.addUnit({
               "Learn these whole, as phrases: どうすればいいですか、よかったら、時間があれば、もし時間があったら.",
               "Say each one aloud in a short sentence of your own.",
               "Over the next week, note any conditional you see in a sign, a song or a show, and which of the four it is.",
-              "Check yours: for each conditional you noticed, ask which step of the guide it matches."
+              "Check yours. For each conditional you noticed, ask which step of the guide it matches."
             ],
             write:"どうすればいいですか… よかったら…"
           }
@@ -2525,7 +2525,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answer to Your turn 3.** [誕生日]{たんじょうび}に[姉]{あね}がセーターをくれました。 [先月]{せんげつ}、[友達]{ともだち}に[本]{ほん}をあげました。 [会社]{かいしゃ}からボーナスをもらいました。 **Check yours:** くれる only for things coming to you or your side · the giver of くれる takes が · with もらう the giver takes に or から · an organization takes から.",
+            "**Model answer to Your turn 3.** [誕生日]{たんじょうび}に[姉]{あね}がセーターをくれました。 [先月]{せんげつ}、[友達]{ともだち}に[本]{ほん}をあげました。 [会社]{かいしゃ}からボーナスをもらいました。 **Check yours.** Use くれる only for things coming to you or your side, and mark its giver with が. With もらう, the giver takes に or から, and an organization takes から.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -2652,7 +2652,7 @@ ICA.addUnit({
               "Think of three things you have been given (a present, a meal, some advice) and three things you have given.",
               "Write each one twice: with くれる or あげる, and then with もらう. For example: [祖母]{そぼ}がセーターをくれました。[祖母]{そぼ}にセーターをもらいました。",
               "Check each sentence with the question: is it coming to my side?",
-              "Check yours: くれる only for things that came to you or your side · あげる for things you gave · each もらう sentence has the giver with に or から."
+              "Check yours. Use くれる only for things that came to you or your side, and あげる for things you gave. Each もらう sentence marks the giver with に or から."
             ],
             write:"…がくれました。…にもらいました。…にあげました。"
           }
@@ -3011,7 +3011,7 @@ ICA.addUnit({
               "Each evening for a week, write one sentence about something someone did for you, with ～てくれました.",
               "Add one sentence about something you did for someone, with ～てあげました (in your own diary, this is fine).",
               "Model: [今日]{きょう}、[同僚]{どうりょう}が[資料]{しりょう}をコピーしてくれました。[私]{わたし}は[弟]{おとうと}に[数学]{すうがく}を[教]{おし}えてあげました。",
-              "Check yours: ～てくれました for favors to you, with the helper + が · ～てあげました only in your own diary, not said to the person · the て-form is right ([作]{つく}って, [読]{よ}んで).",
+              "Check yours. Use ～てくれました for favors to you, with the helper + が. Use ～てあげました only in your own diary, not to the person you helped. Check that each て-form is right ([作]{つく}って, [読]{よ}んで).",
               "At the end of the week, read them back. This is good practice, and a nice record too."
             ],
             write:"[今日]{きょう}、…が～てくれました。"
@@ -3021,7 +3021,7 @@ ICA.addUnit({
             how:[
               "Write the same request four ways, from ～てくれない？ to ～ていただけませんか.",
               "Decide who you would say each one to: a sibling, a classmate, a colleague, a stranger, a teacher.",
-              "Check yours: the negative questions (～ませんか) are softer · ～ていただけませんか for the teacher and the stranger · ～てくれない？ only for the sibling or a close friend.",
+              "Check yours. The negative questions (～ませんか) are softer. Use ～ていただけませんか for the teacher and the stranger, and ～てくれない？ only for the sibling or a close friend.",
               "Say the most polite one aloud until it feels smooth."
             ],
             write:"[手伝]{てつだ}ってくれない？ → … → [手伝]{てつだ}っていただけませんか。"
@@ -3376,7 +3376,7 @@ ICA.addUnit({
               "Choose a place: your home, a gym, a library, a workplace or a club.",
               "Write two rules for each corner of the square: ～てもいいです, ～てはいけません, ～なければなりません and ～なくてもいいです.",
               "Model (a library): [飲]{の}み[物]{もの}を[飲]{の}んでもいいです。[電話]{でんわ}で[話]{はな}してはいけません。[本]{ほん}は[二週間]{にしゅうかん}で[返]{かえ}さなければなりません。[予約]{よやく}しなくてもいいです。",
-              "Check yours: ～てもいい and ～てはいけない start from the て-form · ～なければ and ～なくても start from the ない-form · the “must not” and “don’t have to” sentences say different things.",
+              "Check yours. ～てもいい and ～てはいけない start from the て-form, while ～なければ and ～なくても start from the ない-form. The “must not” and “don’t have to” sentences say different things.",
               "Read them aloud. Check that the “must not” and “don’t have to” sentences really say different things."
             ],
             write:"…てもいいです。…てはいけません。…なければなりません。…なくてもいいです。"
@@ -3386,7 +3386,7 @@ ICA.addUnit({
             how:[
               "Write tomorrow’s tasks with ～なければなりません, and one or two with casual ～なきゃ, as you might say them to yourself.",
               "Model: [明日]{あした}は[九時]{くじ}までに[会社]{かいしゃ}に[行]{い}かなければなりません。[銀行]{ぎんこう}に[行]{い}かなきゃ。",
-              "Check yours: ～なきゃ only in notes to yourself or to friends · [来]{く}る becomes [来]{こ}なければ."
+              "Check yours. Use ～なきゃ only in notes to yourself or to friends. [来]{く}る becomes [来]{こ}なければ."
             ],
             write:"[明日]{あした}は…なければなりません。…なきゃ。"
           }
@@ -3530,7 +3530,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answer to Your turn 3.** [明日]{あした}の[服]{ふく}を[出]{だ}しておきます。[弁当]{べんとう}を[作]{つく}っておきます。[電車]{でんしゃ}の[時間]{じかん}を[調]{しら}べておきます。[今日]{きょう}は[傘]{かさ}を[電車]{でんしゃ}に[忘]{わす}れてしまいました。 **Check yours:** the て-form is right ([作]{つく}って, [調]{しら}べて) · おく and しまう are in hiragana · ～ておきます is for getting ready, ～てしまいました for what is over or went wrong.",
+            "**Model answer to Your turn 3.** [明日]{あした}の[服]{ふく}を[出]{だ}しておきます。[弁当]{べんとう}を[作]{つく}っておきます。[電車]{でんしゃ}の[時間]{じかん}を[調]{しら}べておきます。[今日]{きょう}は[傘]{かさ}を[電車]{でんしゃ}に[忘]{わす}れてしまいました。 **Check yours.** Each て-form is right ([作]{つく}って, [調]{しら}べて), and おく and しまう are in hiragana. ～ておきます is for getting ready, and ～てしまいました for something that is over or went wrong.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -3681,7 +3681,7 @@ ICA.addUnit({
               "Tell it in three or four sentences with ～てしまいました, then retell it casually with ～ちゃった or ～じゃった.",
               "Finish with what you will do in advance next time, with ～ておきます.",
               "Model: [昨日]{きのう}、バスに[乗]{の}り[遅]{おく}れてしまいました。それで、[会議]{かいぎ}にも[遅]{おく}れてしまいました。 Casual: バス、[乗]{の}り[遅]{おく}れちゃった。 [次]{つぎ}は[時間]{じかん}を[調]{しら}べておきます。",
-              "Check yours: しまいました, not しまうました · ～ちゃった after て, ～じゃった after で · the last sentence is about getting ready, so ～ておきます."
+              "Check yours. Write しまいました, not しまうました. Use ～ちゃった after て and ～じゃった after で. The last sentence is about getting ready, so it uses ～ておきます."
             ],
             write:"…てしまいました。…ちゃった。[次]{つぎ}は…ておきます。"
           }
@@ -3858,7 +3858,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answer to Your turn 3.** [明日]{あした}はきっと[暑]{あつ}いでしょう。 たぶん[雨]{あめ}は[降]{ふ}らないと[思]{おも}います。 [夕方]{ゆうがた}、[風]{かぜ}が[強]{つよ}くなるかもしれません。 **Check yours:** no だ before でしょう or かもしれません after a noun or な-adjective · the plain form before でしょう ([降]{ふ}る, not [降]{ふ}ります) · the sentence with かもしれません is the least sure.",
+            "**Model answer to Your turn 3.** [明日]{あした}はきっと[暑]{あつ}いでしょう。 たぶん[雨]{あめ}は[降]{ふ}らないと[思]{おも}います。 [夕方]{ゆうがた}、[風]{かぜ}が[強]{つよ}くなるかもしれません。 **Check yours.** There is no だ before でしょう or かもしれません after a noun or a な-adjective. The plain form comes before でしょう ([降]{ふ}る, not [降]{ふ}ります). The sentence with かもしれません is the least sure.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -3992,7 +3992,7 @@ ICA.addUnit({
             how:[
               "Think of three people you know. Where are they now, and what are they doing?",
               "Write one guess about each, with ～でしょう or ～かもしれません: [姉]{あね}は[今]{いま}、[会社]{かいしゃ}にいるでしょう。[父]{ちち}は[寝]{ね}ているかもしれません。",
-              "Check yours: the plain form comes before でしょう and かもしれません · use かもしれません when you are less sure."
+              "Check yours. The plain form comes before でしょう and かもしれません. Use かもしれません when you are less sure."
             ],
             write:"…でしょう。…かもしれません。"
           }
@@ -4108,7 +4108,7 @@ ICA.addUnit({
             {
               list:[
                 "**The negative is never past.** ✗ 行かなかったほうがいい. Say 行かないほうがいい.",
-                "**The dictionary form exists too.** 行くほうがいい is also correct, especially in general comparisons (“going is better than phoning”). For advice to one person about one situation, the た-form is the most common choice.",
+                "**The dictionary form exists too.** 行くほうがいい is also correct, especially in general comparisons (“going is better than calling”). For advice to one person about one situation, the た-form is the most common choice.",
                 "**It is strong advice.** ～たほうがいいです suggests that something bad may happen if the listener doesn’t follow it. With friends that is fine. To a teacher or a boss, soften it (～たほうがいいと[思]{おも}います, ～たほうがいいかもしれません), or make a lighter suggestion with たら from Lesson 6: ～てみたらどうですか (Why not try…?)."
               ]
             },
@@ -4126,7 +4126,7 @@ ICA.addUnit({
         {
           h:"In conversation: will it rain?",
           body:[
-            "**Model answers to Your turn 2.** 1 [早]{はや}く[寝]{ね}たほうがいいよ。 [無理]{むり}しないほうがいいよ。 2 もっと[早]{はや}く[寝]{ね}たほうがいいよ。 [夜]{よる}[遅]{おそ}くまでゲームをしないほうがいいよ。 **Check yours:** the た-form before ほうがいい for “do it” · the ない-form (never なかった) for “don’t do it”.",
+            "**Model answers to Your turn 2.** 1 [早]{はや}く[寝]{ね}たほうがいいよ。 [無理]{むり}しないほうがいいよ。 2 もっと[早]{はや}く[寝]{ね}たほうがいいよ。 [夜]{よる}[遅]{おそ}くまでゲームをしないほうがいいよ。 **Check yours.** Use the た-form before ほうがいい for “do it”, and the ない-form (never なかった) for “don’t do it”.",
             "Yến wants to do her laundry tomorrow and asks Fumiko about the weather. Yến speaks polite, careful Japanese out of habit; Fumiko, a retired teacher, is polite too.",
             {
               ex:"イエン：ふみこさん、[明日]{あした}は雨が[降]{ふ}るでしょうか。[洗濯]{せんたく}をしたいのですが。\nふみこ：[天気予報]{てんきよほう}では、[午後]{ごご}から[降]{ふ}るかもしれないと[言]{い}っていましたよ。[朝]{あさ}[早]{はや}く[干]{ほ}したほうがいいですね。\nイエン：そうですか。では、六時に[起]{お}きてみます。\nふみこ：[玄関]{げんかん}のバロメーターも、[少]{すこ}し[下]{さ}がっていますからね。\nイエン：バロメーターですか。[私]{わたし}も見てみます。\nYến: Fumiko-san, do you think it will rain tomorrow? I’d like to do my laundry.\nFumiko: The forecast said it might rain from the afternoon. You’d better hang it out early in the morning.\nYến: I see. Then I’ll try getting up at six.\nFumiko: The barometer in the hall has dropped a little too, you know.\nYến: The barometer? I’ll have a look at it too.",
@@ -4157,7 +4157,7 @@ ICA.addUnit({
         {
           h:"Common mistakes",
           body:[
-            "**Model answer to Your turn 3.** [日本]{にほん}へ[行]{い}くなら、[温泉]{おんせん}に[入]{はい}ってみてください。[雨]{あめ}が[降]{ふ}るかもしれないから、[傘]{かさ}を[持]{も}っていったほうがいいですよ。 **Check yours:** なら takes up what your friend said · ～てみる is in hiragana · ～たほうがいい uses the た-form · the plain form comes before かもしれない.",
+            "**Model answer to Your turn 3.** [日本]{にほん}へ[行]{い}くなら、[温泉]{おんせん}に[入]{はい}ってみてください。[雨]{あめ}が[降]{ふ}るかもしれないから、[傘]{かさ}を[持]{も}っていったほうがいいですよ。 **Check yours.** なら takes up what your friend said, and ～てみる is in hiragana. ～たほうがいい uses the た-form, and the plain form comes before かもしれない.",
             {
               table:[
                 ["✗ Mistake", "✓ Correct", "Why"],
@@ -4311,7 +4311,7 @@ ICA.addUnit({
               "Write two things you have tried recently with ～てみました, and add how it was.",
               "Write one sentence with ～ようとしましたが、～ませんでした about something that didn’t work out.",
               "Model: [富士山]{ふじさん}に[登]{のぼ}ってみたいです。[新]{あたら}しいカフェに[行]{い}ってみました。おいしかったです。[毎朝]{まいあさ}[走]{はし}ろうとしましたが、できませんでした。",
-              "Check yours: ～てみる uses the て-form and みる in hiragana · ～ようとしました is for an attempt that didn’t work out."
+              "Check yours. ～てみる uses the て-form and みる in hiragana. ～ようとしました is for an attempt that didn’t work out."
             ],
             write:"…てみたいです。…てみました。…"
           },
@@ -4322,7 +4322,7 @@ ICA.addUnit({
               "Give each one piece of advice with ～たほうがいい and one with ～ないほうがいい.",
               "Rewrite one piece of advice for a teacher or a boss, softened with ～と[思]{おも}います or ～かもしれません.",
               "Model: [熱]{ねつ}があるなら、[早]{はや}く[寝]{ね}たほうがいいよ。[冷]{つめ}たい[物]{もの}は[飲]{の}まないほうがいいよ。 For a boss: [少]{すこ}し[休]{やす}んだほうがいいかもしれません。",
-              "Check yours: た-form + ほうがいい · ない-form + ほうがいい, never なかった · the advice for a boss is softened."
+              "Check yours. Use the た-form + ほうがいい, or the ない-form + ほうがいい, never なかった. The advice for a boss is softened."
             ],
             write:"…たほうがいいよ。…ないほうがいいよ。"
           }
@@ -4397,7 +4397,7 @@ ICA.addUnit({
       level:2,
       q:"Mariya tells Rodrigo about the beach. “On clear days, you can see Shiojima from here.” Which verb fits? 「[天気]{てんき}がいい[日]{ひ}は、ここから[潮島]{しおじま}が＿＿。」",
       options:[
-        {t:"[見]{み}られます", why:"見られる means you are able to watch because the situation allows it, like a film online. An island in view is 見える."},
+        {t:"[見]{み}られます", why:"見られる means you are able to watch because the situation allows it, like a movie online. An island in view is 見える."},
         {t:"[見]{み}えます", ok:true, why:"見える (be visible) is for what reaches your eyes on its own, without effort."},
         {t:"[見]{み}せます", why:"見せる means “show” something to someone."},
         {t:"[見]{み}ます", why:"見ます just means “look, watch”. It doesn’t say “can”."}
@@ -5900,7 +5900,7 @@ ICA.addUnit({
       id:"e3u6-q68",
       lesson:"e3u6-l10",
       level:2,
-      q:"Which is the natural way to give directions: “If you go straight on, there’s a bank on the right”?",
+      q:"Which is the natural way to give directions: “If you go straight ahead, there’s a bank on the right”?",
       options:[
         {t:"まっすぐ[行]{い}くと、[右]{みぎ}に[銀行]{ぎんこう}があります。", ok:true, why:"Directions are a typical use of と: the result follows naturally. ([行]{い}けば and [行]{い}ったら are also fine here, but they are not among the options.)"},
         {

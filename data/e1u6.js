@@ -59,7 +59,7 @@ ICA.addUnit({
       "Reports from governments and institutions, and many bulletins, belong to what researchers call {{grey-literature|gray literature}}. This is material published outside the usual commercial and journal channels. It is often very useful, especially for data, but it needs a careful reader.",
       {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e1u6a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">From overview to specialized research</text><rect class="d-sage" x="20" y="32" width="300" height="56" rx="6" stroke-width="2"/><text x="170" y="54" text-anchor="middle">新書 (shinsho)</text><text class="s" x="170" y="74" text-anchor="middle">For general readers · no peer review</text><path class="d-ink" d="M170,88 L170,106" stroke-width="2" marker-end="url(#e1u6a1)"/><rect class="d-gold" x="20" y="108" width="300" height="56" rx="6" stroke-width="2"/><text x="170" y="130" text-anchor="middle">白書 (hakusho)</text><text class="s" x="170" y="150" text-anchor="middle">Official data and policy · no peer review</text><path class="d-ink" d="M170,164 L170,182" stroke-width="2" marker-end="url(#e1u6a1)"/><rect class="d-soft" x="20" y="184" width="300" height="56" rx="6" stroke-width="2" stroke-dasharray="5 4"/><text x="170" y="206" text-anchor="middle">紀要 (kiyō)</text><text class="s" x="170" y="226" text-anchor="middle">University bulletins · review varies</text><path class="d-ink" d="M170,240 L170,258" stroke-width="2" marker-end="url(#e1u6a1)"/><rect class="d-lup" x="20" y="260" width="300" height="56" rx="6" stroke-width="2"/><text x="170" y="282" text-anchor="middle">学術雑誌の論文</text><text class="s" x="170" y="302" text-anchor="middle">Journal papers · usually peer-reviewed</text><text class="s" x="170" y="340" text-anchor="middle">Read down the ladder as your topic narrows</text></svg>', alt:"A ladder of four boxes from top to bottom. The top box is 新書 (for general readers, no peer review). Next is 白書 (official data and policy, no peer review). Next is 紀要 (university bulletins, review varies, drawn with a dashed border). The last box is journal papers (usually peer-reviewed). Arrows point down the ladder, with the note: read down the ladder as your topic gets narrower.", cap:"A common reading path. Start with a 新書 for a broad view, use 白書 for official data, then move to bulletin and journal papers as your question becomes more specific."}
     ]},
-    {h:"Where Japanese research lives", body:[
+    {h:"Where to find Japanese research", body:[
       "You find Japanese research the same way as research in any language: through databases and library catalogs (see {{academic-databases}} and {{search-strategy}} in Research Skills). Four free Japanese services do most of the work:",
       {table:[
         ["Service","Run by","What it finds"],
@@ -230,7 +230,7 @@ ICA.addUnit({
         "**“結果 and 結論 mean the same.”** 結果 is the results of one study; 結論 is what the author concludes from the whole paper.",
         "**“参考文献 is only for checking.”** It is also a list of further reading. Following references is one of the best ways to find more sources ({{citation-chasing}})."
       ]},
-      {key:"Read 要旨 → 目的 → 結論 → 図表 → 考察, and slow down only for the papers that matter."}
+      {key:"Read in this order: 要旨, 目的, 結論, 図表, then 考察. Slow down only for the papers that matter."}
     ]}
    ],
    try:[
@@ -316,7 +316,7 @@ ICA.addUnit({
         ["Function","Signposts","What comes next"],
         ["[添加]{てんか} adding","また、さらに、加えて、しかも","More in the same direction"],
         ["[逆接]{ぎゃくせつ} contrast","しかし、ところが、だが","Something against what you would expect, often the main point"],
-        ["[因果]{いんが} cause → result","そのため、したがって、よって","A result or a conclusion"],
+        ["[因果]{いんが} cause and result","そのため、したがって、よって","A result or a conclusion"],
         ["[言い換え]{いいかえ} restating","つまり、すなわち、言い換えれば","The same idea, more clearly or more exactly"],
         ["[例示]{れいじ} example","たとえば（例えば）","A concrete case"],
         ["[対比]{たいひ} comparison","一方、それに対して、他方","A second thing set against the first"],
@@ -461,7 +461,7 @@ ICA.addUnit({
       "A small set of prefixes and suffixes ([[kango-affix|kanji affixes]]) appears again and again. Learn them and many new words explain themselves:",
       {table:[
         ["Piece","Meaning","Examples"],
-        ["〜[化]{か}","becoming, making into (-isation)","[都市化]{としか} urbanization, [高齢化]{こうれいか} population aging, [可視化]{かしか} visualization"],
+        ["〜[化]{か}","becoming, making into (-ization)","[都市化]{としか} urbanization, [高齢化]{こうれいか} population aging, [可視化]{かしか} visualization"],
         ["〜[性]{せい}","quality, nature (-ity, -ness)","[可能性]{かのうせい} possibility, [重要性]{じゅうようせい} importance, [信頼性]{しんらいせい} reliability"],
         ["〜[的]{てき}","-ic, -al: relating to","[経済的]{けいざいてき} economic, [社会的]{しゃかいてき} social, [具体的]{ぐたいてき} concrete"],
         ["〜[率]{りつ}","rate, ratio","[失業率]{しつぎょうりつ} unemployment rate, [進学率]{しんがくりつ} rate of going on to higher education, [回答率]{かいとうりつ} response rate"],
@@ -485,7 +485,7 @@ ICA.addUnit({
       {table:[
         ["Noun use","Verb use","Meaning"],
         ["調査を行う","[調査]{ちょうさ}する","investigate, survey"],
-        ["分析を行う","[分析]{ぶんせき}する","analyse"],
+        ["分析を行う","[分析]{ぶんせき}する","analyze"],
         ["検討を加える","[検討]{けんとう}する","examine, consider"],
         ["～の増加が見られる","[増加]{ぞうか}する","increase"],
         ["～との指摘がある","[指摘]{してき}する","point out"],
@@ -842,7 +842,7 @@ ICA.addUnit({
         ["Local or institutional studies","紀要, theses in repositories"]
       ]},
       {h:"A reading order"},
-      "Overview first, then abstracts, then full texts for the few papers that matter. Within a paper: 要旨 → the purpose at the end of はじめに → おわりに → figures and tables → 考察 → 方法 if needed ({{japanese-paper-structure}}). Keep a growing list of key terms with readings."
+      "Overview first, then abstracts, then full texts for the few papers that matter. Within a paper, read the 要旨, then the purpose at the end of はじめに, then おわりに, then the figures and tables, then 考察, and 方法 only if needed ({{japanese-paper-structure}}). Keep a growing list of key terms with readings."
      ],
      pro:[
       "**Peer review is a signal, not a verdict.** A peer-reviewed paper can be weak, and a well-argued 紀要 paper can be valuable. Judge the method and evidence ({{critical-appraisal}}), and note what kind of checking the text has had when you decide how much to rest on it.",
@@ -873,7 +873,7 @@ ICA.addUnit({
         "**参考文献**: works cited."
       ]},
       "The writer calls the paper 本稿 (“this paper”), the study 本研究 (“this study”) and themselves 筆者 (“the author”).",
-      {key:"Read 要旨 → purpose → conclusion first; slow down only for papers that matter."}
+      {key:"Read the 要旨, the purpose and the conclusion first. Slow down only for papers that matter."}
      ],
      builder:[
       {h:"Phrases that mark each part"},
@@ -984,7 +984,7 @@ ICA.addUnit({
       {h:"How the pieces behave"},
       "〜的 words work like な-adjectives (経済的な影響, 経済的に). 〜性, 〜率 and 〜者 make nouns. Many 〜化 words take する or が進む (高齢化が進む).",
       {h:"漢語 + する"},
-      "Many 漢語 nouns become verbs with する (漢語サ変動詞): 調査する, 分析する, 検討する, 増加する, 指摘する, 示唆する. Papers switch between noun and verb: 調査を行った = 調査した; ～の増加が見られる ≈ ～が増加している. Watch for passives: 指摘されている (“has been pointed out”), 示唆される (“is suggested”). Words for things and people, and 〜性 and 〜的 words, don’t take する.",
+      "Many 漢語 nouns become verbs with する (漢語サ変動詞): 調査する, 分析する, 検討する, 増加する, 指摘する, 示唆する. Papers switch between noun and verb: 調査を行った means the same as 調査した, and ～の増加が見られる is close to ～が増加している. Watch for passives: 指摘されている (“has been pointed out”), 示唆される (“is suggested”). Words for things and people, and 〜性 and 〜的 words, don’t take する.",
       {h:"Compound particles"},
       {table:[
         ["Particle","Meaning"],
@@ -1002,7 +1002,7 @@ ICA.addUnit({
      pro:[
       "**Lexical, not logical.** Which negative prefix a word takes is fixed: 不正確 but 非公式, 無関係, 未完成. Guessing is for comprehension; for writing, use attested words and check a dictionary or corpus.",
       "**False friends.** 非常勤 (part-time post) is 非 + 常勤, but 非常口 (emergency exit) is 非常 + 口, and 非常に means “very”. If a guess doesn’t fit the context, the split is probably wrong.",
-      "**Readings.** Suffix readings are usually stable (率 = りつ for “rate”), but the same kanji may read differently in other words (引率 いんそつ, 軽率 けいそつ), and some words have two accepted readings (出生率: しゅっしょうりつ, しゅっせいりつ). Follow your field’s usage.",
+      "**Readings.** Suffix readings are usually stable (率 is read りつ when it means “rate”), but the same kanji may read differently in other words (引率 いんそつ, 軽率 けいそつ), and some words have two accepted readings (出生率: しゅっしょうりつ, しゅっせいりつ). Follow your field’s usage.",
       "**Nominal style.** Academic Japanese often turns verbs into nouns (～の増加, ～の検討) and chains them with の and compound particles. Long chains are harder to read; Japanese writing guides themselves advise keeping sentences short. When a phrase resists you, rewrite it as a sentence with a verb: 外国人住民の情報入手 → 外国人住民が情報を入手する.",
       "**Kanji density as a signal.** Sections dense with 漢語 (方法, 結果) often contain fixed technical terms; sections with more kana (はじめに, 考察) often carry the argument. Budget your dictionary time accordingly."
      ]

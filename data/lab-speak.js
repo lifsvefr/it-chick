@@ -66,7 +66,7 @@ window.SPEAK_TOPICS = [
 "The best way to learn a new song",
 "Why people keep diaries",
 "How to keep shoes in good condition",
-"What makes a holiday relaxing",
+"What makes a vacation relaxing",
 "Why some animals sleep through the winter",
 "How to set up a simple budget for groceries",
 "Explain how to fold a paper airplane",

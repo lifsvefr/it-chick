@@ -46,7 +46,7 @@ ICA.addUnit({
       {h:"Fresh eyes", body:[
         "Why is it hard to see the problems in your own draft? When you reread it, you already know what you meant, so your mind fills in what is missing. A reader can’t do that.",
         "To revise well, you need **[[fresh-eyes|fresh eyes]]**: a way to read your draft as if someone else wrote it.",
-        {list:["**Take a break.** Ten minutes helps with an email. A night helps with a report or an application.","**Change the form.** Print it, make the text bigger, or read it on a different screen. A new look makes the words less familiar.","**Listen to it.** Read it aloud, or let the Writing Lab’s Read aloud tool read it to you (lesson 3).","**Be the reader.** Imagine the real reader opening it. What do they want to know first? Where would they stop reading?"]},
+        {list:["**Take a break.** A short break helps with an email. A night helps with a report or an application.","**Change the form.** Print it, make the text bigger, or read it on a different screen. A new look makes the words less familiar.","**Listen to it.** Read it aloud, or let the Writing Lab’s Read aloud tool read it to you (lesson 3).","**Be the reader.** Imagine the real reader opening it. What do they want to know first? Where would they stop reading?"]},
         {tip:"If you can’t take a break, change the form. Even moving from a laptop to a phone screen helps you see the draft differently."}
       ]},
       {h:"Five revision questions", body:[
@@ -59,7 +59,7 @@ ICA.addUnit({
         "Noor runs a book club. Here is her first draft, and the same email after she revised it. She hasn’t edited or proofread it yet.",
         {ex:"Hi all,\n\nAs you know, the book club has been meeting at the library for three years now, and it has been a great place for us. Lots of us have said how much we like it there.\n\nUnfortunately the library is closing for repairs. The library has told us it is closing for repairs. So we need a new place.\n\nAnyway, my apartment is free. Let me know.\n\nNoor", label:"Before: a first draft"},
         {ex:"Hi all,\n\nOur next meeting, on Thursday, May 14, at 7 p.m., will be at my apartment, because the library is closed for repairs until June.\n\nCan you come? Please reply by Monday so I know how many chairs to borrow. I’ll send my address to everyone who replies.\n\nNoor", label:"After: revised (not yet edited)"},
-        {list:["**Purpose:** the first draft never said what members should do. The revision asks them to reply by Monday.","**Content added:** the date, the time and how long the library is closed. Members would ask about all three.","**Content cut:** the history of the club, and the sentence about repairs that repeats the one before it.","**Order:** the news (where we meet next) moved to the first sentence."]},
+        {list:["**Purpose:** the first draft never said what members should do. The revision asks them to reply by Monday.","**Content added:** she added the date, the time and how long the library is closed. Members would ask about all three.","**Content cut:** she cut the history of the club, and the sentence about repairs that repeats the one before it.","**Order:** the news (where we meet next) moved to the first sentence."]},
         "None of these changes is about commas or spelling. Those come later."
       ]},
       {h:"Diagnose a draft", body:[
@@ -69,12 +69,12 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ex:"Purpose: after reading this, staff will park on Hill Street on the right days.\nReader: clinic staff who drive. They will ask: which days? from what time?\nContent: missing the exact days and times. Extra: the weather, and the history of the painting company.\nOrder: the action (park on Hill Street) is in paragraph 3, and the dates are in the last line.\nParagraphs: paragraph 2 does no job for the reader.\n\nRevision plan:\n1. Find out the exact days and times. Put them in the subject line and the first sentence.\n2. Put the action first: park on Hill Street.\n3. Cut the weather and the history.", label:"A model diagnosis and plan"},
+        {ex:"Purpose: after reading this, staff will park on Hill Street on the right days.\nReader: the readers are clinic staff who drive. They will ask which days, and from what time.\nContent: the exact days and times are missing. The weather and the history of the painting company are extra.\nOrder: the action (park on Hill Street) is in paragraph 3, and the dates are in the last line.\nParagraphs: paragraph 2 does no job for the reader.\n\nRevision plan:\n1. Find out the exact days and times. Put them in the subject line and the first sentence.\n2. Put the action first: park on Hill Street.\n3. Cut the weather and the history.", label:"A model diagnosis and plan"},
         "The plan starts with finding a missing fact. Revising often sends you back to planning, and that is normal."
       ]},
       {h:"How much revision?", body:[
         "Not every text needs every question. Match the time to the stakes: what happens if the text fails?",
-        {table:[["The text","Stakes","Revision"],["A chat message to a friend","Low","Reread once: is the point clear?"],["An email to a coworker","Medium","Purpose and first lines; names and dates"],["A request to a manager or a company","Medium to high","All five questions, then edit"],["An application, a report or a public notice","High","All five questions, a break, then a second reader (lesson 4)"]]},
+        {table:[["The text","Stakes","Revision"],["A chat message to a friend","Low","Reread once: is the point clear?"],["An email to a coworker","Medium","Check the purpose and first lines, then names and dates"],["A request to a manager or a company","Medium to high","All five questions, then edit"],["An application, a report or a public notice","High","All five questions, a break, then a second reader (lesson 4)"]]},
         "When time is short, ask the questions in order and stop when time runs out. The first questions matter most. A message with a clear point and one typo works better than a polished message with no point."
       ]},
       {h:"Revise one of your own", body:[
@@ -115,7 +115,7 @@ ICA.addUnit({
         {t:"The email never says what the reader should do", b:0, why:"A missing purpose or request is a problem with the whole text."},
         {t:"A paragraph about the club’s history doesn’t help the reader", b:0, why:"Cutting content that doesn’t serve the purpose is revising."},
         {t:"One 40-word sentence is hard to follow", b:1, why:"Splitting or shortening a sentence is editing."},
-        {t:"A thank-you note sounds cold", b:1, why:"Tone comes from word choice and sentences: edit it."},
+        {t:"A thank-you note sounds cold", b:1, why:"Tone comes from word choice and sentences, so it is an editing job."},
         {t:"The date says Tuesday in one line and Wednesday in another", b:2, why:"A detail that is wrong is a proofreading catch."},
         {t:"“Recieve” is misspelled", b:2, why:"Spelling is checked last, while proofreading."}]},
       {id:"w1u6-l1-x2", after:2, type:"mcq", q:"Ivan must send a report in 30 minutes, so he can’t take a long break. What will give him the freshest view of his draft?", options:[
@@ -128,7 +128,7 @@ ICA.addUnit({
         {t:"Reader: what do they know and need?", why:"The reader decides what the text must include."},
         {t:"Content: is anything missing, extra or wrong?", why:"Now you can judge each part against the purpose and the reader."},
         {t:"Order: is the point first?", why:"Once the content is right, put it in the reader’s order."},
-        {t:"Paragraphs: does each do one job?", why:"The smallest of the big questions, just before editing."}]},
+        {t:"Paragraphs: does each do one job?", why:"It is the smallest of the big questions, and it comes just before editing."}]},
       {id:"w1u6-l1-x4", after:3, type:"mcq", q:"Which statement about revising is true?", options:[
         {t:"Revising means fixing spelling and grammar mistakes", why:"That is proofreading. Revising looks at the whole text."},
         {t:"Revising can mean adding, cutting or moving whole parts", ok:true, why:"Revising means seeing the text again and changing what it says and in what order."},
@@ -136,37 +136,37 @@ ICA.addUnit({
         {t:"You should revise each sentence before you write the next one", why:"That stops the draft. Revise after you have a whole draft."}]},
       {id:"w1u6-l1-x5", after:4, type:"mcq", q:"In Noor’s book club email, which change is a **revision**, not an edit?", options:[
         {t:"Adding the date and time of the next meeting", ok:true, why:"Adding missing content is revising."},
-        {t:"Changing “Lots of us” to “Many of us”", why:"One word for another is editing."},
+        {t:"Changing “Lots of us” to “Many of us”", why:"Changing one word for another is editing."},
         {t:"Adding a comma after “Unfortunately”", why:"A comma is a proofreading or editing change."},
         {t:"Replacing “Anyway” with “So” at the start of the last paragraph", why:"Changing a linking word is editing."}]},
       {id:"w1u6-l1-x6", after:3, type:"spot", q:"Lena writes to her building manager. Tap the problems that **revising** should fix. (Spelling comes later.)", ask:"needs revising", parts:[
         "Hi Mr. Bauer, ",
-        {t:"I have lived on Pine Street since 2009 and I love the area.", flag:true, why:"History the reader doesn’t need for this message. Cut it while revising."},
+        {t:"I have lived on Pine Street since 2009 and I love the area.", flag:true, why:"This is history the reader doesn’t need for this message. Cut it while revising."},
         " ",
-        {t:"Teh streetlight", flag:false, why:"A typo. Fix it while proofreading, not revising."},
+        {t:"Teh streetlight", flag:false, why:"This is a typo. Fix it while proofreading, not revising."},
         " outside number 14 has been out ",
-        {t:"since Monday", flag:false, why:"A useful fact: keep it."},
+        {t:"since Monday", flag:false, why:"This is a useful fact, so keep it."},
         ". ",
-        {t:"My neighbor’s cat had kittens last week.", flag:true, why:"Off the topic. Revising cuts what doesn’t serve the purpose."},
+        {t:"My neighbor’s cat had kittens last week.", flag:true, why:"It is off the topic. Revising cuts what doesn’t serve the purpose."},
         " ",
         {t:"Anyway, just thought you should know.", flag:true, why:"The message ends with no request. Revising adds what the reader should do."},
         " ",
-        {t:"Thanks, Lena", flag:false, why:"A normal sign-off."}]},
+        {t:"Thanks, Lena", flag:false, why:"This is a normal sign-off."}]},
       {id:"w1u6-l1-x7", after:7, type:"mcq", q:"Mina has five minutes before she sends an email to her landlord. What should she check first?", options:[
         {t:"That every comma is in the right place", why:"Commas matter less than a clear point."},
         {t:"That the email uses varied vocabulary", why:"Variety doesn’t help if the request is unclear."},
-        {t:"That the sign-off is formal enough", why:"A small point. Start with the purpose."},
+        {t:"That the sign-off is formal enough", why:"That is a small point. Start with the purpose."},
         {t:"That the request is clear in the first lines", ok:true, why:"With little time, ask the first questions first: purpose and point."}]},
       {id:"w1u6-l1-x8", after:7, type:"match", q:"Match each text with a sensible amount of revision.", pairs:[
-        ["A chat message to a friend","Reread once: is the point clear?","Low stakes: a quick check is enough."],
-        ["An email to a coworker","Check the purpose, first lines, names and dates","Medium stakes: a short check."],
-        ["A job application","All five questions, a break and a second reader","High stakes: worth the time."]]}
+        ["A chat message to a friend","Reread once: is the point clear?","The stakes are low, so a quick check is enough."],
+        ["An email to a coworker","Check the purpose and first lines, then names and dates","The stakes are medium, so a short check is enough."],
+        ["A job application","All five questions, a break and a second reader","The stakes are high, so the extra time is worth it."]]}
     ],
     apply:{intro:"Use the revision questions on something you really need to write this week. You can do it at any time and come back to the lesson later.", tasks:[
       {t:"Revise before you send", how:["Choose one real email or message you need to send.","Write it, then take a short break or change the form.","Ask the five revision questions. Make the biggest change first.","Don’t paste private or work-confidential text into online tools while you practice."]},
       {t:"Diagnose a text around you", how:["Find a notice, a long message or a web page that is hard to use.","Write the five answers and a three-line revision plan. You don’t need to send it."]},
       {t:"Reflect", how:["Which revision question found the most problems?","Did your revision add, cut or move anything, or only change words?"]}
-    ], proof:"Your starting request to Sam in the Writing Lab. A diagnosis and a revision plan. One of your own texts, with its biggest change made. A revised chat message."},
+    ], proof:"Your starting request to Sam in the Writing Lab, a diagnosis and a revision plan, one of your own texts with its biggest change made, and a revised chat message."},
     read:[{book:"wordcrw", where:"“Revising”: “Higher Order Concerns”", note:"The big things to check first, before sentences and spelling."},{book:"twe2", where:"Section 3.5 “Revision Strategies”"}],
     sources:[{t:"The Word on College Reading and Writing: Higher Order Concerns", url:"https://openoregon.pressbooks.pub/wrd/chapter/higher-order-concerns/"}]
   },
@@ -200,17 +200,17 @@ ICA.addUnit({
         "Models are at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ol:["Please read the attached document. (“attached” said it twice)","The vote was unanimous. (an outcome is always final, and unanimous can’t be partly so)","To join, fill out the form. (“in order to” → “to”; “you need to” can be cut from an instruction)","We will meet at 3 p.m. (“3 p.m.” is already in the afternoon)","The café is closed on Mondays. (the sentence is important without saying so)","Could you send me the file? (“just,” “quickly” and “maybe” only soften; the question form is polite enough)"]},
+        {ol:["Please read the attached document. (“attached” said it twice)","The vote was unanimous. (an outcome is always final, and unanimous can’t be partly so)","To join, fill out the form. (“in order to” becomes “to”; “you need to” can be cut from an instruction)","We will meet at 3 p.m. (“3 p.m.” is already in the afternoon)","The café is closed on Mondays. (the sentence is important without saying so)","Could you send me the file? (“just,” “quickly” and “maybe” only soften; the question form is polite enough)"]},
         "Your versions may differ a little. Check that each one keeps the full meaning and still sounds polite."
       ]},
       {h:"Cut bigger: sentences and paragraphs", body:[
         "After single words, look at whole sentences and paragraphs. These cuts save the most words.",
-        {list:["**Repeats.** A sentence that says again what the last one said (“As mentioned above…”).","**The obvious.** “Email is an important way to communicate at work.” The reader knows.","**Parts that don’t serve the purpose.** The history of the club in an email about the next meeting."]},
+        {list:["**Repeats.** Cut a sentence that says again what the last one said (“As mentioned above…”).","**The obvious.** Cut a sentence such as “Email is an important way to communicate at work.” The reader already knows it.","**Parts that don’t serve the purpose.** Cut the history of the club from an email about the next meeting."]},
         "Cutting a sentence you like can be hard. Keep a scraps file: paste what you cut there. You can use it later, and you rarely will.",
         "The novelist Stephen King describes a rule in his book *On Writing* (2000). He learned it from an editor’s note early in his career: the second draft is the first draft minus 10%. It is a rough target, not a law. But it makes you look for the weakest parts."
       ]},
       {h:"What not to cut", body:[
-        "Some words look extra but do a job. Keep:",
+        "Some words look extra but do a job. Keep these:",
         {list:["**Polite words:** please, thanks, a short greeting.","**Honest hedges:** “may,” “about,” “usually,” when you really are not sure.","**What a new reader needs:** a full date, a name, a reason.","**Linking words:** because, so, however. They show how ideas connect.","**Examples** that make an idea clear."]},
         {ex:"Elevator broken. Stairs till Fri.", label:"Cut too far"},
         "This reads like a telegram. Readers must rebuild the grammar, which is harder for anyone reading in a second language. It also lost “should,” so a guess now reads as a promise."
@@ -219,7 +219,7 @@ ICA.addUnit({
         {h:"Your turn 2"},
         {lab:"write", tool:"cut", task:"w1u6-l2-s2", textLabel:"Your brief", t:"Your turn 2: cut 10% from your own text",
          prompt:"Bring in a text you wrote (at least 150 words) and tap ☆ Save a version before you cut. Tap Start the challenge to see a target of 10% fewer words. Reach it without losing anything the reader needs.",
-         text:"**Cut 10% from your own text.**\n\nUse a text of at least 150 words that you wrote: your place piece from Unit 1, your text from lesson 1, or a real email or post. Nothing private or confidential.\n\n1. Tap **Bring in a draft** and pick one, for example “Final task: a place you know” (Unit 1 · Lesson 5) or “Your turn 2: revise one of your own” (Unit 6 · Lesson 1). For a real email or post, paste it instead.\n2. Tap **☆ Save a version**, so you keep the text as it is. Then tap **Start the challenge**.\n3. Cut in this order: whole sentences or paragraphs that don’t serve the purpose; then repeats; then filler phrases, redundant pairs, redundant modifiers and stacked hedges.\n4. Stop at the target, or go a little further if the text keeps getting better.\n5. Read the new version once. Is every fact the reader needs still there? The tool can’t know that; only you can. Put back anything you need.",
+         text:"**Cut 10% from your own text.**\n\nUse a text of at least 150 words that you wrote: your place piece from Unit 1, your text from lesson 1, or a real email or post. Don’t use anything private or confidential.\n\n1. Tap **Bring in a draft** and pick one, for example “Final task: a place you know” (Unit 1 · Lesson 5) or “Your turn 2: revise one of your own” (Unit 6 · Lesson 1). For a real email or post, paste it instead.\n2. Tap **☆ Save a version**, so you keep the text as it is. Then tap **Start the challenge**.\n3. Cut in this order: whole sentences or paragraphs that don’t serve the purpose; then repeats; then filler phrases, redundant pairs, redundant modifiers and stacked hedges.\n4. Stop at the target, or go a little further if the text keeps getting better.\n5. Read the new version once. Is every fact the reader needs still there? The tool can’t know that; only you can. Put back anything you need.",
          rubric:["I saved a version before cutting","The new version has at least 10% fewer words","I cut at least one whole sentence, not only single words","I read it again: every fact the reader needs is still there","It still sounds like me, and polite where it should be"]},
         "Notes for checking are at the start of the next part."
       ]},
@@ -245,7 +245,7 @@ ICA.addUnit({
     ],
     try:[
       {id:"w1u6-l2-x1", after:1, type:"match", q:"Match each filler phrase with a shorter word.", pairs:[
-        ["due to the fact that","because","Five words doing the job of one."],
+        ["due to the fact that","because","It is five words doing the job of one."],
         ["in order to","to","“In order” adds nothing."],
         ["at this point in time","now","One word says it."],
         ["in the event that","if","“If” is shorter and clearer."]]},
@@ -256,7 +256,7 @@ ICA.addUnit({
         {t:"a red car", why:"“Red” tells you something new about the car."}]},
       {id:"w1u6-l2-x3", after:1, type:"spot", q:"Tap the words that can be cut without losing any meaning.", ask:"can be cut", parts:[
         "We ",
-        {t:"will", flag:false, why:"It shows the future: keep it."},
+        {t:"will", flag:false, why:"It shows the future, so keep it."},
         " meet ",
         {t:"together", flag:true, why:"People who meet are already together."},
         " at noon ",
@@ -266,7 +266,7 @@ ICA.addUnit({
         " for the ",
         {t:"spring", flag:false, why:"It says which fair."},
         " fair. ",
-        {t:"Please", flag:false, why:"A polite word that does a job."},
+        {t:"Please", flag:false, why:"It is a polite word that does a job."},
         " reply ",
         {t:"back", flag:true, why:"To reply is already to answer back."},
         " by Wednesday."]},
@@ -276,20 +276,20 @@ ICA.addUnit({
         {t:"Cutting matters only in very long texts", why:"Short messages benefit too: the point is easier to find."},
         {t:"Cutting means removing the words that do no job for the reader", ok:true, why:"Concision keeps everything the reader needs and removes the rest."}]},
       {id:"w1u6-l2-x5", after:6, type:"mcq", q:"Which cut went too far?", options:[
-        {t:"“In order to save time” → “To save time”", why:"A good cut: “in order” added nothing."},
-        {t:"“Each and every member of the club” → “Every member of the club”", why:"A good cut: a redundant pair became one word."},
+        {t:"“In order to save time” → “To save time”", why:"This is a good cut, because “in order” added nothing."},
+        {t:"“Each and every member of the club” → “Every member of the club”", why:"This is a good cut: a redundant pair became one word."},
         {t:"“The results may show a link” → “The results show a link”", ok:true, why:"The hedge was honest. Now a possibility reads as a fact."},
-        {t:"“At this point in time” → “Now”", why:"A good cut: four words became one."}]},
+        {t:"“At this point in time” → “Now”", why:"This is a good cut: four words became one."}]},
       {id:"w1u6-l2-x6", after:6, type:"sort", q:"Cut it or keep it?", buckets:["Cut it","Keep it"], items:[
-        {t:"“I am writing to let you know that” at the start of an email", b:0, why:"Throat-clearing: start with the point."},
-        {t:"“Please” in a request to a coworker", b:1, why:"A polite word that keeps the tone friendly."},
-        {t:"“may” in “The repair may take longer,” when you aren’t sure", b:1, why:"An honest hedge."},
-        {t:"“each and every”", b:0, why:"A redundant pair: “each” or “every” is enough."},
+        {t:"“I am writing to let you know that” at the start of an email", b:0, why:"It is throat-clearing, so start with the point instead."},
+        {t:"“Please” in a request to a coworker", b:1, why:"It is a polite word that keeps the tone friendly."},
+        {t:"“may” in “The repair may take longer,” when you aren’t sure", b:1, why:"This is an honest hedge."},
+        {t:"“each and every”", b:0, why:"It is a redundant pair: “each” or “every” is enough."},
         {t:"“because the room is booked,” the reason for a change", b:1, why:"Readers want to know why."},
         {t:"“As I said above,” before a repeat", b:0, why:"Cut the repeat, and the phrase goes with it."}]},
       {id:"w1u6-l2-x7", after:5, type:"mcq", q:"Abebe’s two-page report repeats its main finding in paragraphs 2, 4 and 6. What is the biggest cut he can make?", options:[
-        {t:"Remove the filler phrases from paragraph 2", why:"Useful, but it saves only a few words."},
-        {t:"Shorten the title by two words", why:"A tiny change. The repeats are the big problem."},
+        {t:"Remove the filler phrases from paragraph 2", why:"It is useful, but it saves only a few words."},
+        {t:"Shorten the title by two words", why:"That is a tiny change. The repeats are the big problem."},
         {t:"Replace the long words with short ones", why:"That edits sentences; the repeated content is still there."},
         {t:"Keep the finding once, where it helps most, and cut the repeats", ok:true, why:"Cutting whole repeated parts saves the most words."}]},
       {id:"w1u6-l2-x8", after:5, type:"number", q:"Hyun-woo’s email is 240 words long. He wants to cut 10%. How many words should the new version have, at most?", answer:216, tol:0, unit:"words", why:"10% of 240 is 24. 240 − 24 = 216 words.", wrongs:[{v:24, tol:0, why:"24 is the number of words to cut. The new length is 240 − 24."},{v:230, tol:0, why:"That cuts only 10 words. 10% of 240 is 24."}]}
@@ -311,7 +311,7 @@ ICA.addUnit({
       {h:"Why your own errors hide", body:[
         {lead:"In your own writing, you see what you meant to write, not always what is there."},
         "When you read, your mind predicts the next words. In a text you wrote, it predicts very well, because it knows the message already. So it slides over a missing word, a doubled “the” or “form” typed for “from.”",
-        "This happens to professional writers too. The answer is not to read harder, but to read differently: aloud, slowly, in a new form, and one kind of error at a time. That is this lesson."
+        "This happens to professional writers too. The answer is not to read harder, but to read differently: aloud, slowly, in a new form, and one kind of error at a time. This lesson shows how."
       ]},
       {h:"Read it aloud", body:[
         "A **[[read-aloud-check|read-aloud check]]** catches problems that silent reading misses:",
@@ -327,13 +327,13 @@ ICA.addUnit({
         "If your device has no voice, read the text aloud yourself, slowly. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ex:"“I wanted to ask if you could approve a standing desk for me from this year’s equipment budget which closes on the 30th so it would need to be approved before then if that is possible. [!]”\n\nThe voice runs out of breath: one sentence, 36 words.\nFixed: “Could you approve a standing desk for me from this year’s equipment budget? The budget closes on the 30th.”\n\n“Two people in on my team already use one. [!]”\nAn extra word: “in.”\nFixed: “Two people on my team already use one.”", label:"A model: marks in one learner’s draft"},
+        {ex:"“I wanted to ask if you could approve a standing desk for me from this year’s equipment budget which closes on the 30th so it would need to be approved before then if that is possible. [!]”\n\nThe voice runs out of breath: it is one sentence of 36 words.\nFixed: “Could you approve a standing desk for me from this year’s equipment budget? The budget closes on the 30th.”\n\n“Two people in on my team already use one. [!]”\nThere is an extra word: “in.”\nFixed: “Two people on my team already use one.”", label:"A model: marks in one learner’s draft"},
         "Most people find one long sentence and one small slip. If you found none, try a slower speed, or read it aloud yourself."
       ]},
       {h:"Proofread in passes", body:[
         "**Proofreading** is the last check, for surface errors. It works best in **[[proofreading-pass|passes]]**: read the text several times, and look for one kind of error each time. When you look for everything at once, you see less.",
         {fig:'<svg viewBox="0 0 340 236"><rect class="d-lup" x="20" y="6" width="300" height="38" rx="8" stroke-width="2"/><text x="32" y="30" font-weight="bold">1</text><text x="56" y="30">Names, numbers, dates, days</text><rect class="d-lup" x="20" y="52" width="300" height="38" rx="8" stroke-width="2"/><text x="32" y="76" font-weight="bold">2</text><text x="56" y="76">Missing and doubled words</text><rect class="d-gold" x="20" y="98" width="300" height="38" rx="8" stroke-width="2"/><text x="32" y="122" font-weight="bold">3</text><text x="56" y="122">Spelling and look-alike words</text><rect class="d-gold" x="20" y="144" width="300" height="38" rx="8" stroke-width="2"/><text x="32" y="168" font-weight="bold">4</text><text x="56" y="168">Punctuation and format</text><rect class="d-sage" x="20" y="190" width="300" height="38" rx="8" stroke-width="2"/><text x="32" y="214" font-weight="bold">5</text><text x="56" y="214">Links, files, who it goes to</text></svg>', alt:"Five passes, one per row. 1: names, numbers, dates and days. 2: missing and doubled words. 3: spelling and look-alike words. 4: punctuation and format. 5: links, files and who it goes to.", cap:"Five proofreading passes. A short message may need only passes 1, 2 and 5."},
-        {list:["**Pass 1:** check names, numbers and dates against the source. Does the day match the date?","**Pass 2:** read aloud, for missing and doubled words.","**Pass 3:** read slowly for spelling. Point at each word, or read the last sentence first, so you see words instead of the story.","**Pass 4:** punctuation, capitals, spacing, headings.","**Pass 5:** before you send: does the link work, is the file attached, and is it going to the right people?"]},
+        {list:["**Pass 1:** check names, numbers and dates against the source. Does the day match the date?","**Pass 2:** read aloud, for missing and doubled words.","**Pass 3:** read slowly for spelling. Point at each word, or read the last sentence first, so you see words instead of the story.","**Pass 4:** check punctuation, capitals, spacing and headings.","**Pass 5:** before you send: does the link work, is the file attached, and is it going to the right people?"]},
         {tip:"Change the form before you proofread: a bigger font, a printout or another screen. A new look makes old errors visible."}
       ]},
       {h:"What spell-checkers miss", body:[
@@ -356,7 +356,7 @@ ICA.addUnit({
         "Everyone makes the same few mistakes again and again. A **[[personal-error-list|personal error list]]** records yours. Take them from feedback, from a checker’s marks and from errors you find yourself. Then check for them on purpose, for example with Find (often [[kbd:Ctrl]] + [[kbd:F]], or [[kbd:Cmd]] + [[kbd:F]] on a Mac).",
         "Writers whose first language isn’t English often have patterns linked to their first language, such as articles (*a, an, the*) or the plural *-s*. These are normal and easy to check once you know them. For more on error lists, see {{editing-proofreading}}.",
         "An **[[editing-checklist|editing checklist]]** puts it all in one short list: your revision questions, your editing points and your own errors, from big to small.",
-        {ex:"1. Purpose: can I finish “After reading this, my reader will…”?\n2. Point and request in the first two lines?\n3. Anything missing, extra or out of order?\n4. Cut: repeats, filler, stacked hedges.\n5. Read aloud: long sentences, missing words.\n6. My errors: a/the, its/it’s, “informations.”\n7. Names, numbers, dates and days.\n8. Link, attachment, who it goes to.", label:"A model checklist", mono:true}
+        {ex:"1. Can I finish “After reading this, my reader will…”?\n2. Are the point and the request in the first two lines?\n3. Is anything missing, extra or out of order?\n4. Did I cut repeats, filler and stacked hedges?\n5. Did I read it aloud to find long sentences and missing words?\n6. Did I check my own errors: “a” and “the,” “its” and “it’s,” and “informations”?\n7. Are the names, numbers, dates and days right?\n8. Does the link work, is the file attached, and is it going to the right people?", label:"A model checklist", mono:true}
       ]},
       {h:"Write your checklist", body:[
         "Keep a checklist short, six to ten lines, so you really use it. If your workplace or school has a [[style-guide|style guide]], add its main rules. For house style, see {{style-guides-house-style}}.",
@@ -366,7 +366,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 3", body:[
         {ex:"My errors:\n- I forget “the” before groups (“the committee”).\n- I write “informations” and “advices.”\n- I start too many sentences with “So.”\n- In emails, I forget the attachment.", label:"A model: the personal part of a checklist", mono:true},
-        "Each line is something the writer can search for or check in seconds. “Check grammar” is too general to use; “a/the before groups” is exact.",
+        "Each line is something the writer can search for or check in seconds. “Check grammar” is too general to use; “I forget ‘the’ before groups” is exact.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Proofreading in your head, quickly","Read aloud, slowly"],["Looking for every error at once","One kind of error per pass"],["Trusting the spell-checker","Check look-alike words and names yourself"],["A checklist of 30 lines","Six to ten lines you really use"],["Proofreading before revising","Revise first; proofread last"]]}
       ]},
@@ -377,7 +377,7 @@ ICA.addUnit({
     try:[
       {id:"w1u6-l3-x1", after:1, type:"mcq", q:"Which problem is a read-aloud check **least** likely to catch?", options:[
         {t:"A missing word in the middle of a sentence", why:"Saying each word aloud makes a gap easy to hear."},
-        {t:"A sentence too long to say in one breath", why:"You run out of breath: a clear sign."},
+        {t:"A sentence too long to say in one breath", why:"If you run out of breath, that is a clear sign."},
         {t:"A wrong phone number", ok:true, why:"A wrong number sounds fine aloud. Check numbers against the source."},
         {t:"The same word twice in two lines", why:"Repeats are easy to hear."}]},
       {id:"w1u6-l3-x2", after:4, type:"mcq", q:"Why does proofreading work better in passes?", options:[
@@ -389,15 +389,15 @@ ICA.addUnit({
         "Please bring ",
         {t:"you", flag:true, why:"It should be “your.”"},
         " ",
-        {t:"ID card", flag:false, why:"Correct."},
+        {t:"ID card", flag:false, why:"This one is correct."},
         " to the front desk. ",
-        {t:"It’s", flag:false, why:"Correct: “It is open.”"},
+        {t:"It’s", flag:false, why:"This is correct: “It is open.”"},
         " open ",
         {t:"form", flag:true, why:"It should be “from.”"},
         " 8 a.m. to 6 p.m. ",
         {t:"Their", flag:true, why:"It should be “There.”"},
         " is parking ",
-        {t:"behind", flag:false, why:"Correct."},
+        {t:"behind", flag:false, why:"This one is correct."},
         " the building."]},
       {id:"w1u6-l3-x4", after:5, type:"mcq", q:"Pita types the name “Siosaia” in an email on his phone, and it becomes “Sisal.” What caused this?", options:[
         {t:"The spell-checker found a spelling mistake", why:"A spell-checker marks a word; it doesn’t usually replace it as you type."},
@@ -408,19 +408,19 @@ ICA.addUnit({
         ["“Wednesday” in one line, “Thursday” in another","Names, numbers, dates and days","Check every day and date against the others."],
         ["“in the the hall”","Missing and doubled words","Reading aloud makes doubles easy to hear."],
         ["“there” for “their”","Spelling and look-alike words","Read slowly, word by word."],
-        ["A file you forgot to attach","Links, files, who it goes to","The last check before you send."]]},
+        ["A file you forgot to attach","Links, files and who it goes to","This is the last check before you send."]]},
       {id:"w1u6-l3-x6", after:4, type:"mcq", q:"Which helps you see the typos in your own text?", options:[
         {t:"Reading the last sentence first, then the one before", ok:true, why:"You see sentences and words, not the story you already know."},
         {t:"Reading a little faster, so you keep your focus", why:"Speed makes your mind fill the gaps."},
         {t:"Reading in the same font and size you wrote it in", why:"The familiar look hides errors."},
         {t:"Reading it only once, very carefully", why:"One careful read misses more than several narrow passes."}]},
       {id:"w1u6-l3-x7", after:8, type:"sort", q:"Is each checklist line a revision question or a proofreading check?", buckets:["Revision question","Proofreading check"], items:[
-        {t:"Is the request in the first two lines?", b:0, why:"About the point and the order: revise."},
-        {t:"Is anything missing for this reader?", b:0, why:"About content: revise."},
-        {t:"Does each paragraph do one job?", b:0, why:"About the shape: revise."},
-        {t:"Do the days match the dates?", b:1, why:"A detail check: proofread."},
-        {t:"Did I write “its” for “it’s”?", b:1, why:"A look-alike word: proofread."},
-        {t:"Is the file attached?", b:1, why:"A final check before sending."}]},
+        {t:"Is the request in the first two lines?", b:0, why:"This is about the point and the order, so revise it."},
+        {t:"Is anything missing for this reader?", b:0, why:"This is about content, so revise it."},
+        {t:"Does each paragraph do one job?", b:0, why:"This is about the shape, so revise it."},
+        {t:"Do the days match the dates?", b:1, why:"This is a detail check, so proofread for it."},
+        {t:"Did I write “its” for “it’s”?", b:1, why:"This is a look-alike word, so proofread for it."},
+        {t:"Is the file attached?", b:1, why:"This is a final check before sending."}]},
       {id:"w1u6-l3-x8", after:8, type:"mcq", q:"Where should the lines of a personal error list come from?", options:[
         {t:"A published list of the most common errors that English learners make", why:"Those may not be yours. The list works because it is personal."},
         {t:"Your feedback, a checker’s marks and errors you find yourself", ok:true, why:"These show the mistakes you really make."},
@@ -452,7 +452,7 @@ ICA.addUnit({
         {ol:["**Who the text is for.**","**What it should do.**","**How finished it is.** On an early draft, you want comments on the big things. On a nearly final draft, small things matter too.","**Two or three questions.**","**When you need it.**"]},
         {ex:"Can you look at this?", label:"Before"},
         {ex:"Could you read my cover letter before Friday? It’s for a part-time job at a bike shop, and the reader is the owner. It’s a second draft, so please ignore small errors for now. Two questions: Is it clear in the first paragraph which job I want? Is there anything you would cut?", label:"After"},
-        "The second request takes a minute longer to write. It tells the reader what to look for, so the answers are more useful."
+        "The second request takes a little longer to write. It tells the reader what to look for, so the answers are more useful."
       ]},
       {h:"Ask for feedback", body:[
         {h:"Your turn 1"},
@@ -464,7 +464,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 1", body:[
         {ex:"Hi Zainab, could you read a short email before Thursday? I’m asking my manager, Sam, for a standing desk, and I want a yes. It’s nearly final. Two questions: Is the request clear in the first two lines? Does any sentence sound too pushy or too apologetic? Thanks!", label:"Model answer to Your turn 1"},
-        "It names the reader (Sam) and the purpose (a yes), says the draft is nearly final, and asks two questions that Zainab can answer in five minutes."
+        "It names the reader (Sam) and the purpose (a yes), says the draft is nearly final, and asks two questions that Zainab can answer quickly."
       ]},
       {h:"Give feedback that helps", body:[
         "When someone asks you for **[[peer-feedback|feedback]]**, answer their questions first. Then:",
@@ -480,7 +480,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 2", body:[
         {ex:"What works: the list “lamps, clothes, bikes and toasters” made me think of my own broken lamp right away.\n\nReader response 1: I wanted to go, but I couldn’t find when. I looked for a date and a time, and there isn’t one.\n\nReader response 2: The first two sentences felt like a lecture before I knew what the event was.\n\nSuggestion: start with the event (“Bring your broken lamp, bike or toaster to our free Repair Café on…”), and add the date and time.", label:"Model comments for Malik"},
-        "The comments answer Malik’s two questions first: what readers should do is clear, but when is missing, and the opening is long. None of them says only “good” or “bad.”"
+        "The comments answer Malik’s two questions first: it is clear what readers should do, but the date and time are missing, and the opening is long. None of them says only “good” or “bad.”"
       ]},
       {h:"Use feedback well", body:[
         "Read all the comments once before you change anything. Then decide what to do with each one:",
@@ -503,7 +503,7 @@ ICA.addUnit({
       {h:"Check Your turn 3", body:[
         {ex:"1. Act: show the feelings through actions and details instead of naming them.\n2. Act: add two or three details of the office.\n3. Decline: the question was about the scene, and changing Mara doesn’t fix a problem in it.\n4. Act: end on an action.", label:"Model decisions"},
         {ex:"On her first morning, Mara checked the address on her phone three times before she went in. The office smelled of coffee and new carpet. Every head turned when the door clicked shut behind her.\n\n“You must be Mara!” The manager shook her hand with both of hers, and Mara let out the breath she had been holding.\n\nAt ten, she stood up to introduce herself. Her voice came out too high, and she forgot the name of her last job. Someone coughed.\n\nAt lunch, a coworker slid a chair over. “On my first day, I called the boss by the wrong name,” he said. Mara laughed.\n\nAt six, she wrote her name on a sticky note and pressed it onto her new screen.", label:"A model revision"},
-        "The feelings are now shown, not named: Mara checks the address three times, lets out a held breath, and her voice comes out too high. The office has a smell and a sound. The last line shows pride through an action, so the reader feels it without being told.",
+        "The feelings are now shown, not named: Mara checks the address three times and lets out a held breath, and her voice comes out too high. The office has a smell and a sound. The last line shows pride through an action, so the reader feels it without being told.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["“Can you look at this?”","Say who it’s for, and ask two or three questions"],["Twenty comments on everything","Two or three points that matter most"],["Only “Good!” or “Confusing.”","Say exactly what works, and where you got lost"],["Commas on an early draft","Comment on the purpose and order first"],["Doing everything every reader says","Act, test or decline: you decide"]]}
       ]},
@@ -515,46 +515,46 @@ ICA.addUnit({
       {id:"w1u6-l4-x1", after:1, type:"mcq", q:"Which feedback request will most likely get useful answers?", options:[
         {t:"Can you check this when you have a minute?", why:"The reader doesn’t know what to look for."},
         {t:"Could you fix all the grammar and spelling and send me the corrected version?", why:"It asks the reader to do the work, and only for small things."},
-        {t:"It’s an early draft for new members. Is the order clear? Is anything missing?", ok:true, why:"It says who it’s for, how finished it is, and asks two questions."},
-        {t:"Please tell me everything that is wrong with it.", why:"Too broad: the important points may get lost."}]},
+        {t:"It’s an early draft for new members. Is the order clear? Is anything missing?", ok:true, why:"It says who it is for and how finished it is, and it asks two questions."},
+        {t:"Please tell me everything that is wrong with it.", why:"It is too broad: the important points may get lost."}]},
       {id:"w1u6-l4-x2", after:4, type:"sort", q:"Is each comment reader-response feedback or directive feedback?", buckets:["Reader response","Directive"], items:[
         {t:"I got lost in the second paragraph.", b:0, why:"It describes what happened while reading."},
         {t:"Move the date to the first line.", b:1, why:"It tells the writer what to change."},
         {t:"I expected to find the price, but I didn’t.", b:0, why:"It reports what the reader looked for."},
-        {t:"Cut paragraph 3.", b:1, why:"A direct instruction."},
+        {t:"Cut paragraph 3.", b:1, why:"This is a direct instruction."},
         {t:"By the end, I still wasn’t sure what you wanted me to do.", b:0, why:"It describes the reader’s experience."},
         {t:"Use “because” instead of “due to the fact that.”", b:1, why:"It suggests a specific change."}]},
       {id:"w1u6-l4-x3", after:4, type:"mcq", q:"Which comment is the most useful to a writer?", options:[
-        {t:"Really nice work overall, I enjoyed reading it a lot!", why:"Kind, but it doesn’t say what works."},
-        {t:"It’s a bit too long and could probably be shorter in places.", why:"Which places? The writer can’t act on it."},
-        {t:"This needs to be better before you send it.", why:"Better how? It gives nothing to act on."},
+        {t:"Really nice work overall, I enjoyed reading it a lot!", why:"It is kind, but it doesn’t say what works."},
+        {t:"It’s a bit too long and could probably be shorter in places.", why:"It doesn’t say which places, so the writer can’t act on it."},
+        {t:"This needs to be better before you send it.", why:"It doesn’t say how to make it better, so it gives nothing to act on."},
         {t:"I stopped reading at paragraph 3. It repeats paragraph 2.", ok:true, why:"It says where, what happened, and why."}]},
       {id:"w1u6-l4-x4", after:4, type:"mcq", q:"Bongani shares an early first draft of a proposal. What should his readers mostly comment on?", options:[
         {t:"Commas and spelling", why:"Those can wait; the sentences may change."},
         {t:"The purpose, the content and the order", ok:true, why:"On an early draft, the big things matter most."},
         {t:"The font and the page layout", why:"Layout comes much later."},
-        {t:"The word choice in every sentence", why:"Too detailed for an early draft."}]},
+        {t:"The word choice in every sentence", why:"It is too detailed for an early draft."}]},
       {id:"w1u6-l4-x5", after:7, type:"match", q:"Match each comment with a sensible decision.", pairs:[
-        ["Two readers couldn’t find the deadline","Act","Two readers with the same problem: fix it."],
+        ["Two readers couldn’t find the deadline","Act","When two readers have the same problem, fix it."],
         ["One reader suggests a new opening, and you aren’t sure","Test","Try both versions and compare."],
         ["“Add some jokes” on a formal complaint letter","Decline","It doesn’t fit the reader or the purpose."]]},
       {id:"w1u6-l4-x6", after:7, type:"mcq", q:"Two readers stumble in the same paragraph, but they suggest different fixes. What does this most likely mean?", options:[
-        {t:"The readers disagree with each other, so you can safely ignore both comments", why:"They agree on the problem, only not on the fix."},
+        {t:"The readers disagree with each other, so you can safely ignore both comments", why:"They agree on the problem; they only disagree on the fix."},
         {t:"There is a real problem there, and you choose how to fix it", ok:true, why:"A shared stumble is a strong sign. The fix is the writer’s choice."},
         {t:"You must use the first reader’s fix", why:"Neither fix is required. You decide."},
         {t:"The paragraph is too short", why:"Nothing says length is the problem."}]},
       {id:"w1u6-l4-x7", after:4, type:"spot", q:"Here is some feedback on a flyer. Tap the comments that are too vague to act on.", ask:"is too vague", parts:[
-        {t:"Great!", flag:true, why:"What is great? The writer can’t tell what to keep."},
+        {t:"Great!", flag:true, why:"It doesn’t say what is great, so the writer can’t tell what to keep."},
         " ",
-        {t:"The headline tells me at once what the event is.", flag:false, why:"Exact praise: the writer knows what to keep."},
+        {t:"The headline tells me at once what the event is.", flag:false, why:"This is exact praise, so the writer knows what to keep."},
         " ",
-        {t:"Some parts are weird.", flag:true, why:"Which parts, and weird how?"},
+        {t:"Some parts are weird.", flag:true, why:"It doesn’t say which parts, or what is weird about them."},
         " ",
-        {t:"I couldn’t find the price.", flag:false, why:"Reader response: clear and useful."},
+        {t:"I couldn’t find the price.", flag:false, why:"This is reader response, and it is clear and useful."},
         " ",
-        {t:"Make it better.", flag:true, why:"No direction at all."}]},
+        {t:"Make it better.", flag:true, why:"It gives no direction at all."}]},
       {id:"w1u6-l4-x8", after:7, type:"mcq", q:"Ji-woo’s reader suggests making her complaint letter “more emotional.” She thinks calm facts will work better with this company. What should she do?", options:[
-        {t:"Decline it, and note her reason", ok:true, why:"It doesn’t fit her reader or purpose. A short note of why helps later."},
+        {t:"Decline it, and note her reason", ok:true, why:"It doesn’t fit her reader or purpose. A short note of her reason helps later."},
         {t:"Accept it, because a reader’s view is always right", why:"Feedback is information, not an order."},
         {t:"Ask the reader to stop giving her feedback", why:"One comment she declines doesn’t make the reader useless."},
         {t:"Start the whole letter again", why:"Nothing suggests the letter needs rewriting."}]}
@@ -628,7 +628,7 @@ ICA.addUnit({
         "Models are at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ol:["“Does this email say clearly what I want and by when? Don’t rewrite it; just answer.”","“Here is an email to my landlord. Is the request clear, and is the tone polite but firm? Don’t rewrite it.” (No name, no address.)","“List ten questions an employer might ask about my experience, so I can plan my cover letter.”"]},
+        {ol:["“Does this email say clearly what I want and by when? Don’t rewrite it; just answer.”","“Here is an email to my landlord. Is the request clear, and is the tone polite but firm? Don’t rewrite it.” (It gives no name and no address.)","“List ten questions an employer might ask about my experience, so I can plan my cover letter.”"]},
         "Each prompt names one job and keeps the writing yours. For a job application or a course, check the rules on AI first (lesson 6).",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Accepting every suggestion","Ask: does it keep my meaning and fit my reader?"],["Asking a tool to “make it better”","Ask for one job: options, a check, an explanation"],["Pasting private text into an online tool","Remove names and details, or don’t paste it"],["Trusting a source the tool names","Find the original and check it"],["Reading only the new version","Compare it with yours, change by change"]]}
@@ -650,13 +650,13 @@ ICA.addUnit({
         {t:"Add “by someone” at the end", why:"That still hides who made the mistake."}]},
       {id:"w1u6-l5-x9", after:3, type:"mcq", q:"In a notice, a checker marks “Questions can be directed to the office” as passive. What is the best decision?", options:[
         {t:"Ignore it, because passive verbs are always fine in notices", why:"Sometimes the passive fits, but here it hides who should act: the reader."},
-        {t:"Change it to “Questions can be sent to the office”", why:"Still passive, and still vague about who acts."},
+        {t:"Change it to “Questions can be sent to the office”", why:"It is still passive, and still vague about who acts."},
         {t:"Delete it, because notices don’t need contact details", why:"Readers need to know where to ask."},
         {t:"Change it: “If you have questions, please ask the office.”", ok:true, why:"The reader is the one who acts, so speak to them."}]},
       {id:"w1u6-l5-x10", after:4, type:"mcq", q:"Which prompt keeps you the writer?", options:[
         {t:"“List five questions a reader might ask about my report on the new bus routes.”", ok:true, why:"It asks for ideas. You choose and write."},
         {t:"“Write my report on the new bus routes for me.”", why:"The tool becomes the writer."},
-        {t:"“Rewrite my report on the new bus routes so it sounds better.”", why:"A vague job: the tool will guess, and may change facts."},
+        {t:"“Rewrite my report on the new bus routes so it sounds better.”", why:"The job is vague, so the tool will guess and may change facts."},
         {t:"“Turn my notes on the bus routes into a finished report.”", why:"The tool writes the report; you only hand in its text."}]},
       {id:"w1u6-l5-x3", after:5, type:"mcq", q:"An AI assistant adds a quote from a book to Lucas’s article. What should he do before he uses it?", options:[
         {t:"Use it, because the tool quoted it word for word", why:"AI tools can invent quotes that sound real."},
@@ -664,17 +664,17 @@ ICA.addUnit({
         {t:"Find the book and check that the quote is in it", ok:true, why:"Check the original, and cite the original, as the MLA advises."},
         {t:"Keep the quote and remove the author’s name", why:"That hides the source and doesn’t check it."}]},
       {id:"w1u6-l5-x4", after:5, type:"sort", q:"Is each use of an AI assistant reasonable or risky?", buckets:["Reasonable","Risky"], items:[
-        {t:"Asking for five questions a new tenant might ask", b:0, why:"Ideas you then check and choose from."},
-        {t:"Pasting a coworker’s medical note to “make it clearer”", b:1, why:"Private information about someone else."},
-        {t:"Asking for three shorter subject lines, then choosing one", b:0, why:"Options; you stay the writer."},
+        {t:"Asking for five questions a new tenant might ask", b:0, why:"It gives you ideas that you then check and choose from."},
+        {t:"Pasting a coworker’s medical note to “make it clearer”", b:1, why:"This is private information about someone else."},
+        {t:"Asking for three shorter subject lines, then choosing one", b:0, why:"It gives you options, and you stay the writer."},
         {t:"Handing in AI-written work where your own work is required", b:1, why:"It breaks the rules and can count as cheating."},
         {t:"Accepting a rewrite without reading what changed", b:1, why:"It may change facts, meaning or tone."},
-        {t:"Asking what “fewer” and “less” mean, then checking a dictionary", b:0, why:"An explanation you check yourself."}]},
+        {t:"Asking what “fewer” and “less” mean, then checking a dictionary", b:0, why:"This is an explanation that you check yourself."}]},
       {id:"w1u6-l5-x5", after:5, type:"mcq", q:"Which change is an example of the **flat voice** risk?", options:[
         {t:"“the bread stall that opens at 6 a.m.” becomes “a vibrant local market”", ok:true, why:"An exact detail became a general phrase."},
-        {t:"“recieve” becomes “receive”", why:"A spelling fix, not a change of voice."},
-        {t:"A 40-word sentence becomes two shorter sentences", why:"A useful edit that keeps the content."},
-        {t:"“Hi Sam” becomes “Hello Sam”", why:"Almost no change in voice."}]}
+        {t:"“recieve” becomes “receive”", why:"This is a spelling fix, not a change of voice."},
+        {t:"A 40-word sentence becomes two shorter sentences", why:"This is a useful edit that keeps the content."},
+        {t:"“Hi Sam” becomes “Hello Sam”", why:"This barely changes the voice."}]}
     ],
     apply:{intro:"Try one tool on real writing this week. You can do it at any time and come back to the lesson later.", tasks:[
       {t:"Judge suggestions", how:["Run a checker (the Writing Lab’s Check, or your app’s) on one real text.","For five suggestions, write accept, change or ignore, and why."]},
@@ -692,7 +692,7 @@ ICA.addUnit({
     learn:[
       {h:"Four rules for honest use", body:[
         {lead:"Most rules about AI in writing come down to one idea: be clear about who did what."},
-        {ol:["**Follow the rules first.** Your course, employer or publication decides what is allowed. If you aren’t sure, ask before you use a tool, not after.","**Say what the tool did:** ideas, drafting, editing or translation.","**Check every fact and source** yourself.","**Don’t present AI text as your own** where your own work is expected. That can count as cheating."]},
+        {ol:["**Follow the rules first.** Your course, employer or publication decides what is allowed. If you aren’t sure, ask before you use a tool, not after.","**Say what the tool did**, such as giving ideas, drafting, editing or translating.","**Check every fact and source** yourself.","**Don’t present AI text as your own** where your own work is expected. That can count as cheating."]},
         "Rules differ. A course may allow AI for ideas but not for drafting. An employer may ban pasting client text into any online tool. A contest may not allow AI at all.",
         {warn:"**A myth:** “An AI detector can prove who wrote a text.” Detectors make mistakes, so a detector score is not proof. Saved drafts and an honest note show your work better."}
       ]},
@@ -739,13 +739,13 @@ ICA.addUnit({
         {h:"Your turn 3"},
         {lab:"write", tool:"draft", task:"w1u6-l1-s0-after", start:"persuade-weak", textLabel:"Your brief", words:[60,180], t:"Final task: Riley’s request, again",
          prompt:"Revise and edit Riley’s request again, using the whole unit: the five revision questions, cutting, reading aloud and your checklist. Use only the facts in the brief. When you finish, tap ⇄ Before and after to compare with your starting version.",
-         text:"**Final task: Riley’s request, again.**\n\nRiley wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**This time:**\nFirst, answer the five revision questions on paper.\nThen revise: the request first, the reasons, the next step.\nNext, cut, and listen to it read aloud.\nFinally, go through your checklist.\n\nYou may ask a person for feedback. You don’t need AI. If you use it, add a one-line note at the end saying what it did.",
+         text:"**Final task: Riley’s request, again.**\n\nRiley wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**This time:**\nFirst, answer the five revision questions on paper.\nThen revise it: put the request first, then the reasons, then the next step.\nNext, cut what does no work, and listen to it read aloud.\nFinally, go through your checklist.\n\nYou may ask a person for feedback. You don’t need AI. If you use it, add a one-line note at the end saying what it did.",
          rubric:["The request and the deadline are in the first two sentences","I used at least two reasons from the brief, and added no new facts","There are no apologies or stacked hedges, and it still sounds friendly","No sentence is longer than 25 words","I listened to it (or read it aloud) and went through my checklist","I compared it with my starting version"]},
         "A model is at the start of the next part."
       ]},
       {h:"A model request", body:[
         {ex:"Subject: Standing desk request (budget closes on the 30th)\n\nHi Sam,\n\nCould you approve a standing desk for me from this year’s equipment budget? The budget closes on the 30th, so it would need your OK before then.\n\nI spend about seven hours a day at my desk entering orders, and my back is often stiff by mid-afternoon. An adjustable desk frame costs about $320, and two people on our team already use one.\n\nIf you agree, I can fill out the equipment request form today.\n\nThanks,\nRiley", label:"A model request"},
-        {list:["**The request is the first sentence**, and the subject line gives the deadline.","**Two reasons** (seven hours at the desk, a stiff back) and **two facts that make a yes easy** (the cost, two people already have one).","**One next step:** Riley will fill out the form today.","**No apologies or stacked hedges.** “Could you” is polite enough, and “Thanks” keeps it warm."]}
+        {list:["**The request is the first sentence**, and the subject line gives the deadline.","**It gives two reasons** (seven hours at the desk, a stiff back) and **two facts that make a yes easy** (the cost, and two people already have one).","**One next step:** Riley will fill out the form today.","**There are no apologies or stacked hedges.** “Could you” is polite enough, and “Thanks” keeps it warm."]}
       ]},
       {h:"Compare your two versions", body:[
         "Your version may be different from the model and still work well. Check it against the rubric, not against the model.",
@@ -753,7 +753,7 @@ ICA.addUnit({
         {ol:["Where is the request in each version?","What did you add, cut and move?","If you listened in lesson 3, what did reading aloud catch?","If you wrote a checklist, which line found the most?","If Sam had ten seconds, which version would get a yes? Why?","What will you do differently next time you revise?"]},
         "**What many people notice:** the starting version often kept Riley’s order and only softened the words. The final version usually moves the request to the top, adds the deadline, and cuts the apologies. It often ends up shorter, even with two reasons added.",
         {h:"Common mistakes"},
-        {table:[["Mistake","Better"],["Using AI where your own work is required","Check the rules first, and say how you used it"],["A note that says only “I used AI”","Say what the tool did, and what you did"],["Copying a 2023 format from an old guide","Check the style guide’s current page"],["Listing the tool as the author","APA: the company. MLA: no author"],["Judging your final version against the model","Check it against the rubric and your first draft"]]}
+        {table:[["Mistake","Better"],["Using AI where your own work is required","Check the rules first, and say how you used it"],["A note that says only “I used AI”","Say what the tool did, and what you did"],["Copying a 2023 format from an old guide","Check the style guide’s current page"],["Listing the tool as the author","In APA, the company is the author; in MLA, there is no author"],["Judging your final version against the model","Check it against the rubric and your first draft"]]}
       ]},
       {h:"Key words", body:[
         {terms:["ai-disclosure","ai-citation"]},
@@ -768,11 +768,11 @@ ICA.addUnit({
         {t:"Stop using spell-checkers as well", why:"Spell-checkers are usually fine. She needs to know the rule on AI."}]},
       {id:"w1u6-l6-x1", after:1, type:"mcq", q:"Which disclosure note is most useful?", options:[
         {t:"I used WordWren for this report.", why:"It names the tool, but not what the tool did."},
-        {t:"AI helped me a little with some parts.", why:"Which parts, and how? The reader can’t tell."},
-        {t:"I used AI.", why:"Too vague: it says nothing about what the tool did."},
+        {t:"AI helped me a little with some parts.", why:"The reader can’t tell which parts, or how the tool helped."},
+        {t:"I used AI.", why:"It is too vague: it says nothing about what the tool did."},
         {t:"An AI assistant suggested two headings; I wrote the text.", ok:true, why:"It says what the tool did and what the writer did."}]},
       {id:"w1u6-l5-x6", after:4, type:"mcq", q:"In APA Style (2025 guidance), who is the author of a reference to AI-generated text?", options:[
-        {t:"The company that made the tool", ok:true, why:"For example, the company’s name comes first, then the year."},
+        {t:"The company that made the tool", ok:true, why:"APA names the company as the author: its name comes first, then the year."},
         {t:"The AI tool itself", why:"APA says AI can’t be an author."},
         {t:"The person who typed the prompt", why:"The writer describes their use in the text; the reference names the company."},
         {t:"Nobody: AI text is never cited", why:"APA gives a reference format for it."}]},
@@ -789,16 +789,16 @@ ICA.addUnit({
       {id:"w1u6-l6-x2", after:5, type:"order", q:"Put the parts of an MLA entry for AI-made text in order.", items:[
         {t:"What was made, with the prompt", why:"It takes the title position."},
         {t:"The tool", why:"The container comes next."},
-        {t:"The model", why:"The version, as exactly as you can."},
-        {t:"The company", why:"The publisher."},
-        {t:"The date", why:"When the content was made."},
+        {t:"The model", why:"The model gives the version, as exactly as you can."},
+        {t:"The company", why:"The company is the publisher."},
+        {t:"The date", why:"The date says when the content was made."},
         {t:"The link", why:"The location comes last."}]}
     ],
     apply:{intro:"Use the rules on real writing this week. You can do it at any time and come back to the lesson later.", tasks:[
       {t:"Find your rules", how:["Look up the AI rules of your course, workplace or a publication you write for.","Note in one line what is allowed and what you must say."]},
       {t:"Write a note you could use", how:["Think of one piece of writing where you might use a tool.","Write the disclosure note you would add, in one or two sentences."]},
       {t:"Reflect", how:["Where would a disclosure note be needed in your own life?","What changed most between your two requests to Sam?","Don’t paste private or work-confidential text into online tools."]}
-    ], proof:"A disclosure note and an MLA entry for Alma. Riley’s request, revised again and compared with your first version in the Writing Lab."},
+    ], proof:"A disclosure note and an MLA entry for Alma, and Riley’s request, revised again and compared with your first version in the Writing Lab."},
     read:[{book:"twe2", where:"Section 1.4 “Gen AI and Technical Writing”"}],
     sources:[{t:"APA Style: How to cite generative AI references (September 9, 2025)", url:"https://apastyle.apa.org/blog/cite-generative-ai-references"},{t:"MLA Style Center: Citing generative AI (updated and revised, August 13, 2025)", url:"https://style.mla.org/citing-generative-ai-updated-revised/"}]
   }
@@ -822,7 +822,7 @@ ICA.addUnit({
     {id:"w1u6-q04", lesson:"w1u6-l1", level:3, q:"Ravi’s report has one typo on page 1, and its main recommendation is on page 6. He has ten minutes. What should he do first?", options:[
       {t:"Fix the typo, then send it", why:"The typo matters less than the hidden recommendation."},
       {t:"Run the spell-checker on every page", why:"Spelling isn’t the main problem."},
-      {t:"Move the recommendation near the start", ok:true, why:"With little time, fix the biggest problem first: the point."},
+      {t:"Move the recommendation near the start", ok:true, why:"With little time, fix the biggest problem first. Here that is the point."},
       {t:"Add a longer introduction on page 1", why:"That pushes the recommendation even further away."}]},
     {id:"w1u6-q05", lesson:"w1u6-l1", level:1, q:"What is a **revision plan**?", options:[
       {t:"A short list of the changes you will make, biggest first", ok:true, why:"It keeps you on the big changes before the small ones."},
@@ -832,7 +832,7 @@ ICA.addUnit({
     {id:"w1u6-q06", lesson:"w1u6-l1", level:2, q:"Which gives you fresh eyes on a draft when you have no time for a break?", options:[
       {t:"Reading it again at once", why:"The text still looks familiar."},
       {t:"Making the font smaller so the whole text fits on one screen", why:"Smaller text is harder to read closely."},
-      {t:"Reading only the headings", why:"Useful for structure, but you miss the rest."},
+      {t:"Reading only the headings", why:"It is useful for structure, but you miss the rest."},
       {t:"Printing it, or reading it on another screen", ok:true, why:"A new form makes the words less familiar."}]},
     {id:"w1u6-q07", lesson:"w1u6-l1", level:2, q:"Which change is **editing**, not revising?", options:[
       {t:"Adding a missing deadline", why:"Adding content is revising."},
@@ -840,18 +840,18 @@ ICA.addUnit({
       {t:"Splitting a 40-word sentence into two", ok:true, why:"Working on a sentence is editing."},
       {t:"Moving the main request up to the very first line", why:"Changing the order is revising."}]},
     {id:"w1u6-q08", lesson:"w1u6-l2", level:1, q:"What is a **filler phrase**?", options:[
-      {t:"Several words doing the job of one, like “in order to”", ok:true, why:"“In order to” → “to.”"},
+      {t:"Several words doing the job of one, like “in order to”", ok:true, why:"“In order to” can become “to.”"},
       {t:"A word or phrase that adds a new and useful fact to the sentence", why:"That is content, not filler."},
       {t:"A short polite word, such as “please”", why:"Polite words do a job."},
       {t:"A sentence that opens a paragraph", why:"That is a topic sentence."}]},
     {id:"w1u6-q09", lesson:"w1u6-l2", level:2, q:"Which is a **redundant pair**?", options:[
-      {t:"salt and pepper", why:"Two different things."},
-      {t:"black and white", why:"Opposites, not the same meaning."},
+      {t:"salt and pepper", why:"They are two different things."},
+      {t:"black and white", why:"They are opposites; they don’t mean the same thing."},
       {t:"first and foremost", ok:true, why:"Both words mean the same: “first” is enough."},
-      {t:"rain or shine", why:"Two different kinds of weather."}]},
+      {t:"rain or shine", why:"They are two different kinds of weather."}]},
     {id:"w1u6-q10", lesson:"w1u6-l2", level:2, q:"Which version cuts only what does no work? “It is important to note that the pool may close early on Friday.”", options:[
       {t:"The pool closes early on Friday.", why:"It dropped the honest “may,” so a possibility reads as a fact."},
-      {t:"Pool may close early Fri.", why:"Cut too far: it reads like a telegram."},
+      {t:"Pool may close early Fri.", why:"This cut goes too far: it reads like a telegram."},
       {t:"Note: pool closes Friday.", why:"It lost “may” and “early.”"},
       {t:"The pool may close early on Friday.", ok:true, why:"The filler went; the meaning, including the hedge, stayed."}]},
     {id:"w1u6-q11", lesson:"w1u6-l2", level:1, q:"What is a **stacked hedge**?", options:[
@@ -865,7 +865,7 @@ ICA.addUnit({
       {t:"She should have added a few filler phrases to sound friendlier", why:"Filler doesn’t help; full sentences and a reason do."},
       {t:"Nothing: a shorter email is always better for a busy reader", why:"Shorter isn’t always better."}]},
     {id:"w1u6-q13", lesson:"w1u6-l2", level:2, q:"Which cut usually saves the most words?", options:[
-      {t:"Single filler words such as “just,” “really” and “very” in each line", why:"Useful, but each saves only a word."},
+      {t:"Single filler words such as “just,” “really” and “very” in each line", why:"It is useful, but each saves only a word."},
       {t:"A paragraph that repeats an earlier one", ok:true, why:"Whole repeated parts save the most."},
       {t:"Removing commas", why:"Commas aren’t words."},
       {t:"Removing the greeting", why:"A greeting is short and does a job."}]},
@@ -900,10 +900,10 @@ ICA.addUnit({
       {t:"Reorder your paragraphs", why:"It works on single words as you type."},
       {t:"Find the attachment you forgot and add it to the email", why:"That is your pass 5 check."}]},
     {id:"w1u6-q20", lesson:"w1u6-l3", level:2, q:"Which line is most useful on a personal error list?", options:[
-      {t:"Check all the grammar and spelling carefully in every sentence", why:"Too general to act on quickly."},
-      {t:"Be careful", why:"Not a check you can do."},
-      {t:"Write better", why:"Not a check you can do."},
-      {t:"“the” before groups (“the committee”)", ok:true, why:"Exact: you can search for it in seconds."}]},
+      {t:"Check all the grammar and spelling carefully in every sentence", why:"It is too general to act on quickly."},
+      {t:"Be careful", why:"It is not a check you can do."},
+      {t:"Write better", why:"It is not a check you can do."},
+      {t:"“the” before groups (“the committee”)", ok:true, why:"It is exact, so you can search for it in seconds."}]},
     {id:"w1u6-q21", lesson:"w1u6-l3", level:3, q:"Tomás goes through his checklist. Line 6 says “its/it’s.” What should he do?", options:[
       {t:"Search the email for “its” and “it’s,” and check each one", ok:true, why:"A search finds every case in seconds."},
       {t:"Skip it if the spell-checker is on", why:"Both forms are real words, so the checker may miss them."},
@@ -920,8 +920,8 @@ ICA.addUnit({
       {t:"An apology for the bother", why:"A thank-you is enough."},
       {t:"A list of everything you think might be wrong, so they can check each one", why:"Two or three questions work better."}]},
     {id:"w1u6-q24", lesson:"w1u6-l4", level:2, q:"Which comment is the most useful to a writer?", options:[
-      {t:"Nice!", why:"Kind, but it doesn’t say what works."},
-      {t:"I am not really sure about it, but maybe it could be a bit better somehow.", why:"No place, no reason."},
+      {t:"Nice!", why:"It is kind, but it doesn’t say what works."},
+      {t:"I am not really sure about it, but maybe it could be a bit better somehow.", why:"It gives no place and no reason."},
       {t:"In paragraph 2, I couldn’t tell which room you meant.", ok:true, why:"It says where and what happened."},
       {t:"Needs work.", why:"It doesn’t say what work, or where."}]},
     {id:"w1u6-q25", lesson:"w1u6-l4", level:2, q:"Ngozi’s friend sends 25 comments on her short notice, mostly about commas. What would have helped more?", options:[
@@ -932,7 +932,7 @@ ICA.addUnit({
     {id:"w1u6-q26", lesson:"w1u6-l4", level:3, q:"Two readers say they couldn’t find the deadline in Arash’s email. What should he do?", options:[
       {t:"Decline: two readers are not enough", why:"Two readers with the same problem is a strong sign."},
       {t:"Act: make the deadline easy to find", ok:true, why:"A pattern across readers means a real problem."},
-      {t:"Test: wait for a third reader", why:"No need to wait; the problem is clear."},
+      {t:"Test: wait for a third reader", why:"There is no need to wait; the problem is clear."},
       {t:"Ignore it: he knows where it is", why:"He knows, but his readers don’t."}]},
     {id:"w1u6-q27", lesson:"w1u6-l4", level:2, q:"What does it mean to **decline** a comment?", options:[
       {t:"You decide not to act on it, for a reason", ok:true, why:"For example, it doesn’t fit your reader or purpose."},
@@ -940,22 +940,22 @@ ICA.addUnit({
       {t:"You ask the reader not to send you any more feedback in the future", why:"Declining one comment isn’t refusing all feedback."},
       {t:"You make the text shorter", why:"That is cutting."}]},
     {id:"w1u6-q28", lesson:"w1u6-l4", level:2, q:"Which comment talks about the text, not the person?", options:[
-      {t:"Sorry, but you’re a confusing writer.", why:"About the person."},
-      {t:"You never think about readers.", why:"About the person, and too general."},
-      {t:"As usual, you write too much.", why:"About the person."},
-      {t:"This sentence is hard to follow.", ok:true, why:"About one part of the text."}]},
+      {t:"Sorry, but you’re a confusing writer.", why:"It is about the person."},
+      {t:"You never think about readers.", why:"It is about the person, and it is too general."},
+      {t:"As usual, you write too much.", why:"It is about the person."},
+      {t:"This sentence is hard to follow.", ok:true, why:"It is about one part of the text."}]},
     {id:"w1u6-q29", lesson:"w1u6-l5", level:1, q:"What does a readability formula such as Flesch–Kincaid measure?", options:[
       {t:"Whether the facts in the text are true and up to date", why:"It can’t check facts."},
       {t:"Sentence length and word length", ok:true, why:"That is all it counts."},
       {t:"Whether the reader will act", why:"It knows nothing about the reader."},
       {t:"The order of ideas", why:"It can’t see order."}]},
     {id:"w1u6-q30", lesson:"w1u6-l5", level:2, q:"A checker suggests changing “The test may show a problem” to “The test will show a problem.” The result isn’t known yet. What should you do?", options:[
-      {t:"Accept it: sounding confident is always better", why:"Not when it makes a guess sound like a fact."},
+      {t:"Accept it: sounding confident is always better", why:"It isn’t always better: here it would make a guess sound like a fact."},
       {t:"Delete the sentence", why:"The sentence is fine as it is."},
       {t:"Ignore it: “may” is honest here", ok:true, why:"Keep a hedge when you aren’t sure."},
-      {t:"Change it to “will possibly perhaps”", why:"A stacked hedge, and still unclear."}]},
+      {t:"Change it to “will possibly perhaps”", why:"It is a stacked hedge, and it is still unclear."}]},
     {id:"w1u6-q31", lesson:"w1u6-l5", level:2, q:"Which is the safest way to use an AI assistant on a work email?", options:[
-      {t:"Remove names and private details, ask for options, and check every change", ok:true, why:"Privacy first, and you stay the writer."},
+      {t:"Remove names and private details, ask for options, and check every change", ok:true, why:"It protects privacy, and you stay the writer."},
       {t:"Paste the whole email, with the client’s name, and ask it to rewrite everything", why:"Private details may be stored, and a full rewrite can change facts."},
       {t:"Send whatever it writes without reading it", why:"It may add false details."},
       {t:"Ask it to add facts to make the email stronger", why:"It may invent them."}]},
@@ -978,9 +978,9 @@ ICA.addUnit({
       {t:"The name of the company that made and runs the AI tool", why:"The company is the publisher, later in the entry."},
       {t:"The name of the person who wrote the prompt", why:"That is you; you aren’t the source."},
       {t:"The word “Anonymous”", why:"MLA doesn’t use that here."},
-      {t:"A description of what was made, including the prompt", ok:true, why:"For example: “Suggest a clearer title…” prompt."}]},
+      {t:"A description of what was made, including the prompt", ok:true, why:"For example, the title position could hold “Suggest a clearer title…” prompt."}]},
     {id:"w1u6-q36", lesson:"w1u6-l6", level:1, q:"When should you check the rules on using AI for a piece of writing?", options:[
-      {t:"After you hand in the work", why:"Too late: you may already have broken a rule."},
+      {t:"After you hand in the work", why:"It is too late: you may already have broken a rule."},
       {t:"Only if a teacher or manager asks", why:"The rules apply whether or not anyone asks."},
       {t:"Before you use the tool", ok:true, why:"Rules differ, so check first, and ask if you aren’t sure."},
       {t:"Never, because editing tools are always allowed", why:"Some courses and workplaces limit AI, even for editing."}]},
@@ -993,14 +993,14 @@ ICA.addUnit({
       {t:"Your own name, in the author position", why:"MLA leaves the author out; you are not the source."},
       {t:"The date the content was made", ok:true, why:"The date comes after the company."},
       {t:"The tool’s name, in the author position", why:"MLA says not to treat the tool as the author."},
-      {t:"The number of words in your prompt", why:"Not part of the entry."}]},
+      {t:"The number of words in your prompt", why:"That is not part of the entry."}]},
     {id:"w1u6-q39", lesson:"w1u6-l6", level:3, q:"Kemal’s workplace says: “You may use AI to check grammar, but never paste client documents into it.” Which use breaks the rule?", options:[
-      {t:"Asking a tool whether “fewer” or “less” fits a sentence he wrote", why:"A grammar question with no client text: allowed."},
-      {t:"Running a grammar check on his own blog post", why:"His own text, and a grammar check: allowed."},
+      {t:"Asking a tool whether “fewer” or “less” fits a sentence he wrote", why:"It is a grammar question with no client text, so it is allowed."},
+      {t:"Running a grammar check on his own blog post", why:"It is his own text and a grammar check, so it is allowed."},
       {t:"Asking for three subject lines, with no client details", why:"No client text is pasted."},
       {t:"Pasting a client’s contract to make it shorter", ok:true, why:"The rule bans pasting client documents into the tool."}]},
     {id:"w1u6-q40", lesson:"w1u6-l5", level:2, q:"In a notice for staff, a checker marks “The office is cleaned on Monday evenings” as passive. What is the best decision?", options:[
-      {t:"Change it to “Someone cleans the office on Monday evenings”", why:"Longer and vaguer. The office is the topic, and who cleans it doesn’t matter here."},
+      {t:"Change it to “Someone cleans the office on Monday evenings”", why:"It is longer and vaguer. The office is the topic, and who cleans it doesn’t matter here."},
       {t:"Delete “on Monday evenings”", why:"The day and time are the useful part."},
       {t:"Add “by a cleaning company” at the end", why:"That adds words the reader doesn’t need."},
       {t:"Ignore it: the office is the topic, and the sentence is clear", ok:true, why:"It is a real passive, and a good one: the reader doesn’t need to know who cleans. A checker’s mark is a question, not an order."}]}
@@ -1010,15 +1010,15 @@ ICA.addUnit({
       {t:"A typo in the sign-off", why:"A typo is a lower-order concern."},
       {t:"The request is in the last paragraph", ok:true, why:"Order and purpose are big things: revise them first."},
       {t:"A missing comma", why:"Punctuation is a lower-order concern."},
-      {t:"An extra space between two words in the second paragraph", why:"A proofreading detail."}]},
+      {t:"An extra space between two words in the second paragraph", why:"It is a proofreading detail."}]},
     {id:"w1u6-cp02", lesson:"w1u6-l1", level:2, q:"Ines can’t take a break before she revises. What will help her see the draft freshly?", options:[
       {t:"Reading it again faster", why:"Speed makes the mind fill gaps."},
       {t:"Rereading the same lines twice", why:"The text still looks the same."},
       {t:"Reading it in a bigger font on another screen", ok:true, why:"A new form makes the words less familiar."},
       {t:"Running the spell-checker first", why:"That finds misspellings, not big problems."}]},
     {id:"w1u6-cp03", lesson:"w1u6-l1", level:3, q:"Ahmed is writing a public notice about a road closure. How much revision does it need?", options:[
-      {t:"All five questions, a break and a second reader", ok:true, why:"Many people rely on it: high stakes."},
-      {t:"A quick reread to check that the point is clear and near the top", why:"Enough for a chat message, not a public notice."},
+      {t:"All five questions, a break and a second reader", ok:true, why:"Many people rely on it, so the stakes are high."},
+      {t:"A quick reread to check that the point is clear and near the top", why:"That is enough for a chat message, but not for a public notice."},
       {t:"Only a spell-check", why:"A spell-check can’t find a missing date or a buried point."},
       {t:"None, because notices are short", why:"Short texts with high stakes still need revising."}]},
     {id:"w1u6-cp04", lesson:"w1u6-l2", level:2, q:"Which sentence has a **redundant modifier**?", options:[
@@ -1029,26 +1029,26 @@ ICA.addUnit({
     {id:"w1u6-cp05", lesson:"w1u6-l2", level:2, q:"You cut “I just wanted to ask if you could maybe please send the file.” Which word should stay?", options:[
       {t:"just", why:"It only softens; the question is polite without it."},
       {t:"maybe", why:"It only softens."},
-      {t:"wanted to ask", why:"Throat-clearing: ask directly."},
-      {t:"please", ok:true, why:"A polite word that does a job: “Could you please send the file?”"}]},
+      {t:"wanted to ask", why:"It is throat-clearing, so ask directly."},
+      {t:"please", ok:true, why:"It is a polite word that does a job: “Could you please send the file?”"}]},
     {id:"w1u6-cp06", lesson:"w1u6-l3", level:2, q:"Which error is a spell-checker most likely to miss?", options:[
       {t:"“manger” typed for “manager”", ok:true, why:"“Manger” is a real word, so it passes."},
-      {t:"“recieve” typed for “receive”", why:"Not a real word: the checker marks it."},
-      {t:"“teh”", why:"Not a real word: the checker marks it."},
-      {t:"“definately” typed for “definitely”", why:"Not a real word: the checker marks it."}]},
+      {t:"“recieve” typed for “receive”", why:"It is not a real word, so the checker marks it."},
+      {t:"“teh”", why:"It is not a real word, so the checker marks it."},
+      {t:"“definately” typed for “definitely”", why:"It is not a real word, so the checker marks it."}]},
     {id:"w1u6-cp07", lesson:"w1u6-l3", level:2, q:"What belongs on an editing checklist?", options:[
-      {t:"Every grammar rule you know, in the order you learned them", why:"Too long to use."},
-      {t:"Your revision questions and your own common errors", ok:true, why:"Short, personal and in order from big to small."},
+      {t:"Every grammar rule you know, in the order you learned them", why:"It is too long to use."},
+      {t:"Your revision questions and your own common errors", ok:true, why:"It is short, personal and in order from big to small."},
       {t:"Only the spell-checker’s settings", why:"A checker is one tool, not a checklist."},
       {t:"Other people’s common errors", why:"Your own patterns matter most."}]},
     {id:"w1u6-cp08", lesson:"w1u6-l4", level:2, q:"Which request will get the most useful feedback?", options:[
       {t:"Can you read this?", why:"The reader doesn’t know what to look for."},
-      {t:"Please correct everything you find, from the grammar to the layout.", why:"Too broad, and it hands over the writing."},
-      {t:"It’s for new tenants, a second draft. Is the order clear?", ok:true, why:"Reader, stage and a specific question."},
+      {t:"Please correct everything you find, from the grammar to the layout.", why:"It is too broad, and it hands over the writing."},
+      {t:"It’s for new tenants, a second draft. Is the order clear?", ok:true, why:"It gives the reader, the stage and a specific question."},
       {t:"Any thoughts?", why:"Vague questions get vague answers."}]},
     {id:"w1u6-cp09", lesson:"w1u6-l4", level:3, q:"A reader tells Carmen to make her formal complaint letter “funnier.” What should she do?", options:[
       {t:"Add jokes to every paragraph", why:"Jokes don’t fit a formal complaint."},
-      {t:"Ask a third reader before deciding anything", why:"No need: the comment doesn’t fit the reader or purpose."},
+      {t:"Ask a third reader before deciding anything", why:"There is no need: the comment doesn’t fit the reader or purpose."},
       {t:"Decline it, with a short note of why", ok:true, why:"She decides, and a reason helps her later."},
       {t:"Stop asking this reader for feedback", why:"One comment she declines doesn’t make the reader useless."}]},
     {id:"w1u6-cp10", lesson:"w1u6-l5", level:2, q:"A grammar checker marks “The museum was founded in 1850” as passive. What should you do?", options:[
@@ -1063,14 +1063,14 @@ ICA.addUnit({
       {t:"The course or the teacher", ok:true, why:"Check the rules, or ask."}]},
     {id:"w1u6-cp12", lesson:"w1u6-l5", level:3, q:"An AI rewrite of your email adds “as agreed last week.” Nothing was agreed. What do you do?", options:[
       {t:"Keep it: it sounds professional", why:"It is false, and you would be responsible for it."},
-      {t:"Change it to “as agreed last month”", why:"Still false."},
+      {t:"Change it to “as agreed last month”", why:"It is still false."},
       {t:"Send it and correct it later if asked", why:"A false claim can cause real problems."},
       {t:"Remove it, and check every other change too", ok:true, why:"An invented detail means the whole rewrite needs checking."}]}
   ],
   codex:[
     {id:"revision-strategies", title:"Revising a draft: the big questions first", aka:["how to revise","revising vs editing","revision plan","fresh eyes"], tags:["writing","revision","process"], summary:"How to read your own draft as a stranger would, the five revision questions, and how much revision a text needs.",
       levels:{
-        starter:["**Revising** means looking again at the whole text and asking whether it does its job. It comes before editing (sentences and words) and proofreading (errors). If you polish sentences first, you may polish something you later cut.","Your own draft is hard to see, because you know what you meant. Get **fresh eyes**: take a break, change the form (print it, use a bigger font or another screen), listen to it, or imagine the real reader opening it.","Then ask five questions, biggest first: **purpose** (what should it do?), **reader** (what do they need?), **content** (missing, extra, wrong?), **order** (is the point first?) and **paragraphs** (one job each?)."],
+        starter:["**Revising** means looking again at the whole text and asking whether it does its job. It comes before editing (sentences and words) and proofreading (errors). If you polish sentences first, you may polish something you later cut.","Your own draft is hard to see, because you know what you meant. Get **fresh eyes**: take a break, change the form (print it, use a bigger font or another screen), listen to it, or imagine the real reader opening it.","Then ask five questions, biggest first: **purpose** (what should it do?), **reader** (what do they need?), **content** (is anything missing, extra or wrong?), **order** (is the point first?) and **paragraphs** (does each one do one job?)."],
         builder:["**A revision plan.** Write the three changes you will make, biggest first. Make the biggest change before you look at the others: moving the point to the top often makes later changes unnecessary.","**Revision often sends you back.** A missing date means you must find it. A text with no clear purpose may need a new plan. This is the normal loop of the writing process.","**Match the effort to the stakes.** A chat message needs one reread. An email to a company needs the five questions. An application, report or public notice needs the five questions, a break and a second reader.","**When time is short,** ask the questions in order and stop when time runs out. A clear point with one typo works better than polished sentences with no point."],
         pro:["**What experienced writers do.** In a 1980 study of revision, Nancy Sommers reported that the student writers she studied mostly changed words and phrases, while experienced adult writers added, cut and moved larger parts. Writing centers call purpose, content and order **higher-order concerns**, and sentence-level and surface matters **lower-order concerns**.","**Tools for the big questions.** A reverse outline (one line per paragraph: what it says and what it does) shows the shape that is really on the page. A purpose sentence (“After reading this, my reader will…”) tests every part: any paragraph that doesn’t serve it is a candidate to cut or move.","**Keep versions.** Save the draft before you revise, so you can compare and go back. The Writing Lab’s Versions and Compare tools do this on your device."]},
       related:["writing-process","writing-outlines","cutting-words","proofreading-techniques","revision-feedback"],
@@ -1079,7 +1079,7 @@ ICA.addUnit({
       checked:"2026-12"},
     {id:"cutting-words", title:"Cutting: words that do no work", aka:["concise writing","omit needless words","wordiness","cut 10%"], tags:["writing","revision","style"], summary:"Five kinds of words to cut, bigger cuts of sentences and paragraphs, and the words you should keep.",
       levels:{
-        starter:["Every word costs the reader a little time. Cutting gives that time back, and it makes the important words easier to find.","Five kinds of words often do no job: **filler phrases** (“due to the fact that” → “because”), **redundant pairs** (“each and every” → “each”), **redundant modifiers** (“completely finished” → “finished”), **stacked hedges** (“might possibly perhaps” → “might”) and **throat-clearing** (“I am writing to let you know that…”).","But shorter isn’t always better. Keep polite words, honest hedges, reasons, linking words and what a new reader needs."],
+        starter:["Every word costs the reader a little time. Cutting gives that time back, and it makes the important words easier to find.","Five kinds of words often do no job: **filler phrases** (“due to the fact that” instead of “because”), **redundant pairs** (“each and every” instead of “each”), **redundant modifiers** (“completely finished” instead of “finished”), **stacked hedges** (“might possibly perhaps” instead of “might”) and **throat-clearing** (“I am writing to let you know that…”).","But shorter isn’t always better. Keep polite words, honest hedges, reasons, linking words and what a new reader needs."],
         builder:["**Cut big first.** Whole sentences and paragraphs save the most: repeats (“As mentioned above…”), the obvious (“Email is an important way to communicate”), and parts that don’t serve the purpose. Then cut single words.","**A 10% target.** Cutting 10% of a draft is a useful exercise: it makes you find the weakest parts. The novelist Stephen King describes the rule “second draft = first draft minus 10%” in his book *On Writing* (2000). It is a target, not a law.","**Keep a scraps file.** Paste what you cut into another file. Cutting is easier when nothing is lost forever.","**Check after cutting.** Read the new version once. If you cut a reason, a name, a date or a “please,” put it back."],
         pro:["**Guidance.** The *Federal Plain Language Guidelines* (2011) have a section “Omit unnecessary words” (III.a.3.ii). GOV.UK’s writing guidance suggests splitting sentences over 25 words.","**Over-cutting.** Telegram style (“Elevator broken. Stairs till Fri.”) forces readers to rebuild the grammar, which is harder in a second language, and it can turn a hedge into a promise. Concision means no more words than clarity needs, not as few words as possible.","**Hedges.** One honest hedge (“may,” “about,” “usually”) is accurate writing. A stack of them (“it might possibly perhaps be the case”) sounds unsure and wastes words. Cut the stack to one word, not to none."]},
       related:["concise-writing","revision-strategies","point-first-openings","sentence-length-rhythm"],
@@ -1089,15 +1089,15 @@ ICA.addUnit({
     {id:"proofreading-techniques", title:"Proofreading: read aloud, read in passes, use a checklist", aka:["proofreading tips","read aloud","editing checklist","real-word errors"], tags:["writing","proofreading","editing"], summary:"Why your own errors hide, how reading aloud and proofreading in passes find them, what spell-checkers miss, and how to build your own checklist.",
       levels:{
         starter:["In your own writing, your mind sees what you meant to write. So it slides over a missing word, a doubled “the,” or “form” typed for “from.”","Read differently. **Read aloud**, or let a computer voice read to you: you hear missing words, doubled words and sentences too long for one breath. **Proofread in passes**: look for one kind of error at a time. **Change the form**: a bigger font, a printout or another screen.","Proofread last, after revising and editing."],
-        builder:["**Five passes.** 1: names, numbers, dates and days (does the day match the date?). 2: missing and doubled words (read aloud). 3: spelling and look-alike words (read slowly; try the last sentence first). 4: punctuation and format. 5: before you send: links, attachments and who it goes to.","**What checkers miss.** A spell-checker compares words with a word list, so it misses **real-word errors**: “there” for “their,” “manger” for “manager.” **Autocorrect** can change a name or a rare word into a common one as you type. Check names, places and technical words yourself.","**An editing checklist.** Six to ten lines, from big to small: the revision questions, your editing points and your own errors. Keep it where you write."],
-        pro:["**A personal error list.** Collect your own patterns from feedback, from a checker’s marks and from errors you find. Writers whose first language isn’t English often have patterns linked to their first language, such as articles or plural endings; these are normal. Make each line searchable (“informations,” “its/it’s”) and use Find to check every case.","**House style.** Workplaces, schools and publishers often have a style guide for numbers, dates, capitals and spelling. Add its main rules to your checklist.","**Limits.** Proofreading catches surface errors. It can’t fix a missing point or a wrong order: those are revision problems, and they come first."]},
+        builder:["**Five passes.** Pass 1 checks names, numbers, dates and days: does the day match the date? Pass 2 finds missing and doubled words, so read aloud. Pass 3 checks spelling and look-alike words; read slowly, and try the last sentence first. Pass 4 checks punctuation and format. Pass 5 comes just before you send: check the links, the attachments and who it goes to.","**What checkers miss.** A spell-checker compares words with a word list, so it misses **real-word errors**: “there” for “their,” “manger” for “manager.” **Autocorrect** can change a name or a rare word into a common one as you type. Check names, places and technical words yourself.","**An editing checklist.** Keep it to six to ten lines, from big to small: the revision questions, your editing points and your own errors. Keep it where you write."],
+        pro:["**A personal error list.** Collect your own patterns from feedback, from a checker’s marks and from errors you find. Writers whose first language isn’t English often have patterns linked to their first language, such as articles or plural endings; these are normal. Make each line searchable (“informations,” or “its” and “it’s”) and use Find to check every case.","**House style.** Workplaces, schools and publishers often have a style guide for numbers, dates, capitals and spelling. Add its main rules to your checklist.","**Limits.** Proofreading catches surface errors. It can’t fix a missing point or a wrong order: those are revision problems, and they come first."]},
       related:["editing-proofreading","revision-strategies","style-guides-house-style","ai-language-tools"],
       read:[{book:"wordcrw", where:"“Revising”: “Editing”"},{book:"bcs", where:"Chapter 7, “Revising and Presenting Your Writing”: “Proofreading and Design Evaluation”"}],
       sources:[{t:"The Word on College Reading and Writing: Editing", url:"https://openoregon.pressbooks.pub/wrd/chapter/editing/"}],
       checked:"2026-12"},
     {id:"feedback-on-writing", title:"Feedback on writing: ask, give, use", aka:["peer feedback","peer review of drafts","reader-response feedback","writing workshop"], tags:["writing","feedback","revision"], summary:"How to ask for feedback that helps, how to give comments that are exact and kind, and how to decide what to do with each comment.",
       levels:{
-        starter:["Another reader can read your text without knowing what you meant, so they find problems you can’t see.","**Ask well.** Say who the text is for, what it should do, how finished it is, two or three questions, and when you need the answers. “Can you look at this?” usually gets “Looks good!”","**Give well.** Answer the writer’s questions first. Say exactly what works. Describe your reading: “I got lost here,” “I expected the date earlier.” Choose two or three points, and fit the stage: on an early draft, comment on purpose and order, not commas."],
+        starter:["Another reader can read your text without knowing what you meant, so they find problems you can’t see.","**Ask well.** Say who the text is for, what it should do and how finished it is. Ask two or three questions, and say when you need the answers. “Can you look at this?” usually gets “Looks good!”","**Give well.** Answer the writer’s questions first. Say exactly what works. Describe your reading: “I got lost here,” “I expected the date earlier.” Choose two or three points, and fit the stage: on an early draft, comment on purpose and order, not commas."],
         builder:["**Two kinds of comment.** **Reader-response feedback** describes what happened as you read. Only a reader can give it, and it is hard to argue with. **Directive feedback** suggests a change (“Move the date to the first line”). It is useful when you are sure and the writer asked for suggestions.","**About the text, not the person.** “This sentence is hard to follow” helps; “You write confusingly” hurts and doesn’t say where.","**Using feedback.** Read all the comments once. Then decide for each: **act** (you agree, or two readers say the same), **test** (you aren’t sure: try both) or **decline** (it doesn’t fit the reader or purpose). Note a reason. Thank your readers and tell them what changed."],
         pro:["**Patterns matter more than fixes.** If two readers stumble in the same place, there is a real problem there, even if they suggest different fixes and you choose a third.","**Choosing readers.** The best reader is like the real reader. Someone outside your field is good for public texts; a club member is good for a club notice. An honest friend who reads carefully is worth more than a busy expert.","**Logs.** For long texts with many comments, a feedback log (comment, who said it, decision, reason) keeps track. Writing groups and workshops use the same steps, in person or online."]},
       related:["feedback-conversations","revision-feedback","revision-strategies","receiving-design-feedback"],
@@ -1106,9 +1106,9 @@ ICA.addUnit({
       checked:"2026-12"},
     {id:"ai-writing-honest-use", title:"Writing tools and AI assistants, used honestly", aka:["AI writing assistant","citing AI","AI disclosure","grammar checkers"], tags:["writing","AI","integrity"], summary:"What checkers and AI assistants can and can’t do for a writer, the risks, and the 2025 APA and MLA rules for saying how you used AI.",
       levels:{
-        starter:["**Checkers** (spelling, grammar, style, readability) catch things you miss, but they guess. Treat each suggestion as a question: does it keep my meaning and fit my reader? Accept, change or ignore it.","**AI assistants** produce likely words from patterns in huge amounts of text. They can help with ideas, options (“three shorter subject lines”), a check against your list, explanations and practice questions. You stay the writer: you choose and check.","**Risks:** invented facts and sources, changed meaning, a flat voice, privacy (don’t paste private or confidential text) and rules (some courses and workplaces don’t allow AI for some tasks)."],
-        builder:["**Four rules.** Follow the rules of your course, employer or publication first; ask if you aren’t sure. Say what the tool did. Check every fact and source yourself. Don’t present AI text as your own where your own work is expected.","**Disclosure.** A short note: which tool, for what, and how you checked it. “I used an AI assistant to suggest three subject lines. I wrote and checked the email myself.”","**Checking a rewrite.** List every change. Reject invented details, lost hedges (“may” → “will”), added pressure or promises, and general phrases that replace your exact details. Ask for one job (“Check for errors only. Don’t change the meaning.”) rather than “make it better.”"],
-        pro:["**APA (September 9, 2025).** The AI company is the author; AI can’t be an author. The reference gives the company, the date, a title for the chat (marked [Generative AI chat]), the tool and model, and a link to the chat where there is one. Describe how you used the tool in the text (for example, the Method section). Prompts go in the text or an appendix, not the reference.","**MLA (August 13, 2025, updated October 2025).** Don’t treat the tool as the author. The title position describes what was made, including the prompt; the tool is the container; then the model, the company, the date and a link. Acknowledge substantive AI use even when you quote nothing, and follow any source the AI names back to the original.","**Chicago (18th edition, 2024, §14.112).** Usually a note or a mention in the text with the prompt, the tool, the developer and the date; chats are usually not listed in the bibliography. Many library guides still show the 2023 formats, so check the style body itself. AI detectors make mistakes, so a detector score is not proof."]},
+        starter:["**Checkers** (spelling, grammar, style, readability) catch things you miss, but they guess. Treat each suggestion as a question: does it keep my meaning and fit my reader? Accept, change or ignore it.","**AI assistants** produce likely words from patterns in huge amounts of text. They can help with ideas, options (“three shorter subject lines”), a check against your list, explanations and practice questions. You stay the writer: you choose and check.","**The risks** are invented facts and sources, changed meaning, a flat voice, privacy (don’t paste private or confidential text) and rules (some courses and workplaces don’t allow AI for some tasks)."],
+        builder:["**Four rules.** Follow the rules of your course, employer or publication first; ask if you aren’t sure. Say what the tool did. Check every fact and source yourself. Don’t present AI text as your own where your own work is expected.","**Disclosure.** A disclosure is a short note that says which tool you used, what for, and how you checked its work. “I used an AI assistant to suggest three subject lines. I wrote and checked the email myself.”","**Checking a rewrite.** List every change. Reject invented details, lost hedges (“may” changed to “will”), added pressure or promises, and general phrases that replace your exact details. Ask for one job (“Check for errors only. Don’t change the meaning.”) rather than “make it better.”"],
+        pro:["**APA (September 9, 2025).** The AI company is the author; AI can’t be an author. The reference gives the company, the date, a title for the chat (marked [Generative AI chat]), the tool and model, and a link to the chat where there is one. Describe how you used the tool in the text (for example, the Method section). Prompts go in the text or an appendix, not the reference.","**MLA (August 13, 2025, updated October 2025).** Don’t treat the tool as the author. The title position describes what was made, including the prompt; the tool is the container; then the model, the company, the date and a link. Say how you used AI even when you quote none of its text, and follow any source the AI names back to the original.","**Chicago (18th edition, 2024, §14.112).** Chicago usually uses a note or a mention in the text with the prompt, the tool, the developer and the date; chats are usually not listed in the bibliography. Many library guides still show the 2023 formats, so check the style guide itself. AI detectors make mistakes, so a detector score is not proof."]},
       related:["ai-language-tools","prompting-well","ai-privacy-disclosure","ai-chatbot-accuracy","ai-research-policies"],
       read:[{book:"twe2", where:"Section 1.4 “Gen AI and Technical Writing”"},{book:"caw", where:"Section 6.1 “Emailing”: “Using AI to Help Write Emails”"}],
       sources:[{t:"APA Style: How to cite generative AI references (September 9, 2025)", url:"https://apastyle.apa.org/blog/cite-generative-ai-references"},{t:"MLA Style Center: Citing generative AI (updated and revised, August 13, 2025)", url:"https://style.mla.org/citing-generative-ai-updated-revised/"},{t:"Georgetown University Library: Citing generative AI", url:"https://guides.library.georgetown.edu/ai/citing"},{t:"Stanford HAI: AI detectors biased against non-native English writers (2023)", url:"https://hai.stanford.edu/news/ai-detectors-biased-against-non-native-english-writers"}],

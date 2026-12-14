@@ -71,7 +71,7 @@ ICA.addUnit({
       {warn:"Git is built for **text** files, where it can show line-by-line changes. It can store images, Word files and PDFs too, but it can’t show what changed inside them, and large ones make the repository big. For those, cloud storage with version history is often the better tool."}
     ]},
     {h:"Your turn: a repository on GitHub", body:[
-      "Now make a repository and two commits yourself. You need your GitHub account from Unit 5 and a browser. Everything here works on a phone or a computer.",
+      "Now make a repository and two commits yourself. You need your GitHub account from Unit 5 and a browser, on a phone or a computer.",
       {tip:"**If a button is missing on your phone.** GitHub’s pages fit small screens, but now and then a menu is hidden. If you can’t find a button from these steps, switch your browser to the desktop version of the page. In Chrome on Android, tap **⋮** and check **Desktop site**. In Safari on iPhone, tap **aA** in the address bar and choose **Request Desktop Website**."},
       {h:"Your turn 1"},
       {ol:[
@@ -2010,7 +2010,7 @@ ICA.addUnit({
    {id:"t2u7-q03", lesson:"t2u7-l1", level:1, q:"Where does Git keep a repository’s history?", options:[
      {t:"In a hidden `.git` folder inside the project folder", ok:true, why:"Delete `.git` and the folder becomes an ordinary folder with no history."},
      {t:"Only on GitHub’s servers", why:"Git stores history locally. GitHub can hold another copy, but it isn’t required."},
-     {t:"In a separate file next to each file you edit", why:"Git keeps everything together in one `.git` folder, not file by file."},
+     {t:"In a separate hidden file next to each file you edit", why:"Git keeps everything together in one `.git` folder, not file by file."},
      {t:"In your computer’s recycle bin or trash", why:"The trash holds deleted files, not version history."}
    ]},
    {id:"t2u7-q08", lesson:"t2u7-l1", level:2, q:"Which of these projects suits Git best?", options:[
@@ -2039,9 +2039,9 @@ ICA.addUnit({
      {t:"`git check`", why:"There is no `git check` command. Git answers “'check' is not a git command”."}
    ]},
    {id:"t2u7-q05", lesson:"t2u7-l6", level:2, q:"Oluwaseun wants his commits to use his GitHub noreply address instead of his personal email. Where does he find that address?", options:[
-     {t:"On GitHub, under Settings → Emails, after checking **Keep my email addresses private**", ok:true, why:"GitHub shows the noreply address there. He then puts it in `git config --global user.email \"…\"`."},
+     {t:"On GitHub, under Settings → Emails, once the private option is on", ok:true, why:"GitHub shows the noreply address there. He then puts it in `git config --global user.email \"…\"`."},
      {t:"In the output of `git --version`", why:"That only prints Git’s version number. Git on his computer doesn’t know his GitHub account."},
-     {t:"In the output of `git config --global --list`, which creates it", why:"That list shows the email he has set. Git can’t create a GitHub address; only GitHub gives it out."},
+     {t:"In the output of `git config --global --list`, which creates it for him", why:"That list shows the email he has set. Git can’t create a GitHub address; only GitHub gives it out."},
      {t:"In the README of any of his repositories", why:"GitHub doesn’t put the address in READMEs. It is in his account’s email settings."}
    ]},
    {id:"t2u7-q06", lesson:"t2u7-l6", level:2, q:"What does `git config --global init.defaultBranch main` do?", options:[
@@ -2170,7 +2170,7 @@ ICA.addUnit({
    {id:"t2u7-q24", lesson:"t2u7-l3", level:2, q:"Amara runs `git merge new-colors` and Git prints `Merge made by the 'ort' strategy.` What does that tell her about the two branches?", options:[
      {t:"Both had new commits since they split, so Git made a merge commit", ok:true, why:"When both sides moved on, Git combines them in a new commit with two parents."},
      {t:"Only `new-colors` had new commits", why:"Then Git would print `Fast-forward` and make no new commit."},
-     {t:"There was a conflict that she must resolve", why:"A conflict prints `CONFLICT` and `Automatic merge failed`. This merge finished."},
+     {t:"There was a conflict that she must now resolve by hand before merging", why:"A conflict prints `CONFLICT` and `Automatic merge failed`. This merge finished."},
      {t:"Git deleted `new-colors` after merging it", why:"Merging never deletes a branch. She deletes it herself with `git branch -d`."}
    ]},
    {id:"t2u7-q29", lesson:"t2u7-l3", level:3, q:"Sione switches from `new-design` to `main` and `design.css` disappears from his folder. What happened?", options:[
@@ -2205,10 +2205,10 @@ ICA.addUnit({
      {t:"Git refuses to merge two edits of the same file", why:"Git merges edits to the same file all the time. It asks only when the edits disagree."}
    ]},
    {id:"t2u7-q28", lesson:"t2u7-l8", level:2, q:"Halfway through a conflict, Ana has typed a new version of the line, but she hasn’t run `git add`. Then she runs `git merge --abort`. What happens to the text she typed?", options:[
-     {t:"It is thrown away: the files go back to how they were before the merge", ok:true, why:"`git merge --abort` returns everything to the state before the merge started, including the conflicted files."},
+     {t:"It is thrown away: the files go back to how they were before", ok:true, why:"`git merge --abort` returns everything to the state before the merge started, including the conflicted files."},
      {t:"It is kept, and the merge finishes", why:"Abort cancels the merge. Nothing is merged and her typed text is not kept."},
      {t:"It is committed automatically", why:"Git never commits for you. Abort undoes the whole merge."},
-     {t:"Git refuses to abort because she typed in the file", why:"Abort works at any point before the merge is committed."}
+     {t:"Git refuses to abort, because she has already typed in the file", why:"Abort works at any point before the merge is committed."}
    ]},
    {id:"t2u7-q30", lesson:"t2u7-l8", level:2, q:"Which habit makes merge conflicts smaller and rarer?", options:[
      {t:"Short-lived branches that merge `main` in often", ok:true, why:"Small, frequent merges meet small conflicts early."},
@@ -2276,7 +2276,7 @@ ICA.addUnit({
      {t:"`git push`: commits stay on his laptop until he pushes them", ok:true, why:"Pages only sees commits that reach the publishing branch on GitHub."},
      {t:"To turn Pages off and on again", why:"Pages is set up; it just hasn’t received any new commits."},
      {t:"To delete the old site first", why:"Each deploy replaces the site; nothing needs deleting."},
-     {t:"To make the commits on GitHub’s website instead", why:"Pushed commits deploy exactly like website commits."}
+     {t:"To make the commits on GitHub’s website instead of on his laptop", why:"Pushed commits deploy exactly like website commits."}
    ]},
    {id:"t2u7-q40", lesson:"t2u7-l9", level:3, q:"Kenji’s `git pull` stops with “You have divergent branches and need to specify how to reconcile them.” What’s going on, and what’s a simple fix?", options:[
      {t:"Both sides have new commits; tell Git to merge them", ok:true, why:"Git wants to know how to combine diverged histories. Setting `git config --global pull.rebase false` makes pulls merge them, the simplest choice for beginners."},
@@ -2286,7 +2286,7 @@ ICA.addUnit({
    ]},
    {id:"t2u7-q58", lesson:"t2u7-l9", level:1, q:"Kofi’s `git status` says: “Your branch is ahead of 'origin/main' by 3 commits.” What does it mean?", options:[
      {t:"He has 3 commits that GitHub doesn’t have yet", ok:true, why:"“Ahead” means local commits waiting to be pushed. `git push` sends them."},
-     {t:"GitHub has 3 commits he doesn’t have yet", why:"That would be “behind”. Then he would pull."},
+     {t:"GitHub has 3 commits that he doesn’t have on his laptop yet", why:"That would be “behind”. Then he would pull."},
      {t:"His branch has 3 merge conflicts", why:"Conflicts show as “both modified”. “Ahead” counts commits."},
      {t:"He has 3 files that are staged", why:"Staged files are listed under “Changes to be committed”, not counted as “ahead”."}
    ]},
@@ -2328,10 +2328,10 @@ ICA.addUnit({
      {t:"Her guess at which file is wrong, without saying what she did", why:"A guess can help, but without steps the maintainer can’t check it."}
    ]},
    {id:"t2u7-q60", lesson:"t2u7-l5", level:2, q:"A merged pull request broke the site’s menu. What does the **Revert** button on that pull request do?", options:[
-     {t:"It creates a new pull request that undoes the merge; merging it finishes the undo", ok:true, why:"Like `git revert`, it adds an undoing change and keeps the history."},
+     {t:"It opens a new pull request that undoes the merge", ok:true, why:"Like `git revert`, it adds an undoing change and keeps the history."},
      {t:"It deletes the merged commits from the history", why:"Nothing is deleted. The undo is a new change on top."},
      {t:"It reopens the old pull request", why:"Revert makes a new pull request. The old one stays merged."},
-     {t:"It changes the site back at once, with no review", why:"The revert is a pull request, so it can be checked before you merge it."}
+     {t:"It changes the live site back at once, with no review needed", why:"The revert is a pull request, so it can be checked before you merge it."}
    ]},
    /* ---- Lesson 10 · Keeping a repository clean and safe ---- */
    {id:"t2u7-q44", lesson:"t2u7-l10", level:3, q:"Ana committed `.env` with an API key last month, and only now adds `.env` to `.gitignore`. Is the key now protected?", options:[
@@ -2365,8 +2365,8 @@ ICA.addUnit({
      {t:"`LICENSE`", why:"The license should be committed so everyone can read it."}
    ]},
    {id:"t2u7-q61", lesson:"t2u7-l10", level:2, q:"Kenji keeps a real API key in `.env`, which is listed in `.gitignore`. Why does he also commit a file called `.env.example`?", options:[
-     {t:"It shows others which settings they need, with made-up values instead of real secrets", ok:true, why:"Teammates copy it to their own `.env` and add their own keys. No real secret is ever committed."},
-     {t:"It is a backup of the real key, in case he loses `.env`", why:"Then the real key would be in the repository. The example must hold made-up values only."},
+     {t:"It shows which settings others need, with made-up values", ok:true, why:"Teammates copy it to their own `.env` and add their own keys. No real secret is ever committed."},
+     {t:"It is a backup copy of the real key, in case he ever loses `.env`", why:"Then the real key would be in the repository. The example must hold made-up values only."},
      {t:"Git needs it before `.gitignore` works", why:"`.gitignore` works on its own. The example file is for people."},
      {t:"It hides `.env` from GitHub’s push protection", why:"It hides nothing. It is a harmless example file."}
    ]}

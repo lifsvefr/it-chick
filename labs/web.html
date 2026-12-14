@@ -68,7 +68,7 @@ BY.scratch = BY["wl-scratch"] = {id:"scratch", scratch:true, title:"Blank page",
   start:{html:"<h1>Hello!</h1>\n<p>Change this text, or write any HTML you like.</p>\n<button id=\"go\">Tap me</button>\n", css:"/* CSS goes here */\nh1 {\n  color: #2f5d3a;\n}\n", js:"// JavaScript goes here\nconsole.log(\"Hello from JavaScript\");\n"},
   task:"A blank page for trying HTML, CSS and JavaScript. Switch between the three tabs to edit each one; the preview updates as you type. The **Console** under the preview shows what `console.log()` prints and any JavaScript errors, even from buttons you tap in the preview. **Check my code** looks for typos. Nothing is graded here, and your code is saved on this device."};
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.web = s.labs.web || {}; return s.labs.web; }
-function setTitle(t){ document.title = t + " · Web Lab"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Web Lab" ? "Web Lab · IT CHICK Academy" : t + " · Web Lab"; bar.querySelector(".title").textContent = t; }
 var LANG = {html:"HTML", css:"CSS", js:"JavaScript"};
 /* a live console under the preview: on the Blank page, console-only challenges and any challenge where you write JavaScript
    (so console.log inside a click listener shows up when you tap the preview) */
@@ -179,7 +179,7 @@ async function check(){
   else h += '<b class="h">'+(res.ok ? "✓ "+["It works!","Nicely done.","That’s it!","Yes!"][ch.i % 4] : hard.length ? "Some code can’t be read yet" : "Not quite yet")+'</b>';
   if (hard.length || soft.length){
     h += '<div class="lint">'+hard.concat(soft).sort(function(a, b){ return a.pane === b.pane ? a.line - b.line : 0; }).slice(0, 6).map(function(x){ return '<button class="'+(x.soft ? "soft" : "")+'" data-goto="'+x.pane+':'+x.line+'"><b>'+LANG[x.pane]+' · line '+x.line+(x.soft ? ' · tip' : '')+'</b><br>'+esc(x.msg)+'</button>'; }).join("")+'</div>';
-    if (hard.length) h += '<p class="small muted">Tap a message to jump to that line. Browsers quietly skip code they can’t read, so fix these first.</p>';
+    if (hard.length) h += '<p class="small muted">Tap a message to jump to that line. Browsers skip code they can’t read without telling you, so fix these first.</p>';
   }
   if (res.errors.length){
     var jsEdit = (ch.edit || []).indexOf("js") > -1;

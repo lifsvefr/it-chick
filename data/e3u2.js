@@ -260,8 +260,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Write in Japanese, using kana and any kanji you like. Keep your notes private unless you choose to share them.",
         tasks:[
-          {t:"Write your own self-introduction", how:["Start with はじめまして。", "Say your name with です (no さん), and one more sentence with です about you: what you do, or where you are from (for example [学生]{がくせい}です or [会社員]{かいしゃいん}です).", "Close with よろしくおねがいします。", "Model: 「はじめまして。アナです。[会社員]{かいしゃいん}です。よろしくおねがいします。」", "Check yours: no さん after your own name · です at the end of each sentence · [私]{わたし}は no more than once."], write:"はじめまして。…です。…です。よろしくおねがいします。"},
-          {t:"Five sentences about people and things you know", how:["Write five X は Y です sentences about people you know or things around you. Use names with さん, never あなた.", "Make one of them negative and one past.", "Model: 「ふみこさんは[大家]{おおや}さんです。」「トビーさんは[先生]{せんせい}じゃありません。」「[昨日]{きのう}は[雨]{あめ}でした。」", "Check yours: は after each topic · さん after other people’s names · nothing added after ありません or でした."], write:"1… 2… 3… 4… 5…"},
+          {t:"Write your own self-introduction", how:["Start with はじめまして。", "Say your name with です (no さん), and one more sentence with です about you: what you do, or where you are from (for example [学生]{がくせい}です or [会社員]{かいしゃいん}です).", "Close with よろしくおねがいします。", "Model: 「はじめまして。アナです。[会社員]{かいしゃいん}です。よろしくおねがいします。」", "Check yours. Don’t put さん after your own name. End each sentence with です. Use [私]{わたし}は no more than once."], write:"はじめまして。…です。…です。よろしくおねがいします。"},
+          {t:"Five sentences about people and things you know", how:["Write five X は Y です sentences about people you know or things around you. Use names with さん, never あなた.", "Make one of them negative and one past.", "Model: 「ふみこさんは[大家]{おおや}さんです。」「トビーさんは[先生]{せんせい}じゃありません。」「[昨日]{きのう}は[雨]{あめ}でした。」", "Check yours. Put は after each topic and さん after other people’s names. Add nothing after ありません or でした."], write:"1… 2… 3… 4… 5…"},
           {t:"Record yourself (privately) reading your sentences", how:["Use any voice recorder on your phone or computer. Nobody else needs to hear it.", "Read your introduction and your sentences. Check that you read the particle は as わ.", "Listen back once and note one thing to improve."], write:"What I noticed when I listened back…"}
         ],
         proof:"A short self-introduction, five sentences with は and です (one negative, one past), and a private recording."},
@@ -503,8 +503,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Write in Japanese, about people and things you know. Short, true sentences are the best practice.",
         tasks:[
-          {t:"Questions and answers", how:["Write three yes–no questions about people you know: name + さん + は + … + ですか.", "Answer each one. Make at least one answer “no”, and add the right information.", "Model: 「ふみこさんは[学生]{がくせい}ですか。」「いいえ、ちがいます。[大家]{おおや}さんです。」", "Check yours: か at the end · はい with そうです, いいえ with ちがいます or a negative · names with さん instead of あなた."], write:"Question 1… Answer… Question 2… Answer… Question 3… Answer…"},
-          {t:"Things and their owners", how:["Write five phrases with の about things around you: whose they are, or what kind they are.", "Model: [私]{わたし}のスマホ · [友]{とも}だちの[名前]{なまえ} · [日本語]{にほんご}の[本]{ほん}", "Check yours: the owner or describing noun comes first · one の between each pair of nouns."], write:"1… 2… 3… 4… 5…"},
+          {t:"Questions and answers", how:["Write three yes–no questions about people you know: name + さん + は + … + ですか.", "Answer each one. Make at least one answer “no”, and add the right information.", "Model: 「ふみこさんは[学生]{がくせい}ですか。」「いいえ、ちがいます。[大家]{おおや}さんです。」", "Check yours. Each question ends in か. はい goes with そうです, and いいえ goes with ちがいます or a negative. Use names with さん instead of あなた."], write:"Question 1… Answer… Question 2… Answer… Question 3… Answer…"},
+          {t:"Things and their owners", how:["Write five phrases with の about things around you: whose they are, or what kind they are.", "Model: [私]{わたし}のスマホ · [友]{とも}だちの[名前]{なまえ} · [日本語]{にほんご}の[本]{ほん}", "Check yours. The owner or the describing noun comes first, and there is one の between each pair of nouns."], write:"1… 2… 3… 4… 5…"},
           {t:"ね and よ", how:["Write two short sentences with ね (things the listener knows too) and one with よ (news for the listener).", "Model: 「いい[天気]{てんき}ですね。」「[今日]{きょう}は[休]{やす}みですね。」「[明日]{あした}はテストですよ。」", "Read them aloud. Let your voice go up a little on ね."], write:"…ね。 …ね。 …よ。"}
         ],
         proof:"Three questions with answers, five phrases with の, and three sentences with ね and よ."},
@@ -689,7 +689,7 @@ ICA.addUnit({id:"e3u2",
           after:8},
         {id:"e3u2-l2-x8",
           type:"type",
-          q:"Rodrigo is at a station and needs the toilet. Type the missing question word: 「すみません、トイレは＿＿ですか。」 (“Excuse me, where is the toilet?”)",
+          q:"Rodrigo is at a station and needs to find the restroom. Type the missing question word: 「すみません、トイレは＿＿ですか。」 (“Excuse me, where is the toilet?”)",
           answer:["どこ", "どちら"],
           wrongs:[
             {v:"どれ", why:"どれ asks “which one?” among several things. For a place, ask with どこ."},
@@ -740,8 +740,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Use the things around you. You can do these tasks anywhere: at home, at work or on a walk.",
         tasks:[
-          {t:"Label five things around you", how:["Pick five things: some within reach, one across the room, one you can see through a window.", "For each, write a sentence with これ, それ or あれ. Imagine a friend sitting across from you.", "Rewrite two of them with この, その or あの and a noun.", "Model: 「これはスマホです。」「それはかさです。」「あれは[山]{やま}です。」「この[本]{ほん}は[私]{わたし}のです。」", "Check yours: これ・それ・あれ stand alone before は · この・その・あの have a noun after them · the word fits how far the thing is from you and from your friend."], write:"これは…です。それは…です。あれは…です。この…は…です。"},
-          {t:"Ask about places", how:["Write three questions with X はどこですか about places you know: a station, a shop, the toilet.", "Write an answer for each with ここ, そこ or あそこ.", "Model: 「すみません、[駅]{えき}はどこですか。」「あそこです。」", "Check yours: the place you ask about comes first, with は · どこ stands where the answer goes."], write:"…はどこですか。—…です。"}
+          {t:"Label five things around you", how:["Pick five things: some within reach, one across the room, one you can see through a window.", "For each, write a sentence with これ, それ or あれ. Imagine a friend sitting across from you.", "Rewrite two of them with この, その or あの and a noun.", "Model: 「これはスマホです。」「それはかさです。」「あれは[山]{やま}です。」「この[本]{ほん}は[私]{わたし}のです。」", "Check yours. これ・それ・あれ stand alone before は. この・その・あの always have a noun after them. Each word fits how far the thing is from you and from your friend."], write:"これは…です。それは…です。あれは…です。この…は…です。"},
+          {t:"Ask about places", how:["Write three questions with X はどこですか about places you know: a station, a shop, the toilet.", "Write an answer for each with ここ, そこ or あそこ.", "Model: 「すみません、[駅]{えき}はどこですか。」「あそこです。」", "Check yours. The place you ask about comes first, with は. どこ stands where the answer goes."], write:"…はどこですか。—…です。"}
         ],
         proof:"Five labeled things (three with これ・それ・あれ and two with この・その・あの + noun), and three where-questions with answers."},
       read:[
@@ -958,8 +958,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Use real people, things and photos from your own life.",
         tasks:[
-          {t:"Questions for a new classmate", how:["Write four questions you could ask someone you have just met. Use a different question word in each.", "Model: 「お[名前]{なまえ}は[何]{なん}ですか。」「お[国]{くに}はどこですか。」「[日本語]{にほんご}の[先生]{せんせい}はだれですか。」「テストはいつですか。」 (お[国]{くに} is a polite way to say “your country”.)", "Check yours: the question word stands where the answer will go · 何 is read なん before です · か at the end."], write:"1… 2… 3… 4…"},
-          {t:"Practice は and が with a photo", how:["Choose a photo with several people or things in it.", "Write one question with どれが or どの[人]{ひと}が, and answer it with が.", "Then write one sentence with は about the same person or thing.", "Model: 「どの[人]{ひと}がまりやさんですか。」「この[人]{ひと}がまりやさんです。」「まりやさんは[学生]{がくせい}です。」", "Check yours: が after the question word and after the word that answers it · は for a person or thing that is already the topic."], write:"どの…が…ですか。—…が…です。…は…です。"}
+          {t:"Questions for a new classmate", how:["Write four questions you could ask someone you have just met. Use a different question word in each.", "Model: 「お[名前]{なまえ}は[何]{なん}ですか。」「お[国]{くに}はどこですか。」「[日本語]{にほんご}の[先生]{せんせい}はだれですか。」「テストはいつですか。」 (お[国]{くに} is a polite way to say “your country”.)", "Check yours. The question word stands where the answer will go. 何 is read なん before です. Each question ends in か."], write:"1… 2… 3… 4…"},
+          {t:"Practice は and が with a photo", how:["Choose a photo with several people or things in it.", "Write one question with どれが or どの[人]{ひと}が, and answer it with が.", "Then write one sentence with は about the same person or thing.", "Model: 「どの[人]{ひと}がまりやさんですか。」「この[人]{ひと}がまりやさんです。」「まりやさんは[学生]{がくせい}です。」", "Check yours. Put が after the question word and after the word that answers it. Use は for a person or thing that is already the topic."], write:"どの…が…ですか。—…が…です。…は…です。"}
         ],
         proof:"Four questions with different question words, and a question and answer with が plus a sentence with は."},
       read:[{book:"taekim", where:"Basic Grammar, “Introduction to Particles”", note:"は, も and が, including が after question words."}]},
@@ -1001,7 +1001,7 @@ ICA.addUnit({id:"e3u2",
                 ["[見]{み}ます", "[見]{み}ません", "[見]{み}ました", "[見]{み}ませんでした"],
                 ["します", "しません", "しました", "しませんでした"]
               ]},
-            {ex:"[昨日]{きのう}は[映画]{えいが}を[見]{み}ました。\nI saw a film yesterday.\n\n[肉]{にく}を[食]{た}べません。\nI don’t eat meat.\n\n[昨日]{きのう}は[勉強]{べんきょう}しませんでした。\nI didn’t study yesterday.", label:"In sentences"},
+            {ex:"[昨日]{きのう}は[映画]{えいが}を[見]{み}ました。\nI saw a movie yesterday.\n\n[肉]{にく}を[食]{た}べません。\nI don’t eat meat.\n\n[昨日]{きのう}は[勉強]{べんきょう}しませんでした。\nI didn’t study yesterday.", label:"In sentences"},
             "Notice ませんでした: the negative ません plus でした, the past of です. It is one of the few places where です appears inside a verb ending."
           ]},
         {h:"Your turn 1: the four forms of a verb",
@@ -1040,7 +1040,7 @@ ICA.addUnit({id:"e3u2",
             {table:[
                 ["Time word", "Meaning", "Example"],
                 ["[毎日]{まいにち}, [毎朝]{まいあさ}", "every day, every morning", "[毎朝]{まいあさ}[走]{はし}ります。 I run every morning."],
-                ["[今日]{きょう}, [今晩]{こんばん}", "today, this evening", "[今晩]{こんばん}[映画]{えいが}を[見]{み}ます。 I’ll see a film this evening."],
+                ["[今日]{きょう}, [今晩]{こんばん}", "today, this evening", "[今晩]{こんばん}[映画]{えいが}を[見]{み}ます。 I’ll see a movie this evening."],
                 ["[明日]{あした}", "tomorrow", "[明日]{あした}[来]{き}ます。 I’ll come tomorrow."],
                 ["[昨日]{きのう}, [今朝]{けさ}", "yesterday, this morning", "[今朝]{けさ}パンを[食]{た}べました。 I ate bread this morning."]
               ]},
@@ -1052,7 +1052,7 @@ ICA.addUnit({id:"e3u2",
           ]},
         {h:"Check Your turn 3",
           body:[
-            "**Answers to Your turn 3** (models; yours depend on your life): (1) はい、[飲]{の}みます。 / いいえ、[飲]{の}みません。 (2) はい、[見]{み}ました。 / いいえ、[見]{み}ませんでした。 (3) はい、[勉強]{べんきょう}します。 / いいえ、[勉強]{べんきょう}しません。 Check yours: you answered with the verb, not そうです, and the tense matches the question."
+            "**Answers to Your turn 3** (models; yours depend on your life): (1) はい、[飲]{の}みます。 / いいえ、[飲]{の}みません。 (2) はい、[見]{み}ました。 / いいえ、[見]{み}ませんでした。 (3) はい、[勉強]{べんきょう}します。 / いいえ、[勉強]{べんきょう}しません。 Check yours. You answered with the verb, not そうです, and the tense matches the question."
           ]},
         {h:"Common mistakes",
           body:[
@@ -1101,10 +1101,10 @@ ICA.addUnit({id:"e3u2",
           say:"きのうは映画を見ました。",
           q:"Listen. What did the speaker do yesterday?",
           options:[
-            {t:"Saw a film", ok:true, why:"You heard 「きのうは[映画]{えいが}を[見]{み}ました。」 ました is the past: “saw”."},
-            {t:"Will see a film", why:"Listen to the ending: ました is past. The plan would be [見]{み}ます."},
-            {t:"Didn’t see a film", why:"“Didn’t see” would be [見]{み}ませんでした. The speaker said [見]{み}ました."},
-            {t:"Read a book", why:"The speaker said えいが (a film) and みました (saw)."}
+            {t:"Saw a movie", ok:true, why:"You heard 「きのうは[映画]{えいが}を[見]{み}ました。」 ました is the past: “saw”."},
+            {t:"Will see a movie", why:"Listen to the ending: ました is past. The plan would be [見]{み}ます."},
+            {t:"Didn’t see a movie", why:"“Didn’t see” would be [見]{み}ませんでした. The speaker said [見]{み}ました."},
+            {t:"Read a book", why:"The speaker said えいが (a movie) and みました (saw)."}
           ],
           book:"In the app you hear: 「きのうは[映画]{えいが}を[見]{み}ました。」 What did the speaker do yesterday?"},
         {id:"e3u2-l3-x15",
@@ -1174,8 +1174,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Use your own days. Short, true sentences are the best practice.",
         tasks:[
-          {t:"Write five sentences about your day", how:["Write five sentences with ます forms: three about what you usually do ([毎朝]{まいあさ}…), one about yesterday (ました or ませんでした) and one about tomorrow.", "Use を in at least three of them.", "Model: 「[毎朝]{まいあさ}パンを[食]{た}べます。」「[毎日]{まいにち}[日本語]{にほんご}を[勉強]{べんきょう}します。」「[昨日]{きのう}テレビを[見]{み}ませんでした。」「[明日]{あした}[手紙]{てがみ}を[書]{か}きます。」", "Check yours: the verb comes last · を after the thing the action is done to · past forms for yesterday, ます for habits and plans."], write:"1… 2… 3… 4… 5…"},
-          {t:"Questions for a friend", how:["Write three yes–no questions with verbs that you could ask a friend about their week.", "Write a short answer for each: one “yes” and two “no”.", "Model: 「[昨日]{きのう}[映画]{えいが}を[見]{み}ましたか。」「いいえ、[見]{み}ませんでした。」", "Check yours: か at the end · the answer repeats the verb · the tense in the answer matches the question."], write:"Question 1… Answer… Question 2… Answer… Question 3… Answer…"}
+          {t:"Write five sentences about your day", how:["Write five sentences with ます forms: three about what you usually do ([毎朝]{まいあさ}…), one about yesterday (ました or ませんでした) and one about tomorrow.", "Use を in at least three of them.", "Model: 「[毎朝]{まいあさ}パンを[食]{た}べます。」「[毎日]{まいにち}[日本語]{にほんご}を[勉強]{べんきょう}します。」「[昨日]{きのう}テレビを[見]{み}ませんでした。」「[明日]{あした}[手紙]{てがみ}を[書]{か}きます。」", "Check yours. The verb comes last, and を follows the thing the action is done to. Use past forms for yesterday and ます for habits and plans."], write:"1… 2… 3… 4… 5…"},
+          {t:"Questions for a friend", how:["Write three yes–no questions with verbs that you could ask a friend about their week.", "Write a short answer for each: one “yes” and two “no”.", "Model: 「[昨日]{きのう}[映画]{えいが}を[見]{み}ましたか。」「いいえ、[見]{み}ませんでした。」", "Check yours. Each question ends in か. The answer repeats the verb, and its tense matches the question."], write:"Question 1… Answer… Question 2… Answer… Question 3… Answer…"}
         ],
         proof:"Five sentences about your day with ます forms and を, and three questions with answers."},
       read:[
@@ -1443,7 +1443,7 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Build a verb list you will use for the rest of the course.",
         tasks:[
-          {t:"Build your verb list", how:["Make a list of ten verbs you would use every day (eat, drink, go, come, sleep, read, buy…).", "For each, write the dictionary form, the ます form and the group. Star any godan exceptions.", "Model: [食]{た}べる · [食]{た}べます · ichidan / [帰]{かえ}る · [帰]{かえ}ります · godan ★", "Check yours: each ichidan verb ends in る after an i- or e-sound.", "Each godan ます form has an い-column sound (the *i* vowel) before ます, and する and くる are marked irregular.", "Review the list briefly on three different days this week."], write:"[食]{た}べる / [食]{た}べます / ichidan… "},
+          {t:"Build your verb list", how:["Make a list of ten verbs you would use every day (eat, drink, go, come, sleep, read, buy…).", "For each, write the dictionary form, the ます form and the group. Star any godan exceptions.", "Model: [食]{た}べる · [食]{た}べます · ichidan / [帰]{かえ}る · [帰]{かえ}ります · godan ★", "Check yours. Each ichidan verb ends in る after an i-sound or an e-sound.", "Each godan ます form has an い-column sound (the *i* vowel) before ます, and する and くる are marked irregular.", "Review the list briefly on three different days this week."], write:"[食]{た}べる / [食]{た}べます / ichidan… "},
           {t:"Look up three new verbs", how:["In a dictionary app or website (for example Jisho.org), look up three verbs you want to know, by their English meaning.", "Write down the dictionary form the dictionary gives you. Decide the group yourself, then check: Jisho.org shows the group in each entry, with labels such as “Godan verb” or “Ichidan verb”.", "Write the ます form of each."], write:"1… 2… 3…"}
         ],
         proof:"A ten-verb list with dictionary forms, ます forms and groups, and three new verbs you looked up."},
@@ -1615,7 +1615,7 @@ ICA.addUnit({id:"e3u2",
           q:"Type the particle: 「[毎朝]{まいあさ}、バス＿＿[大学]{だいがく}へ[行]{い}きます。」 (“Every morning I go to the university by bus.”)",
           answer:"で",
           hint:"The bus is how you travel.",
-          hint2:"A way of travelling (by bus, by train, by bike) takes で.",
+          hint2:"A way of traveling (by bus, by train or by bike) takes で.",
           wrongs:[
             {v:"に", why:"に would make the bus a destination. The bus is how you travel, the means: で."},
             {v:"と", why:"と means “with” after a person. A vehicle you travel by takes で."}
@@ -1637,7 +1637,7 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Turn the particles into sentences about your own week.",
         tasks:[
-          {t:"Write your week with particles", how:["Write five sentences about your week. Use each of these at least once: に (time), に or へ (destination), で (place of action) and で (means).", "Circle every particle and write its job above it.", "Model: 「[月曜日]{げつようび}に[大学]{だいがく}へ[行]{い}きます。」「バスで[行]{い}きます。」「[図書館]{としょかん}で[本]{ほん}を[読]{よ}みます。」「[七時]{しちじ}にうちに[帰]{かえ}ります。」", "Check yours: に after clock times and days, but not after [明日]{あした} or [毎日]{まいにち} · で for the place of an action · に or へ for where you go."], write:"[月曜日]{げつようび}に… …で… …へ…"},
+          {t:"Write your week with particles", how:["Write five sentences about your week. Use each of these at least once: に (time), に or へ (destination), で (place of action) and で (means).", "Circle every particle and write its job above it.", "Model: 「[月曜日]{げつようび}に[大学]{だいがく}へ[行]{い}きます。」「バスで[行]{い}きます。」「[図書館]{としょかん}で[本]{ほん}を[読]{よ}みます。」「[七時]{しちじ}にうちに[帰]{かえ}ります。」", "Check yours. Put に after clock times and days, but not after [明日]{あした} or [毎日]{まいにち}. Use で for the place of an action, and に or へ for where you go."], write:"[月曜日]{げつようび}に… …で… …へ…"},
           {t:"Spot に and で in real Japanese", how:["Find any short Japanese text: a sign, a shop’s website, or a free graded reader.", "Copy two sentences with に and two with で, and say which job each one has (time, destination, place of action, means)."], write:"に: … (job) で: … (job)"}
         ],
         proof:"Five sentences about your week with the particles circled and their jobs named, and four particles you found in real Japanese."},
@@ -1655,7 +1655,7 @@ ICA.addUnit({id:"e3u2",
       learn:[
         {h:"と: with someone, and between nouns",
           body:[
-            "**と: with, and.** After a person, と means “with”: 「[友]{とも}だちと[映画]{えいが}を[見]{み}ます。」 (“I watch a film with a friend.”). Between nouns, と means “and”, and it lists everything: 「パンとたまごを[買]{か}いました。」 (“I bought bread and eggs”, and nothing else).",
+            "**と: with, and.** After a person, と means “with”: 「[友]{とも}だちと[映画]{えいが}を[見]{み}ます。」 (“I watch a movie with a friend.”). Between nouns, と means “and”, and it lists everything: 「パンとたまごを[買]{か}いました。」 (“I bought bread and eggs”, and nothing else).",
             "と joins **nouns only**. It can’t join verbs, adjectives or whole sentences: 「✗ [食]{た}べますと[飲]{の}みます」 is wrong. And “by myself” is ひとりで, with で, not と.",
             {ex:"[母]{はは}と[電話]{でんわ}で[話]{はな}しました。 I talked with my mother on the phone.\n[日曜日]{にちようび}と[月曜日]{げつようび}は[休]{やす}みです。 Sunday and Monday are days off.", label:"More with と"},
             {h:"Your turn 1"},
@@ -1732,10 +1732,10 @@ ICA.addUnit({id:"e3u2",
       try:[
         {id:"e3u2-l4-x4",
           type:"mcq",
-          q:"You want to say “I’m going to the cinema with Mariya.” 「まりやさん＿＿[映画館]{えいがかん}へ[行]{い}きます。」",
+          q:"You want to say “I’m going to the movie theater with Mariya.” 「まりやさん＿＿[映画館]{えいがかん}へ[行]{い}きます。」",
           options:[
             {t:"と", ok:true, why:"と after a person means “with”."},
-            {t:"が", why:"が would make Mariya the subject: “Mariya is going to the cinema.” The sentence is about going with her."},
+            {t:"が", why:"が would make Mariya the subject: “Mariya is going to the movie theater.” The sentence is about going with her."},
             {t:"で", why:"で marks a place of action or a means. A person you go with takes と."},
             {t:"を", why:"を marks an object. Mariya is the person you go with, not the object of [行]{い}く."}
           ],
@@ -1743,13 +1743,13 @@ ICA.addUnit({id:"e3u2",
         {id:"e3u2-l9-x1",
           after:2,
           type:"type",
-          q:"Type the particle: 「[友]{とも}だち＿＿[映画]{えいが}を[見]{み}ました。」 (“I saw a film with a friend.”)",
+          q:"Type the particle: 「[友]{とも}だち＿＿[映画]{えいが}を[見]{み}ました。」 (“I saw a movie with a friend.”)",
           answer:"と",
           hint:"Which particle means “with” after a person?",
           hint2:"After a person, “with” is the same particle that joins nouns as “and”.",
           wrongs:[
             {v:"で", why:"で marks a place or a means, and ひとりで means “by myself”. A person you do something with takes と."},
-            {v:"が", why:"が would make your friend the subject: “My friend saw a film.” For “with a friend”, use と."}
+            {v:"が", why:"が would make your friend the subject: “My friend saw a movie.” For “with a friend”, use と."}
           ],
           why:"After a person, と means “with”: [友]{とも}だちと[映画]{えいが}を[見]{み}ました.",
           book:"On paper: write the missing particle in the gap."},
@@ -1861,10 +1861,10 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Use your own schedule and the people in your life.",
         tasks:[
-          {t:"Your timetable", how:["Write four sentences about your week with から and まで: times, places, or both.", "Model: 「[授業]{じゅぎょう}は[九時]{くじ}から[十二時]{じゅうにじ}までです。」「うちから[駅]{えき}まで[歩]{ある}きます。」「[月曜日]{げつようび}から[金曜日]{きんようび}まで[働]{はたら}きます。」", "Check yours: から after the start, まで after the end · から and まで can go straight before です."], write:"1… 2… 3… 4…"},
-          {t:"People, things and “too”", how:["Write three sentences with と (two people you do things with, and one list of two things) and two sentences with も.", "Model: 「[母]{はは}と[買]{か}い[物]{もの}をします。」「パンとコーヒーを[買]{か}います。」「[私]{わたし}も[日本語]{にほんご}を[勉強]{べんきょう}します。」", "Check yours: と after a person means “with” · と joins nouns only · も replaces は and を, but comes after に, で and と."], write:"…と… …と… …も…"}
+          {t:"Your schedule", how:["Write four sentences about your week with から and まで: times, places, or both.", "Model: 「[授業]{じゅぎょう}は[九時]{くじ}から[十二時]{じゅうにじ}までです。」「うちから[駅]{えき}まで[歩]{ある}きます。」「[月曜日]{げつようび}から[金曜日]{きんようび}まで[働]{はたら}きます。」", "Check yours. から comes after the start, and まで after the end. から and まで can go straight before です."], write:"1… 2… 3… 4…"},
+          {t:"People, things and “too”", how:["Write three sentences with と (two people you do things with, and one list of two things) and two sentences with も.", "Model: 「[母]{はは}と[買]{か}い[物]{もの}をします。」「パンとコーヒーを[買]{か}います。」「[私]{わたし}も[日本語]{にほんご}を[勉強]{べんきょう}します。」", "Check yours. と after a person means “with”, and と joins nouns only. も replaces は and を, but it comes after に, で and と."], write:"…と… …と… …も…"}
         ],
-        proof:"Four timetable sentences with から and まで, and five sentences with と and も."},
+        proof:"Four schedule sentences with から and まで, and five sentences with と and も."},
       read:[
         {book:"taekim", where:"Basic Grammar, “Introduction to Particles”", note:"も, which replaces は."},
         {book:"taekim", where:"Basic Grammar, “Noun-related Particles”", note:"と for “and” between nouns."}
@@ -1907,7 +1907,7 @@ ICA.addUnit({id:"e3u2",
           ]},
         {h:"Shall we…? Shall I…?",
           body:[
-            "**Answer to Your turn 2** (a model): 「いいですね。[行]{い}きましょう。」 Check yours: you agreed first (いいですね, or はい), and you used ～ましょう with the same verb, [行]{い}きます.",
+            "**Answer to Your turn 2** (a model): 「いいですね。[行]{い}きましょう。」 Check yours. You agreed first (いいですね, or はい), and you used ～ましょう with the same verb, [行]{い}きます.",
             "Once you agree to a plan, you still need a time and a place. ～ましょうか asks the other person to decide with you: “Shall we…?”",
             {ex:"[何時]{なんじ}に[会]{あ}いましょうか。 What time shall we meet?\nどこで[会]{あ}いましょうか。 Where shall we meet?\n[駅]{えき}で[会]{あ}いましょうか。 Shall we meet at the station?", label:"Deciding together"},
             "Notice the particles from the last two lessons: に for the time, and で for the place where you meet, because meeting is an action.",
@@ -1927,7 +1927,7 @@ ICA.addUnit({id:"e3u2",
         {h:"A plan, start to finish",
           body:[
             "Here is a whole plan between Mariya and Yến, from the invitation to the meeting place:",
-            {ex:"まりや: 「[土曜日]{どようび}、いっしょに[映画]{えいが}を[見]{み}ませんか。」\nイエン: 「いいですね。[見]{み}ましょう。」\nまりや: 「[何時]{なんじ}に[会]{あ}いましょうか。」\nイエン: 「[一時]{いちじ}はどうですか。」\nまりや: 「いいですよ。どこで[会]{あ}いましょうか。」\nイエン: 「[駅]{えき}の[前]{まえ}で[会]{あ}いましょう。」\nまりや: 「はい、そうしましょう。」\n\nMariya: “Would you like to see a film together on Saturday?” Yến: “Sounds good. Let’s.” Mariya: “What time shall we meet?” Yến: “How about one o’clock?” Mariya: “Fine. Where shall we meet?” Yến: “Let’s meet in front of the station.” Mariya: “Yes, let’s do that.”", label:"Making a plan"},
+            {ex:"まりや: 「[土曜日]{どようび}、いっしょに[映画]{えいが}を[見]{み}ませんか。」\nイエン: 「いいですね。[見]{み}ましょう。」\nまりや: 「[何時]{なんじ}に[会]{あ}いましょうか。」\nイエン: 「[一時]{いちじ}はどうですか。」\nまりや: 「いいですよ。どこで[会]{あ}いましょうか。」\nイエン: 「[駅]{えき}の[前]{まえ}で[会]{あ}いましょう。」\nまりや: 「はい、そうしましょう。」\n\nMariya: “Would you like to see a movie together on Saturday?” Yến: “Sounds good. Let’s.” Mariya: “What time shall we meet?” Yến: “How about one o’clock?” Mariya: “Fine. Where shall we meet?” Yến: “Let’s meet in front of the station.” Mariya: “Yes, let’s do that.”", label:"Making a plan"},
             "Two new phrases: **X はどうですか** means “How about X?”, a soft way to suggest something. **そうしましょう** means “Let’s do that”: そう (that way) + しましょう (let’s do)."
           ]},
         {h:"Common mistakes",
@@ -1989,10 +1989,10 @@ ICA.addUnit({id:"e3u2",
           say:"土曜日、いっしょに映画を見ませんか。",
           q:"Listen. What is the speaker doing?",
           options:[
-            {t:"Inviting you to see a film on Saturday", ok:true, why:"You heard 「[土曜日]{どようび}、いっしょに[映画]{えいが}を[見]{み}ませんか。」 いっしょに and ～ませんか make an invitation."},
-            {t:"Saying they won’t see a film on Saturday", why:"The か at the end and いっしょに (together) make it an invitation, not a statement."},
-            {t:"Asking whether you saw a film on Saturday", why:"A question about the past would end in ましたか. ～ませんか invites."},
-            {t:"Telling you that the film is on Saturday", why:"The verb is みませんか, “won’t you see?”, an invitation."}
+            {t:"Inviting you to see a movie on Saturday", ok:true, why:"You heard 「[土曜日]{どようび}、いっしょに[映画]{えいが}を[見]{み}ませんか。」 いっしょに and ～ませんか make an invitation."},
+            {t:"Saying they won’t see a movie on Saturday", why:"The か at the end and いっしょに (together) make it an invitation, not a statement."},
+            {t:"Asking whether you saw a movie on Saturday", why:"A question about the past would end in ましたか. ～ませんか invites."},
+            {t:"Telling you that the movie is on Saturday", why:"The verb is みませんか, “won’t you see?”, an invitation."}
           ],
           book:"In the app you hear: 「[土曜日]{どようび}、いっしょに[映画]{えいが}を[見]{み}ませんか。」 What is the speaker doing?"},
         {id:"e3u2-l10-x2",
@@ -2057,8 +2057,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Write real invitations you might send. Keep them short and kind.",
         tasks:[
-          {t:"Invite someone (on paper)", how:["Write a short invitation with ～ませんか to do something on a day of your choice.", "Write an answer that accepts with ～ましょう, and a second answer that declines politely with ちょっと….", "Model: 「[土曜日]{どようび}、いっしょに[昼]{ひる}ごはんを[食]{た}べませんか。」「いいですね。[食]{た}べましょう。」「すみません、[土曜日]{どようび}はちょっと…。」", "Check yours: ～ませんか for the invitation · the same verb with ～ましょう to accept · すみません and an unfinished ちょっと… to decline.", "If you have a Japanese-speaking friend or a language partner who agrees, send them your invitation."], write:"Invitation… Accepting… Declining…"},
-          {t:"Fix a time and a place", how:["Continue your accepted plan: write two questions with ～ましょうか, one about the time and one about the place, and an answer to each.", "Model: 「[何時]{なんじ}に[会]{あ}いましょうか。」「[十二時]{じゅうにじ}はどうですか。」「どこで[会]{あ}いましょうか。」「[駅]{えき}で[会]{あ}いましょう。」", "Check yours: に after the time · で after the meeting place."], write:"Time… Place…"}
+          {t:"Invite someone (on paper)", how:["Write a short invitation with ～ませんか to do something on a day of your choice.", "Write an answer that accepts with ～ましょう, and a second answer that declines politely with ちょっと….", "Model: 「[土曜日]{どようび}、いっしょに[昼]{ひる}ごはんを[食]{た}べませんか。」「いいですね。[食]{た}べましょう。」「すみません、[土曜日]{どようび}はちょっと…。」", "Check yours. Use ～ませんか for the invitation and the same verb with ～ましょう to accept. To decline, use すみません and an unfinished ちょっと….", "If you have a Japanese-speaking friend or a language partner who agrees, send them your invitation."], write:"Invitation… Accepting… Declining…"},
+          {t:"Fix a time and a place", how:["Continue your accepted plan: write two questions with ～ましょうか, one about the time and one about the place, and an answer to each.", "Model: 「[何時]{なんじ}に[会]{あ}いましょうか。」「[十二時]{じゅうにじ}はどうですか。」「どこで[会]{あ}いましょうか。」「[駅]{えき}で[会]{あ}いましょう。」", "Check yours. に comes after the time, and で after the meeting place."], write:"Time… Place…"}
         ],
         proof:"An invitation with an acceptance and a polite refusal, and two questions that fix a time and a place."},
       read:[
@@ -2274,8 +2274,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Describe the place where you are and the things in your life.",
         tasks:[
-          {t:"Map one room with あります and います", how:["Pick one room where you are now.", "Write five sentences with あります or います and a position word.", "If there is a person or a pet, use います for them.", "Model: 「[机]{つくえ}の[上]{うえ}にスマホがあります。」「[机]{つくえ}の[下]{した}にかばんがあります。」「ソファの[上]{うえ}にねこがいます。」", "Check yours: place に, thing が · あります for things and plants, います for people and animals · の between the thing and the position word."], write:"…の[上]{うえ}に…があります。…の[中]{なか}に…"},
-          {t:"What you have", how:["Write three sentences about what you have or don’t have: time, a car, brothers or sisters, a pet.", "Model: 「[今日]{きょう}は[時間]{じかん}があります。」「[車]{くるま}がありません。」「[兄]{あに}がいます。」", "Check yours: the thing you have takes が · people and pets take います."], write:"1… 2… 3…"}
+          {t:"Map one room with あります and います", how:["Pick one room where you are now.", "Write five sentences with あります or います and a position word.", "If there is a person or a pet, use います for them.", "Model: 「[机]{つくえ}の[上]{うえ}にスマホがあります。」「[机]{つくえ}の[下]{した}にかばんがあります。」「ソファの[上]{うえ}にねこがいます。」", "Check yours. The place takes に and the thing takes が. Use あります for things and plants, and います for people and animals. Put の between the thing and the position word."], write:"…の[上]{うえ}に…があります。…の[中]{なか}に…"},
+          {t:"What you have", how:["Write three sentences about what you have or don’t have: time, a car, brothers or sisters, a pet.", "Model: 「[今日]{きょう}は[時間]{じかん}があります。」「[車]{くるま}がありません。」「[兄]{あに}がいます。」", "Check yours. The thing you have takes が. People and pets take います."], write:"1… 2… 3…"}
         ],
         proof:"Five sentences describing a room with あります and います, and three sentences about what you have."},
       read:[
@@ -2303,7 +2303,7 @@ ICA.addUnit({id:"e3u2",
                 ["End of a sentence", "[山]{やま}は[高]{たか}いです。", "[町]{まち}は[静]{しず}かです。"],
                 ["How they change", "the adjective itself changes", "です changes, as with nouns"]
               ]},
-            "Before a noun, い-adjectives go straight on, and な-adjectives add な (that is where the name comes from). At the end of a sentence, there is **no な**: 「✗ [町]{まち}は[静]{しず}かなです」 is wrong."
+            "Before a noun, い-adjectives come straight before it, and な-adjectives add な (that is where the name comes from). At the end of a sentence, there is **no な**: 「✗ [町]{まち}は[静]{しず}かなです」 is wrong."
           ]},
         {h:"Common adjectives of each kind",
           body:[
@@ -2372,7 +2372,7 @@ ICA.addUnit({id:"e3u2",
               ]},
             "So 「✗ いくないです」 and 「✗ いかったです」 are wrong. The same is true for words that end in いい, such as かっこいい (cool, good-looking): かっこよくないです.",
             "よい itself is still used, especially in writing and formal speech: 「よい[天気]{てんき}です。」",
-            {ex:"「[映画]{えいが}はどうでしたか。」\n「とてもよかったです。」\n“How was the film?” “It was very good.”", label:"A very common exchange"}
+            {ex:"「[映画]{えいが}はどうでしたか。」\n「とてもよかったです。」\n“How was the movie?” “It was very good.”", label:"A very common exchange"}
           ]},
         {h:"とても, あまり and どうですか",
           body:[
@@ -2438,7 +2438,7 @@ ICA.addUnit({id:"e3u2",
           book:"On paper: write the negative in the gap."},
         {id:"e3u2-l5-x2",
           type:"mcq",
-          q:"How do you say “The film was interesting” politely?",
+          q:"How do you say “The movie was interesting” politely?",
           options:[
             {t:"[映画]{えいが}はおもしろかったです。", ok:true, why:"おもしろい is an い-adjective: drop い, add かった, then です."},
             {t:"[映画]{えいが}はおもしろいでした。", why:"い-adjectives carry their own past. です doesn’t change: おもしろかったです."},
@@ -2544,8 +2544,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Describe your own things and days. Keep it simple and true.",
         tasks:[
-          {t:"Describe five things", how:["Write five sentences about things around you with い-adjectives.", "Use one adjective before a noun, make one sentence negative and one past.", "Model: 「[私]{わたし}のスマホは[新]{あたら}しいです。」「これは[古]{ふる}い[本]{ほん}です。」「このコーヒーはあまりおいしくないです。」「[昨日]{きのう}は[寒]{さむ}かったです。」", "Check yours: nothing between the adjective and a noun · past in the adjective (かった), never いでした · あまり only with a negative."], write:"1… 2… 3… 4… 5…"},
-          {t:"How was it?", how:["Think of something you did recently: a meal, a film, a class, a trip.", "Write the question 「…はどうでしたか。」 and two answers: one with とても and one with あまり.", "Model: 「[映画]{えいが}はどうでしたか。」「とてもおもしろかったです。」「あまりよくなかったです。」", "Check yours: いい becomes よかった and よくなかった."], write:"…はどうでしたか。 …"}
+          {t:"Describe five things", how:["Write five sentences about things around you with い-adjectives.", "Use one adjective before a noun, make one sentence negative and one past.", "Model: 「[私]{わたし}のスマホは[新]{あたら}しいです。」「これは[古]{ふる}い[本]{ほん}です。」「このコーヒーはあまりおいしくないです。」「[昨日]{きのう}は[寒]{さむ}かったです。」", "Check yours. Nothing comes between the adjective and the noun. The past is in the adjective (かった), never いでした. Use あまり only with a negative."], write:"1… 2… 3… 4… 5…"},
+          {t:"How was it?", how:["Think of something you did recently: a meal, a movie, a class, a trip.", "Write the question 「…はどうでしたか。」 and two answers: one with とても and one with あまり.", "Model: 「[映画]{えいが}はどうでしたか。」「とてもおもしろかったです。」「あまりよくなかったです。」", "Check yours. いい becomes よかった and よくなかった."], write:"…はどうでしたか。 …"}
         ],
         proof:"Five sentences with い-adjectives (one before a noun, one negative, one past), and a question with two answers."},
       read:[
@@ -2627,7 +2627,7 @@ ICA.addUnit({id:"e3u2",
           ]},
         {h:"Describing a place",
           body:[
-            "**Answer to Your turn 3** (a model; yours will be different): 「[私]{わたし}は[音楽]{おんがく}が[好]{す}きです。」「[私]{わたし}は[魚]{さかな}があまり[好]{す}きじゃありません。」「[好]{す}きな[食]{た}べ[物]{もの}は[何]{なん}ですか。」 Check yours: が after the thing you like · あまり with a negative · な before the noun in [好]{す}きな[食]{た}べ[物]{もの}.",
+            "**Answer to Your turn 3** (a model; yours will be different): 「[私]{わたし}は[音楽]{おんがく}が[好]{す}きです。」「[私]{わたし}は[魚]{さかな}があまり[好]{す}きじゃありません。」「[好]{す}きな[食]{た}べ[物]{もの}は[何]{なん}ですか。」 Check yours. が comes after the thing you like, and あまり goes with a negative. な comes before the noun in [好]{す}きな[食]{た}べ[物]{もの}.",
             "Now you can describe a place with both kinds of adjectives. Here is a short description of a town:",
             {ex:"[私]{わたし}の[町]{まち}は[小]{ちい}さいです。でも、とてもにぎやかです。[駅]{えき}の[前]{まえ}に[新]{あたら}しいカフェがあります。コーヒーは[安]{やす}くないですが、おいしいです。\nMy town is small. But it’s very lively. There’s a new café in front of the station. The coffee isn’t cheap, but it’s good.", label:"Describing a place"},
             "In the last sentence, が after です means “but”, joining two sentences. It is a polite, very common way to contrast two facts.",
@@ -2793,8 +2793,8 @@ ICA.addUnit({id:"e3u2",
       ],
       apply:{intro:"Describe your own world with adjectives. Keep it simple and true.",
         tasks:[
-          {t:"Describe your town and your home", how:["Write four sentences about where you live: two with い-adjectives and two with な-adjectives (for example [静]{しず}か, [便利]{べんり}, にぎやか, [大]{おお}きい, [新]{あたら}しい).", "Make one of them negative and one past, and use one adjective before a noun.", "Model: 「[私]{わたし}の[町]{まち}は[小]{ちい}さいですが、[便利]{べんり}です。」「[駅]{えき}の[前]{まえ}に[静]{しず}かなカフェがあります。」「[昔]{むかし}、この[町]{まち}はにぎやかじゃありませんでした。」「[昨日]{きのう}は[寒]{さむ}かったです。」", "Check yours: な only before a noun · な-adjectives change like nouns (でした, じゃありません) · い-adjectives change themselves (かった, くない)."], write:"[私]{わたし}の[町]{まち}は…です。…な…です。…"},
-          {t:"Likes and dislikes", how:["Write three things you like with が[好]{す}きです and two things you don’t like much with あまり[好]{す}きじゃありません.", "Ask a friend, family member or language partner who agrees: 「[好]{す}きな[食]{た}べ[物]{もの}は[何]{なん}ですか。」 and note the answer.", "Check yours: が (not を) before [好]{す}き · あまり always with a negative."], write:"…が[好]{す}きです。…はあまり[好]{す}きじゃありません。"},
+          {t:"Describe your town and your home", how:["Write four sentences about where you live: two with い-adjectives and two with な-adjectives (for example [静]{しず}か, [便利]{べんり}, にぎやか, [大]{おお}きい, [新]{あたら}しい).", "Make one of them negative and one past, and use one adjective before a noun.", "Model: 「[私]{わたし}の[町]{まち}は[小]{ちい}さいですが、[便利]{べんり}です。」「[駅]{えき}の[前]{まえ}に[静]{しず}かなカフェがあります。」「[昔]{むかし}、この[町]{まち}はにぎやかじゃありませんでした。」「[昨日]{きのう}は[寒]{さむ}かったです。」", "Check yours. な comes only before a noun. な-adjectives change like nouns (でした, じゃありません), while い-adjectives change themselves (かった, くない)."], write:"[私]{わたし}の[町]{まち}は…です。…な…です。…"},
+          {t:"Likes and dislikes", how:["Write three things you like with が[好]{す}きです and two things you don’t like much with あまり[好]{す}きじゃありません.", "Ask a friend, family member or language partner who agrees: 「[好]{す}きな[食]{た}べ[物]{もの}は[何]{なん}ですか。」 and note the answer.", "Check yours. Use が, not を, before [好]{す}き. Always use あまり with a negative."], write:"…が[好]{す}きです。…はあまり[好]{す}きじゃありません。"},
           {t:"Start a daily review habit", how:["Open the Kanji Lab and try the N5 vocabulary deck for a short session.", "Do the same tomorrow and the day after. Notice which words from this unit you already recognize.", "Note any word you keep forgetting; it will come back in the review until it sticks."], write:"Day 1… Day 2… Day 3… Words I keep forgetting…"}
         ],
         proof:"A note with three things. Four sentences about your town with both kinds of adjectives (one negative, one past, one before a noun). Five likes and dislikes. Notes from three short Kanji Lab sessions."},
@@ -2905,7 +2905,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-cp11",
       lesson:"e3u2-l5",
       level:2,
-      q:"Toby saw a film yesterday, and it wasn’t good. How does he say so politely? 「[昨日]{きのう}の[映画]{えいが}は＿＿。」",
+      q:"Toby saw a movie yesterday, and it wasn’t good. How does he say so politely? 「[昨日]{きのう}の[映画]{えいが}は＿＿。」",
       options:[
         {t:"いくなかったです", why:"いい changes on よ in all its other forms, so the negative starts よく-, not いく-."},
         {t:"よくないでした", why:"い-adjectives carry their own past: ない becomes なかった, then add です."},
@@ -3195,7 +3195,7 @@ ICA.addUnit({id:"e3u2",
           "～ませんか leaves room to refuse, so it is the polite way to invite. To decline, Japanese speakers often apologize and trail off: 「すみません、[今日]{きょう}はちょっと…。」"
         ],
         pro:[
-          "**Stem + に + movement verb (purpose).** The ます stem plus に before [行]{い}く, [来]{く}る or [帰]{かえ}る means “go to do”: 「[映画]{えいが}を[見]{み}に[行]{い}きます。」 (I’m going to see a film), 「[昼]{ひる}ごはんを[食]{た}べに[帰]{かえ}ります。」 This is an N5 pattern built straight on the stem.",
+          "**Stem + に + movement verb (purpose).** The ます stem plus に before [行]{い}く, [来]{く}る or [帰]{かえ}る means “go to do”: 「[映画]{えいが}を[見]{み}に[行]{い}きます。」 (I’m going to see a movie), 「[昼]{ひる}ごはんを[食]{た}べに[帰]{かえ}ります。」 This is an N5 pattern built straight on the stem.",
           "**The stem is the base for much more.** ～たい (want to: [食]{た}べたい), ～ながら (while doing) and many compounds use it. Unit 3 starts with ～たい.",
           "**～ませんか is usually an invitation.** In the non-past, 「[食]{た}べませんか。」 is heard as “Won’t you have some?”, not as a question about facts. To ask “Don’t you eat meat?”, Japanese speakers usually use other patterns, which you will meet later. In the past, ～ませんでしたか is an ordinary negative question: 「[行]{い}きませんでしたか。」 (“Didn’t you go?”), and はい usually agrees with the negative: 「はい、[行]{い}きませんでした。」",
           "**～ましょう in instructions.** Textbooks, signs and teachers use ～ましょう as a gentle instruction to a group: 「[書]{か}きましょう。」 (Let’s write; i.e. please write), 「ごみを[分]{わ}けましょう。」 (Let’s sort our garbage).",
@@ -3246,7 +3246,7 @@ ICA.addUnit({id:"e3u2",
               ["いる (be, exist)", "ichidan", "います"],
               ["[要]{い}る (need)", "godan", "[要]{い}ります"]
             ]},
-          "Textbooks name the groups differently (godan/ichidan, group 1/2/3, u-verbs/ru-verbs), but the groups are the same.",
+          "Textbooks name the groups differently (godan and ichidan; groups 1, 2 and 3; u-verbs and ru-verbs), but the groups are the same.",
           "**Checking a group.** When a verb ends in いる or える and you aren’t sure, look it up. Dictionaries based on JMdict, such as Jisho.org, label each verb: “Ichidan verb”, or “Godan verb with ‘ru’ ending”. Write the group on your flashcard with the ます form, so you never have to guess twice."
         ],
         pro:[
@@ -3461,7 +3461,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q13",
       lesson:"e3u2-l2",
       level:3,
-      q:"Rodrigo is at a station and needs the toilet. What does he ask a member of staff?",
+      q:"Rodrigo is at a station and needs to find the restroom. What does he ask a member of staff?",
       options:[
         {t:"すみません、トイレはどこですか。", ok:true, why:"X は どこですか asks where X is."},
         {t:"すみません、トイレはどれですか。", why:"どれ asks “which one” among things you can see. For a place, use どこ."},
@@ -3701,7 +3701,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q37",
       lesson:"e3u2-l11",
       level:3,
-      q:"You live at Kamome House. A friend of Mariya’s phones and asks for her, but she has gone out. What do you say?",
+      q:"You live at Kamome House. A friend of Mariya’s calls and asks for her, but she has gone out. What do you say?",
       options:[
         {t:"すみません、[今]{いま}、まりやさんはいません。", ok:true, why:"People take います, so the negative is いません."},
         {t:"すみません、[今]{いま}、まりやさんはありません。", why:"ありません is for things. A person takes いません."},
@@ -3941,7 +3941,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q61",
       lesson:"e3u2-l9",
       level:3,
-      q:"Rodrigo says 「ひとりと[映画]{えいが}を[見]{み}ました。」 He means “I saw a film by myself.” How should he say it?",
+      q:"Rodrigo says 「ひとりと[映画]{えいが}を[見]{み}ました。」 He means “I saw a movie by myself.” How should he say it?",
       options:[
         {t:"「ひとりで[映画]{えいが}を[見]{み}ました。」", ok:true, why:"“By myself” is ひとりで, with で."},
         {t:"「ひとりも[映画]{えいが}を[見]{み}ました。」", why:"ひとりも goes with a negative verb and means “not even one person”."},
@@ -3981,7 +3981,7 @@ ICA.addUnit({id:"e3u2",
     {id:"e3u2-q65",
       lesson:"e3u2-l10",
       level:3,
-      q:"Mariya and Yến have agreed to see a film. Now Mariya asks about the time. Which question fits?",
+      q:"Mariya and Yến have agreed to see a movie. Now Mariya asks about the time. Which question fits?",
       options:[
         {t:"「[何時]{なんじ}に[会]{あ}いましょうか。」", ok:true, why:"～ましょうか asks “shall we…?”, and the time takes に."},
         {t:"「[何時]{なんじ}に[会]{あ}いませんか。」", why:"～ませんか invites. They have already agreed; now they decide the time with ～ましょうか."},

@@ -150,7 +150,7 @@ ICA.addUnit({
         " ",
         {t:"The girl wants the bus to wait, and the driver won’t.", flag:false, why:"Evidence: a want and a conflict you can point to."},
         " ",
-        {t:"It feels a bit flat.", flag:true, why:"A feeling: flat where, and why?"},
+        {t:"It feels a bit flat.", flag:true, why:"It states a feeling. Where is it flat, and why?"},
         " ",
         {t:"Two scenes end with the same line.", flag:false, why:"Evidence: you can find both lines."},
         " ",
@@ -158,7 +158,7 @@ ICA.addUnit({
       {id:"w1u15-l1-x8", after:13, type:"order", q:"Put the steps for scoring and fixing your own piece in order.", items:[
         {t:"Take a break after you finish the piece", why:"Time away helps you see what you wrote."},
         {t:"Save a version named Start", why:"Then you can compare later."},
-        {t:"Write evidence and a level for each part", why:"Evidence first, then the level."},
+        {t:"Write evidence and a level for each part", why:"The evidence comes first, then the level."},
         {t:"Find the weakest part", why:"Read the profile; any 1 comes first."},
         {t:"Change only what that part needs", why:"One part at a time, so you can see the effect."},
         {t:"Save again and compare the two versions", why:"The comparison shows what changed."}]}
@@ -231,7 +231,7 @@ ICA.addUnit({
         "A **[[revision-plan|revision plan]]** (Unit 6) is a short list of the changes you will make, biggest first. For a portfolio piece, add two things:",
         {list:["**The reader.** Keep the original reader, or choose a real one you could send it to. The rubric is always scored against a named reader.","**What you will leave alone.** If a part is already at 3, say so, and don’t touch it. Over-revising can make a lively piece flat."]},
         {ex:"Before (a vague plan): Make it better. Fix the grammar. Make it more professional.", label:"Before"},
-        {ex:"After: Reader: my manager. 1. Move the ask to the first paragraph (reader and purpose, 2 → 3). 2. Cut the paragraph about my old office (structure). 3. Check the price and the date (accuracy). Leave alone: the tone, which is already polite and clear.", label:"After"},
+        {ex:"After: Reader: my manager. 1. Move the ask to the first paragraph (reader and purpose, from 2 to 3). 2. Cut the paragraph about my old office (structure). 3. Check the price and the date (accuracy). Leave alone: the tone, which is already polite and clear.", label:"After"},
         "The after plan names a reader, three changes in order, the part each change fixes, and what to keep. You can check it when you finish."
       ]},
       {h:"Plan your first revision", body:[
@@ -266,7 +266,7 @@ ICA.addUnit({
         {t:"Three emails from Unit 7", why:"Three emails show one skill three times."},
         {t:"The three pieces with the highest rubric scores, whatever their kind", why:"Strong pieces help, but they may all be the same kind, with no room to show growth."},
         {t:"A poem, a story and a personal essay", why:"All three are creative. Add a practical piece."},
-        {t:"A guide, a story, and the review you most want to improve", ok:true, why:"One practical, one creative and one free choice."}]},
+        {t:"A guide, a story, and the review you most want to improve", ok:true, why:"It has one practical piece, one creative piece and one free choice."}]},
       {id:"w1u15-l2-x4", after:6, type:"match", q:"Match each privacy problem with a good fix.", pairs:[
         ["An essay names a friend and her illness","Ask her permission, or change the details","Health is private; she should decide."],
         ["A guide gives your street address","Use the city or area only","A general place is enough."],
@@ -278,13 +278,13 @@ ICA.addUnit({
         {t:"Change her name and post it at once", why:"People who know them would still know who it is."},
         {t:"Delete the essay", why:"He doesn’t need to delete it. He can ask, change details or keep it private."}]},
       {id:"w1u15-l2-x6", after:6, type:"spot", q:"Sung-min wants to post this portfolio introduction online. Tap the parts that share **too much private detail**.", ask:"shares too much private detail", parts:[
-        {t:"I write short stories and practical guides.", flag:false, why:"Fine: it is about the writing."},
+        {t:"I write short stories and practical guides.", flag:false, why:"This is fine: it is about the writing."},
         " ",
         {t:"I live at 14 Larch Road,", flag:true, why:"An exact address doesn’t belong in a public portfolio."},
         " ",
         {t:"and I write on the 7:10 train to my job at Pellow & Daughters Insurance.", flag:true, why:"A daily routine and a named employer tell strangers where to find you."},
         " ",
-        {t:"I want to get better at endings.", flag:false, why:"Fine: a writing goal."}]},
+        {t:"I want to get better at endings.", flag:false, why:"This is fine. It is a writing goal."}]},
       {id:"w1u15-l2-x7", after:9, type:"mcq", q:"Which revision plan is the most useful?", options:[
         {t:"Make it more professional, fix the grammar, and check the whole thing carefully again", why:"No reader, no parts, no order: you can’t check it."},
         {t:"Rewrite it from the start, because it isn’t good", why:"Starting again throws away what already works."},
@@ -293,7 +293,7 @@ ICA.addUnit({
       {id:"w1u15-l2-x8", after:11, type:"order", q:"Put the steps for choosing and planning in order.", items:[
         {t:"List every piece you can find", why:"The inventory comes first."},
         {t:"Choose one practical, one creative and one free choice", why:"Then pick a balanced set."},
-        {t:"Check each choice for privacy", why:"Before you spend time revising it."},
+        {t:"Check each choice for privacy", why:"Check it before you spend time revising it."},
         {t:"Score each piece with the rubric", why:"The profile shows what to fix."},
         {t:"Write a plan: reader, changes biggest first, what to leave", why:"The plan guides the revision in lessons 3 and 4."}]}
     ],
@@ -415,11 +415,11 @@ ICA.addUnit({
         {t:"Checking that the date and the weekday match", b:2, why:"A final check of facts and details is proofreading."}]},
       {id:"w1u15-l3-x8", after:4, type:"mcq", q:"Which revision note is the most useful?", options:[
         {t:"I worked hard on this piece for a long time and changed a lot of things in it.", why:"It says nothing about what changed or why."},
-        {t:"I fixed the grammar and made it sound better.", why:"Too general: which grammar, better how?"},
+        {t:"I fixed the grammar and made it sound better.", why:"It is too general. Which grammar, and better in what way?"},
         {t:"It is much better now than before.", why:"A judgment with no change and no reason."},
         {t:"I turned the paragraph into five numbered steps, so readers can follow them.", ok:true, why:"It names the change and the reason."}]},
       {id:"w1u15-l3-x10", after:6, type:"mcq", q:"Babajide’s revision note says: “I cut the paragraph about the café’s history.” What would make it more useful?", options:[
-        {t:"A list of every word he changed in the piece", why:"Too much detail; the note is two or three sentences."},
+        {t:"A list of every word he changed in the piece", why:"That is too much detail. The note is two or three sentences."},
         {t:"The reason, such as what the reader needs", ok:true, why:"A useful note says what changed and why, usually because of the reader."},
         {t:"An apology for the long first version", why:"No apology is needed."},
         {t:"The date and time he finished revising", why:"That tells the reader nothing about the change."}]}
@@ -516,11 +516,11 @@ ICA.addUnit({
         "Hi Sam, ",
         {t:"I am cognizant of the fact that", flag:true, why:"“I know” said the same thing in two words."},
         " the room is booked. ",
-        {t:"Could we use the small room instead?", flag:false, why:"Clear and polite: a good question."},
+        {t:"Could we use the small room instead?", flag:false, why:"It is clear and polite, so it is a good question."},
         " ",
         {t:"It would be most efficacious", flag:true, why:"A rare word where “best” or “easiest” is clearer."},
         " for our group of four. ",
-        {t:"Thanks, Leila", flag:false, why:"A normal sign-off."}]},
+        {t:"Thanks, Leila", flag:false, why:"This is a normal sign-off."}]},
       {id:"w1u15-l7-x3", after:7, type:"mcq", q:"Ngozi’s free choice is a Your turn piece from Unit 9, not the Unit 9 final task. Which task should she open?", options:[
         {t:"The Unit 9 task in lesson 3, because the piece is from Unit 9", why:"That task compares with the Unit 9 final task, which is a different piece."},
         {t:"The free-choice task in this lesson, “Revise your free choice: another piece”", ok:true, why:"It is for Your turn pieces and outside pieces, and keeps their versions apart."},
@@ -615,12 +615,12 @@ ICA.addUnit({
     ],
     try:[
       {id:"w1u15-l4-x1", after:0, type:"order", q:"Put these ways of sharing in order, from **fewest readers** to **most readers**.", items:[
-        {t:"Sending it to one friend", why:"One reader, and the most control."},
-        {t:"Reading it to your writing group", why:"A few readers you know."},
-        {t:"Posting it in a closed online group", why:"More readers, some you don’t know."},
+        {t:"Sending it to one friend", why:"It reaches one reader and gives you the most control."},
+        {t:"Reading it to your writing group", why:"It reaches a few readers you know."},
+        {t:"Posting it in a closed online group", why:"It reaches more readers, and you don’t know some of them."},
         {t:"Posting it on a public blog", why:"Anyone can read and share it."}]},
       {id:"w1u15-l4-x2", after:1, type:"sort", q:"Is each line **safe to post publicly** or something to **change or check first**?", buckets:["Safe to post","Change or check first"], items:[
-        {t:"“I write stories on the bus.”", b:0, why:"General: no place, time or name."},
+        {t:"“I write stories on the bus.”", b:0, why:"It is general, with no place, time or name."},
         {t:"“I take the 7:15 bus from Pine Street every weekday.”", b:1, why:"A fixed time and place tell strangers where to find you."},
         {t:"“My cousin Dina’s divorce was finalized last week.”", b:1, why:"Private family news about a named person: ask first."},
         {t:"“A friend once told me a story about a lost cat.”", b:0, why:"No one can be identified."},
@@ -632,11 +632,11 @@ ICA.addUnit({
         {t:"When it is registered with a government office", why:"Registration is voluntary where it exists."}]},
       {id:"w1u15-l4-x4", after:3, type:"match", q:"Match each part of a Creative Commons license with what it means.", pairs:[
         ["BY","Credit the creator","Every CC license includes BY."],
-        ["SA","Adaptations must use the same license","Share alike."],
+        ["SA","Adaptations must use the same license","SA means share alike."],
         ["NC","Not for money","Noncommercial use only."],
         ["ND","Share it unchanged","No derivatives: no changed versions."]]},
       {id:"w1u15-l4-x5", after:3, type:"mcq", q:"Ikaika wants anyone to share and adapt his recipes with credit, but he doesn’t want companies to sell them. Which license fits?", options:[
-        {t:"CC BY-NC", ok:true, why:"Sharing and adapting with credit, but not for money."},
+        {t:"CC BY-NC", ok:true, why:"It allows sharing and adapting with credit, but not for money."},
         {t:"CC BY", why:"CC BY allows commercial use."},
         {t:"CC BY-ND", why:"ND stops adaptations, which he wants to allow."},
         {t:"All rights reserved", why:"Then others would need to ask before sharing."}]},
@@ -651,7 +651,7 @@ ICA.addUnit({
         {t:"Accept all the offers that come", why:"The same story can’t be first published in three places."},
         {t:"Say nothing to anyone until it is printed", why:"The other editors would waste time on it."}]},
       {id:"w1u15-l4-x8", after:9, type:"mcq", q:"Which disclosure line is the most honest and useful?", options:[
-        {t:"I used AI.", why:"Too vague: used it for what?"},
+        {t:"I used AI.", why:"It is too vague. What did you use it for?"},
         {t:"I didn’t use any AI tools, except the usual ones that everyone uses.", why:"It doesn’t say which tools or what they did."},
         {t:"I wrote this myself. An AI tool suggested three titles; I chose one and changed it.", ok:true, why:"It says what the tool did and what the writer did."},
         {t:"This post was written with the help of some of today’s modern technology and digital tools.", why:"It hides more than it tells."}]}
@@ -744,7 +744,7 @@ ICA.addUnit({
         ["Writing group","Meet regularly to share and support each other’s writing","The general name; it can include the others."]]},
       {id:"w1u15-l5-x2", after:1, type:"mcq", q:"Which ground rule protects members’ writing best?", options:[
         {t:"Everyone must bring a new piece of writing to every single weekly meeting", why:"That is about output, not protection."},
-        {t:"Feedback must always be positive", why:"Kind, yes; always positive, no. Writers need honest comments."},
+        {t:"Feedback must always be positive", why:"Feedback should be kind, but not always positive. Writers need honest comments."},
         {t:"Pieces must be under 500 words", why:"Length rules save time, but don’t protect anyone."},
         {t:"Nobody shares another member’s work outside the group without asking", ok:true, why:"Privacy lets members share early, unfinished work."}]},
       {id:"w1u15-l5-x3", after:4, type:"mcq", q:"What happens first in Liz Lerman’s Critical Response Process?", options:[
@@ -760,7 +760,7 @@ ICA.addUnit({
       {id:"w1u15-l5-x5", after:5, type:"sort", q:"Is each question **neutral**, or does it **hide an opinion**?", buckets:["Neutral","Hides an opinion"], items:[
         {t:"“What did you want readers to feel at the end?”", b:0, why:"It asks about the writer’s aim, with no judgment."},
         {t:"“Why is the middle so slow?”", b:1, why:"It already says the middle is slow."},
-        {t:"“Who do you imagine reading this?”", b:0, why:"A real question about the reader."},
+        {t:"“Who do you imagine reading this?”", b:0, why:"This is a real question about the reader."},
         {t:"“Don’t you think the title is too long?”", b:1, why:"The question is really an opinion."},
         {t:"“Why did you choose to tell it in the present tense?”", b:0, why:"It asks about a choice, without judging it."}]},
       {id:"w1u15-l5-x6", after:5, type:"mcq", q:"Chidi’s essay uses UK spelling (“colour,” “travelled”). The group usually uses US spelling. What is the most helpful comment?", options:[
@@ -776,9 +776,9 @@ ICA.addUnit({
       {id:"w1u15-l5-x8", after:5, type:"spot", q:"Tap the parts of this comment that are about **the writer**, not the text.", ask:"is about the writer, not the text", parts:[
         {t:"You obviously didn’t try very hard.", flag:true, why:"A guess about the writer’s effort, not about the text."},
         " ",
-        {t:"I lost track of who was speaking on page 2.", flag:false, why:"A reader’s experience, with a place."},
+        {t:"I lost track of who was speaking on page 2.", flag:false, why:"It gives a reader’s experience, with a place."},
         " ",
-        {t:"You’re just not a natural storyteller.", flag:true, why:"A judgment of the person, not of the story."},
+        {t:"You’re just not a natural storyteller.", flag:true, why:"It is a judgment of the person, not of the story."},
         " ",
         {t:"The scene at the bus stop made me smile.", flag:false, why:"About the text: a moment that worked."}]}
     ],
@@ -870,8 +870,8 @@ ICA.addUnit({
         {t:"Choosing a different place that is easier to describe", why:"A different place changes the task."},
         {t:"Writing on a different device, with the same brief and timer", ok:true, why:"The device doesn’t change the brief, the time or the rules."}]},
       {id:"w1u15-l6-x2", after:0, type:"sort", q:"Does each choice keep the comparison **fair** or make it **unfair**?", buckets:["Fair","Unfair"], items:[
-        {t:"Using the same place as in Unit 1", b:0, why:"Same brief."},
-        {t:"Setting a 15-minute timer", b:0, why:"Same time."},
+        {t:"Using the same place as in Unit 1", b:0, why:"It keeps the same brief."},
+        {t:"Setting a 15-minute timer", b:0, why:"It keeps the same time."},
         {t:"Asking a friend to suggest details", b:1, why:"Help from someone else isn’t you."},
         {t:"Running the text checks before saving", b:1, why:"Unit 1 had no checks."},
         {t:"Scoring the Unit 1 piece before the new one", b:0, why:"It stops the new piece from coloring your view."}]},
@@ -886,8 +886,8 @@ ICA.addUnit({
         {t:"So their choice isn’t affected by knowing which is newer", ok:true, why:"A blind comparison checks progress without that bias."},
         {t:"So the writer doesn’t have to explain the task", why:"The writer can still explain the task."}]},
       {id:"w1u15-l6-x5", after:7, type:"mcq", q:"Which writing plan is most likely to last?", options:[
-        {t:"I will write more this year.", why:"No time, place or amount."},
-        {t:"After dinner on Tuesdays, I will write for 15 minutes at the kitchen table.", ok:true, why:"An if-then plan with a time, a place and a small amount."},
+        {t:"I will write more this year.", why:"It has no time, place or amount."},
+        {t:"After dinner on Tuesdays, I will write for 15 minutes at the kitchen table.", ok:true, why:"This is an if-then plan with a time, a place and a small amount."},
         {t:"I will write for four hours every Sunday morning, no matter what else comes up that week.", why:"A long session that is easy to miss."},
         {t:"I will write when I feel inspired.", why:"Waiting for inspiration gives no plan."}]},
       {id:"w1u15-l6-x6", after:7, type:"mcq", q:"What did Robert Boice report about the new university teachers he studied?", options:[
@@ -1056,7 +1056,7 @@ ICA.addUnit({
       {t:"Listen, write it down, and decide later", ok:true, why:"Feedback is information; you decide after a break."},
       {t:"Change the piece during the meeting", why:"Changes come later, after thinking."}]},
     {id:"w1u15-q29", lesson:"w1u15-l5", level:3, q:"Which feedback request will get the most useful answers?", options:[
-      {t:"“Here’s my story. What do you think?”", why:"Too open: readers won’t know what to look for."},
+      {t:"“Here’s my story. What do you think?”", why:"It is too open, so readers won’t know what to look for."},
       {t:"“Please read it carefully and tell me everything that is wrong with it.”", why:"That invites a long, mixed list."},
       {t:"“Is it good enough to publish?”", why:"A yes or no doesn’t help revision."},
       {t:"“Nearly done. Is the ending clear? Where did you get bored?”", ok:true, why:"Specific questions, and it says how finished the piece is."}]},
@@ -1076,10 +1076,10 @@ ICA.addUnit({
       {t:"Comparing two pieces without reading them", why:"The reader reads both."},
       {t:"A reader chooses between two versions without knowing which is newer", ok:true, why:"It checks progress without that bias."}]},
     {id:"w1u15-q33", lesson:"w1u15-l6", level:2, q:"Which if-then plan is the most specific?", options:[
-      {t:"I will write whenever I can.", why:"No time, place or amount."},
-      {t:"I will try to write more often this year, whenever I have some free time.", why:"Too general to act on."},
-      {t:"When I get on the bus home on Mondays, I will write 100 words.", ok:true, why:"A time, a place and an amount."},
-      {t:"I will become a writer this year.", why:"A wish, not a plan."}]},
+      {t:"I will write whenever I can.", why:"It has no time, place or amount."},
+      {t:"I will try to write more often this year, whenever I have some free time.", why:"It is too general to act on."},
+      {t:"When I get on the bus home on Mondays, I will write 100 words.", ok:true, why:"It has a time, a place and an amount."},
+      {t:"I will become a writer this year.", why:"It is a wish, not a plan."}]},
     {id:"w1u15-q34", lesson:"w1u15-l6", level:2, q:"What is the point of a **minimum** in a writing plan?", options:[
       {t:"To make the plan easy to keep on bad days", ok:true, why:"Five minutes still counts, so the habit continues."},
       {t:"To limit how much you are allowed to write", why:"You can always write more."},
@@ -1139,8 +1139,8 @@ ICA.addUnit({
       {t:"Only by the lowest part, ignoring the rest", why:"The whole profile matters, though a 1 comes first."}]},
     {id:"w1u15-cp03", lesson:"w1u15-l2", level:2, q:"Which set of three pieces is balanced?", options:[
       {t:"Three emails", why:"One kind of writing, three times."},
-      {t:"A guide, a poem and the piece you most want to improve", ok:true, why:"Practical, creative and free choice."},
-      {t:"Three stories", why:"All creative."},
+      {t:"A guide, a poem and the piece you most want to improve", ok:true, why:"It has a practical piece, a creative piece and a free choice."},
+      {t:"Three stories", why:"All three are creative."},
       {t:"Three pieces from Unit 1, your favorite unit", why:"One unit shows one skill."}]},
     {id:"w1u15-cp04", lesson:"w1u15-l2", level:1, q:"What should you do before a piece goes in a portfolio others will read?", options:[
       {t:"Make it longer", why:"Length isn’t the goal."},
@@ -1170,12 +1170,12 @@ ICA.addUnit({
     {id:"w1u15-cp09", lesson:"w1u15-l5", level:1, q:"What is a good size for a writing group that reads each other’s work?", options:[
       {t:"Three to six people", ok:true, why:"Enough views, and few enough to read everyone’s work."},
       {t:"One person", why:"That is a reader, not a group."},
-      {t:"At least twenty people", why:"Too many to read everyone’s work."},
+      {t:"At least twenty people", why:"That is too many people to read everyone’s work."},
       {t:"Any size, as long as everyone writes poems", why:"Size matters more than genre."}]},
     {id:"w1u15-cp10", lesson:"w1u15-l5", level:2, q:"Which comment is reader-response feedback?", options:[
-      {t:"“You’re a natural writer.”", why:"About the writer, not the text."},
-      {t:"“Change the title to something shorter and more surprising.”", why:"An instruction, not the reader’s experience."},
-      {t:"“This is bad.”", why:"A judgment with no detail."},
+      {t:"“You’re a natural writer.”", why:"It is about the writer, not the text."},
+      {t:"“Change the title to something shorter and more surprising.”", why:"It is an instruction, not the reader’s experience."},
+      {t:"“This is bad.”", why:"It is a judgment with no detail."},
       {t:"“I lost track of the time order in the second scene.”", ok:true, why:"It says what happened to the reader, and where."}]},
     {id:"w1u15-cp11", lesson:"w1u15-l6", level:2, q:"Why not read your Unit 1 piece before writing the task again?", options:[
       {t:"Because the lab deletes it", why:"The lab keeps it."},
@@ -1186,7 +1186,7 @@ ICA.addUnit({
       {t:"Write for six hours whenever a free weekend comes", why:"That is binge writing."},
       {t:"Write only when inspired", why:"Waiting gives no plan."},
       {t:"Write every single day without exception, or else the habit will fail", why:"Studies suggest successful writers use many routines."},
-      {t:"Short, planned sessions at set times, with a minimum for bad days", ok:true, why:"Brief, regular sessions and if-then plans."}]}
+      {t:"Short, planned sessions at set times, with a minimum for bad days", ok:true, why:"It matches brief, regular sessions and if-then plans."}]}
   ],
   codex:[
     {id:"writing-rubric-six-parts", title:"A six-part rubric for writing", aka:["writing rubric","analytic rubric for writing","scoring your own writing","self-assessment","rubric levels"], tags:["writing","revision","assessment"],

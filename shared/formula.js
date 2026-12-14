@@ -348,7 +348,7 @@ Sheet.prototype.get = function(c, r){
   return v;
 };
 function oneCellWhy(v){ var n = v.rows() * v.cols(); return "This makes a list of "+n+" values; this cell can show only one. Wrap it in SUM or another function that turns a list into one value, or try it on the Practice sheet, where a list fills the cells below."; }
-/* can this part give a list? (a range, B2#, a list function, or maths, IF or a one-value function applied to one of those) */
+/* can this part give a list? (a range, B2#, a list function, or math, IF or a one-value function applied to one of those) */
 function mayArray(n){
   switch (n.k){
     case "range": return true;

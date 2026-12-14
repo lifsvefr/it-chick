@@ -1850,7 +1850,7 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Shuffle with your hands, then test a question of your own. The second task **works on a phone**; the first needs paper too.",
+        intro: "Shuffle with your hands, then test a question of your own. The first task needs paper too.",
         tasks: [
           {
             t: "Shuffle by hand (needs 24 small pieces of paper and your phone’s calculator)",
@@ -5854,7 +5854,7 @@ ICA.addUnit({
           why: "A two-sided test at α = 0.05 rejects exactly when the 95% interval excludes the null value."
         },
         {
-          t: "It is below 0.05, because the estimate is positive",
+          t: "It is below 0.05, because the estimate of 1.8 points is positive",
           why: "A positive estimate isn’t enough; the interval still includes zero."
         },
         {
@@ -6679,7 +6679,7 @@ ICA.addUnit({
           why: "“2T” means two tails. For a t statistic and its df, this area is the two-sided p-value."
         },
         {
-          t: "The multiplier t* for a 95% interval",
+          t: "The multiplier t* for a 95% confidence interval with df degrees of freedom",
           why: "That is T.INV.2T(0.05, df). T.DIST.2T goes the other way, from t to an area."
         },
         {
@@ -6712,7 +6712,7 @@ ICA.addUnit({
           why: "A test doesn’t prove anything, and a p-value alone says nothing about how big the difference is."
         },
         {
-          t: "“There is a 99.2% chance that Group B is better.”",
+          t: "“Group B scored higher, and there is a 99.2% chance that this difference is real (Welch t-test, p = 0.008).”",
           why: "1 − p is not the probability that the effect is real."
         }
       ]
@@ -6733,8 +6733,8 @@ ICA.addUnit({
           why: "T.DIST.2T doesn’t accept a negative t; it shows an error. Use ABS(-3.1) or type 3.1."
         },
         {
-          t: "=T.INV.2T(0.05,40)",
-          why: "That gives the 95% multiplier t* (2.02), not a p-value."
+          t: "=1-T.DIST(ABS(-3.1),40,TRUE)",
+          why: "That is the area in one tail only, a one-sided p-value. The two-sided p-value counts both tails, which T.DIST.2T does."
         },
         {
           t: "=T.TEST(-3.1,40,2,3)",
@@ -6787,7 +6787,7 @@ ICA.addUnit({
           why: "The test is about change, so it needs both measurements of each pair."
         },
         {
-          t: "The two group means, tested against each other",
+          t: "The two group means, tested against each other as independent groups",
           why: "That is a two-sample test, which ignores the pairing."
         }
       ]

@@ -325,8 +325,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u10-l2-x1", after:0, type:"mcq", q:"Neoclassical theory predicts that if many workers leave a low-wage region for a high-wage one, wages will…", options:[
-      {t:"tend to rise in the origin and grow more slowly in the destination, narrowing the gap", ok:true, why:"Right. Fewer workers at the origin push wages up; more workers at the destination slow wage growth. In theory, migration stops when the gap is no bigger than the cost of moving."},
-      {t:"fall in the origin and rise in the destination, widening the gap", why:"That is the opposite of the theory’s prediction. Losing workers makes labor scarcer at the origin, which pushes wages up."},
+      {t:"tend to rise in the origin and grow more slowly in the destination", ok:true, why:"Right. This narrows the gap. Fewer workers at the origin push wages up; more workers at the destination slow wage growth. In theory, migration stops when the gap is no bigger than the cost of moving."},
+      {t:"fall in the origin and rise in the destination, widening the gap further", why:"That is the opposite of the theory’s prediction. Losing workers makes labor scarcer at the origin, which pushes wages up."},
       {t:"stay the same everywhere, because migration doesn’t affect wages", why:"In neoclassical theory, migration changes the supply of workers, and supply affects wages."},
       {t:"rise everywhere by the same amount", why:"The theory predicts a narrowing gap, not equal rises everywhere."}
     ]},
@@ -445,8 +445,8 @@ ICA.addUnit({
       {t:"Employers abroad would stop recruiting.", why:"Recruitment is about demand at the destination (Lesson 5). The policy changes conditions in Riverbend, not abroad."}
     ]},
     {id:"e2u10-l7-x3", after:3, type:"mcq", q:"Which criticism of NELM did researchers who study gender raise?", options:[
-      {t:"It can picture households as united teams, though members may disagree and have unequal power.", ok:true, why:"Right. Who decides that a daughter goes abroad, and who spends her money, are questions of power inside the family."},
-      {t:"It ignores families completely.", why:"The opposite: NELM puts the household at the center."},
+      {t:"It pictures households as united teams, though members have unequal power.", ok:true, why:"Right. Members may also disagree. Who decides that a daughter goes abroad, and who spends her money, are questions of power inside the family."},
+      {t:"It ignores families completely and looks only at single workers deciding alone.", why:"The opposite: NELM puts the household at the center."},
       {t:"It says remittances don’t matter.", why:"Remittances are central to NELM."},
       {t:"It only studies rich cities.", why:"NELM has mostly been applied to rural areas of lower-income countries."}
     ]},
@@ -704,8 +704,8 @@ ICA.addUnit({
       {t:"Networks had no effect anywhere.", why:"Networks mattered, especially in rural towns. The finding was about where their effect weakened."}
     ]},
     {id:"e2u10-l3-x10", after:4, type:"mcq", q:"What do Xiang and Lindquist mean by **migration infrastructure**?", options:[
-      {t:"The people, firms, rules and technology that help people move, from recruiters to apps", ok:true, why:"Right. It goes beyond family and friends to recruiters, brokers, transport firms, lawyers, online platforms and state rules."},
-      {t:"Roads and bridges built for migrants", why:"Roads can play a part, but the term covers people, firms, rules and technology as well as buildings."},
+      {t:"The people, firms, rules and technology that help people move", ok:true, why:"Right. It goes beyond family and friends to recruiters, brokers, transport firms, lawyers, online platforms and state rules."},
+      {t:"Roads, bridges and border crossings built especially for migrants to use", why:"Roads can play a part, but the term covers people, firms, rules and technology as well as buildings."},
       {t:"A migrant’s family ties", why:"Family ties are the migration network. Infrastructure is the wider set of people, firms, rules and technology."},
       {t:"A UN agency for migration", why:"It isn’t an organization. It is a way of describing everything that makes moving possible."}
     ]},
@@ -1145,8 +1145,8 @@ ICA.addUnit({
       {t:"Marriage is a common reason women give for moving within India.", b:1, why:"Supported: in India’s census, marriage is the reason most women give for having moved."}
     ]},
     {id:"e2u10-l5-x11", after:0, type:"mcq", q:"How did gender research change the picture of the household in the new economics of labor migration (NELM)?", options:[
-      {t:"It showed households as places of negotiation, and sometimes conflict, as well as cooperation.", ok:true, why:"Right. Researchers asked who decides that a daughter goes abroad and who spends the money she sends."},
-      {t:"It showed that households never make migration decisions.", why:"Households often do decide. The point is that members can disagree and have unequal power."},
+      {t:"It showed households as places of negotiation and conflict, not only cooperation.", ok:true, why:"Right. Researchers asked who decides that a daughter goes abroad and who spends the money she sends."},
+      {t:"It showed that households never make migration decisions; individuals always decide alone.", why:"Households often do decide. The point is that members can disagree and have unequal power."},
       {t:"It proved that households always agree.", why:"It showed the opposite: households are not always united teams."},
       {t:"It showed that only men send remittances.", why:"Women send remittances too, often as the main earner for their family."}
     ]},
@@ -1259,8 +1259,8 @@ ICA.addUnit({
       {t:"Only internally displaced people can be refugees.", why:"The opposite: a refugee under the Convention must be outside their country. People displaced within their country are IDPs."}
     ]},
     {id:"e2u10-l11-x3", after:1, type:"mcq", q:"What did the UN Human Rights Committee decide in Ioane Teitiota’s case (2020)?", options:[
-      {t:"New Zealand hadn’t violated his right to life, but climate effects could make some future returns unlawful.", ok:true, why:"Right. The Committee rejected his complaint, but warned that without strong action, climate change could expose people to rights violations that would make sending them back unlawful."},
-      {t:"He was a refugee under the 1951 Convention because of rising seas.", why:"The Committee didn’t say that. Environmental change isn’t a Convention ground."},
+      {t:"No violation in his case, but climate effects could make some future returns unlawful.", ok:true, why:"Right. New Zealand hadn’t violated his right to life. The Committee rejected his complaint, but warned that without strong action, climate change could expose people to rights violations that would make sending them back unlawful."},
+      {t:"He was a refugee under the 1951 Convention because of rising seas, so New Zealand had to let him stay.", why:"The Committee didn’t say that. Environmental change isn’t a Convention ground."},
       {t:"New Zealand must accept everyone from Kiribati.", why:"The Committee made no such ruling. It looked only at his case."},
       {t:"Climate change can never affect whether a return is lawful.", why:"The Committee said the opposite: in the future it could."}
     ]},
@@ -1702,7 +1702,7 @@ ICA.addUnit({
       "**Entry into force.** The Trafficking Protocol entered into force on 25 December 2003 and the Smuggling Protocol on 28 January 2004. The parent Convention entered into force on 29 September 2003 and had 195 parties as of August 2026 (UNODC). Check the UN Treaty Collection for current party numbers of each protocol.",
       "**Saving clauses.** Article 14(1) of the Trafficking Protocol states that nothing in it affects rights and obligations under international law, including international humanitarian law, human rights law and, where applicable, the 1951 Convention, the 1967 Protocol and the principle of non-refoulement. The Smuggling Protocol has a similar saving clause. Being trafficked or smuggled doesn’t remove anyone’s right to seek asylum.",
       "**In practice.** Cases blur: debts, deception and coercion may arise mid-journey. Non-punishment of trafficking victims for offenses they were compelled to commit is recognized in other instruments and guidance rather than in the Trafficking Protocol’s text. Researchers also caution that anti-smuggling and anti-trafficking measures can push people onto more dangerous routes if safe pathways are scarce; governments and researchers disagree on how to balance enforcement and protection.",
-      "**Words.** Use “trafficked person” or “victim/survivor of trafficking” and “smuggled migrant”; avoid “illegal” for people."
+      "**Words.** Use “trafficked person”, “victim of trafficking” or “survivor of trafficking”, and “smuggled migrant”; avoid “illegal” for people."
      ]
     },
     related:["refugees-and-displacement","non-refoulement","gender-and-migration","why-people-move"],
@@ -1831,7 +1831,7 @@ ICA.addUnit({
      {t:"That only rich people migrate", why:"The pluses describe places, not who is rich."}]},
    {id:"e2u10-q08", lesson:"e2u10-l6", level:3, q:"An earthquake destroys most homes in a town, and thousands of people leave. According to Lee’s idea of selection, how will the people who leave compare with the town’s population?", options:[
      {t:"Fairly similar: when the minuses are overwhelming, there is little selection.", ok:true, why:"Right. Lee expected little selection when whole groups have to leave because of disaster or war."},
-     {t:"Much more educated, because only the skilled leave after a disaster", why:"Strong positive selection is what Lee expected for people answering attractions such as job offers, not for a disaster."},
+     {t:"Much more educated, because only the most skilled people leave after a disaster", why:"Strong positive selection is what Lee expected for people answering attractions such as job offers, not for a disaster."},
      {t:"Only people over 65", why:"Nothing in Lee’s model predicts that. A disaster affects all ages."},
      {t:"Nobody will leave, because origins only hold people", why:"Origins have pluses and minuses. Here the minuses are overwhelming."}]},
    {id:"e2u10-q09", lesson:"e2u10-l6", level:1, q:"What is the main critique researchers such as Skeldon and de Haas make of push–pull models?", options:[
@@ -1863,7 +1863,7 @@ ICA.addUnit({
    {id:"e2u10-q51", lesson:"e2u10-l2", level:3, q:"City jobs pay 500 and farm work pays 150, so the break-even chance is 30%. In one year, only 20% of newcomers find a city job. What does the simple model predict, and why?", options:[
      {t:"Fewer people move, because expected city income (100) is below the farm wage", ok:true, why:"Right. 500 × 0.2 = 100, which is below 150. The chance is below the break-even point, so the model predicts staying."},
      {t:"More people move, because 500 is far above 150", why:"The model compares expected income, not the wage on offer."},
-     {t:"Nothing changes, because the chance of a job doesn’t matter", why:"In the Harris–Todaro model the chance of a job is half of the calculation."},
+     {t:"Nothing changes, because the chance of finding a job doesn’t matter in the model", why:"In the Harris–Todaro model the chance of a job is half of the calculation."},
      {t:"Everyone moves, because 20% is above zero", why:"Any chance above zero isn’t enough. It must be above the break-even chance of 30%."}]},
    {id:"e2u10-q52", lesson:"e2u10-l2", level:2, q:"In the wage-gap view, workers move from low-wage to high-wage places. Which way does the theory say capital (money to invest, machines, factories) tends to move?", options:[
      {t:"The other way: toward places where workers are plentiful and wages are low", ok:true, why:"Right. Capital is scarce in low-wage places, so it can earn more there. Workers and capital move in opposite directions."},
@@ -1897,10 +1897,10 @@ ICA.addUnit({
      {t:"25%", why:"25% is the farm’s share. The question asks for the daughter’s share."},
      {t:"33%", why:"33% is 500 ÷ 1,500 × 100. Divide her money by the total income."}]},
    {id:"e2u10-q55", lesson:"e2u10-l7", level:3, q:"Why can relative deprivation make migration spread through a village over time?", options:[
-     {t:"Each family that gains from remittances makes others feel poorer, so they send someone too.", ok:true, why:"Right. As income gaps open inside the village, more families feel left behind, and the motive spreads."},
+     {t:"Each family that gains makes others feel poorer, so they send someone too.", ok:true, why:"Right. As income gaps open inside the village, more families feel left behind, and the motive spreads."},
      {t:"Remittances make everyone in the village equally rich.", why:"The opposite: remittances open gaps between families with and without migrants."},
      {t:"Families stop comparing themselves with neighbors.", why:"The idea depends on families comparing themselves with neighbors."},
-     {t:"Families without migrants become poorer in absolute terms.", why:"Their income may not change at all. What changes is the comparison."}]},
+     {t:"Families without migrants become poorer in absolute terms, so they have to leave.", why:"Their income may not change at all. What changes is the comparison."}]},
    /* ---- Lesson 5 (e2u10-l8) ---- */
    {id:"e2u10-q15", lesson:"e2u10-l8", level:1, q:"In Piore’s dual labor market theory, what is the **secondary sector**?", options:[
      {t:"Insecure, low-paid, low-status jobs", ok:true, why:"Correct. These jobs offer few prospects. Piore argued rich economies have a permanent demand for workers in these jobs."},
@@ -1970,10 +1970,10 @@ ICA.addUnit({
      {t:"Michael Piore", why:"Piore developed dual labor market theory."}]},
    /* ---- Lesson 7 (e2u10-l9) ---- */
    {id:"e2u10-q25", lesson:"e2u10-l9", level:1, q:"In de Haas’s framework, what are **migration capabilities**?", options:[
-     {t:"People’s freedom to move: freedom from obstacles (negative liberty) and the means to act (positive liberty)", ok:true, why:"Correct. De Haas draws on Isaiah Berlin’s two liberties and on Sen’s capabilities."},
+     {t:"People’s freedom to move: no obstacles, and the means to act", ok:true, why:"Correct. Freedom from obstacles is negative liberty; the means to act is positive liberty. De Haas draws on Isaiah Berlin’s two liberties and on Sen’s capabilities."},
      {t:"People’s wish to move", why:"That is aspirations, the other half of the framework."},
      {t:"A country’s border controls", why:"Border rules affect capabilities. But capabilities are about people’s freedom and means to move."},
-     {t:"The number of migrants a country accepts", why:"That is a policy outcome, not the concept of capability."}]},
+     {t:"The number of migrants a country accepts through its visa system each year", why:"That is a policy outcome, not the concept of capability."}]},
    {id:"e2u10-q26", lesson:"e2u10-l9", level:2, q:"Two neighbors both stay in their village. Ana has a job offer abroad but loves her life at home. Kofi dreams of leaving but has no passport or savings. In de Haas’s framework, how do their cases differ?", options:[
      {t:"Ana shows voluntary immobility; Kofi shows involuntary immobility.", ok:true, why:"Right. Both stay, but Ana could leave and chooses not to, while Kofi wants to leave and can’t."},
      {t:"Both show acquiescent immobility.", why:"Acquiescent immobility means neither wanting to move nor being able to. Ana is able, and Kofi wants to."},
@@ -1995,10 +1995,10 @@ ICA.addUnit({
      {t:"20%", why:"20% is the share who wished to move (600 ÷ 3,000)."},
      {t:"88%", why:"88% is the share of wishers who did **not** move."}]},
    {id:"e2u10-q61", lesson:"e2u10-l9", level:3, q:"A report uses one survey question (“Would you like to move abroad?”) to claim that 40% of a country’s adults will soon emigrate. What is the main problem?", options:[
-     {t:"A wish isn’t a plan; few people who wish to move take steps, and many lack the means.", ok:true, why:"Right. Carling and Schewel suggest asking about plans and preparations as well. The gap between aspirations and capabilities is the whole point of de Haas’s framework."},
+     {t:"A wish isn’t a plan; many who wish to move never prepare or lack the means.", ok:true, why:"Right. Carling and Schewel suggest asking about plans and preparations as well. The gap between aspirations and capabilities is the whole point of de Haas’s framework."},
      {t:"Surveys can never tell us anything about migration.", why:"Surveys are useful evidence about aspirations. The problem is reading a wish as a forecast."},
      {t:"40% is too low to matter.", why:"The size isn’t the problem. Wishes don’t predict who will actually move."},
-     {t:"People who want to move always do so within a year.", why:"Most people who say they want to move haven’t moved years later."}]},
+     {t:"People who want to move always do so within a year, so the 40% figure is right.", why:"Most people who say they want to move haven’t moved years later."}]},
    /* ---- Lesson 8 (e2u10-l4) ---- */
    {id:"e2u10-q28", lesson:"e2u10-l4", level:1, q:"What did Zelinsky’s 1971 “mobility transition” propose?", options:[
      {t:"That mobility changes in phases as societies modernize", ok:true, why:"Correct. The kinds and amounts of movement change in regular phases. Zelinsky linked mobility phases to the demographic transition."},
@@ -2042,13 +2042,13 @@ ICA.addUnit({
      {t:"Nothing changed in the Philippines", why:"They found large changes in nursing education."},
      {t:"Quality of training rose sharply", why:"Measured quality (licensing-exam pass rates) fell."}]},
    {id:"e2u10-q34", lesson:"e2u10-l10", level:3, q:"Fatima asks whether skilled emigration is good or bad for countries of origin. What is the best summary of the research?", options:[
-     {t:"It depends on how many leave, the sector, whether migrants return or stay connected, and policies in both countries.", ok:true, why:"Right. Researchers find both losses (brain drain, brain waste) and gains (incentive effects, remittances, circulation)."},
-     {t:"It is always a pure loss.", why:"Evidence on incentive effects, remittances and circulation shows gains as well as losses."},
+     {t:"It depends on how many leave, the sector, links with home, and policies.", ok:true, why:"Right. Links with home mean whether migrants return or stay connected, and policies matter in both countries. Researchers find both losses (brain drain, brain waste) and gains (incentive effects, remittances, circulation)."},
+     {t:"It is always a pure loss for the country of origin, whatever the policies.", why:"Evidence on incentive effects, remittances and circulation shows gains as well as losses."},
      {t:"It is always a pure gain.", why:"Losing many of a small country’s doctors or nurses can harm health services."},
      {t:"It has no effect either way.", why:"Studies find real effects in both directions."}]},
    {id:"e2u10-q35", lesson:"e2u10-l10", level:1, q:"What is WHO’s Health Workforce Support and Safeguards List?", options:[
-     {t:"A list of countries with severe health-worker shortages, from which active international recruitment is discouraged", ok:true, why:"Correct. It supports the voluntary WHO Global Code of Practice (2010). The 2023 edition named 55 countries; WHO reviews the list every three years."},
-     {t:"A list of nurses who are banned from leaving their country", why:"The list names countries, not people, and nobody is banned from moving."},
+     {t:"A list of countries with severe shortages, where active recruitment is discouraged", ok:true, why:"Correct. It supports the voluntary WHO Global Code of Practice (2010). The 2023 edition named 55 countries; WHO reviews the list every three years."},
+     {t:"A list of nurses and doctors who are banned from leaving their own country to work abroad", why:"The list names countries, not people, and nobody is banned from moving."},
      {t:"A list of rich countries that must hire foreign doctors", why:"It names countries with shortages, to protect them from active recruitment."},
      {t:"A treaty that ranks hospitals", why:"It is a list linked to a voluntary code, not a treaty, and it doesn’t rank hospitals."}]},
    {id:"e2u10-q63", lesson:"e2u10-l10", level:2, q:"AnnaLee Saxenian described engineers who worked in the United States and later helped build technology industries in places such as Taiwan and India. Which idea does this show?", options:[
@@ -2064,7 +2064,7 @@ ICA.addUnit({
    /* ---- Lesson 10 (e2u10-l5) ---- */
    {id:"e2u10-q37", lesson:"e2u10-l5", level:2, q:"In one region, the number of women migrants rose over 20 years, but their share of all migrants fell. How is this possible?", options:[
      {t:"The number of men migrants rose faster than the number of women.", ok:true, why:"Right. A share compares women with the total. If men increase faster, the women’s share falls even while their number grows."},
-     {t:"It isn’t possible: a rising number always means a rising share.", why:"A share depends on the total too. If the total grows faster, the share can fall."},
+     {t:"It isn’t possible: a rising number of women always means a rising share.", why:"A share depends on the total too. If the total grows faster, the share can fall."},
      {t:"Women stopped migrating altogether.", why:"The number of women rose, so they didn’t stop."},
      {t:"The region counted only men in the later year.", why:"Nothing suggests that. The pattern follows from men increasing faster."}]},
    {id:"e2u10-q38", lesson:"e2u10-l5", level:2, q:"What does “feminization of migration” most accurately describe?", options:[
@@ -2083,15 +2083,15 @@ ICA.addUnit({
      {t:"Mexican migrants in US cities", why:"That was Douglas Massey’s research on networks."},
      {t:"Nurses in the Philippines training for US jobs", why:"That was Abarcar and Theoharides’s study of brain gain."}]},
    {id:"e2u10-q66", lesson:"e2u10-l5", level:2, q:"How did Eleonore Kofman and Parvati Raghuram broaden the idea of global care chains?", options:[
-     {t:"They included nurses, care-home workers, teachers, men, and care for older people.", ok:true, why:"Right. Care chains are wider than mothers and nannies."},
+     {t:"They added nurses, care-home workers, teachers, men and elder care.", ok:true, why:"Right. Care chains are wider than mothers and nannies."},
      {t:"They limited it to nannies caring for young children.", why:"They did the opposite: they widened it beyond nannies."},
-     {t:"They argued that care work has nothing to do with migration.", why:"They argued that care is central to many migrations."},
+     {t:"They argued that care work has nothing at all to do with international migration.", why:"They argued that care is central to many migrations."},
      {t:"They replaced it with the idea of brain drain.", why:"They kept the care idea and widened it."}]},
    {id:"e2u10-q67", lesson:"e2u10-l5", level:3, q:"In a village, fathers decide which daughters go abroad for domestic work and control the money they send. Which critique of NELM does this support?", options:[
-     {t:"Households aren’t always united teams; members have unequal power.", ok:true, why:"Right. Gender research showed households as places of negotiation and conflict as well as cooperation."},
+     {t:"Households aren’t always united; members have unequal power.", ok:true, why:"Right. Gender research showed households as places of negotiation and conflict as well as cooperation."},
      {t:"Families never send migrants.", why:"These families clearly do send migrants. The question is who decides."},
      {t:"Remittances don’t exist.", why:"The daughters send money. The question is who controls it."},
-     {t:"Migration is always an individual choice.", why:"Here others decide for the daughters, which is the opposite of an individual choice."}]},
+     {t:"Migration is always an individual choice made by each daughter alone.", why:"Here others decide for the daughters, which is the opposite of an individual choice."}]},
    /* ---- Lesson 11 (e2u10-l11) ---- */
    {id:"e2u10-q40", lesson:"e2u10-l11", level:1, q:"Why is “climate refugee” not a legal category under the 1951 Refugee Convention?", options:[
      {t:"Environmental change isn’t one of its five grounds.", ok:true, why:"Correct. The definition covers persecution for reasons of race, religion, nationality, membership of a particular social group or political opinion. Environmental reasons are not among these grounds."},
@@ -2114,15 +2114,15 @@ ICA.addUnit({
      {t:"Free seawalls for every island", why:"The treaty includes cooperation on climate, but its migration part is the ballot pathway."},
      {t:"Citizenship of Australia for every Tuvaluan at once", why:"It offers a limited number of places each year through a ballot."}]},
    {id:"e2u10-q69", lesson:"e2u10-l11", level:2, q:"Which regional instruments have refugee definitions that include events seriously disturbing public order, which some lawyers argue can cover some disasters?", options:[
-     {t:"The 1969 OAU Convention in Africa and the 1984 Cartagena Declaration in Latin America", ok:true, why:"Correct. Their wider definitions go beyond the five grounds of the 1951 Convention."},
+     {t:"The 1969 OAU Convention and the 1984 Cartagena Declaration", ok:true, why:"Correct. The first is African; the second is from Latin America. Their wider definitions go beyond the five grounds of the 1951 Convention."},
      {t:"The 2000 Palermo Protocols", why:"Those are about trafficking and smuggling, not refugee definitions."},
      {t:"The WHO Global Code of Practice", why:"That is about recruiting health workers."},
-     {t:"Fiji’s Planned Relocation Guidelines", why:"Those guide community moves inside Fiji; they don’t define refugees."}]},
+     {t:"Fiji’s Planned Relocation Guidelines and the Paris Agreement", why:"Those guide community moves inside Fiji; they don’t define refugees."}]},
    {id:"e2u10-q70", lesson:"e2u10-l11", level:3, q:"Two districts face the same drought. In District A, where farmers have irrigation and secure land, few people leave. In District B, where farmers are in debt and have no irrigation, many leave. What does this show?", options:[
-     {t:"The environment rarely acts alone; it combines with poverty, debt and land rights.", ok:true, why:"Right. The same drought led to different outcomes because other conditions differed."},
+     {t:"The environment rarely acts alone; poverty, debt and land rights matter too.", ok:true, why:"Right. The same drought led to different outcomes because other conditions differed."},
      {t:"Drought has no effect on migration.", why:"Drought clearly mattered in District B. Its effect depended on other conditions."},
      {t:"Everyone in District B is a climate refugee.", why:"“Climate refugee” isn’t a legal category, and these moves are probably within the country."},
-     {t:"District A’s farmers are a trapped population.", why:"They stay because they can cope, not because they are too poor to leave."}]},
+     {t:"District A’s farmers are a trapped population, too poor to leave the drought.", why:"They stay because they can cope, not because they are too poor to leave."}]},
    /* ---- Lesson 12 (e2u10-l12) ---- */
    {id:"e2u10-q43", lesson:"e2u10-l12", level:1, q:"Which is true of human trafficking under the 2000 Trafficking Protocol?", options:[
      {t:"It can happen entirely within one country.", ok:true, why:"Correct. Trafficking doesn’t require crossing a border."},
@@ -2140,18 +2140,18 @@ ICA.addUnit({
      {t:"Migrants lose the right to seek asylum.", why:"Its saving clause keeps obligations under refugee law, including non-refoulement."},
      {t:"Only migrants who pay more than a set amount are protected.", why:"The Protocol sets no such threshold."}]},
    {id:"e2u10-q71", lesson:"e2u10-l12", level:2, q:"A 15-year-old is recruited by a family friend and taken to another city to work in a workshop for no pay. No force, threat or deception was used. Under the Trafficking Protocol, is this trafficking?", options:[
-     {t:"Yes: for anyone under 18, an act for the purpose of exploitation is enough; no means is needed.", ok:true, why:"Right. For children, the “means” element isn’t required."},
+     {t:"Yes: for anyone under 18, an act for exploitation is enough.", ok:true, why:"Right. For children, the “means” element isn’t required."},
      {t:"No: no means was used.", why:"For children, no means is needed."},
      {t:"No: no border was crossed.", why:"Trafficking doesn’t require crossing a border."},
-     {t:"No: it is migrant smuggling.", why:"Smuggling is about illegal entry into another country. This is exploitation inside one country."}]},
+     {t:"No: it is migrant smuggling, because a family friend arranged the move.", why:"Smuggling is about illegal entry into another country. This is exploitation inside one country."}]},
    {id:"e2u10-q72", lesson:"e2u10-l12", level:1, q:"Which feature is part of the legal definition of migrant smuggling, but not of trafficking?", options:[
      {t:"Getting someone into another country without permission, for money", ok:true, why:"Correct. Smuggling is defined as procuring illegal entry for a financial or other material benefit. Trafficking is defined by act, means and an exploitative purpose, and needs no border."},
      {t:"Recruiting or moving someone in order to exploit them", why:"That is the act and purpose of trafficking."},
      {t:"Using deception or force", why:"These are “means” in the definition of trafficking."},
      {t:"Taking place only inside one country", why:"Smuggling always crosses a border. Trafficking may or may not."}]},
    {id:"e2u10-q73", lesson:"e2u10-l12", level:3, q:"A student writes: “Lina moved only because wages abroad were higher.” Using this unit, what is the strongest improvement?", options:[
-     {t:"Add other lenses: the family’s risk strategy, demand for care workers abroad, and Rosa’s help.", ok:true, why:"Right. Good explanations combine lenses: the wage gap is part of her story, but the family, employers and network all mattered."},
-     {t:"Remove the wage gap, because wages never matter.", why:"Wages do matter. The problem is using only one lens."},
+     {t:"Add other lenses: the family’s risk strategy, demand abroad and Rosa’s help.", ok:true, why:"Right. Good explanations combine lenses: the wage gap is part of her story, but the family, employers and network all mattered."},
+     {t:"Remove the wage gap completely, because wages never matter to anyone who migrates.", why:"Wages do matter. The problem is using only one lens."},
      {t:"Say she was trafficked.", why:"Nothing in her story involves force, deception for exploitation or abuse of vulnerability."},
      {t:"Say she is a climate refugee.", why:"Drought played a part in her family’s decision, but “climate refugee” isn’t a legal category, and she moved for work."}]}
   ]

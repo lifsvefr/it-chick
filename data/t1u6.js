@@ -212,14 +212,14 @@ ICA.addUnit({
     ]},
     {id:"t1u6-l1-x5", after:3, type:"mcq", q:"Tomás says: “Apps have trapped almost everyone in a bubble where they only see their own side.” What did the 2022 Oxford review of research suggest?", options:[
       {t:"Echo chambers are smaller than assumed; people’s own choices matter more", ok:true, why:"About 6–8% of the UK public were in partisan online news echo chambers. Search and social media generally led to slightly more varied news, and people’s own choices mattered more than the apps."},
-      {t:"Tomás is right: research shows nearly everyone is in a bubble", why:"That’s the popular idea, but the studies reviewed didn’t support it for news in most countries studied."},
+      {t:"Tomás is right: research shows nearly everyone is trapped in a bubble", why:"That’s the popular idea, but the studies reviewed didn’t support it for news in most countries studied."},
       {t:"Apps have no effect at all on what anyone sees", why:"Too strong. Apps clearly shape feeds. The finding is about how varied people’s news is, which was slightly more varied on average."},
       {t:"Echo chambers only exist offline", why:"The review discusses online echo chambers. They exist; they’re just smaller than often claimed."}
     ]},
     {id:"t1u6-l1-x8", after:3, type:"explain", q:"Explain why false stories often spread faster online than true ones. Use what the 2018 MIT study found.", hint:"What did false stories have more of? And who did the spreading: bots or people?", model:"A 2018 MIT study of stories on Twitter found that false stories were about 70% more likely to be reshared than true ones, and reached people much faster. False stories tended to be more novel, and replies to them showed more surprise, fear and disgust. People like to share what feels new and stirs strong emotion. Bots spread true and false stories at similar rates, so the difference came from people. Sharing takes one tap while checking takes a minute, and feeds often reward strong reactions, so slowing down is one of the best things you can do.", points:["Says false stories were reshared more or spread faster (MIT, 2018)", "Says they were more novel or surprising", "Mentions emotions such as surprise, fear or disgust", "Says people, not bots, made the difference"]}
    ],
    apply:{intro:"Look at your own information diet. You don’t need to change anything yet; just notice.", tasks:[
-     {t:"Map where your news comes from (about 10 minutes a day for two days)", how:["For two days, note every place you came across news or claims about the world: apps, websites, group chats, TV, radio, podcasts, conversations.","For each one, note whether you chose it (you follow it) or it was chosen for you (a recommended feed, a forwarded message).","Note which ones you trust most, and why."], write:"Places I met news… Chosen by me or by a feed… The ones I trust most, and why…"},
+     {t:"Map where your news comes from (over two days)", how:["For two days, note every place you came across news or claims about the world: apps, websites, group chats, TV, radio, podcasts, conversations.","For each one, note whether you chose it (you follow it) or it was chosen for you (a recommended feed, a forwarded message).","Note which ones you trust most, and why."], write:"Places I met news… Chosen by me or by a feed… The ones I trust most, and why…"},
      {t:"Widen your feed on purpose", how:["Choose one topic you follow, such as health, your city or sports.","Find one reliable source on that topic that you don’t follow yet, for example a public broadcaster, a university or an official body.","Follow it, or save it, for two weeks. Then decide whether to keep it."], write:"The topic… The new source…"}
    ], proof:"A short private note of where your news comes from, one claim checked with the opposite test, and one new source added on purpose."},
    read:[
@@ -433,7 +433,7 @@ ICA.addUnit({
     ]},
     {id:"t1u6-l7-x1", after:2, type:"mcq", q:"Ana sees two posts about the same claim. One has a note from users with links saying it is misleading. The other has no label at all. What can she conclude about the post with no label?", options:[
       {t:"Nothing yet: it may simply never have been checked", ok:true, why:"Right. Most posts are never checked or labeled. No label means unknown, not true."},
-      {t:"It is true, because the platform didn’t label it", why:"Platforms and fact-checkers check only a small share of posts. Missing a label isn’t evidence."},
+      {t:"It is true, because the platform checked it and didn’t label it", why:"Platforms and fact-checkers check only a small share of posts. Missing a label isn’t evidence."},
       {t:"It is false, because the other post was labeled", why:"Each post needs its own check. She can follow the note’s links and see whether they apply to this post too."},
       {t:"It was written by a fact-checker", why:"Nothing suggests that. No label tells you nothing about who wrote it."}
     ]},
@@ -758,7 +758,7 @@ ICA.addUnit({
    try:[
     {id:"t1u6-l4-x9", after:0, type:"mcq", q:"Fatima wants to know whether a new sweetener is safe. Which search is most likely to show her pages that weigh the evidence?", options:[
       {t:"`sweetener safety evidence review`", ok:true, why:"Neutral words, plus the words an answer would contain (“evidence”, “review”), lead to pages that weigh the evidence."},
-      {t:"`why is this sweetener dangerous`", why:"A loaded question finds more pages that agree it is dangerous."},
+      {t:"`why is this sweetener dangerous for you`", why:"A loaded question finds more pages that agree it is dangerous."},
       {t:"`sweetener is totally safe proof`", why:"Loaded the other way. It finds more pages that agree it is safe."},
       {t:"`sweetener`", why:"Too general. She will mostly get shops and recipes."}
     ]},
@@ -983,7 +983,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 452"><text x="170" y="18" text-anchor="middle">Axis starts at 490: looks huge</text><path class="d-ink" d="M70 40 L70 180 L300 180" fill="none" stroke-width="2"/><text class="s" x="64" y="45" text-anchor="end">525</text><text class="s" x="64" y="184" text-anchor="end">490</text><rect class="d-rose" x="100" y="60" width="70" height="120" stroke-width="2"/><rect class="d-lup" x="200" y="140" width="70" height="40" stroke-width="2"/><text x="135" y="54" text-anchor="middle">520</text><text x="235" y="134" text-anchor="middle">500</text><text class="s" x="135" y="198" text-anchor="middle">Library A</text><text class="s" x="235" y="198" text-anchor="middle">Library B</text><path class="d-soft" d="M8 216 L332 216" stroke-width="1" stroke-dasharray="4 4"/><text x="170" y="240" text-anchor="middle">Axis starts at 0: about the same</text><path class="d-ink" d="M70 262 L70 402 L300 402" fill="none" stroke-width="2"/><text class="s" x="64" y="267" text-anchor="end">600</text><text class="s" x="64" y="406" text-anchor="end">0</text><rect class="d-rose" x="100" y="281" width="70" height="121" stroke-width="2"/><rect class="d-lup" x="200" y="285" width="70" height="117" stroke-width="2"/><text x="135" y="275" text-anchor="middle">520</text><text x="235" y="279" text-anchor="middle">500</text><text class="s" x="135" y="420" text-anchor="middle">Library A</text><text class="s" x="235" y="420" text-anchor="middle">Library B</text><text class="s" x="170" y="444" text-anchor="middle">Average daily visitors (invented)</text></svg>', alt:"Two bar charts of the same data: Library A has 520 daily visitors and Library B has 500. In the top chart the axis starts at 490, so A’s bar looks three times as tall as B’s. In the bottom chart the axis starts at 0, and the bars look almost equal, which matches the real 4% difference.", cap:"Same numbers, different picture. Bars should start at zero, because we compare their lengths."},
       "A [[truncated-axis|truncated axis]] starts above zero. On a **bar chart**, that misleads, because we judge bars by their length. The UK Office for National Statistics’ chart guidance says a bar chart’s axis should always start at zero. On a **line chart**, starting above zero can be fine, and can help show a trend, as long as the axis is clearly labeled.",
       "Other tricks to watch for:", {list:["No axis labels or units.","Uneven time steps, such as 2010, 2015, 2016 and 2017 spaced evenly.","Two different side axes on one chart, or 3D effects.","**Running totals** that add each year to the last. They can only go up, so they don’t prove growth."]},
-      {tip:"Before reading a chart’s message, read its labels: title, axes, units, start values, time period and source. It takes ten seconds."},
+      {tip:"Before reading a chart’s message, read its labels: title, axes, units, start values, time period and source. It is quick to do."},
       {h:"Your turn 3"},
       "Measure the trick in the top chart on the previous card: Library A has 520 visitors and Library B has 500, but the bars start at 490, so each bar’s visible height is its value minus 490. Run this to compare how tall the bars **look** with how big the numbers **really** are. Then add a third line that works out the real percent difference between 520 and 500.",
       {code:['print((520 - 490) / (500 - 490))','print(520 / 500)'].join("\n"), lang:"py", label:"Run this, then add a third line", pylab:"pl-hello"},
@@ -1917,10 +1917,10 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"t1u6-q01", lesson:"t1u6-l1", level:1, q:"What is the difference between misinformation and disinformation?", options:[
-     {t:"Both are false; disinformation is created or shared on purpose to deceive or harm", ok:true, why:"The difference is intent. Misinformation is shared in good faith. Disinformation is deliberate."},
+     {t:"Both are false; disinformation is spread on purpose to deceive or harm", ok:true, why:"The difference is intent. Misinformation is shared in good faith. Disinformation is deliberate."},
      {t:"Misinformation is false; disinformation is true", why:"Both are false. True information used to harm is malinformation."},
      {t:"Disinformation only appears on social media", why:"Disinformation can appear anywhere: print, broadcast, messaging, websites."},
-     {t:"There is no difference; they are two spellings of the same word", why:"Researchers use them for different things, based on intent."}
+     {t:"There is no difference; they are two spellings of the same English word", why:"Researchers use them for different things, based on intent."}
    ]},
    {id:"t1u6-q02", lesson:"t1u6-l1", level:2, q:"Someone posts a genuine screenshot of a coworker’s private medical message in a public group to embarrass them. Which category fits best?", options:[
      {t:"Malinformation", ok:true, why:"The information is true, but it’s shared to cause harm."},
@@ -2040,7 +2040,7 @@ ICA.addUnit({
    {id:"t1u6-q50", lesson:"t1u6-l7", level:1, q:"What does Wikipedia’s verifiability rule say?", options:[
      {t:"Readers must be able to check facts in published, reliable sources", ok:true, why:"That’s why articles have references, and why the references are where the real value is."},
      {t:"Every editor must show an ID card", why:"Wikipedia doesn’t require editors to prove who they are. The rule is about sources, not editors."},
-     {t:"Experts must approve every article before it appears", why:"Wikipedia isn’t peer-reviewed. Volunteers edit, and sources are what make facts checkable."},
+     {t:"Expert editors must approve every article before it appears on the site", why:"Wikipedia isn’t peer-reviewed. Volunteers edit, and sources are what make facts checkable."},
      {t:"Only facts from the last ten years can be included", why:"There’s no such time limit. Facts need reliable published sources."}
    ]},
    {id:"t1u6-q51", lesson:"t1u6-l7", level:3, q:"A post about a new medicine has a note under it, written by users, saying it is misleading, with two links to health services. What is the best way to use the note?", options:[
@@ -2075,20 +2075,20 @@ ICA.addUnit({
      {t:"The original must be the fake one", why:"The wider original shows more context. That is usually what the earliest, fullest copy does."}
    ]},
    {id:"t1u6-q21", lesson:"t1u6-l3", level:2, q:"Kemal sorts a picture’s TinEye matches by Oldest. The oldest match is from 2016, on a photographer’s website. What should he do next?", options:[
-     {t:"Open that page and read the original caption, remembering the picture may be even older", ok:true, why:"The oldest match is a lead. Its caption and source tell him more, and TinEye’s date is only when TinEye found it."},
+     {t:"Open that page and read the original caption; the picture may be older", ok:true, why:"The oldest match is a lead. Its caption and source tell him more, and TinEye’s date is only when TinEye found it."},
      {t:"Conclude the photo was taken in 2016", why:"TinEye’s date is when its system found that copy, not when the photo was taken."},
-     {t:"Stop, because TinEye has answered the question", why:"The match is a lead to follow, not a verdict."},
+     {t:"Stop, because TinEye has already answered the question of the photo’s age", why:"The match is a lead to follow, not a verdict."},
      {t:"Sort by Newest to see the latest copy", why:"The newest copy tells him the least about where the picture came from."}
    ]},
    {id:"t1u6-q52", lesson:"t1u6-l3", level:1, q:"Priya sees a photo in a chat app and wants to search it with Google Lens on her phone. What should she do first?", options:[
      {t:"Save the photo to her phone, or take a screenshot and crop it", ok:true, why:"Lens searches a picture from her gallery, so she first needs the picture saved on her phone."},
      {t:"Forward it to a friend to ask", why:"That spreads it before checking."},
      {t:"Type a description of the photo into a search", why:"Words can help, but a picture search works best with the picture itself."},
-     {t:"Nothing: Lens works inside every chat app automatically", why:"She needs the picture in her gallery, or on a web page, to search it."}
+     {t:"Nothing: Lens works inside every chat app automatically, on any phone", why:"She needs the picture in her gallery, or on a web page, to search it."}
    ]},
    {id:"t1u6-q53", lesson:"t1u6-l3", level:2, q:"Lucía wants to check a short video shared as “today’s earthquake”. Which step gives her something to search?", options:[
      {t:"Pause on a clear frame, take a screenshot and search it", ok:true, why:"Picture search works on still frames. A frame with buildings or signs works best."},
-     {t:"Watch it several times to see if it feels real", why:"A feeling isn’t a check. Searching a frame can find earlier copies."},
+     {t:"Watch it several times to see whether it looks and feels real", why:"A feeling isn’t a check. Searching a frame can find earlier copies."},
      {t:"Count the likes on the video", why:"Likes measure attention, not accuracy."},
      {t:"Turn the sound off and on", why:"That tells her nothing about when or where it was filmed."}
    ]},
@@ -2132,7 +2132,7 @@ ICA.addUnit({
      {t:"When fakes are common, people can dismiss genuine recordings as fake", ok:true, why:"The existence of deepfakes can be used to cast doubt on real evidence."},
      {t:"Money scammers make from voice clones", why:"That’s fraud proceeds, not the liar’s dividend."},
      {t:"A reward paid to people who report fakes", why:"No; it’s a term for how deepfakes can undermine trust in real evidence."},
-     {t:"The profit social media companies make from misinformation", why:"That’s a different issue. The term refers to dismissing real evidence."}
+     {t:"The profit social media companies make from spreading misinformation", why:"That’s a different issue. The term refers to dismissing real evidence."}
    ]},
    /* ---- Lesson 4 ---- */
    {id:"t1u6-q28", lesson:"t1u6-l4", level:1, q:"What does putting words in quotation marks do in Google, Bing and DuckDuckGo?", options:[
@@ -2191,13 +2191,13 @@ ICA.addUnit({
    ]},
    {id:"t1u6-q56", lesson:"t1u6-l4", level:1, q:"What does `site:gov.uk` do in a search?", options:[
      {t:"Shows only results from websites whose address ends in gov.uk", ok:true, why:"`site:` limits results to one website or domain ending, here UK government sites."},
-     {t:"Leaves out UK government websites", why:"That would need a minus sign. `site:` keeps only those results."},
+     {t:"Leaves out UK government websites, so that you see other sources", why:"That would need a minus sign. `site:` keeps only those results."},
      {t:"Translates results into English", why:"`site:` doesn’t translate anything."},
      {t:"Shows only PDF files", why:"That is `filetype:pdf`."}
    ]},
    {id:"t1u6-q57", lesson:"t1u6-l4", level:3, q:"Mei wants to check a rumor about a new rule in her own country. Her English search finds only foreign news. What should she try next?", options:[
-     {t:"Search the key words in her country’s language, and use `site:` with her government’s domain ending", ok:true, why:"Local reporting, local fact-checkers and official pages are easier to find in the local language."},
-     {t:"Conclude the rumor is false, because foreign news doesn’t mention it", why:"Foreign news often doesn’t cover local rules. Absence there proves little."},
+     {t:"Search in her country’s language, and use `site:` with her government’s domain", ok:true, why:"Local reporting, local fact-checkers and official pages are easier to find in the local language."},
+     {t:"Conclude that the rumor is false, because foreign news doesn’t mention it at all", why:"Foreign news often doesn’t cover local rules. Absence there proves little."},
      {t:"Add more English words until something matches", why:"More words don’t help if the sources are in another language."},
      {t:"Ask in a group chat whether anyone has heard it", why:"That spreads the rumor further without checking it."}
    ]},
@@ -2240,7 +2240,7 @@ ICA.addUnit({
    ]},
    {id:"t1u6-q40", lesson:"t1u6-l5", level:2, q:"Ice cream sales and sunscreen sales rise and fall together. What best explains this?", options:[
      {t:"A third factor, hot sunny weather, drives both", ok:true, why:"The Australian Bureau of Statistics uses this example: correlation from a shared cause."},
-     {t:"Eating ice cream makes people buy sunscreen", why:"No evidence of that; it confuses correlation with causation."},
+     {t:"Eating ice cream makes people want to buy sunscreen afterward", why:"No evidence of that; it confuses correlation with causation."},
      {t:"Sunscreen makes people want ice cream", why:"Reversing the direction doesn’t fix the problem."},
      {t:"It’s pure coincidence", why:"There’s a clear shared cause, the weather."}
    ]},
@@ -2260,7 +2260,7 @@ ICA.addUnit({
      {t:"He should check the important details in reliable news sources", ok:true, why:"With problems in nearly half the answers, an AI news answer is a starting point, not a source."},
      {t:"He can trust it, because most answers had no problem", why:"Even so, he can’t tell which answers are the faulty ones without checking."},
      {t:"He should never use AI tools for anything", why:"They can still help with drafts and explanations. The point is to check facts that matter."},
-     {t:"He should ask the assistant whether its answer is in the 45%", why:"Asking the tool isn’t a check. Check outside it."}
+     {t:"He should ask the assistant whether its own answer is one of the 45%", why:"Asking the tool isn’t a check. Check outside it."}
    ]},
    {id:"t1u6-q44", lesson:"t1u6-l10", level:3, q:"Oluwaseun realizes a post he shared yesterday was false. What’s the best response?", options:[
      {t:"Delete or edit it and post a short correction", ok:true, why:"Correcting openly, with a reliable source, limits the spread and models good practice."},

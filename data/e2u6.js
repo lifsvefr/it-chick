@@ -521,8 +521,8 @@ ICA.addUnit({
       ["John Herz","Seeking security can make others, and yourself, less secure","Herz named the security dilemma in 1950."]
     ]},
     {id:"e2u6-l2-x6", after:4, type:"mcq", q:"Which of these is a critique of realism raised by its opponents, rather than a claim realists make?", options:[
-      {t:"It did not foresee that the Cold War would end peacefully, with one superpower letting its alliance dissolve.", ok:true, why:"Right. Gaddis (1992) made this point about all the major theories, and it is often aimed at realism in particular."},
-      {t:"Under anarchy, states must ultimately rely on themselves.", why:"That is self-help, a core realist claim, not a critique of realism."},
+      {t:"It did not foresee that the Cold War would end peacefully.", ok:true, why:"Right. One superpower let its alliance dissolve. Gaddis (1992) made this point about all the major theories, and it is often aimed at realism in particular."},
+      {t:"Under anarchy, states must in the end rely on themselves for security.", why:"That is self-help, a core realist claim, not a critique of realism."},
       {t:"States balance against threatening powers.", why:"That is the realist balance-of-power idea."},
       {t:"Uncertainty about intentions makes cooperation hard.", why:"That is a realist argument, central to the security dilemma."}
     ]},
@@ -539,8 +539,8 @@ ICA.addUnit({
       {t:"Because realism explains the naval race before 1914, it explains every event in world politics.", flag:true, why:"Explaining one case well doesn’t mean a theory explains everything. Realism has well-known blind spots, such as lasting cooperation and peaceful change."}
     ]},
     {id:"e2u6-l7-x1", after:5, type:"mcq", q:"Which realist reading of the ozone treaty is closest to the lesson?", options:[
-      {t:"The strongest state backed the treaty, its firms had substitutes, and no one gained a military edge.", ok:true, why:"Right. A realist looks at the interests of the most powerful players. The deal cost them relatively little, and relative gains hardly mattered because the treaty gave no one military power."},
-      {t:"Countries joined because they wanted to balance against the ozone layer.", why:"Balancing is a response to a threatening state, not to a natural danger."},
+      {t:"The strongest state backed it, its firms had substitutes, and no one gained militarily.", ok:true, why:"Right. A realist looks at the interests of the most powerful players. The deal cost them relatively little, and relative gains hardly mattered because the treaty gave no one military power."},
+      {t:"Countries joined because they wanted to balance against the growing hole in the ozone layer.", why:"Balancing is a response to a threatening state, not to a natural danger."},
       {t:"The treaty proves that realism is wrong about everything.", why:"One hard case is a puzzle for a theory, not proof that it is wrong everywhere. Realists still offer a reading of it."},
       {t:"The Soviet Union forced the United States to sign it.", why:"Nothing in the case suggests this. The United States pushed for the treaty."}
     ]}
@@ -644,10 +644,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u6-l3-x1", after:2, type:"mcq", q:"Two long-standing allies trade heavily. Their ministries, firms, universities and city governments all work directly with each other, and neither would consider using force in a dispute over fishing rights. Which idea fits best?", options:[
-      {t:"Complex interdependence: many channels, no fixed issue hierarchy, and little role for military force.", ok:true, why:"Right. These are Keohane and Nye’s three features, and relations like this are the cases they said come closest to the ideal type."},
+      {t:"Complex interdependence: many channels, no fixed order of issues, little role for force.", ok:true, why:"Right. These are Keohane and Nye’s three features, and relations like this are the cases they said come closest to the ideal type."},
       {t:"The security dilemma: each is arming against the other.", why:"Nothing in the description suggests arming or fear. The security dilemma is a realist idea about uncertainty and arms build-ups."},
       {t:"Bandwagoning: one is joining the other out of fear.", why:"Bandwagoning means siding with a threatening power. Here the relationship is cooperative and dense, not fearful."},
-      {t:"Anarchy has ended between them because a world government now rules them.", why:"There is no world government. They are still sovereign states. Complex interdependence describes cooperation within anarchy."}
+      {t:"Anarchy has ended between them, because a shared world government now makes all their decisions.", why:"There is no world government. They are still sovereign states. Complex interdependence describes cooperation within anarchy."}
     ]},
     {id:"e2u6-l3-x2", after:3, type:"mcq", q:"In the prisoner’s dilemma diagram, why do both states end up building arms even though both would prefer the 3·3 outcome?", options:[
       {t:"Whatever the other does, each side scores more by building.", ok:true, why:"Right. So building is each one’s best move on its own. Building gives 5 instead of 3 if the other limits, and 1 instead of 0 if the other builds. Without trust or enforcement, both build and get only 1."},
@@ -1144,14 +1144,14 @@ ICA.addUnit({
    try:[
     {id:"e2u6-l5-x8", after:0, type:"explain", q:"A government report asks how to make a country’s garment factories more efficient. Using Robert Cox’s distinction, explain how a critical theorist would read the same situation differently.", size:"3–5 sentences", model:"Cox argued that ‘theory is always for someone and for some purpose’. The report is problem-solving theory. It takes the world as given, with its factories, wages and trade rules, and asks how to make it run more smoothly. A critical theorist asks how that order came about, whose interests it serves and how it could change. They might ask who works the lines, how much they are paid and who owns the profits. They might also ask why the country is placed where it is in the world economy. A world-systems lens might call that place the periphery. Both are useful, but they serve different people.", points:["Explains the meaning of ‘theory is always for someone and for some purpose’", "Describes problem-solving theory as taking the world as given", "Describes critical theory as asking how the order arose, whose interests it serves and how it could change", "Applies the critical questions to the garment factories"]},
     {id:"e2u6-l5-x3", after:1, type:"mcq", q:"Oluwaseun reads that a country exports mostly unprocessed cocoa and imports most of its chocolate and machinery. Which lens explains this pattern most directly?", options:[
-      {t:"World-systems theory: peripheral economies sell raw materials and buy high-value goods from the core.", ok:true, why:"Right. This is the core–periphery pattern of trade that Wallerstein and dependency theorists described."},
+      {t:"World-systems theory: the periphery sells raw materials and buys high-value goods.", ok:true, why:"Right. This is the core–periphery pattern of trade that Wallerstein and dependency theorists described."},
       {t:"The security dilemma: the country is arming against its neighbors.", why:"Nothing here concerns weapons or fear. The security dilemma is a realist idea about arms build-ups."},
-      {t:"Wendt’s Kantian culture: the country sees its trading partners as friends.", why:"Friendship might affect trade, but it doesn’t explain why the country sells raw materials and buys finished goods."},
+      {t:"Wendt’s Kantian culture: the country sees its trading partners as friends, so it trusts them.", why:"Friendship might affect trade, but it doesn’t explain why the country sells raw materials and buys finished goods."},
       {t:"Pluralism in the English School: states agree only on sovereignty.", why:"Pluralism concerns how many rules international society shares, not trade patterns."}
     ]},
     {id:"e2u6-l5-x9", after:2, type:"mcq", q:"Why did China and India join the ozone treaty only after 1990, according to a Marxist reading?", options:[
-      {t:"A fund was created to pay for their switch, after they argued rich countries had caused most of the problem.", ok:true, why:"Right. The bargain was about who pays. Rich countries had made and used most CFCs, so poorer countries asked for help before taking on the costs."},
-      {t:"They were not allowed to join before 1990.", why:"The treaty was open to every state. The question was whether joining was affordable and fair."},
+      {t:"A fund was created to pay for their switch to safer chemicals.", ok:true, why:"Right. They had argued that rich countries caused most of the problem. The bargain was about who pays. Rich countries had made and used most CFCs, so poorer countries asked for help before taking on the costs."},
+      {t:"They were not allowed to join the treaty before 1990, because of a rule on membership.", why:"The treaty was open to every state. The question was whether joining was affordable and fair."},
       {t:"They had never used any CFCs.", why:"Both used CFCs, and use was growing. That is why the cost of switching mattered."},
       {t:"A great power threatened them with war.", why:"No threat of force was involved. The issue was money and fairness."}
     ]},
@@ -2058,9 +2058,9 @@ ICA.addUnit({
      {t:"No evidence could ever count against it", why:"That is a weakness. A theory that nothing could prove wrong can’t be tested at all."}
    ]},
    {id:"e2u6-q06", lesson:"e2u6-l1", level:3, q:"Mei reads two articles about the same summit. One focuses on which country gained military advantage; the other on how the agreement’s rules will be monitored. What is the best interpretation?", options:[
-     {t:"The writers are using different lenses (roughly realist and liberal), so each notices different features of the same event", ok:true, why:"Right. Different lenses direct attention to different evidence. Reading both gives a fuller picture."},
+     {t:"They use different lenses, so each notices different features", ok:true, why:"Right. The lenses are roughly realist and liberal. Different lenses direct attention to different evidence. Reading both gives a fuller picture."},
      {t:"One of the articles must be false", why:"Both can be accurate; they are emphasizing different aspects of one event."},
-     {t:"The summit must have been two separate events", why:"One event can be described in very different ways depending on the lens used."},
+     {t:"The summit must really have been two separate events on different days", why:"One event can be described in very different ways depending on the lens used."},
      {t:"Theories don’t affect how journalists write", why:"Writers, like everyone, use implicit theories that shape which facts they put first."}
    ]},
    {id:"e2u6-q09", lesson:"e2u6-l1", level:3, q:"Tomás says: “Waltz’s theory failed because it couldn’t predict exactly what one government would decide last week.” What would Waltz reply?", options:[
@@ -2077,9 +2077,9 @@ ICA.addUnit({
    ]},
    /* ---- e2u6-l6 ---- */
    {id:"e2u6-q05", lesson:"e2u6-l6", level:1, q:"What did Peter Wilson argue in “The Myth of the ‘First Great Debate’” (1998)?", options:[
-     {t:"The interwar “idealists” were not a single school, and the label was mostly attached by their critics", ok:true, why:"Right. Wilson showed that the neat idealist–realist debate is a simplification of a more varied history."},
+     {t:"The “idealists” were not one school; the label came mostly from their critics", ok:true, why:"Right. Wilson showed that the neat idealist–realist debate is a simplification of a more varied history."},
      {t:"Realists lost the first debate to the idealists", why:"Wilson didn’t argue that; he questioned whether the debate, as usually told, happened at all."},
-     {t:"The first debate was about statistics and measurement", why:"That describes the second debate (traditionalists against behavioralists)."},
+     {t:"The first debate was really about statistics and measurement, not about power at all", why:"That describes the second debate (traditionalists against behavioralists)."},
      {t:"There have never been any disagreements in IR", why:"IR is full of disagreements. Wilson questioned one particular story about them."}
    ]},
    {id:"e2u6-q07", lesson:"e2u6-l6", level:1, q:"In the 1962 crisis, what did the Soviet Union agree to on 28 October?", options:[
@@ -2116,7 +2116,7 @@ ICA.addUnit({
    {id:"e2u6-q10", lesson:"e2u6-l2", level:1, q:"What do realists mean by self-help?", options:[
      {t:"Under anarchy, each state must in the end rely on itself for its security", ok:true, why:"Right. With no government above states, no one guarantees anyone’s survival."},
      {t:"States should help each other whenever they can", why:"That is closer to a liberal or solidarist hope. Self-help is about relying on yourself."},
-     {t:"Citizens should improve themselves without government help", why:"The term isn’t about personal development; it describes states under anarchy."},
+     {t:"Citizens should improve themselves and their lives without any help from the government", why:"The term isn’t about personal development; it describes states under anarchy."},
      {t:"International organizations protect weaker states", why:"Realists doubt that institutions can guarantee security; that doubt is the point of self-help."}
    ]},
    {id:"e2u6-q12", lesson:"e2u6-l2", level:1, q:"Which book is the classic text of classical realism?", options:[
@@ -2144,17 +2144,17 @@ ICA.addUnit({
      {t:"Anarchic, so polarity doesn’t matter", why:"Every system is anarchic for Waltz; polarity is how power is spread within that anarchy, and he thought it mattered a great deal."}
    ]},
    {id:"e2u6-q51", lesson:"e2u6-l2", level:2, q:"Which advice fits Hans Morgenthau’s idea of prudence?", options:[
-     {t:"Weigh the likely results of an action before taking it, and pursue real interests rather than crusades", ok:true, why:"Right. Morgenthau called prudence the highest virtue in politics, and he warned against ideological crusades."},
+     {t:"Weigh an action’s likely results first, and pursue real interests, not crusades", ok:true, why:"Right. Morgenthau called prudence the highest virtue in politics, and he warned against ideological crusades."},
      {t:"Always choose the boldest option to show strength", why:"Boldness for its own sake is the opposite of prudence."},
      {t:"Follow international law whatever the consequences", why:"Morgenthau stressed weighing consequences. He doubted that law alone could keep the peace."},
-     {t:"Spread your political system abroad whenever possible", why:"Morgenthau warned against trying to remake the world in your own image."}
+     {t:"Spread your own political system abroad whenever possible, because it is the best one", why:"Morgenthau warned against trying to remake the world in your own image."}
    ]},
    /* ---- e2u6-l7 ---- */
    {id:"e2u6-q11", lesson:"e2u6-l7", level:2, q:"Which situation is the clearest example of a security dilemma?", options:[
-     {t:"Two states with no quarrel each buy weapons the other can’t read, and both end up less safe", ok:true, why:"Right. Neither wants conflict, but each defensive step looks like a possible threat to the other, so both arm and both feel less secure."},
+     {t:"Two states with no quarrel each arm for defense, and both end up less safe", ok:true, why:"Right. Each can’t read the other’s weapons. Neither wants conflict, but each defensive step looks like a possible threat to the other, so both arm and both feel less secure."},
      {t:"A state invades its neighbor to seize its oil fields", why:"That is open aggression. The security dilemma is about states that want only safety, yet frighten each other."},
      {t:"Two close allies hold a joint training exercise", why:"Allies don’t read each other’s forces as a threat, so no spiral starts."},
-     {t:"A small state joins the alliance of a strong neighbor", why:"That is bandwagoning, a choice about alliances, not a spiral of mutual arming."}
+     {t:"A small state joins the alliance of a strong neighbor because it fears a third state", why:"That is bandwagoning, a choice about alliances, not a spiral of mutual arming."}
    ]},
    {id:"e2u6-q14", lesson:"e2u6-l7", level:2, q:"Stephen Walt argued that states balance against threats, not only against raw power. Which of these is NOT one of his four parts of a threat?", options:[
      {t:"How democratic the state’s elections are", ok:true, why:"Right. Walt’s four parts are power, nearness, offensive capability and how hostile the state’s intentions seem. The type of government is not one of them."},
@@ -2218,22 +2218,22 @@ ICA.addUnit({
      {t:"Neoliberal institutionalism is a theory of nuclear weapons", why:"It is a theory of how institutions help cooperation, not of nuclear weapons."}
    ]},
    {id:"e2u6-q53", lesson:"e2u6-l3", level:1, q:"In Stephen Krasner’s 1982 definition, what is an international regime?", options:[
-     {t:"The principles, norms, rules and decision-making procedures in one issue area", ok:true, why:"Right. The rules on the ozone layer or on international aviation are examples."},
-     {t:"A government that rules over several countries", why:"In IR, a regime in Krasner’s sense is a set of rules in one issue area, not a government."},
+     {t:"The principles, norms, rules and procedures in one issue area", ok:true, why:"Right. The procedures are decision-making procedures. The rules on the ozone layer or on international aviation are examples."},
+     {t:"A government that rules over several countries at the same time", why:"In IR, a regime in Krasner’s sense is a set of rules in one issue area, not a government."},
      {t:"A military alliance against a rising power", why:"That is balancing, a realist idea."},
      {t:"The leader of a single country", why:"In everyday speech “regime” can mean a government, but Krasner’s definition is about rules in an issue area."}
    ]},
    /* ---- e2u6-l8 ---- */
    {id:"e2u6-q21", lesson:"e2u6-l8", level:3, q:"Invented figures. A deal raises country P’s income from 100 to 120 and country Q’s from 100 to 160. P’s leaders reject it, saying Q will gain too much. Which concept explains their reasoning?", options:[
-     {t:"Relative gains: P gains, but its share of the pair’s combined income falls from 50% to about 43%", ok:true, why:"Right. 120 ÷ 280 ≈ 43%. Worrying about position compared with a rival is the realist relative-gains concern (Grieco, 1988)."},
-     {t:"Absolute gains: P would be worse off than before", why:"P would be better off in absolute terms (120 instead of 100). The objection is about relative position."},
+     {t:"Relative gains: P gains, but its share of the total falls", ok:true, why:"Right. P’s share of the pair’s combined income falls from 50% to about 43%. 120 ÷ 280 ≈ 43%. Worrying about position compared with a rival is the realist relative-gains concern (Grieco, 1988)."},
+     {t:"Absolute gains: P would end up worse off than it was before the deal", why:"P would be better off in absolute terms (120 instead of 100). The objection is about relative position."},
      {t:"The democratic peace", why:"Nothing here concerns democracy or war between democracies."},
      {t:"Complex interdependence", why:"Complex interdependence describes dense, cooperative ties. It doesn’t explain rejecting a deal over relative position."}
    ]},
    {id:"e2u6-q22", lesson:"e2u6-l8", level:1, q:"What does the democratic peace claim?", options:[
-     {t:"Established democracies have very rarely, if ever, fought wars against each other", ok:true, why:"Right. It is a claim about pairs of democracies."},
+     {t:"Established democracies have rarely, if ever, fought each other", ok:true, why:"Right. It is a claim about pairs of democracies."},
      {t:"Democracies never fight any wars", why:"Democracies have fought many wars against non-democracies."},
-     {t:"Democracies always win the wars they fight", why:"That is a separate, debated claim, not the democratic peace."},
+     {t:"Democracies always win the wars they fight against other kinds of state", why:"That is a separate, debated claim, not the democratic peace."},
      {t:"All countries will become democracies", why:"The democratic peace says nothing about whether every country will become democratic."}
    ]},
    {id:"e2u6-q23", lesson:"e2u6-l8", level:2, q:"Which is a critique of the democratic peace raised by Farber and Gowa (1995)?", options:[
@@ -2267,7 +2267,7 @@ ICA.addUnit({
      {t:"Kenneth Waltz", why:"Waltz’s structural view of anarchy is what Wendt was arguing against."},
      {t:"Robert Keohane", why:"Keohane is the leading figure of neoliberal institutionalism."}
    ]},
-   {id:"e2u6-q29", lesson:"e2u6-l4", level:2, q:"In Wendt’s three cultures of anarchy, states that compete but accept each other’s right to exist live in which culture?", options:[
+   {id:"e2u6-q29", lesson:"e2u6-l4", level:2, q:"In Wendt’s three cultures of anarchy, states that compete but accept each other’s right to exist share which culture?", options:[
      {t:"Lockean", ok:true, why:"Right. In a Lockean culture others are rivals, not enemies to be destroyed."},
      {t:"Hobbesian", why:"In a Hobbesian culture others are enemies, and survival is by force."},
      {t:"Kantian", why:"In a Kantian culture others are friends who settle disputes without war."},
@@ -2286,14 +2286,14 @@ ICA.addUnit({
      {t:"None: a world government now rules them", why:"There is no world government. All three of Wendt’s cultures are forms of anarchy."}
    ]},
    {id:"e2u6-q35", lesson:"e2u6-l4", level:3, q:"Country Z’s leaders call a rival’s new naval base “a threat”, but call an ally’s very similar base “a guarantee of stability”. Which lens explains the difference most directly?", options:[
-     {t:"Constructivism: the same base means different things depending on who is a friend", ok:true, why:"Right. The material facts are similar; the meanings differ because of shared identities. Weldes made the same kind of argument about missiles in Cuba and in Turkey."},
-     {t:"Complex interdependence: dense trade ties with the rival", why:"Nothing here is about trade ties, and the question is why similar bases are read differently."},
+     {t:"Constructivism: the same base means different things to friends and rivals", ok:true, why:"Right. The material facts are similar; the meanings differ because of shared identities. Weldes made the same kind of argument about missiles in Cuba and in Turkey."},
+     {t:"Complex interdependence: the country trades much more with its ally than with its rival", why:"Nothing here is about trade ties, and the question is why similar bases are read differently."},
      {t:"The prisoner’s dilemma", why:"The dilemma explains why rational actors fail to cooperate. It doesn’t explain why similar facts are seen differently."},
      {t:"World-systems theory", why:"World-systems theory is about core and periphery in the world economy, not about how bases are read."}
    ]},
    {id:"e2u6-q36", lesson:"e2u6-l4", level:1, q:"Which is a common critique of constructivism?", options:[
-     {t:"Ideas are hard to measure, and explanations can be offered after the fact", ok:true, why:"Right. Critics say it’s hard to show ideas caused behavior; constructivists answer with documents, speeches and careful case studies."},
-     {t:"It ignores ideas and identity", why:"Ideas and identity are at the center of constructivism."},
+     {t:"Ideas are hard to measure, and explanations can come after the fact", ok:true, why:"Right. Critics say it’s hard to show ideas caused behavior; constructivists answer with documents, speeches and careful case studies."},
+     {t:"It ignores ideas and identity, and it looks only at military and economic power", why:"Ideas and identity are at the center of constructivism."},
      {t:"It says only weapons matter", why:"That is closer to a crude realism; constructivism argues meanings matter."},
      {t:"It denies that states exist", why:"Most constructivists study states closely; they ask how state identities are formed."}
    ]},
@@ -2317,9 +2317,9 @@ ICA.addUnit({
      {t:"There is no such thing as international society", why:"Both pluralists and solidarists believe in international society. They disagree about how much it shares."}
    ]},
    {id:"e2u6-q56", lesson:"e2u6-l9", level:1, q:"In Martin Wight’s three traditions, which one does the English School place itself in?", options:[
-     {t:"The rationalist tradition, linked with Grotius: a society of states with shared rules", ok:true, why:"Right. It is in the middle, between the realist “state of war” and the revolutionist “community of humankind”."},
+     {t:"The rationalist tradition, linked with Grotius: a society of states", ok:true, why:"Right. It is in the middle, between the realist “state of war” and the revolutionist “community of humankind”."},
      {t:"The realist tradition, linked with Hobbes: a state of war", why:"The English School sees more order than this tradition expects."},
-     {t:"The revolutionist tradition, linked with Kant: one human community", why:"The English School stays with a society of states, not one human community."},
+     {t:"The revolutionist tradition, linked with Kant: one community of all humankind", why:"The English School stays with a society of states, not one human community."},
      {t:"None: it rejects all three", why:"Wight himself placed the English School in the middle tradition."}
    ]},
    {id:"e2u6-q57", lesson:"e2u6-l9", level:2, q:"Which of these is NOT one of the institutions of international society that Hedley Bull named?", options:[
@@ -2329,16 +2329,16 @@ ICA.addUnit({
      {t:"The balance of power", why:"For Bull, a shared interest in stopping any one state from dominating is an institution too."}
    ]},
    {id:"e2u6-q58", lesson:"e2u6-l9", level:3, q:"Which reading of the ozone treaty fits the English School best?", options:[
-     {t:"International law at work: a treaty joined by every state set binding rules that governments kept and tightened", ok:true, why:"Right. International law is one of the core institutions of international society."},
-     {t:"Rich countries caused most of the damage, so poorer ones demanded money", why:"That is the Marxist reading, about who pays."},
+     {t:"International law at work: a treaty every state joined set binding rules", ok:true, why:"Right. Governments kept the rules and tightened them. International law is one of the core institutions of international society."},
+     {t:"Rich countries caused most of the damage, so poorer ones demanded money to help them switch", why:"That is the Marxist reading, about who pays."},
      {t:"Scientists changed what CFCs meant", why:"That is the constructivist reading, about meanings."},
      {t:"The strongest state backed it because its firms had substitutes", why:"That is the realist reading, about the interests of the most powerful."}
    ]},
    /* ---- e2u6-l5 ---- */
    {id:"e2u6-q03", lesson:"e2u6-l5", level:2, q:"What did Robert Cox mean by “theory is always for someone and for some purpose”?", options:[
-     {t:"Every theory starts from a point of view and serves some interests, even when it claims to be neutral", ok:true, why:"Right. Cox used this to separate problem-solving theory, which takes the order as given, from critical theory, which asks whom the order serves."},
+     {t:"Every theory starts from a point of view and serves some interests", ok:true, why:"Right. This is true even when a theory claims to be neutral. Cox used this to separate problem-solving theory, which takes the order as given, from critical theory, which asks whom the order serves."},
      {t:"Theories should be written only for governments", why:"Cox meant the opposite of a rule like this. He wanted scholars to notice whose interests a theory serves."},
-     {t:"Every theory is a personal opinion and can’t be tested", why:"Cox did not say theories can’t be tested. He said they are never fully neutral."},
+     {t:"Every theory is only a personal opinion, so none of them can ever be tested", why:"Cox did not say theories can’t be tested. He said they are never fully neutral."},
      {t:"Only Marxist theories have a purpose", why:"His point applies to every theory, including critical ones."}
    ]},
    {id:"e2u6-q37", lesson:"e2u6-l5", level:1, q:"In world-systems theory, what typically flows from the periphery to the core?", options:[
@@ -2360,9 +2360,9 @@ ICA.addUnit({
      {t:"Feminist IR began with Resolution 1325", why:"Enloe (1989) and Tickner (1992) wrote well before the 2000 resolution. Feminist researchers and activists helped bring that resolution about."}
    ]},
    {id:"e2u6-q59", lesson:"e2u6-l5", level:1, q:"What did Lenin argue in *Imperialism, the Highest Stage of Capitalism*?", options:[
-     {t:"Rivalry among capitalist powers for markets and colonies drove imperial expansion and the First World War", ok:true, why:"Right. Lenin tied empire and war to the needs of capitalism."},
+     {t:"Rivalry for markets and colonies drove imperial expansion and the First World War", ok:true, why:"Right. The rivals were capitalist powers. Lenin tied empire and war to the needs of capitalism."},
      {t:"Trade between rich countries makes war impossible", why:"That is closer to a misreading of Angell, a liberal. Lenin argued the opposite."},
-     {t:"Shared identities decide whether states are friends or enemies", why:"That is a constructivist idea, Wendt’s."},
+     {t:"Shared identities and ideas decide whether states become friends or enemies of each other", why:"That is a constructivist idea, Wendt’s."},
      {t:"States form a society bound by shared rules", why:"That is the English School’s idea."}
    ]},
    {id:"e2u6-q60", lesson:"e2u6-l5", level:2, q:"Which fact do critics use to argue that Marxist lenses reduce politics to economics?", options:[
@@ -2379,10 +2379,10 @@ ICA.addUnit({
      {t:"They made trade between East and West fairer", why:"That isn’t Said’s argument. He focused on how knowledge served empire."}
    ]},
    {id:"e2u6-q45", lesson:"e2u6-l10", level:2, q:"Which reading of the ozone treaty is most clearly postcolonial?", options:[
-     {t:"Rich countries that made most CFCs set the first rules; poorer ones won time and money only by pressing", ok:true, why:"Right. Asking who wrote the rules, and how formerly colonized countries had to push for fair terms, is the postcolonial move."},
+     {t:"Rich countries set the first rules; poorer ones won time and money only by pressing", ok:true, why:"Right. The rich countries had made most CFCs. Asking who wrote the rules, and how formerly colonized countries had to push for fair terms, is the postcolonial move."},
      {t:"The most powerful state backed it because its firms had substitutes", why:"That is a realist reading, focused on the interests of the strongest player."},
      {t:"Yearly reports and meetings made promises easy to check", why:"That is the liberal reading, focused on what institutions do."},
-     {t:"Scientists changed what CFCs meant, from wonder chemicals to pollutants", why:"That is the constructivist reading, focused on changing meanings."}
+     {t:"Scientists changed what CFCs meant, from wonder chemicals to dangerous pollutants of the sky", why:"That is the constructivist reading, focused on changing meanings."}
    ]},
    {id:"e2u6-q61", lesson:"e2u6-l10", level:1, q:"Who wrote in 1903 that “the problem of the twentieth century is the problem of the color-line”?", options:[
      {t:"W. E. B. Du Bois", ok:true, why:"Right. It appears in *The Souls of Black Folk*. He meant that racial hierarchy shaped the whole world order."},
@@ -2397,16 +2397,16 @@ ICA.addUnit({
      {t:"Who profits from the countries’ mines", why:"That would be a Marxist question."}
    ]},
    {id:"e2u6-q63", lesson:"e2u6-l10", level:2, q:"Which is a common critique of postcolonialism in IR?", options:[
-     {t:"It is better at criticizing than at offering explanations that can be tested", ok:true, why:"Right. Critics also say it can treat “the West” as one bloc. Defenders reply that seeing whose experience a theory rests on is the first step to better theory."},
-     {t:"It pays too much attention to great-power wars", why:"Postcolonialism is criticized for the opposite: it puts empire and the former colonies at the center."},
+     {t:"It is better at criticizing than at offering testable explanations", ok:true, why:"Right. Critics also say it can treat “the West” as one bloc. Defenders reply that seeing whose experience a theory rests on is the first step to better theory."},
+     {t:"It pays too much attention to great-power wars and too little to empire", why:"Postcolonialism is criticized for the opposite: it puts empire and the former colonies at the center."},
      {t:"It denies that empires ever existed", why:"Empire is at the center of postcolonial work."},
      {t:"It focuses only on the balance of power", why:"That would describe realism, not postcolonialism."}
    ]},
    {id:"e2u6-q64", lesson:"e2u6-l10", level:2, q:"What did Robert Vitalis show about the early field of IR in the United States?", options:[
-     {t:"Much early work openly studied race; one early journal was called the *Journal of Race Development*", ok:true, why:"Right. He argues that the field later forgot this history, so its past looked more neutral than it was."},
+     {t:"Much early work openly studied race and “race development”", ok:true, why:"Right. One early journal was called the *Journal of Race Development*. He argues that the field later forgot this history, so its past looked more neutral than it was."},
      {t:"The field began only after 1945", why:"Vitalis traces the field’s US roots to the early 1900s."},
      {t:"Early scholars never wrote about empire", why:"Vitalis shows that empire and race were central topics."},
-     {t:"Race played no part in world politics before 1950", why:"The 1919 equality clause and Du Bois’s writing show the opposite."}
+     {t:"Race played no part in world politics, or in IR’s study of it, before 1950", why:"The 1919 equality clause and Du Bois’s writing show the opposite."}
    ]},
    /* ---- e2u6-l11 ---- */
    {id:"e2u6-q40", lesson:"e2u6-l11", level:3, q:"Sione compares reports of a regional summit. One quotes only foreign ministers of large states; another also quotes Pacific Island leaders and civil society groups, and asks how decisions affect island communities. Which lenses does the second report reflect?", options:[
@@ -2422,8 +2422,8 @@ ICA.addUnit({
      {t:"Immanuel Wallerstein", why:"Wallerstein developed world-systems theory."}
    ]},
    {id:"e2u6-q43", lesson:"e2u6-l11", level:2, q:"Which is one of the six dimensions of Acharya’s Global IR agenda?", options:[
-     {t:"Rejecting exceptionalism: no culture or country is treated as uniquely special", ok:true, why:"Right. Global IR warns against exceptionalism of every kind, Western or non-Western."},
-     {t:"Replacing all existing theories with new ones", why:"Global IR aims to add to and widen existing theories, not replace them."},
+     {t:"Rejecting exceptionalism: no culture or country is uniquely special", ok:true, why:"Right. Global IR warns against exceptionalism of every kind, Western or non-Western."},
+     {t:"Replacing all existing theories with brand-new ones from outside the West", why:"Global IR aims to add to and widen existing theories, not replace them."},
      {t:"Studying only European history", why:"Global IR asks for grounding in world history."},
      {t:"Treating regions as unimportant", why:"Global IR puts regions and regionalism at the center."}
    ]},
@@ -2434,14 +2434,14 @@ ICA.addUnit({
      {t:"Only Western theories can describe Chinese policy", why:"Global IR argues that theories from many traditions can contribute. Chinese traditions are one example."}
    ]},
    {id:"e2u6-q65", lesson:"e2u6-l11", level:2, q:"Which detail would a Global IR reading of the ozone treaty bring forward?", options:[
-     {t:"An Egyptian scientist led the UN Environment Programme, and developing countries won extra time and a fund", ok:true, why:"Right. Global IR asks who else shaped the outcome, beyond the most powerful states."},
+     {t:"An Egyptian scientist led the UN agency in charge, and developing countries won a fund", ok:true, why:"Right. Mostafa Tolba led the UN Environment Programme, and developing countries won extra time as well as a fund. Global IR asks who else shaped the outcome, beyond the most powerful states."},
      {t:"The most powerful state’s firms had substitutes", why:"That is the realist reading."},
      {t:"Yearly reports made cheating easy to spot", why:"That is the liberal reading."},
-     {t:"The words “ozone hole” made the danger easy to picture", why:"That is a poststructural reading, about language."}
+     {t:"The words “ozone hole” made the danger easy for ordinary people everywhere to picture and fear", why:"That is a poststructural reading, about language."}
    ]},
    {id:"e2u6-q66", lesson:"e2u6-l11", level:3, q:"Mei wants to explain why two rival states keep building warships. Which plan fits the unit’s advice best?", options:[
-     {t:"Start with realism, then ask what another lens would notice and whose voice is missing", ok:true, why:"Right. Realism is strongest on arms races, but good analysts test it and add other lenses where they help."},
-     {t:"Use only Global IR, because it replaces the other theories", why:"Global IR adds to other theories; it doesn’t replace them."},
+     {t:"Start with realism, then ask what other lenses notice and whose voice is missing", ok:true, why:"Right. Realism is strongest on arms races, but good analysts test it and add other lenses where they help."},
+     {t:"Use only Global IR, because it has now replaced all the other theories in the unit", why:"Global IR adds to other theories; it doesn’t replace them."},
      {t:"Pick the lens she likes best and ignore the rest", why:"Liking a lens isn’t a test. Match the lens to the question, then check what it misses."},
      {t:"Avoid theory, because the facts speak for themselves", why:"Everyone uses a lens, often without noticing. Choosing one on purpose is better."}
    ]}

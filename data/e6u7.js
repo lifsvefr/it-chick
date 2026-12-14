@@ -80,7 +80,7 @@ ICA.addUnit({
    try:[
     M("e6u7-l1-x1","Which statement is the best definition of a pidgin?",1,[
       ["A language that children learn first, with all the jobs of a full language","This describes a creole. A pidgin has no native speakers at first."],
-      ["A contact language for limited jobs between groups who share no language, with no native speakers at first","Right. All its first speakers already have another first language."],
+      ["A contact language for limited jobs, with no native speakers at first","Right. It grows between groups who share no language, and all its first speakers already have another first language."],
       ["A form of English with mistakes","No language is a mistake. A pidgin has its own rules."],
       ["A language that only traders can understand","Many pidgins grew far beyond trade, and some became the main language of a country."]
     ]),
@@ -112,7 +112,7 @@ ICA.addUnit({
     M("e6u7-l1-x7","You will hear a speaker from Port Moresby. The archive says that English is the first language and that the speaker also uses Tok Pisin. The paragraph is read in English. Whatever you hear, which claim is the most careful?",2,[
       ["“I can hear the grammar of Tok Pisin in this clip.”","A reading of an English paragraph cannot show the grammar of another language."],
       ["“This speaker’s Tok Pisin must be weak, because the English is clear.”","A clip of English says nothing about a person’s skill in another language."],
-      ["“This is a reading in English. It shows how one person says English words, and it cannot show anything about Tok Pisin.”","Right. It stays within the evidence."],
+      ["“This is a reading in English, so it shows nothing about Tok Pisin.”","Right. A reading shows how one person says English words. The claim stays within the evidence."],
       ["“All speakers from Papua New Guinea sound like this.”","One speaker is one person, and no clip shows a whole country."]
     ], {listen:"e6u7-l1-a2", hint:"The answer does not depend on what the speaker does. Think about what a reading in English can and cannot show."}),
     {id:"e6u7-l1-x8", type:"explain", q:"Your friend Ken says, “Tok Pisin is just English with the grammar left out.” Write a short, kind answer.", size:"3–5 sentences", prompt:"Tok Pisin takes many words from English, but …", hint:"Think about lexifier and substrate, the two words for *we*, and the jobs that Tok Pisin does.", points:["Says that English is the lexifier and gives many of the words","Says that Tok Pisin has its own grammar, with an example such as two words for *we*","Says that it does many jobs, such as radio, church and parliament","Does not say that the language is broken or simple"], model:"Tok Pisin takes many of its words from English, because English is its lexifier. But the grammar is its own. For example, it has two words for *we*: *yumi* includes the listener, and *mipela* does not. English has only one word. Tok Pisin is also used on radio, in churches and in parliament, so it is a full language with many jobs. It is a different language from English, and it is not English with something missing."}
@@ -229,9 +229,9 @@ ICA.addUnit({
     ]},
     {id:"e6u7-l2-x6", type:"number", q:"Count the Tok Pisin forms for *I* and *we* in the table of this lesson. How many different first-person forms does the table list, if *yumi* and *yumipela* count as one form?", answer:7, tol:0, unit:"forms", why:"The forms are *mi*, *mitupela*, *mitripela*, *mipela*, *yumitupela*, *yumitripela* and *yumi* (with *yumipela*). That is 7.", wrongs:[{v:8, tol:0, why:"You counted *yumi* and *yumipela* as two forms, but the question says to count them as one."},{v:2, tol:0, why:"This counts only *mi* and *mipela*. The table has dual, trial and inclusive forms too."}], hint2:"Count one row at a time, and skip the rows for *yu* and *yupela*."},
     M("e6u7-l2-x7","You will hear a speaker whose first language is Krio reading the English paragraph. A classmate says, “Now we can study Krio grammar from this clip.” Whatever you hear, which reply is the most careful?",2,[
-      ["“Yes. The clip will show us how Krio marks time.”","The paragraph is English, so Krio grammar does not appear in it."],
+      ["“Yes. The clip will show us how Krio marks time and finished actions.”","The paragraph is English, so Krio grammar does not appear in it."],
       ["“Yes, but only if we listen for *bin* and *dɔn*.”","Those are Krio words, and the reader says English words."],
-      ["“No. The clip is a reading in English. For Krio grammar we need a source that describes Krio.”","Right. It stays within the evidence."],
+      ["“No. The clip is English, so we need a source on Krio.”","Right. It stays within the evidence."],
       ["“No. Krio does not have grammar to study.”","Krio has regular grammar, as Finney shows."]
     ], {listen:"e6u7-l2-a3", hint:"The answer does not depend on what the speaker does. A reading of an English paragraph is English."}),
     {id:"e6u7-l2-x8", type:"explain", q:"A classmate says, “Jamaican Creole has no grammar. People just say *Piita de sing di sang* because they leave words out.” Write a short, fair answer.", size:"3–5 sentences", prompt:"Jamaican Creole has its own grammar, because …", hint:"Think about what *de*, *wehn* and *dem* do, and about the English sentence *Peter is singing the song*.", points:["Says that *de* marks an action in progress, as a rule of the creole","Gives a second pattern, such as *wehn* or *dem*","Says that the creole is a different system and not English with words missing","Does not say that the speakers are making mistakes"], model:"Jamaican Creole has its own grammar. In *Piita de sing di sang*, the small word *de* marks an action in progress. Other small words follow rules too: *wehn* marks an earlier time, and *dem* after a noun marks a plural. These words are not missing pieces of English. They are the tools of a different system, and speakers use them in a regular way. Many Jamaicans also use Standard Jamaican English and choose between the two."}
@@ -342,8 +342,8 @@ ICA.addUnit({
     {id:"e6u7-l3-x6", type:"number", q:"Huber proposes that Krio grew from the creoles of groups resettled in Sierra Leone between 1787 and 1850. How many years is that?", answer:63, tol:0, unit:"years", why:"1850 − 1787 = 63 years.", wrongs:[{v:53, tol:0, why:"This subtracts 10 too many. Check: 1787 + 63 = 1850."},{v:73, tol:0, why:"This adds 10 too many. Check: 1787 + 63 = 1850."}], hint2:"Subtract 1787 from 1850."},
     M("e6u7-l3-x7","You will hear a speaker whose first language is Papiamentu reading the English paragraph. A classmate says, “From the clip, I can tell whether Papiamentu comes from Portuguese or from Spanish.” Whatever you hear, which reply is the most careful?",1,[
       ["“Yes. The vowels in English will show the answer.”","A reading in English cannot answer a question about the history of another language."],
-      ["“No. The clip is English. The question about Portuguese and Spanish is about the history of Papiamentu, and scholars still debate it.”","Right. A clip of English cannot settle a historical question."],
-      ["“Yes, if the speaker has a Spanish accent in English.”","An accent in English does not show where a different language came from."],
+      ["“No. The clip is English, and that history question is still debated.”","Right. Whether Portuguese or Spanish came first is a question about the history of Papiamentu. A clip of English cannot settle it."],
+      ["“Yes, if the speaker has a Spanish accent in English, then it came from Spanish.”","An accent in English does not show where a different language came from."],
       ["“No. Papiamentu has no connection to either language.”","Scholars describe a connection to Iberian languages."]
     ], {listen:"e6u7-l3-a3", hint:"The answer does not depend on what the speaker does. A history question needs historical evidence."}),
     {id:"e6u7-l3-x8", type:"explain", q:"In a seminar, a classmate says to Toby Whitlock, “Kriol is just Aboriginal English with bad grammar.” Help Toby give a short, fair answer.", size:"3–5 sentences", prompt:"Toby could say that Kriol …", hint:"Think about what linguists say Kriol is, how it began, and why “bad grammar” is the wrong idea.", points:["Says that Kriol is an English-based creole with its own grammar","Says that Aboriginal English is a variety of English, and that the two are not the same","Says that speakers may use more than one way of speaking","Does not use words such as bad or broken for any variety"], model:"Toby could say that Kriol is an English-based creole spoken in northern Australia, and linguists describe it as a language with its own grammar. It grew from contact pidgins, and children began to learn it as a first language in the early 1900s. Aboriginal English is a different thing: it is a variety of English. Many speakers use more than one way of speaking and choose by setting. So Kriol does not have “bad grammar”. It has a grammar of its own."}
@@ -382,7 +382,7 @@ ICA.addUnit({
     {h:"Official, national and the language of school", body:[
       {lead:"A language can have three different jobs in law, and the law can give it one, two or all three."},
       "An [[we-official-language|official language]] is a language that a government uses for laws and public business. A [[we-national-language|national language]] is a language that stands for the nation, and the law may give it a symbolic role. A [[we-language-of-instruction|language of instruction]] is the language that teachers use to teach. Unit 6 used these terms for Africa. Here they help us read what each constitution says.",
-      {table:[["Place and language","What the source says","Note"],["Haiti, Haitian Creole","“All Haitians are united by a common language: Creole. Creole and French are the official languages of the Republic.” (Article 5, 1987 constitution)","Text as published by the Constitute project"],["Vanuatu, Bislama","The national language is Bislama. The official languages are Bislama, English and French. The principal languages of education are English and French. (Article 3)","Vanuatu became independent in 1980"],["Papua New Guinea, Tok Pisin","Siegel writes that the constitution recognizes it as one of the national languages. Reference works such as Britannica list it as one of three official languages, with English and Hiri Motu. PNG Sign Language was made official in 2015.","Sources describe the legal basis in different ways, so check an official text"],["Aruba, Curaçao and Bonaire, Papiamentu","Reported as official in Aruba since 2003, and in the Netherlands Antilles, which included Curaçao and Bonaire, from 2007","Check the current legal text"]]},
+      {table:[["Place and language","What the source says","Note"],["Haiti, Haitian Creole","“All Haitians are united by a common language: Creole. Creole and French are the official languages of the Republic.” (Article 5, 1987 constitution)","Text as published by the Constitute project"],["Vanuatu, Bislama","The national language is Bislama. The official languages are Bislama, English and French. The principal languages of education are English and French. (Article 3)","Vanuatu became independent in 1980"],["Papua New Guinea, Tok Pisin","Siegel writes that the constitution recognizes it as one of the national languages. Reference works such as Britannica list it as one of three official languages, with English and Hiri Motu. PNG Sign Language was made official in 2015.","Papua New Guinea became independent in 1975. Sources describe the legal basis in different ways, so check an official text"],["Aruba, Curaçao and Bonaire, Papiamentu","Reported as official in Aruba since 2003, and in the Netherlands Antilles, which included Curaçao and Bonaire, from 2007","Check the current legal text"]]},
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="18" text-anchor="middle">Three jobs in Vanuatu (Article 3)</text><rect class="d-soft" x="14" y="30" width="312" height="30" rx="6" stroke-width="2"/><text x="24" y="50">Job</text><text x="172" y="50" text-anchor="middle">Bislama</text><text x="238" y="50" text-anchor="middle">English</text><text x="296" y="50" text-anchor="middle">French</text><rect class="d-sage" x="14" y="68" width="312" height="48" rx="6" stroke-width="2"/><text x="24" y="98">Official</text><text x="172" y="98" text-anchor="middle">yes</text><text x="238" y="98" text-anchor="middle">yes</text><text x="296" y="98" text-anchor="middle">yes</text><rect class="d-gold" x="14" y="124" width="312" height="48" rx="6" stroke-width="2"/><text x="24" y="154">National</text><text x="172" y="154" text-anchor="middle">yes</text><text x="238" y="154" text-anchor="middle">no</text><text x="296" y="154" text-anchor="middle">no</text><rect class="d-rose" x="14" y="180" width="312" height="48" rx="6" stroke-width="2"/><text x="24" y="204">Principal language</text><text x="24" y="220" class="s">of education</text><text x="172" y="210" text-anchor="middle">no</text><text x="238" y="210" text-anchor="middle">yes</text><text x="296" y="210" text-anchor="middle">yes</text></svg>', alt:"A grid with three rows and three columns for Bislama, English and French in Vanuatu. Official: yes for all three. National: yes for Bislama, no for English and French. Principal language of education: no for Bislama, yes for English and French.", cap:"The same law gives Bislama two jobs and does not give it the third."},
       "The grid shows why wording matters. A law can make a creole official and national, and still leave the language of school to other languages. Read the text before you say that a language is “recognized”."
     ]},
@@ -447,9 +447,9 @@ ICA.addUnit({
     {id:"e6u7-l4-x6", type:"number", q:"Vanuatu became independent in 1980, and Haiti’s constitution names Creole as official in 1987. How many years were there between the two dates?", answer:7, tol:0, unit:"years", why:"1987 − 1980 = 7 years.", wrongs:[{v:17, tol:0, why:"This adds 10 too many. Check: 1980 + 7 = 1987."},{v:6, tol:0, why:"This is one year short. Check: 1980 + 7 = 1987."}], hint2:"Subtract 1980 from 1987."},
     M("e6u7-l4-x7","You will hear a speaker whose first language is Tok Pisin reading the English paragraph. A classmate says, “This speaker’s English must be poor, because Tok Pisin is a pidgin.” Whatever you hear, which reply is the most careful?",3,[
       ["“Yes. A pidgin speaker cannot learn English well.”","This is a stereotype, and nothing in the lesson supports it."],
-      ["“No. The speaker’s English must be perfect, because Tok Pisin is a creole.”","The label of a first language does not predict skill in English either way."],
+      ["“No. The speaker’s English must be perfect, because Tok Pisin is really a creole.”","The label of a first language does not predict skill in English either way."],
       ["“Yes. The clip will show the problems that come from pidgins.”","A clip shows how one person speaks English, and it cannot show problems that come from a label."],
-      ["“A first language does not show how well someone uses English. This is one reading by one person, and I will describe what I hear without judging.”","Right. It stays within the evidence, and it does not rank."]
+      ["“A first language does not show skill in English. I will describe what I hear.”","Right. This is one reading by one person. The reply stays within the evidence, and it does not rank."]
     ], {listen:"e6u7-l4-a1", hint:"The answer does not depend on what the speaker does. Look for the reply that does not judge a person from a label."}),
     {id:"e6u7-l4-x8", type:"explain", q:"A parent says to a teacher, “If my daughter uses Pidgin at school, she will never learn good English.” Write a short, kind answer that the teacher could give.", size:"3–5 sentences", prompt:"The teacher could say that …", hint:"Think about the parent’s wish, what research can and cannot show, and the idea that a child can learn English and keep a home language.", points:["Shows that the teacher understands and respects the parent’s wish for English","Says that research on creoles in school is limited and mixed, and does not promise one result","Says that a child can learn English and also keep the home language","Does not call the home language broken or bad"], model:"The teacher could say that she understands the wish for strong English, because English matters for exams and jobs. Research on creoles in school is limited and mixed, so nobody can promise one result. Some programs have used the home language to help children learn, and many children learn English well while they keep the language of their home. The aim is that her daughter learns English and is not made to feel that her home language is wrong. Both can grow together."}
    ],
@@ -495,7 +495,7 @@ ICA.addUnit({
       {table:[["It can suggest","It cannot show"],["Which languages the person knows","How skilled the person is in English"],["When and where the person learned English","How easy the person is to understand for you"],["Possible influences on English sounds, as tendencies","How the person speaks the creole"],["A reason to listen with care","What a whole country sounds like"]]},
       {fig:'<svg viewBox="0 0 340 262"><text x="170" y="18" text-anchor="middle">One reading of English</text><rect class="d-gold" x="60" y="30" width="220" height="40" rx="8" stroke-width="2"/><text x="170" y="55" text-anchor="middle">A speaker reads English aloud</text><path class="d-ink" d="M110 72L90 100" fill="none" stroke-width="2"/><path class="d-inkf" d="M84 90L86 104L98 96z"/><path class="d-ink" d="M230 72L250 100" fill="none" stroke-width="2"/><path class="d-inkf" d="M242 96L254 104L256 90z"/><rect class="d-sage" x="14" y="106" width="150" height="140" rx="8" stroke-width="2"/><text x="89" y="130" text-anchor="middle">A clip can show</text><text class="s" x="89" y="154" text-anchor="middle">English sounds</text><text class="s" x="89" y="174" text-anchor="middle">how one person</text><text class="s" x="89" y="190" text-anchor="middle">says one word</text><text class="s" x="89" y="214" text-anchor="middle">what you hear,</text><text class="s" x="89" y="230" text-anchor="middle">in plain words</text><rect class="d-rose" x="176" y="106" width="150" height="140" rx="8" stroke-width="2"/><text x="251" y="130" text-anchor="middle">A clip cannot show</text><text class="s" x="251" y="154" text-anchor="middle">creole grammar</text><text class="s" x="251" y="174" text-anchor="middle">skill in English</text><text class="s" x="251" y="194" text-anchor="middle">a whole country</text><text class="s" x="251" y="214" text-anchor="middle">which feature has</text><text class="s" x="251" y="230" text-anchor="middle">which source</text></svg>', alt:"A diagram with a box at the top, A speaker reads English aloud, and two boxes below. The left box, A clip can show, lists English sounds, how one person says one word, and what you hear in plain words. The right box, A clip cannot show, lists creole grammar, skill in English, a whole country, and which feature has which source.", cap:"A reading of English shows English sounds. It does not show a creole."},
       "Speakers differ a great deal. Two people with the same first language can sound very different in English, because of schooling, age, travel and the people they talk with. Four of the five speakers have spent time in the US, and some features may come from there. One clip cannot show which feature has which source.",
-      "Understanding also depends on the listener. Unit 5 described three levels of understanding: [[we-intelligibility|intelligibility]], [[we-comprehensibility|comprehensibility]] and [[we-interpretability|interpretability]] ({{we-intelligibility-respect}}). When you do not understand a speaker, the problem is a gap between speaker and listener. It is not a fault in the speaker."
+      "Understanding also depends on the listener. Units 1 and 5 described three levels of understanding: [[we-intelligibility|intelligibility]], [[we-comprehensibility|comprehensibility]] and [[we-interpretability|interpretability]] ({{we-intelligibility-respect}}). When you do not understand a speaker, the problem is a gap between speaker and listener. It is not a fault in the speaker."
     ]},
     {h:"A listening routine, and a cameo", body:[
       {lead:"A short routine helps you describe a voice without judging it."},
@@ -531,8 +531,8 @@ ICA.addUnit({
    try:[
     M("e6u7-l5-x1","A classmate says, “The speaker’s first language is Papiamentu, so the English will be hard to understand.” Which reply is the most accurate?",2,[
       ["“Yes. A creole as a first language always makes English harder.”","No such rule exists. Speakers differ a great deal."],
-      ["“No. It will always be easy, because creole speakers learn English well.”","This is also a prediction from a label, and it can be wrong."],
-      ["“A first language cannot predict this. How easy a speaker is to understand depends on the listener, the topic and the situation, as well as the speaker.”","Right. Understanding is shared between speaker and listener."],
+      ["“No. It will always be easy to understand, because creole speakers learn English well.”","This is also a prediction from a label, and it can be wrong."],
+      ["“A first language cannot predict this. Understanding depends on the listener too.”","Right. It depends on the listener, the topic and the situation, as well as the speaker. Understanding is shared."],
       ["“The first language does not matter at all for how people speak English.”","A first language can influence English sounds as a tendency, so this goes too far."]
     ]),
     {id:"e6u7-l5-x2", type:"sort", q:"Can a recording of an English paragraph show each of these things?", buckets:["A clip can show it","A clip cannot show it"], items:[
@@ -562,9 +562,9 @@ ICA.addUnit({
     {id:"e6u7-l5-x6", type:"number", q:"The archive lists a pidgin or creole as the first language for some of the five speakers. How many of the five have Tok Pisin, Krio or Papiamentu as the first language?", answer:3, tol:0, unit:"speakers", why:"Madang (Tok Pisin), Freetown (Krio) and Willemstad (Papiamentu). The other two speakers have English as the first language.", wrongs:[{v:5, tol:0, why:"This counts all five speakers. Two of them have English as the first language."},{v:2, tol:0, why:"You may have missed one. Count Madang, Freetown and Willemstad."}], hint2:"Check the first language of each speaker in the table."},
     M("e6u7-l5-x7","A listener hears the Kingston recording and says, “I can hear Jamaican Creole in this clip.” The archive says that the speaker also uses Patois. Whatever you hear, which reply is the most careful?",1,[
       ["“Yes. The speaker also uses Patois, so it must be in the clip.”","A person can know a creole and still read an English paragraph in English."],
-      ["“The clip is a reading of an English paragraph. I can describe how one person says English words, and I cannot hear a creole in it.”","Right. It stays within the evidence."],
+      ["“The clip is English, so I can describe English sounds but not a creole.”","Right. A reading of an English paragraph shows how one person says English words. The reply stays within the evidence."],
       ["“No. People from Kingston never use the creole.”","The archive says that this speaker also uses Patois, and many Jamaicans use both."],
-      ["“Yes, because every Jamaican speaker has a creole accent in English.”","This is an overgeneralization, and the clip cannot show it."]
+      ["“Yes, because every Jamaican speaker has a creole accent when speaking English.”","This is an overgeneralization, and the clip cannot show it."]
     ], {listen:"e6u7-l5-a6", hint:"The answer does not depend on what the speaker does. A reading of English is English."}),
     {id:"e6u7-l5-x8", type:"explain", q:"Mariya Seto, a student of English interpreting, will talk with a visitor from Papua New Guinea. The visitor’s first language is Tok Pisin, and the visitor speaks English with her. Describe how Mariya can listen well and respectfully.", size:"4–6 sentences", prompt:"Mariya could start by …", hint:"Think about not guessing from a first language, listening for the gist, and checking what she understood.", points:["Says that she should not guess the visitor’s English from the first language","Says that she can listen for the gist first","Says that she can check what she understood and ask politely","Treats any difficulty as shared between speaker and listener"], model:"Mariya could start by remembering that a first language does not predict how someone speaks English. She can listen for the gist first, and then listen for the details. If she is not sure, she can check by saying what she understood and asking, “Do you mean …?” Any difficulty is a gap between speaker and listener, and it is not a fault of the visitor. She does not need to say anything about Tok Pisin, and she should not treat it as a reason for a problem."}
    ],
@@ -736,8 +736,8 @@ ICA.addUnit({
    Q("e6u7-cp01","e6u7-l1",1,"Which statement is the best description of a creole?",2,[
      ["A pidgin with mistakes taken out","A creole is a language of its own, and nobody corrects it into something else."],
      ["A language that only children use","Adults use creoles too."],
-     ["A contact language that children of a community learn as a first language","Right. It has all the jobs of a full language."],
-     ["A dialect of the lexifier","A creole has a grammar of its own, so it is not simply a dialect."]]),
+     ["A contact language that children learn as a first language","Right. It has all the jobs of a full language."],
+     ["A dialect of the lexifier, used by people who did not learn it well","A creole has a grammar of its own, so it is not simply a dialect."]]),
    Q("e6u7-cp02","e6u7-l1",3,"Aiko reads that many pidgins disappear when contact ends, and that some creoles formed without a long pidgin stage. What should she conclude about the life-cycle idea?",1,[
      ["That it is a law that every language follows","The reading says the opposite, because many pidgins stop early."],
      ["That it is a useful map of ideas, and not a timetable","Right. Real languages do not always follow the stages."],
@@ -756,32 +756,32 @@ ICA.addUnit({
    Q("e6u7-cp05","e6u7-l2",3,"A student says that *Piita de sing di sang* is “English with words missing”. Which reply fits the lesson best?",2,[
      ["The student is right, because the sentence has no *is*.","Jamaican Creole does not use *is* in that sentence, and that is a rule, not a gap."],
      ["The sentence is a mistake that speakers should fix.","It is a regular sentence of Jamaican Creole in a published description."],
-     ["*De* marks an action in progress, so the sentence follows a rule of its own.","Right. It is a different system, and not English with pieces missing."],
+     ["*De* marks an action in progress, by a rule.","Right. It is a different system, and not English with pieces missing."],
      ["The sentence is not Jamaican at all.","It comes from Farquharson’s chapter in APiCS."]]),
    Q("e6u7-cp06","e6u7-l3",1,"Which statement about Papiamentu is the most accurate?",1,[
      ["It is English-based.","Its words come mainly from Portuguese and Spanish."],
-     ["It has Iberian languages as its lexifier, and scholars still discuss the details.","Right. The balance of Portuguese and Spanish is debated."],
-     ["It is a dialect of Dutch.","Dutch influenced it later, but it is a language of its own."],
+     ["Its lexifier is Iberian, and the details are debated.","Right. The balance of Portuguese and Spanish is debated."],
+     ["It is a dialect of Dutch, the language of the colonial government.","Dutch influenced it later, but it is a language of its own."],
      ["It formed in the Pacific.","It is spoken in Aruba, Bonaire and Curaçao."]]),
    Q("e6u7-cp07","e6u7-l3",2,"What does the *substrate view* say about creole grammar?",0,[
-     ["Many grammar patterns come from the first languages of the people who built the creole.","Right. Lefebvre (1998) is an example."],
-     ["Children invent grammar with innate abilities.","That is the bioprogram idea of Bickerton."],
+     ["Grammar comes largely from the builders’ first languages.","Right. Lefebvre (1998) is an example."],
+     ["Children invent the grammar with abilities that all humans share.","That is the bioprogram idea of Bickerton."],
      ["The first speakers decide everything.","That is the founder principle of Mufwene."],
      ["All grammar comes from the lexifier.","That is closer to the superstrate view."]]),
    Q("e6u7-cp08","e6u7-l4",1,"What does Article 3 of Vanuatu’s constitution say about Bislama?",2,[
-     ["It is the only language of education.","English and French are the principal languages of education."],
+     ["It is the only language of education in the country’s schools.","English and French are the principal languages of education."],
      ["It is not an official language.","The text names it among the official languages."],
-     ["It is the national language, and one of the official languages.","Right. The other two are English and French."],
+     ["It is the national language and an official one.","Right. The other two are English and French."],
      ["It is banned in government.","Nothing of the kind appears in the article."]]),
    Q("e6u7-cp09","e6u7-l4",2,"Which statement about Pidgin in Hawaiʻi is the most accurate?",3,[
      ["It is an official language of the state.","English and Hawaiian are the official languages."],
      ["It was banned in 2015.","The Census data did not ban anything."],
-     ["It does not exist, because it is only a way of speaking English.","Linguists describe Hawaiʻi Creole English as a creole."],
-     ["It appeared as an entry in US Census language data in 2015, and this is not a legal status.","Right. It is a count of speakers."]]),
+     ["It does not exist as a language, because it is only a way of speaking English.","Linguists describe Hawaiʻi Creole English as a creole."],
+     ["It was counted in 2015 Census data, which is not a legal status.","Right. It is a count of speakers."]]),
    Q("e6u7-cp10","e6u7-l4",3,"A parent worries that using a creole at school will harm English. Which reply is the most accurate and kind?",1,[
      ["“Research shows that creoles always help.”","The evidence is limited and mixed, so this goes too far."],
-     ["“I understand the wish. The research is limited, and children can learn English and keep the home language.”","Right. It respects the parent and stays within the evidence."],
-     ["“Creoles are a problem, and English is the solution.”","This judges the home language."],
+     ["“I understand. Research is limited, and children can keep both.”","Right. Children can learn English and keep the home language. The reply respects the parent and stays within the evidence."],
+     ["“Creoles are a problem at school, and English is the only solution.”","This judges the home language."],
      ["“Do not worry. Nothing matters in school.”","School matters, and this ignores the worry."]]),
    Q("e6u7-cp11","e6u7-l5",1,"A recording shows a reading of English. What can it show?",0,[
      ["How one speaker says English words","Right. It shows pronunciation of English words."],
@@ -789,28 +789,28 @@ ICA.addUnit({
      ["How all people from the speaker’s country speak","One speaker is one person."],
      ["How skilled the speaker is in every language","A clip cannot show this."]]),
    Q("e6u7-cp12","e6u7-l5",3,"Ravi hears the Freetown clip and says, “This accent is unclear, so Krio must be a poor language.” What is the best response?",2,[
-     ["“Yes. Unclear accents come from poor languages.”","Languages are not poor or rich, and the accent does not come from that."],
+     ["“Yes. Unclear accents come from poor languages, as research shows.”","Languages are not poor or rich, and the accent does not come from that."],
      ["“No. Krio is better than English.”","This is also a ranking."],
-     ["“A listener’s difficulty is not a fact about a language. The clip is English, and Krio is a full language with its own grammar.”","Right. It puts the problem in the listening, and it stays within the evidence."],
+     ["“A listener’s difficulty is not a fact about a language.”","Right. The clip is English, and Krio is a full language with its own grammar. The reply puts the problem in the listening, and it stays within the evidence."],
      ["“I agree, but only for this speaker.”","The problem is not the speaker’s language or the speaker."]])
   ],
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u7-q01","e6u7-l1",1,"What is a lexifier?",2,[
-     ["The first language of the workers","That is closer to the substrate."],
+     ["The first language of the workers on a plantation","That is closer to the substrate."],
      ["A person who writes dictionaries","A lexifier is a language, not a person."],
-     ["The language that gives a pidgin or creole most of its words","Right. For Tok Pisin and Krio, it is English."],
+     ["The language that gives most of the words","Right. It gives a pidgin or creole most of its words. For Tok Pisin and Krio, it is English."],
      ["A rule of grammar","A lexifier is a source of words."]]),
    Q("e6u7-q02","e6u7-l1",1,"Which statement describes a pidgin at the start?",0,[
-     ["It has no native speakers, because everyone who uses it has another first language.","Right. Native speakers come later, if at all."],
+     ["It has no native speakers yet.","Right. Everyone who uses it has another first language. Native speakers come later, if at all."],
      ["It is the first language of children.","That describes a creole."],
      ["It has all the jobs of a full language.","A pidgin starts with narrow jobs."],
      ["It is a form of English with mistakes.","No language is a form of mistakes."]]),
    Q("e6u7-q03","e6u7-l1",1,"Which statement about creoles is correct?",3,[
      ["They have no grammar.","Creoles have regular grammar."],
      ["They are spoken only by adults.","Children learn creoles as a first language."],
-     ["They are corrected forms of pidgins.","A creole is a language of its own."],
-     ["They have regular grammar, and children of a community learn them as a first language.","Right. This is the definition used in this unit."]]),
+     ["They are corrected forms of pidgins, made closer to English.","A creole is a language of its own."],
+     ["They have regular grammar, and children learn them first.","Right. This is the definition used in this unit."]]),
    Q("e6u7-q04","e6u7-l1",1,"What are the substrate languages?",1,[
      ["The languages that give the most words","That is the lexifier."],
      ["The first languages of the people who built the contact language","Right. They may shape grammar and sounds."],
@@ -823,9 +823,9 @@ ICA.addUnit({
      ["Braj Kachru","Kachru is linked with the three circles of English."]]),
    Q("e6u7-q06","e6u7-l1",2,"Scholars call Tok Pisin an expanded pidgin, and some call it a creole. What does this show?",1,[
      ["That one group of scholars is wrong","Both labels are used for good reasons."],
-     ["That the labels depend on how the language is used and who learns it first, and scholars weigh these differently","Right. The labels describe use, not quality."],
+     ["That the labels depend on use and on who learns it first","Right. Scholars weigh these facts differently. The labels describe use, not quality."],
      ["That Tok Pisin is not a real language","It is a full language under any label."],
-     ["That the language is changing into English","Nothing in the evidence says this."]]),
+     ["That the language is changing into English and will soon be English","Nothing in the evidence says this."]]),
    Q("e6u7-q07","e6u7-l1",2,"Which fact is the best evidence that Tok Pisin is not “English with the grammar left out”?",0,[
      ["It has two words for *we*, which English does not have.","Right. This is a difference in grammar."],
      ["It has some English words.","Borrowed words do not show that grammar is missing."],
@@ -833,12 +833,12 @@ ICA.addUnit({
      ["It is written with the Latin alphabet.","Writing does not show anything about grammar."]]),
    Q("e6u7-q08","e6u7-l1",3,"Kenji says, “A creole is just a pidgin that grew up and got better.” Which reply fits the lesson best?",3,[
      ["“Yes. Pidgins are poor and creoles are rich.”","This ranks the labels, and the lesson does not."],
-     ["“Yes. Every pidgin becomes a creole in time.”","Many pidgins disappear."],
+     ["“Yes. Every pidgin becomes a creole in time, and then it is a better language.”","Many pidgins disappear."],
      ["“No. A creole is a form of English.”","A creole is a language of its own."],
-     ["“Each stage is a working language. The labels describe use and who learns it first, and not quality, and not every pidgin becomes a creole.”","Right. It uses the lesson’s ideas."]]),
+     ["“Each stage is a working language, and the labels are not ranks.”","Right. The labels describe use and who learns a language first, and not every pidgin becomes a creole."]]),
    Q("e6u7-q09","e6u7-l1",3,"Lucía hears the Madang clip, where the first language is Tok Pisin, and says, “I can hear Tok Pisin grammar.” What is the best response?",1,[
-     ["“Yes. A first language always shows in the grammar.”","The paragraph is English, and no grammar of another language appears."],
-     ["“The clip is a reading in English. It shows how one person says English words, and it cannot show Tok Pisin grammar.”","Right. It stays within the evidence."],
+     ["“Yes. A first language always shows in the grammar of a reading.”","The paragraph is English, and no grammar of another language appears."],
+     ["“The clip is English, so it cannot show Tok Pisin grammar.”","Right. A reading in English shows how one person says English words. The reply stays within the evidence."],
      ["“No. Tok Pisin does not have grammar.”","Tok Pisin has regular grammar."],
      ["“Yes, but only if the speaker is a child.”","Age has nothing to do with the answer."]]),
    /* ---- Lesson 2 ---- */
@@ -858,7 +858,7 @@ ICA.addUnit({
      ["That there are two people","Dual forms use *-tupela*."],
      ["That the verb is a question","*-im* does not mark questions."]]),
    Q("e6u7-q13","e6u7-l2",2,"In *Piita de sing di sang* (“Peter is singing the song”), what does *de* mark?",3,[
-     ["An earlier time","That is *wehn*."],
+     ["An earlier time, as in a past event","That is *wehn*."],
      ["A plural","That is *dem* after a noun."],
      ["A question","The sentence is not a question."],
      ["An action in progress","Right. This is how the source describes *de* here."]]),
@@ -878,9 +878,9 @@ ICA.addUnit({
      ["Because creoles are not written","Many creoles are written, including in newspapers and Bible translations."],
      ["Because spelling does not matter","A careful writer says which system is used."]]),
    Q("e6u7-q17","e6u7-l2",3,"Priya reads *Jan sik* (“John is sick”) in a description of Jamaican Creole and says, “A word is missing.” What is the best reply?",0,[
-     ["In this description, no word for *is* is needed before an adjective, so nothing is missing.","Right. This is a rule of the grammar."],
+     ["Nothing is missing, because no *is* is needed before an adjective.","Right. This is a rule of the grammar."],
      ["She is right. The sentence is a mistake.","It is a regular sentence in the source."],
-     ["She is right, but speakers always add *is* in speech.","The source does not say this."],
+     ["She is right, but speakers always add the word *is* when they speak aloud.","The source does not say this."],
      ["The sentence is not Jamaican.","It comes from Farquharson’s chapter."]]),
    Q("e6u7-q18","e6u7-l2",3,"A Tok Pisin speaker tells a visitor about a trip to the market, and uses *mipela* for “we”. Was the visitor part of the group that went?",1,[
      ["Yes, because *mipela* includes the listener","*Yumi* includes the listener, and *mipela* does not."],
@@ -899,19 +899,19 @@ ICA.addUnit({
      ["Lorenzo Dow Turner","Turner wrote about Gullah in 1949."],
      ["Jeff Siegel","Siegel writes about Pacific pidgins and creoles in education."]]),
    Q("e6u7-q21","e6u7-l3",1,"Which statement describes the founder principle?",3,[
-     ["Children invent grammar with innate abilities.","That is the bioprogram idea."],
+     ["Children invent the grammar with abilities that all humans share.","That is the bioprogram idea."],
      ["All grammar comes from the lexifier.","That is closer to the superstrate view."],
      ["Creoles are older than pidgins.","The principle is not about that."],
-     ["The first speakers in a new settlement have a large effect on the language that grows.","Right. This is Mufwene’s (1996) idea."]]),
+     ["The first speakers in a new place have a large effect.","Right. They have a large effect on the language that grows. This is Mufwene’s (1996) idea."]]),
    Q("e6u7-q22","e6u7-l3",2,"What do Tok Pisin, Bislama and Solomon Islands Pijin have in common, according to the lesson?",1,[
      ["They are all spoken in one country.","They are spoken in three countries."],
      ["They have a common origin in a Pacific plantation pidgin.","Right. The pidgin spread from ships and plantations."],
      ["They have French as the lexifier.","Their lexifier is English."],
      ["They have no native speakers.","Many speakers have them as first languages, especially in towns."]]),
    Q("e6u7-q23","e6u7-l3",2,"Which statement about Australian Kriol is the most accurate?",2,[
-     ["It is the same as Aboriginal English.","Linguists describe them as different things."],
+     ["It is the same as Aboriginal English, with a different name.","Linguists describe them as different things."],
      ["It is a French-based creole.","Its lexifier is English."],
-     ["It is an English-based creole with its own grammar, and many speakers also use other ways of speaking.","Right. It has a grammar of its own."],
+     ["It is an English-based creole with its own grammar.","Right. Many of its speakers also use other ways of speaking."],
      ["It is spoken only in cities.","It is spoken in northern Australia."]]),
    Q("e6u7-q24","e6u7-l3",2,"Why is the debate about creole simplicity not a debate about whether creoles are real languages?",0,[
      ["Because both sides treat creoles as full languages","Right. They disagree about how to measure grammatical complexity."],
@@ -925,13 +925,13 @@ ICA.addUnit({
      ["1787 and 1850","Right. This is the span in the APiCS chapter."]]),
    Q("e6u7-q26","e6u7-l3",3,"Mei says, “Papiamentu comes from Spanish, and the question is settled.” What is the best reply?",1,[
      ["“Yes. All scholars agree.”","Scholars still discuss Portuguese and Spanish."],
-     ["“Scholars still discuss whether Portuguese or Spanish came first, so I would say the question is open.”","Right. It reports the state of the debate."],
-     ["“No. It comes from Dutch.”","Dutch came later, and it does not settle the question."],
+     ["“Scholars still discuss it, so the question is open.”","Right. Scholars still discuss whether Portuguese or Spanish came first. The reply reports the state of the debate."],
+     ["“No. It comes from Dutch, which ruled Curaçao for a long time.”","Dutch came later, and it does not settle the question."],
      ["“No. It has no lexifier.”","Scholars describe Iberian languages as the lexifier."]]),
    Q("e6u7-q27","e6u7-l3",3,"A classmate says to Toby Whitlock, a master’s student in Japanese linguistics from Australia, “Kriol is just Aboriginal English with bad grammar.” Which reply fits the lesson best?",2,[
-     ["“You are right, because both are English.”","The lesson describes them as different, and no grammar is bad."],
+     ["“You are right, because both are English, and Kriol simply has more mistakes.”","The lesson describes them as different, and no grammar is bad."],
      ["“Neither exists.”","Both are described by linguists."],
-     ["“Kriol is an English-based creole with its own grammar. Aboriginal English is a variety of English, and many speakers use more than one.”","Right. It is accurate and fair."],
+     ["“Kriol is a creole, and Aboriginal English is a variety of English.”","Right. Kriol has its own grammar, and many speakers use more than one way of speaking. The reply is accurate and fair."],
      ["“Kriol is a French-based creole.”","Its lexifier is English."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u7-q28","e6u7-l4",1,"According to Article 5 of Haiti’s 1987 constitution, which languages are the official languages?",1,[
@@ -962,21 +962,21 @@ ICA.addUnit({
    Q("e6u7-q33","e6u7-l4",2,"What did Siegel (2007) call for in his review of creoles and minority dialects in education?",2,[
      ["An end to teaching English","The review does not say this."],
      ["A ban on creoles in school","The review does not say this."],
-     ["More applied work on the obstacles that speakers of these varieties meet in school","Right. He renewed this call, with examples from Hawaiʻi."],
-     ["A single policy for all countries","The review does not propose this."]]),
+     ["More applied work on the obstacles these speakers meet in school","Right. He renewed this call, with examples from Hawaiʻi."],
+     ["A single school policy for all countries with creole-speaking children","The review does not propose this."]]),
    Q("e6u7-q34","e6u7-l4",2,"What does decreolization mean in the lesson?",0,[
-     ["The idea that a creole moves toward its lexifier through contact with school, media and the standard","Right. It is one description, and it has limits."],
-     ["The death of a creole","The term is about change toward the lexifier."],
+     ["A creole moving toward its lexifier","Right. The idea is that contact with school, media and the standard moves the creole. It is one description, and it has limits."],
+     ["The death of a creole when its speakers stop using it","The term is about change toward the lexifier."],
      ["The creation of a new creole","The term describes a different process."],
      ["The spelling of a creole","The term is not about spelling."]]),
    Q("e6u7-q35","e6u7-l4",3,"A headline says that Pidgin has become an official language of Hawaiʻi. What should a careful reader do?",3,[
-     ["Accept it, because headlines are always correct","A headline can simplify or overstate."],
+     ["Accept it, because headlines from news websites are always correct","A headline can simplify or overstate."],
      ["Ignore it, because Pidgin does not exist","Linguists describe Hawaiʻi Creole English as a creole."],
      ["Say that the state has three official languages","The state’s official languages are English and Hawaiian."],
-     ["Check what the Census Bureau actually released, and note that a data category is not a law","Right. It stays within the evidence."]]),
+     ["Check the Census release, because a data category is not a law","Right. It stays within the evidence."]]),
    Q("e6u7-q36","e6u7-l4",3,"Sione reads that a school program used children’s home language and that reading improved. May he say that research shows this always works?",1,[
-     ["Yes, because one program is enough","One program in one place cannot show a general rule."],
-     ["No. The evidence is limited and mixed, and it comes from particular programs in particular places.","Right. A careful claim says so."],
+     ["Yes, because one program is enough to show a general rule","One program in one place cannot show a general rule."],
+     ["No. The evidence is limited and mixed.","Right. It comes from particular programs in particular places, and a careful claim says so."],
      ["Yes, because teachers agree","Teachers differ, and agreement would not be evidence anyway."],
      ["No, because home languages never help","The lesson does not say this."]]),
    /* ---- Lesson 5 ---- */
@@ -987,9 +987,9 @@ ICA.addUnit({
      ["Five people speaking only their first language","They read English."]]),
    Q("e6u7-q38","e6u7-l5",1,"What does the archive’s *first language* tell you about a speaker?",1,[
      ["How well the speaker uses English","A first language does not show this."],
-     ["Which language the speaker learned first, and not a variety of English","Right. It is a fact about the person."],
+     ["Which language the speaker learned first","Right. It does not name a variety of English. It is a fact about the person."],
      ["How the speaker’s whole country speaks","One speaker is one person."],
-     ["Whether the speaker is easy to understand","This depends on the listener too."]]),
+     ["Whether the speaker is easy to understand for everyone","This depends on the listener too."]]),
    Q("e6u7-q39","e6u7-l5",1,"Which part of a careful claim is the reminder that you cannot generalize?",0,[
      ["One speaker is one person","Right. This is the third part."],
      ["What I hear","This is the first part."],
@@ -1011,20 +1011,20 @@ ICA.addUnit({
      ["Decide whether the speaker is good","The routine never ranks."],
      ["Listen for the gist","This is the first step."]]),
    Q("e6u7-q43","e6u7-l5",3,"A classmate says, “I heard Tok Pisin grammar in the Madang clip.” What is the most careful reply?",0,[
-     ["“The clip is a reading of English, so Tok Pisin grammar does not appear in it. We can describe the English sounds.”","Right. It stays within the evidence."],
-     ["“Yes. Everyone who knows Tok Pisin shows it in English.”","This is an overgeneralization."],
+     ["“The clip is English, so Tok Pisin grammar does not appear.”","Right. We can describe the English sounds. The reply stays within the evidence."],
+     ["“Yes. Everyone who knows Tok Pisin shows its grammar when speaking English.”","This is an overgeneralization."],
      ["“No. Tok Pisin has no grammar.”","It has regular grammar."],
      ["“Yes, but only in the first sentence.”","The clip has no such grammar at all."]]),
    Q("e6u7-q44","e6u7-l5",3,"Kenji writes four notes. Which note is the most careful?",2,[
      ["“The Kingston speaker has a creole accent, so the English is worse.”","This judges a person from a label."],
      ["“All Jamaicans pronounce *store* like this.”","One speaker cannot show a country."],
-     ["“I did not hear a strong *r* in *store* in the Kingston clip. This is one speaker, and I will compare with another clip.”","Right. It has what I hear, a limit and a next step."],
+     ["“I did not hear a strong *r* in this one Kingston clip.”","Right. It says what was heard and adds a limit, because this is one speaker. A next step is to compare with another clip."],
      ["“This speaker should speak more clearly.”","This puts the problem in the speaker, and it judges."]]),
    Q("e6u7-q45","e6u7-l5",3,"Lucía says, “The Willemstad speaker’s first language is a creole, so the English must be less correct.” What is the best response?",3,[
      ["“Yes. Creole first languages always make English worse.”","No such rule exists."],
      ["“No. Creole speakers always speak the most correct English.”","This is another prediction from a label."],
      ["“Nobody can describe the English of a person whose first language is a creole.”","A listener can describe what is heard in one recording, so this goes too far."],
-     ["“A first language does not show how someone uses English. The clip is one person reading English, and I will describe what I hear.”","Right. It stays within the evidence and does not rank."]])
+     ["“A first language does not show how someone uses English.”","Right. The clip is one person reading English, and the listener can describe what is heard. The reply stays within the evidence and does not rank."]])
   ]
 });
 })();

@@ -80,9 +80,9 @@ ICA.addUnit({
    ],
    try:[
     M("e6u8-l1-x1","Which statement is the best definition of a lingua franca?",2,[
-      ["A language that only first-language speakers may use","A lingua franca is a language that people share, and its users need not be first-language speakers."],
+      ["A language that only first-language speakers may use with each other","A lingua franca is a language that people share, and its users need not be first-language speakers."],
       ["A simple form of a language for beginners","A lingua franca can be used at any level, and it is not simple by definition."],
-      ["A language that people with different first languages use to talk to each other","Right. English is one such language today, and others are Kiswahili and, in the past, Latin."],
+      ["A language that people with different first languages share","Right. They use it to talk to each other. English is one such language today, and others are Kiswahili and, in the past, Latin."],
       ["A language with no grammar","Every language used by people has grammar."]
     ]),
     {id:"e6u8-l1-x2", type:"sort", q:"Which of these conversations is ELF talk, because the speakers have no shared first language and use English?", buckets:["ELF talk","Not ELF talk"], items:[
@@ -112,7 +112,7 @@ ICA.addUnit({
     {id:"e6u8-l1-x6", type:"number", q:"Firth’s paper appeared in 1996. Seidlhofer’s book *Understanding English as a Lingua Franca* appeared in 2011. How many years are between them?", answer:15, tol:0, unit:"years", why:"2011 − 1996 = 15.", wrongs:[{v:5, tol:0, why:"You subtracted only the last digits (11 − 6). The years are in different centuries."},{v:25, tol:0, why:"You added 10 by mistake. Check: 1996 + 15 = 2011."}], hint2:"Subtract 1996 from 2011."},
     M("e6u8-l1-x7","You will hear a speaker from Jakarta, Indonesia. Whatever you hear, which statement is the most careful way to report it?",1,[
       ["This speaker shows how all Indonesians speak English.","One speaker is one person. A recording cannot show a whole country."],
-      ["“I can describe what I hear in this speaker, say that one speaker is one person, and not judge the speaker.”","Right. It reports the evidence, gives the limit and does not judge."],
+      ["“I can describe this speaker, add a limit, and not judge.”","Right. The limit is that one speaker is one person. The claim reports the evidence and does not judge."],
       ["This speaker makes mistakes when the sounds differ from my own English.","A difference from another speaker is not a mistake."],
       ["This speaker uses Indonesian in the recording.","The speaker reads an English text, so the recording cannot show another language."]
     ], {listen:"e6u8-l1-a3", hint:"The right answer does not depend on what this speaker does. Choose the claim that stays within the evidence."}),
@@ -151,7 +151,7 @@ ICA.addUnit({
    learn:[
     {h:"Understanding, from the listener’s side", body:[
       {lead:"A speaker is not understood or misunderstood alone. Understanding happens between a speaker and a listener."},
-      "Unit 5 introduced [[we-intelligibility|intelligibility]], [[we-comprehensibility|comprehensibility]] and [[we-interpretability|interpretability]]. Intelligibility means recognizing words and sounds. Jennifer Jenkins asked a question that teachers often ask. Which parts of pronunciation matter most when two people with different first languages talk in English?",
+      "Units 1 and 5 introduced [[we-intelligibility|intelligibility]], [[we-comprehensibility|comprehensibility]] and [[we-interpretability|interpretability]]. Intelligibility means recognizing words and sounds. Jennifer Jenkins asked a question that teachers often ask. Which parts of pronunciation matter most when two people with different first languages talk in English?",
       "She recorded pairs and groups of additional-language speakers who did tasks together. She noted the moments when understanding broke down, and then she looked at what had caused each break. In her data, pronunciation was a main cause of breakdown. She published the results in *The Phonology of English as an International Language* (2000), and she proposed a short list of features for teaching. The list is called the [[we-lfc|Lingua Franca Core]]. The speakers in her data came from several first languages.",
       {tip:"Jenkins studied talk between people who did not share a first language. Her proposal is about helping those listeners. It does not say anything about how any accent should sound to a first-language listener."}
     ]},
@@ -190,7 +190,7 @@ ICA.addUnit({
       {key:"The Lingua Franca Core is a hypothesis about which features of pronunciation matter most between additional-language speakers. Use it to think about priorities. Do not use it to judge any person’s speech."}
     ]},
     {h:"Connections to other lessons", body:[
-      "The Core connects to How English Works. Unit 2 has the phonemes and the [[minimal-pair|minimal pairs]] that make contrasts clear, and its vowel chart shows length. Unit 3 has {{stress-timing-and-rhythm|sentence stress and rhythm}}, where you can read why labels such as *stress-timed* are debated. In this course, Unit 5 introduced the same three ideas about understanding, and Lesson 5 of this unit applies them to Japanese users of English.",
+      "The Core connects to How English Works. Unit 2 has the phonemes and the [[minimal-pair|minimal pairs]] that make contrasts clear, and its vowel chart shows length. Unit 3 has {{stress-timing-and-rhythm|sentence stress and rhythm}}, where you can read why labels such as *stress-timed* are debated. In this course, Units 1 and 5 introduced the same three ideas about understanding, and Lesson 5 of this unit applies them to Japanese users of English.",
       "In the listening lab, you will not decide which speakers “follow the Core”. You will notice features in the words of the paragraph and report what you hear with care."
     ]}
    ],
@@ -231,7 +231,7 @@ ICA.addUnit({
     M("e6u8-l2-x7","You will hear a speaker from Wuhan, China. Whatever you hear, which statement is the most careful way to report it?",2,[
       ["This speaker follows the Lingua Franca Core, because the speaker is from China.","A place does not show how a person pronounces anything."],
       ["This speaker does not follow the Core, because I heard a difference.","A difference from a list is not a verdict on a person."],
-      ["“I can describe what I hear in the words *spoons*, *snow* and *big*, and say that one speaker is one person.”","Right. It reports the evidence and adds the limit."],
+      ["“I can describe what I hear in *spoons* and *snow*, for one speaker.”","Right. It reports the evidence and adds the limit."],
       ["This speaker is easy or hard to understand for everybody.","Understanding depends on the listener too."]
     ], {listen:"e6u8-l2-a3", hint:"The right answer does not depend on what this speaker does. The Core is a proposal about features, and it does not grade people."}),
     {id:"e6u8-l2-x8", type:"explain", q:"A friend says, “Jenkins says that *th* does not matter, so teachers should ignore it.” Explain, kindly, what Jenkins’ proposal says and what it does not say.", size:"4–6 sentences", prompt:"Jenkins’ proposal says that …", hint:"Think about priorities, about the data, and about what teachers and exams may still ask.", points:["Says that th sounds are not in the Core because they seldom stopped understanding in Jenkins’ data","Says that non-core does not mean wrong or never useful","Says that the proposal sets priorities for talk between speakers of other languages","Adds that exams, learners’ wishes or critics’ evidence may still make teachers cover th"], model:"Jenkins proposed that *th* sounds are not in the Lingua Franca Core, because in her data a changed *th* seldom stopped understanding between additional-language speakers. This does not mean that *th* never matters, and it does not mean that teachers must ignore it. The proposal is about priorities, such as keeping clusters at the start of words and nuclear stress. A learner who wants to pass an exam, or who wants a first-language model, can still practice *th*. Other researchers have also questioned parts of the Core, so it is a proposal and not a rule."}
@@ -348,9 +348,9 @@ ICA.addUnit({
     {id:"e6u8-l3-x6", type:"number", q:"Amara’s email has three idioms (*touch base*, *ballpark figure*, *hit the ground running*) and two slang words. She rewrites each one in plain words. How many changes does she make?", answer:5, tol:0, unit:"changes", why:"3 idioms + 2 slang words = 5 changes.", wrongs:[{v:3, tol:0, why:"You counted only the idioms. She also rewrites the two slang words."},{v:2, tol:0, why:"You counted only the slang words. She also rewrites the three idioms."}], hint2:"Add the idioms and the slang words."},
     M("e6u8-l3-x7","You will hear a speaker from Incheon, South Korea. A listener says, “I will use over-accommodation with this speaker, to be safe.” What is the best response?",3,[
       ["“Yes. The slower and louder, the better.”","A very slow and loud style can make a listener feel talked down to."],
-      ["“The recording shows that this speaker needs it.”","One recording cannot show what a person needs in a real conversation."],
+      ["“The recording shows that this speaker needs it in every conversation.”","One recording cannot show what a person needs in a real conversation."],
       ["“Nobody needs to adjust in ELF talk.”","Adjusting is a normal and useful part of ELF talk."],
-      ["“Adjust only as much as the real listener needs. Start with clear words and a check, and watch how the speaker reacts.”","Right. The right level is the level that the listener finds useful."]
+      ["“Adjust only as much as the real listener needs, and watch.”","Right. Start with clear words and a check, and watch how the speaker reacts. The right level is the level that the listener finds useful."]
     ], {listen:"e6u8-l3-a2", hint:"The right answer does not depend on what this speaker does."}),
     {id:"e6u8-l3-x8", type:"explain", q:"A friend says, “I will never speak to my partner’s colleagues in English again. They are not native speakers, so they cannot understand idioms and fast talk.” Explain, kindly, what research and the strategies in this lesson suggest.", size:"4–6 sentences", prompt:"A more useful plan is …", hint:"Think about why a person might miss an idiom, about the strategies and about the fact that both sides adjust.", points:["Says that idioms and fast talk are hard for most listeners from other languages, whatever their level","Names two or three strategies, such as plain words, a check or spelling","Says that both partners share the work, and the listener can ask too","Does not judge the colleagues or the friend"], model:"Idioms and very fast talk are hard for many listeners who learned English as an additional language, and the cause is the idiom, not the person. A useful plan is to choose plain words, put the main point first, pause between ideas and check with a question such as “What will you do first?”. Your partner’s colleagues can also ask for a repeat or an example, so both sides share the work. This is the kind of accommodation that ELF research describes. Nobody needs to give up English, and nobody needs to hide an accent."}
    ],
@@ -462,8 +462,8 @@ ICA.addUnit({
     {id:"e6u8-l4-x6", type:"number", q:"ASEAN was founded in 1967. Timor-Leste joined in 2025. How many years is that?", answer:58, tol:0, unit:"years", why:"2025 − 1967 = 58.", wrongs:[{v:48, tol:0, why:"You subtracted 10 too many. Check: 1967 + 58 = 2025."},{v:68, tol:0, why:"You added 10 by mistake. Check: 1967 + 58 = 2025."}], hint2:"Subtract 1967 from 2025."},
     M("e6u8-l4-x7","You will hear a speaker from Bangkok, Thailand. A student says, “Thailand’s English sounds like this speaker.” What is the best response?",2,[
       ["“Yes. A recording shows how a country speaks.”","One recording shows one person on one day."],
-      ["“No. A Thai speaker has no real English.”","The speaker is a user of English, and her English is not less real."],
-      ["“One speaker is one person. I can describe what I hear in the words, and I can compare it with what researchers report.”","Right. It reports evidence and adds the limit."],
+      ["“No. A Thai speaker has no real English, only school English.”","The speaker is a user of English, and her English is not less real."],
+      ["“One speaker is one person, so I describe what I hear.”","Right. The listener can also compare it with what researchers report. The reply reports evidence and adds the limit."],
       ["“The archive says that she speaks in Thai.”","She reads an English paragraph, so the recording cannot show Thai."]
     ], {listen:"e6u8-l4-a4", hint:"The right answer does not depend on what this speaker does."}),
     {id:"e6u8-l4-x8", type:"explain", q:"A friend says, “Article 34 means that English is the official language of Asia.” Explain, kindly, what Article 34 says and what it does not say.", size:"4–6 sentences", prompt:"Article 34 says that …", hint:"Think about working, official and national languages. ASEAN is one organization, not a country.", points:["Says that Article 34 names English as the working language of ASEAN","Says that a working language differs from an official or national language","Says that each member state decides its own languages and that Asia is not one country","Mentions that ASEAN has 11 members, so the talk is mostly between speakers with other first languages"], model:"Article 34 of the ASEAN Charter says that the working language of ASEAN is English. A working language is the language that an organization uses for its daily work. It does not make English an official or national language of any country, because each member state decides its own languages. ASEAN is one organization of 11 member states, and Asia is not one country. Most people in ASEAN meetings use English as an additional language, so the working language is also a clear example of ELF."}
@@ -584,10 +584,10 @@ ICA.addUnit({
     {id:"e6u8-l5-x5", type:"spot", q:"A student wrote these notes after Lesson 5. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
       "“", {t:"Wasei-eigo words are mistakes that Japanese people make in English.", flag:true, why:"They are normal Japanese words, and they are not mistakes in English."}, " ", {t:"Japan was a colony of Britain.", flag:true, why:"Japan was never a colony of Britain or the United States."}, " ", {t:"Since 2020, English is a formal subject in grades 5 and 6 of elementary school.", flag:false, why:"Correct. Foreign language activities start in grade 3."}, " ", {t:"Japanese speakers have the same pronunciation, because they share a first language.", flag:true, why:"Each speaker is different, and experience and practice matter."}, " ", {t:"Many katakana words are close to English words, so many Japanese users already know a lot of English words.", flag:false, why:"Correct. The sound shape is different, but the words are a resource."}, " ", {t:"A listener can say who is a good speaker from one recording.", flag:true, why:"A recording cannot rank a speaker, and this course does not rank anyone."}, "”"
     ]},
-    {id:"e6u8-l5-x6", type:"number", q:"How many morae (beats) does ノートパソコン (*nōto pasokon*) have? Count each kana as one beat, and count the long-vowel mark ー as one beat.", answer:7, tol:0, unit:"morae", why:"The beats are ノ・ー・ト・パ・ソ・コ・ン, which is seven.", wrongs:[{v:6, tol:0, why:"You did not count the long-vowel mark ー. It is one beat."},{v:5, tol:0, why:"You counted English syllables in *notebook computer*. Count Japanese beats instead."}], hint2:"Write each symbol on its own, and count them."},
+    {id:"e6u8-l5-x6", type:"number", q:"How many morae (beats) does ノートパソコン (*nōto pasokon*) have? In Japanese, a long vowel such as *ō* counts as two beats, and an *n* at the end of a syllable is a beat of its own.", answer:7, tol:0, unit:"morae", why:"The beats are *no*, *o*, *to*, *pa*, *so*, *ko* and *n*, which is seven. In katakana each beat is one symbol: ノ・ー・ト・パ・ソ・コ・ン.", wrongs:[{v:6, tol:0, why:"You counted the long *ō* as one beat. It is two beats, *no* and *o*."},{v:5, tol:0, why:"You may have counted syllables (*nō*, *to*, *pa*, *so*, *kon*). Count beats instead: the long *ō* is two, and the final *n* is one."}], hint2:"Write the word as no-o-to-pa-so-ko-n, and count the parts."},
     M("e6u8-l5-x7","You will hear a speaker from Osaka, Japan. Whatever you hear, which statement is the most careful way to report it?",1,[
       ["This speaker shows how all Japanese speakers pronounce English.","One speaker is one person."],
-      ["“I can describe what I hear in the words of the paragraph, and say that one speaker is one person and that I cannot rank the speaker.”","Right. It reports evidence, gives the limit and does not rank."],
+      ["“I can describe what I hear, add a limit and not rank.”","Right. The limit is that one speaker is one person. The claim reports evidence and does not rank."],
       ["This speaker makes errors, because the speaker did not live abroad.","Living abroad is not needed to use English well, and a difference is not an error."],
       ["This speaker speaks Japanese in the recording.","The speaker reads an English paragraph, so the recording cannot show Japanese."]
     ], {listen:"e6u8-l5-a12", hint:"The right answer does not depend on what this speaker does."}),
@@ -639,7 +639,7 @@ ICA.addUnit({
    Q("e6u8-cp05","e6u8-l2",3,"Ana says, “Jenkins proved that accent does not matter.” What is wrong?",2,[
      ["Nothing is wrong.","Jenkins made a proposal about priorities, and she did not say this."],
      ["Jenkins never studied pronunciation.","She studied pronunciation between additional-language speakers."],
-     ["The proposal is about which features help understanding most, and other researchers have questioned parts of it.","Right. It is a proposal and not a proof."],
+     ["The proposal is about which features help understanding most.","Right. Other researchers have questioned parts of it. It is a proposal and not a proof."],
      ["Jenkins said that all accents must be copied from first-language speakers.","This is the opposite of her argument."]]),
    Q("e6u8-cp06","e6u8-l3",2,"Which question checks a partner’s understanding best?",0,[
      ["“What will you do first?”","Right. The answer shows what the partner understood."],
@@ -658,9 +658,9 @@ ICA.addUnit({
      ["26 October 2025","This is the date on which Timor-Leste joined."]]),
    Q("e6u8-cp09","e6u8-l4",3,"Dmitri says, “Article 34 makes English the national language of Thailand.” What is wrong?",1,[
      ["Nothing is wrong.","The article names a working language of ASEAN, not a national language."],
-     ["Article 34 names the working language of ASEAN, and each country decides its own national language.","Right. The two decisions are separate."],
+     ["Article 34 names ASEAN’s working language, not a national one.","Right. Each country decides its own national language. The two decisions are separate."],
      ["Thailand is not a member of ASEAN.","Thailand is one of the five founding members."],
-     ["English is the working language only in Singapore.","The article is about ASEAN as a whole."]]),
+     ["English is the working language only in Singapore and the Philippines.","The article is about ASEAN as a whole."]]),
    Q("e6u8-cp10","e6u8-l5",1,"Which description of a gairaigo is correct?",1,[
      ["A mistake that learners make in English","Gairaigo are regular words of Japanese."],
      ["A Japanese word that was taken from another language","Right. Most gairaigo come from English."],
@@ -673,8 +673,8 @@ ICA.addUnit({
      ["Five","Right. The beats are su, to, ra, i and ku."]]),
    Q("e6u8-cp12","e6u8-l5",3,"Hana writes, “The speaker who lived two months in the US is better than the speaker who never lived abroad.” What is wrong?",2,[
      ["Nothing is wrong.","A recording cannot rank a speaker, and the course does not rank anyone."],
-     ["Two months is too long to compare.","The length of time is not the problem."],
-     ["A recording of one reading cannot show who is better, and ranking people is not the goal. Understanding each other is.","Right. Describe what you hear and add the limit."],
+     ["Two months is too short to count, so the claim needs a longer stay abroad.","The length of time is not the problem."],
+     ["One reading cannot show who is better, and ranking is not the goal.","Right. Understanding each other is the goal. Describe what you hear and add the limit."],
      ["Nobody can live abroad.","This is not true."]])
   ],
   codex:[
@@ -820,19 +820,19 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u8-q01","e6u8-l1",1,"What is a lingua franca?",1,[
-     ["A language that only first-language speakers may use","A lingua franca is shared by people with different first languages."],
-     ["A language that people with different first languages use to talk to each other","Right. English is one such language today."],
+     ["A language that only first-language speakers may use together","A lingua franca is shared by people with different first languages."],
+     ["A language that people with different first languages share","Right. English is one such language today."],
      ["A simplified language for beginners","It can be used at any level."],
      ["A language with no written form","Many lingua francas are written."]]),
    Q("e6u8-q02","e6u8-l1",1,"Which conversation is ELF talk?",2,[
      ["Two engineers from Germany talk in German","They share a first language and do not use English."],
      ["Two friends from Ohio talk in English","English is their first language, so it is not a lingua franca between them."],
-     ["A teacher from Poland and a teacher from Italy chat in English at a conference","Right. They share no first language, and English connects them."],
-     ["A student in Japan reads an English article alone","ELF means talk between people."]]),
+     ["A teacher from Poland and a teacher from Italy chat in English","Right. They share no first language, and English connects them."],
+     ["A student in Japan reads an English article alone at the library","ELF means talk between people."]]),
    Q("e6u8-q03","e6u8-l1",2,"Why do estimates of the number of English users vary?",0,[
-     ["The word *speaker* can mean someone who knows a few phrases or someone who works in English every day","Right. Different definitions give different numbers."],
+     ["*Speaker* can mean very different levels of use.","Right. It can mean someone who knows a few phrases or someone who works in English every day. Different definitions give different numbers."],
      ["Researchers do not use any data","Estimates use data, but definitions differ."],
-     ["English changes its number of users every hour","The cause is the definition, not an hourly change."],
+     ["English changes its number of users every hour of the day","The cause is the definition, not an hourly change."],
      ["Only first-language users can be counted","Estimates include additional-language users."]]),
    Q("e6u8-q04","e6u8-l1",1,"Who described the habits *let it pass* and *make it normal* in ELF talk?",3,[
      ["Kachru, in 1985","Kachru is known for the three circles."],
@@ -847,7 +847,7 @@ ICA.addUnit({
    Q("e6u8-q06","e6u8-l1",3,"In a meeting, Sione says, “She go to the office on Monday.” Nobody comments, and the meeting continues. What is the best description?",2,[
      ["The meeting failed, because the sentence had an error","The talk went on and everybody understood."],
      ["A first-language speaker should have corrected the sentence","Correcting is not a rule of ELF talk."],
-     ["The group treated an unusual form as normal, and researchers report that such patterns usually do not stop understanding","Right. This is the habit *make it normal*."],
+     ["The group treated an unusual form as normal.","Right. This is the habit *make it normal*, and researchers report that such patterns usually do not stop understanding."],
      ["Sione is not a user of English","Sione uses English every day in a meeting."]]),
    Q("e6u8-q07","e6u8-l1",1,"What is VOICE?",0,[
      ["A corpus of about one million words of spoken ELF","Right. It was released in 2009."],
@@ -856,9 +856,9 @@ ICA.addUnit({
      ["A school subject in Austria","It is a corpus, not a subject."]]),
    Q("e6u8-q08","e6u8-l1",3,"A classmate says, “ELF is a variety with its own dictionary.” What is the best reply?",1,[
      ["“Yes. Every ELF speaker uses the same words.”","ELF speakers differ, and they use many resources."],
-     ["“Seidlhofer (2011) describes ELF as a flexible resource that speakers shape as they talk, not a fixed code.”","Right. Researchers disagree, and this is one view."],
+     ["“Seidlhofer describes ELF as a flexible resource, not a fixed code.”","Right. Researchers disagree, and this is one view."],
      ["“No. ELF is only a mistake.”","ELF is a normal way to use English."],
-     ["“ELF is a language only for first-language speakers.”","ELF is for people with different first languages, and first-language speakers can join."]]),
+     ["“ELF is a language only for first-language speakers, so it has a dictionary.”","ELF is for people with different first languages, and first-language speakers can join."]]),
    Q("e6u8-q09","e6u8-l1",2,"Which statement about first-language speakers and ELF is correct?",3,[
      ["First-language speakers cannot take part in ELF talk","They can take part in mixed groups."],
      ["First-language speakers decide who is understood","Understanding is shared work."],
@@ -876,10 +876,10 @@ ICA.addUnit({
      ["Weak forms","These are described as non-core."],
      ["Dark *l*","This is described as non-core."]]),
    Q("e6u8-q12","e6u8-l2",2,"Why did Jenkins treat the *th* sounds as non-core?",0,[
-     ["In her data, a changed *th* seldom stopped people from understanding each other","Right. Listeners often work out the word from context."],
+     ["A changed *th* seldom stopped understanding in her data","Right. Listeners often work out the word from context."],
      ["Nobody uses *th*","Many speakers use *th*."],
      ["*Th* is wrong in every variety","Many varieties have *th*."],
-     ["A first-language speaker must always correct it","The proposal does not ask for correction."]]),
+     ["A first-language speaker must always correct it in a meeting","The proposal does not ask for correction."]]),
    Q("e6u8-q13","e6u8-l2",2,"Which words of the paragraph begin with a consonant cluster?",3,[
      ["*store*, *her* and *brother*","*Her* has no cluster at the start, so the set is wrong. These are mainly words for the *r* after a vowel."],
      ["*big* and *peas*","These are words for vowel length."],
@@ -887,29 +887,29 @@ ICA.addUnit({
      ["*spoons*, *snow*, *scoop* and *plastic*","Right. Each begins with two consonants before the vowel."]]),
    Q("e6u8-q14","e6u8-l2",2,"What does nuclear stress do in *Please call STELLA*?",1,[
      ["It makes the phrase longer","Stress is about prominence, not length of the phrase."],
-     ["It marks *Stella* as the word that carries the news","Right. The speaker puts the strongest stress on it."],
+     ["It marks *Stella* as the news","Right. *Stella* is the word that carries the news, so the speaker puts the strongest stress on it."],
      ["It changes *Stella* into another name","The word stays the same."],
      ["It shows the speaker’s country","Stress does not show a country."]]),
    Q("e6u8-q15","e6u8-l2",3,"Oluwaseun says *think* with an *s* at the start in a meeting. A colleague asks whether this is a mistake. What is the best reply in terms of Jenkins’ proposal?",0,[
-     ["In her data such changes seldom stopped understanding, so it is a variation. Context usually helps, and the speaker can still choose to practice *th*.","Right. This is a careful reading of the proposal."],
+     ["It is a variation that seldom stopped understanding in her data.","Right. Context usually helps, and the speaker can still choose to practice *th*. This is a careful reading of the proposal."],
      ["Yes. It is always a serious mistake.","The proposal does not say this."],
      ["No. Nobody should ever practice *th*.","The proposal does not forbid practice."],
-     ["It proves that Oluwaseun is a weak speaker.","One sound does not show a speaker’s ability."]]),
+     ["It proves that Oluwaseun is a weak speaker who needs more lessons.","One sound does not show a speaker’s ability."]]),
    Q("e6u8-q16","e6u8-l2",3,"Which statement about the Lingua Franca Core is the most accurate?",2,[
      ["It is a law that all learners must follow","It is a proposal."],
      ["It is a proof that accents do not matter","It is a proposal about priorities for understanding."],
-     ["It is a proposal about priorities, and other researchers have questioned parts of it","Right. Researchers have tested it with new data."],
-     ["It lists every feature of English pronunciation","It is a short list of priorities."]]),
+     ["It is a proposal about priorities, and parts are questioned","Right. Researchers have tested it with new data."],
+     ["It lists every feature of English pronunciation that learners need","It is a short list of priorities."]]),
    Q("e6u8-q17","e6u8-l2",2,"Which features of Jenkins’ proposal does Lesson 2 describe as debated?",3,[
      ["Clusters at the start of a word","The lesson does not describe these as debated."],
-     ["The puff of air after *p*, *t* and *k*","This is in the Core."],
+     ["The puff of air after *p*, *t* and *k* at the start of a word","This is in the Core."],
      ["Long and short vowels","These are in the Core."],
      ["Word stress and the pronounced *r* after a vowel","Right. Researchers discuss both."]]),
    Q("e6u8-q18","e6u8-l2",3,"Ana listens to a recording and writes, “This speaker does not follow the Core, so the speaker is hard to understand.” What is wrong?",1,[
      ["Nothing is wrong","The Core is a proposal about features, not a grade for people."],
-     ["A recording of one reading cannot show that a person is hard to understand, and understanding depends on the listener too","Right. A careful claim describes what you hear and adds the limit."],
+     ["One reading cannot show this, and understanding depends on the listener.","Right. A careful claim describes what you hear and adds the limit."],
      ["The Core has no features","It has a short list of features."],
-     ["Only first-language speakers can judge","Understanding depends on any listener, and this course does not judge."]]),
+     ["Only first-language speakers can judge whether a speaker is easy to understand","Understanding depends on any listener, and this course does not judge."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u8-q19","e6u8-l3",1,"Who began the research on accommodation, and when?",2,[
      ["Jenkins, in 2000","Jenkins proposed the Lingua Franca Core."],
@@ -917,7 +917,7 @@ ICA.addUnit({
      ["Giles and colleagues, from the 1970s","Right. They called it speech accommodation theory at first."],
      ["Seidlhofer, in 2011","Seidlhofer wrote about ELF."]]),
    Q("e6u8-q20","e6u8-l3",1,"What is divergence in communication accommodation theory?",0,[
-     ["Making your speech different from your partner’s, for example to show identity","Right. It can also keep others out."],
+     ["Making your speech different from your partner’s","Right. A speaker may do it to show identity, and it can also keep others out."],
      ["Making your speech more like your partner’s","This is convergence."],
      ["Keeping the same way of speaking","This is maintenance."],
      ["Speaking so slowly that the partner feels talked down to","This is over-accommodation."]]),
@@ -930,11 +930,11 @@ ICA.addUnit({
      ["Choosing plain words","This is a helpful strategy."],
      ["Speaking very slowly and loudly to an adult who understands well","Right. The listener may feel talked down to."],
      ["Spelling a name","This helps with names."],
-     ["Asking the listener to say it back","This is a check."]]),
+     ["Asking the listener to say the plan back in his or her own words","This is a check."]]),
    Q("e6u8-q23","e6u8-l3",3,"Kenji says to Lucía, “Let’s touch base after lunch.” Lucía looks puzzled. What is the best repair?",2,[
      ["Say it again, louder","Volume does not change the meaning."],
-     ["Say, “You do not know this idiom?”","This blames the listener."],
-     ["Say, “Let’s talk after lunch,” and ask, “Is two o’clock good?”","Right. Plain words and a check close the repair."],
+     ["Say, “You do not know this idiom? It is very common.”","This blames the listener."],
+     ["Say, “Let’s talk after lunch,” and check the time.","Right. For example, “Is two o’clock good?” Plain words and a check close the repair."],
      ["Say nothing and leave","Silence leaves the plan unclear."]]),
    Q("e6u8-q24","e6u8-l3",3,"A speaker uses fast talk, slang and local jokes with a visitor who learned English at school. The visitor misses most of it. Which term fits?",3,[
      ["Convergence","Convergence means moving toward the partner’s speech."],
@@ -942,20 +942,20 @@ ICA.addUnit({
      ["Maintenance with no problem","Keeping the same style can be fine when the listener follows, but here the listener did not."],
      ["Under-accommodation","Right. The speaker did not adjust to what the listener needed."]]),
    Q("e6u8-q25","e6u8-l3",2,"What do Smith and Rafiqzad (1979) and Bent and Bradlow (2003) suggest?",0,[
-     ["Being a first-language speaker does not decide how easy a person is to understand","Right. Care, experience and the listener also matter."],
+     ["First-language speakers are not always the easiest to understand","Right. Being a first-language speaker does not decide how easy a person is to understand. Care, experience and the listener also matter."],
      ["First-language speakers are always the hardest to understand","The research does not say this."],
      ["First-language speakers are always the easiest to understand","The research does not say this."],
-     ["Listeners do not need to hear a speaker before they understand","Experience with a speaker helps."]]),
+     ["Listeners do not need to hear a speaker before they understand every word","Experience with a speaker helps."]]),
    Q("e6u8-q26","e6u8-l3",3,"Priya and Dmitri both work in a country where neither of them has the local language as a first language. They talk in the local language. Which statement is right?",1,[
      ["Accommodation strategies work only in English","The same strategies help in any shared language."],
-     ["Short sentences, a gesture and a check question can help them in the local language too","Right. The lesson’s ideas apply to any shared language."],
-     ["They need a first-language speaker to join every talk","They can understand each other without one."],
+     ["Short sentences, a gesture and a check can help them too","Right. The lesson’s ideas apply to any shared language."],
+     ["They need a first-language speaker to join every talk at work","They can understand each other without one."],
      ["They must not ask questions","Questions are normal and useful."]]),
    Q("e6u8-q27","e6u8-l3",3,"Why is “Do you understand?” a weak check?",2,[
      ["Because it is rude in every language","It is not rude in every language."],
      ["Because it has no verb","It has a verb."],
-     ["Because many people say *yes* even when they are not sure, so the answer does not show understanding","Right. A question that needs an answer is better."],
-     ["Because first-language speakers never answer it","They can answer it."]]),
+     ["Because many people say *yes* even when they are not sure","Right. So the answer does not show understanding. A question that needs an answer is better."],
+     ["Because first-language speakers never answer it with a clear yes or no","They can answer it."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u8-q28","e6u8-l4",1,"When was ASEAN founded?",1,[
      ["20 November 2007","This is the date on which the Charter was signed."],
@@ -968,9 +968,9 @@ ICA.addUnit({
      ["Article 24","The Charter names the working language in Article 34."],
      ["Article 34","Right. It says that the working language of ASEAN is English."]]),
    Q("e6u8-q30","e6u8-l4",2,"What is the difference between a working language and an official language?",0,[
-     ["A working language is what an organization uses for daily work. An official language is what a government uses for laws, courts and public services.","Right. The two terms name different jobs."],
+     ["A working language is for an organization, and an official language is for a government.","Right. An organization uses a working language for daily work. A government uses an official language for laws, courts and public services."],
      ["They are the same thing","They name different jobs."],
-     ["A working language is always a first language","It can be anyone’s additional language."],
+     ["A working language is always the first language of the people who use it every day at work","It can be anyone’s additional language."],
      ["An official language is used only in schools","It is used in laws, courts and public services."]]),
    Q("e6u8-q31","e6u8-l4",1,"Which country joined ASEAN on 26 October 2025?",2,[
      ["Brunei","Brunei joined in 1984."],
@@ -979,13 +979,13 @@ ICA.addUnit({
      ["Vietnam","Vietnam joined in 1995."]]),
    Q("e6u8-q32","e6u8-l4",2,"Which statement about Hong Kong is correct?",1,[
      ["Britain received it in 1997","1997 is the year in which control returned to China."],
-     ["Britain received Hong Kong Island in 1842, and control returned to China on 1 July 1997","Right. The Basic Law lets English be used as an official language beside Chinese."],
+     ["Britain received the island in 1842, and China took back control in 1997.","Right. Control returned on 1 July 1997. The Basic Law lets English be used as an official language beside Chinese."],
      ["It was never a British colony","It was a British colony."],
-     ["English is the only official language","Chinese and English are both used."]]),
+     ["English is the only official language, as it has been since the colonial period","Chinese and English are both used."]]),
    Q("e6u8-q33","e6u8-l4",2,"What is the main idea of Kirkpatrick’s (2010) multilingual model?",2,[
      ["Learners should copy a first-language accent","The model proposes a different goal."],
-     ["Learners should stop using their own languages","The model asks learners to keep them."],
-     ["Learners should aim to be skilled multilingual speakers of English","Right. Local multilingual teachers can be good models."],
+     ["Learners should stop using their own languages in English lessons","The model asks learners to keep them."],
+     ["Learners should aim to be skilled multilingual speakers","Right. Local multilingual teachers can be good models."],
      ["English should not be taught in Asia","The model is about how to teach it."]]),
    Q("e6u8-q34","e6u8-l4",3,"Mei reads that a country will start English in grade 1 next year. What should she check before she judges the policy?",3,[
      ["Nothing, because an announcement is the same as a classroom","A policy on paper is not the same as a policy in a classroom."],
@@ -993,26 +993,26 @@ ICA.addUnit({
      ["Whether all children are in the capital","This does not show how the policy works."],
      ["Whether there are trained teachers, books and time for the new lessons","Right. These decide what happens in school."]]),
    Q("e6u8-q35","e6u8-l4",3,"A student says, “English in Asia is all the same.” What is the best reply?",0,[
-     ["Places differ in history, law and school policy. Hong Kong, Singapore, Japan and Thailand have different situations.","Right. A single statement about Asia would be wrong for most places."],
-     ["Yes. Asia has one history of English.","Places have different histories."],
+     ["Places differ in history, law and school policy.","Right. Hong Kong, Singapore, Japan and Thailand have different situations. A single statement about Asia would be wrong for most places."],
+     ["Yes. Asia has one history of English, from British rule in every country.","Places have different histories."],
      ["No. English is not used in Asia.","English is used in many ways in Asia."],
      ["Only Hong Kong uses English.","English is used in many places."]]),
    Q("e6u8-q36","e6u8-l4",3,"A delegate from Thailand and a delegate from Vietnam discuss a plan in English at an ASEAN meeting. How is the talk best described?",1,[
-     ["As British English","Nothing shows that either follows one variety."],
-     ["As ELF talk, because neither shares a first language with the other and English is their working language","Right. This is a clear case."],
+     ["As British English, because English first came to the region from Britain","Nothing shows that either follows one variety."],
+     ["As ELF talk between speakers with different first languages","Right. English is their working language, and neither shares a first language with the other. This is a clear case."],
      ["As a mistake","Using a shared language is not a mistake."],
      ["As over-accommodation","Nothing in the description shows this."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u8-q37","e6u8-l5",1,"What is a gairaigo?",2,[
-     ["A mistake in English","Gairaigo are regular words of Japanese."],
+     ["A mistake that Japanese learners make in English","Gairaigo are regular words of Japanese."],
      ["A school exam","It names a kind of word."],
-     ["A Japanese word that was taken from another language, most often English","Right. Most are written in katakana."],
+     ["A Japanese word taken from another language","Right. Most come from English, and most are written in katakana."],
      ["A kind of grammar","It names words, not grammar."]]),
    Q("e6u8-q38","e6u8-l5",1,"What has changed in Japanese elementary schools since 2020?",0,[
-     ["English is a formal subject in grades 5 and 6, and foreign language activities start in grade 3","Right. Foreign language activities in grades 5 and 6 began in 2011."],
+     ["English became a formal subject in grades 5 and 6.","Right. Foreign language activities now start in grade 3. Activities in grades 5 and 6 began in 2011."],
      ["English was banned","English became more important, not banned."],
      ["Elementary schools stopped teaching Japanese","This did not happen."],
-     ["English became the language of all lessons","English is a subject, not the language of all lessons."]]),
+     ["English became the language of all lessons in every grade","English is a subject, not the language of all lessons."]]),
    Q("e6u8-q39","e6u8-l5",2,"Which Japanese word has its own meaning that differs from the English word that it comes from?",1,[
      ["ホテル (*hoteru*)","It is close to *hotel*."],
      ["マンション (*manshon*)","Right. It means an apartment building, and an English *mansion* is a very large house."],
@@ -1029,9 +1029,9 @@ ICA.addUnit({
      ["Say *outlet* or *socket*, and point at the wall","Right. The word is Japanese, and the plain English word solves the problem."],
      ["Stop speaking English","A word problem does not need silence."]]),
    Q("e6u8-q42","e6u8-l5",3,"Mariya, a student of English interpreting, is nervous about speaking English with a visitor. Which plan is the most useful?",2,[
-     ["Wait until she can sound like a first-language speaker","This goal is not needed for understanding."],
+     ["Wait until she can sound like a first-language speaker of English","This goal is not needed for understanding."],
      ["Say nothing and let the visitor lead","This avoids the conversation."],
-     ["Choose the main point first, write two or three short sentences, keep a repair phrase ready and allow pauses","Right. The plan gives her something to do."],
+     ["Plan the main point, a few short sentences and a repair phrase","Right. She can also decide that pauses are allowed. The plan gives her something to do."],
      ["Speak as fast as possible","Speed does not help understanding."]]),
    Q("e6u8-q43","e6u8-l5",2,"In Kachru’s model, which circle includes Japan?",1,[
      ["The inner circle","The inner circle includes countries such as the US and the UK."],
@@ -1039,14 +1039,14 @@ ICA.addUnit({
      ["The outer circle","The outer circle includes countries with a colonial history of English."],
      ["No circle","Kachru’s model includes Japan in the expanding circle."]]),
    Q("e6u8-q44","e6u8-l5",3,"A classmate listens to the lab and says, “I heard that the speakers from Japan all sound the same.” What is the best reply?",3,[
-     ["“Yes. A first language fixes every sound.”","Experience and practice also matter."],
+     ["“Yes. A first language fixes every sound, so they must sound the same.”","Experience and practice also matter."],
      ["“No. Japan has no speakers of English.”","Many people in Japan use English."],
      ["“You should rank them.”","This course does not rank speakers."],
-     ["“One speaker is one person. Compare what you heard in each recording and say what you cannot know.”","Right. A careful claim reports the evidence and the limit."]]),
+     ["“One speaker is one person, so compare each recording.”","Right. Say what you heard in each recording and what you cannot know. A careful claim reports the evidence and the limit."]]),
    Q("e6u8-q45","e6u8-l5",3,"Hana writes, “The Tokyo speaker with two months in the US must be better than the Osaka speaker who never lived abroad.” What is wrong?",0,[
-     ["A reading of one text cannot show who is better, and the course does not rank speakers. Understanding each other is the goal.","Right. Describe what you hear and add the limit."],
+     ["One reading cannot show who is better, and we do not rank.","Right. Understanding each other is the goal. Describe what you hear and add the limit."],
      ["Nothing is wrong.","The claim ranks speakers on weak evidence."],
-     ["Two months in the US is too short to count.","The length of time is not the problem."],
+     ["Two months in the US is too short to count, so the Osaka speaker is better.","The length of time is not the problem. The claim still ranks speakers."],
      ["Nobody can live abroad.","This is not true, and it is not the point."]])
   ]
 });

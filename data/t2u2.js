@@ -1,7 +1,7 @@
 /* Track 2 · Unit 2 · Structuring pages with HTML */
 ICA.addUnit({
   id:"t2u2", track:"t2", n:2, title:"Structuring pages with HTML", icon:"🧱",
-  blurb:"How HTML really works, in eleven short lessons with practice that works on a phone. You learn elements, tags and attributes, and the skeleton every page needs. You learn the elements that give text, links, images, tables and forms their meaning. Then you check your page with a validator, so that browsers, search engines and screen readers all understand it.",
+  blurb:"How HTML really works, in eleven short lessons with practice in the Web Lab. You learn elements, tags and attributes, and the skeleton every page needs. You learn the elements that give text, links, images, tables and forms their meaning. Then you check your page with a validator, so that browsers, search engines and screen readers all understand it.",
   goals:[
     "Read and write HTML elements with correct nesting, quoted attributes, comments and character references, and predict what a browser does with mistakes",
     "Build a complete page skeleton with a doctype, a language, a character set, a viewport and a title, and explain what each part is for",
@@ -111,7 +111,7 @@ ICA.addUnit({
         "Open **Fix it: tangled tags** (the Practice link below). Press **Check** before you change anything, and read the **HTML · line** messages.",
         "Fix the order of `</strong>` and `</em>` on line 1: last opened, first closed. (`<em>` marks stressed words, shown in italics. Lesson 5 explains it.)",
         "Add the missing `</p>` at the end of line 1.",
-        "Press **Check** again until every check is ticked and you see “✓”."
+        "Press **Check** again until every check passes and you see “✓”."
       ]},
       {lab:"wl-fix-nesting", t:"Challenge: Fix it: tangled tags"}
     ]},
@@ -530,7 +530,7 @@ ICA.addUnit({
       {ol:[
         "Open **Heading levels** (the Practice link below).",
         "Replace each whole `<p><b>…</b></p>` line with a real heading: **Banana Bread** becomes an `<h1>`, and **Ingredients** and **Method** become `<h2>` headings.",
-        "Press **Check**. You should see “✓” and five green ticks."
+        "Press **Check**. You should see “✓” and five green check marks."
       ]},
       {lab:"wl-headings", t:"Challenge: Heading levels"},
       {h:"Your turn 2"},
@@ -560,8 +560,8 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Two short Web Lab challenges. In each, press **Check** when you think you’re done, and read any message.",
       {ol:[
-        "Open **A bulleted list** (the first Practice link below). Turn the three packing notes into a `<ul>` with one `<li>` for each item, and delete the typed dashes and `<br>`s. Check: “✓” and four ticks.",
-        "Open **Numbered steps** (the second Practice link). The steps are in a `<ul>`, but their order matters. Change the opening and the closing tag to `ol`. Check: “✓” and four ticks."
+        "Open **A bulleted list** (the first Practice link below). Turn the three packing notes into a `<ul>` with one `<li>` for each item, and delete the typed dashes and `<br>`s. Check: “✓” and four check marks.",
+        "Open **Numbered steps** (the second Practice link). The steps are in a `<ul>`, but their order matters. Change the opening and the closing tag to `ol`. Check: “✓” and four check marks."
       ]},
       {lab:"wl-list", t:"Challenge: A bulleted list"},
       {lab:"wl-ol", t:"Challenge: Numbered steps"},
@@ -1077,7 +1077,7 @@ ICA.addUnit({
       {ol:[
         "Open **Page landmarks** (the Practice link below).",
         "Change `<div class=\"top\">` to `<header>` and its closing `</div>` to `</header>`. Do the same for the links (`<nav>`), the middle part (`<main>`) and the bottom part (`<footer>`). Change both tags each time.",
-        "Press **Check**. You should see “✓” and five green ticks. If a message says the order is wrong, check that each closing tag comes before the next opening tag."
+        "Press **Check**. You should see “✓” and five green check marks. If a message says the order is wrong, check that each closing tag comes before the next opening tag."
       ]},
       {lab:"wl-semantic", t:"Challenge: Page landmarks"}
     ]},
@@ -1198,7 +1198,7 @@ ICA.addUnit({
         "Open **A data table** (the Practice link below).",
         "Change the two cells of the first row, **Day** and **Hours**, from `<td>` to `<th>` (both tags of each).",
         "Add a third row: `<tr><td>Sunday</td><td>Closed</td></tr>`, before `</table>`.",
-        "Press **Check**. You should see “✓” and three green ticks."
+        "Press **Check**. You should see “✓” and three green check marks."
       ]},
       {lab:"wl-table", t:"Challenge: A data table"},
       {h:"Your turn 3"},
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **A labeled form field** (the Practice link below). Inside `<form>`, type the label, the input and the button from the first box in this lesson, but make the label say **Email** and the button say **Join**.",
         "In the Preview, tap the word **Email**. The cursor should jump into the box: the label is connected.",
-        "Press **Check**. You should see “✓” and four green ticks."
+        "Press **Check**. You should see “✓” and four green check marks."
       ]},
       {lab:"wl-form", t:"Challenge: A labeled form field"}
     ]},
@@ -1311,7 +1311,7 @@ ICA.addUnit({
         ["`tel`","Phone numbers","A number keypad on phones; no format checking"],
         ["`number`","Amounts, such as tickets","Number entry, with `min` and `max` limits"],
         ["`date`","Dates","A date picker, in the visitor’s own format"],
-        ["`checkbox`","Yes/no choices, or choosing several","A box to check"],
+        ["`checkbox`","Yes-or-no choices, or choosing several","A box to check"],
         ["`radio`","Choosing one from a few","Round buttons; give them all the same `name`"]
       ]},
       "Radio buttons work as a group. All the buttons in a group share the same `name`, so choosing one clears the others. Each button still has its own `id` and its own label:",
@@ -1352,7 +1352,7 @@ ICA.addUnit({
       ["Cell phone number","type=\"tel\"","Phones show a number keypad. Formats differ by country, so the browser doesn’t check it."],
       ["Number of tickets (1 to 6)","type=\"number\"","With `min=\"1\" max=\"6\"`, the browser checks the range."],
       ["Workshop date","type=\"date\"","A date picker, shown in the visitor’s own date format."],
-      ["“I agree to the hall rules”","type=\"checkbox\"","A yes/no choice is a checkbox. Add `required` if it must be checked."]
+      ["“I agree to the hall rules”","type=\"checkbox\"","A yes-or-no choice is a checkbox. Add `required` if it must be checked."]
     ]}
    ],
    apply:{intro:"Build a small form for something real, and check every label.", tasks:[
@@ -1493,7 +1493,7 @@ ICA.addUnit({
        chromeos:["Read only your headings, then only your link texts: do they make sense alone?","Open the page in Chrome and press [[kbd:Tab]] again and again: can you reach every link and field, and see where you are?","Press [[kbd:Ctrl]] + [[kbd:+]] until Chrome shows 200%: is everything still readable?"],
        phone:["Read only your headings, then only your link texts: do they make sense alone?","In the Web Lab Preview, tap each form label and check that it reaches its field.","The keyboard and zoom checks need a page opened in a browser of its own. Do them on a computer, or after you publish a page in Unit 5."]
      }, write:"What did your check find, and what did you change?"}
-   ], proof:"A page of your own with a “no errors” result from the W3C validator, and notes from your five-minute check."},
+   ], proof:"A page of your own with a “no errors” result from the W3C validator, and notes from your quick check."},
    read:[
      {book:"mdn", where:"Structuring content with HTML → “Debugging HTML”"}
    ]
@@ -1995,7 +1995,7 @@ ICA.addUnit({
      {t:"`<title>Opening hours · Riverside Café</title>`", ok:true, why:"Specific, with the most specific part first, so it’s still clear when a tab cuts it short."},
      {t:"`<title>Home</title>`", why:"“Home” doesn’t say what the page is, and many sites use it."},
      {t:"`<title>Page 2</title>`", why:"A number tells people nothing about the content."},
-     {t:"`<title>Welcome to our website!</title>`", why:"Friendly, but it doesn’t say which page this is or whose site it is, and many sites use the same words."}
+     {t:"`<title>Welcome to our website, and enjoy your visit!</title>`", why:"Friendly, but it doesn’t say which page this is or whose site it is, and many sites use the same words."}
    ]},
    {id:"t2u2-q14", lesson:"t2u2-l2", level:2, q:"Hana’s page is in Japanese. Which opening tag is right?", options:[
      {t:"`<html lang=\"ja\">`", ok:true, why:"`ja` is the language code for Japanese. Screen readers, translation tools and search engines use it."},
@@ -2102,8 +2102,8 @@ ICA.addUnit({
      {t:"`<q>WCAG</q>`", why:"`<q>` is for a short quotation, and it would add quotation marks around the word."}
    ]},
    {id:"t2u2-q53", lesson:"t2u2-l7", level:2, q:"Kemi’s event page says `Doors open: <time datetime=\"2026-10-03\">3 October</time>`. What does `datetime` add?", options:[
-     {t:"A version of the date that software, such as a calendar, can read without guessing", ok:true, why:"The page still shows “3 October”. `datetime` gives software the exact date, written year, month, day."},
-     {t:"It shows the date in each visitor’s own format", why:"The attribute isn’t displayed at all. Visitors see the text between the tags."},
+     {t:"A version of the date that software, such as a calendar, can read", ok:true, why:"The page still shows “3 October”. `datetime` gives software the exact date, written year, month, day."},
+     {t:"It shows the date in each visitor’s own local date format and language", why:"The attribute isn’t displayed at all. Visitors see the text between the tags."},
      {t:"It makes the date bold", why:"`<time>` doesn’t change the look; it adds meaning for software."},
      {t:"It counts down to the event", why:"HTML alone can’t count. `datetime` is only a label for software."}
    ]},
@@ -2134,7 +2134,7 @@ ICA.addUnit({
    ]},
    {id:"t2u2-q54", lesson:"t2u2-l4", level:2, q:"Priya writes `<a href=\"www.example.org\">Our partner</a>`. The link breaks. Why?", options:[
      {t:"Without `https://`, the browser treats it as a path on her own site", ok:true, why:"An address without a scheme is relative. The browser looks for a folder or file called www.example.org on Priya’s site. Write `https://www.example.org`."},
-     {t:"The link text must be the same as the address", why:"Link text should say where the link goes, in words. It doesn’t have to match the address."},
+     {t:"The link text must be exactly the same as the web address it points to", why:"Link text should say where the link goes, in words. It doesn’t have to match the address."},
      {t:"Addresses that start with www need `mailto:`", why:"`mailto:` is only for email addresses."},
      {t:"Links to other sites need `target=\"_blank\"`", why:"New tabs are optional, and usually best avoided. The missing `https://` is the problem."}
    ]},
@@ -2208,7 +2208,7 @@ ICA.addUnit({
    ]},
    {id:"t2u2-q59", lesson:"t2u2-l5", level:2, q:"How do region elements such as `<header>`, `<main>` and `<footer>` change the way a page looks?", options:[
      {t:"Hardly at all: their value is in what they tell software", ok:true, why:"They look like plain boxes. Screen readers use them as landmarks, and CSS can style them later."},
-     {t:"They add colored boxes around each region", why:"Browsers add no colors or borders for them. CSS does that, if you want it."},
+     {t:"They add colored boxes and borders around each region of the page", why:"Browsers add no colors or borders for them. CSS does that, if you want it."},
      {t:"They make the text in each region larger", why:"Text size comes from the elements inside, such as headings, and from CSS."},
      {t:"They hide the header and footer on phones", why:"Nothing is hidden. They only mark what each region is."}
    ]},
@@ -2296,14 +2296,14 @@ ICA.addUnit({
    {id:"t2u2-q44", lesson:"t2u2-l11", level:2, q:"Ana pastes her page into the validator and gets 14 errors. She fixes only the first one, an unclosed `<p>`, and checks again. Now there are 3. Why did so many disappear?", options:[
      {t:"Many later messages were caused by that one early mistake", ok:true, why:"One unclosed element can confuse everything after it, so it causes a chain of messages. That’s why you fix the first error first."},
      {t:"The validator only shows a few errors at a time", why:"It lists every error it finds in the code you paste."},
-     {t:"The validator stopped checking after the first fix", why:"It checks the whole page every time you press Check."},
+     {t:"The validator stopped checking the page after the first fix was made", why:"It checks the whole page every time you press Check."},
      {t:"Her browser fixed the other errors", why:"The validator checks the code you paste. The browser isn’t involved, and its repairs never change your file."}
    ]},
    {id:"t2u2-q45", lesson:"t2u2-l11", level:2, q:"Which of these problems does the W3C validator report?", options:[
      {t:"An `<h2>` followed straight away by an `<h4>`", ok:true, why:"Skipping a heading level going down is reported as an error."},
      {t:"`alt=\"photo\"` on a photo of a cake", why:"The alt attribute is there, so the code follows the rules. Judging whether it is useful takes a person."},
      {t:"A link whose text is “click here”", why:"The code is valid. Whether link text makes sense is a human check."},
-     {t:"Headings that don’t describe their sections", why:"A validator can’t judge what words mean. Reading the headings as a table of contents is a human check."}
+     {t:"Headings that don’t describe the sections that come after them", why:"A validator can’t judge what words mean. Reading the headings as a table of contents is a human check."}
    ]},
    {id:"t2u2-q67", lesson:"t2u2-l11", level:1, q:"What should you paste into the validator’s **Validate by Direct Input** box?", options:[
      {t:"The whole page, from the doctype to `</html>`", ok:true, why:"The validator needs the complete page to check things like the doctype and the title."},
@@ -2315,9 +2315,9 @@ ICA.addUnit({
      {t:"It’s advice: read it, but the code doesn’t break a rule", ok:true, why:"Errors break the rules of HTML. Warnings and Info notes point out things worth a look."},
      {t:"The page won’t open in browsers", why:"Even pages with errors open in browsers; browsers repair what they can."},
      {t:"It means the same as an error", why:"The validator uses different labels on purpose. Only errors break the rules."},
-     {t:"The validator couldn’t read the page", why:"Then it couldn’t list anything. A warning is about one part of your code."}
+     {t:"The validator couldn’t read the page, so it gave up checking", why:"Then it couldn’t list anything. A warning is about one part of your code."}
    ]},
-   {id:"t2u2-q69", lesson:"t2u2-l11", level:1, q:"Why does the five-minute check include pressing the Tab key again and again on a computer?", options:[
+   {id:"t2u2-q69", lesson:"t2u2-l11", level:1, q:"Why does the quick check in this lesson include pressing the Tab key again and again on a computer?", options:[
      {t:"To check that people who use a keyboard can reach every link and field", ok:true, why:"Many people can’t use a mouse or a touch screen. Tab moves from one link or field to the next, so you can check that nothing is out of reach."},
      {t:"To check the spelling of the page", why:"Tab moves between links and fields; it doesn’t check spelling."},
      {t:"To send the page to the validator", why:"The validator needs the code pasted in or an address."},

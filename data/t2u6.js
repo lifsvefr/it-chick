@@ -2026,7 +2026,7 @@ ICA.addUnit({
    ]},
    {id:"t2u6-q52", lesson:"t2u6-l3", level:2, q:"In an empty folder, what does `mkdir -p a/b/c` do in bash?", options:[
      {t:"Makes `a`, then `b` inside it, then `c` inside that", ok:true, why:"`-p` (parents) makes every missing folder in the path."},
-     {t:"Makes three folders side by side: a, b and c", why:"That would be `mkdir a b c`. The slashes put each folder inside the one before."},
+     {t:"Makes three separate folders side by side, called a, b and c", why:"That would be `mkdir a b c`. The slashes put each folder inside the one before."},
      {t:"Fails, because `a` doesn’t exist", why:"Without `-p` it would fail. `-p` is there to make the missing folders."},
      {t:"Makes an empty file called `c`", why:"`mkdir` makes folders, never files."}
    ]},
@@ -2034,7 +2034,7 @@ ICA.addUnit({
      {t:"They stay as they were; only the file’s time changes", ok:true, why:"For a file that exists, `touch` only updates its “last changed” time."},
      {t:"They are deleted, and the file is empty", why:"That’s what `echo … > notes.txt` can do. `touch` never removes contents."},
      {t:"A blank line is added at the end", why:"`touch` doesn’t write anything into the file."},
-     {t:"`touch` refuses, because the file exists", why:"`touch` works on existing files; that was its first job."}
+     {t:"`touch` refuses, because a file with that name already exists", why:"`touch` works on existing files; that was its first job."}
    ]},
    {id:"t2u6-q54", lesson:"t2u6-l3", level:1, q:"In PowerShell, which command makes an empty file called `todo.txt`?", options:[
      {t:"`New-Item todo.txt -ItemType File`", ok:true, why:"PowerShell has no `touch`; `New-Item` with `-ItemType File` makes the file."},
@@ -2052,7 +2052,7 @@ ICA.addUnit({
      {t:"Prints notes.txt, then todo.txt, one after the other", ok:true, why:"`cat` prints each file it is given, in order. That’s where its name, from “concatenate”, comes from."},
      {t:"Copies notes.txt into todo.txt", why:"That would be `cp notes.txt todo.txt`. `cat` only prints."},
      {t:"Joins the two files into a new file", why:"Nothing is saved unless you add `>` and a new file name."},
-     {t:"Gives an error, because cat takes only one file", why:"`cat` takes any number of files."}
+     {t:"Gives an error, because `cat` can take only one file at a time", why:"`cat` takes any number of files."}
    ]},
    {id:"t2u6-q57", lesson:"t2u6-l8", level:2, q:"In bash, there is a folder `drafts` but no `old-drafts`. What does `mv drafts old-drafts` do?", options:[
      {t:"Renames the folder to `old-drafts`, with everything inside it", ok:true, why:"`mv` works on folders without any flag. A new name means a rename."},

@@ -8,7 +8,7 @@ ICA.addCapstone({
   blurb:"Check one real digital setup for security, privacy, backups, accessibility and AI use, then write a short report and a setup guide someone else could follow.",
   after:["t1u2", "t1u3", "t1u5", "t1u7", "t1u8", "t1u12"],
   brief:[
-    "In this project you look carefully at one real digital setup and make it safer and easier to live with. You check five areas: **security** (passwords, two-step verification, updates, locks), **privacy** (checkups, location, permissions, ads), **files and backups** (where things live, what’s backed up, whether a restore works), **accessibility** (whether the devices and shared files work for the people who use them) and **AI use** (which AI features are on, what they can see, how their answers get checked). You end with a short report and a **setup guide**: a few written routines that someone could follow without you.",
+    "In this project you look carefully at one real digital setup and make it safer and easier to live with. You check five areas: **security** (passwords, two-step verification, updates, locks), **privacy** (checkups, location, permissions, ads), **files and backups** (where files are kept, what’s backed up, whether a restore works), **accessibility** (whether the devices and shared files work for the people who use them) and **AI use** (which AI features are on, what they can see, how their answers get checked). You end with a short report and a **setup guide**: a few written routines that someone could follow without you.",
     "Choose whose setup you audit. **Your own** works for everyone. **A household**, such as a parent’s phone or a shared family computer, works if every person agrees and sits with you while you look at their things. **A small group**, such as a club, a community garden or a two-person business, works with the permission of the person responsible. Choose a reader too: the person whose setup it is, someone who might take over one day (a partner, an adult child, the next club secretary), or simply you in a year’s time.",
     "This matters because most problems people meet are ordinary: a reused password, a phone with no backup, recovery codes nobody can find, a shared link open to anyone, an AI feature that sees more than anyone meant. The habits from this track stop most of them, but only once someone checks what is really switched on and writes it down.",
     "Stay within these limits. You **look and record**; you change nothing on another person’s device or account unless they are with you and agree. Use only free tools you already have: the built-in settings and checkups, a free password manager, and a free document app (Google Docs, Word for the web, LibreOffice Writer or Pages). Don’t pay for anything, factory reset anything, or change a router you don’t look after. Optionally, add a sixth area of your choice: your home network (Unit 4) or digital wellbeing (Unit 5, Lesson 5).",
@@ -27,7 +27,7 @@ ICA.addCapstone({
      write:"Whose setup, who agreed, the devices (model and version) and the accounts by role. No passwords or addresses."},
     {t:"Audit security and privacy", units:["t1u3", "t1u5", "t1u1"],
      how:[
-      "For each account on your list, check and record: password unique and kept in a password manager? Two-step verification or a passkey on? Recovery codes reachable without the phone? (Unit 3, Lessons 3 to 6.)",
+      "For each account on your list, check and record three things. Is the password unique and kept in a password manager? Is two-step verification or a passkey turned on? Can you reach the recovery codes without the phone? (Unit 3, Lessons 3 to 6.)",
       "Run each main account’s security checkup and privacy checkup (Unit 3, Lesson 1; Unit 5, Lesson 2). Note anything unfamiliar, such as an old device or a recovery number that isn’t yours.",
       "For each device, check: automatic updates, built-in protection, screen lock and encryption (Unit 3, Lessons 9 and 10).",
       "Review location access, app permissions and ad personalization on the main phone (Unit 1, Lesson 4; Unit 5, Lesson 2).",
@@ -36,7 +36,7 @@ ICA.addCapstone({
      write:"Your findings table in short form: item, result, date. Count your Gaps."},
     {t:"Audit files, backups and recovery", units:["t1u2", "t1u7"],
      how:[
-      "Map where the important files live: on the device, synced to a cloud, or online-only (Unit 2, Lesson 7). Name the folders, not their contents.",
+      "Map where the important files are kept: on the device, synced to a cloud, or online-only (Unit 2, Lesson 7). Name the folders, not their contents.",
       "Count the copies of the most precious files against the {{rule-321|3-2-1 rule}} (Unit 2, Lesson 9). Remember that sync is not a backup: a deletion syncs too.",
       "Do a {{restore-test|restore test}}: bring back one file from a backup, open it, and write down the date and how long it took.",
       "Review who can open two shared files or folders, and narrow any “anyone with the link” share that doesn’t need it (Unit 2, Lesson 4).",
@@ -57,7 +57,7 @@ ICA.addCapstone({
       "Write the **Findings** section area by area. For each Gap, say what could go wrong in plain words (“if this phone is lost, the photos since March are gone”).",
       "Turn the Gaps into an **Action plan** of 5–10 actions, ranked by harm and effort: the main email account first, quick fixes next, bigger jobs last. Give each action an owner and a target date.",
       "Fix the three most urgent actions now, with the owner present, and mark them done with the date.",
-      "Write the **Setup guide**: 3–4 routines as numbered steps that name the real device and menus. Good choices: a monthly 15-minute check, the backup and restore test, the {{incident-response|first-hour plan}} after a hack, and setting up a new phone.",
+      "Write the **Setup guide**: 3–4 routines as numbered steps that name the real device and menus. Good choices: a short monthly check, the backup and restore test, the {{incident-response|first-hour plan}} after a hack, and setting up a new phone.",
       "Write the **Summary** last: four or five sentences a busy reader could stop after. Use styles, real lists and a table with a header row (Unit 8, Lessons 1 and 3)."
      ],
      write:"Your top three actions and their dates, and the names of the routines in your guide."},
@@ -78,7 +78,7 @@ ICA.addCapstone({
       "Give the reader their copy safely: in person, printed, or as a shared file set to view only for that one person (Unit 11, Lesson 4). Don’t post it publicly.",
       "Add a calendar reminder to repeat the audit in six months and to run the monthly check (Unit 11, Lesson 3). Then score yourself with the rubric below."
      ],
-     write:"Where the final PDF lives, who received it and how, and the date of the next audit."}
+     write:"Where the final PDF is saved, who received it and how, and the date of the next audit."}
   ],
   rubric:[
     {c:"Scope and reader", d:"The first page says whose setup was audited, who agreed, the date, the devices and accounts (by role) and who the report is for."},
@@ -166,7 +166,7 @@ ICA.addCapstone({
       "Make a backup: download each repository as a ZIP and keep it in a second place (Unit 5, Lesson 5).",
       "Add calendar reminders to check links and dates every month and to re-run the tests and checks every three months (Unit 5, Lesson 5). Then score yourself with the rubric below."
      ],
-     write:"Your reflection, or where it lives, and the date you finished."}
+     write:"Your reflection, or where it is saved, and the date you finished."}
   ],
   rubric:[
     {c:"Purpose and reader", d:"The home page and the README each say in their first two sentences what the project does and who it’s for, and every must-have from your plan works."},
@@ -255,7 +255,7 @@ ICA.addCapstone({
         "Keep a copy in two places, with the raw data still untouched. If you want it public, a GitHub repository or Posit Connect Cloud can host it (Connect Cloud’s free plan shares documents publicly; Quarto Pub stops taking new work at the end of 2026; checked November 2026). Only share what the license allows.",
         "Add it to your portfolio with a two-line description: the question, the data, and what you found."
       ],
-      write:"Files in my final folder… Where it lives (and the backup)… License for my own work… Two-line portfolio description…" }
+      write:"Files in my final folder… Where it is saved (and the backup)… License for my own work… Two-line portfolio description…" }
   ],
   rubric:[
     { c:"Question and scope", d:"The report opens with one answerable question that names what is measured, for whom or where, and when, and the summary answers that question, not a different one." },
@@ -290,7 +290,7 @@ ICA.addCapstone({
         "Write one aim and two or three objectives that together would answer the question.",
         "Treat the question as a draft: the literature may change it. Keep a short change log from now on."
       ],
-      write:"My reader and what they decide… What I have access to… Topic → narrower → my question… Question type (and PICO, if it fits)… FINER check… Aim… Objectives…" },
+      write:"My reader and what they decide… What I have access to… My topic, a narrower topic, and then my question… Question type (and PICO, if it fits)… FINER check… Aim… Objectives…" },
     { t:"Search systematically, and log it", units:["t4u2","t4u5","t4u1"],
       how:[
         "Build a concept table (each concept with synonyms and related terms) and combine it into one search string with Boolean operators, phrases and truncation.",
@@ -299,7 +299,7 @@ ICA.addCapstone({
         "Chase citations from your two best papers: three backward (their references) and three forward (later papers citing them). Set one search alert.",
         "Get full texts legally: open access copies, Unpaywall, institutional repositories, your library or interlibrary loan, or a polite email to the author. Shadow libraries infringe copyright: don’t use them."
       ],
-      write:"Search string… Tool 1: date, filters, hits… Tool 2: date, filters, hits… Inclusion criteria… Counts: found → screened → full text → included… Exclusion reasons… Papers found by citation chasing…" },
+      write:"Search string… Tool 1: date, filters, hits… Tool 2: date, filters, hits… Inclusion criteria… Counts: how many I found, screened, read in full and included… Exclusion reasons… Papers found by citation chasing…" },
     { t:"Collect, check and annotate in Zotero", units:["t4u4","t4u3","t4u1"],
       how:[
         "Make a Zotero collection for the project. Add each source with the Connector, or by DOI or ISBN with **Add Item(s) by Identifier**, and attach the legal PDF or link.",

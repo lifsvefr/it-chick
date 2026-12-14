@@ -32,7 +32,7 @@ ICA.addUnit({
       {lead:"This unit is about explaining: telling other people how something works, what something means, or how to do something."},
       "Before you learn anything new, record how you explain today. You will do the same task in lesson 11 and compare the two takes. Read the card, then record once, without practicing first.",
       {lab:"speak", task:"a1u9-l1-s0", t:"Starting recording: explain CityCycle", prompt:"Explain CityCycle to a new neighbor who has never used a shared bike, in about 90 seconds, so that they could use it after hearing you once. Say what it is, the pass and its price, how to unlock, ride and return a bike, and how to know the bike is returned. Use the card. Do it once, without practicing first.", seconds:90, textLabel:"Your card", text:"**CityCycle (an invented service)**\n\n**What it is:** shared bikes for short trips around the city center. There are 40 stations and about 300 bikes.\n\n**The pass:** buy a monthly pass in the CityCycle app or at any public library: $10 a month. Every ride up to 45 minutes is included. Longer rides cost $2 for each extra 15 minutes.\n\n**To unlock:** at a station, scan the code on the bike with the app, or tap your pass card on the reader. The lock opens and a small light turns green.\n\n**To return:** ride to any station. Push the bike into an empty dock until you hear a click. The light turns red, and the app says “Ride ended”. If a station is full, the app shows the nearest one with space.\n\n**Your listener:** a new neighbor who has never used a shared bike.\n\n**Your task (about 90 seconds):** explain what CityCycle is and how to use it, from the pass to returning the bike.", rubric:["My first sentence said what CityCycle is","The steps came in order: pass, unlock, ride, return","I said the price and the 45-minute limit clearly","I said how to know the bike is returned: the click, the red light or the app message","A newcomer could use CityCycle after hearing me once","The explanation took about 90 seconds (75 to 105)"]},
-      "Play your take once. Tick only the points you can really hear. Then keep it and leave it: you will need it in lesson 11."
+      "Play your take once. Check off only the points you can really hear. Then keep it and leave it: you will need it in lesson 11."
     ]},
     {h:"Informing is not persuading", body:[
       {lead:"You explain things every day: directions to a visitor, a new rule at work, how to take a medicine, the rules of a card game."},
@@ -206,7 +206,7 @@ ICA.addUnit({
     ]},
     {h:"Jargon: swap it, define it or skip it", body:[
       "[[jargon|Jargon]] means words that a group uses among themselves and outsiders don’t share. Inside the group it is useful: it is short and exact. Outside the group it blocks understanding. For each term, you have three choices:",
-      {list:["**Swap it** for an everyday word, if the listener won’t need the term again. “ETA” → “when it will arrive”.","**Define it once,** in plain words, if the listener will need it later, for example to read a form or talk to a doctor. Then use the same word every time.","**Skip it,** if it adds nothing for this listener."]},
+      {list:["**Swap it** for an everyday word, if the listener won’t need the term again. For example, say “when it will arrive” instead of “ETA”.","**Define it once,** in plain words, if the listener will need it later, for example to read a form or talk to a doctor. Then use the same word every time.","**Skip it,** if it adds nothing for this listener."]},
       "Two more habits help:",
       {list:["**Say an abbreviation in full the first time:** “the HR team, human resources, ...”.","**Don’t switch words.** If you say “deductible”, keep saying “deductible”. Changing to “excess” or “your share” halfway makes the listener wonder if it is a new thing."]},
       {key:"Assume the listener is intelligent. Don’t assume they know your words."}
@@ -267,7 +267,7 @@ ICA.addUnit({
       " ",{t:"Obviously, you just route it through Ops.", flag:true, why:"“Obviously” and “just” judge, and “route it through Ops” skips steps and uses team jargon."},
       " ",{t:"Your manager signs it within two days.”", flag:false, why:"A clear step with a time."}]},
     {id:"a1u9-l2-x3", after:2, type:"mcq", q:"Before explaining how to send money with a phone app, which level-check question is most useful?", options:[
-      {t:"“Are you good with technology, generally speaking, or not so much?”", why:"Too vague: most people answer “a bit”, which tells you little."},
+      {t:"“Are you good with technology, generally speaking, or not so much?”", why:"It is too vague: most people answer “a bit”, which tells you little."},
       {t:"“Have you ever paid someone with an app on your phone?”", ok:true, why:"Specific: the answer tells you where to start."},
       {t:"“You know how this works, right?”", why:"This invites a polite “yes” and makes “no” hard to say."},
       {t:"“Do you understand banking?”", why:"Vague, and it may sound like a test."}]},
@@ -280,7 +280,7 @@ ICA.addUnit({
       {t:"“Phishing is a social-engineering attack that uses spoofed messages to harvest credentials.”", why:"It starts from expert terms and adds more of them."},
       {t:"“You know those letters that look like they’re from your bank but ask for your password? Emails like that are called phishing.”", ok:true, why:"It starts with a familiar experience and gives the term after the idea."},
       {t:"“Phishing comes from the word ‘fishing’, with a ph.”", why:"An interesting fact, but it doesn’t explain what phishing is."},
-      {t:"“Phishing is when, basically, people try to get your stuff.”", why:"Too vague: “basically” and “your stuff” leave the idea unclear."}]},
+      {t:"“Phishing is when, basically, people try to get your stuff.”", why:"It is too vague: “basically” and “your stuff” leave the idea unclear."}]},
     {id:"a1u9-l2-x6", after:4, type:"match", q:"Match each piece of jargon to a plain version you could say instead.", pairs:[
       ["ETA","When it will arrive","An everyday phrase is enough if the listener won’t need the abbreviation."],
       ["Out of office","Away from work, not answering messages","Plain words for a common work phrase."],
@@ -291,7 +291,7 @@ ICA.addUnit({
       {t:"Define it once in plain words, then keep using it", ok:true, why:"When a listener will need a term later, teach it, and use the same word every time."},
       {t:"Use it without explaining, because it is printed on the box anyway", why:"Seeing a word printed doesn’t mean the customer knows what it means."},
       {t:"Switch between “generic”, “copy” and “unbranded” so it is clear", why:"Switching words makes listeners wonder whether these are different things."}]},
-    {id:"a1u9-l2-x8", after:7, type:"mcq", q:"Lena explains a train timetable to a visitor who speaks English as a second language. Which approach fits this lesson?", options:[
+    {id:"a1u9-l2-x8", after:7, type:"mcq", q:"Lena explains a train schedule to a visitor who speaks English as a second language. Which approach fits this lesson?", options:[
       {t:"Speak very slowly and use only very short, simple words, like with a child", why:"That is talking down. The visitor needs clarity, not childish words."},
       {t:"Normal pace and tone, slower for the times and platform numbers", ok:true, why:"Slow down for the new and exact details, not for everything."},
       {t:"Speak louder", why:"Volume doesn’t help understanding and can sound rude."},
@@ -427,7 +427,7 @@ ICA.addUnit({
       {t:"“A real desk is made of wood, and a computer is made of metal and plastic.”", why:"True, but it doesn’t matter for understanding how memory works."},
       {t:"“When the computer is switched off, the desk is cleared, so unsaved work is lost.”", ok:true, why:"This limit explains a real problem: why you lose unsaved work."},
       {t:"“Some people have very messy desks.”", why:"This has nothing to do with how computers work."},
-      {t:"“Filing cabinets are often locked.”", why:"Not a useful difference here."}]},
+      {t:"“Filing cabinets are often locked.”", why:"That is not a useful difference here."}]},
     {id:"a1u9-l3-x7", after:7, type:"mcq", q:"Valentina explains a team handover process to new colleagues from many countries. Which analogy is safest?", options:[
       {t:"“It’s like a quarterback handing off to the running back.”", why:"Clear only to people who follow American football."},
       {t:"“It’s like a relay race: you pass the baton, and the next runner carries on.”", ok:true, why:"Relay races are widely known, and the mapping (passing something on) is clear."},
@@ -495,7 +495,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1.** The problems: no overview; several actions in one step; the warning comes after the steps it belongs to; no checkpoint, so people don’t know if the payment worked.",
-      {ex:"“Using the washing machines takes five steps.\nStep one: empty all your pockets. Coins and keys can break the machine.\nStep two: put your clothes in and close the door until it clicks.\nStep three: turn the dial to the program you want.\nStep four: pay with the laundry app. The screen on the machine will show a green tick.\nStep five: press Start. You’ll hear the water.\nWhen it beeps, it’s finished, and the door unlocks after about a minute.”", label:"Model rewrite"},
+      {ex:"“Using the washing machines takes five steps.\nStep one: empty all your pockets. Coins and keys can break the machine.\nStep two: put your clothes in and close the door until it clicks.\nStep three: turn the dial to the program you want.\nStep four: pay with the laundry app. The screen on the machine will show a green check mark.\nStep five: press Start. You’ll hear the water.\nWhen it beeps, it’s finished, and the door unlocks after about a minute.”", label:"Model rewrite"},
       "The warning about pockets is now step one, so it comes before it can be too late."
     ]},
     {h:"How it works: stages and causes", body:[
@@ -905,7 +905,7 @@ ICA.addUnit({
     {h:"Your turn 1: fix the slide and the script", body:[
       {h:"Your turn 1"},
       "Siddharth is explaining a new booking rule at a sports club. Here is his slide and what he says. In your notes, list the problems, then write what the slide should show and what he should say.",
-      {ex:"Slide: a photo of a famous tennis player (no connection to the rule), and this text: “From 1 May, members can book courts up to 7 days in advance instead of 14 days. Each member can have at most 2 bookings at a time. Bookings not used without cancelling 24 hours before will count as used.”\n\nSiddharth: (turns to the screen and reads the text aloud, word for word)", label:"Siddharth’s slide and script"},
+      {ex:"Slide: a photo of a famous tennis player (no connection to the rule), and this text: “From May 1, members can book courts up to 7 days in advance instead of 14 days. Each member can have at most 2 bookings at a time. Bookings not used without canceling 24 hours before will count as used.”\n\nSiddharth: (turns to the screen and reads the text aloud, word for word)", label:"Siddharth’s slide and script"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -979,12 +979,12 @@ ICA.addUnit({
     {id:"a1u9-l7-x7", after:6, type:"mcq", q:"On a video call, Tomasz shares a chart. Some people are on phones. What should he do?", options:[
       {t:"Say “As you can all see…” and move on", why:"Not everyone can see it well, and the meaning is only in the picture."},
       {t:"Say what is on the screen and describe the key point out loud", ok:true, why:"A short visual description helps people on small screens and anyone who can’t see well."},
-      {t:"Read every number on the chart, from left to right, so nobody misses anything", why:"Too much detail; describe the key point instead."},
+      {t:"Read every number on the chart, from left to right, so nobody misses anything", why:"It is too much detail; describe the key point instead."},
       {t:"Stop sharing and send the chart by email after the call", why:"People need to understand it during the call."}]},
     {id:"a1u9-l7-x8", after:1, type:"spot", q:"Tap the parts of this speaker’s plan that go against the principles in this lesson.", ask:"goes against a principle", parts:[
       {t:"Slide 1: a map of the new bus route, with the new stops circled.", flag:false, why:"A relevant graphic with signals: fine."},
       " ",{t:"Slide 2: a cartoon of a bus driver, “just for fun”.", flag:true, why:"An extra with no link to the point: cut it."},
-      " ",{t:"Slide 3: the full text of the timetable changes, which I will read aloud.", flag:true, why:"Redundancy: the slide repeats what she says."},
+      " ",{t:"Slide 3: the full text of the schedule changes, which I will read aloud.", flag:true, why:"Redundancy: the slide repeats what she says."},
       " ",{t:"While slide 1 is up, I’ll point to each new stop as I name it.", flag:false, why:"Signaling, and talking while the picture is shown."}]}
    ],
    apply:{intro:"Use one visual in a real explanation this week, even a quick sketch on paper. You can do this at any time and come back to the lesson later.",
@@ -1048,7 +1048,7 @@ ICA.addUnit({
     {h:"On the phone or on video", body:[
       "Sometimes you guide someone who has the task in front of them while you can’t see it: a family member on the phone, a colleague on a video call.",
       {list:["**Ask them to say what they see:** “What’s on the screen now?” Their answer is your checkpoint.","**One step, then wait:** “Tell me when you’ve done that.” Don’t give the next step until they are ready.","**Use their landmarks,** not yours: “Do you see a gray button with three dots?”","**On video, show your hands or screen from their angle,** close up, and move slowly."]},
-      {tip:"If they get lost, go back to the last checkpoint that worked: “OK, let’s go back to where you saw the green tick.”"}
+      {tip:"If they get lost, go back to the last checkpoint that worked: “OK, let’s go back to where you saw the green check mark.”"}
     ]},
     {h:"Your turn 2: guide a friend on the phone", body:[
       {h:"Your turn 2"},
@@ -1108,7 +1108,7 @@ ICA.addUnit({
       {t:"“Not quite.”", why:"It doesn’t say what to change."},
       {t:"“The stitches are even at the start. Keep them the same size to the end.”", ok:true, why:"Specific, one change, and it says what went well."},
       {t:"“Let me just do it for you.”", why:"Taking over ends the learner’s practice."},
-      {t:"“Everything is wrong; watch me again from the very beginning, more carefully this time.”", why:"Too broad, and it can discourage the learner."}]},
+      {t:"“Everything is wrong; watch me again from the very beginning, more carefully this time.”", why:"It is too broad, and it can discourage the learner."}]},
     {id:"a1u9-l8-x7", after:7, type:"mcq", q:"Ama helps her father change a setting on his phone, by phone call. Which line is the best checkpoint?", options:[
       {t:"“It’s easy, you’ll see.”", why:"Gives no information about where he is."},
       {t:"“What do you see on the screen now?”", ok:true, why:"His answer tells her whether the last step worked."},
@@ -1560,7 +1560,7 @@ ICA.addUnit({
      {t:"A long story about a famous battle", why:"A side story pulls attention away from the idea."},
      {t:"Nothing: analogies explain themselves", why:"Gick and Holyoak found that people often miss the connection."}]},
    {id:"a1u9-cp04", lesson:"a1u9-l4", level:2, q:"Where does “Unplug the machine first, or you could get a shock” belong in spoken instructions for cleaning a coffee grinder?", options:[
-     {t:"At the end, as a summary of safety points", why:"Too late: someone may already have touched the blade."},
+     {t:"At the end, as a summary of safety points", why:"It is too late: someone may already have touched the blade."},
      {t:"Before the first step that involves the blade", ok:true, why:"A warning goes before the step it belongs to."},
      {t:"Only in the printed manual", why:"Spoken instructions need the warning too."},
      {t:"After the cleaning step, as a reminder for next time they clean it", why:"After the step is too late."}]},
@@ -1587,7 +1587,7 @@ ICA.addUnit({
    {id:"a1u9-cp09", lesson:"a1u9-l8", level:2, q:"In a demonstration, what comes after “I do”?", options:[
      {t:"“You do”: the learners do it alone", why:"First they practice with your help."},
      {t:"“We do”: the learners do it with you, step by step", ok:true, why:"The gradual release gives support before independence."},
-     {t:"A short written test on the steps, before anyone tries it", why:"Not part of the sequence; learners need to try it."},
+     {t:"A short written test on the steps, before anyone tries it", why:"That is not part of the sequence; learners need to try it."},
      {t:"“I do” again, three more times, slower each time", why:"Watching more doesn’t replace trying."}]},
    {id:"a1u9-cp10", lesson:"a1u9-l9", level:2, q:"Which check best shows whether a new employee understood the sign-in steps?", options:[
      {t:"“Does that make sense?”", why:"People tend to say “yes” either way."},
@@ -1818,9 +1818,9 @@ ICA.addUnit({
      {t:"“Paper goes in the blue bin. OK?”", why:"A point, but “OK?” is not a real check, and there is no example."}]},
    {id:"a1u9-q06", lesson:"a1u9-l1", level:1, q:"What does “WIIFM” stand for?", options:[
      {t:"“What’s in it for me?”", ok:true, why:"The question listeners ask about any talk."},
-     {t:"“Why is information fast to memorize?”", why:"Not the meaning."},
-     {t:"“What if I forget my message?”", why:"Not the meaning."},
-     {t:"“Words in, facts, meaning”", why:"Not the meaning."}]},
+     {t:"“Why is information fast to memorize?”", why:"That is not the meaning."},
+     {t:"“What if I forget my message?”", why:"That is not the meaning."},
+     {t:"“Words in, facts, meaning”", why:"That is not the meaning."}]},
    /* ---- Lesson 2 ---- */
    {id:"a1u9-q07", lesson:"a1u9-l2", level:1, q:"What is the curse of knowledge?", options:[
      {t:"Knowing too much to be able to speak about it", why:"Experts can speak; they find it hard to imagine not knowing."},
@@ -1856,8 +1856,8 @@ ICA.addUnit({
    {id:"a1u9-q13", lesson:"a1u9-l3", level:1, q:"What is a non-example?", options:[
      {t:"An example that is wrong", why:"A non-example is chosen on purpose, to show the edge of an idea."},
      {t:"Something that looks like the idea but isn’t, used to show where the idea stops", ok:true, why:"A near miss marks the boundary."},
-     {t:"An example with no numbers", why:"Not the meaning."},
-     {t:"A short story that has no clear point, told only to keep listeners interested", why:"Not the meaning."}]},
+     {t:"An example with no numbers", why:"That is not the meaning."},
+     {t:"A short story that has no clear point, told only to keep listeners interested", why:"That is not the meaning."}]},
    {id:"a1u9-q14", lesson:"a1u9-l3", level:2, q:"In Gentner’s structure-mapping theory, which analogy works best for explaining electric current to beginners?", options:[
      {t:"Electricity is like lightning, because both are bright", why:"A surface feature, not a shared relationship."},
      {t:"Current in a wire is like water flowing in a pipe: more push, more flow", ok:true, why:"It maps a relationship (push and flow), not looks."},
@@ -1866,7 +1866,7 @@ ICA.addUnit({
    {id:"a1u9-q15", lesson:"a1u9-l3", level:2, q:"Which sentence names the limit of the analogy “A vaccine is like a training exercise for the immune system”?", options:[
      {t:"“Both prepare you for something real.”", why:"That is what matches, not where it breaks."},
      {t:"“Unlike most training, you don’t notice it happening, and protection can fade over time.”", ok:true, why:"It says where the comparison stops working."},
-     {t:"“Training is usually done in a gym.”", why:"Not a useful difference here."},
+     {t:"“Training is usually done in a gym.”", why:"That is not a useful difference here."},
      {t:"“Vaccines were invented a long time ago, well before most modern sports training.”", why:"History, not a limit of the analogy."}]},
    {id:"a1u9-q16", lesson:"a1u9-l3", level:2, q:"Mohammed gives a talk to an international group and says a project was “a home run”. What is the problem?", options:[
      {t:"It is too formal", why:"Formality is not the issue."},
@@ -1917,9 +1917,9 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"a1u9-q25", lesson:"a1u9-l5", level:1, q:"What is a number anchor?", options:[
      {t:"A comparison to something the listener knows, which gives a number meaning", ok:true, why:"For example, “about the size of five soccer fields”."},
-     {t:"The first number you say in a talk, which listeners then compare everything to", why:"Not the meaning."},
-     {t:"An exact number that must not be rounded", why:"Not the meaning."},
-     {t:"A chart", why:"Not the meaning."}]},
+     {t:"The first number you say in a talk, which listeners then compare everything to", why:"That is not the meaning."},
+     {t:"An exact number that must not be rounded", why:"That is not the meaning."},
+     {t:"A chart", why:"That is not the meaning."}]},
    {id:"a1u9-q26", lesson:"a1u9-l5", level:2, q:"Which number should NOT be rounded in a spoken explanation?", options:[
      {t:"The number of people at a festival", why:"“About twelve thousand” is fine."},
      {t:"The amount a tenant must pay by Friday", ok:true, why:"An amount someone must pay must be exact."},
@@ -1931,10 +1931,10 @@ ICA.addUnit({
      {t:"“It costs about thirty, roughly, more or less, depending on a few things.”", why:"Still no unit or time."},
      {t:"“The cost is reasonable.”", why:"No number at all."}]},
    {id:"a1u9-q28", lesson:"a1u9-l5", level:2, q:"What is a data takeaway?", options:[
-     {t:"A handout with all the figures", why:"Not the meaning."},
+     {t:"A handout with all the figures", why:"That is not the meaning."},
      {t:"A sentence that says what a number means for the listener", ok:true, why:"For example, “So, come in the middle of the week.”"},
-     {t:"Rounding a number down", why:"Not the meaning."},
-     {t:"Leaving out the numbers that are hard to say, so the talk sounds smoother", why:"Not the meaning."}]},
+     {t:"Rounding a number down", why:"That is not the meaning."},
+     {t:"Leaving out the numbers that are hard to say, so the talk sounds smoother", why:"That is not the meaning."}]},
    {id:"a1u9-q29", lesson:"a1u9-l5", level:3, q:"A town’s budget is $3 million, and 60,000 people live there. Which anchor is accurate?", options:[
      {t:"“About five dollars per person.”", why:"3,000,000 ÷ 60,000 is 50, not 5."},
      {t:"“About fifty dollars per person.”", ok:true, why:"3,000,000 ÷ 60,000 = 50."},
@@ -1980,8 +1980,8 @@ ICA.addUnit({
    {id:"a1u9-q37", lesson:"a1u9-l7", level:1, q:"What does the signaling principle recommend?", options:[
      {t:"Adding cues that highlight what matters, such as pointing or circling", ok:true, why:"Signals guide attention to the essential parts."},
      {t:"Putting your full script on the slide", why:"That is redundancy."},
-     {t:"Using sound effects between slides", why:"Not the meaning."},
-     {t:"Using only pictures", why:"Not the meaning."}]},
+     {t:"Using sound effects between slides", why:"That is not the meaning."},
+     {t:"Using only pictures", why:"That is not the meaning."}]},
    {id:"a1u9-q38", lesson:"a1u9-l7", level:2, q:"Which use of a visual follows this lesson’s sequence?", options:[
      {t:"Show it, read every label aloud, leave it up for the rest of the talk", why:"Reading labels and leaving it up compete with the speaker."},
      {t:"Say what it is, show it, pause, point to one part, explain, move on", ok:true, why:"Introduce, show, point, explain, remove."},
@@ -1989,8 +1989,8 @@ ICA.addUnit({
      {t:"Describe it first, then show it at the very end of the talk", why:"Words and picture should come at the same time."}]},
    {id:"a1u9-q39", lesson:"a1u9-l7", level:2, q:"Why should a speaker describe the key point of a chart in words, even when everyone can see it?", options:[
      {t:"It helps people who can’t see it well, people on phones, and anyone who looked away", ok:true, why:"A visual description makes the meaning available to everyone."},
-     {t:"Because charts are usually wrong", why:"Not the reason."},
-     {t:"To make the talk longer", why:"Not the reason."},
+     {t:"Because charts are usually wrong", why:"That is not the reason."},
+     {t:"To make the talk longer", why:"That is not the reason."},
      {t:"Because the rules of slide design require it", why:"It is about access and clarity, not a rule."}]},
    {id:"a1u9-q40", lesson:"a1u9-l7", level:2, q:"Kwame puts a funny cat photo on a slide about tax deadlines. Which principle does this go against?", options:[
      {t:"Signaling", why:"Signaling is about highlighting; the photo is an extra."},
@@ -1999,13 +1999,13 @@ ICA.addUnit({
      {t:"Redundancy", why:"The photo doesn’t repeat his words; it is unrelated."}]},
    {id:"a1u9-q41", lesson:"a1u9-l7", level:2, q:"Lin draws a sketch of a route on a whiteboard while explaining it. Why does this help?", options:[
      {t:"Each part appears as she says it, so the drawing signals where to look", ok:true, why:"Drawing step by step matches words and picture."},
-     {t:"Whiteboards are more modern than slides", why:"Not the reason."},
+     {t:"Whiteboards are more modern than slides", why:"That is not the reason."},
      {t:"It gives her time to stop talking", why:"She talks while drawing."},
-     {t:"It looks more professional than any slide could, in any situation", why:"Not the reason."}]},
+     {t:"It looks more professional than any slide could, in any situation", why:"That is not the reason."}]},
    {id:"a1u9-q42", lesson:"a1u9-l7", level:3, q:"On a video call, Elif shares a detailed map. Some people are on phones. What should she do first?", options:[
      {t:"Say what is on the screen and ask if everyone can see it", ok:true, why:"People need to know what they are looking at, and whether they can see it."},
      {t:"Start explaining the smallest details right away", why:"People on phones may not even see the map yet."},
-     {t:"Read every street name aloud", why:"Too much; describe the key points."},
+     {t:"Read every street name aloud", why:"It is too much; describe the key points."},
      {t:"Turn off her camera and microphone while people look at the map on their own", why:"People need her explanation."}]},
    /* ---- Lesson 8 ---- */
    {id:"a1u9-q43", lesson:"a1u9-l8", level:1, q:"What did Pearson and Gallagher call the idea behind “I do, we do, you do”?", options:[
@@ -2020,14 +2020,14 @@ ICA.addUnit({
      {t:"“Next, the other corner, and then we can move on to the last part.”", why:"An action, with no reason."}]},
    {id:"a1u9-q45", lesson:"a1u9-l8", level:2, q:"Why should a demonstrator show the result first?", options:[
      {t:"People follow the steps better when they know where they lead", ok:true, why:"The result is the overview for a demonstration."},
-     {t:"It saves time", why:"Not the main reason."},
-     {t:"So people can leave early if they don’t like it", why:"Not the reason."},
+     {t:"It saves time", why:"That is not the main reason."},
+     {t:"So people can leave early if they don’t like it", why:"That is not the reason."},
      {t:"Because the steps don’t matter as much as the final result does", why:"The steps are the point of a demonstration."}]},
    {id:"a1u9-q46", lesson:"a1u9-l8", level:2, q:"Facing a group, Owen says “Hold it in your left hand” and raises his own left hand. What may happen?", options:[
      {t:"Some people copy his hand from where they sit and use their right hand", ok:true, why:"Facing each other, his left is on the same side as their right."},
      {t:"Everyone uses the correct hand", why:"The mirror can confuse people."},
      {t:"Nothing; hands don’t matter in demonstrations", why:"For many skills, they do."},
-     {t:"People stop listening, because hand movements distract them from the explanation", why:"Not the issue."}]},
+     {t:"People stop listening, because hand movements distract them from the explanation", why:"That is not the issue."}]},
    {id:"a1u9-q47", lesson:"a1u9-l8", level:2, q:"Guiding someone by phone, what is the best way to know a step worked?", options:[
      {t:"Assume it worked and continue", why:"Without a checkpoint, you may lose them."},
      {t:"Ask them what they see now", ok:true, why:"Their answer is your checkpoint."},
@@ -2037,13 +2037,13 @@ ICA.addUnit({
      {t:"“Good job!” and nothing more", why:"Friendly, but it says nothing about what to keep or change."},
      {t:"“Your knot is tight. Next time, leave a longer end before you pull.”", ok:true, why:"Specific, one change, and what went well."},
      {t:"“Let me do it.”", why:"Taking over ends their practice."},
-     {t:"A list of everything that could be improved, so that they know it all at once", why:"Too many changes at once."}]},
+     {t:"A list of everything that could be improved, so that they know it all at once", why:"That is too many changes at once."}]},
    /* ---- Lesson 9 ---- */
    {id:"a1u9-q49", lesson:"a1u9-l9", level:1, q:"What is teach-back?", options:[
      {t:"Asking the listener to explain the information in their own words", ok:true, why:"It checks the explanation, not the listener."},
      {t:"Repeating your explanation twice", why:"That is repeating."},
-     {t:"Teaching the same lesson to a different group", why:"Not the meaning."},
-     {t:"A written quiz at the end of a talk, with marks", why:"Not the meaning."}]},
+     {t:"Teaching the same lesson to a different group", why:"That is not the meaning."},
+     {t:"A written quiz at the end of a talk, with scores", why:"That is not the meaning."}]},
    {id:"a1u9-q50", lesson:"a1u9-l9", level:2, q:"Which wording does the AHRQ guide recommend for inviting questions?", options:[
      {t:"“Do you have any questions?”", why:"Most people answer “no”."},
      {t:"“What questions do you have?”", ok:true, why:"Open wording that expects questions."},
@@ -2053,12 +2053,12 @@ ICA.addUnit({
      {t:"The listener, for not paying attention", why:"Teach-back puts the responsibility on the explainer."},
      {t:"The explainer, whose explanation needs another try", ok:true, why:"“I want to make sure I explained it clearly.”"},
      {t:"Nobody", why:"Someone needs to act on the gap."},
-     {t:"The listener’s manager, who should arrange extra training", why:"Not part of the method."}]},
+     {t:"The listener’s manager, who should arrange extra training", why:"That is not part of the method."}]},
    {id:"a1u9-q52", lesson:"a1u9-l9", level:2, q:"What does “chunk and check” mean?", options:[
      {t:"Explain everything, then check once at the end", why:"The guide advises not waiting until the end."},
      {t:"Explain one small part, check it, then move on", ok:true, why:"Checking each chunk catches gaps early."},
-     {t:"Cut the explanation short", why:"Not the meaning."},
-     {t:"Check your notes before every sentence, so you don’t forget anything", why:"Not the meaning."}]},
+     {t:"Cut the explanation short", why:"That is not the meaning."},
+     {t:"Check your notes before every sentence, so you don’t forget anything", why:"That is not the meaning."}]},
    {id:"a1u9-q53", lesson:"a1u9-l9", level:2, q:"A teach-back shows that Pilar misunderstood step 2. What should the explainer do?", options:[
      {t:"Repeat the whole explanation in the same words", why:"Same words, same result."},
      {t:"Explain step 2 in a different way, then check again", ok:true, why:"Re-explain the missed part differently, then ask again."},
@@ -2074,7 +2074,7 @@ ICA.addUnit({
      {t:"A question with a hidden claim inside it", ok:true, why:"For example, “Why are you wasting money on…?”"},
      {t:"A very long question", why:"Length is not the point."},
      {t:"A question with several parts", why:"That is a multi-part question."},
-     {t:"A question asked at the very end of a talk, when time has almost run out", why:"Not the meaning."}]},
+     {t:"A question asked at the very end of a talk, when time has almost run out", why:"That is not the meaning."}]},
    {id:"a1u9-q56", lesson:"a1u9-l10", level:2, q:"What is the best way to end question time?", options:[
      {t:"With the answer to the last question", why:"The last question may be off topic or negative."},
      {t:"With a short closing summary of the main point", ok:true, why:"It brings everyone back to what matters."},
@@ -2104,8 +2104,8 @@ ICA.addUnit({
    {id:"a1u9-q61", lesson:"a1u9-l11", level:1, q:"About how many words is a 4-minute talk at a normal speaking pace?", options:[
      {t:"About 150", why:"That is about one minute."},
      {t:"About 500 to 600", ok:true, why:"Roughly 130 to 150 words a minute, for four minutes."},
-     {t:"About 2,000", why:"Far too many for four minutes."},
-     {t:"About 50, or one short paragraph", why:"Far too few for four minutes."}]},
+     {t:"About 2,000", why:"That is far too many for four minutes."},
+     {t:"About 50, or one short paragraph", why:"That is far too few for four minutes."}]},
    {id:"a1u9-q62", lesson:"a1u9-l11", level:2, q:"Which item does NOT belong on a planning card for a short informative talk?", options:[
      {t:"The point in one sentence", why:"It belongs on the card."},
      {t:"A check question", why:"It belongs on the card."},

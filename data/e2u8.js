@@ -261,8 +261,8 @@ ICA.addUnit({
     ]},
     {id:"e2u8-l1-x7", after:3, type:"explain", q:"A headline reads: ‘Conflicts hit record high: the world has never been more violent.’ Explain why the first half can be true while the second half doesn’t follow.", size:"3–5 sentences", model:"The first half can be true: UCDP counted 65 state-based armed conflicts in 2025, the highest number since its records began in 1946. But a count of conflicts is not a measure of violence. Many conflicts may be small, just over the 25-death threshold, and a year with fewer conflicts can still be deadlier. By deaths, UCDP called 2025 the second-deadliest year since 1994, not a record. Rates matter too: the world’s population is more than three times larger than in 1950, and rates per person were far higher in the world wars.", points:["Says the record count of conflicts can be true", "Explains that counting conflicts is not the same as counting deaths", "Uses the death figures to show 2025 was not the most violent", "Mentions rates per person or the larger population"]},
     {id:"e2u8-l1-x5", after:4, type:"mcq", q:"A classmate says: “Pinker showed war is declining, so the debate is over.” Which reply describes the debate most fairly?", options:[
-      {t:"The debate is about method: critics such as Braumoeller found no clear fall in how often wars start, and rare huge wars make short trends hard to read.", ok:true, why:"Yes. Both sides use real data. They disagree about what to measure. They also disagree about how much a few calm decades can tell us about the risk of rare, very large wars."},
-      {t:"Pinker was simply wrong; war deaths have risen steadily since 1945.", why:"That overstates the critics. Deaths relative to population were far lower after 1945 than in the world wars; the dispute is about what this means and whether it will last."},
+      {t:"It is about method: critics found no clear fall in how often wars start.", ok:true, why:"Yes. Critics such as Braumoeller made this point, and rare huge wars make short trends hard to read. Both sides use real data. They disagree about what to measure. They also disagree about how much a few calm decades can tell us about the risk of rare, very large wars."},
+      {t:"Pinker was simply wrong; war deaths have risen steadily every decade since 1945.", why:"That overstates the critics. Deaths relative to population were far lower after 1945 than in the world wars; the dispute is about what this means and whether it will last."},
       {t:"The debate is over because the UCDP 2025 figures settled it.", why:"One year of data can’t settle a long-run debate in either direction. A single high year doesn’t show a trend has reversed, and calm years don’t prove it has ended."},
       {t:"Nobody disputes that great-power war has become impossible.", why:"Many scholars dispute it. Gaddis’s “long peace” describes the absence of great-power war since 1945, not proof that it cannot happen."}
     ]}
@@ -370,14 +370,14 @@ ICA.addUnit({
       ["Precaution","Take feasible steps to spare civilians, such as giving warnings","Precaution means doing what is practically possible to avoid or reduce civilian harm."]
     ]},
     {id:"e2u8-l7-x2", after:1, type:"mcq", q:"An army strikes an enemy ammunition depot at night, after warning nearby residents. Two civilians who stayed nearby are killed. Investigators find that the military gain was large and the expected civilian harm was small. What does humanitarian law say?", options:[
-      {t:"The attack may be lawful: civilian harm near a lawful target is not banned if it is not excessive", ok:true, why:"Right. The depot is a military target, precautions were taken, and the harm was not excessive compared with the gain. The deaths are still a tragedy, but the law may not have been broken."},
+      {t:"It may be lawful: civilian harm is not banned if it is not excessive", ok:true, why:"Right. Civilian harm near a lawful target is not banned if it is not excessive. The depot is a military target, precautions were taken, and the harm was not excessive compared with the gain. The deaths are still a tragedy, but the law may not have been broken."},
       {t:"It is a war crime, because civilians died", why:"The law forbids attacking civilians and causing excessive harm. It doesn’t treat every civilian death as a crime."},
       {t:"The law doesn’t apply at night", why:"Humanitarian law applies at all times during an armed conflict."},
-      {t:"Only the question of who started the war matters", why:"Who started the war is a jus ad bellum question. The conduct of this attack is judged by jus in bello, whoever started it."}
+      {t:"Only the question of which side started the war matters, not how the attack was done", why:"Who started the war is a jus ad bellum question. The conduct of this attack is judged by jus in bello, whoever started it."}
     ]},
     {id:"e2u8-l7-x3", after:2, type:"mcq", q:"Which statement describes the “new wars” debate fairly?", options:[
-      {t:"Kaldor argued that many wars after the Cold War were new in aims, methods and funding. Kalyvas replied that most features are old, and better reporting made them look new.", ok:true, why:"Yes. It names both sides and the core of each argument."},
-      {t:"Everyone now agrees that wars after 1990 are a completely new type.", why:"Kalyvas and others disputed this. The debate is still open."},
+      {t:"Kaldor saw new aims, methods and funding; Kalyvas said most features are old.", ok:true, why:"Yes. Kaldor argued that many wars after the Cold War were new in these ways. Kalyvas replied that better reporting made old features look new. It names both sides and the core of each argument."},
+      {t:"Everyone now agrees that wars after 1990 are a completely new type, so the debate is over.", why:"Kalyvas and others disputed this. The debate is still open."},
       {t:"Kaldor argued that wars no longer harm civilians.", why:"The opposite: she argued that new wars are fought mostly against civilians."},
       {t:"Kalyvas argued that civil wars never target civilians.", why:"He argued that civilians suffered in older civil wars too, which is why he doubted that the pattern was new."}
     ]},
@@ -758,9 +758,9 @@ ICA.addUnit({
       {v:0.8, tol:0.02, why:"You divided correctly but didn’t multiply by 100 to turn 0.80 into a percentage."}
     ]},
     {id:"e2u8-l3-x8", after:4, type:"mcq", q:"One article says Russia and the United States hold “around 83%” of nuclear warheads. Another gives a higher share. Both cite SIPRI’s 2026 figures. What is the most likely explanation?", options:[
-      {t:"They use different bases: stockpiled warheads in one, all warheads (including retired ones) in the other", ok:true, why:"Right. SIPRI’s 83% is a share of stockpiled warheads. Retired warheads also mostly belong to the two states, so a share of the total comes out higher."},
+      {t:"They use different bases: stockpiled warheads in one, all warheads in the other", ok:true, why:"Right. SIPRI’s 83% is a share of stockpiled warheads. The total includes retired warheads, which also mostly belong to the two states, so a share of the total comes out higher."},
       {t:"One of the articles must have made up its number", why:"Both can be correct. A share depends on its base, so check what each one divides by."},
-      {t:"The two states built many warheads between the two articles", why:"Both use the same January 2026 figures. The difference comes from the base, not from new warheads."},
+      {t:"The two states built many new warheads in the short time between the two articles appearing", why:"Both use the same January 2026 figures. The difference comes from the base, not from new warheads."},
       {t:"Percentages can’t be compared at all", why:"They can, when they share a base. That is why you check the base first."}
     ]}
    ],
@@ -870,8 +870,8 @@ ICA.addUnit({
       {t:"Two alliances compete over a strategic strait.", b:0, why:"Competition between states and alliances over strategic territory is traditional security."}
     ]},
     {id:"e2u8-l9-x1", after:2, type:"mcq", q:"A critic says: “If hunger, unemployment and crime are all ‘security’, the word means nothing.” Which reply do supporters of human security give?", options:[
-      {t:"For most people, the daily threats to life are hunger, disease and violence, not invasion", ok:true, why:"Right. Supporters argue that security policy should follow what actually threatens people’s lives."},
-      {t:"Human security only covers military threats, so the critic is wrong", why:"Human security covers far more than military threats. That breadth is exactly what the critic objects to."},
+      {t:"For most people, daily threats to life are hunger, disease and violence", ok:true, why:"Right. Invasion is a rarer threat. Supporters argue that security policy should follow what actually threatens people’s lives."},
+      {t:"Human security only covers military threats, so the critic has misunderstood it", why:"Human security covers far more than military threats. That breadth is exactly what the critic objects to."},
       {t:"Human security has replaced state security everywhere", why:"It hasn’t. Human security exists alongside state security; it doesn’t replace it."},
       {t:"The UN has never accepted the idea", why:"The UN General Assembly agreed a common understanding of it in 2012 (resolution 66/290)."}
     ]},
@@ -1332,9 +1332,9 @@ ICA.addUnit({
       {v:1080, tol:0.5, why:"That adds 35% instead of cutting it. A cut makes the number smaller: 800 × 0.65."}
     ], hint2:"Target = base-year emissions × (1 − cut ÷ 100)."},
     {id:"e2u8-l11-x2", after:3, type:"mcq", q:"Which statement about the United States and the climate treaties is accurate as of December 2026?", options:[
-      {t:"It left the Paris Agreement in January 2026, and its withdrawal from the UNFCCC takes effect in February 2027", ok:true, why:"Right. The Paris exit took effect on 27 January 2026. The UNFCCC withdrawal, notified in February 2026, takes effect one year later, on 27 February 2027."},
+      {t:"It left the Paris Agreement in January 2026 and is leaving the UNFCCC", ok:true, why:"Right. Its withdrawal from the UNFCCC takes effect in February 2027. The Paris exit took effect on 27 January 2026. The UNFCCC withdrawal, notified in February 2026, takes effect one year later, on 27 February 2027."},
       {t:"It never joined the Paris Agreement", why:"It joined in 2016, left in 2020, rejoined in 2021 and left again in 2026."},
-      {t:"Its withdrawal ended the Paris Agreement for everyone", why:"The Agreement continues for its other parties. One party leaving doesn’t end a treaty."},
+      {t:"Its withdrawal ended the Paris Agreement for every other country as well", why:"The Agreement continues for its other parties. One party leaving doesn’t end a treaty."},
       {t:"It left the UNFCCC in 2020", why:"In 2020 it left the Paris Agreement, not the UNFCCC. The UNFCCC withdrawal was notified in 2026."}
     ]},
     {id:"e2u8-l5-x4", after:4, type:"match", q:"Match each agreement to its key feature.", pairs:[
@@ -1428,10 +1428,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u8-l12-x1", after:1, type:"mcq", q:"Two reports describe the same event. One says “the regime’s forces”, the other “government forces”. What is the best way to understand the difference?", options:[
-      {t:"The word choice frames the event: “regime” suggests the government is illegitimate", ok:true, why:"Right. Both may describe the same facts, but the word choice leads readers toward a view. A careful reader notices it."},
+      {t:"The word choice frames the event: “regime” suggests illegitimacy", ok:true, why:"Right. Both may describe the same facts, but the word choice leads readers toward a view. A careful reader notices it."},
       {t:"The two reports must describe different events", why:"Different words can describe the same event. That is what framing is about."},
       {t:"“Regime” and “government” mean exactly the same thing", why:"They overlap, but “regime” usually suggests disapproval. That is why the choice matters."},
-      {t:"Only the report that says “regime” has a point of view", why:"Every report makes choices. “Government” is more neutral, but the reader should still check what is left out."}
+      {t:"Only the report that says “regime” has a point of view; the other is fully neutral", why:"Every report makes choices. “Government” is more neutral, but the reader should still check what is left out."}
     ]},
     {id:"e2u8-l12-x2", after:2, type:"match", q:"Match each source to what you find there.", pairs:[
       ["S/RES/1325 (2000)","A Security Council resolution","S means Security Council; RES means resolution; 1325 is its number; 2000 is the year."],
@@ -1440,8 +1440,8 @@ ICA.addUnit({
       ["treaties.un.org","Treaty texts and lists of which states have joined","The UN’s treaty collection shows signatures, ratifications and withdrawals."]
     ]},
     {id:"e2u8-l5-x7", after:2, type:"mcq", q:"You want to know exactly what the Security Council decided in a vote yesterday. Which is the best source to read first?", options:[
-      {t:"The text of the resolution itself, with its S/RES symbol, from the UN Digital Library or UN website", ok:true, why:"Right. The resolution is the primary document: the actual words the Council adopted."},
-      {t:"A think tank’s commentary on the vote", why:"Commentary can help you understand it, but it is an interpretation, written from a point of view. Read the text first."},
+      {t:"The text of the resolution itself, from the UN Digital Library or UN website", ok:true, why:"Right. Look for its S/RES symbol. The resolution is the primary document: the actual words the Council adopted."},
+      {t:"A think tank’s detailed commentary on the vote, published on the same evening", why:"Commentary can help you understand it, but it is an interpretation, written from a point of view. Read the text first."},
       {t:"A social media post by a politician", why:"A post is someone’s reaction, often selective. It isn’t the decision itself."},
       {t:"The UN’s meetings coverage summary", why:"Useful and quick, but the UN notes that these summaries are not official records. The resolution text is."}
     ]},
@@ -1570,7 +1570,7 @@ ICA.addUnit({
       "**Measurement problems.** Deaths are reported as best estimates with low and high bounds; data for earlier years are revised as sources improve. UCDP counts direct deaths from violence. Indirect deaths from disease, hunger and collapsed services can be larger in some wars but are contested and not included.",
       "**Trend debates.** The decline argument (Pinker, 2011; Goldstein, 2011) emphasizes falling battle deaths relative to population since 1945. Critics (Braumoeller, *Only the Dead*, 2019) find no clear decline in the rate at which wars start; statisticians such as Cirillo and Taleb stress that conflict deaths have fat-tailed distributions, so rare huge wars dominate and short calm periods are weak evidence. Gaddis’s “long peace” (1986–87) describes the absence of great-power war since 1945 without settling why.",
       "**“New wars.”** Kaldor (1999) argued post-Cold War conflicts differ in goals (identity), methods (targeting civilians) and finance (globalized war economies); Kalyvas (2001) argued many of these features are old and partly reflect changed reporting.",
-      "**Law.** [[international-humanitarian-law|International humanitarian law]] (Hague 1899/1907, Geneva 1949 and the 1977 Protocols) governs conduct in war (jus in bello) regardless of who started it; the UN Charter governs resort to force (jus ad bellum).",
+      "**Law.** [[international-humanitarian-law|International humanitarian law]] (the Hague Conventions of 1899 and 1907, the Geneva Conventions of 1949 and the 1977 Protocols) governs conduct in war (jus in bello) regardless of who started it; the UN Charter governs resort to force (jus ad bellum).",
       "**Other datasets.** ACLED (the Armed Conflict Location & Event Data project) records individual events such as battles, protests and attacks, which suits tracking violence week by week. Event data and annual conflict data answer different questions, so their counts are not directly comparable."
      ]
     },
@@ -2097,15 +2097,15 @@ ICA.addUnit({
      {t:"The UN Charter and the UCDP definitions", why:"One is a treaty and the other a set of coding rules. Neither is research on trends in war."}
    ]},
    {id:"e2u8-q09", lesson:"e2u8-l6", level:3, q:"Kenji reads that a conflict’s best estimate is 2,000 deaths in one year, with a low estimate of 1,600 and a high estimate of 3,100. How should he report it?", options:[
-     {t:"About 2,000 deaths (the best estimate), with a range of 1,600 to 3,100, giving the source and release", ok:true, why:"Right. The best estimate is the most likely figure, and the range shows how uncertain it is. The source and release show where it comes from."},
-     {t:"Exactly 3,100 deaths, because the highest figure is safest", why:"The high estimate is the upper end of a range, not the most likely figure. Reporting it alone overstates what is known."},
+     {t:"About 2,000 (the best estimate), with a range of 1,600 to 3,100, and the source", ok:true, why:"Right. The best estimate is the most likely figure, and the range shows how uncertain it is. The source and its release show where the figure comes from."},
+     {t:"Exactly 3,100 deaths, because the highest figure is always the safest one to report", why:"The high estimate is the upper end of a range, not the most likely figure. Reporting it alone overstates what is known."},
      {t:"Exactly 1,600 deaths, because only confirmed deaths count", why:"The low estimate is the lower end of the range. UCDP’s best estimate is 2,000."},
      {t:"No number at all, because estimates are useless", why:"Estimates with a range are useful. They tell you both the likely figure and how sure researchers are."}
    ]},
    {id:"e2u8-q49", lesson:"e2u8-l6", level:2, q:"Why do researchers often compare conflict deaths per 100,000 people, rather than total deaths, across decades?", options:[
-     {t:"The world’s population has grown more than threefold since 1950, so the same total is a smaller share of people today", ok:true, why:"Right. A rate per 100,000 adjusts for population, so years with very different populations can be compared fairly."},
+     {t:"The world’s population has more than tripled since 1950, so totals mislead", ok:true, why:"Right. The same total is a smaller share of people today. A rate per 100,000 adjusts for population, so years with very different populations can be compared fairly."},
      {t:"Total deaths are never reported", why:"UCDP reports totals, with best, low and high estimates. Rates add a second view."},
-     {t:"Rates include indirect deaths from hunger and disease", why:"A rate uses the same deaths as the total. It only divides them by the population."},
+     {t:"Rates include the indirect deaths from hunger and disease that totals leave out", why:"A rate uses the same deaths as the total. It only divides them by the population."},
      {t:"Rates always make the present look worse", why:"A rate can make a period look better or worse. It shows the share of people affected."}
    ]},
    /* ---- Lesson 3 · The rules of war ---- */
@@ -2140,8 +2140,8 @@ ICA.addUnit({
      {t:"Civilians suffer less in new wars than in the old wars between states", why:"She argued that new wars are fought mostly against civilians."}
    ]},
    {id:"e2u8-q54", lesson:"e2u8-l7", level:1, q:"What is a lethal autonomous weapons system?", options:[
-     {t:"A weapon that can select and attack a target without a person deciding each attack", ok:true, why:"Right. That is why the debate centers on human control over decisions to kill."},
-     {t:"A drone flown by a pilot from far away", why:"A remotely piloted drone still has a person deciding each attack."},
+     {t:"A weapon that can select and attack a target without a person deciding", ok:true, why:"Right. No person decides each attack. That is why the debate centers on human control over decisions to kill."},
+     {t:"A drone flown by a pilot who sits at a screen thousands of kilometers away", why:"A remotely piloted drone still has a person deciding each attack."},
      {t:"Any weapon that uses a computer", why:"Many weapons use computers. What makes a system autonomous is that it chooses and attacks targets by itself."},
      {t:"A nuclear missile", why:"Nuclear missiles are a different category. Autonomy is about who decides each attack."}
    ]},
@@ -2297,7 +2297,7 @@ ICA.addUnit({
    {id:"e2u8-q28", lesson:"e2u8-l4", level:1, q:"What did Johan Galtung mean by positive peace?", options:[
      {t:"Fair institutions and relationships that remove the causes of violence", ok:true, why:"Positive peace goes beyond the absence of fighting to address structural violence."},
      {t:"Simply the absence of fighting", why:"That is negative peace."},
-     {t:"A peace imposed by the winning side", why:"An imposed peace may be only negative peace if grievances remain."},
+     {t:"A peace imposed by the winning side after it defeats the other completely", why:"An imposed peace may be only negative peace if grievances remain."},
      {t:"A peace treaty signed by the UN", why:"Positive peace is a condition of a society, not a type of document."}
    ]},
    {id:"e2u8-q30", lesson:"e2u8-l4", level:2, q:"Which example shows a religious group acting as a mediator?", options:[
@@ -2313,10 +2313,10 @@ ICA.addUnit({
      {t:"Mutually assured destruction", why:"MAD is about nuclear deterrence, not ripeness for peace talks."}
    ]},
    {id:"e2u8-q34", lesson:"e2u8-l4", level:2, q:"Which is an example of soft power in Joseph Nye’s sense?", options:[
-     {t:"Many young people abroad follow a country’s soccer league and start learning its language", ok:true, why:"Right. Interest and admiration that draw people toward a country, through its culture, are soft power."},
+     {t:"Young people abroad follow a country’s soccer league and learn its language", ok:true, why:"Right. Interest and admiration that draw people toward a country, through its culture, are soft power."},
      {t:"A state threatens sanctions if its demands aren’t met", why:"Threats of economic punishment are hard power."},
      {t:"A state offers aid in return for a vote at the UN", why:"Payment or inducement is hard power in Nye’s terms."},
-     {t:"A navy blockades a port to force a government to give in", why:"Military pressure is hard power."}
+     {t:"A navy blockades a port for weeks to force a foreign government to give in to its demands", why:"Military pressure is hard power."}
    ]},
    {id:"e2u8-q61", lesson:"e2u8-l4", level:1, q:"In the UN’s vocabulary from *An Agenda for Peace* (1992), which tool aims to get the sides in a conflict to agree to stop fighting?", options:[
      {t:"Peacemaking", ok:true, why:"Right. Peacemaking uses negotiation and mediation to reach an agreement."},
@@ -2357,13 +2357,13 @@ ICA.addUnit({
    ]},
    {id:"e2u8-q36", lesson:"e2u8-l10", level:3, q:"Oluwaseun is testing whether peacekeeping works. Before comparing how long peace lasted, she checks how hard each case was before the peacekeepers arrived. Why is this step important?", options:[
      {t:"Missions might go only to easy cases, making them look better than they are", ok:true, why:"Right. This is the selection problem. Fortna checked it and found that missions usually went to harder cases, which makes the finding stronger."},
-     {t:"The UN Charter requires every study of peacekeeping to do this first", why:"Peacekeeping isn’t even mentioned in the Charter. The step is a research habit, not a legal rule."},
+     {t:"The UN Charter requires every study of peacekeeping to do this step before anything else", why:"Peacekeeping isn’t even mentioned in the Charter. The step is a research habit, not a legal rule."},
      {t:"It shows which side in each war was to blame for the fighting", why:"How hard a case was says nothing about blame. It shows whether missions were sent to easy or hard situations."},
      {t:"It tells her how many peacekeepers each of the missions had", why:"Mission size is a different question. This step checks whether the cases differed before the missions arrived."}
    ]},
    {id:"e2u8-q63", lesson:"e2u8-l10", level:1, q:"In DDR, what does the R stand for, and what does it involve?", options:[
-     {t:"Reintegration: helping former fighters back into ordinary life, with training and jobs", ok:true, why:"Right. It is the longest step, and it helps stop former fighters from going back to war."},
-     {t:"Retaliation: punishing the side that broke the ceasefire", why:"DDR has no such step. It is about former fighters returning to civilian life."},
+     {t:"Reintegration: helping former fighters back into ordinary life", ok:true, why:"Right. It includes training and jobs. It is the longest step, and it helps stop former fighters from going back to war."},
+     {t:"Retaliation: punishing whichever side broke the ceasefire first", why:"DDR has no such step. It is about former fighters returning to civilian life."},
      {t:"Rearmament: giving the new army better weapons", why:"DDR is about taking weapons out of a conflict, not adding them."},
      {t:"Reporting: sending news of the ceasefire to the UN", why:"The R is reintegration, the step that follows disarmament and demobilization."}
    ]},
@@ -2425,7 +2425,7 @@ ICA.addUnit({
    ]},
    {id:"e2u8-q42", lesson:"e2u8-l11", level:2, q:"What do the International Health Regulations require countries to do?", options:[
      {t:"Detect and report health events that could spread internationally", ok:true, why:"The IHR are binding rules on surveillance and reporting, administered through the WHO."},
-     {t:"Accept WHO inspectors entering at any time without permission", why:"The WHO has no power to enter a country or enforce compliance."},
+     {t:"Accept WHO inspectors entering their territory at any time without permission", why:"The WHO has no power to enter a country or enforce compliance."},
      {t:"Close borders whenever any disease appears", why:"The IHR aim to avoid unnecessary interference with travel and trade."},
      {t:"Give all their health budgets to the WHO", why:"Nothing like this is in the IHR."}
    ]},
@@ -2455,8 +2455,8 @@ ICA.addUnit({
      {t:"Whether the analyst agrees with you", why:"Agreeing with your own view is not a test of reliability. It can make a weak claim feel stronger than it is."}
    ]},
    {id:"e2u8-q45", lesson:"e2u8-l12", level:3, q:"Tomás reads that “the General Assembly ordered all states to cut trade with a country”. What should he check first?", options:[
-     {t:"The resolution text (its symbol starts with A/RES), because most General Assembly resolutions only recommend", ok:true, why:"Right. The text shows what was actually adopted. “Ordered” is probably wrong for the General Assembly, which mostly recommends."},
-     {t:"Nothing: the General Assembly’s resolutions always bind every state", why:"Most General Assembly resolutions are recommendations. It is Security Council decisions that can bind every member."},
+     {t:"The resolution text, since most General Assembly resolutions only recommend", ok:true, why:"Right. Its symbol starts with A/RES. The text shows what was actually adopted. “Ordered” is probably wrong for the General Assembly, which mostly recommends."},
+     {t:"Nothing: the General Assembly’s resolutions always bind every state that is a UN member", why:"Most General Assembly resolutions are recommendations. It is Security Council decisions that can bind every member."},
      {t:"A think tank blog post about the vote", why:"Commentary is useful after reading the source, not instead of it."},
      {t:"How many news sites repeated the word “ordered”", why:"Repetition doesn’t check accuracy. Many sites can copy the same mistake."}
    ]},
@@ -2470,13 +2470,13 @@ ICA.addUnit({
      {t:"“Exports fell 20% last year, according to the customs office.”", ok:true, why:"Right. It is a figure with a named source, which can be checked."},
      {t:"“Sanctions are clearly working.”", why:"That is a claim. It needs evidence to support it."},
      {t:"“The deal will collapse within a year.”", why:"That is a prediction, a kind of claim, with no support given."},
-     {t:"“Everyone in the region knows the talks will fail.”", why:"“Everyone knows” is not evidence. It doesn’t say who, or how they know."}
+     {t:"“Everyone in the region already knows that the peace talks are going to fail.”", why:"“Everyone knows” is not evidence. It doesn’t say who, or how they know."}
    ]},
    {id:"e2u8-q72", lesson:"e2u8-l12", level:1, q:"In a UN resolution, what are the operative paragraphs?", options:[
-     {t:"The numbered paragraphs that begin with verbs such as “Decides” or “Urges” and say what the body decides or asks", ok:true, why:"Right. They are the part to read first if you want to know what was actually adopted."},
+     {t:"The numbered paragraphs that say what the body decides or asks", ok:true, why:"Right. They begin with verbs such as “Decides” or “Urges”. They are the part to read first if you want to know what was actually adopted."},
      {t:"The list of countries that voted for it", why:"Voting records are separate from the text of the resolution."},
      {t:"The UN’s press summary of the meeting", why:"Meetings summaries are not official records and are not part of the resolution."},
-     {t:"The title and the symbol, such as S/RES/1325 (2000)", why:"The symbol identifies the document. The operative paragraphs contain its decisions and requests."}
+     {t:"The title and the symbol at the top, such as S/RES/1325 (2000), with the date", why:"The symbol identifies the document. The operative paragraphs contain its decisions and requests."}
    ]}
   ]
 });

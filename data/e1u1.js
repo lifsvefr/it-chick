@@ -7,7 +7,7 @@ ICA.addUnit({
     "Recognize the main academic genres (research article, textbook, report, essay, abstract) and what each is for",
     "Choose between skimming, scanning and intensive reading for a task, and use an article’s structure and signposts to find what you need",
     "Learn academic words as families and collocations. Use the Academic Word List and the Academic Vocabulary List wisely. Review words with spaced practice",
-    "Unpack nominalizations and long noun phrases, and read a writer’s stance in hedges, boosters and reporting verbs",
+    "Break down nominalizations and long noun phrases, and read a writer’s stance in hedges, boosters and reporting verbs",
     "Make notes in your own words with the Cornell, outline or mind-map method, and check word use in learner dictionaries and corpora"
   ],
   read:[
@@ -182,19 +182,19 @@ ICA.addUnit({
       "Scanning works best when you know what your target looks like:",
       {list:["**Numbers** stand out: years, percentages, sample sizes (look for “n =” or “participants”).","**Names** start with capital letters.","**Definitions** often follow words such as “is defined as”, “refers to” or “that is”.","**Different wordings**: writers vary their words, so think of synonyms before you start. If you need information about older people, also look for “older adults”, “elderly”, “aged 65 and over” and “later life”."]},
       "On screen, use your device’s search. On a computer, press [[kbd:Ctrl]] + [[kbd:F]] (or [[kbd:Cmd]] + [[kbd:F]] on a Mac). On a phone, look for **Find in page** in the browser’s menu or share menu; PDF readers have a search too. Search for a short part of the word (for example “migra” finds migrant, migrants, migration and migratory).",
-      {tip:"When a search finds nothing, don’t assume the information isn’t there. Try a synonym, a shorter word stem, or the word in another form (“analyse”, “analysis”, “analytical”)."}
+      {tip:"When a search finds nothing, don’t assume the information isn’t there. Try a synonym, a shorter word stem, or the word in another form (“analyze”, “analysis”, “analytical”)."}
     ]},
     {h:"Intensive reading: every sentence counts", body:[
       "[[intensive-reading|Intensive reading]] means reading slowly and carefully to understand every point, often more than once. You use it for the key sections of the most important sources: a theory you must explain, a method you might copy, a result you will discuss.",
       "A practical routine for a hard paragraph:",
-      {ol:["Read it once, all the way through, without stopping.","Find the **main verb** and its **subject** in each long sentence. Everything else adds detail. (Lesson 4 shows how to unpack long noun phrases.)","Notice the **connectors**: *however* signals a contrast, *therefore* a result, *for example* an illustration.","Guess unknown words from context first (next section), and look up only the words that block the meaning.","Say the main point to yourself in your own words. If you can’t, read it again."]},
+      {ol:["Read it once, all the way through, without stopping.","Find the **main verb** and its **subject** in each long sentence. Everything else adds detail. (Lesson 4 shows how to break down long noun phrases.)","Notice the **connectors**: *however* signals a contrast, *therefore* a result, *for example* an illustration.","Guess unknown words from context first (next section), and look up only the words that block the meaning.","Say the main point to yourself in your own words. If you can’t, read it again."]},
       {h:"How many unknown words is too many?"},
       "Researchers have studied how the share of words you know (your **coverage**) affects understanding. A 2011 study by Norbert Schmitt, Xiangying Jiang and William Grabe with 661 learners found that comprehension rose steadily as coverage rose, with no sudden cut-off point. They concluded that knowing about **98%** of the words is a reasonable target for academic texts: about one unknown word in every fifty.",
       "That has two practical lessons. First, a text where you know only 90% of the words (one unknown word in ten) will feel very hard, and that is normal. Second, you don’t need every word: most of the time you can understand a passage while a few words stay fuzzy."
     ]},
     {h:"Guessing meaning from context", body:[
       "Before you reach for a dictionary, look for clues around the word. Academic writers often help readers with new terms.",
-      {table:[["Clue","Signal words","Example"],["Definition","is, refers to, that is, i.e., brackets","Many herders practice *transhumance*, that is, moving their animals between summer and winter pastures."],["Example","such as, for example, including","*Pulses*, such as lentils, chickpeas and beans, are rich in protein."],["Contrast","unlike, whereas, but, however","Unlike *perennial* crops, which grow back each year, wheat must be sown again."],["Word parts","un-, re-, -tion, -ity, -ise/-ize","*Re-urbanization*: re- (again) + urban + -isation (the process of)"]]},
+      {table:[["Clue","Signal words","Example"],["Definition","is, refers to, that is, i.e., brackets","Many herders practice *transhumance*, that is, moving their animals between summer and winter pastures."],["Example","such as, for example, including","*Pulses*, such as lentils, chickpeas and beans, are rich in protein."],["Contrast","unlike, whereas, but, however","Unlike *perennial* crops, which grow back each year, wheat must be sown again."],["Word parts","un-, re-, -tion, -ity, -ise/-ize","*Re-urbanization*: re- (again) + urban + -ization (the process of)"]]},
       "After guessing, check your guess against the next sentence. If the meaning still fits, keep reading. If the word appears again and again, or the sentence makes no sense without it, look it up.",
       {ex:"“Many coastal communities depend on *mangroves*, salt-tolerant trees that grow in shallow tidal water, for fish, firewood and protection from storms.”\n\nClue type: definition (the phrase after the comma explains the word).\nGuess: a kind of tree that grows in salty water at the coast.\nCheck: “fish, firewood and protection from storms” fits trees along a coast. No dictionary needed.", label:"Worked example: guessing from context"}
     ]},
@@ -307,8 +307,8 @@ ICA.addUnit({
     ]},
     {h:"Word families and lemmas", body:[
       "A [[word-family]] is a base word together with the forms made from it. These are its inflected forms (such as plurals and past tenses) and its derived forms (new words made with prefixes and suffixes). Learning one member helps you learn the others.",
-      {table:[["Part of speech","Members of the family"],["Verb","analyze (US: analyze), analyses, analyzed, analyzing"],["Noun","analysis (plural: analyses), analyst"],["Adjective","analytical, analytic"],["Adverb","analytically"]]},
-      "A [[lemma]] is a smaller group: a headword and its inflected forms with the same part of speech. *Analyze, analyses, analyzed* and *analyzing* are one lemma; *analysis* belongs to a different lemma in the same family. Dictionaries are usually organized by lemma.",
+      {table:[["Part of speech","Members of the family"],["Verb","analyze (UK also analyse), analyzes, analyzed, analyzing"],["Noun","analysis (plural: analyses), analyst"],["Adjective","analytical, analytic"],["Adverb","analytically"]]},
+      "A [[lemma]] is a smaller group: a headword and its inflected forms with the same part of speech. *Analyze, analyzes, analyzed* and *analyzing* are one lemma; *analysis* belongs to a different lemma in the same family. Dictionaries are usually organized by lemma.",
       {h:"Family members are not always twins"},
       "Be careful: some members of a family have different meanings, and using the wrong one is a common mistake.",
       {table:[["Word","Meaning","Example"],["economic","relating to the economy","economic growth"],["economical","using little money or fuel; not wasteful","an economical car"],["historic","important in history","a historic agreement"],["historical","relating to history or the past","historical records"]]},
@@ -341,7 +341,7 @@ ICA.addUnit({
       {list:["**Spacing beats cramming.** A large 2006 review by Nicholas Cepeda and colleagues, covering 317 experiments, found that spreading study sessions out improves long-term memory compared with studying all at once. The best gap between reviews grows the longer you need to remember.","**Testing yourself works.** Trying to recall a word’s meaning before you check it strengthens memory more than simply reading the word again."]},
       "[[spaced-review|Spaced review]] puts both ideas together. A simple paper version is the **Leitner box**: a set of boxes for cards. New cards start in box 1, which you review often. When you remember a card, it moves to the next box, which you review less often. When you forget it, it goes back to box 1.",
       {fig:'<svg viewBox="0 0 340 260"><defs><marker id="e1u1a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="170" y="18" text-anchor="middle">Leitner boxes</text><rect class="d-rose" x="8" y="60" width="72" height="72" rx="6" stroke-width="2"/><text x="44" y="92" text-anchor="middle">Box 1</text><text class="s" x="44" y="112" text-anchor="middle">every day</text><rect class="d-gold" x="92" y="60" width="72" height="72" rx="6" stroke-width="2"/><text x="128" y="92" text-anchor="middle">Box 2</text><text class="s" x="128" y="112" text-anchor="middle">every 3 days</text><rect class="d-lup" x="176" y="60" width="72" height="72" rx="6" stroke-width="2"/><text x="212" y="92" text-anchor="middle">Box 3</text><text class="s" x="212" y="112" text-anchor="middle">weekly</text><rect class="d-sage" x="260" y="60" width="72" height="72" rx="6" stroke-width="2"/><text x="296" y="92" text-anchor="middle">Box 4</text><text class="s" x="296" y="112" text-anchor="middle">monthly</text><path class="d-ink" d="M82 50 C100 36 116 36 126 54" fill="none" stroke-width="2" marker-end="url(#e1u1a2)"/><path class="d-ink" d="M166 50 C184 36 200 36 210 54" fill="none" stroke-width="2" marker-end="url(#e1u1a2)"/><path class="d-ink" d="M250 50 C268 36 284 36 294 54" fill="none" stroke-width="2" marker-end="url(#e1u1a2)"/><text x="170" y="40" text-anchor="middle" class="s">remembered: move right</text><path class="d-ink" d="M296 134 C296 190 60 190 46 140" fill="none" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#e1u1a2)"/><text x="170" y="206" text-anchor="middle" class="s">forgotten: back to box 1</text><text class="s" x="170" y="240" text-anchor="middle">Example gaps only: any steadily growing gaps work.</text></svg>', alt:"Four boxes in a row: box 1 reviewed every day, box 2 every three days, box 3 weekly, box 4 monthly. Arrows over the top show a remembered card moving one box to the right. A dashed arrow underneath shows a forgotten card going back to box 1.", cap:"A remembered card waits longer before its next review; a forgotten card starts again. Words you know well stop taking up your time."},
-      "This app’s **Arcade** has a Flashcards mode that works the same way. After each card you choose **Again** (back to the first box: the card returns tomorrow), **Good** (the next box) or **Easy** (skip a box). The boxes have gaps of one, three, seven, fourteen and thirty days. It uses the units’ Check questions, so you can use it to review this unit. For your own words, use paper cards or any flashcard app that schedules reviews.",
+      "This app’s **Arcade** has a Flashcards mode that works the same way. After each card you choose **Again** (back to the first box: the card returns tomorrow), **Good** (the next box) or **Easy** (skip a box). The boxes have gaps of one, three, seven, 14, 30, 60 and 120 days. It uses the units’ Check questions, so you can use it to review this unit. For your own words, use paper cards or any flashcard app that schedules reviews.",
       {ex:"Front: *significant* (adj.)\nBack: important, or large enough to matter. (In statistics it also has a technical meaning: see {{statistical-significance-basics}}.)\nFamily: significance (n.), significantly (adv.), signify (v.)\nCollocations: a significant difference / increase / role; statistically significant\nFrom my reading: “There was a significant difference between the two groups.”", label:"Worked example: a good word card"},
       {table:[["Misconception","Closer to the truth"],["Learning a list by heart means I know the words.","Knowing a word includes its meaning, family, collocations, grammar and pronunciation. Learn words in context."],["The Academic Word List is the official list of academic English.","It is one well-researched list. The AVL, OPAL and field-specific lists are alternatives."],["Reviewing every word every day is best.","Spreading reviews out, with growing gaps, is more efficient."],["If two words are in the same family, I can swap them.","Not always: economic and economical mean different things."]]},
       {terms:["word-family","lemma","collocation","academic-word-list","academic-vocabulary-list","spaced-review"]}
@@ -354,7 +354,7 @@ ICA.addUnit({
       {t:"significant", b:2, why:"An adjective: a significant result."},
       {t:"significantly", b:3, why:"Adding -ly to the adjective makes an adverb: increased significantly."},
       {t:"economy", b:0, why:"A noun: the national economy."},
-      {t:"economize (US: economize)", b:1, why:"The suffix -ise/-ize makes verbs: to economize on fuel."},
+      {t:"economize", b:1, why:"The suffix -ise/-ize makes verbs: to economize on fuel."},
       {t:"economic", b:2, why:"An adjective: economic growth."},
       {t:"economically", b:3, why:"An adverb: economically important."}
     ]},
@@ -428,7 +428,7 @@ ICA.addUnit({
    hook:{q:"Compared with everyday conversation, does academic writing use more or fewer dependent clauses of most kinds? (Examples: parts beginning with “because” or “if”, or “that” after verbs such as “think”.)", options:["Many more: that is what makes it complex","About the same","Fewer: it packs information into long noun phrases instead","Academic writing never uses them"], answer:2, reveal:"**Fewer.** Corpus research by Douglas Biber and Bethany Gray (2010) found that most kinds of dependent clause are more common in conversation. These include clauses with *because* or *if*, and *that*-clauses after verbs. (Relative clauses, with *which* or *who*, are an exception: they are common in writing.) Academic writing is complex in a different way. It is **compressed**: it packs information into long noun phrases such as “the rapid growth of informal settlements on the edges of large cities”. Experts read these quickly. Newcomers have to take them apart. This lesson shows you how, and then how to read how sure a writer is and what they think of other people’s work."},
    goals:[
      "Recognize nominalizations and turn them back into actions to understand a sentence",
-     "Find the head noun of a long noun phrase and unpack its modifiers",
+     "Find the head noun of a long noun phrase and break down its modifiers",
      "Identify hedges, boosters and attitude markers, and say what they show about the writer’s stance",
      "Distinguish neutral reporting verbs from evaluative ones, and read what each choice says about the writer’s view of a source"
    ],
@@ -438,16 +438,16 @@ ICA.addUnit({
       "Compare these two ways of saying the same thing:",
       {table:[["Everyday style","Academic style"],["Because prices rose quickly, families bought less food.","The rapid rise in prices led to a reduction in household food purchases."]]},
       "The everyday version uses two clauses and two verbs (*rose*, *bought*). The academic version has one main verb (*led to*). The information has moved into nouns: *rise*, *reduction*, *purchases*. Douglas Biber and Bethany Gray call this academic style **compressed**. It is efficient for expert readers. But it leaves the links between ideas unstated, so newcomers must work them out.",
-      "Two skills help: recognizing **nominalizations** and unpacking **long noun phrases**."
+      "Two skills help: recognizing **nominalizations** and breaking down **long noun phrases**."
     ]},
     {h:"Nominalization: actions turned into things", body:[
       "[[nominalisation|Nominalization]] means expressing an action or quality as a noun. A verb or an adjective becomes a noun:",
-      {table:[["Verb or adjective","Noun"],["analyse","analysis"],["fail","failure"],["decide","decision"],["grow","growth"],["increase","an increase"],["important","importance"],["difficult","difficulty"],["able","ability"]]},
+      {table:[["Verb or adjective","Noun"],["analyze","analysis"],["fail","failure"],["decide","decision"],["grow","growth"],["increase","an increase"],["important","importance"],["difficult","difficulty"],["able","ability"]]},
       "Writers nominalize for good reasons:",
       {list:["**To sum up an earlier idea in one word.** “Prices rose sharply in 2022. *This rise* hit poorer households hardest.”","**To make a process the topic of the sentence.** “*The analysis of the samples* took six months.”","**To be general and impersonal.** “*Participation* was voluntary” instead of naming each person who chose to take part.","**To pack information.** Several clauses can become one noun phrase."]},
-      "The cost is that nominalizations can hide **who did what**. “The introduction of the fee led to a decline in enrollment” doesn’t say who introduced the fee or who stopped enrolling. When a sentence is hard, unpack it: turn the nouns back into verbs and ask who did each action.",
-      {ex:"Academic: “The introduction of the new fee led to a decline in enrollment.”\n\nStep 1, find the nominalizations: introduction (← introduce), decline (← decline).\nStep 2, ask who did each action: someone (the university? the government?) introduced a fee; students enrolled less.\nStep 3, rewrite with verbs: “After [someone] introduced the new fee, fewer students enrolled.”\nStep 4, check the link: “led to” means the first caused the second.", label:"Worked example: unpacking a nominalization"},
-      {tip:"Unpacking is for reading. When you write, a few well-chosen nominalizations are normal in academic English, but too many make writing heavy. Unit 2 covers that side in {{concise-writing}}."}
+      "The cost is that nominalizations can hide **who did what**. “The introduction of the fee led to a decline in enrollment” doesn’t say who introduced the fee or who stopped enrolling. When a sentence is hard, break it down: turn the nouns back into verbs and ask who did each action.",
+      {ex:"Academic: “The introduction of the new fee led to a decline in enrollment.”\n\nStep 1, find the nominalizations: introduction (← introduce), decline (← decline).\nStep 2, ask who did each action: someone (the university? the government?) introduced a fee; students enrolled less.\nStep 3, rewrite with verbs: “After [someone] introduced the new fee, fewer students enrolled.”\nStep 4, check the link: “led to” means the first caused the second.", label:"Worked example: breaking down a nominalization"},
+      {tip:"Breaking sentences down is for reading. When you write, a few well-chosen nominalizations are normal in academic English, but too many make writing heavy. Unit 2 covers that side in {{concise-writing}}."}
     ]},
     {h:"Finding the head of a long noun phrase", body:[
       "A [[noun-phrase]] is a group of words built around one main noun, the **head noun**. Everything else in the phrase describes or limits that head. To understand a long noun phrase, find its head first.",
@@ -455,7 +455,7 @@ ICA.addUnit({
       "Two quick rules for finding the head:",
       {list:["**Look just before the first “of”, “in”, “on”, “that” or “which”.** The head is usually there. In “a significant increase in the number of students who study abroad”, the head is *increase*: it comes just before *in*.","**In a stack of nouns, the last one is usually the head.** In “rural household water use”, the head is *use*. Read the stack from right to left: the use of water by households in rural areas."]},
       "Then find the main verb of the sentence. In most statements, the subject noun phrase comes just before it. Here is an example: “The rapid growth of informal settlements on the edges of large cities **has increased** demand for clean water.” The core of this sentence is “Growth has increased demand”, with a lot of detail attached.",
-      {ex:"“The limited availability of reliable data on informal employment in small island states makes comparison difficult.”\n\nMain verb: makes.\nSubject noun phrase: The limited availability of reliable data on informal employment in small island states.\nHead noun: availability (just before the first “of”).\nCore sentence: “Limited availability [of data] makes comparison difficult.”\nPlain version: “There is not much reliable data on informal work in small island states, so comparisons are difficult.”", label:"Worked example: unpacking a subject"}
+      {ex:"“The limited availability of reliable data on informal employment in small island states makes comparison difficult.”\n\nMain verb: makes.\nSubject noun phrase: The limited availability of reliable data on informal employment in small island states.\nHead noun: availability (just before the first “of”).\nCore sentence: “Limited availability [of data] makes comparison difficult.”\nPlain version: “There is not much reliable data on informal work in small island states, so comparisons are difficult.”", label:"Worked example: breaking down a subject"}
     ]},
     {h:"Stance: how sure, and what the writer thinks", body:[
       "Academic writing is not neutral. Writers constantly show their [[stance]]: how certain they are about a claim, and what they think of it. The linguist Ken Hyland, in a widely cited 2005 article, describes four main ways writers do this:",
@@ -466,7 +466,7 @@ ICA.addUnit({
     {h:"Reporting verbs: neutral or evaluative", body:[
       "When writers describe other people’s work, they use a [[reporting-verb]]: *X states that…*, *Y found that…*. The verb they choose often shows what they think of the source. Reading these verbs tells you whether the writer agrees, is unsure, or is keeping a distance.","The four groups below are a simple way to teach reporting verbs. They are not fixed categories. Researchers group reporting verbs in different ways, and the same verb can work differently in different fields and contexts.",
       {table:[["Kind","Common verbs","What the choice usually signals"],["Neutral","states, reports, describes, notes, observes, explains","Reports the source without judging it"],["Accepting","shows, demonstrates, establishes, confirms","The writer treats the claim as true"],["Tentative","suggests, proposes, hypothesizes","The source itself offers the idea cautiously"],["Distancing","claims, alleges","The writer reports the idea without accepting it, or doubts it"]]},
-      {ex:"Okafor (2021) **shows** that the scheme reduced costs.  → The writer accepts the finding.\nOkafor (2021) **reports** that the scheme reduced costs.  → Neutral: this is what Okafor says.\nOkafor (2021) **suggests** that the scheme may have reduced costs.  → Okafor is cautious.\nOkafor (2021) **claims** that the scheme reduced costs.  → The writer is keeping a distance and may go on to disagree.", label:"Worked example: four verbs, four messages"},
+      {ex:"Okafor (2021) **shows** that the scheme reduced costs.  Meaning: the writer accepts the finding.\nOkafor (2021) **reports** that the scheme reduced costs.  Meaning: neutral; this is what Okafor says.\nOkafor (2021) **suggests** that the scheme may have reduced costs.  Meaning: Okafor is cautious.\nOkafor (2021) **claims** that the scheme reduced costs.  Meaning: the writer is keeping a distance and may go on to disagree.", label:"Worked example: four verbs, four messages"},
       "*Argue* is common and fairly neutral: it says the source makes a case, which others might dispute. Conventions also differ between fields: in some humanities fields *argues* is the standard verb for almost any source. So read the verb together with what follows. A writer who says “Okafor claims…” and then “However…” is clearly preparing to disagree.",
       "The University of Manchester’s *Academic Phrasebank* (section “Referring to sources”) collects many reporting phrases. Unit 3 of this elective shows how to use them in your own writing, with their grammar ({{using-sources-in-language}})."
     ]},
@@ -497,7 +497,7 @@ ICA.addUnit({
       ["grow","growth","An irregular noun: grow → growth."],
       ["decide","decision","The -de ending changes to -sion: decide → decision, conclude → conclusion."],
       ["able","ability","An adjective becomes a noun with -ity: able → ability, possible → possibility."],
-      ["analyse","analysis","The noun ends in -sis: analysis (plural: analyses)."]
+      ["analyze","analysis","The noun ends in -sis: analysis (plural: analyses)."]
     ]},
     {id:"e1u1-l4-x4", type:"sort", q:"In academic writing, is each word or phrase usually a **hedge** (shows caution) or a **booster** (shows certainty)?", buckets:["Hedge","Booster"], items:[
       {t:"may", b:0, why:"A modal verb of possibility: the claim might not hold in every case."},
@@ -547,7 +547,7 @@ ICA.addUnit({
    apply:{
     intro:"Work with a real academic text: an article, a literature review or a textbook chapter in your field or interest.",
     tasks:[
-     {t:"Unpack three heavy sentences", how:[
+     {t:"Break down three heavy sentences", how:[
        "Find three sentences with long subjects or several nominalizations.",
        "For each one, mark the main verb, the head noun of the subject, and any nominalizations.",
        "Rewrite each sentence in plain English with more verbs, saying who did what."
@@ -604,7 +604,7 @@ ICA.addUnit({
     ]},
     {h:"From the source to your own words", body:[
       "A simple routine keeps notes accurate and your own:",
-      {ol:["Write the **source details** first: author, year, title and page.","Read the section until you understand it. Use Lesson 4’s unpacking skills on hard sentences.","**Look away** from the source (cover it or close the tab).","Write the main idea from memory, in your own words and your own sentence structure.","**Check** against the source: is the meaning right? Did any of its phrases creep in?","If you want the exact words, copy them inside quotation marks with the page number, so you can quote them correctly later."]},
+      {ol:["Write the **source details** first: author, year, title and page.","Read the section until you understand it. Use Lesson 4’s skills to break down hard sentences.","**Look away** from the source (cover it or close the tab).","Write the main idea from memory, in your own words and your own sentence structure.","**Check** against the source: is the meaning right? Did any of its phrases creep in?","If you want the exact words, copy them inside quotation marks with the page number, so you can quote them correctly later."]},
       {ex:"Original (invented): “Urban gardens provide residents with fresh produce, opportunities for physical activity and a space for social interaction, particularly in neighbourhoods with few green areas.” (Ortiz, 2022, p. 14)\n\nPatchwritten note ✘: Urban gardens give residents fresh produce, chances for physical activity and a place for social interaction, especially in neighborhoods with few green areas.\n\nNote in own words ✔: Ortiz 2022, p. 14: city gardens → food + exercise + meeting people; benefits greatest where there’s little green space.", label:"Worked example: patchwriting versus your own words"},
       "The patchwritten note swaps a few words (*give* for *provide*, *chances* for *opportunities*) but keeps the original’s sentence shape and most of its phrases. The good note is shorter, uses different structure and symbols, and still records the source and page.",
       "Turning a note into a full paraphrase in an essay is covered in the Research Skills track ({{quote-paraphrase-summary}}, with [[paraphrase]] and [[summary-writing]]). Unit 3 of this elective covers the language of reporting sources in your sentences."
@@ -624,7 +624,7 @@ ICA.addUnit({
       {h:"Free tools to try"},
       {list:["**SkELL** (Sketch Engine for Language Learning) at skell.sketchengine.eu: free, with no registration. Type a word to see example sentences, a **word sketch** (its typical collocations, sorted by grammar) and similar words. It draws on a very large collection of web, news, academic and other texts.","**English-Corpora.org** hosts the *Corpus of Contemporary American English* (COCA) and others. Basic access is free, with daily limits (as of November 2026, 20 searches a day). Paid licenses give more. COCA has an academic section, so you can see how a word behaves in academic texts specifically."]},
       "Use corpus evidence for **patterns**, not for copying sentences: note that *impact* takes *on*, then write your own sentence.",
-      {table:[["Misconception","Closer to the truth"],["Good notes are complete copies of the text.","Good notes are selective, organised and mostly in your own words, with quotations clearly marked."],["Changing a few words makes a note my own.","Swapping synonyms but keeping the structure is patchwriting. Look away and write from memory."],["A translation app is all the dictionary I need.","Translation gives a quick meaning; a learner dictionary shows grammar, collocations and register."],["Corpora are only for linguists.","Free tools such as SkELL let any learner check how a word is used."]]},
+      {table:[["Misconception","Closer to the truth"],["Good notes are complete copies of the text.","Good notes are selective, organized and mostly in your own words, with quotations clearly marked."],["Changing a few words makes a note my own.","Swapping synonyms but keeping the structure is patchwriting. Look away and write from memory."],["A translation app is all the dictionary I need.","Translation gives a quick meaning; a learner dictionary shows grammar, collocations and register."],["Corpora are only for linguists.","Free tools such as SkELL let any learner check how a word is used."]]},
       {terms:["note-making","cornell-notes","outline-notes","mind-map","learner-dictionary","corpus-language","concordance"]}
     ]}
    ],
@@ -743,7 +743,7 @@ ICA.addUnit({
      {t:"In the Introduction, for phrases such as “Little is known about…”", why:"That phrase signals a gap in **earlier** research, which the study tries to fill. It is not a weakness of this study."},
      {t:"In the abstract, for phrases such as “The results show…”", why:"That phrase signals what was found, not what was weak. Look for limitation signposts in the Discussion."}]},
    {id:"e1u1-cp06", lesson:"e1u1-l3", level:2, q:"Pedro meets the word *analyzing* and looks it up in a learner dictionary. Under which headword will he most likely find it?", options:[
-     {t:"*analyze*, because dictionaries list a verb’s *-ing* form under the verb itself", ok:true, why:"A lemma is a headword plus its inflected forms with the same part of speech: *analyze, analyses, analyzed, analyzing*."},
+     {t:"*analyze*, because dictionaries list a verb’s *-ing* form under the verb itself", ok:true, why:"A lemma is a headword plus its inflected forms with the same part of speech: *analyze, analyzes, analyzed, analyzing*."},
      {t:"*analysis*, because all members of a word family share one dictionary entry", why:"*Analysis* is in the same family but is a different lemma (a noun), so it usually has its own entry."},
      {t:"*analytical*, because the adjective is the base form of the whole family", why:"The base of this family is the verb *analyze*. *Analytical* is a derived form with its own entry."},
      {t:"*analyzing*, because every form of a word has its own entry", why:"Inflected forms such as *-ing* and *-ed* forms are normally listed under their headword, not separately."}]},
@@ -757,7 +757,7 @@ ICA.addUnit({
      {t:"Disagree: the AWL is the official university list, so the AVL figures must be wrong", why:"Neither list is official. The AWL is one well-researched list; the AVL and OPAL are alternatives."},
      {t:"Agree: the AVL came from a bigger corpus, so learners can ignore the AWL", why:"A bigger corpus is an advantage, but coverage depends on which texts are measured. Neither list is the only guide."},
      {t:"Disagree: coverage depends on the texts measured, and COCA is the AVL’s source", ok:true, why:"The comparison used COCA, the corpus the AVL was built from. Coverage always depends on the texts you measure, so treat both lists as guides, not rivals."}]},
-   {id:"e1u1-cp09", lesson:"e1u1-l4", level:3, q:"Kofi unpacks this sentence: “The expansion of the reading program was followed by an improvement in attendance.” Which plain version is most faithful?", options:[
+   {id:"e1u1-cp09", lesson:"e1u1-l4", level:3, q:"Kofi breaks down this sentence: “The expansion of the reading program was followed by an improvement in attendance.” Which plain version is most faithful?", options:[
      {t:"Because [someone] expanded the reading program, attendance improved.", why:"*Was followed by* only gives the order in time. *Because* adds a cause that the sentence doesn’t state (compare *led to*)."},
      {t:"After [someone] expanded the reading program, attendance improved.", ok:true, why:"The nouns become verbs again (*expand*, *improve*), *after* keeps the time order, and the unnamed actor stays unnamed."},
      {t:"The reading program expanded because attendance improved.", why:"This reverses the order and adds a cause. In the original, the expansion came first."},
@@ -843,14 +843,14 @@ ICA.addUnit({
      starter:[
       "Research articles have a predictable structure, a bit like a building where every floor has the same layout. Many follow **IMRaD**: Introduction, Methods, Results and Discussion, after a title and an abstract.",
       "Because the structure is predictable, you don’t have to read in printed order. Many readers start with the title and abstract, then the end of the introduction (where the aim is stated), then the figures and the discussion, and only then the methods and results in detail. You can stop at any step if the article turns out not to be useful.",
-      {key:"Know where each kind of information lives in an article, and you can go straight to it."},
+      {key:"Know where each kind of information is found in an article, and you can go straight to it."},
       "Look out for **signpost phrases** too: “The aim of this study was to…” announces the purpose; “One limitation…” announces a weakness."
      ],
      builder:[
       "Writers signal what each part is doing with recurring phrases. Learn them and you can scan for them:",
       {table:[["What you want","Usually found in","Typical phrases"],["Aim or question","End of introduction","The aim of this study was to… / This paper examines…"],["Gap","Introduction","However, little is known about… / Few studies have…"],["Method","Methods","Participants were recruited… / Data were collected…"],["Findings","Results, abstract","The results show… / There was a significant increase in…"],["Interpretation","Discussion","These findings suggest… / One possible explanation is…"],["Limitations","Late in the discussion","One limitation of this study is… / Caution is needed…"]]},
       "Not every article uses IMRaD. Humanities articles and theoretical papers are often organized by argument, with descriptive headings or none. There, the introduction usually states the thesis (“This article argues that…”), and topic sentences carry the structure.",
-      {ex:"Want to know if a study is relevant? → title, abstract, end of introduction.\nWant the main finding? → abstract, first paragraph of the discussion, figures.\nWant to judge the evidence? → methods and results, read closely.\nWant to know the weaknesses? → scan for “limitation”, “caution”, “further research”.", label:"Worked example: where to look for what"},
+      {ex:"To decide if a study is relevant, read the title, the abstract and the end of the introduction.\nTo find the main finding, read the abstract, the first paragraph of the discussion and the figures.\nTo judge the evidence, read the methods and results closely.\nTo find the weaknesses, scan for “limitation”, “caution” and “further research”.", label:"Worked example: where to look for what"},
       "A good habit is to note, for each article you read, the aim, the method in one line, the main finding and one limitation. Those four lines are the core of a literature note."
      ],
      pro:[
@@ -884,7 +884,7 @@ ICA.addUnit({
      pro:[
       "**Word families versus lemmas.** A family groups derivations (analyze, analyst, analytical), which assumes learners can recognize all members once they know one. Gardner and Davies argue that lemmas suit learners below advanced level better, because family members can differ in meaning and part of speech (*economic* and *economical*; *historic* and *historical*). In their comparison, the top 570 AVL families covered about 14% of COCA’s academic texts and the AWL about 7%; both lists are useful, and coverage always depends on the texts measured.",
       "**Coverage targets.** Schmitt, Jiang and Grabe (2011) suggest about 98% vocabulary coverage as a reasonable target for reading academic texts. Paul Nation (2006) estimated that 98% coverage of written texts needs a vocabulary of roughly 8,000–9,000 word families. Academic lists are one efficient step toward that, not the whole journey.",
-      "**Spaced review.** A meta-analysis by Cepeda and colleagues (2006, *Psychological Bulletin*; 317 experiments) confirms that spaced study beats massed study for long-term recall, and that the best gap between sessions grows with how long you need to remember. Combine spacing with **retrieval** (try to recall before you check). Leitner boxes and flashcard apps that schedule reviews implement both; this app’s Arcade Flashcards use boxes with gaps of 1, 3, 7, 14 and 30 days.",
+      "**Spaced review.** A meta-analysis by Cepeda and colleagues (2006, *Psychological Bulletin*; 317 experiments) confirms that spaced study beats massed study for long-term recall, and that the best gap between sessions grows with how long you need to remember. Combine spacing with **retrieval** (try to recall before you check). Leitner boxes and flashcard apps that schedule reviews implement both; this app’s Arcade Flashcards use boxes with gaps of 1, 3, 7, 14, 30, 60 and 120 days.",
       "**Collocation lists** exist too, and field-specific lists (for example for medicine or engineering) can serve specialists better than general academic lists. A corpus tool ({{dictionaries-corpora}}) lets you check any word’s collocations yourself."
      ]
     },
@@ -894,13 +894,13 @@ ICA.addUnit({
     checked:"2026-11"},
 
    {id:"noun-phrases-nominalisation", title:"Long noun phrases and nominalization", aka:["nominalization","noun phrase","head noun","grammatical metaphor","compressed style"], tags:["academic english","grammar","reading"],
-    summary:"Why academic sentences pack information into nouns, and how to unpack them: find the head noun, then turn nominalizations back into actions.",
+    summary:"Why academic sentences pack information into nouns, and how to break them down: find the head noun, then turn nominalizations back into actions.",
     levels:{
      starter:[
       "Academic sentences often feel heavy because a lot of information is packed into **nouns**. “Because prices rose quickly, families bought less food” becomes “The rapid rise in prices led to a reduction in household food purchases.”",
-      "Turning an action or quality into a noun is called **nominalisation** (US spelling: nominalization): *analyse* → *analysis*, *grow* → *growth*, *important* → *importance*.",
+      "Turning an action or quality into a noun is called **nominalization** (UK spelling: nominalisation): *analyze* → *analysis*, *grow* → *growth*, *important* → *importance*.",
       "To understand a heavy sentence, find its **main verb**, then the **head noun** of the subject (the noun the phrase is really about). Then turn the nominalizations back into verbs and ask who did what.",
-      {key:"Find the main verb, find the head noun, then unpack the nouns back into actions."},
+      {key:"Find the main verb, find the head noun, then turn the nouns back into actions."},
       "Nominalization isn’t bad: it is normal in academic English. It just takes practice to read."
      ],
      builder:[
@@ -937,7 +937,7 @@ ICA.addUnit({
       {table:[["Kind of reporting verb","Examples","Usual signal"],["Neutral","states, reports, describes, notes, observes","No judgment"],["Accepting","shows, demonstrates, establishes, confirms","Treated as true"],["Tentative","suggests, proposes, hypothesizes","The source is cautious"],["Distancing","claims, alleges","Reported without acceptance; often doubted"]]},
       "*Argue* is common and fairly neutral: it presents a position that others could dispute. In some humanities fields it is the default verb. So read reporting verbs together with what follows: “X claims… However…” clearly prepares a disagreement.",
       "When you read a literature review, list who is reported with which verb. In a few sentences you will see which studies the writer relies on.",
-      {ex:"Mensah (2018) **reports** that students in garden schools ate more vegetables, and Lee (2020) **demonstrates** a similar effect in a larger sample. Haddad (2019) **claims** that gardens also raise test scores, but this study had no comparison group. **It seems likely** that gardens improve diet; their effect on learning **remains unclear**.\n\nReading: reports = neutral; demonstrates = accepted; claims + criticism = doubted; it seems likely = hedge; remains unclear = no commitment.", label:"Worked example (invented)"},
+      {ex:"Mensah (2018) **reports** that students in garden schools ate more vegetables, and Lee (2020) **demonstrates** a similar effect in a larger sample. Haddad (2019) **claims** that gardens also raise test scores, but this study had no comparison group. **It seems likely** that gardens improve diet; their effect on learning **remains unclear**.\n\nHow to read it: *reports* is neutral, *demonstrates* shows the finding is accepted, *claims* plus a criticism shows doubt, *it seems likely* is a hedge, and *remains unclear* makes no commitment.", label:"Worked example (invented)"},
       "Hedges also come in several grammatical forms: modal verbs (*may*, *might*, *could*), lexical verbs (*suggest*, *appear*, *seem*, *tend*), adverbs (*possibly*, *probably*, *often*), adjectives (*likely*, *possible*) and limiting phrases (*in most cases*, *to some extent*)."
      ],
      pro:[
@@ -1021,12 +1021,12 @@ ICA.addUnit({
    {id:"scanning", term:"Scanning", def:"Searching a text quickly for one specific piece of information, such as a number, name or definition, without reading the rest.", codex:"reading-strategies-eap"},
    {id:"intensive-reading", term:"Intensive reading", def:"Reading slowly and carefully to understand every point of a passage, often more than once.", codex:"reading-strategies-eap"},
    {id:"word-family", term:"Word family", def:"A base word with its inflected forms and the words derived from it, such as analyze, analysis, analyst, analytical and analytically.", codex:"academic-vocabulary"},
-   {id:"lemma", term:"Lemma", def:"A headword and its inflected forms with the same part of speech, such as analyze, analyses, analyzed and analyzing. Dictionaries are usually organized by lemma.", codex:"academic-vocabulary"},
+   {id:"lemma", term:"Lemma", def:"A headword and its inflected forms with the same part of speech, such as analyze, analyzes, analyzed and analyzing. Dictionaries are usually organized by lemma.", codex:"academic-vocabulary"},
    {id:"collocation", term:"Collocation", def:"Words that go together more often than chance would predict and sound natural to expert users, such as conduct research or a significant difference.", codex:"academic-vocabulary"},
    {id:"academic-word-list", term:"Academic Word List (AWL)", def:"Averil Coxhead’s list (2000) of 570 word families common across academic texts in many fields, excluding the 2,000 most frequent general English words.", codex:"academic-vocabulary"},
    {id:"academic-vocabulary-list", term:"Academic Vocabulary List (AVL)", def:"Dee Gardner and Mark Davies’s list (2014) of about 3,000 core academic lemmas, built from the 120-million-word academic part of the Corpus of Contemporary American English.", codex:"academic-vocabulary"},
    {id:"spaced-review", term:"Spaced review", def:"Reviewing material at growing intervals (for example after one day, three days, a week) and testing yourself each time, instead of studying it all at once.", codex:"academic-vocabulary"},
-   {id:"nominalisation", term:"Nominalization", def:"Expressing an action or quality as a noun, such as analyse → analysis or important → importance. US spelling: nominalization.", codex:"noun-phrases-nominalisation"},
+   {id:"nominalisation", term:"Nominalization", def:"Expressing an action or quality as a noun, such as analyze → analysis or important → importance. UK spelling: nominalisation.", codex:"noun-phrases-nominalisation"},
    {id:"noun-phrase", term:"Noun phrase", def:"A group of words built around one main noun (the head noun), such as “the rapid growth of informal settlements”, where the head is growth.", codex:"noun-phrases-nominalisation"},
    {id:"stance", term:"Stance", def:"How a writer shows how certain they are about a claim and what they think of it, for example through hedges, boosters, attitude markers and reporting verbs.", codex:"reading-critically-language"},
    {id:"reporting-verb", term:"Reporting verb", def:"A verb used to report what a source says or found, such as states, shows, suggests or claims. The choice often shows what the writer thinks of the source.", codex:"reading-critically-language"},
@@ -1198,7 +1198,7 @@ ICA.addUnit({
      {t:"may", why:"*May* is a hedge: it shows caution."},
      {t:"possibly", why:"*Possibly* is a hedge."},
      {t:"appears", why:"*Appears* presents a claim as how things seem: a hedge."}]},
-   {id:"e1u1-q32", lesson:"e1u1-l4", level:3, q:"A review says: “Lee (2020) demonstrates that the programme reduced costs, while Park (2019) claims it also improved quality.” What can you infer about the writer’s view?", options:[
+   {id:"e1u1-q32", lesson:"e1u1-l4", level:3, q:"A review says: “Lee (2020) demonstrates that the program reduced costs, while Park (2019) claims it also improved quality.” What can you infer about the writer’s view?", options:[
      {t:"The writer accepts Lee’s finding but keeps a distance from Park’s claim.", ok:true, why:"*Demonstrates* presents the finding as established; *claims* reports without accepting."},
      {t:"The writer trusts both studies equally.", why:"Different verbs send different signals: *demonstrates* accepts, *claims* distances."},
      {t:"The writer doubts Lee and trusts Park.", why:"It’s the other way round."},
@@ -1209,7 +1209,7 @@ ICA.addUnit({
      {t:"demonstrates", why:"*Demonstrates* signals that the writer accepts the claim."},
      {t:"claims", why:"*Claims* usually signals distance."}]},
    {id:"e1u1-q34", lesson:"e1u1-l4", level:2, q:"Which plain version keeps the meaning of “The rapid rise in prices led to a reduction in food purchases”?", options:[
-     {t:"Because prices rose quickly, people bought less food.", ok:true, why:"*Rise* → rose, *reduction in purchases* → bought less, and *led to* → because. The cause stays first."},
+     {t:"Because prices rose quickly, people bought less food.", ok:true, why:"*Rise* becomes *rose*, *reduction in purchases* becomes *bought less*, and *led to* becomes *because*. The cause stays first."},
      {t:"Because people bought less food, prices rose quickly.", why:"This reverses cause and effect."},
      {t:"Prices rose quickly, and people bought more food.", why:"A *reduction* means less, not more."},
      {t:"Prices fell quickly, so people bought less food.", why:"A *rise* means prices went up."}]},

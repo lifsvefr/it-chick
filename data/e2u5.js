@@ -260,10 +260,10 @@ ICA.addUnit({
       {t:"Aberystwyth founds the first Department of International Politics", why:"1919, the date in the standard founding story."}
     ]},
     {id:"e2u5-l6-x2", after:4, type:"mcq", q:"What does Robert Vitalis’s research on the early American field show?", options:[
-      {t:"Much of its early work was about empire and “race development”, and Black scholars who challenged this were later left out of its history.", ok:true, why:"Right. Vitalis traces the *Journal of Race Development* becoming the *Journal of International Relations* and then part of *Foreign Affairs*, and shows how the Howard University scholars were written out."},
+      {t:"It was often about empire and race, and Black critics were later left out of its history.", ok:true, why:"Right. Much early work was about empire and “race development”, and the Black scholars who challenged this were later left out. Vitalis traces the *Journal of Race Development* becoming the *Journal of International Relations* and then part of *Foreign Affairs*, and shows how the Howard University scholars were written out."},
       {t:"The field began in the United States in 1910, not in Wales in 1919.", why:"Vitalis doesn’t move the date. He shows what the early field was concerned with, and who was left out of its history."},
       {t:"Early IR scholars paid no attention to race at all.", why:"The opposite: race and empire were central concerns of much early work."},
-      {t:"The Howard scholars agreed with the idea of “race development”.", why:"They challenged it. That is why Vitalis argues their exclusion from the field’s history matters."}
+      {t:"The Howard scholars agreed with the idea of “race development” and helped to spread it widely.", why:"They challenged it. That is why Vitalis argues their exclusion from the field’s history matters."}
     ]},
     {id:"e2u5-l6-x3", after:5, type:"mcq", q:"A report on a new military base abroad lists the two governments, the treaty and the cost. Which question would Cynthia Enloe most likely add?", options:[
       {t:"How does the base shape the lives of women who live and work around it?", ok:true, why:"Right. Her question “Where are the women?” looks at the everyday lives and work that keep international politics going, which official reports often leave out."},
@@ -528,9 +528,9 @@ ICA.addUnit({
       {t:"A state collects taxes from everyone living in its territory.", b:0, why:"Authority over its own people and territory is internal sovereignty."}
     ]},
     {id:"e2u5-l7-x2", after:1, type:"mcq", q:"A UN committee criticizes how a country runs its prisons. The government replies: “This is our internal affair.” Which part of the UN Charter is the government appealing to?", options:[
-      {t:"Article 2(7), which bars the UN from intervening in matters essentially within a state’s domestic jurisdiction", ok:true, why:"Right. Governments often cite Article 2(7). Whether prison conditions are purely domestic is debated, because states have also signed human rights treaties."},
+      {t:"Article 2(7), on matters within a state’s domestic jurisdiction", ok:true, why:"Right. It bars the UN from intervening in matters essentially within a state’s domestic jurisdiction. Governments often cite Article 2(7). Whether prison conditions are purely domestic is debated, because states have also signed human rights treaties."},
       {t:"Article 2(1), sovereign equality", why:"Sovereign equality is about states being equal to each other. The government’s point is that outsiders should stay out of its domestic affairs."},
-      {t:"Article 2(4), the ban on the use of force", why:"No one used or threatened force here. The dispute is about criticism of domestic affairs."},
+      {t:"Article 2(4), the ban on the threat or use of force against other states", why:"No one used or threatened force here. The dispute is about criticism of domestic affairs."},
       {t:"Article 4, on admitting new members", why:"Article 4 is about joining the UN, not about interference."}
     ]},
     {id:"e2u5-l2-x7", after:2, type:"mcq", q:"Stephen Krasner described sovereignty as “organized hypocrisy”. What did he mean?", options:[
@@ -788,7 +788,7 @@ ICA.addUnit({
       {t:"Anarchy means anarchist movements govern most countries.", why:"In IR the word has nothing to do with anarchist political movements."}
     ]},
     {id:"e2u5-l3-x10", after:1, type:"mcq", q:"Norway and Sweden share a long border, and neither fears an attack from the other. How would Alexander Wendt explain this?", options:[
-      {t:"Anarchy is what states make of it: these two see each other as friends, so the lack of a world government doesn’t make them afraid.", ok:true, why:"Right. Wendt argues that how dangerous anarchy is depends on how states see each other."},
+      {t:"Anarchy is what states make of it: these two see each other as friends.", ok:true, why:"Right. So the lack of a world government doesn’t make them afraid. Wendt argues that how dangerous anarchy is depends on how states see each other."},
       {t:"There is a world government above Norway and Sweden that keeps the peace.", why:"There isn’t. Both exist in the same anarchy as everyone else; the difference is in how they see each other."},
       {t:"Anarchy always forces neighbors into a security dilemma, so they must secretly fear each other.", why:"That is the self-help reading pushed to an extreme. Wendt’s point is that anarchy doesn’t decide this on its own."},
       {t:"Small states can’t fight wars, so anarchy doesn’t apply to them.", why:"Anarchy applies to all states. Size isn’t the reason for this peace."}
@@ -1100,8 +1100,8 @@ ICA.addUnit({
       {t:"A rising power was quickly catching up with the leading power.", b:2, why:"A shift in the distribution of power among states: the system level."}
     ]},
     {id:"e2u5-l4-x5", after:4, type:"mcq", q:"Which explanation of the Montreal Protocol’s success is pitched at the **system** level?", options:[
-      {t:"The leading power pushed others, and a few rich producer states could cover most of the problem by agreeing among themselves.", ok:true, why:"Right. The spread of power and production among states, and the bargain between them, describe the system level."},
-      {t:"Mostafa Tolba, head of the UN Environment Programme, pushed the negotiators hard.", why:"One person’s drive points to the individual level."},
+      {t:"The leading power pushed others, and a few rich producer states agreed among themselves.", ok:true, why:"Right. The spread of power and production among states, and the bargain between them, describe the system level."},
+      {t:"Mostafa Tolba, head of the UN Environment Programme, pushed the negotiators hard at every meeting.", why:"One person’s drive points to the individual level."},
       {t:"US chemical companies came to accept limits once they had substitute chemicals.", why:"Industry interests inside one country are a state-level explanation."},
       {t:"Two scientists’ 1974 warning made the danger clear.", why:"The work of particular people points to the individual level."}
     ]},
@@ -1238,10 +1238,10 @@ ICA.addUnit({
       {t:"It had no rules at all.", why:"It had detailed rules about missions, gifts, rank and trade."}
     ]},
     {id:"e2u5-l5-x1", after:2, type:"mcq", q:"What did the Berlin Conference of 1884–1885 do?", options:[
-      {t:"Outside powers, almost all of them European, agreed rules among themselves for claiming African territory. No African rulers were present.", ok:true, why:"Right. It set terms for the “scramble for Africa” among outsiders, without the people whose land was being divided."},
+      {t:"Outside powers agreed rules for claiming African territory, with no African rulers present.", ok:true, why:"Right. Almost all of the powers were European. It set terms for the “scramble for Africa” among outsiders, without the people whose land was being divided."},
       {t:"It ended colonial rule in Africa.", why:"The opposite: it helped speed up European colonization of Africa. Most African independence came in the 1950s–1970s."},
       {t:"It founded the League of Nations.", why:"The League began in 1920, after the First World War."},
-      {t:"African kingdoms agreed their borders with each other.", why:"African rulers weren’t invited; the borders were drawn by Europeans."}
+      {t:"African kingdoms and European powers agreed their borders together, as equal partners at the table.", why:"African rulers weren’t invited; the borders were drawn by Europeans."}
     ]},
     {id:"e2u5-l5-x10", after:3, type:"mcq", q:"Under a 19th-century treaty, a foreign merchant accused of a crime in a port city is tried by his own country’s consul, not by the local courts. What does this show?", options:[
       {t:"An unequal treaty: the host state did not have full authority over its own territory.", ok:true, why:"Right. Special courts for foreigners were a typical feature of unequal treaties, and they broke the host state’s internal sovereignty."},
@@ -1362,10 +1362,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u5-l10-x1", after:0, type:"mcq", q:"Why does the historian Erez Manela call 1919 “the Wilsonian moment”?", options:[
-      {t:"Nationalists across the colonized world hoped Wilson’s talk of self-determination would apply to them.", ok:true, why:"Right. People from Egypt, India, China and Korea appealed to it at the peace conference. When the victors applied it mainly in Europe, protests broke out."},
+      {t:"Colonized peoples hoped Wilson’s talk of self-determination would apply to them.", ok:true, why:"Right. Nationalists across the colonized world hoped this. People from Egypt, India, China and Korea appealed to it at the peace conference. When the victors applied it mainly in Europe, protests broke out."},
       {t:"Wilson freed all the colonies in 1919.", why:"He didn’t. The victors kept their colonies, which is why so many people felt let down."},
       {t:"It was the moment the United Nations was founded.", why:"The UN was founded in 1945. In 1919 the League of Nations was being planned."},
-      {t:"The United States joined the League of Nations in 1919.", why:"The United States never joined the League."}
+      {t:"The United States joined the League of Nations in 1919, just as Wilson had promised.", why:"The United States never joined the League."}
     ]},
     {id:"e2u5-l10-x2", after:1, type:"mcq", q:"After 1919, a former Ottoman territory is placed under French rule, with reports sent to the League of Nations, until it is judged “ready” to govern itself. What is this?", options:[
       {t:"A League of Nations mandate", ok:true, why:"Right. The mandate system placed former German colonies and Ottoman lands under victorious powers, supervised by the League and ranked by how soon they were thought ready for self-government."},
@@ -1386,8 +1386,8 @@ ICA.addUnit({
       ["Namibia","1990","One of the last African states to win independence."]
     ]},
     {id:"e2u5-l5-x7", after:4, type:"mcq", q:"A news article describes Australia as part of the Global South because it lies south of the equator. What is the problem?", options:[
-      {t:"“Global South” is a political and economic grouping. It is mostly countries with colonial histories that are outside the richest economies. It is not a geographic line. Australia usually isn’t counted.", ok:true, why:"Right. The term describes shared histories and positions in the world economy, not latitude."},
-      {t:"There is no problem: every country south of the equator is in the Global South.", why:"Geography isn’t the test. Many Global South countries lie north of the equator, such as India and most of West Africa."},
+      {t:"“Global South” is a political and economic grouping, not a line on a map; Australia usually isn’t counted.", ok:true, why:"Right. It is mostly countries with colonial histories that are outside the richest economies. The term describes shared histories and positions in the world economy, not latitude."},
+      {t:"There is no problem: every country south of the equator is in the Global South, by definition of the term.", why:"Geography isn’t the test. Many Global South countries lie north of the equator, such as India and most of West Africa."},
       {t:"The term only covers Africa.", why:"It is usually used for much of Africa, Asia, Latin America, the Caribbean and the Pacific."},
       {t:"The term means the Cold War’s Soviet bloc.", why:"The Soviet bloc was sometimes called the “Second World”; Global South is a different idea."}
     ]},
@@ -1941,12 +1941,12 @@ ICA.addUnit({
    {id:"e2u5-q07", lesson:"e2u5-l1", level:2, q:"Lucía’s essay question is: “Should rich countries accept more refugees?” What will a good answer need?", options:[
      {t:"Evidence about effects, and an open statement of the values used to judge them.", ok:true, why:"Right. “Should” makes it a judging question. Evidence helps, but the answer also rests on values such as fairness, safety or duty, so a good essay states them."},
      {t:"Only numbers, because every question in IR has one factual answer.", why:"Numbers help, but they can’t settle what ought to happen on their own."},
-     {t:"Only the author’s feelings, because evidence is useless for judging questions.", why:"Evidence still matters: it shows what different choices would actually lead to."},
+     {t:"Only the author’s own feelings, because evidence is useless for answering judging questions.", why:"Evidence still matters: it shows what different choices would actually lead to."},
      {t:"Nothing: judging questions don’t belong in IR.", why:"Judging (normative) questions are part of IR. Good work just labels them as such."}]},
    {id:"e2u5-q08", lesson:"e2u5-l1", level:3, q:"Oluwaseun reads that fuel prices in his city rose after fighting closed a shipping route on another continent. Which idea does this best illustrate?", options:[
      {t:"Events in one place can change daily life far away, through trade and markets.", ok:true, why:"Right. Countries depend on each other through trade, so a distant conflict can reach local prices. This is one reason IR studies the world economy."},
      {t:"Prices are set by a world government.", why:"There is no world government. Prices move through markets."},
-     {t:"It has nothing to do with international relations, because it’s about fuel.", why:"Trade between countries, and the conflicts that disrupt it, are core IR topics."},
+     {t:"It has nothing to do with international relations, because fuel prices are a purely local matter.", why:"Trade between countries, and the conflicts that disrupt it, are core IR topics."},
      {t:"It proves that every country produces all its own fuel.", why:"It shows the opposite: many countries depend on imports."}]},
    {id:"e2u5-q46", lesson:"e2u5-l1", level:2, q:"Which of these is mainly a **foreign policy** decision?", options:[
      {t:"A government decides to open an embassy in a neighboring country.", ok:true, why:"Right. Foreign policy is what a government does toward the outside world, and opening an embassy is a step in relations with another state."},
@@ -1954,8 +1954,8 @@ ICA.addUnit({
      {t:"A city council builds a new library.", why:"That is a local decision with no other country involved."},
      {t:"A court rules on a tax case between two citizens.", why:"That is domestic law, inside one country."}]},
    {id:"e2u5-q47", lesson:"e2u5-l1", level:3, q:"Ana says: “IR is just opinions about foreign policy.” Which reply is best?", options:[
-     {t:"IR uses evidence such as archives, data and interviews, and it labels its judging debates as judging debates.", ok:true, why:"Right. IR has both explaining and judging questions. Good work tests explanations with evidence and says openly when it is making a value judgment."},
-     {t:"She’s right: IR has no way of checking claims.", why:"IR checks claims against documents, data, interviews and careful comparison."},
+     {t:"IR tests claims with evidence, and it says openly when it is making a judgment.", ok:true, why:"Right. IR uses evidence such as archives, data and interviews. IR has both explaining and judging questions. Good work tests explanations with evidence and says openly when it is making a value judgment."},
+     {t:"She’s right: IR has no way of checking claims, so every answer is just a personal view.", why:"IR checks claims against documents, data, interviews and careful comparison."},
      {t:"IR uses only mathematics, so opinions play no part.", why:"IR uses many methods, and it also has judging debates about what should happen."},
      {t:"IR avoids judging questions completely.", why:"Judging questions are part of IR. The point is to keep them apart from explaining questions."}]},
    /* ---- Lesson 2 · Where the field came from ---- */
@@ -1965,7 +1965,7 @@ ICA.addUnit({
      {t:"Paris, in 1648", why:"1648 is the date of the Peace of Westphalia, signed in Münster and Osnabrück, not the founding of a university department."},
      {t:"New York, in 1961", why:"Far too late, and the wrong place."}]},
    {id:"e2u5-q04", lesson:"e2u5-l6", level:2, q:"Why was the early field of IR so hopeful about preventing war?", options:[
-     {t:"It was founded just after the First World War, and many founders hoped law and the League of Nations could make war less likely.", ok:true, why:"Right. The Aberystwyth gift was made in memory of students killed in the war, to study the problems raised by the new League. That hope is what E. H. Carr later attacked."},
+     {t:"It began just after the First World War, when many hoped the League could prevent war.", ok:true, why:"Right. Many founders hoped law and the League of Nations could make war less likely. The Aberystwyth gift was made in memory of students killed in the war, to study the problems raised by the new League. That hope is what E. H. Carr later attacked."},
      {t:"It was founded after the Second World War, when nuclear weapons seemed to make war impossible.", why:"The first department was founded in 1919, after the First World War."},
      {t:"Its founders believed that power did not exist between states.", why:"That overstates it. Carr accused them of underrating power, not of denying it."},
      {t:"Its founders had never seen a major war.", why:"The opposite: the field was born from the shock of the First World War."}]},
@@ -1985,10 +1985,10 @@ ICA.addUnit({
      {t:"Thucydides, in ancient Greece", why:"Thucydides wrote in Greek about the war between Athens and Sparta; the English word came much later."},
      {t:"The UN, in 1945", why:"The word predates the UN by over 150 years."}]},
    {id:"e2u5-q48", lesson:"e2u5-l6", level:2, q:"Why do historians of the field now stress scholars such as Ralph Bunche and Merze Tate of Howard University?", options:[
-     {t:"They challenged the racial thinking in much early American IR, yet were long left out of the field’s history.", ok:true, why:"Right. Robert Vitalis shows how the Howard scholars questioned ideas of “race development” and how the field’s story of itself later left them out."},
+     {t:"They challenged racial thinking in early American IR, yet were long left out of its history.", ok:true, why:"Right. Robert Vitalis shows how the Howard scholars questioned ideas of “race development” and how the field’s story of itself later left them out."},
      {t:"They founded the Aberystwyth department in 1919.", why:"That department was founded in Wales, with Alfred Zimmern as its first professor."},
      {t:"They coined the word “international”.", why:"Jeremy Bentham coined it, in a book written in 1780."},
-     {t:"They argued that empires should last forever.", why:"The opposite: their work challenged empire and racial hierarchy."}]},
+     {t:"They argued that European empires should last forever and that IR should study only Europe.", why:"The opposite: their work challenged empire and racial hierarchy."}]},
    /* ---- Lesson 3 · What makes a state ---- */
    {id:"e2u5-q10", lesson:"e2u5-l2", level:1, q:"Which list gives the four Montevideo criteria for statehood?", options:[
      {t:"Population, territory, government, capacity for foreign relations", ok:true, why:"Correct: a permanent population, a defined territory, a government, and the capacity to enter into relations with other states (Article 1 of the 1933 Montevideo Convention)."},
@@ -2002,7 +2002,7 @@ ICA.addUnit({
      {t:"Because the UN re-signs all treaties after each election.", why:"There is no such procedure."}]},
    {id:"e2u5-q12", lesson:"e2u5-l2", level:2, q:"Which statement matches the **constitutive** view of recognition?", options:[
      {t:"An entity becomes a state, in the eyes of other states, when they recognize it.", ok:true, why:"Right. On this view, recognition creates (constitutes) statehood."},
-     {t:"An entity is a state as soon as it meets the criteria, whatever others say.", why:"That is the declaratory view, which Montevideo’s Article 3 takes."},
+     {t:"An entity is a state as soon as it meets the four criteria, whatever other states say.", why:"That is the declaratory view, which Montevideo’s Article 3 takes."},
      {t:"Recognition is impossible under international law.", why:"States recognize each other all the time."},
      {t:"Only the UN Secretary-General can recognize states.", why:"Recognition is done by individual states. The UN admits members, a separate step."}]},
    {id:"e2u5-q49", lesson:"e2u5-l2", level:2, q:"An island state of about 10,000 people has its own government and makes its own treaties. A commentator says it is “too small to be a real state”. What does the Montevideo Convention imply?", options:[
@@ -2018,7 +2018,7 @@ ICA.addUnit({
    {id:"e2u5-q51", lesson:"e2u5-l2", level:3, q:"After a coup in Country Z, most other countries keep treating Z as a state but refuse to accept the new rulers as its government. What are they doing?", options:[
      {t:"Recognizing the state while withholding recognition of the new government", ok:true, why:"Right. Recognition of a state and recognition of a government are different. The state continues; the question is who may speak for it."},
      {t:"Withdrawing recognition of Z as a state", why:"They still treat Z as a state. Only the new rulers are in question."},
-     {t:"Applying the constitutive view of statehood", why:"That view is about whether a state exists at all. Here no one doubts that Z is a state."},
+     {t:"Applying the constitutive view, so Z stops being a state until it is recognized", why:"That view is about whether a state exists at all. Here no one doubts that Z is a state."},
      {t:"Expelling Z from the UN", why:"Nothing here removes Z from the UN. Other states are only deciding who represents it."}]},
    /* ---- Lesson 4 · Sovereignty ---- */
    {id:"e2u5-q13", lesson:"e2u5-l7", level:1, q:"What does Article 2(1) of the UN Charter say the UN is based on?", options:[
@@ -2042,15 +2042,15 @@ ICA.addUnit({
      {t:"A people’s right to choose its political status", why:"That is self-determination."},
      {t:"Membership of the United Nations", why:"UN membership is a separate matter. Sovereignty comes first."}]},
    {id:"e2u5-q53", lesson:"e2u5-l7", level:2, q:"Members of a regional union let a shared court settle their trade disputes, and any member may leave the union. How do many international lawyers describe this?", options:[
-     {t:"As an exercise of sovereignty, because the states chose it and can, in principle, leave", ok:true, why:"Right. Many lawyers see joining as a sovereign act. Critics reply that leaving may be too costly to be a real choice."},
+     {t:"As an exercise of sovereignty, because the states chose it and can leave", ok:true, why:"Right. The states chose it and can, in principle, leave. Many lawyers see joining as a sovereign act. Critics reply that leaving may be too costly to be a real choice."},
      {t:"As the end of the members’ statehood", why:"The members remain states with populations, territory, governments and independence."},
      {t:"As organized hypocrisy", why:"Krasner’s phrase is about claiming a rule while breaking it. Here the states openly agreed."},
-     {t:"As a breach of Article 2(7) of the UN Charter", why:"Article 2(7) limits the UN. It doesn’t stop states from agreeing to shared courts."}]},
+     {t:"As a breach of Article 2(7) of the UN Charter, which protects domestic jurisdiction", why:"Article 2(7) limits the UN. It doesn’t stop states from agreeing to shared courts."}]},
    {id:"e2u5-q54", lesson:"e2u5-l7", level:3, q:"Why does the Peace of Augsburg (1555) matter to the “Westphalian myth” debate?", options:[
-     {t:"The rule that a ruler could choose his territory’s religion dates from 1555, so 1648 didn’t create it.", ok:true, why:"Right. This is one of the pieces of evidence Osiander and others use to show that 1648 did not invent the ideas it is credited with."},
+     {t:"The rule that a ruler chose his territory’s religion dates from 1555, not 1648.", ok:true, why:"Right. This is one of the pieces of evidence Osiander and others use to show that 1648 did not invent the ideas it is credited with."},
      {t:"It abolished the Holy Roman Empire.", why:"The Empire lasted until 1806."},
      {t:"It founded the United Nations.", why:"The UN was founded in 1945."},
-     {t:"It created the first sovereign states outside Europe.", why:"Augsburg was a settlement inside the Holy Roman Empire."}]},
+     {t:"It created the first sovereign states outside Europe, almost a century before Westphalia.", why:"Augsburg was a settlement inside the Holy Roman Empire."}]},
    /* ---- Lesson 5 · Nations ---- */
    {id:"e2u5-q15", lesson:"e2u5-l8", level:1, q:"What did Benedict Anderson mean by calling nations “imagined communities”?", options:[
      {t:"Members never meet most others, yet feel bound together.", ok:true, why:"Right. They feel bound together through shared stories, symbols and media. “Imagined” doesn’t mean fake: the bond is real in its effects."},
@@ -2068,9 +2068,9 @@ ICA.addUnit({
      {t:"Non-interference", why:"Non-interference protects existing states from outsiders. It isn’t a claim to independence."},
      {t:"Recognition", why:"Recognition is what other states may do afterwards. The movement’s claim rests on self-determination."}]},
    {id:"e2u5-q55", lesson:"e2u5-l8", level:1, q:"What is a **stateless nation**?", options:[
-     {t:"A nation without a state of its own, whose members live as citizens or residents of one or more other states", ok:true, why:"Correct. The Kurds are often given as an example."},
+     {t:"A nation without a state of its own, whose members live in other states", ok:true, why:"Correct. Its members are citizens or residents of one or more other states. The Kurds are often given as an example."},
      {t:"A state with no nation inside it", why:"Every state has people. A stateless nation is the reverse: a nation without a state."},
-     {t:"A person who has no citizenship of any state", why:"That is a stateless person, a different idea. A stateless nation is a whole people without its own state."},
+     {t:"A person who has no citizenship of any state, also called a stateless person", why:"That is a stateless person, a different idea. A stateless nation is a whole people without its own state."},
      {t:"A nation that refuses to join the UN", why:"Only states can join the UN. A stateless nation has no state to join with."}]},
    {id:"e2u5-q56", lesson:"e2u5-l8", level:2, q:"A party says only people whose ancestors were born in the country can ever be “real” members of the nation. Which idea does this lean on?", options:[
      {t:"Ethnic nationalism", ok:true, why:"Right. It bases belonging on descent, so newcomers can never fully join."},
@@ -2140,8 +2140,8 @@ ICA.addUnit({
      {t:"Does it care about the climate?", why:"All three joined the campaign. Caring isn’t what defines an IGO."},
      {t:"Is it older than ten years?", why:"Age doesn’t decide what kind of actor something is."}]},
    {id:"e2u5-q60", lesson:"e2u5-l9", level:3, q:"The Red Cross (ICRC) meets the leaders of an armed group so that it can visit detainees. A critic says the Red Cross is “supporting rebels”. What is the best response?", options:[
-     {t:"Talking with armed groups to reach civilians and detainees does not mean approving of them.", ok:true, why:"Right. Humanitarian law binds all parties to a conflict, and the ICRC engages with them to protect people, without approving their aims."},
-     {t:"The critic is right: any contact with an armed group means support.", why:"Contact for humanitarian reasons is not the same as support, and it often saves lives."},
+     {t:"Talking with armed groups to reach detainees does not mean approving of them.", ok:true, why:"Right. Humanitarian law binds all parties to a conflict, and the ICRC engages with them to protect people, without approving their aims."},
+     {t:"The critic is right: any contact with an armed group means supporting its aims.", why:"Contact for humanitarian reasons is not the same as support, and it often saves lives."},
      {t:"Armed groups are IGOs, so meeting them is normal diplomacy.", why:"Armed groups are not IGOs; IGOs are made up of states."},
      {t:"The Red Cross is a government agency, so it must meet everyone.", why:"The ICRC is a private, independent organization, not a government agency."}]},
    /* ---- Lesson 8 · Levels of analysis ---- */
@@ -2166,13 +2166,13 @@ ICA.addUnit({
      {t:"Both are using the individual level.", why:"Industry lobbying is state-level politics; a rival power’s moves are system-level."},
      {t:"Neither is using a level of analysis.", why:"Both are, without naming them."}]},
    {id:"e2u5-q32", lesson:"e2u5-l4", level:3, q:"An essay starts by explaining one country’s decision through its election campaign. It ends: “This proves that all states balance against rising powers.” What is the main problem?", options:[
-     {t:"It slides from the state level to the system level without noticing, which is Singer’s level-of-analysis problem.", ok:true, why:"Right. Evidence about one country’s election can’t prove a law about the whole system. Singer warned analysts to choose a level and be clear when they switch."},
+     {t:"It slides from the state level to the system level without noticing.", ok:true, why:"Right. This is Singer’s level-of-analysis problem. Evidence about one country’s election can’t prove a law about the whole system. Singer warned analysts to choose a level and be clear when they switch."},
      {t:"Elections can never affect foreign policy.", why:"They often do. The problem is the jump to a claim about all states."},
-     {t:"It uses too many levels at once, which is never allowed.", why:"Using several levels is fine if each is named. The problem is switching without noticing."},
+     {t:"It uses too many levels of analysis at once, which IR scholars never allow.", why:"Using several levels is fine if each is named. The problem is switching without noticing."},
      {t:"There is no problem: one case proves a general law.", why:"One case can’t prove a pattern across all states."}]},
    {id:"e2u5-q33", lesson:"e2u5-l4", level:2, q:"Which explanation of the end of the Cold War is pitched at the **system** level?", options:[
      {t:"The arms race with the United States made it too costly for the Soviet Union to keep up.", ok:true, why:"Right. Competition between the two superpowers is about relations between states: the system level."},
-     {t:"Gorbachev came to believe that Western Europe was not a real threat.", why:"A leader’s beliefs point to the individual level."},
+     {t:"Gorbachev came to believe that Western Europe was not a real military threat to the Soviet Union.", why:"A leader’s beliefs point to the individual level."},
      {t:"The Soviet economy had grown slowly for years.", why:"A country’s own economy is a state-level cause."},
      {t:"Gorbachev chose not to send troops into Eastern Europe in 1989.", why:"One leader’s choice points to the individual level."}]},
    {id:"e2u5-q34", lesson:"e2u5-l4", level:1, q:"What did the Montreal Protocol (1987) set out to do?", options:[
@@ -2181,14 +2181,14 @@ ICA.addUnit({
      {t:"Set up the United Nations", why:"The UN was set up in 1945."},
      {t:"Ban landmines", why:"That was the 1997 Mine Ban Treaty."}]},
    {id:"e2u5-q35", lesson:"e2u5-l4", level:3, q:"Priya’s essay says: “Wars happen because of human nature: people are aggressive.” What is the main weakness?", options:[
-     {t:"Human nature is roughly constant, so it can’t explain why wars happen at some times and not others.", ok:true, why:"Right. Waltz made exactly this point about first-image explanations: a constant can’t explain variation. State and system factors are needed too."},
+     {t:"Human nature is roughly constant, so it can’t explain why wars start and stop.", ok:true, why:"Right. A constant can’t explain why wars happen at some times and not others. Waltz made exactly this point about first-image explanations: a constant can’t explain variation. State and system factors are needed too."},
      {t:"Human nature is a system-level explanation.", why:"It is a first-image, individual-level explanation."},
-     {t:"Scholars agree completely on the causes of war, so no essay is needed.", why:"The causes of war are still debated."},
+     {t:"Scholars already agree completely on the causes of war, so no new essay is needed.", why:"The causes of war are still debated."},
      {t:"Human nature has nothing to do with IR.", why:"It is one level IR considers; the problem is relying on it alone."}]},
    {id:"e2u5-q36", lesson:"e2u5-l4", level:2, q:"Which statement about levels and theories is accurate?", options:[
-     {t:"Levels are places to look for causes; theories claim which level matters most and why.", ok:true, why:"Correct. Neorealism, for example, stresses the system level."},
+     {t:"Levels are places to look for causes; theories say which level matters most.", ok:true, why:"Correct. Neorealism, for example, stresses the system level."},
      {t:"Levels and theories are the same thing.", why:"A level is a scale of analysis; a theory makes a causal argument."},
-     {t:"Each theory must use all levels equally.", why:"Theories usually emphasize one level."},
+     {t:"Each theory must use all three levels equally, or it doesn’t count as a theory.", why:"Theories usually emphasize one level."},
      {t:"Only the individual level has theories.", why:"There are theories at every level."}]},
    /* ---- Lesson 9 · Empires ---- */
    {id:"e2u5-q38", lesson:"e2u5-l5", level:1, q:"What was the Concert of Europe?", options:[
@@ -2202,13 +2202,13 @@ ICA.addUnit({
      {t:"Haiti became independent in 1804.", why:"That shows successful resistance, not how other states were treated in law."},
      {t:"The UN Charter promises sovereign equality.", why:"The Charter dates from 1945, long after the 19th century."}]},
    {id:"e2u5-q61", lesson:"e2u5-l5", level:1, q:"What is an **empire**?", options:[
-     {t:"A large political unit in which one center rules over many different peoples and territories, usually unequally", ok:true, why:"Correct. Examples range from Rome and Mali to the Ottoman and Mughal empires."},
+     {t:"A large unit in which one center rules many peoples and territories, usually unequally", ok:true, why:"Correct. Examples range from Rome and Mali to the Ottoman and Mughal empires."},
      {t:"Any state with a king or queen", why:"Many monarchies are not empires. An empire rules over many different peoples."},
-     {t:"A group of equal states that meet to manage crises", why:"That describes something like the Concert of Europe, not an empire."},
+     {t:"A group of equal states that meet regularly to manage crises and keep a balance of power", why:"That describes something like the Concert of Europe, not an empire."},
      {t:"A state whose borders match one nation", why:"That is the nation-state ideal, almost the opposite of an empire."}]},
    {id:"e2u5-q62", lesson:"e2u5-l5", level:2, q:"What did the “standard of civilization” do in 19th-century international law?", options:[
-     {t:"It let European states decide which other states counted as full members of the “family of nations”.", ok:true, why:"Right. States judged not to meet the standard were often forced into unequal treaties."},
-     {t:"It gave every state an equal vote in a world assembly.", why:"No such assembly existed then, and the standard did the opposite of creating equality."},
+     {t:"It let European states decide who counted as full members of the “family of nations”.", ok:true, why:"Right. States judged not to meet the standard were often forced into unequal treaties."},
+     {t:"It gave every state an equal vote in a world assembly, whatever its size, wealth or religion.", why:"No such assembly existed then, and the standard did the opposite of creating equality."},
      {t:"It required all states to become democracies.", why:"The standard was set by European states and was about being accepted by them, not about democracy."},
      {t:"It ended colonial rule in Africa.", why:"Colonial rule in Africa spread in the late 19th century."}]},
    {id:"e2u5-q63", lesson:"e2u5-l5", level:2, q:"Which country avoided colonial rule and later built an empire of its own, taking Taiwan in 1895 and Korea in 1910?", options:[
@@ -2228,9 +2228,9 @@ ICA.addUnit({
      {t:"25 then; 150 now", why:"Both figures are wrong."},
      {t:"51 then; 99 now", why:"The UN reached 99 members in 1960; it is 193 today."}]},
    {id:"e2u5-q39", lesson:"e2u5-l10", level:2, q:"Why did UN membership jump between 1955 and 1970?", options:[
-     {t:"Decolonization: dozens of former colonies in Africa, Asia and the Caribbean became independent and joined.", ok:true, why:"Right. Membership rose from 76 to 127; 17 states joined in 1960 alone."},
+     {t:"Decolonization: dozens of former colonies became independent and joined.", ok:true, why:"Right. They were in Africa, Asia and the Caribbean. Membership rose from 76 to 127; 17 states joined in 1960 alone."},
      {t:"The Soviet Union broke up.", why:"That happened in 1991, raising membership in the early 1990s."},
-     {t:"Many states merged into larger ones.", why:"Mergers would reduce the number of members."},
+     {t:"Many small states merged into larger ones and then joined again under new names.", why:"Mergers would reduce the number of members."},
      {t:"The UN started admitting cities.", why:"Only states can be UN members."}]},
    {id:"e2u5-q40", lesson:"e2u5-l10", level:1, q:"What happened at the Bandung Conference in April 1955?", options:[
      {t:"Asian and African leaders called for cooperation.", ok:true, why:"Correct. Leaders of 29 Asian and African governments called for cooperation, self-determination, an end to racial discrimination and peaceful coexistence. It laid the base for the Non-Aligned Movement."},
@@ -2254,8 +2254,8 @@ ICA.addUnit({
      {t:"The United States joined the League because of it.", why:"The United States never joined the League."}]},
    /* ---- Lesson 11 · The Cold War and after ---- */
    {id:"e2u5-q41", lesson:"e2u5-l11", level:2, q:"Why does the historian Odd Arne Westad speak of a “global” Cold War?", options:[
-     {t:"He argues the rivalry’s deadliest effects were felt in Asia, Africa and Latin America, not between the superpowers.", ok:true, why:"Right. Wars and coups tied to the rivalry killed millions outside Europe and North America, even though the superpowers never fought each other directly."},
-     {t:"He argues the superpowers fought a direct world war.", why:"They never fought each other directly. Westad’s point is about wars elsewhere."},
+     {t:"He argues its deadliest effects were felt in Asia, Africa and Latin America.", ok:true, why:"Right. Wars and coups tied to the rivalry killed millions outside Europe and North America, even though the superpowers never fought each other directly."},
+     {t:"He argues the superpowers fought a direct world war in every region of the globe.", why:"They never fought each other directly. Westad’s point is about wars elsewhere."},
      {t:"He argues the Cold War was mainly about the weather.", why:"“Cold” refers to the absence of direct war between the superpowers."},
      {t:"He argues the Cold War ended in 1962.", why:"It ended between 1989 and 1991."}]},
    {id:"e2u5-q42", lesson:"e2u5-l11", level:2, q:"In an invented system, five states each hold about one fifth of all military and economic power. Which term describes this system?", options:[
@@ -2274,14 +2274,14 @@ ICA.addUnit({
      {t:"The UN forced both sides to disarm.", why:"The UN had no such power, and both sides kept large arsenals."},
      {t:"The superpowers fought each other directly every few years.", why:"They never fought each other directly."}]},
    {id:"e2u5-q68", lesson:"e2u5-l11", level:2, q:"How did the end of the Cold War change UN membership?", options:[
-     {t:"It rose from 159 in 1990 to 179 by 1992, as new states emerged from the Soviet Union and Yugoslavia.", ok:true, why:"Correct, according to the UN’s membership figures."},
+     {t:"It rose from 159 in 1990 to 179 by 1992, as new states emerged.", ok:true, why:"Correct. Many came from the former Soviet Union and Yugoslavia, according to the UN’s membership figures."},
      {t:"It fell sharply, as many states merged.", why:"Membership rose. The break-ups created new states."},
-     {t:"It stayed the same, because only old states could join.", why:"Many new states joined in the early 1990s."},
+     {t:"It stayed the same, because only states that existed in 1945 could join.", why:"Many new states joined in the early 1990s."},
      {t:"It doubled within a year.", why:"It rose by about 20 members in two years, not by double."}]},
    {id:"e2u5-q69", lesson:"e2u5-l11", level:3, q:"A commentator says: “The Cold War proves that bipolar systems are peaceful.” What is the strongest objection?", options:[
-     {t:"Many proxy wars were fought in Asia, Africa and Latin America, and nuclear weapons may explain the superpowers’ caution better than bipolarity.", ok:true, why:"Right. Peace between the two superpowers existed alongside war elsewhere, and other causes, such as nuclear deterrence, may explain it."},
+     {t:"Proxy wars raged elsewhere, and nuclear weapons may better explain the superpowers’ caution.", ok:true, why:"Right. Many proxy wars were fought in Asia, Africa and Latin America. Peace between the two superpowers existed alongside war elsewhere, and other causes, such as nuclear deterrence, may explain it."},
      {t:"The two superpowers fought each other directly many times.", why:"They didn’t. The objection is about wars elsewhere and about other causes."},
      {t:"The Cold War system was multipolar, not bipolar.", why:"With two dominant powers, the Cold War is the standard example of bipolarity."},
-     {t:"Polarity has nothing to do with war or peace.", why:"Many theorists, such as Waltz, link polarity to stability. The claim is debated, not irrelevant."}]}
+     {t:"Polarity has nothing to do with war or peace, so the commentator’s claim can’t even be tested.", why:"Many theorists, such as Waltz, link polarity to stability. The claim is debated, not irrelevant."}]}
   ]
 });

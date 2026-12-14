@@ -127,7 +127,7 @@ ICA.addUnit({
     {id:"e5u1-l1-x8", type:"explain", q:"A learner tells you: “My teacher says *ain’t* is not English, but I hear it in songs all the time.” Explain what is true in both views, using the three kinds of “wrong.”", size:"3–4 sentences", hint:"Is it “not English,” “not standard,” or “disputed”?", model:"The learner is right that *ain’t* is real English: many native speakers say it, and it follows a clear pattern, so it is not “not English.” The teacher is right that it is not standard, so it is a poor choice for an exam essay or a formal email. So the useful label is “non-standard,” which is about the setting, not about whether it makes sense. I would tell the learner that it is fine to understand it and recognize it in songs, but to choose standard forms such as *am not* or *isn’t* in formal writing.", points:["Says that *ain’t* is real English with a clear pattern, not “not English”","Says that it is non-standard, so it is not suitable for formal writing","Explains that “non-standard” is about setting, not about logic","Gives practical advice for when to use or avoid it"]}
    ],
    apply:{
-    intro:"Start noticing the difference between describing and prescribing in the English around you. You need nothing but a notebook or a notes app. Keep your notes private unless you choose to share them.",
+    intro:"Start noticing the difference between describing and prescribing in the English around you. Keep your notes private unless you choose to share them.",
     tasks:[
      {t:"Collect three “rules” and sort them", how:[
        "Ask two people, or search your memory, for three “rules of English” that someone taught you. Examples: “never start a sentence with *because*,” “always use *whom* after a preposition.”",
@@ -136,7 +136,7 @@ ICA.addUnit({
      ], write:"Rule 1… taught by… my label and reason… Rule 2… Rule 3…"},
      {t:"Find a descriptive sentence and a prescriptive sentence", how:[
        "Open any news site, blog or learner website that discusses English usage. Find one sentence that says what people *do* and one that says what people *should* do.",
-       "Copy both sentences in your own words.",
+       "Copy both sentences into your notes.",
        "Next to each, write how you could check the claim, or who decided it."
      ], write:"Descriptive: … how to check it… Prescriptive: … who decided it…"},
      {t:"Notice your own variety", how:[
@@ -289,7 +289,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 ===================== */
   {id:"e5u1-l3", title:"Five famous myths, with the evidence", minutes:60,
-   hook:{q:"“Never start a sentence with And.” In the King James Bible of 1611, how does the verse where God first speaks (Genesis 1:3) begin?", options:["“Let there be light”","“And God said, Let there be light”","“God said, Let there be light”","“Then God said, Let there be light”"], answer:1, reveal:"**“And God said, Let there be light.”** The verse is Genesis 1:3. Many sentences in that translation start with *And*. The “rule” against it is a teaching shortcut for children, not a law of English. In this lesson you will test five famous rules against the evidence: where each came from, what good writers do, and what a careful person can safely say."},
+   hook:{q:"“Never start a sentence with And.” In the King James Bible of 1611, how does the verse where God first speaks (Genesis 1:3) begin?", options:["“Let there be light”","“And God said, Let there be light”","“God said, Let there be light”","“Then God said, Let there be light”"], answer:1, reveal:"**“And God said, Let there be light.”** The verse is Genesis 1:3. Many sentences in that translation start with *And*. The “rule” against it is a teaching shortcut for children, not a law of English. Next, you test five famous rules against the evidence: where each came from, what good writers do, and what a careful person can safely say."},
    goals:[
      "Test five famous “rules” (split infinitives, stranded prepositions, And and But at the start, singular they, double negatives) against historical and usage evidence",
      "Explain where each rule came from",
@@ -349,7 +349,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e5u1-l3-x1", type:"match", q:"Match each famous “rule” to where it came from.", pairs:[
-      ["Never split an infinitive","1800s critics such as Alford (1864); often linked to Latin, though the evidence for that is weak","English infinitives are two words and were split long before."],
+      ["Never split an infinitive","Critics of the 1800s such as Alford (1864). It is often linked to Latin, though the evidence for that is weak.","English infinitives are two words and were split long before."],
       ["Never end with a preposition","Latin prepositions come first, and Dryden (1672) objected to the stranded form","Lowth (1762) admitted that stranding is natural in speech."],
       ["Never start with And or But","A school shortcut for children who overused them","Good writers, and the King James Bible, have done it for centuries."],
       ["Singular they is new","Some 1700s and 1800s grammarians said *he* should stand for everyone","In fact it has been used since at least the 1300s."],
@@ -454,7 +454,7 @@ ICA.addUnit({
       {tip:"Contractions such as *don’t* and *it’s* are not grammar mistakes, and many modern guides allow them. But most academic essays, exams and formal letters still avoid them, so check what your reader expects."},
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
-      "Japanese builds formality into the grammar: *desu/masu* forms and keigo (honorific speech) change the verb. English has no such system. It changes register mainly through word choice (*ask* or *inquire*), contractions, and sentence length. So the skill is the same, but the tools are different, and many learners find them harder to see."
+      "Japanese builds formality into the grammar: *desu* and *masu* forms and keigo (honorific speech) change the verb. English has no such system. It changes register mainly through word choice (*ask* or *inquire*), contractions, and sentence length. So the skill is the same, but the tools are different, and many learners find them harder to see."
     ]},
     {h:"The serial comma", body:[
       "The **[[serial-comma]]** (also called the Oxford comma) is the comma before *and* or *or* in a list of three or more: *red, white, and blue*. Without it, you write *red, white and blue*.",
@@ -543,7 +543,7 @@ ICA.addUnit({
     {id:"e5u1-l4-x8", type:"explain", q:"A learner asks you: “My British teacher says *gotten* is wrong, but my American friends use it all the time. Who is right?” Explain what is going on, using the idea of conventions.", size:"3–5 sentences", hint:"Is this a grammar rule, a convention or a style choice?", model:"Neither is wrong: this is a convention that differs between American and British English. In the United States, *gotten* is the normal past participle of *get* in many uses, as in *I’ve gotten better*. In British English the usual form is *got*, so a British teacher may mark *gotten* as wrong in British English, even though it is standard in American English. The learner should pick one variety for each text, and be consistent. I would suggest using the form that matches the teacher’s variety in that class, and know that the other is normal elsewhere.", points:["Says that this is a US and UK convention, not a grammar mistake","Gives the US and UK forms (*gotten* and *got*)","Says that neither teacher nor friends are wrong in their variety","Gives practical advice: choose by audience and be consistent"]}
    ],
    apply:{
-    intro:"Build your own small toolkit for choosing and keeping a style. You need only a notes app and a free online dictionary.",
+    intro:"Build your own small toolkit for choosing and keeping a style. You need a free online dictionary.",
     tasks:[
      {t:"Rewrite one message in three registers", how:[
        "Choose a real message that you might send: asking for an extension, inviting a friend, or reporting a problem to a landlord.",
@@ -593,7 +593,7 @@ ICA.addUnit({
       "Japanese has the same idea. There is a standard form, called *hyōjungo* (標準語, “standard language”), which is closely tied to the speech of the Tokyo area. There are also many regional varieties, called *hōgen* (方言, “dialects”), such as Kansai-ben (関西弁). Many Japanese speakers move between them, using *hōgen* at home and *hyōjungo* at work or on TV. That is exactly what many English speakers do."
     ]},
     {h:"Why a language varies", body:[
-      "Variation is not a mistake in the language. It is how a living language works. Five main causes:",
+      "Variation is not a mistake in the language. It is how a living language works. There are five main causes:",
       {list:["**Place.** People in different regions develop different words and sounds.","**Social group.** Age, education, work, ethnicity and community all leave marks on speech.","**Situation.** The same person speaks differently to a friend and to a judge (register, Lesson 4).","**Time.** Languages change. *Awful* once meant “full of awe,” and *silly* once meant “happy” or “blessed.”","**Contact.** Where languages meet, they borrow words and patterns."]},
       "Change is a good reason not to treat today’s “mistake” as a permanent mistake. Many forms that people once called wrong are now standard. Remember *you*. It started as plural and polite, and it took over from *thou*."
     ]},
@@ -610,7 +610,7 @@ ICA.addUnit({
       {table:[["Variety","Feature","What it means"],["African American English","Habitual *be*: *She be working.*","She usually works. A single, one-time event does not use *be*."],["Southern United States English","Double modals: *I might could help.*","I might be able to help."],["Irish English","*After* for a recent event: *I’m after eating.*","I have just eaten."]]},
       "Each of these is a clear, rule-based pattern. Each does something that is hard to say in standard English in as few words. They are non-standard in Lesson 1’s sense, which means they are not used in standard writing. They are not “not English.”",
       "This also explains why **accent bias** is unfair. People sometimes judge a speaker’s intelligence or education from an accent. Linguistics finds no support for that idea. An accent tells you where a person comes from, not how well they think.",
-      {tip:"As a learner or teacher: understanding many varieties is a real skill. You do not have to speak them, but you should not call them wrong."}
+      {tip:"For a learner or a teacher, understanding many varieties is a real skill. You do not have to speak them, but you should not call them wrong."}
     ]},
     {h:"Moving between varieties", body:[
       "Most people use more than one variety. Linguists call the switch **[[code-switching]]**: moving between languages or varieties depending on the person, the place or the topic. It is a sign of skill, not confusion.",
@@ -680,7 +680,7 @@ ICA.addUnit({
     {id:"e5u1-l5-x8", type:"explain", q:"A student tells you: “I want to lose my accent so that I can speak correct English.” Explain what is true and what is not true in this idea, and give better advice.", size:"3–5 sentences", hint:"Think about accent versus errors, intelligibility, and reference accents.", model:"An accent is a way of pronouncing English, so having one is not a mistake, and everyone has one. “Correct” English is about grammar, words and setting, and those can be standard with any accent. What is true is that some features of pronunciation can make a speaker hard to understand, and it makes sense to work on those. A better goal is therefore to be clear and easy to understand. A learner can pick a reference accent such as General American or Southern British as a model for practice, without trying to erase their own identity.", points:["Explains that an accent is not an error and everyone has one","Separates accent from correct grammar and vocabulary","Says that being understood (intelligibility) is a good goal","Mentions choosing a model or reference accent for practice"]}
    ],
    apply:{
-    intro:"Listen to the variety around you. You need a podcast, a video or a conversation, and a notes app. No account is needed.",
+    intro:"Listen to the variety around you. You need a podcast, a video or a conversation. No account is needed.",
     tasks:[
      {t:"Collect words from two varieties", how:[
        "Choose a US and a UK news or magazine site, or two videos from speakers of different varieties.",
@@ -734,7 +734,7 @@ ICA.addUnit({
       "Many rules of English are patterns that speakers follow without being taught. Native speakers say *a big old wooden table*, never *a wooden old big table*. A descriptive grammar finds and states such patterns. These rules cannot be broken by a native speaker without sounding “not English.”",
       "Other rules were written by people. In the 1700s, writers such as Robert Lowth (1762) and Lindley Murray (1795) wrote grammars that gave opinions about correct English, often influenced by Latin. Schools passed them on. Some are sensible advice about clear writing. Others have little support in real usage.",
       {h:"Three kinds of “wrong”"},
-      {list:["**Not English.** No variety of English would say it: *cat the black sat*.","**Not standard.** A regular pattern in some varieties, but not in standard writing: *we was late*.","**Only disputed.** Careful writers use it, and some people object: *to boldly go*."]},
+      {list:["**Not English.** No variety of English would say it: *cat the black sat*.","**Not standard.** It is a regular pattern in some varieties, but not in standard writing: *we was late*.","**Only disputed.** Careful writers use it, and some people object: *to boldly go*."]},
       "Asking which kind of “wrong” someone means is a good first step in any argument about usage.",
       {tip:"When you hear a rule, ask: who made it, when, and what do good writers actually do?"}
      ],
@@ -761,7 +761,7 @@ ICA.addUnit({
       "Standard English is a variety with an unusual feature: it is written down, taught in schools and described in dictionaries and grammars. Other varieties may be as regular, but they are less often written and less often taught.",
       "There is no single standard. American and British standards differ in spelling (*color* and *colour*), some vocabulary and some grammar (*gotten* and *got*). Other places, such as Australia, India or the Philippines, have their own educated norms. This is why the plural *standards* is often more accurate.",
       {h:"What it is not"},
-      {list:["Not an accent: no accent is the “standard” accent for grammar.","Not a synonym for formal: you choose register separately.","Not the only valid grammar: other varieties have regular rules too.","Not unchanging: standards change slowly, as usage changes."]},
+      {list:["It is not an accent. Standard grammar can be spoken in any accent.","It is not another word for formal. You choose register separately.","It is not the only valid grammar. Other varieties have regular rules too.","It is not fixed forever. Standards change slowly, as usage changes."]},
       "In practice, writers use standard English where their readers expect it: in essays, reports, applications and formal messages."
      ],
      pro:[
@@ -787,12 +787,12 @@ ICA.addUnit({
       "Dictionaries have different jobs. A *general* dictionary tries to cover the language for native speakers. A *learner’s* dictionary is for people who use English as another language, and it has simple definitions, many examples and grammar information. A *historical* dictionary, such as the *Oxford English Dictionary*, shows the dated history of each word and meaning. A *usage guide*, such as *Merriam-Webster’s Dictionary of English Usage*, examines disputed points with evidence.",
       "To decide whether a word enters a dictionary, editors look for evidence over time, in many kinds of text, from many writers. One use is not enough. They also decide how to label it, using the evidence.",
       {h:"Reading an entry"},
-      {list:["Headword and part of speech.","Pronunciation (many learner’s dictionaries give both British and American).","Definitions, usually with the most common first.","Examples: what words it goes with.","Labels and usage notes: where it fits."]},
+      {list:["The headword and its part of speech.","The pronunciation. Many learner’s dictionaries give both British and American forms.","The definitions, usually with the most common first.","Examples, which show what words it goes with.","Labels and usage notes, which show where it fits."]},
       {tip:"Learner’s dictionaries from Cambridge, Oxford and Collins are free online and written in simple words."}
      ],
      pro:[
       "The historical record shows two traditions. Samuel Johnson’s dictionary (1755) supported its definitions with quotations from earlier writers, and Johnson himself doubted that a language could be fixed. The OED, whose first full edition was finished in 1928, built its quotation files partly from volunteers who read widely and sent in slips. Modern dictionary makers add large computer collections of real text. Collins COBUILD (1987) was among the first learner’s dictionaries written directly from one.",
-      "These collections change dictionary making in three ways. It gives frequency, which helps to order senses and choose which words learners need. It shows collocations, which make examples realistic. And it shows variation by text type, which helps with labels. It does not remove the need for judgment: editors still choose which evidence counts, how to group senses and what label to use.",
+      "These collections change dictionary making in three ways. They give frequency, which helps to order senses and choose which words learners need. They show collocations, which make examples realistic. And they show variation by text type, which helps with labels. They do not remove the need for judgment: editors still choose which evidence counts, how to group senses and what label to use.",
       "The 1961 controversy over *Webster’s Third New International Dictionary* shows how strong the public wish is for a dictionary to be a judge. The book was widely attacked as too permissive, because it had dropped some labels used before. The editors’ position was descriptive: they were reporting use.",
       "For a learner or teacher, the practical lesson is to read the label and the usage note first, and to treat a dictionary as the first step of a short piece of research, followed by a check of real examples and a look at what the reader expects."
      ]},
@@ -831,11 +831,11 @@ ICA.addUnit({
     levels:{
      starter:[
       "Many “rules” of English are better called myths: they are taught as laws, but the evidence does not support them. Five famous ones are in this entry.",
-      {list:["**Never split an infinitive** (*to boldly go*). An objection from the 1800s. People often blame Latin, where the infinitive is one word, but the evidence for that is weak.","**Never end a sentence with a preposition** (*Who did you talk to?*). A preference often linked to Latin, made popular by Dryden in 1672.","**Never start with And or But.** A school shortcut for children who overused them.","**Singular they is new.** It has been used since at least the 1300s.","**Double negatives are illogical.** Many languages use them. English did too."]},
+      {list:["**Never split an infinitive** (*to boldly go*). This objection dates from the 1800s. People often blame Latin, where the infinitive is one word, but the evidence for that is weak.","**Never end a sentence with a preposition** (*Who did you talk to?*). This preference is often linked to Latin, and Dryden made it popular in 1672.","**Never start with And or But.** This began as a school shortcut for children who overused them.","**Singular they is new.** It has been used since at least the 1300s.","**Double negatives are illogical.** Many languages use them. English did too."]},
       "Good writers break all five, and major style guides do not forbid them. But a teacher, journal or company may still have a house style that does."
      ],
      builder:[
-      {table:[["Myth","Where it came from","Safe advice"],["Never split an infinitive","1800s critics such as Alford (1864); the Latin link is often claimed but weak","Split it when that is clear and natural"],["Never end with a preposition","Dryden (1672) made it popular; Lowth (1762) said stranding is natural in speech","Put the preposition where the sentence sounds natural"],["Never start with And or But","A school shortcut","Fine in most writing; do not overuse"],["Singular they is new","1700s and 1800s grammarians: he for everyone","Standard and widely accepted"],["Double negatives are illogical","Lowth (1762): two negatives destroy each other","Non-standard in writing, but regular"]]},
+      {table:[["Myth","Where it came from","Safe advice"],["Never split an infinitive","Critics of the 1800s such as Alford (1864). People often blame Latin, but the evidence is weak.","Split it when that is clear and natural"],["Never end with a preposition","Dryden (1672) made it popular. Lowth (1762) said stranding is natural in speech.","Put the preposition where the sentence sounds natural"],["Never start with And or But","A school shortcut","Fine in most writing; do not overuse"],["Singular they is new","Grammarians of the 1700s and 1800s, who wanted *he* for everyone","Standard and widely accepted"],["Double negatives are illogical","Lowth (1762), who said two negatives destroy each other","Non-standard in writing, but regular"]]},
       "A good answer to a myth has three steps: **acknowledge** the good intention, **give one piece of evidence**, and **offer a practical rule** for the setting. Do not swing to “anything goes”: house style, exams and readers matter."
      ],
      pro:[
@@ -890,7 +890,7 @@ ICA.addUnit({
       "Check that you use the current edition of a guide, since guides are revised from time to time."
      ],
      pro:[
-      "Style guides mix three kinds of advice: conventions that the whole community accepts (such as how to cite), choices where reasonable guides differ (serial comma), and usage opinions (such as *which* and *that*). A careful editor separates them. Editors also keep a style sheet for each project, which records the decisions made for that text: spelling variety, hyphenation, capitalization, numbers, and treatment of names and terms.",
+      "Style guides mix three kinds of advice: conventions that the whole community accepts (such as how to cite), choices where reasonable guides differ (such as the serial comma), and usage opinions (such as *which* and *that*). A careful editor separates them. Editors also keep a style sheet for each project, which records the decisions made for that text: spelling variety, hyphenation, capitalization, numbers, and treatment of names and terms.",
       "House style usually overrides a general guide, and a general guide overrides personal taste. If a guide itself is silent, editors fall back on a dictionary that the guide names, and then on consistency. This hierarchy is worth teaching, because it replaces arguments about “correctness” with a clear procedure.",
       "Style guides are also read as statements about audience. News style tends toward short, flexible rules suited to fast work. Academic guides give detailed rules for citation and structure. Inclusive-language sections, now common, reflect changes in usage and public discussion, and they too are choices that a publisher makes.",
       "The aim in teaching is not to memorize any one guide. It is to be able to identify the applicable guide, to look up a question quickly, and to apply the answer consistently across a whole document."
@@ -943,7 +943,7 @@ ICA.addUnit({
      pro:[
       "Sociolinguistic research finds that variation follows social structure: region, class, age, gender, ethnicity and network. It also finds that listeners hold strong attitudes about varieties, and that these attitudes are learned. Judgments such as “lazy” or “uneducated” about a variety are judgments about its speakers, and linguistic analysis finds no support for them. This is sometimes called language ideology, or, when it harms people, linguistic discrimination.",
       "The standard-language ideology holds that one variety is the correct form and others are corruptions of it. Linguists reject this as a description of language, while accepting that standard varieties have real social uses. Education systems often ask for standard English in writing and also respect students’ home varieties, because a learner who can use both has more choices.",
-      "Linguists also note that varieties change. A feature that is non-standard in one century may be standard in the next, and the plural *you* shows how a gap in the standard is filled by *y’all*, *youse* and *you guys* in different varieties. Contact between languages, as in English around the world, produces new established varieties with their own norms, which is the topic of the World Englishes elective.",
+      "Linguists also note that varieties change. A feature that is non-standard in one century may be standard in the next, and the missing plural of *you* shows how a gap in the standard gets filled, by *y’all*, *youse* and *you guys* in different varieties. Contact between languages, as in English around the world, produces new established varieties with their own norms, which is the topic of the World Englishes elective.",
       "In teaching English as an additional language, the main practical points are these: choose a model accent and variety for practice; aim first at intelligibility; do not treat an accent as an error; and teach learners to understand varieties other than the one they are practicing. For teachers who explain usage, the question to ask is always “wrong, for which reader and setting?”"
      ]},
     related:["standard-english-explained","us-uk-conventions","descriptive-prescriptive"],

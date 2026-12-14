@@ -384,7 +384,7 @@ def _check(code, tests_json):
                     fail((t.get("msg") or "The file’s contents aren’t right yet.") + " Expected " + _show(_norm(t["fileEq"])) + ", got " + _show(_norm(content)) + ".")
         if "src" in t and r["ok"]:
             if not re.search(t["src"], plain, re.M):
-                fail(t.get("msg") or "The code doesn’t use what this task practises yet.")
+                fail(t.get("msg") or "The code doesn’t use what this task practices yet.")
         if "srcNot" in t and r["ok"]:
             if re.search(t["srcNot"], plain, re.M):
                 fail(t.get("msg") or "The code uses something this task asks you to avoid.")

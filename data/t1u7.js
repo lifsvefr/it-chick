@@ -618,7 +618,7 @@ ICA.addUnit({
       {t:"That mobile data is switched on and her monthly data isn’t used up", ok:true, why:"Wi-Fi working shows the phone itself is fine. The mobile-data path has its own switch and its own limit, so those are the cheap checks."},
       {t:"Reset her home router", why:"The home router works. The problem is on the mobile path, away from home."},
       {t:"Factory reset the phone", why:"Far too drastic. Simple settings come first."},
-      {t:"Reset network settings straight away", why:"That wipes saved Wi-Fi networks. Check the mobile data switch and data balance first."}
+      {t:"Reset network settings straight away, before checking anything else", why:"That wipes saved Wi-Fi networks. Check the mobile data switch and data balance first."}
     ]}
    ],
    apply:{intro:"Prepare for the next outage while your internet works.", tasks:[
@@ -848,7 +848,7 @@ ICA.addUnit({
     {id:"t1u7-l3-x7", after:1, type:"mcq", q:"Hana edited a document on her laptop and on her tablet while both were offline. Now her cloud folder has `plan.docx` and `plan (Hana’s tablet).docx`. What happened, and what should she do?", options:[
       {t:"A sync conflict: she should combine the two copies into one", ok:true, why:"The service couldn’t know which edits to keep, so it saved both rather than lose either. Opening both, copying the changes into one file, then deleting the extra copy keeps all her work."},
       {t:"Malware has copied her files", why:"A second copy named after one of her devices is the usual sign of a sync conflict, not malware."},
-      {t:"Delete the tablet copy right away, since it’s a duplicate", why:"That would throw away the edits she made on the tablet. Check both copies first."},
+      {t:"Delete the tablet copy right away, since it’s only a duplicate file", why:"That would throw away the edits she made on the tablet. Check both copies first."},
       {t:"Her cloud storage is full", why:"A full quota stops uploads; it doesn’t create a named duplicate."}
     ]},
     {id:"t1u7-l3-x4", after:3, type:"sort", q:"Which storage is full? Sort each message.", buckets:["The device’s own storage","A cloud account’s quota"], items:[
@@ -862,8 +862,8 @@ ICA.addUnit({
    ],
    apply:{intro:"Set up your files so the common problems are easy to spot.", tasks:[
      {t:"Show file extensions (needs a computer)", how:{
-       win:["Windows 10: open File Explorer, choose the **View** tab and tick **File name extensions**. Windows 11: **View → Show → File name extensions**.","Open Downloads and check one file name: you should now see `.pdf`, `.jpg` and so on."],
-       mac:["In Finder, choose **Finder → Settings** (older: **Preferences**) **→ Advanced** and tick **Show all filename extensions**."],
+       win:["Windows 10: open File Explorer, choose the **View** tab and check **File name extensions**. Windows 11: **View → Show → File name extensions**.","Open Downloads and check one file name: you should now see `.pdf`, `.jpg` and so on."],
+       mac:["In Finder, choose **Finder → Settings** (older: **Preferences**) **→ Advanced** and check **Show all filename extensions**."],
        chromeos:["The Files app shows extensions already. Open Downloads and check one file name."],
        phone:["Phones show extensions in the file’s info. You did this in Your turn 1."]
      }},
@@ -990,7 +990,7 @@ ICA.addUnit({
        chromeos:["In Chrome, visit a site you use for calls, select the icon at the left of the address bar, and check **Microphone** and **Camera**."],
        phone:["Open your call app and find its test or preview option (most have one in settings). Use it and check that your voice is heard and your picture appears.","Expected: a moving level bar or a recording you can play back."]
      }},
-     {t:"Tidy your Bluetooth list on a second device (works on a phone or computer)", how:["Do Your turn 1 again on another device you own: a tablet, laptop or computer.","Remove devices you no longer use. Write in your log which accessories are paired with which devices."]}
+     {t:"Tidy your Bluetooth list on a second device", how:["Do Your turn 1 again on another device you own: a tablet, laptop or computer.","Remove devices you no longer use. Write in your log which accessories are paired with which devices."]}
    ], proof:"A microphone test that worked, and shorter Bluetooth lists with a note of what is paired where."},
    read:[
      {book:"wss", where:"Chapter 1, Section 1.2 “Computer Hardware and Networks”: “Personal Computers and Devices” (peripherals)"}
@@ -1909,7 +1909,7 @@ ICA.addUnit({
    ]},
    {id:"t1u7-q49", lesson:"t1u7-l2", level:2, q:"Tomás’s laptop shows lights and the fan spins, but the screen is black. Which check comes first?", options:[
      {t:"The brightness, and any external monitor’s power, cable and input", ok:true, why:"Lights and a fan mean it has power. The problem is the picture, so check the display side first."},
-     {t:"A different outlet and charger", why:"Power checks are for a device with no sign of life. This one has lights and a fan."},
+     {t:"A different outlet and charger, in case the battery is nearly empty", why:"Power checks are for a device with no sign of life. This one has lights and a fan."},
      {t:"Start it in safe mode", why:"He can’t use safe mode without seeing the screen. Check the display first."},
      {t:"Reset the laptop", why:"Far too drastic before the cheap display checks."}
    ]},
@@ -1917,25 +1917,25 @@ ICA.addUnit({
      {t:"Stop trying and take it to a repair shop, saying the photos matter most", ok:true, why:"Clicking and repeated disk repairs are signs the drive may be failing. Each new attempt can make data harder to recover, so stop and get help."},
      {t:"Restart it ten more times until it works", why:"With a failing drive, repeated attempts can make lost data harder to recover."},
      {t:"Run a factory reset to fix the disk", why:"A reset erases the photos she wants to keep."},
-     {t:"Install a free disk-repair app from an ad", why:"Apps from ads can be harmful, and running them on a failing drive adds risk."}
+     {t:"Install a free disk-repair app from an online ad and let it fix the disk", why:"Apps from ads can be harmful, and running them on a failing drive adds risk."}
    ]},
    {id:"t1u7-q51", lesson:"t1u7-l7", level:2, q:"Ana’s phone gets warm in her pocket with the screen off, and the battery drains fast. Where should she look first?", options:[
      {t:"The battery settings, to see which app used the most battery", ok:true, why:"Heat and drain with the screen off point to an app working in the background. The battery page names it."},
      {t:"The phone’s wallpaper settings", why:"The wallpaper doesn’t use the phone while the screen is off."},
      {t:"A new charger", why:"The problem happens while the phone is in her pocket, not charging."},
-     {t:"Factory reset the phone", why:"Far too drastic before checking which app is using the battery."}
+     {t:"Factory reset the phone, then set it up again as a brand-new phone", why:"Far too drastic before checking which app is using the battery."}
    ]},
    {id:"t1u7-q52", lesson:"t1u7-l7", level:3, q:"Kenji’s laptop is fast at a desk but slows down after twenty minutes on the sofa, and the fan gets loud. What is the most likely cause and test?", options:[
-     {t:"Heat: the sofa blocks the vents; use it on a hard surface and compare", ok:true, why:"Devices slow themselves down when they get hot. The clue is that it depends on where he uses it. Moving it to a hard surface changes one thing and tests the guess."},
+     {t:"Heat: the sofa blocks the vents; test it on a hard surface", ok:true, why:"Devices slow themselves down when they get hot. The clue is that it depends on where he uses it. Moving it to a hard surface changes one thing and tests the guess."},
      {t:"Too many startup apps; turn them off", why:"Startup apps slow the first minutes after sign-in, not after twenty minutes on the sofa."},
-     {t:"The Wi-Fi on the sofa is weak; move the router", why:"Weak Wi-Fi would slow websites, not the whole laptop, and wouldn’t make the fan loud."},
+     {t:"The Wi-Fi on the sofa is weak; move the router closer to the sofa", why:"Weak Wi-Fi would slow websites, not the whole laptop, and wouldn’t make the fan loud."},
      {t:"The laptop needs more memory", why:"Memory doesn’t depend on where he sits. The pattern points to heat."}
    ]},
    {id:"t1u7-q53", lesson:"t1u7-l7", level:2, q:"Mei’s phone charges only when she holds the cable at an angle. What should she check first?", options:[
      {t:"The charging port for lint, with a light, and then another cable", ok:true, why:"Lint pressed into the port and a worn cable are the common causes. Both are cheap to check."},
      {t:"Whether the phone needs a factory reset", why:"Charging problems at an angle are physical, not a software fault."},
      {t:"Whether an app is using too much battery", why:"That would drain the battery, but wouldn’t stop charging at certain angles."},
-     {t:"Push a metal pin into the port to clean it", why:"Metal can damage the port or cause a short circuit. Use a wooden toothpick with the phone off, or a repair shop."}
+     {t:"Push a metal pin into the port to scrape out anything stuck inside", why:"Metal can damage the port or cause a short circuit. Use a wooden toothpick with the phone off, or a repair shop."}
    ]},
    {id:"t1u7-q54", lesson:"t1u7-l7", level:2, q:"Priya turns off a chat app in her laptop’s startup list. What changes?", options:[
      {t:"The app no longer opens by itself at sign-in, but stays installed", ok:true, why:"The startup list only controls what opens automatically. She can still open the app when she wants."},
@@ -1944,15 +1944,15 @@ ICA.addUnit({
      {t:"The laptop stops receiving updates", why:"Updates aren’t controlled by the startup list."}
    ]},
    {id:"t1u7-q55", lesson:"t1u7-l7", level:3, q:"A day after a big update, Dmitri’s Windows laptop is still slow, and nothing else changed. He has restarted and there is no newer update. What is a sensible next step?", options:[
-     {t:"Uninstall that update from Windows Update’s update history, then check again", ok:true, why:"The timing points to the update, and waiting and restarting haven’t helped. Removing the one update tests that guess without touching his files."},
+     {t:"Uninstall that update from the update history, then check again", ok:true, why:"The timing points to the update, and waiting and restarting haven’t helped. Removing the one update tests that guess without touching his files."},
      {t:"Turn off all updates permanently", why:"Updates also fix security problems. Remove one bad update if needed, but keep updating."},
      {t:"Reset the PC with Remove everything", why:"Far too drastic when one update is the likely cause."},
-     {t:"Install a speed booster from a pop-up", why:"These apps can be scams; the built-in tools are enough."}
+     {t:"Install a speed booster app that a pop-up recommends for slow PCs", why:"These apps can be scams; the built-in tools are enough."}
    ]},
    {id:"t1u7-q56", lesson:"t1u7-l8", level:2, q:"Ana’s phone works on Wi-Fi but shows “No SIM” and no signal for mobile data. What should she try first?", options:[
-     {t:"Restart the phone; then turn it off and take out and put back the SIM card", ok:true, why:"These are the cheap first steps for “No SIM”. If the phone uses an eSIM, or the problem stays, she contacts her provider."},
+     {t:"Restart the phone; then take out the SIM card and put it back", ok:true, why:"These are the cheap first steps for “No SIM”. If the phone uses an eSIM, or the problem stays, she contacts her provider."},
      {t:"Restart her home router", why:"Wi-Fi works. The problem is the mobile network side."},
-     {t:"Reset network settings straight away", why:"A last resort that wipes saved Wi-Fi networks. Try the simple steps first."},
+     {t:"Reset network settings straight away, before trying anything else", why:"A last resort that wipes saved Wi-Fi networks. Try the simple steps first."},
      {t:"Buy a new phone", why:"Far too drastic before the simple checks."}
    ]},
    {id:"t1u7-q57", lesson:"t1u7-l8", level:3, q:"No device at Sione’s home can load anything. He restarted the router and modem in the right order, and nothing changed. What is his next step?", options:[
@@ -1976,14 +1976,14 @@ ICA.addUnit({
    {id:"t1u7-q60", lesson:"t1u7-l9", level:2, q:"Every PDF on Lucía’s laptop opens in a photo app, which shows an error. What is the fix?", options:[
      {t:"Change the default app for `.pdf` files to a PDF reader or browser", ok:true, why:"The files are fine; the system sends them to the wrong app. Changing the default fixes every PDF at once."},
      {t:"Rename each file to `.jpg`", why:"Renaming changes only the label. The photo app still can’t read PDF data."},
-     {t:"Delete the PDFs and ask for them again", why:"The files aren’t damaged; the default app is wrong."},
+     {t:"Delete the PDFs and ask the senders to send them again in another format", why:"The files aren’t damaged; the default app is wrong."},
      {t:"Clear the photo app’s storage", why:"The photo app isn’t broken. It just isn’t the right app for PDFs."}
    ]},
    {id:"t1u7-q61", lesson:"t1u7-l9", level:3, q:"Hana gets an unexpected email with `parcel_label.htm` attached, saying a delivery failed. What should she do?", options:[
-     {t:"Not open it; check any real delivery on the carrier’s own website or app", ok:true, why:"An unexpected `.htm` or `.html` attachment opens as a web page, often a fake sign-in page. Checking through the carrier’s own site is safe."},
+     {t:"Not open it; check the delivery on the carrier’s own website or app", ok:true, why:"An unexpected `.htm` or `.html` attachment opens as a web page, often a fake sign-in page. Checking through the carrier’s own site is safe."},
      {t:"Open it, since web pages can’t harm anything", why:"A web page can ask for passwords or card details. That is how these tricks work."},
      {t:"Rename it to `.pdf` so it opens safely", why:"Renaming doesn’t change what the file contains."},
-     {t:"Forward it to friends to ask whether it’s real", why:"That spreads the risk. Check through the carrier’s own site instead."}
+     {t:"Forward it to her friends and family first to ask whether it is real", why:"That spreads the risk. Check through the carrier’s own site instead."}
    ]},
    {id:"t1u7-q62", lesson:"t1u7-l4", level:2, q:"Diego’s phone plays no sound from videos, but the volume is up and nothing is muted. His Bluetooth speaker in another room is on. What is the most likely cause?", options:[
      {t:"The sound is going to the Bluetooth speaker", ok:true, why:"Speakers often connect by themselves to the last device they knew. Check the output device in the phone’s media controls."},
@@ -1998,15 +1998,15 @@ ICA.addUnit({
      {t:"Restart the router", why:"The network isn’t the problem; the site’s permission is."}
    ]},
    {id:"t1u7-q64", lesson:"t1u7-l5", level:2, q:"Which forum answer should Kenji trust most for his Windows 10 error?", options:[
-     {t:"A recent answer marked as solved, which links to the maker’s official article for his exact error", ok:true, why:"It is recent, it matches his error, and it points to an official source he can check."},
-     {t:"An answer from eight years ago about a different version of Windows", why:"Menus and fixes change. Old answers for another version may not apply."},
+     {t:"A recent answer marked as solved, linking to the maker’s article for that error", ok:true, why:"It is recent, it matches his error, and it points to an official source he can check."},
+     {t:"An answer from eight years ago, about a different version of Windows, with many likes", why:"Menus and fixes change. Old answers for another version may not apply."},
      {t:"An answer saying “download my tool from this link”", why:"Unknown software from a stranger is a common malware route."},
      {t:"The longest answer in the thread", why:"Length says nothing about whether the advice is right, recent or for his version."}
    ]},
    {id:"t1u7-q65", lesson:"t1u7-l5", level:2, q:"Ana writes a help request: “Phone camera broken. Tried everything.” Which change would help the helper most?", options:[
-     {t:"Add the model and system version, the exact symptom, when it started, and each step she tried with its result", ok:true, why:"These are the parts of a request someone can act on. “Tried everything” hides which steps were taken."},
+     {t:"Add the model, the system version, the exact symptom, when it started and what she tried", ok:true, why:"These are the parts of a request someone can act on. “Tried everything” hides which steps were taken."},
      {t:"Add “URGENT” to the subject line", why:"Urgency doesn’t help anyone find the cause. Details do."},
-     {t:"Add her account password so they can check", why:"Never put passwords in a help request."},
+     {t:"Add her account password and her phone’s passcode, so the helper can sign in and check it", why:"Never put passwords in a help request."},
      {t:"Make it shorter", why:"It is already too short to act on."}
    ]},
    {id:"t1u7-q66", lesson:"t1u7-l11", level:2, q:"Bilal wants to sell his old phone. What should he do before the factory reset?", options:[
@@ -2083,8 +2083,8 @@ ICA.addUnit({
      {t:"Network settings: to reset Wi-Fi passwords", why:"Network reset is in Settings, not in Startup Settings. This route leads to Safe Mode."}
    ]},
    {id:"t1u7-q12", lesson:"t1u7-l2", level:1, q:"Hana starts her Mac in safe mode. After she signs in, she can’t see the words “Safe Boot” anywhere. What does that mean?", options:[
-     {t:"Nothing is wrong: “Safe Boot” shows in the menu bar of the login window, before signing in", ok:true, why:"Apple shows “Safe Boot” on the login window. After signing in it isn’t shown, so its absence on the desktop doesn’t mean safe mode failed."},
-     {t:"Safe mode failed, so her Mac is broken", why:"Not seeing it after sign-in is normal. It appears on the login window."},
+     {t:"Nothing: “Safe Boot” shows on the login window, before she signs in", ok:true, why:"Apple shows “Safe Boot” on the login window. After signing in it isn’t shown, so its absence on the desktop doesn’t mean safe mode failed."},
+     {t:"Safe mode failed to start, so her Mac is broken and needs a repair", why:"Not seeing it after sign-in is normal. It appears on the login window."},
      {t:"Safe mode deleted her files", why:"Safe mode doesn’t delete files; it only loads fewer extras."},
      {t:"She must erase the Mac to use safe mode", why:"Safe mode needs no erasing. It is a way of starting up."}
    ]},
@@ -2107,10 +2107,10 @@ ICA.addUnit({
      {t:"The devices need factory resetting", why:"Far too drastic. The phone works on mobile data, so the devices are fine."}
    ]},
    {id:"t1u7-q16", lesson:"t1u7-l8", level:2, q:"In Microsoft’s instructions for restarting a modem and router, which is plugged back in first?", options:[
-     {t:"The modem, waiting for its lights to settle before plugging in the router", ok:true, why:"The modem connects to the provider, so it must be ready before the router tries to use it."},
+     {t:"The modem, waiting for its lights to settle before the router", ok:true, why:"The modem connects to the provider, so it must be ready before the router tries to use it."},
      {t:"The router, then the modem", why:"Microsoft says modem first, then router."},
      {t:"Both at exactly the same time", why:"The order matters: modem first, then router after it settles."},
-     {t:"It doesn’t matter, and there’s no need to wait", why:"Microsoft says to wait at least 30 seconds unplugged and to plug the modem in first."}
+     {t:"It doesn’t matter which goes first, and there’s no need to wait at all", why:"Microsoft says to wait at least 30 seconds unplugged and to plug the modem in first."}
    ]},
    {id:"t1u7-q17", lesson:"t1u7-l2", level:3, q:"Since he installed several new apps last week, Tomás’s Windows PC freezes for a minute after every sign-in. In Safe Mode it doesn’t freeze. Which next step fits the method best?", options:[
      {t:"Turn startup apps off one at a time, testing after each", ok:true, why:"Safe mode pointed to something that loads at startup, and the new apps are the change. Turning them off one at a time finds which one."},
@@ -2169,7 +2169,7 @@ ICA.addUnit({
    ]},
    {id:"t1u7-q26", lesson:"t1u7-l9", level:2, q:"After a train trip with no signal, Mei finds `budget.xlsx` and `budget (Mei’s phone).xlsx` in her cloud folder. Which action keeps all of her work?", options:[
      {t:"Open both, copy the changes into one file, then delete the other", ok:true, why:"This is a sync conflict: both copies hold edits. Combining them into one keeps everything; deleting either one first would lose work."},
-     {t:"Delete the phone copy, since it is only a duplicate", why:"The phone copy holds the edits she made on the train. Deleting it loses them."},
+     {t:"Delete the phone copy, since it is only a duplicate of the same file", why:"The phone copy holds the edits she made on the train. Deleting it loses them."},
      {t:"Buy more cloud storage", why:"A full quota stops uploads; it doesn’t create a named copy. This is a sync conflict."},
      {t:"Run a virus scan, then delete both", why:"Named copies are the usual sign of a sync conflict, not a virus, and deleting both loses all her work."}
    ]},
@@ -2266,16 +2266,16 @@ ICA.addUnit({
      {t:"Change his passwords on the same laptop while it’s still connected", why:"If they still have access, they may see the new passwords. Disconnect first, and use another device for passwords."}
    ]},
    {id:"t1u7-q42", lesson:"t1u7-l5", level:2, q:"Dmitri called his laptop maker using the number on its official website. The agent asks to connect remotely and says Dmitri can watch and end the session. Is this reasonable?", options:[
-     {t:"Yes: he started the contact through an official channel and stays in control", ok:true, why:"That is how safe remote support works. He can still end the session if anything seems wrong."},
+     {t:"Yes: he contacted them through an official channel and stays in control", ok:true, why:"That is how safe remote support works. He can still end the session if anything seems wrong."},
      {t:"No: remote access is always a scam", why:"Remote access is a normal support tool. Who started the contact, and through which channel, is what matters."},
-     {t:"Yes, and he should also tell the agent his account password", why:"Real support staff don’t need his password. He keeps it to himself."},
+     {t:"Yes, and he should also tell the agent his account password to speed it up", why:"Real support staff don’t need his password. He keeps it to himself."},
      {t:"Only if the agent first asks for payment by gift card", why:"Gift-card payment is a scam sign, not a sign of real support."}
    ]},
    {id:"t1u7-q43", lesson:"t1u7-l11", level:1, q:"Ana’s laptop stopped working 14 months after she bought it. The shop says the maker’s one-year warranty has ended. What should she check?", options:[
-     {t:"Her country’s legal rights for faulty goods, through its official consumer organization", ok:true, why:"Many countries give buyers rights that last longer than the maker’s warranty, whatever the warranty says. In the EU, for example, the seller must give at least two years."},
+     {t:"Her country’s legal rights for faulty goods, from its consumer organization", ok:true, why:"Many countries give buyers rights that last longer than the maker’s warranty, whatever the warranty says. In the EU, for example, the seller must give at least two years."},
      {t:"Nothing: once the warranty ends, she has no rights", why:"Legal rights often continue after the maker’s warranty ends."},
      {t:"The shop’s 30-day return policy", why:"Fourteen months is far past a return period. Her legal rights for faulty goods are a separate thing."},
-     {t:"Whether she can buy an extended warranty now to cover this fault", why:"Extended warranties don’t cover faults that already happened."}
+     {t:"Whether she can buy an extended warranty now, to cover this fault after all", why:"Extended warranties don’t cover faults that already happened."}
    ]},
    {id:"t1u7-q44", lesson:"t1u7-l11", level:3, q:"Mei wants to factory reset her Windows laptop to fix stubborn problems. Which preparation matters most?", options:[
      {t:"A tested backup, and her BitLocker recovery key if needed", ok:true, why:"She should back up her files and check the backup opens, and have her BitLocker recovery key if the drive is encrypted. A reset can remove files, apps and settings. A tested backup and the recovery key prevent losing data or getting locked out."},

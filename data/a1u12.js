@@ -33,7 +33,7 @@ ICA.addUnit({
       {lead:"This unit is about three things that often come together: stories, speaking without preparation, and nerves."},
       "Before you learn anything new, record how you answer an unexpected question today. You will do the same task in lesson 11 and compare the two takes. Read the card, think for up to 30 seconds, then record once.",
       {lab:"speak", task:"a1u12-l1-s0", t:"Starting recording: a plan that changed", prompt:"Answer the question on the card in about 60 seconds. Think for up to 30 seconds first. Tell what happened, include one specific detail, and end clearly with what you took from it. Do it once, without practicing.", seconds:60, textLabel:"Your card", text:"**The question:** “Tell us about a time a plan didn’t go the way you expected. What happened, and what did you take from it?”\n\nAny plan works: a trip, a recipe, a work task, a party, a move, a game.\n\nYou can change names and places, and you don’t need to share anything private.\n\n**Your task:** think for up to 30 seconds, then speak for about 60 seconds.", rubric:["I started speaking after no more than 30 seconds of thinking","I told what happened in order, with a time or a place","I included at least one specific detail","I ended with what I took from it","I stopped on purpose, not by trailing off","The answer took about 60 seconds (45 to 75)"]},
-      "Play your take once. Tick only the points you can really hear. Notice, too, how nervous you felt, from 0 to 10. Keep the take: you will need it in lesson 11."
+      "Play your take once. Check off only the points you can really hear. Notice, too, how nervous you felt, from 0 to 10. Keep the take: you will need it in lesson 11."
     ]},
     {h:"What counts as a story", body:[
       {lead:"People often call any example a story. In this unit, a story is something more specific."},
@@ -101,7 +101,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Choose one point from the card. Tell a short story, real or clearly imagined, that shows it.",
       {lab:"speak", task:"a1u12-l1-s1", t:"Your turn 3: a story that carries a point", prompt:"Choose one point from the card and tell a short story that shows it, in about 45 seconds. Use one person, one time and one thing that happened. Say the point clearly, at the start, at the end or both.", seconds:45, textLabel:"Your card", text:"**Choose one point:**\n\n1. Small checks save big problems.\n\n2. Asking for help early saves time.\n\n3. People remember how you made them feel.\n\n**Your story (about 45 seconds):** one person, one time, one thing that happened, and the point said clearly. If you imagine the story, start with “Imagine…”.", rubric:["I said one point from the card clearly","My story had one person, one time and one thing that happened","Something changed or went wrong in the story","The story really showed the point","The story took about 45 seconds (35 to 55)"], model:"Small checks save big problems. Last spring my cousin Dario sent a wedding invitation to two hundred people with the wrong date on it."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Small checks save big problems. Last spring, my cousin Dario printed two hundred wedding invitations. He was in a hurry, so he didn’t ask anyone to read them first. The invitations went out on a Monday. On Wednesday, his aunt called: ‘Dario, the fourteenth is a Thursday. Is that right?’ It wasn’t. The wedding was on the sixteenth. He had to call or message every guest. Now, before he sends anything important, he asks one person to check it. It takes two minutes.”", label:"Model answer (about 45 seconds)"},
@@ -135,7 +135,7 @@ ICA.addUnit({
       {t:"Use the number too, because so many books and talks quote it", why:"Being widely quoted doesn’t make it true."},
       {t:"Suggest dropping the number: no known study gives it", ok:true, why:"People who searched Bruner’s work couldn’t find it. The plain point that stories help listeners picture and understand an idea is enough."},
       {t:"Change it to “20 times”, since that is safer", why:"Any exact number without a source has the same problem."},
-      {t:"Say that stories don’t help memory at all, so the whole slide is wrong and should be deleted", why:"Too far the other way. Stories can help; the exact number is the problem."}]},
+      {t:"Say that stories don’t help memory at all, so the whole slide is wrong and should be deleted", why:"It is too far the other way. Stories can help; the exact number is the problem."}]},
     {id:"a1u12-l1-x5", after:5, type:"spot", q:"A speaker is arguing for a new crossing near a school. Tap the lines that use a story dishonestly or too strongly.", ask:"dishonest or too strong", parts:[
       {t:"“Last week I watched a boy wait four minutes to cross here.”", flag:false, why:"A true, specific observation. Fine."},
       " ",{t:"“This proves that every child in town is in danger every day.”", flag:true, why:"One case can’t prove a general rule."},
@@ -244,7 +244,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Tell a short story with all six parts. Use a real story, or the facts on the card.",
       {lab:"speak", task:"a1u12-l2-s1", t:"Your turn 3: a story in six parts", prompt:"Tell a story in about 60 seconds, using all six parts: an abstract, a short orientation, the events up to a turning point, at least one line of evaluation, what finally happened, and a coda. Use a real story, or the facts on the card.", seconds:60, textLabel:"Your card", text:"**Use a real story, or these facts (an invented case):**\n\n- Rina, a teacher, takes 25 children to a science museum.\n\n- At lunch she counts them: 24.\n\n- A guard finds the missing boy in the planet room. He had followed a tour group.\n\n- Now Rina gives every child a colored sticker on school trips.\n\n**Your story (about 60 seconds):** abstract, a short orientation, events to the turning point, at least one line of evaluation, what finally happened, and a coda. You can tell it as Rina or about her.", rubric:["I started with a line that said what the story was about","My orientation was one or two sentences","I built up to one clear turning point","I said at least once how it felt or why it mattered","I said what finally happened and brought it back to now","The story took about 60 seconds (45 to 75)"], model:"This is the story of the day I lost a child at the science museum. I had taken twenty-five children there for the day."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“This is the story of the day I lost a child at the science museum. I had taken twenty-five nine-year-olds there for the day. At lunch, I counted them. Twenty-four. I counted again. Twenty-four. My heart was pounding, and all I could think was: how do I tell his parents? I ran to the front desk, and they called every guard in the building. Ten minutes later, a guard walked in holding the hand of a very happy boy. He had followed a tour group into the planet room and stayed for the whole show. Now every child on my trips wears a bright sticker, and I count them every hour.”", label:"Model answer (about 60 seconds)"},
@@ -293,7 +293,7 @@ ICA.addUnit({
       {t:"“So, it was 2019, and I was living in a small apartment near the river with two roommates.”", why:"That is orientation, and too much of it."},
       {t:"“Missing a flight was the best thing that ever happened to my business.”", ok:true, why:"It says what the story is about and makes listeners curious, without giving away how."},
       {t:"“And then I met Laila, and we started the company.”", why:"That gives away the ending."},
-      {t:"“Flights.”", why:"Too short to tell listeners anything."}]},
+      {t:"“Flights.”", why:"It is too short to tell listeners anything."}]},
     {id:"a1u12-l2-x8", after:10, type:"order", q:"Put the parts of this short story in a natural order.", items:[
       {t:"“Want to hear how I nearly ruined my first dinner party?”", why:"Abstract: what it is about."},
       {t:"“I’d invited my new neighbors for dinner on a Friday.”", why:"Orientation: who, when."},
@@ -387,7 +387,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Read the short summary on the card. Then retell it as a story, using the tools from this lesson.",
       {lab:"speak", task:"a1u12-l3-s1", t:"Your turn 3: details, dialogue and pace", prompt:"Retell the story on the card in about 60 seconds. Add at least two specific details and at least one line of direct speech. Go quickly through the background, then slow down at the turning point with a short pause just before it.", seconds:60, textLabel:"Your card", text:"**The summary (an invented case):** Tomás, a baker, made a large birthday cake for a customer. When the customer came to collect it, Tomás saw that he had written the wrong name on it. He had ten minutes. He fixed it, and the customer never knew until Tomás told her years later.\n\n**Your story (about 60 seconds):** add at least two specific details and at least one line of direct speech. Move fast through the background. Pause just before the turning point, then slow down.", rubric:["I added at least two specific details","I used at least one line of direct speech","I moved quickly through the background","I paused just before the turning point","I slowed down at the turning point","The story took about 60 seconds (45 to 75)"], model:"I looked down at the cake, and my stomach dropped. In bright blue icing, it said: Happy Birthday, Ramona."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Ten years ago, I had a small bakery on the corner of Mill Street. One Saturday, a woman ordered a big chocolate cake for her daughter’s sixth birthday. ‘Her name is Romana,’ she said. ‘With an O.’ At ten to four, I took the cake out of the fridge for her. And I looked down at it. [pause] In bright blue icing, it said: Happy Birthday, Ramona. With an A. The bell on the door rang. She was early. I said, ‘Just two minutes, I’m adding the candles!’ I scraped off one letter with a hot knife and piped a new one. She never noticed. Last year, I finally told her. She laughed so hard she had to sit down.”", label:"Model answer (about 60 seconds)"},
@@ -411,7 +411,7 @@ ICA.addUnit({
       {t:"“The office was on the fourth floor of a building that was built in 1974 and renovated in 2011.”", why:"Specific, but it doesn’t show nerves, and it is too long."},
       {t:"“I checked my badge in the elevator mirror three times.”", ok:true, why:"Specific, visual and it shows the feeling."},
       {t:"“I was very nervous.”", why:"A claim, not a detail."},
-      {t:"“It was a weekday.”", why:"Not specific enough to help."}]},
+      {t:"“It was a weekday.”", why:"That is not specific enough to help."}]},
     {id:"a1u12-l3-x3", after:2, type:"mcq", q:"In Jack’s story, why does the detail of the two beds matter?", options:[
       {t:"It shows how poor Tom was, and why he couldn’t stop drinking alone in that room", why:"Money and Tom’s drinking aren’t what the detail is for."},
       {t:"It explains the surprise ending: someone else was in the room, listening", ok:true, why:"It seems like background, then pays off at the turning point."},
@@ -424,7 +424,7 @@ ICA.addUnit({
     {id:"a1u12-l3-x5", after:5, type:"mcq", q:"You are telling a story in a job interview. Which line of dialogue is best?", options:[
       {t:"“And she goes, ‘No way!’ and I’m like, ‘Way!’”", why:"Fine with friends, but too casual for an interview."},
       {t:"“The client said, ‘This is exactly what we needed.’”", ok:true, why:"Short, clear and uses “said”."},
-      {t:"A full conversation of ten lines between you and the client, with all their questions and every one of your answers", why:"Too long; listeners lose track."},
+      {t:"A full conversation of ten lines between you and the client, with all their questions and every one of your answers", why:"It is too long; listeners lose track."},
       {t:"Avoid dialogue, because interviewers want only facts and numbers", why:"A short line can help, if it is clear."}]},
     {id:"a1u12-l3-x6", after:8, type:"sort", q:"In a story, should each part usually go fast (summary) or slow (scene)?", buckets:["Fast (summary)","Slow (scene)"], items:[
       {t:"“For two years I worked in the warehouse.”", b:0, why:"Background: a summary covers a long time quickly."},
@@ -531,7 +531,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Read the card. Open the talk with one kind, light line, pause, and then move to the point.",
       {lab:"speak", task:"a1u12-l4-s1", t:"Your turn 3: a light opening", prompt:"Give the opening of the talk on the card in about 30 seconds. Start with one kind, light line about a shared situation, pause briefly, then move on and say the main point of the talk clearly, without explaining the joke.", seconds:30, textLabel:"Your card", text:"**The situation:** you are opening a short talk to your neighbors about the new recycling schedule. From next month, paper is collected on Tuesdays and plastic on Fridays, instead of everything on Monday.\n\n**Your opening (about 30 seconds):** one kind, light line about something everyone has lived through (for example, overflowing bins), a short pause, then the main point.", rubric:["I opened with one light line about a shared situation","The line didn’t make fun of any person or group","I paused briefly after the light line","I moved on to the main point without explaining the joke","I said the main point clearly (paper on Tuesdays, plastic on Fridays)","The opening took about 30 seconds (20 to 40)"], model:"Raise your hand if you’ve ever jumped on a recycling bin to close the lid. Me too."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Raise your hand if you’ve ever had to jump on a recycling bin to close the lid. [pause] Me too. Good news: from next month, that should stop. Paper will be collected on Tuesdays, and plastic on Fridays, instead of everything on Monday. So the bins fill up more slowly. Let me show you the new calendar.”", label:"Model answer (about 30 seconds)"},
@@ -679,7 +679,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "The card in the Speaking Lab shows all four questions. Don’t spend time looking for the easiest one: take the first question your eyes land on, or ask someone to call out a number from 1 to 4. Think for up to 20 seconds, then answer.",
       {lab:"speak", task:"a1u12-l5-s1", t:"Your turn 3: an impromptu answer with a framework", prompt:"Choose one question from the card, think for up to 20 seconds, then answer it in about 45 seconds using PREP, past–present–future, or what–so what–now what. Make the shape easy to hear, and end with a clear last line.", seconds:45, textLabel:"Your card", text:"**Choose one question:**\n\n1. “Should people work from home more often?”\n\n2. “How has the way people listen to music changed?”\n\n3. “The town has closed the main park for repairs for two months. What do you make of it?”\n\n4. “What makes a good neighbor?”\n\n**Your answer (about 45 seconds):** think for up to 20 seconds, choose a framework, then speak.", rubric:["I started speaking after no more than 20 seconds of thinking","I used one framework from this lesson","Each part of the framework was easy to hear","I ended with a clear last line, not by trailing off","The answer took about 45 seconds (35 to 55)"], model:"Should people work from home more often? I think yes, for two or three days a week."},
-      "Play it back and tick the rubric. There is a model for each of the four questions at the start of the next part."
+      "Play it back and check off the rubric. There is a model for each of the four questions at the start of the next part."
     ]},
     {h:"Check Your turn 3: questions 1 and 2", body:[
       {ex:"“Should people work from home more often? I think yes, for two or three days a week. The main reason is focus. At home, many people get more deep work done, because nobody stops by their desk every ten minutes. My friend Yuki, a designer, does her drawings at home on Mondays and Thursdays, and saves meetings for the office. She says she finishes in two days what used to take three. So my answer is yes, but not every day. Some things, like training new people, still work better face to face.”", label:"Model answer to question 1 (PREP, about 45 seconds)"},
@@ -832,7 +832,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Read the card and give the toast. Imagine the people in front of you, and look up at “them” as you speak.",
       {lab:"speak", task:"a1u12-l6-s1", t:"Your turn 3: a short toast", prompt:"Give the toast on the card in about 60 seconds. Use the four steps: who you are to the person, one story or detail, a wish, and an invitation to raise a glass that includes people who don’t drink. Keep the focus on him, not on you.", seconds:60, textLabel:"Your card", text:"**The occasion (an invented case):** your friend and neighbor Joon-ho has just opened a small repair café, where people bring broken things to fix together. Tonight is the opening party.\n\n**Facts you can use:** he fixed your lamp, your daughter’s toy robot and the community center’s old radio. He says, “Nothing is broken forever.” He saved for three years to open the café.\n\n**Your toast (about 60 seconds):** who you are to him, one story or detail, a wish, and an invitation to raise a glass, whatever is in it.", rubric:["I said who I am to the person in one line","I told one story or detail about him","I gave a clear wish","I invited everyone to raise a glass, including people who don’t drink","I kept the focus on him, not on me","The toast took about 60 seconds (45 to 75)"], model:"I’m Ana, and I’ve lived next door to Joon-ho for five years. In that time, he has fixed my lamp, my daughter’s robot and the community center radio."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Good evening, everyone. I’m Ana, and I’ve lived next door to Joon-ho for five years. In that time, he has fixed my lamp, my daughter’s robot and the community center radio. When the robot broke, my daughter cried for an hour. Joon-ho sat with her at his kitchen table and said, ‘Nothing is broken forever.’ Twenty minutes later, the robot was walking again, and she was holding the screwdriver. He saved for three years to open this place, so that all of us can learn to do the same. Joon-ho, may your shelves always be full of broken things, and your tables full of friends. Please raise your glasses, whatever is in them: to Joon-ho and the repair café!”", label:"Model answer (about 60 seconds)"},
@@ -874,13 +874,13 @@ ICA.addUnit({
     {id:"a1u12-l6-x6", after:9, type:"mcq", q:"Which thank-you line is strongest?", options:[
       {t:"“Thanks to Ali, Bea, Carl, Dina, Eun, Femi, Gus, Hiro, Ines, Jo, Kemal and everyone else.”", why:"A long list of names tells listeners nothing."},
       {t:"“Thank you, Femi, for driving the van through the storm so the food arrived on time.”", ok:true, why:"A specific person and a specific action."},
-      {t:"“Thanks, guys.”", why:"Too general for a formal thank-you."},
+      {t:"“Thanks, guys.”", why:"It is too general for a formal thank-you."},
       {t:"“I couldn’t have done it without, well, lots of people.”", why:"Vague: nobody is thanked for anything specific."}]},
     {id:"a1u12-l6-x7", after:10, type:"sort", q:"In a eulogy, which would most people include, and which would they leave out?", buckets:["Include","Leave out"], items:[
       {t:"A short story that shows how the person helped others", b:0, why:"Stories bring the person to life."},
       {t:"A list of ten adjectives", b:1, why:"All claim, no evidence."},
       {t:"A gentle lighter memory, if it fits the family and custom", b:0, why:"*Exploring Public Speaking* suggests one lighter point."},
-      {t:"An old argument you had with the person", b:1, why:"Not the place for it."},
+      {t:"An old argument you had with the person", b:1, why:"That is not the place for it."},
       {t:"A line that speaks for the group: “Many of us remember…”", b:0, why:"A tribute speaks for everyone there."}]},
     {id:"a1u12-l6-x8", after:11, type:"mcq", q:"In Ms. Ferreira’s tribute, why does she say “We could say he was reliable and kind. Instead, let me tell you…”?", options:[
       {t:"To show that adjectives are wrong and should never be used in a tribute", why:"She doesn’t reject the adjectives; she shows them."},
@@ -972,7 +972,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Explaining an idea out loud helps you remember it. Read the card and answer the friend.",
       {lab:"speak", task:"a1u12-l7-s1", t:"Your turn 3: what your body is doing", prompt:"Answer your friend on the card in about 45 seconds. Explain that the feelings are the stress response, link two of the feelings to what the body is doing, and suggest one practical plan for each. Speak kindly and calmly, as you would to a friend.", seconds:45, textLabel:"Your card", text:"**Your friend says:** “I have to speak at the team meeting tomorrow. Every time I think about it, my heart races and my mouth goes dry. Something must be wrong with me.”\n\n**Your answer (about 45 seconds):** say what the feelings are, link two of them to what the body is doing, and suggest one practical plan for each.", rubric:["I said that the feelings are the body’s normal stress response","I linked the racing heart to adrenaline or getting ready for action","I linked the dry mouth to the body making less saliva","I suggested one practical plan for each feeling (for example, slow breaths for the heart, water for the dry mouth)","I spoke kindly and calmly","The answer took about 45 seconds (35 to 55)"], model:"Nothing is wrong with you. That’s your body’s alarm system getting you ready for something that matters."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Nothing is wrong with you. That’s your body’s alarm system getting you ready for something that matters. The racing heart is adrenaline: your heart pumps more blood to your muscles, as if you had to run. You can’t switch it off, but you can help it settle: while you wait, take a few slow breaths with a long breath out. And remember, nobody can see it. The dry mouth is because your body makes less saliva under stress. So keep a glass of water next to you and take a sip before you start.”", label:"Model answer (about 45 seconds)"},
@@ -1000,9 +1000,9 @@ ICA.addUnit({
       {t:"Nobody fears death", why:"19% picked death."},
       {t:"Fear of speaking is a medical condition that affects everyone who has to give a talk", why:"The survey said nothing like this."}]},
     {id:"a1u12-l7-x2", after:1, type:"mcq", q:"In Ruscio and colleagues’ 2008 US survey, about how many adults said they had had a strong fear of public speaking or performing at some point?", options:[
-      {t:"About 1 in 100", why:"Far too low."},
+      {t:"About 1 in 100", why:"It is far too low."},
       {t:"About 1 in 5", ok:true, why:"21%, the most common of the 14 social fears in the survey."},
-      {t:"About 9 in 10", why:"Far too high."},
+      {t:"About 9 in 10", why:"It is far too high."},
       {t:"Nobody: the fear is a myth", why:"The fear is common."}]},
     {id:"a1u12-l7-x3", after:2, type:"match", q:"Match each part of the stress response with what it does.", pairs:[
       ["Amygdala","Sounds the alarm","It starts the response when something matters."],
@@ -1013,7 +1013,7 @@ ICA.addUnit({
       {t:"Because you are thirsty from talking too much to people in the hours before the talk", why:"It happens even if you haven’t spoken."},
       {t:"Because the stress response puts digestion on hold, so you make less saliva", ok:true, why:"Saliva is part of digestion, which the body slows down."},
       {t:"Because of a medical problem", why:"It is a normal stress reaction."},
-      {t:"Because of the air in the room", why:"Not the main reason."}]},
+      {t:"Because of the air in the room", why:"That is not the main reason."}]},
     {id:"a1u12-l7-x5", after:3, type:"sort", q:"Is each feeling a usual part of the stress response, or not something the lesson links to it?", buckets:["Usual stress response","Not linked in the lesson"], items:[
       {t:"A pounding heart", b:0, why:"Adrenaline speeds up the heart."},
       {t:"Shaky hands", b:0, why:"Tense muscles ready for action."},
@@ -1023,7 +1023,7 @@ ICA.addUnit({
     {id:"a1u12-l7-x6", after:5, type:"mcq", q:"What does *Exploring Public Speaking* mean by “You never look as nervous as you feel”?", options:[
       {t:"Nervous people learn to hide their feelings well over time", why:"It isn’t about skill at hiding."},
       {t:"Most of what you feel inside can’t be seen by the audience", ok:true, why:"Heart rate and stomach feelings are invisible from outside."},
-      {t:"Audiences don’t care about speakers", why:"Not the point."},
+      {t:"Audiences don’t care about speakers", why:"That is not the point."},
       {t:"You should tell the audience how nervous you are, so that they understand", why:"The opposite: you don’t need to announce it."}]},
     {id:"a1u12-l7-x7", after:6, type:"match", q:"Match each symptom with Priya’s plan.", pairs:[
       ["Dry mouth","Water within reach","A sip before she starts."],
@@ -1139,7 +1139,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Before you press Record, take three slow breaths with a long breath out. Then record.",
       {lab:"speak", task:"a1u12-l8-s1", t:"Your turn 3: reappraise, then speak", prompt:"Start your recording by saying, “I’m excited about this.” Then answer the question on the card in about 45 seconds, with a clear point, a reason and an example. Keep going even if you feel nervous, and end with a clear last line.", seconds:45, textLabel:"Your card", text:"**Before you record:** take three slow breaths, with a long breath out.\n\n**Start with:** “I’m excited about this.”\n\n**The question:** “What is one small change that would make your week better, and why?”\n\n**Your answer (about 45 seconds):** a clear point, a reason and an example, then a clear last line.", rubric:["I started by saying, “I’m excited about this.”","I gave a clear point","I gave a reason and an example","I kept going even if I stumbled","I ended with a clear last line","The answer took about 45 seconds (35 to 55)"], model:"I’m excited about this. One small change that would make my week better is a fifteen-minute walk at lunch."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“I’m excited about this. One small change that would make my week better is a fifteen-minute walk at lunch. The reason is simple: by three o’clock, I’m tired and slow, and I make silly mistakes. Last month I tried it for one week, just a loop around the park near work, with no phone. My afternoons were clearer, I finished my reports earlier, and I slept better too. So from Monday, the walk goes in my calendar, like a meeting. Small change, big difference.”", label:"Model answer (about 45 seconds)"},
@@ -1187,7 +1187,7 @@ ICA.addUnit({
       {t:"Being told that feeling nervous is normal", why:"That group didn’t do as well as the informed group."},
       {t:"Learning that their nervousness was much less visible than they thought", ok:true, why:"The informed speakers felt better, and observers rated their speeches as better."},
       {t:"Practicing the speech for a week before giving it in front of the observers", why:"The speakers had very little time to prepare."},
-      {t:"Holding a power pose", why:"Not part of the study."}]},
+      {t:"Holding a power pose", why:"That is not part of the study."}]},
     {id:"a1u12-l8-x7", after:7, type:"order", q:"Put the steps of cyclic sighing in order.", items:[
       {t:"Breathe in through your nose", why:"The first breath in."},
       {t:"Take a second, short breath in", why:"A top-up on the first breath."},
@@ -1304,7 +1304,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Read the card once, carefully. Then give the talk from the keywords only, as you would from a small card in your hand.",
       {lab:"speak", task:"a1u12-l9-s1", t:"Your turn 3: a talk from five keywords", prompt:"Give the talk on the card in about 60 seconds. Use the opening line and the closing line exactly as written, and speak from the five keywords in order, in your own words, without reading full sentences.", seconds:60, textLabel:"Your card", text:"**The talk:** a book-swap shelf in your apartment building.\n\n**Opening line (say it exactly):** “Who here has a book they’ll never read again?”\n\n**Keywords, in order:**\n\n1. free books\n\n2. meet neighbors\n\n3. one shelf, $40\n\n4. I’ll look after it\n\n5. start Monday\n\n**Closing line (say it exactly):** “Bring one book on Monday, and take one home.”\n\n**Your talk:** about 60 seconds, in your own words between the two lines.", rubric:["I said the opening line exactly as written","I covered all five keywords, in order","I spoke in my own words, not reading full sentences","I said the closing line exactly as written","The talk took about 60 seconds (45 to 75)"], model:"Who here has a book they’ll never read again? I have about twenty."},
-      "Play it back and tick the rubric. A model is at the start of the next part."
+      "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Who here has a book they’ll never read again? I have about twenty. Here’s my idea: a book-swap shelf in the lobby. You bring a book, you take a book, and it’s free. Second, it’s a nice way to meet the neighbors. You’d be surprised what you learn about someone from the books they give away. The cost is small: one shelf, about forty dollars, from the building fund. I’ll look after it: keep it tidy and make sure it doesn’t turn into a pile of old phone books. And we can start this Monday. So, bring one book on Monday, and take one home.”", label:"Model answer (about 60 seconds)"},
@@ -1322,7 +1322,7 @@ ICA.addUnit({
       {t:"Saying the talk out loud, standing, with a timer", b:0, why:"Out loud, real posture, timed."},
       {t:"Reading the script silently five times", b:1, why:"Silent reading hides spoken problems."},
       {t:"Giving the talk to two friends on a video call", b:0, why:"Practice in front of an audience."},
-      {t:"Thinking about the talk while falling asleep", b:1, why:"Not out loud, and not from notes."},
+      {t:"Thinking about the talk while falling asleep", b:1, why:"That is not practice out loud, and not from notes."},
       {t:"Practicing the move between two points four times", b:0, why:"Practicing a hard part."}]},
     {id:"a1u12-l9-x2", after:1, type:"mcq", q:"In Smith and Frymier’s 2006 study, which students got the best scores?", options:[
       {t:"Those who practiced alone in front of a mirror", why:"Practicing with an audience did better."},
@@ -1354,7 +1354,7 @@ ICA.addUnit({
       {t:"To make the practice harder for no reason", why:"There is a reason."},
       {t:"So a real problem feels smaller when it happens", ok:true, why:"You have already practiced coping."},
       {t:"Because problems always happen in every talk, so you should expect the talk to go wrong", why:"They don’t always happen, but you can be ready."},
-      {t:"To find out early whether you should cancel the talk", why:"Not the purpose."}]},
+      {t:"To find out early whether you should cancel the talk", why:"That is not the purpose."}]},
     {id:"a1u12-l9-x8", after:9, type:"match", q:"Match each part of Lucía’s new plan with the idea it uses.", pairs:[
       ["Says it from five keywords","Retrieval practice","She recalls the talk instead of rereading it."],
       ["Spreads practice over three days","Spaced practice","Short sessions on different days."],
@@ -1466,7 +1466,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"a1u12-l10-x1", after:0, type:"mcq", q:"What does Kuhlmann and colleagues’ 2005 study suggest about blanks?", options:[
-      {t:"Stress always destroys memory", why:"Too strong: other memory tasks didn’t change."},
+      {t:"Stress always destroys memory", why:"It is too strong: other memory tasks didn’t change."},
       {t:"Stress can make it harder to recall things you already learned", ok:true, why:"Recall of a learned word list dropped after a stress task, especially emotional words."},
       {t:"People who go blank usually haven’t prepared well enough beforehand", why:"The participants had learned the words; stress affected recall."},
       {t:"Blanks happen only to people who are speaking in a second or third language", why:"Stress affects recall for everyone."}]},
@@ -1560,11 +1560,11 @@ ICA.addUnit({
       "Two more. Remember: rate your nerves, plan for up to 20 seconds, breathe, then record.",
       {lab:"speak", task:"a1u12-l11-s4", t:"Topic 4", prompt:"Answer topic 4 in about 45 seconds, after up to 20 seconds of planning. Thank at least one person for a specific action, thank the rest as a group, and say what the work meant.", seconds:45, textLabel:"Topic 4", text:"**Topic 4:** “Your team just finished a big project. Say a few words to thank them.”\n\nYou can invent the project and the names. Plan for up to 20 seconds, then speak for about 45 seconds.", rubric:["I started speaking after no more than 20 seconds of planning","I thanked at least one person for a specific action","I thanked the rest as a group","I said what the work meant","The answer took about 45 seconds (35 to 55)"]},
       {lab:"speak", task:"a1u12-l11-s5", t:"Topic 5", prompt:"Answer topic 5 in about 45 seconds, after up to 20 seconds of planning. Use what, so what and now what: the facts, why they matter, and what people can do.", seconds:45, textLabel:"Topic 5", text:"**Topic 5:** “The office coffee machine broke this morning, and the repair will take a week. Can you update everyone?”\n\nPlan for up to 20 seconds, then speak for about 45 seconds, using what, so what and now what.", rubric:["I started speaking after no more than 20 seconds of planning","I gave the facts (what)","I said why they matter (so what)","I said what people can do (now what)","The answer took about 45 seconds (35 to 55)"], model:"Quick update: the coffee machine broke this morning, and the repair will take about a week."},
-      "Play each take once and tick its rubric. Models are at the start of the next part."
+      "Play each take once and check off its rubric. Models are at the start of the next part."
     ]},
     {h:"Models for topics 1 to 3", body:[
       {ex:"“The first time I cooked for my partner’s parents, I wanted everything to be perfect. I spent the whole afternoon on a big lemon cake. It looked beautiful. At the table, her father took one bite and went very quiet. Then he said, very politely, ‘It’s… interesting.’ I tasted it. Salt. I had used salt instead of sugar, a whole cup of it, because the two jars looked the same. For a second I wanted to disappear. Then everyone laughed, and her mother told a story about her own first cake, which was even worse. Since then, I taste everything before I serve it, and I label my jars. And I learned something else: a mistake shared with a laugh can bring people closer.”", label:"Model for topic 1 (about 60 seconds)"},
-      {ex:"“Yes, I think schools should teach cooking. The main reason is that it’s a life skill, like reading a bus timetable or opening a bank account. Everyone eats, every day, for their whole life. My cousin moved into her first apartment at nineteen and lived on instant noodles for a month, because no one had ever shown her how to cook rice or boil an egg. She spent far more on takeout than she needed to, and she felt tired all the time. A few simple lessons at school would have saved her money and helped her health. So yes: teach cooking in school, starting at about twelve.”", label:"Model for topic 2 (about 60 seconds)"},
+      {ex:"“Yes, I think schools should teach cooking. The main reason is that it’s a life skill, like reading a bus schedule or opening a bank account. Everyone eats, every day, for their whole life. My cousin moved into her first apartment at nineteen and lived on instant noodles for a month, because no one had ever shown her how to cook rice or boil an egg. She spent far more on takeout than she needed to, and she felt tired all the time. A few simple lessons at school would have saved her money and helped her health. So yes: teach cooking in school, starting at about twelve.”", label:"Model for topic 2 (about 60 seconds)"},
       {ex:"“When my parents started work, most people drove or took the bus, five days a week, and long traffic jams were normal. Now many people work from home two or three days a week, and in my city more people cycle, because there are new bike lanes along the river. Next, I think trips will get shorter, with more small shared offices near where people live. So, in short: fewer long trips, and more choice about how and when we travel.”", label:"Model for topic 3 (about 45 seconds)"}
     ]},
     {h:"Models for topics 4 and 5", body:[
@@ -1605,7 +1605,7 @@ ICA.addUnit({
       ["Your mind goes blank","A backtrack summary","Lesson 10."],
       ["A colleague retires","One story and a wish","Lesson 6."]]},
     {id:"a1u12-l11-x2", after:1, type:"mcq", q:"How long do Toastmasters ask Table Topics speakers to talk?", options:[
-      {t:"About 10 seconds", why:"Too short for a Table Topics answer."},
+      {t:"About 10 seconds", why:"It is too short for a Table Topics answer."},
       {t:"One to two minutes", ok:true, why:"Toastmasters says one to two minutes."},
       {t:"Five to seven minutes", why:"That is closer to a prepared speech."},
       {t:"As long as they like, with no time limit at all", why:"There is a time range."}]},
@@ -1625,7 +1625,7 @@ ICA.addUnit({
       {t:"“The kettle in the kitchen works.”", why:"That is part of the “now what”."},
       {t:"“I’ll let you know when the machine is back.”", why:"That is a closing promise."}]},
     {id:"a1u12-l11-x6", after:8, type:"mcq", q:"After reviewing five takes, what does this lesson suggest you do?", options:[
-      {t:"List every mistake in every take, in as much detail as you can, before you try again", why:"Too much; it can make nerves worse."},
+      {t:"List every mistake in every take, in as much detail as you can, before you try again", why:"It is too much; it can make nerves worse."},
       {t:"Choose one thing to work on next", ok:true, why:"One clear goal is easier to practice."},
       {t:"Delete the takes you don’t like", why:"Keeping them shows your progress."},
       {t:"Stop practicing if your nerves didn’t drop", why:"Nerves drop over many sessions, not always in one."}]},
@@ -1676,7 +1676,7 @@ ICA.addUnit({
    {id:"a1u12-cp05", lesson:"a1u12-l5", level:2, q:"Your manager asks without warning, “How has our team changed since last year?” Which framework fits best?", options:[
      {t:"What, so what, now what", why:"That fits news or a problem."},
      {t:"Past, present, future", ok:true, why:"The question asks about change over time."},
-     {t:"A toast", why:"Not an occasion speech."},
+     {t:"A toast", why:"That is not an occasion speech."},
      {t:"No framework; list everything that happened, in the order you remember it", why:"A shape helps listeners."}]},
    {id:"a1u12-cp06", lesson:"a1u12-l6", level:2, q:"Some guests at a party don’t drink alcohol. How should you end your toast?", options:[
      {t:"“Everyone, finish your wine!”", why:"Pressure to drink."},
@@ -1993,7 +1993,7 @@ ICA.addUnit({
      {t:"“The manager told us that the deadline had been moved to an earlier date, which was a surprise.”", why:"Reported speech: flatter."},
      {t:"“The manager walked in and said, ‘It’s due Monday.’”", ok:true, why:"Short, direct, with a small action."},
      {t:"“And he goes, ‘Monday!’ and we’re all like, ‘No way!’”", why:"Fine with friends, but too casual at work."},
-     {t:"A full conversation of eight lines", why:"Too long to follow."}]},
+     {t:"A full conversation of eight lines", why:"It is too long to follow."}]},
    {id:"a1u12-q15", lesson:"a1u12-l3", level:2, q:"In a story, where should you usually slow down?", options:[
      {t:"At the orientation, so listeners know the setting", why:"Background should go fast."},
      {t:"At the turning point", ok:true, why:"That moment deserves a scene."},
@@ -2016,10 +2016,10 @@ ICA.addUnit({
      {t:"It shows that Jack lived there too", why:"Jack only visited."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u12-q19", lesson:"a1u12-l4", level:1, q:"In McGraw and Warren’s theory, what three things make something funny?", options:[
-     {t:"Surprise, speed and a punchline", why:"Not their theory."},
+     {t:"Surprise, speed and a punchline", why:"That is not their theory."},
      {t:"A violation, that feels harmless, at the same time", ok:true, why:"The benign violation idea."},
      {t:"A target, an insult and a laugh", why:"That describes aggressive humor."},
-     {t:"Length, wordplay and timing", why:"Not their theory."}]},
+     {t:"Length, wordplay and timing", why:"That is not their theory."}]},
    {id:"a1u12-q20", lesson:"a1u12-l4", level:2, q:"Which opening line is the safest kind humor for a training session?", options:[
      {t:"“I see the sales team is late again, as usual. Some things never change, do they?”", why:"It targets a group in the room."},
      {t:"“Who else has typed their password wrong three times today? Just me? Great start.”", ok:true, why:"A shared situation and light self-deprecation."},
@@ -2039,7 +2039,7 @@ ICA.addUnit({
      {t:"Keep it, but explain the idiom first", why:"An explained joke rarely works."},
      {t:"Replace it with an observation about something everyone there has just experienced", ok:true, why:"Situational humor travels across languages."},
      {t:"Tell it louder", why:"Volume doesn’t help understanding."},
-     {t:"Drop all humor, since humor never works in international groups of any kind or size", why:"Too far: kind situational humor can work."}]},
+     {t:"Drop all humor, since humor never works in international groups of any kind or size", why:"It is too far: kind situational humor can work."}]},
    {id:"a1u12-q24", lesson:"a1u12-l4", level:2, q:"Why is “Ask Lin, she always loses her keys, right, Lin?” a risky line in a talk?", options:[
      {t:"It is too long for a spoken talk, and it slows down the start too much", why:"Length isn’t the problem."},
      {t:"It puts a real person on the spot, and it may not feel harmless to her", ok:true, why:"For the target, the “benign” part may be missing."},
@@ -2072,26 +2072,26 @@ ICA.addUnit({
      {t:"A long story with every detail", why:"That is the current problem."},
      {t:"No framework; just answer as things come to mind, in the order you remember them", why:"That led to the long answer."}]},
    {id:"a1u12-q30", lesson:"a1u12-l5", level:2, q:"Why does a framework help when a question surprises you?", options:[
-     {t:"It makes the answer longer", why:"Not the reason."},
+     {t:"It makes the answer longer", why:"That is not the reason."},
      {t:"It removes the job of choosing an order, leaving more attention for content", ok:true, why:"Working memory is limited, especially under stress."},
      {t:"It makes your answer sound more expert and confident, even if the content is weak", why:"A shape doesn’t prove anything."},
      {t:"It lets you avoid answering the question that was asked, if you prefer another one", why:"You should still answer the question."}]},
    /* ---- Lesson 6 ---- */
    {id:"a1u12-q31", lesson:"a1u12-l6", level:1, q:"How long should a toast usually be, according to *Exploring Public Speaking*?", options:[
      {t:"Under two minutes", ok:true, why:"Toasts and acceptance speeches are typically short."},
-     {t:"About ten minutes", why:"Too long for a toast."},
-     {t:"At least five minutes", why:"Too long for a toast."},
+     {t:"About ten minutes", why:"It is too long for a toast."},
+     {t:"At least five minutes", why:"It is too long for a toast."},
      {t:"As long as the speaker likes", why:"Short is better."}]},
    {id:"a1u12-q32", lesson:"a1u12-l6", level:2, q:"Which is the strongest one detail for a farewell toast to a colleague?", options:[
      {t:"“She was always great to work with, and everyone in the office liked her very much.”", why:"Claims, not a detail."},
      {t:"“She kept a box of spare umbrellas by the door for anyone caught in the rain.”", ok:true, why:"A specific object that shows who she is."},
-     {t:"“She worked here for a long time.”", why:"Too general."},
+     {t:"“She worked here for a long time.”", why:"It is too general."},
      {t:"“She had a desk near the window.”", why:"Specific, but it shows nothing about her."}]},
    {id:"a1u12-q33", lesson:"a1u12-l6", level:1, q:"What does “L’chaim” mean?", options:[
      {t:"“Health!”", why:"That is “¡Salud!”"},
      {t:"“To life!”", ok:true, why:"Used in Hebrew-speaking and many Jewish communities."},
      {t:"“Dry the cup!”", why:"That is the literal meaning of “Kanpai” and “Gānbēi”."},
-     {t:"“Thank you!”", why:"Not this toast."}]},
+     {t:"“Thank you!”", why:"That is not what this toast means."}]},
    {id:"a1u12-q34", lesson:"a1u12-l6", level:2, q:"Which thank-you line follows this lesson’s advice?", options:[
      {t:"“Thanks to everyone, you know who you are.”", why:"No specific people or actions."},
      {t:"“Thank you, Ravi, for driving the equipment across town at six in the morning.”", ok:true, why:"A specific person and a specific action."},
@@ -2103,16 +2103,16 @@ ICA.addUnit({
      {t:"Use the same speech he gave at a wedding last year, with a few names changed", why:"A wedding speech doesn’t fit a funeral."},
      {t:"Politely turn it down, since he doesn’t know the family well enough yet", why:"He can do it well with preparation."}]},
    {id:"a1u12-q36", lesson:"a1u12-l6", level:2, q:"For an award, what three steps does *Exploring Public Speaking* suggest?", options:[
-     {t:"Tell a story about winning, then describe the award and its history", why:"Not the steps given."},
+     {t:"Tell a story about winning, then describe the award and its history", why:"Those are not the steps given."},
      {t:"Thank the givers, thank those who helped, put the honor in perspective", ok:true, why:"The three steps of an acceptance speech."},
-     {t:"Thank yourself, thank your family, then thank the audience for listening so kindly", why:"Not the steps given."},
-     {t:"Describe the award, its history and its rules", why:"Not the steps given."}]},
+     {t:"Thank yourself, thank your family, then thank the audience for listening so kindly", why:"Those are not the steps given."},
+     {t:"Describe the award, its history and its rules", why:"Those are not the steps given."}]},
    /* ---- Lesson 7 ---- */
    {id:"a1u12-q37", lesson:"a1u12-l7", level:1, q:"In the 1973 Bruskin survey, what percentage picked “speaking before a group” as a fear?", options:[
      {t:"About 19%", why:"That was death."},
      {t:"About 41%", ok:true, why:"The most often picked item."},
-     {t:"About 90%", why:"Far too high."},
-     {t:"About 5%", why:"Far too low."}]},
+     {t:"About 90%", why:"It is far too high."},
+     {t:"About 5%", why:"It is far too low."}]},
    {id:"a1u12-q38", lesson:"a1u12-l7", level:2, q:"A blog says, “Science proves people fear public speaking more than death.” What is the best correction?", options:[
      {t:"It’s true; a 1973 survey proved it", why:"The survey didn’t compare the two fears."},
      {t:"More people picked speaking than death from a list; it didn’t compare the two fears", ok:true, why:"It counted how many named each fear."},
@@ -2127,16 +2127,16 @@ ICA.addUnit({
      {t:"You are cold", why:"Possible, but the usual reason before a talk is stress."},
      {t:"Your muscles are tense and ready for action", ok:true, why:"Part of the stress response."},
      {t:"Your brain has stopped working because of the pressure", why:"Not what happens."},
-     {t:"You drank too much water, and your body is getting rid of it", why:"Not the reason."}]},
+     {t:"You drank too much water, and your body is getting rid of it", why:"That is not the reason."}]},
    {id:"a1u12-q41", lesson:"a1u12-l7", level:3, q:"Lucas often feels sleepy and flat before talks, not wired. What fits this lesson?", options:[
      {t:"Something must be wrong with him", why:"Rose notes that some people react this way."},
      {t:"He may need to wake his body up, for example with a brisk walk, rather than calm down", ok:true, why:"Plan for your own symptoms."},
      {t:"He should do slow breathing for an hour", why:"Calming down isn’t what he needs."},
      {t:"He doesn’t really care about the talk, so he should hand it to a more motivated colleague", why:"Sleepiness can be a stress reaction too."}]},
    {id:"a1u12-q42", lesson:"a1u12-l7", level:2, q:"What does the spotlight effect describe?", options:[
-     {t:"Stage lights that make speakers sweat", why:"Not the meaning."},
+     {t:"Stage lights that make speakers sweat", why:"That is not the meaning."},
      {t:"Overestimating how much others notice about us", ok:true, why:"For example, our nerves or a small mistake."},
-     {t:"Speaking only to one person in the audience", why:"Not the meaning."},
+     {t:"Speaking only to one person in the audience", why:"That is not the meaning."},
      {t:"The calming branch of the nervous system", why:"That is the parasympathetic nervous system."}]},
    /* ---- Lesson 8 ---- */
    {id:"a1u12-q43", lesson:"a1u12-l8", level:1, q:"Who developed systematic desensitization?", options:[
@@ -2152,7 +2152,7 @@ ICA.addUnit({
    {id:"a1u12-q45", lesson:"a1u12-l8", level:2, q:"In Savitsky and Gilovich (2003), what were the most helpful speakers told?", options:[
      {t:"That feeling nervous is normal, and that most speakers feel it too", why:"That group didn’t do as well."},
      {t:"That their nervousness was much less visible than they thought", ok:true, why:"The informed group did best."},
-     {t:"To hold a power pose", why:"Not in the study."},
+     {t:"To hold a power pose", why:"That is not in the study."},
      {t:"To memorize the speech word for word before giving it to the observers", why:"The speakers had very little time to prepare."}]},
    {id:"a1u12-q46", lesson:"a1u12-l8", level:3, q:"Thandiwe’s fear ladder starts with “give a 20-minute talk to 200 people.” What is wrong?", options:[
      {t:"Nothing: start with the hardest step to get it over with", why:"A ladder starts at a step you can manage."},
@@ -2160,7 +2160,7 @@ ICA.addUnit({
      {t:"Fear ladders should only have one step", why:"They have several."},
      {t:"She should rate it 0 out of 10, so that she doesn’t worry about it before the big day", why:"Ratings should be honest."}]},
    {id:"a1u12-q47", lesson:"a1u12-l8", level:2, q:"What is a fair summary of the 2023 cyclic sighing study?", options:[
-     {t:"It proves breathing cures speaking anxiety", why:"Too strong: it wasn’t about speaking."},
+     {t:"It proves breathing cures speaking anxiety", why:"It is too strong: it wasn’t about speaking."},
      {t:"Five minutes a day for a month improved mood more than mindfulness meditation", ok:true, why:"One study, not about speaking, but promising."},
      {t:"Breathing exercises are dangerous", why:"Not its finding."},
      {t:"It found no effect at all, for any of the breathing exercises or for meditation", why:"It found effects."}]},
@@ -2173,8 +2173,8 @@ ICA.addUnit({
    {id:"a1u12-q49", lesson:"a1u12-l9", level:1, q:"What is retrieval practice?", options:[
      {t:"Reading notes again and again", why:"That is rereading."},
      {t:"Trying to recall something from memory, then checking", ok:true, why:"It builds memory better than rereading."},
-     {t:"Recording yourself, then watching the video ten times in a row", why:"Not retrieval practice."},
-     {t:"Practicing with your slides only, without saying the words", why:"Not the meaning."}]},
+     {t:"Recording yourself, then watching the video ten times in a row", why:"That is not retrieval practice."},
+     {t:"Practicing with your slides only, without saying the words", why:"That is not the meaning."}]},
    {id:"a1u12-q50", lesson:"a1u12-l9", level:2, q:"Hye-jin has a talk on Friday. Which plan best uses spaced practice?", options:[
      {t:"Three hours on Thursday night", why:"All at once."},
      {t:"One run on Tuesday, one on Wednesday, one on Thursday", ok:true, why:"Practice spread over days."},
@@ -2188,7 +2188,7 @@ ICA.addUnit({
    {id:"a1u12-q52", lesson:"a1u12-l9", level:1, q:"What does Rose mean by preparing “like a car, not a train”?", options:[
      {t:"Practice while driving, so the talk becomes automatic", why:"A picture, not a place."},
      {t:"Know the route and turns, and be able to adjust", ok:true, why:"A train can’t go around a rock; a car can."},
-     {t:"Speak quickly", why:"Not the meaning."},
+     {t:"Speak quickly", why:"That is not the meaning."},
      {t:"Learn every word of the script so you never have to think while you are speaking", why:"That is the train."}]},
    {id:"a1u12-q53", lesson:"a1u12-l9", level:3, q:"Emeka always rehearses from the start, so his opening is smooth but his ending is weak. What should he change?", options:[
      {t:"Rehearse the opening even more", why:"It is already strong."},
@@ -2199,13 +2199,13 @@ ICA.addUnit({
      {t:"Practicing while lying on the sofa, reading from your phone screen", why:"Not like the real conditions."},
      {t:"Using the same camera, headset and screen sharing as on the day", ok:true, why:"Copy the real conditions."},
      {t:"Skipping the slides", why:"Use them if you will use them."},
-     {t:"Reading silently", why:"Not out loud."}]},
+     {t:"Reading silently", why:"That is not practice out loud."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u12-q55", lesson:"a1u12-l10", level:1, q:"What is a backtrack summary?", options:[
      {t:"Starting the talk again from the beginning", why:"Not needed, and not a summary."},
      {t:"Summing up what you’ve said so far", ok:true, why:"It helps listeners and helps you find your place."},
-     {t:"A list of sources at the end of a talk", why:"Not the meaning."},
-     {t:"An apology", why:"Not the meaning."}]},
+     {t:"A list of sources at the end of a talk", why:"That is not the meaning."},
+     {t:"An apology", why:"That is not the meaning."}]},
    {id:"a1u12-q56", lesson:"a1u12-l10", level:2, q:"Ivan loses his place. Which response follows this lesson best?", options:[
      {t:"“Sorry, sorry, I’m so bad at this, I knew this would happen to me.”", why:"A long apology makes it bigger."},
      {t:"[pause, breath] “So, as I was saying, the hall is booked for June.”", ok:true, why:"Pause, breathe, repeat."},
@@ -2219,8 +2219,8 @@ ICA.addUnit({
    {id:"a1u12-q58", lesson:"a1u12-l10", level:1, q:"To the audience, what does a three-second pause usually look like?", options:[
      {t:"A disaster", why:"That is how it can feel to you."},
      {t:"Thinking", ok:true, why:"They don’t know what you planned."},
-     {t:"Rudeness", why:"Not usually."},
-     {t:"The end of the talk", why:"Not usually."}]},
+     {t:"Rudeness", why:"That is not usually what it shows."},
+     {t:"The end of the talk", why:"That is not usually what it shows."}]},
    {id:"a1u12-q59", lesson:"a1u12-l10", level:3, q:"Nour likes to memorize her talks word for word, but she often goes blank. What does this lesson suggest?", options:[
      {t:"Memorize them even more carefully", why:"One lost word can still break the chain."},
      {t:"Learn the route with keywords and a clear structure, plus the opening and closing by heart", ok:true, why:"Easier to find your way back."},
@@ -2245,7 +2245,7 @@ ICA.addUnit({
    {id:"a1u12-q63", lesson:"a1u12-l11", level:2, q:"Your nerves were 8 on topic 1 and 5 on topic 5. What does lesson 8 suggest is happening?", options:[
      {t:"Chance: ratings always go up and down from one take to the next", why:"It may be partly chance, but it fits a known pattern."},
      {t:"Repeated exposure: fear tends to drop as you keep speaking", ok:true, why:"The same pattern as graded exposure, in one sitting."},
-     {t:"You stopped caring", why:"Not the likely reason."},
+     {t:"You stopped caring", why:"That is not the likely reason."},
      {t:"The later topics were easier, so the ratings don’t mean anything at all", why:"Some topics may be easier, but the pattern is common."}]},
    {id:"a1u12-q64", lesson:"a1u12-l11", level:1, q:"Why repeat the starting recording at the end of the unit?", options:[
      {t:"To compare the same task before and after", ok:true, why:"A fair comparison shows what changed."},

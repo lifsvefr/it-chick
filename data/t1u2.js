@@ -49,11 +49,11 @@ ICA.addUnit({
       "Prepare to share one photo without its location. You don’t have to send it.",
       {list:[
         "**iPhone:** in **Photos**, open the photo and tap the share button. Tap **Options** at the top, and turn off **Location**. The words **Location Not Included** appear. Now you could send it. Tap **×** to stop without sending.",
-        "**Samsung (Gallery):** touch and hold the photo, tap **Share**, and tick **Remove location data** in the share panel (One UI 3 and later). Then you could send it. Tap back to stop without sending.",
+        "**Samsung (Gallery):** touch and hold the photo, tap **Share**, and check **Remove location data** in the share panel (One UI 3 and later). Then you could send it. Tap back to stop without sending.",
         "**Other Android phones (Pixel):** there is no switch when sharing. To stop **new** photos saving a location, open your **Camera** app, open its settings (a gear icon) and look for a setting with **location** in its name (on Pixel phones, **Save location**; on Samsung, **Location tags**). Names vary by maker and app version.",
         "**Any phone:** a screenshot of a photo has no camera location in its metadata. It is lower quality, but fine for many purposes."
       ]},
-      "**Check:** on iPhone, the share screen says **Location Not Included**. On Samsung, **Remove location data** is ticked. On a Pixel, you found the camera’s location setting and know whether it is on or off. Each is a correct result."
+      "**Check:** on iPhone, the share screen says **Location Not Included**. On Samsung, **Remove location data** is checked. On a Pixel, you found the camera’s location setting and know whether it is on or off. Each is a correct result."
     ]},
     {h:"The extension: a label that says what’s inside", body:[
       "The [[file-extension]] is the short code after the last dot: `.docx`, `.pdf`, `.jpg`. Your [[operating-system]] reads it to decide which app opens the file and which icon to show. Tap or double-click `budget.xlsx`, and the system sees “.xlsx” and starts a spreadsheet app.",
@@ -64,8 +64,8 @@ ICA.addUnit({
         "**Android:** file apps such as **Files by Google** and Samsung **My Files** already show the full name with its extension. Open the app, tap **Downloads**, and look at the names.",
         "**iPhone (iOS 16 and later):** open **Files**, open a folder, tap the **⋯** button (top right) → **View Options** → turn on **Show All Extensions**.",
         "**Windows 11:** in **File Explorer**, select **View → Show → File name extensions**.",
-        "**Windows 10:** in **File Explorer**, open the **View** tab at the top and tick **File name extensions**.",
-        "**Mac:** in **Finder**, choose **Finder → Settings → Advanced**, then tick **Show all filename extensions**.",
+        "**Windows 10:** in **File Explorer**, open the **View** tab at the top and check **File name extensions**.",
+        "**Mac:** in **Finder**, choose **Finder → Settings → Advanced**, then check **Show all filename extensions**.",
         "**Chromebook:** the **Files** app already shows full names. Nothing to change."
       ]},
       "**What you should have:** names that end in a dot and a few letters, such as `.jpg`, `.png` or `.pdf`. Write down three different extensions you found. Screenshots usually end in `.png` and phone photos in `.jpg` or `.heic`. Lesson 2 explains what each one means.",
@@ -201,7 +201,7 @@ ICA.addUnit({
       {t:"They are kept only if the file is zipped", why:"Zipping wraps a file without changing what’s in it. Lost formulas stay lost."}]}
    ],
    apply:{
-    intro:"Make one real decision about formats. This works on a phone.",
+    intro:"Make one real decision about formats.",
     tasks:[
      {t:"Choose the right format for three of your own files", how:["Think of three things you might send this month: for example a form, a photo and a list or budget.","For each, write: who gets it, whether they need to change it, and the format you would send (PDF, editable file, JPEG or PNG).","Check your choices against the table in the section “PDF or editable file?”. Change any that don’t match."], write:"Three files, each with the format you would send and why."}
     ],
@@ -248,7 +248,7 @@ ICA.addUnit({
       "Zip three screenshots, then unzip them. Take three screenshots first if you need to.",
       {list:[
         "**iPhone:** screenshots are in **Photos**. Select three, tap share → **Save to Files** → **On My iPhone** → **Save**. In **Files**, tap **⋯** → **Select**, choose the three, tap **⋯** (bottom right) → **Compress**. An `Archive.zip` appears. Tap it to unzip into a new folder.",
-        "**Samsung (My Files):** open **Images** → **Screenshots**. Touch and hold one, tick two more, then tap **More** → **Compress** (on many models). To unzip, tap the zip → **Extract**.",
+        "**Samsung (My Files):** open **Images** → **Screenshots**. Touch and hold one, tap two more to select them, then tap **More** → **Compress** (on many models). To unzip, tap the zip → **Extract**.",
         "**Other Android phones:** **Files by Google** can unzip (tap a zip → **Extract**) but many versions can’t make a zip. Use a computer for this part, or skip to Your turn 3.",
         "**Windows 11 and 10:** select three files, right-click → **Send to** → **Compressed (zipped) folder** (on Windows 11, first **Show more options**; newer Windows 11 versions also offer **Compress to → ZIP File**). To unzip: right-click the zip → **Extract All**.",
         "**Mac:** select three files, Control-click → **Compress**. Double-click the zip to unzip it.",
@@ -448,8 +448,8 @@ ICA.addUnit({
     {h:"Dragging on a computer, and undo", body:[
       "On a computer, **dragging** surprises people, because the result depends on where you drop the file:",
       {list:[
-        "Drag to another folder **on the same drive** → the file is **moved**.",
-        "Drag to a **different drive** (a USB stick, external drive or memory card) → the file is **copied**; the original stays.",
+        "Drag to another folder **on the same drive**, and the file is **moved**.",
+        "Drag to a **different drive** (a USB stick, external drive or memory card), and the file is **copied**. The original stays.",
         "Windows: hold [[kbd:Ctrl]] while dragging to force a copy, or [[kbd:Shift]] to force a move. Mac: hold [[kbd:Option]] to force a copy, or [[kbd:Cmd]] to move to another drive."
       ]},
       "While you drag, a small label next to the pointer says “Move to Documents” or “Copy to USB drive”. On a Mac, a green plus sign means copy. It tells you what will happen before you let go.",
@@ -867,7 +867,7 @@ ICA.addUnit({
       {t:"There’s no risk because the link is long and random", why:"Long links are hard to guess, but they’re easy to forward. Most leaks happen through forwarding and posting, not guessing."}]}
    ],
    apply:{
-    intro:"Check what you have already shared. This works on a phone or in a browser.",
+    intro:"Check what you have already shared.",
     tasks:[
      {t:"Review your shared files", how:["Open your cloud app or website: **Google Drive**, **OneDrive** or **iCloud Drive**.","Find what you shared: in Google Drive, look for the people icon next to names in **Files** (the **Shared** tab lists files shared **with** you); in OneDrive, open **Shared**; on iPhone, tap **Shared** at the bottom of the **Files** app.","Open the sharing settings of up to five items. For each, note: named people or an anyone-link, and the permission level.","Remove any anyone-link you no longer need. Lower any permission that is higher than necessary. If you have never shared anything, write “nothing shared yet”: that is a fine result."], write:"Each item you checked, and what you changed."}
     ],
@@ -979,7 +979,7 @@ ICA.addUnit({
       {t:"The Recycle Bin", why:"It holds deleted files, not clean copies of scrambled ones, and is on the infected computer."}]}
    ],
    apply:{
-    intro:"Write a short backup plan for yourself. It works on a phone, with a note app or paper.",
+    intro:"Write a short backup plan for yourself, in a notes app or on paper.",
     tasks:[
      {t:"Your backup plan on one page", how:["List three groups of files you would hate to lose (for example: photos, documents, a business’s invoices).","For each group, write where every copy is, and whether it is independent or linked (Your turn 3).","For each group, write the one copy you would add to reach 3-2-1. Keep it realistic: an external drive, a second cloud service, or a drive at a relative’s home.","Write when you will do it. Lesson 10 shows the steps."], write:"Your three groups, their copies, and the copy you will add for each."}
     ],
@@ -1076,7 +1076,7 @@ ICA.addUnit({
    apply:{
     intro:"Set up a backup for your computer, and test it. You need an external drive or a USB stick with enough space. Choose your device with the buttons above the steps.",
     tasks:[
-     {t:"Turn on a computer backup (needs a computer and a drive; then a few hours of waiting)", how:{
+     {t:"Turn on a computer backup (needs a computer and a drive)", how:{
        win:["These steps are for Windows 11 and 10. Plug in the external drive.","Open **Control Panel** (press Start and type “control panel”) → **System and Security** → **File History**. Select **Turn on**. If the wrong drive is chosen, use **Select drive**.","Leave the computer on until the first backup finishes. Then eject the drive and unplug it.","Optional off-site copy: press Start, type `backup`, open **Windows Backup**, and choose folders to back up to OneDrive (if there is space)."],
        mac:["Plug in the external drive.","Open **Apple menu → System Settings → General → Time Machine**, click **Add Backup Disk** (or **+**), choose the drive and turn on encryption.","Let the first backup finish, then eject the drive in Finder and unplug it."],
        chromeos:["Make sure files you care about are in **Google Drive**, not only in **My files**.","Plug in a drive. In **Files**, copy your important folders from **My files** to it.","Select **Eject** next to the drive, then unplug it."],
@@ -1197,7 +1197,7 @@ ICA.addUnit({
      pro:[
       "File systems store a file’s metadata separately from its content. Unix-like systems use an **inode** per file holding size, timestamps, owner, permissions and pointers to data blocks; the file’s name is just a directory entry pointing at that inode. That’s why a single file can have several names (hard links) on such systems, and why renaming within one drive is instant: only the directory entry changes, not the data. Windows NTFS uses a similar Master File Table.",
       "Timestamps vary: most systems keep **modified** (content changed) and **accessed**; “created” is kept by NTFS and APFS but semantics differ, and copying a file often resets the created date while keeping the modified date. Don’t rely on file-system dates as evidence of when a document was written; embedded metadata (EXIF in photos, document properties) can be more informative but is also editable.",
-      "Format-level metadata lives *inside* the data: EXIF/XMP in JPEG and HEIC, document properties in Office files, info dictionaries and XMP in PDF. Stripping file-system metadata doesn’t touch it, and vice versa.",
+      "Format-level metadata is stored *inside* the data: EXIF/XMP in JPEG and HEIC, document properties in Office files, info dictionaries and XMP in PDF. Stripping file-system metadata doesn’t touch it, and vice versa.",
       "Size on screen vs size on disk differ: storage is allocated in blocks (commonly 4 KiB), so a 1-byte file still occupies a block. See {{file-size-units}} for how sizes are counted.",
       "Practical consequence for backups and sync: tools decide what to copy by comparing metadata (size and modified time) and sometimes content hashes. If a program changes a file without updating its modified time, or two machines’ clocks disagree, incremental backups and sync can miss or misjudge changes. When something “didn’t back up”, timestamps are one of the first things professionals inspect."
      ]},
@@ -1209,7 +1209,7 @@ ICA.addUnit({
      starter:[
       "A [[file-extension]] is the short code at the end of a file name, after the last dot: `.docx`, `.jpg`, `.pdf`. It’s like the label on a jar: it tells your computer what’s inside, so it can pick the right app and icon.",
       "Windows and Mac **hide** most extensions unless you switch them on. That looks tidy, but it hides useful clues. Criminals use this: a file called `invoice.pdf.exe` shows up as `invoice.pdf` when extensions are hidden, but it is really a program.",
-      {tip:"Turn extensions on. Windows 11: File Explorer → **View → Show → File name extensions**. Windows 10: File Explorer → **View** tab → tick **File name extensions**. Mac: Finder → **Settings → Advanced → Show all filename extensions**. iPhone (iOS 16 and later): Files → **⋯** → **View Options** → **Show All Extensions**. ChromeOS and most Android file apps already show them."},
+      {tip:"Turn extensions on. Windows 11: File Explorer → **View → Show → File name extensions**. Windows 10: File Explorer → **View** tab → check **File name extensions**. Mac: Finder → **Settings → Advanced → Show all filename extensions**. iPhone (iOS 16 and later): Files → **⋯** → **View Options** → **Show All Extensions**. ChromeOS and most Android file apps already show them."},
       "Remember the one rule: the real extension is whatever comes after the **last** dot. Everything before it is just name. And changing an extension doesn’t change what’s inside. It’s like relabeling a jar of jam as honey. The jam is still jam."
      ],
      builder:[
@@ -1637,7 +1637,7 @@ ICA.addUnit({
       "A backup you’ve never restored from is a hope, not a plan. To [[restore]] means getting files back from a backup.",
       {ol:["Pick a file or two you know well.","Check the date of the last backup.","Restore them to a new folder, so nothing current is replaced.","Open them. Are they right?","Write down the date. Repeat every few months."]},
       {tip:"Do a test right after setting up a backup, and again after any big change such as a new computer or phone."},
-      "Why bother if the backup app says “completed”? Because “completed” only means the app finished copying what it was told to copy. It doesn’t prove the right folders were included, that the drive is readable, or that you remember how to get files back. A five-minute test answers all three.",
+      "Why bother if the backup app says “completed”? Because “completed” only means the app finished copying what it was told to copy. It doesn’t prove the right folders were included, that the drive is readable, or that you remember how to get files back. A quick test answers all three.",
       "Put a reminder in your calendar every three months."
      ],
      builder:[
@@ -1702,7 +1702,7 @@ ICA.addUnit({
    /* Lesson 1 */
    {id:"t1u2-q01", lesson:"t1u2-l1", level:1, q:"Which three parts make up a file?", options:[
      {t:"Data, a name and metadata", ok:true, why:"The content (data), the name (including the extension), and information about the file (metadata)."},
-     {t:"A folder, a path and an app", why:"Those describe where a file lives and what opens it, not the file itself."},
+     {t:"A folder, a path and an app", why:"Those describe where a file is and what opens it, not the file itself."},
      {t:"Text, pictures and sound", why:"Those are kinds of content. Any file, whatever its content, has data, a name and metadata."},
      {t:"An icon, a size and a color", why:"The icon is chosen by the system from the extension; size is one piece of metadata; files don’t have colors."}]},
    {id:"t1u2-q02", lesson:"t1u2-l1", level:2, q:"In the file name `2026.03.trip.photos.zip`, what is the extension?", options:[

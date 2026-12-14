@@ -70,7 +70,7 @@ ICA.addUnit({
       "The new version has less than half the words, and every fact is still there."
     ]},
     {h:"Habits that help people who scan", body:[
-      "Nielsen’s 1997 advice is close to what web style guides still say, including the UK government’s GOV.UK guidance and Section IV of the US Federal Plain Language Guidelines, “Write for the web.”",
+      "Nielsen’s 1997 advice is close to what web style guides still say. Two examples are the UK government’s GOV.UK guidance and Section IV of the US Federal Plain Language Guidelines, “Write for the web.”",
       {ol:["**Put the most important point first.** This is the [[inverted-pyramid|inverted pyramid]] from Unit 5. The main points go in the first two paragraphs.","**Write meaningful headings, not clever ones.** Start each heading with the words that carry the meaning ([[front-loading]]).","**One idea per paragraph.** Short paragraphs are easy to skip, so readers can find the one they need.","**Use lists** for steps, options and facts that belong together.","**Make a few key words stand out.** Put in bold a handful of words that a scanner looks for, such as a date or a price. When many words are bold, none of them stand out.","**Write about half as much.** Cut the words the reader doesn’t need, not the facts they do.","**Use plain facts, not sales talk.**"]},
       "Text written with these habits is **[[scannable-text|scannable]]**: a reader can find the part they need without reading the rest."
     ]},
@@ -157,18 +157,18 @@ ICA.addUnit({
       " ",
       {t:"Our world-class team delivers an unforgettable experience.", flag:true, why:"Praise with no facts. Any clinic could say it."},
       " ",
-      {t:"We accept most insurance plans; call us to check yours.", flag:false, why:"Useful, and it says what to do."},
+      {t:"We accept most insurance plans; call us to check yours.", flag:false, why:"It is useful, and it says what to do."},
       " ",
       {t:"The best smile you’ll ever have, guaranteed!", flag:true, why:"A sales promise the reader can’t check."},
       " ",
-      {t:"Parking is free behind the building.", flag:false, why:"A plain, useful fact."}]},
+      {t:"Parking is free behind the building.", flag:false, why:"This is a plain, useful fact."}]},
     {id:"w1u11-l1-x7", after:4, type:"mcq", q:"In the rewrite of the Westbrook Pool page, why does the closure come first?", options:[
       {t:"Because closures must always go first by law", why:"There is no such law. The reason is the reader."},
       {t:"Because it is the shortest sentence", why:"Length didn’t decide the order. Importance to visitors did."},
       {t:"Because it makes the pool sound less attractive, which is more honest", why:"Honesty matters, but the closure goes first because of what visitors need."},
       {t:"Because visitors who miss it may go to a closed pool", ok:true, why:"It matters to everyone who plans a visit this week. The most important point goes first."}]},
     {id:"w1u11-l1-x8", after:9, type:"mcq", q:"Which opening puts the most important information first on a page about a library closing for a day?", options:[
-      {t:"The library is closed on Monday, May 12, for a staff training day.", ok:true, why:"What, when and why, in the first sentence."},
+      {t:"The library is closed on Monday, May 12, for a staff training day.", ok:true, why:"It gives what, when and why in the first sentence."},
       {t:"Welcome to the Oak Street Library website! We are glad you are here.", why:"A welcome uses the best place on the page and says nothing."},
       {t:"Our staff work hard all year to bring you the best possible service.", why:"Praise of the staff, but no news."},
       {t:"In this update, we will tell you about some changes to our schedule.", why:"It promises news instead of giving it."}]}
@@ -306,11 +306,11 @@ ICA.addUnit({
       {t:"Is your street on the list?", why:"A question that hides the answer."}]},
     {id:"w1u11-l2-x6", after:7, type:"spot", q:"Tap the weak link texts in this paragraph. (The links are the tappable parts.)", ask:"is weak link text", parts:[
       "To apply, ",
-      {t:"click here", flag:true, why:"Generic: it doesn’t say where it goes."},
+      {t:"click here", flag:true, why:"It is generic and doesn’t say where it goes."},
       ". You can ",
       {t:"check the bus timetable", flag:false, why:"It says where the link goes."},
       " before you travel. For prices, ",
-      {t:"read more", flag:true, why:"Generic: “read more” about what?"},
+      {t:"read more", flag:true, why:"It is generic. “Read more” about what?"},
       ". ",
       {t:"Download the volunteer form (PDF, 150 KB)", flag:false, why:"It names the file, its format and its size."},
       "."]},
@@ -432,7 +432,7 @@ ICA.addUnit({
       {t:"A summary with the main rule or answer", why:"Many readers need nothing more."},
       {t:"The top task: steps, price or button", why:"What most visitors came to do."},
       {t:"Details and exceptions under headings", why:"For readers with less common questions."},
-      {t:"Who to contact for help", why:"For anyone still stuck."}]},
+      {t:"Who to contact for help", why:"This is for anyone who is still stuck."}]},
     {id:"w1u11-l3-x4", after:3, type:"mcq", q:"What does GOV.UK’s guide say about the length of paragraphs?", options:[
       {t:"No more than five sentences", ok:true, why:"That is the rule on GOV.UK’s “Use clear language” page."},
       {t:"Exactly one sentence each", why:"One-sentence paragraphs have their uses, but that isn’t the rule."},
@@ -452,9 +452,9 @@ ICA.addUnit({
       " ",
       {t:"It should be noted that glass is not collected.", flag:true, why:"“It should be noted that” adds nothing. Write: “We don’t collect glass.”"},
       " ",
-      {t:"Take glass to the bottle bank on River Street.", flag:false, why:"A clear action."},
+      {t:"Take glass to the bottle bank on River Street.", flag:false, why:"This is a clear action."},
       " ",
-      {t:"Please do not hesitate to contact us.", flag:true, why:"Formal and empty. Say how to contact you."}]},
+      {t:"Please do not hesitate to contact us.", flag:true, why:"It is formal and empty. Say how to contact you."}]},
     {id:"w1u11-l3-x7", after:6, type:"mcq", q:"A school puts its term dates only in a PDF. Why does the Federal Plain Language Guidelines’ advice suggest a web page instead?", options:[
       {t:"PDFs can’t show dates or tables correctly on most computers", why:"They can. The problem is reading them on a small screen."},
       {t:"A PDF is slow and hard to read on a small screen", ok:true, why:"A web page fits any screen. Offer a PDF only for people who need to print."},
@@ -576,7 +576,7 @@ ICA.addUnit({
     {id:"w1u11-l4-x3", after:3, type:"mcq", q:"Which hashtag is easiest to read, for people and for screen readers?", options:[
       {t:"#parkcleanupthissaturday", why:"With no capitals, the words run together, and screen readers may stumble over them."},
       {t:"#PCU", why:"An abbreviation that few people will recognize or search for."},
-      {t:"#city_park_cleanup_2026_fun", why:"Long, and the extra words make it unlikely anyone else uses it."},
+      {t:"#city_park_cleanup_2026_fun", why:"It is long, and the extra words make it unlikely that anyone else uses it."},
       {t:"#CityParkCleanup", ok:true, why:"A capital at the start of each word shows the words: a CamelCase hashtag."}]},
     {id:"w1u11-l4-x4", after:3, type:"mcq", q:"A post ends with 🎉🎉🎉🎉🎉. What does a screen reader user usually hear?", options:[
       {t:"Nothing, because screen readers skip emoji", why:"Screen readers read emoji by their names."},
@@ -602,7 +602,7 @@ ICA.addUnit({
       ["The headings","Let readers scan for the part they need","Each says what is under it."]]},
     {id:"w1u11-l4-x8", after:12, type:"mcq", q:"Bashir’s group posted the wrong start time for a meeting, and many people shared it. What is the most honest fix?", options:[
       {t:"Delete the post and say nothing", why:"The shared copies keep the wrong time, with no fix."},
-      {t:"Write a new post with the right time, and leave the old post as it is for people who saw it", why:"Better than nothing, but the old post still shows the wrong time."},
+      {t:"Write a new post with the right time, and leave the old post as it is for people who saw it", why:"It is better than nothing, but the old post still shows the wrong time."},
       {t:"Edit the post to the right time and add “Correction:” with what changed", ok:true, why:"Readers can see the right time, and people who saw the old one know it changed."},
       {t:"Change the meeting to match the wrong time", why:"That may not be possible, and it hides the mistake instead of fixing it."}]}
    ],
@@ -629,7 +629,7 @@ ICA.addUnit({
       "**[[alt-text|Alt text]]** (alternative text) is a short text that takes the place of an image. A [[screen-reader|screen reader]] reads it aloud. It also appears when an image doesn’t load, for example on a slow connection.",
       "The W3C Web Accessibility Initiative (WAI) states the rule in its Images Tutorial: “Images must have text alternatives that describe the information or function represented by them.”",
       "Notice two words in that rule: **information** and **function**. Alt text is not a description of everything in the picture. It gives the reader what the picture is *for* on this page.",
-      "Other tracks cover alt text from other sides: in documents in the Digital Foundations track ({{alt-text}}), in design in {{writing-alt-text}}, and in accessible screens in {{accessibility-in-practice}}. This lesson is about choosing the words."
+      "Other tracks cover alt text from other sides. The Digital Foundations track covers alt text in documents ({{alt-text}}). The design side is in {{writing-alt-text}}, and accessible screens are in {{accessibility-in-practice}}. This lesson is about choosing the words."
     ]},
     {h:"Five kinds of image", body:[
       "The WAI tutorial sorts images by the job they do on the page. The job decides the alt text.",
@@ -719,13 +719,13 @@ ICA.addUnit({
       ["A magnifying glass icon that starts a search","Functional","It does something, so the alt names the action."],
       ["A swirl in the page border","Decorative","It only looks nice: empty alt."],
       ["A photo of the new library entrance, on a page about its opening","Informative","It shows information the page is about."],
-      ["A bar chart of rainfall by month","Complex","Too much data for one sentence."],
+      ["A bar chart of rainfall by month","Complex","There is too much data for one sentence."],
       ["A shop logo with the shop’s name","Image of text","The alt gives the same words."]]},
     {id:"w1u11-l5-x3", after:2, type:"mcq", q:"A thin decorative line separates two sections. What should its alt be?", options:[
       {t:"alt=\"divider\"", why:"Screen reader users would hear “divider” for nothing."},
       {t:"An empty alt: alt=\"\"", ok:true, why:"Screen readers skip it, and nobody misses anything."},
       {t:"No alt attribute at all", why:"Some screen readers then read out the file name instead."},
-      {t:"alt=\"decorative image of a thin line\"", why:"Longer, and still tells the reader nothing they need."}]},
+      {t:"alt=\"decorative image of a thin line\"", why:"It is longer, and it still tells the reader nothing they need."}]},
     {id:"w1u11-l5-x4", after:2, type:"mcq", q:"A button that prints the page shows only a small printer icon. What is the best alt text?", options:[
       {t:"Print this page", ok:true, why:"A functional image: the alt says what the button does."},
       {t:"A small gray printer", why:"It describes the picture, not the action."},
@@ -735,7 +735,7 @@ ICA.addUnit({
       {t:"Image of a dog", why:"“Image of” is not needed, and it misses what the page is about: the room."},
       {t:"Golden retriever, about three years old, with light fur and brown eyes", why:"Details of the dog don’t help a reader choose a room."},
       {t:"A dog rests on a sofa in one of the hotel’s dog rooms.", ok:true, why:"It gives the information that matters on this page: what the rooms are like."},
-      {t:"So cute!", why:"A feeling, not information."}]},
+      {t:"So cute!", why:"It states a feeling, not information."}]},
     {id:"w1u11-l5-x6", after:3, type:"spot", q:"This alt text is for a photo on a farmers’ market page. Tap the parts that don’t belong in it.", ask:"doesn’t belong in the alt text", parts:[
       {t:"Image of", flag:true, why:"Screen readers already say it is an image."},
       " ",
@@ -782,7 +782,7 @@ ICA.addUnit({
     {id:"w1u11-cp03", lesson:"w1u11-l2", level:2, q:"Which link text is best?", options:[
       {t:"Click here", why:"It doesn’t say where the link goes."},
       {t:"More", why:"More of what? It fails on its own."},
-      {t:"Here is a link you might find useful", why:"Long, and it still doesn’t say where it goes."},
+      {t:"Here is a link you might find useful", why:"It is long, and it still doesn’t say where it goes."},
       {t:"Apply for a library card", ok:true, why:"It starts with a verb and says what the reader can do."}]},
     {id:"w1u11-cp04", lesson:"w1u11-l2", level:3, q:"Mira writes the title “Exciting changes to how you can get around town!” for a page about new bus routes from May 1. What is the main problem?", options:[
       {t:"It is longer than 65 characters, so search results cut it off", why:"It is under 65 characters. The problem is what it says."},
@@ -791,9 +791,9 @@ ICA.addUnit({
       {t:"It uses the word “town”", why:"That word is fine. The topic is missing."}]},
     {id:"w1u11-cp05", lesson:"w1u11-l3", level:2, q:"Which sentence is meaningless formal language?", options:[
       {t:"The purpose of this page is to provide information regarding our services.", ok:true, why:"It tells the reader nothing. Give the information instead."},
-      {t:"The pool is closed on public holidays.", why:"A plain, useful fact."},
-      {t:"You can pay by card or in cash.", why:"Useful, and direct."},
-      {t:"Bring your ID to your first visit.", why:"A clear instruction."}]},
+      {t:"The pool is closed on public holidays.", why:"This is a plain, useful fact."},
+      {t:"You can pay by card or in cash.", why:"It is useful and direct."},
+      {t:"Bring your ID to your first visit.", why:"This is a clear instruction."}]},
     {id:"w1u11-cp06", lesson:"w1u11-l3", level:3, q:"Rahul’s page about a youth soccer league puts the sign-up form, the rules and the history in one long paragraph. Most visitors want to sign up their child. What should he write first, under the title?", options:[
       {t:"The history of the league, so parents know it is well run and can trust it", why:"Trust matters, but most visitors came to sign up."},
       {t:"A summary with how and when to sign up, then the sign-up steps", ok:true, why:"The top task goes first; rules and history go under headings below."},
@@ -803,7 +803,7 @@ ICA.addUnit({
       {t:"Hi all, hope you’re well!", why:"The only line many people see says nothing."},
       {t:"Big news coming soon, stay tuned…", why:"A teaser with no facts."},
       {t:"As you know, our group always tries its best to help the whole community…", why:"Background, not news."},
-      {t:"Free bike repairs this Saturday, 10 a.m. to noon, at the library", ok:true, why:"What, when and where, before the cut."}]},
+      {t:"Free bike repairs this Saturday, 10 a.m. to noon, at the library", ok:true, why:"It gives what, when and where, before the cut."}]},
     {id:"w1u11-cp08", lesson:"w1u11-l4", level:3, q:"Olu wants to post a photo from a school event that shows several children’s faces and names. What should he do first?", options:[
       {t:"Post it, because the event was public", why:"A public event doesn’t mean families agree to photos online."},
       {t:"Ask the families first, or use a photo without faces or names", ok:true, why:"Take extra care with children. Ask before you post photos of other people."},
@@ -908,12 +908,12 @@ ICA.addUnit({
       {t:"Adding more photos to every page of the site", why:"The study didn’t test photos."}]},
     {id:"w1u11-q02", lesson:"w1u11-l1", level:2, q:"Which heading helps a reader who scans the most?", options:[
       {t:"Something for everyone", why:"It says nothing about what is in the section."},
-      {t:"More information", why:"More information about what?"},
+      {t:"More information", why:"It doesn’t say what the information is about."},
       {t:"Refunds: how to get your money back", ok:true, why:"It starts with the topic and says what the section answers."},
-      {t:"A few things you may want to know before you go", why:"Long, and it still doesn’t say what the things are."}]},
+      {t:"A few things you may want to know before you go", why:"It is long, and it still doesn’t say what the things are."}]},
     {id:"w1u11-q03", lesson:"w1u11-l1", level:2, q:"Which sentence is marketese?", options:[
       {t:"Tickets cost $15 for adults and $8 for children.", why:"Plain facts a visitor can use."},
-      {t:"The museum is open until 8 p.m. on Fridays.", why:"A plain, useful fact."},
+      {t:"The museum is open until 8 p.m. on Fridays.", why:"This is a plain, useful fact."},
       {t:"Every room has a desk and free Wi-Fi.", why:"Facts a guest can check."},
       {t:"Experience the magic of our unforgettable exhibitions!", ok:true, why:"Praise with no facts: any museum could say it."}]},
     {id:"w1u11-q04", lesson:"w1u11-l1", level:3, q:"Nadia’s page for a food bank starts with two paragraphs on the charity’s history. The opening hours and what to bring are at the bottom. What should she change first?", options:[
@@ -944,7 +944,7 @@ ICA.addUnit({
     {id:"w1u11-q09", lesson:"w1u11-l2", level:2, q:"Which title follows GOV.UK’s rules best for a page about getting a fishing license?", options:[
       {t:"Licensing services provided by the Department of Natural Resources", why:"The organization’s words, and “fishing” is missing."},
       {t:"Gone fishing? Read this first!", why:"A teaser that says nothing about licenses."},
-      {t:"Get a fishing license", ok:true, why:"Short, clear, and in the words people search for."},
+      {t:"Get a fishing license", ok:true, why:"It is short, clear, and in the words people search for."},
       {t:"Information", why:"It could be any page."}]},
     {id:"w1u11-q10", lesson:"w1u11-l2", level:2, q:"Why is “read more” weak link text for many screen reader users?", options:[
       {t:"Screen readers can’t read links shorter than three words", why:"Screen readers read links of any length."},
@@ -953,7 +953,7 @@ ICA.addUnit({
       {t:"Many hear a list of the page’s links, out of context", ok:true, why:"Ten links that all say “read more” sound the same and say nothing."}]},
     {id:"w1u11-q11", lesson:"w1u11-l2", level:3, q:"Tomás gives his blog post the headline “A tale of two cities: our big move.” The post gives practical advice on moving to a new city with children. What is the best change?", options:[
       {t:"Add a second pun to make it more memorable", why:"Puns hide the topic from searchers and second-language readers."},
-      {t:"Make it shorter: “Our move”", why:"Shorter, but it still doesn’t say what the post offers."},
+      {t:"Make it shorter: “Our move”", why:"It is shorter, but it still doesn’t say what the post offers."},
       {t:"Use the topic, in readers’ words: “Moving with children: what helped us”", ok:true, why:"It tells, and it uses words people search for."},
       {t:"Add “You won’t believe what happened next…” at the start, so more people click on it", why:"A teaser. Readers who click and don’t find what they expected lose trust."}]},
     {id:"w1u11-q12", lesson:"w1u11-l2", level:1, q:"What is a page summary for, according to GOV.UK?", options:[
@@ -967,10 +967,10 @@ ICA.addUnit({
       {t:"Add the format and size: “Download the form (PDF, 9 MB)”", ok:true, why:"Readers know it is a large file before they tap. GOV.UK asks for the format and size."},
       {t:"Remove the link and tell people to ask for the form by email", why:"That makes the task harder for everyone."}]},
     {id:"w1u11-q14", lesson:"w1u11-l2", level:3, q:"Ama’s team calls a service “Customer Contact Resolution Pathway.” Their search data shows that people type “complaint.” What should the page title be?", options:[
-      {t:"Make a complaint", ok:true, why:"The reader’s own word, and the task, starting with a verb."},
+      {t:"Make a complaint", ok:true, why:"It uses the reader’s own word and names the task, starting with a verb."},
       {t:"Customer Contact Resolution Pathway", why:"The team’s words, which people don’t search for."},
       {t:"Customer Contact Resolution Pathway (CCRP)", why:"An abbreviation makes it even harder to understand."},
-      {t:"Pathway", why:"Short, but it says nothing."}]},
+      {t:"Pathway", why:"It is short, but it says nothing."}]},
     {id:"w1u11-q15", lesson:"w1u11-l3", level:1, q:"What does Section IV.h of the Federal Plain Language Guidelines warn against?", options:[
       {t:"Using lists on web pages", why:"The guidelines recommend lists."},
       {t:"Short paragraphs", why:"The guidelines recommend short paragraphs."},
@@ -980,7 +980,7 @@ ICA.addUnit({
       {t:"This page tells you about parking fines.", why:"It names the page and repeats the title."},
       {t:"Parking fines help keep our streets safe and clear for everyone who lives and works here.", why:"It explains why fines exist, not how to pay."},
       {t:"Welcome! We are here to help you.", why:"It says nothing about the fine."},
-      {t:"Pay online within 28 days, or the fine goes up from $40 to $80.", ok:true, why:"The main rule, in one sentence."}]},
+      {t:"Pay online within 28 days, or the fine goes up from $40 to $80.", ok:true, why:"It gives the main rule in one sentence."}]},
     {id:"w1u11-q17", lesson:"w1u11-l3", level:2, q:"Which one is a user need?", options:[
       {t:"The city needs a page that shows its new logo and colors to every visitor.", why:"That is the organization’s wish, not a user need."},
       {t:"A resident needs to know which day to put the bins out.", ok:true, why:"A real person needs to know something, for a reason."},
@@ -1014,7 +1014,7 @@ ICA.addUnit({
     {id:"w1u11-q23", lesson:"w1u11-l4", level:2, q:"Which newsletter subject line works best?", options:[
       {t:"Riverside News, Issue 42", why:"It names the newsletter but tells readers nothing about this issue."},
       {t:"Don’t miss this!!!", why:"Sales talk with no facts."},
-      {t:"Hello from all of us at Riverside", why:"Friendly, but it says nothing."},
+      {t:"Hello from all of us at Riverside", why:"It is friendly, but it says nothing."},
       {t:"Riverside News, May: pool closed May 3 to 9", ok:true, why:"It names the most important item."}]},
     {id:"w1u11-q24", lesson:"w1u11-l4", level:2, q:"Why should emoji go at the end of a sentence, and only a few?", options:[
       {t:"Screen readers read each emoji’s name aloud", ok:true, why:"A row of emoji becomes a long string of spoken names."},
@@ -1039,7 +1039,7 @@ ICA.addUnit({
     {id:"w1u11-q28", lesson:"w1u11-l4", level:3, q:"Jae’s club newsletter, already emailed to 300 members, gave the wrong date for the annual meeting. What is the most honest fix?", options:[
       {t:"A short email with “Correction:” and the right date in the subject line", ok:true, why:"Everyone who got the wrong date gets the fix, and the subject line shows what changed."},
       {t:"Fix the date on the website and say nothing", why:"Members who read the email still have the wrong date."},
-      {t:"Wait and fix it quietly in next month’s newsletter, after the meeting", why:"Too late: some members would miss the meeting."},
+      {t:"Wait and fix it quietly in next month’s newsletter, after the meeting", why:"It is too late: some members would miss the meeting."},
       {t:"Send the whole newsletter again, with no note about what changed", why:"Few people will notice the one changed date."}]},
     {id:"w1u11-q29", lesson:"w1u11-l5", level:1, q:"What should the alt text of a functional image say?", options:[
       {t:"What the icon looks like", why:"Readers need to know what it does, not what it looks like."},
@@ -1049,7 +1049,7 @@ ICA.addUnit({
     {id:"w1u11-q30", lesson:"w1u11-l5", level:2, q:"A news page shows a chart of house prices over ten years. What does the chart need?", options:[
       {t:"A short alt text with the main point, plus the data nearby", ok:true, why:"A complex image needs a short summary plus the full information somewhere readers can reach."},
       {t:"An empty alt, because charts are decorative", why:"The chart carries information, so it isn’t decorative."},
-      {t:"An alt text that lists every number for every year, so nothing is left out of it", why:"Too long for alt text. Put the full data in a table or the text."},
+      {t:"An alt text that lists every number for every year, so nothing is left out of it", why:"It is too long for alt text. Put the full data in a table or the text."},
       {t:"The word “chart”", why:"It says what the image is, not what it shows."}]},
     {id:"w1u11-q31", lesson:"w1u11-l5", level:2, q:"A photo’s caption says: “The mayor opens the new bridge.” Which alt text works best with it?", options:[
       {t:"The mayor opens the new bridge.", why:"It repeats the caption, so screen reader users hear it twice."},

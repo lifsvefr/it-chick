@@ -533,7 +533,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e5u12-l5-x1", type:"sort", q:"Which kind of why-answer fits each question best?", buckets:["Reason or pattern","History","Usage (learn the chunk)","Variety (US/UK)"], items:[
+    {id:"e5u12-l5-x1", type:"sort", q:"Which kind of why-answer fits each question best?", buckets:["Reason or pattern","History","Usage (learn the chunk)","Variety (US and UK)"], items:[
       {t:"Why *a university* and *an hour*?", b:0, why:"The first sound decides."},
       {t:"Why does *knight* start with *k*?", b:1, why:"The *k* was pronounced in Middle English, and the spelling stayed."},
       {t:"Why *make a decision* and not *do a decision*?", b:2, why:"No rule predicts it. Learn the chunk."},

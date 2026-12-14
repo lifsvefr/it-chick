@@ -382,8 +382,8 @@ ICA.addUnit({
       {t:"This is strain theory.", why:"Strain theory explains rule-breaking through a gap between goals and means. It doesn’t describe how a label takes over someone’s identity."}
     ]},
     {id:"e2u3-l7-x2", after:3, type:"mcq", q:"A city sends more police patrols to the areas with the most recorded crime. A year later, recorded crime has risen in those areas and fallen elsewhere. What is the most careful conclusion?", options:[
-      {t:"Part of the change may come from where police looked, so the records can’t show on their own whether real crime changed.", ok:true, why:"Right. More patrols find more offenses. This is the feedback loop: the records can confirm where police already were, as well as where crime is."},
-      {t:"Crime moved into those areas, and the records prove it.", why:"The records count offenses that police found or were told about. Sending more police somewhere changes what is found."},
+      {t:"Part of the change may come from where police looked, so records alone can’t show it.", ok:true, why:"Right. The records can’t show on their own whether real crime changed. More patrols find more offenses. This is the feedback loop: the records can confirm where police already were, as well as where crime is."},
+      {t:"Crime moved into those areas from the rest of the city, and the new records prove it.", why:"The records count offenses that police found or were told about. Sending more police somewhere changes what is found."},
       {t:"The patrols failed, because crime went up.", why:"Recorded crime may rise simply because more offenses are found. That doesn’t show real crime rose."},
       {t:"Records are useless, so nothing can be learned.", why:"Too strong. Records are useful when they are checked against other sources, such as victim surveys."}
     ]},
@@ -668,7 +668,7 @@ ICA.addUnit({
       ]},
       "Mobility can also be **downward**. A miner who loses his job at 50 and takes lower-paid work has moved down within his life.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u3-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="31" text-anchor="middle">Grandparents</text><text class="s" x="106" y="50" text-anchor="middle">rice farmers</text><path class="d-ink" d="M106 66 L106 100" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-gold" x="8" y="104" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="127" text-anchor="middle">Parents</text><text class="s" x="106" y="146" text-anchor="middle">factory workers</text><path class="d-ink" d="M106 162 L106 196" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-lup" x="8" y="200" width="196" height="92" rx="10" stroke-width="2"/><text x="106" y="222" text-anchor="middle">Mei</text><text class="s" x="106" y="242" text-anchor="middle">clerk at 20</text><path class="d-ink" d="M106 248 L106 266" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><text class="s" x="106" y="282" text-anchor="middle">manager at 45</text><text class="s" x="214" y="80">intergenerational</text><text class="s" x="214" y="96">(parents → child)</text><text class="s" x="214" y="176">intergenerational</text><text class="s" x="214" y="192">(parents → child)</text><text class="s" x="214" y="252">intragenerational</text><text class="s" x="214" y="268">(within one life)</text></svg>', alt:"Three stacked boxes. Grandparents were rice farmers. An arrow labeled intergenerational leads to parents, factory workers. Another intergenerational arrow leads to Mei, who was a clerk at 20 and a manager at 45; the arrow inside her box is labeled intragenerational, within one life.", cap:"Mei’s family over three generations. Factories opening and farms using machines also moved many families at once: structural mobility."},
-      {ex:"Mei’s grandparents grew rice. Her parents worked in a factory. Mei started as a clerk and became a manager.\n\n• Grandparents → parents: upward intergenerational mobility.\n• Parents → Mei: upward intergenerational mobility.\n• Mei, clerk → manager: upward intragenerational mobility.", label:"Worked example: one family, three generations"}
+      {ex:"Mei’s grandparents grew rice. Her parents worked in a factory. Mei started as a clerk and became a manager.\n\n• From her grandparents to her parents: upward intergenerational mobility.\n• From her parents to Mei: upward intergenerational mobility.\n• Mei, from clerk to manager: upward intragenerational mobility.", label:"Worked example: one family, three generations"}
     ]},
     {h:"When the economy moves", body:[
       "Sometimes many people move at once, because the economy itself changes. This is **[[structural-mobility|structural mobility]]**.",
@@ -1448,8 +1448,8 @@ ICA.addUnit({
       {t:"Intersex", why:"Intersex is about sex characteristics. Nothing in the case is about bodies."}
     ]},
     {id:"e2u3-l5-x10", after:3, type:"mcq", q:"In Society X, weaving is women’s work and men may not weave. In Society Y, weaving is men’s work. In Society Z, anyone may weave. What do comparisons like this suggest?", options:[
-      {t:"Gender roles are shaped largely by society, because the same task is assigned differently in different places.", ok:true, why:"Right. If biology alone decided who weaves, the pattern would be the same everywhere. Murdock’s comparisons found this kind of variation."},
-      {t:"Weaving is naturally women’s work, and Societies Y and Z are mistaken.", why:"Nothing in the evidence shows that one pattern is natural. The variation points to social causes."},
+      {t:"Gender roles are shaped largely by society, since the same task is assigned differently.", ok:true, why:"Right. If biology alone decided who weaves, the pattern would be the same everywhere. Murdock’s comparisons found this kind of variation."},
+      {t:"Weaving is naturally women’s work, and Societies Y and Z have simply misunderstood human nature.", why:"Nothing in the evidence shows that one pattern is natural. The variation points to social causes."},
       {t:"Societies that divide work by gender are always unequal in pay.", why:"The case says nothing about pay. It shows only that the division of tasks varies."},
       {t:"Gender roles are the same as sexual orientation.", why:"Gender roles are expected tasks and behaviors. Orientation is about attraction."}
     ]}
@@ -2476,15 +2476,15 @@ ICA.addUnit({
      {t:"A neighbor thanking you for help", why:"That’s an informal positive sanction."}
    ]},
    {id:"e2u3-q46", lesson:"e2u3-l1", level:2, q:"Late at night, with no cars, people or cameras around, Hana waits for the green light before crossing an empty street. What does this best show?", options:[
-     {t:"Internalized social control: she follows the norm even when no one is watching", ok:true, why:"Right. Many norms are learned so well that people follow them without any sanction nearby."},
+     {t:"Internalized social control", ok:true, why:"Right. She follows the norm even when no one is watching. Many norms are learned so well that people follow them without any sanction nearby."},
      {t:"A formal negative sanction", why:"No one punishes her. A sanction is a reaction from others or an official body."},
      {t:"Deviance", why:"She is following the rule, not breaking it."},
      {t:"An informal positive sanction", why:"No one rewards her. She acts on her own sense of the rule."}
    ]},
    {id:"e2u3-q47", lesson:"e2u3-l1", level:3, q:"A campaign group works for years to make phone use while cycling illegal. A law is passed, and people start to frown at cyclists who use phones. What does this show about deviance?", options:[
-     {t:"The line between normal and deviant is set by social processes, and groups can move it.", ok:true, why:"Right. The campaigners acted as what Becker called moral entrepreneurs. A new law and new informal reactions changed what counts as deviant."},
+     {t:"Groups can move the line between normal and deviant.", ok:true, why:"Right. Social processes set that line. The campaigners acted as what Becker called moral entrepreneurs. A new law and new informal reactions changed what counts as deviant."},
      {t:"Phone use while cycling was always a crime.", why:"It became a crime only when the law was passed."},
-     {t:"Only formal sanctions matter in social control.", why:"The frowns are informal sanctions. Both kinds are at work here."},
+     {t:"Only formal sanctions, such as laws and fines, matter in social control.", why:"The frowns are informal sanctions. Both kinds are at work here."},
      {t:"Deviance is a fixed quality of certain acts.", why:"The same act moved from accepted to deviant. That shows deviance is relative."}
    ]},
    {id:"e2u3-q48", lesson:"e2u3-l1", level:1, q:"Which statement about deviance is accurate?", options:[
@@ -2513,10 +2513,10 @@ ICA.addUnit({
      {t:"Control theory", why:"Control theory explains conformity through bonds. It doesn’t focus on unequal enforcement."}
    ]},
    {id:"e2u3-q49", lesson:"e2u3-l6", level:1, q:"What did Durkheim mean by anomie?", options:[
-     {t:"A state where society’s norms no longer guide people, often during fast change", ok:true, why:"Right. Durkheim linked anomie to periods such as sudden economic crises, when the usual rules stop working."},
+     {t:"A state where shared norms no longer guide people, often in fast change", ok:true, why:"Right. Durkheim linked anomie to periods such as sudden economic crises, when the usual rules stop working."},
      {t:"A label that changes a person’s self-image", why:"That is labeling theory and secondary deviance."},
      {t:"Learning crime from close friends", why:"That is Sutherland’s differential association."},
-     {t:"A small group that controls the rules of society", why:"That is close to Mills’s idea of the power elite."}
+     {t:"A small, powerful group that controls the rules everyone else in society must follow", why:"That is close to Mills’s idea of the power elite."}
    ]},
    {id:"e2u3-q50", lesson:"e2u3-l6", level:2, q:"A city helps residents of a high-crime district set up neighborhood groups, festivals and a youth sports club, so that neighbors get to know each other. Which theory would most expect this to reduce crime?", options:[
      {t:"Social disorganization theory", ok:true, why:"Right. It links crime to weak ties between neighbors. Stronger ties make informal social control easier."},
@@ -2528,7 +2528,7 @@ ICA.addUnit({
      {t:"An accountant changes a company’s records to hide money taken from clients", ok:true, why:"Right. Fraud committed by someone in a business or professional role is white-collar crime, a term Sutherland introduced in 1939."},
      {t:"A teenager takes a bicycle from outside a shop", why:"That is a street crime (theft), not a crime done through a business or professional role."},
      {t:"Two strangers fight outside a bar", why:"Assault is a street crime."},
-     {t:"A person sprays graffiti on a train", why:"Vandalism is a street crime."}
+     {t:"A person sprays large, colorful graffiti on the side of a commuter train late at night", why:"Vandalism is a street crime."}
    ]},
    /* ---- Labels and stigma (e2u3-l7) ---- */
    {id:"e2u3-q06", lesson:"e2u3-l7", level:2, q:"At 19, Ravi is convicted of a minor theft. Afterwards, employers turn him down and old friends avoid him. He starts spending time with others who steal, begins to think “I’m a criminal now”, and steals again. According to labeling theory, his later thefts are best described as:", options:[
@@ -2550,10 +2550,10 @@ ICA.addUnit({
      {t:"Conspicuous consumption", why:"That is buying visible goods to show status."}
    ]},
    {id:"e2u3-q54", lesson:"e2u3-l7", level:3, q:"A crime-mapping program sends more patrols to areas with more recorded offenses. Recorded offenses then rise in those areas. A critic says the program may be confirming itself. What is the critic’s reasoning?", options:[
-     {t:"More patrols find more offenses, so the records can grow where police already look, whatever happens to real crime.", ok:true, why:"Right. This is the feedback loop. The records reflect police attention as well as crime."},
+     {t:"More patrols find more offenses, so records grow where police look, whatever real crime does.", ok:true, why:"Right. This is the feedback loop. The records reflect police attention as well as crime."},
      {t:"Computer programs can’t count, so the records are wrong.", why:"The counting may be accurate. The problem is what gets counted: offenses that police find."},
      {t:"Crime always rises where police patrol.", why:"Real crime may rise, fall or stay the same. Recorded crime can rise because more is found."},
-     {t:"The program should only use victim surveys, which are complete.", why:"Victim surveys help, but they aren’t complete either. They miss some crimes, such as murder."}
+     {t:"The program should use only victim surveys, because they count every crime that happens in an area.", why:"Victim surveys help, but they aren’t complete either. They miss some crimes, such as murder."}
    ]},
    {id:"e2u3-q55", lesson:"e2u3-l7", level:3, q:"Which question does labeling theory find hardest to answer?", options:[
      {t:"Why did the first rule-breaking act happen?", ok:true, why:"Right. Labeling theory explains what happens after others react. For the first act, sociologists use other theories, such as strain or control theory."},
@@ -2562,8 +2562,8 @@ ICA.addUnit({
      {t:"How can a label become a master status?", why:"Labeling theorists use this idea often."}
    ]},
    {id:"e2u3-q56", lesson:"e2u3-l7", level:3, q:"A risk score is equally accurate for two groups, yet people in one group who don’t reoffend are wrongly scored “high risk” more often. Researchers say this can happen when the groups have different arrest rates. What does this show?", options:[
-     {t:"Different definitions of a fair score can conflict, so choosing one is partly a question of values.", ok:true, why:"Right. This is the debate after ProPublica’s 2016 study: the tool’s maker and its critics were using different definitions of fairness."},
-     {t:"The score must have been calculated wrongly.", why:"The math can be correct. The conflict comes from the definitions of fairness, not from an error."},
+     {t:"Different definitions of a fair score can conflict, so choosing one involves values.", ok:true, why:"Right. This is the debate after ProPublica’s 2016 study: the tool’s maker and its critics were using different definitions of fairness."},
+     {t:"The score must have been calculated wrongly, because a fair score can’t treat groups differently.", why:"The math can be correct. The conflict comes from the definitions of fairness, not from an error."},
      {t:"Risk scores are always fairer than human judges.", why:"That doesn’t follow. Supporters argue scores are more consistent, but the case shows a fairness problem."},
      {t:"Arrest rates don’t affect risk scores.", why:"Scores are often built from arrest records, so arrest rates matter a lot."}
    ]},
@@ -2575,7 +2575,7 @@ ICA.addUnit({
      {t:"The rise proves the police are failing.", why:"Better recording or more willingness to report can raise figures. It may even reflect improvement."}
    ]},
    {id:"e2u3-q09", lesson:"e2u3-l8", level:2, q:"Town A has 300 robberies and 150,000 people; Town B has 120 robberies and 40,000 people. Which statement is correct?", options:[
-     {t:"Town B has the higher robbery rate (300 vs 200 per 100,000).", ok:true, why:"A: 300 ÷ 150,000 × 100,000 = 200. B: 120 ÷ 40,000 × 100,000 = 300. B has fewer robberies but a higher rate."},
+     {t:"Town B has the higher rate: 300 per 100,000, against 200 in Town A.", ok:true, why:"A: 300 ÷ 150,000 × 100,000 = 200. B: 120 ÷ 40,000 × 100,000 = 300. B has fewer robberies but a higher rate."},
      {t:"Town A has the higher rate because it has more robberies.", why:"More robberies in a bigger town doesn’t mean a higher rate. Compare per 100,000 people."},
      {t:"The rates are equal.", why:"Work them out: 200 per 100,000 for A and 300 for B."},
      {t:"Rates can’t be compared between towns of different sizes.", why:"That’s exactly what rates are for."}
@@ -2593,8 +2593,8 @@ ICA.addUnit({
      {t:"The law requires them to use two sources.", why:"It is a matter of good method, not a legal rule."}
    ]},
    {id:"e2u3-q59", lesson:"e2u3-l8", level:3, q:"A website ranks countries by their recorded rate of sexual offenses. Country A’s rate is three times Country B’s. What is the most careful conclusion?", options:[
-     {t:"The gap may partly reflect different legal definitions, reporting and recording, so it doesn’t show on its own that A is more dangerous.", ok:true, why:"Right. Countries define offenses differently, and reporting depends on trust in police. Where reporting is easier, recorded rates can be higher."},
-     {t:"Country A is three times as dangerous as Country B.", why:"That reads recorded crime as real crime and ignores differences in definitions and reporting."},
+     {t:"Laws, reporting and recording may differ, so A isn’t necessarily more dangerous.", ok:true, why:"Right. The figures alone don’t show that A is more dangerous. Countries define offenses differently, and reporting depends on trust in police. Where reporting is easier, recorded rates can be higher."},
+     {t:"Country A is three times as dangerous as Country B, because the rates come from official records.", why:"That reads recorded crime as real crime and ignores differences in definitions and reporting."},
      {t:"Country B’s police must be hiding crimes.", why:"Nothing in the figures shows this. Many factors affect recorded rates."},
      {t:"Rates can never be compared between places.", why:"Rates are designed for comparison. The caution is about definitions and reporting."}
    ]},
@@ -2649,9 +2649,9 @@ ICA.addUnit({
      {t:"Proof that the region is a meritocracy", why:"The workers lost jobs because machines replaced them. That says nothing about rewards following merit."}
    ]},
    {id:"e2u3-q14", lesson:"e2u3-l9", level:3, q:"A football star earns 200 times as much as a nurse. A commentator says: “That proves football matters more to society.” Which reply reflects Tumin’s critique of the Davis–Moore hypothesis?", options:[
-     {t:"High pay doesn’t prove a job is important; pay also depends on markets, power and who can reach the role.", ok:true, why:"Right. Tumin argued that importance is hard to measure, so using pay to prove importance is circular. He also said stratification shapes who gets the chance to train."},
+     {t:"High pay doesn’t prove importance; markets, power and access also shape pay.", ok:true, why:"Right. Pay also depends on who can reach the role. Tumin argued that importance is hard to measure, so using pay to prove importance is circular. He also said stratification shapes who gets the chance to train."},
      {t:"Nurses should be paid exactly as much as football stars.", why:"Tumin’s critique explains how stratification works. It isn’t a pay recommendation."},
-     {t:"The commentator is right: rewards always follow importance.", why:"That is close to the Davis–Moore view that Tumin criticized."},
+     {t:"The commentator is right: in every society, rewards always follow a job’s importance.", why:"That is close to the Davis–Moore view that Tumin criticized."},
      {t:"Pay is decided only by government.", why:"Tumin’s point is about how stratification works, not about who sets pay."}
    ]},
    {id:"e2u3-q15", lesson:"e2u3-l9", level:1, q:"In Marx’s theory, the bourgeoisie are:", options:[
@@ -2673,10 +2673,10 @@ ICA.addUnit({
      {t:"Mobility between generations isn’t possible in class systems.", why:"Class systems allow mobility; the question is how much and for whom."}
    ]},
    {id:"e2u3-q63", lesson:"e2u3-l9", level:3, q:"Across countries, those with more income inequality tend to have less mobility between generations (the “Great Gatsby curve”). What can you conclude from this pattern alone?", options:[
-     {t:"The two go together, but the pattern alone doesn’t show which causes which.", ok:true, why:"Right. It is a correlation. Inequality might reduce mobility, low mobility might raise inequality, or other factors might affect both."},
+     {t:"They go together, but the pattern alone doesn’t show which causes which.", ok:true, why:"Right. It is a correlation. Inequality might reduce mobility, low mobility might raise inequality, or other factors might affect both."},
      {t:"Inequality definitely causes low mobility.", why:"A correlation across countries can’t show cause on its own."},
      {t:"Mobility is the same in all countries.", why:"The curve shows that mobility differs between countries."},
-     {t:"Low mobility only happens in rich countries.", why:"The pattern covers countries at many income levels."}
+     {t:"Low mobility only happens in rich countries, where inequality is highest.", why:"The pattern covers countries at many income levels."}
    ]},
    /* ---- Measuring global inequality (e2u3-l3) ---- */
    {id:"e2u3-q19", lesson:"e2u3-l3", level:1, q:"Since June 2025, what is the World Bank’s international (extreme) poverty line?", options:[
@@ -2735,14 +2735,14 @@ ICA.addUnit({
      {t:"Second World countries", why:"That’s a Cold War label, not a world-systems category."}
    ]},
    {id:"e2u3-q64", lesson:"e2u3-l10", level:1, q:"What would modernization theory recommend for a poor, mostly farming country?", options:[
-     {t:"Invest in industry, technology, schools and modern institutions to reach take-off", ok:true, why:"Right. Modernization theory says poorer countries can develop by following the path of richer ones."},
+     {t:"Invest in industry, technology and schools to reach take-off", ok:true, why:"Right. It would also build modern institutions. Modernization theory says poorer countries can develop by following the path of richer ones."},
      {t:"Cut trade links with rich countries", why:"Reducing dependence on rich countries is closer to dependency theory’s advice."},
-     {t:"Accept a permanent place in the periphery", why:"No theory in this lesson recommends that, and world-systems theory expects movement between zones."},
+     {t:"Accept a permanent place in the periphery and keep exporting raw crops", why:"No theory in this lesson recommends that, and world-systems theory expects movement between zones."},
      {t:"Return to a traditional economy", why:"Modernization theory sees traditional society as the first stage to move beyond."}
    ]},
    {id:"e2u3-q65", lesson:"e2u3-l10", level:2, q:"Raúl Prebisch argued that prices of raw materials tend to fall compared with prices of manufactured goods. What does this mean for a country that exports coffee and imports machines?", options:[
      {t:"Over time it must sell more coffee to buy the same number of machines.", ok:true, why:"Right. This is the worsening terms of trade that dependency theorists stressed."},
-     {t:"It will get richer automatically by exporting more coffee.", why:"If coffee prices fall compared with machines, exporting more may only keep it in place."},
+     {t:"It will get richer automatically, because it can export more and more coffee.", why:"If coffee prices fall compared with machines, exporting more may only keep it in place."},
      {t:"Machine prices will fall faster than coffee prices.", why:"That is the opposite of Prebisch’s argument."},
      {t:"It will become a core country.", why:"Exporting raw materials is a feature of the periphery in world-systems terms."}
    ]},
@@ -2774,11 +2774,11 @@ ICA.addUnit({
    {id:"e2u3-q33", lesson:"e2u3-l4", level:3, q:"Over three generations, a migrant family stops speaking its original language at home and adopts the customs of the majority, by choice. Separately, another state takes Indigenous children to boarding schools and forbids their languages. What do the two cases share, and how do they differ?", options:[
      {t:"Both are assimilation; the first is voluntary and the second is forced.", ok:true, why:"Both involve taking on the dominant culture; consent is the main difference."},
      {t:"Both are pluralism.", why:"Pluralism means keeping distinct identities with equal standing, which is lost in both cases."},
-     {t:"The first is genocide and the second is amalgamation.", why:"Neither label fits: no group is destroyed in the first, and no new blended group forms in the second."},
+     {t:"The first is amalgamation, and the second is pluralism, because both groups still exist.", why:"Neither label fits. No new blended group forms in the first, and the second destroys a group’s language instead of respecting it."},
      {t:"Both are expulsion.", why:"No one is forced to leave a territory."}
    ]},
    {id:"e2u3-q67", lesson:"e2u3-l4", level:2, q:"Researchers find that in one city, people who are seen as belonging to a certain racial group are refused apartments more often, though the group has no biological basis. Which idea explains why the category still has real effects?", options:[
-     {t:"The Thomas theorem: if people define a situation as real, it is real in its consequences", ok:true, why:"Right. Landlords act on the category, so it shapes real outcomes, even though it is socially constructed."},
+     {t:"The Thomas theorem", ok:true, why:"Right. If people define a situation as real, it is real in its consequences. Landlords act on the category, so it shapes real outcomes, even though it is socially constructed."},
      {t:"Amalgamation", why:"Amalgamation is groups blending into a new group. It doesn’t explain why a constructed category has effects."},
      {t:"The contact hypothesis", why:"The contact hypothesis is about how contact can reduce prejudice."},
      {t:"Status consistency", why:"Status consistency compares one person’s ranks across measures."}
@@ -2843,7 +2843,7 @@ ICA.addUnit({
      {t:"Intersex is about sex characteristics; transgender is about gender identity.", ok:true, why:"Right. An intersex person is born with sex characteristics that don’t fit typical definitions. A transgender person’s gender identity differs from the sex assigned at birth."},
      {t:"They mean the same thing.", why:"They describe different dimensions: bodies and identity."},
      {t:"Intersex is a sexual orientation.", why:"Orientation is about attraction. Intersex is about sex characteristics."},
-     {t:"Transgender is about chromosomes; intersex is about identity.", why:"That reverses the two."}
+     {t:"Transgender is about chromosomes and hormones; intersex is about a person’s identity.", why:"That reverses the two."}
    ]},
    {id:"e2u3-q71", lesson:"e2u3-l5", level:2, q:"A doctor asks every adult woman patient, “Do you have a husband?” Which concept describes the assumption behind the question?", options:[
      {t:"Heteronormativity", ok:true, why:"Right. The question assumes that a woman’s partner will be a man, treating heterosexuality as the default."},
@@ -2860,7 +2860,7 @@ ICA.addUnit({
    {id:"e2u3-q73", lesson:"e2u3-l5", level:3, q:"Samoa recognizes fa’afafine as a third gender, and courts in Nepal and India have recognized a legal third gender. What do such cases suggest?", options:[
      {t:"Gender categories are shaped by society and can differ between places.", ok:true, why:"Right. Different societies draw gender categories in different ways, which points to social as well as biological influences."},
      {t:"Biology plays no part in sex characteristics.", why:"Sex characteristics are biological. The cases are about how societies organize gender."},
-     {t:"Every society recognizes exactly three genders.", why:"Most societies recognize two in law. The point is that the number varies."},
+     {t:"Every society in the world recognizes exactly three genders in its laws.", why:"Most societies recognize two in law. The point is that the number varies."},
      {t:"Gender and sexual orientation are the same thing.", why:"They are separate dimensions. The cases are about gender categories."}
    ]},
    /* ---- Gender and inequality (e2u3-l12) ---- */

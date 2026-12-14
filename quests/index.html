@@ -26,7 +26,7 @@
 <script src="../shared/catalog.js?v=v212"></script>
 <script src="../shared/engine.js?v=v212"></script>
 <script src="../shared/theme.js?v=2"></script>
-<script src="../shared/prizes.js?v=5"></script>
+<script src="../shared/prizes.js?v=6"></script>
 <script src="props.js?v=145"></script>
 <script src="../data/story.js?v=v212"></script>
 <script src="../data/story-audio.js?v=v212"></script>
@@ -79,7 +79,7 @@ var APPS = [["ms","Microsoft 365"],["google","Google"],["libre","LibreOffice"],[
 var PART = [["learn","Learn"],["try","Try"],["apply","Apply"],["check","Check"],["read","Read"]];
 var curPart = "learn";
 
-function setTitle(t){ document.title = t + " · Quests"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Quests" ? "Quests · IT CHICK Academy" : t + " · Quests"; bar.querySelector(".title").textContent = t; }
 function trackOf(id){ return ICA.tracks[id]; }
 function tlabel(t){ return t.elective ? "Elective" : "Track "+t.n; }
 function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l); }
@@ -87,7 +87,7 @@ function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l);
 /* ---------- track list ---------- */
 function home(){
   setTitle("Quests");
-  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Quests</div><h1>Your courses</h1><p class="muted">Each lesson goes Learn → Try → Apply → Check, with a free textbook to read alongside.</p></div>';
+  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Quests</div><h1>Your courses</h1><p class="muted">Each lesson has four steps: Learn, Try, Apply and Check. Most lessons also suggest free textbook reading to go with them.</p></div>';
   var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
   if (!mine.length) h += '<div class="card">You haven’t chosen any tracks yet. Every track is listed below, and you can choose yours on the sticky note on the desk.</div>';
@@ -163,7 +163,7 @@ function track(id){
   if (units.length) h += '<div class="stack">'+units.map(function(u){ var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return '<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
-    h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">About '+esc(cap.hours)+' hours · '+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
+    h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
   h += '<div class="card small muted">'+esc(t.soon)+'</div></div>';
   app.innerHTML = h;
 }
@@ -272,7 +272,7 @@ function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitB
 function capstone(c){
   var t = trackOf(c.track), s = ICA.lessonState(c.id), notes = s.notes || {}, rub = s.rubric || {}; setTitle(c.title);
   var unitLink = function(x){ var u = ICA.unitById[x]; return u ? '<a href="#'+u.id+'">Unit '+u.n+'</a>' : ''; };
-  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">'+tlabel(t)+' · Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">About '+esc(c.hours)+' hours, over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
+  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">'+tlabel(t)+' · Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
   h += '<div class="card stack">'+(c.brief || []).map(function(p){ return '<p>'+md(p)+'</p>'; }).join("")+'</div>';
   if (c.deliver) h += '<div class="callout key"><b class="h">What you will end with</b>'+md(c.deliver)+'</div>';
   h += '<h2>Stages</h2><div class="stack">'+c.stages.map(function(st, i){

@@ -55,7 +55,7 @@ ICA.addUnit({
       {tip:"Unit 2 teaches HTML properly, with many more tags. In this unit, you only need to recognize `<h1>` and `<p>`, and the idea of opening and closing tags."}
     ]},
     {h:"Your turn: write and change a page", body:[
-      "The **Web Lab** in this app runs HTML in a real browser page and shows the result under your code. It works on a phone. You find it under **Labs**, or with the **Try in Web Lab** link above a code sample.",
+      "The **Web Lab** in this app runs HTML in a real browser page and shows the result under your code. You find it under **Labs**, or with the **Try in Web Lab** link above a code sample.",
       {tip:"**Typing code on a phone.** Under the Web Lab’s editor there is a row of keys for the symbols code needs: `< > / = \" { } : ; ( ) . # ' $` and **⇥** (indent). Use them: they are quicker than your keyboard’s symbol pages, and the Lab’s `\"` key always types a straight quote."},
       {h:"Your turn 1"},
       {ol:[
@@ -63,7 +63,7 @@ ICA.addUnit({
         "The editor shows one line that starts with `<!--`. It is a note for you, and the browser ignores it. Leave it there.",
         "Under that line, type the two lines of HTML from the box above. Use the Lab’s symbol keys for `<`, `>` and `/`.",
         "Look at the **Preview** under the editor. It updates as you type. You should see **Green Corner Garden** in large, bold letters, and the sentence under it in normal text.",
-        "Press **Check**. You should see “✓ It works!” and four green ticks. If a tick is missing, read the message under it: it says what to change."
+        "Press **Check**. You should see “✓ It works!” and four green check marks. If a check mark is missing, read the message under it: it says what to change."
       ]},
       {lab:"wl-first-page", t:"Challenge: Your first page"},
       {h:"Your turn 2"},
@@ -170,7 +170,7 @@ ICA.addUnit({
        "Use one `<h1>` for the title and at least two `<p>` paragraphs.",
        "Check the Preview: one large heading and two paragraphs of normal text. If the second paragraph is large and bold too, look for a `</h1>` without its slash."
      ], write:"Paste your HTML."},
-     {t:"See that a photo is a file of its own (works on Android and on a computer; not on iPhone)", how:{
+     {t:"See that a photo is a file of its own (on Android or a computer; not on iPhone)", how:{
        win:["In Chrome, Edge or Firefox, right-click any photo on a web page and choose **Open image in new tab** (Firefox: **Open Image in New Tab**).","Look at the new tab’s address: the photo has an address of its own, usually ending in .jpg, .png, .webp or similar.","If the option is missing, the picture may be drawn by CSS or protected by the site. Try another photo."],
        mac:["In Safari, Chrome or Firefox, Control-click (or two-finger click) a photo and choose **Open Image in New Tab**.","Look at the new tab’s address: the photo has its own address, usually ending in .jpg, .png, .webp or similar.","If the option is missing, try another photo."],
        chromeos:["In Chrome, right-click a photo (Alt + click, or a two-finger tap on the touchpad) and choose **Open image in new tab**.","Look at the new tab’s address: the photo has its own address."],
@@ -413,7 +413,7 @@ ICA.addUnit({
       {ol:[
         "Open **Color a heading** (the Practice link below). Tap the **HTML (given)** tab to read the page, then go back to the **CSS** tab.",
         "Write one rule that makes the `h1` text the color `#8b3a3a`. This is a color written as a code: a `#` and six characters, here a warm brick red. Unit 3 explains color codes.",
-        "Press **Check**. You should see “✓” and two green ticks."
+        "Press **Check**. You should see “✓” and two green check marks."
       ]},
       {lab:"wl-color", t:"Challenge: Color a heading"}
     ]},
@@ -435,7 +435,7 @@ ICA.addUnit({
         "Open **Change text on click** (the **Try in Web Lab** link above the script, or the Practice link below). Tap **HTML (given)** to see the paragraph `msg` and the button `btn`, then go back to the **JavaScript** tab.",
         "The first line, which starts with `//`, is a note for you; you can delete it. Type the six lines of the script, or tap **Copy** above the script and paste it.",
         "Tap the button in the Preview. The text **Hello!** should change to **Good morning!**",
-        "Press **Check**. You should see “✓” and two green ticks.",
+        "Press **Check**. You should see “✓” and two green check marks.",
         "Now change `Good morning!` to `Good evening!` in line 5. Tap the Preview’s button again: it should now say **Good evening!** (Don’t press Check this time: the challenge expects “Good morning!”, and your ✓ stays.)"
       ]},
       {lab:"wl-js-hello", t:"Challenge: Change text on click"}
@@ -578,7 +578,7 @@ ICA.addUnit({
         "Open **Fix it: three CSS typos** (the Practice link below) and read the CSS slowly.",
         "Press **Check** first, before you change anything. The Web Lab lists messages with a line number, such as **CSS · line 2**. Tap a message to jump to that line.",
         "Fix the three mistakes: a British spelling of a property, a missing semicolon and a missing closing brace `}`.",
-        "Press **Check** again. You should see “✓” and four green ticks."
+        "Press **Check** again. You should see “✓” and four green check marks."
       ]},
       {lab:"wl-fix-css", t:"Challenge: Fix it: three CSS typos"}
     ]},
@@ -752,7 +752,7 @@ ICA.addUnit({
     ]},
     {h:"Two traps: capital letters and hidden extensions", body:[
       "**Capital letters.** Windows and macOS normally treat `Logo.png` and `logo.png` as the same name. Most web servers don’t. So a page can work perfectly on your laptop and lose its logo online, as in the hook of this lesson. Lowercase everywhere avoids it.",
-      {warn:"Watch for **hidden double extensions**. Windows hides extensions for known file types by default. A text file you renamed to `index.html` may really be `index.html.txt`. It looks right in File Explorer, but the browser shows your code as plain text. Turn extensions on: in Windows 11 File Explorer, **View → Show → File name extensions**; in Windows 10, the **View** tab → tick **File name extensions**; on a Mac, **Finder → Settings → Advanced → Show all filename extensions**. See also {{file-extensions}}."},
+      {warn:"Watch for **hidden double extensions**. Windows hides extensions for known file types by default. A text file you renamed to `index.html` may really be `index.html.txt`. It looks right in File Explorer, but the browser shows your code as plain text. Turn extensions on: in Windows 11 File Explorer, **View → Show → File name extensions**; in Windows 10, the **View** tab → check **File name extensions**; on a Mac, **Finder → Settings → Advanced → Show all filename extensions**. See also {{file-extensions}}."},
       {h:"Your turn 3"},
       "See a fragment at work. In your phone’s browser, open this address:",
       {ex:"https://en.wikipedia.org/wiki/Tomato#History", label:"Type or copy this address", mono:true},
@@ -781,7 +781,7 @@ ICA.addUnit({
     {id:"t2u1-l3-x9", type:"mcq", q:"Mei double-clicks `index.html` in her project folder. The address bar shows `file:///Users/mei/site/index.html`. She sends this address to her brother. What happens when he opens it?", after:2, options:[
       {t:"It doesn’t work: a file URL points into Mei’s own computer", ok:true, why:"Right. A `file:///` address reads straight from the drive of the device it is opened on. Her brother’s browser looks on his device and finds nothing. Mei needs to publish the site first."},
       {t:"He sees the page, because it’s a valid address", why:"It’s valid only on Mei’s computer. No server is involved."},
-      {t:"He sees it after Mei’s computer uploads it automatically", why:"Nothing is uploaded; a file URL never involves a server."},
+      {t:"He sees it after Mei’s computer uploads it for him automatically", why:"Nothing is uploaded; a file URL never involves a server."},
       {t:"It works if they use the same browser", why:"The browser doesn’t matter; the file isn’t on his device."}
     ]},
     {id:"t2u1-l3-x10", type:"match", q:"Each file name causes a different problem online. Match the name to its problem.", after:3, pairs:[
@@ -800,13 +800,13 @@ ICA.addUnit({
       {t:"Rename the file to `beach.jpg`, all lowercase, and upload it again", ok:true, why:"Right. On most servers, `Beach.jpg` and `beach.jpg` are different names. Lowercase names avoid the mismatch for good."},
       {t:"Change the alt text to match the file name", why:"The alt text is only the description. The browser looks for the file named in `src`."},
       {t:"Use a different browser to test the page", why:"Every visitor’s browser asks the server for `beach.jpg`, and the server doesn’t have a file with exactly that name."},
-      {t:"Nothing: it works on his Mac, so it’s a problem with the host", why:"His Mac ignores capital letters in names; most servers don’t. The mismatch is in his files."}
+      {t:"Nothing: it works on his Mac, so the problem must be on the host’s side", why:"His Mac ignores capital letters in names; most servers don’t. The mismatch is in his files."}
     ]}
    ],
    apply:{intro:"Make the project folder ready for real work, and practice safe names.", tasks:[
      {t:"Show file extensions (needs a computer)", how:{
-       win:["**Windows 11:** in File Explorer, choose **View → Show → File name extensions**. Leave this on for good.","**Windows 10:** in File Explorer, open the **View** tab and tick **File name extensions**.","Open your `web-projects` folder. Any file in it now shows its full name, such as `notes.txt`."],
-       mac:["In Finder, choose **Finder → Settings → Advanced** (on older macOS, **Preferences**) and tick **Show all filename extensions**.","Open your `web-projects` folder: file names now end in their extension."],
+       win:["**Windows 11:** in File Explorer, choose **View → Show → File name extensions**. Leave this on for good.","**Windows 10:** in File Explorer, open the **View** tab and check **File name extensions**.","Open your `web-projects` folder. Any file in it now shows its full name, such as `notes.txt`."],
+       mac:["In Finder, choose **Finder → Settings → Advanced** (on older macOS, **Preferences**) and check **Show all filename extensions**.","Open your `web-projects` folder: file names now end in their extension."],
        chromeos:["The Files app on a Chromebook shows extensions already. Nothing to change."],
        phone:["Phone file apps usually show extensions. If yours doesn’t, nothing needs changing for this unit: you’ll write pages in the Web Lab."]
      }},
@@ -1258,7 +1258,7 @@ ICA.addUnit({
     {id:"t2u1-l5-x2", type:"mcq", q:"Hana uses the Inspector to change a shop’s price from 40 to 1, then takes a screenshot. What has she changed?", after:2, options:[
       {t:"Only the copy of the page in her own browser, until she reloads", ok:true, why:"Right. The shop’s server and every other visitor see the real price. It also shows why a screenshot of a web page proves nothing."},
       {t:"The price for everyone who visits the shop", why:"The Inspector edits the page your browser is showing, not the files on the server."},
-      {t:"The price for her own account, so she can buy at 1", why:"Prices are set on the shop’s server, which never sees her edit. Checkout uses the real price."},
+      {t:"The price for her own account, so that she can now buy the item at 1", why:"Prices are set on the shop’s server, which never sees her edit. Checkout uses the real price."},
       {t:"Nothing: you can’t edit pages in DevTools", why:"You can edit your local copy; that’s a feature for testing. It just doesn’t reach the server."}
     ]},
     {id:"t2u1-l5-x10", type:"sort", q:"Which tool shows each of these: view source, or the Inspector?", buckets:["View source","Inspector"], after:3, items:[
@@ -1277,7 +1277,7 @@ ICA.addUnit({
     {id:"t2u1-l5-x8", type:"explain", q:"Someone sends you a screenshot of a well-known website showing that you’ve “won a prize”. Explain, using what you know about the browser’s Inspector, why that screenshot proves nothing, and how to check instead.", size:"2–4 sentences", after:4, hint:"Whose copy of the page does the Inspector change?", model:"In the browser’s developer tools, the Inspector lets anyone edit the HTML and CSS of a page: change text, numbers or colors, and the page updates at once. Those changes affect only their own copy, in their own browser, until they reload; the real website doesn’t change and nobody else sees it. So anyone can make any page show anything and take a screenshot, which is why scammers fake balances and confirmations this way. To check, visit the real site yourself.", points:["Says the Inspector lets anyone edit a page’s HTML or CSS","Says the changes affect only their own copy until reload","Says the real website is unchanged","Suggests checking the real site directly"]}
    ],
    apply:{intro:"Take a real page apart. A small, simple page works best at first, such as `https://example.org`, a personal blog or a local club’s site. Then try one you use every day.", tasks:[
-     {t:"Read the source of a page you use (works on an Android phone or a computer)", how:{
+     {t:"Read the source of a page you use (on an Android phone or a computer)", how:{
        win:["In Chrome, Edge or Firefox, open the page and press [[kbd:Ctrl]] + [[kbd:U]].","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<title`, then `<h1`, then `<link`. Note what you find.","Count the lines that start with `<script`."],
        mac:["In Chrome: **View → Developer → View Source**. In Firefox: [[kbd:Cmd]] + [[kbd:U]]. In Safari: **Develop → Show Page Source** (after turning on developer features).","Press [[kbd:Cmd]] + [[kbd:F]] and search for `<title`, then `<h1`, then `<link`. Note what you find."],
        chromeos:["In Chrome, open the page and press [[kbd:Ctrl]] + [[kbd:U]].","Press [[kbd:Ctrl]] + [[kbd:F]] and search for `<title`, then `<h1`, then `<link`. Note what you find."],
@@ -1402,7 +1402,7 @@ ICA.addUnit({
     {id:"t2u1-l9-x1", type:"mcq", q:"Amara types `let total = 5` in the Console and presses Enter. The Console answers `undefined`. What does that mean?", after:0, options:[
       {t:"Nothing went wrong: creating a name gives no value back", ok:true, why:"Right. `let` creates the name `total`, and the line itself has no result to show, so the Console shows `undefined`. Typing `total` next would answer 5."},
       {t:"The line failed, so total doesn’t exist", why:"A failure appears as a red error. `undefined` here just means the line had nothing to give back."},
-      {t:"total now holds the value undefined instead of 5", why:"total holds 5. The `undefined` is the Console’s answer about the line, not about total."},
+      {t:"total now holds the value undefined, instead of the number 5", why:"total holds 5. The `undefined` is the Console’s answer about the line, not about total."},
       {t:"She must use const instead of let", why:"Both create names, and both show `undefined` in the Console."}
     ]},
     {id:"t2u1-l5-x5", type:"mcq", q:"In a gaming chat, someone says: “Open the Console on the game’s website, type allow pasting, then paste this code to get free coins.” What should Kenji do?", after:0, options:[
@@ -1430,7 +1430,7 @@ ICA.addUnit({
       {t:"No server is involved for a file:/// page, so there is no status code", ok:true, why:"Right. Status codes come from servers. Opened from his drive, the browser just failed to find the file. The fix is the same: compare the path with the real file name."},
       {t:"His photo is too large to load", why:"A large file still loads, slowly. “(failed)” means the browser found no file at that path."},
       {t:"The Network panel is broken on his computer", why:"It’s working. Without a server, there is simply no 404 to show."},
-      {t:"He must upload the page before missing files can be found", why:"He can fix the path on his own computer first. The missing file is a path or name problem."}
+      {t:"He must upload the page to a server before missing files can be found", why:"He can fix the path on his own computer first. The missing file is a path or name problem."}
     ]},
     {id:"t2u1-l5-x1", type:"match", q:"Match each question a maker might ask with the best tool to answer it.", after:4, pairs:[
       ["What HTML did the server actually send?","View source","Source shows the file exactly as it arrived, before JavaScript or repairs."],
@@ -1755,7 +1755,7 @@ ICA.addUnit({
    /* ---- Lesson 1 · files ---- */
    {id:"t2u1-q01", lesson:"t2u1-l1", level:2, q:"Lena’s browser has received the HTML of a page, but no other file yet. What does it know at this point?", options:[
      {t:"Which other files the page needs, because the HTML names them", ok:true, why:"The HTML comes first. Reading it tells the browser which style sheets, scripts and images to request next."},
-     {t:"Exactly how the finished page will look on every screen", why:"Layout depends on the CSS, which hasn’t arrived yet, and on each visitor’s screen."},
+     {t:"Exactly how the finished page will look on every screen and device", why:"Layout depends on the CSS, which hasn’t arrived yet, and on each visitor’s screen."},
      {t:"Nothing at all, until every file has arrived", why:"The browser starts reading the HTML straight away. That is how it discovers the other files."},
      {t:"The contents of the site’s database", why:"Databases stay on the server. The browser only receives files such as HTML, CSS, JavaScript and images."}
    ]},
@@ -1772,10 +1772,10 @@ ICA.addUnit({
      {t:"Match CSS, then download the HTML", why:"The browser can’t know which CSS to use until it has read the HTML."}
    ]},
    {id:"t2u1-q08", lesson:"t2u1-l1", level:3, q:"Kenji set his phone’s browser to show text larger. A page looks different on his phone than on his friend’s identical phone. His friend says the server must be sending Kenji a different page. What’s the better explanation?", options:[
-     {t:"The same files arrive at both; each browser lays them out with its own settings", ok:true, why:"Layout happens in each browser, using its screen and settings, so one set of HTML and CSS can look different."},
+     {t:"The same files arrive at both; each browser uses its own settings", ok:true, why:"Layout happens in each browser, using its screen and settings, so one set of HTML and CSS can look different."},
      {t:"Kenji’s phone is showing an old copy from last week", why:"An old copy would still be laid out with the same settings. His larger text setting explains the difference."},
      {t:"The server recognized Kenji and changed the HTML for him", why:"A simple server sends the same files to everyone. The browser does the layout."},
-     {t:"His phone downloaded a different style sheet automatically", why:"The browser fetches the style sheet the HTML names, the same one on both phones."}
+     {t:"His phone downloaded a different style sheet automatically for big text", why:"The browser fetches the style sheet the HTML names, the same one on both phones."}
    ]},
    {id:"t2u1-q46", lesson:"t2u1-l1", level:1, q:"Which line is a correctly written paragraph?", options:[
      {t:"`<p>Open on Sundays.</p>`", ok:true, why:"An opening tag, the text, and a closing tag with a slash."},
@@ -1891,7 +1891,7 @@ ICA.addUnit({
    {id:"t2u1-q17", lesson:"t2u1-l7", level:3, q:"Fatima adds `console.log(\"start\");` as line 1 of her 30-line script. The Console shows a syntax error on line 12, and no “start”. Why didn’t line 1 run?", options:[
      {t:"A syntax error stops the whole script before any line runs", ok:true, why:"The browser must understand the whole file before it runs any of it. Fix line 12, and “start” will appear."},
      {t:"console.log only works on the last line", why:"`console.log` works on any line. Nothing in this script ran at all."},
-     {t:"Lines 1 to 11 ran, but the Console hides their messages", why:"That’s how an error while running behaves. A syntax error stops the file before it starts."},
+     {t:"Lines 1 to 11 ran, but the Console hides messages from before an error", why:"That’s how an error while running behaves. A syntax error stops the file before it starts."},
      {t:"The browser repaired line 12 and skipped line 1 instead", why:"Browsers repair broken HTML, not JavaScript. They report a syntax error and run nothing."}
    ]},
    {id:"t2u1-q18", lesson:"t2u1-l7", level:2, q:"Why should a café put its opening hours in the HTML rather than adding them only with JavaScript?", options:[
@@ -1902,14 +1902,14 @@ ICA.addUnit({
    ]},
    {id:"t2u1-q52", lesson:"t2u1-l7", level:1, q:"Inés adds `console.log(\"step 2\");` to her script. Where does “step 2” appear?", options:[
      {t:"In the browser’s Console, where only the maker looks", ok:true, why:"`console.log` writes to the Console, a panel visitors don’t see. Makers use it to check what code is doing."},
-     {t:"On the page, under the last paragraph", why:"To change the page, a script sets something like `textContent`. `console.log` writes only to the Console."},
+     {t:"On the page itself, just under the last paragraph, for visitors", why:"To change the page, a script sets something like `textContent`. `console.log` writes only to the Console."},
      {t:"In a pop-up box for every visitor", why:"`console.log` never shows anything to visitors."},
      {t:"In the server’s files", why:"It runs in the browser and writes to the browser’s Console."}
    ]},
    /* ---- Lesson 5 · folders and names ---- */
    {id:"t2u1-q06", lesson:"t2u1-l3", level:3, q:"Tariq built his page on his laptop and wants a friend in another city to see it. What does he need to do?", options:[
      {t:"Publish the files on a web server or host, then send that address", ok:true, why:"A page opened from his drive has a `file:///` address that works only on his laptop. Publishing gives it an address anyone can open."},
-     {t:"Send his friend the `file:///` address from his address bar", why:"That address points into Tariq’s own drive. On his friend’s device it leads nowhere."},
+     {t:"Send his friend the `file:///` address shown in his own address bar", why:"That address points into Tariq’s own drive. On his friend’s device it leads nowhere."},
      {t:"Rename the page to index.html", why:"The name matters for servers, but without a server nobody else can reach the file."},
      {t:"Open the page in a different browser first", why:"Every browser on his laptop reads the same local file. None of them makes it public."}
    ]},
@@ -2024,10 +2024,10 @@ ICA.addUnit({
      {t:"Only use playgrounds on a phone", why:"Playgrounds work on any device; the device isn’t the risk."}
    ]},
    {id:"t2u1-q45", lesson:"t2u1-l4", level:3, q:"Tomás copies the line `color: teal;` from a PDF into his CSS. It looks perfect, but the color doesn’t apply. When he retypes the line by hand, it works. What was most likely in the copied text?", options:[
-     {t:"An invisible character, such as a non-breaking space, that looks like an ordinary space", ok:true, why:"Text copied from PDFs, documents and chat apps can carry characters that look like spaces but aren’t. CSS doesn’t treat a non-breaking space as a space, so the value is invalid and the declaration is skipped. Retyping replaces it."},
+     {t:"An invisible character, such as a non-breaking space", ok:true, why:"Text copied from PDFs, documents and chat apps can carry characters that look like spaces but aren’t. CSS doesn’t treat a non-breaking space as a space, so the value is invalid and the declaration is skipped. Retyping replaces it."},
      {t:"The PDF’s font, which CSS can’t read", why:"Pasting into a code editor keeps only characters, never fonts. The trouble is a character that looks normal but isn’t."},
      {t:"Too many ordinary spaces between the words", why:"CSS ignores extra ordinary spaces and line breaks, so they couldn’t stop the rule working."},
-     {t:"A lock from the PDF that makes the text read-only", why:"Once pasted, the text is ordinary characters in his file; nothing from the PDF locks it."}
+     {t:"A hidden lock copied from the PDF that makes the line read-only", why:"Once pasted, the text is ordinary characters in his file; nothing from the PDF locks it."}
    ]},
    /* ---- Lesson 8 · source and Inspector ---- */
    {id:"t2u1-q36", lesson:"t2u1-l5", level:1, q:"What does view source show?", options:[
@@ -2044,7 +2044,7 @@ ICA.addUnit({
    ]},
    {id:"t2u1-q39", lesson:"t2u1-l5", level:2, q:"Kofi unticks a CSS declaration in the Inspector, and the heading on his screen changes color. His colleague then opens the same page on her laptop. What does she see?", options:[
      {t:"The original color, because Kofi changed only his own copy", ok:true, why:"Inspector edits stay in that one browser tab and vanish on reload. The files on the server are unchanged."},
-     {t:"The new color, because the Inspector saved it to the site", why:"DevTools never edits the files on the server."},
+     {t:"The new color, because the Inspector saved the change to the site", why:"DevTools never edits the files on the server."},
      {t:"The new color, but only if she uses the same browser", why:"The browser doesn’t matter: his change never left his computer."},
      {t:"A warning that the page was changed", why:"Nothing was changed on the site, so there is nothing to warn about."}
    ]},
@@ -2063,7 +2063,7 @@ ICA.addUnit({
    {id:"t2u1-q55", lesson:"t2u1-l5", level:3, q:"A seller sends Hana a screenshot of a bank page that says her payment was received. What does the screenshot prove?", options:[
      {t:"Nothing: anyone can change their own copy of a page and take a screenshot", ok:true, why:"With the Inspector, or two lines of HTML, a page can show anything. Hana should check in her own bank account, by typing the bank’s address herself."},
      {t:"That the payment arrived, because banks’ pages can’t be changed", why:"The bank’s files can’t be changed, but anyone’s own copy of the page can, in their browser."},
-     {t:"That the payment arrived, if the screenshot shows the bank’s logo", why:"Logos are part of the page and appear in any edited copy too."},
+     {t:"That the payment arrived, if the screenshot shows the bank’s logo and address", why:"Logos are part of the page and appear in any edited copy too."},
      {t:"That the seller hacked the bank", why:"No hacking is needed. Editing your own copy of a page is easy and changes nothing on the server."}
    ]},
    /* ---- Lesson 9 · Console and Network ---- */
@@ -2099,7 +2099,7 @@ ICA.addUnit({
    ]},
    {id:"t2u1-q57", lesson:"t2u1-l9", level:3, q:"Elif opened her own page by double-clicking index.html. Its photo is missing, and the Network panel shows the photo’s row in red with “(failed)”. What should she do?", options:[
      {t:"Compare the photo’s path in the HTML with the real file name and folder", ok:true, why:"“(failed)” means no file was found at that path, just like a 404 on a server. The cause is the same: a name, a capital letter, a folder or an extension."},
-     {t:"Upload the site first, so the panel can show a real 404", why:"She can find the problem now. Uploading a wrong path just moves the same problem online."},
+     {t:"Upload the site first, so that the panel can show a real 404 status code", why:"She can find the problem now. Uploading a wrong path just moves the same problem online."},
      {t:"Ignore it, because it isn’t a 404", why:"It is the same kind of problem. Pages opened from a drive have no server, so no status code."},
      {t:"Restart the browser", why:"Nothing is wrong with the browser. It looked where the path told it and found nothing."}
    ]}

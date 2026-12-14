@@ -4702,7 +4702,7 @@ ICA.addUnit({
           "✗ [学生]{がくせい}と[思]{おも}います → 学生だと. ✗ [便利]{べんり}なと → [便利]{べんり}だと. ✗ [高]{たか}いだと → 高いと. ✗ 行きますと[思]{おも}います → 行くと."
         ],
         pro:[
-          "**Perspective in indirect quotes.** Indirect quotes are told from the reporter’s point of view, so words for “come” and “go”, “I” and “you”, and time words may change, as in English. If Toby phones you while you wait at the station and says 「すぐ[行]{い}きます」 (I’ll be right there), you might tell the friend waiting with you: トビーさんはすぐ[来]{く}ると[言]{い}っていました.",
+          "**Perspective in indirect quotes.** Indirect quotes are told from the reporter’s point of view, so words for “come” and “go”, “I” and “you”, and time words may change, as in English. If Toby calls you while you wait at the station and says 「すぐ[行]{い}きます」 (I’ll be right there), you might tell the friend waiting with you: トビーさんはすぐ[来]{く}ると[言]{い}っていました.",
           "**Questions and requests.** Reported questions use か before と or without と: [何時]{なんじ}に[来]{く}るかと[聞]{き}きました (asked what time I would come), [来]{く}るかどうかわかりません (I don’t know whether they’ll come). Reported requests and instructions often use ～ように[言]{い}う: [先生]{せんせい}は[宿題]{しゅくだい}を[出]{だ}すように[言]{い}いました (The teacher told us to hand in the homework).",
           "**って as a topic.** Casual って also replaces とは or は when you ask what something is: タメ[口]{ぐち}って何ですか。 (What is “tameguchi”?) Here it means “the thing called…”.",
           "**Hearsay.** Besides ～って and ～と[言]{い}っていました, Japanese reports what it heard with ～そうです (plain form + そうです: [雨]{あめ}が[降]{ふ}るそうです, I hear it will rain), which Unit 7 teaches next to the look-alike ～そうです of appearance ([[sou-hearsay]]).",

@@ -93,7 +93,7 @@ ICA.addUnit({
       "An example answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Chat app: the message slides up after Send → feedback, and where my message went.\nChat app: three dots bounce while my friend types → change of state.\nMap: the map zooms smoothly to my search result → where am I going.\nShop: a red dot pops onto the basket icon → attention.\nShop: the home page has a big banner that slides every few seconds → none for me; it pulled my eyes away while I was reading.\nMost helpful: the map zoom. Most annoying: the sliding banner.", label:"Example answer to Your turn 1"},
+      {ex:"Chat app: the message slides up after Send. Job: feedback; it shows where my message went.\nChat app: three dots bounce while my friend types. Job: change of state.\nMap: the map zooms smoothly to my search result. Job: where am I going.\nShop: a red dot pops onto the basket icon. Job: attention.\nShop: the home page has a big banner that slides every few seconds. Job: none for me; it pulled my eyes away while I was reading.\nMost helpful: the map zoom. Most annoying: the sliding banner.", label:"Example answer to Your turn 1"},
       "Your list will be different. Notice that motion you didn’t ask for, such as a sliding banner, is the kind people find annoying. Lesson 9 shows that it can also make some people unwell."
     ]},
     {h:"A flipbook on paper", body:[
@@ -299,26 +299,26 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l2-x1", after:1, type:"mcq", q:"A checkbox gets a small tick animation. Which duration fits the guidance in this lesson?", options:[
+    {id:"d1u13-l2-x1", after:1, type:"mcq", q:"A checkbox gets a small check mark animation. Which duration fits the guidance in this lesson?", options:[
       {t:"About 100 ms", ok:true, why:"Small feedback should be quick; Laubheimer suggests about 100 ms."},
-      {t:"About 1 second", why:"Far too long for feedback people see again and again."},
-      {t:"About 3 seconds", why:"People would wait for every tick."},
+      {t:"About 1 second", why:"That is far too long for feedback people see again and again."},
+      {t:"About 3 seconds", why:"People would have to wait every time they checked a box."},
       {t:"0 ms, because any motion at all is bad", why:"Brief feedback helps people see that the tap worked."}
     ]},
     {id:"d1u13-l2-x2", after:1, type:"sort", q:"Sort each statement: does it follow the duration guidance or not?", buckets:["Follows it","Doesn’t follow it"], items:[
       {t:"A screen change takes about 250 ms", b:0, why:"Within the 200–300 ms suggested for bigger changes."},
       {t:"A menu that opens 50 times a day takes 800 ms", b:1, why:"Frequent motion should be shorter, not longer."},
-      {t:"Things leaving the screen move a little faster than things entering", b:0, why:"Material’s numbers: 225 ms in, 195 ms out."},
+      {t:"Things leaving the screen move a little faster than things entering", b:0, why:"Material’s numbers are 225 ms in and 195 ms out."},
       {t:"Desktop menus take longer than phone menus", b:1, why:"Material advised faster, simpler motion on desktop: 150–200 ms."},
       {t:"A large move across a wide screen takes about 400 ms", b:0, why:"Longer distances may need a little more time to stay smooth."}
     ]},
-    {id:"d1u13-l2-x3", after:2, type:"match", q:"Match each kind of easing to its best use.", pairs:[["Ease-out","Something entering the screen","Fast start, gentle stop: it reacts at once."],["Ease-in","Something leaving the screen","It speeds away; nobody needs to watch it go."],["Ease-in-out","Moving from one place to another on screen","Slow, fast, slow."],["Linear","A steady loading bar","Some things really do move at one speed."]]},
+    {id:"d1u13-l2-x3", after:2, type:"match", q:"Match each kind of easing to its best use.", pairs:[["Ease-out","Something entering the screen","Fast start, gentle stop: it reacts at once."],["Ease-in","Something leaving the screen","It speeds away; nobody needs to watch it go."],["Ease-in-out","Moving from one place to another on screen","The move is slow, then fast, then slow."],["Linear","A steady loading bar","Some things really do move at one speed."]]},
     {id:"d1u13-l2-x4", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 110"><text x="10" y="22" font-weight="bold">B</text><line class="d-ink" x1="30" y1="30" x2="330" y2="30" stroke-width="1"/><circle class="d-inkf" cx="36" cy="30" r="5"/><circle class="d-inkf" cx="40" cy="30" r="5"/><circle class="d-inkf" cx="56" cy="30" r="5"/><circle class="d-inkf" cx="100" cy="30" r="5"/><circle class="d-inkf" cx="186" cy="30" r="5"/><circle class="d-inkf" cx="324" cy="30" r="5"/><text x="10" y="80" font-weight="bold">A</text><line class="d-ink" x1="30" y1="88" x2="330" y2="88" stroke-width="1"/><circle class="d-inkf" cx="36" cy="88" r="5"/><circle class="d-inkf" cx="174" cy="88" r="5"/><circle class="d-inkf" cx="260" cy="88" r="5"/><circle class="d-inkf" cx="304" cy="88" r="5"/><circle class="d-inkf" cx="320" cy="88" r="5"/><circle class="d-inkf" cx="324" cy="88" r="5"/></svg>', alt:"Two rows of frame dots moving left to right. In B, the dots are bunched at the left and spread out toward the right. In A, the dots are spread out at the left and bunched at the right.", q:"A message card slides onto the screen from the left. Which spacing suits it better?", options:[
       {t:"A", ok:true, why:"Ease-out: it reacts at once and settles gently where people will read it."},
       {t:"B", why:"This is ease-in: it starts slowly and arrives at full speed, which feels slow to react."}
     ]},
     {id:"d1u13-l2-x5", after:4, type:"mcq", q:"A box moves 200 px in 5 frames with linear motion, starting at 0. Where is it in the third frame?", options:[
-      {t:"100 px", ok:true, why:"Four equal gaps of 50 px: 0, 50, 100, 150, 200."},
+      {t:"100 px", ok:true, why:"There are four equal gaps of 50 px: 0, 50, 100, 150, 200."},
       {t:"120 px", why:"That would need gaps of 60 px; 200 ÷ 4 gaps = 50 px."},
       {t:"About 66 px", why:"There are four gaps between five frames, not three."},
       {t:"150 px", why:"That is the fourth frame."}
@@ -445,11 +445,11 @@ ICA.addUnit({
     ]},
     {id:"d1u13-l2-x7", after:2, type:"sort", q:"Sort these principles: often useful in interfaces, or mostly for cartoons and characters?", buckets:["Often useful in interfaces","Mostly for cartoons"], items:[
       {t:"Slow in and slow out", b:0, why:"This is easing, used everywhere."},
-      {t:"Staging", b:0, why:"One clear movement at a time."},
+      {t:"Staging", b:0, why:"Staging shows one clear movement at a time."},
       {t:"Timing", b:0, why:"This is duration."},
       {t:"Solid drawing", b:1, why:"It is about drawing forms with volume."},
-      {t:"Squash and stretch", b:1, why:"Fine for a playful brand, odd in most apps."},
-      {t:"Follow through and overlapping action", b:0, why:"A short stagger in a list."}
+      {t:"Squash and stretch", b:1, why:"It is fine for a playful brand, but odd in most apps."},
+      {t:"Follow through and overlapping action", b:0, why:"A short stagger in a list uses it."}
     ]},
     {id:"d1u13-l2-x8", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="10" stroke-width="2"/><rect class="d-sage" x="42" y="40" width="86" height="20" rx="5" stroke-width="1.5"/><rect class="d-sage" x="50" y="70" width="78" height="20" rx="5" stroke-width="1.5" opacity="0.7"/><rect class="d-sage" x="60" y="100" width="68" height="20" rx="5" stroke-width="1.5" opacity="0.4"/><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="10" stroke-width="2"/><rect class="d-rose" x="212" y="40" width="86" height="20" rx="5" stroke-width="1.5" transform="rotate(-8 255 50)"/><rect class="d-gold" x="216" y="70" width="80" height="20" rx="5" stroke-width="1.5" transform="rotate(6 256 80)"/><rect class="d-sage" x="208" y="100" width="94" height="22" rx="5" stroke-width="1.5" transform="rotate(-5 255 111)"/></svg>', alt:"Two phone screens showing a list as it appears. In A, three rows slide in one after another from the same side, the later ones paler. In B, three rows in three colors tumble in at different angles.", q:"A list of saved recipes appears when an app opens. Which motion follows the principles that suit interfaces?", options:[
       {t:"A", ok:true, why:"A calm stagger shows the order of the items, with staging and overlapping action."},
@@ -459,7 +459,7 @@ ICA.addUnit({
       {t:"A", ok:true, why:"It speeds up as it falls (slow in and slow out) and squashes when it lands."},
       {t:"B", why:"Even spacing keeps one speed, so the ball floats down like a balloon."}
     ]},
-    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","A small move before the main one."],["Only the new message moves; the rest stays still","Staging","One idea, shown clearly."],["Menu items arrive one after another","Follow through and overlapping action","A short stagger."],["A paper plane icon flies along a curve","Arcs","Natural moves follow curves."]]},
+    {id:"d1u13-l10-x2", after:2, type:"match", q:"Match each screen moment to the principle it borrows.", pairs:[["A button dips a little before a card jumps up","Anticipation","A small move before the main one."],["Only the new message moves; the rest stays still","Staging","One idea, shown clearly."],["Menu items arrive one after another","Follow through and overlapping action","The items arrive in a short stagger."],["A paper plane icon flies along a curve","Arcs","Natural moves follow curves."]]},
     {id:"d1u13-l10-x3", after:6, type:"mcq", q:"Four list items fade in. Each fade takes 200 ms, and each starts 100 ms after the one before. When is the fourth item solid?", options:[
       {t:"At 500 ms", ok:true, why:"It starts at 300 ms (0, 100, 200, 300) and its fade takes 200 ms."},
       {t:"At 400 ms", why:"That is when the third item is solid."},
@@ -609,21 +609,21 @@ ICA.addUnit({
     ]},
     {id:"d1u13-l3-x3", after:2, type:"mcq", q:"Use this lesson’s rule (words ÷ 3, plus 1 second). How long should a 9-word line hold?", options:[
       {t:"About 4 seconds", ok:true, why:"9 ÷ 3 = 3 seconds, plus 1 = 4 seconds."},
-      {t:"About 1 second", why:"Far too short for 9 words in motion."},
+      {t:"About 1 second", why:"That is far too short for 9 words in motion."},
       {t:"About 3 seconds", why:"You forgot to add the extra second."},
       {t:"About 10 seconds", why:"You added 1 to the number of words instead of the seconds."}
     ]},
     {id:"d1u13-l3-x4", after:3, type:"order", q:"Put these beats for a lost-cat poster video in a good order.", items:[
       {t:"Have you seen Miso?", why:"Open with a question that hooks people."},
       {t:"Small, gray, one white paw", why:"Then what she looks like."},
-      {t:"Missing since Tuesday, near Hill Street", why:"Then when and where."},
+      {t:"Missing since Tuesday, near Hill Street", why:"Next, the video says when and where."},
       {t:"Miso · gray cat · Hill Street · Call 555-0142", why:"The last beat holds the whole message."}
     ]},
     {id:"d1u13-l3-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 150"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="30" y="24" width="110" height="120" rx="10" stroke-width="2"/><text x="85" y="62" text-anchor="middle" class="s">Our garden opens</text><text x="85" y="78" text-anchor="middle" class="s">on Saturday with</text><text x="85" y="94" text-anchor="middle" class="s">plants, music, food</text><text x="85" y="110" text-anchor="middle" class="s">and a seed swap!</text><text x="180" y="16" font-weight="bold">B</text><rect class="d-panel" x="200" y="24" width="110" height="120" rx="10" stroke-width="2"/><text x="255" y="80" text-anchor="middle" font-weight="bold">Seed swap</text><text x="255" y="98" text-anchor="middle" font-weight="bold">on Saturday</text></svg>', alt:"Two phone story frames. A has four lines of small text: Our garden opens on Saturday with plants, music, food and a seed swap. B has two lines of large bold text: Seed swap on Saturday.", q:"Each frame stays on screen for 2 seconds. Which one works as a beat?", options:[
       {t:"A", why:"Thirteen small words need over 5 seconds by this lesson’s rule."},
       {t:"B", ok:true, why:"One idea in a few large words; it can be read in 2 seconds."}
     ]},
-    {id:"d1u13-l3-x6", after:6, type:"match", q:"Match each move to what it is good for.", pairs:[["Fade in","Calm, serious messages","Gentle and quiet."],["Word-by-word reveal","Building a sentence to a point","Words arrive in reading order."],["Scale up","Stressing one key word","The word grows a little."],["Swap","Showing a contrast in the same place","“Not this, but this.”"]]},
+    {id:"d1u13-l3-x6", after:6, type:"match", q:"Match each move to what it is good for.", pairs:[["Fade in","Calm, serious messages","It is gentle and quiet."],["Word-by-word reveal","Building a sentence to a point","Words arrive in reading order."],["Scale up","Stressing one key word","The word grows a little."],["Swap","Showing a contrast in the same place","It says “not this, but this” in one place."]]},
     {id:"d1u13-l3-x7", after:8, type:"sort", q:"Sort each choice: does it help moving words stay readable, or not?", buckets:["Helps","Doesn’t help"], items:[
       {t:"A bold sans serif at a large size", b:0, why:"Sturdy strokes survive motion and small screens."},
       {t:"A thin script face", b:1, why:"Thin, joined letters break up when they move."},
@@ -777,7 +777,7 @@ ICA.addUnit({
     {id:"d1u13-l4-x1", after:1, type:"mcq", q:"Which slide headline follows the assertion–evidence approach?", options:[
       {t:"Night buses cut late shifts’ travel time in half", ok:true, why:"A short sentence that makes a claim the slide can prove."},
       {t:"Night buses", why:"A topic: people must guess the point."},
-      {t:"Night buses: background, data, discussion and next steps", why:"A list of topics, not a claim."},
+      {t:"Night buses: background, data, discussion and next steps", why:"It is a list of topics, not a claim."},
       {t:"Questions?", why:"This says nothing about the content."}
     ]},
     {id:"d1u13-l4-x2", after:1, type:"mcq", q:"What did Garner and Alley (2013) find about assertion–evidence slides?", options:[
@@ -796,10 +796,10 @@ ICA.addUnit({
       {t:"The photo will make the slide too small", why:"Slide size doesn’t change with a photo."},
       {t:"Beach photos are not allowed in slides", why:"They are allowed; the problem is that this one is unrelated."}
     ]},
-    {id:"d1u13-l4-x5", after:5, type:"match", q:"Match each slide type to its job.", pairs:[["Section divider","Starting a new part of the talk","Big and quiet."],["Big number","Making one figure memorable","With a short label of what it means."],["Claim and picture","Proving a point with a photo or drawing","Headline sentence plus evidence."],["Ask or close","Telling people what to do next","The last thing they see."]]},
+    {id:"d1u13-l4-x5", after:5, type:"match", q:"Match each slide type to its job.", pairs:[["Section divider","Starting a new part of the talk","It is big and quiet."],["Big number","Making one figure memorable","With a short label of what it means."],["Claim and picture","Proving a point with a photo or drawing","It has a headline sentence plus evidence."],["Ask or close","Telling people what to do next","The last thing they see."]]},
     {id:"d1u13-l4-x6", after:5, type:"sort", q:"Sort each habit: does it keep a deck consistent, or not?", buckets:["Consistent","Not consistent"], items:[
       {t:"The headline is always on the same line", b:0, why:"People stop searching for it."},
-      {t:"The same margins on every slide", b:0, why:"A slide grid."},
+      {t:"The same margins on every slide", b:0, why:"This is a slide grid."},
       {t:"A different font for each section", b:1, why:"It makes each part look like a different deck."},
       {t:"A few slide types used again and again", b:0, why:"Repetition makes the deck feel designed."},
       {t:"Pictures placed wherever there is space", b:1, why:"They should line up with the grid."}
@@ -938,7 +938,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l5-x1", after:1, type:"match", q:"Match each aspect ratio to a common size.", pairs:[["1:1","1080 × 1080 px","Square."],["4:5","1080 × 1350 px","Portrait."],["9:16","1080 × 1920 px","Vertical, full screen."],["16:9","1920 × 1080 px","Landscape."]]},
+    {id:"d1u13-l5-x1", after:1, type:"match", q:"Match each aspect ratio to a common size.", pairs:[["1:1","1080 × 1080 px","It is a square."],["4:5","1080 × 1350 px","It is a portrait shape."],["9:16","1080 × 1920 px","It is vertical and fills the screen."],["16:9","1920 × 1080 px","It is a landscape shape."]]},
     {id:"d1u13-l5-x2", after:2, type:"mcq", q:"Why put the focal point and key words near the middle of a post?", options:[
       {t:"Edges are cropped or covered first", ok:true, why:"Grids, previews and overlays all affect the edges first."},
       {t:"Because centered text is always easier for people to read", why:"Centered text isn’t easier to read; the reason is cropping."},
@@ -1112,7 +1112,7 @@ ICA.addUnit({
     {id:"d1u13-l6-x3", after:1, type:"sort", q:"Sort each choice for a thumbnail: helps at a tiny size, or hurts?", buckets:["Helps","Hurts"], items:[
       {t:"A close crop of one object", b:0, why:"A big subject survives shrinking."},
       {t:"A full sentence of text", b:1, why:"It becomes thin lines at list size."},
-      {t:"Light words on a dark, plain background", b:0, why:"Strong value contrast."},
+      {t:"Light words on a dark, plain background", b:0, why:"It gives strong value contrast."},
       {t:"Words in the bottom-right corner", b:1, why:"Many sites put the video length there."},
       {t:"A busy, detailed background", b:1, why:"It competes with the subject."}
     ]},
@@ -1261,7 +1261,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u13-l7-x1", after:1, type:"match", q:"Match each shot size to the question it answers.", pairs:[["Wide","Where are we?","It shows the whole place."],["Medium","Who is this, and what are they doing?","Waist up."],["Close-up","How do they feel?","A face fills the frame."],["Detail","How exactly does it work?","One object or step."]]},
+    {id:"d1u13-l7-x1", after:1, type:"match", q:"Match each shot size to the question it answers.", pairs:[["Wide","Where are we?","It shows the whole place."],["Medium","Who is this, and what are they doing?","It shows the person from the waist up."],["Close-up","How do they feel?","A face fills the frame."],["Detail","How exactly does it work?","One object or step."]]},
     {id:"d1u13-l7-x2", after:1, type:"mcq", q:"Tomás films a cooking video. While he talks, what is B-roll?", options:[
       {t:"Shots of his hands chopping", ok:true, why:"Extra shots that show what the words describe."},
       {t:"The shot of his face as he speaks to the camera", why:"That is the main shot, sometimes called A-roll."},
@@ -1269,19 +1269,19 @@ ICA.addUnit({
       {t:"The music track", why:"B-roll is pictures, not sound."}
     ]},
     {id:"d1u13-l7-x3", after:1, type:"sort", q:"Sort each habit: does it help a phone video, or hurt it?", buckets:["Helps","Hurts"], items:[
-      {t:"Resting the phone on a shelf", b:0, why:"A steady picture."},
+      {t:"Resting the phone on a shelf", b:0, why:"It gives a steady picture."},
       {t:"Filming with a bright window behind the person", b:1, why:"The face becomes a dark shape."},
       {t:"Moving close to the speaker for sound", b:0, why:"The microphone picks up the voice, not the room."},
       {t:"Holding the phone sideways for a vertical story", b:1, why:"Most of the picture is lost later."},
       {t:"Turning on the grid lines", b:0, why:"They help with the rule of thirds and level horizons."}
     ]},
     {id:"d1u13-l7-x4", after:7, type:"mcq", q:"According to the WHO fact sheet (March 2026), about how many people need rehabilitation for disabling hearing loss?", options:[
-      {t:"About 430 million", ok:true, why:"More than 5% of the world’s population."},
+      {t:"About 430 million", ok:true, why:"That is more than 5% of the world’s population."},
       {t:"About 4 million", why:"The figure is about a hundred times larger."},
       {t:"Over 4 billion", why:"That would be about half the world."},
       {t:"Nobody knows, because no one has ever counted", why:"The WHO publishes an estimate."}
     ]},
-    {id:"d1u13-l7-x5", after:7, type:"match", q:"Match each word to its meaning.", pairs:[["Captions","Speech and important sounds as text, in the same language","For people who can’t hear or play the sound."],["Subtitles","A translation of the speech","For people who don’t know the language."],["Closed captions","Can be turned on or off","From a caption file or the app."],["Open captions","Burned into the picture","Always visible."]]},
+    {id:"d1u13-l7-x5", after:7, type:"match", q:"Match each word to its meaning.", pairs:[["Captions","Speech and important sounds as text, in the same language","For people who can’t hear or play the sound."],["Subtitles","A translation of the speech","For people who don’t know the language."],["Closed captions","Can be turned on or off","They come from a caption file or the app."],["Open captions","Burned into the picture","They are always visible."]]},
     {id:"d1u13-l7-x6", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 170"><text x="10" y="16" font-weight="bold">A</text><rect class="d-panel" x="24" y="24" width="140" height="140" rx="8" stroke-width="2"/><rect class="d-inkf" x="30" y="70" width="128" height="40" rx="4"/><text x="94" y="86" text-anchor="middle" class="d-panel" stroke-width="0">Bring your lamp</text><text x="94" y="102" text-anchor="middle" class="d-panel" stroke-width="0">on Sunday.</text><text x="176" y="16" font-weight="bold">B</text><rect class="d-panel" x="192" y="24" width="140" height="140" rx="8" stroke-width="2"/><rect class="d-inkf" x="198" y="70" width="128" height="40" rx="4"/><text x="262" y="86" text-anchor="middle" class="d-panel" stroke-width="0">Bring your lamp on</text><text x="262" y="102" text-anchor="middle" class="d-panel" stroke-width="0">Sunday.</text></svg>', alt:"Two caption boxes. A breaks the line as: Bring your lamp / on Sunday. B breaks it as: Bring your lamp on / Sunday.", q:"Which caption has the better line break?", options:[
       {t:"A", ok:true, why:"It breaks where a speaker would pause, between phrases."},
       {t:"B", why:"It splits the phrase “on Sunday” across two lines."}
@@ -1427,10 +1427,10 @@ ICA.addUnit({
    try:[
     {id:"d1u13-l8-x1", after:3, type:"sort", q:"Sort each movement: more likely to cause problems for people with vestibular disorders, or usually fine?", buckets:["More likely to cause problems","Usually fine"], items:[
       {t:"A full-screen zoom into a photo", b:0, why:"Large zooms are common triggers."},
-      {t:"Parallax scrolling", b:0, why:"Layers moving at different speeds."},
+      {t:"Parallax scrolling", b:0, why:"Layers move at different speeds."},
       {t:"A button that darkens for 0.1 s when tapped", b:1, why:"Small, short, and it doesn’t move across the screen."},
-      {t:"Shapes sliding sideways while you scroll down", b:0, why:"Movement in a different direction from the scroll."},
-      {t:"A checkbox tick that appears", b:1, why:"Tiny, brief feedback."}
+      {t:"Shapes sliding sideways while you scroll down", b:0, why:"Things move in a different direction from the scroll."},
+      {t:"A check mark that appears in a checkbox", b:1, why:"It is tiny, brief feedback."}
     ]},
     {id:"d1u13-l8-x2", after:3, type:"mcq", q:"Which symptoms does the W3C list for people with vestibular disorders who meet large screen motion?", options:[
       {t:"Dizziness, nausea and headaches", ok:true, why:"Severe reactions can include migraines and needing bed rest."},
@@ -1460,7 +1460,7 @@ ICA.addUnit({
       {t:"A", why:"Six red flashes a second break the three-flash rule, and red flashes are especially risky."},
       {t:"B", ok:true, why:"A steady badge doesn’t flash at all."}
     ]},
-    {id:"d1u13-l8-x7", after:9, type:"spot", q:"Tap the parts of this video plan that could harm someone or break a WCAG rule.", ask:"could harm or break a rule", parts:["Opening: ", {t:"the title flickers black and white very fast", flag:true, why:"Flashing more than three times a second can trigger seizures (2.3.1)."}, ". Then ", {t:"a calm fade to the speaker", flag:false, why:"A gentle fade is fine."}, ". During the talk, ", {t:"captions in a dark box", flag:false, why:"Readable captions help."}, ". At the end, ", {t:"a red strobe behind the logo", flag:true, why:"A strobe flashes, and red is especially risky."}, " and ", {t:"the website address held still for five seconds", flag:false, why:"Still, readable and long enough."}, "."]},
+    {id:"d1u13-l8-x7", after:9, type:"spot", q:"Tap the parts of this video plan that could harm someone or break a WCAG rule.", ask:"could harm or break a rule", parts:["Opening: ", {t:"the title flickers black and white very fast", flag:true, why:"Flashing more than three times a second can trigger seizures (2.3.1)."}, ". Then ", {t:"a calm fade to the speaker", flag:false, why:"A gentle fade is fine."}, ". During the talk, ", {t:"captions in a dark box", flag:false, why:"Readable captions help."}, ". At the end, ", {t:"a red strobe behind the logo", flag:true, why:"A strobe flashes, and red is especially risky."}, " and ", {t:"the website address held still for five seconds", flag:false, why:"It is still, readable and shown long enough."}, "."]},
     {id:"d1u13-l8-x8", after:10, type:"mcq", q:"What is a still version of a moving design?", options:[
       {t:"One frame that carries the whole message", ok:true, why:"It works with reduced motion, in screenshots and on slow connections."},
       {t:"The first frame, whatever it shows", why:"The first frame often shows only part of the message."},
@@ -1559,20 +1559,20 @@ ICA.addUnit({
    try:[
     {id:"d1u13-l9-x1", after:2, type:"order", q:"Put these planning steps in a good order.", items:[
       {t:"Decide the whole message", why:"Everything else follows from it."},
-      {t:"Split it into beats", why:"One idea per moment."},
+      {t:"Split it into beats", why:"Each beat holds one idea."},
       {t:"Sketch a keyframe for each beat", why:"What people see at each moment."},
       {t:"Choose the moves, durations and easing", why:"Motion is the last layer."},
       {t:"Plan the reduced-motion version", why:"Check it works for everyone before you build it."}
     ]},
     {id:"d1u13-l9-x2", after:2, type:"mcq", q:"In the model plan, why does the promise appear in the same place as the question?", options:[
-      {t:"So the eyes needn’t hunt for it", ok:true, why:"A stable reading line, from lesson 4."},
+      {t:"So the eyes needn’t hunt for it", ok:true, why:"It keeps a stable reading line, from lesson 4."},
       {t:"Because the Design Lab can’t place text anywhere else on the page", why:"You can place text anywhere."},
       {t:"To save time when making the frames", why:"The reason is reading, not speed of work."},
       {t:"Because rules require it", why:"It is a readability choice, not a rule."}
     ]},
     {id:"d1u13-l9-x3", after:2, type:"mcq", q:"Beat 3 shows about 21 words on screen. Using the unit’s rule, what is the shortest sensible hold?", options:[
       {t:"About 8 seconds", ok:true, why:"21 ÷ 3 = 7 seconds, plus 1 = 8 seconds."},
-      {t:"About 2 seconds", why:"Far too short for 21 words."},
+      {t:"About 2 seconds", why:"That is far too short for 21 words."},
       {t:"About 7 seconds", why:"You need 21 ÷ 3 = 7, plus 1."},
       {t:"About 22 seconds", why:"You added 1 to the words instead of the seconds."}
     ]},
@@ -1686,9 +1686,9 @@ ICA.addUnit({
     ]},
     {id:"d1u13-l11-x3", after:3, type:"order", q:"Put the steps of a one-person test in order.", items:[
       {t:"Play the animation once, without explaining it", why:"As people would meet it in a feed."},
-      {t:"Ask what it was about", why:"The main message first."},
+      {t:"Ask what it was about", why:"You ask about the main message first."},
       {t:"Ask when and where", why:"Then the details people need to act."},
-      {t:"Write down what they missed", why:"In their own words."},
+      {t:"Write down what they missed", why:"Write it in their own words."},
       {t:"Change one thing and test again", why:"One change at a time shows what helped."}
     ]},
     {id:"d1u13-l11-x2", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 200"><text x="40" y="16" font-weight="bold">A</text><rect class="d-panel" x="60" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="60" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="60" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="105" y="62" text-anchor="middle" font-weight="bold">Repair</text><text x="105" y="78" text-anchor="middle" font-weight="bold">Café</text><text x="105" y="100" text-anchor="middle" class="s">Sun, June 7</text><text x="105" y="122" text-anchor="middle" font-weight="bold">Library hall</text><text x="190" y="16" font-weight="bold">B</text><rect class="d-panel" x="210" y="10" width="90" height="160" rx="8" stroke-width="2"/><rect class="d-inkf" x="210" y="10" width="90" height="22" rx="8" opacity="0.2"/><rect class="d-inkf" x="210" y="138" width="90" height="32" rx="8" opacity="0.2"/><text x="255" y="62" text-anchor="middle" font-weight="bold">Repair</text><text x="255" y="78" text-anchor="middle" font-weight="bold">Café</text><text x="255" y="100" text-anchor="middle" class="s">June 7 · hall</text></svg>', alt:"Two revised last frames of a story. In A, Library hall has its own line in bold under the date. In B, the place is only one small word at the end of the date line.", q:"The test viewer forgot the place. Which revised last frame fixes that?", options:[
@@ -1700,7 +1700,7 @@ ICA.addUnit({
       {t:"The title flickers four times a second", b:1, why:"More than three flashes a second."},
       {t:"Each beat holds for its words ÷ 3, plus 1 second", b:0, why:"People have time to read."},
       {t:"The date is in the bottom band of the story", b:1, why:"The app may cover it."},
-      {t:"One gentle fade between every beat", b:0, why:"Calm and consistent."},
+      {t:"One gentle fade between every beat", b:0, why:"It is calm and consistent."},
       {t:"The thumbnail shows a crowd that wasn’t there", b:1, why:"A thumbnail must be honest."}
     ]}
    ],
@@ -1731,15 +1731,15 @@ ICA.addUnit({
    ]},
    {id:"d1u13-cp03", lesson:"d1u13-l3", level:2, q:"With the rule words ÷ 3, plus 1 second, how long should a 6-word beat hold?", options:[
      {t:"About 3 seconds", ok:true, why:"6 ÷ 3 = 2 seconds, plus 1 = 3 seconds."},
-     {t:"About 1 second", why:"Too short to read six moving words."},
+     {t:"About 1 second", why:"That is too short to read six moving words."},
      {t:"About 2 seconds", why:"You forgot the extra second."},
      {t:"About 7 seconds or longer", why:"You added 1 to the words instead of the seconds."}
    ]},
    {id:"d1u13-cp04", lesson:"d1u13-l4", level:2, q:"Which slide follows the assertion–evidence approach?", options:[
-     {t:"“Bike lanes cut accidents on Elm Road by a third”, with a simple chart", ok:true, why:"A claim headline with visual evidence."},
+     {t:"“Bike lanes cut accidents on Elm Road by a third”, with a simple chart", ok:true, why:"It has a claim headline with visual evidence."},
      {t:"“Bike lanes”, with eight bullet points", why:"A topic title and a list; people read instead of listening."},
-     {t:"“Bike lanes: introduction”, with a large stock photo of a sunset over the city", why:"A topic and a seductive detail."},
-     {t:"No title, and a full paragraph of the report", why:"No claim, and too much text."}
+     {t:"“Bike lanes: introduction”, with a large stock photo of a sunset over the city", why:"It gives a topic and a seductive detail, not a claim."},
+     {t:"No title, and a full paragraph of the report", why:"It has no claim, and too much text."}
    ]},
    {id:"d1u13-cp05", lesson:"d1u13-l5", level:2, q:"Hana stretches her square post into a 9:16 story. What is the most likely problem?", options:[
      {t:"Some key words end up where the app’s controls cover them", ok:true, why:"Stretching spreads text toward the top and bottom bands."},
@@ -1786,7 +1786,7 @@ ICA.addUnit({
    {id:"d1u13-cp12", lesson:"d1u13-l9", level:2, q:"The last beat of your plan shows 21 words. Using the unit’s rule, counting every word on screen, how long should it hold?", options:[
      {t:"About 8 seconds", ok:true, why:"21 ÷ 3 = 7 seconds, plus 1 = 8 seconds."},
      {t:"About 7 seconds", why:"You forgot the extra second."},
-     {t:"About 3 seconds", why:"Far too short for 21 words."},
+     {t:"About 3 seconds", why:"That is far too short for 21 words."},
      {t:"About 22 seconds", why:"You added 1 to the words instead of the seconds."}
    ]}
   ],
@@ -2043,7 +2043,7 @@ ICA.addUnit({
      {t:"It warns her of an error", why:"Nothing went wrong."}
    ]},
    {id:"d1u13-q03", lesson:"d1u13-l1", level:1, q:"Which frames do designers plan first?", options:[
-     {t:"Keyframes", ok:true, why:"The important moments; in-betweens fill the gaps."},
+     {t:"Keyframes", ok:true, why:"Keyframes are the important moments, and in-betweens fill the gaps."},
      {t:"In-betweens", why:"They come after the keyframes."},
      {t:"The blank frames", why:"Blank frames aren’t planned first."},
      {t:"Every frame at once, in random order", why:"Animators work from the important moments."}
@@ -2052,7 +2052,7 @@ ICA.addUnit({
      {t:"Why it moves", ok:true, why:"The job the motion does; no job, no motion."},
      {t:"The file size", why:"That isn’t part of a motion storyboard."},
      {t:"The color of every block", why:"The picture already shows the colors."},
-     {t:"The music", why:"Not one of the four notes."}
+     {t:"The music", why:"The music is not one of the four notes."}
    ]},
    {id:"d1u13-q05", lesson:"d1u13-l1", level:3, q:"A news website adds a large banner that slides every three seconds beside each article. Readers complain. What is the most likely reason?", options:[
      {t:"Motion pulls the eye away from the article", ok:true, why:"Attention motion competes with the content people came for."},
@@ -2061,7 +2061,7 @@ ICA.addUnit({
      {t:"Readers can’t see moving things", why:"They see them very well; that is the problem."}
    ]},
    {id:"d1u13-q06", lesson:"d1u13-l1", level:1, q:"What does frame rate measure?", options:[
-     {t:"Frames shown each second", ok:true, why:"Written fps."},
+     {t:"Frames shown each second", ok:true, why:"It is written as fps."},
      {t:"How long the whole animation lasts", why:"That is its duration."},
      {t:"How big each frame is", why:"That is the frame’s size."},
      {t:"How many colors each frame uses", why:"That is color depth."}
@@ -2075,8 +2075,8 @@ ICA.addUnit({
    /* ---- Lesson 2 ---- */
    {id:"d1u13-q08", lesson:"d1u13-l2", level:1, q:"According to Laubheimer (NN/g, 2020), how long should most interface animations last?", options:[
      {t:"100–500 ms", ok:true, why:"A tenth to half a second."},
-     {t:"1–2 seconds", why:"Far too long for interfaces."},
-     {t:"10–50 ms", why:"Too short to see."},
+     {t:"1–2 seconds", why:"That is far too long for interfaces."},
+     {t:"10–50 ms", why:"That is too short to see."},
      {t:"5 seconds", why:"People would wait for every movement."}
    ]},
    {id:"d1u13-q09", lesson:"d1u13-l2", level:2, q:"A menu opens dozens of times a day. How should its animation be?", options:[
@@ -2124,7 +2124,7 @@ ICA.addUnit({
    ]},
    {id:"d1u13-q16", lesson:"d1u13-l3", level:2, q:"Ravi’s story beat says “Join us at the river cleanup on Saturday at 9 a.m.” (10 words). Using words ÷ 3, plus 1 second, how long should it hold?", options:[
      {t:"About 4.5 seconds", ok:true, why:"10 ÷ 3 ≈ 3.3, plus 1 ≈ 4.3; round up to 4.5 seconds."},
-     {t:"About 1 second", why:"Far too short for ten words."},
+     {t:"About 1 second", why:"That is far too short for ten words."},
      {t:"About 3.5 seconds", why:"You forgot the extra second."},
      {t:"About 11 seconds or more", why:"You added 1 to the words instead."}
    ]},
@@ -2147,7 +2147,7 @@ ICA.addUnit({
      {t:"Remove all the pauses", why:"People need holds to read."}
    ]},
    {id:"d1u13-q20", lesson:"d1u13-l3", level:1, q:"Which designer’s 1959 film titles, with names sliding along a grid, are often named as an early use of kinetic type?", options:[
-     {t:"Saul Bass", ok:true, why:"For North by Northwest."},
+     {t:"Saul Bass", ok:true, why:"He made them for North by Northwest."},
      {t:"Paula Scher", why:"Scher is known for posters and identities, later."},
      {t:"Frank Thomas", why:"He was a Disney animator."},
      {t:"Wim Crouwel", why:"Crouwel is known for grids and type in print."}
@@ -2174,7 +2174,7 @@ ICA.addUnit({
    {id:"d1u13-q24", lesson:"d1u13-l4", level:1, q:"What is progressive reveal?", options:[
      {t:"Showing parts as you talk about them", ok:true, why:"People can’t read ahead."},
      {t:"Showing the whole deck at the start, as an overview", why:"That is an overview, not a reveal."},
-     {t:"Revealing the answers to a quiz", why:"Not this lesson’s meaning."},
+     {t:"Revealing the answers to a quiz", why:"That is not what progressive reveal means in this lesson."},
      {t:"Making slides brighter over time", why:"It is about order, not brightness."}
    ]},
    {id:"d1u13-q25", lesson:"d1u13-l4", level:2, q:"Why put the headline in the same place on every slide?", options:[
@@ -2198,7 +2198,7 @@ ICA.addUnit({
    {id:"d1u13-q28", lesson:"d1u13-l4", level:1, q:"What did Garner and Alley (2013) compare?", options:[
      {t:"Assertion–evidence and bullet slides", ok:true, why:"Students understood and recalled more with assertion–evidence slides."},
      {t:"Paper handouts and recorded videos of the same talk", why:"They compared two slide designs."},
-     {t:"Different projector brands", why:"Not part of the study."},
+     {t:"Different projector brands", why:"Projector brands were not part of the study."},
      {t:"Long talks and short talks", why:"Talk length wasn’t the comparison."}
    ]},
    /* ---- Lesson 5 ---- */
@@ -2206,7 +2206,7 @@ ICA.addUnit({
      {t:"9:16", ok:true, why:"1080 × 1920 px is common."},
      {t:"16:9, the widescreen shape", why:"That is landscape."},
      {t:"1:1", why:"That is square."},
-     {t:"4:3", why:"An older, squarer screen shape."}
+     {t:"4:3", why:"It is an older, squarer screen shape."}
    ]},
    {id:"d1u13-q30", lesson:"d1u13-l5", level:2, q:"Where should key words go in a vertical story?", options:[
      {t:"In the clear middle", ok:true, why:"Apps cover the top, the bottom and often one side."},
@@ -2222,7 +2222,7 @@ ICA.addUnit({
    ]},
    {id:"d1u13-q32", lesson:"d1u13-l5", level:3, q:"Yusuf’s square post shows a cake on the left half and the bakery name on the right. In his profile grid, the app shows a narrow crop from the center. What may happen?", options:[
      {t:"Parts of the cake and the name are cut", ok:true, why:"Grids often crop from the center, so the edges go."},
-     {t:"Nothing; grids show the whole post", why:"Many grids crop."},
+     {t:"Nothing; grids show the whole post", why:"Many profile grids crop the post."},
      {t:"The app will move the name to the middle for him automatically", why:"Apps don’t recompose posts."},
      {t:"The colors will be inverted", why:"Cropping doesn’t change colors."}
    ]},
@@ -2239,7 +2239,7 @@ ICA.addUnit({
      {t:"Posting the same image in every app unchanged", why:"That ignores each shape."}
    ]},
    {id:"d1u13-q35", lesson:"d1u13-l5", level:1, q:"Why repeat the date and place in the post text?", options:[
-     {t:"The message still arrives without the picture", ok:true, why:"For screen readers, slow connections and translation."},
+     {t:"The message still arrives without the picture", ok:true, why:"This helps with screen readers, slow connections and translation."},
      {t:"Apps often delete any text that is inside pictures", why:"They don’t; the reason is access."},
      {t:"It makes the post load faster", why:"Text doesn’t speed up loading."},
      {t:"Hashtags need it", why:"Hashtags are separate."}
@@ -2260,8 +2260,8 @@ ICA.addUnit({
    {id:"d1u13-q38", lesson:"d1u13-l6", level:1, q:"According to YouTube’s help page (checked December 2026), what shape are thumbnails for ordinary videos?", options:[
      {t:"16:9", ok:true, why:"Shorts use 9:16."},
      {t:"1:1", why:"Podcast covers are usually square."},
-     {t:"4:5, the portrait feed shape", why:"A portrait feed shape."},
-     {t:"3:2", why:"Not the shape the page asks for."}
+     {t:"4:5, the portrait feed shape", why:"That is a portrait feed shape, not the shape for ordinary videos."},
+     {t:"3:2", why:"That is not the shape the page asks for."}
    ]},
    {id:"d1u13-q39", lesson:"d1u13-l6", level:3, q:"A channel’s thumbnail shows a shark, but the video is about cleaning a fish tank with no shark. What is the problem?", options:[
      {t:"It is clickbait and breaks trust", ok:true, why:"A thumbnail is a promise the content should keep."},
@@ -2292,7 +2292,7 @@ ICA.addUnit({
      {t:"Close-up", ok:true, why:"It shows feeling and detail."},
      {t:"Wide shot", why:"That shows the whole place."},
      {t:"Medium shot", why:"That shows a person from the waist up."},
-     {t:"Establishing shot", why:"Another name for a wide shot of the place."}
+     {t:"Establishing shot", why:"It is another name for a wide shot of the place."}
    ]},
    {id:"d1u13-q44", lesson:"d1u13-l7", level:2, q:"Who do captions help?", options:[
      {t:"Many people, including deaf viewers", ok:true, why:"Also people with the sound off and second-language viewers."},
@@ -2322,20 +2322,20 @@ ICA.addUnit({
      {t:"Extra shots of what someone talks about", ok:true, why:"Used to cut away from the speaker."},
      {t:"The second take of a scene", why:"That is a retake."},
      {t:"Background music", why:"B-roll is pictures."},
-     {t:"Captions for the second speaker in a conversation", why:"Not captions."}
+     {t:"Captions for the second speaker in a conversation", why:"B-roll is not captions."}
    ]},
    {id:"d1u13-q49", lesson:"d1u13-l7", level:2, q:"How should a dog barking be shown in captions, if it matters to the scene?", options:[
-     {t:"[dog barking]", ok:true, why:"A short sound description in brackets."},
+     {t:"[dog barking]", ok:true, why:"It is a short sound description in brackets."},
      {t:"Leave it out", why:"Important sounds belong in captions."},
      {t:"A picture of a dog", why:"Captions are text."},
      {t:"WOOF in huge red letters", why:"Loud styling distracts; brackets are clearer."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u13-q50", lesson:"d1u13-l8", level:1, q:"What does the vestibular system do?", options:[
-     {t:"Senses balance and movement", ok:true, why:"Parts of the inner ear and brain, working with the eyes."},
+     {t:"Senses balance and movement", ok:true, why:"It is made of parts of the inner ear and brain, and it works with the eyes."},
      {t:"Controls color vision", why:"That is the cone cells in the eye."},
      {t:"It controls hearing only, and nothing else", why:"It is about balance and movement."},
-     {t:"Controls reading speed", why:"Not its job."}
+     {t:"Controls reading speed", why:"That is not its job."}
    ]},
    {id:"d1u13-q51", lesson:"d1u13-l8", level:2, q:"A visitor has reduce motion turned on. Your site has a panel that zooms in. What should it do?", options:[
      {t:"Fade in or appear at once", ok:true, why:"Keep the content, drop the big movement."},
@@ -2356,9 +2356,9 @@ ICA.addUnit({
      {t:"Only on phones", why:"It applies on all devices."}
    ]},
    {id:"d1u13-q54", lesson:"d1u13-l8", level:1, q:"According to the UK Epilepsy Society, about what share of people with epilepsy have photosensitive epilepsy?", options:[
-     {t:"About 3%", ok:true, why:"Most often between ages 7 and 19."},
-     {t:"About 50%", why:"Far lower than that."},
-     {t:"About 90%", why:"Far lower than that."},
+     {t:"About 3%", ok:true, why:"It is most common between ages 7 and 19."},
+     {t:"About 50%", why:"The real share is far lower than that."},
+     {t:"About 90%", why:"The real share is far lower than that."},
      {t:"None", why:"It is a known type of epilepsy."}
    ]},
    {id:"d1u13-q55", lesson:"d1u13-l8", level:3, q:"Luca wants a “sale” banner to flash red and white eight times a second for attention. What is the best advice?", options:[
@@ -2368,7 +2368,7 @@ ICA.addUnit({
      {t:"Make it smaller and keep flashing", why:"Avoid flashing altogether; it’s the safe choice."}
    ]},
    {id:"d1u13-q56", lesson:"d1u13-l8", level:2, q:"Which WCAG success criterion asks that interaction-triggered motion can be disabled, and at what level?", options:[
-     {t:"2.3.3, level AAA", ok:true, why:"Animation from Interactions."},
+     {t:"2.3.3, level AAA", ok:true, why:"It is called Animation from Interactions."},
      {t:"2.3.1, level A", why:"That is the flashing rule."},
      {t:"1.2.2, level A", why:"That is captions."},
      {t:"2.2.2, level AA, Pause, Stop, Hide", why:"2.2.2 is Pause, Stop, Hide, at level A."}
@@ -2378,7 +2378,7 @@ ICA.addUnit({
      {t:"The whole message", ok:true, why:"Beats, keyframes and motion all follow from it."},
      {t:"The fanciest effect", why:"Motion is the last layer."},
      {t:"The music", why:"Music comes after the message."},
-     {t:"The file name", why:"Not a design decision."}
+     {t:"The file name", why:"The file name is not a design decision."}
    ]},
    {id:"d1u13-q58", lesson:"d1u13-l9", level:2, q:"Which frame should be the still version of an animated story?", options:[
      {t:"The last beat, with the whole message", ok:true, why:"It works with reduced motion and in screenshots."},
@@ -2394,7 +2394,7 @@ ICA.addUnit({
    ]},
    {id:"d1u13-q60", lesson:"d1u13-l11", level:3, q:"Sofía’s test viewer says, “It was pretty, but I don’t know when it is.” What does that show?", options:[
      {t:"The date needs more weight or hold time", ok:true, why:"The test shows the message didn’t arrive."},
-     {t:"The viewer wasn’t paying attention, so the test doesn’t count", why:"Design for real viewers."},
+     {t:"The viewer wasn’t paying attention, so the test doesn’t count", why:"Design for real viewers, who don’t look carefully."},
      {t:"Pretty is enough", why:"An announcement must be understood."},
      {t:"She should add more effects", why:"More effects pull attention from the date."}
    ]},
@@ -2420,7 +2420,7 @@ ICA.addUnit({
    {id:"d1u13-q64", lesson:"d1u13-l2", level:2, q:"A side menu slides in from the left edge of a phone screen. Which timing fits this lesson?", options:[
      {t:"About 250 ms, with ease-out", ok:true, why:"It enters, so it starts fast and settles, in the 200–300 ms range."},
      {t:"About 250 ms, with ease-in", why:"Ease-in suits things that leave the screen."},
-     {t:"About 2 seconds, with ease-out", why:"Far too long for a menu people open often."},
+     {t:"About 2 seconds, with ease-out", why:"That is far too long for a menu people open often."},
      {t:"About 250 ms, linear", why:"Linear looks mechanical for something that arrives."}
    ]},
    {id:"d1u13-q65", lesson:"d1u13-l10", level:2, q:"In a bouncing-ball animation, where should the drawings be closest together?", options:[

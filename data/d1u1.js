@@ -58,7 +58,7 @@ ICA.addUnit({
        prompt:"Redesign the plain event flyer so that people notice it and understand it quickly. Keep every fact on it. Change how the facts look and where they go. Spend about 20 minutes, then save.",
        text:"**Starting task: a plain event flyer.**\n\nThe flyer in the lab has all the right facts: the name of the event, the date and time, the place, a few details and what people should do. But it is plain, and nobody would stop to read it.\n\n**Your task:** make it better. Keep every fact. You may change sizes, positions, colors, fonts and spacing, and you may add shapes.\n\nSpend about 20 minutes. There is no wrong answer. This is your starting point, and you will compare it with your final version in lesson 10.",
        rubric:["Every fact from the plain flyer is still on my version","Someone could tell what the event is in about three seconds","The date, time and place are easy to find","It is clear what people should do next","I saved my design in the lab"]},
-      "When you finish, tick only the rubric points that are really true. Keep your flyer. You will need it again."
+      "When you finish, check only the rubric points that are really true. Keep your flyer. You will need it again."
     ]},
     {h:"Art, decoration and design", body:[
       "These three words overlap in everyday speech, so designers use a simple question to tell them apart: **what is it for?**",
@@ -445,7 +445,7 @@ ICA.addUnit({
     {id:"d1u1-l3-x4", after:2, type:"sort", q:"Which questions describe the audience, and which describe the message?", buckets:["Audience","Message"], items:[
       {t:"How long will people look at it?", b:0, why:"That is about the people and their moment."},
       {t:"What is the one thing they must understand?", b:1, why:"That is the main message."},
-      {t:"Which languages do they read?", b:0, why:"A fact about the people."},
+      {t:"Which languages do they read?", b:0, why:"This is a fact about the people, so it describes the audience."},
       {t:"What should they do next?", b:1, why:"The call to action is part of the message."},
       {t:"Where will they see it: on a wall or on a phone?", b:0, why:"That is the audience’s situation."},
       {t:"Which facts do they need: date, place, cost?", b:1, why:"The facts are part of what you say."}
@@ -466,7 +466,7 @@ ICA.addUnit({
       {t:"The main message: “Free bike repair”", why:"People must get this even if they read nothing else."},
       {t:"When and where: “Sunday 18 May, 1–4 p.m., Northside Community Center”", why:"The facts people need to come."},
       {t:"What to do: “Bring your bike. No sign-up needed.”", why:"The call to action follows the facts."},
-      {t:"Extras: “Donations of old bike parts welcome”", why:"A secondary request. It must not compete."}
+      {t:"Extras: “Donations of old bike parts welcome”", why:"This is a secondary request, so it is smallest and must not compete with the main message."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -557,7 +557,7 @@ ICA.addUnit({
        prompt:"Design the square social media post for the bakery’s 5th birthday from your brief. Follow the constraints. Check each rubric point against the brief.",
        text:"**Ines’s bakery: 5th birthday.**\n\n**Purpose:** customers and neighbors come to the bakery on Saturday the 14th.\n**Main message:** our 5th birthday, free cupcake.\n**Must include:** Saturday 14th, from 8 a.m.; free cupcake for the first 50 people; 9 Bridge Street; the bakery’s name.\n**Deliverable:** one square post.\n**Constraints:** warm brown (#5A3A22) and cream, not too pink. Readable on a phone.\n\nThe post in the lab starts with sample words and a picture for another event. Replace the words with these, and change or remove the picture.\n\n**Brown is not one of the ready-made colors.** Next to the color swatches, choose the custom color option and type #5A3A22. Some starting text is orange, which is hard to read on cream; change it to brown too.",
        rubric:["The main message (5th birthday, free cupcake) is the first thing people see","Date, time and address are all there and easy to find","“First 50 people” is clear, so nobody feels misled","The colors follow the brief: brown and cream, not pink","The post reads well at phone-feed size"]},
-      "Before you save, read the brief once more and tick each part you followed. A model is at the start of the next part."
+      "Before you save, read the brief once more and check each part you followed. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Background: cream. A simple brown circle shape suggests a cupcake or a candle.\nTop: “5 years!” very large, in brown.\nUnder it: “Free cupcake for the first 50 people” in bold.\nThen: “Saturday 14th · from 8 a.m.”\nBottom: the bakery’s name and “9 Bridge Street”, smaller.", label:"Model answer to Your turn 3"},
@@ -1084,7 +1084,7 @@ ICA.addUnit({
       {t:"“The photo fills the top half of the page.”", b:0, why:"Anyone can see and check this."},
       {t:"“The colors are ugly.”", b:1, why:"That is a judgment of taste, with no reason."},
       {t:"“There are three different fonts.”", b:0, why:"It can be counted."},
-      {t:"“It looks cheap.”", b:1, why:"An opinion. It needs analysis to become useful."},
+      {t:"“It looks cheap.”", b:1, why:"This is an opinion. It needs analysis to become useful."},
       {t:"“The phone number is at the bottom, in small type.”", b:0, why:"It states position and size."},
       {t:"“The title is too small.”", b:1, why:"“Too” makes it a judgment. Describe its size first."}
     ]},
@@ -1257,7 +1257,7 @@ ICA.addUnit({
       {t:"Because laws in every country say that each design, printed or digital, must be accessible", why:"Laws vary by country and type of design. The lesson’s point is about who benefits."}
     ]},
     {id:"d1u1-l8-x3", after:3, type:"mcq", q:"What minimum contrast ratio does WCAG 2.2 ask for normal-size text?", options:[
-      {t:"2:1", why:"Too low. Even large text needs at least 3:1."},
+      {t:"2:1", why:"That is too low. Even large text needs at least 3:1."},
       {t:"3:1", why:"That is the minimum for large text, not normal text."},
       {t:"4.5:1", ok:true, why:"Success criterion 1.4.3 asks for at least 4.5:1 for normal text."},
       {t:"21:1", why:"That is the maximum possible (black on white), not the minimum."}
@@ -1351,7 +1351,7 @@ ICA.addUnit({
       {tip:"Write the credit line the moment you download an image, and keep it in your notes with the file. Finding the source again a week later is much harder."}
     ]},
     {h:"Worked example: a market photo", body:[
-      {ex:"Leilani is making a free flyer for her neighborhood’s Saturday market. She wants a photo of fruit stalls.\n\n• **Option 1:** a beautiful photo from an image search. Source unknown. → No. She can’t check who owns it.\n• **Option 2:** a photo on a free stock site. Its license allows use on flyers without credit. → Yes, but she saves a copy of the license page with the date, in case the site changes it.\n• **Option 3:** a CC BY-NC photo on a photo-sharing site. Her flyer is free and non-commercial. → Probably yes, with credit. But if a shop later uses the same flyer as an ad, NC would no longer fit.\n• **Option 4:** she walks to the market on Saturday morning and takes her own photo. → Yes, and it shows the real market. She asks the stall holder before taking a photo where people’s faces show.\n\nShe chooses option 4. Her own photo is honest, free and shows the real place.", label:"Worked example: Leilani chooses an image"}
+      {ex:"Leilani is making a free flyer for her neighborhood’s Saturday market. She wants a photo of fruit stalls.\n\n• **Option 1:** a beautiful photo from an image search. The source is unknown. **Answer: no.** She can’t check who owns it.\n• **Option 2:** a photo on a free stock site. Its license allows use on flyers without credit. **Answer: yes**, but she saves a copy of the license page with the date, in case the site changes it.\n• **Option 3:** a CC BY-NC photo on a photo-sharing site. Her flyer is free and non-commercial. **Answer: probably yes**, with credit. But if a shop later uses the same flyer as an ad, NC would no longer fit.\n• **Option 4:** she walks to the market on Saturday morning and takes her own photo. **Answer: yes**, and it shows the real market. She asks the stall holder before taking a photo where people’s faces show.\n\nShe chooses option 4. Her own photo is honest, free and shows the real place.", label:"Worked example: Leilani chooses an image"}
     ]},
     {h:"Allowed or not?", body:[
       {h:"Your turn 1"},
@@ -1433,7 +1433,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l9-x4", after:3, type:"order", q:"Put the four parts of a TASL credit line in order.", items:[
       {t:"Title", why:"T: the name of the work, if it has one."},
-      {t:"Author", why:"A: who made it."},
+      {t:"Author", why:"A stands for the author: who made it."},
       {t:"Source", why:"S: where you found it."},
       {t:"License", why:"L: the license that allows your use."}
     ]},
@@ -1459,7 +1459,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l9-x8", after:10, type:"mcq", q:"Which credit line is complete for a CC BY photo?", options:[
       {t:"Photo: found on an image search", why:"A search engine is not the source or the author, and there is no license."},
-      {t:"Photo by Ana Ruiz", why:"Author only. Title, source and license are missing."},
+      {t:"Photo by Ana Ruiz", why:"It gives only the author. The title, source and license are missing."},
       {t:"“Morning ferry” by Ana Ruiz, Wikimedia Commons, CC BY 4.0", ok:true, why:"It has title, author, source and license."},
       {t:"© All rights reserved, used for a free community event so no permission needed", why:"That is wrong: free events still need permission, and it gives no credit."}
     ]},
@@ -1563,7 +1563,7 @@ ICA.addUnit({
    try:[
     {id:"d1u1-l10-x1", after:0, type:"match", q:"Match each step of this lesson to the habit it uses.", pairs:[
       ["Writing purpose, audience and main message","Lesson 3: purpose, audience, message","It decides what goes first."],
-      ["Drawing six quick layouts","Lesson 6: thumbnails","Many cheap ideas before one."],
+      ["Drawing six quick layouts","Lesson 6: thumbnails","Thumbnails give you many cheap ideas before you choose one."],
       ["Showing the flyer for five seconds","Lesson 5: testing","It shows what strangers notice."],
       ["Checking the flyer in gray","Lesson 8: accessibility","It shows contrast problems."]
     ]},
@@ -1574,9 +1574,9 @@ ICA.addUnit({
       {t:"“Bring a dish to share if you can”", why:"A useful detail, but not what people must get first."}
     ]},
     {id:"d1u1-l10-x3", after:5, type:"sort", q:"Does each choice follow the five starter habits?", buckets:["Follows the habits","Breaks them"], items:[
-      {t:"The event name is three times the size of the details", b:0, why:"One main message, biggest."},
+      {t:"The event name is three times the size of the details", b:0, why:"The one main message is the biggest thing."},
       {t:"The date is at the top, the time in the middle and the place at the bottom", b:1, why:"The facts should be grouped together."},
-      {t:"All text blocks line up on the left edge", b:0, why:"One edge for alignment."},
+      {t:"All text blocks line up on the left edge", b:0, why:"All the blocks line up on one edge."},
       {t:"Five different fonts for five lines", b:1, why:"One or two fonts are enough."},
       {t:"Empty space around the main message", b:0, why:"Space makes the main message stand out."},
       {t:"Light yellow text on a white background", b:1, why:"Weak contrast; it fails the gray test."}
@@ -1591,7 +1591,7 @@ ICA.addUnit({
       {t:"Make the event name bigger and the star smaller, then test again", ok:true, why:"The decoration is louder than the message. Fix that one problem first."},
       {t:"Add a second star on the other side so that the flyer looks more balanced to the eye", why:"More decoration would make the problem worse."},
       {t:"Ask the tester to look again, more carefully", why:"Real viewers look for only a few seconds."},
-      {t:"Start again from a blank page", why:"Usually not needed. Fix the biggest problem first."}
+      {t:"Start again from a blank page", why:"That is usually not needed. Fix the biggest problem first."}
     ]},
     {id:"d1u1-l10-x6", after:8, type:"mcq", q:"When you compare your two flyers, which sentence is a judgment linked to the brief?", options:[
       {t:"“I like the colors of the second one more.”", why:"That is taste, not a judgment linked to the brief."},
@@ -1603,7 +1603,7 @@ ICA.addUnit({
       {t:"Design is not for you, so stop", why:"One project rarely shows big change. Skills grow over many projects."},
       {t:"It is useful: compare them and choose one habit to practice", ok:true, why:"The comparison tells you what to work on next."},
       {t:"The lab must have saved the wrong version of the first flyer, so check the settings", why:"Similar results are normal after one unit."},
-      {t:"You should redo every lesson in this unit before going on to Unit 2", why:"Not needed. Choose one habit and keep going."}
+      {t:"You should redo every lesson in this unit before going on to Unit 2", why:"That is not needed. Choose one habit and keep going."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1646,22 +1646,22 @@ ICA.addUnit({
      {t:"Make three completely new versions from the start and print all of them", why:"Testing the current one is faster and more useful."}
    ]},
    {id:"d1u1-cp06", lesson:"d1u1-l6", level:2, q:"Which set of sketches best fits the thumbnail stage?", options:[
-     {t:"One large, shaded drawing with every detail", why:"Too detailed and too few."},
+     {t:"One large, shaded drawing with every detail", why:"It is too detailed, and there are too few sketches."},
      {t:"Eight small, rough layouts, each changing one big thing", ok:true, why:"Many quick, different ideas are what thumbnails are for."},
      {t:"Three copies of the same layout in different colors", why:"Color changes don’t create new layout ideas."},
      {t:"A finished digital file ready to send to the client for approval", why:"That is a comp."}
    ]},
    {id:"d1u1-cp07", lesson:"d1u1-l7", level:2, q:"Which comment follows the order describe, analyze, judge?", options:[
-     {t:"“It’s bad. The photo is too big and the colors are too dark. Change both of them before Friday.”", why:"Judgment first, and no reasons."},
+     {t:"“It’s bad. The photo is too big and the colors are too dark. Change both of them before Friday.”", why:"It starts with a judgment and gives no reasons."},
      {t:"“The photo fills half the page. My eye goes there before the event name. For passers-by, the name may be missed. Could it be larger?”", ok:true, why:"It describes, analyzes, then judges with a suggestion."},
-     {t:"“I love the photo! It’s the best thing on the poster, and the colors are really beautiful.”", why:"Only a feeling."},
-     {t:"“Could it be larger?”", why:"A suggestion with no description or reason."}
+     {t:"“I love the photo! It’s the best thing on the poster, and the colors are really beautiful.”", why:"It shares only a feeling."},
+     {t:"“Could it be larger?”", why:"It is a suggestion with no description or reason."}
    ]},
    {id:"d1u1-cp08", lesson:"d1u1-l8", level:2, q:"Which text color passes WCAG’s 4.5:1 minimum on a white background?", options:[
-     {t:"#999999 (light gray), about 2.8:1", why:"Too light to pass 4.5:1."},
+     {t:"#999999 (light gray), about 2.8:1", why:"It is too light to pass 4.5:1."},
      {t:"#767676 (mid gray), about 4.5:1", ok:true, why:"It just reaches the minimum for normal text."},
      {t:"#F2C200 (yellow), about 1.7:1", why:"Yellow is very light."},
-     {t:"#BBBBBB (pale gray), about 1.9:1", why:"Far too light."}
+     {t:"#BBBBBB (pale gray), about 1.9:1", why:"It is far too light: 1.9:1 is far below 4.5:1."}
    ]},
    {id:"d1u1-cp09", lesson:"d1u1-l8", level:3, q:"A gym poster shows only slim young men lifting weights, for a program “for all adults”. What is the main problem?", options:[
      {t:"The photo is too large", why:"Size isn’t the issue."},
@@ -1927,7 +1927,7 @@ ICA.addUnit({
    {id:"d1u1-q05", lesson:"d1u1-l1", level:3, q:"Two lost-cat notices have the same facts. Notice X has a flowery border and a small photo. Notice Y has “LOST CAT” in large letters, a big photo and a large phone number. Which statement is best?", options:[
      {t:"X is better because it looks friendlier and more cared for", why:"Looking cared for helps, but X hides what people need: the cat and the number."},
      {t:"Y, because passers-by can recognize the cat and call quickly", ok:true, why:"Y’s choices help the notice do its job."},
-     {t:"They are equal, because both notices give exactly the same facts", why:"Same facts, different results. How facts look changes whether they work."},
+     {t:"They are equal, because both notices give exactly the same facts", why:"The facts are the same, but the results are different. How facts look changes whether they work."},
      {t:"Neither works, because notices should only have words", why:"Photos help people recognize a lost animal."}
    ]},
    {id:"d1u1-q06", lesson:"d1u1-l1", level:1, q:"What does this unit say about drawing talent?", options:[
@@ -1959,7 +1959,7 @@ ICA.addUnit({
      {t:"Words only, in the local language, in small polite text", why:"Many members may not read it quickly."},
      {t:"A simple symbol of wiping a machine, with short words in the main languages", ok:true, why:"The symbol works fast; the words remove doubt."},
      {t:"A large photo of the gym’s logo", why:"The logo doesn’t carry the message."},
-     {t:"A long paragraph about hygiene and the reasons for the rule, so members understand it fully", why:"Too slow for a sign people glance at."}
+     {t:"A long paragraph about hygiene and the reasons for the rule, so members understand it fully", why:"That is too slow for a sign people glance at."}
    ]},
    {id:"d1u1-q11", lesson:"d1u1-l2", level:1, q:"Why do many schools now use the term “communication design”?", options:[
      {t:"Because graphic design is no longer taught at most universities", why:"It is still taught; the terms overlap."},
@@ -1987,7 +1987,7 @@ ICA.addUnit({
      {t:"Any picture of a person doing something active, such as running", why:"A picture can support a call to action, but it isn’t one."}
    ]},
    {id:"d1u1-q15", lesson:"d1u1-l3", level:2, q:"Oluwaseun’s poster says: “Book club! Join us for great books and good company!” What is the most important thing missing?", options:[
-     {t:"A picture of books", why:"Nice, but not essential."},
+     {t:"A picture of books", why:"A picture is nice, but it is not essential."},
      {t:"When and where the club meets, and how to join", ok:true, why:"Without these facts, nobody can come."},
      {t:"A longer list of the books the club has read in the past few years", why:"That is extra, not essential."},
      {t:"An exclamation mark", why:"It already has two."}
@@ -2005,7 +2005,7 @@ ICA.addUnit({
      {t:"Make the poster as small as possible, so it fits on more noticeboards around town", why:"Size doesn’t answer the language question."}
    ]},
    {id:"d1u1-q18", lesson:"d1u1-l3", level:2, q:"On a flyer, which should usually be largest?", options:[
-     {t:"The phone number for questions", why:"Important, but usually a supporting fact."},
+     {t:"The phone number for questions", why:"It is important, but it is usually a supporting fact."},
      {t:"The main message", ok:true, why:"People should get it even if they read nothing else."},
      {t:"The organizer’s logo", why:"Usually smaller; people care about the event first."},
      {t:"A decorative border", why:"Decoration shouldn’t compete with the message."}
@@ -2044,12 +2044,12 @@ ICA.addUnit({
    {id:"d1u1-q24", lesson:"d1u1-l4", level:2, q:"A friend sends: “Can you make a poster for my garage sale on Saturday?” Which question is most urgent?", options:[
      {t:"“What is the address, and what time does it start?”", ok:true, why:"Without these facts, nobody can come."},
      {t:"“What is your favorite color?”", why:"Taste comes later."},
-     {t:"“Do you want a serif or a sans-serif font?”", why:"A design decision, not a question for the client now."},
+     {t:"“Do you want a serif or a sans-serif font?”", why:"That is a design decision, not a question for the client now."},
      {t:"“Would you like a border around the poster, or would you prefer to leave the edges plain?”", why:"Decoration is not urgent."}
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u1-q25", lesson:"d1u1-l5", level:1, q:"What is iteration in design?", options:[
-     {t:"Making one design and never changing it", why:"The opposite of iteration."},
+     {t:"Making one design and never changing it", why:"That is the opposite of iteration."},
      {t:"Repeating the loop of making, testing and revising", ok:true, why:"Each round makes the design better."},
      {t:"Copying a design from another designer and changing it a little", why:"That is copying, not iteration."},
      {t:"Printing many copies of the same design", why:"That is production."}
@@ -2069,8 +2069,8 @@ ICA.addUnit({
    {id:"d1u1-q28", lesson:"d1u1-l5", level:2, q:"Why should you save version 1 before revising?", options:[
      {t:"So you can compare versions and go back if a change makes things worse", ok:true, why:"Versions show which changes helped."},
      {t:"Because the lab deletes unsaved work every hour", why:"That isn’t the reason given."},
-     {t:"Because clients always want to see version 1 first", why:"Not always. The reason is your own comparison."},
-     {t:"Because version 1 is always the best one in the end, as research has shown", why:"Not true. Later versions are usually better."}
+     {t:"Because clients always want to see version 1 first", why:"Clients don’t always want that. The reason is your own comparison."},
+     {t:"Because version 1 is always the best one in the end, as research has shown", why:"That is not true. Later versions are usually better."}
    ]},
    {id:"d1u1-q29", lesson:"d1u1-l5", level:3, q:"Fatima tests her poster. Three people remember the photo of a cake, but not the date of the bake sale. What is the best next step?", options:[
      {t:"Replace the cake photo with a bigger one", why:"That would make the photo even louder."},
@@ -2082,7 +2082,7 @@ ICA.addUnit({
      {t:"Visit or picture the place where the design will be seen", ok:true, why:"The place tells you about light, distance and competition."},
      {t:"Copy a design you like exactly", why:"Copying is not research, and it may break copyright."},
      {t:"Skip research and go straight to the final design", why:"A little research makes the rest faster."},
-     {t:"Survey a thousand people about their favorite colors before starting", why:"Far too much for a flyer, and not the right question."}
+     {t:"Survey a thousand people about their favorite colors before starting", why:"That is far too much for a flyer, and it asks the wrong question."}
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u1-q31", lesson:"d1u1-l6", level:1, q:"What is a thumbnail sketch?", options:[
@@ -2092,7 +2092,7 @@ ICA.addUnit({
      {t:"A sketch drawn with your thumb on a phone screen", why:"The name comes from its small size, not from how it is drawn."}
    ]},
    {id:"d1u1-q32", lesson:"d1u1-l6", level:2, q:"In a sketch, what does a box with an X through it usually mean?", options:[
-     {t:"Delete this part", why:"Not in layout sketches."},
+     {t:"Delete this part", why:"It doesn’t mean that in layout sketches. There, it usually means “a picture goes here”."},
      {t:"An image goes here", ok:true, why:"It shows the size and place of a picture."},
      {t:"A button", why:"A button is usually a rounded box."},
      {t:"This idea is wrong and should not be used", why:"It is a standard mark for an image area."}
@@ -2104,7 +2104,7 @@ ICA.addUnit({
      {t:"Choose the neatest one and move on to the digital version", why:"She hasn’t explored enough yet."}
    ]},
    {id:"d1u1-q34", lesson:"d1u1-l6", level:1, q:"What is a comp (comprehensive layout)?", options:[
-     {t:"A competition between several designers who all want the same job", why:"Not in this sense."},
+     {t:"A competition between several designers who all want the same job", why:"That is not what “comp” means in design. Here, a comp is a detailed layout that shows how the final piece will look."},
      {t:"A version close to the final design, shown for approval", ok:true, why:"It comes after thumbnails and roughs."},
      {t:"The first tiny sketch of an idea, made in a minute", why:"That is a thumbnail."},
      {t:"A list of the fonts and colors a design uses", why:"That isn’t what the term means."}
@@ -2141,9 +2141,9 @@ ICA.addUnit({
      {t:"Because there is never enough time left at the end of a meeting", why:"Order isn’t about time."}
    ]},
    {id:"d1u1-q40", lesson:"d1u1-l7", level:2, q:"Which suggestion is phrased best?", options:[
-     {t:"“Make the date red.”", why:"An order with no reason."},
+     {t:"“Make the date red.”", why:"It is an order with no reason."},
      {t:"“Could the date be larger? I found it last, and people need it to come.”", ok:true, why:"It gives a reason and leaves the choice with the designer."},
-     {t:"“Everything is wrong.”", why:"Not specific, and not helpful."},
+     {t:"“Everything is wrong.”", why:"It is not specific, and it doesn’t help."},
      {t:"“Use the same style as my favorite poster from last year’s summer festival.”", why:"Taste, not a reason linked to the brief."}
    ]},
    {id:"d1u1-q41", lesson:"d1u1-l7", level:3, q:"Priya receives critique: “I wasn’t sure if this event was free.” She wants to explain that the price is in the small text at the bottom. What should she do?", options:[
@@ -2160,13 +2160,13 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u1-q43", lesson:"d1u1-l8", level:1, q:"What is a dark pattern?", options:[
-     {t:"A design with a dark background and light text, used for night mode", why:"Not in this sense."},
-     {t:"A design that pushes people into choices they wouldn’t otherwise make", ok:true, why:"For example, a hidden “Cancel” and a bright “Buy”."},
+     {t:"A design with a dark background and light text, used for night mode", why:"That is not what “dark pattern” means here. A dark pattern pushes people into choices; it is not a dark color scheme."},
+     {t:"A design that pushes people into choices they wouldn’t otherwise make", ok:true, why:"One example is a hidden “Cancel” button next to a bright “Buy” button."},
      {t:"A repeating pattern printed in black ink on fabric or paper", why:"That isn’t what the term means."},
      {t:"A design for use at night", why:"That isn’t what the term means."}
    ]},
    {id:"d1u1-q44", lesson:"d1u1-l8", level:2, q:"Which large-text minimum does WCAG 2.2 give for contrast?", options:[
-     {t:"1.5:1", why:"Far too low."},
+     {t:"1.5:1", why:"That is far too low. Large text needs at least 3:1."},
      {t:"3:1", ok:true, why:"Large text (at least 18 point, or 14 point bold) needs at least 3:1."},
      {t:"4.5:1", why:"That is the minimum for normal text."},
      {t:"7:1", why:"That is a stricter level (AAA) for normal text, not the large-text minimum."}
@@ -2187,7 +2187,7 @@ ICA.addUnit({
      {t:"Designing from the start for the full range of people who might use it", ok:true, why:"It includes people with disabilities, and often helps everyone."},
      {t:"Adding a separate version for people with disabilities once the main design is finished", why:"Inclusive design starts at the beginning."},
      {t:"Including as many colors as possible", why:"That isn’t what the term means."},
-     {t:"Designing only for experts", why:"The opposite."}
+     {t:"Designing only for experts", why:"That is the opposite of inclusive design, which tries to include as many people as possible."}
    ]},
    {id:"d1u1-q48", lesson:"d1u1-l8", level:2, q:"You turn your flyer gray with a phone filter. The orange date almost disappears. What does this tell you?", options:[
      {t:"Orange is a bad color for every design", why:"Orange can work with enough contrast."},
@@ -2210,7 +2210,7 @@ ICA.addUnit({
    ]},
    {id:"d1u1-q51", lesson:"d1u1-l9", level:2, q:"Which use fits a CC BY-NC license?", options:[
      {t:"An ad for a paid online course sold by a company", why:"That is commercial; NC rules it out."},
-     {t:"A free flyer for a neighborhood cleanup, with credit", ok:true, why:"Non-commercial and credited."},
+     {t:"A free flyer for a neighborhood cleanup, with credit", ok:true, why:"The use is non-commercial, and it gives credit."},
      {t:"A T-shirt design sold in a shop", why:"Selling is commercial."},
      {t:"A free flyer for a community event, without any credit to the photographer", why:"BY requires credit."}
    ]},
@@ -2227,10 +2227,10 @@ ICA.addUnit({
      {t:"Add a credit line with the artist’s name, then use it", why:"Credit doesn’t replace checking the license."}
    ]},
    {id:"d1u1-q54", lesson:"d1u1-l9", level:2, q:"Which credit line follows TASL?", options:[
-     {t:"“Photo from the internet”", why:"No title, author, source or license."},
+     {t:"“Photo from the internet”", why:"It gives no title, author, source or license."},
      {t:"“Market stalls” by Lucía Pérez, Wikimedia Commons, CC BY 4.0", ok:true, why:"Title, author, source and license are all there."},
-     {t:"© Lucía Pérez", why:"Only the author."},
-     {t:"“Thanks to everyone who helped with this flyer and to all of our photographers”", why:"Not a credit for a specific work."}
+     {t:"© Lucía Pérez", why:"It gives only the author."},
+     {t:"“Thanks to everyone who helped with this flyer and to all of our photographers”", why:"It doesn’t credit a specific work."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u1-q55", lesson:"d1u1-l10", level:1, q:"Which is one of the five starter habits for a clearer flyer?", options:[
@@ -2248,7 +2248,7 @@ ICA.addUnit({
    {id:"d1u1-q57", lesson:"d1u1-l10", level:2, q:"In the comparison step, which sentence is analysis?", options:[
      {t:"“The final version uses two fonts.”", why:"That is a description."},
      {t:"“Because the name is three times larger, my eye goes there first.”", ok:true, why:"It explains how the design works."},
-     {t:"“The final version is better.”", why:"A judgment without reasons."},
+     {t:"“The final version is better.”", why:"That is a judgment without reasons."},
      {t:"“I spent longer on the final version, about forty minutes in total, compared with twenty.”", why:"That is about time, not how the design works."}
    ]},
    {id:"d1u1-q58", lesson:"d1u1-l10", level:3, q:"Mei’s final flyer passes the five-second test, but in the gray test the date band and its text become the same gray. What should she do?", options:[

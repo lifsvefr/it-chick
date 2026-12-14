@@ -100,7 +100,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 3", body:[
         {ex:"Reader: the office that manages my building (I have emailed them once).\nWhat they already know: my apartment number; nothing about the problem.\nWhat they need: what is wrong, since when, and when someone can come in.\nPurpose sentence: After reading this, the office will send someone to fix the bathroom fan this week.\nGenre: a short request email.\nContext: read at a desk by someone who handles many requests a day.", label:"A model situation card"},
-        "Look at the purpose sentence: it names one action. A card like this takes two minutes and can save a second email.",
+        "Look at the purpose sentence: it names one action. A card like this is quick to write and can save a second email.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Writing with words only you understand","Imagine a reader who knows less than you"],["“My reader is everyone”","Name the main reader, then check that a second reader can follow"],["Starting with the background","Start with what the reader needs, then explain"],["No clear purpose","Finish “After reading this, my reader will…” first"],["Ignoring the genre","Use the shape readers expect, or break it on purpose"]]}
       ]},
@@ -118,7 +118,7 @@ ICA.addUnit({
         {t:"The tone is too formal for coworkers", why:"The message is casual, not formal."},
         {t:"He should have written it as a numbered list with one step on each line", why:"A list wouldn’t help: the problem is the missing information."},
         {t:"He assumes the readers know which folder and what “Q3 stuff” means", ok:true, why:"New team members can’t know “the usual folder.” This is the curse of knowledge."},
-        {t:"The sentence is too long", why:"It is only nine words."}]},
+        {t:"The sentence is too long", why:"It is only eight words."}]},
       {id:"w1u1-l1-x3", after:2, type:"sort", q:"Is each person the **main reader** or a **second reader** of the text?", buckets:["Main reader","Second reader"], items:[
         {t:"The coworker you email a question to", b:0, why:"You wrote the email for this person."},
         {t:"The manager your coworker forwards the email to", b:1, why:"The manager reads it later, through someone else."},
@@ -139,27 +139,27 @@ ICA.addUnit({
         {t:"After reading this, the gym will know I have been a member for six years", why:"That may help a little, but it isn’t what she wants them to do."}]},
       {id:"w1u1-l1-x6", after:8, type:"order", q:"Put the lines of an elevator notice in a reader-first order, from top to bottom.", items:[
         {t:"ELEVATOR CLOSED ON MAY 3, 8 A.M. TO NOON", why:"The title tells residents what and when."},
-        {t:"Technicians are repairing the doors. Nobody can use the elevator during these hours.", why:"Next, the details: why, and who is affected."},
-        {t:"Please use the stairs, or plan heavy deliveries for another day.", why:"Then the action residents must take."},
+        {t:"Technicians are repairing the doors. Nobody can use the elevator during these hours.", why:"Next come the details: why it is closed and who is affected."},
+        {t:"Please use the stairs, or plan heavy deliveries for another day.", why:"Then comes the action that residents must take."},
         {t:"Questions? Ask the building office.", why:"Contact details come last, for the few who need them."}]},
       {id:"w1u1-l1-x7", after:9, type:"mcq", q:"Ingrid is writing a sign for a bakery window. People read it while they walk past. Which version fits the context best?", options:[
-        {t:"We are pleased to let our valued customers know that all of our bread is baked fresh here every morning from 7 a.m.", why:"Too long to read while walking past."},
-        {t:"Fresh bread every day from 7 a.m.", ok:true, why:"Short enough to read in passing, with the one fact people need."},
-        {t:"Bread", why:"Too short: it doesn’t say anything people don’t already expect."},
-        {t:"Ask inside about our bread, cakes, coffee, opening hours and catering for events", why:"Too many items for a quick look."}]},
+        {t:"We are pleased to let our valued customers know that all of our bread is baked fresh here every morning from 7 a.m.", why:"It is too long to read while walking past."},
+        {t:"Fresh bread every day from 7 a.m.", ok:true, why:"It is short enough to read in passing, with the one fact people need."},
+        {t:"Bread", why:"It is too short: it doesn’t say anything people don’t already expect."},
+        {t:"Ask inside about our bread, cakes, coffee, opening hours and catering for events", why:"There are too many items for a quick look."}]},
       {id:"w1u1-l1-x8", after:11, type:"spot", q:"Mateus sends this message to Nadia, who has never visited his repair shop. Tap the parts that assume she already knows something.", ask:"assumes the reader already knows", parts:[
         "Hi Nadia, ",
         {t:"the thing from last time", flag:true, why:"Which thing? Nadia can’t know what “last time” refers to."},
         " is ready. ",
-        {t:"You can pick it up", flag:false, why:"Clear: this says what she can do."},
+        {t:"You can pick it up", flag:false, why:"This is clear: it says what she can do."},
         " ",
         {t:"at the usual place", flag:true, why:"She has never been there, so there is no “usual place” for her."},
         " ",
-        {t:"on Friday after 5 p.m.", flag:false, why:"Clear and exact."},
+        {t:"on Friday after 5 p.m.", flag:false, why:"It is clear and exact."},
         ". ",
         {t:"Bring the form.", flag:true, why:"Which form? Name it."},
         " ",
-        {t:"Thanks, Mateus", flag:false, why:"A normal sign-off."}]}
+        {t:"Thanks, Mateus", flag:false, why:"This is a normal sign-off."}]}
     ],
     apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
       {t:"Write the message from your situation card", how:["Use the card from Your turn 3.","Put what your reader needs most in the first two lines.","Before you send it, read it once as the reader: what would they ask you?"]},
@@ -217,7 +217,7 @@ ICA.addUnit({
       {h:"Chat, email and everything between", body:[
         "Not all writing is far from talk. Chat messages are **[[written-conversation|written conversation]]**: typed, but quick and back-and-forth. Short lines, half sentences and emoji are normal there. The more your reader shares your situation, the more you can leave out. The less they share, the more the text must stand alone.",
         {fig:'<svg viewBox="0 0 340 120"><defs><marker id="w1u1a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><text class="s" x="10" y="20">shared situation</text><text class="s" x="330" y="20" text-anchor="end">stands alone</text><path class="d-ink" d="M14 44 H326" stroke-width="2" marker-end="url(#w1u1a2)"/><circle class="d-sage" cx="34" cy="44" r="7" stroke-width="2"/><circle class="d-sage" cx="102" cy="44" r="7" stroke-width="2"/><circle class="d-gold" cx="170" cy="44" r="7" stroke-width="2"/><circle class="d-rose" cx="238" cy="44" r="7" stroke-width="2"/><circle class="d-rose" cx="304" cy="44" r="7" stroke-width="2"/><text x="34" y="78" text-anchor="middle">Talk</text><text x="102" y="78" text-anchor="middle">Chat</text><text x="170" y="78" text-anchor="middle">Email</text><text x="238" y="78" text-anchor="middle">Notice</text><text x="304" y="78" text-anchor="middle">Report</text><text class="s" x="170" y="108" text-anchor="middle">The further right, the more the text must explain.</text></svg>', alt:"A line from shared situation on the left to stands alone on the right, with five points: talk, chat, email, notice and report.", cap:"From talk to a formal report: how much the text must explain by itself."},
-        "Written English also tends to pack more meaning into each sentence than speech. The linguist Michael Halliday described this as higher **[[lexical-density|lexical density]]**: more content words (such as nouns, main verbs and adjectives) in each clause. “Rising fuel costs caused delivery price increases” is dense. “Fuel cost more, so deliveries got more expensive” says the same with more verbs. Dense text saves space, but too much packing is hard to follow. Units 2 and 3 show how to unpack heavy sentences.",
+        "Written English also tends to pack more meaning into each sentence than speech. The linguist Michael Halliday described this as higher **[[lexical-density|lexical density]]**: more content words (such as nouns, main verbs and adjectives) in each clause. “Rising fuel costs caused delivery price increases” is dense. “Fuel cost more, so deliveries got more expensive” says the same with more verbs. Dense text saves space, but too much packing is hard to follow. Units 2 and 3 show how to make heavy sentences easier to read.",
         "To go further, {{spoken-and-written-english}} compares spoken and written grammar, and {{writing-for-the-ear}} covers the opposite job: writing words that people will hear."
       ]},
       {h:"Listen to your own writing", body:[
@@ -242,7 +242,7 @@ ICA.addUnit({
         {t:"Your face shows that you are joking", b:0, why:"Face and voice carry tone in talk."},
         {t:"You can delete a sentence and try again", b:1, why:"Writers can plan and change before anyone reads."},
         {t:"The words can be kept and read a year later", b:1, why:"Writing lasts; talk disappears unless it is recorded."},
-        {t:"You can see confusion and explain again", b:0, why:"A speaker sees the listener and can repair at once."}]},
+        {t:"You can see confusion and explain again", b:0, why:"A speaker sees the listener and can explain again at once."}]},
       {id:"w1u1-l2-x2", after:1, type:"mcq", q:"What does the **cold reader** test ask?", options:[
         {t:"Is every sentence grammatically correct and spelled the right way?", why:"Correct grammar can still leave out who, what, when and where."},
         {t:"Could a stranger act on it without asking you anything?", ok:true, why:"The cold reader has only your words, so the text must stand alone."},
@@ -256,33 +256,33 @@ ICA.addUnit({
         " in ",
         {t:"the same room as before", flag:true, why:"Which room? A new member doesn’t know “before.”"},
         ". ",
-        {t:"Please bring", flag:false, why:"A clear request."},
+        {t:"Please bring", flag:false, why:"This is a clear request."},
         " ",
         {t:"those things we discussed", flag:true, why:"Name the things."},
         ". ",
-        {t:"Thanks, Dmitri", flag:false, why:"A normal sign-off."}]},
+        {t:"Thanks, Dmitri", flag:false, why:"This is a normal sign-off."}]},
       {id:"w1u1-l2-x4", after:4, type:"mcq", q:"Tariq’s coworker writes, “Could you check my slides before Friday?” Which reply is clear and friendly without being too long?", options:[
         {t:"Ok.", why:"It answers, but it can sound cold and gives no next step."},
         {t:"Of course!!! I would absolutely love to help you with your slides, no problem at all, anything for you!!", why:"It is friendly but too much, and it still gives no time."},
         {t:"Noted.", why:"“Noted” can sound like a cold acknowledgment, not a yes."},
-        {t:"Yes, happy to. I’ll send comments by Thursday noon.", ok:true, why:"A warm yes and a clear next step."}]},
+        {t:"Yes, happy to. I’ll send comments by Thursday noon.", ok:true, why:"It gives a warm yes and a clear next step."}]},
       {id:"w1u1-l2-x5", after:4, type:"mcq", q:"Why can a one-word text such as “Fine.” sound cold?", options:[
         {t:"With no voice, the reader guesses the tone", ok:true, why:"Writing has no voice, so readers fill in the feeling themselves."},
         {t:"One-word sentences break a grammar rule", why:"One-word replies are normal in chat. The problem is tone, not grammar."},
         {t:"A period at the end shows the writer is angry", why:"A period doesn’t show anger by itself; the shortness leaves the tone open."},
         {t:"A text message must be at least two sentences long", why:"There is no such rule. Short replies can be warm."}]},
       {id:"w1u1-l2-x6", after:7, type:"order", q:"Put these from **most like talk** to **most like a formal document**.", items:[
-        {t:"A voice call with a friend", why:"Real-time talk: voice, questions and shared situation."},
-        {t:"A chat with a group of friends", why:"Written conversation: quick, short and back-and-forth."},
+        {t:"A voice call with a friend", why:"This is real-time talk, with a voice, questions and a shared situation."},
+        {t:"A chat with a group of friends", why:"This is written conversation. It is quick, short and back-and-forth."},
         {t:"An email to a company you have never contacted", why:"It must explain itself, and it is more formal."},
-        {t:"A printed yearly report", why:"Read by many people, long after it was written, so it must stand alone completely."}]},
+        {t:"A printed yearly report", why:"Many people read it long after it was written, so it must stand alone completely."}]},
       {id:"w1u1-l2-x7", after:7, type:"mcq", q:"Which sentence has the **highest lexical density** (the most content words packed into one clause)?", options:[
-        {t:"It rained very hard, so a lot of the roads were closed.", why:"Two clauses with verbs and small words: less dense."},
+        {t:"It rained very hard, so a lot of the roads were closed.", why:"It has two clauses with verbs and small words, so it is less dense."},
         {t:"Heavy rainfall caused widespread road closures.", ok:true, why:"One clause holds six content words, mostly nouns and adjectives. That is typical of dense written style."},
-        {t:"When it rains hard, the roads near the river close.", why:"Two clauses, and many small words between the content words."},
-        {t:"The roads were closed because there was a lot of rain.", why:"Two clauses with many small words: less dense."}]},
+        {t:"When it rains hard, the roads near the river close.", why:"It has two clauses and many small words between the content words."},
+        {t:"The roads were closed because there was a lot of rain.", why:"It has two clauses and many small words, so it is less dense."}]},
       {id:"w1u1-l2-x8", after:9, type:"match", q:"Match each mistake to a better choice.", pairs:[
-        ["Replying “No.” to an invitation","Add a reason or another time","A reason and a next step stop it sounding cold."],
+        ["Replying “No.” to an invitation","Add a reason or another time","A reason and a next step stop it from sounding cold."],
         ["Writing “the usual place” to a new member","Name the place","A new reader doesn’t know what is “usual.”"],
         ["Typing a voice message word for word","Add the facts and cut the fillers","Writing must give what the shared situation gave."],
         ["Writing a group chat like a formal report","Make it short and friendly","Match the channel and the relationship."]]}
@@ -309,7 +309,7 @@ ICA.addUnit({
         "The stages still help, because each one asks a different question. Mixing them up makes writing slow. If you fix commas while you are still finding ideas, you polish sentences that you may later delete."
       ]},
       {h:"Plan", body:[
-        "**[[prewriting|Prewriting]]**, or planning, is everything before the first sentence: the writing situation from lesson 1, gathering ideas (lesson 4) and choosing an order.",
+        "**[[prewriting|Prewriting]]** means planning. It is everything you do before the first sentence: thinking about the writing situation (lesson 1), gathering ideas (lesson 4) and choosing an order.",
         "For a short message, planning takes ten seconds in your head. For a report, it can take an hour on paper. Either way, a few lines are often enough:",
         {ex:"Reader: Ms. Osei, my son’s teacher (we have met once).\nPurpose: she agrees to a short meeting next week.\nPoints: 1) the request, 2) the reason (he finds the new math homework very hard), 3) two times I can come.\nOrder: request first, then reason, then times, then thanks.", label:"A plan in four lines", mono:true},
         "Plans change. If you find a better order while drafting, use it. The plan is there to help you start, not to control you."
@@ -337,8 +337,8 @@ ICA.addUnit({
         "It is rough, and that is fine. The request comes first, and the square brackets show what to check later."
       ]},
       {h:"Revise", body:[
-        "**[[revising|Revising]]** means looking again at the whole text. Does it do its purpose for its reader? Is anything missing, extra, or in the wrong order? Writing centers often call these **[[higher-order-concerns|higher-order concerns]]**: the big things that decide whether a text works at all.",
-        "Revising is where experienced writers spend much of their effort. In a 1980 study of revision, Nancy Sommers reported that the student writers she studied mostly changed single words, while the experienced adult writers made changes at every level: they also added, cut and moved whole ideas.",
+        "**[[revising|Revising]]** means looking again at the whole text. Does it do its job for its reader? Is anything missing, extra, or in the wrong order? Writing centers often call these **[[higher-order-concerns|higher-order concerns]]**: the big things that decide whether a text works at all.",
+        "Revising is where experienced writers spend much of their effort. In a 1980 study of revision, Nancy Sommers reported that the student writers she studied mostly changed single words. In her study, the experienced adult writers made changes at every level: they also added, cut and moved whole ideas.",
         {tip:"Take a break between drafting and revising, even ten minutes. A little distance helps you read the text as a stranger would."}
       ]},
       {h:"Edit, proofread and share", body:[
@@ -355,7 +355,7 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 3", body:[
         {ex:"Subject: Next week’s team meeting moves to Thursday, 2 p.m.\n\nHi everyone,\n\nNext week only, our team meeting moves from Tuesday at 10 a.m. to Thursday at 2 p.m. We’ll meet in the small room on the third floor, at the end of the hallway next to the kitchen.\n\nThe conference room is booked for a training session that day.\n\nPlease reply to let me know if you can come.\n\nThanks,\nDana", label:"Model answer to Your turn 3"},
-        "The original had about 220 words; the model has about 70, with every fact kept. Pass 1 moved the new day, time and place to the subject line and the first two sentences, put the reason after them, and cut lines like “after careful consideration of the various options.” Pass 2 replaced phrases such as “due to the fact that” and “in order to” and split the long sentences.",
+        "The original had about 220 words; the model has about 70, with every fact kept. Pass 1 moved the new day, time and place to the subject line and the first two sentences. It put the reason after them and cut lines like “after careful consideration of the various options.” Pass 2 replaced phrases such as “due to the fact that” and “in order to” and split the long sentences.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Fixing commas while you are still finding ideas","Get the ideas down first; fix small things last"],["Treating the first draft as the final text","Plan time to revise, even for short texts"],["Revising only words, never the order or content","Ask first: does the whole text do its job?"],["Skipping the final check","Read once as the reader; check names, dates and attachments"]]}
       ]},
@@ -382,11 +382,11 @@ ICA.addUnit({
         {t:"He spent too much time planning", why:"A messy draft doesn’t show that. Rough drafts are normal."},
         {t:"It is a normal first draft, and now he can revise it", ok:true, why:"First drafts are meant to be rough; their job is to exist."}]},
       {id:"w1u1-l3-x4", after:7, type:"sort", q:"Is each problem a **higher-order** concern (fix while revising) or a **lower-order** concern (fix while editing and proofreading)?", buckets:["Higher-order","Lower-order"], items:[
-        {t:"The main request is hidden in the last paragraph", b:0, why:"Order and purpose are big things: revise."},
+        {t:"The main request is hidden in the last paragraph", b:0, why:"Order and purpose are big things, so you fix them while revising."},
         {t:"One paragraph repeats the one before it", b:0, why:"Cutting repeated content is revising."},
         {t:"The reader’s question is never answered", b:0, why:"Missing content means the text doesn’t do its job."},
-        {t:"“Recieve” is misspelled", b:1, why:"A spelling error: proofreading."},
-        {t:"A comma is missing after the greeting", b:1, why:"Punctuation: proofreading."},
+        {t:"“Recieve” is misspelled", b:1, why:"It is a spelling error, so you fix it while proofreading."},
+        {t:"A comma is missing after the greeting", b:1, why:"Punctuation is checked while proofreading."},
         {t:"One sentence is 40 words long", b:1, why:"Sentence length is editing."}]},
       {id:"w1u1-l3-x5", after:6, type:"mcq", q:"In Nancy Sommers’s 1980 study, how did the experienced adult writers revise, compared with the students?", options:[
         {t:"They mostly changed single words", why:"That was what the student writers mostly did."},
@@ -399,10 +399,10 @@ ICA.addUnit({
         {t:"The font and layout", why:"Layout doesn’t fix a missing answer."},
         {t:"The length of every sentence", why:"That is editing, and it comes after the big problem."}]},
       {id:"w1u1-l3-x7", after:7, type:"match", q:"Match each job to the amount of process it needs.", pairs:[
-        ["A chat message to a friend","A few seconds, mostly in your head","Low stakes and a reader who shares your situation."],
+        ["A chat message to a friend","A few seconds, mostly in your head","The stakes are low, and the reader shares your situation."],
         ["An email to a company","Plan in your head, reread once","A stranger reads it, so one careful read helps."],
-        ["A notice for 40 apartments","Draft, then ask one person to read it","Many readers, and mistakes are costly."],
-        ["A job application","Every stage, with breaks between drafts","High stakes: it deserves the full process."]]},
+        ["A notice for 40 apartments","Draft, then ask one person to read it","There are many readers, and mistakes are costly."],
+        ["A job application","Every stage, with breaks between drafts","The stakes are high, so it deserves the full process."]]},
       {id:"w1u1-l3-x8", after:9, type:"spot", q:"Which parts of this sentence, based on Dana’s email, could you cut or shorten without losing a fact?", ask:"can be cut or shortened", parts:[
         {t:"I am writing this email in order to inform you all that", flag:true, why:"The reader knows it is an email. Start with the news."},
         " ",
@@ -410,7 +410,7 @@ ICA.addUnit({
         " ",
         {t:"the conference room is booked", flag:false, why:"This is the reason: a fact to keep."},
         ", ",
-        {t:"the meeting will be on Thursday at 2 p.m.", flag:false, why:"The main fact. Keep it, and move it first."},
+        {t:"the meeting will be on Thursday at 2 p.m.", flag:false, why:"This is the main fact. Keep it, and move it to the start."},
         " ",
         {t:"instead of on Tuesday at 10 a.m.", flag:false, why:"Readers need the old time to know what changed."}]}
     ],
@@ -426,18 +426,18 @@ ICA.addUnit({
     id:"w1u1-l4", title:"Getting started and keeping going", minutes:60,
     goals:["Find the cause when you are stuck, and choose a fix that matches it","Use freewriting, lists and the journalists’ questions to find ideas","Plan a small, regular writing routine"],
     hook:{q:"Oluwaseun needs to write a 300-word post for his running club’s newsletter. He has looked at the empty screen for 20 minutes. What is most likely to help first?", options:["Waiting until he feels inspired and the words come easily","Writing about the topic for five minutes without stopping","Reading ten other club newsletters first for ideas"], answer:1,
-      reveal:"**Writing anything for five minutes without stopping.** This is called freewriting. It helps because it separates finding ideas from judging them. Reading a few examples can help too, but reading ten can become a way to put off starting. Waiting for inspiration usually means more waiting."},
+      reveal:"**Writing about the topic for five minutes without stopping.** This is called freewriting. It helps because it separates finding ideas from judging them. Reading a few examples can help too, but reading ten can become a way to put off starting. Waiting for inspiration usually means more waiting."},
     learn:[
       {h:"Why the blank page is hard", body:[
-        {lead:"Everyone gets stuck sometimes, including professional writers. Being stuck usually has an ordinary cause."},
+        {lead:"Every writer gets stuck sometimes, even people who write for a living. There is usually a simple reason."},
         {list:["**The bar is too high.** You want the first sentence to be perfect, so you write nothing.","**The purpose isn’t clear.** You don’t yet know what the text should do (lesson 1).","**The task feels too big.** “Write the report” is hard to start; “list the three findings” is easy.","**You don’t have enough material.** You need facts, examples or ideas first.","**You are tired or distracted.** Energy matters too."]},
-        "When someone can’t write for a long time, though they want to, people call it **[[writers-block|writer’s block]]**. Most everyday stuck moments are shorter than that, and the fix depends on the cause. This lesson gives you ways to start, ways to get unstuck, and habits that make starting easier."
+        "When someone wants to write but can’t for a long time, people call it **[[writers-block|writer’s block]]**. Most everyday stuck moments are shorter than that, and the fix depends on the cause. This lesson gives you ways to start, ways to get unstuck, and habits that make starting easier."
       ]},
       {h:"Freewriting", body:[
         "**[[freewriting|Freewriting]]** means writing without stopping for a set time, often five or ten minutes. You don’t fix, delete or judge. If you get stuck, you write “I don’t know what to say” until something comes. The writing teacher Peter Elbow made the method popular in the 1970s.",
         "In **[[focused-freewriting|focused freewriting]]**, you stay on one topic or question. Afterwards, you read what you wrote, mark the best sentence or idea, and start your real draft from there.",
-        {ex:"bus station. noisy. what else. the smell of diesel and fried dough, there’s a man who sells fried dough by gate 4 every morning, he shouts the price in two languages. the clock is always five minutes fast and everyone knows it. I don’t know what else. people sleep on their bags. the announcements echo so you can’t hear the platform number, you have to watch the board. → best line: the clock is always five minutes fast and everyone knows it.", label:"A five-minute freewrite (messy on purpose)"},
-        "Most of this freewrite won’t go into the final text, and that is fine. It found three exact details (the fried dough, the fast clock, the echo) that a first draft written from a blank page may never have found.",
+        {ex:"bus station. noisy. what else. the smell of diesel and fried dough, there’s a man who sells fried dough by gate 4 every morning, he shouts the price in two languages. the clock is always five minutes fast and everyone knows it. I don’t know what else. people sleep on their bags. the announcements echo so you can’t hear the platform number, you have to watch the board. Best line: the clock is always five minutes fast and everyone knows it.", label:"A five-minute freewrite (messy on purpose)"},
+        "Most of this freewrite won’t go into the final text, and that is fine. It found three exact details (the fried dough, the fast clock, the echo) that a first draft written from a blank page might never find.",
         {fig:'<svg viewBox="0 0 340 196"><rect class="d-sage" x="6" y="8" width="160" height="86" rx="10" stroke-width="2"/><text x="86" y="36" text-anchor="middle" font-weight="bold">Freewrite</text><text class="s" x="86" y="58" text-anchor="middle">write without</text><text class="s" x="86" y="76" text-anchor="middle">stopping</text><rect class="d-gold" x="174" y="8" width="160" height="86" rx="10" stroke-width="2"/><text x="254" y="36" text-anchor="middle" font-weight="bold">List</text><text class="s" x="254" y="58" text-anchor="middle">every idea,</text><text class="s" x="254" y="76" text-anchor="middle">one per line</text><rect class="d-rose" x="6" y="102" width="160" height="86" rx="10" stroke-width="2"/><text x="86" y="130" text-anchor="middle" font-weight="bold">Ask</text><text class="s" x="86" y="152" text-anchor="middle">who, what, when,</text><text class="s" x="86" y="170" text-anchor="middle">where, why, how</text><rect class="d-lup" x="174" y="102" width="160" height="86" rx="10" stroke-width="2"/><text x="254" y="130" text-anchor="middle" font-weight="bold">Map</text><text class="s" x="254" y="152" text-anchor="middle">topic in the middle,</text><text class="s" x="254" y="170" text-anchor="middle">ideas on branches</text></svg>', alt:"Four boxes: Freewrite (write without stopping), List (every idea, one per line), Ask (who, what, when, where, why, how), Map (topic in the middle, ideas on branches).", cap:"Four ways to find ideas before you draft."}
       ]},
       {h:"Five minutes, no stopping", body:[
@@ -447,7 +447,7 @@ ICA.addUnit({
         "What other learners often notice is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        "**What learners often notice in Your turn 1:** the first minute is the hardest. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details. After that, details appear that you had forgotten: a sound, a smell, a person who is always there. Many people find that their best sentence comes in the last two minutes. If you wrote less than you hoped, that is normal too; the habit gets easier with practice."
+        "**What learners often notice in Your turn 1:** the first minute is the hardest. After that, details appear that you had forgotten: a sound, a smell, a person who is always there. Many people find that their best sentence comes in the last two minutes. If you wrote less than you hoped, that is normal too; the habit gets easier with practice. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details."
       ]},
       {h:"More ways in", body:[
         "Freewriting is one way in. Here are others:",
@@ -463,14 +463,14 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 2, then getting unstuck", body:[
         {ex:"Who: anyone in the neighborhood; run by the neighborhood group (with the laundromat owner’s OK).\nWhat: a free book exchange shelf.\nWhen: from the 1st of next month; every day, 7 a.m. to 10 p.m.\nWhere: the laundromat on Pine Street.\nWhy: ? (to share books, meet neighbors? ask the group)\nHow: leave a book you’ve finished, take one you want. Books in good condition only. ? (Are there limits? Children’s books?)", label:"Model answer to Your turn 2", mono:true},
-        "The “?” marks are useful: they show what to ask before you write. Notice that “why” is missing from the facts. Readers often want a reason, so it is worth finding.",
+        "The “?” marks are useful: they show what to ask before you write. Notice that “why” is missing from the facts. Readers often want a reason, so try to find it.",
         "When you are stuck in the middle of a text, match the fix to the cause:",
-        {table:[["If…","Try…"],["The first sentence must be perfect","Write a bad first sentence on purpose. Fix it later."],["You don’t know what you think","Freewrite, or explain it aloud."],["The task is too big","Write one small part: one paragraph, or for 15 minutes."],["You don’t have enough material","Stop and gather: notes, examples, a quick check of the facts."],["You keep rewriting the opening","Type [opening here] and start with the part you know best."],["You are tired","Stop. Write the next step as a note for tomorrow."]]}
+        {table:[["If…","Try…"],["The first sentence must be perfect","Write a bad first sentence on purpose. Fix it later."],["You don’t know what you think","Freewrite, or explain it aloud."],["The task is too big","Write one small part, such as one paragraph, or write for 15 minutes."],["You don’t have enough material","Stop and gather notes and examples, and check the facts."],["You keep rewriting the opening","Type [opening here] and start with the part you know best."],["You are tired","Stop. Write the next step as a note for tomorrow."]]}
       ]},
       {h:"Habits and routines", body:[
         "Starting is easier when it is a habit. A **[[writing-routine|writing routine]]** is a plan for when, where and how long you write.",
-        "The psychologist Robert Boice studied new university teachers in the 1980s and 1990s. He reported that those who wrote in brief, regular sessions produced more writing and felt less depressed. Others waited for big blocks of free time, then wrote for many hours at once. He called those long sessions **[[binge-writing|binge writing]]**. Later studies of academic writers, such as Helen Sword’s interviews and surveys, suggest that successful writers use many different routines, and not all write every day. A regular habit seems to matter more than one exact schedule.",
-        {list:["**Choose a time you can protect,** even a short one.","**Set a small goal:** 15 minutes, or 100 words.","**Stop where the next step is easy,** and note that step for next time.","**Keep a simple record** of the date and the minutes or words."]},
+        "The psychologist Robert Boice studied new university teachers in the 1980s and 1990s. Some of them wrote in brief, regular sessions. Others waited for big blocks of free time, then wrote for many hours at once. Boice called those long sessions **[[binge-writing|binge writing]]**. He reported that the teachers who wrote in brief, regular sessions produced more writing and felt less depressed. Later studies of academic writers, such as Helen Sword’s interviews and surveys, suggest that successful writers use many different routines, and not all write every day. A regular habit seems to matter more than one exact schedule.",
+        {list:["**Choose a time you can protect,** even a short one.","**Set a small goal:** 15 minutes, or 100 words.","**Stop where the next step is easy,** and note that step for next time.","**Keep a simple record** of the date and how many minutes or words you wrote."]},
         {ex:"When I finish breakfast on weekdays, I will write for 15 minutes at the kitchen table before I look at my phone.", label:"A routine in one sentence"},
         "A sentence like this names a trigger (“when I finish breakfast”), a place, a length and a rule. It is easier to keep than “I will write more.”"
       ]},
@@ -492,7 +492,7 @@ ICA.addUnit({
     ],
     try:[
       {id:"w1u1-l4-x1", after:0, type:"match", q:"Match each reason for being stuck to what it sounds like.", pairs:[
-        ["The bar is too high","“My first sentence has to be perfect.”","Perfectionism stops the first word."],
+        ["The bar is too high","“My first sentence has to be perfect.”","Wanting perfection stops you from writing the first word."],
         ["The purpose isn’t clear","“I don’t know what this text is for.”","Without a purpose, you don’t know what to write first."],
         ["The task feels too big","“I have to write the whole report.”","Big tasks are hard to start; small parts are easy."],
         ["Not enough material","“I don’t have any examples yet.”","You need ideas or facts before you can draft."]]},
@@ -505,12 +505,12 @@ ICA.addUnit({
         {t:"A five-minute freewrite", b:0, why:"Freewriting is for finding ideas."},
         {t:"A mind map with branches", b:0, why:"Maps help you find and connect ideas."},
         {t:"Answering who, what, when, where, why and how", b:0, why:"The questions find what a reader needs."},
-        {t:"Checking names and dates", b:1, why:"That is proofreading, near the end."},
+        {t:"Checking names and dates", b:1, why:"That is proofreading, which comes near the end."},
         {t:"Shortening a 40-word sentence", b:1, why:"That is editing."},
         {t:"Correcting typos", b:1, why:"That is proofreading."}]},
       {id:"w1u1-l4-x4", after:6, type:"mcq", q:"Yusuf’s draft post says: “Book swap starts this weekend, come along!” Which journalists’ question does a reader most need answered next?", options:[
-        {t:"Who started the idea?", why:"Nice to know, but readers can join without it."},
-        {t:"Why do people like books?", why:"Not needed to take part."},
+        {t:"Who started the idea?", why:"It is nice to know, but readers can join without it."},
+        {t:"Why do people like books?", why:"People can take part without knowing this."},
         {t:"Where is it?", ok:true, why:"Without a place, nobody can come along."},
         {t:"How old is the shelf?", why:"Readers don’t need this."}]},
       {id:"w1u1-l4-x5", after:6, type:"mcq", q:"Lucía keeps rewriting the first paragraph of her report and never gets past it. Which fix matches the cause?", options:[
@@ -524,8 +524,8 @@ ICA.addUnit({
         {t:"Writing only when inspired gave the best results", why:"That was not his finding."},
         {t:"Writing at night was more productive than writing in the morning", why:"His point was about regular, brief sessions, not the time of day."}]},
       {id:"w1u1-l4-x7", after:7, type:"mcq", q:"Which routine is most likely to last?", options:[
-        {t:"I will become a better writer this year.", why:"A wish, not a plan: no time, place or length."},
-        {t:"I will write for two hours every single day, starting from tomorrow.", why:"Too big to keep on a bad day."},
+        {t:"I will become a better writer this year.", why:"This is a wish, not a plan. It has no time, place or length."},
+        {t:"I will write for two hours every single day, starting from tomorrow.", why:"It is too big to keep on a bad day."},
         {t:"I will write more when I have free time.", why:"Free time rarely appears by itself."},
         {t:"After lunch on Saturdays, I will write for 20 minutes at my desk.", ok:true, why:"It has a trigger, a time, a length and a place, and it is small enough to keep."}]}
     ],
@@ -552,7 +552,7 @@ ICA.addUnit({
         "Here is how one learner, Aroha, changed her piece about a weekend market. These are short extracts, not the full 200 words.",
         {ex:"The market near my house is a very nice place. There are a lot of things there and many people go there. It is very busy and noisy but I like it. You can buy many things like food and clothes. It is open on weekends. It is my favorite place in the city because it is very special for me.", label:"Before (extract)"},
         {ex:"Every Saturday from 6 a.m., the parking lot behind the train station turns into a market. By eight, you have to turn sideways to pass between the stalls. On the left, an older man sells ten kinds of chili, each in its own basket. On the right, a family fries banana fritters and sells them in paper cones. Under all the voices, you can still hear the trains. Go early, bring cash, and eat a fritter while it is hot.", label:"After (extract)"},
-        {list:["**Reader:** Aroha named one, a friend visiting the city for the first time. So the after version ends with advice.","**Details:** “a lot of things” became chili in baskets and fritters in paper cones. The reader can see them.","**Order:** she walks the reader in: when, then where, then left and right, then a sound.","**Length:** the after version is only a little longer. It uses its words better."]},
+        {list:["**Reader:** Aroha named one, a friend visiting the city for the first time. So the after version ends with advice.","**Details:** “a lot of things” became chili in baskets and fritters in paper cones. The reader can see them.","**Order:** she walks the reader in. First comes the time, then the place, then the stalls on the left and right, and last a sound.","**Length:** the after version is only a little longer. It uses its words better."]},
         "The before version is not wrong. Its sentences are clear. But it tells the reader that the place is “nice” and “special” without showing why, so a stranger can’t picture it."
       ]},
       {h:"Plan your piece", body:[
@@ -584,8 +584,8 @@ ICA.addUnit({
       ]},
       {h:"Check Your turn 3", body:[
         {ex:"In my first version, I said the park was “beautiful” and “relaxing” four times, and I wrote it for nobody in particular.\nIn my new version, I wrote for a cousin who is visiting, and I walked her from the gate to the lake, with the ducks and the old man who feeds them every morning.\nNext time I write, I will freewrite before I draft, because that is where my best details came from.", label:"A model reflection"},
-        "A useful reflection names something specific, in both versions, and one thing to keep doing. “It’s better now” is true, but it doesn’t help you next time.",
-        "Keep your routine from lesson 4 going. Unit 2 starts with the smallest unit of writing that a reader feels: the sentence."
+        "A useful reflection names one specific thing in each version and one thing to keep doing. “It’s better now” is true, but it doesn’t help you next time.",
+        "Keep your routine from lesson 4 going. Unit 2 moves to the sentence: how to write sentences that a reader can follow the first time."
       ]},
       {h:"Key words from this unit", body:[
         {terms:["writing-situation","stand-alone-text","writing-process","freewriting"]}
@@ -594,18 +594,18 @@ ICA.addUnit({
     try:[
       {id:"w1u1-l5-x1", after:1, type:"mcq", q:"Which sentence gives a reader the most exact picture of a place?", options:[
         {t:"The café is a lovely, cozy place where lots of people like to go and relax.", why:"“Lovely” and “cozy” are opinions; the reader still can’t see anything."},
-        {t:"The café has six tables and a window seat where a gray cat sleeps.", ok:true, why:"Six tables, a window seat and a sleeping cat: a stranger can picture them."},
-        {t:"The café is one of the most popular places in the whole area.", why:"A claim, not a detail the reader can see."},
+        {t:"The café has six tables and a window seat where a gray cat sleeps.", ok:true, why:"A stranger can picture six tables, a window seat and a sleeping cat."},
+        {t:"The café is one of the most popular places in the whole area.", why:"It is a claim, not a detail the reader can see."},
         {t:"The café is a really special place that is important to me.", why:"It tells the reader how to feel, but doesn’t show why."}]},
       {id:"w1u1-l5-x2", after:1, type:"spot", q:"Tap the parts of this “before” text that tell the reader something without showing it.", ask:"tells without showing", parts:[
         "The market is ",
         {t:"a very nice place", flag:true, why:"Nice how? The reader can’t picture “nice.”"},
         ". ",
-        {t:"Many people go there", flag:true, why:"Vague: what do they do there? How crowded is it?"},
+        {t:"Many people go there", flag:true, why:"It is vague: what do they do there? How crowded is it?"},
         ". ",
-        {t:"It is open on weekends", flag:false, why:"A plain, useful fact."},
+        {t:"It is open on weekends", flag:false, why:"This is a plain, useful fact."},
         ". You can buy ",
-        {t:"food and clothes", flag:false, why:"Fairly general, but these are real facts the reader can use."},
+        {t:"food and clothes", flag:false, why:"These are fairly general, but they are real facts the reader can use."},
         ". It is ",
         {t:"very special for me", flag:true, why:"Why is it special? Show the reason with a detail."},
         "."]},
@@ -614,7 +614,7 @@ ICA.addUnit({
         {t:"Find details with a freewrite or a list", why:"Gather material before you choose an order."},
         {t:"Choose an order: walk through, time of day, or wide to close", why:"Order the details you found."},
         {t:"Draft fast from your plan", why:"Get it all down without stopping."},
-        {t:"Revise the whole piece, then edit and proofread", why:"Big changes first, small fixes last."}]},
+        {t:"Revise the whole piece, then edit and proofread", why:"Make big changes first and small fixes last."}]},
       {id:"w1u1-l5-x4", after:3, type:"match", q:"Match each opening to the order it uses.", pairs:[
         ["“From the gate, the path turns left past the pond…”","Walk through","It moves through the space like a visitor."],
         ["“At 6 a.m. the first vans arrive. By noon…”","Time of day","It moves through the hours."],
@@ -625,10 +625,10 @@ ICA.addUnit({
         {t:"Choose the one with the lower readability grade, because a lower grade is clearer", why:"A formula counts sentence and word length; it can’t see details or order."},
         {t:"Choose the one that took longer to write", why:"Time spent doesn’t show how well the text works."}]},
       {id:"w1u1-l5-x6", after:6, type:"mcq", q:"Which reflection sentence will help a writer most next time?", options:[
-        {t:"My second version is better than my first one.", why:"True, perhaps, but it doesn’t say what to repeat."},
-        {t:"I liked writing the second version much more than I liked writing the first.", why:"A feeling, not a lesson for next time."},
+        {t:"My second version is better than my first one.", why:"It is true, perhaps, but it doesn’t say what to repeat."},
+        {t:"I liked writing the second version much more than I liked writing the first.", why:"It states a feeling, not a lesson for next time."},
         {t:"I will freewrite before I draft, because my best details came from it.", ok:true, why:"It names one specific action and the reason for it."},
-        {t:"I think I need to practice writing a lot more often.", why:"Too general to act on."}]}
+        {t:"I think I need to practice writing a lot more often.", why:"It is too general to act on."}]}
     ],
     apply:{intro:"Use the whole process on a real piece this week. You can come back to the lesson later.", tasks:[
       {t:"Describe a place for a real reader", how:["Is there someone who needs to find or picture a place you know: a visitor, a new coworker, a relative?","Write them a short description or directions, using one order: walk through, time of day, or wide to close.","Check: could they find it or picture it without asking you?"]},
@@ -650,12 +650,12 @@ ICA.addUnit({
       {t:"Make the message longer with background", why:"Background comes after what readers need."},
       {t:"Name the thing that was fixed", ok:true, why:"Many readers don’t know which “thing” he means. Name it for the reader who knows least."}]},
     {id:"w1u1-q03", lesson:"w1u1-l1", level:1, q:"What is the **curse of knowledge**?", options:[
-      {t:"Knowing so many words that choosing the right one becomes hard", why:"That isn’t the meaning."},
+      {t:"Knowing too many words to choose the right one", why:"That isn’t the meaning."},
       {t:"Forgetting what you once knew", why:"It is the opposite: you can’t forget what you know when you imagine a reader."},
       {t:"Finding it hard to imagine not knowing something you know", ok:true, why:"So you expect readers to understand more than they do."},
       {t:"Being blamed for knowing a secret", why:"That isn’t what the term means."}]},
     {id:"w1u1-q04", lesson:"w1u1-l1", level:2, q:"Which purpose sentence will help a writer most?", options:[
-      {t:"After reading this, my landlord will know about the problems with my apartment", why:"Too vague: which problem, and what should the landlord do?"},
+      {t:"After reading this, my landlord will know about the problems with my apartment", why:"It is too vague: which problem, and what should the landlord do?"},
       {t:"After reading this, my landlord will send someone to fix the heater by Friday", ok:true, why:"One clear action and a deadline: the writer knows what to put first."},
       {t:"After reading this, my landlord will understand me", why:"Understanding what? It names no action."},
       {t:"After reading this, my landlord will read my whole email", why:"Reading the email isn’t the goal; acting on it is."}]},
@@ -671,7 +671,7 @@ ICA.addUnit({
       {t:"Explain project names so the finance team can follow too", ok:true, why:"Plan for the second reader as well as the main one."}]},
     {id:"w1u1-q07", lesson:"w1u1-l1", level:2, q:"A notice will be read by people walking past a shop window. Which context problem matters most?", options:[
       {t:"Readers have only a few seconds", ok:true, why:"So the notice needs very few words, with the main fact first."},
-      {t:"Readers will want to print it", why:"Unlikely for a window notice."},
+      {t:"Readers will want to print it", why:"That is unlikely for a window notice."},
       {t:"Readers will read it many times slowly", why:"People walking past read quickly, once."},
       {t:"Readers will reply by email", why:"That isn’t the main problem for a window notice."}]},
     {id:"w1u1-q08", lesson:"w1u1-l1", level:3, q:"A building notice starts with three sentences about the history of the plumbing. The water stop date is in the last line. What is the main problem?", options:[
@@ -681,7 +681,7 @@ ICA.addUnit({
       {t:"The notice mentions plumbing", why:"Mentioning the reason is fine, briefly, after the main facts."}]},
 
     {id:"w1u1-q09", lesson:"w1u1-l2", level:1, q:"Which is something a **listener** has but a **reader** doesn’t?", options:[
-      {t:"The chance to go back and check a number they missed the first time", why:"That is something a reader has."},
+      {t:"The chance to go back and check a number", why:"That is something a reader has."},
       {t:"Time to read at their own speed", why:"Readers have this; listeners don’t."},
       {t:"The speaker’s voice and face, which show feeling", ok:true, why:"In writing, the words must carry the feeling alone."},
       {t:"A copy they can keep", why:"Writing gives readers a copy; talk doesn’t, unless it is recorded."}]},
@@ -704,20 +704,20 @@ ICA.addUnit({
       {t:"More content words (such as nouns and main verbs) in each clause", ok:true, why:"Written English is often denser than speech."},
       {t:"More pages in a document", why:"Length isn’t density."},
       {t:"More spelling mistakes", why:"Lexical density isn’t about errors."},
-      {t:"More pauses and stops when you read the whole text aloud to a listener", why:"That is not the definition."}]},
+      {t:"More pauses when you read it aloud", why:"That is not the definition."}]},
     {id:"w1u1-q14", lesson:"w1u1-l2", level:2, q:"Which sentence is easier to follow because it is less dense?", options:[
       {t:"Staff shortage-related service delays increased complaint numbers.", why:"Six nouns are packed into one clause."},
-      {t:"Complaint increases resulted from staff shortage service delays.", why:"Still packed with nouns."},
+      {t:"Complaint increases resulted from staff shortage service delays.", why:"It is still packed with nouns."},
       {t:"Service delay complaint increases followed staff shortages.", why:"A long chain of nouns is hard to follow."},
-      {t:"We had fewer staff, so service slowed and complaints rose.", ok:true, why:"Verbs and short clauses unpack the meaning."}]},
+      {t:"We had fewer staff, so service slowed and complaints rose.", ok:true, why:"Verbs and short clauses spread the meaning out, so it is easy to follow."}]},
     {id:"w1u1-q15", lesson:"w1u1-l2", level:3, q:"Wen listens to her text read aloud. When she hears “I met them at the place after the thing,” she realizes a stranger couldn’t follow it. What does this show?", options:[
       {t:"The sentence needs more commas", why:"Commas won’t help. The words themselves are the problem: they need shared knowledge."},
       {t:"The sentence relies on knowledge the reader doesn’t have", ok:true, why:"“The place” and “the thing” work only for someone who was there."},
       {t:"The sentence is too long", why:"It is short. The problem is vague words."},
-      {t:"She should replace her everyday words with more formal, official ones", why:"Exact words, not formal ones, would fix it."}]},
+      {t:"She should use more formal words", why:"Exact words, not formal ones, would fix it."}]},
     {id:"w1u1-q16", lesson:"w1u1-l2", level:2, q:"Which message is best for a busy group chat of neighbors?", options:[
       {t:"“Good morning, everyone. I hope you are all well. I am writing to let you know that I noticed something this morning that may affect some of you.”", why:"The point is hidden; many people will scroll past."},
-      {t:"“Gate.”", why:"Too short: which gate, and what about it?"},
+      {t:"“Gate.”", why:"It is too short. Which gate, and what about it?"},
       {t:"“Please see the attached report about the gate.”", why:"A report is too much for a quick chat."},
       {t:"“Heads up: the gate on Oak Lane is stuck open this morning. I’ve called the repair line.”", ok:true, why:"The point comes first, and it is short enough for a chat."}]},
 
@@ -732,7 +732,7 @@ ICA.addUnit({
       {t:"The paragraphs are in a confusing order", why:"Order is higher-order."},
       {t:"The text answers the wrong question", why:"That is the biggest higher-order problem."}]},
     {id:"w1u1-q19", lesson:"w1u1-l3", level:2, q:"Sara spends an hour fixing commas in her first draft. Then she realizes that half of it is off topic. What should she have done?", options:[
-      {t:"Fixed the commas faster, so she had time left for content", why:"Speed isn’t the problem. She polished sentences she is about to delete."},
+      {t:"Fixed the commas faster", why:"Speed isn’t the problem. She polished sentences she is about to delete."},
       {t:"Asked a friend to check the commas a second time", why:"A second comma check still ignores the off-topic half."},
       {t:"Revised the whole text before editing small things", ok:true, why:"Higher-order problems first, so you don’t polish text you will cut."},
       {t:"Fixed commas and content together, line by line", why:"Mixing the stages is what cost her the hour."}]},
@@ -752,9 +752,9 @@ ICA.addUnit({
       {t:"Prices don’t matter in a draft or in the final text", why:"They matter; he will check them later."},
       {t:"It means he won’t need to proofread", why:"He still needs to proofread, including that note."}]},
     {id:"w1u1-q23", lesson:"w1u1-l3", level:1, q:"What is **prewriting**?", options:[
-      {t:"Copying out a text by hand before you start to edit it", why:"That isn’t prewriting."},
+      {t:"Copying a text out by hand", why:"That isn’t prewriting."},
       {t:"Writing the title last", why:"That is a choice about titles, not prewriting."},
-      {t:"Planning: reader, purpose, ideas and order", ok:true, why:"Everything before the first sentence of the draft."},
+      {t:"Planning: reader, purpose, ideas and order", ok:true, why:"Prewriting is everything you do before the first sentence of the draft."},
       {t:"Proofreading before you send", why:"That is the end of the process, not the start."}]},
     {id:"w1u1-q24", lesson:"w1u1-l3", level:3, q:"A coworker gives Keiko feedback: “I don’t understand what you want me to do.” Which stage should Keiko go back to?", options:[
       {t:"Proofreading, to fix the typos and the punctuation", why:"Typos aren’t the reason the reader is confused."},
@@ -763,7 +763,7 @@ ICA.addUnit({
       {t:"Editing: make each sentence shorter and simpler to read", why:"Shorter sentences won’t make an unclear purpose clear."}]},
 
     {id:"w1u1-q25", lesson:"w1u1-l4", level:1, q:"What is **freewriting**?", options:[
-      {t:"Writing for free, without being paid for it by a client or employer", why:"That isn’t what the term means."},
+      {t:"Writing for free, without pay", why:"That isn’t what the term means."},
       {t:"Writing with no topic, ever", why:"Focused freewriting has a topic."},
       {t:"Copying a text you like", why:"Freewriting produces your own words."},
       {t:"Writing without stopping for a set time, without fixing or judging", ok:true, why:"It separates finding ideas from judging them."}]},
@@ -779,9 +779,9 @@ ICA.addUnit({
       {t:"Reread the task several times until it feels smaller", why:"Rereading doesn’t make the task smaller. Breaking it into parts does."}]},
     {id:"w1u1-q28", lesson:"w1u1-l4", level:2, q:"Which writing routine is most likely to last?", options:[
       {t:"I will write a lot more this year.", why:"No time, place or length: it is hard to act on."},
-      {t:"I will write for three hours every evening, starting tonight.", why:"Too big to keep for long."},
+      {t:"I will write for three hours every evening, starting tonight.", why:"It is too big to keep for long."},
       {t:"I will write when I feel inspired.", why:"Inspiration doesn’t arrive on schedule."},
-      {t:"On the bus home, I will write for 10 minutes on my phone.", ok:true, why:"A trigger, a length and a tool, small enough for a bad day."}]},
+      {t:"On the bus home, I will write for 10 minutes on my phone.", ok:true, why:"It has a trigger, a length and a tool, and it is small enough for a bad day."}]},
     {id:"w1u1-q29", lesson:"w1u1-l4", level:1, q:"What did Robert Boice call long sessions of writing for many hours at once, after waiting for big blocks of time?", options:[
       {t:"Freewriting", why:"Freewriting is short, timed writing without stopping."},
       {t:"Binge writing", ok:true, why:"He compared these with brief, regular sessions."},
@@ -805,23 +805,23 @@ ICA.addUnit({
 
     {id:"w1u1-q33", lesson:"w1u1-l5", level:2, q:"Which detail would help a stranger picture a park most?", options:[
       {t:"It is a peaceful and beautiful place", why:"Opinions, not something the reader can see."},
-      {t:"Many people really like going there", why:"Vague: who, and why?"},
+      {t:"Many people really like going there", why:"It is vague. Who likes it, and why?"},
       {t:"It is one of my favorite places of all, and I go there very often", why:"It says how you feel, not what is there."},
-      {t:"An old man feeds the ducks by the lake every morning", ok:true, why:"A specific person, action and place: easy to picture."}]},
+      {t:"An old man feeds the ducks by the lake every morning", ok:true, why:"It gives a specific person, action and place, so it is easy to picture."}]},
     {id:"w1u1-q34", lesson:"w1u1-l5", level:1, q:"Which is a way to order a description of a place?", options:[
       {t:"Alphabetical order of the details", why:"That doesn’t help a reader move through a place."},
       {t:"Walk through, from the entrance to the back", ok:true, why:"It moves the reader through the space like a visitor."},
       {t:"The order you remembered things in, without a plan", why:"That can confuse a reader."},
       {t:"Longest sentences first", why:"Sentence length isn’t an order for a place."}]},
     {id:"w1u1-q35", lesson:"w1u1-l5", level:3, q:"Rosa’s new piece has a lower readability grade than her first one. What can she conclude?", options:[
-      {t:"Her new piece is clearer and better in every way, because the number dropped", why:"The formula counts sentence and word length; it can’t see meaning or details."},
+      {t:"Her new piece is clearer, because the number dropped", why:"The formula counts sentence and word length; it can’t see meaning or details."},
       {t:"Her sentences or words are shorter; she must still judge it as a reader", ok:true, why:"The number is a rough flag, not a quality score."},
       {t:"Her new piece is worse", why:"A lower grade doesn’t mean worse."},
       {t:"The formula checked her grammar", why:"Readability formulas don’t check grammar."}]},
     {id:"w1u1-q36", lesson:"w1u1-l5", level:2, q:"Nour’s plan says: “Reader: my aunt, who has never been to the lake. Purpose: she will know what to bring for a day there.” Which detail should go into her piece?", options:[
       {t:"The lake is the most beautiful place in the region", why:"An opinion; it doesn’t help the aunt plan."},
       {t:"Nour first went there with her class years ago", why:"A memory, but it doesn’t help with what to bring."},
-      {t:"Many people like to go there in the summer", why:"Vague, and it doesn’t serve the purpose."},
+      {t:"Many people like to go there in the summer", why:"It is vague, and it doesn’t serve the purpose."},
       {t:"There is no shade on the beach after 11 a.m.", ok:true, why:"It is exact, and it tells the aunt to bring a hat or an umbrella: it serves the purpose."}]},
     {id:"w1u1-q37", lesson:"w1u1-l5", level:2, q:"Which ending fits a description whose purpose is “my reader will know what to expect and want to visit”?", options:[
       {t:"“That is all I have to say about the place, so I will stop here.”", why:"It ends the text but does nothing for the purpose."},
@@ -834,9 +834,9 @@ ICA.addUnit({
       {t:"Fix the spelling and punctuation first", why:"Order is a higher-order concern: fix it first."},
       {t:"Add more adjectives to the kitchen parts", why:"Adjectives won’t fix the jumping order."}]},
     {id:"w1u1-q39", lesson:"w1u1-l5", level:1, q:"Which reflection sentence is most useful for next time?", options:[
-      {t:"“My writing is much better now than it was at the start of the unit.”", why:"True, perhaps, but it doesn’t say what to repeat."},
+      {t:"“My writing is much better now than it was at the start of the unit.”", why:"It is true, perhaps, but it doesn’t say what to repeat."},
       {t:"“I will name my reader before I draft, because it changed my ending.”", ok:true, why:"A specific action and its reason."},
-      {t:"“Writing is hard.”", why:"A feeling, not a plan."},
+      {t:"“Writing is hard.”", why:"It states a feeling, not a plan."},
       {t:"“I did the task.”", why:"It doesn’t say what you learned."}]},
     {id:"w1u1-q40", lesson:"w1u1-l5", level:2, q:"Your description is 320 words and the brief says 150 to 250. What is the best way to shorten it?", options:[
       {t:"Cut the details that don’t serve your reader and purpose", ok:true, why:"Choose what matters for the reader; cut the rest."},
@@ -848,7 +848,7 @@ ICA.addUnit({
     {id:"w1u1-cp01", lesson:"w1u1-l1", level:2, q:"Sofia’s message says, “The class is moved.” Her reader joined the class yesterday. What is missing?", options:[
       {t:"Which class, and when and where it is now", ok:true, why:"A new reader needs the facts a regular member already knows."},
       {t:"A more formal greeting and a polite closing line", why:"Formality isn’t the main problem."},
-      {t:"An apology for the trouble the change may cause", why:"Nice, but the facts come first."},
+      {t:"An apology for the trouble the change may cause", why:"It is nice, but the facts come first."},
       {t:"Her full name and her job title at the school", why:"The reader needs the class details more."}]},
     {id:"w1u1-cp02", lesson:"w1u1-l1", level:2, q:"Which sentence is a purpose sentence?", options:[
       {t:"This email is about the order I placed with your shop last week.", why:"It names a topic, not what the reader should do."},
@@ -867,7 +867,7 @@ ICA.addUnit({
       {t:"They can hear the writer’s tone of voice", why:"There is no voice in writing."}]},
     {id:"w1u1-cp05", lesson:"w1u1-l2", level:2, q:"Which reply is warmest without being long? (The friend asked, “Can you help me move a sofa on Saturday?”)", options:[
       {t:"“I suppose so, if nobody else can do it.”", why:"It sounds unwilling."},
-      {t:"“Yes.”", why:"Clear, but it may sound cold and gives no next step."},
+      {t:"“Yes.”", why:"It is clear, but it may sound cold and gives no next step."},
       {t:"“Sure! What time do you need me?”", ok:true, why:"A warm yes and a practical question."},
       {t:"“OK, I have received your message about Saturday.”", why:"It sounds like an office reply, and it doesn’t say yes."}]},
     {id:"w1u1-cp06", lesson:"w1u1-l2", level:2, q:"Which text must stand alone the most?", options:[
@@ -910,8 +910,8 @@ ICA.addUnit({
     {id:"writing-situation", title:"The writing situation: reader, purpose and context", aka:["audience and purpose","rhetorical situation","who am I writing for"], tags:["writing","planning","reader"], summary:"Who reads a text, what it should do and where it is read: the three things to decide before you write.",
       levels:{
         starter:["Every text is written for someone, to do something, in some place and time. These three things are the **writing situation**: the **reader**, the **purpose** and the **context**.","When you talk, you can see your listener and change what you say. When you write, you have to imagine the reader. Ask: What do they already know? What do they need? How will they read: quickly on a phone, or carefully at a desk?","Then finish this sentence: “After reading this, my reader will…” The answer tells you what to put first. If you want neighbors to store water before the water goes off, the date and time go at the top, before any background.",{key:"Before you write: Who reads it? What should it do? Where and how will they read it?"}],
-        builder:["**Main and second readers.** Many texts have a main reader and a second reader who reads it later or second-hand: a manager who gets a forwarded email, or a lawyer who reads a complaint a year later. Write so the second reader can follow too: explain project names, give full dates, and say who “we” are. The US *Federal Plain Language Guidelines* advise addressing separate audiences separately when their needs differ (Section I.b).","**Purposes.** Most texts have one main purpose: to inform, ask, persuade, record, connect or entertain. A text with two purposes (for example, a notice that also sells something) often does both badly. Choose the main one and put it first.","**Context.** Context includes the place, the time, the device, the reader’s mood, the channel and the relationship. The same facts need a different shape in a chat, a sign and a report.","**Genre.** Readers expect familiar shapes: a recipe lists ingredients first; a notice gives what, when and where near the top. Using the expected shape helps readers find things."],
-        pro:["**The curse of knowledge.** Writers know their own topic, so they find it hard to imagine a reader who doesn’t. The result is missing steps, undefined names and words such as “the usual” or “the thing.” A practical fix is to imagine a specific reader who knows less than you, or to ask a real person from the audience to read the draft.","**Plain-language guidance.** The *Federal Plain Language Guidelines* (2011) open with “Think about your audience,” and Digital.gov’s plain language guide (2025) calls writing for your audience the first rule of plain language. The UK government’s “Writing to GOV.UK standards” makes the same point and gives literacy figures: for example, it reports that 1 in 6 adults in England have very poor literacy skills. Many readers are in a hurry, stressed or reading in a second language.","**A situation card.** For texts that matter, write a short card before you draft: reader, what they know, what they need, purpose sentence, genre, context. It takes two minutes and often prevents a second round of emails."]},
+        builder:["**Main and second readers.** Many texts have a main reader and a second reader who reads it later or second-hand: a manager who gets a forwarded email, or a lawyer who reads a complaint a year later. Write so the second reader can follow too: explain project names, give full dates, and say who “we” are. The US *Federal Plain Language Guidelines* advise addressing separate audiences separately when their needs differ (Section I.b).","**Purposes.** Most texts have one main purpose: to inform, ask, persuade, record, connect or entertain. A text with two purposes (for example, a notice that is also an advertisement) often does both badly. Choose the main one and put it first.","**Context.** Context includes the place, the time, the device, the reader’s mood, the channel and the relationship. The same facts need a different shape in a chat, a sign and a report.","**Genre.** Readers expect familiar shapes: a recipe lists ingredients first; a notice gives what, when and where near the top. Using the expected shape helps readers find things."],
+        pro:["**The curse of knowledge.** Writers know their own topic, so they find it hard to imagine a reader who doesn’t. The result is missing steps, undefined names and words such as “the usual” or “the thing.” A practical fix is to imagine a specific reader who knows less than you, or to ask a real person from the audience to read the draft.","**Plain-language guidance.** The *Federal Plain Language Guidelines* (2011) open with “Think about your audience,” and Digital.gov’s plain language guide (2025) calls writing for your audience the first rule of plain language. The UK government’s “Writing to GOV.UK standards” makes the same point and gives literacy figures: for example, it reports that 1 in 6 adults in England have very poor literacy skills. Many readers are in a hurry, stressed or reading in a second language.","**A situation card.** For texts that matter, write a short card before you draft: reader, what they know, what they need, purpose sentence, genre, context. It is quick to write and often prevents a second round of emails."]},
       related:["writing-vs-speaking","writing-process","purpose-and-audience","curse-of-knowledge-explaining"],
       read:[{book:"wfs", where:"Chapter 6, Section 6.1 “Purpose, Audience, Tone, and Content”"},{book:"fplg", where:"Section I “Think about your audience”"}],
       sources:[{t:"Digital.gov: Principles of plain language", url:"https://digital.gov/guides/plain-language/principles"},{t:"Federal Plain Language Guidelines (2011), copy kept by the Center for Plain Language", url:"https://centerforplainlanguage.org/wp-content/uploads/2025/12/FederalPLGuidelines.pdf"},{t:"Writing to GOV.UK standards: Use clear language", url:"https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/"}],
@@ -920,7 +920,7 @@ ICA.addUnit({
       levels:{
         starter:["When you talk, the listener sees your face, hears your voice and can ask “Which one?” When you write, the reader has only your words. They can’t ask, and you can’t see their confusion.","So a written text should **stand alone**: it should make sense without you there to explain. Try the **cold reader test**: imagine someone reading your message next week with no other information. Do they know who, what, when, where and what to do?","Writing also gains something. Readers can reread, skim and read at their own speed. Writers can plan, delete and try again."],
         builder:["**Tone without a voice.** In speech, the voice carries feeling. In writing, readers supply a tone, and short messages such as “Fine.” or “Noted.” can sound colder than intended. In a 2005 study, Justin Kruger and colleagues found that email writers expected readers to recognize their tone much more often than readers did. Add a reason, a next step, and “please” or “thanks” where they fit.","**From talk to text.** A typed-out voice message keeps the fillers (“so, um”) and loses the shared situation (“the thing,” “the usual place”). To turn talk into text, name things, add dates, times and places, and cut the fillers.","**A scale, not two boxes.** Chat is written conversation, close to talk: short lines and emoji are normal. Emails, notices and reports must explain more and more by themselves."],
-        pro:["**Density.** Written English often packs more content words into each clause than speech. The linguist Michael Halliday described this as higher lexical density (*Spoken and Written Language*, 1985). Dense noun phrases (“staff shortage-related service delays”) save space but slow readers down; unpacking them into verbs and clauses (“we had fewer staff, so service was slower”) usually helps.","**Reading aloud as a check.** Listening to your text, read by you or by a computer voice, helps you hear it as a stranger would. A computer voice reads vague words as smoothly as exact ones, so it won’t find them for you, but hearing only the words makes you notice where a stranger would need to ask a question. It also catches missing words that the eye skips.","**Not “write as you speak.”** Advice to write as you speak is half true. Use everyday words and a natural tone, but add what your voice and the shared situation would have given, and cut what only works out loud."]},
+        pro:["**Density.** Written English often packs more content words into each clause than speech. The linguist Michael Halliday described this as higher lexical density (*Spoken and Written Language*, 1985). Dense noun phrases (“staff shortage-related service delays”) save space but slow readers down; rewriting them with verbs and clauses (“we had fewer staff, so service was slower”) usually helps.","**Reading aloud as a check.** Listening to your text, read by you or by a computer voice, helps you hear it as a stranger would. A computer voice reads vague words as smoothly as exact ones, so it won’t find them for you, but hearing only the words makes you notice where a stranger would need to ask a question. It also catches missing words that the eye skips.","**Not “write as you speak.”** Advice to write as you speak is half true. Use everyday words and a natural tone, but add what your voice and the shared situation would have given, and cut what only works out loud."]},
       related:["writing-situation","spoken-and-written-english","writing-for-the-ear","channels-and-register"],
       read:[{book:"bcs", where:"Chapter 4, “Oral versus Written Communication”"}],
       sources:[{t:"Federal Plain Language Guidelines (2011), copy kept by the Center for Plain Language", url:"https://centerforplainlanguage.org/wp-content/uploads/2025/12/FederalPLGuidelines.pdf"},{t:"APA Monitor (2006): Kruger and Epley on email tone (JPSP, 2005)", url:"https://www.apa.org/monitor/feb06/egos"}],
@@ -938,7 +938,7 @@ ICA.addUnit({
       levels:{
         starter:["A blank page is hard because finding ideas and judging them happen at the same time. The methods below separate the two.","**Freewriting:** write without stopping for a set time, often five or ten minutes. Don’t fix or delete. Then mark the best sentence and start from there.","**Listing:** write every idea, one per line. **Journalists’ questions:** answer who, what, when, where, why and how. **Mind map:** put the topic in the middle and ideas on branches. **Talking it out:** explain the topic aloud, then write down what you said."],
         builder:["**Match the fix to the cause.** If the first sentence must be perfect, write a bad one on purpose. If you don’t know what you think, freewrite. If the task is too big, write one small part. If you lack material, stop and gather it. If you keep rewriting the opening, type [opening here] and move on.","**Focused freewriting** stays on one question, such as “What do I notice at the bus station?” It often finds exact details that a careful first draft misses.","**Second-language writers** can plan, list or freewrite in any language, then write the text in English with the notes beside them."],
-        pro:["**Origins.** The writing teacher Peter Elbow made freewriting popular in the 1970s, mainly through his book *Writing Without Teachers* (1973). Listing, questioning and mapping appear in most writing textbooks as “prewriting” methods.","**Writer’s block.** People use the term for a long period when someone can’t write, though they want to. Everyday stuck moments are usually shorter and have ordinary causes: perfectionism, an unclear purpose, a task that is too big, missing material or tiredness.","**Questions find gaps.** Answering the journalists’ questions from your facts shows what is missing. Mark the gaps with “?” and find the answers before you draft."]},
+        pro:["**Origins.** The writing teacher Peter Elbow made freewriting popular in the 1970s, mainly through his book *Writing Without Teachers* (1973). Listing, questioning and mapping appear in most writing textbooks as “prewriting” methods.","**Writer’s block.** People use the term when someone wants to write but can’t, for a long time. Everyday stuck moments are usually shorter and have ordinary causes: perfectionism, an unclear purpose, a task that is too big, missing material or tiredness.","**Questions find gaps.** Answering the journalists’ questions from your facts shows what is missing. Mark the gaps with “?” and find the answers before you draft."]},
       related:["writing-process","writing-habits","writing-situation"],
       read:[{book:"wordcrw", where:"Part 2, “Prewriting—Generating Ideas”"}],
       sources:[{t:"The Word on College Reading and Writing: Prewriting—Generating Ideas", url:"https://openoregon.pressbooks.pub/wrd/?p=154"},{t:"UMass Amherst: In memoriam, Peter Elbow", url:"https://www.umass.edu/news/article/memoriam-peter-elbow"}],
@@ -946,7 +946,7 @@ ICA.addUnit({
     {id:"writing-habits", title:"Writing habits and routines", aka:["writing routine","binge writing","daily writing"], tags:["writing","habits"], summary:"How small, regular writing sessions make starting easier, and how to plan a routine you can keep.",
       levels:{
         starter:["Starting is easier when writing is a habit. A **writing routine** says when, where and how long you write.","Keep it small enough to do on a bad day: 10 or 15 minutes, or 100 words. Write it as one sentence: “When I finish breakfast on weekdays, I will write for 15 minutes at the kitchen table.”","Stop where the next step is easy, and write that step as a note. Tomorrow you start with it."],
-        builder:["**Brief and regular.** The psychologist Robert Boice studied new university teachers in the 1980s and 1990s. He reported that those who wrote in brief, regular sessions produced more and felt less depressed than those who waited for big blocks of time and then wrote in long sessions, which he called **binge writing**.","**A trigger.** Linking writing to something you already do (breakfast, the train home) makes the habit easier to keep than a plan to “write more.”","**A record.** Note the date and the minutes or words. A growing record is encouraging, and it shows you what really happens."],
+        builder:["**Brief and regular.** The psychologist Robert Boice studied new university teachers in the 1980s and 1990s. He reported that those who wrote in brief, regular sessions produced more and felt less depressed than those who waited for big blocks of time and then wrote in long sessions, which he called **binge writing**.","**A trigger.** Linking writing to something you already do (breakfast, the train home) makes the habit easier to keep than a plan to “write more.”","**A record.** Note the date and how many minutes or words you wrote. A growing record is encouraging, and it shows you what really happens."],
         pro:["**Not one right schedule.** Later studies of academic writers, such as Helen Sword’s (2016, 2017), suggest that successful writers use many different routines, and not all of them write every day. What helps most seems to be regular contact with the work and a routine that fits your life.","**Protecting the time.** Choose a time when interruptions are rare. Turn off notifications for the session. A short session that happens is worth more than a long one that doesn’t.","**Stopping rules.** Many writers stop in the middle of an idea and leave a note such as “Next: describe the fish stalls.” Starting the next session is then a small step, not a blank page."]},
       related:["getting-started-writing","writing-process"],
       read:[{book:"wordcrw", where:"Part 2, “Dealing with Obstacles and Developing Good Habits”"}],
@@ -975,7 +975,7 @@ ICA.addUnit({
     {id:"focused-freewriting", term:"Focused freewriting", def:"Freewriting that stays on one topic or question, such as one place or one problem.", codex:"getting-started-writing"},
     {id:"listing-ideas", term:"Listing", def:"Writing every idea about a topic, one per line, as fast as you can, before you choose and order them.", codex:"getting-started-writing"},
     {id:"journalists-questions", term:"Journalists’ questions", def:"Who, what, when, where, why and how: six questions that find what a reader needs to know.", codex:"getting-started-writing"},
-    {id:"writers-block", term:"Writer’s block", def:"A long period when a person can’t write, though they want to. Everyday stuck moments are usually shorter and have ordinary causes.", codex:"getting-started-writing"},
+    {id:"writers-block", term:"Writer’s block", def:"A long period when a person wants to write but can’t. Everyday stuck moments are usually shorter and have ordinary causes.", codex:"getting-started-writing"},
     {id:"writing-routine", term:"Writing routine", def:"A plan for when, where and how long you write, small enough to keep on a bad day.", codex:"writing-habits"},
     {id:"binge-writing", term:"Binge writing", def:"Waiting for a big block of time and then writing for many hours at once. Robert Boice compared it with brief, regular sessions.", codex:"writing-habits"}
   ]

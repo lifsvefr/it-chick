@@ -158,7 +158,7 @@ ICA.addUnit({
     ]},
     {id:"e2u2-l1-x4", after:5, type:"spot", q:"A blog post summarizes language research. Tap each claim that goes beyond what the evidence shows.", ask:"overstates the evidence", parts:[
       "In a 2007 experiment, ",
-      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"This matches the study’s actual finding: a small speed advantage across the goluboy/siniy boundary."},
+      {t:"Russian speakers were slightly faster at telling apart two blues that their language names with different words.", flag:false, why:"This matches the study’s actual finding: a small speed advantage when the two blues fall on different sides of the line between goluboy (light blue) and siniy (dark blue)."},
       " ",
       {t:"English speakers did not show this advantage.", flag:false, why:"Also accurate. The comparison group is what makes the result meaningful."},
       " ",
@@ -858,13 +858,13 @@ ICA.addUnit({
       {t:"Rain falling on a city", b:0, why:"Weather is physical; it doesn’t depend on anyone’s agreement."}
     ]},
     {id:"e2u2-l9-x2", after:1, type:"mcq", q:"Mei says: “Marriage is socially constructed, so it has no effect on people’s lives.” What is the best reply?", options:[
-      {t:"Constructed things can have very real effects, through laws on inheritance, taxes and family rights.", ok:true, why:"Right. Social construction explains where an institution came from. It doesn’t make its effects any less real."},
+      {t:"Constructed things can have real effects, such as laws on inheritance and taxes.", ok:true, why:"Right. Marriage also shapes family rights. Social construction explains where an institution came from. It doesn’t make its effects any less real."},
       {t:"She is right: only physical things affect people.", why:"Institutions such as marriage, money and borders shape where people live, what they own and what rights they have."},
       {t:"Marriage isn’t constructed, because every society has it.", why:"Something can be found everywhere and still be made by people. Its forms and rules differ widely between societies."},
-      {t:"Constructed things can be changed by changing your own mind.", why:"Institutions are backed by laws and other people’s expectations. One person changing their mind doesn’t change them."}
+      {t:"Constructed things stop mattering as soon as you change your own mind about them.", why:"Institutions are backed by laws and other people’s expectations. One person changing their mind doesn’t change them."}
     ]},
     {id:"e2u2-l3-x6", after:2, type:"mcq", q:"A false rumor spreads that a town’s water supply is unsafe. Shops quickly run out of bottled water, and some families who can’t buy any start using an unsafe well. Which idea best explains how the rumor created a real problem?", options:[
-      {t:"The Thomas theorem: situations people define as real are real in their consequences", ok:true, why:"People acted on their definition of the situation. Their actions produced real shortages and real risks, even though the original claim was false."},
+      {t:"The Thomas theorem", ok:true, why:"Situations people define as real are real in their consequences. People acted on their definition of the situation. Their actions produced real shortages and real risks, even though the original claim was false."},
       {t:"Organic solidarity", why:"Organic solidarity describes how specialized people who need each other hold modern society together. It doesn’t explain how a false belief causes real results."},
       {t:"Alienation", why:"Alienation is Marx’s idea about workers being cut off from their work. It doesn’t explain how a false belief causes real results."},
       {t:"Cultural lag", why:"Cultural lag is norms trailing behind technology. Here the problem comes from people acting on a false belief."}
@@ -1236,8 +1236,8 @@ ICA.addUnit({
       {t:"Lucía, after a spinal injury, relearns how to travel, work and socialize using a wheelchair", b:1, why:"Adapting old routines and norms after a major change is resocialization."}
     ]},
     {id:"e2u2-l11-x3", after:3, type:"mcq", q:"Which feature makes a place a **total institution** in Goffman’s sense?", options:[
-      {t:"People live there cut off from wider society, and one authority controls their daily life.", ok:true, why:"Right. Living apart, with one authority running the whole day, is what defines a total institution."},
-      {t:"People there must wear uniforms.", why:"Many schools and workplaces have uniforms but aren’t total institutions. What makes them total is control over all of daily life."},
+      {t:"People live cut off from society, under one authority that runs daily life.", ok:true, why:"Right. Living apart, with one authority running the whole day, is what defines a total institution."},
+      {t:"People there must wear the same uniforms, as staff do in many hotels and airlines.", why:"Many schools and workplaces have uniforms but aren’t total institutions. What makes them total is control over all of daily life."},
       {t:"People are paid to be there.", why:"Pay has nothing to do with it. Prisoners aren’t paid, and many employees aren’t in total institutions."},
       {t:"People there share the same religion.", why:"Some total institutions are religious, but many, such as prisons, are not."}
     ]}
@@ -1656,7 +1656,7 @@ ICA.addUnit({
      {t:"Ethnocentrism; glocalization", ok:true, why:"Yes. Judging another culture’s food by your own standards is ethnocentrism. A global product adapted to local tastes is glocalization."}]},
    {id:"e2u2-cp10", lesson:"e2u2-l4", level:3, q:"A teacher wrongly decides that Tariq is a weak student and gives him fewer chances to answer. Tariq imagines the teacher sees him as slow, starts to see himself that way, stops trying, and his grades fall. Which pair of concepts explains this best?", options:[
      {t:"The looking-glass self and a self-fulfilling prophecy", ok:true, why:"Right. Tariq builds his self-image from the judgment he imagines (Cooley). And the teacher’s false belief brings about the very result it predicted (Merton)."},
-     {t:"The hidden curriculum and an ascribed status", why:"The hidden curriculum teaches norms like punctuality, and an ascribed status is unchosen, like age. Neither explains how Tariq’s self-image and grades changed."},
+     {t:"The hidden curriculum and Tariq’s ascribed status as a student", why:"The hidden curriculum teaches norms like punctuality, and an ascribed status is unchosen, like age. Neither explains how Tariq’s self-image and grades changed."},
      {t:"Mead’s play stage and role strain", why:"The play stage is a young child pretending to be one other person. Role strain is tension within one status. Neither fits."},
      {t:"Resocialization and organic solidarity", why:"Resocialization replaces old norms, as in a total institution. Organic solidarity is about people needing each other in modern society. Neither fits."}]},
    {id:"e2u2-cp11", lesson:"e2u2-l13", level:3, q:"Matteo chooses to join a monastery. He gives up his possessions, wears the same robe as everyone else and follows a strict daily schedule. In Etzioni’s terms, what type of organization has he joined, and what process is he going through?", options:[
@@ -1665,8 +1665,8 @@ ICA.addUnit({
      {t:"A normative organization; resocialization", ok:true, why:"Correct. He joined for shared values, with non-material rewards (normative). Giving up old ways for new norms in an all-encompassing setting is resocialization."},
      {t:"A utilitarian organization; resocialization", why:"People join utilitarian organizations for material rewards, like wages. Matteo has given up his things."}]},
    {id:"e2u2-cp12", lesson:"e2u2-l12", level:3, q:"On a five-person hiring panel, the chair always gives her opinion first, and the others nearly always agree. Which change would most likely reduce conformity, based on what the unit taught?", options:[
-     {t:"Add three more members so decisions have a stronger majority", why:"A larger majority doesn’t encourage independent views. Asch found conformity fell when people had an ally or answered privately."},
-     {t:"Have members write their scores privately before discussion, and the chair speak last", ok:true, why:"Yes. In Asch’s studies private written answers cut conformity sharply, and a leader giving her view last is a remedy for groupthink."},
+     {t:"Add three more members to the panel so that its decisions have a stronger majority", why:"A larger majority doesn’t encourage independent views. Asch found conformity fell when people had an ally or answered privately."},
+     {t:"Have members write scores privately first, and let the chair speak last", ok:true, why:"Yes. In Asch’s studies private written answers cut conformity sharply, and a leader giving her view last is a remedy for groupthink."},
      {t:"Ask the chair to explain her opinion in more detail first", why:"This strengthens the authority’s influence. Groupthink remedies include leaders giving their view last, not first."},
      {t:"Switch to an authoritarian leadership style to save time", why:"Authoritarian leaders give orders. That suits emergencies but would make members even less likely to speak up."}]}
   ],
@@ -1744,7 +1744,7 @@ ICA.addUnit({
       "Most people follow most norms without thinking. Sociologists say norms are **internalized**: they become part of how we feel, so we feel embarrassment or guilt even when nobody is watching. That inner sanction is often stronger than any outside one."
      ],
      pro:[
-      "OpenStax defines norms as behaviors that reflect compliance with what a culture has defined as good, right and important, and describes positive and negative sanctions as forms of [[social-control|social control]]. Many other textbooks add the formal/informal distinction for sanctions as well; both schemes are widely used.",
+      "OpenStax defines norms as behaviors that reflect compliance with what a culture has defined as good, right and important, and describes positive and negative sanctions as forms of [[social-control|social control]]. Many other textbooks also sort sanctions into formal and informal ones; both schemes are widely used.",
       "Points that matter in research:",
       {list:[
         "**Norms change.** Smoking indoors, attitudes to seat belts and expectations about fathers’ childcare have all shifted within living memory in many countries, often with laws and informal norms changing at different speeds.",
@@ -1771,12 +1771,12 @@ ICA.addUnit({
      ],
      builder:[
       "OpenStax defines values as the ideals, principles and standards that members of a culture hold in high regard, and beliefs as the tenets or convictions people hold to be true.",
-      "**Ideal culture vs real culture.** Societies don’t always live up to their stated values. A country may value equal opportunity while children’s life chances still depend on their parents’ wealth; a community may value honesty while tolerating small everyday lies. Sociologists study these gaps because they reveal tension and change.",
+      "**Ideal culture and real culture.** Societies don’t always live up to their stated values. A country may value equal opportunity while children’s life chances still depend on their parents’ wealth; a community may value honesty while tolerating small everyday lies. Sociologists study these gaps because they reveal tension and change.",
       "**Value conflict.** Values often pull against each other:",
       {list:[
-        "Individual achievement vs family obligation (taking a job abroad vs caring for parents).",
-        "Freedom vs security (privacy vs surveillance for safety).",
-        "Tradition vs change (keeping customs vs adopting new ones)."
+        "Individual achievement against family obligation (taking a job abroad, or staying to care for parents).",
+        "Freedom against security (privacy, or surveillance for safety).",
+        "Tradition against change (keeping customs, or adopting new ones)."
       ]},
       "How people resolve these tensions differs between and within societies, and shifts over time.",
       {ex:"Fatima is offered a well-paid job in another city. Her culture values individual achievement (take the job) and family closeness (stay near her parents). Her beliefs matter too: if she believes the move will let her support her parents better, the two values may stop conflicting. Sociologists look for exactly these combinations of values and beliefs behind everyday decisions.", label:"Worked example: values and beliefs behind one decision"},
@@ -1905,7 +1905,7 @@ ICA.addUnit({
         "**Commodification.** Markets absorb oppositional styles and sell them back, which can drain them of oppositional meaning.",
         "**Avoid stereotyping.** Religious minorities, Indigenous peoples and ethnic communities are not automatically “subcultures” or “countercultures”; they may be full cultures in their own right, and terms should follow how communities describe themselves."
       ]},
-      "The high/popular distinction is also contested by scholars who argue that “omnivorous” taste (liking many genres) has become a newer marker of status in some societies.",
+      "The line between high and popular culture is also contested by scholars who argue that “omnivorous” taste (liking many genres) has become a newer marker of status in some societies.",
       "Digital platforms have changed how subcultures form and spread: niche scenes can now find members worldwide, and a local style can go global in weeks. That speeds up both the growth of subcultures and their absorption into the mainstream."
      ]
     },
@@ -2041,7 +2041,7 @@ ICA.addUnit({
         "**Achieved status**: gained through what you do, such as graduate or electrician.",
         "**Master status**: the one that others notice first and that colors how they see everything else about you."
       ]},
-      "Trouble comes when expectations clash. **Role conflict** is a clash between two statuses (worker vs parent). **Role strain** is tension inside one status (a teacher who must be both friendly and strict).",
+      "Trouble comes when expectations clash. **Role conflict** is a clash between two statuses (for example, worker and parent). **Role strain** is tension inside one status (a teacher who must be both friendly and strict).",
       "Everyone holds many statuses at once, and the mix changes over a lifetime."
      ],
      builder:[
@@ -2165,8 +2165,8 @@ ICA.addUnit({
       "**Mead**: the self has an **“I”** (spontaneous, acting) and a **“me”** (the internalized attitudes of others). Stages: preparatory (imitation), play (taking one role), game (many roles at once), and the generalized other. See {{george-herbert-mead}}.",
       {table:[
         ["Thinker","Stages or levels"],
-        ["Piaget","Sensorimotor → preoperational → concrete operational → formal operational"],
-        ["Kohlberg","Preconventional → conventional → postconventional"],
+        ["Piaget","Sensorimotor, then preoperational, then concrete operational, then formal operational"],
+        ["Kohlberg","Preconventional, then conventional, then postconventional"],
         ["Gilligan","Justice perspective and care perspective, neither superior"]
       ]},
       "OpenStax also mentions Sigmund Freud and Erik Erikson; Erikson described eight stages of psychosocial development across the whole life span.",
@@ -2222,7 +2222,7 @@ ICA.addUnit({
       "Social psychologists have shown how easily in-group bias appears. In Henri Tajfel’s “minimal group” experiments in the early 1970s, people assigned to groups on trivial grounds still favored their own group when sharing rewards. Tajfel and John Turner’s social identity theory (1979) explains this through people’s need for positive group identity.",
       "Simmel’s insight about the triad (mediator, coalition, “divide and rule”) is used in family sociology, workplace studies and international relations. Large groups face coordination problems that push them toward formal structure, which leads to {{bureaucracy}}.",
       "The three leadership styles come from experiments led by Kurt Lewin in the late 1930s with children’s clubs. Later research favors contingency views: the best style depends on the task, time pressure and members’ skills. Reference group theory explains **relative deprivation**, feeling worse off by comparison with a reference group even when absolute conditions improve.",
-      "Online communities blur older distinctions: groups of people who never meet can become primary groups, and platforms can create echo chambers that intensify in-group/out-group divisions.",
+      "Online communities blur older distinctions: groups of people who never meet can become primary groups, and platforms can create echo chambers that deepen the divide between in-groups and out-groups.",
       "Group research also shows the value of diversity in decision-making: groups whose members bring different information and perspectives are less prone to the narrow consensus that produces groupthink, provided members feel safe to speak."
      ]
     },
@@ -2563,8 +2563,8 @@ ICA.addUnit({
      {t:"Culture shock", why:"Culture shock is stress from living among unfamiliar norms. Dmitri is at home and simply prefers outsiders."}
    ]},
    {id:"e2u2-q08", lesson:"e2u2-l7", level:3, q:"An anthropologist studies a community where newly married couples live with the husband’s parents. She first learns how this shares farm work and care for older relatives. Later, using interviews, she reports that some young wives say they feel isolated. Has she abandoned cultural relativism?", options:[
-     {t:"No. She understood the practice in its setting first, then reported evidence about its effects.", ok:true, why:"Cultural relativism is a method: understand first. It doesn’t forbid reporting effects afterward, especially when the evidence comes from people inside the community."},
-     {t:"Yes. Relativism means she may only describe, never evaluate.", why:"That confuses relativism as a method with the moral claim that no practice can ever be judged. Sociologists report problems all the time."},
+     {t:"No. She understood the practice in its setting first, then reported evidence.", ok:true, why:"Cultural relativism is a method: understand first. It doesn’t forbid reporting effects afterward, especially when the evidence comes from people inside the community."},
+     {t:"Yes. Cultural relativism means a researcher may only describe a practice, never evaluate it.", why:"That confuses relativism as a method with the moral claim that no practice can ever be judged. Sociologists report problems all the time."},
      {t:"Yes, because only people from the community may study it.", why:"Relativism is about how you interpret practices, not about who is allowed to study them."},
      {t:"No, because researchers are supposed to be ethnocentric.", why:"Ethnocentrism is exactly what relativism tries to avoid."}
    ]},
@@ -2612,8 +2612,8 @@ ICA.addUnit({
      {t:"Globalization only affects economies, not culture.", why:"Globalization clearly affects culture; the debate is about *how*, not whether."}
    ]},
    {id:"e2u2-q16", lesson:"e2u2-l2", level:2, q:"Shakespeare’s plays were cheap popular entertainment in his time, but today they are often treated as high culture. What does this show?", options:[
-     {t:"The boundary between high and popular culture is socially defined and changes over time.", ok:true, why:"The plays didn’t change; how society regards them did. The label is a social judgment."},
-     {t:"High culture is always older than popular culture.", why:"Age doesn’t determine the label: many old forms remain popular, and new forms can gain prestige."},
+     {t:"The line between high and popular culture is a social label that changes.", ok:true, why:"The plays didn’t change; how society regards them did. The label is a social judgment."},
+     {t:"Old plays become high culture once enough time passes, whatever people think of them.", why:"Age doesn’t determine the label: many old forms remain popular, and new forms can gain prestige."},
      {t:"Popular culture is always lower quality.", why:"If quality fixed the label, the same plays couldn’t move between categories."},
      {t:"Shakespeare is a counterculture.", why:"Counterculture means rejecting mainstream values. This is about prestige, not rejection."}
    ]},
@@ -2646,7 +2646,7 @@ ICA.addUnit({
      {t:"If people define situations as real, they are real in their consequences.", ok:true, why:"W. I. Thomas and Dorothy Swaine Thomas (1928): people act on their definitions of situations, and those actions have real effects."},
      {t:"Society is held together by shared values.", why:"That is closer to a functionalist idea about social order."},
      {t:"Workers are cut off from the products of their labor.", why:"That is Marx’s concept of alienation."},
-     {t:"People in modern societies depend on each other’s different skills.", why:"That is Durkheim’s organic solidarity."}
+     {t:"People in modern societies depend on each other’s different skills and jobs.", why:"That is Durkheim’s organic solidarity."}
    ]},
    {id:"e2u2-q22", lesson:"e2u2-l10", level:2, q:"Which is an **ascribed** status?", options:[
      {t:"Being someone’s younger sibling", ok:true, why:"Birth order isn’t chosen, so it is ascribed."},
@@ -2742,7 +2742,7 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"e2u2-q37", lesson:"e2u2-l5", level:1, q:"Which is a **primary** group?", options:[
      {t:"A group of close friends who have supported each other for years", ok:true, why:"Small, long-lasting and emotionally close: a primary group."},
-     {t:"Passengers waiting at the same bus stop", why:"They don’t interact or share identity: an aggregate, not a group."},
+     {t:"Passengers who wait at the same bus stop every morning on their way to work", why:"They don’t interact or share identity: an aggregate, not a group."},
      {t:"A company’s accounts department", why:"Organized around tasks: a secondary group."},
      {t:"Everyone born in the same year", why:"Sharing a trait without connection makes a category, not a group."}
    ]},
@@ -2753,8 +2753,8 @@ ICA.addUnit({
      {t:"Dyad", why:"A dyad is a two-person group."}
    ]},
    {id:"e2u2-q39", lesson:"e2u2-l5", level:2, q:"Two roommates always disagree about cleaning. When a third person moves in, she starts settling their disputes. What did Simmel say about this kind of change?", options:[
-     {t:"A third person can help settle disputes, but two people can also team up against the third.", ok:true, why:"A triad allows a third person to mediate. It also lets two people team up against the third. Simmel noted that a third member brings new roles, such as the one who settles disputes, and new risks."},
-     {t:"Adding a person makes the group a secondary group automatically.", why:"Primary or secondary depends on the type of bond, not on going from two to three people."},
+     {t:"A third person can settle disputes, but two can also team up against the third.", ok:true, why:"A triad allows a third person to mediate. It also lets two people team up against the third. Simmel noted that a third member brings new roles, such as the one who settles disputes, and new risks."},
+     {t:"Adding a third person automatically turns a primary group into a secondary group.", why:"Primary or secondary depends on the type of bond, not on going from two to three people."},
      {t:"Triads are less stable than dyads.", why:"Simmel saw triads as more stable, since they survive one member withdrawing."},
      {t:"Group size has no effect on interaction.", why:"Simmel’s whole point was that size transforms interaction."}
    ]},
@@ -2784,38 +2784,38 @@ ICA.addUnit({
    ]},
    {id:"e2u2-q44", lesson:"e2u2-l13", level:1, q:"Which is **not** one of the features of Weber’s ideal-type bureaucracy?", options:[
      {t:"Decisions based on personal friendships and family ties", ok:true, why:"Weber’s bureaucracy is impersonal. Decisions follow rules, not personal ties. This option says the opposite."},
-     {t:"A hierarchy of authority", why:"A clear chain of command is one of Weber’s core features."},
-     {t:"Explicit written rules", why:"Standardized written rules are a core feature."},
+     {t:"A hierarchy in which each office answers to a higher one", why:"A clear chain of command is one of Weber’s core features."},
+     {t:"Explicit written rules that apply to everyone in the same way", why:"Standardized written rules are a core feature."},
      {t:"A clear division of labor", why:"Specialized roles are a core feature."}
    ]},
    {id:"e2u2-q45", lesson:"e2u2-l13", level:3, q:"A hospital starts rating doctors mainly by how many patients they see per hour, rather than how well the patients recover. Which principle of McDonaldization is this, and what risk does Ritzer warn about?", options:[
      {t:"Calculability; the irrationality of rationality", ok:true, why:"Judging by quantity over quality is calculability. Ritzer warns that such systems can give irrational results, such as rushed visits that bring patients back sicker."},
      {t:"Predictability; cultural lag", why:"Predictability means sameness everywhere. Cultural lag means technology moves faster than norms. Neither fits counting patients."},
      {t:"Control; groupthink", why:"Control replaces human judgment with rules or machines. Groupthink is a group decision problem. Counting patients is calculability."},
-     {t:"Efficiency; the iron rule of oligarchy", why:"Efficiency is the fastest route to a result, and oligarchy is power in a few hands. The key feature here is quantity over quality."}
+     {t:"Efficiency; the iron rule of oligarchy in large organizations", why:"Efficiency is the fastest route to a result, and oligarchy is power in a few hands. The key feature here is quantity over quality."}
    ]},
    /* ---- Added in the December 2026 redo ---- */
    {id:"e2u2-q46", lesson:"e2u2-l1", level:1, q:"What is the difference between culture and society?", options:[
      {t:"Society is the people who share a way of life; culture is that way of life.", ok:true, why:"Right. A society is a group of people living under shared rules; culture is their learned, shared way of life."},
-     {t:"Culture is the arts; society is everything else.", why:"In sociology, culture means a whole way of life, from greetings to beliefs, not only the arts."},
+     {t:"Culture means the arts, such as music and painting; society means everything else.", why:"In sociology, culture means a whole way of life, from greetings to beliefs, not only the arts."},
      {t:"Culture is inborn; society is learned.", why:"Culture is learned. Almost none of it is inborn."},
      {t:"They mean exactly the same thing.", why:"They are closely linked but different: one is the people, the other is their way of life."}
    ]},
    {id:"e2u2-q47", lesson:"e2u2-l1", level:2, q:"Language, personal names and funeral rites appear in every known society, but in very different forms. What are they called?", options:[
      {t:"Cultural universals", ok:true, why:"Features found in every known society are cultural universals. The category is universal; its content varies."},
      {t:"Ideal culture", why:"Ideal culture is what a society says it values. The question is about features found in every society."},
-     {t:"Material culture", why:"Funeral rites and names are mostly ideas and practices, and the point is that every society has them."},
+     {t:"Cultural relativism", why:"Cultural relativism is a way of understanding other cultures in their own context. The question is about features found in every society."},
      {t:"Real culture", why:"Real culture is what people actually do, compared with what they say. The question is about features found everywhere."}
    ]},
    {id:"e2u2-q48", lesson:"e2u2-l1", level:3, q:"A travel blog says: “The language of this island has no word for ‘hurry’, so people there can’t understand deadlines.” What is the best response?", options:[
-     {t:"Lacking a word doesn’t mean lacking the idea; the claim relies on the strong Sapir–Whorf version, which evidence doesn’t support.", ok:true, why:"Right. Evidence supports only small effects of language on thought. People can understand ideas their language has no single word for."},
+     {t:"Lacking a word doesn’t mean lacking the idea, and evidence doesn’t support the claim.", ok:true, why:"Right. The blog relies on the strong version of the Sapir–Whorf hypothesis. Evidence supports only small effects of language on thought. People can understand ideas their language has no single word for."},
      {t:"The blog is right: language decides what people can think.", why:"That is the strong (determinist) version, which researchers reject."},
      {t:"The blog is right, because the weak version says the same thing.", why:"The weak version says language can nudge some attention and memory. It doesn’t say people can’t understand an idea."},
-     {t:"The blog is wrong only because every language has a word for “hurry”.", why:"The problem isn’t whether the word exists; it’s the leap from a missing word to a missing idea."}
+     {t:"The blog is wrong only because every language in the world has its own word for “hurry”.", why:"The problem isn’t whether the word exists; it’s the leap from a missing word to a missing idea."}
    ]},
    {id:"e2u2-q49", lesson:"e2u2-l6", level:1, q:"What is a sanction?", options:[
      {t:"A reaction that rewards following a norm or punishes breaking it", ok:true, why:"Right. Sanctions can be positive or negative, formal or informal."},
-     {t:"A written rule made by the state", why:"That is a law, a kind of formal norm. A sanction is the reaction to following or breaking a norm."},
+     {t:"A written rule made by the state that tells people what they must not do", why:"That is a law, a kind of formal norm. A sanction is the reaction to following or breaking a norm."},
      {t:"Only a punishment given by a court", why:"Courts give formal negative sanctions, but a smile or praise is a sanction too."},
      {t:"A value that a whole society shares", why:"A value is an idea of what matters. A sanction is a reaction to behavior."}
    ]},
@@ -2844,14 +2844,14 @@ ICA.addUnit({
      {t:"Ideal culture versus real culture", why:"That is a gap between what a society says it values and what people do. Kwame’s problem is feeling out of place at home."}
    ]},
    {id:"e2u2-q54", lesson:"e2u2-l7", level:3, q:"A study finds that international students who had friends and spoke the local language adjusted faster than the usual culture shock model predicts. What does this suggest?", options:[
-     {t:"The phases of culture shock are a common pattern, not a fixed schedule; support and skills change how people adjust.", ok:true, why:"Right. Research finds the neat curve fits some people and not others, and factors such as language and support matter."},
+     {t:"The phases are a common pattern, not a fixed schedule; support and skills matter.", ok:true, why:"Right. Support and skills change how people adjust. Research finds the neat curve fits some people and not others, and factors such as language and support matter."},
      {t:"These students did not really move to a new culture.", why:"They did. They had resources that helped them adjust."},
-     {t:"Culture shock only affects people who can’t speak the language.", why:"Language skills help, but people who speak the language can still feel culture shock."},
+     {t:"Culture shock only affects people who can’t speak the local language, so these students skipped it.", why:"Language skills help, but people who speak the language can still feel culture shock."},
      {t:"The model is wrong, so culture shock doesn’t exist.", why:"Many people do feel it. The study shows its timing and strength vary."}
    ]},
    {id:"e2u2-q55", lesson:"e2u2-l2", level:1, q:"What did Pierre Bourdieu mean by cultural capital?", options:[
-     {t:"Knowledge of prestigious culture that helps people show status and pass on advantages", ok:true, why:"Right. Knowing which art, music or manners count as “refined” can help families signal status and help their children, for example at school."},
-     {t:"The money a country earns from tourism", why:"That is an economic idea. Bourdieu’s cultural capital is about taste and knowledge."},
+     {t:"Knowledge of prestigious culture that helps people show and pass on status", ok:true, why:"Right. It can also pass on advantages. Knowing which art, music or manners count as “refined” can help families signal status and help their children, for example at school."},
+     {t:"The money a country earns when tourists visit its museums and festivals", why:"That is an economic idea. Bourdieu’s cultural capital is about taste and knowledge."},
      {t:"The capital city where a culture began", why:"The word “capital” here means a resource, like money, not a city."},
      {t:"The number of museums in a society", why:"Cultural capital belongs to people and families, not to a count of buildings."}
    ]},
@@ -2881,7 +2881,7 @@ ICA.addUnit({
    ]},
    {id:"e2u2-q60", lesson:"e2u2-l3", level:2, q:"A coastal country’s economy is mostly tourism, banking and software, but it buys almost all its clothes and electronics from factories abroad. What does this show about the label “postindustrial”?", options:[
      {t:"A service economy in one place can depend on factories in another.", ok:true, why:"Right. Manufacturing hasn’t disappeared; much of it moved to other countries."},
-     {t:"The country has gone back to being agricultural.", why:"Nothing here is about farming. It is a service economy that relies on imported goods."},
+     {t:"The country has gone back to being agricultural, because it has no factories.", why:"Nothing here is about farming. It is a service economy that relies on imported goods."},
      {t:"Factories no longer exist anywhere.", why:"They exist; they are in other countries."},
      {t:"The country is a pastoral society.", why:"Pastoral societies live by herding. This economy is built on services."}
    ]},
@@ -2892,8 +2892,8 @@ ICA.addUnit({
      {t:"Nothing: types of society are a ladder from primitive to advanced.", why:"Sociologists reject the idea of a ladder of worth between types of society."}
    ]},
    {id:"e2u2-q62", lesson:"e2u2-l9", level:1, q:"What does it mean to say that something is socially constructed?", options:[
-     {t:"People created it through shared habits and agreements, and it still has real effects.", ok:true, why:"Right. Constructed means made by people. It doesn’t mean fake."},
-     {t:"It is imaginary and has no real effects.", why:"Money and borders are constructed, and they have very real effects on people’s lives."},
+     {t:"People created it through shared habits and agreements; it still has real effects.", ok:true, why:"Right. Constructed means made by people. It doesn’t mean fake."},
+     {t:"It is imaginary: people only made it up, so it has no real effects on how they live.", why:"Money and borders are constructed, and they have very real effects on people’s lives."},
      {t:"It was built from physical materials.", why:"“Constructed” here means made by shared agreement, not built from bricks."},
      {t:"It is found in nature without human input.", why:"Socially constructed things depend on people’s agreement; natural facts don’t."}
    ]},
@@ -2910,14 +2910,14 @@ ICA.addUnit({
      {t:"Glocalization", why:"Glocalization is global things adapted locally. This is about a label shaping behavior."}
    ]},
    {id:"e2u2-q65", lesson:"e2u2-l9", level:3, q:"Why do sociologists ask whose definition of a situation becomes accepted?", options:[
-     {t:"Because some groups, such as governments, media and employers, have more power to make their definitions stick, with real consequences.", ok:true, why:"Right. The Thomas theorem says definitions have real consequences, so who gets to define a situation matters."},
+     {t:"Because some groups, such as governments, have more power to make their definitions stick.", ok:true, why:"Right. Governments, media and employers can spread their definitions widely. The Thomas theorem says definitions have real consequences, so who gets to define a situation matters."},
      {t:"Because only experts’ definitions have consequences.", why:"Anyone’s definition can have consequences. The point is that some definitions spread more widely because of power."},
      {t:"Because definitions never affect what happens.", why:"The Thomas theorem says the opposite: definitions are real in their consequences."},
-     {t:"Because every person’s definition is always equally influential.", why:"Power is unequal, so some definitions are much more influential than others."}
+     {t:"Because every person’s definition of a situation is always exactly as influential as anyone else’s.", why:"Power is unequal, so some definitions are much more influential than others."}
    ]},
    {id:"e2u2-q66", lesson:"e2u2-l10", level:1, q:"What is the difference between a status and a role?", options:[
      {t:"A status is a social position; a role is the behavior expected in it.", ok:true, why:"Right. “Teacher” is a status; preparing lessons and treating students fairly is the role."},
-     {t:"A status is high rank; a role is low rank.", why:"In sociology every position is a status, including child, customer and patient."},
+     {t:"A status is a high-ranking position; a role is any lower-ranking position.", why:"In sociology every position is a status, including child, customer and patient."},
      {t:"A status is chosen; a role is not.", why:"Statuses can be ascribed (not chosen) or achieved (chosen or earned)."},
      {t:"They mean the same thing.", why:"They are linked but different: one is the position, the other is what is expected in it."}
    ]},
@@ -2928,8 +2928,8 @@ ICA.addUnit({
      {t:"A master status", why:"A master status overshadows a person’s other statuses. Hana is arranging what her audience sees."}
    ]},
    {id:"e2u2-q68", lesson:"e2u2-l11", level:1, q:"What is an agent of socialization?", options:[
-     {t:"A person, group or institution that teaches us the norms, values and roles of our culture", ok:true, why:"Right. Family, peers, school, workplace, religion, government and media are the main agents."},
-     {t:"A government official who checks that people follow the law", why:"Government is one agent, but the term covers anyone or anything that teaches culture."},
+     {t:"A person, group or institution that teaches us our culture’s norms, values and roles", ok:true, why:"Right. Family, peers, school, workplace, religion, government and media are the main agents."},
+     {t:"A government official whose job is to check that people follow the country’s laws and rules", why:"Government is one agent, but the term covers anyone or anything that teaches culture."},
      {t:"A stage in Mead’s theory of the self", why:"Mead’s stages describe how the self develops. Agents are who teaches us."},
      {t:"A person who travels between cultures", why:"That describes a traveler or migrant. Agents of socialization teach culture."}
    ]},
@@ -2940,8 +2940,8 @@ ICA.addUnit({
      {t:"A counterculture", why:"A counterculture rejects mainstream values. A quinceañera is a widely shared tradition."}
    ]},
    {id:"e2u2-q70", lesson:"e2u2-l11", level:3, q:"A teenager’s parents teach him to save money, while the social media he watches praises spending on the latest products. What does this show?", options:[
-     {t:"Agents of socialization can teach opposite messages, and people work out their own path between them.", ok:true, why:"Right. Family and media are both agents, and they don’t always agree."},
-     {t:"Only the family is an agent of socialization.", why:"Media, peers, school and others are agents too."},
+     {t:"Agents can teach opposite messages, and people work out their own path.", ok:true, why:"Right. Agents of socialization don’t always agree. Family and media are both agents, and here they pull in different directions."},
+     {t:"Only the family counts as an agent of socialization, so the media’s message doesn’t matter.", why:"Media, peers, school and others are agents too."},
      {t:"He is in a total institution.", why:"A total institution controls all of daily life. Nothing here suggests that."},
      {t:"This is resocialization.", why:"Resocialization means unlearning old norms after a big change. He is getting two messages at once."}
    ]},
@@ -2964,8 +2964,8 @@ ICA.addUnit({
      {t:"From 3 to 24, an increase of 21", why:"8 × 7 ÷ 2 is 28, not 24. Check the multiplication."}
    ]},
    {id:"e2u2-q74", lesson:"e2u2-l12", level:1, q:"What is the difference between conformity and obedience?", options:[
-     {t:"Conformity is going along with equals in a group; obedience is following orders from authority.", ok:true, why:"Right. Asch studied conformity to peers; Milgram studied obedience to an authority figure."},
-     {t:"Conformity is always harmful; obedience is always helpful.", why:"Either can be helpful or harmful, depending on the situation."},
+     {t:"Conformity is going along with equals; obedience is following orders from authority.", ok:true, why:"Right. Asch studied conformity to peers; Milgram studied obedience to an authority figure."},
+     {t:"Conformity is always harmful to a group, while obedience to a leader is always helpful.", why:"Either can be helpful or harmful, depending on the situation."},
      {t:"They mean the same thing.", why:"They differ in where the pressure comes from: equals or authority."},
      {t:"Obedience happens in groups; conformity happens alone.", why:"Conformity needs a group to conform to. Obedience needs an authority."}
    ]},
@@ -2976,8 +2976,8 @@ ICA.addUnit({
      {t:"Real shocks were given.", why:"No real shocks were given in any version. The learner was an actor."}
    ]},
    {id:"e2u2-q76", lesson:"e2u2-l12", level:3, q:"A 1996 review of conformity studies across many countries found that conformity tended to be higher in some societies than others. What is the most careful conclusion?", options:[
-     {t:"Culture can affect how strongly people conform, so findings from one country shouldn’t be assumed everywhere.", ok:true, why:"Right. Bond and Smith found differences linked to how much societies value the group over the individual."},
-     {t:"People in some countries always conform, and people in others never do.", why:"The review found differences in averages, not all-or-nothing differences."},
+     {t:"Culture can affect conformity, so one country’s findings shouldn’t be assumed everywhere.", ok:true, why:"Right. Bond and Smith found differences linked to how much societies value the group over the individual."},
+     {t:"People in some countries always conform, and people in other countries never conform at all.", why:"The review found differences in averages, not all-or-nothing differences."},
      {t:"Asch’s study was wrong.", why:"His basic finding appeared in many places; its strength varied."},
      {t:"Conformity is purely genetic.", why:"Differences linked to culture point to learning, not only genes."}
    ]},
@@ -2991,7 +2991,7 @@ ICA.addUnit({
      {t:"Weber’s worry about an “iron cage” of rules", ok:true, why:"Right. Rules made for efficiency can trap people when nobody asks what the rules are for."},
      {t:"A primary group", why:"A primary group is small and personal. A council office is a formal organization."},
      {t:"The looking-glass self", why:"That is about how we imagine others see us."},
-     {t:"Organic solidarity", why:"Organic solidarity is unity through interdependence, not rigid rules."}
+     {t:"Durkheim’s organic solidarity among specialized workers", why:"Organic solidarity is unity through interdependence, not rigid rules."}
    ]}
   ]
 });

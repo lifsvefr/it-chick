@@ -43,7 +43,7 @@ ICA.addUnit({
     ]},
     {h:"Your starting poster", body:[
       "Before you learn anything new, make one design. In lesson 13 you will do the same task again, and the Design Lab will put the two versions on top of each other with a handle you drag to wipe from one to the other. Don’t study first. Do what feels right to you today.",
-      "**How to use the lab:** add things with the buttons under the page: **＋ Heading**, **＋ Text**, **＋ Shape** and **＋ Symbol** (simple pictures such as a moon or a music note). Tap a block to select it, and drag it to move it. If you get stuck, tap the **?** button for “How to use this studio”. When you finish, tap **☆ Save version**, then tick only the rubric points that are really true.",
+      "**How to use the lab:** add things with the buttons under the page: **＋ Heading**, **＋ Text**, **＋ Shape** and **＋ Symbol** (simple pictures such as a moon or a music note). Tap a block to select it, and drag it to move it. If you get stuck, tap the **?** button for “How to use this studio”. When you finish, tap **☆ Save version**, then check only the rubric points that are really true.",
       {lab:"design", tool:"poster", task:"d1u3-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: a night market poster",
        prompt:"Make an A4 poster for a summer night market. Put every fact from the brief on it, and arrange them so people notice the poster and find the day, time and place quickly. Work quickly and don’t polish. Then save.",
        text:"**Starting task: a night market poster.**\n\nThe town holds a night market by the harbor every Friday in August. Make an A4 poster for it, to put up in shops and cafés.\n\n**Title:** “Night Market”\n**Subtitle:** “Street food, live music and local crafts”\n**When:** “Every Friday in August, 6–11 p.m.”\n**Where:** “Harbor Square, by the old ferry pier”\n**Extra:** “Free entry · Bring your own cup”\n\n**Your task:** the lab opens a blank poster. Add the facts, and arrange them so people notice the poster and can find the day, time and place quickly. You may use any fonts, colors, shapes and symbols.\n\nThere is no wrong answer. In lesson 13 you will make the same poster again and compare the two.",
@@ -505,10 +505,10 @@ ICA.addUnit({
     {id:"d1u3-l3-x4", after:3, type:"sort", q:"Sort each pair by its value contrast.", buckets:["Strong value contrast","Weak value contrast"], items:[
       {t:"Black text on white", b:0, why:"The darkest and the lightest values."},
       {t:"Yellow text on white", b:1, why:"Yellow is a very light color, close to white."},
-      {t:"White text on dark green", b:0, why:"Very light on very dark."},
-      {t:"Red text on a green of the same darkness", b:1, why:"Different hues, but the same value."},
+      {t:"White text on dark green", b:0, why:"It puts very light text on a very dark color."},
+      {t:"Red text on a green of the same darkness", b:1, why:"The hues are different, but the value is the same."},
       {t:"Mid-gray text on a slightly darker gray", b:1, why:"The two values are close."},
-      {t:"Navy text on pale cream", b:0, why:"Dark on light."}
+      {t:"Navy text on pale cream", b:0, why:"It puts dark text on a light color."}
     ]},
     {id:"d1u3-l3-x5", after:6, type:"mcq", q:"What is a notan sketch for?", options:[
       {t:"Choosing the exact colors and inks for a print job at the shop", why:"A notan sketch uses only two or three values, before any colors."},
@@ -839,7 +839,7 @@ ICA.addUnit({
       {t:"One word in bold, italic, underlined and red", b:1, why:"Four signals at once is shouting."},
       {t:"One strong color for the main button only", b:0, why:"The color marks the main action."},
       {t:"Three different highlight colors on one page", b:1, why:"Readers can’t tell which color matters."},
-      {t:"A larger size for the title only", b:0, why:"Size contrast on the most important element."}
+      {t:"A larger size for the title only", b:0, why:"It uses size contrast on the most important element only."}
     ]},
     {id:"d1u3-l5-x8", after:10, type:"mcq", q:"A dark teal button with white text is on a white page. Which two contrast checks are most useful?", options:[
       {t:"The text on the button (4.5:1), and the button on the page (3:1)", ok:true, why:"WCAG requires 4.5:1 for the text. A 3:1 button shape is not always required, but it helps people see the button."},
@@ -963,7 +963,7 @@ ICA.addUnit({
       {t:"The band’s name", why:"It is what most people decide on."},
       {t:"The date and the place", why:"People who are interested need these next."},
       {t:"Ticket price and website", why:"Useful for people who stop and read."},
-      {t:"Sponsors’ logos", why:"Usually the least important for the reader."}
+      {t:"Sponsors’ logos", why:"They are usually the least important part for the reader."}
     ]},
     {id:"d1u3-l6-x3", after:1, type:"mcq", q:"On a poster, the date is lost among the small details. You want it at level 2, but not bigger than the title. What is the best change?", options:[
       {t:"Make it bold, a bit larger, and move it under the title", ok:true, why:"Weight, size, position and space together lift it one level."},
@@ -994,7 +994,7 @@ ICA.addUnit({
       {t:"Saturday, September 19 · 9 a.m. to noon", b:1, why:"People need the when to come."},
       {t:"Meet at the boathouse, River Road", b:1, why:"People need the where to come."},
       {t:"Gloves, bags and grabbers provided", b:2, why:"A useful detail for people who stop."},
-      {t:"Organized by Friends of the River", b:2, why:"Credit for the organizer, rarely above level 3."},
+      {t:"Organized by Friends of the River", b:2, why:"It gives credit to the organizer, and credit is rarely above level 3."},
       {t:"Children welcome with an adult", b:2, why:"A detail for people who are already interested."}
     ]},
     {id:"d1u3-l6-x8", after:9, type:"mcq", q:"Your poster uses six different text sizes, and testers remember different things. What should you try first?", options:[
@@ -1298,7 +1298,7 @@ ICA.addUnit({
       {t:"So the signs are harder to copy", why:"Repetition is about recognition and learning, not copying."}
     ]},
     {id:"d1u3-l8-x2", after:1, type:"match", q:"Match each rhythm to an example.", pairs:[
-      ["Regular","Fence posts the same distance apart","Same element, same spacing."],
+      ["Regular","Fence posts the same distance apart","The same element repeats with the same spacing."],
       ["Alternating","A striped awning in two colors","Two elements take turns."],
       ["Progressive","Circles that grow from small to large across a poster","Each step grows."],
       ["Flowing","Dots that follow the curve of a wave","The repeats follow a curve."]
@@ -1618,11 +1618,11 @@ ICA.addUnit({
       {t:"Simple and minimal design with lots of white space", why:"Gestalt is about wholes and groups, not a style."}
     ]},
     {id:"d1u3-l10-x2", after:2, type:"order", q:"Put these events in time order, earliest first.", items:[
-      {t:"Wertheimer’s study of apparent movement", why:"1912, in Frankfurt."},
-      {t:"Rubin’s study of figure and ground", why:"1915, in Copenhagen."},
-      {t:"Wertheimer’s paper on grouping", why:"1923."},
-      {t:"Koffka’s book Principles of Gestalt Psychology", why:"1935."},
-      {t:"Arnheim’s Art and Visual Perception", why:"1954."}
+      {t:"Wertheimer’s study of apparent movement", why:"This happened in 1912, in Frankfurt."},
+      {t:"Rubin’s study of figure and ground", why:"This happened in 1915, in Copenhagen."},
+      {t:"Wertheimer’s paper on grouping", why:"This happened in 1923."},
+      {t:"Koffka’s book Principles of Gestalt Psychology", why:"This happened in 1935."},
+      {t:"Arnheim’s Art and Visual Perception", why:"This happened in 1954."}
     ]},
     {id:"d1u3-l10-x3", after:2, type:"mcq", q:"Which three psychologists are usually named as the founders of Gestalt psychology?", options:[
       {t:"Max Wertheimer, Wolfgang Köhler and Kurt Koffka", ok:true, why:"The 1912 study on apparent movement brought the three together."},
@@ -1880,7 +1880,7 @@ ICA.addUnit({
       ["Nothing stands out; every line is the same","Contrast and emphasis","Make one thing clearly different."],
       ["Every block starts at a different place on the left","Alignment","Line edges up on shared lines."],
       ["The date is at the top and the time at the bottom","Proximity","Facts that belong together should appear together."],
-      ["The slides in a deck don’t look related","Repetition","Repeat type, colors and layout."]
+      ["The slides in a deck don’t look related","Repetition","Repeating type, colors and layout makes the slides look related."]
     ]},
     {id:"d1u3-l11-x2", after:1, type:"mcq", q:"Why make three different compositions before choosing one?", options:[
       {t:"To compare real options instead of polishing the first idea", ok:true, why:"Comparing different versions usually leads to a stronger design."},
@@ -1891,8 +1891,8 @@ ICA.addUnit({
     {id:"d1u3-l11-x3", after:1, type:"sort", q:"Review: is each one an element or a principle?", buckets:["Element","Principle"], items:[
       {t:"Texture", b:0, why:"A surface quality you can see or feel."},
       {t:"Hierarchy", b:1, why:"An order of importance, which arranges elements."},
-      {t:"Shape", b:0, why:"An area with an edge."},
-      {t:"Proximity", b:1, why:"A way of grouping by distance."},
+      {t:"Shape", b:0, why:"A shape is an area with an edge, so it is an element."},
+      {t:"Proximity", b:1, why:"Proximity is a way of grouping by distance, so it is a principle."},
       {t:"Value", b:0, why:"How light or dark something is."},
       {t:"Rhythm", b:1, why:"Repetition with timing, which arranges elements."}
     ]},
@@ -1906,7 +1906,7 @@ ICA.addUnit({
       {t:"Squint test each version", why:"A quick check of what stands out, with no one else needed."},
       {t:"Five-second test with another person", why:"Then check what real people remember."},
       {t:"Go through the rubric and the toolbox table", why:"A detailed check, row by row."},
-      {t:"Star the strongest and write why", why:"Judge last, against the job, with a reason."}
+      {t:"Star the strongest and write why", why:"You judge last, against the job, and give a reason."}
     ]},
     {id:"d1u3-l11-x6", after:5, type:"mcq", q:"In a five-second test, your tester remembers “Community Fridge” but not “Take what you need”, which you meant as level 1. What should you do?", options:[
       {t:"Make the slogan clearly bigger or stronger than the name, then test again", ok:true, why:"Fix the hierarchy so level 1 is seen first, then retest."},
@@ -2089,7 +2089,7 @@ ICA.addUnit({
      {t:"Put more space above each heading than below it", ok:true, why:"The heading then joins the text it introduces."},
      {t:"Center all the headings", why:"Centering doesn’t fix which paragraph the heading belongs to."},
      {t:"Make the headings red", why:"Color doesn’t fix spacing."},
-     {t:"Remove the space around headings", why:"Then they no longer stand out."}
+     {t:"Remove all the space above and below each heading", why:"Then they no longer stand out."}
    ]},
    {id:"d1u3-cp08", lesson:"d1u3-l8", level:2, q:"A club’s posters each use a different typeface, color and layout, and people don’t recognize them as the club’s. What would help most?", options:[
      {t:"Repeat a few features on every poster", ok:true, why:"Repetition makes a series recognizable."},
@@ -2116,7 +2116,7 @@ ICA.addUnit({
      {t:"Gestalt principles only apply to therapy", why:"Gestalt therapy is a different field that borrowed the word."}
    ]},
    {id:"d1u3-cp12", lesson:"d1u3-l11", level:2, q:"You made three compositions of one message. How should you choose?", options:[
-     {t:"Test them and choose the best for the job, with a reason", ok:true, why:"Judge against the job, with evidence."},
+     {t:"Test them and choose the best for the job, with a reason", ok:true, why:"Judge against the job, and use evidence."},
      {t:"Choose the one you made last", why:"The order you made them in says nothing about quality."},
      {t:"Choose the one with the most colors", why:"More colors don’t make a stronger design."},
      {t:"Combine the best parts of all three versions into one new page", why:"Pasting versions together usually weakens the design."}
@@ -2495,7 +2495,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u3-q13", lesson:"d1u3-l3", level:1, q:"What is value contrast?", options:[
-     {t:"The difference in lightness between two things", ok:true, why:"For example, between text and its background."},
+     {t:"The difference in lightness between two things", ok:true, why:"One example is the difference between text and its background."},
      {t:"The difference in price between two print jobs", why:"Value here means lightness."},
      {t:"The difference between two hues of the same lightness", why:"Those have hue contrast but little value contrast."},
      {t:"How shiny a surface is", why:"Shine is closer to texture."}
@@ -2655,7 +2655,7 @@ ICA.addUnit({
      {t:"Scale", why:"The sizes are not the problem."}
    ]},
    {id:"d1u3-q39", lesson:"d1u3-l7", level:1, q:"What is optical alignment?", options:[
-     {t:"Adjusting by eye where measured alignment looks wrong", ok:true, why:"For example, nudging a triangle or enlarging a circle slightly."},
+     {t:"Adjusting by eye where measured alignment looks wrong", ok:true, why:"For example, you nudge a triangle or make a circle slightly larger."},
      {t:"Aligning text and images by looking at them through a camera", why:"It is about how things look, not about cameras."},
      {t:"Centering everything on the page", why:"Centering is one alignment; optical alignment is a correction."},
      {t:"Lining up things only on screens", why:"It applies to print too."}
@@ -2772,7 +2772,7 @@ ICA.addUnit({
      {t:"Figure–ground and texture", why:"They don’t explain following one line."}
    ]},
    {id:"d1u3-q58", lesson:"d1u3-l10", level:1, q:"Which principles did Stephen Palmer and colleagues add in the 1990s?", options:[
-     {t:"Common region and connectedness", ok:true, why:"Palmer in 1992, and Palmer and Rock in 1994."},
+     {t:"Common region and connectedness", ok:true, why:"Palmer described common region in 1992, and Palmer and Rock described connectedness in 1994."},
      {t:"Proximity and similarity", why:"Those were described by Wertheimer in 1923."},
      {t:"Figure and ground", why:"Rubin studied that in 1915."},
      {t:"Balance and rhythm", why:"These are design principles, not grouping principles."}
@@ -2797,7 +2797,7 @@ ICA.addUnit({
      {t:"The printing paper", why:"Paper is a material, not the arrangement."}
    ]},
    {id:"d1u3-q62", lesson:"d1u3-l11", level:2, q:"Your three compositions of one message should differ in what way?", options:[
-     {t:"Each is led by different principles, with the same hierarchy", ok:true, why:"Different arrangements of the same order of importance."},
+     {t:"Each is led by different principles, with the same hierarchy", ok:true, why:"They are different arrangements of the same order of importance."},
      {t:"Each has a different message", why:"The message stays the same."},
      {t:"Each uses a different brief", why:"It is one brief, arranged three ways."},
      {t:"Only the colors change, so that each version has its own palette", why:"Color alone rarely makes three real options."}
@@ -2863,7 +2863,7 @@ ICA.addUnit({
      {t:"A different color frame for every photo", why:"Random colors break groups apart instead of making them."}
    ]},
    {id:"d1u3-q73", lesson:"d1u3-l11", level:2, q:"When you judge three compositions of one poster, what should your judgment be based on?", options:[
-     {t:"What people see first, and whether that fits the job", ok:true, why:"Judge against the job, with a reason."},
+     {t:"What people see first, and whether that fits the job", ok:true, why:"Judge against the job, and give a reason."},
      {t:"Which colors you personally like best", why:"Taste alone doesn’t say whether the design works."},
      {t:"Which version took the longest to make", why:"Effort doesn’t decide what works."},
      {t:"Which version uses the most principles", why:"More principles don’t make a design better."}

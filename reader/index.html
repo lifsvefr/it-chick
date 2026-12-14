@@ -218,7 +218,7 @@ html[data-eink="on"] .ra-bar button,html[data-eink="on"] .ra-bar select{backgrou
 window.ICA_READER = {books:{}, ch:{}, addBook:function(b){ this.books[b.id] = b; }, addChapter:function(id, n, secs){ this.ch[id+"/"+n] = secs; }};
 (function(){
 var esc = ICA.esc, app = document.getElementById("app"), bar, R = window.ICA_READER;
-function setTitle(t){ document.title = t + " · Reader"; bar.querySelector(".title").textContent = "Reader"; }
+function setTitle(t){ document.title = t === "Reader" ? "Reader · IT CHICK Academy" : t + " · Reader"; bar.querySelector(".title").textContent = "Reader"; }
 function load(src){ return new Promise(function(ok, no){ var s = document.createElement("script"); s.src = src + "?v=" + ICA.version; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
 function book(id){ return R.books[id] ? Promise.resolve(R.books[id]) : load("books/"+id+"/index.js").then(function(){ return R.books[id]; }); }
 function chapter(id, n){ return R.ch[id+"/"+n] ? Promise.resolve(R.ch[id+"/"+n]) : load("books/"+id+"/ch"+n+".js").then(function(){ return R.ch[id+"/"+n]; }); }

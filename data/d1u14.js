@@ -140,8 +140,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l1-x1", after:2, type:"order", q:"Put the four phases of the Double Diamond in order.", items:[
-      {t:"Discover", why:"Open out: learn about the problem and the people."},
-      {t:"Define", why:"Narrow: write down the real problem."},
+      {t:"Discover", why:"First you open out and learn about the problem and the people."},
+      {t:"Define", why:"Then you narrow down and write the real problem."},
       {t:"Develop", why:"Open out again: make and test several solutions."},
       {t:"Deliver", why:"Narrow: finish the one that works."}
     ]},
@@ -166,7 +166,7 @@ ICA.addUnit({
     {id:"d1u14-l1-x5", after:9, type:"sort", q:"Which diamond does each d.school mode belong to most?", buckets:["First diamond: the problem","Second diamond: the solution"], items:[
       {t:"Empathize", b:0, why:"Learning about people is Discover."},
       {t:"Define", b:0, why:"Stating the need is the narrow end of the first diamond."},
-      {t:"Ideate", b:1, why:"Many ideas: the second diamond opens out."},
+      {t:"Ideate", b:1, why:"Ideating makes many ideas, and the second diamond opens out."},
       {t:"Prototype", b:1, why:"Building possible solutions is Develop."},
       {t:"Test", b:1, why:"Testing solutions with people is Develop and Deliver."}
     ]},
@@ -383,11 +383,11 @@ ICA.addUnit({
     {h:"Spot the problems", body:[
       {h:"Your turn 2"},
       "Tomás made this moodboard for a community garden’s open day. The garden wants new volunteers of all ages. In your notes, find **four** problems, and write a fix for each.",
-      {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="4" y="4" width="332" height="206" rx="8" stroke-width="2"/><rect class="d-gold" x="14" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="64" y="40" text-anchor="middle">famous photo</text><text class="s" x="64" y="58" text-anchor="middle">“use on poster!”</text><rect class="d-sage" x="120" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="170" y="40" text-anchor="middle">AI image:</text><text class="s" x="170" y="58" text-anchor="middle">“volunteers”</text><rect class="d-rose" x="226" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="276" y="40" text-anchor="middle">pattern from</text><text class="s" x="276" y="58" text-anchor="middle">a sacred cloth</text><rect class="d-gold" x="14" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="40" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="66" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="92" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="118" y="88" width="20" height="20" stroke-width="1"/><rect class="d-panel" x="144" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="170" y="88" width="20" height="20" stroke-width="1"/><rect class="d-gold" x="196" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="222" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="248" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="274" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="300" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="14" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="64" y="165" text-anchor="middle">neon party</text><rect class="d-panel" x="120" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="170" y="165" text-anchor="middle">grey office</text><rect class="d-gold" x="226" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="276" y="165" text-anchor="middle">old map</text></svg>', alt:"A moodboard. Top row: a famous photo with the note use on poster, an AI image labeled volunteers, and a pattern from a sacred cloth. Middle: a row of twelve color squares in many colors. Bottom row: three images labeled neon party, grey office and old map. There are no feeling words.", cap:"Tomás’s moodboard for a community garden open day."},
+      {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="4" y="4" width="332" height="206" rx="8" stroke-width="2"/><rect class="d-gold" x="14" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="64" y="40" text-anchor="middle">famous photo</text><text class="s" x="64" y="58" text-anchor="middle">“use on poster!”</text><rect class="d-sage" x="120" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="170" y="40" text-anchor="middle">AI image:</text><text class="s" x="170" y="58" text-anchor="middle">“volunteers”</text><rect class="d-rose" x="226" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="276" y="40" text-anchor="middle">pattern from</text><text class="s" x="276" y="58" text-anchor="middle">a sacred cloth</text><rect class="d-gold" x="14" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="40" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="66" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="92" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="118" y="88" width="20" height="20" stroke-width="1"/><rect class="d-panel" x="144" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="170" y="88" width="20" height="20" stroke-width="1"/><rect class="d-gold" x="196" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="222" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="248" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="274" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="300" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="14" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="64" y="165" text-anchor="middle">neon party</text><rect class="d-panel" x="120" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="170" y="165" text-anchor="middle">gray office</text><rect class="d-gold" x="226" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="276" y="165" text-anchor="middle">old map</text></svg>', alt:"A moodboard. Top row: a famous photo with the note use on poster, an AI image labeled volunteers, and a pattern from a sacred cloth. Middle: a row of twelve color squares in many colors. Bottom row: three images labeled neon party, gray office and old map. There are no feeling words.", cap:"Tomás’s moodboard for a community garden open day."},
       "An answer is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. The famous photo is marked “use on poster”. Keep it as a private reference only; use your own photos, or ones whose license allows it.\n2. The AI image is labeled “volunteers”, but they are not real people from the garden. Label it as AI, or use real photos taken with people’s permission.\n3. The pattern comes from a sacred cloth. Learn what it means and who uses it before it goes on a board, or leave it out.\n4. Twelve colors and images that point everywhere (a neon party, a grey office, an old map): there is no direction. Split them into two or three boards, each with three to six colors.\n5. There are no feeling words and no sentence linking the board to the brief. Add three words and one sentence about new volunteers of all ages.", label:"Answer to Your turn 2"},
+      {ex:"1. The famous photo is marked “use on poster”. Keep it as a private reference only; use your own photos, or ones whose license allows it.\n2. The AI image is labeled “volunteers”, but they are not real people from the garden. Label it as AI, or use real photos taken with people’s permission.\n3. The pattern comes from a sacred cloth. Learn what it means and who uses it before it goes on a board, or leave it out.\n4. Twelve colors and images that point everywhere (a neon party, a gray office, an old map): there is no direction. Split them into two or three boards, each with three to six colors.\n5. There are no feeling words and no sentence linking the board to the brief. Add three words and one sentence about new volunteers of all ages.", label:"Answer to Your turn 2"},
       "Any four of these five is a strong answer. Problems 1 to 3 are about respect and rights. Problems 4 and 5 are about direction."
     ]},
     {h:"Build a moodboard", body:[
@@ -434,8 +434,8 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l2-x8", after:1, type:"match", q:"Match each tool to what it shows.", pairs:[
       ["Moodboard","A collected feeling: images, colors, type, words","References, not your design yet."],
-      ["Style tile","Your own interface pieces in one style, without a full page","Buttons, headings and colors, made by you."],
-      ["Comparative audit","How similar designs handle the same job","Conventions and gaps."]
+      ["Style tile","Your own interface pieces in one style, without a full page","It shows buttons, headings and colors that you made."],
+      ["Comparative audit","How similar designs handle the same job","It shows conventions and gaps."]
     ]},
     {id:"d1u14-l11-x1", after:4, type:"mcq", q:"Tomás wants a pattern from another culture’s sacred cloth on his moodboard. What should he do first?", options:[
       {t:"Learn what it means and who uses it, and leave it out if borrowing it isn’t right", ok:true, why:"Respectful borrowing starts with knowing what a pattern means to the people who use it."},
@@ -566,8 +566,8 @@ ICA.addUnit({
    try:[
     {id:"d1u14-l3-x1", after:0, type:"sort", q:"Is each activity divergent or convergent thinking?", buckets:["Divergent","Convergent"], items:[
       {t:"Sketching eight different poster ideas", b:0, why:"Many different answers to one question."},
-      {t:"Scoring ideas against the brief", b:1, why:"Comparing and choosing."},
-      {t:"Listing 30 possible headlines", b:0, why:"Quantity first, no judging."},
+      {t:"Scoring ideas against the brief", b:1, why:"Scoring means comparing and choosing."},
+      {t:"Listing 30 possible headlines", b:0, why:"It puts quantity first, with no judging."},
       {t:"Combining the best two ideas into one", b:1, why:"Narrowing toward one answer."},
       {t:"Asking “What else could lead the poster?”", b:0, why:"It opens up new options."}
     ]},
@@ -595,12 +595,12 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l3-x6", after:7, type:"order", q:"Put these steps for choosing between ideas in a sensible order.", items:[
       {t:"Take criteria from the brief and problem statement", why:"Decide how to judge before judging."},
-      {t:"Score every idea against the criteria", why:"Now compare fairly."},
+      {t:"Score every idea against the criteria", why:"Now you compare the ideas fairly."},
       {t:"Keep the top two or three and look for combinations", why:"Narrow, but not to one yet."},
-      {t:"Build the strongest direction properly", why:"Only now invest real time."}
+      {t:"Build the strongest direction properly", why:"Only now do you invest real time."}
     ]},
     {id:"d1u14-l3-x7", after:7, type:"mcq", q:"A team uses dot voting, one person at a time, in front of everyone. What is the main risk?", options:[
-      {t:"People copy dots already placed, so early votes decide", ok:true, why:"Vote silently and at the same time, against criteria."},
+      {t:"People copy dots already placed, so early votes decide", ok:true, why:"To avoid this, vote silently and at the same time, against criteria."},
       {t:"The idea with the most dots must then be built exactly as drawn", why:"Votes guide a choice; they don’t fix the design."},
       {t:"Nobody can vote for more than one idea", why:"Dot voting usually gives several dots each."},
       {t:"Dot voting is too slow for real teams with deadlines", why:"It is fast; that is why teams use it."}
@@ -608,8 +608,8 @@ ICA.addUnit({
     {id:"d1u14-l3-x8", after:3, type:"mcq", q:"Which change makes a new idea, not just a new version?", options:[
       {t:"Letting a big photo lead instead of the headline", ok:true, why:"It changes what leads: a big change."},
       {t:"Moving the headline 5 mm higher", why:"That is a small adjustment of the same idea."},
-      {t:"Making the date one size bigger", why:"A version, not a new direction."},
-      {t:"Changing the blue to a slightly darker shade of the same blue", why:"Too small to count as a different idea."}
+      {t:"Making the date one size bigger", why:"This makes a version, not a new direction."},
+      {t:"Changing the blue to a slightly darker shade of the same blue", why:"That is too small to count as a different idea."}
     ]},
     {id:"d1u14-l3-x9", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="6" y="6" width="328" height="118" rx="6" stroke-width="1.5"/><text class="s" x="14" y="28" font-weight="bold">Idea</text><text class="s" x="90" y="28" font-weight="bold">Stops</text><text class="s" x="160" y="28" font-weight="bold">Free</text><text class="s" x="226" y="28" font-weight="bold">Friendly</text><text class="s" x="290" y="28" font-weight="bold">Total</text><path class="d-soft" d="M6 36 H334" stroke-width="1"/><text class="s" x="14" y="58">A flag</text><text class="s" x="100" y="58">3</text><text class="s" x="168" y="58">1</text><text class="s" x="240" y="58">2</text><text class="s" x="300" y="58">6</text><text class="s" x="14" y="84">B words</text><text class="s" x="100" y="84">2</text><text class="s" x="168" y="84">3</text><text class="s" x="240" y="84">3</text><text class="s" x="300" y="84">8</text><text class="s" x="14" y="110">C photo</text><text class="s" x="100" y="110">2</text><text class="s" x="168" y="110">1</text><text class="s" x="240" y="110">2</text><text class="s" x="300" y="110">5</text></svg>', alt:"A scoring table. Idea A, flag: stops 3, free 1, friendly 2, total 6. Idea B, words: 2, 3, 3, total 8. Idea C, photo: 2, 1, 2, total 5.", q:"The designer likes idea A best. Based on this scoring against the brief, which idea should lead?", options:[
       {t:"A", why:"It stops people best, but it scores low on saying free and welcome."},
@@ -744,14 +744,14 @@ ICA.addUnit({
    try:[
     {id:"d1u14-l4-x1", after:1, type:"mcq", q:"Which comment is kind, specific and helpful?", options:[
       {t:"“The phone number is lighter than the rest, and I missed it. Could it be as dark as the address?”", ok:true, why:"It names a part, explains the effect and suggests a change."},
-      {t:"“Great job!”", why:"Kind, but not specific or helpful."},
-      {t:"“The text is wrong.”", why:"Not specific: which text, and wrong how?"},
+      {t:"“Great job!”", why:"It is kind, but not specific or helpful."},
+      {t:"“The text is wrong.”", why:"It is not specific: which text, and wrong how?"},
       {t:"“Honestly, a child could have made this. It is so simple and plain that I don’t know where to start.”", why:"Not kind, and gives nothing to act on."}
     ]},
     {id:"d1u14-l4-x2", after:2, type:"order", q:"Put Connor and Irizarry’s critique questions in order.", items:[
       {t:"What is the objective?", why:"Start with what the design is for."},
       {t:"Which elements relate to it?", why:"Then find the parts that matter."},
-      {t:"Are they effective?", why:"Judge those parts against the objective."},
+      {t:"Are they effective?", why:"You judge those parts against the objective."},
       {t:"Why, or why not?", why:"Give the reason, so the designer can act."}
     ]},
     {id:"d1u14-l4-x3", after:6, type:"order", q:"Put the four steps of the Critical Response Process in order.", items:[
@@ -765,7 +765,7 @@ ICA.addUnit({
       {t:"“Why is the logo so tiny?”", b:1, why:"“So tiny” is a judgment."},
       {t:"“How did you choose the typeface?”", b:0, why:"It asks about the thinking, not for a change."},
       {t:"“Don’t you think it needs more color?”", b:1, why:"“Don’t you think” pushes an opinion."},
-      {t:"“Where will the poster hang?”", b:0, why:"A factual question with no judgment."},
+      {t:"“Where will the poster hang?”", b:0, why:"It is a factual question with no judgment."},
       {t:"“Isn’t the photo too dark?”", b:1, why:"“Too” makes it an opinion."}
     ]},
     {id:"d1u14-l4-x5", after:6, type:"mcq", q:"In the Critical Response Process, how does a responder give an opinion?", options:[
@@ -776,7 +776,7 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l4-x6", after:10, type:"match", q:"Match each situation to a fitting critique format.", pairs:[
       ["Thirty people, ten minutes, several languages","Silent critique with written notes","Everyone can respond at once, in writing."],
-      ["Two beginners want a quick check","I like, I wish, What if","Simple and fast."],
+      ["Two beginners want a quick check","I like, I wish, What if","This format is simple and fast."],
       ["A designer wants control over a sensitive piece","Critical Response Process","The artist leads, and opinions need permission."],
       ["A meeting where two people always talk most","Round robin","Everyone speaks in turn."]
     ]},
@@ -913,20 +913,20 @@ ICA.addUnit({
       {t:"Ignore it, because visitors aren’t designers and don’t understand type", why:"Visitors are the people the design is for."}
     ]},
     {id:"d1u14-l5-x2", after:1, type:"match", q:"Match each prescription to the problem it might hide.", pairs:[
-      ["“Make the logo bigger.”","People can’t tell who the event is from","A visibility problem, not a size order."],
-      ["“Add a map.”","People don’t know how to get there","Place, not a map as such."],
-      ["“Use brighter colors.”","It feels too quiet for the event","A feeling, not a color order."]
+      ["“Make the logo bigger.”","People can’t tell who the event is from","It is a visibility problem, not an order about size."],
+      ["“Add a map.”","People don’t know how to get there","The problem is finding the place, not a map as such."],
+      ["“Use brighter colors.”","It feels too quiet for the event","It is about a feeling, not an order about color."]
     ]},
     {id:"d1u14-l5-x3", after:4, type:"mcq", q:"You have three rough pencil sketches. What feedback should you ask for?", options:[
       {t:"Which idea makes people want to come, and what they read first", ok:true, why:"At the sketch stage, ask about the idea and the main message."},
       {t:"Whether the colors are right", why:"Sketches have no final colors yet."},
       {t:"Whether the spelling is correct", why:"Spelling comes near the end."},
-      {t:"Whether the spacing between every pair of lines is exactly right, down to the point", why:"Too early for fine details."}
+      {t:"Whether the spacing between every pair of lines is exactly right, down to the point", why:"It is too early for fine details."}
     ]},
     {id:"d1u14-l5-x4", after:5, type:"sort", q:"Choose a decision for each comment on Ama’s poster.", buckets:["Act","Test","Park","Decline"], items:[
       {t:"Three neighbors ask whether it costs money", b:0, why:"A pattern that matches the problem statement."},
       {t:"An artist wants a photo of her own work on it", b:1, why:"It might help or hurt; try it with the audience."},
-      {t:"“A list of all the artists would be great on the website”", b:2, why:"Good idea, but for another piece."},
+      {t:"“A list of all the artists would be great on the website”", b:2, why:"It is a good idea, but it is for another piece."},
       {t:"“I just don’t like orange”", b:3, why:"One person’s taste, against the chosen direction."}
     ]},
     {id:"d1u14-l5-x5", after:6, type:"mcq", q:"An art critic says the poster is “too simple”. Two neighbors say it is “clear and friendly”. The brief targets neighbors who don’t usually come. What should you do?", options:[
@@ -946,7 +946,7 @@ ICA.addUnit({
       {t:"Nothing: more feedback always improves a design", why:"Feedback needs decisions, not just addition."}
     ]},
     {id:"d1u14-l5-x8", after:5, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="4" y="4" width="332" height="100" rx="6" stroke-width="1.5"/><text class="s" x="12" y="24" font-weight="bold">Who</text><text class="s" x="70" y="24" font-weight="bold">Said</text><text class="s" x="200" y="24" font-weight="bold">Problem</text><path class="d-soft" d="M4 32 H336" stroke-width="1"/><text class="s" x="12" y="56">Ravi</text><text class="s" x="70" y="56">“Where is it?”</text><text class="s" x="200" y="56">?</text><text class="s" x="12" y="88">Tomás</text><text class="s" x="70" y="88">“Add a map!”</text><text class="s" x="200" y="88">?</text></svg>', alt:"A feedback log with two rows. Ravi said: Where is it? Tomás said: Add a map! The problem column is empty for both.", q:"What do these two comments tell you, taken together?", options:[
-      {t:"Two people point to one problem: the place is hard to find", ok:true, why:"Different solutions, same problem: a strong signal."},
+      {t:"Two people point to one problem: the place is hard to find", ok:true, why:"They suggest different solutions for the same problem, which is a strong signal."},
       {t:"You must add a map, because someone asked for one", why:"A map is one possible solution, maybe not the best on A4."},
       {t:"They disagree, so ignore both", why:"They agree on the problem."},
       {t:"Nothing, because neither person is a designer or knows the brief", why:"The audience’s problems are evidence."}
@@ -1084,13 +1084,13 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l6-x3", after:4, type:"sort", q:"Leila’s agreed scope is one A4 poster and one square post, with two revision rounds. Is each request inside or outside the scope?", buckets:["Inside","Outside"], items:[
       {t:"Changing the poster headline in round one", b:0, why:"A change to an agreed deliverable, within the rounds."},
-      {t:"A website banner", b:1, why:"A new deliverable."},
+      {t:"A website banner", b:1, why:"It is a new deliverable."},
       {t:"Moving the date on the post in round two", b:0, why:"A change inside the second round."},
       {t:"A third round of changes", b:1, why:"Two rounds were agreed."},
       {t:"Printing 200 posters", b:1, why:"Printing was listed as not included."}
     ]},
     {id:"d1u14-l6-x4", after:5, type:"mcq", q:"What is spec work?", options:[
-      {t:"Doing full design work for free in the hope of being chosen or paid later", ok:true, why:"For example, many design “contests”."},
+      {t:"Doing full design work for free in the hope of being chosen or paid later", ok:true, why:"Many design “contests” are examples of spec work."},
       {t:"Writing the technical specifications for a print job: paper, size, colors and quantity", why:"That is a spec sheet, not spec work."},
       {t:"Any work for a charity", why:"Choosing to help a cause, with an agreed scope, is different."},
       {t:"Work paid by the hour instead of by the project", why:"That is an hourly rate."}
@@ -1247,20 +1247,20 @@ ICA.addUnit({
     {id:"d1u14-l7-x1", after:1, type:"order", q:"Put the five steps of a design presentation in order.", items:[
       {t:"Goal and audience", why:"Everyone judges against the same thing."},
       {t:"What we learned", why:"Research explains the choices that follow."},
-      {t:"The idea, in one sentence", why:"A short summary before the details."},
+      {t:"The idea, in one sentence", why:"You give a short summary before the details."},
       {t:"Walk through the design", why:"In the order people will see it."},
       {t:"What I need from you", why:"End with a clear request."}
     ]},
     {id:"d1u14-l7-x2", after:4, type:"sort", q:"Is each sentence a design rationale or only an adjective?", buckets:["Rationale","Only an adjective"], items:[
-      {t:"“The date is bold because people must find it in two seconds.”", b:0, why:"A choice, a reason and the audience."},
-      {t:"“It’s clean and modern.”", b:1, why:"Opinions, with no reason."},
+      {t:"“The date is bold because people must find it in two seconds.”", b:0, why:"It names a choice, a reason and the audience."},
+      {t:"“It’s clean and modern.”", b:1, why:"These are opinions, with no reason."},
       {t:"“I used green because the bookshop’s sign is green, so people connect them.”", b:0, why:"Linked to recognition by the audience."},
-      {t:"“The layout is fun.”", b:1, why:"An adjective, not a reason."},
+      {t:"“The layout is fun.”", b:1, why:"It is an adjective, not a reason."},
       {t:"“The photo shows families because families are the audience.”", b:0, why:"Linked to the audience."}
     ]},
     {id:"d1u14-l7-x3", after:3, type:"mcq", q:"Which rule about presenting options is good advice?", options:[
       {t:"Present only options you would be happy to deliver", ok:true, why:"Clients often choose a weak option added to fill space."},
-      {t:"Always present exactly ten options", why:"Too many make it hard to decide."},
+      {t:"Always present exactly ten options", why:"Too many options make it hard to decide."},
       {t:"Never say which option you recommend", why:"Your recommendation, with reasons, helps the client decide."},
       {t:"Make the options nearly identical so the choice feels easy", why:"Real options should differ in a big way."}
     ]},
@@ -1282,12 +1282,12 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l7-x7", after:8, type:"mcq", q:"You can’t meet the client, so you send a written walkthrough. How should it end?", options:[
       {t:"With a clear question and a date, such as “Please choose A or B by Friday.”", ok:true, why:"Without a request and a date, nothing gets decided."},
-      {t:"With “Let me know what you think!”", why:"Too open; it invites taste comments without a decision."},
+      {t:"With “Let me know what you think!”", why:"It is too open; it invites taste comments without a decision."},
       {t:"With a list of every typeface you tried", why:"That doesn’t help the client decide."},
       {t:"With an apology for not meeting in person, and an offer to meet whenever they are free", why:"A clear request is more useful."}
     ]},
     {id:"d1u14-l7-x8", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="8" y="16" font-weight="bold">B</text><g stroke-width="1"><rect class="d-panel" x="8" y="24" width="26" height="36"/><rect class="d-panel" x="38" y="24" width="26" height="36"/><rect class="d-panel" x="68" y="24" width="26" height="36"/><rect class="d-panel" x="98" y="24" width="26" height="36"/><rect class="d-panel" x="128" y="24" width="26" height="36"/><rect class="d-panel" x="8" y="66" width="26" height="36"/><rect class="d-panel" x="38" y="66" width="26" height="36"/><rect class="d-panel" x="68" y="66" width="26" height="36"/><rect class="d-panel" x="98" y="66" width="26" height="36"/><rect class="d-panel" x="128" y="66" width="26" height="36"/></g><text x="178" y="16" font-weight="bold">A</text><rect class="d-gold" x="190" y="24" width="56" height="78" stroke-width="2"/><rect class="d-lup" x="262" y="24" width="56" height="78" stroke-width="1.5"/><text class="s" x="218" y="120" text-anchor="middle">recommended</text></svg>', alt:"B shows ten small poster options in two rows. A shows two clearly different options, one labeled recommended.", q:"Which presentation follows the advice in this lesson?", options:[
-      {t:"A", ok:true, why:"A few real options, with a clear recommendation."},
+      {t:"A", ok:true, why:"It shows a few real options, with a clear recommendation."},
       {t:"B", why:"Ten options make it hard to decide and suggest you didn’t choose."}
     ]}
    ],
@@ -1419,14 +1419,14 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u14-l8-x1", after:1, type:"mcq", q:"Which file name follows the pattern from this lesson?", options:[
-      {t:"bookshop_poster_v04_2027-05-02.png", ok:true, why:"Project, item, version with a leading zero, ISO date."},
+      {t:"bookshop_poster_v04_2027-05-02.png", ok:true, why:"It has the project, the item, a version with a leading zero and an ISO date."},
       {t:"poster final NEW.png", why:"“Final” and “new” say nothing about order."},
       {t:"bookshop_poster_v4_05-02-27_final_ok.png", why:"No leading zero, and the date is in a local order that doesn’t sort."},
-      {t:"2.png", why:"No project, item or date."}
+      {t:"2.png", why:"It has no project, item or date."}
     ]},
     {id:"d1u14-l8-x2", after:1, type:"order", q:"Put these file names in the order a computer sorts them by name.", items:[
       {t:"flyer_v01_2027-03-03.png", why:"v01 comes first."},
-      {t:"flyer_v02_2027-03-05.png", why:"Then v02."},
+      {t:"flyer_v02_2027-03-05.png", why:"Version v02 comes next."},
       {t:"flyer_v09_2027-03-20.png", why:"v09 before v10, because of the leading zero."},
       {t:"flyer_v10_2027-04-01.png", why:"v10 sorts last."}
     ]},
@@ -1455,7 +1455,7 @@ ICA.addUnit({
       {t:"She should have named the files with “final”", why:"Names don’t protect against loss."}
     ]},
     {id:"d1u14-l8-x7", after:7, type:"sort", q:"Is each habit good or risky when several people work on one design?", buckets:["Good","Risky"], items:[
-      {t:"Keeping one working file in one shared place", b:0, why:"A single source of truth."},
+      {t:"Keeping one working file in one shared place", b:0, why:"It gives a single source of truth."},
       {t:"Emailing working files back and forth", b:1, why:"Copies drift apart."},
       {t:"Saying who is editing now", b:0, why:"Prevents overwriting."},
       {t:"Sending a PNG to people who only need to look", b:0, why:"They see it without touching the working file."},
@@ -1621,8 +1621,8 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l9-x6", after:7, type:"match", q:"Match each session activity to what it helps you learn.", pairs:[
       ["Choosing moodboard cards that feel welcoming","The feeling people want","Pictures show feelings that are hard to say."],
-      ["Ranking and rewriting headlines","The words people really use","Their language, not yours."],
-      ["Sketching “the poster I would stop for”","What people expect to see first","Their hierarchy."]
+      ["Ranking and rewriting headlines","The words people really use","You learn their language, not yours."],
+      ["Sketching “the poster I would stop for”","What people expect to see first","You learn their hierarchy: what they look for first."]
     ]},
     {id:"d1u14-l9-x7", after:8, type:"mcq", q:"In a session, a facilitator asks, “Don’t you think the yellow one is friendlier?” What is wrong?", options:[
       {t:"It leads people toward the facilitator’s own idea", ok:true, why:"Use neutral questions to hear their ideas."},
@@ -1747,10 +1747,10 @@ ICA.addUnit({
    try:[
     {id:"d1u14-l10-x1", after:1, type:"order", q:"Put the parts of a short critique session in order.", items:[
       {t:"The designer shows the poster and reads its goal", why:"Everyone needs the goal first."},
-      {t:"Statements of meaning", why:"What stood out, without judging."},
+      {t:"Statements of meaning", why:"People say what stood out, without judging."},
       {t:"The designer’s own questions", why:"The designer steers toward what they need."},
       {t:"Neutral questions", why:"Responders ask, without opinions."},
-      {t:"Permissioned opinions", why:"Last, and only with a yes."},
+      {t:"Permissioned opinions", why:"Opinions come last, and only when the designer says yes."},
       {t:"Thanks, and what happens next", why:"Close the session, and later close the loop."}
     ]},
     {id:"d1u14-l10-x2", after:2, type:"mcq", q:"Why shouldn’t the designer facilitate their own critique?", options:[
@@ -1768,10 +1768,10 @@ ICA.addUnit({
     {id:"d1u14-l10-x4", after:8, type:"sort", q:"Which methods help with a self-critique, and which don’t?", buckets:["Helps","Doesn’t help much"], items:[
       {t:"Waiting a night before looking again", b:0, why:"Fresh eyes see more."},
       {t:"Looking at it at real size from two meters", b:0, why:"As people will see it."},
-      {t:"Asking yourself “Do I like it?”", b:1, why:"Taste, not the brief."},
+      {t:"Asking yourself “Do I like it?”", b:1, why:"It asks about taste, not the brief."},
       {t:"Looking at a mirrored or gray version", b:0, why:"New views show balance and hierarchy problems."},
-      {t:"Zooming in to 400% to perfect one letter first", b:1, why:"Details before the big picture."},
-      {t:"Sending one person three specific questions", b:0, why:"One outside view."}
+      {t:"Zooming in to 400% to perfect one letter first", b:1, why:"It puts details before the big picture."},
+      {t:"Sending one person three specific questions", b:0, why:"It gives you one outside view."}
     ]},
     {id:"d1u14-l10-x5", after:9, type:"mcq", q:"Your feedback log has nine comments. How many should you act on in this round?", options:[
       {t:"A few, up to about three, chosen against the brief", ok:true, why:"Then you can see what each change did."},
@@ -1781,7 +1781,7 @@ ICA.addUnit({
     ]},
     {id:"d1u14-l10-x7", after:4, type:"mcq", q:"Which of these is the most useful question for step 2, “artist as questioner”?", options:[
       {t:"“From two meters away, can you read the dates?”", ok:true, why:"Specific, linked to the goal, and answerable."},
-      {t:"“Is it good?”", why:"Too vague to answer usefully."},
+      {t:"“Is it good?”", why:"It is too vague to answer usefully."},
       {t:"“Do you like my poster?”", why:"Invites taste, not information."},
       {t:"“Don’t you agree that the yellow strip works really well here?”", why:"It hides an opinion and asks for agreement."}
     ]},
@@ -1914,7 +1914,7 @@ ICA.addUnit({
     {id:"d1u14-l12-x6", after:8, type:"mcq", q:"Which reflection sentence will help you most on your next project?", options:[
       {t:"“Next time I will talk to five people from the audience before I sketch anything.”", ok:true, why:"It names a change you can actually make."},
       {t:"“The poster is much better now.”", why:"True, perhaps, but it doesn’t say what to do differently."},
-      {t:"“I like the yellow.”", why:"Taste, not a lesson for next time."},
+      {t:"“I like the yellow.”", why:"It is taste, not a lesson for next time."},
       {t:"“The process took a long time, so next time I will skip the critique and the co-design session.”", why:"Those steps changed the poster most."}
     ]}
    ],
@@ -1934,8 +1934,8 @@ ICA.addUnit({
      {t:"Nothing: the request is the problem, so the designer can start with the app screens right away", why:"The request names a solution, not a problem."}
    ]},
    {id:"d1u14-cp02", lesson:"d1u14-l11", level:2, q:"Which is the most useful moodboard set to show a client early on?", options:[
-     {t:"Two or three clearly different boards, each with three feeling words linked to the brief", ok:true, why:"They let the client choose a direction."},
-     {t:"One board with every image the designer likes", why:"No clear direction."},
+     {t:"Two or three clearly different boards, each linked to the brief", ok:true, why:"Each board has three feeling words linked to the brief, so the client can choose a direction."},
+     {t:"One board with every image the designer likes", why:"It gives no clear direction."},
      {t:"The finished poster", why:"Too much work before the direction is agreed."},
      {t:"Three boards that look almost the same", why:"The client can’t really choose."}
    ]},
@@ -1948,8 +1948,8 @@ ICA.addUnit({
    {id:"d1u14-cp04", lesson:"d1u14-l4", level:2, q:"Which comment follows the order objective, elements, effective, why?", options:[
      {t:"“The goal is to read from the road. The name is small and pale, so drivers can’t read it. Could it be darker?”", ok:true, why:"It names the goal, the element, whether it works, and why."},
      {t:"“I don’t like it.”", why:"Taste, with no link to the goal."},
-     {t:"“Make the name darker.”", why:"An order without the goal or the reason."},
-     {t:"“It’s nice, but it could be better somehow, maybe with more of something.”", why:"Not specific."}
+     {t:"“Make the name darker.”", why:"It is an order without the goal or the reason."},
+     {t:"“It’s nice, but it could be better somehow, maybe with more of something.”", why:"It is not specific."}
    ]},
    {id:"d1u14-cp05", lesson:"d1u14-l5", level:2, q:"A client says, “Make the photo bigger.” You ask why, and they say, “People don’t see that we sell bikes.” What is the problem to solve?", options:[
      {t:"People can’t tell what the shop sells", ok:true, why:"A bigger photo is one solution; a clearer headline might be another."},
@@ -1958,7 +1958,7 @@ ICA.addUnit({
      {t:"The photo should be replaced by a different, more expensive one from a stock site", why:"Nothing suggests the photo is wrong."}
    ]},
    {id:"d1u14-cp06", lesson:"d1u14-l6", level:2, q:"What is the most useful thing to do right after a first conversation with a client?", options:[
-     {t:"Write back the brief, scope, schedule and revision rounds, and ask them to confirm", ok:true, why:"A written summary prevents most later arguments."},
+     {t:"Write down what you agreed, and ask them to confirm it", ok:true, why:"A written summary of the brief, scope, schedule and revision rounds prevents most later arguments."},
      {t:"Start designing immediately", why:"Without a confirmed brief, you may design the wrong thing."},
      {t:"Send an invoice for the full fee", why:"First agree what you will do."},
      {t:"Wait until they call you again to ask whether you have started on the work", why:"Clarity early is your job."}
@@ -2278,7 +2278,7 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u14-q01", lesson:"d1u14-l1", level:1, q:"What are the four phases of the Double Diamond?", options:[
-     {t:"Discover, Define, Develop, Deliver", ok:true, why:"Two diamonds: the problem, then the solution."},
+     {t:"Discover, Define, Develop, Deliver", ok:true, why:"There are two diamonds: the problem, then the solution."},
      {t:"Empathize, Define, Ideate, Prototype", why:"Those are four of the d.school’s five modes."},
      {t:"Research, Sketch, Make, Test", why:"That is Unit 1’s simpler loop, minus Revise."},
      {t:"Plan, Do, Check, Act, as used in quality management in factories", why:"That is a different cycle from quality management."}
@@ -2323,7 +2323,7 @@ ICA.addUnit({
    {id:"d1u14-q08", lesson:"d1u14-l2", level:2, q:"Fatima notices that the library noticeboard is crowded with small white notices. What is a useful insight?", options:[
      {t:"A white notice will disappear here, so strong color or a big shape could help", ok:true, why:"An observation plus what it means and what to try."},
      {t:"The board has many notices", why:"That is only the observation."},
-     {t:"Libraries are boring places that most people never visit anymore", why:"An opinion, not research."},
+     {t:"Libraries are boring places that most people never visit anymore", why:"That is an opinion, not research."},
      {t:"She should put her notice somewhere else", why:"Maybe, but the insight should first say what the place means for the design."}
    ]},
    {id:"d1u14-q09", lesson:"d1u14-l2", level:1, q:"What is a comparative audit?", options:[
@@ -2380,7 +2380,7 @@ ICA.addUnit({
      {t:"Your own interface pieces, such as buttons, headings and colors, in one style, without a full page", ok:true, why:"It shows your design pieces, not collected references."},
      {t:"A collection of photos by other designers", why:"That is closer to a moodboard."},
      {t:"A finished web page", why:"A style tile has no full page."},
-     {t:"A pattern of floor tiles used in interior design for kitchens and bathrooms", why:"Not in web design."}
+     {t:"A pattern of floor tiles used in interior design for kitchens and bathrooms", why:"In web design, a style tile shows interface pieces such as buttons, headings and colors in one style."}
    ]},
    {id:"d1u14-q66", lesson:"d1u14-l11", level:2, q:"Two moodboards for a bakery flyer look almost the same: the same colors and the same type. What is the problem?", options:[
      {t:"The client can’t really choose a direction", ok:true, why:"Boards are for choosing, so they must differ."},
@@ -2390,7 +2390,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u14-q13", lesson:"d1u14-l3", level:1, q:"What is divergent thinking?", options:[
-     {t:"Making many different answers to one question", ok:true, why:"Quantity and variety, without judging yet."},
+     {t:"Making many different answers to one question", ok:true, why:"It aims for quantity and variety, without judging yet."},
      {t:"Choosing the best answer from a list of options using clear criteria", why:"That is convergent thinking."},
      {t:"Moving away from the brief on purpose", why:"It means producing many different answers, not leaving the brief."},
      {t:"Following one idea to the end", why:"That is the opposite."}
@@ -2403,7 +2403,7 @@ ICA.addUnit({
    ]},
    {id:"d1u14-q15", lesson:"d1u14-l3", level:1, q:"What is design fixation?", options:[
      {t:"Getting stuck on one idea or example without noticing", ok:true, why:"Jansson and Smith (1991) showed students copying an example’s features."},
-     {t:"Fixing mistakes in a design", why:"Not the meaning here."},
+     {t:"Fixing mistakes in a design", why:"Design fixation means getting stuck on a first idea or an example, so new ideas copy its features."},
      {t:"Keeping a design the same size on every device, so that it never changes", why:"That is about layout."},
      {t:"Choosing a final idea", why:"That is convergence."}
    ]},
@@ -2411,7 +2411,7 @@ ICA.addUnit({
      {t:"A type-only poster, a big-photo poster and a big-symbol poster", ok:true, why:"Each changes what leads."},
      {t:"The same poster in three slightly different blues", why:"Versions of one idea."},
      {t:"The same poster with the title 2 mm, 4 mm and 6 mm higher", why:"Small moves, not new ideas."},
-     {t:"The same poster printed on three different kinds of paper from the shop", why:"Production choice, not idea variety."}
+     {t:"The same poster printed on three different kinds of paper from the shop", why:"That is a production choice, not variety in ideas."}
    ]},
    {id:"d1u14-q17", lesson:"d1u14-l3", level:2, q:"In Dow and colleagues’ study, which group made better final ads?", options:[
      {t:"The group that made three prototypes before feedback on all three", ok:true, why:"Their ads got more clicks and higher expert ratings."},
@@ -2428,7 +2428,7 @@ ICA.addUnit({
    /* ---- Lesson 4 ---- */
    {id:"d1u14-q19", lesson:"d1u14-l4", level:1, q:"What are Ron Berger’s three tests for critique?", options:[
      {t:"Kind, specific, helpful", ok:true, why:"About the work, pointing to a part, useful for the next draft."},
-     {t:"Short, fast, final", why:"Not his rule."},
+     {t:"Short, fast, final", why:"His tests are kind, specific and helpful, not short, fast and final."},
      {t:"Positive, negative, positive", why:"That is the feedback sandwich."},
      {t:"Describe, analyze, judge, which you learned in the first unit", why:"That is Unit 1’s critique order."}
    ]},
@@ -2448,7 +2448,7 @@ ICA.addUnit({
      {t:"Silent critique with written notes", ok:true, why:"Everyone can respond at once, in writing, at their own pace."},
      {t:"A round robin where each person speaks for one minute", why:"Thirty minutes would be needed."},
      {t:"An open discussion", why:"A few voices would dominate."},
-     {t:"A full Critical Response Process with every responder speaking in each of the four steps", why:"Too long for thirty people in ten minutes."}
+     {t:"A full Critical Response Process with every responder speaking in each of the four steps", why:"That is too long for thirty people in ten minutes."}
    ]},
    {id:"d1u14-q23", lesson:"d1u14-l4", level:2, q:"What is the difference between a critique and an approval meeting?", options:[
      {t:"A critique improves work in progress; an approval meeting decides yes or no", ok:true, why:"Mixing them makes people defensive."},
@@ -2466,7 +2466,7 @@ ICA.addUnit({
    {id:"d1u14-q25", lesson:"d1u14-l5", level:1, q:"What does a feedback log record for each comment?", options:[
      {t:"Who, what they said, the problem, a decision and a reason", ok:true, why:"It turns comments into decisions."},
      {t:"Only the comments you agree with", why:"Log all of them, including those you decline."},
-     {t:"The time each person spoke, to the second, and how loudly", why:"Not useful for decisions."},
+     {t:"The time each person spoke, to the second, and how loudly", why:"That is not useful for decisions."},
      {t:"Only the client’s comments", why:"Audience comments matter too."}
    ]},
    {id:"d1u14-q26", lesson:"d1u14-l5", level:2, q:"Lucía’s client says, “Use red.” What should Lucía ask first?", options:[
@@ -2482,9 +2482,9 @@ ICA.addUnit({
      {t:"The date should be removed", why:"The date is needed; it must be easier to find."}
    ]},
    {id:"d1u14-q28", lesson:"d1u14-l5", level:1, q:"Which is a good way to ask for feedback on rough sketches?", options:[
-     {t:"“Which idea makes you want to come? Please ignore the colors.”", ok:true, why:"Specific, and right for the stage."},
-     {t:"“What do you think?”", why:"Too open; you’ll get taste."},
-     {t:"“Is the spelling right?”", why:"Too early for spelling."},
+     {t:"“Which idea makes you want to come? Please ignore the colors.”", ok:true, why:"It is specific, and right for the stage."},
+     {t:"“What do you think?”", why:"It is too open, so you’ll get comments about taste."},
+     {t:"“Is the spelling right?”", why:"It is too early to check spelling."},
      {t:"“Do you like it?”", why:"Invites taste, not information."}
    ]},
    {id:"d1u14-q29", lesson:"d1u14-l5", level:2, q:"Your friend Dario wants purple “because I love purple”. The client chose a different direction. What should you do?", options:[
@@ -2502,7 +2502,7 @@ ICA.addUnit({
    /* ---- Lesson 6 ---- */
    {id:"d1u14-q31", lesson:"d1u14-l6", level:1, q:"What is scope creep?", options:[
      {t:"A project growing beyond what was agreed, one small request at a time", ok:true, why:"Each extra looks small; together they can double the work."},
-     {t:"A design that is too small", why:"Not the meaning."},
+     {t:"A design that is too small", why:"Scope creep means a project slowly growing beyond what was agreed, through small extra requests."},
      {t:"Agreeing on the scope", why:"That prevents scope creep."},
      {t:"A change the client asks for inside an agreed revision round", why:"That is part of the agreed scope."}
    ]},
@@ -2516,7 +2516,7 @@ ICA.addUnit({
      {t:"One agreed round of client feedback and design changes", ok:true, why:"Agreements often include a number, such as two."},
      {t:"A new project", why:"It is part of the agreed project."},
      {t:"A new deliverable added to the project", why:"That is outside the scope, not a revision."},
-     {t:"A meeting where the client checks the invoice line by line", why:"Not the meaning."}
+     {t:"A meeting where the client checks the invoice line by line", why:"A revision round is one agreed round of client feedback and design changes."}
    ]},
    {id:"d1u14-q34", lesson:"d1u14-l6", level:2, q:"A website runs a “logo contest”: designers send finished logos, and only the winner is paid. What is this an example of?", options:[
      {t:"Spec work", ok:true, why:"Full work for free, in the hope of being chosen."},
@@ -2525,7 +2525,7 @@ ICA.addUnit({
      {t:"A revision round", why:"A revision round is an agreed set of changes after the client chooses an idea."}
    ]},
    {id:"d1u14-q35", lesson:"d1u14-l6", level:2, q:"Which statement about agreements is accurate?", options:[
-     {t:"A license gives permission to use work; a transfer moves the copyright", ok:true, why:"Very different, and laws vary by country."},
+     {t:"A license gives permission to use work; a transfer moves the copyright", ok:true, why:"These are very different, and laws vary by country."},
      {t:"Agreements only matter for large companies", why:"A clear written summary helps in small jobs too."},
      {t:"Every country uses the same contract", why:"Laws and customs vary."},
      {t:"Once you send the files, the client always owns the copyright, whatever the agreement says", why:"It depends on the agreement and the law."}
@@ -2540,14 +2540,14 @@ ICA.addUnit({
    {id:"d1u14-q37", lesson:"d1u14-l7", level:1, q:"Where should a design presentation start?", options:[
      {t:"With the goal and audience you agreed", ok:true, why:"Then everyone judges against the same thing."},
      {t:"With the typefaces", why:"That invites taste comments."},
-     {t:"With your personal story as a designer and how you first started", why:"Not the focus."},
+     {t:"With your personal story as a designer and how you first started", why:"Your personal story is not the focus of a design presentation."},
      {t:"With the price", why:"The goal comes first."}
    ]},
    {id:"d1u14-q38", lesson:"d1u14-l7", level:2, q:"Which is a design rationale for a large, bold date?", options:[
      {t:"“People passing must find the date in two seconds.”", ok:true, why:"It links the choice to the audience’s need."},
-     {t:"“It looks good.”", why:"Taste, not a reason."},
+     {t:"“It looks good.”", why:"That is taste, not a reason."},
      {t:"“Bold is popular right now with many well-known designers.”", why:"A trend, not a link to the goal."},
-     {t:"“I always make dates bold.”", why:"A habit, not a reason."}
+     {t:"“I always make dates bold.”", why:"That is a habit, not a reason."}
    ]},
    {id:"d1u14-q39", lesson:"d1u14-l7", level:2, q:"Dmitri is presenting three options. One is weak and he added it “to make the others look better”. What is the risk?", options:[
      {t:"The client may choose the weak one", ok:true, why:"Present only options you would deliver."},
@@ -2568,14 +2568,14 @@ ICA.addUnit({
      {t:"Move on without answering", why:"The concern needs an answer."}
    ]},
    {id:"d1u14-q42", lesson:"d1u14-l7", level:3, q:"Hana can’t meet her client and sends a written walkthrough. Which ending will get a decision?", options:[
-     {t:"“Please choose A or B by Friday, May 7.”", ok:true, why:"A clear request and a date."},
-     {t:"“Thoughts?”", why:"Too open: no question and no date."},
+     {t:"“Please choose A or B by Friday, May 7.”", ok:true, why:"It makes a clear request and gives a date."},
+     {t:"“Thoughts?”", why:"It is too open: it asks no clear question and gives no date."},
      {t:"“I hope you like it!”", why:"There is no request or date in it."},
-     {t:"“Let me know if you have any feedback at all, whenever you have time.”", why:"No decision and no date."}
+     {t:"“Let me know if you have any feedback at all, whenever you have time.”", why:"It asks for no decision and gives no date."}
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u14-q43", lesson:"d1u14-l8", level:1, q:"Which date format sorts correctly in file names?", options:[
-     {t:"2027-09-21", ok:true, why:"ISO 8601: year, month, day."},
+     {t:"2027-09-21", ok:true, why:"This is ISO 8601: year, month, day."},
      {t:"21-09-2027", why:"Sorts by day first."},
      {t:"09-21-2027", why:"Sorts by month, ignoring the year."},
      {t:"21 Sept 2027, written out with the month name", why:"Month names don’t sort in order."}
@@ -2615,7 +2615,7 @@ ICA.addUnit({
      {t:"In Scandinavia in the 1970s, in work with trade unions", ok:true, why:"Workers were to have a say in the tools that changed their jobs."},
      {t:"At a design school in the United States in the 2010s", why:"It is much older."},
      {t:"In advertising agencies", why:"It grew from workplace democracy."},
-     {t:"In the Bauhaus school in Germany during the 1920s", why:"Not the origin of participatory design."}
+     {t:"In the Bauhaus school in Germany during the 1920s", why:"The Bauhaus was not the origin of participatory design."}
    ]},
    {id:"d1u14-q50", lesson:"d1u14-l9", level:2, q:"A council shows residents three finished park signs and asks them to vote. It calls this “co-design”. Is that accurate?", options:[
      {t:"No: voting on finished options is consulting", ok:true, why:"Co-design shares the making and the decisions."},
@@ -2624,7 +2624,7 @@ ICA.addUnit({
      {t:"No: it is community-led design, because the residents had the final say in the vote", why:"The council made the options and decides."}
    ]},
    {id:"d1u14-q51", lesson:"d1u14-l9", level:1, q:"What is lived experience?", options:[
-     {t:"Knowledge from living with a situation yourself", ok:true, why:"Not from studying it."},
+     {t:"Knowledge from living with a situation yourself", ok:true, why:"It does not come from studying it."},
      {t:"Years of work as a designer", why:"That is professional experience."},
      {t:"Knowledge collected in a survey of many people", why:"That is research data, not living with the situation."},
      {t:"Experience gained from reading many books and research papers on a topic", why:"That is studied knowledge."}
@@ -2645,31 +2645,31 @@ ICA.addUnit({
      {t:"Tokenism and tiring the same people, while other voices are missed", ok:true, why:"Invite more widely and share real decisions."},
      {t:"No risk; they know the process", why:"Two people can’t speak for a whole community."},
      {t:"The sessions will be too short", why:"Length isn’t the issue."},
-     {t:"They will become professional designers and stop being part of the community at all", why:"Not the main risk."}
+     {t:"They will become professional designers and stop being part of the community at all", why:"That is not the main risk."}
    ]},
    /* ---- Lesson 10 ---- */
    {id:"d1u14-q55", lesson:"d1u14-l10", level:1, q:"What does a critique facilitator do?", options:[
      {t:"Keeps time and keeps each step to its kind of comment", ok:true, why:"And helps people ask neutral questions."},
      {t:"Decides what the designer must change", why:"The designer decides."},
-     {t:"Presents the design", why:"The designer presents."},
+     {t:"Presents the design", why:"The designer presents, and the facilitator runs the session."},
      {t:"Gives the most opinions, because the facilitator usually knows the most about design", why:"The facilitator steers, not judges."}
    ]},
    {id:"d1u14-q56", lesson:"d1u14-l10", level:2, q:"Ji-woo works alone and has just finished a poster. Which first step gives the freshest eyes?", options:[
      {t:"Wait a night before critiquing it", ok:true, why:"Time lets you see it more like a stranger."},
      {t:"Critique it immediately", why:"You still know it too well."},
-     {t:"Zoom in to 400%", why:"Details before the big picture."},
+     {t:"Zoom in to 400%", why:"That puts details before the big picture."},
      {t:"Ask a friend right away whether they like it", why:"A quick “like” says little about the brief, and you still know the poster too well."}
    ]},
    {id:"d1u14-q57", lesson:"d1u14-l10", level:1, q:"What is a time-box in a critique?", options:[
      {t:"A fixed number of minutes for one step", ok:true, why:"It keeps the session on time and fair."},
-     {t:"A box for collecting written notes", why:"Not the meaning."},
+     {t:"A box for collecting written notes", why:"A time-box is a fixed amount of time for each step, not a box for notes."},
      {t:"A timer that stops the designer from speaking at all during the whole session", why:"The designer speaks in some steps."},
      {t:"The total length of the project", why:"It is for one step."}
    ]},
    {id:"d1u14-q58", lesson:"d1u14-l10", level:2, q:"Why mirror a design or look at it in gray during a self-critique?", options:[
      {t:"New views make balance and hierarchy problems easier to see", ok:true, why:"They help you see like a stranger."},
      {t:"Because the final will be printed in gray and mirrored", why:"It won’t; it is a checking trick."},
-     {t:"To make the colors brighter", why:"Not the purpose."},
+     {t:"To make the colors brighter", why:"That is not the purpose: it helps you see the design with fresh eyes."},
      {t:"Because these are rules in every design school’s critique guide around the world", why:"They are tools, not rules."}
    ]},
    {id:"d1u14-q59", lesson:"d1u14-l10", level:2, q:"In step 1, a responder says, “The title should be blue.” What should the facilitator say?", options:[
@@ -2717,7 +2717,7 @@ ICA.addUnit({
    {id:"d1u14-q72", lesson:"d1u14-l12", level:3, q:"Your final poster meets every rubric point, but in a five-second test a neighbor remembers only the photo. What is the best next step?", options:[
      {t:"Log it as a “test” item, try a version where the headline leads, and test again", ok:true, why:"One person’s result is worth testing, not ignoring."},
      {t:"Ignore it, since the rubric is met", why:"The rubric doesn’t replace real viewers."},
-     {t:"Remove the photo and all the color", why:"Too big a change from one comment."},
+     {t:"Remove the photo and all the color", why:"That is too big a change from one comment."},
      {t:"Ask the neighbor to look again for longer, until they notice the headline", why:"People passing a poster won’t look longer."}
    ]}
   ]

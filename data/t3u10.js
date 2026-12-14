@@ -123,7 +123,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l1-x7", after:4, type:"explain", q:"One city posts its bus schedule as a scanned PDF marked “all rights reserved”. Another posts a CSV file for “non-commercial use only”. Explain why neither counts as open data, and what would make a schedule open.", model:"Under the Open Definition, data are open only if anyone may access, use, change and share them for any purpose. At most, there can be conditions such as credit or keeping it open. The scanned PDF fails twice. “All rights reserved” isn’t an open license, and a picture of a table isn’t machine readable. The CSV is machine readable, but “non-commercial only” limits the purpose, so it isn’t legally open. Publishing the whole schedule as a downloadable CSV under an open license such as CC BY 4.0 would make it open.", points:["States what the Open Definition requires (use, change and share for any purpose)", "Says the PDF is neither openly licensed nor machine readable", "Says the non-commercial condition stops the CSV being legally open", "Gives the fix: a machine-readable format under an open license"]}
    ],
-   apply:{intro:"Check one real dataset against the four tests. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
+   apply:{intro:"Check one real dataset against the four tests. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
      {t:"Is this real dataset open?", how:["Open World Bank Open Data (data.worldbank.org) and search for “population, total”. Open the indicator page.","Find the **license**. It is often near the bottom of the page or under “Details” or “License”. The World Bank says its data are under CC BY 4.0 unless the page says otherwise.","Find the **download** options. Note whether CSV is one of them.","Write your verdict: open or not open, with one reason for each of the four tests."], write:"License… Whole dataset?… Machine readable?… Open format?… Open or not, because…"}
    ], proof:"A short note on one real dataset: its license, its formats and your verdict on each of the four tests."},
    read:[
@@ -254,7 +254,7 @@ ICA.addUnit({
       {t:"Avoid it completely: data on Kaggle are never accurate.", why:"Many Kaggle datasets are fine and useful for practice. The issue is checking the source and the license, not banning a site."}
     ]}
    ],
-   apply:{intro:"Trace a real chart back to its producer. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
+   apply:{intro:"Trace a real chart back to its producer. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
      {t:"Follow a chart upstream", how:["Open Our World in Data (ourworldindata.org) and open any chart, for example on life expectancy or electricity.","Find the part of the page about sources. It may be a tab or section called “Sources”, “Sources & processing” or “Data”.","Write down the original producer it names, and follow the link to that producer’s site if there is one.","Write the license that each site shows. Our World in Data uses CC BY for its own work; the producer’s data keep the producer’s terms."], write:"Chart… Original producer… License on Our World in Data… License on the producer’s site…"},
      {t:"Optional: find your national statistics office", how:["Search for “UNSD national statistical offices websites” to find the UN Statistics Division’s list. Open your country, or a country you are curious about.","On that office’s site, look for “Data”, “Statistics” or “Tables”, and find one dataset on a topic you care about.","Note the publisher, the title, the date it was last updated, the formats and the license or terms. If the site isn’t in a language you read, your browser’s translate option can help."], write:"Office… Dataset title… Last updated… Formats… License or terms…"}
    ], proof:"The original producer and the two licenses behind one Our World in Data chart."},
@@ -367,7 +367,7 @@ ICA.addUnit({
     {id:"t3u10-l2-x2", after:4, type:"mcq", q:"Dmitri lost his job a year ago. He is available for work but stopped looking, because he believes there are no jobs in his town. Under the ILO definition, how is he counted?", options:[
       {t:"Not as unemployed: he isn’t actively looking, so he’s outside the labor force.", ok:true, why:"Right. The ILO definition needs all three: without work, available and actively looking. People like Dmitri are often called discouraged job-seekers. Many offices publish extra measures that include them."},
       {t:"As unemployed, because he has no job.", why:"Having no job isn’t enough under the ILO definition. The person must also be actively looking."},
-      {t:"As employed, because he was employed last year.", why:"Labor statistics describe a recent week or period, not last year."},
+      {t:"As employed, because he was still employed at some point during the last year.", why:"Labor statistics describe a recent week or period, not last year."},
       {t:"He isn’t counted in any statistics at all.", why:"He is still in the survey; he is counted as outside the labor force rather than unemployed."}
     ]},
     {id:"t3u10-l2-x6", after:4, type:"mcq", q:"Hana reads that a city has 1.4 million people in one source and 4.1 million in another, both for the same year. What should she check first?", options:[
@@ -378,7 +378,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l2-x7", after:5, type:"explain", q:"Two respected sources give different unemployment rates for the same country and year. Explain how both could be honest, and what you would check before using either.", model:"Honest sources can disagree because they define, collect or date things differently. Under the ILO definition, unemployed people are without work, available and actively looking; someone who has given up looking isn’t counted. A source using another definition gives a different number. One figure might come from a sample survey, with sampling error, and another from administrative records, which miss people who don’t use that service. One might be early and later revised. So I’d compare their definitions, methods and dates before deciding which fits my question.", points:["Says the definition of unemployment can differ between sources", "Says collection methods differ (survey or records) and each misses something", "Mentions timing: early figures and revisions", "Says to check definitions, methods and dates before choosing"]}
    ],
-   apply:{intro:"Use a real official dataset on a topic you care about, such as the one from Lesson 1’s Apply task. **Works on a phone**; reading long methods pages is easier on a computer.", tasks:[
+   apply:{intro:"Use a real official dataset on a topic you care about, such as the one from Lesson 1’s Apply task. Long methods pages are easier to read on a computer.", tasks:[
      {t:"Write a dataset report card", how:["Open the dataset’s page and any linked “Methodology”, “Metadata” or “About this data” pages.","Answer the six questions from this lesson in one or two lines each.","Where you can’t find an answer, write “not stated”."], write:"1 Who and why… 2 How collected… 3 Definitions… 4 Coverage and gaps… 5 Updates and version… 6 License and citation…"},
      {t:"Optional: compare two sources for one number", how:["Pick one figure, such as a country’s population or life expectancy for one year.","Find it at the national statistics office and in an international database such as World Bank Open Data.","If they differ, read both definitions and methods notes, and write the most likely reason."], write:"Figure A (source, definition)… Figure B (source, definition)… Likely reason they differ…"}
    ], proof:"A six-question report card for one real dataset, with “not stated” where the producer gives no answer."},
@@ -488,7 +488,7 @@ ICA.addUnit({
       {v:8.6, tol:0.1, why:"That is 1.12 × 0.97 = 1.0864. Divide instead: the price multiplier is 1.12 ÷ 0.97."}
     ], hint2:"Price multiplier = 1.12 ÷ 0.97. Then subtract 1 and turn it into a percentage."}
    ],
-   apply:{intro:"Read the small print of a real dataset. **Works on a phone**; long notes are easier to read on a computer.", tasks:[
+   apply:{intro:"Read the small print of a real dataset. Long notes are easier to read on a computer.", tasks:[
      {t:"Find the codes and the version", how:["Use the dataset from Lesson 3’s report card, or any official table.","Find how missing values are shown (blank, NA, a dot, a number code such as −99 or −9, or a word). It may be in the codebook, the notes or the footnotes of the table.","Find the version or “last updated” date, and any note about revisions or a break in the series.","If the data are money, find whether they are nominal (current prices) or real (constant prices)."], write:"Missing values are shown as… Version or date… Revisions or breaks… Nominal or real…"}
    ], proof:"For one real dataset: its missing-value code, its version or date, any break in the series, and whether its money figures are nominal or real."},
    read:[
@@ -602,7 +602,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l3-x7", after:5, type:"explain", q:"Single facts, such as a town’s population, often can’t be protected by copyright. Explain why datasets still need licenses.", model:"Single facts usually aren’t protected by copyright, but an original selection or arrangement of facts can be. The EU and UK also have a database right that protects databases that took a large investment to build. The rules differ by country and by kind of data, so reusers often can’t tell what they may do. A license removes the doubt: the publisher gives permission in advance, on stated conditions. Licenses such as CC BY 4.0 cover both copyright and database rights. Without one, you shouldn’t assume you may republish.", points:["Says selections or arrangements of facts can be protected", "Mentions the database right in the EU and UK", "Says the law varies, so reusers can’t tell what’s allowed", "Explains that a license gives clear permission in advance"]}
    ],
-   apply:{intro:"Use a real dataset, such as the one from Lesson 1 or 3. **Works on a phone.**", tasks:[
+   apply:{intro:"Use a real dataset, such as the one from Lesson 1 or 3.", tasks:[
      {t:"Read a real license and write the credit line", how:["Find the license or terms for your dataset. If it names a standard license, open the license’s short summary page (for example on creativecommons.org).","Write what you must do if you reuse it (credit? share-alike? anything forbidden?).","Write the exact credit line you would put under a chart made from it, with title, publisher, link, license and any change."], write:"License… I must… I must not… My credit line…"}
    ], proof:"A credit line that meets a real dataset’s license, with title, publisher, link, license and changes."},
    read:[
@@ -728,7 +728,7 @@ ICA.addUnit({
       {t:"Nothing: government statistics don’t need citing.", why:"All sources you rely on need citing, and official figures are often revised."}
     ]}
    ],
-   apply:{intro:"Cite a real dataset. **Works on a phone.** Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
+   apply:{intro:"Cite a real dataset. Websites change their layout from time to time; if a step doesn’t match, look for the words in quotes.", tasks:[
      {t:"Cite a real dataset two ways", how:["Use the dataset from an earlier lesson, or any dataset with a DOI (search zenodo.org for a topic you like).","Write its citation in DataCite’s format: Creator (Year): Title. Version. Publisher. (dataset). Identifier.","Write it again in APA style, or in the style you use for study or work.","If the data have no version, use the table name or code and add the date you retrieved them."], write:"DataCite format… APA (or my style)…"},
      {t:"Optional: find a version DOI and a concept DOI", how:["On zenodo.org, open a dataset that has more than one version (look for “Versions” on the record page).","Find the DOI for one version and the DOI that covers all versions.","Write which one you’d cite for an analysis, and why."], write:"Version DOI… Concept DOI… I’d cite… because…"}
    ], proof:"One real dataset cited in DataCite’s format and in APA style, with its version or retrieval date."},
@@ -854,7 +854,7 @@ ICA.addUnit({
       {t:"Post it on his personal website with no license.", why:"No DOI, no promise to keep it and no license: reusers can’t rely on it."}
     ]}
    ],
-   apply:{intro:"Document a small dataset of your own. Use invented data, or your own data that contain nothing about other people. **Works on a phone**; typing is quicker on a computer.", tasks:[
+   apply:{intro:"Document a small dataset of your own. Use invented data, or your own data that contain nothing about other people. Typing is quicker on a computer.", tasks:[
      {t:"Write a README for your own small dataset", how:["Pick a small table: something you track (plant growth, running times, spending categories) or an invented one.","Write a README.txt using this lesson’s example. Include title, version, creator, contact, description, methods, files, missing values, license, how to cite and changes.","On a phone, a notes app works. On a computer, use Notepad on Windows 10 or 11, or TextEdit set to plain text on a Mac.","Score your own dataset with the eight-point FAIR checklist from Your turn 1. Which points could you fix today?"], write:"My README… My FAIR score… What I could fix…"},
      {t:"Optional: practice uploading without publishing (easier on a computer)", how:["When this lesson was written, Zenodo ran a separate test site for practice, sandbox.zenodo.org. Create an account there (not on the main site). If the test site isn’t available, skip this task.","Start a new upload with your README and an invented CSV. Fill in the form and choose a license.","Notice which fields match the parts of a DataCite citation. Delete the draft when you’re done; it isn’t a real publication."], write:"Fields the form asked for… The license I chose and why…"}
    ], proof:"A README for a small dataset, and its score on the eight-point FAIR checklist."},
@@ -973,7 +973,7 @@ ICA.addUnit({
     ]},
     {id:"t3u10-l4-x7", after:5, type:"explain", q:"A researcher plans to share survey data openly after deleting the participants’ names. Explain why that may not be enough, and what else they should do.", model:"Removing direct identifiers such as names is only the first step. Indirect identifiers, like exact age, small areas, rare jobs, event dates and free-text answers, can combine to single people out. So the researcher should first check what participants agreed to and what the law allows, then reduce detail (age bands, larger areas, hiding small counts, editing free text) and count again for people who stand out. Finally they should choose an access level that matches the remaining risk, from an open deposit to controlled access or a public description only. FAIR doesn’t require open.", points:["Says indirect identifiers can still identify people", "Says to check consent and the law first", "Gives ways to reduce detail, and to check again", "Says to choose an access level to match the risk (controlled access is an option)"]}
    ],
-   apply:{intro:"Work only with invented data, or with data that contain nothing about other people. Don’t use real participants’ data for practice. **Works on a phone.**", tasks:[
+   apply:{intro:"Work only with invented data, or with data that contain nothing about other people. Don’t use real participants’ data for practice.", tasks:[
      {t:"Reduce the risk in a small table", how:["In the practice sheet, invent ten rows about people: age, town (two or three towns) and job (include one rare job).","Add the COUNTIFS check from Your turn 1. Note how many people are unique.","Make age bands with ROUNDDOWN, group the rare job into a broader group, and count again.","Write a one-sentence data availability statement for your table, as if you were sharing it."], write:"Unique people before… after… What I changed… My data availability statement…"}
    ], proof:"A ten-row invented table. It shows how many people were unique before and after you reduced detail. Add a one-sentence data availability statement."},
    read:[
@@ -1005,7 +1005,7 @@ ICA.addUnit({
         ["Examine power","Ask how power works in the world, and in this dataset"],
         ["Challenge power","Use data to work against unequal power and toward justice"],
         ["Elevate emotion and embodiment","Value what people know from living through something, as well as “neutral” numbers"],
-        ["Rethink binaries and hierarchies","Question fixed either/or categories, such as only two genders, and rankings that keep people down"],
+        ["Rethink binaries and hierarchies","Question fixed either-or categories, such as only two genders, and rankings that keep people down"],
         ["Embrace pluralism","Combine many points of view, giving priority to local and Indigenous knowledge"],
         ["Consider context","Data aren’t neutral; know how and by whom they were made"],
         ["Make labor visible","Credit the many people whose work makes data possible"]
@@ -1083,7 +1083,7 @@ ICA.addUnit({
       {t:"crediting the volunteers who collected the data.", flag:false, why:"Making labor visible is one of the Data Feminism principles."}
     ]}
    ],
-   apply:{intro:"Use a dataset from this unit, or an app or service that uses data about you. **Works on a phone.**", tasks:[
+   apply:{intro:"Use a dataset from this unit, or an app or service that uses data about you.", tasks:[
      {t:"Run an ethics check", how:["Pick one dataset, or a service that uses data about you, such as a transport app or a school or workplace system.","Answer the seven questions from the part “Questions to ask of any data project”. One short line for each question is enough.","Choose the one Data Feminism principle that would most improve it, and write one concrete change: something a person could actually do, not a general wish.","**Example** for an invented city bus app (yours can be this short):\n**Who decided:** the city and the app company. **Who is missing:** riders without smartphones, many of them older. **What is measured instead:** taps in the app, in place of real trips. **Who benefits:** app users and the city; the risk is riders’ location history. **Can people correct it:** no clear way. **Whose work:** drivers who report delays, not credited. **Principle and change:** Examine power. Twice a year, also count riders at stops with a short paper survey."], write:"Dataset… Who decided… Who is missing… What is measured instead… Who benefits… Can people correct it… Whose work… The principle and my change…"},
      {t:"Optional reading: the start of Data Feminism", how:["Open the free online edition of *Data Feminism* (search for “Data Feminism MIT Press open access”).","Read the Introduction, or the opening pages of Chapter 1, “The Power Chapter”.","Write down one example from the book that changed how you think about data, and why."], write:"Example… Why it matters…"}
    ], proof:"An ethics check on one dataset or service, with one concrete improvement."},
@@ -1187,7 +1187,7 @@ ICA.addUnit({
       {t:"FAIR already requires community consent, so CARE adds nothing.", why:"FAIR is about whether data can be found and reused. It says nothing about who has authority over them."}
     ]}
    ],
-   apply:{intro:"Close the track with a plan of your own. **Works on a phone.**", tasks:[
+   apply:{intro:"Close the track with a plan of your own.", tasks:[
      {t:"Plan your own small data project", how:["Write one question you care about.","Name an open dataset that could help, its license, and how you’d cite it.","Name one limitation, and one group the data might leave out or count wrongly.","If the data feed any kind of ranking or decision, name what is measured and what it stands in for. If they don’t, write “no proxy”.","**Example** (yours can be this short):\n**My question:** Has life expectancy in my country risen faster than in its neighbors since 2000? **Dataset:** World Bank indicator “Life expectancy at birth, total (years)” (SP.DYN.LE00.IN). **License and citation:** CC BY 4.0; World Bank. (n.d.). Life expectancy at birth, total (years) (Indicator SP.DYN.LE00.IN) [Data set]. Retrieved [date], from [link]. **A limitation:** some years are estimates, not counts. **Who might be missing:** groups with poor birth and death records, such as people in remote areas. **Any proxy:** no proxy; I only compare countries."], write:"My question… Dataset… License and citation… A limitation… Who might be missing… Any proxy…"}
    ], proof:"A one-paragraph plan for your own data project, with source, license, citation, limits and who might be missing."},
    read:[
@@ -1590,18 +1590,18 @@ ICA.addUnit({
      {t:"No, because CC BY requires credit", why:"Credit is an allowed condition; it doesn’t stop data being open."},
      {t:"Yes, as long as the image is free to download", why:"A free download covers access, but a picture of numbers isn’t machine readable."}]},
    {id:"t3u10-q03", lesson:"t3u10-l6", level:2, q:"Amara’s notes from two years ago link to an international organization’s data table. The link no longer works. What should she do first?", options:[
-     {t:"Search the organization’s name plus “data”, find the same table, and note the new link and date", ok:true, why:"Portals are often redesigned and renamed. The producer usually still publishes the same figures at a new address."},
-     {t:"Cite the old link anyway, since it worked when she used it", why:"Readers can’t follow a broken link. Find the current home and note when she retrieved the data."},
+     {t:"Search for the organization’s name plus “data”, and note the new link and date", ok:true, why:"Portals are often redesigned and renamed. The producer usually still publishes the same figures at a new address."},
+     {t:"Cite the old link anyway, since it worked when she first used the data two years ago", why:"Readers can’t follow a broken link. Find the current home and note when she retrieved the data."},
      {t:"Use a copy of the table from a blog instead", why:"A copy may be old or incomplete. Go back to the producer first."},
      {t:"Decide the data no longer exist and drop them", why:"A broken link usually means the site moved, not that the data are gone."}]},
    {id:"t3u10-q04", lesson:"t3u10-l6", level:2, q:"Sione needs the official population of Samoa by village. Where should he look first?", options:[
      {t:"Samoa’s national statistics office, which runs the census", ok:true, why:"The national office conducts the census and publishes the most detailed official counts."},
      {t:"A Kaggle upload of world populations", why:"A community copy is unlikely to have village detail, and its source and license need checking."},
-     {t:"A general web search for “Samoa population”", why:"This tends to give headline figures and copies, not the detailed original tables."},
+     {t:"A general web search for “Samoa population by village”, using the first result", why:"This tends to give headline figures and copies, not the detailed original tables."},
      {t:"A global dataset search tool only", why:"Search tools help, but start at the producer who would have counted this."}]},
    {id:"t3u10-q05", lesson:"t3u10-l6", level:2, q:"Kenji can’t find a well-known official dataset in Google Dataset Search, although it is on the producer’s website. What is the most likely reason?", options:[
      {t:"Its page doesn’t describe the dataset in the standard form the tool reads", ok:true, why:"The tool lists only datasets whose publishers describe them in a standard way. Many real datasets are missing, so check the producer’s own site."},
-     {t:"The dataset failed a quality check by the search tool", why:"The tool doesn’t check quality. It lists descriptions that publishers provide."},
+     {t:"The dataset failed a quality check that the search tool runs on every dataset", why:"The tool doesn’t check quality. It lists descriptions that publishers provide."},
      {t:"Official datasets aren’t allowed in search tools", why:"Many official datasets are listed. Being missing says nothing about the data."},
      {t:"The dataset must have been deleted", why:"Kenji can see it on the producer’s site, so it exists. It just isn’t described for the tool."}]},
    {id:"t3u10-q06", lesson:"t3u10-l6", level:3, q:"Mei finds a chart on Our World in Data built from World Bank data and wants to reuse the data in a report. What should she do about credit?", options:[
@@ -1655,7 +1655,7 @@ ICA.addUnit({
      {t:"Reporting or recording became easier or stricter", ok:true, why:"Recorded crime is administrative data; changes in reporting or recording change the count."},
      {t:"Because statistics offices invent crimes", why:"There’s no basis for this; the issue is how records are made."},
      {t:"Because surveys always overestimate", why:"Recorded crime doesn’t come from surveys."},
-     {t:"It can’t: recorded crime equals all crime", why:"Many crimes are never reported, so recorded crime is not all crime."}]},
+     {t:"It can’t: recorded crime always equals all the crime that happens", why:"Many crimes are never reported, so recorded crime is not all crime."}]},
    {id:"t3u10-q16", lesson:"t3u10-l7", level:1, q:"What is a “break in the series”?", options:[
      {t:"A jump caused by a change in method or definition", ok:true, why:"The jump isn’t caused by the real world. Producers flag breaks so you don’t mistake them for real change."},
      {t:"A year with no data", why:"That’s a gap, which may or may not be a break."},
@@ -1669,7 +1669,7 @@ ICA.addUnit({
    {id:"t3u10-q18", lesson:"t3u10-l2", level:2, q:"Which dataset description gives you the most confidence?", options:[
      {t:"Household survey, 2024, 8,400 homes, methods and codebook, v2.1", ok:true, why:"It states method, date, size, documentation and version."},
      {t:"Compiled from various websites", why:"Vague provenance can’t be checked or cited."},
-     {t:"Very large dataset, millions of rows, updated every single day", why:"Size says nothing about coverage or quality."},
+     {t:"Very large dataset, many millions of rows, updated every single day", why:"Size says nothing about coverage or quality."},
      {t:"Popular dataset, downloaded 50,000 times and rated five stars", why:"Popularity isn’t evidence of accuracy."}]},
 
    /* Lesson 3 */
@@ -1701,7 +1701,7 @@ ICA.addUnit({
    {id:"t3u10-q24", lesson:"t3u10-l8", level:1, q:"Which part of a data citation tells readers exactly which state of the data you used?", options:[
      {t:"The version, or the version’s own DOI", ok:true, why:"Datasets change. The version pins down the files you analyzed."},
      {t:"The publisher", why:"The publisher says where the data are published, not which version."},
-     {t:"The resource type, such as (dataset)", why:"That says what kind of work it is."},
+     {t:"The resource type, such as “dataset”, in brackets", why:"That says what kind of work it is."},
      {t:"The creator", why:"That says who made the data."}]},
    {id:"t3u10-q25", lesson:"t3u10-l8", level:2, q:"Priya analyzed version 2 of a Zenodo dataset that now has version 4. Which DOI should she cite?", options:[
      {t:"The version 2 DOI", ok:true, why:"The version DOI points to exactly the files she analyzed."},
@@ -1710,7 +1710,7 @@ ICA.addUnit({
      {t:"No DOI; the Zenodo home page is enough", why:"A home page doesn’t identify the dataset or version."}]},
    {id:"t3u10-q26", lesson:"t3u10-l8", level:3, q:"Tomás found a dataset through DataCite Commons and writes “Publisher: DataCite Commons” in his reference. What should he change?", options:[
      {t:"Name the dataset’s actual publisher, such as the repository, and give its DOI", ok:true, why:"DataCite Commons is a search tool. The publisher and the DOI let others find the data."},
-     {t:"Nothing: the tool that found the data is its publisher", why:"Search tools list descriptions; they don’t publish the data."},
+     {t:"Nothing: the search tool that found the data counts as its publisher in a reference", why:"Search tools list descriptions; they don’t publish the data."},
      {t:"Add the date he searched", why:"A date doesn’t fix the wrong publisher."},
      {t:"Replace it with the search tool’s home page link", why:"That doesn’t identify the dataset at all."}]},
    {id:"t3u10-q27", lesson:"t3u10-l3", level:2, q:"Why do many open data licenses explicitly cover database rights?", options:[
@@ -1775,7 +1775,7 @@ ICA.addUnit({
    {id:"t3u10-q38", lesson:"t3u10-l10", level:2, q:"In the Obermeyer et al. (2019) health algorithm, which change would most directly reduce the bias?", options:[
      {t:"Predicting a direct measure of health, instead of past spending", ok:true, why:"Spending was a proxy shaped by unequal access to care. Predicting health itself removes that route for bias."},
      {t:"Removing race from the inputs", why:"Race wasn’t an input. The bias came through the spending proxy."},
-     {t:"Adding more patients with the same kind of data", why:"More data with the same proxy repeats the same bias."},
+     {t:"Adding many more patients, with the same kind of spending data, to the training set", why:"More data with the same proxy repeats the same bias."},
      {t:"Running the algorithm on faster computers", why:"Speed has nothing to do with what the algorithm predicts."}]},
    {id:"t3u10-q39", lesson:"t3u10-l10", level:1, q:"What does the A in the CARE principles stand for?", options:[
      {t:"Authority to control", ok:true, why:"Indigenous peoples’ rights and authority over their data should be recognized."},
@@ -1799,7 +1799,7 @@ ICA.addUnit({
      {t:"Use a non-commercial license instead", why:"A license controls reuse rights. It doesn’t give the community a say."}]},
    {id:"t3u10-q43", lesson:"t3u10-l10", level:3, q:"An insurance model doesn’t use ethnicity, but it uses the neighborhood people live in. In that city, neighborhood closely tracks ethnicity. What is the risk?", options:[
      {t:"Neighborhood can act as a proxy and bring in ethnic bias", ok:true, why:"This happens even without ethnicity as an input. Proxies linked to group membership carry bias in."},
-     {t:"None: without ethnicity, the model can’t be biased", why:"The Obermeyer study shows bias can enter through proxies."},
+     {t:"None: a model that doesn’t use ethnicity can’t be biased by ethnicity", why:"The Obermeyer study shows bias can enter through proxies."},
      {t:"Neighborhood data make the model run slowly", why:"Speed isn’t the ethical concern."},
      {t:"Neighborhood data are always illegal to use", why:"Laws vary; the issue here is unfair outcomes through a proxy."}]},
    {id:"t3u10-q44", lesson:"t3u10-l5", level:2, q:"*Data Feminism* describes María Salguero mapping femicides in Mexico from news reports. What does this example show?", options:[
@@ -1821,7 +1821,7 @@ ICA.addUnit({
    {id:"t3u10-q47", lesson:"t3u10-l1", level:1, q:"What does “machine readable” mean for data?", options:[
      {t:"A program can pick out each value by itself, as in a CSV file", ok:true, why:"A photo or scan of a table shows the numbers to a person, but a program sees only a picture."},
      {t:"It can be opened on any screen", why:"A photo opens on any screen, but a program still can’t read the values."},
-     {t:"It was produced by a machine, such as a sensor", why:"Who or what produced the data doesn’t matter. What matters is whether a program can read each value."},
+     {t:"It was produced by a machine, such as a sensor or a weather station", why:"Who or what produced the data doesn’t matter. What matters is whether a program can read each value."},
      {t:"It is protected by a password", why:"A password controls access; it has nothing to do with machine readability."}]},
    {id:"t3u10-q48", lesson:"t3u10-l1", level:3, q:"Fatima’s charity wants anyone, including businesses, to reuse its volunteer-hours data with credit. Which way of publishing fits?", options:[
      {t:"A CSV file under CC BY 4.0, free to download", ok:true, why:"It passes all four tests: an open license that asks only for credit, the whole dataset, machine readable and an open format."},
@@ -1880,7 +1880,7 @@ ICA.addUnit({
      {t:"About combining two datasets", why:"That is joining data. Intersectional describes how kinds of power combine."}]},
    {id:"t3u10-q59", lesson:"t3u10-l5", level:3, q:"A town has 30,000 adults. An online survey can’t reach 4,000 of them, and 2,400 of those 4,000 are aged 75 or over. Only 5,000 adults in the town are 75 or over. What does this suggest?", options:[
      {t:"Most of the people missed are older adults, so the results will under-represent them", ok:true, why:"2,400 ÷ 4,000 = 60% of the missed people are 75 or over, although they are only 5,000 ÷ 30,000 ≈ 17% of adults. The gap isn’t random."},
-     {t:"The people missed are a random group, so it doesn’t matter", why:"Older adults make up 60% of those missed but about 17% of adults, so the missed group is far from random."},
+     {t:"The people missed are a random group of adults, so the results are still fair to everyone", why:"Older adults make up 60% of those missed but about 17% of adults, so the missed group is far from random."},
      {t:"The survey reaches everyone aged 75 or over", why:"2,400 of the 5,000 older adults can’t be reached."},
      {t:"A bigger online sample would fix it", why:"More online answers still miss the same people."}]},
    {id:"t3u10-q60", lesson:"t3u10-l10", level:2, q:"A model is 99% accurate for 950 people and 60% accurate for 50 people. What is its overall accuracy?", options:[

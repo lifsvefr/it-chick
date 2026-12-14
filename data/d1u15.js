@@ -190,9 +190,9 @@ ICA.addUnit({
         {t:"It makes every design score higher", why:"A rubric doesn’t change the design; it only describes it."},
         {t:"It means you never need a test with real people", why:"A rubric doesn’t replace testing with the audience."}]},
       {id:"d1u15-l1-x2", after:5, type:"sort", q:"Sort each note into level 3 (Strong) or level 1 (Not yet) for hierarchy and composition.", buckets:["3 Strong","1 Not yet"], items:[
-        {t:"“In the squint test I see the title, then the date band, then small text.”", b:0, why:"About three levels, in a clear order."},
+        {t:"“In the squint test I see the title, then the date band, then small text.”", b:0, why:"It shows about three levels, in a clear order."},
         {t:"“The photo, the price and the title are all equally loud.”", b:1, why:"Nothing leads."},
-        {t:"“Every line is the same size and centered.”", b:1, why:"No focal point at all."},
+        {t:"“Every line is the same size and centered.”", b:1, why:"There is no focal point at all."},
         {t:"“The title leads, and the empty space is in one big area at the top.”", b:0, why:"A clear focal point, and grouped space."},
         {t:"“Small decorations are spread over every gap.”", b:1, why:"Scattered elements give the eye nowhere to rest and nothing to follow."}]},
       {id:"d1u15-l1-x3", after:13, type:"match", q:"Match each thing you notice with the rubric part it belongs to.", pairs:[
@@ -344,11 +344,11 @@ ICA.addUnit({
       {id:"d1u15-l2-x3", after:5, type:"sort", q:"Sort each idea: is it the right size for this unit, or too big?", buckets:["Right size","Too big"], items:[
         {t:"One A4 poster for a library event", b:0, why:"One finished poster fits project 1."},
         {t:"A complete brand with 40 applications", b:1, why:"Months of work. Project 2 asks for one application."},
-        {t:"A mark, a palette, type and a business card", b:0, why:"Exactly the size of project 2."},
+        {t:"A mark, a palette, type and a business card", b:0, why:"It is exactly the size of project 2."},
         {t:"Every screen of a banking app", b:1, why:"Project 3 asks for two screens that work together."},
-        {t:"Three social posts in different formats", b:0, why:"The size of project 3."}]},
+        {t:"Three social posts in different formats", b:0, why:"It is the size of project 3."}]},
       {id:"d1u15-l2-x4", after:6, type:"match", q:"Match each problem with the question from the six-question test that catches it.", pairs:[
-        ["“I don’t know who it’s for.”","Audience","No audience, no design project yet."],
+        ["“I don’t know who it’s for.”","Audience","Without an audience, there is no design project yet."],
         ["“I don’t know the opening times yet.”","Facts","You need all the words and facts."],
         ["“It’s my third poster.”","Range","It doesn’t show a new skill."],
         ["“It shows my client’s staff phone list.”","Privacy","Private details can’t go in a public portfolio."],
@@ -484,7 +484,7 @@ ICA.addUnit({
         {t:"Read the brief and write purpose, audience and message", why:"Everything else depends on knowing the job."},
         {t:"Put the facts in order of importance", why:"The order becomes the hierarchy."},
         {t:"Look at a few similar posters", why:"A quick audit shows what to do differently."},
-        {t:"Draw thumbnails for two directions", why:"Many small ideas, before any building."},
+        {t:"Draw thumbnails for two directions", why:"You try many small ideas before you build anything."},
         {t:"Build the two strongest in the lab", why:"Building comes last, from a chosen idea."}]},
       {id:"d1u15-l3-x2", after:3, type:"mcq", q:"In the model plan, why did “No experience needed” move up to the second group?", options:[
         {t:"Because the brief’s real problem is people who think games are for experts", ok:true, why:"The fact order follows the problem in the brief."},
@@ -635,7 +635,7 @@ ICA.addUnit({
         ["Follow the left edges with Grid on","Look 2: type, color, layout (alignment)","Alignment is part 5."]]},
       {id:"d1u15-l10-x3", after:5, type:"order", q:"Put the steps of one revision round in order.", items:[
         {t:"Score the poster with evidence", why:"First find out what is weak."},
-        {t:"Choose up to three changes, starting with any 1s", why:"A short plan, most important first."},
+        {t:"Choose up to three changes, starting with any 1s", why:"You make a short plan, with the most important change first."},
         {t:"Make one change and check its part", why:"One at a time, so you know what helped."},
         {t:"Make the next change and check again", why:"Repeat for each change."},
         {t:"Score the whole poster again", why:"Check that nothing else got worse."}]},
@@ -785,9 +785,9 @@ ICA.addUnit({
         {t:"Stamps and profile pictures must always be printed in black ink only", why:"Profile pictures can be in color; the hard part is the small size."}]},
       {id:"d1u15-l4-x3", after:6, type:"match", q:"Match each sketch with its kind of mark.", pairs:[
         ["“Late Page Books” in custom letters","Wordmark","The name itself is the mark."],
-        ["The letters LP","Lettermark","Initials only."],
-        ["A moon above an open book","Pictorial mark","A simple picture."],
-        ["The moon and book beside the name","Combination mark","A picture and the name together."]]},
+        ["The letters LP","Lettermark","It uses only initials."],
+        ["A moon above an open book","Pictorial mark","It is a simple picture."],
+        ["The moon and book beside the name","Combination mark","It puts a picture and the name together."]]},
       {id:"d1u15-l4-x4", after:6, type:"sort", q:"Sort each feature: does it help a mark pass the small test, or hurt it?", buckets:["Helps","Hurts"], items:[
         {t:"A few bold shapes", b:0, why:"Bold shapes stay clear when they shrink."},
         {t:"Thin lines", b:1, why:"Thin lines disappear at 1 cm."},
@@ -920,18 +920,18 @@ ICA.addUnit({
         {t:"For all headings, because large text has no contrast rule", why:"Large text still needs 3 : 1."},
         {t:"It can’t be used anywhere in the identity, because it fails the contrast check", why:"It fails only as text on cream; it works as a shape or band."}]},
       {id:"d1u15-l11-x2", after:1, type:"match", q:"Match each Late Page color with its role.", pairs:[
-        ["Night blue #1F2A44","Text and the mark","Dark enough for every text size."],
-        ["Paper cream #FBF5E9","Backgrounds","The light base color."],
-        ["Lamp amber #E8A33D","Accent shapes and bands","Too light for text on cream."],
-        ["Brick #A8442A","Small labels","5.49 : 1 on cream."]]},
+        ["Night blue #1F2A44","Text and the mark","It is dark enough for every text size."],
+        ["Paper cream #FBF5E9","Backgrounds","It is the light base color."],
+        ["Lamp amber #E8A33D","Accent shapes and bands","It is too light for text on cream."],
+        ["Brick #A8442A","Small labels","It measures 5.49 : 1 on cream, so small labels can use it."]]},
       {id:"d1u15-l11-x3", after:5, type:"mcq", q:"Why test the small-text typeface at 8 to 9 pt in print units?", options:[
         {t:"It is the size of contact details on a business card", ok:true, why:"Test at the size of the hardest real use."},
         {t:"Because 8 pt is the standard size for all body text", why:"Body text is usually larger; 8–9 pt is for small card details."},
         {t:"Because the lab can’t show larger print sizes", why:"Print runs from 6 to 54 pt in the lab."},
         {t:"To make the name look bigger and stronger when the two are side by side", why:"The test is about legibility, not contrast with the name."}]},
       {id:"d1u15-l11-x4", after:5, type:"mcq", q:"Hannah wants italic for one line on her card. In the Design Lab, which choice gives her real italic letters?", options:[
-        {t:"Inter, with the Italic box ticked", ok:true, why:"Inter has a real italic file in the lab."},
-        {t:"Bebas Neue, with the Italic box ticked", why:"Bebas Neue has no italic, and it is capitals only."},
+        {t:"Inter, with the Italic box checked", ok:true, why:"Inter has a real italic file in the lab."},
+        {t:"Bebas Neue, with the Italic box checked", why:"Bebas Neue has no italic, and it is capitals only."},
         {t:"Pacifico, because script looks slanted", why:"A script face is not an italic."},
         {t:"Any typeface, turned a few degrees", why:"Turning a block tilts the whole line; it is not italic."}]},
       {id:"d1u15-l11-x5", after:7, type:"sort", q:"Sort each feature of a business card: does it follow the identity, or break it?", buckets:["Follows","Breaks"], items:[
@@ -1090,12 +1090,12 @@ ICA.addUnit({
       {id:"d1u15-l5-x4", after:2, type:"match", q:"Match each feature of the route B screens with the idea from Unit 12 behind it.", pairs:[
         ["Sign up is the only strong button","Primary button","One main action per screen."],
         ["The button is in the bottom third","Thumb zone","Easiest to reach with one hand."],
-        ["The check mark has the words “You’re signed up”","Not color alone","Meaning in words, not only in a green mark."],
+        ["The check mark has the words “You’re signed up”","Not color alone","The meaning is in words, not only in a green mark."],
         ["The second screen repeats the date and place","System status","Show people what happened."]]},
       {id:"d1u15-l5-x5", after:9, type:"mcq", q:"On the route B event screen, how tall should the Sign up button be, at least?", options:[
         {t:"About 48 px, and the full width", ok:true, why:"Well above the 24 × 24 CSS px minimum, and easy to hit while busy."},
         {t:"24 px, the smallest size WCAG allows", why:"24 × 24 is a minimum for any target; the main action deserves more."},
-        {t:"12 px, so it doesn’t distract from the title", why:"Far too small to tap reliably."},
+        {t:"12 px, so it doesn’t distract from the title", why:"That is far too small to tap reliably."},
         {t:"It doesn’t matter if the text is bold", why:"Size and position matter for tapping."}]},
       {id:"d1u15-l5-x6", after:9, type:"mcq", q:"In route A, the amber band behind the date has night-blue text. The lab shows 6.61 : 1. Is that enough?", options:[
         {t:"Yes: it is above 4.5 : 1", ok:true, why:"6.61 passes AA for any text size."},
@@ -1227,7 +1227,7 @@ ICA.addUnit({
       {id:"d1u15-l12-x3", after:3, type:"match", q:"Match each check with what it finds.", pairs:[
         ["The rubric, piece by piece","Problems in one piece","Each piece is scored on eight parts."],
         ["The set check","Broken set rules","It compares the pieces with each other."],
-        ["The shrink test","Whether the set is recognized in a feed","Seen small, side by side."],
+        ["The shrink test","Whether the set is recognized in a feed","You see the posts small, side by side."],
         ["The think-aloud test","What a person misses or misunderstands on the screens","They say what they think as they go."]]},
       {id:"d1u15-l12-x4", after:3, type:"mcq", q:"During a think-aloud test, the tester stops on screen 1 and says “Hmm, where do I sign up?” What should you do?", options:[
         {t:"Stay quiet and write down what they say and do", ok:true, why:"If you help, you hide the problem the test just found."},
@@ -1235,15 +1235,15 @@ ICA.addUnit({
         {t:"Explain the design decisions behind the screen", why:"The test is about the screen, not your reasons."},
         {t:"End the test, because the tester is not good with apps", why:"The screen, not the person, is being tested."}]},
       {id:"d1u15-l12-x5", after:7, type:"spot", q:"Tap the file names that break the naming habit from this lesson.", ask:"Tap the bad file names", mono:true, parts:[
-        {t:"latepage-nightreaders-1-square.png", flag:false, why:"Lowercase, hyphens, a number for order."},
+        {t:"latepage-nightreaders-1-square.png", flag:false, why:"It uses lowercase, hyphens and a number for order."},
         " ",
         {t:"Final FINAL story.png", flag:true, why:"Spaces, capitals and “final” twice: hard to sort and to find."},
         " ",
-        {t:"maplelibrary-app-2-signed-up.png", flag:false, why:"Clear and in order."},
+        {t:"maplelibrary-app-2-signed-up.png", flag:false, why:"It is clear and in order."},
         " ",
         {t:"image(3).png", flag:true, why:"Says nothing about what it is."},
         " ",
-        {t:"latepage-nightreaders-3-story.png", flag:false, why:"Clear and in order."}]},
+        {t:"latepage-nightreaders-3-story.png", flag:false, why:"It is clear and in order."}]},
       {id:"d1u15-l12-x6", after:9, type:"mcq", q:"A post shows the words “Tonight, 7:30 p.m.” as part of the image. What should its alt text include?", options:[
         {t:"The same words, plus a few words on the picture", ok:true, why:"A screen reader can’t read words inside an image, so the alt text carries them."},
         {t:"Only “image”, because the post caption is enough", why:"“Image” tells a screen reader user nothing."},
@@ -1402,18 +1402,18 @@ ICA.addUnit({
         {t:"Title and one line", why:"Tells a busy reader what and for whom."},
         {t:"The brief", why:"The problem comes before the work."},
         {t:"Role, tools and time", why:"Who did what, with what."},
-        {t:"Process", why:"The key moments and decisions."},
+        {t:"Process", why:"It shows the key moments and decisions."},
         {t:"Result", why:"The final work and what tests showed."},
         {t:"What I learned", why:"Ends with judgment of your own work."}]},
       {id:"d1u15-l6-x2", after:2, type:"mcq", q:"Which caption explains a decision?", options:[
         {t:"“The tester missed the date, so I moved it into the band.”", ok:true, why:"It says what changed and why, with evidence."},
         {t:"“Version 2 of the poster, from the second day of the project.”", why:"It names the image, but gives no reason."},
-        {t:"“I really like this one.”", why:"A feeling, not a reason."},
-        {t:"“Made in the Design Lab.”", why:"A tool, not a decision."}]},
+        {t:"“I really like this one.”", why:"It gives a feeling, not a reason."},
+        {t:"“Made in the Design Lab.”", why:"It names a tool, not a decision."}]},
       {id:"d1u15-l6-x3", after:3, type:"sort", q:"Sort each claim: honest to include, or a problem?", buckets:["Honest","Problem"], items:[
         {t:"“In a five-second test, two of three people named the date.”", b:0, why:"An observed result, with numbers you counted."},
         {t:"“Attendance went up 40%,” with no count", b:1, why:"An invented number."},
-        {t:"“Concept project for an invented bookshop.”", b:0, why:"A clear concept label."},
+        {t:"“Concept project for an invented bookshop.”", b:0, why:"It is a clear concept label."},
         {t:"“The photos are by the client.”", b:0, why:"Credits who did what."},
         {t:"A real company’s logo shown as if they hired you", b:1, why:"Misleading, and it may break trademark law."}]},
       {id:"d1u15-l6-x4", after:5, type:"mcq", q:"In the swim club model, Lucía says fewer parents asked about times. How does the case study report it?", options:[
@@ -1422,10 +1422,10 @@ ICA.addUnit({
         {t:"It leaves it out, because comments are never evidence", why:"A clearly labeled comment is useful; it is just weaker than a count."},
         {t:"As proof that the design is the best possible", why:"One comment can’t prove that."}]},
       {id:"d1u15-l6-x5", after:2, type:"match", q:"Match each process image with what it shows a reader.", pairs:[
-        ["A photo of eight thumbnails","You explored many ideas","Range before choosing."],
-        ["Before review and Final side by side","What your review changed","The effect of revision."],
+        ["A photo of eight thumbnails","You explored many ideas","It shows range before choosing."],
+        ["Before review and Final side by side","What your review changed","It shows the effect of revision."],
         ["Notes from a five-second test","What evidence you used","Decisions based on people."],
-        ["A photo of your plan","How you read the brief","Purpose, audience, fact order."]]},
+        ["A photo of your plan","How you read the brief","It shows the purpose, the audience and the order of the facts."]]},
       {id:"d1u15-l6-x6", after:8, type:"mcq", q:"Which last section is strongest?", options:[
         {t:"“Next time I’d test colors earlier; I checked them too late.”", ok:true, why:"It judges the work and names a specific change."},
         {t:"“I am very proud of this project and of everything I made.”", why:"A feeling, with nothing a reader can learn from."},
@@ -1587,10 +1587,10 @@ ICA.addUnit({
       {id:"d1u15-l7-x3", after:4, type:"sort", q:"Sort each detail: fine to share on a public portfolio, or keep private?", buckets:["Fine to share","Keep private"], items:[
         {t:"A separate email for design work", b:0, why:"A safe way to be contacted."},
         {t:"Your home street and number", b:1, why:"Strangers don’t need it."},
-        {t:"Your city, if you want local work", b:0, why:"General enough, and useful for local clients."},
-        {t:"Your date of birth", b:1, why:"Not needed, and useful to identity thieves."},
+        {t:"Your city, if you want local work", b:0, why:"It is general enough, and useful for local clients."},
+        {t:"Your date of birth", b:1, why:"It is not needed, and it is useful to identity thieves."},
         {t:"Your personal phone number", b:1, why:"Use a contact form or design email instead."},
-        {t:"The design tools you use", b:0, why:"Useful information about your skills."}]},
+        {t:"The design tools you use", b:0, why:"It is useful information about your skills."}]},
       {id:"d1u15-l7-x4", after:3, type:"mcq", q:"Daniel designed a menu for a restaurant that opens next month. The owner agreed he can show it “after opening”. What should he do now?", options:[
         {t:"Wait until the restaurant opens, then add it", ok:true, why:"The client agreed to “after opening”. Showing it now breaks that."},
         {t:"Post it now, because the owner already said yes", why:"The yes had a condition: after opening."},
@@ -1658,7 +1658,7 @@ ICA.addUnit({
           prompt:"Redesign the plain event flyer so that people notice it and understand it quickly. Keep every fact on it. Change how the facts look and where they go. Spend about 20 minutes, then save.",
           text:"**Whole-track task: a plain event flyer.**\n\nThe flyer in the lab has all the right facts: the name of the event, the date and time, the place, a few details and what people should do. But it is plain, and nobody would stop to read it.\n\n**Your task:** make it better. Keep every fact. You may change sizes, positions, colors, fonts and spacing, and you may add shapes.\n\n1. Before you change anything, tap **☆ Save** and name the version **Plain**.\n2. Set a timer and work for about 20 minutes. There is no wrong answer. Don’t use **Start from a saved version…**, and don’t tap **Show my earlier version** yet.\n3. Tap **☆ Save** and name it **Unit 15**.\n4. Compare. If your Unit 1 flyer is on this device, tap **Show my earlier version** under **Before and after** and drag the slider. If the lab says it isn’t on this device, compare with a screenshot of your Unit 1 flyer from the other device, or choose **Plain** in **Compare with…** under **Unit 15**.",
           rubric:["Every fact from the plain flyer is still on my version","Someone could tell what the event is in about three seconds","The date, time and place are easy to find","It is clear what people should do next","I saved my design in the lab"]},
-        "Stop when the timer rings, even if you would like to change more. Save, and tick only the points that are really true. Then compare."
+        "Stop when the timer rings, even if you would like to change more. Save, and check only the points that are really true. Then compare."
       ]},
       {h:"Check Your turn 1", body:[
         "If the lab found your Unit 1 flyer, **Show my earlier version** opens the comparison with a slider. If the lab says your Unit 1 flyer isn’t on this device, it is on another device or was never saved. Then use one of the two other ways:",
@@ -1725,10 +1725,10 @@ ICA.addUnit({
     try:[
       {id:"d1u15-l8-x1", after:2, type:"sort", q:"Which conditions keep the before-and-after fair?", buckets:["Keeps it fair","Makes it unfair"], items:[
         {t:"The same plain flyer and facts", b:0, why:"Only you should change."},
-        {t:"About 20 minutes, with a timer", b:0, why:"Same time as in Unit 1."},
+        {t:"About 20 minutes, with a timer", b:0, why:"It is the same time as in Unit 1."},
         {t:"Three hours, with your notes open", b:1, why:"Extra time and help mix skill with effort."},
         {t:"Looking at your Unit 1 flyer before you start", b:1, why:"It changes what you make."},
-        {t:"Unit 1’s five rubric points", b:0, why:"The same checklist as the first time."}]},
+        {t:"Unit 1’s five rubric points", b:0, why:"It is the same checklist as the first time."}]},
       {id:"d1u15-l8-x2", after:2, type:"mcq", q:"Why should you not open your Unit 1 flyer before you redo the task?", options:[
         {t:"Seeing it first would change what you make", ok:true, why:"You might fix its problems on purpose instead of working naturally."},
         {t:"The lab deletes it if you open it twice", why:"Opening a saved version doesn’t delete it."},
@@ -1880,7 +1880,7 @@ ICA.addUnit({
     ],
     try:[
       {id:"d1u15-l9-x1", after:1, type:"sort", q:"Sort each plan: is it a practice brief, or only a wish?", buckets:["Practice brief","Only a wish"], items:[
-        {t:"“Lay out a menu on a four-column grid in 20 minutes; every block on an edge.”", b:0, why:"One part, a time limit and a check."},
+        {t:"“Lay out a menu on a four-column grid in 20 minutes; every block on an edge.”", b:0, why:"It has one part, a time limit and a check."},
         {t:"“Get better at layout.”", b:1, why:"No task, no time, no check."},
         {t:"“Recolor a poster with one hue; all text 4.5 : 1 or more.”", b:0, why:"A specific task with a measurable check."},
         {t:"“Be more creative.”", b:1, why:"Nothing to do or check."},
@@ -1934,7 +1934,7 @@ ICA.addUnit({
       {t:"A library poster, a café mark and card, and three posts", ok:true, why:"Print, identity and social: three kinds of skill."},
       {t:"Three posters for three different events", why:"Three of one kind show one skill."},
       {t:"Three logos for three invented shops", why:"Again one kind only."},
-      {t:"One large brand identity with forty different applications", why:"Too big to finish, and one project."}]},
+      {t:"One large brand identity with forty different applications", why:"It is too big to finish, and it is only one project."}]},
     {id:"d1u15-cp03", lesson:"d1u15-l3", level:2, q:"Kofi’s brief says the real problem is people who think board games are for experts. Where should “No experience needed” go in the fact order?", options:[
       {t:"Near the top, right after the event name", ok:true, why:"It answers the brief’s real problem."},
       {t:"At the very bottom, with the web address", why:"Then it would be the last thing anyone reads."},
@@ -1958,7 +1958,7 @@ ICA.addUnit({
     {id:"d1u15-cp07", lesson:"d1u15-l5", level:2, q:"Which list is made of set rules, things that stay the same across a set?", options:[
       {t:"Margin, mark position, typefaces and color roles", ok:true, why:"These keep a set looking like one family."},
       {t:"The words, the picture and the format", why:"These change from piece to piece."},
-      {t:"The date of posting and the number of likes", why:"Not design rules."},
+      {t:"The date of posting and the number of likes", why:"These are not design rules."},
       {t:"A different typeface in every post", why:"That breaks the family."}]},
     {id:"d1u15-cp08", lesson:"d1u15-l12", level:2, q:"How should you make a story version of your finished square post?", options:[
       {t:"Change the format, then rearrange, keeping the set rules", ok:true, why:"Adapt, don’t shrink."},
@@ -1966,8 +1966,8 @@ ICA.addUnit({
       {t:"Start again from a blank page, with new colors for the new format", why:"That loses the set rules."},
       {t:"Stretch the square to the story’s height", why:"Stretching distorts everything."}]},
     {id:"d1u15-cp09", lesson:"d1u15-l6", level:2, q:"Which sentence belongs in the process part of a case study?", options:[
-      {t:"“After a test, I moved the date into the band, because the tester missed it.”", ok:true, why:"A decision, its reason and its evidence."},
-      {t:"“I have always loved design.”", why:"About the designer, not the project."},
+      {t:"“After a test, I moved the date into the band, because the tester missed it.”", ok:true, why:"It gives a decision, its reason and its evidence."},
+      {t:"“I have always loved design.”", why:"It is about the designer, not the project."},
       {t:"“Sales went up a lot in the weeks after my new poster went up in the café window.”", why:"An unsupported result."},
       {t:"“Here is the final poster.”", why:"That is the result, without a decision."}]},
     {id:"d1u15-cp10", lesson:"d1u15-l7", level:2, q:"Which About line is safe for a public portfolio?", options:[
@@ -1983,7 +1983,7 @@ ICA.addUnit({
     {id:"d1u15-cp12", lesson:"d1u15-l9", level:2, q:"Which weekly plan best keeps a design skill growing?", options:[
       {t:"Two 20-minute practice briefs and a critique every two weeks", ok:true, why:"Short, focused practice with regular feedback."},
       {t:"Scrolling through design accounts for an hour every night before bed", why:"Looking without a goal or a check isn’t practice."},
-      {t:"Waiting for a big paid project", why:"Too rare to build habits."},
+      {t:"Waiting for a big paid project", why:"Big paid projects are too rare to build habits."},
       {t:"Copying famous posters and posting them", why:"Copies are for private study only."}]}
   ],
   codex:[
@@ -2082,8 +2082,8 @@ ICA.addUnit({
       {t:"Neither: a menu can’t be scored with this rubric", why:"The rubric works for any design."}]},
     {id:"d1u15-q05", lesson:"d1u15-l1", level:2, q:"Which note is evidence for the layout and alignment part?", options:[
       {t:"“The text blocks start at four different left edges.”", ok:true, why:"Something you can point to and count."},
-      {t:"“It feels a bit off.”", why:"A feeling, not evidence."},
-      {t:"“I like the colors.”", why:"A taste, and about color, not layout."},
+      {t:"“It feels a bit off.”", why:"It is a feeling, not evidence."},
+      {t:"“I like the colors.”", why:"It is taste, and it is about color, not layout."},
       {t:"“It looks professional enough to use.”", why:"A judgment without anything to point to."}]},
     {id:"d1u15-q06", lesson:"d1u15-l1", level:2, q:"Why does the lesson advise taking a break before reviewing your own design?", options:[
       {t:"Right after making it, you see what you meant, not what is there", ok:true, why:"Time away helps you see the page as a stranger would."},
@@ -2104,7 +2104,7 @@ ICA.addUnit({
       {t:"A mark, a palette, one or two typefaces and a business card", ok:true, why:"That is the small identity the unit asks for."},
       {t:"A full brand with signs, uniforms, vans, a website and an app", why:"Months of work."},
       {t:"Only a color palette", why:"An identity needs a mark, type and an application too."},
-      {t:"A mark drawn quickly, with no colors or type", why:"Too little: the project includes color, type and one application."}]},
+      {t:"A mark drawn quickly, with no colors or type", why:"That is too little: the project includes color, type and one application."}]},
     {id:"d1u15-q10", lesson:"d1u15-l2", level:1, q:"Which question in the six-question project test checks that a project can be shown in public?", options:[
       {t:"Privacy", ok:true, why:"It asks whether the work contains private or client information."},
       {t:"Range", why:"Range asks whether it shows a different skill."},
@@ -2183,7 +2183,7 @@ ICA.addUnit({
     {id:"d1u15-q25", lesson:"d1u15-l4", level:1, q:"What are brand attributes?", options:[
       {t:"Three to five words for how a business should feel", ok:true, why:"They guide every choice of shape, color and type."},
       {t:"The colors of the logo", why:"Colors come later, from the attributes."},
-      {t:"The business’s legal name and address", why:"Facts, not feelings."},
+      {t:"The business’s legal name and address", why:"These are facts, not feelings."},
       {t:"The typefaces the business uses", why:"Type is chosen to fit the attributes."}]},
     {id:"d1u15-q26", lesson:"d1u15-l4", level:2, q:"A bakery is open from 4 a.m. for night-shift workers. Which concept is most specific to it?", options:[
       {t:"Fresh bread before sunrise", ok:true, why:"It comes from what makes this bakery different."},
@@ -2196,7 +2196,7 @@ ICA.addUnit({
       {t:"To check the colors", why:"The small test checks shape and detail."},
       {t:"Because phones can’t show large images", why:"They can; the test is about small uses."}]},
     {id:"d1u15-q28", lesson:"d1u15-l4", level:1, q:"Which kind of mark uses only the initials of a name?", options:[
-      {t:"A lettermark", ok:true, why:"Such as LP for Late Page."},
+      {t:"A lettermark", ok:true, why:"An example is LP for Late Page."},
       {t:"A wordmark", why:"A wordmark uses the whole name."},
       {t:"A pictorial mark", why:"A pictorial mark is a picture."},
       {t:"A combination mark", why:"That combines a picture and the name."}]},
@@ -2241,7 +2241,7 @@ ICA.addUnit({
       {t:"A 40-page document with every possible case", why:"Far more than a small identity needs."},
       {t:"A list of the designer’s favorite colors to use in future projects", why:"It is about this identity, not your taste."}]},
     {id:"d1u15-q37", lesson:"d1u15-l5", level:1, q:"What are set rules in a set of posts or screens?", options:[
-      {t:"The things that stay the same in every piece", ok:true, why:"Margins, mark place, type, colors, button style."},
+      {t:"The things that stay the same in every piece", ok:true, why:"Examples are the margins, the place of the mark, the type, the colors and the button style."},
       {t:"The rules of the social media app", why:"Those are platform rules, not your design rules."},
       {t:"The order in which you post the pieces", why:"Order matters, but set rules are about the design."},
       {t:"The words that must change each time", why:"Words are what changes."}]},
@@ -2271,7 +2271,7 @@ ICA.addUnit({
       {t:"Because the first piece is the biggest", why:"Size varies; its role as a template is the reason."},
       {t:"Because apps show only the first post", why:"Apps show them all."}]},
     {id:"d1u15-q43", lesson:"d1u15-l12", level:1, q:"What does adapting a design to a new format mean?", options:[
-      {t:"Keeping the system and rearranging the blocks for the new shape", ok:true, why:"Not shrinking, and not starting again."},
+      {t:"Keeping the system and rearranging the blocks for the new shape", ok:true, why:"It doesn’t mean shrinking, and it doesn’t mean starting again."},
       {t:"Shrinking the whole design to fit", why:"That leaves empty bands and tiny text."},
       {t:"Starting from a blank page", why:"That loses the set rules."},
       {t:"Changing every color so that the new format feels fresh and different", why:"Colors are part of the system and stay."}]},
@@ -2302,7 +2302,7 @@ ICA.addUnit({
       {t:"Because the lab can’t draw a check mark", why:"The lab has a Check mark symbol."}]},
     {id:"d1u15-q49", lesson:"d1u15-l6", level:1, q:"About how long is a good case study for a small project?", options:[
       {t:"About 300 to 600 words, with four to eight images", ok:true, why:"Long enough to explain decisions, short enough to read."},
-      {t:"One sentence and one image", why:"Too short to show your thinking."},
+      {t:"One sentence and one image", why:"That is too short to show your thinking."},
       {t:"At least 3,000 words", why:"Most readers won’t read that much."},
       {t:"As many words as possible, with no images", why:"Images show the work; words explain it."}]},
     {id:"d1u15-q50", lesson:"d1u15-l6", level:2, q:"Which result is honest to include in a case study?", options:[
@@ -2311,14 +2311,14 @@ ICA.addUnit({
       {t:"“Everyone loved it.”", why:"Not something you can show."},
       {t:"“It is the best poster the library has ever had.”", why:"A claim nobody can check."}]},
     {id:"d1u15-q51", lesson:"d1u15-l6", level:1, q:"What is process work in a portfolio?", options:[
-      {t:"Images that show how a design was made", ok:true, why:"Plans, thumbnails, roughs, tests and before-and-afters."},
+      {t:"Images that show how a design was made", ok:true, why:"It includes plans, thumbnails, roughs, tests and before-and-afters."},
       {t:"Work you haven’t finished yet", why:"Process work goes with finished projects."},
       {t:"The final design printed several times", why:"That is the result."},
       {t:"A list of the software you used", why:"Tools belong in the role section."}]},
     {id:"d1u15-q52", lesson:"d1u15-l6", level:2, q:"Which caption explains a decision best?", options:[
       {t:"“I moved the lane number to 48 pt, because parents read from three meters.”", ok:true, why:"What changed and why, linked to the audience."},
       {t:"“Final version.”", why:"Names the image, no reason."},
-      {t:"“This took me ages to make.”", why:"Effort, not a decision."},
+      {t:"“This took me ages to make.”", why:"It describes effort, not a decision."},
       {t:"“I used Inter, which is a very nice, modern and popular typeface for posters.”", why:"A choice with no reason linked to the brief."}]},
     {id:"d1u15-q53", lesson:"d1u15-l6", level:3, q:"Olu helped with the photos, and Mira wrote the text for a project. How should the case study handle this?", options:[
       {t:"Say clearly who did the photos and the text, and what you did", ok:true, why:"Readers need to know which work is yours."},
@@ -2333,7 +2333,7 @@ ICA.addUnit({
     {id:"d1u15-q55", lesson:"d1u15-l7", level:1, q:"Which is safe to put on a public portfolio?", options:[
       {t:"A separate email address for design work", ok:true, why:"People can contact you without your private details."},
       {t:"Your home address", why:"Strangers don’t need it."},
-      {t:"Your date of birth", why:"Not needed, and useful to identity thieves."},
+      {t:"Your date of birth", why:"It is not needed, and it is useful to identity thieves."},
       {t:"Your ID number", why:"Never share it publicly."}]},
     {id:"d1u15-q56", lesson:"d1u15-l7", level:2, q:"Kwabena’s client agreed he may show their new menu “after the restaurant opens”. It opens next week. What should he do?", options:[
       {t:"Wait until it opens, then add the menu", ok:true, why:"Respect the timing the client set."},
@@ -2354,7 +2354,7 @@ ICA.addUnit({
       {t:"A PDF", ok:true, why:"One file that opens the same almost everywhere."},
       {t:"Fifteen separate PNG attachments", why:"Hard to read in order."},
       {t:"A link to a lab task", why:"Lab work stays on your device; others can’t open it."},
-      {t:"A screenshot of your phone’s gallery", why:"Too small and in no order."}]},
+      {t:"A screenshot of your phone’s gallery", why:"It is too small and in no order."}]},
     {id:"d1u15-q60", lesson:"d1u15-l7", level:3, q:"A photo for Leilani’s portfolio shows her poster on a school gate, with two children and the school’s sign. What should she do?", options:[
       {t:"Use a photo of the poster alone, or crop them out", ok:true, why:"Children’s faces and the school’s name are private; the poster is what matters."},
       {t:"Use it as it is, because the photo is nice", why:"It shares children’s faces and a location."},
@@ -2396,10 +2396,10 @@ ICA.addUnit({
       {t:"A summary of the whole track", why:"It is a small task, not a summary."},
       {t:"A brief with no time limit", why:"The time limit is part of it."}]},
     {id:"d1u15-q68", lesson:"d1u15-l9", level:2, q:"Esther wants to improve her type. Which practice brief is best?", options:[
-      {t:"Three sizes from a scale in 20 minutes, then a squint test", ok:true, why:"One part, a time limit and a check."},
+      {t:"Three sizes from a scale in 20 minutes, then a squint test", ok:true, why:"It has one part, a time limit and a check."},
       {t:"Read about typography for a weekend", why:"Reading helps, but it isn’t practice with a check."},
       {t:"Download fifty new fonts", why:"More fonts don’t build skill."},
-      {t:"Redesign her whole portfolio at once, over one long weekend", why:"Too big, with no single goal."}]},
+      {t:"Redesign her whole portfolio at once, over one long weekend", why:"It is too big, with no single goal."}]},
     {id:"d1u15-q69", lesson:"d1u15-l9", level:2, q:"Which rule helps a critique group most?", options:[
       {t:"Brief first, and the same format every time", ok:true, why:"Feedback is then about the brief, and stays specific."},
       {t:"Anyone may say anything about the person who made it", why:"Feedback is about the work, not the person."},
@@ -2412,7 +2412,7 @@ ICA.addUnit({
       {t:"Sell it, as long as you change at least one color", why:"A recolored copy is still a copy."}]},
     {id:"d1u15-q71", lesson:"d1u15-l9", level:2, q:"According to its own page, how long has the National Gallery of Art in Washington, D.C., let artists copy works in its rooms?", options:[
       {t:"Since it opened in 1941", ok:true, why:"Its trustees decided this before the opening, and it has issued more than 8,000 permits."},
-      {t:"Since 2001", why:"Much earlier."},
+      {t:"Since 2001", why:"The program started much earlier."},
       {t:"Only for one year, as an experiment", why:"It is a long-running program."},
       {t:"It has never allowed copying", why:"It has a copyist program."}]},
     {id:"d1u15-q72", lesson:"d1u15-l9", level:3, q:"Ivan follows hundreds of design accounts and scrolls every evening, but feels he isn’t improving and often feels worse. What would help most?", options:[

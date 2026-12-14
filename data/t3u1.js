@@ -267,7 +267,7 @@ ICA.addUnit({
       {v:96, tol:0, why:"96 is the result as a percent of the start (0.96). Multiply it by 150: 144 members."}
     ]}
    ],
-   apply:{intro:"Follow a price through several changes. Works on a phone.", tasks:[
+   apply:{intro:"Follow a price through several changes.", tasks:[
      {t:"A price through three changes", app:{all:[
        "In a new sheet, type `Start` in A1 and 200 in B1.",
        "In A2:A4 type `Up 10%`, `Down 10%` and `Up 5%`. In C2:C4 type the changes as `10%`, `-10%` and `5%`.",
@@ -373,7 +373,7 @@ ICA.addUnit({
       "“",{t:"Membership is up 100%", flag:true, why:"Up from what? The club in fact grew from 4 members to 8. A 100% rise in a tiny group sounds dramatic; give the counts."}," this year, and ",{t:"the attendance rate fell 10%", flag:true, why:"Unclear. The attendance rate is a percentage (say 70% of members came). Does it mean 10 percentage points (to 60%) or 10 percent (to 63%)? Say which."}," ",{t:"as some members moved away", flag:false, why:"This gives a reason, not a number. Nothing here misleads."},". The club’s ",{t:"rate of 2 members per 1,000 young people", flag:false, why:"A rate with a stated denominator is a fair way to compare with other towns."}," is ",{t:"higher than the city’s, which has 900 members", flag:true, why:"This compares a rate with a raw count. To compare fairly, you need the city’s rate per 1,000 young people too."},".”"
     ]},
    ],
-   apply:{intro:"Use the sheet from Your turn 1. Works on a phone.", tasks:[
+   apply:{intro:"Use the sheet from Your turn 1.", tasks:[
      {t:"Add a “1 in X” column", app:{all:[
        "Open the sheet from Your turn 1. In E1 type `1 in X`.",
        "In E2 type `=C2/B2` (people ÷ cases) and fill it down to E5 (copy E2, then paste into E3:E5).",
@@ -856,7 +856,7 @@ ICA.addUnit({
       "In 10,000 people from the 1% group, only 10 of the 9,415 negatives are missed cases: about 1 in 940. For someone at high risk, a negative from a test that misses 10% of cases may need a repeat or a different test.",
       {warn:"Ignoring the base rate (“the test is 95% accurate, so a positive means a 95% chance”) is called [[base-rate-neglect|base-rate neglect]]. It is one of the most common reasoning errors, and it isn’t a matter of intelligence: percentages hide the crowd of false alarms."},
       {h:"Your turn 2"},
-      "Open your sheet from Lesson 7, Your turn 3. (If you don’t have it, build it again from that lesson: it takes about 10 minutes. In the practice sheet, tap **+ Row** once to get row 13.) Add three rows for negative results:",
+      "Open your sheet from Lesson 7, Your turn 3. (If you don’t have it, build it again from that lesson. In the practice sheet, tap **+ Row** once to get row 13.) Add three rows for negative results:",
       {table:[["Label in column A","Formula in column B"],["A11 `Missed`","B11 `=B6-B7`"],["A12 `True negatives`","B12 `=B8-B9`"],["A13 `Share of negatives that are wrong`","B13 `=B11/(B11+B12)`"]]},
       {ex:"Base rate 1%:   B11 10    B12 9405   B13 0.00106…  (about 1 in 940)\nBase rate 20%:  B11 200   B12 7600   B13 0.0256…   (about 1 in 39)", label:"Expected result (with 10,000 people in B1)", mono:true},
       "Change B2 from `1%` to `20%` to see the second line. Your numbers match the counts above: 10 missed among 9,415 negatives, and 200 missed among 7,800."
@@ -1757,7 +1757,7 @@ ICA.addUnit({
    {id:"t3u1-q42", lesson:"t3u1-l9", level:2, q:"The US monthly jobs estimate has a 90% confidence interval of about ±120,000 for the monthly change. One month it reports a rise of 300,000. What can you say?", options:[
      {t:"Jobs very likely rose: the interval, 180,000 to 420,000, is entirely above zero", ok:true, why:"300,000 − 120,000 = 180,000 and 300,000 + 120,000 = 420,000. The exact size is uncertain and may be revised, but a rise is clear."},
      {t:"Exactly 300,000 jobs were added", why:"300,000 is the central estimate; the true change could be anywhere in a wide range, and it will be revised."},
-     {t:"Nothing, because all survey estimates are unreliable", why:"A change this large is well outside the uncertainty. The survey can’t pin the exact number, but it can show the direction."},
+     {t:"Nothing can be said, because a survey estimate this uncertain can’t show a rise", why:"A change this large is well outside the uncertainty. The survey can’t pin the exact number, but it can show the direction."},
      {t:"Jobs could have fallen", why:"The whole interval is above zero, so the data don’t fit a fall."}
    ]},
    {id:"t3u1-q43", lesson:"t3u1-l9", level:3, q:"Tomás reads: “90% of the restaurants on this street have been open more than ten years, so restaurants here rarely fail.” What’s the flaw?", options:[
@@ -1773,8 +1773,8 @@ ICA.addUnit({
      {t:"How much opinion will change before the vote", why:"The margin describes the poll at the time it was taken, not future changes."}
    ]},
    {id:"t3u1-q62", lesson:"t3u1-l9", level:3, q:"A council says: “Litter fines up 50% since last year!” Over the last five years the fines were 200, 180, 120, 100 and 150. What is the fairest comment?", options:[
-     {t:"It rose from the lowest year; fines are still below where they were in the first year", ok:true, why:"From 100 to 150 is a 50% rise, but 150 is below the 200 of the first year. Comparing with the lowest year makes the rise look bigger."},
-     {t:"The claim is false, because 150 − 100 is 50, not 50%", why:"(150 − 100) ÷ 100 = 0.5, so “up 50%” is correct arithmetic. The problem is the choice of starting year."},
+     {t:"It rose from the lowest year, and is still below the first year’s 200", ok:true, why:"From 100 to 150 is a 50% rise, but 150 is below the 200 of the first year. Comparing with the lowest year makes the rise look bigger."},
+     {t:"The claim is false, because going from 100 to 150 is a rise of 50 fines, not of 50%", why:"(150 − 100) ÷ 100 = 0.5, so “up 50%” is correct arithmetic. The problem is the choice of starting year."},
      {t:"Fines are clearly rising fast", why:"One rise from an unusually low year doesn’t make a trend. Over five years, fines fell."},
      {t:"Nothing can be said without the population", why:"A population would help, but the series already shows the claim leaves out the longer picture."}
    ]},

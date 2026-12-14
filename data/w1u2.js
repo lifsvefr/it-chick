@@ -132,7 +132,7 @@ ICA.addUnit({
     ]},
     {h:"Key words", body:[
       {terms:["sentence-character","sentence-action"]},
-      "Background: the Federal Plain Language Guidelines, Section III.b.2, “Keep subject, verb, and object close together,” has more before-and-after examples."
+      "For more before-and-after examples, read Section III.b.2 of the Federal Plain Language Guidelines, “Keep subject, verb, and object close together.”"
     ]}
    ],
    try:[
@@ -158,15 +158,15 @@ ICA.addUnit({
     {id:"w1u2-l1-x4", after:3, type:"mcq", q:"Which rewrite of “An investigation into the complaint was carried out by the manager” makes the character the subject **and** the action the verb?", options:[
       {t:"“The complaint was investigated by the manager.”", why:"The action is now a verb, but the subject is the complaint, not the manager."},
       {t:"“The manager carried out an investigation into the complaint.”", why:"The manager is the subject, but the action is still hidden in the noun *investigation*."},
-      {t:"“The manager investigated the complaint.”", ok:true, why:"Character as subject, action as verb, and five words shorter."},
+      {t:"“The manager investigated the complaint.”", ok:true, why:"Character as subject, action as verb, and six words shorter."},
       {t:"“There was an investigation of the complaint.”", why:"This removes the manager completely."}
     ]},
     {id:"w1u2-l1-x5", after:4, type:"spot", q:"In this sentence, the subject and its verb are far apart. Tap the subject (one word) and its verb (three words).", ask:"subject or verb", parts:[
-      "“The ", {t:"form", flag:true, why:"*Form* is the subject. Its verb comes 22 words later."}, ", which you can find on our ", {t:"website", flag:false, why:"*Website* is part of the long phrase in between, not the subject."}, " or pick up at the ", {t:"front desk", flag:false, why:"Part of the phrase in between."}, " on ", {t:"weekdays", flag:false, why:"Part of the phrase in between."}, " between 9 a.m. and 5 p.m., ", {t:"must be signed", flag:true, why:"This is the verb that belongs to *form*."}, " by both tenants.”"
+      "“The ", {t:"form", flag:true, why:"*Form* is the subject. Its verb comes 22 words later."}, ", which you can find on our ", {t:"website", flag:false, why:"*Website* is part of the long phrase in between, not the subject."}, " or pick up at the ", {t:"front desk", flag:false, why:"This is part of the phrase in between."}, " on ", {t:"weekdays", flag:false, why:"This is part of the phrase in between."}, " between 9 a.m. and 5 p.m., ", {t:"must be signed", flag:true, why:"This is the verb that belongs to *form*."}, " by both tenants.”"
     ]},
     {id:"w1u2-l1-x6", after:4, type:"mcq", q:"Which is the best revision of the sentence from the last exercise?", options:[
       {t:"“Both tenants must sign the form. Get it on our website or at the front desk, weekdays 9 to 5.”", ok:true, why:"The characters (the tenants) are the subject, the verb follows at once, and the extra facts get their own sentence."},
-      {t:"“The form, available on our website or at the front desk on weekdays, 9 to 5, must be signed by both tenants.”", why:"Shorter, but the long phrase still separates *form* from *must be signed*."},
+      {t:"“The form, available on our website or at the front desk on weekdays, 9 to 5, must be signed by both tenants.”", why:"It is shorter, but the long phrase still separates *form* from *must be signed*."},
       {t:"“Signing of the form by both tenants is required. It is on our website and at the front desk.”", why:"The action is hidden in *signing*, and the tenants are no longer the subject."},
       {t:"“The form must be signed by both tenants, so please get it from us on a weekday.”", why:"The tenants are no longer the subject, and it drops where to get the form."}
     ]},
@@ -323,8 +323,8 @@ ICA.addUnit({
     {id:"w1u2-l2-x4", after:3, type:"mcq", q:"A sign for gym members says: “Equipment must be wiped down after use by members.” Which active version is best for the sign?", options:[
       {t:"“Members are required to perform wiping of equipment after use.”", why:"Now the action is hidden in a noun, *wiping*."},
       {t:"“Please wipe down the equipment after you use it.”", ok:true, why:"The reader is the member, so the sign speaks to them directly, with an active verb."},
-      {t:"“Equipment wiping after use is a member requirement.”", why:"No doer and no verb for the action."},
-      {t:"“The equipment must be wiped down.”", why:"Shorter, but still passive, and it doesn’t say who must do it."}
+      {t:"“Equipment wiping after use is a member requirement.”", why:"It has no doer and no verb for the action."},
+      {t:"“The equipment must be wiped down.”", why:"It is shorter, but still passive, and it doesn’t say who must do it."}
     ]},
     {id:"w1u2-l2-x5", after:4, type:"match", q:"Match each passive sentence to the reason it fits.", pairs:[
       ["“My bike was stolen last night.”","The doer is unknown","Nobody knows who took the bike."],
@@ -342,7 +342,7 @@ ICA.addUnit({
       {t:"“It is regretted that your package was left in the rain.”", why:"Nobody regrets and nobody left the package: there are no doers."},
       {t:"“Your package was left outside, and rain damage occurred.”", why:"The passive hides who left the package."},
       {t:"“Our driver left your package in the rain, and we’re sorry.”", ok:true, why:"It names who did it and who apologizes."},
-      {t:"“Mistakes may have been made with the delivery of your package.”", why:"Vague and passive: it doesn’t say what happened or who did it."}
+      {t:"“Mistakes may have been made with the delivery of your package.”", why:"It is vague and passive: it doesn’t say what happened or who did it."}
     ]},
     {id:"w1u2-l2-x8", after:7, type:"sort", q:"A café posts an update on its door. For each sentence, would you **keep** the passive or **change** it to active?", buckets:["Keep the passive","Change to active"], items:[
       {t:"“The café will be closed on Monday for a deep clean.”", b:0, why:"Readers care about the café, not who closes it."},
@@ -375,7 +375,7 @@ ICA.addUnit({
       "You can often spot them by their endings:",
       {table:[["Ending","Verb → noun"],["-tion, -sion","decide → decision, inform → information, revise → revision"],["-ment","pay → payment, agree → agreement, improve → improvement"],["-ance, -ence","assist → assistance, refer → reference, prefer → preference"],["-al, -ure","approve → approval, refuse → refusal, fail → failure"],["-ing","process → the processing of, book → the booking of"]]},
       "Some nouns have exactly the same form as their verb: *review, change, increase, use, delay, request, report*. They hide in phrases such as *conduct a review of* (review) or *make a request for* (ask for).",
-      "Adjectives can become nouns too: *aware → awareness*, *able → ability*, *available → availability*. “The availability of rooms is limited” means “Few rooms are available.”"
+      "Adjectives can become nouns too: *aware* gives *awareness*, *able* gives *ability*, and *available* gives *availability*. “The availability of rooms is limited” means “Few rooms are available.”"
     ]},
     {h:"Weak verbs that travel with them", body:[
       "A hidden verb usually comes with a weak verb that carries almost no meaning: *make, give, have, take, carry out, conduct, provide, perform, be*. Replace the pair with one strong verb.",
@@ -431,14 +431,14 @@ ICA.addUnit({
       {ex:"# Evening Hours Pilot: What We Found\n\nIn the spring, the Westbrook branch library stayed open later in the evenings as a pilot. Students and working adults used the study rooms much more than before. After 7 p.m., staff often saw that every room was full.\n\nWe asked users to fill out a short questionnaire at the front desk. Most said they were very happy to have quiet space. But some were unhappy that we cut children’s programs to make the new schedule possible.\n\nWe recommend that the board look at the staffing costs and possible new funding, and then decide whether to continue the pilot.", label:"Model answer to Your turn 2"},
       {list:[
         "The model has about 105 words instead of about 160, and keeps every finding.",
-        "Hidden verbs became verbs: *implementation* → *stayed open*, *utilization* → *used*, *observation* → *saw*, *distribution* → *asked … to fill out*, *expression of dissatisfaction* → *were unhappy*, *recommendation* → *recommend*, *consideration* → *look at*.",
+        "Hidden verbs became verbs. *Implementation* became *stayed open*, *utilization* became *used*, and *observation* became *saw*. *Distribution* became *asked … to fill out*, and *expression of dissatisfaction* became *were unhappy*. *Recommendation* became *recommend*, and *consideration* became *look at*.",
         "The characters are clear: *the library*, *students and working adults*, *staff*, *we*, *the board*.",
         "Some nouns stayed on purpose: *the pilot*, *the questionnaire*, *the staffing costs*. They name things."
       ]}
     ]},
     {h:"Hidden verbs in real life", body:[
       {h:"Your turn 3"},
-      "Collect hidden verbs from real texts around you this week: a bill, a letter from an office, a website, a work email you received, the small print on a ticket.",
+      "Collect hidden verbs from real texts around you this week. Look at a bill, a letter from an office, a website, a work email you received or the small print on a ticket.",
       {ol:[
         "Find **five** phrases with a hidden verb, such as *make a booking* or *the provision of*.",
         "Copy each phrase into your notes (only the phrase, without names or private details).",
@@ -480,7 +480,7 @@ ICA.addUnit({
       ["carry out an inspection of","inspect","*Carry out* is a weak verb that holds the noun."],
       ["have a discussion about","discuss","One verb does the job of four words."],
       ["reach an agreement","agree","*Reach* only holds the noun *agreement*."],
-      ["make a payment","pay","Shorter and clearer."]
+      ["make a payment","pay","One verb is shorter and clearer."]
     ]},
     {id:"w1u2-l3-x4", after:1, type:"mcq", q:"Which rewrite of “There is a requirement for all visitors to sign in at the front desk” is best for a sign at the door?", options:[
       {t:"“Signing in at the front desk is a requirement for all visitors.”", why:"The action is still a noun, *signing in*, and *requirement* is a second hidden verb."},
@@ -489,10 +489,10 @@ ICA.addUnit({
       {t:"“Visitors: please sign in at the front desk.”", ok:true, why:"The character (the visitor) is addressed directly, and *sign in* is the verb."}
     ]},
     {id:"w1u2-l3-x5", after:2, type:"mcq", q:"“The delay in delivery was due to a shortage of drivers.” Which rewrite shows the link between the two actions most clearly?", options:[
-      {t:"“Delivery delays were caused by a driver shortage.”", why:"Still two nouns joined by a passive verb; no character."},
+      {t:"“Delivery delays were caused by a driver shortage.”", why:"It still joins two nouns with a passive verb, and it has no character."},
       {t:"“A shortage of drivers resulted in a delay in delivery.”", why:"The same two nouns, joined by *resulted in*."},
       {t:"“We were late because we didn’t have enough drivers.”", ok:true, why:"Characters (*we*), actions as verbs, and *because* shows the cause."},
-      {t:"“There was a delay due to a shortage.”", why:"Shorter, but it loses who was short of what."}
+      {t:"“There was a delay due to a shortage.”", why:"It is shorter, but it loses who was short of what."}
     ]},
     {id:"w1u2-l3-x6", after:5, type:"mcq", q:"In which sentence is the **noun** the better choice?", options:[
       {t:"“We will make a decision about the date soon.”", why:"Nothing is gained: “We will decide on the date soon.”"},
@@ -561,7 +561,7 @@ ICA.addUnit({
       {ex:"Choppy: “The festival starts at noon. It is in Central Park. There will be food stalls. There will be music. Entry is free. You need a ticket for the concert.”\n\nJoined: “The festival starts at noon in Central Park, with food stalls and music. Entry is free, but you need a ticket for the evening concert.”", label:"Before and after"},
       "To join sentences, use words that show the link:",
       {table:[["Link","Words"],["Adding","and, also, with"],["Contrast","but, although, while"],["Cause and result","because, so, since"],["Time","when, after, before, until"],["Extra fact about a noun","who, which, where"]]},
-      "Writing teachers call joining with *and, but, so* **coordination**, and joining with *because, when, although* **subordination**. The How English Works lesson {{coordination-subordination-english}} explains the grammar and the commas."
+      "Writing teachers call joining with *and, but, so* **coordination**. They call joining with *because, when, although* **subordination**. The How English Works lesson {{coordination-subordination-english}} explains the grammar and the commas."
     ]},
     {h:"Variety: a mix of lengths", body:[
       "Clear writing is not all short sentences. It is mostly short and medium sentences, with a few longer ones and a few very short ones. The mix is called **[[sentence-variety|sentence variety]]**.",
@@ -826,8 +826,8 @@ ICA.addUnit({
       {list:[
         "**The title says the news:** what to do and by when. A member who reads only the title knows the most important fact.",
         "**Characters are subjects:** *you*, the member, in every request. In the original, *members shall submit* and *renewal can be completed* kept the reader at a distance.",
-        "**Hidden verbs are freed:** *renewal* → *renew*, *the continuation of uninterrupted access* → *keep using the pool without a break*, *remit payment* → *pay*. *The renewal form* stays: it is the name of a thing.",
-        "**Stiff words are gone:** *prior to* → *before*, *the aforementioned date* → *in time*, *Should you have any questions, do not hesitate to contact* → *Questions? Please contact*.",
+        "**Hidden verbs are freed:** *renewal* became *renew*, *the continuation of uninterrupted access* became *keep using the pool without a break*, and *remit payment* became *pay*. *The renewal form* stays: it is the name of a thing.",
+        "**Stiff words are gone:** *prior to* became *before*, *the aforementioned date* became *in time*, and *Should you have any questions, do not hesitate to contact* became *Questions? Please contact*.",
         "**96 words instead of 119**, and the longest sentence has 22 words instead of 34."
       ]},
       "**What many people notice:** the first rewrite kept the original order and many of its official words. The second puts the deadline and the fee first and speaks to the member as *you*. Many people also kept fewer passives the second time, and could explain each one they kept."
@@ -849,19 +849,19 @@ ICA.addUnit({
     ]},
     {id:"w1u2-l5-x2", after:0, type:"mcq", q:"Improve the ending of “Please send your forms to Lin by Tuesday, if possible.” What is the best rewrite?", options:[
       {t:"“If possible, please send your forms to Lin by Tuesday.”", ok:true, why:"The sentence now ends on the deadline."},
-      {t:"“Please send your forms, if possible, to Lin by Tuesday.”", why:"Better, but *if possible* now separates the verb from its object."},
-      {t:"“Tuesday is the day by which forms should go to Lin, if possible.”", why:"Longer, passive in feeling, and it still ends weakly."},
+      {t:"“Please send your forms, if possible, to Lin by Tuesday.”", why:"It is better, but *if possible* now separates the verb from its object."},
+      {t:"“Tuesday is the day by which forms should go to Lin, if possible.”", why:"It is longer, passive in feeling, and it still ends weakly."},
       {t:"“Please send your forms to Lin by Tuesday, if possible, thanks.”", why:"The weak phrase is still at the end, with another one added."}
     ]},
     {id:"w1u2-l5-x3", after:1, type:"order", q:"Put the sentences in an order where each one starts with something the reader already knows.", items:[
       {t:"Our town has a new bike-share program.", why:"It introduces the topic."},
       {t:"The program has 200 bikes at 20 stations.", why:"It starts with *the program*, from sentence 1."},
       {t:"Each station is near a bus stop.", why:"It starts with *each station*, from sentence 2."},
-      {t:"The bus stops also sell day passes for the bikes.", why:"It starts with *the bus stops*, from sentence 3."}
+      {t:"The bus stops also have machines that sell day passes for the bikes.", why:"It starts with *the bus stops*, from sentence 3."}
     ]},
     {id:"w1u2-l5-x4", after:2, type:"mcq", q:"Which sentence uses **parallel structure**?", options:[
       {t:"“In this course you will learn to plan, drafting and how to revise.”", why:"*To plan*, *drafting* and *how to revise* have three different shapes."},
-      {t:"“In this course you will learn planning, to draft and revision.”", why:"An *-ing* form, a *to* form and a noun: not parallel."},
+      {t:"“In this course you will learn planning, to draft and revision.”", why:"It mixes an *-ing* form, a *to* form and a noun, so it is not parallel."},
       {t:"“In this course you will learn how to plan, draft and revise.”", ok:true, why:"*Plan*, *draft* and *revise* are all verbs after *how to*."},
       {t:"“In this course, planning and to draft are learned, and revising.”", why:"Mixed forms, and the sentence ends weakly."}
     ]},
@@ -882,7 +882,7 @@ ICA.addUnit({
     {id:"w1u2-l5-x7", after:3, type:"mcq", q:"Which voicemail greeting is best for callers to **hear**?", options:[
       {t:"“Hi, you’ve reached Marisol’s Bakery. We’re open 7 to 3, Tuesday to Sunday. Please leave your name and number, and we’ll call you back today.”", ok:true, why:"Short sentences, one idea each, and few numbers."},
       {t:"“Marisol’s Bakery (open Tue–Sun, 7–3, closed Mon) – please leave msg w/ name + no. & we will return your call ASAP.”", why:"Parentheses, dashes and abbreviations don’t work when spoken."},
-      {t:"“Thank you for calling. Due to the high volume of calls, which we receive daily, your call cannot be taken at this time, but a callback may be arranged.”", why:"Long, passive and vague: callers learn nothing useful."}
+      {t:"“Thank you for calling. Due to the high volume of calls, which we receive daily, your call cannot be taken at this time, but a callback may be arranged.”", why:"It is long, passive and vague: callers learn nothing useful."}
     ]},
     {id:"w1u2-l5-x8", after:4, type:"mcq", q:"Why does reading a draft aloud help, even when nobody will hear it?", options:[
       {t:"Hearing each word aloud checks your spelling for you", why:"Many spelling mistakes sound the same as the right word."},
@@ -909,7 +909,7 @@ ICA.addUnit({
    {id:"w1u2-cp02", lesson:"w1u2-l1", level:2, q:"Which sentence keeps the subject closest to its verb?", options:[
      {t:"“The van, which we bought last year from a farmer who was retiring, needs new tires.”", why:"Eleven words separate *van* from *needs*."},
      {t:"“The van needs new tires. We bought it last year from a farmer who was retiring.”", ok:true, why:"*Van* and *needs* are side by side, and the extra fact has its own sentence."},
-     {t:"“The van, bought last year from a retiring farmer, needs new tires.”", why:"Shorter, but a phrase still comes between *van* and *needs*."},
+     {t:"“The van, bought last year from a retiring farmer, needs new tires.”", why:"It is shorter, but a phrase still comes between *van* and *needs*."},
      {t:"“New tires are needed by the van we bought from a farmer.”", why:"Passive, and the van is no longer the subject."}
    ]},
    {id:"w1u2-cp03", lesson:"w1u2-l1", level:3, q:"A short web page about a gym says: “Classes are booked online. Lockers can be used for free. Towels are provided by staff. Members must bring a padlock.” How can you make it easier to read?", options:[
@@ -938,8 +938,8 @@ ICA.addUnit({
    ]},
    {id:"w1u2-cp07", lesson:"w1u2-l3", level:2, q:"Which is the best plain version of “We will conduct a review of your application”?", options:[
      {t:"“We will review your application.”", ok:true, why:"*Conduct a review of* becomes one verb, *review*."},
-     {t:"“A review of your application will be conducted.”", why:"Still a hidden verb, and now passive."},
-     {t:"“Your application will undergo a review process.”", why:"Longer, and the doer is gone."},
+     {t:"“A review of your application will be conducted.”", why:"The verb is still hidden, and now the sentence is passive."},
+     {t:"“Your application will undergo a review process.”", why:"It is longer, and the doer is gone."},
      {t:"“We will make a review of your application.”", why:"*Make a review* is still a weak verb + noun."}
    ]},
    {id:"w1u2-cp08", lesson:"w1u2-l3", level:3, q:"“The council voted to close the pool. This decision upset many families.” Should *decision* become a verb?", options:[
@@ -1168,13 +1168,13 @@ ICA.addUnit({
      {t:"The passive is grammatically wrong", why:"The passive is correct English."}
    ]},
    {id:"w1u2-q13", lesson:"w1u2-l2", level:2, q:"A paragraph begins: “The Stone Bridge is the oldest bridge in the valley.” Which next sentence keeps the bridge as the topic?", options:[
-     {t:"“Workers from three towns built it in 1890.”", why:"Fine, but the paragraph’s topic is the bridge, and the workers are new and unnamed."},
+     {t:"“Workers from three towns built it in 1890.”", why:"It is fine, but the paragraph’s topic is the bridge, and the workers are new and unnamed."},
      {t:"“It was built in 1890 by workers from three towns.”", ok:true, why:"The passive keeps the bridge (*it*) as the subject, so the topic stays in front."},
      {t:"“1890 was the year of its building.”", why:"The action is hidden in a noun."},
      {t:"“There was a building of it in 1890.”", why:"*There was* hides the action and the doer."}
    ]},
    {id:"w1u2-q14", lesson:"w1u2-l2", level:3, q:"A company writes: “Errors were made in your bill.” What would make it more honest?", options:[
-     {t:"“Errors may have occurred in your bill.”", why:"Even vaguer, and still no doer."},
+     {t:"“Errors may have occurred in your bill.”", why:"It is even vaguer, and it still has no doer."},
      {t:"“Your bill contained some errors, which our team has now noticed and is looking into.”", why:"Nobody made the errors in this version; the team only noticed them."},
      {t:"“It is regretted that your bill had errors.”", why:"*It is regretted* hides who regrets."},
      {t:"“We made mistakes in your bill, and we have corrected them.”", ok:true, why:"It names the doer and says what they did about it."}
@@ -1205,20 +1205,20 @@ ICA.addUnit({
      {t:"help", ok:true, why:"*Provide assistance to* means *help*."}
    ]},
    {id:"w1u2-q19", lesson:"w1u2-l3", level:2, q:"Which is the best rewrite of “There is a need for an update of the website by the team”?", options:[
-     {t:"“An update of the website is needed by the team.”", why:"Still a hidden verb, and now passive."},
+     {t:"“An update of the website is needed by the team.”", why:"The verb is still hidden, and now the sentence is passive."},
      {t:"“The team needs to update the website.”", ok:true, why:"A character (the team) and two real verbs."},
      {t:"“The team has a need for a website update.”", why:"*Has a need for* and *update* are still nouns."},
-     {t:"“Website update needed.”", why:"Short, but it drops who must do it."}
+     {t:"“Website update needed.”", why:"It is short, but it drops who must do it."}
    ]},
    {id:"w1u2-q20", lesson:"w1u2-l3", level:2, q:"“The closure of the bridge resulted in an increase in traffic on Oak Street.” Which rewrite shows the link most clearly?", options:[
-     {t:"“Bridge closure led to increased Oak Street traffic.”", why:"Shorter, but still nouns joined by *led to*."},
+     {t:"“Bridge closure led to increased Oak Street traffic.”", why:"It is shorter, but it still joins nouns with *led to*."},
      {t:"“An increase in traffic on Oak Street resulted from the closure.”", why:"The same nouns in a different order."},
      {t:"“Because the city closed the bridge, more cars now use Oak Street.”", ok:true, why:"Characters, verbs, and *because* shows the cause."},
      {t:"“There is more traffic, due to closure.”", why:"It loses where the traffic is and who closed what."}
    ]},
    {id:"w1u2-q21", lesson:"w1u2-l3", level:2, q:"In which sentence should you **keep** the noun?", options:[
      {t:"“We made a decision to move.”", why:"“We decided to move.”"},
-     {t:"“Please make a payment by the 5th.”", why:"“Please pay by the 5th.”"},
+     {t:"“Please make a payment by the 5th.”", why:"The verb is clearer: “Please pay by the 5th.”"},
      {t:"“Your payment is due on the 5th.”", ok:true, why:"*Payment* names the thing that is due."},
      {t:"“They gave consideration to the offer.”", why:"“They considered the offer.”"}
    ]},
@@ -1231,7 +1231,7 @@ ICA.addUnit({
    {id:"w1u2-q23", lesson:"w1u2-l3", level:2, q:"Which ending often marks a noun made from a verb?", options:[
      {t:"-ous", why:"*-ous* usually makes adjectives: *danger → dangerous*."},
      {t:"-ful", why:"*-ful* usually makes adjectives."},
-     {t:"-ment", ok:true, why:"For example, *agree → agreement*, *pay → payment*."},
+     {t:"-ment", ok:true, why:"For example, *agree* becomes *agreement*, and *pay* becomes *payment*."},
      {t:"-ive", why:"*-ive* usually makes adjectives: *act → active*."}
    ]},
    {id:"w1u2-q24", lesson:"w1u2-l3", level:3, q:"A text-check tool marks *station* in “Meet me at the station.” What should you do?", options:[
@@ -1279,7 +1279,7 @@ ICA.addUnit({
    ]},
    {id:"w1u2-q31", lesson:"w1u2-l4", level:2, q:"“Unless your package is over 5 pounds, or you live outside the city, delivery is free.” How can you put the main idea first?", options:[
      {t:"“Delivery is free, unless your package is over 5 pounds or you live outside the city.”", ok:true, why:"The main idea comes first; the exceptions follow."},
-     {t:"“Unless 5 pounds, or outside the city, free delivery.”", why:"Shorter, but unclear and still in the wrong order."},
+     {t:"“Unless 5 pounds, or outside the city, free delivery.”", why:"It is shorter, but it is unclear and still in the wrong order."},
      {t:"“If your package is not over 5 pounds and you don’t live outside the city, delivery is free.”", why:"Now the conditions are double negatives, and they still come first."},
      {t:"“Packages over 5 pounds and addresses outside the city have delivery charges, but some are free.”", why:"Vague about which are free."}
    ]},
@@ -1317,8 +1317,8 @@ ICA.addUnit({
    {id:"w1u2-q37", lesson:"w1u2-l5", level:2, q:"Which version of a train announcement is best for listeners?", options:[
      {t:"“Passengers are advised that, owing to works (see notice), services to Lakeside (approx. 20 min. delay) are affected.”", why:"Parentheses, abbreviations and a passive: hard to hear."},
      {t:"“The train to Lakeside is about 20 minutes late. Again: the Lakeside train is about 20 minutes late.”", ok:true, why:"Short sentences, the key fact at the end, and repeated."},
-     {t:"“Due to engineering works affecting the line between here and Lakeside, which began today, a delay is expected.”", why:"Long, the reason comes first, and it never says how long the delay is."},
-     {t:"“Lakeside trains: delays approx. 20 min. Sorry for any inconvenience caused.”", why:"Fine on a screen, but *approx.* and *min.* are hard to say, and nothing is repeated."}
+     {t:"“Due to engineering works affecting the line between here and Lakeside, which began today, a delay is expected.”", why:"It is long, the reason comes first, and it never says how long the delay is."},
+     {t:"“Lakeside trains: delays approx. 20 min. Sorry for any inconvenience caused.”", why:"It is fine on a screen, but *approx.* and *min.* are hard to say, and nothing is repeated."}
    ]},
    {id:"w1u2-q38", lesson:"w1u2-l5", level:2, q:"Is “What are you looking for?” wrong because it ends with a preposition?", options:[
      {t:"Yes: “For what are you looking?” is the correct form", why:"That version is grammatical but stiff. The other is not an error."},

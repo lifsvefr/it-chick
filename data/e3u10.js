@@ -441,7 +441,7 @@ ICA.addUnit({
               "Write three sentences about habits you keep whatever happens: どんなに[忙]{いそが}しくても…, 雨が[降]{ふ}っても…, いくら[疲]{つか}れていても….",
               "Write one sentence with ～なくても: something you can do even without something else (e.g. [辞書]{じしょ}がなくても…).",
               "Model: どんなに[忙]{いそが}しくても、朝ごはんは食べます。雨が[降]{ふ}っても、[散歩]{さんぽ}に行きます。いくら[疲]{つか}れていても、[寝]{ね}る前に日本語のニュースを読みます。[辞書]{じしょ}がなくても、[簡単]{かんたん}なメールなら読めます。",
-              "Check yours: verbs use the て-form + も · い-adjectives end in くても · nouns and な-adjectives end in でも · negatives end in なくても · the second half is something that stays the same."
+              "Check yours. Verbs use the て-form + も, い-adjectives end in くても, and nouns and な-adjectives end in でも. Negatives end in なくても. The second half is something that stays the same."
             ],
             write:"1 どんなに… 2 … 3 … ～なくても: …"
           },
@@ -451,7 +451,7 @@ ICA.addUnit({
               "Write two sentences with ～としても about things that are unlikely: [宝]{たから}くじが[当]{あ}たったとしても…, 時間がたくさんあったとしても….",
               "Write one ～のに sentence about something that really happened and annoyed you, and say why ～ても would sound calmer.",
               "Model: [宝]{たから}くじが[当]{あ}たったとしても、日本語の勉強は[続]{つづ}けます。百[歳]{さい}まで生きたとしても、[全部]{ぜんぶ}の漢字は[覚]{おぼ}えられないでしょう。[予約]{よやく}したのに、[席]{せき}がなかった。(With ても: [予約]{よやく}しても[席]{せき}がなかった, a calmer report.)",
-              "Check yours: としても follows a plain form, and a noun or な-adjective takes だ first · のに follows a real fact, never a plan · the second half of a のに sentence is not a request."
+              "Check yours. としても follows a plain form, and a noun or a な-adjective takes だ first. のに follows a real fact, never a plan, and the second half of a のに sentence is not a request."
             ],
             write:"としても 1… 2… のに: …"
           }
@@ -786,7 +786,7 @@ ICA.addUnit({
               "Write one ～さえ sentence about a very busy or difficult day (… さえなかった, … さえできなかった).",
               "Write two ～さえ～ば sentences about what you need to be happy or to reach a goal (… さえあれば, … さえすれば).",
               "Model: [先週]{せんしゅう}は[忙]{いそが}しくて、[友]{とも}だちに[返事]{へんじ}をする時間さえなかった。[週末]{しゅうまつ}に[寝]{ね}る時間さえあれば、[幸]{しあわ}せです。毎日少しずつ[練習]{れんしゅう}さえすれば、N3に[合格]{ごうかく}できると思います。",
-              "Check yours: さえ replaces が and を · with a verb, it is stem + さえすれば · with a する-noun, noun + さえすれば · with いい, さえよければ."
+              "Check yours. さえ replaces が and を. With a verb, use the stem + さえすれば. With a する-noun, use the noun + さえすれば. With いい, use さえよければ."
             ],
             write:"さえ… さえ～ば 1… 2…"
           },
@@ -795,8 +795,8 @@ ICA.addUnit({
             how:[
               "Describe a friend or a place with ～だけでなく～も three times: once with a noun, once with a verb and once with a な-adjective.",
               "Write one ～ばかりか sentence about a day when everything went wrong (… ばかりか、… まで…).",
-              "Model: マリアさんは英語だけでなく、[韓国語]{かんこくご}も話せます。[姉]{あね}は料理を作るだけでなく、パンも[焼]{や}きます。この[公園]{こうえん}はきれいなだけでなく、[安全]{あんぜん}です。[昨日]{きのう}は[財布]{さいふ}をなくしたばかりか、[傘]{かさ}まで[忘]{わす}れた。",
-              "Check yours: な-adjectives take な before だけでなく and ばかりか · the second part has も (or まで, さえ) · no request or plan after ばかりか."
+              "Model: マリアさんは英語だけでなく、[韓国語]{かんこくご}も話せます。[姉]{あね}は料理を作るだけでなく、パンも[焼]{や}きます。この[公園]{こうえん}はきれいなだけでなく、[安全]{あんぜん}でもあります。[昨日]{きのう}は[財布]{さいふ}をなくしたばかりか、[傘]{かさ}まで[忘]{わす}れた。",
+              "Check yours. な-adjectives take な before だけでなく and ばかりか. The second part has も (or まで or さえ). No request or plan follows ばかりか."
             ],
             write:"だけでなく 1… 2… 3… ばかりか…"
           }
@@ -1091,7 +1091,7 @@ ICA.addUnit({
           id:"e3u10-l2-x10",
           after:11,
           type:"type",
-          q:"Kaito was cooking, and all that time Toby was watching a film. Type the missing word: 「かいとさんが料理している（　）、トビーさんはずっと[映画]{えいが}を見ていました。」",
+          q:"Kaito was cooking, and all that time Toby was watching a movie. Type the missing word: 「かいとさんが料理している（　）、トビーさんはずっと[映画]{えいが}を見ていました。」",
           answer:["あいだ", "あいだじゅう"],
           wrongs:[
             {
@@ -1105,7 +1105,7 @@ ICA.addUnit({
           ],
           why:"～[間]{あいだ} (written 間, typed あいだ) means “the whole time”: Toby watched for the whole time Kaito was cooking.",
           accept:["間", "間中"],
-          hint:"ずっと: the film lasted the whole time Kaito was cooking.",
+          hint:"ずっと: the movie lasted the whole time Kaito was cooking.",
           book:"Write the missing word: かいとさんが料理している（　）、トビーさんはずっと映画（えいが）を見ていました。"
         },
         {
@@ -1152,7 +1152,7 @@ ICA.addUnit({
               "Write three things you want to do while a situation lasts: [若]{わか}いうちに…, 元気なうちに…, 今の仕事をしているうちに….",
               "Write one sentence with ～ないうちに (before you forget, before it rains…), and one about a change that crept up on you: …ているうちに、….",
               "Model: 日本にいるうちに、[温泉]{おんせん}に行ってみたい。元気なうちに、[両親]{りょうしん}と[旅行]{りょこう}したい。[忘]{わす}れないうちに、[単語]{たんご}をメモします。[毎日]{まいにち}ドラマを見ているうちに、[聞]{き}き[取]{と}れるようになってきた。",
-              "Check yours: い-adjectives attach directly, な-adjectives take な, nouns take の · “before” takes ～ないうちに · a change after ～ているうちに is in the past."
+              "Check yours. い-adjectives attach directly, な-adjectives take な, and nouns take の. “Before” uses ～ないうちに. A change after ～ているうちに is in the past."
             ],
             write:"1 … 2 … 3 … ないうちに: … ているうちに: …"
           },
@@ -1161,7 +1161,7 @@ ICA.addUnit({
             how:[
               "Write two pairs about the same period, one with ～[間]{あいだ} (what you did all through it) and one with ～[間]{あいだ}に (one thing you did during it).",
               "Model: 夏休みの[間]{あいだ}、ずっとアルバイトをしていた。夏休みの[間]{あいだ}に、[運転免許]{うんてんめんきょ}を[取]{と}った。",
-              "Check yours: ～[間]{あいだ} goes with a lasting action (～ていた, ずっと) · ～[間]{あいだ}に goes with one event (～た) · before [間]{あいだ}, verbs are usually in the ～ている form and nouns take の."
+              "Check yours. ～[間]{あいだ} goes with a lasting action (～ていた, ずっと), and ～[間]{あいだ}に goes with one event (～た). Before [間]{あいだ}, verbs are usually in the ～ている form, and nouns take の."
             ],
             write:"Pair 1: …[間]{あいだ}… / …[間]{あいだ}に… Pair 2: …"
           }
@@ -1526,7 +1526,7 @@ ICA.addUnit({
               "Write two ～たびに sentences about things that always happen to you (a song, a place, a person).",
               "Write one ～[最中]{さいちゅう}に sentence about a real interruption: a phone call, a power cut, a sudden shower.",
               "Model: [実家]{じっか}に帰るたびに、母が[料理]{りょうり}をたくさん作ってくれます。この写真を見るたびに、[留学]{りゅうがく}したころを思い出します。テストの[最中]{さいちゅう}に、[携帯]{けいたい}が[鳴]{な}ってしまいました。",
-              "Check yours: たびに follows the dictionary form or noun + の · [最中]{さいちゅう}に follows ～ている or noun + の · the [最中]{さいちゅう} sentence has an activity with a peak, not a long state."
+              "Check yours. たびに follows the dictionary form or a noun + の. [最中]{さいちゅう}に follows ～ている or a noun + の. The [最中]{さいちゅう} sentence has an activity with a peak, not a long state."
             ],
             write:"たびに 1… 2… [最中]{さいちゅう}に: …"
           },
@@ -1536,7 +1536,7 @@ ICA.addUnit({
               "Write two ～て以来 sentences about something that has changed since a turning point (… を始めて以来, … に[引]{ひ}っ[越]{こ}して以来).",
               "Write one ～たとたん sentence about something sudden that happened to you.",
               "Model: 日本語を始めて以来、[毎晩]{まいばん}[日記]{にっき}を書いています。この町に[引]{ひ}っ[越]{こ}して以来、[自転車]{じてんしゃ}で[通勤]{つうきん}しています。[昨日]{きのう}、[席]{せき}を立ったとたん、[足]{あし}が[痛]{いた}くなりました。",
-              "Check yours: 以来 follows the て-form (or a noun) and the second half continues up to now · とたん follows the た-form, and the second half is something that happened, not your choice."
+              "Check yours. 以来 follows the て-form (or a noun), and the second half continues up to now. とたん follows the た-form, and the second half is something that happened, not your choice."
             ],
             write:"以来 1… 2… とたん: …"
           }
@@ -1842,7 +1842,7 @@ ICA.addUnit({
             how:[
               "Write three ～かわりに sentences: one “instead of” (noun + の代わりに), one trade (…するかわりに、…てもらう) and one trade-off about a place you know (…かわりに、…).",
               "Model: [休]{やす}みの日は、パンの代わりにご[飯]{はん}を食べます。[友]{とも}だちに英語を教えるかわりに、ギターを教えてもらっています。私の町は[不便]{ふべん}なかわりに、[空気]{くうき}がきれいです。",
-              "Check yours: nouns take の · verbs and い-adjectives attach directly · な-adjectives take な · in a trade-off, the second half makes up for the first."
+              "Check yours. Nouns take の, verbs and い-adjectives attach directly, and な-adjectives take な. In a trade-off, the second half makes up for the first."
             ],
             write:"Instead of: … Trade: … Trade-off: …"
           },
@@ -1852,7 +1852,7 @@ ICA.addUnit({
               "Write two ～わりに sentences: one about a shop or a meal, one about a person.",
               "Write one ～にしては sentence of praise for someone (… にしては、[上手]{じょうず}だ).",
               "Model: あの店は[値段]{ねだん}のわりに、[量]{りょう}が多い。[弟]{おとうと}はよく食べるわりに、[細]{ほそ}い。マリアさんは日本語を始めて半年にしては、[漢字]{かんじ}がよく読める。",
-              "Check yours: わりに follows nouns + の, verbs and adjectives · にしては follows nouns and verbs, never adjectives · the result is different from what you would expect."
+              "Check yours. わりに follows a noun + の, a verb or an adjective. にしては follows nouns and verbs, never adjectives. The result is different from what you would expect."
             ],
             write:"わりに 1… 2… にしては: …"
           }
@@ -2020,7 +2020,7 @@ ICA.addUnit({
               ol:[
                 "At least say thank you! (お[礼]{れい}を言う; a parent to a child)",
                 "I can make curry, at least. (カレー, 作れる)",
-                "Please at least phone me. (電話する)"
+                "Please at least call me. (電話する)"
               ]
             },
             "The answers are at the start of the next part."
@@ -2257,17 +2257,17 @@ ICA.addUnit({
               "Choose two things you know well: two cities, two jobs, two seasons, two phones.",
               "Write one sentence with ～に[比]{くら}べて, one with ～ほど～ない, one with ～くらい (as … as) and one “nothing is as … as” sentence (…ほど…ものはない).",
               "Model: [大阪]{おおさか}に[比]{くら}べて、私の町は[物価]{ぶっか}が安いです。私の町は[大阪]{おおさか}ほど[便利]{べんり}じゃありません。でも、[大阪]{おおさか}と同じくらい食べ物がおいしいです。[地元]{じもと}のラーメンほどおいしいものはありません。",
-              "Check yours: に[比]{くら}べて follows a noun, or a verb + の · ほど comes with a negative · くらい (ぐらい) gives a positive “as … as”."
+              "Check yours. に[比]{くら}べて follows a noun, or a verb + の. ほど comes with a negative, and くらい (ぐらい) gives a positive “as … as”."
             ],
             write:"に[比]{くら}べて: … ほど～ない: … くらい: … ほど…ものはない: …"
           },
           {
             t:"How much?",
             how:[
-              "Write two “so … that” sentences about a real experience: a long walk, a funny film, a hot day.",
+              "Write two “so … that” sentences about a real experience: a long walk, a funny movie, a hot day.",
               "Write one piece of advice with ～くらい meaning “at least” (…くらい…したほうがいいよ).",
               "Model: [足]{あし}が[痛]{いた}くなるほど歩きました。[涙]{なみだ}が出るくらい[笑]{わら}いました。[朝]{あさ}ごはんくらい食べたほうがいいよ。",
-              "Check yours: the first half shows how much · only くらい means “at least” · くらい replaces が and を."
+              "Check yours. The first half shows how much. Only くらい means “at least”, and くらい replaces が and を."
             ],
             write:"1 …ほど… 2 …くらい… Advice: …"
           }
@@ -2477,7 +2477,7 @@ ICA.addUnit({
           id:"e3u10-l4-x10",
           after:4,
           type:"type",
-          q:"A friend invites you to a horror film. You’d rather not go today, but it isn’t that you dislike horror. Type the missing word: 「ホラー映画が[嫌]{きら}い（　）わけではないんですが、[今日]{きょう}はちょっと…。」",
+          q:"A friend invites you to a horror movie. You’d rather not go today, but it isn’t that you dislike horror. Type the missing word: 「ホラー映画が[嫌]{きら}い（　）わけではないんですが、[今日]{きょう}はちょっと…。」",
           answer:["な", "という", "だという"],
           wrongs:[
             {v:"だ", why:"な-adjectives take な before わけ: [嫌]{きら}いなわけではない."},
@@ -2604,7 +2604,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"These patterns live in conversation. Write them about your own life, and say them aloud. Keep the notes for yourself.",
+        intro:"You hear these patterns most in conversation. Write them about your own life, and say them aloud. Keep the notes for yourself.",
         tasks:[
           {
             t:"Not exactly",
@@ -2612,7 +2612,7 @@ ICA.addUnit({
               "Write two gentle refusals with ～わけではないんですが…, as if a friend offered food or an invitation you don’t want.",
               "Write two partial negations about yourself with いつも～わけではない and [全部]{ぜんぶ}～わけではない.",
               "Model: お[酒]{さけ}が[嫌]{きら}いなわけではないんですが、[今日]{きょう}は車なので…。[辛]{から}いものが食べられないわけではないんですが、あまり[得意]{とくい}じゃないんです。いつも[自炊]{じすい}するわけではありません。日本語のニュースが[全部]{ぜんぶ}わかるわけではありません。",
-              "Check yours: な-adjectives take な before わけ · a refusal often ends in んですが… · いつも and [全部]{ぜんぶ} make it a partial negation."
+              "Check yours. な-adjectives take な before わけ. A refusal often ends in んですが…. いつも and [全部]{ぜんぶ} make it a partial negation."
             ],
             write:"Refusals: 1… 2… Partial: 1… 2…"
           },
@@ -2621,7 +2621,7 @@ ICA.addUnit({
             how:[
               "Imagine a friend who is worried about a test or a mistake. Write two sentences of comfort with ～ことはない.",
               "Model: そんなに[心配]{しんぱい}することはないよ。[一回]{いっかい}[間違]{まちが}えただけだから、[謝]{あやま}ることはないよ。",
-              "Check yours: the verb before ことはない is in the dictionary form · は, not が · polite: ことはありません."
+              "Check yours. The verb before ことはない is in the dictionary form, with は, not が. The polite form is ことはありません."
             ],
             write:"ことはない: 1… 2…"
           }
@@ -2667,7 +2667,7 @@ ICA.addUnit({
           body:[
             "The same ending can give advice: “one should”, “that’s what you do”. The negative ～ものではない (casually ～もんじゃない) means “one shouldn’t”.",
             {
-              ex:"人の話は[最後]{さいご}まで聞くものです。\nYou should hear people out.\n\n夜[遅]{おそ}くに電話をかけるものではありません。\nYou shouldn’t phone people late at night.\n\n食べ物で[遊]{あそ}ぶもんじゃないよ。\nDon’t play with your food. (said to a child)",
+              ex:"人の話は[最後]{さいご}まで聞くものです。\nYou should hear people out.\n\n夜[遅]{おそ}くに電話をかけるものではありません。\nYou shouldn’t call people late at night.\n\n食べ物で[遊]{あそ}ぶもんじゃないよ。\nDon’t play with your food. (said to a child)",
               label:"～ものだ: advice"
             },
             "This ものだ appeals to **common sense**: everyone knows that’s how you behave. It is what parents, teachers and older colleagues say, and it can sound preachy between equals.",
@@ -2955,7 +2955,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"These patterns live in conversation. Write them about your own life, and say them aloud. Keep the notes for yourself.",
+        intro:"You hear these patterns most in conversation. Write them about your own life, and say them aloud. Keep the notes for yourself.",
         tasks:[
           {
             t:"The way things are, and what you used to do",
@@ -2963,7 +2963,7 @@ ICA.addUnit({
               "Write one ～ものだ sentence about how people are, and one piece of advice someone older once gave you (…ものだ / …ものではない).",
               "Write two ～たものだ sentences about things you often did as a child.",
               "Model: [年]{とし}をとると、時間がたつのが早く[感]{かん}じるものだ。[祖父]{そふ}はよく「ご[飯]{はん}は[残]{のこ}すものではない」と言っていた。子どものころは、よく川で魚を[釣]{つ}ったものだ。夏休みには、毎日[友]{とも}だちとプールに行ったものだ。",
-              "Check yours: general truths and advice take the dictionary form · memories take the た-form, often with よく · the memory is a habit, not one event."
+              "Check yours. General truths and advice use the dictionary form. Memories use the た-form, often with よく, and each memory is a habit, not one event."
             ],
             write:"ものだ: … Advice: … Used to: 1… 2…"
           },
@@ -2973,7 +2973,7 @@ ICA.addUnit({
               "Think of three things you often half forget: a time, a name, whether you did something.",
               "Write a casual っけ question and a polite one for each, and say them aloud.",
               "Model: [歯医者]{はいしゃ}は何時からだっけ？ / 何時からでしたっけ？ もう[返事]{へんじ}したっけ？ / もう[返事]{へんじ}しましたっけ？",
-              "Check yours: nouns take だっけ or でしたっけ · verbs about the future need んだっけ or んでしたっけ · no っけ with customers."
+              "Check yours. Nouns take だっけ or でしたっけ. Verbs about the future need んだっけ or んでしたっけ. Don’t use っけ with customers."
             ],
             write:"1 casual… polite… 2 … 3 …"
           }
@@ -3293,7 +3293,7 @@ ICA.addUnit({
               "Write two sentences with ～がち about things that tend to go wrong in your life (… になりがち, …しがち).",
               "Write one sentence with ～[気味]{ぎみ} about how you feel this week, as you would say it at work.",
               "Model: 私、[飽]{あ}きっぽいんだよね。[忙]{いそが}しいと、[寝不足]{ねぶそく}になりがちです。[週末]{しゅうまつ}は[昼]{ひる}まで[寝]{ね}てしまいがちです。[今週]{こんしゅう}は少し[疲]{つか}れ[気味]{ぎみ}です。",
-              "Check yours: っぽい and がち follow the ます stem of a verb · っぽい sentences are for friends · がち is for unwelcome things · [気味]{ぎみ} is read ぎみ and suits work."
+              "Check yours. っぽい and がち follow the ます stem of a verb. っぽい sentences are for friends, and がち is for unwelcome things. [気味]{ぎみ} is read ぎみ and suits work."
             ],
             write:"っぽい: … がち: 1… 2… [気味]{ぎみ}: …"
           }
@@ -3319,7 +3319,7 @@ ICA.addUnit({
         }
       ],
       hook:{
-        q:"You phone a company and ask for Ms. Ono. The receptionist answers: 「[申]{もう}し[訳]{わけ}ございません。[小野]{おの}はただいま[席]{せき}を外しております。」 Why doesn’t she say 小野さん?",
+        q:"You call a company and ask for Ms. Ono. The receptionist answers: 「[申]{もう}し[訳]{わけ}ございません。[小野]{おの}はただいま[席]{せき}を外しております。」 Why doesn’t she say 小野さん?",
         options:[
           "Ms. Ono is her colleague, and to an outsider she lowers her own side",
           "She doesn’t know Ms. Ono well",
@@ -3413,7 +3413,7 @@ ICA.addUnit({
         {
           h:"On the phone",
           body:[
-            "Aoi phones Shioura City Office from the university about the alert page. The person she wants, Mr. Matsumoto of the disaster-prevention section, is away from his desk.",
+            "Aoi calls Shioura City Office from the university about the alert page. The person she wants, Mr. Matsumoto of the disaster-prevention section, is away from his desk.",
             {
               ex:"[受付]{うけつけ}：はい、[汐浦市役所]{しおうらしやくしょ}[防災課]{ぼうさいか}でございます。\n[平川]{ひらかわ}：[汐浦大学]{しおうらだいがく}の[平川]{ひらかわ}と[申]{もう}します。いつもお世話になっております。[松本様]{まつもとさま}はいらっしゃいますか。\n[受付]{うけつけ}：[平川様]{ひらかわさま}ですね。いつもお世話になっております。[申]{もう}し[訳]{わけ}ございません。[松本]{まつもと}はただいま[席]{せき}を外しております。[戻]{もど}りましたら、こちらからお電話いたしましょうか。\n[平川]{ひらかわ}：はい、お[願]{ねが}いいたします。\n[受付]{うけつけ}：[念]{ねん}のため、お[電話番号]{でんわばんごう}を[伺]{うかが}ってもよろしいでしょうか。\n[平川]{ひらかわ}：はい。（[番号]{ばんごう}を言う）\n[受付]{うけつけ}：[承知]{しょうち}いたしました。[松本]{まつもと}に[申]{もう}し[伝]{つた}えます。[失礼]{しつれい}いたします。",
               label:"A business phone call"
@@ -3715,7 +3715,7 @@ ICA.addUnit({
               "Read the restaurant and phone models aloud three times, taking both parts.",
               "Write your own version of the phone call, with your name and an invented company, asking for someone who isn’t there.",
               "Model: はい、みどり[商事]{しょうじ}でございます。…[申]{もう}し[訳]{わけ}ございません。[山下]{やました}はただいま[会議中]{かいぎちゅう}でございます。[終]{お}わりましたら、こちらからお電話いたしましょうか。…[承知]{しょうち}いたしました。[山下]{やました}に[申]{もう}し[伝]{つた}えます。",
-              "Check yours: your own colleague has no さん · humble おります, いたす, [申]{もう}す for your side · respectful いらっしゃる, お～になる for the caller’s side · でございます for です."
+              "Check yours. Your own colleague has no さん. Use humble おります, いたす and [申]{もう}す for your side, and respectful いらっしゃる and お～になる for the caller’s side. Use でございます for です."
             ],
             write:"My phone call: …"
           },
@@ -3725,7 +3725,7 @@ ICA.addUnit({
               "Choose one request you might make: borrow a pen, ask someone to wait, ask for a photo.",
               "Write it at all five steps of the ladder, from a friend to a stranger to a customer, and add a cushion phrase ([恐]{おそ}れ入りますが, すみませんが) to the top two.",
               "Model: 写真、[撮]{と}って。 / 写真を[撮]{と}ってください。 / 写真を[撮]{と}っていただけますか。 / すみませんが、写真をお[撮]{と}りいただけますか。 / [恐]{おそ}れ入りますが、写真をお[撮]{と}りいただけないでしょうか。",
-              "Check yours: each step adds respect · steps 4 and 5 use お + ます stem + いただく · いただけますか and いただけないでしょうか are humble requests · no bare て-form to strangers."
+              "Check yours. Each step adds respect, and steps 4 and 5 use お + ます stem + いただく. いただけますか and いただけないでしょうか are humble requests. Never use a bare て-form with strangers."
             ],
             write:"Friends: … Polite: … Softer: … Very polite: … Most polite: …"
           }
@@ -4131,7 +4131,7 @@ ICA.addUnit({
               "Write one ～っぱなし sentence, as a housemate or family member might complain to you (… がつけっぱなしだよ).",
               "Write one ～ずに sentence about something you did without something else (… を使わずに, … を食べずに).",
               "Model: よくメガネをかけたまま[寝]{ね}てしまいます。[窓]{まど}を開けたまま出かけたこともあります。「また[冷蔵庫]{れいぞうこ}が開けっぱなしだよ！」[今朝]{けさ}は朝ごはんを食べずに会社に行きました。",
-              "Check yours: た-form + まま · ます stem + っぱなし · ない → ずに, with せずに and [来]{こ}ずに · no request with ～ずに at the end."
+              "Check yours. Use the た-form + まま and the ます stem + っぱなし. ない changes to ずに, with せずに and [来]{こ}ずに. A sentence can’t end in a request with ～ずに."
             ],
             write:"まま 1… 2… っぱなし: … ずに: …"
           },
@@ -4140,7 +4140,7 @@ ICA.addUnit({
             how:[
               "Find a recipe, a set of instructions or a schedule (in any language). Write two sentences with ～とおりに or ～どおり about following it, or about something that went as planned.",
               "Model: レシピのとおりに作ったら、おいしいカレーができました。[昨日]{きのう}の[旅行]{りょこう}は、[予定]{よてい}どおりに[進]{すす}みました。",
-              "Check yours: nouns take のとおり or どおり · verbs take the dictionary or た-form · に can be left out."
+              "Check yours. Nouns take のとおり or どおり, and verbs take the dictionary form or the た-form. You can leave out に."
             ],
             write:"とおり 1… 2…"
           }
@@ -4457,7 +4457,7 @@ ICA.addUnit({
               "Write one sentence about a time you pretended something: 聞こえないふり, [寝]{ね}たふり, 知らないふり….",
               "Write one しか～ない sentence about what you have only a little of today, and one ～しかない sentence about a problem with only one way out.",
               "Model: 子どものころ、よく[寝]{ね}たふりをしました。[今日]{きょう}は[財布]{さいふ}に五百円しかありません。スマホが[壊]{こわ}れた。新しいのを買うしかない。",
-              "Check yours: ふり takes の after nouns and を before する · しか + a negative verb · dictionary form + しかない."
+              "Check yours. ふり takes の after nouns and を before する. しか goes with a negative verb, and しかない follows the dictionary form."
             ],
             write:"ふり: … しか: … しかない: …"
           },
@@ -4466,7 +4466,7 @@ ICA.addUnit({
             how:[
               "Look out of the window or at today’s news. Write three guesses: one with ～かもしれない, one with ～でしょう and one with ～に[違]{ちが}いない.",
               "Model: [明日]{あした}は雨が[降]{ふ}るかもしれない。[週末]{しゅうまつ}は[混]{こ}むでしょう。空が[暗]{くら}い。もうすぐ雨が[降]{ふ}るに[違]{ちが}いない。",
-              "Check yours: no だ before に[違]{ちが}いない · に[違]{ちが}いない needs signs you can see or know · に[決]{き}まってる only with friends."
+              "Check yours. There is no だ before に[違]{ちが}いない, and に[違]{ちが}いない needs signs you can see or know. Use に[決]{き}まってる only with friends."
             ],
             write:"かもしれない: … でしょう: … に[違]{ちが}いない: …"
           }
@@ -4493,13 +4493,13 @@ ICA.addUnit({
       hook:{
         q:"Aoi sees Kaito putting on his shoes and says: 「[郵便局]{ゆうびんきょく}に行くついでに、この[手紙]{てがみ}も出してくれる？」 What is she asking?",
         options:[
-          "Since he’s going anyway, could he post her letter too?",
+          "Since he’s going anyway, could he mail her letter too?",
           "Could he go to the post office just for her letter?",
-          "Could he post her letter instead of going out?",
+          "Could he mail her letter instead of going out?",
           "Could he read her letter on the way?"
         ],
         answer:0,
-        reveal:"**Since he’s going anyway, could he post her letter too?** ～ついでに means “while you’re at it”: Kaito is going to the post office anyway, so her letter is an extra on the same trip. This last lesson of the N3 grammar adds ～ついでに and three patterns you meet in notices and the news: ～から～にかけて (over a span), ～を中心に (mainly) and ～に[関]{かん}して (concerning)."
+        reveal:"**Since he’s going anyway, could he mail her letter too?** ～ついでに means “while you’re at it”: Kaito is going to the post office anyway, so her letter is an extra on the same trip. This last lesson of the N3 grammar adds ～ついでに and three patterns you meet in notices and the news: ～から～にかけて (over a span), ～を中心に (mainly) and ～に[関]{かん}して (concerning)."
       },
       goals:[
         "Do something extra “while you’re at it” with ～ついでに",
@@ -4811,7 +4811,7 @@ ICA.addUnit({
               "Look at a weather forecast for where you live and write one sentence with ～から～にかけて.",
               "Write one ～を中心に sentence about what you study, or what your town is known for, and the title of a notice you might make with ～に[関]{かん}する.",
               "Model: [銀行]{ぎんこう}に行くついでに、[郵便局]{ゆうびんきょく}にも[寄]{よ}ります。[散歩]{さんぽ}のついでに、パン屋でパンを買いました。今夜から[明日]{あした}にかけて、風が強くなるそうです。今は[文法]{ぶんぽう}を中心に勉強しています。「ごみの出し方に[関]{かん}するお知らせ」",
-              "Check yours: ついでに follows a verb directly or a noun + の · exact times take まで, rough spans にかけて · を中心に, with を · に[関]{かん}する before a noun."
+              "Check yours. ついでに follows a verb directly or a noun + の. Exact times take まで, and rough spans take にかけて. を中心に has を, and に[関]{かん}する goes before a noun."
             ],
             write:"ついでに 1… 2… にかけて: … 中心に: … に[関]{かん}する: …"
           },
@@ -6036,7 +6036,7 @@ ICA.addUnit({
       options:[
         {t:"[間]{あいだ}", ok:true, why:"ずっと and 待っていた fill the whole period: ～[間]{あいだ}, with no に."},
         {t:"[間]{あいだ}に", why:"～[間]{あいだ}に is for one event at some point in the period, not an action that lasts all through it."},
-        {t:"ながら", why:"ながら joins two actions by the same person; here the speaker phones and the child waits."},
+        {t:"ながら", why:"ながら joins two actions by the same person; here the speaker makes a call and the child waits."},
         {t:"たびに", why:"たびに follows the dictionary form and means “every time”; it doesn’t fit ずっと."}
       ]
     },
@@ -6084,7 +6084,7 @@ ICA.addUnit({
       id:"e3u10-q18",
       lesson:"e3u10-l9",
       level:3,
-      q:"Mariya phones a friend, who answers: 「ごめん、今、[晩]{ばん}ごはんの[最中]{さいちゅう}なんだ。あとでかけ[直]{なお}すね。」 What is happening?",
+      q:"Mariya calls a friend, who answers: 「ごめん、今、[晩]{ばん}ごはんの[最中]{さいちゅう}なんだ。あとでかけ[直]{なお}すね。」 What is happening?",
       options:[
         {
           t:"The friend is having dinner and will call back.",

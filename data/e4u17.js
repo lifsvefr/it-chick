@@ -174,7 +174,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e4u17-l2", title:"Measuring progress: indicators, data, review and localization", minutes:60,
-   hook:{q:"The UN’s *Sustainable Development Goals Report 2026* assessed the 139 targets that have enough trend data. What share were on track or already met?", options:["About 15%","About 36%","About 50%","About 70%"], answer:0, reveal:"**About 15%.** Another 21% showed moderate progress, so the UN’s headline is that 36% are on track or moving moderately. Of the rest, 32% show marginal progress, 17% have stagnated and 15% have gone backwards. An independent report by the UN Sustainable Development Solutions Network, using a different method, projected that only about 16% of targets will be achieved by 2030. This lesson shows where such numbers come from, why they differ, and how governments are held to account for them."},
+   hook:{q:"The UN’s *Sustainable Development Goals Report 2026* assessed the 139 targets that have enough trend data. What share were on track or already met?", options:["About 15%","About 36%","About 50%","About 70%"], answer:0, reveal:"**About 15%.** Another 21% showed moderate progress, so the UN’s headline is that 36% are on track or moving moderately. Of the rest, 32% show marginal progress, 17% have stagnated and 15% have gone backward. An independent report by the UN Sustainable Development Solutions Network, using a different method, projected that only about 16% of targets will be achieved by 2030. This lesson shows where such numbers come from, why they differ, and how governments are held to account for them."},
    goals:[
      "Explain how goals, targets and indicators fit together, and who produces SDG data",
      "Summarize the headline findings of the UN SDG Report 2026 and the Sustainable Development Report 2026, and explain why they differ",
@@ -262,7 +262,7 @@ ICA.addUnit({
       {t:"Preparing a review makes ministries and statisticians work together", b:0, why:"A common finding: the process itself builds coordination."},
       {t:"Governments choose what to report and what to leave out", b:1, why:"Self-reporting invites selective, positive accounts."},
       {t:"Countries learn from each other’s policies in an open forum", b:0, why:"Peer learning is the stated purpose."},
-      {t:"No one is sanctioned for going backwards", b:1, why:"Accountability is soft; that is why shadow reports exist."},
+      {t:"No one is sanctioned for going backward", b:1, why:"Accountability is soft; that is why shadow reports exist."},
       {t:"Civil society can comment and publish shadow reports", b:0, why:"Openness to non-state actors is a claimed strength."},
       {t:"Presentations are short and the questions are rarely hard", b:1, why:"A common critique of the forum’s format."}
     ]},
@@ -488,7 +488,7 @@ ICA.addUnit({
         ["","Defenders","Critics"],
         ["Key voice","Prabhu Pingali, *PNAS* (2012)","Vandana Shiva, *The Violence of the Green Revolution* (1991)"],
         ["Food and poverty","Higher yields, lower food prices, less poverty, less land cleared","Benefits went first to larger farmers with water and credit"],
-        ["Environment","Spared land that would otherwise have been ploughed","Falling groundwater, soil damage, lost crop diversity"],
+        ["Environment","Spared land that would otherwise have been plowed","Falling groundwater, soil damage, lost crop diversity"],
         ["Lesson","Science and public investment work","Input-heavy models create dependence"]
       ]},
       "Most researchers now accept parts of both columns. They accept large gains in output and poverty reduction, and also real environmental costs, such as falling water tables in north-west India. A live debate asks why sub-Saharan Africa had no comparable revolution. It also asks whether foundation-backed programs such as the Alliance for a Green Revolution in Africa (founded 2006) repeat the model or adapt it."
@@ -522,7 +522,7 @@ ICA.addUnit({
     {id:"e4u17-l4-x2", type:"sort", q:"Which dimension of food security does each problem mainly concern?", buckets:["Availability","Access","Utilization","Stability"], items:[
       {t:"A national harvest falls by a third", b:0, why:"Less food is produced: availability."},
       {t:"Food is in the shops, but a family’s income has collapsed", b:1, why:"Economic access: Sen’s central question."},
-      {t:"Children eat enough calories but suffer from diarrhoea from unsafe water", b:2, why:"The body cannot use the food well: utilization."},
+      {t:"Children eat enough calories but suffer from diarrhea from unsafe water", b:2, why:"The body cannot use the food well: utilization."},
       {t:"Every few years a price spike pushes households into hunger", b:3, why:"Food security varies over time: stability."},
       {t:"A remote village has no road, so its people cannot reach the nearest market", b:1, why:"Physical access: the food exists, but people cannot get to it."}
     ]},
@@ -535,7 +535,7 @@ ICA.addUnit({
     {id:"e4u17-l4-x4", type:"sort", q:"Is each claim one that **defenders** or **critics** of the Green Revolution typically make?", buckets:["Defenders","Critics"], items:[
       {t:"Higher yields lowered food prices for poor consumers", b:0, why:"A central defense (Pingali 2012)."},
       {t:"It replaced diverse local varieties with a few uniform ones", b:1, why:"A critique of lost biodiversity (Shiva 1991)."},
-      {t:"It spared forests and grasslands that would otherwise have been ploughed", b:0, why:"The land-sparing argument."},
+      {t:"It spared forests and grasslands that would otherwise have been plowed", b:0, why:"The land-sparing argument."},
       {t:"It drained groundwater through heavy irrigation", b:1, why:"An environmental critique, for example in north-west India."},
       {t:"Larger farmers with credit and water gained first", b:1, why:"A distributional critique."}
     ]},
@@ -615,7 +615,7 @@ ICA.addUnit({
       "The classic design tool is the [[logical-framework|logical framework (logframe)]], drawn up in 1969–70 by Leon Rosenberg and colleagues for the US Agency for International Development. Many other donors later adopted it, in versions such as Germany’s ZOPP. It is a four-by-four matrix. Here is a cut-down example for a rural water project:",
       {table:[
         ["Level","Summary","Indicator (verified by)","Assumption"],
-        ["Goal","Better child health in the district","Diarrhoea cases fall (clinic records)","No major epidemic"],
+        ["Goal","Better child health in the district","Diarrhea cases fall (clinic records)","No major epidemic"],
         ["Purpose","Households use safe water","Share using safe water (survey)","Water is affordable"],
         ["Outputs","Wells built; committees trained","40 wells working (site visits)","Groundwater holds up"],
         ["Activities","Drill wells; train committees","Budget spent on time (accounts)","Permits granted"]
@@ -1043,7 +1043,7 @@ ICA.addUnit({
       {key:"Unpaid care is work. Who does it shapes who can earn, study or take part in public life."}
      ],
      builder:[
-      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (28 June 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equalled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
+      "**Measuring it.** Time-use surveys ask people to record their activities across a day. The ILO’s *Care Work and Care Jobs for the Future of Decent Work* (28 June 2018) used data from 64 countries; valued at an hourly minimum wage, unpaid care equaled about 9% of global GDP. It found 606 million working-age women, against 41 million men, outside the labor force because of unpaid care.",
       "**The three Rs.** Associated with the feminist economist Diane Elson: recognize unpaid care, reduce its drudgery (water, energy, transport), and redistribute it (to men, and to the state and employers through services and leave). The ILO adds decent work for paid care workers.",
       "**In the SDGs.** Target 5.4: recognize and value unpaid care and domestic work through public services, infrastructure and social protection, and the promotion of shared responsibility within the household, “as nationally appropriate”."
      ],
@@ -1241,7 +1241,7 @@ ICA.addUnit({
      pro:[
       "**Realist evaluation.** Pawson and Tilley’s *Realistic Evaluation* (1997) asks what works, for whom, in what circumstances and why, focusing on mechanisms and context.",
       "**Politics of evaluation.** Evaluations are commissioned by the funders whose work they judge; independence, publication and learning vary. Southern evaluators and communities increasingly ask to set the questions as well as answer them.",
-      "**Using reports.** Many agencies publish evaluations online; they are excellent sources for theses, provided you note who commissioned them and what methods they used.",
+      "**Using reports.** Many agencies publish evaluations online; they are excellent sources for research papers, provided you note who commissioned them and what methods they used.",
       {tip:"Match criterion to method: effectiveness and impact need comparison groups; relevance and coherence need document analysis and interviews; sustainability needs follow-up after funding ends."}
      ]
     },
@@ -1284,7 +1284,7 @@ ICA.addUnit({
      builder:[
       "**Key works.** *Rural Development: Putting the Last First* (1983) described the biases of “rural development tourism”: visiting places near roads, in the dry season, meeting men and the better-off. *Whose Reality Counts? Putting the First Last* (1997) turned the critique on professionals themselves.",
       "**Methods.** He popularized participatory rural appraisal (PRA), later participatory learning and action: villagers make maps, timelines, seasonal calendars and wealth rankings, and analyze their own situation.",
-      "**Later work.** *Revolutions in Development Inquiry* (2008) reviews how the methods of development research changed from the 1970s onwards. He has also worked on rural sanitation and hygiene, power, professionalism and the personal dimension of development."
+      "**Later work.** *Revolutions in Development Inquiry* (2008) reviews how the methods of development research changed from the 1970s onward. He has also worked on rural sanitation and hygiene, power, professionalism and the personal dimension of development."
      ],
      pro:[
       "**Critics.** Cooke and Kothari’s *Participation: The New Tyranny?* (2001) argued that participatory methods can be captured by elites and used to legitimize outside agendas. Chambers accepted many of the warnings about misuse while defending the methods when done well.",
@@ -1383,7 +1383,7 @@ ICA.addUnit({
    {id:"e4u17-q06", lesson:"e4u17-l1", level:3, q:"Priya writes: “The MDGs cut extreme poverty from 1.9 billion to 836 million people.” What is the strongest objection a seminar tutor would raise?", options:[
      {t:"It assumes the goals caused a fall driven largely by China and India", ok:true, why:"Right: that is the attribution problem. The figures are the UN’s and record a fall during the MDG period, but much of it came from growth in China and India; causation needs separate evidence."},
      {t:"The figures are invented", why:"They come from the UN’s *MDG Report 2015*."},
-     {t:"Poverty actually rose during the MDG period, so the figures are the wrong way round", why:"The UN’s figures show a large fall."},
+     {t:"Poverty actually rose during the MDG period, so the figures are the wrong way around", why:"The UN’s figures show a large fall."},
      {t:"The MDGs had no poverty goal", why:"MDG 1 was to eradicate extreme poverty and hunger."}]},
    {id:"e4u17-q07", lesson:"e4u17-l1", level:2, q:"In Nilsson, Griggs and Visbeck’s scale, what does a score of −3 mean?", options:[
      {t:"Canceling: progress on one target makes the other impossible", ok:true, why:"Right. The scale runs from +3 (indivisible) through 0 (consistent) to −3 (canceling)."},
@@ -1453,7 +1453,7 @@ ICA.addUnit({
      {t:"Amartya Sen, *Poverty and Famines* (1981)", why:"About famine and entitlements."},
      {t:"Robert Chambers, *Rural Development* (1983)", why:"About participation and rural poverty."}]},
    {id:"e4u17-q20", lesson:"e4u17-l3", level:2, q:"What most distinguishes GAD from WID?", options:[
-     {t:"GAD analyses gender relations of power", ok:true, why:"Right: power relations between women and men and the institutions that reproduce them, rather than only adding women to projects. The shift is from “women” to “gender relations”."},
+     {t:"GAD analyzes gender relations of power", ok:true, why:"Right: power relations between women and men and the institutions that reproduce them, rather than only adding women to projects. The shift is from “women” to “gender relations”."},
      {t:"GAD ignores women and studies only men", why:"GAD is about women and men in relation; women’s position remains central."},
      {t:"WID was about men’s roles in development", why:"WID focused on women."},
      {t:"GAD rejects all development projects as harmful", why:"GAD changes how projects are designed, not whether they exist."}]},

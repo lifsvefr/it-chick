@@ -496,10 +496,10 @@ ICA.addUnit({
       {t:"Two grandparents move abroad to help raise their grandchildren.", b:2, why:"Moving to live with or help family is family migration."}
     ]},
     {id:"e2u9-l7-x3", after:2, type:"mcq", q:"Residents of a popular city say that digital nomads are pushing up rents. Local café owners say the newcomers keep their businesses alive. What is the fairest summary?", options:[
-      {t:"Both describe real effects; how big each one is depends on the place and needs evidence.", ok:true, why:"Right. Lifestyle migration can raise demand for housing and support local businesses at the same time. Data on rents and spending help weigh the two."},
+      {t:"Both describe real effects; their size depends on the place and needs evidence.", ok:true, why:"Right. Lifestyle migration can raise demand for housing and support local businesses at the same time. Data on rents and spending help weigh the two."},
       {t:"The residents are right, so the café owners must be wrong.", why:"Both effects can happen at once. One being true doesn’t make the other false."},
       {t:"The café owners are right, so rents can’t be affected.", why:"More demand for housing can raise rents even while it helps some businesses."},
-      {t:"Digital nomads aren’t migrants, so their effects don’t count.", why:"If they live in the city for months, they affect it like other residents, whatever we call them."}
+      {t:"Digital nomads aren’t really migrants, so their effects on the city don’t count.", why:"If they live in the city for months, they affect it like other residents, whatever we call them."}
     ]},
     {id:"e2u9-l7-x4", after:5, type:"mcq", q:"A government plans to use a computer program to sort visa applications. Which question reflects a concern raised by critics of border technology?", options:[
       {t:"How can an applicant find out about a mistake and get it corrected?", ok:true, why:"Right. Critics worry that errors by programs are hard to see and hard to challenge, especially for people far from home."},
@@ -611,9 +611,9 @@ ICA.addUnit({
       ["Permanent migration","Lucía moves abroad, buys a home, becomes a citizen and settles for good","Settling permanently."]
     ]},
     {id:"e2u9-l8-x1", after:1, type:"mcq", q:"A country gives out only two-year work visas. A report says: “So all of these workers will leave within two years.” What is the main problem with this claim?", options:[
-      {t:"A visa shows what was allowed when it was issued, not what people will do; many renew, change route or settle.", ok:true, why:"Right. Plans change. Guest-worker schemes and student visas both show that temporary routes often lead to longer stays."},
+      {t:"A visa shows what was allowed, not what people will do; many renew or settle.", ok:true, why:"Right. Some also change to another route. Plans change. Guest-worker schemes and student visas both show that temporary routes often lead to longer stays."},
       {t:"Work visas are always permanent.", why:"These visas are for two years. The problem is assuming that the visa decides the future."},
-      {t:"Workers on visas are not counted as migrants.", why:"They are counted if they change their country of usual residence. The problem lies elsewhere."},
+      {t:"Workers on temporary visas are not counted as migrants, so their plans don’t matter.", why:"They are counted if they change their country of usual residence. The problem lies elsewhere."},
       {t:"Nobody ever leaves when a visa ends.", why:"Many people do leave. The claim is wrong because it says **all** will leave, not because nobody does."}
     ]},
     {id:"e2u9-l8-x2", after:2, type:"number", q:"Ravi works abroad for 4 months every year, and has done so for 8 years. How many months has he spent abroad in total?", answer:32, tol:0, unit:"months", why:"4 months × 8 years = **32 months**, a little over 2.5 years. Each stay is under a year, so he would not be counted as a long-term migrant.", wrongs:[
@@ -636,10 +636,10 @@ ICA.addUnit({
       {t:"Hana became a citizen after ten years in the country.", b:0, why:"A citizen has the most secure status there is."}
     ]},
     {id:"e2u9-l8-x4", after:4, type:"mcq", q:"Which statement about regularization programs is accurate and fair?", options:[
-      {t:"They give legal status to people already living in a country; supporters and critics disagree about their effects.", ok:true, why:"Right. Supporters point to open work, taxes and safety from abuse. Critics worry about rewarding rule-breaking and encouraging more arrivals. Results depend on each program’s design."},
+      {t:"They give legal status to people already in a country; their effects are debated.", ok:true, why:"Right. Supporters point to open work, taxes and safety from abuse. Critics worry about rewarding rule-breaking and encouraging more arrivals. Results depend on each program’s design."},
       {t:"They give citizenship to every person who applies.", why:"Most programs give a residence or work status, not citizenship, and they set conditions."},
       {t:"Only one country has ever run one.", why:"Many countries have run them, including the United States, Morocco and Colombia."},
-      {t:"Researchers agree they always increase irregular arrivals.", why:"Research findings are mixed and depend on how each program was designed."}
+      {t:"Researchers all agree that they always increase irregular arrivals in the years after.", why:"Research findings are mixed and depend on how each program was designed."}
     ]}
    ],
    apply:{
@@ -732,8 +732,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u9-l9-x1", after:1, type:"mcq", q:"Which sentence presents the debate about the word “illegal” most fairly?", options:[
-      {t:"Some argue a person can’t be illegal, only an act; others argue the word is plain and accurate because a law was broken.", ok:true, why:"Right. It states each side’s main argument in its own terms, without choosing a winner."},
-      {t:"Only careless writers use “illegal”; no serious person defends it.", why:"That dismisses one side. Some politicians, officials and writers defend the word with arguments."},
+      {t:"Some say a person can’t be illegal, only an act; others say the word is accurate.", ok:true, why:"Right. The second side argues the word is plain and accurate because a law was broken. It states each side’s main argument in its own terms, without choosing a winner."},
+      {t:"Only careless writers use “illegal”; no serious person or newspaper defends it today.", why:"That dismisses one side. Some politicians, officials and writers defend the word with arguments."},
       {t:"Everyone now agrees that “undocumented” is the correct word.", why:"There is no agreement, and “undocumented” has limits of its own: some people with irregular status hold documents."},
       {t:"The word doesn’t matter, because all words mean the same thing.", why:"Words suggest different things to readers. That is why the debate exists."}
     ]},
@@ -978,7 +978,7 @@ ICA.addUnit({
       {t:"Because only disasters, never conflict, cause internal displacement.", why:"Conflict and violence displaced about 68.7 million people inside their own countries (end of 2025). Disasters displace many others."}
     ]},
     {id:"e2u9-l3-x7", after:1, type:"mcq", q:"Nadia’s parents come from Country X, which gives nationality only to children born on its land. Nadia was born in Country Y, which gives nationality only to children of its own citizens. Neither country considers her a national. What best explains her situation?", options:[
-      {t:"A gap between two nationality laws has left her stateless, even though she has never moved.", ok:true, why:"Right. X’s law needs birth in X; Y’s law needs a parent from Y. She meets neither, so no state considers her a national under its law: the 1954 definition."},
+      {t:"A gap between two nationality laws has left her stateless.", ok:true, why:"Right. This happened even though she has never moved. X’s law needs birth in X; Y’s law needs a parent from Y. She meets neither, so no state considers her a national under its law: the 1954 definition."},
       {t:"She is a refugee, because she has no country.", why:"Refugee status needs a well-founded fear of persecution and being outside one’s country. Statelessness is a different situation, though some people are both."},
       {t:"She is an internally displaced person.", why:"She hasn’t been forced from her home. IDP status is about displacement, not nationality."},
       {t:"She is automatically a citizen of Country Y because she lives there.", why:"Living somewhere doesn’t make you a national. Country Y’s law gives nationality only through a parent."}
@@ -1112,9 +1112,9 @@ ICA.addUnit({
       {v:172000, why:"You added all three numbers. Deaths reduce the population, so subtract them."}
     ]},
     {id:"e2u9-l4-x6", after:3, type:"mcq", q:"A town reports net migration of zero last year. Which conclusion is justified?", options:[
-      {t:"The same number of people arrived as left; there could still have been a lot of movement in both directions.", ok:true, why:"Correct. Net zero says the flows balanced, not that they were small."},
+      {t:"Arrivals equaled departures; there could still have been a lot of movement.", ok:true, why:"Correct. Net zero says the flows balanced, not that they were small."},
       {t:"Nobody moved in or out.", why:"Net migration can be zero with large gross flows, for example 5,000 in and 5,000 out."},
-      {t:"The people arriving were similar to those leaving.", why:"Net figures say nothing about who moved. Young people could be leaving while older people arrive."},
+      {t:"The people arriving were similar in age, skills and income to those leaving.", why:"Net figures say nothing about who moved. Young people could be leaving while older people arrive."},
       {t:"The town’s population stayed exactly the same.", why:"Births and deaths also change population. Net migration is only one of the three parts."}
     ]},
     {id:"e2u9-l4-x8", after:3, type:"explain", q:"A country reports net migration of zero last year. A politician says, “So migration had no effect on us.” Explain what net migration measures and why this conclusion doesn’t follow.", size:"3–5 sentences", model:"Net migration is the difference between two flows over a period: immigrants minus emigrants. A net figure of zero could mean nobody moved, or that 500,000 people arrived and 500,000 left. The people arriving may be very different from those leaving: for example, young graduates leaving and retirees arriving, which changes the population’s age and skills. Net migration also says nothing about the stock, the number of migrants living in the country. To judge the effect, you need the gross flows, in and out separately.", points:["Defines net migration as immigrants minus emigrants", "Explains that zero can hide large flows in both directions", "Explains that the people arriving and leaving can differ", "Says you need the gross flows (or mentions stock versus flow)"]}
@@ -1366,10 +1366,10 @@ ICA.addUnit({
       {t:"It left large communities whose ancestors were moved across oceans.", b:2, why:"The African diaspora in the Americas and Indo-Caribbean, Indo-Fijian and other communities all trace their history to these systems."}
     ]},
     {id:"e2u9-l5-x12", after:4, type:"mcq", q:"Why do historians still debate how free indentured labor was?", options:[
-      {t:"Many workers signed contracts, but often under pressure, with false information and with harsh penalties.", ok:true, why:"Right. There was a legal choice, but recruiters often misled people and contracts were enforced with punishment. Historians weigh both sides."},
+      {t:"Workers signed contracts, but often under pressure and with false information.", ok:true, why:"Right. Harsh penalties also enforced the contracts. There was a legal choice, but recruiters often misled people and contracts were enforced with punishment. Historians weigh both sides."},
       {t:"Because indenture was legally the same as slavery.", why:"It was legally different: workers signed contracts for a fixed period. The debate is about how free that choice really was."},
       {t:"Because no records of indenture survive.", why:"Many records survive, including ship lists and contracts. The debate is about how to interpret them."},
-      {t:"Because indentured workers were always paid more than they were promised.", why:"Nothing suggests that. Many were paid less or worked in worse conditions than they were promised."}
+      {t:"Because indentured workers were always paid more than their contracts had promised them.", why:"Nothing suggests that. Many were paid less or worked in worse conditions than they were promised."}
     ]}
    ],
    apply:{
@@ -1510,13 +1510,13 @@ ICA.addUnit({
       {t:"After that, all the guest workers went home as planned.", flag:true, why:"Inaccurate. Many returned, but many stayed and were joined by their families."}
     ]},
     {id:"e2u9-l5-x4", after:7, type:"sort", q:"Does each move stay **within** one of the UN’s world regions, or go **between** regions? The feedback names each region.", buckets:["Within one region","Between regions"], items:[
-      {t:"Burkina Faso → Côte d’Ivoire", b:0, why:"Both are in sub-Saharan Africa."},
-      {t:"Myanmar → Thailand", b:0, why:"Both are in Eastern and South-Eastern Asia."},
-      {t:"Venezuela → Colombia", b:0, why:"Both are in Latin America and the Caribbean."},
-      {t:"India → United Arab Emirates", b:1, why:"From Central and Southern Asia to Northern Africa and Western Asia."},
-      {t:"Mexico → United States", b:1, why:"From Latin America and the Caribbean to Northern America."},
-      {t:"Philippines → Saudi Arabia", b:1, why:"From Eastern and South-Eastern Asia to Northern Africa and Western Asia."},
-      {t:"Poland → Germany", b:0, why:"Both are in Europe."}
+      {t:"From Burkina Faso to Côte d’Ivoire", b:0, why:"Both are in sub-Saharan Africa."},
+      {t:"From Myanmar to Thailand", b:0, why:"Both are in Eastern and South-Eastern Asia."},
+      {t:"From Venezuela to Colombia", b:0, why:"Both are in Latin America and the Caribbean."},
+      {t:"From India to the United Arab Emirates", b:1, why:"From Central and Southern Asia to Northern Africa and Western Asia."},
+      {t:"From Mexico to the United States", b:1, why:"From Latin America and the Caribbean to Northern America."},
+      {t:"From the Philippines to Saudi Arabia", b:1, why:"From Eastern and South-Eastern Asia to Northern Africa and Western Asia."},
+      {t:"From Poland to Germany", b:0, why:"Both are in Europe."}
     ]},
     {id:"e2u9-l5-x6", after:7, type:"mcq", q:"UN DESA reports that 64% of international migrants born in sub-Saharan Africa lived in another sub-Saharan African country in 2024. Which conclusion does this support?", options:[
       {t:"Most international migrants from sub-Saharan Africa stay within the region.", ok:true, why:"Right. 64% is a clear majority."},
@@ -1750,7 +1750,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Source","Strength","Weakness"],["Census","Covers everyone in principle; birthplace and citizenship","About every 10 years; may miss irregular migrants"],["Population register","Continuous; good for flows","Depends on people registering departures"],["Surveys","Reasons, jobs, earnings","Small samples"],["Administrative data","Timely; visas, permits, asylum claims","Counts documents and events, not people"]]},
-      "**Net migration rate** = net migration ÷ population × 1,000. Example (invented): 85,000 in, 62,000 out, population 4.6 million → +23,000, or 5 per 1,000.",
+      "**Net migration rate** = net migration ÷ population × 1,000. Example (invented): 85,000 people arrive, 62,000 leave, and the population is 4.6 million. Net migration is +23,000, or 5 per 1,000.",
       "UN DESA’s International Migrant Stock 2024 combines national sources: 60 countries and areas were fully reassessed and the rest extrapolated from the 2020 edition. It uses country of birth where possible, otherwise citizenship, and refers to 1 July. Key figures: 304 million (3.7%) in 2024, up from 154 million (2.9%) in 1990; 48% women and girls; Europe 94 million, Northern America 61 million.",
       "**Internal migration** is measured differently. Censuses ask where people lived a fixed number of years ago (often one or five), or where they lived before, and some countries use registers. Because countries draw their internal boundaries differently, internal migration rates are hard to compare.",
       "**Reference dates** matter: UN DESA’s stock refers to 1 July of each year, while UNHCR reports at mid-year and at the end of each year. Always quote the date the number refers to, not just the year a report came out."
@@ -1910,8 +1910,8 @@ ICA.addUnit({
      {t:"The legal study of visas", why:"Law is one part; the field also studies history, culture, identity and data."},
      {t:"A government department that sets and enforces migration policy", why:"It is an academic field of research, not a government body."}]},
    {id:"e2u9-q02", lesson:"e2u9-l1", level:2, q:"Kenji’s grandmother moved abroad fifty years ago and became a citizen of her new country long ago. In UN DESA’s international migrant figures, is she usually counted?", options:[
-     {t:"Yes, because the estimates mostly use country of birth, which naturalization doesn’t change", ok:true, why:"Right. UN DESA uses birthplace where available, so naturalized citizens usually remain in the migrant stock."},
-     {t:"No, because citizens are never counted as migrants", why:"That is true only of citizenship-based counts. Most UN figures are birthplace-based."},
+     {t:"Yes, because the estimates mostly use country of birth", ok:true, why:"Right. Naturalization doesn’t change a person’s country of birth. UN DESA uses birthplace where available, so naturalized citizens usually remain in the migrant stock."},
+     {t:"No, because citizens of a country are never counted as migrants there", why:"That is true only of citizenship-based counts. Most UN figures are birthplace-based."},
      {t:"No, because she moved more than 30 years ago", why:"There is no time limit. Anyone living outside their country of birth is counted."},
      {t:"Only if she still holds her original passport", why:"Passports don’t decide it; country of birth (or, where unavailable, citizenship) does."}]},
    {id:"e2u9-q03", lesson:"e2u9-l1", level:1, q:"Under the UN’s 1998 recommendations, how long must someone move abroad for to count as a **long-term** international migrant?", options:[
@@ -1951,9 +1951,9 @@ ICA.addUnit({
      {t:"An internal migrant", why:"He crossed international borders."},
      {t:"A short-term migrant, since he stayed in Ghana only a year", why:"His time in Ghana doesn’t decide his status in the UK, where he has settled."}]},
    {id:"e2u9-q46", lesson:"e2u9-l6", level:2, q:"In 2011 South Sudan became independent. A man born in the south had lived in Sudan’s capital for twenty years and never moved. What changed for him in international statistics?", options:[
-     {t:"He became an international migrant, because he now lived outside the state where he was born", ok:true, why:"Right. A new border made him an international migrant without a journey, just as the end of the Soviet Union did for millions in 1991."},
+     {t:"He became an international migrant without moving", ok:true, why:"Right. He now lived outside the state where he was born. A new border made him an international migrant without a journey, just as the end of the Soviet Union did for millions in 1991."},
      {t:"Nothing, because he didn’t move", why:"The border moved instead. He now lives in a different state from the one where he was born."},
-     {t:"He became an internal migrant for the first time", why:"Before 2011 his move had been internal. After independence, the two places were in different states."},
+     {t:"He became an internal migrant for the first time in his life", why:"Before 2011 his move had been internal. After independence, the two places were in different states."},
      {t:"He became a refugee automatically", why:"A border change doesn’t make anyone a refugee. Refugee status needs persecution and the other parts of the definition."}]},
    {id:"e2u9-q47", lesson:"e2u9-l6", level:1, q:"Seen from the country a person arrives in to live, what is their move called?", options:[
      {t:"Immigration", ok:true, why:"Correct. The same move is emigration from the country they left."},
@@ -1961,10 +1961,10 @@ ICA.addUnit({
      {t:"Transit", why:"Transit means passing through on the way to somewhere else."},
      {t:"Internal migration", why:"Internal migration happens inside one country."}]},
    {id:"e2u9-q48", lesson:"e2u9-l6", level:3, q:"A report calls Türkiye “a transit country”. Which statement is most accurate?", options:[
-     {t:"It is a transit country for some people, and also a country of origin and a destination for others", ok:true, why:"Right. Most countries play all three roles at once. Some people who arrive “in transit” stay for years or settle."},
+     {t:"It is a transit country for some, and a country of origin and destination for others", ok:true, why:"Right. Most countries play all three roles at once. Some people who arrive “in transit” stay for years or settle."},
      {t:"Nobody stays in Türkiye; everyone passes through", why:"Many people settle in transit countries. The label describes only one group."},
      {t:"A transit country can’t have emigrants of its own", why:"Every country has some emigrants. The roles overlap."},
-     {t:"“Transit country” is a legal status given by the UN", why:"It is a description used by researchers and officials, not a legal status."}]},
+     {t:"“Transit country” is an official legal status that the UN gives to a few countries on major routes", why:"It is a description used by researchers and officials, not a legal status."}]},
    /* ---- Lesson 3 (e2u9-l2) ---- */
    {id:"e2u9-q15", lesson:"e2u9-l2", level:2, q:"Which of these is an example of forced migration that is **not** caused by war or violence?", options:[
      {t:"Families moved out of their homes to make way for a new airport", ok:true, why:"Correct. Being moved out for a development project is forced migration, even without any conflict."},
@@ -1978,7 +1978,7 @@ ICA.addUnit({
      {t:"Guest-worker migration", why:"Guest workers are recruited under official schemes."}]},
    {id:"e2u9-q49", lesson:"e2u9-l2", level:1, q:"What do researchers mean by **mixed motives**?", options:[
      {t:"One person has several reasons for moving at the same time", ok:true, why:"Correct. For example, a failing business, a family need and a job offer abroad can all push one person to move."},
-     {t:"People with different reasons travel on the same route", why:"That is mixed migration: many people, many situations, one route."},
+     {t:"People with different reasons travel together on the same route", why:"That is mixed migration: many people, many situations, one route."},
      {t:"A person moves back and forth many times", why:"That is circular migration."},
      {t:"A person changes their mind after arriving", why:"Plans do change, but mixed motives means having several reasons at once."}]},
    {id:"e2u9-q50", lesson:"e2u9-l2", level:1, q:"According to the ILO, about how many international migrants were in the labor force of their destination countries in 2022?", options:[
@@ -1987,8 +1987,8 @@ ICA.addUnit({
      {t:"About 304 million", why:"That is UN DESA’s figure for all international migrants in 2024, including children and people not working."},
      {t:"About 1 billion", why:"Far too high: there were 304 million international migrants in all in 2024."}]},
    {id:"e2u9-q51", lesson:"e2u9-l2", level:3, q:"Kwame leaves after his shop is burned in an attack on his ethnic group. He also hopes to earn more abroad. Where would most researchers place his move on the scale from choice to force?", options:[
-     {t:"Near the force end, while noting he still made choices and had other hopes", ok:true, why:"Right. The attack pushed him strongly, and the scale lets researchers show both the force and his own decisions."},
-     {t:"At the choice end, because he wants to earn more", why:"His hope for higher pay doesn’t cancel the violence that pushed him."},
+     {t:"Near the force end, while noting his own choices and hopes", ok:true, why:"Right. The attack pushed him strongly, and the scale lets researchers show both the force and his own decisions."},
+     {t:"At the choice end, because he also wants to earn more money abroad", why:"His hope for higher pay doesn’t cancel the violence that pushed him."},
      {t:"It can’t be placed, because he has two reasons", why:"The scale exists for cases like this: most moves combine choice and force."},
      {t:"In a separate box for economic migrants", why:"The scale replaces separate boxes. One reason doesn’t erase the other."}]},
    {id:"e2u9-q52", lesson:"e2u9-l2", level:2, q:"Governments that separate “economic migrants” from refugees and researchers who question that label disagree on much. What do both usually agree on?", options:[
@@ -2003,8 +2003,8 @@ ICA.addUnit({
      {t:"Regularization", why:"Regularization gives status to people already living in a country without it. She is applying from abroad to join her husband."},
      {t:"Transit migration", why:"She is joining her husband to live there, not passing through."}]},
    {id:"e2u9-q53", lesson:"e2u9-l7", level:1, q:"What is **family reunification**?", options:[
-     {t:"The legal route that lets a family member join someone who already lives in a country", ok:true, why:"Correct. Countries set rules for it, such as who counts as family and how much income the sponsor needs."},
-     {t:"A program that gives status to people already living in a country without it", why:"That is regularization."},
+     {t:"The legal route for joining a family member who already lives in a country", ok:true, why:"Correct. Countries set rules for it, such as who counts as family and how much income the sponsor needs."},
+     {t:"A program that gives legal status to people already living in a country without it", why:"That is regularization."},
      {t:"Moving back home after many years abroad", why:"That is return migration."},
      {t:"Moving abroad to study", why:"That is student migration."}]},
    {id:"e2u9-q54", lesson:"e2u9-l7", level:1, q:"UNESCO counted about how many internationally mobile students in 2023?", options:[
@@ -2013,20 +2013,20 @@ ICA.addUnit({
      {t:"About 69 million", why:"Far too high: that is ten times the real figure."},
      {t:"About 2.1 million", why:"That was the figure in 2000."}]},
    {id:"e2u9-q55", lesson:"e2u9-l7", level:1, q:"How did Benson and O’Reilly (2009) describe **lifestyle migration**?", options:[
-     {t:"Moves by relatively well-off people, part-time or full-time, to places they believe offer a better quality of life", ok:true, why:"Correct. Retirees moving to warmer places and digital nomads are common examples."},
+     {t:"Well-off people moving to places they believe offer a better quality of life", ok:true, why:"Correct. The moves can be part-time or full-time, by relatively well-off people. Retirees moving to warmer places and digital nomads are common examples."},
      {t:"Moves forced by disasters", why:"That is forced migration."},
      {t:"Moves to join a spouse abroad", why:"That is family migration."},
-     {t:"Moves by seasonal farm workers", why:"That is labor migration, often circular."}]},
+     {t:"Moves by seasonal farm workers who return home every year after the harvest is over", why:"That is labor migration, often circular."}]},
    {id:"e2u9-q56", lesson:"e2u9-l7", level:3, q:"A mayor says digital nomads in her city “bring only benefits”. Which reply is most balanced?", options:[
-     {t:"They can bring spending and new businesses, but they can also push up rents; data on both would show the balance", ok:true, why:"Right. Supporters and critics both describe real effects. Evidence on rents and spending helps weigh them."},
+     {t:"They can bring spending but also raise rents; data would show the balance", ok:true, why:"Right. They can bring spending and new businesses, and they can also push up rents. Supporters and critics both describe real effects. Evidence on rents and spending helps weigh them."},
      {t:"They bring only harm, so they should be banned", why:"That ignores the benefits supporters point to, such as spending and new businesses."},
      {t:"Their effects can’t be studied", why:"Rents, house prices and spending can all be measured."},
-     {t:"They don’t count as residents, so they have no effects", why:"People who live in a city for months affect it like other residents."}]},
+     {t:"They don’t count as official residents, so they can’t have any effects on the city", why:"People who live in a city for months affect it like other residents."}]},
    {id:"e2u9-q57", lesson:"e2u9-l7", level:2, q:"How does the EU’s AI Act (2024) treat many AI systems used in migration, asylum and border control?", options:[
      {t:"As “high-risk”, so they must meet extra rules", ok:true, why:"Correct. Debate continues on whether those rules are strong enough or too strict."},
      {t:"As completely banned", why:"The Act sets extra rules for many such systems; it doesn’t ban all of them."},
      {t:"As free of any rules", why:"The Act places many of them in its high-risk group, with extra rules."},
-     {t:"As matters for each airline to decide", why:"The Act is EU law, not a choice left to airlines."}]},
+     {t:"As matters for each airline or border agency to decide alone", why:"The Act is EU law, not a choice left to airlines."}]},
    /* ---- Lesson 5 (e2u9-l8) ---- */
    {id:"e2u9-q10", lesson:"e2u9-l8", level:1, q:"What is circular migration?", options:[
      {t:"Repeated movement back and forth between places", ok:true, why:"Correct. Seasonal work abroad is an example. Circular migrants come and go again and again."},
@@ -2040,7 +2040,7 @@ ICA.addUnit({
      {t:"A stateless person", why:"An expired visa doesn’t remove anyone’s nationality."}]},
    {id:"e2u9-q17", lesson:"e2u9-l8", level:2, q:"West Germany stopped recruiting guest workers in 1973. Why did family migration to West Germany keep growing after that?", options:[
      {t:"Many workers stayed instead of rotating home, and their families joined them", ok:true, why:"Correct. A temporary labor scheme turned into settlement and family migration, which the planners hadn’t expected."},
-     {t:"Every guest worker returned home, and new families arrived instead", why:"Many workers did return, but many stayed. Their families are the ones who joined."},
+     {t:"Every guest worker returned home, and completely new families arrived in their place", why:"Many workers did return, but many stayed. Their families are the ones who joined."},
      {t:"West Germany started a new student visa scheme", why:"The growth came from the families of workers who stayed, not from students."},
      {t:"The workers became circular migrants", why:"Circular migrants move back and forth. These workers settled, and their families joined them."}]},
    {id:"e2u9-q18", lesson:"e2u9-l8", level:1, q:"Article 31 of the 1951 Refugee Convention covers refugees who come directly from danger and present themselves to the authorities without delay. They should not be…", options:[
@@ -2049,13 +2049,13 @@ ICA.addUnit({
      {t:"given any documents", why:"The Convention provides for identity and travel documents for refugees."},
      {t:"counted in migration statistics", why:"The Convention says nothing about statistics; refugees are counted."}]},
    {id:"e2u9-q58", lesson:"e2u9-l8", level:1, q:"What is **regularization**?", options:[
-     {t:"A program that gives legal status to people already living in a country without it", ok:true, why:"Correct. Examples include the United States in 1986, Morocco in 2014 and 2017, and Colombia’s status for Venezuelans from 2021."},
-     {t:"Checking each asylum claim against the refugee definition", why:"That is refugee status determination."},
+     {t:"A program giving legal status to people living in a country without it", ok:true, why:"Correct. Examples include the United States in 1986, Morocco in 2014 and 2017, and Colombia’s status for Venezuelans from 2021."},
+     {t:"Checking each asylum claim against the refugee definition, one person at a time", why:"That is refugee status determination."},
      {t:"Counting migrants on census day", why:"That is part of a census."},
      {t:"A rule that every migrant must leave after one year", why:"Regularization does the opposite: it lets people stay legally."}]},
    {id:"e2u9-q59", lesson:"e2u9-l8", level:3, q:"Sione has worked abroad for 6 months every year for 7 years. Why might he never appear in his destination country’s long-term migration statistics?", options:[
      {t:"Each stay is under a year, and many countries publish only long-term figures", ok:true, why:"Right. He has spent 42 months abroad in all, but no single stay reaches the one-year line."},
-     {t:"Seasonal workers are not allowed to be counted", why:"There is no such ban. They fall below the time limit that many statistics use."},
+     {t:"Seasonal workers are not allowed to be counted in any official statistics at all", why:"There is no such ban. They fall below the time limit that many statistics use."},
      {t:"He must have irregular status", why:"Nothing suggests that. Seasonal schemes are usually legal."},
      {t:"Only refugees are counted", why:"Migration statistics count many kinds of migrants, and refugees are only one of them."}]},
    /* ---- Lesson 6 (e2u9-l9) ---- */
@@ -2073,10 +2073,10 @@ ICA.addUnit({
      {t:"The word is plain and accurate, because a law was broken", ok:true, why:"Right. That is View 2 in the lesson. The other view replies that an act can break a law, but a person can’t be illegal."},
      {t:"Asylum seekers have no right to seek protection", why:"That isn’t the argument for the word, and the right to seek asylum is recognized in international law."},
      {t:"The UN asked everyone to use it in 1975", why:"The 1975 UN resolution asked for “non-documented or irregular migrant workers”, not “illegal”."},
-     {t:"“Illegal” is the term in the 1951 Refugee Convention", why:"The Convention defines refugees; it doesn’t use “illegal immigrant”."}]},
+     {t:"“Illegal” is the official term used in the 1951 Refugee Convention", why:"The Convention defines refugees; it doesn’t use “illegal immigrant”."}]},
    {id:"e2u9-q61", lesson:"e2u9-l9", level:1, q:"What is one limit of the word “undocumented”?", options:[
      {t:"Some people with irregular status do have documents, such as an expired visa", ok:true, why:"Correct. That is why careful writers often describe the situation itself."},
-     {t:"It is a legal status in every country", why:"It is an everyday word, not a legal status."},
+     {t:"It is an official legal status, defined the same way in every country’s law", why:"It is an everyday word, not a legal status."},
      {t:"It only applies to refugees", why:"Recognized refugees have documents and a legal status."},
      {t:"It means the same as “stateless”", why:"Stateless means no country counts you as a national; that is a different situation."}]},
    {id:"e2u9-q62", lesson:"e2u9-l9", level:2, q:"Which headline uses specific, sourced language?", options:[
@@ -2127,8 +2127,8 @@ ICA.addUnit({
      {t:"An asylum seeker", why:"She hasn’t asked another country for protection."},
      {t:"Not displaced at all, because only war displaces people", why:"Disasters displace millions of people every year, and the Guiding Principles include them."}]},
    {id:"e2u9-q23", lesson:"e2u9-l10", level:3, q:"A politician says wealthy countries host most of the world’s refugees. Which UNHCR finding for the end of 2025 tests this claim most directly?", options:[
-     {t:"68% of refugees and others needing international protection lived in low- and middle-income countries", ok:true, why:"Right. This figure is about where refugees live by country income, which is exactly what the claim is about. It shows the claim is wrong."},
-     {t:"117.8 million people were forcibly displaced in total", why:"The total says nothing about which countries host refugees."},
+     {t:"68% of refugees and others in need lived in low- and middle-income countries", ok:true, why:"Right. This figure is about where refugees live by country income, which is exactly what the claim is about. It shows the claim is wrong."},
+     {t:"117.8 million people were forcibly displaced in total, inside and outside their countries", why:"The total says nothing about which countries host refugees."},
      {t:"4.5 million stateless people were reported", why:"Statelessness is a different subject from where refugees live."},
      {t:"68.7 million people were internally displaced", why:"IDPs are inside their own country. The claim is about where refugees, who have crossed borders, live."}]},
    {id:"e2u9-q24", lesson:"e2u9-l10", level:1, q:"How does the 1954 Convention define a stateless person?", options:[
@@ -2184,9 +2184,9 @@ ICA.addUnit({
      {t:"Net migration ÷ population × 1,000", why:"That is the net migration rate, not the change in population."}]},
    /* ---- Lesson 10 (e2u9-l11) ---- */
    {id:"e2u9-q30", lesson:"e2u9-l11", level:2, q:"A country’s population register shows 5,000 departures last year, but other countries recorded 40,000 arrivals from it. What best explains the gap?", options:[
-     {t:"Many people leave without cancelling their registration, while destinations record arrivals", ok:true, why:"Correct. Departures are often missed at home, so analysts use mirror statistics from destination countries."},
+     {t:"Many leavers don’t cancel their registration, but destinations record arrivals", ok:true, why:"Correct. Departures are often missed at home, so analysts use mirror statistics from destination countries."},
      {t:"35,000 people must have been counted twice abroad", why:"Double counting is possible but couldn’t explain a gap this large. Missed departures are the usual reason."},
-     {t:"Leaving the country is forbidden, so people hide it", why:"Leaving any country is a right (UDHR Article 13). The problem is recording, not law."},
+     {t:"Leaving the country is forbidden by law, so people hide their departures from officials", why:"Leaving any country is a right (UDHR Article 13). The problem is recording, not law."},
      {t:"The other countries must be inventing numbers", why:"Destination records of arrivals are normally more complete than home records of departures."}]},
    {id:"e2u9-q31", lesson:"e2u9-l11", level:1, q:"According to UN DESA, how many international migrants were there in mid-2024?", options:[
      {t:"About 304 million (3.7% of the world population)", ok:true, why:"Correct (International Migrant Stock 2024)."},
@@ -2235,13 +2235,13 @@ ICA.addUnit({
      {t:"The Americas", why:"People reached the Americas at least 15,000 years ago, much later."},
      {t:"Remote Oceania", why:"Lapita settlers reached Remote Oceania about 3,000 years ago."}]},
    {id:"e2u9-q71", lesson:"e2u9-l5", level:2, q:"What does “blackbirding” refer to?", options:[
-     {t:"Recruiting Pacific Islanders, often by lies or force, to work in Queensland and Fiji", ok:true, why:"Correct. Tens of thousands were recruited this way from the 1860s to the early 1900s."},
+     {t:"Recruiting Pacific Islanders by lies or force for plantation work", ok:true, why:"Correct. Recruiters, often using lies or force, took them to work in Queensland and Fiji. Tens of thousands were recruited this way from the 1860s to the early 1900s."},
      {t:"A route of the transatlantic slave trade", why:"The term refers to recruitment in the Pacific, not the Atlantic trade."},
      {t:"West Germany’s guest-worker scheme", why:"That was a 20th-century recruitment program in Europe."},
-     {t:"Early voyages that settled Remote Oceania", why:"Those voyages happened about 3,000 years ago and had nothing to do with forced labor."}]},
+     {t:"Early voyages by Pacific Islanders that first settled Remote Oceania", why:"Those voyages happened about 3,000 years ago and had nothing to do with forced labor."}]},
    {id:"e2u9-q72", lesson:"e2u9-l5", level:3, q:"The SlaveVoyages estimates count people put on ships and people who survived the crossing. What do they leave out?", options:[
-     {t:"People who died during capture and the march to the coast, before the ships sailed", ok:true, why:"Right. So the full human cost of the trade was larger than the 1.8 million deaths at sea."},
-     {t:"Nothing: the figures cover every death in the trade", why:"They start when people were put on ships. Deaths before that are not in them."},
+     {t:"People who died during capture and on the march to the coast", ok:true, why:"Right. These deaths happened before the ships sailed. So the full human cost of the trade was larger than the 1.8 million deaths at sea."},
+     {t:"Nothing: the figures cover every death in the trade, on land and at sea", why:"They start when people were put on ships. Deaths before that are not in them."},
      {t:"People who survived the crossing", why:"The 10.7 million figure is exactly those who survived."},
      {t:"Ships that sailed after 1501", why:"The estimates cover 1501 to 1866."}]},
    /* ---- Lesson 12 (e2u9-l12) ---- */

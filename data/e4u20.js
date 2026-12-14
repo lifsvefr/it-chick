@@ -142,7 +142,7 @@ ICA.addUnit({
      {t:"Read one local voice", how:[
        "Find an English-language opinion piece by a writer from a Southeast Asian country. It should be in a newspaper from that country. For example, try a national daily from the Philippines, Indonesia, Malaysia, Thailand or Singapore.",
        "Summarize its argument in three sentences.",
-       "Ask: what does this writer take for granted that a foreign correspondent might explain, and the other way round?"
+       "Ask: what does this writer take for granted that a foreign correspondent might explain, and the other way around?"
      ], write:"Writer and outlet… Argument… What they assume… What an outsider would add…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
@@ -192,7 +192,7 @@ ICA.addUnit({
     {h:"Waves, and why they break", body:[
       "Samuel Huntington’s *The Third Wave* (1991) described the spread of democracy after 1974. Southeast Asia joined in bursts. The Philippines’ **People Power** protests of February 1986 removed Ferdinand Marcos ([[people-power-revolution|People Power Revolution]]). Thailand’s 1992 protests ended a military-backed government. Indonesia’s [[reformasi|Reformasi]] followed President Suharto’s resignation in May 1998, during the Asian financial crisis. Unit 16 told the crisis story ({{financial-crises-ipe}}). Timor-Leste became independent as a democracy in 2002.",
       "Why did some transitions stick and others not? Dan Slater’s *Ordering Power* (2010) argued that where elites faced threatening mass unrest, they banded together behind strong parties and states. In his account, they built durable authoritarian regimes, as in Malaysia and Singapore. Slater and Joseph Wong’s *From Development to Democracy* (2022) added a twist. In their view, some regimes democratize from **strength**, confident they can win under new rules ([[democracy-through-strength|democracy through strength]]). Their examples are Japan, South Korea and Taiwan. Their publisher’s summary calls the democratic experiments in Indonesia, Thailand and Myanmar “less successful and more reversible”. It says resistance to reform proved intractable in Singapore, Malaysia, Vietnam and Cambodia, among others.",
-      "Reversal now has its own vocabulary. Nancy Bermeo’s “On Democratic Backsliding” (*Journal of Democracy*, 2016) noted that open coups had become rarer than gradual erosion by elected leaders. She called this erosion executive aggrandisement. [[democratic-backsliding|Democratic backsliding]] means the state-led weakening of institutions that sustain democracy. Southeast Asia has both kinds: coups in Thailand (2006, 2014) and Myanmar (2021), and debates about slower erosion elsewhere."
+      "Reversal now has its own vocabulary. Nancy Bermeo’s “On Democratic Backsliding” (*Journal of Democracy*, 2016) noted that open coups had become rarer than gradual erosion by elected leaders. She called this erosion executive aggrandizement. [[democratic-backsliding|Democratic backsliding]] means the state-led weakening of institutions that sustain democracy. Southeast Asia has both kinds: coups in Thailand (2006, 2014) and Myanmar (2021), and debates about slower erosion elsewhere."
     ]},
     {h:"Dominant parties and uneven playing fields", body:[
       "Steven Levitsky and Lucan Way coined [[competitive-authoritarianism|competitive authoritarianism]] (*Journal of Democracy*, 2002; book 2010). The term means regimes in which elections are real and the opposition can sometimes win. In such regimes, however, incumbents abuse state power, for example through media, courts and money, to tilt the field. Andreas Schedler’s related term is “electoral authoritarianism” (2006).",
@@ -240,7 +240,7 @@ ICA.addUnit({
       ["Competitive authoritarianism","Steven Levitsky & Lucan Way","Article 2002, book 2010."],
       ["Network monarchy","Duncan McCargo","*The Pacific Review*, 2005, on Thailand."],
       ["Democracy through strength","Dan Slater & Joseph Wong","*From Development to Democracy*, 2022."],
-      ["Backsliding as executive aggrandisement","Nancy Bermeo","“On Democratic Backsliding”, 2016."],
+      ["Backsliding as executive aggrandizement","Nancy Bermeo","“On Democratic Backsliding”, 2016."],
       ["Money politics and vote brokers in Indonesia","Edward Aspinall & Ward Berenschot","*Democracy for Sale*, 2019."]
     ]},
     {id:"e4u20-l2-x3", type:"mcq", q:"In an imaginary country, elections are held on time and the opposition sometimes wins seats. But state media ignore the opposition, tax cases target its donors and constituency borders favor the ruling party. Which concept fits best?", options:[
@@ -1192,16 +1192,16 @@ ICA.addUnit({
      {t:"Compare Thailand with a regional case on the same index and year, and trace the mechanism", ok:true, why:"Yes. Compare within the region, use comparable evidence, and use process tracing to check that the proposed mechanism operated."},
      {t:"Study Thailand alone in depth, since its many coups reveal the cause without comparison", why:"Depth matters, but the unit’s method compares cases with the same kinds of evidence; one case alone cannot show what made the difference."}]},
    {id:"e4u20-cp04", lesson:"e4u20-l2", level:2, q:"Over several years an elected president packs the courts, uses parliament to extend term limits and pressures the media. There is no coup. Which concept fits best?", options:[
-     {t:"Democratic backsliding by executive aggrandisement", ok:true, why:"Right. Bermeo noted that gradual erosion by elected leaders has become more common than open coups."},
+     {t:"Democratic backsliding by executive aggrandizement", ok:true, why:"Right. Bermeo noted that gradual erosion by elected leaders has become more common than open coups."},
      {t:"Democracy through strength, as Slater and Wong describe it", why:"Slater and Wong’s idea describes regimes that democratize because they are confident, not leaders eroding democracy."},
      {t:"Network monarchy, as McCargo described it", why:"McCargo’s term describes informal palace–military–bureaucracy networks in Thailand."},
      {t:"A People Power revolution", why:"People Power was the 1986 protest movement that removed Marcos, the opposite direction."}]},
    {id:"e4u20-cp05", lesson:"e4u20-l2", level:2, q:"After violent riots and an insurgency, an invented country’s business, bureaucratic and ethnic elites unite behind one strong ruling party. It then governs for decades. Whose argument explains this best?", options:[
      {t:"Huntington’s third wave of democratization after 1974", why:"Huntington described the spread of democracy after 1974, not durable authoritarian rule."},
      {t:"Levitsky and Way’s competitive authoritarianism", why:"That concept describes how incumbents tilt elections, not why elites unite in the first place."},
-     {t:"Bermeo’s democratic backsliding through executive aggrandisement by leaders", why:"Backsliding is erosion of an existing democracy, not elite unity after unrest."},
+     {t:"Bermeo’s democratic backsliding through executive aggrandizement by leaders", why:"Backsliding is erosion of an existing democracy, not elite unity after unrest."},
      {t:"Slater’s *Ordering Power*: unrest makes elites unite behind strong parties", ok:true, why:"Yes. Slater used this argument for Malaysia and Singapore."}]},
-   {id:"e4u20-cp06", lesson:"e4u20-l2", level:3, q:"A student writes: “Singapore proves modernisation theory: it is rich and educated, so it must be a full democracy.” What is the best critique?", options:[
+   {id:"e4u20-cp06", lesson:"e4u20-l2", level:3, q:"A student writes: “Singapore proves modernization theory: it is rich and educated, so it must be a full democracy.” What is the best critique?", options:[
      {t:"Singapore is still a poor country, so modernization theory simply does not apply to it", why:"Singapore is one of the region’s richest societies, which is why it is a puzzle."},
      {t:"Singapore has had several changes of ruling party since independence", why:"One party has governed since 1959."},
      {t:"It is a puzzle for the theory: rich and educated, yet no change of ruling party", ok:true, why:"Right. The lesson presents it against modernization theory’s expectation, and reports both readings."},
@@ -1231,7 +1231,7 @@ ICA.addUnit({
      {t:"As the norm bending once again because ruling elites’ interests changed", ok:true, why:"Yes. Jones (2012) argues non-interference was always applied selectively to protect ruling elites, so it bends when their interests change. The lesson gives his general argument; here you apply it to the Myanmar case."},
      {t:"As a decision taken by majority vote under the Charter’s suspension rule", why:"The Charter has no rule for suspension; decisions rest on consultation and consensus."},
      {t:"As a constructivist sign that consensus builds trust among members", why:"That is the constructivist reading of ASEAN, which Jones criticizes."}]},
-   {id:"e4u20-cp12", lesson:"e4u20-l5", level:2, q:"Mei analyses a popular Filipino TV drama only by summarizing its plot. Using the lesson’s four questions, what should she add?", options:[
+   {id:"e4u20-cp12", lesson:"e4u20-l5", level:2, q:"Mei analyzes a popular Filipino TV drama only by summarizing its plot. Using the lesson’s four questions, what should she add?", options:[
      {t:"A ranking of which country in the region makes the best TV dramas", why:"Ranking is not analysis, and the lesson does not ask for it."},
      {t:"Proof that the drama is typical of a single “Asian culture”", why:"The unit warns against essentializing claims about a single regional culture."},
      {t:"Only the viewing figures, since audience size alone shows what a drama means", why:"Audience size is part of one question, but it leaves out who made it, what it says and how it is read."},
@@ -1296,7 +1296,7 @@ ICA.addUnit({
      {t:"A democracy with very competitive, closely fought parties", why:"The concept describes unfair, not just close, competition."},
      {t:"A monarchy with an elected parliament", why:"That describes constitutional monarchy, which may or may not be democratic."}]},
    {id:"e4u20-q12", lesson:"e4u20-l2", level:2, q:"According to Bermeo (2016), how does democratic backsliding now most often happen?", options:[
-     {t:"Gradually, through executive aggrandisement by elected leaders", ok:true, why:"Right: open coups have become rarer than slow erosion."},
+     {t:"Gradually, through executive aggrandizement by elected leaders", ok:true, why:"Right: open coups have become rarer than slow erosion."},
      {t:"Mainly through foreign invasion", why:"Bermeo focuses on domestic processes."},
      {t:"Only through military coups", why:"She argued coups had become less common than gradual erosion."},
      {t:"Through referendums that abolish parliament", why:"That is not her main finding."}]},

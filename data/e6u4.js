@@ -74,8 +74,8 @@ ICA.addUnit({
    ],
    try:[
     M("e6u4-l1-x1","Which statement about General American (GA) is the most accurate?",1,[
-      ["GA is the accent of people in the state of Ohio.","GA is not tied to one state, and speakers in Ohio have regional features too."],
-      ["GA is a label for accents without strongly marked regional features, and it is used as a reference accent.","Right. Wells (1982) described it mostly by what it lacks."],
+      ["GA is the accent of the people who live in the state of Ohio, in the Midwest.","GA is not tied to one state, and speakers in Ohio have regional features too."],
+      ["GA is a reference label for accents without strong regional features.","Right. Wells (1982) described it mostly by what it lacks."],
       ["GA is the only correct American accent.","No accent is more correct than another."],
       ["GA is a form of American grammar.","GA is an accent. Grammar is a separate matter."]
     ]),
@@ -215,8 +215,8 @@ ICA.addUnit({
     {id:"e6u4-l2-x6", type:"number", q:"Read these four standard-English sentences: (1) She is tired. (2) Yes, she is. (3) They are ready. (4) I know where it is. In how many of them can *is* or *are* be contracted, so that Labov’s rule allows deletion in AAE?", answer:2, tol:0, unit:"sentences", why:"Sentences 1 and 3 can be contracted (*She’s tired*, *They’re ready*). In sentences 2 and 4, the verb is stressed at the end, so contraction is not possible. The answer is 2.", wrongs:[{v:4, tol:0, why:"This counts all four. A verb at the end of a sentence or clause cannot be contracted."},{v:1, tol:0, why:"You found one. Check sentence 3: *They’re ready* is possible."}], hint2:"Ask: can the verb be written as ’s or ’re? Which verbs are at the end?"},
     M("e6u4-l2-x7","A classmate reads *He be at the store* and says, “That is wrong, because *be* does not agree with *he*.” Which reply is the best?",1,[
       ["“You are right. It is a mistake.”","This judges AAE by the rules of another variety."],
-      ["“In AAE, *be* here marks a habit, as in *He is at the store regularly*. It follows its own rule. Agreement is a rule of standard English, and not of every variety.”","Right. It describes the feature and names the system that it belongs to."],
-      ["“It means that he will go to the store tomorrow.”","This is not the meaning. Habitual *be* is about repeated events."],
+      ["“In AAE, *be* here marks a habit, and it follows its own rule.”","Right. It means something like *He is at the store regularly*. Agreement is a rule of standard English, and not of every variety. The reply describes the feature and names the system that it belongs to."],
+      ["“It means that he will go to the store tomorrow, so it is a future form.”","This is not the meaning. Habitual *be* is about repeated events."],
       ["“Nobody says that.”","Many speakers use habitual *be* in AAE."]
     ]),
     {id:"e6u4-l2-x8", type:"explain", q:"A friend says, “African American English is just slang.” Explain, in your own words, two facts that show it is more than that.", size:"3–5 sentences", prompt:"AAE is more than slang because …", hint:"Think about habitual be and about Labov’s rule for the copula.", points:["Says AAE has regular grammatical features such as habitual be","Explains that habitual be marks a regular action and differs from the plain form","Mentions Labov’s link between contraction and deletion","Says AAE is a variety with its own system and is not slang"], model:"Slang is a set of informal words. AAE also has grammar. For example, habitual *be* marks a regular action, as in *She be working*, and *She working* means that she is working now. Labov showed that AAE leaves out *is* and *are* only where standard English can contract them, so the pattern follows a rule. These facts show a system, which is more than slang."}
@@ -293,8 +293,8 @@ ICA.addUnit({
     M("e6u4-l3-x1","Which statement about Canadian raising is the most accurate?",2,[
       ["It makes *about* sound like *boot*.","The vowel is still a diphthong, and this is a stereotype."],
       ["It applies to every vowel in the language.","It affects two diphthongs, /aɪ/ and /aʊ/."],
-      ["It raises the start of /aɪ/ and /aʊ/ before voiceless consonants, as in *write* and *house* (noun).","Right. Before voiced consonants, the start is lower."],
-      ["It happens only in Canada, and in no other place.","Raising is also reported in parts of the northern US."]
+      ["It raises the start of /aɪ/ and /aʊ/ before voiceless consonants.","Right. Examples are *write* and *house* (the noun). Before voiced consonants, the start is lower."],
+      ["It happens only in Canada, and in no other place where English is spoken.","Raising is also reported in parts of the northern US."]
     ]),
     {id:"e6u4-l3-x2", type:"sort", q:"In a typical Canadian accent, does the vowel in each word have a raised start?", buckets:["Raised start (before a voiceless sound)","Lower start (before a voiced sound or at the end)"], items:[
       {t:"write", b:0, why:"The vowel is before /t/, which is voiceless."},
@@ -521,8 +521,8 @@ ICA.addUnit({
    try:[
     M("e6u4-l5-x1","Which of these is the most careful claim about a recording?",2,[
       ["“South Africans have the best accent.”","This ranks accents, and *best* has no meaning for an accent."],
-      ["“Everyone from Cape Town is non-rhotic.”","One speaker cannot show this, and speakers vary."],
-      ["“I did not hear an *r* in *store* from this speaker from Sydney. That matches the typical pattern in Australia, but one speaker is one person.”","Right. It reports what the listener heard, compares it with the typical pattern and adds a limit."],
+      ["“Everyone from Cape Town is non-rhotic, because this Cape Town speaker is non-rhotic.”","One speaker cannot show this, and speakers vary."],
+      ["“This Sydney speaker had no *r* in *store*, as is typical. One speaker is one person.”","Right. The listener heard no *r*, which matches the typical pattern in Australia. The claim reports what the listener heard, compares it with the typical pattern and adds a limit."],
       ["“The Boston speaker has a lazy accent.”","*Lazy* is a judgment. It does not describe a sound."]
     ]),
     {id:"e6u4-l5-x2", type:"sort", q:"Sort each variety or place by the typical pattern for the *r* after a vowel.", buckets:["Usually rhotic","Usually non-rhotic"], items:[
@@ -554,8 +554,8 @@ ICA.addUnit({
     {id:"e6u4-l5-x6", type:"number", q:"This unit has 14 speakers. Three are from South Africa, two from Canada, two from Australia and two from New Zealand. The rest are from the United States. How many speakers are from the United States?", answer:5, tol:0, unit:"speakers", why:"3 + 2 + 2 + 2 = 9 speakers are from outside the US. 14 − 9 = 5.", wrongs:[{v:9, tol:0, why:"This is the number of speakers from outside the United States."},{v:4, tol:0, why:"You may have counted one speaker too many outside the US. Add 3 + 2 + 2 + 2 carefully."}], hint2:"Add the four other groups, and subtract from 14."},
     M("e6u4-l5-x7","Listen to this speaker from Cape Town, and listen for the *r* in *store* and *her*. Whatever you hear, which statement is the most careful way to report it?",1,[
       ["Cape Town speakers are all non-rhotic.","One speaker cannot show this, and the typical pattern has exceptions."],
-      ["If this speaker does not pronounce the *r* in *store* and *her*, that matches the typical pattern in descriptions of White South African English and Cape Flats English. It describes one speaker only, and the archive does not say which variety this speaker uses.","Right. It describes what is heard, compares it with a typical pattern and adds limits."],
-      ["This speaker is hard to understand, so South African English is hard to understand.","Difficulty depends on the listener’s experience too. One listener’s difficulty is not a fact about a variety."],
+      ["If this speaker has no *r*, that matches a typical South African pattern, for one speaker only.","Right. A missing *r* matches descriptions of White South African English and Cape Flats English. The claim describes one speaker only, and the archive does not say which variety this speaker uses. It compares what is heard with a typical pattern and adds limits."],
+      ["This speaker is hard to understand, so South African English must be hard for everyone to understand.","Difficulty depends on the listener’s experience too. One listener’s difficulty is not a fact about a variety."],
       ["This speaker is a speaker of Black South African English.","The archive gives no ethnicity or variety, so this is a guess."]
     ], {listen:"e6u4-l5-a11", hint:"Listen more than once. The right answer does not depend on what this speaker does. Choose the claim that stays within the evidence. If you hear a weak *r* or a strong one, that is a good observation too."}),
     {id:"e6u4-l5-x8", type:"explain", q:"Mariya Seto, a student of English interpreting, hears a South African visitor say, “I’ll call you just now, and then we’ll go to the braai.” Describe how she can interpret well and respectfully.", size:"4–6 sentences", prompt:"Mariya could start by …", hint:"Think about *just now*, *braai*, checking with the speaker, and not assuming that a different use is a mistake.", points:["Says she should not assume that just now means right now","Explains that just now usually means in a little while, and braai means a barbecue","Says she can check with the speaker","Treats the usage as a regular feature of South African English"], model:"Mariya could start by remembering that *just now* in South African English usually means “in a little while”, and not “right now”. She can also remember that *braai* is a barbecue, from Afrikaans. If she is not sure, she can check with the speaker, for example by asking, “Do you mean later today?” She should treat these words as regular features of South African English, and not as mistakes. A clear check is more useful than a guess."}
@@ -584,8 +584,8 @@ ICA.addUnit({
   checkpoint:["e6u4-q03","e6u4-q08","e6u4-q12","e6u4-q16","e6u4-q21","e6u4-q25","e6u4-q30","e6u4-q34","e6u4-q38","e6u4-q41","e6u4-q44","e6u4-q45"],
   cpBank:[
    Q("e6u4-cp01","e6u4-l1",1,"Which statement about rhoticity in the US is the most accurate?",0,[
-     ["Most American accents are rhotic, and a few older regional accents are not.","Right. GA is rhotic, and traditional New York and Boston speech was not."],
-     ["All American accents are non-rhotic.","Most are rhotic."],
+     ["Most American accents are rhotic, with a few exceptions.","Right. A few older regional accents are not rhotic. GA is rhotic, and traditional New York and Boston speech was not."],
+     ["All American accents are non-rhotic, as in the south of England.","Most are rhotic."],
      ["Rhoticity is a feature of grammar.","It is a feature of pronunciation."],
      ["Only the South is rhotic.","Rhoticity is found across most of the country."]]),
    Q("e6u4-cp02","e6u4-l1",2,"Ana hears a speaker say *writer* and *rider* with the same consonant in the middle. Which feature explains this?",2,[
@@ -595,9 +595,9 @@ ICA.addUnit({
      ["Rhoticity","This is about the *r* after a vowel."]]),
    Q("e6u4-cp03","e6u4-l1",3,"A student listens to one speaker from Brooklyn and writes, “I heard an *r* in *store*, so New Yorkers are rhotic.” What is wrong with the claim?",1,[
      ["Nothing is wrong.","The claim goes beyond the evidence."],
-     ["One speaker cannot show a pattern for all New Yorkers, and speech there varies by age, neighborhood and style.","Right. Labov (1966) showed that the *r* varies in regular ways."],
+     ["One speaker cannot show a pattern for all New Yorkers.","Right. Speech there varies by age, neighborhood and style. Labov (1966) showed that the *r* varies in regular ways."],
      ["The speaker must be from Boston.","Nothing in the claim suggests this. The problem is the jump from one speaker to a whole city."],
-     ["New York accents have no *r* in any word.","The pattern is variable, not absent."]]),
+     ["New York accents have no *r* in any word, so the speaker misheard.","The pattern is variable, not absent."]]),
    Q("e6u4-cp04","e6u4-l2",1,"Which sentence uses copula absence in African American English?",3,[
      ["She be working every day.","That is habitual *be*, a different feature."],
      ["She has been working.","This is an ordinary perfect form."],
@@ -605,14 +605,14 @@ ICA.addUnit({
      ["She working now.","Right. The *is* is left out, as in *She’s working*."]]),
    Q("e6u4-cp05","e6u4-l2",2,"What do the sentences *She be tired* and *She tired* show about AAE?",1,[
      ["They mean the same thing.","The first marks a regular state. The second says that she is tired now."],
-     ["They mark a difference between a regular state and a state at this moment.","Right. Standard English usually needs extra words to show this."],
+     ["One marks a regular state, and one a state now.","Right. Standard English usually needs extra words to show this."],
      ["Both are mistakes.","Both are regular forms in AAE."],
-     ["Only the second is used in AAE.","Both are used."]]),
+     ["Only the second is used in AAE, and the first is a mistake.","Both are used."]]),
    Q("e6u4-cp06","e6u4-l2",3,"Oluwaseun reads that a school board once proposed to use students’ home speech in teaching Standard English. Which summary is the most neutral and accurate?",2,[
      ["The board wanted to stop teaching Standard English.","The stated aim was to help students to learn it."],
      ["Linguists all agreed with every detail of the plan.","The statement from linguists supported the use of home varieties in teaching, and it did not decide every detail."],
-     ["The board proposed to recognize students’ home speech and use it to help teach Standard English. The debate was heated, and the linguists’ society said such varieties are systematic.","Right. It states what was proposed and what linguists said."],
-     ["The board wanted to replace English with another language.","This is not what the resolution proposed."]]),
+     ["It proposed using home speech to help teach Standard English.","Right. The debate was heated, and the linguists’ society said such varieties are systematic. The summary states what was proposed."],
+     ["The board wanted to replace English in school with another language.","This is not what the resolution proposed."]]),
    Q("e6u4-cp07","e6u4-l3",1,"Which spelling set is typical in Canadian dictionaries?",0,[
      ["*colour*, *centre* and *realize*","Right. It is a mix of British and US forms."],
      ["*color*, *center* and *realise*","This mixes the US forms with a British *-ise*."],
@@ -630,19 +630,19 @@ ICA.addUnit({
      ["Old, middle, new","These are not the names from the study."]]),
    Q("e6u4-cp10","e6u4-l4",2,"Which statement about New Zealand English is the most accurate?",1,[
      ["The *kit* vowel is the same as in GA.","In New Zealand English it is central."],
-     ["The *kit* vowel is central, and a few speakers in the far south pronounce the *r* after a vowel.","Right. Typical New Zealand English is non-rhotic, with exceptions in the south."],
+     ["The *kit* vowel is central, and a few southern speakers are rhotic.","Right. Typical New Zealand English is non-rhotic, with exceptions in the south."],
      ["New Zealand English is rhotic everywhere.","It is typically non-rhotic."],
-     ["New Zealand English has no words from te reo Māori.","Many are in everyday use."]]),
+     ["New Zealand English has no words at all from te reo Māori in everyday use.","Many are in everyday use."]]),
    Q("e6u4-cp11","e6u4-l5",2,"Which statement about official languages in South Africa is correct?",0,[
-     ["There are 12, after South African Sign Language was added in 2023.","Right. There were 11 before."],
+     ["There are 12 since 2023.","Right. South African Sign Language was added in 2023. There were 11 before."],
      ["There is only one, English.","South Africa has many official languages."],
      ["There are two, English and Afrikaans.","This was true for most of the 20th century."],
      ["There are 11, and the number has never changed.","It changed in 2023."]]),
    Q("e6u4-cp12","e6u4-l5",3,"Kenji hears a recording of a speaker from Cape Town and says, “This is Cape Flats English.” What is the best response?",3,[
      ["“Yes, all Cape Town speakers use it.”","This overgeneralizes about the city."],
-     ["“No, it must be Black South African English.”","This is another guess about a person."],
+     ["“No, it must be Black South African English, from the way it sounds.”","This is another guess about a person."],
      ["“It is not English at all.”","It is English, and all varieties here are full systems."],
-     ["“The archive gives only the place and age, so we cannot name the variety. We can describe the sounds.”","Right. It stays within the evidence."]])
+     ["“We cannot name the variety, but we can describe the sounds.”","Right. The archive gives only the place and age. The reply stays within the evidence."]])
   ],
   codex:[
    {id:"we-american-english", title:"American English: General American and regional accents", aka:["General American","GA","American accents"], tags:["world englishes","north america"],
@@ -840,9 +840,9 @@ ICA.addUnit({
      ["*center* and *centre*","Right. The US spelling is first."],
      ["*defence* and *defense*","This gives the British spelling first."]]),
    Q("e6u4-q07","e6u4-l1",2,"Which description matches the typical Southern pattern for the vowel in *ride*?",0,[
-     ["A single long vowel [aː], especially before voiced sounds and at the end of a word","Right. Many Southern accents have this, and speakers vary."],
+     ["A single long vowel [aː], often before voiced sounds","Right. It is found especially before voiced sounds and at the end of a word. Many Southern accents have this, and speakers vary."],
      ["A vowel that is always shorter than in *rid*","This is not the pattern."],
-     ["A vowel that starts higher before voiceless sounds","That describes Canadian raising."],
+     ["A vowel that starts higher before voiceless sounds, as in *write*","That describes Canadian raising."],
      ["The same vowel as in *boot*","This is not the pattern."]]),
    Q("e6u4-q08","e6u4-l1",2,"What did Labov (1966) find in the New York department stores?",1,[
      ["Salespeople in every store pronounced the *r* in the same way.","The rate differed by store."],
@@ -852,8 +852,8 @@ ICA.addUnit({
    Q("e6u4-q09","e6u4-l1",3,"Priya listens to one older speaker from Boston and says, “I heard an *r* in *store*, so Boston English is rhotic.” What is wrong with this claim?",2,[
      ["Nothing is wrong.","The claim goes beyond the evidence."],
      ["The speaker must be from New York.","The place is given in the archive."],
-     ["One speaker cannot show a whole city. Traditional Boston speech was non-rhotic, and younger speakers are more often rhotic.","Right. A careful claim names one speaker, a typical pattern and a limit."],
-     ["Boston speakers never pronounce the *r*.","The pattern is more varied."]]),
+     ["One speaker cannot show a whole city, and Boston speech varies.","Right. Traditional Boston speech was non-rhotic, and younger speakers are more often rhotic. A careful claim names one speaker, a typical pattern and a limit."],
+     ["Boston speakers never pronounce the *r*, so the speaker cannot be from Boston.","The pattern is more varied."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u4-q10","e6u4-l2",1,"What does habitual *be* mean in *She be working*?",3,[
      ["She is working right now.","That would be *She working*."],
@@ -871,14 +871,14 @@ ICA.addUnit({
      ["They are ready.","*They’re ready* is possible."],
      ["Who is there?","*Who’s there?* is possible."]]),
    Q("e6u4-q13","e6u4-l2",1,"Why does Lesson 2 have no recordings?",2,[
-     ["The varieties have no rules, so a recording would not help.","They have rules, as the lesson shows."],
+     ["The varieties have no rules, so a recording would not help learners at all.","They have rules, as the lesson shows."],
      ["The recordings were too long.","Length is not the reason."],
-     ["The archive gives no ethnicity, so a clip could not be labeled as one of these varieties without guessing.","Right. A label for a real person should rest on evidence."],
+     ["The archive gives no ethnicity, so any label would be a guess.","Right. A clip could not be labeled as one of these varieties without guessing, and a label for a real person should rest on evidence."],
      ["The varieties are not spoken today.","Many people speak them today."]]),
    Q("e6u4-q14","e6u4-l2",2,"Which sentence describes the Oakland resolution (1996) in the most neutral way?",1,[
      ["It was a plan to stop teaching English.","The stated aim was to help students learn Standard English."],
-     ["It proposed to recognize students’ home speech and to use it to help teach Standard English, and it led to a national debate.","Right. It states what was proposed and what followed."],
-     ["It was supported by every linguist on every detail.","The linguists’ society supported using home varieties in teaching. It did not endorse every detail."],
+     ["It proposed using students’ home speech to help teach Standard English.","Right. It states what was proposed. The resolution then led to a national debate."],
+     ["It was supported by every linguist on every detail, and nobody at all objected.","The linguists’ society supported using home varieties in teaching. It did not endorse every detail."],
      ["It was only about spelling.","It was about speech and teaching."]]),
    Q("e6u4-q15","e6u4-l2",1,"How do linguists describe Chicano English?",0,[
      ["A native variety of English, and not learner English","Right. Many speakers learned English as a first language."],
@@ -892,19 +892,19 @@ ICA.addUnit({
      ["It follows grammatical rules and takes skill in both languages.","Right. It is a regular skill."]]),
    Q("e6u4-q17","e6u4-l2",3,"A teacher says, “*She be working* is bad grammar.” Which reply is the best?",2,[
      ["“Yes. It is a mistake for *is*.”","It is not a mistake for *is*. It has its own meaning."],
-     ["“It means that she will work later.”","It is about regular action."],
-     ["“In AAE, *be* marks a regular action. It follows its own rule, and agreement is a rule of standard English.”","Right. It describes the feature and the system it belongs to."],
+     ["“It means that she will work later, so it is a future form.”","It is about regular action."],
+     ["“In AAE, *be* marks a regular action, by its own rule.”","Right. Agreement is a rule of standard English. The reply describes the feature and the system it belongs to."],
      ["“Nobody says it.”","Many speakers use it."]]),
    Q("e6u4-q18","e6u4-l2",3,"Tomás’s classmate says, “Chicano English is just English that was learned wrongly.” What is the best response?",1,[
-     ["“Yes, speakers should learn standard English.”","This repeats the judgment."],
-     ["“Researchers describe it as a native variety with its own features. Many speakers learned English first.”","Right. It is a variety, and not a learner mistake."],
+     ["“Yes, and its speakers should learn standard English and stop using it.”","This repeats the judgment."],
+     ["“Researchers describe it as a native variety with its own features.”","Right. Many speakers learned English first. It is a variety, and not a learner mistake."],
      ["“It is Spanish, not English.”","It is a variety of English."],
      ["“It has no rules.”","It has patterns, like every variety."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u4-q19","e6u4-l3",1,"Which statement about Canadian spelling is the most accurate?",1,[
      ["It is the same as US spelling in every word.","Canadian dictionaries use *colour* and *centre*."],
-     ["Canadian dictionaries mix British and US forms, for example *colour* and *centre* with *-ize* and *tire*.","Right. Everyday usage varies."],
-     ["It is the same as British spelling in every word.","*-ize* and *tire* follow US forms."],
+     ["Canadian dictionaries mix British and US forms.","Right. For example, they use *colour* and *centre* with *-ize* and *tire*. Everyday usage varies."],
+     ["It is the same as British spelling in every word, including *tyre*.","*-ize* and *tire* follow US forms."],
      ["Canadians have no standard spelling.","Dictionaries and style guides give a standard."]]),
    Q("e6u4-q20","e6u4-l3",1,"What do most Canadians call the letter z?",2,[
      ["*zee*","This is the US form."],
@@ -923,8 +923,8 @@ ICA.addUnit({
      ["Chambers, 1973","Right. J. K. Chambers used the name in 1973."]]),
    Q("e6u4-q23","e6u4-l3",2,"What does research say about the stereotype that Canadians say *about* with the vowel of *boot*?",1,[
      ["It is correct.","The vowel still glides."],
-     ["It is not what research finds. The vowel is still a diphthong, and it starts higher than in much of the US.","Right. This is Canadian raising."],
-     ["It is correct, but only in Newfoundland.","The lesson describes Newfoundland English as different, but not in this way. The stereotype is not what research finds."],
+     ["Research does not support it, because the vowel still glides.","Right. The vowel is still a diphthong, and it starts higher than in much of the US. This is Canadian raising."],
+     ["It is correct, but only in Newfoundland and in other parts of the east.","The lesson describes Newfoundland English as different, but not in this way. The stereotype is not what research finds."],
      ["It is correct for older speakers only.","Research does not report this."]]),
    Q("e6u4-q24","e6u4-l3",2,"What does the Canadian Shift involve?",2,[
      ["A change in the spelling of Canadian words","It is a change in sounds."],
@@ -932,20 +932,20 @@ ICA.addUnit({
      ["The short front vowels, especially *trap*, moving lower and further back","Right. It was described by Clarke, Elms and Youssef (1995)."],
      ["A change of the Canadian flag","It has nothing to do with this subject."]]),
    Q("e6u4-q25","e6u4-l3",2,"Which sentence describes *eh* in Canadian English accurately?",0,[
-     ["It is a discourse marker with several uses, such as asking for agreement.","Right. Its use varies by speaker and situation."],
-     ["It is used at the end of every sentence.","Use varies, and many speakers use it rarely."],
+     ["It is a discourse marker with several uses.","Right. One use is asking for agreement. Its use varies by speaker and situation."],
+     ["It is used at the end of every sentence by every Canadian.","Use varies, and many speakers use it rarely."],
      ["It is found only in Canada.","Similar words exist in other varieties."],
      ["It is a sign of poor grammar.","It is a regular feature of speech."]]),
    Q("e6u4-q26","e6u4-l3",3,"Mei hears one speaker from Toronto and writes, “This is how all Canadians speak.” What is the best response?",1,[
-     ["“Yes. Canada has one accent.”","Canada has many varieties."],
-     ["“One speaker is one person. Newfoundland, Quebec and other places differ, so say what this speaker does and what is typical.”","Right. It adds a limit."],
+     ["“Yes. Canada has one accent, and Toronto is a good example of it.”","Canada has many varieties."],
+     ["“One speaker is one person, and Canada has many varieties.”","Right. Newfoundland, Quebec and other places differ, so say what this speaker does and what is typical. The reply adds a limit."],
      ["“Toronto speakers have no accent.”","Every speaker has an accent."],
      ["“Only Vancouver speakers count.”","No place stands for the whole country."]]),
    Q("e6u4-q27","e6u4-l3",3,"Hana reads a story from Newfoundland in which a character says *I’m after eating*. What does this suggest?",3,[
      ["The author made a mistake.","It is a regular structure."],
      ["All Canadians say it.","It is a feature of some regional varieties."],
-     ["The character is learning English.","The structure is a native feature."],
-     ["Newfoundland English shares a feature with Irish English, which fits the settlement history.","Right. The *after*-perfect is documented in both."]]),
+     ["The character is learning English and translating from another language.","The structure is a native feature."],
+     ["It shares a feature with Irish English, which fits the history.","Right. Many settlers of Newfoundland came from Ireland, and the *after*-perfect is documented in both varieties."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u4-q28","e6u4-l4",1,"When did British colonization begin at Sydney?",1,[
      ["1688","This is too early."],
@@ -959,8 +959,8 @@ ICA.addUnit({
      ["Formal, informal and slang","These are not the labels."]]),
    Q("e6u4-q30","e6u4-l4",2,"Which statement about the high rising terminal is accurate?",2,[
      ["It is found only in Australia.","It is reported in many varieties."],
-     ["It always means that the speaker is unsure.","Studies show several uses, and doubt is not the usual one."],
-     ["It is a rise at the end of a statement that often checks that the listener is following.","Right. Warren (2016) lists several uses."],
+     ["It always means that the speaker is unsure of what he or she says.","Studies show several uses, and doubt is not the usual one."],
+     ["It is a rise that often checks that the listener is following.","Right. Warren (2016) lists several uses."],
      ["It is a mistake that teachers should correct.","It is a regular feature."]]),
    Q("e6u4-q31","e6u4-l4",1,"Which description of the *kit* vowel is typical for New Zealand English?",3,[
      ["It is a long back vowel.","This is not the pattern."],
@@ -979,19 +979,19 @@ ICA.addUnit({
      ["*kia ora*","This is a te reo Māori greeting."]]),
    Q("e6u4-q34","e6u4-l4",2,"Why is there no clip of Aboriginal English in this unit?",2,[
      ["Aboriginal English is not a real variety.","It is a real variety with its own features."],
-     ["It is the same as every other variety.","It differs from other Australian English."],
-     ["The archive records no ethnicity, so a clip could not be labeled as this variety without guessing.","Right. The label must rest on evidence."],
+     ["It is the same as every other variety in Australia, so it needs no clip.","It differs from other Australian English."],
+     ["The archive records no ethnicity, so any label would be a guess.","Right. A clip could not be labeled as this variety without guessing, and a label must rest on evidence."],
      ["No Aboriginal people speak English.","Many speak English, and some use Aboriginal English."]]),
    Q("e6u4-q35","e6u4-l4",3,"Fatima hears a young Australian speaker end each statement with a rise and says, “She is always unsure.” What is the best response?",1,[
      ["“Yes. A rise always means doubt.”","Studies do not support this as a general rule."],
-     ["“The rise has several uses, such as checking that the listener follows, and it is found in many varieties. It does not usually mean doubt.”","Right. It uses what research says."],
-     ["“Young speakers should stop doing it.”","This is a judgment and not a description."],
+     ["“The rise has several uses, and it does not usually mean doubt.”","Right. One use is checking that the listener follows, and the rise is found in many varieties. The reply uses what research says."],
+     ["“Young speakers should stop doing it, because it makes them sound unsure.”","This is a judgment and not a description."],
      ["“It means that she is lying.”","There is no evidence for this."]]),
    Q("e6u4-q36","e6u4-l4",3,"A student asks Toby, who is from Australia, whether all Australians speak broad Australian English. Which reply is the most accurate?",3,[
      ["“Yes. Broad is the only kind.”","The scale has three points."],
-     ["“No. Only the cultivated form is real.”","No form is more real than another."],
+     ["“No. Only the cultivated form is real Australian English, and the rest are not.”","No form is more real than another."],
      ["“Yes, and general speakers are wrong.”","General is not wrong."],
-     ["“No. The scale has three points, and the general form is the one that most speakers use, with each speaker moving along the scale.”","Right. This fits Mitchell and Delbridge (1965)."]]),
+     ["“No. Most speakers use the general form, and people move along the scale.”","Right. This fits Mitchell and Delbridge (1965)."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u4-q37","e6u4-l5",1,"What does *robot* mean in South African English?",2,[
      ["A machine in a factory","This is the general meaning, not the South African one."],
@@ -1020,24 +1020,24 @@ ICA.addUnit({
      ["Dublin","Most accents in Ireland are rhotic."]]),
    Q("e6u4-q42","e6u4-l5",2,"Which statement about the BATH vowel is the most accurate?",1,[
      ["It is long in all of the US.","The US has a short vowel."],
-     ["It is typically short in the US and Canada, and long in southern England and in many White South African accents.","Right. In Australia, *ask* and *bath* are long, and words such as *dance* vary by region."],
-     ["It is the same in every variety in this unit.","The varieties differ."],
+     ["It is typically short in the US and Canada, and long in southern England.","Right. It is also long in many White South African accents. In Australia, *ask* and *bath* are long, and words such as *dance* vary by region."],
+     ["It is the same in every variety in this unit, because they all come from England.","The varieties differ."],
      ["It is short in southern England.","Southern England has the long vowel."]]),
    Q("e6u4-q43","e6u4-l5",2,"Why must the racial labels in research on South African English be used with care?",3,[
      ["They are new words.","They come from the history of apartheid."],
-     ["They are the names of languages.","They are not language names."],
+     ["They are the names of languages, and every speaker uses only one of them.","They are not language names."],
      ["They are never used by researchers.","Researchers have used them."],
-     ["They come from the history of apartheid, and they are not sharp. A variety is a set of features, and not a type of person.","Right. Use the words that a person uses about themselves."]]),
+     ["They come from apartheid history, and they are not sharp.","Right. A variety is a set of features, and not a type of person. Use the words that a person uses about themselves."]]),
    Q("e6u4-q44","e6u4-l5",3,"Mariya, a student of English interpreting, hears a classmate say, “South African English is too hard to understand.” What is the best response?",2,[
      ["“You are right. It is hard for everyone.”","Difficulty depends on the listener’s experience."],
      ["“Do not listen to it again.”","Repeated listening helps."],
-     ["“It was hard for you this time. Listen for the message first, then for one feature, and check words such as *robot* with the speaker.”","Right. It places the difficulty with the listener’s experience and gives a plan."],
-     ["“South Africans should change their English.”","Nobody needs to change an accent so that a listener can follow it."]]),
+     ["“It was hard for you this time. Listen again, and check words with the speaker.”","Right. Listen for the message first, then for one feature, and check words such as *robot*. The reply places the difficulty with the listener’s experience and gives a plan."],
+     ["“South Africans should change their English so that visitors can understand them.”","Nobody needs to change an accent so that a listener can follow it."]]),
    Q("e6u4-q45","e6u4-l5",3,"A classmate listens to an Auckland speaker and a Sydney speaker and says, “Both are non-rhotic, so the accents are the same.” What is wrong?",0,[
-     ["One feature never defines an accent. The two varieties differ in other features, such as the *kit* vowel, and one speaker is one person.","Right. Two accents can share one feature and differ in others."],
+     ["One feature never defines an accent, and these two differ in others.","Right. For example, they differ in the *kit* vowel, and one speaker is one person. Two accents can share one feature and differ in others."],
      ["Nothing is wrong.","The conclusion goes beyond the evidence."],
      ["Both speakers must be rhotic.","The typical pattern for both is non-rhotic."],
-     ["The two speakers are from the same city.","They are from different places."]])
+     ["The two speakers are from the same city, so they cannot be compared at all.","They are from different places."]])
   ]
 });
 })();

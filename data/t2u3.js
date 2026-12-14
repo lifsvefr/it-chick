@@ -96,7 +96,7 @@ ICA.addUnit({
         "Read the HTML box by tapping **HTML (given)**. It has an `h1` that says Café Lumen, a paragraph and a list.",
         "Tap **CSS**. Delete the comment line `/* your CSS here */` or leave it: the browser ignores it either way (Lesson 3 explains comments).",
         "Write a rule for `h1` that sets `color` to `#8b3a3a`. Use the same shape as before: selector, `{`, the declaration, `}`.",
-        "In the Preview, Café Lumen should turn brick red. Press **Check**. You should see a ✓ message and two green ticks."
+        "In the Preview, Café Lumen should turn brick red. Press **Check**. You should see a ✓ message and two green check marks."
       ]},
       {lab:"wl-color", t:"Challenge: Color a heading"}
     ]},
@@ -211,7 +211,7 @@ ICA.addUnit({
         "Open the challenge **Style one thing with a class** (link below).",
         "Tap **HTML (given)** and find the paragraph with `class=\"note\"`. Then tap **CSS**.",
         "Write one rule with the selector `.note` and two declarations: `background-color: #fff6d5;` and `font-style: italic;`.",
-        "In the Preview, only **Open daily, 8 to 4.** should be italic on pale yellow. Press **Check**: you should see four green ticks."
+        "In the Preview, only **Open daily, 8 to 4.** should be italic on pale yellow. Press **Check**: you should see four green check marks."
       ]},
       {lab:"wl-class", t:"Challenge: Style one thing with a class"}
     ]},
@@ -410,7 +410,7 @@ ICA.addUnit({
         "Open the challenge **Fix it: three CSS typos** (link below). Its CSS has three mistakes: a British spelling, a missing semicolon and a missing closing brace.",
         "Before you change anything, press **Check** and read the line checker’s three messages.",
         "Fix each mistake. The Preview should show a dark green heading, a light gray border with space inside it around the note, and bold menu items.",
-        "Press **Check** again. You should see a ✓ message and four green ticks."
+        "Press **Check** again. You should see a ✓ message and four green check marks."
       ]},
       {lab:"wl-fix-css", t:"Challenge: Fix it: three CSS typos"}
     ]},
@@ -466,7 +466,7 @@ ICA.addUnit({
     ]},
     {id:"t2u3-l1-x8", type:"explain", q:"A club’s website has 30 pages. Explain why keeping its CSS in one linked `.css` file is better than putting `style` attributes on the elements of each page.", after:0, hint:"What happens when the club wants to change its main color?", model:"A linked stylesheet keeps the look separate from the HTML, so one file can style every page. To change the club’s colors, you edit one rule in one file, and all 30 pages update. Inline `style` attributes affect one element each and are mixed into the HTML. So the same change means hunting through every page. They are also hard to override from a stylesheet. A linked file also loads faster on later pages, because the browser reuses its cached copy.", points:["Says one linked file can style every page", "Says a site-wide change means editing one file", "Says inline styles affect one element and must be changed page by page", "Mentions inline styles being hard to override or the cache benefit"]}
    ],
-   apply:{intro:"The first task works on a phone. The second needs a computer and shows how real sites keep their CSS; it is optional.", tasks:[
+   apply:{intro:"The second task needs a computer and shows how real sites keep their CSS. It is optional.", tasks:[
      {t:"Break it on purpose", how:["On your Blank page, in the **CSS** tab, write a rule with four declarations for an `h1` or a `p`, and check that all four work.","Remove one semicolon in the middle. Which declarations stop working?","Put it back, then misspell a property (`colr`). What still works?","Finally, delete the closing `}` of the rule and add a second rule below it. What happens to the second rule?"], write:"Write down what each mistake broke. Did any result surprise you?"},
      {t:"Make a page with a linked stylesheet (needs a computer, optional)", how:{
        win:["These steps are for Windows 10 and 11. Make a folder called `cafe`. In your code editor (from Unit 1), create `index.html` inside it with a basic page, and add `<link rel=\"stylesheet\" href=\"styles.css\">` inside `<head>`.","Create `styles.css` in the same folder with one rule, such as `h1 { color: teal; }`. If you use Notepad, choose **Save as type: All files** so it doesn’t become `styles.css.txt`.","Double-click `index.html` to open it in your browser. Edit the CSS, save, then press [[kbd:F5]] in the browser to reload."],
@@ -608,7 +608,7 @@ ICA.addUnit({
     ]},
     {id:"t2u3-l2-x8", type:"explain", q:"A stylesheet has `#main p { color: gray; }` near the top and `.note { color: darkred; }` further down. A paragraph with `class=\"note\"` inside `#main` stays gray. Explain why, and how to fix it without `!important`.", after:4, hint:"Count each selector in three columns: ID, class, type. When does order matter?", model:"When rules conflict, the cascade compares specificity before order. Counting ID-class-type, `#main p` is 1-0-1 and `.note` is 0-1-0. The ID column is compared first. One id beats any number of classes, so the gray rule wins even though `.note` comes later. Order only decides between equally specific selectors. Don’t add `!important`. It hides the cause and makes later changes harder. Instead, make the selector specific enough, such as `#main .note`. Or better, style with classes instead of ids.", points:["Counts the specificity of both selectors (1-0-1 and 0-1-0)", "Says the ID column is compared first, so the id rule wins", "Says order only matters when specificity ties", "Gives a fix that adjusts the selector rather than using `!important`"]}
    ],
-   apply:{intro:"Practice the cascade on a page of your own. Works on a phone.", tasks:[
+   apply:{intro:"Practice the cascade on a page of your own.", tasks:[
      {t:"Predict, then test", how:[
        "On your Blank page, clear both tabs. In the **HTML** tab, write a heading and two paragraphs. Give the second paragraph `class=\"tip\"`.",
        "In the **CSS** tab, write three rules that all set `color` on that paragraph: one with `p`, one with `.tip`, and one with `p.tip`. Put them in the order you think is most confusing.",
@@ -748,7 +748,7 @@ ICA.addUnit({
       {t:"Check whether the color is only inherited", why:"Last: a value from a parent loses to any rule aimed at the element itself."}
     ]}
    ],
-   apply:{intro:"The first task works on a phone. The second needs a computer.", tasks:[
+   apply:{intro:"The second task needs a computer.", tasks:[
      {t:"Make the links follow the text", how:[
        "On your Blank page, clear both tabs. In the **HTML** tab, write a short page with a heading, a paragraph and two links inside the paragraph. Put your CSS in the **CSS** tab.",
        "Set `color` and `font-family` on `body`, and check that the heading and paragraph follow them.",
@@ -859,7 +859,7 @@ ICA.addUnit({
         ["`#1e90ff` `dodgerblue`","3.24:1","Fails (passes for large text)"],
         ["`#999999` light gray","2.85:1","Fails, even for large text"]
       ]},
-      "The thresholds are exact: WCAG says not to round, so 4.48:1 fails. Your eyes are a poor judge, because your screen, your room and your own vision differ from your readers’. Use a checker instead: the WebAIM Contrast Checker website works on a phone. On a computer, the color picker in Chrome’s and Edge’s developer tools also shows a contrast ratio for text colors.",
+      "The thresholds are exact: WCAG says not to round, so 4.48:1 fails. Your eyes are a poor judge, because your screen, your room and your own vision differ from your readers’. Use a checker instead, such as the WebAIM Contrast Checker website. On a computer, the color picker in Chrome’s and Edge’s developer tools also shows a contrast ratio for text colors.",
       {warn:"Placeholder text in form fields and text that appears on hover must meet the same minimums. And never use color alone to carry meaning (“required fields are in red”). Add a word, a symbol or an underline as well, for people who can’t tell the colors apart."}
     ]},
     {h:"Common misconceptions", body:[
@@ -906,7 +906,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Choose colors for a small page, such as a sports club or a café, and check them properly.", tasks:[
-     {t:"Pick a palette that passes contrast", how:["Choose a text color, a background color and an accent color for headings.","Check each text/background pair in a contrast checker, such as the WebAIM Contrast Checker website. It works on phones: type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","On your Blank page, in the **CSS** tab, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
+     {t:"Pick a palette that passes contrast", how:["Choose a text color, a background color and an accent color for headings.","Check each text/background pair in a contrast checker, such as the WebAIM Contrast Checker website. Type or paste the two hex codes.","Adjust until body text reaches at least 4.5:1, and headings at least 3:1 (4.5:1 if they’re smaller than about 24 px, or smaller than about 18.7 px when bold).","On your Blank page, in the **CSS** tab, write the colors as custom properties in `:root`, and use `var()` in your rules for `body` and `h1`."], write:"Your three colors and their contrast ratios."}
    ], proof:"A small page whose colors are stored as custom properties and pass the contrast minimums, with the ratios noted."},
    read:[
      {book:"mdn", where:"CSS styling basics → “CSS values and units” (the color section)"}
@@ -993,7 +993,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **Fonts and sizes** (link below). Its CSS box already has an empty `body` rule and an empty `h1` rule.",
         "Inside `body`, write `font-family: Georgia, serif;`. Inside `h1`, write `font-size: 2.5rem;`.",
-        "The whole page should change to a serif font, and Café Lumen should grow to 2.5 × 16 = 40 px. Press **Check**: you should see two green ticks."
+        "The whole page should change to a serif font, and Café Lumen should grow to 2.5 × 16 = 40 px. Press **Check**: you should see two green check marks."
       ]},
       {lab:"wl-font", t:"Challenge: Fonts and sizes"}
     ]},
@@ -1085,7 +1085,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **The box model** (link below). Its HTML is a `<div class=\"card\">` with a heading and a paragraph. The CSS box has an empty `.card` rule.",
         "Inside the rule, write three declarations: `padding: 16px;`, `border: 2px solid #c9a66b;` and `margin: 24px;`.",
-        "In the Preview, the card should get a thin tan frame, with space between the frame and the text, and more space outside it. Press **Check**: three green ticks.",
+        "In the Preview, the card should get a thin tan frame, with space between the frame and the text, and more space outside it. Press **Check**: three green check marks.",
         "Then try `padding: 16px 40px;`. The text should move further from the left and right edges only."
       ]},
       {lab:"wl-box", t:"Challenge: The box model"}
@@ -1240,7 +1240,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **Center a box** (link below). The `.box` rule already has a background and padding.",
         "Add `width: 300px;` and `margin: 0 auto;`. Upright on a phone, the box nearly fills the preview, so the centering is hard to see. Turn your phone sideways: the box should be in the middle.",
-        "Press **Check**: two green ticks. Then try `text-align: center;` instead of the margin. The words move to the middle, but the box stays on the left, and the centering tick fails. Put the margin back."
+        "Press **Check**: two green check marks. Then try `text-align: center;` instead of the margin. The words move to the middle, but the box stays on the left, and the centering check fails. Put the margin back."
       ]},
       {lab:"wl-center", t:"Challenge: Center a box"},
       {h:"Your turn 4"},
@@ -1295,7 +1295,7 @@ ICA.addUnit({
       {t:"`.card { max-width: 20rem; padding: 0 auto; }`", why:"Padding can’t be `auto`, so that declaration is invalid and skipped. Only margins share out spare space."}
     ]}
    ],
-   apply:{intro:"Use display and centering on a page of your own. Works on a phone.", tasks:[
+   apply:{intro:"Use display and centering on a page of your own.", tasks:[
      {t:"A centered page with tags", how:[
        "On your Blank page, clear both tabs. In the **HTML** tab, wrap a heading and two paragraphs in `<main class=\"page\">`. In the **CSS** tab, center it with a `max-width` in `rem` and `margin: 0 auto`.",
        "In the first paragraph, mark two words with `<span class=\"tag\">`. Make the tags `inline-block` with a background color, padding and a fixed width.",
@@ -1338,7 +1338,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **A row with flexbox** (link below). Its CSS already makes each link a block, so they stack.",
         "Under the existing rule, add a new rule for `.links` with `display: flex;` and `gap: 16px;`.",
-        "The three links should line up in a row, 16 px apart. Press **Check**: three green ticks.",
+        "The three links should line up in a row, 16 px apart. Press **Check**: three green check marks.",
         "Try putting `display: flex;` in the `.links a` rule instead, and remove it from `.links`. The links stack again: flexbox goes on the parent. Put it back."
       ]},
       {lab:"wl-flex-row", t:"Challenge: A row with flexbox"}
@@ -1434,7 +1434,7 @@ ICA.addUnit({
       {v:20, tol:0.5, why:"That’s the gap, the space between items, not the width of an item."}
     ], hint2:"Count the gaps between four items, subtract them, then share what’s left equally."}
    ],
-   apply:{intro:"Build a page header with flexbox. Works on a phone.", tasks:[
+   apply:{intro:"Build a page header with flexbox.", tasks:[
      {t:"A header with a menu", how:[
        "On your Blank page, clear both tabs. In the **HTML** tab, make a `<header class=\"top\">` with a site name in a `<p>` and a `<nav>` holding four links. Your rules go in the **CSS** tab.",
        "Make `.top` a flex row with `justify-content: space-between` and `align-items: center`.",
@@ -1472,7 +1472,7 @@ ICA.addUnit({
       {ol:[
         "Open the challenge **A three-column grid** (link below). Its HTML has six `div`s inside `<div class=\"cards\">`.",
         "Under the existing rule, add a `.cards` rule with `display: grid;`, `grid-template-columns: repeat(3, 1fr);` and `gap: 12px;`.",
-        "The six cards should form two rows of three equal columns. Press **Check**: three green ticks.",
+        "The six cards should form two rows of three equal columns. Press **Check**: three green check marks.",
         "Change `3` to `2`. You should see three rows of two. Change it back."
       ]},
       {lab:"wl-grid", t:"Challenge: A three-column grid"}
@@ -1559,7 +1559,7 @@ ICA.addUnit({
       {t:"Twelve product cards in equal columns", b:1, why:"A card grid, where every column should line up: grid."}
     ]}
    ],
-   apply:{intro:"Build a gallery that fits any screen. Works on a phone.", tasks:[
+   apply:{intro:"Build a gallery that fits any screen.", tasks:[
      {t:"A card grid", how:[
        "On your Blank page, clear both tabs. In the **HTML** tab, make a `<div class=\"cards\">` with at least six cards. Each card is a `div` with a short heading and one line of text.",
        "In the **CSS** tab, give `.cards` `display: grid`, a `gap` and `grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr))`.",
@@ -1642,7 +1642,7 @@ ICA.addUnit({
         "Open the challenge **Stack on small screens** (link below). Its CSS already makes `.cols` a flex row of two sections.",
         "At the end of the CSS, add the `@media (max-width: 600px)` block from the box above, with the `.cols` rule inside it.",
         "Upright, the preview is narrower than 600 px, so the two sections should stack. Sideways, on most phones they go back to side by side.",
-        "Press **Check**: three green ticks. The Lab tests the page at 700, 400 and exactly 600 px wide."
+        "Press **Check**: three green check marks. The Lab tests the page at 700, 400 and exactly 600 px wide."
       ]},
       {lab:"wl-responsive", t:"Challenge: Stack on small screens"},
       {tip:"On a computer, test by dragging the browser window narrower. Or use the device toolbar in developer tools ([[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]] in Chrome and Edge with the tools open; [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:M]] on a Mac). Firefox calls it Responsive Design Mode: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:M]], or [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:M]] on a Mac. Look for anything that makes the page scroll sideways."}
@@ -1686,7 +1686,7 @@ ICA.addUnit({
       {t:"Only if the page is mobile-first", why:"A media query works the same in any stylesheet. This one is desktop-first, and it still applies at 600 px."}
     ]}
    ],
-   apply:{intro:"Build a small responsive page, such as a club’s event page. Everything works on a phone; turning it sideways is your test. A computer adds one optional step.", tasks:[
+   apply:{intro:"Build a small responsive page, such as a club’s event page. On a phone, turning it sideways is your test. A computer adds one optional step.", tasks:[
      {t:"A mobile-first event page", how:[
        "On your Blank page, clear both tabs and make a page with a header, a flexbox navigation row from Lesson 10 and a grid of at least three event cards.",
        "Write the base CSS for a phone: the cards in one column, nothing wider than the screen.",

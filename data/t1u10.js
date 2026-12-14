@@ -69,7 +69,7 @@ ICA.addUnit({
         ],
         [
          "An Android phone or an iPhone",
-         "The free **Google Slides** app. The Your turn tasks marked **works on a phone** use it."
+         "The free **Google Slides** app. Most Your turn tasks can be done in it."
         ],
         [
          "Any computer with a web browser",
@@ -428,7 +428,7 @@ ICA.addUnit({
       ]
      },
      {
-      "t": "Start the deck with your message on the first slide (works on a phone in Google Slides and Keynote; about 10 minutes)",
+      "t": "Start the deck with your message on the first slide",
       "app": {
        "google": [
         "**Phone:** in the Google Slides app, tap **+** → **New presentation**. **Computer:** go to slides.google.com and click **Blank presentation** (a **+** tile).",
@@ -622,7 +622,7 @@ ICA.addUnit({
      "q": "Fatima will train six new volunteers to use the food bank’s stock app. Which purpose and structure fit best?",
      "options": [
       {
-       "t": "Instructional, structured as step 1 → step 2 → step 3, with practice",
+       "t": "Instructional, structured step by step, with practice",
        "ok": true,
        "why": "The audience needs to be able to *do* something afterward. A step-by-step structure matches how they will use the app."
       },
@@ -635,7 +635,7 @@ ICA.addUnit({
        "why": "The volunteers don’t need convincing to use the app; they need to learn how."
       },
       {
-       "t": "Informational, a history of how the app was chosen",
+       "t": "Informational, a history of how the food bank chose the stock app",
        "why": "Interesting background, but it doesn’t help anyone use the app on Monday."
       }
      ],
@@ -1054,7 +1054,7 @@ ICA.addUnit({
     "intro": "Build your whole storyboard as slides, with notes, in the app you use. Choose your app below.",
     "tasks": [
      {
-      "t": "Turn every storyboard box into a slide (works on a phone in Google Slides; about 20 minutes)",
+      "t": "Turn every storyboard box into a slide",
       "app": {
        "google": [
         "**Phone:** tap the **New slide** button (a **+** by the slide list), choose **Title and body** if asked, and type each headline in **Tap to add title**.",
@@ -1413,7 +1413,7 @@ ICA.addUnit({
     "intro": "Give your Practice talk deck its shape and design. Choose your app below.",
     "tasks": [
      {
-      "t": "Set the slide shape and choose a theme (needs a computer for the shape; about 10 minutes)",
+      "t": "Set the slide shape and choose a theme (needs a computer for the shape)",
       "app": {
        "ms": [
         "Choose **Design → Slide Size** and check that **Widescreen (16:9)** is selected (it is the default). This works in desktop PowerPoint and PowerPoint for the web.",
@@ -2025,7 +2025,7 @@ ICA.addUnit({
        "why": "It adds nothing the words don’t already say."
       },
       {
-       "t": "Three photos of the building from different sides",
+       "t": "Three photos of the building, taken from different sides of the street",
        "why": "Nice, but they don’t show the hours, which are the point of the slide."
       }
      ]
@@ -2148,7 +2148,7 @@ ICA.addUnit({
     "intro": "Add a picture that does a job to your deck, credit it, and describe it. Choose your app below.",
     "tasks": [
      {
-      "t": "Insert a picture you may use, and credit it (works on a phone in Google Slides and Keynote; about 10 minutes)",
+      "t": "Insert a picture you may use, and credit it",
       "app": {
        "google": [
         "**Phone:** **+** → **Image** → **From photos** for your own photo. **Computer:** **Insert → Image → Upload from computer**.",
@@ -2599,7 +2599,7 @@ ICA.addUnit({
        "ex": "Ana embeds a 2-minute video that plays at 8 megabits per second (Mbps).\n\n2 minutes = 120 seconds.\n120 s × 8 megabits per second = 960 megabits.\n960 megabits ÷ 8 bits per byte = 120 megabytes (MB).\n\nThat one video makes the deck about 120 MB: far too big for most email attachments. She uploads the video to the cloud and links to it, or trims and compresses it.",
        "label": "Worked example: seconds × Mbps ÷ 8 = MB"
       },
-      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app, and it works on a phone. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked.",
+      "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or marked.",
       {
        "code": "print(120 * 8 / 8)\nprint(45 * 16 / 8)",
        "lang": "py",
@@ -2724,7 +2724,7 @@ ICA.addUnit({
      "q": "Fatima wants captions on a short clip in her talk. She has no caption file and little time. What is the easiest route?",
      "options": [
       {
-       "t": "Use an online version of the clip that already has captions, and switch them on",
+       "t": "Use an online version of the clip that already has captions",
        "ok": true,
        "why": "Many online videos already have captions. She only needs to turn them on, then check they are accurate."
       },
@@ -3577,7 +3577,7 @@ ICA.addUnit({
        "why": "The audience should see exactly what a room would see on a projector: the slide alone, not his notes."
       },
       {
-       "t": "His laptop screen, so they can see his notes too",
+       "t": "His laptop screen, so that the audience can see his notes too",
        "why": "His notes are for him. Sharing presenter view shows the next slide and his prompts, and shrinks the slide."
       },
       {
@@ -3700,7 +3700,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Do a practice share and check it from another device (needs a computer and a phone, about 15 minutes)",
+      "t": "Do a practice share and check it from another device (needs a computer and a phone)",
       "write": "What the other device showed · sound OK? · anything private visible? · what I’ll change",
       "how": [
        "Turn on Do not disturb. On Windows 11: **Settings → System → Notifications → Do not disturb**. On a Mac: **Control Center → Focus**. On iPhone or Android: Do Not Disturb in quick settings.",
@@ -4005,7 +4005,7 @@ ICA.addUnit({
     "intro": "Check your whole deck for accessibility. Choose your app below.",
     "tasks": [
      {
-      "t": "Run an accessibility check and fix what it finds (works on a phone for the hand check; about 15 minutes)",
+      "t": "Run an accessibility check and fix what it finds",
       "app": {
        "ms": [
         "Choose **Review → Check Accessibility** (desktop PowerPoint or PowerPoint for the web).",
@@ -4032,7 +4032,7 @@ ICA.addUnit({
       }
      },
      {
-      "t": "Fix the reading order on your busiest slide (needs a computer for desktop PowerPoint; other apps work anywhere; about 10 minutes)",
+      "t": "Fix the reading order on your busiest slide (needs a computer for desktop PowerPoint)",
       "how": [
        "Pick the slide with the most objects.",
        "Desktop PowerPoint: open the Reading Order pane and drag the title to the top. The path is **Review → Check Accessibility → Check reading order → Verify object order**.",
@@ -4245,7 +4245,7 @@ ICA.addUnit({
        "why": "No special program was needed: the notes were printed in the handout."
       },
       {
-       "t": "Speaker notes are shown to the audience during every presentation",
+       "t": "Speaker notes are shown to the audience on the big screen during every presentation",
        "why": "Notes stay on the presenter’s screen during a show. The problem is what he put in the shared file."
       }
      ]
@@ -4322,7 +4322,7 @@ ICA.addUnit({
     "intro": "Get your deck ready to leave your hands. Choose your app below.",
     "tasks": [
      {
-      "t": "Export a PDF and a handout (works on a phone for the PDF in Google Slides; about 10 minutes)",
+      "t": "Export a PDF and a handout",
       "app": {
        "ms": [
         "Windows: **File → Export → Create PDF/XPS Document → Create PDF/XPS**. Click **Options**, make sure **Document structure tags for accessibility** is checked, then **Publish**. For a handout, repeat with **Options → Publish what → Handouts**.",
@@ -5824,7 +5824,7 @@ ICA.addUnit({
    "q": "Ana must send a project update to a client who will read it alone on a phone, with no meeting. Which format fits best?",
    "options": [
     {
-     "t": "A short document or PDF that explains each point in full sentences",
+     "t": "A short document or PDF that explains each point in sentences",
      "ok": true,
      "why": "Nobody will be there to explain. A reading document puts the explanation on the page, which slides for a talk leave to the speaker."
     },
@@ -5833,7 +5833,7 @@ ICA.addUnit({
      "why": "Without a speaker, readers can’t tell what the single words mean."
     },
     {
-     "t": "A slide show with background music and no words",
+     "t": "A slide show with background music, pictures and no words at all",
      "why": "Music explains nothing, and the client still gets no explanation."
     },
     {
@@ -6054,7 +6054,7 @@ ICA.addUnit({
      "why": "The theme at the top of the theme builder works like a master: anything placed there appears on every slide that uses it."
     },
     {
-     "t": "Paste the logo onto each slide by hand",
+     "t": "Paste the logo onto each slide by hand, in the same place",
      "why": "It works, but every copy can drift out of place, and changing the logo later means editing every slide."
     },
     {
@@ -6199,12 +6199,12 @@ ICA.addUnit({
    "q": "A trainer says each person has a “learning style” (visual or auditory, for example) and learns best when teaching matches it. What did a 2008 review by Harold Pashler and colleagues find?",
    "options": [
     {
-     "t": "Little evidence that matching teaching to a preferred style improves learning",
+     "t": "Little evidence that teaching to a preferred style improves learning",
      "ok": true,
      "why": "The review found the claim wasn’t supported. Relevant pictures with words tend to help most people, whatever style they prefer."
     },
     {
-     "t": "Strong proof that visual learners need only pictures",
+     "t": "Strong proof that visual learners learn best from pictures and few words",
      "why": "The review found no such proof."
     },
     {
@@ -6224,12 +6224,12 @@ ICA.addUnit({
    "q": "Sione’s slide plays a YouTube video. At the venue there is no Wi-Fi. What happens, and what should he have prepared?",
    "options": [
     {
-     "t": "The video won’t play; he needed a downloaded copy or a still picture as a fallback",
+     "t": "The video won’t play; he needed a downloaded copy or a still picture",
      "ok": true,
      "why": "An online video plays from the internet. Without a connection, he needs a copy on the computer (if he may download it) or a fallback picture and a sentence about the clip."
     },
     {
-     "t": "It plays from the deck file, because online videos are saved inside it",
+     "t": "It plays from the deck file, because online videos are saved inside the deck",
      "why": "Online videos stay on the internet; the deck only points to them."
     },
     {
@@ -6312,7 +6312,7 @@ ICA.addUnit({
      "why": "Flashing more than three times a second is a seizure risk under WCAG."
     },
     {
-     "t": "A slow spinning transition that takes five seconds",
+     "t": "A slow, spinning transition that takes five seconds between every slide",
      "why": "It wastes time and pulls attention from the content."
     }
    ]
@@ -6354,7 +6354,7 @@ ICA.addUnit({
      "why": "It also shows the time of day and tools such as a pen and a black-screen button. The audience sees only the slide."
     },
     {
-     "t": "Only the current slide, exactly as the audience sees it",
+     "t": "Only the current slide, exactly as the audience sees it on the big screen",
      "why": "That is the audience’s view, not presenter view."
     },
     {
@@ -6612,7 +6612,7 @@ ICA.addUnit({
      "why": "They will; the problem is accessibility and navigation."
     },
     {
-     "t": "Titles are needed for slide transitions to work",
+     "t": "Titles are needed for slide transitions and animations to work",
      "why": "Transitions work without titles."
     }
    ]
@@ -6629,7 +6629,7 @@ ICA.addUnit({
      "why": "It may not match where objects appear, so check it in desktop PowerPoint’s Reading Order pane, or add objects in a sensible order."
     },
     {
-     "t": "Their position from top to bottom",
+     "t": "Their position on the slide, from top to bottom and left to right",
      "why": "Position doesn’t set the reading order."
     },
     {
@@ -6704,7 +6704,7 @@ ICA.addUnit({
      "why": "The slide fills the height and keeps its shape; nothing is cut off or stretched."
     },
     {
-     "t": "The top and bottom of each slide are cut off",
+     "t": "The top and bottom of each slide are cut off to fill the screen",
      "why": "Slides apps scale slides to fit rather than crop them."
     },
     {
@@ -6799,7 +6799,7 @@ ICA.addUnit({
    "q": "Which purpose is written from the audience’s side?",
    "options": [
     {
-     "t": "After the talk, at least ten parents sign up to help at the school fair",
+     "t": "After the talk, at least ten parents sign up to help at the fair",
      "ok": true,
      "why": "It says what the audience should do afterward, and you can check whether it happened."
     },
@@ -6812,7 +6812,7 @@ ICA.addUnit({
      "why": "Showing slides is a method, not a purpose."
     },
     {
-     "t": "To cover the full history of the fair",
+     "t": "To cover the full history of the fair, from its first year to today",
      "why": "Covering a topic isn’t a purpose, and the full history may not serve one."
     }
    ]
@@ -6833,7 +6833,7 @@ ICA.addUnit({
      "why": "Speed doesn’t turn two messages into one."
     },
     {
-     "t": "She needs more slides so both changes fit",
+     "t": "She needs more slides, so that both changes can fit into the same talk",
      "why": "More slides make the talk longer, not clearer."
     },
     {
@@ -6899,7 +6899,7 @@ ICA.addUnit({
    "q": "In a slides app, what is the slide list?",
    "options": [
     {
-     "t": "Small pictures of every slide, in order, which you can drag to change the order",
+     "t": "Small pictures of every slide, in order; you can drag them to reorder",
      "ok": true,
      "why": "The thumbnails show the whole deck. Dragging one moves that slide."
     },
@@ -6908,7 +6908,7 @@ ICA.addUnit({
      "why": "Fonts are chosen in the theme or the text tools, not the slide list."
     },
     {
-     "t": "A list of people who can edit the deck",
+     "t": "A list of the people who can open and edit the deck, with their roles",
      "why": "That is in the sharing settings."
     },
     {
@@ -6949,7 +6949,7 @@ ICA.addUnit({
    "q": "When you play a deck full screen, who sees the speaker notes?",
    "options": [
     {
-     "t": "Not the audience: notes show only to you, under the slide while you edit",
+     "t": "Not the audience: only you, under the slide while you edit",
      "ok": true,
      "why": "Notes are for the speaker. They are hidden on the slides the audience sees, though anyone who gets the file can read them."
     },
@@ -6958,7 +6958,7 @@ ICA.addUnit({
      "why": "Notes never appear on the full-screen slides."
     },
     {
-     "t": "Nobody, ever, even in a shared file",
+     "t": "Nobody, ever, not even people who open the deck as a shared file",
      "why": "Notes are saved in the file, so people who get the file can read them."
     },
     {
@@ -7204,7 +7204,7 @@ ICA.addUnit({
      "why": "Bars that don’t start at zero exaggerate differences and mislead the whole room."
     },
     {
-     "t": "Keep it, because it makes the point more dramatic",
+     "t": "Keep it, because it makes the point more dramatic and memorable",
      "why": "A chart that exaggerates is misleading, even if the numbers are real."
     },
     {
@@ -7249,12 +7249,12 @@ ICA.addUnit({
    "q": "What is a caption file?",
    "options": [
     {
-     "t": "A plain text file of the spoken words, with the time each line appears",
+     "t": "A text file of the spoken words, with the time each line appears",
      "ok": true,
      "why": "Formats such as WebVTT and SRT let some apps show captions on a video file."
     },
     {
-     "t": "A smaller, compressed copy of the video",
+     "t": "A smaller, compressed copy of the video, made for slow connections",
      "why": "That is compression, which can actually remove caption files."
     },
     {
@@ -7299,7 +7299,7 @@ ICA.addUnit({
    "q": "Why do many speakers write the opening of a talk in full, but only prompts for the rest?",
    "options": [
     {
-     "t": "Nerves are strongest at the start, and a well-practiced opening gets them going",
+     "t": "Nerves are strongest at the start, and a practiced opening helps",
      "ok": true,
      "why": "After the first minute, prompts are enough and keep the talk sounding natural."
     },
@@ -7487,7 +7487,7 @@ ICA.addUnit({
      "why": "That doesn’t tell her whether the share works."
     },
     {
-     "t": "Apologize for any technical problems in advance",
+     "t": "Apologize for any technical problems in advance, just in case",
      "why": "That starts the talk on a weak note and checks nothing."
     }
    ]
@@ -7599,7 +7599,7 @@ ICA.addUnit({
    "q": "What is a handout?",
    "options": [
     {
-     "t": "A version of the deck for people to keep or print, often several slides per page or with notes",
+     "t": "A version of the deck for people to keep or print, often with notes",
      "ok": true,
      "why": "It can hold the details you moved off the slides."
     },
@@ -7612,7 +7612,7 @@ ICA.addUnit({
      "why": "That is an edit link."
     },
     {
-     "t": "A paper copy of only the speaker notes, for the speaker",
+     "t": "A paper copy of only the speaker notes, which the speaker reads from",
      "why": "Speaker notes are for the presenter; a handout is for the audience."
     }
    ]

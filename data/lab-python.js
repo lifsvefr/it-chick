@@ -536,7 +536,7 @@ window.PLAB = [
         {t:"Prints the new count (4)", files:{"todo.txt":"call the plumber\n"}, out:"4 tasks in the list.", msg:"The count isn’t right yet. If it’s too small, the new lines may not be saved yet: close the file (a with block does it for you) before reading it back."},
         {t:"Counts by reading the file (here it starts with 2 tasks)", files:{"todo.txt":"pay rent\nbook dentist\n"}, out:"5 tasks in the list.", msg:"Read the file back and count its lines, so the count is right whatever was already in it."}],
  hints:["open(\"todo.txt\", \"a\") opens a file for adding to the end. \"w\" would wipe it first. Use it in a with block: with open(…) as f:", "f.write() doesn’t add a new line by itself: write task + \"\\n\". To count, open the file again (no mode means read) and use f.read().splitlines()."],
- explain:"The mode decides what happens: `\"r\"` reads (the default), `\"w\"` **wipes** the file and writes, `\"a\"` adds to the end. A `with` block closes the file for you, even if something goes wrong. In this lab, files live in a pretend folder inside your browser, which goes back to its starting files each time you press ▶ Run or Check."},
+ explain:"The mode decides what happens: `\"r\"` reads (the default), `\"w\"` **wipes** the file and writes, `\"a\"` adds to the end. A `with` block closes the file for you, even if something goes wrong. In this lab, files are kept in a pretend folder inside your browser, which goes back to its starting files each time you press ▶ Run or Check."},
 
 {id:"pl-csv", group:"files", title:"Total a CSV column", lesson:"t2u9-l2",
  task:"`sales.csv` has a header row and an `amount` column. Use the `csv` module to add up the amounts and print the total with exactly 2 decimal places:\n\n`Total: 54.25`",

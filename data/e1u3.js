@@ -32,7 +32,7 @@ ICA.addUnit({
       "Start with the **task word** (also called the instruction word or directive): the verb or phrase in the question that says what to do. Here are common ones and the shape they usually call for.",
       {table:[["The question says…","It usually asks for…"],["“To what extent…?”, “Do you agree…?”, “Evaluate…”","An argumentative essay: take a position and defend it"],["“Compare…”, “Contrast…”, “What are the similarities and differences…?”","A compare–contrast essay"],["“Explain the causes of…”, “What are the effects of…?”, “Why did…?”","A cause–effect essay"],["“How can … be solved?”, “Propose…”, “Suggest ways to…”","A problem–solution essay"],["“Discuss…”","Often an argument: weigh the views and reach a judgment. Check your course guidance."]]},
       "The table says “usually” for a reason. Lecturers and fields use task words differently, and many questions combine two shapes. “Compare two policies and decide which is more effective” is a compare–contrast essay that ends in an argument. When you are unsure, read the course handbook or marking criteria, or ask your lecturer. That is a normal question, not a sign of weakness.",
-      {tip:"Underline the task word, circle the topic words, and put a box around any limits (a place, a time period, a number of examples). Then write one sentence: “This question asks me to…”. It takes a minute and prevents the most common problem in essays: answering a different question."}
+      {tip:"Underline the task word, circle the topic words, and put a box around any limits (a place, a time period, a number of examples). Then write one sentence: “This question asks me to…”. This quick step prevents the most common problem in essays: answering a different question."}
     ]},
     {h:"Four common shapes", body:[
       "Here are the four essay types this lesson covers, side by side. Every one of them still has an introduction with a thesis and a conclusion; what changes is the middle.",
@@ -61,7 +61,7 @@ ICA.addUnit({
     {h:"Cause–effect essays", body:[
       "A [[cause-effect-essay|cause–effect essay]] explains why something happened (causes), what happened because of it (effects), or both. Some essays focus mainly on causes, some mainly on effects, and some follow a **chain**, where each effect becomes the cause of the next step.",
       "Cause and effect language has a **direction**, and it is easy to reverse it by accident.",
-      {table:[["Direction","Phrases","Example"],["Cause → effect","lead to, result in, cause, contribute to, give rise to","Deforestation **can lead to** soil erosion."],["Effect ← cause","result from, be caused by, stem from, arise from, be due to","Soil erosion **often results from** deforestation."]]},
+      {table:[["Direction","Phrases","Example"],["From cause to effect","lead to, result in, cause, contribute to, give rise to","Deforestation **can lead to** soil erosion."],["From effect back to cause","result from, be caused by, stem from, arise from, be due to","Soil erosion **often results from** deforestation."]]},
       "The grammar after the linking word matters too:",
       {list:[
         "**because** + a clause: “The harvest failed **because** the rains came late.”",
@@ -72,7 +72,7 @@ ICA.addUnit({
       "Be careful with how strongly you claim a cause. Two things happening together (a [[correlation]]) doesn’t prove that one causes the other ({{correlation-causation}}). Academic writers often soften causal claims: “may contribute to”, “is likely to be one cause of”, “appears to be linked to”. This is [[hedging]] again, and the English for it is taught in depth in {{hedging-and-boosting|the hedging and boosting entry}}."
     ]},
     {h:"Problem–solution essays", body:[
-      "A [[problem-solution-essay|problem–solution essay]] describes a problem, proposes one or more solutions, and judges how well they would work. The linguist Michael Hoey (1983) described a pattern that many texts like this follow: **Situation → Problem → Response (solution) → Evaluation**. The evaluation step is the one students most often forget, and it is where much of the thinking happens.",
+      "A [[problem-solution-essay|problem–solution essay]] describes a problem, proposes one or more solutions, and judges how well they would work. The linguist Michael Hoey (1983) described a pattern that many texts like this follow: **situation, problem, response (solution) and evaluation**, in that order. The evaluation step is the one students most often forget, and it is where much of the thinking happens.",
       {ex:"**Situation:** Many first-year students in large courses commute long distances.\n**Problem:** As a result, a high proportion miss evening seminars, and their grades suffer.\n**Solution:** One possible solution would be to record seminars and add online discussion.\n**Evaluation:** This would improve access, although it might reduce live participation unless the online tasks are assessed.", label:"Worked example: the four steps in one paragraph"},
       "Notice the verbs in the solution and evaluation: “**would** improve”, “**might** reduce”, “**could** be”. Proposals describe things that haven’t happened yet. So English uses [[modal-verb|modal verbs]] and conditional forms (“If the university **introduced** recorded seminars, attendance problems **would** matter less”). Other useful phrases: “A major problem is that…”, “One way to address this would be to…”, “The main advantage of this approach is…”, “However, it would also…”.",
       {tip:"Evaluate every solution you propose: cost, who benefits, who might be left out, how long it takes, and what could go wrong. A solution with a fair evaluation is more convincing than a “perfect” solution."}
@@ -104,7 +104,7 @@ ICA.addUnit({
       {t:"Rural schools often share teachers between classes. Similarly, urban schools usually have one teacher per class.", why:"“Similarly” signals a similarity, but these two facts are different. The signal must match the relationship."},
       {t:"Unlike rural schools, urban schools’ classes usually have one teacher each.", why:"“Unlike rural schools” must be followed by something comparable to schools, but the subject is “classes”, so it compares schools with classes. Write “Unlike rural schools, urban schools usually have one teacher per class.”"}
     ]},
-    {id:"e1u3-l1-x4", type:"sort", q:"Sort each phrase by the direction it points: from cause to effect (“A ___ B”, where A is the cause), or from effect back to cause (“B ___ A”).", buckets:["Cause → effect","Effect ← cause"], items:[
+    {id:"e1u3-l1-x4", type:"sort", q:"Sort each phrase by the direction it points: from cause to effect (“A ___ B”, where A is the cause), or from effect back to cause (“B ___ A”).", buckets:["From cause to effect","From effect back to cause"], items:[
       {t:"leads to", b:0, why:"“Smoking leads to lung disease”: the cause comes first."},
       {t:"results in", b:0, why:"“Drought results in crop losses”: cause first, effect second."},
       {t:"results from", b:1, why:"“Crop losses result from drought”: the effect comes first. Mixing up “result in” and “result from” reverses your meaning."},
@@ -125,7 +125,7 @@ ICA.addUnit({
       " ",
       {t:"Fewer visitors leads from smaller beaches.", flag:true, why:"The direction is reversed and the verb doesn’t agree. Write “Smaller beaches lead to fewer visitors” or “Fewer visitors result from smaller beaches”."}
     ]},
-    {id:"e1u3-l1-x6", type:"order", q:"Put these sentences into a problem–solution paragraph, following Situation → Problem → Solution → Evaluation.", items:[
+    {id:"e1u3-l1-x6", type:"order", q:"Put these sentences into a problem–solution paragraph, in the usual order: situation, problem, solution, evaluation.", items:[
       {t:"Many small shops in the market now accept mobile payments.", why:"Situation: the background the reader needs before the problem makes sense."},
       {t:"However, older customers without smartphones are finding it harder to shop there.", why:"Problem: “However” signals that the situation has created a difficulty."},
       {t:"One possible solution would be for the market association to keep a shared cash point open at the entrance.", why:"Solution: “would” marks it as a proposal, not something already done."},
@@ -457,7 +457,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"What is a move?", body:[
-      {lead:"Think of a wedding, a job interview or a phone call to a doctor’s surgery. The details change every time, but the steps are recognizable: a greeting, the business, a closing. People expect them, and they notice when one is missing."},
+      {lead:"Think of a wedding, a job interview or a phone call to a doctor’s office. The details change every time, but the steps are recognizable: a greeting, the business, a closing. People expect them, and they notice when one is missing."},
       "Written genres work the same way. A [[rhetorical-move|move]] is a section of a text that does one job for the reader, such as “show why this topic matters” or “ask for a meeting”. A move can be one sentence or several. Linguists who study [[genre-academic|academic genres]] describe the typical moves of each genre, and the order they usually come in.",
       "Moves are not a fixed template. Writers skip, repeat or reorder them, and fields differ. But knowing the usual moves gives you a checklist (“Have I shown the gap?”) and a set of phrases for each job. That is especially useful for short texts where every sentence counts: introductions, abstracts and emails."
     ]},
@@ -629,7 +629,7 @@ ICA.addUnit({
         "**Your error list:** Check each item on it.",
         "**Details:** Spelling (one variety, used consistently), numbers, figure and table labels, and every in-text citation matching the reference list."
       ]},
-      "US and UK spelling are both correct (“analyze/analyse”, “color/colour”, “program/programme” for a plan or course). Choose one, set your spelling checker to match, and stay consistent, unless your course or publisher requires one.",
+      "US and UK spelling are both correct (“analyze” and “analyse”, “color” and “colour”, “program” and “programme” for a plan or course). Choose one, set your spelling checker to match, and stay consistent, unless your course or publisher requires one.",
       {warn:"Proofread the version you will submit, in the format you will submit. Converting to PDF or pasting into an online form can change line breaks, symbols and formatting."}
     ]},
     {h:"Techniques that help you see your own text", body:[
@@ -880,7 +880,7 @@ ICA.addUnit({
       "Your own voice belongs in the paragraph too. After reporting sources, add a sentence that says what they mean together, usually at the start or end of the paragraph, without a citation, because it is your conclusion."
      ],
      pro:[
-      "The integral/non-integral distinction was described by John Swales in *Genre Analysis* (1990) and has been used in many corpus studies since. Swales counted a citation as integral when the author’s name has a grammatical role in the sentence, so “According to Mensah (2021),…” is integral too. Corpus studies, such as Ken Hyland’s work across eight disciplines (1999), report that the balance varies by field: non-integral citations are common everywhere, but writers in many humanities and social science fields use integral citations more often, foregrounding authors and their positions, while writers in many sciences and engineering fields favor non-integral citations, foregrounding findings. Numbered citation styles show the same contrast (“Mensah [4] found…” versus “…costs [4].”).",
+      "The distinction between integral and non-integral citations was described by John Swales in *Genre Analysis* (1990) and has been used in many corpus studies since. Swales counted a citation as integral when the author’s name has a grammatical role in the sentence, so “According to Mensah (2021),…” is integral too. Corpus studies, such as Ken Hyland’s work across eight disciplines (1999), report that the balance varies by field: non-integral citations are common everywhere, but writers in many humanities and social science fields use integral citations more often, foregrounding authors and their positions, while writers in many sciences and engineering fields favor non-integral citations, foregrounding findings. Numbered citation styles show the same contrast (“Mensah [4] found…” versus “…costs [4].”).",
       "Reporting verbs are a major resource for stance. Researchers such as Ken Hyland have classified them by what they report (research acts like “measure”, cognition acts like “believe”, discourse acts like “argue”) and by the attitude they signal (for example accepting, neutral, tentative or critical). Because evaluation is built into the verb, swapping “demonstrates” for “claims” can change your argument without changing a single fact.",
       "The Academic Phrasebank’s “Referring to sources” page includes phrases for referring to a previous investigation with the researcher, the time, the investigation or the topic prominent. It notes that the general tense patterns are “by no means rigid”. Treat tense guidance as a set of options, and follow the style guide your course or journal requires.",
       "For learners of English, the practical lesson is to learn reporting verbs as whole patterns, not single words: “argue that”, “describe X as Y”, “criticize X for Y”, “focus on”. [[learner-dictionary|Learner dictionaries]] show these patterns with real examples, and collecting them from articles in your own field shows which verbs your field prefers."
@@ -948,15 +948,15 @@ ICA.addUnit({
      ],
      builder:[
       "Keep a **personal error list** built from feedback: your top errors, an example of each, and the correct form. Typical items for many learners: articles, plural -s, uncountable nouns (“informations”), subject–verb agreement after long subjects, run-on sentences, and reporting-verb patterns (“discuss about”).",
-      {ol:["Task: every paragraph answers the question; the thesis is clear.","Paragraphs: clear topic sentences and transitions.","Claims: hedged to match the evidence.","Sources: every borrowed idea cited; reporting verbs in the right pattern.","Sentences: no run-ons or fragments.","Words: formal, precise, no vague words.","Your error list, item by item.","Details: one spelling variety, numbers, labels, citations matching references."]},
-      "Use search ([[kbd:Ctrl]]/[[kbd:Cmd]] + [[kbd:F]]) to hunt for your own typical errors. Proofread the final file in the format you will submit, because conversion can change formatting and symbols.",
+      {ol:["Task: every paragraph helps answer the question, and the thesis is clear.","Paragraphs: each has a clear topic sentence, and the transitions are clear.","Claims: each claim is hedged to match the evidence.","Sources: every borrowed idea is cited, and reporting verbs follow the right pattern.","Sentences: there are no run-ons or fragments.","Words: the words are formal and precise, with no vague words.","Your error list: check it item by item.","Details: one spelling variety is used throughout, and numbers, labels and citations match the reference list."]},
+      "Use search ([[kbd:Ctrl]] + [[kbd:F]], or [[kbd:Cmd]] + [[kbd:F]] on a Mac) to hunt for your own typical errors.",
       "Helpful techniques: read aloud or use text-to-speech; take a break before proofreading; print the text or change its font; read sentences in reverse order to see each one’s grammar; check numbers and names against your notes; and ask a classmate, writing group or writing center to read it.",
       "Proofread the final version, in the final format. Converting to PDF or pasting into an online form can change symbols, line breaks and formatting, and a last change made in a hurry often brings a new error with it."
      ],
      pro:[
       "Why one problem at a time? Proofreading for everything at once divides attention, and errors that don’t disrupt meaning (a missing article, a wrong preposition) are the easiest to read past. Targeted passes, and techniques that slow reading (reading aloud, reading sentences in reverse order), make those errors more visible.",
       "An error list also turns feedback into learning. Writers who notice their own recurring patterns can check for them deliberately, and the list shrinks over time. Patterns often relate to a writer’s other languages, which is normal and says nothing about ability.",
-      "US and UK spellings are both correct; consistency matters more than variety, unless a course or publisher specifies one. Homophones (“their/there”, “affect/effect”, “principal/principle”) slip past spelling checkers because each is a real word, which is why OpenStax’s *Writing Guide* gives them a whole editing section. Writing centres and language support services at many universities offer free feedback that complements self-editing: they teach you to fix the problems rather than fixing them for you.",
+      "US and UK spellings are both correct; consistency matters more than variety, unless a course or publisher specifies one. Homophones (“their” and “there”, “affect” and “effect”, “principal” and “principle”) slip past spelling checkers because each is a real word, which is why OpenStax’s *Writing Guide* gives them a whole editing section. Writing centers and language support services at many universities offer free feedback that complements self-editing: they teach you to fix the problems rather than fixing them for you.",
       "Editing is also where register and stance are adjusted: replacing vague words, removing contractions in formal work, and checking that each claim is hedged or boosted to match the evidence. These changes alter meaning, which is why they belong in editing, not in a last-minute proofread."
      ]},
     related:["revision-feedback","ai-language-tools","grammar-trouble-spots"], read:[{book:"owg", where:"Section 15.6 “Editing Focus: Words Often Confused”"}],
@@ -965,7 +965,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "Grammar checkers mark possible errors and suggest fixes. AI chatbots can also rewrite sentences, explain grammar and suggest phrases. They are useful for typos, many grammar slips and explaining rules.",
-      "But they don’t know what your evidence shows. A tool may remove a hedge (“may reduce” → “reduces”), change a technical term, flag correct UK or US spelling, or invent a source. Treat every suggestion as a question, not an instruction, and accept changes one at a time.",
+      "But they don’t know what your evidence shows. A tool may remove a hedge (changing “may reduce” to “reduces”), change a technical term, flag correct UK or US spelling, or invent a source. Treat every suggestion as a question, not an instruction, and accept changes one at a time.",
       "Rules differ between institutions and courses. Read your policy first. Never present AI-generated text as your own work, disclose what the policy asks, and keep your drafts.",
       {key:"Use tools to learn and to check, not to write for you. Your institution’s policy decides what is allowed."}
      ],
@@ -1019,7 +1019,7 @@ ICA.addUnit({
    {id:"e1u3-q03", lesson:"e1u3-l1", level:2, q:"Which sentence keeps the cause and effect in the right direction?", options:[
      {t:"Higher fuel prices can result in higher food prices.", ok:true, why:"Right: “result in” goes from cause (fuel prices) to effect (food prices)."},
      {t:"Higher fuel prices can result from higher food prices.", why:"“Result from” puts the effect first, so this says food prices cause fuel prices: the reverse of the intended meaning."},
-     {t:"Higher food prices can lead to higher fuel prices.", why:"“Lead to” is cause → effect, so this also reverses the relationship."},
+     {t:"Higher food prices can lead to higher fuel prices.", why:"“Lead to” goes from cause to effect, so this also reverses the relationship."},
      {t:"Higher fuel prices are caused by higher food prices.", why:"This also makes food prices the cause. The intended cause is fuel prices."}]},
    {id:"e1u3-q04", lesson:"e1u3-l1", level:1, q:"In a compare–contrast essay, what is the **block** pattern?", options:[
      {t:"Everything about the first item, then everything about the second", ok:true, why:"That is the block pattern, often followed by a direct comparison. It suits short essays with few points."},
@@ -1032,7 +1032,7 @@ ICA.addUnit({
      {t:"The flight was canceled because of the storm was severe.", why:"“Because of” needs a noun phrase, not a clause. Use “because the storm was severe”."},
      {t:"The flight was canceled because the storm.", why:"“Because” needs a clause with a verb: “because the storm was severe”, or use “because of the storm”."}]},
    {id:"e1u3-q06", lesson:"e1u3-l1", level:3, q:"Oluwaseun’s problem–solution essay describes a problem and proposes a solution, but his tutor says it is “incomplete”. What is most likely missing?", options:[
-     {t:"An evaluation of how well the solution would work, including its limits", ok:true, why:"The evaluation step (situation → problem → solution → evaluation) is the one most often forgotten, and markers expect it."},
+     {t:"An evaluation of how well the solution would work, including its limits", ok:true, why:"The evaluation step (after situation, problem and solution) is the one most often forgotten, and markers expect it."},
      {t:"A personal story", why:"Personal stories aren’t a standard part of a problem–solution essay."},
      {t:"A second problem unrelated to the first", why:"Adding an unrelated problem would weaken the focus, not complete the essay."},
      {t:"More boosters such as “clearly” and “undoubtedly” to make the solution convincing", why:"Boosters make claims stronger without evidence. They don’t replace evaluation."}]},

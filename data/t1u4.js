@@ -807,7 +807,7 @@ ICA.addUnit({
     ], why:"Five quick changes fix this router: name, Wi-Fi passphrase, admin password, updates and remote management."}
    ],
    apply:{intro:"Check your own router against the list. If you rent it or someone else manages it, ask them instead of changing anything yourself.", tasks:[
-     {t:"Check your router against the list (works on a phone with the router’s app or browser)", how:["On your home Wi-Fi, open the router’s app, or type its address (from Lesson 3, such as `192.168.1.1`) into your browser’s address bar. A **Not secure** warning is normal for your own router’s page.","Sign in with the details on the router’s label. If the admin password is still the default, write a new long one in your password manager **first**, then change it and save.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase. If you change either one, rejoin each device afterwards.","Turn on automatic firmware updates, or check for an update now.","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them. Turn on a **guest network** for visitors and simple gadgets.","Look at the list of connected devices (often called **Connected devices**, **Clients** or **Device list**). Match each name to your own devices: your phone’s name is in its settings (iPhone: **Settings → General → About → Name**; Android: **Settings → About phone**). Smart TVs, speakers and printers often show the maker’s name. If you are not sure, turn off one device’s Wi-Fi and see which entry disappears. If a device is still unknown, change the Wi-Fi password and rejoin your own devices."]},
+     {t:"Check your router against the list (in the router’s app or in a browser)", how:["On your home Wi-Fi, open the router’s app, or type its address (from Lesson 3, such as `192.168.1.1`) into your browser’s address bar. A **Not secure** warning is normal for your own router’s page.","Sign in with the details on the router’s label. If the admin password is still the default, write a new long one in your password manager **first**, then change it and save.","Check the Wi-Fi security is **WPA3**, **WPA2/WPA3** or **WPA2 (AES)**, and the Wi-Fi password is a long passphrase. If you change either one, rejoin each device afterwards.","Turn on automatic firmware updates, or check for an update now.","Turn off **remote management**, **WPS** and **UPnP** if you don’t need them. Turn on a **guest network** for visitors and simple gadgets.","Look at the list of connected devices (often called **Connected devices**, **Clients** or **Device list**). Match each name to your own devices: your phone’s name is in its settings (iPhone: **Settings → General → About → Name**; Android: **Settings → About phone**). Smart TVs, speakers and printers often show the maker’s name. If you are not sure, turn off one device’s Wi-Fi and see which entry disappears. If a device is still unknown, change the Wi-Fi password and rejoin your own devices."]},
      {t:"If someone else manages the router", how:["Send the person who manages it (your landlord, ISP or a family member) three questions: Has the admin password been changed from the default? Is the Wi-Fi security WPA3 or WPA2 with AES? Does the router get firmware updates automatically?","Write down their answers."], write:"The three answers, or what you changed"}
    ], proof:"Your router has a non-default admin password that you have saved, current Wi-Fi security, and updates turned on. Or you have asked whoever manages it the three questions and written down the answers."},
    read:[
@@ -973,7 +973,7 @@ ICA.addUnit({
         ["If you clear…","You lose","You keep"],
         ["Cached images and files","Saved copies of site files; pages load a little slower at first","Sign-ins, settings, history"],
         ["Cookies and site data","Sign-ins and site choices","Saved passwords (in your password manager), bookmarks"],
-        ["Browsing history","The list of pages you visited","Everything else, unless you tick more boxes"]
+        ["Browsing history","The list of pages you visited","Everything else, unless you check more boxes"]
       ]}
     ]},
     {h:"Fixing a misbehaving page", body:[
@@ -981,13 +981,13 @@ ICA.addUnit({
       {ex:"Kenji’s online banking page looks scrambled after the bank changed its design, and the Log in button does nothing. On his phone, the site works.\nStep 1: Reload with fresh files (a hard refresh). On a Windows computer or Chromebook, press Ctrl + Shift + R. On a Mac, press Cmd + Shift + R in Chrome, Edge or Firefox.\nStep 2: Still broken? Clear only **Cached images and files**. This doesn’t sign him out.\nStep 3: Only if that fails, clear that one site’s **cookies and site data** too. He will need to sign in again.", label:"Worked example: an old copy in the cache"},
       "Phones have no hard refresh key. The phone routes:",
       {list:[
-        "**Chrome on Android:** **⋮ → Delete browsing data**, then tap **More options**. (Don’t tap **Delete data** on the first screen: it deletes more than the cache.) Choose a time range, tick **only Cached images and files**, then tap **Delete data**.",
+        "**Chrome on Android:** **⋮ → Delete browsing data**, then tap **More options**. (Don’t tap **Delete data** on the first screen: it deletes more than the cache.) Choose a time range, check **only Cached images and files**, then tap **Delete data**.",
         "**Safari on iPhone:** **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete**. This removes that one site’s cookies too, so you may need to sign in to it again. Use **Remove All Website Data** only if that doesn’t work."
       ]},
       {h:"Your turn 2"},
       "Practice the gentle fix safely.",
       {list:[
-        "**Android:** in Chrome, tap **⋮ → Delete browsing data → More options**. Set the time range to **Last hour** and tick only **Cached images and files**. Tap **Delete data**.",
+        "**Android:** in Chrome, tap **⋮ → Delete browsing data → More options**. Set the time range to **Last hour** and check only **Cached images and files**. Tap **Delete data**.",
         "**iPhone:** in **Website Data**, find a site you are **not** signed in to (an old news or shop site). Swipe left on it and tap **Delete**."
       ]},
       "**Check:** open an app or site you were signed in to, such as your email in the browser. You should still be signed in. That shows clearing the cache (or one other site’s data) didn’t touch your other sign-ins."
@@ -1010,7 +1010,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       {list:[
         "**“Cookies are viruses or spyware.”** They are small pieces of text that a site stores in your browser. Most do ordinary jobs, like keeping you signed in; some are used for tracking (Unit 5).",
-        "**“Clearing the cache deletes my passwords.”** Clearing cached files doesn’t. Clearing cookies signs you out, but saved passwords stay unless you tick them too.",
+        "**“Clearing the cache deletes my passwords.”** Clearing cached files doesn’t. Clearing cookies signs you out, but saved passwords stay unless you check them too.",
         "**“Private mode hides me from everyone.”** It only stops that device keeping a record. Downloads stay.",
         "**“More extensions make the browser better.”** Each one is more code with access to your pages. Fewer is safer."
       ]},
@@ -1061,10 +1061,10 @@ ICA.addUnit({
        phone:["iPhone: **Settings → Apps → Safari → Advanced → Website Data** (on older iOS versions, **Settings → Safari → Advanced**). Each site storing data is listed.","Android Chrome: open the site, tap the icon at the left end of the address bar, then **Cookies and site data** (wording varies)."]
      }},
      {t:"Fix a misbehaving page, gently (do it when a page misbehaves)", how:{
-       win:["First, a hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (or [[kbd:Ctrl]] + [[kbd:F5]]).","Chrome: **⋮ → Delete browsing data**. Pick a time range. **Untick everything except Cached images and files**, then select **Delete data**.","Edge: **Settings and more (…) → Settings → Privacy, search, and services**, then under **Clear browsing data**, **Choose what to clear**. Pick a time range, tick **only Cached images and files**, and select **Clear now**."],
+       win:["First, a hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (or [[kbd:Ctrl]] + [[kbd:F5]]).","Chrome: **⋮ → Delete browsing data**. Pick a time range. **Untick everything except Cached images and files**, then select **Delete data**.","Edge: **Settings and more (…) → Settings → Privacy, search, and services**, then under **Clear browsing data**, **Choose what to clear**. Pick a time range, check **only Cached images and files**, and select **Clear now**."],
        mac:["Chrome, Edge or Firefox: hard refresh with [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:R]], or clear only cached files from the browser’s settings as on Windows.","Safari: **Safari → Settings → Privacy → Manage Website Data**, select the problem site and choose **Remove**. (This removes its cookies too, so you may need to sign in again.)"],
-       chromeos:["Hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]].","Or **⋮ → Delete browsing data**, tick **only Cached images and files**, and select **Delete data**."],
-       phone:["iPhone Safari: **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete** (you may need to sign in to that site again). Use **Remove All Website Data** only if that doesn’t fix it.","Android Chrome: **⋮ → Delete browsing data**, then tap **More options** (the first screen deletes more than the cache). Tick **only Cached images and files**, then tap **Delete data**."]
+       chromeos:["Hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]].","Or **⋮ → Delete browsing data**, check **only Cached images and files**, and select **Delete data**."],
+       phone:["iPhone Safari: **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete** (you may need to sign in to that site again). Use **Remove All Website Data** only if that doesn’t fix it.","Android Chrome: **⋮ → Delete browsing data**, then tap **More options** (the first screen deletes more than the cache). Check **only Cached images and files**, then tap **Delete data**."]
      }},
      {t:"Review your extensions (needs a computer; iPhone route included)", how:{
        win:["Chrome: type `chrome://extensions` in the address bar. Edge: `edge://extensions`. Firefox: `about:addons`.","For each extension, ask: Do I use it? Do I know who made it? Remove any you don’t need."],
@@ -1220,7 +1220,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Measure your connection fairly, and know your numbers.", tasks:[
-     {t:"Run a fair speed test (works on a phone on Wi-Fi; a computer with a cable is better)", how:["Run tests on home Wi-Fi or a cable, not on capped mobile data: each test can use hundreds of megabytes.","Pause big downloads, backups and streaming on other devices.","Search for **speed test** in Google and tap **Run speed test**, or open **fast.com**. If you can, run it on a computer connected **by cable** to the router.","Run it again on Wi-Fi next to the router, and then in the room where things feel slow.","Write down download, upload and ping each time, and compare them with the “up to” speeds in your plan.","If the cabled (or next-to-router) result is fine but the far room is slow, improve Wi-Fi (Lesson 5). If even the cabled result is poor, contact your ISP with your notes."], write:"Download, upload and ping for each place you tested"},
+     {t:"Run a fair speed test (a computer with a cable gives the fairest result)", how:["Run tests on home Wi-Fi or a cable, not on capped mobile data: each test can use hundreds of megabytes.","Pause big downloads, backups and streaming on other devices.","Search for **speed test** in Google and tap **Run speed test**, or open **fast.com**. If you can, run it on a computer connected **by cable** to the router.","Run it again on Wi-Fi next to the router, and then in the room where things feel slow.","Write down download, upload and ping each time, and compare them with the “up to” speeds in your plan.","If the cabled (or next-to-router) result is fine but the far room is slow, improve Wi-Fi (Lesson 5). If even the cabled result is poor, contact your ISP with your notes."], write:"Download, upload and ping for each place you tested"},
      {t:"How long would your biggest download take?", how:["Take your download result in Mbps from the speed test.","Pick a real download size: for example a 4 GB game or a 1.5 GB film.","In the Python Lab, type `print(SIZE_IN_MB * 8 / YOUR_MBPS)` with your own numbers in place of the capital letters, for example `print(4000 * 8 / 85)`."], write:"Your numbers and the time in seconds"}
    ], proof:"You have a fair speed-test record, and you can say whether a slow connection is a bandwidth, latency or Wi-Fi problem."},
    read:[
@@ -1527,7 +1527,7 @@ ICA.addUnit({
     sources:[{t:"MDN: How the web works (packets)", url:"https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"},{t:"MDN: How does the Internet work?", url:"https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work"}], checked:"2026-11"},
 
    {id:"cables-data-centres", title:"Cables, data centers and the physical cloud", aka:["undersea cables","submarine cables","data centers","the cloud","servers"], tags:["networks","cloud"],
-    summary:"The physical internet: fiber and undersea cables, cell towers and satellites, and the data centers where the cloud lives.",
+    summary:"The physical internet: fiber and undersea cables, cell towers and satellites, and the data centers where the cloud is.",
     levels:{
      starter:[
       "The internet is mostly cables. Wireless links (Wi-Fi, mobile data, satellite) usually cover only the first short stretch from your device. After that, data travels through cables, much of it as light in thin glass fibers.",
@@ -2123,7 +2123,7 @@ ICA.addUnit({
    ]},
    {id:"t1u4-q16", lesson:"t1u4-l7", level:2, q:"Why do most DNS lookups happen almost instantly?", options:[
      {t:"Answers are cached by your browser, device and resolver for a while", ok:true, why:"Caching means the full lookup chain is only needed occasionally."},
-     {t:"Every device stores a complete copy of all domain names", why:"There are far too many names; devices only cache recent answers."},
+     {t:"Every device stores a complete copy of all domain names and their addresses", why:"There are far too many names; devices only cache recent answers."},
      {t:"DNS servers are inside every router", why:"Routers may forward or cache lookups, but the full system is spread across many servers."},
      {t:"Domain names are converted using a fixed formula", why:"There’s no formula; names are looked up in the DNS."}
    ]},
@@ -2305,9 +2305,9 @@ ICA.addUnit({
      {t:"Opening a web page", why:"Opening pages is mostly downloading."}
    ]},
     {id:"t1u4-q46", lesson:"t1u4-l1", level:2, q:"Why does the internet split data into packets instead of sending each file whole?", options:[
-      {t:"Many users can share the same links, and only lost pieces need sending again", ok:true, why:"Small packets from many people take turns on the same cables. If one is lost, only that small piece is sent again, not the whole file."},
+      {t:"Many users can share the same links, and only lost pieces are resent", ok:true, why:"Small packets from many people take turns on the same cables. If one is lost, only that small piece is sent again, not the whole file."},
       {t:"Cables can only carry one byte at a time", why:"Cables carry huge amounts of data each second. Packets are about sharing and repair, not a limit of one byte."},
-      {t:"So that routers can read the contents and check them", why:"Routers read only the header, and with HTTPS they can’t read the payload at all."},
+      {t:"So that routers can open each packet and read and check its contents", why:"Routers read only the header, and with HTTPS they can’t read the payload at all."},
       {t:"Because a whole file would always arrive damaged", why:"Damage is rare. Packets make it cheap to fix when it does happen, by sending one small piece again."}
     ]},
     {id:"t1u4-q47", lesson:"t1u4-l1", level:2, q:"A 9 MB file is sent in packets that carry 1,500 bytes of it each. About how many packets are needed? (1 MB = 1,000,000 bytes.)", options:[
@@ -2318,7 +2318,7 @@ ICA.addUnit({
     ]},
     {id:"t1u4-q48", lesson:"t1u4-l6", level:2, q:"In Kenji’s trace, hop 4 shows `* * * Request timed out.`, but hops 5 to 9 show times in ms. What does this mean?", options:[
       {t:"The router at hop 4 chose not to answer, but packets passed through it", ok:true, why:"Some routers don’t reply to trace requests. Because later hops answer, the packets clearly got through."},
-      {t:"The connection broke at hop 4, so the website can’t be reached", why:"If it had broken there, hops 5 to 9 couldn’t answer either."},
+      {t:"The connection broke at hop 4, so the website can’t be reached from there", why:"If it had broken there, hops 5 to 9 couldn’t answer either."},
       {t:"Hop 4 is Kenji’s home router, and it is switched off", why:"The home router is usually hop 1, and if it were off, nothing after it would answer."},
       {t:"The trace tool on his computer is faulty", why:"Lines of * are a normal part of traces. The tool is working."}
     ]},
@@ -2362,13 +2362,13 @@ ICA.addUnit({
       {t:"The guest network keeps its devices apart from the main network", ok:true, why:"That separation is the point of a guest network. A printer that her laptop needs to reach belongs on the main network."},
       {t:"Printers can only use the 6 GHz band", why:"Most printers use 2.4 or 5 GHz. The band isn’t the issue."},
       {t:"The guest network has no internet connection", why:"Guest networks do reach the internet. What they block is access to the main network’s devices."},
-      {t:"Her laptop needs a new IP address from her ISP", why:"Her ISP doesn’t control printing at home. The router is keeping the two networks apart."}
+      {t:"Her laptop needs a new IP address from her internet provider first", why:"Her ISP doesn’t control printing at home. The router is keeping the two networks apart."}
     ]},
     {id:"t1u4-q56", lesson:"t1u4-l8", level:2, q:"Dmitri is about to change his router’s admin password. What should he do first?", options:[
       {t:"Save the new password in his password manager before he saves the change", ok:true, why:"If he loses the new admin password, the only way back in is a factory reset, which wipes every setting."},
       {t:"Hide the network name so nobody sees the change", why:"Hiding the name adds no real protection and has nothing to do with the admin password."},
       {t:"Turn on WPS so he can get back in with a button", why:"WPS is for joining the Wi-Fi, and official guides advise turning it off."},
-      {t:"Switch the security to WEP while he makes the change", why:"WEP is broken. There is no reason to weaken the Wi-Fi to change the admin password."}
+      {t:"Switch the Wi-Fi security to WEP while he makes the change, then switch back", why:"WEP is broken. There is no reason to weaken the Wi-Fi to change the admin password."}
     ]},
     {id:"t1u4-q57", lesson:"t1u4-l4", level:1, q:"In HTML, what does the tag `</p>` do?", options:[
       {t:"Ends a paragraph", ok:true, why:"`<p>` starts a paragraph and `</p>` ends it. The slash means “end”."},
@@ -2377,10 +2377,10 @@ ICA.addUnit({
       {t:"Makes text large and bold", why:"That is what a heading such as `<h1>` looks like. `</p>` closes a paragraph."}
     ]},
     {id:"t1u4-q58", lesson:"t1u4-l4", level:3, q:"Kenji opens a news page. The text appears, but every picture is missing. What most likely went wrong?", options:[
-      {t:"The requests for the image files failed, while the request for the HTML worked", ok:true, why:"Each image is its own request. The HTML arrived, so the browser could draw the text, but the image requests didn’t succeed."},
+      {t:"The requests for the image files failed; the request for the HTML worked", ok:true, why:"Each image is its own request. The HTML arrived, so the browser could draw the text, but the image requests didn’t succeed."},
       {t:"DNS failed for the whole site", why:"If DNS had failed, no part of the page would load, not even the text."},
       {t:"His internet connection is completely down", why:"The text arrived, so his connection works."},
-      {t:"The page was sent as one file, and the end of it was cut off", why:"Pages aren’t sent as one file. The HTML and each image are separate requests."}
+      {t:"The page arrived as one single file, and the end of that file was cut off", why:"Pages aren’t sent as one file. The HTML and each image are separate requests."}
     ]},
     {id:"t1u4-q59", lesson:"t1u4-l4", level:1, q:"A shop changes the address of its sale page. When you open the old address, your browser goes to the new one by itself. Which status code did the server send?", options:[
       {t:"301", ok:true, why:"301 means “moved permanently”. The browser follows to the new address without you doing anything."},

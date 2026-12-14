@@ -892,7 +892,7 @@ ICA.addUnit({
    Q("e5u10-q06","e5u10-l1",2,"Which sentence is punctuated correctly?",1,[
      ["*Because it rained we stayed in.*","A comma is expected after a subordinate clause that comes first."],
      ["*Because it rained, we stayed in.*","Right. A comma follows the subordinate clause."],
-     ["*We stayed in, because it rained.*","The comma is not usually needed when the clause comes last."],
+     ["*We stayed in because, it rained.*","A comma should not split *because* from the rest of its clause."],
      ["*We stayed in and, watched a movie.*","A comma should not split two verbs that share a subject."]]),
    Q("e5u10-q07","e5u10-l1",3,"Mei writes: *Although the shop was closed, but we waited.* What is the best correction?",0,[
      ["Delete *but*: *Although the shop was closed, we waited.*","Right. *Although* already shows the contrast, so *but* is a doubled connector."],

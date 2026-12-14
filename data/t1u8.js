@@ -31,7 +31,7 @@ ICA.addUnit({
       "A [[word-processor]] is an app for writing and laying out documents. The best-known are Microsoft Word, Google Docs, LibreOffice Writer and Apple Pages. They look different, but they share the same ideas. Learn the ideas once and you can move between them.",
       {table:[
         ["You have","What works"],
-        ["An Android phone or an iPhone","The free **Google Docs** app. The Your turn tasks marked **works on a phone** use it."],
+        ["An Android phone or an iPhone","The free **Google Docs** app. Most Your turn tasks can be done in it."],
         ["Any computer with a web browser","Google Docs at docs.google.com, in Chrome, Edge, Safari or Firefox. On a Windows 11 laptop, that is the easiest start."],
         ["A Windows, Mac or Linux computer","**LibreOffice Writer**, free to download. It has every feature in this unit."],
         ["Paid Microsoft 365","Word on the desktop. The free Word in a web browser lacks several features this unit uses, such as section breaks and captions."]
@@ -117,7 +117,7 @@ ICA.addUnit({
       {t:"Applying the **Title** style to the document’s name", b:0, why:"Title is a built-in style, so the title stays consistent and can be restyled in one step."},
       {t:"Making every section title bigger, one at a time", b:1, why:"Each change is by hand, so the titles can easily end up different sizes. A heading style does it in one step."}
     ]},
-    {id:"t1u8-l1-x7", after:2, type:"mcq", q:"Sione’s report goes Heading 1 → Heading 3, because Heading 2 “looks too big”. What’s the best fix?", options:[
+    {id:"t1u8-l1-x7", after:2, type:"mcq", q:"Sione’s report jumps from Heading 1 straight to Heading 3, because Heading 2 “looks too big”. What’s the best fix?", options:[
       {t:"Use Heading 2, and make the Heading 2 style smaller", ok:true, why:"The level follows the outline; the look follows the style. Changing Heading 2 once fixes every Heading 2 and keeps the outline correct."},
       {t:"Keep Heading 3; levels don’t matter as long as it looks right", why:"Levels matter to the outline and to screen-reader users. A skipped level sounds like a missing section."},
       {t:"Use Normal text made bold instead", why:"Then it isn’t a heading at all: it disappears from the outline."},
@@ -403,7 +403,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Set up the pages of your practice document or a real document (a report, a newsletter, a form).", tasks:[
-     {t:"Set the paper size, orientation and margins (works on a phone for size and orientation)", app:{
+     {t:"Set the paper size, orientation and margins", app:{
        google:["**Phone:** tap **⋮** → **Page setup**. Set **Paper size** and **Orientation**. Margins may only be available on a computer.","**Computer:** choose **File → Page setup**. At the top, make sure **Pages** is selected (not Pageless).","Set **Orientation**, **Paper size** and **Margins**, then click **OK**.","Optional: click **Set as default** first, so new documents use the same settings."],
        ms:["Go to **Layout → Size** and choose **A4** or **Letter** (whichever you’d print on).","Go to **Layout → Orientation** and choose **Portrait**.","Go to **Layout → Margins** and pick a preset, or **Custom Margins** to type exact values."],
        libre:["Choose **Format → Page Style** and open the **Page** tab.","Under **Paper format**, choose **A4** or **Letter** and an **Orientation**.","Set the **Margins** (left, right, top, bottom) and click **OK**."],
@@ -415,7 +415,7 @@ ICA.addUnit({
        libre:["Turn on **View → Formatting Marks** and delete the empty lines.","Click at the start of the heading and choose **Insert → Page Break** ([[kbd:Ctrl]] + [[kbd:Enter]]).","Add a sentence above it and check the heading still starts a new page."],
        apple:["Choose **View → Show Invisibles** and delete the empty lines.","Click at the start of the heading and choose **Insert → Page Break**.","Add a sentence above it and check the heading still starts a new page."]
      }},
-     {t:"Add a footer with automatic page numbers (works on a phone in most versions)", app:{
+     {t:"Add a footer with automatic page numbers", app:{
        google:["Make sure the document uses **Pages**, not Pageless.","**Phone:** turn on **Print layout**, then **+** → **Page number**. **Computer:** **Insert → Page elements → Page number** and pick a position.","Optional (computer): click in the header or footer and check **Different first page**."],
        ms:["Choose **Insert → Page Number** and pick a position at the bottom of the page.","In the desktop app, double-click the footer to edit it, and check **Different First Page** on the **Header & Footer** tab if your first page is a cover.","Double-click the main text to leave the footer."],
        libre:["Choose **Insert → Page Number**.","Set **Position** to **Bottom of page (Footer)**, choose an alignment, and check **Include page total** if you want “Page 3 of 8”.","Click **OK**."],
@@ -905,7 +905,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u8-l4-x1", after:0, type:"sort", q:"Comment, or tracked change/suggestion?", buckets:["Comment","Tracked change or suggestion"], items:[
+    {id:"t1u8-l4-x1", after:0, type:"sort", q:"Comment, or tracked change (suggestion)?", buckets:["Comment","Tracked change or suggestion"], items:[
       {t:"The date says 2025 but should clearly be 2026", b:1, why:"You know the exact fix and it’s small. A tracked change lets the author accept it with one tap."},
       {t:"You’re not sure whether the budget figure includes tax", b:0, why:"That’s a question only the author can answer, so it’s a comment."},
       {t:"“recieve” is misspelled", b:1, why:"A clear, specific correction: make it as a tracked change or suggestion."},
@@ -1475,7 +1475,7 @@ ICA.addUnit({
        libre:["Set up a document with your styles, page setup and footer.","Choose **File → Templates → Save as Template**, give it a name and a category, and save.","Choose **Tools → Word Count**, or look at the count at the bottom of the window."],
        apple:["Set up a document with your styles, page setup and footer.","Choose **File → Save as Template** and add it to the template chooser.","Click the **View** button in the toolbar and choose **Show Word Count**."]
      }},
-     {t:"Shrink the pictures in a document (needs a computer for most apps)", appNote:"Google Docs has no compress command. Crop or resize large photos in a photo app before you insert them, then insert the smaller copies. Your phone’s photo app can crop, so this part works on a phone.", app:{
+     {t:"Shrink the pictures in a document (needs a computer for most apps)", appNote:"Google Docs has no compress command. Crop or resize large photos in a photo app before you insert them, then insert the smaller copies. Your phone’s photo app can crop, too.", app:{
        ms:["Note the file size (in File Explorer on Windows 11, or **File → Info**).","Select a picture, then **Picture Format → Compress Pictures**. Clear **Apply only to this picture**, choose a resolution such as **Web (150 ppi)**, and click **OK**.","Save, and compare the file size."],
        libre:["Note the file size.","Right-click a picture and choose **Compress**. Lower the quality or resolution and click **OK**. Repeat for large pictures.","Save, and compare the file size."],
        apple:["Note the file size.","Choose **File → Reduce File Size**, choose the options and click **Reduce**.","Compare the file size."]
@@ -1882,7 +1882,7 @@ ICA.addUnit({
      {t:"Update the table of contents and check the entries", ok:true, why:"Google Docs, Word and LibreOffice don’t update the TOC by themselves. Updating adds the new sections and fixes the page numbers."},
      {t:"Nothing: the TOC always updates by itself", why:"Only Pages updates by itself. In Google Docs, Word and LibreOffice the TOC changes when you update it."},
      {t:"Delete the TOC and type a new one by hand", why:"A typed TOC goes out of date at the next change. Update the automatic one."},
-     {t:"Type the two new sections into the TOC herself", why:"Typed entries are lost at the next update and have no links. Update the table instead."}
+     {t:"Type the two new sections into the TOC herself, with their page numbers", why:"Typed entries are lost at the next update and have no links. Update the table instead."}
    ]},
    {id:"t1u8-q06", lesson:"t1u8-l6", level:2, q:"Kenji can’t see why a heading keeps sliding down the page whenever he edits above it. What should he turn on to see the hidden cause?", options:[
      {t:"Formatting marks (non-printing characters)", ok:true, why:"They show the hidden ¶ marks, spaces and tabs. A row of empty ¶ marks above the heading is the usual cause."},
@@ -1906,7 +1906,7 @@ ICA.addUnit({
      {t:"Open the outline (navigation pane) and tap or click “Budget”", ok:true, why:"The outline lists every styled heading, and each one takes you straight to its section."},
      {t:"Scroll until she sees it", why:"That works, but slowly. The outline is built for exactly this."},
      {t:"Turn on formatting marks", why:"Formatting marks show hidden characters. They don’t help you find a section."},
-     {t:"Insert a page break before “Budget”", why:"A page break changes the layout. It doesn’t move you to the section."}
+     {t:"Insert a page break before “Budget” so it starts on a new page", why:"A page break changes the layout. It doesn’t move you to the section."}
    ]},
    {id:"t1u8-q10", lesson:"t1u8-l2", level:1, q:"Which paper size is 210 × 297 mm?", options:[
      {t:"A4", ok:true, why:"A4 is 210 × 297 mm, the standard size in most of the world."},
@@ -1951,8 +1951,8 @@ ICA.addUnit({
      {t:"A bigger font for the prices", why:"Size doesn’t line anything up; the positions still depend on the text before them."}
    ]},
    {id:"t1u8-q17", lesson:"t1u8-l2", level:2, q:"In Google Docs, Tomás can’t find headers, footers or page numbers. What’s the likely reason?", options:[
-     {t:"The document is in pageless format; switch to Pages in File → Page setup", ok:true, why:"Google’s help says headers, footers and page numbers aren’t available in pageless documents."},
-     {t:"Google Docs doesn’t support headers or footers at all", why:"It does, under Insert → Page elements, in Pages format."},
+     {t:"The document is pageless; switch to Pages in File → Page setup", ok:true, why:"Google’s help says headers, footers and page numbers aren’t available in pageless documents."},
+     {t:"Google Docs doesn’t support headers or footers at all, on any device", why:"It does, under Insert → Page elements, in Pages format."},
      {t:"He needs a paid account", why:"Headers and footers work with free accounts."},
      {t:"Headers only work in landscape orientation", why:"Orientation doesn’t affect headers."}
    ]},
@@ -2068,7 +2068,7 @@ ICA.addUnit({
      {t:"It’s hidden from view but kept in the comment history", ok:true, why:"Resolving marks the point as dealt with. Deleting is what removes a comment completely."},
      {t:"The text it was attached to is deleted", why:"Comments never change the text, and resolving doesn’t either."},
      {t:"Its suggestion is accepted", why:"Comments and suggestions are separate. You accept suggestions; you resolve comments."},
-     {t:"It is emailed to everyone who has the file", why:"Resolving doesn’t send anything. Some apps may notify the person who wrote it."}
+     {t:"It is emailed to everyone who has the file, as a final decision", why:"Resolving doesn’t send anything. Some apps may notify the person who wrote it."}
    ]},
    {id:"t1u8-q37", lesson:"t1u8-l5", level:1, q:"Under WCAG 2.2 level AA, what is the minimum contrast ratio for normal-size text?", options:[
      {t:"4.5:1", ok:true, why:"Success Criterion 1.4.3 requires at least 4.5:1, or 3:1 for large text."},
@@ -2079,7 +2079,7 @@ ICA.addUnit({
    {id:"t1u8-q38", lesson:"t1u8-l5", level:2, q:"A newsletter says: “Our meeting papers are [here].” Which change helps screen-reader users most?", options:[
      {t:"Make the link text “meeting papers (PDF)”", ok:true, why:"The link now names where it goes, so it makes sense in a list of links."},
      {t:"Make “here” bold", why:"Bold doesn’t change what a screen reader says. “Here” still means nothing on its own."},
-     {t:"Replace “here” with the full web address", why:"A raw address is long and hard to listen to."},
+     {t:"Replace “here” with the full web address of the papers", why:"A raw address is long and hard to listen to."},
      {t:"Change “here” to “click here”", why:"That still doesn’t say where the link goes."}
    ]},
    {id:"t1u8-q39", lesson:"t1u8-l5", level:2, q:"Hana’s app has no built-in accessibility checker. What should she do before sharing her report?", options:[
@@ -2089,8 +2089,8 @@ ICA.addUnit({
      {t:"Make all the text bigger", why:"Size alone doesn’t fix headings, alt text, links or tables."}
    ]},
    {id:"t1u8-q40", lesson:"t1u8-l5", level:3, q:"The accessibility checker passes Mei’s document. Which problem could it still have?", options:[
-     {t:"Headings that are styled correctly but say only “Part 1”, “Part 2”, “Part 3”", ok:true, why:"A checker sees that headings exist and are in order. It can’t tell that they don’t describe their sections. A person has to judge that."},
-     {t:"A missing heading style that the checker reported", why:"If the checker reported it, the document didn’t pass."},
+     {t:"Headings styled correctly but saying only “Part 1”, “Part 2”, “Part 3”", ok:true, why:"A checker sees that headings exist and are in order. It can’t tell that they don’t describe their sections. A person has to judge that."},
+     {t:"A missing heading style, which the checker did report to her as an error", why:"If the checker reported it, the document didn’t pass."},
      {t:"Too many pages", why:"Length isn’t an accessibility error."},
      {t:"A PDF/A setting", why:"PDF/A is an export option, not an accessibility problem."}
    ]},
@@ -2139,7 +2139,7 @@ ICA.addUnit({
    ]},
    {id:"t1u8-q48", lesson:"t1u8-l6", level:2, q:"Fatima pastes a paragraph from a website into her report, and it arrives in a different font and color. What is the cleanest fix?", options:[
      {t:"Paste it again without formatting, then apply her own style", ok:true, why:"Pasting without formatting brings only the words. Her style then makes it match the rest of the report."},
-     {t:"Change the font and color of every pasted word by hand", why:"That’s slow, easy to get wrong, and leaves hidden formatting behind."},
+     {t:"Change the font and color of every pasted word by hand, one at a time", why:"That’s slow, easy to get wrong, and leaves hidden formatting behind."},
      {t:"Leave it, because readers won’t notice", why:"Mixed fonts look untidy and can carry odd spacing too."},
      {t:"Turn on formatting marks", why:"Marks show spaces and breaks. They don’t remove the website’s font."}
    ]},
@@ -2150,8 +2150,8 @@ ICA.addUnit({
      {t:"Letter", why:"Letter is a paper size, not an orientation."}
    ]},
    {id:"t1u8-q50", lesson:"t1u8-l7", level:3, q:"Mei sets one right tab stop near the right margin for her price list. Then she presses Tab three times on each line. What happens to the prices?", options:[
-     {t:"They don’t line up neatly; one tab per line would jump straight to her stop", ok:true, why:"The first tab already reaches her stop. The extra tabs push each price past it, to a later tab position or onto the next line, so the prices end up out of place. One tab per line plus one stop is the reliable way."},
-     {t:"They line up perfectly, because more tabs make it safer", why:"More tabs make it more fragile, not safer."},
+     {t:"They don’t line up; one tab per line would jump straight to her stop", ok:true, why:"The first tab already reaches her stop. The extra tabs push each price past it, to a later tab position or onto the next line, so the prices end up out of place. One tab per line plus one stop is the reliable way."},
+     {t:"They line up perfectly, because extra tabs make the line-up even safer", why:"More tabs make it more fragile, not safer."},
      {t:"The prices disappear", why:"Tabs move text; they never delete it."},
      {t:"The page turns landscape", why:"Tabs don’t change page settings."}
    ]},
@@ -2174,8 +2174,8 @@ ICA.addUnit({
      {t:"Make it smaller", why:"Size doesn’t change the level."}
    ]},
    {id:"t1u8-q54", lesson:"t1u8-l3", level:3, q:"Elena’s data table has an empty row between each month to make it look less crowded. What is the problem?", options:[
-     {t:"People moving through the table cell by cell meet empty cells and lose their place", ok:true, why:"Blank rows confuse screen-reader users and break sorting and copying. Use spacing in the cells instead."},
-     {t:"Nothing: empty rows are the standard way to add space", why:"Keep data tables simple: no empty rows or columns used to add space."},
+     {t:"People moving cell by cell meet empty cells and lose their place", ok:true, why:"Blank rows confuse screen-reader users and break sorting and copying. Use spacing in the cells instead."},
+     {t:"Nothing: empty rows are the standard way to add space between groups", why:"Keep data tables simple: no empty rows or columns used to add space."},
      {t:"Empty rows make the file much bigger", why:"File size isn’t the issue. Reading the table is."},
      {t:"Tables can’t have more than 12 rows", why:"Tables can have many rows. Blank ones are the problem."}
    ]},
@@ -2192,14 +2192,14 @@ ICA.addUnit({
      {t:"A screenshot of each page", why:"Pictures of text can’t be searched or read aloud."}
    ]},
    {id:"t1u8-q57", lesson:"t1u8-l9", level:1, q:"What does a compare tool produce?", options:[
-     {t:"A third document that shows the differences as tracked changes or suggestions", ok:true, why:"You give it the original and the edited copy; it marks every difference so you can accept or reject each one."},
+     {t:"A third document that shows the differences as tracked changes", ok:true, why:"You give it the original and the edited copy; it marks every difference so you can accept or reject each one."},
      {t:"A list of who opened each file", why:"That is closer to version history or sharing activity."},
      {t:"A PDF of both files", why:"Compare works on editable documents and marks their differences."},
-     {t:"A merged copy with every change already accepted", why:"Nothing is accepted for you. You decide each difference."}
+     {t:"A merged copy with every change from both files already accepted", why:"Nothing is accepted for you. You decide each difference."}
    ]},
    {id:"t1u8-q58", lesson:"t1u8-l5", level:1, q:"What is WCAG?", options:[
      {t:"The W3C’s accessibility guidelines, also used for documents", ok:true, why:"WCAG (Web Content Accessibility Guidelines) sets measures such as the 4.5:1 contrast ratio for normal text."},
-     {t:"A file format for accessible documents", why:"WCAG is a set of guidelines, not a format."},
+     {t:"A special file format made for accessible documents, like PDF/A", why:"WCAG is a set of guidelines, not a format."},
      {t:"Word’s accessibility checker", why:"Word’s checker is a tool; WCAG is the standard behind much accessibility advice."},
      {t:"A kind of screen reader", why:"Screen readers are software such as NVDA or VoiceOver."}
    ]},
@@ -2211,7 +2211,7 @@ ICA.addUnit({
    ]},
    {id:"t1u8-q60", lesson:"t1u8-l10", level:2, q:"Why keep the editable original after you’ve made a PDF?", options:[
      {t:"So you can change it later and make a new PDF", ok:true, why:"PDFs are for reading. When something changes, edit the original and export again."},
-     {t:"Because PDFs delete themselves after a year", why:"PDFs don’t expire."},
+     {t:"Because PDFs delete themselves after a year on most computers", why:"PDFs don’t expire."},
      {t:"Because the PDF has no text in it", why:"An exported PDF has real text. It just isn’t meant for editing."},
      {t:"There’s no reason; delete it to save space", why:"Without the original, every future change is much harder."}
    ]},
@@ -2248,7 +2248,7 @@ ICA.addUnit({
    {id:"t1u8-q66", lesson:"t1u8-l11", level:3, q:"A mail merge for 80 members makes 81 letters, and the first one starts “Dear First name”. What most likely went wrong?", options:[
      {t:"The header row of the list was treated as a person", ok:true, why:"The header row names the fields. When the app is told the list has no header row, it makes a letter from it too."},
      {t:"One member’s name is missing", why:"A missing name would give a gap in one letter, not an extra letter."},
-     {t:"The main document has too many merge fields", why:"More fields don’t make more letters. The number of rows does."},
+     {t:"The main document has too many merge fields for 80 people", why:"More fields don’t make more letters. The number of rows does."},
      {t:"The printer printed one page twice", why:"The extra letter comes from the merge, with the column names in it."}
    ]}
   ]

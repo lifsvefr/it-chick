@@ -932,7 +932,7 @@ ICA.addUnit({
    learn:[
     {h:"Building a table in the Data Lab", body:[
       {lead:"So far you have only read tables. Two statements make your own: CREATE TABLE builds an empty table, and INSERT adds rows to it."},
-      "The DB Browser tasks **need a computer** and are optional (about 35 minutes more).",
+      "The DB Browser tasks **need a computer** and are optional.",
       "Suppose a member kept the garden’s monthly rainfall (invented numbers). This builds a table for it and fills it:",
       {code:"CREATE TABLE rainfall (month TEXT, rain_mm INTEGER);\nINSERT INTO rainfall VALUES\n  ('2026-05', 62), ('2026-06', 48), ('2026-07', 21),\n  ('2026-08', 35), ('2026-09', 70);\nSELECT * FROM rainfall;", lang:"sql", label:"Three statements"},
       {code:"month    rain_mm\n2026-05  62\n2026-06  48\n2026-07  21\n2026-08  35\n2026-09  70", lang:"txt", label:"Output (5 rows)"},
@@ -1031,7 +1031,7 @@ ICA.addUnit({
       {t:"Click Write Changes", why:"Only now is the new table saved in the file."}
     ]}
    ],
-   apply:{intro:"The first task works on a phone. The second needs a computer and is optional.", tasks:[
+   apply:{intro:"The second task needs a computer and is optional.", tasks:[
      {t:"A table of your own", how:["In the SQL scratchpad, create a small table about the garden, such as `tools (id INTEGER PRIMARY KEY, name TEXT, bed TEXT)`, and insert at least four rows.","Write two queries on it: one with WHERE and one with GROUP BY bed and COUNT(*).","Keep the CREATE TABLE and INSERT lines at the top for every Run."], write:"My CREATE TABLE, INSERT and two queries, with results…"},
      {t:"Install DB Browser for SQLite (optional; needs a computer)", how:{
        win:["These steps are for Windows 10 and 11. Go to **sqlitebrowser.org/dl** and download the **Standard installer for 64-bit Windows** (an .msi file). Check the page for the current version.","Run it and follow the steps.","If there’s no desktop icon, open the Start menu and type **DB Browser** to find it."],
@@ -1157,7 +1157,7 @@ ICA.addUnit({
    learn:[
     {h:"Same language, different dialects", body:[
       {lead:"Each database system adds to SQL and bends a few rules. This is its dialect."},
-      "Everything **works on a phone** except the optional Python task, which **needs a computer**.",
+      "Only the optional Python task **needs a computer**.",
       "The core you’ve learned (SELECT, WHERE, GROUP BY, JOIN) works everywhere. Each system’s version of the details is its [[sql-dialect|dialect]]. Lesson 1 named the common systems: PostgreSQL, MySQL, Microsoft SQL Server and SQLite. These are the differences that surprise people most. The SQLite and PostgreSQL columns were tested for this unit (SQLite 3.54 in the Data Lab, PostgreSQL 16). The last column describes MySQL and SQL Server with their usual settings; we couldn’t test those two.",
       {table:[["Task","SQLite","PostgreSQL","MySQL / SQL Server"],["First 3 rows","LIMIT 3","LIMIT 3, or FETCH FIRST 3 ROWS ONLY","MySQL: LIMIT 3. SQL Server: SELECT TOP 3"],["Is 'Beans' = 'beans'?","No","No","Usually yes (it depends on settings)"],["LIKE and capitals","Ignores case (English letters only)","Case-sensitive; ILIKE ignores case","Depends on settings"],["\"double quotes\"","Text, if no column has that name","Always a name","MySQL: text. SQL Server: a name"]]}
     ]},
@@ -1234,7 +1234,7 @@ ICA.addUnit({
     ]},
     {id:"t3u9-l5-x8", after:4, type:"explain", q:"Explain what SQL injection is. Say why a parameterized query (one using a placeholder such as `?`) prevents it.", model:"If a program glues text that someone typed straight into an SQL string, that text becomes part of the query itself. A carefully crafted entry, or even a stray apostrophe, can then change what the query does and expose or alter the database. A parameterized query sends the SQL with a placeholder, such as `WHERE name = ?`, and sends the typed value separately. The database always treats that value as data, never as SQL, whatever characters it contains. OWASP lists this as the main defense; hand-made escaping is strongly discouraged.", points:["Says typed text pasted into SQL can change the query", "Mentions the risk: exposing or changing the database", "Explains that a placeholder sends the value separately from the SQL", "Says the value is then treated as data, never as code"]}
    ],
-   apply:{intro:"The first task works on a phone. The second needs a computer with Python and is optional.", tasks:[
+   apply:{intro:"The second task needs a computer with Python and is optional.", tasks:[
      {t:"Translate three queries", how:["Each query below was written for another system. Rewrite it for SQLite in the SQL scratchpad, run it, and check the result. (a) SQL Server: `SELECT TOP 2 name, joined FROM members ORDER BY joined;` (b) PostgreSQL: `SELECT crop FROM harvests WHERE crop ILIKE 'BEANS';` (c) PostgreSQL: `SELECT name, plot_id FROM members ORDER BY plot_id NULLS LAST;`","For (b), remember what SQLite’s LIKE does with capitals. For (c), SQLite 3.30 and later accept `NULLS LAST` too: try it, then also try it without."], write:"My three SQLite versions and their results…"},
      {t:"Run the placeholder program (optional; needs a computer)", how:["Make garden.sqlite with DB Browser (Lesson 9’s Apply task), or skip this task.","Save find.py from this lesson in the same folder, open a terminal there, and run `python find.py` on Windows (or `python3 find.py` on a Mac or Linux).","Type `Chen`, then run it again and type `x' OR '1'='1`. Compare with the two runs shown in the lesson."], write:"What each run printed…"}
    ], proof:"(a) `SELECT name, joined FROM members ORDER BY joined LIMIT 2;` gives Chen 2019, Eitan 2020. (b) `WHERE crop LIKE 'BEANS'` finds the 3 beans rows. (c) With NULLS LAST, Eitan comes last; without it, first. find.py prints [(3, 2019)] for Chen and [] for the attack text."},
@@ -1464,7 +1464,7 @@ ICA.addUnit({
       "**Foreign keys** are off by default in SQLite itself; in code you run `PRAGMA foreign_keys = ON;` per connection (it has no effect inside an open transaction). DB Browser for SQLite opens databases with foreign keys enabled by default (a Preferences setting), so the same file can refuse a row in DB Browser that another program accepts.",
       "**Double-quoted strings.** Library builds of SQLite (including sql.js) still accept `\"text\"` as a string when no column matches; the sqlite3 CLI has disabled this by default since 3.41.0. Write single quotes so your SQL behaves the same everywhere.",
       "**Files and safety.** An SQLite file is easy to copy, which makes backups simple and leaks easy too: a database of members’ details is personal data, so store and share it accordingly.",
-      "**Versions.** Features such as RIGHT/FULL JOIN (3.39.0), STRICT tables (3.37.0) and concat() (3.44.0) depend on the SQLite version built into each tool."
+      "**Versions.** Features such as RIGHT and FULL JOIN (3.39.0), STRICT tables (3.37.0) and concat() (3.44.0) depend on the SQLite version built into each tool."
      ]},
     related:["relational-databases","database-design","csv-files"], read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Using DB Browser for SQLite” and “Creating tables and views”"}],
     sources:[{t:"DB Browser for SQLite (project source and install notes on GitHub)", url:"https://github.com/sqlitebrowser/sqlitebrowser"},{t:"OWASP Cheat Sheet Series: SQL Injection Prevention Cheat Sheet", url:"https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"},{t:"SQLite: Foreign Key Support", url:"https://www.sqlite.org/foreignkeys.html"}], checked:"2026-11"},

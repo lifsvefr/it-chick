@@ -617,7 +617,7 @@ ICA.addUnit({
      ["Because you cannot count the things inside a suitcase.","You can count the things. Meaning does not decide."],
      ["Because English grammar treats it as one mass: no plural, no *a*.","Right. Countability is a grammar property. Use *a piece of luggage* or *a suitcase*."],
      ["Because it is an abstract idea, like *advice* or *news*.","*Luggage* is concrete: you can touch it. Meaning does not decide."],
-     ["Because it is noncount only in British English.","*Luggage* is noncount in both varieties."]]),
+     ["Because it is noncount only in British English, and Americans say *two luggages*.","*Luggage* is noncount in both varieties. Americans also say *two pieces of luggage* or *two bags*."]]),
    Q("e5u9-cp03","e5u9-l1",3,"A customer says “Two teas, please.” What is the best analysis?",0,[
      ["It is correct: *tea* is count here, meaning cups of tea.","Right. A serving makes the noun count."],
      ["It is an error, because *tea* is always noncount.","Many drink nouns are count for a serving."],
@@ -758,8 +758,8 @@ ICA.addUnit({
      ["She should say *I met an friend of mine*.","*Friend* starts with a consonant, so *a*."],
      ["She should say *I met a friend of mine*: the listener cannot tell which friend.","Right. The listener’s knowledge decides."]]),
    Q("e5u9-q18","e5u9-l2",3,"A customer holds up a jacket and tells a salesclerk: “I want to return the jacket.” Nobody has mentioned it before. Is *the* correct?",1,[
-     ["No. It is the first mention, so the customer needs *a jacket*.","First mention is only one test. Here the assistant can see which jacket."],
-     ["Yes. The assistant can see which jacket, so it is a shared situation.","Right. The listener can identify it from the situation."],
+     ["No. It is the first mention, so the customer needs *a jacket*.","First mention is only one test. Here the salesclerk can see which jacket."],
+     ["Yes. The salesclerk can see which jacket, so it is a shared situation.","Right. The listener can identify it from the situation."],
      ["Yes, because the jacket belongs to the customer.","Ownership does not decide. The listener must be able to identify it."],
      ["No. *The* is only for things mentioned earlier in the talk.","*The* also works for a shared situation, for unique things and for things made specific."]]),
    /* ---- Lesson 3: zero article, generic, institutions ---- */

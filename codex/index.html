@@ -168,7 +168,7 @@ var byUnit = {}, unitsOf = {}, trackIds = [], bodyCache = {}, built = false, cx,
 var fromLesson = (function(){ try { var r = document.referrer; if (/\/quests\//.test(r)) { sessionStorage.setItem("itchick-codex-from", r); return r; } if (!/\/codex\//.test(r)) sessionStorage.removeItem("itchick-codex-from"); return sessionStorage.getItem("itchick-codex-from") || ""; } catch(e){ return ""; } })();
 
 /* ---------- data helpers ---------- */
-function setTitle(t){ document.title = t + " · Codex"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Codex" ? "Codex · IT CHICK Academy" : t + " · Codex"; bar.querySelector(".title").textContent = t; }
 function plain(blocks){ return JSON.stringify(blocks||[]).replace(/\[\[(?:[a-z0-9-]+\|)?([^\]]+)\]\]|\{\{(?:[a-z0-9-]+\|)?([^}]+)\}\}/g, "$1$2").replace(/<[^>]+>/g," ").replace(/["\\{}\[\]]|\b(list|ol|table|tip|warn|key|ex|label|lead|fig|alt|cap|h)\b:/g," "); }
 function norm(s){ s = String(s).toLowerCase(); return s.normalize ? s.normalize("NFKD").replace(/[\u0300-\u036f]/g,"") : s; }
 function unitName(id){ var u = ICA.unitById[id]; return u ? "Unit "+u.n+" · "+u.title : ""; }

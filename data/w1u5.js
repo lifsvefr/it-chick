@@ -59,8 +59,8 @@ ICA.addUnit({
     ]},
     {h:"Two kinds of outline", body:[
       "An **[[writing-outline|outline]]** is a plan of the main points of a piece, in order. It can be very short or very detailed. Two kinds cover most everyday writing.",
-      {list:["A **[[scratch-outline|scratch outline]]** is a short list of words or phrases, one line per point. It takes two or three minutes. It is enough for an email, a notice, a short post or a set of instructions.","A **[[sentence-outline|sentence outline]]** gives each main point as a full sentence that says what that part will claim or explain. It takes longer, but it shows whether each part really says something. Use it for reports, proposals, essays and anything with an argument. Each sentence can often become the [[topic-sentence|topic sentence]] of a paragraph."]},
-      {table:[["","Scratch outline","Sentence outline"],["Each point","A few words","A full sentence"],["Time","Two or three minutes","Ten minutes or more"],["Good for","Messages, notices, short posts","Reports, proposals, essays"],["Shows you","Missing or extra parts","Missing parts and weak ideas"]]},
+      {list:["A **[[scratch-outline|scratch outline]]** is a short list of words or phrases, one line per point. It is quick to make, and it is enough for an email, a notice, a short post or a set of instructions.","A **[[sentence-outline|sentence outline]]** gives each main point as a full sentence that says what that part will claim or explain. It takes longer, but it shows whether each part really says something. Use it for reports, proposals, essays and anything with an argument. Each sentence can often become the [[topic-sentence|topic sentence]] of a paragraph."]},
+      {table:[["","Scratch outline","Sentence outline"],["Each point","A few words","A full sentence"],["Effort","Quick to make","Takes longer"],["Good for","Messages, notices, short posts","Reports, proposals, essays"],["Shows you","Missing or extra parts","Missing parts and weak ideas"]]},
     ]},
     {h:"A sentence outline in action", body:[
       "Here is a sentence outline. Kenji is writing a short report to his building’s residents’ group about a three-month trial of a bike storage room.",
@@ -140,11 +140,11 @@ ICA.addUnit({
       {t:"Group the notes by the reader’s questions", why:"Then notes that answer the same question go together."},
       {t:"Put the groups in the order the reader needs them", why:"Last, the groups are ordered: what the reader needs first goes first."}]},
     {id:"w1u5-l1-x4", after:4, type:"sort", q:"Is each line about a **scratch outline** or a **sentence outline**?", buckets:["Scratch outline","Sentence outline"], items:[
-      {t:"“Parking: behind the building”", b:0, why:"A few words per point: a scratch outline."},
-      {t:"“Most users want quiet rooms, so the library should keep two rooms free of bookings.”", b:1, why:"A full sentence that makes a claim: a sentence outline."},
-      {t:"Quick enough for a short notice", b:0, why:"A scratch outline takes two or three minutes."},
+      {t:"“Parking: behind the building”", b:0, why:"It uses a few words per point, so it belongs to a scratch outline."},
+      {t:"“Most users want quiet rooms, so the library should keep two rooms free of bookings.”", b:1, why:"It is a full sentence that makes a claim, so it belongs to a sentence outline."},
+      {t:"Quick enough for a short notice", b:0, why:"A scratch outline is quick to make."},
       {t:"Shows whether each part really says something", b:1, why:"If you can’t write the sentence, you don’t know yet what that part will say."},
-      {t:"“Costs: staff, heating”", b:0, why:"Short phrases: a scratch outline."},
+      {t:"“Costs: staff, heating”", b:0, why:"It uses short phrases, so it belongs to a scratch outline."},
       {t:"Each point can become a topic sentence", b:1, why:"Each line is already a full sentence that states a point."}]},
     {id:"w1u5-l1-x5", after:9, type:"mcq", q:"Bilal’s reverse outline shows background in paragraphs 1 and 2, and his request in paragraph 4. What is the best fix?", options:[
       {t:"Move the request to the start, and shorten the background to a sentence or two", ok:true, why:"The request is the main point, so it goes first. The two background paragraphs did one job, so they can become one short part."},
@@ -163,7 +163,7 @@ ICA.addUnit({
       " ",
       {t:"¶3 My cousin is visiting next month.", flag:true, why:"This has nothing to do with the heater or this week."},
       " ",
-      {t:"¶4 The hallway paint looks much better since the spring.", flag:true, why:"A kind comment, but it doesn’t help the purpose. It could go in another message."},
+      {t:"¶4 The hallway paint looks much better since the spring.", flag:true, why:"It is a kind comment, but it doesn’t help the purpose. It could go in another message."},
       " ",
       {t:"¶5 Could someone repair it by Friday? I am home after 4 p.m.", flag:false, why:"This is the request, with a time that makes the repair easy to plan."}]},
     {id:"w1u5-l1-x8", after:11, type:"mcq", q:"In a reverse outline, why do you write what each paragraph **does**, not only what it says?", options:[
@@ -193,7 +193,7 @@ ICA.addUnit({
     {h:"Readers decide in the first lines", body:[
       {lead:"Most readers look at the first lines and decide: read on, skim, or stop."},
       "In 1997, Jakob Nielsen of the Nielsen Norman Group tested how people read web pages. Of his test users, 79% always scanned a new page, and only 16% read word by word. In the same study, a version of a web page with about half the words scored 58% better for usability than the original. Usability was measured by time, errors, memory and other tests.",
-      "Later eye-tracking studies by the same group (Kara Pernice, 2017) found several ways of scanning. One is the **[[f-pattern|F-pattern]]**: two sweeps across the top of the page, then down the left side. It appears most on pages with weak formatting. One of the group’s fixes: put the most important points in the first two paragraphs.",
+      "Later eye-tracking studies by the same group (Kara Pernice, 2017) found several ways of scanning. One is the **[[f-pattern|F-pattern]]**: two sweeps across the top of the page, then down the left side. It appears most on pages with weak formatting. One fix the group suggests is to put the most important points in the first two paragraphs.",
       {warn:"**A myth:** “People don’t read online at all.” They do. Pernice’s article also describes the **commitment pattern**, where a reader reads everything. It is less common, and it happens when the reader is highly motivated and interested in the content. Scanning comes first; careful reading comes when the text earns it."},
       "This is not only about web pages. A colleague with 80 new emails, a neighbor passing a notice in a hallway and a manager opening a report all do the same thing. They read the first lines and decide."
     ]},
@@ -209,7 +209,7 @@ ICA.addUnit({
     {h:"The inverted pyramid", body:[
       "News writers have used the same shape for a very long time. They call it the **[[inverted-pyramid|inverted pyramid]]**: the most important information first, then the important details, then background. The pyramid is “inverted,” or upside down, because the widest, heaviest part is at the top.",
       {fig:'<svg viewBox="0 0 340 250"><path class="d-lup" d="M20 10 H320 L170 240 Z" stroke-width="2"/><path class="d-ink" d="M66 80 H274 M112 150 H228" stroke-width="1.5" stroke-dasharray="5 4"/><text x="170" y="34" text-anchor="middle" font-weight="bold">The main point</text><text class="s" x="170" y="52" text-anchor="middle">what happened, or what to do;</text><text class="s" x="170" y="68" text-anchor="middle">who, when, where</text><text x="170" y="104" text-anchor="middle" font-weight="bold">Important details</text><text class="s" x="170" y="122" text-anchor="middle">how, why, what it means</text><text class="s" x="170" y="138" text-anchor="middle">for the reader</text><text x="170" y="176" text-anchor="middle" font-weight="bold">Background</text><text class="s" x="170" y="194" text-anchor="middle">history,</text><text class="s" x="170" y="210" text-anchor="middle">extras</text></svg>', alt:"An upside-down triangle in three bands. Top, widest band: the main point (what happened, or what to do; who, when, where). Middle band: important details (how, why, what it means for the reader). Bottom, narrow tip: background (history, extras).", cap:"The inverted pyramid: most important at the top."},
-      "The shape has two gifts. A reader can stop at any point and still have the most important part. And an editor who needs a shorter text can cut from the bottom without losing the point. Nielsen’s 1997 article also recommends this shape for web pages.",
+      "The shape has two benefits. A reader can stop at any point and still have the most important part. And an editor who needs a shorter text can cut from the bottom without losing the point. Nielsen’s 1997 article also recommends this shape for web pages.",
       "Oluwaseun writes the newsletter for his neighborhood association. Compare two openings for the same news:",
       {ex:"For many years, residents have asked the city to do something about the old pool on Park Street. It was built in 1971 and needed many repairs. After two years of planning and a long building project, we are happy to say that the work is nearly done.", label:"Before: background first"},
       {ex:"The Park Street pool reopens on Saturday, June 6, with free entry all weekend. Swimming lessons start the next week, and you can sign up at the front desk. The pool was built in 1971, and the repairs took two years of planning and building.", label:"After: the inverted pyramid"},
@@ -281,8 +281,8 @@ ICA.addUnit({
       {t:"I wanted to write to you all about something to do with our schedule.", why:"This only warms up."},
       {t:"From May 4, our team meeting moves from Monday to Wednesday.", ok:true, why:"The news, with the date, is in the first sentence."}]},
     {id:"w1u5-l2-x3", after:2, type:"order", q:"Put the parts of this library news item in inverted-pyramid order, from most to least important.", items:[
-      {t:"The Central Library closes for roof repairs from May 1 to May 15.", why:"What, where and when: the main point."},
-      {t:"Books due in that time can go in the return box by the front door.", why:"What the reader should do: an important detail."},
+      {t:"The Central Library closes for roof repairs from May 1 to May 15.", why:"It gives what, where and when, which is the main point."},
+      {t:"Books due in that time can go in the return box by the front door.", why:"It says what the reader should do, which is an important detail."},
       {t:"The repairs will stop leaks in the reading room.", why:"The reason is useful, but readers need the dates first."},
       {t:"The library building opened in 1962.", why:"History is background. It goes last and can be cut."}]},
     {id:"w1u5-l2-x4", after:2, type:"mcq", q:"Why can an editor shorten an inverted-pyramid text by cutting from the bottom?", options:[
@@ -295,7 +295,7 @@ ICA.addUnit({
       {t:"A short story about a long train journey", b:1, why:"A story pulls readers in with a moment, not a summary."},
       {t:"An email saying a meeting has moved", b:0, why:"The new time is the point; put it first."},
       {t:"A personal essay about learning to cook", b:1, why:"An essay can open with a scene or detail; the point can come later."},
-      {t:"A news item about a pool reopening", b:0, why:"News uses the inverted pyramid: what, when, where first."},
+      {t:"A news item about a pool reopening", b:0, why:"News uses the inverted pyramid, with what, when and where first."},
       {t:"A poem about the sea", b:1, why:"A poem doesn’t open with a summary of its facts."}]},
     {id:"w1u5-l2-x6", after:5, type:"match", q:"Match each kind of writing with a good opening.", pairs:[
       ["A report for a busy board","The recommendation","The board must decide, so the recommendation goes first."],
@@ -304,7 +304,7 @@ ICA.addUnit({
       ["An email asking for help","The request","The reader learns at once what you need."]]},
     {id:"w1u5-l2-x7", after:5, type:"mcq", q:"Mateo must tell a long-time client that an order of chairs will arrive two weeks late. Which opening fits best?", options:[
       {t:"Please see the attached updated delivery schedule for this month’s orders.", why:"The news is hidden in an attachment."},
-      {t:"Thank you for your order. I’m sorry: the chairs will arrive two weeks late, on June 12.", ok:true, why:"One short line of thanks, then the news and the new date, in the first two sentences."},
+      {t:"Thank you for your order. I’m sorry: the chairs will arrive two weeks late, on June 12.", ok:true, why:"It gives one short line of thanks, then the news and the new date, all in the first two sentences."},
       {t:"This spring has been very hard for our suppliers and for the whole furniture trade, for many different reasons.", why:"This starts a long story before the news."},
       {t:"Your chairs are late, and we will send them as soon as they are ready.", why:"It gives no new date and no apology to a long-time client."}]},
     {id:"w1u5-l2-x8", after:6, type:"spot", q:"Tap the parts of this email that are throat-clearing.", ask:"throat-clearing", parts:[
@@ -316,7 +316,7 @@ ICA.addUnit({
       " ",
       {t:"the training on Friday is canceled.", flag:false, why:"This is the news. It should be the first sentence."},
       " ",
-      {t:"We will send a new date next week.", flag:false, why:"A useful next step."}]}
+      {t:"We will send a new date next week.", flag:false, why:"This is a useful next step."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -441,7 +441,7 @@ ICA.addUnit({
       {t:"Press and hold Reset for 10 seconds if the light is red.", why:"The condition comes last. The reader may press Reset before reading it."},
       {t:"If the light is red, press and hold Reset for 10 seconds.", ok:true, why:"The condition comes first, and there is one clear action with a verb."},
       {t:"The Reset button can be pressed when the light is red, for 10 seconds.", why:"It doesn’t start with a verb, and it is unclear what to do for 10 seconds."},
-      {t:"Check the light, press Reset, and wait for the router to restart.", why:"Three actions in one step, and no condition: the reader may reset when there is no problem."}]},
+      {t:"Check the light, press Reset, and wait for the router to restart.", why:"It puts three actions in one step and gives no condition, so the reader may reset the router when there is no problem."}]},
     {id:"w1u5-l3-x3", after:2, type:"order", q:"Put these instructions for joining an online meeting in time order.", items:[
       {t:"Open the email invitation.", why:"The link is in the invitation, so this comes first."},
       {t:"Tap the meeting link.", why:"The link opens the meeting app or page."},
@@ -459,27 +459,27 @@ ICA.addUnit({
       {t:"Easier for the reader to weigh the options on each point", b:1, why:"The two options are side by side on every point."},
       {t:"A table with one row per point does this", b:1, why:"A table puts every option next to each other on each point."}]},
     {id:"w1u5-l3-x6", after:13, type:"mcq", q:"Which list is parallel?", options:[
-      {t:"Before you leave: • lock the door • the lights • windows should be closed", why:"A verb phrase, a noun and a sentence: three different forms."},
+      {t:"Before you leave: • lock the door • the lights • windows should be closed", why:"The items are a verb phrase, a noun and a sentence, which are three different forms."},
       {t:"Before you leave: • lock the door • turn off the lights • close the windows", ok:true, why:"Every item starts with a verb, in the same form."},
       {t:"Before you leave: • locking the door • turn off the lights • the windows closed", why:"“Locking,” “turn” and “the windows” are three different forms."},
       {t:"Before you leave: • door locked • turn off the lights • you should close the windows", why:"The forms change from item to item."}]},
     {id:"w1u5-l3-x7", after:13, type:"sort", q:"Does each piece of content work better as a **list** or as a **paragraph**?", buckets:["List","Paragraph"], items:[
       {t:"Steps to set up a new phone", b:0, why:"The reader follows steps in order."},
-      {t:"Things to pack for a weekend camping trip", b:0, why:"Separate items the reader checks off."},
+      {t:"Things to pack for a weekend camping trip", b:0, why:"They are separate items that the reader checks off."},
       {t:"Why you changed your mind about a decision", b:1, why:"The reasons depend on each other; the links matter."},
       {t:"How two neighbors became friends", b:1, why:"A story needs sentences."},
-      {t:"Three dates and rooms for a training", b:0, why:"Separate, parallel items that readers scan."},
+      {t:"Three dates and rooms for a training", b:0, why:"They are separate, parallel items that readers scan."},
       {t:"An argument where each reason builds on the last", b:1, why:"Bullets would lose the “because” and “so” between the reasons."}]},
     {id:"w1u5-l3-x8", after:13, type:"spot", q:"Tap the items that don’t fit this list.", ask:"doesn’t fit the list", parts:[
       "Before the course, please:",
       " ",
-      {t:"• bring a pen", flag:false, why:"A verb phrase about what to do: it fits."},
+      {t:"• bring a pen", flag:false, why:"It is a verb phrase about what to do, so it fits."},
       " ",
-      {t:"• bring water", flag:false, why:"Same form as the other items."},
+      {t:"• bring water", flag:false, why:"It has the same form as the other items."},
       " ",
-      {t:"• lunch", flag:true, why:"A noun alone, while the other items start with a verb. Lunch: bring it, or is it provided?"},
+      {t:"• lunch", flag:true, why:"It is a noun alone, while the other items start with a verb. It also doesn’t say whether to bring lunch or whether lunch is provided."},
       " ",
-      {t:"• wear closed shoes", flag:false, why:"A verb phrase: it fits."},
+      {t:"• wear closed shoes", flag:false, why:"It is a verb phrase, so it fits."},
       " ",
       {t:"• parking is behind the hall", flag:true, why:"This is information, not something to do before the course. Put it in a sentence."}]}
    ],
@@ -540,7 +540,7 @@ ICA.addUnit({
     ]},
     {h:"Short sections", body:[
       "The Federal Plain Language Guidelines also say “Write short sections” (Section II.d). A long section with one heading hides its parts. Very short sections, one or two lines each, break the text into crumbs.",
-      {list:["**Split a section** when it covers two or more topics, or when readers need only one part of it.","**Merge sections** when two short ones answer the same reader question.","**Keep paragraphs short too.** The UK government’s writing guidance says paragraphs should have no more than 5 sentences each. Unit 4 says more about paragraph length on screens and on paper."]},
+      {list:["**Split a section** when it covers two or more topics, or when readers need only one part of it.","**Merge sections** when two short ones answer the same reader question.","**Keep paragraphs short too.** The UK government’s writing guidance says paragraphs should have no more than five sentences each. Unit 4 says more about paragraph length on screens and on paper."]},
       "The same guidelines advise “Address one person, not a group” (Section II.b). Write “you” for the reader, as if to one person. A section that talks to “all applicants” is harder to use than one that talks to “you.”",
     ]},
     {h:"Fatima’s club page", body:[
@@ -583,9 +583,9 @@ ICA.addUnit({
       {t:"How do I cancel my order?", b:0, why:"It asks the reader’s question."},
       {t:"Cancel within 14 days for a full refund", b:1, why:"It states the main point of the section."},
       {t:"Cancellations", b:2, why:"It names the topic only."},
-      {t:"Who can use the study rooms?", b:0, why:"A question heading."},
-      {t:"Study rooms are free for members", b:1, why:"A statement heading."},
-      {t:"Study rooms", b:2, why:"A topic heading."}]},
+      {t:"Who can use the study rooms?", b:0, why:"This is a question heading."},
+      {t:"Study rooms are free for members", b:1, why:"This is a statement heading."},
+      {t:"Study rooms", b:2, why:"This is a topic heading."}]},
     {id:"w1u5-l4-x3", after:2, type:"mcq", q:"Which heading puts the meaning in the first words?", options:[
       {t:"Some useful information about parking for visitors", why:"The first four words carry no meaning; “parking” comes late."},
       {t:"Visitor parking: free behind Building C", ok:true, why:"The first two words say what the section is about, and the rest gives the main fact."},
@@ -597,15 +597,15 @@ ICA.addUnit({
       {t:"Readers ignore headings, so they don’t matter", why:"The test showed that the first words of a heading or link carry a lot of meaning."},
       {t:"The words that carry the meaning should come first", ok:true, why:"“Gift Cards” was understood by 85% because its first words said what it was."}]},
     {id:"w1u5-l4-x5", after:3, type:"spot", q:"Tap the heading that breaks the rules for heading levels.", ask:"breaks a level rule", mono:true, parts:[
-      {t:"# Night buses", flag:false, why:"The title, at level 1."},
+      {t:"# Night buses", flag:false, why:"This is the title, so it goes at level 1."},
       "\n",
-      {t:"## Where the buses go", flag:false, why:"A main section at level 2."},
+      {t:"## Where the buses go", flag:false, why:"This is a main section, so it goes at level 2."},
       "\n",
       {t:"#### Bus stops near the station", flag:true, why:"It jumps from level 2 to level 4. It should be level 3 (###)."},
       "\n",
-      {t:"## Tickets and prices", flag:false, why:"A main section at level 2."},
+      {t:"## Tickets and prices", flag:false, why:"This is a main section, so it goes at level 2."},
       "\n",
-      {t:"### Pay by phone", flag:false, why:"A level 3 part inside a level 2 section."}]},
+      {t:"### Pay by phone", flag:false, why:"This is a part inside a level 2 section, so it goes at level 3."}]},
     {id:"w1u5-l4-x6", after:3, type:"mcq", q:"Dmitri makes his headings by typing them in bold, 16-point text. What is the main problem?", options:[
       {t:"Bold text is hard to read", why:"Bold is fine for short headings. The problem is what the software can’t see."},
       {t:"Software and screen readers can’t tell they are headings", ok:true, why:"Real heading styles mark the text as a heading at a level."},
@@ -617,10 +617,10 @@ ICA.addUnit({
       ["A three-paragraph email has a heading over every paragraph","Remove the headings, or use short bold labels","Short texts don’t need full heading levels."],
       ["A heading says “Prices” but the section is about booking","Rewrite the heading to match the section","A heading must tell the truth about its section."]]},
     {id:"w1u5-l4-x8", after:7, type:"mcq", q:"Which section of a library’s web page should be split?", options:[
-      {t:"“Opening hours”: the hours for each day of the week, and holiday closures", why:"One topic that readers look for. It can stay as it is."},
-      {t:"“Using the library”: borrowing, printing, rooms and fines", ok:true, why:"Four topics under one heading. Most readers need only one of them, so give each its own section."},
-      {t:"“Book a study room”: three short steps, with a link to the booking form", why:"One task, one section. The steps belong together."},
-      {t:"“Printing”: the price of a page in black and white, and in color", why:"One topic. Two prices are not two topics."}]}
+      {t:"“Opening hours”: the hours for each day of the week, and holiday closures", why:"It is one topic that readers look for, so it can stay as it is."},
+      {t:"“Using the library”: borrowing, printing, rooms and fines", ok:true, why:"It puts four topics under one heading. Most readers need only one of them, so give each its own section."},
+      {t:"“Book a study room”: three short steps, with a link to the booking form", why:"It is one task in one section, and the steps belong together."},
+      {t:"“Printing”: the price of a page in black and white, and in color", why:"It is one topic. Two prices are not two topics."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -715,26 +715,26 @@ ICA.addUnit({
       ["A report to a committee","The recommendation and the decision needed","The committee must decide."]]},
     {id:"w1u5-l5-x2", after:0, type:"mcq", q:"Hana writes a one-page email asking her team to choose a date for training. Which ending fits best?", options:[
       {t:"In conclusion, as I said, training is important, and there are three dates.", why:"This repeats the email and still doesn’t ask for anything clear."},
-      {t:"Let me know what you think about the training.", why:"Vague: think about what, and by when?"},
-      {t:"I hope this email was not too long.", why:"An apology, not a next step."},
-      {t:"Please choose a date in the poll by Thursday at 5 p.m.", ok:true, why:"One action, a place to do it and a deadline."}]},
+      {t:"Let me know what you think about the training.", why:"It is vague: it doesn’t say what kind of reply Hana wants, or by when."},
+      {t:"I hope this email was not too long.", why:"It is an apology, not a next step."},
+      {t:"Please choose a date in the poll by Thursday at 5 p.m.", ok:true, why:"It gives one action, a place to do it and a deadline."}]},
     {id:"w1u5-l5-x3", after:1, type:"spot", q:"Tap the weak parts in the end of this email to a coworker.", ask:"is a weak ending", parts:[
-      {t:"Could you send me the final numbers by Tuesday noon?", flag:false, why:"A clear next step: what, who and when."},
+      {t:"Could you send me the final numbers by Tuesday noon?", flag:false, why:"This is a clear next step: it says what, who and when."},
       " ",
-      {t:"Oh, and also, the office party is moving to Friday.", flag:true, why:"A new topic at the end. It needs its own message, or its own line at the top."},
+      {t:"Oh, and also, the office party is moving to Friday.", flag:true, why:"It adds a new topic at the end. It needs its own message, or its own line at the top."},
       " ",
-      {t:"Sorry for the long email!", flag:true, why:"An apology instead of a fix. Cut the email, or drop the apology."},
+      {t:"Sorry for the long email!", flag:true, why:"It is an apology instead of a fix. Cut the email, or drop the apology."},
       " ",
       {t:"Thanks, Ravi", flag:false, why:"A short, friendly sign-off is fine after the next step."}]},
     {id:"w1u5-l5-x4", after:1, type:"mcq", q:"An essay about a grandmother’s kitchen opens with the smell of cardamom in her old tin box. Which is an echo ending?", options:[
       {t:"Today the tin box is on my shelf. When I open it, the kitchen is there again.", ok:true, why:"It returns to the tin box from the opening, now seen years later."},
       {t:"In conclusion, my grandmother taught me that family is the most important thing.", why:"This states a moral and repeats nothing from the opening."},
-      {t:"Cardamom is a spice from the ginger family, grown in several countries.", why:"A new fact at the end, not an echo of the essay’s image."},
+      {t:"Cardamom is a spice from the ginger family, grown in several countries.", why:"It adds a new fact at the end instead of echoing the essay’s image."},
       {t:"I hope you enjoyed reading about my grandmother and her kitchen.", why:"This talks about the essay instead of ending it."}]},
     {id:"w1u5-l5-x5", after:5, type:"mcq", q:"Tomás reads only the headings of his guide: “Introduction,” “Details,” “Other information.” What does this headings-only test tell him?", options:[
       {t:"The guide is too short", why:"The test says nothing about length."},
       {t:"The guide needs more sections", why:"It may not; the problem is what the headings say."},
-      {t:"The headings say nothing; rewrite them to tell", ok:true, why:"If the headings alone don’t summarize the guide, they don’t help readers find their part."},
+      {t:"The headings say nothing; rewrite them so they tell", ok:true, why:"If the headings alone don’t summarize the guide, they don’t help readers find their part."},
       {t:"The guide is fine, because it has headings, and any heading helps a reader more than none at all", why:"Headings that say nothing don’t pass the test."}]},
     {id:"w1u5-l5-x6", after:5, type:"mcq", q:"What does the first-lines test check?", options:[
       {t:"Whether the first sentence of each section, read alone, gives the main points in order", ok:true, why:"If the first lines carry the points, readers who skim still follow the piece."},
@@ -778,9 +778,9 @@ ICA.addUnit({
       {t:"A list of single words", why:"That may be too thin for a long argument."},
       {t:"A reverse outline before drafting", why:"A reverse outline is made from a draft."}]},
     {id:"w1u5-cp04", lesson:"w1u5-l2", level:2, q:"Which first sentence follows the inverted pyramid for a news item about a market?", options:[
-      {t:"Markets have been part of town life for centuries.", why:"Background, not news."},
-      {t:"Many people have been asking about the market.", why:"A warm-up with no facts."},
-      {t:"The Saturday farmers’ market moves to Station Square from June 1.", ok:true, why:"What, where and when in one sentence."},
+      {t:"Markets have been part of town life for centuries.", why:"This is background, not news."},
+      {t:"Many people have been asking about the market.", why:"This is a warm-up with no facts."},
+      {t:"The Saturday farmers’ market moves to Station Square from June 1.", ok:true, why:"It gives what, where and when in one sentence."},
       {t:"There is some news about the market this month.", why:"It says there is news without giving it."}]},
     {id:"w1u5-cp05", lesson:"w1u5-l2", level:1, q:"In Nielsen’s 1997 study, about what share of test users read a new web page word by word?", options:[
       {t:"16%", ok:true, why:"79% always scanned; 16% read word by word."},
@@ -799,8 +799,8 @@ ICA.addUnit({
       {t:"A bulleted list of feelings", why:"That isn’t a pattern for this job."}]},
     {id:"w1u5-cp08", lesson:"w1u5-l3", level:2, q:"What is a lead-in to a list?", options:[
       {t:"The first item in the list", why:"The lead-in comes before the items."},
-      {t:"A short line before the list that says what it is", ok:true, why:"For example, “Please bring:”"},
-      {t:"A number or a dot in front of each item", why:"That is the list marker, not a lead-in."},
+      {t:"A short line before the list that says what it is", ok:true, why:"An example is “Please bring:”"},
+      {t:"A number or a dot in front of each item in the list", why:"That is the list marker, not a lead-in."},
       {t:"The longest item in the list", why:"Length isn’t what a lead-in is."}]},
     {id:"w1u5-cp09", lesson:"w1u5-l4", level:2, q:"Which heading is front-loaded?", options:[
       {t:"Everything you need to know about returns", why:"The key word comes last."},
@@ -813,7 +813,7 @@ ICA.addUnit({
       {t:"Add more text under “Information” so that every detail patients might need is there", why:"More text under an empty heading makes it harder to find things."},
       {t:"Remove all headings", why:"Patients would then have to read everything."}]},
     {id:"w1u5-cp11", lesson:"w1u5-l5", level:2, q:"Which ending fits instructions for resetting a password?", options:[
-      {t:"I hope these steps were helpful.", why:"Friendly, but it doesn’t say whether it worked."},
+      {t:"I hope these steps were helpful.", why:"It is friendly, but it doesn’t say whether it worked."},
       {t:"You can now sign in. No email after 10 minutes? Check your spam folder.", ok:true, why:"It says what success looks like and what to do if it fails."},
       {t:"In conclusion, these were the steps for resetting a password.", why:"A repeat adds nothing."},
       {t:"Computer passwords have a long history, going back many decades before smartphones.", why:"Background at the end doesn’t help the reader."}]},
@@ -828,7 +828,7 @@ ICA.addUnit({
      summary:"How to plan the shape of a piece before you write, and check the shape after you write.",
      levels:{
       starter:["An **outline** is a plan of the main points of a piece of writing, in order. It helps you see the shape before you spend time on sentences. It is a working plan: you can change it when drafting shows you a better order.","Start with a **purpose statement**: one sentence, for you only, that says who will read the piece and what they should know or do at the end. Then note all your ideas, group the notes by the reader’s questions, and put the groups in the order the reader needs them. Cut what doesn’t serve the purpose.","A **reverse outline** checks the shape after you write. Write one line per paragraph: what it says and what it does. Then read only the lines.",{key:"Plan with an outline; check with a reverse outline."}],
-      builder:["A **scratch outline** has a few words per point. It takes two or three minutes and is enough for an email, a notice or a short post. A **sentence outline** gives each point as a full sentence that says what that part will claim or explain. It is slower, but it shows whether each part really has something to say, and each sentence can become a topic sentence. Use it for reports, proposals and essays.","For a reverse outline, number the paragraphs of a draft. For each, write what it **says** in ten words or fewer, and what it **does**: gives the main point, gives background, gives an example, answers a worry, asks for action. Then look for four common problems: the main point comes late; two paragraphs do the same job; one paragraph does two jobs; a part is missing.","Fix the shape before you polish sentences. There is no point improving a sentence you will later move or cut."],
+      builder:["A **scratch outline** has a few words per point. It is quick to make, and it is enough for an email, a notice or a short post. A **sentence outline** gives each point as a full sentence that says what that part will claim or explain. It is slower, but it shows whether each part really has something to say, and each sentence can become a topic sentence. Use it for reports, proposals and essays.","For a reverse outline, number the paragraphs of a draft. For each, write what it **says** in ten words or fewer, and what it **does**: gives the main point, gives background, gives an example, answers a worry, asks for action. Then look for four common problems: the main point comes late; two paragraphs do the same job; one paragraph does two jobs; a part is missing.","Fix the shape before you polish sentences. There is no point improving a sentence you will later move or cut."],
       pro:["Formal outlines number levels with Roman numerals, capital letters and numbers (I, A, 1). Some teachers and style guides require this, and *Writing for Success* (section 8.2) shows topic and sentence outlines in that style. In most workplace writing, the levels and the order matter more than the numbering.","Not every writer plans first. Some find their ideas by drafting, then outline afterward. A reverse outline serves both kinds of writer: it shows the structure that is actually on the page, which is often different from the plan.","Two refinements make reverse outlines more useful. First, keep the “does” column in a small set of words (background, point, example, evidence, objection, request), so repeats stand out. Second, compare the reverse outline with the purpose statement: any line that doesn’t help the purpose is a candidate to cut or move. The same method works on someone else’s draft when you give feedback, because it describes the structure without judging the sentences."]},
      related:["point-first-openings","writing-patterns","headings-and-sections","revision-feedback","note-making"],
      read:[{book:"wfs", where:"Chapter 8, Section 8.2 “Outlining”"},{book:"wordcrw", where:"Part “Revising,” section “Reverse Outlining”"}],
@@ -837,9 +837,9 @@ ICA.addUnit({
     {id:"point-first-openings", title:"Openings: the point first and the inverted pyramid", aka:["BLUF","bottom line up front","inverted pyramid","main point first","throat-clearing","how to start an email"], tags:["writing","structure","openings"],
      summary:"Why the first lines matter most, how to put the point first, and when another kind of opening fits better.",
      levels:{
-      starter:["Most readers look at the first lines and decide whether to read on. In a 1997 study by Jakob Nielsen, 79% of test users always scanned a new web page, and only 16% read word by word. Busy readers of email and notices do the same.","So in practical writing, put the **point** (the one thing the reader must know or do) in the title or subject line and the first one or two sentences. Background and reasons come after. This is often called BLUF, “bottom line up front.”","Avoid **throat-clearing**: sentences such as “I am writing to let you know that…” that only warm up. A short greeting is fine; then give the point.",{key:"Point first; reasons after."}],
+      starter:["Most readers look at the first lines and decide whether to read on. In a 1997 study by Jakob Nielsen, 79% of test users always scanned a new web page, and only 16% read word by word. Busy readers of email and notices do the same.","So in practical writing, put the **point** (the one thing the reader must know or do) in the title or subject line and the first one or two sentences. Background and reasons come after. This is often called BLUF, “bottom line up front.”","Avoid **throat-clearing**: sentences such as “I am writing to let you know that…” that only warm up. A short greeting is fine; then give the point.",{key:"Put the point first and the reasons after it."}],
       builder:["News writers use the **inverted pyramid**: the main point (what, who, when, where) first, then important details (how, why, what it means), then background. A reader who stops early still has the most important part, and an editor can cut from the bottom. Nielsen’s 1997 article recommends it for web pages too.","Different kinds of writing open differently. An email opens with the request or the news; a report with the main finding or recommendation; instructions with what the reader will be able to do and what they need; a web page with what it is for and who it is for. A personal essay or a story can open with a scene or detail, and let the point come later.","A title or subject line should state the point, not only name a topic: “Office closed Tuesday: please work from home,” not “Office update.” Write it last, when you know the point."],
-      pro:["The Federal Plain Language Guidelines (2011) give a sentence-level version: “Place the main idea before exceptions and conditions” (III.b.4). Nielsen Norman Group’s later work on scanning (Kara Pernice, 2017) found that the F-pattern appears mostly on pages with weak formatting, and recommends the most important points in the first two paragraphs.","Point-first is a strong default, not a law. In bad news, many writers give one short line of thanks or context first. In some workplaces and cultures, readers expect a greeting and some relationship talk before business, and a very blunt opening can seem cold. The warm-up should still be short, with the point in the first few lines.","A common myth says people don’t read online at all. The research describes scanning first and reading closely when the text matters; Pernice calls the second the commitment pattern. Another trap is the “surprising fact” opening: check it, because one exaggerated claim in the first line makes readers doubt the rest."]},
+      pro:["The Federal Plain Language Guidelines (2011) give a sentence-level version: “Place the main idea before exceptions and conditions” (III.b.4). Nielsen Norman Group’s later work on scanning (Kara Pernice, 2017) found that the F-pattern appears mostly on pages with weak formatting. It recommends putting the most important points in the first two paragraphs.","Point-first is a strong default, not a law. In bad news, many writers give one short line of thanks or context first. In some workplaces and cultures, readers expect a greeting and some relationship talk before business, and a very blunt opening can seem cold. The warm-up should still be short, with the point in the first few lines.","A common myth says people don’t read online at all. The research describes scanning first and reading closely when the text matters; Pernice calls the second the commitment pattern. Another trap is the “surprising fact” opening: check it, because one exaggerated claim in the first line makes readers doubt the rest."]},
      related:["writing-outlines","headings-and-sections","endings-in-writing","spoken-updates","reading-paths-evidence"],
      read:[{book:"wfs", where:"Chapter 9, Section 9.4 “Writing Introductory and Concluding Paragraphs”"},{book:"fplg", where:"Section III.b.4 “Place the main idea before exceptions and conditions”"}],
      sources:[{t:"Jakob Nielsen, How Users Read on the Web (Nielsen Norman Group, 1997)", url:"https://www.nngroup.com/articles/how-users-read-on-the-web/"},{t:"Kara Pernice, F-Shaped Pattern of Reading on the Web (Nielsen Norman Group, 2017)", url:"https://www.nngroup.com/articles/f-shaped-pattern-reading-web-content/"}],
@@ -847,9 +847,9 @@ ICA.addUnit({
     {id:"writing-patterns", title:"Patterns for the middle, and lists", aka:["organizational patterns in writing","time order","problem and solution","cause and effect","comparison","numbered list","bulleted list","when to use a list"], tags:["writing","structure","lists"],
      summary:"The common orders for the middle of a piece, how to write instructions and comparisons, and when a list helps.",
      levels:{
-      starter:["A pattern is an order readers already know, so they can guess what comes next. Four cover most practical writing: **time order** (steps, events), **problem and solution** (requests, proposals), **cause and effect** (why something happened), and **comparison** (choosing between options).","Use a **numbered list** when order matters, as in steps. Use a **bulleted list** when it doesn’t, as in things to bring. Keep reasons and arguments in sentences: bullets lose the “because” and “so” between ideas.",{key:"One main pattern for the middle; lists only for separate, parallel items."}],
-      builder:["**Instructions:** list what the reader needs before step 1; one action per step; start each step with a verb; put a condition before the action (“If the light is red, press Reset”); say what success looks like.","**Problem and solution:** the problem (with a fact or number), the cause if you know it, the solution and its cost, and the next step. The request itself still goes in the opening. **Cause and effect:** start with the effect the reader cares about; if there are several causes, say so, and hedge causes you are not sure of.","**Comparison:** compare every option on the same points. Point by point is easier to weigh than block by block. With more than two options or three points, use a table (FPLG III.d.3). Put your recommendation first, and show the points against it too.","**Lists:** give each list a lead-in; make items parallel (all verbs or all nouns); keep one idea per item; use the same punctuation for every item."],
-      pro:["Long documents often use one pattern overall and others inside sections: a report may move from problem to solution, while its method section uses time order and its options section uses comparison. Signal words (first, as a result, in contrast) tell the reader which pattern is running.","The Federal Plain Language Guidelines advise “Use lists” (III.d.2) and tables for complex material (III.d.3); *Technical Writing Essentials* (3.2) gives formatting advice for lists in workplace documents. Two practical limits: a very long list is hard to scan, so group it under small headings; and a list of full sentences can often be a short paragraph instead.","Fair comparison is part of structure. Leaving out the points against your choice may win the decision once, but readers who notice stop trusting your tables. The same patterns organize spoken talks; see the Codex entry on organizational patterns for talks."]},
+      starter:["A pattern is an order readers already know, so they can guess what comes next. Four cover most practical writing: **time order** (steps, events), **problem and solution** (requests, proposals), **cause and effect** (why something happened), and **comparison** (choosing between options).","Use a **numbered list** when order matters, as in steps. Use a **bulleted list** when it doesn’t, as in things to bring. Keep reasons and arguments in sentences: bullets lose the “because” and “so” between ideas.",{key:"Use one main pattern for the middle, and use lists only for separate, parallel items."}],
+      builder:["**Instructions.** List what the reader needs before step 1. Put one action in each step, and start each step with a verb. Put a condition before the action (“If the light is red, press Reset”), and say what success looks like.","**Problem and solution.** Give the problem (with a fact or number), the cause if you know it, the solution and its cost, and the next step. The request itself still goes in the opening. **Cause and effect.** Start with the effect the reader cares about. If there are several causes, say so, and if you are not sure of a cause, say “one likely reason.”","**Comparison.** Compare every option on the same points. A point-by-point comparison is easier to weigh than a block comparison. With more than two options or three points, use a table (Federal Plain Language Guidelines, III.d.3). Put your recommendation first, and show the points against it too.","**Lists.** Give each list a lead-in, and make the items parallel (all verbs or all nouns). Keep one idea per item, and use the same punctuation for every item."],
+      pro:["Long documents often use one pattern overall and others inside sections: a report may move from problem to solution, while its method section uses time order and its options section uses comparison. Signal words (first, as a result, in contrast) tell the reader which pattern is in use.","The Federal Plain Language Guidelines advise “Use lists” (III.d.2) and tables for complex material (III.d.3); *Technical Writing Essentials* (3.2) gives formatting advice for lists in workplace documents. Two practical limits: a very long list is hard to scan, so group it under small headings; and a list of full sentences can often be a short paragraph instead.","Fair comparison is part of structure. Leaving out the points against your choice may win the decision once, but readers who notice stop trusting your tables. The same patterns organize spoken talks; see the Codex entry on organizational patterns for talks."]},
      related:["writing-outlines","headings-and-sections","organizational-patterns","paragraph-structure"],
      read:[{book:"wfs", where:"Chapter 9, Section 9.3 “Organizing Your Writing”"},{book:"twe2", where:"Section 3.2 “Headings and Lists”"}],
      sources:[{t:"Federal Plain Language Guidelines (2011), III.d “Other aids to clarity” (copy kept by the Center for Plain Language)", url:"https://centerforplainlanguage.org/learning-training/tools-training/"},{t:"Technical Writing Essentials, expanded 2nd edition (BCcampus, CC BY 4.0)", url:"https://pressbooks.bccampus.ca/technicalwriting2ed/"}],
@@ -858,8 +858,8 @@ ICA.addUnit({
      summary:"How headings help readers who scan, how to write headings that tell, and how to use levels and short sections.",
      levels:{
       starter:["Headings let readers see the structure of a document and jump to the part they need. The Federal Plain Language Guidelines say: “Use lots of useful headings.”","A useful heading tells what its section says. “How to pay your water bill online” helps; “Overview” could be above anything. Put the words that carry the meaning first, because scanning readers often see only the first words. This is called front-loading.","A quick test: read only the headings. If they work as a summary, they are doing their job.",{key:"Headings should tell, not only name."}],
-      builder:["Three kinds of heading are common: **question headings** (“How do I apply?”), **statement headings** (“Apply by May 30”) and **topic headings** (“Applications”). Question and statement headings usually help readers more. Short, familiar topic labels (“Opening hours,” “Prices”) are fine; empty ones (“Introduction,” “Information,” “Other”) are not.","Use **levels**: level 1 for the title, level 2 for main sections, level 3 for parts inside. Don’t skip a level, and keep headings at one level in the same form. In a word processor, use real heading styles, so the contents list, the navigation pane and screen readers work.","Keep **sections short**, with one topic each (FPLG II.d). Split a section that covers several topics; merge tiny sections that answer the same question. Even a long email can use two or three short bold labels."],
-      pro:["Evidence for front-loading comes from Jakob Nielsen’s 2009 test: 80 users saw 20 links cut to their first 11 characters. The link starting “Gift Cards” was predicted by 85%; one starting “Introducing…” by none; and 35% of the links gave users no idea where they led. Nielsen Norman Group’s eye-tracking work also describes a layer-cake pattern, in which readers move from heading to heading, which works only when headings carry meaning.","Headings are also structure for machines. Screen-reader users often move by headings, and search engines and contents lists read heading levels. A heading made with bold text alone is invisible to all of them. On the web, a page normally has one level 1 heading.","Headings should be honest summaries. A heading that promises one thing and a section that delivers another costs trust. When the structure changes in revision, check the heading map again: headings written for an earlier draft often no longer fit."]},
+      builder:["Three kinds of heading are common: **question headings** (“How do I apply?”), **statement headings** (“Apply by May 30”) and **topic headings** (“Applications”). Question and statement headings usually help readers more. Short, familiar topic labels (“Opening hours,” “Prices”) are fine; empty ones (“Introduction,” “Information,” “Other”) are not.","Use **levels**: level 1 for the title, level 2 for main sections, level 3 for parts inside. Don’t skip a level, and keep headings at one level in the same form. In a word processor, use real heading styles, so the contents list, the navigation pane and screen readers work.","Keep **sections short**, with one topic each (Federal Plain Language Guidelines, II.d). Split a section that covers several topics; merge tiny sections that answer the same question. Even a long email can use two or three short bold labels."],
+      pro:["Evidence for front-loading comes from Jakob Nielsen’s 2009 test: 80 users saw 20 links cut to their first 11 characters. The link starting “Gift Cards” was understood by 85%, and one starting “Introducing…” by none, and 35% of the links gave users no idea where they led. Nielsen Norman Group’s eye-tracking work also describes a layer-cake pattern, in which readers move from heading to heading, which works only when headings carry meaning.","Headings are also structure for machines. Screen-reader users often move by headings, and search engines and contents lists read heading levels. A heading made with bold text alone is invisible to all of them. On the web, a page normally has one level 1 heading.","Headings should be honest summaries. When a heading promises one thing and its section delivers another, readers stop trusting the headings. When the structure changes in revision, check the heading map again: headings written for an earlier draft often no longer fit."]},
      related:["point-first-openings","writing-patterns","styles-headings","reading-paths-evidence"],
      read:[{book:"fplg", where:"Section II.c “Use lots of useful headings” and II.d “Write short sections”"},{book:"twe2", where:"Section 3.2 “Headings and Lists”"}],
      sources:[{t:"Jakob Nielsen, First 2 Words: A Signal for the Scanning Eye (Nielsen Norman Group, 2009)", url:"https://www.nngroup.com/articles/first-2-words-a-signal-for-scanning/"},{t:"Writing to GOV.UK standards: Create a clear structure for your content (OGL v3.0)", url:"https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/"}],
@@ -868,7 +868,7 @@ ICA.addUnit({
      summary:"How to end different kinds of writing, which endings to avoid, and a short checklist for the shape of a whole piece.",
      levels:{
       starter:["An ending answers the reader’s last question: what happens now? In an email or request, that is the next step: who does what, by when. “Please reply by Wednesday noon so I can order lunch” works; “Let me know your thoughts” often gets nothing.","Avoid four weak endings: repeating the whole message, adding a new topic in the last line, apologizing (“Sorry for the long email!”) and a vague request. A friendly sign-off is fine after the next step.",{key:"End with what happens next."}],
-      builder:["Endings depend on the kind of writing. A report ends with the recommendation and the decision needed; instructions with what success looks like and what to do if it fails; a notice with who to ask; a web page with the next action. A personal essay can use an **echo ending**, returning to an image from the opening; a story can end on a moment of change instead of a moral.","Before you send, check the whole shape: purpose in one sentence; the point in the title and first lines; one pattern for the middle; headings that tell; short sections; an ending with the next step. Two quick tests: read only the headings, then read only the first sentence of each section. Either reading should give the main points in order."],
+      builder:["Endings depend on the kind of writing. A report ends with the recommendation and the decision needed; instructions with what success looks like and what to do if it fails; a notice with who to ask; a web page with the next action. A personal essay can use an **echo ending**, returning to an image from the opening; a story can end on a moment of change instead of a moral.","Before you send, check the whole shape. Can you state the purpose in one sentence? Is the point in the title and the first lines? Does the middle follow one pattern? Do the headings tell? Are the sections short? Does the ending give the next step? Two quick tests: read only the headings, then read only the first sentence of each section. Either reading should give the main points in order."],
       pro:["“A conclusion must repeat the introduction” is a school rule, not a general one. Some essay formats and some teachers expect a restatement, and in a long report a short summary helps a reader who has forgotten the start. In a one-page message, a repeat only delays the next step.","A strong call to action names one action, one person and one time, and makes the action easy (a link, a reply option, a time to visit). Several requests at the end compete with each other; if there are several, number them and say which matters most.","For creative writing the rules change: readers often value an ending that trusts them to draw the meaning. Spelling out the moral can flatten a story that already showed it. The shape check above is for practical writing; story and essay shapes need their own questions."]},
      related:["point-first-openings","writing-outlines","calls-to-action","speech-closings"],
      read:[{book:"wfs", where:"Chapter 9, Section 9.4 “Writing Introductory and Concluding Paragraphs”"},{book:"govukw", where:"Writing guidelines: “Create a clear structure for your content”"}],
@@ -948,7 +948,7 @@ ICA.addUnit({
     {id:"w1u5-q11", lesson:"w1u5-l2", level:3, q:"Kofi’s notice starts with a paragraph about the building’s maintenance program. The second paragraph describes an inspection. The last sentence says the elevator will be off on Monday from 8 a.m. to noon. What is the best fix?", options:[
       {t:"Make the maintenance paragraph shorter", why:"Shorter background helps, but the news would still be last."},
       {t:"Add a sentence at the very start that tells residents the notice is important and that they should read all of it carefully", why:"Saying it is important is not the same as giving the news."},
-      {t:"Put the elevator news in the title and first sentence; move the background to the end", ok:true, why:"That is the inverted pyramid: the point first, background last."},
+      {t:"Put the elevator news in the title and first sentence; move the background to the end", ok:true, why:"That is the inverted pyramid: the point comes first and the background last."},
       {t:"Make the last sentence bold", why:"Bold helps readers see it, but many will stop before they reach it."}]},
     {id:"w1u5-q12", lesson:"w1u5-l2", level:2, q:"Which opening is throat-clearing?", options:[
       {t:"The library will close at 5 p.m. on Friday.", why:"This gives the news at once."},
@@ -972,9 +972,9 @@ ICA.addUnit({
       {t:"Problem and solution", why:"Setting up isn’t a problem to argue about; it is a sequence of steps."}]},
     {id:"w1u5-q16", lesson:"w1u5-l3", level:2, q:"Which step is written best?", options:[
       {t:"The cover should be opened if paper is stuck.", why:"No verb at the start, and the condition comes last."},
-      {t:"Open the cover, remove the paper, close the cover and print again.", why:"Four actions in one step."},
+      {t:"Open the cover, remove the paper, close the cover and print again.", why:"It puts four actions in one step."},
       {t:"Open the cover if the paper is stuck.", why:"The condition comes after the action."},
-      {t:"If paper is stuck, open the cover.", ok:true, why:"Condition first, then one action starting with a verb."}]},
+      {t:"If paper is stuck, open the cover.", ok:true, why:"The condition comes first, then one action that starts with a verb."}]},
     {id:"w1u5-q17", lesson:"w1u5-l3", level:1, q:"When should you use a numbered list instead of a bulleted list?", options:[
       {t:"When the order of the items matters", ok:true, why:"Numbers show order, and let people refer to item 3."},
       {t:"When the items are long", why:"Length doesn’t decide it; order does."},
@@ -988,13 +988,13 @@ ICA.addUnit({
     {id:"w1u5-q19", lesson:"w1u5-l3", level:3, q:"Amaru writes to the building group: “At least 9 bikes were stolen this year. The bike room lock is easy to open. A new lock costs $120. Please vote at Monday’s meeting.” Which pattern is he using?", options:[
       {t:"Time order", why:"The parts aren’t steps or events in sequence."},
       {t:"Comparison", why:"Only one option is described."},
-      {t:"Problem and solution", ok:true, why:"Problem, cause, solution with a cost, and the next step."},
+      {t:"Problem and solution", ok:true, why:"He gives the problem, the cause, a solution with a cost, and the next step."},
       {t:"The inverted pyramid", why:"The request is last, so it isn’t the most-important-first shape. He might move the vote request to the top."}]},
     {id:"w1u5-q20", lesson:"w1u5-l3", level:2, q:"Which list has parallel items?", options:[
-      {t:"Please bring: • a towel • you should bring a swimsuit • goggles are useful", why:"A noun, then a sentence, then another sentence."},
+      {t:"Please bring: • a towel • you should bring a swimsuit • goggles are useful", why:"It has a noun, then a sentence, then another sentence."},
       {t:"Please bring: • a towel • swimming • your goggles, if you have them, which help", why:"“Swimming” isn’t a thing to bring, and the last item is long and different."},
       {t:"Please bring: • bring a towel • a swimsuit • goggles", why:"The first item repeats the verb; the others are nouns."},
-      {t:"Please bring: • a towel • a swimsuit • goggles", ok:true, why:"Three noun phrases, after a lead-in."}]},
+      {t:"Please bring: • a towel • a swimsuit • goggles", ok:true, why:"It has three noun phrases after a lead-in."}]},
     {id:"w1u5-q21", lesson:"w1u5-l3", level:3, q:"Ngozi turns an argument for a later school start into five bullets. A reader says it now feels like a list of separate claims. Why?", options:[
       {t:"Bullets removed the links (“because,” “so”) between reasons", ok:true, why:"Arguments depend on links between ideas; paragraphs keep them."},
       {t:"Five bullets is too many for any list, so readers lose track of how the points fit together", why:"The number isn’t the problem; the kind of content is."},
@@ -1016,13 +1016,13 @@ ICA.addUnit({
       {t:"Level 3 headings must be in capitals", why:"There is no such rule."},
       {t:"It skips level 2", ok:true, why:"A level 3 heading should be inside a level 2 section."}]},
     {id:"w1u5-q25", lesson:"w1u5-l4", level:2, q:"Which heading is the weakest for a reader who scans?", options:[
-      {t:"Opening hours", why:"A short, familiar label that readers search for."},
+      {t:"Opening hours", why:"It is a short, familiar label that readers search for."},
       {t:"Miscellaneous", ok:true, why:"It says nothing about what is in the section, and often hides several topics."},
       {t:"How to book a lane", why:"It tells the reader what the section is for."},
       {t:"Prices: $4 a swim", why:"It gives the facts themselves."}]},
     {id:"w1u5-q26", lesson:"w1u5-l4", level:3, q:"Sun-hee’s club handbook has one section called “Membership” with fees, joining, rules and canceling in six paragraphs. Members keep emailing to ask how to cancel. What is the best fix?", options:[
       {t:"Make the “Membership” heading bold and bigger", why:"The heading still hides four topics."},
-      {t:"Add “(including canceling)” to the heading", why:"Better, but readers still have to search one long section."},
+      {t:"Add “(including canceling)” to the heading", why:"It is better, but readers still have to search one long section."},
       {t:"Split it into four sections with headings such as “How to cancel”", ok:true, why:"One topic per section lets members find what they need at once."},
       {t:"Move the whole section to the end of the handbook", why:"Moving it doesn’t make the canceling part easier to find."}]},
     {id:"w1u5-q27", lesson:"w1u5-l4", level:2, q:"Why use your word processor’s heading styles instead of bold text?", options:[
@@ -1031,10 +1031,10 @@ ICA.addUnit({
       {t:"Heading styles always use a nicer typeface and spacing, which makes a document look more professional to readers", why:"The look can be changed; what matters is the structure."},
       {t:"Bold text is not allowed in headings", why:"Many heading styles are bold."}]},
     {id:"w1u5-q28", lesson:"w1u5-l4", level:2, q:"Which set of level 2 headings is consistent?", options:[
-      {t:"How do I join? · Fees · Cancel any time", why:"A question, a topic and a statement."},
-      {t:"Joining · How much does it cost? · Rules for members are strict", why:"Three different kinds."},
-      {t:"How do I join? · How much does it cost? · How do I cancel?", ok:true, why:"All question headings, in the same form."},
-      {t:"Join now! · Fees · What are the rules?", why:"An instruction, a topic and a question."}]},
+      {t:"How do I join? · Fees · Cancel any time", why:"It mixes a question, a topic and a statement."},
+      {t:"Joining · How much does it cost? · Rules for members are strict", why:"It mixes three different kinds."},
+      {t:"How do I join? · How much does it cost? · How do I cancel?", ok:true, why:"They are all question headings, in the same form."},
+      {t:"Join now! · Fees · What are the rules?", why:"It mixes an instruction, a topic and a question."}]},
     {id:"w1u5-q29", lesson:"w1u5-l5", level:1, q:"What should the ending of an email request usually say?", options:[
       {t:"A summary of the whole email", why:"A short email doesn’t need a summary."},
       {t:"An apology for the email’s length", why:"An apology isn’t a next step."},
@@ -1048,11 +1048,11 @@ ICA.addUnit({
     {id:"w1u5-q31", lesson:"w1u5-l5", level:2, q:"Instructions for a new washing machine end with “7. Press Start.” What is missing?", options:[
       {t:"What success looks like, and what to do if it fails", ok:true, why:"Readers need to know it worked, and what to do if it didn’t."},
       {t:"A summary of steps 1 to 7", why:"A repeat doesn’t help someone standing at the machine."},
-      {t:"A thank-you to the reader", why:"Polite, but not what the reader needs."},
+      {t:"A thank-you to the reader", why:"It is polite, but not what the reader needs."},
       {t:"The history of the machine’s design", why:"Background doesn’t belong at the end of instructions."}]},
     {id:"w1u5-q32", lesson:"w1u5-l5", level:2, q:"Which ending is strongest for a short story about a girl who finally talks to her new neighbor?", options:[
       {t:"And that taught her that it is always good to be friendly.", why:"It spells out a moral the story already showed."},
-      {t:"In conclusion, the girl and her neighbor became friends.", why:"A school-style summary, not a story ending."},
+      {t:"In conclusion, the girl and her neighbor became friends.", why:"It is a school-style summary, not a story ending."},
       {t:"That evening, there were two cups on the balcony instead of one.", ok:true, why:"An image shows the change and trusts the reader."},
       {t:"The end. I hope you liked this story.", why:"This talks about the story instead of ending it."}]},
     {id:"w1u5-q33", lesson:"w1u5-l5", level:3, q:"Before publishing a guide, Pita reads only its headings: “Start here,” “More,” “Next,” “Last things.” Then he reads only the first sentence of each section, and the main points come through clearly. What should he do?", options:[

@@ -86,7 +86,7 @@ ICA.addUnit({
       {lab:"speak", task:"a1u7-l1-s0", t:"Starting recording: talking to Jordan", prompt:"Jordan says: “Hi! You wanted to talk?” In about 60 seconds, answer Jordan directly. Say what happened (with specific facts), how it affects you and what you would like. Then ask for Jordan’s view. Use a calm voice. Read the card silently first, then say only your answer. Do it once, without practicing first.", seconds:60, textLabel:"Your card (read it silently, then answer Jordan)", text:"**The situation.** You and Jordan work on the same team. Every Thursday at noon, Jordan sends you their numbers, and you finish the weekly report by Friday at 10. Three times this month, Jordan’s numbers came on Friday morning. You had to rush, and once the report went out late. You asked Jordan for a short chat, and now you sit down together.\n\n**Jordan:** “Hi! You wanted to talk?”\n\n**Your task (about 60 seconds):** answer Jordan. Say what happened (with specific facts), how it affects you and what you would like. Then ask for Jordan’s view.", rubric:["I spoke to Jordan directly, not about Jordan","I described what happened, with specific facts","I said how it affects me or the work","I said what I would like","I asked for Jordan’s view","My voice stayed calm and steady"]}
     ]},
     {h:"After the recording", body:[
-      "Play your take once. Tick only the rubric points you can really hear. Then leave it. You will come back to it at the end of the unit.",
+      "Play your take once. Check off only the rubric points you can really hear. Then leave it. You will come back to it at the end of the unit.",
       "Notice one more thing: how did your body feel just before you pressed Record? Many people feel a little tense even when the situation is invented. That is normal, and lesson 10 has ways to work with it.",
       {tip:"Your takes stay in this browser on this device; the Speaking Lab doesn’t upload them. The pace meter is different: in some browsers (Chrome, for example), its speech-to-text sends your voice to the browser maker’s servers. To avoid that, choose **Record** instead of **Pace** on devices that offer that choice. Where there is no such choice, keep real situations out of the lab: use invented names and details, or your device’s own voice recorder."}
     ]},
@@ -606,7 +606,7 @@ ICA.addUnit({
       {t:"A gentle start-up", why:"That is a calm way to raise a concern, from Gottman."},
       {t:"An “I” statement", why:"His thought about the coworker is a character judgment."}]},
     {id:"a1u7-l4-x5", after:6, type:"order", q:"Put the parts of the pattern in order.", items:[
-      {t:"When the bins aren’t taken out on Tuesday night…", why:"Start with the specific behavior."},
+      {t:"When the trash isn’t taken out on Tuesday night…", why:"Start with the specific behavior."},
       {t:"…the kitchen smells all week…", why:"Then the effect."},
       {t:"…and I have people over on Wednesdays.", why:"Then what matters to you."},
       {t:"Could you set a reminder for Tuesday evenings?", why:"End with a request."}]},
@@ -758,7 +758,7 @@ ICA.addUnit({
       {t:"It was an observation", why:"It was a request (or a demand), not an observation."},
       {t:"It shows his need for rest", why:"He may need rest, but the point is the threat after the no."}]},
     {id:"a1u7-l5-x6", after:6, type:"mcq", q:"Which request is specific, positive and doable now?", options:[
-      {t:"“Be more respectful.”", why:"Too vague: what exactly should change?"},
+      {t:"“Be more respectful.”", why:"It is too vague: what exactly should change?"},
       {t:"“Stop being late.”", why:"It says what to stop, not what to do."},
       {t:"“Would you text me by six if you’ll be home late?”", ok:true, why:"Clear, positive and possible."},
       {t:"“I want you to care more about this family and our time.”", why:"Vague, and it suggests they don’t care."}]},
@@ -1329,10 +1329,10 @@ ICA.addUnit({
       {t:"“I understand the concern, and I’d like to show you the data.”", b:0, why:"Both parts stay."},
       {t:"“Good point, but that’s not how we do things here.”", b:1, why:"The “but” closes the point."}]},
     {id:"a1u7-l9-x7", after:8, type:"mcq", q:"Which request for feedback will probably get the most useful answer?", options:[
-      {t:"“Any feedback?”", why:"Too open; people often answer “No, all good.”"},
+      {t:"“Any feedback?”", why:"It is too open; people often answer “No, all good.”"},
       {t:"“Was there a moment in my talk where you lost the thread?”", ok:true, why:"Small and specific, so it is easy to answer honestly."},
       {t:"“I did well, didn’t I?”", why:"This invites agreement, not feedback."},
-      {t:"“Tell me everything I did wrong, from the start to the very end.”", why:"Too broad, and it invites a long list."}]},
+      {t:"“Tell me everything I did wrong, from the start to the very end.”", why:"It is too broad, and it invites a long list."}]},
     {id:"a1u7-l9-x8", after:13, type:"sort", q:"Good practice or a mistake when receiving feedback?", buckets:["Good practice","Mistake"], items:[
       {t:"Asking for an example", b:0, why:"It turns a label into something specific."},
       {t:"Replying “Well, you do it too”", b:1, why:"Switchtracking to the giver."},
@@ -1508,7 +1508,7 @@ ICA.addUnit({
     {h:"Putting it together", body:[
       {lead:"Each lesson in this unit gave you one tool. In a real conversation, you use several, in an order that makes sense."},
       "A useful [[conversation-map|conversation map]] has five steps:",
-      {ol:["**Open** from the third story: name the topic, invite the other person (lesson 3).","**Say what happened and its impact,** with an “I” statement or the four NVC parts (lessons 4 and 5).","**Listen to their side.** Ask, paraphrase, acknowledge (lessons 9 and 10).","**Solve together.** Talk about interests, look for options (lessons 2 and 3).","**Agree a next step** and a time to check how it is going."]},
+      {ol:["**Open** from the third story: name the topic, invite the other person (lesson 3).","**Say what happened and its impact,** with an “I” statement or the four NVC parts (lessons 4 and 5).","**Listen to their side.** Ask, paraphrase, acknowledge (lessons 9 and 10).","**Solve together.** Talk about interests, look for options (lessons 2 and 3).","**Agree on a next step** and a time to check how it is going."]},
       "Plan for three possible turns too: **pushback** (an “and” sentence, or a calm repeat), **heat** (a lower voice, an acknowledgment, or a break), and **your own part** (a short, real apology if you contributed)."
     ]},
     {h:"A worked plan: Ines and Yusuf", body:[
@@ -1570,7 +1570,7 @@ ICA.addUnit({
       {t:"Say what happened and its impact", why:"Facts and an “I” statement."},
       {t:"Listen to their side", why:"Ask, paraphrase, acknowledge."},
       {t:"Solve together", why:"Interests and options."},
-      {t:"Agree a next step", why:"Decide what happens and when you will check."}]},
+      {t:"Agree on a next step", why:"Decide what happens and when you will check."}]},
     {id:"a1u7-l11-x2", after:2, type:"mcq", q:"Which part of a conversation map should usually be written out word for word?", options:[
       {t:"The opening sentence", ok:true, why:"The opening is the hardest moment; a prepared sentence carries you through it."},
       {t:"Everything, so nothing is forgotten", why:"A full script stops you from listening."},
@@ -1801,7 +1801,7 @@ ICA.addUnit({
      {t:"Keep a record and get support from HR or someone she trusts", ok:true, why:"This is possible harassment. Support comes first."},
      {t:"Ask a group of coworkers to come with her and confront him together", why:"A surprise confrontation can escalate and still doesn’t protect her."}]},
    {id:"a1u7-q05", lesson:"a1u7-l1", level:1, q:"Which is one of Rose’s three questions before you decide to stay quiet?", options:[
-     {t:"Is the other person a good listener?", why:"Not one of the three."},
+     {t:"Is the other person a good listener?", why:"That is not one of the three."},
      {t:"Will it have consequences later?", ok:true, why:"A problem ignored now may grow or harm a result you care about."},
      {t:"Who is more senior?", why:"Power can matter, but this isn’t one of Rose’s questions."},
      {t:"Can I win the argument?", why:"Winning is not the point of the questions."}]},
@@ -1817,8 +1817,8 @@ ICA.addUnit({
      {t:"Competing", why:"Competing is high on assertiveness but low on cooperativeness."},
      {t:"Collaborating", ok:true, why:"It tries to meet both people’s concerns fully."},
      {t:"Accommodating", why:"Accommodating is low on assertiveness."}]},
-   {id:"a1u7-q08", lesson:"a1u7-l2", level:2, q:"Every time her flatmate suggests a plan, Elif says “Sure, whatever you want,” but she gets more and more annoyed. What is the main risk of her style?", options:[
-     {t:"Her flatmate will feel unheard", why:"Her flatmate gets their way; it is Elif who is unheard."},
+   {id:"a1u7-q08", lesson:"a1u7-l2", level:2, q:"Every time her roommate suggests a plan, Elif says “Sure, whatever you want,” but she gets more and more annoyed. What is the main risk of her style?", options:[
+     {t:"Her roommate will feel unheard", why:"Her roommate gets their way; it is Elif who is unheard."},
      {t:"Resentment, and her own ideas are lost", ok:true, why:"These are the main risks of accommodating by habit."},
      {t:"It takes too much time", why:"Accommodating is quick; collaborating takes time."},
      {t:"Nothing; accommodating has no risks", why:"Every style has risks."}]},
@@ -1863,7 +1863,7 @@ ICA.addUnit({
      {t:"Raise it in front of their two employees, so there are witnesses to what is said", why:"Others present without warning can make the partner feel trapped."},
      {t:"Send a detailed email with all his concerns at midnight", why:"Text carries less tone, and late night is a poor time."},
      {t:"Ask for an hour on Thursday morning in the office, then talk face to face", ok:true, why:"A planned time, enough time, and a face-to-face talk."},
-     {t:"Mention it quickly at the end of a long day", why:"Not enough time, and both are tired."}]},
+     {t:"Mention it quickly at the end of a long day", why:"That is not enough time, and both are tired."}]},
    {id:"a1u7-q17", lesson:"a1u7-l3", level:2, q:"Which opening starts from the third story?", options:[
      {t:"“You’ve been ignoring my emails all month.”", why:"It starts from the speaker’s story."},
      {t:"“Can we talk about how we use email on this project? I think we expect different things.”", ok:true, why:"It names the topic as a difference between two views and invites the other person in."},
@@ -2005,10 +2005,10 @@ ICA.addUnit({
 
    /* ---- Lesson 8 ---- */
    {id:"a1u7-q43", lesson:"a1u7-l8", level:1, q:"What does SBI stand for?", options:[
-     {t:"Speak, Breathe, Insist", why:"Not the model."},
+     {t:"Speak, Breathe, Insist", why:"That is not the model."},
      {t:"Situation, Behavior, Impact", ok:true, why:"When and where, what they did, what it changed."},
-     {t:"Summary, Benefit, Idea", why:"Not the model."},
-     {t:"Strength, Balance, Improvement", why:"Not the model."}]},
+     {t:"Summary, Benefit, Idea", why:"That is not the model."},
+     {t:"Strength, Balance, Improvement", why:"That is not the model."}]},
    {id:"a1u7-q44", lesson:"a1u7-l8", level:2, q:"Pablo’s manager says, “Good job this week.” Pablo wants to know if he is on track for a promotion. What kind of feedback is Pablo looking for?", options:[
      {t:"Appreciation", why:"That is what he received."},
      {t:"Coaching", why:"Coaching is about how to improve."},
@@ -2062,10 +2062,10 @@ ICA.addUnit({
      {t:"“I see the emails are short, and customers like fast replies. Could I add a greeting?”", ok:true, why:"It holds both views and suggests a step."},
      {t:"“Okay, whatever you say.”", why:"Passive, and no real view."}]},
    {id:"a1u7-q54", lesson:"a1u7-l9", level:1, q:"Which question for feedback will probably get the most useful answer?", options:[
-     {t:"“Any thoughts?”", why:"Too open; people often answer “No, all good.”"},
+     {t:"“Any thoughts?”", why:"It is too open; people often answer “No, all good.”"},
      {t:"“What’s one thing I could do differently in the next client call?”", ok:true, why:"Small and specific."},
      {t:"“I was great, right?”", why:"It invites agreement."},
-     {t:"“Please tell me honestly everything that’s wrong with me. I can take it.”", why:"Too broad and about the person."}]},
+     {t:"“Please tell me honestly everything that’s wrong with me. I can take it.”", why:"It is too broad and about the person."}]},
 
    /* ---- Lesson 10 ---- */
    {id:"a1u7-q55", lesson:"a1u7-l10", level:1, q:"Which phrase usually lowers the heat?", options:[
@@ -2093,7 +2093,7 @@ ICA.addUnit({
      {t:"Move away, get help, and follow the shop’s safety rules", ok:true, why:"Safety comes first, and the procedure exists for this."},
      {t:"Give the refund quietly and say nothing to anyone afterward", why:"Her manager needs to know, and her safety matters."},
      {t:"Call a 20-minute break", why:"Breaks are for heated arguments, not threats."}]},
-   {id:"a1u7-q60", lesson:"a1u7-l10", level:2, q:"A family chat about a holiday is filling up with angry messages. Which move fits the lesson?", options:[
+   {id:"a1u7-q60", lesson:"a1u7-l10", level:2, q:"A family chat about a vacation is filling up with angry messages. Which move fits the lesson?", options:[
      {t:"Reply to every message in detail", why:"More text usually adds heat."},
      {t:"Suggest a video call on Saturday and stop posting until then", ok:true, why:"Voice carries more tone, and the pause stops the pile-up."},
      {t:"Leave the group without a word", why:"That can feel like stonewalling."},
@@ -2103,7 +2103,7 @@ ICA.addUnit({
    {id:"a1u7-q61", lesson:"a1u7-l11", level:1, q:"What is the last step of the conversation map?", options:[
      {t:"Open from the third story", why:"That is the first step."},
      {t:"Listen to their side", why:"That is the middle."},
-     {t:"Agree a next step", ok:true, why:"End with what happens next and when you will check."},
+     {t:"Agree on a next step", ok:true, why:"End with what happens next and when you will check."},
      {t:"Say what happened", why:"That is the second step."}]},
    {id:"a1u7-q62", lesson:"a1u7-l11", level:2, q:"Yuki writes her whole conversation word for word and plans to read it. What is the main risk?", options:[
      {t:"She will forget the facts", why:"A script helps with facts; the risk is elsewhere."},

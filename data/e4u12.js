@@ -172,7 +172,7 @@ ICA.addUnit({
    goals:[
      "Separate the four research questions about civil war: onset, duration, termination and recurrence",
      "Explain the greed, grievance and feasibility arguments, with the measurement problems behind them",
-     "Summarize the “new wars” thesis and the main critiques, including Kalyvas on violence",
+     "Summarize the “new wars” argument and the main critiques, including Kalyvas on violence",
      "Explain commitment problems, spoilers and the debate over victories versus settlements",
      "Analyze a real peace process (Nepal) using these ideas",
      "Choose the right dataset for a civil war question"
@@ -238,7 +238,7 @@ ICA.addUnit({
         "**“Civil wars are caused by ethnic diversity.”** Diversity alone predicts war poorly; exclusion, inequality between groups and weak states matter more.",
         "**“Greed means rebels are criminals.”** Collier and Hoeffler measured opportunity, not motives, and later moved to feasibility. Governments and their allies can profit from war economies too.",
         "**“A signed agreement means the war is over.”** Many wars recur. Implementation, guarantees and inclusion decide whether a signature becomes peace.",
-        "**“New wars are a fact, not a debate.”** Kaldor’s thesis remains contested; use it as a lens and test it against your case."
+        "**“New wars are a fact, not a debate.”** Kaldor’s argument remains contested; use it as a lens and test it against your case."
       ]}
     ]}
    ],
@@ -257,8 +257,8 @@ ICA.addUnit({
       {t:"Commodity exports mean rebels are motivated by ideology", why:"The debate was between greed and state weakness, not ideology."}
     ]},
     {id:"e4u12-l2-x3", type:"match", q:"Match each work to its main argument.", pairs:[
-      ["Kaldor, *New and Old Wars* (1999)","Post-Cold War wars are fought over identity and against civilians. They are financed by a globalized war economy","The “new wars” thesis."],
-      ["Kalyvas, “‘New’ and ‘Old’ Civil Wars” (2001)","Most supposedly new features existed in older civil wars too","The main critique of the thesis."],
+      ["Kaldor, *New and Old Wars* (1999)","Post-Cold War wars are fought over identity and against civilians. They are financed by a globalized war economy","The “new wars” argument."],
+      ["Kalyvas, “‘New’ and ‘Old’ Civil Wars” (2001)","Most supposedly new features existed in older civil wars too","The main critique of the argument."],
       ["Kalyvas, *The Logic of Violence in Civil War* (2006)","Armed groups use selective violence to control territory and deter defection","His theory of violence against civilians."],
       ["Stedman, “Spoiler Problems” (1997)","Peace processes are threatened by limited, greedy and total spoilers","His typology of spoilers."],
       ["Toft, *Securing the Peace* (2010)","Wars ended by victory, especially rebel victory, recur less often than wars ended by negotiation","A challenge to the preference for settlements."]
@@ -1373,7 +1373,7 @@ ICA.addUnit({
      pro:[
       "**Influence.** Her work is central to the local turn and to debates on the culture of international organizations.",
       "**Critiques.** Some scholars warn that “local” approaches can idealize local actors; others ask how far ethnographic findings generalize. Pair her with quantitative studies of peacekeeping for a full picture.",
-      {tip:"*Peaceland* is a model of how to study an organization’s everyday practices for a thesis."}
+      {tip:"*Peaceland* is a model of how to study an organization’s everyday practices for a dissertation."}
      ]
     },
     related:["liberal-peace-debate","peace-operations","ir-fieldwork"],
@@ -1527,8 +1527,8 @@ ICA.addUnit({
      {t:"Inequality between individuals is still the best measure, so the old result stands", why:"The point is that group-level measures capture the mechanism better."},
      {t:"Only greed explains war", why:"Most scholars now combine explanations."}]},
    {id:"e4u12-q13", lesson:"e4u12-l2", level:1, q:"Who wrote “‘New’ and ‘Old’ Civil Wars: A Valid Distinction?” (2001)?", options:[
-     {t:"Stathis Kalyvas", ok:true, why:"Right: the main critique of Kaldor’s thesis."},
-     {t:"Mary Kaldor", why:"She proposed the new wars thesis."},
+     {t:"Stathis Kalyvas", ok:true, why:"Right: the main critique of Kaldor’s argument."},
+     {t:"Mary Kaldor", why:"She proposed the new wars argument."},
      {t:"Paul Collier", why:"Collier worked on the economics of civil war."},
      {t:"Barbara Walter", why:"Walter works on commitment problems and settlement."}]},
    {id:"e4u12-q14", lesson:"e4u12-l2", level:2, q:"In Kalyvas’s *The Logic of Violence in Civil War*, why do armed groups often use violence against civilians?", options:[

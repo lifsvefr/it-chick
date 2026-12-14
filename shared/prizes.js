@@ -586,7 +586,7 @@ P.tokenLine = function(){
 };
 function lineInner(t){
   return P.TOKEN_SVG + '<span aria-hidden="true">1 token to play · you have ' + t.total + '</span>' +
-    '<span class="tk-sub" aria-hidden="true">' + (t.free ? t.free + ' free today' + (t.earned ? ' + ' + t.earned + ' earned' : '') : t.earned ? t.earned + ' earned' : 'Out of tokens. ' + TOK.free + ' free ones come back tomorrow.') + '</span>' +
+    '<span class="tk-sub" aria-hidden="true">' + (t.free ? t.free + ' free today' + (t.earned ? ' + ' + t.earned + ' earned' : '') : t.earned ? t.earned + ' earned' : 'Out of tokens. ' + TOK.free + ' free tokens refill tomorrow.') + '</span>' +
     '<span class="tk-sr">One token to play. You have ' + P.tok(t.total) + (t.free ? ', ' + t.free + ' of them free today' : '') + '.</span>';
 }
 /* the out-of-tokens screen, in the retro style. o.game: the game's name (o.lead: a whole first line instead); o.learn: [{id or href, label}] (the free
@@ -598,7 +598,7 @@ P.outHTML = function(o){
     '<h2 id="tk-out-h" tabindex="-1">Out of tokens</h2>' +
     '<p class="tk-lead">' + esc(o.lead || (o.game || "Just for fun") + " costs 1 token a run.") + '</p>' +
     '<ul>' +
-      '<li><span aria-hidden="true">' + TOK.free + '</span><span><b>' + TOK.free + ' free tokens</b> come back tomorrow.</span></li>' +
+      '<li><span aria-hidden="true">' + TOK.free + '</span><span><b>' + TOK.free + ' free tokens</b> refill tomorrow.</span></li>' +
       '<li><span aria-hidden="true">+' + TOK.lesson + '</span><span><b>Finish a lesson to earn a token.</b> Finish a whole unit for ' + TOK.unit + ' more.</span></li>' +
       '<li><span aria-hidden="true">' + TOK.tradeTickets + '</span><span><b>Trade ' + TOK.tradeTickets + ' tickets for ' + TOK.tradeTokens + ' tokens.</b> You have ' + P.tk(st.tickets) + '.' + (can ? '' : ' Win tickets in any game, the learning ones too.') + '</span></li>' +
     '</ul>' +

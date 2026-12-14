@@ -46,7 +46,7 @@ ICA.addUnit({
        prompt:"Make an A4 poster for a free evening talk at a library. Put every fact from the brief on it, and arrange them so people walking past notice it and find the date and place quickly. Spend about 20 minutes, then save.",
        text:"**Starting task: a poster for a talk.**\n\nThe city library hosts a free evening talk. Make an A4 poster for it, to hang on noticeboards around town.\n\n**Title:** “Signs of the City”\n**Subtitle:** “How street signs, maps and symbols help us find our way”\n**Speaker:** “Dr. Amara Okafor, wayfinding designer”\n**When:** “Thursday, March 12, 6:30–7:30 p.m.”\n**Where:** “Riverside Library, Room 2 (step-free entrance on Mill Street)”\n**Cost:** “Free. No booking needed.”\n\n**Your task:** the lab opens a blank poster. Add the facts with the text tools, and arrange them so people notice the poster and can find the date and place quickly. You may use any fonts, colors and shapes.\n\nSpend about 20 minutes. There is no wrong answer. In lesson 10 you will make the same poster again and compare the two.",
        rubric:["Every fact from the brief is on my poster","The title is the first thing people notice","The date, time and place are easy to find together","Someone could read the title from a few steps away","I saved my poster in the lab"]},
-      "In the lab, use the buttons under the page to add a heading, text or a shape. Tap a block to select it and drag it to move it. When you finish, tick only the rubric points that are really true, and keep your poster."
+      "In the lab, use the buttons under the page to add a heading, text or a shape. Tap a block to select it and drag it to move it. When you finish, check only the rubric points that are really true, and keep your poster."
     ]},
     {h:"Writing: the first visual communication", body:[
       "Writing is the oldest kind of [[visual-communication|visual communication]] that still works the same way: marks that stand for words. It began in several places, at different times:",
@@ -177,10 +177,10 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l1-x3", after:4, type:"order", q:"Put these steps in the history of printing in order, from earliest to latest.", items:[
       {t:"The Diamond Sutra is printed from woodblocks in China", why:"868: the oldest dated printed book."},
-      {t:"Bi Sheng makes movable type from baked clay", why:"The 1040s, in China."},
-      {t:"Jikji is printed with movable metal type in Korea", why:"1377."},
-      {t:"Gutenberg’s Bible is finished in Mainz", why:"Around 1455."},
-      {t:"Senefelder invents lithography in Munich", why:"1796."}
+      {t:"Bi Sheng makes movable type from baked clay", why:"This happened in the 1040s, in China."},
+      {t:"Jikji is printed with movable metal type in Korea", why:"This happened in 1377."},
+      {t:"Gutenberg’s Bible is finished in Mainz", why:"This happened around 1455."},
+      {t:"Senefelder invents lithography in Munich", why:"This happened in 1796."}
     ]},
     {id:"d1u2-l1-x4", after:2, type:"match", q:"Match each writing tool to the mark it makes.", pairs:[
       ["A cut reed pressed into wet clay","Wedge shapes","Cuneiform got its name from these wedges."],
@@ -367,12 +367,12 @@ ICA.addUnit({
       {t:"Using only black and white", why:"The prints they admired were in color."}
     ]},
     {id:"d1u2-l2-x6", after:7, type:"sort", q:"Sort each item by movement.", buckets:["Arts and Crafts","Art Nouveau"], items:[
-      {t:"Hand-printed books with dense borders", b:0, why:"Morris’s Kelmscott Press."},
+      {t:"Hand-printed books with dense borders", b:0, why:"Morris’s Kelmscott Press made books like these."},
       {t:"A tall theater poster with a halo-like arch behind the actor", b:1, why:"That describes Mucha’s *Gismonda* poster."},
-      {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard’s design."},
-      {t:"The belief that work should give the maker pleasure and pride", b:0, why:"An idea Morris took from Ruskin."},
+      {t:"Green iron Métro entrances shaped like plants, Paris 1900", b:1, why:"Hector Guimard designed them."},
+      {t:"The belief that work should give the maker pleasure and pride", b:0, why:"Morris took this idea from Ruskin."},
       {t:"A name taken from a Paris shop opened in 1895", b:1, why:"Siegfried Bing’s Maison de l’Art Nouveau."},
-      {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"Morris’s firm."}
+      {t:"Wallpapers of repeating leaves and birds, made by a company founded in 1861", b:0, why:"This was Morris’s firm."}
     ]},
     {id:"d1u2-l2-x7", after:12, type:"mcq", q:"A volunteer wants a notice about a changed bus route in full Art Nouveau style, with a curly frame around every line. What is the best advice?", options:[
       {t:"Go ahead, because a beautiful notice is always read more carefully than a plain one", why:"Decoration can slow people down when they need facts quickly."},
@@ -510,10 +510,10 @@ ICA.addUnit({
       {t:"Function doesn’t matter as long as the form is new", why:"That is the opposite of the phrase."}
     ]},
     {id:"d1u2-l3-x2", after:1, type:"order", q:"Put these events in the history of the Bauhaus in order.", items:[
-      {t:"Walter Gropius founds the school in Weimar", why:"1919."},
-      {t:"The school moves to Dessau", why:"1925."},
-      {t:"The school reopens in Berlin after Dessau closes it", why:"1932."},
-      {t:"The teachers close the school for good after a police raid", why:"1933."}
+      {t:"Walter Gropius founds the school in Weimar", why:"This happened in 1919."},
+      {t:"The school moves to Dessau", why:"This happened in 1925."},
+      {t:"The school reopens in Berlin after Dessau closes it", why:"This happened in 1932."},
+      {t:"The teachers close the school for good after a police raid", why:"This happened in 1933."}
     ]},
     {id:"d1u2-l3-x3", after:3, type:"mcq", q:"What is a serif?", options:[
       {t:"A small finishing stroke at the end of a letter’s main strokes", ok:true, why:"Letters without these strokes are called sans serif."},
@@ -714,7 +714,7 @@ ICA.addUnit({
     {id:"d1u2-l4-x2", after:2, type:"match", q:"Match each typeface to its description.", pairs:[
       ["Neue Haas Grotesk","The 1957 name of the typeface renamed Helvetica in 1960","Stempel renamed it to sell it outside Switzerland."],
       ["Univers","Adrian Frutiger’s 1957 family, with numbered weights and widths","Numbers replaced names such as “bold condensed”."],
-      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","A geometric sans, from the previous lesson."],
+      ["Futura","Paul Renner’s 1927 sans serif built from circles and lines","It is a geometric sans serif, from the previous lesson."],
       ["Inter","A free grotesque sans serif in the Design Lab","It follows the Helvetica tradition."]
     ]},
     {id:"d1u2-l4-x3", after:3, type:"mcq", q:"In a layout grid, what is a gutter?", options:[
@@ -901,7 +901,7 @@ ICA.addUnit({
     {id:"d1u2-l5-x3", after:2, type:"order", q:"Put the steps for drawing an eight-point star in order.", items:[
       {t:"Draw a circle and mark its center", why:"Everything else depends on the circle."},
       {t:"Draw four lines through the center to mark 8 equal points", why:"The points control the star."},
-      {t:"Join every other point to make a square", why:"The first square."},
+      {t:"Join every other point to make a square", why:"This makes the first square."},
       {t:"Join the other four points to make a second square", why:"It is turned 45 degrees from the first."},
       {t:"Trace the outline of both squares together", why:"The outline is the star."}
     ]},
@@ -914,8 +914,8 @@ ICA.addUnit({
     {id:"d1u2-l5-x5", after:9, type:"match", q:"Match each tradition to its people or place.", pairs:[
       ["Adinkra stamped cloth","Asante, Ghana","Symbols are stamped with carved calabash stamps."],
       ["Bogolanfini (mud cloth)","Mali","Patterns are painted with fermented mud."],
-      ["Block-printed cotton","Rajasthan, India","Towns such as Sanganer and Bagru."],
-      ["Formline art","Northwest Coast of North America","Haida, Tlingit, Tsimshian and other nations."]
+      ["Block-printed cotton","Rajasthan, India","Towns such as Sanganer and Bagru are known for it."],
+      ["Formline art","Northwest Coast of North America","Haida, Tlingit, Tsimshian and other nations make it."]
     ]},
     {id:"d1u2-l5-x6", after:6, type:"mcq", q:"Why do modern designers often point to Japanese kamon when they talk about logos?", options:[
       {t:"They use many colors and fine details that need a large size", why:"Most kamon are one color and simple."},
@@ -1258,11 +1258,11 @@ ICA.addUnit({
       {t:"To pass the WCAG contrast minimum", why:"Colors of similar lightness usually have low contrast."}
     ]},
     {id:"d1u2-l7-x3", after:4, type:"sort", q:"Sort each feature by movement.", buckets:["Psychedelia (1960s)","Punk (late 1970s)"], items:[
-      {t:"Letters stretched to fill a round shape", b:0, why:"Wes Wilson’s swelling lettering."},
-      {t:"Letters cut from newspapers, like a ransom note", b:1, why:"Jamie Reid’s method."},
-      {t:"Bright colors of similar lightness that seem to vibrate", b:0, why:"Moscoso’s colors."},
+      {t:"Letters stretched to fill a round shape", b:0, why:"Wes Wilson drew swelling letters like these."},
+      {t:"Letters cut from newspapers, like a ransom note", b:1, why:"This was Jamie Reid’s method."},
+      {t:"Bright colors of similar lightness that seem to vibrate", b:0, why:"Moscoso used colors like these."},
       {t:"Photocopied zines made by fans", b:1, why:"Cheap copying made zines easy to spread."},
-      {t:"Posters for concerts at the Fillmore and the Avalon Ballroom", b:0, why:"San Francisco, 1966–1967."},
+      {t:"Posters for concerts at the Fillmore and the Avalon Ballroom", b:0, why:"These posters were made in San Francisco in 1966–1967."},
       {t:"A do-it-yourself, “anyone can make this” attitude", b:1, why:"It matched punk music."}
     ]},
     {id:"d1u2-l7-x4", after:3, type:"mcq", q:"What do Tadanori Yokoo in Japan and Rogério Duarte in Brazil show about the 1960s?", options:[
@@ -1274,7 +1274,7 @@ ICA.addUnit({
     {id:"d1u2-l7-x5", after:7, type:"match", q:"Match each name to the work.", pairs:[
       ["Wolfgang Weingart","Broke Swiss order from inside the Basel school","He taught there from 1968."],
       ["Memphis Group","Clashing colors and squiggles in furniture and objects, Milan","Founded in 1981, led by Ettore Sottsass."],
-      ["Emigre","A magazine of new digital typefaces, from 1984","Rudy VanderLans and Zuzana Ličko."],
+      ["Emigre","A magazine of new digital typefaces, from 1984","Rudy VanderLans and Zuzana Ličko made it."],
       ["David Carson","Overlapping, cut type in the 1990s music magazine *Ray Gun*","Sometimes hard to read, on purpose."]
     ]},
     {id:"d1u2-l7-x6", after:8, type:"mcq", q:"Which situation is the best fit for a layered, hard-to-read postmodern layout?", options:[
@@ -1424,12 +1424,12 @@ ICA.addUnit({
       {t:"A computer program from the 1980s", why:"It was a manual method used before such programs."}
     ]},
     {id:"d1u2-l8-x2", after:7, type:"order", q:"Put these events in order, from earliest to latest.", items:[
-      {t:"The Apple Macintosh is released, with Susan Kare’s icons", why:"1984."},
-      {t:"PageMaker, PostScript and the LaserWriter start desktop publishing", why:"1985."},
-      {t:"The first website goes online", why:"1991."},
-      {t:"The W3C publishes CSS", why:"1996."},
-      {t:"Shigetaka Kurita designs 176 emoji for i-mode", why:"1999."},
-      {t:"Ethan Marcotte describes responsive web design", why:"2010."}
+      {t:"The Apple Macintosh is released, with Susan Kare’s icons", why:"This happened in 1984."},
+      {t:"PageMaker, PostScript and the LaserWriter start desktop publishing", why:"This happened in 1985."},
+      {t:"The first website goes online", why:"This happened in 1991."},
+      {t:"The W3C publishes CSS", why:"This happened in 1996."},
+      {t:"Shigetaka Kurita designs 176 emoji for i-mode", why:"This happened in 1999."},
+      {t:"Ethan Marcotte describes responsive web design", why:"This happened in 2010."}
     ]},
     {id:"d1u2-l8-x3", after:1, type:"mcq", q:"Why do outline letters stay sharp when you make them very large, but bitmap letters don’t?", options:[
       {t:"Outline letters are described by points and curves that can be redrawn at any size", ok:true, why:"The computer recalculates the shape for each size."},
@@ -1453,7 +1453,7 @@ ICA.addUnit({
       {t:"A notes app that looks like yellow lined paper", b:0, why:"It imitates a physical object."},
       {t:"Solid-colored buttons with simple icons", b:1, why:"No fake textures."},
       {t:"A calendar with stitched leather edges", b:0, why:"It imitates leather."},
-      {t:"Clear type on plain backgrounds, with no shine", b:1, why:"Typical of flat design from around 2013."},
+      {t:"Clear type on plain backgrounds, with no shine", b:1, why:"This is typical of flat design from around 2013."},
       {t:"A bookshelf made to look like real wood", b:0, why:"It imitates wood."}
     ]},
     {id:"d1u2-l8-x7", after:7, type:"mcq", q:"What does responsive web design mean?", options:[
@@ -1597,14 +1597,14 @@ ICA.addUnit({
    try:[
     {id:"d1u2-l9-x1", after:1, type:"mcq", q:"What is a design system?", options:[
       {t:"A computer that makes designs automatically, without any designers", why:"A design system is a set of shared rules and parts used by people."},
-      {t:"Shared rules and ready-made parts for consistent products", ok:true, why:"Colors, type, spacing and components, with guidance."},
+      {t:"Shared rules and ready-made parts for consistent products", ok:true, why:"It includes colors, type, spacing and components, with guidance."},
       {t:"A single poster design", why:"A system covers many designs."},
       {t:"A printing press", why:"It is a set of rules and parts, not a machine."}
     ]},
     {id:"d1u2-l9-x2", after:1, type:"order", q:"Put the layers of a design system in order, from the most basic to the most complete.", items:[
       {t:"Basic choices: colors, type sizes, spacing", why:"Everything else is built from these."},
       {t:"Components: buttons, fields, cards", why:"Built from the basic choices."},
-      {t:"Screens: complete pages of an app or website", why:"Built from the components."}
+      {t:"Screens: complete pages of an app or website", why:"Screens are built from the components."}
     ]},
     {id:"d1u2-l9-x3", after:4, type:"mcq", q:"A web page shows empty boxes instead of some Arabic words. What is the most likely cause?", options:[
       {t:"The text was typed incorrectly", why:"The characters may be correct; the font can’t draw them."},
@@ -1751,11 +1751,11 @@ ICA.addUnit({
       {t:"The colors red, yellow and blue", why:"Colors are free to use."}
     ]},
     {id:"d1u2-l10-x3", after:2, type:"sort", q:"Is each choice fine to borrow in a style study, or not fine to copy?", buckets:["Fine to borrow","Not fine to copy"], items:[
-      {t:"A six-column grid with flush-left sans serif", b:0, why:"A general feature of Swiss Style."},
+      {t:"A six-column grid with flush-left sans serif", b:0, why:"This is a general feature of Swiss Style."},
       {t:"Tracing a famous psychedelic concert poster", b:1, why:"That copies a particular work."},
-      {t:"Ransom-note lettering in your own words", b:0, why:"A general punk method."},
+      {t:"Ransom-note lettering in your own words", b:0, why:"This is a general punk method."},
       {t:"A real company’s logo as your poster’s main image", b:1, why:"Logos belong to their owners and may be trademarks."},
-      {t:"A large circle behind a title, like a halo", b:0, why:"A general Art Nouveau feature."},
+      {t:"A large circle behind a title, like a halo", b:0, why:"This is a general Art Nouveau feature."},
       {t:"A Northwest Coast family crest", b:1, why:"Crests belong to families and clans."}
     ]},
     {id:"d1u2-l10-x4", after:2, type:"mcq", q:"Which credit line is the most honest for your study poster?", options:[
@@ -2378,7 +2378,7 @@ ICA.addUnit({
      {t:"Make the whole poster calm and plain, and take out everything that gives it life", why:"He can keep the energy in the title."}
    ]},
    {id:"d1u2-q41", lesson:"d1u2-l7", level:1, q:"Which magazine, started in 1984, published new digital typefaces and experimental layouts?", options:[
-     {t:"*Emigre*", ok:true, why:"Made by Rudy VanderLans and Zuzana Ličko."},
+     {t:"*Emigre*", ok:true, why:"It was made by Rudy VanderLans and Zuzana Ličko."},
      {t:"*Neue Grafik*", why:"That was the Swiss magazine of 1958–1965."},
      {t:"*Jugend*", why:"That German magazine gave Jugendstil its name in 1896."},
      {t:"*Tricontinental*, the magazine that carried folded OSPAAAL posters", why:"That carried OSPAAAL posters."}
@@ -2397,7 +2397,7 @@ ICA.addUnit({
      {t:"The file can only be printed in black and white", why:"It says nothing about color."}
    ]},
    {id:"d1u2-q44", lesson:"d1u2-l8", level:2, q:"Which three products of 1985 together started desktop publishing?", options:[
-     {t:"PageMaker, PostScript and the LaserWriter", ok:true, why:"Layout software, a page language and a laser printer."},
+     {t:"PageMaker, PostScript and the LaserWriter", ok:true, why:"They were layout software, a page language and a laser printer."},
      {t:"Helvetica, Univers and Futura", why:"Those are typefaces from 1927 and 1957."},
      {t:"CSS, Verdana and Georgia", why:"Those date from 1996 and are about the web."},
      {t:"The iPhone, emoji and the Wayback Machine, which together brought design to phones", why:"Those came much later."}
@@ -2434,13 +2434,13 @@ ICA.addUnit({
      {t:"A design system for restaurants, with ready-made menus, signs and order screens", why:"It isn’t a design system."}
    ]},
    {id:"d1u2-q50", lesson:"d1u2-l9", level:2, q:"Why build accessibility into a design system’s shared components?", options:[
-     {t:"So every screen that uses them gets it without fixing each one again", ok:true, why:"Fix once, benefit everywhere."},
+     {t:"So every screen that uses them gets it without fixing each one again", ok:true, why:"You fix it once, and every screen benefits."},
      {t:"Because WCAG only applies to components", why:"WCAG applies to content and pages too."},
      {t:"So the team never needs to test with users, because the components have already been checked once", why:"Testing is still needed."},
      {t:"Because it makes the colors brighter", why:"That isn’t the reason."}
    ]},
    {id:"d1u2-q51", lesson:"d1u2-l9", level:2, q:"What was the 1975 NASA graphics standards manual an early example of?", options:[
-     {t:"A system of shared rules for logo, color, type and layout", ok:true, why:"An ancestor of today’s design systems."},
+     {t:"A system of shared rules for logo, color, type and layout", ok:true, why:"It was an ancestor of today’s design systems."},
      {t:"A psychedelic poster series", why:"It was a set of rules for consistency."},
      {t:"A website", why:"The web didn’t exist yet."},
      {t:"A typeface for space travel that astronauts used to read their instruments in low light", why:"It covered a whole visual identity."}

@@ -163,7 +163,7 @@ ICA.addUnit({
    apply:{intro:"Practice the sociological imagination on your own life and surroundings. Keep notes private unless you choose to share them, and don’t record or photograph anyone.", tasks:[
      {t:"Map one of your own decisions", how:["Choose a decision you’ve made: what you studied, a job you took, where you live, how you spend weekends.","Write two or three personal reasons for it.","Now write the social side. What in your family, community, country, economy or historical moment made that choice possible, likely or hard?","Finally, ask: would someone of a different age, gender, class or country have faced the same options?"], write:"My decision… Personal reasons… Social forces that shaped it… How it might differ for someone else…"},
      {t:"Turn a trouble into an issue", how:["Find a news story about one person’s hardship: a high bill, a lost job, a long wait for treatment.","Write one sentence describing it as a personal trouble.","Then write one or two sentences describing the public issue behind it: how many people might face the same thing, and why."], write:"The story… As a personal trouble… As a public issue…"},
-     {t:"Notice unwritten rules", how:["Spend 15 minutes somewhere public and ordinary: a waiting line, a bus, a market, a café, a waiting room.","Watch without recording anyone. List five unwritten rules people seem to follow (where they stand, how they speak, how they take turns).","For each rule, note one sign that people follow it, and what might happen if someone broke it."], write:"Where I was… Rule 1… Rule 2… What happens if someone breaks one…"}
+     {t:"Notice unwritten rules", how:["Spend some time somewhere public and ordinary: a waiting line, a bus, a market, a café, a waiting room.","Watch without recording anyone. List five unwritten rules people seem to follow (where they stand, how they speak, how they take turns).","For each rule, note one sign that people follow it, and what might happen if someone broke it."], write:"Where I was… Rule 1… Rule 2… What happens if someone breaks one…"}
    ], proof:"Three things. First, notes connecting one of your own decisions to wider social forces. Second, a news story rewritten as both a personal trouble and a public issue. Third, a list of five unwritten rules you observed."},
    read:[
      {book:"soc", where:"Chapter 1, Section 1.1 “What Is Sociology?” (on LibreTexts: 1.2)", note:"Covers society, culture, the sociological imagination and studying patterns."},
@@ -239,7 +239,7 @@ ICA.addUnit({
       "**Answer to Your turn 3 (a model).** The company owns the app, its data and its software, which are the main means of production. The riders sell their labor, often paid per delivery. Their interests can clash: lower pay per delivery means higher profit for the company. Unlike Marx’s factory workers, riders often own their bikes and phones, so some sociologists argue the old terms need updating.",
       "The English writer **Herbert Spencer** (1820–1903), author of *The Study of Sociology* (1873), pictured society as a living body. In a body, the heart, lungs and stomach each do a job, and the body survives because they work together. In a society, he argued, families, markets and governments are like organs. Societies, like bodies, evolve from simple to complex.",
       "Spencer coined the phrase “survival of the fittest”. He and others who used his ideas built **social Darwinism**. It claimed that rich people and powerful nations had won a natural contest for survival. The poor and colonized peoples, it said, were “less fit” and should not be helped. Sociology rejects social Darwinism today. Evidence shows that poverty and power come from history and social arrangements, not from natural fitness. And the claim was used to defend cruelty.",
-      "Spencer’s picture of society as connected parts lived on in a different form: the functionalist lens you will meet in Lesson 4.",
+      "Spencer’s picture of society as connected parts survived in a different form: the functionalist lens you will meet in Lesson 4.",
       {table:[
         ["Thinker","Main idea","Still used today?"],
         ["Ibn Khaldun","Group cohesion (ʿasabiyyah) and power","As a forerunner"],
@@ -273,13 +273,13 @@ ICA.addUnit({
       {t:"People who once obeyed the local lord now demand the right to vote.", b:2, why:"New demands about who holds power belong to the political revolutions of the period."}
     ]},
     {id:"e2u1-l2-x11", after:2, type:"mcq", q:"Which research plan would Auguste Comte most clearly call positivist?", options:[
-      {t:"Count how often passers-by help a stranger in a city and in a small town, using the same method in both places.", ok:true, why:"Right. It looks for a general pattern in evidence that anyone can observe and check, as natural science does. That is positivism."},
+      {t:"Count how often passers-by help a stranger in a city and a small town, with the same method.", ok:true, why:"Right. It looks for a general pattern in evidence that anyone can observe and check, as natural science does. That is positivism."},
       {t:"Ask a famous writer what he believes city people are like.", why:"One person’s opinion isn’t observed evidence. Positivism tests claims by observation."},
-      {t:"Decide that city people are unkind, because the researcher had a bad experience there.", why:"One bad day is not careful observation. Positivism needs evidence that others can check."},
+      {t:"Decide that city people are unkind, because the researcher had a bad experience on a visit there.", why:"One bad day is not careful observation. Positivism needs evidence that others can check."},
       {t:"Look for laws of society in old proverbs about cities.", why:"Proverbs are common sense, and they often contradict each other. Positivism checks claims against observation."}
     ]},
     {id:"e2u1-l2-x10", after:3, type:"mcq", q:"A clothing company owns a factory and its sewing machines. Two hundred workers sew shirts there for a wage. In Marx’s terms, which statement is accurate?", options:[
-      {t:"The company is the bourgeoisie, because it owns the means of production; the workers are the proletariat.", ok:true, why:"Right. The bourgeoisie own the means of production (the factory and machines). The proletariat own none and sell their labor for a wage."},
+      {t:"The company is the bourgeoisie; the workers are the proletariat.", ok:true, why:"Right. The bourgeoisie own the means of production (the factory and machines). The proletariat own none and sell their labor for a wage."},
       {t:"The workers are the bourgeoisie, because they make the shirts.", why:"Making the goods doesn’t make you an owner. In Marx’s terms, the workers are the proletariat."},
       {t:"Both are the proletariat, because both earn money from the shirts.", why:"Marx divided them by ownership. The owner profits from owning; the workers earn wages."},
       {t:"Marx’s terms only apply to farms, not factories.", why:"Marx wrote mainly about factories and industrial capitalism."}
@@ -778,10 +778,10 @@ ICA.addUnit({
       ["Households with fast internet are more likely to have someone working from home.","Internet speed","Internet speed is the presumed cause; working from home is the effect."]
     ]},
     {id:"e2u1-l4-x7", after:2, type:"mcq", q:"Megumi, a nurse, wants to study whether “social isolation” affects the health of older adults. Which is the best operational definition of social isolation?", options:[
-      {t:"The number of times in the past week a person had a conversation, in person or by phone, with family, friends or neighbors", ok:true, why:"Yes. It’s concrete, countable and repeatable, so others can use the same measure and compare results."},
+      {t:"The number of conversations a person had with family, friends or neighbors in the past week", ok:true, why:"Yes. Conversations can be in person or by phone. The measure is concrete, countable and repeatable, so others can use the same measure and compare results."},
       {t:"Feeling isolated", why:"That just repeats the concept without saying how to measure it."},
       {t:"Being old", why:"Age is a different variable. Many older people are not isolated."},
-      {t:"Whatever the interviewer thinks after meeting the person", why:"That depends on each interviewer’s judgment, so it wouldn’t be reliable or easy to repeat."}
+      {t:"Whatever the interviewer decides after meeting the person and talking with them for a while", why:"That depends on each interviewer’s judgment, so it wouldn’t be reliable or easy to repeat."}
     ]},
     {id:"e2u1-l4-x5", after:3, type:"sort", q:"Is each problem mainly about reliability or about validity?", buckets:["Reliability problem (inconsistent results)","Validity problem (measures the wrong thing)"], items:[
       {t:"Two researchers code the same interviews and disagree about half of the codes.", b:0, why:"The measurement isn’t consistent between coders, so results wouldn’t replicate: reliability."},
@@ -1111,8 +1111,8 @@ ICA.addUnit({
       {t:"A latent function", why:"A latent function is an unintended consequence of a social pattern, not a research bias caused by being observed."}
     ]},
     {id:"e2u1-l5-x9", after:2, type:"mcq", q:"Researchers want to know whether a free homework club raises children’s reading scores. Which design best tests cause?", options:[
-      {t:"Randomly assign 200 volunteer children: 100 join the club now, 100 join next year. Compare reading scores after six months.", ok:true, why:"Right. Random assignment makes the two groups alike on average, so a difference in scores can be credited to the club. The control group joins later, which is fair."},
-      {t:"Let children choose whether to join, then compare those who joined with those who didn’t.", why:"Children who choose to join may already be keener readers. Without random assignment, that is a possible third variable."},
+      {t:"Randomly assign 200 volunteer children: half join now, half next year. Then compare reading scores.", ok:true, why:"Right. After six months, compare the two groups. Random assignment makes the two groups alike on average, so a difference in scores can be credited to the club. The control group joins later, which is fair."},
+      {t:"Let children choose whether to join, then compare the reading scores of those who joined with those who didn’t.", why:"Children who choose to join may already be keener readers. Without random assignment, that is a possible third variable."},
       {t:"Ask parents whether they think the club helped.", why:"Opinions can be useful, but they don’t isolate the club’s effect."},
       {t:"Measure the reading scores of club members only, before and after.", why:"Without a control group you can’t tell whether scores would have risen anyway, for example with age."}
     ]},
@@ -1310,8 +1310,8 @@ ICA.addUnit({
    {id:"e2u1-cp11", lesson:"e2u1-l4", level:3, q:"Ji-ho uses conflict theory to study a national university entrance exam. Which is a **testable hypothesis** that fits his lens?", options:[
      {t:"The exam is deeply unfair and should be abolished.", why:"This is a value judgment, not a testable statement about how variables are related. Evidence alone can’t show it is right or wrong."},
      {t:"The exam helps society by sorting people into suitable jobs.", why:"This is a functionalist claim about stability, and as worded it is too vague to test. Conflict theory asks who benefits and who pays."},
-     {t:"Students from high-income families get higher scores than students from low-income families with similar school grades.", ok:true, why:"Right. It asks who benefits from the exam (the conflict question), and it relates two measurable variables, family income and exam score, so evidence could prove it wrong."},
-     {t:"For students, sitting the exam feels like a rite of passage into adulthood.", why:"This is about meanings, which fits symbolic interactionism or interpretive research. It doesn’t ask who gains and who loses."}]},
+     {t:"Students from richer families score higher than poorer students with similar school grades.", ok:true, why:"Right. It asks who benefits from the exam (the conflict question), and it relates two measurable variables, family income and exam score, so evidence could prove it wrong."},
+     {t:"For many students, taking the exam feels like an important rite of passage from childhood into adult life.", why:"This is about meanings, which fits symbolic interactionism or interpretive research. It doesn’t ask who gains and who loses."}]},
    {id:"e2u1-cp12", lesson:"e2u1-l10", level:3, q:"Selin wants to study how staff in a fast-food restaurant deal with rude customers. She fears staff will act differently if they know they are being studied. She plans to take a job there and observe secretly. What is the best advice?", options:[
      {t:"Go ahead without approval: avoiding the Hawthorne effect is enough reason on its own", why:"The Hawthorne effect is a real problem, but it doesn’t remove the need for ethical review. Deception needs approval and strict conditions."},
      {t:"Get ethics review approval first. Secret observation is allowed only if risk is minimal, there is no other way, and staff are debriefed", ok:true, why:"Correct. Deception is acceptable only under these conditions, and the ethics review must happen before any data is collected."},
@@ -2289,7 +2289,7 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    {id:"e2u1-q37", lesson:"e2u1-l5", level:1, q:"In a random sample, …", options:[
      {t:"every member of the population has the same chance of being chosen", ok:true, why:"Equal chance of selection is what makes a sample random and lets it mirror the population."},
-     {t:"the researcher picks whoever is easiest to reach", why:"That is a convenience sample, which can be biased."},
+     {t:"the researcher chooses whichever people are easiest to reach on the day", why:"That is a convenience sample, which can be biased."},
      {t:"people volunteer by answering an online poll", why:"Self-selected samples aren’t random."},
      {t:"everyone in the population takes part", why:"That would be a census, not a sample."}
    ]},
@@ -2349,14 +2349,14 @@ ICA.addUnit({
      {t:"Marx’s terms can’t apply, because the workers are seasonal.", why:"Seasonal or not, the workers own no means of production and sell their labor."}
    ]},
    {id:"e2u1-q47", lesson:"e2u1-l2", level:2, q:"Which part of Herbert Spencer’s thinking does sociology reject today?", options:[
-     {t:"Social Darwinism, the idea that the poor or colonized were “less fit” and shouldn’t be helped", ok:true, why:"Sociology rejects it. Evidence shows poverty and power come from history and social arrangements, and the idea was used to defend cruelty."},
-     {t:"The idea that a society has connected parts", why:"That idea lived on in functionalism, which is still used."},
+     {t:"Social Darwinism, the claim that poor people were “less fit”", ok:true, why:"Sociology rejects the idea that the poor or colonized were “less fit” and shouldn’t be helped. Evidence shows poverty and power come from history and social arrangements, and the idea was used to defend cruelty."},
+     {t:"The idea that a society has connected parts, like the organs of a body", why:"That idea survived in functionalism, which is still used."},
      {t:"The idea that societies change over time", why:"Sociologists agree that societies change. What they reject is the claim that the poor are naturally “unfit”."},
      {t:"Writing a book called The Study of Sociology", why:"Writing about sociology isn’t an idea to reject. The rejected idea is social Darwinism."}
    ]},
    {id:"e2u1-q48", lesson:"e2u1-l3", level:1, q:"How is a paradigm different from a single theory?", options:[
-     {t:"A paradigm is a broad set of questions and assumptions. A theory is one explanation, tested against evidence.", ok:true, why:"Right. A paradigm, such as functionalism, guides which theories researchers build and test."},
-     {t:"A paradigm is always proven true; a theory is only a guess.", why:"Neither is simply true or a guess. A theory is tested against evidence, and a paradigm is a way of asking questions."},
+     {t:"A paradigm is a broad framework of questions; a theory is one testable explanation.", ok:true, why:"Right. A paradigm is a broad set of questions and assumptions. A theory is one explanation, tested against evidence. A paradigm, such as functionalism, guides which theories researchers build and test."},
+     {t:"A paradigm has already been proven true by evidence, while a theory is still only a guess.", why:"Neither is simply true or a guess. A theory is tested against evidence, and a paradigm is a way of asking questions."},
      {t:"They mean exactly the same thing.", why:"A paradigm is broader. Many theories can fit inside one paradigm."},
      {t:"A paradigm is a research method, such as a survey.", why:"A survey is a method for collecting data. A paradigm is a framework of questions and assumptions."}
    ]},
@@ -2373,14 +2373,14 @@ ICA.addUnit({
      {t:"social fact", why:"The exam rule could be a social fact, but Merton’s terms describe its consequences, and this one is harmful."}
    ]},
    {id:"e2u1-q51", lesson:"e2u1-l4", level:2, q:"Which statement is a testable hypothesis?", options:[
-     {t:"Residents who have lived on a street for more than ten years know more neighbors by name than newer residents.", ok:true, why:"Right. It relates two measurable variables (years lived on the street and neighbors known by name), and evidence could show it is wrong."},
+     {t:"Long-time residents of a street know more neighbors by name than newer residents.", ok:true, why:"Right. It relates two measurable variables (years on the street and neighbors known by name), and evidence could show it is wrong."},
      {t:"Neighborhoods should be friendlier.", why:"That is a value judgment. No evidence could show it is true or false."},
      {t:"Some people are friendly and some are not.", why:"This can’t be shown wrong, and it doesn’t relate two variables."},
-     {t:"Community is the most important thing in life.", why:"That is an opinion about values, not a testable statement about variables."}
+     {t:"Community matters more to a good life than money, a career or anything else a person can have.", why:"That is an opinion about values, not a testable statement about variables."}
    ]},
    {id:"e2u1-q52", lesson:"e2u1-l8", level:2, q:"District A had 18 road accidents and 60,000 residents. District B had 40 road accidents and 200,000 residents. Which statement is correct?", options:[
-     {t:"A’s rate is 30 per 100,000 and B’s is 20, so A has the higher risk per resident.", ok:true, why:"Right. 18 ÷ 60,000 × 100,000 = 30, and 40 ÷ 200,000 × 100,000 = 20. B has more accidents, but A has the higher rate."},
-     {t:"B has the higher risk, because 40 is more than 18.", why:"That compares counts. B is much bigger, so divide by population first."},
+     {t:"A’s rate is 30 per 100,000 and B’s is 20, so A’s risk is higher.", ok:true, why:"Right. 18 ÷ 60,000 × 100,000 = 30, and 40 ÷ 200,000 × 100,000 = 20. B has more accidents, but A has the higher rate."},
+     {t:"B has the higher risk, because it had more than twice as many accidents as A.", why:"That compares counts. B is much bigger, so divide by population first."},
      {t:"Both rates are the same, because both districts had accidents.", why:"The rates are 30 and 20 per 100,000, so they differ."},
      {t:"A’s rate is 3 per 100,000 and B’s is 2.", why:"Those are the rates per 10,000. Per 100,000 they are ten times bigger: 30 and 20."}
    ]},
@@ -2398,7 +2398,7 @@ ICA.addUnit({
    ]},
    {id:"e2u1-q55", lesson:"e2u1-l8", level:3, q:"In one country, towns with more hospitals also have more deaths each year. Which explanation is most likely?", options:[
      {t:"Town size: bigger towns have both more hospitals and more deaths.", ok:true, why:"Right. Population size is a third variable that drives both counts. Comparing death rates, not counts, would remove most of this effect."},
-     {t:"Hospitals cause deaths.", why:"That reads a correlation as cause and ignores the obvious third variable: how many people live there."},
+     {t:"Hospitals cause the deaths, so towns with more of them are less safe.", why:"That reads a correlation as cause and ignores the obvious third variable: how many people live there."},
      {t:"Deaths cause hospitals to be built.", why:"That reverses the direction, but it still ignores the third variable: town size."},
      {t:"It is pure coincidence.", why:"The link has a clear explanation. Bigger towns have more of almost everything."}
    ]},
@@ -2424,7 +2424,7 @@ ICA.addUnit({
      {t:"All nurses in the country are the population; the 800 are the sample.", ok:true, why:"Right. The population is everyone the study is about; the sample is the group actually asked."},
      {t:"The 800 are the population; all nurses are the sample.", why:"That is reversed. The sample is the smaller group drawn from the population."},
      {t:"The 800 are a census.", why:"A census includes everyone in the population, not 800 of them."},
-     {t:"There is no population, because not everyone was asked.", why:"The population is defined by the study’s topic, whether or not everyone is asked."}
+     {t:"There is no population here, because only 800 of the nurses were actually asked.", why:"The population is defined by the study’s topic, whether or not everyone is asked."}
    ]},
    {id:"e2u1-q60", lesson:"e2u1-l9", level:2, q:"Why is content analysis of old school textbooks called nonreactive?", options:[
      {t:"The textbooks can’t change because someone is studying them.", ok:true, why:"Right. The material already exists, so studying it can’t change what it says. There is no Hawthorne effect."},

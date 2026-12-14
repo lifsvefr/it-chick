@@ -28,7 +28,7 @@ ICA.addUnit({
    learn:[
     {h:"Welcome to Articulation", body:[
       {lead:"This track is about speaking clearly and confidently: with friends, at work and in front of a group."},
-      "It is a life-skills course, not an acting class. You won’t need a perfect accent or a big personality. You will need a phone or a computer with a microphone, and a few quiet minutes in each lesson.",
+      "It is a life-skills course, not an acting class. You won’t need a perfect accent or a big personality. You will need a phone or a computer with a microphone, and a quiet place to record.",
       "Every lesson follows the same pattern:",
       {list:[
         "**Guess first**: a quick question before the lesson, so you can see what you already think.",
@@ -45,7 +45,7 @@ ICA.addUnit({
         "Tap **⏺ Record**. The first time, your browser asks to use the microphone. Choose **Allow**.",
         "Speak. Tap **■ Stop** when you finish.",
         "Play your take in the player that appears. Listen once for what you said and once for how you said it.",
-        "Tap **Check yourself ↓**, the button next to ⏺ Record. It takes you down the page to the self-check list. Tick each point you can really hear in the recording, and leave the rest for next time.",
+        "Tap **Check yourself ↓**, the button next to ⏺ Record. It takes you down the page to the self-check list. Check off each point you can really hear in the recording, and leave the rest for next time.",
         "Record again if you like. The lab keeps your first take, your best take (tap **☆ Keep as best**) and your 10 latest takes for each task, and it shows an earlier and a later take side by side."
       ]},
       "**⏺ Record** starts the timer for you. **▶ Start timer**, next to it, only times a practice run: nothing is recorded.",
@@ -60,7 +60,7 @@ ICA.addUnit({
     {h:"Your starting recording", body:[
       "Before you learn anything new, record how you speak today: a self-introduction of **about two minutes**. Don’t prepare much and don’t judge it yet. In lesson 10 you record the same task again, and the lab plays this take next to the new one.",
       {lab:"speak", task:"a1u1-l1-s1", t:"Starting recording: a two-minute self-introduction", prompt:"Introduce yourself to a new group: a class, a team or a club. Say who you are and what you do. Share one thing you enjoy, with a detail people will remember. Say what you hope to get from the group, and end with a clear closing line. Speak clearly, for about two minutes. You can use made-up details if you prefer.", seconds:120, rubric:["I said who I am in the first few sentences","I gave at least one detail people could remember","I said what I hope to get from the group","I ended with a clear closing line, not a trailing “so… yeah”","On playback, I could understand every word"]},
-      "Listen once, tap **Check yourself ↓**, tick what you hear, and move on. If you record more than one take, tap **☆ Keep as best** on the one you want to compare with in lesson 10. Your first take is a fair choice.",
+      "Listen once, tap **Check yourself ↓**, check off what you hear, and move on. If you record more than one take, tap **☆ Keep as best** on the one you want to compare with in lesson 10. Your first take is a fair choice.",
       "Your voice may sound strange to you. That is normal: when you speak, you hear your voice partly through the bones of your head, which makes it sound deeper to you. A recording picks up only the sound that travels through the air."
     ]},
     {h:"The parts of a message", body:[
@@ -123,7 +123,7 @@ ICA.addUnit({
       "The second version is shorter, puts the change first, repeats the two details and invites questions."
     ]},
     {h:"Your turn 3: an announcement in a noisy room", body:[
-      "Imagine you are in a busy community hall, a staff room or a team chat on speaker. Record a short announcement of **about 30 seconds** that uses the five habits. Then tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "Imagine you are in a busy community hall, a staff room or a team chat on speaker. Record a short announcement of **about 30 seconds** that uses the five habits. Then tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l1-s2", t:"Your turn 3: an announcement in a noisy room", prompt:"Announce a change to a group in a noisy room. Choose one: a meeting has moved to a different room, a class starts later, or a trip leaves from a different place. Invent the details. Use the five habits: get attention first, say the change early, repeat the key detail, use plain words, and ask for questions at the end. Speak for about 30 seconds.", seconds:30, rubric:["I got attention before the main point (a name, “Excuse me, everyone”)","I said the change in my first or second sentence","I repeated the most important detail (time, place or number)","I used no abbreviation or jargon without explaining it","I ended by asking for questions or a reply"], model:"Excuse me, everyone. Our team meeting has moved to Room 12, on the second floor."},
       "A model is at the start of the next part."
     ]},
@@ -159,7 +159,7 @@ ICA.addUnit({
       {t:"An echo in a big empty hall", b:0, why:"The room itself makes the sound harder to hear, so it is physical."},
       {t:"The listener is sure the speaker is wrong before she starts", b:2, why:"A strong opinion fixed in advance is in the mind: psychological noise."}]},
     {id:"a1u1-l1-x4", after:5, type:"mcq", q:"Which of these is semantic noise?", options:[
-      {t:"A new member doesn’t know that “Q3” means July to September", ok:true, why:"The problem is in the words: the listener doesn’t share the meaning of “Q3”."},
+      {t:"A new member doesn’t know that “Q3” means the third quarter of the year", ok:true, why:"The problem is in the words: the listener doesn’t share the meaning of “Q3”."},
       {t:"A siren passes outside just as you give the key number", why:"A sound in the setting is physical noise."},
       {t:"Your listener has a toothache and can’t focus on your words", why:"A problem in the body is physiological noise."},
       {t:"Your listener is worried about a sick child", why:"Worry is psychological noise."}]},
@@ -273,7 +273,7 @@ ICA.addUnit({
       "Each rewrite turns a vague word into a number, a time or a list, and adds a way for the other person to respond."
     ]},
     {h:"Your turn 3: explain, then check", body:[
-      "Explain a simple task to someone who has never done it, in **about one minute**. Then check their understanding with a question, as if they were in the room. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "Explain a simple task to someone who has never done it, in **about one minute**. Then check their understanding with a question, as if they were in the room. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l2-s1", t:"Your turn 3: explain a task, then check", prompt:"Explain a simple everyday task to a beginner: how to make a good cup of tea or coffee, how to water a houseplant, or how to send a photo from a phone. Give the steps in order, in words a beginner knows. Use exact words (times, amounts, numbers). Talk to them as if they were next to you, and finish with a question that checks what they understood. Speak for about one minute.", seconds:60, rubric:["I used exact words: numbers, times or amounts, not “a bit” or “a while”","I gave the steps in order","I explained or avoided any word a beginner might not know","I ended with a check that asks them to say something back, not “OK?” or “Got it?”","I sounded like I was talking to a person, not reading a list"], model:"If the soil is dry, pour water slowly until a little comes out of the bottom. So, tell me: how do you know when it needs water?"},
       "A model is at the start of the next part."
     ]},
@@ -411,7 +411,7 @@ ICA.addUnit({
       "Check your own: Is it about the listeners? Is there one main thing? Could you tell afterwards whether you reached it?"
     ]},
     {h:"Your turn 3: one recommendation", body:[
-      "A recommendation is a small piece of persuasion that people make every day. Plan your specific purpose first, then record a recommendation of **about 30 seconds**. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "A recommendation is a small piece of persuasion that people make every day. Plan your specific purpose first, then record a recommendation of **about 30 seconds**. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l3-s1", t:"Your turn 3: recommend something", prompt:"Recommend something to a friend: a book, a film, a walk, a dish or a useful app. First, say your specific purpose to yourself (“After I speak, my friend will…”). Name the thing early. Give one or two reasons that matter to this friend, stay with that one purpose, and end by asking them to do one small thing. Speak for about 30 seconds.", seconds:30, rubric:["My main purpose was clear: to persuade my friend to try one thing","I named the thing early, in the first two sentences","I gave one or two reasons that matter to this friend, not only to me","I ended with one clear, small action (“Watch the first episode this weekend”)","I didn’t drift into a different purpose, such as a long story about myself"], model:"You should try the free walking tour by the river. Want to come with me on Saturday?"},
       "A model is at the start of the next part."
     ]},
@@ -534,7 +534,7 @@ ICA.addUnit({
       {ol:[
         "At a school open day, a teacher tells parents: “Our pedagogy is grounded in formative assessment and differentiated instruction.”",
         "At a staff meeting with five minutes left before lunch, Ana starts a 20-minute history of the company’s software.",
-        "A sales assistant explains a phone plan to a customer who has said she is an IT technician, starting with “Data is the internet part of your phone.”",
+        "A store clerk explains a phone plan to a customer who has said she is an IT technician, starting with “Data is the internet part of your phone.”",
         "A speaker tells a group that has just lost their jobs: “This is an exciting opportunity for all of you!”"
       ]},
       "Answers are at the start of the next part."
@@ -549,7 +549,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Your turn 3: one idea, two audiences", body:[
-      "Choose one of three topics: why we should back up our photos, how to make a budget for a month, or why it rains. In one take, explain it twice, **about 30 seconds each**: first to a curious 10-year-old, then to an adult who knows the basics. Keep the facts the same. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "Choose one of three topics: why we should back up our photos, how to make a budget for a month, or why it rains. In one take, explain it twice, **about 30 seconds each**: first to a curious 10-year-old, then to an adult who knows the basics. Keep the facts the same. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l4-s1", t:"Your turn 3: the same idea for two audiences", prompt:"Explain one thing twice, about 30 seconds each, with a pause between (about 70 seconds in all): first to a curious 10-year-old, with everyday words and a comparison; then to an adult who knows the basics, skipping what they know and adding detail. Topic: backing up photos, a monthly budget, or why it rains. Keep the facts the same, fit your words and pace to each listener, and end each clearly.", seconds:70, rubric:["The facts were the same in both versions","For the child, I used everyday words and a comparison or example","For the adult, I skipped what they already know and gave more detail","Each version had a clear end, not a fade-out","The two versions really sounded different: words, speed or tone"], model:"Rain starts when tiny drops of water in a cloud join together and get too heavy to float, so they fall."},
       "A model is at the start of the next part."
     ]},
@@ -587,13 +587,13 @@ ICA.addUnit({
       {t:"Treat every listener exactly as people in their group usually behave", why:"That turns a group fact into a stereotype about each person."},
       {t:"Ignore the audience and focus on your content", why:"The lesson says the audience shapes everything you say."},
       {t:"Ask every listener for their background before speaking", why:"Asking can help, but you don’t need personal details from each person."}]},
-    {id:"a1u1-l4-x5", after:5, type:"mcq", q:"Halfway through Malik’s explanation, several listeners look puzzled and nobody answers her question. What is the best next step?", options:[
+    {id:"a1u1-l4-x5", after:5, type:"mcq", q:"Halfway through Malik’s explanation, several listeners look puzzled and nobody answers his question. What is the best next step?", options:[
       {t:"Give an example or explain the last point a different way", ok:true, why:"Puzzled faces and silence suggest the point didn’t land. A new example often helps."},
       {t:"Speak faster so you can finish the talk on time", why:"Speeding up makes it harder for listeners who are already lost."},
       {t:"Repeat the same sentence more loudly", why:"Volume fixes physical noise, not a confusing explanation."},
       {t:"Decide they aren’t interested and stop", why:"Puzzled looks usually mean confusion, not lack of interest. Check before deciding."}]},
     {id:"a1u1-l4-x6", after:6, type:"spot", q:"A speaker opens a talk for new parents at a daycare. Tap the parts that don’t fit this audience.", ask:"is a poor fit for this audience", parts:[{t:"“Welcome, and thank you for coming after work.",flag:false,why:"A warm opening that recognizes their situation."}," ",{t:"Our EYFS-aligned KPIs drive our pedagogical outcomes.",flag:true,why:"Jargon and abbreviations most new parents won’t share."}," ",{t:"Tonight I’ll explain three things: drop-off, meals and what to do if your child is sick.",flag:false,why:"Clear, useful and organized for this audience."}," ",{t:"As you all surely know, the 1990s policy reforms changed everything.”",flag:true,why:"It assumes knowledge they probably don’t have, and it isn’t what they came for."}]},
-    {id:"a1u1-l4-x7", after:7, type:"mcq", q:"An IT technician asks a sales assistant about a phone plan. The assistant starts: “Data is the internet part of your phone.” What kind of mismatch is this?", options:[
+    {id:"a1u1-l4-x7", after:7, type:"mcq", q:"An IT technician asks a store clerk about a phone plan. The clerk starts: “Data is the internet part of your phone.” What kind of mismatch is this?", options:[
       {t:"The explanation is too basic for what the listener already knows", ok:true, why:"Starting far below the listener’s level wastes time and can feel insulting."},
       {t:"The explanation is too technical for a customer to follow", why:"It’s the opposite: very basic, for an expert."},
       {t:"The tone ignores the listener’s feelings", why:"Nothing suggests she is upset. The issue is her level of knowledge."},
@@ -685,7 +685,7 @@ ICA.addUnit({
       "Name and reason come first, the detail is exact, the request is clear and the key details are repeated. It takes about 25 seconds."
     ]},
     {h:"Your turn 3: record a voice message", body:[
-      "Record a voice message of **about 30 seconds** about a change of plan, as if you were leaving it on someone’s phone. Use the pattern from this lesson: who, why, detail, action, repeat. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "Record a voice message of **about 30 seconds** about a change of plan, as if you were leaving it on someone’s phone. Use the pattern from this lesson: who, why, detail, action, repeat. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l5-s1", t:"Your turn 3: a clear voice message", prompt:"Record a voice message to a colleague, neighbor or friend about a change of plan. Invent the details: a meeting moves, a delivery comes on a different day, or a class is canceled. Use who, why, detail, action, repeat: ask for one clear action, with a deadline if it needs one. Say names and numbers slowly. Speak for about 30 seconds.", seconds:30, rubric:["I said who I am and why I’m calling in the first two sentences","I gave the exact detail (day, time, place or number)","I asked for one clear action, with a deadline if it needs one","I repeated the key detail at the end","I said numbers and names slowly enough to catch the first time"], model:"Hi Ngozi, it’s Jonas from the book club. Thursday’s meeting is moving to the café on Park Street, still at seven."},
       "A model is at the start of the next part."
     ]},
@@ -771,7 +771,7 @@ ICA.addUnit({
       {lead:"You probably speak differently to your best friend, your doctor and a room of strangers. That is not being fake. It is being skillful."},
       "[[speech-register|Register]] is the level and style of language you choose for a situation: more formal, more casual or somewhere in between. Linguists use the word for the way language changes with its use. A text to a friend, a job interview and a speech at a funeral each have their own register.",
       "In the early 1960s, in a short book called *The Five Clocks*, the linguist Martin Joos described five styles of English. From most to least formal, they are:",
-      {list:["**Frozen:** fixed words, such as a wedding vow or a pledge","**Formal:** a speech or an official meeting","**Consultative:** everyday talk with someone you don’t know well, such as a shop assistant","**Casual:** friends","**Intimate:** family and partners"]},
+      {list:["**Frozen:** fixed words, such as a wedding vow or a pledge","**Formal:** a speech or an official meeting","**Consultative:** everyday talk with someone you don’t know well, such as a store clerk","**Casual:** friends","**Intimate:** family and partners"]},
       "Many teachers still use these labels. You don’t need to learn them. The main idea is that register is a **scale**, not two boxes."
     ]},
     {h:"What changes along the scale", body:[
@@ -831,7 +831,7 @@ ICA.addUnit({
       {tip:"For more on formal and informal choices in written English (contractions, phrasal verbs, vague words), see {{formal-informal-choices}}."}
     ]},
     {h:"Your turn 3: one message, two registers", body:[
-      "Say the same piece of news twice in one take, **about 20 seconds each**: once casually to a friend, once more formally to a manager or teacher. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "Say the same piece of news twice in one take, **about 20 seconds each**: once casually to a friend, once more formally to a manager or teacher. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l6-s1", t:"Your turn 3: the same news in two registers", prompt:"You need to leave work or class an hour early on Friday for a family event. Say it twice, about 20 seconds each, with a short pause (about 45 seconds in all): first casually to a close friend at work, then as a polite request to your manager or teacher. Keep the facts the same (Friday, an hour early, the reason). Let your voice change too: slower and clearer for the manager.", seconds:45, rubric:["The facts were the same in both versions (Friday, an hour early, the reason)","The friend version used casual words or short forms","The manager version was more polite: a softer request, fuller forms","The manager version asked rather than announced (“Could I…?”, “Would that be all right?”)","My voice changed too: a little slower and clearer in the second version"], model:"I’d like to ask if I could leave an hour early on Friday, for a family wedding. I’ll finish the weekly report on Thursday."},
       "A model is at the start of the next part."
     ]},
@@ -973,7 +973,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Your turn 3: make your voice match", body:[
-      "This take has two parts and lasts **about 45 seconds**. First, say one short sentence three ways, so it means three different things. Then give a 30-second welcome in which your voice matches your words. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "This take has two parts and lasts **about 45 seconds**. First, say one short sentence three ways, so it means three different things. Then give a 30-second welcome in which your voice matches your words. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l7-s1", t:"Your turn 3: one sentence, three meanings, then a matching message", prompt:"Part 1 (about 15 seconds): say “That’s a great idea” three ways: sincere, unsure, sarcastic. Use pitch, speed and pauses, not only volume. Part 2 (about 30 seconds): welcome a new person to your team, class or club and say you’re glad they joined. Make your voice sound as glad as your words, and stress one or two key words on purpose.", seconds:45, rubric:["In Part 1, the three versions sound clearly different on playback","I used pitch, speed or pauses (not only volume) to change the meaning","In Part 2, my voice sounded as glad as my words said","I stressed one or two key words on purpose"], model:"Welcome, Nadia! We’re really glad you’ve joined us."},
       "A model is at the start of the next part."
     ]},
@@ -1135,8 +1135,8 @@ ICA.addUnit({
       "His plan may even be correct. The problem was appropriateness, not effectiveness."
     ]},
     {h:"Your turn 3: explain a custom to a newcomer", body:[
-      "Explain one everyday custom to someone who has just arrived in a place you know well, in **about one minute**. Use the habits for clear international talk. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
-      {lab:"speak", task:"a1u1-l8-s1", t:"Your turn 3: explain a custom in plain English", prompt:"Explain one everyday custom from a place you know well to someone who just arrived: greetings, meals, visiting a home or queues. Describe a tendency (“many people”, “usually”), not a rule for everyone. Use plain English with no idioms, main point first, one idea per sentence. Say why people do it, and end with a check or an invitation to ask. Speak for about one minute.", seconds:60, rubric:["I described a tendency (“many people”, “usually”), not a rule for everyone","I used no idioms or slang, or I explained them","I put the main point first, one idea per sentence","I said why people do it, or what it means to them","I ended with a check or an invitation to ask"], model:"In many homes here, people take their shoes off at the door. It keeps the floors clean, and it’s a sign of respect."},
+      "Explain one everyday custom to someone who has just arrived in a place you know well, in **about one minute**. Use the habits for clear international talk. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
+      {lab:"speak", task:"a1u1-l8-s1", t:"Your turn 3: explain a custom in plain English", prompt:"Explain one everyday custom from a place you know well to someone who just arrived: greetings, meals, visiting a home or waiting in line. Describe a tendency (“many people”, “usually”), not a rule for everyone. Use plain English with no idioms, main point first, one idea per sentence. Say why people do it, and end with a check or an invitation to ask. Speak for about one minute.", seconds:60, rubric:["I described a tendency (“many people”, “usually”), not a rule for everyone","I used no idioms or slang, or I explained them","I put the main point first, one idea per sentence","I said why people do it, or what it means to them","I ended with a check or an invitation to ask"], model:"In many homes here, people take their shoes off at the door. It keeps the floors clean, and it’s a sign of respect."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1226,7 +1226,7 @@ ICA.addUnit({
     ]},
     {h:"Honesty: more than not lying", body:[
       "Most people agree that lying is wrong. But speech can mislead in quieter ways:",
-      {table:[["Way to mislead","Example"],["Leaving out the key fact","“Sales rose in March!” (but fell for the whole quarter)"],["Cherry-picking","Quoting the one happy customer out of twenty complaints"],["Vague numbers","“Most people agree” (when it was 51% of 40 people)"],["False certainty","“This will definitely work” (when you hope it will)"],["Hiding behind “technically true”","“I didn’t say the product was safe; I said it was popular.”"]]},
+      {table:[["Way to mislead","Example"],["Leaving out the key fact","“Sales rose in March!” (but fell for the whole quarter)"],["Cherry-picking","Quoting the one happy customer out of twenty complaints"],["Vague numbers","“Most people agree” (when it was 21 of 40 people)"],["False certainty","“This will definitely work” (when you hope it will)"],["Hiding behind “technically true”","“I didn’t say the product was safe; I said it was popular.”"]]},
       "A good test: **if the listener later learns everything, will they feel misled?** If yes, add the missing fact.",
       "Honesty also means **saying what you don’t know**. “I’m not sure; I’ll check and tell you by Friday” builds more trust than a confident guess."
     ]},
@@ -1283,7 +1283,7 @@ ICA.addUnit({
       "Notice that the first model also softens “lowers the risk” to “can lower the risk”, which is closer to what health agencies usually say. Honest speakers don’t make a source sound more certain than it is."
     ]},
     {h:"Your turn 3: an honest update", body:[
-      "This task joins all three parts: tell the truth about a problem, respect the people involved and take responsibility for the next step. Record an update of **about 45 seconds**. When you finish, tap **Check yourself ↓** in the lab and tick the points you can hear.",
+      "This task joins all three parts: tell the truth about a problem, respect the people involved and take responsibility for the next step. Record an update of **about 45 seconds**. When you finish, tap **Check yourself ↓** in the lab and check off the points you can hear.",
       {lab:"speak", task:"a1u1-l9-s1", t:"Your turn 3: an honest update on a problem", prompt:"Give a 45-second update to a manager, teacher or group about something that is behind or went wrong. Invent the details. In your first two sentences, say plainly what happened, including the uncomfortable part. Give the real reason and own your part without blaming anyone. Credit someone who helped, and end with your next step and when.", seconds:45, rubric:["I stated the problem plainly in the first two sentences","I gave an accurate picture, including the uncomfortable part","I took responsibility for my own part and didn’t blame anyone’s character","I credited someone’s help or idea by name or role","I ended with a concrete next step and a time"], model:"The venue booking is two weeks late, and that’s on me. I’ll confirm a new venue by Thursday."},
       "A model is at the start of the next part."
     ]},
@@ -1314,7 +1314,7 @@ ICA.addUnit({
       {t:"“Customers love the new menu!” (2 compliments, 25 complaints)", b:1, why:"Cherry-picking a few positive responses hides the real picture."},
       {t:"“Sales rose in March but fell for the quarter as a whole.”", b:0, why:"It gives the key context."},
       {t:"“This will definitely fix the problem.” (it’s a guess)", b:1, why:"False certainty misleads listeners."},
-      {t:"“About 51% of the 40 people we asked agreed.”", b:0, why:"Exact numbers and the sample size give an accurate picture."}]},
+      {t:"“Just over half of the 40 people we asked agreed: 21 of them.”", b:0, why:"The exact count and the size of the group give an accurate picture."}]},
     {id:"a1u1-l9-x4", after:2, type:"mcq", q:"Which sentence criticizes the idea, not the person?", options:[
       {t:"“This plan doesn’t include the cost of transport.”", ok:true, why:"It names a specific problem with the plan."},
       {t:"“You’re always so careless.”", why:"This attacks the person’s character."},
@@ -1372,14 +1372,14 @@ ICA.addUnit({
       "Don’t try to catch everything at once. Listen three times, each time for something different:",
       {ol:[
         "**As a listener.** Don’t judge. Afterwards, say in one sentence what the speaker wanted you to know or do. If you can’t, that is the first thing to fix.",
-        "**With the rubric.** Go through the points one by one. Tick only what you can really hear, not what you meant to do.",
+        "**With the rubric.** Go through the points one by one. Check off only what you can really hear, not what you meant to do.",
         "**For one strength and one change.** Name one thing that worked and keep it. Choose one change for the next take, just one."
       ]},
       {key:"Compare your takes with each other, not with famous speakers. The question is: is take two clearer than take one?"},
       "Be as kind to yourself as you would be to a friend, and just as specific. “That was terrible” helps nobody. “My main point came after 40 seconds; next time I’ll say it in the first sentence” is something you can act on."
     ]},
     {h:"Fillers: keep, cut or pause?", body:[
-      "**Fillers** are sounds and words that fill a gap while you think: um, uh, like, you know, so, basically, kind of. Every fluent speaker uses some. In a 2002 study, the psychologists Herbert Clark and Jean Fox Tree argued that “uh” and “um” are real words with a job: they tell the listener that a short or longer delay is coming.",
+      "**Fillers** are sounds and words that fill a gap while you think: um, uh, like, you know, so, basically, kind of. Every fluent speaker uses some. In a 2002 study, the psychologists Herbert Clark and Jean Fox Tree argued that “uh” and “um” are real words with a job. They tell the listener that a delay is coming: usually a short one after “uh” and a longer one after “um”.",
       "So the goal is not zero fillers. It is **fewer, and in the right places**. Too many fillers can make listeners lose the thread or think you are unsure. A silent pause usually does the same job more calmly.",
       {table:[["Keep","Cut or replace with a pause"],["An occasional “um” while you search for a word","Fillers at the start of almost every sentence"],["“So,” to start a new part","“Like” or “you know” in the middle of key facts"],["“Well,” before a careful answer","A filler right before your main point, which weakens it"]]},
       {h:"Your turn 1"},
@@ -1416,7 +1416,7 @@ ICA.addUnit({
     {h:"Your turn 3: your after recording", body:[
       "Now record the same task as in lesson 1: a self-introduction of **about two minutes**. This time, plan for one minute first. Write a purpose statement (“After I speak, the group will know… and…”), think about who is listening and choose your register. Don’t write a full script: a few words on a card is enough.",
       {lab:"speak", task:"a1u1-l1-s1-after", compare:"a1u1-l1-s1", t:"After recording: the same two-minute self-introduction", prompt:"Introduce yourself to a new group: a class, a team or a club. Say who you are and what you do. Share one thing you enjoy, with a detail people will remember. Say what you hope to get from the group, and end with a clear closing line. Speak clearly, for about two minutes. You can use made-up details if you prefer.", seconds:120, rubric:["I said who I am in the first few sentences","I gave at least one detail people could remember","I said what I hope to get from the group","I ended with a clear closing line, not a trailing “so… yeah”","On playback, I could understand every word"]},
-      "This lab page also shows **Before and after**: your starting take from lesson 1 (the one you kept as best, or else the latest) next to your new take. Tap **▶ Play both, starting first** and use the three listens for each take. Then tap **Check yourself ↓** and tick the points you can hear in the new take. The comparison questions are at the start of the next part.",
+      "This lab page also shows **Before and after**: your starting take from lesson 1 (the one you kept as best, or else the latest) next to your new take. Tap **▶ Play both, starting first** and use the three listens for each take. Then tap **Check yourself ↓** and check off the points you can hear in the new take. The comparison questions are at the start of the next part.",
       "The starting take only appears if you recorded it on this device, in this browser. If it isn’t there, compare your new take with your notes from lesson 1."
     ]},
     {h:"Check Your turn 3: comparing your takes", body:[
@@ -1448,13 +1448,13 @@ ICA.addUnit({
    try:[
     {id:"a1u1-l10-x1", after:1, type:"order", q:"Put the three listens in the order the lesson recommends.", items:[
       {t:"Listen as a listener and say the main point in one sentence", why:"First, check the big picture without judging details."},
-      {t:"Go through the rubric and tick only what you can really hear", why:"Second, check specific points against the checklist."},
+      {t:"Go through the rubric and check off only what you can really hear", why:"Second, check specific points against the checklist."},
       {t:"Name one strength to keep and one change for the next take", why:"Last, turn what you heard into one action."}]},
     {id:"a1u1-l10-x2", after:1, type:"mcq", q:"Which self-review note is most useful for the next take?", options:[
       {t:"“My main point came after 40 seconds. Next time I’ll say it in the first sentence.”", ok:true, why:"It is specific, kind and tells you exactly what to change."},
       {t:"“That was terrible.”", why:"It’s harsh and gives you nothing to act on."},
       {t:"“I need to sound like a TED speaker.”", why:"Compare your takes with each other, not with famous speakers."},
-      {t:"“Everything needs fixing.”", why:"Too broad. Choose one change you can hear."}]},
+      {t:"“Everything needs fixing.”", why:"It is too broad. Choose one change you can hear."}]},
     {id:"a1u1-l10-x3", after:2, type:"mcq", q:"What did Clark and Fox Tree (2002) argue about “uh” and “um”?", options:[
       {t:"They are words that signal a coming delay", ok:true, why:"They argued that speakers use “uh” and “um” to tell listeners that a short or longer pause is coming."},
       {t:"They are always a sign that the speaker is nervous", why:"Fluent, calm speakers use them too. They signal a delay."},
@@ -1474,9 +1474,9 @@ ICA.addUnit({
       {t:"“I’m looking forward to learning from you all.”", why:"This is a polite closing line."}]},
     {id:"a1u1-l10-x7", after:11, type:"sort", q:"Sort these goals: specific enough to hear on a recording, or too vague?", buckets:["Specific","Too vague"], items:[
       {t:"“Say my main point in the first two sentences.”", b:0, why:"You can check this by listening."},
-      {t:"“Be more confident.”", b:1, why:"Too broad. What would you hear?"},
+      {t:"“Be more confident.”", b:1, why:"It is too broad. What would you hear?"},
       {t:"“Pause instead of saying ‘um’ before numbers.”", b:0, why:"Clear and easy to hear."},
-      {t:"“Speak better.”", b:1, why:"Not specific enough to act on."},
+      {t:"“Speak better.”", b:1, why:"That is not specific enough to act on."},
       {t:"“End with a clear closing line, not ‘so… yeah’.”", b:0, why:"You can hear whether it happened."}]},
     {id:"a1u1-l10-x8", after:8, type:"mcq", q:"Your after-take is only a little better than your starting take. What does the lesson say?", options:[
       {t:"That is real progress: speaking improves through many small takes", ok:true, why:"Small, steady gains are how speaking skills grow."},
@@ -1524,7 +1524,7 @@ ICA.addUnit({
      {t:"“After I speak, my neighbors will know where the new lane runs and when work starts.”", ok:true, why:"It names what these listeners will know, and it is reachable in two minutes."},
      {t:"“To talk about bikes.”", why:"A topic, not a purpose."},
      {t:"“To show that I know a lot about city planning.”", why:"This is about the speaker, not the listeners."},
-     {t:"“After I speak, my neighbors will understand all of transport policy.”", why:"Far too big for two minutes."}]},
+     {t:"“After I speak, my neighbors will understand all of transport policy.”", why:"It is far too big for two minutes."}]},
    {id:"a1u1-cp05", lesson:"a1u1-l4", level:3, q:"Nadia must explain a new safety rule to experienced factory workers who are annoyed about frequent rule changes. What should she do first?", options:[
      {t:"Recognize the frustration, then explain why this rule matters", ok:true, why:"Their feelings and knowledge both shape the order and tone."},
      {t:"Explain basic safety from the start, step by step, so nobody misses anything", why:"Experienced workers already know the basics; this may insult them."},
@@ -1537,7 +1537,7 @@ ICA.addUnit({
      {t:"Explaining a complicated change to everyone’s work hours", why:"Complex news needs questions and discussion."}]},
    {id:"a1u1-cp07", lesson:"a1u1-l6", level:2, q:"Which reply to a customer’s complaint uses a fitting register?", options:[
      {t:"“I’m sorry about the delay. Your order will arrive on Thursday, and I’ve refunded the delivery fee.”", ok:true, why:"Polite, clear and professional without being stiff."},
-     {t:"“Yeah, sorry, stuff happens, it’ll turn up.”", why:"Too casual and vague for a customer."},
+     {t:"“Yeah, sorry, stuff happens, it’ll turn up.”", why:"It is too casual and vague for a customer."},
      {t:"“We hereby acknowledge receipt of your grievance and shall endeavor to remedy it.”", why:"So formal it sounds cold and distant."},
      {t:"“Not our fault, talk to the courier.”", why:"Rude, and it avoids responsibility."}]},
    {id:"a1u1-cp08", lesson:"a1u1-l7", level:2, q:"A presenter says, “I’m thrilled to share these results,” in a flat, slow voice while looking at the floor. What will many listeners believe?", options:[
@@ -1553,7 +1553,7 @@ ICA.addUnit({
    {id:"a1u1-cp10", lesson:"a1u1-l9", level:2, q:"Which version credits a colleague’s idea out loud?", options:[
      {t:"“Amina suggested this in our last meeting, and I think we should try it.”", ok:true, why:"It names who had the idea and when."},
      {t:"“I’ve been thinking we should try this.”", why:"It presents the idea as the speaker’s own."},
-     {t:"“Someone mentioned this once.”", why:"Too vague to give real credit."},
+     {t:"“Someone mentioned this once.”", why:"It is too vague to give real credit."},
      {t:"“This is my new idea.”", why:"It takes credit for someone else’s idea."}]},
    {id:"a1u1-cp11", lesson:"a1u1-l9", level:3, q:"A speaker says, “This supplement cures colds.” The source says it “may slightly shorten colds in some people.” What has the speaker done?", options:[
      {t:"Made the source sound far more certain than it is", ok:true, why:"Honest speakers keep the source’s level of certainty."},
@@ -1739,7 +1739,7 @@ ICA.addUnit({
    {id:"low-context-communication", term:"Low-context communication", def:"A style in which more of the meaning is carried by the explicit words. From Edward T. Hall (1976); a tendency, not a rule for a whole country.", codex:"communication-competence-cultures"},
    {id:"communication-ethics", term:"Communication ethics", def:"What is right and wrong in how we speak to and about others: honesty, respect and responsibility for what we say.", codex:"ethical-communication"},
    {id:"speaking-baseline", term:"Starting recording", def:"A short recording of how you speak before a unit begins. You record the same task at the end and compare the two takes."},
-   {id:"speaking-rubric", term:"Rubric", def:"A short checklist of points to listen for in a recording. Tick only what you can really hear."}
+   {id:"speaking-rubric", term:"Rubric", def:"A short checklist of points to listen for in a recording. Check off only what you can really hear."}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
@@ -1810,11 +1810,11 @@ ICA.addUnit({
      {t:"“The new booking system.”", why:"This is a topic only."},
      {t:"“To inform.”", why:"This is the general purpose only."},
      {t:"“Something about meeting rooms.”", why:"This is a vague topic."}]},
-   {id:"a1u1-q14", lesson:"a1u1-l3", level:2, q:"At a farewell lunch, Tariq wants his colleague to feel her work was valued. What is his main general purpose?", options:[
+   {id:"a1u1-q14", lesson:"a1u1-l3", level:2, q:"At a farewell lunch, Tariq gives a short speech for a colleague who is leaving. He has no news to share, he isn’t asking anyone to do anything, and he has no jokes planned. He wants her to feel valued and close to the team. What is his main general purpose?", options:[
      {t:"To connect", ok:true, why:"The aim is a feeling about the relationship."},
      {t:"To inform", why:"He isn’t mainly sharing facts."},
      {t:"To persuade", why:"He isn’t asking anyone to believe or do something."},
-     {t:"To entertain", why:"A few jokes may help, but the main aim is to make her feel valued."}]},
+     {t:"To entertain", why:"He has no jokes planned. The main aim is to make her feel valued."}]},
    {id:"a1u1-q15", lesson:"a1u1-l3", level:2, q:"Why is “To show the team how much I know about the new software” a weak purpose?", options:[
      {t:"It is about the speaker, not the listeners", ok:true, why:"Strong purposes focus on the listeners."},
      {t:"It is too short", why:"Length isn’t the problem. Focus is."},
@@ -1995,7 +1995,7 @@ ICA.addUnit({
      {t:"“According to a 2024 survey by our city council…”", ok:true, why:"It names who, the kind of source and when."},
      {t:"“They say that…”", why:"No source is named."},
      {t:"“Everyone knows…”", why:"This avoids naming a source."},
-     {t:"“I’ve heard somewhere…”", why:"Too vague to check."}]},
+     {t:"“I’ve heard somewhere…”", why:"It is too vague to check."}]},
    {id:"a1u1-q50", lesson:"a1u1-l9", level:2, q:"A seller says, “No customer has ever complained about this car,” but the model went on sale yesterday. What is the ethical problem?", options:[
      {t:"A true statement gives a misleading picture", ok:true, why:"The listener will think the car has a long, clean record."},
      {t:"It is a lie", why:"It may be true; the problem is the misleading picture."},
@@ -2034,9 +2034,9 @@ ICA.addUnit({
      {t:"“Um… let me think.”", why:"An occasional um while thinking is fine."}]},
    {id:"a1u1-q57", lesson:"a1u1-l10", level:2, q:"Which is a specific goal you can hear on a recording?", options:[
      {t:"“Pause instead of saying ‘um’ before numbers.”", ok:true, why:"You can check it by listening."},
-     {t:"“Be a better speaker.”", why:"Too vague to check."},
+     {t:"“Be a better speaker.”", why:"It is too vague to check."},
      {t:"“Feel less nervous.”", why:"A feeling, not something you can hear."},
-     {t:"“Impress everyone.”", why:"Not specific or checkable."}]},
+     {t:"“Impress everyone.”", why:"That is not specific or checkable."}]},
    {id:"a1u1-q58", lesson:"a1u1-l10", level:3, q:"Hiro compares his two takes. The second has fewer fillers but his main point still comes at the very end. What should his one change for take three be?", options:[
      {t:"Say the main point in the first two sentences", ok:true, why:"The biggest remaining problem is where the main point arrives."},
      {t:"Remove every remaining filler before trying anything else", why:"Fillers are already better; the main point matters more."},

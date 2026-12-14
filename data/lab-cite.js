@@ -293,7 +293,7 @@ window.CLAB = [
         {a:["(Okafor and Herrera, 2023, p. 52)", "(Taufa et al. 112)"], expect:"Page"},
         {a:["(Okafor and Herrera 52)", "(Taufa, Lin, and Adeyemi 112)"], expect:"et al."}],
  hints:["MLA: (Surname page) — no comma, no “p.”, no year."],
- explain:"MLA cites by author and page because readers in the humanities often check the exact wording. The year lives in the works-cited list."},
+ explain:"MLA cites by author and page because readers in the humanities often check the exact wording. The year goes in the works-cited list."},
 
 {id:"cl-mla-fix", group:"mla", title:"Fix a reference", lesson:"t4u4-l3", style:"MLA 9",
  task:"This entry is in APA, but your essay uses MLA. Rewrite it as an MLA 9 works-cited entry (details on the card).",

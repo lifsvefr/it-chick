@@ -103,11 +103,11 @@ ICA.addUnit({
       "English has more than one standard spelling system. The two you will meet most are US and UK spelling. Both are correct. Australian, Canadian, Indian, Nigerian, Singaporean and other varieties each mix them in their own ways. What matters in academic writing is **consistency**: choose one and use it throughout, unless your university, journal or publisher asks for a particular one.",
       {table:[
         ["US","UK"],
-        ["analyze, organization","analyze, organization (or organization)"],
-        ["behavior, color","behavior, color"],
-        ["center, fiber","center, fiber"],
-        ["modeling, traveled","modeling, traveled"],
-        ["program (all uses)","program (a plan or course), program (computer)"]
+        ["analyze, organization","analyse, organisation (or organization)"],
+        ["behavior, color","behaviour, colour"],
+        ["center, fiber","centre, fibre"],
+        ["modeling, traveled","modelling, travelled"],
+        ["program (all uses)","programme (a plan or course), program (computer)"]
       ]},
       "UK writers can also choose “-ize” spellings (organize, recognize), sometimes called Oxford spelling, but “analyse” keeps its “-yse” in UK English either way. Set your word processor’s spelling language to the variety you have chosen so it flags the other one.",
       {tip:"Quotations keep their original spelling. If you quote an American source in a UK-spelled essay, don’t “correct” its spelling."}
@@ -170,7 +170,7 @@ ICA.addUnit({
       {t:"Both spellings are correct; choose one (or the one your university or journal asks for) and use it throughout.", ok:true, why:"“Analyse” is UK spelling and “analyze” is US spelling. Neither is wrong, but mixing them looks careless."},
       {t:"Change both to “analyze”, because US spelling is the international standard.", why:"There is no single international standard. Both varieties are used in academic publishing; consistency is what matters."},
       {t:"Change both to “analyse”, because UK spelling is more formal.", why:"UK spelling is not more formal than US spelling. They are two equal standards."},
-      {t:"Leave them; readers don’t notice spelling.", why:"Inconsistent spelling is easy to notice and can make careful work look rushed. Fixing it takes a minute with a spell checker set to one variety."}
+      {t:"Leave them; readers don’t notice spelling.", why:"Inconsistent spelling is easy to notice and can make careful work look rushed. A spell checker set to one variety makes it quick to fix."}
     ]},
     {id:"e1u2-l1-x8", type:"explain", q:"Your draft essay says: “In this essay I’ll talk about how rents went up a lot in Accra.” Rewrite it for a formal essay, and explain each change you made, including one grammar trap you avoided.", size:"3–4 sentences", prompt:"My version: … I changed …", hint:"Look at the contraction, the conversational phrasal verbs and the vague words.", model:"Formal version: “This essay discusses the sharp rise in rents in Accra.” I removed the contraction “I’ll” and let the essay be the subject. I replaced the conversational phrasal verbs “talk about” and “went up” with precise single words, “discusses” and “rise”, and changed the vague “a lot” to “sharp” (a real figure would be better still). The grammar trap: “discuss” takes no “about”, so “discusses about” would be wrong.", points:["Removes the contraction", "Replaces conversational phrasal verbs with single, more precise words", "Replaces vague “a lot” with something precise", "Notes that “discuss” takes no “about”"]}
    ],
@@ -328,7 +328,7 @@ ICA.addUnit({
     ]},
     {id:"e1u2-l2-x8", type:"explain", q:"Explain why “The policy was popular, however it was expensive.” is a punctuation error, and show two correct ways to write it.", size:"2–4 sentences", hint:"Is “however” a conjunction or an adverb?", model:"Both parts are independent clauses, and “however” is a conjunctive adverb, not a conjunction, so it can’t join them with only a comma: that’s a comma splice. You can use a semicolon before it and a comma after it: “The policy was popular; however, it was expensive.” Or you can make two sentences, use a coordinator (“The policy was popular, but it was expensive.”) or a subordinator (“Although the policy was popular, it was expensive.”).", points:["Says both parts are independent clauses", "Says “however” is an adverb, not a joining word, so a comma alone is a comma splice", "Gives a correct version with a semicolon (or period) before “however”", "Gives a second correct version (coordinator, subordinator or two sentences)"]}
    ],
-   apply:{intro:"Practice with your own writing. Each task takes 10–20 minutes.", tasks:[
+   apply:{intro:"Practice with your own writing.", tasks:[
     {t:"Map the sentences in your own paragraph", how:["Choose a paragraph you have written in English (or write one of about 120 words on a topic you know).","Underline each verb that shows tense and find its subject.","Label each sentence: simple, compound, complex or compound-complex.","If most sentences are the same type, rewrite two so the paragraph shows the links between ideas more clearly."], write:"Sentence types I found… The two sentences I rewrote, before and after…"},
     {t:"Hunt for splices, run-ons and fragments", how:["Read a draft of yours aloud, slowly, one sentence at a time.","Wherever you see “however”, “therefore” or “moreover”, check the punctuation before it.","Check every sentence that starts with because, although, which, such as or an -ing word: is there a main clause?","Fix each problem in one of the ways from this lesson."], write:"Errors found… How I fixed each one…"},
     {t:"Make a list parallel", how:["Find a list in your notes or a draft: a bullet list, a list of aims, or a sentence with three items.","Check whether every item has the same grammatical form.","Rewrite it so that it does (all verbs, all nouns, or all -ing forms)."], write:"My list before… My list after…"}
@@ -909,7 +909,7 @@ ICA.addUnit({
      {t:"18 of the 20 classrooms were above the limit. This clearly shows that poor ventilation is the cause.", why:"The result is stated well, but the cause was not measured. *Clearly shows* overclaims the explanation."},
      {t:"18 of the 20 classrooms were above the limit. Poor ventilation may explain this.", ok:true, why:"Don’t hedge what you measured; do hedge the explanation, which goes beyond what you observed."}]},
    {id:"e1u2-cp12", lesson:"e1u2-l5", level:3, q:"Which is the best concise version of “Due to the fact that the past history of the site was unknown, the team took soil samples in order to check for pollution”?", options:[
-     {t:"Because the site’s history was unknown, the team took soil samples to check for pollution.", ok:true, why:"*Due to the fact that* → *because*, *past history* → *history*, *in order to* → *to*. All of the meaning stays."},
+     {t:"Because the site’s history was unknown, the team took soil samples to check for pollution.", ok:true, why:"*Due to the fact that* becomes *because*, *past history* becomes *history*, and *in order to* becomes *to*. All of the meaning stays."},
      {t:"The team took soil samples.", why:"Shorter, but it cuts the reason and the purpose. Concision removes empty words, not meaning."},
      {t:"Because the site’s past history was unknown, the team took soil samples in order to check for pollution.", why:"Still wordy: *past history* says the same thing twice, and *in order to* can simply be *to*."},
      {t:"Owing to the fact of the site’s history being unknown, soil samples were taken for the purpose of pollution checking.", why:"As wordy as the original, with extra nominalizations. The action and the actor are harder to see."}]}
@@ -922,10 +922,10 @@ ICA.addUnit({
       "Academic writing is usually **formal**. That does not mean long words. It means precise words, written rather than spoken style, and attention on the ideas.",
       "In a formal essay or report, most writers change four things:",
       {list:[
-        "**Contractions** → full forms: “don’t” → “do not”, “it’s” → “it is”.",
-        "**Conversational phrasal verbs** → a precise single verb: “look into” → “investigate”, “go up” → “increase”.",
-        "**The general “you”** → a specific noun: “you” → “patients”, “voters”, “new residents”.",
-        "**Vague words** → specific ones: “things”, “stuff”, “a lot of”, “really”, “get”."
+        "**Contractions** become full forms: “don’t” → “do not”, “it’s” → “it is”.",
+        "**Conversational phrasal verbs** become a precise single verb: “look into” → “investigate”, “go up” → “increase”.",
+        "**The general “you”** becomes a specific noun: “you” → “patients”, “voters”, “new residents”.",
+        "**Vague words** become specific ones: “things”, “stuff”, “a lot of”, “really”, “get”."
       ]},
       "Many phrasal verbs are completely normal in research writing: carry out, set up, point out, focus on, rely on. Keep those.",
       {key:"Ask of every word: does it say exactly what I mean? That one question fixes most formality problems."}
@@ -989,14 +989,14 @@ ICA.addUnit({
      starter:[
       "**Countable nouns** have a plural (study → studies). **Uncountable nouns** don’t (research, evidence, information, advice, equipment, feedback). Uncountable nouns take a singular verb and normally no “a/an”.",
       "**Articles.** A singular countable noun needs a word in front (a, the, this…). Use “the” when the reader knows which one; “a/an” for one of many; no article for plural or uncountable nouns used generally (“Water is essential”). “A” or “an” depends on the sound: an hour, a university.",
-      "**Agreement.** Find the real subject: “The results of the survey show…” (results → show).",
+      "**Agreement.** Find the real subject: “The results of the survey show…” (the verb *show* agrees with *results*).",
       "**Tense.** Usually present for general facts and what your text does; past for your method and results; present perfect for research up to now. Fields vary.",
       "**Passive.** be + past participle (“was measured”). Useful when the actor doesn’t matter; risky when it hides who is responsible."
      ],
      builder:[
       "**Both countable and uncountable** with different meanings: experience, work, paper. **Data**: plural in APA and many sciences (“data are”), uncountable for many writers (“data is”); be consistent. **Research**: usually uncountable; use “studies” to count. Learn the Greek and Latin plurals: criteria, phenomena, analyses, hypotheses.",
       "**“The” checklist**: mentioned before; identified by a following phrase (“the effect of X”); unique or obvious (“the literature”); superlatives and ordinals (“the largest”, “the first”).",
-      "**Agreement traps**: the number of (singular) vs a number of (plural); each/every/one of (singular); there is/are (agrees with the noun after); -ics subjects (economics is); collective nouns (singular in US English; singular or plural in UK English).",
+      "**Agreement traps**: “the number of” is singular, but “a number of” is plural. “Each”, “every” and “one of” are singular. After “there is” or “there are”, the verb agrees with the noun that follows. Fields of study ending in -ics are singular (“economics is”). Collective nouns are singular in US English and singular or plural in UK English.",
       {table:[
         ["Section","Usual tense (APA guidance)"],
         ["Literature review","past or present perfect"],
@@ -1013,7 +1013,7 @@ ICA.addUnit({
       "Article choice depends on what writer and reader share, which is why simple rules leak. Generic reference can use three forms: “The smartphone has changed reading habits”, “Smartphones have changed…” and (less often) “A smartphone can…”. Fixed expressions follow their own patterns (“at home”, “by car”, “in practice”) and some differ between varieties (UK “in hospital”, “at university”; US “in the hospital”, “in college”). Proper names mostly take no article, except plural names and many names containing common nouns (the Philippines, the United Kingdom) and rivers and oceans.",
       "Agreement often follows meaning (notional number) rather than strict grammatical form. Some cases are fully standard in writing (“A number of studies have…”, “The majority of participants were…”); others, such as plural verbs after collective nouns, depend on the variety. “None of the samples was/were” is both used; traditional guides prefer singular, and modern usage accepts plural. When guides disagree, consistency and clarity matter more than the choice.",
       "Tense in reporting also carries **stance**: present (“Lee argues”) can present a view as current and alive in the debate; past (“Lee found”) ties a finding to a specific study. Writers sometimes switch tense to show which ideas they still treat as current.",
-      "The passive interacts with information structure: it lets writers keep the topic in subject position and move long or new information to the end (given → new). It is also used for distancing (“It has been argued that…”). Critical discourse analysts note that agentless passives and nominalizations can obscure responsibility, for example in reports about job losses or evictions. In analytical writing, ask whether the actor matters, and name it when it does."
+      "The passive interacts with information structure: it lets writers keep the topic in subject position and move long or new information to the end (given information first, new information last). It is also used for distancing (“It has been argued that…”). Critical discourse analysts note that agentless passives and nominalizations can obscure responsibility, for example in reports about job losses or evictions. In analytical writing, ask whether the actor matters, and name it when it does."
      ]},
     related:["academic-sentences","cohesion","hedging-and-boosting","dictionaries-corpora"],
     read:[{book:"owg", where:"Handbook, section H7 “Verbs”"}],
@@ -1057,7 +1057,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "**Cohesion** is the language that links sentences: pronouns (it, they), “this” plus a noun, repeated key words and transition signals (however, therefore). **Coherence** is whether the ideas make sense together: one main point, a logical order and no gaps.",
-      "**Given → new.** Start a sentence with something the reader already knows and end with something new. The new idea then starts the next sentence. “Many coastal towns depend on fishing. Fishing is threatened by warmer seas.”",
+      "**Given before new.** Start a sentence with something the reader already knows and end with something new. The new idea then starts the next sentence. “Many coastal towns depend on fishing. Fishing is threatened by warmer seas.”",
       "**Clear reference.** After “this” or “these”, add a noun: “This increase…”, “These findings…”.",
       "**Transition signals** each claim a relationship: however (contrast), therefore (result), moreover (another point in the same direction), for example (example).",
       {key:"A wrong transition signal is worse than none, because it tells the reader something false about your logic."}
@@ -1147,7 +1147,7 @@ ICA.addUnit({
       "**Nominalization overload.** Nominalizations (reduce → reduction) are useful for summarizing and for cohesion (“This reduction…”). The problem is several in one sentence with a weak verb: “The implementation of a reduction in the use of plastic bags by supermarkets was achieved” → “Supermarkets reduced their use of plastic bags.” Find the main action, make it the verb, and put the actor first.",
       "**A method**: count the words in a paragraph; aim to cut 10–20%; then reread to check that nothing became less clear or less accurate.",
       "Watch meaning when you cut: “reduced” is not “stopped”; “some” is not “many”.",
-      {table:[["Weak verb + noun","Action verb"],["make a decision","decide"],["conduct an analysis of","analyse"],["give consideration to","consider"],["reach a conclusion","conclude"],["have a discussion","discuss"]]},
+      {table:[["Weak verb + noun","Action verb"],["make a decision","decide"],["conduct an analysis of","analyze"],["give consideration to","consider"],["reach a conclusion","conclude"],["have a discussion","discuss"]]},
       "**Redundant pairs and modifiers** are another easy cut: “basic fundamentals”, “future plans”, “joint collaboration”, “mutual cooperation”, “end result”, “absolutely essential”. One word of each pair already carries the meaning. Keep a list of the ones you use often, because most writers repeat the same few habits."
      ],
      pro:[
@@ -1181,7 +1181,7 @@ ICA.addUnit({
    {id:"subject-verb-agreement", term:"Subject–verb agreement", def:"Matching the verb to its subject: a singular subject takes a singular verb (the study shows) and a plural subject a plural verb (the studies show).", codex:"grammar-trouble-spots"},
    {id:"tense-in-academic-writing", term:"Tense in academic writing", def:"The conventions for choosing tenses in each part of an academic text, such as past for your method and results and present for general facts and implications. They vary by field and style guide.", codex:"grammar-trouble-spots"},
    {id:"passive-voice", term:"Passive voice", def:"A verb form (be + past participle) that makes the thing acted on the subject: “The samples were measured.” The actor can be left out or added with “by”.", codex:"grammar-trouble-spots"},
-   {id:"supporting-sentence", term:"Supporting sentence", def:"A sentence in a paragraph that explains, gives evidence or examples for, or analyses the main idea stated in the topic sentence.", codex:"paragraph-structure"},
+   {id:"supporting-sentence", term:"Supporting sentence", def:"A sentence in a paragraph that explains, gives evidence or examples for, or analyzes the main idea stated in the topic sentence.", codex:"paragraph-structure"},
    {id:"concluding-sentence", term:"Concluding sentence", def:"The last sentence of a paragraph, which sums up the point, says why it matters or links to the next paragraph.", codex:"paragraph-structure"},
    {id:"cohesion", term:"Cohesion", def:"The language links that connect sentences in a text, such as pronouns, repeated key terms and transition signals.", codex:"cohesion"},
    {id:"coherence", term:"Coherence", def:"Whether the ideas in a text make sense together for the reader: a clear main point, a logical order and no gaps.", codex:"cohesion"},

@@ -283,7 +283,7 @@ var GOALS = [
   {id:"computers", label:"Be at home with computers", tracks:["t1","t3","t2"]},
   {id:"make", label:"Make things people look at", tracks:["d1","w1","t2"]},
   {id:"world", label:"Understand the world", tracks:["e2","e4","e6"]},
-  {id:"japanese", label:"Learn Japanese", tracks:["e3"], note:"With the Kanji Lab for a few minutes of review a day, and the JLPT Practice Room for practice tests."}
+  {id:"japanese", label:"Learn Japanese", tracks:["e3"], note:"With the Kanji Lab for short daily review, and the JLPT Practice Room for practice tests."}
 ];
 var LEVELS = {e3:[["e3u1","From the first kana"],["e3u2","N5 (I know kana)"],["e3u5","N4"],["e3u9","N3"]]};
 var TCOL = {t1:"var(--rose)", t2:"var(--lupine)", t3:"var(--gold)", t4:"var(--sage)", a1:"var(--mauve)"};
@@ -324,7 +324,7 @@ function setup(){
         '<p class="small muted" style="text-align:center;margin:0">Coming back on a new device? <button class="linkbtn" data-s="restore">Restore a backup</button></p>';
       back = '<button class="ghost" data-s="skip">Skip for now</button>'; next = '<button class="btn primary" data-s="next">Let’s set up →</button>';
     } else if (step === 2){
-      body = '<div class="ssay"><img src="shared/mascot/think.webp" alt=""><p><b>What brings you here?</b> Choose one or more, and I’ll tick the courses that fit. You can change anything on the next screen.</p></div>'+
+      body = '<div class="ssay"><img src="shared/mascot/think.webp" alt=""><p><b>What brings you here?</b> Choose one or more, and I’ll select the courses that fit. You can change anything on the next screen.</p></div>'+
         '<div class="sgoals" role="group" aria-label="Your goals">'+GOALS.map(function(g){ var on = goals.indexOf(g.id) > -1, ts = goalTracks(g);
           var ord = ts.length > 1 ? ts.map(function(t, k){ return '<span><i>'+(k + 1)+'</i>'+esc(ICA.tracks[t].name)+'</span>'; }).join("") : ts.map(function(t){ return '<span>'+esc(ICA.tracks[t].name)+'</span>'; }).join("");
           return '<button class="sgoal" data-g="'+g.id+'" aria-pressed="'+on+'"><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><b>'+esc(g.label)+'</b>'+
@@ -335,7 +335,7 @@ function setup(){
       var row = function(id){ var t = ICA.tracks[id], s = trackStats(id), on = picks.indexOf(id) > -1;
         return '<button class="str" data-t="'+id+'" aria-pressed="'+on+'" style="--c:'+(TCOL[id] || "var(--plum, #7a2d3a)")+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><b>'+esc(t.name)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><span class="d">'+esc(t.blurb)+' <span class="m">'+s.units+' units · about '+s.hours+' h</span>'+(t.tip ? '<span class="m tip">'+esc(t.tip)+'</span>' : '')+'</span></button>'; };
       var ids = trackIds().filter(hasUnits);
-      body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>'+(goals.length ? 'I’ve ticked the courses for '+(goals.length > 1 ? 'your goals' : 'your goal')+'. This is everything I teach here, so add or remove whatever you like. Nothing is set in stone.' : 'This is everything I teach here. Choose whatever catches your eye. Nothing is set in stone, so you can always add more later.')+'</p></div>'+
+      body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>'+(goals.length ? 'I’ve selected the courses for '+(goals.length > 1 ? 'your goals' : 'your goal')+'. This is everything I teach here, so add or remove whatever you like. You can change it again later.' : 'This is everything I teach here. Choose whatever catches your eye. Nothing is set in stone, so you can always add more later.')+'</p></div>'+
         ICA.trackGroups(ids).map(function(g){ return '<div class="sgrp" role="heading" aria-level="2">'+esc(g.label)+'</div>'+g.tracks.map(row).join(""); }).join("");
       if (!picks.length) next = '<button class="btn primary" data-s="next" disabled>Pick at least one</button>';
     } else if (step === 4){
@@ -456,7 +456,7 @@ ICA.loadAll("./", function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/prizes.js?v=5"></script>
+<script src="shared/prizes.js?v=6"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

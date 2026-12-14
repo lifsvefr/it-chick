@@ -65,7 +65,7 @@ var bar = ICA.topbar("Python Lab"), app = document.getElementById("app"), esc = 
 var LIST = window.PLAB || [], GROUPS = window.PLAB_GROUPS || [], BY = {};
 LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.python = s.labs.python || {}; return s.labs.python; }
-function setTitle(t){ document.title = t + " · Python Lab"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Python Lab" ? "Python Lab · IT CHICK Academy" : t + " · Python Lab"; bar.querySelector(".title").textContent = t; }
 var engine = "idle";
 function startEngine(){
   if (engine !== "idle") return;

@@ -297,13 +297,13 @@ ICA.addUnit({
       ["hh_id | village | members, and separately plot_id | hh_id | crop","Two linked tables for two kinds of observation","Households and plots are different things, joined by hh_id."]
     ]},
     {id:"t3u2-l7-x1", after:3, type:"mcq", q:"Priya reshapes a wide table of 12 products × 4 quarters into a long table by copying and pasting. What is the quickest way to catch a value she pasted twice or missed?", options:[
-      {t:"Compare the sum of the long table’s value column with the sum of all the wide table’s values", ok:true, why:"Right. A missed or doubled value changes the total, so the two sums no longer match. Also check the row count: 12 × 4 = 48."},
-      {t:"Sort the long table A to Z by product", why:"Sorting puts rows in order, but a doubled or missing value still looks normal in the list."},
+      {t:"Compare the total of the long table’s values with the total of the wide table’s values", ok:true, why:"Right. A missed or doubled value changes the total, so the two sums no longer match. Also check the row count: 12 × 4 = 48."},
+      {t:"Sort the long table A to Z by product, then scroll through it to look for repeats", why:"Sorting puts rows in order, but a doubled or missing value still looks normal in the list."},
       {t:"Make the header row bold", why:"Formatting doesn’t check any values."},
       {t:"Count the columns of the long table", why:"The long table always has three columns (product, quarter, value), whether or not a value went missing."}
     ]}
    ],
-   apply:{intro:"Make a wide summary from long data, then reshape a table of your own. The pivot table **needs a computer**; the second task works on a phone.", tasks:[
+   apply:{intro:"Make a wide summary from long data, then reshape a table of your own. The pivot table **needs a computer**; the second task doesn’t.", tasks:[
      {t:"Build a wide summary with a pivot table (needs a computer)", app:{
        ms:["Make (or open) the long table `station, month, rain_mm` with the nine rows from the lesson.","Click inside it and choose **Insert → PivotTable** → **OK**. Drag **station** to Rows, **month** to Columns and **rain_mm** to Values (Sum).","Expected: the nine numbers of the wide table. Excel usually orders the months jan, feb, mar, because it knows month names."],
        google:["Open the long table `station, month, rain_mm` in a browser on a computer. (The Sheets phone app may not offer pivot tables.)","Select it and choose **Insert → Pivot table** → **Create**. In the editor, add **station** under Rows, **month** under Columns and **rain_mm** under Values (SUM).","Expected: the nine numbers of the wide table. The months come out as feb, jan, mar (A to Z); the numbers are the same."],
@@ -761,11 +761,11 @@ ICA.addUnit({
       {t:"Only in his memory until the project ends", why:"Details are forgotten quickly, and nobody else can read his memory. Write the dictionary as you design the sheet."}
     ]}
    ],
-   apply:{intro:"Document a small dataset of your own. **Works on a phone**; typing is quicker on a computer.", tasks:[
+   apply:{intro:"Document a small dataset of your own. Typing is quicker on a computer.", tasks:[
      {t:"Write a data dictionary and a README", app:{
        all:["Pick a small dataset: your households and plots sheets, the donations sheet from Lesson 4, or a list of your own (books read, plants watered, expenses).","Add a sheet called `dictionary` with the headers `variable`, `description`, `type`, `unit`, `allowed_values`, `missing_code`, and fill in one row per column of your data.","Check one number column against its allowed range with `=MIN( )`, `=MAX( )` and `=COUNTIF( , \">…\")`.","In a plain-text editor, write a short README: Notepad on Windows 10 or 11, TextEdit set to plain text on a Mac, or a notes app on a phone. Include the six parts from Your turn 3."]
      }, write:"Which column was hardest to describe, and why?"}
-   ], proof:"A dictionary sheet with one row per column, a MIN/MAX check against one allowed range, and a six-part README."},
+   ], proof:"A dictionary sheet with one row per column, a MIN and MAX check against one allowed range, and a six-part README."},
    read:[
     {book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Metadata”"}
    ]
@@ -914,7 +914,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="m325" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="40" y="10" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Raw: households_raw.xlsx</text><text class="s" x="170" y="56" text-anchor="middle">read-only, backed up, never edited</text><path class="d-ink" d="M170,72 L170,104" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="93">copy</text><rect class="d-lup" x="40" y="108" width="260" height="78" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">Working copy</text><text class="s" x="170" y="154" text-anchor="middle">clean, check, validate</text><text class="s" x="170" y="172" text-anchor="middle">+ a notes tab listing each step</text><path class="d-ink" d="M170,186 L170,218" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="207">export</text><rect class="d-sage" x="40" y="222" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="248" text-anchor="middle">households.csv</text><text class="s" x="170" y="268" text-anchor="middle">+ dictionary + README</text><text class="s" x="170" y="306" text-anchor="middle">Found a mistake? Go back to the raw</text><text class="s" x="170" y="322" text-anchor="middle">file and redo the steps from your notes.</text></svg>', alt:"A flow from top to bottom. A gold box labeled Raw, households_raw.xlsx, read-only, backed up, never edited. An arrow labeled copy leads to a box, Working copy: clean, check, validate, plus a notes tab listing each step. An arrow labeled export leads to a green box, households.csv plus dictionary plus README. A note says: found a mistake? Go back to the raw file and redo the steps from your notes.", cap:"Raw data flows one way. Every file made from it can be rebuilt from the raw file and the notes."},
       "This applies to data you receive, too. A file a colleague sends, a download from a website or an export from a form is raw data for you. Save it untouched before you start.",
       {key:"Raw data flows one way: raw → working copy → exported file. Never edit backwards."},
-      "Everything **works on a phone** except locking a file, which needs a computer."
+      "Only locking a file needs a computer."
     ]},
     {h:"Protect the original", body:[
       "The habits, from Data Carpentry and Broman and Woo:",
@@ -961,7 +961,7 @@ ICA.addUnit({
     {id:"t3u2-l5-x9", after:2, type:"mcq", q:"Ana compares a raw column with her cleaned column using `=B2=C2`. Row 7 shows TRUE, but the raw cell says `MALE` and the cleaned cell says `male`. Why?", options:[
       {t:"An ordinary comparison ignores capital letters; EXACT would show FALSE", ok:true, why:"Right. Spreadsheet comparisons treat capitals and small letters as equal. `=EXACT(B7, C7)` compares every character and shows the change."},
       {t:"The cleaning didn’t happen in row 7", why:"The two cells differ (MALE and male). The formula just can’t see that kind of difference."},
-      {t:"The formula needs quotes around B2 and C2", why:"With quotes, it would compare the letters “B2” and “C2”, not the cells."},
+      {t:"The formula needs quotes around B2 and C2 to compare the text inside them", why:"With quotes, it would compare the letters “B2” and “C2”, not the cells."},
       {t:"TRUE means the row was changed", why:"TRUE means the comparison found the two values equal. Here it is fooled by capitals."}
     ]},
     {id:"t3u2-l5-x8", after:3, type:"explain", q:"Explain why you should keep the raw data file untouched and do all your cleaning on a copy, recording each step as you go.", model:"The raw file is the only record of what was first collected. Suppose you clean that only copy and later find a mistake in your cleaning. You can’t tell what the original said or undo the damage. Instead, keep the raw file read-only and backed up. Work on a copy, with a note of every step. Then you can fix any error by going back to the raw file and redoing the steps. The notes also let others check exactly how the clean file was made.", points:["Says the raw file is the only record of the original values", "Explains that editing it makes mistakes impossible to undo", "Describes working on a copy and recording every step", "Says the steps can be redone or checked by others"]}
@@ -1495,7 +1495,7 @@ ICA.addUnit({
      {t:"Save analysis-ready data in the spreadsheet’s own format", why:"The fifth principle is to export cleaned data to a text format such as CSV."}
    ]},
    {id:"t3u2-q02", lesson:"t3u2-l1", level:2, q:"A cell in a livestock survey reads `3, (oxen , cows)`. What is the best fix?", options:[
-     {t:"Give each kind of livestock its own count column (oxen, cows, goats …)", ok:true, why:"One fact per cell: each count becomes a number you can sum, average and filter, and the total is just the sum of the row."},
+     {t:"One count column for each kind of livestock", ok:true, why:"One fact per cell: each count becomes a number you can sum, average and filter, and the total is just the sum of the row."},
      {t:"Keep it, but use a semicolon instead of a comma", why:"Changing the punctuation still leaves three facts in one text cell that no function can use."},
      {t:"Move the text into a cell comment", why:"Analysis programs can’t see cell comments, and the counts still wouldn’t be numbers."},
      {t:"Color the cell to show it contains cows", why:"Color isn’t data that formulas or CSV files can use."}
@@ -1513,14 +1513,14 @@ ICA.addUnit({
      {t:"Merge each repeated header across the columns", why:"Merging makes things worse: it breaks the table and sorting."}
    ]},
    {id:"t3u2-q46", lesson:"t3u2-l1", level:2, q:"A sheet has two header rows: a merged cell “week 4” above the names `date`, `weight` and `glucose`. What is the best fix?", options:[
-     {t:"One header row, with names such as `date_4` and `weight_4`, or a `week` column", ok:true, why:"Programs expect exactly one row of names. Putting the week into the names, or into its own column, keeps that information."},
+     {t:"A single header row, with the week in each name or in its own column", ok:true, why:"Programs expect exactly one row of names. Putting the week into the names, or into its own column, keeps that information."},
      {t:"Keep both rows and freeze them so they stay visible", why:"Freezing changes only what you see. A program still reads the second header row as data."},
      {t:"Color the “week 4” row so it stands out", why:"Color doesn’t change what a program reads: it still finds two header rows."},
-     {t:"Delete the “week 4” row and keep the rest as it is", why:"Then the information about which week each measurement belongs to is lost."}
+     {t:"Delete the “week 4” row and keep the rest of the sheet exactly as it is", why:"Then the information about which week each measurement belongs to is lost."}
    ]},
    {id:"t3u2-q47", lesson:"t3u2-l1", level:3, q:"Hana keeps one tab per site (North, South, East), each with the columns `date`, `visitors`. She wants total visitors per site. What is the best layout?", options:[
      {t:"One table with a `site` column; one SUMIF per site gives each total", ok:true, why:"The site becomes a value in its own column, so one formula pattern answers the question for any site, and new sites need no new tab."},
-     {t:"Keep the tabs and add a fourth tab that adds up each tab’s total", why:"That works today, but every new question needs work on every tab, and the tabs drift apart."},
+     {t:"Keep the three tabs and add a fourth tab that adds up each tab’s total", why:"That works today, but every new question needs work on every tab, and the tabs drift apart."},
      {t:"Put the three tables side by side on one sheet", why:"Then each row mixes three unrelated records, which programs can’t read."},
      {t:"Split each site’s tab into one tab per month as well", why:"More tabs make combining and analyzing harder. A column holds the site (and the date) instead."}
    ]},
@@ -1545,7 +1545,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q48", lesson:"t3u2-l6", level:2, q:"On the plots sheet, `=XLOOKUP(B2, households!$A$2:$A$3, households!$B$2:$B$3)` brings each plot’s village across. What does `households!$B$2:$B$3` do?", options:[
      {t:"It is the column to bring back: the villages on the households sheet", ok:true, why:"XLOOKUP’s third part is what to return. `households!` names the sheet, and the `$` signs keep the range fixed when the formula is filled down."},
-     {t:"It is the value to find", why:"The value to find is the first part, `B2`: this plot’s household ID."},
+     {t:"It is the range to search: the list of household IDs on the households sheet", why:"The value to find is the first part, `B2`: this plot’s household ID."},
      {t:"It is where the answer will be written", why:"The answer appears in the cell that holds the formula. The ranges say where to look and what to bring back."},
      {t:"It counts how many households there are", why:"Nothing here counts. COUNTA or COUNTIF would do that."}
    ]},
@@ -1557,7 +1557,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q50", lesson:"t3u2-l6", level:1, q:"Households and plots are kept in two tables, both with an `hh_id` column. In which table must `hh_id` be unique?", options:[
      {t:"In the households table, where one row is one household", ok:true, why:"Each household appears once there. In the plots table, the same ID repeats once for every plot the household farms."},
-     {t:"In the plots table", why:"A household can farm several plots, so its ID appears on several plot rows. That is correct."},
+     {t:"In the plots table, so that each plot links to one household", why:"A household can farm several plots, so its ID appears on several plot rows. That is correct."},
      {t:"In both tables", why:"Then a household could farm only one plot. The plots table has its own unique ID, `plot_id`."},
      {t:"In neither table", why:"Without a unique ID in the households table, a lookup can’t tell which household a plot belongs to."}
    ]},
@@ -1576,7 +1576,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q51", lesson:"t3u2-l7", level:1, q:"A long rainfall table has the columns `station`, `month`, `rain_mm`. How do you add April’s readings?", options:[
      {t:"Add one row per station for April", ok:true, why:"A long table grows by adding rows. The month is a value in the `month` column."},
-     {t:"Add a new column called `apr_mm`", why:"That is how a wide table grows. In the long table, April is a value, not a column."},
+     {t:"Add a new column called `apr_mm` for April", why:"That is how a wide table grows. In the long table, April is a value, not a column."},
      {t:"Start a new table for April", why:"Then the months are split across tables and have to be combined again."},
      {t:"Add a new tab for April", why:"A tab per month splits the data. One table with a month column holds them all."}
    ]},
@@ -1631,7 +1631,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q18", lesson:"t3u2-l2", level:3, q:"Lucía’s team uses the codes `S01`, `s1`, `Site 1` and `site-01` for the same site across four monthly files. What will happen when the files are combined for analysis?", options:[
      {t:"It will look like four different sites until the codes are made the same", ok:true, why:"Programs treat each spelling as a separate value. Consistent IDs and layouts across files save this work."},
-     {t:"Analysis programs will recognize that all four codes mean the same site", why:"Programs compare characters exactly (R and Python even tell capitals apart); they can’t know these mean the same."},
+     {t:"Most analysis programs will recognize that all four codes mean the same site", why:"Programs compare characters exactly (R and Python even tell capitals apart); they can’t know these mean the same."},
      {t:"Only the first file’s code will be kept", why:"Combining files keeps every value as written."},
      {t:"Nothing, as long as the files are CSV", why:"File format doesn’t change the values; the inconsistency travels with them."}
    ]},
@@ -1662,13 +1662,13 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q56", lesson:"t3u2-l8", level:2, q:"A notes cell contains a line break typed with Alt + Enter. Why can it cause trouble later?", options:[
      {t:"In a CSV file, a careless program can read the one record as two", ok:true, why:"A CSV uses a new line to start a new row. Values with line breaks must be handled carefully, and not every program does."},
-     {t:"It deletes the text after the break", why:"The text is kept; it is shown on a second line inside the cell."},
+     {t:"It deletes everything after the break when the file is saved as a CSV", why:"The text is kept; it is shown on a second line inside the cell."},
      {t:"It turns the cell into a date", why:"Line breaks have nothing to do with dates."},
      {t:"It makes COUNTIF case-sensitive", why:"COUNTIF ignores capitals whatever the cell contains."}
    ]},
    {id:"t3u2-q57", lesson:"t3u2-l8", level:3, q:"Kenji searches a notes column for `don't`, typed with a straight apostrophe. Rows that clearly say “don’t” are not found. What is the likely reason?", options:[
-     {t:"Those rows have a curly apostrophe from a word processor, which doesn’t match the straight one", ok:true, why:"Curly quotes and apostrophes are different characters from the straight ones you type. Paste text as values only, and search for both forms when cleaning."},
-     {t:"The search ignores words with apostrophes", why:"Searches find apostrophes; it just has to be the same character."},
+     {t:"Those rows use a curly apostrophe (’), which doesn’t match the straight one", ok:true, why:"Curly quotes and apostrophes are different characters from the straight ones you type. Paste text as values only, and search for both forms when cleaning."},
+     {t:"Spreadsheet search skips any word that contains an apostrophe or a quote mark", why:"Searches find apostrophes; it just has to be the same character."},
      {t:"The rows are hidden by a filter", why:"Nothing in the story points to a filter. The rows are visible, so the characters must differ."},
      {t:"Search only works on numbers", why:"Searching text is a normal spreadsheet task."}
    ]},
@@ -1699,7 +1699,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q23", lesson:"t3u2-l3", level:3, q:"Sione’s survey has an income column. Some people refused to answer; some weren’t asked because they have no paid work. How should he record this?", options:[
      {t:"The missing code in the income column, and the reason in a separate column", ok:true, why:"The value cell holds the value or the code; the reason (refused / not asked) is information of its own, kept in its own column."},
-     {t:"Type “refused” or “not asked” in the income column instead of a number", why:"That makes the column text and mixes values with notes. Use a separate reason column."},
+     {t:"Type the words “refused” or “not asked” in the income column instead of a number", why:"That makes the column text and mixes values with notes. Use a separate reason column."},
      {t:"Type 0 for both, since neither person gave an income", why:"Zero would claim these people have no income, which isn’t what was recorded."},
      {t:"Leave both blank, since the reasons don’t matter for analysis", why:"The reasons mean different things and would be lost."}
    ]},
@@ -1735,9 +1735,9 @@ ICA.addUnit({
      {t:"The exact question behind the `members` column", why:"The meaning of one column belongs in its dictionary row."}
    ]},
    {id:"t3u2-q59", lesson:"t3u2-l9", level:2, q:"A dictionary describes `members` only as “household size”. Why is that weak?", options:[
-     {t:"It doesn’t say exactly who counts, such as people who slept in the house last night", ok:true, why:"Two interviewers could count differently (relatives who visit, workers who stay). The exact question or rule makes the numbers comparable."},
+     {t:"It doesn’t say who counts, such as people who slept there last night", ok:true, why:"Two interviewers could count differently (relatives who visit, workers who stay). The exact question or rule makes the numbers comparable."},
      {t:"It is too long", why:"It is short. The problem is what it leaves out."},
-     {t:"Dictionaries should list values, not descriptions", why:"A good dictionary has both: a description and the allowed values."},
+     {t:"Dictionary rows should list the allowed values, not describe the column in words", why:"A good dictionary has both: a description and the allowed values."},
      {t:"Column names should never be explained", why:"Explaining each column is the whole point of a dictionary."}
    ]},
    {id:"t3u2-q60", lesson:"t3u2-l9", level:3, q:"Fatima’s dictionary row for `visits` has no unit. Two volunteers record visits per week; a third records visits per month. What goes wrong?", options:[
@@ -1750,7 +1750,7 @@ ICA.addUnit({
      {t:"Add a dictionary row for it, and note the change, with the date, in the README", ok:true, why:"An up-to-date dictionary and a dated note tell readers what changed and when."},
      {t:"Nothing until the project ends", why:"By then the details may be forgotten, and others may be using an out-of-date dictionary."},
      {t:"Explain it in a note above the column header", why:"A note above the header breaks the table. The dictionary is the place."},
-     {t:"Start a new dictionary file for the new column", why:"One dictionary for the dataset is easier to keep correct than several."}
+     {t:"Start a separate dictionary file just for the new column, and leave the old one as it was", why:"One dictionary for the dataset is easier to keep correct than several."}
    ]},
    /* ---- Lesson 8 · Dates that survive the move ---- */
    {id:"t3u2-q28", lesson:"t3u2-l4", level:1, q:"In Excel, 2 July 2014 is stored as 41822. What does `=B2+90` give if B2 holds that date?", options:[
@@ -1778,10 +1778,10 @@ ICA.addUnit({
      {t:"Whatever her computer shows by default", why:"Defaults differ between computers, which is exactly the problem."}
    ]},
    {id:"t3u2-q32", lesson:"t3u2-l4", level:2, q:"What is the main advantage of separate year, month and day columns?", options:[
-     {t:"The parts are plain numbers that no app or locale changes, and partial dates are easy", ok:true, why:"Separate numbers avoid day/month confusion and date-system differences. A missing day can simply be blank."},
+     {t:"Plain numbers that no app or locale changes; partial dates are easy", ok:true, why:"Separate numbers avoid day/month confusion and date-system differences. A missing day can simply be blank."},
      {t:"It makes date arithmetic easier", why:"You need DATE() to rebuild a date before subtracting, so arithmetic is slightly harder."},
      {t:"It saves space in the file", why:"Three columns take more space, not less; the benefit is safety."},
-     {t:"Spreadsheets can’t store dates in one column", why:"They can; the issue is how reliably dates survive moves between apps and countries."}
+     {t:"Most spreadsheet apps can’t sort or filter a column of full dates correctly", why:"They can; the issue is how reliably dates survive moves between apps and countries."}
    ]},
    {id:"t3u2-q33", lesson:"t3u2-l4", level:3, q:"Amara types a list of age bands (`1-2`, `3-5`, `6-12`) into a new Excel sheet with default settings. What is likely, and how can she prevent it?", options:[
      {t:"Some become dates; she should format the column as Text first", ok:true, why:"Number-dash-number looks like a date, such as 1 February or 2 January. Text format set beforehand keeps each band as typed."},
@@ -1790,8 +1790,8 @@ ICA.addUnit({
      {t:"They become text automatically, so no action is needed", why:"With the default General format, Excel guesses, and 1-2 looks like a date."}
    ]},
    {id:"t3u2-q34", lesson:"t3u2-l4", level:2, q:"Priya sends a list of gene names to a colleague who uses Google Sheets. Is it safe for the colleague to paste it into a new sheet?", options:[
-     {t:"No: in the 2021 tests Google Sheets turned gene names into dates; format the column as text first", ok:true, why:"Abeysooriya and colleagues found Excel and Google Sheets converted gene names whether the data was opened, pasted or typed. Text format set first prevented it."},
-     {t:"Yes: only Excel ever converts gene names", why:"The study found Google Sheets converted them too."},
+     {t:"No: in 2021 tests it also turned them into dates; format the column as text first", ok:true, why:"Abeysooriya and colleagues found Excel and Google Sheets converted gene names whether the data was opened, pasted or typed. Text format set first prevented it."},
+     {t:"Yes: the gene-name problem was only ever found in Excel, so Google Sheets is safe to use", why:"The study found Google Sheets converted them too."},
      {t:"Yes: pasting never converts anything", why:"Pasting was one of the three ways that caused conversion."},
      {t:"No, and nothing can prevent it", why:"Formatting the column as text before pasting prevented conversion in the tests."}
    ]},
@@ -1799,7 +1799,7 @@ ICA.addUnit({
      {t:"No: the setting changes only Kenji’s copy of Excel, not the file or Hana’s app", ok:true, why:"The conversions happen when an app reads the data. Hana’s app uses its own settings, so the codes should be stored as text or imported with column types."},
      {t:"Yes: the setting is saved inside the file", why:"It is a setting of Kenji’s Excel, not of the file."},
      {t:"Yes: no app converts codes once Excel stops", why:"Each app decides for itself how to read what it opens."},
-     {t:"No, because the setting only works in Excel for the web", why:"The setting is in desktop Excel. The point is that it affects only that copy of Excel."}
+     {t:"No, because that setting only works in Excel for the web, not in desktop Excel", why:"The setting is in desktop Excel. The point is that it affects only that copy of Excel."}
    ]},
    {id:"t3u2-q36", lesson:"t3u2-l4", level:3, q:"Mei is typing a family history with dates from 1871 to 1950 into Excel. What problem should she expect, and what is a safe approach?", options:[
      {t:"Dates before 1900 stay as text; record year, month and day as separate numbers", ok:true, why:"Excel can’t store dates before 1900 as real dates, so the column will be mixed. Separate number columns treat every year the same way in every app."},
@@ -1815,8 +1815,8 @@ ICA.addUnit({
      {t:"Delete the original once the clean version is ready, to avoid confusion", why:"That removes the only way to check or redo the cleaning."}
    ]},
    {id:"t3u2-q38", lesson:"t3u2-l5", level:2, q:"Lucía keeps adding formulas and a chart to her raw data file “just for a quick look”. What is the risk?", options:[
-     {t:"Opening the file often to work in it makes it likely that something gets typed into the data by accident", ok:true, why:"That is Broman and Woo’s reason for keeping the raw file free of calculations: do them in a copy."},
-     {t:"Spreadsheets can’t store data and formulas in the same file", why:"They can; the concern is protecting the raw data."},
+     {t:"Working in the file often makes it likely that a value gets changed by accident", ok:true, why:"That is Broman and Woo’s reason for keeping the raw file free of calculations: do them in a copy."},
+     {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"They can; the concern is protecting the raw data."},
      {t:"Charts make the file too large to open", why:"Size isn’t the problem; accidental changes are."},
      {t:"Formulas stop working in raw files", why:"They work; the risk is to the data, not the formulas."}
    ]},
@@ -1842,7 +1842,7 @@ ICA.addUnit({
      {t:"A read-only original, plus numbered working versions such as `survey_v01.xlsx`", ok:true, why:"The original can never be changed by accident, and each version shows where she was on a given day."},
      {t:"Saving more often during the day", why:"Saving more often just overwrites more often. The original is still lost."},
      {t:"Turning on bold for the cells she changed", why:"Formatting isn’t a record, and it doesn’t keep the original values."},
-     {t:"Emailing the file to herself once at the end", why:"That keeps only the final version, not the original."}
+     {t:"Emailing the finished file to herself once, at the very end of all the cleaning", why:"That keeps only the final version, not the original."}
    ]},
    /* ---- Lesson 10 · Validation rules ---- */
    {id:"t3u2-q39", lesson:"t3u2-l10", level:2, q:"In desktop Excel, which data validation error style refuses an invalid entry outright?", options:[
@@ -1853,7 +1853,7 @@ ICA.addUnit({
    ]},
    {id:"t3u2-q40", lesson:"t3u2-l10", level:3, q:"Oluwaseun added a 1–30 rule to the members column after the data was entered. How can she find values that already break the rule?", options:[
      {t:"Use Circle Invalid Data, or a check column filtered for FALSE", ok:true, why:"Circle Invalid Data is in desktop Excel; LibreOffice calls it Mark Invalid Data. Rules don’t check existing data; these tools find every cell that breaks the rule."},
-     {t:"Nothing is needed: a new rule fixes the old values too", why:"Rules never change existing values, and they don’t check them either."},
+     {t:"Nothing is needed: a new rule checks and fixes the values already in the column", why:"Rules never change existing values, and they don’t check them either."},
      {t:"Delete and retype the whole column", why:"Slow and error-prone; marking invalid cells finds just the ones to check."},
      {t:"Sort by color", why:"Invalid values aren’t colored unless you use a marking tool or a check."}
    ]},
@@ -1866,12 +1866,12 @@ ICA.addUnit({
    {id:"t3u2-q66", lesson:"t3u2-l10", level:3, q:"A household of 25 people is unusual but possible in Fatima’s survey. Which error alert suits a rule that questions members above 20?", options:[
      {t:"Warning, so a real large household can still be recorded", ok:true, why:"Warning asks the person to confirm. Stop would refuse a true value and push people to type a wrong one."},
      {t:"Stop, so nobody can type 25", why:"Stop is for values that are always wrong. 25 is possible, so refusing it loses real data."},
-     {t:"No rule at all, since rules can’t handle large numbers", why:"Rules handle any range; the question is how strict to be."},
+     {t:"No rule at all, because validation rules can’t handle numbers that large", why:"Rules handle any range; the question is how strict to be."},
      {t:"A dropdown list of every number from 1 to 30", why:"A dropdown is for categories. A number range rule is simpler and does the job."}
    ]},
    {id:"t3u2-q67", lesson:"t3u2-l10", level:2, q:"Why keep a dropdown list’s allowed values on a separate `lists` sheet?", options:[
      {t:"Editing the list once updates every cell that uses it", ok:true, why:"The rule points at the range, so adding a category means editing one list."},
-     {t:"Dropdowns can’t hold more than five items otherwise", why:"Dropdowns can be long. The benefit is one place to edit."},
+     {t:"Dropdowns can’t hold more than five items unless the list is on its own sheet", why:"Dropdowns can be long. The benefit is one place to edit."},
      {t:"It makes the values case-sensitive", why:"Where the list is kept doesn’t change how values are compared."},
      {t:"It stops pasted values getting in", why:"No rule stops pasted values. The benefit is easier editing."}
    ]},

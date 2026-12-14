@@ -155,7 +155,7 @@ ICA.addUnit({
       ["A full-screen post viewed on a phone","Story (1080 × 1920 px)","Stories fill a phone held upright."],
       ["A notice for a community notice board","A4 or US Letter, portrait","Paper, read standing up."],
       ["A post in a social media feed","Square (1080 × 1080 px)","Square posts suit feeds."],
-      ["A website on a laptop","Desktop screen (1440 × 900 px)","A wide, landscape screen."]
+      ["A website on a laptop","Desktop screen (1440 × 900 px)","A laptop has a wide, landscape screen."]
     ]},
     {id:"d1u7-l1-x4", after:6, type:"number", q:"An A4 sheet is 210 × 297 mm. A5 is half of it. How long is the long side of an A5 sheet?", answer:210, tol:1, unit:"mm", why:"Halving the 297 mm side gives 148.5 mm, so A5 is about 148 × 210 mm. Its long side is A4’s short side: 210 mm.", wrongs:[{v:148.5, tol:1, why:"148.5 mm is the short side of A5. The long side is A4’s width, 210 mm."},{v:297, tol:1, why:"297 mm is the long side of A4, before halving."}]},
     {id:"d1u7-l1-x5", after:7, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="40" y="10" width="100" height="140" stroke-width="2"/><rect class="d-inkf" x="42" y="14" width="96" height="14"/><rect class="d-softf" x="42" y="34" width="96" height="4"/><rect class="d-softf" x="42" y="42" width="96" height="4"/><rect class="d-softf" x="42" y="50" width="80" height="4"/><rect class="d-gold" x="42" y="118" width="96" height="28" stroke-width="1.5"/><rect class="d-panel" x="200" y="10" width="100" height="140" stroke-width="2"/><rect class="d-inkf" x="212" y="26" width="64" height="14"/><rect class="d-softf" x="212" y="48" width="76" height="4"/><rect class="d-softf" x="212" y="56" width="76" height="4"/><rect class="d-softf" x="212" y="64" width="60" height="4"/><rect class="d-gold" x="212" y="108" width="76" height="26" stroke-width="1.5"/><text x="90" y="166" text-anchor="middle" font-weight="bold">A</text><text x="250" y="166" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two flyers with the same content. In A, the heading, text and box almost touch the edges. In B, there is a clear empty border around everything.", q:"Which flyer has better margins for print?", options:[
@@ -176,7 +176,7 @@ ICA.addUnit({
     ]},
     {id:"d1u7-l1-x9", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="6" y="10" width="76" height="104" stroke-width="2"/><rect class="d-panel" x="82" y="10" width="76" height="104" stroke-width="2"/><rect class="d-softf" x="12" y="16" width="58" height="94"/><rect class="d-softf" x="94" y="16" width="58" height="94"/><rect class="d-panel" x="182" y="10" width="76" height="104" stroke-width="2"/><rect class="d-panel" x="258" y="10" width="76" height="104" stroke-width="2"/><rect class="d-softf" x="206" y="20" width="46" height="66"/><rect class="d-softf" x="264" y="20" width="46" height="66"/><text x="82" y="138" text-anchor="middle" font-weight="bold">A</text><text x="258" y="138" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two book spreads. In A, the text blocks are near the outside edges, with a wide gap at the spine and almost no bottom margin. In B, the text blocks are placed toward the spine and the top, with narrow inside margins, wider outside margins and the widest margin at the bottom.", q:"Which spread follows the classic book margins described in this lesson?", options:[
       {t:"A", why:"Its text is pushed to the outside edges, and the bottom margin is the smallest: the opposite of the tradition."},
-      {t:"B", ok:true, why:"Narrow inside margins, wider outside margins and the widest bottom margin."}
+      {t:"B", ok:true, why:"It has narrow inside margins, wider outside margins and the widest bottom margin."}
     ]},
     {id:"d1u7-l1-x8", after:12, type:"sort", q:"You changed a square post to the Story format. Which of these still need fixing?", buckets:["Needs fixing","Fine"], items:[
       {t:"The tagline is in the shaded band at the bottom", b:0, why:"Phone apps often cover that area with buttons and captions."},
@@ -392,7 +392,7 @@ ICA.addUnit({
     ]},
     {h:"Calculate a span", body:[
       {ex:"US Letter page, 612 pt wide. Margins 54 pt. 6 columns. Gutters 12 pt.\nInside the margins: 612 − 2 × 54 = 504\nGutters: 5 × 12 = 60\nOne column: (504 − 60) ÷ 6 = 74 pt\nA block over 4 columns: 4 × 74 + 3 × 12 = 332 pt\nWhere column 5 starts: 54 + 4 × (74 + 12) = 398 pt", label:"Worked example"},
-      "The last line is useful in the Design Lab: the **X** box of a block is its left edge. If you type the start of a column into **X** and the span into **Width**, the block lands exactly on the grid.",
+      "The last line is useful in the Design Lab: the **X** box of a block is its left edge. If you type the start of a column into **X** and the span into **Width**, the block is placed exactly on the grid.",
       {h:"Your turn 1"},
       "The Design Lab’s article page is an A4 page, 595 pt wide, with margins of 48, 6 columns and gutters of 14. In your notes, calculate:",
       {ol:[
@@ -455,10 +455,10 @@ ICA.addUnit({
       {t:"A website home page on a wide computer screen", why:"Wide screens usually need several columns."}
     ]},
     {id:"d1u7-l3-x2", after:1, type:"mcq", q:"Body text is 10 pt on an A4 page, with 499 pt inside the margins. Using the half-the-size rule, how many text columns give a comfortable measure?", options:[
-      {t:"Two", ok:true, why:"About 245 pt each ÷ 5 pt per character ≈ 49 characters."},
-      {t:"One", why:"499 ÷ 5 ≈ 100 characters: too long."},
-      {t:"Three", why:"About 160 pt ÷ 5 ≈ 32 characters: short for body text."},
-      {t:"Five", why:"About 90 pt each: far too short."}
+      {t:"Two", ok:true, why:"Each column is about 245 pt, and 245 ÷ 5 pt per character gives about 49 characters."},
+      {t:"One", why:"499 ÷ 5 gives about 100 characters, which is too long."},
+      {t:"Three", why:"Each column is about 160 pt, and 160 ÷ 5 gives about 32 characters, which is short for body text."},
+      {t:"Five", why:"Each column is only about 90 pt, which is far too short."}
     ]},
     {id:"d1u7-l3-x3", after:2, type:"mcq", q:"Why do many websites use a 12-column grid?", options:[
       {t:"12 splits evenly into halves, thirds, quarters and sixths", ok:true, why:"That allows many different layouts on one grid."},
@@ -487,9 +487,9 @@ ICA.addUnit({
     ]},
     {id:"d1u7-l3-x8", after:8, type:"sort", q:"On a 6-column grid, which of these block widths fit the grid exactly?", buckets:["On the grid","Off the grid"], items:[
       {t:"A picture over 4 columns, including the 3 gutters", b:0, why:"A span always includes the gutters between its columns."},
-      {t:"A caption 2 columns wide", b:0, why:"2 columns and 1 gutter."},
+      {t:"A caption 2 columns wide", b:0, why:"It spans 2 columns and 1 gutter."},
       {t:"A text block as wide as 2½ columns", b:1, why:"Half columns don’t line up with anything."},
-      {t:"A headline over all 6 columns", b:0, why:"The full width inside the margins."},
+      {t:"A headline over all 6 columns", b:0, why:"It spans the full width inside the margins."},
       {t:"A box that starts in the middle of a gutter", b:1, why:"Blocks start at the left edge of a column."}
     ]}
    ],
@@ -625,7 +625,7 @@ ICA.addUnit({
       {t:"Müller-Brockmann invented the first column", why:"Columns of text are ancient."}
     ]},
     {id:"d1u7-l4-x6", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 130"><g class="d-lup"><path d="M70 20 H270 M70 34 H270 M70 48 H270 M70 62 H270 M70 76 H270 M70 90 H270" stroke-width="0.8"/></g><rect class="d-softf" x="72" y="16" width="90" height="4"/><rect class="d-softf" x="72" y="30" width="90" height="4"/><rect class="d-softf" x="72" y="44" width="90" height="4"/><rect class="d-softf" x="72" y="58" width="90" height="4"/><rect class="d-softf" x="72" y="72" width="90" height="4"/><rect class="d-softf" x="176" y="23" width="90" height="4"/><rect class="d-softf" x="176" y="37" width="90" height="4"/><rect class="d-softf" x="176" y="51" width="90" height="4"/><rect class="d-softf" x="176" y="65" width="90" height="4"/><rect class="d-softf" x="176" y="79" width="90" height="4"/></svg>', alt:"Two text columns over blue baseline lines. The left column’s lines are on the blue lines. The right column has the same line spacing but every line is halfway between two blue lines.", q:"The two columns have the same size and line height. Why don’t their lines match?", options:[
-      {t:"The right column starts half a line lower", ok:true, why:"Same spacing, different start: snap both tops to the same line."},
+      {t:"The right column starts half a line lower", ok:true, why:"The spacing is the same, but the start is different. Snap both tops to the same line."},
       {t:"The right column has a bigger line height", why:"The spacing is the same; only the start differs."},
       {t:"The gutter is too narrow", why:"The gutter affects the space between columns, not line heights."},
       {t:"The baseline grid is set too wide for the text", why:"The left column fits the grid, so the grid is right."}
@@ -755,7 +755,7 @@ ICA.addUnit({
       ["A photo runs past the margin to the edge of the page","Off the edge","It leaves the area inside the margins."],
       ["A large quote spans two columns and the gap between them","Across a gutter","It crosses the gap between columns."],
       ["A “Sold out” sticker is turned at an angle","Turned","It is rotated."],
-      ["A headline runs over the bottom of a picture","Overlapping","Two blocks share space."]
+      ["A headline runs over the bottom of a picture","Overlapping","Two blocks share the same space."]
     ]},
     {id:"d1u7-l5-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="100" y="8" width="140" height="130" stroke-width="2"/><g class="d-rose"><path d="M112 8 V138 M228 8 V138" stroke-width="1" stroke-dasharray="3 3"/></g><rect class="d-inkf" x="112" y="20" width="90" height="12"/><rect class="d-soft" x="116" y="42" width="112" height="44" stroke-width="1.5"/><rect class="d-softf" x="112" y="96" width="116" height="4"/><rect class="d-softf" x="112" y="104" width="116" height="4"/><rect class="d-softf" x="112" y="112" width="90" height="4"/></svg>', alt:"A page with dashed margin lines. The heading and the text start on the left margin line, but the picture starts slightly to the right of it.", q:"Is the picture a good grid break?", options:[
       {t:"No: it is a near miss", ok:true, why:"It is only slightly off. Line it up, or move it clearly away."},
@@ -774,7 +774,7 @@ ICA.addUnit({
       {t:"A turned sticker covers half of the date", b:1, why:"A break must not hide words."},
       {t:"A text block is 2 mm to the right of the column", b:1, why:"A near miss looks like a mistake."},
       {t:"A big quote crosses the gutter, and the columns make room for it", b:0, why:"Clear, and the text stays readable."},
-      {t:"Five boxes are turned at different angles on a menu", b:1, why:"Too many breaks; none stands out."}
+      {t:"Five boxes are turned at different angles on a menu", b:1, why:"There are too many breaks, so none stands out."}
     ]},
     {id:"d1u7-l5-x5", after:2, type:"mcq", q:"Which statement fits Müller-Brockmann’s view of the grid?", options:[
       {t:"A grid helps, but doesn’t decide for you", ok:true, why:"He called the grid system “an aid, not a guarantee”."},
@@ -963,7 +963,7 @@ ICA.addUnit({
       {t:"B", ok:true, why:"Clear subheadings let the eye jump from heading to heading."}
     ]},
     {id:"d1u7-l6-x5", after:3, type:"mcq", q:"In NN/g’s 2018 study, about how much viewing time was on the first screen of a web page, before scrolling?", options:[
-      {t:"About 57%", ok:true, why:"And 74% on the first two screens."},
+      {t:"About 57%", ok:true, why:"About 74% was on the first two screens."},
       {t:"About 10%", why:"Attention is much higher at the top."},
       {t:"100%: people almost never scroll", why:"People do scroll; attention drops as they go."},
       {t:"About 30%", why:"The share was much higher."}
@@ -1141,9 +1141,9 @@ ICA.addUnit({
     ]},
     {id:"d1u7-l7-x4", after:2, type:"sort", q:"Is each caption useful or weak?", buckets:["Useful","Weak"], items:[
       {t:"“Photo 3.”", b:1, why:"It says nothing about the picture."},
-      {t:"“Students from four countries cook together at the spring festival, Hall B.”", b:0, why:"Who, what and where."},
+      {t:"“Students from four countries cook together at the spring festival, Hall B.”", b:0, why:"It says who, what and where."},
       {t:"“A picture of some people.”", b:1, why:"The reader can already see that."},
-      {t:"“The new ramp at the library entrance opened in March. Photo: Mateo Silva.”", b:0, why:"What, when, and a credit."}
+      {t:"“The new ramp at the library entrance opened in March. Photo: Mateo Silva.”", b:0, why:"It says what and when, and it gives a credit."}
     ]},
     {id:"d1u7-l7-x9", after:5, type:"match", q:"Match each problem to the best fix.", pairs:[
       ["White words cross light and dark parts of a photo","Put a solid panel behind the words","One even background makes the words readable."],
@@ -1311,7 +1311,7 @@ ICA.addUnit({
     ]},
     {id:"d1u7-l8-x4", after:3, type:"match", q:"Match each term to its meaning.", pairs:[
       ["Running head","A repeated line at the top of the pages with a title or section name","It helps readers know where they are."],
-      ["Folio","The page number","Often at an outside corner."],
+      ["Folio","The page number","It is often at an outside corner."],
       ["Master page","A page whose repeated parts appear on every page based on it","Change it once, and all pages change."],
       ["Paragraph style","A named set of text settings applied to many paragraphs","Change it once, and all paragraphs that use it change."]
     ]},
@@ -1329,8 +1329,8 @@ ICA.addUnit({
     ]},
     {id:"d1u7-l8-x7", after:6, type:"mcq", q:"Which line belongs in a design spec?", options:[
       {t:"“Caption: Open Sans 8.5 pt, gray, under the picture”", ok:true, why:"Exact values that anyone can apply."},
-      {t:"“Captions should be small and nice”", why:"Too vague to apply the same way twice."},
-      {t:"“Make it look professional”", why:"A goal, not a rule."},
+      {t:"“Captions should be small and nice”", why:"It is too vague to apply the same way twice."},
+      {t:"“Make it look professional”", why:"That is a goal, not a rule anyone can follow."},
       {t:"“Use whatever font feels right on the day you make each new page”", why:"That breaks consistency."}
     ]},
     {id:"d1u7-l8-x8", after:6, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="96" height="120" stroke-width="2"/><rect class="d-inkf" x="18" y="16" width="60" height="8"/><rect class="d-softf" x="18" y="32" width="80" height="60"/><rect class="d-panel" x="122" y="8" width="96" height="120" stroke-width="2"/><rect class="d-inkf" x="140" y="26" width="60" height="8"/><rect class="d-softf" x="130" y="42" width="80" height="60"/><rect class="d-panel" x="234" y="8" width="96" height="120" stroke-width="2"/><rect class="d-inkf" x="242" y="16" width="60" height="8"/><rect class="d-softf" x="242" y="32" width="80" height="60"/><text class="s" x="58" y="144" text-anchor="middle">slide 1</text><text class="s" x="170" y="144" text-anchor="middle">slide 2</text><text class="s" x="282" y="144" text-anchor="middle">slide 3</text></svg>', alt:"Three slides. On slides 1 and 3, the title bar starts at the top left. On slide 2, the title is lower and farther to the right.", q:"What will viewers notice when the presenter clicks from slide 1 to slide 2?", options:[
@@ -1479,7 +1479,7 @@ ICA.addUnit({
     {id:"d1u7-l9-x1", after:0, type:"match", q:"Match each ingredient of responsive design to what it does.", pairs:[
       ["Fluid grid","Columns set as proportions, so they stretch and shrink","The grid follows the screen."],
       ["Flexible images","Pictures shrink to fit their column","They don’t overflow small screens."],
-      ["Breakpoint","A width where the layout changes","For example, where three columns become one."]
+      ["Breakpoint","A width where the layout changes","For example, it is the width where three columns become one."]
     ]},
     {id:"d1u7-l9-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="10" y="10" width="190" height="120" rx="4" stroke-width="2"/><rect class="d-softf" x="20" y="22" width="50" height="96"/><rect class="d-soft" x="76" y="22" width="60" height="96" stroke-width="1.5"/><rect class="d-gold" x="142" y="22" width="50" height="96" stroke-width="1"/><text class="s" x="45" y="74" text-anchor="middle">A</text><text class="s" x="106" y="74" text-anchor="middle">B</text><text class="s" x="167" y="74" text-anchor="middle">C</text><rect class="d-panel" x="250" y="10" width="64" height="140" rx="8" stroke-width="2"/><text x="282" y="84" text-anchor="middle" font-weight="bold">?</text></svg>', alt:"A desktop page with three columns side by side, labeled A, B and C from left to right. Beside it, an empty phone outline with a question mark.", q:"On the phone, what usually happens to columns A, B and C?", options:[
       {t:"They stack in one column, in order of importance", ok:true, why:"Reflow puts blocks under each other; the order is a priority decision."},
@@ -1490,7 +1490,7 @@ ICA.addUnit({
     {id:"d1u7-l9-x3", after:1, type:"sort", q:"Which changes are typical when a layout goes from desktop to phone?", buckets:["Typical","Not a good idea"], items:[
       {t:"A row of menu links becomes one menu button", b:0, why:"It saves space on a narrow screen."},
       {t:"Body text is made 11 px so that more fits", b:1, why:"Body text should stay about 16 px or more on phones."},
-      {t:"A side column moves below the main content", b:0, why:"Columns stack."},
+      {t:"A side column moves below the main content", b:0, why:"On a phone, columns stack."},
       {t:"A wide banner photo is cropped to a taller shape", b:0, why:"So the important part stays large."},
       {t:"The opening hours are removed to save space", b:1, why:"Important content belongs on phones too."}
     ]},
@@ -1623,7 +1623,7 @@ ICA.addUnit({
       {t:"List the content and decide what matters most", why:"Priority comes before layout."},
       {t:"Sketch thumbnails of the spread on a grid", why:"Try arrangements quickly."},
       {t:"Set the grid in the layout app", why:"The grid comes before the blocks."},
-      {t:"Place the big blocks, then the body, then the small parts", why:"Big decisions first."},
+      {t:"Place the big blocks, then the body, then the small parts", why:"Make the big decisions first."},
       {t:"Check with the Squint test, 100% zoom and one reader", why:"Test before calling it done."}
     ]},
     {id:"d1u7-l10-x2", after:4, type:"mcq", fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="20" y="8" width="150" height="120" stroke-width="2"/><rect class="d-panel" x="170" y="8" width="150" height="120" stroke-width="2"/><rect class="d-soft" x="20" y="8" width="300" height="60" stroke-width="1.5"/><rect class="d-inkf" x="110" y="78" width="120" height="14"/><rect class="d-softf" x="34" y="100" width="120" height="4"/><rect class="d-softf" x="186" y="100" width="120" height="4"/></svg>', alt:"A spread with a picture across the top of both pages. Below it, a dark headline is in the middle of the spread, crossing the spine between the two pages.", q:"What is the main risk in this spread?", options:[
@@ -1642,7 +1642,7 @@ ICA.addUnit({
       {t:"1.4", ok:true, why:"10 × 1.4 = 14 pt per line."},
       {t:"1.2", why:"10 × 1.2 = 12 pt: it drifts off a 14-point grid."},
       {t:"1.5", why:"10 × 1.5 = 15 pt."},
-      {t:"1.0", why:"10 pt per line: too tight, and off the grid."}
+      {t:"1.0", why:"That gives 10 pt per line, which is too tight and off the grid."}
     ]},
     {id:"d1u7-l10-x5", after:9, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="95" y="8" width="150" height="150" stroke-width="2"/><rect class="d-inkf" x="107" y="18" width="110" height="14"/><rect class="d-softf" x="107" y="44" width="60" height="4"/><rect class="d-softf" x="107" y="52" width="60" height="4"/><rect class="d-softf" x="107" y="60" width="60" height="4"/><rect class="d-softf" x="107" y="68" width="60" height="4"/><rect class="d-softf" x="107" y="76" width="60" height="4"/><rect class="d-softf" x="107" y="84" width="60" height="4"/><rect class="d-softf" x="173" y="44" width="60" height="4"/><rect class="d-softf" x="173" y="52" width="60" height="4"/><rect class="d-softf" x="173" y="60" width="60" height="4"/><rect class="d-softf" x="173" y="68" width="60" height="4"/><rect class="d-softf" x="173" y="76" width="60" height="4"/><rect class="d-softf" x="173" y="84" width="60" height="4"/><rect class="d-gold" x="130" y="58" width="80" height="22" stroke-width="1.5"/></svg>', alt:"A page with a headline and two text columns. A gold pull-quote box is on top of both columns, covering several lines of text.", q:"What is wrong with this pull quote?", options:[
       {t:"It covers lines of the body text", ok:true, why:"The columns must make room for the quote."},
@@ -1885,7 +1885,7 @@ ICA.addUnit({
     {id:"d1u7-l11-x2", after:1, type:"mcq", q:"After you switch your spread to the Phone screen format, the body text is about 3 px. What should you do?", options:[
       {t:"Reset the body to about 17 px", ok:true, why:"Phones need comfortable body sizes and one column."},
       {t:"Keep it as it is, because readers can always zoom in with two fingers", why:"Readers shouldn’t have to zoom to read."},
-      {t:"Make it 10 px so that more text fits", why:"Still far too small on a phone."},
+      {t:"Make it 10 px so that more text fits", why:"That is still far too small on a phone."},
       {t:"Change the format back to A4", why:"The job is a phone version."}
     ]},
     {id:"d1u7-l11-x3", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 212"><rect class="d-panel" x="60" y="8" width="90" height="180" rx="10" stroke-width="2"/><rect class="d-inkf" x="68" y="20" width="74" height="70"/><rect class="d-softf" x="68" y="98" width="74" height="4"/><rect class="d-softf" x="68" y="106" width="74" height="4"/><rect class="d-panel" x="190" y="8" width="90" height="180" rx="10" stroke-width="2"/><rect class="d-inkf" x="198" y="20" width="74" height="22"/><rect class="d-soft" x="190" y="50" width="90" height="56" stroke-width="1.5"/><rect class="d-softf" x="198" y="114" width="74" height="4"/><rect class="d-softf" x="198" y="122" width="74" height="4"/><rect class="d-softf" x="198" y="130" width="74" height="4"/><text x="105" y="200" text-anchor="middle" font-weight="bold">A</text><text x="235" y="200" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two phone screens. In A, a huge headline fills the top half and two lines of text follow; no picture is visible. In B, a smaller headline, then a picture across the full width, then several lines of text.", q:"Which first screen works better for the feature?", options:[
@@ -1942,7 +1942,7 @@ ICA.addUnit({
      {t:"256 pt", why:"Check the gutters: there are two of 16 pt."}
    ]},
    {id:"d1u7-cp04", lesson:"d1u7-l4", level:2, q:"Two text columns on a page don’t line up: the lines of the right column fall between the lines of the left one. Both use 10/14. What is the most likely cause?", options:[
-     {t:"They start on different baselines", ok:true, why:"Same leading, different start. Put both tops on the same grid line."},
+     {t:"They start on different baselines", ok:true, why:"The leading is the same, but the start is different. Put both tops on the same grid line."},
      {t:"The gutter between the columns is too wide", why:"The gutter doesn’t affect line heights."},
      {t:"The right column uses a different typeface", why:"Both use 10/14; the start is the issue."},
      {t:"The page has too many rows", why:"Rows don’t change the line spacing of text."}
@@ -1960,7 +1960,7 @@ ICA.addUnit({
      {t:"Use a Z instead, because the Z is proven by research", why:"The Z is a rule of thumb, not a research finding."}
    ]},
    {id:"d1u7-cp07", lesson:"d1u7-l7", level:2, q:"Kenji puts white text on a photo with a bright sky on one side. The Design Lab’s contrast line says it passes. What should he do?", options:[
-     {t:"Put a solid shape behind the text", ok:true, why:"The lab checks text against the page color and shapes only."},
+     {t:"Put a solid shape behind the text, then check again", ok:true, why:"The lab checks text against the page color and shapes only."},
      {t:"Trust the number: it checks the photo too", why:"It doesn’t look at pictures."},
      {t:"Make the text thinner so it looks lighter", why:"Thinner text needs more contrast, not less."},
      {t:"Move the text to the brightest part of the sky", why:"White on bright sky is the worst place."}
@@ -1978,20 +1978,20 @@ ICA.addUnit({
      {t:"The desktop page, so readers can zoom in", why:"That fails reflow and makes people scroll sideways."}
    ]},
    {id:"d1u7-cp10", lesson:"d1u7-l10", level:2, q:"In a two-page spread, the headline runs across both pages, through the fold in the middle. What is the risk?", options:[
-     {t:"Letters can vanish into the fold", ok:true, why:"Keep words away from the spine."},
+     {t:"Letters near the middle can vanish into the fold", ok:true, why:"Keep words away from the spine."},
      {t:"Headlines can’t be longer than one page", why:"Spanning a spread is possible if the fold is avoided."},
      {t:"The headline will print in the wrong color", why:"The fold doesn’t change color."},
      {t:"Readers will think it is two different headlines", why:"The physical fold is the main problem."}
    ]},
    {id:"d1u7-cp11", lesson:"d1u7-l11", level:2, q:"You switch your A4 article page to the Phone screen format in the Design Lab. What is the first thing to fix?", options:[
-     {t:"The text sizes", ok:true, why:"Reset the body to about 17 px, in one column."},
+     {t:"The text sizes, which have become too small to read", ok:true, why:"Reset the body to about 17 px, in one column."},
      {t:"The colors, because phones show colors differently", why:"Colors stay the same; the sizes are the urgent problem."},
      {t:"The page numbers, which must move to the top", why:"Screens don’t need page numbers at all."},
      {t:"Nothing: the lab makes the page responsive", why:"The lab only stretches and shrinks; you lay out again."}
    ]},
    {id:"d1u7-cp12", lesson:"d1u7-l6", level:3, q:"A heatmap of a news page shows a warm patch on each subheading and little on the text between them. What does this most likely show?", options:[
-     {t:"A layer-cake scan", ok:true, why:"The eyes jump from heading to heading; NN/g found this effective when subheadings are clear."},
-     {t:"That nobody understood the article, because the text between the headings stayed cold", why:"Heatmaps show looking, not understanding."},
+     {t:"A layer-cake scan, from heading to heading", ok:true, why:"The eyes jump from heading to heading; NN/g found this effective when subheadings are clear."},
+     {t:"That nobody understood the text between the headings", why:"Heatmaps show looking, not understanding."},
      {t:"An F-pattern caused by a wall of text without any headings", why:"This page has clear subheadings."},
      {t:"A Z-pattern, proven by the study", why:"The Z is a rule of thumb, not this finding."}
    ]}
@@ -2251,7 +2251,7 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    {id:"d1u7-q01", lesson:"d1u7-l1", level:1, q:"What is a page format?", options:[
-     {t:"The size and shape of the page or screen", ok:true, why:"For example A4, a square post or a phone screen."},
+     {t:"The size and shape of the page or screen", ok:true, why:"Examples are A4, a square post and a phone screen."},
      {t:"The typeface used for the body text on every page", why:"That is a type choice, not the format."},
      {t:"The file type, such as PDF or PNG", why:"In layout, format means size and shape."},
      {t:"The number of columns in the grid", why:"Columns are part of the grid, set inside the format."}
@@ -2288,7 +2288,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 2 ---- */
    {id:"d1u7-q07", lesson:"d1u7-l2", level:1, q:"Which is an example of micro white space?", options:[
-     {t:"The space inside a button around its label", ok:true, why:"Small-scale space."},
+     {t:"The space inside a button around its label", ok:true, why:"It is space on a small scale."},
      {t:"The wide margin around all four sides of a poster", why:"Margins are big space that frames the page: macro."},
      {t:"The gap between two sections of a report", why:"Space between sections sets the structure: macro."},
      {t:"The empty area around a large headline", why:"Space that frames a main element is macro."}
@@ -2301,7 +2301,7 @@ ICA.addUnit({
    ]},
    {id:"d1u7-q09", lesson:"d1u7-l2", level:2, q:"Which set of gaps comes from a spacing scale based on 12-pt lines?", options:[
      {t:"6, 12, 24 and 36 pt", ok:true, why:"Half a line, one, two and three lines."},
-     {t:"5, 11, 17 and 29 pt", why:"Not related to 12-pt lines."},
+     {t:"5, 11, 17 and 29 pt", why:"These gaps are not related to 12-pt lines."},
      {t:"12, 13, 14 and 15 pt", why:"Steps too close together to tell apart."},
      {t:"Whatever looks right for each gap", why:"A scale is a fixed list of steps."}
    ]},
@@ -2339,14 +2339,14 @@ ICA.addUnit({
    {id:"d1u7-q15", lesson:"d1u7-l3", level:3, q:"Oluwaseun sets an A4 newsletter in three columns of 10-pt body text, about 30 characters per line. Readers say it feels choppy. What should he try?", options:[
      {t:"Two columns, about 45–50 characters each", ok:true, why:"That brings the measure into the comfortable range."},
      {t:"Four columns, to make the lines even shorter", why:"Shorter lines would be choppier."},
-     {t:"One column across the whole page", why:"About 100 characters: too long."},
+     {t:"One column across the whole page", why:"That gives about 100 characters per line, which is too long."},
      {t:"Justify the three columns", why:"Justifying short lines adds gaps; it doesn’t fix the measure."}
    ]},
    {id:"d1u7-q16", lesson:"d1u7-l3", level:2, q:"Which layout can a 6-column grid NOT hold with equal parts?", options:[
      {t:"Four equal text columns", ok:true, why:"6 doesn’t divide into 4 equal parts; a 12-column grid would."},
      {t:"Two equal text columns", why:"Each spans 3 of the 6 grid columns."},
      {t:"Three equal text columns", why:"Each spans 2 of the 6 grid columns."},
-     {t:"One wide and one narrow column", why:"4 + 2 or 5 + 1."}
+     {t:"One wide and one narrow column", why:"It can, with 4 + 2 or 5 + 1 columns."}
    ]},
    {id:"d1u7-q17", lesson:"d1u7-l3", level:2, q:"A newspaper uses very narrow gutters to fit more text. What do newspapers often add?", options:[
      {t:"A thin column rule", ok:true, why:"The line separates columns when the gap is small."},
@@ -2362,13 +2362,13 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 4 ---- */
    {id:"d1u7-q19", lesson:"d1u7-l4", level:1, q:"What did Müller-Brockmann call the cells of a modular grid?", options:[
-     {t:"Fields", ok:true, why:"In Grid Systems in Graphic Design (1981)."},
+     {t:"Fields", ok:true, why:"He used this word in Grid Systems in Graphic Design (1981)."},
      {t:"Gutters", why:"Gutters are the gaps between columns."},
      {t:"Folios", why:"Folios are page numbers."},
      {t:"Spreads", why:"A spread is two facing pages."}
    ]},
    {id:"d1u7-q20", lesson:"d1u7-l4", level:2, q:"Why could Karl Gerstner’s 58-unit grid for Capital hold 2, 3, 4, 5 or 6 columns?", options:[
-     {t:"With 2-unit gutters, 58 divides evenly", ok:true, why:"For example, 2 columns of 28 or 6 columns of 8, with 2-unit gutters."},
+     {t:"With 2-unit gutters, 58 divides evenly", ok:true, why:"For example, it gives 2 columns of 28 or 6 columns of 8, with 2-unit gutters."},
      {t:"Because 58 is a multiple of 6", why:"It isn’t; the gutters make the arithmetic work."},
      {t:"Because every page had 58 lines", why:"The units were across the page width."},
      {t:"Because the magazine printed exactly 58 pages in each issue", why:"The number refers to grid units."}
@@ -2377,7 +2377,7 @@ ICA.addUnit({
      {t:"12 pt", ok:true, why:"The baseline grid usually equals the body leading."},
      {t:"9 pt", why:"That is the type size, not the leading."},
      {t:"18 pt", why:"That would leave a gap between every line."},
-     {t:"21 pt", why:"Not related to the leading."}
+     {t:"21 pt", why:"21 pt is not related to the leading."}
    ]},
    {id:"d1u7-q22", lesson:"d1u7-l4", level:3, q:"Hana designs a weekly program of 12 classes, each with a photo, a name and a time. Which grid suits it best?", options:[
      {t:"A modular grid, one class per module", ok:true, why:"Many similar pieces fit evenly into modules."},
@@ -2408,7 +2408,7 @@ ICA.addUnit({
      {t:"A turned “Sold out” sticker over the date", why:"It covers the date, which readers need."},
      {t:"A photo of the singer off the top edge", ok:true, why:"One clear break, for the main thing, covering no words."},
      {t:"The venue address set 3 mm off the column", why:"A near miss looks like an error."},
-     {t:"Five small icons, each turned at a different angle", why:"Too many breaks."}
+     {t:"Five small icons, each turned at a different angle", why:"There are too many breaks, so none stands out."}
    ]},
    {id:"d1u7-q27", lesson:"d1u7-l5", level:3, q:"Dmitri’s web page has a turned photo that overlaps the article’s first lines on narrow phones. What should he do?", options:[
      {t:"Make sure no text is covered at any width", ok:true, why:"Breaks on screens must survive narrow widths and larger text."},
@@ -2485,10 +2485,10 @@ ICA.addUnit({
      {t:"A picture that runs off the edge of the page on purpose", why:"That is a grid break."}
    ]},
    {id:"d1u7-q39", lesson:"d1u7-l7", level:2, q:"Which caption is most useful?", options:[
-     {t:"“Mei Chen shows how to graft an apple tree, Hillside Orchard.”", ok:true, why:"Who, what and where."},
+     {t:"“Mei Chen shows how to graft an apple tree, Hillside Orchard.”", ok:true, why:"It says who, what and where."},
      {t:"“Photo.”", why:"Says nothing."},
      {t:"“A woman standing in a field with some trees, a ladder and a basket.”", why:"Only what the reader can already see."},
-     {t:"“Nice day!”", why:"No information about the picture."}
+     {t:"“Nice day!”", why:"It gives no information about the picture."}
    ]},
    {id:"d1u7-q40", lesson:"d1u7-l7", level:3, q:"Ravi’s photo shows a cyclist riding toward the right edge of the page. The headline is on the left. What can he do?", options:[
      {t:"Let the cyclist ride toward the headline", ok:true, why:"Movement and gaze lead the eye; point them at the content."},
@@ -2516,9 +2516,9 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 8 ---- */
    {id:"d1u7-q44", lesson:"d1u7-l8", level:1, q:"What is a folio?", options:[
-     {t:"A page number", ok:true, why:"Usually at an outside corner."},
+     {t:"A page number", ok:true, why:"It is usually at an outside corner."},
      {t:"A two-page spread", why:"That is a spread."},
-     {t:"A large picture on a cover", why:"Not a layout term for this."},
+     {t:"A large picture on a cover", why:"Folio is not the layout term for this."},
      {t:"A paragraph style", why:"Styles set text; a folio is a page number."}
    ]},
    {id:"d1u7-q45", lesson:"d1u7-l8", level:2, q:"In a book bound on the right, such as an Arabic book, where are the odd pages?", options:[
@@ -2540,7 +2540,7 @@ ICA.addUnit({
      {t:"The body text of chapter 3", why:"Body text is content, not a repeated part."}
    ]},
    {id:"d1u7-q48", lesson:"d1u7-l8", level:2, q:"Why use paragraph styles in a long report?", options:[
-     {t:"One change updates them all", ok:true, why:"Consistent and fast."},
+     {t:"One change updates them all", ok:true, why:"This keeps the report consistent and saves time."},
      {t:"Styles make the file print in color", why:"Styles set text formatting; color depends on the printer."},
      {t:"Styles are needed to save the file", why:"Files save without styles."},
      {t:"Styles make headings longer", why:"Styles don’t change the words."}
@@ -2553,15 +2553,15 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u7-q50", lesson:"d1u7-l9", level:1, q:"Who gave responsive web design its name, and when?", options:[
-     {t:"Ethan Marcotte, in 2010", ok:true, why:"In an article in A List Apart."},
+     {t:"Ethan Marcotte, in 2010", ok:true, why:"He named it in an article in A List Apart."},
      {t:"Josef Müller-Brockmann, in 1981", why:"He wrote about print grids."},
      {t:"Jakob Nielsen, in 2006", why:"Nielsen is known for usability and eye-tracking work."},
      {t:"Tim Berners-Lee, in 1991", why:"He created the web; the term came much later."}
    ]},
    {id:"d1u7-q51", lesson:"d1u7-l9", level:2, q:"What is a breakpoint?", options:[
-     {t:"A width where the layout changes", ok:true, why:"For example, where three columns become one."},
+     {t:"A width where the layout changes", ok:true, why:"For example, it is the width where three columns become one."},
      {t:"A place where a line of text breaks onto the next line", why:"That is a line break."},
-     {t:"A grid break on a poster", why:"Different idea."},
+     {t:"A grid break on a poster", why:"That is a different idea."},
      {t:"The bottom of the first screen", why:"That is sometimes called the fold."}
    ]},
    {id:"d1u7-q52", lesson:"d1u7-l9", level:3, q:"Sione tests his club’s site at 400% zoom in a 1280-px window. He has to scroll sideways to read each line. Which WCAG rule does it fail?", options:[
@@ -2577,7 +2577,7 @@ ICA.addUnit({
      {t:"The page loads faster", why:"Shrinking doesn’t change loading."}
    ]},
    {id:"d1u7-q54", lesson:"d1u7-l9", level:2, q:"On a desktop screen, body text runs across 1300 px at 18 px. What is the problem, and the fix?", options:[
-     {t:"Lines are too long; limit them", ok:true, why:"About 140 characters per line; aim for about 45–75."},
+     {t:"Lines are too long; limit them", ok:true, why:"That gives about 140 characters per line. Aim for about 45–75."},
      {t:"The text is too large; make it 12 px", why:"Smaller text makes lines even longer in characters."},
      {t:"Nothing: wide screens need wide text", why:"Wide lines are hard to follow."},
      {t:"Justify the text", why:"Justifying doesn’t shorten lines."}
@@ -2596,7 +2596,7 @@ ICA.addUnit({
      {t:"To save printing costs later", why:"They help decisions, not printing."}
    ]},
    {id:"d1u7-q57", lesson:"d1u7-l10", level:2, q:"In which order should you build a feature page?", options:[
-     {t:"Grid, big blocks, body, small parts, checks", ok:true, why:"Big decisions first, details last."},
+     {t:"Grid, big blocks, body, small parts, checks", ok:true, why:"Make the big decisions first and the details last."},
      {t:"Folio, caption, body, headline, grid", why:"Small parts first wastes time when big blocks move."},
      {t:"Checks, grid, body, headline", why:"You can’t check what isn’t built."},
      {t:"Colors, fonts, then decide the grid at the end", why:"The grid should guide placement from the start."}

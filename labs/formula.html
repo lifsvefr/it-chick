@@ -88,7 +88,7 @@ var bar = ICA.topbar("Formula Lab"), app = document.getElementById("app"), esc =
 var LIST = window.FLAB || [], GROUPS = window.FLAB_GROUPS || [], BY = {};
 LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.formula = s.labs.formula || {}; return s.labs.formula; }
-function setTitle(t){ document.title = t + " · Formula Lab"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Formula Lab" ? "Formula Lab · IT CHICK Academy" : t + " · Formula Lab"; bar.querySelector(".title").textContent = t; }
 
 /* ---------- home ---------- */
 function home(){
@@ -272,7 +272,7 @@ function practice(){
     '<label class="small">Show as <select id="pfmt"><option value="">Number</option><option value="money">Money (0.00)</option><option value="pct">Percent</option><option value="date">Date</option></select></label></div>'+
     '<div class="ptools"><button class="btn" type="button" id="prow">+ Row</button><button class="btn" type="button" id="pcol">+ Column</button><button class="btn" type="button" id="pex">Load example data</button><button class="btn" type="button" id="pclear">Clear the sheet</button><button class="btn" type="button" id="pundo" hidden>↩ Bring it back</button></div>'+
     '<p class="small muted">Formulas here run on this lab’s own engine. It knows the common functions (SUM, AVERAGE, COUNTIF, IF, XLOOKUP, ROUND, TRIM, MEDIAN, STDEV.S, CORREL and many more). Functions that give back a whole list, such as FILTER, UNIQUE, SORT and SPLIT, work too: the list fills the empty cells below the formula (or to the right), as in Excel 365 and Google Sheets. If one of those cells isn’t empty, the formula shows <b>#SPILL!</b> until you empty it. When two lists would overlap, the one whose formula is higher up (or on the same row, further left) keeps its cells, and the other shows #SPILL!. In Excel (and here), another formula can point to the whole list by adding # to its first cell, like <code>=COUNTA(E2#)</code>.</p>'+
-    '<p class="small muted">Maths on a whole range works value by value, as in Excel 365 and Google Sheets: <code>=C2:C7*2</code>, <code>=A2:A7&amp;" ("&amp;B2:B7&amp;")"</code> and <code>=IF(C2:C7&gt;80,"high","low")</code> each fill a list. Inside SUM, AVERAGE, MAX and the like, the list becomes one answer: <code>=SUM((B2:B7="Red")*C2:C7)</code> adds the Red scores, because TRUE counts as 1 and FALSE as 0 when you multiply. Two ranges in one formula should be the same size; extra values with no partner show #N/A.</p></div>';
+    '<p class="small muted">Math on a whole range works value by value, as in Excel 365 and Google Sheets: <code>=C2:C7*2</code>, <code>=A2:A7&amp;" ("&amp;B2:B7&amp;")"</code> and <code>=IF(C2:C7&gt;80,"high","low")</code> each fill a list. Inside SUM, AVERAGE, MAX and the like, the list becomes one answer: <code>=SUM((B2:B7="Red")*C2:C7)</code> adds the Red scores, because TRUE counts as 1 and FALSE as 0 when you multiply. Two ranges in one formula should be the same size; extra values with no partner show #N/A.</p></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
   pdraw(); pselect("A1");
   var fx = document.getElementById("pfx");

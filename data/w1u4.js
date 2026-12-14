@@ -247,7 +247,7 @@ ICA.addUnit({
     {h:"Tools for putting old first", body:[
       "When a sentence starts with something new, you have several ways to fix it:",
       {list:[
-        "**Move a phrase to the front.** “Seven days is the usual loan time.” → “Most loans last seven days.” Or: “When a tool comes back, …”",
+        "**Move a phrase to the front.** “Seven days is the usual loan time” becomes “Most loans last seven days.” Or: “When a tool comes back, …”",
         "**Use a word that points back:** *it*, *they*, *this*, *these*, *there*, *then*. Lesson 4 shows how to keep these clear.",
         "**Use “this” plus a noun** to sum up the last sentence: “The bus fare went up by 50 cents. **This rise** hit students hardest.”",
         "**Sometimes, use the passive.** “The old bridge was repaired last year. **It was designed** in 1931 by engineers from three countries.” The passive lets the bridge, the known thing, stay at the front."
@@ -407,7 +407,7 @@ ICA.addUnit({
       "A model answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"However → cut it (or use “At each meeting”). Choosing the next book is not a contrast with meeting monthly.\nAs a result → change it to “But.” Voting by email is not a result of choosing at the meeting; it is an exception for people who aren’t there.\nFor example → keep it. Six people voting by email is an example of the rule.\nTherefore → cut it. New members aren’t welcome because of email voting. Start a new short paragraph if you want this sentence: “New members are always welcome.”", label:"Model answer to Your turn 1"},
+      {ex:"*However:* cut it (or use “At each meeting”). Choosing the next book is not a contrast with meeting monthly.\n*As a result:* change it to “But.” Voting by email is not a result of choosing at the meeting; it is an exception for people who aren’t there.\n*For example:* keep it. Six people voting by email is an example of the rule.\n*Therefore:* cut it. New members aren’t welcome because of email voting. Start a new short paragraph if you want this sentence: “New members are always welcome.”", label:"Model answer to Your turn 1"},
       {ex:"Our book club meets on the first Monday of each month, and at each meeting we choose the next book. But members who miss a meeting can still vote by email. For example, six people voted that way last month.\n\nNew members are always welcome.", label:"The fixed paragraph"},
       "Only one of the four transitions told the truth. That is common in first drafts: we add signs because the text feels choppy, without checking what each sign says."
     ]},
@@ -656,7 +656,7 @@ ICA.addUnit({
     ]},
     {id:"w1u4-l4-x8", after:2, type:"spot", q:"Tap the pointers (it, them, this) that are **unclear**.", ask:"unclear", parts:[
       "Put the battery in the charger and plug ",
-      {t:"it", flag:true, why:"The battery or the charger? Repeat the noun: “plug the charger in.”"},
+      {t:"it", flag:true, why:"Does *it* mean the battery or the charger? Repeat the noun: “plug the charger in.”"},
       " in. Charge the battery overnight before you use ",
       {t:"it", flag:false, why:"Only the battery is used, and it is the noun just before, so “it” is clear."},
       " for the first time. If the new batteries don’t fit your old chargers, take ",
@@ -849,7 +849,7 @@ ICA.addUnit({
    ]},
    {id:"w1u4-cp02", lesson:"w1u4-l1", level:2, q:"Which is the strongest topic sentence for a paragraph asking staff to use the new expense form?", options:[
      {t:"“This paragraph is about expenses.”", why:"It announces a subject and makes no point."},
-     {t:"“Expenses are an important part of every business.”", why:"Too wide: it doesn’t say what the reader must do."},
+     {t:"“Expenses are an important part of every business.”", why:"It is too wide: it doesn’t say what the reader must do."},
      {t:"“From July 1, please claim all expenses on the new online form.”", ok:true, why:"It names the subject and gives the point, a request with a date."},
      {t:"“The old paper form, which many of you used for years, had four pages.”", why:"That is one detail, not the point."}
    ]},
@@ -1000,7 +1000,7 @@ ICA.addUnit({
    /* ---- Lesson 1 ---- */
    {id:"w1u4-q01", lesson:"w1u4-l1", level:1, q:"What does paragraph unity mean?", options:[
      {t:"Every paragraph in a text is the same length", why:"Unity is about content, not length."},
-     {t:"Every sentence in the paragraph serves its one job", ok:true, why:"One paragraph, one job."},
+     {t:"Every sentence in the paragraph serves its one job", ok:true, why:"Each paragraph does one job."},
      {t:"The paragraph uses a transition in every sentence", why:"Transitions are links, not unity."},
      {t:"The paragraph ends with a summary", why:"A summary is optional. Unity is about one job."}
    ]},
@@ -1200,7 +1200,7 @@ ICA.addUnit({
      {t:"In a footnote", why:"Stories don’t use footnotes for action."},
      {t:"At the start of the next speaker’s paragraph", why:"That would join two characters in one paragraph."}
    ]},
-   {id:"w1u4-q34", lesson:"w1u4-l5", level:1, q:"Why are paragraphs on paper often longer than on a phone?", options:[
+   {id:"w1u4-q34", lesson:"w1u4-l5", level:1, q:"Why can paragraphs on paper be longer than paragraphs for a phone?", options:[
      {t:"Paper is more formal, so each paragraph needs more words and more sentences", why:"Formality doesn’t decide paragraph length."},
      {t:"The column is wider", ok:true, why:"The same words make a shorter block on a wide page."},
      {t:"Readers of paper always have more time", why:"Not always. The main reason is the width of the column."},

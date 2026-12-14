@@ -335,7 +335,7 @@ function render(){
     '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
     '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
     '<div class="dl-two">' +
-      '<section class="card dl-check" id="dl-check"><h2>' + (TASK ? 'Check your design' : 'Design checklist') + '</h2><p class="small muted">Step back, look at your work, and tick what is true. Leave the rest for the next round.</p><ul class="dl-rub" id="dl-rub">' + rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="' + i + '"><span>' + md(r) + '</span></label></li>'; }).join("") + '</ul><div class="row"><button class="btn small" id="dl-rubclear">Clear ticks</button></div></section>' +
+      '<section class="card dl-check" id="dl-check"><h2>' + (TASK ? 'Check your design' : 'Design checklist') + '</h2><p class="small muted">Step back, look at your work, and check off what is true. Leave the rest for the next round.</p><ul class="dl-rub" id="dl-rub">' + rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="' + i + '"><span>' + md(r) + '</span></label></li>'; }).join("") + '</ul><div class="row"><button class="btn small" id="dl-rubclear">Clear checks</button></div></section>' +
       '<section class="card dl-vers" id="dl-vers"><h2>Saved versions</h2><div id="dl-vlist"><p class="small muted">Loading…</p></div></section>' +
     '</div>' +
     '<section class="card dl-cmpc dl-vcmp" id="dl-vcmp" aria-label="Compare two versions" hidden></section>' +
@@ -2541,9 +2541,9 @@ Layout.olapUI = function(){
   var ids = {}; o.forEach(function(p){ ids[p[0].id] = ids[p[1].id] = 1; }); var n = Object.keys(ids).length;
   var over = this.over || {}, wide = (ST.doc.blocks || []).filter(function(b){ return b.kind === "text" && over[b.id] && !gone(b); }), msg = [];
   if (o.length) msg.push('<span aria-hidden="true">⚠</span> <b>Blocks overlap.</b> ' + n + ' blocks have a red dashed outline. Drag a block away, or select the upper block and tap <b>↧ Make room below</b>.');
-  if (wide.length) msg.push('<span aria-hidden="true">⚠</span> <b>A word is wider than its block:</b> “' + esc(over[wide[0].id]) + '”. Make the text smaller or the block wider' + (wide[0].hyph ? '.' : ', or tick <b>Hyphens</b> to split long words.'));
+  if (wide.length) msg.push('<span aria-hidden="true">⚠</span> <b>A word is wider than its block:</b> “' + esc(over[wide[0].id]) + '”. Make the text smaller or the block wider' + (wide[0].hyph ? '.' : ', or turn on <b>Hyphens</b> to split long words.'));
   var sp = spills(ST.doc), u = unitOf();
-  if (sp.length) msg.push('<span aria-hidden="true">⚠</span> <b>The words don’t fit the Height</b> of ' + (sp.length === 1 ? '“' + esc(layerName(sp[0][0]).slice(0, 30)) + '”' : sp.length + ' text blocks') + ': they need ' + r1(sp[0][1]) + ' ' + u + ', and the box is ' + r1(sp[0][0].fh) + ' ' + u + '. The spill is shaded red. Make the Height bigger, the words shorter or smaller, or tick <b>Auto height</b>.');
+  if (sp.length) msg.push('<span aria-hidden="true">⚠</span> <b>The words don’t fit the Height</b> of ' + (sp.length === 1 ? '“' + esc(layerName(sp[0][0]).slice(0, 30)) + '”' : sp.length + ' text blocks') + ': they need ' + r1(sp[0][1]) + ' ' + u + ', and the box is ' + r1(sp[0][0].fh) + ' ' + u + '. The spill is shaded red. Make the Height bigger, the words shorter or smaller, or turn on <b>Auto height</b>.');
   el.hidden = !msg.length;
   el.innerHTML = msg.join("<br>");
 };
@@ -2652,7 +2652,7 @@ Layout.bindInsp = function(){
         var pz = $("l-pz"); pz.oninput = function(){ var v = +pz.value / 100; if (v > 1) b.pz = v; else delete b.pz; pz.nextElementSibling.textContent = pz.value + "%"; live(); }; pz.onchange = function(){ commit(); };
         ["px", "py"].forEach(function(k){ var el = $("l-" + k); el.oninput = function(){ b[k] = +el.value; el.nextElementSibling.textContent = el.value; live(); }; el.onchange = function(){ commit(); }; });
         $("l-pan").onclick = function(){ self.panPhoto = !self.panPhoto; self.inspector(); toast(self.panPhoto ? "Drag the photo to choose what shows in its frame" : "Dragging moves the whole block again"); };
-        $("l-pcrop").onclick = function(){ resetCrop(b); live(); commit(); self.inspector(); toast("Crop reset: the photo fills its frame, centered"); };
+        $("l-pcrop").onclick = function(){ resetCrop(b); live(); commit(); self.inspector(); toast("The crop is reset. The photo fills its frame and is centered."); };
       }
       rng("l-rad", "radius");
     } else if (b.kind === "icon"){

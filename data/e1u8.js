@@ -62,13 +62,13 @@ ICA.addUnit({
       {table:[
         ["Stage","Phrase","Note"],
         ["Start","「それでは、発表を始めます。」","Wait until the room is quiet"],
-        ["Name","「経済学部3年のチェン・ウェイです。」","Faculty and year in a ゼミ; university at a 学会"],
+        ["Name","「経済学部3年のチェン・ウェイです。」","Give your faculty and year in a ゼミ, and your university at a 学会"],
         ["Topic","「本日は、大学生のアルバイトについて発表いたします。よろしくお願いいたします。」","いたします is polite for your own action"],
         ["Outline","「本発表の構成は、次のとおりです。」","Then: まず…、次に…、最後に…"],
         ["Moving on","「次に、調査の方法について説明します。」","Also: 「では、結果に移ります。」"],
-        ["Pointing","「レジュメの2ページをご覧ください。」","ご覧ください = please look"],
+        ["Pointing","「レジュメの2ページをご覧ください。」","ご覧ください means “please look”"],
         ["Summing up","「ここまでの内容をまとめると、〜ということです。」","Before the conclusion"],
-        ["Closing","「以上で発表を終わります。ご清聴ありがとうございました。」","[清聴]{せいちょう}: listening attentively"],
+        ["Closing","「以上で発表を終わります。ご清聴ありがとうございました。」","[清聴]{せいちょう} means listening attentively"],
         ["To Q&A","「ご質問やご意見がありましたら、お願いいたします。」","Or the 司会 says it"]
       ]},
       "Notice the light touch of keigo: いたします for your own action, ご覧ください for the audience’s, ご説明します when you explain something to them. Lesson 3 explains why these work. You will also hear 「発表させていただきます」. It is very common and not wrong, but the plain 「発表いたします」 is enough, and stacking させていただきます on every verb sounds heavy (lesson 4).",
@@ -79,9 +79,9 @@ ICA.addUnit({
       {table:[
         ["Japanese","Use"],
         ["「図1は、学年別のアルバイト時間を示したものです。」","Say what the figure shows"],
-        ["「[横軸]{よこじく}は学年、[縦軸]{たてじく}は1週間の平均時間です。」","Explain the axes (横軸 = x-axis, 縦軸 = y-axis)"],
+        ["「[横軸]{よこじく}は学年、[縦軸]{たてじく}は1週間の平均時間です。」","Explain the axes (横軸 is the x-axis, and 縦軸 is the y-axis)"],
         ["増加する・減少する・[横]{よこ}ばいである","Rise, fall, stay flat"],
-        ["約3[割]{わり}・[半数]{はんすう}・2[倍]{ばい}","About 30% (1割 = 10%), half, twice"],
+        ["約3[割]{わり}・[半数]{はんすう}・2[倍]{ばい}","About 30% (1割 is 10%), half, twice"],
         ["「ここから、〜ことがわかります。」","What the data clearly show"],
         ["「〜と考えられます。」「〜可能性があります。」","Your interpretation, with caution"]
       ]},
@@ -174,7 +174,7 @@ ICA.addUnit({
       {t:"ごせいきょう", why:"聴 is not read きょう."}
     ]}
    ],
-   apply:{intro:"These tasks need paper or a notes app; the last one needs a phone or computer that can record. Your recordings are for you only.", tasks:[
+   apply:{intro:"The last task asks you to record yourself speaking. Your recordings are for you only.", tasks:[
     {t:"Make a one-page レジュメ", how:["Choose a short Japanese article or book chapter in your field. To find one, see {{finding-japanese-research}}.","Write the header: course (or 自主練習), your name, and a title.","Write three or four numbered headings with short bullets in noun-ending or である style.","Add one or two 論点 for discussion and a 参考文献 list."], write:"Header… Headings and bullets… 論点… 参考文献…"},
     {t:"Prepare a 3-minute ゼミ presentation outline", how:["Use the stages in this lesson: opening, outline, two or three points, summary, closing.","Write the exact stock phrase you’ll use at each stage.","Add one figure (real or simple) and write two sentences describing it: what it shows, then what it suggests (〜と考えられます)."], write:"Opening… Outline sentence… Point 1, 2, 3… Figure description… Closing…"},
     {t:"Record yourself privately and listen back", how:["Record your 3-minute outline as a talk.","Listen once for time and once for 話し言葉 slips (えっと, なんか, で、).","Note two things to change, and record again if you like. Delete the recordings whenever you want."], write:"Time taken… Slips I noticed… Two things to change…"}
@@ -196,7 +196,7 @@ ICA.addUnit({
    learn:[
     {h:"How 質疑応答 works", body:[
       {lead:"After almost every 発表 comes [[shitsugi-outou|[質疑応答]{しつぎおうとう}]] (*shitsugi ōtō*): questions and answers."},
-      "The chair (the [司会]{しかい} in a ゼミ, the [座長]{ざちょう} at a conference) opens it with something like 「それでは、質疑応答に移ります。ご質問のある方は[挙手]{きょしゅ}をお願いします。」 (挙手 = raising your hand). At a conference, a questioner usually gives their affiliation and name first. In a ゼミ, the teacher may call on students by name ([指名]{しめい}) so that everyone takes part.",
+      "The chair (the [司会]{しかい} in a ゼミ, the [座長]{ざちょう} at a conference) opens it with something like 「それでは、質疑応答に移ります。ご質問のある方は[挙手]{きょしゅ}をお願いします。」 (挙手 means raising your hand). At a conference, a questioner usually gives their affiliation and name first. In a ゼミ, the teacher may call on students by name ([指名]{しめい}) so that everyone takes part.",
       "You’ll hear three kinds of contribution: a 質問 (a question), a [指摘]{してき} (pointing out a problem or something missing), and a コメント or 意見 (a comment or opinion). All three are normal. One university guide to ゼミ presentations puts it plainly: criticism is something that helps you grow, and questions should broaden the presenter’s view, not attack them.",
       {tip:"A question is a sign that someone listened. Treat even a tough 指摘 as a gift of free advice on your research, and thank the person for it."}
     ]},
@@ -230,7 +230,7 @@ ICA.addUnit({
       "Asking good questions is part of taking part, and in many ゼミ it is expected of everyone. A clear question has four parts:",
       {ol:[
         "**Who you are**, at a conference: 「〇〇大学のチェスカ・イババオです。」 In a ゼミ you can skip this.",
-        "**Thanks**: 「[貴重]{きちょう}なご発表、ありがとうございました。」 (貴重 = valuable)",
+        "**Thanks**: 「[貴重]{きちょう}なご発表、ありがとうございました。」 (貴重 means “valuable”)",
         "**How many questions**: 「一点、質問させてください。」 or 「二点お[伺]{うかが}いします。」 (伺う here means “to ask”; お伺いする is one of the few double forms accepted by custom, see lesson 4)",
         "**The question, tied to a place in the talk**: 「スライドの5枚目で、〜とおっしゃいましたが、〜という理解でよろしいでしょうか。」"
       ]},
@@ -503,9 +503,9 @@ ICA.addUnit({
       {t:"けんしょうご", why:"譲 is じょう (voiced), not しょう."}
     ]}
    ],
-   apply:{intro:"These tasks need paper or a notes app.", tasks:[
-    {t:"Make your own keigo verb cards", how:["Choose ten verbs you use with teachers (行く, 言う, 見る, 聞く, もらう, 会う…).","For each, write the 尊敬語, 謙譲語Ⅰ and 謙譲語Ⅱ forms where they exist (use the table in this lesson).","Write one sentence about a professor and one about yourself with each verb."], write:"Verb → 尊敬語 / 謙譲語Ⅰ / 謙譲語Ⅱ, with two sentences each…"},
-    {t:"Collect keigo from real life", how:["For a week, notice keigo in announcements, shop talk, university emails or TV.","Write down five examples.","Label each with its category, and say whose action it is and who is raised."], write:"Example → category → whose action → who is raised (×5)…"},
+   apply:{intro:"Keep the tables in this lesson open as you work.", tasks:[
+    {t:"Make your own keigo verb cards", how:["Choose ten verbs you use with teachers (行く, 言う, 見る, 聞く, もらう, 会う…).","For each, write the 尊敬語, 謙譲語Ⅰ and 謙譲語Ⅱ forms where they exist (use the table in this lesson).","Write one sentence about a professor and one about yourself with each verb."], write:"Verb… 尊敬語… 謙譲語Ⅰ… 謙譲語Ⅱ… Sentence about a professor… Sentence about me…"},
+    {t:"Collect keigo from real life", how:["For a week, notice keigo in announcements, shop talk, university emails or TV.","Write down five examples.","Label each with its category, and say whose action it is and who is raised."], write:"Example… category… whose action… who is raised…"},
     {t:"Explain the five categories in your own words", how:["Without looking, write one sentence explaining each of the five categories.","Add one example for each.","Then check against the lesson and the guidelines, and correct anything you got wrong."], write:"尊敬語… 謙譲語Ⅰ… 謙譲語Ⅱ… 丁寧語… 美化語…"}
    ], proof:"You have three things. Ten keigo verb cards with example sentences. Five real-life examples, classified. Your own explanation of the five categories."},
    read:[
@@ -532,7 +532,7 @@ ICA.addUnit({
         ["先生、この資料を拝見してください。","先生、この資料をご覧ください。","拝見する is your looking, not theirs"],
         ["(to a visitor) 受付で伺ってください。","受付でお[尋]{たず}ねください。","伺う is 謙譲語Ⅰ: their asking needs 尊敬語"],
         ["先生は研究室におりますか。","先生は研究室にいらっしゃいますか。","おる is 謙譲語Ⅱ"],
-        ["先生も[懇親会]{こんしんかい}に参られますか。","先生も懇親会にいらっしゃいますか。","参る + れる doesn’t raise; use いらっしゃる"],
+        ["先生も[懇親会]{こんしんかい}に参られますか。","先生も懇親会にいらっしゃいますか。","Adding れる to 参る doesn’t make it 尊敬語; use いらっしゃる"],
         ["先ほど私がおっしゃったように","先ほど申し上げたように","おっしゃる raises yourself"]
       ]},
       "A quieter version of the same mistake: 「このデータベースは学外からもご利用できます」. ご〜できる is the potential of ご〜する, which is 謙譲語Ⅰ, so it describes your action. For the user’s action, use 尊敬語: 「ご利用になれます」 (or simply 「利用できます」). The guidelines’ rule is: make the 尊敬語 form first (ご利用になる), then make it potential (ご利用になれる). 「ご利用いただけます」 is also widely used and accepted.",
@@ -662,10 +662,10 @@ ICA.addUnit({
       ["「論文を読まさせていただきました。」","「論文を読ませていただきました。」","さ入れ言葉: with 読む, the form is 読ませる."]
     ]}
    ],
-   apply:{intro:"These tasks need paper or a notes app, and some real Japanese you come across.", tasks:[
-    {t:"Proofread for direction and doubling", how:["Take an email or message you wrote to a teacher in Japanese (or write a short one now).","Underline every verb about the teacher and every verb about you.","Check each: 尊敬語 for theirs, 謙譲語 for yours, and no 二重敬語."], write:"Verbs about the teacher… Verbs about me… What I corrected…"},
-    {t:"Rewrite over-used させていただく", how:["Find five sentences with させていただく (in emails, shop signs, announcements or your own writing).","For each, decide whether permission and benefit are really involved.","Rewrite the ones that don’t fit with いたします or a plain polite form."], write:"Sentence → fits? → my rewrite (×5)…"},
-    {t:"Practice ウチ・ソト", how:["Write three sentences you might say to a professor about a family member.","Write two sentences you might say on the phone to an outsider about a colleague or manager.","Check: 母・父・兄 (not お母さん…), no さん or titles for your side, 謙譲語 for their actions."], write:"Family sentences… Workplace sentences… What I checked…"}
+   apply:{intro:"For these tasks, use some real Japanese you come across, such as emails, notices or announcements.", tasks:[
+    {t:"Proofread for direction and doubling", how:["Take an email or message you wrote to a teacher in Japanese (or write a short one now).","Underline every verb about the teacher and every verb about you.","Check that each verb uses 尊敬語 for the teacher’s actions and 謙譲語 for yours, with no 二重敬語."], write:"Verbs about the teacher… Verbs about me… What I corrected…"},
+    {t:"Rewrite over-used させていただく", how:["Find five sentences with させていただく (in emails, shop signs, announcements or your own writing).","For each, decide whether permission and benefit are really involved.","Rewrite the ones that don’t fit with いたします or a plain polite form."], write:"Sentence… fits or not… my rewrite…"},
+    {t:"Practice ウチ・ソト", how:["Write three sentences you might say to a professor about a family member.","Write two sentences you might say on the phone to an outsider about a colleague or manager.","Check that you used 母・父・兄 (not お母さん…), no さん or titles for your side, and 謙譲語 for their actions."], write:"Family sentences… Workplace sentences… What I checked…"}
    ], proof:"You have three things. A proofread message with corrected keigo. Five させていただく sentences, judged and rewritten where needed. Five ウチ・ソト sentences you checked."},
    read:[
      {book:"keigo", where:"第2章「敬語の仕組み」: the notes on 二重敬語 and 敬語連結; 第3章 for questions on 〜させていただく", note:"The reasoning behind this lesson’s advice, with more examples."}
@@ -717,7 +717,7 @@ ICA.addUnit({
         "**伺うことができます**: 伺う, because she would be visiting the professor.",
         "**オフィスアワーに伺うことも可能です**: offers another option without telling the professor what to do. (Avoid 「〜でもかまいません」 here: “that’s fine with me” sounds as if the student is granting permission.)",
         "**お知らせいただけますと幸いです**: “I would be grateful if you could let me know”, a standard soft request.",
-        "**Options as bullets**: the professor can answer in one line."
+        "**Options as bullets**: listing the times this way lets the professor answer in one line."
       ]}
     ]},
     {h:"Replying and thanking", body:[
@@ -743,7 +743,7 @@ ICA.addUnit({
       "If something is urgent, check the university’s official procedure first. An example is being ill on the day of an exam. The procedure may require you to contact the office, not only the professor."
     ]},
     {h:"Visiting a professor: アポ, オフィスアワー and the 研究室", body:[
-      "A professor’s office is called their [[kenkyuushitsu|[研究室]{けんきゅうしつ}]] (*kenkyūshitsu*). The same word also means their research group or lab. Many professors hold [[office-hours|オフィスアワー]], These are set times when students can come without an appointment. Otherwise, make an appointment (アポ, short for アポイントメント) by email, as Leila did. [研究室訪問]{けんきゅうしつほうもん} also has a special meaning: visiting a professor’s lab before applying to their graduate program, which is common in Japan.",
+      "A professor’s office is called their [[kenkyuushitsu|[研究室]{けんきゅうしつ}]] (*kenkyūshitsu*). The same word also means their research group or lab. Many professors hold [[office-hours|オフィスアワー]]. These are set times when students can come without an appointment. Otherwise, make an appointment (アポ, short for アポイントメント) by email, as Leila did. [研究室訪問]{けんきゅうしつほうもん} also has a special meaning: visiting a professor’s lab before applying to their graduate program, which is common in Japan.",
       {ol:[
         "**Arrive on time**, with your notes and questions ready.",
         "**Knock and wait** for 「どうぞ」.",
@@ -770,7 +770,12 @@ ICA.addUnit({
         ["🌏 Social Science Primers (elective)","Sociology, International Relations and Migration Studies"],
         ["🗾 Japanese Foundations (elective)","Japanese from the first kana to JLPT N3, with the Kamome House story"],
         ["🗺️ International Studies (elective)","Going deeper after the primers: history, theory, methods, global governance, development, Japan and the regions"],
-        ["🧪 The Labs","Formula, Web, Python, Citation, Data and Kanji Labs: try things for real, safely"],
+        ["🔤 How English Works (elective)","The sounds, words and grammar of English, and how to explain them"],
+        ["💬 World Englishes (elective)","Varieties of English around the world: their history, sounds, grammar and vocabulary"],
+        ["🗣️ Articulation (elective)","Listening, clear speech, conversation, talks, argument and debate"],
+        ["🎨 Visual Design (elective)","Color, type, layout, images and information graphics"],
+        ["🖋️ Writing Craft (elective)","Clear writing for real life, from sentences and emails to essays, fiction and poetry"],
+        ["🧪 The Labs","The Formula, Web, Python, Data, Citation, Kanji, Speaking, Writing and Design Labs, Chick Code and the JLPT Practice Room: try things for real, safely"],
         ["🕹️ The Arcade","Quick games and flashcards that bring back what you studied"]
       ]},
       "The Codex keeps every reference entry in one place, and the Labs are always open for practice. Skills fade without use and grow with it, so come back, redo an exercise, try a new Lab challenge, or open a unit you skipped.",
@@ -924,7 +929,7 @@ ICA.addUnit({
       {h:"Kinds of 発表"},
       {list:["**輪読**: presenting a chapter of a book the ゼミ reads together","**文献紹介**: summarizing and commenting on one paper","**進捗報告**: reporting progress on your own research","**卒論中間発表**: an interim talk on your graduation thesis","**学会発表**: a conference talk, oral (口頭発表) or poster (ポスター発表), chaired by a 座長"]},
       {h:"The レジュメ"},
-      "Header (course and session, presenter and year, title), numbered headings with short bullets, key quotations with page numbers, one to three 論点 for discussion, and 参考文献. Written in noun-ending lines (体言止め) or である体, not in full です・ます sentences. Size and length follow your teacher: ask for a past example.",
+      "A レジュメ has a header (course and session, presenter and year, and title), numbered headings with short bullets, key quotations with page numbers, one to three 論点 for discussion, and 参考文献. It is written in noun-ending lines (体言止め) or である体, not in full です・ます sentences. Your teacher decides its size and length, so ask for a past example.",
       {h:"Stock phrases"},
       {table:[["Stage","Phrase"],["Topic","「本日は、〜について発表いたします。」"],["Outline","「本発表の構成は、次のとおりです。」"],["Moving on","「次に、〜について説明します。」"],["Pointing","「レジュメの2ページをご覧ください。」"],["Closing","「以上で発表を終わります。ご清聴ありがとうございました。」"]]},
       {h:"Figures"},
@@ -961,7 +966,7 @@ ICA.addUnit({
       {table:[["Need","Phrase"],["A moment to think","「少し考えさせてください。」"],["Didn’t catch it","「恐れ入りますが、もう一度おっしゃっていただけますか。」"],["A reasoned guess","「推測になりますが、〜ではないかと考えています。」"],["A point beyond your study","「今後の課題とさせていただきます。」"],["Accepting a 指摘","「ご指摘のとおりです。今後、検討いたします。」"]]},
       "The first two moves are more than politeness. Questions in a second language are easy to mishear, and questioners sometimes ask two things at once, so restating the question protects you from answering the wrong one. Thanking also gives you a few seconds to think. When a 指摘 (a point someone raises) is fair, accept it; when you disagree, thank first and then explain the choice you made.",
       {h:"Asking"},
-      "At a conference: affiliation and name, thanks (「貴重なご発表、ありがとうございました」), the number of points (「一点、質問させてください」), then one specific question tied to a place in the talk.",
+      "At a conference, give your affiliation and name, thanks (「貴重なご発表、ありがとうございました」), the number of points (「一点、質問させてください」), then one specific question tied to a place in the talk.",
       {h:"Discussion moves"},
       {table:[["Move","Phrase"],["Agree","「〇〇さんの意見に賛成です。というのも、〜からです。」"],["Disagree","「確かに〜という点はあると思います。ただ、〜ではないでしょうか。」"],["Add","「今の点に一つ補足すると、〜」"],["Build on","「先ほど〇〇さんが指摘されたように、〜」"],["Clarify","「〜とは、具体的にはどういうことでしょうか。」"]]}
      ],
@@ -993,7 +998,7 @@ ICA.addUnit({
       {h:"The five categories"},
       {table:[["Category","Function","Examples"],["尊敬語","Raises the person who acts or owns","いらっしゃる、おっしゃる、お読みになる、先生のご研究"],["謙譲語Ⅰ","Raises the person your action goes toward","伺う、申し上げる、拝見する、お送りする"],["謙譲語Ⅱ（丁重語）","Your action, said politely to the listener","参ります、申します、いたします、おります"],["丁寧語","Polite to the listener","です、ます、ございます"],["美化語","Refines the word itself","お茶、ご飯"]]},
       {h:"Patterns"},
-      "尊敬語: special verbs, お〜になる / ご〜になる, 〜れる／られる, お／ご〜ください. 謙譲語Ⅰ: special verbs, お〜する / ご〜する, お／ご〜いただく. 謙譲語Ⅱ: 参る, 申す, いたす, おる, 存じる, nearly always with ます. お／ご〜いたす (ご連絡いたします) is both Ⅰ and Ⅱ.",
+      "尊敬語 uses special verbs, お〜になる and ご〜になる, 〜れる／られる, and お／ご〜ください. 謙譲語Ⅰ uses special verbs, お〜する and ご〜する, and お／ご〜いただく. 謙譲語Ⅱ uses 参る, 申す, いたす, おる and 存じる, nearly always with ます. お／ご〜いたす (ご連絡いたします) is both Ⅰ and Ⅱ.",
       {h:"Ⅰ or Ⅱ?"},
       "伺う (Ⅰ) needs a respected person on the receiving end: 「先生の研究室に伺います」. 参る (Ⅱ) only needs a listener to be polite to: 「弟のところに参ります」, 「図書館に参ります」, even 「電車が参ります」."
      ],
@@ -1001,7 +1006,7 @@ ICA.addUnit({
       {h:"The guidelines’ definitions"},
       "The guidelines define 謙譲語Ⅰ as describing an action or thing that goes from your side toward the other side or a third person, raising the person it goes toward; 謙譲語Ⅱ as describing your own side’s actions politely to the listener or reader; 丁寧語 as speaking politely to the listener; and 美化語 as describing things in a refined way. They present keigo as grounded in mutual respect and chosen by the speaker to suit the situation.",
       {h:"The three jobs of お／ご"},
-      "先生のお名前 (尊敬語: theirs), 先生へのお手紙 (謙譲語Ⅰ: yours, going to them), お茶 (美化語: nobody raised). Usually お with native words and ご with Sino-Japanese words, with exceptions such as お電話 and お時間.",
+      "In 先生のお名前, お is 尊敬語, because the name is theirs. In 先生へのお手紙, it is 謙譲語Ⅰ, because the letter is yours and goes to them. In お茶, it is 美化語, and nobody is raised. お usually goes with native words and ご with Sino-Japanese words, with exceptions such as お電話 and お時間.",
       {h:"Choosing between 尊敬語 forms"},
       "Special verbs and お〜になる are the most respectful. 〜れる／られる is lighter and common in speech, but can be confused with passive or potential forms (来られる). Cited authors in papers get no keigo: 「山田（2020）は〜と述べている」.",
       {h:"Labels versus use"},
@@ -1033,9 +1038,9 @@ ICA.addUnit({
       {table:[["✗","✓"],["先生が申したように","先生がおっしゃったように"],["（先生に）拝見してください","ご覧ください"],["（訪問者に）受付で伺ってください","受付でお尋ねください"],["先生は研究室におりますか","いらっしゃいますか"],["先生も参られますか","いらっしゃいますか"],["学外からもご利用できます","ご利用になれます"]]},
       "Each of these uses a real keigo form, but for the wrong person: 申す, 拝見する, 伺う, おる and 参る are all for your own side’s actions. ご利用できます is a quieter case: ご〜できる is the potential of ご〜する (謙譲語Ⅰ), so for someone else’s action the 尊敬語 ご利用になれます (or plain 利用できます) is used.",
       {h:"二重敬語, and accepted exceptions"},
-      "Avoid: おっしゃられる, お読みになられる, ご覧になられる, お帰りになられる. Accepted by custom, according to the guidelines: お召し上がりになる, お見えになる; お伺いする, お伺いいたす, お伺い申し上げる. Linking two correct forms with て (お読みになっていらっしゃる, 敬語連結) is generally acceptable, if heavy.",
+      "Avoid おっしゃられる, お読みになられる, ご覧になられる and お帰りになられる. According to the guidelines, these are accepted by custom: お召し上がりになる and お見えになる, and お伺いする, お伺いいたす and お伺い申し上げる. Linking two correct forms with て (お読みになっていらっしゃる, 敬語連結) is generally acceptable, if heavy.",
       {h:"させていただく"},
-      "Fits when you act with the other person’s permission and benefit from it (「録音させていただいてもよろしいでしょうか」). Over-used elsewhere (「在籍させていただいております」 → 「在籍しております」). With godan verbs, the form is 読ませていただく, not 読まさせていただく (さ入れ言葉)."
+      "It fits when you act with the other person’s permission and benefit from it (「録音させていただいてもよろしいでしょうか」). It is over-used elsewhere: write 「在籍しております」, not 「在籍させていただいております」. With godan verbs, the form is 読ませていただく, not 読まさせていただく (さ入れ言葉)."
      ],
      pro:[
       {h:"Set phrases: widely advised, not grammar"},
@@ -1062,7 +1067,7 @@ ICA.addUnit({
       "An email to a professor in Japanese follows a fixed order: a specific [[kenmei|件名]] (subject), the 宛名 「〇〇先生」, a greeting (「お世話になっております」), who you are (faculty, year, name), why you are writing, the details and your request, a closing (「よろしくお願いいたします」) and a signature with your student number.",
       "Write 「山田先生」, not 「山田教授様」: 教授 is already a title, and 様 on top doubles it.",
       "Say why you are writing in the first lines, keep it short, and make it easy to answer, for example by offering two or three times as bullets.",
-      {key:"Specific 件名, clear 名乗り, purpose first, one clear request, full 署名."}
+      {key:"Write a specific 件名 and a clear 名乗り, put your purpose first, make one clear request, and end with a full 署名."}
      ],
      builder:[
       {h:"Model phrases"},
@@ -1077,7 +1082,7 @@ ICA.addUnit({
       {h:"What university guides stress"},
       "Japanese university guides for students agree on the core: always write a specific subject line (one guide warns that emails without a subject may go unread and be deleted, and gives 「〇〇工学第一のレポートについての質問」 as a model); use your university account; introduce yourself before your question; and sign with university, faculty, year, student number and email. Some suggest tags such as 【質問】 and putting your name and student number in the subject.",
       {h:"Slips that cost goodwill"},
-      {list:["No 件名 or a vague one (「質問」, 「お願い」)","No 名乗り, so the professor can’t tell who you are","Demands (「至急返信ください」) instead of a polite deadline (「〇日までにご返信いただけますと幸いです」)","Casual acceptance (「了解です」) instead of 「承知いたしました」","Attachments with no mention: 「〜を添付いたしましたので、ご確認ください。」","二重敬語 such as 先生がおっしゃられた"]},
+      {list:["No 件名 or a vague one (「質問」, 「お願い」)","No 名乗り, so the professor can’t tell who you are","Demands (「至急返信ください」) instead of a polite deadline (「〇日までにご返信いただけますと幸いです」)","Casual acceptance (「了解です」) instead of 「承知いたしました」","Attachments with no mention (write 「〜を添付いたしましたので、ご確認ください。」)","二重敬語 such as 先生がおっしゃられた"]},
       {h:"Channel and procedure"},
       "Check whether the course wants questions through its learning system or at オフィスアワー. For absences, deadlines and exams, the university may have an official procedure through the office; an email to the professor may not be enough. For the English-language side of emails to lecturers, see {{academic-emails}}."
      ]
@@ -1099,9 +1104,9 @@ ICA.addUnit({
      ],
      builder:[
       {h:"The visit, step by step"},
-      {ol:["Arrive on time with notes and specific questions","Knock and wait for 「どうぞ」","「失礼します。」","「経済学部3年のハサンです。本日はお時間をいただき、ありがとうございます。」","「〜について、ご相談に伺いました。」","Talk, take notes, and check: 「〜ということでよろしいでしょうか。」","「お忙しいところ、ありがとうございました。」","「失礼いたします。」 as you leave"]},
+      {ol:["Arrive on time with notes and specific questions","Knock and wait for 「どうぞ」","Enter with 「失礼します。」","Give your name and thanks: 「経済学部3年のハサンです。本日はお時間をいただき、ありがとうございます。」","State your purpose: 「〜について、ご相談に伺いました。」","Talk, take notes, and check your understanding: 「〜ということでよろしいでしょうか。」","Close on time: 「お忙しいところ、ありがとうございました。」","Say 「失礼いたします。」 as you leave"]},
       {h:"If the moment isn’t right"},
-      "If the door is open but the professor looks busy: 「今、少しよろしいでしょうか。」 If now isn’t good: 「では、いつ頃でしたらよろしいでしょうか。」",
+      "If the door is open but the professor looks busy, ask 「今、少しよろしいでしょうか。」 If now isn’t good, ask 「では、いつ頃でしたらよろしいでしょうか。」",
       "失礼します on entering is a set phrase (literally, “I’m intruding”), used for a teacher’s room, an office or an interview, not an apology."
      ],
      pro:[
@@ -1125,13 +1130,13 @@ ICA.addUnit({
      starter:[
       "Academic Japanese covered four areas: the styles and words of academic Japanese ({{desu-masu-and-dearu}}, {{written-vs-spoken-japanese}}), reading papers ({{reading-japanese-papers}}), writing reports ({{japanese-report-structure}}), and speaking with professors and in ゼミ ({{japanese-presentations}}, {{keigo-system}}).",
       "Keep going little and often: read one short Japanese article a week, collect useful phrases, and use them in your next email, 発表 or report.",
-      {key:"Academic Japanese is hard even for people who grew up with Japanese. Progress, not perfection."}
+      {key:"Academic Japanese is hard even for people who grew up with Japanese. Aim for progress, not perfection."}
      ],
      builder:[
       {h:"A weekly practice plan"},
-      {list:["**Read**: one article from J-STAGE or a 新書 chapter; write a three-line 要約 in である体","**Collect**: five 漢語 or 接続詞 in a phrase notebook","**Write**: one paragraph in である体, then check it for 話し言葉","**Speak**: a 2-minute summary aloud, recorded privately","**Keigo**: one real email or message, checked for direction and 二重敬語"]},
+      {list:["**Read** one article from J-STAGE or a 新書 chapter, and write a three-line 要約 in である体.","**Collect** five 漢語 or 接続詞 in a phrase notebook.","**Write** one paragraph in である体, then check it for 話し言葉.","**Speak** a 2-minute summary aloud, and record it privately.","**Check keigo** in one real email or message, for direction and 二重敬語."]},
       {h:"Where else to go in IT CHICK Academy"},
-      "Japanese Foundations and the Kanji Lab to keep your grammar and kanji strong; Research Skills for finding, reading and citing research in any language; Academic English if you also study in English; Data Literacy for statistics and charts; International Studies for Japan and the Asia-Pacific in depth; and the Labs for hands-on practice."
+      "Use Japanese Foundations and the Kanji Lab to keep your grammar and kanji strong, Research Skills for finding, reading and citing research in any language, Academic English if you also study in English, Data Literacy for statistics and charts, International Studies for Japan and the Asia-Pacific in depth, and the Labs for hands-on practice."
      ],
      pro:[
       {h:"Use the real thing"},
@@ -1149,7 +1154,7 @@ ICA.addUnit({
    {id:"happyou", term:"発表 (happyō)", def:"An academic presentation, such as a talk in a ゼミ or at a conference (学会発表). Usually given with a レジュメ handout and followed by 質疑応答.", codex:"japanese-presentations"},
    {id:"rejume", term:"レジュメ (rejume)", def:"At Japanese universities, the one- or two-page handout that summarizes a presentation: headings, bullet points, figures, discussion points and references. Not a job résumé, which is a 履歴書.", codex:"japanese-presentations"},
    {id:"zemi", term:"ゼミ (zemi)", def:"A small seminar class led by one teacher, where students present and discuss; in many programs students stay in one ゼミ until their graduation thesis. From the German “Seminar”.", codex:"japanese-presentations"},
-   {id:"shikai", term:"司会 (shikai)", def:"The person who chairs or hosts a session: introduces speakers, keeps time and runs the questions. At a conference this role is called 座長 (zachō).", codex:"zemi-discussion"},
+   {id:"shikai", term:"司会 (shikai)", def:"The person who chairs or hosts a session. The 司会 introduces speakers, keeps time and runs the questions. At a conference this role is called 座長 (zachō).", codex:"zemi-discussion"},
    {id:"shitsugi-outou", term:"質疑応答 (shitsugi ōtō)", def:"Questions and answers: the part after a 発表 when the audience asks questions or makes comments and the presenter answers.", codex:"zemi-discussion"},
    {id:"kushion-kotoba", term:"クッション言葉 (kusshon kotoba)", def:"“Cushion words”: short phrases such as 恐れ入りますが or 差し支えなければ, placed before a request, question or disagreement to soften it.", codex:"zemi-discussion"},
    {id:"aizuchi", term:"相槌 (aizuchi)", def:"Small listener signals such as はい, ええ, そうですね and nods, showing that you are following. They don’t necessarily mean you agree.", codex:"zemi-discussion"},
@@ -1416,7 +1421,7 @@ ICA.addUnit({
      {t:"「ご返信いただき、ありがとうございます。承知いたしました。水曜日の11時に研究室へ伺います。」", ok:true, why:"Thanks, accepts and confirms, with 伺う for her visit."},
      {t:"「了解です。」", why:"Too casual, and doesn’t confirm the details."},
      {t:"「水曜日の11時に研究室へいらっしゃいます。」", why:"いらっしゃる raises her own going."},
-     {t:"「水曜日の11時に研究室へ参られます。」", why:"参る + れる is a confused form; use 伺います."}
+     {t:"「水曜日の11時に研究室へ参られます。」", why:"参られる (参る with れる) is a confused form; use 伺います."}
    ]},
    {id:"e1u8-q42", lesson:"e1u8-l5", level:2, q:"What does 研究室 mean?", options:[
      {t:"A professor’s office, and also their research group or lab", ok:true, why:"Both meanings are common."},

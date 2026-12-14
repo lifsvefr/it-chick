@@ -450,20 +450,20 @@ ICA.addUnit({id:"e3u11",
                 ["官", "official, government", "On カン", "[警]{けい}[官]{かん} police officer · [器]{き}[官]{かん} organ (of the body)"]
               ]}
           ]},
-        {h:"Teachers, pupils and guests: 師, 徒 and 客",
+        {h:"Teachers, students and guests: 師, 徒 and 客",
          body:[
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["師", "expert, teacher", "On シ", "[医]{い}[師]{し} doctor (formal) · [技]{ぎ}[師]{し} engineer, technician"],
-                ["徒", "on foot; pupil", "On ト", "[生]{せい}[徒]{と} student"],
+                ["徒", "on foot; student", "On ト", "[生]{せい}[徒]{と} student"],
                 ["客", "guest, customer", "On キャク, カク", "[乗]{じょう}[客]{きゃく} passenger · [客]{きゃく} guest, customer"]
               ]},
-            "Four kanji make words for people in society: 民 (the people of a place: [市]{し}[民]{みん}, [住]{じゅう}[民]{みん}), 師 (an expert: [医]{い}[師]{し}, a formal word for doctor), 徒 (a pupil: [生]{せい}[徒]{と}) and 官 (an official: [警]{けい}[官]{かん}, police officer). 客 is a guest or a customer: shops say お[客]{きゃく}[様]{さま} (customer), with the very polite 〜[様]{さま}.",
+            "Four kanji make words for people in society: 民 (the people of a place: [市]{し}[民]{みん}, [住]{じゅう}[民]{みん}), 師 (an expert: [医]{い}[師]{し}, a formal word for doctor), 徒 (a school student: [生]{せい}[徒]{と}) and 官 (an official: [警]{けい}[官]{かん}, police officer). 客 is a guest or a customer: shops say お[客]{きゃく}[様]{さま} (customer), with the very polite 〜[様]{さま}.",
             {h:"Your turn 3"},
-            "Which kanji completes each word? (a) 市＿ citizen (b) 医＿ doctor (formal) (c) 生＿ pupil (d) 警＿ police officer (e) 乗＿ passenger. The answers are at the start of the next part."
+            "Which kanji completes each word? (a) 市＿ citizen (b) 医＿ doctor (formal) (c) 生＿ school student (d) 警＿ police officer (e) 乗＿ passenger. The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 3",
-         body:["**Answers to Your turn 3.** (a) 民: [市]{し}[民]{みん}. (b) 師: [医]{い}[師]{し}. (c) 徒: [生]{せい}[徒]{と}. (d) 官: [警]{けい}[官]{かん}. (e) 客: [乗]{じょう}[客]{きゃく}. Notice that [生]{せい}[徒]{と} is a school pupil; a university student is 学生."]},
+         body:["**Answers to Your turn 3.** (a) 民: [市]{し}[民]{みん}. (b) 師: [医]{い}[師]{し}. (c) 徒: [生]{せい}[徒]{と}. (d) 官: [警]{けい}[官]{かん}. (e) 客: [乗]{じょう}[客]{きゃく}. Notice that [生]{せい}[徒]{と} is a student at a school (not a university); a university student is 学生."]},
         {h:"Read it: a wedding photo",
          body:[
             "Nadia shows a friend an old photo. Read it once for the main point, then again for the people. Then answer the questions under it.",
@@ -568,7 +568,7 @@ ICA.addUnit({id:"e3u11",
             {t:"[夫]{ふう}[婦]{ふ}", b:0, why:"A married couple."},
             {t:"[市]{し}[民]{みん}", b:1, why:"A citizen."},
             {t:"[医]{い}[師]{し}", b:1, why:"A doctor (formal)."},
-            {t:"[生]{せい}[徒]{と}", b:1, why:"A school pupil."},
+            {t:"[生]{せい}[徒]{と}", b:1, why:"A student at a school (not a university)."},
             {t:"[警]{けい}[官]{かん}", b:1, why:"A police officer."}
           ]},
         {id:"e3u11-l6-x7",
@@ -930,7 +930,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Answers: Lina’s diary",
          body:[
-            {list:["**Why did Lina worry in the morning?** Her grandmother ([祖]{そ}[母]{ぼ}) phoned to say she had gone into hospital (入院).", "**How was her grandmother at the hospital?** Smiling ([笑]{え}[顔]{がお}): she said she was fine. [大]{だい}[丈]{じょう}[夫]{ぶ} contains 夫 with the reading ぶ.", "**What happened at night?** Lina was tired ([疲]{つか}れて) and fell asleep at once ([眠]{ねむ}ってしまった)."]},
+            {list:["**Why did Lina worry in the morning?** Her grandmother ([祖]{そ}[母]{ぼ}) called to say she had gone into the hospital (入院).", "**How was her grandmother at the hospital?** Smiling ([笑]{え}[顔]{がお}): she said she was fine. [大]{だい}[丈]{じょう}[夫]{ぶ} contains 夫 with the reading ぶ.", "**What happened at night?** Lina was tired ([疲]{つか}れて) and fell asleep at once ([眠]{ねむ}ってしまった)."]},
             {lab:"kl-n3", t:"Practice: today’s N3 kanji review"}
           ]}
       ],
@@ -1056,12 +1056,12 @@ ICA.addUnit({id:"e3u11",
      hook:{q:"Three verbs are all read つとめる. Which one means “work for, be employed at” a company?",
        options:["[勤]{つと}める", "[務]{つと}める", "[努]{つと}める", "All three mean the same"],
        answer:0,
-       reveal:"**[勤]{つと}める.** [務]{つと}める is to serve in a role, and [努]{つと}める is to make an effort. The kanji tells you which one is meant. At N3 you start to read about work as it is written: job adverts, notices from the office, emails from a manager. This lesson brings their kanji."},
+       reveal:"**[勤]{つと}める.** [務]{つと}める is to serve in a role, and [努]{つと}める is to make an effort. The kanji tells you which one is meant. At N3 you start to read about work as it is written: job ads, notices from the office, emails from a manager. This lesson brings their kanji."},
      goals:["Read the N3 kanji for work and organizations, with their main readings and common words", "Choose between [勤]{つと}める, [務]{つと}める and [努]{つと}める, and between [働]{はたら}く で and [勤]{つと}める に", "Read the names of parts of an organization: 〜[部]{ぶ}, 〜[局]{きょく} and [係]{かかり}", "Say what you do and where you work"],
      learn:[
         {h:"Working and effort: 働, 労 and 努",
          body:[
-            {lead:"These are the kanji of job adverts, office notices and emails from a manager."},
+            {lead:"These are the kanji of job ads, office notices and emails from a manager."},
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["働", "work", "On ドウ · Kun はたら(く)", "[労]{ろう}[働]{どう} labor, work · [働]{はたら}く to work"],
@@ -1259,11 +1259,11 @@ ICA.addUnit({id:"e3u11",
           {t:"My work, or a job I would like",
            how:["Write four sentences about your job, your studies or a job you would like: where, what role, what you are responsible for, and how you get there.", "Model: 「わたしは[病]{びょう}[院]{いん}で[働]{はたら}いています。[受付]{うけつけ}の[係]{かかり}です。[患]{かん}[者]{じゃ}さんの[予]{よ}[約]{やく}が私の[責]{せき}[任]{にん}です。[通]{つう}[勤]{きん}は電車で三十分です。」 ([患]{かん}[者]{じゃ}さん: patients.)", "Check: で with [働]{はたら}く, に with [勤]{つと}める; は for the topic; one style (です・ます) all the way through."],
            write:"Where… Role… Responsible for… Commute…"},
-          {t:"Read a job advert",
-           how:["Find a Japanese job advert online (search 「[求]{きゅう}[人]{じん}」), or use a job app in Japanese.", "Find three words from this lesson in it ([給]{きゅう}[与]{よ}, [職]{しょく}, [勤]{きん}[務]{む}, [部]{ぶ}…) and write what each one tells you."],
+          {t:"Read a job ad",
+           how:["Find a Japanese job ad online (search 「[求]{きゅう}[人]{じん}」), or use a job app in Japanese.", "Find three words from this lesson in it ([給]{きゅう}[与]{よ}, [職]{しょく}, [勤]{きん}[務]{む}, [部]{ぶ}…) and write what each one tells you."],
            write:"1 … 2 … 3 …"}
         ],
-       proof:"Four sentences about work, and three words from a real job advert."},
+       proof:"Four sentences about work, and three words from a real job ad."},
      read:[
         {book:"irodori",
          where:"Pre-Intermediate, topic 「日本で[働]{はたら}く」 (working in Japan), Lesson 18",
@@ -3400,7 +3400,7 @@ ICA.addUnit({id:"e3u11",
      hook:{q:"Your friend says: 「[明日]{あした}、[初]{はじ}めての[面]{めん}[接]{せつ}なんだ。ドキドキする」. How does she feel?",
        options:["Nervous", "Sleepy", "Bored", "Angry"],
        answer:0,
-       reveal:"**Nervous.** ドキドキ is the sound of a pounding heart, so ドキドキする means your heart is racing: nervous, or excited. Japanese has thousands of words like this, for sounds (ザーザー, heavy rain) and for manners and feelings (のんびり, relaxed). At N3 you meet the common ones everywhere, in conversation, manga, adverts and even the news."},
+       reveal:"**Nervous.** ドキドキ is the sound of a pounding heart, so ドキドキする means your heart is racing: nervous, or excited. Japanese has thousands of words like this, for sounds (ザーザー, heavy rain) and for manners and feelings (のんびり, relaxed). At N3 you meet the common ones everywhere, in conversation, manga, ads and even the news."},
      goals:["Read the N3 kanji for nature and weather, with their main readings and common words", "Choose between [寒]{さむ}い, [冷]{つめ}たい and [熱]{あつ}い", "Tell [[giongo|sound words]] from [[gitaigo|manner words]] and use common N3 onomatopoeia with と, に and する", "Read a short travel blog that uses N3 kanji and onomatopoeia"],
      learn:[
         {h:"Stones, grass, leaves and fields: 石, 草, 葉 and 原",
@@ -3673,7 +3673,7 @@ ICA.addUnit({id:"e3u11",
            how:["Each day, write one or two sentences about the weather with kanji and an onomatopoeia.", "Add how you felt: のんびりした, いらいらした, わくわくした.", "Model: 「今日は朝から雨がザーザー[降]{ふ}っていた。[寒]{さむ}かったので、家でのんびりした。」", "Check: [寒]{さむ}い for the weather, [冷]{つめ}たい for things; the sound word before the verb, or with する; past forms for today."],
            write:"一日目… [二日]{ふつか}[目]{め}… 三日目…"},
           {t:"An onomatopoeia page",
-           how:["Copy ten words from the tables, each with its example sentence.", "Mark each one: sound, manner or feeling.", "Whenever you hear or read a new one (in a show, a manga, an advert), add it with the sentence you found it in."],
+           how:["Copy ten words from the tables, each with its example sentence.", "Mark each one: sound, manner or feeling.", "Whenever you hear or read a new one (in a show, a manga, an ad), add it with the sentence you found it in."],
            write:"ザーザー (sound): 雨がザーザー… …"}
         ],
        proof:"A three-day weather diary, and a page of ten onomatopoeia with sentences."},
@@ -3693,7 +3693,7 @@ ICA.addUnit({id:"e3u11",
      learn:[
         {h:"Long ago, last year and tonight: 昔, 昨 and 晩",
          body:[
-            {lead:"These kanji are on calendars, timetables, notices and booking sites."},
+            {lead:"These kanji are on calendars, schedules, notices and booking sites."},
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["昔", "long ago, the old days", "Kun むかし", "[昔]{むかし} long ago, the old days"],
@@ -5083,7 +5083,7 @@ ICA.addUnit({id:"e3u11",
      level:2,
      q:"A school notice is addressed to 「[生]{せい}[徒]{と}の[皆]{みな}さんへ」. Who is it for?",
      options:[
-        {t:"All the pupils", ok:true, why:"[生]{せい}[徒]{と} is a school pupil, and [皆]{みな}さん is everyone."},
+        {t:"All the students", ok:true, why:"[生]{せい}[徒]{と} is a school student, and [皆]{みな}さん is everyone."},
         {t:"All the parents", why:"Parents would be [保]{ほ}[護]{ご}[者]{しゃ} or ご[両]{りょう}[親]{しん}."},
         {t:"All the teachers", why:"Teachers would be 先生方."},
         {t:"All the customers", why:"Customers would be お[客]{きゃく}[様]{さま}."}
@@ -5300,7 +5300,7 @@ ICA.addUnit({id:"e3u11",
          why:"盗 is steal: [盗]{とう}[難]{なん} is theft. [相]{あい}[次]{つ}ぐ is “one after another”."},
         {t:"A new bicycle shop", why:"A shop would be 店."},
         {t:"A bicycle race", why:"A race would be レース."},
-        {t:"Free parking for bicycles", why:"Free would be [無]{む}[料]{りょう}."}
+        {t:"Free bicycle parking at the station", why:"Free would be [無]{む}[料]{りょう}."}
       ]},
     {id:"e3u11-q71",
      lesson:"e3u11-l10",

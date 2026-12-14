@@ -203,7 +203,7 @@ ICA.addUnit({
       {h:"The exception: quotations"},
       "A direct quotation keeps its original words and style. If a student wrote 「課題が多くて、寝る時間がありません」 in a survey, you quote it exactly, です・ます and all, inside 「」. Only your own sentences must keep one style. Unit 7 covers quoting in detail ({{quoting-in-japanese}}).",
       {h:"What about だ and である?"},
-      "だ and である are both plain style, so using both in one report is not the です・ます/である mixing error. Even so, many guides recommend である for the ends of noun and な-adjective sentences in a report, because it sounds more formal and even. 公用文作成の考え方 also asks official plain-style writing to use the である forms (である・であろう・であった). Choosing である and keeping to it is a safe habit. Follow your teacher if they prefer something else."
+      "だ and である are both plain style, so using both in one report is not the error of mixing です・ます and である. Even so, many guides recommend である for the ends of noun and な-adjective sentences in a report, because it sounds more formal and even. 公用文作成の考え方 also asks official plain-style writing to use the である forms (である・であろう・であった). Choosing である and keeping to it is a safe habit. Follow your teacher if they prefer something else."
     ]},
     {h:"A worked conversion", body:[
       "Here is a short paragraph in です・ます style, and the same paragraph converted. Read the endings.",
@@ -251,7 +251,7 @@ ICA.addUnit({
       {t:"今後は、より多くの大学で調査を行う必要がある。", flag:false, why:"Plain style: 必要がある."}
     ]},
     {id:"e1u5-l2-x4", type:"mcq", q:"Which is the correct である-style version of 「結果は[明確]{めいかく}ではありませんでした。」 (“The results were not clear.”)?", options:[
-      {t:"結果は明確ではなかった。", ok:true, why:"Right. 明確 is a な-adjective: ではありませんでした → ではなかった."},
+      {t:"結果は明確ではなかった。", ok:true, why:"Right. 明確 is a な-adjective, so ではありませんでした becomes ではなかった."},
       {t:"結果は明確じゃなかった。", why:"Plain, but じゃ is the spoken contraction of では. Reports use ではなかった."},
       {t:"結果は明確ではなかったです。", why:"Adding です makes it polite again (and ～なかったです is a casual polite form). Drop です."},
       {t:"結果は明確ではないであった。", why:"This joins two endings. The past negative of ではない is ではなかった."}
@@ -753,7 +753,7 @@ ICA.addUnit({
      {t:"Write the whole report in hiragana instead, so that no reading is unclear", why:"A report in hiragana would be very hard to read and far from academic style. Kanji compounds carry much of the meaning."},
      {t:"Replace the town’s name with a different, easier name", why:"Changing a real name would make the report inaccurate. The only question is how to show its reading."}]},
    {id:"e1u5-cp03", lesson:"e1u5-l2", level:2, q:"Convert 「参加者の数は増えていません。」 (“The number of participants has not increased.”) to the である style of a report.", options:[
-     {t:"参加者の数は増えていない。", ok:true, why:"A ている verb in the negative: 増えていません → 増えていない. Verbs take nothing after their plain form."},
+     {t:"参加者の数は増えていない。", ok:true, why:"This is a ている verb in the negative, so 増えていません becomes 増えていない. Verbs take nothing after their plain form."},
      {t:"参加者の数は増えていないである。", why:"である goes after nouns and な-adjectives only. After a verb, the plain form alone ends the sentence."},
      {t:"参加者の数は増えてない。", why:"This is plain, but ～てない drops the い of ～ていない: a spoken contraction. Use the full form in writing."},
      {t:"参加者の数は増えていなかった。", why:"This changes the meaning to the past. Converting the style should not change the tense."}]},
@@ -770,7 +770,7 @@ ICA.addUnit({
    {id:"e1u5-cp06", lesson:"e1u5-l3", level:3, q:"Fatima’s である report contains this sentence: 「今後は調査対象を広げなきゃいけないけど、時間がかかっちゃう。」 Which revision is fully in written style?", options:[
      {t:"今後は調査対象を広げなければならないが、時間がかかっちゃう。", why:"かかっちゃう is still spoken. Its full written form is かかってしまう."},
      {t:"今後は調査対象を広げなければなりませんが、時間がかかってしまいます。", why:"The words are written style, but ～ません and ～ます are polite. Her report uses the である style."},
-     {t:"今後は調査対象を広げなければならないが、時間がかかってしまう。", ok:true, why:"なきゃいけない → なければならない, けど → が, ～ちゃう → ～てしまう, all with plain endings."},
+     {t:"今後は調査対象を広げなければならないが、時間がかかってしまう。", ok:true, why:"なきゃいけない becomes なければならない, けど becomes が, and ～ちゃう becomes ～てしまう, all with plain endings."},
      {t:"今後は調査対象を広げなきゃならないが、時間がかかってしまう。", why:"なきゃ is still a spoken contraction of なければ."}]},
    {id:"e1u5-cp07", lesson:"e1u5-l4", level:1, q:"Kenji typed key words into a database to find papers on his topic. Which 漢語 fits the gap? 「データベースにキーワードを[入力]{にゅうりょく}して、[関連]{かんれん}する[論文]{ろんぶん}を（　　）した。」", options:[
      {t:"調査", why:"調査 is a systematic investigation, such as a survey of students’ views. Typing key words to find papers is a different action."},
@@ -853,7 +853,7 @@ ICA.addUnit({
       {tip:"To proofread, read only the last few characters of each sentence, top to bottom. A stray ～ます or ～でした stands out at once."}
      ],
      pro:[
-      "Terminology varies. Style guides and school grammar say 敬体 and 常体; Japanese-language teaching says 丁寧体 (or です・ます体) and 普通体. Within the plain style, writers distinguish だ体 and である体. Both are 常体, so using だ in a である report is not the です・ます/である mixing error, but many guides recommend である for noun and な-adjective endings in academic writing because it sounds more formal and even.",
+      "Terminology varies. Style guides and school grammar say 敬体 and 常体; Japanese-language teaching says 丁寧体 (or です・ます体) and 普通体. Within the plain style, writers distinguish だ体 and である体. Both are 常体, so using だ in a である report is not the error of mixing です・ます and である, but many guides recommend である for noun and な-adjective endings in academic writing because it sounds more formal and even.",
       "公用文作成の考え方 (2022), section Ⅲ-1 文体の選択, gives the official version of the rule: laws, public notices (告示) and directives (訓令) use 常体（である体）; notifications, requests, inquiries and replies addressed to a particular reader use 敬体（です・ます体）; and within one sentence or document, use one or the other.",
       "Some details professionals watch:",
       {list:["**のである** explains or emphasizes. Overused, it sounds heavy and insistent; save it for key points.","**であろう** is the written form of だろう and suits academic hedging; it attaches to verbs and adjectives too (増加するであろう, 高いであろう).","**Forms that address the reader** (～ましょう, ～てください) don’t fit a である report; rewrite them (以下では～について検討する).","**Polite past negatives**: ～ませんでした → ～なかった; ～ではありませんでした → ではなかった. ～なかったです is a casual polite form and not a report ending."]},
@@ -937,7 +937,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Ending","Use"],["～である / plain verb","Facts, your own data"],["～ことが明らかになった","A clear result"],["～といえる","A conclusion you have argued"],["～と考えられる","An interpretation with reasons"],["～と思われる","A softer judgment"],["～であろう / ～と推測される","A guess"],["～可能性がある","A possibility"],["～のである","Explanation or emphasis (use sparingly)"],["～だろうか / ～のではないだろうか","A question to answer, or a soft claim"]]},
-      "Replacing personal endings: ～と思う → ～と考える (own position) or ～と考えられる; ～かもしれない → ～可能性がある; ～と思います → never in a である report.",
+      "Replacing personal endings: instead of ～と思う, write ～と考える for your own position or ～と考えられる for an interpretation. Instead of ～かもしれない, write ～可能性がある. ～と思います never belongs in a である report.",
       "Vary your endings. A paragraph where every sentence ends in ～と考えられる hides which claims are facts and whose view each is. State facts as facts; reserve hedged endings for interpretations.",
       "のである deserves a note: it presents a sentence as an explanation or a key conclusion (「つまり、問題は時間ではなく方法にあるのである。」). Used once at a turning point it is effective; used on every sentence it sounds heavy.",
       "Questions in reports usually end in 。 and are answered at once: 「では、なぜこのような差が生じたのだろうか。」 followed by the explanation."
@@ -959,7 +959,7 @@ ICA.addUnit({
       "**Hedging** means showing exactly how strongly you claim something. In Japanese it happens mostly at the end of the sentence.",
       "**断定** (*dantei*) states something as fact: ～である, ～している. Use it for established facts and for what your own data show: 回答者の約7割が…と答えた.",
       "**推量** (*suiryō*) presents a guess: ～であろう, ～と推測される. Between them come judgments based on reasons: ～といえる, ～と考えられる. And ～可能性がある marks a possibility.",
-      "Match the ending to the evidence. Data → fact. Interpretation → ～と考えられる or ～といえる. Untested cause → ～可能性がある.",
+      "Match the ending to the evidence. State your data as fact. Give an interpretation with ～と考えられる or ～といえる. Mark a cause you did not test with ～可能性がある.",
       "Hedging is not weakness. Careful endings show that you know the limits of your evidence, which is what readers trust. The aim is the right strength for each claim: not too strong, and not so soft that the reader can’t tell what you claim.",
       "In reports, the personal ending ～と思う is usually replaced: by ～と考える for your own argued view, or ～と考えられる for an interpretation.",
       {key:"The stronger the ending, the stronger the evidence it needs."}
@@ -1081,7 +1081,7 @@ ICA.addUnit({
      {t:"Numbers can’t appear in a である report.", why:"Numbers are normal in reports."}]},
    {id:"e1u5-q15", lesson:"e1u5-l2", level:2, q:"Leila’s である report quotes a survey answer: 「授業が多くて、アルバイトの時間がありません」と答えた。 Is the です・ます inside the quotation a style error?", options:[
      {t:"No. A direct quotation keeps the original words.", ok:true, why:"Only her own sentences must keep one style, and her own ending, 答えた, is plain, which is what matters."},
-     {t:"Yes. She must change it to ありません → ない inside the quotation.", why:"Changing a direct quotation misrepresents the source."},
+     {t:"Yes. She must change ありません to ない inside the quotation.", why:"Changing a direct quotation misrepresents the source."},
      {t:"Yes. Quotations are not allowed in reports.", why:"Quotations are normal in reports, with 「」 and a source (Unit 7)."},
      {t:"No, because です・ます is always allowed in reports.", why:"It isn’t always allowed; here it is fine only because it is a quotation."}]},
    {id:"e1u5-q16", lesson:"e1u5-l2", level:1, q:"Which text is normally written in です・ます style?", options:[
@@ -1141,7 +1141,7 @@ ICA.addUnit({
      {t:"調査行って、結果まとめた。", why:"Particles are dropped, as in speech."},
      {t:"調査を行ってて、結果をまとめた。", why:"行ってて is a spoken contraction of 行っていて."}]},
    {id:"e1u5-q27", lesson:"e1u5-l3", level:3, q:"Dmitri says: “My report is in polite です・ます, so it can’t contain any 話し言葉.” What is wrong with this idea?", options:[
-     {t:"Politeness and register are separate: 「でも、すごく大事なんです」 is polite but spoken.", ok:true, why:"Style (polite/plain) and register (spoken/written) are two separate choices."},
+     {t:"Politeness and register are separate: 「でも、すごく大事なんです」 is polite but spoken.", ok:true, why:"Style (polite or plain) and register (spoken or written) are two separate choices."},
      {t:"Nothing: polite Japanese is always written style.", why:"Polite sentences can be full of spoken words."},
      {t:"です・ます always counts as 話し言葉.", why:"Polite written style exists, for example in emails: しかし、非常に重要です."},
      {t:"Reports can’t contain any polite forms, even in quotations.", why:"Quotations keep their original style."}]},

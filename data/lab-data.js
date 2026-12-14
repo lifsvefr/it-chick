@@ -126,7 +126,7 @@ window.DLAB = [
  also:["select crop, sum(kg) as total from harvests group by crop order by total desc", "SELECT crop, ROUND(SUM(kg), 1) FROM harvests GROUP BY crop;", "SELECT SUM(kg), crop FROM harvests GROUP BY crop", "SELECT crop, TOTAL(kg) FROM harvests GROUP BY 1", "select h.crop, sum(h.kg) total_kg from harvests h group by h.crop"],
  traps:[{code:"SELECT crop, SUM(kg) FROM harvests;", expect:"GROUP BY"},{code:"SELECT crop, AVG(kg) FROM harvests GROUP BY crop;", expect:"values"},{code:"SELECT crop, SUM(kg) FROM harvests GROUP BY kg;", expect:"rows"},{code:"SELECT crop, SUM(kg) FROM harvests GROUP crop;", expect:"order of the parts"},{code:"SELECT crop, kg FROM harvests GROUP BY crop;", expect:"values"},{code:"SELECT crop, COUNT(*) FROM harvests GROUP BY crop;", expect:"values"},{code:"SELECT SUM(kg) FROM harvests GROUP BY crop;", expect:"column"}],
  hints:["GROUP BY crop makes one group per crop; SUM(kg) adds up kg inside each group.", "SELECT crop, SUM(kg) FROM harvests GROUP BY crop;"],
- explain:"`GROUP BY` splits the rows into groups, and aggregate functions (`SUM`, `COUNT`, `AVG`, `MIN`, `MAX`) give one value per group. Every column in SELECT should either be in GROUP BY or inside an aggregate. (SQLite doesn’t insist on this: it quietly takes the value from one row of each group, which is rarely what you want.)"},
+ explain:"`GROUP BY` splits the rows into groups, and aggregate functions (`SUM`, `COUNT`, `AVG`, `MIN`, `MAX`) give one value per group. Every column in SELECT should either be in GROUP BY or inside an aggregate. (SQLite doesn’t insist on this. Without any warning, it takes the value from one row of each group, which is rarely what you want.)"},
 {id:"dl-sql-having", group:"sql", kind:"sql", title:"HAVING: crops over 10 kg", lesson:"t3u9-l3",
  task:"Show the **crop** and **total kg** for crops whose total is **more than 10 kg**.", setup:G1, setup2:G2, tables:TABLES,
  start:"", solution:"SELECT crop, SUM(kg) FROM harvests GROUP BY crop HAVING SUM(kg) > 10;",
@@ -155,7 +155,7 @@ window.DLAB = [
        {lacks:"\\b(LEFT|RIGHT|FULL)\\b", msg:"A plain JOIN keeps only the members whose plot it finds, so members with no plot vanish. A LEFT JOIN keeps every row of the first table: FROM members LEFT JOIN plots ON …."},
        {re:"FROM\\s+plots\\b[\\s\\S]*\\bLEFT\\s+(OUTER\\s+)?JOIN\\s+members\\b", f:"i", msg:"The table written first (after FROM) is the one kept whole. Start FROM members, then LEFT JOIN plots, so every member stays."}],
  hints:["Put members first (FROM members), then LEFT JOIN plots ON members.plot_id = plots.id.", "A LEFT JOIN keeps every row of the first table. Where nothing matches, the other table’s columns are NULL."],
- explain:"A `LEFT JOIN` keeps every row of the table written first and fills the other table’s columns with NULL where nothing matches. A plain `JOIN` would quietly drop the members without a plot. After any join, count the rows: here there should be one per member."},
+ explain:"A `LEFT JOIN` keeps every row of the table written first and fills the other table’s columns with NULL where nothing matches. A plain `JOIN` would drop the members without a plot, and it would not warn you. After any join, count the rows: here there should be one per member."},
 {id:"dl-sql-joingroup", group:"sql", kind:"sql", title:"JOIN and GROUP BY: kg per member", lesson:"t3u9-l9", ordered:true,
  task:"For each member who has harvested something, show their **name** and their **total kg**, with the biggest total first. (Names are in `members`; harvests store `member_id`.)", setup:G1, setup2:G2, tables:TABLES,
  start:"", solution:"SELECT members.name, SUM(harvests.kg)\nFROM harvests\nJOIN members ON harvests.member_id = members.id\nGROUP BY members.id, members.name\nORDER BY SUM(harvests.kg) DESC;",
@@ -436,6 +436,6 @@ window.DLAB = [
    {code:"d <- read.csv(\"rates.csv\")\nd$rate[d$rate = -99] <- NA", expect:"use =="},
    {code:"d <- read.csv(\"rates.csv\")\nd$rate[d$rate == -99] <- \"NA\"\nn_missing <- sum(is.na(d$rate))", expect:"Replace the code with NA"}],
  hints:["d$rate == -99 is TRUE for the coded years; d$rate[d$rate == -99] <- NA replaces just those values.", "d$year[d$method == \"new\"] gives the new-method years, and min() picks the first. For old_avg, pick the old-method rates the same way and add na.rm = TRUE."],
- explain:"A code such as −99 is a number to R, so it quietly drags every average down until you turn it into `NA`. Then `na.rm = TRUE` leaves it out, and `sum(is.na())` says how many years are missing, which belongs in your report. The jump at the break comes from the new method, so compare only years measured the same way: the old-method mean says nothing about the new-method years."}
+ explain:"A code such as −99 is a number to R, so it drags every average down without any warning until you turn it into `NA`. Then `na.rm = TRUE` leaves it out, and `sum(is.na())` says how many years are missing, which belongs in your report. The jump at the break comes from the new method, so compare only years measured the same way: the old-method mean says nothing about the new-method years."}
 ];
 })();

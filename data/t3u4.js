@@ -46,7 +46,7 @@ ICA.addUnit({
         ["Kind","What it is","Examples"],
         ["**Quantitative**","Numbers you can do arithmetic with","Minutes, kilograms, visitors, prices"],
         ["**Categorical**","Groups with no order","Towns, cake types, bus companies"],
-        ["**Ordered**","Groups with a natural order","Months, age bands, small/medium/large"]
+        ["**Ordered**","Groups with a natural order","Months, age bands, small, medium and large"]
       ]},
       "The kind limits the choice. Quantitative values suit positions and lengths, because those show “how much” accurately. Clearly different colors suit categorical groups, because they say “different, but no order”. A shade from light to dark suggests “less to more”, so it suits ordered groups and quantities. (Lesson 7 is about color.)",
       {tip:"A number isn’t always quantitative. A postal code or a bus route number is a label: adding two of them means nothing. Treat it as categorical."}
@@ -144,7 +144,7 @@ ICA.addUnit({
     {id:"t3u4-l1-x1", after:3, type:"mcq", q:"Aoi wants readers to compare the recycling rates of 12 towns as precisely as possible. Which encoding should she use?", options:[
       {t:"A dot for each town along one shared axis, sorted by rate", ok:true, why:"Position along a shared scale is the most accurately judged encoding, and sorting makes the ranking easy to see."},
       {t:"A circle for each town, sized by its rate", why:"People judge areas much less accurately than positions, so small differences between towns would be hard to see."},
-      {t:"A map with each town shaded from light to dark", why:"Shading comes last in the ranking. It shows broad patterns, not precise comparisons."},
+      {t:"A map with each town shaded from light to dark, by its recycling rate", why:"Shading comes last in the ranking. It shows broad patterns, not precise comparisons."},
       {t:"A pie chart with 12 slices", why:"Rates aren’t parts of one whole, and 12 slices are hard to compare by angle."}
     ]},
     {id:"t3u4-l1-x10", after:5, type:"mcq", q:"A charity shows money raised by four regions in 2024 and 2025 as stacked bars, with 2024 at the bottom and 2025 on top. A reader wants to know which region raised the most **in 2025**. Why is that hard?", options:[
@@ -401,7 +401,7 @@ ICA.addUnit({
       ["One bar at 400 minutes, far from all the others","A possible outlier to check","A lone value far from the rest could be real or a typing mistake."]
     ]}
    ],
-   apply:{intro:"Build the full histogram from this lesson in a spreadsheet. It **works on a phone**, but typing 40 values takes about 10 minutes there.", tasks:[
+   apply:{intro:"Build the full histogram from this lesson in a spreadsheet. Typing 40 values is quicker on a computer.", tasks:[
      {t:"Build a histogram by hand and try three bin widths", app:{
        all:["Type the 40 waiting times from the worked example into A2:A41, with the heading `Minutes` in A1.","In C1 type `Bin start`, then 0, 5, 10 … up to 55 in C2:C13.","In D1 type `Count`. In D2 type `=COUNTIFS(A$2:A$41,\">=\"&C2,A$2:A$41,\"<\"&C2+5)` and copy it down to D13. (If your app uses semicolons between arguments, type semicolons instead of the commas.)","Check D2:D13 against the worked example: 3, 14, 5, 0, 1, 5, 7, 3, 2, then 0, 0, 0. They add up to 40.","Select C1:D13 and insert a column chart. If your app draws the bin starts as a second set of bars, set C2:C13 as the axis labels in the chart settings, or delete the heading in C1 and make the chart again. A column chart leaves small gaps between the bars; a true histogram has none, but the counts are the same.","Now try 10-minute bins (starts 0, 10 … 50 and `+10` in the formula) and 30-minute bins (starts 0 and 30, and `+30`). Which width shows the two groups best?"]
      }, write:"What did each bin width show or hide?"},
@@ -1321,12 +1321,12 @@ ICA.addUnit({
     {id:"t3u4-l5-x1", after:0, type:"mcq", q:"Sione’s chart shows that, of five food banks, the one in Eastgate handed out the most parcels every month of 2025. Which main title is best?", options:[
       {t:"Eastgate handed out the most parcels every month in 2025", ok:true, why:"A statement title: it says the point, and the chart supports it. The subtitle can then give “Parcels per month, five food banks, 2025”."},
       {t:"Food bank parcels", why:"A label, not a point. Readers must work out the message themselves."},
-      {t:"This chart shows parcels handed out by five food banks", why:"Wilke advises against starting with “This figure shows”: it describes the chart instead of saying what it shows."},
+      {t:"This chart shows the parcels handed out by five food banks in 2025", why:"Wilke advises against starting with “This figure shows”: it describes the chart instead of saying what it shows."},
       {t:"Eastgate’s food bank is the best run", why:"The chart shows parcels handed out, not how well a food bank is run. A statement title must be supported by the data."}
     ]},
     {id:"t3u4-l5-x6", after:0, type:"mcq", q:"Hana’s chart shows that towns with more cycle lanes also have fewer car journeys per person. Her draft title is “Cycle lanes cut car use”. What’s the problem?", options:[
       {t:"It claims cause, but the chart shows only that the two go together", ok:true, why:"A title like “Towns with more cycle lanes have fewer car journeys” is supported. A claim of cause needs more evidence, such as a before-and-after study."},
-      {t:"Titles should never contain a claim about what the data show", why:"Statement titles are recommended. The claim just has to be one the chart supports."},
+      {t:"Titles should never contain any claim about what the data in the chart show", why:"Statement titles are recommended. The claim just has to be one the chart supports."},
       {t:"The title is too short", why:"Short is good. The issue is that it claims cause."},
       {t:"It should start with “This chart shows”", why:"Wilke advises against that opening."}
     ]},
@@ -1852,7 +1852,7 @@ ICA.addUnit({
      {t:"Sorted from largest to smallest donation", ok:true, why:"Charities have no natural order, so sorting by value shows the ranking at a glance (Wilke’s advice for unordered categories)."},
      {t:"Alphabetical by charity name", why:"Alphabetical order makes a jagged skyline that hides the ranking."},
      {t:"In the order the data were typed in", why:"Entry order is arbitrary and tells the reader nothing."},
-     {t:"Random, so no charity seems favored", why:"Sorting by value isn’t favoritism. It is what makes comparison easy."}
+     {t:"In random order, so that no charity seems to be favored", why:"Sorting by value isn’t favoritism. It is what makes comparison easy."}
    ]},
    {id:"t3u4-q03", lesson:"t3u4-l1", level:2, q:"Months of rainfall are shown as bars. Should the bars be sorted from wettest to driest?", options:[
      {t:"No: months have a natural order, so keep it", ok:true, why:"Keep them January to December. Ordered categories keep their order; sorting by value would scramble the seasonal pattern."},
@@ -1869,14 +1869,14 @@ ICA.addUnit({
    {id:"t3u4-q42", lesson:"t3u4-l1", level:1, q:"A table of club members has a column of postal codes, such as 10115 and 20095. What kind of data is it?", options:[
      {t:"Categorical: the codes are labels, not amounts", ok:true, why:"Adding or averaging two postal codes means nothing. They name places, so treat them as categories."},
      {t:"Quantitative, because they are numbers", why:"Being written in digits isn’t enough. Quantitative data are amounts you can do arithmetic with."},
-     {t:"Ordered, because 10115 comes before 20095", why:"The codes can be sorted, but a bigger code isn’t “more” of anything."},
+     {t:"Ordered, because 10115 comes before 20095 in every list", why:"The codes can be sorted, but a bigger code isn’t “more” of anything."},
      {t:"It isn’t data, because it has no unit", why:"Labels are data too. They are categorical data."}
    ]},
    {id:"t3u4-q43", lesson:"t3u4-l1", level:3, q:"A shop wants one chart that shows, for each of five months, its total sales and how much came from online and from in-store. Readers care most about the totals. Which design fits best?", options:[
      {t:"Stacked bars: one bar per month, with online and in-store stacked", ok:true, why:"When the totals matter most, stacked bars work: every total is read from the baseline. The top part is harder to compare, which is acceptable here."},
      {t:"A pie chart for each month", why:"Five pies are hard to compare with each other, and pies don’t show totals well."},
      {t:"Grouped bars only, with no totals", why:"Grouped bars compare the parts, but readers would have to add them up in their heads to see the totals."},
-     {t:"A line joining the online and in-store values", why:"Online and in-store are two categories, not points in time, so a line between them invents a trend."}
+     {t:"A line chart that joins the online and in-store values month by month", why:"Online and in-store are two categories, not points in time, so a line between them invents a trend."}
    ]},
    /* ---- Lesson 2 · Parts of a whole ---- */
    {id:"t3u4-q05", lesson:"t3u4-l6", level:3, q:"Ana’s team survey asked “Which of these tools do you use? (check all that apply)”. The answers add up to 230%. A colleague suggests a pie chart. What should Ana say?", options:[
@@ -1920,7 +1920,7 @@ ICA.addUnit({
      {t:"It may hide or invent features, such as merging two groups into one hump", ok:true, why:"Wilke: always explore several bin widths. Too wide hides features; too narrow makes noise look like features."},
      {t:"Histograms can’t be made with default settings", why:"They can; the defaults just aren’t guaranteed to suit your data."},
      {t:"The bars won’t start at zero", why:"Histogram bars count values from zero whatever the bin width."},
-     {t:"There is no risk: defaults are calculated from the data", why:"Default rules are general. They don’t know which features matter in your data."}
+     {t:"There is no risk: the default width is always calculated from the data itself", why:"Default rules are general. They don’t know which features matter in your data."}
    ]},
    {id:"t3u4-q48", lesson:"t3u4-l7", level:1, q:"In a histogram, what is a bin?", options:[
      {t:"One range of values, such as 10 to under 20, whose count becomes one bar", ok:true, why:"The number line is split into equal ranges, and each bar shows how many values fall into its range."},
@@ -1981,7 +1981,7 @@ ICA.addUnit({
      {t:"Towns with more parks tend to have fewer hospital visits per person", ok:true, why:"That describes what the dots show: the two go together. It doesn’t claim that parks cause the difference."},
      {t:"Building parks reduces hospital visits", why:"That is a claim about cause. Something else, such as income, might drive both."},
      {t:"Parks and hospital visits are unrelated", why:"The dots show a pattern, so they are related in this data."},
-     {t:"Nothing, because scatterplots can’t show relationships", why:"Showing whether two quantities go together is exactly what scatterplots are for."}
+     {t:"Nothing, because a scatterplot can’t show any relationship between two variables", why:"Showing whether two quantities go together is exactly what scatterplots are for."}
    ]},
    {id:"t3u4-q55", lesson:"t3u4-l8", level:2, q:"Tomás’s app recommends a line chart for his table of five product names and their sales. What should he do?", options:[
      {t:"Use sorted bars instead, because product names have no order", ok:true, why:"The app sees the shape of the table, not the question. A line through unordered products would invent a trend."},
@@ -2066,7 +2066,7 @@ ICA.addUnit({
    /* ---- Lesson 7 · Color with a job ---- */
    {id:"t3u4-q17", lesson:"t3u4-l3", level:1, q:"What kind of palette suits a map of change in population since the last census, where some areas grew and some shrank?", options:[
      {t:"A diverging palette centered on 0% change", ok:true, why:"Values run in two directions from a meaningful middle."},
-     {t:"A qualitative palette of unrelated hues", why:"Qualitative palettes are for unordered groups; they can’t show more or less."},
+     {t:"A qualitative palette of unrelated hues, one for each area", why:"Qualitative palettes are for unordered groups; they can’t show more or less."},
      {t:"A rainbow palette", why:"Rainbows have uneven lightness and no clear middle."},
      {t:"A single color for every area", why:"That would hide the data altogether."}
    ]},
@@ -2074,11 +2074,11 @@ ICA.addUnit({
      {t:"Their lightness changes unevenly, creating false boundaries", ok:true, why:"This also hides real changes. A good sequential scale changes lightness steadily, so differences in color match differences in value."},
      {t:"They use too few colors", why:"They use many; the problem is how lightness changes across them."},
      {t:"They can’t be printed", why:"They can be printed; in grayscale they just make no sense."},
-     {t:"Rainbow colors are not allowed by accessibility rules", why:"No rule bans colors. The problem is the uneven lightness."}
+     {t:"Accessibility rules don’t allow rainbow colors on published charts", why:"No rule bans colors. The problem is the uneven lightness."}
    ]},
    {id:"t3u4-q61", lesson:"t3u4-l3", level:1, q:"In `hsl(30, 80%, 50%)`, what does the `30` set?", options:[
-     {t:"The hue: which color on the color wheel, here an orange", ok:true, why:"The first number is the hue, from 0 to 360 around the wheel. 0 is red and 30 is an orange."},
-     {t:"The lightness", why:"Lightness is the third number, here 50%."},
+     {t:"The hue: an orange on the color wheel", ok:true, why:"The first number is the hue, from 0 to 360 around the wheel. 0 is red and 30 is an orange."},
+     {t:"The lightness: how close the color is to white", why:"Lightness is the third number, here 50%."},
      {t:"The saturation", why:"Saturation is the second number, here 80%."},
      {t:"The size of the bar", why:"`hsl()` only describes a color."}
    ]},
@@ -2086,7 +2086,7 @@ ICA.addUnit({
      {t:"`hsl(150,50%,85%)`, `hsl(150,50%,65%)`, `hsl(150,50%,45%)`", ok:true, why:"One hue, and the lightness falls in steady steps of 20: light to dark reads as low to high."},
      {t:"`hsl(0,60%,60%)`, `hsl(120,60%,60%)`, `hsl(240,60%,60%)`", why:"Three different hues at the same lightness: that is a qualitative palette for unordered groups."},
      {t:"`hsl(0,0%,80%)`, `hsl(0,0%,80%)`, `hsl(20,80%,50%)`", why:"Two grays and one strong color: that is a highlight palette."},
-     {t:"`hsl(60,90%,50%)`, `hsl(200,60%,30%)`, `hsl(100,70%,70%)`", why:"The lightness goes 50, 30, 70: up and down, like a rainbow. It doesn’t read as low to high."}
+     {t:"`hsl(160,90%,50%)`, `hsl(200,60%,30%)`, `hsl(100,70%,70%)`", why:"The lightness goes 50, 30, 70: up and down, like a rainbow. It doesn’t read as low to high."}
    ]},
    {id:"t3u4-q63", lesson:"t3u4-l3", level:2, q:"A diverging scale shows test scores, with its light middle at 63, the average of one class. Readers think the middle means “pass”. What should change?", options:[
      {t:"Put the middle at a value that means something to readers, such as the pass mark, and say what it is", ok:true, why:"A diverging scale draws attention to its middle, so the middle must be meaningful and labeled."},
@@ -2264,7 +2264,7 @@ ICA.addUnit({
    {id:"t3u4-q37", lesson:"t3u4-l12", level:1, q:"According to Wilke’s table rules, how should a column of numbers be aligned?", options:[
      {t:"Right-aligned, with the same number of decimal places", ok:true, why:"Place values line up, making numbers easy to compare."},
      {t:"Centered", why:"Centered numbers don’t line up by place value."},
-     {t:"Left-aligned like text", why:"Left alignment is for text columns."},
+     {t:"Left-aligned like text, so every number starts in the same column", why:"Left alignment is for text columns."},
      {t:"Alternating left and right for variety", why:"Consistency is the point."}
    ]},
    {id:"t3u4-q38", lesson:"t3u4-l12", level:3, q:"Fatima must chart a staff survey containing names and free-text comments. Which approach best protects the data?", options:[
@@ -2274,8 +2274,8 @@ ICA.addUnit({
      {t:"Email the file to a friend with a chart tool", why:"That shares personal data without need or permission."}
    ]},
    {id:"t3u4-q39", lesson:"t3u4-l12", level:2, q:"Before you publish a chart with any free online tool, what should you check?", options:[
-     {t:"What the free plan makes public, what attribution it adds, and which export formats it allows", ok:true, why:"Free plans differ and change. Some make published charts public or add a credit line; some limit exports to images."},
-     {t:"Nothing: free tools are always private", why:"Some free plans make everything you publish public."},
+     {t:"What the free plan makes public, what credit it adds, and its export formats", ok:true, why:"Free plans differ and change. Some make published charts public or add a credit line; some limit exports to images."},
+     {t:"Nothing: free online chart tools always keep your data and your charts private", why:"Some free plans make everything you publish public."},
      {t:"Only the colors of its default theme", why:"Colors matter, but the plan’s terms decide who sees your chart and data."},
      {t:"Whether it works without the internet", why:"Online tools need the internet; the important questions are about privacy, attribution and export."}
    ]},

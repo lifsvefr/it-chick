@@ -60,13 +60,13 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"A. Readers: gym members walking past the door. Task: know when they can use the gym. Change: give the hours themselves (“Open 6 a.m. to 10 p.m. every day”) instead of a rule about “hours of operation.”\n\nB. Readers: new volunteers, before their first day. Task: arrive at 8:30 in closed shoes. Change: put the time and the shoes first; move the history to the end or to a link.\n\nC. Readers: patients, on a phone. Task: arrive 15 minutes early, or cancel. Change: very little. It is short and clear for most readers. Writing “appointment” and “please” in full would help readers in a second language.", label:"Models"},
-      {list:["**A** hides a simple fact behind official words. The reader needs a time, not a reminder that a rule exists.","**B** is in the wrong order for its reader. The history is nice to know; the time and the shoes are need to know.","**C** is close to plain already. Plain language doesn’t mean long. Short abbreviations are fine when every reader knows them, but “Appt” and “Pls” can stop a reader in a second language or a translation app. Lesson 2 says more about this."]}
+      {list:["**A** hides a simple fact behind official words. The reader needs a time, not a reminder that a rule exists.","**B** is in the wrong order for its reader. The history is nice to know, but the time and the shoes are what volunteers need to know.","**C** is close to plain already. Plain language doesn’t mean long. Short abbreviations are fine when every reader knows them, but “Appt” and “Pls” can stop a reader in a second language or a translation app. Lesson 2 says more about this."]}
     ]},
     {h:"Talk to the reader: “you” and “we”", body:[
       "The guidelines say: “Address one person, not a group” (Section II.b) and “Use pronouns to speak directly to readers” (Section III.a.2.ii). In practice, this means **[[direct-address|direct address]]**: call the reader “you,” and call your organization “we.”",
       {table:[["Before","After"],["Applicants are required to submit two photographs.","You must send two photos."],["The Department will notify the applicant of its decision.","We will tell you our decision."],["Residents wishing to park overnight should obtain a permit.","If you want to park overnight, you need a permit."]]},
       "Direct address does three things. It makes sentences shorter. It makes it clear who does what: “you” send, “we” decide. And it makes the reader feel spoken to, not processed.",
-      "Two limits. When a text has several kinds of readers, say who “you” is at the start (“If you are a tenant…”), or use separate sections. And in some formal settings, such as a contract, writers define “you” and “we” once, at the start, so the meaning is exact."
+      "Direct address has two limits. When a text has several kinds of readers, say who “you” is at the start (“If you are a tenant…”), or use separate sections. And in some formal settings, such as a contract, writers define “you” and “we” once, at the start, so the meaning is exact."
     ]},
     {h:"Must, need, can: who must do what", body:[
       "Readers of official writing always want to know one thing: *Do I have to?* Many texts make this hard to see. They use *shall*, *should*, *are required to*, *are expected to* and *may* in one paragraph, with no clear difference between them.",
@@ -122,13 +122,13 @@ ICA.addUnit({
       {t:"Who will read the notice and what they must do after reading it", ok:true, why:"The guidelines start here: identify and write for your audience."},
       {t:"How many words the notice should have", why:"Length follows from the reader and the task, not the other way around."}]},
     {id:"w1u8-l1-x3", after:2, type:"spot", q:"Tap the parts of this letter that are written for the file, not for the reader.", ask:"written for the file", parts:[
-      {t:"Your book was due back on May 3.", flag:false, why:"Specific and direct: the reader’s situation."},
+      {t:"Your book was due back on May 3.", flag:false, why:"It is specific and direct, about the reader’s situation."},
       " ",
-      {t:"Pursuant to the terms and conditions of membership,", flag:true, why:"Official words that add nothing the reader can use."},
+      {t:"Pursuant to the terms and conditions of membership,", flag:true, why:"These official words add nothing the reader can use."},
       " ",
-      {t:"failure to remit payment may result in the suspension of borrowing privileges.", flag:true, why:"Hidden verbs and official words. Plain: “Until you pay, you can’t borrow other books.”"},
+      {t:"failure to remit payment may result in the suspension of borrowing privileges.", flag:true, why:"It uses hidden verbs and official words. A plain version: “Until you pay, you can’t borrow other books.”"},
       " ",
-      {t:"You can pay at any branch or online.", flag:false, why:"A clear choice, spoken to the reader."}]},
+      {t:"You can pay at any branch or online.", flag:false, why:"This is a clear choice, spoken to the reader."}]},
     {id:"w1u8-l1-x4", after:6, type:"match", q:"Match each word with what it tells the reader, as in the GOV.UK guidance.", pairs:[
       ["You must show photo ID.","It is a firm requirement","Must is for rules."],
       ["You need to fill out a form.","It is a step in a process","Need to is for steps."],
@@ -136,15 +136,15 @@ ICA.addUnit({
     {id:"w1u8-l1-x5", after:6, type:"mcq", q:"A gym requires everyone to sign a safety form before their first class. Which sentence says this most clearly?", options:[
       {t:"Members should sign the safety form.", why:"*Should* sounds like advice, so some readers will think it is optional."},
       {t:"Members shall sign the safety form.", why:"*Shall* is old legal style; readers can take it as must, will or should."},
-      {t:"It is expected by the management that the safety form will be signed by all members.", why:"Passive and vague: who signs, and is it required?"},
+      {t:"It is expected by the management that the safety form will be signed by all members.", why:"It is passive and vague. Who signs, and is it required?"},
       {t:"You must sign the safety form before your first class.", ok:true, why:"“You” and “must” make the rule and the person clear."}]},
     {id:"w1u8-l1-x6", after:9, type:"sort", q:"Is each phrase **official style** or an **everyday word**?", buckets:["Official style","Everyday word"], items:[
       {t:"prior to", b:0, why:"Use *before*."},
-      {t:"start", b:1, why:"The everyday word for *commence*."},
+      {t:"start", b:1, why:"This is the everyday word for *commence*."},
       {t:"in lieu of", b:0, why:"Use *instead of*."},
-      {t:"pay", b:1, why:"The everyday word for *remit payment*."},
+      {t:"pay", b:1, why:"This is the everyday word for *remit payment*."},
       {t:"the aforementioned", b:0, why:"Use *this* or *that*, or name the thing again."},
-      {t:"under", b:1, why:"The everyday word for *pursuant to*."}]},
+      {t:"under", b:1, why:"This is the everyday word for *pursuant to*."}]},
     {id:"w1u8-l1-x7", after:9, type:"mcq", q:"A clinic wants its letters in plain language. A nurse worries: “Then we can’t use the word *biopsy*.” What is the best answer?", options:[
       {t:"Keep *biopsy*, and explain it once in everyday words", ok:true, why:"Patients will hear the word again, so it helps to learn it. A short explanation makes it usable."},
       {t:"That’s right: plain language never uses medical words", why:"Plain language keeps terms readers need."},
@@ -153,8 +153,8 @@ ICA.addUnit({
     {id:"w1u8-l1-x8", after:4, type:"order", q:"Put the parts of Ines’s plain library letter in the order she used.", items:[
       {t:"Your book The Garden Year was due back on May 3.", why:"The reader’s situation comes first."},
       {t:"Please return it as soon as you can.", why:"The action comes next."},
-      {t:"The late fee is 25 cents a day, up to $5.", why:"The detail the reader needs to understand the cost."},
-      {t:"You can pay at any branch or online.", why:"How to pay: a choice."},
+      {t:"The late fee is 25 cents a day, up to $5.", why:"This is the detail the reader needs to understand the cost."},
+      {t:"You can pay at any branch or online.", why:"How to pay is a choice."},
       {t:"Until you pay, you can’t borrow other books.", why:"What happens if they don’t pay comes last."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
@@ -184,7 +184,7 @@ ICA.addUnit({
     {h:"Readers you may not picture", body:[
       {lead:"Your reader may be reading in their third language, through a translation app, with a screen reader, or at the end of a 12-hour shift."},
       "When you write, it is easy to picture a reader like you. Real readers are more varied. English is used every day by many people who learned it as a second or third language. Some readers paste your text into a **[[machine-translation|translation app]]**. Some listen to it with a screen reader. Some find reading hard: GOV.UK’s guidance notes that about 1 in 6 adults in England have very poor literacy skills. And almost everyone reads some texts when they are tired, worried or in a hurry.",
-      "The good news: the same choices help all of these readers. Clear dates, common words, one word for one thing and short sentences help a reader in a second language. They also help the translation app, the screen reader and the tired expert.",
+      "The same choices help all of these readers. Clear dates, common words, one word for one thing and short sentences help a reader in a second language. They also help the translation app, the screen reader and the tired expert.",
       {tip:"If English is your second language, you already know which words and phrases slowed you down when you learned. That is useful knowledge for a writer. Clear, simple English is not a weaker English."}
     ]},
     {h:"Dates and times", body:[
@@ -195,12 +195,12 @@ ICA.addUnit({
     ]},
     {h:"Numbers, money and units", body:[
       "Numbers, prices and measurements have traps too. Each row shows a risky version and a clearer one.",
-      {table:[["Risky","Clearer"],["The call is at 3:00.","The call is at 3 p.m. New York time."],["1.500 people (in many European countries, this means one thousand five hundred)","1,500 people, or 1500 people"],["It costs $40.","It costs US$40. (Many countries use the $ sign.)"],["The box weighs 10 pounds.","The box weighs 10 pounds (about 4.5 kg)."]]},
+      {table:[["Risky","Clearer"],["The call is at 3:00.","The call is at 3 p.m. New York time."],["1.500 people (in many European countries, this means one thousand five hundred, and 1,500 means one and a half)","1500 people, with no period or comma"],["It costs $40.","It costs US$40. (Many countries use the $ sign.)"],["The box weighs 10 pounds.","The box weighs 10 pounds (about 4.5 kg)."]]},
       "When you are not sure how your readers write numbers, choose the form that can’t be misread, or give both."
     ]},
     {h:"Idioms, phrasal verbs and jokes", body:[
       "An **[[idiom]]** is a phrase whose meaning is different from its words: *a piece of cake* means *easy*. Idioms are colorful, but a reader who doesn’t know one may read it word by word, and a translation app often does the same.",
-      {table:[["Idiom","Plain version"],["Let’s touch base next week.","Let’s talk next week."],["Can you give me a ballpark figure?","Can you give me a rough estimate?"],["We need all hands on deck.","We need everyone to help."],["Let’s take this offline.","Let’s discuss this later, just the two of us."],["She hit the ground running.","She started work quickly and well."]]},
+      {table:[["Idiom","Plain version"],["Let’s touch base next week.","Let’s talk next week."],["Can you give me a ballpark figure?","Can you give me a rough estimate?"],["We need all hands on deck.","We need everyone to help."],["Let’s take this offline.","Let’s discuss this after the meeting."],["She hit the ground running.","She started work quickly and well."]]},
       "Many idioms come from sports or from one country’s culture: *a home run*, *drop the ball*, *a sticky wicket*. Readers from other places may never have heard them.",
       "**Phrasal verbs** (a verb plus a small word, such as *put off* or *pick up*) are a special case. They are short and common, so plain-language guides don’t ban them. But many have several meanings. *Put off* can mean *delay* or *make someone dislike something*. *Pick up* has many more. When a phrasal verb could be read two ways, choose a one-word verb that is just as common: *delay*, *collect*, *find*. Keep the clear, fixed ones, such as *log in*, *sign up* and *fill out*. They are often the exact words on the button or the form.",
       "Jokes, sarcasm and wordplay rarely survive translation. In a message to readers you don’t know well, keep the warmth and lose the joke."
@@ -222,11 +222,11 @@ ICA.addUnit({
       {h:"Abbreviations, slashes and double negatives"},
       "**[[abbreviation|Abbreviations]]**: the guidelines say “Minimize abbreviations” (Section III.a.2.iii). Write a term in full the first time, with the short form after it in parentheses: “personal identification number (PIN).” If you use a term only once or twice, don’t abbreviate it at all. Very common ones (*a.m.*, *US*, *PDF*) are fine.",
       "**Slashes**: “Don’t use slashes” (Section III.a.3.vi). *Students/staff* could mean *students and staff*, *students or staff*, or *students who are also staff*. Write what you mean.",
-      "**[[double-negative|Double negatives]]**: the guidelines also say “Avoid double negatives and exceptions to exceptions” (Section III.b.3). “Visitors may not enter unless they have not been asked to wait” makes readers stop and count the *nots*. Rewrite it as a positive: “Visitors can enter when staff call them.”"
+      "**[[double-negative|Double negatives]]**: the guidelines also say “Avoid double negatives and exceptions to exceptions” (Section III.b.3). “Visitors may not enter unless they have not been asked to wait” makes readers stop and count the *nots*. Rewrite it with one simple condition: “Visitors can enter unless staff have asked them to wait.”"
     ]},
     {h:"Writing for translation apps", body:[
       "Many readers paste English text into a translation app. These tools are good and getting better, but they work best on clear input. The same habits help:",
-      {list:["**Short sentences with one idea each.** A long sentence with several clauses gives the app more ways to go wrong.","**Full sentences.** Notes such as “Room 4, ASAP, bring ID” lose their meaning more easily than “Please come to Room 4 as soon as you can. Bring your ID.”","**Keep small words that show structure.** “Make sure *that* the door is locked” can be easier for an app than “Make sure the door is locked,” because *that* shows where the second part starts.","**Clear pronouns.** “Put the cover on the box and close it”: close the cover or the box? Name the thing.","**One word for one thing**, no idioms and no wordplay."]},
+      {list:["**Short sentences with one idea each.** A long sentence with several clauses gives the app more ways to go wrong.","**Full sentences.** Notes such as “Room 4, ASAP, bring ID” lose their meaning more easily than “Please come to Room 4 as soon as you can. Bring your ID.”","**Keep small words that show structure.** “Make sure *that* the door is locked” can be easier for an app than “Make sure the door is locked,” because *that* shows where the second part starts.","**Clear pronouns.** “Put the cover on the box and close it”: close the cover or the box? Name the thing.","**One word for one thing.** Avoid idioms and wordplay too."]},
       "Some industries go further and use a **[[controlled-language|controlled language]]**: a fixed list of approved words, each with one meaning, and rules for sentence length. The best-known example is Simplified Technical English (ASD-STE100), first developed for aircraft maintenance manuals. You don’t need a controlled language for an email. Its main idea, one word with one meaning, works everywhere.",
       {tip:"A rough check: translate your text into another language with an app, then translate it back into English. If the meaning changed, look at that sentence again. This catches some problems, not all of them, and you should not paste private or confidential text into an online tool."}
     ]},
@@ -236,7 +236,7 @@ ICA.addUnit({
       {lab:"write", tool:"draft", task:"w1u8-l2-s2", start:"email-idioms", textLabel:"Your brief", words:[50,130], t:"Your turn 2: an email for every reader",
        prompt:"Rewrite the clean-up email so every volunteer reads it the same way, including readers in a second language and readers using a translation app. Keep it friendly. Use only the facts in the brief.",
        text:"**An email for every reader.**\n\nSam organizes a park clean-up. The volunteers come from many countries. Some read English as a second or third language, and several use a translation app. The lab opens Sam’s email.\n\n**The facts:** the clean-up is on Saturday, May 8, even if it rains. It starts at 9 a.m. at the north gate of Lakeview Park. Volunteers should bring gloves and water. If they can’t come, they should tell Sam by Thursday, May 6, so Sam can plan food for the barbecue lunch after the clean-up.\n\n**Your job:** rewrite the email. Keep the friendly tone. Remove every idiom, every unclear abbreviation and the slash, and write the date and time so no one can misread them.\n\nThe lab’s **Check** tool can’t see idioms, number dates or slashes, so use the rubric for those.",
-       rubric:["The date has the month as a word, and the start time has a.m. or p.m.","The place is named exactly, not “the usual spot”","I replaced every idiom (heads-up, kick off, all hands on deck, ballpark, piece of cake, pitches in)","No unclear abbreviations (ASAP, poss, BBQ) and no slash","The email is still friendly, and every fact from the brief is there"]},
+       rubric:["The date has the month as a word, and the start time has a.m. or p.m.","The place is named exactly, not “the usual spot”","I replaced every idiom (heads-up, kick off, all hands on deck, ballpark, piece of cake, pitches in)","I removed the unclear abbreviations (ASAP, poss, BBQ) and the slash","The email is still friendly, and every fact from the brief is there"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -245,7 +245,7 @@ ICA.addUnit({
     ]},
     {h:"Every reader: links, color and position", body:[
       "Some readers use a screen reader, which reads the text aloud. Some can’t see colors the way you do. Some read on a small screen where your layout looks different. Three habits help them all.",
-      {list:["**Links that say where they go.** A screen reader can list all the links on a page. A list of “click here, click here, read more” tells the user nothing. Write “Read the parking rules,” not “Click here for the parking rules.”","**Not only color.** “The required fields are in red” doesn’t help a reader who can’t tell red from green. Add a word or a mark: “Required fields are marked *required*.”","**Not only position or shape.** “Press the button on the right” fails when a phone puts the button below. Use the button’s label: “Press **Send**.”"]},
+      {list:["**Links that say where they go.** A screen reader can list all the links on a page. A list of “click here, click here, read more” tells the user nothing. Write “Read the parking rules,” not “Click here for the parking rules.”","**Don’t rely on color alone.** “The required fields are in red” doesn’t help a reader who can’t tell red from green. Add a word or a mark: “Required fields are marked *required*.”","**Don’t rely on position or shape alone.** “Press the button on the right” fails when a phone puts the button below. Use the button’s label: “Press **Send**.”"]},
       "For pictures, write a short text description, the **[[alt-text|alt text]]**, so the picture’s message reaches readers who can’t see it. Unit 11 covers alt text and writing for screens in more detail, and {{accessibility-in-practice}} covers accessible design."
     ]},
     {h:"Fix a club notice", body:[
@@ -278,7 +278,7 @@ ICA.addUnit({
       ["Let’s touch base on Monday.","Let’s talk on Monday.","*Touch base* comes from baseball; the meaning is simply to talk."],
       ["Give me a ballpark figure.","Give me a rough estimate.","*Ballpark* means rough, not exact."],
       ["It was a piece of cake.","It was easy.","The idiom has nothing to do with cake."],
-      ["We need all hands on deck.","We need everyone to help.","A ship idiom: every person is needed."]]},
+      ["We need all hands on deck.","We need everyone to help.","It is a ship idiom that means every person is needed."]]},
     {id:"w1u8-l2-x4", after:3, type:"mcq", q:"Which phrasal verb is most likely to confuse a reader in a second language or a translation app?", options:[
       {t:"“Log in with your email address.”", why:"*Log in* is fixed and clear, and it matches the word on the screen."},
       {t:"“Sign up for the newsletter.”", why:"*Sign up* is common and has one clear meaning here."},
@@ -288,11 +288,11 @@ ICA.addUnit({
       "Please complete the ",
       {t:"application", flag:false, why:"This is the first name for it. Keep this one and use it every time."},
       " by Friday. If the ",
-      {t:"form", flag:true, why:"A second name for the application. Is it the same thing?"},
+      {t:"form", flag:true, why:"This is a second name for the application. Is it the same thing?"},
       " is late, the ",
-      {t:"paperwork", flag:true, why:"A third name. A reader may wonder if this is something else."},
+      {t:"paperwork", flag:true, why:"This is a third name, so a reader may wonder if it is something else."},
       " goes to the back of the line. Send it to the ",
-      {t:"office", flag:false, why:"A different thing, so a different word is right."},
+      {t:"office", flag:false, why:"The office is a different thing, so a different word is right."},
       "."]},
     {id:"w1u8-l2-x6", after:6, type:"mcq", q:"A sign says: “Staff/visitors must sign in.” What is the problem with the slash?", options:[
       {t:"Slashes are always grammatically wrong, so they should never appear in any kind of writing", why:"Slashes have uses, such as in web addresses. The problem here is meaning."},
@@ -360,9 +360,9 @@ ICA.addUnit({
       {list:["**A title that names the task**, often “How to…” Readers check that they have the right page.","**Before you start:** one line on what the steps do and how long they take, and a list of what the reader needs. Nobody wants to find out at step 6 that they need a screwdriver.","**Numbered steps**, one action each.","**The result:** “Your laptop screen now shows on the wall.” Without it, readers don’t know if they are finished.","**If something goes wrong:** the common problems and their fixes. Short tasks may need only one line."]}
     ]},
     {h:"Writing each step", body:[
-      "Start each step with a verb in the **[[imperative-mood|imperative]]**, the form for giving instructions: *Press*, *Open*, *Pour*. Not “You should press” or “The user presses.” The imperative is not rude in instructions; it is the normal, expected form, and it is the shortest.",
+      "Start each step with a verb in the **[[imperative-mood|imperative]]**, the form for giving instructions: *Press*, *Open*, *Pour*. Don’t write “You should press” or “The user presses.” The imperative is not rude in instructions; it is the normal, expected form, and it is the shortest.",
       {fig:'<svg viewBox="0 0 340 160"><rect class="d-panel" x="6" y="10" width="128" height="52" rx="8" stroke-width="2"/><text x="70" y="32" text-anchor="middle">If the light</text><text x="70" y="50" text-anchor="middle">is red,</text><rect class="d-gold" x="140" y="10" width="76" height="52" rx="8" stroke-width="2"/><text x="178" y="41" text-anchor="middle" font-weight="bold">press</text><rect class="d-panel" x="222" y="10" width="112" height="52" rx="8" stroke-width="2"/><text x="278" y="41" text-anchor="middle">Reset.</text><text class="s" x="70" y="80" text-anchor="middle">condition first</text><text class="s" x="178" y="80" text-anchor="middle">verb</text><text class="s" x="278" y="80" text-anchor="middle">exact label</text><rect class="d-sage" x="40" y="98" width="260" height="40" rx="8" stroke-width="2"/><text x="170" y="123" text-anchor="middle">The light turns green.</text><text class="s" x="170" y="154" text-anchor="middle">the result: what the reader sees next</text></svg>', alt:"A step split into parts. First box: If the light is red, labeled condition first. Second box: press, labeled verb. Third box: Reset, labeled exact label. Below: The light turns green, labeled the result, what the reader sees next.", cap:"One step: the condition, the action, then the result."},
-      "Two small rules. Use numbers, not bullets, so readers can say “I’m stuck at step 4.” And put the names of buttons and menus in **bold**, spelled exactly as they appear, so the reader can match text to screen."
+      "Follow two small rules. Use numbers, not bullets, so readers can say “I’m stuck at step 4.” And put the names of buttons and menus in **bold**, spelled exactly as they appear, so the reader can match text to screen."
     ]},
     {h:"Five habits for steps", body:[
       {table:[["Habit","Before","After"],["One action per step","Open the lid, remove the filter and rinse it.","1. Open the lid. 2. Remove the filter. 3. Rinse it under warm water."],["Condition first","Press Reset if the light is red.","If the light is red, press Reset."],["Place first","Press the small button on the back.","On the back, press the small button."],["Exact names","Go to the settings for the screen.","Tap **Settings**, then **Display**."],["Say the result","Press Start.","Press **Start**. The machine beeps twice."]]},
@@ -375,8 +375,8 @@ ICA.addUnit({
       "Models are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. Press **Power**. The display lights up.\n\n2. Open the water tank.\n3. Fill it to the MAX line.\n4. Put the tank back and close the lid.\n\n5. If the orange light is on, press **Clean**.\n\n6. Put a cup under the spout.\n7. Press the large **Brew** button.\n\n8. To change the strength, press **Menu**, then **Strength**.", label:"Models (the labels are examples; use the machine’s real ones)"},
-      {list:["**Step 1** starts with the verb, and adds a result.","**Step 2** became three steps: open, fill, put back. Each one is a single action.","**The condition** (“if the orange light is on”) now comes first, so the reader checks before acting.","**The cup** was a warning in parentheses after the action. It is now its own step, before the action. A reader who has already pressed the button can’t go back.","**“The strength thing”** became exact menu names. If you don’t know the real labels, check the machine; don’t guess."]}
+      {ex:"1. Press **Power**. The display lights up.\n\n2. Open the water tank.\n3. Fill it to the MAX line.\n4. Put the tank back.\n5. Close the lid.\n\n6. If the orange light is on, press **Clean**.\n\n7. Put a cup under the spout.\n8. Press the large **Brew** button.\n\n9. To change the strength, press **Menu**, then **Strength**.", label:"Models (the labels are examples; use the machine’s real ones)"},
+      {list:["**Step 1** starts with the verb, and adds a result.","**Step 2** became four steps: open the tank, fill it, put it back and close the lid. Each one is a single action.","**The condition** (“if the orange light is on”) now comes first, so the reader checks before acting.","**The cup** was a warning in parentheses after the action. It is now its own step, before the action. A reader who has already pressed the button can’t go back.","**“The strength thing”** became exact menu names. If you don’t know the real labels, check the machine; don’t guess."]}
     ]},
     {h:"Long procedures and choices", body:[
       "Long lists of steps are hard to follow. Readers lose their place, and a mistake at step 4 may only show at step 19. When a procedure has more than about ten steps, split it into parts with headings: “Part 1: Set up the account,” “Part 2: Add your first item.” Each part ends at a point where the reader can stop and check.",
@@ -409,7 +409,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"# How to cook white rice in a pot\n\nThese steps make about 3 bowls of rice in 30 minutes. You need 1 cup of long-grain white rice, 1½ cups of water, a pot with a lid and a fork.\n\n1. Put the rice in a bowl and cover it with cold water.\n2. Stir the rice with your hand, then pour the water away. Repeat until the water is almost clear.\n3. Put the rice and 1½ cups of fresh water in the pot.\n4. Heat the pot on high until the water boils.\n5. Turn the heat to low and put the lid on.\n6. Cook for 15 minutes. Don’t lift the lid: the steam cooks the rice.\n7. Turn off the heat. Leave the lid on for 10 more minutes.\n8. Take off the lid and stir the rice gently with a fork.\n\nThe rice is ready when it is soft and the water is gone. If there is still water in the pot, cook it on low for 3 more minutes.\n\nOther kinds of rice need different amounts of water. Check the package.", label:"A model how-to"},
-      {list:["**The title and the first line** tell readers they have the right page, how long it takes and what to get ready.","**Every step starts with a verb** and has one action. Step 2 has two actions, but they are done together and repeated as one.","**Step 6 explains why** in a few words. A short reason helps readers follow a rule that feels strange.","**The end says what success looks like** and gives one fix. The last line is honest about a limit of the instructions."]},
+      {list:["**The title and the first line** tell readers they have the right page, how long it takes and what to get ready.","**Every step starts with a verb** and has one action. Step 2 has two actions, but they are done together and repeated as one.","**Steps 2 and 4 say what to look for** (clear water, boiling water), so the reader knows when to go on.","**Step 6 explains why** in a few words. A short reason helps readers follow a rule that feels strange.","**The end says what success looks like** and gives one fix. The last line is honest about a limit of the instructions."]},
       "Did you use **Read aloud** in the lab? Instructions that sound clear when heard are usually clear when read."
     ]},
     {h:"When something goes wrong", body:[
@@ -448,26 +448,26 @@ ICA.addUnit({
     {id:"w1u8-l3-x3", after:2, type:"order", q:"Put the parts of a how-to in the order the reader needs them.", items:[
       {t:"A title that names the task", why:"Readers check they have the right page."},
       {t:"What the steps do and what you need", why:"Readers get ready before they start."},
-      {t:"Numbered steps", why:"The task itself."},
+      {t:"Numbered steps", why:"This is the task itself."},
       {t:"The result: what success looks like", why:"Readers learn that they are finished."},
       {t:"What to do if something goes wrong", why:"Help for readers who didn’t succeed comes last."}]},
     {id:"w1u8-l3-x4", after:4, type:"mcq", q:"Which step is written best?", options:[
-      {t:"The user should then press the green button.", why:"Wordy, and it talks about “the user” instead of to the reader."},
-      {t:"Press **Start**. The light turns green.", ok:true, why:"A verb first, the exact label, and the result."},
+      {t:"The user should then press the green button.", why:"It is wordy, and it talks about “the user” instead of to the reader."},
+      {t:"Press **Start**. The light turns green.", ok:true, why:"It has a verb first, the exact label, and the result."},
       {t:"Pressing the green button is the next thing that needs to happen.", why:"The action is hidden in a noun phrase."},
       {t:"You might want to press the green button now.", why:"It sounds optional. If the step is needed, say so."}]},
     {id:"w1u8-l3-x5", after:4, type:"spot", q:"Tap the steps that break a habit from this lesson.", ask:"needs fixing", parts:[
-      {t:"1. Open the app.", flag:false, why:"One action, starting with a verb."},
+      {t:"1. Open the app.", flag:false, why:"It has one action, and it starts with a verb."},
       " ",
-      {t:"2. Tap Settings, choose Profile, change your photo and save it.", flag:true, why:"Four actions in one step. Split it."},
+      {t:"2. Tap Settings, choose Profile, change your photo and save it.", flag:true, why:"This step has four actions. Split it."},
       " ",
       {t:"3. Tap Save if you changed your email address.", flag:true, why:"The condition comes after the action. Write: “If you changed your email address, tap Save.”"},
       " ",
-      {t:"4. Tap Done. A green check mark appears.", flag:false, why:"An action and its result."}]},
+      {t:"4. Tap Done. A green check mark appears.", flag:false, why:"It gives one action and its result."}]},
     {id:"w1u8-l3-x6", after:4, type:"mcq", q:"Why should button names in instructions be spelled exactly as they appear, often in bold?", options:[
       {t:"So readers can match the text with the words on the screen", ok:true, why:"Readers look for the same word. A different word makes them stop and guess."},
       {t:"Because bold text is easier to translate", why:"Bold doesn’t help translation. The point is matching text to the screen."},
-      {t:"So the instructions look more technical", why:"Exact names help readers, not looks."},
+      {t:"So the instructions look more technical", why:"Exact names are there to help readers, not to look technical."},
       {t:"Because every word in a step should be bold, so that readers see all of it", why:"Only the names readers must find are bold; bolding everything means nothing stands out."}]},
     {id:"w1u8-l3-x7", after:7, type:"mcq", q:"Pavel’s instructions for setting up a new laptop have 26 steps in one list. Readers get lost. What is the best fix?", options:[
       {t:"Cut the instructions to 10 steps by leaving out the steps that experienced users don’t need", why:"Readers still need every step; cutting them causes new problems."},
@@ -480,16 +480,16 @@ ICA.addUnit({
       {t:"Just before the step it applies to", ok:true, why:"The reader sees the warning before acting."},
       {t:"In small print at the bottom of the page", why:"Warnings need to stand out, not hide."}]},
     {id:"w1u8-l3-x9", after:8, type:"match", q:"Match each signal word with its usual meaning in product manuals.", pairs:[
-      ["DANGER","Will cause death or serious injury if not avoided","The most serious level."],
-      ["WARNING","Could cause death or serious injury","Serious, but not certain."],
-      ["CAUTION","Could cause minor or moderate injury","A lower risk to people."],
-      ["NOTICE","Important, but not related to personal injury, for example damage to equipment","Not used for risks to people."]]},
+      ["DANGER","Will cause death or serious injury if not avoided","It is the most serious level."],
+      ["WARNING","Could cause death or serious injury","The harm is serious, but not certain."],
+      ["CAUTION","Could cause minor or moderate injury","This is a lower risk to people."],
+      ["NOTICE","Important, but not related to personal injury, for example damage to equipment","It is not used for risks to people."]]},
     {id:"w1u8-l3-x10", after:12, type:"sort", q:"Is each line written the way a reader would describe the problem, or in technical words the reader may not use?", buckets:["Reader’s words","Technical words"], items:[
       {t:"No water comes out", b:0, why:"This is what the reader sees."},
       {t:"Water flow failure", b:1, why:"A reader is unlikely to look for these words."},
-      {t:"The screen stays black", b:0, why:"Exactly what the reader notices."},
-      {t:"Display initialization error", b:1, why:"Technical; write what the reader sees instead."},
-      {t:"The remote does nothing", b:0, why:"The reader’s description of the problem."}]}
+      {t:"The screen stays black", b:0, why:"This is exactly what the reader notices."},
+      {t:"Display initialization error", b:1, why:"It is technical; write what the reader sees instead."},
+      {t:"The remote does nothing", b:0, why:"This is the reader’s description of the problem."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -586,39 +586,39 @@ ICA.addUnit({
       {t:"Marital status", ok:true, why:"A book club has no use for it. Asking costs time and feels private."},
       {t:"Book genres", why:"This helps the club choose books, so it has a purpose."}]},
     {id:"w1u8-l4-x2", after:1, type:"mcq", q:"A sports club must check that players are at least 16. Which form question is best?", options:[
-      {t:"DOB (MM/DD/YYYY):", why:"A code, a strict format and more information than the club needs."},
+      {t:"DOB (MM/DD/YYYY):", why:"It uses a code and a strict format, and it asks for more information than the club needs."},
       {t:"Please state your exact date of birth for our records.", why:"The club only needs to know about the age limit."},
       {t:"Are you 16 or older? (Yes / No)", ok:true, why:"It asks for exactly what the club needs, in plain words."},
-      {t:"Age/DOB:", why:"A slash and a code: two questions in one, neither of them clear."}]},
+      {t:"Age/DOB:", why:"It uses a slash and a code. It asks two questions in one, and neither is clear."}]},
     {id:"w1u8-l4-x3", after:1, type:"sort", q:"A swimming class for children collects information from parents. Does the class **need** each item, or should it **cut** it?", buckets:["Needs it","Cut it"], items:[
       {t:"The child’s name", b:0, why:"Teachers need to know who is in the class."},
-      {t:"A parent’s phone number for emergencies", b:0, why:"A clear safety reason."},
+      {t:"A parent’s phone number for emergencies", b:0, why:"This is a clear safety reason."},
       {t:"Whether the child can already swim", b:0, why:"It decides which group the child joins."},
       {t:"The parent’s job", b:1, why:"It has nothing to do with the class."},
-      {t:"The family’s income", b:1, why:"Not needed for a class, and very private. (A class with reduced fees could ask a simple yes/no question and say why.)"}]},
+      {t:"The family’s income", b:1, why:"A class doesn’t need it, and it is very private. (A class with reduced fees could ask a simple yes-or-no question and say why.)"}]},
     {id:"w1u8-l4-x4", after:2, type:"mcq", q:"A reader types a date in the wrong format. Which error message helps most?", options:[
       {t:"Invalid date.", why:"It says something is wrong but not how to fix it."},
-      {t:"Error 17: date format mismatch.", why:"A code and technical words."},
+      {t:"Error 17: date format mismatch.", why:"It gives a code and technical words, but no fix."},
       {t:"You made a mistake. Please try again.", why:"It blames the reader and doesn’t say what to change."},
       {t:"Enter the date like this: June 15, 2027.", ok:true, why:"It starts with a verb and shows the format with an example."}]},
     {id:"w1u8-l4-x5", after:5, type:"mcq", q:"Which sign gives a positive instruction?", options:[
       {t:"Do not park here.", why:"It says only what not to do. Where should drivers go?"},
       {t:"Please park in the lot behind the building.", ok:true, why:"It tells drivers what to do instead."},
-      {t:"Parking here is not permitted at any time.", why:"Still only what not to do, in more words."},
-      {t:"No parking.", why:"Short and common, but it gives no alternative."}]},
+      {t:"Parking here is not permitted at any time.", why:"It still says only what not to do, in more words."},
+      {t:"No parking.", why:"It is short and common, but it gives no alternative."}]},
     {id:"w1u8-l4-x6", after:5, type:"order", q:"Put the parts of this notice in the order from the lesson.", items:[
       {t:"Water off on Tuesday", why:"The title says what is happening."},
-      {t:"Tuesday, March 9, from 9 a.m. to 1 p.m.", why:"When, as exactly as possible."},
-      {t:"A broken pipe is being repaired.", why:"The reason, in a few words."},
+      {t:"Tuesday, March 9, from 9 a.m. to 1 p.m.", why:"This says when, as exactly as possible."},
+      {t:"A broken pipe is being repaired.", why:"This gives the reason in a few words."},
       {t:"Need water for medical reasons? Call the office at 555-0131.", why:"Help for people who can’t simply wait."}]},
     {id:"w1u8-l4-x7", after:5, type:"spot", q:"Tap the parts of this notice that need fixing.", ask:"needs fixing", parts:[
-      {t:"NOTICE", flag:true, why:"A title that says nothing. Use the action: “Gym closed Saturday.”"},
+      {t:"NOTICE", flag:true, why:"This title says nothing. Use the action: “Gym closed Saturday.”"},
       " ",
-      {t:"The gym will be closed on Saturday, May 15.", flag:false, why:"Clear news and an exact date."},
+      {t:"The gym will be closed on Saturday, May 15.", flag:false, why:"This gives clear news and an exact date."},
       " ",
-      {t:"Do not come to the gym.", flag:true, why:"Only what not to do. Say what members can do instead, for example “The pool is open as usual.”"},
+      {t:"Do not come to the gym.", flag:true, why:"This says only what not to do. Say what members can do instead, for example “The pool is open as usual.”"},
       " ",
-      {t:"The floor is being replaced.", flag:false, why:"A short reason."}]},
+      {t:"The floor is being replaced.", flag:false, why:"This is a short reason."}]},
     {id:"w1u8-l4-x8", after:8, type:"mcq", q:"A letter tells someone that their request for a later payment date was refused. What should come first?", options:[
       {t:"The decision, perhaps after one short line of thanks", ok:true, why:"The reader learns at once where they stand."},
       {t:"The phone number for questions", why:"Help is useful, but the reader first needs to know the decision."},
@@ -647,7 +647,7 @@ ICA.addUnit({
       {lead:"You can’t read your own writing as a stranger. A tester can."},
       "When you read your own text, you already know what it means, so you can’t see where it is unclear. Lesson 3 called this the curse of knowledge. The only way around it is to give the text to someone who doesn’t know what you meant, and watch what happens.",
       "The *Federal Plain Language Guidelines* end with a section called “Test” (Section V). It describes three ways to test: **paraphrase testing**, **usability testing** and **controlled comparative studies**. It also gives examples of testing that worked, from the Veterans Benefits Administration and the National Cancer Institute. Digital.gov’s newer guides also end with a guide on testing for understanding.",
-      "Testing sounds like something for big organizations, but the simplest tests need one reader, ten minutes and a pen. This lesson shows how."
+      "Testing sounds like something for big organizations, but the simplest tests need only one reader and a pen. This lesson shows how."
     ]},
     {h:"Readability scores: a rough flag", body:[
       "In Unit 2 you met the **[[readability-formula|readability formula]]**, such as Flesch–Kincaid. It gives a grade level from two numbers: average sentence length and average word length (in syllables). The Writing Lab shows an estimate like this.",
@@ -656,7 +656,7 @@ ICA.addUnit({
       {ex:"Turn off the power. Wait. Open the cover. Pull the tab. Close it.", label:"A very low score, but unclear"},
       {ex:"Turn off the power and wait until the fan stops. Then open the cover, pull the green tab toward you, and close the cover.", label:"A higher score, but clearer"},
       "The first version gets a very easy score because its sentences and words are short. But wait for what? Which tab? Close what? The second version is longer and scores harder, but a reader can follow it.",
-      "So use a readability score as a rough flag: if it is very high, look for long sentences and long words. Never cut a text just to lower the score. Shortening can remove the words that make it clear, such as *because*, *until* and the names of things."
+      "So use a readability score as a rough flag: if the grade is very high, look for long sentences and long words. Never cut a text just to lower the score. Shortening can remove the words that make it clear, such as *because*, *until* and the names of things."
     ]},
     {h:"Paraphrase testing", body:[
       "In a **[[paraphrase-testing|paraphrase test]]**, a reader reads part of your text, then tells you in their own words what it means and what they would do. You compare their words with what you meant.",
@@ -683,11 +683,11 @@ ICA.addUnit({
     ]},
     {h:"From test to fix", body:[
       "Each kind of problem has a usual fix. Most of them come from earlier lessons in this unit.",
-      {table:[["What you saw","A likely fix"],["The reader skipped or missed a step","Split the step; one action per step; number it"],["The reader asked, “Where is it?”","Add the place first: “On the back, press…”"],["The reader did something, then read the warning","Move the warning before the step"],["The reader misread a word or a date","Use a plainer word, define it once, write the month as a word"],["The reader asked, “Do I have to?”","Use must, need to or can"],["The reader finished but wasn’t sure","Add the result: what success looks like"]]},
+      {table:[["What you saw","A likely fix"],["The reader skipped or missed a step","Split the step so each step has one action, and number every step"],["The reader asked, “Where is it?”","Add the place first: “On the back, press…”"],["The reader did something, then read the warning","Move the warning before the step"],["The reader misread a word or a date","Use a plainer word or define it once, and write the month as a word"],["The reader asked, “Do I have to?”","Use must, need to or can"],["The reader finished but wasn’t sure","Add the result: what success looks like"]]},
       "After you fix the text, test it again with a new reader. A reader who has already seen the text can’t test it a second time: they know too much now, just like the writer."
     ]},
     {h:"Your final guide", body:[
-      "In lesson 1 you wrote a guide for new members of the Northside Tool Library. Now write it again, using everything from this unit. When you finish, tap **⇄ Before and after** at the top of the task to see your starting guide and your final guide. Try not to look at it until you finish.",
+      "In lesson 1 you wrote a guide for new members of the Northside Tool Library. Now write it again, using everything from this unit. When you finish, tap **⇄ Before and after** at the top of the task to see your starting guide and your final guide. Try not to look at your starting guide until you finish.",
       {h:"Your turn 2"},
       {lab:"write", tool:"draft", task:"w1u8-l1-s0-after", textLabel:"Your brief", words:[120,250], t:"Final task: a guide to the tool library",
        prompt:"Write the tool library guide again, using this unit: the task first, “you” and “we,” must and can, clear dates and times, numbered steps, and the warning before the step it belongs to. When you finish, tap ⇄ Before and after to compare it with your starting guide.",
@@ -696,8 +696,8 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"# How to borrow tools from the Northside Tool Library\n\nYou can borrow up to 3 tools at a time, for up to 7 days.\n\n## Opening hours\nTuesday and Thursday: 5 p.m. to 8 p.m.\nSaturday: 9 a.m. to 1 p.m.\n\n## Before you borrow\nYou need a membership card. It costs $10 a year. You can get one at the front desk.\n\n**Power tools:** before you borrow a power tool for the first time, you must watch a 10-minute safety video at the library. You only need to watch it once.\n\n## How to borrow\n1. Choose your tools. (You can also reserve tools on our website.)\n2. Bring the tools and your card to the desk.\n3. A volunteer records your tools. You can now take them home.\n\n## How to return tools\nPlease return tools clean, within 7 days. Late returns cost $1 a day for each tool.\nIf a tool breaks, tell a volunteer. Please don’t try to repair it yourself.", label:"A model guide (about 160 words)"},
-      {list:["**The first line answers the main question**: what can I borrow, and for how long?","**Headings that tell** let a member find the hours or the return rules at once.","**The power tool rule comes before the steps**, with *must*, because a member who reaches the desk without the video can’t borrow.","**The steps are numbered and short.** Step 3 ends with the result: “You can now take them home.”","**Must and can** separate the rule (the video) from the choice (reserving online).","**The times use a.m. and p.m.**, and there are no idioms or abbreviations to trip a translation app."]}
+      {ex:"# How to borrow tools from the Northside Tool Library\n\nYou can borrow up to 3 tools at a time, for up to 7 days.\n\n## Opening hours\nTuesday and Thursday: 5 p.m. to 8 p.m.\nSaturday: 9 a.m. to 1 p.m.\n\n## Before you borrow\nYou need a membership card. It costs $10 a year. You can get one at the front desk.\n\n**Power tools:** before you borrow a power tool for the first time, you must watch a 10-minute safety video at the library. You only need to watch it once.\n\n## How to borrow\n1. Choose your tools. (You can also reserve tools on our website.)\n2. Bring the tools and your card to the desk.\n3. A volunteer records your tools. You can now take them home.\n\n## How to return tools\nPlease return tools clean, within 7 days. Late returns cost $1 a day for each tool.\nIf a tool breaks, tell a volunteer. Please don’t try to repair it yourself.", label:"A model guide (about 170 words)"},
+      {list:["**The first line answers the main question**: what can I borrow, and for how long?","**Clear headings** let a member find the hours or the return rules at once.","**The power tool rule comes before the steps**, with *must*, because a member who reaches the desk without the video can’t borrow.","**The steps are numbered and short.** Step 3 ends with the result: “You can now take them home.”","**Must and can** separate the rule (the video) from the choice (reserving online).","**The times use a.m. and p.m.**, and there are no idioms or abbreviations to confuse a translation app."]}
     ]},
     {h:"Compare your two guides", body:[
       {h:"Your turn 3"},
@@ -711,7 +711,7 @@ ICA.addUnit({
       "You now have a way to write texts people can use: plain words, clear rules, steps that work and a test with a real reader. Unit 9 uses the same skills for summaries and reports, and Unit 11 for writing on screens."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Trusting a readability score","Use it as a rough flag; test with a reader"],["Cutting words only to lower a score","Keep the words that make the text clear"],["Explaining while the reader tests","Stay quiet; note where they stop"],["Blaming the reader for a misunderstanding","Fix the text"],["Testing again with the same reader","Use a new reader each time"],["Skipping the test because there is no time","Ten minutes with one reader still finds problems"]]}
+      {table:[["Mistake","Better"],["Trusting a readability score","Use it as a rough flag; test with a reader"],["Cutting words only to lower a score","Keep the words that make the text clear"],["Explaining while the reader tests","Stay quiet; note where they stop"],["Blaming the reader for a misunderstanding","Fix the text"],["Testing again with the same reader","Use a new reader each time"],["Skipping the test because there is no time","A short test with one reader still finds problems"]]}
     ]},
     {h:"Key words", body:[{terms:["paraphrase-testing","usability-test","think-aloud-test","controlled-comparison","readability-formula"]}]}
    ],
@@ -738,7 +738,7 @@ ICA.addUnit({
       {t:"Compare their words with what you meant", why:"Each difference points to a problem in the text."},
       {t:"Fix the text, then test it with a new reader", why:"A new reader shows whether the fix worked."}]},
     {id:"w1u8-l5-x5", after:2, type:"mcq", q:"In a paraphrase test, a reader says a notice means “the pool is closed all week.” The writer meant “closed on Tuesday only.” What should the writer conclude?", options:[
-      {t:"The reader didn’t read carefully enough", why:"Readers read the way they read. If one reader got it wrong, others may too."},
+      {t:"The reader didn’t read carefully enough", why:"Readers read in their normal way. If one reader got it wrong, others may too."},
       {t:"The notice needs to be clearer about the day", ok:true, why:"A difference between the reader’s words and the writer’s meaning is a problem in the text."},
       {t:"Paraphrase tests don’t work for notices", why:"They work well for notices and rules."},
       {t:"The notice is fine, because the date is in it somewhere", why:"Being in the text isn’t enough if readers miss it."}]},
@@ -750,8 +750,8 @@ ICA.addUnit({
     {id:"w1u8-l5-x7", after:3, type:"match", q:"Match each method with what it tells you.", pairs:[
       ["Paraphrase test","Whether a reader understands what a passage means","The reader’s own words show their understanding."],
       ["Usability test","Whether a reader can do the task with the text","You watch them try."],
-      ["Controlled comparison","Which of two versions works better across many readers","Two groups, two versions, measured results."],
-      ["Readability formula","How long the sentences and words are","Only counts, no readers."]]},
+      ["Controlled comparison","Which of two versions works better across many readers","Two groups read two versions, and you measure the results."],
+      ["Readability formula","How long the sentences and words are","It only counts; no reader takes part."]]},
     {id:"w1u8-l5-x8", after:6, type:"match", q:"Match what a tester did with a likely fix.", pairs:[
       ["Did the step, then read the warning","Move the warning before the step","The warning came too late."],
       ["Asked, “Where is the switch?”","Add the place first: “On the back, …”","The reader needed a location."],
@@ -782,13 +782,13 @@ ICA.addUnit({
       {t:"You must bring a towel.", ok:true, why:"“You” and “must”: the person and the rule are clear."},
       {t:"A towel may be brought.", why:"Passive, and *may* sounds like a choice."}]},
     {id:"w1u8-cp02", lesson:"w1u8-l1", level:1, q:"What is the plain version of “prior to the commencement of the course”?", options:[
-      {t:"preceding the course’s initiation", why:"Still official words."},
-      {t:"before the course starts", ok:true, why:"Everyday words, same meaning."},
+      {t:"preceding the course’s initiation", why:"It still uses official words."},
+      {t:"before the course starts", ok:true, why:"These are everyday words with the same meaning."},
       {t:"at the course", why:"The meaning changed."},
       {t:"after the course", why:"The meaning reversed."}]},
     {id:"w1u8-cp03", lesson:"w1u8-l1", level:3, q:"A clinic’s letter must use the word *anesthetic*. What is the plain-language approach?", options:[
       {t:"Use it, and explain it once: medicine that stops you from feeling pain", ok:true, why:"Keep the term readers need, and make it usable."},
-      {t:"Replace it with “something to help you”", why:"Too vague; patients will hear the real word from staff."},
+      {t:"Replace it with “something to help you”", why:"It is too vague; patients will hear the real word from staff."},
       {t:"Use it without explanation, because it is a medical letter", why:"Readers need to understand it without searching."},
       {t:"Leave the topic out of the letter", why:"Plain language keeps every fact."}]},
     {id:"w1u8-cp04", lesson:"w1u8-l2", level:2, q:"Which date can’t be misread by readers in different countries?", options:[
@@ -799,7 +799,7 @@ ICA.addUnit({
     {id:"w1u8-cp05", lesson:"w1u8-l2", level:2, q:"Which sentence is clearest for a translation app?", options:[
       {t:"Put the lid on the jar and shake it.", why:"Shake the lid or the jar? *It* is unclear."},
       {t:"Lid on jar, shake.", why:"Notes lose meaning in translation."},
-      {t:"Pop the lid on and give it a good shake.", why:"Idiomatic phrases and an unclear *it*."},
+      {t:"Pop the lid on and give it a good shake.", why:"It uses idioms and an unclear *it*."},
       {t:"Put the lid on the jar. Then shake the jar.", ok:true, why:"Short sentences, and the thing is named."}]},
     {id:"w1u8-cp06", lesson:"w1u8-l2", level:1, q:"What do the plain-language guidelines say about slashes, as in “students/staff”?", options:[
       {t:"Use them to save space, since short texts are easier to read", why:"The guidelines advise against them."},
@@ -817,7 +817,7 @@ ICA.addUnit({
       {t:"It uses the imperative", why:"The imperative is right for instructions."},
       {t:"It gives a time", why:"The time is helpful."}]},
     {id:"w1u8-cp09", lesson:"w1u8-l4", level:2, q:"What should a notice about a closed entrance include, besides the closure?", options:[
-      {t:"Which door to use, when, why, and who can help", ok:true, why:"Action, time, reason and help."},
+      {t:"Which door to use, when, why, and who can help", ok:true, why:"It gives the action, the time, the reason and help."},
       {t:"A long apology for the trouble, from the building manager", why:"One short line is enough."},
       {t:"The names of the workers who are repairing the door", why:"Readers don’t need them."},
       {t:"Only the word NOTICE in large letters", why:"That says nothing about what to do."}]},
@@ -827,7 +827,7 @@ ICA.addUnit({
       {t:"Move the three questions to the end", why:"They are still not needed."},
       {t:"Cut the three questions and ask for an email address", ok:true, why:"Ask only what the group needs, for a clear purpose."}]},
     {id:"w1u8-cp11", lesson:"w1u8-l5", level:2, q:"What does a readability formula NOT show?", options:[
-      {t:"Average sentence length", why:"That is one of its two counts."},
+      {t:"The average sentence length", why:"That is one of its two counts."},
       {t:"Average word length", why:"That is the other count."},
       {t:"Whether a step is missing", ok:true, why:"Formulas can’t see meaning, order or gaps."},
       {t:"A grade-level number", why:"That is what it produces."}]},
@@ -851,8 +851,8 @@ ICA.addUnit({
     {id:"writing-for-every-reader", title:"Writing for every reader and for translation", aka:["writing for international readers","writing for second-language readers","global English","writing for translation","date formats","idioms","abbreviations","Simplified Technical English","controlled language"], tags:["writing","plain language","translation"],
      summary:"Dates, numbers, idioms, consistent terms and other choices that help readers in a second language, translation apps and screen readers.",
      levels:{
-      starter:["Your readers may read English as a second or third language, use a translation app, listen with a screen reader, or simply be tired. The same choices help all of them.","**Write dates with the month as a word.** 05/08/2027 is May 8 in the United States and 5 August in much of the world; “May 8, 2027” is clear everywhere. Add a time zone when readers are in different places.","**Replace idioms** with plain words: *a piece of cake* → *easy*; *touch base* → *talk*.","**Use one word for one thing.** If you call it an *application*, don’t later call it a *form* or *paperwork*.",{key:"Choose words and numbers that every reader reads the same way."}],
-      builder:["**Numbers and money.** In many European countries, 1.500 means one thousand five hundred; write 1,500 or 1500. Many countries use the $ sign, so write US$40 when readers are international. Give a second unit when readers use different systems: 10 pounds (about 4.5 kg).","**Phrasal verbs** are common and short, but many have several meanings (*put off*, *pick up*). Choose a one-word verb when it is just as common (*delay*, *collect*). Keep fixed ones such as *log in*, *sign up* and *fill out*, which match buttons and forms.","**Abbreviations, slashes and double negatives.** The Federal Plain Language Guidelines advise: minimize abbreviations (III.a.2.iii), don’t use slashes (III.a.3.vi), and avoid double negatives and exceptions to exceptions (III.b.3). Write a term in full first; write *and* or *or* instead of a slash; turn “not … unless … not” into a positive condition.","**For translation apps:** one idea per sentence, full sentences instead of notes, small structure words such as *that*, clear pronouns, no wordplay.","**For screen readers and other readers:** links that say where they go (not “click here”), information that doesn’t depend on color alone, and button names instead of positions (“Press **Send**,” not “the button on the right”)."],
+      starter:["Your readers may read English as a second or third language, use a translation app, listen with a screen reader, or simply be tired. The same choices help all of them.","**Write dates with the month as a word.** 05/08/2027 is May 8 in the United States and 5 August in much of the world; “May 8, 2027” is clear everywhere. Add a time zone when readers are in different places.","**Replace idioms** with plain words: write *easy* for *a piece of cake*, and *talk* for *touch base*.","**Use one word for one thing.** If you call it an *application*, don’t later call it a *form* or *paperwork*.",{key:"Choose words and numbers that every reader reads the same way."}],
+      builder:["**Numbers and money.** In many European countries, 1.500 means one thousand five hundred, and 1,500 means one and a half. For international readers, write 1500, with no period or comma. Many countries use the $ sign, so write US$40 when readers are international. Give a second unit when readers use different systems: 10 pounds (about 4.5 kg).","**Phrasal verbs** are common and short, but many have several meanings (*put off*, *pick up*). Choose a one-word verb when it is just as common (*delay*, *collect*). Keep fixed ones such as *log in*, *sign up* and *fill out*, which match buttons and forms.","**Abbreviations, slashes and double negatives.** The Federal Plain Language Guidelines advise: minimize abbreviations (III.a.2.iii), don’t use slashes (III.a.3.vi), and avoid double negatives and exceptions to exceptions (III.b.3). Write a term in full first; write *and* or *or* instead of a slash; turn “not … unless … not” into a positive condition.","**For translation apps,** write one idea per sentence, and use full sentences instead of notes. Keep small structure words such as *that*, make every pronoun clear, and avoid wordplay.","**For screen readers and other readers,** write links that say where they go (not “click here”). Don’t let information depend on color alone, and use button names instead of positions (“Press **Send**,” not “the button on the right”)."],
       pro:["**Formats for data.** For file names and spreadsheets, the international year-month-day format (2027-05-08) sorts correctly and reads the same everywhere. For sentences, the month as a word is friendlier.","**Controlled languages.** Some industries restrict vocabulary and grammar so texts are easier to read and translate. Simplified Technical English (ASD-STE100), first developed for aircraft maintenance manuals, is the best-known: approved words with one meaning each, and limits on sentence length. Most writers don’t need the full system, but its main rule, one word with one meaning, is useful everywhere.","**Contractions.** The guidelines say “Use contractions when appropriate” (III.a.1.v), because they sound natural. Some writers for international readers spell out *do not* in warnings so the negative is hard to miss. Both views are reasonable; be consistent.","**Checking.** Translating a text into another language with an app and back into English is a rough check: if the meaning changes, the sentence may be unclear. It can’t prove a text is clear, and online tools are not a place for private or confidential text.","**Varieties of English.** US and UK English differ in spelling, dates and some phrases (*fill out* and *fill in* a form). Choose one variety for a document, and don’t treat either as the only correct one."]},
      related:["plain-language-principles","inclusive-language-writing","accessibility-in-practice","plain-words-jargon-cliches"],
      read:[{book:"fplg", where:"Section III.a.2 “Nouns and pronouns” and III.a.3 “Other word issues”"},{book:"govukw", where:"Writing guidelines: “Use clear language”"}],
@@ -862,7 +862,7 @@ ICA.addUnit({
      summary:"How to plan, write and check step-by-step instructions: the parts of a how-to, writing each step, warnings, pictures and troubleshooting.",
      levels:{
       starter:["People read instructions while they do the task: read a step, do it, look back. So instructions need short, numbered steps.","A good how-to has five parts: a **title** that names the task; **before you start** (what it does, how long it takes, what you need); **numbered steps**; the **result** (what success looks like); and **what to do if something goes wrong**.","Write each step with one action, starting with a verb: “Press **Start**.” Put a condition first: “If the light is red, press **Reset**.”",{key:"One action per step; conditions and warnings first; say what success looks like."}],
-      builder:["**Plan by doing.** Do the task slowly while you write, noting every action and every button name exactly. Experts skip steps that feel obvious; doing the task, or watching a beginner, catches them.","**Write each step:** the imperative (*Press*, not “You should press”); one action; the place before the action (“On the back, press…”); exact names in bold; and a result after steps where something changes (“The machine beeps twice”). Use numbers, not bullets, so readers can say “I’m stuck at step 4.”","**Long procedures:** more than about ten steps → parts with headings, each ending at a point where readers can check. Put choices at the start of a step (“If you already have an account, go to step 6”), and keep jumps few: the guidelines say “Minimize cross-references” (III.d.6). Use a table for settings or options.","**Pictures:** put each one next to its step, label what matters, and keep the words in the step complete without the picture."],
+      builder:["**Plan by doing.** Do the task slowly while you write, noting every action and every button name exactly. Experts skip steps that feel obvious; doing the task, or watching a beginner, catches them.","**Write each step** in the imperative (*Press*, not “You should press”), with one action. Put the place before the action (“On the back, press…”), write exact names in bold, and add a result after steps where something changes (“The machine beeps twice”). Use numbers, not bullets, so readers can say “I’m stuck at step 4.”","**Long procedures:** if there are more than about ten steps, split them into parts with headings. End each part at a point where readers can check. Put choices at the start of a step (“If you already have an account, go to step 6”), and keep jumps few: the guidelines say “Minimize cross-references” (III.d.6). Use a table for settings or options.","**Pictures:** put each one next to its step, label what matters, and keep the words in the step complete without the picture."],
       pro:["**Warnings** go before the step they belong to. A good warning says the danger, what could happen and how to avoid it. Many manuals use signal words, often following the US ANSI Z535 standards: DANGER (will cause death or serious injury), WARNING (could cause death or serious injury), CAUTION (could cause minor or moderate injury) and NOTICE (important, but not related to personal injury, such as damage to property). Too many warnings teach readers to skip them.","**Troubleshooting** works best as a table: the problem in the reader’s words (“No water comes out”), then the fix as actions. Readers scan the first column for what they see.","**Maintenance.** Screenshots and button names go out of date when software changes; check instructions after updates. Translated interfaces change button labels too, so instructions for international users may need the label in each language.","**Testing** is the final step: watch a first-time user follow the instructions without help, and note where they stop. The entry on testing with readers shows how."]},
      related:["writing-patterns","testing-with-readers","plain-language-principles","demonstrations-how-to","headings-and-sections"],
      read:[{book:"twe2", where:"Section 7.8 “Instructions”"},{book:"twe2", where:"Section 3.3 “Figures and Tables”"}],
@@ -871,7 +871,7 @@ ICA.addUnit({
     {id:"forms-notices-letters", title:"Forms, notices and letters", aka:["form questions","writing forms","error messages","signs","notices","decision letters","data minimization","positive instructions"], tags:["writing","plain language","forms"],
      summary:"How to write form questions, error messages, notices, signs and letters about decisions that people can act on.",
      levels:{
-      starter:["Forms, notices, signs and letters are short, but people must act on them, often in a hurry.","**Forms:** ask only what you need, one thing at a time, in plain questions (*Date of birth*, not *DOB*), and say why you ask when it isn’t obvious.","**Notices and signs:** a title that says what to do or what is happening, then when, why and where to get help. Say what to do, not only what not to do: “Please use the side door.”","**Letters about decisions:** the decision first, then the reason, what the reader can do (with a deadline) and where to get help.",{key:"Short texts, read in a hurry: the action and the key facts first."}],
+      starter:["Forms, notices, signs and letters are short, but people must act on them, often in a hurry.","**Forms:** ask only what you need, one thing at a time, in plain questions (*Date of birth*, not *DOB*), and say why you ask when it isn’t obvious.","**Notices and signs** need a title that says what to do or what is happening, then when, why and where to get help. Say what to do, not only what not to do: “Please use the side door.”","**Letters about decisions** give the decision first, then the reason, what the reader can do (with a deadline) and where to get help.",{key:"People read these short texts in a hurry, so put the action and the key facts first."}],
       builder:["**Ask for less.** If you only need to know that someone is an adult, ask “Are you 18 or older?” instead of their date of birth. Collecting only what you need for a clear purpose is called data minimization, and some privacy laws require it.","**Answer options** should fit everyone: add “Other” or “I’d rather not say” where it makes sense. Show strict formats in a hint: “For example, March 27, 1990.”","**Error messages** say how to fix the problem, not only that there is one: “Enter your phone number using only numbers, for example 5550142,” not “Invalid input.” Don’t blame the reader, and don’t use codes.","**Notices:** a few words of reason help people accept a rule. Give one contact for everyone who can’t follow it. Keep *do not* for dangers where the forbidden action is the message (“Do not touch: hot surface”).","**Letters:** in bad news, one short sincere line of thanks is fine; a long warm-up is not. Put any deadline twice: in the options and near the top."],
       pro:["Forms are where plain language and design meet. The words (questions, hints, errors) and the layout (labels above fields, one column, visible errors) work together; the Design track’s entry {{forms-and-navigation}} covers the layout.","Every question has a cost: time, privacy and the chance of a wrong answer. Asking “why do we need this?” for each one often removes questions nobody uses. Questions about sensitive topics (health, income, identity) need a clear reason, a clear way to skip, and care with the wording; a paraphrase or usability test with a few real users shows how people read them.","Letters about decisions carry legal and emotional weight. The plain order (decision, reason, options, help) makes them easier to act on without making them less exact: the rights and deadlines stay, in words the reader understands. When letters go to thousands of people, organizations often test new versions against old ones with real readers before they switch."]},
      related:["forms-and-navigation","plain-language-principles","headings-and-sections","testing-with-readers"],
@@ -882,7 +882,7 @@ ICA.addUnit({
      summary:"Why writers need testers, what readability scores can’t show, and three ways to test a text with real readers.",
      levels:{
       starter:["You can’t read your own writing as a stranger, because you already know what it means. A tester can.","**Paraphrase test:** a reader reads a short part, then says in their own words what it means and what they would do. Where their words differ from what you meant, fix the text.","**Usability test:** a reader uses your instructions or form to do a real task while you watch quietly and note where they stop.",{key:"If a reader gets it wrong, the text needs work."}],
-      builder:["The *Federal Plain Language Guidelines* end with “Test” (Section V): paraphrase testing, usability testing and controlled comparative studies, with examples from the Veterans Benefits Administration and the National Cancer Institute.","**Running a test:** choose a reader who hasn’t seen the text; give a real task or a short passage; don’t help or explain; ask them to think aloud; write down where they stop, re-read, go back or make a mistake; ask what was hardest. Fix, then test with a new reader, because a reader who has seen the text knows too much.","**Common fixes:** a skipped step → split and number it; “Where is it?” → put the place first; warning read too late → move it before the step; “Do I have to?” → *must* or *can*; “Is that it?” → add the result."],
+      builder:["The *Federal Plain Language Guidelines* end with “Test” (Section V): paraphrase testing, usability testing and controlled comparative studies, with examples from the Veterans Benefits Administration and the National Cancer Institute.","**Running a test:** choose a reader who hasn’t seen the text; give a real task or a short passage; don’t help or explain; ask them to think aloud; write down where they stop, re-read, go back or make a mistake; ask what was hardest. Fix, then test with a new reader, because a reader who has seen the text knows too much.","**Common fixes:** If readers skip a step, split the steps and number them. If they ask “Where is it?”, put the place first. If they read a warning too late, move it before the step. If they ask “Do I have to?”, use *must* or *can*. If they ask “Is that it?”, add the result."],
       pro:["**Readability formulas** (Flesch Reading Ease, 1948; Flesch–Kincaid Grade Level, 1975, fitted on US Navy enlisted personnel and Navy training passages) count sentence length and syllables only. They can’t see meaning, order, layout or what readers already know. Janice Redish (2000) argued that formulas have even more limits than George Klare described and that usability testing is better. Use a score as a rough flag; cutting text to improve a score can remove the words that make it clear.","**Controlled comparisons** give two versions to two groups and measure results: errors, time, calls to a help line, correct answers. They need enough readers and careful planning, so they suit forms and letters that reach thousands of people.","**Small tests still count.** One or two readers often find the biggest problems. For planning a small test, see {{small-budget-testing}} in the Design track."]},
      related:["plain-language-principles","writing-instructions","small-budget-testing","sentence-length-rhythm"],
      read:[{book:"fplg", where:"Section V “Test”"},{book:"dgpl", where:"Guide 4: “Test for understanding”"}],
@@ -922,18 +922,18 @@ ICA.addUnit({
       {t:"need to", why:"*Need to* is for a step in a process."}]},
     {id:"w1u8-q03", lesson:"w1u8-l1", level:2, q:"Which sentence uses direct address?", options:[
       {t:"Applicants must send two photos.", why:"It talks about “applicants,” not to the reader."},
-      {t:"Two photos must be sent with the application.", why:"Passive, with no person at all."},
+      {t:"Two photos must be sent with the application.", why:"It is passive, with no person at all."},
       {t:"You must send two photos with your application.", ok:true, why:"It speaks to the reader as “you.”"},
       {t:"The Department requires photos.", why:"It names the organization, not the reader, and doesn’t say who sends them."}]},
     {id:"w1u8-q04", lesson:"w1u8-l1", level:3, q:"A housing office’s letter says: “Tenants should submit the inspection form prior to the 15th.” Tenants who don’t send it lose their deposit. What is the best rewrite?", options:[
-      {t:"Tenants are kindly requested to submit the completed inspection form prior to the 15th of the month.", why:"Still official words, and it sounds even more optional."},
+      {t:"Tenants are kindly requested to submit the completed inspection form prior to the 15th of the month.", why:"It still uses official words, and it sounds even more optional."},
       {t:"You must send us the inspection form before the 15th, or you lose your deposit.", ok:true, why:"“You,” “must,” everyday words and the cost of not doing it."},
       {t:"You should send the form soon.", why:"*Should* sounds optional, and the deadline is gone."},
-      {t:"Inspection forms received after the 15th shall not be processed.", why:"*Shall*, passive voice, and no mention of the deposit."}]},
+      {t:"Inspection forms received after the 15th shall not be processed.", why:"It uses *shall* and the passive voice, and it doesn’t mention the deposit."}]},
     {id:"w1u8-q05", lesson:"w1u8-l1", level:2, q:"Which phrase is legalese?", options:[
-      {t:"before", why:"An everyday word."},
-      {t:"if you have questions", why:"Plain and direct."},
-      {t:"instead of", why:"An everyday phrase."},
+      {t:"before", why:"This is an everyday word."},
+      {t:"if you have questions", why:"This is plain and direct."},
+      {t:"instead of", why:"This is an everyday phrase."},
       {t:"pursuant to", ok:true, why:"Old legal style; *under* or *following* is plain."}]},
     {id:"w1u8-q06", lesson:"w1u8-l1", level:2, q:"Kemal says plain language is “dumbing down.” Which reply fits this lesson?", options:[
       {t:"It keeps every fact and needed term, and removes extra work", ok:true, why:"It changes how things are said, not what is said."},
@@ -952,10 +952,10 @@ ICA.addUnit({
       {t:"It doesn’t give the year", why:"That may matter, but the bigger risk is two different dates."},
       {t:"Slashes are not allowed in emails that go to people outside your company", why:"They are allowed; the meaning is the problem."}]},
     {id:"w1u8-q09", lesson:"w1u8-l2", level:2, q:"Which version of this sentence is clearest for readers in a second language: “Let’s touch base about the budget next week”?", options:[
-      {t:"Let’s circle back on the budget next week.", why:"Another idiom."},
-      {t:"Let’s talk about the budget next week.", ok:true, why:"Plain words with the same meaning."},
+      {t:"Let’s circle back on the budget next week.", why:"This is another idiom."},
+      {t:"Let’s talk about the budget next week.", ok:true, why:"It uses plain words with the same meaning."},
       {t:"Let’s touch base re: budget, next wk.", why:"The idiom stays, and abbreviations make it harder."},
-      {t:"Let’s have a ballpark chat about the budget.", why:"A new idiom, and the meaning changed."}]},
+      {t:"Let’s have a ballpark chat about the budget.", why:"It adds a new idiom, and the meaning changed."}]},
     {id:"w1u8-q10", lesson:"w1u8-l2", level:2, q:"In one email, Mira writes “the agreement,” “the contract” and “the document” for the same thing. What is the risk?", options:[
       {t:"Readers may think there are three different things", ok:true, why:"In practical writing, a new word suggests a new thing. Use one term."},
       {t:"The email becomes too long", why:"Length isn’t the main problem."},
@@ -965,7 +965,7 @@ ICA.addUnit({
       {t:"Bags may not be left in the hallway unless asked.", why:"This adds a condition that isn’t in the rule."},
       {t:"Bags can be left anywhere.", why:"This drops the rule about the hallway."},
       {t:"Bags must be left in the hallway.", why:"This reverses the meaning."},
-      {t:"You can leave bags anywhere except the hallway.", ok:true, why:"Same meaning, one positive rule with one exception."}]},
+      {t:"You can leave bags anywhere except the hallway.", ok:true, why:"It has the same meaning, as one positive rule with one exception."}]},
     {id:"w1u8-q12", lesson:"w1u8-l2", level:1, q:"How should you usually handle an abbreviation readers may not know, such as *PIN*?", options:[
       {t:"Write the term in full the first time, with the short form after it", ok:true, why:"“personal identification number (PIN)” teaches the short form once."},
       {t:"Use only the short form, because it is shorter", why:"Readers who don’t know it are stuck."},
@@ -978,20 +978,20 @@ ICA.addUnit({
       {t:"Keeping “that” in “Make sure that…”", why:"Small structure words can help the app see the sentence shape."}]},
     {id:"w1u8-q14", lesson:"w1u8-l2", level:2, q:"Which link text is best for a screen reader user?", options:[
       {t:"Click here", why:"It says nothing about where the link goes."},
-      {t:"Here", why:"Even less information."},
+      {t:"Here", why:"It gives even less information."},
       {t:"Read the parking rules", ok:true, why:"The link says what it opens."},
-      {t:"More", why:"More of what?"}]},
+      {t:"More", why:"It doesn’t say more of what."}]},
     /* lesson 3 */
     {id:"w1u8-q15", lesson:"w1u8-l3", level:1, q:"Which step uses the imperative?", options:[
-      {t:"You should fill the tank.", why:"Advice form; longer and less direct."},
+      {t:"You should fill the tank.", why:"It sounds like advice, and it is longer and less direct."},
       {t:"Filling the tank comes next.", why:"The action is hidden in a noun phrase."},
-      {t:"The tank is filled to the line.", why:"A description, not an instruction."},
+      {t:"The tank is filled to the line.", why:"This is a description, not an instruction."},
       {t:"Fill the tank to the line.", ok:true, why:"It starts with the verb, the normal form for instructions."}]},
     {id:"w1u8-q16", lesson:"w1u8-l3", level:2, q:"Which step puts the condition in the right place?", options:[
       {t:"Press Reset if the light flashes.", why:"The reader may press Reset before reading “if.”"},
       {t:"Press Reset. Only if the light flashes.", why:"The condition still comes after the action."},
       {t:"If the light flashes, press Reset.", ok:true, why:"The reader checks first, then acts."},
-      {t:"Reset should be pressed when flashing occurs.", why:"Passive, and the condition is unclear."}]},
+      {t:"Reset should be pressed when flashing occurs.", why:"It is passive, and the condition is unclear."}]},
     {id:"w1u8-q17", lesson:"w1u8-l3", level:1, q:"What is a step result?", options:[
       {t:"The last step of a procedure", why:"A result can follow any step."},
       {t:"What the reader sees or hears after a step, such as “The light turns green”", ok:true, why:"It shows the step worked and helps readers keep their place."},
@@ -1010,7 +1010,7 @@ ICA.addUnit({
     {id:"w1u8-q20", lesson:"w1u8-l3", level:2, q:"Which troubleshooting line uses the reader’s words?", options:[
       {t:"Paper feed malfunction", why:"Technical words the reader may not use."},
       {t:"Error state E4", why:"A code, unless it is exactly what the screen shows."},
-      {t:"Input path obstruction", why:"Technical words."},
+      {t:"Input path obstruction", why:"These are technical words that readers don’t use."},
       {t:"The paper gets stuck", ok:true, why:"This is what the reader sees and would look for."}]},
     {id:"w1u8-q21", lesson:"w1u8-l3", level:1, q:"Why should an expert do the task slowly while writing instructions for it?", options:[
       {t:"To catch steps that feel obvious to them but not to a beginner", ok:true, why:"Experts skip steps without noticing; doing the task shows them."},
@@ -1024,14 +1024,14 @@ ICA.addUnit({
       {t:"Collecting only the personal information you need for a clear purpose", ok:true, why:"Ask for less, and only for a reason."},
       {t:"Using small fonts on forms", why:"Font size has nothing to do with what information you collect."}]},
     {id:"w1u8-q23", lesson:"w1u8-l4", level:2, q:"Which form question is clearest?", options:[
-      {t:"Tel/email:", why:"Two questions joined with a slash."},
-      {t:"Contact info (pref.), and best time to reach you:", why:"Vague, with an abbreviation."},
-      {t:"If the event is canceled, how should we tell you? (Text / Email)", ok:true, why:"One question, plain words, a reason and clear options."},
-      {t:"Your communication preferences for all future events:", why:"A vague label; preferences for what?"}]},
+      {t:"Tel/email:", why:"It joins two questions with a slash."},
+      {t:"Contact info (pref.), and best time to reach you:", why:"It is vague, and it uses an abbreviation."},
+      {t:"If the event is canceled, how should we tell you? (Text / Email)", ok:true, why:"It asks one question in plain words, with a reason and clear options."},
+      {t:"Your communication preferences for all future events:", why:"It is a vague label. Preferences for what?"}]},
     {id:"w1u8-q24", lesson:"w1u8-l4", level:2, q:"Which sign is a positive instruction?", options:[
-      {t:"Do not enter.", why:"Only what not to do."},
+      {t:"Do not enter.", why:"It says only what not to do."},
       {t:"No waiting.", why:"Only what not to do, and unclear."},
-      {t:"Entry is forbidden to all persons at all times.", why:"Only what not to do."},
+      {t:"Entry is forbidden to all persons at all times.", why:"It says only what not to do, in more words."},
       {t:"Please wait here until your name is called.", ok:true, why:"It tells people what to do."}]},
     {id:"w1u8-q25", lesson:"w1u8-l4", level:3, q:"Sione writes a letter refusing a request for a refund. Which order fits the lesson best?", options:[
       {t:"The rules for refunds, the history of the shop, then the decision, and the phone number at the end", why:"The decision is hidden after background."},
@@ -1046,12 +1046,12 @@ ICA.addUnit({
     {id:"w1u8-q27", lesson:"w1u8-l4", level:1, q:"What should the title of a notice do?", options:[
       {t:"Say “NOTICE” so people know it is official", why:"That says nothing about what is happening."},
       {t:"Say what to do or what is happening", ok:true, why:"“Water off on Tuesday” works even if people read nothing else."},
-      {t:"Name the organization that wrote it", why:"Useful lower down, but not the point."},
+      {t:"Name the organization that wrote it", why:"That is useful lower down, but it is not the point."},
       {t:"Give the date the notice was written", why:"Readers need the date of the event, not of the notice."}]},
     {id:"w1u8-q28", lesson:"w1u8-l4", level:2, q:"A yoga class must check that students are adults. What should the form ask?", options:[
-      {t:"Your full date of birth", why:"More than the class needs."},
-      {t:"A copy of your passport", why:"Far more than needed for a yoga class."},
-      {t:"Your age and your parents’ names", why:"Far more than needed, and private."},
+      {t:"Your full date of birth", why:"It asks for more than the class needs."},
+      {t:"A copy of your passport", why:"That is far more than a yoga class needs."},
+      {t:"Your age and your parents’ names", why:"That is far more than needed, and it is private."},
       {t:"Are you 18 or older? (Yes / No)", ok:true, why:"Exactly what the class needs to know."}]},
     /* lesson 5 */
     {id:"w1u8-q29", lesson:"w1u8-l5", level:1, q:"What does a readability formula count?", options:[
@@ -1082,13 +1082,13 @@ ICA.addUnit({
     {id:"w1u8-q34", lesson:"w1u8-l5", level:1, q:"What is a controlled comparison?", options:[
       {t:"Comparing your text with a style guide", why:"That is an edit check, not a test with readers."},
       {t:"Comparing readability scores of two texts", why:"Scores alone don’t involve readers."},
-      {t:"Asking one reader to read two drafts and say which one they like better, and why", why:"Useful, but a controlled comparison uses groups and measures."},
+      {t:"Asking one reader to read two drafts and say which one they like better, and why", why:"It is useful, but a controlled comparison uses groups and measures."},
       {t:"Two versions, each given to a different group of readers, with results measured", ok:true, why:"It shows which version works better, with enough readers."}]},
     {id:"w1u8-q35", lesson:"w1u8-l5", level:3, q:"Joaquín has no time for a full test of his instructions before tomorrow. What is the best plan?", options:[
       {t:"Send them untested, because testing is only for big organizations with time and money", why:"Even a very small test finds problems."},
       {t:"Check the readability score and send them if it is low", why:"A score can’t show missing steps or unclear words."},
       {t:"Ask one new reader to follow them for ten minutes, then fix what they stumble on", ok:true, why:"One reader and ten minutes still find the biggest problems."},
-      {t:"Add “Contact me if anything is unclear” at the end", why:"Useful, but it moves the testing to every reader."}]}
+      {t:"Add “Contact me if anything is unclear” at the end", why:"It is useful, but it moves the testing to every reader."}]}
   ]
 });
 

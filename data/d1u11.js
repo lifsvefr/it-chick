@@ -242,7 +242,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l2-x1", after:1, type:"match", q:"Match each fold to its description.", pairs:[
-      ["Half fold","One fold in the middle, making four panels","The simplest fold: cards and simple programs."],
+      ["Half fold","One fold in the middle, making four panels","It is the simplest fold, used for cards and simple programs."],
       ["Letter fold","Two folds, with the panels rolling inward","One end panel tucks inside, so it is a little narrower."],
       ["Z-fold","Two folds that zigzag","It opens in one move, like a map."],
       ["Gatefold","Two side panels close over a wide middle","The two sides open like gates."]
@@ -375,9 +375,9 @@ ICA.addUnit({
    try:[
     {id:"d1u11-l3-x1", after:1, type:"number", q:"How many A5 sheets can be cut from one A3 sheet, with no waste?", answer:4, tol:0, unit:"sheets", why:"Each A size is half of the one before: A3 → 2 × A4 → 4 × A5.", wrongs:[{v:2, tol:0, why:"That is the number of A4 sheets. Halve once more for A5."}, {v:8, tol:0, why:"That would be A6. A5 is two halvings from A3."}]},
     {id:"d1u11-l3-x2", after:2, type:"match", q:"Match each US paper size to its measurements.", pairs:[
-      ["Letter","8.5 × 11 inches","The standard office size in the US and Canada."],
+      ["Letter","8.5 × 11 inches","It is the standard office size in the US and Canada."],
       ["Legal","8.5 × 14 inches","As wide as Letter, but 3 inches taller."],
-      ["Tabloid","11 × 17 inches","Two Letter sheets side by side; close to A3."]
+      ["Tabloid","11 × 17 inches","It is two Letter sheets side by side, close to A3."]
     ]},
     {id:"d1u11-l3-x3", after:1, type:"mcq", q:"Which envelope holds an A4 letter folded once in half?", options:[
       {t:"C5", ok:true, why:"An A4 sheet folded once is A5, and C5 is the envelope for A5."},
@@ -522,7 +522,7 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l4-x3", after:4, type:"mcq", q:"In which job does a spot color make the most sense?", options:[
       {t:"A bank’s signs, cards and letters, all in one exact red", ok:true, why:"A premixed ink matches exactly every time, on every job."},
-      {t:"A full-color photo book of a family holiday", why:"Photos need CMYK’s full range of colors."},
+      {t:"A full-color photo book of a family vacation", why:"Photos need CMYK’s full range of colors."},
       {t:"20 flyers for a meeting, printed by a copy shop by tomorrow morning", why:"Copy shops usually print CMYK only, and a short run can’t justify a special ink."},
       {t:"A screen-only social media post", why:"Spot inks are for printing; screens use RGB."}
     ]},
@@ -570,7 +570,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Bleed, trim and safe area ===================== */
   {id:"d1u11-l5", title:"Bleed, trim and safe area", minutes:60,
    hook:{q:"A flyer has a dark blue background that should reach every edge. After cutting, some copies show a thin white line along one side. Why?", options:["The cut moved slightly, and the blue stopped exactly at the edge","The printer ran out of blue ink at the edge","The paper shrank after printing"], answer:0,
-     reveal:"**The cut moved slightly.** Flyers are printed on bigger sheets and cut to size, and no cut is perfectly exact. If the blue stops exactly at the planned edge, a small shift shows paper. The fix is bleed: print the blue a few millimeters past the edge, so the cut always lands inside color. This lesson explains bleed, trim and the safe area."},
+     reveal:"**The cut moved slightly.** Flyers are printed on bigger sheets and cut to size, and no cut is perfectly exact. If the blue stops exactly at the planned edge, a small shift shows paper. The fix is bleed: print the blue a few millimeters past the edge, so the cut always falls inside the color. This lesson explains bleed, trim and the safe area."},
    goals:[
     "Explain trim, bleed and the safe area, and why each exists",
     "Work out a document size with bleed, in millimeters or inches",
@@ -581,10 +581,10 @@ ICA.addUnit({
     {h:"Paper is cut after printing", body:[
       {lead:"Most printed pieces are printed on larger sheets, then cut to their finished size."},
       "The finished size is the **[[trim-size|trim size]]**, and the line where the paper will be cut is the **[[trim-line|trim line]]**. A copy shop may print two A5 flyers on one A4 sheet, or four on A3, then cut a whole stack at once with a guillotine.",
-      "Cutting a stack is accurate, but not perfect. The blade and the paper can move a little, often around a millimeter. So the cut never lands exactly on the line in every copy. Good print files are designed to look right even when the cut moves. Two areas make that possible: the **bleed** outside the trim, and the **safe area** inside it."
+      "Cutting a stack is accurate, but not perfect. The blade and the paper can move a little, often around a millimeter. So the cut does not fall exactly on the line in every copy. Good print files are designed to look right even when the cut moves. Two areas make that possible: the **bleed** outside the trim, and the **safe area** inside it."
     ]},
     {h:"Bleed: print past the edge", body:[
-      "**[[print-bleed|Bleed]]** is the part of a design that is printed past the trim line and then cut off. Backgrounds, photos and color bands that should touch the edge are extended into it. When the cut moves, it still lands inside the color.",
+      "**[[print-bleed|Bleed]]** is the part of a design that is printed past the trim line and then cut off. Backgrounds, photos and color bands that should touch the edge are extended into it. When the cut moves, it still falls inside the color.",
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-rose" x="70" y="10" width="200" height="230" stroke-width="1.5"/><rect class="d-lup" x="84" y="24" width="172" height="202" stroke-width="0"/><rect class="d-ink" x="84" y="24" width="172" height="202" stroke-width="2" stroke-dasharray="7 4"/><rect class="d-sage" x="100" y="40" width="140" height="170" stroke-width="2" stroke-dasharray="4 3"/><text x="170" y="112" text-anchor="middle">Safe area</text><text class="s" x="170" y="128" text-anchor="middle">all words in here</text><text class="s" x="64" y="20" text-anchor="end">Bleed</text><text class="s" x="64" y="34" text-anchor="end">3 mm</text><text class="s" x="64" y="70" text-anchor="end">Trim</text><text class="s" x="64" y="84" text-anchor="end">(the cut)</text><path class="d-ink" d="M66 66 H82" stroke-width="1.5"/><text class="s" x="276" y="160">Safe</text><text class="s" x="276" y="174">margin</text><path class="d-ink" d="M274 156 H244" stroke-width="1.5"/></svg>', alt:"A page drawn three times, one inside another. The outer band, labeled bleed, 3 millimeters, is where the background color runs past the edge. A dashed line inside it is the trim, the cut. Inside that, a green dashed box is the safe area, where all words go.", cap:"From outside in: bleed, trim line, safe area."},
       "How much bleed? The most common amounts are **3 mm** in countries that use A sizes and **0.125 inch (1/8 inch, about 3.2 mm)** in the US. Some printers ask for more, such as 5 mm for large posters. Always check the printer’s instructions.",
       "With bleed, the document is bigger than the trim size by the bleed on every side:",
@@ -645,7 +645,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u11-l5-x1", after:1, type:"mcq", q:"What is bleed?", options:[
-      {t:"Color or pictures printed past the trim, then cut off", ok:true, why:"It makes sure the cut always lands inside the color."},
+      {t:"Color or pictures printed past the trim, then cut off", ok:true, why:"It makes sure the cut always falls inside the color."},
       {t:"Ink that spreads into the paper and blurs the text", why:"That is ink spread, not bleed in this sense."},
       {t:"The white margin around a page where nothing is printed", why:"That is a margin. Bleed is outside the trim line, not inside it."},
       {t:"A mistake where colors print on the wrong page", why:"Bleed is planned on purpose."}
@@ -659,7 +659,7 @@ ICA.addUnit({
       " · ",
       {t:"Phone number 2 mm from the edge", flag:true, why:"That is outside the safe area; it may be cut or look cramped."},
       " · ",
-      {t:"Headline 15 mm from the top", flag:false, why:"Well inside the safe area."},
+      {t:"Headline 15 mm from the top", flag:false, why:"It is well inside the safe area."},
       " · ",
       {t:"Crop marks drawn by hand on the page", flag:true, why:"The layout app adds crop marks outside the bleed when it exports the PDF."},
       " · ",
@@ -805,17 +805,17 @@ ICA.addUnit({
     {id:"d1u11-l6-x6", after:5, type:"mcq", q:"Which line weight is safest for a thin rule on a printed menu?", options:[
       {t:"0.5 pt", ok:true, why:"Above the common minimum of 0.25 pt, so it prints as a solid line."},
       {t:"0.1 pt", why:"That is a hairline; it may print broken or not at all."},
-      {t:"0.05 pt", why:"Far too thin to print."},
+      {t:"0.05 pt", why:"That is far too thin to print."},
       {t:"Whatever the app calls “hairline”", why:"A “hairline” setting can print almost invisibly on a high-resolution press."}
     ]},
     {id:"d1u11-l6-x7", after:6, type:"spot", q:"Tap the details on this flyer proof that need checking before printing. (In the year of this event, 13 June is a Saturday.)", ask:"need checking", parts:[
       {t:"Sunday 13 June", flag:true, why:"13 June is a Saturday that year, so the day or the date is wrong."},
       " · ",
-      {t:"10 a.m.–1 p.m.", flag:false, why:"A clear time range."},
+      {t:"10 a.m.–1 p.m.", flag:false, why:"It is a clear time range."},
       " · ",
       {t:"Hillside Libary", flag:true, why:"“Library” is misspelled."},
       " · ",
-      {t:"Free entry", flag:false, why:"Clear and short."},
+      {t:"Free entry", flag:false, why:"It is clear and short."},
       " · ",
       {t:"Tickets $5.0", flag:true, why:"A price with a missing zero, and it contradicts “Free entry”."},
       " · ",
@@ -1069,7 +1069,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u11-l8-x1", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 160"><rect class="d-panel" x="90" y="8" width="160" height="144" stroke-width="2"/><rect class="d-inkf" x="104" y="22" width="100" height="12"/><rect class="d-softf" x="104" y="42" width="130" height="6"/><rect class="d-softf" x="104" y="54" width="110" height="6"/><rect class="d-sage" x="104" y="96" width="132" height="44" stroke-width="1.5"/><text class="s" x="112" y="114">☑ OK to print</text><path class="d-ink" d="M112 130 Q130 120 146 130 T182 128" stroke-width="1.5"/></svg>', alt:"A proof sheet with a headline and two lines of text. At the bottom, a box with a ticked “OK to print” and a signature.", q:"What does it usually mean when you sign off (approve) a proof?", options:[
+    {id:"d1u11-l8-x1", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 160"><rect class="d-panel" x="90" y="8" width="160" height="144" stroke-width="2"/><rect class="d-inkf" x="104" y="22" width="100" height="12"/><rect class="d-softf" x="104" y="42" width="130" height="6"/><rect class="d-softf" x="104" y="54" width="110" height="6"/><rect class="d-sage" x="104" y="96" width="132" height="44" stroke-width="1.5"/><text class="s" x="112" y="114">☑ OK to print</text><path class="d-ink" d="M112 130 Q130 120 146 130 T182 128" stroke-width="1.5"/></svg>', alt:"A proof sheet with a headline and two lines of text. At the bottom, a box with a checked “OK to print” and a signature.", q:"What does it usually mean when you sign off (approve) a proof?", options:[
       {t:"You accept the job as shown, including mistakes you didn’t mark", ok:true, why:"After approval, errors that were in the proof are usually the customer’s responsibility."},
       {t:"The printer promises to fix any typo you find later, at no extra cost to you", why:"Most printers’ terms say the opposite for errors you approved."},
       {t:"You only confirm that you have received the email", why:"Signing off is approval to print."},
@@ -1095,7 +1095,7 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l8-x5", after:2, type:"order", q:"Put these passes for reading a proof in a sensible order.", items:[
       {t:"Read every word, name, number and date", why:"Words are the most common and costly errors."},
-      {t:"Measure the size and check the edges", why:"Next, the physical size and safe areas."},
+      {t:"Measure the size and check the edges", why:"Next, you check the physical size and the safe areas."},
       {t:"Fold it and check the page or panel order", why:"Then how it works in the hand."},
       {t:"Check the pictures and the color", why:"Last, the look, compared with what you expected."},
       {t:"Send numbered corrections, or sign off", why:"Only after all the passes."}
@@ -1110,7 +1110,7 @@ ICA.addUnit({
       "“Hi, please quote for ",
       {t:"some flyers", flag:true, why:"How many? The quantity changes the price and maybe the printing method."},
       ", ",
-      {t:"A5 (148 × 210 mm)", flag:false, why:"A clear trim size."},
+      {t:"A5 (148 × 210 mm)", flag:false, why:"It gives a clear trim size."},
       ", ",
       {t:"good paper", flag:true, why:"Give a weight in gsm and a finish, such as 150 gsm silk."},
       ", ",
@@ -1267,7 +1267,7 @@ ICA.addUnit({
       " · ",
       {t:"Planet-friendly inks", flag:true, why:"Vague: what is friendly about them, and compared with what?"},
       " · ",
-      {t:"Please recycle", flag:false, why:"A request, not a claim."},
+      {t:"Please recycle", flag:false, why:"It is a request, not a claim."},
       " · ",
       {t:"Climate neutral (offset)", flag:true, why:"The EU bans product claims like this when they rest on offsets. This one also says nothing about what was measured or done."}
     ]},
@@ -1341,9 +1341,9 @@ ICA.addUnit({
    try:[
     {id:"d1u11-l10-x1", after:0, type:"order", q:"Put the steps of a print job in order.", items:[
       {t:"Agree the spec and get the printer’s file guide", why:"Size, paper and bleed shape everything else."},
-      {t:"Design inside the trim size, with bleed and a safe area", why:"Design within the job’s limits."},
+      {t:"Design inside the trim size, with bleed and a safe area", why:"You design within the job’s limits."},
       {t:"Preflight the file and check every fact", why:"Find problems before the printer does."},
-      {t:"Make the PDF the printer asks for", why:"The right file, in the right version."},
+      {t:"Make the PDF the printer asks for", why:"You make the right file, in the right version."},
       {t:"Read the proof in passes and sign off", why:"The last check before printing."}
     ]},
     {id:"d1u11-l10-x2", after:0, type:"mcq", fig:'<svg viewBox="0 0 340 220"><rect class="d-rose" x="84" y="6" width="172" height="208" stroke-width="1"/><rect class="d-panel" x="92" y="14" width="156" height="192" stroke-width="0"/><rect class="d-lup" x="92" y="14" width="156" height="120" stroke-width="0"/><rect class="d-ink" x="92" y="14" width="156" height="192" stroke-width="1.5" stroke-dasharray="6 4"/><rect class="d-sage" x="102" y="24" width="136" height="172" stroke-width="1.5" stroke-dasharray="4 3" fill-opacity="0"/><rect class="d-inkf" x="110" y="146" width="110" height="14"/><rect class="d-softf" x="110" y="168" width="100" height="6"/><rect class="d-inkf" x="96" y="196" width="90" height="7"/></svg>', alt:"A poster with its bleed band, dashed trim line and green safe area. A blue picture fills the top part up to the trim line but not into the bleed. A headline and a line of text are inside the safe area. A dark line of text at the very bottom is outside the safe area, next to the trim.", q:"This poster is about to go to print. Which two problems must be fixed?", options:[
@@ -1354,8 +1354,8 @@ ICA.addUnit({
     ]},
     {id:"d1u11-l10-x3", after:0, type:"match", q:"Match each problem to the fix this unit taught.", pairs:[
       ["A white line along one edge after cutting","Extend the color 3 mm into the bleed","Lesson 5: bleed."],
-      ["Small text with colored, blurry edges","Set small text in plain black (100K)","Lesson 4: misregistration."],
-      ["A blurry photo on a big poster","Check its effective resolution at print size","Lesson 6: preflight."],
+      ["Small text with colored, blurry edges","Set small text in plain black (100K)","Lesson 4 taught this fix for misregistration."],
+      ["A blurry photo on a big poster","Check its effective resolution at print size","Lesson 6 taught this check, as part of preflight."],
       ["A booklet with 10 pages of content","Plan 12 pages","Lesson 2: pages come in fours."],
       ["Boxes of unused flyers","Count real places, add about 10%","Lesson 9: print what will be used."]
     ]},
@@ -1476,8 +1476,8 @@ ICA.addUnit({
       ["The date is right","A calendar for the market’s year","Software can’t check facts."]
     ]},
     {id:"d1u11-l11-x6", after:5, type:"mcq", q:"Which message to the copy shop gives them what they need?", options:[
-      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by 14 August.”", ok:true, why:"Quantity, size, colors, paper, file, proof and deadline: the full spec."},
-      {t:"“Hello! Please print our night market poster nicely, on good paper, in your usual poster size, as soon as you can. Thank you so much for your help.”", why:"No quantity, size or paper, and no real deadline."},
+      {t:"“100 A4 posters, 4/0 on 170 gsm silk. PDF with 3 mm bleed attached. Please send a PDF proof. We need them by 14 August.”", ok:true, why:"It gives the full spec: quantity, size, colors, paper, file, proof and deadline."},
+      {t:"“Hello! Please print our night market poster nicely, on good paper, in your usual poster size, as soon as you can. Thank you so much for your help.”", why:"It gives no quantity, size or paper, and no real deadline."},
       {t:"“A4, 170 gsm silk, PDF attached, by 14 August.”", why:"It is missing the quantity and the proof."},
       {t:"“100 posters, file attached. Thanks!”", why:"It is missing the size, the paper and the deadline."}
     ]},
@@ -1553,7 +1553,7 @@ ICA.addUnit({
      {t:"The preflight software would have stopped the job", why:"Software can’t know that June has 30 days in a design."}
    ]},
    {id:"d1u11-cp10", lesson:"d1u11-l9", level:2, q:"Which sentence on a flyer is an honest environmental claim (if true)?", options:[
-     {t:"“Printed on 100% recycled paper”", ok:true, why:"Specific and checkable."},
+     {t:"“Printed on 100% recycled paper”", ok:true, why:"It is specific, and people can check it."},
      {t:"“A green, planet-friendly flyer”", why:"Broad claims like this are hard or impossible to prove."},
      {t:"An FSC logo added by the designer, without a certified printer", why:"The label needs an unbroken chain of custody and the printer’s license code."},
      {t:"“Zero environmental impact”", why:"Every printed item has some impact."}
@@ -1563,12 +1563,6 @@ ICA.addUnit({
      {t:"No bleed, and the phone route, because white text needs no bleed", why:"The background touches the edges, so it needs bleed."},
      {t:"Bleed only on the top edge", why:"Bleed goes on every edge the color touches."},
      {t:"Rich black text, so it shows on navy", why:"White text on navy is not black at all; small text is never rich black."}
-   ]},
-   {id:"d1u11-cp12", lesson:"d1u11-l10", level:2, q:"Which belongs in your message to the printer, not in the print file?", options:[
-     {t:"The quantity, paper and deadline", ok:true, why:"These are the spec of the order."},
-     {t:"The bleed", why:"Bleed must be part of the PDF."},
-     {t:"The embedded fonts", why:"Fonts are embedded in the PDF."},
-     {t:"The crop marks around the trim of the page", why:"The layout app adds crop marks to the PDF."}
    ]},
    {id:"d1u11-cp13", lesson:"d1u11-l11", level:3, q:"Your preflight finds a word 2 mm from the trim and a date that doesn’t match its weekday. What do you do?", options:[
      {t:"Move the word inside the safe area, and ask the committee about the date", ok:true, why:"The file problem is yours to fix; the fact belongs to the client."},
@@ -1757,7 +1751,7 @@ ICA.addUnit({
      {t:"Any spread, because the printer joins them", why:"Pages on different sheets can shift against each other."}
    ]},
    {id:"d1u11-q12", lesson:"d1u11-l2", level:1, q:"What is perfect binding?", options:[
-     {t:"Gluing pages into a cover with a flat spine", ok:true, why:"Like most paperback books."},
+     {t:"Gluing pages into a cover with a flat spine", ok:true, why:"Most paperback books are bound like this."},
      {t:"Stapling folded sheets through the fold", why:"That is saddle stitching."},
      {t:"Binding that has no mistakes at all in the page order", why:"“Perfect” is the name of the method, not a quality."},
      {t:"Punching holes and adding a plastic coil", why:"That is coil or spiral binding."}
@@ -1775,7 +1769,7 @@ ICA.addUnit({
      {t:"Gatefold", why:"Its two side panels are narrower and open like doors."}
    ]},
    {id:"d1u11-q15", lesson:"d1u11-l3", level:1, q:"What size is an A4 sheet?", options:[
-     {t:"210 × 297 mm", ok:true, why:"The ISO 216 size used for most documents outside North America."},
+     {t:"210 × 297 mm", ok:true, why:"It is the ISO 216 size used for most documents outside North America."},
      {t:"216 × 279 mm", why:"That is US Letter."},
      {t:"148 × 210 mm", why:"That is A5, half of A4."},
      {t:"297 × 420 mm", why:"That is A3, twice the size of A4."}
@@ -1790,7 +1784,7 @@ ICA.addUnit({
      {t:"The weight in gsm, and whether it is text or cover", ok:true, why:"Pound numbers depend on the paper grade; gsm compares any paper directly."},
      {t:"The same “100 lb”, because pounds are international", why:"Most of the world uses gsm, and pound weights differ by grade."},
      {t:"Any glossy paper, because weight doesn’t matter for flyers", why:"Weight changes feel, stiffness and show-through."},
-     {t:"The thinnest paper, to save money on postage", why:"Too thin may show through and feel cheap."}
+     {t:"The thinnest paper, to save money on postage", why:"Paper that is too thin may show through and feel cheap."}
    ]},
    {id:"d1u11-q18", lesson:"d1u11-l3", level:2, q:"Which A size is closest to US Tabloid (11 × 17 inches)?", options:[
      {t:"A3", ok:true, why:"A3 is 297 × 420 mm; Tabloid is 279 × 432 mm."},
@@ -1871,7 +1865,7 @@ ICA.addUnit({
      {t:"9 inches", why:"That adds a quarter inch on each side."}
    ]},
    {id:"d1u11-q31", lesson:"d1u11-l5", level:3, q:"In Ravi’s poster file, a photo fills the top half and stops exactly at the trim line on three sides. What should he change?", options:[
-     {t:"Extend the photo 3 mm past the trim into the bleed", ok:true, why:"Then a small shift in the cut still lands inside the photo."},
+     {t:"Extend the photo 3 mm past the trim into the bleed", ok:true, why:"Then a small shift in the cut still falls inside the photo."},
      {t:"Move the whole photo inside the safe area, away from all edges", why:"Then it wouldn’t reach the edges, which is the design he wants."},
      {t:"Draw a thin white frame around it", why:"A thin frame near the trim shows any shift in the cut."},
      {t:"Nothing; printers always cut exactly", why:"Cuts can move slightly."}
@@ -1956,7 +1950,7 @@ ICA.addUnit({
    ]},
    {id:"d1u11-q45", lesson:"d1u11-l7", level:2, q:"Which is true of Scribus?", options:[
      {t:"It is free, needs a computer, and exports PDF/X with bleed", ok:true, why:"It is a free layout app for Windows, macOS and Linux."},
-     {t:"It is a phone app for editing and filtering your holiday photos", why:"Scribus is a desktop layout app."},
+     {t:"It is a phone app for editing and filtering your vacation photos", why:"Scribus is a desktop layout app."},
      {t:"It can only export PNG pictures", why:"It exports PDF, including PDF/X."},
      {t:"It is a print shop that sells paper", why:"It is software."}
    ]},
@@ -2041,8 +2035,8 @@ ICA.addUnit({
    {id:"d1u11-q59", lesson:"d1u11-l10", level:2, q:"What should a print plan settle before the design starts?", options:[
      {t:"Size, quantity, paper and the route to a file", ok:true, why:"They decide the page size, bleed and how colors must be set."},
      {t:"The headline typeface", why:"Important, but it comes after the job is defined."},
-     {t:"The color of one symbol", why:"A detail for later."},
-     {t:"The words of the thank-you email to the printer", why:"Useful, but not a planning decision."}
+     {t:"The color of one symbol", why:"That is a detail for later."},
+     {t:"The words of the thank-you email to the printer", why:"It is useful, but it is not a planning decision."}
    ]},
    {id:"d1u11-q60", lesson:"d1u11-l10", level:3, q:"Your poster has a white border and nothing touches the edges. Which route can work for a copy shop?", options:[
      {t:"The phone route: PNG to PDF, sent as “RGB PDF, no bleed”", ok:true, why:"No bleed is needed, so a simple PDF can be enough."},

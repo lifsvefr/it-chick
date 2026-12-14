@@ -139,7 +139,7 @@ ICA.addUnit({
         "**“`python` and `python3` are different languages.”** They are two names for starting the same interpreter. Which one works depends on your system.",
         "**“My script ran but showed nothing, so it’s broken.”** In a script, only `print()` produces output. A line like `2 + 3` is worked out and thrown away.",
         "**“An error means I broke something.”** An error is a message. Nothing on your device is harmed. Read it, fix the line, and run again.",
-        "**“I need to buy an editor.”** Python, IDLE, Thonny and VS Code are all free, and the Python Lab works on a phone."
+        "**“I need to buy an editor.”** Python, IDLE, Thonny and VS Code are all free, and so is the Python Lab."
       ]}
     ]}
    ],
@@ -1650,7 +1650,7 @@ ICA.addUnit({
     sources:[{t:"Python documentation: Data Structures (Dictionaries)", url:"https://docs.python.org/3/tutorial/datastructures.html#dictionaries"},{t:"Python documentation: Built-in Types, Mapping Types (dict)", url:"https://docs.python.org/3/library/stdtypes.html#mapping-types-dict"}], checked:"2026-11"},
 
    {id:"py-conditionals", title:"Decisions in Python: if, elif, else and indentation", aka:["if","elif","else","comparison","and","or","not","indentation","IndentationError","truthy"], tags:["python","control flow"],
-    summary:"if/elif/else runs the first block whose condition is True; indentation marks which lines belong to each block.",
+    summary:"With if, elif and else, Python runs the first block whose condition is True; indentation marks which lines belong to each block.",
     levels:{
      starter:[
       "Programs make decisions with **if**. Python asks a yes-or-no question, a **condition** such as `age < 12`, and runs the indented lines underneath only if the answer is True.",

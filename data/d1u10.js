@@ -133,7 +133,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l1-x1", after:3, type:"match", q:"Match each word to what it means.", pairs:[["Brand","What people think and feel about a business","It is built by everything the business does."],["Visual identity","Everything people see: logo, colors, type, pictures","The visible part that the business controls."],["Logo","One mark that stands for the business","Like a signature: the most visible part of the identity."],["Touchpoint","A place where someone meets the business","A sign, a bag, a receipt, a profile picture."]]},
+    {id:"d1u10-l1-x1", after:3, type:"match", q:"Match each word to what it means.", pairs:[["Brand","What people think and feel about a business","It is built by everything the business does."],["Visual identity","Everything people see: logo, colors, type, pictures","The visible part that the business controls."],["Logo","One mark that stands for the business","It works like a signature, and it is the most visible part of the identity."],["Touchpoint","A place where someone meets the business","Examples are a sign, a bag, a receipt and a profile picture."]]},
     {id:"d1u10-l1-x2", after:2, type:"sort", q:"Hoshi Bakery: sort each thing into the visual identity or the wider brand.", buckets:["Visual identity (what people see)","Wider brand only"], items:[
       {t:"Cream and plum colors", b:0, why:"Colors are part of the look the bakery controls."},
       {t:"The rounded typeface on the menu", b:0, why:"Typefaces are part of the visual identity."},
@@ -295,7 +295,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l2-x1", after:0, type:"match", q:"Match each kind of logo to its description.", pairs:[["Wordmark","The full name, specially lettered","The letters are the logo."],["Lettermark","Initials or a short form","Useful when the name is long."],["Pictorial mark","A simple picture of a real thing","An apple, a bird, a pomegranate."],["Abstract mark","A shape that isn’t a picture of anything","A swoosh, rings, overlapping circles."],["Emblem","The name inside a badge or seal","The words and the shape are one piece."]]},
+    {id:"d1u10-l2-x1", after:0, type:"match", q:"Match each kind of logo to its description.", pairs:[["Wordmark","The full name, specially lettered","The letters are the logo."],["Lettermark","Initials or a short form","Useful when the name is long."],["Pictorial mark","A simple picture of a real thing","Examples are an apple, a bird and a pomegranate."],["Abstract mark","A shape that isn’t a picture of anything","A swoosh, rings, overlapping circles."],["Emblem","The name inside a badge or seal","The words and the shape are one piece."]]},
     {id:"d1u10-l2-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 110"><rect class="d-panel" x="110" y="6" width="120" height="98" rx="8" stroke-width="1.5"/><g class="d-lup" stroke-width="3"><path d="M146 80 L170 30 L194 80 Z"/><path d="M158 80 L170 56 L182 80 Z"/></g></svg>', alt:"A logo made of a large outlined triangle with a smaller triangle inside it at the bottom. There are no words.", q:"A physiotherapy clinic uses this mark, with no name. It isn’t meant to look like any object. What kind of logo is it?", options:[
       {t:"An abstract mark", ok:true, why:"It is a shape that doesn’t picture a real thing."},
       {t:"A pictorial mark of a mountain", why:"The clinic doesn’t mean it as a mountain; it is a geometric shape."},
@@ -457,7 +457,7 @@ ICA.addUnit({
     {id:"d1u10-l3-x1", after:1, type:"mcq", q:"Which set of brand attributes will help a designer most?", options:[
       {t:"Calm, careful, traditional", ok:true, why:"These are specific, and they would be wrong for some rivals, so they guide choices."},
       {t:"Quality, professional, the best", why:"Every business says these, so they don’t help you choose anything."},
-      {t:"Modern, nice, good", why:"Too wide to guide a decision."},
+      {t:"Modern, nice, good", why:"These words are too wide to guide a decision."},
       {t:"Blue, round, big", why:"These are design choices, not feelings; the attributes should come first."}
     ]},
     {id:"d1u10-l3-x2", after:0, type:"sort", q:"Which of these belong in an identity brief?", buckets:["Belongs in the brief","Doesn’t belong yet"], items:[
@@ -639,14 +639,14 @@ ICA.addUnit({
       {t:"B", ok:true, why:"Its idea is in the shapes and the gap, so it survives one color."}
     ]},
     {id:"d1u10-l4-x6", after:3, type:"mcq", q:"What is a reversed logo?", options:[
-      {t:"The logo in a light color on a dark background", ok:true, why:"For dark photos, dark T-shirts and night-mode screens."},
+      {t:"The logo in a light color on a dark background", ok:true, why:"You use it on dark photos, dark T-shirts and night-mode screens."},
       {t:"The logo flipped left to right, as in a mirror", why:"Reversed means light on dark, not mirrored."},
       {t:"The logo with the letters in the opposite order", why:"Reversed means light on dark."},
       {t:"An older version of the logo", why:"That would be a previous logo, not a reversed one."}
     ]},
     {id:"d1u10-l4-x7", after:4, type:"order", q:"Put the versions of a responsive logo in order, from the most space to the least.", items:[
       {t:"Full logo: symbol, name and tagline", why:"For signs and large print, where there is room."},
-      {t:"Symbol and name, without the tagline", why:"For cards and website headers."},
+      {t:"Symbol and name, without the tagline", why:"This version is for cards and website headers."},
       {t:"Symbol alone", why:"For profile pictures and stickers."},
       {t:"Simplified symbol", why:"For favicons and other tiny spaces."}
     ]},
@@ -933,7 +933,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l6-x1", after:0, type:"match", q:"Match each part of an identity system to an example.", pairs:[["Logo versions","A horizontal lockup and a submark","Planned versions for different spaces."],["Graphic device","A band of seed dots on a menu","A shape from the logo used on its own."],["Picture style","Warm daylight photos of real fruit","Rules that make photos look like one brand."],["Voice","“Your juice is ready. Enjoy!”","How the brand writes."]]},
+    {id:"d1u10-l6-x1", after:0, type:"match", q:"Match each part of an identity system to an example.", pairs:[["Logo versions","A horizontal lockup and a submark","Planned versions for different spaces."],["Graphic device","A band of seed dots on a menu","It is a shape from the logo, used on its own."],["Picture style","Warm daylight photos of real fruit","Rules that make photos look like one brand."],["Voice","“Your juice is ready. Enjoy!”","How the brand writes."]]},
     {id:"d1u10-l6-x2", after:1, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="150" y="6" width="40" height="118" rx="3" stroke-width="2"/><text x="210" y="60" class="s">a tall, narrow</text><text x="210" y="78" class="s">banner</text></svg>', alt:"A tall, narrow empty banner shape.", q:"Which version of the logo fits this tall, narrow banner best?", options:[
       {t:"The stacked lockup", ok:true, why:"Symbol above the name suits tall spaces."},
       {t:"The horizontal lockup, made very small", why:"It would have to shrink until the name is hard to read."},
@@ -954,8 +954,8 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l6-x5", after:4, type:"mcq", q:"Anar’s voice is “fresh, fast, kind”. Which message fits it?", options:[
       {t:"“Sorry, we’re out of mango today. Try the peach?”", ok:true, why:"Short, friendly, and it offers help."},
-      {t:"“Mango is currently unavailable due to supply issues.”", why:"Correct, but formal and cold."},
-      {t:"“NO MANGO!!!”", why:"Fast, but not kind, and capitals sound like shouting."},
+      {t:"“Mango is currently unavailable due to supply issues.”", why:"It is correct, but it sounds formal and cold."},
+      {t:"“NO MANGO!!!”", why:"It is fast, but not kind, and capitals sound like shouting."},
       {t:"“We regret to inform customers that mango cannot be supplied.”", why:"Much too formal for this brand."}
     ]},
     {id:"d1u10-l6-x6", after:5, type:"mcq", q:"A festival changes the color of its logo every year. What makes this a flexible identity rather than a messy one?", options:[
@@ -965,11 +965,11 @@ ICA.addUnit({
       {t:"Nothing stays the same from year to year", why:"Then people can’t recognize it."}
     ]},
     {id:"d1u10-l6-x7", after:3, type:"spot", q:"Here are Baraka Plants’ notes for new photos. Tap the notes that break its picture rules: real plants and people, daylight, warm and natural.", ask:"break the picture rules", parts:[
-      {t:"Plants on the shop’s wooden table, in daylight", flag:false, why:"Real products, daylight, natural setting."},
+      {t:"Plants on the shop’s wooden table, in daylight", flag:false, why:"It shows real products in daylight, in a natural setting."},
       " · ",
       {t:"Amina’s hands repotting a plant", flag:false, why:"Real people at work fit the rules."},
       " · ",
-      {t:"A stock photo of a jungle at night", flag:true, why:"Stock, dark, and not the shop’s own plants."},
+      {t:"A stock photo of a jungle at night", flag:true, why:"It is a dark stock photo, and it doesn’t show the shop’s own plants."},
       " · ",
       {t:"A customer (with permission) holding her first plant", flag:false, why:"Real customers, with permission, fit the rules."},
       " · ",
@@ -1188,7 +1188,7 @@ ICA.addUnit({
     {h:"A misuse sheet you can build", body:[
       "In lesson 7 you saw the common don’ts. In the guide, show two or three of them as pictures, next to one correct version. Choose the mistakes people are most likely to make with **this** logo.",
       {list:[
-        "**Stretched:** in the Design Lab, select a **Symbol** and untick **Keep proportions**. Then type a different **Width** and **Height**. Use this only to show the mistake.",
+        "**Stretched:** in the Design Lab, select a **Symbol** and uncheck **Keep proportions**. Then type a different **Width** and **Height**. Use this only to show the mistake.",
         "**Wrong color:** the same symbol in a color that is not in the palette, such as a bright green.",
         "**Turned:** the symbol with **Rotate** at 30°. (Rotate turns one block, so for a lockup, show only the symbol turned.)",
         "**On a busy background:** the logo on top of an **＋ Image** pattern."
@@ -1210,7 +1210,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u10-l11-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: brand guide, part 2",
        prompt:"Finish the Baraka Plants brand guide: add the colors with roles and codes, the typefaces, and a correct version with two don’ts in the bottom half of the page.",
-       text:"**Brand guide, part 2: colors, type and don’ts.**\n\nWhen the task opens, choose **Start from a saved version…** and pick your “Guide part 1” from lesson 7. (If you didn’t save it, start on the blank page and leave the top half empty.)\n\nColors: deep teal #1E5B5B, marigold #F2C14E, clay #A8432A, warm white #FBF6EE, ink #2B2B2B. Type: Zilla Slab for headings, Open Sans for text. Make sure **Grid** is on, and use only the **bottom half** of the page.\n\n1. **Colors:** a **Box** for each color in a row, with its role and HEX code under it. A warm white Box almost disappears on a white page, so put a slightly larger ink Box behind it as a thin frame.\n2. One line about the color most likely to be misused: “Marigold is for shapes and highlights only: never text on white.”\n3. **Typefaces:** a sample line set in each font, with its name and use.\n4. **Do and don’t:** three light panels side by side. In the first, the leaf, correct, labeled “✓ Correct”. In the second, a stretched leaf: select the symbol, untick **Keep proportions**, and type a Width and Height that don’t match. In the third, the leaf in a color outside the palette. Label each don’t with ✗.\n5. A last line: who to ask.\n6. Save, and name the version “Guide complete”. Then **Zoom −** until the page fits your screen: could a stranger follow it?",
+       text:"**Brand guide, part 2: colors, type and don’ts.**\n\nWhen the task opens, choose **Start from a saved version…** and pick your “Guide part 1” from lesson 7. (If you didn’t save it, start on the blank page and leave the top half empty.)\n\nColors: deep teal #1E5B5B, marigold #F2C14E, clay #A8432A, warm white #FBF6EE, ink #2B2B2B. Type: Zilla Slab for headings, Open Sans for text. Make sure **Grid** is on, and use only the **bottom half** of the page.\n\n1. **Colors:** a **Box** for each color in a row, with its role and HEX code under it. A warm white Box almost disappears on a white page, so put a slightly larger ink Box behind it as a thin frame.\n2. One line about the color most likely to be misused: “Marigold is for shapes and highlights only: never text on white.”\n3. **Typefaces:** a sample line set in each font, with its name and use.\n4. **Do and don’t:** three light panels side by side. In the first, the leaf, correct, labeled “✓ Correct”. In the second, a stretched leaf: select the symbol, uncheck **Keep proportions**, and type a Width and Height that don’t match. In the third, the leaf in a color outside the palette. Label each don’t with ✗.\n5. A last line: who to ask.\n6. Save, and name the version “Guide complete”. Then **Zoom −** until the page fits your screen: could a stranger follow it?",
        rubric:["Each color has a Box, its role and its HEX code","The page says which color must never carry small text","Each typeface is shown in a sample with its name and use","There is a correct version and at least two labeled don’ts","Nothing overlaps, and the bottom half lines up with the top half","I saved and named the finished guide"]},
       "A model is at the start of the next part."
     ]},
@@ -1261,9 +1261,9 @@ ICA.addUnit({
       {t:"C", ok:true, why:"5.57 : 1 is above the 4.5 : 1 that small text needs."}
     ]},
     {id:"d1u10-l11-x3", after:1, type:"sort", q:"Sort these lines from a type section.", buckets:["Clear enough to follow","Too vague"], items:[
-      {t:"Headings: Zilla Slab 700", b:0, why:"A named font and weight."},
-      {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"Name, weight and a minimum size."},
-      {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"A named fallback."},
+      {t:"Headings: Zilla Slab 700", b:0, why:"It names a font and a weight."},
+      {t:"Text: Open Sans 400, at least 9 pt in print", b:0, why:"It gives the name, the weight and a minimum size."},
+      {t:"If the fonts are missing, use Georgia and Arial", b:0, why:"It names a fallback."},
       {t:"Use a friendly font for headings", b:1, why:"Hundreds of fonts could be called friendly."},
       {t:"Keep text a readable size", b:1, why:"No number, so everyone guesses."}
     ]},
@@ -1274,7 +1274,7 @@ ICA.addUnit({
       {t:"Because every font needs a second font to work", why:"A font works alone; the fallback is a backup."}
     ]},
     {id:"d1u10-l11-x5", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g class="d-panel" stroke-width="1.5"><rect x="6" y="6" width="104" height="90" rx="6"/><rect x="118" y="6" width="104" height="90" rx="6"/><rect x="230" y="6" width="104" height="90" rx="6"/></g><path class="d-sage" d="M36 84 C36 56 54 40 78 36 C78 66 60 84 36 84 Z" stroke-width="2.5"/><g transform="rotate(30 170 60)"><path class="d-sage" d="M148 84 C148 56 166 40 190 36 C190 66 172 84 148 84 Z" stroke-width="2.5"/></g><path class="d-gold" d="M240 70 C240 56 282 42 324 40 C324 56 282 70 240 70 Z" stroke-width="2.5"/><text x="58" y="114" text-anchor="middle" class="s">A</text><text x="170" y="114" text-anchor="middle" class="s">B</text><text x="282" y="114" text-anchor="middle" class="s">C</text></svg>', alt:"Three leaf logos in panels. A has normal proportions and the brand color. B is the same leaf turned at an angle. C is pulled wide and flat and in a different color.", q:"A volunteer’s misuse sheet shows these three panels. Which one should be labeled “✓ Correct”?", options:[
-      {t:"A", ok:true, why:"Normal proportions, no turning, the brand color."},
+      {t:"A", ok:true, why:"It has normal proportions, no turning and the brand color."},
       {t:"B", why:"It is turned: a don’t."},
       {t:"C", why:"It shows two mistakes at once, stretched and recolored. A good don’t shows only one."}
     ]},
@@ -1406,13 +1406,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","Use the one-color version."],["Embroidered cap","No fine lines or small text","Use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Center the submark."],["Shop sign","Seen from far away","Make the name large, with strong contrast."]]},
+    {id:"d1u10-l8-x1", after:1, type:"match", q:"Match each touchpoint to its main limit.", pairs:[["Receipt","Black only, low print quality","Use the one-color version."],["Embroidered cap","No fine lines or small text","Use a bold submark."],["Profile picture","A tiny circle that cuts off corners","Center the submark so the corners don’t cut it off."],["Shop sign","Seen from far away","Make the name large, with strong contrast."]]},
     {id:"d1u10-l8-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">A</text><circle class="d-panel" cx="85" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="85" cy="74" r="24" stroke-width="3"/><path class="d-rose" d="M75 52 L79 42 L85 50 L91 42 L95 52 Z" stroke-width="2"/><text x="180" y="18" font-weight="bold">B</text><circle class="d-panel" cx="255" cy="70" r="50" stroke-width="2"/><circle class="d-rose" cx="215" cy="70" r="14" stroke-width="2.5"/><rect class="d-inkf" x="234" y="64" width="84" height="12"/></svg>', alt:"Two round profile pictures. A shows the pomegranate symbol alone, centered with space around it. B shows the symbol with a wide block of words beside it; the words run off the right edge of the circle.", q:"Which profile picture follows this lesson’s advice?", options:[
       {t:"A", ok:true, why:"The submark is centered and whole inside the round crop."},
       {t:"B", why:"The wide lockup is cut off by the circle, and the words are too small."}
     ]},
     {id:"d1u10-l8-x3", after:3, type:"mcq", q:"What is a mockup?", options:[
-      {t:"A design shown in a realistic setting", ok:true, why:"Such as a card on a table or a sign on a shop front."},
+      {t:"A design shown in a realistic setting", ok:true, why:"Examples are a card on a table or a sign on a shop front."},
       {t:"A joke version of a rival’s logo", why:"That would be a parody, not a mockup."},
       {t:"The first thumbnail sketch of a logo", why:"Thumbnails come at the start; mockups show a developed design in place."},
       {t:"A list of all the touchpoints that a business needs", why:"That is a plan; a mockup is a picture of the design in use."}
@@ -1441,7 +1441,7 @@ ICA.addUnit({
     ]},
     {id:"d1u10-l8-x8", after:3, type:"sort", q:"Sort these mockups for a small café with a one-color print budget.", buckets:["Honest","Misleading"], items:[
       {t:"The one-color logo on a plain paper cup", b:0, why:"It shows what the budget really allows."},
-      {t:"The sign shown at its real size on a photo of the real shop front", b:0, why:"Real size in the real place."},
+      {t:"The sign shown at its real size on a photo of the real shop front", b:0, why:"It shows the real size in the real place."},
       {t:"The profile picture shown at its tiny real size on a phone", b:0, why:"Real conditions show real problems."},
       {t:"The logo pressed in gold foil on black card", b:1, why:"Gold foil is not in the budget."},
       {t:"The sign filling a whole photo of the street, much bigger than the real wall", b:1, why:"It hides how small the real sign will look."}
@@ -1610,7 +1610,7 @@ ICA.addUnit({
       {t:"Deciding which of two designers owns a disputed logo", why:"It classifies goods and services for trademark applications."}
     ]},
     {id:"d1u10-l9-x5", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><g class="d-panel" stroke-width="1.5"><rect x="8" y="8" width="156" height="72" rx="6"/><rect x="176" y="8" width="156" height="72" rx="6"/><rect x="8" y="90" width="156" height="72" rx="6"/><rect x="176" y="90" width="156" height="72" rx="6"/></g><text x="20" y="28" font-weight="bold">A</text><circle class="d-sage" cx="60" cy="52" r="16" stroke-width="2"/><text x="84" y="50" class="s">plant shop</text><text x="84" y="66" class="s">vs plant shop</text><text x="188" y="28" font-weight="bold">B</text><circle class="d-sage" cx="228" cy="52" r="16" stroke-width="2"/><text x="252" y="50" class="s">plant shop</text><text x="252" y="66" class="s">vs tire shop</text><text x="20" y="110" font-weight="bold">C</text><path class="d-gold" d="M46 150 L60 116 L74 150 Z" stroke-width="2"/><text x="84" y="132" class="s">plant shop</text><text x="84" y="148" class="s">vs tire shop</text><text x="188" y="110" font-weight="bold">D</text><rect class="d-lup" x="214" y="118" width="28" height="28" stroke-width="2"/><text x="252" y="132" class="s">plant shop</text><text x="252" y="148" class="s">vs bakery</text></svg>', alt:"Four cases. A: a green leaf circle logo, a plant shop against another plant shop with a very similar logo. B: the same similar logos, a plant shop against a tire shop. C: a triangle logo, a plant shop against a tire shop. D: a square logo, a plant shop against a bakery.", q:"In each case, the first business has a green circle logo, and the second uses the logo shown. Which case has the highest risk of confusion?", options:[
-      {t:"A", ok:true, why:"Similar marks and the same kind of business: the highest risk."},
+      {t:"A", ok:true, why:"Similar marks and the same kind of business give the highest risk."},
       {t:"B", why:"The marks are similar, but plant shops and tire shops are unrelated."},
       {t:"C", why:"Different marks and unrelated businesses: low risk."},
       {t:"D", why:"Different marks and fairly unrelated businesses."}
@@ -1931,12 +1931,6 @@ ICA.addUnit({
      {t:"Logo: a tooth", why:"That jumps to a design before the brief is done, and every dentist uses a tooth."},
      {t:"The designer likes purple", why:"The brief is about the client and customers."}
    ]},
-   {id:"d1u10-cp04", lesson:"d1u10-l4", level:2, q:"A logo’s fine lines disappear at favicon size. What is the best fix?", options:[
-     {t:"A simpler version with thicker lines for small sizes", ok:true, why:"A responsive set keeps the idea and drops what fails."},
-     {t:"Make the favicon larger than 16 pixels on every website", why:"Browsers decide favicon sizes; plan for small."},
-     {t:"Add a glow so the lines are easier to see", why:"Effects add blur; simplify instead."},
-     {t:"Use a photo of the logo instead", why:"A photo makes detail even harder to see small."}
-   ]},
    {id:"d1u10-cp05", lesson:"d1u10-l5", level:2, q:"A bakery’s pink text on white measures 3.2 : 1. It is used for opening hours in small type. What should the designer do?", options:[
      {t:"Darken the pink until small text passes 4.5 : 1", ok:true, why:"A darker version usually still feels like the brand color."},
      {t:"Keep it; brand colors are exempt from contrast rules", why:"Only text inside a logo is exempt."},
@@ -1952,7 +1946,7 @@ ICA.addUnit({
    {id:"d1u10-cp07", lesson:"d1u10-l7", level:2, q:"Which rule from a brand guide is clear enough for a printer to follow?", options:[
      {t:"Keep space equal to the symbol’s width on all sides", ok:true, why:"It is exact and works at any size."},
      {t:"Give the logo some breathing room around it when you can", why:"Too vague; every printer will guess differently."},
-     {t:"Use our colors in a nice way", why:"Vague, with no codes."},
+     {t:"Use our colors in a nice way", why:"It is vague and gives no codes."},
      {t:"Make the logo look good", why:"Not a rule anyone can check."}
    ]},
    {id:"d1u10-cp08", lesson:"d1u10-l8", level:2, q:"A designer’s mockup shows a logo on a white bag, but the client will use brown paper bags. What should the designer do?", options:[
@@ -1962,7 +1956,7 @@ ICA.addUnit({
      {t:"Tell the client to switch to white bags", why:"Design for the client’s real materials first."}
    ]},
    {id:"d1u10-cp09", lesson:"d1u10-l9", level:3, q:"Hamid wants to call his new phone repair shop “QuickFix” with a lightning logo. A search shows an existing phone repair chain in his country called “Kwik Fix” with a lightning bolt. What should he do?", options:[
-     {t:"Choose a clearly different name and mark", ok:true, why:"Similar sound, similar logo and the same service: high risk of confusion."},
+     {t:"Choose a clearly different name and mark", ok:true, why:"A similar sound, a similar logo and the same service give a high risk of confusion."},
      {t:"Keep it, because the spelling is different", why:"Marks are compared as a whole, including sound."},
      {t:"Keep it, but add ™", why:"™ doesn’t prevent confusion."},
      {t:"Keep the name and change only the color of the bolt", why:"A color change alone is not enough."}
@@ -1978,12 +1972,6 @@ ICA.addUnit({
      {t:"B", why:"A dark outline on a dark background nearly disappears; a reversed logo is light on dark."},
      {t:"Both", why:"B’s dark outline almost disappears on the dark box."},
      {t:"Neither", why:"A is a proper reversed version: light on dark."}
-   ]},
-   {id:"d1u10-cp12", lesson:"d1u10-l9", level:2, q:"A client wants a small ® next to her new logo. She hasn’t registered it anywhere. What should the designer say?", options:[
-     {t:"Use ™ for now; ® is only for registered marks", ok:true, why:"™ shows a claim; false use of ® is an offense in many countries."},
-     {t:"® is fine, because every logo is registered automatically", why:"Trademarks are not registered automatically."},
-     {t:"® is fine if the logo is original and drawn by hand", why:"Originality doesn’t make a mark registered."},
-     {t:"Neither symbol may ever be used by a small business", why:"Small businesses may use ™, and ® once registered."}
    ]},
    {id:"d1u10-cp13", lesson:"d1u10-l11", level:2, q:"A guide lists five color codes and nothing else. What is the most useful thing to add?", options:[
      {t:"A job for each color, and which colors may carry text", ok:true, why:"Codes say which color; jobs and text pairs say how to use it."},
@@ -2494,10 +2482,10 @@ ICA.addUnit({
      {t:"The logo with a shadow", why:"That is a misuse, not a device."}
    ]},
    {id:"d1u10-q35", lesson:"d1u10-l6", level:3, q:"Mei writes notices for a library with a calm, friendly voice. Which notice fits?", options:[
-     {t:"“We’re closed on Monday for cleaning. See you Tuesday!”", ok:true, why:"Short, plain and friendly."},
-     {t:"“Patrons are hereby notified of a closure on Monday.”", why:"Formal and cold."},
-     {t:"“CLOSED MONDAY. NO EXCEPTIONS.”", why:"Capitals sound like shouting; not friendly."},
-     {t:"“Due to operational requirements, services will be suspended.”", why:"Vague and formal."}
+     {t:"“We’re closed on Monday for cleaning. See you Tuesday!”", ok:true, why:"It is short, plain and friendly."},
+     {t:"“Patrons are hereby notified of a closure on Monday.”", why:"It sounds formal and cold."},
+     {t:"“CLOSED MONDAY. NO EXCEPTIONS.”", why:"Capitals sound like shouting, so it isn’t friendly."},
+     {t:"“Due to operational requirements, services will be suspended.”", why:"It is vague and formal."}
    ]},
    {id:"d1u10-q36", lesson:"d1u10-l6", level:2, q:"A festival’s logo shape and typeface stay fixed, but its color changes each year from a set list. What is this?", options:[
      {t:"A flexible identity", ok:true, why:"Some parts vary, inside written rules."},
@@ -2520,9 +2508,9 @@ ICA.addUnit({
    ]},
    {id:"d1u10-q39", lesson:"d1u10-l7", level:1, q:"Which of these usually belongs in a brand guide?", options:[
      {t:"Pictures of what not to do with the logo", ok:true, why:"Misuse examples prevent common mistakes."},
-     {t:"The business’s bank details", why:"Not part of using the identity."},
-     {t:"All of the designer’s rejected sketches and early ideas", why:"Useful in the process, not for users of the identity."},
-     {t:"The prices of every product", why:"Not part of the identity rules."}
+     {t:"The business’s bank details", why:"Bank details are not part of using the identity."},
+     {t:"All of the designer’s rejected sketches and early ideas", why:"They are useful in the process, but not for people who use the identity."},
+     {t:"The prices of every product", why:"Prices are not part of the identity rules."}
    ]},
    {id:"d1u10-q40", lesson:"d1u10-l7", level:2, q:"A guide says: “Minimum size: 30 mm in print, 120 px on screen.” Where does this number come from?", options:[
      {t:"The reduction test", ok:true, why:"It is the smallest size where the logo still works."},
@@ -2556,7 +2544,7 @@ ICA.addUnit({
      {t:"Mockups should never show shop fronts", why:"Shop fronts are a good setting; the size is wrong."}
    ]},
    {id:"d1u10-q45", lesson:"d1u10-l8", level:1, q:"What is a brand application?", options:[
-     {t:"Using the identity on one real touchpoint", ok:true, why:"Such as a sign, a cup or a social post."},
+     {t:"Using the identity on one real touchpoint", ok:true, why:"Examples are a sign, a cup or a social post."},
      {t:"A phone app that every brand must build", why:"In branding, an application means a use on a real object."},
      {t:"A form to apply for a trademark", why:"That is a trademark application."},
      {t:"A list of brand words", why:"Those are brand attributes."}
@@ -2584,7 +2572,7 @@ ICA.addUnit({
      {t:"They are mainly by country or region", ok:true, why:"Protection is national or regional; the Madrid System helps apply in many places."},
      {t:"One registration protects a mark worldwide", why:"There is no single worldwide registration."},
      {t:"They start automatically, like copyright, everywhere", why:"Trademarks mainly come from registration, and in some countries from use."},
-     {t:"They last for exactly five years and can’t be renewed", why:"Usually ten years, renewable."}
+     {t:"They last for exactly five years and can’t be renewed", why:"They usually last ten years and can be renewed."}
    ]},
    {id:"d1u10-q50", lesson:"d1u10-l9", level:1, q:"How many classes does the Nice Classification have?", options:[
      {t:"45", ok:true, why:"34 for goods and 11 for services."},
@@ -2632,7 +2620,7 @@ ICA.addUnit({
    {id:"d1u10-q57", lesson:"d1u10-l10", level:2, q:"Rosa’s accent yellow is 1.77 : 1 on white. How should it be used?", options:[
      {t:"For shapes and stickers, never for text on white", ok:true, why:"Text needs 4.5 : 1; shapes can use the accent."},
      {t:"For the phone number, to make it stand out on the card", why:"The phone number would be hard to read."},
-     {t:"For all body text, as the brand color", why:"Far below the contrast needed for text."},
+     {t:"For all body text, as the brand color", why:"1.77 : 1 is far below the contrast needed for text."},
      {t:"Not at all; it should be removed", why:"It can still be used for shapes and highlights."}
    ]},
    {id:"d1u10-q58", lesson:"d1u10-l10", level:1, q:"Which free app would you use to draw a logo as a clean vector and save it as SVG?", options:[
@@ -2658,7 +2646,7 @@ ICA.addUnit({
      {t:"Its job, such as main color, accent or text", ok:true, why:"A job tells people how to use the color, not only which one it is."},
      {t:"Which designer chose it", why:"That doesn’t help anyone use the color."},
      {t:"How much the paint costs", why:"Costs are not part of the identity rules."},
-     {t:"Its meaning in color psychology", why:"Such meanings are weak and vary; jobs and contrast are what people need."}
+     {t:"Its meaning in color psychology, such as trust or energy", why:"Such meanings are weak and vary; jobs and contrast are what people need."}
    ]},
    {id:"d1u10-q62", lesson:"d1u10-l11", level:2, q:"A café’s accent is a light orange. On white it measures 2.1 : 1. Which rule should its guide contain?", options:[
      {t:"Light orange for shapes and highlights only, never text on white", ok:true, why:"2.1 : 1 is far below the 4.5 : 1 that small text needs."},
@@ -2668,7 +2656,7 @@ ICA.addUnit({
    ]},
    {id:"d1u10-q63", lesson:"d1u10-l11", level:1, q:"What is a type specimen in a brand guide?", options:[
      {t:"A short sample set in the font itself, with its name and use", ok:true, why:"It lets people recognize the font, not only read its name."},
-     {t:"A list of every font installed on the designer’s computer", why:"A guide shows only the brand fonts."},
+     {t:"A list of every font that is installed on the designer’s computer", why:"A guide shows only the brand fonts."},
      {t:"The license file of the font", why:"The license matters, but a specimen is a visible sample."},
      {t:"A photo of the shop sign", why:"That is an application, not a specimen."}
    ]},
@@ -2694,7 +2682,7 @@ ICA.addUnit({
    {id:"d1u10-q67", lesson:"d1u10-l12", level:1, q:"Why make a second touchpoint, such as a social post, after the business card?", options:[
      {t:"To check that the look works in another shape and setting", ok:true, why:"A system must look like one business on every touchpoint."},
      {t:"To try a completely new logo", why:"The point is to reuse the same logo and colors."},
-     {t:"Because business cards are no longer used", why:"Cards are still used; a system covers many touchpoints."},
+     {t:"Because business cards are no longer used by most small businesses", why:"Cards are still used; a system covers many touchpoints."},
      {t:"To use up the accent color", why:"The accent stays small; the goal is consistency."}
    ]},
    {id:"d1u10-q68", lesson:"d1u10-l12", level:2, q:"Rosa is about to order a metal sign. Which check costs least and catches the most likely problem?", options:[
@@ -2712,13 +2700,13 @@ ICA.addUnit({
    {id:"d1u10-q70", lesson:"d1u10-l12", level:2, q:"Rosa’s post heading breaks after “Free bike safety” and leaves “check” alone on the second line. What should she do?", options:[
      {t:"Press Enter after “Free bike”, so the lines read “Free bike / safety check”", ok:true, why:"A chosen line break keeps related words together."},
      {t:"Make the text box wider than the post", why:"Words would run into the unsafe area."},
-     {t:"Shrink the heading until it fits on one line, however small", why:"The heading must stay the first thing people read."},
+     {t:"Shrink the heading until the whole heading fits on one line, however small it gets", why:"The heading must stay the first thing people read."},
      {t:"Leave it; line breaks don’t matter", why:"A lonely word looks like a mistake and slows reading."}
    ]},
    {id:"d1u10-q71", lesson:"d1u10-l12", level:2, q:"A reverse image search finds a chain-link logo used by a bike shop in Rosa’s own city. What should she do?", options:[
      {t:"Change the mark clearly, or get advice, before ordering anything", ok:true, why:"Similar marks for the same kind of business in the same place mean high risk."},
      {t:"Change only the color of the chain link", why:"Marks are compared as a whole; a color change is not enough."},
-     {t:"Keep it, because she drew hers without copying", why:"Accidental look-alikes can still confuse customers."},
+     {t:"Keep it, because she drew hers herself without copying anyone’s logo", why:"Accidental look-alikes can still confuse customers."},
      {t:"Add ™, which solves the problem", why:"™ is only a claim; it doesn’t remove confusion."}
    ]},
    {id:"d1u10-q72", lesson:"d1u10-l12", level:1, q:"In which order should Rosa finish her identity?", options:[

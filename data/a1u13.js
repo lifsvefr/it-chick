@@ -32,7 +32,7 @@ ICA.addUnit({
       {lead:"This unit is about speaking at work: meetings, updates, interviews, pitches, online talks, messages and negotiations."},
       "The unit ends with a recorded mock interview. So before you learn anything new, record one interview answer the way you would give it today. You will do the same task in lesson 11 and compare the two takes. Read the card, then record once, without practicing first.",
       {lab:"speak", task:"a1u13-l1-s0", t:"Starting recording: an interview answer", prompt:"Answer the interview question on the card in about 90 seconds. Set the scene briefly, say what you had to do, say what you did yourself, say what happened in the end, and link your answer to the job. Do it once, without practicing first.", seconds:90, textLabel:"Your card", text:"**The job (invented):** team coordinator at Brightwell Community Health, a small group of clinics. The job ad asks for “someone who stays calm when plans change and helps a team solve problems.”\n\n**The interviewer asks:** “Tell me about a time when something went wrong in a project or a group activity, and you helped to fix it.”\n\n**Your example can come from anywhere:** work, study, volunteering, a club, a sports team or your family. Don’t use real names.\n\n**Your answer (about 90 seconds):** set the scene briefly · what you had to do · what you did yourself · what happened in the end · why this matters for the job.", rubric:["I set the scene in one or two sentences","I said what I had to do, or what the goal was","I described what I did myself, using “I”","I said what happened in the end","I linked my answer to the job","The answer took about 90 seconds (75 to 105)"]},
-      "Play your take once. Tick only the points you can clearly hear. Then keep it and leave it: you will need it in lesson 11."
+      "Play your take once. Check off only the points you can clearly hear. Then keep it and leave it: you will need it in lesson 11."
     ]},
     {h:"What meetings are for", body:[
       {lead:"Most work meetings have one of four jobs: to share information, to solve a problem, to make a decision, or to keep a team connected."},
@@ -195,11 +195,11 @@ ICA.addUnit({
     {h:"Your turn 1: rewrite the agenda", body:[
       {h:"Your turn 1"},
       "A school parents’ group has this agenda: **1. Fundraising. 2. Bake sale. 3. Website.**",
-      "Rewrite each item as a question. Add the kind of outcome (decide, collect, plan or inform) and a time. The whole meeting is 40 minutes. You know three facts. The group must choose between a fun run and a raffle. The bake sale needs four helpers on 12 May. The website has old contact details.",
+      "Rewrite each item as a question. Add the kind of outcome (decide, collect, plan or inform) and a time. The whole meeting is 40 minutes. You know three facts. The group must choose between a fun run and a raffle. The bake sale needs four helpers on May 12. The website has old contact details.",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"1. Should our spring fundraiser be a fun run or a raffle? (Decide, 20 min)\n2. Who can help at the bake sale on 12 May? We need four people. (Plan, 10 min)\n3. Which contact details on the website are out of date, and who will fix them? (Collect and plan, 5 min)\n(5 minutes for the recap at the end)", label:"Model agenda"},
+      {ex:"1. Should our spring fundraiser be a fun run or a raffle? (Decide, 20 min)\n2. Who can help at the bake sale on May 12? We need four people. (Plan, 10 min)\n3. Which contact details on the website are out of date, and who will fix them? (Collect and plan, 5 min)\n(5 minutes for the recap at the end)", label:"Model agenda"},
       "Your times may be different. Check that the decision gets the most time, and that you left a few minutes for the close."
     ]},
     {h:"Opening a meeting in a minute", body:[
@@ -234,7 +234,7 @@ ICA.addUnit({
     ]},
     {h:"Closing: decisions, owners, dates", body:[
       "Leave the last few minutes for the close. A good close has three parts.",
-      {ol:["**Say what was decided.** “We’re opening late on Thursdays for one month.”","**Say who does what by when.** “Rosa updates the website by Friday. Andile tells the market organizers.” Each [[action-item]] has a person, a task and a date.","**Say what happens next.** “We’ll look at the sales on 3 June.”"]},
+      {ol:["**Say what was decided.** “We’re opening late on Thursdays for one month.”","**Say who does what by when.** “Rosa updates the website by Friday. Andile tells the market organizers.” Each [[action-item]] has a person, a task and a date.","**Say what happens next.** “We’ll look at the sales on June 3.”"]},
       "Then send a short written [[recap-message|recap]] the same day. People remember a meeting differently. The recap gives everyone the same version, and a chance to correct it."
     ]},
     {h:"Worked example: Farhan chairs the volunteers", body:[
@@ -365,17 +365,17 @@ ICA.addUnit({
     ]},
     {h:"Worked example: Ji-ho’s weekly update", body:[
       "Ji-ho manages the move of a small dental clinic’s patient records to a new system. Here is his update to the clinic owner, before and after he used the four parts.",
-      {ex:"Before: “Hi. Well, this week was busy. We had the training session on Tuesday, which went OK, although two people couldn’t come. Then the data company sent the test file, and we checked it, and there were some issues with dates…”\n\nAfter: “The move is at risk: amber. Dates in about 300 older records are in the wrong format. The data company is fixing them, and we’ll check again on Monday. If that works, we still go live on 1 March. I need one decision: can the two staff who missed training do it on Saturday morning?”", label:"Ji-ho’s update, before and after"},
-      "The after version gives the headline and status in the first sentence, one fact about the problem, what happens next with dates (Monday, then 1 March), and one clear need."
+      {ex:"Before: “Hi. Well, this week was busy. We had the training session on Tuesday, which went OK, although two people couldn’t come. Then the data company sent the test file, and we checked it, and there were some issues with dates…”\n\nAfter: “The move is at risk: amber. Dates in about 300 older records are in the wrong format. The data company is fixing them, and we’ll check again on Monday. If that works, we still go live on March 1. I need one decision: can the two staff who missed training do it on Saturday morning?”", label:"Ji-ho’s update, before and after"},
+      "The after version gives the headline and status in the first sentence, one fact about the problem, what happens next with dates (Monday, then March 1), and one clear need."
     ]},
     {h:"Your turn 2: build an update", body:[
       {h:"Your turn 2"},
       "Turn these notes into a four-part spoken update (headline, status, next, need). Write it as you would say it, in four or five sentences.",
-      {ex:"Project: new signs for the community garden\nDone: designs approved; printer chosen\nProblem: the metal posts cost $180 more than planned\nNext: order the signs on 2 April; install on the 15th\nNeed: the committee to approve the extra $180 or choose wooden posts", label:"Notes"},
+      {ex:"Project: new signs for the community garden\nDone: designs approved; printer chosen\nProblem: the metal posts cost $180 more than planned\nNext: order the signs on April 2; install on the 15th\nNeed: the committee to approve the extra $180 or choose wooden posts", label:"Notes"},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"“The garden signs are amber, at risk, because of one budget question. The designs are approved and we’ve chosen a printer. The metal posts cost $180 more than we planned. If we decide on the posts this week, I can order on 2 April and we’ll still install on the 15th. Can the committee approve the extra $180, or should we switch to wooden posts?”", label:"Model update"},
+      {ex:"“The garden signs are amber, at risk, because of one budget question. The designs are approved and we’ve chosen a printer. The metal posts cost $180 more than we planned. If we decide on the posts this week, I can order on April 2 and we’ll still install on the 15th. Can the committee approve the extra $180, or should we switch to wooden posts?”", label:"Model update"},
       "Check that your headline mentions the budget question, and that the need is a clear choice the committee can make."
     ]},
     {h:"Numbers in an update", body:[
@@ -384,11 +384,11 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: give an update", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u13-l3-s1", t:"Your turn 3: a spoken update", prompt:"Give the update on the card to your manager in about 45 seconds. Start with a headline, give the status, say the problem with its impact, say what happens next, and finish with one clear need.", seconds:45, textLabel:"Your card", text:"**The project (invented):** moving Copperleaf Foods’ customer newsletter to a new email service. The first newsletter goes out on 30 June.\n\n**Done:** three of the four templates; 12,400 email addresses imported.\n\n**Problem:** about 900 addresses (about 7%) failed to import because they are in an old format. If they aren’t fixed by 20 June, those customers will miss the first newsletter.\n\n**Next:** fix the format with IT on Tuesday; finish the last template on Thursday.\n\n**Need:** your approval for two hours of IT time.\n\n**Status:** amber (at risk).\n\n**Your update (about 45 seconds):** headline · status · problem and impact · next · need.", rubric:["I started with a headline","I gave the status and said what it means","I said the problem and its impact","I said what happens next, with a day","I finished with one clear need","The update took about 45 seconds"], model:"The newsletter move is at risk: amber. We can still go out on 30 June, but I need one approval from you."},
+      {lab:"speak", task:"a1u13-l3-s1", t:"Your turn 3: a spoken update", prompt:"Give the update on the card to your manager in about 45 seconds. Start with a headline, give the status, say the problem with its impact, say what happens next, and finish with one clear need.", seconds:45, textLabel:"Your card", text:"**The project (invented):** moving Copperleaf Foods’ customer newsletter to a new email service. The first newsletter goes out on June 30.\n\n**Done:** three of the four templates; 12,400 email addresses imported.\n\n**Problem:** about 900 addresses (about 7%) failed to import because they are in an old format. If they aren’t fixed by June 20, those customers will miss the first newsletter.\n\n**Next:** fix the format with IT on Tuesday; finish the last template on Thursday.\n\n**Need:** your approval for two hours of IT time.\n\n**Status:** amber (at risk).\n\n**Your update (about 45 seconds):** headline · status · problem and impact · next · need.", rubric:["I started with a headline","I gave the status and said what it means","I said the problem and its impact","I said what happens next, with a day","I finished with one clear need","The update took about 45 seconds"], model:"The newsletter move is at risk: amber. We can still go out on 30 June, but I need one approval from you."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“The newsletter move is at risk: amber. We can still go out on 30 June, but I need one approval from you. Three of the four templates are done, and we’ve imported twelve thousand four hundred addresses. About nine hundred, around seven percent, failed because they’re in an old format. If we don’t fix them by 20 June, those customers miss the first newsletter. IT can fix the format on Tuesday, and I’ll finish the last template on Thursday. So my one request: could you approve two hours of IT time this week? Then we can still make 30 June.”", label:"Model answer (about 45 seconds)"},
+      {ex:"“The newsletter move is at risk: amber. We can still go out on June 30, but I need one approval from you. Three of the four templates are done, and we’ve imported twelve thousand four hundred addresses. About nine hundred, around seven percent, failed because they’re in an old format. If we don’t fix them by June 20, those customers miss the first newsletter. IT can fix the format on Tuesday, and I’ll finish the last template on Thursday. So my one request: could you approve two hours of IT time this week? Then we can still make June 30.”", label:"Model answer (about 45 seconds)"},
       "Your update will be different. Check that a listener knows the main point after your first sentence, and the need by the end."
     ]},
     {h:"Common mistakes", body:[
@@ -406,7 +406,7 @@ ICA.addUnit({
       {t:"Nothing until you are sure which supplier is best", why:"The decision is due tomorrow; waiting leaves no time."}]},
     {id:"a1u13-l3-x2", after:1, type:"mcq", q:"Which opening puts the main point first?", options:[
       {t:"“So, on Monday I started looking at the venue…”", why:"Story order: the point comes later."},
-      {t:"“The venue is booked for 9 May, and the price is within budget.”", ok:true, why:"The main facts come in the first sentence."},
+      {t:"“The venue is booked for May 9, and the price is within budget.”", ok:true, why:"The main facts come in the first sentence."},
       {t:"“There’s a lot to tell you about the venue, so let me start at the beginning.”", why:"It delays the point."},
       {t:"“Well, it’s been a busy week.”", why:"No information about the venue."}]},
     {id:"a1u13-l3-x3", after:4, type:"order", q:"Put the four parts of an update in order.", items:[
@@ -432,7 +432,7 @@ ICA.addUnit({
       {t:"“The move is at risk: amber.", flag:false, why:"Headline and status."},
       " ",{t:"Dates in about 300 older records are in the wrong format.", flag:false, why:"The problem."},
       " ",{t:"We’ll check again on Monday.", flag:true, why:"The next step, with a day."},
-      " ",{t:"If that works, we still go live on 1 March.", flag:true, why:"Also part of Next: what happens after the check, with its date."},
+      " ",{t:"If that works, we still go live on March 1.", flag:true, why:"Also part of Next: what happens after the check, with its date."},
       " ",{t:"Can the two staff who missed training do it on Saturday?", flag:true, why:"His one clear need."}]},
     {id:"a1u13-l3-x8", after:10, type:"mcq", q:"Which way of giving numbers in a spoken update follows the lesson?", options:[
       {t:"“We sent 4,812 letters, 1,207 came back, 389 were damaged and 64 were lost.”", why:"Four exact numbers are hard to hold."},
@@ -575,7 +575,7 @@ ICA.addUnit({
       {t:"Stop the story before the result", why:"The interviewer will ask what happened."},
       {t:"Never use a story without a happy ending, even if it is your best example", why:"A true story with a lesson can work well."}]},
     {id:"a1u13-l4-x8", after:10, type:"mcq", q:"An interviewer says, “Tell me about yourself.” Which answer follows the lesson?", options:[
-      {t:"Your life story from school onward, in about five minutes", why:"Too long, and much of it won’t matter for the job."},
+      {t:"Your life story from school onward, in about five minutes", why:"It is too long, and much of it won’t matter for the job."},
       {t:"About 60 seconds: what you do now, what you did before, and why this job is next", ok:true, why:"Present, past, future, ending with the job."},
       {t:"“What would you like to know?”", why:"It gives the work back to the interviewer."},
       {t:"A list of your hobbies and the things you like to do in your free time, with examples", why:"Hobbies may come up, but they don’t connect you to the job."}]}
@@ -720,7 +720,7 @@ ICA.addUnit({
       {t:"The lesson tells him exactly what the law says in his country", why:"The lesson is not legal advice; laws differ."}]},
     {id:"a1u13-l5-x7", after:9, type:"mcq", q:"Where does the lesson suggest checking if you think an interview question was unfair?", options:[
       {t:"Your country’s labor or equality body, a union, or a legal advice service", ok:true, why:"They know the rules where you live."},
-      {t:"The interviewer who asked the question", why:"Not a neutral source."},
+      {t:"The interviewer who asked the question", why:"That is not a neutral source."},
       {t:"An online forum where anyone from any country can post an answer, whether or not they know the law", why:"Answers may be wrong or from another country."},
       {t:"Nowhere: nothing can be done", why:"Many countries have rules and bodies that handle complaints."}]},
     {id:"a1u13-l5-x8", after:12, type:"mcq", q:"At the end of an interview, which is the strongest question for the interviewer?", options:[
@@ -836,7 +836,7 @@ ICA.addUnit({
       {t:"Proof: one example", why:"Evidence."},
       {t:"The ask", why:"What you would like from this person."}]},
     {id:"a1u13-l6-x4", after:2, type:"mcq", q:"About how many words is a 60-second pitch at a natural speaking pace?", options:[
-      {t:"About 40 to 60", why:"Too few for a minute."},
+      {t:"About 40 to 60", why:"That is too few for a minute."},
       {t:"About 120 to 150", ok:true, why:"A natural pace for most speakers."},
       {t:"About 250 to 300, if you speak quickly", why:"Much too fast to follow."},
       {t:"About 500", why:"That would be several minutes."}]},
@@ -920,7 +920,7 @@ ICA.addUnit({
       {tip:"Give the instruction in one sentence, then repeat it: “Type one word in the chat: how do you feel about the change? One word, in the chat.”"}
     ]},
     {h:"Questions and the chat", body:[
-      {list:["**Read questions aloud before you answer.** Not everyone reads the chat, and the recording won’t show it. Unit 9 called this [[question-restating|restating the question]].","**Name people.** “Kalinda asks whether the form works on a phone. Yes, it does.” People feel heard.","**Let the producer filter.** The producer can group similar questions and pass you the most common ones.","**Say what happens to questions you can’t answer:** “I don’t know yet. I’ll find out and add it to the email after the session.”"]},
+      {list:["**Read questions aloud before you answer.** Not everyone reads the chat, and the recording won’t show it. Unit 9 called this [[question-restating|restating the question]].","**Name people.** “Kalinda asks whether people can fill in the form on a phone. Yes, they can.” People feel heard.","**Let the producer filter.** The producer can group similar questions and pass you the most common ones.","**Say what happens to questions you can’t answer:** “I don’t know yet. I’ll find out and add it to the email after the session.”"]},
       "Unit 9 covered handling questions in detail ({{handling-questions}})."
     ]},
     {h:"Your turn 2: plan the interaction", body:[
@@ -964,7 +964,7 @@ ICA.addUnit({
       {t:"Gives the main talk while the presenter watches the chat", why:"The other way around."},
       {t:"Lets people in, watches the chat, collects questions and handles small problems", ok:true, why:"So the presenter can keep talking."},
       {t:"Records the whole session, then edits the video afterward for people who missed it", why:"Possible, but not the main job during the session."},
-      {t:"Takes over if the presenter is nervous", why:"Not the job."}]},
+      {t:"Takes over if the presenter is nervous", why:"That is not the job."}]},
     {id:"a1u13-l7-x3", after:2, type:"sort", q:"Which habits help when you present online, and which make it harder for the audience?", buckets:["Helps","Makes it harder"], items:[
       {t:"Looking into the lens at key moments", b:0, why:"Listeners feel you are looking at them."},
       {t:"Pausing a little longer than in a room", b:0, why:"It allows for delay and time to unmute or type."},
@@ -1057,7 +1057,7 @@ ICA.addUnit({
     ]},
     {h:"Worked example: Amara’s video update", body:[
       "Amara leads a small team in two time zones. Every Monday she records a 60-second video update instead of holding a meeting. Here are her keywords for this week, and what she said.",
-      {ex:"Keywords: launch moved → 12 May · why: supplier delay · what changes for you · one ask: test new form by Thu", label:"Amara’s keywords"},
+      {ex:"Keywords: launch moved → May 12 · why: supplier delay · what changes for you · one ask: test new form by Thu", label:"Amara’s keywords"},
       {ex:"“Hi, team, it’s Monday, and here’s the one big change this week: the launch moves from the 5th to the 12th of May. Our supplier is a week late with the boxes. For most of you, that means a little more time. For Felipe and Grace, it means the training moves too: I’ll send new dates today. And one ask for everyone: please test the new order form by Thursday. The link is in the message under this video. Thanks, and have a good week.”", label:"Amara’s video (about 40 seconds)"},
       "Four keywords were enough for a natural, 40-second message. The key detail (the new date) comes in the first sentence, and the link is in text, where people can click it."
     ]},
@@ -1073,7 +1073,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: leave a voice message", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u13-l8-s1", t:"Your turn 3: leave a voice message", prompt:"Leave the voice message on the card in about 30 seconds. Say who you are and why you are calling in the first sentence, and give the details briefly. Make one request. Then say how to reply, with the key detail repeated.", seconds:30, textLabel:"Your card", text:"**The call (invented):** you call Maple Dental to move an appointment. Nobody answers, so you leave a message.\n\n**Your appointment:** Thursday, 9 May, at 10:30.\n\n**The problem:** you have a work trip that day.\n\n**What you want:** any morning the following week.\n\n**How to reply:** call you back on 555 0142 (an invented number), after 1 p.m.\n\n**Your message (about 30 seconds):** who and why · details · one request · how to reply, with the number twice.", rubric:["I said who I am and why I’m calling in the first sentence","I gave the appointment day and time","I made one clear request","I said how to reply","I said the phone number slowly, twice","The message took about 30 seconds"], model:"Hi, this is Lena Hoffmann, calling about my appointment on Thursday, the 9th of May, at ten thirty."},
+      {lab:"speak", task:"a1u13-l8-s1", t:"Your turn 3: leave a voice message", prompt:"Leave the voice message on the card in about 30 seconds. Say who you are and why you are calling in the first sentence, and give the details briefly. Make one request. Then say how to reply, with the key detail repeated.", seconds:30, textLabel:"Your card", text:"**The call (invented):** you call Maple Dental to move an appointment. Nobody answers, so you leave a message.\n\n**Your appointment:** Thursday, May 9, at 10:30.\n\n**The problem:** you have a work trip that day.\n\n**What you want:** any morning the following week.\n\n**How to reply:** call you back on 555 0142 (an invented number), after 1 p.m.\n\n**Your message (about 30 seconds):** who and why · details · one request · how to reply, with the number twice.", rubric:["I said who I am and why I’m calling in the first sentence","I gave the appointment day and time","I made one clear request","I said how to reply","I said the phone number slowly, twice","The message took about 30 seconds"], model:"Hi, this is Lena Hoffmann, calling about my appointment on Thursday, the 9th of May, at ten thirty."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -1118,7 +1118,7 @@ ICA.addUnit({
       {t:"Do I love the sound of my own voice?", why:"You don’t need to; few people do."},
       {t:"Is anything private visible or audible in the background?", ok:true, why:"Recordings can be forwarded and kept."},
       {t:"Is the video longer than five minutes?", why:"Length matters, but this isn’t one of the four checks."},
-      {t:"Did I use every feature of the recording app, such as filters and music?", why:"Not relevant."}]},
+      {t:"Did I use every feature of the recording app, such as filters and music?", why:"That is not relevant."}]},
     {id:"a1u13-l8-x7", after:6, type:"mcq", q:"Valentina is furious about a decision and wants to send her manager a voice message right now. What does the lesson suggest?", options:[
       {t:"Send it now, while the feelings are fresh", why:"Recordings can be forwarded and kept."},
       {t:"Wait, and send it later or not at all", ok:true, why:"An angry recording is hard to take back."},
@@ -1213,17 +1213,17 @@ ICA.addUnit({
       "The first five rows are in the order Priya uses in the example below. You can change the order: some people ask about the other side’s interests early. Pauses are fine. After you make a proposal, stop and wait. Many people fill the silence by lowering their own offer. And always confirm the agreement in writing."
     ]},
     {h:"Worked example: Priya’s offer", body:[
-      "Priya is offered a job at $50,000 with a start date of 1 February. Her research shows a range of $50,000 to $56,000 for the role. Her BATNA is her current job, at $49,000. She also needs to give her current employer a month’s notice.",
-      {ex:"“Thank you for the offer. I’m excited about the role, and I’d like to make it work. Two things matter to me: the pay, and leaving my current team properly. On pay, the surveys I’ve seen put this role at 50 to 56 thousand, and I have five years in this kind of work. Could we look at 54? On timing, I need to give a month’s notice, so 1 March would let me leave well. What matters most to you on the start date?”", label:"Priya’s reply (about 40 seconds)"},
-      "Priya thanks them, names her interests, uses a fair standard, makes a reasoned proposal and asks about their interests. The employer later explains that they need someone for a big project in March. They agree on $53,000 and a 1 March start, with a pay review after six months."
+      "Priya is offered a job at $50,000 with a start date of February 1. Her research shows a range of $50,000 to $56,000 for the role. Her BATNA is her current job, at $49,000. She also needs to give her current employer a month’s notice.",
+      {ex:"“Thank you for the offer. I’m excited about the role, and I’d like to make it work. Two things matter to me: the pay, and leaving my current team properly. On pay, the surveys I’ve seen put this role at 50 to 56 thousand, and I have five years in this kind of work. Could we look at 54? On timing, I need to give a month’s notice, so March 1 would let me leave well. What matters most to you on the start date?”", label:"Priya’s reply (about 40 seconds)"},
+      "Priya thanks them, names her interests, uses a fair standard, makes a reasoned proposal and asks about their interests. The employer later explains that they need someone for a big project in March. They agree on $53,000 and a March 1 start, with a pay review after six months."
     ]},
     {h:"Your turn 3: respond to an offer", body:[
       {h:"Your turn 3"},
-      {lab:"speak", task:"a1u13-l9-s1", t:"Your turn 3: respond to a job offer", prompt:"Respond to the job offer on the card in about 60 seconds. Thank them and show interest, and say what matters to you. Use a fair standard for pay. Propose a package with more than one issue, and ask about their interests.", seconds:60, textLabel:"Your card", text:"**The offer (invented):** Saltmarsh Studios offers you a job as a project coordinator at $46,000 a year, five days a week in the office.\n\n**Your research:** similar roles in this city pay $48,000 to $54,000.\n\n**What matters to you:** fair pay, and two days a week working from home, because your commute is 75 minutes each way.\n\n**What you know about them:** the manager said the budget is tight this year, and they want someone who can start by 1 March.\n\n**Your BATNA:** stay in your current job at $45,000. (You don’t have to say this.)\n\n**Your reply (about 60 seconds):** thanks and interest · what matters to you · a fair standard · a package with more than one issue · a question about their interests.", rubric:["I thanked them and showed interest","I said what matters to me","I used a fair standard for pay","I proposed a package with more than one issue","I asked about their interests","The reply took about 60 seconds"], model:"Thank you for the offer. I’m excited about this role, and I’d like to find a way to make it work."},
+      {lab:"speak", task:"a1u13-l9-s1", t:"Your turn 3: respond to a job offer", prompt:"Respond to the job offer on the card in about 60 seconds. Thank them and show interest, and say what matters to you. Use a fair standard for pay. Propose a package with more than one issue, and ask about their interests.", seconds:60, textLabel:"Your card", text:"**The offer (invented):** Saltmarsh Studios offers you a job as a project coordinator at $46,000 a year, five days a week in the office.\n\n**Your research:** similar roles in this city pay $48,000 to $54,000.\n\n**What matters to you:** fair pay, and two days a week working from home, because your commute is 75 minutes each way.\n\n**What you know about them:** the manager said the budget is tight this year, and they want someone who can start by March 1.\n\n**Your BATNA:** stay in your current job at $45,000. (You don’t have to say this.)\n\n**Your reply (about 60 seconds):** thanks and interest · what matters to you · a fair standard · a package with more than one issue · a question about their interests.", rubric:["I thanked them and showed interest","I said what matters to me","I used a fair standard for pay","I proposed a package with more than one issue","I asked about their interests","The reply took about 60 seconds"], model:"Thank you for the offer. I’m excited about this role, and I’d like to find a way to make it work."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“Thank you for the offer. I’m excited about this role, and I’d like to find a way to make it work. Two things matter most to me. The first is fair pay. The salary data I’ve seen puts coordinator roles in this city at forty-eight to fifty-four thousand, so forty-six is below that range. The second is my commute: it’s seventy-five minutes each way. I understand the budget is tight this year. So could we look at two possible packages? Fifty thousand, five days in the office; or forty-eight thousand with two days a week from home. Either way, I can start on 1 March. Apart from the budget, what matters most to you in this hire?”", label:"Model answer (about 60 seconds)"},
+      {ex:"“Thank you for the offer. I’m excited about this role, and I’d like to find a way to make it work. Two things matter most to me. The first is fair pay. The salary data I’ve seen puts coordinator roles in this city at forty-eight to fifty-four thousand, so forty-six is below that range. The second is my commute: it’s seventy-five minutes each way. I understand the budget is tight this year. So could we look at two possible packages? Fifty thousand, five days in the office; or forty-eight thousand with two days a week from home. Either way, I can start on March 1. Apart from the budget, what matters most to you in this hire?”", label:"Model answer (about 60 seconds)"},
       "Your reply will be different. Check that you didn’t accept or reject at once, that you gave a reason for your number, and that you asked about their side."
     ]},
     {h:"Common mistakes", body:[
@@ -1243,7 +1243,7 @@ ICA.addUnit({
       {t:"Opening the window exactly halfway", why:"That is a compromise between positions, and it pleased nobody."},
       {t:"Asking each man why he wanted what he asked for", ok:true, why:"The interests (fresh air, no draft) pointed to a new option."},
       {t:"Letting the louder of the two men decide, since he seemed to care more", why:"Pressure doesn’t satisfy both sides."},
-      {t:"Closing the library early for the day", why:"Not part of the story."}]},
+      {t:"Closing the library early for the day", why:"That is not part of the story."}]},
     {id:"a1u13-l9-x3", after:1, type:"sort", q:"Sort each statement: position or interest?", buckets:["Position","Interest"], items:[
       {t:"“I want the corner desk.”", b:0, why:"What she asks for."},
       {t:"“I need natural light for my headaches.”", b:1, why:"Why she wants it."},
@@ -1274,7 +1274,7 @@ ICA.addUnit({
       {t:"Thank them and show interest", why:"A warm start."},
       {t:"Name what matters to her", why:"Her interests."},
       {t:"Use a fair standard", why:"The salary surveys."},
-      {t:"Make a reasoned proposal", why:"54 thousand and 1 March."},
+      {t:"Make a reasoned proposal", why:"54 thousand and March 1."},
       {t:"Ask about their interests", why:"“What matters most to you on the start date?”"}]}
    ],
    apply:{intro:"Prepare for one small real negotiation this week: a deadline, a price, a shared task at home, or a plan with friends. You can do this at any time and come back to the lesson later. Keep your notes private.",
@@ -1496,7 +1496,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2: question 3 and your review", body:[
       {ex:"“I think I’d be a good fit for three reasons. First, I’m organized: I run the schedule for three dentists, and I set up the registration system for a soccer league. Second, I’m calm with the public. At the clinic, I deal with worried patients every day. Third, I work well in a team: at the league, I worked with ten other volunteers every Saturday. And I’m happy to do evenings and weekends; I’ve done that for two years. Can I ask one thing: what does a typical summer week look like for the program team?”", label:"Model answer 3 (about 45 seconds)"},
-      "Now review your three takes. Listen to each once for **content** (did you tick every rubric point?) and once for **delivery** (pace, pauses, clear endings). This is a short version of the “three listens” from Unit 1, lesson 10.",
+      "Now review your three takes. Listen to each once for **content** (did you check off every rubric point?) and once for **delivery** (pace, pauses, clear endings). This is a short version of the “three listens” from Unit 1, lesson 10.",
       "Write one strength and one thing to fix for each answer. Then, if you have time, record the weakest answer again."
     ]},
     {h:"Your turn 3: your final recording", body:[
@@ -1507,7 +1507,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3: comparing your takes", body:[
       {ex:"“Last year I helped organize a charity fun run with a group of six volunteers. Two days before the race, our main sponsor pulled out, and with it the water stations and the T-shirts. I was in charge of the volunteers, so it was my job to find a way to go ahead. First, I called the team together that evening, and we listed what we had lost and what really mattered: water was essential, T-shirts weren’t. Then I phoned three local shops and asked each one for a smaller donation. Two said yes, which covered the water. The third offered us paper cups at cost, which also helped. I also asked the runners by email to bring their own bottles, to reduce what we needed, and I sent the team a short update every evening, so nobody was surprised. On the day, all two hundred runners had water, and we raised about four thousand dollars, only a little less than planned, and several volunteers said it felt calmer than the year before. What I learned is to break a crisis into what is essential and what isn’t, and to ask people for help early. That’s how I’d work in a busy clinic team when plans change.”", label:"Model answer (about 90 seconds)"},
-      "Play your starting take and your final take, one after the other. Tick the rubric for each. Then answer three questions in your notes:",
+      "Play your starting take and your final take, one after the other. Check off the rubric for each. Then answer three questions in your notes:",
       {list:["Which rubric points can you hear now that you couldn’t hear before?","What sounds clearer: the order, the action with “I”, the result, the link to the job?","What is one thing you will practice next?"]},
       "Many people notice a clearer shape and a stronger result. If something didn’t change, that is useful too: it tells you what to practice next."
     ]},
@@ -1528,7 +1528,7 @@ ICA.addUnit({
       {t:"Find the words that show what they want, and plan evidence for them", ok:true, why:"Your answers can then speak to their needs."},
       {t:"Memorize it word for word, so you can repeat it back to them", why:"Repeating the ad doesn’t show evidence."},
       {t:"Skip it: your answers should be the same for every job", why:"Answers work best when linked to the job."},
-      {t:"Count how many words it has, and make each of your answers about the same length", why:"Not useful: length isn’t what the employer is looking for."}]},
+      {t:"Count how many words it has, and make each of your answers about the same length", why:"That is not useful: length isn’t what the employer is looking for."}]},
     {id:"a1u13-l11-x2", after:3, type:"match", q:"Match each question with the best shape for the answer.", pairs:[
       ["“Tell me about yourself.”","Present, past, future, ending with the job","A short story of you, pointed at the job."],
       ["“Tell me about a time you disagreed with someone.”","STAR, with “I”","A behavioral question needs a true story."],
@@ -1542,7 +1542,7 @@ ICA.addUnit({
     {id:"a1u13-l11-x4", after:4, type:"mcq", q:"Why does the lesson suggest a short pause before answering?", options:[
       {t:"It looks thoughtful, and it gives you time to choose a shape", ok:true, why:"Two seconds is enough."},
       {t:"It makes the interview longer, which interviewers like", why:"Length isn’t the goal."},
-      {t:"It shows the interviewer that the question was a bad one", why:"Not the reason."},
+      {t:"It shows the interviewer that the question was a bad one", why:"That is not the reason."},
       {t:"It is a rule in every structured interview, and the interviewer will score it", why:"No such rule."}]},
     {id:"a1u13-l11-x5", after:9, type:"order", q:"Put the review steps in the order the lesson gives them.", items:[
       {t:"Listen once for content, with the rubric", why:"What you said comes first."},
@@ -1556,14 +1556,14 @@ ICA.addUnit({
       " ",{t:"I called the school and checked the hall.", flag:true, why:"An action."},
       " ",{t:"Thirty-five children came.”", flag:false, why:"Result."}]},
     {id:"a1u13-l11-x7", after:11, type:"mcq", q:"When you compare your starting and final recordings, what is the most useful note?", options:[
-      {t:"“I sound terrible in both.”", why:"Too general, and not something you can practice."},
+      {t:"“I sound terrible in both.”", why:"It is too general, and not something you can practice."},
       {t:"“Clearer order and a real result now. Next: shorter situation.”", ok:true, why:"Specific about progress and the next step."},
       {t:"“Delete both and never record again.”", why:"The takes are useful for comparison."},
       {t:"“The second take is better than the first, because it is longer and uses more words.”", why:"Length isn’t the goal; the rubric is."}]},
     {id:"a1u13-l11-x8", after:12, type:"mcq", q:"Which plan is most likely to keep your new skills growing?", options:[
       {t:"Choose one habit from the unit and use it for two weeks", ok:true, why:"Small, regular practice builds habits."},
       {t:"Reread the whole unit once a year", why:"Reading alone builds few habits."},
-      {t:"Practice only on the day before a real interview", why:"Too late to build a habit."},
+      {t:"Practice only on the day before a real interview", why:"It is too late to build a habit."},
       {t:"Try to change everything about the way you speak at once, starting tomorrow", why:"Too much at once is hard to keep up."}]}
    ],
    apply:{intro:"Hold one more mock interview this week, with a friend, a family member or a colleague as the interviewer. You can do this at any time and come back to the lesson later.",
@@ -1592,7 +1592,7 @@ ICA.addUnit({
      {t:"The date of the next meeting", why:"That belongs at the close, if at all."}]},
    {id:"a1u13-cp03", lesson:"a1u13-l3", level:2, q:"Which first sentence of an update follows the “main point first” idea?", options:[
      {t:"“So, last Monday I started calling the venues on our list.”", why:"Story order: the point comes later."},
-     {t:"“The venue is booked for 3 June, and it’s within budget.”", ok:true, why:"The main facts come first."},
+     {t:"“The venue is booked for June 3, and it’s within budget.”", ok:true, why:"The main facts come first."},
      {t:"“There’s quite a lot to tell you about the venue situation.”", why:"It delays the point."},
      {t:"“I hope everyone had a good weekend and is ready for a busy week.”", why:"Friendly, but it carries no update."}]},
    {id:"a1u13-cp04", lesson:"a1u13-l4", level:2, q:"In a STAR answer, which part should usually take most of the time?", options:[
@@ -1618,7 +1618,7 @@ ICA.addUnit({
    {id:"a1u13-cp08", lesson:"a1u13-l8", level:2, q:"Which voice message is easiest to act on?", options:[
      {t:"“Hi, it’s me. Call me when you can.”", why:"No topic and no request."},
      {t:"“Hi, Leo, it’s Ana, about Friday’s delivery. It’s moved to 2 p.m. Can someone be there? Call me on 555 0188. That’s 555 0188.”", ok:true, why:"Who, what, one request and the number twice."},
-     {t:"A three-minute message covering everything that happened this week", why:"Too long to act on."},
+     {t:"A three-minute message covering everything that happened this week", why:"It is too long to act on."},
      {t:"“Hi, sorry, I know you’re busy, sorry to bother you, it’s just, well, there’s something about Friday that I wanted to mention. Talk soon.”", why:"Apologies and no information."}]},
    {id:"a1u13-cp09", lesson:"a1u13-l9", level:2, q:"Before negotiating the price of a used car, what does “know your BATNA” mean?", options:[
      {t:"Know the lowest price the seller will accept, so you can offer exactly that amount and no more", why:"That is their walk-away point, which you usually don’t know."},
@@ -1633,7 +1633,7 @@ ICA.addUnit({
    {id:"a1u13-cp11", lesson:"a1u13-l11", level:2, q:"In a mock interview, what is the main purpose of the job card?", options:[
      {t:"To show which qualities the employer wants, so you can give evidence for them", ok:true, why:"Good answers link to the job."},
      {t:"To give you sentences to repeat to the interviewer word for word during the interview", why:"Repeating the ad doesn’t show evidence."},
-     {t:"To make the interview longer", why:"Not the purpose."},
+     {t:"To make the interview longer", why:"That is not the purpose."},
      {t:"To replace the need for any stories", why:"Stories are the evidence."}]},
    {id:"a1u13-cp12", lesson:"a1u13-l11", level:3, q:"Comparing his two recordings, Dmitri hears a clearer order now, but his situation is still long and his result vague. What is the best next step?", options:[
      {t:"Stop recording, since he has improved", why:"There are still clear things to practice."},
@@ -1848,10 +1848,10 @@ ICA.addUnit({
    {id:"a1u13-q03", lesson:"a1u13-l1", level:1, q:"What are the four lines of a meeting note?", options:[
      {t:"Outcome, point, fact, question", ok:true, why:"What you want, your point, support, and a question."},
      {t:"Date, time, place, attendees", why:"That is meeting logistics."},
-     {t:"Greeting, joke, point, goodbye", why:"Not the lesson’s note."},
+     {t:"Greeting, joke, point, goodbye", why:"That is not the lesson’s note."},
      {t:"Problem, blame, complaint, summary", why:"That is complaint talk."}]},
    {id:"a1u13-q04", lesson:"a1u13-l1", level:3, q:"Kalinda wants the team to change the order of the monthly report. She has two minutes in a meeting. Which plan is best?", options:[
-     {t:"List every problem she has had with the report over the past year, in the order they happened", why:"Too long, and complaint-heavy."},
+     {t:"List every problem she has had with the report over the past year, in the order they happened", why:"It is too long, and it is mostly complaint."},
      {t:"Link to the report item, make one point with one fact, propose a change, and check", ok:true, why:"The five parts in a short contribution."},
      {t:"Wait until someone else raises it", why:"It may never be raised."},
      {t:"Send a long email after the meeting instead", why:"She has a chance to raise it now."}]},
@@ -1879,10 +1879,10 @@ ICA.addUnit({
    {id:"a1u13-q09", lesson:"a1u13-l2", level:1, q:"What is a time-box?", options:[
      {t:"A short break between two agenda items", why:"That is a break, not a fixed amount of time for one item."},
      {t:"A fixed amount of time for one item", ok:true, why:"“We have ten minutes for this.”"},
-     {t:"A calendar invitation", why:"Not the meaning."},
-     {t:"The time a meeting ends, even if it ran long", why:"Not the meaning."}]},
+     {t:"A calendar invitation", why:"That is not the meaning."},
+     {t:"The time a meeting ends, even if it ran long", why:"That is not the meaning."}]},
    {id:"a1u13-q10", lesson:"a1u13-l2", level:2, q:"Why might a chair use brainwriting instead of brainstorming out loud?", options:[
-     {t:"It is faster to read than to listen", why:"Not the main reason given."},
+     {t:"It is faster to read than to listen", why:"That is not the main reason given."},
      {t:"Quieter people are heard, and Rogelberg reports nearly twice as many ideas", ok:true, why:"Everyone writes before anyone speaks."},
      {t:"It means the chair doesn’t need to listen to anyone during the meeting, only read", why:"The chair still reads and discusses the ideas."},
      {t:"It removes the need for a decision", why:"The group still decides."}]},
@@ -1890,15 +1890,15 @@ ICA.addUnit({
      {t:"Ask Hiro to type his points in the chat after the meeting is over", why:"His view is needed now."},
      {t:"Go to Hiro by name: “Hiro, you’ve been waiting. Go ahead.”", ok:true, why:"People online are often heard last."},
      {t:"Wait for a natural pause", why:"Delays online make natural pauses hard to use."},
-     {t:"Mute everyone in the room", why:"Not practical, and not needed."}]},
+     {t:"Mute everyone in the room", why:"That is not practical, and not needed."}]},
    {id:"a1u13-q12", lesson:"a1u13-l2", level:2, q:"What three things should a good meeting close include?", options:[
      {t:"What was decided, who does what by when, and what happens next", ok:true, why:"Then send a short recap."},
      {t:"A joke to end on a good note, a thank-you to everyone, and the date of the next meeting", why:"Friendly, but not enough."},
-     {t:"A full repeat of the discussion", why:"Too long; people need the outcome, not the whole talk again."},
-     {t:"A vote on whether the meeting was useful", why:"Not one of the three."}]},
+     {t:"A full repeat of the discussion", why:"It is too long; people need the outcome, not the whole talk again."},
+     {t:"A vote on whether the meeting was useful", why:"That is not one of the three."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u13-q13", lesson:"a1u13-l3", level:1, q:"What does BLUF stand for?", options:[
-     {t:"Briefly List Useful Facts", why:"Not the meaning."},
+     {t:"Briefly List Useful Facts", why:"That is not the meaning."},
      {t:"Bottom Line Up Front", ok:true, why:"Main point first."},
      {t:"Brief, Logical, Useful, Focused", why:"Good qualities, but not what the letters stand for."},
      {t:"Background, Lead, Update, Follow-up", why:"Not what the letters stand for."}]},
@@ -1908,10 +1908,10 @@ ICA.addUnit({
      {t:"Tell only her closest colleague", why:"The people who need to act won’t know."},
      {t:"Ask for a longer deadline without giving any reason", why:"A reason and the impact help people decide."}]},
    {id:"a1u13-q15", lesson:"a1u13-l3", level:1, q:"In a traffic-light status, what does amber (or yellow) usually mean?", options:[
-     {t:"Finished", why:"Not the usual meaning."},
+     {t:"Finished", why:"That is not the usual meaning."},
      {t:"On track", why:"That is green."},
      {t:"At risk", ok:true, why:"Something may cause a delay."},
-     {t:"Canceled", why:"Not the usual meaning."}]},
+     {t:"Canceled", why:"That is not the usual meaning."}]},
    {id:"a1u13-q16", lesson:"a1u13-l3", level:2, q:"Which is a blocker?", options:[
      {t:"“I finished the first draft.”", why:"Progress, not a blocker."},
      {t:"“I can’t test the app until IT gives me access.”", ok:true, why:"Work stops until someone else acts."},
@@ -1929,10 +1929,10 @@ ICA.addUnit({
      {t:"Speak faster", why:"Faster makes numbers harder to hear."}]},
    /* ---- Lesson 4 ---- */
    {id:"a1u13-q19", lesson:"a1u13-l4", level:1, q:"What does the T in STAR stand for?", options:[
-     {t:"Team", why:"Not the T: the T is the task."},
+     {t:"Team", why:"That is not the T: the T is the task."},
      {t:"Task", ok:true, why:"Your responsibility or goal."},
-     {t:"Time", why:"Not the T: the T is the task."},
-     {t:"Talent", why:"Not the T: the T is the task."}]},
+     {t:"Time", why:"That is not the T: the T is the task."},
+     {t:"Talent", why:"That is not the T: the T is the task."}]},
    {id:"a1u13-q20", lesson:"a1u13-l4", level:3, q:"Ngozi’s STAR answer spends a minute describing her company and its history, then says “so I fixed it” and gives the result. What should she change?", options:[
      {t:"Nothing: a long background shows that she knows the company and its history well", why:"The interviewer wants her actions."},
      {t:"Shorten the situation to a sentence or two and describe her actions step by step", ok:true, why:"The action should be the longest part."},
@@ -1944,7 +1944,7 @@ ICA.addUnit({
      {t:"Unfair (one that should not be asked)", why:"It is job-related."},
      {t:"Personal", why:"It is about the job."}]},
    {id:"a1u13-q22", lesson:"a1u13-l4", level:2, q:"Why do many employers use structured interviews?", options:[
-     {t:"They are shorter and cheaper to run than any other way of choosing new staff", why:"Not the reason given."},
+     {t:"They are shorter and cheaper to run than any other way of choosing new staff", why:"That is not the reason given."},
      {t:"They are fairer and predict job performance better than unstructured ones", ok:true, why:"Same questions, scored against a guide."},
      {t:"They don’t need interviewers", why:"They do: interviewers ask and score."},
      {t:"They avoid all questions about the past", why:"Many are about the past."}]},
@@ -1954,7 +1954,7 @@ ICA.addUnit({
      {t:"Invent work stories that sound realistic", why:"Never invent; follow-up questions expose it."},
      {t:"Answer every question with his plans for the future instead of past examples", why:"Behavioral questions ask for past examples."}]},
    {id:"a1u13-q24", lesson:"a1u13-l4", level:1, q:"What is a story bank?", options:[
-     {t:"A list of interview questions from the internet", why:"Not the meaning."},
+     {t:"A list of interview questions from the internet", why:"That is not the meaning."},
      {t:"Five or six true stories prepared as STAR notes", ok:true, why:"One story can answer several questions."},
      {t:"A collection of other people’s best answers, to copy and learn by heart", why:"Your stories should be your own."},
      {t:"The questions you plan to ask the interviewer", why:"Those are questions for the interviewer, not stories."}]},
@@ -1967,7 +1967,7 @@ ICA.addUnit({
    {id:"a1u13-q26", lesson:"a1u13-l5", level:3, q:"Tomás was let go when his company closed a branch. An interviewer asks why he left. Which answer fits the lesson?", options:[
      {t:"“They treated us terribly, the managers were useless, and to be fair I’m glad the whole branch is gone.”", why:"Criticizes the past employer."},
      {t:"“My job was one of thirty cut when the branch closed. Since then I’ve done a logistics course.”", ok:true, why:"Brief, no blame, then forward."},
-     {t:"A five-minute story about the closure", why:"Too long: one or two sentences are enough."},
+     {t:"A five-minute story about the closure", why:"It is too long: one or two sentences are enough."},
      {t:"“I’d rather not talk about my last job at all.”", why:"Allowed, but a short honest answer is more helpful."}]},
    {id:"a1u13-q27", lesson:"a1u13-l5", level:1, q:"Which of these is a job-related question that is usually fine to ask?", options:[
      {t:"“Are you married?”", why:"Often treated as unfair."},
@@ -1983,7 +1983,7 @@ ICA.addUnit({
      {t:"Because laws differ between countries and change over time", ok:true, why:"Check official bodies or advisers where you live."},
      {t:"Because there are no laws about hiring anywhere", why:"Many countries have such laws."},
      {t:"Because unfair questions are always legal", why:"Not true in many countries."},
-     {t:"Because only lawyers are allowed to speak about job interviews in public", why:"Not the reason."}]},
+     {t:"Because only lawyers are allowed to speak about job interviews in public", why:"That is not the reason."}]},
    {id:"a1u13-q30", lesson:"a1u13-l5", level:3, q:"An interviewer asks Leilani something she doesn’t know. What reply fits the lesson?", options:[
      {t:"A confident guess, so she doesn’t look unsure", why:"A wrong guess can do more harm."},
      {t:"“I haven’t done that, but here’s how I’d find out…”", ok:true, why:"Honest, with a plan."},
@@ -1991,7 +1991,7 @@ ICA.addUnit({
      {t:"Change the subject to something she does know about, without saying why", why:"The interviewer will notice."}]},
    /* ---- Lesson 6 ---- */
    {id:"a1u13-q31", lesson:"a1u13-l6", level:1, q:"What is a proof point in a pitch?", options:[
-     {t:"A list of all your qualifications", why:"Too much; one example is enough."},
+     {t:"A list of all your qualifications", why:"It is too much; one example is enough."},
      {t:"One specific example, number or result", ok:true, why:"It supports what you say."},
      {t:"The question you ask at the end", why:"That is the ask."},
      {t:"Your name and job title", why:"That is who you are."}]},
@@ -2011,7 +2011,7 @@ ICA.addUnit({
      {t:"“Remember me!”", why:"Not something they can act on."},
      {t:"“What do you think of my pitch, and could you give me some detailed feedback on it?”", why:"Not an ask that builds business."}]},
    {id:"a1u13-q35", lesson:"a1u13-l6", level:1, q:"How long is the shorter version of a pitch the lesson suggests preparing?", options:[
-     {t:"About 5 seconds", why:"Too short for who, what and an ask."},
+     {t:"About 5 seconds", why:"It is too short for who, what and an ask."},
      {t:"About 30 seconds", ok:true, why:"Who, what and an ask."},
      {t:"About 3 minutes", why:"That is a short talk."},
      {t:"About 10 minutes", why:"Much too long."}]},
@@ -2024,8 +2024,8 @@ ICA.addUnit({
    {id:"a1u13-q37", lesson:"a1u13-l7", level:1, q:"What does a producer (co-host) do in an online session?", options:[
      {t:"Gives the talk", why:"That is the presenter."},
      {t:"Lets people in, watches the chat, collects questions, fixes small problems", ok:true, why:"So the presenter can keep talking."},
-     {t:"Takes detailed notes for the presenter’s manager, who will check the talk later", why:"Not the main job."},
-     {t:"Writes the slides", why:"Not the job during the session."}]},
+     {t:"Takes detailed notes for the presenter’s manager, who will check the talk later", why:"That is not the main job."},
+     {t:"Writes the slides", why:"That is not the job during the session."}]},
    {id:"a1u13-q38", lesson:"a1u13-l7", level:3, q:"Mariana is planning a 30-minute online training session. She plans to talk for 25 minutes and leave 5 for questions. What would improve it most?", options:[
      {t:"Talk for the full 30 minutes, with no time left for questions, to cover more content", why:"Even less contact with listeners."},
      {t:"Add a simple interaction in the first minute and every few minutes after", ok:true, why:"It keeps her in touch with listeners she can’t see."},
@@ -2033,8 +2033,8 @@ ICA.addUnit({
      {t:"Turn off all cameras, including her own", why:"It removes signals."}]},
    {id:"a1u13-q39", lesson:"a1u13-l7", level:2, q:"Why should you pause a little longer online than in a room?", options:[
      {t:"There may be a delay, and people need time to unmute or type", ok:true, why:"Short pauses get lost online."},
-     {t:"So the talk takes longer", why:"Not the reason."},
-     {t:"Because online audiences are slower", why:"Not the reason."},
+     {t:"So the talk takes longer", why:"That is not the reason."},
+     {t:"Because online audiences are slower", why:"That is not the reason."},
      {t:"So the recording is shorter", why:"Pauses make it longer."}]},
    {id:"a1u13-q40", lesson:"a1u13-l7", level:2, q:"Which instruction for an interaction is clearest?", options:[
      {t:"“Maybe think about it for a moment and, if you want to, share something with the group somehow.”", why:"Vague: people don’t know what to do or where."},
@@ -2050,10 +2050,10 @@ ICA.addUnit({
      {t:"Digital Foundations, Unit 10", ok:true, why:"It covers the technical side."},
      {t:"Unit 12 of this track", why:"That unit covers stories and nerves."},
      {t:"Nowhere: those aren’t needed", why:"They are covered elsewhere."},
-     {t:"The meeting app’s marketing page", why:"Not the lesson’s link."}]},
+     {t:"The meeting app’s marketing page", why:"That is not the lesson’s link."}]},
    /* ---- Lesson 8 ---- */
    {id:"a1u13-q43", lesson:"a1u13-l8", level:1, q:"What should the first sentence of a voice message say?", options:[
-     {t:"How your day is going", why:"Not useful first."},
+     {t:"How your day is going", why:"That is not the most useful first step."},
      {t:"Who you are and why you are calling", ok:true, why:"The listener knows at once what it is about."},
      {t:"An apology for calling", why:"Not needed: it delays the point."},
      {t:"Your phone number", why:"That comes at the end, twice."}]},
@@ -2080,8 +2080,8 @@ ICA.addUnit({
    {id:"a1u13-q48", lesson:"a1u13-l8", level:2, q:"Why does the lesson suggest saying a phone number twice?", options:[
      {t:"So the listener can write it down without replaying", ok:true, why:"They can’t ask you to repeat it."},
      {t:"It is a legal requirement", why:"No: it is about helping the listener."},
-     {t:"It makes the message longer", why:"Not the reason."},
-     {t:"So the messaging app can recognize it as a phone number and make it a link", why:"Not the reason."}]},
+     {t:"It makes the message longer", why:"That is not the reason."},
+     {t:"So the messaging app can recognize it as a phone number and make it a link", why:"That is not the reason."}]},
    /* ---- Lesson 9 ---- */
    {id:"a1u13-q49", lesson:"a1u13-l9", level:1, q:"Who wrote *Getting to Yes* (1981)?", options:[
      {t:"Roger Fisher and William Ury", ok:true, why:"Later editions added Bruce Patton."},
@@ -2100,9 +2100,9 @@ ICA.addUnit({
      {t:"A fair standard", why:"That is an objective criterion."}]},
    {id:"a1u13-q52", lesson:"a1u13-l9", level:2, q:"What did Galinsky and Mussweiler (2001) find about first offers?", options:[
      {t:"They act as anchors: final agreements tend to end up closer to them", ok:true, why:"With caveats about information and extreme offers."},
-     {t:"They always lose", why:"Not their finding."},
-     {t:"They have no effect", why:"Not their finding."},
-     {t:"Only buyers should make them, because sellers who open first always get less", why:"Not their finding."}]},
+     {t:"They always lose", why:"That is not their finding."},
+     {t:"They have no effect", why:"That is not their finding."},
+     {t:"Only buyers should make them, because sellers who open first always get less", why:"That is not their finding."}]},
    {id:"a1u13-q53", lesson:"a1u13-l9", level:3, q:"Before asking for a raise, Funmilayo finds that a similar company has offered her a job at a higher salary. What has happened?", options:[
      {t:"Her BATNA has improved", ok:true, why:"She has a better alternative if her employer says no."},
      {t:"She has lost her ZOPA", why:"Not what happened."},
@@ -2110,9 +2110,9 @@ ICA.addUnit({
      {t:"She must now accept the new job, whatever her current employer offers her", why:"She can compare offers."}]},
    {id:"a1u13-q54", lesson:"a1u13-l9", level:2, q:"Why do Fisher and Ury warn against a fixed bottom line?", options:[
      {t:"It can make you too rigid to see good options", ok:true, why:"A BATNA lets you compare real alternatives."},
-     {t:"It is always too high", why:"Not their argument."},
+     {t:"It is always too high", why:"That is not their argument."},
      {t:"It is illegal in some countries", why:"No: it is about flexibility, not law."},
-     {t:"The other side can always see it", why:"Not their argument."}]},
+     {t:"The other side can always see it", why:"That is not their argument."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u13-q55", lesson:"a1u13-l10", level:1, q:"How many scales does Erin Meyer’s culture map have?", options:[
      {t:"Two", why:"More than two."},
@@ -2123,11 +2123,11 @@ ICA.addUnit({
      {t:"Relationship-based trust: for some people, trust grows from time together", ok:true, why:"Lunch may be how this team builds trust."},
      {t:"Linear time: plans are firm, and lunch is taking time away from the schedule", why:"The issue is trust, not schedules."},
      {t:"Top-down deciding", why:"Not about decisions."},
-     {t:"Direct negative feedback", why:"Not about feedback."}]},
+     {t:"Direct negative feedback", why:"That is not about feedback."}]},
    {id:"a1u13-q57", lesson:"a1u13-l10", level:2, q:"What does “positions are relative” mean in Meyer’s map?", options:[
      {t:"What matters is how one culture compares with another", ok:true, why:"The same group can seem direct to one person and indirect to another."},
      {t:"Every person in a culture has the same position", why:"Profiles describe societies, not individuals."},
-     {t:"Cultures change position every year", why:"Not the meaning."},
+     {t:"Cultures change position every year", why:"That is not the meaning."},
      {t:"Every team should move to the middle of each scale", why:"The map describes differences; it doesn’t ask anyone to change."}]},
    {id:"a1u13-q58", lesson:"a1u13-l10", level:2, q:"Which message is easiest for a team that shares English as a second language?", options:[
      {t:"“Let’s circle back on this once we’re all on the same page about the figures.”", why:"Two idioms that may confuse."},
@@ -2143,13 +2143,13 @@ ICA.addUnit({
      {t:"Learning a long list of facts about each country your colleagues come from", why:"Risks stereotypes, and people differ."},
      {t:"Asking and explaining how each person prefers to work", ok:true, why:"A working agreement replaces guessing."},
      {t:"Avoiding all feedback", why:"Feedback is still needed."},
-     {t:"Using only email", why:"Not the tool."}]},
+     {t:"Using only email", why:"That is not the tool."}]},
    /* ---- Lesson 11 ---- */
    {id:"a1u13-q61", lesson:"a1u13-l11", level:1, q:"What is a mock interview?", options:[
-     {t:"An interview that is meant to trick the candidate with unfair or confusing questions", why:"Not the meaning."},
+     {t:"An interview that is meant to trick the candidate with unfair or confusing questions", why:"That is not the meaning."},
      {t:"A practice interview that feels as real as possible", ok:true, why:"So the real one feels familiar."},
      {t:"An interview where the answers are not recorded or reviewed", why:"Recording and reviewing your answers is a big part of the practice."},
-     {t:"A test of grammar", why:"Not the meaning."}]},
+     {t:"A test of grammar", why:"That is not the meaning."}]},
    {id:"a1u13-q62", lesson:"a1u13-l11", level:3, q:"Reviewing his mock interview, Matteo notices he said “um” often but gave clear STAR answers with results. What should he note first?", options:[
      {t:"“Failed: too many ums.”", why:"It ignores the strong content."},
      {t:"“Strength: clear STAR shape and results. Fix: pause instead of ‘um’.”", ok:true, why:"A strength and one fix."},
@@ -2163,7 +2163,7 @@ ICA.addUnit({
    {id:"a1u13-q64", lesson:"a1u13-l11", level:2, q:"Why does the lesson suggest glancing at a note card rather than reading from it?", options:[
      {t:"Reading breaks eye contact and makes answers sound like a recording", ok:true, why:"Keywords keep it natural."},
      {t:"Note cards are not allowed in most interviews, and you may be asked to leave", why:"Practices vary; glancing is usually fine."},
-     {t:"It saves paper", why:"Not the reason."},
+     {t:"It saves paper", why:"That is not the reason."},
      {t:"Interviewers can’t see notes on video", why:"They often can see you looking down."}]},
    {id:"a1u13-q65", lesson:"a1u13-l11", level:3, q:"Zainab compares her two recordings. Her result is now specific, and her answer links to the job. But she still spends too long on the situation. What is the best note?", options:[
      {t:"“No progress.”", why:"There is clear progress."},
@@ -2172,8 +2172,8 @@ ICA.addUnit({
      {t:"“Stop using STAR.”", why:"STAR is working."}]},
    {id:"a1u13-q66", lesson:"a1u13-l11", level:2, q:"Which habit from the unit is a good one to practice for two weeks?", options:[
      {t:"A meeting note before every meeting", ok:true, why:"Small and regular."},
-     {t:"Changing everything about how you speak at once", why:"Too much to keep up."},
-     {t:"Avoiding all meetings", why:"Not a speaking habit."},
+     {t:"Changing everything about how you speak at once", why:"It is too much to keep up."},
+     {t:"Avoiding all meetings", why:"That is not a speaking habit."},
      {t:"Reading the unit again without speaking", why:"Habits grow with use."}]}
   ]
 });

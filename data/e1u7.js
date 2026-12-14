@@ -172,9 +172,9 @@ ICA.addUnit({
     {h:"Outlines: plan before you write", body:[
       "An **アウトライン** (outline) is the skeleton of your report: numbered headings, each with a note of its point. Writing guides in Japan recommend it for the same reason everywhere: it is much easier to move a heading than to move five paragraphs.",
       {ex:"大学生のアルバイト時間と学業成績の関係\n1. はじめに（背景・問い・目的・構成）\n2. 先行研究\n3. 公開データの分析\n　3.1 アルバイト時間の分布\n　3.2 学業成績との関係\n4. 考察\n5. おわりに（まとめ・今後の課題）\n参考文献", label:"An outline for a 4,000-character report"},
-      "Common numbering is **1. / 1.1 / (1)** in reports. Theses often use **第1章** (chapter 1) and **第1節** (section 1). Follow your department’s template if there is one. Headings (見出し) are short noun phrases, not sentences, and they are not indented.",
+      "Common numbering in reports uses **1.**, **1.1** and **(1)**. Theses often use **第1章** (chapter 1) and **第1節** (section 1). Follow your department’s template if there is one. Headings (見出し) are short noun phrases, not sentences, and they are not indented.",
       "A useful next step is a **sentence outline**: under each heading, write the one sentence that the section must prove. If you can’t write that sentence, you are not ready to write the section.",
-      {tip:"Titles: 「～について」 alone is vague. A title that names the relationship or question is clearer, and a subtitle can narrow it: 「大学生のアルバイト時間と学業成績 ― 公開調査データの分析から ―」. Subtitles between dashes like this are common in Japanese titles."}
+      {tip:"A title of 「～について」 alone is vague. A title that names the relationship or question is clearer, and a subtitle can narrow it: 「大学生のアルバイト時間と学業成績 ― 公開調査データの分析から ―」. Subtitles between dashes like this are common in Japanese titles."}
     ]},
     {h:"The Japanese paragraph: 中心文 and 支持文", body:[
       "A **[[danraku|段落]]** (*danraku*, paragraph) is a unit of meaning: **one paragraph, one topic** (一つの段落に一つの話題). Academic writing guides describe its parts like this:",
@@ -290,7 +290,7 @@ ICA.addUnit({
       {lead:"A report is a conversation with other writers. Quoting is how you let them speak; citing is how you tell the reader who said what."},
       "In Japanese, **[引用]{いんよう}** (*in’yō*) means using someone else’s words or ideas in your writing with the source shown. It covers both quoting word for word and reporting an idea in your own words. Research Skills explains why and when to quote, paraphrase or summarize in any language: {{quote-paraphrase-summary}}. This lesson is about the Japanese forms.",
       "Japan’s Copyright Act ([著作権法]{ちょさくけんほう}) allows quotation in Article 32, as long as it fits fair practice and stays within what the purpose justifies. The Agency for Cultural Affairs’ explanation of the law, and many Japanese writing guides, sum up the conditions like this:",
-      {list:["**The quotation is necessary** for your point.","**The quoted part is clearly marked** (with 「」 or as a block), so readers can tell it from your words.","**Your text is the main part**, and the quotation supports it, not the other way round.","**The source is shown** ([出所]{しゅっしょ}の[明示]{めいじ}, required by Article 48)."]},
+      {list:["**The quotation is necessary** for your point.","**The quoted part is clearly marked** (with 「」 or as a block), so readers can tell it from your words.","**Your text is the main part**, and the quotation supports it, not the other way around.","**The source is shown** ([出所]{しゅっしょ}の[明示]{めいじ}, required by Article 48)."]},
       "Universities add their own rule on top: anything you take from a source, words or ideas, must be cited, or it counts as [[hyousetsu|剽窃]] (plagiarism; Lesson 5).",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="u7a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-soft" x="40" y="10" width="260" height="72" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Source: 山田（2020）p. 15</text><text class="s" x="170" y="54" text-anchor="middle">大学の学びは、問いを持つ</text><text class="s" x="170" y="72" text-anchor="middle">ことから始まる。</text><path class="d-ink" d="M110 84 L80 118" stroke-width="2" marker-end="url(#u7a3)"/><path class="d-ink" d="M230 84 L260 118" stroke-width="2" marker-end="url(#u7a3)"/><rect class="d-lup" x="6" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="86" y="144" text-anchor="middle">直接引用</text><text class="s" x="86" y="164" text-anchor="middle">exact words in 「」</text><text class="s" x="14" y="196">山田（2020）は、</text><text class="s" x="14" y="216">「大学の学びは、問いを</text><text class="s" x="14" y="236">持つことから始まる」</text><text class="s" x="14" y="256">（p. 15）と述べている。</text><rect class="d-sage" x="174" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="254" y="144" text-anchor="middle">間接引用</text><text class="s" x="254" y="164" text-anchor="middle">your words, no 「」</text><text class="s" x="182" y="196">山田（2020）による</text><text class="s" x="182" y="216">と、大学での学習の</text><text class="s" x="182" y="236">出発点は、自ら問いを</text><text class="s" x="182" y="256">立てることだという。</text><text class="s" x="86" y="296" text-anchor="middle">source shown</text><text class="s" x="254" y="296" text-anchor="middle">source shown</text></svg>', alt:"A source sentence by 山田 (2020), page 15: 大学の学びは、問いを持つことから始まる。 Arrows lead to two boxes. Left, direct quotation: the exact words inside 「」 with the page number, ending と述べている. Right, indirect quotation: the idea restated in different words with ～によると…という, and no 「」. Both show the source.", cap:"Both kinds of 引用 show the source. Only a direct quotation uses 「」 and the exact words."}
     ]},
@@ -414,7 +414,7 @@ ICA.addUnit({
      "Explain why there is no single Japanese referencing standard, and find the rules that apply to you",
      "Write in-text citations and reference entries in a common Japanese author–year pattern, with 『』 and 「」",
      "Order Japanese references by 五十音順 using the reading of the names",
-     "Choose a punctuation pair (、。 / ，． / ，。) and use it consistently",
+     "Choose a punctuation pair (、。 or ，． or ，。) and use it consistently",
      "Use full-width (全角) and half-width (半角) characters consistently, and know what changes in 縦書き"
    ],
    learn:[
@@ -589,7 +589,7 @@ ICA.addUnit({
     ]},
     {h:"The final check: 提出前チェックリスト", body:[
       "Before you submit, read the whole report once more, ideally the next day and aloud. Japanese first-year students are taught to do this too, and everyone finds something. Check one thing at a time:",
-      {table:[["Area","Check"],["Question and claim","Is the 問い clear in the はじめに? Does the conclusion answer it?"],["Paragraphs","One topic each? 中心文 first? 一字下げ? New lines only between paragraphs?"],["Style","である style throughout ([[dearu-tai|である体]])? No 話し言葉 ([[hanashikotoba|話し言葉]])? Few or no ～と思う?"],["Sources","Every quotation in 「」 with a page? Every idea cited? No 孫引き?"],["References","Does every citation appear in the list, and every entry in the text? One format? Right order?"],["Notation","One punctuation pair? Consistent 全角・半角? Typos and kanji conversion errors?"],["Conditions","字数, format, cover or header (授業名, 学籍番号, 氏名), page numbers, file name, deadline"],["Tools","Used only as allowed, and disclosed if required?"]]},
+      {table:[["Area","Check"],["Question and claim","Is the 問い clear in the はじめに? Does the conclusion answer it?"],["Paragraphs","Does each paragraph have one topic, with the 中心文 first? Is it indented one character (一字下げ)? Do new lines come only between paragraphs?"],["Style","Is the report in である style throughout ([[dearu-tai|である体]])? Is it free of 話し言葉 ([[hanashikotoba|話し言葉]])? Are there few or no ～と思う endings?"],["Sources","Is every quotation in 「」 with a page? Is every idea cited? Have you avoided 孫引き?"],["References","Does every citation appear in the list, and every entry in the text? Is there one format, in the right order?"],["Notation","Is there one punctuation pair? Are 全角・半角 consistent? Have you fixed typos and kanji conversion errors?"],["Conditions","字数, format, cover or header (授業名, 学籍番号, 氏名), page numbers, file name, deadline"],["Tools","Did you use tools only as allowed, and disclose them if required?"]]},
       "Conversion errors deserve their own check: Japanese input converts kana to kanji, and the wrong kanji (変換ミス, such as 以外 for 意外, or 機会 for 機械) passes every spell-checker. Reading aloud slowly catches many of them. Research Skills and Academic English give general [[proofreading]] advice in {{editing-proofreading}}.",
       {key:"Write by the rules the sheet or course sets, cite everything you take, use tools only as allowed and say so, keep your own voice, and check one thing at a time before you submit."}
     ]}
@@ -744,7 +744,7 @@ ICA.addUnit({
       {table:[["Part","Jobs","Typical phrases"],["序論 / はじめに","背景, 問い, 目的, 構成の予告","近年、～が注目されている。本レポートの目的は、～を明らかにすることである。以下、まず～、次に～。"],["本論","Evidence and reasoning, one point per section or paragraph","第一に、～。～によると、～。この結果から、～ことがわかる。"],["結論 / おわりに","まとめ, answer to the question, 今後の課題","以上、本レポートでは～について検討した。今後の課題として、～が挙げられる。"]]},
       "Read the task twice: once for the verb (説明する, 論じる, 考察する, 比較する, 要約する), once for the conditions: 字数 (程度, 以内, 以上), format (A4, 横書き, a cover or header with 学籍番号 and name), deadline and submission method, number of sources.",
       "Turn the topic (テーマ) into a question (問い) that evidence can answer in the length you have: なぜ～のか, ～といえるか, ～すべきか. Then decide your answer, the 主張, and state it early: 本レポートでは、～と主張する.",
-      "Japanese reports rarely use 私; 本レポートでは, 本稿では and 筆者は are the usual ways to refer to the report and the writer. Plan with an outline (1. / 1.1 / (1), or 第1章・第1節 in theses) before writing paragraphs.",
+      "Japanese reports rarely use 私; 本レポートでは, 本稿では and 筆者は are the usual ways to refer to the report and the writer. Plan with an outline (1., 1.1 and (1), or 第1章・第1節 in theses) before writing paragraphs.",
       "Common slips: a list of quotations with no argument of your own; a topic but no question; a claim that appears only at the end; personal feelings used as evidence; a conclusion that opens a new topic; ignoring the 字数 or format. Each is easy to catch if you reread with the 問い in front of you."
      ],
      pro:[
@@ -762,7 +762,7 @@ ICA.addUnit({
      starter:[
       "A **段落** (*danraku*, paragraph) holds one topic. In academic Japanese it usually starts with a **中心文** (the sentence that states the point, like an English topic sentence), followed by **支持文** (supporting sentences: evidence, examples, explanation), and sometimes a closing sentence.",
       "On the page, each paragraph starts on a new line, **one character in** (一字下げ). Inside a paragraph, sentences run on without line breaks and without spaces after 「。」. A new line means a new topic.",
-      "Why it matters: readers of academic Japanese, like readers of English, often skim the first sentence of each paragraph to follow the argument. If each paragraph has one clear point at its start, a reader can follow your whole report in a minute.",
+      "Why it matters: readers of academic Japanese, like readers of English, often skim the first sentence of each paragraph to follow the argument. If each paragraph has one clear point at its start, a reader can follow your whole report quickly.",
       {key:"One topic per paragraph, point first, indented one character, new line only when the topic changes."}
      ],
      builder:[
@@ -791,7 +791,7 @@ ICA.addUnit({
       {key:"Exact words go in 「」 with a page; ideas in your own words still need the source."}
      ],
      builder:[
-      {list:["Copy direct quotations exactly; mark an error in the original with （ママ）.","Drop the original’s final 「。」 before と: 「～始まる」と述べている.","Change 「」 inside a quotation to 『』.","Show omissions with （中略） or 「……」.","Long quotations (often more than two or three lines): a block with blank lines around it, indented, no 「」, source after."]},
+      {list:["Copy direct quotations exactly; mark an error in the original with （ママ）.","Drop the original’s final 「。」 before と: 「～始まる」と述べている.","Change 「」 inside a quotation to 『』.","Show omissions with （中略） or 「……」.","Set a long quotation (often more than two or three lines) as a block. Leave a blank line before and after it, indent it, leave out 「」, and give the source after it."]},
       {table:[["Verb","Signals"],["述べる","neutral statement"],["指摘する","a problem or overlooked fact, treated as valid"],["主張する","a position others may dispute"],["示す","what data or results show"],["明らかにする","a finding the writer accepts"],["提唱する","a new theory or concept"]]},
       "The ている form (述べている) is the usual default for published work; the past (述べた) is also correct, often for a statement at a particular time. Avoid 言っている and the hearsay forms ～らしい and ～とのことだ in reports.",
       "**孫引き** (quoting what you only saw quoted elsewhere) passes on others’ mistakes. Read the original; if you can’t, show both, for example （山田 2020: 34 より再引用）.",
@@ -817,7 +817,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Type","Example (invented works)"],["Book","山田花子（2020）『大学で学ぶということ』〇〇出版。"],["Article","佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。"],["Chapter","田中一郎（2019）「地域の図書館の役割」鈴木明編『学びの場を考える』〇〇書房、23–41頁。"],["Web page","〇〇市（2024）「外国人住民のための生活ガイド」URL（2026年10月1日閲覧）"]]},
-      "In-text forms: 山田（2020）は…, （山田 2020）, with a page （山田 2020: 45）; two authors 山田・佐藤（2019）; three or more often 山田ほか（2018）. Sciences often use numbers instead: …と報告されている[3]。 with a list in citation order.",
+      "In the text, write 山田（2020）は… or （山田 2020）, and add a page as （山田 2020: 45）. For two authors, write 山田・佐藤（2019）. For three or more, many styles use 山田ほか（2018）. Sciences often use numbers instead: …と報告されている[3]。 with a list in citation order.",
       "Some teachers separate **引用文献** (works cited) from **参考文献** (works consulted); others use one list. Either way, every citation must appear in the list with matching author and year.",
       "五十音順 goes by reading, so check readings you are unsure of (the book’s 奥付, the journal’s site, or NDL Search). Sorting by another reading of the first kanji puts names such as 長谷川 (はせがわ) in the wrong place.",
       "Elements that almost every Japanese style requires: author, year, title, and where the work appeared (publisher; or journal with volume or issue and pages); for web pages, the URL and the date viewed. Elements that vary: where the year goes, the separators between parts, 頁 or pp., and whether 『』 and 「」 are used."
@@ -842,12 +842,12 @@ ICA.addUnit({
      builder:[
       {table:[["Pair","Common in"],["、。","most writing, humanities, social sciences"],["，．","many science and engineering papers"],["，。","some textbooks and official documents"]]},
       "Japan’s current guidance for official writing, 公用文作成の考え方 (2022), uses 「。」 and 「、」 as the rule, allows 「，」 in horizontal writing, and asks that a document not mix them. It also says 「．」 is not used as a period except where academic or specialist needs require it.",
-      "Other marks: 「」 quotations and article titles; 『』 book and journal titles and quotations inside quotations; （） full-width brackets; ・ (中黒) between parallel nouns and parts of foreign names; ～ for ranges. No spaces between Japanese words or after 、。.",
+      "Other marks: 「」 is for quotations and article titles; 『』 is for book and journal titles and for quotations inside quotations; （） are full-width brackets; ・ (中黒) goes between parallel nouns and between parts of foreign names; ～ marks ranges. Japanese has no spaces between words or after 、。.",
       "Widths: kanji, kana and Japanese punctuation are full-width; never use half-width katakana (ｱｲｳ) in reports. For digits and Latin letters, many guides prefer half-width (2026年, 45%), some full-width; be consistent. In 縦書き, use kanji numerals (二〇二六年) and always 、。."
      ],
      pro:[
       "公用文作成の考え方 (文化審議会建議, 7 January 2022) replaced 公用文作成の要領 (a 1951 recommendation, sent to ministries by the Cabinet Secretariat in 1952) as the government’s reference for official documents; a Cabinet notice of 11 January 2022 abolished the old guideline. Part Ⅰ, 5 (1) of the 建議 states: 句点には「。」（マル）読点には「、」（テン）を用いることを原則とする。横書きでは、読点に「，」（コンマ）を用いてもよい。ただし、一つの文書内でどちらかに統一する。 Its explanation adds that 「，」 may be used in horizontal writing depending on circumstances, that the two should not be mixed, that 「．」 is not used as a period except where academic or specialist needs require it, and that Western-language text uses 「,」 and 「.」. The old 要領 had said that horizontal official writing uses 「，」 as the comma (with 「。」), which is one reason the ，。 combination is still seen in official documents and some textbooks.",
-      "On digits (item 4「数字の使い方」), the guidance uses Arabic numerals in horizontal writing, sets no fixed rule for full-width vs half-width, asks for consistency within a document, notes that mixing can produce uneven spacing depending on the font, and recommends half-width digits for data and amounts, partly because full-width digits may not be processed as numbers.",
+      "On digits (item 4「数字の使い方」), the guidance uses Arabic numerals in horizontal writing, sets no fixed rule for full-width or half-width, asks for consistency within a document, notes that mixing can produce uneven spacing depending on the font, and recommends half-width digits for data and amounts, partly because full-width digits may not be processed as numbers.",
       "These are rules for government writing, not for universities or journals, but they show the current official view and are widely referenced. Science and engineering journals often specify ，． in their 投稿規定; humanities journals more often specify 、。. Japanese input methods have a setting for the punctuation pair (look for 句読点 in the IME settings), which prevents accidental mixing.",
       "In 縦書き, fonts draw rotated forms of brackets and dashes, numbers are written in kanji (either 二〇二六 digit by digit or 二千二十六 with place values; styles differ), and short Latin sequences may be set upright with 縦中横. Word processors do not convert digits to kanji automatically."
      ]},
@@ -863,13 +863,13 @@ ICA.addUnit({
       {key:"One character per square, indent each paragraph, and keep punctuation off the start of a line."}
      ],
      builder:[
-      {table:[["Item","Rule"],["Paragraph start","Leave one square blank"],["Small kana (っ ゃ ゅ ょ)","One square; lower left in 横書き, upper right in 縦書き"],["、。 and closing brackets","One square; never the first square of a line"],["。 before 」","Many guides write them together in one square (。」)"],["…… and ――","Two squares each"],["Numbers","縦書き: kanji numerals; 横書き: Arabic digits, often two per square"]]},
+      {table:[["Item","Rule"],["Paragraph start","Leave one square blank"],["Small kana (っ ゃ ゅ ょ)","One square; lower left in 横書き, upper right in 縦書き"],["、。 and closing brackets","One square; never the first square of a line"],["。 before 」","Many guides write them together in one square (。」)"],["…… and ――","Two squares each"],["Numbers","Kanji numerals in 縦書き; Arabic digits in 横書き, often two per square"]]},
       "Counting is exact: a sentence of 32 characters, plus an indent, uses 33 squares, whatever the characters are. Exam limits such as 「400字以内」 usually mean the squares used, including punctuation and indents.",
       "A new paragraph leaves the rest of the previous line empty. Because many exams read the limit straight off the grid, those empty squares often count toward the space you have used, so very short paragraphs cost space in a tight limit.",
       "Title and name: a common layout puts the title on line 1 a few squares in and the name on line 2 ending one square from the bottom, but exam sheets often provide separate boxes. The sheet’s instructions come first."
      ],
      pro:[
-      "Japanese students learn 原稿用紙 conventions in primary school 国語, so markers at every level notice errors quickly. The rules above are those standard guides agree on. Details vary: where exactly the title starts, whether a 「。」 at the end of a line is written inside the last square with the character or just outside the grid (ぶら下げ), how digits and Latin letters are fitted in 横書き, and how dialogue is laid out in creative writing.",
+      "Japanese students learn 原稿用紙 conventions in elementary school 国語, so markers at every level notice errors quickly. The rules above are those standard guides agree on. Details vary: where exactly the title starts, whether a 「。」 at the end of a line is written inside the last square with the character or just outside the grid (ぶら下げ), how digits and Latin letters are fitted in 横書き, and how dialogue is laid out in creative writing.",
       "Rules about opening brackets at the end of a line, about 「ー」 orientation in vertical writing (it is drawn vertically), and about correcting mistakes in exams (erase cleanly; insertion marks vary) are taught differently in different guides; follow your teacher or the exam’s instructions.",
       "Word processors can emulate 原稿用紙 (for example a manuscript-paper layout in Japanese versions of Word), which helps practice counting, but typed reports follow typed conventions: no rule against punctuation at line starts is needed, because the software handles line-breaking rules (禁則処理) automatically.",
       "For exam practice: many guides advise filling most of the allowed space (often at least about eight tenths) and never exceeding the last square. Teachers vary, so check their advice."
@@ -1098,7 +1098,7 @@ ICA.addUnit({
      {t:"Both in English quotation marks", why:"English marks aren’t used for Japanese titles."}
    ]},
    {id:"e1u7-q30", lesson:"e1u7-l4", level:2, q:"Which list is in correct 五十音順?", options:[
-     {t:"[石井]{いしい}、[加藤]{かとう}、[高橋]{たかはし}、[松本]{まつもと}", ok:true, why:"い → か → た → ま: the order of the kana readings."},
+     {t:"[石井]{いしい}、[加藤]{かとう}、[高橋]{たかはし}、[松本]{まつもと}", ok:true, why:"The kana readings start with い, か, た and ま, in that order."},
      {t:"[加藤]{かとう}、[石井]{いしい}、[松本]{まつもと}、[高橋]{たかはし}", why:"か comes after い, and ま after た."},
      {t:"[高橋]{たかはし}、[松本]{まつもと}、[石井]{いしい}、[加藤]{かとう}", why:"This ignores the あいうえお order of the readings."},
      {t:"[松本]{まつもと}、[高橋]{たかはし}、[加藤]{かとう}、[石井]{いしい}", why:"This is the reverse order."}

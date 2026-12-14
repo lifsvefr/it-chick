@@ -2223,7 +2223,7 @@ ICA.addUnit({
      {t:"Piracy", why:"Not the threat the declaration singles out."}
    ]},
    {id:"e2u7-q17", lesson:"e2u7-l7", level:1, q:"Which description of Mercosur is accurate?", options:[
-     {t:"A South American customs union founded in 1991 by the Treaty of Asunción", ok:true, why:"Correct. Argentina, Brazil, Paraguay and Uruguay founded it; Bolivia joined as a full member in 2024."},
+     {t:"A South American customs union founded in 1991", ok:true, why:"Correct. It was founded by the Treaty of Asunción. Argentina, Brazil, Paraguay and Uruguay founded it; Bolivia joined as a full member in 2024."},
      {t:"A military alliance formed during the Cold War", why:"Mercosur is a trade bloc founded after the Cold War."},
      {t:"A currency union using one South American currency", why:"Mercosur members keep their own currencies."},
      {t:"The trade arm of the Organization of American States", why:"Mercosur is a separate organization."}
@@ -2236,7 +2236,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"e2u7-q19", lesson:"e2u7-l3", level:1, q:"What two elements does customary international law require?", options:[
-     {t:"General state practice and opinio juris, the belief that the practice is legally required", ok:true, why:"Correct. Without the belief in legal obligation, a practice is only courtesy."},
+     {t:"General state practice and opinio juris", ok:true, why:"Correct. Opinio juris is the belief that the practice is legally required. Without the belief in legal obligation, a practice is only courtesy."},
      {t:"A signed treaty and a Security Council vote", why:"Custom is unwritten and needs neither."},
      {t:"An ICJ judgment and a General Assembly resolution", why:"These can be evidence of custom, but custom comes from practice plus opinio juris."},
      {t:"Ratification by all five permanent members", why:"Ratification belongs to treaties, not custom."}
@@ -2266,8 +2266,8 @@ ICA.addUnit({
      {t:"Nobody can try her, because she is a national of a state party", why:"Being from a state party is what gives the ICC potential jurisdiction; here the national court is acting."}
    ]},
    {id:"e2u7-q24", lesson:"e2u7-l3", level:2, q:"The Paris climate agreement was adopted in December 2015 but entered into force only on 4 November 2016. Why the gap?", options:[
-     {t:"It needed at least 55 parties covering at least 55% of global emissions to ratify or join first", ok:true, why:"Correct. Many treaties set a threshold before they enter into force."},
-     {t:"The Security Council had to approve it first", why:"Treaties don’t need Council approval to enter into force."},
+     {t:"Enough parties, covering enough global emissions, had to ratify or join first", ok:true, why:"Correct. It needed at least 55 parties covering at least 55% of global emissions. Many treaties set a threshold before they enter into force."},
+     {t:"The Security Council had to approve it first, as it must for every major treaty on climate", why:"Treaties don’t need Council approval to enter into force."},
      {t:"All UN members had to ratify it first", why:"The threshold was 55 parties and 55% of emissions, not every member."},
      {t:"The ICJ had to declare it valid", why:"Courts don’t approve treaties before they enter into force."}
    ]},
@@ -2318,7 +2318,7 @@ ICA.addUnit({
      {t:"Genocide, war crimes, ethnic cleansing and crimes against humanity", ok:true, why:"Correct, as set out in paragraphs 138–139 of the 2005 World Summit Outcome."},
      {t:"Genocide, terrorism, corruption and piracy", why:"R2P is limited to mass-atrocity crimes. Terrorism, corruption and piracy aren’t among them."},
      {t:"Any human rights violation", why:"R2P was deliberately limited to four crimes."},
-     {t:"Aggression, drug trafficking, cybercrime and fraud", why:"None of these is part of R2P’s scope."}
+     {t:"Aggression, drug trafficking, cybercrime and large-scale financial fraud", why:"None of these is part of R2P’s scope."}
    ]},
    {id:"e2u7-q33", lesson:"e2u7-l9", level:2, q:"A government ignores repeated warnings while its forces attack villages. The Security Council sends a mediator and threatens targeted sanctions on the leaders responsible. Under R2P, which pillar is this?", options:[
      {t:"Pillar three, using peaceful tools first", ok:true, why:"Correct. The state is clearly failing, so this is a collective response through the UN. Pillar three starts with diplomacy and sanctions; force is a last resort."},
@@ -2431,10 +2431,10 @@ ICA.addUnit({
      {t:"Hold its own elections", why:"Trade agreements don’t affect national elections."}
    ]},
    {id:"e2u7-q51", lesson:"e2u7-l2", level:1, q:"How did the path to today’s European Union begin?", options:[
-     {t:"With a 1950 plan to put French and German coal and steel under a shared authority", ok:true, why:"Correct. The Schuman Declaration led to the European Coal and Steel Community of six states in 1951."},
+     {t:"With a 1950 plan to pool French and German coal and steel", ok:true, why:"Correct. The plan put them under a shared authority. The Schuman Declaration led to the European Coal and Steel Community of six states in 1951."},
      {t:"With the euro in 1999", why:"The euro came almost 50 years later."},
      {t:"With the Maastricht Treaty in 1992", why:"Maastricht created the EU’s current form, but the path began in 1950–1951."},
-     {t:"With a UN Security Council resolution in 1945", why:"European integration was created by European states’ own treaties."}
+     {t:"With a UN Security Council resolution on Europe’s future in 1945", why:"European integration was created by European states’ own treaties."}
    ]},
    {id:"e2u7-q52", lesson:"e2u7-l3", level:2, q:"A treaty says it will enter into force after 30 ratifications. So far 45 states have signed it and 29 have ratified it. Is it in force?", options:[
      {t:"No: it needs 30 ratifications, and signatures don’t count toward that", ok:true, why:"Correct. Entry into force depends on the treaty’s own threshold, here 30 ratifications."},
@@ -2491,8 +2491,8 @@ ICA.addUnit({
      {t:"Members voted to end all trade disputes", why:"Disputes continue. The problem is the blocked appointments."}
    ]},
    {id:"e2u7-q61", lesson:"e2u7-l10", level:1, q:"How were exchange rates set under the Bretton Woods system?", options:[
-     {t:"Currencies were fixed to the US dollar, and the dollar could be exchanged for gold at US$35 an ounce", ok:true, why:"Correct. The system lasted until the US ended the gold link in 1971; by 1973 major currencies floated."},
-     {t:"Markets set all exchange rates freely every day", why:"That describes floating rates, after 1973."},
+     {t:"Currencies were fixed to the US dollar, which could be exchanged for gold", ok:true, why:"Correct. The rate was US$35 an ounce. The system lasted until the US ended the gold link in 1971; by 1973 major currencies floated."},
+     {t:"Markets set all exchange rates freely every day, just as they do for most currencies now", why:"That describes floating rates, after 1973."},
      {t:"Every country used one world currency", why:"There was no world currency; national currencies were fixed to the dollar."},
      {t:"The WTO set the rates each year", why:"The WTO began in 1995 and doesn’t set exchange rates."}
    ]},
@@ -2503,14 +2503,14 @@ ICA.addUnit({
      {t:"It owes money to its own citizens", why:"The crisis is about money owed to, or needed from, the rest of the world."}
    ]},
    {id:"e2u7-q63", lesson:"e2u7-l10", level:3, q:"Mei says IMF votes are unfair: every country should have one vote, as in the UN General Assembly. Tomás says the countries that provide the money should have more say. Which statement describes this debate fairly?", options:[
-     {t:"IMF votes follow contributions; some defend this, and many Global South governments want a larger say", ok:true, why:"Correct. This states the rule and both positions without taking sides."},
+     {t:"IMF votes follow contributions; some defend this, others want more say for the Global South", ok:true, why:"Correct. This states the rule and both positions without taking sides."},
      {t:"Mei is wrong, because the IMF already uses one state, one vote", why:"The IMF doesn’t. Voting power follows contributions."},
-     {t:"Tomás is wrong, because contributions have nothing to do with IMF votes", why:"They do: voting power depends mainly on contributions."},
+     {t:"Tomás is wrong, because contributions have nothing at all to do with how IMF votes are shared", why:"They do: voting power depends mainly on contributions."},
      {t:"The debate ended when the US gave up its votes", why:"The US still holds just over 16% of the votes."}
    ]},
    {id:"e2u7-q64", lesson:"e2u7-l10", level:2, q:"What was the “Washington Consensus”?", options:[
-     {t:"A name John Williamson gave in 1989 to a list of pro-market policies; later used for the whole loan package", ok:true, why:"Correct. It included budget discipline, privatization and opening markets."},
-     {t:"An agreement among all UN members on aid levels", why:"The 0.7% aid target comes from a 1970 vote in the General Assembly, not from this list."},
+     {t:"John Williamson’s 1989 name for a list of pro-market policies", ok:true, why:"Correct. The name was later used for the whole loan package. It included budget discipline, privatization and opening markets."},
+     {t:"An agreement among all UN members on aid levels, signed in Washington", why:"The 0.7% aid target comes from a 1970 vote in the General Assembly, not from this list."},
      {t:"The 1944 agreement that created the IMF", why:"That was the Bretton Woods conference."},
      {t:"A decision by the Security Council on debt", why:"The Security Council deals with peace and war, not lists of economic policies."}
    ]},
@@ -2539,15 +2539,15 @@ ICA.addUnit({
      {t:"Mercantilism and constructivism", why:"Mercantilism’s cousin is realism, because both stress power."}
    ]},
    {id:"e2u7-q69", lesson:"e2u7-l11", level:3, q:"A writer argues that the Republic of Korea grew fast because its government guided and protected chosen industries for years, not only because it opened to world markets. How does this argument fit the debate?", options:[
-     {t:"It challenges a purely liberal account and supports the case for protecting new industries", ok:true, why:"Correct. Liberals stress openness and exports; this writer stresses state guidance and infant-industry protection. The evidence is debated."},
+     {t:"It challenges a purely liberal account and supports infant-industry protection", ok:true, why:"Correct. Liberals stress openness and exports; this writer stresses state guidance and infant-industry protection. The evidence is debated."},
      {t:"It proves that open trade always fails", why:"The argument is that both openness and guidance mattered, not that trade fails."},
-     {t:"It is a structuralist claim that the core exploits the periphery", why:"It is about a government’s strategy for growth, closer to the mercantilist and infant-industry view."},
+     {t:"It is a structuralist claim that the rich core always exploits the poor periphery", why:"It is about a government’s strategy for growth, closer to the mercantilist and infant-industry view."},
      {t:"It shows that comparative advantage can never change", why:"It suggests the opposite: policy can help a country build new advantages."}
    ]},
    {id:"e2u7-q70", lesson:"e2u7-l12", level:1, q:"According to Amartya Sen, what does development mean?", options:[
-     {t:"Expanding people’s real freedoms, such as being healthy, educated and able to shape their lives", ok:true, why:"Correct. His *Development as Freedom* (1999) lies behind human development measures."},
+     {t:"Expanding people’s real freedoms to live the lives they value", ok:true, why:"Correct. Examples are being healthy, being educated and being able to shape your own life. His *Development as Freedom* (1999) lies behind human development measures."},
      {t:"Only rising income per person", why:"Sen argued that income is a means, not the whole of development."},
-     {t:"Building as many factories as possible", why:"That is closer to a narrow industrial view, not Sen’s."},
+     {t:"Building as many factories, roads and power plants as possible, as fast as possible", why:"That is closer to a narrow industrial view, not Sen’s."},
      {t:"Receiving more foreign aid", why:"Aid is one tool; Sen defined development by people’s freedoms."}
    ]},
    {id:"e2u7-q71", lesson:"e2u7-l12", level:2, q:"The UN’s 2026 SDG report judged 139 of the 169 targets. Why not all of them?", options:[

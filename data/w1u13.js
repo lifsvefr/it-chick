@@ -28,7 +28,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Characters who want something ===================== */
   {id:"w1u13-l1", title:"Characters who want something", minutes:65,
-   hook:{q:"Three possible first lines for a story. Which one makes you most want to read the next line?", options:["Lena was a kind, hardworking nurse who loved her family very much.","Lena had four minutes to find the ring before her sister noticed it was gone.","It was a cold, gray morning in the city, and the streets were quiet."], answer:1,
+   hook:{q:"Here are three possible first lines for a story. Which one makes you most want to read the next line?", options:["Lena was a kind, hardworking nurse who loved her family very much.","Lena had four minutes to find the ring before her sister noticed it was gone.","It was a cold, gray morning in the city, and the streets were quiet."], answer:1,
      reveal:"**The ring.** The first line tells you about Lena, but nothing is happening. The third line sets a scene, but nobody is in it yet. The second line gives you a person who **wants** something, a problem and a clock. You want to know whether she finds it, and why the ring matters. Most stories start to move at that moment: when a character wants something and can’t simply have it. This lesson starts there."},
    goals:["Say what makes a piece of writing a story: a character, a want and a change","Give a character a specific want","Show a character through actions, speech and choices instead of labels","Write characters from many backgrounds as full people, not types"],
    learn:[
@@ -94,7 +94,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"The first drops hit the tarp at four. Comfort pulled the crates of tomatoes under cover, then stopped with one bag of mangoes still in her hand.\n\n“Last one,” she called to the street. “Sweet as sugar. Half price.”\n\nTwo schoolgirls ran past with their bags over their heads. A man in a suit slowed down, looked at the sky, and kept walking.\n\nComfort counted the coins in her apron without looking at them. Bus fare, and a little more. She tied the mango bag closed, then opened it again and polished the top mango on her sleeve, so it would shine.\n\nAcross the road, old Mr. Adeyemi was locking his shop. He had no umbrella.\n\nComfort looked at the mangoes, at the coins, at the rain. Then she crossed the road and held out the bag.\n\n“For your wife,” she said. “Tell her I said they are the last good ones this week.”", label:"A model scene (154 words)"},
-      {list:["**The want** is clear in the first lines: to sell the last bag before the rain.","**Actions show her:** she counts coins without looking (practiced), polishes the mango (proud of her work).","**The choice** at the end changes the want. She gives the mangoes away, and the reader learns more about her than any label could say.","**No labels:** the scene never says *hardworking* or *kind*.","Your scene may be quieter or funnier. Check it against the rubric, not against this model."]}
+      {list:["**The want** is clear in the first lines: to sell the last bag before the rain.","**Actions show her:** she counts coins without looking, which shows practice, and she polishes the mango, which shows pride in her work.","**The choice** at the end changes the want. She gives the mangoes away, and the reader learns more about her than any label could say.","**No labels:** the scene never says *hardworking* or *kind*.","Your scene may be quieter or funnier. Check it against the rubric, not against this model."]}
     ]},
     {h:"Find the labels", body:[
       {h:"Your turn 3"},
@@ -116,51 +116,51 @@ ICA.addUnit({
     {id:"w1u13-l1-x1", after:0, type:"mcq", q:"Which of these is the start of a story, not only a description?", options:[
       {t:"The old harbor has blue boats, white walls and a long stone pier.", why:"A place is described, but nobody wants anything yet, so nothing can change."},
       {t:"Rosa is a fisherman’s daughter with dark hair and a loud laugh.", why:"A character is described, but she isn’t trying to do anything yet."},
-      {t:"Rosa has until sunset to repaint her father’s boat before the buyer comes.", ok:true, why:"A character, a specific want and a deadline. Something can now happen and change."},
-      {t:"Every summer, the harbor is full of visitors from many countries, who come to eat fish and watch the boats.", why:"Background about a place. It has no character with a want."}]},
+      {t:"Rosa has until sunset to repaint her father’s boat before the buyer comes.", ok:true, why:"It has a character, a specific want and a deadline, so something can now happen and change."},
+      {t:"Every summer, the harbor is full of visitors from many countries, who come to eat fish and watch the boats.", why:"It gives background about a place, but it has no character with a want."}]},
     {id:"w1u13-l1-x2", after:2, type:"mcq", q:"Which want gives a reader the clearest thing to follow through a story?", options:[
       {t:"Malik wants to win back his brother’s trust before the family dinner on Friday.", ok:true, why:"It is specific and has a time limit. Scene by scene, the reader can see whether Malik is getting closer."},
-      {t:"Malik wants his life to feel meaningful and complete, the way it did when he was a child by the sea.", why:"A deep wish, but too vague to see on the page. What would Malik do, today, to get it?"},
-      {t:"Malik wants to understand himself better as a person.", why:"Too general to track. A specific want could carry this deeper wish."},
+      {t:"Malik wants his life to feel meaningful and complete, the way it did when he was a child by the sea.", why:"It is a deep wish, but it is too vague to see on the page. What would Malik do, today, to get it?"},
+      {t:"Malik wants to understand himself better as a person.", why:"It is too general to track. A specific want could carry this deeper wish."},
       {t:"Malik wants many different things from life.", why:"With many wants, the reader has no single thing to follow."}]},
     {id:"w1u13-l1-x3", after:3, type:"sort", q:"Sort each line about Amina, a new nurse on a night shift.", buckets:["Tells (a label)","Shows (action or choice)"], items:[
-      {t:"Amina was hardworking.", b:0, why:"A label. The reader is told what to think."},
-      {t:"Amina checked the sleeping patient’s drip twice, though the chart said it was fine.", b:1, why:"An action that shows care. The reader works it out."},
-      {t:"Amina was very tired by 3 a.m.", b:0, why:"A label for a feeling. It could become an action: she rested her forehead on the cold window."},
-      {t:"When the doctor blamed her for his mistake, Amina said nothing, then wrote the true time in the notes.", b:1, why:"A choice under pressure: quiet, but honest. It shows more than any label."},
-      {t:"Amina was a kind person.", b:0, why:"A label. It tells instead of showing."},
-      {t:"She saved the last cookie from the staff room for the cleaner.", b:1, why:"A small action that shows kindness without naming it."}]},
+      {t:"Amina was hardworking.", b:0, why:"It is a label. The reader is told what to think."},
+      {t:"Amina checked the sleeping patient’s drip twice, though the chart said it was fine.", b:1, why:"It is an action that shows care, and the reader works it out."},
+      {t:"Amina was very tired by 3 a.m.", b:0, why:"It is a label for a feeling. It could become an action: she rested her forehead on the cold window."},
+      {t:"When the doctor blamed her for his mistake, Amina said nothing, then wrote the true time in the notes.", b:1, why:"It is a choice under pressure, quiet but honest. It shows more than any label."},
+      {t:"Amina was a kind person.", b:0, why:"It is a label. It tells instead of showing."},
+      {t:"She saved the last cookie from the staff room for the cleaner.", b:1, why:"It is a small action that shows kindness without naming it."}]},
     {id:"w1u13-l1-x4", after:3, type:"spot", q:"Tap the words that label a character’s personality or feeling.", ask:"labels a personality or feeling", parts:[
       "Tomasz ",
-      {t:"unlocked the bakery at five,", flag:false, why:"An action. It shows an early riser without labeling him."},
+      {t:"unlocked the bakery at five,", flag:false, why:"It is an action. It shows an early riser without labeling him."},
       " ",
-      {t:"proud", flag:true, why:"A label for a feeling. What does he do that shows pride?"},
+      {t:"proud", flag:true, why:"It is a label for a feeling. What does he do that shows pride?"},
       " of his new oven. He was ",
-      {t:"a generous man", flag:true, why:"A label for a personality. Show it with an action instead."},
+      {t:"a generous man", flag:true, why:"It is a label for a personality. Show it with an action instead."},
       " and ",
-      {t:"gave the first loaf to the street sweeper.", flag:false, why:"An action that already shows generosity. With it, the label is not needed."},
+      {t:"gave the first loaf to the street sweeper.", flag:false, why:"It is an action that already shows generosity, so the label is not needed."},
       " The sweeper ",
-      {t:"tore off a piece and ate it while it steamed.", flag:false, why:"An action from another character. It shows how good the bread is."}]},
+      {t:"tore off a piece and ate it while it steamed.", flag:false, why:"It is an action from another character, and it shows how good the bread is."}]},
     {id:"w1u13-l1-x5", after:6, type:"mcq", q:"Which detail would make a flat character rounder?", options:[
-      {t:"The bossy manager also shouts at the delivery driver.", why:"More of the same quality. It makes the character flatter, not rounder."},
-      {t:"The bossy manager has gray hair and a blue suit.", why:"Appearance only. It doesn’t add a new side to the person."},
+      {t:"The bossy manager also shouts at the delivery driver.", why:"It adds more of the same quality, so the character stays flat."},
+      {t:"The bossy manager has gray hair and a blue suit.", why:"It describes appearance only. It doesn’t add a new side to the person."},
       {t:"The bossy manager is described as “very, very bossy.”", why:"A stronger label is still a label, and still one quality."},
-      {t:"The bossy manager secretly waters a dying office plant.", ok:true, why:"A contradiction. It shows a second, softer side, and it raises questions the reader wants answered."}]},
+      {t:"The bossy manager secretly waters a dying office plant.", ok:true, why:"It adds a contradiction. It shows a second, softer side, and it raises questions the reader wants answered."}]},
     {id:"w1u13-l1-x6", after:6, type:"mcq", q:"Kenji’s story has a main character, Clara, and her new coworker from Ghana, Abena. In the draft, Abena appears only to explain Ghanaian food to Clara. What is the best advice for Kenji?", options:[
       {t:"Give Abena a want of her own, so she is a person in the story, not only a guide", ok:true, why:"A character who exists only to serve the hero is a type. A want of her own makes Abena a full person, and often makes the story better."},
       {t:"Remove Abena, because writers should only write characters from their own culture", why:"Writers can write characters from many backgrounds. The skill is to write them as full people, with care and checked details."},
       {t:"Make Abena speak with a strong accent, spelled out, so readers know where she is from", why:"Spelled-out accents often read as mockery. Lesson 4 looks at better ways to show how people speak."},
       {t:"Add more facts about Ghana, so the story teaches readers something", why:"Facts don’t make a character. Abena needs her own wants and choices."}]},
     {id:"w1u13-l1-x7", after:2, type:"match", q:"Match each vague want with a specific one that could carry a story.", pairs:[
-      ["To be rich","To sell the family’s old car for enough to pay this month’s rent","A sum, a deadline and an action the reader can watch."],
-      ["To be loved","To get her stepdaughter to call her by her first name","A small, visible sign of a big wish."],
-      ["To be brave","To sing one song at the café’s open-mic night","An action the reader can wait for."],
-      ["To be free","To leave the job before the owner’s son becomes the boss on Monday","A concrete escape, with a date."]]},
+      ["To be rich","To sell the family’s old car for enough to pay this month’s rent","It has a sum, a deadline and an action the reader can watch."],
+      ["To be loved","To get her stepdaughter to call her by her first name","This is a small, visible sign of a big wish."],
+      ["To be brave","To sing one song at the café’s open-mic night","It is an action the reader can wait for."],
+      ["To be free","To leave the job before the owner’s son becomes the boss on Monday","This is a concrete escape, with a date."]]},
     {id:"w1u13-l1-x8", after:3, type:"mcq", q:"Which sentence shows the most about a character?", options:[
-      {t:"Farid was honest, even when honesty was hard for him.", why:"A label, with a hint of difficulty. The reader still sees nothing."},
-      {t:"Farid found a wallet with $300 and drove forty minutes to return it, though his own rent was late.", ok:true, why:"A choice under pressure. The cost (his late rent) makes the honesty real."},
+      {t:"Farid was honest, even when honesty was hard for him.", why:"It is a label, with a hint of difficulty. The reader still sees nothing."},
+      {t:"Farid found a wallet with $300 and drove forty minutes to return it, though his own rent was late.", ok:true, why:"It is a choice under pressure. The cost (his late rent) makes the honesty real."},
       {t:"Everyone who met Farid, from his landlord to the boys at the corner shop, agreed that he was a very honest man.", why:"Other people’s opinion is still a label, unless we see them react to something he did."},
-      {t:"Farid believed that honesty was the most important value of all.", why:"A belief, stated. A choice would show whether he lives by it."}]}
+      {t:"Farid believed that honesty was the most important value of all.", why:"It only states a belief. A choice would show whether he lives by it."}]}
    ],
    apply:{intro:"Use this lesson in your own reading and writing this week. You can do it at any time and come back to the lesson later. If you share your writing online, don’t include private details about real people.",
      tasks:[
@@ -234,13 +234,13 @@ ICA.addUnit({
       "Now plan a whole story in the lab, one line per step. You will not write the story yet. The outline tool shows each step as one paragraph, so you can move them around.",
       {lab:"write", tool:"outline", task:"w1u13-l2-s2", words:[80,200], textLabel:"Your brief", t:"Your turn 2: a five-step plot",
        prompt:"Write a five-step plot outline for a short story, with one short paragraph for each step: the want, a first try, things get worse, the turning point, the change. Join the steps with “but” and “so.”",
-       text:"**A five-step plot.**\n\nUse one of the characters from Your turn 1 (Selin, Mr. Lungu or Pita), or your own.\n\nWrite five short paragraphs, one for each step:\n\n1. **Want:** who wants what, and the stakes.\n2. **First try:** what the character does, **but** what goes wrong.\n3. **Worse:** **so** what they try next, **but** how it gets harder.\n4. **Turning point:** the choice they can’t undo, or what they learn.\n5. **Change:** what is different at the end.\n\nOne to three sentences per step is enough.",
+       text:"**A five-step plot.**\n\nUse one of the characters from Your turn 1 (Selin, Mr. Lungu or Pita), or your own.\n\nWrite five short paragraphs, one for each step:\n\n1. **Want:** say who wants what, and what the stakes are.\n2. **First try:** say what the character does, **but** what goes wrong.\n3. **Worse:** say what they try next (**so**), **but** how it gets harder.\n4. **Turning point:** say what choice they make that can’t be undone, or what they learn.\n5. **Change:** say what is different at the end.\n\nOne to three sentences per step is enough.",
        rubric:["The want and the stakes are clear in step 1","Each step is caused by the step before it (“but” or “so”), not joined by “and then”","There is an outside obstacle and an inside one","The turning point is a choice the character makes, or something they learn","The last step shows a change"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Want: Selin wants to sing at her cousin Derya’s wedding on Saturday. As children they promised to sing for each other’s weddings.\n\n2. First try: She asks the bride’s mother, **but** the mother has already booked a professional singer.\n\n3. Worse: **So** Selin practices anyway, to ask the singer to share one song. **But** at the rehearsal her voice cracks on the high note, the same note that broke at school, and she hides in the kitchen.\n\n4. Turning point: Derya finds her there. Selin can say she is sick and go home, or sing the song in a lower key, in front of everyone, without the high note. She chooses the lower key.\n\n5. Change: At the wedding she sings it low and plain. It is not perfect. Derya cries anyway, and Selin realizes the promise was never about the high note.", label:"A model outline"},
-      {list:["**Step 1** gives the want and the stakes (a childhood promise) with a deadline.","**Each step causes the next:** a closed door, a new try, a worse failure.","**Outside and inside obstacles:** the booked singer, and Selin’s old fear.","**The turning point is a choice** between two real options, and it costs her something.","**The change** is in Selin’s understanding, not only in the events."]}
+      {ex:"1. Want: Selin wants to sing at her cousin Derya’s wedding on Saturday. As children they promised to sing for each other’s weddings.\n\n2. First try: She asks the bride’s mother, **but** the mother has already booked a professional singer.\n\n3. Worse: **So** Selin practices anyway and asks the singer to share one song. **But** at the rehearsal her voice cracks on the high note, the same note that broke at school, and she hides in the kitchen.\n\n4. Turning point: Derya finds her there. Selin can say she is sick and go home, or sing the song in a lower key, in front of everyone, without the high note. She chooses the lower key.\n\n5. Change: At the wedding she sings it low and plain. It is not perfect. Derya cries anyway, and Selin realizes the promise was never about the high note.", label:"A model outline"},
+      {list:["**Step 1** gives the want and the stakes (a childhood promise) with a deadline.","**Each step causes the next:** a closed door leads to a new try, and the new try leads to a worse failure.","**Outside and inside obstacles:** the outside one is the booked singer, and the inside one is Selin’s old fear.","**The turning point is a choice** between two real options, and it costs her something.","**The change** is in Selin’s understanding, not only in the events."]}
     ]},
     {h:"Put a tale in order", body:[
       {h:"Your turn 3"},
@@ -250,7 +250,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       "**The order: B, D, F, E, A, C.**",
-      {list:["**B** sets the scene and the outside obstacle: one pool, guarded.","**D** gives the want (one sip) and the first try, which fails.","**F** is the second try, and things get worse: she is chased into the thorns.","**E** is what Sparrow learns: Buffalo’s pride is his weakness.","**A** is the turning point: the trick that uses his pride against him.","**C** is the change: Sparrow drinks, and so do all the small animals. In many trickster tales, the clever one shares what was taken from the strong."]},
+      {list:["**B** sets the scene and the outside obstacle: there is one pool, and Buffalo guards it.","**D** gives the want (one sip) and the first try, which fails.","**F** is the second try, and things get worse: she is chased into the thorns.","**E** is what Sparrow learns: Buffalo’s pride is his weakness.","**A** is the turning point: the trick that uses his pride against him.","**C** is the change: Sparrow drinks, and so do all the small animals. In many trickster tales, the clever one shares what was taken from the strong."]},
       "If you put E earlier, that can work too, as long as Sparrow notices it before she uses it. The causes still hold."
     ]},
     {h:"Common mistakes", body:[
@@ -260,36 +260,36 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u13-l2-x1", after:0, type:"mcq", q:"Which situation has conflict in the fiction sense?", options:[
-      {t:"A quiet woman sits alone in a calm garden on a sunny afternoon.", why:"A peaceful picture, but nobody wants anything, so there is nothing in the way."},
-      {t:"A man wants to tell his mother he is leaving the family farm, but every time he starts, she talks about his late father.", ok:true, why:"No shouting and no fight, but a clear want and an obstacle, outside (her talk) and probably inside (his guilt)."},
+      {t:"A quiet woman sits alone in a calm garden on a sunny afternoon.", why:"It is a peaceful picture, but nobody wants anything, so there is nothing in the way."},
+      {t:"A man wants to tell his mother he is leaving the family farm, but every time he starts, she talks about his late father.", ok:true, why:"There is no shouting and no fight, but there is a clear want and an obstacle, outside (her talk) and probably inside (his guilt)."},
       {t:"Two armies are described in great detail: their weapons, their colors, their flags, their horses and the songs they sing at night.", why:"Armies suggest a war, but description alone has no character who wants something."},
       {t:"A girl has a birthday party, and everything goes as planned.", why:"A want that is met at once, with nothing in the way, gives the story nowhere to go."}]},
     {id:"w1u13-l2-x2", after:0, type:"sort", q:"Leilani wants to open a small food truck. Sort each obstacle.", buckets:["Outside obstacle","Inside obstacle"], items:[
-      {t:"The city needs a permit that takes six months.", b:0, why:"A rule from outside her."},
-      {t:"She believes nobody will pay for her grandmother’s recipes.", b:1, why:"A belief in her own mind."},
-      {t:"Her business partner wants to sell burgers instead.", b:0, why:"Another person with a different want."},
-      {t:"She is ashamed to tell her family she left her office job.", b:1, why:"A feeling that holds her back from inside."},
-      {t:"The only truck she can afford needs a new engine.", b:0, why:"Money and a broken machine: outside her."}]},
+      {t:"The city needs a permit that takes six months.", b:0, why:"This is a rule from outside her."},
+      {t:"She believes nobody will pay for her grandmother’s recipes.", b:1, why:"This is a belief in her own mind."},
+      {t:"Her business partner wants to sell burgers instead.", b:0, why:"This is another person with a different want."},
+      {t:"She is ashamed to tell her family she left her office job.", b:1, why:"This is a feeling that holds her back from inside."},
+      {t:"The only truck she can afford needs a new engine.", b:0, why:"Money and a broken machine come from outside her."}]},
     {id:"w1u13-l2-x3", after:1, type:"mcq", q:"Which version gives the clearest stakes?", options:[
-      {t:"Omar wants to fix the old radio in the garage on Sunday afternoon.", why:"A want, but nothing tells us what happens if he fails."},
+      {t:"Omar wants to fix the old radio in the garage on Sunday afternoon.", why:"It gives a want, but nothing tells us what happens if he fails."},
       {t:"Omar wants to fix the radio, which is very old, has a cracked case and a broken dial, and needs parts that nobody in town sells anymore.", why:"This adds difficulty (an obstacle), not stakes. We still don’t know why it matters."},
-      {t:"Omar wants to fix the radio before his father’s ninetieth birthday on Sunday: it played the news of Omar’s birth.", ok:true, why:"A deadline and a reason it matters to Omar: if he fails, he misses a chance to give his father something that can’t be replaced."},
-      {t:"Omar wants to fix the radio because radios are important objects in many homes.", why:"A general fact, not something that matters to Omar personally."}]},
+      {t:"Omar wants to fix the radio before his father’s ninetieth birthday on Sunday: it played the news of Omar’s birth.", ok:true, why:"It gives a deadline and a reason it matters to Omar. If he fails, he misses a chance to give his father something that can’t be replaced."},
+      {t:"Omar wants to fix the radio because radios are important objects in many homes.", why:"It is a general fact, not something that matters to Omar personally."}]},
     {id:"w1u13-l2-x4", after:2, type:"order", q:"Put the steps of this plot in the usual order.", items:[
       {t:"Ana wants to win the town’s bread contest, which her late mother won twice.", why:"The want and the stakes come first."},
       {t:"Her first loaf burns, because she uses her mother’s old oven settings.", why:"A first try fails."},
-      {t:"She tries a modern recipe, but the judges taste it and look bored.", why:"A second try, and things get worse."},
-      {t:"On the final morning she must choose: the safe modern loaf, or her mother’s recipe, done her own way.", why:"The turning point: a choice she can’t undo."},
-      {t:"She loses the contest, but an old judge asks her for the recipe.", why:"The change: a new kind of win."}]},
+      {t:"She tries a modern recipe, but the judges taste it and look bored.", why:"This is a second try, and things get worse."},
+      {t:"On the final morning she must choose: the safe modern loaf, or her mother’s recipe, done her own way.", why:"This is the turning point: a choice she can’t undo."},
+      {t:"She loses the contest, but an old judge asks her for the recipe.", why:"This is the change: a new kind of win."}]},
     {id:"w1u13-l2-x5", after:3, type:"mcq", q:"Which outline is a chain of causes, not a list of events?", options:[
-      {t:"Kofi missed his train, and then he waited at the station, and then he met a woman with a cello.", why:"Events joined by “and then.” Nothing causes the next thing, and Kofi makes no choices."},
+      {t:"Kofi missed his train, and then he waited at the station, and then he met a woman with a cello.", why:"The events are joined by “and then.” Nothing causes the next thing, and Kofi makes no choices."},
       {t:"Kofi missed his train, so he took the night bus. But the bus broke down by a farm, so he knocked on the only lit window.", ok:true, why:"Each event leads to the next with “so” and “but,” and Kofi keeps making choices."},
-      {t:"Kofi missed his train. It was raining. The station was cold. He was tired.", why:"A set of facts, not a chain. Nothing moves the story forward."},
-      {t:"Kofi missed his train, which was unusual, because he was normally very punctual and always left home twenty minutes early, even on Sundays.", why:"Background about Kofi. It explains, but nothing happens next."}]},
+      {t:"Kofi missed his train. It was raining. The station was cold. He was tired.", why:"It is a set of facts, not a chain. Nothing moves the story forward."},
+      {t:"Kofi missed his train, which was unusual, because he was normally very punctual and always left home twenty minutes early, even on Sundays.", why:"It gives background about Kofi. It explains, but nothing happens next."}]},
     {id:"w1u13-l2-x6", after:6, type:"match", q:"Match each story shape with what it does.", pairs:[
       ["Trickster tale","A small, clever character beats a stronger one","Anansi, Kancil and the hare all win by wit."],
       ["Frame story","An outer story gives inner stories a reason to be told","Shahrazad tells stories to stay alive."],
-      ["Pattern of three","An event repeats, and the third time is different","The third brother, the third knock on the door."],
+      ["Pattern of three","An event repeats, and the third time is different","Examples are the third brother and the third knock on the door."],
       ["Quiet turn","The story ends with a change in understanding","Nothing is solved, but the characters see differently."]]},
     {id:"w1u13-l2-x7", after:6, type:"mcq", q:"In *One Thousand and One Nights*, where are Shahrazad’s want and stakes?", options:[
       {t:"Inside each of the stories she tells", why:"The inner stories have their own characters. Shahrazad’s own situation is outside them."},
@@ -297,15 +297,15 @@ ICA.addUnit({
       {t:"Nowhere; frame stories have no conflict", why:"The frame has strong conflict: she must keep the king listening."},
       {t:"In the frame: she must keep the king listening, or die", ok:true, why:"The frame holds her want (to live) and the stakes (her life), so every inner story matters."}]},
     {id:"w1u13-l2-x8", after:2, type:"mcq", q:"Which moment is the best turning point for a story about a nurse, Mei, who wants to leave her hospital job?", options:[
-      {t:"Mei must choose: sign the job abroad, or stay with a patient who needs her.", ok:true, why:"A choice between two things she wants, with a cost either way, and she can’t undo it."},
+      {t:"Mei must choose: sign the job abroad, or stay with a patient who needs her.", ok:true, why:"It is a choice between two things she wants, with a cost either way, and she can’t undo it."},
       {t:"Mei wins a lottery, so the problem is solved for her.", why:"Luck from outside takes the choice away from her. Readers feel cheated."},
-      {t:"Mei walks to work on a rainy Tuesday morning, as she has for twelve years.", why:"An ordinary moment, with no choice in it."},
+      {t:"Mei walks to work on a rainy Tuesday morning, as she has for twelve years.", why:"This is an ordinary moment, with no choice in it."},
       {t:"Mei remembers her first day at the hospital, many years ago.", why:"A memory can help, but by itself it is not a choice or a new understanding."}]}
    ],
    apply:{intro:"Use this lesson in your reading and writing this week. You can do it at any time and come back to the lesson later.",
      tasks:[
       {t:"Map one story you love", how:["Choose a film, a folk tale, a story from your family or a book.","Write the want, the main outside obstacle, the inside obstacle, the stakes and the turning point, one line each.","Was the shape a rising line, a frame, a pattern of three, a trick or a quiet turn?"]},
-      {t:"Find a tale from another tradition", how:["Find a folk tale from a tradition you don’t know well, from a library or a trustworthy collection.","Retell it to yourself in five steps: want, first try, worse, turning point, change.","Note one thing it does that stories from your own tradition don’t."]},
+      {t:"Find a tale from another tradition", how:["Find a folk tale from a tradition you don’t know well, from a library or a trustworthy collection.","Retell it to yourself in five steps: the want, a first try, things getting worse, the turning point and the change.","Note one thing it does that stories from your own tradition don’t."]},
       {t:"Reflect", how:["Which was harder: the inside obstacle or the stakes?","Did any of your plot steps still need “and then”? What choice could replace it?"]}
      ],
      proof:"A five-step plot outline in the Writing Lab, and notes mapping one story you know."},
@@ -367,7 +367,7 @@ ICA.addUnit({
       "The second version has fewer details, but each one does work. The clock gives a deadline. The two coffees worry Aroha, and they make the reader ask why. The setting becomes part of the conflict.",
       {list:["**Choose details the character would notice.** A chef walking into a restaurant notices different things from a child or a cleaner.","**Use more than sight.** Sounds, smells, temperature and touch make a place feel real. Unit 3 practiced {{precise-concrete-words|concrete words}}.","**Let the setting push on the want.** Rain, a crowd, a closed border, a power cut: a setting can be an obstacle."]},
       {h:"Two public-domain models"},
-      "In Kate Chopin’s “The Story of an Hour” (1894), a woman has just heard that her husband is dead. She sits alone by an open window and sees and hears the signs of spring outside: the tops of trees moving, rain in the air, birds, a man selling goods in the street. The world outside the window mirrors the new feeling rising in her. In Virginia Woolf’s “Kew Gardens” (1921), the story keeps returning to one flower bed in Kew Gardens, a large garden in London, on a hot July day. People pass and their talk drifts in and out, and the flower bed itself is the center of the story. Both stories are free to read: the links are in this lesson’s Read tab.",
+      "In Kate Chopin’s “The Story of an Hour” (1894), a woman has just heard that her husband is dead. She sits alone by an open window and sees and hears the signs of spring outside: the tops of trees moving, rain in the air, birds, a man selling goods in the street. The world outside the window mirrors the new feeling rising in her. In Virginia Woolf’s “Kew Gardens” (1919), the story keeps returning to one flower bed in Kew Gardens, a large garden in London, on a hot July day. People pass and their talk drifts in and out, and the flower bed itself is the center of the story. Both stories are free to read: the links are in this lesson’s Read tab.",
       {tip:"Places are ordinary to the people who live there. Avoid words that turn a place into a postcard for outsiders, such as *exotic*. Write a market in Accra, Oaxaca or Hanoi the way a local character would see it on a busy Tuesday."}
     ]},
     {h:"One place, two characters", body:[
@@ -380,8 +380,8 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Mrs. Banerjee heard the generator cough twice before the lights on her stall steadied. Smoke from the corn seller drifted across her silk scarves, and she moved the blue one, the most expensive, to the back, where the smoke couldn’t reach it. Eleven scarves sold so far. She needed nine more to make the rent, and the crowd was thinning toward the food stalls, where the music was loud and the food was cheap. She straightened the green scarves, which looked dull under the yellow bulbs, and smiled at a couple who didn’t stop. Her feet ached in her good shoes. Nine more.\n\nArjun stood by the food stalls with his hands in his pockets, close to the music, so nobody would hear his phone if it rang. The smell of frying onions made him hungry, but he had spent his money on the bus, and only a few coins were left for the ride home. Every girl in a yellow jacket made his heart jump. The speaker beside him thumped in his chest. He checked the time again: 9:40. Ten minutes late was nothing. Twenty would mean something. Across the lane, an old woman was folding scarves as if they were made of glass.", label:"A model (two characters at a night market, 103 words each)"},
-      {list:["**Mrs. Banerjee notices** the generator, the smoke on her scarves, the crowd moving away, her aching feet. Every detail connects to selling.","**Arjun notices** the music (cover for his phone), the food (he is hungry and broke), yellow jackets and the time (he is waiting for someone).","**The same place:** the food stalls and the music appear in both. Arjun even sees Mrs. Banerjee, from the outside.","**No head-hopping:** each paragraph stays with one person."]}
+      {ex:"Mrs. Banerjee heard the generator cough twice before the lights on her stall steadied. Smoke from the corn seller drifted across her silk scarves, and she moved the blue one, the most expensive, to the back, where the smoke couldn’t reach it. Eleven scarves sold so far. She needed nine more to make the rent, and the crowd was thinning toward the food stalls, where the music was loud and the food was cheap. She straightened the green scarves, which looked dull under the yellow bulbs, and smiled at a couple who didn’t stop. Her feet ached in her good shoes. Nine more.\n\nArjun stood by the food stalls with his hands in his pockets, close to the music, so nobody would hear his phone if it rang. The smell of frying onions made him hungry, but he had spent his money on the bus, and only a few coins were left for the ride home. Every girl in a yellow jacket made his heart jump. The speaker beside him thumped in his chest. He checked the time again: 9:40. Ten minutes late was nothing. Twenty would mean something. Across the lane, an old woman was folding scarves as if they were made of glass.", label:"A model (two characters at a night market, about 100 words each)"},
+      {list:["**Mrs. Banerjee notices** the generator, the smoke on her scarves, the crowd moving away, her aching feet. Every detail connects to selling.","**Arjun notices** the music, because it would cover his phone; the food, because he is hungry and broke; and yellow jackets and the time, because he is waiting for someone.","**The same place:** the food stalls and the music appear in both. Arjun even sees Mrs. Banerjee, from the outside.","**No head-hopping:** each paragraph stays with one person."]}
     ]},
     {h:"Mark what the narrator can’t know", body:[
       {h:"Your turn 3"},
@@ -401,7 +401,7 @@ ICA.addUnit({
    try:[
     {id:"w1u13-l3-x1", after:0, type:"match", q:"Match each opening line with its point of view.", pairs:[
       ["I never meant to keep the dog.","First person","The narrator is a character speaking as “I.”"],
-      ["She never meant to keep the dog, and she told herself so every morning.","Close third person","“She,” and we are inside her mind only."],
+      ["She never meant to keep the dog, and she told herself so every morning.","Close third person","It uses “she,” and we are inside her mind only."],
       ["She never meant to keep the dog; the dog, for its part, had chosen her long before.","Omniscient","The narrator moves into the dog’s mind too, and comments."],
       ["You never meant to keep the dog.","Second person","“You” places the reader inside the story."]]},
     {id:"w1u13-l3-x2", after:1, type:"mcq", q:"In the close-third version of Jun’s dinner, why don’t readers learn that his mother already knows?", options:[
@@ -410,15 +410,15 @@ ICA.addUnit({
       {t:"Because the story stays in Jun’s mind, and Jun doesn’t know it yet", ok:true, why:"Close third person limits us to what Jun can see, hear and think. His mother’s secret stays a mystery to him and to us."},
       {t:"Because mothers in stories never show what they know", why:"Nothing like this is a rule. It is about whose mind we are in."}]},
     {id:"w1u13-l3-x3", after:2, type:"spot", q:"This scene is in close third person, following Sofía. Tap the sentences that jump into another character’s head.", ask:"head-hops", parts:[
-      {t:"Sofía knocked twice on her neighbor’s door.", flag:false, why:"An action Sofía does. We are with her."},
+      {t:"Sofía knocked twice on her neighbor’s door.", flag:false, why:"It is an action Sofía does, so we are with her."},
       " ",
       {t:"Mr. Haddad, inside, decided to pretend he wasn’t home.", flag:true, why:"Sofía can’t know what he decides. She could hear the TV go quiet instead."},
       " ",
-      {t:"She heard the TV go quiet.", flag:false, why:"Something Sofía hears. It suggests what he is doing, without leaving her head."},
+      {t:"She heard the TV go quiet.", flag:false, why:"It is something Sofía hears. It suggests what he is doing, without leaving her head."},
       " ",
-      {t:"She looked at the package in her hands.", flag:false, why:"An action Sofía does. We stay with her."},
+      {t:"She looked at the package in her hands.", flag:false, why:"It is an action Sofía does, so we stay with her."},
       " ",
-      {t:"Mr. Haddad felt guilty about last week’s argument.", flag:true, why:"His feelings, from inside him. Sofía can only guess at them."}]},
+      {t:"Mr. Haddad felt guilty about last week’s argument.", flag:true, why:"It gives his feelings from inside him. Sofía can only guess at them."}]},
     {id:"w1u13-l3-x4", after:3, type:"mcq", q:"A first-person narrator says: “I’m very relaxed about money. I only checked my bank balance six times today because the app was slow.” What is the writer doing?", options:[
       {t:"Making a mistake, because first-person narrators must always tell readers the truth", why:"Narrators don’t have to be honest. A gap like this is a common, deliberate technique."},
       {t:"Creating an unreliable narrator: the actions contradict what the narrator says", ok:true, why:"The reader sees what the narrator doesn’t admit, and enjoys catching the gap."},
@@ -431,15 +431,15 @@ ICA.addUnit({
       {t:"Hana: both tenses are fine, as long as she stays consistent", ok:true, why:"Past tense is more common, but present tense is not wrong. What matters is not to switch by accident."}]},
     {id:"w1u13-l3-x6", after:6, type:"mcq", q:"Nikolai, a firefighter, walks into a friend’s new apartment. In close third person, which detail fits his point of view best?", options:[
       {t:"He noticed the extension cord running under the rug, and the space heater beside the curtains.", ok:true, why:"A firefighter would notice fire risks. The detail shows who he is and may build tension."},
-      {t:"The apartment had two bedrooms, a kitchen, a bathroom, a living room with a large sofa, and a small balcony with a view of the park.", why:"A list anyone could write. It says nothing about Nikolai."},
+      {t:"The apartment had two bedrooms, a kitchen, a bathroom, a living room with a large sofa, and a small balcony with a view of the park.", why:"It is a list anyone could write. It says nothing about Nikolai."},
       {t:"His friend secretly hoped Nikolai would like the curtains.", why:"That is the friend’s thought, so it leaves Nikolai’s head."},
-      {t:"The building had been built in 1962 by a famous architect.", why:"Background Nikolai probably doesn’t know or notice; it reads like a guidebook."}]},
+      {t:"The building had been built in 1962 by a famous architect.", why:"It is background that Nikolai probably doesn’t know or notice, and it reads like a guidebook."}]},
     {id:"w1u13-l3-x7", after:6, type:"sort", q:"A close-third story follows Thandi, who is late for her sister’s wedding. Sort each setting detail.", buckets:["Does work in the story","Only decoration"], items:[
       {t:"Every traffic light on Main Street turned red as she reached it.", b:0, why:"The setting pushes against her want: to arrive on time."},
-      {t:"The street had many shops, some red and some white.", b:1, why:"A list with no link to Thandi or to her lateness."},
-      {t:"From the church steps she heard the organ start.", b:0, why:"A sound that tells her, and us, that she is too late."},
-      {t:"The town was founded in the eighteenth century.", b:1, why:"A fact for a guidebook, not something a late bridesmaid notices."},
-      {t:"Her new shoes rubbed a blister with every running step.", b:0, why:"Touch, and another obstacle."}]},
+      {t:"The street had many shops, some red and some white.", b:1, why:"It is a list with no link to Thandi or to her lateness."},
+      {t:"From the church steps she heard the organ start.", b:0, why:"It is a sound that tells her, and us, that she is too late."},
+      {t:"The town was founded in the eighteenth century.", b:1, why:"It is a fact for a guidebook, not something a sister running late would notice."},
+      {t:"Her new shoes rubbed a blister with every running step.", b:0, why:"It adds touch, and another obstacle."}]},
     {id:"w1u13-l3-x8", after:2, type:"mcq", q:"Yusuf’s novel follows two sisters, one chapter each, in close third person. Is this head-hopping?", options:[
       {t:"Yes: a novel must stay with one character from start to finish", why:"Many novels move between characters. The question is where the change happens."},
       {t:"Yes: close third person can only be used for one character", why:"Close third can follow different characters in different sections."},
@@ -471,7 +471,7 @@ ICA.addUnit({
       {ex:"“Hi.”\n“Hi, how are you?”\n“Good. So, um, did you, did you hear about the shop?”\n“The shop? What about it?”\n“It’s closing. Yeah. Closing.”", label:"Like a recording"},
       {ex:"“Did you hear about the shop?”\n“Mr. Park’s? What about it?”\n“Closing. End of the month.”\n“But he was going to give me my job back.”", label:"Dialogue"},
       "The second version skips the greetings, keeps the short spoken rhythm, and ends with a line that raises a problem. Every line of dialogue should do at least one job.",
-      {list:["**Show character:** how someone speaks shows who they are.","**Raise conflict:** characters want different things, and talk shows it.","**Move the plot:** news, a decision, a refusal.","**Give information naturally:** only what one character would really tell another."]},
+      {list:["**Show character:** how someone speaks shows who they are.","**Raise conflict:** characters want different things, and talk shows it.","**Move the plot:** a line can bring news, a decision or a refusal.","**Give information naturally:** a character says only what they would really tell the other person."]},
       {warn:"Watch out for lines where characters tell each other what they both already know (“As you know, we have been married for ten years”). Writers sometimes call this the “as you know” problem. Find another way to give the reader the fact, or trust them to work it out."}
     ]},
     {h:"Said, tags and beats", body:[
@@ -486,9 +486,9 @@ ICA.addUnit({
     ]},
     {h:"Punctuating dialogue in US style", body:[
       "Dialogue punctuation looks fussy, but it follows a few rules. These are the US rules. The Codex entry {{punctuation-us-uk|US and UK punctuation}} compares them with British style.",
-      {list:["**A new speaker starts a new paragraph**, even for one word.","**Spoken words go inside double quotation marks:** “Like this.”","**A comma, not a period, before a tag**, inside the marks: “I’m late,” she said.","**Question and exclamation marks stay**, inside the marks, and the tag stays lowercase: “Are you late?” she asked.","**A tag before the words** takes a comma: She said, “I’m late.”","**A beat is its own sentence:** “I’m late.” She dropped her bag.","**An interruption** takes a dash: “I didn’t think you’d—” **Trailing off** takes an ellipsis: “Well, if you’re sure…”","**A quote inside a quote** takes single marks: “He said, ‘Call me later,’ and left.”"]},
+      {list:["**A new speaker starts a new paragraph**, even for one word.","**Spoken words go inside double quotation marks:** “Like this.”","**Put a comma, not a period, before a tag**, inside the marks: “I’m late,” she said.","**Question and exclamation marks stay**, inside the marks, and the tag stays lowercase: “Are you late?” she asked.","**A tag before the words** takes a comma: She said, “I’m late.”","**A beat is its own sentence:** “I’m late.” She dropped her bag.","**An interruption** takes a dash: “I didn’t think you’d—” **Trailing off** takes an ellipsis: “Well, if you’re sure…”","**A quote inside a quote** takes single marks: “He said, ‘Call me later,’ and left.”"]},
       {ex:"‘I’m late,’ she said.", label:"British fiction often looks like this"},
-      "Many British publishers use single quotation marks for dialogue. In fiction, the comma before the tag usually still goes inside the marks. (British non-fiction often puts a comma or period outside when it is not part of the quotation.) Both styles are correct in their own countries. This site uses US style; whichever you use, use it the same way throughout."
+      "Many British publishers use single quotation marks for dialogue. In fiction, the comma before the tag usually still goes inside the marks. (British nonfiction often puts a comma or period outside when it is not part of the quotation.) Both styles are correct in their own countries. This site uses US style; whichever you use, use it the same way throughout."
     ]},
     {h:"Subtext: what people don’t say", body:[
       "People rarely say exactly what they feel, especially about the things that matter most. They talk around them. The meaning under the words is the **[[subtext|subtext]]**.",
@@ -518,14 +518,14 @@ ICA.addUnit({
       "Now write a short scene in the lab, told mostly through dialogue.",
       {lab:"write", tool:"draft", task:"w1u13-l4-s2", words:[150,250], textLabel:"Your brief", t:"Your turn 2: a scene in dialogue",
        prompt:"Write a scene of 150 to 250 words, mostly in dialogue, between two characters. One wants something; the other won’t give it. Neither of them says directly what the scene is about.",
-       text:"**A scene in dialogue.**\n\nChoose a situation, or invent your own:\n\n- A grandmother wants her grandson to stay for dinner. He wants to leave for a party.\n- Two coworkers both want the last day off before a holiday.\n- A man wants his neighbor to return a ladder she borrowed months ago. She has broken it.\n\n**Your job:** write the scene with these rules:\n\n- At least two thirds of the words are dialogue.\n- Use subtext: neither character names the real issue directly.\n- For this exercise, use only *said* or *asked*, or action beats: no other tag verbs.\n- At least two action beats.\n- US punctuation: a new paragraph for each speaker.",
+       text:"**A scene in dialogue.**\n\nChoose a situation, or invent your own:\n\n- A grandmother wants her grandson to stay for dinner. He wants to leave for a party.\n- Two coworkers both want the last day off before a holiday.\n- A man wants his neighbor to return a ladder she borrowed months ago. She has broken it.\n\n**Your job:** write the scene with these rules:\n\n- At least two thirds of the words are dialogue.\n- Use subtext: neither character names the real issue directly.\n- For this exercise, use only *said* or *asked*, or action beats: no other tag verbs.\n- Use at least two action beats.\n- Use US punctuation, with a new paragraph for each speaker.",
        rubric:["Most of the scene is dialogue","One character wants something and the other resists","Neither character says the real issue directly","I used only “said,” “asked” and action beats to show who speaks","At least two action beats show character or feeling","Each new speaker starts a new paragraph, with US punctuation"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"“You’re not hungry?” Grandma Zofia lifted the lid, and steam filled the kitchen.\n\n“I ate at school.” Tomek pulled on one shoe.\n\n“At school they give you a sandwich. A sandwich is not dinner. A sandwich is bread with plans.”\n\n“It was a big sandwich, Babcia.”\n\n“I made pierogi. The cabbage ones, with fried onions on top.”\n\nHe stopped with the second shoe in his hand. “The ones with the burned edges?”\n\n“Only a little burned. The way your grandfather liked them. He used to say the burned ones were the cook’s mistake, so they belonged to him.”\n\n“I remember. He took them off my plate.”", label:"A model scene (179 words, about 70% dialogue)"},
       {ex:"“Every Sunday. Forty years, and he never once asked first.” She turned the gas down low. “But you’re busy. Your friends are waiting. Go, go. I’ll put some in a box for tomorrow.”\n\nHis phone buzzed in his pocket. He didn’t look at it.\n\n“Are there any burned ones left?”\n\n“There are always burned ones left.”\n\n“Then ten minutes,” he said.\n\n“Ten minutes,” she said, and put the burned ones on his plate.", label:"The model scene, continued"},
-      {list:["**The want and the resistance:** she wants him to stay; he wants to go. Neither says so.","**Subtext:** the pierogi, the burned edges and the grandfather carry the real meaning: she misses her husband and is lonely, and Tomek understands. (*Babcia* is Polish for grandma.)","**Beats:** lifting the lid, the shoes, the gas turned low, the phone he doesn’t look at. Each one shows a feeling.","**Only “said”** as a tag, twice, at the end, where the repeated words matter.","**The turn:** “Ten minutes” is a small change, shown, not explained. The burned ones go on his plate now: his grandfather’s place."]}
+      {list:["**The want and the resistance:** she wants him to stay; he wants to go. Neither says so.","**Subtext:** the pierogi, the burned edges and the grandfather carry the real meaning: she misses her husband and is lonely, and Tomek understands. (*Babcia* is Polish for grandma.)","**Beats:** she lifts the lid, he pulls on his shoes, she turns the gas down, and he doesn’t look at his phone. Each one shows a feeling.","**“Said” is the only tag.** It appears twice, at the end, where the repeated words matter.","**The turn:** “Ten minutes” is a small change, shown, not explained. The burned ones now go on his plate, so he takes his grandfather’s place."]}
     ]},
     {h:"Listen to your dialogue", body:[
       {h:"Your turn 3"},
@@ -549,21 +549,21 @@ ICA.addUnit({
    try:[
     {id:"w1u13-l4-x1", after:0, type:"match", q:"Match each line of dialogue with the job it does best.", pairs:[
       ["“Don’t touch that. It was my father’s.”","Shows character and history","We learn about a relationship and a loss in a few words."],
-      ["“The bank called. They won’t wait past Friday.”","Moves the plot","News that sets a deadline."],
-      ["“You can have the house. I want the dog.”","Raises conflict","Two people, two wants, one dog."],
-      ["“Take the 14 bus; the 12 stops at the river.”","Gives useful information","Something one character would really tell another."]]},
+      ["“The bank called. They won’t wait past Friday.”","Moves the plot","It is news that sets a deadline."],
+      ["“You can have the house. I want the dog.”","Raises conflict","There are two people with two wants, and only one dog."],
+      ["“Take the 14 bus; the 12 stops at the river.”","Gives useful information","It is something one character would really tell another."]]},
     {id:"w1u13-l4-x2", after:1, type:"mcq", q:"Which line follows the usual advice about dialogue tags?", options:[
-      {t:"“Come here,” she whispered.", ok:true, why:"A plain tag, used because *how* she speaks matters here: a whisper changes the scene. Verbs for real ways of speaking, such as *whispered* or *shouted*, are fine when they add something."},
-      {t:"“Come here,” she articulated imperiously.", why:"A fancy verb plus an adverb. The reader notices the tag instead of the line."},
+      {t:"“Come here,” she whispered.", ok:true, why:"It is a plain tag, used because *how* she speaks matters here: a whisper changes the scene. Verbs for real ways of speaking, such as *whispered* or *shouted*, are fine when they add something."},
+      {t:"“Come here,” she articulated imperiously.", why:"It uses a fancy verb plus an adverb, so the reader notices the tag instead of the line."},
       {t:"“Come here,” she grinned.", why:"You can’t grin words. Make it a beat: “Come here.” She grinned."},
-      {t:"“Come here,” she exclaimed loudly and urgently.", why:"Two adverbs on a showy tag. The line itself, and perhaps a beat, can show the urgency."}]},
+      {t:"“Come here,” she exclaimed loudly and urgently.", why:"It puts two adverbs on a showy tag. The line itself, and perhaps a beat, can show the urgency."}]},
     {id:"w1u13-l4-x3", after:1, type:"sort", q:"Sort each line.", buckets:["Uses a tag","Uses an action beat"], items:[
-      {t:"“It’s too late,” Ravi said.", b:0, why:"*Ravi said* names the speaker: a tag."},
-      {t:"Ravi shut the laptop. “It’s too late.”", b:1, why:"An action shows who speaks: a beat."},
+      {t:"“It’s too late,” Ravi said.", b:0, why:"*Ravi said* names the speaker, so it is a tag."},
+      {t:"Ravi shut the laptop. “It’s too late.”", b:1, why:"An action shows who speaks, so it is a beat."},
       {t:"“Is it?” asked Mona.", b:0, why:"*Asked Mona* is a tag."},
       {t:"Mona laughed and pulled the laptop toward her. “Is it?”", b:1, why:"Her actions show who speaks, and how she feels."}]},
     {id:"w1u13-l4-x4", after:2, type:"spot", q:"This short exchange is run together to save space; in a story, each speaker would get a new paragraph. Tap the parts with a punctuation mistake in US style.", ask:"has a punctuation mistake", parts:[
-      {t:"“Where’s the key?”", flag:false, why:"Correct: the question mark is inside the closing mark."},
+      {t:"“Where’s the key?”", flag:false, why:"This is correct: the question mark is inside the closing mark."},
       " ",
       {t:"Asked Lin.", flag:true, why:"After a question in quotes, the tag continues the sentence, so it stays lowercase: “Where’s the key?” asked Lin."},
       " ",
@@ -571,12 +571,12 @@ ICA.addUnit({
       " ",
       {t:"“Which drawer,” she said.", flag:true, why:"It is a question, so it needs a question mark inside the marks: “Which drawer?” she said."},
       " ",
-      {t:"He pointed. “That one.”", flag:false, why:"Correct: a beat as its own sentence, then the line."}]},
+      {t:"He pointed. “That one.”", flag:false, why:"This is correct: a beat as its own sentence, then the line."}]},
     {id:"w1u13-l4-x5", after:3, type:"mcq", q:"Two old friends meet after a long argument. Which exchange uses subtext?", options:[
       {t:"“I was wrong, and I’m sorry I hurt you.” / “I forgive you, and I missed our friendship.”", why:"Everything is said directly. It may be true, but it leaves nothing for the reader to feel or guess."},
-      {t:"“I am still very angry about our argument last year.” / “I am also still angry.”", why:"Feelings named on the surface. Nothing underneath."},
-      {t:"“You still take two sugars?” / “Three now. Life got harder.”", ok:true, why:"They talk about coffee. Underneath: he remembers small things about her, and she hints at a hard year. The reader feels the distance and the warmth."},
-      {t:"“As you know, we haven’t spoken for a year since our argument.”", why:"An “as you know” line that tells both characters what they already know."}]},
+      {t:"“I am still very angry about our argument last year.” / “I am also still angry.”", why:"The feelings are named on the surface, and nothing is underneath."},
+      {t:"“You still take two sugars?” / “Three now. Life got harder.”", ok:true, why:"They talk about coffee. Underneath, one friend remembers a small habit of the other, and the other hints at a hard year. The reader feels the distance and the warmth."},
+      {t:"“As you know, we haven’t spoken for a year since our argument.”", why:"It is an “as you know” line that tells both characters what they already know."}]},
     {id:"w1u13-l4-x6", after:6, type:"mcq", q:"Sione’s character is a Samoan grandmother who speaks English as a second language. How should Sione show her voice?", options:[
       {t:"Spell her accent out, letter by letter, so readers can hear it", why:"Spelled-out accents are hard to read and often sound like mockery."},
       {t:"Make her English perfect and formal, so that no reader thinks she is making mistakes and nobody could possibly be offended by it", why:"That would erase part of who she is. Her speech should sound like her, written with care."},
@@ -586,7 +586,7 @@ ICA.addUnit({
       {t:"Every time a different character speaks", ok:true, why:"A new speaker means a new paragraph, even for one word. It helps readers follow who is talking."},
       {t:"After every three lines of speech", why:"Paragraphs follow the speakers, not a count."},
       {t:"Only when a dialogue tag is used", why:"Lines without tags need new paragraphs too, when the speaker changes."},
-      {t:"Only at the end of the whole conversation", why:"Two speakers in one paragraph is hard to follow."}]},
+      {t:"Only at the end of the whole conversation", why:"Two speakers in one paragraph are hard to follow."}]},
     {id:"w1u13-l4-x8", after:6, type:"mcq", q:"Valentina’s scene has three pages of two characters ordering food in a restaurant before the important conversation begins. What should she try first?", options:[
       {t:"Add more fancy dialogue tags, so the ordering is more interesting", why:"Tags don’t make dull talk interesting."},
       {t:"Sum up the ordering in one sentence", ok:true, why:"Routine talk can be summarized. Direct speech is for the lines that matter."},
@@ -620,15 +620,15 @@ ICA.addUnit({
     {h:"Read like a writer: two public-domain stories", body:[
       "Both of these stories are old enough to be free to read. The links are in this lesson’s Read tab. Read one or both, then come back. Here is what each one teaches.",
       {h:"Kate Chopin, “The Story of an Hour” (1894)"},
-      "This story is about 1,000 words long. Louise Mallard, who has heart trouble, learns from her sister that her husband has died in a railroad accident. She cries, then goes up to her room alone and sits by the open window. Slowly she feels something she didn’t expect: freedom. Years that will belong to her alone. She comes downstairs almost in triumph. Then the front door opens. Her husband walks in, alive. He was far from the accident. She collapses and dies, and the doctors say it was heart disease, “of joy that kills.”",
-      {list:["**It starts late:** the first lines bring the news. There is no long introduction.","**One afternoon, one house:** a small setting, and the window does a lot of work.","**The ending turns everything:** the doctors think they know why she died. The reader, who has been inside her mind, understands a different reason."]},
+      "This story is about 1,000 words long. Louise Mallard, who has heart trouble, learns from her sister that her husband has died in a railroad accident. She cries, then goes up to her room alone and sits by the open window. Slowly she feels something she didn’t expect: freedom. She sees years ahead that will belong to her alone. She comes downstairs almost in triumph. Then the front door opens. Her husband walks in, alive. He was far from the accident. She collapses and dies, and the doctors say it was heart disease, “of joy that kills.”",
+      {list:["**It starts late:** the first lines bring the news. There is no long introduction.","**One afternoon, one house:** the setting is small, and the window does a lot of work.","**The ending turns everything:** the doctors think they know why she died. The reader, who has been inside her mind, understands a different reason."]},
       {h:"Lafcadio Hearn, “Mujina” (1904)"},
       "This ghost story is only a few pages long. On a dark slope in old Tokyo, a merchant finds a young woman crying by the moat. He tries to help. She keeps her face hidden behind her sleeve, then turns: she has no eyes, no nose, no mouth. He runs until he finds the lantern of a man selling noodles at the roadside, and tells him what he saw. The noodle seller strokes his own face, and it becomes as smooth as an egg. The light goes out.",
-      {list:["**A pattern of two:** the same horror twice. The second time, the place where the merchant felt safe is not safe.","**The ending stops at the peak:** the light goes out, and Hearn writes almost nothing after that. The reader’s imagination does the rest."]}
+      {list:["**A pattern of two:** the same horror happens twice. The second time, the place where the merchant felt safe is not safe.","**The ending stops at the peak:** the light goes out, and Hearn writes almost nothing after that. The reader’s imagination does the rest."]}
     ]},
     {h:"Tools for very short fiction", body:[
       "In a very short story there is no room to warm up. These tools help.",
-      {list:["**Start late.** Begin as close to the turning point as you can. Put the background into small details.","**One scene, few characters.** One place, a short time, one or two people who matter.","**Details that carry history.** “Her ring left a pale line” tells a whole past in five words.","**A title that works.** The title can give the setting, a clue or a second meaning, so the story doesn’t have to.","**A last line that turns.** The ending changes what the reader understood, even a little."]},
+      {list:["**Start late.** Begin as close to the turning point as you can. Put the background into small details.","**One scene, few characters.** Use one place, a short time, and one or two people who matter.","**Details that carry history.** “Her ring left a pale line” tells a whole past in six words.","**A title that works.** The title can give the setting, a clue or a second meaning, so the story doesn’t have to.","**A last line that turns.** The ending changes what the reader understood, even a little."]},
       {fig:'<svg viewBox="0 0 340 272"><defs><marker id="w13a5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M30 12 V258" stroke-width="2" marker-end="url(#w13a5)"/><circle class="d-soft" cx="30" cy="22" r="7" stroke-width="2"/><text x="48" y="27">wakes up, eats breakfast</text><circle class="d-soft" cx="30" cy="62" r="7" stroke-width="2"/><text x="48" y="67">takes the bus in the rain</text><circle class="d-soft" cx="30" cy="102" r="7" stroke-width="2"/><text x="48" y="107">walks into the exam hall</text><rect class="d-gold" x="40" y="128" width="294" height="124" rx="10" stroke-width="2"/><circle class="d-lup" cx="30" cy="152" r="8" stroke-width="2"/><text x="56" y="157">the guard asks for her ID</text><circle class="d-lup" cx="30" cy="192" r="8" stroke-width="2"/><text x="56" y="197">the ID is at home</text><circle class="d-lup" cx="30" cy="232" r="8" stroke-width="2"/><text x="56" y="237">a choice</text><text class="s" x="322" y="146" text-anchor="end">start here</text></svg>', alt:"A timeline going down the page. Early events in gray: wakes up, eats breakfast; takes the bus in the rain; walks into the exam hall. Then a highlighted box marked start here holds the last three events: the guard asks for her ID; the ID is at home; a choice.", cap:"Start late. The early events can appear later as small details, or not at all."},
       {h:"Three kinds of ending"},
       {list:["A **closed ending** answers the main question: she gets the job; he doesn’t.","An **[[open-ending|open ending]]** stops before the answer, but after the turn. The reader knows enough to imagine what comes next.","A **[[twist-ending|twist ending]]** reveals something that changes the meaning of what came before."]},
@@ -670,7 +670,7 @@ ICA.addUnit({
     {h:"Compare your two stories", body:[
       {ex:"**Walking Home with Mr. Ibe**\n\nThe last bus had already gone. Zainab watched its red lights turn the corner and pulled her coat tighter. Four miles. Her shift at the bakery started at five, and it was past midnight.\n\nOn the bench beside her, an old man was holding a cake box on his knees as if it were a sleeping cat.\n\n“You missed it too,” he said.\n\n“I’ll walk.” She checked her phone. Nine percent.\n\n“Which way?”\n\n“Riverside.”\n\n“Riverside.” He stood up slowly, one hand on the bench. “My daughter lives on Riverside. It’s her birthday tomorrow. I wanted to be first.”\n\nZainab looked at his shoes: polished, thin, not shoes for four miles. She looked at the dark road. She could walk fast alone and sleep three hours. Or walk slowly and sleep one.", label:"A model story (about 220 words)"},
       {ex:"“Give me the cake,” she said. “You’ll need both hands for the hill.”\n\nThey walked. He told her about his daughter, who never called. She told him nothing, and he didn’t ask. At the top of the hill, her phone died, and she let it.\n\nAt Riverside, a light came on in a third-floor window before they reached the door.\n\n“She waited up,” Mr. Ibe said, surprised.\n\nZainab gave him the cake. It was a quarter to three. She would sleep for one hour, and she would not mind.", label:"The model story, continued"},
-      {list:["**Want:** Zainab wants to get home and sleep; Mr. Ibe wants to be first on his daughter’s birthday.","**Choice:** fast alone or slow with him. Her choice costs her two hours of sleep.","**Point of view:** close third, Zainab only. We see Mr. Ibe’s shoes, not his thoughts.","**Setting:** the bus lights, the dark road, the hill, the window. Each detail presses on the want.","**Ending:** a small turn twice: the daughter waited up, and Zainab doesn’t mind."]},
+      {list:["**Want:** Zainab wants to get home and sleep; Mr. Ibe wants to be first on his daughter’s birthday.","**Choice:** she can walk fast alone or slowly with him. Her choice costs her two hours of sleep.","**Point of view:** it is close third person, and it stays with Zainab. We see Mr. Ibe’s shoes, not his thoughts.","**Setting:** the bus lights, the dark road, the hill and the window each press on the want.","**Ending:** there are two small turns: the daughter waited up, and Zainab doesn’t mind."]},
       {h:"Compare your own stories"},
       "Now compare your own two stories. In the lab, tap **⇄ Before and after**: **Both texts** shows them side by side, and **Changes marked** shows every word you added or cut. Ask:",
       {list:["Which story has a clearer want? Where does the reader first see it?","Which one has a real choice at the turning point?","Did the point of view change by accident in either version?","What did you cut or start later in the second story?","Which last line do you like more, and why?"]},
@@ -700,17 +700,17 @@ ICA.addUnit({
       {t:"Write as much as she likes, because flash fiction has no limit", why:"Flash fiction is defined by being very short. Contests set limits."},
       {t:"Write under 50 words, because all flash fiction is that short", why:"Some contests ask for 50 words, but many allow far more."}]},
     {id:"w1u13-l5-x2", after:0, type:"match", q:"Match each tradition of very short stories with an example.", pairs:[
-      ["Fables","The Panchatantra and the Jataka tales","Short animal stories, often with a lesson."],
-      ["Strange tales","Pu Songling’s stories of ghosts and fox spirits","Short tales of odd events, from China."],
-      ["Retold ghost stories","Hearn’s Kwaidan","Old Japanese tales retold in English."],
-      ["Microrrelato","Monterroso’s one-sentence dinosaur story","A very short story in Spanish-language writing."]]},
+      ["Fables","The Panchatantra and the Jataka tales","These are short animal stories, often with a lesson."],
+      ["Strange tales","Pu Songling’s stories of ghosts and fox spirits","These are short tales of odd events, from China."],
+      ["Retold ghost stories","Hearn’s Kwaidan","These are old Japanese tales retold in English."],
+      ["Microrrelato","Monterroso’s one-sentence dinosaur story","This is a very short story in Spanish-language writing."]]},
     {id:"w1u13-l5-x3", after:1, type:"mcq", q:"At the end of “The Story of an Hour,” the doctors say Louise Mallard died “of joy.” Why is that ending so strong?", options:[
       {t:"Because it proves the doctors were correct about her heart", why:"The story leads readers to doubt the doctors, not to trust them."},
       {t:"Because it explains her feelings directly, in the narrator’s words", why:"The ending explains nothing directly. Its power is in what it leaves unsaid."},
       {t:"Because readers have been in her mind and understand something the doctors don’t", ok:true, why:"We know about her new sense of freedom. The doctors don’t, so their explanation turns the story around for the reader."},
       {t:"Because every short story should end with a character’s death", why:"There is no such rule. The ending works because of the gap in understanding."}]},
     {id:"w1u13-l5-x4", after:2, type:"mcq", q:"Gabriel’s 300-word story is about a man who finds a lost wallet. Where should it most likely start?", options:[
-      {t:"With the man’s childhood and how he learned to be honest", why:"Background. In 300 words there is no room; a detail can suggest it later."},
+      {t:"With the man’s childhood and how he learned to be honest", why:"This is background. In 300 words there is no room for it, but a detail can suggest it later."},
       {t:"With the weather on the morning of the day", why:"Weather can help, but only if it presses on the story. It is not the starting point."},
       {t:"With the man getting dressed and leaving home", why:"Starting with routine wastes the words a very short story needs."},
       {t:"With the man holding the open wallet", ok:true, why:"It starts at the moment of choice, near the turn. Background can come in small details."}]},
@@ -720,14 +720,14 @@ ICA.addUnit({
       {t:"A stranger who never appeared before arrives and solves the problem", why:"The change comes from nowhere and takes the choice away from the character."},
       {t:"The last line reveals that the main character was a robot all along, with no earlier hint", why:"A surprise with no clues feels like a trick rather than a turn."}]},
     {id:"w1u13-l5-x6", after:3, type:"sort", q:"Hamid is cutting his 200-word story to 100 words. It is about a boy waiting for his father at a border crossing. Sort each part.", buckets:["Keep","Cut or shrink"], items:[
-      {t:"The boy holds the photo his father sent, now soft from folding.", b:0, why:"One detail that carries a whole history."},
-      {t:"A long paragraph about the history of the border.", b:1, why:"Background the reader doesn’t need for this moment. One detail can suggest it."},
-      {t:"The guard calls a name that is almost his father’s.", b:0, why:"Close to the turn; it raises the pressure."},
-      {t:"The boy’s breakfast that morning, described in full.", b:1, why:"Routine before the story starts. Start later."},
-      {t:"The last line: a man with gray hair, holding the same photo.", b:0, why:"The turn. It must stay."}]},
+      {t:"The boy holds the photo his father sent, now soft from folding.", b:0, why:"It is one detail that carries a whole history."},
+      {t:"A long paragraph about the history of the border.", b:1, why:"It is background the reader doesn’t need for this moment. One detail can suggest it."},
+      {t:"The guard calls a name that is almost his father’s.", b:0, why:"This is close to the turn, and it raises the pressure."},
+      {t:"The boy’s breakfast that morning, described in full.", b:1, why:"It is routine from before the story starts, so start later."},
+      {t:"The last line: a man with gray hair, holding the same photo.", b:0, why:"It is the turn, so it must stay."}]},
     {id:"w1u13-l5-x7", after:2, type:"mcq", q:"A very short story is about an old woman who keeps setting a place at the table for her late husband. Which title does the most work?", options:[
       {t:"“A Story About an Old Woman”", why:"It names the topic and adds nothing the story doesn’t already show."},
-      {t:"“Sadness”", why:"A label for a feeling. It tells the reader what to feel."},
+      {t:"“Sadness”", why:"It is a label for a feeling. It tells the reader what to feel."},
       {t:"“Places for Two”", ok:true, why:"It points to the key detail and has a second meaning: the table, and the life they shared."},
       {t:"“Untitled Story Number Three”", why:"It gives the reader nothing."}]},
     {id:"w1u13-l5-x8", after:6, type:"order", q:"Put these revision steps for a story in a sensible order, from biggest to smallest.", items:[
@@ -735,7 +735,7 @@ ICA.addUnit({
       {t:"Check the obstacles, the stakes and the turning point", why:"Plot comes from the want, so it comes next."},
       {t:"Check the point of view and the setting", why:"Once the events are right, check whose eyes we see them through."},
       {t:"Check that each line of dialogue does a job", why:"Line-level work comes after the structure is right."},
-      {t:"Check the dialogue punctuation and spelling", why:"Smallest last: no point polishing lines you may cut."}]}
+      {t:"Check the dialogue punctuation and spelling", why:"The smallest work comes last, because there is no point polishing lines you may cut."}]}
    ],
    apply:{intro:"Use this lesson this week. You can do it at any time and come back to the lesson later. If you share a story online, leave out private details about real people.",
      tasks:[
@@ -753,20 +753,20 @@ ICA.addUnit({
   ],
   cpBank:[
     {id:"w1u13-cp01", lesson:"w1u13-l1", level:2, q:"Which want gives a story the clearest thing for a reader to follow?", options:[
-      {t:"Ines wants her neighbor to teach her his card game.", ok:true, why:"Specific and visible: the reader can watch her get closer or further away. It can carry the deeper wish to belong."},
-      {t:"Ines wants to feel at home, at last, in her new country.", why:"A real wish, but too wide to see scene by scene."},
+      {t:"Ines wants her neighbor to teach her his card game.", ok:true, why:"This want is specific and visible: the reader can watch her get closer or further away. It can carry the deeper wish to belong."},
+      {t:"Ines wants to feel at home.", why:"A real wish, but too wide to see scene by scene."},
       {t:"Ines wants many different things from her new life abroad.", why:"Many wants give the reader nothing single to follow."},
-      {t:"Ines wants to become a better and more patient person.", why:"Too vague to show on the page."}]},
+      {t:"Ines wants to become a better and more patient person.", why:"It is too vague to show on the page."}]},
     {id:"w1u13-cp02", lesson:"w1u13-l1", level:3, q:"Dong-hyun’s draft says: “Mrs. Kim was a stingy woman.” Which revision shows this best?", options:[
       {t:"“Mrs. Kim was a very, very stingy woman, the stingiest on the street.”", why:"A stronger label is still a label."},
-      {t:"“Everyone in the building agreed that Mrs. Kim was stingy with money.”", why:"Other people’s opinion, stated, is still telling."},
+      {t:"“Everyone agreed that Mrs. Kim was stingy.”", why:"Other people’s opinion, stated, is still telling."},
       {t:"“Mrs. Kim believed that saving every coin was the most important thing.”", why:"A belief, stated. It doesn’t show her doing anything."},
       {t:"“Mrs. Kim used each tea bag for three days.”", ok:true, why:"An action the reader can see. They work out the quality themselves."}]},
     {id:"w1u13-cp03", lesson:"w1u13-l2", level:2, q:"Which outline is joined by causes, not by “and then”?", options:[
       {t:"Lina lost her job, and then it was spring, and then she visited her aunt by the sea, and then she came home.", why:"Events in a list. Nothing causes the next one."},
       {t:"Lina lost her job, so she sold her car. But the check bounced, so she went to find the buyer.", ok:true, why:"Each step follows from the one before, and Lina keeps choosing."},
       {t:"Lina lost her job. She felt sad and tired. It was raining, and the bus was late again.", why:"Facts and feelings, with no chain of events."},
-      {t:"Lina, who had worked at the factory for eleven years and never missed a day, lost her job in March.", why:"Background, but no next event."}]},
+      {t:"Lina, who had worked at the factory for eleven years and never missed a day, lost her job in March.", why:"It gives background, but no next event."}]},
     {id:"w1u13-cp04", lesson:"w1u13-l2", level:3, q:"In Selin’s story, she must choose: say she is sick and go home, or sing the song in a lower key in front of everyone. Why is this a strong turning point?", options:[
       {t:"Because it is a real choice that costs her something either way", ok:true, why:"A real choice under pressure, which she can’t undo, shows who she is and moves the story to its change."},
       {t:"Because a stranger arrives at the wedding and solves her problem for her", why:"The point is the opposite: she must choose herself."},
@@ -783,7 +783,7 @@ ICA.addUnit({
       {t:"The principal thought the new teacher looked far too young for the job.", why:"Another character’s thought: it leaves her head."},
       {t:"Thirty chairs scraped at once when she opened the door.", ok:true, why:"A sound she would notice, chosen because it presses on her nerves."}]},
     {id:"w1u13-cp07", lesson:"w1u13-l4", level:2, q:"Which line is punctuated correctly in US style?", options:[
-      {t:"“I’m staying,” said Abebe.", ok:true, why:"A comma inside the closing mark before the tag."},
+      {t:"“I’m staying,” said Abebe.", ok:true, why:"It has a comma inside the closing mark before the tag."},
       {t:"“I’m staying”, said Abebe.", why:"In US style the comma goes inside the closing mark."},
       {t:"“I’m staying.” said Abebe.", why:"Before a tag, use a comma, not a period."},
       {t:"“I’m staying” said Abebe.", why:"A comma is needed before the tag, inside the closing mark."}]},
@@ -791,24 +791,24 @@ ICA.addUnit({
       {t:"“I’m upset because you’re moving far away from me.”", why:"The feeling is named directly. Nothing is left underneath."},
       {t:"“As you know, you are moving abroad next month.”", why:"An “as you know” line."},
       {t:"“They have winter there, you know. Real winter. Take my coat.”", ok:true, why:"He talks about the weather and a coat. Underneath, he worries, and he lets her go."},
-      {t:"“I have decided that I am not happy about your decision,” he said angrily.", why:"Stiff, direct, and the adverb does the work the line should do."}]},
+      {t:"“I have decided that I am not happy about your decision,” he said angrily.", why:"It is stiff, direct, and the adverb does the work the line should do."}]},
     {id:"w1u13-cp09", lesson:"w1u13-l4", level:1, q:"What is an action beat?", options:[
       {t:"A word like “said” that names the speaker", why:"That is a dialogue tag."},
       {t:"The rhythm of a line when you read it aloud", why:"Rhythm matters, but this is not what a beat is."},
       {t:"An action next to a line of speech", ok:true, why:"It shows who is speaking, and often how they feel. For example: Mateo folded the letter smaller. “I’m not angry.”"},
       {t:"A short fight scene in the middle of a story", why:"A beat can be any small action, not a fight."}]},
     {id:"w1u13-cp10", lesson:"w1u13-l5", level:2, q:"Which is the best place to start a 300-word story about a woman who misses a job interview?", options:[
-      {t:"The night before, as she irons her shirt and sets two alarms", why:"Too early for 300 words; one detail can suggest it later."},
+      {t:"The night before, as she irons her shirt and sets two alarms", why:"It is too early for 300 words; one detail can suggest it later."},
       {t:"Her childhood dream of working for this company one day", why:"Background. There is no room for it at the start."},
-      {t:"Outside the office door, three minutes late, about to knock", ok:true, why:"Close to the turn. Her choice (knock or leave) is right there."},
+      {t:"Outside the office door, three minutes late, about to knock", ok:true, why:"This is close to the turn. Her choice (knock or leave) is right there."},
       {t:"The history of the company and the job she has applied for", why:"Not her story, and not the moment that matters."}]},
     {id:"w1u13-cp11", lesson:"w1u13-l5", level:3, q:"A story ends: “And then she woke up. It had all been a dream.” What is the main problem?", options:[
       {t:"The ending is too short to give the reader time to feel anything", why:"Short endings can be strong. Length is not the problem."},
       {t:"It cancels the story, and there were no clues", ok:true, why:"It erases everything the reader cared about, so it feels like a trick. A fair ending grows out of the story."},
-      {t:"Stories must never mention dreams or sleep in any form", why:"Dreams can appear in stories. The problem is using one to cancel the plot."},
+      {t:"Stories must never mention dreams", why:"Dreams can appear in stories. The problem is using one to cancel the plot."},
       {t:"Dreams are not allowed in very short fiction, only in novels", why:"There is no such rule."}]},
     {id:"w1u13-cp12", lesson:"w1u13-l5", level:1, q:"Which statement about flash fiction is accurate?", options:[
-      {t:"Flash fiction must be exactly 1,000 words, no more and no less", why:"There is no single fixed length."},
+      {t:"Flash fiction must be exactly 1,000 words", why:"There is no single fixed length."},
       {t:"Flash fiction is a new internet form with no older relatives", why:"Fables, parables and short tales are very old relatives."},
       {t:"Flash fiction has no characters or plot, only images and moods", why:"It usually has a character, a want and a change, like longer stories."},
       {t:"Definitions vary; about 1,000 words or fewer is common", ok:true, why:"Many editors use the name for stories of about 1,000 words or fewer. Always check the limit you are given."}]}
@@ -817,8 +817,8 @@ ICA.addUnit({
     {id:"character-and-want", title:"Characters and what they want", aka:["characterization","main character","protagonist","character want","flat and round characters","show a character","character motivation"], tags:["writing","fiction","creative writing"],
      summary:"How to build a fiction character readers follow: a specific want, shown through actions, speech and choices, with enough contradiction to feel real.",
      levels:{
-      starter:["A story follows a **character** who **wants** something. The want gives the reader something to follow: is she getting closer, or further away?","Make the want specific. Not “to be happy,” but “to make her father laugh once before he leaves.” Readers can watch a specific want on the page.","Show who the character is through what they do, say and choose. “Mr. Osei ironed his receipts flat before he filed them” shows a careful man without the word *careful*.",{key:"A specific want, and actions instead of labels."}],
-      builder:["There are five main ways to show a character: actions, speech, thoughts, choices and how other people react. **Choices under pressure** show the most: generosity that costs nothing tells the reader little; giving away your last bus fare tells a lot.","The novelist E. M. Forster, in *Aspects of the Novel* (1927), described **flat** characters, built around one idea, and **round** ones, who can surprise the reader in a believable way. Minor characters can be flat. Main characters need more than one side. A quick way is a contradiction: a fearless firefighter who can’t phone a stranger.","Under the specific want there is often a deeper wish. You don’t need to name it; a clear specific want lets readers sense it."],
+      starter:["A story follows a **character** who **wants** something. The want gives the reader something to follow: is she getting closer, or further away?","Make the want specific. Not “to be happy,” but “to make her father laugh once before he leaves.” Readers can watch a specific want on the page.","Show who the character is through what they do, say and choose. “Mr. Osei ironed his receipts flat before he filed them” shows a careful man without the word *careful*.",{key:"Give the character a specific want, and show them through actions instead of labels."}],
+      builder:["There are five main ways to show a character: actions, speech, thoughts, choices and how other people react. **Choices under pressure** show the most: generosity that costs nothing tells the reader little; giving away your last bus fare tells a lot.","The novelist E. M. Forster, in *Aspects of the Novel* (1927), described **flat** characters, built around one idea, and **round** ones, who can surprise the reader in a believable way. Minor characters can be flat. Main characters need more than one side. A quick way to give them one is a contradiction: a fearless firefighter who can’t phone a stranger.","Under the specific want there is often a deeper wish. You don’t need to name it; a clear specific want lets readers sense it."],
       pro:["Writing characters from backgrounds other than your own is a normal part of fiction. Do it with care: give every important character a want of their own, so no one exists only to serve the hero; give people from every culture ordinary wants as well as differences; check details by reading and listening; and choose names that fit the story’s time and place.","Avoid using a real person you know as a character without changing them a great deal. Fiction can still hurt real people.","Labels have a place: they are quick. Use them for minor characters (“the bored guard at the gate”) and save actions and choices for the people the story follows."]},
      related:["conflict-and-plot","point-of-view-fiction","showing-telling-figurative","story-shape"],
      read:[{book:"ecw", where:"Fiction, Chapter 5 “Characterization and Method Writing”"}],
@@ -827,8 +827,8 @@ ICA.addUnit({
     {id:"conflict-and-plot", title:"Conflict, stakes and plot", aka:["story conflict","inner conflict","stakes","plot","turning point","climax","trickster tale","frame story","story structure"], tags:["writing","fiction","creative writing"],
      summary:"How a want meets obstacles to make conflict, how stakes make readers care, and how plots and story shapes from many traditions grow from causes.",
      levels:{
-      starter:["In fiction, **conflict** is any pressure between what a character wants and what stops them. It doesn’t need a fight. A man trying to tell his mother he is leaving the farm has conflict.","**Stakes** are what happens if the character fails. Small stakes work if they matter to the character: a broken promise, a lost chance.","A **plot** is a chain of events joined by causes. Read your outline with “but” and “so” between the steps. Where only “and then” fits, something is missing.",{key:"Want + obstacle = conflict. Causes, not lists, make a plot."}],
-      builder:["Obstacles can be outside the character (another person, a rule, the weather, money) or inside (fear, pride, a belief). An inside obstacle is **inner conflict**. Strong stories often have both.","A common shape: the character tries, fails or half-succeeds, and tries again, with pressure rising each time. At the **turning point**, the character makes a choice that can’t be undone, or learns something that changes everything. Then the story moves quickly to the change.","Let the turning point come from the character’s own choice. Luck, or a stranger who fixes everything, takes the story away from the character."],
+      starter:["In fiction, **conflict** is any pressure between what a character wants and what stops them. It doesn’t need a fight. A man trying to tell his mother he is leaving the farm has conflict.","**Stakes** are what happens if the character fails. Small stakes work if they matter to the character: a broken promise, a lost chance.","A **plot** is a chain of events joined by causes. Read your outline with “but” and “so” between the steps. Where only “and then” fits, something is missing.",{key:"A want plus an obstacle makes conflict. Causes, not lists, make a plot."}],
+      builder:["Obstacles can be outside the character (another person, a rule, the weather, money) or inside (fear, pride, a belief). An inside obstacle is **inner conflict**. Strong stories often have both.","In a common shape, the character tries, fails or half-succeeds, and tries again, with pressure rising each time. At the **turning point**, the character makes a choice that can’t be undone, or learns something that changes everything. Then the story moves quickly to the change.","Let the turning point come from the character’s own choice. Luck, or a stranger who fixes everything, takes the story away from the character."],
       pro:["Not all stories follow a rising line. In **trickster tales** (Anansi the spider from the Akan peoples of Ghana, whose tales traveled to the Caribbean; Kancil the mouse-deer in Malaysia and Indonesia; clever hares in many African tales) a small character beats a stronger one by wit.","**Frame stories** hold stories inside a story. In *One Thousand and One Nights*, Shahrazad tells a story each night to stay alive; the *Panchatantra* sets its animal fables inside the frame of a teacher and three princes.","Many European folk tales use patterns of three, and many modern short stories end with a quiet change in understanding rather than a victory, as in Chekhov’s “The Lady with the Dog.”"]},
      related:["character-and-want","very-short-fiction","story-shape"],
      read:[{book:"ecw", where:"Fiction, Chapter 2 “Plotting”"}],
@@ -837,9 +837,9 @@ ICA.addUnit({
     {id:"point-of-view-fiction", title:"Point of view and setting in fiction", aka:["point of view","POV","first person","third person limited","close third person","omniscient narrator","head-hopping","unreliable narrator","setting","narrator"], tags:["writing","fiction","creative writing"],
      summary:"The position a story is told from (first person, close third, omniscient, second person), how to stay in one head, and how to show setting through a character.",
      levels:{
-      starter:["The **point of view** is where a story is told from: whose eyes, whose mind. In **first person** a character tells their own story as “I.” In **close third person** the narrator follows one character as “she,” “he” or “they.” An **omniscient** narrator can go into any mind.","Once you choose a point of view, stay in it. Jumping into another character’s thoughts mid-scene is called **head-hopping**, and it confuses readers.",{key:"Choose whose eyes, and stay behind them."}],
+      starter:["The **point of view** is where a story is told from: whose eyes, whose mind. In **first person** a character tells their own story as “I.” In **close third person** the narrator follows one character as “she,” “he” or “they.” An **omniscient** narrator can go into any mind.","Once you choose a point of view, stay in it. Jumping into another character’s thoughts mid-scene is called **head-hopping**, and it confuses readers.",{key:"Choose whose eyes tell the story, and stay behind them."}],
       builder:["In first person and close third, the narrator only knows what that character knows. Show other characters from the outside: what your character sees and hears. Change point of view only at a clear break, such as a new section or chapter.","An **unreliable narrator** is one readers can’t fully trust: their actions contradict their words, and the reader enjoys catching the gap.","Past tense is most common, present tense is also common, and neither is wrong. Stay consistent unless you move in time on purpose.","The **setting** (time, place, weather, social world) works best when it comes through the point-of-view character’s senses and presses on their want."],
-      pro:["Omniscient narration can move between minds within a scene, but it works best with a steady narrator’s voice that guides the reader. Second person (“you”) is rare and usually short.","Good public-domain models: in Kate Chopin’s “The Story of an Hour” (1894), what Louise Mallard sees through an open window mirrors her inner change; in Virginia Woolf’s “Kew Gardens” (1921), the story keeps returning to one flower bed while people pass.","Write places the way the people who live there see them on an ordinary day. Words such as *exotic* turn a place into a postcard for outsiders."]},
+      pro:["Omniscient narration can move between minds within a scene, but it works best with a steady narrator’s voice that guides the reader. Second person (“you”) is rare and usually short.","There are two good public-domain models. In Kate Chopin’s “The Story of an Hour” (1894), what Louise Mallard sees through an open window mirrors her inner change; in Virginia Woolf’s “Kew Gardens” (1919), the story keeps returning to one flower bed while people pass.","Write places the way the people who live there see them on an ordinary day. Words such as *exotic* turn a place into a postcard for outsiders."]},
      related:["character-and-want","dialogue-in-fiction","tense-and-time-english","precise-concrete-words"],
      read:[{book:"ecw", where:"Fiction, Chapter 8 “Point of View”"},{book:"ecw", where:"Fiction, Chapter 7 “Setting, Stillness, and Voice”"}],
      sources:[{t:"Elements of Creative Writing, 2nd edition (Manifold; text CC BY-NC 4.0)", url:"https://manifold.open.umn.edu/projects/elements-of-creative-writing-2nd-edition"},{t:"Kate Chopin, “The Story of an Hour” (UVA Literature in Context)", url:"https://anthology.lib.virginia.edu/work/Chopin/chopin-hour"},{t:"Virginia Woolf, Monday or Tuesday (Project Gutenberg)", url:"https://www.gutenberg.org/ebooks/29220"}],
@@ -847,8 +847,8 @@ ICA.addUnit({
     {id:"dialogue-in-fiction", title:"Writing dialogue in fiction", aka:["dialogue","dialogue tags","said","action beat","subtext","punctuating dialogue","quotation marks in dialogue","writing accents"], tags:["writing","fiction","creative writing","punctuation"],
      summary:"How to write dialogue that feels like speech and does a job: tags and beats, US punctuation, subtext, and voices from many places written with respect.",
      levels:{
-      starter:["Dialogue gives the **feeling** of real speech without the greetings, “um” and small talk. Every line should do a job: show character, raise conflict, move the plot or give information one character would really tell another.","Use **said** and **asked**. Readers hardly notice them. Fancy tags (*exclaimed*, *chortled*) pull attention away from the words.","Start a **new paragraph** for each new speaker.",{key:"Dialogue: the feel of speech, with a job for every line."}],
-      builder:["An **action beat** is an action next to a line of speech: Mateo folded the letter smaller. “I’m not angry.” It shows who is speaking and how they feel.","US punctuation: “I’m late,” she said. / “Are you late?” she asked. / She said, “I’m late.” / “I’m late.” She dropped her bag. Interruptions take a dash; trailing off takes an ellipsis; a quote inside a quote takes single marks. British fiction often uses single marks (‘I’m late,’ she said), usually with the comma still inside.","**Subtext** is the meaning under the words. People talk around what matters: about the knives, not about the move abroad."],
+      starter:["Dialogue gives the **feeling** of real speech without the greetings, “um” and small talk. Every line should do a job: show character, raise conflict, move the plot or give information one character would really tell another.","Use **said** and **asked**. Readers hardly notice them. Fancy tags (*exclaimed*, *chortled*) pull attention away from the words.","Start a **new paragraph** for each new speaker.",{key:"Dialogue should feel like speech, and every line needs a job."}],
+      builder:["An **action beat** is an action next to a line of speech: Mateo folded the letter smaller. “I’m not angry.” It shows who is speaking and how they feel.","In US style, dialogue is punctuated like this:",{ex:"“I’m late,” she said.\n“Are you late?” she asked.\nShe said, “I’m late.”\n“I’m late.” She dropped her bag.", label:"US dialogue punctuation"},"Interruptions take a dash; trailing off takes an ellipsis; a quote inside a quote takes single marks. British fiction often uses single marks (‘I’m late,’ she said), usually with the comma still inside.","**Subtext** is the meaning under the words. People talk around what matters: about the knives, not about the move abroad."],
       pro:["Show how people speak through word choice, rhythm and what they talk about, not through accents spelled out letter by letter, which often reads as mockery. Every variety of English, and English as a second language, deserves the same care on the page.","Some writers italicize words from other languages; many now don’t. Choose, and be consistent. Give enough context that readers can follow.","Summarize routine talk in narration (“They talked about the weather until the bus came”) and keep direct speech for the lines that matter. Avoid “as you know” lines, where characters tell each other what both already know."]},
      related:["point-of-view-fiction","punctuation-us-uk","story-detail-dialogue"],
      read:[{book:"ecw", where:"Fiction, Chapter 6 “Character and Dialogue”"}],
@@ -858,8 +858,8 @@ ICA.addUnit({
      summary:"Very short stories in many traditions, how flash fiction and microfiction are usually defined, and tools for starting late and ending with a turn.",
      levels:{
       starter:["Very short stories are old: fables, parables, ghost tales and jokes. Today they are often called **flash fiction**. Many editors use the name for stories of about 1,000 words or fewer, and **microfiction** for even shorter ones (often up to about 300 words). Definitions vary, so check the limit you are given.","A very short story still needs a character, a want and a change.",{key:"Start late, keep one scene, end on a turn."}],
-      builder:["Tools: start close to the turning point; one scene and few characters; details that carry history (“her ring left a pale line”); a title that gives a clue or a second meaning; a last line that turns.","Endings: a **closed** ending answers the question; an **open ending** stops after the turn but before the answer; a **twist ending** reveals something that changes the meaning. A twist must be fair, with clues readers can find on a second reading. “It was all a dream” is not fair.","Public-domain models: Kate Chopin’s “The Story of an Hour” (1894, about 1,000 words) and Lafcadio Hearn’s “Mujina” in *Kwaidan* (1904)."],
-      pro:["Traditions to read: Aesop’s fables (Greece), the *Panchatantra* and *Jataka* tales (India), Pu Songling’s *Strange Tales from a Chinese Studio* (China), Hearn’s retold Japanese tales, and the Spanish-language *microrrelato*, such as Augusto Monterroso’s one-sentence dinosaur story (1959).","The editor James Thomas, credited with the name flash fiction, set its limit at 750 words; today about 1,000 words is a more common limit. A six-word story often credited to Hemingway is probably not his, according to reference works.","Revise from big to small: want, conflict and stakes, plot, point of view and setting, dialogue, then punctuation."]},
+      builder:["Use these tools: start close to the turning point, keep to one scene and few characters, choose details that carry history (“her ring left a pale line”), give the story a title that adds a clue or a second meaning, and write a last line that turns.","There are three kinds of ending. A **closed** ending answers the question; an **open ending** stops after the turn but before the answer; a **twist ending** reveals something that changes the meaning. A twist must be fair, with clues readers can find on a second reading. “It was all a dream” is not fair.","Good public-domain models are Kate Chopin’s “The Story of an Hour” (1894, about 1,000 words) and Lafcadio Hearn’s “Mujina” in *Kwaidan* (1904)."],
+      pro:["Traditions to read include Aesop’s fables (Greece), the *Panchatantra* and *Jataka* tales (India), Pu Songling’s *Strange Tales from a Chinese Studio* (China), Hearn’s retold Japanese tales, and the Spanish-language *microrrelato*, such as Augusto Monterroso’s one-sentence dinosaur story (1959).","The editor James Thomas, credited with the name flash fiction, set its limit at 750 words; today about 1,000 words is a more common limit. A six-word story often credited to Hemingway is probably not his, according to reference works.","Revise from big to small: want, conflict and stakes, plot, point of view and setting, dialogue, then punctuation."]},
      related:["conflict-and-plot","character-and-want","revision-strategies"],
      read:[{book:"ecw", where:"Fiction, Chapter 1 “One Great Way to Write a Short Story”"}],
      sources:[{t:"EBSCO Research Starters: Flash Fiction", url:"https://www.ebsco.com/research-starters/literature-and-writing/flash-fiction"},{t:"Kate Chopin, “The Story of an Hour” (UVA Literature in Context)", url:"https://anthology.lib.virginia.edu/work/Chopin/chopin-hour"},{t:"Lafcadio Hearn, Kwaidan (Project Gutenberg)", url:"https://www.gutenberg.org/ebooks/1210"}],
@@ -868,7 +868,7 @@ ICA.addUnit({
   terms:[
     {id:"protagonist", term:"Protagonist (main character)", def:"The character a story follows most closely, usually the one whose want drives the plot.", codex:"character-and-want"},
     {id:"character-want", term:"Want (of a character)", def:"The specific thing a character is trying to get, keep, escape or understand, such as “to sell the last bag of mangoes before the rain.”", codex:"character-and-want"},
-    {id:"flat-character", term:"Flat character", def:"A simple character built around one idea, who does not change. Useful for minor parts in a story.", codex:"character-and-want"},
+    {id:"flat-character", term:"Flat character", def:"A simple character built around one idea, who does not change. Flat characters are useful for minor parts in a story.", codex:"character-and-want"},
     {id:"round-character", term:"Round character", def:"A character with more than one side, who can surprise the reader in a way that still feels true.", codex:"character-and-want"},
     {id:"story-conflict", term:"Conflict (in fiction)", def:"Pressure between what a character wants and what stands in the way. It does not need a fight.", codex:"conflict-and-plot"},
     {id:"inner-conflict", term:"Inner conflict", def:"An obstacle inside a character, such as fear, pride, a belief, or two wants that can’t both win.", codex:"conflict-and-plot"},
@@ -899,12 +899,12 @@ ICA.addUnit({
       {t:"A title, three chapters and dialogue", why:"These are features some stories have, not what makes a story."}]},
     {id:"w1u13-q02", lesson:"w1u13-l1", level:2, q:"Which sentence shows a character instead of labeling her?", options:[
       {t:"Siti was a very brave girl.", why:"A label: it tells the reader what to think."},
-      {t:"Everyone in Siti’s village, even the old fishermen, said she was the bravest girl they knew.", why:"Still a label, reported by others."},
+      {t:"Everyone in Siti’s village, even the old fishermen, said she was the bravest girl they knew.", why:"It is still a label, reported by others."},
       {t:"Siti held out her hand to the barking dog until it stopped and sniffed her fingers.", ok:true, why:"An action. The reader sees the courage."},
       {t:"Siti thought that courage was important.", why:"A belief, stated, not shown."}]},
     {id:"w1u13-q03", lesson:"w1u13-l1", level:2, q:"Of the five ways to show a character, which usually shows the most?", options:[
       {t:"Appearance", why:"Appearance helps readers picture someone, but shows little about who they are."},
-      {t:"What other people say about them", why:"Useful, but less powerful than what the character does under pressure."},
+      {t:"What other people say about them", why:"It is useful, but less powerful than what the character does under pressure."},
       {t:"Their name", why:"A name can fit a place and time, but shows little."},
       {t:"Choices under pressure", ok:true, why:"What someone chooses when it costs them something shows who they are."}]},
     {id:"w1u13-q04", lesson:"w1u13-l1", level:3, q:"In Pedro’s story, the main character’s friend Aiyana is Native American and appears only to give the hero wise advice. A reader says she feels like a type. What should Pedro do?", options:[
@@ -921,7 +921,7 @@ ICA.addUnit({
       {t:"She makes every student stand up straight and silent whenever she walks into a classroom.", why:"More strictness, not a contradiction."},
       {t:"She wears a dark suit every day.", why:"Appearance that fits strictness."},
       {t:"She cries every year at the graduation she calls a waste of time.", ok:true, why:"A softer side that pulls against the strictness."},
-      {t:"She checks the uniforms every morning.", why:"More of the same quality."}]},
+      {t:"She checks the uniforms every morning.", why:"It shows more of the same quality."}]},
     {id:"w1u13-q07", lesson:"w1u13-l1", level:3, q:"Olu wants to use his real uncle, with a new name, as the comic villain of a story he will post online. What is the best advice?", options:[
       {t:"It is fine, because fiction can’t hurt anyone", why:"Fiction can hurt real people, especially if they are recognizable."},
       {t:"Change the character a lot, or invent someone new", ok:true, why:"The lesson’s advice: a story can hurt real people even when it is “only fiction.”"},
@@ -930,7 +930,7 @@ ICA.addUnit({
     {id:"w1u13-q08", lesson:"w1u13-l2", level:1, q:"What is conflict in fiction?", options:[
       {t:"A fight or a war between characters", why:"That is one kind, but conflict is wider."},
       {t:"Pressure between what a character wants and what stands in the way", ok:true, why:"It can be quiet: a want and an obstacle are enough."},
-      {t:"A disagreement between the writer and the reader about how the story should end", why:"Not a fiction term."},
+      {t:"A disagreement between the writer and the reader about how the story should end", why:"That is not a fiction term."},
       {t:"Any sad event in a story", why:"Sadness is not the same as conflict."}]},
     {id:"w1u13-q09", lesson:"w1u13-l2", level:2, q:"Kemal wants to apologize to his brother, but he believes apologizing makes a man look weak. What kind of obstacle is the belief?", options:[
       {t:"An outside obstacle, because it comes from his society", why:"The belief is in Kemal’s own mind."},
@@ -949,7 +949,7 @@ ICA.addUnit({
       {t:"Because luck from outside solves it, not her character’s choice", ok:true, why:"Readers want the turning point to come from the character."}]},
     {id:"w1u13-q12", lesson:"w1u13-l2", level:1, q:"What is a trickster tale?", options:[
       {t:"A story with a twist ending", why:"Some trickster tales have twists, but that is not what defines them."},
-      {t:"A tale where a small character beats a strong one by wit", ok:true, why:"Like Anansi the spider or Kancil the mouse-deer."},
+      {t:"A tale where a small character beats a strong one by wit", ok:true, why:"Examples are Anansi the spider and Kancil the mouse-deer."},
       {t:"A story told inside another, longer story", why:"That is a frame story."},
       {t:"A story whose narrator lies to the reader from start to finish", why:"An unreliable narrator may do that; it is a different idea."}]},
     {id:"w1u13-q13", lesson:"w1u13-l2", level:2, q:"What does the frame do in a frame story?", options:[
@@ -959,7 +959,7 @@ ICA.addUnit({
       {t:"It replaces the inner stories", why:"The inner stories are the main content."}]},
     {id:"w1u13-q14", lesson:"w1u13-l2", level:2, q:"Which ending is a quiet turn rather than a victory?", options:[
       {t:"The team wins the final in the last second, and the whole town comes out to celebrate.", why:"A victory that closes the question."},
-      {t:"The detective catches the thief.", why:"A victory, closing the question."},
+      {t:"The detective catches the thief.", why:"It is a victory that closes the question."},
       {t:"The two old friends part at the station, each knowing they will not write.", ok:true, why:"Nothing is won; their understanding changes."},
       {t:"The hero defeats the dragon.", why:"A victory that closes the question."}]},
     {id:"w1u13-q15", lesson:"w1u13-l3", level:1, q:"What does a close-third-person narrator know?", options:[
@@ -969,9 +969,9 @@ ICA.addUnit({
       {t:"Only what the author knows", why:"The narrator is not the author."}]},
     {id:"w1u13-q16", lesson:"w1u13-l3", level:2, q:"Which sentence is written in first person?", options:[
       {t:"I left the key under the plant pot, like always.", ok:true, why:"The narrator speaks as “I.”"},
-      {t:"She left the key under the plant pot, like always.", why:"Third person."},
-      {t:"You leave the key under the plant pot, like always.", why:"Second person."},
-      {t:"They left the key under the plant pot, like always.", why:"Third person, plural or singular they."}]},
+      {t:"She left the key under the plant pot, like always.", why:"This is third person."},
+      {t:"You leave the key under the plant pot, like always.", why:"This is second person."},
+      {t:"They left the key under the plant pot, like always.", why:"This is third person, with plural or singular they."}]},
     {id:"w1u13-q17", lesson:"w1u13-l3", level:2, q:"Where is the safest place to change point of view between two characters?", options:[
       {t:"In the middle of a sentence", why:"This confuses readers."},
       {t:"Halfway through a scene, whenever it is useful", why:"That is head-hopping in first or close third person."},
@@ -986,9 +986,9 @@ ICA.addUnit({
       {t:"The festival had forty stalls and two stages.", why:"Numbers nobody in the scene would notice."},
       {t:"The smell of grilled corn followed him from stall to stall.", ok:true, why:"A sense detail chosen because he is hungry: it presses on his want."},
       {t:"The festival was first held a hundred years ago, when the town still had a river port.", why:"Background the boy doesn’t notice."},
-      {t:"There were many people and many colors.", why:"Vague, and not linked to him."}]},
+      {t:"There were many people and many colors.", why:"It is vague, and not linked to him."}]},
     {id:"w1u13-q20", lesson:"w1u13-l3", level:1, q:"What is the setting of a story?", options:[
-      {t:"Where and when it happens, and the world around the characters", ok:true, why:"Place, time, weather and the people around."},
+      {t:"Where and when it happens, and the world around the characters", ok:true, why:"Setting includes place, time, weather and the people around."},
       {t:"The first paragraph", why:"The setting can appear anywhere."},
       {t:"Only the name of the country or city where the story takes place, given in the first line", why:"Setting is much more than a country."},
       {t:"The furniture in each room", why:"A list of furniture is the weakest kind of setting."}]},
@@ -1005,12 +1005,12 @@ ICA.addUnit({
     {id:"w1u13-q23", lesson:"w1u13-l4", level:2, q:"Which line has correct US punctuation?", options:[
       {t:"“Where are you going”? asked Paulo.", why:"The question mark goes inside the closing mark."},
       {t:"“Where are you going?”, asked Paulo.", why:"No comma after a question mark; the question mark already does the job."},
-      {t:"“Where are you going?” asked Paulo.", ok:true, why:"Question mark inside, tag lowercase."},
+      {t:"“Where are you going?” asked Paulo.", ok:true, why:"The question mark is inside, and the tag is lowercase."},
       {t:"“Where are you going,” asked Paulo.", why:"A question needs a question mark."}]},
     {id:"w1u13-q24", lesson:"w1u13-l4", level:2, q:"Which line uses an action beat?", options:[
-      {t:"“Fine,” she said.", why:"A plain tag, not an action."},
-      {t:"“Fine,” she said quietly.", why:"A tag with an adverb."},
-      {t:"“Fine,” she replied.", why:"Another tag, not an action."},
+      {t:"“Fine,” she said.", why:"It has a plain tag, not an action."},
+      {t:"“Fine,” she said quietly.", why:"It has a tag with an adverb."},
+      {t:"“Fine,” she replied.", why:"It has another tag, not an action."},
       {t:"She threw the keys onto the table. “Fine.”", ok:true, why:"An action that shows who speaks and how she feels."}]},
     {id:"w1u13-q25", lesson:"w1u13-l4", level:3, q:"In Wanjiru’s scene, a mother says to her son: “I am sad that you are leaving home, but I am also proud of you.” A reader says it sounds false. What is the best fix?", options:[
       {t:"Add “she said tearfully”", why:"An adverb doesn’t fix a line that says everything directly."},
@@ -1026,16 +1026,16 @@ ICA.addUnit({
       {t:"Through word choice, rhythm and what the character talks about", ok:true, why:"The voice comes through without mockery."},
       {t:"By spelling the accent out letter by letter", why:"Often reads as mockery and is hard to read."},
       {t:"By giving the character only very short lines", why:"That silences the character."},
-      {t:"By adding a note that the character’s English is bad", why:"A label, and a judgment."}]},
+      {t:"By adding a note that the character’s English is bad", why:"It is a label, and a judgment."}]},
     {id:"w1u13-q28", lesson:"w1u13-l4", level:1, q:"Where does a new paragraph begin in dialogue?", options:[
-      {t:"After every sentence", why:"Too many breaks."},
-      {t:"When the speaker changes", ok:true, why:"A new speaker, a new paragraph."},
+      {t:"After every sentence", why:"That makes too many breaks."},
+      {t:"When the speaker changes", ok:true, why:"Each new speaker gets a new paragraph."},
       {t:"Only when the scene changes", why:"Speakers need their own paragraphs too."},
       {t:"After every dialogue tag", why:"Tags don’t decide paragraphs; speakers do."}]},
     {id:"w1u13-q29", lesson:"w1u13-l5", level:1, q:"What does “start late” mean for a very short story?", options:[
-      {t:"Write the story late at night", why:"Not the meaning."},
+      {t:"Write the story late at night", why:"That is not the meaning."},
       {t:"Begin near the turning point; add background in details", ok:true, why:"A very short story has no room to warm up."},
-      {t:"Put the title at the end", why:"Not the meaning."},
+      {t:"Put the title at the end", why:"That is not the meaning."},
       {t:"Start with the character’s childhood, so readers understand everything that happens later", why:"That is starting early."}]},
     {id:"w1u13-q30", lesson:"w1u13-l5", level:2, q:"Which last line gives an open ending?", options:[
       {t:"“They married in June and lived happily for forty years.”", why:"A closed ending."},
@@ -1053,19 +1053,19 @@ ICA.addUnit({
       {t:"It gives the merchant a happy ending", why:"The light goes out on his terror."},
       {t:"It introduces a new main character at the end, so the story can continue in a second part", why:"The noodle seller repeats the horror; he is not a new main character."}]},
     {id:"w1u13-q33", lesson:"w1u13-l5", level:2, q:"Which title does the most work for a very short story about a girl waiting for a letter that never comes?", options:[
-      {t:"“A Girl”", why:"Too general."},
+      {t:"“A Girl”", why:"It is too general."},
       {t:"“Waiting for a Letter That Never Comes”", why:"It gives away the ending."},
       {t:"“My Story”", why:"Says nothing."},
       {t:"“Return Address”", ok:true, why:"A clue with a second meaning: the address she would write back to, and the hope that someone, or something, will return."}]},
     {id:"w1u13-q34", lesson:"w1u13-l5", level:1, q:"Which is a very old form of very short story?", options:[
       {t:"The fable", ok:true, why:"From Aesop to the Panchatantra, fables are short and very old."},
       {t:"The novel", why:"Novels are long."},
-      {t:"The novella", why:"Longer than a short story."},
-      {t:"The screenplay", why:"A script, and not especially short."}]},
+      {t:"The novella", why:"A novella is longer than a short story."},
+      {t:"The screenplay", why:"It is a script, and it is not especially short."}]},
     {id:"w1u13-q35", lesson:"w1u13-l5", level:2, q:"When you revise a story, what should you usually check first?", options:[
       {t:"Dialogue punctuation", why:"Small things come last."},
       {t:"Spelling", why:"Small things come last."},
       {t:"Whether the main character’s want is specific and clear", ok:true, why:"The want holds the story together; fix it before polishing lines."},
-      {t:"The font", why:"Not part of revising the story itself."}]}
+      {t:"The font", why:"That is not part of revising the story itself."}]}
   ]
 });

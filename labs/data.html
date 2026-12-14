@@ -66,7 +66,7 @@ LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
 BY["dl-sql-scratch"] = BY.sqlscratch = {id:"sqlscratch", kind:"sql", scratch:true, title:"SQL scratchpad", i:-1, setup:(BY["dl-sql-select"] || {}).setup, tables:(BY["dl-sql-select"] || {}).tables, start:"-- Type SQL here and press ▶ Run.\nSELECT * FROM harvests LIMIT 5;\n", task:"A blank page for trying SQL on the community garden database (its tables are listed below). Press **▶ Run** to see the result. Nothing is checked here. Each run starts from a fresh copy of the database, so changes made with INSERT or CREATE TABLE last only for that run; your query text is saved on this device."};
 BY.scratch = BY["dl-scratch"] = {id:"scratch", kind:"r", scratch:true, title:"R scratchpad", i:-1, start:"# Type R here and press ▶ Run.\n", task:"A blank page for trying R. Type any code and press **▶ Run** to see what it prints. Nothing is checked here, and your code is saved on this device."};
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.data = s.labs.data || {}; return s.labs.data; }
-function setTitle(t){ document.title = t + " · Data Lab"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Data Lab" ? "Data Lab · IT CHICK Academy" : t + " · Data Lab"; bar.querySelector(".title").textContent = t; }
 var state = {sql:"idle", r:"idle"};
 function status(msg){ var el = document.getElementById("dlstatus"); if (el) el.textContent = msg || ""; }
 function startEngine(kind){

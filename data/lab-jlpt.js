@@ -15,7 +15,7 @@ sections: [
   items: [
    {id: "n3a-v01", q: "来月から__給料__が少し上がるそうだ。",
     options: ["きゅうりょう", "きゅりょう", "きゅうりょ", "きょうりょう"], ok: 0,
-    why: "給料 (pay, salary) is **きゅうりょう**: 給 has a long vowel (きゅう) and so does 料 (りょう). 「きゅりょう」 and 「きゅうりょ」 each drop one of the long vowels, and 「きょうりょう」 changes きゅう to きょう. Long vowels are a favourite trap in this question type."},
+    why: "給料 (pay, salary) is **きゅうりょう**: 給 has a long vowel (きゅう) and so does 料 (りょう). 「きゅりょう」 and 「きゅうりょ」 each drop one of the long vowels, and 「きょうりょう」 changes きゅう to きょう. Long vowels are a favorite trap in this question type."},
    {id: "n3a-v02", q: "祖父は入院していたが、昨日やっと__退院__した。",
     options: ["たいにん", "たいいん", "だいいん", "たいえん"], ok: 1,
     why: "退院 (leaving hospital) is **たいいん**, the opposite of 入院 (にゅういん) earlier in the sentence. 退 is たい, not voiced だい, and 院 is いん, as in 病院 (びょういん). 「たいにん」 and 「たいえん」 are not readings of 退院: 院 is いん."},
@@ -85,7 +85,7 @@ sections: [
     why: "とどく (届く) is for things that are sent and arrive, like a parcel or a letter: **「注文した本が…とどいた」**. A person arriving at work is 「着く」 (1); a fever rising is 「上がる」 (2); a train going as far as the airport is 「行く」 (4)."},
    {id: "n3a-v19", q: "**似合う**",
     options: ["その青いシャツ、山田さんによく似合っていますね。", "兄と私は、声がよく似合っていると言われる。", "このふたは、びんの口に似合わないので、うまくしまらない。", "原田さんの意見は、私の考えと似合っている。"], ok: 0,
-    why: "似合う is for clothes, colours or styles that suit a person: **「青いシャツ…よく似合っています」**. Two voices that sound alike are 「似ている」 (2); a lid that doesn’t fit a bottle 「合わない」 (3); and opinions that agree are 「同じだ」 or 「近い」 (4)."}
+    why: "似合う is for clothes, colors or styles that suit a person: **「青いシャツ…よく似合っています」**. Two voices that sound alike are 「似ている」 (2); a lid that doesn’t fit a bottle 「合わない」 (3); and opinions that agree are 「同じだ」 or 「近い」 (4)."}
   ]}
 ]},
 {id: "bunpo", title: "言語知識（文法）", en: "Grammar", minutes: 20, parts: [
@@ -106,7 +106,7 @@ sections: [
     why: "The light is on, so the speaker is sure he is home: **に違いない** (must be, I’m sure). 「わけがない」 (there’s no way) says the opposite of what the evidence shows. 「ことはない」 means “there’s no need to”, and 「ものだ」 states what is natural or what people should do, which doesn’t fit a guess about one person."},
    {id: "n3a-g05", q: "肉がきらいな（　　）が、今日はあまり食べたくない。",
     options: ["わけではない", "わけだ", "はずがない", "ところだ"], ok: 0,
-    why: "**わけではない** denies a conclusion someone might draw: “It’s not that I dislike meat, but…”. The が clause that follows gives the real reason. 「はずがない」 means “there’s no way”, a strong judgement about something you can’t know for sure, not about your own tastes; 「ところだ」 (just about to / just now) is about timing and doesn’t follow an adjective like きらいな; and 「わけだ」 (so that’s why, naturally) draws a conclusion, which can’t lead into the contrast with が."},
+    why: "**わけではない** denies a conclusion someone might draw: “It’s not that I dislike meat, but…”. The が clause that follows gives the real reason. 「はずがない」 means “there’s no way”, a strong judgment about something you can’t know for sure, not about your own tastes; 「ところだ」 (just about to / just now) is about timing and doesn’t follow an adjective like きらいな; and 「わけだ」 (so that’s why, naturally) draws a conclusion, which can’t lead into the contrast with が."},
    {id: "n3a-g06", q: "先生が何度も説明してくれた（　　）、やっとわかるようになった。",
     options: ["せいで", "くせに", "おかげで", "のに"], ok: 2,
     why: "The teacher’s help led to a good result, so it takes **おかげで** (thanks to). 「せいで」 blames a cause for a bad result. 「くせに」 (even though, with criticism) and 「のに」 (even though, with surprise) would mean the explanations should have stopped you understanding."},
@@ -251,7 +251,7 @@ sections: [
     why: "All four mean “break”, but for different things. A machine that stops working is **こわれる**. 「やぶれる」 is for paper or cloth tearing, 「われる」 for glass or plates cracking, and 「くずれる」 for a pile, a wall or a cake collapsing."},
    {id: "n3b-v13", q: "台風で電車が止まったので、会議は来週に（　　）になった。",
     options: ["中止", "欠席", "遅刻", "変更"], ok: 3,
-    why: "「来週に」 tells you the meeting moved to another date: **変更**になった (was changed). 「中止」 (cancelled) is tempting, but a cancelled meeting doesn’t move to next week. 「欠席」 (being absent) and 「遅刻」 (being late) are about a person, not a meeting."}
+    why: "「来週に」 tells you the meeting moved to another date: **変更**になった (was changed). 「中止」 (canceled) is tempting, but a canceled meeting doesn’t move to next week. 「欠席」 (being absent) and 「遅刻」 (being late) are about a person, not a meeting."}
   ]},
  {instr: "問題４　＿＿＿に意味が最も近いものを、１・２・３・４から一つえらびなさい。",
   en: "Choose the option closest in meaning to the underlined words.",
@@ -304,7 +304,7 @@ sections: [
     why: "～**ついでに** is “while you’re at it”: since you’re going to the shop anyway, post this letter too. 「たびに」 (every time) makes a one-off request odd, 「うちに」 needs a lasting state (行っているうちに), and 「とおりに」 (just as) doesn’t fit."},
    {id: "n3b-g07", q: "新しい計画（　　）質問がある方は、メールでお送りください。",
     options: ["に関して", "にとって", "として", "によって"], ok: 0,
-    why: "～**に関して** (about, concerning) is a more formal について: questions about the new plan. 「にとって」 (for, from the point of view of) needs a judgement such as 大切だ; 「として」 (as) gives a role; 「によって」 (by, depending on) gives a means or a cause."}
+    why: "～**に関して** (about, concerning) is a more formal について: questions about the new plan. 「にとって」 (for, from the point of view of) needs a judgment such as 大切だ; 「として」 (as) gives a role; 「によって」 (by, depending on) gives a means or a cause."}
   ]},
  {instr: "問題２　つぎの文の　★　に入る最もよいものを、１・２・３・４から一つえらびなさい。",
   en: "Put the four pieces in order and choose the one that goes in ★.",
@@ -317,7 +317,7 @@ sections: [
     why: "The sentence is 「明日は、夕方 から **夜** にかけて 雨が強く降るでしょう。」 (Tomorrow it will rain hard from the evening into the night.) The pattern is A から B にかけて, with the earlier time first, so ★ is 夜."},
    {id: "n3b-g10", q: "この町の夏のイベントは、＿＿ ＿＿ ★ ＿＿ 行われる。",
     options: ["して", "中心に", "駅前の", "広場を"], ok: 1,
-    why: "The sentence is 「駅前の 広場を **中心に** して 行われる。」 (The summer event is held mainly around the square in front of the station.) 駅前の must come before a noun, so 「駅前の 広場を」; then 「を中心にして」 (centred on). ★ is 中心に."}
+    why: "The sentence is 「駅前の 広場を **中心に** して 行われる。」 (The summer event is held mainly around the square in front of the station.) 駅前の must come before a noun, so 「駅前の 広場を」; then 「を中心にして」 (centered on). ★ is 中心に."}
   ]},
  {instr: "問題３　つぎの文章を読んで、文章全体の内容を考えて、（11）から（13）の中に入る最もよいものを、１・２・３・４から一つえらびなさい。",
   en: "Read the text and, thinking about the whole text, choose the best words for gaps (11) to (13).",
@@ -341,7 +341,7 @@ sections: [
   items: [
    {id: "n3b-r01", q: "来月から、プラスチックのごみはいつ出せばいいか。",
     options: ["水曜日の朝8時までに出す。", "木曜日の夜に出す。", "毎週火曜日の朝8時までに出す。", "金曜日の朝8時までに出す。"], ok: 3,
-    why: "Plastic moves from Wednesday to Friday (「水曜日 → 金曜日」), and rubbish goes out by 8 a.m. on the day: answer 4. Wednesday (1) is the old day. Thursday night (2) is the night before, which the notice asks people not to do. Tuesday (3) is the new day for bottles and cans."}
+    why: "Plastic moves from Wednesday to Friday (「水曜日 → 金曜日」), and garbage goes out by 8 a.m. on the day: answer 4. Wednesday (1) is the old day. Thursday night (2) is the night before, which the notice asks people not to do. Tuesday (3) is the new day for bottles and cans."}
   ]},
  {instr: "問題４　つぎの（１）と（２）の文章を読んで、質問に答えなさい。答えは、１・２・３・４から最もよいものを一つえらびなさい。",
   en: "Short texts. Read text (2) and answer the question.",
@@ -638,7 +638,7 @@ JLAB.mocks.push({
        "q": "あした 友だちが 来るので、きのう へやを そうじして （　　）。",
        "options": ["いきました", "みせました", "ありました", "おきました"],
        "ok": 3,
-       "why": "～て おく is doing something in advance to get ready: \"A friend is coming tomorrow, so I cleaned the room yesterday (in advance).\" ～て ありました describes a state and doesn't fit well with へやを and a time like きのう in a sentence about what I did. ～て いきました and ～て みせました (\"showed\") don't fit getting ready."
+       "why": "～て おく is doing something in advance to get ready: \"A friend is coming tomorrow, so I cleaned the room yesterday (in advance).\" ～て ありました describes a state and doesn't sit well with へやを and a time like きのう in a sentence about what I did. ～て いきました and ～て みせました (\"showed\") don't fit getting ready."
       },
       {
        "id": "n4a-g06",
@@ -1048,7 +1048,7 @@ JLAB.mocks.push({
        "q": "妹は 6さいですが、まだ 自転車に （　　）。今、れんしゅうして います。",
        "options": ["のれません", "のらせません", "のられません", "のりましょう"],
        "ok": 0,
-       "why": "She is practising, so she can't ride a bike yet: the potential form のれません (のる → のれる). のらせません is causative (\"doesn't make someone ride\"), and のられません is the passive form, which doesn't fit 妹は … 自転車に. のりましょう (\"let's ride\") doesn't fit まだ or the sentence about her."
+       "why": "She is practicing, so she can't ride a bike yet: the potential form のれません (のる → のれる). のらせません is causative (\"doesn't make someone ride\"), and のられません is the passive form, which doesn't fit 妹は … 自転車に. のりましょう (\"let's ride\") doesn't fit まだ or the sentence about her."
       },
       {
        "id": "n4b-g07",
@@ -1089,7 +1089,7 @@ JLAB.mocks.push({
        "q": "子どもの とき、母に ＿＿ ＿＿ ★ ＿＿ いました。",
        "options": ["毎日", "れんしゅう", "ピアノを", "させられて"],
        "ok": 1,
-       "why": "The sentence is 子どもの とき、母に 毎日 ピアノを れんしゅう させられて いました (\"As a child, my mother made me practise the piano every day\"). The causative-passive れんしゅう させられる shows I had to do it. 毎日 and ピアノを can change places, but れんしゅう is always in the third slot, the ★."
+       "why": "The sentence is 子どもの とき、母に 毎日 ピアノを れんしゅう させられて いました (\"As a child, my mother made me practice the piano every day\"). The causative-passive れんしゅう させられる shows I had to do it. 毎日 and ピアノを can change places, but れんしゅう is always in the third slot, the ★."
       }
      ]
     },
@@ -1131,7 +1131,7 @@ JLAB.mocks.push({
        "q": "来週、ごみは、いつ出しますか。",
        "options": ["月曜日と木曜日の朝８時まで", "火曜日と金曜日の夜", "火曜日と金曜日の朝８時まで", "月曜日と金曜日の朝８時から"],
        "ok": 2,
-       "why": "From next week (来週の月曜日から) rubbish day changes to Tuesday and Friday (火曜日と金曜日になります), and it must be out by 8 a.m. (朝８時までに出してください). Monday and Thursday are the old days, and the notice asks people not to put rubbish out the night before (夜は出さないでください)."
+       "why": "From next week (来週の月曜日から) garbage day changes to Tuesday and Friday (火曜日と金曜日になります), and it must be out by 8 a.m. (朝８時までに出してください). Monday and Thursday are the old days, and the notice asks people not to put garbage out the night before (夜は出さないでください)."
       }
      ]
     },
@@ -1213,7 +1213,7 @@ sections:[
   {id:"n5a-v05", q:"まいばん ラジオを __聞きます__。", options:["かきます","ひきます","ききます","きします"], ok:2,
    why:"聞きます (listen) is ききます: you listen to the radio. 「かきます」 is 書きます (write) and 「ひきます」 is “play (an instrument)”; neither is the reading of 聞. 「きします」 is not a word."},
   {id:"n5a-v06", q:"あの __白い__ くるまは 先生のです。", options:["しろい","くろい","あおい","あかい"], ok:0,
-   why:"白い is しろい (white). 「くろい」 (black), 「あおい」 (blue) and 「あかい」 (red) are other colour words, but none of them is written with 白."}
+   why:"白い is しろい (white). 「くろい」 (black), 「あおい」 (blue) and 「あかい」 (red) are other color words, but none of them is written with 白."}
  ]},
  {instr:"もんだい２　＿＿＿の ことばは どう かきますか。１・２・３・４から いちばん いい ものを ひとつ えらんで ください。",
   en:"How is the underlined word written? Choose the best answer from 1, 2, 3 and 4.",

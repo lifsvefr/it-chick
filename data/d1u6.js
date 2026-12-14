@@ -138,7 +138,7 @@ ICA.addUnit({
     {id:"d1u6-l1-x3", after:3, type:"match", q:"Match each job to a sensible starting size for its body text.", pairs:[
       ["A printed report","10–12 pt","Butterick’s range for print body text."],
       ["A website","16 px or more","16 px is the usual browser default."],
-      ["An iPhone app at the default setting","17 pt","Apple’s default body size."],
+      ["An iPhone app at the default setting","17 pt","This is Apple’s default body size."],
       ["A slide read across a room","Much bigger than any of these","The reading distance is several meters."]
     ]},
     {id:"d1u6-l1-x4", after:5, type:"number", q:"A notice is comfortable to read at 50 cm. It will be put on a wall where people read it from 5 meters. How many times taller must its letters be to look the same size?", answer:10, tol:0, unit:"times", why:"5 meters is 500 cm, and 500 ÷ 50 = 10. Ten times farther needs letters ten times taller.", wrongs:[{v:5, tol:0, why:"You compared 5 meters with 1 meter. The comfortable distance is 50 cm, so convert 5 m to 500 cm first."},{v:100, tol:0, why:"Height grows with distance, not with distance squared: 10 times farther needs 10 times taller."}]},
@@ -578,10 +578,10 @@ ICA.addUnit({
     {id:"d1u6-l3-x7", after:6, type:"number", q:"Using the rough rule from this lesson (average character ≈ half the font size), how wide should a column of 18 px text be for about 60 characters per line?", answer:540, tol:20, unit:"px", why:"Half of 18 is 9 px per character, and 60 × 9 = 540 px.", wrongs:[{v:1080, tol:20, why:"You used the full font size per character. The rough rule is about half: 9 px."},{v:270, tol:20, why:"You halved twice. 60 characters × 9 px = 540 px."}]},
     {id:"d1u6-l3-x8", after:9, type:"sort", q:"Is each layout likely to give a comfortable measure for body text?", buckets:["Comfortable","Too long or too short"], items:[
       {t:"An A4 page with body text at 10.5 pt in one column across the full width", b:1, why:"That is about 95 characters or more."},
-      {t:"An A4 page with two columns of 10.5 pt body text", b:0, why:"About 45 characters per column."},
-      {t:"A website that limits its text column to about 520 px at 16 px", b:0, why:"About 65 characters."},
-      {t:"A text column 120 px wide beside a picture, at 16 px", b:1, why:"About 15 characters: far too short."},
-      {t:"A novel page with about 60 characters per line", b:0, why:"Inside the range."}
+      {t:"An A4 page with two columns of 10.5 pt body text", b:0, why:"It gives about 45 characters per column."},
+      {t:"A website that limits its text column to about 520 px at 16 px", b:0, why:"It gives about 65 characters per line."},
+      {t:"A text column 120 px wide beside a picture, at 16 px", b:1, why:"It gives about 15 characters per line, which is far too short."},
+      {t:"A novel page with about 60 characters per line", b:0, why:"That is inside the comfortable range."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1038,8 +1038,8 @@ ICA.addUnit({
     {id:"d1u6-l6-x2", after:1, type:"match", q:"Match each part of an article to its job.", pairs:[
       ["Kicker","Names the section or topic above the headline","Often small tracked capitals."],
       ["Standfirst","Sums up the story in a sentence or two","Also called a deck or dek."],
-      ["Byline","Says who wrote it","Usually small."],
-      ["Subheading","Breaks the body into parts","Bold, with space above."]
+      ["Byline","Says who wrote it","It is usually small."],
+      ["Subheading","Breaks the body into parts","It is bold, with space above it."]
     ]},
     {id:"d1u6-l6-x3", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="100" height="8"/><rect class="d-inkf" x="20" y="32" width="110" height="7"/><rect class="d-inkf" x="20" y="45" width="90" height="7"/><rect class="d-softf" x="20" y="60" width="128" height="6"/><rect class="d-softf" x="20" y="72" width="128" height="6"/><rect class="d-panel" x="180" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="16" width="128" height="16"/><rect class="d-softf" x="190" y="40" width="110" height="7"/><rect class="d-softf" x="190" y="58" width="128" height="4"/><rect class="d-softf" x="190" y="66" width="128" height="4"/><rect class="d-softf" x="190" y="74" width="90" height="4"/><text x="85" y="124" text-anchor="middle" font-weight="bold">B</text><text x="255" y="124" text-anchor="middle" font-weight="bold">A</text></svg>', alt:"Two page sketches. B has three dark lines of almost the same size at the top, then body lines. A has one big heavy headline, a medium gray summary line and small body text.", q:"Which page shows the clearer hierarchy?", options:[
       {t:"A", ok:true, why:"Each level is clearly different: big, medium, small."},
@@ -1056,11 +1056,11 @@ ICA.addUnit({
       {t:"B", ok:true, why:"Less space below ties the heading to its text."}
     ]},
     {id:"d1u6-l6-x6", after:5, type:"order", q:"Put these parts of a typical article in order from most to least prominent.", items:[
-      {t:"Headline", why:"The biggest, boldest text."},
-      {t:"Standfirst", why:"Smaller than the headline, bigger or more striking than the body."},
+      {t:"Headline", why:"It is the biggest, boldest text."},
+      {t:"Standfirst", why:"It is smaller than the headline, but bigger or more striking than the body."},
       {t:"Subheading", why:"Bold, but close to body size."},
-      {t:"Body text", why:"Comfortable, regular."},
-      {t:"Caption", why:"Small and often lighter."}
+      {t:"Body text", why:"It is set at a comfortable, regular size."},
+      {t:"Caption", why:"It is small and often lighter."}
     ]},
     {id:"d1u6-l6-x7", after:8, type:"mcq", q:"An app screen needs a title, item names, item details and a button, but only three text sizes fit well. How can the designer still show four levels?", options:[
       {t:"Use weight and color, such as bold names and gray details", ok:true, why:"Weight, color and space add levels without new sizes."},
@@ -1188,12 +1188,12 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u6-l7-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: a café price list",
        prompt:"Make an A4 price list for a community café. Use the right dashes and quotation marks, set the prices so they line up, and write the opening hours clearly. Then save.",
-       text:"**A café price list.**\n\nThe Corner Café is run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, choose **EB Garamond** and tick **Italic**. It is the only typeface in the lab with a true italic.",
+       text:"**A café price list.**\n\nThe Corner Café is run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, choose **EB Garamond** and check **Italic**. It is the only typeface in the lab with a true italic.",
        rubric:["Item names and prices line up row by row","The prices are flush right, so the decimal points line up","The hours use en dashes for both ranges","The quote has curly quotation marks, a curly apostrophe and an em dash","Every price is written in the same format","I saved my price list"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Title: “The Corner Café”, 36 pt, bold.\nTwo groups with small labels in tracked capitals: DRINKS and FOOD.\nItem names: 14 pt Open Sans, flush left, line height 1.8, in a block 300 pt wide.\nPrices: 14 pt Red Hat Mono, flush right, same line height, in a block ending at the right margin: $2.50, $1.80, $2.90, $3.20 / $4.50, $3.75, $2.20, $12.00.\nHours: “Monday–Friday, 8 a.m.–3 p.m.”\nAt the bottom, in EB Garamond 16 pt with **Italic** ticked: “It’s not about the coffee — it’s about the company.”\nUnder it, in 11 pt Open Sans, not italic: “A regular customer”.", label:"Model answer to Your turn 2"},
+      {ex:"Title: “The Corner Café”, 36 pt, bold.\nTwo groups with small labels in tracked capitals: DRINKS and FOOD.\nItem names: 14 pt Open Sans, flush left, line height 1.8, in a block 300 pt wide.\nPrices: 14 pt Red Hat Mono, flush right, same line height, in a block ending at the right margin: $2.50, $1.80, $2.90, $3.20 / $4.50, $3.75, $2.20, $12.00.\nHours: “Monday–Friday, 8 a.m.–3 p.m.”\nAt the bottom, in EB Garamond 16 pt with **Italic** checked: “It’s not about the coffee — it’s about the company.”\nUnder it, in 11 pt Open Sans, not italic: “A regular customer”.", label:"Model answer to Your turn 2"},
       "Because the two blocks have the same size and line height, each price stays on the same line as its item. Flush right with equal-width digits makes the decimal points line up, even for $12.00. If your rows drifted apart, check that both blocks have exactly the same size and line height."
     ]},
     {h:"A recipe card", body:[
@@ -1225,12 +1225,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u6-l7-x1", after:1, type:"match", q:"Match each mark to its use.", pairs:[
-      ["Hyphen","Joins words, as in “well-known”","The shortest mark."],
+      ["Hyphen","Joins words, as in “well-known”","It is the shortest mark."],
       ["En dash","Ranges, as in “pages 10–14”","It means “to”."],
-      ["Em dash","A strong break in a sentence","The longest dash."],
-      ["Minus sign","Math, as in “−5 °C”","A separate mark from the hyphen."]
+      ["Em dash","A strong break in a sentence","It is the longest dash."],
+      ["Minus sign","Math, as in “−5 °C”","It is a separate mark from the hyphen."]
     ]},
-    {id:"d1u6-l7-x2", after:2, type:"spot", q:"Tap the marks that are wrong in this printed sign.", ask:"wrong mark", parts:["Open ", {t:"Mon-Fri", flag:true, why:"A range needs an en dash: Mon–Fri."}, ", ", {t:"2–4", flag:false, why:"An en dash in a time range: correct."}, " p.m. · ", {t:"‘90s", flag:true, why:"The apostrophe stands for missing digits, so it takes the closing shape: ’90s."}, " music night · ", {t:"\"Free\"", flag:true, why:"Straight typewriter quotes: printed text needs curly ones, “Free”."}, " entry · ", {t:"Kofi’s", flag:false, why:"A curly apostrophe: correct."}, " band"]},
+    {id:"d1u6-l7-x2", after:2, type:"spot", q:"Tap the marks that are wrong in this printed sign.", ask:"wrong mark", parts:["Open ", {t:"Mon-Fri", flag:true, why:"A range needs an en dash: Mon–Fri."}, ", ", {t:"2–4", flag:false, why:"An en dash in a time range is correct."}, " p.m. · ", {t:"‘90s", flag:true, why:"The apostrophe stands for missing digits, so it takes the closing shape: ’90s."}, " music night · ", {t:"\"Free\"", flag:true, why:"Straight typewriter quotes: printed text needs curly ones, “Free”."}, " entry · ", {t:"Kofi’s", flag:false, why:"A curly apostrophe is correct."}, " band"]},
     {id:"d1u6-l7-x3", after:2, type:"mcq", q:"A bilingual menu quotes a French chef inside an English design. Which quotation marks suit the French quote?", options:[
       {t:"« »", ok:true, why:"French uses guillemets, with small spaces inside."},
       {t:"„ “", why:"These are German quotation marks."},
@@ -1262,9 +1262,9 @@ ICA.addUnit({
     ]},
     {id:"d1u6-l7-x8", after:8, type:"mcq", q:"A poster for an international conference gives the date as 07/08/2027. What is the clearest fix?", options:[
       {t:"Write the month as a word: 7 August 2027 or July 8, 2027", ok:true, why:"A month name can’t be misread in any country."},
-      {t:"Use 07.08.27", why:"Still ambiguous: day first or month first?"},
+      {t:"Use 07.08.27", why:"It is still ambiguous: is the day first or the month first?"},
       {t:"Use a bigger and bolder font for the date so that nobody misreads it", why:"Size doesn’t fix the ambiguity."},
-      {t:"Add a hyphen: 07-08-2027", why:"Still ambiguous."}
+      {t:"Add a hyphen: 07-08-2027", why:"It is still ambiguous, because readers can’t tell the day from the month."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
@@ -1398,7 +1398,7 @@ ICA.addUnit({
       {t:"B", ok:true, why:"The box grows and the label wraps, so nothing is lost."}
     ]},
     {id:"d1u6-l8-x3", after:2, type:"match", q:"Match each term to its description.", pairs:[
-      ["System font","Already on the device, loads instantly","For example San Francisco, Roboto or Segoe UI."],
+      ["System font","Already on the device, loads instantly","Examples are San Francisco, Roboto and Segoe UI."],
       ["Web font","Downloaded with a page","Adds loading time."],
       ["Font stack","A list of fonts to try in order","The browser uses the first one available."],
       ["Variable font","Many weights in one file","Can save downloads."]
@@ -1424,7 +1424,7 @@ ICA.addUnit({
     {id:"d1u6-l8-x7", after:6, type:"sort", q:"Phone or wide screen: where does each setting belong?", buckets:["Phone","Wide screen"], items:[
       {t:"A type scale ratio of about 1.2", b:0, why:"Smaller jumps keep headings from taking over a narrow screen."},
       {t:"A text column limited to about 65 characters", b:1, why:"Wide windows need a limit."},
-      {t:"About 38 characters per line at 17 px", b:0, why:"Normal for a narrow screen."},
+      {t:"About 38 characters per line at 17 px", b:0, why:"That is normal for a narrow screen."},
       {t:"A ratio of 1.333 for a dramatic title", b:1, why:"There is room for bigger headings."}
     ]},
     {id:"d1u6-l8-x8", after:8, type:"mcq", q:"A designer’s article page looks perfect on her own laptop at its normal size. What is the most useful next test?", options:[
@@ -1566,7 +1566,7 @@ ICA.addUnit({
     {id:"d1u6-l9-x2", after:5, type:"sort", q:"Arabic or Hebrew? Sort each fact.", buckets:["Arabic","Hebrew","Both"], items:[
       {t:"Most letters join and change shape by position", b:0, why:"Arabic letters connect; Hebrew letters don’t."},
       {t:"22 letters, five with a special end-of-word form", b:1, why:"That describes the Hebrew alphabet."},
-      {t:"Written from right to left, with no capital letters", b:2, why:"True of both scripts."},
+      {t:"Written from right to left, with no capital letters", b:2, why:"This is true of both scripts."},
       {t:"Lines are stretched with longer joining strokes (kashida)", b:0, why:"Kashida needs joined letters."},
       {t:"Numbers inside the text run from left to right", b:2, why:"In both, numbers keep left-to-right order."}
     ]},
@@ -1733,7 +1733,7 @@ ICA.addUnit({
       {t:"A line may start with any character, including a period", why:"Line-breaking rules stop lines from starting with marks like 。"}
     ]},
     {id:"d1u6-l9-x5", after:2, type:"match", q:"Match each term to its meaning.", pairs:[
-      ["Vertical writing","Columns from top to bottom, usually right to left","Used in Japanese novels and many books in Taiwan."],
+      ["Vertical writing","Columns from top to bottom, usually right to left","It is used in Japanese novels and many books in Taiwan."],
       ["Ruby","Small text beside characters showing how to read them","Above in horizontal text, to the right in vertical text."],
       ["Furigana","Ruby written in Japanese kana","Helps children and learners."],
       ["Kinsoku","Japanese rules about where a line may not break","For example, no 。 at the start of a line."]
@@ -1903,7 +1903,7 @@ ICA.addUnit({
       ["1.4.4 Resize Text","Text can be made 200% bigger without losing content","Readers enlarge text with their browser or device."],
       ["1.4.5 Images of Text","Use real text, not pictures of text","Logos are an exception."],
       ["1.4.10 Reflow","Content works at 320 px wide without scrolling sideways","Lines wrap instead of running off."],
-      ["1.4.12 Text Spacing","Nothing breaks when readers increase spacing","Line, paragraph, letter and word spacing."]
+      ["1.4.12 Text Spacing","Nothing breaks when readers increase spacing","It covers line, paragraph, letter and word spacing."]
     ]},
     {id:"d1u6-l10-x2", after:1, type:"number", q:"Body text is 18 px. Under WCAG 1.4.12, a reader may set the space after paragraphs to at least how many pixels?", answer:36, tol:0, unit:"px", why:"Paragraph spacing is at least 2 times the font size: 18 × 2 = 36 px.", wrongs:[{v:27, tol:0, why:"That is 1.5 times, the value for line height."},{v:2.16, tol:0.01, why:"That is 0.12 times, the value for letter spacing."}]},
     {id:"d1u6-l10-x3", after:1, type:"mcq", q:"What does WCAG 1.4.12 Text Spacing require of a designer?", options:[
@@ -1925,10 +1925,10 @@ ICA.addUnit({
       {t:"Capitals are always smaller", why:"Capitals are taller than lowercase letters."}
     ]},
     {id:"d1u6-l10-x6", after:3, type:"sort", q:"Does each choice help most readers, or make reading harder?", buckets:["Helps","Makes it harder"], items:[
-      {t:"Body text flush left", b:0, why:"A straight starting edge."},
+      {t:"Body text flush left", b:0, why:"It gives a straight starting edge."},
       {t:"A long warning in capitals and underlined", b:1, why:"Capitals and underlines slow reading."},
       {t:"Line spacing of about 1.5", b:0, why:"Recommended by WCAG AAA and the BDA."},
-      {t:"Justified text in narrow columns", b:1, why:"Uneven gaps and rivers."},
+      {t:"Justified text in narrow columns", b:1, why:"It causes uneven gaps and rivers."},
       {t:"Bold for emphasis", b:0, why:"Bold stands out without crowding letters."},
       {t:"Links shown by color alone", b:1, why:"Some readers can’t see the color difference."}
     ]},
@@ -1993,7 +1993,7 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** ticked, line height 1.3. (EB Garamond is the only typeface in the lab with a true italic; with another typeface, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** ticked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
+      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** checked, line height 1.3. (EB Garamond is the only typeface in the lab with a true italic; with another typeface, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** checked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
       "The model uses a serif for reading and a sans serif for small labels: a common pairing from Unit 5. Your plan can be very different and just as good. Check that every number has a reason you can explain."
     ]},
     {h:"Fix a weak type plan", body:[
@@ -2092,13 +2092,13 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and tick **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old shop on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, choose **EB Garamond** and check **Italic**; it is the only typeface here with a true italic. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-panel" x="70" y="8" width="200" height="232" stroke-width="2"/><rect class="d-rose" x="84" y="20" width="50" height="5" stroke-width="1"/><rect class="d-inkf" x="84" y="30" width="172" height="13"/><rect class="d-inkf" x="84" y="47" width="110" height="13"/><rect class="d-softf" x="84" y="68" width="130" height="6"/><rect class="d-softf" x="84" y="78" width="100" height="6"/><rect class="d-soft" x="84" y="92" width="50" height="4" stroke-width="1"/><path class="d-ink" d="M84 102 H256" stroke-width="1"/><g><rect class="d-softf" x="84" y="112" width="80" height="3"/><rect class="d-softf" x="84" y="118" width="80" height="3"/><rect class="d-softf" x="84" y="124" width="80" height="3"/><rect class="d-softf" x="84" y="130" width="60" height="3"/><rect class="d-softf" x="84" y="142" width="80" height="3"/><rect class="d-softf" x="84" y="148" width="80" height="3"/><rect class="d-softf" x="84" y="154" width="80" height="3"/><rect class="d-softf" x="84" y="160" width="70" height="3"/><rect class="d-softf" x="84" y="172" width="80" height="3"/><rect class="d-softf" x="84" y="178" width="80" height="3"/><rect class="d-softf" x="84" y="184" width="80" height="3"/><rect class="d-softf" x="84" y="190" width="50" height="3"/></g><g><rect class="d-softf" x="176" y="112" width="80" height="3"/><rect class="d-softf" x="176" y="118" width="80" height="3"/><rect class="d-softf" x="176" y="124" width="72" height="3"/><rect class="d-inkf" x="176" y="136" width="80" height="6"/><rect class="d-inkf" x="176" y="146" width="64" height="6"/><rect class="d-softf" x="176" y="160" width="80" height="3"/><rect class="d-softf" x="176" y="166" width="80" height="3"/><rect class="d-softf" x="176" y="172" width="54" height="3"/><rect class="d-gold" x="176" y="186" width="80" height="40" stroke-width="1"/></g><text class="s" x="20" y="27">kicker</text><text class="s" x="20" y="48">headline</text><text class="s" x="14" y="78">standfirst</text><text class="s" x="20" y="96">byline</text><text class="s" x="20" y="160">body</text><text class="s" x="276" y="146">pull</text><text class="s" x="276" y="160">quote</text><text class="s" x="276" y="206">info</text><text class="s" x="276" y="220">box</text></svg>', alt:"A sketch of the model article page. At the top: a small colored kicker, a two-line headline, a two-line standfirst and a short byline, then a thin rule. Below, two columns of body text, with a blank line between paragraphs. In the right column, a two-line pull quote in larger dark type, then more body text, then an information box with a tinted background at the bottom.", cap:"The model page for Your turn 1, as a sketch."},
-      {ex:"Margins: 36 pt, the grid’s margins.\nTop: “NEIGHBORHOOD” kicker, then the headline on two lines across the full width, then the standfirst in EB Garamond italic across about two thirds of the width, then the byline.\nA thin rule under the byline.\nBody: two columns of about 255 pt (three grid columns each) with a 12 pt gutter, EB Garamond 11.5 pt, line height 1.4, flush left, a blank line between paragraphs.\nPull quote: between the third and fourth paragraphs, in the right column, EB Garamond 18 pt with Italic ticked.\nInformation box: at the bottom of the right column, Inter 9.5 pt on a pale tint box sent behind the text, “Tuesday–Saturday” and “$0–$20” with en dashes.\nPicture: none; the pull quote gives the page its second point of interest.", label:"Model answer to Your turn 1"},
+      {ex:"Margins: 36 pt, the grid’s margins.\nTop: “NEIGHBORHOOD” kicker, then the headline on two lines across the full width, then the standfirst in EB Garamond italic across about two thirds of the width, then the byline.\nA thin rule under the byline.\nBody: two columns of about 255 pt (three grid columns each) with a 12 pt gutter, EB Garamond 11.5 pt, line height 1.4, flush left, a blank line between paragraphs.\nPull quote: between the third and fourth paragraphs, in the right column, EB Garamond 18 pt with Italic checked.\nInformation box: at the bottom of the right column, Inter 9.5 pt on a pale tint box sent behind the text, “Tuesday–Saturday” and “$0–$20” with en dashes.\nPicture: none; the pull quote gives the page its second point of interest.", label:"Model answer to Your turn 1"},
       "Every number in the model comes from the plan. The two columns keep the measure at about 55 characters, the scale gives clear steps, and the small marks are right. Your page can look very different and be just as strong. Check it against the rubric and the checklist at the start of lesson 13."
     ]},
     {h:"Test and compare", body:[
@@ -2157,7 +2157,7 @@ ICA.addUnit({
       {t:"Center the text so that it looks tidier", why:"Centering long text makes it harder to read."},
       {t:"Justify it to fill the page", why:"Justifying long lines doesn’t fix their length."}
     ]},
-    {id:"d1u6-l11-x7", after:1, type:"spot", q:"Tap the details that are set wrongly in this information box.", ask:"set wrongly", parts:["Open ", {t:"Tuesday-Saturday", flag:true, why:"A range needs an en dash: Tuesday–Saturday."}, ", ", {t:"10 a.m.", flag:false, why:"Fine."}, " to 6 p.m. · Membership ", {t:"$0–$20", flag:false, why:"An en dash in a range: correct."}, " a year · Ask about our ", {t:"kids'", flag:true, why:"A straight apostrophe: printed text needs the curly one, kids’."}, " classes"]},
+    {id:"d1u6-l11-x7", after:1, type:"spot", q:"Tap the details that are set wrongly in this information box.", ask:"set wrongly", parts:["Open ", {t:"Tuesday-Saturday", flag:true, why:"A range needs an en dash: Tuesday–Saturday."}, ", ", {t:"10 a.m.", flag:false, why:"This is set correctly."}, " to 6 p.m. · Membership ", {t:"$0–$20", flag:false, why:"An en dash in a range is correct."}, " a year · Ask about our ", {t:"kids'", flag:true, why:"A straight apostrophe: printed text needs the curly one, kids’."}, " classes"]},
     {id:"d1u6-l11-x6", after:3, type:"mcq", q:"Which sentence from a before-and-after comparison is a judgment linked to the job?", options:[
       {t:"“In the final version, a neighbor can read to the end without losing her place.”", ok:true, why:"It links what changed to what readers need."},
       {t:"“I like the serif more, because serifs have always been my favorite kind of type.”", why:"That is taste without a reason linked to the job."},
@@ -2735,7 +2735,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 5 ---- */
    {id:"d1u6-q25", lesson:"d1u6-l5", level:1, q:"What is the “rag” of a paragraph?", options:[
-     {t:"Its uneven edge", ok:true, why:"For flush left text, the right edge."},
+     {t:"Its uneven edge", ok:true, why:"For flush left text, the rag is the right edge."},
      {t:"Its first line", why:"That is just the first line."},
      {t:"The gap between paragraphs", why:"That is paragraph spacing."},
      {t:"A white path of gaps running down justified text", why:"That is a river."}
@@ -2752,7 +2752,7 @@ ICA.addUnit({
      {t:"Capitals, centered titles and a serif typeface", why:"None of these fix stretched word spaces."},
      {t:"Tight leading, bold text and underlines", why:"None of these affect word gaps."}
    ]},
-   {id:"d1u6-q28", lesson:"d1u6-l5", level:3, q:"A one-page flyer for a lost cat has six short lines: “LOST CAT / Grey and white / Answers to Miso / Last seen on Oak Lane / Please call / 555 0118”. Which alignment is reasonable?", options:[
+   {id:"d1u6-q28", lesson:"d1u6-l5", level:3, q:"A one-page flyer for a lost cat has six short lines: “LOST CAT / Gray and white / Answers to Miso / Last seen on Oak Lane / Please call / 555 0118”. Which alignment is reasonable?", options:[
      {t:"Centered, because the lines are short and few", ok:true, why:"Centering suits short texts like this."},
      {t:"Justified, so the edges are straight", why:"Short lines would stretch badly."},
      {t:"Flush right, because it looks unusual", why:"Unusual isn’t a reason here."},
@@ -2772,7 +2772,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 6 ---- */
    {id:"d1u6-q31", lesson:"d1u6-l6", level:1, q:"What is a standfirst?", options:[
-     {t:"A short summary under a headline", ok:true, why:"Also called a deck or dek."},
+     {t:"A short summary under a headline", ok:true, why:"It is also called a deck or dek."},
      {t:"The name of the writer", why:"That is the byline."},
      {t:"A small label above the headline", why:"That is the kicker."},
      {t:"The first paragraph of the body text, set in the same style as the rest of it", why:"The standfirst is set apart from the body."}
@@ -2802,7 +2802,7 @@ ICA.addUnit({
      {t:"It is a mistake", why:"It is a common, sensible choice."}
    ]},
    {id:"d1u6-q36", lesson:"d1u6-l6", level:2, fig:'<svg viewBox="0 0 340 130"><rect class="d-panel" x="10" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-rose" x="20" y="18" width="40" height="5" stroke-width="1"/><rect class="d-inkf" x="20" y="28" width="128" height="14"/><rect class="d-softf" x="20" y="50" width="110" height="7"/><rect class="d-softf" x="20" y="68" width="128" height="4"/><rect class="d-softf" x="20" y="76" width="128" height="4"/><rect class="d-softf" x="20" y="84" width="90" height="4"/><rect class="d-panel" x="180" y="8" width="150" height="96" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="128" height="8"/><rect class="d-inkf" x="190" y="32" width="110" height="8"/><rect class="d-inkf" x="190" y="46" width="70" height="8"/><rect class="d-inkf" x="190" y="60" width="128" height="8"/><rect class="d-inkf" x="190" y="74" width="100" height="8"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two page sketches. A has a small colored kicker, a big heavy headline, a medium gray standfirst and small body text. B has five lines that are all the same size and all bold.", q:"Which page lets readers see at once what to read first?", options:[
-     {t:"A", ok:true, why:"Clear steps: kicker, headline, standfirst, body."},
+     {t:"A", ok:true, why:"It has clear steps: kicker, headline, standfirst and body."},
      {t:"B", why:"Everything is bold and the same size, so nothing leads."},
      {t:"Both", why:"B has no levels."},
      {t:"Neither", why:"A has a clear order."}
@@ -2928,7 +2928,7 @@ ICA.addUnit({
      {t:"Lengthening the joining strokes between Arabic letters", ok:true, why:"It stretches a line without breaking the joins."},
      {t:"The Arabic name for capital letters", why:"Arabic has no capital letters."},
      {t:"A style of Arabic writing used for Urdu", why:"That is Nastaliq."},
-     {t:"Extra space added between Arabic letters", why:"That is tracking, which breaks the joins."}
+     {t:"Extra space added between the letters of an Arabic word", why:"That is tracking, which breaks the joins."}
    ]},
    {id:"d1u6-q69", lesson:"d1u6-l9", level:2, q:"A video app is redesigned for Arabic readers. Which change is a mistake?", options:[
      {t:"Flipping the play button so that it points left", ok:true, why:"Media icons such as play aren’t mirrored."},
@@ -3000,7 +3000,7 @@ ICA.addUnit({
    ]},
    {id:"d1u6-q62", lesson:"d1u6-l14", level:2, q:"A final article page doesn’t fit on one page. What is the best first fix?", options:[
      {t:"Cut words or use columns, rather than shrinking the text", ok:true, why:"Shrinking hurts every reader."},
-     {t:"Reduce the body to 7 pt", why:"Far too small for body text."},
+     {t:"Reduce the body to 7 pt", why:"That is far too small for body text."},
      {t:"Reduce the line height to 1.0", why:"That crowds the lines."},
      {t:"Remove all the space between paragraphs and all the margins around the page", why:"The page becomes a crowded block."}
    ]},
@@ -3024,7 +3024,7 @@ ICA.addUnit({
    ]},
    {id:"d1u6-q66", lesson:"d1u6-l14", level:2, fig:'<svg viewBox="0 0 340 140"><rect class="d-panel" x="10" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="70" height="8"/><rect class="d-softf" x="20" y="34" width="132" height="3"/><rect class="d-softf" x="20" y="40" width="132" height="3"/><rect class="d-softf" x="20" y="46" width="132" height="3"/><rect class="d-softf" x="20" y="52" width="132" height="3"/><rect class="d-softf" x="20" y="58" width="132" height="3"/><rect class="d-softf" x="20" y="64" width="132" height="3"/><rect class="d-panel" x="180" y="8" width="150" height="104" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="130" height="12"/><rect class="d-softf" x="190" y="36" width="96" height="6"/><rect class="d-softf" x="190" y="52" width="62" height="3"/><rect class="d-softf" x="190" y="58" width="62" height="3"/><rect class="d-softf" x="190" y="64" width="62" height="3"/><rect class="d-softf" x="190" y="70" width="50" height="3"/><rect class="d-softf" x="258" y="52" width="62" height="3"/><rect class="d-softf" x="258" y="58" width="62" height="3"/><rect class="d-softf" x="258" y="64" width="48" height="3"/><text x="85" y="132" text-anchor="middle" font-weight="bold">A</text><text x="255" y="132" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two article pages. A has a small headline and tight lines of text across the whole page. B has a large headline, a medium standfirst and two columns of body text.", q:"Which page is more likely to be the final version from this unit?", options:[
      {t:"A", why:"A small headline and long, tight lines across the page."},
-     {t:"B", ok:true, why:"Clear hierarchy and a comfortable measure in two columns."},
+     {t:"B", ok:true, why:"It has a clear hierarchy and a comfortable measure in two columns."},
      {t:"Both are equally strong", why:"A breaks several guidelines."},
      {t:"Neither", why:"B follows the unit’s guidelines."}
    ]},

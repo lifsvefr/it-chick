@@ -358,7 +358,7 @@ ICA.addUnit({
               "Write three sentences with ～ために about real goals, two with a verb and one with a noun + のために.",
               "Write three sentences with ～ように: one with a potential form, one with a verb like 分かる or [間]{ま}に[合]{あ}う, and one with a ない-form.",
               "Model: 日本で[働]{はたら}くために、日本語を勉強しています。家族のために、[料理]{りょうり}を[習]{なら}っています。漢字が読めるように、毎日[練習]{れんしゅう}しています。[忘]{わす}れないように、スマホにメモします。",
-              "Check yours: ために follows a verb you choose to do, or a noun + の · ように follows a potential form, a ない-form or a verb that happens to you · the same person does both halves with ために · a comma comes after ために or ように."
+              "Check yours. ために follows a verb you choose to do, or a noun + の. ように follows a potential form, a ない-form or a verb that happens to you. With ために, the same person does both halves. A comma comes after ために or ように."
             ],
             write:"〜ために… 〜ように…"
           },
@@ -727,7 +727,7 @@ ICA.addUnit({
               "Write one sentence with ～なくなりました about something you have stopped doing.",
               "Then write three habits you keep up with ～ようにしています, including one with ～ないようにしています.",
               "Model: ひらがなが読めるようになりました。毎朝[散歩]{さんぽ}するようになりました。[夜]{よる}、テレビを見なくなりました。[寝]{ね}る前にコーヒーを飲まないようにしています。",
-              "Check yours: a new ability uses the potential form + ようになる · a stopped habit uses ～なくなる · your own effort uses ～ようにしている · the verb before ように is in the dictionary form or the ない-form."
+              "Check yours. A new ability uses the potential form + ようになる, and a habit that stopped uses ～なくなる. Your own effort uses ～ようにしている. The verb before ように is in the dictionary form or the ない-form."
             ],
             write:"前は…。今は…ようになりました。"
           },
@@ -737,7 +737,7 @@ ICA.addUnit({
               "Look at Japanese notices: a station or library website, a product manual, or the rules page of a gym or shop.",
               "Copy two examples of ～ようにしてください or ～ないようにしてください and translate them.",
               "Model: [貴重品]{きちょうひん}は[置]{お}いていかないようにしてください。 = Please make sure you don’t leave valuables behind.",
-              "Check yours: is it ～ように (do it) or ～ないように (don’t do it)? Who should make the effort?"
+              "Check yours. Is it ～ように (do it) or ～ないように (don’t do it)? Who should make the effort?"
             ],
             write:"〜ようにしてください = Please make sure…"
           }
@@ -901,7 +901,7 @@ ICA.addUnit({
           h:"Checking your rules",
           body:[
             "**A model answer for Your turn 3.** [寝]{ね}る前は、コーヒーを飲まないことにしています。[週末]{しゅうまつ}は、[必]{かなら}ず[両親]{りょうしん}に電話することにしています。うちのアパートでは、ごみは月曜日と木曜日に出すことになっています。",
-            "Check yours: your own rule uses ～ことにしている · a rule made by others uses ～ことになっている · the verb before こと is in the dictionary form or the ない-form · a place takes では (うちのアパートでは).",
+            "Check yours. Your own rule uses ～ことにしている, and a rule made by others uses ～ことになっている. The verb before こと is in the dictionary form or the ない-form. A place takes では (うちのアパートでは).",
             "One more relative to know: with a **noun**, there is no こと. Just put に before する or なる: コーヒーにします (I’ll have coffee), [会議]{かいぎ}は[来週]{らいしゅう}になりました (The meeting has been moved to next week)."
           ]
         },
@@ -1050,7 +1050,7 @@ ICA.addUnit({
               "Write one thing that was decided for you (by work, school, family or the weather) with ～ことになりました.",
               "Add one sentence with つもり about how you will carry out one of your decisions.",
               "Model: [今年]{ことし}は毎日日本語を勉強することにしました。来月から[夜]{よる}も[働]{はたら}くことになりました。[朝]{あさ}、三十分勉強するつもりです。",
-              "Check yours: your own decision uses ことにした · an outside decision uses ことになった · the verb before こと is in the dictionary form or the ない-form · つもり follows the dictionary form too."
+              "Check yours. Your own decision uses ことにした, and an outside decision uses ことになった. The verb before こと is in the dictionary form or the ない-form. つもり follows the dictionary form too."
             ],
             write:"～ことにしました… ～ことになりました… ～つもりです…"
           },
@@ -1059,7 +1059,7 @@ ICA.addUnit({
             how:[
               "Write two more personal rules with ～ことにしています.",
               "Write two rules or arrangements at your home, workplace, school or a place you know, with ～ことになっています.",
-              "Check yours: each sentence says whose rule it is by its ending · a place takes では."
+              "Check yours. Each sentence shows by its ending whose rule it is. A place takes では."
             ],
             write:"～ことにしています… ～では～ことになっています…"
           }
@@ -1241,7 +1241,7 @@ ICA.addUnit({
           id:"e3u9-l2-x4",
           after:1,
           type:"mcq",
-          q:"Your friend phones just as you are putting your shoes on to go out. She asks if you are at home. You say: 「うん、でも今ちょうど（　）。」",
+          q:"Your friend calls just as you are putting your shoes on to go out. She asks if you are at home. You say: 「うん、でも今ちょうど（　）。」",
           options:[
             {t:"出かけるところ", ok:true, why:"Dictionary form + ところ: you are just about to go out."},
             {t:"出かけたところ", why:"～たところ means you have just gone out. You are still at home."},
@@ -1389,7 +1389,7 @@ ICA.addUnit({
             how:[
               "Imagine a friend messages you at three times today. Write your reply each time with ところ: これから～ところ、今～ているところ、ちょうど～たところ.",
               "Model: これから出かけるところ！ / 今、[洗濯]{せんたく}しているところ。 / ちょうど家に着いたところだよ。",
-              "Check yours: about to = dictionary form · in the middle = ～ている · just did = ～た · the sentence ends in ところ (+ だ, です or だよ)."
+              "Check yours. “About to” uses the dictionary form, “in the middle” uses ～ている, and “just did” uses ～た. Each sentence ends in ところ (+ だ, です or だよ)."
             ],
             write:"これから～ところ… 今～ているところ… ちょうど～たところ…"
           },
@@ -1399,7 +1399,7 @@ ICA.addUnit({
               "Write one sentence with ～たばかりなので and one with ～たばかりなのに about your own life.",
               "Write one near miss with もう少しで～ところでした.",
               "Model: 日本語の勉強を始めたばかりなので、まだ漢字が読めません。[昨日]{きのう}[洗]{あら}ったばかりなのに、もう車が[汚]{きたな}い。もう少しで電車に[乗]{の}り[遅]{おく}れるところでした。",
-              "Check yours: ばかり follows the た-form · ところでした follows the dictionary form."
+              "Check yours. ばかり follows the た-form, and ところでした follows the dictionary form."
             ],
             write:"～たばかりなので… ～たばかりなのに… もう少しで～ところでした。"
           }
@@ -1758,7 +1758,7 @@ ICA.addUnit({
               "Write three はず sentences about things you expect today or this week, from schedules, plans or memory: ～から、～はずです。",
               "Write one ～はずだったのに sentence about something that didn’t go to plan.",
               "Model: [今日]{きょう}は金曜日だから、[図書館]{としょかん}は八時まで開いているはずです。[荷物]{にもつ}は[昨日]{きのう}[届]{とど}くはずだったのに、まだ[来]{き}ません。",
-              "Check yours: the form before はず is noun + の, な-adjective + な, or a plain form · はず is about facts, not your own intentions (use つもり for those)."
+              "Check yours. Before はず, use noun + の, な-adjective + な, or a plain form. はず is about facts, not your own intentions (use つもり for those)."
             ],
             write:"～から、～はずです… ～はずだったのに…"
           },
@@ -1768,7 +1768,7 @@ ICA.addUnit({
               "Write three opinions with ～べきだと思います and one with ～べきではないと思います, about your town, school, work or the internet.",
               "Rewrite one of them as friendly advice to a friend with ～たほうがいいよ.",
               "Model: 町にもっと[公園]{こうえん}を作るべきだと思います。SNSで人の[悪口]{わるぐち}を書くべきではないと思います。 → (to a friend) SNSは少し休んだほうがいいよ。",
-              "Check yours: べき follows the dictionary form · the negative is べきではない · と思います softens an opinion · advice to a friend uses ～たほうがいい."
+              "Check yours. べき follows the dictionary form, and the negative is べきではない. と思います softens an opinion. Advice to a friend uses ～たほうがいい."
             ],
             write:"～べきだと思います… ～べきではないと思います… ～たほうがいいよ。"
           }
@@ -2099,7 +2099,7 @@ ICA.addUnit({
               "Write two short exchanges: someone tells you a fact, and you answer with それで～わけですね or どうりで～わけだ.",
               "Write one つまり～わけですね that sums up something a friend told you.",
               "Model: A：かいとさんの家は、そば[屋]{や}なんですよ。 B：それで[料理]{りょうり}が[上手]{じょうず}なわけですね。 / A：来月から[大阪]{おおさか}です。 B：つまり、[引]{ひ}っ[越]{こ}すわけですね。",
-              "Check yours: the fact you already knew comes with わけ, the new reason comes first · nouns and な-adjectives take な before わけ."
+              "Check yours. The new reason comes first, and the fact you already knew comes with わけ. Nouns and な-adjectives take な before わけ."
             ],
             write:"A：… B：それで～わけですね。"
           },
@@ -2108,7 +2108,7 @@ ICA.addUnit({
             how:[
               "Think of something people often get wrong about you. Write it with ～わけではありません, then give the real reason with ただ.",
               "Model: 日本料理が[嫌]{きら}いなわけではありません。ただ、生の魚が[苦手]{にがて}なんです。",
-              "Check yours: わけではない (it’s not that) · わけがない would mean “no way”."
+              "Check yours. わけではない means “it’s not that”, while わけがない would mean “no way”."
             ],
             write:"～わけではありません。ただ、～んです。"
           }
@@ -2299,7 +2299,7 @@ ICA.addUnit({
           h:"Checking your choices",
           body:[
             "**Answers to Your turn 3.** 1 [作文]{さくぶん}を見ていただけませんか。 (A request, not ～てほしいです.) 2 さとうさんに聞けばいいですよ。 3 [旅行]{りょこう}、楽しいといいですね。 (い-adjectives work with といい too.)",
-            "Check yours: to ask someone, use a request form · ～てほしい states your own wish · ～ばいい gives an easy step or a hope · ～といいですね is the usual good wish for someone else."
+            "Check yours. To ask someone to do something, use a request form. ～てほしい states your own wish. ～ばいい gives an easy step or a hope, and ～といいですね is the usual good wish for someone else."
           ]
         },
         {
@@ -2466,7 +2466,7 @@ ICA.addUnit({
               "Write two hopes for a friend with ～といいですね, such as for an exam, a trip or a new job.",
               "Write one ～ばいいのに about your town or your life.",
               "Model: 家族にはいつも元気でいてほしい。[友達]{ともだち}にもっと[連絡]{れんらく}してほしい。新しい仕事が楽しいといいですね。駅がもっと近ければいいのに。",
-              "Check yours: the person who should act takes に · ほしい follows the て-form · ～といいですね for good wishes · ～ばいいのに for what isn’t so."
+              "Check yours. The person who should act takes に, and ほしい follows the て-form. Use ～といいですね for good wishes and ～ばいいのに for things that are not so."
             ],
             write:"～てほしい… ～といいですね… ～ばいいのに…"
           },
@@ -2475,7 +2475,7 @@ ICA.addUnit({
             how:[
               "A new person in your town asks you three questions (where to buy cheap food, how to get to the station, where to throw away batteries). Answer each with ～ばいいですよ.",
               "Model: 駅前のスーパーに行けばいいですよ。[三番]{さんばん}のバスに[乗]{の}ればいいですよ。[市]{し}の[窓口]{まどぐち}に聞けばいいですよ。",
-              "Check yours: each verb is in the ば-form (godan: え row + ば; ichidan: れば; する: すれば; [来]{く}る: [来]{く}れば)."
+              "Check yours. Each verb is in the ば-form: the え row + ば for godan verbs, れば for ichidan verbs, すれば for する and [来]{く}れば for [来]{く}る."
             ],
             write:"～ばいいですよ。"
           }
@@ -2630,7 +2630,7 @@ ICA.addUnit({
           h:"Checking your sentences",
           body:[
             "**A model answer for Your turn 3.** ルームメイトのおかげで、日本の[料理]{りょうり}が作れるようになりました。[昨日]{きのう}、[遅]{おそ}くまでゲームをしたせいで、[今日]{きょう}は[眠]{ねむ}いです。漢字は、[練習]{れんしゅう}すればするほど[面白]{おもしろ}くなります。",
-            "Check yours: おかげで goes with a good result, せいで with a bad one · nouns take の before both · the ば-form comes first in ～ば～ほど, then the plain form + ほど."
+            "Check yours. おかげで goes with a good result, and せいで with a bad one. Nouns take の before both. In ～ば～ほど, the ば-form comes first, then the plain form + ほど."
           ]
         },
         {
@@ -2819,7 +2819,7 @@ ICA.addUnit({
               "Think of someone who helped you recently.",
               "Write a short message of thanks in Japanese with ～のおかげで.",
               "Model: さとうさん、[先日]{せんじつ}はありがとうございました。さとうさんのおかげで、[区役所]{くやくしょ}の[手続]{てつづ}きが[無事]{ぶじ}に終わりました。[本当]{ほんとう}に[助]{たす}かりました。",
-              "Check yours: the person + のおかげで · a good result after it · a polite ending such as ありがとうございました.",
+              "Check yours. Write the person + のおかげで, then a good result. End with a polite line such as ありがとうございました.",
               "You don’t have to send it, but if the person reads Japanese, it would make a lovely surprise."
             ],
             write:"～さんのおかげで…"
@@ -2829,7 +2829,7 @@ ICA.addUnit({
             how:[
               "Write three ～ば～ほど sentences about learning Japanese or a hobby, one with an い-adjective. Say them aloud.",
               "Model: 聞けば聞くほど、[耳]{みみ}が[慣]{な}れます。[単語]{たんご}は[短]{みじか}ければ[短]{みじか}いほど[覚]{おぼ}えやすい。",
-              "Check yours: the ば-form first, then the same word in the plain form + ほど."
+              "Check yours. The ば-form comes first, then the same word in the plain form + ほど."
             ],
             write:"～ば～ほど…"
           }
@@ -2980,7 +2980,7 @@ ICA.addUnit({
           h:"Checking your contrasts",
           body:[
             "**A model answer for Your turn 3.** 1 アナさんの町は夏が[暑]{あつ}いのに[対]{たい}して、ミンさんの町は[涼]{すず}しい。 2 姉は[朝]{あさ}が[好]{す}きなのに[対]{たい}して、[私]{わたし}は[夜]{よる}が[好]{す}きだ。",
-            "Check yours: a plain form + の + に[対]{たい}して · な-adjectives keep な before の ([好]{す}きなのに[対]{たい}して) · the two halves describe opposite things · this is a written style, so the sentence ends in the plain form or です/ます."
+            "Check yours. Use a plain form + の + に[対]{たい}して, and keep な before の with な-adjectives ([好]{す}きなのに[対]{たい}して). The two halves describe opposite things. This is a written style, so the sentence ends in the plain form or in です・ます."
           ]
         },
         {
@@ -3121,7 +3121,7 @@ ICA.addUnit({
               "Write two sentences with について about things you like reading or talking about, one of them with についての + a noun.",
               "Write two sentences with に[対]{たい}して about how people treat each other at work, at school or online.",
               "Model: 私はよく[料理]{りょうり}について[友達]{ともだち}と話します。[宇宙]{うちゅう}についての本が[好]{す}きです。あの先生は学生に[対]{たい}して[厳]{きび}しいです。SNSでは、知らない人に[対]{たい}して[失礼]{しつれい}なことを書く人がいます。",
-              "Check yours: について for content (talk, think, read, research) · に[対]{たい}して for a target (kind, strict, rude, oppose) · before a noun: についての, に[対]{たい}する."
+              "Check yours. Use について for content (talk, think, read, research) and に[対]{たい}して for a target (kind, strict, rude, oppose). Before a noun, they become についての and に[対]{たい}する."
             ],
             write:"～について… ～に[対]{たい}して…"
           },
@@ -3130,7 +3130,7 @@ ICA.addUnit({
             how:[
               "Compare your hometown with a place you have visited, in two sentences with ～のに[対]{たい}して.",
               "Model: 私の町は冬が長いのに[対]{たい}して、この町は冬が[短]{みじか}い。",
-              "Check yours: plain form + のに[対]{たい}して · the two halves contrast."
+              "Check yours. Use the plain form + のに[対]{たい}して, and make sure the two halves contrast."
             ],
             write:"～のに[対]{たい}して、～。"
           }
@@ -3313,7 +3313,7 @@ ICA.addUnit({
         {
           h:"Which one? A contrast picture",
           body:[
-            "**A model answer for Your turn 3.** 1 人によって、[好]{す}きな食べ物が[違]{ちが}います。 2 [地震]{じしん}による[被害]{ひがい}は大きかったです。 3 ニュースによると、[明日]{あした}は[雪]{ゆき}が[降]{ふ}るそうです。 Check yours: によって + a verb of difference · による straight before a noun · によると + そうだ or らしい.",
+            "**A model answer for Your turn 3.** 1 人によって、[好]{す}きな食べ物が[違]{ちが}います。 2 [地震]{じしん}による[被害]{ひがい}は大きかったです。 3 ニュースによると、[明日]{あした}は[雪]{ゆき}が[降]{ふ}るそうです。 Check yours. Use によって with a verb of difference, による straight before a noun, and によると with そうだ or らしい.",
             {
               fig:"<svg viewBox=\"0 0 340 360\"><defs><marker id=\"e3u9a7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"22\" text-anchor=\"middle\">Five ways to relate to a noun X</text><circle class=\"d-gold\" cx=\"44\" cy=\"190\" r=\"30\" stroke-width=\"2\"/><text x=\"44\" y=\"195\" text-anchor=\"middle\">X</text><path class=\"d-ink\" d=\"M74 180L126 66\" stroke-width=\"1.5\" marker-end=\"url(#e3u9a7)\"/><path class=\"d-ink\" d=\"M76 184L126 128\" stroke-width=\"1.5\" marker-end=\"url(#e3u9a7)\"/><path class=\"d-ink\" d=\"M76 190H126\" stroke-width=\"1.5\" marker-end=\"url(#e3u9a7)\"/><path class=\"d-ink\" d=\"M76 196L126 252\" stroke-width=\"1.5\" marker-end=\"url(#e3u9a7)\"/><path class=\"d-ink\" d=\"M74 200L126 314\" stroke-width=\"1.5\" marker-end=\"url(#e3u9a7)\"/><rect class=\"d-lup\" x=\"130\" y=\"40\" width=\"200\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"142\" y=\"62\">について</text><text class=\"s\" x=\"142\" y=\"80\">X is what you talk about</text><rect class=\"d-rose\" x=\"130\" y=\"102\" width=\"200\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"142\" y=\"124\">にたいして</text><text class=\"s\" x=\"142\" y=\"142\">X is the target you face</text><rect class=\"d-sage\" x=\"130\" y=\"164\" width=\"200\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"142\" y=\"186\">として</text><text class=\"s\" x=\"142\" y=\"204\">X is the role you play</text><rect class=\"d-panel\" x=\"130\" y=\"226\" width=\"200\" height=\"52\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"142\" y=\"248\">にとって</text><text class=\"s\" x=\"142\" y=\"266\">X is whose view judges</text><rect class=\"d-lup\" x=\"130\" y=\"288\" width=\"200\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"142\" y=\"310\">によって</text><text class=\"s\" x=\"142\" y=\"328\">it depends on, or comes from, X</text></svg>",
               alt:"A noun X in a circle with five arrows to five boxes. について: X is what you talk about. にたいして: X is the target you face. として: X is the role you play. にとって: X is whose view judges. によって: it depends on, or comes from, X.",
@@ -3549,7 +3549,7 @@ ICA.addUnit({
               "Open a Japanese news site for learners or a short news article and find three compound particles from Lessons 9 and 10.",
               "Copy each phrase with the noun before it and the word after it, and write which meaning it has.",
               "Model: 台風による[被害]{ひがい} (による: caused by) · 外国人に[対]{たい}する[説明会]{せつめいかい} (に[対]{たい}する: aimed at) · [地域]{ちいき}によっては (によっては: in some areas).",
-              "Check yours: is the noun the content, the target, the role, the judge, or the thing everything depends on?"
+              "Check yours. Is the noun the content, the target, the role, the judge, or the thing everything depends on?"
             ],
             write:"～について… ～によって…"
           },

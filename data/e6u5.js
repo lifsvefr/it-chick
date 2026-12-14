@@ -31,7 +31,7 @@ ICA.addUnit({
     {h:"English in India today", body:[
       {lead:"In India, English is one language among many, and for millions of people it is part of daily life."},
       "India has a very large number of languages. The Constitution lists 22 of them in its Eighth Schedule, and people speak many more. Most Indians use more than one language every day. English is a language that they often learn at school and then use at work, in higher education and in national media.",
-      "The official role of English is described in the Constitution of 1950. It named Hindi in the Devanagari script as the official language of the Union. It also allowed English to continue for official use for 15 years. Many people, especially in the south, did not want Hindi to replace English. The Official Languages Act of 1963 let English continue as an additional official language after 1965, An amendment in 1967 says that this can end only if every state that has not adopted Hindi, and both houses of Parliament, pass resolutions to end it. The legal details are complex, so check an official source before you quote them. States also have their own official languages.",
+      "The official role of English is described in the Constitution of 1950. It named Hindi in the Devanagari script as the official language of the Union. It also allowed English to continue for official use for 15 years. Many people, especially in the south, did not want Hindi to replace English. The Official Languages Act of 1963 let English continue as an additional official language after 1965. An amendment in 1967 says that this can end only if every state that has not adopted Hindi, and both houses of Parliament, pass resolutions to end it. The legal details are complex, so check an official source before you quote them. States also have their own official languages.",
       "How many people use English? The Census of India of 2011 recorded English as the first language of a very small share of people, and as a second or third language of many more. In total, about one person in ten (about 10.6 percent) reported English as one of their languages. These numbers are self-reports, and estimates vary with the question that is asked. Most users of English in India are multilingual, so they are not “learners” who lack something. In Kachru’s model, India is in the [[we-outer-circle|outer circle]]. You can read about the model in {{we-kachru-circles}}."
     ]},
     {h:"A short history", body:[
@@ -81,8 +81,8 @@ ICA.addUnit({
    try:[
     M("e6u5-l1-x1","Which statement about English in India is the most accurate?",1,[
       ["English is the first language of most Indians.","Census figures show that only a very small share report English as the first language."],
-      ["English has an official role beside Hindi, and it is used in education and business, mostly by people who also speak other languages.","Right. The 1963 Act let English continue as an additional official language."],
-      ["English is used only by people who were born in the inner circle.","Most users of English in India were born in India."],
+      ["English has an official role beside Hindi, and its users also speak other languages.","Right. It is used in education and business, mostly by multilingual people. The 1963 Act let English continue as an additional official language."],
+      ["English is used only by people who were born in the inner circle and moved to India.","Most users of English in India were born in India."],
       ["English is spoken in India only in the cities of the south.","English is used in many parts of the country, and the debate about Hindi was strongest in the south."]
     ]),
     {id:"e6u5-l1-x2", type:"sort", q:"Is each item a feature of sound, a feature of grammar, or a word?", buckets:["Sound","Grammar","Word"], items:[
@@ -117,7 +117,7 @@ ICA.addUnit({
     M("e6u5-l1-x7","You will hear a speaker from Chennai. The archive says that Tamil is the first language and that English started at school at age five. As the lesson explains, there is no single Indian accent. Whatever you hear, which statement is the most careful?",2,[
       ["“This is how all Indian speakers sound.”","One speaker cannot show a pattern for a whole country."],
       ["“This speaker is not a real speaker of English, because Tamil is the first language.”","In India, English is often learned at school and used every day, so this speaker is a user of Indian English."],
-      ["“I can describe what I hear in this one speaker, and it may not match the typical patterns I read about.”","Right. It describes the evidence and keeps to what one recording can show."],
+      ["“I can describe this one speaker, who may not match the typical patterns.”","Right. It describes the evidence and keeps to what one recording can show."],
       ["“The paragraph shows that this speaker uses the tag *isn’t it?*.”","The paragraph is a reading, so it shows pronunciation and not grammar."]
     ], {listen:"e6u5-l1-a4", hint:"Choose the claim that stays within the evidence. The right answer does not depend on what the speaker does."}),
     {id:"e6u5-l1-x8", type:"explain", q:"Lukas works in Germany. A colleague in India writes to him: “Please prepone the meeting to Tuesday, and kindly do the needful.” Lukas thinks the colleague made two mistakes. Explain, kindly, what is going on.", size:"3–5 sentences", prompt:"Lukas could reply that …", hint:"Think about *prepone*, *do the needful*, and the difference between a feature and a mistake.", points:["Says that prepone means to move the meeting earlier","Says that do the needful means to do what is necessary","Explains that both are regular words of Indian English, not mistakes","Suggests checking or using plainer words for a reader who does not know them"], model:"Lukas could explain that *prepone* means “move to an earlier time”, and *do the needful* means “do what is necessary”. Both are regular words in Indian English, and many educated speakers use them, so they are features of the variety and not mistakes. If Lukas is not sure, he can check, for example by asking, “Do you mean an earlier time on Tuesday?” When he writes back, he can also choose plain words that a wide range of readers know."}
@@ -197,8 +197,8 @@ ICA.addUnit({
    ],
    try:[
     M("e6u5-l2-x1","Which statement about Nepal and English is the most accurate?",1,[
-      ["Nepal was a British colony, so English is an official language of the country.","Nepal was never ruled by Britain, and Nepali is the official language."],
-      ["Nepal was not a British colony. English spread through schools, trade, media and work abroad, and Kachru’s model usually places it in the expanding circle.","Right. It shows that English can spread without colonial rule."],
+      ["Nepal was a British colony until 1947, so English is an official language of the country.","Nepal was never ruled by Britain, and Nepali is the official language."],
+      ["Nepal was not a British colony, but English spread through schools, trade and media.","Right. Work abroad also played a part, and Kachru’s model usually places Nepal in the expanding circle. It shows that English can spread without colonial rule."],
       ["English is the first language of most people in Nepal.","Most people in Nepal speak Nepali or another local language as their first language."],
       ["English is not taught in Nepal.","English is taught in many schools, often from the early years."]
     ]),
@@ -310,9 +310,9 @@ ICA.addUnit({
    ],
    try:[
     M("e6u5-l3-x1","Which statement about colloquial Singapore English (CSE) is the most accurate?",2,[
-      ["It is broken English that comes from a lack of education.","CSE is used by many educated people, and it has regular rules."],
+      ["It is broken English that comes from a lack of education and from careless speech.","CSE is used by many educated people, and it has regular rules."],
       ["It is the only English that Singaporeans use.","Most Singaporeans also use Standard Singapore English."],
-      ["It is a regular variety with its own grammar patterns and particles, and many speakers also use Standard Singapore English.","Right. Researchers describe it as a system, and speakers choose between the two."],
+      ["It is a regular variety, and many speakers also use Standard Singapore English.","Right. It has its own grammar patterns and particles. Researchers describe it as a system, and speakers choose between the two."],
       ["It is the same as British English.","It has features that British English does not have, such as particles."]
     ]),
     {id:"e6u5-l3-x2", type:"sort", q:"Which scholar’s model does each statement belong to?", buckets:["Platt (1975)","Gupta (1994)"], items:[
@@ -458,7 +458,7 @@ ICA.addUnit({
     M("e6u5-l4-x7","You will hear a speaker from Quezon City. The archive says that this speaker has lived in the Philippines and in Canada. Whatever you hear, which claim is the most careful?",2,[
       ["“This is how all Filipinos speak English.”","One speaker cannot show this."],
       ["“This speaker has a Canadian accent, so Philippine English has disappeared.”","Nothing in a clip can show this, and a speaker can keep features from both places."],
-      ["“I can describe what I hear. A speaker who has lived in two countries may show features from both, so I will not use one clip to describe a country.”","Right. It describes the evidence and limits the claim."],
+      ["“I can describe what I hear, but one clip cannot describe a country.”","Right. A speaker who has lived in two countries may show features from both. The claim describes the evidence and limits it."],
       ["“This speaker’s English is better than the English of a speaker who has lived in only one country.”","*Better* is a ranking, and a clip cannot support it."]
     ], {listen:"e6u5-l4-a4", hint:"The answer does not depend on what the speaker does. Choose the claim that stays within the evidence."}),
     {id:"e6u5-l4-x8", type:"explain", q:"A classmate named Daniel says, “People who mix Tagalog and English in one sentence are not good at either language.” Write a short, kind answer.", size:"3–5 sentences", prompt:"Researchers describe Taglish as …", hint:"Think about what a speaker must know to mix well, and about choosing a language for a setting.", points:["Says that mixing follows regular patterns","Says that the speaker needs good control of both languages","Says that speakers also choose when not to mix","Treats Taglish as a skill and does not rank it"], model:"Researchers describe Taglish as code-switching with regular patterns. To mix well, a speaker must know the grammar of both languages, so mixing shows skill and not a lack of it. The same speakers often choose to use only one language in settings such as a formal speech, and that choice is a skill too. So Taglish is not a failure in either language. It is one way of using a repertoire."}
@@ -581,7 +581,7 @@ ICA.addUnit({
     M("e6u5-l5-x7","You will hear a speaker from Dhaka. The archive says that Bengali is the first language, that English started at school at age 16, and that the speaker has lived in the US for one year. Whatever you hear, which note is the most careful?",2,[
       ["“Bangladeshis do not pronounce the *r* after a vowel.”","One speaker cannot show a pattern for a whole country."],
       ["“This speaker started English late, so the speaker is a weak speaker of English.”","*Weak* is a judgment, and the age at which a person started does not show how well the person uses English now."],
-      ["“I describe what I hear in this one recording, I compare it with a typical pattern, and I remember that one speaker is one person.”","Right. It has the three parts of a careful claim."],
+      ["“I describe what I hear, compare it with a typical pattern, and add a limit.”","Right. The limit is that one speaker is one person. The note has the three parts of a careful claim."],
       ["“This speaker sounds like an American, so the year in the US explains everything.”","A clip cannot show the cause of a feature, and a speaker can keep features from several places."]
     ], {listen:"e6u5-l5-a9", hint:"The answer does not depend on what the speaker does. Choose the note that has three parts: what I hear, what is typical, and a limit."}),
     {id:"e6u5-l5-x8", type:"explain", q:"Mariya Seto, a university student of English who wants to become an interpreter, gets a practice message in class. It comes from an office in India: “Please prepone the meeting to Tuesday and do the needful.” Describe how she can interpret the message well and respectfully.", size:"4–6 sentences", prompt:"Mariya could start by …", hint:"Think about *prepone*, *do the needful*, checking with the writer, and not treating a regular word as a mistake.", points:["Says that prepone means to move earlier and do the needful means do what is necessary","Treats both as regular words of Indian English and not as mistakes","Says that she can check with the writer","Chooses clear words for the reader of her interpretation"], model:"Mariya could start by remembering that *prepone* means “move to an earlier time”, and *do the needful* means “do what is necessary”. Both are regular words of Indian English, so she should not treat them as mistakes. In real work, if any part is unclear, she can check with the writer, for example by asking, “Do you mean an earlier time on Tuesday?” When she interprets, she can choose plain words that her listeners know, such as “please move the meeting earlier, to Tuesday, and do what is needed”. A clear check is more useful than a guess."}
@@ -611,9 +611,9 @@ ICA.addUnit({
   cpBank:[
    Q("e6u5-cp01","e6u5-l1",1,"Which statement about *prepone* is the most accurate?",1,[
      ["It is a mistake for *postpone*.","It is a regular word of Indian English, formed on the pattern of *postpone*."],
-     ["It means to move an event to an earlier time, and it is a regular word of Indian English.","Right. Many large dictionaries list it."],
+     ["It means to move an event earlier, as a regular Indian English word.","Right. Many large dictionaries list it."],
      ["It means to cancel an event.","It does not mean cancel."],
-     ["It is used only in writing by one company.","It is used widely by speakers of Indian English."]]),
+     ["It is used only in writing by one company in Mumbai, and not in speech.","It is used widely by speakers of Indian English."]]),
    Q("e6u5-cp02","e6u5-l1",2,"A reader sees the price “4 crore rupees”. How many rupees is that?",2,[
      ["400,000","This is 4 lakh. A crore is 100 lakh."],
      ["4,000,000","This is 40 lakh. A crore is 10,000,000."],
@@ -630,18 +630,18 @@ ICA.addUnit({
      ["Sri Lanka","Ceylon was a British colony until 1948."],
      ["Bangladesh","Bangladesh was part of British India, and then of Pakistan."]]),
    Q("e6u5-cp05","e6u5-l2",2,"What does it mean to call English the *link language* of Sri Lanka?",0,[
-     ["It is a language that people with different first languages use to talk to each other.","Right. The Thirteenth Amendment of 1987 uses this term."],
+     ["It is a language that people with different first languages share.","Right. The Thirteenth Amendment of 1987 uses this term."],
      ["It is the only official language.","Sinhala and Tamil are the official languages."],
-     ["It is the first language of most people.","Most people have Sinhala or Tamil as the first language."],
+     ["It is the first language of most people on the island of Sri Lanka.","Most people have Sinhala or Tamil as the first language."],
      ["It is a language that the law has banned.","English is not banned."]]),
    Q("e6u5-cp06","e6u5-l3",1,"Which statement about colloquial Singapore English is the most accurate?",2,[
      ["It is broken English.","Researchers describe it as a regular system."],
-     ["It is the only English in Singapore.","Most Singaporeans also use a standard form."],
-     ["It has its own grammar patterns and particles, and many speakers also use Standard Singapore English.","Right. Speakers choose between the two."],
+     ["It is the only English in Singapore, used in school, news and at home.","Most Singaporeans also use a standard form."],
+     ["It has its own grammar, and many speakers also use the standard.","Right. Speakers choose between the two."],
      ["It is the same as British English.","It has features that British English does not have."]]),
    Q("e6u5-cp07","e6u5-l3",3,"A visitor hears a Singaporean friend say *Okay lor* and decides that the friend is angry. What is the best response?",1,[
-     ["The visitor is right, because *lor* always shows anger.","Particles do not have one fixed meaning."],
-     ["The visitor should not guess. The meaning of a particle depends on tone and context, and *lor* often shows acceptance, so the visitor can ask.","Right. It avoids a guess and treats the particle as part of the system."],
+     ["The visitor is right, because the particle *lor* always shows anger in Singapore English.","Particles do not have one fixed meaning."],
+     ["The visitor should not guess, because a particle’s meaning depends on context.","Right. The meaning of a particle depends on tone and context, and *lor* often shows acceptance, so the visitor can ask. This avoids a guess and treats the particle as part of the system."],
      ["The friend is making a mistake in English.","*Lor* is a regular particle of colloquial Singapore English."],
      ["The visitor should use *lor* in the reply to be polite.","A visitor who copies a particle can sound unnatural, and listening is better."]]),
    Q("e6u5-cp08","e6u5-l4",1,"Who were the Thomasites?",3,[
@@ -660,15 +660,15 @@ ICA.addUnit({
      ["Knowing what the sentence means","Right. It is the second level of understanding."],
      ["Pronouncing the *r* after a vowel","This is rhoticity, and it is a different topic."]]),
    Q("e6u5-cp11","e6u5-l5",2,"Which note about a recording is the most careful?",1,[
-     ["“This speaker is hard to understand, so this variety is hard.”","One listener’s difficulty is not a fact about a variety."],
-     ["“I did not hear an *r* in *store*. That is typical in many descriptions of this place, but one speaker is one person.”","Right. It has what I hear, what is typical and a limit."],
+     ["“This speaker is hard to understand, so this variety is hard for everyone.”","One listener’s difficulty is not a fact about a variety."],
+     ["“I did not hear an *r* in *store*, and one speaker is one person.”","Right. It reports what was heard and adds a limit. A full claim can also say that a missing *r* is typical in many descriptions of this place."],
      ["“All speakers from this place drop their *r*.”","This overgeneralizes from one speaker, and *drop* is a judgment."],
      ["“This accent is the funniest in the lab.”","This ranks an accent with a judgment word."]]),
    Q("e6u5-cp12","e6u5-l5",3,"Kenji hears a recording of a speaker from Colombo who has lived in the US for five years and says, “This is the sound of Sri Lankan English.” What is the best response?",3,[
      ["“Yes, all Sri Lankans sound like this.”","This overgeneralizes from one speaker."],
-     ["“No, the speaker has lost the Sri Lankan accent.”","Nobody can say this from a recording, and *lost* is a judgment."],
+     ["“No, the speaker has lost the Sri Lankan accent after five years in the US.”","Nobody can say this from a recording, and *lost* is a judgment."],
      ["“It is not English at all.”","It is English, and all varieties here are full systems."],
-     ["“This is how one speaker sounds. The speaker has also spent time in the US, so we cannot say what is typical of the country.”","Right. It stays within the evidence."]])
+     ["“This is one speaker, who has also spent time in the US.”","Right. Because the speaker has also lived in the US, we cannot say from this clip what is typical of the country. The reply stays within the evidence."]])
   ],
   codex:[
    {id:"we-indian-english", title:"Indian English", aka:["Indianization of English","South Asian English"], tags:["world englishes","south asia"],
@@ -810,9 +810,9 @@ ICA.addUnit({
   bank:[
    /* ---- Lesson 1 ---- */
    Q("e6u5-q01","e6u5-l1",1,"What did Kachru (1983) argue about Indian English?",2,[
-     ["That it is a poor copy of British English","Kachru argued the opposite."],
+     ["That it is a poor copy of British English and should be corrected","Kachru argued the opposite."],
      ["That it exists only in writing","Indian English is spoken as well as written."],
-     ["That English in India took on Indian forms and meanings, and is a variety in its own right","Right. His book is called *The Indianization of English*."],
+     ["That it took on Indian forms and is a variety in its own right","Right. English in India took on Indian forms and meanings. His book is called *The Indianization of English*."],
      ["That it has no regional accents","Indian English has many regional accents."]]),
    Q("e6u5-q02","e6u5-l1",1,"What does the word *prepone* mean?",1,[
      ["To cancel an event","It does not mean cancel."],
@@ -830,24 +830,24 @@ ICA.addUnit({
      ["The sound is made in the throat.","That describes a glottal stop."],
      ["The sound is a nasal sound.","A nasal sound is made through the nose."]]),
    Q("e6u5-q05","e6u5-l1",2,"Which statement is the most accurate about *isn’t it?* in Indian English?",1,[
-     ["It is used only by learners of English.","Many proficient speakers use it."],
-     ["It is an invariant tag that eWAVE documents as a feature of the variety.","Right. It is used for every kind of sentence."],
+     ["It is used only by learners of English who have not learned other tags.","Many proficient speakers use it."],
+     ["It is an invariant tag documented as a feature of the variety.","Right. eWAVE documents it, and it is used for every kind of sentence."],
      ["It is a mistake in every setting.","A regular pattern shared by a community is a feature, not a mistake."],
      ["It means that the speaker is angry.","It is a question tag and does not show anger."]]),
    Q("e6u5-q06","e6u5-l1",2,"Meera’s first language is Malayalam. She learned English at school from age five and uses it every day in India. What is the most accurate statement?",2,[
      ["She is not a real user of Indian English.","Many users of Indian English learned it at school."],
-     ["She is a user of English only when she is in an inner-circle country.","The circles describe countries, and she uses English every day in India."],
-     ["She is a user of Indian English, and the first language label shows which language she learned first.","Right. The label does not show how well she uses English."],
+     ["She is a user of English only when she is in an inner-circle country such as the UK.","The circles describe countries, and she uses English every day in India."],
+     ["She is a user of Indian English with Malayalam as her first language.","Right. The first-language label shows which language she learned first. It does not show how well she uses English."],
      ["She should use only British forms.","No variety is more correct than another."]]),
    Q("e6u5-q07","e6u5-l1",3,"A manager abroad reads, “Kindly do the needful.” What is the best way to respond?",3,[
      ["Decide that the writer made a mistake.","It is a regular phrase of Indian English."],
      ["Ignore the message.","The writer wants something done."],
-     ["Reply that the phrase is not English.","It is English, and many dictionaries and style guides discuss it."],
-     ["Understand it as “please do what is necessary”, and check the details if they are not clear.","Right. It treats the phrase as a feature and keeps the communication clear."]]),
+     ["Reply that the phrase is not English and ask the writer to rewrite it.","It is English, and many dictionaries and style guides discuss it."],
+     ["Read it as “please do what is necessary”, and check details.","Right. It treats the phrase as a feature and keeps the communication clear."]]),
    Q("e6u5-q08","e6u5-l1",3,"A student hears one speaker from Chennai and writes, “Indian English speakers all have this accent.” What is wrong with the claim?",1,[
      ["Nothing is wrong with it.","One speaker cannot show a pattern for a whole country."],
-     ["One speaker is one person, and India has many first languages and many accents of English.","Right. A careful claim names what this speaker does."],
-     ["The speaker must be from Mumbai.","Nothing in the claim points to Mumbai."],
+     ["One speaker is one person, and India has many accents.","Right. India has many first languages and many accents of English. A careful claim names what this speaker does."],
+     ["The speaker must be from Mumbai, because Chennai speakers sound different.","Nothing in the claim points to Mumbai."],
      ["Indian English has no accent.","Every variety has accents."]]),
    Q("e6u5-q09","e6u5-l1",2,"Which pair is correct?",0,[
      ["*lakh*, 100,000, and *crore*, 10,000,000","Right. A crore is 100 lakh."],
@@ -873,8 +873,8 @@ ICA.addUnit({
    Q("e6u5-q13","e6u5-l2",2,"Which statement about Nepal is the most accurate?",3,[
      ["It was a British colony until 1947.","Nepal was never ruled by Britain."],
      ["English is not taught there.","English is taught in many schools."],
-     ["English is the first language of most people.","Most people speak Nepali or another local language."],
-     ["It had contact with British India, and English spread through schools, media and work abroad.","Right. English can spread without colonial rule."]]),
+     ["English is the first language of most people, because schools teach it early.","Most people speak Nepali or another local language."],
+     ["English spread there through schools, media and work abroad.","Right. Nepal had contact with British India but was never ruled by Britain. English can spread without colonial rule."]]),
    Q("e6u5-q14","e6u5-l2",2,"The Sinhala Only Act was passed in",1,[
      ["1948","This is the year of Ceylon’s independence."],
      ["1956","Right. It made Sinhala the one official language."],
@@ -882,18 +882,18 @@ ICA.addUnit({
      ["1987","This is the year of the Thirteenth Amendment."]]),
    Q("e6u5-q15","e6u5-l2",2,"Article 251 of Pakistan’s Constitution of 1973 says that English",2,[
      ["is banned for official use","It allows English to continue."],
-     ["is the national language","Urdu is the national language."],
-     ["may continue to be used for official purposes until arrangements are made to replace it with Urdu","Right. This is a summary of clause 2."],
+     ["is the national language of Pakistan, and Urdu is used only at home","Urdu is the national language."],
+     ["may continue for official purposes until Urdu replaces it","Right. This is a summary of clause 2: English may be used until arrangements are made to replace it with Urdu."],
      ["must be used in all schools","The article is about official purposes."]]),
    Q("e6u5-q16","e6u5-l2",3,"A classmate says, “Pakistani English is just Indian English.” What is the best reply?",3,[
-     ["“You are right, because the two countries are close.”","Closeness does not make two varieties the same."],
+     ["“You are right, because the two countries are close and share a history.”","Closeness does not make two varieties the same."],
      ["“No, they share nothing.”","They share some tendencies."],
      ["“Pakistani English does not exist.”","Researchers have described it."],
-     ["“They share some history and tendencies, and they differ in contact languages, policy and words. A careful claim names the feature.”","Right. It gives both sides."]]),
+     ["“They share some tendencies and differ in others.”","Right. They share some history, and they differ in contact languages, policy and words. A careful claim names the feature."]]),
    Q("e6u5-q17","e6u5-l2",3,"Daniel hears a speaker from Dhaka who has lived in the US for one year, and says, “This is the sound of Bangladeshi English.” What is the best response?",0,[
-     ["“This is one speaker, and the year abroad may matter, so we cannot say what is typical of the country.”","Right. It stays within the evidence."],
+     ["“This is one speaker, and the year abroad may matter.”","Right. We cannot say what is typical of the country from one clip. The reply stays within the evidence."],
      ["“Yes, all Bangladeshis sound like this.”","This overgeneralizes."],
-     ["“No, the speaker has lost the Bangladeshi accent.”","*Lost* is a judgment, and nobody can say this from a clip."],
+     ["“No, the speaker has lost the Bangladeshi accent after a year in the US.”","*Lost* is a judgment, and nobody can say this from a clip."],
      ["“Bangladeshi English is not real English.”","It is English, and every variety is a full system."]]),
    Q("e6u5-q18","e6u5-l2",2,"Which is the most careful summary of language in schools in these countries?",2,[
      ["Everybody agrees that English-medium schools are best.","People disagree, and each view has reasons."],
@@ -922,8 +922,8 @@ ICA.addUnit({
      ["Speakers have two distinct varieties and choose between them by setting.","Right. Gupta emphasized the speaker’s choice."],
      ["Colloquial Singapore English is a mistake.","Gupta described it as a variety with its own features."]]),
    Q("e6u5-q23","e6u5-l3",2,"Which statement about the particle *lah* is the most accurate?",1,[
-     ["It has one fixed meaning.","Its meaning depends on tone, context and speaker."],
-     ["It adds a tone, such as friendly, firm or insistent, and the meaning depends on context.","Right. Researchers describe it with caution."],
+     ["It has one fixed meaning in every sentence.","Its meaning depends on tone, context and speaker."],
+     ["It adds a tone that depends on context.","Right. The tone can be friendly, firm or insistent. Researchers describe it with caution."],
      ["It is a mistake in grammar.","It is a regular particle."],
      ["It is used only in Malaysia.","It is used in Singapore and in Malaysia."]]),
    Q("e6u5-q24","e6u5-l3",2,"Which feature can a reading of the “Please call Stella” paragraph show?",0,[
@@ -937,14 +937,14 @@ ICA.addUnit({
      ["1966","This is the year of the bilingual policy."],
      ["2000","Right. It is a government campaign to promote standard English."]]),
    Q("e6u5-q26","e6u5-l3",3,"A visitor says, “Singlish is broken English.” What is the best reply?",1,[
-     ["“You are right, because it has no rules.”","Researchers describe its rules."],
-     ["“Researchers describe it as a regular system. Many speakers also use standard English and choose by setting.”","Right. This fits both the continuum and the diglossia model."],
+     ["“You are right, because it has no rules of grammar.”","Researchers describe its rules."],
+     ["“Researchers describe it as a regular system.”","Right. Many speakers also use standard English and choose by setting. This fits both the continuum and the diglossia model."],
      ["“It is the same as British English.”","It has features that British English does not have."],
      ["“It is a secret language.”","It is an ordinary variety."]]),
    Q("e6u5-q27","e6u5-l3",3,"Which is the fairest summary of the debate about the Speak Good English Movement?",2,[
-     ["Everyone supports it.","Critics have different views."],
+     ["Everyone supports it, because standard English helps in school and at work.","Critics have different views."],
      ["Everyone opposes it.","Supporters have reasons too."],
-     ["Supporters see standard English as help with school, work and international communication, and critics see colloquial English as part of identity and fear that the campaign judges speakers.","Right. A fair summary reports both."],
+     ["Supporters stress school and work, and critics stress identity.","Right. Supporters see standard English as help with school, work and international communication. Critics see colloquial English as part of identity and fear that the campaign judges speakers. A fair summary reports both."],
      ["It had no effect on anyone.","The text does not say this, and it avoids both views."]]),
    /* ---- Lesson 4 ---- */
    Q("e6u5-q28","e6u5-l4",1,"When did the Thomasites arrive in the Philippines?",2,[
@@ -969,8 +969,8 @@ ICA.addUnit({
      ["A sentence in a third language","Taglish is Tagalog and English."]]),
    Q("e6u5-q32","e6u5-l4",2,"What does Republic Act 12027 (2024) say about the medium of instruction from kindergarten to Grade 3?",2,[
      ["It must be English only.","The medium reverts to Filipino and, until the law says otherwise, English."],
-     ["It must be the mother tongue only.","The act ended the mother tongue as the medium."],
-     ["It reverts to Filipino and, until the law says otherwise, English, and regional languages are auxiliary.","Right. This is a summary of Section 1."],
+     ["It must be the mother tongue only, as in the policy of 2009.","The act ended the mother tongue as the medium."],
+     ["Filipino and English, with regional languages as auxiliary","Right. The medium reverts to Filipino and, until the law says otherwise, English. This is a summary of Section 1."],
      ["It bans regional languages.","They are auxiliary languages."]]),
    Q("e6u5-q33","e6u5-l4",2,"Which statement about Malaysian school policy is the most careful?",0,[
      ["It has changed several times, so check the dates in a current official source.","Right. The policies were applied in stages."],
@@ -981,17 +981,17 @@ ICA.addUnit({
      ["Malaya became independent in 1946 and Malaysia was formed in 1957.","These dates are wrong."],
      ["Malaya became independent in 1963 and Malaysia was formed in 1957.","The order is reversed."],
      ["Malaya became independent in 1965 and Malaysia was formed in 1970.","These dates are wrong."],
-     ["Malaya became independent on 31 August 1957 and Malaysia was formed on 16 September 1963.","Right. Singapore joined Malaysia in 1963 and left in 1965."]]),
+     ["Malaya became independent in 1957 and Malaysia was formed in 1963.","Right. The exact dates are 31 August 1957 and 16 September 1963. Singapore joined Malaysia in 1963 and left in 1965."]]),
    Q("e6u5-q35","e6u5-l4",3,"Cheska Ibabao, a master’s student from the Philippines, hears a classmate say, “If you mix Tagalog and English, you cannot speak either language well.” What is the best reply?",1,[
      ["“You are right.”","Mixing needs good control of both languages."],
-     ["“Mixing follows regular patterns and shows skill in both, and speakers also choose when not to mix.”","Right. It treats code-switching as a skill."],
+     ["“Mixing follows regular patterns and shows skill in both.”","Right. Speakers also choose when not to mix. The reply treats code-switching as a skill."],
      ["“Only children mix languages.”","Adults mix too."],
-     ["“Taglish is not a real way of speaking.”","It is a common way of speaking."]]),
+     ["“Taglish is not a real way of speaking, only a habit of the young.”","It is a common way of speaking."]]),
    Q("e6u5-q36","e6u5-l4",3,"A learner hears a speaker from Quezon City who has also lived in Canada. Which claim is the most careful?",2,[
      ["“This is how all Filipinos speak.”","One speaker cannot show this."],
      ["“This speaker has lost Philippine English.”","*Lost* is a judgment that a clip cannot support."],
-     ["“I can describe what I hear, but a speaker who lived in two countries may show features from both, so I cannot say what is typical of one.”","Right. It limits the claim."],
-     ["“This speaker’s English is better because of Canada.”","*Better* is a ranking."]]),
+     ["“I can describe what I hear, but not what is typical.”","Right. A speaker who lived in two countries may show features from both. The claim has a limit."],
+     ["“This speaker’s English is better because of the years in Canada.”","*Better* is a ranking."]]),
    /* ---- Lesson 5 ---- */
    Q("e6u5-q37","e6u5-l5",1,"What is intelligibility in the scheme of Smith and Nelson (1985)?",0,[
      ["Recognizing the words and sounds","Right. It is the first level."],
@@ -1001,11 +1001,11 @@ ICA.addUnit({
    Q("e6u5-q38","e6u5-l5",1,"What does interpretability mean?",2,[
      ["Recognizing the sounds of the words","This is intelligibility."],
      ["Knowing what a sentence means","This is comprehensibility."],
-     ["Seeing what the speaker means or wants by the words","Right. It is the third level."],
+     ["Seeing what the speaker means by the words","Right. It is the third level."],
      ["Translating a sentence into another language","Translating is a different skill."]]),
    Q("e6u5-q39","e6u5-l5",2,"Munro and Derwing (1995) found that",1,[
-     ["a strong accent always makes speech hard to understand","They found that the two are separate."],
-     ["how strong an accent sounds is not the same as how well the speech is understood","Right. A noticeable accent can be fully understood."],
+     ["a strong accent always makes speech hard to understand for listeners","They found that the two are separate."],
+     ["accent strength and understanding are not the same thing","Right. How strong an accent sounds is not the same as how well the speech is understood. A noticeable accent can be fully understood."],
      ["listeners cannot adapt to a new accent","Other work shows that listeners adapt."],
      ["accents have no effect on listeners","The finding is about the difference between accent and understanding."]]),
    Q("e6u5-q40","e6u5-l5",2,"Which is the first step of the listening routine in Lesson 5?",3,[
@@ -1026,17 +1026,17 @@ ICA.addUnit({
    Q("e6u5-q43","e6u5-l5",3,"Mariya hears a speaker say, “Please prepone the meeting.” She does not know the word. What should she do?",2,[
      ["Decide that the speaker made a mistake","*Prepone* is a regular word of Indian English."],
      ["Ignore the word and guess","An interpreter does not guess."],
-     ["Check with the speaker, for example by asking, “Do you mean an earlier time?”","Right. A check treats the problem as shared."],
+     ["Ask, “Do you mean an earlier time?”","Right. A check treats the problem as shared."],
      ["Tell the speaker to say *postpone*","This changes the meaning and treats the word as an error."]]),
    Q("e6u5-q44","e6u5-l5",3,"A listener says, “I could not understand the speaker from Singapore, so Singapore English is hard to understand.” What is the best response?",3,[
      ["“Yes, it is hard.”","One listener’s difficulty is not a fact about a variety."],
-     ["“The speaker should speak more clearly.”","The problem may be in the listening, and understanding is shared."],
+     ["“The speaker should speak more clearly, so that visitors can understand.”","The problem may be in the listening, and understanding is shared."],
      ["“Singapore English is not English.”","It is English, and every variety is a full system."],
-     ["“It was hard for you this time. Listening to a new accent often takes a few minutes, and one speaker is not a whole country.”","Right. It avoids a judgment and points to adaptation."]]),
+     ["“It was hard for you this time, and one speaker is not a country.”","Right. Listeners often adapt to a new accent after a short time. The reply avoids a judgment and points to adaptation."]]),
    Q("e6u5-q45","e6u5-l5",3,"A student compares the Columbus speaker (Unit 4) with the Colombo speaker (this unit) and writes, “The Colombo speaker did not pronounce the r, so Sri Lankans are non-rhotic.” What is the best correction?",1,[
      ["“Nothing needs to change.”","One speaker cannot show a pattern for a country."],
-     ["“Say what this speaker does, say what descriptions report as typical, and add that one speaker is one person. This speaker also lived in the US for five years.”","Right. It uses the three parts of a careful claim."],
-     ["“Say that the Columbus speaker is better.”","This ranks the speakers."],
+     ["“Add what is typical and a limit, and note the five years in the US.”","Right. Say what this speaker does, what descriptions report as typical, and that one speaker is one person. These are the three parts of a careful claim."],
+     ["“Say that the Columbus speaker is better, because he pronounced the r.”","This ranks the speakers."],
      ["“Delete the comparison.”","A comparison is useful if the claim is careful."]])
   ]
 });

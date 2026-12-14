@@ -1,7 +1,7 @@
 /* Track 1 · Unit 9 · Spreadsheets from scratch */
 ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon:"📊",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"How a spreadsheet really thinks, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it honestly and share it without losing anything. Almost everything works on a phone, in the Formula Lab and the free Google Sheets or Excel app.",
+  blurb:"How a spreadsheet really thinks, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it honestly and share it without losing anything. For almost everything, the Formula Lab and the free Google Sheets or Excel app are enough.",
   goals:[
     "Find your way around a spreadsheet on a phone or a computer: cells, addresses, ranges and the formula bar",
     "Write formulas that follow the order of operations, and use relative, absolute and mixed references so that copies stay correct",
@@ -145,7 +145,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {h:"Meet the Formula Lab",
           body:[
-            "The **Formula Lab** is a small practice spreadsheet inside this app. It works on a phone, needs no account and checks your work. Here is how to use it:",
+            "The **Formula Lab** is a small practice spreadsheet inside this app. It needs no account and checks your work. Here is how to use it:",
             {
               ol:[
                 "Tap a **Practice in the Formula Lab** link. A challenge opens with a small sheet. The gold cell is where your answer goes.",
@@ -2234,7 +2234,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             {
               table:[
                 ["Habit", "Instead"],
-                ["Color means something (yellow = sold)", "Add a column: Sold = Yes/No. Color can then highlight it, as a bonus."],
+                ["Color means something (yellow = sold)", "Add a column: Sold = Yes or No. Color can then highlight it, as a bonus."],
                 ["Units typed in cells (“5 kg”)", "Put the unit in the header (Kg) and just the number in the cell."],
                 ["Blank rows to separate groups", "Add a column for the group, and use sorting or filters."],
                 ["Totals mixed in with the data", "Put totals above the table, on another sheet, or use a table’s total row."],
@@ -2401,7 +2401,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             }
           }
         ],
-        proof:"A tidy version of the club list with one header row, real dates, plain numbers and consistent Yes/No entries, checked with SUM and COUNTIF."
+        proof:"A tidy version of the club list with one header row, real dates, plain numbers and consistent Yes and No entries, checked with SUM and COUNTIF."
       },
       read:[
         {book:"wss",
@@ -3415,7 +3415,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         ],
         pro:[
           "Sizes differ by app. Desktop Excel worksheets have 1,048,576 rows and 16,384 columns (to column XFD); Google Sheets and Numbers have their own limits on cells per spreadsheet or table, which are far below what a database can hold. For data in the millions of rows, a database or a data tool is the better home.",
-          "File formats matter when sharing. Excel saves .xlsx, LibreOffice saves the open .ods format (OpenDocument), Numbers saves .numbers, and Google Sheets lives online but downloads as .xlsx, .ods, .pdf or .csv. Each app can open the others’ main formats, with some loss of features that only one app has. See Unit 2’s {{file-formats}} and this unit’s {{csv-files}}.",
+          "File formats matter when sharing. Excel saves .xlsx, LibreOffice saves the open .ods format (OpenDocument), Numbers saves .numbers, and Google Sheets is online but downloads as .xlsx, .ods, .pdf or .csv. Each app can open the others’ main formats, with some loss of features that only one app has. See Unit 2’s {{file-formats}} and this unit’s {{csv-files}}.",
           "Professional habits that prevent most problems:",
           {
             list:[
@@ -4308,7 +4308,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {t:"Spreadsheets have a special subtract-dates button",
           why:"You don’t need a special tool. Ordinary subtraction works because dates are numbers underneath."
         },
-        {t:"Dates are stored as text and the app reads the words",
+        {t:"Dates are stored as text, and the app reads the words to count days",
           why:"Text can’t be subtracted. Real dates are numbers; dates stored as text would give #VALUE!."
         },
         {t:"Only Excel can do this", why:"Google Sheets, LibreOffice Calc and Numbers all calculate with dates."}
@@ -4533,7 +4533,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       options:[
         {t:"The formula divides by a cell that is empty or 0", ok:true, why:"Dividing by zero is undefined; empty cells count as 0."},
         {t:"A function name is misspelled", why:"That gives #NAME?."},
-        {t:"A lookup didn’t find its value", why:"That gives #N/A."},
+        {t:"A lookup didn’t find its value in the table", why:"That gives #N/A."},
         {t:"The column is too narrow", why:"A narrow column shows ####, which isn’t an error."}
       ]
     },
@@ -4895,7 +4895,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"SUM adds every number in the range. The left alignment shows that two of the values are text."
         },
         {t:"The cells are formatted to hide decimals", why:"A format can’t remove a value from a total. Text values are skipped."},
-        {t:"The sheet needs to be saved before it recalculates", why:"Spreadsheets recalculate by themselves. The values are the problem."}
+        {t:"The sheet needs to be saved before it recalculates the total", why:"Spreadsheets recalculate by themselves. The values are the problem."}
       ]
     },
     {id:"t1u9-q62", lesson:"t1u9-l9", level:1, q:"What does `<>` mean in a comparison?",
@@ -5056,13 +5056,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
     {id:"t1u9-q78", lesson:"t1u9-l12", level:3, q:"Why is `IFNA` usually a safer wrapper for a lookup than `IFERROR`?",
       options:[
         {
-          t:"IFNA replaces only “not found”, so real mistakes such as #REF! still show",
+          t:"IFNA replaces only “not found”, so real mistakes still show",
           ok:true,
           why:"IFERROR hides every error, including the ones you need to see and fix."
         },
         {t:"IFNA is faster than IFERROR", why:"Speed isn’t the reason. IFNA hides less."},
         {t:"IFERROR doesn’t work with lookups", why:"It does work, but it hides too much."},
-        {t:"IFNA fixes the lookup so it finds the value", why:"IFNA only changes what is shown when nothing is found."}
+        {t:"IFNA fixes the lookup, so that it finds the value after all", why:"IFNA only changes what is shown when nothing is found."}
       ]
     },
     {id:"t1u9-q79", lesson:"t1u9-l12", level:1, q:"In Excel, a cell with a date shows `########`. What should you do?",

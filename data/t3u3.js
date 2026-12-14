@@ -256,7 +256,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use a real column of text, or the Town column in your Cleaning practice sheet.", tasks:[
      {t:"Find the hidden spaces in a real column", how:["Pick a text column that came from other people: a sign-up list, a contacts export or a downloaded table.","In a new column next to it, type `=LEN(A2)-LEN(TRIM(A2))` (change A to your column’s letter) and copy it down.","Count the rows that show a number above 0. Those cells have extra spaces.","In the next column, type `=TRIM(A2)` and copy it down. Compare the two columns row by row."], write:"How many cells had extra spaces? Did any cell still look wrong after TRIM?"},
-     {t:"Freeze the trimmed column (works on a phone in the Google Sheets app)", how:["**Phone (Google Sheets app):** select the column of TRIM formulas: tap the first cell, then drag the blue dot at its corner down to the last one. Tap the selection and choose **Copy**.","Tap the first cell of an empty column, tap it again, and choose **Paste special → Paste values only**.","Tap a pasted cell: the bar at the top now shows plain text, not a formula that starts with `=`.","**On a computer:** follow the next steps for your app (choose it with the app buttons above)."], app:{
+     {t:"Freeze the trimmed column (the Google Sheets app can do this too)", how:["**Phone (Google Sheets app):** select the column of TRIM formulas: tap the first cell, then drag the blue dot at its corner down to the last one. Tap the selection and choose **Copy**.","Tap the first cell of an empty column, tap it again, and choose **Paste special → Paste values only**.","Tap a pasted cell: the bar at the top now shows plain text, not a formula that starts with `=`.","**On a computer:** follow the next steps for your app (choose it with the app buttons above)."], app:{
        ms:["Select the column of TRIM formulas and copy it ([[kbd:Ctrl]] + [[kbd:C]]).","Click the first cell of an empty column and choose **Home → Paste → Paste Values**.","Click a pasted cell: the formula bar now shows plain text, not a formula."],
        google:["Select the column of TRIM formulas and copy it.","Right-click the first cell of an empty column and choose **Paste special → Values only**.","Click a pasted cell: the formula bar now shows plain text."],
        libre:["Select the column of TRIM formulas and copy it.","Click the first cell of an empty column and choose **Edit → Paste Special → Paste Only Text**.","Click a pasted cell to check that it holds text, not a formula."],
@@ -529,7 +529,7 @@ ICA.addUnit({
     {id:"t3u3-l3-x2", after:3, type:"order", q:"Put the steps for creating an OpenRefine project from a CSV file in order.", items:[
       {t:"Start OpenRefine and wait for the browser to open the start screen", why:"The program must be running first; start-up can take a while."},
       {t:"Choose Create project → This Computer, pick the file and click Next »", why:"You choose the source and upload it to your own OpenRefine."},
-      {t:"Check the preview: encoding, separator, header rows and trim/parse options", why:"Fix import problems here, before the project exists."},
+      {t:"Check the preview: encoding, separator, header rows, and the trimming and parsing options", why:"Fix import problems here, before the project exists."},
       {t:"Name the project and click Create project »", why:"OpenRefine now makes its own copy of the data. The original file is untouched."},
       {t:"Look through the grid and check the number of rows", why:"With the project created, start by looking."}]},
     {id:"t3u3-l3-x5", after:4, type:"sort", q:"Which import option would Hana choose for each situation?", buckets:["Character encoding","Trim whitespace on import","Attempt to parse into numbers"], items:[
@@ -1245,7 +1245,7 @@ ICA.addUnit({
       "In OpenRefine, **Undo / Redo → Extract…** turns checked steps into JSON text; save it in a plain text file. On a new file with the same column names, **Apply…** the JSON and click **Run operations** (“Perform operations” in older versions).",
       "Limits: single-cell edits can’t be extracted; cluster merges repeat only the specific values they saw; going back in history and then doing something new erases the later steps.",
       "**Export → OpenRefine project archive to file** saves a `.openrefine.tar.gz` with the data and full history; **Import project** opens it elsewhere. It contains the raw data too, so don’t share it if cleaning removed personal details.",
-      {table:[["Log field","Example"],["Files in/out","raw_2026-10.csv (180 rows) → clean (171)"],["Tool and version","OpenRefine 3.10.0, steps in clean_steps.json"],["Step + rule + count","Trimmed all text columns (9 cells)"],["Decision + reason","Kerrow North kept separate: different place"],["Checks","3 towns (Port Ellis, Kerrow, Kerrow North); total hours unchanged"]]},
+      {table:[["Log field","Example"],["Files in and out","raw_2026-10.csv (180 rows) → clean (171)"],["Tool and version","OpenRefine 3.10.0, steps in clean_steps.json"],["Step + rule + count","Trimmed all text columns (9 cells)"],["Decision + reason","Kerrow North kept separate: different place"],["Checks","3 towns (Port Ellis, Kerrow, Kerrow North); total hours unchanged"]]},
       "Apply operations only to files with the same column names; a step that refers to a missing column fails or does nothing. Afterwards, look at the facets again: new data often brings new variants that last month’s recipe doesn’t cover. Add the new steps to both the JSON and the log.",
       "Name files so their role is obvious: `…_raw`, `…_clean`, `…_removed`, `clean_steps.json`, `cleaning_log.txt`, with dates in [[iso-date|ISO order]] (2026-10) so they sort correctly."
      ],
@@ -1310,7 +1310,7 @@ ICA.addUnit({
      {t:"The spreadsheet removed the accents", why:"The accents aren’t removed; they’re shown as two wrong characters each."}]},
    {id:"t3u3-q06", lesson:"t3u3-l1", level:1, q:"Why should you keep the raw data file untouched while cleaning?", options:[
      {t:"So you can redo or check the cleaning later if a mistake is found", ok:true, why:"Right. With the raw file and a log, any step can be repeated or corrected."},
-     {t:"Because spreadsheets can’t edit raw files", why:"They can; that’s exactly the risk."},
+     {t:"Because spreadsheet apps can’t safely edit a file that holds raw data", why:"They can; that’s exactly the risk."},
      {t:"Because raw files are always correct", why:"Raw files are often messy. They are kept as evidence, not because they’re right."},
      {t:"To save storage space", why:"Keeping a copy uses more space, not less; it’s worth it."}]},
    {id:"t3u3-q07", lesson:"t3u3-l1", level:2, q:"Why is trimming whitespace usually done before standardizing spellings?", options:[
@@ -1489,7 +1489,7 @@ ICA.addUnit({
      {t:"have no effect", why:"The cutoff decides which pairs count as matches; changing it changes the results."}]},
    {id:"t3u3-q41", lesson:"t3u3-l10", level:1, q:"In OpenRefine, how do you save your cleaning steps to reuse on another file?", options:[
      {t:"Undo / Redo → Extract…, check the steps, and save the JSON", ok:true, why:"Right. Later, Apply… pastes that JSON into another project and Run operations replays it."},
-     {t:"Export → Comma-separated value", why:"That exports the data, not the steps."},
+     {t:"Export → Comma-separated value, which saves the steps with the data", why:"That exports the data, not the steps."},
      {t:"Copy the text facet", why:"Facets are views; they aren’t a record of changes."},
      {t:"Take a screenshot of the grid", why:"A picture can’t be replayed."}]},
    {id:"t3u3-q42", lesson:"t3u3-l10", level:2, q:"Which kind of change can’t be extracted from OpenRefine’s history and replayed?", options:[
@@ -1498,8 +1498,8 @@ ICA.addUnit({
      {t:"A cluster merge", why:"Merges are recorded as mass edits and can be extracted (though they only cover the values they saw)."},
      {t:"Removing duplicate rows", why:"This is a recorded operation that can be extracted."}]},
    {id:"t3u3-q43", lesson:"t3u3-l10", level:2, q:"Dmitri is about to export his OpenRefine project of 180 rows as a CSV. How can he make sure the file will contain all 180 rows?", options:[
-     {t:"Click Remove all in the Facet / Filter panel, then check that the count says 180 rows", ok:true, why:"Right. Most exports include only the rows matching the current facets and filters, with no warning. Removing them and checking the count makes sure nothing is left out."},
-     {t:"Nothing: CSV exports always include every row", why:"Most exports follow the current selection. That is the facet trap."},
+     {t:"Remove all facets and filters, then check that the count says 180 rows", ok:true, why:"Right. Most exports include only the rows matching the current facets and filters, with no warning. Removing them and checking the count makes sure nothing is left out."},
+     {t:"Nothing: a CSV export always includes every row in the project, filtered or not", why:"Most exports follow the current selection. That is the facet trap."},
      {t:"Sort the rows first", why:"Sorting changes the order, not which rows are selected."},
      {t:"Export twice and compare the files", why:"Both exports would use the same selection. Check the facets and the row count instead."}]},
    {id:"t3u3-q44", lesson:"t3u3-l10", level:2, q:"Oluwaseun’s colleague has her own copy of the raw survey file. Which file lets her repeat his OpenRefine cleaning steps without him sending her any data?", options:[
@@ -1520,7 +1520,7 @@ ICA.addUnit({
    {id:"t3u3-q47", lesson:"t3u3-l2", level:2, q:"Sione cleaned a Town column with `=TRIM(A2)` in helper column B. Now he deletes column A to tidy up. What happens to column B?", options:[
      {t:"Its formulas break, because they point to cells that no longer exist", ok:true, why:"Right. The formulas still depend on column A. Copy column B and paste values only first; then the cleaned text no longer needs column A. (Better still, keep column A as the raw data.)"},
      {t:"Nothing: the cleaned text stays as it is", why:"The cells in B hold formulas, not text. Without column A, the formulas have nothing to work on."},
-     {t:"Column B moves into column A and keeps working", why:"Deleting column A does move B to the left, but its formulas lose the cells they referred to and show an error."},
+     {t:"Column B moves into column A, and its formulas keep working as before", why:"Deleting column A does move B to the left, but its formulas lose the cells they referred to and show an error."},
      {t:"The spreadsheet undoes the TRIM", why:"The formulas don’t undo anything. They fail, because their input is gone."}]},
    {id:"t3u3-q48", lesson:"t3u3-l2", level:2, q:"Cell A2 holds `Port`, a line break, then `Ellis`. Which formula gives `Port Ellis`, with a space?", options:[
      {t:"`=TRIM(SUBSTITUTE(A2, CHAR(10), \" \"))`", ok:true, why:"Right. CHAR(10) is the line break. SUBSTITUTE swaps it for a space, and TRIM removes any extra spaces."},
@@ -1536,7 +1536,7 @@ ICA.addUnit({
      {t:"Replace changes the text wherever it appears, including inside other words", ok:true, why:"Right. Unless you match the whole cell, find and replace changes every place the text occurs. Check the matches with Find first."},
      {t:"Because Match case was on", why:"Match case makes capitals count. `Stella` starts with a capital S-t, so it matches either way."},
      {t:"Because the column is formatted as text", why:"Formatting has nothing to do with it. Replace works on the characters."},
-     {t:"Because Replace All only looks at the start of each cell", why:"It looks everywhere in the cell, which is the problem here."}]},
+     {t:"Because Replace All only looks at the start of each word in the cell, not the end", why:"It looks everywhere in the cell, which is the problem here."}]},
    {id:"t3u3-q51", lesson:"t3u3-l6", level:1, q:"How is LibreOffice’s **Format → Text → UPPERCASE** different from the formula `=UPPER(A2)`?", options:[
      {t:"It changes the selected cells themselves, so the original text is replaced", ok:true, why:"Right. Menu commands like this clean in place. Use them on a copy. A formula puts the result in another cell and leaves A2 as it was."},
      {t:"It gives a different result from UPPER", why:"Both make every letter a capital. The difference is where the result goes."},
@@ -1544,7 +1544,7 @@ ICA.addUnit({
      {t:"There is no difference at all", why:"There is: the menu command overwrites the original, and the formula doesn’t."}]},
    {id:"t3u3-q52", lesson:"t3u3-l6", level:3, q:"Lucía’s member list has names that people typed themselves, carefully, such as `McKenzie`, `van der Berg` and `O'Neill`. A colleague suggests running PROPER on the whole column. What should she do?", options:[
      {t:"Leave those names as typed: PROPER would change some of them wrongly", ok:true, why:"Right. PROPER would give `Mckenzie` and `Van Der Berg`. Names typed carefully by their owners are already right."},
-     {t:"Run PROPER, because it always knows how names are written", why:"PROPER follows one simple rule. It doesn’t know family spellings such as McKenzie."},
+     {t:"Run PROPER, because it knows how names such as McKenzie and O'Neill are written", why:"PROPER follows one simple rule. It doesn’t know family spellings such as McKenzie."},
      {t:"Run UPPER instead, so every name looks the same", why:"That makes them look the same, but it throws away the way people write their own names."},
      {t:"Delete the names with unusual capitals", why:"Unusual isn’t wrong. Deleting real names loses data."}]},
    {id:"t3u3-q53", lesson:"t3u3-l7", level:1, q:"In Excel for Microsoft 365, which formula splits `Kerrow, Mon` in A2 into `Kerrow` and `Mon`?", options:[
@@ -1553,13 +1553,13 @@ ICA.addUnit({
      {t:"`=SUBSTITUTE(A2, \",\", \"\")`", why:"That removes the comma but leaves one cell: `Kerrow Mon`."},
      {t:"`=TRIM(A2)`", why:"TRIM removes extra spaces. It doesn’t split."}]},
    {id:"t3u3-q54", lesson:"t3u3-l7", level:3, q:"Amara’s survey uses 999 for “not asked” in an Age column. AVERAGE gives 356.3, which can’t be right for adults. What is the best fix?", options:[
-     {t:"Turn each 999 into a blank cell in the clean copy, and write the rule in the notes", ok:true, why:"Right. AVERAGE skips blank cells, so only real ages are averaged. The note tells others what 999 meant and what you did."},
+     {t:"Turn each 999 into a blank in the clean copy, and note the rule", ok:true, why:"Right. AVERAGE skips blank cells, so only real ages are averaged. The note tells others what 999 meant and what you did."},
      {t:"Turn each 999 into 0", why:"Zero is a real value. It would pull the average down instead of up."},
      {t:"Delete the rows with 999", why:"The rest of each row may be good data. Blank the age instead."},
-     {t:"Leave it: 999 is in the raw data, so it must stay", why:"The raw file keeps the 999. The clean copy should show it as missing, with the rule written down."}]},
+     {t:"Leave it: 999 is in the raw data, so it must also stay in the clean copy", why:"The raw file keeps the 999. The clean copy should show it as missing, with the rule written down."}]},
    {id:"t3u3-q55", lesson:"t3u3-l7", level:2, q:"Before using Data → Text to Columns on column B, why should you insert empty columns to the right of it?", options:[
-     {t:"The split parts are written into the columns to the right and overwrite what is there", ok:true, why:"Right. Text to Columns writes over the neighboring columns. Empty columns keep your other data safe."},
-     {t:"Text to Columns only works next to an empty column", why:"It runs either way. The risk is that it overwrites data."},
+     {t:"The split parts overwrite whatever is in the columns to the right", ok:true, why:"Right. Text to Columns writes over the neighboring columns. Empty columns keep your other data safe."},
+     {t:"Text to Columns only works when the column next to it is completely empty", why:"It runs either way. The risk is that it overwrites data."},
      {t:"Empty columns make the split faster", why:"Speed isn’t the reason. Protecting the data next to it is."},
      {t:"So that leading zeros are kept", why:"Leading zeros are kept by choosing Text as the column type, not by adding columns."}]},
    {id:"t3u3-q56", lesson:"t3u3-l8", level:1, q:"In a text facet, which sort helps you spot rare values, which are often typos?", options:[
@@ -1570,7 +1570,7 @@ ICA.addUnit({
    {id:"t3u3-q57", lesson:"t3u3-l8", level:2, q:"In OpenRefine, Hana adds a **text filter** with `ellis` on the town column. What does the grid show?", options:[
      {t:"Only the rows whose town contains the text `ellis`", ok:true, why:"Right. A text filter narrows the rows to those containing the text you type."},
      {t:"Every distinct town with its count", why:"That is what a text facet shows. A filter narrows the rows instead."},
-     {t:"The rows whose town does not contain `ellis`", why:"A filter shows the matches, not the others."},
+     {t:"Only the rows whose town does not contain the text `ellis`", why:"A filter shows the matches, not the others."},
      {t:"Nothing changes until she exports", why:"Filters change which rows match straight away. That is also why they affect exports."}]},
    {id:"t3u3-q58", lesson:"t3u3-l4", level:1, q:"The manual recommends working from the strictest clustering method to the loosest. Which method should you try first?", options:[
      {t:"Key collision with fingerprint", ok:true, why:"Right. Fingerprint is the strictest: it groups only values that differ in capitals, spaces, punctuation, accents or word order."},
@@ -1594,7 +1594,7 @@ ICA.addUnit({
      {t:"Shift only (morning or afternoon)", why:"Every morning shift would count as a duplicate of every other morning shift."}]},
    {id:"t3u3-q62", lesson:"t3u3-l10", level:3, q:"Mei’s log says the hours total was 512 before cleaning and 498 after a step that only merged town spellings. What should she do?", options:[
      {t:"Look for the problem: a spelling fix should change no totals", ok:true, why:"Right. Merging town spellings changes town cells, not hours. A total that moves means a step did more than planned. Undo it, or check the history."},
-     {t:"Nothing: totals often change a little during cleaning", why:"Totals change only for reasons you can explain, such as removed duplicates. A spelling fix isn’t one."},
+     {t:"Nothing: totals often change a little during cleaning, so a small drop is fine", why:"Totals change only for reasons you can explain, such as removed duplicates. A spelling fix isn’t one."},
      {t:"Update the log to say 498 and carry on", why:"Writing down a wrong number doesn’t fix it. Find out why it changed first."},
      {t:"Start again with a different tool", why:"The tool isn’t the problem. The before-and-after check shows where to look."}]}
   ]

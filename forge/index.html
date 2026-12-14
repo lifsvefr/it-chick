@@ -100,13 +100,13 @@ var KINDS = [
   ["worksheet","Worksheet","A lesson’s practice exercises on paper, with the answer key at the end."],
   ["quiz","Quiz","A lesson’s check questions or the unit checkpoint, with answers on a separate page."],
   ["notes","Notes pages","A lesson’s Apply tasks with space to write."],
-  ["reading","Reading checklist","Every reading for a unit, with boxes to tick."],
+  ["reading","Reading checklist","Every reading for a unit, with boxes to check."],
   ["portfolio","My portfolio","Everything you wrote in a unit’s Apply tasks, your self-checks and scores, ready to keep or show."],
   ["capstone","My capstone record","The capstone project for the chosen unit’s track: the brief, your notes for each stage and your rubric self-check."]
 ];
 var L = "ABCDEFGHIJ";
 
-function setTitle(t){ document.title = t + " · Printer"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Printer" ? "Printer · IT CHICK Academy" : t + " · Printer"; bar.querySelector(".title").textContent = t; }
 function seeded(id){ var h = 0; for (var i = 0; i < id.length; i++) h = (h*31 + id.charCodeAt(i)) >>> 0; return function(){ h = (h*1103515245 + 12345) >>> 0; return h / 4294967296; }; }
 function shuf(n, id){ var a = []; for (var i = 0; i < n; i++) a.push(i); var r = seeded(id); for (var j = n-1; j > 0; j--){ var k = Math.floor(r()*(j+1)); var t = a[j]; a[j] = a[k]; a[k] = t; } return a; }
 function dot(s){ return /[.!?:;,…)”’"]$/.test(s.replace(/<[^>]+>/g,"").trim()) ? s : s + "."; }

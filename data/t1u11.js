@@ -162,7 +162,7 @@ ICA.addUnit({
     ]},
     {id:"t1u11-l1-x9", after:7, type:"mcq", q:"Hana emailed a school office on Monday asking for a form by Thursday. It is now Friday and nobody has replied. What should she do first?", options:[
       {t:"Reply to her own email with a short, polite reminder and a new deadline", ok:true, why:"The reminder stays in the same thread, so the office sees her first message underneath. Short and kind works best."},
-      {t:"Send a new email with the subject “SECOND REQUEST!!!”", why:"Capitals and exclamation marks read as angry. A new email also separates the reminder from the original request."},
+      {t:"Send a new email with the subject “SECOND REQUEST!!!” in capital letters", why:"Capitals and exclamation marks read as angry. A new email also separates the reminder from the original request."},
       {t:"Wait another month in case they are busy", why:"Her deadline has already passed. A polite reminder now is normal and helpful."},
       {t:"Email the head of the school to complain", why:"Going over someone’s head after one missed reply feels like an attack. Try one polite reminder first, then phone."}
     ]},
@@ -399,7 +399,7 @@ ICA.addUnit({
       "In Gmail this **needs a computer** (a library or borrowed computer works, because the change is saved in your account):",
       {ol:[
         "Search for `in:inbox older_than:30d`.",
-        "Tick the **select** box above the list. This selects only the emails on the first page, usually 50.",
+        "Check the **select** box above the list. This selects only the emails on the first page, usually 50.",
         "Select the link that appears above the list: **Select all conversations that match this search**. Now everything is selected, even thousands.",
         "Select **Archive**."
       ]},
@@ -433,7 +433,7 @@ ICA.addUnit({
       {t:"Read every email from oldest to newest this weekend", why:"That could take days, and most of the mail no longer needs anything. A fresh start plus search is far more realistic."},
       {t:"Create 30 folders and sort every email into one", why:"Sorting 9,000 emails by hand is slow, and most will never be opened again. Search can find them if needed."}
     ]},
-    {id:"t1u11-l2-x9", after:7, type:"mcq", q:"Kemal searched Gmail for `in:inbox older_than:30d`, ticked the select box and chose Archive. Only 50 emails left his inbox, out of 3,000. What did he miss?", options:[
+    {id:"t1u11-l2-x9", after:7, type:"mcq", q:"Kemal searched Gmail for `in:inbox older_than:30d`, checked the select box and chose Archive. Only 50 emails left his inbox, out of 3,000. What did he miss?", options:[
       {t:"The link “Select all conversations that match this search”", ok:true, why:"The select box picks only the emails on the first page. The link above the list then selects every match, and Archive moves them all."},
       {t:"He should have used `older_than:30` without the d", why:"`30d` is correct: d means days. The search found the right emails; only the selection was too small."},
       {t:"Gmail can archive only 50 emails a day", why:"There is no such limit. Selecting all matching conversations archives thousands at once."},
@@ -575,7 +575,7 @@ ICA.addUnit({
     ]},
     {id:"t1u11-l7-x1", after:6, type:"mcq", q:"Ana opens an email asking her to check a 30-page report by next Friday. She can’t do it now. Using the routine from the lesson, what should she do?", options:[
       {t:"Defer it: snooze or star it, and put time for the report in her calendar", ok:true, why:"It needs real time, so she defers it. Snoozing or starring keeps it visible, and a calendar slot makes sure the time exists."},
-      {t:"Do it now, because every email should be answered at once", why:"The two-minute idea is for small tasks. A 30-page report needs planned time."},
+      {t:"Do it now, because every email should be answered at once, whatever it is", why:"The two-minute idea is for small tasks. A 30-page report needs planned time."},
       {t:"Mark it as unread so she remembers", why:"Unread emails get lost among other unread emails. She would read it again and still not plan the time."},
       {t:"Drop it: archive it and hope she remembers", why:"Archiving is for emails that need nothing more. This one still needs her."}
     ]}
@@ -711,7 +711,7 @@ ICA.addUnit({
       {t:"Important!!!", b:1, why:"Shouting, with no topic."}
     ]}
    ],
-   apply:{intro:"Choose your calendar app with the buttons below. Each step says whether it works on a phone.", tasks:[
+   apply:{intro:"Choose your calendar app with the buttons below. Each step says when it needs a computer.", tasks:[
      {t:"Check your calendar’s time zone", app:{
        ms:["**Outlook app:** the app uses your phone’s time zone. Check it in your phone’s settings (see the lesson).","**On a computer:** **Settings** (gear) → **Calendar → View**, and check **Display my calendar in time zone** is your own zone."],
        google:["**Google Calendar app:** tap **☰ → Settings → General** and check **Use device time zone** is on.","**On a computer:** **Settings** (gear) → **Settings → General → Time zone**, and check **Primary time zone**."],
@@ -992,8 +992,8 @@ ICA.addUnit({
       {t:"Share short notes with decisions and actions afterward", why:"Notes inform people who couldn’t attend and are a record to check later."}
     ]},
     {id:"t1u11-l3-x6", after:6, type:"mcq", q:"Kenji is about to share his screen in a call with a client, from his laptop. Which is the best preparation?", options:[
-      {t:"Share only the window he needs, close private tabs and turn on Do Not Disturb", ok:true, why:"Sharing one window limits what’s visible, and Do Not Disturb stops private notifications appearing in front of the client."},
-      {t:"Share his whole screen so he can switch between apps quickly", why:"Possible, but everything on screen, including notifications and other windows, becomes visible. Share a window when you can."},
+      {t:"Share only the window he needs, close private tabs and use Do Not Disturb", ok:true, why:"Sharing one window limits what’s visible, and Do Not Disturb stops private notifications appearing in front of the client."},
+      {t:"Share his whole screen, so that he can switch between all his apps quickly", why:"Possible, but everything on screen, including notifications and other windows, becomes visible. Share a window when you can."},
       {t:"Turn his camera off so the client can’t see his screen", why:"The camera and screen sharing are separate; turning the camera off doesn’t hide the shared screen."},
       {t:"Mute himself while presenting", why:"He needs to speak while presenting. Muting is for when you’re not talking."}
     ]},
@@ -1627,7 +1627,7 @@ ICA.addUnit({
       "Data-protection regulators treat misdirected email as a common cause of personal-data breaches. The UK ICO suggests organizations consider technical measures such as turning off address autocomplete, alerts that warn senders when they use the Cc field, and a send delay to catch errors. Individuals can copy the cheapest one: **add recipients last**.",
       "For readers using a second language or translation tools, plain-language practice helps everyone: one idea per sentence, active voice, concrete verbs, and numbers and dates in unambiguous formats (ISO 8601 such as 2026-11-12, or the month written out). Avoid ALL CAPS, which reads as shouting and is harder to read.",
       "Emails at work are records. They can be disclosed in disputes or data-access requests (Unit 5: {{data-protection-laws}}), forwarded without your knowledge, and archived for years. Write as if the person discussed might one day read it.",
-      {tip:"For anything heated, write the draft, don’t send it, and suggest a call. Text strips out tone; a five-minute conversation often resolves what ten emails escalate."}
+      {tip:"For anything heated, write the draft, don’t send it, and suggest a call. Text strips out tone; a short conversation often resolves what ten emails make worse."}
      ]
     },
     related:["to-cc-bcc","email-attachments-links","phishing","collaboration-norms"],
@@ -1706,7 +1706,7 @@ ICA.addUnit({
       "**Outlook** offers a Filters button (From, To, Subject, dates, attachments) and keywords such as `HasAttachment:yes`. **Thunderbird** has a Quick Filter bar for the current folder and a global search. **Apple Mail** builds searches from suggestions such as “From:” and “Subject contains:”.",
       "**Unsubscribe vs spam vs block:** unsubscribe from lists you joined; report spam for unsolicited bulk mail; report phishing for scams; block a single sender (blocking doesn’t unsubscribe you). Gmail’s **Manage subscriptions** page lists frequent senders with an Unsubscribe button.",
       "**A simple routine:** at set times, go through new mail once and decide for each email: **do** it (if it takes a couple of minutes), **defer** it (flag, star or snooze it and put time in your calendar), **delegate** it (forward with a clear ask, then move it to Waiting), or **drop** it (archive, delete or unsubscribe). Three folders or labels, Action, Waiting and Reference, are enough for most people.",
-      "**Fresh start:** search `in:inbox older_than:30d` in Gmail (or sort by date in other apps), tick the select box, then select **Select all conversations that match this search** (on a computer; the box alone selects only one page, usually 50), and archive. Nothing is lost, and the routine applies to new mail from today."
+      "**Fresh start:** search `in:inbox older_than:30d` in Gmail (or sort by date in other apps), check the select box, then select **Select all conversations that match this search** (on a computer; the box alone selects only one page, usually 50), and archive. Nothing is lost, and the routine applies to new mail from today."
      ],
      pro:[
       "Labels and folders model email differently. A folder is a single location; a label is metadata, so one message can belong to several views. Gmail’s Inbox is itself a label, which is why archiving simply removes it. With IMAP, other email apps show Gmail labels as folders, and one email with two labels may appear in two folders (but is stored once).",
@@ -2091,7 +2091,7 @@ ICA.addUnit({
    ]},
    {id:"t1u11-q18", lesson:"t1u11-l2", level:2, q:"Oluwaseun archived every inbox email older than 30 days. A week later he needs a receipt from last year. Where is it?", options:[
      {t:"In All Mail (or the Archive folder), and search finds it", ok:true, why:"Archiving only took it out of the inbox. It is kept and searchable."},
-     {t:"Gone: archived mail is deleted after 30 days", why:"That describes the Trash. Archived mail stays until you delete it."},
+     {t:"Gone: archived mail is deleted for good after 30 days in the archive", why:"That describes the Trash. Archived mail stays until you delete it."},
      {t:"In the Spam folder", why:"Archiving doesn’t move mail to Spam. That only happens when mail is reported as spam or caught by the filter."},
      {t:"Only on the computer where he archived it", why:"Archiving is saved in the account, so the email is archived on every device he uses."}
    ]},
@@ -2122,7 +2122,7 @@ ICA.addUnit({
    {id:"t1u11-q23", lesson:"t1u11-l8", level:2, q:"An email says “Call at 9:00 IST on Friday.” IST is used for India Standard Time, Irish Standard Time and Israel Standard Time. What should you do?", options:[
      {t:"Ask which place is meant, or ask for a calendar invitation", ok:true, why:"Abbreviations aren’t unique. A city name, a UTC time or an invitation that converts the time for you removes the doubt."},
      {t:"Assume India, because IST is India Standard Time", why:"It may be, but Ireland and Israel use the same letters. A wrong guess means missing the call by hours."},
-     {t:"Treat it as UTC, because that is the world’s reference", why:"IST is not UTC. India and Israel are always ahead of UTC, and Ireland is 1 hour ahead in summer."},
+     {t:"Treat it as UTC, because that is the world’s reference time for calls", why:"IST is not UTC. India and Israel are always ahead of UTC, and Ireland is 1 hour ahead in summer."},
      {t:"Join at 9:00 your own time", why:"That is only right if you happen to be in the same zone as the sender."}
    ]},
    {id:"t1u11-q24", lesson:"t1u11-l9", level:1, q:"What should a meeting agenda include?", options:[
@@ -2134,13 +2134,13 @@ ICA.addUnit({
    {id:"t1u11-q25", lesson:"t1u11-l9", level:3, q:"Hana needs comments from four colleagues on a two-page draft by Friday. Nothing needs to be decided together. What’s the best approach?", options:[
      {t:"Share the draft and ask for comments in the document by Friday", ok:true, why:"Each person can comment when they have time, and the comments stay next to the text. No meeting time is needed."},
      {t:"Book a one-hour meeting to read the draft together", why:"Four hours of combined time for comments people can add on their own."},
-     {t:"Email the draft as an attachment and combine the four replies", why:"Four separate copies must then be combined by hand."},
+     {t:"Email the draft as an attachment and combine the four replies herself", why:"Four separate copies must then be combined by hand."},
      {t:"Ask each colleague to phone her with their comments", why:"Four calls take longer, and the comments aren’t written next to the text."}
    ]},
    {id:"t1u11-q26", lesson:"t1u11-l9", level:2, q:"Ana will share her phone’s screen in a video call. What should she do first?", options:[
-     {t:"Turn on Do Not Disturb, because notifications can appear on the shared screen", ok:true, why:"On a phone, sharing often shows the whole screen. Silencing notifications keeps private messages from appearing in front of everyone."},
+     {t:"Turn on Do Not Disturb, so notifications don’t show while she shares", ok:true, why:"On a phone, sharing often shows the whole screen. Silencing notifications keeps private messages from appearing in front of everyone."},
      {t:"Turn off her camera, so the screen stays private", why:"The camera and screen sharing are separate. Turning the camera off hides nothing on the screen."},
-     {t:"Mute her microphone, so nobody sees her notifications", why:"Muting stops sound from the microphone. It doesn’t stop notifications appearing on screen."},
+     {t:"Mute her microphone, so that nobody can see or hear her notifications", why:"Muting stops sound from the microphone. It doesn’t stop notifications appearing on screen."},
      {t:"Nothing: notifications never appear while sharing", why:"They can. That is why the lesson says to silence them before you start."}
    ]},
    {id:"t1u11-q27", lesson:"t1u11-l9", level:3, q:"Kenji’s team uses an AI note-taker that records and transcribes calls. A new client joins today’s call. What should Kenji do?", options:[
@@ -2235,7 +2235,7 @@ ICA.addUnit({
    ]},
    {id:"t1u11-q42", lesson:"t1u11-l5", level:3, q:"Hana wants the five volunteers running Saturday’s event to have the hall’s Wi-Fi password. The #volunteers channel has 80 members. What should she do?", options:[
      {t:"Send it privately to the five, or share it through a password manager", ok:true, why:"Only the people who need it get it, and it doesn’t stay in a channel history that 80 people can search."},
-     {t:"Post it in the channel, since it’s only the guest Wi-Fi", why:"Anyone of the 80, now or later, can find it in the history. Passwords stay out of channels."},
+     {t:"Post it in the channel, since it’s only the guest Wi-Fi password anyway", why:"Anyone of the 80, now or later, can find it in the history. Passwords stay out of channels."},
      {t:"Post it with @channel so the five see it quickly", why:"That spreads it to all 80, with a notification."},
      {t:"Post it, then delete the message after an hour", why:"People may already have seen or copied it, and notifications may show it. Deleting isn’t reliable."}
    ]},
@@ -2265,9 +2265,9 @@ ICA.addUnit({
      {t:"PLEASE ANSWER", why:"Capitals read as shouting, and the topic is still missing."}
    ]},
    {id:"t1u11-q47", lesson:"t1u11-l1", level:3, q:"Lucía asked a supplier for a price by Wednesday. It is Friday, with no reply. Which follow-up is best?", options:[
-     {t:"A short reply to her own email: “Just checking you saw this. Could you send the price by Tuesday?”", ok:true, why:"It stays in the same thread, so the first email is underneath. It is kind, short and gives a new deadline."},
+     {t:"A short reply to her own email: “Just checking. Could you send it by Tuesday?”", ok:true, why:"It stays in the same thread, so the first email is underneath. It is kind, short and gives a new deadline."},
      {t:"A new email: “Why haven’t you answered me?”", why:"It sounds like blame, and a new email separates the reminder from the request."},
-     {t:"The same email again, sent ten times so it can’t be missed", why:"Many copies annoy the reader and may be caught as spam."},
+     {t:"The same email again, sent ten times in a row, so that it can’t possibly be missed", why:"Many copies annoy the reader and may be caught as spam."},
      {t:"Nothing: if they wanted to answer, they would have", why:"People miss emails for many reasons. One polite reminder is normal and usually welcome."}
    ]},
    {id:"t1u11-q48", lesson:"t1u11-l6", level:2, q:"Ana wants to send 300 photos from a family wedding to 20 relatives, who only need to look at them and save a few. What’s the best way?", options:[
@@ -2277,8 +2277,8 @@ ICA.addUnit({
      {t:"Send 300 emails with one photo each", why:"That floods 20 inboxes with 6,000 emails."}
    ]},
    {id:"t1u11-q49", lesson:"t1u11-l2", level:1, q:"In Gmail, what does starring an email do?", options:[
-     {t:"Marks it so it appears in the Starred list, as a reminder to come back to it", ok:true, why:"A star is a quick “come back to this”. Remove it when you are done."},
-     {t:"Sends it to the top of the sender’s inbox", why:"A star only changes your own mailbox. The sender sees nothing."},
+     {t:"Marks it so it shows in the Starred list, as a reminder", ok:true, why:"A star is a quick “come back to this”. Remove it when you are done."},
+     {t:"Sends it to the top of the sender’s inbox as an urgent message", why:"A star only changes your own mailbox. The sender sees nothing."},
      {t:"Moves it out of the inbox, like archiving", why:"A starred email stays where it is. Archiving is a separate action."},
      {t:"Protects it from ever being deleted", why:"A starred email can still be deleted."}
    ]},
@@ -2327,7 +2327,7 @@ ICA.addUnit({
    {id:"t1u11-q57", lesson:"t1u11-l3", level:2, q:"After a trip abroad, every event in Dmitri’s phone calendar shows an hour too early. What should he check first?", options:[
      {t:"His phone’s time zone setting, and that automatic time zone is on", ok:true, why:"Calendars show events in the device’s time zone. If the phone is still set to the other place, every event looks shifted."},
      {t:"Delete and recreate every event", why:"The events are fine. Only the zone they are shown in is wrong."},
-     {t:"Ask every organizer to send the invitations again", why:"The invitations are stored correctly; his phone is showing them in the wrong zone."},
+     {t:"Ask every organizer to send their invitations again with the right time", why:"The invitations are stored correctly; his phone is showing them in the wrong zone."},
      {t:"Turn off all reminders", why:"Reminders don’t change event times."}
    ]},
    {id:"t1u11-q58", lesson:"t1u11-l3", level:2, q:"Ana’s weekly yoga class ends after this month. She wants to delete the future classes but keep the past ones in her calendar. In Google Calendar, which option should she choose when deleting next week’s class?", options:[
@@ -2364,7 +2364,7 @@ ICA.addUnit({
      {t:"The files belong to the team, so they stay when one person leaves", ok:true, why:"No single person’s account holds them, so closing an account doesn’t delete them."},
      {t:"Files in shared drives can never be deleted", why:"They can be deleted by people with enough access. The point is who owns them."},
      {t:"Shared drives make every file public", why:"Access is still controlled by the team’s settings."},
-     {t:"Shared drives are faster than personal storage", why:"Speed isn’t the reason. Ownership is."}
+     {t:"Shared drives are faster than personal storage, so files open sooner", why:"Speed isn’t the reason. Ownership is."}
    ]},
    {id:"t1u11-q64", lesson:"t1u11-l11", level:1, q:"What is asynchronous communication?", options:[
      {t:"People read and reply when they can, not at the same moment", ok:true, why:"Email, chat threads and document comments all work this way. It is normal across time zones and working hours."},

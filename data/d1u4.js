@@ -48,7 +48,7 @@ ICA.addUnit({
        prompt:"Recolor the square Repair Café post. Change only the colors: the background, the text, and the picture at the top. Make it feel welcoming and make every line easy to read. Work quickly, then save.",
        text:"**Starting task: recolor the Repair Café post.**\n\nA repair café is a free event where volunteers help people fix broken things: lamps, clothes, bicycles, toasters. The library hall hosts one every month. The organizers want a square post for social media.\n\n**Your task:** the lab opens their post. Keep the words, sizes and positions. Change only the **colors**:\n\n· the page background (under **Page and grid**, tap **Background**)\n· the color of each text block (tap the text, then **Color**)\n· the picture at the top (tap it, then choose under **Pattern colors**: **Grays only**, **Custom** two colors, or **My palette** if you made one in the Color Studio)\n\n**Aim:** the post should feel friendly and welcoming, and every line should be easy to read on a phone.\n\nThere is no wrong answer. In lesson 11 you will recolor the same post again and compare.",
        rubric:["Every line of text is easy to read","The colors feel friendly and welcoming","One color leads and the others support it","The date and time are easy to find","I saved my design in the lab"]},
-      "Tap a text block to select it. Its **Color** choices appear beside the page (on a phone, below it): **Basic colors**, **Used on this page** and **Custom color**. If you get stuck, tap **?** for help. When you finish, tick only the rubric points that are true for you, and keep your design."
+      "Tap a text block to select it. Its **Color** choices appear beside the page (on a phone, below it): **Basic colors**, **Used on this page** and **Custom color**. If you get stuck, tap **?** for help. When you finish, check only the rubric points that are true for you, and keep your design."
     ]},
     {h:"Light and the eye", body:[
       "In the 1660s, Isaac Newton passed sunlight through a glass prism and split it into a band of colors, from violet to red. He showed that white sunlight is a mix of many colors. The light we can see is called **[[visible-spectrum|visible light]]**. Its waves are roughly 400 to 700 nanometers long (a nanometer is a millionth of a millimeter). Books give slightly different limits.",
@@ -161,7 +161,7 @@ ICA.addUnit({
     {id:"d1u4-l1-x8", after:5, type:"mcq", q:"Squares A and B have the same color code. Which one looks bluer and cooler to most people?", fig:'<svg viewBox="0 0 340 130"><rect x="6" y="6" width="158" height="100" fill="#f28a1b"/><rect x="176" y="6" width="158" height="100" fill="#2b6fe0"/><rect x="61" y="32" width="48" height="48" fill="#a89c8c"/><rect x="231" y="32" width="48" height="48" fill="#a89c8c"/><text x="85" y="124" text-anchor="middle" font-weight="bold">A</text><text x="255" y="124" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a grayish-beige square on orange. B: the same square on blue.", options:[
       {t:"A", ok:true, why:"The orange surround pushes the beige toward its opposite, blue."},
       {t:"B", why:"On blue, the beige is pushed toward orange, so it looks warmer."},
-      {t:"They look the same", why:"Same code, but the surrounds change how they look."}
+      {t:"They look the same", why:"The code is the same, but the surrounds change how the squares look."}
     ]},
     {id:"d1u4-l1-x6", after:9, type:"sort", q:"Which effect explains each situation?", buckets:["Simultaneous contrast","Color constancy"], items:[
       {t:"A beige button looks bluish on an orange web page", b:0, why:"The orange surround pushes the beige toward its opposite."},
@@ -461,9 +461,9 @@ ICA.addUnit({
       {t:"Black", why:"Black is not a hue on the wheel."}
     ]},
     {id:"d1u4-l3-x2", after:2, type:"match", q:"Match each palette to its harmony.", pairs:[
-      ["Orange, red-orange and yellow-orange","Analogous","Three neighbors on the wheel."],
+      ["Orange, red-orange and yellow-orange","Analogous","They are three neighbors on the wheel."],
       ["Blue and orange","Complementary","Opposites on the wheel."],
-      ["Red, blue and yellow-green, evenly spaced","Triadic","Three hues a third of the circle apart."],
+      ["Red, blue and yellow-green, evenly spaced","Triadic","They are three hues, each a third of the circle apart."],
       ["Navy, mid blue and pale blue","Monochrome","One hue in different values."]
     ]},
     {id:"d1u4-l3-x3", after:2, type:"mcq", q:"Which harmony is this palette?", fig:'<svg viewBox="0 0 340 70"><rect x="10" y="10" width="100" height="50" fill="#2b72d6"/><rect x="120" y="10" width="100" height="50" fill="#d6a12b"/><rect x="230" y="10" width="100" height="50" fill="#d64a2b"/></svg>', alt:"Three swatches: a blue, a yellow-orange and a red-orange.", cap:"A blue, plus the two neighbors of orange, its opposite.", options:[
@@ -797,10 +797,10 @@ ICA.addUnit({
     ]},
     {id:"d1u4-l5-x2", after:2, type:"sort", q:"Is each one a convention, a tradition or an association?", buckets:["Convention","Tradition","Association"], items:[
       {t:"Red means stop at traffic lights", b:0, why:"A learned rule in a specific setting."},
-      {t:"Many brides in India wear red", b:1, why:"A ceremonial tradition in a community."},
+      {t:"Many brides in India wear red", b:1, why:"It is a ceremonial tradition in a community."},
       {t:"Many people feel blue is calm", b:2, why:"A loose feeling that varies between people."},
       {t:"A low phone battery shows in red", b:0, why:"A rule of the interface that users learn."},
-      {t:"Gold decorations for a New Year festival", b:1, why:"A celebration tradition."}
+      {t:"Gold decorations for a New Year festival", b:1, why:"It is a tradition for a celebration."}
     ]},
     {id:"d1u4-l5-x3", after:3, type:"mcq", q:"A finance app made in the US will launch in mainland China. Rising prices are shown in green with no arrow. What is the best change?", options:[
       {t:"Add arrows and signs, and follow local colors", ok:true, why:"Local conventions differ; arrows and signs work everywhere."},
@@ -814,7 +814,7 @@ ICA.addUnit({
       {t:"Both work equally", why:"A depends entirely on the reader’s color convention."}
     ]},
     {id:"d1u4-l5-x5", after:7, type:"mcq", q:"What did Winawer and colleagues (2007) find about Russian speakers and blues?", options:[
-      {t:"They were slightly faster at telling apart blues across their two-word boundary", ok:true, why:"A small effect of language on color judgments."},
+      {t:"They were slightly faster at telling apart blues across their two-word boundary", ok:true, why:"They found a small effect of language on color judgments."},
       {t:"They could not see light blue", why:"Everyone saw the colors; the effect was on speed of telling them apart."},
       {t:"They saw blue and green as the same color", why:"The study was about light and dark blues."},
       {t:"English speakers showed exactly the same effect at the same boundary between the two blues", why:"English speakers showed no such effect."}
@@ -828,7 +828,7 @@ ICA.addUnit({
     {id:"d1u4-l5-x7", after:10, type:"mcq", q:"Which sentence describes the audience in the most useful way for choosing colors?", options:[
       {t:"“Eastside food bank families; we’ll ask some”", ok:true, why:"It names a specific group and plans to ask them."},
       {t:"“Asian families”", why:"It treats a huge, varied region as one culture."},
-      {t:"“Western people”", why:"Too broad to tell you anything about colors."},
+      {t:"“Western people”", why:"It is too broad to tell you anything about colors."},
       {t:"“Everyone in the world, because good design should work for every person”", why:"No design can be checked against everyone; name the real audience."}
     ]},
     {id:"d1u4-l5-x8", after:5, type:"mcq", q:"Recycling bin colors differ from town to town. Which lid labels work for visitors from anywhere?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="90" y="10" width="70" height="80" rx="6" fill="#f2c230"/><rect x="180" y="10" width="70" height="80" rx="6" fill="#1f5fae"/><rect x="260" y="10" width="70" height="80" rx="6" fill="#f2c230"/><text x="215" y="56" text-anchor="middle" font-weight="bold" style="fill:#ffffff">Paper</text><text x="295" y="56" text-anchor="middle" font-weight="bold" style="fill:#1a1a1a">Plastic</text><text x="85" y="118" text-anchor="middle" font-weight="bold">A</text><text x="255" y="118" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a blue bin and a yellow bin with no words. B: the same blue and yellow bins labeled Paper and Plastic.", options:[
@@ -971,7 +971,7 @@ ICA.addUnit({
     {id:"d1u4-l6-x4", after:2, type:"mcq", q:"Which swatch is #0000FF?", fig:'<svg viewBox="0 0 340 100"><rect x="10" y="8" width="100" height="60" fill="#ff0000"/><rect x="120" y="8" width="100" height="60" fill="#ffffff" stroke="#999999" stroke-width="1"/><rect x="230" y="8" width="100" height="60" fill="#0000ff"/><text x="60" y="90" text-anchor="middle" font-weight="bold">A</text><text x="170" y="90" text-anchor="middle" font-weight="bold">B</text><text x="280" y="90" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three swatches: A pure red, B white, C pure blue.", options:[
       {t:"A", why:"Red would be #FF0000: the first pair is red."},
       {t:"B", why:"White is #FFFFFF: all three lights at full strength."},
-      {t:"C", ok:true, why:"Red 00, green 00, blue FF (255): pure blue."}
+      {t:"C", ok:true, why:"Red is 00, green is 00 and blue is FF (255), so it is pure blue."}
     ]},
     {id:"d1u4-l6-x5", after:6, type:"mcq", q:"A vivid screen orange prints as a duller orange. What is the best explanation?", options:[
       {t:"The orange is outside the printer’s gamut", ok:true, why:"Ink on paper can’t make every screen color."},
@@ -1469,7 +1469,7 @@ ICA.addUnit({
     ]},
     {id:"d1u4-l9-x4", after:6, type:"mcq", q:"Which layout follows a rough 60–30–10 split?", fig:'<svg viewBox="0 0 340 130"><rect x="10" y="6" width="96" height="100" fill="#e8b04a"/><rect x="10" y="6" width="32" height="100" fill="#1f5f6b"/><rect x="74" y="6" width="32" height="100" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><rect x="122" y="6" width="96" height="100" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><rect x="122" y="6" width="96" height="28" fill="#1f5f6b"/><rect x="134" y="84" width="34" height="12" rx="6" fill="#e8b04a"/><rect x="234" y="6" width="96" height="100" fill="#1f5f6b"/><rect x="234" y="40" width="96" height="34" fill="#e8b04a"/><rect x="234" y="74" width="96" height="32" fill="#fbf6ee" stroke="#999999" stroke-width="1"/><text x="58" y="124" text-anchor="middle" font-weight="bold">A</text><text x="170" y="124" text-anchor="middle" font-weight="bold">B</text><text x="282" y="124" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"A: three vertical stripes, teal, gold and off-white, each about a third. B: mostly off-white, a teal top band, and a small gold button. C: about equal bands of teal, gold and off-white.", options:[
       {t:"A", why:"The three colors take about equal areas."},
-      {t:"B", ok:true, why:"Mostly off-white, a teal band, and a small gold accent."},
+      {t:"B", ok:true, why:"It is mostly off-white, with a teal band and a small gold accent."},
       {t:"C", why:"The three colors take about equal areas, so none leads."}
     ]},
     {id:"d1u4-l9-x5", after:6, type:"mcq", q:"What is the 60–30–10 rule?", options:[
@@ -1805,15 +1805,9 @@ ICA.addUnit({
    ]},
    {id:"d1u4-cp09", lesson:"d1u4-l8", level:2, q:"A chart uses red and green lines with a color key and no other labels. What is the best fix?", options:[
      {t:"Label each line directly and make one dashed", ok:true, why:"Labels and line styles carry the meaning without color."},
-     {t:"Make the red brighter", why:"Still color alone."},
+     {t:"Make the red brighter", why:"The lines are still told apart by color alone."},
      {t:"Add a third line in brown", why:"Brown adds another hard pair for red–green CVD."},
      {t:"Move the key to the top", why:"The key still relies on color alone."}
-   ]},
-   {id:"d1u4-cp10", lesson:"d1u4-l8", level:1, q:"Which type of color vision deficiency is the most common?", options:[
-     {t:"Red–green, especially the deutan types", ok:true, why:"Red–green CVD is by far the most common, and deutan types are its largest group."},
-     {t:"Blue–yellow", why:"It is rare: fewer than 1 in 10,000 people."},
-     {t:"Complete color blindness", why:"It is very rare."},
-     {t:"All types are equally common", why:"Red–green CVD is far more common than the others."}
    ]},
    {id:"d1u4-cp11", lesson:"d1u4-l9", level:2, q:"A palette has a light yellow accent that is 1.6 : 1 on the white background. Where should the palette say to use it?", options:[
      {t:"For shapes and highlights only, never as text on white", ok:true, why:"It fails as text but works as a small shape."},
@@ -2194,8 +2188,8 @@ ICA.addUnit({
    {id:"d1u4-q14", lesson:"d1u4-l3", level:2, q:"A tea shop wants a calm, natural feel. Which harmony is the most likely starting point?", options:[
      {t:"Analogous greens and yellow-greens with a neutral", ok:true, why:"Neighbors feel calm and natural."},
      {t:"Tetradic with four strong hues", why:"Rich and hard to balance; not calm."},
-     {t:"Triadic red, blue and yellow at full strength", why:"Lively, not calm."},
-     {t:"Complementary purple and yellow in equal areas, both at full strength", why:"Strong and energetic, not calm."}
+     {t:"Triadic red, blue and yellow at full strength", why:"It feels lively, not calm."},
+     {t:"Complementary purple and yellow in equal areas, both at full strength", why:"It feels strong and energetic, not calm."}
    ]},
    {id:"d1u4-q15", lesson:"d1u4-l3", level:1, q:"Which harmony uses one hue plus the two hues beside its opposite?", options:[
      {t:"Split complementary", ok:true, why:"That is its definition."},
@@ -2274,7 +2268,7 @@ ICA.addUnit({
    {id:"d1u4-q27", lesson:"d1u4-l5", level:2, q:"In the 30-country study, which finding shows that associations can differ?", options:[
      {t:"Chinese participants also linked white with sadness", ok:true, why:"Most others linked white mainly with relief."},
      {t:"Everyone linked black with sadness", why:"That shows a shared association."},
-     {t:"All countries gave identical answers", why:"They didn’t; there were differences."},
+     {t:"All 30 countries gave the same answers for every color", why:"They didn’t; there were differences."},
      {t:"Nobody linked red with love", why:"Red with love was widely shared."}
    ]},
    {id:"d1u4-q28", lesson:"d1u4-l5", level:3, q:"Daniel’s team makes a poster for a festival run by a community none of them belong to. What should they do about colors?", options:[
@@ -2287,12 +2281,12 @@ ICA.addUnit({
      {t:"Basic color terms in many languages", ok:true, why:"They found languages differ in how many basic color words they have."},
      {t:"Paint prices in many countries", why:"Their work was about words."},
      {t:"Cone cells in many animals", why:"They studied language, not eyes."},
-     {t:"Flags of many countries", why:"They studied color words."}
+     {t:"The colors of national flags in many countries", why:"They studied color words."}
    ]},
    {id:"d1u4-q30", lesson:"d1u4-l5", level:2, q:"Why should you send color codes, not just color names, to a printer in another country?", options:[
      {t:"Color names don’t translate exactly", ok:true, why:"Codes are exact."},
      {t:"Printers can’t read color names", why:"They can; names are just not precise."},
-     {t:"Codes are required by law", why:"There is no such law; codes are simply clearer."},
+     {t:"Codes are required by law in most countries", why:"There is no such law; codes are simply clearer."},
      {t:"Names are always spelled wrong", why:"The problem is meaning, not spelling."}
    ]},
    /* ---- Lesson 6 ---- */
@@ -2334,7 +2328,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 7 ---- */
    {id:"d1u4-q37", lesson:"d1u4-l7", level:1, q:"What contrast does WCAG 2.2 level AA ask for normal-size text?", options:[
-     {t:"4.5 : 1", ok:true, why:"Rule 1.4.3, Contrast (Minimum)."},
+     {t:"4.5 : 1", ok:true, why:"This is success criterion 1.4.3, Contrast (Minimum)."},
      {t:"3 : 1", why:"That is for large text and non-text elements."},
      {t:"7 : 1", why:"That is level AAA."},
      {t:"21 : 1, the contrast of black text on a white background", why:"That is the maximum, not the minimum."}
@@ -2384,7 +2378,7 @@ ICA.addUnit({
    ]},
    {id:"d1u4-q45", lesson:"d1u4-l8", level:2, q:"Which pair is safest to tell apart for most types of CVD?", options:[
      {t:"Dark navy and pale yellow", ok:true, why:"They differ strongly in value, which CVD doesn’t affect."},
-     {t:"Mid red and mid green", why:"The classic problem pair."},
+     {t:"Mid red and mid green", why:"This is the classic problem pair for red–green CVD."},
      {t:"Pink and light gray", why:"Often confused in red–green CVD."},
      {t:"Blue and purple of the same lightness", why:"Often confused when the red signal is weak."}
    ]},
@@ -2408,7 +2402,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 9 ---- */
    {id:"d1u4-q49", lesson:"d1u4-l9", level:1, q:"What is an accent color?", options:[
-     {t:"A strong color used in small amounts to draw the eye", ok:true, why:"For a button, a date or a price."},
+     {t:"A strong color used in small amounts to draw the eye", ok:true, why:"You might use it for a button, a date or a price."},
      {t:"The color that covers most of the page", why:"That is usually the background or dominant color."},
      {t:"The color of body text", why:"Text needs strong contrast, usually a very dark or light color."},
      {t:"Any color with a foreign name, like sienna or ochre", why:"Accent is a role, not a name."}
@@ -2428,14 +2422,14 @@ ICA.addUnit({
    {id:"d1u4-q52", lesson:"d1u4-l9", level:3, q:"Ines builds a palette for a bakery: cream, brown, rose and gold, each used in equal amounts on the flyer. It feels busy. What should she change?", options:[
      {t:"Let cream lead and keep accents small", ok:true, why:"One color leads; accents stay small."},
      {t:"Add a fifth color", why:"More colors add busyness."},
-     {t:"Make all four colors brighter", why:"That makes it louder."},
+     {t:"Make all four colors brighter and more saturated", why:"That makes it louder."},
      {t:"Use only gold", why:"One color can’t give text contrast and roles."}
    ]},
    {id:"d1u4-q53", lesson:"d1u4-l9", level:1, q:"Where does the 60–30–10 rule come from?", options:[
-     {t:"It is a rule of thumb from interior design", ok:true, why:"Not a research finding; a starting point."},
+     {t:"It is a rule of thumb from interior design", ok:true, why:"It is not a research finding. It is a starting point."},
      {t:"It is part of WCAG 2.2", why:"WCAG has no rule about color amounts."},
      {t:"It was proven in a large meta-analysis", why:"It is a habit, not a research finding."},
-     {t:"It is the standard for CMYK printing", why:"CMYK uses ink percentages for each color, not area shares."}
+     {t:"It is the official standard for CMYK printing", why:"CMYK uses ink percentages for each color, not area shares."}
    ]},
    {id:"d1u4-q54", lesson:"d1u4-l9", level:2, q:"Which is NOT one of the five palette tests in this lesson?", options:[
      {t:"Checking whether the colors are this year’s trend", ok:true, why:"Trends say nothing about whether a palette works."},
@@ -2457,7 +2451,7 @@ ICA.addUnit({
      {t:"Because square posts have no large text at all", why:"They can, but it appears smaller on phones."}
    ]},
    {id:"d1u4-q57", lesson:"d1u4-l10", level:2, q:"Which is the best order for a color study?", options:[
-     {t:"Recolor, test, choose, compare", ok:true, why:"Explore, test, choose, compare."},
+     {t:"Recolor, test, choose, compare", ok:true, why:"You explore first, then test, choose and compare."},
      {t:"Choose first, then make versions to support the choice", why:"That skips honest testing."},
      {t:"Test first, then recolor", why:"You need versions to test."},
      {t:"Compare with the start, then stop", why:"You need to explore and test too."}
@@ -2501,7 +2495,7 @@ ICA.addUnit({
    {id:"d1u4-q64", lesson:"d1u4-l11", level:2, q:"In a before-and-after comparison, which sentence describes rather than judges?", options:[
      {t:"“The date went from 2.79 : 1 to 5.03 : 1.”", ok:true, why:"It reports what is there, with numbers."},
      {t:"“The final post is much better.”", why:"That is a judgment."},
-     {t:"“The new colors look more professional.”", why:"That is a judgment."},
+     {t:"“The new colors look much more professional now.”", why:"That is a judgment."},
      {t:"“The starting post was a mistake.”", why:"That is a judgment, and not a helpful one."}
    ]},
    {id:"d1u4-q65", lesson:"d1u4-l11", level:2, q:"You give feedback on a friend’s poster. Which comment is the most useful?", options:[

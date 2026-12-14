@@ -98,7 +98,7 @@ ICA.addUnit({
       {t:"Joon must have arrived only recently.", why:"He has been a citizen for ten years. The point is that time and a passport don’t always bring the feeling of belonging."}
     ]},
     {id:"e2u12-l1-x2", after:3, type:"mcq", q:"An official report says: “Integration is a two-way process.” What does “two-way” mean here?", options:[
-      {t:"Both newcomers and the receiving society are expected to adapt. This includes its institutions and residents.", ok:true, why:"The EU’s 2004 Common Basic Principles speak of “mutual accommodation by all immigrants and residents”."},
+      {t:"Both newcomers and the receiving society, including its institutions, are expected to adapt.", ok:true, why:"Long-time residents are part of that society too. The EU’s 2004 Common Basic Principles speak of “mutual accommodation by all immigrants and residents”."},
       {t:"Migrants integrate first, and then, if that succeeds, they may return to their country of origin.", why:"“Two-way” is about who adapts, not about traveling back and forth."},
       {t:"There are exactly two routes to integration: work or study.", why:"The phrase doesn’t count routes. Integration covers many domains, from jobs and housing to rights and social ties."},
       {t:"Two governments, the origin and the destination, share responsibility for integration.", why:"Origin countries can matter, but “two-way” refers to the newcomers and the society they join."}
@@ -222,8 +222,8 @@ ICA.addUnit({
       {t:"It showed that multiculturalism causes higher crime.", why:"The index measures policies, not crime. It can’t show causes of that kind, and the lesson made no such claim."}
     ]},
     {id:"e2u12-l6-x2", after:5, type:"mcq", q:"In France, official data mostly do not record ethnic origin. Why do critics say this makes unfair treatment harder to fight?", options:[
-      {t:"Without data on ethnic origin, it is hard to show that one group is treated worse.", ok:true, why:"To prove unequal treatment, you usually need to compare groups. Supporters reply that not recording ethnicity treats everyone as equal citizens."},
-      {t:"Because the model bans all anti-discrimination laws", why:"France has laws against discrimination. The critics’ point is about how hard it is to measure it, not about the laws."},
+      {t:"Without data on ethnic origin, unequal treatment of a group is hard to show.", ok:true, why:"To prove unequal treatment, you usually need to compare groups. Supporters reply that not recording ethnicity treats everyone as equal citizens."},
+      {t:"Because the French model bans all anti-discrimination laws and the courts that enforce them", why:"France has laws against discrimination. The critics’ point is about how hard it is to measure it, not about the laws."},
       {t:"Because the model requires newcomers to pass tests", why:"That is civic integration. The French model is about treating each person as a citizen, without counting ethnic groups."},
       {t:"Because it funds too many community organizations", why:"Paying for groups’ own clubs is a multicultural step. The French model does not give groups an official place."}
     ]},
@@ -401,7 +401,7 @@ ICA.addUnit({
     ]},
     {h:"Placing a situation on the grid", body:[
       "Use the grid one area of life at a time. Answer the two questions, then read off the strategy.",
-      {ex:"Arjun, at work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. → Assimilation, at work.\n\nArjun, at home: Heritage culture? Yes: Gujarati at home, family festivals. Wider society? Also yes: he hosts neighbors for those festivals. → Integration, at home.", label:"Worked example: one person, two areas of life"},
+      {ex:"Arjun, at work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nArjun, at home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Worked example: one person, two areas of life"},
       "Arjun gets two labels, one for each area. That is normal. The grid describes situations, not whole people."
     ]},
     {h:"Three cases to place", body:[
@@ -722,7 +722,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l3-x2", after:1, type:"mcq", q:"Which description fits Glick Schiller, Basch and Szanton Blanc’s idea of transnationalism?", options:[
-      {t:"Migrants build social fields that link their country of origin and their country of settlement.", ok:true, why:"That is close to their 1992 definition: migrants live in social fields that span the two countries."},
+      {t:"Migrants build social fields linking their countries of origin and settlement.", ok:true, why:"That is close to their 1992 definition: migrants live in social fields that span the two countries."},
       {t:"Migrants cut all ties with their country of origin to fit into their new society.", why:"That is the “uprooted” picture that transnationalism challenged."},
       {t:"Migrants move repeatedly between many countries without settling anywhere.", why:"Some do, but transnationalism is about ties spanning places, which also includes people who settle in one place."},
       {t:"Governments sign agreements to manage migration between two countries.", why:"Agreements between states are migration governance. Transnationalism looks at the social fields that migrants themselves build."}
@@ -1586,8 +1586,8 @@ ICA.addUnit({
    ],
    try:[
     {id:"e2u12-l13-x1", after:2, type:"mcq", q:"Why might an ethics committee approve oral consent instead of a signed form for a study with people who lack secure legal status?", options:[
-      {t:"A signed form would link each person’s name to the study, which could put them at risk.", ok:true, why:"The form itself can become a dangerous record. Oral consent, still fully explained and voluntary, avoids creating that list."},
-      {t:"Because people without secure status can’t give consent.", why:"They can. Consent must still be informed and voluntary; only the way it is recorded changes."},
+      {t:"A signed form would link each name to the study and could put people at risk.", ok:true, why:"The form itself can become a dangerous record. Oral consent, still fully explained and voluntary, avoids creating that list."},
+      {t:"Because people without secure legal status are not able to give consent in law.", why:"They can. Consent must still be informed and voluntary; only the way it is recorded changes."},
       {t:"Because consent isn’t needed in migration research.", why:"Consent is always needed. The question is how to record it safely."},
       {t:"Because oral consent can’t be withdrawn later.", why:"Consent is ongoing in either form: people can stop at any time."}
     ]},
@@ -1611,8 +1611,8 @@ ICA.addUnit({
       {t:"We will share a short summary with participants at the end.", flag:false, why:"Good practice: giving findings back is part of going beyond “do no harm”."}
     ]},
     {id:"e2u12-l13-x3", after:5, type:"mcq", q:"A team studies only people that a government has registered as “refugees” in camps. What would Bakewell warn them about?", options:[
-      {t:"They may miss people who move in other ways and fall outside official categories.", ok:true, why:"Bakewell warned that research built on policy categories can miss people who fall between them, and can repeat the state’s view."},
-      {t:"They should never use official categories at all.", why:"He asked researchers to question categories, not to throw them away."},
+      {t:"They may miss people who move in other ways, outside official categories.", ok:true, why:"Bakewell warned that research built on policy categories can miss people who fall between them, and can repeat the state’s view."},
+      {t:"They should never use official categories at all, in any kind of research.", why:"He asked researchers to question categories, not to throw them away."},
       {t:"Camps are always safe places for research.", why:"Camps can have powerful gatekeepers. His warning was about whom the categories leave out."},
       {t:"Refugee research can’t be useful for policy.", why:"That isn’t his point; Jacobsen and Landau argued research should be both sound and useful for policy."}
     ]}
@@ -2060,10 +2060,10 @@ ICA.addUnit({
      {t:"Social bridges", why:"Bridges are social connections, with bonds and links."},
      {t:"Language and cultural knowledge", why:"These are facilitators, with safety and stability."}]},
    {id:"e2u12-q07", lesson:"e2u12-l7", level:3, q:"A city wants to know whether newcomers feel welcome in their neighborhoods. Which measure fits the question best?", options:[
-     {t:"A well-sampled survey asking newcomers about belonging, trust and discrimination", ok:true, why:"Feelings and relationships need a survey of the people themselves, with a sample designed to represent them."},
+     {t:"A well-sampled survey of newcomers about belonging, trust and discrimination", ok:true, why:"Feelings and relationships need a survey of the people themselves, with a sample designed to represent them."},
      {t:"The country’s MIPEX score", why:"MIPEX scores laws. It can’t tell you how people feel."},
      {t:"The employment rate of newcomers", why:"That is an outcome. People can have jobs and still not feel welcome."},
-     {t:"The number of newcomers who arrived last year", why:"That counts arrivals; it says nothing about how welcome they feel."}]},
+     {t:"The number of newcomers who arrived in each neighborhood last year, from official records", why:"That counts arrivals; it says nothing about how welcome they feel."}]},
    {id:"e2u12-q08", lesson:"e2u12-l7", level:2, q:"Why do classic integration models fit poorly in several Gulf states?", options:[
      {t:"Most migrants there are on temporary contracts.", ok:true, why:"Contracts are employer-tied, with very limited routes to citizenship. The models were built for countries expecting migrants to settle and become members."},
      {t:"There are very few migrants living in Gulf states.", why:"Migrants make up a large share of the population and workforce in several Gulf states."},
@@ -2176,7 +2176,7 @@ ICA.addUnit({
      {t:"Labor", why:"Labor diasporas formed through movement for work, such as Indian indentured workers."}]},
    {id:"e2u12-q30", lesson:"e2u12-l4", level:1, q:"Which are Brubaker’s three core elements of diaspora?", options:[
      {t:"Dispersion, homeland orientation and boundary maintenance", ok:true, why:"These are the elements he found in most definitions."},
-     {t:"Citizenship, wealth and language", why:"None of these is among his three elements."},
+     {t:"Citizenship, shared wealth and a common language spoken at home", why:"None of these is among his three elements."},
      {t:"Trade, empire and labor", why:"These resemble Cohen’s types, not Brubaker’s elements."},
      {t:"Memory, myth and return", why:"These echo parts of Safran’s checklist, not Brubaker’s three elements."}]},
    {id:"e2u12-q31", lesson:"e2u12-l4", level:3, q:"A government minister says: “Our diaspora of ten million stands united behind our policies.” What would Brubaker advise an analyst to do?", options:[
@@ -2271,9 +2271,9 @@ ICA.addUnit({
      {t:"A ban on minority languages in schools", why:"That is forced assimilation, the opposite of recognizing groups."},
      {t:"Official statistics that never record ethnicity", why:"That fits the French republican model, which avoids recognizing groups."}]},
    {id:"e2u12-q49", lesson:"e2u12-l6", level:2, q:"Supporters and critics of civic integration tests disagree. Which pair states their views fairly?", options:[
-     {t:"Supporters: tests give newcomers useful skills and a clear path. Critics: tests filter who may stay and put the burden on migrants.", ok:true, why:"Both sides are stated in their own strongest terms, without taking a side."},
+     {t:"Supporters: tests teach useful skills. Critics: tests filter who may stay and burden migrants.", ok:true, why:"Supporters also say tests give a clear path. Both sides are stated in their own strongest terms, without taking a side."},
      {t:"Supporters: tests are perfect. Critics: tests are always racist.", why:"Neither side is stated fairly; these are caricatures, not the arguments the lesson describes."},
-     {t:"Supporters: tests recognize each group’s culture. Critics: tests cause riots.", why:"Recognizing groups is multiculturalism, and nothing in the lesson links tests to riots."},
+     {t:"Supporters: tests recognize and celebrate each group’s culture. Critics: tests cause riots in cities.", why:"Recognizing groups is multiculturalism, and nothing in the lesson links tests to riots."},
      {t:"Both sides agree that tests have no effect.", why:"They disagree about the effects; that is the debate."}]},
    {id:"e2u12-q50", lesson:"e2u12-l6", level:3, q:"In 2008 a public commission in Quebec, led by Bouchard and Taylor, proposed a model built on contact between groups. It made French the shared public language. What does that choice show?", options:[
      {t:"A shared civic core around which groups meet and mix", ok:true, why:"Interculturalism stresses contact between groups within a common core, here a common public language."},
@@ -2289,20 +2289,20 @@ ICA.addUnit({
      {t:"It is 15 percentage points lower.", ok:true, why:"Subtracting one percentage from another gives percentage points: 70 − 55 = 15. A relative difference would be a different number (15 ÷ 70, about 21%)."},
      {t:"It is 15 times lower.", why:"55% is not 15 times smaller than 70%. The difference is 15 percentage points."},
      {t:"It is 125% lower.", why:"That adds the two rates. Subtract them instead."},
-     {t:"The two rates can’t be compared.", why:"They can be compared; just say the gap in percentage points."}]},
+     {t:"The two rates can’t be compared at all.", why:"They can be compared; just say the gap in percentage points."}]},
    {id:"e2u12-q53", lesson:"e2u12-l7", level:2, q:"Under China’s household registration system (hukou), many people who moved from villages to cities lacked full access to city schools and health care. What does this case show about integration?", options:[
      {t:"Integration questions arise for internal migrants too.", ok:true, why:"People can face barriers to belonging without crossing a border."},
      {t:"Integration only concerns people who cross borders.", why:"This case shows the opposite."},
      {t:"Hukou is a model of multiculturalism.", why:"It is a system of records that limits who can use city services. It is not about support for cultures."},
      {t:"Internal migrants never face any barriers.", why:"The case describes barriers to schools and health care."}]},
    {id:"e2u12-q54", lesson:"e2u12-l7", level:3, q:"Uganda lets refugees work and move around the country, and many in settlements get plots of land. Why is this often cited as an example?", options:[
-     {t:"It is a form of local integration, one of the durable solutions for refugees.", ok:true, why:"Giving refugees the right to work, move and farm helps them build lives where they are."},
+     {t:"It is a form of local integration, a durable solution for refugees.", ok:true, why:"Giving refugees the right to work, move and farm helps them build lives where they are."},
      {t:"It is an example of civic integration tests.", why:"Nothing in the case involves courses or tests."},
-     {t:"It shows that refugees are always returned home.", why:"This approach helps refugees settle where they are, not return."},
+     {t:"It shows that refugees are always returned home once their country is safe.", why:"This approach helps refugees settle where they are, not return."},
      {t:"It is assimilation forced by law.", why:"Nothing in the case forces refugees to give up their culture. It gives them rights to work and move."}]},
    {id:"e2u12-q55", lesson:"e2u12-l2", level:1, q:"What is acculturative stress?", options:[
-     {t:"The strain of learning new rules, losing familiar support and facing prejudice", ok:true, why:"Social support, language learning and a welcoming environment tend to ease it."},
-     {t:"The joy of discovering a new culture", why:"Acculturation can bring joys too, but the term names the strain."},
+     {t:"The strain of learning new rules, losing support and facing prejudice", ok:true, why:"Social support, language learning and a welcoming environment tend to ease it."},
+     {t:"The excitement and joy of discovering a new culture in the first weeks", why:"Acculturation can bring joys too, but the term names the strain."},
      {t:"A legal status for new arrivals", why:"It is a psychological experience, not a legal status."},
      {t:"Another name for the melting pot", why:"The melting pot is a wider-society strategy; acculturative stress is a strain people feel."}]},
    {id:"e2u12-q56", lesson:"e2u12-l2", level:3, q:"Mina keeps her own culture at home and takes a full part in the wider society at work. A survey asks one question about her whole life and calls her “separated”. Which comment is most accurate?", options:[
@@ -2311,10 +2311,10 @@ ICA.addUnit({
      {t:"She must be marginalized.", why:"Marginalization means little connection to either culture. She is connected to both."},
      {t:"Berry’s model can’t describe her at all.", why:"It can, if it is applied area by area."}]},
    {id:"e2u12-q57", lesson:"e2u12-l8", level:2, q:"Selective acculturation, as Portes and Rumbaut described it, means…", options:[
-     {t:"learning the new language and ways while keeping key parts of the parents’ language and culture, with community support", ok:true, why:"They linked it to better school results and less conflict between parents and children."},
+     {t:"learning the new language and ways while keeping key parts of the parents’ culture", ok:true, why:"This includes the parents’ language, and it relies on community support. They linked it to better school results and less conflict between parents and children."},
      {t:"choosing which country to migrate to", why:"The term is about how children combine two cultures, not about destinations."},
      {t:"dropping the parents’ culture completely", why:"That is closer to assimilation. Selective acculturation keeps key parts of it."},
-     {t:"a government test for children of migrants", why:"It is a pattern in families’ lives, not a policy or test."}]},
+     {t:"a government test that children of migrants must take at school to show how well they have adapted", why:"It is a pattern in families’ lives, not a policy or test."}]},
    {id:"e2u12-q58", lesson:"e2u12-l3", level:1, q:"Which is a political transnational tie?", options:[
      {t:"Voting in a national election at a consulate abroad", ok:true, why:"Taking part in politics back home from abroad is a political tie."},
      {t:"Sending money for a sister’s school fees", why:"That is an economic tie, a remittance."},
@@ -2331,14 +2331,14 @@ ICA.addUnit({
      {t:"Only money travels across borders.", why:"Both changes are ideas and practices, not money."},
      {t:"Femi has cut all ties with home.", why:"He is actively changing life at home, so he keeps strong ties."}]},
    {id:"e2u12-q61", lesson:"e2u12-l4", level:2, q:"Why did Robin Cohen describe diaspora types such as labor, trade and imperial, as well as victim?", options:[
-     {t:"To show that scattering can also come from work, trade or empire, not only disaster", ok:true, why:"He widened Safran’s focus on traumatic scattering."},
-     {t:"To rank diasporas by how much they suffered", why:"His types are tools for comparison, not rankings of suffering or success."},
+     {t:"To show that scattering can come from work, trade or empire, not only disaster", ok:true, why:"He widened Safran’s focus on traumatic scattering."},
+     {t:"To rank all the world’s diasporas by how much each of them has suffered over time", why:"His types are tools for comparison, not rankings of suffering or success."},
      {t:"To show that only victim diasporas are real", why:"He argued the opposite: diasporas form in several ways."},
      {t:"To count how many members each diaspora has", why:"The types are about how and why groups scattered, not their size."}]},
    {id:"e2u12-q62", lesson:"e2u12-l10", level:1, q:"What is diaspora engagement?", options:[
-     {t:"Policies and institutions through which origin states reach out to emigrants and their descendants", ok:true, why:"Examples include diaspora offices, voting from abroad, dual citizenship and diaspora bonds."},
+     {t:"Ways origin states reach out to emigrants and their descendants", ok:true, why:"It works through policies and institutions. Examples include diaspora offices, voting from abroad, dual citizenship and diaspora bonds."},
      {t:"A destination country’s integration courses", why:"Those are run by destination countries for newcomers. Engagement comes from the origin state."},
-     {t:"Emigrants deciding to marry within their community", why:"That is closer to boundary maintenance, one of Brubaker’s elements."},
+     {t:"Emigrants choosing to marry within their own community in the country where they live", why:"That is closer to boundary maintenance, one of Brubaker’s elements."},
      {t:"A treaty between two destination countries", why:"Engagement is about an origin state’s ties to its own people abroad."}]},
    {id:"e2u12-q63", lesson:"e2u12-l10", level:2, q:"What did Alan Gamlen (2014) show about diaspora institutions?", options:[
      {t:"They had become common around the world.", ok:true, why:"Ministries, offices and councils for diasporas had spread to many countries."},
@@ -2346,10 +2346,10 @@ ICA.addUnit({
      {t:"They were all closed after 2000.", why:"Many were created after 2000, such as Mexico’s institute in 2003."},
      {t:"They exist only in rich countries.", why:"Many origin countries with large emigrant populations have them."}]},
    {id:"e2u12-q64", lesson:"e2u12-l10", level:2, q:"What did economists Ketkar and Ratha mean by a “patriotic discount” on diaspora bonds?", options:[
-     {t:"Emigrants may accept a lower interest rate out of attachment to the homeland.", ok:true, why:"That can make borrowing cheaper for the origin country."},
+     {t:"Emigrants may accept lower interest out of attachment to the homeland.", ok:true, why:"That can make borrowing cheaper for the origin country."},
      {t:"Emigrants pay less tax at home.", why:"The idea is about the interest rate on bonds, not tax."},
      {t:"The bonds are free gifts to the homeland.", why:"Bonds are loans: buyers receive interest and their money back."},
-     {t:"Governments sell bonds only on national holidays.", why:"The “discount” is about a lower interest rate, not timing."}]},
+     {t:"Governments sell the bonds at a discount, but only on national holidays.", why:"The “discount” is about a lower interest rate, not timing."}]},
    {id:"e2u12-q65", lesson:"e2u12-l10", level:3, q:"Critics of voting from abroad ask a particular question. Which one?", options:[
      {t:"Should people who don’t live with a law’s effects help choose it?", ok:true, why:"Supporters reply that emigrants are still citizens with ties and stakes at home."},
      {t:"Can citizens abroad read?", why:"That is not a serious argument in the debate."},
@@ -2358,7 +2358,7 @@ ICA.addUnit({
    {id:"e2u12-q66", lesson:"e2u12-l10", level:3, q:"Which critique of diaspora engagement do critics stress most?", options:[
      {t:"Some governments see diasporas mainly as sources of money and votes.", ok:true, why:"Supporters reply that engagement also protects emigrants’ rights and supports development at home."},
      {t:"Engagement always involves violence.", why:"Most of it is offices, votes and culture programs. Scaring critics abroad is a separate, darker practice."},
-     {t:"Engagement prevents emigrants from integrating abroad.", why:"The lesson presents no such general finding."},
+     {t:"Engagement always prevents emigrants from integrating in the country where they live.", why:"The lesson presents no such general finding."},
      {t:"Engagement is illegal under international law.", why:"States are free to offer services and rights to their citizens abroad."}]},
    {id:"e2u12-q67", lesson:"e2u12-l11", level:1, q:"What is reintegration?", options:[
      {t:"The process of settling back in after return: work, housing, social ties", ok:true, why:"It can be hard after many years away or after forced return."},
@@ -2382,7 +2382,7 @@ ICA.addUnit({
      {t:"The share of news stories that mention migration", why:"Coverage can raise salience, but salience itself is how important people think the issue is."}]},
    {id:"e2u12-q71", lesson:"e2u12-l12", level:1, q:"In a hiring field experiment, what do researchers send to employers?", options:[
      {t:"Matched applications that differ only in the applicant’s name", ok:true, why:"If callbacks differ, the name is the only explanation left."},
-     {t:"A survey asking employers if they discriminate", why:"People may not answer honestly; a field experiment measures behavior."},
+     {t:"A survey asking employers whether they ever discriminate against applicants", why:"People may not answer honestly; a field experiment measures behavior."},
      {t:"Real migrants to apply in person", why:"Some studies do that, but the design described uses matched written applications."},
      {t:"Tax forms", why:"Tax forms are not part of this design."}]},
    {id:"e2u12-q72", lesson:"e2u12-l12", level:2, q:"Which design follows the same people over many years?", options:[
@@ -2391,8 +2391,8 @@ ICA.addUnit({
      {t:"A meta-analysis", why:"That combines the results of many studies."},
      {t:"A field experiment", why:"That sends matched applications or tests behavior directly."}]},
    {id:"e2u12-q73", lesson:"e2u12-l12", level:3, q:"Two studies estimate the fiscal impact of immigrants in the same country and reach different results. Which is the most likely reason?", options:[
-     {t:"They made different accounting choices, such as how to count children’s schooling and the time span", ok:true, why:"Whether children’s costs are assigned to parents, whether shared costs are included, and one year versus a lifetime can all change the result."},
-     {t:"One of them must have invented its numbers.", why:"Two fair sets of choices can give two different results. That does not mean anyone made up data."},
+     {t:"They made different accounting choices, such as for children’s schooling", ok:true, why:"The time span is another such choice. Whether children’s costs are assigned to parents, whether shared costs are included, and one year versus a lifetime can all change the result."},
+     {t:"One of them must have invented its numbers, since honest studies always agree.", why:"Two fair sets of choices can give two different results. That does not mean anyone made up data."},
      {t:"Fiscal impacts can’t be estimated.", why:"They can, though the choices behind them must be stated."},
      {t:"Taxes are the same for everyone.", why:"Taxes and spending vary with age, work and income, which is why the choices matter."}]},
    {id:"e2u12-q74", lesson:"e2u12-l12", level:3, q:"A Stockholm study (2013) linked half to three-quarters of the gap in registered crime between men with and without immigrant parents to two factors. Which?", options:[
@@ -2401,9 +2401,9 @@ ICA.addUnit({
      {t:"Weather and sports", why:"These were not the factors the study examined."},
      {t:"The country’s multicultural policies", why:"The study looked at family resources and where people lived."}]},
    {id:"e2u12-q75", lesson:"e2u12-l13", level:1, q:"Who is a gatekeeper in research?", options:[
-     {t:"Someone who controls access to participants, such as an employer or a camp authority", ok:true, why:"Gatekeepers can create pressure to take part, so recruiting through several routes helps."},
+     {t:"Someone who controls access to participants, such as an employer", ok:true, why:"A camp authority is another example. Gatekeepers can create pressure to take part, so recruiting through several routes helps."},
      {t:"The person who stores the data", why:"That is a data manager, not a gatekeeper."},
-     {t:"A participant who refuses to answer", why:"Refusing is a participant’s right; a gatekeeper controls access to others."},
+     {t:"A participant who refuses to answer questions and stops others from taking part", why:"Refusing is a participant’s right; a gatekeeper controls access to others."},
      {t:"The ethics committee", why:"An ethics committee reviews plans; gatekeepers control access to people."}]},
    {id:"e2u12-q76", lesson:"e2u12-l13", level:2, q:"What did Jacobsen and Landau (2003) call the “dual imperative” in refugee research?", options:[
      {t:"Research should be sound and also useful for policy, without cutting corners", ok:true, why:"They argued that the two goals must not lead researchers to cut ethical or method corners."},
@@ -2411,13 +2411,13 @@ ICA.addUnit({
      {t:"Refugees must give consent twice", why:"Consent is ongoing, but that isn’t what the term means."},
      {t:"Research must be published in two languages", why:"Sharing findings accessibly is good practice, but the term means sound and useful research."}]},
    {id:"e2u12-q77", lesson:"e2u12-l13", level:2, q:"A researcher wants to upload interview recordings to a free online tool that transcribes them. What should she check first?", options:[
-     {t:"Where the files will be stored and who can access them, and whether her ethics approval allows it", ok:true, why:"Recordings may end up on someone else’s servers, which could put participants at risk."},
+     {t:"Where the files go, who can see them, and whether her ethics approval allows it", ok:true, why:"Recordings may end up on someone else’s servers, which could put participants at risk."},
      {t:"Only whether the tool is fast", why:"Speed matters less than the safety of the participants’ data."},
      {t:"Nothing: online tools are always private", why:"Many tools store or reuse uploaded files; check before uploading."},
-     {t:"Whether participants have social media accounts", why:"That is unrelated to the safety of the recordings."}]},
+     {t:"Whether the participants have social media accounts that could be linked to them", why:"That is unrelated to the safety of the recordings."}]},
    {id:"e2u12-q78", lesson:"e2u12-l13", level:3, q:"Mohan, who grew up in the same migrant community he is studying, plans interviews there. Which positionality note is the most reflexive?", options:[
-     {t:"“People may trust me more, but some may fear I will gossip. I will meet them privately and explain how I protect what they say.”", ok:true, why:"It names an advantage, a risk and a concrete step, which is what reflexivity asks."},
-     {t:"“As an insider, my results will be completely objective.”", why:"Being an insider brings its own pressures; no researcher’s position is neutral."},
+     {t:"“People may trust me more, but some may fear gossip, so I will meet them privately.”", ok:true, why:"He will also explain how he protects what they say. It names an advantage, a risk and a concrete step, which is what reflexivity asks."},
+     {t:"“As an insider who knows everyone, my results will be completely objective and free of bias.”", why:"Being an insider brings its own pressures; no researcher’s position is neutral."},
      {t:"“My background doesn’t matter, so I won’t mention it.”", why:"Positionality asks researchers to think about how who they are shapes the research."},
      {t:"“I will tell participants what answers I expect.”", why:"That would push people toward answers, the opposite of careful research."}]}
   ]

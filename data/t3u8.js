@@ -84,7 +84,7 @@ ICA.addUnit({
                 ["**readr**", "Read files such as CSV", "1"]
               ]
             },
-            "**How this unit works.** The Data Lab runs base R only, so it can’t load the tidyverse. Every tidyverse example is labeled **needs a computer**. Next to it you get the base R way, labeled **works on a phone**, and every Your turn uses that. The thinking is the same: which rows, which columns, which order. So you can learn the ideas on a phone and use the tidyverse later on a computer.",
+            "**How this unit works.** The Data Lab runs base R only, so it can’t load the tidyverse. Every tidyverse example is labeled **needs a computer**. Next to it you get the base R way, labeled **Base R**, and every Your turn uses that. The thinking is the same: which rows, which columns, which order. So you can learn the ideas on a phone and use the tidyverse later on a computer.",
             {h:"Your turn 1"},
             "Open the R scratchpad. Delete the note line in the box. Tap **Copy** on the block below, paste it into the box, then type the two lines under it yourself and press **▶ Run**. This makes the survey from the Data Lab’s challenges: 12 people with their `group`, `age`, weekly study `hours`, test `score` and an `answer` (Yes, No or Unsure).",
             {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
@@ -117,7 +117,7 @@ ICA.addUnit({
             },
             {
               list:[
-                "`install.packages(\"tidyverse\")` downloads the tidyverse and the packages it depends on. It can take a few minutes. You repeat it only to update, or on a new computer. The name goes in quotes.",
+                "`install.packages(\"tidyverse\")` downloads the tidyverse and the packages it depends on. It can take a while. You repeat it only to update, or on a new computer. The name goes in quotes.",
                 "`library(tidyverse)` loads it. Every time you restart R, you run `library()` again, usually as the first line of your [[r-script|script]]. Here the name needs no quotes."
               ]
             },
@@ -642,7 +642,7 @@ ICA.addUnit({
               why:"Right. Reusing an existing column name replaces that column. No new column is added and no warning is given."
             },
             {
-              t:"A new seventh column called `hours` next to the old one",
+              t:"A new seventh column called `hours`, placed next to the old `hours` column",
               why:"A data frame can’t hold two columns with the same name this way; mutate() overwrites the existing one."
             },
             {
@@ -1836,7 +1836,7 @@ ICA.addUnit({
               why:"Right. `merge()` keeps only matching rows by default. Add `all.x = TRUE` to keep all 200 patients, with `NA` for the 20 without a test."
             },
             {t:"merge() deleted 20 rows from `patients`", why:"`merge()` never changes the tables you give it. The 20 patients are only missing from the result."},
-            {t:"Some ids were repeated, so rows were combined", why:"Repeated keys make **more** rows, not fewer. Fewer rows means some rows had no match."},
+            {t:"Some ids were repeated, so merge() combined their rows into one", why:"Repeated keys make **more** rows, not fewer. Fewer rows means some rows had no match."},
             {t:"The key must be called `patient_id`", why:"Any column name works as a key, as long as `by` names it in both tables."}
           ],
           after:2
@@ -1938,7 +1938,7 @@ ICA.addUnit({
           h:"A grammar for charts",
           body:[
             {lead:"Most chart tools ask “which chart type?”. ggplot2 asks “which data, shown how?”, and builds the chart from parts."},
-            "The ggplot2 code **needs a computer**; every Your turn **works on a phone**, in base R. Apply task 2 needs a computer and is optional.",
+            "The ggplot2 code **needs a computer**; every Your turn uses base R in the Data Lab. Apply task 2 needs a computer and is optional.",
             "**[[ggplot2]]** is based on the **grammar of graphics**: the idea that every chart is made of the same parts, as every sentence is made of nouns and verbs. The parts you need first:",
             {
               list:[
@@ -2245,7 +2245,7 @@ ICA.addUnit({
           h:"Labels that say the point",
           body:[
             {lead:"A chart that is correct but unlabeled makes readers do the work. A few labels fix that."},
-            "The ggplot2 code **needs a computer**; every Your turn **works on a phone**. Apply task 2 needs a computer and is optional.",
+            "The ggplot2 code **needs a computer**; every Your turn uses base R in the Data Lab. Apply task 2 needs a computer and is optional.",
             "In ggplot2, **`labs()`** sets all the text labels in one place:",
             {
               code:"p <- ggplot(survey,\n  aes(x = hours, y = score, color = group, shape = group)) +\n  geom_point(size = 3) +\n  labs(\n    title = \"More study, higher scores\",\n    subtitle = \"12 people, invented survey data\",\n    x = \"Hours of study per week\",\n    y = \"Test score\",\n    color = \"Group\", shape = \"Group\",\n    caption = \"Data: survey.csv (invented)\",\n    alt = \"Scatterplot: test scores rise with weekly study hours in both groups.\"\n  )\np",
@@ -2427,7 +2427,7 @@ ICA.addUnit({
           options:[
             {t:"Add `theme_minimal(base_size = 16)`", ok:true, why:"`base_size` makes all the text in the theme bigger at once: titles, labels and legend."},
             {t:"Add `labs(size = 16)`", why:"`labs()` sets the text of labels (and the legend title for a size mapping), not how big the text is."},
-            {t:"Save it with a higher `dpi`", why:"Higher dpi gives more pixels, but the text stays the same size compared with the chart."},
+            {t:"Save it again with a higher `dpi`, such as 600", why:"Higher dpi gives more pixels, but the text stays the same size compared with the chart."},
             {t:"Use `geom_point(size = 16)`", why:"That makes the points huge and leaves the text as it was."}
           ],
           after:2
@@ -3483,7 +3483,7 @@ ICA.addUnit({
             ]
           },
           "The placeholder is for functions that want the data somewhere else: `survey |> lm(score ~ hours, data = _)` or `survey %>% lm(score ~ hours, data = .)`.",
-          "Style (tidyverse style guide): a space before the pipe, the pipe at the end of the line, each step on its own line indented two spaces, and break very long pipelines (over about 10–15 lines) into named pieces. In RStudio, Ctrl/Cmd + Shift + M types a pipe; check “Use native pipe operator” in Tools → Global Options → Code to get `|>`.",
+          "Style (tidyverse style guide): a space before the pipe, the pipe at the end of the line, each step on its own line indented two spaces, and break very long pipelines (over about 10–15 lines) into named pieces. In RStudio, Ctrl + Shift + M (Cmd + Shift + M on a Mac) types a pipe; check “Use native pipe operator” in Tools → Global Options → Code to get `|>`.",
           "*R for Data Science* (2e) recommends `|>` for new code. You’ll still see `%>%` widely in older material.",
           "Without a pipe you either nest calls, read from the inside out (`arrange(filter(d, g == \"B\"), x)`), or create a throwaway object for every step. The pipe version reads top to bottom in the order the steps happen, which is why most modern R material uses it. Because `|>` is base R, it also works with base functions, including in the Data Lab: `d |> subset(age >= 30) |> nrow()`. To check a pipeline, run it one step at a time and look at each intermediate result."
         ],
@@ -3684,7 +3684,7 @@ ICA.addUnit({
           "Inline code, such as `r nrow(survey)` between single backticks, puts a computed value into a sentence.",
           "Rendering: Quarto sends the file to **knitr**, which runs every R chunk in a fresh session and writes Markdown with the results; **Pandoc** converts it to the output format. Because the session is fresh, the document must load its own packages and read its own data.",
           "PDF output via `format: pdf` needs a LaTeX installation (Quarto suggests TinyTeX: `quarto install tinytex`); `format: typst` makes PDFs with the Typst engine bundled in Quarto.",
-          "In RStudio, **File → New File → Quarto Document…** creates a starter file, and **Render** (Ctrl/Cmd + Shift + K) builds it. RStudio offers a Visual editor (a word-processor view) and a Source editor (the plain text); both edit the same file. Older projects use R Markdown (`.Rmd` files, rendered with the rmarkdown package), which has the same three parts and mostly the same chunk options; Quarto can render most `.Rmd` files unchanged."
+          "In RStudio, **File → New File → Quarto Document…** creates a starter file, and **Render** (Ctrl + Shift + K, or Cmd + Shift + K on a Mac) builds it. RStudio offers a Visual editor (a word-processor view) and a Source editor (the plain text); both edit the same file. Older projects use R Markdown (`.Rmd` files, rendered with the rmarkdown package), which has the same three parts and mostly the same chunk options; Quarto can render most `.Rmd` files unchanged."
         ],
         pro:[
           "Quarto is a command-line program (`quarto render report.qmd`, `quarto preview`), not an R package, so its help is at quarto.org rather than in `?`. RStudio 2022.07 and later bundle it; the `quarto` R package can call it from R (`quarto::quarto_render()`). It also supports Python and Julia (via Jupyter) and projects such as websites and books (*R for Data Science* itself is a Quarto book).",
@@ -4423,7 +4423,7 @@ ICA.addUnit({
           why:"It shouldn’t be headlined: small groups produce extreme averages by chance; always show n alongside a grouped mean."
         },
         {t:"Delete group C from the data", why:"Hiding data isn’t honest; report it with its size and a caution."},
-        {t:"Average the three group means and report that instead", why:"That hides the problem, and it weights a 2-person group the same as a 150-person one."},
+        {t:"Average the group means together and report that single number instead", why:"That hides the problem, and it weights a 2-person group the same as a 150-person one."},
         {t:"Nothing: a mean is a mean", why:"The same mean is far less trustworthy from 2 people than from 150."}
       ]
     },
@@ -5047,7 +5047,7 @@ ICA.addUnit({
         },
         {t:"Every row of x", why:"That needs `all.x = TRUE` (a left join)."},
         {t:"Every row of both tables", why:"That needs `all = TRUE`."},
-        {t:"The first matching row for each id", why:"A merge keeps **every** match, so a repeated id gives several rows."}
+        {t:"The first matching row for each id that appears in x", why:"A merge keeps **every** match, so a repeated id gives several rows."}
       ]
     },
     {
@@ -5102,7 +5102,7 @@ ICA.addUnit({
       options:[
         {t:"`anyDuplicated(people$id)`, which should give 0", ok:true, why:"`anyDuplicated()` gives 0 when no value repeats, or the position of the first repeat."},
         {t:"`nrow(people)`", why:"That counts rows, but can’t tell you whether an id appears twice."},
-        {t:"`table(people$name)`", why:"Names can repeat for different people, and ids are the key, not names."},
+        {t:"`table(people$name)`, which should show 1 for every name", why:"Names can repeat for different people, and ids are the key, not names."},
         {t:"`mean(people$id)`", why:"A mean says nothing about repeats."}
       ]
     },

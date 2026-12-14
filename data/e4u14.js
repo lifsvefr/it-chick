@@ -19,7 +19,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e4u14-l1", title:"What “development” means: growth, freedom and measurement", minutes:60,
-   hook:{q:"In June 2025 the World Bank’s count of people in extreme poverty in 2022 rose from about 713 million to about 838 million, without anyone’s life changing. Why?", options:["A famine struck several countries in 2025","The World Bank adopted new price data and raised its poverty line from $2.15 to $3.00 a day","Population growth was revised sharply upwards","Several countries stopped sending data"], answer:1, reveal:"**The measuring stick changed.** New 2021 price comparisons and updated national poverty lines in the poorest countries moved the international line from $2.15 to $3.00 a day. About 125 million more people fell below it for the same year. Measures are not neutral windows on reality: they embody choices about what development is. This lesson looks at those choices, from GDP to capabilities."},
+   hook:{q:"In June 2025 the World Bank’s count of people in extreme poverty in 2022 rose from about 713 million to about 838 million, without anyone’s life changing. Why?", options:["A famine struck several countries in 2025","The World Bank adopted new price data and raised its poverty line from $2.15 to $3.00 a day","Population growth was revised sharply upward","Several countries stopped sending data"], answer:1, reveal:"**The measuring stick changed.** New 2021 price comparisons and updated national poverty lines in the poorest countries moved the international line from $2.15 to $3.00 a day. About 125 million more people fell below it for the same year. Measures are not neutral windows on reality: they embody choices about what development is. This lesson looks at those choices, from GDP to capabilities."},
    goals:[
      "Distinguish economic growth from development, and say what GDP and GNI measure and miss",
      "Explain Sen’s capability approach: resources, conversion factors, capabilities, functionings and agency",
@@ -170,7 +170,7 @@ ICA.addUnit({
    goals:[
      "Explain how “development” became a global project after 1945",
      "Summarize modernization theory (Rostow, Lewis) and its critics",
-     "Explain the Prebisch–Singer thesis and the dependency school. Include Cardoso and Faletto’s “dependent development”",
+     "Explain the Prebisch–Singer hypothesis and the dependency school. Include Cardoso and Faletto’s “dependent development”",
      "Describe post-development (Ferguson, Escobar) and the main replies to it",
      "Read one real economy through several theories"
    ],
@@ -193,7 +193,7 @@ ICA.addUnit({
       "Defenders reply that the core claim has held up well: rising productivity, schooling and urbanization go together. They add that East Asia’s rise looks more like modernization than its critics expected."
     ]},
     {h:"Structuralism and dependency from Latin America", body:[
-      "The strongest challenge came from Latin America. {{raul-prebisch|Raúl Prebisch}} led the UN Economic Commission for Latin America (ECLA) from 1950 to 1963. His 1949 report was published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*. In it he argued that the world economy has a **center** that makes manufactures and a **periphery** that exports raw materials. Hans Singer reached a similar conclusion in 1950. The [[prebisch-singer-thesis|Prebisch–Singer thesis]] holds that the prices of primary commodities tend to fall over time relative to the prices of manufactures. On this view, the [[terms-of-trade|terms of trade]] therefore move against the periphery.",
+      "The strongest challenge came from Latin America. {{raul-prebisch|Raúl Prebisch}} led the UN Economic Commission for Latin America (ECLA) from 1950 to 1963. His 1949 report was published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*. In it he argued that the world economy has a **center** that makes manufactures and a **periphery** that exports raw materials. Hans Singer reached a similar conclusion in 1950. The [[prebisch-singer-thesis|Prebisch–Singer hypothesis]] holds that the prices of primary commodities tend to fall over time relative to the prices of manufactures. On this view, the [[terms-of-trade|terms of trade]] therefore move against the periphery.",
       {ex:"Suppose a coffee exporter needs to buy tractors. At first a tractor costs $20,000 and a bag of coffee sells for $200: one tractor costs 100 bags. Years later the tractor costs $25,000 and coffee $125 a bag: the same tractor now costs **200 bags**. The farmers work as hard as before, but each bag buys half as much machinery. (Invented figures.)", label:"Worked example"},
       "The policy answer was [[import-substitution|import substitution]] industrialization (making at home what had been imported) and regional integration. Prebisch was the first head of UNCTAD (1964–69). Through UNCTAD, the policy also included demands for fairer trade rules. These fed the [[new-international-economic-order|New International Economic Order]] (Unit 1).",
       "**[[dependency-theory|Dependency theory]]** radicalized the argument in the 1960s. Andre Gunder Frank’s essay “The Development of Underdevelopment” (*Monthly Review*, 1966) argued that underdevelopment is not an original state. In his view, it is a product of the same world capitalism that developed the core: a chain of metropolis and satellite drains surplus upward. Walter Rodney’s *How Europe Underdeveloped Africa* (1972) and Samir Amin’s work extended the argument to Africa.",
@@ -232,7 +232,7 @@ ICA.addUnit({
     ]},
     {id:"e4u14-l2-x2", type:"sort", q:"Which theory would make each claim?", buckets:["Modernization","Structuralism or dependency","Post-development"], items:[
       {t:"Poor countries need higher savings, new technology and modern values to reach take-off.", b:0, why:"Rostow’s internal obstacles and stages."},
-      {t:"Falling commodity prices relative to manufactures drain gains from exporters of raw materials.", b:1, why:"The Prebisch–Singer thesis."},
+      {t:"Falling commodity prices relative to manufactures drain gains from exporters of raw materials.", b:1, why:"The Prebisch–Singer hypothesis."},
       {t:"Underdevelopment was produced by the same world capitalism that developed the core.", b:1, why:"Frank’s “development of underdevelopment”."},
       {t:"“Development” is a discourse that defines people by lack and hands their lives to experts.", b:2, why:"Escobar’s argument in *Encountering Development*."},
       {t:"Mass literacy, urbanization and media turn traditional societies into modern ones.", b:0, why:"Sociological modernization theory, for example Lerner (1958)."},
@@ -261,7 +261,7 @@ ICA.addUnit({
       " ",
       {t:"Dependency theory was founded by Immanuel Wallerstein in the 1980s.", flag:true, why:"Wrong. Dependency grew from Latin American structuralism in the 1950s–60s (Prebisch, Frank, Cardoso and Faletto); Wallerstein’s world-systems theory came from 1974."},
       " ",
-      {t:"The Prebisch–Singer thesis predicts that raw-material prices tend to fall relative to manufactures.", flag:false, why:"Correct."},
+      {t:"The Prebisch–Singer hypothesis predicts that raw-material prices tend to fall relative to manufactures.", flag:false, why:"Correct."},
       " ",
       {t:"Post-development scholars argue that poor countries should simply copy Western growth more quickly.", flag:true, why:"Wrong. Post-development questions the whole idea of catching up and looks for alternatives to development."},
       " ",
@@ -340,7 +340,7 @@ ICA.addUnit({
       "In 1993 the World Bank published [[east-asian-miracle|*The East Asian Miracle: Economic Growth and Public Policy*]]. It studied eight [[high-performing-asian-economies|high-performing Asian economies]] from 1965 to 1990: Japan; the four “tigers” (Hong Kong, South Korea, Singapore, Taiwan); and Indonesia, Malaysia and Thailand.",
       "Its verdict was a compromise. Most of the growth, it argued, came from getting the **fundamentals** right: macroeconomic stability, high saving and investment, broad schooling, agricultural development and openness to foreign technology. Some selective interventions, such as directed credit and export promotion, had worked in Japan, Korea and Taiwan, the report said. But in its view they worked only under conditions (capable bureaucracies, strict performance tests) that were hard to copy elsewhere. Its recommended model was “market-friendly”.",
       "Robert Wade read the report as “paradigm maintenance” (*New Left Review*, 1996). In his account, Japan’s government had pressed the Bank to take industrial policy seriously and paid for the study. It got an acknowledgment, Wade argued, but the Bank’s market-led framework survived. Amsden and others said the report’s own evidence supported a bigger role for the state than its conclusions admitted. From the other side, Paul Krugman’s “The Myth of Asia’s Miracle” (1994) argued that growth came mostly from more inputs, not rising efficiency. The 1997–98 Asian financial crisis (Unit 1; Unit 16 covers financial crises) then reopened every argument.",
-      {ex:"**Task:** South Korea’s government directed cheap credit to chosen industries in the 1970s. Show how *The East Asian Miracle* (1993) and Amsden (1989) would read this, and how you could judge between them.\n1. First I state the **fact both sides accept**: the state steered credit at below-market rates to firms in heavy and chemical industries, and expected them to export.\n2. Next I write the **World Bank’s reading**. Directed credit worked in Korea only because of special conditions (a capable bureaucracy, strict export tests). Most growth came from fundamentals: saving, schooling, stability. The lesson for others: be careful, as the conditions are hard to copy.\n3. Then **Amsden’s reading**. “Getting prices wrong” on purpose, with performance discipline, was central: firms learned technology they would not have mastered at market prices. Without it, Korea would have stayed in light industry longer.\n4. Then I ask what **evidence would separate them**. Did the industries that received cheap credit grow faster in productivity than similar industries that did not? Did they become competitive exporters without continuing support? Krugman’s view adds a third test: was growth mostly more inputs, or rising efficiency?\n5. Finally I note why the disagreement matters for **policy today**, when industrial policy is back in fashion.\n**Result:** “Both readings accept that Korea directed credit; they disagree over whether it drove growth or merely did little harm under unusual conditions. The evidence that would settle it, industry-level productivity in favored versus unfavoured sectors, is what later studies have tried to measure, with mixed results.”\n**Common mistake:** treating the debate as about facts. Both sides know what Korea did; the fight is over the counterfactual: what would have happened without it.", label:"Worked example: one policy, two readings"}
+      {ex:"**Task:** South Korea’s government directed cheap credit to chosen industries in the 1970s. Show how *The East Asian Miracle* (1993) and Amsden (1989) would read this, and how you could judge between them.\n1. First I state the **fact both sides accept**: the state steered credit at below-market rates to firms in heavy and chemical industries, and expected them to export.\n2. Next I write the **World Bank’s reading**. Directed credit worked in Korea only because of special conditions (a capable bureaucracy, strict export tests). Most growth came from fundamentals: saving, schooling, stability. The lesson for others: be careful, as the conditions are hard to copy.\n3. Then **Amsden’s reading**. “Getting prices wrong” on purpose, with performance discipline, was central: firms learned technology they would not have mastered at market prices. Without it, Korea would have stayed in light industry longer.\n4. Then I ask what **evidence would separate them**. Did the industries that received cheap credit grow faster in productivity than similar industries that did not? Did they become competitive exporters without continuing support? Krugman’s view adds a third test: was growth mostly more inputs, or rising efficiency?\n5. Finally I note why the disagreement matters for **policy today**, when industrial policy is back in fashion.\n**Result:** “Both readings accept that Korea directed credit; they disagree over whether it drove growth or merely did little harm under unusual conditions. The evidence that would settle it, industry-level productivity in favored versus unfavored sectors, is what later studies have tried to measure, with mixed results.”\n**Common mistake:** treating the debate as about facts. Both sides know what Korea did; the fight is over the counterfactual: what would have happened without it.", label:"Worked example: one policy, two readings"}
     ]},
     {h:"The Washington Consensus and after", body:[
       "John Williamson coined the phrase [[washington-consensus|Washington Consensus]] in a paper for a 1989 conference, published in 1990 as “What Washington Means by Policy Reform”. By “Washington” he meant the technocratic Washington of the IMF, the World Bank and the US Treasury. He listed ten reforms they broadly agreed Latin America needed:",
@@ -753,7 +753,7 @@ ICA.addUnit({
      {t:"GDP is never a useful measure, so the paper’s data and findings should be discarded", why:"Too strong. GDP answers a narrower question well; the point is that it is one measure among several."},
      {t:"Institutions cannot be measured at all, so no cross-country study of them is ever possible", why:"Researchers do measure institutions, and the colonial-origins debate is about how well. The problem here is the outcome variable."},
      {t:"It should have used the elephant curve of global income growth instead of GDP", why:"The elephant curve shows growth across the global income distribution. It is not an alternative outcome for a cross-country study."}]},
-   {id:"e4u14-cp05", lesson:"e4u14-l2", level:2, q:"A government moves scattered farmers into planned grid villages so that it can deliver services and collect taxes more easily. It ignores local farming knowledge, and harvests fall. Which work analyses this kind of scheme?", options:[
+   {id:"e4u14-cp05", lesson:"e4u14-l2", level:2, q:"A government moves scattered farmers into planned grid villages so that it can deliver services and collect taxes more easily. It ignores local farming knowledge, and harvests fall. Which work analyzes this kind of scheme?", options:[
      {t:"Rostow, *The Stages of Economic Growth*", why:"Rostow described stages toward take-off. He did not analyze why state plans fail when imposed on complex lives."},
      {t:"Scott, *Seeing Like a State*", ok:true, why:"Yes. Scott argued that “high-modernist” schemes, such as Tanzania’s villagization, fail when states impose simplified plans."},
      {t:"Prebisch, on the terms of trade", why:"Prebisch analyzed the falling prices of commodity exports relative to manufactures. He did not analyze resettlement schemes."},
@@ -814,7 +814,7 @@ ICA.addUnit({
       "**The list debate.** Nussbaum proposes ten central capabilities (life; bodily health; bodily integrity; senses, imagination and thought; emotions; practical reason; affiliation; other species; play; control over one’s environment) as thresholds a just constitution should guarantee. Sen refuses a fixed list, arguing that democratic public reasoning should select and weight capabilities in each context. Critics of Nussbaum see paternalism; critics of Sen see indeterminacy.",
       "**Operationalizing it.** Capabilities are freedoms, which are hard to observe; most studies measure functionings and infer capabilities. Researchers must choose dimensions, indicators, thresholds and weights, each a value judgment that should be stated.",
       "**Other critiques.** Some argue the approach is too individualistic (replies stress “collective capabilities” and social conversion factors); some Marxist and feminist critics say it underplays power and structure; libertarians object to its redistributive implications. Robeyns calls it a framework that must be combined with other theories to explain anything.",
-      {tip:"In a thesis, say which capabilities you study, why, how you measure them, and whether you measure freedoms or achieved functionings."}
+      {tip:"In a research paper, say which capabilities you study, why, how you measure them, and whether you measure freedoms or achieved functionings."}
      ]
     },
     related:["amartya-sen","human-development-paradigm","poverty-measurement","beyond-gdp","aspirations-capabilities","measuring-inequality"],
@@ -898,7 +898,7 @@ ICA.addUnit({
     sources:[{t:"United Nations: Beyond GDP events and news (report presented 7 May 2026)", url:"https://www.un.org/en/node/236425"},{t:"UNCTAD: Counting what counts – A compass of progress for people and planet (2026)", url:"https://unctad.org/publication/counting-what-counts-compass-progress-people-and-planet"}],
     checked:"2026-11"},
 
-   {id:"dependency-debates", title:"Structuralism and dependency", aka:["dependency theory","dependencia","Prebisch–Singer thesis","ECLA school","dependent development"], tags:["development","theory","Latin America"],
+   {id:"dependency-debates", title:"Structuralism and dependency", aka:["dependency theory","dependencia","Prebisch–Singer hypothesis","ECLA school","dependent development"], tags:["development","theory","Latin America"],
     summary:"The Latin American-born theories that explained underdevelopment by a country’s position in the world economy, from Prebisch’s structuralism to dependency and its critics.",
     levels:{
      starter:[
@@ -913,7 +913,7 @@ ICA.addUnit({
       "**In Asia and Africa.** Rodney’s and Amin’s work shaped African debates; in Asia, dependency ideas influenced critiques of plantation and mineral economies, though East Asia’s export-led growth became the main counter-example."
      ],
      pro:[
-      "**Evidence.** Long-run studies of commodity prices generally find a downward trend relative to manufactures for many commodities, with long cycles and booms (such as 2003–2011), so the Prebisch–Singer thesis is often described as broadly supported but highly variable by commodity and period.",
+      "**Evidence.** Long-run studies of commodity prices generally find a downward trend relative to manufactures for many commodities, with long cycles and booms (such as 2003–2011), so the Prebisch–Singer hypothesis is often described as broadly supported but highly variable by commodity and period.",
       "**Critiques.** (1) East Asia and later China grew through deep integration with the core. (2) Import substitution often produced inefficient, protected industries and balance-of-payments crises. (3) Radical dependency was hard to test and often treated the periphery’s own states and classes as passive. Cardoso and Faletto answered the last point, which is why their version aged best.",
       "**Afterlives.** Dependency ideas reappear in debates on global value chains (who captures value), commodity dependence, debt and “neo-extractivism”, and in critical IPE ({{ipe-schools}}). Ha-Joon Chang and others revived the structuralist case for industrial policy.",
       {tip:"In a seminar, separate the structuralist claim about prices (testable with data) from the broader dependency claim about the world system (harder to test)."}
@@ -1045,7 +1045,7 @@ ICA.addUnit({
       "**Scaling up.** In a Kenyan contract-teacher study, gains under an NGO disappeared when the government ran the same program; scale changes implementers, politics and prices.",
       "**Ethics and power.** Concerns about consent, withholding benefits from controls, deception, and research agendas set in rich-country universities. Responses include ethics reviews, pre-registration, local co-investigators and more research led from the Global South.",
       "**Replication disputes.** The 2015 re-analysis of Miguel and Kremer’s Kenyan deworming study (the “worm wars”) shows how results can be contested; long-run follow-ups and meta-analyses now matter as much as single trials.",
-      {tip:"In a thesis, combine an RCT’s result with qualitative evidence on mechanisms and context (see {{regression-causal-inference}} and {{case-study-research}})."}
+      {tip:"In a research paper, combine an RCT’s result with qualitative evidence on mechanisms and context (see {{regression-causal-inference}} and {{case-study-research}})."}
      ]
     },
     related:["aid-effectiveness-debate","regression-causal-inference","case-study-research","microfinance","validity-types"],
@@ -1155,7 +1155,7 @@ ICA.addUnit({
     checked:"2026-11"},
 
    {id:"raul-prebisch", title:"Raúl Prebisch", aka:["Prebisch","ECLA","Prebisch–Singer"], tags:["thinker","development","economics","Latin America"],
-    summary:"Argentine economist (1901–1986) who led ECLA and UNCTAD and founded Latin American structuralism with the center–periphery thesis.",
+    summary:"Argentine economist (1901–1986) who led ECLA and UNCTAD and founded Latin American structuralism with the center–periphery argument.",
     levels:{
      starter:[
       "Raúl Prebisch was born in Tucumán, Argentina, in 1901 and died in Santiago, Chile, in 1986. He was the first director-general of Argentina’s central bank, founded in 1935.",
@@ -1164,7 +1164,7 @@ ICA.addUnit({
       {key:"Prebisch made “center and periphery” part of the vocabulary of world politics."}
      ],
      builder:[
-      "**The “manifesto”.** His 1949 report for ECLA, published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*, set out the center–periphery analysis; Hans Singer reached a similar conclusion in 1950, hence the Prebisch–Singer thesis.",
+      "**The “manifesto”.** His 1949 report for ECLA, published in English in 1950 as *The Economic Development of Latin America and its Principal Problems*, set out the center–periphery analysis; Hans Singer reached a similar conclusion in 1950, hence the Prebisch–Singer hypothesis.",
       "**Policies.** Industrialization through import substitution, regional integration, commodity agreements and preferential access for developing countries’ exports, ideas that fed UNCTAD, the Group of 77 and the New International Economic Order ({{third-world-project}}).",
       "**Later views.** He became critical of excessive protection and inefficient industries, and late in life wrote about “peripheral capitalism”."
      ],
@@ -1197,7 +1197,7 @@ ICA.addUnit({
    {id:"dual-sector-model", term:"Dual-sector (Lewis) model", def:"W. Arthur Lewis’s 1954 model of growth as workers move from a low-productivity traditional sector into a modern capitalist sector.", codex:"dependency-debates"},
    {id:"stages-of-growth", term:"Stages of growth", def:"Rostow’s 1960 model in which societies pass through five stages, from traditional society to high mass consumption.", codex:"theories-global-inequality"},
    {id:"take-off", term:"Take-off", def:"In Rostow’s model, the decisive stage in which investment rises sharply and new leading industries drive self-sustaining growth.", codex:"theories-global-inequality"},
-   {id:"prebisch-singer-thesis", term:"Prebisch–Singer thesis", def:"The argument (1949–50) that prices of primary commodities tend to fall over time relative to manufactures, so exporters of raw materials lose out.", codex:"dependency-debates"},
+   {id:"prebisch-singer-thesis", term:"Prebisch–Singer hypothesis", def:"The argument (1949–50) that prices of primary commodities tend to fall over time relative to manufactures, so exporters of raw materials lose out.", codex:"dependency-debates"},
    {id:"terms-of-trade", term:"Terms of trade", def:"The price of a country’s exports relative to the price of its imports: how many imports one unit of exports can buy.", codex:"dependency-debates"},
    {id:"development-of-underdevelopment", term:"Development of underdevelopment", def:"Andre Gunder Frank’s phrase (1966) for the claim that underdevelopment is produced by the same world capitalism that developed the core.", codex:"dependency-debates"},
    {id:"dependent-development", term:"Dependent development", def:"Cardoso and Faletto’s idea (1969) that industrial growth can occur in dependent countries, shaped by alliances of state, local and foreign capital.", codex:"dependency-debates"},
@@ -1289,13 +1289,13 @@ ICA.addUnit({
      {t:"The Development of Underdevelopment", why:"That was Frank’s 1966 essay title."},
      {t:"Dependency and Development", why:"That is close to Cardoso and Faletto’s title."},
      {t:"The Making and Unmaking of the Third World", why:"That is the subtitle of Escobar’s *Encountering Development* (1995)."}]},
-   {id:"e4u14-q11", lesson:"e4u14-l2", level:1, q:"What does the Prebisch–Singer thesis claim?", options:[
+   {id:"e4u14-q11", lesson:"e4u14-l2", level:1, q:"What does the Prebisch–Singer hypothesis claim?", options:[
      {t:"Primary commodity prices tend to fall relative to manufactures", ok:true, why:"Right: over time, so the terms of trade tend to move against exporters of raw materials."},
      {t:"Free trade always benefits all countries equally, rich and poor", why:"Prebisch and Singer challenged that view."},
      {t:"Aid should be doubled to create a big push", why:"That is closer to Sachs or Rosenstein-Rodan."},
      {t:"Institutions are the main cause of prosperity", why:"That is Acemoglu, Johnson and Robinson."}]},
    {id:"e4u14-q12", lesson:"e4u14-l2", level:2, q:"A country exports copper. Over ten years copper prices fall by a third while the price of imported machinery rises. What has happened to its terms of trade, and which theory predicted this kind of trend?", options:[
-     {t:"They have worsened; structuralism (the Prebisch–Singer thesis)", ok:true, why:"Right. Each tonne of copper now buys less machinery."},
+     {t:"They have worsened; structuralism (the Prebisch–Singer hypothesis)", ok:true, why:"Right. Each tonne of copper now buys less machinery."},
      {t:"They have improved; modernization theory", why:"Falling export prices and rising import prices worsen the terms of trade."},
      {t:"They are unchanged; world-systems theory", why:"Both price movements change the ratio."},
      {t:"They have worsened; post-development", why:"The terms are worse, but the prediction comes from structuralism, not post-development."}]},
@@ -1312,7 +1312,7 @@ ICA.addUnit({
    {id:"e4u14-q15", lesson:"e4u14-l2", level:3, q:"Mei is writing about a hydropower project. It was meant to supply villages with electricity. Mainly it expanded the national power agency’s control of a region. Officials described local protests as “technical delays”. Which concept fits best?", options:[
      {t:"The anti-politics machine (Ferguson)", ok:true, why:"Right. A project that recasts political conflict as technical problems and extends state power is Ferguson’s anti-politics machine."},
      {t:"Take-off (Rostow)", why:"Take-off describes rapid investment-led growth, not this political effect."},
-     {t:"The Prebisch–Singer thesis", why:"That is about commodity prices."},
+     {t:"The Prebisch–Singer hypothesis", why:"That is about commodity prices."},
      {t:"Embedded autonomy", why:"That describes effective developmental states, not depoliticization."}]},
    {id:"e4u14-q16", lesson:"e4u14-l2", level:2, q:"Which is a standard criticism of post-development?", options:[
      {t:"It romanticizes the local", ok:true, why:"Right. It also offers little to people who want health care, schooling and electricity. This is the critique of Kiely (1999) and Nederveen Pieterse (2000)."},

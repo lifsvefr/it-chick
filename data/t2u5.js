@@ -1,7 +1,7 @@
 /* Track 2 · Unit 5 · Publishing your website */
 ICA.addUnit({
   id:"t2u5", track:"t2", n:5, title:"Publishing your website", icon:"🚀",
-  blurb:"Put your pages on the real web. You learn what hosting is, choose a free host, and publish a real site with GitHub Pages through the GitHub website, which also works on a phone. You add styles, photos and a second page, and you fix the mistakes behind most broken first sites. Then you learn how a domain name of your own works, make pages fast, findable and accessible, and look after the site and its visitors’ privacy. You write code in every lesson.",
+  blurb:"Put your pages on the real web. You learn what hosting is, choose a free host, and publish a real site with GitHub Pages through the GitHub website. You add styles, photos and a second page, and you fix the mistakes behind most broken first sites. Then you learn how a domain name of your own works, make pages fast, findable and accessible, and look after the site and its visitors’ privacy. You write code in every lesson.",
   goals:[
     "Explain what hosting and deploying mean, tell static sites from dynamic ones, and choose a host by its real limits, rules and costs",
     "Publish a site with GitHub Pages through the GitHub website, add styles, photos and a second page, and update it",
@@ -250,7 +250,7 @@ ICA.addUnit({
         "**Recovery codes.** When you turn on two-factor authentication, GitHub gives you a list of one-time **recovery codes**. If you lose your phone, they are the way back into your account. Keep them somewhere that is **not only that phone**: in a password manager you can open on another device, or printed and kept at home."
       ]},
       {warn:"If you study on a phone, your phone is probably also your second factor. Losing it without your recovery codes can lock you out of the account that holds your site. Save the codes before you close that page."},
-      "One more setting protects your privacy. Every change you save on GitHub records an email address with it, and in a public repository anyone can read it. In your account’s **Settings → Emails**, tick **Keep my email addresses private**. GitHub then records a private no-reply address instead of your real one."
+      "One more setting protects your privacy. Every change you save on GitHub records an email address with it, and in a public repository anyone can read it. In your account’s **Settings → Emails**, check **Keep my email addresses private**. GitHub then records a private no-reply address instead of your real one."
     ]}
    ],
    try:[
@@ -291,10 +291,10 @@ ICA.addUnit({
        "Compare what you found with the table in this lesson. If anything has changed, trust the provider’s page."
      ], write:"One limit from each provider, and the date you checked."},
      {t:"Create a GitHub account with two-factor authentication (skip the first steps if you have an account)", how:{
-       win:["**Windows 10 or 11:** in any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
-       mac:["In any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
-       chromeos:["In Chrome, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (Google Password Manager can suggest one) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, tick **Keep my email addresses private**."],
-       phone:["**iPhone or Android:** in Safari or Chrome, go to github.com and tap **Sign up**. Use the website, not the GitHub app: the Pages settings are on the website.","Enter your email, a strong password (your phone’s password manager can suggest one) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: tap your profile picture → **Settings** → **Password and authentication** → **Enable two-factor authentication**. If a menu item seems to be missing on the small screen, switch to the desktop version of the page: in Safari, tap **aA** (or the page menu) in the address bar → **Request Desktop Website**; in Chrome, tap **⋮** → **Desktop site**.","When GitHub shows your **recovery codes**, save them somewhere that is **not only this phone**: your password manager (if you can open it on another device) or a printout at home. This phone is probably also your second factor.","In **Settings → Emails**, tick **Keep my email addresses private**."]
+       win:["**Windows 10 or 11:** in any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, check **Keep my email addresses private**."],
+       mac:["In any browser, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (let your password manager create it) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, check **Keep my email addresses private**."],
+       chromeos:["In Chrome, go to github.com and choose **Sign up**.","Enter your email, a strong password that you use nowhere else (Google Password Manager can suggest one) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: your profile picture (top right) → **Settings** → **Password and authentication** → **Enable two-factor authentication**. Follow the steps.","When GitHub shows your **recovery codes**, download them and keep them in your password manager or print them. Don’t keep them only on your phone.","In **Settings → Emails**, check **Keep my email addresses private**."],
+       phone:["**iPhone or Android:** in Safari or Chrome, go to github.com and tap **Sign up**. Use the website, not the GitHub app: the Pages settings are on the website.","Enter your email, a strong password (your phone’s password manager can suggest one) and a short username of letters, numbers and single hyphens. It becomes part of your web address.","Follow the email verification step.","Turn on two-factor authentication: tap your profile picture → **Settings** → **Password and authentication** → **Enable two-factor authentication**. If a menu item seems to be missing on the small screen, switch to the desktop version of the page: in Safari, tap **aA** (or the page menu) in the address bar → **Request Desktop Website**; in Chrome, tap **⋮** → **Desktop site**.","When GitHub shows your **recovery codes**, save them somewhere that is **not only this phone**: your password manager (if you can open it on another device) or a printout at home. This phone is probably also your second factor.","In **Settings → Emails**, check **Keep my email addresses private**."]
      }}
    ], proof:"Notes on three hosts’ current free limits, with the date. A GitHub account with two-factor authentication on, recovery codes saved away from your phone, and your email address kept private. Your cost function and offer loop in the Web Lab."},
    read:[
@@ -716,7 +716,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Your own domain name ===================== */
   {id:"t2u5-l3", title:"Your own domain name", minutes:65,
-   hook:{q:"When you “buy” a domain name such as `example.com`, what do you actually get?", options:["The name, yours for ever after one payment","The right to use the name for a period you pay for, which you must renew","A small server that hosts your website","A copy of the name that other people can also buy"], answer:1,
+   hook:{q:"When you “buy” a domain name such as `example.com`, what do you actually get?", options:["The name, yours forever after one payment","The right to use the name for a period you pay for, which you must renew","A small server that hosts your website","A copy of the name that other people can also buy"], answer:1,
      reveal:"You register the name for a period, often one to ten years, and keep it only by renewing. If a registration lapses, the name is eventually released for anyone to register. This lesson covers registering a name, pointing it at your site, protecting it, and turning on HTTPS."},
    goals:[
      "Explain what a registrar does, what renewal means, and what happens when a domain expires",
@@ -821,7 +821,7 @@ ICA.addUnit({
    try:[
     {id:"t2u5-l3-x1", type:"mcq", after:1, q:"Dmitri registered a domain two years ago for his photography portfolio. His card expired and he ignored the reminder emails. Last week the domain expired. What’s true now?", options:[
       {t:"His site and email stop, but he can likely still renew it", ok:true, why:"Registrars cut off an expired domain at some point before deleting it. For generic domains there’s usually time to renew after expiry. ICANN describes a 30-day Redemption Grace Period before the domain is released."},
-      {t:"Nothing changes; once registered, a domain is his for ever", why:"Registration lasts for the period paid for. Without renewal, it lapses."},
+      {t:"Nothing changes; once registered, a domain is his forever", why:"Registration lasts for the period paid for. Without renewal, it lapses."},
       {t:"The domain is immediately registered by someone else", why:"Generic domains go through grace periods first, so he still has time to act now."},
       {t:"Only the email stops; the website keeps working for good", why:"Both depend on the domain’s DNS. When the registrar cuts off the lapsed domain, both stop."}
     ]},
@@ -878,7 +878,7 @@ ICA.addUnit({
        "Work out the total for three years at each, with your `totalCost` function from Lesson 2 in the Web Lab.",
        "Check that each registrar offers two-factor authentication for your account."
      ], write:"The two three-year totals, and which you would choose and why."},
-     {t:"When you own a domain: connect it to your site (about 30 minutes plus waiting)", how:[
+     {t:"When you own a domain: connect it to your site", how:[
        "Verify it: profile picture → **Settings → Pages → Add a domain**. Create the TXT record shown, wait, and select **Verify**.",
        "In your site’s repository: **Settings → Pages → Custom domain**. Type `www.` plus your domain and select **Save**.",
        "At your DNS provider, remove any default parking records. Create the four A records for `@` and a CNAME for `www` that points to `your-username.github.io`. Copy the values from GitHub’s article “Managing a custom domain for your GitHub Pages site”.",
@@ -1121,7 +1121,7 @@ ICA.addUnit({
    goals:[
      "Write useful alt text for photos, decorative images and linked images, and list a page’s alt texts with JavaScript",
      "Put headings in order and write link text that makes sense on its own",
-     "Run a ten-minute check of a live site: WAVE, a keyboard test and zoom",
+     "Run a quick check of a live site: WAVE, a keyboard test and zoom",
      "Explain what automatic tools can and can’t find"
    ],
    learn:[
@@ -1165,11 +1165,11 @@ ICA.addUnit({
     {h:"Contrast", body:[
       "[[contrast|Contrast]] is the difference between the text color and the background color. Pale gray text on white is hard for many people to read, and for everyone in sunlight. The web’s accessibility standard asks for a contrast of at least **4.5 to 1** for normal text. You don’t need to calculate it: the tools in the next section measure it for you."
     ]},
-    {h:"A ten-minute check of your live site", body:[
+    {h:"A quick check of your live site", body:[
       {ol:[
-        "**WAVE** (`wave.webaim.org`, free from WebAIM; **works on a phone**). Enter your address. It marks the page with icons for errors, such as missing alt text or empty links, and for contrast problems.",
+        "**WAVE** (`wave.webaim.org`, free from WebAIM). Enter your address. It marks the page with icons for errors, such as missing alt text or empty links, and for contrast problems.",
         "**Keyboard test** (**needs a computer**). Click in the address bar, then press [[kbd:Tab]] again and again. Can you always see where you are? Do you reach every link and button, in a sensible order? Does [[kbd:Enter]] follow a link? [[kbd:Shift]] + [[kbd:Tab]] goes back. You should never get stuck.",
-        "**Zoom** to 200% (**works on a phone**: pinch; on a computer: [[kbd:Ctrl]] + [[kbd:+]], or [[kbd:Cmd]] + [[kbd:+]] on a Mac). Is everything still readable, without text cut off?",
+        "**Zoom** to 200% (on a phone, pinch; on a computer, [[kbd:Ctrl]] + [[kbd:+]], or [[kbd:Cmd]] + [[kbd:+]] on a Mac). Is everything still readable, without text cut off?",
         "**Optional, on a phone:** turn on VoiceOver (iPhone) or TalkBack (Android) and listen to your page’s headings and images."
       ]},
       {warn:"**Safari on a Mac:** by default, [[kbd:Tab]] moves only between form fields and menus, not links. Use [[kbd:Option]] + [[kbd:Tab]] to reach links, or turn on **Safari → Settings → Advanced → Press Tab to highlight each item on a webpage**. Otherwise you may think your links are broken when they aren’t."},
@@ -1248,7 +1248,7 @@ ICA.addUnit({
         ["Every few months","Run PageSpeed Insights and WAVE again; download a backup copy"],
         ["Every year","Check the domain’s renewal date and payment card; check who has access; reread your privacy note"]
       ]},
-      {tip:"Put these in your calendar as repeating reminders now, while you remember. A five-minute check each month is easier than a weekend of repairs after two years."}
+      {tip:"Put these in your calendar as repeating reminders now, while you remember. A short check each month is easier than a weekend of repairs after two years."}
     ]},
     {h:"Broken links", body:[
       "A [[broken-link|broken link]] leads to an error, usually a 404. Links to your **own** pages break when you rename or move a file, or change its capitals. Links to **other** sites break when those sites change or close.",
@@ -1406,7 +1406,7 @@ ICA.addUnit({
         ["A form on your page that sends to a form service","Looks like part of your site","Free plans have limits; the service stores visitors’ messages"]
       ]},
       "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, not as part of the address.",
-      "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “tick the box”) and limits on how often one sender can submit. Turn them on.",
+      "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “check the box”) and limits on how often one sender can submit. Turn them on.",
       {h:"Your turn 1"},
       "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type this form under them. The `action` address is an invented example: a real form service gives you your own. In the **CSS** tab, delete everything and type the rule that hides the honeypot. In the **JavaScript** tab, delete everything.",
       {code:'<form action="https://forms.example.com/f/garden" method="post">\n<label for="email">Your email</label>\n<input id="email" name="email" type="email" required>\n<label for="msg">Message</label>\n<textarea id="msg" name="message" required></textarea>\n<input class="hp" name="website" tabindex="-1" autocomplete="off">\n<button type="submit">Send</button>\n</form>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
@@ -1754,7 +1754,7 @@ ICA.addUnit({
      starter:[
       "Slow pages lose visitors, and they cost people on mobile data real money. The biggest cause on small sites is images that are far bigger than they need to be.",
       "A camera photo may be 4000 pixels wide and several megabytes. Shown 800 pixels wide, most of those pixels are thrown away after downloading. Resize photos to about the size they’re shown (twice that at most), and save them with sensible compression.",
-      "To measure, paste your address into **PageSpeed Insights** (`pagespeed.web.dev`). It works on a phone, scores your page out of 100 (90 or above is good), and lists what to fix.",
+      "To measure, paste your address into **PageSpeed Insights** (`pagespeed.web.dev`). It scores your page out of 100 (90 or above is good), and lists what to fix.",
       "On a computer, the same tests (Lighthouse) are built into Chrome and Edge DevTools.",
       {key:"Measure, fix the biggest problem (usually images), measure again."}
      ],
@@ -2008,7 +2008,7 @@ ICA.addUnit({
    {id:"t2u5-q01", lesson:"t2u5-l1", level:1, q:"What is web hosting?", options:[
      {t:"Renting space on an always-on server", ok:true, why:"The host stores your site on servers that are always connected and answers every browser that asks."},
      {t:"Buying a domain name", why:"A domain is only a name; it doesn’t store any files."},
-     {t:"Writing the HTML and CSS for your site", why:"That’s building the site. Hosting is where it lives once built."},
+     {t:"Writing the HTML and CSS for your site", why:"That’s building the site. Hosting is where it is kept once built."},
      {t:"Installing a web browser", why:"Browsers are what visitors use; hosting is on the other side of the connection."}
    ]},
    {id:"t2u5-q02", lesson:"t2u5-l1", level:2, q:"Which of these features can a purely static site provide without any outside service?", options:[
@@ -2021,7 +2021,7 @@ ICA.addUnit({
      {t:"Copy its files to the host and make that version live", ok:true, why:"Deploying publishes a version; every new deploy replaces what visitors see."},
      {t:"Design it on paper first", why:"Planning comes before building; deploying is publishing."},
      {t:"Register its domain name", why:"Registering a name is separate from putting files online."},
-     {t:"Delete the old version for ever", why:"A deploy replaces the live version, but a repository keeps the history."}
+     {t:"Delete the old version forever", why:"A deploy replaces the live version, but a repository keeps the history."}
    ]},
    {id:"t2u5-q04", lesson:"t2u5-l6", level:1, q:"According to GitHub’s rules, which use of GitHub Pages is **not** allowed?", options:[
      {t:"Running an online shop that takes orders", ok:true, why:"GitHub says Pages isn’t for online businesses, e-commerce or commercial software as a service."},
@@ -2229,13 +2229,13 @@ ICA.addUnit({
      {t:"Other sites move, rename or delete their pages", ok:true, why:"You don’t control outside pages, so check those links regularly."},
      {t:"Browsers stop supporting old links", why:"A link is just an address; browsers don’t expire them."},
      {t:"GitHub removes outside links after a year", why:"GitHub doesn’t change your files."},
-     {t:"HTML links only last until the next deploy", why:"Links last as long as the page they point to exists."}
+     {t:"HTML links only last until the next deploy of the other site", why:"Links last as long as the page they point to exists."}
    ]},
    {id:"t2u5-q38", lesson:"t2u5-l11", level:3, q:"Kenji’s public repository has a file `config.js` with the secret key for his contact-form service. He removes the key from the file in his next commit. What should he do now?", options:[
      {t:"Turn the old key off at the form service and make a new one", ok:true, why:"The old commit still contains the key, and public repositories are searched for keys all the time. Once it is turned off (revoked), the leaked key is useless."},
      {t:"Nothing: the key is no longer in the file", why:"Removing it makes a new commit; the key remains in the history."},
      {t:"Rename the repository", why:"Renaming doesn’t remove anything from the history."},
-     {t:"Make the repository private and keep the key", why:"It may already have been copied, and on the free plan Pages would stop. Turn the key off and make a new one."}
+     {t:"Make the repository private and keep using the same key as before", why:"It may already have been copied, and on the free plan Pages would stop. Turn the key off and make a new one."}
    ]},
    {id:"t2u5-q39", lesson:"t2u5-l5", level:2, q:"Which of these is **not** kept in your GitHub repository’s history?", options:[
      {t:"Your domain’s DNS records", ok:true, why:"DNS records are kept at your DNS provider; keep a private note of them."},
@@ -2283,7 +2283,7 @@ ICA.addUnit({
       {t:"0, because the count was kept only in Bilal’s browser", ok:true, why:"The script runs on each visitor’s own device. Nothing sent the count to the host, and a static host only sends files, so every visitor starts at 0."},
       {t:"10, because the host saved Bilal’s taps", why:"A static host doesn’t store anything visitors do. It never changes the files it sends."},
       {t:"11, because her visit adds one", why:"The counter goes up only when someone taps the button, and it starts again from 0 on every device."},
-      {t:"An error, because static pages can’t run JavaScript", why:"Static pages can run JavaScript: it runs in the visitor’s browser. It just can’t keep the count for others."}
+      {t:"An error, because static pages can’t run JavaScript on their own", why:"Static pages can run JavaScript: it runs in the visitor’s browser. It just can’t keep the count for others."}
     ]},
     {id:"t2u5-q47", lesson:"t2u5-l6", level:1, q:"Tomás creates a GitHub account with the username `tomas-r`. What will the address of his GitHub Pages user site be?", options:[
       {t:"`https://tomas-r.github.io/`", ok:true, why:"The username becomes the first part of every GitHub Pages address, which is why a short, simple username is a good choice."},
@@ -2291,7 +2291,7 @@ ICA.addUnit({
       {t:"`https://tomas-r.com/`", why:"A domain of his own is something he would register separately. GitHub gives him an address on `github.io`."},
       {t:"An address with a random code, chosen by GitHub", why:"The address follows from his username, so he knows it in advance."}
     ]},
-    {id:"t2u5-q48", lesson:"t2u5-l6", level:2, q:"Why might Priya tick **Keep my email addresses private** in her GitHub settings before she publishes her site?", options:[
+    {id:"t2u5-q48", lesson:"t2u5-l6", level:2, q:"Why might Priya check **Keep my email addresses private** in her GitHub settings before she publishes her site?", options:[
       {t:"Every commit records an email address, and in a public repository anyone can read it", ok:true, why:"With the setting on, GitHub records a private no-reply address on her web commits instead of her real one."},
       {t:"Without it, her site can’t be published", why:"Pages works either way. The setting is about privacy, not publishing."},
       {t:"It hides the whole repository from visitors", why:"On the free plan the repository must be public. The setting only hides her email address in commits."},
@@ -2337,13 +2337,13 @@ ICA.addUnit({
       {t:"Change the link to `about.html`, to match the file exactly", ok:true, why:"On a web server, file names are case-sensitive, so the link and the name must match letter for letter."},
       {t:"Wait for the deploy to finish", why:"The home page already loads, so the deploy worked. The link asks for a file that doesn’t exist."},
       {t:"Add a slash: `href=\"/About.html\"`", why:"That still has the capital A, and on a project site the slash points outside the project."},
-      {t:"Rename `index.html` to `About.html`", why:"That would break the home page. Only the link needs changing."}
+      {t:"Rename `index.html` to `About.html`, so the link finds a page", why:"That would break the home page. Only the link needs changing."}
     ]},
     {id:"t2u5-q56", lesson:"t2u5-l8", level:1, q:"What must the file for a custom 404 page on GitHub Pages be called, and where does it go?", options:[
       {t:"`404.html`, at the top level of the publishing source", ok:true, why:"GitHub Pages looks for that name there, and shows the page for any address that doesn’t exist."},
       {t:"`error.html`, in an `errors` folder", why:"Pages doesn’t look for that name. It must be `404.html` at the top level."},
       {t:"`notfound.html`, anywhere in the repository", why:"The name and the place matter: `404.html`, at the top level."},
-      {t:"No file: you set the message in Settings → Pages", why:"There is no such setting. You make a page called `404.html`."}
+      {t:"No file: you set the message in Settings → Pages instead", why:"There is no such setting. You make a page called `404.html`."}
     ]},
     {id:"t2u5-q57", lesson:"t2u5-l4", level:2, q:"A page has `<picture><source srcset=\"tree.avif\" type=\"image/avif\"><img src=\"tree.jpg\" alt=\"An apple tree in blossom\"></picture>`. Which file does a browser that can’t show AVIF use?", options:[
       {t:"`tree.jpg`, from the `<img>` inside", ok:true, why:"The browser takes the first format it can show. If it can’t show AVIF, it skips the `<source>` and uses the `<img>`, the fallback."},
@@ -2361,7 +2361,7 @@ ICA.addUnit({
       {t:"In tabs, bookmarks and search results, visitors can’t tell the pages apart", ok:true, why:"Each page should have its own specific title, such as “Recipes · Hana’s kitchen”."},
       {t:"Titles must be under five characters", why:"There is no such rule. Titles should be specific and descriptive."},
       {t:"Nothing: the title only matters on the home page", why:"Every page’s title shows in tabs, bookmarks and search results."},
-      {t:"A page can’t share its title with another page, so the site won’t publish", why:"The site publishes fine. The problem is that the titles don’t help anyone."}
+      {t:"A page can’t share its title with another page, so the site won’t publish at all", why:"The site publishes fine. The problem is that the titles don’t help anyone."}
     ]},
     {id:"t2u5-q60", lesson:"t2u5-l9", level:2, q:"Which line is a correct Open Graph tag for a preview card’s title?", options:[
       {t:"`<meta property=\"og:title\" content=\"Green Corner Garden\">`", ok:true, why:"Open Graph tags use `property` for the name and `content` for the value."},
@@ -2383,7 +2383,7 @@ ICA.addUnit({
     ]},
     {id:"t2u5-q63", lesson:"t2u5-l10", level:1, q:"What does `lang=\"en\"` in `<html lang=\"en\">` help with?", options:[
       {t:"Screen readers pronounce the page’s words in the right language", ok:true, why:"It tells screen readers, and search engines, which language the page is in."},
-      {t:"It translates the page into English", why:"It doesn’t change the text. It says which language the text is already in."},
+      {t:"It translates the page into English for visitors from other countries", why:"It doesn’t change the text. It says which language the text is already in."},
       {t:"It makes the page load faster", why:"It has no effect on speed."},
       {t:"It is needed for links to work", why:"Links work without it. It helps people who listen to the page."}
     ]},

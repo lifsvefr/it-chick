@@ -234,7 +234,7 @@ ICA.addUnit({
       "Four settings help you build a pictogram from these shapes:",
       {list:[
         "**Turning:** the **Rotate** slider turns a shape in 15° steps. For an exact angle, type it in the **Angle °** box.",
-        "**Copies:** **⧉ Duplicate** makes a copy, so two legs or two wheels match exactly. The copy lands a little down and to the right of the original (or exactly on top of it, if your lab offers to duplicate in place). Type its X and Y to put it exactly where you want it.",
+        "**Copies:** **⧉ Duplicate** makes a copy, so two legs or two wheels match exactly. The copy appears a little down and to the right of the original (or exactly on top of it, if your lab offers to duplicate in place). Type its X and Y to put it exactly where you want it.",
         "**Order:** a new shape goes behind your text and symbols. Use **↑ Bring forward** and **↓ Send backward** to change which shape is on top.",
         "**Grid:** make sure **Grid** is on. Shapes that snap to the grid line up neatly."
       ]}
@@ -284,7 +284,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","The triangles are the leaves, the box is the trunk."],["Person","A circle, a pill and two lines","Head, body and legs."],["Umbrella","A half circle, a line and an arc","Top, shaft and hooked handle."],["Bicycle","Two circles and a frame of lines","Wheels and the frame between them."]]},
+    {id:"d1u9-l2-x1", after:0, type:"match", q:"Match each pictogram to the shapes that could build it.", pairs:[["Tree","Two triangles and a small box","The triangles are the leaves, the box is the trunk."],["Person","A circle, a pill and two lines","The shapes make the head, body and legs."],["Umbrella","A half circle, a line and an arc","Top, shaft and hooked handle."],["Bicycle","Two circles and a frame of lines","The circles are the wheels, and the lines are the frame between them."]]},
     {id:"d1u9-l2-x2", after:1, type:"order", q:"Put these steps for simplifying a drawing in order.", items:[
       {t:"Write down what makes the object recognizable", why:"You need to know what to keep before you remove anything."},
       {t:"Draw it from basic shapes", why:"Construction gives you a clean starting point."},
@@ -485,7 +485,7 @@ ICA.addUnit({
       {t:"A square", why:"There are only three nodes."},
       {t:"An open V shape", why:"The Z closes the path."}
     ]},
-    {id:"d1u9-l3-x6", after:5, type:"match", q:"Match each word to what it controls.", pairs:[["Fill","The color inside a closed shape","A fill needs a closed path."],["Stroke","The line along the path, with a width","Open paths usually have only a stroke."],["Cap","The shape of a stroke’s ends","Butt, round or square."],["Join","The shape of a stroke’s corners","Miter, round or bevel."]]},
+    {id:"d1u9-l3-x6", after:5, type:"match", q:"Match each word to what it controls.", pairs:[["Fill","The color inside a closed shape","A fill needs a closed path."],["Stroke","The line along the path, with a width","Open paths usually have only a stroke."],["Cap","The shape of a stroke’s ends","A cap can be butt, round or square."],["Join","The shape of a stroke’s corners","A join can be miter, round or bevel."]]},
     {id:"d1u9-l3-x7", after:6, type:"mcq", q:"In SVG, what does the letter Z do at the end of a path?", options:[
       {t:"It closes the path", ok:true, why:"Z makes a closed path, which can be filled."},
       {t:"It zooms the drawing", why:"Z is a path command, not a zoom."},
@@ -606,7 +606,7 @@ ICA.addUnit({
    try:[
     {id:"d1u9-l4-x1", after:0, type:"match", q:"Match each job to the type of diagram that fits it best.", pairs:[["How to assemble a shelf","Exploded view","It shows how the parts fit, in order."],["What to do if a payment fails, with yes/no choices","Flowchart","Decisions need a flowchart."],["How rain, rivers and clouds repeat","Cycle diagram","The steps come back to the start."],["How the pages of a website are organized","Tree diagram","It shows what belongs under what."]]},
     {id:"d1u9-l4-x2", after:1, type:"mcq", q:"A diagram for a hotel room tries to explain the air conditioner, the Wi-Fi and the safe all at once. What is the best advice?", options:[
-      {t:"Make three diagrams", ok:true, why:"One diagram, one message."},
+      {t:"Make three diagrams", ok:true, why:"Each diagram should carry one message."},
       {t:"Make the drawings smaller so everything fits", why:"Smaller drawings make three messages harder to read, not easier."},
       {t:"Use a different color for each topic", why:"Color can help, but the diagram still answers three questions at once."},
       {t:"Add a long paragraph under the diagram", why:"Text can help, but it doesn’t fix the crowded diagram."}
@@ -774,7 +774,7 @@ ICA.addUnit({
       {t:"“← Platform 2”", b:1, why:"It tells you which way to go."},
       {t:"A map of the station with a red dot", b:2, why:"It shows where you are and what is around you."},
       {t:"“Room 104” next to a door", b:0, why:"It names the place you are at."},
-      {t:"“Car park ↑”", b:1, why:"An arrow and a destination: directional."}
+      {t:"“Parking ↑”", b:1, why:"An arrow and a destination make it directional."}
     ]},
     {id:"d1u9-l5-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 130"><text x="10" y="18" font-weight="bold">B</text><rect class="d-inkf" x="10" y="24" width="150" height="96" rx="6"/><text x="22" y="56" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="22" y="80" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="22" y="104" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text><text x="180" y="18" font-weight="bold">A</text><rect class="d-inkf" x="180" y="24" width="150" height="96" rx="6"/><text x="192" y="56" class="d-panel" stroke-width="0" font-weight="bold">← Café</text><text x="318" y="80" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Lifts →</text><text x="318" y="104" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">Exit →</text></svg>', alt:"Two dark signs. B lists Lifts right, Café left, Exit right in one column. A puts Café with a left arrow at the left, and Lifts and Exit with right arrows at the right, grouped.", q:"Which sign follows the rules for directional signs?", options:[
       {t:"A", ok:true, why:"Places are grouped by direction, and each arrow is on the side it points."},
@@ -1291,7 +1291,7 @@ ICA.addUnit({
       {t:"Heart", b:1, why:"A filled shape."},
       {t:"Globe", b:0, why:"Drawn with strokes."},
       {t:"House", b:1, why:"A filled shape."},
-      {t:"Check mark", b:0, why:"A single stroke."},
+      {t:"Check mark", b:0, why:"It is drawn with a single stroke."},
       {t:"Person", b:1, why:"Filled head and body."}
     ]},
     {id:"d1u9-l8-x5", after:3, type:"mcq", q:"A tab bar shows outline icons, and the selected tab’s icon is solid. Is the set inconsistent?", options:[
@@ -1469,7 +1469,7 @@ ICA.addUnit({
       {t:"B", ok:true, why:"The words and the cross carry the meaning as well as the color."}
     ]},
     {id:"d1u9-l9-x6", after:9, type:"mcq", q:"What is WCAG 2.2’s minimum target size for things people tap or click?", options:[
-      {t:"24 × 24 CSS pixels, or enough space around smaller targets", ok:true, why:"Rule 2.5.8. Platform guides such as Apple’s and Google’s suggest more (44 and 48)."},
+      {t:"24 × 24 CSS pixels, or enough space around smaller targets", ok:true, why:"This is success criterion 2.5.8. Platform guides such as Apple’s and Google’s suggest more (44 and 48)."},
       {t:"10 × 10 CSS pixels", why:"That is far too small for most fingers."},
       {t:"There is no size rule in WCAG", why:"WCAG 2.2 added rule 2.5.8."},
       {t:"100 × 100 CSS pixels for every target on every screen", why:"That is much bigger than the rule asks."}
@@ -1570,7 +1570,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"d1u9-l10-x1", after:0, type:"match", q:"Match each problem to the lesson rule that fixes it.", pairs:[["An icon that people can’t name","Add a text label","Lesson 1."],["A coin drawn twice as wide for twice the money","Repeat the symbol instead","Lessons 6 and 7."],["A thin-line icon among thick-line icons","One stroke weight for the set","Lesson 8."],["Red and green dots with no words","Add a shape or a word","Lesson 9."]]},
+    {id:"d1u9-l10-x1", after:0, type:"match", q:"Match each problem to the lesson rule that fixes it.", pairs:[["An icon that people can’t name","Add a text label","Lesson 1 taught this."],["A coin drawn twice as wide for twice the money","Repeat the symbol instead","Lessons 6 and 7 taught this."],["A thin-line icon among thick-line icons","One stroke weight for the set","Lesson 8 taught this."],["Red and green dots with no words","Add a shape or a word","Lesson 9 taught this."]]},
     {id:"d1u9-l10-x2", after:2, type:"mcq", q:"A plan says: “line icons, one color, Size 60”. Which lab symbol breaks the plan?", options:[
       {t:"House, because it is a solid symbol", ok:true, why:"Clock, Book and Globe are line symbols; House is filled."},
       {t:"Clock, because clocks are round shapes", why:"Round is fine; Clock is a line symbol."},
@@ -2262,7 +2262,7 @@ ICA.addUnit({
      {t:"Icon", why:"It doesn’t say what happens."}
    ]},
    {id:"d1u9-q51", lesson:"d1u9-l9", level:1, q:"What contrast does WCAG 2.2 ask for icons and the needed parts of graphics?", options:[
-     {t:"At least 3 : 1", ok:true, why:"Rule 1.4.11, non-text contrast."},
+     {t:"At least 3 : 1", ok:true, why:"This is success criterion 1.4.11, Non-text Contrast."},
      {t:"At least 7 : 1, the same as the highest level for small text in the guidelines", why:"7 : 1 is the AAA level for text."},
      {t:"At least 1.5 : 1", why:"That is far too low."},
      {t:"No contrast rule", why:"Rule 1.4.11 covers graphics."}
@@ -2280,7 +2280,7 @@ ICA.addUnit({
      {t:"“Map”", why:"That doesn’t give its information."}
    ]},
    {id:"d1u9-q54", lesson:"d1u9-l9", level:1, q:"What does WCAG 2.2 rule 2.5.8 set?", options:[
-     {t:"A minimum size for tap targets", ok:true, why:"At least 24 × 24 CSS pixels, or enough space around smaller targets."},
+     {t:"A minimum size for tap targets", ok:true, why:"It asks for at least 24 × 24 CSS pixels, or enough space around smaller targets."},
      {t:"A minimum contrast for text in buttons and links on every page of a website", why:"Contrast is in rules 1.4.3 and 1.4.11."},
      {t:"A maximum number of icons", why:"There is no such rule."},
      {t:"Alt text length", why:"WCAG sets no fixed length."}
@@ -2290,7 +2290,7 @@ ICA.addUnit({
      {t:"The message and the icon-set rules", ok:true, why:"Style, stroke, size and color follow from the plan."},
      {t:"The prettiest symbols", why:"Looks come after the message and the rules."},
      {t:"The file format", why:"That comes at the end."},
-     {t:"The price of printing", why:"Useful later, but not first."}
+     {t:"The price of printing", why:"The price is useful later, but it is not the first decision."}
    ]},
    {id:"d1u9-q56", lesson:"d1u9-l10", level:2, q:"A tester remembers only one of four rules after ten seconds. Which change is most likely to help?", options:[
      {t:"A picture next to each numbered rule", ok:true, why:"Pictures with words, in a clear order, help memory and readers with little English."},

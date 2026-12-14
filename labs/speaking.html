@@ -14,10 +14,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=v212">
-<script src="../shared/engine.js?v=v212"></script>
-<script src="../shared/catalog.js?v=v212"></script>
-<script src="../data/lab-speak.js?v=v212"></script>
+<link rel="stylesheet" href="../shared/style.css?v=167">
+<script src="../shared/engine.js?v=167"></script>
+<script src="../shared/catalog.js"></script>
+<script src="../data/lab-speak.js?v=2"></script>
 <style>
 .sk h2{font-size:1.15em;margin:0 0 8px}
 .sk .card{display:grid;gap:10px;min-width:0}
@@ -206,7 +206,7 @@ function render(){
     '<section class="card" id="resultc" hidden></section>'+
     paceCard(b)+
     transcriptCard()+
-    '<section class="card" id="selfc"><h2>Self-check</h2><p class="small muted">After a take, listen back and tick what you did well. Leave the rest for next time.</p><ul class="rub" id="rub">'+rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="'+i+'"><span>'+md(r)+'</span></label></li>'; }).join("")+'</ul><div class="row"><button class="btn small" id="rubclear">Clear ticks</button></div></section>'+
+    '<section class="card" id="selfc"><h2>Self-check</h2><p class="small muted">After a take, listen back and check off what you did well. Leave the rest for next time.</p><ul class="rub" id="rub">'+rub.map(function(r, i){ return '<li><label><input type="checkbox" data-rub="'+i+'"><span>'+md(r)+'</span></label></li>'; }).join("")+'</ul><div class="row"><button class="btn small" id="rubclear">Clear checks</button></div></section>'+
     '<section class="card" id="takesc"><h2>Your takes</h2><div id="takes"><p class="small muted">Loading…</p></div></section>'+
     '</div>';
   app.innerHTML = h;
@@ -241,7 +241,7 @@ function speakCard(){
     (one ? '<div class="row tctl"><span class="small muted">This take:</span><div class="seg3" role="group" aria-label="What this take does"><button type="button" data-mode="rec" aria-pressed="'+(m === "rec")+'">⏺ Record</button><button type="button" data-mode="pace" aria-pressed="'+(m === "pace")+'">📈 Pace</button></div></div>' : '')+
     (txt ? '<div class="passage" id="passage" role="region" aria-label="'+esc(TASK.textLabel || "Text to read aloud")+'" tabindex="0"><div class="sub">'+esc(TASK.textLabel || "Read this aloud")+'</div>'+paras(TASK.text)+'</div><button type="button" class="btn small" id="pmore" hidden>Show the whole card ▾</button>' : '')+
     (m === "none" ? '' : '<div class="row"><button class="btn primary recbtn" id="rec">'+recLabel()+'</button><button type="button" class="btn small" id="tocheck">Check yourself ↓</button></div>'+
-      '<p class="small muted tctl">'+(CANREC ? (one ? 'A take (⏺ Record or 📈 Start)' : '⏺ Record') : '📈 Start')+' starts the timer too while the box below is ticked. ▶ Start timer only times you: nothing is recorded or measured.</p>')+
+      '<p class="small muted tctl">'+(CANREC ? (one ? 'A take (⏺ Record or 📈 Start)' : '⏺ Record') : '📈 Start')+' starts the timer too while the box below is checked. ▶ Start timer only times you: nothing is recorded or measured.</p>')+
     (m === "none" ? '' : '<label class="small row tctl" style="gap:6px"><input type="checkbox" id="link" '+(lst().link === false ? '' : 'checked')+'> Start and stop the timer with each take</label>')+
     '<div class="live" id="live" hidden><div><b id="ldur">0:00</b><span>take length</span></div><div><b id="lwpm">–</b><span>words / min</span></div><div><b id="lfil">–</b><span>possible fillers</span></div></div>'+
     '<p class="small" id="recmsg" aria-live="polite"></p></section>';
@@ -428,7 +428,7 @@ function showResult(t){
     (u ? '<audio controls preload="metadata" src="'+u+'" aria-label="Play this take"></audio>' : '<p class="small muted">Pace-only take: nothing was recorded.</p>')+
     '<div class="take" style="border:0;padding:0;background:none"><div class="meta"><span>Length <b>'+mmss(t.dur)+'</b></span>'+(t.wpm != null ? '<span>Pace <b>'+t.wpm+'</b> wpm'+(t.wpm < b[0] ? ' (slower than your target)' : t.wpm > b[1] ? ' (faster than your target)' : ' (in your target)')+'</span><span>Possible fillers <b>'+t.fillers+'</b></span>' : '')+'</div></div>'+
     '<div class="row">'+(u ? '<button class="btn" data-best="'+t.id+'">'+(t.best ? '★ Best take' : '☆ Keep as best take')+'</button>' : '')+'<button class="btn primary" id="again">'+(u ? "⏺ Record again" : "Start again")+'</button></div>'+
-    '<p class="small muted">Listen once for what you said and once for how you said it. Then tick the self-check below.'+(DB.ok ? '' : ' This browser won’t let the lab save takes (a private window, perhaps), so they’ll be gone when you close the page.')+'</p>';
+    '<p class="small muted">Listen once for what you said and once for how you said it. Then check off the self-check below.'+(DB.ok ? '' : ' This browser won’t let the lab save takes (a private window, perhaps), so they’ll be gone when you close the page.')+'</p>';
   $("again").onclick = function(){ $("speakc").scrollIntoView({behavior:REDUCED ? "auto" : "smooth", block:"start"}); if (!S) startTake(); };
 }
 
@@ -443,7 +443,7 @@ function recount(msOverride){
   var pin = $("pin"); if (wpm == null) pin.hidden = true; else { pin.hidden = false; pin.style.left = Math.max(0, Math.min(100, (wpm - 60) / 160 * 100)) + "%"; }
   $("pacemsg").textContent = wpm == null ? (w && !ms ? "Add the speaking time (for example 1:30) to see your pace." : SR ? paceHint() : "Type or paste what you said in the transcript box below, with the speaking time, to see your pace.")
     : wpm < b[0] ? "Slower than your target. That’s fine for hard ideas; elsewhere, try shorter pauses between sentences."
-    : wpm > b[1] ? "Faster than your target. Try a full stop’s pause at the end of each idea, and slow down for names and numbers."
+    : wpm > b[1] ? "Faster than your target. Pause at the end of each idea, as you would at a period, and slow down for names and numbers."
     : "In your target band. Nice and steady.";
   $("ftab").querySelector("tbody").innerHTML = FILLERS.map(function(x){ var n = f[x[0]]; return '<tr'+(n ? '' : ' class="zero"')+'><td>'+esc(x[0])+'</td><td class="n">'+n+'</td><td class="n">'+(mins > 0.08 ? (n / mins).toFixed(1) : "–")+'</td></tr>'; }).join("")+
     '<tr><td><b>All (a rough count)</b></td><td class="n"><b>'+f._total+'</b></td><td class="n"><b>'+(mins > 0.08 ? (f._total / mins).toFixed(1) : "–")+'</b></td></tr>';

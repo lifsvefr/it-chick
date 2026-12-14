@@ -63,7 +63,7 @@ var bar = ICA.topbar("Citation Lab"), app = document.getElementById("app"), esc 
 var LIST = window.CLAB || [], GROUPS = window.CLAB_GROUPS || [], BY = {};
 LIST.forEach(function(c, i){ BY[c.id] = c; c.i = i; });
 function store(){ var s = ICA.load(); s.labs = s.labs || {}; s.labs.cite = s.labs.cite || {}; return s.labs.cite; }
-function setTitle(t){ document.title = t + " · Citation Lab"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "Citation Lab" ? "Citation Lab · IT CHICK Academy" : t + " · Citation Lab"; bar.querySelector(".title").textContent = t; }
 
 function home(){
   setTitle("Citation Lab");

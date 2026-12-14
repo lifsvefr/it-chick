@@ -649,7 +649,7 @@ ICA.addUnit({
       after:9,
       type:"mcq",
       say:"大人二人、お願いします。",
-      q:"Listen. At a cinema ticket desk, which tickets does the speaker ask for?",
+      q:"Listen. At a movie theater ticket desk, which tickets does the speaker ask for?",
       options:[
         {t:"Two adult tickets", ok:true, why:"[大人]{おとな} is adult and [二人]{ふたり} is two people: both special readings."},
         {t:"One adult and one child", why:"A child’s ticket would be [子]{こ}ども. You heard おとな ふたり: two adults."},
@@ -2450,7 +2450,7 @@ ICA.addUnit({
         {list:[
            "**When?** [今週]{こんしゅう}の[土曜日]{どようび}、[午後]{ごご}[二時]{にじ}: this Saturday at 2 p.m.",
            "**Where?** [駅]{えき}の[東口]{ひがしぐち}: at the station’s east exit.",
-           "**What?** [映画]{えいが}を[見]{み}ましょう: let’s watch a film.",
+           "**What?** [映画]{えいが}を[見]{み}ましょう: let’s watch a movie.",
            "**What does Rodrigo want?** The endings tell you: ～ませんか (won’t you…?) is an invitation, and ～ましょう (let’s…) is a suggestion."
          ]},
         {h:"Your turn 2"},
@@ -2578,7 +2578,7 @@ ICA.addUnit({
      {id:"e3u4-l5-x10",
       after:5,
       type:"type",
-      q:"Rodrigo wants to invite Cheska to watch a film. Type the polite invitation form of [見]{み}ます (“won’t you watch…?”).",
+      q:"Rodrigo wants to invite Cheska to watch a movie. Type the polite invitation form of [見]{み}ます (“won’t you watch…?”).",
       answer:"みませんか",
       accept:["見ませんか"],
       wrongs:[
@@ -2932,7 +2932,7 @@ ICA.addUnit({
     {id:"e3u4-cp05",
      lesson:"e3u4-l2",
      level:2,
-     q:"At the cinema, Mariya buys tickets for 「大人二人」. How is it read? (Furigana left out on purpose.)",
+     q:"At the movie theater, Mariya buys tickets for 「大人二人」. How is it read? (Furigana left out on purpose.)",
      options:[
        {t:"だいじん ににん", why:"大人 and 二人 both have special readings for the whole word. You can’t build them from the readings of each kanji."},
        {t:"おとな ににん", why:"大人 is right, but one and two people have special readings: ひとり, ふたり. Regular ～にん starts at three."},
@@ -3768,7 +3768,7 @@ ICA.addUnit({
      options:[
        {t:"Open for business", ok:true, why:"営業中 (えいぎょうちゅう): in business, open."},
        {t:"Closed today", why:"Closed today is 本日休業 (ほんじつきゅうぎょう)."},
-       {t:"Not open yet", why:"Not open yet is 準備中 (じゅんびちゅう)."},
+       {t:"Not open yet today", why:"Not open yet is 準備中 (じゅんびちゅう)."},
        {t:"No entry", why:"No entry is 立入禁止 (たちいりきんし)."}
      ]},
     {id:"e3u4-q38",
@@ -3776,9 +3776,9 @@ ICA.addUnit({
      level:2,
      q:"In a message, a friend writes 「[一緒]{いっしょ}に[映画]{えいが}を[見]{み}ませんか。」 What is the friend doing?",
      options:[
-       {t:"Inviting you to watch a film together", ok:true, why:"～ませんか is a polite invitation: won’t you…?"},
-       {t:"Saying they won’t watch the film with you", why:"～ません alone is negative, but with か it becomes an invitation."},
-       {t:"Telling you they watched a film together", why:"That would be 見ました (past)."},
+       {t:"Inviting you to watch a movie together", ok:true, why:"～ませんか is a polite invitation: won’t you…?"},
+       {t:"Saying they won’t watch the movie with you", why:"～ません alone is negative, but with か it becomes an invitation."},
+       {t:"Telling you they watched a movie together", why:"That would be 見ました (past)."},
        {t:"Asking you to stop watching", why:"Asking someone not to do something is ～ないでください."}
      ]},
     {id:"e3u4-q39",
@@ -4041,7 +4041,7 @@ ICA.addUnit({
      options:[
        {t:"Left", ok:true, why:"北口 is the north exit, and its arrow points left."},
        {t:"Right", why:"Right leads to 南口, the south exit."},
-       {t:"Straight on", why:"The signs only show left (北口) and right (南口)."},
+       {t:"Straight ahead", why:"The signs only show left (北口) and right (南口)."},
        {t:"Out of the nearest exit; they are all the same",
         why:"Big stations have several exits, sometimes far apart. Meeting at the right one matters."}
      ]},
@@ -4113,7 +4113,7 @@ ICA.addUnit({
        {t:"A notice or announcement", ok:true, why:"お知らせ means notice, announcement: read on for dates and changes."},
        {t:"A menu", why:"A menu is メニュー. お知らせ tells you news or a change."},
        {t:"A warning about danger", why:"A warning would say [注意]{ちゅうい} or [危険]{きけん}. お知らせ is a general notice."},
-       {t:"A personal letter", why:"A letter starts with the reader’s name. お知らせ is for everyone."}
+       {t:"A personal letter to one person", why:"A letter starts with the reader’s name. お知らせ is for everyone."}
      ]},
     {id:"e3u4-q71",
      lesson:"e3u4-l5",

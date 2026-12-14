@@ -19,7 +19,7 @@ ICA.addUnit({
   /* ================= LESSON 1 · What a computer is ================= */
   {
     id:"t1u1-l1", title:"What a computer is", minutes:85,
-    hook:{q:"Which of these is a computer?", options:["A smartwatch","A Wi-Fi router","The control unit in a car","All of them"], answer:3, reveal:"All of them. Each one takes in information, follows stored instructions, keeps data and gives a result. A router is a computer with no screen, and a modern car has dozens of small ones. That one idea, input → processing → storage → output, is what this lesson is built on."},
+    hook:{q:"Which of these is a computer?", options:["A smartwatch","A Wi-Fi router","The control unit in a car","All of them"], answer:3, reveal:"All of them. Each one takes in information, follows stored instructions, keeps data and gives a result. A router is a computer with no screen, and a modern car has dozens of small ones. This lesson is built on that one idea: input, processing, storage and output."},
     goals:[
       "Describe any device using four jobs: input, processing, storage and output",
       "Tell hardware from software, and say what an operating system and a web browser are",
@@ -32,7 +32,7 @@ ICA.addUnit({
         "This is the first lesson of the unit, so it starts from zero. You only need the phone, tablet or computer you are reading on.",
         "Think of a cook working from a recipe. Ingredients come in. The cook follows the recipe step by step. Some things go into the fridge for later. A finished dish comes out. A [[computer]] does the same kind of work. Its ingredients are numbers, letters, pictures and sounds. Its recipe is a **program**: a precise list of instructions written by people.",
         "The precise version: a computer is an electronic device that takes in [[input]], **processes** it by following stored instructions, **stores** data, and produces [[output]]. Two things make it different from a toaster. First, it is **programmable**: load different instructions and the same machine becomes a word processor, a video player or a map. Second, it works on **data** of any kind. Inside it, everything (text, photos, music, maps) is turned into numbers. Lesson 5 shows how.",
-        {key:"A computer = input → processing → output, with storage keeping things for later. Everything else in this unit adds detail to those four jobs."}
+        {key:"A computer takes input, processes it and gives output, with storage keeping things for later. Everything else in this unit adds detail to those four jobs."}
       ]},
       {h:"The four jobs: input, processing, storage, output", body:[
         "Every computer, from a smartwatch to the big computers that run websites, does the same four jobs. Learning to see them is the most useful habit in this unit. When something goes wrong, you can ask: “Which of the four jobs is failing?”",
@@ -179,7 +179,7 @@ ICA.addUnit({
       intro:"Use the four-jobs model on the world around you.",
       tasks:[
         {t:"Make a four-jobs map of your device", how:["In a note, write four headings: Input, Processing, Storage, Output.","Under each heading, list every part of your device you can find. Include buttons, sensors and wireless connections.","Mark any part that does two jobs, such as a touchscreen.","Compare with this list for a typical phone. Input: touchscreen, microphone, cameras, buttons, fingerprint or face sensor. Processing: the processor. Storage: the built-in storage, a memory card if it has one. Output: screen, speaker, vibration, the headphone or charging port if it carries sound."], write:"Your four-jobs map."},
-        {t:"Count the computers in your day (a few minutes over one day)", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. Most people find at least six."], write:"Your list, with one input and one output for each."}
+        {t:"Count the computers in your day", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. Most people find at least six."], write:"Your list, with one input and one output for each."}
       ],
       proof:"Your device’s model and operating system version. A four-jobs map with at least two parts under each heading. Your list of the computers you used in one day."
     },
@@ -539,7 +539,7 @@ ICA.addUnit({
       ], why:"Meeting the bare minimum is not the same as being comfortable. RAM and storage at the minimum are the usual causes of a frustrating cheap laptop."}
     ],
     apply:{
-      intro:"Read one real spec sheet against your own needs. This works on a phone.",
+      intro:"Read one real spec sheet against your own needs.",
       tasks:[
         {t:"Judge a real spec sheet", how:["Find the maker’s page or a store page for a device you own or might buy. Search for its model name plus “specifications”.","Write down the operating system, RAM, storage type and size, processor model and ports. Add how many years of updates the maker promises, if it says.","Mark each line ✓ or ✗ against your own needs and the rule of thumb in this lesson.","Write one sentence: does it suit your everyday work, and what is its weakest point?"], write:"Your spec lines with ✓ or ✗, and your one-sentence verdict."}
       ],
@@ -661,7 +661,7 @@ ICA.addUnit({
       ], hint2:"Convert 64 GB to MB first, then divide by the size of one photo."}
     ],
     apply:{
-      intro:"Measure real files on your own device. This works on a phone.",
+      intro:"Measure real files on your own device.",
       tasks:[
         {t:"Size up three of your files", how:["Using the steps in Your turn 2, find the size of three different things: a photo, a screenshot and a short video.","Write each size with its unit (kB, MB or GB).","Put them in order from smallest to biggest. You should usually find screenshot < photo < video.","Work out how many of your videos would fit in your free space, using the three steps from this lesson."], write:"Your three sizes, in order, and how many videos fit."}
       ],
@@ -1083,7 +1083,7 @@ ICA.addUnit({
     ],
     learn:[
       {h:"A calm first-aid mindset", body:[
-        {lead:"Most device problems are small, temporary and fixable by you in a few minutes, if you go step by step."},
+        {lead:"Most device problems are small, temporary and easy for you to fix, if you go step by step."},
         "Your turn 2 restarts your device, so read the note before it.",
         "First aid for people follows a routine: stay calm, make things safe, try the simple things, and know when to call a professional. Device first aid is the same.",
         {ol:[
@@ -1182,7 +1182,7 @@ ICA.addUnit({
         {t:"Press and hold the power button until the phone restarts", ok:true, why:"A normal restart needs the screen. Holding the power button forces a restart without it. Google says it can take up to about a minute."},
         {t:"Do a factory reset from the recovery menu", why:"A factory reset erases everything on the phone. It is a last step after a backup, never the first."},
         {t:"Tap Restart in the power menu", why:"The screen doesn’t respond, so she can’t tap anything. That is exactly when a force restart is needed."},
-        {t:"Wait for the battery to run out, however long it takes", why:"That can take many hours. A force restart with the button does the same job in about a minute."}
+        {t:"Wait for the battery to run out completely, however long that takes", why:"That can take many hours. A force restart with the button does the same job in about a minute."}
       ]},
       {id:"t1u1-l5-x2", type:"mcq", q:"Fatima’s Windows laptop has a strange glitch. She chose **Shut down**, turned it on again, and the glitch is still there. A colleague says, “Choose **Restart** instead.” Why might that help?", options:[
         {t:"With Fast Startup on, only Restart does a full fresh start", ok:true, why:"With Fast Startup on, Shut down saves the core of Windows to storage, like hibernating. Microsoft says Fast Startup doesn’t apply to Restart, so a stuck state can survive shut down but not restart."},
@@ -1216,7 +1216,7 @@ ICA.addUnit({
     learn:[
       {h:"Check for updates", body:[
         {lead:"Updates fix bugs, close security holes and sometimes add features."},
-        "The Apply task installs updates, so leave it until last: installing them can add up to an hour.",
+        "The Apply task installs updates, so leave it until last: installing them can take a long time.",
         "Many “strange” problems are already fixed in an update you haven’t installed. Unit 3 explains why [[software-update|software updates]] are one of the most important security habits.",
         {table:[
           ["Device","Where to check"],
@@ -1357,7 +1357,7 @@ ICA.addUnit({
     apply:{
       intro:"Do this last, after the rest of the lesson. It installs updates, which can take up to an hour and will restart your device. Choose your device with the buttons above the steps (on a phone or tablet: **Phone or tablet**).",
       tasks:[
-        {t:"Check for updates and install them (5 minutes to start, then up to an hour)", how:{
+        {t:"Check for updates and install them", how:{
           phone:["**Do this last.** Connect to Wi-Fi and plug in your charger. Your place in the lesson is saved, so you can come back when the phone is on again. If an update is large, you can let it run overnight.","**iPhone:** **Settings → General → Software Update**. If an update is offered, tap **Update Now** (or **Install Now**).","**Android:** **Settings → System → Software updates** (or search Settings for “update”). Follow the steps on screen.","Then update your apps. **iPhone:** **App Store → your profile picture → Update All**. **Android:** **Google Play → your profile picture → Manage apps & device → Update all**."],
           win:["**Do this last.** Save your work and plug in the charger. Your place in the lesson is saved.","These steps are for Windows 11. Open **Settings → Windows Update** and select **Check for updates**. (Windows 10: **Settings → Update & Security → Windows Update**.)","Install anything found. If Windows asks, choose **Restart now** (not Shut down)."],
           mac:["**Do this last.** Save your work and plug in the charger.","Open **Apple menu → System Settings → General → Software Update** and install anything waiting. Your Mac restarts by itself when needed."],
@@ -1436,7 +1436,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-cp11", lesson:"t1u1-l10", level:3, q:"Yusuf’s phone camera says it can’t save photos, and an app update failed yesterday. A salesclerk says, “You need a new phone with more RAM.” What is the best response?", options:[
       {t:"Storage is full, not RAM: free space by removing unused apps or backed-up videos", ok:true, why:"Can’t save and failed updates are signs of full storage. RAM shortage makes a device slow with many things open. Freeing storage is the first-aid step."},
-      {t:"Agree, because RAM is where the phone keeps photos and app updates", why:"RAM empties when the power goes off, so photos can’t live there. Photos are kept in storage."},
+      {t:"Agree, because RAM is where the phone keeps photos and app updates", why:"RAM empties when the power goes off, so photos can’t be kept there. Photos are kept in storage."},
       {t:"Restart the phone, because restarting frees up room on its storage for new photos", why:"A restart clears RAM and finishes stuck tasks, but it doesn’t make room on a full drive."},
       {t:"Delete system files you don’t recognize, since they are the quickest space to free", why:"Never delete system files to make room. Remove things you recognize, such as unused apps or videos that are already backed up."}
     ]},
@@ -1455,7 +1455,7 @@ ICA.addUnit({
          "A [[computer]] is a machine that follows instructions. You give it information (typing, tapping, speaking, taking a photo), it works on that information by following a program, it keeps things for later, and it shows or sends you a result.",
          "Think of a cook with a recipe. Ingredients come in, the cook follows the recipe, leftovers go in the fridge, and a dish comes out. A computer does the same four jobs: **input**, **processing**, **storage** and **output**.",
          "Computers are in many places besides desks: phones, tablets, smart TVs, game consoles, watches, cars, Wi-Fi routers and the servers that run websites. If it runs software, it is a computer, and it can have bugs and need updates.",
-         {key:"Input → processing → output, with storage keeping things for later."}
+         {key:"A computer takes input, processes it and gives output, with storage keeping things for later."}
        ],
        builder:[
          "The four jobs are the most useful lens for understanding and fixing any device:",
@@ -1700,7 +1700,7 @@ ICA.addUnit({
        builder:[
          "In decimal, each place is worth ten times the place to its right (1, 10, 100…). In binary, each place is worth twice as much: 1, 2, 4, 8, 16, 32, 64, 128.",
          {ex:"01000001 = 64 + 1 = 65. In common text encodings, 65 is the code for the capital letter A.\n1101 = 8 + 4 + 1 = 13.", label:"Reading binary", mono:true},
-         {table:[["Bits","Patterns","Used for"],["1","2","on/off, yes/no"],["8 (1 byte)","256","one basic character"],["16","65,536","one sample of CD-quality sound"],["24","about 16.7 million","one pixel’s color (8 bits each for red, green, blue)"]]},
+         {table:[["Bits","Patterns","Used for"],["1","2","on or off, yes or no"],["8 (1 byte)","256","one basic character"],["16","65,536","one sample of CD-quality sound"],["24","about 16.7 million","one pixel’s color (8 bits each for red, green, blue)"]]},
          "Text uses a standard called **Unicode** to give every character in the world’s writing systems a number. The web mostly stores those numbers using **UTF-8**, where basic Latin letters take 1 byte and other characters and emoji take 2 to 4 bytes.",
          "Sizes are measured in bytes (kilobytes, megabytes…; see {{file-size-units}}); speeds in bits per second.",
          "Why this matters to you: it explains why file sizes grow with quality. A photo with more pixels, more color depth or less compression needs more bytes; a longer or sharper video needs many more. Units of size and speed are all just ways of counting bits and bytes.",
@@ -2066,7 +2066,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q05", lesson:"t1u1-l1", level:3, q:"Sione keeps his small business’s invoices in an online drive. His friend says, “Those files aren’t on any computer; they’re just on the internet.” What is the most accurate reply?", options:[
       {t:"They are files in storage on the company’s servers, in its data centers", ok:true, why:"An online drive is cloud storage: real computers run by a company, which you reach over the internet."},
-      {t:"The friend is right: online files exist only as signals on the network", why:"Data always has to be stored on physical hardware somewhere. The network only carries it."},
+      {t:"The friend is right: online files exist only as signals moving on the network", why:"Data always has to be stored on physical hardware somewhere. The network only carries it."},
       {t:"They are kept inside his web browser", why:"The browser only shows the files. They are stored on the company’s servers."},
       {t:"They are on his own laptop, and the online drive is only a shortcut", why:"An online drive copies files to the company’s servers, which is why he can open them from another device."}
     ]},
@@ -2109,7 +2109,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q12", lesson:"t1u1-l2", level:1, q:"What does the CPU do?", options:[
       {t:"Carries out the instructions of programs", ok:true, why:"It is the cook following the recipe."},
-      {t:"Keeps your files when the power is off", why:"That’s the storage drive."},
+      {t:"Keeps your files and apps when the power is off", why:"That’s the storage drive."},
       {t:"Connects the computer to Wi-Fi", why:"That’s the job of the wireless chip."},
       {t:"Supplies power to the other parts", why:"That’s the battery or power supply."}
     ]},
@@ -2121,7 +2121,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q15", lesson:"t1u1-l2", level:2, q:"Why can’t you compare two processors by their GHz alone?", options:[
       {t:"Chips differ in how much work they do in each step", ok:true, why:"Newer designs can do more in each step, so a lower-GHz chip can be faster. The number of cores matters too."},
-      {t:"GHz measures storage space, not processing speed", why:"GHz measures steps per second. Storage is measured in bytes."},
+      {t:"GHz measures storage space on the chip, not processing speed", why:"GHz measures steps per second. Storage is measured in bytes."},
       {t:"All modern processors run at the same GHz", why:"Clock speeds vary widely between processors."},
       {t:"GHz only matters for phones, not for laptops", why:"Clock speed applies to processors in every kind of device."}
     ]},
@@ -2148,7 +2148,7 @@ ICA.addUnit({
       {t:"A hard disk drive, because it gives the most space for the money", ok:true, why:"Hard disks are slower but cheaper for the same space, which suits a large backup drive."},
       {t:"An SSD, because hard disks can’t store video", why:"Any drive can store video. The choice here is about cost for a lot of space."},
       {t:"More RAM, because videos are kept in RAM", why:"RAM empties when the power goes off, so it can’t keep a backup."},
-      {t:"A dedicated graphics card, because the files are videos", why:"A GPU processes images; it doesn’t store files."}
+      {t:"A dedicated graphics card, because the files are high-quality videos", why:"A GPU processes images; it doesn’t store files."}
     ]},
     {id:"t1u1-q48", lesson:"t1u1-l6", level:3, q:"Hana edits long, high-quality videos for her small business and plays 3D games. Fatima writes reports and joins video calls. Who is most likely to benefit from a dedicated GPU?", options:[
       {t:"Hana, because video editing and 3D games need a lot of graphics power", ok:true, why:"A dedicated GPU adds power for heavy video and 3D work. Integrated graphics are fine for Fatima’s tasks."},
@@ -2195,7 +2195,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q53", lesson:"t1u1-l7", level:2, q:"A spec sheet says “Battery: up to 15 hours (maker’s claim)”. What should a careful buyer expect?", options:[
       {t:"Real everyday use is usually shorter, so check independent reviews", ok:true, why:"Battery figures are the maker’s best case under light use. Reviews measure real use."},
-      {t:"At least 15 hours in every situation, because it is printed", why:"“Up to” means the best case. Video calls, a bright screen or many tabs use more power."},
+      {t:"At least 15 hours in every situation, because the maker has printed it", why:"“Up to” means the best case. Video calls, a bright screen or many tabs use more power."},
       {t:"15 hours of charging time", why:"The figure is how long the battery lasts, not how long it takes to charge."},
       {t:"That the battery can never wear out", why:"All batteries slowly lose capacity over the years."}
     ]},
@@ -2250,9 +2250,9 @@ ICA.addUnit({
       {t:"1 MB/s", why:"That divides by 80. The conversion factor is 8."}
     ]},
     {id:"t1u1-q22", lesson:"t1u1-l8", level:3, q:"Hana’s new external drive says **1 TB** on the box. Her Windows laptop shows its total as about **931 GB**. What explains most of the difference?", options:[
-      {t:"Windows divides by 1,024 at each step but still labels the result “GB”", ok:true, why:"1,000,000,000,000 bytes ÷ 1,073,741,824 ≈ 931.3. It’s the same number of bytes on a different ruler."},
+      {t:"Windows divides by 1,024 at each step but still says “GB”", ok:true, why:"1,000,000,000,000 bytes ÷ 1,073,741,824 ≈ 931.3. It’s the same number of bytes on a different ruler."},
       {t:"The store sold her a smaller drive than advertised", why:"The numbers match exactly once you convert units."},
-      {t:"Windows took 69 GB of the drive for its own system files", why:"The system’s share reduces free space on the drive Windows runs from. It doesn’t shrink the total of an external drive."},
+      {t:"Windows took 69 GB of the drive for its own system files and updates", why:"The system’s share reduces free space on the drive Windows runs from. It doesn’t shrink the total of an external drive."},
       {t:"The drive’s formatting wastes about 7% of every drive", why:"Formatting uses very little space. The gap is the 1,000 versus 1,024 difference."}
     ]},
     {id:"t1u1-q24", lesson:"t1u1-l8", level:2, q:"How long does a 2 GB download take at a steady 40 Mbps, at best? (1 GB = 1,000 MB)", options:[
@@ -2275,7 +2275,7 @@ ICA.addUnit({
     ]},
     {id:"t1u1-q57", lesson:"t1u1-l8", level:3, q:"Ana’s plan is **200 Mbps download, 10 Mbps upload**. Her video calls freeze for the people she is talking to, but movies stream perfectly. What is the most likely limit?", options:[
       {t:"Her upload speed, because her camera picture has to be sent out", ok:true, why:"Streaming a movie uses download. In a call, her video goes out over her much slower upload."},
-      {t:"Her download speed, because 200 Mbps is too slow for calls", why:"200 Mbps download is plenty; movies stream fine, which proves it."},
+      {t:"Her download speed, because 200 Mbps is too slow for video calls", why:"200 Mbps download is plenty; movies stream fine, which proves it."},
       {t:"Her storage, because calls are saved while they happen", why:"Calls are not normally saved. The video is sent live over the connection."},
       {t:"The 1,024 rule, because Windows shows speeds in binary", why:"Speeds are measured in bits per second; the 1,000 or 1,024 question is about storage sizes."}
     ]},
@@ -2373,10 +2373,10 @@ ICA.addUnit({
       {t:"Restart contacts Microsoft online so they can repair the PC", why:"Restart works on the laptop itself; nothing is sent for repair."}
     ]},
     {id:"t1u1-q61", lesson:"t1u1-l5", level:2, q:"Amara closes her laptop’s lid every evening and never restarts it. After two weeks it is slow and glitchy. Why?", options:[
-      {t:"Closing the lid only puts it to sleep, which keeps everything in RAM, so small problems build up", ok:true, why:"Sleep keeps your apps in RAM. Only a restart (or shut down) clears it and starts fresh. A restart every few days helps."},
+      {t:"Closing the lid only puts it to sleep, so small problems build up", ok:true, why:"Sleep keeps your apps in RAM. Only a restart (or shut down) clears it and starts fresh. A restart every few days helps."},
       {t:"Sleep fills the storage drive a little more each night", why:"Sleep keeps things in RAM, not storage. The problem is what builds up in RAM."},
       {t:"Closing the lid shuts the laptop down fully each time", why:"On most laptops, closing the lid means sleep, not shut down."},
-      {t:"Laptops always slow down after two weeks, whatever you do", why:"A restart usually brings the speed back. The cause is that it never got a fresh start."}
+      {t:"Laptops always slow down after two weeks of use, whatever you do", why:"A restart usually brings the speed back. The cause is that it never got a fresh start."}
     ]},
     {id:"t1u1-q62", lesson:"t1u1-l5", level:2, q:"Kenji closes every app in his iPhone’s app switcher many times a day to save battery. What does Apple say about this?", options:[
       {t:"You only need to close an app if it isn’t responding", ok:true, why:"Apple says closing apps you aren’t using doesn’t improve the phone’s overall performance. Close an app when it misbehaves."},
@@ -2394,7 +2394,7 @@ ICA.addUnit({
       {t:"Press Option + Cmd + Esc, select the browser and choose Force Quit", ok:true, why:"Only one app is frozen, so ending that app is enough. A restart of the whole Mac is not needed yet."},
       {t:"Hold the power button for 10 seconds", why:"That forces the whole Mac off. It is for when the whole computer is frozen, not one app."},
       {t:"Erase the Mac and reinstall macOS", why:"Far too drastic for one frozen app. Try the gentle steps first."},
-      {t:"Delete the browser’s files from the Applications folder at once", why:"Removing the app doesn’t unfreeze it. Force Quit first, then open it again."}
+      {t:"Delete the browser’s files from the Applications folder at once, then restart", why:"Removing the app doesn’t unfreeze it. Force Quit first, then open it again."}
     ]},
     /* ---- Lesson 10 · First aid: updates, space and help (t1u1-l10) ---- */
     {id:"t1u1-q39", lesson:"t1u1-l10", level:1, q:"On Windows, which keys open Task Manager directly?", options:[

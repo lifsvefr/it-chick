@@ -66,9 +66,9 @@ ICA.addUnit({
    try:[
     M("e6u3-l1-x1","Which statement about RP is the most accurate?",1,[
       ["RP is the correct standard of English grammar.","RP is an accent. Grammar is a separate matter, and it is called Standard English when it is used in formal writing."],
-      ["RP is an accent that is linked to social class and education, not to one region, and only a small minority speak it.","Right. It has a social history, and estimates of how many speak it are rough and low."],
+      ["RP is an accent linked to class and education, spoken by a small minority.","Right. It is not linked to one region. It has a social history, and estimates of how many speak it are rough and low."],
       ["RP is the accent of everyone who lives in London.","Londoners have many accents, such as Cockney and Multicultural London English."],
-      ["RP is the only accent used on the BBC today.","BBC speakers have many regional accents today."]
+      ["RP is the only accent that BBC newsreaders and presenters are allowed to use today.","BBC speakers have many regional accents today."]
     ]),
     {id:"e6u3-l1-x2", type:"sort", q:"Wells (1982) gave names to groups of words that share a vowel. In SSBE, which lexical set does each word belong to?", buckets:["TRAP","BATH","PALM"], items:[
       {t:"bag", b:0, why:"*Bag* has the short vowel /æ/ in SSBE, as in *trap*."},
@@ -99,8 +99,8 @@ ICA.addUnit({
     ]},
     {id:"e6u3-l1-x6", type:"number", q:"Trudgill’s rough estimate (1974) was that about 3 percent of people in Britain spoke RP. In a group of 200 people chosen at random, about how many would you expect to speak it? (Use the estimate only as a rough guide.)", answer:6, tol:1, unit:"people", why:"3 percent of 200 is 200 × 0.03 = 6. Because the estimate is rough, an answer from 5 to 7 is fine.", wrongs:[{v:60, tol:5, why:"This takes 30 percent. Check the decimal: 3 percent is 0.03."},{v:0.6, tol:0.2, why:"This takes 0.3 percent. 3 percent is 3 per 100, so 6 per 200."}], hint2:"Multiply 200 by 3, then divide by 100."},
     M("e6u3-l1-x7","You will hear a speaker from London. As the lesson explains, London accents are usually non-rhotic, so listen for the *r* in *store*, *her* and *brother*. Which description of the *r* is the typical pattern of London accents?",1,[
-      ["The *r* is pronounced in every position, as in Scottish English.","That describes rhotic accents. London accents are usually non-rhotic."],
-      ["The *r* is usually not pronounced after a vowel at the end of a word or before a consonant, and the vowel is lengthened or changed instead.","Right. This is the usual non-rhotic pattern of London speech. The answer comes from the typical pattern, not from this one recording. Notice whether this speaker follows it."],
+      ["The *r* is pronounced in every position, as it is in most Scottish and Irish accents.","That describes rhotic accents. London accents are usually non-rhotic."],
+      ["The *r* is usually not pronounced after a vowel, and the vowel changes instead.","Right. At the end of a word or before a consonant, the vowel is lengthened or changed instead of an *r*. This is the usual non-rhotic pattern of London speech. The answer comes from the typical pattern, not from this one recording. Notice whether this speaker follows it."],
       ["The *r* is replaced by a *w* in every word.","Some speakers use a [w]-like sound in a few cases, but that is not the pattern for *store* or *her*."],
       ["The *r* is pronounced only in the word *brother*.","The *r* before a vowel, as at the start of *red* or *bring*, is pronounced in every accent. The typical London pattern is no *r* after a vowel."]
     ], {listen:"e6u3-l1-a2", hint:"Use what the lesson says about London accents. Then listen and compare. One speaker is one person, and may not follow every typical pattern."}),
@@ -274,7 +274,7 @@ ICA.addUnit({
     ]},
     {h:"Scots: a language or a dialect?", body:[
       {lead:"Scholars and speakers disagree about whether Scots is a language or a dialect of English. The question depends on what you count as a language, and both views have good support."},
-      "**View 1: Scots is a language.** Scots grew from Northumbrian Old English, and it had its own literature from the late 1300s, such as John Barbour’s poem *The Brus*. For some centuries it was the written language of the Scottish court and of government. Robert Burns (1759 to 1796) wrote in it, and his first book, the Kilmarnock edition, was published in 1786. There is a large historical dictionary, the *Dictionary of the Scots Language*. When the UK ratified the European Charter for Regional or Minority Languages in 2001, it recognized Scots under Part II of the Charter. Scottish Gaelic, Welsh and Irish were also given the stronger protection of Part III. Scholars such as those who wrote *The Edinburgh Companion to Scots* (Corbett, McClure and Stuart-Smith, 2003) treat it as a language.",
+      "**View 1: Scots is a language.** Scots grew from Northumbrian Old English, and it had its own literature from the late 1300s, such as John Barbour’s poem *The Brus*. For some centuries it was the written language of the Scottish court and of government. After the crowns of Scotland and England were united under one king in 1603, and the two parliaments were united in 1707, English slowly took over as the main written language in Scotland. Robert Burns (1759 to 1796) wrote in it, and his first book, the Kilmarnock edition, was published in 1786. There is a large historical dictionary, the *Dictionary of the Scots Language*. When the UK ratified the European Charter for Regional or Minority Languages in 2001, it recognized Scots under Part II of the Charter. Scottish Gaelic, Welsh and Irish were also given the stronger protection of Part III. Scholars such as those who wrote *The Edinburgh Companion to Scots* (Corbett, McClure and Stuart-Smith, 2003) treat it as a language.",
       "**View 2: Scots is a dialect of English.** The two are close in grammar and in many words, and many people cannot say where Scots ends and Scottish English begins, because the speech between them is a continuum. Most Scots speakers also know Standard English and use it for writing. There is no single standard spelling or form of Scots that everyone uses. Many speakers describe their speech as “Scottish” or “English” and not as “Scots”, and some call it “slang”, a view that linguists say shows how low its status has been.",
       "Linguists use two ideas to look at this. The German linguist Heinz Kloss (1967) separated *Abstand*, the linguistic distance between two varieties, from *Ausbau*, the extent to which a variety has been built up for use in writing, schools and government. Scots has a small Abstand from English, which supports the dialect view, and a long written history, which supports the language view. You will remember from {{we-variety-accent-dialect|Unit 1}} that the line between language and dialect is partly a political choice.",
       "What can you do as a learner? You can describe both views and say who holds them. You can also use the name that speakers use. Many people say “Scots” and “the Scots language” for the whole range, and others say “Scottish English”. The kind way to talk is to ask, and to avoid calling anyone’s speech wrong or lazy.",
@@ -283,8 +283,8 @@ ICA.addUnit({
    ],
    try:[
     M("e6u3-l3-x1","Which statement about Scottish Standard English (SSE) is the most accurate?",1,[
-      ["SSE is the same thing as broad Scots.","Scots has more differences in words and grammar. SSE has Standard English grammar."],
-      ["SSE has Standard English grammar and vocabulary, with a Scottish accent and some Scottish words.","Right. SSE is the form that many educated Scots use in formal situations."],
+      ["SSE is the same thing as broad Scots, with all the same words and grammar.","Scots has more differences in words and grammar. SSE has Standard English grammar."],
+      ["SSE is Standard English with a Scottish accent and some Scottish words.","Right. SSE is the form that many educated Scots use in formal situations."],
       ["SSE is spoken only in Edinburgh.","It is spoken across Scotland."],
       ["SSE has no features that are different from SSBE.","SSE has its own sounds, such as rhoticity, and some Scottish words and grammar."]
     ]),
@@ -421,13 +421,13 @@ ICA.addUnit({
       ["The *r* is replaced by a glottal stop.","A glottal stop is related to /t/, not to /r/."]
     ], {listen:"e6u3-l4-a4", hint:"Use what the lesson says about accents in Ireland. Then listen and compare. One speaker may not follow every typical pattern."}),
     {id:"e6u3-l4-x5", type:"spot", q:"A student wrote these notes about Irish English. Tap each statement that is **wrong or misleading**.", ask:"wrong or misleading", parts:[
-      "“", {t:"*I’m after eating* is a mistake that comes from learners translating from Irish.", flag:true, why:"It is a regular feature of Irish English, used by native speakers of English and recorded in eWAVE."}, " ", {t:"*Do be* shows a habitual action.", flag:false, why:"Correct. *He does be late* means he is often late."}, " ", {t:"All of the features come only from the Irish language.", flag:true, why:"The origin of some features is debated. Some may come from Irish, some from English dialects and some from both."}, " ", {t:"Everyone in Ireland uses these features all the time.", flag:true, why:"Speakers vary, and the features are more common in informal speech."}, " ", {t:"*Amn’t* is also used in Scottish English.", flag:false, why:"Correct. It is not only Irish."}, "”"
+      "“", {t:"*I’m after eating* is a mistake that comes from learners translating from Irish.", flag:true, why:"It is a regular feature of Irish English, used by first-language speakers of English and recorded in eWAVE."}, " ", {t:"*Do be* shows a habitual action.", flag:false, why:"Correct. *He does be late* means he is often late."}, " ", {t:"All of the features come only from the Irish language.", flag:true, why:"The origin of some features is debated. Some may come from Irish, some from English dialects and some from both."}, " ", {t:"Everyone in Ireland uses these features all the time.", flag:true, why:"Speakers vary, and the features are more common in informal speech."}, " ", {t:"*Amn’t* is also used in Scottish English.", flag:false, why:"Correct. It is not only Irish."}, "”"
     ]},
     {id:"e6u3-l4-x6", type:"number", q:"The Statutes of Kilkenny were made in 1366, and the Plantation of Ulster began in 1609. How many years were there between the two?", answer:243, tol:0, unit:"years", why:"1609 − 1366 = 243 years.", wrongs:[{v:253, tol:0, why:"This is 10 too many. Check the subtraction: 1609 − 1366."},{v:343, tol:0, why:"This is 100 too many. Subtract 1300 first (309), then 66 (243)."}], hint2:"Subtract the earlier year from the later year."},
     M("e6u3-l4-x7","Which statement about Welsh English is the most accurate?",2,[
-      ["It is English spoken badly by people who speak Welsh.","Most people in Wales speak English as a first language, and Welsh English is a full variety."],
+      ["It is English spoken badly by people whose first language is Welsh.","Most people in Wales speak English as a first language, and Welsh English is a full variety."],
       ["It is the same as English in the north of England.","They share some features, but they have different histories."],
-      ["It is the English of Wales. It has features that are linked to Welsh, and it is used by people with and without Welsh.","Right. The influence of Welsh is real, but a speaker does not need to know Welsh to use the variety."],
+      ["It is the English of Wales, used by people with and without Welsh.","Right. It has features that are linked to Welsh. The influence of Welsh is real, but a speaker does not need to know Welsh to use the variety."],
       ["It is Welsh with a few English words.","That is not Welsh English."]
     ]),
     {id:"e6u3-l4-x8", type:"explain", q:"Explain the difference between *He’s late* and *He does be late* in Irish English. Say why the second is not a mistake.", size:"3–4 sentences", prompt:"*He’s late* means …, and *He does be late* means …", hint:"Think about now and habit, and about what a regular feature means.", points:["Says *He’s late* is about now","Says *He does be late* is habitual, again and again","Says it is a regular feature of Irish English, like the Irish habitual form","Mentions that the origin is debated"], model:"*He’s late* is about now: he is late at this moment. *He does be late* is habitual: he is late again and again. Irish English has this form as a regular part of its grammar, and it is similar to the habitual form of the verb *to be* in Irish. Scholars disagree about whether the source is only Irish or also English dialects. Because it is a rule used in a regular way, it is a feature of a variety and not a mistake."}
@@ -502,8 +502,8 @@ ICA.addUnit({
    try:[
     M("e6u3-l5-x1","Which of these is the most careful claim about a recording?",2,[
       ["“Scottish people say the *r* better.”","This ranks accents, and *better* has no meaning for an accent."],
-      ["“All people in Cardiff are non-rhotic.”","One speaker cannot show this, and some speakers vary."],
-      ["“This speaker from Belfast pronounces the *r* after vowels, which matches the typical pattern in Northern Ireland. One speaker is one person.”","Right. It says what was heard, compares it with the typical pattern and adds a limit."],
+      ["“All people in Cardiff are non-rhotic, because this speaker from Cardiff is non-rhotic.”","One speaker cannot show this, and some speakers vary."],
+      ["“This Belfast speaker pronounces the *r*, as is typical there, but she is one person.”","Right. It says what was heard, compares it with the typical pattern and adds a limit."],
       ["“The Manchester speaker has a lazy accent.”","*Lazy* is a judgment. It does not describe a sound."]
     ]),
     {id:"e6u3-l5-x2", type:"sort", q:"Where is the *r* after a vowel (as in *store* and *her*) typically pronounced? Sort the places by the usual pattern.", buckets:["Usually rhotic","Usually non-rhotic"], items:[
@@ -517,8 +517,8 @@ ICA.addUnit({
     ]},
     M("e6u3-l5-x3","Listen to this speaker from Glasgow, and listen for the *r* in *store* and *her*. Whatever you hear, which statement is the most careful way to report it?",1,[
       ["Glasgow speakers have no glottal stops.","One speaker cannot show this, and glottal stops are common in the cities of Scotland."],
-      ["If this speaker pronounces the *r* in *store* and *her*, that matches the typical pattern in Scotland, and it describes one speaker only.","Right. It describes what is heard, compares it with the typical pattern and adds a limit."],
-      ["This speaker is hard to understand, so Scottish English is hard to understand.","Difficulty depends on the listener’s experience too. One listener’s difficulty is not a fact about a variety."],
+      ["If this speaker pronounces the *r*, that matches the Scottish pattern, for one speaker only.","Right. It describes what is heard, compares it with the typical pattern and adds a limit."],
+      ["This speaker is hard to understand, so Scottish English must be hard for everyone to understand.","Difficulty depends on the listener’s experience too. One listener’s difficulty is not a fact about a variety."],
       ["This speaker sounds the same as the Edinburgh speaker.","Two speakers from two cities rarely sound the same, and the question here is about careful claims."]
     ], {listen:"e6u3-l5-a8", hint:"Listen more than once. The right answer does not depend on what this speaker does. Choose the claim that stays within the evidence. If you hear a weak *r* or none, that is a good observation too."}),
     {id:"e6u3-l5-x4", type:"match", q:"Match each feature to the words in the paragraph where you can listen for it.", pairs:[
@@ -567,11 +567,11 @@ ICA.addUnit({
    Q("e6u3-cp01","e6u3-l1",1,"Which statement about RP and Standard English is correct?",2,[
      ["They are the same thing, because RP is the standard.","RP is an accent. Standard English is grammar and vocabulary."],
      ["RP is a dialect of Scotland.","RP is not tied to Scotland. It is linked to class and education in England."],
-     ["RP is an accent, and Standard English is a form of grammar and vocabulary. A person can have one without the other.","Right. A person can speak Standard English with any accent."],
-     ["Standard English can be spoken only with an RP accent.","Standard English is spoken with many accents."]]),
+     ["RP is an accent, and Standard English is grammar and vocabulary.","Right. A person can have one without the other, and can speak Standard English with any accent."],
+     ["Standard English can be spoken only with an RP accent, as on the BBC.","Standard English is spoken with many accents."]]),
    Q("e6u3-cp02","e6u3-l1",2,"Maya hears a speaker say *bottle* with a glottal stop and *think* as *fink*. A friend says, “That’s just Estuary English.” What is the best reply?",1,[
-     ["“Right. Those two features prove that she speaks a separate language.”","Neither feature proves that, and Estuary English is not a separate language."],
-     ["“She has two features that are common in the southeast. The label is debated, so it is clearer to name the features.”","Right. Naming the features is more exact than using a debated label."],
+     ["“Right. Those two features prove that she speaks a separate language from English.”","Neither feature proves that, and Estuary English is not a separate language."],
+     ["“She has two features common in the southeast, and the label is debated.”","Right. It is clearer to name the features. Naming the features is more exact than using a debated label."],
      ["“Nobody really speaks like that.”","Many people do. Both features are common."],
      ["“It is lazy speech, and she should change it.”","This is a judgment, and it is not a description of the sounds."]]),
    Q("e6u3-cp03","e6u3-l1",1,"Wells (1982) used names such as TRAP and BATH for groups of words. What are these groups called?",0,[
@@ -583,7 +583,7 @@ ICA.addUnit({
      ["The speaker has learned two vowels wrongly.","These are regular patterns of many northern accents."],
      ["The speaker must be from the south of England.","The southern accents have both splits."],
      ["The speaker is from Scotland, because only Scottish accents have these mergers.","Many northern accents of England have both mergers, and so do some Scottish accents."],
-     ["The speaker is likely to be from the north or the Midlands of England, which have no BATH–TRAP split and no FOOT–STRUT split in many accents.","Right. These are typical northern patterns, though one speaker can only suggest a region."]]),
+     ["The speaker is likely to be from the north or the Midlands of England.","Right. Many accents there have no BATH–TRAP split and no FOOT–STRUT split. These are typical northern patterns, though one speaker can only suggest a region."]]),
    Q("e6u3-cp05","e6u3-l2",1,"Which word is in the BATH lexical set?",1,[
      ["gas","*Gas* has /æ/ in SSBE, so it is a TRAP word."],
      ["path","Right. *Path* has /ɑː/ in SSBE."],
@@ -591,8 +591,8 @@ ICA.addUnit({
      ["lamp","*Lamp* has /æ/."]]),
    Q("e6u3-cp06","e6u3-l2",3,"In a study of teenagers, a speaker uses *we was* with friends and *we were* with a teacher. What does this show?",2,[
      ["The speaker does not know the rule.","The speaker uses each form in a regular way for each situation."],
-     ["The speaker is lying to the teacher.","Style-shifting is normal, and it is not lying."],
-     ["The speaker has a regular dialect feature and moves between forms depending on the situation.","Right. Cheshire (1982) showed this kind of pattern."],
+     ["The speaker is lying to the teacher about how she really talks.","Style-shifting is normal, and it is not lying."],
+     ["The speaker shifts between forms by situation.","Right. *We was* is a regular dialect feature, and the speaker chooses by setting. Cheshire (1982) showed this kind of pattern."],
      ["Nobody in England uses *we was*.","It is documented in many places in England."]]),
    Q("e6u3-cp07","e6u3-l3",2,"Which word pair is long and short in many Scottish accents, following the simplified Scottish Vowel Length Rule?",0,[
      ["*leave* (long) and *leaf* (short)","Right. The vowel is longer before the voiced fricative /v/."],
@@ -601,7 +601,7 @@ ICA.addUnit({
      ["*leaf* (long) and *leave* (short)","*Leave* is long before /v/."]]),
    Q("e6u3-cp08","e6u3-l3",3,"A teacher says, “Scots is only slang, and it is not a real language.” Which reply is the fairest?",1,[
      ["“You are right. Scots has no history.”","Scots has a long literary history."],
-     ["“Scholars disagree. Some call Scots a language, with a literature, a dictionary and Charter recognition. Others see a dialect on a continuum with English. Neither view calls it slang.”","Right. It presents both views and the evidence."],
+     ["“Scholars disagree, but neither view calls Scots slang.”","Right. Some call Scots a language, with a literature, a dictionary and Charter recognition. Others see a dialect on a continuum with English. The reply presents both views."],
      ["“Scots is a language, and the other view is not worth discussing.”","Serious scholars hold the dialect view too."],
      ["“Nobody speaks Scots today.”","About 1.5 million people said in the 2011 census that they could speak it, though that figure needs care."]]),
    Q("e6u3-cp09","e6u3-l4",1,"What does the Irish English sentence *They do be working late on Fridays* mean?",2,[
@@ -613,7 +613,7 @@ ICA.addUnit({
      ["It is a short form of “have not”.","The short form of “have not” is *haven’t*."],
      ["It is a short form of “am not” that fills a gap, as in *Amn’t I allowed?*","Right. *Isn’t* and *aren’t* exist, and *amn’t* completes the set."],
      ["It means “I am never”.","It is a short form, not a different meaning."],
-     ["It is used only by learners of English.","It is a feature of native speakers in Ireland and Scotland."]]),
+     ["It is used only by learners of English.","It is a feature of first-language speakers in Ireland and Scotland."]]),
    Q("e6u3-cp11","e6u3-l5",2,"A listener hears a speaker from Cardiff and writes, “This speaker did not pronounce the *r* in *store* or *her*.” Which comment is correct?",0,[
      ["It is a good observation if it is what the listener heard. It describes one speaker.","Right. It describes a feature and does not rank the speaker."],
      ["It is wrong, because all Welsh speakers pronounce the *r*.","Many speakers of Welsh English in the south are non-rhotic."],
@@ -622,8 +622,8 @@ ICA.addUnit({
    Q("e6u3-cp12","e6u3-l5",3,"Mariya, a Japanese student of English interpreting, hears a classmate say, “I could not follow the Glasgow speaker, so Glasgow English is too hard to understand.” What is the best response?",3,[
      ["“You are right. It is hard for everyone.”","Difficulty depends on the listener’s experience, and not everyone finds it hard."],
      ["“Do not listen to it again.”","Repeated listening and exposure help."],
-     ["“Glasgow speakers should change.”","Nobody needs to change an accent so that a listener can follow it."],
-     ["“It was hard for you this time. Understanding depends on the listener too, so listen again for the message first and then for one feature.”","Right. It keeps the difficulty with the listener’s experience and suggests a useful strategy."]])
+     ["“Glasgow speakers should change their accent so that visitors can follow them.”","Nobody needs to change an accent so that a listener can follow it."],
+     ["“It was hard for you this time, so listen again for the message first.”","Right. Understanding depends on the listener too, and the next step is to listen for one feature. The reply keeps the difficulty with the listener’s experience and suggests a useful strategy."]])
   ],
   codex:[
    {id:"we-rp-ssbe", title:"RP, SSBE and Estuary English", aka:["Received Pronunciation","Southern Standard British English","Estuary English"], tags:["world englishes","britain"],
@@ -771,8 +771,8 @@ ICA.addUnit({
    /* ---- Lesson 1 ---- */
    Q("e6u3-q01","e6u3-l1",1,"What is Received Pronunciation (RP)?",1,[
      ["A kind of grammar used in writing","That is Standard English, which is a different matter."],
-     ["An accent that is linked to social class and education, not to one region","Right. RP is an accent with a social history."],
-     ["The accent of every person in London","Londoners have many accents."],
+     ["An accent linked to social class and education","Right. It is not linked to one region. RP is an accent with a social history."],
+     ["The accent of every person in London and the south","Londoners have many accents."],
      ["A dialect of Scotland","RP has no link to Scotland."]]),
    Q("e6u3-q02","e6u3-l1",1,"Which scholar used the phrase *received pronunciation* in 1869?",2,[
      ["David Rosewarne","Rosewarne used the name Estuary English in 1984."],
@@ -795,25 +795,25 @@ ICA.addUnit({
      ["*hand* said as *’and*","That is H-dropping."],
      ["*bottle* said as [bɒʔl]","Right. The /t/ is replaced by a glottal stop."]]),
    Q("e6u3-q06","e6u3-l1",2,"Why is SSBE called a reference accent in teaching?",0,[
-     ["It gives teachers and learners a common accent to describe and compare, and it does not mean it is the best one.","Right. A reference accent is a tool."],
+     ["It gives a common accent to describe and compare.","Right. A reference accent is a tool for teachers and learners. It does not mean that it is the best accent."],
      ["It is the only accent that is correct.","No accent is more correct."],
-     ["It is the accent of all people in Britain.","Most people have regional accents."],
+     ["It is the accent of all people in Britain and Ireland.","Most people have regional accents."],
      ["It has no regional features.","It has features of its own, such as non-rhoticity."]]),
    Q("e6u3-q07","e6u3-l1",2,"A friend says that RP is “the correct English”. What is the best reply?",1,[
-     ["“Yes. Other accents are mistakes.”","No accent is a mistake."],
-     ["“RP is an accent with a social history. Standard English is a form of grammar. Neither makes other accents wrong.”","Right. It separates accent from grammar and avoids ranking."],
+     ["“Yes. Other accents are mistakes that people make when they speak.”","No accent is a mistake."],
+     ["“RP is an accent, and no accent makes others wrong.”","Right. RP is an accent with a social history, and Standard English is a form of grammar. The reply avoids ranking."],
      ["“RP is only used in Scotland.”","This is not true."],
      ["“Nobody speaks RP.”","A small minority do."]]),
    Q("e6u3-q08","e6u3-l1",3,"A student labels a speaker “Estuary English” after hearing one glottal stop. What is the best advice?",2,[
      ["Keep the label, because one feature is enough.","One feature does not define an accent, and the label is debated."],
-     ["Change the label to “Cockney”, because it is more exact.","Cockney is a different label with its own limits."],
-     ["Describe the feature that you heard, and say that the label is debated and one speaker is one person.","Right. Naming the feature is more exact."],
+     ["Change the label to “Cockney”, because it is a more exact name for London speech.","Cockney is a different label with its own limits."],
+     ["Describe the feature heard, and note that the label is debated.","Right. Naming the feature is more exact, and one speaker is one person."],
      ["Delete the note, because accents cannot be described.","They can be described, with care."]]),
    Q("e6u3-q09","e6u3-l1",3,"Which statement about T-glottaling is the best supported?",1,[
      ["It happens only in London.","It is heard in many accents in Britain."],
-     ["It is found in many accents, and studies report it spreading among young speakers, with different amounts in different places.","Right. It is not limited to one place or class."],
+     ["It is found in many accents and is spreading among young speakers.","Right. Studies report it spreading, with different amounts in different places. It is not limited to one place or class."],
      ["It always means the speaker is careless.","That is a judgment and not a description."],
-     ["It is never used by RP speakers.","Fabricius (2002) found glottal stops spreading among speakers of RP-like accents."]]),
+     ["It is never used by RP speakers, by newsreaders or by careful speakers.","Fabricius (2002) found glottal stops spreading among speakers of RP-like accents."]]),
    /* ---- Lesson 2 ---- */
    Q("e6u3-q10","e6u3-l2",1,"What is an isogloss?",0,[
      ["A line on a map where a language feature changes","Right. It marks a boundary of a feature."],
@@ -823,13 +823,13 @@ ICA.addUnit({
    Q("e6u3-q11","e6u3-l2",1,"What is typical of many northern accents in England?",2,[
      ["A long /ɑː/ in *bath* and a different vowel in *trap*","That is the typical southern pattern."],
      ["A different vowel in *put* and *putt*","That is the typical southern pattern."],
-     ["The same short vowel in *bath* and *trap*, and often the same vowel in *put* and *putt*","Right. These are typical northern patterns."],
+     ["The same short vowel in *bath* and *trap*","Right. Many northern speakers also have the same vowel in *put* and *putt*."],
      ["No vowels at all in these words","Every word has a vowel."]]),
    Q("e6u3-q12","e6u3-l2",1,"In the history of the FOOT–STRUT split, which area changed?",3,[
-     ["The north changed, and the south kept the old vowel.","It was the other way around."],
+     ["The north changed, and the south kept the old vowel from earlier English.","It was the other way around."],
      ["Both areas changed in the same way.","The north did not take part in the change."],
      ["Neither area changed.","The split came from a change."],
-     ["The south changed, and many northern accents kept the older single vowel.","Right. The northern pattern is the older one."]]),
+     ["The south changed, and many northern accents kept the old vowel.","Right. The northern pattern is the older one."]]),
    Q("e6u3-q13","e6u3-l2",2,"Which of these words has /æ/ in SSBE, even though it looks like a BATH word?",1,[
      ["grass","*Grass* has /ɑː/."],
      ["gas","Right. *Gas* is a TRAP word, so the BATH set is a list and not a rule."],
@@ -842,24 +842,24 @@ ICA.addUnit({
      ["Never mind.","This is a fixed phrase."]]),
    Q("e6u3-q15","e6u3-l2",2,"Cheshire (1982) studied teenagers in Reading. What did she show about *we was* and similar forms?",2,[
      ["That they are random mistakes","She showed that they follow patterns."],
-     ["That they are used in exactly the same way by everyone","Speakers differed with the situation."],
-     ["That they are regular dialect features that speakers use more or less depending on the situation","Right. They are rule-governed and tied to style."],
+     ["That they are used in exactly the same way by every speaker in every situation","Speakers differed with the situation."],
+     ["That they are regular features that change with the situation","Right. They are rule-governed and tied to style."],
      ["That they never occur in England","They are documented in many places."]]),
    Q("e6u3-q16","e6u3-l2",3,"A speaker from Manchester says *bath* with a short vowel. A student writes, “She says it wrong.” What is a better note?",1,[
-     ["“She says it wrong, but only a little.”","Any kind of “wrong” is the same mistake."],
-     ["“She has a short vowel, like most northern speakers. The southern long vowel developed later.”","Right. It describes the feature and its history."],
+     ["“She says it wrong, but only a little, and most people will not notice.”","Any kind of “wrong” is the same mistake."],
+     ["“She has the short vowel that most northern speakers use.”","Right. It describes the feature. The southern long vowel developed later."],
      ["“She is from the south.”","A short vowel is a northern pattern."],
      ["“She cannot say the long vowel.”","The note says nothing that the evidence supports."]]),
    Q("e6u3-q17","e6u3-l2",3,"Toby, an Australian master’s student in Japanese linguistics, learns that some Australians say *dance* with a long vowel and others with a short vowel. What does this show?",0,[
-     ["Within one country, speakers can fall on different sides of the same change, so a national label is not exact.","Right. Variation exists inside every variety."],
+     ["Speakers in one country can differ on the same change.","Right. A national label is not exact, and variation exists inside every variety."],
      ["Australian English has no rules.","It has rules, and they vary by region."],
-     ["All Australians are from the south of England.","This is not a conclusion from the facts."],
+     ["All Australians are from the south of England, so they all speak the same way.","This is not a conclusion from the facts."],
      ["The long vowel is always better.","No vowel is better."]]),
    Q("e6u3-q18","e6u3-l2",3,"Two students argue about the word for a bread roll: *barm* in one family, *cob* in another. How should you describe this?",3,[
-     ["One family is right and the other is wrong.","Both are regional words."],
+     ["One family is right and the other family is wrong, because only one word is standard.","Both are regional words."],
      ["Both families come from the same town.","The words are reported for different areas."],
      ["The words have no connection with place.","Regional words often show where a speaker is from."],
-     ["Both are regional words that are often reported for different areas, and families may use both or neither.","Right. No word belongs to exactly one region."]]),
+     ["Both are regional words reported for different areas.","Right. Families may use both or neither. No word belongs to exactly one region."]]),
    /* ---- Lesson 3 ---- */
    Q("e6u3-q19","e6u3-l3",1,"Which accent feature is typical of most Scottish accents?",1,[
      ["Non-rhoticity","Most Scottish accents are rhotic."],
@@ -869,18 +869,18 @@ ICA.addUnit({
    Q("e6u3-q20","e6u3-l3",1,"What is Scottish Standard English?",2,[
      ["The same as broad Scots","Scots has more differences in words and grammar."],
      ["Standard English spoken only in England","It is a Scottish form."],
-     ["Standard English grammar and vocabulary with a Scottish accent and some Scottish words","Right. Many educated Scots use it."],
-     ["A language with no connection to English","It is a form of English."]]),
+     ["Standard English with a Scottish accent and some Scottish words","Right. Many educated Scots use it."],
+     ["A language with no connection to English at all, spoken in the Highlands","It is a form of English."]]),
    Q("e6u3-q21","e6u3-l3",2,"In the simplified Scottish Vowel Length Rule, which place makes a vowel long?",0,[
      ["Before a voiced fricative such as /v/","Right. *Leave* is long and *leaf* is short."],
      ["Before /t/","The vowel is short before /t/."],
      ["At the start of a word","The rule is about what comes after the vowel."],
      ["Before /p/","The vowel is short before /p/."]]),
    Q("e6u3-q22","e6u3-l3",2,"Why do Scottish and Irish accents keep the *r* after vowels, when SSBE does not?",3,[
-     ["Speakers in these places are more careful.","Rhoticity is not about care."],
+     ["Speakers in these places are more careful when they pronounce their words.","Rhoticity is not about care."],
      ["Celtic languages force rhoticity.","The *r* is kept from earlier English, and each region has its own history."],
      ["SSBE never had an *r*.","Early English speakers pronounced it."],
-     ["Rhoticity is the older pattern, and southern England lost it later.","Right. Scotland and Ireland were not part of that change."]]),
+     ["Rhoticity is older, and southern England lost it later.","Right. Scotland and Ireland were not part of that change."]]),
    Q("e6u3-q23","e6u3-l3",2,"Which word means “child” in Scots and in the north of England?",1,[
      ["outwith","*Outwith* means “outside of”."],
      ["bairn","Right. *Bairn* means “child”."],
@@ -890,19 +890,19 @@ ICA.addUnit({
      ["Accent and register","These are different ideas."],
      ["Rhotic and non-rhotic","These are about the *r* sound."],
      ["Abstand (distance) and Ausbau (elaboration)","Right. They look at linguistic distance and at how far a variety is built up for use in writing and institutions."],
-     ["Merger and split","These describe vowel changes."]]),
+     ["Merger and split, the two ways in which vowels change","These describe vowel changes."]]),
    Q("e6u3-q25","e6u3-l3",3,"A classmate says, “Scots is just English with funny words.” What is the fairest reply?",1,[
      ["“You are right. It has no history.”","Scots has a long literary history."],
-     ["“Some scholars call it a dialect of English, and others call it a language. The two sides give different evidence, and speakers have their own names for it.”","Right. It gives both views and keeps respect for speakers."],
-     ["“Scots is a language, and the question is closed.”","The question is debated by scholars."],
+     ["“Scholars disagree. Some call it a dialect, and some call it a language.”","Right. The two sides give different evidence, and speakers have their own names for it. The reply gives both views and keeps respect for speakers."],
+     ["“Scots is a language, and the question is closed, because the UK recognized it.”","The question is debated by scholars."],
      ["“Nobody speaks Scots.”","Many people say they can speak it."]]),
    Q("e6u3-q26","e6u3-l3",3,"A listener hears one Glasgow speaker who weakens the *r* after vowels. What can the listener conclude?",2,[
      ["That no one in Scotland is rhotic","One speaker cannot show this."],
-     ["That all Glasgow speakers weaken the *r*","One speaker cannot show this either."],
-     ["That this speaker weakens the *r*, which can happen in some city speech, and that one speaker is one person","Right. It records what was heard and keeps the limit."],
+     ["That all Glasgow speakers weaken the *r* after vowels, as this speaker does","One speaker cannot show this either."],
+     ["That this one speaker weakens the *r*, as some city speakers do","Right. It records what was heard and keeps the limit."],
      ["That the recording is wrong","Variation is normal."]]),
    Q("e6u3-q27","e6u3-l3",3,"Which point is most often used for the view that Scots is a language?",0,[
-     ["A long written history, a large historical dictionary and recognition under the European Charter","Right. These are points for the language view."],
+     ["A long written history and a large historical dictionary","Right. Recognition under the European Charter is another one. These are points for the language view."],
      ["It is close to English in grammar.","This supports the dialect view."],
      ["There is no single standard spelling.","This is often used for the dialect view."],
      ["Speakers move smoothly between Scots and Scottish English.","A continuum supports the dialect view."]]),
@@ -915,7 +915,7 @@ ICA.addUnit({
    Q("e6u3-q29","e6u3-l4",1,"What is Hiberno-English?",2,[
      ["The English of Wales","That is Welsh English."],
      ["The English of Scotland","That is Scottish English."],
-     ["Another name for Irish English, the English of Ireland","Right. *Hibernia* is the Latin name for Ireland."],
+     ["Another name for Irish English","Right. It is the English of Ireland. *Hibernia* is the Latin name for Ireland."],
      ["A language of Northern Ireland only","It is the English of Ireland as a whole."]]),
    Q("e6u3-q30","e6u3-l4",2,"What does the habitual *do be* show in *He does be late*?",0,[
      ["That it happens again and again","Right. It marks a habit."],
@@ -923,29 +923,29 @@ ICA.addUnit({
      ["That it will happen tomorrow","It is not about the future."],
      ["That the speaker is not sure","It is not about doubt."]]),
    Q("e6u3-q31","e6u3-l4",2,"Which statement about *amn’t* is correct?",3,[
-     ["It is only used by learners.","It is used by native speakers in Ireland and Scotland."],
+     ["It is only used by learners of English who have not yet learned *aren’t I*.","It is used by first-language speakers in Ireland and Scotland."],
      ["It is a short form of “have not”.","The short form of “have not” is *haven’t*."],
      ["It has no use in grammar.","It fills a gap in the set of short forms."],
-     ["It is a short form of “am not” used in Irish English and in Scottish English.","Right. *Amn’t I allowed?* is a regular sentence."]]),
+     ["It is a short form of “am not” in Irish and Scottish English.","Right. *Amn’t I allowed?* is a regular sentence."]]),
    Q("e6u3-q32","e6u3-l4",2,"What led many families in Ireland to move from Irish to English in the 1700s and 1800s?",1,[
      ["The law forbade Irish in every home.","The reasons were not a single law. They included school, trade, emigration and state pressure."],
      ["A mix of schooling in English, trade, emigration and pressure from the state","Right. Several causes acted together."],
      ["Irish had no speakers.","Many people spoke Irish at that time."],
      ["The sound of Irish changed.","The shift was about language choice."]]),
    Q("e6u3-q33","e6u3-l4",2,"Which statement about Northern Irish English is the most accurate?",2,[
-     ["It is the same as English in England.","It has its own history and features."],
+     ["It is the same as English in England, because it is part of the UK.","It has its own history and features."],
      ["It has no connection to Scots.","Settlers from Scotland brought Scots from 1609."],
-     ["It has roots in the English of Ireland and in the Scots that settlers brought from Scotland.","Right. Both are part of the story."],
+     ["It has roots in Irish English and in Scots brought by settlers.","Right. Both are part of the story."],
      ["It is spoken only in Belfast.","It is spoken across Northern Ireland."]]),
    Q("e6u3-q34","e6u3-l4",3,"A tourist says, “I love how Irish people say *I’m after eating*. It’s such a funny mistake.” What is the best reply?",1,[
-     ["“Yes, it is funny.”","It is not a mistake or a joke."],
-     ["“It’s not a mistake. It’s a regular feature of Irish English that follows a pattern from Irish. People in Ireland use it as part of the grammar.”","Right. It corrects the idea and explains the feature."],
+     ["“Yes, it is funny, and it shows that the speaker learned English badly.”","It is not a mistake or a joke."],
+     ["“It’s not a mistake. It’s a regular feature of Irish English.”","Right. It follows a pattern from Irish, and people in Ireland use it as part of the grammar."],
      ["“Only children say it.”","Adults use it too."],
      ["“It is English spoken badly.”","It is not spoken badly."]]),
    Q("e6u3-q35","e6u3-l4",3,"A scholar says *do be* may come from Irish, and another says it may come from English dialects. How should you describe this?",0,[
-     ["The origin is debated, and many scholars think several sources acted together.","Right. A fair summary keeps the debate."],
+     ["The origin is debated, and several sources may have acted together.","Right. A fair summary keeps the debate."],
      ["The first scholar is right and the second is wrong.","The debate is not settled."],
-     ["Both scholars are wrong, because the feature does not exist.","The feature is documented."],
+     ["Both scholars are wrong, because the feature does not exist in Irish English.","The feature is documented."],
      ["The feature has no origin.","Every feature has some history."]]),
    Q("e6u3-q36","e6u3-l4",3,"A traveler hears “Is it yourself?” and several words such as *craic* and *messages* in Ireland. How should the traveler treat these?",2,[
      ["As proof that all Irish people speak the same way","Speakers vary a lot."],
@@ -955,8 +955,8 @@ ICA.addUnit({
    /* ---- Lesson 5 ---- */
    Q("e6u3-q37","e6u3-l5",1,"Where does the “Please call Stella” paragraph come from?",1,[
      ["A news website","The paragraph is from a research collection."],
-     ["The Speech Accent Archive at George Mason University","Right. Every speaker reads the same text."],
-     ["A language course for beginners","It is a research text."],
+     ["The Speech Accent Archive","Right. The archive is at George Mason University, and every speaker reads the same text."],
+     ["A language course for beginners in English","It is a research text."],
      ["A radio program","It is not from a radio program."]]),
    Q("e6u3-q38","e6u3-l5",1,"What is the first step of the listening routine?",0,[
      ["Listen for the message, without judging","Right. First understand what is said."],
@@ -970,9 +970,9 @@ ICA.addUnit({
      ["slabs, snack","These words have no *r*."]]),
    Q("e6u3-q40","e6u3-l5",2,"Which statement is the best example of a careful claim?",3,[
      ["“Dublin people all say the *r*.”","This overgeneralizes."],
-     ["“Glasgow speakers have a better accent.”","This ranks accents."],
+     ["“Glasgow speakers have a better accent than speakers from any other city in Britain.”","This ranks accents."],
      ["“This speaker’s accent is too strong.”","*Too strong* is a judgment."],
-     ["“This speaker from Dublin pronounces the *r*, which matches the typical pattern in Ireland. One speaker is one person.”","Right. It describes, compares and adds a limit."]]),
+     ["“This speaker pronounces the *r*, as is typical. One speaker is one person.”","Right. It describes, compares and adds a limit."]]),
    Q("e6u3-q41","e6u3-l5",2,"Which of these places is usually rhotic?",1,[
      ["London","London speech is usually non-rhotic."],
      ["Belfast","Right. Northern Irish English is rhotic."],
@@ -980,24 +980,24 @@ ICA.addUnit({
      ["Cardiff","English in the south of Wales is usually non-rhotic."]]),
    Q("e6u3-q42","e6u3-l5",2,"Why can a reading task show fewer local features than conversation?",2,[
      ["Readers cannot speak naturally.","Readers can, but style changes."],
-     ["Local features do not exist in reading.","They can appear, but style affects them."],
-     ["Speakers often use a more careful style when they read aloud.","Right. Style shifts with the situation."],
+     ["Local features do not exist in reading, only in conversation.","They can appear, but style affects them."],
+     ["Reading aloud often makes speakers more careful.","Right. Style shifts with the situation."],
      ["Recording machines remove them.","Recording does not remove features."]]),
    Q("e6u3-q43","e6u3-l5",3,"After hearing Cardiff and Manchester, a student writes, “Both speakers sound non-rhotic, so the accents are the same.” What is wrong?",0,[
-     ["Two accents can share one feature and differ in many others, such as vowels and rhythm.","Right. One feature does not define an accent."],
+     ["Two accents can share one feature and differ in others.","Right. They may differ in vowels and rhythm, for example. One feature does not define an accent."],
      ["The speakers are both rhotic.","The student heard no *r*."],
-     ["Non-rhotic speakers are not real speakers.","They are real."],
+     ["Non-rhotic speakers are not real speakers of a regional accent.","They are real."],
      ["Nothing is wrong.","The conclusion goes beyond the evidence."]]),
    Q("e6u3-q44","e6u3-l5",3,"Mariya, a Japanese student of English interpreting, finds a Belfast speaker hard to follow on the first listening. Which plan is the most useful and respectful?",2,[
      ["Decide that the accent is too hard and skip it.","Exposure helps."],
      ["Ask the speaker to change the accent.","A speaker does not need to change."],
-     ["Listen again for the message, then for one feature such as the *r* or the rise at the end of sentences, and practice with the accent again.","Right. Familiarity helps."],
-     ["Write that Northern Irish English is unclear.","This turns the listener’s difficulty into a claim about the variety."]]),
+     ["Listen again for the message, then for one feature, and practice more.","Right. The feature could be the *r* or the rise at the end of sentences. Familiarity helps."],
+     ["Write that Northern Irish English is unclear, so that others can avoid it.","This turns the listener’s difficulty into a claim about the variety."]]),
    Q("e6u3-q45","e6u3-l5",3,"A classmate hears a London speaker and a Scottish speaker and says, “One of them has the right accent.” What is the best response?",1,[
      ["“Yes, the London one.”","No accent is right or wrong."],
-     ["“Neither is right or wrong. They are two regular systems. We can describe what we hear in each.”","Right. It replaces ranking with description."],
+     ["“Neither is right or wrong. We can describe each one.”","Right. They are two regular systems. The reply replaces ranking with description."],
      ["“Yes, the Scottish one.”","No accent is right or wrong."],
-     ["“Neither is a real accent.”","Both are real."]])
+     ["“Neither is a real accent, because real English has no accent.”","Both are real, and every speaker has an accent."]])
   ]
 });
 })();

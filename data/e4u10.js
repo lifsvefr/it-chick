@@ -280,7 +280,7 @@ ICA.addUnit({
        "Choose one finished case between states, for example *Pedra Branca* (2008), *Whaling in the Antarctic* (2014) or *Avena* (2004). Read a press summary of the judgment and one news report of what happened afterwards.",
        "Say whether the losing state complied fully, partly or not at all.",
        "Explain the outcome with each theory in one sentence: managerial, enforcement, legitimacy or process, rational choice. Which fits best?"
-     ], write:"Case… Outcome… Managerial… Enforcement… Legitimacy/process… Rational choice… Best fit and why…"},
+     ], write:"Case… Outcome… Managerial… Enforcement… Legitimacy and process… Rational choice… Best fit and why…"},
      {t:"Shallow or deep?", how:[
        "Pick any treaty you know (climate, trade, arms control, human rights).",
        "Note what it asks states to change, compared with what they were already doing.",
@@ -853,7 +853,7 @@ ICA.addUnit({
       {tip:"In essays, say “non-binding instrument” rather than “not law”: soft law has legal effects, just not binding ones."}
      ],
      pro:[
-      "**Critiques.** Prosper Weil’s “Towards Relative Normativity in International Law?” (1983) warned that soft law and jus cogens together erode the clarity of the legal/non-legal line. Some TWAIL scholars add that soft law lets powerful actors set standards without the accountability of treaty-making; others see it as a tool weaker states use to put issues on the agenda.",
+      "**Critiques.** Prosper Weil’s “Towards Relative Normativity in International Law?” (1983) warned that soft law and jus cogens together erode the clarity of the line between law and non-law. Some TWAIL scholars add that soft law lets powerful actors set standards without the accountability of treaty-making; others see it as a tool weaker states use to put issues on the agenda.",
       "**Asian practice.** Regional cooperation in Southeast Asia has relied heavily on declarations and consensus (the [[asean-way|ASEAN way]]), which scholars read either as weakness or as a deliberate, flexible form of legalization.",
       "**Research use.** Legalization is a useful variable: compare how obligation, precision and delegation differ across regimes, and whether compliance differs too (see {{compliance-theories}})."
      ]

@@ -50,7 +50,7 @@ ICA.addUnit({
       "Critics pushed back. Talal Asad (1983) argued that Geertz’s symbols float free of power and history. Who authorizes a meaning, Asad asked, and who is punished for rejecting it? Others asked whose reading counts when the anthropologist, not the people studied, writes the story."
     ]},
     {h:"Culture as practice, not essence", body:[
-      "In the 1980s anthropologists turned these doubts on their own discipline. *Writing Culture* (1986), edited by James Clifford and George Marcus, showed how ethnographies are composed, with authors choosing what to include. Lila Abu-Lughod’s “Writing against Culture” (1991) argued that talk of “a culture” freezes people into bounded, timeless, uniform groups. She linked this habit to the self/other divide of colonial knowledge. This is the problem of [[essentialism]]: treating a group as having a fixed inner nature.",
+      "In the 1980s anthropologists turned these doubts on their own discipline. *Writing Culture* (1986), edited by James Clifford and George Marcus, showed how ethnographies are composed, with authors choosing what to include. Lila Abu-Lughod’s “Writing against Culture” (1991) argued that talk of “a culture” freezes people into bounded, timeless, uniform groups. She linked this habit to the divide between self and other in colonial knowledge. This is the problem of [[essentialism]]: treating a group as having a fixed inner nature.",
       "The alternative treats culture as something people **do**. Ann Swidler (1986) described culture as a [[cultural-toolkit|toolkit]] of habits, stories and skills from which people build strategies of action. In her account, people pick different tools in different situations. Lisa Wedeen (2002) urged political scientists to study culture as **semiotic practices**: what people do with meanings, and with what effects.",
       {table:[
         ["Culture as essence","Culture as practice"],
@@ -76,7 +76,7 @@ ICA.addUnit({
     ]},
     {h:"Culture as an argument: the Asian values debate", body:[
       "Culture is also something political actors **claim**. In the early 1990s some Asian leaders argued that [[asian-values|Asian values]] such as family, order and community suited a different path from Western liberal democracy. They included Singapore’s Lee Kuan Yew and Malaysia’s Mahathir Mohamad. The Bangkok Declaration (1993), adopted by Asian governments before the Vienna World Conference on Human Rights, stressed sovereignty, non-interference and regional particularities.",
-      "Lee set out his view in an interview with Fareed Zakaria, “Culture Is Destiny” (*Foreign Affairs*, March–April 1994). South Korea’s Kim Dae-jung, then out of office and later president (1998–2003), answered in the same journal. In “Is Culture Destiny?” (November–December 1994), he cited democratic ideas in Asian traditions. Amartya Sen (1997) argued that Asia’s traditions are too diverse to share one set of values. Interest in the thesis fell after the 1997–98 financial crisis.",
+      "Lee set out his view in an interview with Fareed Zakaria, “Culture Is Destiny” (*Foreign Affairs*, March–April 1994). South Korea’s Kim Dae-jung, then out of office and later president (1998–2003), answered in the same journal. In “Is Culture Destiny?” (November–December 1994), he cited democratic ideas in Asian traditions. Amartya Sen (1997) argued that Asia’s traditions are too diverse to share one set of values. Interest in the argument fell after the 1997–98 financial crisis.",
       {warn:"Teach this debate neutrally. Supporters saw a defense of diversity against Western universalism. Critics saw a justification for limiting rights. The analyst’s question is who speaks for “a culture”, and which versions of it they leave out."},
       {key:"Culture is a set of meanings people make and use, not a fixed national essence. In IR it matters as context, as practice and as an argument actors make."}
     ]},
@@ -186,7 +186,7 @@ ICA.addUnit({
     ]},
     {h:"Stereotypes and the single story", body:[
       "Walter Lippmann’s *Public Opinion* (1922) described “the pictures in our heads”. A [[stereotype]] (from the sociology primer) is one such picture applied to individuals. Hall’s chapter “The Spectacle of the ‘Other’” (1997) argued that stereotyping reduces people to a few traits and exaggerates and fixes them. In his account, it also sets up a boundary between “normal” and “other”, usually where power is unequal.",
-      "Two resources make this concrete. Jack Shaheen’s *Reel Bad Arabs* (2001; a documentary followed in 2006) surveyed more than 900 Hollywood films with Arab characters. He found the great majority negative. The Nigerian novelist Chimamanda Ngozi Adichie gave a TED talk, “The danger of a single story” (2009; free, about 18 minutes, with a transcript). She describes how a single story “creates stereotypes”. The problem, she says, is not that they are untrue “but that they are incomplete”. Unit 4 met a related idea, [[techno-orientalism]]: Japan pictured as futuristic but cold."
+      "Two resources make this concrete. Jack Shaheen’s *Reel Bad Arabs* (2001; a documentary followed in 2006) surveyed more than 900 Hollywood films with Arab characters. He found the great majority negative. The Nigerian novelist Chimamanda Ngozi Adichie gave a TED talk, “The danger of a single story” (2009; free, with a transcript). She describes how a single story “creates stereotypes”. The problem, she says, is not that they are untrue “but that they are incomplete”. Unit 4 met a related idea, [[techno-orientalism]]: Japan pictured as futuristic but cold."
     ]},
     {h:"Orientalism revisited", body:[
       "A one-line reminder: [[orientalism|Orientalism]] is {{edward-said|Edward Said}}’s term, in his 1978 book, for a Western style of thought. In his account, it built “the Orient” as exotic and backward, and was bound up with empire ({{postcolonialism-ir}}). In depth, Said used the word in three linked senses. It is an **academic field**. It is a **style of thought** based on a basic distinction between “Orient” and “Occident”. And it is a **corporate institution** for dealing with the Orient, by describing, teaching, settling and ruling it.",
@@ -262,7 +262,7 @@ ICA.addUnit({
    apply:{intro:"Read images and stories critically. Use public material; no one is observed or recorded.", tasks:[
     {t:"Decode an image at two levels", how:["Choose one public image: an advert, a tourism poster or a news front page from any country.","Describe its denotation: what is literally shown.","Describe its connotation or myth: what it suggests about a nation, a group or a way of life, and why that feels natural."], write:"The image… Denotation… Connotation… The myth… What it hides…"},
     {t:"Three readings of one clip", how:["Pick a short official video or news clip on an international story.","Write its preferred reading in one sentence.","Write a plausible dominant, negotiated and oppositional reading, naming who might hold each."], write:"Clip… Preferred reading… Dominant… Negotiated… Oppositional…"},
-    {t:"A single story", how:["Watch Chimamanda Ngozi Adichie’s TED talk “The danger of a single story” (free on ted.com, about 18 minutes; a transcript is available).","List two single stories you have heard about a place or people, one about your own region and one about another.","For each, note one fact or voice that makes the story more complete."], write:"Single story 1… What completes it… Single story 2… What completes it…"},
+    {t:"A single story", how:["Watch Chimamanda Ngozi Adichie’s TED talk “The danger of a single story” (free on ted.com, with a transcript).","List two single stories you have heard about a place or people, one about your own region and one about another.","For each, note one fact or voice that makes the story more complete."], write:"Single story 1… What completes it… Single story 2… What completes it…"},
     {t:"Seminar questions", how:["Does Said’s *Orientalism* explain how empires worked, or only how they were imagined?","Is Occidentalism the mirror image of Orientalism, or something different because power is unequal?","Can audiences resist any message, or do some encodings close down other readings?"], write:"Pick one question and write a paragraph: your claim, one piece of evidence, one counter-argument and your reply."}
    ], proof:"Notes decoding one image at two levels, three readings of one clip, two single stories made more complete, and a seminar paragraph."},
    read:[
@@ -275,7 +275,7 @@ ICA.addUnit({
    hook:{q:"Where is the term “Korean Wave” (Hallyu) usually said to have first appeared?", options:["A South Korean government campaign of 2008","A Beijing newspaper in November 1999, describing Chinese audiences’ zeal for Korean dramas and songs","A Japanese TV network’s 2004 advertising slogan","An American music magazine’s review of “Gangnam Style” in 2012"], answer:1, reveal:"**Chinese media, 1999.** The first known use usually cited is in the *Beijing Youth Daily* of 19 November 1999, alongside other phrases such as “Korean heat”. The name for one of the biggest cultural flows of our time seems to have been coined at the receiving end, not by the senders. That small fact unsettles the oldest story about cultural globalization, that culture flows one way, from the West to the rest. This lesson compares that story with its rivals."},
    goals:[
      "Compare three accounts of cultural globalization: lasting difference, convergence and hybridization",
-     "Explain the cultural and media imperialism thesis and Tomlinson’s critique, with evidence on audiences and localization",
+     "Explain the cultural and media imperialism argument and Tomlinson’s critique, with evidence on audiences and localization",
      "Use glocalization, grobalization and cultural proximity to analyze a global brand or format",
      "Apply Appadurai’s five scapes and explain disjuncture and its critics",
      "Discuss hybridity (Bhabha, García Canclini) and contra-flows from Asia, Africa and Latin America"
@@ -292,7 +292,7 @@ ICA.addUnit({
       "This is [[media-imperialism|media imperialism]], a version of the [[cultural-imperialism|cultural imperialism]] you met in the primer. It works through markets rather than colonial decrees, and it predicts [[cultural-homogenization|cultural homogenization]]. It shaped diplomacy. Many newly independent states pressed at UNESCO for a New World Information and Communication Order. UNESCO’s MacBride Commission reported in 1980 (*Many Voices, One World*). Critics, led by the United States, defended the “free flow” of information. The dispute was among the reasons the US left UNESCO at the end of 1984 and the UK at the end of 1985. (The UK rejoined in 1997. The US rejoined in 2003, left again at the end of 2018 and rejoined in 2023. As of November 2026 it has given notice, announced in July 2025, that it will leave again on 31 December 2026.)"
     ]},
     {h:"The critique: audiences, localization and proximity", body:[
-      "John Tomlinson’s *Cultural Imperialism* (1991) took the thesis apart. In his reading, the thesis assumed that audiences absorb what they watch (the *Dallas* study in Lesson 2 suggests otherwise). It assumed that each nation has an authentic culture to be lost. And, he argued, it often blamed “America” for what is better described as the spread of capitalism and modernity. In *Globalization and Culture* (1999) he described [[deterritorialization|deterritorialization]]: culture loosening its tie to place.",
+      "John Tomlinson’s *Cultural Imperialism* (1991) took the argument apart. In his reading, the argument assumed that audiences absorb what they watch (the *Dallas* study in Lesson 2 suggests otherwise). It assumed that each nation has an authentic culture to be lost. And, he argued, it often blamed “America” for what is better described as the spread of capitalism and modernity. In *Globalization and Culture* (1999) he described [[deterritorialization|deterritorialization]]: culture loosening its tie to place.",
       "Two research findings followed. Joseph Straubhaar (1991) found that audiences in Brazil and elsewhere tended to prefer national programs first, then regional ones. He called this pattern [[cultural-proximity|cultural proximity]]. And James Watson’s *Golden Arches East* (1997) studied McDonald’s in Beijing, Hong Kong, Taipei, Seoul and Tokyo. In Hong Kong, teenagers turned branches into after-school clubs and older residents gathered for breakfast. In Beijing, parents treated a visit as a lesson in modern life. Watson argued that local customers changed McDonald’s as much as it changed them.",
       "George Ritzer answered with [[grobalization|grobalization]] (*The Globalization of Nothing*, 2004). He meant the push of large companies and states to impose themselves worldwide. In his view, local adaptation can soften this push but not reverse it.",
       "The debate has moved to platforms. Dal Yong Jin’s *Digital Platforms, Imperialism and Political Culture* (2015) argued that a few platform companies now control the channels through which everyone’s culture travels. Most are American and some Chinese. He called this **platform imperialism**: content may come from Seoul or Lagos, but data, advertising revenue and rules flow to the platform. Others reply that the same platforms let small creators reach the world. Unit 7 looks at platform governance."
@@ -345,10 +345,10 @@ ICA.addUnit({
       {t:"“Fast-food principles of efficiency and control are spreading into schools and hospitals.”", b:1, why:"Ritzer’s McDonaldization predicts convergence."},
       {t:"“Mexican border cities produce art that is neither simply Mexican nor American.”", b:2, why:"García Canclini’s hybrid cultures."}
     ]},
-    {id:"e4u5-l3-x2", type:"mcq", q:"Which point is part of Tomlinson’s critique of the cultural imperialism thesis (1991)?", options:[
+    {id:"e4u5-l3-x2", type:"mcq", q:"Which point is part of Tomlinson’s critique of the cultural imperialism argument (1991)?", options:[
       {t:"It assumes passive audiences and pure national cultures", ok:true, why:"Right. Tomlinson questioned both the passive audience and the idea of a pure national culture."},
       {t:"It exaggerates how many American films are exported", why:"His critique was conceptual, about what the flows mean, not mainly about the size of exports."},
-      {t:"It ignores the power of military alliances behind culture", why:"The thesis already stressed links to US power; Tomlinson’s concern was culture and audiences."},
+      {t:"It ignores the power of military alliances behind culture", why:"The argument already stressed links to US power; Tomlinson’s concern was culture and audiences."},
       {t:"It proves that culture never travels", why:"Tomlinson accepted that culture travels; he questioned what that does."}
     ]},
     {id:"e4u5-l3-x3", type:"match", q:"Match each example to Appadurai’s scape.", pairs:[
@@ -380,13 +380,13 @@ ICA.addUnit({
     {id:"e4u5-l3-x7", type:"spot", q:"Tap the weak claims in this student paragraph on global culture.", ask:"unsupported or one-sided", parts:[
       "“",{t:"Globalization is simply Americanization",flag:true,why:"Ignores contra-flows such as K-pop, Nollywood and telenovelas."},". ",{t:"Watson’s study (1997) found McDonald’s localized in five East Asian cities",flag:false,why:"A correctly cited finding is fine."},", but ",{t:"this proves that local cultures always win",flag:true,why:"Overgeneralizes from one study and ignores Ritzer’s grobalization reply."},". ",{t:"Appadurai (1990) describes five scapes that move at different speeds",flag:false,why:"An accurate summary."},", so ",{t:"in a few decades there will be no national cultures left",flag:true,why:"A confident prediction that Appadurai’s idea of disjuncture does not support."},".”"
     ]},
-    {id:"e4u5-l3-x8", type:"explain", q:"Explain the media imperialism thesis and how Tomlinson and later research challenged it. Then say how Dal Yong Jin’s idea of “platform imperialism” moves the debate on.", size:"3–5 sentences", hint:"Ask what the thesis assumed about audiences, and where the money and rules flow today.", model:"The media imperialism thesis comes from writers such as Schiller and Dorfman and Mattelart. It argues that US media and advertising spread a commercial culture that serves American power, making cultures more alike. Tomlinson replied that it assumes audiences simply absorb what they watch. He said it assumes each nation has one authentic culture to lose. And he said it blames “America” for the spread of capitalism and modernity. Research supported him. Straubhaar found audiences prefer national, then regional programs. Watson showed local customers changing McDonald’s in East Asia. Jin argues the issue is now platforms. Content may come from Seoul or Lagos, but data, revenue and rules flow to a few platform companies.", points:["States the media imperialism thesis, naming at least one author", "Gives one of Tomlinson’s criticisms", "Uses evidence such as cultural proximity or Watson’s McDonald’s study", "Explains Jin’s point that power now lies in who controls the platforms"]}
+    {id:"e4u5-l3-x8", type:"explain", q:"Explain the media imperialism argument and how Tomlinson and later research challenged it. Then say how Dal Yong Jin’s idea of “platform imperialism” moves the debate on.", size:"3–5 sentences", hint:"Ask what the argument assumed about audiences, and where the money and rules flow today.", model:"The media imperialism argument comes from writers such as Schiller and Dorfman and Mattelart. It argues that US media and advertising spread a commercial culture that serves American power, making cultures more alike. Tomlinson replied that it assumes audiences simply absorb what they watch. He said it assumes each nation has one authentic culture to lose. And he said it blames “America” for the spread of capitalism and modernity. Research supported him. Straubhaar found audiences prefer national, then regional programs. Watson showed local customers changing McDonald’s in East Asia. Jin argues the issue is now platforms. Content may come from Seoul or Lagos, but data, revenue and rules flow to a few platform companies.", points:["States the media imperialism argument, naming at least one author", "Gives one of Tomlinson’s criticisms", "Uses evidence such as cultural proximity or Watson’s McDonald’s study", "Explains Jin’s point that power now lies in who controls the platforms"]}
    ],
    apply:{intro:"Follow culture across borders, using free official sources and channels.", tasks:[
     {t:"Trace one product through the scapes", how:["Choose a cultural product you like: a song, a series, a game, a dish.","Trace it through as many of the five scapes as you can. Who made it? Which technologies carried it? What money flows around it? Which ideas does it carry? Which people move with it?","Note one disjuncture: where two scapes pull in different directions."], write:"Product… Ethno… Media… Techno… Finance… Ideo… A disjuncture…"},
     {t:"Glocalization check", how:["Pick one global brand or TV format and open its official sites or channels for two countries in different regions.","List what stays the same and what changes: names, menus, hosts, humor, holidays.","Decide whether the case looks more like glocalization or grobalization, and why."], write:"Brand or format… Country A… Country B… Same… Changed… My verdict…"},
     {t:"A contra-flow watchlist", how:["Use an official channel or streaming service. Watch one trailer or episode from an industry outside your own region. Choose from Nollywood, a Turkish drama, a telenovela, Indian cinema, a K-drama or anime.","Note what feels familiar and what feels unfamiliar, and why."], write:"What I watched (title, channel)… Familiar… Unfamiliar… Cultural proximity or distance?…"},
-    {t:"Seminar questions", how:["Is the cultural imperialism thesis outdated in the age of K-pop, or has it just changed form (for example, through platforms)?","Does “hybridity” describe the world better than “homogenization”, or does it hide inequality?","Are Appadurai’s scapes a theory, or a vocabulary?"], write:"Pick one question and write a paragraph: your claim, one piece of evidence, one counter-argument and your reply."}
+    {t:"Seminar questions", how:["Is the cultural imperialism argument outdated in the age of K-pop, or has it just changed form (for example, through platforms)?","Does “hybridity” describe the world better than “homogenization”, or does it hide inequality?","Are Appadurai’s scapes a theory, or a vocabulary?"], write:"Pick one question and write a paragraph: your claim, one piece of evidence, one counter-argument and your reply."}
    ], proof:"Four things in your notes. One product traced through the scapes. A two-country glocalization comparison. A contra-flow viewing note. A seminar paragraph."},
    read:[
     {book:"soc", where:"Chapter 3, Section 3.3 “High, Low, Pop, Sub, Counter-culture and Cultural Change”", note:"The primer’s vocabulary of diffusion and globalization, which this lesson deepens."},
@@ -692,7 +692,7 @@ ICA.addUnit({
      {t:"Ritzer’s McDonaldization and Schiller’s media imperialism", why:"These predict homogenization. Kai’s problem is ignoring cross-border flows altogether, not predicting sameness."},
      {t:"Geertz’s thick description and Ryle’s wink", why:"These are about interpreting meanings in detail. Kai’s gap is about scale and flows across borders."}]},
    {id:"e4u5-cp11", lesson:"e4u5-l5", level:1, q:"A researcher studies contracts in which a defense ministry lends jets and advisers to a film studio and asks for script changes in return. Which idea fits this research best?", options:[
-     {t:"Peterson and Kern’s thesis of the cultural omnivore", why:"The omnivore thesis is about high-status people liking many genres. It says nothing about deals between armed forces and studios."},
+     {t:"Peterson and Kern’s idea of the cultural omnivore", why:"The omnivore argument is about high-status people liking many genres. It says nothing about deals between armed forces and studios."},
      {t:"Der Derian’s MIME-NET of defense, media and entertainment", ok:true, why:"Right. Der Derian called the links between defense, media and entertainment the military–industrial–media–entertainment network (MIME-NET). The contracts are exactly such links."},
      {t:"Dittmer’s popular geopolitics of friends, enemies and danger", why:"Popular geopolitics reads the texts themselves for how they map the world. This study looks at the institutional deals behind a film, not at its map of enemies."},
      {t:"Glocalization: the global adapted to local tastes", why:"Glocalization is about global products adapted to local settings. The contracts are about armed forces shaping entertainment."}]},
@@ -770,7 +770,7 @@ ICA.addUnit({
      pro:[
       "Talal Asad (1983) argued that Geertz’s symbols float free of power and history: meanings are authorized by institutions and enforced by discipline. Others noted that the interpreter speaks for the people studied, a problem the *Writing Culture* debate (1986) generalized. Some critics found his Bali too harmonious and too timeless.",
       "Defenders reply that interpretation need not ignore power, and that Geertz showed how to take meanings seriously as evidence. Political scientists such as Lisa Wedeen have built on him while adding attention to power and practice.",
-      "For a thesis, Geertz is a reminder that “what happened” includes what it meant to those involved, and that this meaning must be argued for with evidence, not assumed."
+      "For a dissertation, Geertz is a reminder that “what happened” includes what it meant to those involved, and that this meaning must be argued for with evidence, not assumed."
      ]
     },
     related:["cultural-turn-ir","raymond-williams","culture"],
@@ -843,7 +843,7 @@ ICA.addUnit({
      ],
      pro:[
       "Said was also a prominent public advocate for Palestinian rights, a role that made him both admired and attacked; a seminar should separate the scholarly argument of *Orientalism*, which can be assessed on evidence, from views about his politics.",
-      "His scholarly critics include Sadiq Jalal al-Azm, Bernard Lewis, Aijaz Ahmad, John MacKenzie and Robert Irwin (see {{orientalism-debate}}). In “The Clash of Ignorance” (2001) he criticized Huntington’s clash-of-civilizations thesis for treating civilizations as unified blocs (Unit 6).",
+      "His scholarly critics include Sadiq Jalal al-Azm, Bernard Lewis, Aijaz Ahmad, John MacKenzie and Robert Irwin (see {{orientalism-debate}}). In “The Clash of Ignorance” (2001) he criticized Huntington’s clash-of-civilizations argument for treating civilizations as unified blocs (Unit 6).",
       "His legacy in IR includes postcolonial IR, the study of representation in foreign policy, and debates over Eurocentrism in the discipline itself."
      ]
     },
@@ -880,7 +880,7 @@ ICA.addUnit({
     related:["edward-said","postcolonialism-ir","encoding-decoding-model","nihonjinron"],
     sources:[{t:"Wikipedia: Orientalism (book)", url:"https://en.wikipedia.org/wiki/Orientalism_(book)"},{t:"Wikipedia: Edward Said", url:"https://en.wikipedia.org/wiki/Edward_Said"}], checked:"2026-11"},
 
-   {id:"cultural-globalization", title:"Cultural globalization debates", aka:["Cultural imperialism thesis","Glocalization","Contra-flows"], tags:["culture","globalization","media"],
+   {id:"cultural-globalization", title:"Cultural globalization debates", aka:["Cultural imperialism argument","Glocalization","Contra-flows"], tags:["culture","globalization","media"],
     summary:"The rival accounts of what globalization does to culture: lasting difference, convergence (cultural and media imperialism, McDonaldization, grobalization) and mixing (glocalization, hybridity). It weighs the evidence on audiences and contra-flows.",
     levels:{
      starter:[
@@ -896,7 +896,7 @@ ICA.addUnit({
      ],
      pro:[
       "Appadurai’s five scapes (1990, 1996) shifted the question from “whose culture wins?” to how disjunctive flows of people, media, technology, money and ideas interact. Critics call the scapes metaphors, and Anna Tsing’s *Friction* (2005) shows flows meeting resistance.",
-      "The debate now turns on platforms. Dal Yong Jin (2015) argued that platform ownership, mostly American with some Chinese firms, creates a platform imperialism even when content comes from elsewhere. Others stress that platforms let small producers reach the world. Evidence differs by country, genre and medium, so a thesis should specify which flows it studies.",
+      "The debate now turns on platforms. Dal Yong Jin (2015) argued that platform ownership, mostly American with some Chinese firms, creates a platform imperialism even when content comes from elsewhere. Others stress that platforms let small producers reach the world. Evidence differs by country, genre and medium, so a dissertation should specify which flows it studies.",
       "A careful answer distinguishes production (who owns), content (what is shown), audiences (who watches and how) and policy (who regulates), because convergence in one can coexist with diversity in another."
      ]
     },
@@ -919,7 +919,7 @@ ICA.addUnit({
      pro:[
       "Critics argue that the scapes are evocative metaphors rather than testable concepts, that they overlap, and that the 1990 essay predates platforms. Others say Appadurai underplays the states and corporations that steer flows. Anna Tsing’s idea of friction offers a corrective.",
       "Defenders reply that the scapes were meant as a vocabulary for describing disjuncture, not a predictive theory, and that they helped move debate beyond the choice between homogenization and heterogeneity.",
-      "In a thesis, use the scapes to organize description, then add a theory of power (who controls which flows) and method (how you will trace them)."
+      "In a dissertation, use the scapes to organize description, then add a theory of power (who controls which flows) and method (how you will trace them)."
      ]
     },
     related:["cultural-globalization","hybridity-theory","transnationalism"],
@@ -1087,7 +1087,7 @@ ICA.addUnit({
    {id:"techno-orientalism", term:"Techno-Orientalism", def:"Images of East Asian societies, especially Japan, as hyper-technological but cold or inhuman; a term of David Morley and Kevin Robins.", codex:"orientalism-debate"},
    {id:"occidentalism", term:"Occidentalism", def:"Stereotyped images of “the West”, or the use of such images for domestic political purposes, as in Xiaomei Chen’s study of post-Mao China.", codex:"orientalism-debate"},
    {id:"cultural-homogenization", term:"Cultural homogenization", def:"The claim or process that cultures become more alike through global media and markets, often seen as a loss of diversity.", codex:"cultural-globalization"},
-   {id:"media-imperialism", term:"Media imperialism", def:"The thesis (Schiller, Tunstall, Boyd-Barrett) that media flows from powerful countries dominate others and spread their values, without equal influence in return.", codex:"cultural-globalization"},
+   {id:"media-imperialism", term:"Media imperialism", def:"The argument (Schiller, Tunstall, Boyd-Barrett) that media flows from powerful countries dominate others and spread their values, without equal influence in return.", codex:"cultural-globalization"},
    {id:"cultural-proximity", term:"Cultural proximity", def:"Joseph Straubhaar’s finding (1991) that audiences tend to prefer national media first, then media from culturally or linguistically close countries.", codex:"cultural-globalization"},
    {id:"contra-flow", term:"Contra-flow", def:"Daya Thussu’s term (2007) for media flows from outside the traditional Western centers, such as Indian cinema, Korean drama or Nollywood.", codex:"cultural-globalization"},
    {id:"grobalization", term:"Grobalization", def:"George Ritzer’s term (2004) for the drive of large companies, organizations and states to grow by imposing themselves worldwide; his counterpart to glocalization.", codex:"cultural-globalization"},
@@ -1150,7 +1150,7 @@ ICA.addUnit({
      {t:"Colin Gray", why:"Gray debated Johnston about it in 1999."},
      {t:"Gabriel Almond", why:"Almond, with Verba, studied political culture in 1963."}
    ]},
-   {id:"e4u5-q06", lesson:"e4u5-l1", level:3, q:"Kenji’s thesis argues that a country’s defense policy follows its “culture of restraint”. A reviewer asks whether culture is a cause, a context or a resource in his argument. Why does the question matter?", options:[
+   {id:"e4u5-q06", lesson:"e4u5-l1", level:3, q:"Kenji’s dissertation argues that a country’s defense policy follows its “culture of restraint”. A reviewer asks whether culture is a cause, a context or a resource in his argument. Why does the question matter?", options:[
      {t:"Each role needs different evidence to test the claim", ok:true, why:"Correct. A cause must be shown to push choices; a context to shape what is thinkable; a resource to be invoked by actors. Saying which role culture plays tells the reader what evidence will test the claim."},
      {t:"It does not matter, because culture explains everything", why:"An argument that explains everything cannot be tested."},
      {t:"Only causes count in IR, so the other roles are irrelevant", why:"Interpretive scholars stress context and constitution; all three roles appear in good research."},
@@ -1195,7 +1195,7 @@ ICA.addUnit({
    ]},
    {id:"e4u5-q13", lesson:"e4u5-l2", level:3, q:"Priya studies how viewers in three countries discuss an international news channel’s coverage of a summit. Some accept its framing, some accept it but complain about their country’s portrayal, and some call it propaganda. What does this pattern most support?", options:[
      {t:"Hall’s point that decoding depends on social position", ok:true, why:"Correct. Viewers’ social and national positions shape their readings. The three responses map onto dominant, negotiated and oppositional readings."},
-     {t:"The media imperialism thesis that audiences absorb what they see", why:"The variety of readings challenges passive absorption."},
+     {t:"The media imperialism argument that audiences absorb what they see", why:"The variety of readings challenges passive absorption."},
      {t:"Barthes’ claim that all images are lies", why:"Barthes did not say that, and the study is about reception."},
      {t:"That the channel encoded no preferred reading", why:"Viewers recognized a framing; they reacted to it differently."}
    ]},
@@ -1238,11 +1238,11 @@ ICA.addUnit({
    ]},
    {id:"e4u5-q20", lesson:"e4u5-l3", level:2, q:"Which work read Disney comics as teaching Latin American children consumer and colonial values?", options:[
      {t:"Dorfman and Mattelart, *Para leer al Pato Donald* (1971)", ok:true, why:"Correct. Written in Chile, translated as *How to Read Donald Duck* (1975)."},
-     {t:"Tomlinson, *Cultural Imperialism* (1991)", why:"Tomlinson criticized the cultural imperialism thesis."},
+     {t:"Tomlinson, *Cultural Imperialism* (1991)", why:"Tomlinson criticized the cultural imperialism argument."},
      {t:"Watson, *Golden Arches East* (1997)", why:"Watson studied McDonald’s in East Asia."},
      {t:"Appadurai, *Modernity at Large* (1996)", why:"Appadurai proposed the scapes."}
    ]},
-   {id:"e4u5-q21", lesson:"e4u5-l3", level:2, q:"Which is NOT one of Tomlinson’s criticisms of the cultural imperialism thesis?", options:[
+   {id:"e4u5-q21", lesson:"e4u5-l3", level:2, q:"Which is NOT one of Tomlinson’s criticisms of the cultural imperialism argument?", options:[
      {t:"It overstates how much culture travels at all", ok:true, why:"Correct: this is not his criticism. Tomlinson accepted that culture travels widely; he questioned what that does."},
      {t:"It assumes passive audiences", why:"This is one of his criticisms."},
      {t:"It assumes authentic national cultures to be lost", why:"This is one of his criticisms."},
@@ -1275,7 +1275,7 @@ ICA.addUnit({
    {id:"e4u5-q26", lesson:"e4u5-l3", level:3, q:"Oluwaseun argues: “Nollywood and K-pop prove cultural imperialism is over.” Which response is strongest?", options:[
      {t:"Contra-flows are real, but ask who controls them", ok:true, why:"Correct. Distribution and platforms are often owned elsewhere, so ask who controls which part of the flow. Thussu’s contra-flows coexist with concentrated ownership (Jin’s platform argument)."},
      {t:"Nollywood and K-pop are not popular abroad", why:"Both have large international audiences."},
-     {t:"Cultural imperialism was never discussed by scholars", why:"It was a major thesis (Schiller and others)."},
+     {t:"Cultural imperialism was never discussed by scholars", why:"It was a major argument (Schiller and others)."},
      {t:"Popularity proves political influence", why:"Popularity does not by itself show influence."}
    ]},
    {id:"e4u5-q27", lesson:"e4u5-l3", level:1, q:"Where is the term “Korean Wave” usually said to have first appeared?", options:[

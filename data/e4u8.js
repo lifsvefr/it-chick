@@ -825,7 +825,7 @@ ICA.addUnit({
      {t:"A shared tradition can never be recognized for more than one state at a time", why:"Listings can cross borders: China, Kazakhstan and Kyrgyzstan jointly inscribed a stretch of the Silk Roads in 2014. The issue is rivalry, not a rule against it."},
      {t:"It is a form of sportswashing, since both states want to clean up their image", why:"Sportswashing is a critics’ term about sport and damaged reputations. It doesn’t describe heritage listings."},
      {t:"Listings can feed nation branding and spark rivalry over who “owns” a shared tradition", ok:true, why:"Right. This combines Lesson 4 (heritage diplomacy and rivalry over shared traditions) with Lesson 3 (gastrodiplomacy and the question of whose dishes represent the nation)."}]},
-   {id:"e4u8-cp11", lesson:"e4u8-l5", level:2, q:"A ministry’s plan reads: “Fund a film week abroad → ? → the partner government supports our trade proposal.” What should a theory of change put in the middle so it can be tested?", options:[
+   {id:"e4u8-cp11", lesson:"e4u8-l5", level:2, q:"A ministry’s plan reads: “Step 1: fund a film week abroad. Step 2: ? Step 3: the partner government supports our trade proposal.” What should a theory of change put in the middle so it can be tested?", options:[
      {t:"The number of tickets sold and the amount of media coverage", why:"Tickets are an output. A theory of change must say how outputs lead to outcomes and then to impact."},
      {t:"Our country’s rise in a published soft power index afterwards", why:"An index rank measures reputation or resources, not the link between this event and a policy decision."},
      {t:"Which audience’s attitudes it should change, and how that audience can sway the partner government", ok:true, why:"Right. A theory of change spells out each link, here the outcome (changed attitudes in a named audience) and the route to impact, so each can be checked."},
@@ -966,7 +966,7 @@ ICA.addUnit({
       "**Audiences.** Broadcasters matter most where local media are weak, censored or distrusted, and in languages that commercial media ignore."
      ],
      pro:[
-      "**Research questions.** Does international broadcasting change attitudes, or mainly reach people who already agree? Audience research is often commissioned by the broadcasters themselves, so read it critically. Comparative framing studies of the same event across broadcasters are a manageable thesis design (see {{discourse-analysis}}).",
+      "**Research questions.** Does international broadcasting change attitudes, or mainly reach people who already agree? Audience research is often commissioned by the broadcasters themselves, so read it critically. Comparative framing studies of the same event across broadcasters are a manageable dissertation design (see {{discourse-analysis}}).",
       "**Platform shift.** Shortwave radio has largely given way to satellite, websites, social media and streaming, where broadcasters compete with influencers and algorithms. Platform labeling of “state-affiliated media” has itself become a site of dispute.",
       "**Neutral practice.** Describe a broadcaster by its ownership, funding and editorial rules, and attribute praise and criticism. Avoid labeling one country’s broadcaster “propaganda” and another’s “news” without the same test for both."
      ]
@@ -1112,7 +1112,7 @@ ICA.addUnit({
      pro:[
       "**Writing neutrally.** Use each side’s names, state who administers the site, quote official statements precisely, and separate what historians have established from how governments interpret it.",
       "**Intangible heritage.** The 2003 Convention on intangible cultural heritage (practices, foods, music) produces its own rivalries over who “owns” a shared tradition.",
-      "**Research sources.** Committee decisions, nomination files, advisory body evaluations and mission reports are public on the World Heritage Centre website: excellent primary sources for a thesis on heritage diplomacy."
+      "**Research sources.** Committee decisions, nomination files, advisory body evaluations and mission reports are public on the World Heritage Centre website: excellent primary sources for a dissertation on heritage diplomacy."
      ]
     },
     related:["japan-and-neighbours","sports-mega-events","cultural-diplomacy"],
@@ -1176,7 +1176,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Key works.** “Public Diplomacy: Taxonomies and Histories” (*The Annals of the American Academy of Political and Social Science*, 2008); *Public Diplomacy: Lessons from the Past* (2009, a free report with ten cases of success and failure); *The Cold War and the United States Information Agency* (2008); *Public Diplomacy: Foundations for Global Engagement in the Digital Age* (2019).",
-      "**How scholars use him.** His taxonomy organizes courses, government reviews and theses; each element has its own institutions, time scales and ethics. He also argues that psychological warfare must stay separate from public diplomacy because the link destroys credibility."
+      "**How scholars use him.** His taxonomy organizes courses, government reviews and dissertations; each element has its own institutions, time scales and ethics. He also argues that psychological warfare must stay separate from public diplomacy because the link destroys credibility."
      ],
      pro:[
       "**Context.** Cull writes as a historian, building categories from archives of Cold War agencies, which gives his taxonomy depth but a US- and Europe-centered starting point. Scholars of Chinese, Japanese, Indian or Gulf public diplomacy test whether the categories fit their cases.",
@@ -1290,7 +1290,7 @@ ICA.addUnit({
      {t:"Closing all Confucius Institutes", why:"The opposite: the institutes were expanding at the time."},
      {t:"Joining the Soft Power 30 index", why:"Countries do not join indices; and that index began in 2015."},
      {t:"Replacing the term “soft power” with “sharp power”", why:"Sharp power was coined in 2017 by US-based authors and rejected by Chinese officials."}]},
-   {id:"e4u8-q09", lesson:"e4u8-l1", level:3, q:"Priya’s thesis argues that a country’s rise in a soft power index caused its partners to support it in a vote. Which addition would most strengthen her design?", options:[
+   {id:"e4u8-q09", lesson:"e4u8-l1", level:3, q:"Priya’s dissertation argues that a country’s rise in a soft power index caused its partners to support it in a vote. Which addition would most strengthen her design?", options:[
      {t:"Evidence of a mechanism and a comparison", ok:true, why:"Yes. For example, link specific audiences’ views to the partners’ decision through statements and timing, and compare partners whose publics’ views did not change. She needs a mechanism and a comparison, not just a correlation between a rank and a vote."},
      {t:"A second index showing the same rise", why:"That confirms the rise, not that it caused the vote."},
      {t:"A longer quotation from Nye defining soft power", why:"Definitions do not establish causation."},
@@ -1414,10 +1414,10 @@ ICA.addUnit({
      {t:"The dispute is about the sites’ 19th-century architecture.", why:"Inaccurate: it concerns wartime labor at some sites."},
      {t:"UNESCO confirmed that the matter is closed.", why:"Inaccurate: the committee has continued to ask Japan to improve its interpretation."}]},
    {id:"e4u8-q33", lesson:"e4u8-l4", level:1, q:"Which sequence is correct for ping-pong diplomacy?", options:[
-     {t:"Nagoya → US team in China → Kissinger → Nixon", ok:true, why:"Correct order: Nagoya championships, US team visits China (April 1971), Kissinger’s secret trip (July 1971), Nixon in China (February 1972)."},
-     {t:"Nixon in China → US team visits China → Kissinger’s secret trip", why:"Nixon’s visit came last, in 1972."},
-     {t:"Kissinger’s secret trip → Nagoya championships → Nixon in China", why:"The championships came first, in spring 1971."},
-     {t:"US team visits China (1969) → Nagoya championships (1971)", why:"The visit followed the 1971 championships."}]},
+     {t:"The Nagoya championships, the US team’s visit, Kissinger’s trip, Nixon’s visit", ok:true, why:"Correct order: Nagoya championships, US team visits China (April 1971), Kissinger’s secret trip (July 1971), Nixon in China (February 1972)."},
+     {t:"Nixon’s visit to China, then the US team’s visit, then Kissinger’s secret trip", why:"Nixon’s visit came last, in 1972."},
+     {t:"Kissinger’s secret trip, then the Nagoya championships, and finally Nixon’s visit to China", why:"The championships came first, in spring 1971."},
+     {t:"The US team’s visit to China (1969), then the Nagoya championships (1971)", why:"The visit followed the 1971 championships."}]},
    {id:"e4u8-q34", lesson:"e4u8-l4", level:2, q:"Why do historians call the 1969 Football War’s matches a trigger rather than a cause?", options:[
      {t:"Its causes lay in older tensions.", ok:true, why:"Right. Its roots lay in land, migration and border tensions between El Salvador and Honduras; the matches sparked an existing conflict. A trigger sets off a conflict whose causes lie elsewhere."},
      {t:"No matches were actually played that year.", why:"World Cup qualifiers were played in 1969."},
@@ -1456,7 +1456,7 @@ ICA.addUnit({
      {t:"Soft power does not exist", why:"Too strong; the pattern shows that attraction varies by audience."}]},
    {id:"e4u8-q41", lesson:"e4u8-l5", level:2, q:"What should come first in a policy brief?", options:[
      {t:"The key messages or summary", ok:true, why:"Right. A brief puts the conclusion first for a busy reader."},
-     {t:"A literature review", why:"A brief summarizes evidence later and briefly; it is not a thesis chapter."},
+     {t:"A literature review", why:"A brief summarizes evidence later and briefly; it is not a dissertation chapter."},
      {t:"A detailed methods section", why:"Methods are kept short, often in a box or annex."},
      {t:"A historical introduction from ancient times", why:"Essay-style openings waste the reader’s time."}]},
    {id:"e4u8-q42", lesson:"e4u8-l5", level:2, q:"In a brief, why keep evidence and recommendations visibly separate?", options:[

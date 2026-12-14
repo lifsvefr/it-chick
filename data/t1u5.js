@@ -2170,7 +2170,7 @@ ICA.addUnit({
    /* ---- Lesson 2 ---- */
    {id:"t1u5-q10", lesson:"t1u5-l2", level:1, q:"Where do you start Google’s Privacy Checkup?", options:[
      {t:"myaccount.google.com, in the Data & privacy section", ok:true, why:"Privacy Checkup is part of your Google Account, under Data & privacy."},
-     {t:"In Chrome’s Settings, under Privacy and security", why:"Those are settings for the browser on one device. Privacy Checkup reviews your Google Account itself."},
+     {t:"In Chrome’s Settings, under Privacy and security on a computer", why:"Those are settings for the browser on one device. Privacy Checkup reviews your Google Account itself."},
      {t:"In the Play Store app’s settings", why:"The Play Store’s settings are about apps and downloads, not your account’s saved activity."},
      {t:"At myadcenter.google.com", why:"My Ad Center covers ads only. Privacy Checkup covers saved activity, ads and what others can see."}
    ]},
@@ -2243,13 +2243,13 @@ ICA.addUnit({
    ]},
    {id:"t1u5-q22", lesson:"t1u5-l3", level:2, q:"A furniture shop keeps Kenji’s address so it can deliver the sofa he bought. Which lawful basis is that?", options:[
      {t:"Contract", ok:true, why:"The shop needs his address to do what it agreed with him: deliver the sofa."},
-     {t:"Consent", why:"He didn’t need to tick a box for this. Delivering what he bought is part of the contract."},
+     {t:"Consent", why:"He didn’t need to check a box for this. Delivering what he bought is part of the contract."},
      {t:"Vital interests", why:"Vital interests means protecting someone’s life, as in a medical emergency."},
      {t:"Public task", why:"Public task is for public offices doing their official work, not a shop’s delivery."}
    ]},
    {id:"t1u5-q23", lesson:"t1u5-l3", level:3, q:"Kenji objects to a shop using his data for direct marketing. The shop says it has a “legitimate interest” in marketing and will continue. Under the GDPR, who is right?", options:[
      {t:"Kenji: objections to direct marketing must always be respected", ok:true, why:"Article 21(3) says once you object to direct marketing, the data must no longer be used for it."},
-     {t:"The shop: legitimate interests always override objections", why:"For direct marketing, the objection is absolute."},
+     {t:"The shop: legitimate interests always override objections to marketing", why:"For direct marketing, the objection is absolute."},
      {t:"Neither; objections only apply to government bodies", why:"The right to object applies to companies too."},
      {t:"The shop, if it sends fewer emails", why:"Reducing marketing isn’t enough; it must stop for that purpose."}
    ]},
@@ -2323,7 +2323,7 @@ ICA.addUnit({
    {id:"t1u5-q35", lesson:"t1u5-l10", level:2, q:"What does CC0 do?", options:[
      {t:"Lets a creator give up their rights as far as the law allows", ok:true, why:"The work becomes as close to the public domain as the law allows. CC0 is a waiver, with a fallback license where a waiver isn’t effective."},
      {t:"Means the work costs zero but can’t be changed", why:"CC0 imposes no conditions, including on changes."},
-     {t:"Means “credit zero times”, but for non-commercial use only", why:"CC0 has no NC condition."},
+     {t:"Means “credit zero times”, but only for non-commercial use of the work", why:"CC0 has no NC condition."},
      {t:"Is the strictest CC license", why:"It’s the most permissive option."}
    ]},
    {id:"t1u5-q36", lesson:"t1u5-l10", level:3, q:"Lucía translates a CC BY-SA 4.0 article into Spanish for a community website. What must she do?", options:[
@@ -2359,7 +2359,7 @@ ICA.addUnit({
    ]},
    {id:"t1u5-q41", lesson:"t1u5-l5", level:3, q:"Dmitri’s weekly report shows 6 hours a day and he feels ashamed. Which response best fits a healthy, nonjudgmental approach?", options:[
      {t:"See which time he valued, and change one thing about the rest", ok:true, why:"Look at which time he valued and which left him feeling worse, then change one thing about the second. Not all screen time is equal; small targeted changes work better than guilt."},
-     {t:"Delete every app on his phone right away so he can’t use it", why:"Drastic and likely to remove things he values, such as calls with family."},
+     {t:"Delete every app on his phone right away, so that he can’t use any of them", why:"Drastic and likely to remove things he values, such as calls with family."},
      {t:"Ignore the report forever", why:"The report is useful information when used without judgment."},
      {t:"Assume he has no self-control", why:"These designs work on everyone; blame doesn’t help."}
    ]},
@@ -2382,15 +2382,15 @@ ICA.addUnit({
      {t:"Spam messages selling sunglasses", why:"Report them as spam and block the account."}
    ]},
    {id:"t1u5-q45", lesson:"t1u5-l11", level:2, q:"Ana’s friend is being harassed and asks Ana to help with evidence. Which is the best help?", options:[
-     {t:"Help her take screenshots that show the messages, the account name and the dates, and keep them safe", ok:true, why:"Good evidence shows what was said, by whom and when. Keeping it safe lets her report it."},
+     {t:"Help her take screenshots showing the messages, the account and the dates", ok:true, why:"Good evidence shows what was said, by whom and when. Keeping it safe lets her report it."},
      {t:"Reply to the harasser from Ana’s own account to warn them", why:"Replying can make things worse. Saving evidence and reporting work better."},
      {t:"Share the messages in a group so more people can report them", why:"Sharing spreads the harm further. Evidence should be saved, not passed around."},
-     {t:"Delete the messages so her friend doesn’t have to see them again", why:"Deleting loses the evidence she needs for a report."}
+     {t:"Delete all the messages for her, so her friend doesn’t have to see them ever again", why:"Deleting loses the evidence she needs for a report."}
    ]},
    {id:"t1u5-q46", lesson:"t1u5-l1", level:2, q:"Hiro still has an account on a forum he last used in 2015. Why does closing it help his privacy?", options:[
      {t:"The forum still holds his details, which could leak if it is hacked", ok:true, why:"Old accounts keep his name, email and password. Closing them makes his footprint smaller."},
      {t:"Closing it removes his name from search engines at once", why:"Search results can take time to update, and copies may exist elsewhere."},
-     {t:"Closing it deletes every copy of what he posted, everywhere", why:"Posts may already have been copied or archived elsewhere."},
+     {t:"Closing it deletes every copy of what he posted, everywhere online, at once", why:"Posts may already have been copied or archived elsewhere."},
      {t:"Forums sell old accounts after five years by law", why:"There’s no such law. The risk is that the details are still stored."}
    ]},
    {id:"t1u5-q47", lesson:"t1u5-l6", level:2, q:"Esi wants shops to stop learning when she opens their marketing emails. Which setting helps most?", options:[
@@ -2424,8 +2424,8 @@ ICA.addUnit({
      {t:"Firefox", why:"Firefox limits them with separate cookie “jars”. The Safari setting has this name."}
    ]},
    {id:"t1u5-q52", lesson:"t1u5-l7", level:2, q:"In a private tab, Lucía opens a site she is normally signed in to. Why does it ask her to sign in?", options:[
-     {t:"The private tab starts without her cookies, so the site doesn’t recognize her", ok:true, why:"Her sign-in is kept in a cookie in her normal browser. The private tab starts with none."},
-     {t:"Private tabs block every cookie, even while open", why:"They accept cookies while open and forget them when closed."},
+     {t:"The private tab starts without her cookies, so the site doesn’t know her", ok:true, why:"Her sign-in is kept in a cookie in her normal browser. The private tab starts with none."},
+     {t:"Private tabs block every cookie, even the site’s own, while they are open", why:"They accept cookies while open and forget them when closed."},
      {t:"The site has deleted her account", why:"Her account is fine. Only her browser’s note (the cookie) is missing."},
      {t:"Private tabs hide her visit from the site", why:"The site still sees the visit. It just has no cookie to tell it who she is."}
    ]},
@@ -2466,10 +2466,10 @@ ICA.addUnit({
      {t:"A court that hears only criminal cases", why:"The authority isn’t a criminal court. It enforces the data-protection law."}
    ]},
    {id:"t1u5-q59", lesson:"t1u5-l9", level:2, q:"Ana downloaded her data with a download tool. Why might she still write a data access request?", options:[
-     {t:"Download tools may leave out the guesses made about her and the companies her data went to", ok:true, why:"A written request can ask for those too: why the data is used, who got it and where it came from."},
+     {t:"Download tools may leave out guesses about her and who got her data", ok:true, why:"A written request can ask for those too: why the data is used, who got it and where it came from."},
      {t:"Download tools are illegal in some countries", why:"They aren’t illegal. They just may not include everything."},
      {t:"A written request is the only way to get a free copy", why:"Download tools are free too."},
-     {t:"Download tools delete the data after it is downloaded", why:"Downloading gives a copy and deletes nothing."}
+     {t:"Download tools delete the data from the company after it is downloaded", why:"Downloading gives a copy and deletes nothing."}
    ]},
    {id:"t1u5-q60", lesson:"t1u5-l9", level:2, q:"Tomás writes a data access request. Which detail must he include so the organization can find his data?", options:[
      {t:"His name and his account email or customer number", ok:true, why:"Enough detail to find him is all that’s needed."},
@@ -2484,8 +2484,8 @@ ICA.addUnit({
      {t:"Whether it has a Creative Commons badge, because all stock sites use CC", why:"Many stock sites use their own licenses instead."}
    ]},
    {id:"t1u5-q62", lesson:"t1u5-l4", level:2, q:"Lucía makes an image by typing one short prompt into an AI tool. What did the US Copyright Office say in January 2025 about material like this?", options:[
-     {t:"Material made purely by AI isn’t protected, and prompts alone don’t make her the author", ok:true, why:"Only enough human creative input can be protected. Her own creative changes could be."},
-     {t:"Whoever types the prompt owns full copyright in the image", why:"The Office said prompts alone aren’t enough for authorship."},
+     {t:"Purely AI-made material isn’t protected; prompts alone don’t make her the author", ok:true, why:"Only enough human creative input can be protected. Her own creative changes could be."},
+     {t:"Whoever types the prompt owns full copyright in the image the tool makes for them", why:"The Office said prompts alone aren’t enough for authorship."},
      {t:"It is protected once she adds a © symbol", why:"A symbol never creates copyright. Protection depends on human authorship."},
      {t:"It is protected only if she uses it commercially", why:"How she uses it doesn’t decide whether it is protected."}
    ]},
@@ -2502,14 +2502,14 @@ ICA.addUnit({
      {t:"A way to make the app show fewer ads", why:"Timers limit time in the app. They don’t change the ads."}
    ]},
    {id:"t1u5-q65", lesson:"t1u5-l11", level:2, q:"Someone makes a fake profile with Mei’s name and photos, and messages her friends asking for money. What should she do?", options:[
-     {t:"Save screenshots, report the profile as impersonation, and warn her friends not to send money", ok:true, why:"Evidence supports the report, the platform can remove the fake profile, and warning friends protects them."},
-     {t:"Message the fake profile and ask them to stop", why:"Contacting the person rarely helps and gives them attention. Report instead."},
+     {t:"Save screenshots, report it as impersonation, and warn her friends", ok:true, why:"Evidence supports the report, the platform can remove the fake profile, and warning friends protects them."},
+     {t:"Message the fake profile and ask them to stop, then wait to see what happens", why:"Contacting the person rarely helps and gives them attention. Report instead."},
      {t:"Delete her own real account", why:"That doesn’t remove the fake profile, and she may lose evidence."},
      {t:"Pay a small amount so they go away", why:"Paying doesn’t stop impersonation and may lead to more demands."}
    ]},
    {id:"t1u5-q66", lesson:"t1u5-l11", level:1, q:"Which of these is sextortion?", options:[
      {t:"Someone threatens to send intimate images to your family unless you pay", ok:true, why:"Sextortion is blackmail with intimate images, real or fake."},
-     {t:"A shop pressures you with a countdown that keeps restarting", why:"That is false urgency, a dark pattern."},
+     {t:"A shop pressures you to pay with a countdown timer that keeps restarting", why:"That is false urgency, a dark pattern."},
      {t:"Someone posts your home address after an argument", why:"That is doxxing."},
      {t:"A fake profile uses your photos and name", why:"That is impersonation."}
    ]}

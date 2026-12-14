@@ -4,7 +4,7 @@ ICA.addUnit({
   blurb:"This unit covers environmental politics at seminar level. It starts with the ideas that frame the field: the commons, sustainable development, the Anthropocene, planetary boundaries and environmental justice. It covers the UN climate regime from Rio to Paris and the IPCC. It covers climate justice, finance, loss and damage, and the 2025 ICJ advisory opinion. It covers ozone, biodiversity, oceans and plastics. It ends with the contested politics of the energy transition, and a method for analyzing a climate negotiation. Figures and treaty status are as of November 2026.",
   goals:[
     "Use the commons literature (Hardin, Ostrom, polycentric governance) accurately. Use the ideas of sustainable development, the Anthropocene, planetary boundaries and environmental justice accurately too, with their critics",
-    "Explain how the climate regime’s design changed from the UNFCCC and Kyoto to Copenhagen and Paris, and how the IPCC links science and policy",
+    "Explain how the climate regime’s design changed from the UNFCCC and the Kyoto Protocol to Copenhagen and Paris, and how the IPCC links science and policy",
     "Describe the main arguments about climate justice, the state of climate finance and loss and damage, and what the ICJ’s 2025 advisory opinion actually says",
     "Compare the ozone, biodiversity, ocean and plastics regimes. Explain why some environmental treaties work better than others",
     "Set out the competing positions on the energy transition, critical minerals and green industrial policy neutrally. Attribute each one",
@@ -85,7 +85,7 @@ ICA.addUnit({
       {t:"A sack of fertilizer bought by one farmer", b:3, why:"Rival and excludable: a private good."},
       {t:"A stable global climate", b:1, why:"Everyone benefits and no one can be shut out. (The atmosphere’s limited capacity to absorb emissions, by contrast, behaves like a common-pool resource.)"}
     ]},
-    {id:"e4u16-l1-x2", type:"mcq", q:"Why did Ciriacy-Wantrup and Bishop (1975) say Hardin’s “tragedy of the commons” was mislabelled?", options:[
+    {id:"e4u16-l1-x2", type:"mcq", q:"Why did Ciriacy-Wantrup and Bishop (1975) say Hardin’s “tragedy of the commons” was mislabeled?", options:[
       {t:"Hardin described open access, not common property", ok:true, why:"Right: open access has no rules or owners; historic commons were usually common property governed by a defined group. This distinction is the starting point of the later commons literature, including Ostrom’s."},
       {t:"Hardin got the date of the enclosure movement wrong", why:"Their critique was conceptual, about property regimes, not historical dating."},
       {t:"Pastures are not rival goods", why:"Pastures are rival: grass one animal eats is not available to another."},
@@ -163,7 +163,7 @@ ICA.addUnit({
    hook:{q:"The World Meteorological Organization published a consolidated analysis. In it, which was the first calendar year in which the global average temperature was more than 1.5 °C above the 1850–1900 average?", options:["2016","2020","2024","No year has yet passed 1.5 °C"], answer:2, reveal:"**2024**, at about 1.55 °C (± 0.13 °C), the warmest year on record. But the Paris Agreement’s 1.5 °C goal refers to long-term warming averaged over about two decades. So one hot year does not by itself mean the goal is missed. This lesson explains how the climate regime was built, why its design changed, and how the IPCC turns science into texts governments approve."},
    goals:[
      "Explain the UNFCCC’s objective, principles and annexes, and why the annex “firewall” mattered",
-     "Compare Kyoto’s top-down targets with Paris’s bottom-up pledges, and judge Copenhagen fairly",
+     "Compare the Kyoto Protocol’s top-down targets with Paris’s bottom-up pledges, and judge Copenhagen fairly",
      "Describe the Paris cycle: NDCs, the transparency framework and the global stocktake",
      "Explain how the IPCC works and why its AR7 timeline is contested",
      "State the latest WMO and Copernicus temperature figures correctly, with what they do and do not mean"
@@ -175,10 +175,10 @@ ICA.addUnit({
       "The [[unfccc|UN Framework Convention on Climate Change]] (1992; in force 1994) followed the **framework–protocol** model used for ozone. Under this model, parties first agree on goals and institutions. They add commitments later. The Article 2 objective is to stabilize greenhouse gas concentrations at a level that would prevent “dangerous anthropogenic interference with the climate system”. Article 3 sets out [[cbdr-rc|common but differentiated responsibilities and respective capabilities]] (CBDR-RC) and a precautionary approach.",
       "The Convention also split the world. [[annex-i-parties|Annex I]] listed industrialized countries and economies in transition, expected to lead. Annex II, the richer subset, was to pay for developing countries’ efforts. Everyone else was “non-Annex I”. This binary, later called the **firewall**, shaped every negotiation for twenty years."
     ]},
-    {h:"Kyoto: binding targets for some", body:[
+    {h:"The Kyoto Protocol: binding targets for some", body:[
       "The [[kyoto-protocol|Kyoto Protocol]] (1997; in force 2005) gave the industrialized countries listed in its Annex B binding targets: together, emissions at least 5 percent below 1990 levels over 2008–2012. To lower costs it created three market mechanisms: emissions trading, joint implementation and the [[clean-development-mechanism|Clean Development Mechanism]] (CDM). Under the CDM, projects in developing countries, many in China and India, earned credits that rich countries could buy.",
-      "Politics undercut the design. Months before Kyoto, the US Senate voted 95–0 for the Byrd–Hagel resolution, opposing any treaty that excluded binding commitments for developing countries. The United States signed but never ratified. The Protocol entered into force only after Russia ratified in 2004. Canada withdrew in 2011, and Japan, Russia and New Zealand took no targets in the second period (2013–2020).",
-      "Assessments differ. Victor and other critics call Kyoto a dead end: binding targets for a shrinking share of global emissions. Defenders reply that it built the accounting and reporting systems and carbon markets that later designs relied on."
+      "Politics undercut the design. Months before the Kyoto Protocol was adopted, the US Senate voted 95–0 for the Byrd–Hagel resolution, opposing any treaty that excluded binding commitments for developing countries. The United States signed but never ratified. The Protocol entered into force only after Russia ratified in 2004. Canada withdrew in 2011, and Japan, Russia and New Zealand took no targets in the second period (2013–2020).",
+      "Assessments differ. Victor and other critics call the Kyoto Protocol a dead end: binding targets for a shrinking share of global emissions. Defenders reply that it built the accounting and reporting systems and carbon markets that later designs relied on."
     ]},
     {h:"Copenhagen 2009: failure or turning point?", body:[
       "COP15 in Copenhagen was meant to agree a successor. It ended with the Copenhagen Accord. A small group of leaders negotiated this short text in the final hours. They included the United States and the [[basic-group|BASIC]] countries (Brazil, South Africa, India, China). Several parties objected to the process, and because UNFCCC decisions need consensus, the COP only “took note” of the Accord.",
@@ -245,12 +245,12 @@ ICA.addUnit({
       {t:"It created the IPCC", why:"The IPCC dates from 1988."},
       {t:"It set binding targets for China and India", why:"No such targets were set; pledges were voluntary."}
     ]},
-    {id:"e4u16-l2-x3", type:"sort", q:"Does each feature belong to the Kyoto design or the Paris design?", buckets:["Kyoto Protocol","Paris Agreement"], items:[
-      {t:"Targets negotiated internationally and legally binding", b:0, why:"Kyoto’s Annex B targets were binding commitments."},
+    {id:"e4u16-l2-x3", type:"sort", q:"Does each feature belong to the Kyoto Protocol design or the Paris design?", buckets:["Kyoto Protocol","Paris Agreement"], items:[
+      {t:"Targets negotiated internationally and legally binding", b:0, why:"The Kyoto Protocol’s Annex B targets were binding commitments."},
       {t:"Each party decides its own contribution", b:1, why:"NDCs are nationally determined."},
-      {t:"Only industrialized countries had emission targets", b:0, why:"Developing countries had no Kyoto targets."},
+      {t:"Only industrialized countries had emission targets", b:0, why:"Developing countries had no Kyoto Protocol targets."},
       {t:"A collective stocktake every five years", b:1, why:"Article 14 of Paris."},
-      {t:"Differentiation by fixed annexes", b:0, why:"Kyoto kept the Convention’s annex firewall."},
+      {t:"Differentiation by fixed annexes", b:0, why:"The Kyoto Protocol kept the Convention’s annex firewall."},
       {t:"Differentiation “in the light of different national circumstances”", b:1, why:"Paris’s softened formula, from the 2014 US–China announcement."}
     ]},
     {id:"e4u16-l2-x4", type:"order", q:"Put the Paris cycle in order, starting with a party’s NDC.", items:[
@@ -281,7 +281,7 @@ ICA.addUnit({
       " ",
       {t:"WMO expects 2026 to be one of the four warmest years on record.", flag:false, why:"Correct, per its November 2026 update."}
     ]},
-    {id:"e4u16-l2-x8", type:"explain", q:"Compare the Kyoto Protocol’s top-down design with the Paris Agreement’s bottom-up design. Why did the change make it possible for every country to take part, and what do skeptics say about the result?", size:"3–5 sentences", hint:"Who had to commit under each treaty, and who chose the targets?", model:"Kyoto gave negotiated, legally binding targets only to the industrialized countries in its Annex B, following the Convention’s firewall between developed and developing countries. The US Senate opposed any treaty without commitments from developing countries, and the United States never ratified. Paris asks every party to set its own target, a nationally determined contribution. The targets are not binding, but the duties to submit, explain and report are, and a five-year cycle with a global stocktake should ratchet ambition up. Self-chosen pledges let everyone join. Skeptics answer that the pledges still fall far short: UNEP projects about 2.6–2.7 °C of warming even if current NDCs are delivered.", points:["Says Kyoto set binding, negotiated targets for industrialized countries only", "Says Paris has every party set its own target (NDC)", "Notes that NDC targets are not binding, but submitting and reporting are", "Explains the five-year cycle or ratchet meant to raise ambition", "Gives the skeptics’ point that the sum of pledges falls short"]}
+    {id:"e4u16-l2-x8", type:"explain", q:"Compare the Kyoto Protocol’s top-down design with the Paris Agreement’s bottom-up design. Why did the change make it possible for every country to take part, and what do skeptics say about the result?", size:"3–5 sentences", hint:"Who had to commit under each treaty, and who chose the targets?", model:"The Kyoto Protocol gave negotiated, legally binding targets only to the industrialized countries in its Annex B, following the Convention’s firewall between developed and developing countries. The US Senate opposed any treaty without commitments from developing countries, and the United States never ratified. Paris asks every party to set its own target, a nationally determined contribution. The targets are not binding, but the duties to submit, explain and report are, and a five-year cycle with a global stocktake should ratchet ambition up. Self-chosen pledges let everyone join. Skeptics answer that the pledges still fall far short: UNEP projects about 2.6–2.7 °C of warming even if current NDCs are delivered.", points:["Says the Kyoto Protocol set binding, negotiated targets for industrialized countries only", "Says Paris has every party set its own target (NDC)", "Notes that NDC targets are not binding, but submitting and reporting are", "Explains the five-year cycle or ratchet meant to raise ambition", "Gives the skeptics’ point that the sum of pledges falls short"]}
    ],
    apply:{
     intro:"Read primary documents of the climate regime. All are free online.",
@@ -298,7 +298,7 @@ ICA.addUnit({
      ], write:"Headline statement… What the article says… Difference… Why it might matter…"},
      {t:"Seminar questions", how:[
        "Choose one and write 150–250 words with a position and a counter-argument.",
-       "1. Was the shift from Kyoto’s binding targets to Paris’s pledges a necessary compromise or a loss of ambition?",
+       "1. Was the shift from the Kyoto Protocol’s binding targets to Paris’s pledges a necessary compromise or a loss of ambition?",
        "2. Is CBDR-RC still a fair basis for differentiation in a world where some developing countries are among the largest emitters?",
        "3. Should the IPCC’s schedule follow the needs of the global stocktake, or should science set its own pace?"
      ], write:"My question… My position… Evidence… Counter-argument… My reply…"}
@@ -306,7 +306,7 @@ ICA.addUnit({
     proof:"Notes on one country’s NDC, a comparison of an IPCC headline statement with its news coverage, and a seminar paragraph with a counter-argument."
    },
    read:[
-    {book:"pilmpa", where:"Chapter 17 “International Climate Change Law”", note:"Read after this lesson: the legal design of the UNFCCC, Kyoto and Paris, from several perspectives."},
+    {book:"pilmpa", where:"Chapter 17 “International Climate Change Law”", note:"Read after this lesson: the legal design of the UNFCCC, the Kyoto Protocol and Paris, from several perspectives."},
     {book:"ipccsyr", where:"Summary for Policymakers, section A “Current Status and Trends”", note:"The approved headline findings on observed warming and its causes."},
     {book:"eir", where:"Chapter 15 “The Environment” (Raul Pacheco-Vega)", note:"Background on how environmental regimes are negotiated."}
    ]
@@ -326,7 +326,7 @@ ICA.addUnit({
       {lead:"Ask “who caused climate change?” and you get different answers depending on what you count."},
       "Four ways of counting compete. **Cumulative** emissions since the industrial revolution point to the United States and Europe, because CO₂ stays in the atmosphere for centuries. **Current annual** emissions point to China, today’s largest emitter, followed by the United States and India. **Per person**, emissions in many African and South Asian countries are a small fraction of those in North America, the Gulf or Australia. **Consumption-based** accounts move emissions from the country that makes goods to the country that buys them.",
       {ex:"**Task:** compare two fictional countries’ responsibility for emissions using the four ways of counting.\n• Norland: 10 million people; emits 150 million tonnes (Mt) of CO₂ a year; 12,000 Mt emitted since 1850; its consumption-based emissions, including goods it imports, are 180 Mt.\n• Sudmark: 200 million people; emits 600 Mt a year; 9,000 Mt since 1850; consumption-based emissions 520 Mt, because it exports manufactured goods.\n1. First I rank by **current annual** emissions: Sudmark (600) is four times Norland (150). A news story would call Sudmark the bigger polluter.\n2. Next I compute **per person**: Norland 150 ÷ 10 = **15 tonnes**; Sudmark 600 ÷ 200 = **3 tonnes**. The ranking flips: each Norlander emits five times as much.\n3. Then **cumulative**: Norland 12,000 Mt against Sudmark’s 9,000. Norland has added more of the CO₂ now in the atmosphere, although it is twenty times smaller.\n4. Then **consumption-based**: Norland’s 180 Mt is more than it produces, so part of its footprint is made in other countries; Sudmark’s 520 Mt is less, because some of its emissions make goods for others. Per person, that is 18 tonnes against 2.6.\n5. Finally I link each count to a **principle**. Annual totals fit an “ability to act now” view; per person and consumption fit equality arguments; cumulative fits [[historical-responsibility|historical responsibility]] and polluter pays.\n**Result:** “Sudmark emits more today, but Norland emits five times more per person, has emitted more in total since 1850 and consumes more than it produces. Each government will prefer the count that favors it, so a fair paper reports all four and says which principle each serves.”\n**Common mistake:** presenting one count as ‘the facts’. Choosing the count is already a moral argument.", label:"Worked example: one problem, four counts (invented figures)"},
-      "These numbers carry moral arguments. In 1991 Anil Agarwal and Sunita Narain of India’s Center for Science and Environment published *Global Warming in an Unequal World: A Case of Environmental Colonialism*. They attacked a US research institute’s ranking for treating a poor farmer’s methane like a rich commuter’s CO₂. Henry Shue (1993) drew the line between **subsistence** emissions and **luxury** emissions.",
+      "These numbers carry moral arguments. In 1991 Anil Agarwal and Sunita Narain of India’s Centre for Science and Environment published *Global Warming in an Unequal World: A Case of Environmental Colonialism*. They attacked a US research institute’s ranking for treating a poor farmer’s methane like a rich commuter’s CO₂. Henry Shue (1993) drew the line between **subsistence** emissions and **luxury** emissions.",
       {table:[
         ["Principle","Who should pay","Main objection"],
         ["[[polluter-pays-principle|Polluter pays]] / [[historical-responsibility|historical responsibility]]","Those who emitted most","People long dead did not know the harm (“excusable ignorance”)"],
@@ -353,7 +353,7 @@ ICA.addUnit({
     {h:"What the ICJ said in July 2025", body:[
       "The UN General Assembly requested the opinion by consensus in March 2023 (resolution 77/276). States and organizations filed 91 written statements, and hearings ran from 2 to 13 December 2024. On 23 July 2025 the Court answered unanimously. Its main points:",
       {list:[
-        "**Treaties bind.** The UNFCCC, Kyoto and Paris impose real obligations. The Court called 1.5 °C the agreed primary temperature goal under Paris.",
+        "**Treaties bind.** The UNFCCC, the Kyoto Protocol and Paris impose real obligations. The Court called 1.5 °C the agreed primary temperature goal under Paris.",
         "**NDCs are not a free choice.** Their content is not entirely at a party’s discretion. Each must reflect its highest possible ambition, and together they must be capable of meeting the temperature goal.",
         "**Custom binds everyone.** The [[no-harm-rule|duty to prevent significant harm]] to the environment applies to the climate system, as does a duty to cooperate. This binds states that are not parties to the climate treaties.",
         "**Other law matters.** UNCLOS and human rights law apply. The Court called a clean, healthy and sustainable environment essential to enjoying other human rights (see [[right-to-healthy-environment]]).",
@@ -458,7 +458,7 @@ ICA.addUnit({
    learn:[
     {h:"Ozone: the success story and why", body:[
       {lead:"Few environmental treaties can show that the problem is actually being fixed. The ozone treaties can."},
-      "In 1974 Mario Molina and Sherwood Rowland showed that chlorofluorocarbons (CFCs), used in fridges and sprays, could destroy stratospheric ozone. In 1985 British Antarctic Survey scientists reported a deep seasonal loss over Antarctica, soon called the “ozone hole”. The Vienna Convention (1985) set a framework; the [[montreal-protocol|Montreal Protocol]] (1987; in force 1989) set phase-out schedules, which parties tightened repeatedly as the science firmed. A [[multilateral-fund|Multilateral Fund]] (agreed in 1990) pays developing countries’ agreed extra costs, and parties restrict trade in controlled substances with non-parties. In 2009 it became the first treaty in UN history ratified by every country.",
+      "In 1974 Mario Molina and Sherwood Rowland showed that chlorofluorocarbons (CFCs), used in refrigerators and sprays, could destroy stratospheric ozone. In 1985 British Antarctic Survey scientists reported a deep seasonal loss over Antarctica, soon called the “ozone hole”. The Vienna Convention (1985) set a framework; the [[montreal-protocol|Montreal Protocol]] (1987; in force 1989) set phase-out schedules, which parties tightened repeatedly as the science firmed. A [[multilateral-fund|Multilateral Fund]] (agreed in 1990) pays developing countries’ agreed extra costs, and parties restrict trade in controlled substances with non-parties. In 2009 it became the first treaty in UN history ratified by every country.",
       "The WMO released the panel’s assessment of the results in January 2023. The assessment found nearly 99 percent of the banned substances phased out. It also found the ozone layer on track to return to 1980 values around 2066 over Antarctica, 2045 over the Arctic and 2040 elsewhere. The [[kigali-amendment|Kigali Amendment]] (2016; in force 2019) extended the treaty to HFCs.",
       "Why did it work? Three explanations, which can be combined:",
       {list:[
@@ -633,7 +633,7 @@ ICA.addUnit({
         "**Japan**: the GX (Green Transformation) Promotion Act (2023), with 20 trillion yen of GX transition bonds over a decade. Japan’s approach also includes a mandatory emissions trading scheme from fiscal year 2026 for companies emitting 100,000 tonnes of CO₂ or more a year.",
         "**India**: production-linked incentives for solar modules and batteries."
       ]},
-      "CBAM shows the clash. The EU says it puts a [[carbon-pricing|carbon price]] on imports to prevent [[carbon-leakage|carbon leakage]], with production moving to countries with weaker rules. (Who ends up paying a tax like this, buyers or sellers, is the question of tax incidence: {{price-interventions}}, Unit 14.) India, China, South Africa and others call it unilateral and inconsistent with CBDR-RC. COP30 launched a dialogue on climate and trade, with the WTO, UNCTAD and the International Trade Centre.",
+      "CBAM shows the clash. The EU says it puts a [[carbon-pricing|carbon price]] on imports to prevent [[carbon-leakage|carbon leakage]]. Leakage means production moving to countries with weaker rules. (Who ends up paying a tax like this, buyers or sellers, is the question of tax incidence: {{price-interventions}}, Unit 14.) India, China, South Africa and others call it unilateral and inconsistent with CBDR-RC. COP30 launched a dialogue on climate and trade, with the WTO, UNCTAD and the International Trade Centre.",
       "A Global South argument cuts across these debates. Governments such as India’s and Indonesia’s note that rich countries now subsidize their own clean industries heavily. Meanwhile, they argue, trade rules and conditions on finance limit the **policy space** of poorer countries to do the same. Supporters of open trade reply that subsidy races divert scarce public money and that cheap imports, wherever they come from, speed up the transition."
     ]},
     {h:"How to analyze a climate negotiation", body:[
@@ -751,14 +751,14 @@ ICA.addUnit({
      {t:"The Alliance of Small Island States (AOSIS)", ok:true, why:"Right. AOSIS pressed for 1.5 °C long before Paris and proposed an insurance pool for loss and damage in 1991."},
      {t:"BASIC", why:"Brazil, South Africa, India and China mainly stress differentiation and policy space."}]},
    {id:"e4u16-cp05", lesson:"e4u16-l2", level:2, q:"Country T’s NDC pledges a 40% emissions cut; it achieves only 25%. As the Paris Agreement was designed in 2015, which of these is a legally binding duty?", options:[
-     {t:"Achieving the 40% emissions target it chose for itself", why:"In the 2015 design the targets themselves are not binding; this is a key difference from Kyoto. (Lesson 3 shows how the ICJ’s 2025 opinion later limited parties’ freedom over what an NDC contains.)"},
-     {t:"Cutting its emissions at least 5% below 1990 levels", why:"That was the collective Kyoto target for Annex B countries, not a Paris duty."},
+     {t:"Achieving the 40% emissions target it chose for itself", why:"In the 2015 design the targets themselves are not binding; this is a key difference from the Kyoto Protocol. (Lesson 3 shows how the ICJ’s 2025 opinion later limited parties’ freedom over what an NDC contains.)"},
+     {t:"Cutting its emissions at least 5% below 1990 levels", why:"That was the collective Kyoto Protocol target for Annex B countries, not a Paris duty."},
      {t:"Submitting its NDC and reporting on progress", ok:true, why:"Yes. Paris makes the duties to submit, explain and report binding, with transparency and peer pressure meant to raise ambition."},
      {t:"Paying a set share into the loss and damage fund", why:"Contributions to the fund are not a binding Paris duty, and the Paris decision says Article 8 is no basis for liability."}]},
    {id:"e4u16-cp06", lesson:"e4u16-l2", level:3, q:"A minister says: “Under Paris we choose our NDC freely, so a weak one is our business alone.” What is the best reply?", options:[
      {t:"The government is right: the ICJ confirmed that NDCs are entirely at each party’s discretion", why:"The Court said the opposite: NDC content is not entirely discretionary."},
      {t:"NDCs are self-chosen, but the ICJ said each must show the highest possible ambition", ok:true, why:"Right. Paris is bottom-up, but the 2025 advisory opinion limited that discretion."},
-     {t:"NDCs are binding targets negotiated by all parties, as in Kyoto", why:"That describes Kyoto’s Annex B targets. Paris targets are self-chosen."},
+     {t:"NDCs are binding targets negotiated by all parties, as in the Kyoto Protocol", why:"That describes the Kyoto Protocol’s Annex B targets. Paris targets are self-chosen."},
      {t:"The ICJ ordered the government to double its NDC", why:"An advisory opinion gives no binding judgment and named no state as responsible."}]},
    {id:"e4u16-cp07", lesson:"e4u16-l3", level:1, q:"A report counts a rice farmer’s methane and a frequent flyer’s CO₂ in exactly the same way. Which distinction from the lesson would a critic use?", options:[
      {t:"Shue’s distinction between subsistence and luxury emissions", ok:true, why:"Yes. Shue (1993) separated emissions needed to survive from those for comfort, echoing Agarwal and Narain’s 1991 critique."},
@@ -931,7 +931,7 @@ ICA.addUnit({
     sources:[{t:"Environmental Justice Atlas (EJAtlas)", url:"https://ejatlas.org/"}],
     checked:"2026-11"},
 
-   {id:"unfccc-regime", title:"The UN climate regime in depth: UNFCCC, Kyoto, Copenhagen, Paris", aka:["UNFCCC","Kyoto Protocol","Copenhagen Accord","Paris Agreement","NDCs","global stocktake","ratchet"], tags:["climate","international law","regimes"],
+   {id:"unfccc-regime", title:"The UN climate regime in depth: UNFCCC, Kyoto Protocol, Copenhagen, Paris", aka:["UNFCCC","Kyoto Protocol","Copenhagen Accord","Paris Agreement","NDCs","global stocktake","ratchet"], tags:["climate","international law","regimes"],
     summary:"How the climate regime moved from a framework convention and binding targets for some to universal, self-determined pledges with a five-year review cycle.",
     levels:{
      starter:[
@@ -944,7 +944,7 @@ ICA.addUnit({
       {table:[
         ["Step","Key design feature"],
         ["UNFCCC 1992 (in force 1994)","Objective (Article 2); CBDR-RC; Annex I / non-Annex I"],
-        ["Kyoto 1997 (in force 2005)","Annex B targets for 2008–2012; market mechanisms (CDM, JI, trading)"],
+        ["Kyoto Protocol 1997 (in force 2005)","Annex B targets for 2008–2012; market mechanisms (CDM, JI, trading)"],
         ["Copenhagen 2009","Accord “taken note of”; pledges from all major emitters; 100 billion dollar goal"],
         ["Paris 2015 (in force 2016)","NDCs every five years; transparency framework; global stocktake; Article 6 markets"]
       ]},
@@ -1042,7 +1042,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Sources.** Public budgets, multilateral development banks, climate funds (the Green Climate Fund, the Global Environment Facility, the Adaptation Fund) and private finance mobilized by public money.",
-      "**Accounting disputes.** NGOs such as Oxfam argue that counting loans at face value, and relabelling existing aid, overstate the effort; donors argue that development-bank loans are efficient and that private finance must be counted to reach the scale needed.",
+      "**Accounting disputes.** NGOs such as Oxfam argue that counting loans at face value, and relabeling existing aid, overstate the effort; donors argue that development-bank loans are efficient and that private finance must be counted to reach the scale needed.",
       "**Adaptation.** Glasgow (2021) urged a doubling of adaptation finance by 2025; Belém (2025) called for efforts to at least triple it by 2035, without a clear baseline figure.",
       "**Who pays.** Some developed countries want large emerging economies to join the contributor base; those countries reply that the Convention places the duty on developed countries. The NCQG encourages voluntary contributions from developing countries."
      ],
@@ -1093,7 +1093,7 @@ ICA.addUnit({
       {key:"The opinion turned many climate arguments from politics into law, without naming any state as responsible."}
      ],
      builder:[
-      "**Sources of obligation.** The UNFCCC, Kyoto and Paris; UNCLOS; human rights law; and customary law, including the duty to prevent significant harm to the environment, which the Court applied to the climate system, and a duty to cooperate. Customary duties bind states outside the climate treaties.",
+      "**Sources of obligation.** The UNFCCC, the Kyoto Protocol and Paris; UNCLOS; human rights law; and customary law, including the duty to prevent significant harm to the environment, which the Court applied to the climate system, and a duty to cooperate. Customary duties bind states outside the climate treaties.",
       "**1.5 °C and NDCs.** The Court treated 1.5 °C as the agreed primary temperature goal. NDC content is not entirely at a party’s discretion: each NDC must reflect the party’s highest possible ambition, and together NDCs must be capable of achieving the goal.",
       "**Fossil fuels.** Failure to take appropriate action to protect the climate system, including through fossil fuel production, consumption, the granting of exploration licenses or subsidies, may constitute an internationally wrongful act. States may also be responsible for failing to regulate private emitters.",
       "**Consequences.** The full range of state responsibility: cessation, guarantees of non-repetition and reparation, subject to proof of causation in particular cases.",
@@ -1169,7 +1169,7 @@ ICA.addUnit({
     summary:"The Vienna Convention and Montreal Protocol, their results, and the main explanations for their success: science, interests and design.",
     levels:{
      starter:[
-      "In the 1970s scientists warned that chemicals called CFCs, used in fridges and spray cans, could destroy the ozone layer that shields life from ultraviolet radiation. In 1985 scientists reported a dramatic seasonal “hole” over Antarctica.",
+      "In the 1970s scientists warned that chemicals called CFCs, used in refrigerators and spray cans, could destroy the ozone layer that shields life from ultraviolet radiation. In 1985 scientists reported a dramatic seasonal “hole” over Antarctica.",
       "Governments acted fast: the Vienna Convention (1985), then the Montreal Protocol (1987). Every country in the world has joined it.",
       "According to the scientific panel’s 2022 assessment, nearly 99 percent of the banned substances have been phased out and the ozone layer is on track to recover to 1980 values around 2066 over Antarctica.",
       {key:"The ozone regime shows that global environmental treaties can work."}
@@ -1208,7 +1208,7 @@ ICA.addUnit({
      pro:[
       "**30 by 30 debates.** Supporters see area-based conservation as essential; Indigenous organizations and researchers warn against “fortress conservation” and stress rights-based approaches and “other effective area-based conservation measures” (OECMs) such as community-managed land.",
       "**Why biodiversity is hard.** Drivers are diffuse and tied to agriculture, trade and consumption; there is no single metric like CO₂; benefits are local while costs are often borne by developing countries rich in biodiversity.",
-      "**Asia-Pacific examples.** Japan’s Satoyama Initiative (2010) promotes landscapes shaped by long human use; China presided over COP15; Southeast Asian countries host several megadiverse ecosystems and the ASEAN Center for Biodiversity.",
+      "**Asia-Pacific examples.** Japan’s Satoyama Initiative (2010) promotes landscapes shaped by long human use; China presided over COP15; Southeast Asian countries host several megadiverse ecosystems and the ASEAN Centre for Biodiversity.",
       {tip:"For a case study, compare one country’s national targets with the global ones and check its national report."}
      ]
     },
@@ -1463,15 +1463,15 @@ ICA.addUnit({
    {id:"e4u16-q10", lesson:"e4u16-l2", level:1, q:"What is the objective in Article 2 of the UNFCCC?", options:[
      {t:"To prevent dangerous human interference with the climate", ok:true, why:"Right: to stabilize greenhouse gas concentrations at a level that would prevent dangerous anthropogenic interference with the climate system. This is the Convention’s ultimate objective."},
      {t:"To limit warming to 1.5 °C", why:"The 1.5 °C goal is from the Paris Agreement (2015)."},
-     {t:"To cut rich countries’ emissions 5 percent below 1990 levels", why:"That was Kyoto’s target for Annex B countries."},
+     {t:"To cut rich countries’ emissions 5 percent below 1990 levels", why:"That was the Kyoto Protocol’s target for Annex B countries."},
      {t:"To ban fossil fuels by 2050", why:"No climate treaty contains such a ban."}]},
-   {id:"e4u16-q11", lesson:"e4u16-l2", level:2, q:"Why do many scholars describe the Paris Agreement as a reversal of Kyoto’s design?", options:[
-     {t:"Kyoto negotiated binding targets; Paris lets parties set their own", ok:true, why:"Right: Kyoto set negotiated binding targets for some countries; Paris lets every party set its own and relies on transparency and review. Top-down and partial versus bottom-up and universal."},
-     {t:"Kyoto had no market mechanisms; Paris was the first to introduce them", why:"Kyoto created emissions trading, joint implementation and the CDM."},
-     {t:"Kyoto covered all countries; Paris covers only developed ones", why:"It is the other way round."},
+   {id:"e4u16-q11", lesson:"e4u16-l2", level:2, q:"Why do many scholars describe the Paris Agreement as a reversal of the Kyoto Protocol’s design?", options:[
+     {t:"The Kyoto Protocol negotiated binding targets; Paris lets parties set their own", ok:true, why:"Right: the Kyoto Protocol set negotiated binding targets for some countries; Paris lets every party set its own and relies on transparency and review. Top-down and partial versus bottom-up and universal."},
+     {t:"The Kyoto Protocol had no market mechanisms; Paris was the first to introduce them", why:"The Kyoto Protocol created emissions trading, joint implementation and the CDM."},
+     {t:"The Kyoto Protocol covered all countries; Paris covers only developed ones", why:"It is the other way around."},
      {t:"Paris makes every target legally binding", why:"The targets in NDCs are not binding; the procedural duties are."}]},
    {id:"e4u16-q12", lesson:"e4u16-l2", level:1, q:"What did the US Senate’s Byrd–Hagel resolution of 1997 oppose?", options:[
-     {t:"A treaty binding rich countries but not developing ones", ok:true, why:"Right: any climate treaty without binding commitments for developing countries. Passed 95–0 months before Kyoto, it signaled that ratification was unlikely."},
+     {t:"A treaty binding rich countries but not developing ones", ok:true, why:"Right: any climate treaty without binding commitments for developing countries. Passed 95–0 months before the Kyoto Protocol was adopted, it signaled that ratification was unlikely."},
      {t:"The creation of the IPCC", why:"The IPCC dated from 1988 and was not its target."},
      {t:"The Montreal Protocol’s controls on ozone-depleting gases", why:"The resolution concerned climate negotiations."},
      {t:"The Paris Agreement", why:"Paris came 18 years later."}]},

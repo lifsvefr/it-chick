@@ -56,7 +56,7 @@ u{text-decoration-thickness:2px;text-underline-offset:4px}
 (function(){
 var bar = ICA.topbar("JLPT practice"), app = document.getElementById("app"), esc = ICA.esc;
 var MOCKS = (window.JLAB && JLAB.mocks) || [], K = ["1", "2", "3", "4"], S = null, timer = null;
-function setTitle(t){ document.title = t + " · JLPT practice"; bar.querySelector(".title").textContent = t; }
+function setTitle(t){ document.title = t === "JLPT practice" ? "JLPT practice · IT CHICK Academy" : t + " · JLPT practice"; bar.querySelector(".title").textContent = t; }
 function md(s){ return ICA.md(s || "").replace(/__([^_]+)__/g, "<u>$1</u>"); }
 function store(){ var st = ICA.load(); st.labs = st.labs || {}; var j = st.labs.jlpt = st.labs.jlpt || {}; j.best = j.best || {}; return j; }
 function byId(id){ for (var i = 0; i < MOCKS.length; i++) if (MOCKS[i].id === id) return MOCKS[i]; return null; }

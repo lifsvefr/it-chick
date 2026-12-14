@@ -389,7 +389,7 @@ ICA.addUnit({
               "Choose ten verbs: five godan (one ending in う), three ichidan, する and [来]{く}る.",
               "For each, write the dictionary form, the ない-form and the passive.",
               "Model: [言]{い}う・[言]{い}わない・[言]{い}われる; 見る・見ない・見られる.",
-              "Check yours: godan verbs end in あ row + れる · ichidan verbs end in られる · する → される · [来]{く}る → [来]{こ}られる, read こ.",
+              "Check yours. Godan verbs end in the あ row + れる, and ichidan verbs end in られる. する becomes される, and [来]{く}る becomes [来]{こ}られる, read こ.",
               "Then check them in a dictionary that lists verb forms. On Jisho.org, open a verb and choose “Show inflections”; the table includes the passive."
             ],
             write:"[言]{い}う・[言]{い}わない・[言]{い}われる …"
@@ -400,7 +400,7 @@ ICA.addUnit({
               "Think of a week when people did things to you, good or bad.",
               "Write four polite passive sentences: two with a person as the doer (～に～られました), one about your body or belongings (～を～られました), and one with a happy passive such as [褒]{ほ}められました or [招待]{しょうたい}されました.",
               "Model: [先週]{せんしゅう}、[友]{とも}だちに[結婚式]{けっこんしき}に[招待]{しょうたい}されました。電車で[知]{し}らない人に[道]{みち}を聞かれました。",
-              "Check yours: you are the topic (or left out) · the doer has に · a body part or a thing keeps を · the verb is passive, polite past."
+              "Check yours. You are the topic, or you are left out. The doer takes に, and a body part or a thing keeps を. The verb is in the passive, polite past."
             ],
             write:"1 … 2 … 3 … 4 …"
           }
@@ -753,7 +753,7 @@ ICA.addUnit({
               "Think of a day when several things went wrong (a real one, or invent it).",
               "Write four sentences: two with the suffering passive (～に～られました), one with a person as the doer, and one about your body or belongings (～を～られました).",
               "Model: [朝]{あさ}、雨に[降]{ふ}られました。電車で[足]{あし}を[踏]{ふ}まれました。[会社]{かいしゃ}で[部長]{ぶちょう}に[呼]{よ}ばれました。[夜]{よる}は[隣]{となり}の人に[騒]{さわ}がれて、[寝]{ね}られませんでした。",
-              "Check yours: the person who caused the trouble has に · godan verbs end in れる, ichidan verbs in られる · a body part or a thing keeps を."
+              "Check yours. The person who caused the trouble takes に. Godan verbs end in れる, and ichidan verbs in られる. A body part or a thing keeps を."
             ],
             write:"1 … 2 … 3 … 4 …"
           },
@@ -763,7 +763,7 @@ ICA.addUnit({
               "Choose a building, a festival or a famous thing in your town or country.",
               "Write three passive sentences about it: when it was built or started, who it was made by (によって), and where it is held or used now (～ています).",
               "Model: この[城]{しろ}は[四百年前]{よんひゃくねんまえ}に[建]{た}てられました。[有名]{ゆうめい}な[大工]{だいく}によって[作]{つく}られました。[今]{いま}は[博物館]{はくぶつかん}として[使]{つか}われています。 (This castle was built 400 years ago. It was made by a famous carpenter. Today it is used as a museum: ～として means “as”.)",
-              "Check yours: the thing is the topic (は) · the creator takes によって · a state uses ～ています."
+              "Check yours. The thing is the topic (は), and the creator takes によって. A state uses ～ています."
             ],
             write:"[建]{た}てられました… によって… [使]{つか}われています…"
           },
@@ -1134,7 +1134,7 @@ ICA.addUnit({
               "Think of three things you might need to ask a teacher, manager or host: leaving early, taking a day off, using something, explaining something.",
               "Write each request with ～させてください, then rewrite it more politely with ～させていただけませんか.",
               "Model: [明日]{あした}、休ませてください。 → [明日]{あした}、休ませていただけませんか。",
-              "Check yours: godan verbs have あ row + せ (休ませ) · ichidan verbs have させ · no extra さ after a godan stem.",
+              "Check yours. Godan verbs take the あ row + せ (休ませ), and ichidan verbs take させ. There is no extra さ after a godan stem.",
               "Read them aloud. Decide which version you would use with whom."
             ],
             write:"1 … させてください → … させていただけませんか 2 …"
@@ -1145,7 +1145,7 @@ ICA.addUnit({
               "Think about your childhood, school or a job.",
               "Write two sentences about someone who made others do things, and two about someone who let you do things (～させてくれました).",
               "Model: 母は[私]{わたし}に[毎日]{まいにち}[部屋]{へや}を[掃除]{そうじ}させました。[祖父]{そふ}は[私]{わたし}に車を[運転]{うんてん}させてくれました。",
-              "Check yours: the causer is the topic · the doer takes に when there is already a を, and を when there isn’t · ～てくれました turns “make” into a kind “let”."
+              "Check yours. The causer is the topic. The doer takes に when there is already a を, and usually を when there isn’t. ～てくれました turns “make” into a kind “let”."
             ],
             write:"Made… Let me…"
           }
@@ -1285,7 +1285,7 @@ ICA.addUnit({
         {
           h:"A model: made to, and allowed to",
           body:[
-            "**A model answer for Your turn 3.** 子どものころ、父に[毎朝]{まいあさ}[走]{はし}らされました。でも、[週末]{しゅうまつ}は母に[遅]{おそ}くまでゲームをさせてもらいました。 (When I was a child, my father made me run every morning. But on weekends my mother let me play games until late.) Check yours: the person who made or let you takes に · “made to” is ～させられる (or ～される for godan verbs, except す verbs) · “let me” is ～させてもらう."
+            "**A model answer for Your turn 3.** 子どものころ、父に[毎朝]{まいあさ}[走]{はし}らされました。でも、[週末]{しゅうまつ}は母に[遅]{おそ}くまでゲームをさせてもらいました。 (When I was a child, my father made me run every morning. But on weekends my mother let me play games until late.) Check yours. The person who made you or let you takes に. “Made to” is ～させられる (or ～される for godan verbs, except す verbs), and “let me” is ～させてもらう."
           ]
         },
         {
@@ -1465,7 +1465,7 @@ ICA.addUnit({
               "Think about your childhood, school or a job.",
               "Write three sentences about things you were made to do, and two about things someone let you do.",
               "Model: 母に[野菜]{やさい}を食べさせられました。先生に[作文]{さくぶん}を書かされました。[祖父]{そふ}に車を[運転]{うんてん}させてもらいました。",
-              "Check yours: you are the topic (or left out) · the person who made or let you takes に · the causative comes first, then the passive."
+              "Check yours. You are the topic, or you are left out. The person who made you or let you takes に. The causative comes first, then the passive."
             ],
             write:"Made to… Allowed to…"
           },
@@ -1825,7 +1825,7 @@ ICA.addUnit({
               "Choose three photos: food, a person (with their permission, or a stranger in a public photo), and the sky or a street.",
               "For each, write a sentence with appearance そう. Add one sentence with よさそう or なさそう.",
               "Model: このラーメン、おいしそうですね。子どもたちが[楽]{たの}しそうに[遊]{あそ}んでいます。雨が[降]{ふ}りそうです。",
-              "Check yours: い-adjectives lose い · な-adjectives take the bare stem · verbs take the ます stem · いい → よさそう."
+              "Check yours. い-adjectives lose い, な-adjectives use the bare stem, and verbs use the ます stem. いい becomes よさそう."
             ],
             write:"Photo 1… Photo 2… Photo 3…"
           },
@@ -1835,7 +1835,7 @@ ICA.addUnit({
               "Read a weather forecast, a news headline or a message from a friend (in any language).",
               "Write three sentences in Japanese that pass it on, with ～によると、～そうです or ～の話では、～そうです.",
               "Model: [天気予報]{てんきよほう}によると、[週末]{しゅうまつ}は[暑]{あつ}くなるそうです。",
-              "Check yours: the full plain form before そうです · だ after nouns and な-adjectives · そうです itself never changes."
+              "Check yours. The full plain form comes before そうです, with だ after nouns and な-adjectives. そうです itself never changes."
             ],
             write:"[天気予報]{てんきよほう}によると、… そうです。…"
           }
@@ -2171,7 +2171,7 @@ ICA.addUnit({
               "Look around your home, street or workplace for clues: a wet umbrella, a light left on, an empty plate.",
               "Write three conclusions with ～ようです, and say each one again with ～みたいです.",
               "Model: [傘]{かさ}がぬれています。[外]{そと}は雨のようです。／雨みたいです。",
-              "Check yours: noun + の + よう, but noun + みたい · な-adjective + な + よう, but な-adjective + みたい."
+              "Check yours. A noun takes の before よう but nothing before みたい. A な-adjective takes な before よう but nothing before みたい."
             ],
             write:"Clue… → … ようです / … みたいです"
           },
@@ -2181,7 +2181,7 @@ ICA.addUnit({
               "Write two sentences with らしい meaning “apparently”: things you have heard but can’t check.",
               "Write two with noun + らしい meaning “typical of”: weather, a person, a place.",
               "Model: [駅前]{えきまえ}のパン[屋]{や}は[来月]{らいげつ}[閉]{し}まるらしいです。今日は[春]{はる}らしい天気です。",
-              "Check yours: no だ before らしい · a noun after らしい usually means “typical of”."
+              "Check yours. There is no だ before らしい. A noun before らしい usually means “typical of”."
             ],
             write:"Apparently… Typical of…"
           }
@@ -2589,7 +2589,7 @@ ICA.addUnit({
               "Stand in one room of your home, a classroom or an office.",
               "Write five sentences about states, with intransitive verbs + ている.",
               "Model: 電気がついています。[窓]{まど}が[閉]{し}まっています。ドアが[開]{あ}いています。[時計]{とけい}が[止]{と}まっています。",
-              "Check yours: the thing takes が · the verb is the intransitive one of its pair · watch the readings of [消]{き}える and [入]{はい}る."
+              "Check yours. The thing takes が, and the verb is the intransitive one of its pair. Watch the readings of [消]{き}える and [入]{はい}る."
             ],
             write:"1 … 2 … 3 … 4 … 5 …"
           }
@@ -2711,7 +2711,7 @@ ICA.addUnit({
         {
           h:"A model: getting ready for guests",
           body:[
-            "**A model answer for Your turn 3.** [飲]{の}み[物]{もの}を[冷]{ひ}やしておきました → [飲]{の}み[物]{もの}が[冷]{ひ}やしてあります。 テーブルにお[皿]{さら}を[並]{なら}べておきました → テーブルにお[皿]{さら}が[並]{なら}べてあります。 [玄関]{げんかん}の電気をつけておきました → [玄関]{げんかん}の電気がつけてあります。 Check yours: every verb is transitive · を in the ておく sentence becomes が in the てある sentence."
+            "**A model answer for Your turn 3.** [飲]{の}み[物]{もの}を[冷]{ひ}やしておきました → [飲]{の}み[物]{もの}が[冷]{ひ}やしてあります。 テーブルにお[皿]{さら}を[並]{なら}べておきました → テーブルにお[皿]{さら}が[並]{なら}べてあります。 [玄関]{げんかん}の電気をつけておきました → [玄関]{げんかん}の電気がつけてあります。 Check yours. Every verb is transitive, and を in the ておく sentence becomes が in the てある sentence."
           ]
         },
         {
@@ -2902,7 +2902,7 @@ ICA.addUnit({
               "Imagine friends are coming to visit. Write three things you did to prepare, with ～ておきました.",
               "For each, write the result with ～てあります.",
               "Model: [部屋]{へや}の[窓]{まど}を[開]{あ}けておきました → [窓]{まど}が[開]{あ}けてあります。",
-              "Check yours: every ～てある verb is transitive · を changes to が · the doer is not mentioned in the てある sentence."
+              "Check yours. Every ～てある verb is transitive, and を changes to が. The てある sentence doesn’t mention the doer."
             ],
             write:"I did… → so now… てあります"
           },
@@ -3083,7 +3083,7 @@ ICA.addUnit({
         {
           h:"A model product review",
           body:[
-            "**A model answer for Your turn 3.** このかばんは[軽]{かる}くて、[持]{も}ちやすいです。でも、ポケットが[少]{すく}なすぎます。[色]{いろ}が[白]{しろ}いので、[汚]{よご}れやすいです。 Check yours: every pattern follows the ます stem or the adjective stem · やすい and にくい are い-adjectives (no だ) · “too much” really is a problem in your sentence."
+            "**A model answer for Your turn 3.** このかばんは[軽]{かる}くて、[持]{も}ちやすいです。でも、ポケットが[少]{すく}なすぎます。[色]{いろ}が[白]{しろ}いので、[汚]{よご}れやすいです。 Check yours. Every pattern follows the ます stem or the adjective stem. やすい and にくい are い-adjectives, so they take no だ. In your sentence, “too much” is really a problem."
           ]
         },
         {
@@ -3233,7 +3233,7 @@ ICA.addUnit({
               "Write five sentences with ～すぎる about your life: food, weather, prices, work or study, sleep.",
               "Include one verb (～すぎました), one い-adjective, one な-adjective and one with よすぎる or なさすぎる.",
               "Model: [昨日]{きのう}は[寝]{ね}すぎました。この[町]{まち}は[夏]{なつ}が[暑]{あつ}すぎます。",
-              "Check yours: い-adjectives lose い · な-adjectives take the bare stem · only いい and ない (there isn’t) add さ · “too much” really is a problem."
+              "Check yours. い-adjectives lose い, and な-adjectives use the bare stem. Only いい and ない (there isn’t) add さ. Each “too much” is really a problem."
             ],
             write:"…すぎます。…すぎました。"
           },
@@ -3243,7 +3243,7 @@ ICA.addUnit({
               "Pick three things you use: an app, a pen, a pair of shoes, a bag, a website.",
               "For each, write one sentence with ～やすい or ～にくい and a reason with ～て or ので.",
               "Model: この[靴]{くつ}は[軽]{かる}くて、[歩]{ある}きやすいです。このアプリは[字]{じ}が[小]{ちい}さいので、[使]{つか}いにくいです。",
-              "Check yours: ます stem + やすい・にくい · no だ before です."
+              "Check yours. Use the ます stem + やすい or にくい. There is no だ before です."
             ],
             write:"…は…やすいです。…は…にくいです。"
           }
@@ -3395,7 +3395,7 @@ ICA.addUnit({
         {
           h:"A model: how to, and wants to",
           body:[
-            "**A model answer for Your turn 3.** [洗濯機]{せんたくき}の[使]{つか}い[方]{かた}を[教]{おし}えてください。 [市役所]{しやくしょ}までの[行]{い}き[方]{かた}を[教]{おし}えてください。 [妹]{いもうと}は日本に[来]{き}たがっています。 うちの[猫]{ねこ}は[朝]{あさ}、外に[出]{で}たがります。 Check yours: the object before ～[方]{かた} takes の · する verbs use ～の[仕方]{しかた} · たがる takes を, and is only for others."
+            "**A model answer for Your turn 3.** [洗濯機]{せんたくき}の[使]{つか}い[方]{かた}を[教]{おし}えてください。 [市役所]{しやくしょ}までの[行]{い}き[方]{かた}を[教]{おし}えてください。 [妹]{いもうと}は日本に[来]{き}たがっています。 うちの[猫]{ねこ}は[朝]{あさ}、外に[出]{で}たがります。 Check yours. The object before ～[方]{かた} takes の, and する verbs use ～の[仕方]{しかた}. たがる takes を and is only for other people."
           ]
         },
         {
@@ -3553,7 +3553,7 @@ ICA.addUnit({
             how:[
               "Write four questions with ～[方]{かた}: [読]{よ}み[方]{かた}, [行]{い}き[方]{かた}, [使]{つか}い[方]{かた}, [作]{つく}り[方]{かた}. Add one with a する verb: ～の[仕方]{しかた}.",
               "Model: このアプリの[使]{つか}い[方]{かた}を[教]{おし}えてください。[漢字]{かんじ}の[勉強]{べんきょう}の[仕方]{しかた}を[教]{おし}えてください。",
-              "Check yours: every object takes の · destinations take までの or への · [方]{かた} is read かた."
+              "Check yours. Every object takes の, and destinations take までの or への. [方]{かた} is read かた."
             ],
             write:"…の…[方]{かた}を[教]{おし}えてください。"
           },
@@ -3563,7 +3563,7 @@ ICA.addUnit({
               "Think of three people or pets you know.",
               "Describe what each one wants with ～たがっています, ～たがりません or ～たいと[言]{い}っていました.",
               "Model: [祖母]{そぼ}は日本に[来]{き}たがっています。うちの[犬]{いぬ}は[雨]{あめ}の[日]{ひ}、[散歩]{さんぽ}に[行]{い}きたがりません。",
-              "Check yours: たがる takes を · use [言]{い}っていました for someone above you."
+              "Check yours. たがる takes を. Use [言]{い}っていました for someone above you."
             ],
             write:"…は…たがっています。…と[言]{い}っていました。"
           }
@@ -3753,7 +3753,7 @@ ICA.addUnit({
         {
           h:"Check your sentences",
           body:[
-            "**A model answer for Your turn 3.** [週末]{しゅうまつ}のピクニックに、おにぎりを[持]{も}っていきます。 ちょっとコンビニに[行]{い}ってきます。 日本語のニュースが[少]{すこ}し分かってきました。 これからも[毎日]{まいにち}[漢字]{かんじ}を[覚]{おぼ}えていきたいです。 Check yours: くる toward where you are, いく away · ～てきました for up to now, ～ていきます for from now on · the て-form is right ([持]{も}って, [行]{い}って).",
+            "**A model answer for Your turn 3.** [週末]{しゅうまつ}のピクニックに、おにぎりを[持]{も}っていきます。 ちょっとコンビニに[行]{い}ってきます。 日本語のニュースが[少]{すこ}し分かってきました。 これからも[毎日]{まいにち}[漢字]{かんじ}を[覚]{おぼ}えていきたいです。 Check yours. くる is toward where you are, and いく is away. Use ～てきました for change up to now and ～ていきます for change from now on. Each て-form is right ([持]{も}って, [行]{い}って).",
             "The full reference for this lesson, with notes for later levels, is in {{direction-and-embedded-questions}}.",
             {terms:["te-kuru-te-iku"]}
           ]
@@ -3902,7 +3902,7 @@ ICA.addUnit({
               "Imagine a party or a visit to a friend’s home.",
               "Write four sentences: what you will take (～ていきます), what the host asks guests to bring (～てきてください), who you will take with you ([連]{つ}れていきます), and something you will go and buy first (～てきます).",
               "Model: ケーキを[持]{も}っていきます。[飲]{の}み[物]{もの}を[持]{も}ってきてください。[妹]{いもうと}を[連]{つ}れていきます。[花]{はな}を[買]{か}ってきます。",
-              "Check yours: where are you when you say it? Toward you is くる; away is いく."
+              "Check yours. Where are you when you say it? Movement toward you is くる, and movement away is いく."
             ],
             write:"…を[持]{も}っていきます。…を[持]{も}ってきてください。"
           },
@@ -3913,7 +3913,7 @@ ICA.addUnit({
               "Write three with ～ていきたいです about what you want to keep doing from now on.",
               "Add one weather sentence with ～てきました meaning “has started to”.",
               "Model: 日本の[生活]{せいかつ}に[慣]{な}れてきました。これからも毎日日本語を[勉強]{べんきょう}していきたいです。雨が[降]{ふ}ってきました。",
-              "Check yours: きました for up to now · いきたいです for from now on."
+              "Check yours. Use きました for change up to now, and いきたいです for change from now on."
             ],
             write:"…てきました。…ていきたいです。"
           }
@@ -4070,7 +4070,7 @@ ICA.addUnit({
         {
           h:"A model: things I don’t know yet",
           body:[
-            "**A model answer for Your turn 3.** [週末]{しゅうまつ}、何をするか、まだ[決]{き}めていません。 [次]{つぎ}の[試験]{しけん}がいつか、[先生]{せんせい}に聞いてみます。 [土曜日]{どようび}に[晴]{は}れるかどうか、分かりません。 [友]{とも}だちが[来]{く}るかどうか、聞いてみます。 Check yours: plain form inside · no だ after a noun before か · a question word takes か alone · yes or no takes かどうか."
+            "**A model answer for Your turn 3.** [週末]{しゅうまつ}、何をするか、まだ[決]{き}めていません。 [次]{つぎ}の[試験]{しけん}がいつか、[先生]{せんせい}に聞いてみます。 [土曜日]{どようび}に[晴]{は}れるかどうか、分かりません。 [友]{とも}だちが[来]{く}るかどうか、聞いてみます。 Check yours. The question inside is in the plain form, with no だ after a noun before か. A question word takes か alone, and a yes-or-no question takes かどうか."
           ]
         },
         {
@@ -4215,7 +4215,7 @@ ICA.addUnit({
               "Write five sentences about things you are unsure of this week.",
               "Use a question word + か in three of them, and ～かどうか in two.",
               "Model: [明日]{あした}の[天気]{てんき}がどうなるか、分かりません。[次]{つぎ}のバスが何時か、[調]{しら}べます。友だちが[来]{く}るかどうか、聞いてみます。",
-              "Check yours: every embedded question is in the plain form · no だ after nouns before か · かどうか only without a question word."
+              "Check yours. Every embedded question is in the plain form, with no だ after a noun before か. Use かどうか only when there is no question word."
             ],
             write:"…か、分かりません。…かどうか、…"
           },
@@ -4410,7 +4410,7 @@ ICA.addUnit({
         {
           h:"A model: reasons and a complaint",
           body:[
-            "**A model answer for Your turn 3.** あのカフェは[静]{しず}かだし、コーヒーもおいしいし、よく[行]{い}きます。 この[町]{まち}は[海]{うみ}が[近]{ちか}いし、[人]{ひと}も[親切]{しんせつ}だし、[住]{す}みやすいです。 毎日[練習]{れんしゅう}しているのに、[漢字]{かんじ}がなかなか[覚]{おぼ}えられません。 Check yours: だ before し after nouns and な-adjectives · な before のに · nothing after のに is a request or an invitation."
+            "**A model answer for Your turn 3.** あのカフェは[静]{しず}かだし、コーヒーもおいしいし、よく[行]{い}きます。 この[町]{まち}は[海]{うみ}が[近]{ちか}いし、[人]{ひと}も[親切]{しんせつ}だし、[住]{す}みやすいです。 毎日[練習]{れんしゅう}しているのに、[漢字]{かんじ}がなかなか[覚]{おぼ}えられません。 Check yours. Nouns and な-adjectives take だ before し and な before のに. Nothing after のに is a request or an invitation."
           ]
         },
         {
@@ -4469,7 +4469,7 @@ ICA.addUnit({
           say:"歩きながら電話しないでください。",
           q:"Listen. What is the speaker asking you not to do?",
           options:[
-            {t:"Talk on the phone while walking", ok:true, why:"[歩]{ある}きながら is “while walking”, and [電話]{でんわ}しないでください is “please don’t phone”."},
+            {t:"Talk on the phone while walking", ok:true, why:"[歩]{ある}きながら is “while walking”, and [電話]{でんわ}しないでください is “please don’t make phone calls”."},
             {t:"Walk anywhere today", why:"The request is about the phone call. [歩]{ある}きながら is just the background action."},
             {t:"Walk away during a phone call", why:"ながら puts walking in the background and the phone call as the main action."},
             {t:"Call while sitting down", why:"You heard [歩]{ある}き, walk."}
@@ -4587,7 +4587,7 @@ ICA.addUnit({
               "Write three sentences about things you do at the same time: on the way to work, while cooking, while studying.",
               "Write one sentence about two people with 間 instead of ながら.",
               "Model: [音楽]{おんがく}を聞きながら[掃除]{そうじ}します。[私]{わたし}が[料理]{りょうり}している間、[妹]{いもうと}は[宿題]{しゅくだい}をしています。",
-              "Check yours: one person does both actions · the main action is the last verb · ながら follows the ます stem."
+              "Check yours. One person does both actions. The main action is the last verb, and ながら follows the ます stem."
             ],
             write:"1 …ながら… 2 … 3 … 間: …"
           },
@@ -4597,7 +4597,7 @@ ICA.addUnit({
               "Write two sentences with ～のに about real small frustrations: something that should have worked but didn’t.",
               "Write two sentences with ～し、～し giving reasons for a choice: a café you like, a place you’d live, a hobby.",
               "Model: [早]{はや}く[寝]{ね}たのに、[朝]{あさ}[起]{お}きられませんでした。この[公園]{こうえん}は[広]{ひろ}いし、きれいだし、よく[来]{き}ます。",
-              "Check yours: な before のに and だ before し, for nouns and な-adjectives · no request or invitation after のに."
+              "Check yours. Nouns and な-adjectives take な before のに and だ before し. No request or invitation follows のに."
             ],
             write:"のに 1… 2… し 1… 2…"
           }
@@ -4814,7 +4814,7 @@ ICA.addUnit({
         {
           h:"You have finished the N4 grammar",
           body:[
-            "**A model answer for Your turn 3.** はじめまして。ゴー・ハイ・イエンと[申]{もう}します。ベトナムから[参]{まい}りました。どうぞよろしくお[願]{ねが}いいたします。 先生は[何時]{なんじ}ごろ[研究室]{けんきゅうしつ}にいらっしゃいますか。 Check yours: humble verbs ([申]{もう}す, [参]{まい}る, いたす) only for yourself · respectful verbs (いらっしゃる, [召]{め}し[上]{あ}がる) only for them · ます-forms of いらっしゃる and なさる use い.",
+            "**A model answer for Your turn 3.** はじめまして。ゴー・ハイ・イエンと[申]{もう}します。ベトナムから[参]{まい}りました。どうぞよろしくお[願]{ねが}いいたします。 先生は[何時]{なんじ}ごろ[研究室]{けんきゅうしつ}にいらっしゃいますか。 Check yours. Use humble verbs ([申]{もう}す, [参]{まい}る, いたす) only for yourself, and respectful verbs (いらっしゃる, [召]{め}し[上]{あ}がる) only for the other person. The ます-forms of いらっしゃる and なさる use い.",
             "That completes the N4 grammar in this track: the passive and the causative, how you know things, verb pairs and ～てある, degree, ease and wishes, direction and indirect questions, and now the basics of keigo. Unit 8 turns to N4 kanji and reading, where all of these patterns appear again in real texts.",
             "The forms in this unit use many N4 kanji, so daily review pays off. Forgetting and relearning is normal; short, spaced sessions fix it.",
             {lab:"kl-n4", t:"Practice: the N4 kanji, many of which appear in this unit’s verbs"},
@@ -6005,7 +6005,7 @@ ICA.addUnit({
           why:"[騒]{さわ}がれて is the suffering passive of [騒]{さわ}ぐ: the noise affected her."
         },
         {
-          t:"She was noisy until late and her neighbors couldn’t sleep.",
+          t:"She was noisy until late, and so her neighbors couldn’t sleep.",
           why:"The passive puts Cheska on the receiving end; [隣]{となり}の人に marks the people who made the noise."
         },
         {t:"Her neighbors told her to be quiet.", why:"That would be [注意]{ちゅうい}されました or [言]{い}われました. [騒]{さわ}ぐ means “make a noise”."},
@@ -6496,7 +6496,7 @@ ICA.addUnit({
           ok:true,
           why:"To an outsider, the owner of your own shop is on your side (ウチ): no さん, and a humble form (おります)."
         },
-        {t:"[浜田]{はまだ}さんはいらっしゃいません。", why:"Respectful verbs and さん for your own side are for family and friends, not for an outside caller."},
+        {t:"[浜田]{はまだ}さんはいらっしゃいません。", why:"To an outside caller, you don’t raise your own side, so leave out both さん and the respectful verb."},
         {t:"[浜田]{はまだ}さんはおりません。", why:"The verb is humble, but さん still raises your own side in front of an outsider."},
         {t:"[浜田]{はまだ}さんは[出]{で}かけていらっしゃいます。", why:"This uses さん and a respectful verb for your own side when speaking to an outsider."}
       ]

@@ -508,7 +508,7 @@ ICA.addUnit({
           body:[
             "Write two sentences about the essay 「[一人]{ひとり}の時間」 in Japanese.",
             {ol:["The writer’s concession: a sentence that begins with もちろん.", "The writer’s point: a sentence that begins with 大切なのは."]},
-            "Check yours: the concession admits a good side of eating with colleagues · the point is about choosing, not about which is better · the endings are in the plain style (だ, のだ), like the essay.",
+            "Check yours. The concession admits a good side of eating with colleagues. The point is about choosing, not about which is better. The endings are in the plain style (だ, のだ), like the essay.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -713,7 +713,7 @@ ICA.addUnit({
               "Write a common view, your experience, a concession with もちろん or たしかに, then しかし and your point with 大切なのは… or 〜のではないだろうか.",
               "Count the characters, and check that your point is in the last sentence.",
               "Model (about 200 characters): [最近]{さいきん}、紙の本を読む人が[減]{へ}っていると言われている。私も、スマホで読むことが多い。たしかに、スマホは[軽]{かる}くて[便利]{べんり}だ。いつでもどこでも読める。しかし、紙の本には、ページをめくる楽しさや、どこまで読んだかが手で分かるよさがある。大切なのは、どちらがいいかを[決]{き}めることではなく、読む時間を毎日持つことではないだろうか。",
-              "Check yours: a reported view first (〜と言われている or 〜そうだ) · a concession with たしかに or もちろん · しかし before your turn · your point in the last sentence · plain style (だ, である) throughout."
+              "Check yours. Start with a reported view (〜と言われている or 〜そうだ). Make a concession with たしかに or もちろん, and put しかし before your own turn. Give your point in the last sentence, and use the plain style (だ, である) throughout."
             ],
             write:"[最近]{さいきん}、… しかし、… もちろん、… 大切なのは、…"
           }
@@ -868,7 +868,7 @@ ICA.addUnit({
           body:[
             "Write a short notice of your own, of four or five lines, for an event you could run: a language exchange, a cleanup, a movie night.",
             "Include: the name of the event, the date and time, the fee, how many people can come, and one note with ※.",
-            "Check yours: dates and times in the 7月20日（土）・10:00～12:00 style · fee with [参加費]{さんかひ} or [無料]{むりょう} · [定員]{ていいん} and 名 for people · one note word from this lesson (のみ, [要]{よう}[予約]{よやく}, [雨天]{うてん}中止…).",
+            "Check yours. Write dates and times in the 7月20日（土）・10:00～12:00 style. Show the fee with [参加費]{さんかひ} or [無料]{むりょう}, and the number of people with [定員]{ていいん} and 名. Use one note word from this lesson (のみ, [要]{よう}[予約]{よやく}, [雨天]{うてん}中止…).",
             "A model answer is at the start of the next part."
           ]
         },
@@ -1131,7 +1131,7 @@ ICA.addUnit({
           h:"Your turn 2",
           body:[
             "You are a new employee, and you **can’t** attend on 9 April because you have a hospital appointment. Write a short reply to Hiroyuki-san.",
-            "Check yours: the subject starts with Re: · お[疲]{つか}れさまです and your name · thanks for the message · a clear answer with an apology ([申]{もう}し[訳]{わけ}ありませんが) and a short reason · よろしくお[願]{ねが}いいたします.",
+            "Check yours. The subject starts with Re:. Begin with お[疲]{つか}れさまです and your name, and thank the sender for the message. Give a clear answer with an apology ([申]{もう}し[訳]{わけ}ありませんが) and a short reason. End with よろしくお[願]{ねが}いいたします.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -1372,7 +1372,7 @@ ICA.addUnit({
               "Find a short Japanese work email in a textbook or a course (or write the one you would send to a colleague to move a meeting).",
               "Find, or write, the request, the deadline and any change, in the order of the email shape in this lesson.",
               "Model: [件名]{けんめい}：[会議]{かいぎ}の時間について　[佐藤]{さとう}さん　お[疲]{つか}れさまです。グエンです。[明日]{あした}の[会議]{かいぎ}ですが、14時からに[変更]{へんこう}していただけますでしょうか。お[手数]{てすう}ですが、ご[確認]{かくにん}をお[願]{ねが}いいたします。",
-              "Check yours: subject with 〜について · greeting and name · one clear request · a date with までに if there is a deadline · よろしくお[願]{ねが}いいたします."
+              "Check yours. Write a subject with 〜について, a greeting and your name. Make one clear request, with a date and までに if there is a deadline. End with よろしくお[願]{ねが}いいたします."
             ],
             write:"[件名]{けんめい}：… お[疲]{つか}れさまです。… よろしくお[願]{ねが}いいたします。"
           },
@@ -1774,7 +1774,7 @@ ICA.addUnit({
           h:"Your turn 1",
           body:[
             "Write the main point of Transcript 3 in one Japanese sentence that begins with この人が[一番]{いちばん}言いたいのは.",
-            "Check yours: the point is the speaker’s present view, not the old habit · it ends with 〜ことだ or 〜ということだ.",
+            "Check yours. The point is the speaker’s present view, not the old habit. It ends with 〜ことだ or 〜ということだ.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -2159,7 +2159,7 @@ ICA.addUnit({
           body:[
             "In [即時]{そくじ}[応答]{おうとう} (quick response) items, this is exactly what is tested: does the reply fit what the speaker really means? To 「それはちょっと……。」 a natural reply is 「そうですか。じゃあ、また今度。」, not a cheerful 「よかったです。」",
             {
-              warn:"These are tendencies, not codes. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a polite question such as 「[無理]{むり}しなくていいですよ。」 lets the other person answer clearly."
+              warn:"These are tendencies, not codes. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a kind line such as 「[無理]{むり}しなくていいですよ。」 (“You don’t have to push yourself.”) makes it easy for the other person to say no clearly."
             }
           ]
         },
@@ -2790,7 +2790,7 @@ ICA.addUnit({
           body:[
             "Rewrite this English message so that a tool can translate it safely. Then write your own Japanese version, polite, for your landlord, Mr. Satō.",
             {ex:"So sorry, the heater’s acting up again, any chance someone could take a look sometime this week?", label:"The message"},
-            "Check yours: two or three short sentences · a clear subject · no idioms (“acting up”, “any chance”) · です・ます with a polite request (〜ていただけませんか).",
+            "Check yours. Write two or three short sentences with a clear subject. Use no idioms (“acting up”, “any chance”). Use です・ます with a polite request (〜ていただけませんか).",
             "A model answer is at the start of the next part."
           ]
         },
@@ -3722,7 +3722,7 @@ ICA.addUnit({
           h:"Your turn 2",
           body:[
             "Write your own plan in Japanese, in three or four sentences: what you will do every day, and what twice or once a week.",
-            "Check yours: 毎日, 週に二[回]{かい}, 週に一[回]{かい} for frequency · 〜ようにする for a habit you will keep (Unit 9, Lesson 2) · plain or です・ます, but the same style all through.",
+            "Check yours. Use 毎日, 週に二[回]{かい} and 週に一[回]{かい} for frequency, and 〜ようにする for a habit you will keep (Unit 9, Lesson 2). Use plain or です・ます style, but keep the same style all through.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -3768,7 +3768,7 @@ ICA.addUnit({
           h:"Your turn 3",
           body:[
             "Write five sentences in Japanese about things you can do now that you couldn’t do when you started, with 〜ようになった or 〜ことができる.",
-            "Check yours: the potential form or the dictionary form before ようになった (読めるようになった, 話すようになった) · ことができる after the dictionary form · past or present matches your meaning.",
+            "Check yours. Use the potential form or the dictionary form before ようになった (読めるようになった, 話すようになった), and the dictionary form before ことができる. The past or present matches your meaning.",
             "A model answer is at the start of the next part."
           ]
         },
@@ -4015,7 +4015,7 @@ ICA.addUnit({
       id:"e3u12-cp04",
       lesson:"e3u12-l2",
       level:1,
-      q:"An advert for an apartment says 「ペット[不可]{ふか}」. What does it tell you?",
+      q:"An ad for an apartment says 「ペット[不可]{ふか}」. What does it tell you?",
       options:[
         {t:"Pets are welcome in the apartment", why:"That would be ペット[可]{か}. 不 makes the opposite: [不可]{ふか} means “not allowed”."},
         {t:"Pets need a booking first", why:"A booking would be [要予約]{ようよやく}. [不可]{ふか} says something is not allowed."},
@@ -5315,7 +5315,7 @@ ICA.addUnit({
           why:"“Hirakawa” is the right reading here. The problem is the gender the app added."
         },
         {t:"から means “to”, so Aoi was the one called", why:"から marks where the call came from: Hirakawa-san called."},
-        {t:"電話がありました means “there is a phone”", why:"電話がありました means a call came: someone phoned."}
+        {t:"電話がありました means “there is a phone”", why:"電話がありました means a call came: someone called."}
       ]
     },
     {

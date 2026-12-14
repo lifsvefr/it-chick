@@ -67,7 +67,7 @@ ICA.addUnit({
       ]},
       "Speakers also signal what matters **less**. Asides (“By the way…”, “I won’t go into detail, but…”) and jokes can usually be noted briefly or skipped. A good habit: when you hear an aside, write “(aside)” and wait for “Anyway…” or “Going back to…”.",
       {fig:'<svg viewBox="0 0 340 430"><defs><marker id="e1u4a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">A lecture’s spoken roadmap</text><rect class="d-lup" x="20" y="32" width="300" height="50" rx="6" stroke-width="2"/><text x="170" y="52" text-anchor="middle">Preview</text><text class="s" x="170" y="70" text-anchor="middle">“Today I’ll look at three causes…”</text><path class="d-ink" d="M170,82 L170,100" stroke-width="2" marker-end="url(#e1u4a1)"/><rect class="d-sage" x="20" y="102" width="300" height="50" rx="6" stroke-width="2"/><text x="170" y="122" text-anchor="middle">Sections</text><text class="s" x="170" y="140" text-anchor="middle">“First…” · “Moving on to…”</text><path class="d-ink" d="M170,152 L170,170" stroke-width="2" marker-end="url(#e1u4a1)"/><rect class="d-soft" x="60" y="172" width="220" height="50" rx="6" stroke-width="2" stroke-dasharray="5 4"/><text x="170" y="192" text-anchor="middle">Aside: less central</text><text class="s" x="170" y="210" text-anchor="middle">“By the way…”</text><path class="d-ink" d="M170,222 L170,240" stroke-width="2" marker-end="url(#e1u4a1)"/><rect class="d-sage" x="20" y="242" width="300" height="50" rx="6" stroke-width="2"/><text x="170" y="262" text-anchor="middle">Back to the main line</text><text class="s" x="170" y="280" text-anchor="middle">“Anyway, going back to…”</text><path class="d-ink" d="M170,292 L170,310" stroke-width="2" marker-end="url(#e1u4a1)"/><rect class="d-gold" x="20" y="312" width="300" height="50" rx="6" stroke-width="2"/><text x="170" y="332" text-anchor="middle">Emphasis: note it!</text><text class="s" x="170" y="350" text-anchor="middle">“The key point here is…”</text><path class="d-ink" d="M170,362 L170,380" stroke-width="2" marker-end="url(#e1u4a1)"/><rect class="d-rose" x="20" y="382" width="300" height="44" rx="6" stroke-width="2"/><text x="170" y="400" text-anchor="middle">Summary</text><text class="s" x="170" y="417" text-anchor="middle">“To sum up…” · “Next week…”</text></svg>', alt:"A vertical flow of six boxes joined by arrows. Preview: Today I’ll look at three causes. Sections: First; Moving on to. A narrower dashed box, Aside, less central: By the way. Back to the main line: Anyway, going back to. Emphasis, note it: The key point here is. Summary: To sum up; Next week.", cap:"Signposts mark the route. The dashed box is a side road: note it briefly, then wait for the return."},
-      {listen:"e1u4-l1-a1", ex:"Prof. Ōnishi teaches disaster governance at a university in Japan. In her lecture on cities and heat, you hear: “OK. So, we’ve seen what urban heat islands are. Now, why do they matter? Well, the key point is health…”\n• “OK. So” → a new section is starting.\n• “we’ve seen…” → a one-line recap of the last section.\n• “Now, why do they matter? Well…” → a question the lecturer will answer: the section’s topic.\n• “the key point is” → emphasis: write “health” and mark it with a star.", label:"Worked example"}
+      {listen:"e1u4-l1-a1", ex:"Prof. Ōnishi teaches disaster governance at a university in Japan. In her lecture on cities and heat, you hear: “OK. So, we’ve seen what urban heat islands are. Now, why do they matter? Well, the key point is health…”\n• “OK. So” tells you that a new section is starting.\n• “we’ve seen…” gives a one-line recap of the last section.\n• “Now, why do they matter? Well…” is a question the lecturer will answer. It is the section’s topic.\n• “the key point is” marks emphasis: write “health” and mark it with a star.", label:"Worked example"}
     ]},
     {h:"Predict, before and during", body:[
       "Listening is much easier when you roughly know what’s coming, because your brain matches the sounds to words it already expects. You can prepare for that.",
@@ -396,7 +396,7 @@ ICA.addUnit({
         ["Stay the same","remain stable, level off","a plateau"],
         ["Reach the top","peak (at)","a peak"]
       ]},
-      "Describe the size and speed of change with an **adverb** after a verb or an **adjective** before a noun: “rose **sharply**” = “a **sharp** rise”. Other pairs: steadily/steady, slightly/slight, gradually/gradual, dramatically/dramatic.",
+      "Describe the size and speed of change with an **adverb** after a verb or an **adjective** before a noun: “rose **sharply**” = “a **sharp** rise”. Other pairs work the same way: steadily and steady, slightly and slight, gradually and gradual, dramatically and dramatic.",
       {h:"Four points that often go wrong"},
       {list:[
         "**rise or raise?** “Rise” has no object: “Prices **rose**.” “Raise” needs one: “The council **raised** prices.” The forms are rise–rose–risen and raise–raised–raised. (Fall works like rise. Some other trend verbs, such as increase, decrease, grow and drop, can also take an object: “The council **increased** fees.”)",
@@ -488,7 +488,7 @@ ICA.addUnit({
    apply:{intro:"These tasks need only paper or a notes app; a phone voice recorder helps with the second.", tasks:[
     {t:"Rewrite a written paragraph for speaking", how:["Take one paragraph from something you have written, or from an article you read.","Rewrite it to be spoken: one idea per sentence, subject and verb early, key terms repeated, numbers rounded.","Read both versions aloud. Which is easier to follow?"], write:"Original paragraph… Spoken version… What I changed…"},
     {t:"Script the signposts for a three-minute talk", how:["Choose a topic you know well.","Write only the signposts: opening, topic and why it matters, outline, transitions between two or three parts, conclusion, invitation to ask questions.","Give the talk aloud from those signposts and record it privately. Listen back: is the structure easy to hear?"], write:"My signposts, in order… What I noticed when I listened back…"},
-    {t:"Describe a chart aloud", how:["Find a chart in a news article, a report or a textbook.","Write three or four sentences describing it: what it shows, the main trend, one exact figure, and the size of a change.","Check rise/raise, from/to/by and percent versus percentage points."], write:"Chart and source… My description… Language points I checked…"},
+    {t:"Describe a chart aloud", how:["Find a chart in a news article, a report or a textbook.","Write three or four sentences describing it: what it shows, the main trend, one exact figure, and the size of a change.","Check your use of rise and raise; of from, to and by; and of percent versus percentage points."], write:"Chart and source… My description… Language points I checked…"},
     {t:"Prepare for questions", how:["List five questions an audience might ask about your topic.","Write the first sentence of each answer, using a phrase from this lesson.","Write one phrase you will use if you don’t know the answer."], write:"Questions and my first sentences… My “I don’t know” phrase…"}
    ], proof:"A paragraph rewritten for speaking. A signpost script you have recorded and checked. A short chart description. Prepared openings for five questions."},
    read:[
@@ -538,7 +538,7 @@ ICA.addUnit({
       "In many varieties, unstressed vowels weaken to a short, relaxed sound called schwa (/ə/, the first sound in “about”). Some varieties, including the English of many speakers in Nigeria, India and Singapore, reduce vowels less and give syllables more even length. That is a difference between varieties, not an error.",
       {h:"Patterns that help"},
       {list:[
-        "**Word families often move the stress**: PHOtograph, phoTOgrapher, photoGRAPHic · eCONomy, ecoNOMic · ANalyse, aNALysis, anaLYTical.",
+        "**Word families often move the stress**: PHOtograph, phoTOgrapher, photoGRAPHic · eCONomy, ecoNOMic · ANalyze, aNALysis, anaLYTical.",
         "**Before some endings**, the stress usually falls on the syllable just before the ending: **-tion/-sion** (inforMAtion, deCIsion), **-ic/-ics** (scienTIFic, ecoNOMic, staTIStics), **-ity** (uniVERsity, aBILity). There are exceptions, such as ARabic, POLitics and, in UK English, TELevision.",
         "**Two-syllable noun–verb pairs** often stress the first syllable in the noun and the second in the verb: a REcord / to reCORD, a PREsent / to preSENT, an INcrease / to inCREASE. Not all pairs change: a rePLY / to rePLY, a COMment / to COMment."
       ]},
@@ -607,7 +607,7 @@ ICA.addUnit({
     {id:"e1u4-l4-x4", type:"match", q:"Match each word to its stress pattern, as given in learner dictionaries (capitals = stressed syllable).", pairs:[
       ["economy","eCONomy","Stress on the second syllable: e-CON-o-my."],
       ["economic","ecoNOMic","Words ending in -ic usually stress the syllable just before the ending."],
-      ["analysis","aNALysis","Stress on the second syllable, unlike “analyse” (ANalyse)."],
+      ["analysis","aNALysis","Stress on the second syllable, unlike “analyze” (ANalyze)."],
       ["university","uniVERsity","Words ending in -ity usually stress the syllable just before the ending."],
       ["information","inforMAtion","Words ending in -tion usually stress the syllable just before the ending."]
     ]},
@@ -994,8 +994,8 @@ ICA.addUnit({
       {h:"Describing change"},
       {list:[
         "Trend verbs used with no object: rise, increase, grow, fall, decrease, decline, level off, peak (rise and fall never take an object; increase, decrease and grow can). Nouns: a rise, an increase, a fall, a decline, a peak.",
-        "Adverb after a verb, adjective before a noun: rose sharply / a sharp rise.",
-        "from… to… gives start and end; by gives the size of the change; a rise of 500.",
+        "Use an adverb after a verb and an adjective before a noun: *rose sharply* and *a sharp rise*.",
+        "*From … to …* gives the start and the end, and *by* gives the size of the change. With a noun, use *of*: *a rise of 500*.",
         "Percentage points are the difference between two rates; percent change is relative to the start."
       ]},
       "Write for the ear: one idea per sentence, subject and verb early, key terms repeated rather than replaced by synonyms, and numbers rounded aloud with exact figures on the slide.",
@@ -1010,7 +1010,7 @@ ICA.addUnit({
       "**“Data” agreement.** Both “the data show” and “the data shows” occur in academic English; many style guides and fields prefer the plural. Consistency matters more than the choice.",
       "**Q&A strategies.** Clarifying questions avoid answering the wrong question and buy processing time; formulaic time-buyers (“That’s an interesting point…”) are used by all speakers. Honest uncertainty, with an offer to follow up, protects credibility better than a confident guess. Deferring long or off-topic questions to after the session is acceptable when done politely.",
       "**Openings.** Apologizing for one’s English is common among speakers of English as an additional language but rarely helps; it frames the talk around deficiency. Brief self-correction during the talk is normal in every language.",
-      "**Numbers.** Pairs like fifteen/fifty are easily confused in noisy rooms; show numbers on slides or spell them out (“one-five”)."
+      "**Numbers.** Pairs like fifteen and fifty are easily confused in noisy rooms; show numbers on slides or spell them out (“one-five”)."
      ]
     },
     related:["research-presentations","presenting-skills","presentation-planning","pronunciation-intelligibility","seminar-discussion"],
@@ -1111,7 +1111,7 @@ ICA.addUnit({
     summary:"English as a lingua franca, Kachru’s three circles and their critiques, and why the “native speaker” is not the goal for academic English.",
     levels:{
      starter:[
-      "English is like a big family of related recipes. Indian, Nigerian, Singapore, Australian, American and British English, and many more, are all versions of the same dish, each with its own local flavour. None is the one “correct” recipe. These varieties are called [[world-englishes|World Englishes]].",
+      "English is like a big family of related recipes. Indian, Nigerian, Singapore, Australian, American and British English, and many more, are all versions of the same dish, each with its own local flavor. None is the one “correct” recipe. These varieties are called [[world-englishes|World Englishes]].",
       "Most English conversations at international universities are between people who don’t share a first language: a student from Brazil and one from Korea, for example. That is [[english-as-a-lingua-franca|English as a lingua franca]] (ELF).",
       "Good ELF users adjust to each other: they check understanding, rephrase, avoid local idioms and slow down for names and numbers. First-language speakers of English need these skills too.",
       {key:"The goal is to communicate clearly with anyone, not to sound like someone from a particular country."}

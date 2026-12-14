@@ -49,7 +49,7 @@ ICA.addUnit({
     /* 2 */
     {h:"Read first, then find the point", body:[
       "Most weak summaries start too early. The writer begins to write while still reading, and copies the first few sentences in a shorter form. The result follows the source line by line and often misses its point.",
-      "Read the whole text first, without writing. Then ask one question: **what is the writer’s main point?** It may be in the first paragraph, in the last one, or nowhere in so many words. Then go through the text again and note the job of each part: the main claim, a reason, an example, a number, the other side, a warning. This is a [[reverse-outline|reverse outline]] of someone else’s text.",
+      "Read the whole text first, without writing. Then ask one question: **what is the writer’s main point?** It may be in the first paragraph or in the last one, or the writer may never state it in one sentence. Then go through the text again and note the job of each part: the main claim, a reason, an example, a number, the other side, a warning. This is a [[reverse-outline|reverse outline]] of someone else’s text.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="w9a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="50" y="6" width="240" height="44" rx="8" stroke-width="2"/><text x="170" y="26" text-anchor="middle" font-weight="bold">1. Read it all once</text><text class="s" x="170" y="42" text-anchor="middle">no notes yet</text><path class="d-ink" d="M170 50 V64" stroke-width="2" marker-end="url(#w9a1)"/><rect class="d-lup" x="50" y="68" width="240" height="44" rx="8" stroke-width="2"/><text x="170" y="88" text-anchor="middle" font-weight="bold">2. Find the point</text><text class="s" x="170" y="104" text-anchor="middle">what is the writer saying?</text><path class="d-ink" d="M170 112 V126" stroke-width="2" marker-end="url(#w9a1)"/><rect class="d-panel" x="50" y="130" width="240" height="44" rx="8" stroke-width="2"/><text x="170" y="150" text-anchor="middle" font-weight="bold">3. Note each part’s job</text><text class="s" x="170" y="166" text-anchor="middle">one short line per paragraph</text><path class="d-ink" d="M170 174 V188" stroke-width="2" marker-end="url(#w9a1)"/><rect class="d-panel" x="50" y="192" width="240" height="44" rx="8" stroke-width="2"/><text x="170" y="212" text-anchor="middle" font-weight="bold">4. Write from your notes</text><text class="s" x="170" y="228" text-anchor="middle">with the source closed</text><path class="d-ink" d="M170 236 V250" stroke-width="2" marker-end="url(#w9a1)"/><rect class="d-sage" x="50" y="254" width="240" height="40" rx="8" stroke-width="2"/><text x="170" y="279" text-anchor="middle" font-weight="bold">5. Check it against the source</text></svg>', alt:"Five boxes in a column, joined by arrows. 1. Read it all once, no notes yet. 2. Find the point: what is the writer saying? 3. Note each part’s job, one short line per paragraph. 4. Write from your notes, with the source closed. 5. Check it against the source.", cap:"From a source to a fair summary."},
       "Step 4 matters more than it looks. When the source is open in front of you, its sentences pull your sentences toward them. With the source closed, you write what you understood, in your own words. Then you open it again for step 5 and check."
     ]},
@@ -58,8 +58,8 @@ ICA.addUnit({
       "The shortest summary is one sentence. It is useful on its own, as the line you write when you share an article or a report. It is also the first sentence of a longer summary.",
       "A good one-sentence summary names the source and gives its **point**, not only its topic. If the source has an important “but” or “so,” the sentence keeps it.",
       {ex:"The town of Marlow replaced its old streetlights with LED lights last year. The town says its power bill for street lighting fell by about half. Some residents on Hill Road say the new lights are too bright at night, and the town is testing a dimmer setting.", label:"The source (a short news item)"},
-      {table:[["Summary sentence","The problem"],["This article is about streetlights in Marlow.","Only the topic. What happened?"],["The new lights cut the power bill by half.","One detail. It drops the complaints, and “about half” became “half.”"],["Marlow’s new LED streetlights cut its street-lighting bill by about half, the town says, but some residents find them too bright, and a dimmer setting is being tested.","None: the point, the source of the claim and the important “but”"]]},
-      {tip:"A test: could someone act on your sentence or repeat it correctly to a third person? If they would need to ask “so what happened?” you have written the topic, not the point."}
+      {table:[["Summary sentence","The problem"],["This article is about streetlights in Marlow.","It gives only the topic. What happened?"],["The new lights cut the power bill by half.","It gives one detail. It drops the complaints, and “about half” became “half.”"],["Marlow’s new LED streetlights cut its street-lighting bill by about half, the town says, but some residents find them too bright, and a dimmer setting is being tested.","None. It gives the point, the source of the claim and the important “but.”"]]},
+      {tip:"Test your sentence: could someone act on it or repeat it correctly to a third person? If they would need to ask “so what happened?” you have written the topic, not the point."}
     ]},
     /* 4 */
     {h:"One sentence about a trial", body:[
@@ -124,7 +124,7 @@ ICA.addUnit({
     ]},
     /* 13 */
     {h:"Check Your turn 3", body:[
-      {ex:"Port Ellis’s bike-share had a busy first year, with about 210,000 trips, but also complaints, says the city transport office’s first-year report. The city calls the program a success. Riders used it most around the train station and the university, and a quarter of 1,200 riders surveyed chose a bike over a car at least weekly. Some Harbor Street shop owners say the stations cost their customers parking spaces, and east-side riders often found no bike for the ride back up the hill. Fares paid about 40% of the $1.1 million cost. In March, the council decides whether to add 20 stations.", label:"A model (102 words)"},
+      {ex:"Port Ellis’s bike-share had a busy first year, with about 210,000 trips, but also complaints, says the city transport office’s first-year report. The city calls the program a success. Riders used it most around the train station and the university, and a quarter of 1,200 riders surveyed said they used a bike instead of a car at least once a week. Some Harbor Street shop owners say the stations cost their customers parking spaces, and east-side riders often found no bike for the ride back up the hill. Fares paid about 40% of the $1.1 million cost. In March, the council decides whether to add 20 stations.", label:"A model (107 words)"},
       {list:["**The first sentence gives the point** (a busy first year, with problems) and names the report.","**“The city calls the program a success”** keeps the claim as the city’s view.","**“A quarter of 1,200 riders surveyed”** says who was counted. “A quarter of residents” would be wrong.","**The sentences are new,** not the report’s sentences with words swapped.","**Both problems are there,** in about the same space the source gave them.","**The decision in March** is at the end, because it is what a reader can still influence. If your summary is different, check it against the rubric."]}
     ]},
     /* 14 */
@@ -139,7 +139,7 @@ ICA.addUnit({
       {t:"A quotation", why:"A quotation uses the source’s exact words in quotation marks."},
       {t:"A paraphrase", why:"A paraphrase restates one passage at about the same length. Four sentences for three pages is much shorter."},
       {t:"A review", why:"A review gives an opinion about the article. Kemal reported its ideas."},
-      {t:"A summary", ok:true, why:"Main ideas only, in his own words, much shorter, with credit."}]},
+      {t:"A summary", ok:true, why:"It gives only the main ideas, in his own words, with credit, and it is much shorter than the source."}]},
     {id:"w1u9-l1-x2", after:2, type:"order", q:"Put the steps for writing a summary in the order the lesson showed.", items:[
       {t:"Read the whole text once, without notes", why:"First you see the whole text, so you don’t copy its opening."},
       {t:"Decide what the writer’s main point is", why:"The point guides everything you keep."},
@@ -148,20 +148,20 @@ ICA.addUnit({
       {t:"Check your summary against the source", why:"Last, you open the source again to check meaning, balance and numbers."}]},
     {id:"w1u9-l1-x3", after:3, type:"mcq", q:"Source: “The museum will close its east wing for six months from June for roof repairs. The main galleries stay open, and entry will be free during the work.” Which one-sentence summary gives the point?", options:[
       {t:"The museum has a roof that needs repairs.", why:"This is background. It doesn’t say what changes for visitors."},
-      {t:"This news item is about the museum’s east wing.", why:"Only the topic."},
-      {t:"The museum will be closed for six months from June, while the roof of the building is repaired by builders.", why:"Wrong: only the east wing closes, and the main galleries stay open."},
-      {t:"From June, the museum’s east wing closes for six months, but the main galleries stay open and entry is free.", ok:true, why:"What, when, the important “but,” and what it means for visitors."}]},
+      {t:"This news item is about the museum’s east wing.", why:"It gives only the topic."},
+      {t:"The museum will be closed for six months from June, while the roof of the building is repaired by builders.", why:"This is wrong: only the east wing closes, and the main galleries stay open."},
+      {t:"From June, the museum’s east wing closes for six months, but the main galleries stay open and entry is free.", ok:true, why:"It says what happens and when, keeps the important “but,” and says what it means for visitors."}]},
     {id:"w1u9-l1-x4", after:7, type:"match", q:"Match each unfair summary with the check it fails.", pairs:[
       ["“The diet causes weight loss” (the source: “may help some people lose weight”)","Hedges","The caution “may” and “some” was dropped."],
       ["“Residents support the plan” (the source: residents were split, 52% for and 48% against)","Balance","A near-even split became one side."],
       ["“Half of all drivers speed” (the source: half of 80 drivers observed on one road)","Numbers","The summary doesn’t say what was counted."],
       ["“The plan, which is clearly a mistake, will start in May”","Your own opinion","“Clearly a mistake” is the summary writer’s view."]]},
     {id:"w1u9-l1-x5", after:7, type:"spot", q:"The source says: “The company says the new app is faster. In our test of 20 tasks, it was faster on 12 and slower on 8. It may improve after updates.” Tap the parts of this summary that are unfair.", ask:"unfair", parts:[
-      {t:"The company says the new app is faster.", flag:false, why:"Fair: it says whose claim this is."},
+      {t:"The company says the new app is faster.", flag:false, why:"This is fair: it says whose claim this is."},
       " ",
-      {t:"In a test of 20 tasks, it was faster on 12 and slower on 8,", flag:false, why:"Exact numbers, with what they count."},
+      {t:"In a test of 20 tasks, it was faster on 12 and slower on 8,", flag:false, why:"It gives exact numbers, with what they count."},
       " ",
-      {t:"which proves it is a big step forward.", flag:true, why:"The summary writer’s judgment. 12 against 8 is a mixed result, and the source doesn’t call it a big step."},
+      {t:"which proves it is a big step forward.", flag:true, why:"This is the summary writer’s judgment. 12 against 8 is a mixed result, and the source doesn’t call it a big step."},
       " ",
       {t:"Updates will make it even better.", flag:true, why:"The source says it “may improve.” The hedge is gone."}]},
     {id:"w1u9-l1-x6", after:7, type:"mcq", q:"Source: “Early results suggest that the tutoring program may raise reading scores, but the sample was small.” Which summary keeps the meaning?", options:[
@@ -170,16 +170,16 @@ ICA.addUnit({
       {t:"The tutoring program does not work, because the sample in the early study was too small.", why:"A small sample makes a result less certain. It doesn’t show that the program fails."},
       {t:"Reading scores rose a lot after tutoring.", why:"“A lot” is not in the source, and the hedges are gone."}]},
     {id:"w1u9-l1-x7", after:10, type:"mcq", q:"Source: “Rising rents are pushing many young families out of the city center.” Which version is patchwriting?", options:[
-      {t:"Many young families are leaving downtown because rents keep going up, the report says.", why:"New words and a new structure, with credit: a fair paraphrase."},
-      {t:"According to the report, many young families can no longer afford to live in the center.", why:"Own words, own structure and a signal phrase."},
+      {t:"Many young families are leaving downtown because rents keep going up, the report says.", why:"It uses new words and a new structure, with credit, so it is a fair paraphrase."},
+      {t:"According to the report, many young families can no longer afford to live in the center.", why:"It uses its own words, its own structure and a signal phrase."},
       {t:"Increasing rents are driving many young families out of the city center.", ok:true, why:"The source’s sentence shape is kept, with three words swapped. That is patchwriting."},
       {t:"The report says rising rents are “pushing many young families out.”", why:"The copied words are in quotation marks, with credit. That is a correct short quotation."}]},
     {id:"w1u9-l1-x8", after:11, type:"sort", q:"You are summarizing a long article about a city’s new recycling rules for a 100-word newsletter item. **Keep** each part, or **leave it out**?", buckets:["Keep","Leave out"], items:[
       {t:"What changes and from when", b:0, why:"This is the main point."},
-      {t:"A long story about one family’s first week of sorting", b:1, why:"An example. It helps the article, but a short summary can drop it."},
+      {t:"A long story about one family’s first week of sorting", b:1, why:"This is an example. It helps the article, but a short summary can drop it."},
       {t:"The city’s reason for the change", b:0, why:"A short reason helps readers understand the change."},
-      {t:"The fine for breaking the rules, which several residents criticized", b:0, why:"A key fact and the other side: both matter to readers."},
-      {t:"The history of recycling since the 1970s", b:1, why:"Background the reader doesn’t need for this news."},
+      {t:"The fine for breaking the rules, which several residents criticized", b:0, why:"It is a key fact, and it shows the other side. Both matter to readers."},
+      {t:"The history of recycling since the 1970s", b:1, why:"This is background that the reader doesn’t need for this news."},
       {t:"The same rule explained a second time in other words", b:1, why:"A repeat adds nothing to a summary."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
@@ -223,7 +223,7 @@ ICA.addUnit({
     ]},
     /* 3 */
     {h:"A full executive summary", body:[
-      "Here is the whole executive summary for the Riverside report. The board can read it in under a minute.",
+      "Here is the whole executive summary for the Riverside report. It is short enough for every board member to read before the meeting.",
       {ex:"Summary\n\nWe recommend keeping the Saturday youth program and moving it from the small hall to the gym, at an extra cost of about $1,200 a year. We need the board’s approval by June 1 to book the gym for the fall.\n\n• Attendance grew from 18 to 41 young people a week between January and April.\n• In a survey of 64 parents and young people, 55 rated the program good or very good. The most common complaint was the crowded hall.\n• The program costs $9,800 a year. Fees and a city grant cover about $7,500; the center pays the rest.\n\nThe full report gives the survey results, the costs and two other options we considered.", label:"An informative executive summary"},
       "Notice that the results support the recommendation: attendance grew and the hall is crowded, so the program needs the gym. The summary also says what was **not** chosen (“two other options”), so a reader knows that alternatives were looked at."
     ]},
@@ -232,7 +232,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Use paper or notes. Here is a descriptive summary of a report, and the key facts from inside the report. Rewrite the summary as an informative executive summary of three to five sentences.",
       {ex:"This report presents the results of the staff travel survey carried out in October. It describes how staff travel to work, discusses the problems they reported, and considers several options for the future. Recommendations are given in the final section.", label:"The descriptive summary"},
-      {list:["140 of 210 staff answered the survey.","45% drive to work alone; 30% take the bus.","The most common problem: the bus stop is a 15-minute walk from the main gate.","Recommended: ask the transit agency to move the stop closer, and start a car-share board.","The facilities manager must approve the plan by the end of the month."]},
+      {list:["140 of 210 staff answered the survey.","45% drive to work alone, and 30% take the bus.","The most common problem is that the bus stop is a 15-minute walk from the main gate.","The report recommends asking the transit agency to move the stop closer, and starting a car-share board.","The facilities manager must approve the plan by the end of the month."]},
       "A model is at the start of the next part."
     ]},
     /* 5 */
@@ -243,7 +243,7 @@ ICA.addUnit({
     /* 6 */
     {h:"A summary that stands on its own", body:[
       "Someone may read only the executive summary, or forward it without the report. So it must make sense alone.",
-      {list:["**Write it last.** You only know the findings when the report is done.","**Add nothing new.** Every fact in the summary is also in the report.","**No pointers:** no “see section 4” or “as Table 2 shows.” Give the fact itself.","**Spell out abbreviations** the reader may not know, or avoid them.","**Keep it short.** For a short report, one paragraph is enough. For a long one, many organizations ask for a page or less.","**Keep it fair.** The checks from lesson 1 apply: if the results were mixed, the summary says so."]},
+      {list:["**Write it last.** You only know the findings when the report is done.","**Add nothing new.** Every fact in the summary is also in the report.","**Don’t point elsewhere.** Don’t write “see section 4” or “as Table 2 shows.” Give the fact itself.","**Spell out abbreviations** the reader may not know, or avoid them.","**Keep it short.** For a short report, one paragraph is enough. For a long one, many organizations ask for a page or less.","**Keep it fair.** The checks from lesson 1 apply: if the results were mixed, the summary says so."]},
       {warn:"**A myth:** “A report should build up to its recommendation, so readers follow the reasoning first.” That suits a mystery story, not a report. Readers follow reasoning more easily when they know where it leads. Put the recommendation first, then the reasons."}
     ]},
     /* 7 */
@@ -252,7 +252,7 @@ ICA.addUnit({
       "Now write an executive summary in the lab. The report is about a library’s evening hours. It has long sentences and heavy nouns, but the facts inside it are clear.",
       {lab:"write", tool:"draft", task:"w1u9-l2-s2", start:"report-dense", words:[50,110], textLabel:"Your brief", t:"Your turn 2: an executive summary",
        prompt:"Write an executive summary of the library report for the library board, in 50 to 110 words. Put the decision the board must make first. Then give the results in plain words, including the problem with children’s programs. Add no new facts. Check your summary against the report, then delete the report.",
-       text:"**An executive summary.**\n\nThe lab opens a short report about an evening-hours pilot at a library branch. The readers are the members of the library board. They will read only your summary before their meeting.\n\n**Your job:** write an executive summary of 50 to 110 words above the report, so you can see the report while you write. Check your summary against it, and then delete the report.\n\nFirst, say what the board must decide, and what the project team recommends. Careful: the team does not say “keep the hours” or “stop them.” It recommends how the board should decide.\nThen give the main results in plain words.\nKeep the bad news as well as the good.\n\nThe report gives no numbers, so don’t add any. Add no facts that are not in the report.\n\nWhen you finish, open the Check tab: heavy nouns should be 0.",
+       text:"**An executive summary.**\n\nThe lab opens a short report about an evening-hours pilot at a library branch. The readers are the members of the library board. They will read only your summary before their meeting.\n\n**Your job:** write an executive summary of 50 to 110 words above the report, so you can see the report while you write. Check your summary against it, and then delete the report.\n\nFirst, say what the board must decide, and what the project team recommends. Be careful: the team does not say “keep the hours” or “stop them.” It recommends how the board should decide.\nThen give the main results in plain words.\nKeep the bad news as well as the good.\n\nThe report gives no numbers, so don’t add any. Add no facts that are not in the report.\n\nWhen you finish, open the Check tab: heavy nouns should be 0.",
        rubric:["My first sentence says what the board must decide","I included the project team’s recommendation","The results are in plain words, without heavy nouns","I kept the problem with children’s programs","I added no facts or numbers that are not in the report","My summary makes sense without the report"]},
       "A model is at the start of the next part."
     ]},
@@ -267,7 +267,7 @@ ICA.addUnit({
       "Online, people often write **TL;DR** (“too long; didn’t read”) before a short summary. It is common in posts and chats. In work email, many readers don’t know it, and some find it too casual. “Summary:” works everywhere. Both are a [[tldr-line|summary line]].",
       "When you add someone to a long thread, don’t forward it with “See below.” Write a few lines on top:",
       {list:["**what has been decided**","**what is still open**","**what you need from this person**, by when"]},
-      {ex:"Before: FYI, see the thread below.\n\nAfter: Summary: we’ve agreed to move the volunteer training to Saturday, March 9. The room isn’t booked yet. Yusuf, could you book the hall by Friday? Details are in the thread below.", label:"Adding someone to a thread"}
+      {ex:"Before: FYI, see the thread below.\n\nAfter: Summary: we’ve agreed to move the volunteer training to Saturday, March 13. The room isn’t booked yet. Yusuf, could you book the hall by Friday? Details are in the thread below.", label:"Adding someone to a thread"}
     ]},
     /* 10 */
     {h:"Bring someone in", body:[
@@ -283,7 +283,7 @@ ICA.addUnit({
     ]},
     /* 12 */
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A summary that only says what the report covers","Say what it found and what it recommends"],["Saving the recommendation for the end","Put the recommendation and the decision first"],["“See section 4” or “as Table 2 shows”","Give the fact itself"],["New facts that are not in the report","Summarize only what the report says"],["Leaving out the bad news","Keep the balance of the report"],["Forwarding a long thread with “See below”","Write two or three lines: decided, open, needed from you"]]}
+      {table:[["Mistake","Better"],["A summary that only says what the report covers","Say what it found and what it recommends"],["Saving the recommendation for the end","Put the recommendation and the decision first"],["“See section 4” or “as Table 2 shows”","Give the fact itself"],["New facts that are not in the report","Summarize only what the report says"],["Leaving out the bad news","Keep the balance of the report"],["Forwarding a long thread with “See below”","Write two or three lines: what is decided, what is open and what you need"]]}
     ]},
     /* 13 */
     {h:"Key words", body:[{terms:["executive-summary","informative-summary","descriptive-summary","tldr-line","bluf"]}]}
@@ -298,29 +298,29 @@ ICA.addUnit({
       {t:"This report discusses the costs of the new system.", b:0, why:"It says a topic is covered, not what was found."},
       {t:"The new system costs $4,000 a year more than the old one.", b:1, why:"It gives the finding itself."},
       {t:"Section 3 presents the survey results.", b:0, why:"It points to content without giving it."},
-      {t:"Most of the 80 members surveyed want meetings online.", b:1, why:"A result, with what was counted."},
-      {t:"We recommend a six-month trial of online meetings.", b:1, why:"The recommendation itself."},
+      {t:"Most of the 80 members surveyed want meetings online.", b:1, why:"It gives a result, with what was counted."},
+      {t:"We recommend a six-month trial of online meetings.", b:1, why:"This is the recommendation itself."},
       {t:"Recommendations are given at the end.", b:0, why:"It says where the recommendation is, not what it is."}]},
     {id:"w1u9-l2-x3", after:2, type:"order", q:"Put the parts of an executive summary in the usual order.", items:[
       {t:"The recommendation, and what the reader must decide by when", why:"Busy readers need this first."},
       {t:"Two or three main results", why:"The results support the recommendation."},
       {t:"The cost in money and time", why:"The reader needs it to decide."},
-      {t:"One line on what else the full report contains", why:"Last, for readers who want more."}]},
+      {t:"One line on what else the full report contains", why:"This comes last, for readers who want more."}]},
     {id:"w1u9-l2-x4", after:3, type:"mcq", q:"Which is the best first sentence for an executive summary of a report on a club’s website?", options:[
-      {t:"This report was written by the website group after several months of work.", why:"Background about the report, not its content."},
-      {t:"Websites have become very important for clubs in recent years.", why:"A general opening that says nothing about this report."},
-      {t:"We recommend a cheaper web host, saving $300 a year; please approve this in May.", ok:true, why:"The recommendation, the main benefit and the decision, in one sentence."},
-      {t:"In this report we will look at our website, how much it costs, and some of the options we have.", why:"A descriptive opening: it says what the report covers, not what it found."}]},
+      {t:"This report was written by the website group after several months of work.", why:"It gives background about the report, not its content."},
+      {t:"Websites have become very important for clubs in recent years.", why:"It is a general opening that says nothing about this report."},
+      {t:"We recommend a cheaper web host, saving $300 a year; please approve this in May.", ok:true, why:"It gives the recommendation, the main benefit and the decision in one sentence."},
+      {t:"In this report we will look at our website, how much it costs, and some of the options we have.", why:"This is a descriptive opening. It says what the report covers, not what it found."}]},
     {id:"w1u9-l2-x5", after:6, type:"spot", q:"Tap the parts of this executive summary that break the rules for a summary that stands on its own.", ask:"breaks a rule", parts:[
-      {t:"We recommend replacing the two oldest delivery vans this year.", flag:false, why:"The recommendation, first. Good."},
+      {t:"We recommend replacing the two oldest delivery vans this year.", flag:false, why:"The recommendation comes first, which is good."},
       " ",
-      {t:"Repair costs for them rose sharply (see Table 3).", flag:true, why:"A pointer instead of a fact. Give the numbers: “from $2,100 to $6,800.”"},
+      {t:"Repair costs for them rose sharply (see Table 3).", flag:true, why:"It points to a table instead of giving the fact. Give the numbers: “from $2,100 to $6,800.”"},
       " ",
-      {t:"The TCO analysis favors replacement.", flag:true, why:"An abbreviation many readers won’t know (“total cost of ownership”). Spell it out or say it plainly."},
+      {t:"The TCO analysis favors replacement.", flag:true, why:"It uses an abbreviation many readers won’t know (“total cost of ownership”). Spell it out or say it plainly."},
       " ",
-      {t:"Two new vans cost $58,000 in total.", flag:false, why:"The cost, as a clear fact."},
+      {t:"Two new vans cost $58,000 in total.", flag:false, why:"It gives the cost as a clear fact."},
       " ",
-      {t:"We also think the office needs new chairs.", flag:true, why:"A new topic that the report doesn’t cover. It doesn’t belong in this summary."}]},
+      {t:"We also think the office needs new chairs.", flag:true, why:"This is a new topic that the report doesn’t cover. It doesn’t belong in this summary."}]},
     {id:"w1u9-l2-x6", after:6, type:"mcq", q:"Why do many writers write the executive summary last?", options:[
       {t:"Because it is the least important part", why:"It is often the most read part."},
       {t:"Because it must be the longest part", why:"It is one of the shortest parts."},
@@ -329,13 +329,13 @@ ICA.addUnit({
     {id:"w1u9-l2-x7", after:6, type:"match", q:"Match each part of a report with its job.", pairs:[
       ["Executive summary","Findings and recommendation, for a reader who reads nothing else","It stands on its own, at the top."],
       ["Introduction","What the report covers and why","It sets up the report; it doesn’t give the findings."],
-      ["Recommendations","What should happen, in detail","The full version of the advice the summary gives briefly."],
-      ["Appendix","Details few readers need, such as the full survey","Kept at the end so the report stays short."]]},
+      ["Recommendations","What should happen, in detail","This is the full version of the advice that the summary gives briefly."],
+      ["Appendix","Details few readers need, such as the full survey","It is kept at the end, so the main report stays short."]]},
     {id:"w1u9-l2-x8", after:9, type:"mcq", q:"You add Mina to a long email thread about a delayed delivery. Which opening helps her most?", options:[
       {t:"Adding Mina. See the thread below.", why:"Mina has to read the whole thread to find out what you need."},
-      {t:"Summary: the chairs arrive May 20, not May 6. Mina, could you move the opening event to May 22? Details below.", ok:true, why:"What is decided, what changed and what you need from Mina."},
-      {t:"TL;DR: chairs late.", why:"Too short to act on, and “TL;DR” may confuse some readers at work."},
-      {t:"Hi Mina, I hope you’re well. There has been a lot of discussion about the chairs and the delivery this week, so here is the thread.", why:"A friendly start, but no point and no request."}]}
+      {t:"Summary: the chairs arrive May 20, not May 6. Mina, could you move the opening event to May 22? Details below.", ok:true, why:"It says what changed and what you need from Mina."},
+      {t:"TL;DR: chairs late.", why:"It is too short to act on, and “TL;DR” may confuse some readers at work."},
+      {t:"Hi Mina, I hope you’re well. There has been a lot of discussion about the chairs and the delivery this week, so here is the thread.", why:"It starts in a friendly way, but it gives no point and no request."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -353,14 +353,14 @@ ICA.addUnit({
   /* ===================== LESSON 3 · Short reports ===================== */
   {id:"w1u9-l3", title:"Short reports: progress and incidents", minutes:65,
    hook:{q:"Your manager asks for “a quick report” on a two-day trade fair you went to for work. What does she most likely want to read first?", options:["What happened on day 1, then on day 2","What you learned and what you recommend","A list of everyone you met"], answer:1,
-     reveal:"**What you learned and what you recommend.** The order of events is how you lived the fair, not what your manager needs. She wants to know what it means for the team, and whether she should do anything. The same is true of most short reports: the point and the next step first, the story after, if at all."},
+     reveal:"**What you learned and what you recommend.** The order of events is how you lived the fair, not what your manager needs. She wants to know what it means for the team, and whether she should do anything. The same is true of most short reports: put the point and the next step first, and the story after, if you include it at all."},
    goals:["Name common kinds of short report and what each one is for","Use one shape for most short reports, with the point first","Keep facts, interpretations and recommendations apart, and label them","Write a progress report and an incident report that are clear, honest and free of blame"],
    learn:[
     /* 0 */
     {h:"What a short report does", body:[
       {lead:"A report tells a reader what happened or what was found, so that they can understand it, decide or act."},
       "A [[short-report|short report]] can be an email, a page on a shared drive or two pages for a committee. You don’t need special training to write one. You need to know who reads it and what they will do with it.",
-      {table:[["Kind of report","When","The reader wants to know"],["[[progress-report|Progress report]]","During a project","Are we on track? What do you need?"],["[[incident-report|Incident report]]","After something went wrong","What happened, and what will stop it happening again?"],["Trip or event report","After a visit, a course or a conference","What did you learn that matters to us?"],["Recommendation report","Before a decision","What are the options, and which do you recommend?"]]},
+      {table:[["Kind of report","When","The reader wants to know"],["[[progress-report|Progress report]]","During a project","Are we on track? What do you need?"],["[[incident-report|Incident report]]","After something went wrong","What happened, and what will keep it from happening again?"],["Trip or event report","After a visit, a course or a conference","What did you learn that matters to us?"],["Recommendation report","Before a decision","What are the options, and which do you recommend?"]]},
       "Many organizations have their own forms for some of these. When there is a form, use it. When there isn’t, the shape in the next part works for almost all of them."
     ]},
     /* 1 */
@@ -391,7 +391,7 @@ ICA.addUnit({
     /* 5 */
     {h:"Progress reports", body:[
       "A progress report tells people who care about a project where it stands. It is also called a status report or an update. Readers want to know four things:",
-      {list:["**Status:** on track, at risk or late, in one line at the top.","**Done** since the last report.","**Next**, with dates.","**Problems and help needed:** what is in the way, and what you need from whom, by when."]},
+      {list:["**Status:** is the project on track, at risk or late? Say it in one line at the top.","**Done:** what you have finished since the last report.","**Next:** what you will do next, with dates.","**Problems and help needed:** what is in the way, and what you need from whom, by when."]},
       "*Technical Writing Essentials* (section 7.5) describes similar parts. The most useful part is often the last one. A progress report is a chance to ask for help early, before a small delay becomes a big one.",
       "Nadia volunteers for a choir. She is building its new website and sends the committee monthly updates. Here is her first version:",
       {ex:"Hi everyone, here’s an update on the website. I’ve been working on it a lot this month. The photos took much longer than I expected, because many were too large and I had to resize them all. I also did the events page and the contact form, which works now. I still need to do the join page, and I’m waiting for Olu to send the text for it. I think we might be a bit late, but hopefully not much. Anyway, it’s going well overall!", label:"Before: a diary"}
@@ -418,10 +418,10 @@ ICA.addUnit({
     ]},
     /* 9 */
     {h:"Incident reports: facts without blame", body:[
-      "An incident report describes something that went wrong: an accident, a failure, a mistake, a complaint. Its purpose is to stop it happening again. Blame works against that purpose: people who expect blame often hide mistakes.",
+      "An incident report describes something that went wrong: an accident, a failure, a mistake, a complaint. Its purpose is to keep it from happening again. Blame works against that purpose: people who expect blame often hide mistakes.",
       "So incident reports give facts, times and effects, and they describe actions, not characters. Many organizations call this a “blameless” report. It doesn’t mean nobody is responsible. It means the report looks for causes that can be fixed.",
       {ex:"Someone left the freezer door open again on Friday night, so we lost a lot of food. This keeps happening because people are careless.", label:"Before"},
-      {ex:"What happened: after the evening shift on Friday, March 3, the walk-in freezer door was not fully closed. By 7 a.m. on Saturday, the temperature inside was 8 °C (46 °F).\nEffect: we threw away about 120 kg (265 lb) of frozen food.\nWhat we did: moved the remaining food to the chest freezers, and checked it.\nLikely cause: the door can look closed when the latch is not caught. This is the second time this year.\nWhat we recommend: a door alarm (about $90) and a closing checklist for the evening shift.", label:"After"}
+      {ex:"What happened: after the evening shift on Friday, March 3, the walk-in freezer door was not fully closed. By 7 a.m. on Saturday, the temperature inside was 8 °C (46 °F).\nEffect: we threw away about 120 kg (265 lb) of frozen food.\nWhat we did: we moved the remaining food to the chest freezers and checked it.\nLikely cause: the door can look closed when the latch is not caught. This is the second time this year.\nWhat we recommend: a door alarm (about $90) and a closing checklist for the evening shift.", label:"After"}
     ]},
     /* 10 */
     {h:"Take out the blame", body:[
@@ -438,7 +438,9 @@ ICA.addUnit({
     /* 12 */
     {h:"Numbers, tables, and “we”", body:[
       "Reports often carry numbers. Give each number what it counts and its unit, and round only as far as the reader needs. When you compare several things on the same points, a small table is easier to read than a paragraph. US plain-language guidelines advise tables for complex material.",
-      {ex:"Before: In January we had 48 orders with 3 late, in February 61 with 9 late, and in March 57 with 4 late.\n\nAfter:\nMonth · Orders · Late\nJanuary · 48 · 3\nFebruary · 61 · 9\nMarch · 57 · 4", label:"A paragraph of numbers, and a table"},
+      {ex:"In January we had 48 orders with 3 late, in February 61 with 9 late, and in March 57 with 4 late.", label:"Before: a paragraph of numbers"},
+      "After: the same numbers in a small table.",
+      {table:[["Month","Orders","Late"],["January","48","3"],["February","61","9"],["March","57","4"]]},
       {warn:"**A myth:** “Reports must be impersonal: never write *I* or *we*, and use the passive.” Plain-language guidance says the opposite: use the [[active-voice|active voice]] and pronouns such as *we* and *you*. “We tested the alarm” is clearer than “The alarm was tested,” because it says who did it. Some fields and organizations have their own house style. Follow it when there is one."}
     ]},
     /* 13 */
@@ -456,42 +458,42 @@ ICA.addUnit({
       ["The club must choose between three new meeting places","Recommendation report","It compares the options and recommends one."]]},
     {id:"w1u9-l3-x2", after:1, type:"order", q:"Put the parts of a short report in the usual order.", items:[
       {t:"Summary: the point, and what you need", why:"Everyone reads the top, so the point goes there."},
-      {t:"Background the reader needs", why:"Short, and only what helps the reader understand."},
+      {t:"Background the reader needs", why:"It is short, and it keeps only what helps the reader understand."},
       {t:"What happened, or what was found", why:"The facts come before what they mean."},
-      {t:"What it means", why:"Your interpretation of the facts."},
-      {t:"Recommendations and next steps", why:"What should happen, following from the facts."}]},
+      {t:"What it means", why:"This is your interpretation of the facts."},
+      {t:"Recommendations and next steps", why:"This says what should happen, and it follows from the facts."}]},
     {id:"w1u9-l3-x3", after:2, type:"sort", q:"These sentences come from a report on a bus route change. Is each a **finding**, an **interpretation** or a **recommendation**?", buckets:["Finding","Interpretation","Recommendation"], items:[
-      {t:"Riders on route 7 fell from 2,300 to 1,900 a day after the change.", b:0, why:"A measured fact."},
-      {t:"The longer wait between buses probably drove some riders away.", b:1, why:"A likely explanation, hedged with “probably.”"},
-      {t:"Restore buses every 10 minutes at peak times.", b:2, why:"What should happen next."},
-      {t:"Complaints about route 7 doubled in the same month.", b:0, why:"A count from the records."},
+      {t:"Riders on route 7 fell from 2,300 to 1,900 a day after the change.", b:0, why:"This is a measured fact."},
+      {t:"The longer wait between buses probably drove some riders away.", b:1, why:"This is a likely explanation, hedged with “probably.”"},
+      {t:"Restore buses every 10 minutes at peak times.", b:2, why:"This says what should happen next."},
+      {t:"Complaints about route 7 doubled in the same month.", b:0, why:"This is a count from the records."},
       {t:"Some riders seem to have switched to route 9.", b:1, why:"“Seem” marks it as a reading of the data."},
-      {t:"Survey route 7 riders again in six months.", b:2, why:"A next step."}]},
+      {t:"Survey route 7 riders again in six months.", b:2, why:"This is a next step."}]},
     {id:"w1u9-l3-x4", after:2, type:"mcq", q:"Which sentence presents an interpretation as if it were a fact?", options:[
-      {t:"The heating failed three times in January.", why:"A fact that can be checked in the records."},
+      {t:"The heating failed three times in January.", why:"This is a fact that can be checked in the records."},
       {t:"The failures happened because the boiler is too old.", ok:true, why:"The cause is a guess stated as fact. Better: “The age of the boiler is one likely cause.”"},
       {t:"The technician suggested that the boiler’s age may be a cause.", why:"This reports someone’s view and keeps the hedge."},
-      {t:"We recommend a full inspection before winter.", why:"A recommendation, clearly labeled."}]},
+      {t:"We recommend a full inspection before winter.", why:"This is a recommendation, clearly labeled."}]},
     {id:"w1u9-l3-x5", after:6, type:"mcq", q:"Which is the best first line for a progress report on a project that is late?", options:[
-      {t:"Things are moving along, with a few small bumps.", why:"Vague. The reader can’t tell if the project is late."},
-      {t:"I have been working very hard on this project all month.", why:"About the writer’s effort, not the project’s status."},
-      {t:"Status: two weeks behind. New finish date: June 14 (planned: May 31).", ok:true, why:"The status and the new date, in one line."},
-      {t:"As you know, this project started in March.", why:"Background the reader already has."}]},
+      {t:"Things are moving along, with a few small bumps.", why:"It is vague. The reader can’t tell if the project is late."},
+      {t:"I have been working very hard on this project all month.", why:"It is about the writer’s effort, not the project’s status."},
+      {t:"Status: two weeks behind. New finish date: June 14 (planned: May 31).", ok:true, why:"It gives the status and the new date in one line."},
+      {t:"As you know, this project started in March.", why:"It gives background the reader already has."}]},
     {id:"w1u9-l3-x6", after:9, type:"spot", q:"Tap the parts of this incident report that blame or guess, instead of giving facts.", ask:"blames or guesses", parts:[
-      {t:"On June 9 at 3:40 p.m., the ticket machine at the main gate stopped working.", flag:false, why:"A time, a place and what happened: facts."},
+      {t:"On June 9 at 3:40 p.m., the ticket machine at the main gate stopped working.", flag:false, why:"It gives facts: a time, a place and what happened."},
       " ",
-      {t:"The useless contractor obviously installed it badly.", flag:true, why:"Blame and a guess. Give the cause only if it was found, and describe it, not the people."},
+      {t:"The useless contractor obviously installed it badly.", flag:true, why:"This is blame and a guess. Give the cause only if it was found, and describe it, not the people."},
       " ",
-      {t:"Visitors waited up to 25 minutes to buy tickets at the office.", flag:false, why:"An effect, with a number."},
+      {t:"Visitors waited up to 25 minutes to buy tickets at the office.", flag:false, why:"This is an effect, with a number."},
       " ",
-      {t:"Everyone was extremely upset.", flag:true, why:"A guess about feelings. Give facts instead, such as the number of complaints."},
+      {t:"Everyone was extremely upset.", flag:true, why:"This is a guess about feelings. Give facts instead, such as the number of complaints."},
       " ",
-      {t:"The machine was restarted at 4:30 p.m. and has worked since.", flag:false, why:"What was done, and the result."}]},
+      {t:"The machine was restarted at 4:30 p.m. and has worked since.", flag:false, why:"It says what was done, and the result."}]},
     {id:"w1u9-l3-x7", after:9, type:"mcq", q:"Why do many organizations ask for incident reports without blame?", options:[
       {t:"Because nobody is ever responsible for an incident", why:"People can be responsible. The report looks for causes that can be fixed."},
       {t:"Because blame makes a report too long", why:"Length is not the reason."},
       {t:"Because the law in most countries forbids naming any person in an incident report of this kind", why:"Reports can name people when it matters. The point is to describe actions, not characters."},
-      {t:"Because people who expect blame tend to hide mistakes, and then nobody can fix the cause", ok:true, why:"The purpose of the report is to stop it happening again."}]},
+      {t:"Because people who expect blame tend to hide mistakes, and then nobody can fix the cause", ok:true, why:"The purpose of the report is to keep it from happening again."}]},
     {id:"w1u9-l3-x8", after:12, type:"mcq", q:"Ama is writing a report for her volunteer group. A friend says, “Never write ‘we’ in a report. Use the passive.” What is the best advice?", options:[
       {t:"Use “we” and active verbs, unless the group has its own rules", ok:true, why:"Plain-language guidance favors the active voice and pronouns. A group’s own style rules, where there are any, come first."},
       {t:"Always use the passive, because it sounds more serious and more like a real report", why:"The passive often hides who did what. Sounding serious is not the same as being clear."},
@@ -560,7 +562,7 @@ ICA.addUnit({
     /* 7 */
     {h:"Evidence, costs and honesty", body:[
       "Readers decide on facts. Feelings and general claims (“everyone wants this,” “it would be great”) give them nothing to weigh.",
-      {list:["**Evidence:** one or two specific facts beat many general ones. Numbers, dates, complaints, a small test, an example from a similar group.","**Costs:** money **and** time, one-time **and** ongoing, and who pays if a plan fails.","**Options:** say briefly what happens if nothing changes, and whether a smaller version is possible. Readers trust a proposal more when they can see the choice.","**Scope:** say what is included and what isn’t. Otherwise people add small extra requests later, and the project grows. This is called [[scope-creep]]."]},
+      {list:["**Evidence:** one or two specific facts beat many general ones. Use numbers, dates, complaints, a small test or an example from a similar group.","**Costs:** give money **and** time, one-time **and** ongoing costs, and say who pays if a plan fails.","**Options:** say briefly what happens if nothing changes, and whether a smaller version is possible. Readers trust a proposal more when they can see the choice.","**Scope:** say what is included and what isn’t. Otherwise people add small extra requests later, and the project grows. This is called [[scope-creep]]."]},
       {warn:"**A myth:** “A longer proposal looks more serious.” Busy readers don’t reward length. The length should fit the decision: a short email for a small change, a few pages for a large one. Many funders set strict word limits, and readers skim proposals that run long."},
       "Be honest about risks and costs. A reader who finds a hidden cost later stops trusting the writer, and the next proposal is harder."
     ]},
@@ -623,25 +625,25 @@ ICA.addUnit({
     {id:"w1u9-l4-x2", after:4, type:"order", q:"Put the parts of a short proposal in the order the lesson showed.", items:[
       {t:"Summary, with the ask", why:"The reader knows from the start what they are deciding."},
       {t:"The problem, with facts", why:"It shows why the proposal is worth their time."},
-      {t:"The proposed solution", why:"What you want to do, and what it includes."},
-      {t:"Cost and plan", why:"Money, time and when it will happen."},
-      {t:"Risks, and your answers", why:"What could go wrong, answered before the reader asks."}]},
+      {t:"The proposed solution", why:"It says what you want to do, and what it includes."},
+      {t:"Cost and plan", why:"It gives the money, the time and when it will happen."},
+      {t:"Risks, and your answers", why:"It says what could go wrong, and answers it before the reader asks."}]},
     {id:"w1u9-l4-x3", after:4, type:"mcq", q:"Which problem statement gives a committee the most to weigh?", options:[
-      {t:"The meeting room is awful, and everybody hates it.", why:"Feelings and “everybody,” with nothing to check."},
-      {t:"The meeting room is a big issue, and we need to fix it now, before the problem gets even worse.", why:"Urgent words, but no facts."},
+      {t:"The meeting room is awful, and everybody hates it.", why:"It gives feelings and “everybody,” with nothing to check."},
+      {t:"The meeting room is a big issue, and we need to fix it now, before the problem gets even worse.", why:"It uses urgent words, but it gives no facts."},
       {t:"The meeting room seats 20, but 32 members came to each of the last three meetings.", ok:true, why:"Specific numbers show the problem clearly."},
-      {t:"Other clubs have much better rooms than ours.", why:"A comparison with no facts about the problem itself."}]},
+      {t:"Other clubs have much better rooms than ours.", why:"It makes a comparison, but it gives no facts about the problem itself."}]},
     {id:"w1u9-l4-x4", after:7, type:"mcq", q:"Which cost section is the most complete?", options:[
-      {t:"The software is cheap.", why:"No number, and no time or ongoing costs."},
-      {t:"The software costs $15 a month. Setup takes about 4 hours; after that, about 30 minutes a week.", ok:true, why:"Money and time, one-time and ongoing."},
-      {t:"The software costs $15 a month.", why:"Correct, but it leaves out the time it takes."},
+      {t:"The software is cheap.", why:"It gives no number, and no time or ongoing costs."},
+      {t:"The software costs $15 a month. Setup takes about 4 hours; after that, about 30 minutes a week.", ok:true, why:"It gives money and time, both one-time and ongoing."},
+      {t:"The software costs $15 a month.", why:"It is correct, but it leaves out the time it takes."},
       {t:"Cost doesn’t matter here, because the benefits of the software for the whole team are so much larger.", why:"The reader will want to judge that for themselves."}]},
     {id:"w1u9-l4-x5", after:7, type:"sort", q:"A proposal for a new bike rack. Is each piece of evidence **strong** or **weak**?", buckets:["Strong","Weak"], items:[
-      {t:"On five weekdays last month, we counted 14 to 22 bikes locked to the railings.", b:0, why:"Specific, counted and dated."},
-      {t:"Everybody knows we need more bike parking.", b:1, why:"A general claim with nothing to check."},
-      {t:"The building manager received four complaints about bikes blocking the ramp this year.", b:0, why:"A specific record."},
-      {t:"Bikes are very popular these days.", b:1, why:"True in general, but it says nothing about this building."},
-      {t:"I personally feel it would be a nice improvement.", b:1, why:"An opinion, not evidence."}]},
+      {t:"On five weekdays last month, we counted 14 to 22 bikes locked to the railings.", b:0, why:"It is specific, counted and dated."},
+      {t:"Everybody knows we need more bike parking.", b:1, why:"This is a general claim with nothing to check."},
+      {t:"The building manager received four complaints about bikes blocking the ramp this year.", b:0, why:"This is a specific record."},
+      {t:"Bikes are very popular these days.", b:1, why:"It is true in general, but it says nothing about this building."},
+      {t:"I personally feel it would be a nice improvement.", b:1, why:"This is an opinion, not evidence."}]},
     {id:"w1u9-l4-x6", after:8, type:"mcq", q:"A proposal for evening workshops in a community room will probably meet one objection: “It will be noisy for the neighbors.” Which answer is best?", options:[
       {t:"Sessions would finish by 8:30 p.m., and the room faces the parking lot, not homes.", ok:true, why:"It takes the worry seriously and answers it with facts."},
       {t:"I don’t think noise will be a problem.", why:"It dismisses the worry without facts."},
@@ -653,13 +655,13 @@ ICA.addUnit({
       {t:"Write one long essay that covers all five questions", why:"Answers mixed together are hard to find and score."},
       {t:"Skip “Team,” since the foundation can ask later", why:"An unanswered question often loses points, or the whole application."}]},
     {id:"w1u9-l4-x8", after:11, type:"spot", q:"Tap the weak parts of this ending to a proposal for a staff lunch-and-learn series.", ask:"weak", parts:[
-      {t:"Could you approve a three-month trial, starting in September?", flag:false, why:"A clear ask with a length and a start."},
+      {t:"Could you approve a three-month trial, starting in September?", flag:false, why:"It is a clear ask, with a length and a start."},
       " ",
-      {t:"I’m sure everyone will love it.", flag:true, why:"A guess about others’ feelings, not evidence."},
+      {t:"I’m sure everyone will love it.", flag:true, why:"It is a guess about other people’s feelings, not evidence."},
       " ",
-      {t:"The cost is low.", flag:true, why:"Vague. Give the number, and the time it takes."},
+      {t:"The cost is low.", flag:true, why:"It is vague. Give the number, and the time it takes."},
       " ",
-      {t:"I need your answer by August 15 to book the room.", flag:false, why:"A deadline, with a reason."},
+      {t:"I need your answer by August 15 to book the room.", flag:false, why:"This is a deadline, with a reason."},
       " ",
       {t:"It could also become a monthly newsletter, a podcast and a training budget later.", flag:true, why:"New ideas at the end widen the scope and blur the decision."}]}
    ],
@@ -691,7 +693,7 @@ ICA.addUnit({
     /* 1 */
     {h:"The parts of useful notes", body:[
       {fig:'<svg viewBox="0 0 340 290"><rect class="d-panel" x="20" y="6" width="300" height="278" rx="8" stroke-width="2"/><text x="36" y="30" font-weight="bold">Team meeting: notes, June 3</text><text class="s" x="36" y="48">Present: three names · Apologies: one</text><rect class="d-lup" x="32" y="58" width="276" height="40" rx="4" stroke-width="1.5"/><text x="42" y="76" font-weight="bold">Summary</text><text class="s" x="42" y="91">two or three lines</text><text x="36" y="122" font-weight="bold">Decisions</text><text class="s" x="36" y="139">• what was agreed</text><text x="36" y="166" font-weight="bold">Action items</text><rect class="d-sage" x="32" y="174" width="276" height="44" rx="4" stroke-width="1.5"/><text class="s" x="42" y="192">Who · what (a verb) · by when</text><text class="s" x="42" y="208">Lee · ask IT for test phones · June 5</text><text x="36" y="242" font-weight="bold">Open items</text><text class="s" x="36" y="259">• raised but not settled, and when next</text><text class="s" x="36" y="277">Next meeting: date and time</text></svg>', alt:"A sketch of a page of meeting notes. At the top: the meeting name and date, then who was present and who sent apologies. A highlighted box: summary, two or three lines. Decisions: what was agreed. Action items, in a highlighted box: who, what (a verb), by when; for example, Lee, ask IT for test phones, June 5. Open items: raised but not settled, and when next. At the bottom: next meeting, date and time.", cap:"A simple shape for meeting notes."},
-      {list:["**The header:** the meeting, the date, who came and who sent apologies.","**A summary** of two or three lines, for people who read nothing else.","**Decisions:** what was agreed.","**[[action-item|Action items]]:** who does what, by when.","**[[open-item|Open items]]:** questions raised but not settled, and when they come back.","**The next meeting.**"]}
+      {list:["**The header:** the meeting, the date, who came and who sent apologies.","**A summary** of two or three lines, for people who read nothing else.","**Decisions:** what was agreed.","**[[action-item|Action items]]:** who does what, by when.","**[[open-item|Open items]]:** questions raised but not settled, and when they come back.","**The next meeting:** its date, time and place."]}
     ]},
     /* 2 */
     {h:"Notes that tell the story", body:[
@@ -701,15 +703,15 @@ ICA.addUnit({
     ]},
     /* 3 */
     {h:"The same meeting, as notes", body:[
-      {ex:"Web team: notes, June 3\nPresent: Kofi, Ana, Lee\n\nSummary: the launch may slip, because testing needs phones we don’t have yet. The newsletter will go out on Tuesdays.\n\nDecisions\n• The newsletter goes out on Tuesdays.\n\nAction items\n• Lee: ask the IT office to lend test phones, by [date to confirm].\n\nOpen items\n• Launch date: depends on getting test phones.\n• Budget: discussed, not decided. On the next agenda.\n\nNext meeting: June 10, 10 a.m.", label:"After: decisions and actions"},
+      {ex:"Web team: notes, June 3\nPresent: Kofi, Ana, Lee\n\nSummary: the launch may slip, because testing needs phones we don’t have yet. The newsletter will go out on Tuesdays.\n\nDecisions\n• The newsletter goes out on Tuesdays.\n\nAction items\n• Lee: ask the IT office to lend test phones, by [date to confirm].\n\nOpen items\n• Launch date: depends on getting test phones.\n• Budget: discussed, but not decided. It is on the next agenda.\n\nNext meeting: June 10, 10 a.m.", label:"After: decisions and actions"},
       {list:["**The decision stands alone**, without the back-and-forth that led to it.","**The action item has a name and a task.** The meeting set no date, so the notes say so. The note-taker should ask Lee for one.","**The budget is an open item**, so it doesn’t get lost."]}
     ]},
     /* 4 */
     {h:"Action items that get done", body:[
       "An action item that is vague often doesn’t get done. Each one needs three parts:",
-      {list:["**Who:** one named person. Not “the team,” “someone” or “we.” If several people help, name the one who is responsible.","**What:** a task that starts with a verb and has a clear end: “send,” “book,” “ask,” “draft.” Not “think about” or “look into.”","**By when:** a date, not “soon” or “ASAP.”"]},
+      {list:["**Who:** one named person. Don’t write “the team,” “someone” or “we.” If several people help, name the one who is responsible.","**What:** a task that starts with a verb and has a clear end: “send,” “book,” “ask,” “draft.” Avoid “think about” and “look into.”","**By when:** a date, not “soon” or “ASAP.”"]},
       {table:[["Vague","Clear"],["We’ll look into new chairs.","Ines: get two price quotes for 20 chairs, by May 10."],["Website: Sam.","Sam: draft the new home page text and share it, by May 14."],["Follow up on the venue ASAP.","Dara: confirm the hall booking by email, by Friday, May 3."]]},
-      {tip:"If the meeting didn’t decide who or when, ask before it ends: “Who will do this, and by when?” It takes ten seconds and saves a week."}
+      {tip:"If the meeting didn’t decide who or when, ask before it ends: “Who will do this, and by when?” One quick question now saves a lot of time later."}
     ]},
     /* 5 */
     {h:"Fix the action items", body:[
@@ -727,7 +729,7 @@ ICA.addUnit({
     {h:"Fair, neutral notes", body:[
       "Notes are a kind of summary, so the fairness checks from lesson 1 apply.",
       {list:["**Record decisions and their main reasons**, not every comment.","**Report views with neutral verbs:** *said*, *suggested*, *asked*, *raised a concern*. Avoid loaded ones: *complained*, *admitted*, *claimed*, *insisted*. “Joe complained about the cost again” becomes “Joe raised a concern about the cost.”","**If people disagreed, say so**, and how it was settled: by a vote, by the chair, or left for later.","**Send the notes within a day**, and ask people to correct anything you got wrong."]},
-      "Some meetings use an [[ai-note-taker|AI note-taker]] that records the call and writes a summary. Ask everyone’s consent before recording: in some places the law requires it, and it is fair everywhere. Read the summary before you send it: these tools can miss a decision, mix up who said what, or state something nobody said. Follow your organization’s rules, and don’t use them for confidential meetings unless that is allowed."
+      "Some meetings use an [[ai-note-taker|AI note-taker]] that records the call and writes a summary. Ask for everyone’s consent before recording: in some places the law requires it, and it is fair everywhere. Read the summary before you send it: these tools can miss a decision, mix up who said what, or state something nobody said. Follow your organization’s rules, and don’t use them for confidential meetings unless that is allowed."
     ]},
     /* 8 */
     {h:"Write up a meeting", body:[
@@ -742,7 +744,7 @@ ICA.addUnit({
     /* 9 */
     {h:"Check Your turn 2", body:[
       {ex:"Birchwood tenants’ committee: notes, March 6\nPresent: Amal (chair), Joe, Priya, Mateo, Grace, Wen. Apologies: Ola.\n\nSummary: we will write to management about heating problems, and ask them once more to fix washing machine 2. The summer party is not decided yet.\n\nDecisions\n• Write to management about heating problems in buildings A and B.\n• Ask management once more to fix machine 2. If it isn’t fixed by March 31, contact the city housing office.\n\nAction items\n• Priya: collect the numbers of apartments with heating problems, by March 11.\n• Amal: write and send the heating letter, by March 13.\n• Mateo: email management about machine 2, by [date].\n• Grace: get prices for a June barbecue, by April 3 (the next meeting).\n\nOpen items\n• Summer party: Grace suggested a barbecue in the yard in June. Joe raised a concern about the cost.\n\nNext meeting: April 3, 7 p.m., community room.", label:"A model"},
-      {list:["**The long heating discussion became one decision and two action items.** Readers don’t need the discussion.","**Wen’s view and the group’s choice** are both behind the laundry decision. You may mention that Wen suggested going to the city now; the notes don’t need to.","**Mateo’s item has [date]**, because the meeting didn’t set one.","**“Joe worried about cost” became “raised a concern about the cost”**: the same fact, in neutral words."]}
+      {list:["**The long heating discussion became one decision and two action items.** Readers don’t need the discussion.","**The laundry decision** records what the group chose: try management once more, then contact the city. Wen wanted to go to the city at once. You can add this in neutral words (“Wen suggested contacting the city now”), but the decision already includes the city as the next step.","**Mateo’s item has [date]**, because the meeting didn’t set one.","**“Joe worried about cost” became “raised a concern about the cost”**: the same fact, in neutral words."]}
     ]},
     /* 10 */
     {h:"The whole unit in one view", body:[
@@ -751,7 +753,7 @@ ICA.addUnit({
     ]},
     /* 11 */
     {h:"Your final summary", body:[
-      "Now summarize the four-day school week article again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting summary beside the new one. Try not to look at it until then.",
+      "Now summarize the four-day school week article again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting summary beside the new one. Try not to look at your starting summary until then.",
       {h:"Your turn 3"},
       {lab:"write", tool:"draft", task:"w1u9-l1-s0-after", start:"summary-source", words:[40,70], textLabel:"Your brief", t:"Final task: summarize an article",
        prompt:"Summarize the article about four-day school weeks again, in 40 to 70 words, for a parent who will discuss the idea at a school meeting next week. Read first, note each paragraph’s job, then delete the article from the sheet and write from your notes. The article stays in your brief, so you can check against it. Start with the point. Then compare with your starting summary.",
@@ -763,7 +765,7 @@ ICA.addUnit({
     ]},
     /* 12 */
     {h:"A model summary", body:[
-      {ex:"Small rural districts are moving to a four-day week mainly to hire teachers and hold on to them where pay is low, a news article reports. Savings are small: usually one or two percent of the budget. Studies of learning are mixed, and results seem better where schools offer tutoring on Fridays. The schedule pleases many students and teachers, but working parents often have to pay for extra childcare.", label:"A model (69 words)"},
+      {ex:"Small rural districts are moving to a four-day week mainly to hire and keep teachers where pay is low, a news article reports. Savings are small: usually one or two percent of the budget. Studies of learning are mixed, and results seem better where schools offer tutoring or activities on Fridays. The schedule pleases many students and teachers, but working parents often have to pay for extra childcare.", label:"A model (69 words)"},
       {list:["**The first sentence gives the point** (why districts do it) and names the source.","**It is in new words.** No sentence follows the shape of a sentence in the article, so it is not patchwriting.","**The hedges are kept:** “mainly,” “usually,” “mixed,” “seem better.”","**The balance is kept:** the reason, the small savings, the mixed results, and both sides of the families’ view.","Your summary may be quite different and still be good. Check it against the rubric, not against this model."]}
     ]},
     /* 13 */
@@ -773,7 +775,7 @@ ICA.addUnit({
     ]},
     /* 14 */
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Notes that retell the meeting in order","Decisions, action items and open items"],["“The team will look into it”","One person, a task with a verb, a date"],["Inventing a date the meeting didn’t set","Write [date] and ask"],["“Joe complained again”","Neutral verbs: said, suggested, raised a concern"],["Sending notes a week later","Send within a day, and invite corrections"],["Sending an AI summary without reading it","Check it, and correct it, before you send it"]]}
+      {table:[["Mistake","Better"],["Notes that retell the meeting in order","Record decisions, action items and open items"],["“The team will look into it”","Name one person, a task with a verb and a date"],["Inventing a date the meeting didn’t set","Write [date] and ask"],["“Joe complained again”","Use neutral verbs: said, suggested, raised a concern"],["Sending notes a week later","Send within a day, and invite corrections"],["Sending an AI summary without reading it","Check it, and correct it, before you send it"]]}
     ]},
     /* 15 */
     {h:"Key words", body:[{terms:["meeting-minutes","action-item","open-item","ai-note-taker"]}]}
@@ -786,45 +788,45 @@ ICA.addUnit({
       {t:"Minutes list only who attended; notes list the decisions", why:"Minutes usually include decisions, motions and votes as well as attendance."}]},
     {id:"w1u9-l5-x2", after:1, type:"order", q:"Put the parts of meeting notes in the order the lesson showed.", items:[
       {t:"Header: the meeting, the date, who came", why:"Readers first need to know which meeting this was."},
-      {t:"A summary of two or three lines", why:"For readers who read nothing else."},
-      {t:"Decisions", why:"What was agreed."},
-      {t:"Action items: who, what, by when", why:"What people promised to do."},
-      {t:"Open items, and the next meeting", why:"What is still open, and when the group meets again."}]},
+      {t:"A summary of two or three lines", why:"It is for readers who read nothing else."},
+      {t:"Decisions", why:"This records what was agreed."},
+      {t:"Action items: who, what, by when", why:"This records what people promised to do."},
+      {t:"Open items, and the next meeting", why:"This shows what is still open, and when the group meets again."}]},
     {id:"w1u9-l5-x3", after:4, type:"mcq", q:"Which action item has all three parts?", options:[
-      {t:"The team will think about new signs.", why:"No single person, no clear task, no date."},
-      {t:"Signs: Bea.", why:"A person, but no task and no date."},
-      {t:"Bea: order three new signs for the entrance, by June 12.", ok:true, why:"A person, a task with a verb and an end, and a date."},
-      {t:"Order new signs as soon as possible.", why:"A task, but no person, and “as soon as possible” is not a date."}]},
+      {t:"The team will think about new signs.", why:"It gives no single person, no clear task and no date."},
+      {t:"Signs: Bea.", why:"It names a person, but no task and no date."},
+      {t:"Bea: order three new signs for the entrance, by June 12.", ok:true, why:"It has a person, a task with a verb and an end, and a date."},
+      {t:"Order new signs as soon as possible.", why:"It gives a task, but no person, and “as soon as possible” is not a date."}]},
     {id:"w1u9-l5-x4", after:4, type:"spot", q:"Tap the action items that are missing a person, a clear task or a date.", ask:"incomplete", parts:[
-      {t:"Rahul: book the hall for the June fair, by May 2.", flag:false, why:"Person, task, date."},
+      {t:"Rahul: book the hall for the June fair, by May 2.", flag:false, why:"It has a person, a task and a date."},
       " ",
-      {t:"We’ll look into a new projector.", flag:true, why:"No person, “look into” has no clear end, and no date."},
+      {t:"We’ll look into a new projector.", flag:true, why:"It has no person and no date, and “look into” has no clear end."},
       " ",
-      {t:"Noor: send the draft budget to the committee, by May 6.", flag:false, why:"Person, task, date."},
+      {t:"Noor: send the draft budget to the committee, by May 6.", flag:false, why:"It has a person, a task and a date."},
       " ",
-      {t:"Flyers: soon.", flag:true, why:"No person and no clear task, and “soon” is not a date."},
+      {t:"Flyers: soon.", flag:true, why:"It has no person and no clear task, and “soon” is not a date."},
       " ",
-      {t:"Mei: ask two printers for prices.", flag:true, why:"A person and a task, but no date."}]},
+      {t:"Mei: ask two printers for prices.", flag:true, why:"It has a person and a task, but no date."}]},
     {id:"w1u9-l5-x5", after:7, type:"mcq", q:"In a meeting, Dario said the plan was too expensive. Which line is the most neutral way to record this?", options:[
       {t:"Dario complained about the cost as usual.", why:"“Complained” and “as usual” judge him."},
-      {t:"Dario raised a concern about the cost.", ok:true, why:"A neutral verb that reports what he did."},
+      {t:"Dario raised a concern about the cost.", ok:true, why:"It uses a neutral verb that reports what he did."},
       {t:"Dario admitted he didn’t like the plan.", why:"“Admitted” suggests he was hiding something."},
-      {t:"Dario was negative again.", why:"A judgment of the person, not a record of what he said."}]},
+      {t:"Dario was negative again.", why:"This is a judgment of the person, not a record of what he said."}]},
     {id:"w1u9-l5-x6", after:7, type:"mcq", q:"Your team wants to use an AI note-taker in its weekly video call. What should happen first?", options:[
       {t:"Nothing special: treat it like a colleague taking notes", why:"It records the call, so it needs consent, and its summaries can miss decisions or state things nobody said."},
       {t:"Use it, and send its summary straight to everyone, since the tool was designed and tested for exactly this job", why:"Someone should check the summary first."},
       {t:"Use it only for confidential meetings, where notes matter most", why:"Confidential meetings are where recording is least likely to be allowed."},
       {t:"Ask everyone for consent, follow the organization’s rules, and check the summary before sending it", ok:true, why:"It is a recording, so it needs consent, and its summary needs a human check."}]},
     {id:"w1u9-l5-x7", after:7, type:"sort", q:"Writing up a club meeting: **include** each item in the notes, or **leave it out**?", buckets:["Include","Leave out"], items:[
-      {t:"The club voted 9 to 3 to raise the fee to $40", b:0, why:"A decision, with how it was settled."},
-      {t:"A 10-minute story about last year’s trip", b:1, why:"Conversation, not a result."},
-      {t:"Jun: email the new members, by May 9", b:0, why:"An action item."},
+      {t:"The club voted 9 to 3 to raise the fee to $40", b:0, why:"It is a decision, with how it was settled."},
+      {t:"A 10-minute story about last year’s trip", b:1, why:"This is conversation, not a result."},
+      {t:"Jun: email the new members, by May 9", b:0, why:"This is an action item."},
       {t:"The date of the next meeting", b:0, why:"Everyone needs it."},
-      {t:"Who arrived late and by how many minutes", b:1, why:"Not a result of the meeting, and unkind to record."},
-      {t:"The question about insurance, which was not settled", b:0, why:"An open item, so it isn’t lost."}]},
+      {t:"Who arrived late and by how many minutes", b:1, why:"It is not a result of the meeting, and it is unkind to record."},
+      {t:"The question about insurance, which was not settled", b:0, why:"It is an open item. Recording it means it isn’t lost."}]},
     {id:"w1u9-l5-x8", after:10, type:"match", q:"Match each kind of writing with what goes first.", pairs:[
       ["Executive summary","The recommendation and the decision","The reader decides, so the decision comes first."],
-      ["Progress report","The status","On track, at risk or late, in one line."],
+      ["Progress report","The status","It says on track, at risk or late, in one line."],
       ["Proposal","The ask","The reader must know what they are being asked to decide."],
       ["Meeting notes","Decisions and action items, after a short summary","People need to know what was agreed and who does what."]]}
    ],
@@ -873,12 +875,12 @@ ICA.addUnit({
       {t:"A full history of the thread, message by message, in the order it was written", why:"That is the thread again, only shorter."},
       {t:"What is decided, what is still open, and what you need from them by when", ok:true, why:"A short summary lets them act without reading the whole thread."}]},
     {id:"w1u9-cp07", lesson:"w1u9-l3", level:2, q:"Which sentence is an interpretation, not a finding?", options:[
-      {t:"The shop sold 120 umbrellas in March, twice as many as in February.", why:"Counts from the records: a finding."},
-      {t:"Sales fell on the three days the card reader was down.", why:"A fact from the records."},
-      {t:"We recommend a second card reader.", why:"A recommendation."},
-      {t:"The rainy weather probably explains the higher umbrella sales.", ok:true, why:"A likely explanation, hedged with “probably.”"}]},
+      {t:"The shop sold 120 umbrellas in March, twice as many as in February.", why:"These are counts from the records, so this is a finding."},
+      {t:"Sales fell on the three days the card reader was down.", why:"It is a fact from the records."},
+      {t:"We recommend a second card reader.", why:"This is a recommendation."},
+      {t:"The rainy weather probably explains the higher umbrella sales.", ok:true, why:"It is a likely explanation, hedged with “probably.”"}]},
     {id:"w1u9-cp08", lesson:"w1u9-l3", level:3, q:"Ravi’s incident report says: “The careless driver crashed the van into the gate.” What is the best rewrite?", options:[
-      {t:"The van was crashed.", why:"Vague: it says neither when, where nor what happened."},
+      {t:"The van was crashed.", why:"It is vague: it says neither when, where nor what happened."},
       {t:"The driver, who is always careless and never checks the mirrors, hit the side gate again.", why:"Still blames the person, and “always” and “never” are judgments, not facts."},
       {t:"On May 4 at 8:15 a.m., the van hit the side gate while reversing, damaging the gate.", ok:true, why:"Time, place, what happened and the effect, without blame."},
       {t:"Nobody knows what happened to the van.", why:"The facts are known; the report should give them."}]},
@@ -890,13 +892,13 @@ ICA.addUnit({
     {id:"w1u9-cp10", lesson:"w1u9-l4", level:3, q:"A club member writes a proposal for new team shirts. The committee will probably ask, “Who pays if fewer people buy them?” What should the proposal do?", options:[
       {t:"Leave it out, so the committee doesn’t think of it", why:"They will think of it, and the proposal will look unprepared."},
       {t:"Answer it briefly with facts, such as a minimum order and a plan for unsold shirts", ok:true, why:"Answering the strongest objection first makes a yes easier."},
-      {t:"Say that everyone in the club will definitely buy one, so there is no risk", why:"A promise the writer can’t keep."},
+      {t:"Say that everyone in the club will definitely buy one, so there is no risk", why:"It makes a promise the writer can’t keep."},
       {t:"Make the proposal longer and more detailed, so it looks more serious to the committee", why:"Length doesn’t answer the question."}]},
     {id:"w1u9-cp11", lesson:"w1u9-l5", level:2, q:"Which is a complete action item?", options:[
-      {t:"Someone from the committee to check the fire exits before the inspection", why:"No named person and no date."},
+      {t:"Someone from the committee to check the fire exits before the inspection", why:"It has no named person and no date."},
       {t:"Fire exits: ASAP", why:"No person, no clear task, and ASAP is not a date."},
-      {t:"Leo: walk the four fire exits and report blocked ones, by March 15", ok:true, why:"A person, a task with a verb and an end, and a date."},
-      {t:"We will think about safety", why:"No person, no clear task, no date."}]},
+      {t:"Leo: walk the four fire exits and report blocked ones, by March 15", ok:true, why:"It has a person, a task with a verb and an end, and a date."},
+      {t:"We will think about safety", why:"It gives no person, no clear task and no date."}]},
     {id:"w1u9-cp12", lesson:"w1u9-l5", level:3, q:"A meeting agreed on a task but set no date. What should the note-taker write?", options:[
       {t:"A sensible date chosen by the note-taker, so the task has a deadline", why:"That invents a decision the meeting didn’t make."},
       {t:"Nothing about the task", why:"The task would be lost."},
@@ -909,7 +911,7 @@ ICA.addUnit({
      levels:{
       starter:["A **summary** is a short version of a text: its main points, in your own words, with credit to the source. People act on summaries without reading the original, so a summary must keep the meaning.","Read the whole text first. Find the writer’s **point**, then note the job of each part (claim, reason, example, other side, warning). Write from your notes with the source closed, then check your summary against it.","A **one-sentence summary** names the source and gives its point, with any important “but” or “so.” “This article is about streetlights” gives only the topic.",{key:"Shorter and simpler, but still true to the source."}],
       builder:["Six checks make a summary fair. **The main point** is the writer’s, not a detail you liked. **The balance** stays: if the source gives two sides, so do you. **The hedges** stay: “may,” “probably,” “some.” **The numbers** are exact, with what they count (“38 of the 52 who answered”). **Whose view it is** stays clear (“the city says”). **Your own opinion** stays out, or goes in a separate, marked sentence.","Use your own words and sentence shapes. Swapping a few words in the source’s sentences is **patchwriting**, which many schools treat as plagiarism. Quote short, exact phrases in quotation marks. Name the source with a signal phrase (“The report says…”) and a title or link.","You don’t have to follow the source’s order: put first what your reader needs first. But keep the proportion: a problem the source spends half its words on can’t shrink to three words."],
-      pro:["Most unfair summaries are not dishonest. The summary writer agrees with one side, and the summary drifts toward it: a hedge disappears, an inconvenient finding is left out, a near-even split becomes “most.” Checking against the source after writing catches this.","“Take the first and last sentence of each paragraph” is a weak method. Many writers put their point elsewhere, or never state it in one sentence. A reverse outline of the source (one line per paragraph: what it says and what it does) shows the structure first.","In study and research, citation rules apply to summaries as well as quotations; see the Codex entry on quoting, paraphrasing and summarizing. In workplace and community writing, a clear signal phrase and a link usually serve. If you add your own view, label it, so readers can tell the source’s claims from yours."]},
+      pro:["Most unfair summaries are not dishonest. The summary writer agrees with one side, and the summary drifts toward it: a hedge disappears, an inconvenient finding is left out, a near-even split becomes “most.” Checking against the source after writing catches this.","“Take the first and last sentence of each paragraph” is a weak method. Many writers put their point elsewhere, or never state it in one sentence. A reverse outline of the source (one line per paragraph: what it says and what it does) shows the structure first.","In study and research, citation rules apply to summaries as well as quotations; see the Codex entry on quoting, paraphrasing and summarizing. In workplace and community writing, a clear signal phrase and a link are usually enough. If you add your own view, label it, so readers can tell the source’s claims from yours."]},
      related:["quote-paraphrase-summary","writing-outlines","executive-summaries","misleading-numbers"],
      read:[{book:"twe2", where:"Appendix B “Writing a Summary”"},{book:"bcs", where:"Chapter 6, “Paraphrase and Summary versus Plagiarism”"}],
      sources:[{t:"Technical Writing Essentials, expanded 2nd edition, Appendix B (BCcampus, CC BY 4.0)", url:"https://pressbooks.bccampus.ca/technicalwriting2ed/"},{t:"Business Communication for Success (University of Minnesota Libraries, CC BY-NC-SA 4.0)", url:"https://open.lib.umn.edu/businesscommunication/"}],
@@ -918,7 +920,7 @@ ICA.addUnit({
      summary:"How to write a summary at the top of a report, proposal or long message that a busy reader can act on alone.",
      levels:{
       starter:["An **executive summary** is a short summary at the start of a report or proposal. It is for readers who must decide and may read nothing else.","It is **informative**: it gives the findings and the recommendation themselves. A **descriptive** summary only says what the report covers (“This report discusses costs”), which doesn’t help a reader decide.","Long emails and threads need the same thing in small form: one or two lines at the top, starting with the word “Summary.”",{key:"Say what you found and what you recommend, first."}],
-      builder:["A usual order: what we recommend and what the reader must decide, by when; two or three main results, with the numbers that matter; the cost in money and time; one line on what else the report contains. Background and method get one line at most.","The summary must **stand on its own**. Write it last. Add nothing that isn’t in the report. Give facts, not pointers (“see Table 2”). Spell out abbreviations. Keep the balance: if results were mixed, say so. For a short report, a paragraph is enough; for a long one, many organizations ask for a page or less.","When you add someone to a thread, write what has been decided, what is still open and what you need from them by when. “See below” makes them read everything."],
+      builder:["Use this order: first, what you recommend and what the reader must decide, by when; then two or three main results, with the numbers that matter; then the cost in money and time; and last, one line on what else the report contains. Background and method get one line at most.","The summary must **stand on its own**. Write it last. Add nothing that isn’t in the report. Give facts, not pointers (“see Table 2”). Spell out abbreviations. Keep the balance: if results were mixed, say so. For a short report, a paragraph is enough; for a long one, many organizations ask for a page or less.","When you add someone to a thread, write what has been decided, what is still open and what you need from them by when. “See below” makes them read everything."],
       pro:["An executive summary is not an introduction. An introduction says what the report will do; the summary says what it found. Readers who read only an introduction learn nothing they can act on.","Plain-language guidance supports putting the point first: the Federal Plain Language Guidelines (2011) advise placing the main idea before exceptions and conditions (III.b.4), and Digital.gov’s guide (2025) advises starting with the purpose and the bottom line. The UK government’s guidance has its own rules for the short summary under a web page title.","“TL;DR” (“too long; didn’t read”) is common online but unfamiliar to many readers at work, and it can sound dismissive. “Summary:” or “In short:” work in every setting. Where decisions depend on numbers, give the numbers in the summary; a summary with only adjectives (“significant,” “strong”) makes readers open the report anyway."]},
      related:["summarizing-fairly","short-reports","writing-proposals","point-first-openings","spoken-updates"],
      read:[{book:"fplg", where:"Section III.b.4 “Place the main idea before exceptions and conditions”"},{book:"govukw", where:"Writing guidelines: “Write clear summaries”"}],
@@ -927,9 +929,9 @@ ICA.addUnit({
     {id:"short-reports", title:"Short reports: progress, incidents and findings", aka:["progress report","status report","incident report","trip report","recommendation report","findings and recommendations","blameless report"], tags:["writing","reports","work"],
      summary:"Common kinds of short report, one shape that fits most of them, and how to keep facts, interpretations and recommendations apart.",
      levels:{
-      starter:["A **short report** tells a reader what happened or what was found, so they can understand, decide or act. Common kinds: a **progress report** (during a project), an **incident report** (after something went wrong), a **trip or event report** (after a visit or course) and a **recommendation report** (before a decision).","One shape fits most of them: summary first; then only the background the reader needs; what happened or what was found; what it means; recommendations and next steps; details in an appendix or a link.",{key:"The point and the next step first; the story after, if at all."}],
+      starter:["A **short report** tells a reader what happened or what was found, so they can understand, decide or act. The common kinds are a **progress report** (during a project), an **incident report** (after something went wrong), a **trip or event report** (after a visit or course) and a **recommendation report** (before a decision).","One shape fits most of them: the summary first, then only the background the reader needs, what happened or what was found, what it means, recommendations and next steps, and the details in an appendix or a link.",{key:"Put the point and the next step first, and the story after, if at all."}],
       builder:["Keep three kinds of statement apart. A **finding** is a fact you checked (“The freezer reached 8 °C”). An interpretation explains it and may be wrong, so hedge it (“probably,” “seems”). A **recommendation** says what should happen and follows from the findings. Signal words help: “We found,” “This suggests,” “We recommend.”","A **progress report** gives the status (on track, at risk, late) in one line, then what is done, what is next with dates, problems, and the help needed from whom by when. The last part is often the most useful.","An **incident report** gives facts, times and effects, what was done, the likely cause and what will change. It describes actions, not characters."],
-      pro:["Blame works against the purpose of an incident report: people who expect blame often hide mistakes, and the cause stays. Many organizations ask for blame-free reports, which still record who did what but look for causes in processes that can be fixed: a latch that looks closed, a schedule nobody checks.","Numbers in reports need what they count and their unit, and should be rounded only as far as the reader needs. When several items are compared on the same points, a small table is clearer than a paragraph; the Federal Plain Language Guidelines advise tables for complex material (III.d.3).","“Reports must be impersonal and passive” is a common belief, not a rule. Plain-language guidance favors the active voice and pronouns (FPLG III.a.1.i, III.a.2.ii): “We tested the alarm” says who acted. Some fields and organizations have a house style; follow it where it exists."]},
+      pro:["Blame works against the purpose of an incident report: people who expect blame often hide mistakes, and the cause stays. Many organizations ask for blame-free reports, which still record who did what but look for causes in processes that can be fixed: a latch that looks closed, a schedule nobody checks.","Numbers in reports need what they count and their unit, and should be rounded only as far as the reader needs. When several items are compared on the same points, a small table is clearer than a paragraph; the Federal Plain Language Guidelines advise tables for complex material (III.d.3).","“Reports must be impersonal and passive” is a common belief, not a rule. Plain-language guidance favors the active voice and pronouns (Federal Plain Language Guidelines III.a.1.i and III.a.2.ii): “We tested the alarm” says who acted. Some fields and organizations have a house style; follow it where it exists."]},
      related:["executive-summaries","writing-proposals","writing-meeting-notes","active-or-passive","misleading-numbers"],
      read:[{book:"twe2", where:"Section 7.5 “Progress Reports” and Section 7.6 “Short and Long Reports”"},{book:"bcs", where:"Chapter 9, “Report”"}],
      sources:[{t:"Technical Writing Essentials, expanded 2nd edition, 7.5 and 7.6 (BCcampus, CC BY 4.0)", url:"https://pressbooks.bccampus.ca/technicalwriting2ed/"},{t:"Federal Plain Language Guidelines (2011), copy kept by the Center for Plain Language", url:"https://centerforplainlanguage.org/learning-training/tools-training/"},{t:"Google SRE book: Postmortem culture", url:"https://sre.google/sre-book/postmortem-culture/"}],
@@ -938,7 +940,7 @@ ICA.addUnit({
      summary:"How to write a short proposal that a reader can say yes or no to: the ask, the problem, the solution, the cost, the risks.",
      levels:{
       starter:["A **proposal** asks a reader to approve, fund or do something. It can be a short email to a manager, a page for a committee or a long grant application. The reader must be able to say yes or no.","A short proposal answers the reader’s questions in order: what do you want from me; what is the problem; what do you propose; what will it cost; what could go wrong; yes or no, by when?","Put the ask in the first two sentences, and repeat it at the end.",{key:"Turn a complaint into a choice the reader can make."}],
-      builder:["**Evidence:** one or two specific facts (counts, dates, complaints, a small test) beat general claims such as “everyone wants this.” **Costs:** money and time, one-time and ongoing, and who pays if a plan fails. **Options:** say briefly what happens if nothing changes, or whether a smaller version is possible. **Scope:** say what is included and what isn’t, so the project doesn’t grow through small extra requests.","Ask: what is the first reason someone will say no? Answer the strongest objection in the proposal, briefly, with facts. Don’t dismiss it (“It will be fine”).","A trial with a clear check at the end (“After two months, we count online orders and wrong orders”) is often easier to approve than a permanent change."],
+      builder:["**Evidence:** one or two specific facts (counts, dates, complaints, a small test) beat general claims such as “everyone wants this.” **Costs:** give money and time, one-time and ongoing, and say who pays if a plan fails. **Options:** say briefly what happens if nothing changes, or whether a smaller version is possible. **Scope:** say what is included and what isn’t, so the project doesn’t grow through small extra requests.","Ask: what is the first reason someone will say no? Answer the strongest objection in the proposal, briefly, with facts. Don’t dismiss it (“It will be fine”).","A trial with a clear check at the end (“After two months, we count online orders and wrong orders”) is often easier to approve than a permanent change."],
       pro:["A **solicited** proposal answers someone else’s call, and their rules come first: check that you qualify, answer every question under their headings and in their order, use their words, and keep to the word limit and the deadline. Reviewers often score each part separately. An **unsolicited** proposal must first show that the problem deserves the reader’s time; for a large idea, many writers talk to the decision-maker informally before writing.","Honesty is practical as well as right. A hidden cost or an unmentioned risk found later damages trust in the writer, and the next proposal is harder. Length should fit the decision: a short email for a small change, a few pages for a large one.","Research proposals follow their own conventions (question, methods, timeline); see the Codex entry on research proposals. For persuasive letters and appeals to the public, see the units on persuasion."]},
      related:["executive-summaries","short-reports","research-proposal","clients-and-briefs"],
      read:[{book:"twe2", where:"Section 7.4 “Proposals”"},{book:"bcs", where:"Chapter 9, “Business Proposal”"}],
@@ -947,9 +949,9 @@ ICA.addUnit({
     {id:"writing-meeting-notes", title:"Writing up meeting notes and minutes", aka:["meeting notes","minutes","action items","open items","decisions","AI note-taker","how to take minutes"], tags:["writing","meetings","work"],
      summary:"How to turn a meeting into short notes that record decisions, action items and open items fairly, and how formal minutes differ.",
      levels:{
-      starter:["Meeting notes are a short record of what a meeting decided and who will do what. They are a summary, not a transcript.","A simple shape: a header (meeting, date, who came); a summary of two or three lines; decisions; **action items** (who does what, by when); **open items** (raised but not settled); the next meeting.","Send the notes within a day, and ask people to correct anything you got wrong.",{key:"Record what was done, not everything that was said."}],
-      builder:["Each action item needs **one named person**, a **task with a verb** and a clear end (“send,” “book,” “ask”), and **a date** (not “soon”). If the meeting didn’t decide who or when, ask before it ends. If it still isn’t decided, write “[date]” rather than inventing one.","Notes are a summary, so the fairness rules of summaries apply. Report views with neutral verbs (said, suggested, raised a concern), not loaded ones (complained, admitted, claimed). If people disagreed, say so, and how it was settled: a vote, the chair’s decision, or later.","**Formal minutes**, kept by many clubs, boards and committees, are an official record, usually with attendance, motions, votes and decisions. They are often approved at the next meeting, and the group’s own rules say what they must include."],
-      pro:["AI note-takers record a call and write a summary. Ask everyone’s consent before recording (in some places the law requires it), and note that many organizations have rules about where such tools may be used, especially for confidential meetings. Their summaries can miss decisions, mix up speakers or state things nobody said, so a person should check and correct them before they are sent.","The biggest value of notes often comes at the next meeting: reading out the action items shows what was done and what slipped. Open items keep unsettled questions from disappearing between meetings.","Taking notes while listening is a separate skill (see the Codex entry on notes from talks and meetings). Running the meeting well makes notes easier: a chair who ends each item with “So we decided… and who will…?” does half of the note-taker’s work."]},
+      starter:["Meeting notes are a short record of what a meeting decided and who will do what. They are a summary, not a transcript.","A simple shape has a header (the meeting, the date, who came), a summary of two or three lines, decisions, **action items** (who does what, by when), **open items** (raised but not settled) and the next meeting.","Send the notes within a day, and ask people to correct anything you got wrong.",{key:"Record what was done, not everything that was said."}],
+      builder:["Each action item needs **one named person**, a **task with a verb** and a clear end (“send,” “book,” “ask”), and **a date** (not “soon”). If the meeting didn’t decide who or when, ask before it ends. If it still isn’t decided, write “[date]” rather than inventing one.","Notes are a summary, so the fairness rules of summaries apply. Report views with neutral verbs (said, suggested, raised a concern), not loaded ones (complained, admitted, claimed). If people disagreed, say so, and say how it was settled: by a vote, by the chair’s decision, or left for later.","**Formal minutes**, kept by many clubs, boards and committees, are an official record, usually with attendance, motions, votes and decisions. They are often approved at the next meeting, and the group’s own rules say what they must include."],
+      pro:["AI note-takers record a call and write a summary. Ask for everyone’s consent before recording (in some places the law requires it), and note that many organizations have rules about where such tools may be used, especially for confidential meetings. Their summaries can miss decisions, mix up speakers or state things nobody said, so a person should check and correct them before they are sent.","The biggest value of notes often comes at the next meeting: reading out the action items shows what was done and what slipped. Open items keep unsettled questions from disappearing between meetings.","Taking notes while listening is a separate skill (see the Codex entry on notes from talks and meetings). Running the meeting well makes notes easier: a chair who ends each item with “So we decided… and who will…?” does half of the note-taker’s work."]},
      related:["meeting-notes","chairing-meetings","video-meetings","summarizing-fairly","short-reports"],
      read:[{book:"bcs", where:"Chapter 19, “Business and Professional Meetings”"}],
      sources:[{t:"Business Communication for Success (University of Minnesota Libraries, CC BY-NC-SA 4.0)", url:"https://open.lib.umn.edu/businesscommunication/"},{t:"Technical Writing Essentials, expanded 2nd edition (BCcampus, CC BY 4.0)", url:"https://pressbooks.bccampus.ca/technicalwriting2ed/"},{t:"Reporters Committee for Freedom of the Press: Recording guide (consent laws)", url:"https://www.rcfp.org/introduction-to-reporters-recording-guide/"}],
@@ -964,7 +966,7 @@ ICA.addUnit({
     {id:"tldr-line", term:"Summary line (TL;DR)", def:"One or two lines at the top of a long message that give its point. Online, people often mark it “TL;DR” (“too long; didn’t read”); at work, “Summary:” is clearer.", codex:"executive-summaries"},
     {id:"short-report", term:"Short report", def:"A report, from an email to a few pages, that tells a reader what happened or what was found, so they can understand, decide or act.", codex:"short-reports"},
     {id:"progress-report", term:"Progress report", def:"A report during a project that gives its status, what is done, what is next, the problems and the help needed. Also called a status report or an update.", codex:"short-reports"},
-    {id:"incident-report", term:"Incident report", def:"A report on something that went wrong: what happened, when, its effects, what was done and what will stop it happening again, written without blame.", codex:"short-reports"},
+    {id:"incident-report", term:"Incident report", def:"A report on something that went wrong: what happened, when, its effects, what was done and what will keep it from happening again, written without blame.", codex:"short-reports"},
     {id:"report-finding", term:"Finding (in a report)", def:"A fact or result the writer checked, such as a count, a measurement or a date. It is kept apart from interpretations and recommendations.", codex:"short-reports"},
     {id:"report-recommendation", term:"Recommendation (in a report)", def:"A statement of what should happen next, which follows from the findings, such as “We recommend a door alarm.”", codex:"short-reports"},
     {id:"written-proposal", term:"Proposal", def:"Writing that asks a reader to approve, fund or do something, and gives them what they need to decide: the problem, the solution, the cost, the risks and the ask.", codex:"writing-proposals"},
@@ -975,14 +977,14 @@ ICA.addUnit({
   ],
   bank:[
     {id:"w1u9-q01", lesson:"w1u9-l1", level:1, q:"What is a summary?", options:[
-      {t:"A text’s main points, in your own words, much shorter, with credit", ok:true, why:"Shorter, main ideas only, your own words, and the source named."},
+      {t:"A text’s main points, in your own words, much shorter, with credit", ok:true, why:"It is shorter, with the main ideas only, in your own words, and with the source named."},
       {t:"A copy of the first paragraph of a text, which usually holds the main point", why:"The first paragraph may not hold the point, and copying is not summarizing."},
       {t:"Your opinion of a text", why:"That is a review or a response. A summary reports what the source says."},
       {t:"One passage restated in your own words at about the same length", why:"That is a paraphrase."}]},
     {id:"w1u9-q02", lesson:"w1u9-l1", level:2, q:"Source: “The city pool will reopen on July 1 after repairs, with longer evening hours.” Which one-sentence summary gives the point?", options:[
-      {t:"This notice is about the city pool.", why:"Only the topic."},
+      {t:"This notice is about the city pool.", why:"It gives only the topic."},
       {t:"The city pool has been repaired.", why:"Background: it leaves out when it reopens and what changes."},
-      {t:"The city pool reopens on July 1, with longer evening hours.", ok:true, why:"What, when and what is new."},
+      {t:"The city pool reopens on July 1, with longer evening hours.", ok:true, why:"It says what happens, when, and what is new."},
       {t:"Pools need repairs from time to time.", why:"A general statement, not the point of this notice."}]},
     {id:"w1u9-q03", lesson:"w1u9-l1", level:2, q:"Source: “The new road layout could reduce accidents at the intersection.” Which summary keeps the meaning?", options:[
       {t:"The new layout will end all accidents at the busy intersection.", why:"“Could reduce” became “will end”: much stronger."},
@@ -996,8 +998,8 @@ ICA.addUnit({
       {t:"The balance: she cherry-picked one side", ok:true, why:"The source gives both sides equally; the summary gives one."}]},
     {id:"w1u9-q05", lesson:"w1u9-l1", level:2, q:"Source: “Long commutes leave many workers with little time for exercise.” Which version is patchwriting?", options:[
       {t:"Lengthy commutes leave numerous workers with little time for exercise.", ok:true, why:"The source’s structure is kept, with a few words swapped."},
-      {t:"Workers who travel far to their jobs often can’t find time to exercise, the study says.", why:"New words and a new structure, with credit."},
-      {t:"The study links long trips to work with less exercise.", why:"A short summary in new words."},
+      {t:"Workers who travel far to their jobs often can’t find time to exercise, the study says.", why:"It uses new words and a new structure, with credit."},
+      {t:"The study links long trips to work with less exercise.", why:"It is a short summary in new words."},
       {t:"The study says long commutes leave “little time for exercise.”", why:"The copied words are quoted, with credit."}]},
     {id:"w1u9-q06", lesson:"w1u9-l1", level:1, q:"What does a signal phrase such as “According to the council…” do in a summary?", options:[
       {t:"It makes the summary longer", why:"Length is not its job."},
@@ -1016,9 +1018,9 @@ ICA.addUnit({
       {t:"It never includes numbers, only general statements", why:"It includes the numbers that matter."}]},
     {id:"w1u9-q09", lesson:"w1u9-l2", level:2, q:"Which sentence is from a descriptive summary?", options:[
       {t:"Section 2 examines staff opinions of the new schedule.", ok:true, why:"It says what a section covers, not what it found."},
-      {t:"Most staff prefer the new schedule to the old one, by a wide margin.", why:"A finding: informative."},
-      {t:"We recommend keeping it.", why:"A recommendation: informative."},
-      {t:"It costs $200 less a month.", why:"A result: informative."}]},
+      {t:"Most staff prefer the new schedule to the old one, by a wide margin.", why:"It gives a finding, so it is informative."},
+      {t:"We recommend keeping it.", why:"It gives a recommendation, so it is informative."},
+      {t:"It costs $200 less a month.", why:"It gives a result, so it is informative."}]},
     {id:"w1u9-q10", lesson:"w1u9-l2", level:2, q:"What usually comes first in an executive summary?", options:[
       {t:"How the data was collected", why:"Method gets one line at most, and not first."},
       {t:"The history of the project, starting from when the idea was first discussed by the team", why:"Background is the least needed part."},
@@ -1047,7 +1049,7 @@ ICA.addUnit({
     {id:"w1u9-q15", lesson:"w1u9-l3", level:1, q:"Which is NOT one of the usual parts of a progress report?", options:[
       {t:"Status: on track, at risk or late", why:"This is usually the first line."},
       {t:"What is done, and what is next", why:"These are core parts."},
-      {t:"Problems, and the help needed", why:"Often the most useful part."},
+      {t:"Problems, and the help needed", why:"This is often the most useful part."},
       {t:"A day-by-day diary of the writer’s work", ok:true, why:"Readers need results and status, not a diary."}]},
     {id:"w1u9-q16", lesson:"w1u9-l3", level:2, q:"“This suggests that the new shop layout confused some customers.” What kind of statement is this?", options:[
       {t:"A finding", why:"It isn’t a checked fact; “suggests” marks it as a reading of the facts."},
@@ -1055,15 +1057,15 @@ ICA.addUnit({
       {t:"A recommendation", why:"It doesn’t say what should happen."},
       {t:"A summary line", why:"It is one statement inside a report, not a summary of it."}]},
     {id:"w1u9-q17", lesson:"w1u9-l3", level:2, q:"Which first line suits a progress report on a project that is on schedule?", options:[
-      {t:"Status: on track for the June 30 opening.", ok:true, why:"The status and the date, in one line."},
-      {t:"Everything is going really, really well, and we are all very happy with how the project is going.", why:"Feelings, no date."},
-      {t:"I have done a lot this month.", why:"About effort, not status."},
-      {t:"As you know, the project began in January.", why:"Background the reader has."}]},
+      {t:"Status: on track for the June 30 opening.", ok:true, why:"It gives the status and the date in one line."},
+      {t:"Everything is going really, really well, and we are all very happy with how the project is going.", why:"It gives feelings, but no status and no date."},
+      {t:"I have done a lot this month.", why:"It is about effort, not status."},
+      {t:"As you know, the project began in January.", why:"It gives background the reader already has."}]},
     {id:"w1u9-q18", lesson:"w1u9-l3", level:3, q:"An incident report says: “The lazy cleaner left the floor wet, and a customer fell.” What is the best rewrite?", options:[
-      {t:"A customer fell. The cleaner should be more careful.", why:"Still blame, and no facts about when or why."},
+      {t:"A customer fell. The cleaner should be more careful.", why:"It still blames, and it gives no facts about when or why."},
       {t:"At 10:20 a.m., a customer slipped on the wet floor by aisle 3. No warning sign was out.", ok:true, why:"Time, place, what happened and a fixable cause, without blame."},
-      {t:"Someone fell, which was unfortunate.", why:"Vague: no time, no place, no cause."},
-      {t:"The cleaner is to blame for the accident, because keeping the floor dry is the cleaner’s job.", why:"Blame, with no time, place or fixable cause."}]},
+      {t:"Someone fell, which was unfortunate.", why:"It is vague. It gives no time, no place and no cause."},
+      {t:"The cleaner is to blame for the accident, because keeping the floor dry is the cleaner’s job.", why:"It blames the cleaner and gives no time, place or fixable cause."}]},
     {id:"w1u9-q19", lesson:"w1u9-l3", level:1, q:"What is the main purpose of an incident report?", options:[
       {t:"To find someone to punish", why:"Blame tends to make people hide mistakes."},
       {t:"To show that the writer and their team were not involved in what happened", why:"That is not the report’s job."},
@@ -1076,7 +1078,7 @@ ICA.addUnit({
       {t:"When the main point is a single recommendation", why:"One recommendation fits in a sentence."}]},
     {id:"w1u9-q21", lesson:"w1u9-l3", level:3, q:"Ebru’s report on a two-day course tells what happened on day 1, then on day 2. Her manager wants to know whether the team should take the course. What should Ebru change?", options:[
       {t:"Add more detail about each session, so the manager can see everything that happened", why:"More story makes the point harder to find."},
-      {t:"Start with what she learned that matters to the team, and her recommendation", ok:true, why:"The point and the next step first; the story after, if at all."},
+      {t:"Start with what she learned that matters to the team, and her recommendation", ok:true, why:"The point and the next step come first. The story comes after, if at all."},
       {t:"Put day 2 before day 1", why:"Any order of events still hides the point."},
       {t:"Remove her recommendation", why:"The recommendation is what the manager needs."}]},
     {id:"w1u9-q22", lesson:"w1u9-l4", level:1, q:"What makes a piece of writing a proposal?", options:[
@@ -1091,23 +1093,23 @@ ICA.addUnit({
       {t:"A progress report", why:"He is asking for money, not reporting progress."}]},
     {id:"w1u9-q24", lesson:"w1u9-l4", level:2, q:"Which is the strongest evidence for a proposal to add a second evening class?", options:[
       {t:"The class is very popular, everyone who takes it says they love it, and many more people want to join.", why:"General claims with nothing counted: “everyone” and “many more” can’t be checked."},
-      {t:"Other schools have more classes.", why:"Says nothing about this class."},
+      {t:"Other schools have more classes.", why:"It says nothing about this class."},
       {t:"I think it would be a good idea.", why:"An opinion, not evidence the committee can weigh."},
-      {t:"For three terms, the class filled within two days, with 15 to 22 people on the waiting list.", ok:true, why:"Specific, counted and repeated over time."}]},
+      {t:"For three terms, the class filled within two days, with 15 to 22 people on the waiting list.", ok:true, why:"It is specific, counted and repeated over time."}]},
     {id:"w1u9-q25", lesson:"w1u9-l4", level:3, q:"A foundation’s form asks for “Need,” “Plan,” “Budget” and “Evaluation,” with 300 words for each. Zara wants to write one 1,200-word essay instead. What should she do?", options:[
       {t:"Write the essay, since the total length is the same", why:"Reviewers may not find each answer where they score it."},
       {t:"Write 2,000 words to show how serious she is", why:"Over the limit, and many funders don’t read long applications."},
       {t:"Answer each heading in order, within its limit", ok:true, why:"A solicited proposal follows the rules of the person who asked."},
       {t:"Skip “Evaluation,” since it is hard to predict", why:"An unanswered part often loses points."}]},
     {id:"w1u9-q26", lesson:"w1u9-l4", level:2, q:"Which cost section is most complete for a proposal to start a shared online calendar?", options:[
-      {t:"$6 a month, plus about 3 hours to set up and 10 minutes a week to keep up to date.", ok:true, why:"Money and time, one-time and ongoing."},
-      {t:"It’s basically free.", why:"Vague, and leaves out the time."},
-      {t:"$6 a month.", why:"Leaves out the time it takes."},
+      {t:"$6 a month, plus about 3 hours to set up and 10 minutes a week to keep up to date.", ok:true, why:"It gives money and time, both one-time and ongoing."},
+      {t:"It’s basically free.", why:"It is vague, and it leaves out the time."},
+      {t:"$6 a month.", why:"It leaves out the time it takes."},
       {t:"The benefits are far greater than the costs, which are not worth listing here in detail.", why:"The reader should judge that, and needs the costs to do so."}]},
     {id:"w1u9-q27", lesson:"w1u9-l4", level:3, q:"Kalani proposes moving a weekly meeting online. The likely objection is “People won’t join.” Which answer belongs in the proposal?", options:[
-      {t:"I’m sure everyone will join.", why:"A promise without facts."},
+      {t:"I’m sure everyone will join.", why:"It makes a promise without facts."},
       {t:"People who don’t join will have only themselves to blame.", why:"This argues with readers instead of answering."},
-      {t:"In our two online trial meetings, 18 and 21 of 24 members joined.", ok:true, why:"Facts that answer the worry directly."},
+      {t:"In our two online trial meetings, 18 and 21 of 24 members joined.", ok:true, why:"It gives facts that answer the worry directly."},
       {t:"Leave it out, so nobody raises it.", why:"Readers think of it anyway."}]},
     {id:"w1u9-q28", lesson:"w1u9-l4", level:1, q:"Why should a proposal say what is included and what isn’t?", options:[
       {t:"So the project doesn’t grow through small extra requests later", ok:true, why:"Clear scope helps prevent scope creep."},
@@ -1121,19 +1123,19 @@ ICA.addUnit({
       {t:"a short summary of decisions and who will do what", ok:true, why:"Notes are a summary, not a transcript."}]},
     {id:"w1u9-q30", lesson:"w1u9-l5", level:2, q:"Which action item is complete?", options:[
       {t:"Look into the parking problem.", why:"No person, no clear end, no date."},
-      {t:"Parking: Ola.", why:"A person, but no task and no date."},
-      {t:"Ola: email the landlord about two visitor parking spaces, by April 4.", ok:true, why:"A person, a task with a verb, and a date."},
+      {t:"Parking: Ola.", why:"It names a person, but no task and no date."},
+      {t:"Ola: email the landlord about two visitor parking spaces, by April 4.", ok:true, why:"It names a person, a task with a verb, and a date."},
       {t:"Someone from the committee to sort out the visitor parking problem as soon as possible.", why:"No person, and “soon” is not a date."}]},
     {id:"w1u9-q31", lesson:"w1u9-l5", level:2, q:"Which verb is the most neutral for recording a member’s view in notes?", options:[
-      {t:"insisted", why:"Suggests the person was stubborn."},
-      {t:"admitted", why:"Suggests they were hiding something."},
-      {t:"complained", why:"Judges the comment as negative."},
+      {t:"insisted", why:"It suggests the person was stubborn."},
+      {t:"admitted", why:"It suggests they were hiding something."},
+      {t:"complained", why:"It judges the comment as negative."},
       {t:"suggested", ok:true, why:"Reports what they did without judging it."}]},
     {id:"w1u9-q32", lesson:"w1u9-l5", level:3, q:"At a club meeting, members disagreed about raising the fee. After discussion, they voted 11 to 4 for the raise. How should the notes record this?", options:[
-      {t:"The fee will rise.", why:"True, but it hides that there was a vote and how it went."},
+      {t:"The fee will rise.", why:"It is true, but it hides that there was a vote and how it went."},
       {t:"Decided by vote (11 to 4): the fee will rise. Some members were concerned about cost.", ok:true, why:"The decision, how it was settled and the concern, briefly and neutrally."},
-      {t:"Everyone agreed to raise the fee.", why:"Not true: four members voted against."},
-      {t:"A long and difficult argument happened, and in the end the fee is going up, unfortunately.", why:"Loaded words and the note-taker’s view."}]},
+      {t:"Everyone agreed to raise the fee.", why:"It isn’t true: four members voted against."},
+      {t:"A long and difficult argument happened, and in the end the fee is going up, unfortunately.", why:"It uses loaded words and gives the note-taker’s view."}]},
     {id:"w1u9-q33", lesson:"w1u9-l5", level:1, q:"What is an open item in meeting notes?", options:[
       {t:"A question raised but not settled, with when it comes back", ok:true, why:"Recording it keeps it from being lost."},
       {t:"A decision that everyone agreed on", why:"That goes under decisions."},

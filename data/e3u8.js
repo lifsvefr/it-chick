@@ -1097,7 +1097,7 @@ ICA.addUnit({id:"e3u8",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["室", "room", "On シツ", "[教]{きょう}[室]{しつ} classroom · [和]{わ}[室]{しつ} Japanese-style room · [会]{かい}[議]{ぎ}[室]{しつ} meeting room"],
-                ["館", "large building, hall", "On カン", "[図]{と}[書]{しょ}[館]{かん} library · [映]{えい}[画]{が}[館]{かん} cinema · [旅]{りょ}[館]{かん} Japanese-style inn"],
+                ["館", "large building, hall", "On カン", "[図]{と}[書]{しょ}[館]{かん} library · [映]{えい}[画]{が}[館]{かん} movie theater · [旅]{りょ}[館]{かん} Japanese-style inn"],
                 ["院", "institution", "On イン", "[病]{びょう}[院]{いん} hospital · [大]{だい}[学]{がく}[院]{いん} graduate school · [入]{にゅう}[院]{いん} going into hospital"],
                 ["堂", "hall", "On ドウ", "[食]{しょく}[堂]{どう} cafeteria, dining hall · [講]{こう}[堂]{どう} auditorium"]
               ]},
@@ -1667,7 +1667,7 @@ ICA.addUnit({id:"e3u8",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["写", "copy; photograph", "On シャ · Kun うつ(す), うつ(る)", "[写]{しゃ}[真]{しん} photo · [写]{うつ}す copy · [写]{うつ}る appear (in a photo)"],
-                ["映", "reflect; project", "On エイ · Kun うつ(る), うつ(す)", "[映]{えい}[画]{が} film · [映]{えい}[画]{が}[館]{かん} cinema · [映]{うつ}る be reflected"]
+                ["映", "reflect; project", "On エイ · Kun うつ(る), うつ(す)", "[映]{えい}[画]{が} movie · [映]{えい}[画]{が}[館]{かん} movie theater · [映]{うつ}る be reflected"]
               ]},
             "写 and 映 can both be read うつる and うつす. [写]{うつ}る is to appear in a photo, and [映]{うつ}る is to be reflected in a mirror or shown on a screen. Lesson 11 practices choosing between them.",
             {h:"Your turn 2"},
@@ -2365,7 +2365,7 @@ ICA.addUnit({id:"e3u8",
             {table:[
                 ["Kanji", "Meaning", "Main readings", "Common words"],
                 ["音", "sound", "On オン, イン · Kun おと", "[音]{おと} sound · [音]{おん}[楽]{がく} music · [発]{はつ}[音]{おん} pronunciation"],
-                ["画", "picture; stroke", "On ガ, カク", "[映]{えい}[画]{が} film · [計]{けい}[画]{かく} plan · [画]{かく}[数]{すう} number of strokes"]
+                ["画", "picture; stroke", "On ガ, カク", "[映]{えい}[画]{が} movie · [計]{けい}[画]{かく} plan · [画]{かく}[数]{すう} number of strokes"]
               ]}
           ]},
         {h:"Ways, times and things: 方, 度 and 事",
@@ -3113,7 +3113,7 @@ ICA.addUnit({id:"e3u8",
           ]},
         {h:"Check Your turn 3",
          body:[
-            "**Model for Your turn 3** (yours will be different): (a) 15 minutes after dinner: N4 kanji at 10 new cards a day, then N4 words at 5. (b) One page of a Tadoku reader on the train. (c) On Sundays, one longer text in two passes, and five kanji written by hand. (d) The December test, after a look at the official sample questions.",
+            "**Model for Your turn 3** (yours will be different): (a) Every day after dinner: N4 kanji at 10 new cards a day, then N4 words at 5. (b) One page of a Tadoku reader on the train. (c) On Sundays, one longer text in two passes, and five kanji written by hand. (d) The December test, after a look at the official sample questions.",
             {list:["Small enough to keep on a busy day.", "Both decks, kanji and words.", "Some real reading as well as cards.", "A time of day, so the habit has a place."]},
             {key:"Forgetting is part of learning. Press Again without guilt, come back tomorrow, and the kanji will stay."},
             {lab:"kl-n4", t:"Practice: today’s N4 kanji review"},
@@ -3625,7 +3625,7 @@ ICA.addUnit({id:"e3u8",
               ["Once a week", "One longer text in two passes", "15 min"],
               ["Before the test", "Official sample questions on jlpt.jp", "1 hour"]
             ]},
-          "At 10 new cards a day, the 167 kanji take 17 days and the 697 words about ten weeks. Reviews grow as you add cards: if your daily reviews take more than 20 minutes, add fewer new cards for a while.",
+          "At 10 new cards a day, the 167 kanji take 17 days and the 697 words about ten weeks. Reviews grow as you add cards: if your daily reviews start to feel too long, add fewer new cards for a while.",
           "The JLPT N4 has three sections: Vocabulary (25 minutes), Grammar · Reading (55 minutes) and Listening (35 minutes). There are two scoring sections, Language Knowledge (Vocabulary/Grammar) · Reading (0–120) and Listening (0–60). To pass you need 90 of 180 overall, at least 38 in the first and at least 19 in Listening."
         ],
        pro:["**Why daily works.** A large review of spacing research (Cepeda and colleagues, 2006, 317 experiments) found that spacing study over time improves long-term memory, and that the best gap grows with how long you want to remember. The Lab’s boxes (1, 3, 7, 14, 30, 60 and 120 days) follow that idea.", "**Test planning.** The JLPT is held in July and December, though some places hold only one of the two. Applications close well before the test, through the local host institution listed on jlpt.jp; check the dates there, since details change. In late November 2026 jlpt.jp was “temporarily suspended due to ongoing maintenance”. If it doesn’t open, try again later, email the Japan Foundation (jlptinfo@jpf.go.jp) or ask your local host institution; for a test in Japan, the JEES site (info.jees-jlpt.jp) has the details. Since the December 2025 test, N4 score reports with a total of 90 or more also show the CEFR level A2 as reference information for reading and listening.", "**Balance.** The Lab trains recognition; the test also needs grammar in context and listening. Pair it with the grammar units (5–7), the official sample questions, and listening practice such as the audio of the free *IRODORI* course.", "**After N4.** Units 9–12 of this course aim at N3, with 370 more kanji in the Lab’s N3 deck. Keep the same routine and raise the reading."]},
@@ -3798,7 +3798,7 @@ ICA.addUnit({id:"e3u8",
      options:[
         {t:"[図]{と}[書]{しょ}[館]{かん}", ok:true, why:"A library: 〜館 is a large public building."},
         {t:"[本]{ほん}[屋]{や}", why:"A bookshop sells books; 〜屋 is a shop."},
-        {t:"[映]{えい}[画]{が}[館]{かん}", why:"A cinema shows films."},
+        {t:"[映]{えい}[画]{が}[館]{かん}", why:"A movie theater shows movies."},
         {t:"[病]{びょう}[院]{いん}", why:"A hospital: 〜院 is an institution."}
       ]},
     {id:"e3u8-q13",

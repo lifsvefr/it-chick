@@ -1,13 +1,13 @@
 /* International Studies · Unit 3 · Research methods for international studies */
 ICA.addUnit({
   id:"e4u3", track:"e4", n:3, title:"Research methods for international studies", icon:"🧪",
-  blurb:"How IR scholars turn a puzzle into a study they can defend. It covers explaining and understanding, concepts and units, case studies and process tracing, discourse, archives and elite interviews. It also covers the big datasets, what regression can and can’t show, and the path from question to master’s thesis.",
+  blurb:"How IR scholars turn a puzzle into a study they can defend. It covers explaining and understanding, concepts and units, case studies and process tracing, discourse, archives and elite interviews. It also covers the big datasets, what regression can and can’t show, and the path from question to master’s dissertation.",
   goals:[
     "Turn an IR topic into a puzzle-driven research question, and say whether it asks for explanation or understanding",
     "Choose and justify cases (most-similar, most-different, typical, deviant, crucial) and trace a causal process with evidence tests",
     "Use discourse analysis, content analysis, archives, elite interviews and fieldwork, with source criticism and reflexivity",
     "Read the main IR datasets and regression results critically: what a coefficient means, and why correlation is not causation",
-    "Plan an IR literature review, research proposal and master’s thesis, including the ethics of fieldwork abroad and on sensitive topics"
+    "Plan an IR literature review, research proposal and master’s dissertation, including the ethics of fieldwork abroad and on sensitive topics"
   ],
   read:[
     {book:"ipsrm", where:"Chapters 3–9, from “The Scientific Method” to “Research Ethics”", note:"A short, introductory methods textbook for political science. Its examples are mostly from US politics; read it alongside these lessons, which add the international cases and the debates."},
@@ -55,7 +55,7 @@ ICA.addUnit({
         ["Evidence","Patterns across cases, often counted","Texts, speeches, interviews, practices, read in context"],
         ["Good answer","A cause that holds across cases","A convincing reconstruction of meanings"]
       ]},
-      "A related distinction comes from Alexander Wendt (1998). A **causal** claim says X brought about Y. A [[constitutive-claim|constitutive]] claim says what makes Y what it is. For example, “a state is sovereign because other states recognise it” is not about a cause that came first. It is about what sovereignty consists of. Many interpretive projects make constitutive claims, and judging them by causal standards (or the reverse) is a common seminar mistake."
+      "A related distinction comes from Alexander Wendt (1998). A **causal** claim says X brought about Y. A [[constitutive-claim|constitutive]] claim says what makes Y what it is. For example, “a state is sovereign because other states recognize it” is not about a cause that came first. It is about what sovereignty consists of. Many interpretive projects make constitutive claims, and judging them by causal standards (or the reverse) is a common seminar mistake."
      ]},
     {h:"Positivism and interpretivism in plain words", body:[
       "Behind the two stories lie different answers to four questions, which seminars name with four big words. Think of them as a stack: each layer shapes the one below.",
@@ -74,11 +74,11 @@ ICA.addUnit({
       {table:[
         ["Concept","One measure","Another measure"],
         ["War","Correlates of War: at least 1,000 battle-related deaths","UCDP: armed conflict from 25 battle-related deaths a year; “war” from 1,000"],
-        ["Democracy","V-Dem: many indices, from electoral to liberal and participatory","A simple yes/no: were there free, competitive elections?"],
+        ["Democracy","V-Dem: many indices, from electoral to liberal and participatory","A simple yes-or-no test: were there free, competitive elections?"],
         ["Power","Material capabilities (population, industry, military): the CINC score","Influence: getting others to do what they otherwise would not"]
       ]},
       {warn:"Before comparing studies, check that they define and measure the concept the same way. Two studies of “war” can disagree simply because they count different things."},
-      {ex:"**Task:** Turn “middle power” into something you can measure, for a thesis on Asia-Pacific diplomacy.\n1. First I list the attributes scholars use, because a concept is defined by them. Some define middle powers by position (neither great nor small in capabilities). Some define them by behavior (building coalitions, mediating). Some define them by identity (governments that call themselves middle powers).\n2. Next I choose, and say why, because the choice decides which cases count. For a thesis about diplomatic behavior I choose position plus behavior, so that self-description alone isn’t enough.\n3. Then I pick indicators, because each attribute needs evidence. Position: rank in GDP and in military spending (World Bank WDI, SIPRI). Behavior: the number of multilateral initiatives a state led or co-led in a set period. I code these from official records.\n4. Then I check for concept stretching with Sartori’s ladder, because adding cases can empty the concept. If my definition lets in thirty states from several continents, I move down the ladder and add an attribute, such as an active role in the region.\n5. Finally I write the definition with its scope.\n**Result:** “In this study a middle power is a state ranked roughly 10th to 30th in both GDP and military spending that, between 2010 and 2025, led or co-led at least two multilateral initiatives in the Asia-Pacific.” Every number here is a choice you must justify, and another study could choose differently.\n**Common mistake:** using the label because a government uses it about itself. That measures identity, not position or behavior. Say which one you mean.", label:"Worked example: operationalizing a slippery concept"}
+      {ex:"**Task:** Turn “middle power” into something you can measure, for a dissertation on Asia-Pacific diplomacy.\n1. First I list the attributes scholars use, because a concept is defined by them. Some define middle powers by position (neither great nor small in capabilities). Some define them by behavior (building coalitions, mediating). Some define them by identity (governments that call themselves middle powers).\n2. Next I choose, and say why, because the choice decides which cases count. For a dissertation about diplomatic behavior I choose position plus behavior, so that self-description alone isn’t enough.\n3. Then I pick indicators, because each attribute needs evidence. Position: rank in GDP and in military spending (World Bank WDI, SIPRI). Behavior: the number of multilateral initiatives a state led or co-led in a set period. I code these from official records.\n4. Then I check for concept stretching with Sartori’s ladder, because adding cases can empty the concept. If my definition lets in thirty states from several continents, I move down the ladder and add an attribute, such as an active role in the region.\n5. Finally I write the definition with its scope.\n**Result:** “In this study a middle power is a state ranked roughly 10th to 30th in both GDP and military spending that, between 2010 and 2025, led or co-led at least two multilateral initiatives in the Asia-Pacific.” Every number here is a choice you must justify, and another study could choose differently.\n**Common mistake:** using the label because a government uses it about itself. That measures identity, not position or behavior. Say which one you mean.", label:"Worked example: operationalizing a slippery concept"}
      ]},
     {h:"Units and levels of analysis", body:[
       "The primer’s [[levels-of-analysis|levels of analysis]] (individual, state, system) tell you **where** an explanation looks. The [[unit-of-analysis|unit of analysis]] tells you **what each observation is**. IR datasets use some distinctive units:",
@@ -94,7 +94,7 @@ ICA.addUnit({
     {h:"Common traps in IR research design", body:[
       {list:[
         "**A topic dressed as a question.** “China–Japan relations” is not yet research.",
-        "**A question too big for the time.** “What explains world order?” fits a lifetime, not a master’s thesis.",
+        "**A question too big for the time.** “What explains world order?” fits a lifetime, not a master’s dissertation.",
         "**An answer hidden in the question.** “Why did the sanctions fail?” assumes they failed; first show what failure means and that it happened.",
         "**Theory as decoration.** A theory chapter that is never used again in the analysis. Unit 2 of this track shows how to make a framework do work.",
         "**A method chosen before the question.** Learning regression is not a reason to use it; the question decides.",
@@ -116,7 +116,7 @@ ICA.addUnit({
     {id:"e4u3-l1-x2", type:"mcq", q:"Which of these is a “how-possible” question in Doty’s sense?", options:[
       {t:"How did documents make intervening in a country seem natural?", ok:true, why:"Right. It asks how official texts represented a people so that intervention seemed natural and necessary: what made a policy thinkable, through the meanings in texts, rather than which cause produced it."},
       {t:"Why did the government decide to intervene in 1950 rather than in 1955?", why:"This is a why-question about timing and causes."},
-      {t:"How many troops did the government send?", why:"This is a descriptive what/how-many question, even though it starts with “how”."},
+      {t:"How many troops did the government send?", why:"This is a descriptive question about numbers, even though it starts with “how”."},
       {t:"Should the government have intervened?", why:"This is a normative question about what ought to have been done."}
     ]},
     {id:"e4u3-l1-x3", type:"sort", q:"Is each research aim mainly explaining (causes across cases) or understanding (meanings from the inside)?", buckets:["Explaining","Understanding"], items:[
@@ -150,7 +150,7 @@ ICA.addUnit({
       {t:"One detailed case study of a single war.", why:"A case can probe the mechanism, but a claim about how rarely something happens across all pairs needs many observations."}
     ]},
     {id:"e4u3-l1-x8", type:"spot", q:"A draft proposal paragraph. Tap the sentences that show a design trap.", ask:"a design trap", parts:[
-      {t:"This thesis examines China–Japan relations.", flag:true, why:"A topic, not a question. What about the relations, when, and what is puzzling?"},
+      {t:"This dissertation examines China–Japan relations.", flag:true, why:"A topic, not a question. What about the relations, when, and what is puzzling?"},
       " ",
       {t:"It asks why Japan’s aid program failed in Southeast Asia.", flag:true, why:"The question assumes its answer. First define “failure” and show that it happened."},
       " ",
@@ -263,7 +263,7 @@ ICA.addUnit({
       ["It fits the general pattern well, so you can show the mechanism at work","Typical case","Typical cases are representative of the relationship you want to illustrate."],
       ["It breaks the pattern, so you can find what the theory misses","Deviant case","Deviant cases help refine or rethink a theory."],
       ["Conditions are so favorable that if the theory fails here, it is in trouble","Most-likely case","Failure in a most-likely case damages the theory."],
-      ["Conditions are so unfavourable that success here is strong support","Least-likely case","Success where you least expect it is strong evidence."]
+      ["Conditions are so unfavorable that success here is strong support","Least-likely case","Success where you least expect it is strong evidence."]
     ]},
     {id:"e4u3-l2-x4", type:"mcq", q:"Priya wants to know what makes states acquire nuclear weapons. She studies only the nine states that have them and finds that all nine had a powerful rival. What is the main problem with concluding that rivalry causes proliferation?", options:[
       {t:"She selected on the dependent variable.", ok:true, why:"Right. Without states that had rivals and didn’t build weapons, she can’t tell whether rivalry makes a difference. Many states with powerful rivals never built nuclear weapons. Only a comparison that includes them can show whether rivalry raises the chances."},
@@ -420,7 +420,7 @@ ICA.addUnit({
       " ",
       {t:"Because the document was once secret, it must be more truthful than public statements.", flag:true, why:"Secret documents can also be strategic, mistaken or self-serving. Secrecy changes the audience, not the need for source criticism."}
     ]},
-    {id:"e4u3-l3-x5", type:"mcq", q:"Sione attended a regional security workshop held under the Chatham House Rule. Which sentence can he put in his thesis?", options:[
+    {id:"e4u3-l3-x5", type:"mcq", q:"Sione attended a regional security workshop held under the Chatham House Rule. Which sentence can he put in his dissertation?", options:[
       {t:"“At a closed workshop in 2025, one participant argued that the agreement would not survive a change of government.”", ok:true, why:"Right. He may use the information, but must not reveal the identity or affiliation of the speaker."},
       {t:"“A senior official from the foreign ministry of the host country argued that…”", why:"That reveals the speaker’s affiliation, which the Rule forbids."},
       {t:"“Ambassador K. Tanaka argued that…”", why:"Naming the speaker breaks the Rule."},
@@ -466,7 +466,7 @@ ICA.addUnit({
     {h:"Why count?", body:[
       {lead:"Some IR questions are about patterns across many cases: how often, how strongly, under what conditions."},
       "A [[large-n|large-N]] study uses many observations, often thousands of country-years or dyad-years, to find patterns that no single case can show. The democratic peace, trends in armed conflict and the effects of trade agreements were all studied this way. Fortna asked a classic question in this mode: “Does peacekeeping keep peace?” (2004).",
-      "Numbers and cases are partners, not rivals. Large-N work shows **whether** and **how strongly** things go together across many cases. Case studies (Lesson 2) show **how** they are connected. Many strong theses use both."
+      "Numbers and cases are partners, not rivals. Large-N work shows **whether** and **how strongly** things go together across many cases. Case studies (Lesson 2) show **how** they are connected. Many strong dissertations use both."
      ]},
     {h:"The datasets you will meet", body:[
       "These six come up again and again in IR seminars. Each is free to use for study, with conditions. Always cite the dataset and its version as the maintainers ask.",
@@ -533,7 +533,7 @@ ICA.addUnit({
       ["Find which products a country exports to which partners","UN Comtrade","Comtrade records trade by product and partner country."],
       ["Compare military spending as a share of GDP since 1949","SIPRI Military Expenditure Database","SIPRI’s spending data cover 1949–2025."]
     ]},
-    {id:"e4u3-l4-x2", type:"mcq", q:"Hana wants to publish a cleaned version of a dataset alongside her thesis so others can check her work. For which dataset do the maintainer’s terms say she needs written permission before passing the data on?", options:[
+    {id:"e4u3-l4-x2", type:"mcq", q:"Hana wants to publish a cleaned version of a dataset alongside her dissertation so others can check her work. For which dataset do the maintainer’s terms say she needs written permission before passing the data on?", options:[
       {t:"Correlates of War", ok:true, why:"Right. COW’s terms forbid passing the data to third parties without written permission from the COW director and the data host, and rule out commercial use."},
       {t:"UCDP", why:"UCDP data are licensed CC BY 4.0: she may redistribute them if she cites the listed publications."},
       {t:"V-Dem", why:"V-Dem is CC BY-SA 4.0: she may share an adapted version with attribution, under the same license."},
@@ -587,7 +587,7 @@ ICA.addUnit({
      {t:"Open a dataset and read its definitions", how:["Open the World Bank’s data site or SIPRI’s military expenditure database.","Pick one indicator (for example military expenditure as a share of GDP) and three countries from different regions.","Find the definition or notes: what exactly is counted, in which units, from which source?","Note one gap or caution, such as missing years or a change in method."], write:"Source and indicator… Definition in my words… Three countries and what I saw… One caution…"},
      {t:"Translate a regression row into words", how:["Find an open-access IR article with a regression table (look in journals such as Global Studies Quarterly or Research & Politics).","Choose one coefficient.","Write one sentence saying what it means, with “on average”, “in these data” and “holding … constant”.","Write one sentence on what it can’t show."], write:"Article… Variable and coefficient… What it means… What it can’t show…"},
      {t:"Correlation detective", how:["Find a news story claiming that one international factor is “linked to” another (aid and growth, sanctions and regime change, trade and peace).","List one possible confounder, one reverse-causality story and one selection problem.","Suggest a design that would test the claim better."], write:"The claim… Confounder… Reverse causality… Selection… Better design…"},
-     {t:"Seminar questions", how:["Can large-N studies ever settle a debate like the democratic peace, or only sharpen it?","Do dataset definitions (25 or 1,000 deaths, a state or not a state) build theory into the data before analysis begins?","When should a thesis use a dataset it can’t share?"], write:"A paragraph on one of the three questions…"}
+     {t:"Seminar questions", how:["Can large-N studies ever settle a debate like the democratic peace, or only sharpen it?","Do dataset definitions (25 or 1,000 deaths, a state or not a state) build theory into the data before analysis begins?","When should a dissertation use a dataset it can’t share?"], write:"A paragraph on one of the three questions…"}
    ], proof:"Four things in your notes. One indicator, defined and compared across three countries. One coefficient translated into words, with its limits. One news claim, diagnosed. A seminar paragraph."},
    read:[
     {book:"ipsrm", where:"Chapter 4, section 4.1 “Correlation and Causation”, and Chapter 8, section 8.4 “Interpreting Statistical Tables in Political Science Articles”", note:"A gentle guide to reading the tables you will meet in IR journals."},
@@ -595,14 +595,14 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u3-l5", title:"From question to master’s thesis", minutes:60,
-   hook:{q:"A researcher interviews people in a country where criticizing the government can lead to arrest. Which of these could put participants at the greatest risk?", options:["Recording oral consent without writing down names","A signed consent form with each person’s name, kept with the interview notes","Using code numbers instead of names in the notes","Storing transcripts in encrypted files"], answer:1, reveal:"**The signed form.** The standard protection in many ethics procedures, a signature, creates a written list linking named people to what they said. That is why many researchers in such settings record oral consent instead. Elisabeth Jean Wood wrote a much-cited article on her fieldwork during El Salvador’s civil war (2006). It shows how consent, anonymity and the safe keeping of notes all have to be rethought where research records could endanger people. Ethics in international research means thinking about who could be harmed, and how, before you collect anything. This lesson turns that and the rest of the unit into a thesis plan."},
+  {id:"e4u3-l5", title:"From question to master’s dissertation", minutes:60,
+   hook:{q:"A researcher interviews people in a country where criticizing the government can lead to arrest. Which of these could put participants at the greatest risk?", options:["Recording oral consent without writing down names","A signed consent form with each person’s name, kept with the interview notes","Using code numbers instead of names in the notes","Storing transcripts in encrypted files"], answer:1, reveal:"**The signed form.** The standard protection in many ethics procedures, a signature, creates a written list linking named people to what they said. That is why many researchers in such settings record oral consent instead. Elisabeth Jean Wood wrote a much-cited article on her fieldwork during El Salvador’s civil war (2006). It shows how consent, anonymity and the safe keeping of notes all have to be rethought where research records could endanger people. Ethics in international research means thinking about who could be harmed, and how, before you collect anything. This lesson turns that and the rest of the unit into a dissertation plan."},
    goals:[
      "Organize an IR literature review around debates, schools and gaps, and know where to search",
      "Write an IR research proposal whose question, framework, method, sources, ethics and timeline fit together",
      "Plan the ethics of fieldwork abroad and on sensitive topics: do no harm, consent, data security, permits and safety",
      "Follow IR writing conventions on actors, dates, names, romanization, contested places and primary documents",
-     "Outline the chapters and timeline of a master’s thesis in international studies"
+     "Outline the chapters and timeline of a master’s dissertation in international studies"
    ],
    learn:[
     {h:"The IR literature review", body:[
@@ -614,7 +614,7 @@ ICA.addUnit({
       {list:[
         "**Core general journals**, such as *International Organization*, *International Studies Quarterly*, *European Journal of International Relations*, *Review of International Studies*, *Security Studies* and *Journal of Peace Research*. *Global Studies Quarterly* is free to read.",
         "**Regional journals**, such as *International Relations of the Asia-Pacific*, *The Pacific Review*, *Asian Survey* and *Journal of East Asian Studies*.",
-        "**Gray literature** from governments, international organisations and [[think-tank|think tanks]] ({{grey-literature}}). Check who funds a think tank before you lean on it.",
+        "**Gray literature** from governments, international organizations and [[think-tank|think tanks]] ({{grey-literature}}). Check who funds a think tank before you lean on it.",
         "**Literatures in other languages.** Work published in Japanese, Chinese, Korean, Spanish or Arabic often answers questions the English-language literature hasn’t asked. The academic Japanese unit shows how to search Japanese research ({{finding-japanese-research}})."
       ]}
      ]},
@@ -633,7 +633,7 @@ ICA.addUnit({
       "Reviewers judge above all whether the parts **fit together**, sometimes called the golden thread:",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u3-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="40" y="8" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="35" text-anchor="middle">Puzzle and question</text><path class="d-ink" d="M170 54 L170 68" stroke-width="2" marker-end="url(#e4u3-l5-a)"/><rect class="d-gold" x="40" y="70" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="97" text-anchor="middle">Framework and expectations</text><path class="d-ink" d="M170 116 L170 130" stroke-width="2" marker-end="url(#e4u3-l5-a)"/><rect class="d-sage" x="40" y="132" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="159" text-anchor="middle">Method, cases and unit</text><path class="d-ink" d="M170 178 L170 192" stroke-width="2" marker-end="url(#e4u3-l5-a)"/><rect class="d-soft" x="40" y="194" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="221" text-anchor="middle">Sources you can reach</text><path class="d-ink" d="M170 240 L170 254" stroke-width="2" marker-end="url(#e4u3-l5-a)"/><rect class="d-rose" x="40" y="256" width="260" height="44" rx="8" stroke-width="2"/><text x="170" y="283" text-anchor="middle">Analysis that answers it</text><path class="d-ink" d="M302 278 L326 278 L326 30 L304 30" fill="none" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#e4u3-l5-a)"/><text class="s" x="170" y="322" text-anchor="middle">check: does the analysis answer the question?</text></svg>', alt:"Five boxes in a column joined by arrows: puzzle and question, framework and expectations, method cases and unit, sources you can reach, analysis that answers it. A dashed arrow loops from the last box back to the first. Caption below: check whether the analysis answers the question.", cap:"The golden thread. Each part follows from the one above; the last must answer the first."},
       {tip:"Ask a friend to read only your question and your methods section. If they can’t see why that method answers that question, the thread is broken."},
-      {ex:"**Task:** Draft the core of a one-page proposal and check its golden thread. Invented puzzle: two neighboring Pacific island states depend on the same tuna stocks. One has joined every regional fisheries agreement since 2010. The other has held back.\n1. First I write the question, because every other part must serve it: “Why did two similar island states respond so differently to regional fisheries agreements between 2010 and 2025?”\n2. Next I map the literature as camps and name the gap, because reviewers want the debate: institutionalist work stresses the gains from bargaining together, domestic-politics work stresses fishing interests and license income, and few studies compare small states facing the same offer.\n3. Then I state what my framework expects, because the method must test something: if domestic revenue matters, the hold-out state should earn more from bilateral licenses.\n4. Then I match method and sources to the question, because this is where the thread breaks most often: a most-similar comparison (Lesson 2). I use license records, parliamentary debates and about twenty elite interviews in both capitals.\n5. Then I plan access, ethics and time, because a design must be doable: research permits in both countries, oral consent for officials, coded notes and nine months.\n6. Finally I read the question and the method side by side.\n**Result:** a proposal whose parts follow one line: question → camps and gap → expectation → most-similar comparison → records and interviews → permits and timeline.\n**Common mistake:** choosing a method because you know it (for example, a survey of fishers) when the question is about government decisions. Ask whether the evidence the method produces can answer the question you wrote.", label:"Worked example: checking the golden thread of a proposal"}
+      {ex:"**Task:** Draft the core of a one-page proposal and check its golden thread. Invented puzzle: two neighboring Pacific island states depend on the same tuna stocks. One has joined every regional fisheries agreement since 2010. The other has held back.\n1. First I write the question, because every other part must serve it: “Why did two similar island states respond so differently to regional fisheries agreements between 2010 and 2025?”\n2. Next I map the literature as camps and name the gap, because reviewers want the debate: institutionalist work stresses the gains from bargaining together, domestic-politics work stresses fishing interests and license income, and few studies compare small states facing the same offer.\n3. Then I state what my framework expects, because the method must test something: if domestic revenue matters, the hold-out state should earn more from bilateral licenses.\n4. Then I match method and sources to the question, because this is where the thread breaks most often: a most-similar comparison (Lesson 2). I use license records, parliamentary debates and about twenty elite interviews in both capitals.\n5. Then I plan access, ethics and time, because a design must be doable: research permits in both countries, oral consent for officials, coded notes and nine months.\n6. Finally I read the question and the method side by side.\n**Result:** a proposal whose parts follow one line: from the question to the camps and gap, then the expectation, the most-similar comparison, the records and interviews, and finally the permits and timeline.\n**Common mistake:** choosing a method because you know it (for example, a survey of fishers) when the question is about government decisions. Ask whether the evidence the method produces can answer the question you wrote.", label:"Worked example: checking the golden thread of a proposal"}
      ]},
     {h:"Ethics of fieldwork abroad and on sensitive topics", body:[
       "The Research Skills track covered ethics review, consent and data protection ({{ethics-review}}, {{consent-process}}, {{research-data-protection}}). International fieldwork raises the stakes. The first principle is [[do-no-harm|do no harm]]: to participants, to communities, to colleagues and to yourself.",
@@ -660,8 +660,8 @@ ICA.addUnit({
         "**Citation style.** Many IR journals use an author-date style; diplomatic history often uses notes. Your program or journal decides."
       ]}
      ]},
-    {h:"The shape and timeline of a master’s thesis", body:[
-      "Programs differ in length, credits and format ({{graduate-degrees}}, {{supervision}}), and your regulations set the rules. Most IR master’s theses still follow a recognizable shape:",
+    {h:"The shape and timeline of a master’s dissertation", body:[
+      "Programs differ in length, credits and format ({{graduate-degrees}}, {{supervision}}), and your regulations set the rules. Most IR master’s dissertations still follow a recognizable shape:",
       {table:[
         ["Chapter","Its job"],
         ["Introduction","The puzzle, the question, your argument in brief, why it matters, and a roadmap"],
@@ -676,8 +676,8 @@ ICA.addUnit({
         "**Months 5–7:** analyze; draft analysis chapters first, while the material is fresh.",
         "**Months 7–9:** write the framework, introduction and conclusion; revise with supervisor feedback; check citations; submit."
       ]},
-      {tip:"This example assumes about nine months of thesis work; scale it to your program. Build in slack: archives close, interviews are canceled and approvals arrive late."},
-      {key:"A good IR thesis answers a real puzzle with a design that fits. It maps the literature as a debate and has a framework that does work. Its methods and sources can deliver, its ethics are planned from the start, and its writing is precise about who, when and where."},
+      {tip:"This example assumes about nine months of dissertation work; scale it to your program. Build in slack: archives close, interviews are canceled and approvals arrive late."},
+      {key:"A good IR dissertation answers a real puzzle with a design that fits. It maps the literature as a debate and has a framework that does work. Its methods and sources can deliver, its ethics are planned from the start, and its writing is precise about who, when and where."},
       {terms:["do-no-harm","duty-of-care","think-tank","hepburn"]}
      ]}
    ],
@@ -711,7 +711,7 @@ ICA.addUnit({
       {t:"Paying the local interpreter fairly and planning for their safety as well as your own.", b:0, why:"Research assistants often carry more risk than the researcher."},
       {t:"Telling participants their identities will be protected, then quoting them with job titles and towns in a blog post.", b:1, why:"Details like job and town can identify people, breaking the promise of confidentiality."}
     ]},
-    {id:"e4u3-l5-x5", type:"spot", q:"A paragraph from a draft thesis. Tap the sentences that break IR writing conventions.", ask:"breaks a convention", parts:[
+    {id:"e4u3-l5-x5", type:"spot", q:"A paragraph from a draft dissertation. Tap the sentences that break IR writing conventions.", ask:"breaks a convention", parts:[
       {t:"In 2015, the Japanese government’s cabinet approved a new development cooperation charter.", flag:false, why:"Fine. It says which part of the state acted and when."},
       " ",
       {t:"Today the organization has eleven members.", flag:true, why:"Membership changes. Write “As of November 2026, …” so the claim stays accurate."},
@@ -724,7 +724,7 @@ ICA.addUnit({
       " ",
       {t:"China thought this was unacceptable.", flag:true, why:"Too vague for analysis. Who thought so: the foreign ministry, a spokesperson, state media? Say who, and cite the source."}
     ]},
-    {id:"e4u3-l5-x6", type:"match", q:"Match each thesis chapter to its job.", pairs:[
+    {id:"e4u3-l5-x6", type:"match", q:"Match each dissertation chapter to its job.", pairs:[
       ["Introduction","States the puzzle, the question, the argument in brief and a roadmap","Readers should know your answer and route from the first chapter."],
       ["Literature review","Maps the debate and shows the gap","It organizes the field into camps and locates your contribution."],
       ["Framework and design","Sets out theory, expectations, method, cases and sources","It explains how the analysis will be done and why."],
@@ -733,17 +733,17 @@ ICA.addUnit({
     ]},
     {id:"e4u3-l5-x7", type:"mcq", q:"Cheska, a master’s student in regional disaster and community studies from the Philippines, had a local research assistant. The assistant arranged most of her fieldwork interviews, translated them and helped interpret what people meant. What should Cheska do when she writes up?", options:[
       {t:"Credit the assistant as agreed with them, protecting them if needed.", ok:true, why:"Right. She should also discuss co-authorship if their intellectual contribution was substantial, and protect their identity if naming them would be risky. Fair credit matters, and so does safety: some assistants want to be named, others must not be."},
-      {t:"Leave the assistant out, because only the thesis author did research.", why:"Erasing the work of local collaborators is a long-criticized problem in international research."},
+      {t:"Leave the assistant out, because only the dissertation author did research.", why:"Erasing the work of local collaborators is a long-criticized problem in international research."},
       {t:"Name the assistant in full in every chapter, without asking.", why:"In some settings being named could put the assistant at risk. Ask first."},
       {t:"Pay the assistant less, because they are local.", why:"Fair pay is part of ethical research practice."}
     ]},
-    {id:"e4u3-l5-x8", type:"explain", q:"A classmate’s literature review summarizes twenty readings one by one. Explain why an IR review should be organized by camps instead. Use the lesson’s ASEAN review to show three things. First, how the map reveals a gap. Second, what kind of gap it is (empirical, theoretical or methodological). Third, what that means for the method.", size:"3–5 sentences", hint:"Look for what all three camps have in common, then ask what new evidence would fill it.", model:"A list of summaries shows what someone has read. A review organized by camps shows the argument the field is having. The gap appears where the camps share a blind spot. In the ASEAN review, realists, institutionalists and constructivists disagree about why ASEAN survives. But most of their studies examine summits and official texts. Few trace how working-level officials apply the norms. That gap is partly empirical (an actor not yet studied) and partly methodological (a question answered with only one kind of evidence). Naming the kind of gap tells the thesis what to do. Here, it should gather new evidence about officials, so the gap leads to the method.", points:["Says a review maps an argument, not a list of readings", "Shows the gap as something all the camps leave out: work beyond summits and official texts", "Classifies the gap as empirical, methodological or both, with a reason", "Links the gap to the method: new evidence about working-level officials"]}
+    {id:"e4u3-l5-x8", type:"explain", q:"A classmate’s literature review summarizes twenty readings one by one. Explain why an IR review should be organized by camps instead. Use the lesson’s ASEAN review to show three things. First, how the map reveals a gap. Second, what kind of gap it is (empirical, theoretical or methodological). Third, what that means for the method.", size:"3–5 sentences", hint:"Look for what all three camps have in common, then ask what new evidence would fill it.", model:"A list of summaries shows what someone has read. A review organized by camps shows the argument the field is having. The gap appears where the camps share a blind spot. In the ASEAN review, realists, institutionalists and constructivists disagree about why ASEAN survives. But most of their studies examine summits and official texts. Few trace how working-level officials apply the norms. That gap is partly empirical (an actor not yet studied) and partly methodological (a question answered with only one kind of evidence). Naming the kind of gap tells the dissertation what to do. Here, it should gather new evidence about officials, so the gap leads to the method.", points:["Says a review maps an argument, not a list of readings", "Shows the gap as something all the camps leave out: work beyond summits and official texts", "Classifies the gap as empirical, methodological or both, with a reason", "Links the gap to the method: new evidence about working-level officials"]}
    ],
-   apply:{intro:"Put the unit together into the first pieces of a thesis. Keep these notes: they can become your proposal.", tasks:[
+   apply:{intro:"Put the unit together into the first pieces of a dissertation. Keep these notes: they can become your proposal.", tasks:[
      {t:"Map the literature as a debate", how:["For your puzzle, name two or three camps that answer it differently.","For each, note one key work you could start from (author, year).","Write one sentence naming the gap and its kind (empirical, theoretical or methodological)."], write:"Puzzle… Camp 1 and a key work… Camp 2… Camp 3… The gap and its kind…"},
      {t:"Draft a one-page proposal and test the thread", how:["Write one or two sentences for each proposal section in the table.","Draw arrows between them in your notes: does the method fit the question? Can you reach the sources?","Change whichever part breaks the thread."], write:"Question… Framework… Method and cases… Sources and access… Ethics… Timeline… What I changed…"},
      {t:"Fieldwork risk check", how:["Imagine your project needed fieldwork in another country.","List three risks to participants, two to yourself and one to any assistant.","For each, write one step that reduces it.","Note which permits or approvals you would need to check."], write:"Risks to participants and steps… Risks to me… Risk to an assistant… Permits and approvals to check…"},
-     {t:"Seminar questions", how:["Should IR theses always be puzzle-driven, or are descriptive and normative theses just as valuable?","Can ethics review boards designed for medical research judge the risks of political fieldwork abroad?","Is it possible to write neutrally about a contested territory? What choices does it involve?"], write:"A paragraph on one of the three questions…"}
+     {t:"Seminar questions", how:["Should IR dissertations always be puzzle-driven, or are descriptive and normative dissertations just as valuable?","Can ethics review boards designed for medical research judge the risks of political fieldwork abroad?","Is it possible to write neutrally about a contested territory? What choices does it involve?"], write:"A paragraph on one of the three questions…"}
    ], proof:"Four things in your notes. A literature map of two or three camps, with a named gap. A one-page proposal, checked for alignment. A fieldwork risk check. A seminar paragraph."},
    read:[
     {book:"ipsrm", where:"Chapter 9, “Research Ethics”, sections 9.1–9.3 (“Ethics in Political Research”, “Research Ethics”, “Navigating Qualitative Data Collection”)", note:"Read it with the ethics section of this lesson."},
@@ -804,7 +804,7 @@ ICA.addUnit({
      {t:"Because years of one country are not independent, so the real uncertainty is larger", ok:true, why:"Right. Observations of the same country across years are linked, so serious studies adjust their standard errors. A table that doesn’t can look more certain than it is."},
      {t:"Because very small standard errors prove that the effect of the variable is large", why:"Small standard errors are about precision, not size. A precise estimate can still be a small effect."},
      {t:"Because country-years suit only questions about pairs of states, not single countries", why:"Pairs of states need dyad-years. Country-years are the normal unit for questions about countries."}]},
-   {id:"e4u3-cp11", lesson:"e4u3-l5", level:3, q:"Lucía promised an interviewee anonymity. Her thesis quotes “the deputy director of the water ministry in a small island state, who took up the post in 2019”. What is the problem?", options:[
+   {id:"e4u3-cp11", lesson:"e4u3-l5", level:3, q:"Lucía promised an interviewee anonymity. Her dissertation quotes “the deputy director of the water ministry in a small island state, who took up the post in 2019”. What is the problem?", options:[
      {t:"None: no name is given, so anonymity is kept", why:"In a small ministry, a job title, place and start year can point to one person. Leaving out the name is not enough."},
      {t:"Under the Chatham House Rule she may give the affiliation as long as she leaves out the name", why:"The Chatham House Rule says neither the identity nor the affiliation of a speaker may be revealed, and here she also promised anonymity."},
      {t:"The details could identify the person, so she should remove or blur them", ok:true, why:"Right. This combines Lesson 3 and Lesson 5: anonymity terms must be kept in practice, and what you publish can still harm people after you leave. Think about identifying details in quotes."},
@@ -841,7 +841,7 @@ ICA.addUnit({
       "A quick checklist: the expectation is named; the surprising fact is verified; there are at least two rival answers; you know what evidence would tell them apart; and you can reach that evidence."
      ],
      pro:[
-      "Dina Zinnes’s 1980 presidential address to the International Studies Association, “Three Puzzles in Search of a Researcher”, is often cited for the puzzle approach. Today puzzle-driven framing is a common expectation in IR theses and journal articles, though not universal: descriptive work (for example, building a conflict dataset) and normative theory are recognized contributions in their own right.",
+      "Dina Zinnes’s 1980 presidential address to the International Studies Association, “Three Puzzles in Search of a Researcher”, is often cited for the puzzle approach. Today puzzle-driven framing is a common expectation in IR dissertations and journal articles, though not universal: descriptive work (for example, building a conflict dataset) and normative theory are recognized contributions in their own right.",
       "Puzzles carry assumptions. A puzzle is only surprising relative to a theory, so the framing privileges that theory without saying so. Interpretive scholars sometimes prefer “problematization”: questioning what the field takes for granted, rather than explaining an anomaly within it.",
       "Two common faults in master’s proposals: a puzzle that is really a gap in the literature with no surprise (“no one has studied X”), and a puzzle that contains its own answer (“Why did the policy fail?” before showing failure). A useful test is to write the two or three rival answers and the evidence that would favor each; if you can’t, the puzzle needs work.",
       "The Research Skills track’s FINER criteria (feasible, interesting, novel, ethical, relevant) apply to IR puzzles as to any question ({{finer-pico}}).",
@@ -874,7 +874,7 @@ ICA.addUnit({
       "Alexander Wendt (1998) added a related distinction. **Causal** claims say X brought about Y. **Constitutive** claims say what makes Y what it is: a state is sovereign because others recognize it; a person is a refugee because a legal category defines them so. Constitutive claims aren’t weaker; they answer “what is it?” and “how is it possible?” rather than “what caused it?”.",
       "The IR primer introduced the triad of explaining, understanding and judging ({{ir-theory}}); this entry focuses on what it means for research.",
       "What each choice commits you to. If you are **explaining**, specify the cause or mechanism, the rival explanations, and the cases or data that let you compare them. If you are **understanding**, specify whose meanings you are reconstructing, from which texts or practices, how you will read them in their language and context, and how you will show readers that your reading is well founded.",
-      "A thesis can tell both stories, for example an interpretive chapter on how leaders saw a threat followed by a causal chapter on what that perception led to. Say clearly which story each chapter tells."
+      "A dissertation can tell both stories, for example an interpretive chapter on how leaders saw a threat followed by a causal chapter on what that perception led to. Say clearly which story each chapter tells."
      ],
      pro:[
       "Hollis and Smith linked the two stories to the levels of analysis, producing a grid of explanatory and interpretive accounts at the system and unit levels, and argued that the two kinds of account rest on different assumptions and do not combine neatly into one. Later work has debated whether that is right.",
@@ -915,7 +915,7 @@ ICA.addUnit({
      pro:[
       "Patrick Thaddeus Jackson (*The Conduct of Inquiry in International Relations*, 2011) proposed a more precise map based on two “wagers”: whether the mind and the world are separate (dualism) or not (monism), and whether knowledge is limited to what can be experienced (phenomenalism) or can reach beyond it (transfactualism). Crossing them gives four methodologies: **neopositivism**, **critical realism**, **analyticism** (associated with Weber’s ideal types) and **reflexivity** (associated with critical theory).",
       "Jackson’s point is that each methodology has its own internal standards of good work, so “science” in IR is plural. Critics reply that pluralism can become an excuse for not comparing approaches at all.",
-      "In practice, master’s examiners look for **consistency**: a thesis that claims an interpretive stance but then talks about “testing variables”, or one that claims to test hypotheses but never says what evidence would count against them, will be marked down for incoherence rather than for its philosophy.",
+      "In practice, master’s examiners look for **consistency**: a dissertation that claims an interpretive stance but then talks about “testing variables”, or one that claims to test hypotheses but never says what evidence would count against them, will be marked down for incoherence rather than for its philosophy.",
       "The sociology unit introduced [[positivism]], [[antipositivism]] and [[verstehen]] in their original sociological context.",
       "“Post-positivist” is an umbrella for many positions: constructivist, critical theory, feminist, post-structuralist, postcolonial. They don’t all reject science. Alexander Wendt’s *Social Theory of International Politics* (1999) presented his constructivism as a “via media”, combining a scientific-realist epistemology with an ontology centered on ideas, which shows that the layers of the stack can be mixed in different ways."
      ]
@@ -951,7 +951,7 @@ ICA.addUnit({
      pro:[
       "Robert Adcock and David Collier (2001) proposed a shared standard of measurement validity for qualitative and quantitative work, distinguishing the broad **background concept**, the researcher’s **systematized concept**, the **indicators** and the resulting **scores**. Validity problems can arise at each step.",
       "Gary Goertz (*Social Science Concepts*, 2006) contrasted concepts defined by **necessary and sufficient** conditions with **family resemblance** concepts, where a case qualifies by having enough of several attributes. Many democracy indices mix the two without saying so.",
-      "Measures can carry theory into the data. The CINC score treats power as material capability, which fits realist theory; it can’t capture influence, legitimacy or soft power. Battle-death thresholds exclude many deadly but low-intensity conflicts. A thesis should say why its measure suits its question, not only which one it used.",
+      "Measures can carry theory into the data. The CINC score treats power as material capability, which fits realist theory; it can’t capture influence, legitimacy or soft power. Battle-death thresholds exclude many deadly but low-intensity conflicts. A dissertation should say why its measure suits its question, not only which one it used.",
       "Translation adds another layer: concepts such as “security” or “sovereignty” may not map one-to-one onto terms in other languages and political traditions.",
       "**Measurement equivalence** is a constant worry in cross-national work: the same indicator can mean different things in different places (whether “military personnel” includes paramilitary forces, for example). Good studies compare sources, report results under alternative measures (rerunning an analysis with both UCDP and Correlates of War definitions, say), and explain any differences."
      ]
@@ -1024,7 +1024,7 @@ ICA.addUnit({
      pro:[
       "**Selecting on the dependent variable** became a well-known warning through Barbara Geddes (1990) and King, Keohane and Verba (1994): if the outcome doesn’t vary, you can’t estimate a cause’s effect. David Collier and James Mahoney (1996) qualified the warning: for some goals, such as identifying necessary conditions or tracing the process within cases, cases with the outcome are exactly what you need, and the real issues are trade-offs among goals.",
       "Random selection, the remedy in large samples, is unreliable with few cases, because a random draw can easily miss the cases that matter. Purposive selection is therefore the norm, but it must be transparent.",
-      "In practice, many theses choose cases for access or language. That is acceptable if stated openly and if the analysis doesn’t claim more than the cases allow. Examiners penalize unacknowledged convenience more than acknowledged constraints.",
+      "In practice, many dissertations choose cases for access or language. That is acceptable if stated openly and if the analysis doesn’t claim more than the cases allow. Examiners penalize unacknowledged convenience more than acknowledged constraints.",
       "Lijphart’s Netherlands (1968) is the textbook deviant case: a stable democracy despite deep divisions, which led him to develop the theory of consociational democracy.",
       "Gerring’s later *Case Study Research: Principles and Practices* (2007) added the **pathway case**, in which the effect of the factor of interest can be seen separately from other causes, which makes it especially useful for tracing a mechanism."
      ]
@@ -1125,12 +1125,12 @@ ICA.addUnit({
       "A message arriving an hour later is a minimal rewrite; a different continent industrializing first is not.",
       "Two common uses: to **test** a causal claim about one case (would Y have happened without X?) and to judge **contingency** (how close did history come to another path?).",
       {"ol": ["State X and Y.", "Describe the smallest realistic change to X.", "Say what else is held fixed.", "Reason step by step, using established theory and evidence about the options actors actually considered (documents often show the alternatives that were discussed).", "State how confident you are."]},
-      "In a thesis, a counterfactual paragraph often goes in the conclusion of a case chapter: having argued that X mattered, you consider the most plausible world without X and explain why the outcome would probably have differed."
+      "In a dissertation, a counterfactual paragraph often goes in the conclusion of a case chapter: having argued that X mattered, you consider the most plausible world without X and explain why the outcome would probably have differed."
      ],
      pro:[
       "Counterfactuals are central to debates about the end of the Cold War, the origins of the First World War and the role of nuclear weapons in the “long peace”. Richard Ned Lebow (*Forbidden Fruit*, 2010) argued that they also show how contingent outcomes were, against hindsight bias.",
       "Large-N causal inference is also counterfactual at heart: a causal effect is the difference between what happened and what would have happened without the treatment, estimated by comparing similar treated and untreated units ({{regression-causal-inference}}).",
-      "A common thesis weakness is an implicit counterfactual (“the summit transformed relations”) with no discussion of what relations would have looked like without it. Making it explicit invites the reader to check it.",
+      "A common dissertation weakness is an implicit counterfactual (“the summit transformed relations”) with no discussion of what relations would have looked like without it. Making it explicit invites the reader to check it.",
       "Tetlock and Belkin’s six criteria are clarity, logical consistency (or cotenability), historical consistency (the minimal-rewrite rule), theoretical consistency, statistical consistency and **projectability**: the principles connecting the change to its result should imply other predictions that can be checked. Critics warn that a well-told counterfactual can feel more convincing than the evidence warrants, so treat vivid stories with caution.",
       "Counterfactual reasoning also helps against hindsight bias: knowing how events turned out makes them look inevitable, while the documents often show actors who expected something else."
      ]
@@ -1378,11 +1378,11 @@ ICA.addUnit({
     read:[{book:"openintro", where:"Chapter 9, “Multiple and logistic regression”, Section 9.1"},{book:"ipsrm", where:"Chapter 8, section 8.4 “Interpreting Statistical Tables in Political Science Articles”"}],
     sources:[{t:"Hegre, Oneal and Russett, “Trade Does Promote Peace”, Journal of Peace Research (2010)", url:"https://www.prio.org/publications/4771"},{t:"Keshk, Reuveny and Pollins (2010), study summary", url:"https://www.eurekalert.org/news-releases/539595"},{t:"GSDRC summary of Fortna, “Does Peacekeeping Keep Peace?” (2004)", url:"https://gsdrc.org/document-library/does-peacekeeping-keep-peace-international-intervention-and-the-duration-of-peace-after-civil-war/"}], checked:"2026-11"},
 
-   {id:"ir-thesis", title:"The IR master’s thesis: review, proposal and writing", aka:["IR literature review","research proposal in IR","thesis structure","writing conventions in IR"], tags:["research skills","thesis","international relations"],
-    summary:"How an IR master’s thesis comes together: a literature review organized by debates, an aligned proposal, a typical chapter structure and IR writing conventions.",
+   {id:"ir-thesis", title:"The IR master’s dissertation: review, proposal and writing", aka:["IR literature review","research proposal in IR","dissertation structure","writing conventions in IR"], tags:["research skills","dissertation","international relations"],
+    summary:"How an IR master’s dissertation comes together: a literature review organized by debates, an aligned proposal, a typical chapter structure and IR writing conventions.",
     levels:{
      starter:[
-      "An IR master’s thesis answers one research question with evidence. It usually has an introduction, a literature review, a framework and design chapter, two or three analysis chapters and a conclusion.",
+      "An IR master’s dissertation answers one research question with evidence. It usually has an introduction, a literature review, a framework and design chapter, two or three analysis chapters and a conclusion.",
       "Before writing it, most programs ask for a proposal: the question, what is known, how you’ll answer it, with what sources, the ethics and a timeline.",
       "The most important quality is **fit**: the method must be able to answer the question, and the analysis must actually answer it.",
       {key:"Question, framework, method, sources and analysis should form one golden thread."},
@@ -1403,8 +1403,8 @@ ICA.addUnit({
         "Give both names for contested places on first use and explain your choice; attribute positions to those who hold them.",
         "Cite UN documents by symbol, such as S/RES/1325 (2000); say whose translations you use."
       ]},
-      "Common reasons for low marks: a literature review that summarizes sources one by one; a theory chapter never used again; methods that can’t answer the question; and conclusions that claim more than the evidence shows. Writing analysis chapters first, while the material is fresh, then the framework and introduction, often produces a tighter thesis.",
-      "State your **contribution** explicitly in one or two sentences, in both the introduction and the conclusion: new evidence, a new case, a test between theories, a new concept or measure. Examiners look for it, and it helps you decide what belongs in the thesis.",
+      "Common reasons for low marks: a literature review that summarizes sources one by one; a theory chapter never used again; methods that can’t answer the question; and conclusions that claim more than the evidence shows. Writing analysis chapters first, while the material is fresh, then the framework and introduction, often produces a tighter dissertation.",
+      "State your **contribution** explicitly in one or two sentences, in both the introduction and the conclusion: new evidence, a new case, a test between theories, a new concept or measure. Examiners look for it, and it helps you decide what belongs in the dissertation.",
       "A final self-check before submission: does the introduction’s question match the conclusion’s answer? Is every chapter needed for that answer? Are dates, names, translations and citations consistent throughout?"
      ]
     },
@@ -1456,7 +1456,7 @@ ICA.addUnit({
       "His subjects were the big questions of the Cold War: how deterrence works, how threats can persuade without war, and how leaders make decisions in crises.",
       {key:"George’s legacy: case studies done systematically, to build theory that practitioners can use."},
       "He often worked with others, including his wife Juliette George, Richard Smoke, William Simons and Andrew Bennett.",
-      "Many methods ideas used in IR theses today, including case selection and process tracing, trace back to his work."
+      "Many methods ideas used in IR dissertations today, including case selection and process tracing, trace back to his work."
      ],
      builder:[
       "Born in Chicago, George worked as a research analyst during the Second World War, spent twenty years at the RAND Corporation (1948–1968) and then taught political science at Stanford University from 1968 to 1990, later becoming a fellow at the United States Institute of Peace.",
@@ -1586,10 +1586,10 @@ ICA.addUnit({
      {t:"The individual voter", why:"Voters don’t sign treaties or fight disputes; the claim is about states."},
      {t:"The speech", why:"Speeches could help with mechanisms, but they can’t show how often pairs of states clashed."}
    ]},
-   {id:"e4u3-q08", lesson:"e4u3-l1", level:3, q:"A thesis says: “I adopt an interpretive approach.” Its methods chapter then sets out hypotheses about independent and dependent variables, tested by regression. What would an examiner most likely say?", options:[
+   {id:"e4u3-q08", lesson:"e4u3-l1", level:3, q:"A dissertation says: “I adopt an interpretive approach.” Its methods chapter then sets out hypotheses about independent and dependent variables, tested by regression. What would an examiner most likely say?", options:[
      {t:"The philosophy and the methods don’t fit together", ok:true, why:"Either the approach or the design needs to change so they are consistent. Examiners look for coherence between the stated philosophy, question and methods."},
      {t:"Interpretive research never uses evidence of any kind", why:"Interpretive research uses rich evidence; it just interprets meanings rather than estimating causal effects."},
-     {t:"Regression is forbidden in IR theses", why:"Regression is widely used. The problem is the mismatch with the stated approach."},
+     {t:"Regression is forbidden in IR dissertations", why:"Regression is widely used. The problem is the mismatch with the stated approach."},
      {t:"Nothing: you can claim any philosophy you like", why:"A stated philosophy should guide the design. A mismatch suggests the author hasn’t thought it through."}
    ]},
    {id:"e4u3-q09", lesson:"e4u3-l1", level:3, q:"Which research question contains its own answer, a common design trap?", options:[
@@ -1806,7 +1806,7 @@ ICA.addUnit({
      {t:"Name them fully anyway, because credit always comes first", why:"Credit must not endanger the person it is meant to honor."},
      {t:"List herself as translator", why:"Claiming someone else’s work is a breach of research integrity."}
    ]},
-   {id:"e4u3-q44", lesson:"e4u3-l5", level:1, q:"How should a thesis cite a UN Security Council resolution?", options:[
+   {id:"e4u3-q44", lesson:"e4u3-l5", level:1, q:"How should a dissertation cite a UN Security Council resolution?", options:[
      {t:"By its document symbol and year, such as S/RES/1325 (2000)", ok:true, why:"UN documents are identified by their official symbols."},
      {t:"By the name of the news site that reported it", why:"Cite the primary document, not a secondary report."},
      {t:"By the date only", why:"Many documents share dates; the symbol identifies the document."},

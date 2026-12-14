@@ -562,7 +562,7 @@ ICA.addUnit({
             write:"Made-up: longest run… share of heads… Real: longest run… share of heads…"
           },
           {
-            t:"Roll two dice many times in a spreadsheet (works on a phone in the Formula Lab)",
+            t:"Roll two dice many times in a spreadsheet or in the Formula Lab",
             how:[
               "Open the Formula Lab practice sheet and tap **Clear the sheet**. In A1 type `=RANDBETWEEN(1,6)+RANDBETWEEN(1,6)` and tap **Enter**: the total of two dice, in one cell.",
               "Tap A1 again, type 49 in the **rows** box and tap **Copy down ↓**. A1 to A50 now hold 50 rolls of two dice.",
@@ -1621,7 +1621,7 @@ ICA.addUnit({
             {t:"Pay 1 to flip a fair coin; receive 2 on heads", b:1, why:"2 × 1/2 = 1 back on average, the same as the price."},
             {t:"Bet 1 on red at European-style roulette", b:2, why:"18/37 − 19/37 = −1/37 ≈ −0.027: the house edge."},
             {t:"Pay 5 for one of 1,000 raffle tickets with a single 2,000 prize", b:2, why:"2,000 ÷ 1,000 − 5 = −3 per ticket."},
-            {t:"Receive 5 if a die shows 6, pay 0.50 otherwise", b:0, why:"5 × 1/6 − 0.50 × 5/6 = 0.83 − 0.42 = +0.42 per game."}
+            {t:"Receive 5 if a die shows 6, pay 0.50 otherwise", b:0, why:"5 × 1/6 − 0.50 × 5/6 = 0.833 − 0.417 = +0.42 per game."}
           ],
           after:5
         }
@@ -3756,7 +3756,7 @@ ICA.addUnit({
         "success–failure condition"
       ],
       tags:["statistics", "probability", "spreadsheets", "R"],
-      summary:"When a count of successes is binomial (BINS), the formula, BINOM.DIST and R’s dbinom/pbinom, mean np and SD √(np(1 − p)), and using it to judge a claim.",
+      summary:"When a count of successes is binomial (BINS), the formula, BINOM.DIST and R’s dbinom and pbinom, mean np and SD √(np(1 − p)), and using it to judge a claim.",
       levels:{
         starter:[
           "Many questions count successes in a fixed number of tries: right answers when guessing, seeds that sprout, parcels that arrive late. If four conditions hold, the count follows a [[binomial-distribution|binomial distribution]]. Remember **BINS**: **B**inary outcomes, **I**ndependent trials, a fixed **N**umber of trials, the **S**ame probability each time.",
@@ -3815,7 +3815,7 @@ ICA.addUnit({
         "density curve"
       ],
       tags:["statistics", "probability", "spreadsheets", "R"],
-      summary:"Probabilities for continuous variables as areas, the standard normal and z, NORM.DIST/NORM.INV and pnorm/qnorm, checking whether a normal model fits, and why averages look normal.",
+      summary:"Probabilities for continuous variables as areas, the standard normal and z, NORM.DIST, NORM.INV, pnorm and qnorm, checking whether a normal model fits, and why averages look normal.",
       levels:{
         starter:[
           "For a measurement like a weight or a time, probabilities are **areas under a curve** (a [[density-curve|density curve]]); the total area is 1. The chance of one exact value is 0, so only ranges have probabilities.",
@@ -5072,7 +5072,7 @@ ICA.addUnit({
           why:"Fewer than expected were seen, so ask how often a count this low or lower happens under the claim. It is about 0.021."
         },
         {t:"P(exactly 12) if p = 0.6", why:"Any single count is fairly unlikely. Include everything as extreme or more extreme."},
-        {t:"P(12 or more) if p = 0.6", why:"That looks at the wrong tail: the worry is too **few** supporters."},
+        {t:"P(12 or more support it) if p = 0.6: `1 - pbinom(11, 30, 0.6)`", why:"That looks at the wrong tail: the worry is too **few** supporters."},
         {t:"12 ÷ 30 = 0.4", why:"That is the sample share. It doesn’t say how surprising 0.4 is if 0.6 were true."}
       ]
     },
@@ -5089,7 +5089,7 @@ ICA.addUnit({
         },
         {t:"The claim is proved true", why:"Fitting the data is not proof; other values could fit too."},
         {t:"There is a 35% chance the claim is true", why:"0.35 is a chance of the data **given** the claim, not a chance of the claim."},
-        {t:"The claim is probably false, because 0.35 is less than 0.5", why:"0.35 is a large probability for a result at least this extreme. It isn’t surprising."}
+        {t:"The claim is probably false, because 0.35 is less than 0.5, an even chance", why:"0.35 is a large probability for a result at least this extreme. It isn’t surprising."}
       ]
     },
     {
@@ -5223,7 +5223,7 @@ ICA.addUnit({
           why:"Using 59.5 includes the whole bar for 60; using 60 would leave out its left half."
         },
         {t:"Because 59.5 is the mean", why:"The mean is 50."},
-        {t:"To make the answer exactly equal to the binomial", why:"It brings the approximation very close (0.0287 against 0.0284), but not exactly equal."},
+        {t:"To make the normal answer exactly equal to the exact binomial answer", why:"It brings the approximation very close (0.0287 against 0.0284), but not exactly equal."},
         {t:"Because normal curves can’t use whole numbers", why:"They can; the half step is about matching bars to areas."}
       ]
     },

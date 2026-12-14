@@ -47,7 +47,7 @@ ICA.addUnit({
        prompt:"Make an A4 poster for a storytelling evening using only text: no pictures, shapes or symbols. Choose typefaces, weights, sizes and colors that suit the event, and make the day, time and place easy to find. Work quickly and don’t polish. Then save.",
        text:"**Starting task: a type-only poster.**\n\nThe Eastside Library holds an evening of folk tales from around the world, told aloud by local storytellers. Make an A4 poster for the library entrance and nearby cafés.\n\n**Title:** “Stories After Dark”\n**Line 2:** “Folk tales from around the world, told aloud”\n**When:** “Friday, November 6 · 7–9 p.m.”\n**Where:** “Eastside Library, upstairs reading room”\n**Extra:** “Ages 10 and up · Free entry · Hot chocolate”\n\n**The rule:** use **only text**. Add it with **＋ Heading** and **＋ Text**. You may change the typeface, weight, size, color, capitals and the page background, but add no pictures, shapes or symbols. The type must do all the work.\n\nThere is no wrong answer. In lesson 12 you will make this poster again and compare.",
        rubric:["Every fact from the brief is on my poster","I used only text, with no pictures, shapes or symbols","The title can be read from across a room","The typefaces suit a storytelling evening","The day, time and place are easy to find together","I saved my poster in the lab"]},
-      "Tap a text block, then use **Typeface**, **Weight** and **Size** beside the page (on a phone, below it). If you get stuck, tap **?** for help. When you finish, tick only the rubric points that are really true."
+      "Tap a text block, then use **Typeface**, **Weight** and **Size** beside the page (on a phone, below it). If you get stuck, tap **?** for help. When you finish, check only the rubric points that are really true."
     ]},
     {h:"Typeface or font?", body:[
       "The two words come from the days of metal type. A printer kept letters cast in metal in wooden cases. A **[[font]]** (from an old French word for “something cast”) was one complete set of those metal letters: one design, in one size and one style. For example, 12-point Garamond italic was one font, and 14-point Garamond italic was another.",
@@ -72,7 +72,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 170"><path class="d-ink" d="M34 40 C14 40 14 76 34 76 C50 76 52 58 52 52 M52 40 V76 M34 40 C44 40 52 44 52 52" stroke-width="7" stroke-linecap="round" transform="skewX(-12) translate(12 0)"/><path class="d-ink" d="M116 44 C124 36 140 36 142 48 V76 M142 54 C114 52 110 76 126 76 C138 76 142 66 142 62" stroke-width="7" stroke-linecap="round" fill="none"/><text x="44" y="104" text-anchor="middle" font-weight="bold">italic a</text><text class="s" x="44" y="120" text-anchor="middle">one round part</text><text x="130" y="104" text-anchor="middle" font-weight="bold">upright a</text><text class="s" x="130" y="120" text-anchor="middle">two parts</text><rect class="d-inkf" x="186" y="28" width="7" height="50"/><rect class="d-inkf" x="200" y="28" width="7" height="50"/><rect class="d-inkf" x="193" y="49" width="7" height="6"/><rect class="d-inkf" x="218" y="28" width="6.5" height="50"/><rect class="d-inkf" x="246.5" y="28" width="6.5" height="50"/><rect class="d-inkf" x="224.5" y="49.2" width="22" height="5.5"/><rect class="d-inkf" x="264" y="28" width="7" height="50"/><rect class="d-inkf" x="309.5" y="28" width="7" height="50"/><rect class="d-inkf" x="271" y="49.2" width="38.5" height="5.5"/><text x="252" y="104" text-anchor="middle" font-weight="bold">narrow · normal · wide</text><text class="s" x="252" y="120" text-anchor="middle">widths of one family</text><text class="s" x="170" y="156" text-anchor="middle">Slope and width are styles of the same family.</text></svg>', alt:"Left: two lowercase a letters drawn as strokes. The italic a has one round part and a stem; the upright a has a small bowl at the bottom and a curved top. Right: three capital H letters of the same height: narrow, normal and wide.", cap:"Left: an italic a often changes shape. Right: condensed, normal and extended widths."},
       "Use italic for a word or two of emphasis, titles of books and films, and words from other languages. A whole paragraph of italic is slower to read. Use bold for emphasis that must be seen at a glance, such as a warning.",
-      {tip:"To try a true italic in the Design Lab, select a text block on the Poster Desk, choose **EB Garamond** and tick **Italic**. EB Garamond, Baskervville, Bodoni Moda, Zilla Slab, Jost, Open Sans, Inter, Atkinson Hyperlegible and Red Hat Mono have real italic letters in the lab. The others (Pacifico, Bebas Neue, Comic Relief and the Noto faces) stay upright rather than get a fake slant."}
+      {tip:"To try a true italic in the Design Lab, select a text block on the Poster Desk, choose **EB Garamond** and check **Italic**. EB Garamond, Baskervville, Bodoni Moda, Zilla Slab, Jost, Open Sans, Inter, Atkinson Hyperlegible and Red Hat Mono have real italic letters in the lab. The others (Pacifico, Bebas Neue, Comic Relief and the Noto faces) stay upright rather than get a fake slant."}
     ]},
     {h:"One family, many weights", body:[
       {h:"Your turn 1"},
@@ -352,7 +352,7 @@ ICA.addUnit({
       " ",
       {t:"The baseline is the top of the small letters.", flag:true, why:"That is the x-height. The baseline is the line letters stand on."},
       " ",
-      {t:"Descenders drop below the baseline.", flag:false, why:"True: as in g, p and y."}
+      {t:"Descenders drop below the baseline.", flag:false, why:"This is true, as in g, p and y."}
     ]},
     {id:"d1u5-l2-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 120"><path class="d-inkf" fill-rule="evenodd" d="M105.8 61 A32.9 37.1 0 1 0 40 61 A32.9 37.1 0 1 0 105.8 61 Z M93.8 51.2 A23.1 30.1 -25 1 0 52 70.8 A23.1 30.1 -25 1 0 93.8 51.2 Z"/><path class="d-inkf" fill-rule="evenodd" d="M274.4 61 A32.2 37.1 0 1 0 210 61 A32.2 37.1 0 1 0 274.4 61 Z M259.7 61 A17.5 33.6 0 1 0 224.7 61 A17.5 33.6 0 1 0 259.7 61 Z"/><text x="76" y="114" text-anchor="middle" font-weight="bold">A</text><text x="244" y="114" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two letters o. In A the thin parts are at the top left and bottom right, so the thickening leans. In B the sides are very thick and the top and bottom hair-thin.", cap:"Two letters o.", q:"Which description fits these two letters o?", options:[
       {t:"A has angled stress; B has vertical stress and higher contrast", ok:true, why:"A’s thin parts lean; B’s thin parts are straight above and below, with a big thick–thin difference."},
@@ -515,9 +515,9 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l3-x1", after:1, type:"match", q:"Match each serif group to its main features.", pairs:[
-      ["Old-style","Angled stress, gentle contrast","Like writing with a broad pen held at an angle."],
-      ["Transitional","Stress almost upright, sharper contrast","Between old-style and modern."],
-      ["Modern (Didone)","Upright stress, hair-thin lines next to heavy stems","The strongest contrast of the three."]
+      ["Old-style","Angled stress, gentle contrast","It looks like writing with a broad pen held at an angle."],
+      ["Transitional","Stress almost upright, sharper contrast","It comes between old-style and modern."],
+      ["Modern (Didone)","Upright stress, hair-thin lines next to heavy stems","It has the strongest contrast of the three."]
     ]},
     {id:"d1u5-l3-x2", after:2, type:"mcq", fig:'<svg viewBox="0 0 340 120"><rect class="d-inkf" x="40" y="24" width="7.2" height="60"/><rect class="d-inkf" x="76" y="24" width="7.2" height="60"/><rect class="d-inkf" x="47.2" y="50.8" width="28.8" height="3.9"/><rect class="d-inkf" x="34.6" y="24" width="18" height="2.4"/><rect class="d-inkf" x="34.6" y="81.6" width="18" height="2.4"/><rect class="d-inkf" x="70.6" y="24" width="18" height="2.4"/><rect class="d-inkf" x="70.6" y="81.6" width="18" height="2.4"/><rect class="d-inkf" x="140" y="24" width="7.8" height="60"/><rect class="d-inkf" x="176.6" y="24" width="7.8" height="60"/><rect class="d-inkf" x="147.8" y="49.5" width="28.8" height="6.6"/><rect class="d-inkf" x="134" y="24" width="19.8" height="6"/><rect class="d-inkf" x="134" y="78" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="24" width="19.8" height="6"/><rect class="d-inkf" x="170.6" y="78" width="19.8" height="6"/><rect class="d-inkf" x="240" y="24" width="10.2" height="60"/><rect class="d-inkf" x="274.2" y="24" width="10.2" height="60"/><rect class="d-inkf" x="250.2" y="52" width="24" height="1.5"/><rect class="d-inkf" x="233.4" y="24" width="23.4" height="1.3"/><rect class="d-inkf" x="233.4" y="82.7" width="23.4" height="1.3"/><rect class="d-inkf" x="267.6" y="24" width="23.4" height="1.3"/><rect class="d-inkf" x="267.6" y="82.7" width="23.4" height="1.3"/><text x="62" y="108" text-anchor="middle" font-weight="bold">A</text><text x="162" y="108" text-anchor="middle" font-weight="bold">B</text><text x="264" y="108" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three capital H letters. A has thin serifs. B has thick block serifs and an even stroke. C has very thick stems, a hair-thin crossbar and hair-thin serifs.", cap:"Three letters H.", q:"Which letter is a **slab serif**?", options:[
       {t:"A", why:"A has thin serifs, like an old-style or transitional serif."},
@@ -552,7 +552,7 @@ ICA.addUnit({
       {t:"It had too few groups for sans serifs only", why:"The main reason was that it was limited to Latin type."}
     ]},
     {id:"d1u5-l3-x7", after:8, type:"match", q:"Match each style to its writing system and use.", pairs:[
-      ["Mincho","Japanese, often for book text","Thin horizontals and thick verticals, from the brush."],
+      ["Mincho","Japanese, often for book text","It has thin horizontals and thick verticals, which come from the brush."],
       ["Gothic (Japanese)","Japanese, even strokes for signs and screens","It works like a sans serif."],
       ["Naskh","Arabic, the usual style for printed text","Clear, rounded, used in most books."],
       ["Nastaliq","Persian and Urdu, with sloping lines","Its words slope down toward the baseline."]
@@ -722,11 +722,11 @@ ICA.addUnit({
       ["Compass and ruler","Even strokes and circle-shaped letters","Geometric sans serifs were drawn this way."]
     ]},
     {id:"d1u5-l4-x5", after:7, type:"order", q:"Put these in order, from earliest to latest.", items:[
-      {t:"Trajan’s Column capitals in Rome", why:"113 CE."},
-      {t:"Carolingian minuscule", why:"Around 800."},
-      {t:"Gutenberg’s Bible", why:"Mid-1450s."},
-      {t:"Bodoni’s and Didot’s modern serifs", why:"Late 1700s."},
-      {t:"Futura", why:"1927."}
+      {t:"Trajan’s Column capitals in Rome", why:"The column was finished in 113 CE."},
+      {t:"Carolingian minuscule", why:"It developed around 800."},
+      {t:"Gutenberg’s Bible", why:"It was printed in the mid-1450s."},
+      {t:"Bodoni’s and Didot’s modern serifs", why:"They appeared in the late 1700s."},
+      {t:"Futura", why:"It was released in 1927."}
     ]},
     {id:"d1u5-l4-x6", after:8, type:"mcq", fig:'<svg viewBox="0 0 340 120"><g transform="translate(40 14)"><path class="d-inkf" d="M10 0 H40 V10 H10 Z M0 10 H10 V60 H0 Z M10 60 H40 V70 H10 Z M40 50 H50 V60 H40 Z M40 10 H50 V20 H40 Z"/></g><path class="d-ink" d="M286 30 C272 10 222 10 222 50 C222 90 272 90 286 70" stroke-width="12" fill="none"/><text x="65" y="108" text-anchor="middle" font-weight="bold">A</text><text x="254" y="108" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"A: a letter c built from square blocks with stepped corners. B: a smooth letter c drawn as one curve.", cap:"Two versions of the letter c.", q:"Which version could you enlarge to poster size and still get smooth curves?", options:[
       {t:"A, because squares are simpler for a computer", why:"Squares only get bigger; the steps stay visible."},
@@ -1044,9 +1044,9 @@ ICA.addUnit({
       {t:"Only for designs with no headings", why:"One family can style headings with weight and size."}
     ]},
     {id:"d1u5-l6-x2", after:1, type:"sort", q:"Is each heading and body pair **concord**, **contrast** or **conflict**?", buckets:["Concord","Contrast","Conflict"], items:[
-      {t:"Open Sans Bold headings, Open Sans Regular body", b:0, why:"One family: concord."},
+      {t:"Open Sans Bold headings, Open Sans Regular body", b:0, why:"It uses one family, so it is concord."},
       {t:"Bodoni Moda headings, Open Sans body", b:1, why:"A modern serif and a humanist sans are clearly different."},
-      {t:"Inter headings, a slightly rounder plain sans for the body", b:2, why:"Two similar sans serifs: conflict."},
+      {t:"Inter headings, a slightly rounder plain sans for the body", b:2, why:"Two similar sans serifs create conflict."},
       {t:"Zilla Slab headings, Inter body", b:1, why:"A slab and a sans are clearly different."},
       {t:"EB Garamond headings, Baskervville body", b:2, why:"Two similar text serifs look almost, but not quite, the same."}
     ]},
@@ -1069,9 +1069,9 @@ ICA.addUnit({
       {t:"They both come from the 1500s", why:"Neither does: transitional serifs are from the 1700s, and geometric sans serifs from the 1920s."}
     ]},
     {id:"d1u5-l6-x6", after:3, type:"spot", q:"A school newsletter uses these typefaces. Tap the ones that are **probably one too many**.", ask:"one too many", parts:[
-      {t:"A bold sans serif for headings", flag:false, why:"A clear job: headings."},
+      {t:"A bold sans serif for headings", flag:false, why:"It has a clear job: headings."},
       " · ",
-      {t:"A text serif for articles", flag:false, why:"A clear job: body text."},
+      {t:"A text serif for articles", flag:false, why:"It has a clear job: body text."},
       " · ",
       {t:"A second, slightly different sans serif for subheadings", flag:true, why:"It conflicts with the heading sans; use the same family in a lighter weight."},
       " · ",
@@ -1295,9 +1295,9 @@ ICA.addUnit({
     ]},
     {id:"d1u5-l7-x7", after:6, type:"match", q:"Match each WCAG 2.2 text-spacing value (1.4.12) to what it controls.", pairs:[
       ["1.5 times the font size","Line height","Space between lines."],
-      ["0.12 times the font size","Letter spacing","Space between letters."],
-      ["0.16 times the font size","Word spacing","Space between words."],
-      ["2 times the font size","Space after paragraphs","Space between paragraphs."]
+      ["0.12 times the font size","Letter spacing","It controls the space between letters."],
+      ["0.16 times the font size","Word spacing","It controls the space between words."],
+      ["2 times the font size","Space after paragraphs","It controls the space after each paragraph."]
     ]},
     {id:"d1u5-l7-x8", after:14, type:"order", q:"Put these steps for readable type in a sensible order.", items:[
       {t:"Choose a legible typeface for the job", why:"Clear letters come first."},
@@ -1485,7 +1485,7 @@ ICA.addUnit({
       {t:"A playful script for the title of a child’s party invitation, calm text for the details", b:0, why:"Personality in one place, readable details."},
       {t:"A dripping-paint typeface for a whole page of safety instructions", b:1, why:"Novelty type ruins readability for important text."},
       {t:"An elegant modern serif for a jewelry shop’s name", b:0, why:"The voice fits the business."},
-      {t:"Fake chopstick letters for a family restaurant’s name", b:1, why:"A stereotype, and not what most owners want."},
+      {t:"Fake chopstick letters for a family restaurant’s name", b:1, why:"It is a stereotype, and most owners don’t want it."},
       {t:"A trendy display face for a logo that must last 20 years", b:1, why:"Trendy looks can date quickly."}
     ]}
    ],
@@ -1789,7 +1789,7 @@ ICA.addUnit({
     ]},
     {id:"d1u5-l11-x3", after:1, type:"sort", q:"You test a free font for a job. Is each one a **good sign** or a **warning sign**?", buckets:["Good sign","Warning sign"], items:[
       {t:"Accents such as ñ and é match the other letters", b:0, why:"The characters you need are there and fit the design."},
-      {t:"An empty box appears where € should be", b:1, why:"A missing character."},
+      {t:"An empty box appears where € should be", b:1, why:"The font is missing that character."},
       {t:"The family has regular, bold and italic", b:0, why:"You have the styles for a clear hierarchy."},
       {t:"Some pairs of letters have much bigger gaps than others", b:1, why:"Uneven spacing is a sign of poor quality."},
       {t:"A few letters look darker than the rest of the line", b:1, why:"Uneven color is another quality warning."}
@@ -1801,13 +1801,13 @@ ICA.addUnit({
       {t:"Save the license with your project files", why:"You can show it later to a client or printer."}
     ]},
     {id:"d1u5-l9-x8", after:4, type:"spot", q:"A student wrote these notes about font licenses. Tap the ones that are **wrong**.", ask:"wrong", parts:[
-      {t:"Fonts on Google Fonts mostly use the OFL.", flag:false, why:"True: most use the OFL; some use Apache or the Ubuntu Font License."},
+      {t:"Fonts on Google Fonts mostly use the OFL.", flag:false, why:"This is true: most use the OFL, and some use Apache or the Ubuntu Font License."},
       " ",
       {t:"An OFL font requires a credit line on every poster.", flag:true, why:"The OFL doesn’t require a credit on your work; some people add one as thanks."},
       " ",
       {t:"Fonts that came with my laptop may be copied to my friends.", flag:true, why:"System fonts are licensed for use on that computer, not for sharing."},
       " ",
-      {t:"A “free fonts” website may host fonts without permission.", flag:false, why:"True: some sites re-upload commercial fonts."},
+      {t:"A “free fonts” website may host fonts without permission.", flag:false, why:"This is true: some sites re-upload commercial fonts."},
       " ",
       {t:"Free for personal use means free for my clients too.", flag:true, why:"Client work is commercial use."}
     ]},
@@ -1859,7 +1859,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u5-l10-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 1: five typefaces, one headline",
        prompt:"Make an audition page: set the same festival headline five times, each in a typeface from a different group. In your notes, write each one’s group and two adjectives. Then mark the one you would choose with a star, and write why.",
-       text:"**Five typefaces, one headline.**\n\nA town holds a lantern festival by the river in autumn. Families float paper lanterns, there is music and street food, and the evening is calm and magical.\n\n**Headline:** “Lanterns on the River”\n\n**Steps:**\nFirst, tap **＋ Heading** and type the headline. Drag it to the top of the page.\nThen add the next one the same way. A new heading lands almost on top of the last one, so drag each one down before you add the next. Make all five about the **same size**, and leave a gap between them.\nNext, set each one in a typeface from a **different group**: for example Pacifico (script), Zilla Slab (slab), Bodoni Moda (modern serif), Bebas Neue (display) and Jost (geometric sans).\nAfter that, write in your notes, for each one: the **group** and **two adjectives** for its voice. You don’t need to put these on the page.\nFinally, mark your choice with a star symbol (**＋ Symbol**). If the lab says “Blocks overlap”, make that headline narrower so the star fits beside it, or put the star just above it. Select the star and check its contrast under **Color**; choose a darker color if it fails. Write one sentence in your notes about why you chose it.",
+       text:"**Five typefaces, one headline.**\n\nA town holds a lantern festival by the river in autumn. Families float paper lanterns, there is music and street food, and the evening is calm and magical.\n\n**Headline:** “Lanterns on the River”\n\n**Steps:**\nFirst, tap **＋ Heading** and type the headline. Drag it to the top of the page.\nThen add the next one the same way. A new heading appears almost on top of the last one, so drag each one down before you add the next. Make all five about the **same size**, and leave a gap between them.\nNext, set each one in a typeface from a **different group**: for example Pacifico (script), Zilla Slab (slab), Bodoni Moda (modern serif), Bebas Neue (display) and Jost (geometric sans).\nAfter that, write in your notes, for each one: the **group** and **two adjectives** for its voice. You don’t need to put these on the page.\nFinally, mark your choice with a star symbol (**＋ Symbol**). If the lab says “Blocks overlap”, make that headline narrower so the star fits beside it, or put the star just above it. Select the star and check its contrast under **Color**; choose a darker color if it fails. Write one sentence in your notes about why you chose it.",
        rubric:["The same headline appears five times at about the same size, with no overlaps","Each uses a typeface from a different group","My notes give each one’s group and two adjectives","I marked one choice with a star that is easy to see","My reason comes from the festival’s mood and from legibility"]},
       "A model is at the start of the next part."
     ]},
@@ -1908,10 +1908,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"d1u5-l10-x1", after:0, type:"match", q:"Match each problem to the lesson question that would catch it.", pairs:[
-      ["The 1 and l in a code look the same","Can people tell every letter apart?","A legibility question."],
-      ["A sympathy card in party letters","Does the voice fit the brief?","A personality question."],
-      ["Three similar sans serifs on one page","One family, or a clear contrast?","A pairing question."],
-      ["A logo set in a “personal use only” font","May I use this font for this job?","A license question."]
+      ["The 1 and l in a code look the same","Can people tell every letter apart?","It is a legibility question."],
+      ["A sympathy card in party letters","Does the voice fit the brief?","It is a personality question."],
+      ["Three similar sans serifs on one page","One family, or a clear contrast?","It is a pairing question."],
+      ["A logo set in a “personal use only” font","May I use this font for this job?","It is a license question."]
     ]},
     {id:"d1u5-l10-x2", after:1, type:"mcq", q:"Why do designers audition several typefaces at the same size?", options:[
       {t:"So they compare only the typefaces, not differences in size", ok:true, why:"Same size, same words: the typeface is the only thing that changes."},
@@ -1933,7 +1933,7 @@ ICA.addUnit({
     ]},
     {id:"d1u5-l10-x8", after:8, type:"match", q:"Match each event to the typeface voice that suits it best.", pairs:[
       ["A neighborhood picnic","Script: cheerful, handmade","A relaxed, friendly event."],
-      ["A law office open day","Geometric sans: clean, calm","Serious and trustworthy, without being cold."],
+      ["A law office open day","Geometric sans: clean, calm","It feels serious and trustworthy, without being cold."],
       ["A 10 km night run","Display: loud, energetic","Tall, heavy capitals feel fast and sporty."],
       ["A fashion show","Modern serif: elegant, formal","Hair-thin lines feel refined."]
     ]},
@@ -2030,7 +2030,7 @@ ICA.addUnit({
    try:[
     {id:"d1u5-l10-x5", after:0, type:"order", q:"Put the steps of a good type choice in order.", items:[
       {t:"Write three adjectives for the mood", why:"Start with what the type must say."},
-      {t:"Audition several typefaces from different groups", why:"Compare options at the real size."},
+      {t:"Audition several typefaces from different groups", why:"Compare the options at the real size."},
       {t:"Test with a few real people", why:"Check that others feel the same voice."},
       {t:"Choose, pair and check legibility and the license", why:"Finish with the practical checks."}
     ]},
@@ -2047,7 +2047,7 @@ ICA.addUnit({
       {t:"Ignore it; overlaps don’t matter on a type-only poster", why:"Overlapping text is hard to read."}
     ]},
     {id:"d1u5-l10-x6", after:3, type:"mcq", fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="8" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(18 34) skewX(-12)" font-weight="bold">Stories After Dark</text><text transform="translate(18 56) skewX(-12)">Folk tales, told aloud</text><text transform="translate(18 80) skewX(-12)">Friday, Nov 6 · 7–9 p.m.</text><text transform="translate(18 102) skewX(-12)">Eastside Library</text><text transform="translate(18 124) skewX(-12)" class="s">Ages 10 and up · Free</text><rect class="d-panel" x="176" y="8" width="156" height="130" rx="4" stroke-width="2"/><text transform="translate(186 34) skewX(-12) scale(1.45)" font-weight="bold">Stories After</text><text transform="translate(186 56) skewX(-12) scale(1.45)" font-weight="bold">Dark</text><text transform="translate(186 76) skewX(-12)">Folk tales, told aloud</text><text x="186" y="96" font-weight="bold">Fri, Nov 6 · 7–9 p.m.</text><text x="186" y="113">Eastside Library</text><text class="s" x="186" y="129">Ages 10 and up · Free</text><text x="86" y="160" text-anchor="middle" font-weight="bold">A</text><text x="254" y="160" text-anchor="middle" font-weight="bold">B</text></svg>', alt:"Two small type-only posters. In A, every line is italic and about the same size. In B, the title is large bold italic on two lines, the tagline italic, and the facts in a plain upright style, with the date in bold.", cap:"Two type-only posters for the storytelling evening.", q:"Which poster follows “personality in one place” better?", options:[
-      {t:"B: personality is in the title, and the facts are plain", ok:true, why:"Personality in the title, calm text for the facts."},
+      {t:"B: personality is in the title, and the facts are plain", ok:true, why:"The personality is in the title, and the facts are in calm text."},
       {t:"A: using italic everywhere makes the voice consistent from top to bottom", why:"Italic everywhere makes the facts slower to read and nothing stands out."},
       {t:"A: smaller titles look more modest", why:"The title needs to read first."},
       {t:"They are equally clear", why:"In A, every line looks the same, so there is no clear order."}
@@ -2091,12 +2091,6 @@ ICA.addUnit({
      {t:"It uses more ink", why:"Ink isn’t the reason."},
      {t:"The point size is measured differently for serifs", why:"Point size works the same way for all typefaces."}
    ]},
-   {id:"d1u5-cp03", lesson:"d1u5-l3", level:2, q:"A typeface has upright stress, very thick stems and hair-thin serifs. Which group is it?", options:[
-     {t:"Old-style serif", why:"Old-style has angled stress and gentle contrast."},
-     {t:"Slab serif", why:"Slab serifs are heavy, not hair-thin."},
-     {t:"Modern serif (Didone)", ok:true, why:"Upright stress and extreme contrast define Didones."},
-     {t:"Humanist sans serif", why:"Sans serifs have no serifs."}
-   ]},
    {id:"d1u5-cp04", lesson:"d1u5-l4", level:1, q:"Which tool explains the angled stress of old-style typefaces?", options:[
      {t:"A broad-nib pen held at a fixed angle", ok:true, why:"Its thin strokes fall where it moves along its edge."},
      {t:"A pointed pen pressed hard on the downstrokes", why:"Pressure gives upright stress and strong contrast."},
@@ -2138,12 +2132,6 @@ ICA.addUnit({
      {t:"Because clients usually want all five headlines on the final printed poster", why:"The audition is a step, not the final design."},
      {t:"Because larger sizes are always better", why:"Size is kept the same on purpose."},
      {t:"To use up the font licenses", why:"Licenses aren’t used up by testing."}
-   ]},
-   {id:"d1u5-cp11", lesson:"d1u5-l7", level:2, q:"Which problem is about **readability** rather than legibility?", options:[
-     {t:"Capital I and small l look the same", why:"Telling letters apart is legibility."},
-     {t:"Light gray text on a white page, in very long lines", ok:true, why:"Contrast and line length belong to the setting, so this is readability."},
-     {t:"The c and e close up at small sizes", why:"Closed apertures are a letter-shape (legibility) problem."},
-     {t:"The number 0 looks like capital O", why:"Look-alike characters are a legibility problem."}
    ]},
    {id:"d1u5-cp12", lesson:"d1u5-l3", level:2, q:"A typeface has no serifs, open apertures and a slight thick and thin, like pen writing. Which group fits best?", options:[
      {t:"Geometric sans serif", why:"Geometric sans serifs have even strokes and circle-based shapes."},
@@ -2542,7 +2530,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 3 ---- */
    {id:"d1u5-q15", lesson:"d1u5-l3", level:1, q:"What makes a typeface monospace?", options:[
-     {t:"Every character has the same width", ok:true, why:"Like a typewriter."},
+     {t:"Every character has the same width", ok:true, why:"It works like a typewriter."},
      {t:"It has only one weight, so all its letters look equally dark", why:"Monospace is about width, not weight."},
      {t:"It has no serifs", why:"Monospace typefaces can have serifs or not."},
      {t:"It is used only in black", why:"Color has nothing to do with it."}
@@ -2728,7 +2716,7 @@ ICA.addUnit({
    {id:"d1u5-q45", lesson:"d1u5-l7", level:2, q:"According to Kevin Larson’s review, how do readers recognize words?", options:[
      {t:"By the outline shape of the whole word", why:"That is the word-shape model, which didn’t fit the evidence."},
      {t:"By the first letter only", why:"Readers use all the letters."},
-     {t:"By recognizing the letters, all at once", ok:true, why:"Parallel letter recognition."},
+     {t:"By recognizing the letters, all at once", ok:true, why:"This is called parallel letter recognition."},
      {t:"By the length of the word only", why:"Length alone can’t tell words apart."}
    ]},
    {id:"d1u5-q46", lesson:"d1u5-l7", level:3, q:"A parent asks Fatima, a librarian, for “the font that cures dyslexia”. What is the most accurate answer?", options:[
@@ -2849,7 +2837,7 @@ ICA.addUnit({
      {t:"Buying five fonts at once, so you have a choice for every future project", why:"It is about comparing, not buying."}
    ]},
    {id:"d1u5-q65", lesson:"d1u5-l10", level:2, q:"In an audition, why keep the size, words and color the same?", options:[
-     {t:"So only the typeface changes, and its voice can be judged fairly", ok:true, why:"Fair comparison."},
+     {t:"So only the typeface changes, and its voice can be judged fairly", ok:true, why:"This makes the comparison fair."},
      {t:"Because a typeface looks the same at every size, so size doesn’t matter", why:"They can be any size."},
      {t:"To save time printing", why:"Fairness is the reason."},
      {t:"Because clients dislike color", why:"Color isn’t the issue."}
@@ -2893,7 +2881,7 @@ ICA.addUnit({
    ]},
    {id:"d1u5-q72", lesson:"d1u5-l11", level:2, q:"You test a free font with a client’s real text, and an empty box appears where “ñ” should be. What does that mean?", options:[
      {t:"The license forbids Spanish words", why:"Licenses don’t limit languages."},
-     {t:"The text is set too small", why:"Size doesn’t remove letters."},
+     {t:"The text is set too small for that letter to show", why:"Size doesn’t remove letters."},
      {t:"The font has no ñ, so it fails this job", ok:true, why:"A missing character can’t be fixed by settings."},
      {t:"The screen needs to be cleaned", why:"The box comes from the font, not the screen."}
    ]},
@@ -2930,7 +2918,7 @@ ICA.addUnit({
    ]},
    /* ---- Lesson 12 ---- */
    {id:"d1u5-q78", lesson:"d1u5-l12", level:1, q:"A plan sets the title at 64 pt, the day, time and place at 16 pt bold, and the extra line at 12 pt. What does this create?", options:[
-     {t:"Three clear levels of hierarchy", ok:true, why:"Big, middle and small: an order of reading."},
+     {t:"Three clear levels of hierarchy", ok:true, why:"Big, middle and small sizes give an order of reading."},
      {t:"A pairing of three typefaces", why:"Sizes are not typefaces."},
      {t:"A text that is too small everywhere", why:"Only the extra line is small."},
      {t:"Concord between the title and the facts", why:"Concord is about typefaces, not sizes."}

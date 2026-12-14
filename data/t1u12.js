@@ -310,7 +310,7 @@ ICA.addUnit({
       "[[pseudocode-sw|Pseudocode]] writes the steps in plain, structured language, with no strict syntax. Just three patterns are enough to describe any [[sw-algorithm|algorithm]] (an exact, step-by-step method for a task):",
       {list:[
         "**Sequence:** do steps one after another, in order.",
-        "**[[branching-logic|Branching]]** (also called selection): choose between paths with a yes/no question, such as IF … THEN … ELSE.",
+        "**[[branching-logic|Branching]]** (also called selection): choose between paths with a yes-or-no question, such as IF … THEN … ELSE.",
         "**Looping** (also called iteration): repeat steps, FOR EACH item in a list, or WHILE something is true. Code calls this a [[sw-loop|loop]]."
       ]},
       {ex:"SET watered TO 0\nFOR EACH plant IN the garden\n    IF the plant’s soil is dry THEN\n        water the plant\n        ADD 1 TO watered\n    END IF\nEND FOR\nDISPLAY watered, \"plants watered today\"", label:"Worked example: pseudocode for a community garden", mono:true},
@@ -322,7 +322,7 @@ ICA.addUnit({
       {code:['temp = 31','if temp > 30:','    print("Hot: water twice")','else:','    print("Water once")','print("Done")'].join("\n"), lang:"py", label:"if and else", pylab:"pl-hello"},
       {ex:"Hot: water twice\nDone", label:"What it shows", mono:true},
       {list:[
-        "`if temp > 30:` asks a yes/no question. The line ends with a colon `:`.",
+        "`if temp > 30:` asks a yes-or-no question. The line ends with a colon `:`.",
         "The indented line under it runs only when the answer is yes. Python uses **4 spaces** of indentation to show which lines belong to the `if`.",
         "`else:` starts the other path. Its indented line runs only when the answer is no.",
         "`print(\"Done\")` is not indented, so it runs either way."
@@ -362,7 +362,7 @@ ICA.addUnit({
       "Change the third item from `\"wet\"` to `\"dry\"`. Predict, then run. Expected: `3 plants watered`."
     ]},
     {h:"Flowcharts and loops inside loops", body:[
-      "A [[flowchart-sw|flowchart]] draws the same logic as shapes joined by arrows. Rounded shapes are for start and end, rectangles for steps, and diamonds for yes/no questions. **Parallelograms** (slanted boxes) are for input or output: reading what someone typed, or showing a result.",
+      "A [[flowchart-sw|flowchart]] draws the same logic as shapes joined by arrows. Rounded shapes are for start and end, rectangles for steps, and diamonds for yes-or-no questions. **Parallelograms** (slanted boxes) are for input or output: reading what someone typed, or showing a result.",
       {fig:'<svg viewBox="0 0 340 612"><defs><marker id="t1u12a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><ellipse class="d-sage" cx="170" cy="28" rx="58" ry="20" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Start</text><path class="d-ink" d="M170 48 L170 66" stroke-width="2" marker-end="url(#t1u12a2)"/><rect class="d-panel" x="85" y="68" width="170" height="36" rx="6" stroke-width="2"/><text x="170" y="91" text-anchor="middle">SET watered TO 0</text><path class="d-ink" d="M170 104 L170 122" stroke-width="2" marker-end="url(#t1u12a2)"/><rect class="d-panel" x="85" y="124" width="170" height="36" rx="6" stroke-width="2"/><text x="170" y="147" text-anchor="middle">Take the next plant</text><path class="d-ink" d="M170 160 L170 178" stroke-width="2" marker-end="url(#t1u12a2)"/><path class="d-gold" d="M170 180 L245 216 L170 252 L95 216 Z" stroke-width="2"/><text x="170" y="221" text-anchor="middle">Soil dry?</text><path class="d-ink" d="M170 252 L170 276" stroke-width="2" marker-end="url(#t1u12a2)"/><text class="s" x="180" y="268">Yes</text><rect class="d-panel" x="85" y="278" width="170" height="46" rx="6" stroke-width="2"/><text x="170" y="297" text-anchor="middle">Water it, and</text><text x="170" y="315" text-anchor="middle">ADD 1 TO watered</text><path class="d-ink" d="M245 216 L305 216 L305 336 L176 336" stroke-width="2" marker-end="url(#t1u12a2)"/><text class="s" x="275" y="208" text-anchor="middle">No</text><path class="d-ink" d="M170 324 L170 348" stroke-width="2" marker-end="url(#t1u12a2)"/><path class="d-gold" d="M170 350 L250 388 L170 426 L90 388 Z" stroke-width="2"/><text x="170" y="393" text-anchor="middle">More plants?</text><path class="d-ink" d="M90 388 L30 388 L30 142 L83 142" stroke-width="2" marker-end="url(#t1u12a2)"/><text class="s" x="58" y="380" text-anchor="middle">Yes</text><path class="d-ink" d="M170 426 L170 452" stroke-width="2" marker-end="url(#t1u12a2)"/><text class="s" x="180" y="444">No</text><path class="d-lup" d="M105 454 L265 454 L235 494 L75 494 Z" stroke-width="2"/><text x="170" y="479" text-anchor="middle">Show watered</text><path class="d-ink" d="M170 494 L170 518" stroke-width="2" marker-end="url(#t1u12a2)"/><ellipse class="d-sage" cx="170" cy="540" rx="58" ry="20" stroke-width="2"/><text x="170" y="545" text-anchor="middle">End</text><text class="s" x="170" y="584" text-anchor="middle">Rectangle: a step. Diamond: a question.</text><text class="s" x="170" y="602" text-anchor="middle">Slanted box: output. Arrow back up: the loop.</text></svg>', alt:"A flowchart. Start leads to the step Set watered to 0, then Take the next plant, then a diamond asking Soil dry? Yes leads to Water it, and add 1 to watered; No skips past it. Both paths reach a second diamond, More plants? Yes loops back up to Take the next plant. No leads to a slanted output box, Show watered, and then End.", cap:"The garden routine as a flowchart: sequence, a branch, a loop and an output."},
       "A loop can contain another loop. Then the inner loop runs completely **every time** the outer loop goes round once, so the counts multiply:",
       {code:['for day in ["Mon", "Tue"]:','    for bed in ["A", "B", "C"]:','        print(day, bed)'].join("\n"), lang:"py", label:"A loop inside a loop", pylab:"pl-hello"},
@@ -381,7 +381,7 @@ ICA.addUnit({
     {id:"t1u12-l1-x3", after:0, type:"order", q:"Put these pseudocode lines in order, so the program counts how many library books are overdue and then shows the count.", items:[
       {t:"SET overdue TO 0", why:"The counter must start at zero before the loop begins, or the count would be wrong."},
       {t:"FOR EACH book IN the loans list", why:"The loop goes through every book once."},
-      {t:"IF the book’s due date is before today THEN", why:"Inside the loop, a branch asks a yes/no question about this one book."},
+      {t:"IF the book’s due date is before today THEN", why:"Inside the loop, a branch asks a yes-or-no question about this one book."},
       {t:"ADD 1 TO overdue", why:"Only overdue books reach this line, so the count goes up only for them."},
       {t:"END IF, then END FOR", why:"The branch closes, then the loop closes once every book has been checked."},
       {t:"DISPLAY overdue", why:"Show the result once, after the loop. Inside the loop it would show a running total for every book."}
@@ -406,7 +406,7 @@ ICA.addUnit({
     {id:"t1u12-l1-x7", after:4, type:"match", q:"Match each flowchart shape to what it means.", pairs:[
       ["Rounded shape (oval)","Start or end","Every flowchart begins and finishes at a rounded shape."],
       ["Rectangle","A step or action","Rectangles hold things to do, such as “water the plant”."],
-      ["Diamond","A yes/no question where the path splits","A diamond has one way in and two ways out, labeled Yes and No."],
+      ["Diamond","A yes-or-no question where the path splits","A diamond has one way in and two ways out, labeled Yes and No."],
       ["Parallelogram","Input or output","Slanted boxes show data coming in (what someone types) or going out (a displayed result)."],
       ["An arrow that points back to an earlier step","A loop","Returning to an earlier step repeats part of the process."]
     ]},
@@ -880,7 +880,7 @@ ICA.addUnit({
     {id:"t1u12-l10-x1", after:2, type:"number", q:"A books table has four rows: Salt Roads (year 2019), Rice and Rain (2023), Tide Tables (2021) and Atlas of Small Rivers (2020). What does this query give?\n\n`SELECT COUNT(*) FROM books WHERE year >= 2020;`", answer:3, tol:0, unit:"", why:"`>=` means “greater than or equal to”. 2023, 2021 and 2020 all pass; only 2019 doesn’t. So 3 rows are counted.", wrongs:[
       {v:2, tol:0, why:"That would be `year > 2020`. With `>=`, the book from 2020 counts too."},
       {v:4, tol:0, why:"That counts every row. WHERE removes the book from 2019 first."}
-    ], hint2:"Go down the year column and tick each year that is 2020 or later."},
+    ], hint2:"Go down the year column and check each year that is 2020 or later."},
     {id:"t1u12-l10-x2", after:3, type:"mcq", q:"Which query shows Kenji Mori’s phone number from the members table?", options:[
       {t:"`SELECT phone FROM members WHERE name = 'Kenji Mori';`", ok:true, why:"Right. FROM picks the table, WHERE keeps Kenji’s row, and SELECT shows only the phone column."},
       {t:"`SELECT name FROM members WHERE phone = 'Kenji Mori';`", why:"This looks for a phone number equal to his name, which finds nothing, and it would show names, not phones."},
@@ -1371,7 +1371,7 @@ ICA.addUnit({
       {ex:"Reserved. Two people are ahead of you. There is no collection date yet (ready_date is null: no value).", label:"Expected answer"},
       "Now write the reply the back end might send when the book is ready on 4 December 2026. Expected: the same record with `\"queue\": 0` and `\"ready_date\": \"2026-12-04\"` (a date in quotes, as text)."
     ]},
-    {h:"Where the data lives", body:[
+    {h:"Where the data is kept", body:[
       "An app’s data is in several places at once, for different reasons:",
       {table:[
         ["Where","Why","Example"],
@@ -1482,7 +1482,7 @@ ICA.addUnit({
        chromeos:["Open a site with a search box in Chrome, press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]] and choose **Network**.","Click **Fetch/XHR**, then type a search and watch requests appear. Click one and look at **Response** or **Preview**.","On a school or work Chromebook, the administrator may have turned developer tools off; if so, try the phone steps instead."],
        phone:["Phones can’t show this panel. If you did Your turn 3, repeat it with a different kind of app (for example a map if you used messaging). Otherwise, open an app you use and let it load fully.","Turn on **Airplane mode** (iPhone: Control Center; Android: Quick Settings) and use the app again. Note what still works (it was cached on the front end) and what fails (it needed the back end).","Turn Airplane mode off and watch the app catch up."]
      }, write:"One request you saw, or what kept working offline, and what that tells you"},
-     {t:"Map an app you use every day (works on a phone or paper)", how:["Choose an app: banking, messaging, buses or trains, food ordering, a school platform.","Draw its layers as boxes: the front end on your device, the internet, the back end, the database, and any AI feature. Add arrows for one action you do often.","For each box, note one thing that could go wrong there and how you’d recognize it, using the table under “When something breaks”.","Find the service’s status page, if it has one, and what its privacy information says about AI features."], write:"Your map, in words or as a photo of your drawing"},
+     {t:"Map an app you use every day (on paper or in a notes app)", how:["Choose an app: banking, messaging, buses or trains, food ordering, a school platform.","Draw its layers as boxes: the front end on your device, the internet, the back end, the database, and any AI feature. Add arrows for one action you do often.","For each box, note one thing that could go wrong there and how you’d recognize it, using the table under “When something breaks”.","Find the service’s status page, if it has one, and what its privacy information says about AI features."], write:"Your map, in words or as a photo of your drawing"},
      {t:"Take stock of the track and choose your next step", how:["Look at the table under “The whole track at a glance”. For each domain, rate yourself: confident, fairly sure, or need to revisit.","Go back to one lesson you rated “need to revisit” and redo its Check.","Choose your next track (Making with Code, Data Literacy or Research Skills) and its first unit, and put a time in your calendar to start."], write:"Your ratings, and your next step"}
    ], proof:"You’ve seen (or tested) a front end depending on its back end. You’ve mapped the layers of one everyday app, with a possible failure for each. You’ve chosen what to learn next."},
    read:[
@@ -1594,7 +1594,7 @@ ICA.addUnit({
    ]},
    {id:"t1u12-q05", lesson:"t1u12-l7", level:2, q:"In pseudocode, what kind of logic is `FOR EACH ticket IN basket … END FOR`?", options:[
      {t:"Looping: the steps inside repeat once for each ticket", ok:true, why:"FOR EACH repeats the indented steps for every item in a list. That’s a loop (iteration)."},
-     {t:"Branching: it chooses between two paths", why:"Branching uses a yes/no question, such as IF … THEN … ELSE."},
+     {t:"Branching: it chooses between two paths", why:"Branching uses a yes-or-no question, such as IF … THEN … ELSE."},
      {t:"Only sequence: each line runs exactly once", why:"The lines inside a FOR EACH run once per item, so they repeat."},
      {t:"A constant: a value that never changes", why:"A constant is a named value. This line controls repetition."}
    ]},
@@ -1885,7 +1885,7 @@ ICA.addUnit({
      {t:"3", why:"That is how many times the outer loop runs."}
    ]},
    {id:"t1u12-q51", lesson:"t1u12-l7", level:1, q:"In a flowchart, what does a diamond shape mean?", options:[
-     {t:"A yes/no question where the path splits", ok:true, why:"A diamond has one way in and two ways out, labeled Yes and No."},
+     {t:"A yes-or-no question where the path splits", ok:true, why:"A diamond has one way in and two ways out, labeled Yes and No."},
      {t:"The start or end", why:"Start and end use rounded shapes."},
      {t:"Input or output", why:"Input and output use parallelograms (slanted boxes)."},
      {t:"A step to carry out", why:"Steps use rectangles."}
@@ -1900,7 +1900,7 @@ ICA.addUnit({
      {t:"A named, reusable set of steps that can take inputs and return a result", ok:true, why:"You write it once and call it by name wherever you need it."},
      {t:"A value that never changes", why:"That is a constant."},
      {t:"A list of values in order", why:"That is a list (array)."},
-     {t:"A note for people that the computer ignores", why:"That is a comment."}
+     {t:"A note for people that the computer ignores when it runs the code", why:"That is a comment."}
    ]},
    {id:"t1u12-q54", lesson:"t1u12-l8", level:2, q:"`def add_tax(price):` with the indented line `return price * 1.1`. What is `price` in the first line?", options:[
      {t:"A parameter: a name for the input the function will receive", ok:true, why:"When the function is called, for example `add_tax(20)`, `price` holds 20."},
@@ -1916,14 +1916,14 @@ ICA.addUnit({
    ]},
    {id:"t1u12-q56", lesson:"t1u12-l8", level:1, q:"In `book.renew()`, what is `renew()`?", options:[
      {t:"A method: an action that belongs to the book object", ok:true, why:"A dot joins the object to its method, and the brackets call it."},
-     {t:"A property: a fact about the book", why:"Properties are read without brackets, such as `book.title`."},
+     {t:"A property: a fact about the book, such as its title or due date", why:"Properties are read without brackets, such as `book.title`."},
      {t:"A constant", why:"Constants are fixed values, usually named in capitals."},
      {t:"A list", why:"Lists use square brackets."}
    ]},
    {id:"t1u12-q57", lesson:"t1u12-l8", level:3, q:"Kenji writes a function that works out a total and uses `print()` instead of `return`. Later, `cost = total(5)` stores `None` in `cost`. Why?", options:[
-     {t:"Without `return`, the function gives back None; `print()` only shows the value on the screen", ok:true, why:"The value was shown, but nothing was handed back to the line that called the function."},
+     {t:"Without `return`, the function gives back None; `print()` only shows it", ok:true, why:"The value was shown, but nothing was handed back to the line that called the function."},
      {t:"`print()` deletes the value after showing it", why:"`print()` doesn’t delete anything; it just doesn’t return the value."},
-     {t:"Variables can’t store the results of functions", why:"They can, when the function returns a value."},
+     {t:"Variables can’t store the results of functions that print something", why:"They can, when the function returns a value."},
      {t:"5 is not a valid argument", why:"Any number can be an argument. The missing `return` is the problem."}
    ]},
    {id:"t1u12-q58", lesson:"t1u12-l8", level:2, q:"Python’s `math` library has a function `sqrt`. Which line uses it correctly after `import math`?", options:[
@@ -2057,7 +2057,7 @@ ICA.addUnit({
         ["String","`\"Rice and Rain\"`","Names, messages, codes, phone numbers"],
         ["Integer","`42`","Counts and whole quantities"],
         ["Float","`4.75`","Measurements and calculated values"],
-        ["Boolean","`true`","Yes/no states: paid, signed in, checked"]
+        ["Boolean","`true`","Yes-or-no states: paid, signed in, checked"]
       ]},
       "Beyond single values, programs use:",
       {list:[
@@ -2085,7 +2085,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "An [[sw-algorithm|algorithm]] is an exact, step-by-step method for doing a task. Before writing code, programmers often plan the algorithm in a form any person can read.",
-      "[[pseudocode-sw|Pseudocode]] writes the steps in plain, structured language: `IF the soil is dry THEN water the plant`. A [[flowchart-sw|flowchart]] draws them as shapes joined by arrows: ovals to start and end, rectangles for steps, diamonds for yes/no questions.",
+      "[[pseudocode-sw|Pseudocode]] writes the steps in plain, structured language: `IF the soil is dry THEN water the plant`. A [[flowchart-sw|flowchart]] draws them as shapes joined by arrows: ovals to start and end, rectangles for steps, diamonds for yes-or-no questions.",
       "Three patterns are enough to describe any algorithm: **sequence** (one step after another), **[[branching-logic|branching]]** (choose a path with a question) and **looping** (repeat steps).",
       {key:"Plan the logic first, in words or a drawing. Code is just one way of writing the plan down."},
       "Planning first catches mistakes while they’re cheap to fix: on paper, before any code exists."
@@ -2544,8 +2544,8 @@ ICA.addUnit({
    {id:"constant-value", term:"Constant", def:"A named value that must not change while a program runs, such as a tax rate. Naming it once means one edit updates it everywhere.", codex:"data-types-basics"},
    {id:"program-function", term:"Function (in code)", def:"A named, reusable set of steps that takes inputs and usually gives back a result. You write it once and use (call) it wherever it’s needed.", codex:"data-types-basics"},
    {id:"pseudocode-sw", term:"Pseudocode", def:"An algorithm’s steps written in plain, structured language (SET, IF … THEN, FOR EACH), with no strict syntax, so people can read and check the logic before coding.", codex:"code-planning"},
-   {id:"flowchart-sw", term:"Flowchart", def:"A diagram of a process or algorithm using standard shapes joined by arrows: rounded shapes to start and end, rectangles for steps, diamonds for yes/no decisions, parallelograms for input and output.", codex:"code-planning"},
-   {id:"branching-logic", term:"Branching (selection)", def:"Logic that chooses between paths depending on a yes/no question, as in IF … THEN … ELSE.", codex:"code-planning"},
+   {id:"flowchart-sw", term:"Flowchart", def:"A diagram of a process or algorithm using standard shapes joined by arrows: rounded shapes to start and end, rectangles for steps, diamonds for yes-or-no decisions, parallelograms for input and output.", codex:"code-planning"},
+   {id:"branching-logic", term:"Branching (selection)", def:"Logic that chooses between paths depending on a yes-or-no question, as in IF … THEN … ELSE.", codex:"code-planning"},
    {id:"data-vs-information", term:"Data and information", def:"Data is recorded facts; information is data put in context so it means something people can act on.", codex:"data-value"},
    {id:"critical-data", term:"Critical data", def:"Data an organization can’t work without, or whose loss or leak would cause serious harm, such as customer accounts, medical records or payroll.", codex:"data-value"},
    {id:"big-data", term:"Big data", def:"Data so large, fast-arriving or varied that ordinary tools can’t store or analyze it.", codex:"data-value"},

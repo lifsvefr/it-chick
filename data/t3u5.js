@@ -345,7 +345,7 @@ ICA.addUnit({
     ], hint2:"Mean, deviations, square them, add, ÷ (n − 1), square root."},
     {id:"t3u5-l2-x9", after:2, type:"mcq", q:"Ana records the ages of all 9 people who work in her small shop. She wants to describe these 9 people, and nobody else. Which SD should she use?", options:[
       {t:"The population SD (STDEV.P), because she has every member of the group", ok:true, why:"Right. Her data are the whole group she wants to describe, so there is nothing to correct for. She divides by n."},
-      {t:"The sample SD (STDEV.S), because 9 people is a small number", why:"The choice depends on whether you have the whole group, not on how many values there are. Here she has all 9."},
+      {t:"The sample SD (STDEV.S), because 9 people is too small a group for the other one", why:"The choice depends on whether you have the whole group, not on how many values there are. Here she has all 9."},
       {t:"Either: they always give the same answer", why:"They differ, most of all for small data sets. With 9 values, the sample SD is about 6% bigger."},
       {t:"Neither: an SD needs at least 30 values", why:"You can calculate an SD for any 2 or more values (the population SD even for 1)."}
     ]},
@@ -425,7 +425,7 @@ ICA.addUnit({
       "On a new sheet (a spreadsheet app, or the Practice sheet: clear it, then tap **+ Row** nine times so it reaches row 21), type `Height` in A1 and these 20 seedling heights in cm in A2 to A21: 12, 13, 14, 15, 16, 16, 17, 17, 18, 18, 18, 18, 19, 19, 20, 21, 22, 23, 24, 26.",
       "In D1 type `=AVERAGE(A2:A21)` and in D2 type `=STDEV.S(A2:A21)`. In D3 and D4 type the two COUNTIFS formulas from the box above.",
       {lab:"practice", t:"Your turn 3: count the heights within 1 and 2 SDs (practice sheet)"},
-      {ex:"D1:  18.3\nD2:  3.6287…\nD3:  13     (13 of 20 = 65% within 1 SD)\nD4:  19     (19 of 20 = 95% within 2 SD)", label:"Expected result", mono:true},
+      {ex:"D1:  18.3\nD2:  3.6288…\nD3:  13     (13 of 20 = 65% within 1 SD)\nD4:  19     (19 of 20 = 95% within 2 SD)", label:"Expected result", mono:true},
       "65% and 95%: close to the rule’s 68% and 95%. These heights have a roughly symmetric, single-peaked shape, so the rule works well."
     ]},
     {h:"When the rule fails", body:[
@@ -736,7 +736,7 @@ ICA.addUnit({
       "Next, put the 14 waits **without** the 41 in column G. You don’t need to type them again. In G2 type `=A2`, which shows the value in A2. Copy G2 down to G15 (in the Practice sheet: select G2, type 13 in the **rows** box, and tap **Copy down ↓**). G2 to G15 now show A2 to A15: every wait except the 41 in A16. Then type these in I2 to I6:",
       {ex:"I2:  =AVERAGE(G2:G15)\nI3:  =MEDIAN(G2:G15)\nI4:  =MAX(G2:G15)-MIN(G2:G15)\nI5:  =STDEV.S(G2:G15)\nI6:  =QUARTILE.EXC(G2:G15,3)-QUARTILE.EXC(G2:G15,1)", label:"Type these", mono:true},
       {lab:"practice", t:"Your turn 1: the summaries without the 41 (practice sheet)"},
-      {ex:"I2:  11.142…\nI3:  10.5\nI4:  18\nI5:  4.880…\nI6:  6.5", label:"Expected result", mono:true},
+      {ex:"I2:  11.142…\nI3:  10.5\nI4:  18\nI5:  4.881…\nI6:  6.5", label:"Expected result", mono:true},
       "The IQR is 6.5 rather than the textbook’s 6, because QUARTILE.EXC uses a different method (Lesson 5). Either way, it hardly moved from 7."
     ]},
     {h:"Which pair to report", body:[
@@ -899,7 +899,7 @@ ICA.addUnit({
     {id:"t3u5-l4-x2", after:4, type:"mcq", q:"In Hana’s running club, 5 km times have mean 28 minutes and SD 2 minutes; she ran 24. In her swimming club, 400 m times have mean 9 minutes and SD 0.5 minutes; she swam 8.25. Lower times are better. In which did she do better relative to her club?", options:[
       {t:"Running: her z-score is −2, further below the mean than swimming’s −1.5.", ok:true, why:"Running: (24 − 28) ÷ 2 = −2. Swimming: (8.25 − 9) ÷ 0.5 = −1.5. For times, more negative means faster than typical, so running is the stronger result."},
       {t:"Swimming, because −1.5 is bigger than −2.", why:"For times, lower is better, so the more negative z-score (−2) is the better performance."},
-      {t:"Equally well, because both times are faster than her club’s mean.", why:"Both are below the mean, but by different numbers of SDs: 2 for running and 1.5 for swimming. The z-scores show how far, as well as which side."},
+      {t:"Equally well, because both of her times are faster than her club’s mean time.", why:"Both are below the mean, but by different numbers of SDs: 2 for running and 1.5 for swimming. The z-scores show how far, as well as which side."},
       {t:"They can’t be compared because the sports are different.", why:"That’s exactly what z-scores make possible: each result is measured against its own club’s mean and spread."}
     ]},
     {id:"t3u5-l4-x4", after:5, type:"mcq", q:"Dmitri has 10 measurements, one of which is clearly a wild error. He flags as an outlier any value with z above 3 or below −3, and nothing is flagged. Why?", options:[
@@ -1586,14 +1586,14 @@ ICA.addUnit({
    ]},
    {id:"t3u5-q48", lesson:"t3u5-l1", level:1, q:"Why do the bars of a histogram touch, while the bars of a bar chart usually have gaps?", options:[
      {t:"A histogram’s bins follow each other along a number line with no gaps", ok:true, why:"Each bin starts where the last one ended, so the bars touch. A bar chart shows separate categories, so gaps between them make sense."},
-     {t:"Histograms always have more bars, so they need less space", why:"The number of bars isn’t the reason. A histogram with three bins still has touching bars."},
+     {t:"Histograms always have more bars than bar charts, so they need to save space", why:"The number of bars isn’t the reason. A histogram with three bins still has touching bars."},
      {t:"It is only a style choice with no meaning", why:"The touching bars show that the bins cover a continuous number line."},
      {t:"Bar charts show bigger numbers than histograms", why:"Both can show any counts. The difference is number-line bins against separate categories."}
    ]},
    /* ---- Lesson 2 · Describing shape ---- */
    {id:"t3u5-q02", lesson:"t3u5-l6", level:1, q:"A distribution has its peak on the left and a long tail stretching to the right. What is it called?", options:[
      {t:"Skewed right", ok:true, why:"Skew is named after the long tail. A tail to the right means skewed right (positive skew)."},
-     {t:"Skewed left", why:"The peak is on the left, but skew is named after the tail, which is on the right."},
+     {t:"Skewed left (negatively skewed)", why:"The peak is on the left, but skew is named after the tail, which is on the right."},
      {t:"Symmetric", why:"A symmetric distribution has matching halves, not a long tail on one side."},
      {t:"Bimodal", why:"Bimodal means two peaks. This has one peak and a long tail."}
    ]},
@@ -1622,7 +1622,7 @@ ICA.addUnit({
      {t:"Keep it and report only the mean household size", why:"The 47 would pull the mean up, so a typical household would look bigger than it is. The median describes a typical household better."}
    ]},
    {id:"t3u5-q49", lesson:"t3u5-l6", level:2, q:"In a data set, the mean is 42 and the median is 30. Without seeing the data, which shape is most likely?", options:[
-     {t:"Skewed right: a long tail of large values pulls the mean up", ok:true, why:"The mean is well above the median, the usual sign of a long right tail. It is a clue, not proof: check with a picture."},
+     {t:"Skewed right", ok:true, why:"The mean is well above the median, the usual sign of a long right tail. It is a clue, not proof: check with a picture."},
      {t:"Skewed left", why:"Left skew usually puts the mean below the median. Here it is above."},
      {t:"Symmetric", why:"For symmetric data the mean and median are close. A gap of 12 is large here."},
      {t:"It is impossible for the mean to be above the median", why:"It is very common: one long tail of large values is enough."}
@@ -1686,7 +1686,7 @@ ICA.addUnit({
    {id:"t3u5-q53", lesson:"t3u5-l7", level:1, q:"Which two numbers describe a normal distribution completely?", options:[
      {t:"Its mean and its standard deviation", ok:true, why:"The mean places the center of the bell, and the SD sets how wide it is."},
      {t:"Its median and its range", why:"A normal curve has no smallest or largest value, so it has no range."},
-     {t:"Its mode and its number of values", why:"The curve is a model, not a list of values. Its mean and SD fix its shape."},
+     {t:"Its mode and the number of values in it", why:"The curve is a model, not a list of values. Its mean and SD fix its shape."},
      {t:"Its mean alone", why:"The mean places the center, but bells with the same center can be narrow or wide. You also need the SD."}
    ]},
    {id:"t3u5-q54", lesson:"t3u5-l7", level:3, q:"Kenji counts how many of his 50 values are within 1 SD of the mean: 44 of them (88%). What is the most likely reason it isn’t close to 68%?", options:[
@@ -1718,7 +1718,7 @@ ICA.addUnit({
      {t:"Both are right; they should pick one method, say which, and use it every time.", ok:true, why:"The two functions use different standard methods for where Q1 falls between two values. Small data sets show the difference most."},
      {t:"One of them typed the data wrongly.", why:"Same data, different methods: the functions are designed to give different answers here."},
      {t:"QUARTILE.EXC is broken and should never be used.", why:"It is a standard method. It just refuses percentiles too close to the ends of a small list."},
-     {t:"They should average the two and call that the true quartile.", why:"There is no single “true” quartile for a small list. Averaging just makes another method; better to state the one you used."}
+     {t:"They should average the two results and report that number as the one true quartile.", why:"There is no single “true” quartile for a small list. Averaging just makes another method; better to state the one you used."}
    ]},
    {id:"t3u5-q26", lesson:"t3u5-l3", level:3, q:"Sione is told a reaction time is “at the 30th percentile” and that lower times are better. What does this mean?", options:[
      {t:"It was quicker than about 70% of the group.", ok:true, why:"At the 30th percentile, about 30% of times are at or below it. Since lower is better, about 70% were slower."},
@@ -1778,7 +1778,7 @@ ICA.addUnit({
    /* ---- Lesson 7 · Choosing a summary ---- */
    {id:"t3u5-q12", lesson:"t3u5-l9", level:1, q:"Which pair of summaries is most robust to a few extreme values?", options:[
      {t:"Median and interquartile range", ok:true, why:"Both depend on the order of values, not their sizes, so extreme values barely affect them."},
-     {t:"Mean and standard deviation", why:"Both use every value’s size, so one extreme value can move them a lot."},
+     {t:"Mean and standard deviation, which use every value", why:"Both use every value’s size, so one extreme value can move them a lot."},
      {t:"Mean and range", why:"Both are sensitive: the range depends entirely on the two most extreme values."},
      {t:"Range and standard deviation", why:"Both are strongly affected by extreme values."}
    ]},
@@ -1803,7 +1803,7 @@ ICA.addUnit({
    {id:"t3u5-q59", lesson:"t3u5-l9", level:2, q:"Ten judges score a performance. The competition uses a trimmed mean that drops the highest and lowest score. Why?", options:[
      {t:"So one very generous or very harsh judge can’t move the result much", ok:true, why:"Dropping the extremes makes the score robust to a single unusual judge, while still using the other eight scores."},
      {t:"To make the arithmetic easier", why:"Dropping two scores doesn’t make the arithmetic much easier. The reason is to limit the effect of extreme scores."},
-     {t:"Because the highest and lowest scores are always mistakes", why:"They may be honest. The trimmed mean just stops any one judge from deciding the result."},
+     {t:"Because the highest and the lowest scores are always mistakes by the judges", why:"They may be honest. The trimmed mean just stops any one judge from deciding the result."},
      {t:"To make the score higher", why:"Dropping both ends can raise or lower the result. It makes it steadier, not higher."}
    ]},
    {id:"t3u5-q60", lesson:"t3u5-l9", level:3, q:"A village plans its water supply and needs the total use of its 400 households. Use per household is strongly skewed right. Which summary should the planners use?", options:[
@@ -1815,7 +1815,7 @@ ICA.addUnit({
    /* ---- Lesson 8 · z-scores ---- */
    {id:"t3u5-q28", lesson:"t3u5-l4", level:1, q:"What does a z-score of −2 mean?", options:[
      {t:"The value is 2 standard deviations below the mean.", ok:true, why:"The sign gives the side (negative is below) and the size gives the distance in SDs."},
-     {t:"The value is 2 units below the mean.", why:"z-scores measure distance in standard deviations, not in the original units."},
+     {t:"The value is 2 units of measurement, such as 2 cm, below the mean.", why:"z-scores measure distance in standard deviations, not in the original units."},
      {t:"The value is negative.", why:"The value can be positive; only its distance from the mean is negative."},
      {t:"The value is 2% below the mean.", why:"z-scores aren’t percentages."}
    ]},

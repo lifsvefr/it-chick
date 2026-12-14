@@ -32,7 +32,7 @@ ICA.addUnit({
       {lead:"This is the last unit of the track. You will record four longer pieces, review them, and compare your speaking now with your very first recording."},
       "Before you learn anything new, record one short talk the way you would give it today. You will do the same task in lesson 9 and compare the two takes. Read the card, then record once, without practicing first.",
       {lab:"speak", task:"a1u14-l1-s0", t:"Starting recording: recommend one thing", prompt:"Recommend one thing to a group of new classmates or colleagues, in about 90 seconds. Say what it is and who it helps. Give two reasons, each with an example. End with one thing they could do this week. Do it once, without practicing first.", seconds:90, textLabel:"Your card", text:"**Your listeners:** a group of new classmates or colleagues. You are meeting them for the second time.\n\n**Choose one thing to recommend:** a habit, a place, a book, a podcast, an app or a tool. If nothing comes to mind, recommend a short walk at lunchtime.\n\n**Your talk (about 90 seconds):** what it is and who it helps · reason 1 with an example · reason 2 with an example · one thing they could do this week · a clear last line.", rubric:["Within 15 seconds, listeners knew what I recommend and who it helps","I gave two reasons, each with an example, and a signpost for each","On playback, every word was clear and my pace was steady","I spoke to the listeners, using “you” and something from their world","I ended with one thing to do this week and a clear last line","The talk took about 90 seconds (75 to 105)"]},
-      "Play your take once and tick only the points you can clearly hear. Then leave it: you will need it in lesson 9."
+      "Play your take once and check off only the points you can clearly hear. Then leave it: you will need it in lesson 9."
     ]},
     {h:"From a checklist to a rubric", body:[
       "Every unit in this track gave you a [[speaking-rubric|rubric]]: a short checklist for one task. A checklist says yes or no. Did I preview my points? Did I end with a clear line?",
@@ -291,7 +291,7 @@ ICA.addUnit({
     {id:"a1u14-l2-x4", after:6, type:"mcq", q:"Which is the best claim for a 5 to 6 minute persuasive talk to a residents’ group?", options:[
       {t:"“Clean streets are nice.”", why:"Nobody disagrees, and there is no action."},
       {t:"“Our building should set up a shared shelf for unwanted books and toys.”", ok:true, why:"Reasonable people could disagree, and the group can act on it."},
-      {t:"“Everything about recycling around the world, and why it matters for all of us.”", why:"Too big, and not a clear claim."},
+      {t:"“Everything about recycling around the world, and why it matters for all of us.”", why:"It is too big, and not a clear claim."},
       {t:"“I moved here in 2019.”", why:"A fact about the speaker, not a claim."}]},
     {id:"a1u14-l2-x5", after:7, type:"mcq", q:"Jun wants to give an informative talk about his coworker’s rare illness, using her name. What should he do?", options:[
       {t:"Go ahead: it is an interesting topic", why:"It isn’t his story to tell."},
@@ -400,7 +400,7 @@ ICA.addUnit({
       "The whole model is about 600 words: about four and a half minutes with pauses. Your talk will be different. Compare its shape: an opening with a preview, a signpost before each habit, support for each one, a check, and a closing with an action."
     ]},
     {h:"Review your take", body:[
-      {ol:["Play your take once as a listener. Say its main idea in one sentence.","Tick the task rubric in the Lab.","Then score the three main parts on the six-part rubric from lesson 1: content and purpose, organization and connection. Write one piece of evidence for each.","If it is your best take, mark it with the star. You will use it again in lesson 7."]},
+      {ol:["Play your take once as a listener. Say its main idea in one sentence.","Check off the task rubric in the Lab.","Then score the three main parts on the six-part rubric from lesson 1: content and purpose, organization and connection. Write one piece of evidence for each.","If it is your best take, mark it with the star. You will use it again in lesson 7."]},
       {tip:"If the take went badly, record it again on another day. A second take after a break often goes much better."}
     ]},
     {h:"Common mistakes", body:[
@@ -548,7 +548,7 @@ ICA.addUnit({
       "The whole model is about 730 words: about five and a half minutes with pauses. Notice the order: attention, need with checkable evidence, a plan, one fair objection answered, a picture of both futures, and an ask that is small, specific and easy to review."
     ]},
     {h:"Review your take", body:[
-      {ol:["Play your take once as a listener. Would you agree to the action? Why, or why not?","Tick the task rubric in the Lab.","Score content, connection and language on the six-part rubric, with one piece of evidence each.","Mark your best take with the star. You will use it in lesson 7."]},
+      {ol:["Play your take once as a listener. Would you agree to the action? Why, or why not?","Check off the task rubric in the Lab.","Score content, connection and language on the six-part rubric, with one piece of evidence each.","Mark your best take with the star. You will use it in lesson 7."]},
       {tip:"Play the last 40 seconds again. Could a listener repeat exactly what you asked them to do?"}
     ]},
     {h:"Common mistakes", body:[
@@ -686,7 +686,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 3: review your interview", body:[
       {h:"Your turn 3"},
-      "Play your five answers. Each one is on its own Lab page, so open the five Lab links from Your turn 2 again, one at a time. For each answer, tick the task rubric in the Lab. Then, in your notes, score the whole interview on three parts of the six-part rubric: **content** (real examples), **organization** (the right shape) and **voice and clarity**. Write one piece of evidence for each.",
+      "Play your five answers. Each one is on its own Lab page, so open the five Lab links from Your turn 2 again, one at a time. For each answer, check off the task rubric in the Lab. Then, in your notes, score the whole interview on three parts of the six-part rubric: **content** (real examples), **organization** (the right shape) and **voice and clarity**. Write one piece of evidence for each.",
       "Finally, choose **one** answer to record again, and write why you chose it.",
       "A model review is at the start of the next part."
     ]},
@@ -819,7 +819,7 @@ ICA.addUnit({
       "Notice that the chair never argues for one activity. The criteria and Ken’s numbers do that work, and both Ewa and Rosa keep what they care about most."
     ]},
     {h:"Review your take", body:[
-      {ol:["Play your role-play take once as a listener. Did the meeting move from the first moment to a decision?","Tick the task rubric in the Lab.","Score three parts of the six-part rubric from lesson 1: **connection**, **organization**, and **voice and clarity**. Write one piece of evidence for each, with a time.","Mark your best take with the star. These three levels are your **meeting score**. You will use it in lessons 7 and 8."]},
+      {ol:["Play your role-play take once as a listener. Did the meeting move from the first moment to a decision?","Check off the task rubric in the Lab.","Score three parts of the six-part rubric from lesson 1: **connection**, **organization**, and **voice and clarity**. Write one piece of evidence for each, with a time.","Mark your best take with the star. These three levels are your **meeting score**. You will use it in lessons 7 and 8."]},
       {ex:"Connection: 3. At 0:25 I invited Ken by name, with a reason.\nOrganization: 3. A reply to each moment, then a close at 1:30 with the decision, owners and dates.\nVoice and clarity: 2. Clear words, but I sped up in the close.", label:"A model meeting score"}
     ]},
     {h:"Online and hybrid meetings", body:[
@@ -1070,7 +1070,7 @@ ICA.addUnit({
     ]},
     {h:"The model: why Sione joined", body:[
       {ex:"“So that’s why I’m here. I want to get outside again, and I’d like to see more of the hills around the city with people who know them. I’m fit enough for an easy walk, but please be patient with me on the steep parts for the first few weeks. I also hope to learn how to read a map properly. On the island, we just followed the goats.\n\nOutside work and walking, I cook. Every Sunday I make a big pot of something for my neighbors, so if you ever need someone to bring food on a long hike, I’m your person.\n\nThank you for the welcome. I’m looking forward to Saturday, and to learning the hills from all of you.”", label:"Model self-introduction, part 2 (about 65 seconds)"},
-      "Your introduction will be different. Play your Unit 1 take first, then today’s take, and tick the checklist for each."
+      "Your introduction will be different. Play your Unit 1 take first, then today’s take, and check off the checklist for each."
     ]},
     {h:"If you have no Unit 1 take", body:[
       "Your Unit 1 recording plays beside today’s take on the Lab page. It only plays if you recorded it in this browser on this device, because takes stay where you recorded them.",
@@ -1139,7 +1139,7 @@ ICA.addUnit({
       {t:"Sounding like a speaker from one country", ok:true, why:"An accent is not a fault. The goal is to be understood."},
       {t:"Fewer fillers inside key facts", why:"That makes key facts easier to hear."}]},
     {id:"a1u14-l8-x6", after:9, type:"mcq", q:"Sophie hears almost no difference between her two takes. What should she do first?", options:[
-      {t:"Decide that practice doesn’t work for her", why:"Too early: check the comparison first."},
+      {t:"Decide that practice doesn’t work for her", why:"It is too early: check the comparison first."},
       {t:"Check that the comparison was fair, then choose one priority", ok:true, why:"First make sure the comparison is fair, then focus."},
       {t:"Start every unit of the track again from Unit 1, and redo every recording before comparing again", why:"One clear priority is a better next step."},
       {t:"Delete the first take", why:"Then she loses her starting point."}]},
@@ -1229,7 +1229,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3: comparing your takes", body:[
       {ex:"“Hi again, everyone. I’d like to recommend one small habit for anyone who takes work worries home at night: a three-line shutdown list. Before you leave work, you write down three things: what you finished today, what’s still open, and the first thing you’ll do tomorrow. It takes about two minutes, and it works for any kind of job. I have two reasons. First, it helps you stop thinking about work. Last spring, I used to lie awake going over my to-do list. Now it’s on paper, so my head doesn’t have to hold it. Second, it makes the next morning faster. When I sit down, the first task is already waiting. Last Monday, I started a report at five past nine instead of half past, because I didn’t have to decide what to do first. You can use a sticky note, a notebook or the notes app on your phone. Nobody else needs to see it. So here’s my suggestion for this week: on Friday, before you leave, write your three lines. Then see how your weekend feels. Two minutes on Friday for a quieter weekend: I think that’s a good trade.”", label:"Model answer, by Hana (about 90 seconds)"},
-      "Play your starting take and your final take, one after the other. Tick the checklist for each. Then answer three questions in your notes:",
+      "Play your starting take and your final take, one after the other. Check off the checklist for each. Then answer three questions in your notes:",
       {list:["Which checklist points can you hear now that you couldn’t hear in lesson 1?","Which rubric part changed most, and what is your evidence?","Which part will you practice next, and when?"]}
     ]},
     {h:"Where to go next", body:[
@@ -1282,7 +1282,7 @@ ICA.addUnit({
       {t:"It is a paid online course", why:"It is a network of clubs."},
       {t:"It is open only to professional speakers", why:"Guests can visit a club meeting for free."}]},
     {id:"a1u14-l9-x8", after:11, type:"mcq", q:"After comparing his starting and final takes, Ravi writes one note. Which is most useful?", options:[
-      {t:"“Both takes are fine.”", why:"Too general to guide practice."},
+      {t:"“Both takes are fine.”", why:"It is too general to guide practice."},
       {t:"“Now: reasons signposted and a real last line. Next: slow down for the examples.”", ok:true, why:"Specific progress and a specific next step."},
       {t:"“My final take was longer, so I must have improved a lot since the start of this unit.”", why:"Length isn’t the goal; the checklist is."},
       {t:"“I’ll never sound perfect.”", why:"Perfect isn’t the goal; clearer than before is."}]}
@@ -1303,19 +1303,19 @@ ICA.addUnit({
   cpBank:[
    {id:"a1u14-cp01", lesson:"a1u14-l1", level:2, q:"Which note is written the way the lesson recommends for scoring a rubric part?", options:[
      {t:"“Organization 3.”", why:"A level with no evidence."},
-     {t:"“Organization: preview at 0:20, signposts for both points, clear last line → 3.”", ok:true, why:"Evidence first, with times, then the level."},
+     {t:"“Organization: preview at 0:20, signposts for both points, clear last line, so a 3.”", ok:true, why:"Evidence first, with times, then the level."},
      {t:"“Organization felt fine to me while I was speaking, so probably a 3 or maybe a 2.”", why:"A feeling, not evidence."},
      {t:"“Organization: same as last time.”", why:"No evidence from this recording."}]},
    {id:"a1u14-cp02", lesson:"a1u14-l2", level:2, q:"Which persuasive claim works best for a 5 to 6 minute talk to a parents’ group?", options:[
      {t:"“Children are important.”", why:"Nobody disagrees, and there is no action."},
      {t:"“Our school should start a walking bus on Monday and Friday mornings.”", ok:true, why:"People could disagree, and parents can act."},
-     {t:"“The history of schools in our country, from the beginning until today.”", why:"Too broad, and not a claim."},
+     {t:"“The history of schools in our country, from the beginning until today.”", why:"It is too broad, and not a claim."},
      {t:"“I have two children.”", why:"A fact, not a claim."}]},
    {id:"a1u14-cp03", lesson:"a1u14-l3", level:2, q:"At about 130 words per minute, roughly how many words fit in an informative talk of about four and a half minutes?", options:[
      {t:"About 250", why:"That is under two minutes."},
      {t:"About 600", ok:true, why:"4.5 × 130 is about 585."},
      {t:"About 1,500", why:"That would take over eleven minutes."},
-     {t:"About 3,000", why:"Far too many."}]},
+     {t:"About 3,000", why:"That is far too many."}]},
    {id:"a1u14-cp04", lesson:"a1u14-l3", level:3, q:"Valeria’s informative talk has a strong opening and three points, each with an example. She ends: “That’s all. Thanks.” What should she add?", options:[
      {t:"A fourth point", why:"Three points are enough."},
      {t:"A short summary and a clear last line", ok:true, why:"The closing is what people remember."},
@@ -1332,7 +1332,7 @@ ICA.addUnit({
      {t:"“The people asking about money just don’t like teenagers.”", why:"An attack on people, not an answer."},
      {t:"She should leave the cost out of the talk completely, so that nobody in the room starts to think about it", why:"Listeners who already worry about it will keep the worry."}]},
    {id:"a1u14-cp07", lesson:"a1u14-l5", level:2, q:"Which opening fits the question “Tell me about a mistake you made at work”?", options:[
-     {t:"“I don’t really make mistakes.”", why:"Not believable, and it avoids the question."},
+     {t:"“I don’t really make mistakes.”", why:"That is not believable, and it avoids the question."},
      {t:"“Last year I sent a price list with the wrong figures to a client. That was my mistake.”", ok:true, why:"Brief, real, and owned in plain words."},
      {t:"“My manager gave me unclear instructions that week, so in my view it wasn’t really my fault at all.”", why:"It blames others."},
      {t:"“Can we skip this one?”", why:"Most interviewers expect an answer."}]},
@@ -1343,9 +1343,9 @@ ICA.addUnit({
      {t:"Wait for her to speak up on her own, because pushing quiet people can make them uncomfortable", why:"She may never speak."}]},
    {id:"a1u14-cp09", lesson:"a1u14-l7", level:2, q:"According to Hattie and Timperley, useful feedback answers three questions. Which set is it?", options:[
      {t:"Where am I going? How am I going? Where to next?", ok:true, why:"Goal, progress, next step."},
-     {t:"What did I say? How did I sound? Did they like it?", why:"Not their model, and it has no next step."},
-     {t:"What went well? What went badly? Whose fault was it?", why:"Not their model, and blame doesn’t help."},
-     {t:"Where did I start? Where did I stop? How long was it?", why:"Not their model."}]},
+     {t:"What did I say? How did I sound? Did they like it?", why:"That is not their model, and it has no next step."},
+     {t:"What went well? What went badly? Whose fault was it?", why:"That is not their model, and blame doesn’t help."},
+     {t:"Where did I start? Where did I stop? How long was it?", why:"That is not their model."}]},
    {id:"a1u14-cp10", lesson:"a1u14-l8", level:2, q:"Which before-and-after pair can be compared most fairly?", options:[
      {t:"Your Unit 1 self-introduction and a persuasive talk from this unit", why:"Different tasks."},
      {t:"Your Unit 1 self-introduction and the same task recorded in lesson 8, on the same device", ok:true, why:"Same task and conditions."},
@@ -1473,11 +1473,11 @@ ICA.addUnit({
      {t:"The name of one part, such as “organization”", why:"That is a criterion."},
      {t:"The short text that says what you hear or see at one level of one part", ok:true, why:"Descriptors make levels checkable."},
      {t:"The total score", why:"The total adds up the levels."},
-     {t:"A person who listens to your talk and then describes it to other people afterward", why:"Not the meaning here."}]},
+     {t:"A person who listens to your talk and then describes it to other people afterward", why:"That is not the meaning here."}]},
    {id:"a1u14-q04", lesson:"a1u14-l1", level:2, q:"Which note about voice and clarity gives the best evidence?", options:[
      {t:"“Sounded a bit nervous overall.”", why:"A feeling, not evidence."},
      {t:"“From 1:20 to 1:50 the pace rose to about 170 words per minute, and two numbers were lost.”", ok:true, why:"What was heard, when, and with a measure."},
-     {t:"“Good voice.”", why:"Too vague to check."},
+     {t:"“Good voice.”", why:"It is too vague to check."},
      {t:"“I think the voice part was probably fine, but I’m not sure, because I didn’t really listen for it.”", why:"No evidence at all."}]},
    {id:"a1u14-q05", lesson:"a1u14-l1", level:3, q:"Zhou speaks with a strong accent. On playback, every word is clear and his pace is steady, with pauses before key points. What level fits voice and clarity?", options:[
      {t:"1, because of the accent", why:"An accent isn’t a fault. The rubric scores clarity."},
@@ -1506,10 +1506,10 @@ ICA.addUnit({
      {t:"Because it is short", why:"Length depends on how she narrows it."},
      {t:"Because nobody could disagree with it", why:"That matters for a persuasive claim, not for choosing an area."}]},
    {id:"a1u14-q10", lesson:"a1u14-l2", level:2, q:"Which topic is narrow enough for a 4 to 5 minute informative talk?", options:[
-     {t:"“The history of medicine”", why:"Far too broad."},
+     {t:"“The history of medicine”", why:"It is far too broad."},
      {t:"“How to read the dosage label on a medicine box”", ok:true, why:"Two or three points with examples can fit."},
-     {t:"“Health”", why:"Far too broad."},
-     {t:"“Everything about hospitals and how they have changed in the last hundred years”", why:"Far too broad."}]},
+     {t:"“Health”", why:"It is far too broad."},
+     {t:"“Everything about hospitals and how they have changed in the last hundred years”", why:"It is far too broad."}]},
    {id:"a1u14-q11", lesson:"a1u14-l2", level:1, q:"What two things does a persuasive topic need?", options:[
      {t:"A funny story and a quotation", why:"These may help, but they are not what the topic needs."},
      {t:"A claim reasonable people could disagree with, and an action the listeners can take", ok:true, why:"Without both, there is nothing to persuade about."},
@@ -1532,12 +1532,12 @@ ICA.addUnit({
      {t:"She can’t use a real meeting", why:"The lesson says she can."}]},
    /* ---- Lesson 3 ---- */
    {id:"a1u14-q15", lesson:"a1u14-l3", level:1, q:"What is a time budget?", options:[
-     {t:"The money you spend preparing a talk", why:"Not the meaning here."},
+     {t:"The money you spend preparing a talk", why:"That is not the meaning here."},
      {t:"A plan that gives each part of a talk a number of seconds", ok:true, why:"So the whole talk fits the time."},
      {t:"The time listeners spend asking questions", why:"That is only one part."},
      {t:"A rule that says every talk, whatever its topic, must last exactly five minutes", why:"The budget fits whatever time you have."}]},
    {id:"a1u14-q16", lesson:"a1u14-l3", level:2, q:"In the lesson’s time budget for a 4 to 5 minute informative talk, about how long is the opening?", options:[
-     {t:"About 10 seconds", why:"Too short for attention, purpose and a preview."},
+     {t:"About 10 seconds", why:"It is too short for attention, purpose and a preview."},
      {t:"About 40 seconds", ok:true, why:"Enough for an attention line, why it matters, and a preview."},
      {t:"About two minutes", why:"That would leave little time for the points."},
      {t:"Half of the whole talk, so that the listeners have plenty of time to settle in", why:"The points need most of the time."}]},
@@ -1554,11 +1554,11 @@ ICA.addUnit({
    {id:"a1u14-q19", lesson:"a1u14-l3", level:2, q:"Which check of understanding does most to show whether listeners followed?", options:[
      {t:"“Any questions?”", why:"Many listeners stay silent, so you learn little."},
      {t:"“Turn to the person next to you and name the three habits.”", ok:true, why:"Listeners say the points back, so you can hear if they understood."},
-     {t:"“Is everyone OK?”", why:"Too general."},
+     {t:"“Is everyone OK?”", why:"It is too general."},
      {t:"“I hope that was all clear for everyone here, and please tell me later if it wasn’t.”", why:"A hope, not a check."}]},
    {id:"a1u14-q20", lesson:"a1u14-l3", level:1, q:"Why does the lesson suggest rehearsing on three different days?", options:[
      {t:"Practice spread over time helps more than one long session", ok:true, why:"Unit 12 described spaced practice."},
-     {t:"Because the talk changes every day", why:"Not the reason."},
+     {t:"Because the talk changes every day", why:"That is not the reason."},
      {t:"Because the Speaking Lab allows each learner only one recorded take a day", why:"There is no such limit."},
      {t:"To make the talk longer each day", why:"Length isn’t the aim."}]},
    {id:"a1u14-q21", lesson:"a1u14-l3", level:3, q:"Halima explains how to start composting. Her three points are all claims with no example. What does the lesson suggest?", options:[
@@ -1621,7 +1621,7 @@ ICA.addUnit({
    {id:"a1u14-q32", lesson:"a1u14-l5", level:3, q:"Asked “What would you do if two team members argued in front of customers?”, Liang says: “I’m good with people, and I believe in teamwork.” What is missing?", options:[
      {t:"A plan in order: what he would do first, then next, and why", ok:true, why:"A situational question needs steps, not general claims."},
      {t:"A longer list of his personal qualities, such as being patient, friendly and hard-working", why:"More claims won’t answer the question."},
-     {t:"A question for the interviewer", why:"Not at this point."},
+     {t:"A question for the interviewer", why:"That comes later, not at this point."},
      {t:"His salary expectations", why:"The question didn’t ask about pay."}]},
    {id:"a1u14-q33", lesson:"a1u14-l5", level:1, q:"Why does the lesson ask you to record the five answers one after another?", options:[
      {t:"Because in a real interview you can’t stop and practice in between", ok:true, why:"It makes the practice feel real."},
@@ -1647,7 +1647,7 @@ ICA.addUnit({
    {id:"a1u14-q37", lesson:"a1u14-l6", level:2, q:"Which of these belongs in a one-minute opening?", options:[
      {t:"How the group will decide", ok:true, why:"Saying the decision rule prevents confusion later."},
      {t:"Your own view on the answer", why:"The chair keeps to the process at the start."},
-     {t:"A full history of the problem", why:"Too long for an opening."},
+     {t:"A full history of the problem", why:"It is too long for an opening."},
      {t:"Everyone’s job titles", why:"Rarely needed."}]},
    {id:"a1u14-q38", lesson:"a1u14-l6", level:2, q:"Someone raises an important topic that isn’t on today’s agenda. What is the chair’s best move?", options:[
      {t:"Discuss it now, since it is important and the person clearly cares about it a lot", why:"Then today’s decision may not be made."},
@@ -1692,9 +1692,9 @@ ICA.addUnit({
      {t:"Change your score to 1 without listening", why:"Check the evidence first."}]},
    {id:"a1u14-q46", lesson:"a1u14-l7", level:1, q:"In SBI feedback, what does the “I” stand for?", options:[
      {t:"The impact on you as a listener", ok:true, why:"Situation, behavior, impact."},
-     {t:"An idea for the speaker’s next topic", why:"Not part of SBI."},
+     {t:"An idea for the speaker’s next topic", why:"That is not part of SBI."},
      {t:"The speaker’s intention", why:"SBI focuses on what you heard and its effect."},
-     {t:"An instruction to the speaker", why:"Not part of SBI."}]},
+     {t:"An instruction to the speaker", why:"That is not part of SBI."}]},
    {id:"a1u14-q47", lesson:"a1u14-l7", level:3, q:"Yolanda’s sheet: voice 2 in three of four pieces, always for rushing before numbers; language 3 everywhere; connection 2 in one piece. What should her priority be?", options:[
      {t:"Voice and clarity: slow down and pause before numbers", ok:true, why:"Low, repeated and specific."},
      {t:"Language, to make it even stronger", why:"It is already strong."},
@@ -1718,7 +1718,7 @@ ICA.addUnit({
      {t:"Listening to the newest take only", why:"You need both takes."}]},
    {id:"a1u14-q51", lesson:"a1u14-l8", level:2, q:"Why does lesson 8 use the same prompt and checklist as Unit 1’s self-introduction?", options:[
      {t:"So the comparison with the first take is fair", ok:true, why:"The same task makes change easy to hear."},
-     {t:"Because the track ran out of new prompts", why:"Not the reason."},
+     {t:"Because the track ran out of new prompts", why:"That is not the reason."},
      {t:"To make the task easier", why:"The point is comparison, not ease."},
      {t:"Because the Unit 1 take is deleted from the Lab as soon as this lesson starts", why:"Takes are kept."}]},
    {id:"a1u14-q52", lesson:"a1u14-l8", level:2, q:"Which Speaking Lab takes are kept for each task?", options:[
@@ -1740,7 +1740,7 @@ ICA.addUnit({
      {t:"“Connection: add one check of understanding to every informative talk; my last talk had none.”", ok:true, why:"A rubric part, a specific change and evidence."},
      {t:"“Be better.”", why:"No part, no change, no evidence."},
      {t:"“Sound like a professional speaker.”", why:"Vague, and not checkable."},
-     {t:"“Never make mistakes again.”", why:"Not realistic or specific."}]},
+     {t:"“Never make mistakes again.”", why:"That is not realistic or specific."}]},
    {id:"a1u14-q56", lesson:"a1u14-l8", level:3, q:"Ahmed’s first take was 1:05 long with 15 possible fillers; today’s is 1:55 with 5. His checklist went from 2 to 5 points. What is the most accurate summary?", options:[
      {t:"His introduction now covers the whole task, with far fewer fillers", ok:true, why:"The checklist and the Lab numbers both show it."},
      {t:"He only got better because his talk was longer, and length is what the checklist rewards", why:"Length alone doesn’t explain the checklist change."},
@@ -1765,12 +1765,12 @@ ICA.addUnit({
    {id:"a1u14-q60", lesson:"a1u14-l9", level:1, q:"What goes in one line of a practice log?", options:[
      {t:"The date, the task, the rubric part, what you heard and the next step", ok:true, why:"Enough to guide the next session."},
      {t:"Only the number of minutes you practiced, added up at the end of the week", why:"Time alone tells you little."},
-     {t:"Your full transcript", why:"Too long for a log."},
+     {t:"Your full transcript", why:"It is too long for a log."},
      {t:"A score out of 100", why:"Evidence is more useful than one number."}]},
    {id:"a1u14-q61", lesson:"a1u14-l9", level:3, q:"Chiara wants to keep practicing but has little time. Which plan fits the lesson best?", options:[
      {t:"Use her priority in real meetings and calls, and add two short Lab sessions a week", ok:true, why:"Real use plus short, spaced practice."},
      {t:"Wait until she has a completely free weekend, and then practice for most of the day on Saturday", why:"Long, rare sessions are less useful."},
-     {t:"Join three clubs at once", why:"Too much to keep up."},
+     {t:"Join three clubs at once", why:"It is too much to keep up."},
      {t:"Stop until her next big presentation", why:"Skills grow with regular use."}]},
    {id:"a1u14-q62", lesson:"a1u14-l9", level:2, q:"What should you look for when you visit a speaking club as a guest?", options:[
      {t:"Regular meetings, specific and kind feedback, and a welcome for newcomers", ok:true, why:"These show whether the club will help you."},

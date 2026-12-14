@@ -25,7 +25,7 @@ ICA.addUnit({
       {lab:"speak", task:"a1u5-l1-s0", t:"Starting recording: explain a task or a route", prompt:"Stand up. Explain to an imagined visitor a task you do with your hands (fold a T-shirt) or the way to the nearest shop. 60 to 90 seconds, no notes. Put the phone down (or prop it up) so your hands are free. Record first, then repeat 20 seconds at a mirror, a second device or a friend to check your body (opening this phone’s camera can stop the take).", seconds:90, rubric:["I explained the task or route from start to finish","Someone hearing only the recording could follow the steps","I used words for size, direction and order, such as “about 30 centimeters”, “turn left”, “first”","I spoke for 60 to 90 seconds without notes","In my 20-second body check, my hands moved with my words at least some of the time","A friend or a video showed me looking up at the “visitor” more than at the floor (alone? skip this)"]}
     ]},
     {h:"Checking what the Lab can’t hear", body:[
-      "Play your take once and tick the points you can really hear. Then do your body check: repeat your first two or three sentences in front of the mirror, a second device or a friend. Watch for five things:",
+      "Play your take once and check off the points you can really hear. Then do your body check: repeat your first two or three sentences in front of the mirror, a second device or a friend. Watch for five things:",
       {ol:[
         "**Eyes:** where did they go? The visitor, the floor, the ceiling? (A friend or a video can tell you; a mirror can’t.)",
         "**Face:** did it move with the words, or stay still?",
@@ -97,10 +97,10 @@ ICA.addUnit({
     {h:"When the listener can’t see you", body:[
       "On the phone, in a voice message, or when someone looks at a screen while you talk, your body’s information is lost. Before you speak, ask: “What would my hands or face show here?” Then say it.",
       {list:[
-        "“Over there” → a landmark: “next to the blue door”.",
-        "“This big” → a number or a comparison: “about the size of a shoebox”.",
-        "“That way” → a direction: “turn right”, “go upstairs”.",
-        "A smile → a warm word and a smiling voice: “I’m really glad you called.”"
+        "Instead of “over there”, name a landmark: “next to the blue door”.",
+        "Instead of “this big”, give a number or a comparison: “about the size of a shoebox”.",
+        "Instead of “that way”, give a direction: “turn right”, “go upstairs”.",
+        "Instead of a smile, use a warm word and a smiling voice: “I’m really glad you called.”"
       ]},
       {h:"Your turn 3"},
       {lab:"speak", task:"a1u5-l1-s1", t:"Your turn 3: directions as a voice message", prompt:"Leave a voice message of about 45 seconds for a visitor who will come to your home, school or workplace for the first time. Give directions from a place they can find easily (a station, a bus stop, a parking lot). Don’t say “there”, “this way” or “like this”; put everything into words.", seconds:45, rubric:["I started from a place the visitor can find easily","I used direction words (left, right, straight, upstairs, opposite)","I gave distances or landmarks instead of “over there”","I used order words (first, then, after that)","I didn’t use words that need hands to understand, like “this big” or “that way”","My message was about 45 seconds long, not much more"], model:"From the bus stop, cross at the lights and turn left. We’re the third building on your right, with a green door."},
@@ -122,7 +122,7 @@ ICA.addUnit({
     {id:"a1u5-l1-x1", after:1, type:"mcq", q:"Ravi records a talk in the Speaking Lab and wants to know if he rocks from foot to foot. What should he do?", options:[
       {t:"Listen closely to the recording for the sound of his feet moving on the floor", why:"The Lab records sound only. Rocking is usually silent."},
       {t:"Record first, then repeat part of it in front of a mirror", ok:true, why:"The Lab can’t see him. A mirror shows posture and feet."},
-      {t:"Wait for the Lab’s rubric to tell him", why:"The rubric is a list he ticks himself. The Lab doesn’t see his body."},
+      {t:"Wait for the Lab’s rubric to tell him", why:"The rubric is a list he checks off himself. The Lab doesn’t see his body."},
       {t:"Nothing: posture can’t be checked alone", why:"A mirror or a second device lets him check it himself."}]},
     {id:"a1u5-l1-x2", after:2, type:"match", q:"Match each example to its channel.", pairs:[
       ["Leaning toward a friend who is telling a story","Posture and movement","Leaning is a change of posture."],
@@ -136,7 +136,7 @@ ICA.addUnit({
       {t:"“The ball went up, then curved down to the left.”", b:0, why:"A hand can draw the path very clearly. Words still help."},
       {t:"“We can’t start until the safety check is done.”", b:1, why:"A condition (“until…”) needs words."},
       {t:"“I’m not finished. Please wait.”", b:0, why:"A raised hand or finger can hold the turn."},
-      {t:"“My flight was cancelled because of a strike.”", b:1, why:"A reason needs words."}]},
+      {t:"“My flight was canceled because of a strike.”", b:1, why:"A reason needs words."}]},
     {id:"a1u5-l1-x4", after:3, type:"mcq", q:"What does the worked example with Kofi’s directions show?", options:[
       {t:"Directions should always be given with hands, because words are too slow for them", why:"In the voice message there were no hands, and words worked well."},
       {t:"When the listener can’t see you, words must carry what the hands showed", ok:true, why:"“That way” and “about this far” only work if the listener can see the hands."},
@@ -351,7 +351,7 @@ ICA.addUnit({
   /* ===================== LESSON 3 · Facial expression ===================== */
   {id:"a1u5-l3", title:"The face: expressions, smiles and display rules", minutes:50,
    hook:{q:"A face with wide eyes and an open, gasping mouth is often called the “fear face”. Do people everywhere read it as fear?", options:["Yes: every culture tested so far reads it as fear","No: in one study, Trobriand Islanders read it as a threat","Yes, but only adults can read it, not children","No: nobody anywhere reads it as fear"], answer:1,
-     reveal:"**No.** A 2019 review by Lisa Feldman Barrett and four colleagues reports a 2016 study by Carlos Crivelli and colleagues: people in the Trobriand Islands (Papua New Guinea) read this face as a sign that someone is about to attack. The review also found that people don’t move their faces in one fixed way for each feeling. Many people do read this face as fear, so it isn’t random. But faces depend on the person, the situation and the culture. This lesson shows what that means when you speak and listen."},
+     reveal:"**No.** A 2019 review by Lisa Feldman Barrett and four colleagues reports a 2016 study by Carlos Crivelli and colleagues. In that study, people in the Trobriand Islands (Papua New Guinea) read this face as a sign that someone is about to attack. The review also found that people don’t move their faces in one fixed way for each feeling. Many people do read this face as fear, so it isn’t random. But faces depend on the person, the situation and the culture. This lesson shows what that means when you speak and listen."},
    goals:[
      "Describe what the face does in conversation besides showing feelings",
      "Explain why a facial expression is not a reliable readout of a feeling",
@@ -391,7 +391,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "For each situation, write in your notes what face would fit (for example: slight smile, serious and calm, raised eyebrows), and one reason.",
       {ol:[
-        "You tell your team that a popular project has been cancelled.",
+        "You tell your team that a popular project has been canceled.",
         "You welcome a new member to your sports club.",
         "A customer is angry about a late delivery and is explaining the problem to you.",
         "You tell a short, funny story at a friend’s birthday dinner."
@@ -416,7 +416,7 @@ ICA.addUnit({
     {h:"Say it with your face", body:[
       "Your face and your voice are connected. When your face moves, your voice usually changes too. In this task, you record the voice first, then say the lines again in a mirror to check the face.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u5-l3-s1", t:"Your turn 2: three lines, three faces", prompt:"Prop the phone up where you can read the lines. Say the three messages with a face that fits each one, and let your voice change with your face. Pause between them. About 40 seconds in all. Record first, then say the lines again at a mirror, a second device or a friend to check your face (opening this phone’s camera can stop the take).", text:"**1 Welcome:** Welcome to the team! We’re so glad you’re here.\n\n**2 Bad news:** I’m afraid Saturday’s event is cancelled. I know many of you were looking forward to it.\n\n**3 Thank-you:** Thank you all for your help this week. It made a real difference.", seconds:40, rubric:["In my mirror check, my face changed clearly between the three messages","In my mirror check, I didn’t smile through the bad news","In my mirror check, my face was open and warm for the welcome","On the recording, the welcome sounds warmer than the bad news","On the recording, the thank-you sounds sincere, not rushed","Someone hearing only the sound could guess which message was bad news"], model:"I’m afraid Saturday’s event is cancelled. I know many of you were looking forward to it."},
+      {lab:"speak", task:"a1u5-l3-s1", t:"Your turn 2: three lines, three faces", prompt:"Prop the phone up where you can read the lines. Say the three messages with a face that fits each one, and let your voice change with your face. Pause between them. About 40 seconds in all. Record first, then say the lines again at a mirror, a second device or a friend to check your face (opening this phone’s camera can stop the take).", text:"**1 Welcome:** Welcome to the team! We’re so glad you’re here.\n\n**2 Bad news:** I’m afraid Saturday’s event is canceled. I know many of you were looking forward to it.\n\n**3 Thank-you:** Thank you all for your help this week. It made a real difference.", seconds:40, rubric:["In my mirror check, my face changed clearly between the three messages","In my mirror check, I didn’t smile through the bad news","In my mirror check, my face was open and warm for the welcome","On the recording, the welcome sounds warmer than the bad news","On the recording, the thank-you sounds sincere, not rushed","Someone hearing only the sound could guess which message was bad news"], model:"I’m afraid Saturday’s event is cancelled. I know many of you were looking forward to it."},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -460,7 +460,7 @@ ICA.addUnit({
       {t:"Faces carry no information about feelings at all", why:"The review doesn’t say faces mean nothing. It says they aren’t a reliable readout without context."},
       {t:"Only adults in Western countries show emotions on their faces", why:"The review made no such claim."}]},
     {id:"a1u5-l3-x3", after:2, type:"sort", q:"Which are examples of display rules, and which are not?", buckets:["Display rule","Not a display rule"], items:[
-      {t:"A shop assistant smiles at every customer because the job expects it", b:0, why:"A rule about which feeling to show at work."},
+      {t:"A store clerk smiles at every customer because the job expects it", b:0, why:"A rule about which feeling to show at work."},
       {t:"A winner holds back a big celebration next to the player who lost", b:0, why:"A rule about showing less joy out of respect."},
       {t:"Someone squints because the sun is in their eyes", b:1, why:"That is a physical reaction, not a social rule."},
       {t:"Guests hide a laugh during a funeral", b:0, why:"A rule about which feeling fits the setting."},
@@ -720,7 +720,7 @@ ICA.addUnit({
     ]},
     {h:"Copying posture, and the power pose question", body:[
       "When people get along, they often copy each other’s posture without noticing: both lean on the table, both cross their legs. *Communication in Practice* calls this [[postural-congruence|postural congruence]]. Copying on purpose, move by move, can look strange. Let it happen naturally.",
-      "What about [[power-posing|power posing]]? The hook gave the short answer, and Unit 3 (lesson 3) told the full story, so here is just one more point from the 2022 meta-analysis: many older studies had no neutral group, so it is unclear whether open poses help or slumped poses hurt.",
+      "What about [[power-posing|power posing]]? The hook gave the short answer, and Unit 3 (lesson 3) told the full story. Here is one more point from the 2022 meta-analysis. Many older studies had no neutral group, so it is unclear whether open poses help or slumped poses hurt.",
       {key:"Before you speak, a balanced stance and a slow breath out are enough. You don’t need a superhero pose."}
     ]},
     {h:"Move on the transitions", body:[
@@ -897,7 +897,7 @@ ICA.addUnit({
     {id:"a1u5-l6-x1", after:1, type:"match", q:"Match each situation to the zone Hall described for it.", pairs:[
       ["Comforting a crying child","Intimate","Touching distance belongs to close relationships."],
       ["Chatting with a friend over coffee","Personal","Friendly conversation at roughly arm’s length."],
-      ["Asking a shop assistant about a price","Social","Everyday dealings with people you don’t know well."],
+      ["Asking a store clerk about a price","Social","Everyday dealings with people you don’t know well."],
       ["Giving a speech to 80 people","Public","Speaking to a group from a distance."]]},
     {id:"a1u5-l6-x2", after:2, type:"mcq", q:"Which statement about the 42-country study is accurate?", options:[
       {t:"It measured real conversations on the street", why:"Participants marked distances on a drawing; it didn’t observe real conversations."},
@@ -999,7 +999,7 @@ ICA.addUnit({
       "Habits about time differ between workplaces, families and countries. When you join a new group, notice how they treat start times, and ask if you aren’t sure: “Should I arrive at seven exactly, or is around seven fine?”"
     ]},
     {h:"The gap between turns", body:[
-      "The hook showed that, in many languages, people answer each other very quickly. That is why a longer gap is noticed. In a 2015 study of phone calls, Kobin Kendrick and Francisco Torreira found that when the gap before an answer was about 0.7 seconds or longer, the answer was more often a “no”, a refusal or a disagreement than a simple “yes”. We call this pause the [[turn-gap|turn gap]].",
+      "The hook showed that, in many languages, people answer each other very quickly. That is why a longer gap is noticed. In 2015, Kobin Kendrick and Francisco Torreira studied gaps in phone calls. When the gap before an answer was about 0.7 seconds or longer, the answer was more often a “no”, a refusal or a disagreement than a simple “yes”. We call this pause the [[turn-gap|turn gap]].",
       {ex:"Ines: “Can you cover my shift on Saturday?”\n(1.5 seconds)\nBen: “Well… I had plans, but… maybe?”", label:"Worked example: a gap before a “maybe”"},
       "Ines can hear a problem coming before Ben says it. A kind response gives him an easy way out: “It’s okay if you can’t. I can ask someone else.”",
       {warn:"A gap has many causes. People who speak English as a second language, people who think before they speak, and people on a call with a delay may all leave longer gaps. Don’t read every pause as “no”. Use it as a reason to make saying no easy, or to give more time."}
@@ -1530,7 +1530,7 @@ ICA.addUnit({
       {t:"Stop describing rooms", why:"The point is to describe them more clearly."},
       {t:"Speak faster", why:"Speed doesn’t fix vague words."}]},
     {id:"a1u5-l10-x4", after:2, type:"mcq", q:"Your take A and take B show almost no difference. What does that mean?", options:[
-      {t:"You did the task wrong", why:"Not necessarily. Individual results vary."},
+      {t:"You did the task wrong", why:"That is not necessarily true. Individual results vary."},
       {t:"The 1996 study must have been false or badly done", why:"One person’s result can’t disprove an average effect."},
       {t:"It’s normal: the effect was an average", ok:true, why:"Some people show a big change, some show none."},
       {t:"You should never gesture", why:"Gestures can still help listeners, even if your fluency didn’t change."}]},
@@ -1571,9 +1571,9 @@ ICA.addUnit({
   cpBank:[
    {id:"a1u5-cp01", lesson:"a1u5-l1", level:2, q:"Olu leaves a voice message: “The meeting room is down there, it’s about this big, and the projector is on that side.” What is the main problem?", options:[
      {t:"He spoke too slowly", why:"Speed isn’t the problem; the listener can’t see his hands."},
-     {t:"His words needed gestures", ok:true, why:"In a voice message, body information must move into words."},
+     {t:"His words relied on gestures the listener can’t see", ok:true, why:"In a voice message, body information must move into words."},
      {t:"He should have sent a text message instead of a voice message", why:"A voice message can work well with clear words."},
-     {t:"He used too many landmarks", why:"He used no landmarks at all."}]},
+     {t:"He gave too many landmarks and details", why:"He gave no landmarks at all."}]},
    {id:"a1u5-cp02", lesson:"a1u5-l2", level:2, q:"Sakura gives a short talk to 20 people from notes. Which habit will help most with eye contact?", options:[
      {t:"Look down, look up, speak", ok:true, why:"Look down, look up, speak keeps her eyes on people while she talks."},
      {t:"Read the whole text, then look up at the end", why:"She would lose the room for the whole talk."},
@@ -1744,7 +1744,7 @@ ICA.addUnit({
      {t:"Sound only", ok:true, why:"It records your voice. Afterwards, check your body with a mirror, a second device or a friend."},
      {t:"Video of your face and hands", why:"It doesn’t record video."},
      {t:"Sound and your posture", why:"It can’t see posture."},
-     {t:"A score for your gestures", why:"It doesn’t see or score gestures; you tick the rubric yourself."}]},
+     {t:"A score for your gestures", why:"It doesn’t see or score gestures; you check off the rubric yourself."}]},
    {id:"a1u5-q02", lesson:"a1u5-l1", level:2, q:"Which message needs words rather than the body?", options:[
      {t:"“Go on, I’m listening.”", why:"A nod and eyes on the speaker can show this."},
      {t:"“The fish I caught last summer was about this long.”", why:"Hands show length well."},
@@ -1873,7 +1873,7 @@ ICA.addUnit({
      {t:"Stand completely frozen", why:"Locked stillness also looks unnatural."},
      {t:"Move on transitions; be still for key lines", ok:true, why:"Purposeful movement shows structure."},
      {t:"Move faster so it looks energetic and keeps people awake", why:"Faster pacing distracts more."},
-     {t:"Sit down", why:"Not necessary; he needs purpose in his moves."}]},
+     {t:"Sit down", why:"That is not necessary; he needs purpose in his moves."}]},
    {id:"a1u5-q27", lesson:"a1u5-l5", level:2, q:"Ngozi has two minutes backstage before her talk. Based on the evidence on posture, what is the most sensible use of that time?", options:[
      {t:"A wide pose, to raise her testosterone", why:"The hormone claims were not supported."},
      {t:"A balanced stance and a slow breath out", ok:true, why:"This supports voice and calm; no superhero pose is needed."},
@@ -1900,7 +1900,7 @@ ICA.addUnit({
      {t:"The study of touch, such as handshakes and hugs", why:"That is haptics."},
      {t:"The study of how people use and read time", why:"That is chronemics."},
      {t:"The study of facial expressions and smiles", why:"That is part of kinesics."}]},
-   {id:"a1u5-q32", lesson:"a1u5-l6", level:2, q:"In Hall’s zones, which is the usual distance for asking a shop assistant a question?", options:[
+   {id:"a1u5-q32", lesson:"a1u5-l6", level:2, q:"In Hall’s zones, which is the usual distance for asking a store clerk a question?", options:[
      {t:"Intimate", why:"That is for close relationships."},
      {t:"Personal", why:"That is for friends."},
      {t:"Social", ok:true, why:"About 4 to 12 feet (1.2 to 3.7 meters); everyday dealings with people you don’t know well."},
@@ -1959,7 +1959,7 @@ ICA.addUnit({
    /* ---- Lesson 8 ---- */
    {id:"a1u5-q43", lesson:"a1u5-l8", level:1, q:"What is a behavior baseline?", options:[
      {t:"How a person usually behaves", ok:true, why:"Changes from it matter more than single cues."},
-     {t:"The lowest score on a test", why:"Not this meaning."},
+     {t:"The lowest score on a test", why:"That is not the meaning here."},
      {t:"The first impression you have of someone", why:"A baseline needs normal behavior over time."},
      {t:"A rule for good posture", why:"That is a home base."}]},
    {id:"a1u5-q44", lesson:"a1u5-l8", level:2, q:"A training video tells interviewers they can spot a lying candidate by watching for nervous movements. What should an interviewer do instead?", options:[
@@ -2028,7 +2028,7 @@ ICA.addUnit({
      {t:"One for every sentence of the talk", why:"Too many turn the talk into choreography."},
      {t:"Four to six, for the key moments", ok:true, why:"Plan the few moments that matter."},
      {t:"None at all; let it all come naturally", why:"A few planned cues help key moments land."},
-     {t:"At least twenty, to be well prepared", why:"Far too many."}]},
+     {t:"At least twenty, to be well prepared", why:"That is far too many."}]},
    {id:"a1u5-q57", lesson:"a1u5-l10", level:1, q:"Why record the after take before listening to the starting take?", options:[
      {t:"So the first take doesn’t influence you", ok:true, why:"A fair comparison needs a fresh attempt."},
      {t:"Because the Lab deletes the first take once you record again", why:"It doesn’t; you can play both."},
@@ -2047,7 +2047,7 @@ ICA.addUnit({
    {id:"a1u5-q60", lesson:"a1u5-l10", level:1, q:"What is a “mirror minute”?", options:[
      {t:"A quick mirror check of your opening", ok:true, why:"A quick check of eyes, face and hands."},
      {t:"Copying someone’s posture for a minute", why:"That is not the habit."},
-     {t:"Staring at your eyes for a minute", why:"Not the habit."},
+     {t:"Staring at your eyes for a minute", why:"That is not the habit."},
      {t:"Recording a one-minute video for others to watch", why:"It is a private check."}]}
   ]
 });

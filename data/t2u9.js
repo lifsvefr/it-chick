@@ -804,7 +804,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Keep a log that grows. Works on a phone in the Python Lab, or on a computer.",
+    intro:"Keep a log that grows, in the Python Lab or on a computer.",
     tasks:[
      {
       t:"A reading log",
@@ -1033,7 +1033,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Make your own small CSV and calculate with it. Works on a phone in the Python Lab, or on a computer.",
+    intro:"Make your own small CSV and calculate with it, in the Python Lab or on a computer.",
     tasks:[
      {
       t:"Your spending, totaled",
@@ -1269,7 +1269,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Summarize your own data. Works on a phone in the Python Lab, or on a computer.",
+    intro:"Summarize your own data, in the Python Lab or on a computer.",
     tasks:[
      {
       t:"A summary file",
@@ -2000,7 +2000,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Make a script of your own safe to run twice. Works on a phone in the Python Lab.",
+    intro:"Make a script of your own safe to run twice, in the Python Lab.",
     tasks:[
      {
       t:"Prove it with a second run",
@@ -2509,7 +2509,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Debug a program of your own on purpose. Works on a phone in the Python Lab.",
+    intro:"Debug a program of your own on purpose, in the Python Lab.",
     tasks:[
      {
       t:"Break it, then find it",
@@ -2763,7 +2763,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Hunt edge cases in a program of your own. Works on a phone in the Python Lab.",
+    intro:"Hunt edge cases in a program of your own, in the Python Lab.",
     tasks:[
      {
       t:"An edge-case hunt",
@@ -4858,7 +4858,7 @@ ICA.addUnit({
     q:"Why does a program print `Saved` only **after** its `with open(…) as f:` block, at the left edge?",
     options:[
      {
-      t:"So the message appears once the file is closed and the text is really saved",
+      t:"So the message appears once the file is closed and really saved",
       ok:true,
       why:"The file is closed when the indented block ends. A line at the left edge runs after that."
      },
@@ -5110,13 +5110,13 @@ ICA.addUnit({
     q:"Ana’s renamer uses `folder.glob(\"*\")` and gives every file a new number. Her folder also has `budget.xlsx` and a subfolder `old`. What is the problem?",
     options:[
      {
-      t:"`*` matches everything, so the spreadsheet and the subfolder get renamed too",
+      t:"`*` matches everything, so the spreadsheet and subfolder get renamed",
       ok:true,
       why:"The pattern should be as narrow as the rule, such as `IMG_*` or `*.jpg`. A dry run would show the extra names."
      },
      {t:"`*` matches nothing, so nothing is renamed", why:"`*` means any characters, so it matches every name."},
      {t:"`glob` can’t list subfolders", why:"It lists folders as well as files, which is part of the problem here."},
-     {t:"There is no problem, because `sorted()` skips other files", why:"`sorted()` only changes the order."}
+     {t:"There is no problem, because `sorted()` skips files that aren’t photos", why:"`sorted()` only changes the order."}
     ]
    },
    {
@@ -5158,13 +5158,13 @@ ICA.addUnit({
     q:"Kenji’s renamer selects `folder.glob(\"*.jpg\")` and numbers every photo from 1. Last month’s run left `beach-001.jpg` to `beach-010.jpg`, and three new `IMG_` photos have arrived. Why is running it again risky?",
     options:[
      {
-      t:"It renumbers every photo from 1, so new names land on old ones and can replace them",
+      t:"It renumbers from 1, so new names land on old ones and replace them",
       ok:true,
       why:"The rule selects finished files too. Selecting only `IMG_*` and checking `exists()` would make it safe to run again."
      },
      {t:"`glob` can’t find files from last month", why:"`glob` finds every matching file, old or new. That is the problem."},
      {t:"Running a script a second time is never allowed", why:"Many scripts are safe to run again. This one isn’t, because of its rule."},
-     {t:"The new photos have upper-case names, which `rename()` can’t handle", why:"`rename()` handles any name. The danger is the clashes."}
+     {t:"The new photos have upper-case names, which `rename()` can’t handle at all", why:"`rename()` handles any name. The danger is the clashes."}
     ]
    },
    {
@@ -5176,7 +5176,7 @@ ICA.addUnit({
      {t:"Skips the rest of this round and goes on to the next item", ok:true, why:"That is how `tidy.py` skips folders and unknown files."},
      {t:"Stops the loop completely", why:"That is `break`."},
      {t:"Repeats the same item again", why:"The loop moves on to the next item."},
-     {t:"Continues the program after an error", why:"Handling errors needs `try` and `except`."}
+     {t:"Continues the program after an error, as if nothing happened", why:"Handling errors needs `try` and `except`."}
     ]
    },
    {
@@ -5242,11 +5242,11 @@ ICA.addUnit({
     q:"Ana’s script fails on a 5,000-row CSV with `ValueError: invalid literal for int() with base 10: ''`. What is a good way to reproduce it small?",
     options:[
      {
-      t:"Make a test file with the header and a few rows, including one with an empty cell",
+      t:"Make a small test file with the header and a row with an empty cell",
       ok:true,
       why:"`int('')` comes from an empty cell. A tiny file that still fails is quick to run and leaves few places for the bug to hide."
      },
-     {t:"Run the 5,000-row file again and again until it works", why:"Running the same input gives the same error. Shrinking it shows the cause."},
+     {t:"Run the whole 5,000-row file again and again until the error goes away", why:"Running the same input gives the same error. Shrinking it shows the cause."},
      {t:"Delete the `int()` so no error appears", why:"That hides the error and breaks the totals. First understand which value fails."},
      {t:"Add more rows to the file", why:"A bigger input makes the bug harder to find, not easier."}
     ]
@@ -5263,7 +5263,7 @@ ICA.addUnit({
       why:"Saying what each line does makes you notice what it really does, which often reveals the bug."
      },
      {t:"A debugging tool you install in your editor", why:"No tool is needed: it is a habit."},
-     {t:"Removing lines at random until the bug goes away", why:"That adds new bugs. The duck method is about explaining, not deleting."},
+     {t:"Removing lines of code at random until the bug goes away by itself", why:"That adds new bugs. The duck method is about explaining, not deleting."},
      {t:"Asking an AI to fix the code", why:"The point is that **you** explain the code, which makes you think it through."}
     ]
    },
@@ -5302,12 +5302,12 @@ ICA.addUnit({
     q:"What is a breakpoint?",
     options:[
      {
-      t:"A marked line where the debugger pauses the program, before running that line",
+      t:"A marked line where the debugger pauses, before running that line",
       ok:true,
       why:"You choose it by clicking next to a line number, or with `breakpoint()` in the code."
      },
      {t:"The line where the program crashed", why:"That is shown in the traceback. A breakpoint is a place you choose to pause."},
-     {t:"A line that is skipped when the program runs", why:"The line still runs, after the pause, when you step or continue."},
+     {t:"A line that the debugger skips over each time the program runs in it", why:"The line still runs, after the pause, when you step or continue."},
      {t:"The last line of a program", why:"A breakpoint can be on any line you choose."}
     ]
    },
@@ -5346,13 +5346,13 @@ ICA.addUnit({
     q:"Mei puts `breakpoint()` inside a loop that runs ten times and runs her script in a terminal. At the `(Pdb)` prompts she types `c` three times. What happens next?",
     options:[
      {
-      t:"It pauses again, in the fourth round, and waits at `(Pdb)` for her next command",
+      t:"It pauses again in the fourth round and waits at `(Pdb)`",
       ok:true,
       why:"Each `c` runs on only to the next pause. The breakpoint is inside the loop, so there is a pause in every one of the ten rounds."
      },
      {t:"The loop runs only three times", why:"`c` doesn’t change the loop. It only runs on to the next pause."},
      {t:"The rest of the loop runs without pausing", why:"A `breakpoint()` line pauses every time it runs, so each round pauses again."},
-     {t:"The program finishes normally after the third `c`", why:"It would finish only after the tenth `c`, when there are no more pauses."}
+     {t:"The program finishes normally after the third `c`, with no more pauses", why:"It would finish only after the tenth `c`, when there are no more pauses."}
     ]
    },
    {
