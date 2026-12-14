@@ -16,7 +16,7 @@
   if (!SS || !U){ window.ICAListen = {attach: function(){}, supported: false, stop: function(){}}; return; }
   var HL = !!(window.CSS && CSS.highlights && window.Highlight);
   var art = null, opts = {}, list = [], at = 0, playing = false, bar = null, token = 0, voices = [];
-  var spoke = false, fails = 0, note = "";   /* spoke: the voice really started on this page; fails: failures in a row */
+  var spoke = false, fails = 0, note = "", plain = false;   /* plain: the chosen voice failed, so let the device pick its own */   /* spoke: the voice really started on this page; fails: failures in a row */
   var RATES = [0.8, 1, 1.2, 1.5];
   function st(){ try { return ICA.load().settings; } catch(e){ return {}; } }
   function save(){ try { ICA.save(true); } catch(e){} }
@@ -78,8 +78,8 @@
   function speak(){
     var my = ++token;
     if (at >= list.length){ finish(); return; }
-    var s = list[at], u = new U(s.text), lang = langOf(s.text), v = voiceFor(lang);
-    u.lang = v ? v.lang : lang; if (v) u.voice = v; u.rate = rate();
+    var s = list[at], u = new U(s.text), lang = langOf(s.text), v = plain ? null : voiceFor(lang);
+    u.lang = v ? String(v.lang).replace("_", "-") : lang; if (v) u.voice = v; u.rate = rate();
     var t0 = Date.now(), started = false;
     u.onstart = function(){ if (my !== token) return; started = true; spoke = true; fails = 0; if (note){ note = ""; ui(); } };
     u.onend = function(){ if (my !== token || !playing) return;
@@ -90,7 +90,9 @@
   }
   function failed(my){
     fails++;
-    if (fails === 1){ setTimeout(function(){ if (my === token && playing){ SS.cancel(); setTimeout(function(){ if (my === token && playing) speak(); }, 60); } }, 250); return; }   /* try once more */
+    /* Some Android phones list voices that aren't really installed, and they drop a sentence spoken right after
+       cancel(). So: first retry with the device's own default voice, after a short pause (14 Dec 2026). */
+    if (fails === 1){ plain = true; setTimeout(function(){ if (my === token && playing) speak(); }, 300); return; }
     if (fails === 2 && spoke){ at++; speak(); return; }                                                     /* one bad sentence: skip it */
     playing = false; token++; SS.cancel(); fails = 0;
     note = "Your device didn’t read this aloud. Check that sound is on, or pick another voice, then tap Play."; ui();
@@ -104,7 +106,9 @@
     if (r.top < 70 || r.bottom > innerHeight - bh - 16) window.scrollBy({top: r.top - innerHeight * 0.3, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
   }
   function clearShow(){ if (HL) CSS.highlights.delete("ra-now"); if (art) art.querySelectorAll(".ra-on").forEach(function(e){ e.classList.remove("ra-on"); }); }
-  function play(){ if (!list.length) build(); if (!list.length) return; playing = true; fails = 0; note = ""; SS.cancel(); speak(); ui(); }
+  function play(){ if (!list.length) build(); if (!list.length) return; playing = true; fails = 0; note = ""; plain = false;
+    if (SS.speaking || SS.pending){ SS.cancel(); var my = token; setTimeout(function(){ if (playing && my === token) speak(); }, 120); } else speak();   /* never speak in the same moment as cancel() */
+    ui(); }
   function pause(){ playing = false; token++; SS.cancel(); ui(); }
   function stop(){ playing = false; token++; SS.cancel(); clearShow(); if (bar){ bar.remove(); bar = null; } document.documentElement.classList.remove("ra-open"); }
   function finish(){
@@ -138,7 +142,7 @@
         else if (k === "rate"){ var s = st(), i = RATES.indexOf(rate()); s.listenRate = RATES[(i + 1) % RATES.length]; save(); ui(); if (playing){ SS.cancel(); speak(); } }
         else if (k === "stop") stop();
       });
-      bar.querySelector("select").addEventListener("change", function(e){ var s = st(); s.listenVoice = e.target.value; save(); if (playing){ SS.cancel(); speak(); } });
+      bar.querySelector("select").addEventListener("change", function(e){ var s = st(); s.listenVoice = e.target.value; save(); plain = false; fails = 0; if (playing){ SS.cancel(); token++; var my = token; setTimeout(function(){ if (playing && my === token) speak(); }, 120); } });
     }
     var t = bar.querySelector(".ra-main"); t.textContent = playing ? "⏸ Pause" : "▶ Play"; t.setAttribute("aria-label", playing ? "Pause" : "Play");
     bar.querySelector('[data-ra="rate"]').textContent = rate() + "×";
