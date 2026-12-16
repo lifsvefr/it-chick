@@ -511,8 +511,9 @@ function demoOverlay(){
 function drawTitle(now){
   g.drawImage(SP.floor, 0, 0);
   var t = title.t;
-  R.text(g, "BEAT", W / 2, 14, P.cream, {align: "center", scale: 3, shadow: P.ink});
-  R.text(g, "HOP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
+  var ts = meas("SYLLABLE", 3) <= W - 8 ? 3 : 2;
+  R.text(g, "SYLLABLE", W / 2, 14, P.cream, {align: "center", scale: ts, shadow: P.ink});
+  R.text(g, "STOMP!", W / 2, 40, P.gold, {align: "center", scale: ts, shadow: P.ink});
   txt("Find the strong syllable!", W / 2, 70, P.stone3, {align: "center"});
   var syl = ["pho", "tog", "ra", "pher"], n = 4, cw = crateW(n), spb = .5, L = 8, b = RM ? 1 : (t / spb) % L - 2;
   for (var i = 0; i < n; i++){ var x = Math.round(crateX(i, n)), cwi = Math.round(crateX(i, n) + cw) - x, on = i === 1 && b >= .9 && b < 2.4, y = BY - (on ? 3 : 0);
