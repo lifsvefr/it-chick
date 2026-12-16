@@ -5,7 +5,7 @@
    lands on it: PERFECT and GOOD are on the beat, OK is the right crate off the beat, MISS is the wrong crate.
    After each answer the browser's voice (en-US) says the word, and the strong syllable shows in capitals (phoTOGrapher).
    A slip shows Mugi's tip: the pattern behind the word (REcord / reCORD, -tion, -ic, -ity, compound nouns...).
-   The words live in data/arcade-stress.js (184 words with CMU-style stress, checked by tools/check_stress.py).
+   The words live in data/arcade-stress.js (198 words with CMU-style stress, checked by tools/check_stress.py).
    A standard game is 3 stages of 6 words (about 2 minutes):
      Stage 1 two beats (noun / verb pairs, two-syllable words, compound nouns), Stage 2 endings (-tion, -ic, -ical,
      -cian, strong endings like -eer), Stage 3 long words (-ity, -ian, -ogy and -graphy, word families).
@@ -25,7 +25,7 @@ var CORE = (function(){
   WORDS.forEach(function(w){ BY[w.id] = w; });
   PATS.forEach(function(p){ PAT[p.id] = p; });
   var STAGES = [null,
-    {name: "TWO SYLLABLES", pats: ["nv", "two", "cmp"], text: "Most two-syllable nouns stress the 1st syllable, and most verbs stress the 2nd. Compound nouns stress the 1st word."},
+    {name: "TWO SYLLABLES", pats: ["nv", "two", "cmp", "odd"], text: "Most short nouns are strong on the 1st syllable, and most short verbs on the 2nd. Watch out: some words break the rule!"},
     {name: "ENDINGS", pats: ["tion", "ic", "ical", "cian", "end"], text: "Endings point to the stress: inforMAtion, fanTAStic. Some endings take the stress themselves: engiNEER. Words from stage 1 come back too."},
     {name: "LONG WORDS", pats: ["ity", "ian", "ogy", "fam"], text: "-ity, -ogy, -graphy: the stress is on the 3rd syllable from the end: phoTOGraphy. In word families, the stress can jump. Earlier words come back too."}];
   var PER_STAGE = 6;
@@ -420,7 +420,7 @@ function draw(now){
   sparks();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   if (state !== "demo") judgeLine(); bottomBar();
-  if (G.sub === "ready" && G.counted){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS, ON THE BEAT" : G.mode === "endless" ? "ENDLESS, ON THE BEAT" : "18 WORDS, NO TIMING", 96); }
+  if (G.sub === "ready" && G.counted){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", P.gold, G.mode === "timeattack" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "TAKE YOUR TIME.", 96); }
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 100);
   if (state === "demo") demoOverlay();
@@ -519,10 +519,10 @@ function chick(){
 function judgeLine(){
   if (!G.cur) return;
   if (G.judge && G.sub === "result"){
-    var J = G.judge, t = {perfect: "PERFECT!", good: "GOOD!", ok: "OK", right: "RIGHT!", miss: J.b < 0 ? "NO TAP" : "MISS"}[J.kind];
+    var J = G.judge, t = {perfect: "PERFECT!", good: "GOOD!", ok: "OK", right: "RIGHT!", miss: J.b < 0 ? "TOO SLOW!" : "MISS"}[J.kind];
     var col = {perfect: P.gold, good: P.teal, ok: P.cream, right: P.gold, miss: P.pink}[J.kind];
     R.text(g, t, W / 2, JY + 2, col, {align: "center", scale: 2, shadow: P.ink});
-    if (J.kind === "ok") txt("RIGHT CRATE, TOO " + (J.d < 0 ? "EARLY" : "LATE"), W / 2, JY + 15, P.stone3, {align: "center"});
+    if (J.kind === "ok") txt("RIGHT SYLLABLE, BUT " + (J.d < 0 ? "EARLY" : "LATE"), W / 2, JY + 15, P.stone3, {align: "center"});
     return;
   }
   if (G.sub === "word" && !(state === "demo")){
