@@ -107,7 +107,7 @@ var TUNE = {
   lives: 3, maxLives: 5, heal: 5,                              /* eggs (the lives), Time Attack and Endless; Endless: 5 on-beat answers in a row give an egg back */
   clock: 90,                                                   /* Time Attack: seconds of beat time for the 18 words (the clock stops between words) */
   lateGrace: .3,                                               /* no tap this long after the last beat's window = a miss */
-  okSecs: 1.15, wrongSecs: 2.9, stageSecs: 3.6, readySecs: 1.6, endSecs: 1.8,
+  okSecs: 1.15, wrongSecs: 2.9, stageSecs: 3.6, readySecs: 3.4, endSecs: 1.8,
   pts: {right: 100, perfect: 300, good: 200, ok: 80, streak: 25}
 };
 var W = 160, H = 240, HUD = 11, CY = 13, CH = 44, WY = 66, DOTY = 92, BY = 152, BH = 26, X0 = 4, XW = 152, GAP = 3, JY = 192, BAR = 219;
@@ -209,6 +209,10 @@ function newGame(mode, plan){
     log: [], toast: null, toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0, mood: null, moodT: 0};
   say("Get ready!");
 }
+/* the 3-2-1 before the first word (like Dye Shed's serve countdown): GET READY! for 0.7 s, then 3, 2, 1 */
+function countdown(){ if (!G || G.sub !== "ready" || G.t < .7) return 0; return Math.max(1, 3 - Math.floor((G.t - .7) / .9)); }
+/* hear the word again after answering: a crate (or R) replays it and holds the next word a moment */
+function replay(){ if (!G || G.sub !== "result" || !G.cur) return; R.unlock(); var was = cfg().voice; cfg().voice = true; speak(G.cur); cfg().voice = was; G.t = 0; G.rp = true; }
 function wordLabel(){ return G.plan ? "WORD " + (G.k + 1) + " OF " + G.plan.length : "WORD " + (G.k + 1); }
 function wordSay(){ return G.plan ? "Word " + (G.k + 1) + " of " + G.plan.length : "Word " + (G.k + 1); }
 function nextWord(){
@@ -281,7 +285,7 @@ function judge(b, kind, d){
     if (G.mode === "timeattack" || G.mode === "endless"){ G.lives--; if (G.lives <= 0) G.endAfter = true; }
   }
   speak(w); markPads();
-  G.sub = "result"; G.t = 0;
+  G.sub = "result"; G.t = 0; G.rp = false;
 }
 function chime(){ if (!AFX) return; AFX.tone(R.mf(88), .06, .18, "triangle", .12); }
 /* the beat: a woodblock tick to count in (a higher one on 4), then the same soft "dum" on every syllable, so the sound never gives the answer away */
@@ -305,9 +309,9 @@ function step(dt){
   if (state !== "play" || paused || !G) return;
   common(dt);
   var sub = G.sub;
-  if (sub === "ready"){ if (G.t > TUNE.readySecs) nextWord(); return; }
+  if (sub === "ready"){ var cd = countdown(); if (cd && cd !== G.cd){ G.cd = cd; R.sfx("tick"); say(String(cd)); } if (G.t > TUNE.readySecs) nextWord(); return; }
   if (sub === "stage"){ if (G.t > TUNE.stageSecs) startWord(); return; }
-  if (sub === "result"){ if (G.t > (G.judge.ok ? TUNE.okSecs : TUNE.wrongSecs)){ if (G.endAfter) over("GAME OVER"); else nextWord(); } return; }
+  if (sub === "result"){ if (G.t > Math.max(G.judge.ok ? TUNE.okSecs : TUNE.wrongSecs, G.rp ? 1.8 : 0)){ if (G.endAfter) over("GAME OVER"); else nextWord(); } return; }
   if (sub === "end"){ if (G.t > TUNE.endSecs) results(); return; }
   if (sub === "word"){
     if (G.mode === "timeattack"){ var before = Math.ceil(G.clock); G.clock -= dt; if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) R.sfx("tick"); if (G.clock <= 0){ G.clock = 0; over("TIME UP!"); return; } }
@@ -334,7 +338,7 @@ function startDemo(then){
   afterDemo = then; state = "demo"; paused = false; R.play(true); R.unlock(); warmVoice();
   newGame("demo", [{w: CORE.BY["record-v"], stage: 1}]); G.k = 0; G.stage = 1; G.next = CORE.BY["record-v"]; startWord();
   demo = {t: 0, tapped: false}; screen.fit(); cv.focus({preventScroll: true});
-  say("How to play. 1: read the word and its meaning. Noun or verb? 2: the beat counts in, then the chick hops one syllable a beat. 3: tap the strong syllable as the chick lands on it. Tap first, then hear the word. Press Space to skip.");
+  say("How to play. 1: read the word and its meaning. Noun or verb? 2: the beat counts in, then the chick hops one syllable a beat. 3: tap the strong syllable as the chick lands on it. Tap first, then hear the word; tap a crate (or press R) to hear it again. Press Space to skip.");
 }
 function demoStep(dt){
   var d = demo; d.t += dt; common(dt);
@@ -367,7 +371,7 @@ function draw(now){
   sparks();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   judgeLine(); bottomBar();
-  if (G.sub === "ready") big("GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS, ON THE BEAT" : G.mode === "endless" ? "ENDLESS, ON THE BEAT" : "18 WORDS, NO TIMING", 96);
+  if (G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", P.gold, G.mode === "timeattack" ? "90 SECONDS, ON THE BEAT" : G.mode === "endless" ? "ENDLESS, ON THE BEAT" : "18 WORDS, NO TIMING", 96); }
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 100);
   if (state === "demo") demoOverlay();
@@ -485,7 +489,7 @@ function bottomBar(){
   if (G.sub === "word"){
     if (rhythm()){ t1 = "Tap as the chick lands"; t2 = "on the STRONG syllable."; }
     else { t1 = "Which syllable is strong?"; t2 = R.coarse() ? "Tap its crate." : "Click it or press 1–" + G.cur.syl.length + "."; }
-  } else if (G.sub === "result" && G.cur){ t1 = CORE.PAT[G.cur.pat].name.toUpperCase(); t2 = G.k + 1 < (G.plan ? G.plan.length : 1e9) ? "Tap for the next word" : ""; if (G.judge.ok && G.t < .3) t2 = ""; }
+  } else if (G.sub === "result" && G.cur){ t1 = CORE.PAT[G.cur.pat].name.toUpperCase(); t2 = R.coarse() ? "Crate: hear again. Above: next" : "R: hear again. Space: next"; if (meas(t2) > W - 4) t2 = R.coarse() ? "Tap a crate to hear it again" : "R: hear it again"; if (G.judge.ok && G.t < .3) t2 = ""; }
   else if (G.stage){ t1 = "STAGE " + G.stage + ": " + CORE.STAGES[G.stage].name; }
   txt(t1, W / 2, BAR + 3, P.stone3, {align: "center"}); txt(t2, W / 2, BAR + 12, P.stone3, {align: "center"});
 }
@@ -581,7 +585,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">Every word with two or more syllables has <b>one main strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (' + srB('re', 'cord', 0) + '), verbs second (' + srB('re', 'cord', 1) + '). Tap first, then hear the word. Endings help: ' + srB('infor', 'ma', 'tion', 1) + ', ' + srB('fan', 'tas', 'tic', 1) + ', ' + srB('a', 'bil', 'ity', 1) + '.</p>' +
+    '<p class="rg-keys">Every word with two or more syllables has <b>one main strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (' + srB('re', 'cord', 0) + '), verbs second (' + srB('re', 'cord', 1) + '). Tap first, then hear the word; tap a crate (or press R) to hear it again. Endings help: ' + srB('infor', 'ma', 'tion', 1) + ', ' + srB('fan', 'tas', 'tic', 1) + ', ' + srB('a', 'bil', 'ity', 1) + '.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice2") + '</div>' +
     '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
 }
@@ -592,9 +596,9 @@ function pressAt(cx, cy, mouse){
   if (state === "demo"){ endDemo(); return; }
   if (state !== "play" || paused || !G) return;
   if ((G.sub === "stage" || G.sub === "ready") && G.t > .6){ G.t = 99; return; }
-  if (G.sub === "result" && G.t > .7){ G.t = 99; return; }
-  if (G.sub !== "word") return;
   var p = screen.toScreen(cx, cy);
+  if (G.sub === "result"){ if (p.y >= BY - 36 && p.y < BY + BH + 4) replay(); else if (G.t > .7) G.t = 99; return; }
+  if (G.sub !== "word") return;
   if (p.y >= BY - 36 || (mouse && p.y > CY + CH)) tap(crateAt(p.x));
 }
 function start(){
@@ -619,7 +623,7 @@ function panelTitle(){
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
-    '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
+    '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word; tap a crate (or press R) to hear it again. Three stages teach the patterns: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
 }
 function panelPlay(){
@@ -701,7 +705,7 @@ function mount(){
   scr.addEventListener("pointerdown", function(e){
     if (e.button > 0) return;
     var pad = e.target.closest && e.target.closest("[data-pad]");
-    if (pad){ e.preventDefault(); R.unlock(); if (state === "play" && !paused && G && G.sub === "word") tap(+pad.getAttribute("data-pad")); else pressAt(e.clientX, e.clientY, false); return; }
+    if (pad){ e.preventDefault(); R.unlock(); if (state === "play" && !paused && G && G.sub === "word") tap(+pad.getAttribute("data-pad")); else if (state === "play" && !paused && G && G.sub === "result") replay(); else pressAt(e.clientX, e.clientY, false); return; }
     if (e.target.closest && e.target.closest("button, a, input, label, .rg-menu")) return;
     pressAt(e.clientX, e.clientY, e.pointerType === "mouse");
   });
@@ -720,6 +724,7 @@ function mount(){
       if (G.sub === "word"){ G.keyUsed = true; tap(-1); } else if ((G.sub === "stage" || G.sub === "ready") && G.t > .6 || G.sub === "result" && G.t > .7) G.t = 99;
       return;
     }
+    if ((k === "r" || k === "R") && state === "play" && G && G.sub === "result"){ e.preventDefault(); replay(); return; }
     if (state !== "play" || !G || G.sub !== "word") return;
     if (/^[1-9]$/.test(k) && +k <= G.cur.syl.length){ e.preventDefault(); R.unlock(); G.keyUsed = true; tap(+k - 1); return; }
     if (k === "ArrowLeft" || k === "ArrowRight"){ e.preventDefault(); G.keyUsed = true; G.cursor = R.clamp(G.cursor + (k === "ArrowLeft" ? -1 : 1), 0, G.cur.syl.length - 1); R.sfx("tick"); say("Syllable " + (G.cursor + 1) + ": " + G.cur.syl[G.cursor]); }
