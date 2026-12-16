@@ -403,7 +403,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=5"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=209", "shared/chickpix.js?v=1", "shared/intro.js?v=9"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=210", "shared/chickpix.js?v=1", "shared/intro.js?v=9"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 function trackPicker(){
   var st = ICA.load();
@@ -456,7 +456,7 @@ ICA.loadAll("./", function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/prizes.js?v=6"></script>
+<script src="shared/prizes.js?v=7"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

@@ -8,8 +8,9 @@
      color   the chick's color, one at a time (Yellow chick is free): a palette swap in drawWorn() / dress() / tint()
      fx      peck sparkles, one at a time or none: the games call ICAPrizes.sparkle() and ICAPrizes.sparkles()
      device  the game device on the home page desk: a color (slot dcolor) and a style (slot dstyle), ICAPrizes.paintDevice()
-   Earning (one hook: ArcadeFX.add() in shared/arcadefx.js calls ICAPrizes.earn(boardKey, score, {best}) after every scored run):
+   Earning (one hook: ArcadeFX.add() in shared/arcadefx.js calls ICAPrizes.earn(boardKey, score, {best, mugi}) after every scored run):
      1 ticket for the run + score tickets (score / the game's unit, at most 6) + 2 for a new personal best
+     + 5 for beating Mugi's rung (once per rung she climbs, Dec 16 2026)
      + 5 once a day for the first scored run (DAILY BONUS). After 60 tickets in a day each run gives 1 (no grinding).
      The same board and score twice within 2 s counts once (a results screen drawn twice).
    Store: localStorage "itchick-prizes-v1" (its own key, not the academy store); every read and write is in try/catch and the
@@ -19,7 +20,7 @@
 if (root.ICAPrizes) return;
 var P = {}, KEY = "itchick-prizes-v1", mem = null;
 P.KEY = KEY;
-P.RULES = {perRunMax: 6, bestBonus: 2, dailyBonus: 5, dayCap: 60};
+P.RULES = {perRunMax: 6, bestBonus: 2, dailyBonus: 5, dayCap: 60, mugiBonus: 5};   /* mugiBonus: beating Mugi's rung, once per rung (arcadefx.js) */
 
 /* ---------- catalog ---------- */
 /* music: src = a game script that brings its own tune (loaded only when that tune is played) */
@@ -237,11 +238,11 @@ P.earn = function(key, score, o){
   var base = P.quote(key, s), best = o.best ? P.RULES.bestBonus : 0, daily = st.bonusDay !== d ? P.RULES.dailyBonus : 0;
   var room = Math.max(0, P.RULES.dayCap - st.dayEarned), n = Math.max(1, Math.min(base + best, room));
   if (daily) st.bonusDay = d;
-  var total = int(n + daily);
+  var mugi = o.mugi ? P.RULES.mugiBonus : 0, total = int(n + daily + mugi);
   st.tickets += total; st.earned += total; st.dayEarned += total;
   st.log.unshift({k: String(key), n: total, b: daily ? 1 : 0, t: now}); st.log = st.log.slice(0, 8);
   P.save();
-  var r = {n: total, run: n, best: best && n > 1 ? best : 0, daily: daily, capped: room < base + best, tickets: st.tickets};
+  var r = {n: total, run: n, best: best && n > 1 ? best : 0, daily: daily, mugi: mugi, capped: room < base + best, tickets: st.tickets};
   toast(r); return r;
 };
 P.tickets = function(){ return P.load().tickets; };
@@ -503,10 +504,11 @@ function toast(r){
     var el = pill();
     /* on screen: "+12 TICKETS (DAILY +5 · BEST +2)", typed in sentence case and shown in capitals by CSS; a screen reader
        hears the sentence in the hidden span instead */
-    var extra = [], said = [], score = r.n - r.daily - r.best;
+    var extra = [], said = [], score = r.n - r.daily - r.best - (r.mugi || 0);
     if (r.daily) extra.push('<span style="color:#7cc4c2">daily +' + r.daily + '</span>');
     if (r.best) extra.push('<span style="color:#a3c79a">best +' + r.best + '</span>');
-    if (r.daily || r.best){ said.push(score + " for your score"); if (r.daily) said.push("a daily bonus of " + r.daily); if (r.best) said.push(r.best + " for a new best"); }
+    if (r.mugi) extra.push('<span style="color:#f6968c">beat Mugi +' + r.mugi + '</span>');
+    if (r.daily || r.best || r.mugi){ said.push(score + " for your score"); if (r.daily) said.push("a daily bonus of " + r.daily); if (r.best) said.push(r.best + " for a new best"); if (r.mugi) said.push(r.mugi + " for beating Mugi"); }
     var sr = "You won " + P.tk(r.n) + (said.length ? ": " + (said.length > 1 ? said.slice(0, -1).join(", ") + " and " + said[said.length - 1] : said[0]) : "") + ".";
     el.innerHTML = '<span aria-hidden="true" style="display:flex;align-items:center;gap:8px;text-transform:uppercase">' + P.TICKET_SVG.replace('class="pz-tk"', 'width="24" height="16"') + '<span>+' + P.tk(r.n) + '</span>' + (extra.length ? '<span>(' + extra.join(' · ') + ')</span>' : '') + '</span>' +
       '<span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">' + esc(sr) + '</span>';

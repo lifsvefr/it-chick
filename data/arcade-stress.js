@@ -1,4 +1,4 @@
-/* IT CHICK Academy · Arcade · Beat Hop (arcade/stress.html) — the words and the stress patterns they teach (Dec 2026).
+/* IT CHICK Academy · Arcade · Syllable Stomp (arcade/stress.html) — the words and the stress patterns they teach (Dec 2026).
    A word: id, w (the word), syl (its syllables as shown on the blocks, in order; joined they spell the word),
    st (the stressed syllable, counted from 0), cmu (the US pronunciation in CMU Pronouncing Dictionary style: ARPAbet
    phonemes, every vowel with a stress digit, 1 = primary, 2 = secondary, 0 = none), pos (n noun, v verb, adj adjective),

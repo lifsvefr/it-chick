@@ -16,9 +16,9 @@
 <script src="../shared/engine.js?v=204"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=3"></script>
-<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/arcadefx.js?v=12"></script>
 <script src="../shared/chickpix.js?v=2"></script>
-<script src="../shared/prizes.js?v=6"></script>
+<script src="../shared/prizes.js?v=7"></script>
 </head>
 <body>
 <main class="wrap pz" id="app">
@@ -76,7 +76,7 @@
     <div class="pz-tiles" id="stickers"></div>
   </section>
   <section class="pz-panel" id="p-hat" role="tabpanel" aria-labelledby="t-hat" hidden>
-    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take your hat off whenever you like. Your hat shows here, on the Arcade home and in Coop Corners, Dye Shed and Beat Hop.</p>
+    <p class="pz-note">Hats you buy are yours to keep. Your chick wears one hat at a time: switch hats or take your hat off whenever you like. Your hat shows here, on the Arcade home and in Coop Corners, Dye Shed and Syllable Stomp.</p>
     <div class="pz-tiles" id="hats"></div>
   </section>
   <section class="pz-panel" id="p-color" role="tabpanel" aria-labelledby="t-color" hidden>
@@ -86,7 +86,7 @@
   </section>
   <section class="pz-panel" id="p-fx" role="tabpanel" aria-labelledby="t-fx" hidden>
     <h2 class="pz-h">Peck sparkles</h2>
-    <p class="pz-note">A tiny burst when your chick pecks a seed or a bug or gets an answer right: in Coop Corners, Bug Hunt, Dye Shed, Beat Hop and Which Came First? Use one kind at a time, or none.</p>
+    <p class="pz-note">A tiny burst when your chick pecks a seed or a bug or gets an answer right: in Coop Corners, Bug Hunt, Dye Shed, Syllable Stomp and Which Came First? Use one kind at a time, or none.</p>
     <div class="pz-tiles" id="fxs"></div>
   </section>
   <section class="pz-panel" id="p-device" role="tabpanel" aria-labelledby="t-device" hidden>
@@ -251,7 +251,7 @@ function paintMe(){
 }
 var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", survival: "Survival", boss: "Boss Battle", mix: "Course Mix", sprint: "Word Sprint", match: "Kanji Match",
   pairs: "Pair Up", rain: "Kana Rain", type: "Kana Keys", pop: "Particle Pop", build: "Sentence Builder", listen: "Listening Booth", color: "Dye Shed", colorplay: "Dye Shed",
-  bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Beat Hop"};
+  bug: "Bug Hunt", timeline: "Which Came First?", coop: "Coop Corners", coopplay: "Coop Corners", stress: "Syllable Stomp"};
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
 function slot(n){ return PZ.DEVICE.filter(function(d){ return d.slot === n; }); }
 function paintAll(){ paintMe(); paintTokens(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);

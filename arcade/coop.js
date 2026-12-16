@@ -430,7 +430,7 @@ function setKind(k){ cfg().kind = k === "play" ? "play" : "quiz"; ICA.save(); }
 function boardOf(){ return kindOf() === "play" ? PLAY_BOARD : BOARD[modeOf()]; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.coop = m; ICA.save(); }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
-function mugiTop(key){ return (AFX.MUGI && AFX.MUGI[key]) || 99999; }
+function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function md(s){ s = CORE.clean(s); return ICA.md ? ICA.md(s) : esc(s); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
@@ -1691,8 +1691,7 @@ function results(){
     return '<li><span class="' + (e.ok ? 'ok' : 'no') + '" aria-hidden="true">' + (e.ok ? '✓' : '✗') + '</span><span class="cq2"><span class="sr-only">' + (e.ok ? 'Right. ' : 'Wrong. ') + '</span>' + md(e.q.q) + '<br><span class="ra">' + CORE.LETTERS[e.cur.right] + ': ' + md(rt.t) + (e.ok ? '' : ' <span class="yp">(your answer: ' + CORE.LETTERS[e.pick] + ')</span>') + '</span></span></li>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>COOP CORNERS · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
-    brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+    AFX.boardRows(st, key, entry, base) + '</div>';
   var label = G.mode === "endless" ? "ENDLESS · " + n + " QUESTIONS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
@@ -1701,7 +1700,7 @@ function results(){
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow">' + gradeHTML(grade) + '<div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.right + ' of ' + n + ' right · accuracy ' + acc + '%<br>' + plural(G.pecked, 'seed') + ' pecked · ' + plural(G.scared, 'cat') + ' caught napping' + (G.best > 1 ? '<br>best streak: ' + G.best + ' in a row' : '') + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' +
     '<div class="rg-rules cc-qs"><h3>YOUR QUESTIONS</h3><ol>' + rows + '</ol></div>' + board +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
@@ -1726,15 +1725,14 @@ function playResults(){
     f >= 3 ? f + " fields! The cats are getting tired." : f ? "Field clear! Try to grab the yarn when the cats get close." : "Tip: peck along the edges first, and leave a yarn ball until the cats come close.";
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>COOP CORNERS · JUST FOR FUN · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
-    brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+    AFX.boardRows(st, key, entry, base) + '</div>';
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">COOP CORNERS · JUST FOR FUN</h2>' +
     '<div class="endl out">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>Reached field ' + (G.field + 1) + '<br>' + plural(G.pecked, 'seed') + ' pecked · ' + plural(G.scared, 'cat') + ' caught napping</div></div>' +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' + board +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' + board +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + endSay() + " Score " + G.score + ". You reached field " + (G.field + 1) + " and pecked " + plural(G.pecked, "seed") + ".");
   var ag = document.getElementById("again"); if (ag) ag.focus({preventScroll: true});

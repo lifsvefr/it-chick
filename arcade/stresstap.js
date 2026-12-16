@@ -1,4 +1,4 @@
-/* IT CHICK Academy · Beat Hop (Arcade, retro games). A rhythm game for English word stress (US English).
+/* IT CHICK Academy · Syllable Stomp (Arcade, retro games). A rhythm game for English word stress (US English).
    A word comes up as a row of crates, one crate per syllable (pho · tog · ra · pher), with no mark on the strong one.
    The card says what the word means and whether it's a noun, a verb or an adjective. The beat counts in (1 2 3 4), then
    the IT Chick hops from crate to crate, one syllable per beat. Tap the crate of the STRESSED syllable as the chick
@@ -125,7 +125,7 @@ function cfg(){ var a = store().arcade; a.stress = a.stress || {}; return a.stre
 function modeOf(){ var m = (store().arcade.modes || {}).stress; return BOARD[m] ? m : "normal"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.stress = m; ICA.save(); }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
-function mugiTop(key){ return (AFX.MUGI && AFX.MUGI[key]) || 99999; }
+function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
 /* stress for a screen reader: many screen readers ignore capitals, so "reCORD" is said in words */
@@ -396,7 +396,7 @@ function card(){
   }
   g.fillStyle = P.ink; g.fillRect(3, y, W - 6, CH); g.fillStyle = P.paper; g.fillRect(4, y + 1, W - 8, CH - 2);
   var w = G.cur || G.next;
-  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("BEAT HOP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong syllable!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
+  if (!w || G.sub === "stage" || G.sub === "ready"){ txt("SYLLABLE STOMP", W / 2, y + 10, P.wood, {align: "center"}); txt("Find the strong syllable!", W / 2, y + 24, P.stone2, {align: "center"}); return; }
   var pos = CORE.POS[w.pos].toUpperCase(), pw = meas(pos) + 6;
   g.fillStyle = w.pos === "v" ? P.teal : w.pos === "adj" ? P.pink : P.gold; g.fillRect(6, y + 4, pw, 11);
   txt(pos, 9, y + 6, P.ink);
@@ -652,21 +652,20 @@ function results(){
       '<span class="st-pos">' + esc(CORE.POS[w.pos]) + '</span><span class="' + (ok ? "ok" : "no") + '">' + KIND[x.kind] + '</span>' +
       (canSpeak() ? '<button type="button" class="st-say" data-say="' + esc(w.id) + '" aria-label="Hear ' + esc(w.w) + ', the ' + esc(CORE.POS[w.pos]) + '"><span aria-hidden="true">▶</span></button>' : '') + '</li>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
-  var board = '<div class="rg-board" aria-label="Top five"><h3>BEAT HOP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
-    brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+  var board = '<div class="rg-board" aria-label="Top five"><h3>SYLLABLE STOMP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
+    AFX.boardRows(st, key, entry, base) + '</div>';
   var label = G.mode === "endless" ? "ENDLESS · " + judged + " WORDS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
   var beatLine = G.mode === "normal" ? "" : '<br>' + G.perfect + ' perfect · ' + G.good + ' good · ' + G.ok + ' off beat';
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
-  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">BEAT HOP · ' + esc(label) + '</h2>' +
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">SYLLABLE STOMP · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.right + ' of ' + judged + ' right · accuracy ' + acc + '%' + (G.bestStreak > 1 ? '<br>best streak: ' + G.bestStreak + ' in a row' : '') + beatLine + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules st-words"><h3>YOUR WORDS · STRONG SYLLABLE IN CAPITALS</h3><ol>' + words + '</ol></div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' + board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + G.end + " Score " + G.score + ". " + G.right + " of " + judged + " right. Accuracy " + acc + " percent.");
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});
@@ -676,7 +675,7 @@ function confirmQuit(then){
   if (state !== "play" || !G || G.sub === "end"){ then(); return; }
   setPaused(true);
   var d = document.createElement("dialog"); d.className = "rg-dlg"; d.setAttribute("aria-labelledby", "qdt");
-  d.innerHTML = '<h2 id="qdt">Quit Beat Hop?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
+  d.innerHTML = '<h2 id="qdt">Quit Syllable Stomp?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
   document.body.appendChild(d);
   d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
   d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } else { cv.focus({preventScroll: true}); } });
@@ -686,9 +685,9 @@ function typing(t){ return t && (t.tagName === "INPUT" || t.tagName === "TEXTARE
 
 function mount(){
   app = document.getElementById("app");
-  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">BEAT HOP</span>' +
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">SYLLABLE STOMP</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Beat Hop game screen. Each word is read out with its syllables. Press the number of the strong syllable; in Time Attack and Endless press it, or Space, as the chick lands on it. P pauses." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Syllable Stomp game screen. Each word is read out with its syllables. Press the number of the strong syllable; in Time Attack and Endless press it, or Space, as the chick lands on it. P pauses." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="st-pads" id="pads" role="group" aria-label="Syllables"></div><div class="rg-menu" id="menu" hidden></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';

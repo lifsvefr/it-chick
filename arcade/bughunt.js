@@ -420,7 +420,7 @@ function cfg(){ var a = store().arcade; a.bug = a.bug || {}; return a.bug; }
 function modeOf(){ var m = (store().arcade.modes || {}).bug; return BOARD[m] ? m : "normal"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.bug = m; ICA.save(); }
 function crtOn(){ var c = cfg(); return !!c.crt; }   /* the garden look: screen lines off unless chosen */
-function mugiTop(key){ return (AFX.MUGI && AFX.MUGI[key]) || 99999; }
+function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
 
@@ -1238,8 +1238,7 @@ function results(){
       (x.bad.trim() === x.fix.trim() ? ' <em>' + (x.fix.length > x.bad.length ? '<span aria-hidden="true">→ </span>move this line right (indent)' : '<span aria-hidden="true">← </span>move this line left') + '</em>' : '') + '</span></span></span>' + res + '</div>'; }).join("");
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>BUG HUNT · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(mugiTop(key)) + '</span></div>' +
-    brow.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+    AFX.boardRows(st, key, entry, base) + '</div>';
   var label = G.mode === "endless" ? "ENDLESS · " + G.clears + " BUGS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
@@ -1249,7 +1248,7 @@ function results(){
     G.clears + ' of ' + waves + ' bugs fixed · accuracy ' + acc + '%' + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules"><h3>YOUR WAVES</h3>' + rows + '</div>' +
     '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>' + board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. Score " + G.score + ". You fixed " + G.clears + " of " + waves + " bugs. Accuracy " + acc + " percent.");
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});

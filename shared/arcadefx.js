@@ -167,7 +167,7 @@ AFX.MUGI["coop.normal"] = 77171; AFX.MUGI["coop.timeattack"] = 69671; AFX.MUGI["
 AFX.MUGI["coopplay.normal"] = 99999;
 /* Color Match, Just for fun (same color only): its own boards, one per mode (same counts as above) */
 AFX.MUGI["colorplay.relaxed"] = 5551; AFX.MUGI["colorplay.timed"] = 6461; AFX.MUGI["colorplay.endless"] = 99999;
-/* Beat Hop (arcade/stress.html): 18 words. Normal: 18 × 100 + 25 a streak step (max +150) = 3,975. Time Attack: all perfect
+/* Syllable Stomp (arcade/stress.html): 18 words. Normal: 18 × 100 + 25 a streak step (max +150) = 3,975. Time Attack: all perfect
    (300 each) = 7,575, + 10 a second left: each word uses at least (4 + stressed syllable) beats × 0.6 s - 0.09 s, and the
    fastest possible words (stress sum 7) leave at most 45 s: + 450 */
 AFX.MUGI["stress.normal"] = 3976; AFX.MUGI["stress.timeattack"] = 8026; AFX.MUGI["stress.endless"] = 99999;
@@ -188,19 +188,98 @@ AFX.name = function(st){ return (st.arcade.name || "PLAYER 1").slice(0, 12); };
 AFX.add = function(st, key, score){
   var b = AFX.board(st, key), low = AFX.LOWER[key], e = {n: AFX.name(st), s: score, t: Date.now()};
   var pb = !b.length || (low ? score < b[0].s : score > b[0].s);   /* Arcade prizes: a new personal best earns a little more */
+  var mr = AFX.mugiRec(st, key), beat = AFX.mugiBeaten(st, key, score), paid = false;   /* Mugi's rung before this run counts */
+  if (beat){ mr.b = AFX.day(); if (mr.p !== mr.r){ mr.p = mr.r; paid = true; } }       /* bonus tickets once per rung */
   b.push(e); b.sort(function(x, y){ return low ? x.s - y.s || x.t - y.t : y.s - x.s || x.t - y.t; });
   st.arcade.boards[key] = b.slice(0, 5);
-  try { if (root.ICAPrizes) root.ICAPrizes.earn(key, score, {best: pb}); } catch(err){}   /* tickets for the run (shared/prizes.js) */
+  try { if (root.ICAPrizes) root.ICAPrizes.earn(key, score, {best: pb, mugi: paid}); } catch(err){}   /* tickets for the run (shared/prizes.js) */
   return st.arcade.boards[key].indexOf(e) > -1 ? e : null;
 };
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=4");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=7");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();
 AFX.top = function(st, key){ var b = AFX.board(st, key); return b.length ? b[0].s : null; };
+
+/* ---------- Mugi as a rival (owner design, 16 Dec 2026). Each board has a LADDER of Mugi scores (rungs). She starts on a
+   low rung. When a player beats her rung, the player ranks #1 and Mugi #2 (a tie goes to Mugi) for the rest of that day.
+   On the NEXT local calendar day she climbs to the lowest rung clearly above the player's best ("I practiced last night").
+   Bounded boards: rungs from about 70% of the most a round can score up to AFX.MUGI (best possible + 1), which she never
+   passes. Endless boards: from a solid run up to 9,999,999. A new player whose best is already above the first rung starts
+   her on the rung above it. Saved in st.arcade.mugi[key] = {r: rung, d: day she last climbed, b: day she was beaten,
+   t: the climb line was shown, p: the rung that paid Prize Counter tickets}. ---------- */
+AFX.LADDER = {
+  "coopplay.normal":   [39999, 99999, 149999, 249999, 499999, 999999, 2499999, 4999999, 9999999],
+  "coop.endless":      [29999, 69999, 99999, 149999, 249999, 499999, 999999, 2499999, 4999999, 9999999],
+  "color.endless":     [7999, 14999, 24999, 49999, 99999, 249999, 499999, 999999],
+  "colorplay.endless": [7999, 14999, 24999, 49999, 99999, 249999, 499999, 999999],
+  "bug.endless":       [9999, 19999, 49999, 99999, 249999, 499999, 999999],
+  "timeline.endless":  [12499, 24999, 49999, 99999, 249999, 499999, 999999],
+  "stress.endless":    [4999, 9999, 24999, 49999, 99999, 249999, 499999, 999999],
+  "sprint.endless":    [799, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
+  match:               [749, 1499, 2999, 4999, 9999, 24999, 49999, 99999],
+  rain:                [1999, 3999, 7499, 14999, 29999, 49999, 99999, 249999],
+  survival:            [9999, 24999, 49999, 99999, 249999, 499999, 999999, 2850101],   /* Endless: the pool's end is the top */
+  pairs:               [45, 30, 20, 15, 10, 6, 3, 1]                                    /* seconds, lower is better */
+};
+AFX.ladder = function(key){
+  if (AFX.LADDER[key]) return AFX.LADDER[key];
+  var top = AFX.MUGI[key] || 99999;
+  if (top === 99999) return [9999, 24999, 49999, 99999, 249999, 499999, 999999];   /* an endless board without its own ladder */
+  var max = top - 1, out = [];
+  [.7, .8, .88, .94, .98].forEach(function(f){ var v = f * max, s;
+    if (max < 100) v = Math.round(v); else { s = Math.pow(10, Math.floor(Math.log(v) / Math.LN10) - 1); v = Math.floor(v / s) * s - 1; }
+    if (v > 0 && v < top && (!out.length || v > out[out.length - 1])) out.push(v); });
+  out.push(top); return out;
+};
+/* the local calendar day (AFX.now can be set by tests) */
+AFX.day = function(){ var d = new Date(AFX.now ? AFX.now() : Date.now()); return Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5); };
+function better(key, a, b){ return AFX.LOWER[key] ? a < b : a > b; }
+/* the lowest rung strictly better than the player's best (the last rung when none is) */
+function rungAbove(key, best){ var L = AFX.ladder(key), i = 0; if (best == null) return 0; while (i < L.length - 1 && !better(key, L[i], best)) i++; return i; }
+AFX.mugiRec = function(st, key){
+  var a = st.arcade; a.mugi = a.mugi && typeof a.mugi === "object" ? a.mugi : {};
+  var r = a.mugi[key], n = AFX.ladder(key).length;
+  if (!r || typeof r.r !== "number") r = a.mugi[key] = {r: rungAbove(key, AFX.top(st, key)), d: null, b: null, t: 1, p: -1};
+  if (r.r < 0 || r.r >= n) r.r = Math.max(0, Math.min(n - 1, r.r | 0));
+  return r;
+};
+/* Mugi's score on a board today (she climbs here, the first time it is asked on a later day than the one she was beaten) */
+AFX.mugiScore = function(st, key){
+  var r = AFX.mugiRec(st, key), L = AFX.ladder(key), today = AFX.day();
+  if (r.b != null && today > r.b){ r.r = Math.max(r.r, rungAbove(key, AFX.top(st, key))); r.d = today; r.b = null; r.t = 0; }
+  return L[r.r];
+};
+AFX.mugiBeaten = function(st, key, score){ return score != null && score > 0 && better(key, score, AFX.mugiScore(st, key)); };
+var BEAT_LINES = ["Hmph. Enjoy it… for today.", "You beat me? Fine. Enjoy the top spot… for today.", "Hmph. A lucky run. I’ll be back tomorrow.", "Okay, you’re number one. For now. I’m going to practice tonight."];
+/* Mugi's results line: her reaction when the run beats her, her news the first time after she climbs, else the game's line */
+AFX.mugiSay = function(st, key, score, line){
+  var r = AFX.mugiRec(st, key), m = AFX.mugiScore(st, key);
+  if (AFX.mugiBeaten(st, key, score)) return BEAT_LINES[Math.abs(Math.round(score)) % BEAT_LINES.length];
+  if (score === m) return "A tie? Ties go to me. Hmph! " + line;
+  if (r.d === AFX.day() && !r.t){ r.t = 1; try { if (root.ICA && root.ICA.save) root.ICA.save(); } catch(e){}
+    return "I practiced last night. My new best is " + AFX.fmt(key, m) + ". " + line; }
+  return line;
+};
+function escH(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;"}[c]; }); }
+/* the top 5 rows with Mugi ranked among the players (a tie goes to Mugi). o: {name: "MUGI", youId, empty: true for
+   "– – –" rows up to 5} */
+AFX.boardRows = function(st, key, entry, base, o){
+  o = o || {}; var m = AFX.mugiScore(st, key), M = {mugi: true, s: m}, rows = [], put = false;
+  AFX.board(st, key).slice(0, 5).forEach(function(e){ if (!put && !better(key, e.s, m)){ rows.push(M); put = true; } rows.push(e); });
+  if (!put) rows.push(M);
+  if (rows.indexOf(M) > 4) rows[4] = M;
+  rows = rows.slice(0, 5);
+  var beat = rows[0] !== M, h = rows.map(function(e, i){
+    if (e === M) return '<div class="brow mugi"><span>' + (i + 1) + '</span><img src="' + base + 'shared/mascot/pixel/mugi-px-' + (beat ? "think" : "hello") + '.webp" alt=""><span class="n">' + (o.name || "MUGI") + '</span><span class="s">' + AFX.fmtHTML(key, m) + '</span></div>';
+    return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 1) + '</span><span></span><span class="n"' + (e === entry && o.youId ? ' id="' + o.youId + '"' : '') + '>' + escH(e.n) + '</span><span class="s">' + AFX.fmtHTML(key, e.s) + '</span></div>';
+  }).join("");
+  for (var i = rows.length; o.empty && i < 5; i++) h += '<div class="brow"><span>' + (i + 1) + '</span><span></span><span class="n"><span aria-hidden="true">– – –</span><span class="sr-only">empty</span></span><span class="s"></span></div>';
+  return h;
+};
 /* letter grade from accuracy (lesson games) */
 AFX.grade = function(right, seen, min){ if (!seen) return "D"; var a = right/seen; return a === 1 && seen >= (min || 1) ? "S" : a >= .9 ? "A" : a >= .75 ? "B" : a >= .5 ? "C" : "D"; };
 AFX.gradeStars = function(stars, misses){ return stars >= 3 ? (misses ? "A" : "S") : stars === 2 ? "B" : stars === 1 ? "C" : "D"; };

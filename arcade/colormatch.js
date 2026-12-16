@@ -786,7 +786,7 @@ function panelTitle(){
     '<p class="rg-hint" id="kdh" aria-live="polite">' + esc(KINDS[play ? 1 : 0][2]) + '</p>' +
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
     '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(m === "relaxed" && !play ? RULES_NORMAL : row[2]) + '</p>' +
-    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(AFX.MUGI[boardOf(m, play)] || 99999) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
+    '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), boardOf(m, play))) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     (play ? tokLine() : '') + '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
     (play ? '<p class="intro">Each round shows one color in the dye pot at the top. Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn of the <b>same color</b> in the chick’s basket and <b>let the others fall</b>.</p>' :
     '<p class="intro">Each round has a rule, like <b>“Catch the warm colors.”</b> Bounce the seed (your ball) into the yarn on the racks. Each one it hits drops a yarn ball. <b>Catch</b> the yarn that fits the rule and <b>let the others fall</b>. Catch a wrong one and Mugi tells you why.</p>') +
@@ -829,8 +829,7 @@ function results(){
     return '<div class="rg-rule">' + sw + '<span>' + ratioHTML(x.text) + '</span>' + res + '</div>'; }).join("");
   var rows = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>DYE SHED · ' + (G.play ? 'JUST FOR FUN · ' : '') + modeName(G.mode).toUpperCase() + ' · TOP 5</h3>' +
-    '<div class="brow mugi"><span>1</span><img src="' + base + 'shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">MUGI</span><span class="s">' + AFX.num(AFX.MUGI[key] || 99999) + '</span></div>' +
-    rows.map(function(e, i){ return '<div class="brow' + (e === entry ? ' you' : '') + '"><span>' + (i + 2) + '</span><span></span><span class="n">' + esc(e.n) + '</span><span class="s">' + AFX.num(e.s) + '</span></div>'; }).join("") + '</div>';
+    AFX.boardRows(st, key, entry, base) + '</div>';
   var label = (G.play ? "JUST FOR FUN · " : "") + (G.mode === "endless" ? "ENDLESS · " + cleared + " ROUNDS" : modeName(G.mode).toUpperCase());
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
@@ -840,7 +839,7 @@ function results(){
     '<div class="rg-rules"><h3>' + (G.play ? 'YOUR ROUNDS' : 'YOUR RULES') + '</h3>' + rules + '</div>' +
     (G.play ? '' : '<div class="rg-learn"><h3>WHAT YOU LEARNED</h3><ul>' + notes + '</ul></div>') +
     board +
-    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(line) + '</p></div>' +
+    '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + (G.end === "GAME OVER" ? "Game over." : G.end === "TIME UP!" ? "Time’s up." : "Stage clear!") + " Score " + G.score + ". You caught " + G.caught + " of " + G.targets + " right yarn balls and " + G.wrong + (G.wrong === 1 ? " wrong one." : " wrong ones."));
   var a = document.getElementById("again"); if (a) a.focus({preventScroll: true});

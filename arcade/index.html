@@ -27,11 +27,11 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/arcadefx.js?v=12"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=6"></script>
+<script src="../shared/prizes.js?v=7"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -169,6 +169,7 @@
 .lb .hi{justify-self:center;font-size:.76em;padding:3px 5px;flex-direction:column;gap:2px;white-space:normal;text-align:center;max-width:100%}
 .lb .hi i,.lb .hi b{white-space:nowrap}
 @media (max-width:599px){.lb .nm{font-size:.72em;letter-spacing:0;overflow-wrap:normal;word-break:normal}.lb .hi{font-size:.7em}}
+@media (max-width:380px){.lb .nm{font-size:.64em}}   /* FLASHCARDS fits its card on a 360 px phone */
 .c1{--lbc:#8fd0cc}.c2{--lbc:#b9e19c}.c3{--lbc:#f2a58a}.c4{--lbc:#ffd65c}.c5{--lbc:#f6968c}.c6{--lbc:#cfe7f7}
 /* the small game screens keep the arcade's display colours */
 .gc .art{--acc:var(--ink2);--accT:var(--scr2);--panel:var(--scr2);--panel2:var(--scr2);--ink:var(--scrInk);--soft:var(--scrSoft);--line:var(--scrLine);--gold:var(--gY);--rose:var(--gR);--ok:var(--gG);--okTint:var(--scr);position:relative}
@@ -553,7 +554,7 @@ function learnCard(mode, name, key, sub, acc, tag, o){
     '<span class="ft"><span class="stag '+tag[0]+'" id="'+id+'-t">'+tag[1]+'</span>'+plate(key, o, id+'-p')+'</span></a>';
 }
 function bigCard(name, kind, sub, href, key, pic){
-  var t = AFX.top(ICA.load(), key), mg = AFX.MUGI[key] || 99999, id = "jb-"+pic;
+  var t = AFX.top(ICA.load(), key), mg = AFX.mugiScore(ICA.load(), key), id = "jb-"+pic;
   return '<a class="gc jbig" href="'+href+'" aria-labelledby="'+id+'-n" aria-describedby="'+id+'-k '+id+'-s '+id+'-p"><span class="art"><canvas width="160" height="60" data-pic="'+pic+'" aria-hidden="true"></canvas></span>'+
     '<span class="bd"><span class="tt"><span class="nm" id="'+id+'-n">'+esc(name)+'</span><span class="kd" id="'+id+'-k">'+kind+'</span></span><span class="sub" id="'+id+'-s">'+sub+'</span>'+
     '<span class="hi" id="'+id+'-p"><span class="yu">'+(t == null ? '<span class="sr-only">You have not played yet. </span><i aria-hidden="true">You · not played</i>' : '<span class="sr-only">Your best: </span><i aria-hidden="true">Your best</i> <b>'+AFX.num(t)+'</b>')+'</span>'+
@@ -703,7 +704,7 @@ function picRules(CP, x, W, x0){
   CP.px(cx - 11, by, 22, 5, "#b0773f"); for (var w = cx - 9; w < cx + 10; w += 3) CP.px(w, by + 1, 1, 3, "#8a5636"); CP.px(cx - 10, by + 2, 20, 1, "#8a5636");
   CP.px(cx - 11, by, 22, 1, K); CP.px(cx - 11, by + 4, 22, 1, K); CP.px(cx - 11, by, 1, 5, K); CP.px(cx + 10, by, 1, 5, K);
 }
-/* the arcade's night screen (Bug Hunt, Which Came First?, Beat Hop as they look now): dark brown with a dotted sky */
+/* the arcade's night screen (Bug Hunt, Which Came First?, Syllable Stomp as they look now): dark brown with a dotted sky */
 function lnight(CP, W, h){ CP.px(0, 0, W, LH, "#2b1a12"); for (var y = 2; y < h; y += 6) for (var d = 2 + ((y / 6) % 2) * 4; d < W; d += 8) CP.px(d, y, 1, 1, "#3f2a1f"); }
 /* Bug Hunt as it plays now (the garden look, Dec 2026): three code lines on wooden signs over beds of carrots and cabbages,
    a picket fence and the cream path, the broken line lit gold, the red ladybug (the bug) on the path with the chick (with
@@ -810,7 +811,7 @@ function picTime(CP, x, W, x0){
   sign(x0 + 37, 4, "?", 12);
   CP.shadow(x0 + 28, 33, 7, 1); worn(x, CP.sprites().chick, x0 + 18, 13);
 }
-/* Beat Hop: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
+/* Syllable Stomp: the chick hops along a row of crates (pho · tog · ra · pher) and lands on TOG, the strong one, lit gold.
    Night, with the fence behind; crates fit their syllables, the letters in the pictures' small pixel font (PF). */
 function picStress(CP, x, W){
   var K = CP.C.K, wood = "#8c5c3e", woodDk = "#6e4630", cream = "#fffcf0", gold = "#ffd65c", gold2 = "#ecaa3e", H = LH;
@@ -950,7 +951,7 @@ function home(){
       learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
       learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","Coding"],{href:"bug.html", retro:"bug", pic:"bug"})+
       learnCard("timeline","Which Came First?","timeline","Put events from history in order.","a2",["st-his","History"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
-      learnCard("stress","Beat Hop","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb? Which syllable is strong?</span> Find the strong syllable and tap its crate.',"a3",["st-eng","English"],{href:"stress.html", retro:"stress", pic:"stress"})+
+      learnCard("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb? Which syllable is strong?</span> Find the strong syllable and tap its crate.',"a3",["st-eng","English"],{href:"stress.html", retro:"stress", pic:"stress"})+
       learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","Coding"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
@@ -1096,7 +1097,7 @@ var MODES = {
   bug:      {def:"normal", list:[["normal","Normal","No time limit. Shoot the line with the bug.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Bugs keep coming. How far can you go?","Endless"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
   timeline: {def:"normal", list:[["normal","Normal","No time limit. Drop each event into its place in time.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Rows keep coming. How far can you go?","Endless"]], board:{normal:"timeline.normal", timeattack:"timeline.timeattack", endless:"timeline.endless"}},
-  /* Beat Hop (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
+  /* Syllable Stomp (arcade/stress.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.stress for the score plate */
   stress:   {def:"normal", list:[["normal","Normal","No timing, no eggs. Tap the strong crate.","Normal"],["timeattack","Time Attack","Tap on the beat. Beat the clock!","Time Attack"],["endless","Endless","Tap on the beat. The words get faster each time.","Endless"]], board:{normal:"stress.normal", timeattack:"stress.timeattack", endless:"stress.endless"}},
   /* Coop Corners (arcade/coop.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.coop for the score plate */
   coop:     {def:"normal", list:[["normal","Normal","No time limit. Read, then run to the right coop.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Questions keep coming. How far can you go?","Endless"]], board:{normal:"coop.normal", timeattack:"coop.timeattack", endless:"coop.endless"}}
@@ -1171,7 +1172,7 @@ function launch(g, again){
   setTitle(LNAME[g] + modeTag(g));
   var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
-    (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.MUGI[key])+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
+    (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key))+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
     '<div id="gm"><p class="ready">Get ready!</p></div></div></div>';
   var run = function(){ if (!cur.alive) return;
     /* the run starts now: Today's Challenge uses its free start for the day, or a token (shared/prizes.js) */
@@ -1190,7 +1191,7 @@ function launch(g, again){
 }
 function finish(g){ playOff(); cur.alive = false; cur.s = "done"; replace({s:"done", g:g}); cur.hs = history.state; keyFn = null; AFX.musicStop(); window.scrollTo(0, 0); }
 function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · Results", null); }
-/* the results screen for every scored game: grade, score, NEW HIGH SCORE!, name entry, top 5 with Mugi on top */
+/* the results screen for every scored game: grade, score, NEW HIGH SCORE!, name entry, top 5 with Mugi ranked in it (AFX.boardRows) */
 function results(o){
   var st = ICA.load(), g = o.key, key = o.board || boardKey(g), low = AFX.LOWER[key], prev = AFX.top(st, key);
   var isBest = !o.noBoard && o.score > 0 && (prev == null || (low ? o.score < prev : o.score > prev));
@@ -1202,11 +1203,8 @@ function results(o){
   /* the arcade banner: Game over when the eggs ran out, Time up! when the clock did, Stage clear! when the round was played through
      (typed in sentence case, shown in capitals by CSS) */
   var endL = o.end || (MODES[g] && modeOf(g) === "timed" && !low ? "Time up!" : MODES[g] && modeOf(g) === "endless" ? "Game over" : "Stage clear!");
-  var rows = AFX.board(st, key).slice(0, 4);
   var board = o.noBoard ? '' : '<div class="board" role="group" aria-labelledby="board-h"><h3 id="board-h">'+esc(LNAME[g])+(MODES[g] ? ' · '+modeRow(g)[3] : '')+' · Top 5</h3>'+
-    '<div class="brow mugi"><span>1</span><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><span class="n">Mugi</span><span class="s">'+AFX.fmtHTML(key, AFX.MUGI[key])+'</span></div>'+
-    rows.map(function(e, i){ return '<div class="brow'+(e === entry ? ' you' : '')+'"><span>'+(i+2)+'</span><span></span><span class="n"'+(e === entry ? ' id="youname"' : '')+'>'+esc(e.n)+'</span><span class="s">'+AFX.fmtHTML(key, e.s)+'</span></div>'; }).join("")+
-    (rows.length < 4 ? new Array(4 - rows.length + 1).join("x").split("").map(function(_, i){ return '<div class="brow"><span>'+(rows.length+i+2)+'</span><span></span><span class="n"><span aria-hidden="true">– – –</span><span class="sr-only">empty</span></span><span class="s"></span></div>'; }).join("") : '')+'</div>';
+    AFX.boardRows(st, key, entry, "../", {name:"Mugi", youId:"youname", empty:true})+'</div>';
   app.innerHTML = '<div class="stack">'+resultsBar(g)+'<div class="crt res" id="scr">'+
     '<div class="rt">'+esc(o.title)+'</div>'+
     '<div class="endl'+(endL === "Game over" || endL === "Time up!" ? " out" : "")+'">'+esc(endL)+'</div>'+
@@ -1215,7 +1213,7 @@ function results(o){
     '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>'+G+(G === "S" ? '<span class="sr-only">, the top grade</span>' : '')+'</div><div class="final">Score<b>'+AFX.fmtHTML(key, o.score)+'</b>'+esc(o.sub)+'</div></div>'+
     (entry ? '<div class="nm"><label for="pname">Your name on the board</label><input id="pname" maxlength="12" value="'+esc(entry.n)+'" autocomplete="off" spellcheck="false"></div>' : '')+
     board+
-    '<div class="mline"><img src="../shared/mascot/pixel/mugi-px-'+mood+'.webp" alt=""><p><b>Mugi:</b> '+esc(say)+'</p></div>'+
+    '<div class="mline"><img src="../shared/mascot/pixel/mugi-px-'+mood+'.webp" alt=""><p><b>Mugi:</b> '+esc(o.noBoard ? say : AFX.mugiSay(st, key, o.score, say))+'</p></div>'+
     (o.note || '')+
     '<div class="row"><button class="btn primary" data-again="'+g+'">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div>'+
     (o.review || '')+'</div>';
@@ -1335,7 +1333,7 @@ function todayInfo(){
   var a = ICA.load().arcade, t = todaySet(), dl = a.daily || {}, td = ICA.today();
   var streak = dl.last === td || dl.last === td - DAY ? dl.streak || 0 : 0, tb = dl.tb && dl.tb.d === td ? dl.tb.s : null;
   return {desc: t.starter ? "10 questions to get you started. As you finish lessons, the challenge will use questions from them." : "10 questions from your recent lessons, plus questions you got wrong recently. There’s a new set every day.",
-    meta: (streak ? '<b>'+streak+'</b>-day streak · ' : '')+(tb != null ? 'Today’s score <b>'+AFX.num(tb)+'</b> · ' : '')+'Mugi’s best <b>'+AFX.num(AFX.MUGI.today)+'</b>'+(todayCost() ? ' · <span class="tcost">'+todayCost()+'</span>' : '')};
+    meta: (streak ? '<b>'+streak+'</b>-day streak · ' : '')+(tb != null ? 'Today’s score <b>'+AFX.num(tb)+'</b> · ' : '')+'Mugi’s best <b>'+AFX.num(AFX.mugiScore(ICA.load(), "today"))+'</b>'+(todayCost() ? ' · <span class="tcost">'+todayCost()+'</span>' : '')};
 }
 function startToday(){ var ids = todaySet().ids; if (ids.some(function(x){ return x.indexOf("j:") === 0; })) withData(function(){ launch("today"); }); else launch("today"); }
 function todayGame(gm){

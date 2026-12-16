@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#3b2419">
-<title>Beat Hop · Arcade · IT CHICK Academy</title>
-<meta name="description" content="Beat Hop: a retro rhythm game for English word stress. A word comes up as crates, one per syllable; find the strong one and tap its crate. US English.">
+<title>Syllable Stomp · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Syllable Stomp: a retro rhythm game for English word stress. A word comes up as crates, one per syllable; find the strong one and tap its crate. US English.">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/png" href="../shared/icons/favicon.png">
 <link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
@@ -16,7 +16,7 @@
 <link rel="stylesheet" href="../shared/style.css?v=204">
 <link rel="stylesheet" href="retro.css?v=4">
 <style>
-/* Beat Hop’s own bits on top of the retro shell (retro.css): the syllable pads under the screen and the word list on the results */
+/* Syllable Stomp’s own bits on top of the retro shell (retro.css): the syllable pads under the screen and the word list on the results */
 .st-pads{display:none}
 /* phones held upright: one big wooden pad per syllable in the thumb strip under the screen */
 html.rg-playing .st-pads{display:flex;position:relative;flex:1 1 0;align-self:stretch;min-height:0;max-height:200px;gap:6px;box-sizing:border-box;
@@ -48,21 +48,21 @@ html.rg-playing .st-pads{display:flex;position:relative;flex:1 1 0;align-self:st
 </style>
 <script src="../shared/engine.js?v=204"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
-<script src="../shared/arcadefx.js?v=11"></script>
+<script src="../shared/arcadefx.js?v=12"></script>
 <script src="../shared/chickpix.js?v=2"></script>
-<script src="../shared/prizes.js?v=6"></script>
+<script src="../shared/prizes.js?v=7"></script>
 <script src="retro.js?v=5"></script>
-<script src="../data/arcade-stress.js?v=2"></script>
-<script src="stresstap.js?v=5"></script>
+<script src="../data/arcade-stress.js?v=3"></script>
+<script src="stresstap.js?v=6"></script>
 </head>
 <body>
-<h1 class="sr-only">Beat Hop</h1>
+<h1 class="sr-only">Syllable Stomp</h1>
 <main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
-<noscript><p style="padding:16px">Beat Hop needs JavaScript to run.</p></noscript>
+<noscript><p style="padding:16px">Syllable Stomp needs JavaScript to run.</p></noscript>
 <script>
-/* Beat Hop: a rhythm game for English word stress (arcade/stresstap.js on the retro shell, arcade/retro.js). */
+/* Syllable Stomp: a rhythm game for English word stress (arcade/stresstap.js on the retro shell, arcade/retro.js). */
 ICA.base = "../";
-ICA.topbar("Beat Hop");
+ICA.topbar("Syllable Stomp");
 ICA.applySettings && ICA.applySettings();
 StressTap.mount();
 </script>
