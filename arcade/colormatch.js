@@ -232,8 +232,11 @@ var G = null, title = {t: 0, bx: 40, by: 160, vx: 38, vy: -46, px: 60}, paused =
 
 function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.color = a.color || {}; return a.color; }
-function modeOf(){ var m = (store().arcade.modes || {}).color; return BOARD[m] ? m : "relaxed"; }
-function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.color = m; ICA.save(); }
+/* Color rules and Just for fun keep their own mode (arcade.modes.color / .colorplay); Just for fun starts on Endless
+   (owner, Dec 17 2026: it has no ceiling, so Mugi's ladder means something; Normal and Time Attack stay a choice) */
+function modeKey(){ return kindOf() === "play" ? "colorplay" : "color"; }
+function modeOf(){ var m = (store().arcade.modes || {})[modeKey()]; return BOARD[m] ? m : kindOf() === "play" ? "endless" : "relaxed"; }
+function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes[modeKey()] = m; ICA.save(); }
 function kindOf(){ return cfg().kind === "play" ? "play" : "rules"; }   /* Color rules or Just for fun */
 function setKind(k){ cfg().kind = k === "play" ? "play" : "rules"; ICA.save(); }
 function boardOf(m, play){ return (play ? PLAY_BOARD : BOARD)[m]; }
