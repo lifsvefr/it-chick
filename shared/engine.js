@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v255";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v256";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -1386,7 +1386,7 @@ ICA.autoSay = function(){
 /* pages that don't load the course (the labs) still get the audio list, so Mugi's bubbles can speak there too */
 setTimeout(function(){
   if (window.ICA_AUDIO || !document.body) return;
-  var sc = document.createElement("script"); sc.src = ICA.base + "data/audio-index.js";
+  var sc = document.createElement("script"); sc.src = ICA.base + "data/audio-index.js?v=" + ICA.version;
   sc.onload = function(){ ICA.voiceScan(document.body); ICA.autoSay(); }; document.head.appendChild(sc);
 }, 1200);
 

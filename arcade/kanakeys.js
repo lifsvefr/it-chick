@@ -19,7 +19,7 @@ function lay(play){ H = play ? 200 : 240; FB = play ? 158 : 198; PATH = FB + 14;
 var TUNE = {N: 20, clock: 90, lives: 3, maxLives: 5, heal: 5, flight: .3,
   walk: {relaxed: 20, timed: 12, endless: 14}, walkLess: .35, walkMin: 5, hint: 6,
   pts: {right: 100, quick: 100, hinted: 50, streak: 20, streakMax: 200}};
-var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The cats walk slowly. Take your time: after each word, the game waits for you."],
+var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The cats walk slowly, and the game waits for you between words."],
   ["timed", "Time Attack", "90 seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],
   ["endless", "Endless", "The cats walk a little faster each time. You have 3 eggs: a cat that reaches the coop takes one. 5 right in a row win an egg back."]];
 var BOARD = {relaxed: "type", timed: "type.timed", endless: "type.endless"};
@@ -48,13 +48,19 @@ function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
 function shuffle(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
 /* ---------- the words ---------- */
+/* the words (KLAB) and the clip list (ICA_AUDIO: which words have a checked clip) both come before a game can start */
+var waiting = [];
 function loadWords(then){
-  if (root.KLAB){ KL = root.KLAB; if (then) then(); return; }
-  if (loading){ return; } loading = true;
-  var sc = document.createElement("script"); sc.src = "../data/lab-kanji.js?v=" + (ICA.version || "1");
-  sc.onload = function(){ KL = root.KLAB || null; loading = false; if (startCard) startCard.refresh(); if (then) then(); };
-  sc.onerror = function(){ loading = false; say("The words didn’t load. Check your connection and try again."); };
-  document.head.appendChild(sc);
+  if (then) waiting.push(then);
+  if (root.KLAB && root.ICA_AUDIO){ KL = root.KLAB; var w = waiting; waiting = []; w.forEach(function(f){ f(); }); return; }
+  if (loading) return; loading = true;
+  var need = [["KLAB", "../data/lab-kanji.js?v=" + (ICA.version || "1")], ["ICA_AUDIO", "../data/audio-index.js?v=" + (ICA.version || "1")]].filter(function(x){ return !root[x[0]]; }), left = need.length;
+  need.forEach(function(x){
+    var sc = document.createElement("script"); sc.src = x[1];
+    sc.onload = function(){ if (--left > 0) return; loading = false; if (startCard) startCard.refresh(); loadWords(); };
+    sc.onerror = function(){ loading = false; say("The words didn’t load. Check your connection and try again."); };
+    document.head.appendChild(sc);
+  });
 }
 /* a card: w what the sign shows, r the reading, m meaning, ok every reading that counts, key the clip */
 function deckOf(lv){
@@ -71,8 +77,10 @@ function deckOf(lv){
       return {w: k[0], r: k[0], ro: k[1], m: "", ok: ok, key: key, kana: true};
     });
   }
-  return KL.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8 && (showOf() === "hear" || v.w !== v.r); }).map(function(v){
-    var key = ix[v.w + "|" + v.r] ? v.w + "|" + v.r : v.w;   /* 月|がつ, not the つき clip */
+  /* a word written in kanji plays its own word|reading clip (voiced from the kana, Dec 2026: the clips voiced from the kanji
+     sometimes read it wrong: 一行 as いっこう); a word without one is left out until it has one */
+  return KL.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8 && (showOf() === "hear" || v.w !== v.r) && (v.w === v.r || ix[v.w + "|" + v.r]); }).map(function(v){
+    var key = ix[v.w + "|" + v.r] ? v.w + "|" + v.r : v.w;
     return {w: v.w, r: v.r, m: String(v.m[0] || "").split(";")[0], ok: [v.r].concat(v.ar || []), key: key};
   });
 }
@@ -518,7 +526,7 @@ function menuHTML(){
 }
 function start(){
   R.unlock();
-  if (!KL){ say("Loading the words…"); loadWords(function(){ if (state === "title") start(); }); return; }
+  if (!KL || !root.ICA_AUDIO){ say("Loading the words…"); loadWords(function(){ if (state === "title") start(); }); return; }
   if (!deckOf(levelOf()).length){ say("The words didn’t load. Check your connection and try again."); return; }
   R.sfx("start"); state = "play"; paused = false; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
@@ -541,11 +549,11 @@ function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]);
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
-    segs("lv-l", "Level", LEVELS, levelOf(), "data-plv") + segs("sh-l", "Show", SHOWS, showOf(), "data-psh") + segs("md-l", "Mode", MODES, m, "data-pmode") +
+    segs("lv-l", "Level", LEVELS, levelOf(), "data-plv") + segs("sh-l", "Play by", SHOWS, showOf(), "data-psh") + segs("md-l", "Mode", MODES, m, "data-pmode") +
     '<p class="rg-hint" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    '<p class="intro">A word hangs on the sign, and a barn cat walks toward the coop. <b>Type the word’s reading</b> before the cat gets there: the chick fires a seed and the cat runs off. If the cat reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.</p>' +
+    '<p class="intro">A word hangs on the sign, and a barn cat walks toward the coop. <b>Type the word’s reading</b> before the cat gets there: the chick fires a seed and the cat runs away. If the cat reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
@@ -558,7 +566,7 @@ function results(){
   var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../";
   AFX.sfx(isBest ? "best" : G.right === n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? "Every word typed right. Great work!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your typing is getting quick." :
+  var line = grade === "S" ? "Every word typed right. Great work!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your typing is getting fast." :
     grade === "A" ? "So close! Listen to the word or two below." : grade === "B" ? "Nice work. Tap 🔊 to hear the tricky ones again." : "Good practice. Say each word out loud as you type it.";
   var rows = G.log.map(function(x, i){ var w = x.w;
     return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="kk-rw" lang="ja">' + esc(w.w) + '</span><span class="kk-rr"><span lang="ja">' + esc(w.r) + '</span>' + (w.kana ? ' · ' + esc(w.ro) : '') + (w.m ? ' · ' + esc(w.m) : '') + '</span>' +
@@ -643,7 +651,7 @@ function mount(){
   startCard = R.StartCard(scr, cv, {
     groups: function(){ return [
       {label: "Level", opts: LEVELS, cur: levelOf(), set: function(l){ setLevel(l); panelTitle(); }},
-      {label: "Show", opts: SHOWS, cur: showOf(), set: function(m){ setShow(m); panelTitle(); }},
+      {label: "Play by", opts: SHOWS, cur: showOf(), set: function(m){ setShow(m); panelTitle(); }},
       {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
     hint: function(){ return (showOf() === "hear" ? "Hear it: listen, then type what you hear. " : "See it: the word is on the sign; type how it’s read. ") + MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
@@ -678,7 +686,7 @@ function song(){ return "keys"; }
 root.KanaKeys = {mount: mount, TUNE: TUNE, RK: RK,
   _auto: function(b){ AUTO = b; }, _g: function(){ return G; }, _state: function(){ return state; }, _next: next, _deck: deckOf, _matches: function(v){ return matches(v); },
   _type: function(s){ inp.value = s; inp.dispatchEvent(new Event("input")); }, _enter: function(){ if (G && G.sub === "result") next(); else check(true); },
-  _new: function(mode){ setMode(mode); start(); }, _ready: function(){ return !!KL; },
+  _new: function(mode){ setMode(mode); start(); }, _ready: function(){ return !!KL && !!root.ICA_AUDIO; },
   _run: function(secs){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++) step(1 / 120); return state; }};
 R.bindSettings();
 })(typeof window !== "undefined" ? window : null);
