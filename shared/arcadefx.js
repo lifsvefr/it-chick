@@ -142,10 +142,10 @@ AFX.roll = function(el, to, fmt){
    owner has (mugi-scores.md). If a game's scoring or round length changes, work its maximum out again. ---------- */
 AFX.MUGI = {
   practice: 11,        /* 10 questions × 1 */
-  blitz: 34901,        /* Time Attack: 60 s, 0.5 s between answers = 120 right; 100 + 20 a streak step (max +200): 34,900 */
+  blitz: 6101,         /* Time Attack: 60 s at a strong human pace, 2.5 s a question = 24 right; 100 + 20 a streak step (max +200): 6,100 */
   survival: 2850101,   /* Endless ends when the pool runs out: every unit picked, 9,504 questions × up to 300 = 2,850,100 */
   today: 2601,         /* Today's Challenge: 10 × (100 + 25 a streak step, max +200, + 50 quick) = 2,600 */
-  sprint: 3546,        /* Word Sprint Time Attack: 60 s, 0.42 s between answers = 143 right; 15 + 2 a streak step (max +10): 3,545 */
+  sprint: 971,         /* Word Sprint Time Attack: 60 s at a strong human pace, 1.5 s a word = 40 right; 15 + 2 a streak step (max +10): 970 */
   match: 99999,        /* Kanji Match Endless: no end */
   pairs: 1             /* Pair Up Time Attack (lower is better): the game has no wait between taps and counts whole seconds
                           (at least 1 s), so 1 s is the fastest time a perfect player can reach; Mugi has it (a time can't go lower) */
@@ -171,6 +171,10 @@ AFX.MUGI["colorplay.relaxed"] = 5551; AFX.MUGI["colorplay.timed"] = 6461; AFX.MU
    (300 each) = 7,575, + 10 a second left: each word uses at least (4 + stressed syllable) beats × 0.6 s - 0.09 s, and the
    fastest possible words (stress sum 7) leave at most 45 s: + 450 */
 AFX.MUGI["stress.normal"] = 3976; AFX.MUGI["stress.timeattack"] = 8026; AFX.MUGI["stress.endless"] = 99999;
+/* Particle Pop (Dec 2026 rebuild, arcade/pop.js): Normal 15 sentences × (100 + 20 a streak step, max +200) = 3,400;
+   Time Attack: 60 s of aiming at a strong human pace, 2 s to read a sentence and pop = 30 sentences × up to 350
+   (100 + 200 streak + 50 quick) = 10,500; Endless has no end. Board keys keep the hub's names (pop.relaxed, pop). */
+AFX.MUGI["pop.relaxed"] = 3401; AFX.MUGI["pop"] = 10501; AFX.MUGI["pop.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 /* Practice shows "7/10"; Mugi's 11 (one more than a round holds) shows as a plain number */
