@@ -468,14 +468,15 @@ function bottomLine(){
   if (t) txt(t, W / 2, H - 9, "#d8c4a6", {align: "center"});
 }
 /* the title: the name on a sign, Mugi puffing は が を に bubbles, the chick looking up at them */
-var TB = [{t: "は", x: 42, y: 100, r: 19, ph: 0, sp: 2, tint: TINTS[0]}, {t: "が", x: 116, y: 94, r: 18, ph: 2, sp: 2.4, tint: TINTS[1]},
-  {t: "を", x: 62, y: 146, r: 18, ph: 4, sp: 2.2, tint: TINTS[3]}, {t: "に", x: 118, y: 140, r: 20, ph: 1, sp: 1.9, tint: TINTS[2]}];
+var TB = [{t: "は", x: 42, y: 108, r: 19, ph: 0, sp: 2, tint: TINTS[0]}, {t: "が", x: 116, y: 102, r: 18, ph: 2, sp: 2.4, tint: TINTS[1]},
+  {t: "を", x: 62, y: 152, r: 18, ph: 4, sp: 2.2, tint: TINTS[3]}, {t: "に", x: 118, y: 146, r: 20, ph: 1, sp: 1.9, tint: TINTS[2]}];
 function drawTitle(t){
   g.fillStyle = "#1a0f0a"; g.fillRect(0, 0, W, 11);
   g.fillStyle = "#3b2419"; g.fillRect(16, 16, W - 32, 52); g.fillStyle = "#a87650"; g.fillRect(17, 17, W - 34, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(18, y, W - 36, 1);
   g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
   R.text(g, "PARTICLE", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
   R.text(g, "POP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
+  txt("Pop the particle that fits!", W / 2, 72, P.cream, {align: "center", shadow: P.ink});   /* the one-line hook, like the other games */
   /* every few seconds the chick fires at を and it pops (Mugi cheers), then Mugi blows a new one */
   var cyc = RM ? 0 : t % 4, gone = cyc > 1.55 && cyc < 2.9; title.gone = gone;
   var mf = cyc >= 2.8 && cyc < 2.9 ? "raise" : cyc >= 2.9 && cyc < 3.4 ? "blow" : gone && cyc < 2.4 ? "cheer" : "idle";
@@ -486,8 +487,8 @@ function drawTitle(t){
     b.cx = WAND.x + (b.x - WAND.x) * e; b.cy = WAND.y + (b.y + (RM ? 0 : Math.sin(b.ph + t * b.sp) * 2.2) - WAND.y) * e; b.cr = Math.max(3, b.r * (.3 + .7 * e)); b.hidden = f < 1;
     bubble(b.cx, b.cy, b.cr, b.tint, false);
   });
-  if (!RM && cyc > 1.2 && cyc < 1.55){ var f2 = (cyc - 1.2) / .35; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + (62 - CX) * f2), Math.round(GY - 14 + (146 - GY + 14) * f2) - Math.round(Math.sin(f2 * Math.PI) * 8), 3, 3); }
-  if (!RM && cyc > 1.55 && cyc < 1.6 && !title.burst){ title.burst = 1; burst(62, 146, 14); } if (cyc < 1) title.burst = 0;
+  if (!RM && cyc > 1.2 && cyc < 1.55){ var f2 = (cyc - 1.2) / .35; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + (62 - CX) * f2), Math.round(GY - 14 + (152 - GY + 14) * f2) - Math.round(Math.sin(f2 * Math.PI) * 8), 3, 3); }
+  if (!RM && cyc > 1.55 && cyc < 1.6 && !title.burst){ title.burst = 1; burst(62, 152, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   var spr = gone && cyc < 2.4 ? (SP.happy || SP.chick) : cyc > 1.1 && cyc < 1.55 ? (SP.wings || SP.chick) : SP.chick, hop = !RM && cyc > 1.2 && cyc < 1.45 ? Math.sin((cyc - 1.2) / .25 * Math.PI) * 5 : 0;
   if (spr){ g.save(); g.translate(CX + 10, GY - 18 - Math.round(hop)); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); }

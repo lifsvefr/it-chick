@@ -1447,10 +1447,8 @@ function drawTitle(now){
   txt(play ? "Peck every seed," : "Read the question,", W / 2, 170, P.cream, {align: "center"});
   txt(play ? "dodge the barn cats!" : "run to the right coop!", W / 2, 180, P.cream, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 6, 194, 20, 32);
-  /* the start card (Retro.StartCard) covers the bottom: game type, mode, course, your best and Start */
-  var cn = play ? "JUST FOR FUN" : courseOf() ? "QUIZ RUN · " + courseName(courseOf()) : "FINISH A LESSON FIRST"; cn = String(cn).toUpperCase();
-  if (R.measure(cn, 1) > 124){ while (cn.length > 4 && R.measure(cn + "…", 1) > 124) cn = cn.slice(0, -1); cn = cn.replace(/[\s·,:]+$/, "") + "…"; }   /* too long: shortened with … */
-  txt(cn, W / 2 + 6, 227, P.stone3, {align: "center"});
+    /* the game type and course show in the menu under the screen (owner, Dec 2026: no repeat here); only a missing lesson is said */
+  if (!play && !courseOf()) txt("FINISH A LESSON FIRST", W / 2 + 6, 227, P.stone3, {align: "center"});
 }
 
 /* ---------- the HTML layer over the canvas: question strip, answer signs, reading and answer cards ---------- */

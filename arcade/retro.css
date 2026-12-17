@@ -163,11 +163,12 @@ html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:st
 .rg-tmenu .rg-tgo{width:min(100%,280px);min-height:52px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:22px;letter-spacing:.14em;
   cursor:pointer;box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 #1a0f0a;text-transform:uppercase}
 .rg-tmenu .rg-tgo:active{transform:translateY(2px);box-shadow:inset 0 -4px 0 #ecaa3e,0 2px 0 #1a0f0a}
-.rg-tmenu .rg-trow{display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,320px);flex-wrap:wrap}
+.rg-tmenu .rg-trow{display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,320px);flex-wrap:nowrap}
+.rg-tmenu .rg-topt{flex:none}
 .rg-tmenu .rg-tnow{margin:0;flex:1 1 auto;min-width:0;text-align:center;font-family:"VT323",monospace;font-size:23px;line-height:1.1;color:#efcd6e;text-shadow:0 2px 0 #1a0f0a}
 .rg-tmenu .rg-tnow i{font-style:normal;color:#a88a6a}
 .rg-tmenu .rg-tnow .rg-tl{display:block}
-.rg-tmenu .rg-tnow span span,.rg-tmenu .rg-tnow .rg-tl:not(:first-child){white-space:nowrap}
+.rg-tmenu .rg-tnow .rg-tl,.rg-tmenu .rg-tnow span span{white-space:nowrap}
 .rg-tmenu .rg-tnow .rg-tl:empty{display:none}
 .rg-tmenu .rg-topt{min-height:44px;padding:0 12px;border:2px solid #efcd6e;border-radius:8px;background:rgba(43,26,18,.6);color:#efcd6e;font-family:var(--px);font-weight:700;font-size:13px;letter-spacing:.08em;cursor:pointer;text-transform:uppercase}
 .rg-topts{position:absolute;z-index:3;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;padding:14px 14px 14px;background:rgba(26,15,10,.96);color:#fbf3e2;cursor:auto;touch-action:pan-y}
