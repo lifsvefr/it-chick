@@ -351,6 +351,9 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .pc.no{border-color:var(--bad);background:var(--badTint)}
 .stars{font-size:34px;letter-spacing:4px;color:var(--gold)}
 #gm .opt{touch-action:manipulation}
+/* lesson-question answers in the Arcade, centered too (the lessons themselves keep theirs left-aligned) */
+#gm .opt{position:relative;justify-content:center;align-items:center;text-align:center;padding-left:42px;padding-right:42px}
+#gm .opt .mk{position:absolute;left:12px;top:50%;transform:translateY(-50%);margin:0}
 @keyframes pulse{50%{transform:scale(1.12)}}
 @keyframes up{to{transform:translateY(-28px);opacity:0}}
 @keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
@@ -437,6 +440,80 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 /* the bosses beaten strip at the bottom of the hub */
 .shelf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--hCream);color:var(--hInk);border:3px dashed #8c5c3e;border-radius:10px;padding:10px 12px}
 .shelf>.small{font-weight:700}
+/* in play the page header already names the game and mode: on phones the bar keeps its buttons and drops the name, never cut off */
+@media (max-width:520px){.gbar.inplay .gt{visibility:hidden}}
+/* the retro skin's play screen (Dec 17 2026): always the night screen of the retro games, in a wooden cabinet, whatever
+   the display mode; answers are cream farm signs with a dark edge; a strip of grass along the bottom */
+.crt{--c-bg:#22140e;--c-panel:#2b1a12;--c-panel2:#3a261b;--c-ink:#fbf3e2;--c-soft:#d8c4a6;--c-line:#5a3f2e;--c-rose:#f09a70;--c-lup:#7cc4c2;--c-gold:#f2cf6b;--c-sage:#a3c79a;
+  --c-roseT:#3d2419;--c-lupT:#1b3332;--c-goldT:#3a2f17;--c-sageT:#23301f;--c-ok:#a9d494;--c-okT:#25331f;--c-bad:#f3a3a8;--c-badT:#3e2328;--c-scheme:dark;
+  --scr:#22140e;--scr2:#2b1a12;--scrLine:#5a3f2e;--scrDot:rgba(241,230,214,.16);--scrDot2:rgba(124,196,194,.12);--scan:rgba(255,255,255,.025);--vig:rgba(0,0,0,.4);
+  --gY:#f2cf6b;--gT:#7cc4c2;--gR:#f09a70;--gG:#a3c79a;--gP:#f3a3a8;--glowY:0 0 8px rgba(242,207,107,.5);--glowT:0 0 8px rgba(124,196,194,.5);
+  --cab:#a87650;border-color:#a87650;box-shadow:0 4px 0 #7f5536;padding-bottom:24px}
+.crt::after{content:"";position:absolute;left:0;right:0;bottom:0;height:12px;z-index:0;border-top:3px solid #3b2419;
+  background:repeating-linear-gradient(90deg,#8cc072 0 5px,#a9d18e 5px 9px,#7fb069 9px 12px,#a9d18e 12px 16px)}
+.crt .choice,.crt .opt,.crt .pc{background:#fbf5ea;color:#2e1d15;border:3px solid #3b2419;border-radius:6px;box-shadow:0 3px 0 #1a0f0a}
+.crt .choice .k,.crt .opt .k{color:#8a6a52}
+/* answer text centered on its sign (owner, Dec 17 2026): the key number keeps the left edge, the ✓ / ✗ the right */
+.choice{position:relative;justify-content:center;text-align:center;padding-left:30px;padding-right:30px}
+.choice .k{position:absolute;left:10px;top:50%;transform:translateY(-50%)}
+.choice.ok::after,.choice.no::after{position:absolute;right:10px;top:50%;transform:translateY(-50%);margin:0}
+
+.crt .choice.ok,.crt .opt.right{background:#dcefd0;border-color:#2f5f2a;color:#1f3d1b}
+.crt .choice.no,.crt .opt.wrong{background:#f6dde0;border-color:#8f2f3c;color:#5a1d26}
+.crt .choice.ok::after{color:#2f5f2a}.crt .choice.no::after{color:#8f2f3c}
+.crt .choice:disabled{opacity:1}
+@media (hover:hover){.crt .choice:hover:not(:disabled){border-color:#a24a28}}
+.crt .hud{border-color:#5a3f2e;color:#fbf3e2}
+/* ---------- the retro title screen for the Arcade's own games (Dec 17 2026, owner): like the five retro games' title menu.
+   A dark cabinet screen: the name in two-tone pixel letters, the game's picture on a farm sign, the fence with the chick and
+   Mugi, then START, the choices in use and OPTIONS. OPTIONS opens the game's own setup controls on a dark options screen. */
+.rt{position:relative;border:4px solid #a87650;border-radius:16px;background:#2b1a12;overflow:hidden;box-shadow:0 4px 0 #7f5536;color:#fbf3e2}
+.rt-scr{display:grid;justify-items:center;gap:12px;padding:18px 14px 16px;background-color:#22140e;background-image:radial-gradient(rgba(241,230,214,.16) 1px,transparent 1.5px);background-size:22px 22px}
+.rt-title{margin:0;text-align:center;font-family:var(--pixel);font-weight:700;line-height:1;letter-spacing:.04em;font-size:clamp(30px,10vw,48px);color:#fbf3e2;text-shadow:0 4px 0 #1a0f0a;text-transform:uppercase;overflow-wrap:normal}
+.rt-title span{display:block;white-space:nowrap}
+.rt-title .g{color:#ffd65c}
+.rt-sign{width:min(100%,300px);background:#fbf5ea;border:4px solid #3b2419;border-radius:6px;box-shadow:0 4px 0 #1a0f0a;padding:4px;--acc:#a24a28;--panel:#f3e9d8;--ink:#2e1d15;--gold:#7d6012;--rose:#a24a28}
+.rt-sign svg{display:block;width:100%;height:auto;aspect-ratio:120/70}
+.rt-sign svg .A{fill:var(--acc)} .rt-sign svg .P{fill:var(--panel)} .rt-sign svg .K{fill:var(--ink)} .rt-sign svg .G{fill:var(--gold)} .rt-sign svg .R{fill:var(--rose)}
+.rt-sign svg .S{fill:none;stroke:var(--acc);stroke-width:3;stroke-linecap:round;stroke-linejoin:round} .rt-sign svg .O{fill:var(--panel);stroke:var(--acc);stroke-width:2.5}
+.rt-farm{display:block;width:calc(100% + 28px);margin:0 -14px;height:40px;image-rendering:pixelated;background:#a9d18e;border-top:3px solid #3b2419}
+.rt-menu{display:grid;justify-items:center;gap:8px;width:100%}
+.rt-go{width:min(100%,280px);min-height:54px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--pixel);font-weight:700;font-size:22px;letter-spacing:.14em;cursor:pointer;
+  box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 #1a0f0a;text-transform:uppercase}
+.rt-go:active{transform:translateY(2px);box-shadow:inset 0 -4px 0 #ecaa3e,0 2px 0 #1a0f0a}
+.rt-now{margin:0;text-align:center;font-family:"VT323",monospace;font-size:23px;line-height:1.1;color:#efcd6e;text-shadow:0 2px 0 #1a0f0a}
+.rt-now span{display:block;white-space:nowrap}
+.rt-best{margin:0;font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.08em;color:#f3a3a8;text-transform:uppercase;text-align:center}
+.rt-best b{color:#ffd65c}
+.rt-opt{min-height:44px;padding:0 14px;border:2px solid #efcd6e;border-radius:8px;background:rgba(43,26,18,.6);color:#efcd6e;font-family:var(--pixel);font-weight:700;font-size:13px;letter-spacing:.08em;cursor:pointer;text-transform:uppercase}
+.rt-opts{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;gap:10px;padding:16px 14px;background:rgba(26,15,10,.97);color:#fbf3e2}
+.rt-opts[hidden]{display:none}
+.rt-opts h2{margin:0;text-align:center;font-family:var(--pixel);font-weight:700;font-size:20px;letter-spacing:.16em;color:#efcd6e;text-shadow:0 2px 0 #000}
+.rt-opts .rt-scroll{flex:1 1 auto;min-height:0;overflow:auto}
+.rt-opts .setup{background:transparent;border:0;padding:0;box-shadow:none;color:#fbf3e2}
+.rt-opts .setup .row{display:none}
+.rt-opts .setup .sg{border-color:#4a372c !important}
+.rt-opts .setup .sg>b,.rt-opts .setup .sg label b{font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.1em;color:#c9b08c;text-transform:uppercase}
+.rt-opts .segs button{min-height:44px;border:2px solid #6b4a36;border-radius:8px;background:#2b1a12;color:#fbf3e2;font-family:"VT323",monospace;font-size:22px;line-height:1;box-shadow:none}
+.rt-opts .segs button[aria-pressed="true"]{border-color:#efcd6e;background:#5a3f12;color:#ffe08a;box-shadow:inset 0 0 0 1px #efcd6e}
+.rt-opts .segs button[aria-pressed="true"]::before{content:"▶ ";font-size:.8em}
+.rt-opts .segs button:disabled{opacity:.45}
+.rt-opts .btn{background:#2b1a12;color:#fbf3e2;border:2px solid #6b4a36;font-family:"VT323",monospace;font-size:22px}
+.rt-opts .rg-hint,.rt-opts .small,.rt-opts p{color:#e6d7bf;font-family:"VT323",monospace;font-size:20px;line-height:1.15}
+.rt-opts .rt-done{align-self:center;width:min(100%,240px);min-height:50px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--pixel);font-weight:700;font-size:20px;letter-spacing:.14em;cursor:pointer;box-shadow:inset 0 -6px 0 #ecaa3e,0 4px 0 #000;text-transform:uppercase}
+.rt-list{width:100%;display:grid;gap:10px;color:#fbf3e2}
+.rt-list>p,.rt-list .small,.rt-list .muted{color:#e6d7bf !important;font-family:"VT323",monospace;font-size:20px;line-height:1.15;margin:0}
+.rt-list .card,.rt-list .setup{background:transparent;border:0;box-shadow:none;padding:0;color:#fbf3e2}
+.rt-list .sg>b{font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.1em;color:#c9b08c;text-transform:uppercase}
+.rt-list .btn,.rt-list details.bgroup>summary{background:#fbf5ea;color:#2e1d15;border:3px solid #3b2419;border-radius:6px;box-shadow:0 3px 0 #1a0f0a;min-height:48px}
+.rt-list details.bgroup{background:transparent;border:0;margin:0}
+.rt-list details.bgroup>summary .small{color:#6b5444 !important;font-family:inherit;font-size:.85em}
+.rt-list .bosspick{background:#2b1a12;color:#fbf3e2;border:2px solid #6b4a36;border-radius:8px}
+.rt-list .bosspick .small{color:#d8c4a6 !important;font-family:inherit;font-size:.85em}
+.rt-list .bosspick.won{border-color:#efcd6e}
+.rt-list label.chk{color:#fbf3e2}
+.rt button:focus-visible{outline:3px solid #7cc4c2;outline-offset:2px}
+.rt.optsOpen{min-height:520px}
 </style>
 </head>
 <body>
@@ -1139,6 +1216,7 @@ function setupL(g){
     '<div class="card stack setup">'+roundUI(g)+'<div class="sg"><b>Questions from</b><div><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div></div>'+
     '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
   bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
+  retroSetup(g);
 }
 
 /* ---------- a gentle stop: after about 10 minutes of play in a row, a small card suggests a break (it never blocks) ---------- */
@@ -1172,7 +1250,7 @@ function launch(g, again){
   snaps = {};
   setTitle(LNAME[g] + modeTag(g));
   var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
-  app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true)+'<div class="crt" id="scr">'+
+  app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true).replace('class="gbar"', 'class="gbar inplay"')+'<div class="crt" id="scr">'+
     (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key))+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
     '<div id="gm"><p class="ready">Get ready!</p></div></div></div>';
   var run = function(){ if (!cur.alive) return;
@@ -1191,7 +1269,7 @@ function launch(g, again){
   if (howSeen(g)) go(); else howDlg(g, true, go);
 }
 function finish(g){ playOff(); cur.alive = false; cur.s = "done"; replace({s:"done", g:g}); cur.hs = history.state; keyFn = null; AFX.musicStop(); window.scrollTo(0, 0); }
-function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · Results", null); }
+function resultsBar(g){ return gbar(LNAME[g]+modeTag(g)+" · Results", null).replace('class="gbar"', 'class="gbar inplay"'); }
 /* the results screen for every scored game: grade, score, NEW HIGH SCORE!, name entry, top 5 with Mugi ranked in it (AFX.boardRows) */
 function results(o){
   var st = ICA.load(), g = o.key, key = o.board || boardKey(g), low = AFX.LOWER[key], prev = AFX.top(st, key);
@@ -1442,6 +1520,7 @@ function setup(g){
   ICA.$$("[data-dir]").forEach(function(t){ t.onclick = function(){ j.dir = t.getAttribute("data-dir"); ICA.save(); ICA.$$("[data-dir]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
   bindRound(g); var st = document.getElementById("start"); st.focus();
   st.onclick = function(){ var p = JG.pool(G.kind, j.level, j); if (p.length < 4){ ICA.toast("Not enough cards at this level yet."); return; } launch(g); };
+  retroSetup(g);
 }
 function choiceHTML(q){
   return '<div class="choices" role="group" aria-label="Answers">'+q.opts.map(function(o, i){ return '<button type="button" class="choice'+(q.dir === "rk" ? " kj" : "")+'" data-o="'+i+'"><span class="k" aria-hidden="true">'+(i+1)+'</span><span'+(q.ja ? ' lang="ja"' : '')+'>'+esc(o.t)+'</span></button>'; }).join("")+'</div>';
@@ -1642,6 +1721,69 @@ function withData2(kind, cb){
   document.head.appendChild(sc);
 }
 function lv2(g){ var j = jp(); j.lv2 = j.lv2 || {}; return j.lv2[g] || G2[g].def; }
+/* ---------- the retro title screen (Dec 17 2026): retroSetup(g) turns a game's setup page (.gc picture + .card.setup with
+   its choices and #start) into the title menu: the choices stay the same elements, with the same handlers, moved onto the
+   Options screen; START presses the game's own Start. Short choices share a line; a course or unit list gets its own. */
+function rtSummary(card){
+  var short = [], long = [];
+  ICA.$$(".sg", card).forEach(function(sg){
+    var on = sg.querySelector('[aria-pressed="true"]'), tc = sg.querySelector(".tcount"), ck = sg.querySelector('input[type=checkbox]');
+    if (on) short.push(on.textContent.replace(/^▶\s*/, "").trim());
+    else if (tc) long.push("Units: " + tc.textContent.trim());
+  });
+  return '<span>' + short.map(esc).join(" · ") + '</span>' + long.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("");
+}
+/* Boss Battle and Course Mix pick a unit or a course from a list: the same cabinet (title, picture, fence), with the
+   list as the menu on the dark screen */
+function retroList(g){
+  var stack = app.querySelector(".stack"), bar = stack && stack.querySelector(".gbar"); if (!bar) return;
+  var name = String(LNAME[g] || "").split(" · ")[0], words = name.split(" "), cut = Math.ceil(words.length / 2);
+  var rt = document.createElement("section"); rt.className = "rt rt-l"; rt.setAttribute("aria-label", name);
+  rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
+    '<div class="rt-sign" aria-hidden="true">' + art(g) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas><div class="rt-list"></div></div>';
+  var list = rt.querySelector(".rt-list"), kids = [].slice.call(stack.children).filter(function(c){ return c !== bar && !c.classList.contains("brk"); });
+  bar.parentNode.insertBefore(rt, bar.nextSibling);
+  bar.classList.add("inplay");
+  kids.forEach(function(c){ list.appendChild(c); });
+  rtFarm(rt.querySelector(".rt-farm"));
+  window.scrollTo(0, 0);
+}
+function retroSetup(g){
+  var gc = app.querySelector(".gc"), card = app.querySelector(".card.setup"), st = document.getElementById("start");
+  if (!card || !st) return;
+  var name = String(LNAME[g] || "").split(" · ")[0], words = name.split(" "), cut = Math.ceil(words.length / 2);
+  var key = (g === "cards" || g === "beat") ? null : boardKey(g), best = key ? AFX.top(ICA.load(), key) : null;
+  var rt = document.createElement("section"); rt.className = "rt"; rt.setAttribute("aria-label", name);
+  rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
+    '<div class="rt-sign" aria-hidden="true">' + art(g) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas>' +
+    '<div class="rt-menu">' + (key ? '<p class="rt-best">Mugi’s best <b>' + AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key)) + '</b>' + (best != null ? ' · Your best <b>' + AFX.fmtHTML(key, best) + '</b>' : '') + '</p>' : '') +
+    '<button type="button" class="rt-go">Start<span aria-hidden="true"> ▶</span></button><p class="rt-now" id="rtnow"></p>' +
+    '<button type="button" class="rt-opt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div></div>' +
+    '<div class="rt-opts" hidden role="dialog" aria-modal="false" aria-labelledby="rtoh"><h2 id="rtoh">OPTIONS</h2><div class="rt-scroll"></div><button type="button" class="rt-done">Done</button></div>';
+  card.parentNode.insertBefore(rt, card);
+  var gb = app.querySelector(".gbar"); if (gb) gb.classList.add("inplay");
+  rt.querySelector(".rt-scroll").appendChild(card);
+  if (gc) gc.remove();
+  var opts = rt.querySelector(".rt-opts"), now = rt.querySelector("#rtnow");
+  function sum(){ now.innerHTML = rtSummary(card); }
+  sum();
+  card.addEventListener("click", function(){ setTimeout(sum, 0); });
+  card.addEventListener("change", function(){ setTimeout(sum, 0); });
+  rt.querySelector(".rt-go").onclick = function(){ st.click(); };
+  rt.querySelector(".rt-opt").onclick = function(){ opts.hidden = false; rt.classList.add("optsOpen"); var f = card.querySelector('[aria-pressed="true"], button, input'); (f || rt.querySelector(".rt-done")).focus({preventScroll: true}); };
+  rt.querySelector(".rt-done").onclick = function(){ opts.hidden = true; rt.classList.remove("optsOpen"); sum(); rt.querySelector(".rt-opt").focus({preventScroll: true}); };
+  opts.addEventListener("keydown", function(e){ if (e.key === "Escape"){ e.preventDefault(); rt.querySelector(".rt-done").click(); } });
+  rt.querySelector(".rt-go").focus({preventScroll: true});
+  rtFarm(rt.querySelector(".rt-farm"));
+}
+/* the fence on grass, with the chick (in the hat from the Prize Counter, if one is worn) and Mugi by the posts */
+function rtFarm(c){
+  var CP = window.ChickPix; if (!CP || !c) return;
+  try {
+    drawFence(CP, c); var x = c.getContext("2d"), SP = CP.sprites();
+    if (SP.chick) worn(x, SP.chick, c.width - 30, 0);
+  } catch(e){}
+}
 function setup2(g){
   stopGame(); var G = G2[g], j = jp(); setTitle(G.name); cur = {s:"setup", g:g, hs:history.state};
   app.innerHTML = '<div class="stack">'+gbar(G.name, false)+brkCard()+
@@ -1655,6 +1797,7 @@ function setup2(g){
   ICA.$$("[data-sp2]").forEach(function(t){ t.onclick = function(){ j.sp2 = j.sp2 || {}; j.sp2[g] = parseFloat(t.getAttribute("data-sp2")); ICA.save(); ICA.$$("[data-sp2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
   ICA.$$("[data-md2]").forEach(function(t){ t.onclick = function(){ j.md2 = j.md2 || {}; j.md2[g] = t.getAttribute("data-md2"); ICA.save(); ICA.$$("[data-md2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
   bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
+  retroSetup(g);
 }
 function end2(g, score, sub, right, seen, review){
   stopTimer(); finish(g);
@@ -1844,6 +1987,7 @@ function bossPick(){
       return '<details class="bgroup"'+(open ? ' open' : '')+'><summary><span><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name || tid)+'</span><span class="small muted">'+won+' of '+tu.length+' beaten</span></summary><div class="bosses">'+
         tu.map(function(u){ var w = bg[u.id];
           return '<button type="button" class="bosspick'+(w ? " won" : "")+'" data-boss="'+u.id+'">'+bossSVG(u, w ? "hit" : "")+'<span><b>'+esc(bossOf(u).name)+'</b><span class="small">Unit '+u.n+' · '+esc(u.title)+'</span>'+(w ? '<span class="small"><span aria-hidden="true">🏅 </span>Beaten</span>' : studied(u) ? '<span class="small"><span aria-hidden="true">📖 </span>Studied</span>' : '')+'</span></button>'; }).join("")+'</div></details>'; }).join("")+'</div>';
+  retroList("boss");
 }
 function boss(gm, uid){
   var u = ICA.unitById[uid], qs = ICA.shuffle(ICA.bank.filter(function(q){ return q.unit === uid; })), i = 0, hp = 100, lives = 3, streak = 0, dealt = 0, right = 0, seen = 0, missed = [], name = bossOf(u).name;
@@ -1879,6 +2023,7 @@ function mixPick(){
       return '<button type="button" class="btn" data-mixt="'+id+'" style="justify-content:flex-start"><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name)+'</button>'; }).join("")+'</div></div>'+
     '<div class="sg"><label class="chk"><input type="checkbox" id="mixst"'+(a.mixStudied ? " checked" : "")+'> Only units I’ve studied (when there are at least two)</label></div></div></div>';
   document.getElementById("mixst").onchange = function(e){ a.mixStudied = e.target.checked; ICA.save(); };
+  retroList("mix");
 }
 function mixPool(tid){
   var st = ICA.load(), ls = st.lessons || {}, us = unitsWithQs().filter(function(u){ return u.track === tid; });

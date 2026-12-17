@@ -406,8 +406,8 @@ var TUNE = {
 };
 var W = 160, H = 240, T = 8, MX = 4, MY = 68, HUD = 10, QY = 10, QH = 36, SAY = 46, SBY = 204, SH = 22, BAR = 226;
 var SIGNS = [{x: 2, y: SAY, w: 77}, {x: 81, y: SAY, w: 77}, {x: 2, y: SBY, w: 77}, {x: 81, y: SBY, w: 77}];
-var MODES = [["normal", "Normal", "No time limit. The field waits until you tap GO. The cats are slow and never block a coop. If a cat catches you, it just bumps you back to the middle."],
-  ["timeattack", "Time Attack", "You have 150 seconds for 10 questions. After a short reading time (shown by a bar), the field starts by itself. You have 3 eggs: a wrong coop costs an egg, and a cat costs 5 seconds. Any time left gives bonus points."],
+var MODES = [["normal", "Normal", "No time limit. The cats wait until you tap GO. The cats are slow and never block a coop. If a cat catches you, it just bumps you back to the middle."],
+  ["timeattack", "Time Attack", "You have 150 seconds for 10 questions. After a short reading time (shown by a bar), the cats start moving. You have 3 eggs: a wrong coop costs an egg, and a cat costs 5 seconds. Any time left gives bonus points."],
   ["endless", "Endless", "Questions keep coming and the cats speed up. You have 3 eggs: a wrong coop or a cat costs one. Every 5 right answers in a row win you an egg (up to 5)."]];
 var BOARD = {normal: "coop.normal", timeattack: "coop.timeattack", endless: "coop.endless"};
 var PLAY_BOARD = "coopplay.normal";   /* Just for fun has one mode and its own board */
@@ -1369,7 +1369,7 @@ function strip(){ g.fillStyle = P.ink; g.fillRect(0, QY, W, QH); g.fillStyle = "
     return; }
   if (G.sub === "read" || G.sub === "ready" || G.sub === "stage"){
     R.text(g, G.sub === "read" ? "READ IT…" : G.M ? CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.stage) % 3].name : "COOP CORNERS", W / 2, QY + 7, P.gold, {align: "center", scale: G.sub === "read" ? 2 : 1, shadow: P.ink});
-    if (G.sub === "read") txt(G.mode === "normal" ? "THE FIELD WAITS FOR YOU" : "IT STARTS BY ITSELF!", W / 2, QY + 25, G.mode === "normal" ? P.stone3 : P.orange, {align: "center"});
+    if (G.sub === "read") txt(G.mode === "normal" ? "NO RUSH: TAP GO!" : "STARTS SOON!", W / 2, QY + 25, G.mode === "normal" ? P.stone3 : P.orange, {align: "center"});
     else if (SP.chick) worn(SP.chick, W / 2 - 10, QY + 15, 20);
   } }
 /* a wooden fence (Just for fun has no answer signs) */
@@ -1407,7 +1407,7 @@ function bottomBar(){
   if (G.power > 0 && G.sub === "chase"){ var nl = "CATS NAPPING", nx0 = 36 + R.measure(nl, 1) + 4, nw = W - 4 - nx0, w = Math.round(nw * Math.min(1, G.power / napSecs()));
     txt(nl, 36, BAR + 4, P.pink); g.fillStyle = P.dot; g.fillRect(nx0, BAR + 6, nw, 3); g.fillStyle = P.pink; g.fillRect(nx0, BAR + 6, w, 3); }
   else if (G.play) txt(G.sub === "chase" ? (Math.floor(G.chaseT / 4) % 2 ? "HIDE IN A COOP!" : "PECK EVERY SEED!") : "JUST FOR FUN", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
-  else if (G.sub === "read") txt(G.mode === "normal" ? "TAKE YOUR TIME" : "READ FAST!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
+  else if (G.sub === "read"){}   /* while you read, the bar and one line above say enough (no READ FAST! here) */
   else if (G.sub === "chase") txt(G.k === 0 && G.mode === "normal" ? (R.coarse() ? "SWIPE OR USE THE PAD" : "USE THE ARROW KEYS") : "FIND YOUR COOP!", W / 2 + 10, BAR + 4, P.stone3, {align: "center"});
   else if (G.M) txt((G.play ? layoutOf(G.sub === "stage" ? G.pendingStage : G.field) : CORE.LAYOUTS[(G.sub === "stage" ? G.pendingStage : G.M.k) % 3]).name, W / 2 + 10, BAR + 4, P.stone2, {align: "center"});
 }
@@ -1491,7 +1491,7 @@ function showRead(){
   var hdr = (G.plan ? "QUESTION " + (G.k + 1) + " OF " + nQ() : "QUESTION " + (G.k + 1)) + " · " + esc(qCourse(c.q).toUpperCase());
   card.className = "cc-card read"; card.hidden = false; midCard(card, 3, T * 17 - 6);
   card.innerHTML = '<p class="ch">' + hdr + '</p><div class="cq"><div class="qi">' + md(c.q.q) + '</div></div>' +
-    '<p class="cs">' + (G.mode === "normal" ? 'The answers are on the signs. The field waits: tap GO! when you’re ready.' : 'The answers are on the signs. The field starts when the bar runs out.') + '</p>' +
+    '<p class="cs">' + (G.mode === "normal" ? 'The answers are on the signs. The cats wait: tap GO! when you’re ready.' : 'The answers are on the signs. The cats start moving when the bar runs out.') + '</p>' +
     (G.mode === "normal" ? '' : '<div class="cbar" aria-hidden="true"><i></i></div>') + '<button type="button" class="cgo" id="go">GO! <span aria-hidden="true">▶</span></button>';
   refit(); updateBar();
   var b = card.querySelector("#go"); if (b && !R.coarse()) b.focus({preventScroll: true});
@@ -1537,7 +1537,7 @@ function rulesHTML(){
     '<li><b>Safe coops:</b> Go into any corner coop to hide. The cats will give up and walk home. ' + (R.coarse() ? 'Swipe or use the pad' : 'Press any arrow key') + ' to hop back onto the path, or wait ' + TUNE.hideSecs + ' seconds.</li>' +
     '<li><b>Yarn balls:</b> Grab a yarn ball to make the cats nap for a few seconds. Run into them for bonus points! Yarn balls come back after a while.</li>' +
     '<li><b>Bonus hens:</b> From Field ' + (TUNE.hen.from + 1) + ' on, a hen sometimes comes out, and a cat chases her. Catch her to get an extra egg (up to ' + TUNE.maxLives + ')! If you already have ' + TUNE.maxLives + ', you get ' + TUNE.hen.egg + ' points instead.</li></ul>';
-  return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> <span aria-hidden="true">▲</span> top left, <b>B</b> <span aria-hidden="true">●</span> top right, <b>C</b> <span aria-hidden="true">■</span> bottom left, <b>D</b> <span aria-hidden="true">◆</span> bottom right. Walk into the coop with your answer to choose it. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
+  return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the cats wait until you press GO.' : 'the cats start moving when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> <span aria-hidden="true">▲</span> top left, <b>B</b> <span aria-hidden="true">●</span> top right, <b>C</b> <span aria-hidden="true">■</span> bottom left, <b>D</b> <span aria-hidden="true">◆</span> bottom right. Walk into the coop with your answer to choose it. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
     (modeOf() === "normal" ? 'In Normal, a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs an egg; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs an egg.') + '</p>';
 }
 /* Just for fun, the farm rules now on (from field 15), for the pause menu and the screen reader */
@@ -1681,7 +1681,7 @@ function results(){
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
   var line = grade === "S" ? "Every coop right! The cats never stood a chance." + (first ? " First score saved, too." : isBest ? " And a new best!" : "") :
     first ? "First score saved! Play again to beat it." : isBest ? "New best! That chick knows her corners." :
-    grade === "A" ? "Sharp! Just a mistake or two. The notes below explain them." : grade === "B" ? "Nice run. Read the notes, then go again!" : "Good practice. Read slowly: the field waits for you in Normal.";
+    grade === "A" ? "Sharp! Just a mistake or two. The notes below explain them." : grade === "B" ? "Nice run. Read the notes, then go again!" : "Good practice. Read slowly: the cats wait for you in Normal.";
   /* what you learned: the misses first, then right answers, one per lesson, three at most */
   var pick = [], seen = {};
   G.log.filter(function(e){ return !e.ok; }).concat(G.log.filter(function(e){ return e.ok; })).forEach(function(e){ if (pick.length < 3 && !seen[e.q.lesson]){ seen[e.q.lesson] = 1; pick.push(e); } });
