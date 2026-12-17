@@ -46,7 +46,148 @@ function deckOf(lv){ return ((root.JPD && root.JPD.particles) || []).filter(func
 function sprites(){
   var CP = root.ChickPix; if (!CP) return; var s = CP.sprites();
   SP.chick = s.chick; SP.step = s.step; SP.happy = s.happy; SP.bonk = s.bonk; SP.wings = s.wings; SP.mugi = s.mugi;
+  if (!SP.mw){ SP.mw = {}; var pal = {}; for (var k in CP.C) pal[k] = CP.C[k]; pal.C = CP.C.Cr; pal.B = "#86b9e0"; pal.b = "#cfe7f7";
+    Object.keys(MUGI_WAND).forEach(function(f){ var rows = MUGI_WAND[f], c = document.createElement("canvas"); c.width = 28; c.height = 32; var x = c.getContext("2d");
+      rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var col = r[i] === "." ? null : pal[r[i]]; if (col){ x.fillStyle = col; x.fillRect(i, j, 1, 1); } } }); SP.mw[f] = c; }); }
 }
+/* Mugi with her bubble wand (28 x 32): the real Mugi sprite plus an arm and a wand. Art by the owner with Gemini; cheer eyes and blow blush evened out.
+   B / b here are soap-film blues (not ChickPix's bag browns). */
+var MUGI_WAND = {
+  idle: [
+".......KKKKKK...............",
+".....KKHHHHHHKK.............",
+"....KHHhhHHHHHHK............",
+"...KHHhHHHHHHHHHK...........",
+"...KHHHHHHHHHHHHK...........",
+"..KHHHHHHHHHHHHHHK..........",
+"..KHHHSHHHHSSHHHHK..........",
+"..KHHSSSSSSSSSSHHK..........",
+"..KHSFFFSSSSFFFSHK..........",
+"..KHFSESFFFFSESFHK..........",
+"..KHFSESFSSFSESFHK..........",
+"..KHSFFFSSSSFFFSHK..........",
+"..KHHPSSSssSSSPHHK..........",
+"..KHHHSSSSSSSSHHHK..........",
+".KHHHHKSSSSSSKHHHHK.........",
+".KHHHKCCWCCWCCKHHHK.........",
+"..KHKCCVVVVVVCCKHK..........",
+"...KCCVVvVVvVVCCKK..........",
+"...KCCVVVVVVVVCCCK..........",
+"...KSCVVVVVVVVCSCK..KKKK....",
+"....KcVVVVVVVVcKSK.KWBbPK...",
+"....KTTTTTTTTTTKKSKKbBBbK...",
+"....KTTTTTTTTTTK.KYYKKKK....",
+"....KTTTTtTTTTTK..KKyK......",
+"...KTTTTTtTTTTTTK...KK......",
+"...KTTTTKtKTTTTTK...........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KKKKKKK.KKKKKKKK..........",
+"....KMMK...KMMK.............",
+"...KLLLLK.KLLLLK............",
+"...KKKKKK.KKKKKK............"],
+  raise: [
+".......KKKKKK...............",
+".....KKHHHHHHKK.............",
+"....KHHhhHHHHHHK............",
+"...KHHhHHHHHHHHHK...........",
+"...KHHHHHHHHHHHHK...........",
+"..KHHHHHHHHHHHHHHK..........",
+"..KHHHSHHHHSSHHHHK..........",
+"..KHHSSSSSSSSSSHHK..........",
+"..KHSFFFSSSSFFFSHK...KKKK...",
+"..KHFSESFFFFSESFHK..KWWbPK..",
+"..KHFSESFSSFSESFHK..KWBbBK..",
+"..KHSFFFSSSSFFFSHK..KbBBbK..",
+"..KHHPSSSssSSSPHHK...KKKK...",
+"..KHHHSSSSSSSSHHHK...KYyK...",
+".KHHHHKSSSSSSKHHHHK..KYyK...",
+".KHHHKCCWCCWCCKHHHK.KSSK....",
+"..KHKCCVVVVVVCCKHK.KCCSK....",
+"...KCCVVvVVvVVCCKKKCCK......",
+"...KCCVVVVVVVVCCCCCCK.......",
+"...KSCVVVVVVVVcKKKK.........",
+"....KcVVVVVVVVcK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTtTTTTTK............",
+"...KTTTTTtTTTTTTK...........",
+"...KTTTTKtKTTTTTK...........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KKKKKKK.KKKKKKKK..........",
+"....KMMK...KMMK.............",
+"...KLLLLK.KLLLLK............",
+"...KKKKKK.KKKKKK............"],
+  blow: [
+".......KKKKKK...............",
+".....KKHHHHHHKK.............",
+"....KHHhhHHHHHHK............",
+"...KHHhHHHHHHHHHK...........",
+"...KHHHHHHHHHHHHK...........",
+"..KHHHHHHHHHHHHHHK..........",
+"..KHHHSHHHHSSHHHHK..........",
+"..KHHSSSSSSSSSSHHK....W.....",
+"..KHSFFFSSSSFFFSHK...KKKK...",
+"..KHFSESFFFFSESFHK..KWWbPK..",
+"..KHFSESFSSFSESFHK..KWbbWK..",
+"..KHSFFFSSSSFFFSHK..KbPBbK..",
+"..KHHPPSSKKSSPPHHK...KKKK...",
+"..KHHHSSSPPSSSHHHK....KYyK..",
+".KHHHHKSSSSSSKHHHHK...KYyK..",
+".KHHHKCCWCCWCCKHHHK..KSSK...",
+"..KHKCCVVVVVVCCKHK..KCCSK...",
+"...KCCVVvVVvVVCCKK.KCCK.....",
+"...KCCVVVVVVVVCCCCKCK.......",
+"...KSCVVVVVVVVcKKKK.........",
+"....KcVVVVVVVVcK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTtTTTTTK............",
+"...KTTTTTtTTTTTTK...........",
+"...KTTTTKtKTTTTTK...........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KKKKKKK.KKKKKKKK..........",
+"....KMMK...KMMK.............",
+"...KLLLLK.KLLLLK............",
+"...KKKKKK.KKKKKK............"],
+  cheer: [
+".......KKKKKK...............",
+".....KKHHHHHHKK........W....",
+"....KHHhhHHHHHHK.....KKKK...",
+"...KHHhHHHHHHHHHK...KWWbPK..",
+"...KHHHHHHHHHHHHK...KWbbBK..",
+"..KHHHHHHHHHHHHHHK..KbBBbK..",
+"..KHHHSHHHHSSHHHHK...KKKK...",
+"..KHHSSSSSSSSSSHHK...KYyK...",
+"..KHSFFFSSSSFFFSHK...KYyK...",
+"..KHFSESFFFFSESFHK..KSSK....",
+"..KHFESEFSSFESEFHK..KSSK....",
+"..KHSFFFSSSSFFFSHK.KCCK.....",
+"..KHHPPSSssSSPPHHK.KCCK.....",
+"..KHHHSSSSSSSSHHHK.KCCK.....",
+".KHHHHKSSSSSSKHHHHKKCK......",
+".KHHHKCCWCCWCCKHHHKCK.......",
+"..KHKCCVVVVVVCCKHKK.........",
+"...KCCVVvVVvVVCCK...........",
+"...KCCVVVVVVVVCCK...........",
+"...KSCVVVVVVVVCSK...........",
+"....KcVVVVVVVVcK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTTTTTTTK............",
+"....KTTTTtTTTTTK............",
+"...KTTTTTtTTTTTTK...........",
+"...KTTTTKtKTTTTTK...........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KTTTTTK.KTTTTTTK..........",
+"..KKKKKKK.KKKKKKKK..........",
+"....KMMK...KMMK.............",
+"...KLLLLK.KLLLLK............",
+"...KKKKKK.KKKKKK............"]
+};
+/* the middle of the wand's ring in each frame (sprite pixels): the bubbles come out here */
+var RING = {idle: [22.5, 20.5], raise: [22.5, 10], blow: [22.5, 10], cheer: [22.5, 4]};
 function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y); else g.drawImage(spr, x, y); }
 
 var PARTS = [], POPS = [];
@@ -215,7 +356,7 @@ function draw(now){
   var shx = G && G.shake > 0 && !RM ? Math.round(Math.sin(t * 60) * 2) : 0;
   g.save(); g.translate(shx, 0);
   sign(); hud();
-  if (G){ bubbles(t); shotDraw(); flyDraw(); mugi(t); chick(t); }
+  if (G){ mugi(t); bubbles(t); shotDraw(); flyDraw(); chick(t); }
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
@@ -293,22 +434,17 @@ function flyDraw(){
   for (var k = 0; k < 6; k++){ var ff = Math.max(0, e - k * .05), x = G.fly.x0 + (to[0] - G.fly.x0) * ff, y = G.fly.y0 + (to[1] - G.fly.y0) * ff - Math.sin(ff * Math.PI) * 14;
     g.fillStyle = k ? "rgba(255,230,140," + (.7 - k * .1) + ")" : "#fff6d6"; g.fillRect(Math.round(x) - (k ? 0 : 1), Math.round(y) - (k ? 0 : 1), k ? 2 : 3, k ? 2 : 3); }
 }
-/* Mugi on the left with her bubble wand: she lifts it and puffs when new bubbles come, cheers on a right answer */
-function mugi(t){
-  if (!SP.mugi) return;
-  var puff = G && G.sub === "puff" && G.t < .6, cheer = G && G.cheer > 0;
-  var y = GY - 26 - (cheer && !RM ? Math.abs(Math.sin(G.cheer * 9)) * 2 : 0);
-  g.drawImage(SP.mugi, 6, y, 20, 32);
-  wand(26, y + 16, puff ? 1 : 0, t);
+/* Mugi on the left with her bubble wand: she lifts it and blows when new bubbles come, cheers on a right answer */
+function mugiAt(f, x, y){
+  var R2 = RING[f]; WAND.x = x + R2[0]; WAND.y = y + R2[1];
+  if (SP.mw && SP.mw[f]) g.drawImage(SP.mw[f], x, y); else if (SP.mugi) g.drawImage(SP.mugi, x, y, 20, 32);
 }
-function wand(hx, hy, up, t){
-  /* a stick from her hand, a ring on top; lifted while she puffs */
-  var tx = hx + 5, ty = hy - (up ? 10 : 7);
-  g.fillStyle = "#3b2419"; for (var k = 0; k <= 5; k++) g.fillRect(Math.round(hx + (tx - hx) * k / 5), Math.round(hy + (ty - hy) * k / 5), 1, 1);
-  g.fillStyle = "#f3a3a8"; g.fillRect(tx - 2, ty - 5, 5, 1); g.fillRect(tx - 2, ty - 1, 5, 1); g.fillRect(tx - 3, ty - 4, 1, 3); g.fillRect(tx + 3, ty - 4, 1, 3);
-  g.fillStyle = "rgba(207,231,247,.8)"; g.fillRect(tx - 2, ty - 4, 5, 3);
-  WAND.x = tx; WAND.y = ty - 3;
-  if (up && !RM && Math.floor(t * 12) % 2){ g.fillStyle = "#ffffff"; g.fillRect(tx + 4, ty - 7, 2, 2); }
+function mugi(t){
+  var f = "idle";
+  if (G && G.sub === "puff") f = G.t < .12 ? "raise" : "blow";
+  else if (G && G.cheer > 0) f = "cheer";
+  var y = GY - 26 - (f === "cheer" && !RM ? 2 : 0);
+  mugiAt(f, 4, y);
 }
 function chick(t){
   var spr = SP.chick;
@@ -340,8 +476,10 @@ function drawTitle(t){
   g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
   R.text(g, "PARTICLE", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
   R.text(g, "POP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
-  /* every few seconds the chick fires at を and it pops, then Mugi puffs a new one */
+  /* every few seconds the chick fires at を and it pops (Mugi cheers), then Mugi blows a new one */
   var cyc = RM ? 0 : t % 4, gone = cyc > 1.55 && cyc < 2.9; title.gone = gone;
+  var mf = cyc >= 2.8 && cyc < 2.9 ? "raise" : cyc >= 2.9 && cyc < 3.4 ? "blow" : gone && cyc < 2.4 ? "cheer" : "idle";
+  mugiAt(mf, 4, GY - 26 - (mf === "cheer" ? 2 : 0));
   TB.forEach(function(b, i){
     if (i === 2 && gone) return;
     var f = i === 2 && cyc >= 2.9 && cyc < 3.4 ? (cyc - 2.9) / .5 : 1, e = 1 - Math.pow(1 - f, 3);
@@ -351,7 +489,6 @@ function drawTitle(t){
   if (!RM && cyc > 1.2 && cyc < 1.55){ var f2 = (cyc - 1.2) / .35; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + (62 - CX) * f2), Math.round(GY - 14 + (146 - GY + 14) * f2) - Math.round(Math.sin(f2 * Math.PI) * 8), 3, 3); }
   if (!RM && cyc > 1.55 && cyc < 1.6 && !title.burst){ title.burst = 1; burst(62, 146, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
-  if (SP.mugi){ g.drawImage(SP.mugi, 6, GY - 26, 20, 32); wand(26, GY - 10, cyc >= 2.8 && cyc < 3.4 ? 1 : 0, t); }
   var spr = gone && cyc < 2.4 ? (SP.happy || SP.chick) : cyc > 1.1 && cyc < 1.55 ? (SP.wings || SP.chick) : SP.chick, hop = !RM && cyc > 1.2 && cyc < 1.45 ? Math.sin((cyc - 1.2) / .25 * Math.PI) * 5 : 0;
   if (spr){ g.save(); g.translate(CX + 10, GY - 18 - Math.round(hop)); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); }
   titleLabels();
