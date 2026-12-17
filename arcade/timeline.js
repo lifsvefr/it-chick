@@ -715,10 +715,7 @@ function drawTitle(now){
   ht("Plant each event in its place in time!", W / 2, STRIP + 7, {f: "vt", sz: 8.4, col: P.cream, al: "center", mw: W - 8});
   /* TAP TO START and YOUR BEST share the line when both fit; when they don't, YOUR BEST shows while TAP TO START blinks off
      (with reduced motion TAP TO START stays, and YOUR BEST is in the panel under the screen) */
-  var bl = b != null ? "YOUR BEST " + AFX.num(b) : "", side = b != null && R.measure("TAP TO START", 1) + R.measure(plain(bl), 1) + 6 <= W - 8, on = RM || Math.floor(now / 600) % 2 === 0;
-  if (on) R.text(g, "TAP TO START", side ? 4 : W / 2, STRIP + 13, P.gold, {align: side ? "left" : "center", shadow: P.ink});
-  if (b != null && side) txt(bl, W - 4, STRIP + 13, P.pink, {align: "right"});
-  else if (b != null && !on) txt(bl, W / 2, STRIP + 13, P.pink, {align: "center"});
+  /* the start card (Retro.StartCard) on the bottom of the screen: mode, deck, your best and Start */
 }
 
 /* ---------- page ---------- */
@@ -742,13 +739,13 @@ function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">The path runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Read the event and its hint on the card, then plant its sign where it belongs. The years around your spot show between OLDER and NEWER.</p>' +
-    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap in the row area aims at that gap (DROP drops); taps on the card do nothing. A mouse click drops. */
 var nudgeAt = 0, downAt = null;
 function tapAt(i){
   R.unlock();
-  if (state === "title"){ start(); return; }
+  if (state === "title") return;   /* the start card's Start button starts a game */
   if (state === "demo"){ endDemo(); return; }
   if (state !== "play" || paused || !G) return;
   if ((G.sub === "stage" || G.sub === "ready") && G.t > .6){ G.t = 99; return; }
@@ -774,6 +771,7 @@ function sndBtns(){
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
 function deckHint(d){ if (d === "mixed") return "One row from each deck, Big picture first."; var D = CORE.DK[d]; return (d === "big" ? "From across the site" : "From the course" + (/ and /.test(D.course) ? "s " : " ") + D.course) + " · " + CORE.EV.filter(function(e){ return e.d === d; }).length + " events."; }
+var startCard = null;
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]), dk = deckOf();
   document.getElementById("pz").hidden = true;
@@ -786,6 +784,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Events come one at a time, with a hint but <b>no date</b>. The IT Chick carries each one as a signpost along a farm path that runs from <b>older</b> (bottom left) to <b>newer</b> (top right). Plant it where it belongs: before or after the signs already there? Fill a row to clear it. The events come from the site’s courses, from the first writing to the web.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
+  if (startCard) startCard.refresh();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -893,7 +892,14 @@ function mount(){
   /* DROP: pointerdown, so a thumb tap drops at once */
   dropBtn.addEventListener("pointerdown", function(e){ e.preventDefault(); R.unlock(); if (state === "demo"){ endDemo(); return; } if (state === "play" && !paused && G){ if (G.sub === "live") drop(); else tapAt({key: true, tap: true}); } });
   dropBtn.addEventListener("click", function(e){ if (e.detail === 0 && state === "play" && !paused) drop(); });
-  loop = R.Loop(step, function(t){ draw(t); present(); if ((state === "play" || state === "demo") && G) thumb.set(G.cur ? (laneX(G.lane) / W) : .5); }); loop.start();
+  startCard = R.StartCard(scr, cv, {
+    groups: function(){ return [
+      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }},
+      {label: "Deck", select: true, opts: [["mixed", "Mixed"]].concat(CORE.DECKS.map(function(D){ return [D.id, D.name]; })), cur: deckOf(), set: function(d){ cfg().deck = d; ICA.save(); panelTitle(); }}]; },
+    hint: function(){ return "Plant each event in its place in time! " + MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+    note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
+    start: function(){ start(); }});
+  loop = R.Loop(step, function(t){ draw(t); present(); startCard.frame(state === "title"); if ((state === "play" || state === "demo") && G) thumb.set(G.cur ? (laneX(G.lane) / W) : .5); }); loop.start();
   panelTitle(); sizeCrt();
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });

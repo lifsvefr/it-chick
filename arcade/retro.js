@@ -9,6 +9,7 @@
      Retro.Input    a thumb sliding in the lower control zone (relative), mouse, and keys (arrows or A/D, Space, P);
                     touches in the field above do nothing, so a stray tap can't launch, pause or quit
      Retro.Loop     one requestAnimationFrame loop with a fixed time step; it stops when the tab is hidden
+     Retro.StartCard the title screen's start card: how to play, the mode (and type or course) with buttons, Start
      Retro.session  the Arcade's play timer for the "take a break?" card (same sessionStorage key as arcade/index.html)
    Nothing here allocates per frame except the text cache, which only grows when a new string appears. */
 (function(root){
@@ -296,6 +297,69 @@ R.crtOpt = function(on){ return '<label><input type="checkbox" id="optcrt"' + (o
 R.clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
 /* a seeded random number generator, so a round can be rebuilt (tests) */
 R.rng = function(seed){ var s = (seed >>> 0) || 1; return function(){ s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; };
+
+/* Retro.StartCard (Dec 17 2026, owner): the title screen's own start card. It sits on the bottom of the game screen and
+   shows how to play in a line, the game type / mode / course chosen, with buttons to change them right there, and a big
+   Start button. Tapping the screen itself no longer starts a game, so nobody starts by accident or misses the modes.
+   o = {groups: fn -> [{label, opts: [[value, name]], cur, set(value), select: true for a long list}],
+        hint: fn -> plain text, note: fn -> plain text (e.g. "Your best: 3,100"), start: fn, label: "Start"}
+   The game calls card.frame(on) every frame (on = the title is showing), and card.refresh() when a choice changes. */
+R.StartCard = function(scr, cv, o){
+  var el = document.createElement("div"), shown = null, key = "";
+  el.className = "rg-start"; el.hidden = true; el.setAttribute("role", "group"); el.setAttribute("aria-label", "Start a game");
+  scr.appendChild(el);
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
+  function render(){
+    var gs = o.groups() || [], h = '';
+    gs.forEach(function(gr, gi){
+      var id = "rgs-" + gi;
+      h += '<div class="rg-srow"><span class="rg-slab" id="' + id + '">' + esc(gr.label) + '</span>';
+      if (gr.select){
+        h += '<select data-g="' + gi + '" aria-labelledby="' + id + '">' + gr.opts.map(function(x){ return '<option value="' + esc(x[0]) + '"' + (x[0] === gr.cur ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("") + '</select>';
+      } else {
+        h += '<span class="rg-segs" role="group" aria-labelledby="' + id + '">' + gr.opts.map(function(x){ return '<button type="button" data-g="' + gi + '" data-v="' + esc(x[0]) + '" aria-pressed="' + (x[0] === gr.cur) + '">' + esc(x[1]) + '</button>'; }).join("") + '</span>';
+      }
+      h += '</div>';
+    });
+    var hint = o.hint ? o.hint() : "";
+    if (hint) h += '<p class="rg-shint">' + esc(hint) + '</p>';
+    var note = o.note ? o.note() : "";
+    if (note) h += '<p class="rg-snote">' + esc(note) + '</p>';
+    h += '<button type="button" class="rg-sgo">' + esc((typeof o.label === "function" ? o.label() : o.label) || "Start") + '<span aria-hidden="true"> ▶</span></button>';
+    el.innerHTML = h;
+    el._gs = gs;
+  }
+  el.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if (!b) return;
+    if (b.classList.contains("rg-sgo")){ R.unlock(); o.start(); return; }
+    var gr = el._gs && el._gs[+b.getAttribute("data-g")]; if (!gr) return;
+    gr.set(b.getAttribute("data-v")); card.refresh();
+    var nb = el.querySelector('[data-g="' + b.getAttribute("data-g") + '"][data-v="' + b.getAttribute("data-v") + '"]'); if (nb) nb.focus();
+  });
+  el.addEventListener("change", function(e){
+    var s = e.target.closest("select"); if (!s) return; var gr = el._gs && el._gs[+s.getAttribute("data-g")]; if (!gr) return;
+    gr.set(s.value); card.refresh(); var ns = el.querySelector('select[data-g="' + s.getAttribute("data-g") + '"]'); if (ns) ns.focus();
+  });
+  /* the card's own taps and keys never reach the game screen underneath */
+  ["pointerdown", "touchstart", "mousedown"].forEach(function(ev){ el.addEventListener(ev, function(e){ e.stopPropagation(); }, {passive: true}); });
+  el.addEventListener("keydown", function(e){ e.stopPropagation(); });
+  var card = {
+    el: el,
+    refresh: function(){ if (shown) render(); },
+    frame: function(on){
+      on = !!on;
+      if (on !== shown){ shown = on; el.hidden = !on; if (on) render(); }
+      if (!on) return;
+      /* hug the bottom of the game screen, whatever size it is */
+      var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = Math.round(r.left - s.left) + "," + Math.round(r.bottom - s.top) + "," + Math.round(r.width);
+      if (k !== key){ key = k; var pad = Math.max(6, Math.round(r.width * .03)), wd = Math.min(r.width - 2 * pad, 440);
+        el.style.left = Math.round(r.left - s.left + (r.width - wd) / 2) + "px"; el.style.width = wd + "px";
+        el.style.top = "auto"; el.style.bottom = Math.round(s.bottom - r.bottom + pad) + "px"; el.style.maxHeight = Math.round(r.height * .62) + "px"; }
+    },
+    focus: function(){ var b = el.querySelector(".rg-sgo"); if (b) b.focus({preventScroll: true}); }
+  };
+  return card;
+};
 
 root.Retro = R;
 })(window);

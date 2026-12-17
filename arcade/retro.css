@@ -153,3 +153,23 @@ html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:st
 .rg-menu .rg-opts label{min-height:44px}
 .rg-menu .mrow{display:flex;gap:8px;flex-wrap:wrap}
 .rg-menu .mrow .btn{flex:1 1 140px;justify-content:center}
+
+/* the title screen's start card (Retro.StartCard) */
+.rg-start{position:absolute;z-index:2;box-sizing:border-box;display:grid;gap:8px;padding:10px 12px 12px;overflow:auto;
+  background:var(--rg-scr);color:var(--rg-ink);border:3px solid var(--rg-cab);border-radius:12px;box-shadow:0 4px 0 rgba(0,0,0,.45);
+  font-family:var(--font, "Atkinson Hyperlegible", system-ui, sans-serif);cursor:auto;touch-action:pan-y}
+.rg-start[hidden]{display:none}
+.rg-start .rg-srow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.rg-start .rg-slab{font-family:var(--px);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--rg-gY);min-width:0}
+.rg-start .rg-segs{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+.rg-start .rg-segs button{flex:1 1 auto;min-height:44px;padding:0 10px;border-radius:999px;border:2px solid var(--rg-cab);background:transparent;color:var(--rg-ink);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.rg-start .rg-segs button[aria-pressed="true"]{background:var(--rg-gY);border-color:var(--rg-gY);color:var(--rg-scr)}
+.rg-start select{flex:1 1 100%;min-height:44px;border-radius:10px;border:2px solid var(--rg-cab);background:var(--rg-scr2);color:var(--rg-ink);font:inherit;font-size:15px;padding:0 8px}
+.rg-start .rg-shint{margin:0;font-size:14px;line-height:1.35}
+.rg-start .rg-snote{margin:0;font-family:var(--px);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--rg-gR)}
+.rg-start .rg-sgo{min-height:50px;border:3px solid #2b1a12;border-radius:12px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:20px;letter-spacing:.06em;cursor:pointer;
+  box-shadow:inset 0 -5px 0 #ecaa3e,0 3px 0 #1a0f0a}
+.rg-start .rg-sgo:active{transform:translateY(2px)}
+.rg-start button:focus-visible,.rg-start select:focus-visible{outline:3px solid var(--rg-gT);outline-offset:2px}
+/* long game names fit the bar on phones */
+@media (max-width:460px){.rg-bar .gt{letter-spacing:.02em;font-size:.72em}}

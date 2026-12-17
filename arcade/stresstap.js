@@ -241,7 +241,7 @@ function barKey(){
   if (G.sub === "result") return "result";
   return "";
 }
-var barWas = null;
+var barWas = null, startCard = null;
 function syncBar(){
   var bar = document.getElementById("stbar"); if (!bar) return;
   var k = barKey();
@@ -578,8 +578,7 @@ function drawTitle(now){
   if (b >= .9 && b < 2) R.text(g, "phoTOGrapher", W / 2, 96, P.gold, {align: "center", scale: meas("phoTOGrapher", 2) <= W - 6 ? 2 : 1, shadow: P.ink});
   else R.text(g, "photographer", W / 2, 96, P.cream, {align: "center", scale: 2, shadow: P.ink});
   if (SP.mugi) g.drawImage(SP.mugi, 8, 190);
-  var best = AFX.top(store(), BOARD[modeOf()]); if (best != null) txt("YOUR BEST " + AFX.num(best), W / 2, 196, P.pink, {align: "center"});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, P.gold, {align: "center", shadow: P.ink});
+  /* the start card (Retro.StartCard) covers the bottom: mode, how to play, your best and Start */
 }
 
 /* ---------- the thumb strip: one big pad per syllable under the screen (phones) ---------- */
@@ -635,12 +634,12 @@ function menuHTML(){
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">Every word with two or more syllables has <b>one main strong syllable</b>: louder, longer and higher. Nouns with two syllables are usually strong first (' + srB('re', 'cord', 0) + '), verbs second (' + srB('re', 'cord', 1) + '). Tap first, then hear the word. After each answer the game waits for you: <b>Hear again</b> plays the word again (or press R), and <b>Next</b> (or Space) goes on. Endings help: ' + srB('infor', 'ma', 'tion', 1) + ', ' + srB('fan', 'tas', 'tic', 1) + ', ' + srB('a', 'bil', 'ity', 1) + '.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice2") + '</div>' +
-    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* a press on the stage: pointerdown, so a tap on the beat counts the moment the finger lands */
 function pressAt(cx, cy, mouse){
   R.unlock();
-  if (state === "title"){ start(); return; }
+  if (state === "title") return;   /* the start card's Start button starts a game */
   if (state === "demo"){ if (G && G.sub === "result"){ var q = screen.toScreen(cx, cy); if (q.y >= BY - 36 && q.y < BY + BH + 4) replay(); } return; }
   if (state !== "play" || paused || !G) return;
   if (G.sub === "stage"){ next(); return; }
@@ -674,6 +673,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. After each answer the game waits for you: <b>Hear again</b> plays the word again (or press R), and <b>Next</b> (or Space) goes on. Three stages teach the patterns, and each new stage brings back words from the earlier ones: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
     '<div class="rg-opts">' + voiceOpt("optvoice") + R.crtOpt(crtOn()) + '</div>' + howHTML();
+  if (startCard) startCard.refresh();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -780,7 +780,12 @@ function mount(){
     if (/^[1-9]$/.test(k) && +k <= G.cur.syl.length){ e.preventDefault(); R.unlock(); G.keyUsed = true; tap(+k - 1); return; }
     if (k === "ArrowLeft" || k === "ArrowRight"){ e.preventDefault(); G.keyUsed = true; G.cursor = R.clamp(G.cursor + (k === "ArrowLeft" ? -1 : 1), 0, G.cur.syl.length - 1); R.sfx("tick"); say("Syllable " + (G.cursor + 1) + ": " + G.cur.syl[G.cursor]); }
   });
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); lightPads(); syncBar(); }); loop.start();
+  startCard = R.StartCard(scr, cv, {
+    groups: function(){ return [{label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
+    hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+    note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
+    start: function(){ start(); }});
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); lightPads(); syncBar(); startCard.frame(state === "title"); }); loop.start();
   document.getElementById("sthear").addEventListener("click", function(){ replay(); });
   document.getElementById("stnext").addEventListener("click", function(){ next(); });
   panelTitle(); sizeCrt();

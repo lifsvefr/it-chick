@@ -563,8 +563,7 @@ function drawTitle(now){
   g.fillStyle = "rgba(43,26,18,.82)"; g.fillRect(4, 88, W - 8, 24);
   R.text(g, jp ? "Hit the yarn, then catch yarn" : "Hit the yarn, then catch", W / 2, 90, P.cream, {align: "center"});   /* each line fits the 152 px box */
   R.text(g, jp ? "that matches the dye pot!" : "the colors that fit the rule!", W / 2, 100, P.cream, {align: "center"});
-  var b = bestNow(); if (b != null) R.text(g, "YOUR BEST " + AFX.num(b), W / 2, 116, P.pink, {align: "center", shadow: P.ink});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, touchy() ? "TAP TO START" : "PRESS ENTER", W / 2, 128 - (b != null ? 0 : 10), P.gold, {align: "center", shadow: P.ink});
+  /* the start card (Retro.StartCard) on the bottom of the screen: game type, mode, your best and Start */
   /* Mugi on the straw, the demo seed and the chick with its basket */
   if (SP.mugi){ ChickPix.shadow(18, FY + 2, 9, 2); g.drawImage(SP.mugi, 8, FY - SP.mugi.height + 1); }
   var t = title, px = Math.round(R.clamp(t.px, 30, W - 32));
@@ -739,12 +738,12 @@ function menuHTML(){
       'Move the mouse, or use the arrow keys or <kbd>A</kbd> <kbd>D</kbd>, to steer. Click or press <kbd>Space</kbd> to launch, or wait for the countdown.') + ' Press <kbd>P</kbd> to pause.</p>' +
     '<p class="rg-keys">' + (G && G.play ? 'Catch the yarn that matches the dye pot at the top; let the others fall.' : 'Catch the yarn that fits the rule at the top; let the others fall.') + '</p>' +
     '<div class="rg-opts"><label><input type="checkbox" id="optsh"' + (shapesOn() ? " checked" : "") + '> Letters on yarn</label></div>' + keyHTML() +
-    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* taps: on the title screen anywhere starts; in a game only the control zone (or Space) launches, never pauses or quits */
 function tapAt(i){
   R.unlock();
-  if (state === "title"){ start(); return; }
+  if (state === "title") return;   /* the start card's Start button starts a game */
   if (state !== "play" || paused || !G) return;
   if (!i.zone && !i.mouse && !i.key) return;
   if (G.sub === "intro" || G.sub === "serve") launch();
@@ -781,6 +780,7 @@ function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML 
 /* the letter key, with a small swatch of each color next to its letter (S, B and C look alike in small type) */
 function keyHTML(){ return '<p class="rg-key" aria-label="Letter key">' + KEY.map(function(k){ return '<span><i aria-hidden="true" style="display:inline-block;width:.75em;height:.75em;margin-right:.25em;vertical-align:-.05em;border:1px solid currentColor;background:' + CORE.hsl(k[2], 88, 52) + '"></i><b>' + k[0] + '</b> ' + k[1] + '</span>'; }).join("") + '</p>'; }
 var KINDS = [["rules", "Color rules", "Each round has a color rule from Visual Design, like “Catch the warm colors.”"], ["play", "Just for fun", "No rules to learn: catch the yarn that matches the dye pot."]];
+var startCard = null;
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = bestNow(), kd = kindOf(), play = kd === "play";
   document.getElementById("pz").hidden = true;
@@ -798,6 +798,7 @@ function panelTitle(){
     '<p class="rg-keys"><b>Phone:</b> Slide your thumb in the <b>lower part</b> of the screen to steer (the chick stays above your thumb). Tap there to launch. Taps higher up do nothing.</p>' +
     '<p class="rg-keys"><b>Mouse:</b> Move to steer, and click to launch.</p>' +
     '<p class="rg-keys"><b>Keys:</b> Use the arrow keys or <kbd>A</kbd> <kbd>D</kbd> to steer, <kbd>Space</kbd> to launch and <kbd>P</kbd> to pause. The seed also launches by itself after a countdown.</p>';
+  if (startCard) startCard.refresh();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -879,7 +880,14 @@ function mount(){
     if (k === " " || k === "Spacebar" || (k === "Enter" && own)){ if (document.activeElement && document.activeElement.tagName === "BUTTON" && document.activeElement !== cv) return false; tap(); return true; }
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); return true; }
     return false; }});
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G) thumb.set((G.padX + G.padW / 2) / W); }); loop.start();
+  startCard = R.StartCard(scr, cv, {
+    groups: function(){ return [
+      {label: "Game type", opts: KINDS.map(function(x){ return [x[0], x[1]]; }), cur: kindOf(), set: function(k){ setKind(k); panelTitle(); }},
+      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
+    hint: function(){ var m = modeOf(), play = kindOf() === "play"; return m === "relaxed" && !play ? RULES_NORMAL : MODES.filter(function(x){ return x[0] === m; })[0][2]; },
+    note: function(){ var b = bestNow(); return b != null ? "Your best: " + AFX.num(b) : ""; },
+    start: function(){ start(); }});
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); startCard.frame(state === "title"); if (state === "play" && G) thumb.set((G.padX + G.padW / 2) / W); }); loop.start();
   /* color.html#play (or ?play) opens on Just for fun, #rules on Color rules; with neither, Just for fun (the hub's "Just for fun" cards link #play, its "Play and learn" cards #rules; the
      link always wins over the last choice) */
   function fromHash(){ var h = location.hash + "&" + location.search.replace(/^\?/, "&"); if (/(^#|[?&])play\b/.test(h)) setKind("play"); else if (/(^#|[?&])rules\b/.test(h)) setKind("rules"); else setKind("play"); }

@@ -1132,8 +1132,7 @@ function drawTitle(now){
   txt("One line is broken.", W / 2, 141, INK, {align: "center"});
   txt("Hop there and peck it!", W / 2, 151, BROWN, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 26, 196);
-  var b = AFX.top(store(), BOARD[modeOf()]); if (b != null) txt("YOUR BEST " + AFX.num(b), W / 2 + 14, 210, RED, {align: "center"});   /* right of Mugi (x 26-46) */
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, "TAP TO START", W / 2, 224, INK, {align: "center"});
+  /* the start card (Retro.StartCard) on the bottom of the screen: mode, your best and Start */
 }
 /* two butterflies on the title */
 function titleBirds(t){ if (!SP.bf) return; var tt = RM ? 0 : t;
@@ -1161,14 +1160,14 @@ function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
     '<p class="rg-keys">Read the card: <b>GOAL</b> says what the program is for, <b>WANT</b> is what it should show, <b>GOT</b> is what it shows. Peck the bug on the one line that makes GOT wrong, before it eats its way to the end of the bed.</p>' +
-    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* taps: the title screen starts; in a game a tap or click on a line (its sign, bed or beetle) sends the chick under it and
    she pecks at once. Space (or a click off the lines, with a mouse) pecks where she stands. */
 var nudgeAt = 0, downAt = null;
 function tapAt(i){
   R.unlock();
-  if (state === "title"){ start(); return; }
+  if (state === "title") return;   /* the start card's Start button starts a game */
   if (state === "demo"){ endDemo(); return; }
   if (state !== "play" || paused || !G) return;
   if (G.sub === "stage" && G.t > .6){ G.t = TUNE.stageSecs; return; }
@@ -1194,6 +1193,7 @@ function sndBtns(){
     '<button class="iconbtn' + (mu ? "" : " off") + '" id="mus" aria-pressed="' + mu + '" aria-label="Music" title="Music ' + (mu ? "on" : "off") + '"><span aria-hidden="true">♪</span></button>';
 }
 function syncSnd(){ var s = document.getElementById("sndw"); if (s) s.innerHTML = sndBtns(); }
+var startCard = null;
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]);
   document.getElementById("pz").hidden = true;
@@ -1204,6 +1204,7 @@ function panelTitle(){
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Each wave is a tiny program with <b>one broken line</b>. The card says the <b>GOAL</b>, what the program should show (<b>WANT</b>) and what it really shows (<b>GOT</b>). Find the line that makes GOT wrong, <b>hop there and peck its bug</b>. The bugs crawl along their beds, eating the crops: peck the bug before it eats its way to the end of the bed! No coding needed: just compare carefully!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
+  if (startCard) startCard.refresh();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -1297,7 +1298,12 @@ function mount(){
   /* PECK: pointerdown, so a thumb tap pecks at once */
   fireBtn.addEventListener("pointerdown", function(e){ e.preventDefault(); R.unlock(); if (state === "demo"){ endDemo(); return; } if (state === "play" && !paused && G){ if ((G.sub === "clear" || G.sub === "breach") && G.t > 1.2) G.t = 99; else if (G.sub === "stage" && G.t > .6) G.t = TUNE.stageSecs; else fire(); } });
   fireBtn.addEventListener("click", function(e){ if (e.detail === 0 && state === "play" && !paused) fire(); });
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); hiPass(); if ((state === "play" || state === "demo") && G) thumb.set(G.cx / W); }); loop.start();
+  startCard = R.StartCard(scr, cv, {
+    groups: function(){ return [{label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
+    hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+    note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
+    start: function(){ start(); }});
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); startCard.frame(state === "title"); hiPass(); if ((state === "play" || state === "demo") && G) thumb.set(G.cx / W); }); loop.start();
   panelTitle(); sizeCrt();
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });

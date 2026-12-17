@@ -982,7 +982,7 @@ function henEgg(e){
   var fx = MX + e.x * T + 4, fy = MY + e.y * T + 4, hx = sx(fx), hy = sy(fy - 8);
   sfx("cluck"); burst(fx, fy - 2, 10, [P.cream, P.gold]);
   if (G.lives < TUNE.maxLives){ G.lives++; popup(hx, hy, "+1 EGG", P.cream); toast("+1 EGG", 2); say("The hen gave you an egg! You have " + G.lives + " eggs now."); }
-  else { G.score += TUNE.hen.egg; popup(hx, hy, "+" + TUNE.hen.egg, P.gold); toast("EGGS FULL! +" + TUNE.hen.egg, 2); say("The hen gave you an egg, but your eggs are full, so you get " + TUNE.hen.egg + " points."); }
+  else { G.score += TUNE.hen.egg; popup(hx, hy, "+" + TUNE.hen.egg, P.gold); toast(TUNE.maxLives + " EGGS ALREADY! +" + TUNE.hen.egg, 2); say("The hen gave you an egg, but you already have " + TUNE.maxLives + ", so you get " + TUNE.hen.egg + " points instead."); }
 }
 /* yarn grows back (Just for fun): 30 s after it was eaten, on its own tile only, as a bonus (not needed to clear) */
 function regrow(dt){
@@ -1447,8 +1447,7 @@ function drawTitle(now){
   txt(play ? "Peck every seed," : "Read the question,", W / 2, 170, P.cream, {align: "center"});
   txt(play ? "dodge the barn cats!" : "run to the right coop!", W / 2, 180, P.cream, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 6, 194, 20, 32);
-  var b = AFX.top(store(), boardOf()); if (b != null) txt("YOUR BEST " + AFX.num(b), W / 2 + 6, 200, P.pink, {align: "center"});
-  if (RM || Math.floor(now / 600) % 2 === 0) R.text(g, touchy() ? "TAP TO START" : "PRESS ENTER", W / 2 + 6, 214, P.gold, {align: "center", shadow: P.ink});
+  /* the start card (Retro.StartCard) covers the bottom: game type, mode, course, your best and Start */
   var cn = play ? "JUST FOR FUN" : courseOf() ? "QUIZ RUN · " + courseName(courseOf()) : "FINISH A LESSON FIRST"; cn = String(cn).toUpperCase();
   if (R.measure(cn, 1) > 124){ while (cn.length > 4 && R.measure(cn + "…", 1) > 124) cn = cn.slice(0, -1); cn = cn.replace(/[\s·,:]+$/, "") + "…"; }   /* too long: shortened with … */
   txt(cn, W / 2 + 6, 227, P.stone3, {align: "center"});
@@ -1536,8 +1535,8 @@ function rulesHTML(){
   if (kindOf() === "play") return '<ul class="rg-keys cc-rules">' +
     '<li><b>Goal:</b> Peck every seed to clear the field. Watch out for the barn cats: one chases you, one tries to block your way, and one wanders around. Getting caught costs an egg, and you start with ' + TUNE.lives + '.</li>' +
     '<li><b>Safe coops:</b> Go into any corner coop to hide. The cats will give up and walk home. ' + (R.coarse() ? 'Swipe or use the pad' : 'Press any arrow key') + ' to hop back onto the path, or wait ' + TUNE.hideSecs + ' seconds.</li>' +
-    '<li><b>Yarn balls:</b> Grab a yarn ball to make the cats nap for a few seconds. Run into them for bonus points! Yarn balls grow back after a while.</li>' +
-    '<li><b>Bonus hens:</b> From Field ' + (TUNE.hen.from + 1) + ' on, a hen sometimes comes out, and a cat chases her. Catch her to get an extra egg (up to ' + TUNE.maxLives + ')! If your eggs are full, you get ' + TUNE.hen.egg + ' points instead.</li></ul>';
+    '<li><b>Yarn balls:</b> Grab a yarn ball to make the cats nap for a few seconds. Run into them for bonus points! Yarn balls come back after a while.</li>' +
+    '<li><b>Bonus hens:</b> From Field ' + (TUNE.hen.from + 1) + ' on, a hen sometimes comes out, and a cat chases her. Catch her to get an extra egg (up to ' + TUNE.maxLives + ')! If you already have ' + TUNE.maxLives + ', you get ' + TUNE.hen.egg + ' points instead.</li></ul>';
   return '<p class="rg-keys">Read the question; ' + (modeOf() === "normal" ? 'the field waits until you press GO.' : 'the field starts on its own when the bar runs out (or press GO).') + ' The four answers hang on the signs: <b>A</b> <span aria-hidden="true">▲</span> top left, <b>B</b> <span aria-hidden="true">●</span> top right, <b>C</b> <span aria-hidden="true">■</span> bottom left, <b>D</b> <span aria-hidden="true">◆</span> bottom right. Walk into the coop with your answer to choose it. Peck seeds for bonus points; a <b>yarn ball</b> makes the cats nap for a few seconds, and you can catch them. ' +
     (modeOf() === "normal" ? 'In Normal, a cat only bumps you back to the middle.' : modeOf() === "timeattack" ? 'A wrong coop costs an egg; a cat costs ' + TUNE.bonkSecs + ' seconds.' : 'A cat or a wrong coop costs an egg.') + '</p>';
 }
@@ -1564,7 +1563,7 @@ function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶</span> Resume</button>' + lateHTML() + rulesHTML() + howHTML() +
     '<div class="rg-opts"><label><input type="checkbox" id="optpeck"' + (peckOn ? " checked" : "") + '> Pecking sound</label></div>' +
-    '<div class="mrow"><button class="btn" id="quit">Back to game menu</button><a class="btn" href="index.html" id="back2"><span aria-hidden="true">‹ </span>Back to the Arcade</a></div></div>';
+    '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 /* play tokens (Dec 2026, shared/prizes.js): a Just for fun run costs 1 token, charged here as the run starts (and again on
    Play again); Quiz run is free. With no token left, the out-of-tokens screen. Without prizes.js nothing is charged. */
@@ -1621,6 +1620,7 @@ function syncStart(){
   if (ok && DATA.pending && state === "title"){ DATA.pending = false; start(); }
 }
 var KINDS = [["quiz", "Quiz run", "Questions from the lessons you have finished: read, then run to the coop with the right answer."], ["play", "Just for fun", "No questions. Peck every seed to clear the field. Run into a coop to hide from the cats. You have " + TUNE.lives + " eggs."]];
+var startCard = null;
 function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], cr = courseOf(), kd = kindOf(), best = AFX.top(store(), boardOf());
   document.getElementById("pz").hidden = true;
@@ -1632,7 +1632,7 @@ function panelTitle(){
       '<div class="rg-go"><button class="btn primary" id="start">START <span aria-hidden="true">▶</span></button></div>' +
       '<p class="intro">Peck every seed while dodging the barn cats: one <b>chases</b> you, one tries to <b>block your way</b>, and one <b>wanders</b> around. A <b>yarn ball</b> makes them nap, so you can catch them! Run into any coop and the cats give up and walk home. You hop out after ' + TUNE.hideSecs + ' seconds, or ' + (R.coarse() ? 'when you swipe or use the pad' : 'press an arrow key') + '. The first fields are small, with one cat.</p>' +
       '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
-    syncStart(); return;
+    syncStart(); if (startCard) startCard.refresh(); return;
   }
   if (!cr){   /* no finished lesson in any course yet */
     document.getElementById("panel").innerHTML = kinds +
@@ -1640,7 +1640,7 @@ function panelTitle(){
       '<p>Until then, you can peck seeds and dodge the barn cats in Just for fun!</p></div>' +
       '<div class="rg-go"><button class="btn primary" id="toplay">Just for fun <span aria-hidden="true">▶</span></button></div>' +
       '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>';
-    return;
+    if (startCard) startCard.refresh(); return;
   }
   document.getElementById("panel").innerHTML = kinds +
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-cmode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
@@ -1653,6 +1653,7 @@ function panelTitle(){
     '<p class="intro">Choose a course, then answer questions from the lessons you have finished in it. The field <b>freezes</b> while you read. The four answers hang on signs by the four coops: <b>A</b> top left, <b>B</b> top right, <b>C</b> bottom left, <b>D</b> bottom right. Then run the IT Chick to the right corner before the <b>cats</b> catch her, pecking seeds on the way!</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   syncStart();
+  if (startCard) startCard.refresh();
 }
 function panelPlay(){
   document.getElementById("pz").hidden = false; document.getElementById("pz").innerHTML = PAUSE_SVG;
@@ -1792,7 +1793,7 @@ function bindPointers(){
   scr.addEventListener("pointerdown", function(e){
     if (e.button > 0 || (e.target.closest && e.target.closest("button, a, input, select, .rg-menu"))) return;
     R.unlock();
-    if (state === "title"){ start(); return; }
+    if (state === "title") return;   /* the start card's Start button starts a game */
     if (state !== "play" || paused) return;
     if (e.target.closest && e.target.closest(".cc-pad")){ padPtr = e.pointerId; try { scr.setPointerCapture(e.pointerId); } catch(x){} var d = padDir(e); padShow(d); padHeld = d; if (d > -1) steer(d, true); e.preventDefault(); return; }
     sw = {id: e.pointerId, x: e.clientX, y: e.clientY}; try { scr.setPointerCapture(e.pointerId); } catch(x){}
@@ -1846,7 +1847,24 @@ function mount(){
   hiFit(); sprites();
   bindPointers();
   document.addEventListener("keydown", onKey);
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); }); loop.start();
+  startCard = R.StartCard(scr, cv, {
+    groups: function(){
+      var kd = kindOf(), cr = courseOf(), gs = [{label: "Game type", opts: KINDS.map(function(x){ return [x[0], x[1]]; }), cur: kd,
+        set: function(k){ setKind(k); panelTitle(); if (kindOf() === "quiz") ensure(courseTracks()); }}];
+      if (kd === "quiz" && cr){
+        gs.push({label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }});
+        gs.push({label: "Course", select: true, opts: courseIds().map(function(id){ return [id, courseName(id)]; }), cur: cr,
+          set: function(v){ cfg().course = v; ICA.save(); ensure(courseTracks()); panelTitle(); }});
+      }
+      return gs; },
+    hint: function(){
+      if (kindOf() === "play") return KINDS[1][2];
+      if (!courseOf()) return "Quiz run uses questions from lessons you have finished. Finish a lesson first, or play Just for fun.";
+      return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+    note: function(){ var b = AFX.top(store(), boardOf()); return b != null ? "Your best: " + AFX.num(b) : ""; },
+    label: function(){ return kindOf() === "quiz" && !courseOf() ? "Just for fun" : "Start"; },
+    start: function(){ if (kindOf() === "quiz" && !courseOf()){ setKind("play"); panelTitle(); return; } start(); }});
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); startCard.frame(state === "title"); }); loop.start();
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });
   ICA.onSheet = function(o){ if (o && state === "play") setPaused(true); };
