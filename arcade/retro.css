@@ -157,7 +157,7 @@ html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:st
 /* the title screen's menu (Retro.StartCard): a strip on the bottom of the game screen, in the game's own style
    (dark band, pixel type, gold START plate), and the options screen over the game screen */
 .rg-tmenu{position:absolute;z-index:2;box-sizing:border-box;display:grid;gap:6px;justify-items:center;padding:10px 12px 10px;
-  background:linear-gradient(rgba(34,20,14,0),#22140e 16px);padding-top:18px;color:#fbf3e2;cursor:auto;touch-action:manipulation}
+  background:#22140e;padding-top:12px;border-top:2px solid #1a0f0a;color:#fbf3e2;cursor:auto;touch-action:manipulation}
 .rg-tmenu[hidden],.rg-topts[hidden]{display:none}
 .rg-tmenu .rg-tbest{margin:0;font-family:var(--px);font-weight:700;font-size:12px;letter-spacing:.08em;color:#f3a3a8;text-shadow:0 2px 0 #1a0f0a;text-transform:uppercase}
 .rg-tmenu .rg-tgo{width:min(100%,280px);min-height:52px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:22px;letter-spacing:.14em;

@@ -145,7 +145,11 @@ R.Screen = function(canvas, w, h, opt){
     if (R.playing()){
       var th = R.coarse() && box.clientHeight > box.clientWidth * .9 ? (opt.thumb == null ? 120 : opt.thumb) : 0;
       ah = box.clientHeight - th; if (ah < h) ah = box.clientHeight;
-    } else ah = Math.max(200, opt.maxH ? opt.maxH() : root.innerHeight);
+    } else {
+      ah = Math.max(200, opt.maxH ? opt.maxH() : root.innerHeight);
+      /* the title menu's strip sits under the screen: leave room for it, but never push a 1x screen under 2x (that halves it) */
+      if (R.below) ah = Math.max(ah - R.below, Math.min(ah, 2 * h / dpr));
+    }
     var fit = Math.min(aw * dpr / w, ah * dpr / h), fl = Math.floor(fit);
     var s = fit < 2 || fit - fl < .12 ? Math.max(1, fl) : fit, k = Math.min(8, Math.max(1, Math.ceil(s - 1e-6)));
     if (canvas.width !== w * k || canvas.height !== h * k){ canvas.width = w * k; canvas.height = h * k; }
@@ -369,15 +373,23 @@ R.StartCard = function(scr, cv, o){
     if (full){ el.style.top = Math.round(r.top - s.top) + "px"; el.style.height = Math.round(r.height) + "px"; }
     else { el.style.top = "auto"; el.style.bottom = Math.round(s.bottom - r.bottom) + "px"; }
   }
+  var bh = -1;
+  function below(h){
+    h = Math.round(h); if (Math.abs(h - bh) < 3) return; bh = h;
+    scr.style.paddingBottom = h ? (h + 6) + "px" : ""; R.below = h ? h + 6 : 0;
+    SCREENS.forEach(function(S){ S.fit(); });
+  }
   var card = {
     el: bar,
     refresh: function(){ if (!shown) return; if (open) renderOpts(); else renderBar(); },
     frame: function(on){
       on = !!on;
-      if (on !== shown){ shown = on; if (!on){ open = false; opt.hidden = true; bar.hidden = true; } else { bar.hidden = false; renderBar(); } }
+      if (on !== shown){ shown = on; if (!on){ open = false; opt.hidden = true; bar.hidden = true; below(0); } else { bar.hidden = false; renderBar(); } }
       if (!on) return;
-      var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = [r.left - s.left, r.top - s.top, r.width, r.height, s.bottom].map(Math.round).join(",");
-      if (k !== key){ key = k; place(bar, r, s, false); place(opt, r, s, true); }
+      /* owner, Dec 2026: the menu sits UNDER the title scene (the screen grows taller), so it never covers the chick or Mugi */
+      below(bar.offsetHeight);
+      var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = [r.left - s.left, r.top - s.top, r.width, r.height, s.bottom, bar.offsetHeight].map(Math.round).join(",");
+      if (k !== key){ key = k; bar.style.left = "0px"; bar.style.width = "100%";   /* full width: its height never depends on the scene's size */ bar.style.bottom = "auto"; bar.style.top = Math.round(r.bottom - s.top) + "px"; place(opt, r, s, true); }
     },
     isOpen: function(){ return open; },
     focus: function(){ var b = bar.querySelector(".rg-tgo"); if (b) b.focus({preventScroll: true}); }
