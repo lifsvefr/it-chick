@@ -211,7 +211,7 @@ function landed(){
   G.seen++; G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
   var pts = (G.hinted ? TUNE.pts.hinted : TUNE.pts.right) + quick + Math.min((G.streak - 1) * TUNE.pts.streak, TUNE.pts.streakMax);
   G.score += pts; G.cat.st = "run"; G.cat.t = 0; G.cheer = .8;
-  burst(G.cat.x + 10, PATH - 10, 14); popup(G.cat.x + 10, PATH - 30, "+" + pts, P.gold); R.sfx("pop", Math.min(G.streak, 8));
+  burst(G.cat.x + 10, PATH - 10, 14); popup(Math.max(24, Math.min(W - 24, G.cat.x + 10)), PATH - 30, "+" + pts, P.gold);   /* kept on the screen when the cat has only just come in */ R.sfx("pop", Math.min(G.streak, 8));
   if (G.mode === "endless" && G.streak % TUNE.heal === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(CX, PATH - 40, "+1 EGG", P.pink); }
   G.judge = {ok: true, pts: pts};
   G.log.push({w: w, ok: true});
