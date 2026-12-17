@@ -317,7 +317,9 @@ R.StartCard = function(scr, cv, o){
     var gs = o.groups() || [], note = o.note ? o.note() : "";
     bar.innerHTML = (note ? '<p class="rg-tbest">' + esc(note) + '</p>' : '') +
       '<button type="button" class="rg-tgo">' + esc(lab()) + '<span aria-hidden="true"> ▶</span></button>' +
-      '<div class="rg-trow"><p class="rg-tnow">' + gs.map(function(gr){ return '<span>' + esc(nameOf(gr)) + '</span>'; }).join('<i aria-hidden="true"> · </i>') + '</p>' +
+      /* short choices share a line; a course or deck name (a long list) gets a line of its own, never split in two */
+      '<div class="rg-trow"><p class="rg-tnow"><span class="rg-tl">' + gs.filter(function(gr){ return !gr.select; }).map(function(gr){ return '<span>' + esc(nameOf(gr)) + '</span>'; }).join('<i aria-hidden="true"> · </i>') + '</span>' +
+        gs.filter(function(gr){ return gr.select; }).map(function(gr){ return '<span class="rg-tl">' + esc(nameOf(gr)) + '</span>'; }).join("") + '</p>' +
       '<button type="button" class="rg-topt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div>';
   }
   function renderOpts(){
