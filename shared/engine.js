@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "pass1";
+ICA.version = "v255";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -1084,7 +1084,7 @@ function kanaSlip(got, want){
   var big = function(x){ return x.replace(/[ぁぃぅぇぉっゃゅょゎ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) + 1); }); };
   var nolong = function(x){ return x.replace(/ー/g, "").replace(/([おこそとのほもよろごぞどぼぽょ])う/g, "$1").replace(/([えけせてねへめれげぜでべぺ])い/g, "$1").replace(/(.)\1/g, "$1"); };
   var part = function(x){ return x.replace(/は/g, "わ").replace(/へ/g, "え").replace(/を/g, "お"); };
-  if (part(g) === part(w)) return "Close: the particles are written は (wa), へ (e) and を (o), even though they sound like わ, え and お.";
+  if (part(g) === part(w)) return "Close: the particles are written は (wa), へ (e) and を (wo), even though they sound like わ, え and お.";
   if (w.indexOf("ー") >= 0 && g.indexOf("ー") < 0 && Math.abs(g.length - w.length) <= 3) return "Close: katakana long vowels use ー. Type a hyphen (-) after the syllable.";
   if (nod(g) === nod(w)) return "Close: check the ゛ and ゜ marks (か/が, は/ば/ぱ).";
   if (big(g) === big(w)) return "Close: check the small kana (つ/っ, や/ゃ).";

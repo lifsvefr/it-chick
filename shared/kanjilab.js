@@ -179,7 +179,7 @@ KL.checkRomaji = function(it, input){
   if (a === it.ro) return {ok:true};
   var near = KL.NEAR[k2h(it.q)] && KL.NEAR[k2h(it.q)][a];
   if (near) return {ok:false, note:near.replace("{k}", it.q)};
-  if (it.also.indexOf(a) > -1) return {ok:true, note:a === "wo" ? "Yes. In Hepburn it is written o (it sounds like お), but wo is common too, and it's how you type it." : "Yes. Hepburn writes it " + it.ro + "."};
+  if (it.also.indexOf(a) > -1) return {ok:true, note:a === "wo" ? "Yes. In Hepburn it is written o (it sounds like お), but wo is common too, and it's how you type it." : a === "o" && (it.q === "を" || it.q === "ヲ") ? "Yes. It sounds like お, so Hepburn writes it o. This course writes it wo, which is also how you type it." : "Yes. Hepburn writes it " + it.ro + "."};
   if (it.other.indexOf(a) > -1) return {ok:true, note:"Right sound. That spelling is from another romaji system (Kunrei or typing style); Hepburn, used on signs, passports and in this app, writes it " + it.ro + "."};
   return {ok:false};
 };

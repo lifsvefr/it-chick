@@ -14,7 +14,7 @@ var W = 160, H = 240, SY = 13, SH = 60, FY = 78, FB = 194, GY = 214, CX = 80;
 var TUNE = {N: 15, clock: 60, penalty: 3, lives: 3, maxLives: 5, heal: 5, flight: .26, sink: 4, sinkMore: .45, sinkMax: 16,
   pts: {right: 100, streak: 20, streakMax: 200, quick: 50}};
 var MODES = [["relaxed", "Normal", "15 sentences, no clock and no eggs to lose. Take your time: after each answer, the game waits for you."],
-  ["timed", "Time Attack", "60 seconds on the clock, and it only runs while you aim. A wrong pop costs 3 seconds. Quick, right answers score more."],
+  ["timed", "Time Attack", "60 seconds on the clock. The clock stops while you read Mugi’s notes. A wrong pop costs 3 seconds. Fast, correct answers score more."],
   ["endless", "Endless", "The bubbles sink toward the chick, a little faster each time. You have 3 eggs: a wrong pop or a bubble on the ground costs one. 5 right in a row win an egg back."]];
 var BOARD = {relaxed: "pop.relaxed", timed: "pop", endless: "pop.endless"};
 var LEVELS = [["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
@@ -67,24 +67,38 @@ function nextSentence(){
   G.k++;
   if (G.k >= G.deck.length){ G.deck = G.deck.concat(shuffle(G.deck.slice(0, G.k))); }
   var p = G.cur = G.deck[G.k], opts = shuffle(p.opts.slice());
-  /* four bubbles in a loose diamond, each with its own bob */
-  var spots = [[44, 104], [116, 100], [52, 156], [112, 152]];
-  shuffle(spots);
-  G.bubbles = opts.map(function(o, i){ var s = spots[i % 4]; return {t: o, ok: o === p.ok, x: s[0] + (Math.random() * 10 - 5), y: s[1] + (Math.random() * 8 - 4), ph: Math.random() * 6.28, r: 19, gone: 0, hit: 0}; });
-  G.shot = null; G.judge = null; G.sub = "aim"; G.t = 0; G.aimT = 0; G.toast = "";
+  /* Mugi puffs four soap bubbles out of her wand; they drift to scattered spots (never a neat grid), each its own size,
+     pastel tint (random, never a hint) and bob */
+  var spots = scatter(opts.length), tints = shuffle(TINTS.slice());
+  G.bubbles = opts.map(function(o, i){ var s = spots[i]; return {t: o, ok: o === p.ok, x: s[0], y: s[1], ph: Math.random() * 6.28, sp: 1.8 + Math.random() * .9,
+    r: 18 + Math.floor(Math.random() * 3), tint: tints[i % tints.length], gone: 0, hit: 0, d: i * .09}; });
+  G.shot = null; G.judge = null; G.sub = "puff"; G.t = 0; G.aimT = 0; G.toast = ""; G.filled = false; G.fly = null; R.sfx("pop", 1);
   renderSign(); renderBubbles(); renderNote(); syncBar();
   say((G.mode === "relaxed" ? "Sentence " + (G.k + 1) + " of " + TUNE.N + ". " : "") + plain(p.ja).replace("（　）", " blank ") + " " + p.en + ". Choose the particle that fits.");
-  var b = layer.querySelector(".pp-b"); if (b && !R.coarse()) b.focus({preventScroll: true});
 }
+/* four spots in the field, at least a bubble and a half apart */
+function scatter(n){
+  for (var tries = 0; tries < 200; tries++){
+    var s = [];
+    for (var i = 0; i < n; i++){ var ok = false;
+      for (var k = 0; k < 40 && !ok; k++){ var x = 28 + Math.random() * 104, y = FY + 22 + Math.random() * (FB - FY - 64);
+        ok = s.every(function(q){ return Math.hypot(q[0] - x, q[1] - y) >= 44; }); if (ok) s.push([Math.round(x), Math.round(y)]); }
+      if (!ok) break; }
+    if (s.length === n) return s;
+  }
+  return [[44, 104], [116, 100], [52, 156], [112, 152]];
+}
+var TINTS = [["#bfe8f5", "#5fb3c9"], ["#ffd3e1", "#d87a9a"], ["#fff1b0", "#d6ad3c"], ["#c9f0d4", "#5fae7a"], ["#e3d7ff", "#8f78c9"]];
+/* where Mugi's wand is (the bubbles come out of it) */
+var WAND = {x: 31, y: GY - 37};
 /* fire at bubble i: the seed flies from the chick, then the bubble pops */
 function shoot(i){
   if (!G || G.sub !== "aim" || paused) return;
   var b = G.bubbles[i]; if (!b || b.gone) return;
   R.unlock(); R.sfx("launch");
-  G.shot = {i: i, t: 0, x0: CX, y0: GY - 14, x1: b.x, y1: bob(b)}; G.sub = "fly"; G.t = 0;
+  G.shot = {i: i, t: 0, x0: CX, y0: GY - 14, x1: b.x, y1: bob(b)}; G.sub = "fly"; G.t = 0; G.face = b.x < CX - 4 ? -1 : b.x > CX + 4 ? 1 : 0; G.hop = .22;
   renderBubbles();
 }
-function bob(b){ return b.y + (RM ? 0 : Math.sin(b.ph + title.t * 2.2) * 2); }
 function landed(){
   var s = G.shot, b = G.bubbles[s.i], p = G.cur, quick = G.mode === "timed" ? Math.max(0, Math.round(TUNE.pts.quick * (1 - G.aimT / 4))) : 0;
   G.seen++;
@@ -92,12 +106,14 @@ function landed(){
     G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
     var pts = TUNE.pts.right + Math.min((G.streak - 1) * TUNE.pts.streak, TUNE.pts.streakMax) + quick; G.score += pts;
     b.gone = 1; b.hit = 1; burst(b.x, bob(b), 18); popup(b.x, bob(b) - 6, "+" + pts, P.gold); R.sfx("pop", Math.min(G.streak, 8));
-    G.bubbles.forEach(function(o){ if (!o.ok) o.gone = 2; });
+    /* the particle flies up into the blank on the sign, with a sparkle trail */
+    G.fly = {x0: b.x, y0: bob(b), t: 0}; G.cheer = .7;
+    G.bubbles.forEach(function(o){ if (!o.ok){ o.gone = 1; burst(bx(o), bob(o), 5, [o.tint[0], "#ffffff"]); } });   /* the others pop away softly */
     if (G.mode === "endless" && G.streak % TUNE.heal === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(CX, GY - 30, "+1 EGG", P.pink); }
     G.judge = {ok: true, pick: b.t};
     say("Right! " + plain(p.ja).replace("（　）", p.ok) + " Plus " + pts + " points.");
   } else {
-    G.streak = 0; b.gone = 2; b.hit = 2; burst(b.x, bob(b), 10, [P.stone2 || "#8a7a6a", P.cream]); R.sfx("wrong"); G.shake = .3;
+    G.streak = 0; b.gone = 1; b.hit = 2; G.bubbles.forEach(function(o){ if (!o.ok && o !== b) o.gone = 2; }); burst(b.x, bob(b), 12, ["#a89a8c", "#d8d0c4", "#7d7066"]); R.sfx("wrong"); G.shake = .3; G.bonk = .6; G.filled = true;
     if (G.mode === "timed"){ G.clock = Math.max(0, G.clock - TUNE.penalty); popup(CX, FY + 8, "-" + TUNE.penalty + " SEC", P.pink); }
     if (G.mode === "endless"){ G.lives--; popup(CX, GY - 30, "-1 EGG", P.pink); }
     G.judge = {ok: false, pick: b.t};
@@ -114,7 +130,7 @@ function landed(){
 function grounded(){
   var p = G.cur; G.seen++; G.streak = 0; G.lives--; G.shake = .3; R.sfx("wrong");
   G.bubbles.forEach(function(o){ o.gone = o.ok ? 0 : 2; });
-  popup(CX, GY - 30, "-1 EGG", P.pink);
+  popup(CX, GY - 30, "-1 EGG", P.pink); G.bonk = .6; G.filled = true;
   G.judge = {ok: false, pick: null, late: true};
   G.log.push({id: p.id, ok: false, pick: null});
   G.sub = "result"; G.t = 0; if (G.lives <= 0) G.endAfter = true;
@@ -142,6 +158,9 @@ function step(dt){
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; u.life -= dt * .9; u.y -= 14 * dt; }
   var sub = G.sub;
   if (sub === "ready"){ var cd = countdown(); if (cd && cd !== G.cd){ G.cd = cd; R.sfx("tick"); say(String(cd)); } if (G.t > 3.4) nextSentence(); return; }
+  if (G.hop > 0) G.hop -= dt; if (G.cheer > 0) G.cheer -= dt; if (G.bonk > 0) G.bonk -= dt;
+  if (G.fly){ G.fly.t += dt; if (!G.filled && G.fly.t >= .38){ G.filled = true; renderSign(); R.sfx("pop", 10); burst(gapXY()[0], gapXY()[1], 10, [P.gold, P.cream, "#c9f0d4"]); } if (G.fly.t > .6) G.fly = null; }
+  if (sub === "puff"){ if (G.t >= .75 || RM){ G.sub = "aim"; G.t = 0; renderBubbles(); var fb = layer.querySelector(".pp-b"); if (fb && !R.coarse()) fb.focus({preventScroll: true}); } return; }
   if (sub === "aim"){
     G.aimT += dt;
     if (G.mode === "timed"){ var before = Math.ceil(G.clock); G.clock -= dt; if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) R.sfx("tick"); if (G.clock <= 0){ G.clock = 0; over("TIME UP!"); return; } }
@@ -156,19 +175,47 @@ function step(dt){
   if (sub === "end"){ if (G.t > 1.8) results(); }
 }
 
-/* ---------- drawing ---------- */
+/* ---------- drawing: a farm sky, hills and the fence, the sign on its ropes, soap bubbles, Mugi with her bubble wand ---------- */
+/* the sky: day in Normal and Time Attack; in Endless it turns golden, then night, the further you go */
+var SKIES = [{top: "#8fd0f0", bot: "#e3f4fb", hill1: "#a9d68c", hill2: "#8cc477", stars: 0},
+  {top: "#f29a6b", bot: "#ffe0b0", hill1: "#b8c77a", hill2: "#9aae63", stars: 0},
+  {top: "#1c2547", bot: "#4a4f86", hill1: "#3f5a46", hill2: "#2f4838", stars: 1}];
+function sky(){ if (!G || G.mode !== "endless") return SKIES[0]; return SKIES[G.k >= 30 ? 2 : G.k >= 15 ? 1 : 0]; }
+function scene(t){
+  var S = sky(), gr = g.createLinearGradient(0, 11, 0, FB);
+  gr.addColorStop(0, S.top); gr.addColorStop(1, S.bot); g.fillStyle = gr; g.fillRect(0, 11, W, FB - 11);
+  if (S.stars){ g.fillStyle = "#fff6d6"; for (var s = 0; s < 22; s++){ var sx = (s * 47 + 13) % W, sy = 80 + (s * 31) % 70; if (RM || Math.floor(t * 1.3 + s) % 4) g.fillRect(sx, sy, 1, 1); } }
+  else clouds(t);
+  /* two hills, then the fence */
+  g.fillStyle = S.hill2; hill(-10, FB, 90, 26); hill(70, FB, 120, 20);
+  g.fillStyle = S.hill1; hill(30, FB + 2, 110, 18);
+  fence(FB - 15);
+  g.fillStyle = "#5e9a4c"; g.fillRect(0, FB, W, H - FB);
+  g.fillStyle = "#7fb069"; g.fillRect(0, FB, W, 3);
+  g.fillStyle = "#a9d18e"; for (var gx = 2; gx < W; gx += 7){ g.fillRect(gx, FB - 1, 1, 2); g.fillRect(gx + 2, FB - 2, 1, 3); }
+  g.fillStyle = "#4c8640"; for (gx = 5; gx < W; gx += 11) g.fillRect(gx, FB + 8 + (gx % 3) * 4, 2, 1);
+}
+function hill(x, y, w, h){ g.beginPath(); g.ellipse(x + w / 2, y, w / 2, h, 0, Math.PI, 0); g.fill(); }
+function clouds(t){
+  var cs = [[20, 92, 1], [96, 84, .7], [60, 118, .5]];
+  cs.forEach(function(c, i){ var x = ((c[0] + (RM ? 0 : t * 3 * c[2])) % (W + 40)) - 20, y = c[1];
+    g.fillStyle = "rgba(255,255,255,.92)"; g.fillRect(x, y, 22, 5); g.fillRect(x + 4, y - 3, 10, 3); g.fillRect(x + 12, y - 5, 7, 5);
+    g.fillStyle = "rgba(210,232,245,.9)"; g.fillRect(x + 2, y + 5, 18, 1); });
+}
+function fence(y){
+  g.fillStyle = "#3b2419"; g.fillRect(0, y + 3, W, 3); g.fillRect(0, y + 9, W, 3);
+  g.fillStyle = "#a87650"; g.fillRect(0, y + 3, W, 2); g.fillRect(0, y + 9, W, 2);
+  for (var x = 4; x < W; x += 16){ g.fillStyle = "#3b2419"; g.fillRect(x - 1, y - 1, 5, 16); g.fillStyle = "#c08a5c"; g.fillRect(x, y, 3, 15); g.fillStyle = "#8c5c3e"; g.fillRect(x + 2, y, 1, 15); }
+}
 function draw(now){
   var t = now / 1000;
   g.fillStyle = "#22140e"; g.fillRect(0, 0, W, H);
-  /* the night sky with a few stars, the hill and the ground */
-  g.fillStyle = "#3b2a22"; for (var s = 0; s < 14; s++){ var sx = (s * 37) % W, sy = 80 + (s * 53) % 100; if (RM || Math.floor(t * 1.5 + s) % 3) g.fillRect(sx, sy, 1, 1); }
-  g.fillStyle = "#2d4a2a"; g.fillRect(0, FB, W, H - FB);
-  g.fillStyle = "#7fb069"; g.fillRect(0, FB, W, 3); g.fillStyle = "#a9d18e"; for (var gx = 0; gx < W; gx += 6) g.fillRect(gx, FB - 1, 3, 1);
-  if (state === "title"){ drawTitle(t); return; }
+  scene(t);
+  if (state === "title"){ drawTitle(t); bottomLine(); return; }
   var shx = G && G.shake > 0 && !RM ? Math.round(Math.sin(t * 60) * 2) : 0;
   g.save(); g.translate(shx, 0);
   sign(); hud();
-  if (G){ bubbles(t); shotDraw(); chick(t); }
+  if (G){ bubbles(t); shotDraw(); flyDraw(); mugi(t); chick(t); }
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
@@ -189,67 +236,134 @@ function hud(){
   else if (G.streak > 1) txt("x" + G.streak, W - 3, 2, P.teal, {align: "right"});
 }
 function egg(x, y){ g.fillStyle = "#fffcf0"; g.fillRect(x + 1, y, 4, 1); g.fillRect(x, y + 1, 6, 5); g.fillRect(x + 1, y + 6, 4, 1); g.fillStyle = "#e9d9c2"; g.fillRect(x + 4, y + 3, 1, 3); }
-/* the wooden sign the sentence hangs on (the words are HTML over it) */
+/* the sentence's sign: warm parchment in a wooden frame, hung on two ropes (the words are HTML over it) */
 function sign(){
-  g.fillStyle = "#1a0f0a"; g.fillRect(3, SY + 1, W - 6, SH);
-  g.fillStyle = "#fbf5ea"; g.fillRect(4, SY, W - 8, SH - 1);
-  g.fillStyle = "#3b2419"; g.fillRect(4, SY, W - 8, 1); g.fillRect(4, SY + SH - 2, W - 8, 1); g.fillRect(4, SY, 1, SH - 1); g.fillRect(W - 5, SY, 1, SH - 1);
-  g.fillStyle = "#8c5c3e"; g.fillRect(20, SY + SH - 1, 3, 4); g.fillRect(W - 23, SY + SH - 1, 3, 4);
+  g.fillStyle = "#6b4a36"; g.fillRect(22, 11, 1, SY - 10); g.fillRect(W - 23, 11, 1, SY - 10);
+  g.fillStyle = "#1a0f0a"; g.fillRect(3, SY + 2, W - 6, SH);
+  g.fillStyle = "#3b2419"; g.fillRect(3, SY, W - 6, SH);
+  g.fillStyle = "#a87650"; g.fillRect(4, SY + 1, W - 8, SH - 2);
+  g.fillStyle = "#c08a5c"; g.fillRect(4, SY + 1, W - 8, 1);
+  g.fillStyle = "#f6ead2"; g.fillRect(7, SY + 4, W - 14, SH - 8);
+  g.fillStyle = "#e8d6b6"; g.fillRect(7, SY + SH - 5, W - 14, 1);
+  g.fillStyle = "#3b2419"; [[5, SY + 2], [W - 7, SY + 2], [5, SY + SH - 4], [W - 7, SY + SH - 4]].forEach(function(n){ g.fillRect(n[0], n[1], 2, 2); });
+  g.fillStyle = "#e9c46a"; g.fillRect(21, SY - 1, 3, 2); g.fillRect(W - 24, SY - 1, 3, 2);
+}
+/* soap bubbles: a pastel tint, a darker rim, a white glint and two tiny colored glints; they bob out of step */
+function bobT(b){ return RM ? 0 : Math.sin(b.ph + title.t * b.sp) * 2.2; }
+function bob(b){ return b.y + bobT(b); }
+function bx(b){ return b.x + (RM ? 0 : Math.sin(b.ph * 1.7 + title.t * b.sp * .6) * 1.4); }
+function bubble(x, y, r, tint, fade){
+  if (fade){ g.save(); g.globalAlpha = .32; bubble(x, y, r, tint, false); g.restore(); return; }   /* the ones left over fade back */
+  g.fillStyle = tint[1]; circ(x, y, r);
+  g.fillStyle = tint[0]; circ(x, y, r - 1.5);
+  g.fillStyle = "rgba(255,255,255,.35)"; circ(x - r * .15, y - r * .15, r * .62);
+  g.fillStyle = tint[0]; circ(x + r * .08, y + r * .1, r * .55);
+  g.fillStyle = "#ffffff"; g.fillRect(Math.round(x - r * .55), Math.round(y - r * .5), 4, 2); g.fillRect(Math.round(x - r * .62), Math.round(y - r * .36), 2, 3);
+  g.fillStyle = "#ffd3e1"; g.fillRect(Math.round(x + r * .5), Math.round(y + r * .3), 2, 1);
+  g.fillStyle = "#fff1b0"; g.fillRect(Math.round(x + r * .35), Math.round(y + r * .5), 1, 1);
 }
 function bubbles(t){
+  var puff = G.sub === "puff";
   G.bubbles.forEach(function(b, i){
     if (b.gone === 1) return;
-    var y = bob(b), r = b.r, fade = b.gone === 2;
-    if (G.sub === "result" && b.ok && !G.judge.ok){
-      /* the right one glows */
-      g.fillStyle = "rgba(242,207,107,.35)"; circ(b.x, y, r + 4);
-    }
-    g.fillStyle = fade ? "rgba(90,70,60,.5)" : "#7cc4c2"; circ(b.x, y, r);
-    g.fillStyle = fade ? "rgba(60,45,38,.6)" : "#cfe7f7"; circ(b.x, y, r - 2);
-    g.fillStyle = fade ? "rgba(255,255,255,.08)" : "rgba(255,255,255,.85)"; g.fillRect(Math.round(b.x - r * .5), Math.round(y - r * .55), 4, 2); g.fillRect(Math.round(b.x - r * .6), Math.round(y - r * .4), 2, 3);
-    if (!fade && !R.coarse()) txt(String(i + 1), b.x, y + r - 9, "#1f5a5c", {align: "center"});   /* the key that fires at it */
+    var f = puff ? Math.max(0, Math.min(1, (G.t - b.d) / .5)) : 1;
+    if (puff && f <= 0) return;
+    var e = 1 - Math.pow(1 - f, 3), x = WAND.x + (bx(b) - WAND.x) * e, y = WAND.y + (bob(b) - WAND.y) * e, r = Math.max(3, b.r * (.3 + .7 * e));
+    if (G.sub === "result" && b.ok && !G.judge.ok){ g.fillStyle = "rgba(255,214,92,.45)"; circ(x, y, r + 4); }
+    bubble(x, y, r, b.tint, b.gone === 2);
+    if (G.streak >= 3 && !b.gone && !RM && Math.floor(t * 4 + i) % 3 === 0){ g.fillStyle = "#fff6d6"; g.fillRect(Math.round(x + r * .8), Math.round(y - r * .9), 1, 3); g.fillRect(Math.round(x + r * .8) - 1, Math.round(y - r * .9) + 1, 3, 1); }
+    if (!b.gone && G.sub === "aim" && !R.coarse()) txt(String(i + 1), x, y + r - 9, "#3b2a22", {align: "center"});   /* the key that fires at it */
   });
 }
 function circ(x, y, r){ g.beginPath(); g.arc(Math.round(x), Math.round(y), r, 0, Math.PI * 2); g.fill(); }
 function shotDraw(){
   if (!G.shot || G.sub !== "fly") return; var s = G.shot, f = Math.min(1, s.t / TUNE.flight);
   var x = s.x0 + (s.x1 - s.x0) * f, y = s.y0 + (s.y1 - s.y0) * f - Math.sin(f * Math.PI) * 10;
-  g.fillStyle = "rgba(242,207,107,.4)"; for (var k = 1; k <= 3; k++){ var ff = Math.max(0, f - k * .08); g.fillRect(Math.round(s.x0 + (s.x1 - s.x0) * ff), Math.round(s.y0 + (s.y1 - s.y0) * ff - Math.sin(ff * Math.PI) * 10), 2, 2); }
+  g.fillStyle = "rgba(255,214,92,.55)"; for (var k = 1; k <= 3; k++){ var ff = Math.max(0, f - k * .08); g.fillRect(Math.round(s.x0 + (s.x1 - s.x0) * ff), Math.round(s.y0 + (s.y1 - s.y0) * ff - Math.sin(ff * Math.PI) * 10), 2, 2); }
   g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(x) - 1, Math.round(y) - 1, 3, 3); g.fillStyle = "#3b2419"; g.fillRect(Math.round(x), Math.round(y), 1, 1);
+}
+/* the right particle zips up into the blank: a gold spark with a trail */
+function gapXY(){
+  var el = signEl.querySelector(".pp-gap"); if (!el) return [W / 2, SY + 20];
+  var r = cv.getBoundingClientRect(), q = el.getBoundingClientRect(), k = W / r.width;
+  return [(q.left + q.width / 2 - r.left) * k, (q.top + q.height / 2 - r.top) * k];
+}
+function flyDraw(){
+  if (!G.fly) return; var f = Math.min(1, G.fly.t / .38), to = gapXY(), e = 1 - Math.pow(1 - f, 2);
+  for (var k = 0; k < 6; k++){ var ff = Math.max(0, e - k * .05), x = G.fly.x0 + (to[0] - G.fly.x0) * ff, y = G.fly.y0 + (to[1] - G.fly.y0) * ff - Math.sin(ff * Math.PI) * 14;
+    g.fillStyle = k ? "rgba(255,230,140," + (.7 - k * .1) + ")" : "#fff6d6"; g.fillRect(Math.round(x) - (k ? 0 : 1), Math.round(y) - (k ? 0 : 1), k ? 2 : 3, k ? 2 : 3); }
+}
+/* Mugi on the left with her bubble wand: she lifts it and puffs when new bubbles come, cheers on a right answer */
+function mugi(t){
+  if (!SP.mugi) return;
+  var puff = G && G.sub === "puff" && G.t < .6, cheer = G && G.cheer > 0;
+  var y = GY - 26 - (cheer && !RM ? Math.abs(Math.sin(G.cheer * 9)) * 2 : 0);
+  g.drawImage(SP.mugi, 6, y, 20, 32);
+  wand(26, y + 16, puff ? 1 : 0, t);
+}
+function wand(hx, hy, up, t){
+  /* a stick from her hand, a ring on top; lifted while she puffs */
+  var tx = hx + 5, ty = hy - (up ? 10 : 7);
+  g.fillStyle = "#3b2419"; for (var k = 0; k <= 5; k++) g.fillRect(Math.round(hx + (tx - hx) * k / 5), Math.round(hy + (ty - hy) * k / 5), 1, 1);
+  g.fillStyle = "#f3a3a8"; g.fillRect(tx - 2, ty - 5, 5, 1); g.fillRect(tx - 2, ty - 1, 5, 1); g.fillRect(tx - 3, ty - 4, 1, 3); g.fillRect(tx + 3, ty - 4, 1, 3);
+  g.fillStyle = "rgba(207,231,247,.8)"; g.fillRect(tx - 2, ty - 4, 5, 3);
+  WAND.x = tx; WAND.y = ty - 3;
+  if (up && !RM && Math.floor(t * 12) % 2){ g.fillStyle = "#ffffff"; g.fillRect(tx + 4, ty - 7, 2, 2); }
 }
 function chick(t){
   var spr = SP.chick;
-  if (G.sub === "result") spr = G.judge.ok ? (SP.happy || SP.chick) : (SP.bonk || SP.chick);
+  if (G.bonk > 0) spr = SP.bonk || SP.chick;
+  else if (G.cheer > 0) spr = SP.happy || SP.chick;
   else if (G.sub === "fly") spr = SP.wings || SP.chick;
-  else if (!RM && Math.floor(t * 2) % 2) spr = SP.step || SP.chick;
-  if (spr) worn(spr, CX - 10, GY - 18);
-  if (SP.mugi) g.drawImage(SP.mugi, 6, GY - 26, 20, 32);
-  /* the aim line to the bubble you're on (keyboard focus) */
-  var f = document.activeElement && document.activeElement.classList && document.activeElement.classList.contains("pp-b") ? +document.activeElement.getAttribute("data-i") : -1;
-  if (G.sub === "aim" && f > -1 && G.bubbles[f] && !RM){ var b = G.bubbles[f], y = bob(b); g.fillStyle = "rgba(242,207,107,.6)"; for (var k = 1; k < 8; k++){ var ff = k / 8; g.fillRect(Math.round(CX + (b.x - CX) * ff), Math.round(GY - 14 + (y - GY + 14) * ff), 1, 1); } }
+  else if (!RM && G.sub === "aim" && Math.floor(t * 2) % 2) spr = SP.step || SP.chick;
+  if (!spr) return;
+  /* she turns toward the bubble she's aiming at and hops when she fires; a little hop of joy when it's right */
+  var f = focusIdx(), face = G.sub === "fly" || G.sub === "result" ? (G.face || 0) : f > -1 && G.bubbles[f] ? (G.bubbles[f].x < CX - 4 ? -1 : 1) : 0;
+  var hop = RM ? 0 : G.hop > 0 ? Math.sin((1 - G.hop / .22) * Math.PI) * 5 : G.cheer > 0 ? Math.abs(Math.sin(G.cheer * 10)) * 4 : 0;
+  var x = CX - 10, y = GY - 18 - Math.round(hop);
+  if (face < 0){ g.save(); g.translate(x + 20, y); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); } else worn(spr, x, y);
+  if (G.sub === "aim" && f > -1 && G.bubbles[f] && !RM){ var b = G.bubbles[f], by = bob(b); g.fillStyle = "rgba(255,214,92,.75)"; for (var k = 1; k < 8; k++){ var ff = k / 8; g.fillRect(Math.round(CX + (bx(b) - CX) * ff), Math.round(GY - 14 + (by - GY + 14) * ff), 1, 1); } }
 }
-function big(t, sub, y){ g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(0, y - 6, W, sub ? 34 : 24); R.text(g, t, W / 2, y, P.gold, {align: "center", scale: 2, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 17, P.cream, {align: "center"}); }
+function focusIdx(){ var a = document.activeElement; return a && a.classList && a.classList.contains("pp-b") ? +a.getAttribute("data-i") : -1; }
+function big(t, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, y - 6, W, sub ? 34 : 24); R.text(g, t, W / 2, y, P.gold, {align: "center", scale: 2, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 17, P.cream, {align: "center"}); }
 function bottomLine(){
   g.fillStyle = "#1a0f0a"; g.fillRect(0, H - 11, W, 11);
-  var t = !G ? "" : G.sub === "aim" ? (R.coarse() ? "TAP THE BUBBLE THAT FITS" : "CLICK OR PRESS 1-4") : G.sub === "result" || G.sub === "fly" || G.sub === "end" ? "" : "";
-  if (t) txt(t, W / 2, H - 9, P.stone3 || "#b8a48c", {align: "center"});
+  var t = state === "play" && G && G.sub === "aim" ? (R.coarse() ? "TAP THE BUBBLE THAT FITS" : "CLICK A BUBBLE OR PRESS 1-4") : "";
+  if (t) txt(t, W / 2, H - 9, "#d8c4a6", {align: "center"});
 }
+/* the title: the name on a sign, Mugi puffing は が を に bubbles, the chick looking up at them */
+var TB = [{t: "は", x: 42, y: 100, r: 19, ph: 0, sp: 2, tint: TINTS[0]}, {t: "が", x: 116, y: 94, r: 18, ph: 2, sp: 2.4, tint: TINTS[1]},
+  {t: "を", x: 62, y: 146, r: 18, ph: 4, sp: 2.2, tint: TINTS[3]}, {t: "に", x: 118, y: 140, r: 20, ph: 1, sp: 1.9, tint: TINTS[2]}];
 function drawTitle(t){
-  R.text(g, "PARTICLE", W / 2, 14, P.cream, {align: "center", scale: 2, shadow: P.ink});
-  R.text(g, "POP!", W / 2, 34, P.gold, {align: "center", scale: 3, shadow: P.ink});
-  /* a demo: は bubble floats, the chick fires, it pops */
-  var cyc = RM ? 0 : t % 3.2, spots = [[46, 96, "は"], [114, 92, "が"], [54, 140, "を"], [110, 136, "に"]];
-  spots.forEach(function(s, i){
-    var popped = i === 2 && cyc > 1.6 && cyc < 2.6; if (popped) return;
-    var y = s[1] + (RM ? 0 : Math.sin(t * 2 + i) * 2);
-    g.fillStyle = "#7cc4c2"; circ(s[0], y, 17); g.fillStyle = "#cfe7f7"; circ(s[0], y, 15);
-    g.fillStyle = "rgba(255,255,255,.85)"; g.fillRect(s[0] - 9, Math.round(y) - 10, 4, 2);
+  g.fillStyle = "#1a0f0a"; g.fillRect(0, 0, W, 11);
+  g.fillStyle = "#3b2419"; g.fillRect(16, 16, W - 32, 52); g.fillStyle = "#a87650"; g.fillRect(17, 17, W - 34, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(18, y, W - 36, 1);
+  g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
+  R.text(g, "PARTICLE", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
+  R.text(g, "POP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
+  /* every few seconds the chick fires at を and it pops, then Mugi puffs a new one */
+  var cyc = RM ? 0 : t % 4, gone = cyc > 1.55 && cyc < 2.9; title.gone = gone;
+  TB.forEach(function(b, i){
+    if (i === 2 && gone) return;
+    var f = i === 2 && cyc >= 2.9 && cyc < 3.4 ? (cyc - 2.9) / .5 : 1, e = 1 - Math.pow(1 - f, 3);
+    b.cx = WAND.x + (b.x - WAND.x) * e; b.cy = WAND.y + (b.y + (RM ? 0 : Math.sin(b.ph + t * b.sp) * 2.2) - WAND.y) * e; b.cr = Math.max(3, b.r * (.3 + .7 * e)); b.hidden = f < 1;
+    bubble(b.cx, b.cy, b.cr, b.tint, false);
   });
-  if (!RM && cyc > 1.2 && cyc < 1.6){ var f = (cyc - 1.2) / .4; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + (54 - CX) * f), Math.round(GY - 14 + (140 - GY + 14) * f), 3, 3); }
-  if (!RM && cyc > 1.6 && cyc < 1.7) burst(54, 140, 3);
+  if (!RM && cyc > 1.2 && cyc < 1.55){ var f2 = (cyc - 1.2) / .35; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + (62 - CX) * f2), Math.round(GY - 14 + (146 - GY + 14) * f2) - Math.round(Math.sin(f2 * Math.PI) * 8), 3, 3); }
+  if (!RM && cyc > 1.55 && cyc < 1.6 && !title.burst){ title.burst = 1; burst(62, 146, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
-  if (SP.chick) worn(cyc > 1.6 && cyc < 2.6 ? (SP.happy || SP.chick) : SP.chick, CX - 10, GY - 18);
-  if (SP.mugi) g.drawImage(SP.mugi, 6, GY - 26, 20, 32);
+  if (SP.mugi){ g.drawImage(SP.mugi, 6, GY - 26, 20, 32); wand(26, GY - 10, cyc >= 2.8 && cyc < 3.4 ? 1 : 0, t); }
+  var spr = gone && cyc < 2.4 ? (SP.happy || SP.chick) : cyc > 1.1 && cyc < 1.55 ? (SP.wings || SP.chick) : SP.chick, hop = !RM && cyc > 1.2 && cyc < 1.45 ? Math.sin((cyc - 1.2) / .25 * Math.PI) * 5 : 0;
+  if (spr){ g.save(); g.translate(CX + 10, GY - 18 - Math.round(hop)); g.scale(-1, 1); worn(spr, 0, 0); g.restore(); }
+  titleLabels();
+}
+/* the title bubbles' particles are HTML (a crisp Japanese font); they follow the bubbles */
+function titleLabels(){
+  var box = document.getElementById("tlab"); if (!box) return;
+  var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = r.width / W;
+  box.style.left = Math.round(r.left - s.left) + "px"; box.style.top = Math.round(r.top - s.top) + "px";
+  [].forEach.call(box.children, function(el, i){ var b = TB[i]; if (!b || b.cx == null) return; var d = b.cr * 2 * k;
+    el.style.display = b.hidden || (i === 2 && title.gone) ? "none" : "grid";
+    el.style.left = Math.round((b.cx - b.cr) * k) + "px"; el.style.top = Math.round((b.cy - b.cr) * k) + "px"; el.style.width = el.style.height = Math.round(d) + "px"; el.style.fontSize = Math.round(d * .46) + "px"; });
 }
 
 /* ---------- the HTML layer: the sentence on the sign, the bubbles' labels (buttons), Mugi's note, Next ---------- */
@@ -261,7 +375,7 @@ function place(el, x, y, w, h){
 }
 function renderSign(){
   if (!G || !G.cur){ signEl.innerHTML = ""; return; }
-  var p = G.cur, done = G.sub === "result";
+  var p = G.cur, done = G.sub === "result" && G.filled;
   var len = plain(p.ja).length;   /* a long sentence gets a smaller size, so no lone character wraps onto a line of its own */
   signEl.innerHTML = '<p class="pp-ja' + (len > 24 ? ' xl' : len > 18 ? ' l' : '') + '" lang="ja">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p><p class="pp-en">' + esc(p.en) + '</p>';
 }
@@ -281,11 +395,11 @@ function stripMd(s){ return String(s).replace(/\*\*([^*]+)\*\*/g, "$1").replace(
 function syncBar(){ barEl.hidden = !(state === "play" && G && G.sub === "result" && !paused); }
 function layout(){
   if (!G){ return; }
-  place(signEl, 6, SY + 1, W - 12, SH - 3);
+  place(signEl, 8, SY + 4, W - 16, SH - 8);   /* the parchment inside the frame */
   var k = place(layer.querySelector(".pp-bs"), 0, 0, W, H);
   layer.querySelector(".pp-bs").style.height = Math.round(H * k) + "px";
   [].forEach.call(layer.querySelectorAll(".pp-b"), function(el){ var b = G.bubbles[+el.getAttribute("data-i")]; if (!b) return; var d = (b.r * 2 - 4) * k;
-    el.style.left = Math.round((b.x - b.r + 2) * k) + "px"; el.style.top = Math.round((bob(b) - b.r + 2) * k) + "px"; el.style.width = el.style.height = Math.round(d) + "px";
+    el.style.left = Math.round((bx(b) - b.r + 2) * k) + "px"; el.style.top = Math.round((bob(b) - b.r + 2) * k) + "px"; el.style.width = el.style.height = Math.round(d) + "px";
     el.style.fontSize = Math.round(Math.min(d * .42, d * 1.5 / Math.max(1.6, b.t.length * 1.05))) + "px"; });
   place(noteEl, 6, FY + 2, W - 12, null);
   place(barEl, 6, GY - 4, W - 12, 24);
@@ -304,13 +418,13 @@ function setPaused(b){
   else { R.session.on(); AFX.musicStart(song()); say("Game resumed."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? 'Tap the bubble with the particle that fits the gap. After each answer, tap <b>Next</b>.' :
+  return '<p class="rg-keys">' + (R.coarse() ? 'Tap the bubble with the particle that fits the blank. After each answer, tap <b>Next</b>.' :
     'Click a bubble, or press its number <kbd>1</kbd>–<kbd>4</kbd>. <kbd>Space</kbd> or <kbd>Enter</kbd> goes on after an answer. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">Each sentence has one gap. Particles like <span lang="ja">は</span>, <span lang="ja">が</span>, <span lang="ja">を</span> and <span lang="ja">に</span> show what each word does in the sentence. Read the whole sentence and the English, then pop the particle that fits.</p>' +
+    '<p class="rg-keys">Each sentence has one blank. Particles like <span lang="ja">は</span>, <span lang="ja">が</span>, <span lang="ja">を</span> and <span lang="ja">に</span> show what each word does in the sentence. Read the whole sentence and the English meaning, then tap the particle that fits.</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
@@ -337,7 +451,7 @@ function panelTitle(){
     '<p class="rg-hint" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    '<p class="intro">A Japanese sentence with one gap hangs on the sign, with its English under it. Particle bubbles float in the field: <b>pop the one that fits</b>, and the chick fires a seed at it. The right particle drops into the gap. If you pick a wrong one, Mugi explains why it doesn’t fit, and the game waits until you tap <b>Next</b>.</p>' +
+    '<p class="intro">A Japanese sentence with one blank hangs on the sign, with the English meaning under it. Mugi blows particle bubbles into the field: <b>tap the one that fits</b>, and the chick fires a seed to pop it. The right particle flies up into the blank. After each answer, Mugi’s note says why the particle fits (or why your pick doesn’t), and the game waits until you tap <b>Next</b>.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
@@ -391,7 +505,8 @@ function mount(){
     '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Particle Pop game screen. A Japanese sentence with a gap is on the sign; the particle bubbles are buttons under it." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="pp-layer" id="layer" hidden data-nosay><div class="pp-sign" id="sign" aria-live="off"></div><div class="pp-bs" role="group" aria-label="Particles"></div><p class="pp-note" id="note" hidden aria-live="polite"></p>' +
     '<div class="pp-bar" id="ppbar" hidden><button type="button" class="pp-next" id="ppnext">Next<span aria-hidden="true"> ▶</span></button></div></div>' +
-    '<div class="rg-menu" id="menu" hidden></div></div></div>' +
+    '<div class="pp-tlab" id="tlab" aria-hidden="true" lang="ja">' + TB.map(function(b){ return '<span>' + b.t + '</span>'; }).join("") + '</div>' +
+    '<div class="rg-menu" id="menu" hidden data-nosay></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
   cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live");
@@ -419,7 +534,7 @@ function mount(){
     hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
     start: function(){ start(); }});
-  loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G && !paused) layout(); startCard.frame(state === "title"); }); loop.start();
+  loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G && !paused) layout(); startCard.frame(state === "title"); var tl = document.getElementById("tlab"); if (tl) tl.hidden = state !== "title" || startCard.isOpen(); }); loop.start();
   panelTitle(); sizeCrt();
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play") setPaused(true); });
