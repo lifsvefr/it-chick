@@ -709,13 +709,12 @@ function drawTitle(now){
     chickAt(C.x, ty, step ? SP.step : SP.chick); sign(gute, C.x, ty, "carry", 5 + step); }
   else chickAt(C.x + 12, ty, cyc < 4.4 ? SP.wings : SP.happy);
   for (i = 0; i < PARTS.length; i++){ var p = PARTS[i]; if (p.life <= 0) continue; p.life -= 1 / 60; p.x += p.vx / 60; p.y += p.vy / 60; p.vy += 110 / 60; g.fillStyle = p.c; g.fillRect(Math.round(p.x), Math.round(p.y), 2, 2); }
-  /* the strip: the best score, the line, TAP TO START */
+  /* the strip under the field: the game's one-line hook */
   g.fillStyle = P.night; g.fillRect(0, STRIP, W, H - STRIP); g.fillStyle = P.ink; g.fillRect(0, STRIP, W, 1);
   var b = AFX.top(store(), BOARD[modeOf()]);
-  ht("Plant each event in its place in time!", W / 2, STRIP + 7, {f: "vt", sz: 8.4, col: P.cream, al: "center", mw: W - 8});
-  /* TAP TO START and YOUR BEST share the line when both fit; when they don't, YOUR BEST shows while TAP TO START blinks off
-     (with reduced motion TAP TO START stays, and YOUR BEST is in the panel under the screen) */
-  /* the start card (Retro.StartCard) on the bottom of the screen: mode, deck, your best and Start */
+  /* the one-line hook, on two lines so it is as large as the other games' (owner, Dec 2026: legible first) */
+  ht("Plant each event", W / 2, STRIP + 6, {f: "vt", sz: 10.5, col: P.cream, al: "center", mw: W - 8});
+  ht("in its place in time!", W / 2, STRIP + 16, {f: "vt", sz: 10.5, col: P.cream, al: "center", mw: W - 8});
 }
 
 /* ---------- page ---------- */

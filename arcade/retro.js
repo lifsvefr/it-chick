@@ -114,6 +114,7 @@ R.sprites = function(){ return root.ChickPix ? root.ChickPix.sprites() : {}; };
    pause and sound, the stage fills the rest of the screen, and the browser can't scroll, zoom or pull-to-refresh.
    Retro.play(false) gives the page back (it scrolls normally on the title and results screens). */
 var SCREENS = [], tmBound = false;
+R.REF = 256;   /* the title screen's height in game pixels, the same in every game (see S.fit) */
 R.playing = function(){ return document.documentElement.classList.contains("rg-playing"); };
 R.coarse = function(){ return !!(root.matchMedia && root.matchMedia("(pointer: coarse)").matches); };
 R.play = function(on){
@@ -148,13 +149,20 @@ R.Screen = function(canvas, w, h, opt){
     } else {
       ah = Math.max(200, opt.maxH ? opt.maxH() : root.innerHeight);
       /* the title menu's strip sits under the screen: leave room for it, but never push a 1x screen under 2x (that halves it) */
-      if (R.below) ah = Math.max(ah - R.below, Math.min(ah, 2 * h / dpr));
+      if (R.below) ah = Math.max(ah - R.below, Math.min(ah, 2 * R.REF / dpr));
+      /* but never so small it can't be read: at least 80% of the cabinet's width (a short phone scrolls a little instead) */
+      ah = Math.max(ah, .8 * aw * R.REF / w);
     }
-    var fit = Math.min(aw * dpr / w, ah * dpr / h), fl = Math.floor(fit);
+    /* owner, Dec 2026: every game opens at the SAME size. Off play mode, each screen is sized as if it were R.REF rows tall
+       (the tallest title scene, Dye Shed's), so all are equally wide; a shorter scene is centered in that box and a taller
+       one (Bug Hunt's extra garden on a tall phone) shows its top R.REF rows. */
+    var play = R.playing(), hh = play ? h : R.REF;
+    var fit = Math.min(aw * dpr / w, ah * dpr / hh), fl = Math.floor(fit);
     var s = fit < 2 || fit - fl < .12 ? Math.max(1, fl) : fit, k = Math.min(8, Math.max(1, Math.ceil(s - 1e-6)));
     if (canvas.width !== w * k || canvas.height !== h * k){ canvas.width = w * k; canvas.height = h * k; }
     S.k = k; S.scale = s / dpr;
     canvas.style.width = (w * s / dpr) + "px"; canvas.style.height = (h * s / dpr) + "px";
+    if (opt.box){ opt.box.style.height = play ? "" : Math.round(R.REF * s / dpr + 6 + (R.below || 6)) + "px";   /* + the cabinet's padding (box-sizing: border-box) */ canvas.style.alignSelf = !play && h > R.REF ? "start" : ""; }
     (opt.overlays || []).forEach(function(o){ if (!o) return; o.style.left = canvas.offsetLeft + "px"; o.style.top = canvas.offsetTop + "px"; o.style.width = canvas.style.width; o.style.height = canvas.style.height; });
     S.present(); if (opt.onFit) opt.onFit(S);
   };
@@ -324,7 +332,7 @@ R.StartCard = function(scr, cv, o){
   }
   function renderBar(){
     var gs = o.groups() || [], note = o.note ? o.note() : "";
-    bar.innerHTML = (note ? '<p class="rg-tbest">' + esc(note) + '</p>' : '') +
+    bar.innerHTML = (note ? '<p class="rg-tbest">' + esc(note) + '</p>' : '<p class="rg-tbest" aria-hidden="true">&nbsp;</p>') +   /* the line is kept, so START sits in the same place in every game */
       '<button type="button" class="rg-tgo">' + esc(lab()) + '<span aria-hidden="true"> ▶</span></button>' +
       /* short choices share a line; a course or deck name (a long list) gets a line of its own, never split in two */
       '<div class="rg-trow"><p class="rg-tnow">' + shortLine(gs.filter(function(gr){ return !gr.select; }).map(nameOf)) +
@@ -394,7 +402,8 @@ R.StartCard = function(scr, cv, o){
       /* owner, Dec 2026: the menu sits UNDER the title scene (the screen grows taller), so it never covers the chick or Mugi */
       below(bar.offsetHeight);
       var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = [r.left - s.left, r.top - s.top, r.width, r.height, s.bottom, bar.offsetHeight].map(Math.round).join(",");
-      if (k !== key){ key = k; bar.style.left = "0px"; bar.style.width = "100%";   /* full width: its height never depends on the scene's size */ bar.style.bottom = "auto"; bar.style.top = Math.round(r.bottom - s.top) + "px"; place(opt, r, s, true); }
+      if (k !== key){ key = k; bar.style.left = "0px"; bar.style.width = "100%"; bar.style.top = "auto"; bar.style.bottom = "0px";   /* full width, fixed height: the same in every game */
+        var vis = {left: r.left, width: r.width, top: Math.max(r.top, s.top), height: Math.min(r.height, s.height - bar.offsetHeight - 6 - Math.max(0, r.top - s.top))}; place(opt, vis, s, true); }
     },
     isOpen: function(){ return open; },
     focus: function(){ var b = bar.querySelector(".rg-tgo"); if (b) b.focus({preventScroll: true}); }

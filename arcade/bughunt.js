@@ -1285,7 +1285,7 @@ function mount(){
     if (aw > 0 && ah > 0) H = Math.max(240, Math.min(320, Math.floor(W * ah / aw))); })();
   thumb = {fit: function(){}, set: function(){}};   /* no thumb strip: a tap on a line hops there and pecks */
   screen = R.Screen(cv, W, H, {box: scr, thumb: 0, overlays: [scr.querySelector(".crt")], onFit: function(){ thumb.fit(); },
-    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 12); }});
+    maxH: function(){ var top = cab.getBoundingClientRect().top + window.scrollY; return Math.max(320, window.innerHeight - top - 28); }});   /* the same as every retro game (one size for all) */
   g = BASE = screen.ctx; TOP = document.createElement("canvas"); TOP.width = W; TOP.height = H; TG = TOP.getContext("2d"); TG.imageSmoothingEnabled = false; sprites();
   if (document.fonts && document.fonts.load) document.fonts.load('20px "VT323"').then(fontsReady, function(){});
   /* the control zone: the path and the strip under the screen (a slide walks the chick); a tap on a line sends her under it */

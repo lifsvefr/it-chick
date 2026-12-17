@@ -476,7 +476,9 @@ function drawTitle(t){
   g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
   R.text(g, "PARTICLE", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
   R.text(g, "POP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
-  txt("Pop the particle that fits!", W / 2, 72, P.cream, {align: "center", shadow: P.ink});   /* the one-line hook, like the other games */
+  /* the one-line hook, like the other games: cream on a dark strip (owner, Dec 2026: on the bare sky it was hard to read) */
+  g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(8, 69, W - 16, 13);
+  txt("Pop the particle that fits!", W / 2, 72, P.cream, {align: "center"});
   /* every few seconds the chick fires at を and it pops (Mugi cheers), then Mugi blows a new one */
   var cyc = RM ? 0 : t % 4, gone = cyc > 1.55 && cyc < 2.9; title.gone = gone;
   var mf = cyc >= 2.8 && cyc < 2.9 ? "raise" : cyc >= 2.9 && cyc < 3.4 ? "blow" : gone && cyc < 2.4 ? "cheer" : "idle";

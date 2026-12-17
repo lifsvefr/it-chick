@@ -566,7 +566,7 @@ function drawTitle(now){
   var ts = meas("SYLLABLE", 3) <= W - 8 ? 3 : 2;
   R.text(g, "SYLLABLE", W / 2, 14, P.cream, {align: "center", scale: ts, shadow: P.ink});
   R.text(g, "STOMP!", W / 2, 40, P.gold, {align: "center", scale: ts, shadow: P.ink});
-  txt("Find the strong syllable!", W / 2, 70, P.stone3, {align: "center"});
+  txt("Find the strong syllable!", W / 2, 70, P.cream, {align: "center"});
   var syl = ["pho", "tog", "ra", "pher"], n = 4, cw = crateW(n), spb = .5, L = 8, b = RM ? 1 : (t / spb) % L - 2;
   for (var i = 0; i < n; i++){ var x = Math.round(crateX(i, n)), cwi = Math.round(crateX(i, n) + cw) - x, on = i === 1 && b >= .9 && b < 2.4, y = BY - (on ? 3 : 0);
     g.fillStyle = on ? P.gold2 : P.ink; g.fillRect(x, y, cwi, BH + (on ? 3 : 0)); g.fillStyle = on ? P.gold : P.wood; g.fillRect(x + 1, y + 1, cwi - 2, BH - 2 + (on ? 3 : 0));
