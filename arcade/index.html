@@ -27,7 +27,7 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=14"></script>
+<script src="../shared/arcadefx.js?v=15"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="prizes.css?v=1">
@@ -1042,7 +1042,7 @@ function home(){
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Japanese</h2><span class="small muted" lang="ja">日本語</span><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+(jo ? "Hide" : "Show 11 games")+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+
       card("rain","Kana Rain","rain","Catch the kana","c1")+
-      card("type","Kana Keys","type","Type readings","c3")+
+      card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Word to meaning","c5")+
       card("match","Kanji Match","match","Kanji to reading","c2")+
       card("pairs","Pair Up","pairs","Kanji pairs","c4")+
@@ -1171,7 +1171,8 @@ var MODES = {
   /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
   color:    {def:"relaxed", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
   colorplay:{def:"endless", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"colorplay.relaxed", timed:"colorplay.timed", endless:"colorplay.endless"}},
-  type:     {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit. 3 eggs.","Normal"],["timed","Time Attack","90 seconds. Type as many as you can!","90 sec"]], board:{relaxed:"type", timed:"type.timed"}},
+  /* Kana Keys (arcade/keys.html, rebuilt as a retro game Dec 2026): its chips live on its own title screen; the hub reads arcade.modes.type for the score plate */
+  type:     {def:"relaxed", list:[["relaxed","Normal","20 words, 3 eggs.","Normal"],["timed","Time Attack","90 seconds of typing.","Time Attack"],["endless","Endless","The cats get faster; 3 eggs.","Endless"]], board:{relaxed:"type", timed:"type.timed", endless:"type.endless"}},
   /* Bug Hunt (arcade/bug.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.bug for the score plate */
   bug:      {def:"normal", list:[["normal","Normal","No time limit. Shoot the line with the bug.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Bugs keep coming. How far can you go?","Endless"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
@@ -1194,8 +1195,8 @@ var MODES = {
   "match.timed":513,        /* 20 × (10 + streak + whole seconds left on the bar, 9 down to 6) = 512 */
   "pairs.relaxed":601,      /* 6 pairs × 100, no slips = 600 */
   "rain.relaxed":1086,      /* 25 × (20 + 3 a streak step, max +30) = 1,085 */
-  "rain.timed":3676,        /* 90 s at a strong human pace, 1.2 s a catch = 75 caught × about 49: 3,675 */
-  "type.timed":1351});      /* Hear it: 90 s at a strong human pace, 2.5 s a word = 36 words × (20 + 2 a streak step, max +20): 1,350 */
+  "rain.timed":3676});      /* 90 s at a strong human pace, 1.2 s a catch = 75 caught × about 49: 3,675 */
+/* Kana Keys' boards (type, type.timed, type.endless) are set in shared/arcadefx.js with the game's own scoring */
 function modeOf(g){ var M = MODES[g]; if (!M) return null; var a = ICA.load().arcade, m = a.modes && a.modes[g]; return M.list.some(function(x){ return x[0] === m; }) ? m : M.def; }
 function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){ return x[0] === m; })[0]; }
 function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.modes[g] = m; ICA.save(); }
@@ -2051,7 +2052,7 @@ function mix(gm, tid){
    See a word (or hear it), type its reading. Romaji turns into kana as you type, the way a Japanese IME does;
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
 G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
-LNAME.type = "Kana Keys"; ACC.type = "a1"; AFX.MUGI.type = 691;   /* the most a 20-word round can score (690, every word instantly), plus 1 */
+LNAME.type = "Kana Keys"; ACC.type = "a1";   /* the old in-hub game; the Arcade card now opens arcade/keys.html (Dec 2026), and its Mugi scores are in arcadefx.js */
 HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three eggs</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
 ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
 function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }

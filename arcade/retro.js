@@ -167,6 +167,8 @@ R.Screen = function(canvas, w, h, opt){
     S.present(); if (opt.onFit) opt.onFit(S);
   };
   S.present = function(){ out.imageSmoothingEnabled = false; out.drawImage(lo, 0, 0, w * S.k, h * S.k); };
+  /* a game whose play screen is a different height from its title (Kana Keys: shorter, so it fits above a phone's keyboard) */
+  S.resize = function(nh){ if (nh === h) return; h = nh; S.h = nh; lo.height = nh; g.imageSmoothingEnabled = false; S.fit(); };
   /* client (CSS px) point to screen pixels */
   S.toScreen = function(cx, cy){ var r = canvas.getBoundingClientRect(); return {x: (cx - r.left) * w / r.width, y: (cy - r.top) * h / r.height}; };
   var ro = root.ResizeObserver ? new ResizeObserver(function(){ S.fit(); }) : null;

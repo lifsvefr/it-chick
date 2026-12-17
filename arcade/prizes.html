@@ -16,7 +16,7 @@
 <script src="../shared/engine.js?v=v255"></script>
 <script src="../shared/chipmusic.js?v=3"></script>
 <script src="../shared/chipmusic-styles.js?v=3"></script>
-<script src="../shared/arcadefx.js?v=14"></script>
+<script src="../shared/arcadefx.js?v=15"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 </head>
@@ -136,7 +136,7 @@ var loaded = {};
 function load(src){ return loaded[src] || (loaded[src] = new Promise(function(ok){ var s = document.createElement("script"); s.src = src; s.onload = function(){ ok(true); }; s.onerror = function(){ ok(false); }; document.head.appendChild(s); })); }
 function ready(it){
   var t = tune(it); if (has(t) || !it.src) return Promise.resolve(has(t));
-  return load("retro.js?v=12").then(function(){ return load(it.src); }).then(function(){ return has(t); });
+  return load("retro.js?v=13").then(function(){ return load(it.src); }).then(function(){ return has(t); });
 }
 function tune(it){ return it.song || it.id; }
 function has(id){ return !!((CS && CS.has && CS.has(id)) || (CM && CM.has && CM.has(id))); }
