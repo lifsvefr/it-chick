@@ -423,7 +423,7 @@ function drawTitle(t){
     if (st === "run" && ct > .3 && ct < .55 && !RM) cy -= Math.round(Math.sin((ct - .3) / .25 * Math.PI) * 6);
     g.drawImage(st === "walk" ? set.left[f] : set.right[f], Math.round(cx), cy);
     if (st === "run" && ct > .3 && ct < 1) txt("!", Math.round(cx) + 12, cy - 9, P.pink, {align: "center", shadow: P.ink}); }
-  title.word = cyc < 2.7 && !RM ? {x: cx, y: PATH - 34} : null;
+  title.word = cyc < 2.7 && !RM && cx + 28 <= W - 2 ? {x: cx, y: PATH - 34} : null;   /* the tag shows only once the cat is fully on the screen */
   if (!RM && cyc > 2.4 && cyc < 2.7){ var f2 = (cyc - 2.4) / .3; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + 8 + (104 - CX - 8) * f2), Math.round(PATH - 12 - Math.sin(f2 * Math.PI) * 14), 3, 3); }
   if (!RM && cyc > 2.7 && cyc < 2.75 && !title.burst){ title.burst = 1; burst(106, PATH - 10, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
@@ -462,7 +462,8 @@ function renderSign(){
   } else {
     sub = '<p class="kk-m">' + (w.m ? esc(w.m) : (w.kana ? "Type it in romaji." : "")) + '</p>' +
       '<p class="kk-h' + (G.hinted ? " on" : "") + '"><span class="kk-hint"' + (G.hinted ? ' aria-live="polite"' : '') + '>' + (G.hinted ? 'Hint: <span lang="ja">' + esc(w.kana ? w.ro : w.r) + '</span>' : '') + '</span>' +
-      '<button type="button" class="kk-show">Show me</button></p>';
+      /* Show me: only before the hint (after it, the reading is already there), and it says what it costs */
+      (G.hinted ? '' : '<button type="button" class="kk-show">Show me <span class="kk-cost">(' + (G.mode === "timed" ? "no points" : "the cat takes an egg") + ')</span></button>') + '</p>';
   }
   signEl.innerHTML = head + sub;
 }
@@ -512,7 +513,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. A wrong check costs nothing the first time; the second lets the cat in.</p>' +
+    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. A wrong check costs nothing the first time; the second lets the cat in. <b>Show me</b> gives you the reading, but the cat gets in too (no points in Time Attack).</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){

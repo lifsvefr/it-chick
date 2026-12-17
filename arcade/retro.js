@@ -329,8 +329,10 @@ R.StartCard = function(scr, cv, o){
   function nameOf(gr){ var r = gr.opts.filter(function(x){ return x[0] === gr.cur; })[0]; return r ? r[1] : ""; }
   /* the short choices: on one line with a dot when they fit ("N5 · Normal"), else one per line, so OPTIONS stays beside them */
   function shortLine(names){
-    if (names.join(" · ").length <= 15) return '<span class="rg-tl">' + names.map(function(n){ return '<span>' + esc(n) + '</span>'; }).join('<i aria-hidden="true"> · </i>') + '</span>';
-    return names.map(function(n){ return '<span class="rg-tl">' + esc(n) + '</span>'; }).join("");
+    /* packed into as few lines as fit ("N5 · See it" / "Time Attack"), never one name split across two */
+    var lines = [];
+    names.forEach(function(n){ var L = lines[lines.length - 1]; if (L && (L.join(" · ") + " · " + n).length <= 15) L.push(n); else lines.push([n]); });
+    return lines.map(function(L){ return '<span class="rg-tl">' + L.map(function(n){ return '<span>' + esc(n) + '</span>'; }).join('<i aria-hidden="true"> · </i>') + '</span>'; }).join("");
   }
   function renderBar(){
     var gs = o.groups() || [], note = o.note ? o.note() : "";
