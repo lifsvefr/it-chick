@@ -154,22 +154,31 @@ html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:st
 .rg-menu .mrow{display:flex;gap:8px;flex-wrap:wrap}
 .rg-menu .mrow .btn{flex:1 1 140px;justify-content:center}
 
-/* the title screen's start card (Retro.StartCard) */
-.rg-start{position:absolute;z-index:2;box-sizing:border-box;display:grid;gap:8px;padding:10px 12px 12px;overflow:auto;
-  background:var(--rg-scr);color:var(--rg-ink);border:3px solid var(--rg-cab);border-radius:12px;box-shadow:0 4px 0 rgba(0,0,0,.45);
-  font-family:var(--font, "Atkinson Hyperlegible", system-ui, sans-serif);cursor:auto;touch-action:pan-y}
-.rg-start[hidden]{display:none}
-.rg-start .rg-srow{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
-.rg-start .rg-slab{font-family:var(--px);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--rg-gY);min-width:0}
-.rg-start .rg-segs{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
-.rg-start .rg-segs button{flex:1 1 auto;min-height:44px;padding:0 10px;border-radius:999px;border:2px solid var(--rg-cab);background:transparent;color:var(--rg-ink);font:inherit;font-weight:700;font-size:15px;cursor:pointer}
-.rg-start .rg-segs button[aria-pressed="true"]{background:var(--rg-gY);border-color:var(--rg-gY);color:var(--rg-scr)}
-.rg-start select{flex:1 1 100%;min-height:44px;border-radius:10px;border:2px solid var(--rg-cab);background:var(--rg-scr2);color:var(--rg-ink);font:inherit;font-size:15px;padding:0 8px}
-.rg-start .rg-shint{margin:0;font-size:14px;line-height:1.35}
-.rg-start .rg-snote{margin:0;font-family:var(--px);font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--rg-gR)}
-.rg-start .rg-sgo{min-height:50px;border:3px solid #2b1a12;border-radius:12px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:20px;letter-spacing:.06em;cursor:pointer;
-  box-shadow:inset 0 -5px 0 #ecaa3e,0 3px 0 #1a0f0a}
-.rg-start .rg-sgo:active{transform:translateY(2px)}
-.rg-start button:focus-visible,.rg-start select:focus-visible{outline:3px solid var(--rg-gT);outline-offset:2px}
+/* the title screen's menu (Retro.StartCard): a strip on the bottom of the game screen, in the game's own style
+   (dark band, pixel type, gold START plate), and the options screen over the game screen */
+.rg-tmenu{position:absolute;z-index:2;box-sizing:border-box;display:grid;gap:6px;justify-items:center;padding:10px 12px 10px;
+  background:linear-gradient(rgba(34,20,14,0),#22140e 16px);padding-top:18px;color:#fbf3e2;cursor:auto;touch-action:manipulation}
+.rg-tmenu[hidden],.rg-topts[hidden]{display:none}
+.rg-tmenu .rg-tbest{margin:0;font-family:var(--px);font-weight:700;font-size:12px;letter-spacing:.08em;color:#f3a3a8;text-shadow:0 2px 0 #1a0f0a;text-transform:uppercase}
+.rg-tmenu .rg-tgo{width:min(100%,280px);min-height:52px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:22px;letter-spacing:.14em;
+  cursor:pointer;box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 #1a0f0a;text-transform:uppercase}
+.rg-tmenu .rg-tgo:active{transform:translateY(2px);box-shadow:inset 0 -4px 0 #ecaa3e,0 2px 0 #1a0f0a}
+.rg-tmenu .rg-trow{display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,320px);flex-wrap:wrap}
+.rg-tmenu .rg-tnow{margin:0;flex:1 1 auto;min-width:0;text-align:center;font-family:"VT323",monospace;font-size:23px;line-height:1.1;color:#efcd6e;text-shadow:0 2px 0 #1a0f0a}
+.rg-tmenu .rg-tnow i{font-style:normal;color:#a88a6a}
+.rg-tmenu .rg-topt{min-height:44px;padding:0 12px;border:2px solid #efcd6e;border-radius:8px;background:rgba(43,26,18,.6);color:#efcd6e;font-family:var(--px);font-weight:700;font-size:13px;letter-spacing:.08em;cursor:pointer;text-transform:uppercase}
+.rg-topts{position:absolute;z-index:3;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;padding:14px 14px 14px;background:rgba(26,15,10,.96);color:#fbf3e2;cursor:auto;touch-action:pan-y}
+.rg-topts h2{margin:0;text-align:center;font-family:var(--px);font-weight:700;font-size:20px;letter-spacing:.16em;color:#efcd6e;text-shadow:0 2px 0 #000}
+.rg-topts .rg-tscroll{flex:1 1 auto;min-height:0;overflow:auto;display:grid;align-content:start;gap:12px;padding:2px}
+.rg-topts h3{margin:0 0 6px;font-family:var(--px);font-weight:700;font-size:12px;letter-spacing:.1em;color:#c9b08c;text-transform:uppercase}
+.rg-topts .rg-tchoice{display:flex;flex-wrap:wrap;gap:6px}
+.rg-topts .rg-tchoice button{flex:1 1 auto;min-height:44px;padding:0 10px;border:2px solid #6b4a36;border-radius:8px;background:#2b1a12;color:#fbf3e2;font-family:"VT323",monospace;font-size:22px;line-height:1;cursor:pointer}
+.rg-topts .rg-tchoice button[aria-pressed="true"]{border-color:#efcd6e;background:#5a3f12;color:#ffe08a;box-shadow:inset 0 0 0 1px #efcd6e}
+.rg-topts .rg-tchoice button[aria-pressed="true"]::before{content:"▶ ";font-size:.8em}
+.rg-topts select{width:100%;min-height:44px;border:2px solid #6b4a36;border-radius:8px;background:#2b1a12;color:#fbf3e2;font-family:"VT323",monospace;font-size:22px;padding:0 8px}
+.rg-topts .rg-thint{margin:0;font-family:"VT323",monospace;font-size:21px;line-height:1.15;color:#e6d7bf}
+.rg-topts .rg-tdone{align-self:center;width:min(100%,240px);min-height:50px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:20px;letter-spacing:.14em;cursor:pointer;
+  box-shadow:inset 0 -6px 0 #ecaa3e,0 4px 0 #000;text-transform:uppercase}
+.rg-tmenu button:focus-visible,.rg-topts button:focus-visible,.rg-topts select:focus-visible{outline:3px solid #7cc4c2;outline-offset:2px}
 /* long game names fit the bar on phones */
 @media (max-width:460px){.rg-bar .gt{letter-spacing:.02em;font-size:.72em}}
