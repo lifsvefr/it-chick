@@ -474,8 +474,8 @@ ICA.offline = (function(){
       var status = run ? (s.total ? 'Saving… ' + pct + '% (' + mb(s.done) + ' of ' + mb(s.total) + ')' : 'Checking what to save…')
         : s.error ? 'Couldn’t reach the server. Try again when you have a signal.'
         : on ? 'Saved on this device' + (p.size ? ' · ' + mb(p.size) : '') + (p.date ? ' · last updated ' + new Date(p.date).toLocaleDateString(undefined, {day:"numeric", month:"short"}) : '') + (p.fails ? ' · ' + p.fails + ' files didn’t download, so tap Update' : '') + '.'
-        : 'Not saved yet. Pages you’ve opened before may still work without a signal.';
-      box.innerHTML = '<p class="small muted">Save IT CHICK Academy on this device so lessons, the story and the labs work with no signal. Your progress is always kept on the device; Drive sync catches up when you’re back online.</p>' +
+        : 'Not saved yet. Pages you’ve opened before may still work offline.';
+      box.innerHTML = '<p class="small muted">Save IT CHICK Academy on this device so lessons, the story and the labs work offline. Your progress is always kept on the device; Drive sync catches up when you’re back online.</p>' +
         '<div class="stack offpick">' +
         '<label class="chk"><input type="checkbox" checked disabled> Lessons, story, pictures <span class="small muted">· about 55 MB</span></label>' +
         '<label class="chk"><input type="checkbox" id="off-audio"' + (p.audio ? ' checked' : '') + (run ? ' disabled' : '') + '> Voice audio <span class="small muted">· about 314 MB</span></label>' +
@@ -508,12 +508,12 @@ ICA.settingsSheet = function(o){
   ICA.sheet('<h2 id="settings-h">Settings</h2>'+
     '<div class="stack setlist">'+seg("theme","Display mode",[["system","Auto"],["light","Light"],["dark","Dark"]],s.theme)+seg("size","Text size",[["small","Smaller"],["normal","Normal"],["large","Larger"]],s.size)+'</div>'+
     '<h3>Sound</h3><div class="stack setlist">'+vol("voice","All voices")+vol("mugi","Mugi","sub")+vol("cast","Everyone else","sub","Story and lessons")+vol("music","Music",null,"Theme tune and Arcade")+vol("fx","Sound effects",null,"Arcade and chimes")+seg("deskMusic","Music on the desk",[["off","Off"],["soft","Soft"],["chip","8-bit"]],s.deskMusic || "off")+
-    seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples by themselves",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks by herself",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>'+
-    '<h3>Kamome House</h3><div class="stack setlist">'+seg("storyChain","Keep playing the conversation",[["off","Off"],["on","On"]],s.storyChain || "off")+seg("furi","Furigana in the story",[["on","On"],["off","Off"]],s.furi || "on")+'</div>'+
+    seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples automatically",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks automatically",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>'+
+    '<h3>Kamome House</h3><div class="stack setlist">'+seg("storyChain","Keep playing the conversation",[["off","Off"],["on","On"]],s.storyChain || "off")+seg("furi","Furigana in the story",[["off","Off"],["on","On"]],s.furi || "on")+'</div>'+
     '<h3>Use offline</h3><div id="offbox"></div>'+'<h3>Sync with Google Drive</h3><div id="syncbox"></div>'+
     '<h3>Backup</h3><p class="small muted">Without sync, progress is saved in this browser only. If you clear your browser data or use another device, it won’t be there. A backup lets you move it to another device or keep it safe.</p><div class="row"><button class="btn small" id="dl">Download backup</button><button class="btn small" id="cp">Copy backup</button></div>'+
     '<details'+(o.openRestore ? ' open' : '')+'><summary class="small"><b>Restore from a backup</b></summary><div class="stack" style="margin-top:8px"><label class="lb" for="restfile">Choose a backup file</label><input type="file" id="restfile" accept=".json,application/json"><label class="lb" for="resttext">…or paste backup text</label><textarea id="resttext" placeholder="{ &quot;v&quot;: 1, … }"></textarea><button class="btn small" id="restore">Restore</button><div id="restmsg"></div></div></details>'+
-    '<h3>Start over</h3><p class="small muted">Erase everything on this device: lessons, quiz scores, flashcards, notes, every lab’s progress (including Kanji Lab reviews), tracks and settings. This can’t be undone, so download a backup first if you might want it back.</p><div class="row"><button class="btn small" id="erase">Erase all progress…</button></div><div id="eraseconfirm"></div>'+
+    '<h3>Start over</h3><p class="small muted">Erase everything on this device: lessons, quiz scores, flashcards, notes, every lab’s progress (including Kanji Lab reviews), tracks and settings. This can’t be undone, so download a backup first if you might want it back.</p><div class="row"><button class="btn small danger" id="erase">Erase all progress…</button></div><div id="eraseconfirm"></div>'+
     '<div class="row">'+(o.progress ? '<button class="btn small ghost" id="goprogress">See my progress</button>' : '')+(o.setup ? '<button class="btn small ghost" id="gosetup">Run setup again</button>' : '<a class="btn small ghost" href="'+ICA.base+'index.html#setup">Run setup again</a>')+'</div>'+
     '<p class="small muted">Version: December 2026 · four tracks, nine electives, eleven labs · 165 units · Japanese Foundations N5–N3 · Drive sync · Mugi · audio.</p>', function(sh){
     sh.id = "settingspanel";
@@ -542,8 +542,8 @@ ICA.settingsSheet = function(o){
     var drawSync = function(msg, bad){
       var on = ICA.syncOn();
       sbox.innerHTML = on
-        ? '<p class="small muted">Your progress is kept in a hidden app folder in your own Google Drive, so every device you sign in on stays in step. '+ICA.syncLabel()+'.</p><div class="row"><button class="btn small" id="syncnow">Sync now</button><button class="btn small ghost" id="syncoff">Stop syncing on this device</button></div>'
-        : '<p class="small muted">Sign in with Google to keep your progress in step across your phone, tablet and computer. It’s saved as one small file in a hidden app folder in your own Google Drive: the app can’t see anything else in your Drive.</p><div class="row"><button class="btn small" id="syncnow">Connect Google Drive</button></div>';
+        ? '<p class="small muted">Your progress is kept in a hidden app folder in your own Google Drive, so every device you sign in on stays up to date. '+ICA.syncLabel()+'.</p><div class="row"><button class="btn small" id="syncnow">Sync now</button><button class="btn small ghost" id="syncoff">Stop syncing on this device</button></div>'
+        : '<p class="small muted">Sign in with Google to keep your progress up to date across your phone, tablet and computer. It’s saved as one small file in a hidden app folder in your own Google Drive: the app can’t see anything else in your Drive.</p><div class="row"><button class="btn small" id="syncnow">Connect Google Drive</button></div>';
       if (msg) sbox.innerHTML += '<div class="fb '+(bad ? 'part' : 'ok')+'" role="status">'+ICA.esc(msg)+'</div>';
       sbox.querySelector("#syncnow").onclick = function(){ var b = this; b.disabled = true; b.textContent = "Syncing…";
         ICA.syncNow({interactive:true}).then(function(){ drawSync("Synced. Your progress is up to date."); if (o.after) o.after(); })

@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=1">
-<link rel="stylesheet" href="shared/style.css?v=v212">
+<link rel="stylesheet" href="shared/style.css?v=v254">
 <script src="shared/catalog.js?v=v212"></script>
-<script src="shared/engine.js?v=v212"></script>
+<script src="shared/engine.js?v=v254"></script>
 <script src="shared/studyroom.js?v=v212"></script>
 <script src="shared/theme.js?v=4"></script>
 <link rel="stylesheet" href="shared/device.css?v=2">
@@ -37,7 +37,7 @@
 .hubhead h1{color:var(--espresso)}
 .cont{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 14px;text-decoration:none;color:var(--ink)}
 .cont:hover{border-color:var(--rose)}
-/* desk B: an open Quests notebook, a Progress sticky note and the Arcade console, other apps in a drawer */
+/* desk B: an open Courses notebook, a Progress sticky note and the Arcade console, other apps in a drawer */
 .desk{position:relative;margin-top:28px;border-radius:22px;padding:16px 10px 20px;background:var(--wood1);background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.06) 0 2px,transparent 2px 19px,rgba(255,255,255,.03) 19px 21px,transparent 21px 47px),linear-gradient(180deg,var(--wood1),var(--wood2));box-shadow:inset 0 0 0 6px rgba(0,0,0,.12),var(--shadow);display:grid;gap:16px}
 .desk[hidden]{display:none}
 /* dot-grid paper: dots every 11px, text on a 22px rhythm (two grid squares per line) */
@@ -59,6 +59,10 @@
 .chk .cur a{font-weight:700}.chk .cur i{border-color:#a24a28;box-shadow:0 0 0 2px rgba(162,74,40,.2)}
 .chk .more{color:#6b5444}
 .pg .all{color:#1f5a5c;font-weight:700;text-decoration:none}
+/* the unit's progress under Continue */
+.pg .ubar{display:block;height:8px;margin-top:8px;border:1.5px solid #6b5444;border-radius:99px;background:#fffaf2;overflow:hidden}
+.pg .ubar i{display:block;height:100%;background:#3d5c3e}
+.pg .ucount{font-size:12px}
 .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
 .sticky{background:#f3dd84;transform:rotate(-2deg);box-shadow:0 8px 10px -6px rgba(0,0,0,.45);font-family:"Comic Relief","Comic Sans MS",var(--body);color:#3b2a10;font-size:13.5px;line-height:1.4;padding:10px 12px;display:grid;gap:2px;border:0;text-align:left;width:100%;cursor:pointer;transition:transform .15s}
 .sticky:hover,.sticky:focus-visible{transform:rotate(-1deg) translateY(-3px)}
@@ -69,8 +73,11 @@
 .tag{background:#fffaf2;color:#2b1c16;border-radius:6px;padding:2px 10px;font-size:13px;font-weight:700;box-shadow:0 2px 0 rgba(0,0,0,.25);text-align:center;line-height:1.35}
 .tag small{display:block;font-weight:400;color:#6a5549;font-size:11px}
 .obj:hover .console,.obj:focus-visible .console{transform:rotate(1deg) translateY(-3px)}
-.drawer{background:rgba(0,0,0,.2);border-radius:14px;padding:10px 6px 12px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
-.drawer .dl{grid-column:1/-1;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:#e9d9c2;text-transform:uppercase;padding-left:4px}
+/* the drawer: 3 on top and the rest centered below on phones, all 5 in a row on wider screens (owner, Dec 17 2026) */
+.drawer{background:rgba(0,0,0,.2);border-radius:14px;padding:10px 6px 12px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 4px}
+.drawer>.mini{flex:0 0 calc((100% - 8px) / 3)}
+@media (min-width:600px){.drawer>.mini{flex:1 1 0}}
+.drawer .dl{flex:0 0 100%;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:#e9d9c2;text-transform:uppercase;padding-left:4px}
 .mini{display:grid;gap:5px;justify-items:center;text-decoration:none}
 .mini .ic{width:64px;height:64px;border-radius:16px;background:rgba(255,250,242,.1);display:grid;place-items:center;transition:transform .15s,background .15s}
 .mini:hover .ic,.mini:focus-visible .ic{background:rgba(255,250,242,.2);transform:translateY(-3px)}
@@ -231,12 +238,15 @@ function refreshDesk(){
   /* study streak: days in a row (ending today or yesterday) with a lesson finished */
   var days = {}, DAY = 86400000; Object.keys(st.lessons).forEach(function(k){ var d = st.lessons[k].done; if (d){ var x = new Date(d); days[new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime()] = 1; } });
   var t = ICA.today(), streak = 0, day = days[t] ? t : t - DAY; while (days[day]){ streak++; day -= DAY; }
-  $("#notebtn").innerHTML = '<b>Progress</b><span class="st"><span>Lessons</span><span>'+done+' / '+total+'</span></span><span class="st"><span>Streak</span><span>'+(streak ? streak+' day'+(streak === 1 ? '' : 's') : '–')+'</span></span><span class="st"><span>Tracks</span><span>'+(mine.length || 'pick')+'</span></span><small>tap for details</small>';
+  /* the course you're on (the next lesson's): its lessons done of its total; the full total stays in the details */
+  var nx = nextLesson(st), ctr = nx ? ICA.unitById[nx.l.unit].track : mine[0], cl = ctr ? Object.keys(ICA.lessons).filter(function(k){ var u = ICA.unitById[ICA.lessons[k].unit]; return u && u.track === ctr; }) : [];
+  var cdone = cl.filter(function(k){ return (st.lessons[k] || {}).done; }).length;
+  $("#notebtn").innerHTML = '<b>Progress</b><span class="st"><span>Lessons done</span><span>'+done+'</span></span>'+(cl.length ? '<span class="st"><span>This course</span><span>'+cdone+' / '+cl.length+'</span></span>' : '')+'<span class="st"><span>Streak</span><span>'+(streak ? streak+' day'+(streak === 1 ? '' : 's') : '–')+'</span></span><span class="st"><span>Courses</span><span>'+(mine.length || 'pick')+'</span></span><small>tap for details</small>';
   $("#cscreen").innerHTML = due ? due+"<br>DUE" : "▶ PLAY";
   var km = $("#kamomemini"); if (km) km.hidden = mine.indexOf("e3") < 0;
   today(st, due);
 }
-/* ---------- Today: Mugi's line and the Quests notebook ---------- */
+/* ---------- Today: Mugi's line and the Courses notebook ---------- */
 function nextLesson(st){
   var l = st.last && ICA.lessons[st.last.lesson];
   if (l && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
@@ -254,7 +264,7 @@ function today(st, due){
   if (!nx){
     box.innerHTML = ICA.mugi("yay", '<p><b>'+greeting()+'</b> You’ve finished every lesson on your tracks. Amazing.</p><p class="small">Keep it fresh in the Arcade, or add a track on the Progress note.</p>', {cls:"mpop", say:[greeting(), "You’ve finished every lesson on your tracks. Amazing.", "Keep it fresh in the Arcade, or add a track on the Progress note."]});
     if (window.ICARoom) ICARoom.paint(box);
-    sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="lt">All done!</span><span class="mt">Every lesson on your tracks</span><a class="cta" href="quests/index.html">All courses →</a></div><div class="pg"><h3>Next</h3><span class="mt">Review in the Arcade</span><span class="mt">or add a track</span></div>';
+    sp.innerHTML = '<div class="pg"><h3>Up next</h3><span class="lt">All done!</span><span class="mt">Every lesson on your tracks</span><a class="cta" href="quests/index.html">All courses →</a></div><div class="pg"><h3>Next</h3><span class="mt">Review in the Arcade</span><span class="mt">or add a track</span></div>';
     return;
   }
   var l = nx.l, u = ICA.unitById[l.unit], tr = ICA.tracks[u.track], ls = st.lessons[l.id] || {};
@@ -263,12 +273,14 @@ function today(st, due){
   var lines = fresh ? ["Welcome! Your first lesson is ready whenever you are."] : [greeting(), where].concat(due ? ["You also have flashcards ready in the Arcade."] : []);
   box.innerHTML = ICA.mugi(fresh ? "hello" : nx.resume ? "tip" : "hello", say, {cls:"mpop", say:lines});
   if (window.ICARoom) ICARoom.paint(box);
-  /* the unit checklist: up to 6 lessons around the current one */
-  var all = ICA.unitLessons(u.id), at = all.indexOf(l), from = Math.max(0, Math.min(at - 2, all.length - 6)), shown = all.slice(from, from + 6);
+  /* the unit checklist: 4 lessons around the current one (owner, Dec 17 2026: a shorter page, the rest as "+ N more") */
+  var all = ICA.unitLessons(u.id), at = all.indexOf(l), from = Math.max(0, Math.min(at - 1, all.length - 4)), shown = all.slice(from, from + 4);
+  var udone = all.filter(function(x){ return (st.lessons[x.id] || {}).done; }).length;
   var list = shown.map(function(x){ var d = (st.lessons[x.id] || {}).done; return '<li class="'+(d ? 'd' : x === l ? 'cur' : '')+'"><a href="quests/index.html#'+x.id+'"><i aria-hidden="true">'+(d ? '✓' : '')+'</i><span>'+esc(x.title)+'</span></a></li>'; }).join("");
   var left = all.length - from - shown.length;
-  sp.innerHTML = '<div class="pg"><h3>Quests</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
-    '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a></div>'+
+  sp.innerHTML = '<div class="pg"><h3>Up next</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
+    '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a>'+
+    '<span class="ubar" role="img" aria-label="'+udone+' of '+all.length+' lessons done in this unit"><i style="width:'+Math.round(100 * udone / Math.max(1, all.length))+'%"></i></span><span class="mt ucount">'+udone+' of '+all.length+' lessons done</span></div>'+
     '<div class="pg"><h3>This unit</h3><ul class="chk">'+list+(left > 0 ? '<li class="more">+ '+left+' more</li>' : '')+'</ul><a class="all" href="quests/index.html">All courses →</a></div>';
   var ot = $("#othertrack"); if (ot) ot.onclick = welcome;
 }

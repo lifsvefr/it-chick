@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
-<link rel="stylesheet" href="../shared/style.css?v=v212">
-<script src="../shared/engine.js?v=v212"></script>
+<link rel="stylesheet" href="../shared/style.css?v=v254">
+<script src="../shared/engine.js?v=v254"></script>
 <script src="../shared/weblab.js?v=5"></script>
 <script src="../data/lab-web.js?v=12"></script>
 <style>
@@ -117,7 +117,7 @@ function challenge(id){
     (hasConsole(ch) ? '<div><p class="small muted" style="margin:0 0 4px">Console'+(ch.console ? ' (updates as you type)' : '')+'</p><div class="console" id="live" aria-live="polite" style="max-height:220px;overflow:auto;white-space:pre-wrap">(nothing printed yet)</div></div>' : '')+
     (ch.scratch ? '<div class="row wrapbtns"><button class="btn primary" id="check">Check my code</button><button class="btn" id="reset">Start again</button><button class="btn" id="pundo"'+(ch.prev ? '' : ' hidden')+'>↩ Bring back what was here</button></div>' : '<div class="row wrapbtns"><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>')+
     '<div id="fb" aria-live="polite"></div>'+
-    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: Making with Code</a>.</p>' : '')+
+    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Courses: Making with Code</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   window.scrollTo(0, 0);
   window.__wloffer = offer && !offer.done ? offer : null;

@@ -20,9 +20,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
-<link rel="stylesheet" href="../shared/style.css?v=v212">
+<link rel="stylesheet" href="../shared/style.css?v=v254">
 <script src="../shared/catalog.js?v=v212"></script>
-<script src="../shared/engine.js?v=v212"></script>
+<script src="../shared/engine.js?v=v254"></script>
 <style>
 /* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
    Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
@@ -313,7 +313,7 @@ function entry(id){
     '<div class="prose ebody" id="lvbody">'+ICA.blocks(e.levels[lv])+'</div><div class="meta">';
   if (terms.length) h += '<div><b>Key terms</b><div class="row" style="margin-top:6px">'+terms.map(function(t){ return '<button class="chip" data-term="'+t.id+'">'+md(t.term)+'</button>'; }).join("")+'</div></div>';
   if (e.related && e.related.length) h += '<div><b>Related entries</b><ul>'+e.related.filter(function(r){ return ICA.codex[r]; }).map(function(r){ return '<li><a href="#'+r+'">'+esc(ICA.codex[r].title)+'</a></li>'; }).join("")+'</ul></div>';
-  if (bl.length) h += '<div><b>Learn it in Quests</b><ul>'+bl.map(function(l){ return '<li><a href="../quests/index.html#'+l.id+'">'+esc(l.title)+'</a> <span class="small muted">('+esc(unitName(l.unit))+')</span></li>'; }).join("")+'</ul></div>';
+  if (bl.length) h += '<div><b>Learn it in Courses</b><ul>'+bl.map(function(l){ return '<li><a href="../quests/index.html#'+l.id+'">'+esc(l.title)+'</a> <span class="small muted">('+esc(unitName(l.unit))+')</span></li>'; }).join("")+'</ul></div>';
   var reads = e.read || [], srcs = e.sources || [];
   if (reads.length || srcs.length) h += '<div><b>Read more</b><ul>'+reads.map(function(r){ var b = ICA.books[r.book]; return b ? '<li><a href="'+esc(b.url)+'" target="_blank" rel="noopener">'+esc(b.title)+'</a>: '+md(r.where)+'</li>' : ""; }).join("")+srcs.map(function(s){ return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.t)+'</a></li>'; }).join("")+'</ul></div>';
   if (e.checked) h += '<p class="small muted">Facts checked: '+esc(e.checked)+'.</p>';

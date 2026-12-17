@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
-<link rel="stylesheet" href="../shared/style.css?v=v212">
-<script src="../shared/engine.js?v=v212"></script>
+<link rel="stylesheet" href="../shared/style.css?v=v254">
+<script src="../shared/engine.js?v=v254"></script>
 <script src="../shared/citelab.js?v=1"></script>
 <script src="../data/lab-cite.js?v=1"></script>
 <style>
@@ -97,7 +97,7 @@ function challenge(id){
     '<div class="keys" role="group" aria-label="Formatting and symbols"><button type="button" class="it" data-k="I" aria-label="Italics: wrap the selected words in asterisks">I</button>'+["–","&","\"","(",")","[","]",":",";",",","."].map(function(k){ return '<button type="button" data-k="'+esc(k)+'" aria-label="'+(k === "–" ? "En dash" : "Type "+esc(k))+'">'+esc(k)+'</button>'; }).join("")+'</div>'+
     '<div class="row wrapbtns"><button class="btn primary" id="check">Check</button><button class="btn" id="hint">Hint</button><button class="btn" id="show">Show an answer</button><button class="btn" id="reset">Start again</button></div>'+
     '<div id="fb" aria-live="polite"></div>'+
-    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Quests: '+({t3:"Data Literacy"}[ch.lesson.split("u")[0]] || "Research Skills")+'</a>.</p>' : '')+
+    (ch.lesson ? '<p class="small muted">Learn this in <a href="../quests/index.html#'+esc(ch.lesson)+'">Courses: '+({t3:"Data Literacy"}[ch.lesson.split("u")[0]] || "Research Skills")+'</a>.</p>' : '')+
     '<div class="lessonnav" id="nav"></div></div>';
   window.scrollTo(0, 0);
   ch.fields.forEach(function(f, k){

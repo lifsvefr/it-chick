@@ -139,7 +139,10 @@ dialog.sheetbg{width:100%;height:100%;max-width:none;max-height:none;margin:0;pa
 dialog.sheetbg:not([open]){display:none}
 dialog.sheetbg::backdrop{background:transparent}
 .sheet{background:var(--bg);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px calc(24px + env(safe-area-inset-bottom,0px));display:grid;gap:14px}
-.sheet .x{justify-self:end}
+/* the sheet's ✕ stays at the top while the sheet scrolls (owner, Dec 17 2026) */
+.sheet .x{justify-self:end;position:sticky;top:0;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+/* a button that erases things: rose text and edge, so it doesn't look like the safe buttons next to it */
+.btn.danger{color:var(--bad);border-color:var(--bad)}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--espresso);color:var(--bg);padding:9px 16px;border-radius:99px;font-weight:700;z-index:70;font-size:.92em;box-shadow:var(--shadow);max-width:calc(100% - 32px);text-align:center}
 textarea,input[type=text],input[type=search],input[type=number]{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 12px}
 textarea{min-height:100px;resize:vertical}
