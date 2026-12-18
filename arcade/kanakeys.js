@@ -347,7 +347,7 @@ function draw(now){
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
-  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "TAKE YOUR TIME.", 96); }
+  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "20 WORDS. 3 EGGS.", 96); }
   if (G && G.sub === "end") big(G.end, "", 100);
   if (paused){ g.fillStyle = "rgba(20,10,6,.55)"; g.fillRect(0, 0, W, H); }
 }
@@ -357,7 +357,7 @@ function hud(){
   txt(pad6(G ? G.score : 0), 3, 2, P.gold);
   if (!G) return;
   if (G.mode === "timed"){ var c = Math.max(0, Math.ceil(G.clock)); txt(Math.floor(c / 60) + ":" + (c % 60 < 10 ? "0" : "") + (c % 60), W / 2, 2, c <= 10 ? P.pink : P.cream, {align: "center"}); }
-  else if (G.mode === "relaxed") txt("NO. " + Math.min(G.k + 1, TUNE.N) + "/" + TUNE.N, W / 2, 2, P.cream, {align: "center"});
+  else if (G.mode === "relaxed") txt("NO. " + Math.min(Math.max(G.k + 1, 1), TUNE.N) + "/" + TUNE.N, W / 2, 2, P.cream, {align: "center"});
   else txt("NO. " + Math.max(1, G.k + 1), W / 2, 2, P.cream, {align: "center"});
   if (G.mode !== "timed") for (var i = 0; i < Math.max(G.lives, 0); i++) egg(W - 8 - i * 8, 2);
   else if (G.streak > 1) txt("x" + G.streak, W - 3, 2, P.teal, {align: "right"});
@@ -521,7 +521,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. A wrong check costs nothing the first time; the second lets the cat in. <b>Show me</b> gives you the reading, but the cat gets in too (no points in Time Attack).</p>' +
+    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. Your first wrong try is free; the second lets the cat in. <b>Show me</b> gives you the reading, but the cat gets in too (in Time Attack: 0 points, and no egg is lost).</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
