@@ -1,12 +1,12 @@
 /* IT CHICK Academy · Kana Keys (Dec 2026 rebuild, owner): a retro typing game on the retro shell (arcade/retro.js), like
-   Particle Pop. A word hangs on the sign at the top; a barn cat walks in from the right toward the coop. Type the word's
+   Particle Pop. A word hangs on the sign at the top; a fox trots in from the right toward the coop (in Endless, crows fly in too). Type the word's
    reading (romaji turns into kana as you type, like a Japanese keyboard; a Japanese keyboard works too) and the chick fires a
-   seed: the cat runs off. If the cat reaches the coop, it takes an egg. After every word the sign shows the reading and the
+   seed: the fox runs away. If the fox reaches the coop, it takes an egg. After every word the sign shows the reading and the
    meaning, and the game waits for Next (the owner's pacing rule: nothing moves on by itself).
    Levels: Hiragana and Katakana (single kana, KLAB.kana), N5 / N4 / N3 (Kanji Lab vocab, KLAB.vocab; every word has a clip).
    Show: See it (the word in kanji) or Hear it (a clip; type what you hear).
    Modes: Normal (20 words, 3 eggs), Time Attack (90 s of typing time; the clock stops on the result card), Endless (3 eggs, the
-   cats walk faster each word; 5 right in a row win an egg back). Boards keep the hub's names: type (Normal), type.timed,
+   foxes walk faster each word; 5 right in a row win an egg back). Boards keep the hub's names: type (Normal), type.timed,
    type.endless (new). Settings keep the hub's keys: arcade.modes.type, jp.lv2.type, jp.md2.type.
    Phones: while you play, the screen fits above the on-screen keyboard (visualViewport). */
 (function(root){
@@ -19,9 +19,9 @@ function lay(play){ H = play ? 200 : 240; FB = play ? 158 : 198; PATH = FB + 14;
 var TUNE = {N: 20, clock: 90, lives: 3, maxLives: 5, heal: 5, flight: .3,
   walk: {relaxed: 20, timed: 12, endless: 14}, walkLess: .35, walkMin: 5, hint: 6,
   pts: {right: 100, quick: 100, hinted: 50, streak: 20, streakMax: 200}};
-var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The cats walk slowly, and the game waits for you between words."],
+var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The foxes walk slowly, and the game waits for you between words."],
   ["timed", "Time Attack", "90 seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],
-  ["endless", "Endless", "The cats walk a little faster each time. You have 3 eggs: a cat that reaches the coop takes one. 5 right in a row win an egg back."]];
+  ["endless", "Endless", "The foxes walk a little faster each time, and from word 15, crows fly in too. You have 3 eggs: a fox or crow that reaches the coop takes one. 5 right in a row win an egg back."]];
 var BOARD = {relaxed: "type", timed: "type.timed", endless: "type.endless"};
 var LEVELS = [["hira", "Hiragana"], ["kata", "Katakana"], ["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
 var SHOWS = [["see", "See it"], ["hear", "Hear it"]];
@@ -131,19 +131,125 @@ var RK = (function(){
   return {conv: conv, norm: norm};
 })();
 
-/* ---------- sprites: ChickPix's chick and Mugi, the barn cats from Coop Corners ---------- */
-var CAT_TOP = [
-  "...KK........KK....KK...", "..KAwK......KPAK..KAPK..", ".KAKK......KAAAAKKAAAAK.", "KAK.......KAAaAAaaAAaAAK", "KAK.......KAAAAAAAAAAAAK",
-  "KAK.......KAAEEAAAAEEAAK", ".KAK......KAAEHAAAAEHAAK", "..KAKKKKKKKwAAAwPPwAAAwK", ".KAAaAAaAAKAwwwwwwwwwAK.", "KAAAaAAaAAAKAwwwwwwwAK..",
-  "KAAaAAaAAAAAAwwwwwwwK...", "KAAAAAAAAAAAAwwwwwwwK...", "KAAAAAAAAAAAAAwwwwwAK...", ".KAAAAAAAAAAAAAAAAAK....", ".KAAAAAAKKKKKKAAAAAK...."];
-var CAT_LEGS = {
-  idle: [".KAaKAAK.....KAAKaAK....", ".KwwKwwK.....KwwKwwK....", ".KKKKKKK.....KKKKKKK...."],
-  stepA: ["..KAaKAAK...KAAKaAK.....", "..KwwKwwK...KwwKwwK.....", "..KKKKKKK...KKKKKKK....."],
-  stepB: [".KAaKwwK.....KwwKaAK....", ".KwwKKKK.....KKKKwwK....", ".KKKK...........KKKK...."]};
-var CAT_PAL = [
-  {A: "#f2a660", a: "#d47a38", w: "#fff6e0", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Mochi, orange tabby */
-  {A: "#a8a4b4", a: "#8a8598", w: "#f4f0f8", E: "#2b1a12", H: "#fffcf0", P: "#f6968c", K: "#3b2419"},   /* Soba, grey */
-  {A: "#4a3c3c", a: "#3a2e2e", w: "#fff6e0", E: "#f0c040", H: "#fff6c0", P: "#f6968c", K: "#1e1414"}];  /* Nori, tuxedo, gold eyes */
+/* ---------- sprites: ChickPix's chick and Mugi; the fox and the crow (Dec 2026, owner: drawn chibi like the barn cats of
+   Coop Corners, with a fluffy tail low and to the left). Both face right; mirrored, they come in from the right. ---------- */
+var FOX_TOP = [
+  ".............KK....KK...",
+  "............KdK....KdK..",
+  "...........KdAAK..KAAdK.",
+  "..........KAAAAAKKAAAAAK",
+  ".KKKK.....KAAAAAAAAAAAAK",
+  "KwwwwKK...KAAEEAAAAEEAAK",
+  "KwwwwAAKK.KwAEHAAAAEHAwK",
+  "KwwAAAAaK.KwPwAAKKAAwPwK",
+  ".KKAAAAaKKKwwwwwwwwwwwK.",
+  "...KKAAAAAAKwwwwwwwwwK..",
+  "...KAAAAAAAAKwwwwwwwK...",
+  "..KAAAAAAAAAAwwwwwwwK...",
+  "..KAAAAAAAAAAAwwwwwAK...",
+  "...KAAAAAAAAAAAAAAAK....",
+  "...KAAAKKKKKKKAAAAAK...."];
+var FOX_LEGS = {
+  idle: [
+    "...KAAKAAK...KAAKAAK....",
+    "...KddKddK...KddKddK....",
+    "...KKKKKKK...KKKKKKK...."],
+  stepA: [
+    "....KAAKAAK.KAAKAAK.....",
+    "....KddKddK.KddKddK.....",
+    "....KKKKKKK.KKKKKKK....."],
+  stepB: [
+    "...KAAKddK...KddKAAK....",
+    "...KddKKKK...KKKKddK....",
+    "...KKKK.........KKKK...."]};
+var FOX_PAL = {"A": "#ec7a3c", "a": "#cf5f2a", "w": "#fff6e0", "d": "#5a3328", "E": "#2b1a12", "H": "#fffcf0", "P": "#f6968c", "K": "#3b2419"};
+/* the crow: round like the chick, a big shiny eye and a little blush; it flies in with its wings up and down */
+var CROW = {
+  idle: [
+    "....................",
+    "..........KK........",
+    "........KKKKK.......",
+    "......KKAAAAKK......",
+    ".....KAAAAAAAAK.....",
+    "....KAAAAAAAAAAK....",
+    "....KAAAAAAAWWAK....",
+    "...KAAAAAAAWEHAAK...",
+    "...KAAAAAAAWEEAAKK..",
+    "..KAhhhAAAAAWWAKbbK.",
+    ".KAhhhhhAAAAPPAKBBK.",
+    "KaKhhhhhAAAAAAAAKK..",
+    "KaaKhhhAAAAAAAAAK...",
+    ".KaaKKAAAAAAAAAK....",
+    "..KKaaKAAAAAAAK.....",
+    "....KKKKKKKKKK......",
+    ".......KBK.KBK......",
+    "......KBBK.KBBK.....",
+    "....................",
+    "...................."],
+  hop: [
+    "..........KK........",
+    "........KKKKK.......",
+    "......KKAAAAKK......",
+    ".....KAAAAAAAAK.....",
+    "....KAAAAAAAAAAK....",
+    "....KAAAAAAAWWAK....",
+    "...KAAAAAAAWEHAAK...",
+    "...KAAAAAAAWEEAAKK..",
+    "..KAhhhAAAAAWWAKbbK.",
+    ".KAhhhhhAAAAPPAKBBK.",
+    "KaKhhhhhAAAAAAAAKK..",
+    "KaaKhhhAAAAAAAAAK...",
+    ".KaaKKAAAAAAAAAK....",
+    "..KKaaKAAAAAAAK.....",
+    "....KKKKKKKKKK......",
+    ".......KBK..KBK.....",
+    "......KBBK.KBBK.....",
+    "....................",
+    "....................",
+    "...................."],
+  flap1: [
+    ".KKK................",
+    "KhhhK.....KK........",
+    "KhhhhK..KKKKK.......",
+    "KhhhhhKKAAAAKK......",
+    ".KhhhhKAAAAAAAK.....",
+    "..KhhhKAAAAAAAAK....",
+    "...KhhKAAAAAWWAK....",
+    "...KKKAAAAAWEHAAK...",
+    "...KAAAAAAAWEEAAKK..",
+    "..KAAAAAAAAAWWAKbbK.",
+    ".KAAAAAAAAAAPPAKBBK.",
+    "KaKAAAAAAAAAAAAAKK..",
+    "KaaKAAAAAAAAAAAAK...",
+    ".KaaKKAAAAAAAAAK....",
+    "..KKaaKAAAAAAAK.....",
+    "....KKKKKKKKKK......",
+    "....................",
+    "....................",
+    "....................",
+    "...................."],
+  flap2: [
+    "....................",
+    "..........KK........",
+    "........KKKKK.......",
+    "......KKAAAAKK......",
+    ".....KAAAAAAAAK.....",
+    "....KAAAAAAAAAAK....",
+    "....KAAAAAAAWWAK....",
+    "...KAAAAAAAWEHAAK...",
+    "...KAAAAAAAWEEAAKK..",
+    "..KAAAAAAAAAWWAKbbK.",
+    ".KAKhhhKAAAAPPAKBBK.",
+    "KaKKhhhhKAAAAAAAKK..",
+    "KaaKhhhhhKAAAAAAK...",
+    ".KaaKhhhhhKAAAAK....",
+    "..KKaKhhhKAAAAK.....",
+    "....KKKKKKKKKK......",
+    "....................",
+    "....................",
+    "....................",
+    "...................."]};
+var CROW_PAL = {"K": "#22191d", "A": "#3e4154", "a": "#2b2d3b", "h": "#5d6584", "B": "#8a8078", "b": "#b9aea2", "W": "#fffcf0", "E": "#22191d", "H": "#fffcf0", "P": "#e8909a"};
 function grid(rows, pal, w, h, y0, mirror){
   var c = document.createElement("canvas"); c.width = w; c.height = h; var q = c.getContext("2d");
   rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var k = r[i]; if (k === "." || !pal[k]) continue; q.fillStyle = pal[k]; q.fillRect(mirror ? w - 1 - i : i, j + (y0 || 0), 1, 1); } });
@@ -152,12 +258,11 @@ function grid(rows, pal, w, h, y0, mirror){
 function sprites(){
   var CP = root.ChickPix; if (!CP) return; var s = CP.sprites();
   SP.chick = s.chick; SP.step = s.step; SP.happy = s.happy; SP.bonk = s.bonk; SP.wings = s.wings; SP.mugi = s.mugi;
-  /* each cat: walking left (toward the coop) and running right (away), 4 frames each */
-  SP.cat = CAT_PAL.map(function(pal){
-    var right = ["idle", "stepA", "idle", "stepB"].map(function(k){ return grid(CAT_TOP.concat(CAT_LEGS[k]), pal, 24, 20, 2); });
-    var left = ["idle", "stepA", "idle", "stepB"].map(function(k){ return grid(CAT_TOP.concat(CAT_LEGS[k]), pal, 24, 20, 2, true); });
-    return {right: right, left: left};
-  });
+  /* the fox: trotting left (toward the coop) and running right (away), 4 frames each; the crow: flying both ways */
+  SP.fox = {right: ["idle", "stepA", "idle", "stepB"].map(function(k){ return grid(FOX_TOP.concat(FOX_LEGS[k]), FOX_PAL, 24, 20, 2); }),
+    left: ["idle", "stepA", "idle", "stepB"].map(function(k){ return grid(FOX_TOP.concat(FOX_LEGS[k]), FOX_PAL, 24, 20, 2, true); })};
+  SP.crow = {right: ["flap1", "flap2"].map(function(k){ return grid(CROW[k], CROW_PAL, 20, 20, 0); }),
+    left: ["flap1", "flap2"].map(function(k){ return grid(CROW[k], CROW_PAL, 20, 20, 0, true); })};
 }
 function worn(spr, x, y){ var PZ = root.ICAPrizes; if (PZ && PZ.drawWorn) PZ.drawWorn(g, spr, x, y); else g.drawImage(spr, x, y); }
 
@@ -167,11 +272,12 @@ function burst(x, y, n, cols){ if (RM) return; cols = cols || [P.gold, P.teal, P
 function popup(x, y, t, col){ POPS.push({x: x, y: y, t: t, c: col || P.gold, life: 1}); if (POPS.length > 8) POPS.shift(); }
 
 /* ---------- a game ---------- */
-var CAT_X0 = 164, CAT_X1 = 58;   /* where a cat starts (off the right edge) and where it reaches the coop */
+var FOE_X0 = 164, FOE_X1 = 58;   /* where a fox or crow starts (off the right edge) and where it reaches the coop */
+var CROW_Y = 30;                   /* how high a crow flies above the path */
 function newGame(mode){
   var deck = shuffle(deckOf(levelOf()).slice());
   G = {mode: mode, show: showOf(), level: levelOf(), deck: deck, k: -1, score: 0, streak: 0, best: 0, right: 0, seen: 0, lives: TUNE.lives, clock: TUNE.clock, log: [],
-    sub: "ready", t: 0, cur: null, el: 0, tries: 0, hinted: false, cat: null, shot: null, judge: null, shake: 0, end: "", hop: 0, cheer: 0, bonk: 0};
+    sub: "ready", t: 0, cur: null, el: 0, tries: 0, hinted: false, foe: null, shot: null, judge: null, shake: 0, end: "", hop: 0, cheer: 0, bonk: 0};
   PARTS.length = 0; POPS.length = 0;
 }
 function countdown(){ if (!G || G.sub !== "ready" || G.t < .7) return 0; return Math.max(1, 3 - Math.floor((G.t - .7) / .9)); }
@@ -182,7 +288,9 @@ function nextWord(){
   G.k++;
   if (G.k >= G.deck.length) G.deck = G.deck.concat(shuffle(G.deck.slice(0, G.k)));
   G.cur = G.deck[G.k]; G.el = 0; G.tries = 0; G.hinted = false; G.botWrong = null; G.shot = null; G.judge = null; G.sub = "type"; G.t = 0;
-  G.cat = {x: CAT_X0, pal: Math.floor(Math.random() * 3), st: "walk", t: 0, walk: walkTime()};
+  /* Endless: from word 15 crows fly in too (a little faster), more often from word 30 */
+  var crow = G.mode === "endless" && G.k >= 14 && Math.random() < (G.k >= 29 ? .5 : .35);
+  G.foe = {kind: crow ? "crow" : "fox", x: FOE_X0, y: crow ? PATH - 20 - CROW_Y : PATH - 20, st: "walk", t: 0, walk: walkTime() * (crow ? .85 : 1)};
   inp.value = ""; inp.className = ""; inp.placeholder = "type in romaji or kana";
   renderSign(); syncBar(); focusInput();
   if (G.show === "hear") play();
@@ -209,17 +317,17 @@ function check(final){
   if (G.tries === 0){ G.tries++; G.hinted = true; G.bonk = .5; R.sfx("wrong"); inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake"); renderSign(); say("Not quite. The reading is shown on the sign now. Try again."); return; }
   miss("wrong");
 }
-/* right: the chick hops and fires a seed at the cat */
+/* right: the chick hops and fires a seed at the fox or crow */
 function fire(){
   G.sub = "fly"; G.t = 0; G.hop = .22; inp.value = G.cur.r; inp.className = "ok";
-  G.shot = {t: 0, x0: CX + 8, y0: PATH - 12, x1: G.cat.x + 8, y1: PATH - 10}; R.sfx("launch");
+  G.shot = {t: 0, x0: CX + 8, y0: PATH - 12, x1: G.foe.x + 8, y1: G.foe.y + 10}; R.sfx("launch");
 }
 function landed(){
   var w = G.cur, quick = G.hinted ? 0 : Math.max(0, Math.round(TUNE.pts.quick * (1 - G.el / hintAt())));
   G.seen++; G.right++; G.streak++; G.best = Math.max(G.best, G.streak);
   var pts = (G.hinted ? TUNE.pts.hinted : TUNE.pts.right) + quick + Math.min((G.streak - 1) * TUNE.pts.streak, TUNE.pts.streakMax);
-  G.score += pts; G.cat.st = "run"; G.cat.t = 0; G.cheer = .8;
-  burst(G.cat.x + 10, PATH - 10, 14); popup(Math.max(24, Math.min(W - 24, G.cat.x + 10)), PATH - 30, "+" + pts, P.gold);   /* kept on the screen when the cat has only just come in */ R.sfx("pop", Math.min(G.streak, 8));
+  G.score += pts; G.foe.st = "run"; G.foe.t = 0; G.cheer = .8;
+  burst(G.foe.x + 10, G.foe.y + 10, 14); popup(Math.max(24, Math.min(W - 24, G.foe.x + 10)), Math.max(30, G.foe.y - 10), "+" + pts, P.gold);   /* kept on the screen when it has only just come in */ R.sfx("pop", Math.min(G.streak, 8));
   if (G.mode === "endless" && G.streak % TUNE.heal === 0 && G.lives < TUNE.maxLives){ G.lives++; popup(CX, PATH - 40, "+1 EGG", P.pink); }
   G.judge = {ok: true, pts: pts};
   G.log.push({w: w, ok: true});
@@ -227,10 +335,10 @@ function landed(){
   if (G.show === "see") play();
   say("Right! " + w.r + (w.m ? ", " + w.m : "") + ". Plus " + pts + " points. Press Enter or tap Next.");
 }
-/* a miss (two wrong checks, Show me, or too slow): the cat slips into the coop and takes an egg */
+/* a miss (two wrong checks, Show me, or too slow): the fox (or crow) slips into the coop and takes an egg */
 function miss(why){
   var w = G.cur; G.seen++; G.streak = 0; G.bonk = .7; G.shake = .3; R.sfx("wrong");
-  G.cat.st = "steal"; G.cat.t = 0; G.cat.x0 = G.cat.x;
+  G.foe.st = "steal"; G.foe.t = 0; G.foe.x0 = G.foe.x;
   if (G.mode !== "timed"){ G.lives--; popup(CX, PATH - 40, "-1 EGG", P.pink); }
   G.judge = {ok: false, why: why};
   G.log.push({w: w, ok: false});
@@ -251,7 +359,7 @@ function next(){
 function over(label){
   if (G.sub === "end") return;
   G.end = label; G.sub = "end"; G.t = 0; AFX.musicStop(); AFX.duckMusic(1); R.session.off(); R.sfx(label === "ALL CLEAR!" ? "clear" : "lose");
-  G.cat = null; signEl.innerHTML = ""; syncBar(); try { inp.blur(); } catch(e){}
+  G.foe = null; signEl.innerHTML = ""; syncBar(); try { inp.blur(); } catch(e){}
   say(label === "GAME OVER" ? "Game over." : label === "TIME UP!" ? "Time’s up." : "All clear!");
 }
 
@@ -262,13 +370,14 @@ function step(dt){
   G.t += dt; if (G.shake > 0) G.shake -= dt; if (G.hop > 0) G.hop -= dt; if (G.cheer > 0) G.cheer -= dt; if (G.bonk > 0) G.bonk -= dt;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= dt; q.x += q.vx * dt; q.y += q.vy * dt; q.vy += 120 * dt; }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; u.life -= dt * .9; u.y -= 14 * dt; }
-  var c = G.cat; if (c) c.t += dt;
+  var c = G.foe; if (c) c.t += dt;
   var sub = G.sub;
   if (sub === "ready"){ var cd = countdown(); if (cd && cd !== G.cd){ G.cd = cd; R.sfx("tick"); say(String(cd)); } if (G.t > 3.4) nextWord(); return; }
   if (sub === "type"){
     G.el += dt;
     if (!G.hinted && G.el >= hintAt()){ G.hinted = true; renderSign(); }
-    c.x = CAT_X0 - (CAT_X0 - CAT_X1) * Math.min(1, G.el / c.walk);
+    c.x = FOE_X0 - (FOE_X0 - FOE_X1) * Math.min(1, G.el / c.walk);
+    if (c.kind === "crow") c.y = PATH - 20 - CROW_Y + (RM ? 0 : Math.round(Math.sin(c.t * 3) * 3));
     if (G.mode === "timed"){ var before = Math.ceil(G.clock); G.clock -= dt; if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) R.sfx("tick"); if (G.clock <= 0){ G.clock = 0; miss("slow"); return; } }
     if (G.el >= c.walk){ miss("slow"); return; }
     if (AUTO && G.el > .6){ if (G.botWrong == null) G.botWrong = AUTO === "wrong" || (AUTO === "mix" && Math.random() < .25); inp.value = G.botWrong ? "zzz" : G.cur.r; check(true); }   /* test bot */
@@ -276,14 +385,15 @@ function step(dt){
   }
   if (sub === "fly"){ G.shot.t += dt; if (G.shot.t >= TUNE.flight) landed(); return; }
   if (sub === "result"){
-    if (c){ if (c.st === "run") c.x += 110 * dt; else if (c.st === "steal"){ c.x = Math.max(CAT_X1 - 30, c.x - 140 * dt); } }
+    if (c){ if (c.st === "run"){ c.x += (c.kind === "crow" ? 90 : 110) * dt; if (c.kind === "crow") c.y -= 55 * dt; }
+      else if (c.st === "steal"){ c.x = Math.max(FOE_X1 - 30, c.x - 140 * dt); if (c.kind === "crow") c.y = Math.min(PATH - 20, c.y + 90 * dt); } }
     if (AUTO && G.t > .6) next();
     return;
   }
   if (sub === "end"){ if (G.t > 1.8) results(); }
 }
 
-/* ---------- drawing: a farm sky, hills and the fence, the coop, the chick, Mugi, the cat ---------- */
+/* ---------- drawing: a farm sky, hills and the fence, the coop, the chick, Mugi, the fox and the crow ---------- */
 var SKIES = [{top: "#8fd0f0", bot: "#e3f4fb", hill1: "#a9d68c", hill2: "#8cc477", stars: 0},
   {top: "#f29a6b", bot: "#ffe0b0", hill1: "#b8c77a", hill2: "#9aae63", stars: 0},
   {top: "#1c2547", bot: "#4a4f86", hill1: "#3f5a46", hill2: "#2f4838", stars: 1}];
@@ -300,7 +410,7 @@ function scene(t, full){
   g.fillStyle = "#5e9a4c"; g.fillRect(0, FB, W, gb - FB);
   g.fillStyle = "#7fb069"; g.fillRect(0, FB, W, 3);
   g.fillStyle = "#a9d18e"; for (var gx = 2; gx < W; gx += 7){ g.fillRect(gx, FB - 1, 1, 2); g.fillRect(gx + 2, FB - 2, 1, 3); }
-  /* the dirt path the cats walk on */
+  /* the dirt path the foxes walk on */
   g.fillStyle = "#c9a874"; g.fillRect(0, PATH - 4, W, 6); g.fillStyle = "#b08d5c"; for (gx = 3; gx < W; gx += 9) g.fillRect(gx, PATH - 2 + (gx % 2), 2, 1);
   g.fillStyle = "#4c8640"; for (gx = 5; gx < W; gx += 11) g.fillRect(gx, FB + 5 + (gx % 3) * 2, 2, 1);
   if (!full){ g.fillStyle = "#1a0f0a"; g.fillRect(0, H - IB, W, IB); g.fillStyle = "#3b2419"; g.fillRect(0, H - IB, W, 1); }
@@ -343,7 +453,7 @@ function draw(now){
   var shx = G && G.shake > 0 && !RM ? Math.round(Math.sin(t * 60) * 2) : 0;
   g.save(); g.translate(shx, 0);
   sign(); hud();
-  if (G){ mugi(t); coop(G.mode === "timed" ? 3 : Math.max(0, G.lives)); cat(t); shotDraw(); chick(t); }
+  if (G){ mugi(t); coop(G.mode === "timed" ? 3 : Math.max(0, G.lives)); foe(t); shotDraw(); chick(t); }
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
@@ -381,14 +491,15 @@ function mugi(t){
   var hop = G && G.cheer > 0 && !RM ? Math.round(Math.abs(Math.sin(G.cheer * 9)) * 3) : 0;
   g.drawImage(SP.mugi, 128, FB - 30 - hop, 20, 32);
 }
-/* the cat: walks left toward the coop; runs right when a seed hits it; slips into the coop on a miss */
-function cat(t){
-  var c = G.cat; if (!c || !SP.cat) return;
-  var set = SP.cat[c.pal], fast = c.st === "walk" ? 6 : 14, f = RM ? 0 : Math.floor(c.t * fast) % 4;
-  if (c.st === "steal" && c.x <= CAT_X1 - 24) return;   /* inside the coop */
-  var spr = c.st === "run" ? set.right[f] : set.left[f], y = PATH - 20;
-  if (c.st === "run" && c.t < .25 && !RM) y -= Math.round(Math.sin(c.t / .25 * Math.PI) * 6);   /* a startled jump */
-  if (c.x > W + 4) return;
+/* the fox trots left toward the coop (a crow flies); hit by a seed, it jumps and runs (or flies) away; on a miss it slips into the coop */
+function foe(t){
+  var c = G.foe; if (!c || !SP.fox) return;
+  if (c.st === "steal" && c.x <= FOE_X1 - 24) return;   /* inside the coop */
+  if (c.x > W + 4 || c.y < -22) return;
+  var spr, y = Math.round(c.y);
+  if (c.kind === "crow"){ var f = RM ? 0 : Math.floor(c.t * (c.st === "walk" ? 6 : 12)) % 2; spr = c.st === "run" ? SP.crow.right[f] : SP.crow.left[f]; }
+  else { var f4 = RM ? 0 : Math.floor(c.t * (c.st === "walk" ? 6 : 14)) % 4; spr = c.st === "run" ? SP.fox.right[f4] : SP.fox.left[f4];
+    if (c.st === "run" && c.t < .25 && !RM) y -= Math.round(Math.sin(c.t / .25 * Math.PI) * 6); }   /* a startled jump */
   g.drawImage(spr, Math.round(c.x), y);
   if (c.st === "run" && c.t < .7){ txt("!", Math.round(c.x) + 12, y - 9, P.pink, {align: "center", shadow: P.ink}); }
 }
@@ -410,7 +521,7 @@ function chick(t){
 }
 function big(t, sub, y){ g.fillStyle = "rgba(34,20,14,.88)"; g.fillRect(0, y - 6, W, sub ? 34 : 24); R.text(g, t, W / 2, y, P.gold, {align: "center", scale: 2, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 17, P.cream, {align: "center"}); }
 
-/* the title: the name on a sign, the tagline, the coop; a cat walks in, the chick fires, the cat runs off */
+/* the title: the name on a sign, the tagline, the coop; a fox trots in, the chick fires, the fox runs away */
 function drawTitle(t){
   g.fillStyle = "#1a0f0a"; g.fillRect(0, 0, W, 11);
   g.fillStyle = "#3b2419"; g.fillRect(16, 16, W - 32, 52); g.fillStyle = "#a87650"; g.fillRect(17, 17, W - 34, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(18, y, W - 36, 1);
@@ -423,15 +534,15 @@ function drawTitle(t){
   txt("to save the eggs!", W / 2, 83, P.cream, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 128, FB - 30 - (title.cheer ? 2 : 0), 20, 32);
   coop(3);
-  /* the loop: a cat walks in (0-2.4 s), the chick fires (2.4), the cat jumps and runs off, then a pause */
+  /* the loop: a fox trots in (0-2.4 s), the chick fires (2.4), the fox jumps and runs away, then a pause */
   var cyc = RM ? 1 : t % 5, cx, st, ct;
-  if (cyc < 2.4){ cx = CAT_X0 - (CAT_X0 - 96) * (cyc / 2.4); st = "walk"; ct = cyc; } else { cx = 96 + (cyc - 2.7) * 110 * (cyc > 2.7 ? 1 : 0); st = "run"; ct = cyc - 2.4; }
+  if (cyc < 2.4){ cx = FOE_X0 - (FOE_X0 - 96) * (cyc / 2.4); st = "walk"; ct = cyc; } else { cx = 96 + (cyc - 2.7) * 110 * (cyc > 2.7 ? 1 : 0); st = "run"; ct = cyc - 2.4; }
   title.cheer = cyc > 2.7 && cyc < 3.5;
-  if (SP.cat && cx < W + 4){ var set = SP.cat[Math.floor(t / 5) % 3], f = RM ? 0 : Math.floor(ct * (st === "walk" ? 6 : 14)) % 4, cy = PATH - 20;
+  if (SP.fox && cx < W + 4){ var set = SP.fox, f = RM ? 0 : Math.floor(ct * (st === "walk" ? 6 : 14)) % 4, cy = PATH - 20;
     if (st === "run" && ct > .3 && ct < .55 && !RM) cy -= Math.round(Math.sin((ct - .3) / .25 * Math.PI) * 6);
     g.drawImage(st === "walk" ? set.left[f] : set.right[f], Math.round(cx), cy);
     if (st === "run" && ct > .3 && ct < 1) txt("!", Math.round(cx) + 12, cy - 9, P.pink, {align: "center", shadow: P.ink}); }
-  title.word = cyc < 2.7 && !RM && cx + 28 <= W - 2 ? {x: cx, y: PATH - 34} : null;   /* the tag shows only once the cat is fully on the screen */
+  title.word = cyc < 2.7 && !RM && cx + 34 <= W - 2 ? {x: cx, y: PATH - 34} : null;   /* the tag shows only once the fox is fully on the screen */
   if (!RM && cyc > 2.4 && cyc < 2.7){ var f2 = (cyc - 2.4) / .3; g.fillStyle = "#f2cf6b"; g.fillRect(Math.round(CX + 8 + (104 - CX - 8) * f2), Math.round(PATH - 12 - Math.sin(f2 * Math.PI) * 14), 3, 3); }
   if (!RM && cyc > 2.7 && cyc < 2.75 && !title.burst){ title.burst = 1; burst(106, PATH - 10, 14); } if (cyc < 1) title.burst = 0;
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; q.life -= 1 / 60; q.x += q.vx / 60; q.y += q.vy / 60; q.vy += 2; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
@@ -439,13 +550,13 @@ function drawTitle(t){
   if (spr) worn(spr, CX - 6, PATH - 20 - Math.round(hop));
   titleLabels();
 }
-/* the title cat's word (HTML: a crisp Japanese font), on a little tag above its head */
+/* the title fox's word (HTML: a crisp Japanese font), on a little tag above its head */
 function titleLabels(){
   var el = document.getElementById("tlab"); if (!el) return;
   var w = title.word; if (!w){ el.style.display = "none"; return; }
   var r = cv.getBoundingClientRect(), s = scr.getBoundingClientRect(), k = r.width / W;
   el.style.display = "grid"; el.style.left = Math.round(r.left - s.left + (w.x - 2) * k) + "px"; el.style.top = Math.round(r.top - s.top + w.y * k) + "px";
-  el.style.width = Math.round(28 * k) + "px"; el.style.height = Math.round(12 * k) + "px"; el.style.fontSize = Math.round(8.5 * k) + "px";
+  el.style.width = Math.round(32 * k) + "px"; el.style.height = Math.round(12 * k) + "px"; el.style.fontSize = Math.round(8.5 * k) + "px";
 }
 
 /* ---------- the HTML layer: the word on the sign, the typing box and Next ---------- */
@@ -471,7 +582,7 @@ function renderSign(){
     sub = '<p class="kk-m">' + (w.m ? esc(w.m) : (w.kana ? "Type it in romaji." : "")) + '</p>' +
       '<p class="kk-h' + (G.hinted ? " on" : "") + '"><span class="kk-hint"' + (G.hinted ? ' aria-live="polite"' : '') + '>' + (G.hinted ? 'Hint: <span lang="ja">' + esc(w.kana ? w.ro : w.r) + '</span>' : '') + '</span>' +
       /* Show me: only before the hint (after it, the reading is already there), and it says what it costs */
-      (G.hinted ? '' : '<button type="button" class="kk-show">Show me <span class="kk-cost">(' + (G.mode === "timed" ? "no points" : "the cat takes an egg") + ')</span></button>') + '</p>';
+      (G.hinted ? '' : '<button type="button" class="kk-show">Show me <span class="kk-cost">(' + (G.mode === "timed" ? "no points" : "the " + (G.foe && G.foe.kind === "crow" ? "crow" : "fox") + " takes an egg") + ')</span></button>') + '</p>';
   }
   signEl.innerHTML = head + sub;
 }
@@ -521,7 +632,7 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. Your first wrong try is free; the second lets the cat in. <b>Show me</b> gives you the reading, but the cat gets in too (in Time Attack: 0 points, and no egg is lost).</p>' +
+    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. Your first wrong try is free; the second lets the fox in. <b>Show me</b> gives you the reading, but the fox gets in too (in Time Attack: 0 points, and no egg is lost).</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
@@ -553,7 +664,7 @@ function panelTitle(){
     '<p class="rg-hint" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    '<p class="intro">A word hangs on the sign, and a barn cat walks toward the coop. <b>Type the word’s reading</b> before the cat gets there: the chick fires a seed and the cat runs away. If the cat reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.</p>' +
+    '<p class="intro">A word hangs on the sign, and a fox sneaks toward the coop. <b>Type the word’s reading</b> before the fox gets there: the chick fires a seed and the fox runs away. If the fox reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
@@ -603,11 +714,11 @@ function mount(){
   app = document.getElementById("app");
   app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">KANA KEYS</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="-1" role="img" aria-label="Kana Keys game screen. The word is on the sign; type its reading in the box under the screen." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="-1" role="img" aria-label="Kana Keys game screen. A fox walks toward the coop. The word is on the sign; type its reading in the box under the screen." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="kk-layer" id="layer" hidden data-nosay><div class="kk-sign" id="sign"></div>' +
     '<form class="kk-bar" id="kbar" hidden autocomplete="off" onsubmit="return false"><input id="ki" type="text" lang="ja" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type the reading">' +
     '<button type="button" class="kk-ok" id="kok">OK</button></form></div>' +
-    '<div class="kk-tlab" id="tlab" aria-hidden="true" lang="ja">ねこ</div>' +
+    '<div class="kk-tlab" id="tlab" aria-hidden="true" lang="ja">きつね</div>' +
     '<div class="rg-menu" id="menu" hidden data-nosay></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
