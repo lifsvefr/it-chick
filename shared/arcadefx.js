@@ -180,6 +180,11 @@ AFX.MUGI["pop.relaxed"] = 3401; AFX.MUGI["pop"] = 10501; AFX.MUGI["pop.endless"]
    (half the hint time left), + the streak (2,900 for the first 20 + 200 × 10): 4,500 + 4,900 = 9,400. Endless has no end.
    Board keys keep the hub's names (type, type.timed). */
 AFX.MUGI["type"] = 6901; AFX.MUGI["type.timed"] = 9401; AFX.MUGI["type.endless"] = 99999;
+/* Pair Up (Dec 2026 rebuild, arcade/pairup.js): Normal 3 boards × 6 pairs = 18 pairs × (100 + 20 a streak step, max +200):
+   2,200 for the first 11 + 300 × 7 = 4,300. Time Attack: 90 s of play at a strong human pace, 1.5 s a pair (two taps and
+   the egg's flight) = 60 pairs: 2,200 + 300 × 49 = 16,900. Endless has no end. The old Time Attack board "pairs" kept
+   times; it stays as it was, and the new one is pairs.timed (points). */
+AFX.MUGI["pairs.relaxed"] = 4301; AFX.MUGI["pairs.timed"] = 16901; AFX.MUGI["pairs.endless"] = 99999;
 AFX.LOWER = {pairs:true};
 AFX.num = function(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
 /* Practice shows "7/10"; Mugi's 11 (one more than a round holds) shows as a plain number */

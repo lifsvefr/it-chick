@@ -27,7 +27,7 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=15"></script>
+<script src="../shared/arcadefx.js?v=16"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="prizes.css?v=1">
@@ -1045,7 +1045,7 @@ function home(){
       card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Word to meaning","c5")+
       card("match","Kanji Match","match","Kanji to reading","c2")+
-      card("pairs","Pair Up","pairs","Kanji pairs","c4")+
+      card("pairs","Pair Up","pairs","Kanji pairs","c4",{href:"pairs.html"})+
       card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6",{href:"pop.html"})+
       card("build","Sentence Builder","build","Put the tiles in order","c1")+
       card("listen","Listening Booth","listen","Hear it, pick it","c3")+
@@ -1164,7 +1164,7 @@ var MODES = {
   survival: {def:"std", list:[["std","Normal","20 questions. 3 eggs: 3 wrong answers and you’re out.","Normal"],["endless","Endless","3 eggs. No end. How far can you go?","Endless"]], board:{std:"survival.std", endless:"survival"}},
   sprint:   {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit.","Normal"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 sec"],["endless","Endless","No time limit. 3 misses and it’s over.","Endless"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
   match:    {def:"relaxed", list:[["relaxed","Normal","15 questions. No time limit.","Normal"],["timed","Time Attack","20 questions against a gold timer bar. 3 eggs.","Time Attack"],["endless","Endless","Race the gold timer bar. 3 misses and it’s over.","Endless"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
-  pairs:    {def:"relaxed", list:[["relaxed","Normal","No time limit. Fewer mistakes, more points.","Normal"],["timed","Time Attack","Clear the board as fast as you can!","Time Attack"]], board:{relaxed:"pairs.relaxed", timed:"pairs"}},
+  pairs:    {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. Clear as many boards as you can.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"pairs.relaxed", timed:"pairs.timed", endless:"pairs.endless"}},
   /* Particle Pop (arcade/pop.html, rebuilt as a retro game Dec 2026): its chips live on its own title screen; the hub reads arcade.modes.pop for the score plate */
   pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences, no clock.","Normal"],["timed","Time Attack","60 seconds of aiming.","Time Attack"],["endless","Endless","The bubbles sink; 3 eggs.","Endless"]], board:{relaxed:"pop.relaxed", timed:"pop", endless:"pop.endless"}},
   rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","Normal"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 sec"],["endless","Endless","3 eggs. A kana that lands costs one.","Endless"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
@@ -1172,7 +1172,7 @@ var MODES = {
   color:    {def:"relaxed", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},
   colorplay:{def:"endless", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"colorplay.relaxed", timed:"colorplay.timed", endless:"colorplay.endless"}},
   /* Kana Keys (arcade/keys.html, rebuilt as a retro game Dec 2026): its chips live on its own title screen; the hub reads arcade.modes.type for the score plate */
-  type:     {def:"relaxed", list:[["relaxed","Normal","20 words, 3 eggs.","Normal"],["timed","Time Attack","90 seconds of typing.","Time Attack"],["endless","Endless","The cats get faster; 3 eggs.","Endless"]], board:{relaxed:"type", timed:"type.timed", endless:"type.endless"}},
+  type:     {def:"relaxed", list:[["relaxed","Normal","20 words, 3 eggs.","Normal"],["timed","Time Attack","90 seconds of typing.","Time Attack"],["endless","Endless","The foxes get faster; 3 eggs.","Endless"]], board:{relaxed:"type", timed:"type.timed", endless:"type.endless"}},
   /* Bug Hunt (arcade/bug.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.bug for the score plate */
   bug:      {def:"normal", list:[["normal","Normal","No time limit. Shoot the line with the bug.","Normal"],["timeattack","Time Attack","Beat the clock!","Time Attack"],["endless","Endless","Bugs keep coming. How far can you go?","Endless"]], board:{normal:"bug.normal", timeattack:"bug.timeattack", endless:"bug.endless"}},
   /* Which Came First? (arcade/timeline.html, a retro game): its chips live on its own title screen; the hub reads arcade.modes.timeline for the score plate */
