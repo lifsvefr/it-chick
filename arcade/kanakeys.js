@@ -17,7 +17,7 @@ var W = 160, H = 240, SY = 13, SH = 62, FB = 198, PATH = 212, IB = 24, CX = 44;
    phone's keyboard. lay() sets the rows that depend on it. */
 function lay(play){ H = play ? 200 : 240; FB = play ? 158 : 198; PATH = FB + 14; if (screen && screen.resize) screen.resize(H); }
 var TUNE = {N: 20, clock: 90, lives: 3, maxLives: 5, heal: 5, flight: .3,
-  walk: {relaxed: 20, timed: 12, endless: 14}, walkLess: .35, walkMin: 5, hint: 6,
+  walk: {relaxed: 14, timed: 12, endless: 14}, walkLess: .35, walkMin: 5, hint: 6,
   pts: {right: 100, quick: 100, hinted: 50, streak: 20, streakMax: 200}};
 var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The foxes walk slowly, and the game waits for you between words."],
   ["timed", "Time Attack", "90 seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],

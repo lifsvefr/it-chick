@@ -585,12 +585,12 @@ ICA.addUnit({
       "In May 2024 the EU adopted the **Pact on Migration and Asylum**, a package of new laws. It started to apply on **June 12, 2026**. In outline, it adds checks (screening) of people who arrive irregularly and faster border procedures for some applicants. It adds a larger fingerprint and face database (Eurodac) and new rules on which state is responsible, replacing Dublin. And it adds a permanent “solidarity” system: other member states help a country under pressure by taking people, paying or giving support.",
       "**Supporters** argue the Pact makes the system faster, fairer between member states and better able to manage arrivals. **Critics**, including many refugee-rights groups, argue that fast border procedures risk weaker safeguards and more detention. How it works in practice is still becoming clear. Check the European Commission and the EU Agency for Asylum for current information.",
       {h:"Your turn 3"},
-      "The UN has 193 member states. As of November 2026, 149 states are party to the Convention, the Protocol or both. What percentage of UN members is that? Round to one decimal place. The answer is at the start of the next part.",
-      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `149` and tap **Enter**. In A2 type `193` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
+      "The UN has 193 member states. As of November 2026, 149 states are party to the Convention, the Protocol or both. One of them, the Holy See, is not a UN member, so 148 UN members are parties. What percentage of UN members is that? Round to one decimal place. The answer is at the start of the next part.",
+      "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `148` and tap **Enter**. In A2 type `193` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 3: share of UN members that are parties (practice sheet)"}
     ]},
     {h:"Check Your turn 3", body:[
-      "**Answer to Your turn 3.** 149 ÷ 193 × 100 = 77.20…, so about **77.2%**. More than three in four UN members are parties. But the other 44 include several of the countries that host the most refugees."
+      "**Answer to Your turn 3.** 148 ÷ 193 × 100 = 76.68…, so about **76.7%**. More than three in four UN members are parties. But the other 45 include several of the countries that host the most refugees."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Common mistake","Closer to the truth"],["Anyone fleeing hardship is a refugee in law.","The 1951 definition needs persecution for one of five reasons. Regional definitions are wider."],["You only become a refugee when a government recognizes you.","Recognition is declaratory: it confirms refugee status that already exists."],["Every country has joined the Convention.","149 states are party to the Convention, the Protocol or both (November 2026); several large host countries are not."],["The Cartagena Declaration is a binding treaty.","It is a declaration, but many states wrote its definition into national law."]]}
@@ -720,7 +720,7 @@ ICA.addUnit({
     {h:"Customary law: does the rule bind everyone?", body:[
       "**Answer to Your turn 2.** (1) Article 33(2) might allow Mina’s return under refugee law. But the Convention against Torture bans return to a real risk of torture with no exceptions, so she can’t be sent back to torture. (2) Paolo isn’t a refugee, but the same ban on return to torture protects him.",
       "What about the states that haven’t joined the 1951 Convention? UNHCR and many legal scholars say non-refoulement is part of [[customary-international-law|customary international law]]. Customary law is made by the general practice of states that they accept as law. It binds all states, whether or not they signed a treaty.",
-      "Some writers go further. They argue that the ban on return to torture is a [[jus-cogens|peremptory norm]], a rule no state may set aside. Others are more cautious. Either way, most of the 44 UN members outside the Convention have joined human rights treaties that ban return to torture.",
+      "Some writers go further. They argue that the ban on return to torture is a [[jus-cogens|peremptory norm]], a rule no state may set aside. Others are more cautious. Either way, most of the 45 UN members outside the Convention have joined human rights treaties that ban return to torture.",
       {tip:"When you read “this country isn’t bound because it never signed”, check two things: whether it signed a human rights treaty such as the Convention against Torture, and what experts say about customary law."}
     ]},
     {h:"Hard cases: third countries and the sea", body:[
