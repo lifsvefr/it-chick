@@ -1,6 +1,6 @@
-/* Social Science Primers · Migration Studies Unit 4 (e2u12) · Belonging: integration, transnational lives and diaspora */
+/* International Studies · Migration Studies Unit 4 (e2u12; moved from the Social Science Primers, Dec 2026) · Belonging: integration, transnational lives and diaspora */
 ICA.addUnit({
-  id:"e2u12", track:"e2", n:12, title:"Belonging: integration, transnational lives and diaspora", icon:"🏡",
+  id:"e2u12", track:"e4", n:27, title:"Belonging: integration, transnational lives and diaspora", icon:"🏡",
   blurb:"What happens after people move. How societies and newcomers adjust to each other, and how we measure it. How children of migrants find their way. How people keep lives that span several countries. What makes a diaspora, and why people return. How stories about migration shape opinion, and what the evidence on wages, public money and crime does and doesn’t show. How to research all this ethically. The unit ends with a send-off for the Social Science Primers.",
   goals:[
     "Compare the main models of how newcomers and a society adjust to each other, and the debates about each one",
@@ -1576,11 +1576,11 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3** (a model): “I will study how plant workers learn the local dialect. I will recruit through notices at language classes and community centers, not through the plant’s managers. I will explain the study in plain Japanese or English, give a written sheet, and ask for oral consent; people can stop at any time. I will not ask about visa type or record full names. Notes will be stored with pseudonyms, in a protected folder, and deleted after the project. I will share a short summary with everyone who took part, in the languages they use.”",
     ]},
-    {h:"Thank you: the end of the Social Science Primers", body:[
-      "You have reached the end of the Social Science Primers. In **Sociology** you learned to see private troubles as public issues. You studied culture, groups, inequality and institutions with evidence. In **International Relations** you looked at states, war, peace and shared world problems, through several lenses.",
-      "In **Migration Studies** you brought the two together. You asked who moves and how we count them, and why people move. You saw how borders and rights shape their journeys. In this unit you saw how people settle, belong, keep ties across borders, form diasporas, go back, and are talked about. Above all, you learned to see migrants as people with choices, all different, not as one group.",
+    {h:"Thank you: the end of Migration Studies", body:[
+      "You have reached the end of Migration Studies. It draws on two fields from the Social Science Primers: **Sociology**, which sees private troubles as public issues, and **International Relations**, which looks at states, borders and shared world problems.",
+      "In these four units you brought the two together. You asked who moves and how we count them, and why people move. You saw how borders and rights shape their journeys. In this unit you saw how people settle, belong, keep ties across borders, form diasporas, go back, and are talked about. Above all, you learned to see migrants as people with choices, all different, not as one group.",
       "The habits travel with you. When you hear a claim about migration, ask: who is speaking, and who is missing? What is the source, and what year? Which frame is this? What would a careful study need to show?",
-      "Where next? **International Studies** goes further into world politics and builds on these primers. **Academic Language** builds the reading and writing skills for studying in English and Japanese.",
+      "Where next? The rest of **International Studies** goes further: global governance (Units 9–13) shows how the rules on movement get made, and sustainable development (Units 15–18) looks at the inequalities that make people move. **Academic Language** builds the reading and writing skills for studying in English and Japanese.",
       {key:"Belonging is built, by newcomers and by the societies they join. Studying it carefully, with evidence and respect, is one way to help build it well. Thank you for learning with us."}
     ]}
    ],
@@ -1618,23 +1618,23 @@ ICA.addUnit({
     ]}
    ],
    apply:{
-    intro:"Your last Apply tasks for the Social Science Primers. They use your own writing and reflection, and none of them involves asking anyone about their legal status.",
+    intro:"Your last Apply tasks for Migration Studies. They use your own writing and reflection, and none of them involves asking anyone about their legal status.",
     tasks:[
      {t:"Write a one-page ethics plan", how:[
        "Imagine a small study of your own: for example, what helps newcomers feel at home in a local library or club.",
        "Answer the six questions from the part “A short ethics plan”.",
        "Add a three-sentence positionality note."
      ], write:"My study… who I will ask and how… how they agree… what I will not collect… how I keep data safe… how I share what I find… who I am in this study…"},
-     {t:"Look back over the primers", how:[
-       "Write down three ideas that changed how you see the world: one from Sociology, one from International Relations and one from Migration Studies.",
+     {t:"Look back over Migration Studies", how:[
+       "Write down three ideas from Migration Studies that changed how you see the world: one about who moves, one about borders and rights, and one about belonging.",
        "Note one question you still want to explore."
-     ], write:"From Sociology… from International Relations… from Migration Studies… my question…"}
+     ], write:"About who moves… about borders and rights… about belonging… my question…"}
     ],
-    proof:"A one-page ethics plan with a positionality note, and a short reflection on the three primers."
+    proof:"A one-page ethics plan with a positionality note, and a short reflection on Migration Studies."
    },
    read:[
     {book:"imis", where:"Chapter 25 “Qualitative Methods in Migration Research” (Ricard Zapata-Barrero and Evren Yalaz)", note:"Background reading: interviews, fieldwork and the practical and ethical choices of qualitative migration research."},
-    {book:"imis", where:"Chapter 29 “A Future Agenda for Migration Studies” (Riccardo Pozzo and colleagues)", note:"A fitting end to the primer: where the field may go next."}
+    {book:"imis", where:"Chapter 29 “A Future Agenda for Migration Studies” (Riccardo Pozzo and colleagues)", note:"A fitting end to Migration Studies: where the field may go next."}
    ]
   }
   ],
@@ -1688,7 +1688,7 @@ ICA.addUnit({
    {id:"e2u12-cp10", lesson:"e2u12-l11", level:3, q:"Adaeze works as a surgeon in London for twelve years, then opens a hospital in Lagos. She still teaches in London twice a year and runs projects with colleagues in both cities. Which ideas fit best?", options:[
      {t:"A return of failure, as neoclassical theory would read it", why:"She succeeded abroad and went home to build a hospital. Neoclassical theory reads return as failure, but this case shows return as part of ongoing ties."},
      {t:"Cerase’s return of conservatism", why:"Returnees of conservatism fit back into old ways. She brings new skills, contacts and capital."},
-     {t:"Brain circulation within a transnational social field, where return isn’t final", ok:true, why:"Like the engineers Saxenian followed, she carries skills and contacts between places (brain circulation, Unit 10). Transnational approaches see such return as part of ongoing cross-border ties that may not be final."},
+     {t:"Brain circulation within a transnational social field, where return isn’t final", ok:true, why:"Like the engineers Saxenian followed, she carries skills and contacts between places (brain circulation, Unit 25). Transnational approaches see such return as part of ongoing cross-border ties that may not be final."},
      {t:"Methodological nationalism, because she belongs to one country", why:"Methodological nationalism is a research flaw, not a description of a person. Her life clearly spans two places."}]},
    {id:"e2u12-cp11", lesson:"e2u12-l5", level:3, q:"A news story describes “the migrants” from one country as a single mass who all think and act alike. Which pair of ideas from this unit best exposes the problem?", options:[
      {t:"Othering, and superdiversity", ok:true, why:"Othering describes a group as one mass, not individuals. Superdiversity shows that people from one country differ by language, religion, legal status, skills, age and time since arrival."},

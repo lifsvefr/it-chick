@@ -642,7 +642,7 @@ ICA.addUnit({
         ["Area studies is the “descriptive” part.","Places test and generate theory: dependency, bureaucratic authoritarianism and rentier theory all came from regional research."],
         ["Being neutral means having no view.","It means representing each position fairly and supporting your own view with evidence."]
       ]},
-      "You now have the vocabulary, debates and methods that graduate seminars in international studies take for granted. You also have a habit of checking facts and attributing views. Keep asking whose story is being told, compare before you conclude, and read the people who live with the questions you study. Good luck with the next stage."
+      "You now have the vocabulary, debates and methods that graduate seminars in international studies take for granted. You also have a habit of checking facts and attributing views. Keep asking whose story is being told, compare before you conclude, and read the people who live with the questions you study. One part of the track is still ahead: **Migration Studies** (Units 24–27) uses these tools on people who move across borders. After that, good luck with the next stage."
     ]}
    ],
    try:[
