@@ -1367,7 +1367,7 @@ ICA.addUnit({
         "**Whose view?** On contested questions, look for the strongest version of the other side."
       ]},
       {h:"Where next"},
-      "Want to go further? **International Studies, Unit 14** (Economics for international affairs) uses these tools for trade, exchange rates and the balance of payments. **International Studies, Unit 16** (International political economy) looks at the dollar, the IMF, financial crises and debt between countries. A Political Science primer comes next in the Social Science Primers. It will look at how the governments that make fiscal policy are chosen and held to account.",
+      "Want to go further? **International Studies, Unit 14** (Economics for international affairs) uses these tools for trade, exchange rates and the balance of payments. **International Studies, Unit 16** (International political economy) looks at the dollar, the IMF, financial crises and debt between countries. The Political Science primer (Units 13–16 of the Social Science Primers) comes next. It looks at how the governments that make fiscal policy are chosen and held to account.",
       "Economics can seem like a world of experts and charts. But its basic questions are ones everyone faces: what to give up, what to save, who pays, and who benefits. You now have the words and the tools to follow those debates, check the numbers, and form your own views. Well done.",
       {key:"Taxes and transfers can greatly change who gets what. How much they should do is partly a question of evidence and partly a question of values."}
     ]},
