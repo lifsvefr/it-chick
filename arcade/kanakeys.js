@@ -722,7 +722,7 @@ function mount(){
     '<div class="rg-menu" id="menu" hidden data-nosay></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
-  cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live");
+  cv = document.getElementById("cv"); scr = document.getElementById("scr"); live = document.getElementById("live"); scr.classList.add("rg-top");   /* stays at the top while playing: the phone keyboard opens under it */
   layer = document.getElementById("layer"); signEl = document.getElementById("sign"); barEl = document.getElementById("kbar"); inp = document.getElementById("ki"); okBtn = document.getElementById("kok");
   var cab = document.getElementById("cab");
   screen = R.Screen(cv, W, H, {box: scr, thumb: 0, overlays: [scr.querySelector(".crt")],

@@ -127,8 +127,8 @@ html.rg-playing body{background:var(--rg-bezel)}
 html.rg-playing .topbar,html.rg-playing .rg>.brk,html.rg-playing .rg-panel,html.rg-playing .labback{display:none!important}
 html.rg-playing .wrap.rg{max-width:none;margin:0;padding:0;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:stretch;gap:0;
   touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-html.rg-playing .rg-bar{flex:none;min-height:46px;gap:6px;background:var(--rg-bezel);color:#f6ead2;
-  padding:max(1px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) 1px max(8px,env(safe-area-inset-left))}
+html.rg-playing .rg-bar{flex:none;min-height:46px;gap:8px;background:var(--rg-bezel);color:#f6ead2;
+  padding:calc(10px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}
 html.rg-playing .rg-bar .bk{display:none}
 html.rg-playing .rg-bar .gt{font-size:.82em;color:#efcd6e;letter-spacing:.1em}
 html.rg-playing .rg-bar .iconbtn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#f6ead2}
@@ -136,6 +136,9 @@ html.rg-playing .rg-cab{flex:1 1 auto;min-height:0;display:block;border-radius:0
 html.rg-playing .rg-scr{height:100%;box-sizing:border-box;border-radius:0;padding:0 0 env(safe-area-inset-bottom);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;touch-action:none;cursor:default}
 html.rg-playing .rg-scr canvas{flex:none}
 @media (pointer:fine),(min-aspect-ratio:10/11){html.rg-playing .rg-scr{justify-content:center}}
+/* owner, 19 Dec: on a phone, a game with no steering strip under it sits in the middle, with the same space above and
+   below (the space kept free for the thumb is split between top and bottom instead of all at the bottom) */
+html.rg-playing .rg-scr:not(:has(.rg-pad)):not(.rg-top){justify-content:center}
 /* the thumb pad: a rail and a knob that follows the paddle, under the screen (phones held upright) */
 .rg-pad{display:none}
 html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:stretch;min-height:0;pointer-events:none}

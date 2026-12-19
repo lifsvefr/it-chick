@@ -72,7 +72,17 @@ ICA.intro = function(done){
     try { a.pause(); a.currentTime = 0; a.volume = Math.max(0, Math.min(1, v)); var p = a.play(); if (p && p.catch) p.catch(function(){ sfx("ok", 5); }); } catch(e){ sfx("ok", 5); }
   }
   var scale = 2;
-  function fit(){ scale = Math.max(1, Math.floor(Math.min(host.clientWidth - 24, 560) / W)); if (host.clientHeight < 600) scale = Math.min(scale, Math.max(1, Math.floor((host.clientHeight - 300) / H))); cv.style.width = W * scale + "px"; cv.style.height = H * scale + "px"; }
+  /* owner, 19 Dec: the map fills the same width as the dialog box (no narrower picture over a wider box), and the
+     picture + box sit in the middle of a tall phone instead of hugging the top (see .pi-stage / .pintro::after) */
+  var topBar = host.querySelector(".pi-top");
+  function fit(){
+    var avail = Math.min(host.clientWidth - 28, 560) - 6;   /* - the canvas's 3px border on each side */
+    scale = avail / W;
+    if (host.clientHeight < 600) scale = Math.min(scale, Math.max(1, (host.clientHeight - 300) / H));
+    var cw = Math.round(W * scale); scale = cw / W;
+    cv.style.width = cw + "px"; cv.style.height = Math.round(H * scale) + "px";
+    [box, code, topBar].forEach(function(el){ if (el) el.style.maxWidth = (cw + 6) + "px"; });
+  }
   fit(); window.addEventListener("resize", fit);
 
   var L = 0, lvl, start, pos, steps = [], rep = 1, running = false, bonks = 0, mode = "talk", pose = "chick", hopT = 0, t0 = performance.now(), ended = false, cleared = false, showHint = false, outro = null, revealed = false;

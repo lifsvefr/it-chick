@@ -57,3 +57,7 @@
 .pintro .volctl input[type=range]::-moz-range-thumb{border-radius:0;width:10px;height:16px;border:2px solid #3b2419}
 .pi-title,.pi-skip{white-space:nowrap}
 @media (max-width:440px){ .pi-title{display:none} .pintro .volctl{margin-left:0} }
+
+/* owner, 19 Dec: center the picture and the box in the space under the top bar on tall phones */
+.pintro:not(.cc)>.pi-stage{margin-top:auto}
+.pintro:not(.cc)::after{content:"";flex:none;margin-top:auto}
