@@ -605,7 +605,7 @@ function results(){
   AFX.sfx(isBest ? "best" : G.right === n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
   var line = grade === "S" ? "Every particle in its place. Great work!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your particles are getting sharp." :
-    grade === "A" ? "So close! Check the sentence or two below." : grade === "B" ? "Nice work. Mugi’s notes below explain the tricky ones." : "Good practice. Read the whole sentence first: who does what, to what, where?";
+    grade === "A" ? "So close! Check the sentence or two above." : grade === "B" ? "Nice work. Mugi’s notes above explain the tricky ones." : "Good practice. Read the whole sentence first: who does what, to what, where?";
   var BY = {}; deckOf(levelOf()).forEach(function(p){ BY[p.id] = p; });
   var rows = G.log.map(function(x){ var p = BY[x.id]; if (!p) return "";
     return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="pp-rs" lang="ja">' + sentHTML(p, p.ok, "in") + '</span><span class="pp-re">' + esc(p.en) + '</span>' +
