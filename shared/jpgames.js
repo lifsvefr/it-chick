@@ -55,12 +55,13 @@ JG.kanjiQ = function(it, dir, rng){
 };
 
 /* Pair Up: n kanji, each with one reading, chosen so that no reading on the board also fits another kanji there */
-JG.board = function(pool, n, rng){
+/* primary: only each kanji's first on and first kun reading (Pair Up, Dec 2026: no rare ones such as 女 ニョウ, 名 ミョウ) */
+JG.board = function(pool, n, rng, primary){
   rng = rng || Math.random;
   var list = pool.slice(); for (var i = list.length - 1; i > 0; i--){ var j = Math.floor(rng() * (i + 1)), t = list[i]; list[i] = list[j]; list[j] = t; }
   var chosen = [];
   for (var a = 0; a < list.length && chosen.length < n; a++){
-    var it = list[a], ch = KL.readingChoices(it), r = ch[Math.floor(rng() * ch.length)].r, k = KL.rnorm(r), vs = KL.variants(r);
+    var it = list[a], ch = KL.readingChoices(it).slice(0, primary ? 2 : 4), r = ch[Math.floor(rng() * ch.length)].r, k = KL.rnorm(r), vs = KL.variants(r);
     var clash = chosen.some(function(p){
       if (p.it.c === it.c) return true;
       if (p.it.xr[k] || vs.some(function(v){ return p.it.xr[v]; })) return true;          // my reading fits them
