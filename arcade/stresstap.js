@@ -49,50 +49,55 @@ var CORE = (function(){
     return w;
   }
   function isP(p){ var a = p.split("|"); return function(w){ return a.indexOf(w.pat) > -1; }; }
-  /* slots per stage: stage 1 always has one noun / verb pair side by side (a REcord, to reCORD) */
-  var SLOTS = [null,
-    ["nv", "odd", "two-nadj|two-v", "cmp"],
-    ["tion", "ic", "end", "ical|cian", "tion|ic", "ical|cian|end"],
-    ["ity", "ogy", "fam", "ian", "ity|ogy", "fam|ian|ity|ogy"]];
-  function slotF(s){
-    if (s === "odd" && !WORDS.some(function(w){ return w.pat === "odd"; })) s = "two-nadj";
-    var any = s.split("|").map(function(x){
-      return x === "two-nadj" ? function(w){ return w.pat === "two" && w.pos !== "v"; } : x === "two-v" ? function(w){ return w.pat === "two" && w.pos === "v"; } : isP(x); });
-    return function(w){ return any.some(function(f){ return f(w); }); };
-  }
-  function stageWords(rng, st, used, avoid){
-    var out = SLOTS[st].map(function(s){ return pick(rng, slotF(s), used, avoid); }).filter(Boolean);
-    shuffle(rng, out);
-    if (st === 1){
+  /* Looser stages (owner + Gemini, 19 Dec 2026: options 1 and 3).
+     1. A full game is 3 stages of 6 words, drawn at random from the stage's patterns, at most 2 from one pattern
+        (a noun / verb pair counts as one pattern and always comes side by side). The pair shows up in about half the
+        games. From stage 2 on, 1 to 3 words come back from earlier stages.
+     3. A one-stage game (the Stage option): 12 words from one stage's patterns only, at most 3 from one pattern. */
+  var MAXPAT = {full: 2, one: 3};
+  function patKey(w){ return w.pat; }
+  function stageOwn(rng, st, n, used, avoid, cap, count){
+    var pats = STAGES[st].pats, out = [];
+    if (st === 1 && rng() < .5){
       /* the pair: a noun and its verb (same spelling), next to each other, in either order */
       var pairs = shuffle(rng, WORDS.filter(function(w){ return w.pair && w.pos === "n" && !used["pair:" + w.pair]; }));
-      var fresh = pairs.filter(function(w){ return avoid.indexOf(w.id) < 0; }), n = fresh[0] || pairs[0];
-      if (n){ var v = BY[n.pair + "-v"]; used[n.id] = used[v.id] = used["pair:" + n.pair] = 1;
-        var two = rng() < .5 ? [n, v] : [v, n], at = 1 + Math.floor(rng() * (out.length - 1));
-        out.splice.apply(out, [at, 0].concat(two)); }
+      var fresh = pairs.filter(function(w){ return avoid.indexOf(w.id) < 0; }), nn = fresh[0] || pairs[0];
+      if (nn){ var v = BY[nn.pair + "-v"]; used[nn.id] = used[v.id] = used["pair:" + nn.pair] = 1; count.nv = cap; out.push(rng() < .5 ? [nn, v] : [v, nn]); }
     }
-    return out.slice(0, PER_STAGE).map(function(w){ return {w: w, stage: st}; });
+    var tries = 0, size = function(){ return out.reduce(function(t, x){ return t + (Array.isArray(x) ? 2 : 1); }, 0); };
+    while (size() < n && tries++ < 200){
+      var open = pats.filter(function(p){ return (count[p] || 0) < cap; });
+      if (!open.length) open = pats;
+      var p = open[Math.floor(rng() * open.length)];
+      var w = pick(rng, function(x){ return x.pat === p; }, used, avoid) || pick(rng, function(x){ return pats.indexOf(x.pat) > -1; }, used, avoid);
+      if (w) p = w.pat;
+      if (w){ count[p] = (count[p] || 0) + 1; out.push(w); }
+    }
+    shuffle(rng, out);
+    var flat = []; out.forEach(function(x){ if (Array.isArray(x)) flat.push(x[0], x[1]); else flat.push(x); });
+    return flat.slice(0, n).map(function(w){ return {w: w, stage: st}; });
   }
-  /* the standard game: 18 words, 6 a stage; avoid = word ids from the last games, used again only when needed */
-  /* the standard game: each stage teaches its patterns, and from stage 2 on, words from the earlier stages come back,
-     mixed in at random, so a stage can't be played by repeating its one rule */
-  var REVIEW = [null, [], ["nv|two|cmp|odd", "two|odd|cmp"], ["nv|two|cmp|odd", "tion|ic|ical|cian|end"]];
-  function standard(rng, avoid){
-    var used = {}, plan = [];
+  /* avoid = word ids from the last games, used again only when needed; only = 1, 2 or 3 for a one-stage game */
+  function standard(rng, avoid, only){
+    var used = {}, plan = []; avoid = avoid || [];
+    if (only) return stageOwn(rng, only, 12, used, avoid, MAXPAT.one, {});
+    var count = {};
     for (var st = 1; st <= 3; st++){
-      var own = stageWords(rng, st, used, avoid || []);
-      if (st > 1){
-        own = own.slice(0, PER_STAGE - REVIEW[st].length);
-        REVIEW[st].forEach(function(s){ var w = pick(rng, isP(s), used, avoid || []); if (w) own.push({w: w, stage: st}); });
-        shuffle(rng, own);
+      var back = st === 1 ? 0 : 1 + Math.floor(rng() * 3), own = stageOwn(rng, st, PER_STAGE - back, used, avoid, MAXPAT.full, count);
+      var earlier = []; for (var e = 1; e < st; e++) earlier = earlier.concat(STAGES[e].pats);
+      for (var k = 0; k < back; k++){
+        var w = pick(rng, function(x){ return earlier.indexOf(x.pat) > -1 && x.pat !== "nv" && (count[x.pat] || 0) < MAXPAT.full + 1; }, used, avoid)
+          || pick(rng, function(x){ return earlier.indexOf(x.pat) > -1 && x.pat !== "nv"; }, used, avoid);
+        if (w){ count[w.pat] = (count[w.pat] || 0) + 1; own.push({w: w, stage: st}); }
       }
+      if (st > 1) shuffle(rng, own);
       plan = plan.concat(own);
     }
     return plan;
   }
   /* Endless: stage 1 words first, then endings, then long words, then all mixed; no word again for a while */
-  function endlessWord(rng, k, recent){
-    var st = k < 6 ? 1 : k < 14 ? 2 : k < 22 ? 3 : 1 + Math.floor(rng() * 3);
+  function endlessWord(rng, k, recent, only){
+    var st = only || (k < 6 ? 1 : k < 14 ? 2 : k < 22 ? 3 : 1 + Math.floor(rng() * 3));
     var pats = STAGES[st].pats, p = pats[Math.floor(rng() * pats.length)], used = {};
     (recent || []).forEach(function(id){ used[id] = 1; });
     var w = pick(rng, isP(p), used, []) || pick(rng, function(){ return true; }, used, []) || WORDS[Math.floor(rng() * WORDS.length)];
@@ -135,6 +140,11 @@ var G = null, paused = false, state = "title", demo = null, title = {t: 0}, afte
 function store(){ return ICA.load(); }
 function cfg(){ var a = store().arcade; a.stress = a.stress || {}; return a.stress; }
 function modeOf(){ var m = (store().arcade.modes || {}).stress; return BOARD[m] ? m : "normal"; }
+var STAGE_OPTS = [["all", "All stages"], ["1", "Two syllables"], ["2", "Endings"], ["3", "Long words"]];
+function stageOf(){ var v = cfg().stage; return STAGE_OPTS.some(function(x){ return x[0] === v; }) ? v : "all"; }
+function stageNum(){ var v = stageOf(); return v === "all" ? 0 : +v; }
+function setStage(v){ cfg().stage = v; ICA.save(); }
+function stageHint(){ var n = stageNum(); return n ? " One stage: " + (modeOf() === "endless" ? "words from that stage only." : "12 words" + (modeOf() === "timeattack" ? " and 60 seconds." : ".")) + " Practice only: the score isn’t saved." : ""; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.stress = m; ICA.save(); }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function mugiTop(key){ return AFX.mugiScore(store(), key); }   /* Mugi's rung today (arcadefx.js) */
@@ -215,9 +225,10 @@ function popup(x, y, t, col){ for (var k = 0; k < POPS.length; k++){ var p = POP
 /* ---------- a game ---------- */
 function newGame(mode, plan){
   var seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0, rng = R.rng(seed);
-  G = {mode: mode, rng: rng, plan: plan || (mode === "endless" ? null : CORE.standard(rng, cfg().recent || [])), recent: (cfg().recent || []).slice(0, 40),
+  var only = mode === "demo" ? 0 : stageNum();
+  G = {mode: mode, rng: rng, only: only, plan: plan || (mode === "endless" ? null : CORE.standard(rng, cfg().recent || [], only)), recent: (cfg().recent || []).slice(0, 40),
     k: -1, stage: 0, cur: null, sub: "ready", t: 0, bt: 0, beat: -1, spb: TUNE.spb[mode] || .6, cursor: 0, judge: null,
-    lives: TUNE.lives, clock: TUNE.clock, score: 0, streak: 0, bestStreak: 0, run: 0, right: 0, seen: 0, perfect: 0, good: 0, ok: 0, misses: 0,
+    lives: TUNE.lives, clock: TUNE.clock * (plan || only ? (plan ? plan.length : 12) / 18 : 1), score: 0, streak: 0, bestStreak: 0, run: 0, right: 0, seen: 0, perfect: 0, good: 0, ok: 0, misses: 0,
     log: [], toast: null, toastT: 0, shake: 0, end: "", endAfter: false, timeBonus: 0, mood: null, moodT: 0, counted: false};
 }
 /* the 3-2-1 before the first word (like Dye Shed's serve countdown): GET READY! for 0.7 s, then 3, 2, 1 */
@@ -262,7 +273,7 @@ function nextWord(){
   G.k++;
   if (G.plan && G.k >= G.plan.length) return over("ALL CLEAR!");
   if (G.mode === "timeattack" && G.clock <= 0) return over("TIME UP!");
-  var e = G.plan ? G.plan[G.k] : CORE.endlessWord(G.rng, G.k, G.recent);
+  var e = G.plan ? G.plan[G.k] : CORE.endlessWord(G.rng, G.k, G.recent, G.only);
   G.recent.unshift(e.w.id); G.recent = G.recent.slice(0, 40);
   var newStage = e.stage !== G.stage && (G.mode !== "endless" || G.k < 22);
   G.stage = e.stage; G.next = e.w;
@@ -668,7 +679,8 @@ function panelTitle(){
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
     '<div><h2 id="md-l">Mode</h2></div><div class="segs" role="group" aria-labelledby="md-l">' + MODES.map(function(x){ return '<button type="button" data-smode="' + x[0] + '" aria-pressed="' + (x[0] === m) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
-    '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2]) + '</p>' +
+    '<div><h2 id="sg-l">Stage</h2></div><div class="segs" role="group" aria-labelledby="sg-l">' + STAGE_OPTS.map(function(x){ return '<button type="button" data-sstage="' + x[0] + '" aria-pressed="' + (x[0] === stageOf()) + '">' + x[1] + '</button>'; }).join("") + '</div>' +
+    '<p class="rg-hint" id="mdh" aria-live="polite">' + esc(row[2] + stageHint()) + '</p>' +
     '<div class="rg-best" id="best"><span>MUGI’S BEST <b>' + AFX.num(mugiTop(BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button><button class="btn" id="how">How to play</button></div>' +
     '<p class="intro">Every English word with two or more syllables has <b>one main strong syllable</b>. A word comes up as a row of crates, one per syllable. The beat counts in, then the chick hops from crate to crate. <b>Tap the strong one</b>: a ' + srB('re', 'cord', 0) + ' or to ' + srB('re', 'cord', 1) + '? Tap first, then hear the word. After each answer the game waits for you: <b>Hear again</b> plays the word again (or press R), and <b>Next</b> (or Space) goes on. Three stages teach the patterns, and each new stage brings back words from the earlier ones: noun and verb pairs, compound nouns, endings like <i>-tion</i>, <i>-ic</i> and <i>-ity</i>, and word families. US English.</p>' +
@@ -686,7 +698,8 @@ function results(){
   state = "res"; paused = false; AFX.musicStop(); AFX.duckMusic(1); R.session.off(); R.play(false); setPads(true);
   var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   var st = store(), key = BOARD[G.mode], prev = AFX.top(st, key), isBest = G.score > 0 && (prev == null || G.score > prev), first = prev == null && G.score > 0;
-  var entry = G.score > 0 ? AFX.add(st, key, G.score) : null;
+  if (G.only){ isBest = false; first = false; }
+  var entry = G.score > 0 && !G.only ? AFX.add(st, key, G.score) : null;
   cfg().recent = G.log.map(function(x){ return x.id; }).concat(cfg().recent || []).slice(0, 40);
   ICA.save();
   var judged = G.log.length, acc = judged ? Math.round(100 * G.right / judged) : 0, grade = AFX.grade(G.right, judged, 10);
@@ -708,13 +721,14 @@ function results(){
   var brow = AFX.board(st, key).slice(0, 4), base = "../";
   var board = '<div class="rg-board" aria-label="Top five"><h3>SYLLABLE STOMP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' +
     AFX.boardRows(st, key, entry, base) + '</div>';
-  var label = G.mode === "endless" ? "ENDLESS · " + judged + " WORDS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL";
+  var label = (G.mode === "endless" ? "ENDLESS · " + judged + " WORDS" : G.mode === "timeattack" ? "TIME ATTACK" : "NORMAL") + (G.only ? " · " + STAGE_OPTS[G.only][1].toUpperCase() : "");
   var beatLine = G.mode === "normal" ? "" : '<br>' + G.perfect + ' perfect · ' + G.good + ' good · ' + G.ok + ' off beat';
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh"><h2 class="rt" id="rh">SYLLABLE STOMP · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
+    (G.only ? '<p class="small muted" style="text-align:center">Stage practice: only games with all stages go on the board.</p>' : '') +
     '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + (grade === "S" ? '<span class="sr-only">, the top grade</span>' : '') + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.right + ' of ' + judged + ' right · accuracy ' + acc + '%' + (G.bestStreak > 1 ? '<br>best streak: ' + G.bestStreak + ' in a row' : '') + beatLine + (G.timeBonus ? '<br>time bonus +' + AFX.num(G.timeBonus) : '') + '</div></div>' +
     '<div class="rg-rules st-words"><h3>YOUR WORDS · STRONG SYLLABLE IN CAPITALS</h3><ol>' + words + '</ol></div>' +
@@ -781,8 +795,9 @@ function mount(){
     if (k === "ArrowLeft" || k === "ArrowRight"){ e.preventDefault(); G.keyUsed = true; G.cursor = R.clamp(G.cursor + (k === "ArrowLeft" ? -1 : 1), 0, G.cur.syl.length - 1); R.sfx("tick"); say("Syllable " + (G.cursor + 1) + ": " + G.cur.syl[G.cursor]); }
   });
   startCard = R.StartCard(scr, cv, {
-    groups: function(){ return [{label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
-    hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+    groups: function(){ return [{label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }},
+      {label: "Stage", opts: STAGE_OPTS, cur: stageOf(), set: function(v){ setStage(v); panelTitle(); }}]; },
+    hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2] + stageHint(); },
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
     start: function(){ start(); }});
   loop = R.Loop(step, function(t){ draw(t); screen.present(); lightPads(); syncBar(); startCard.frame(state === "title"); }); loop.start();
@@ -796,6 +811,7 @@ function mount(){
   ICA.onSettings = function(k){ if (k === "sound" || k === "vol"){ syncSnd(); AFX.applyVolume(); if (!AFX.soundOn()) AFX.musicStop(); } };
   app.addEventListener("click", function(e){
     var t;
+    if ((t = e.target.closest("[data-sstage]"))){ setStage(t.getAttribute("data-sstage")); R.sfx("tick"); panelTitle(); return; }
     if ((t = e.target.closest("[data-smode]"))){ setMode(t.getAttribute("data-smode")); R.sfx("tick"); panelTitle(); var nb = app.querySelector('[data-smode="' + modeOf() + '"]'); if (nb) nb.focus(); return; }
     if ((t = e.target.closest("[data-say]"))){ R.unlock(); var w = CORE.BY[t.getAttribute("data-say")], was = cfg().voice; cfg().voice = true; speak(w); cfg().voice = was; return; }
     if (e.target.closest("#start")){ start(); return; }
