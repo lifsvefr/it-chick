@@ -13,7 +13,7 @@ var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
 var W = 160, H = 240, SY = 13, SH = 60, FY = 78, FB = 194, GY = 214, CX = 80;
 var TUNE = {N: 15, clock: 60, penalty: 3, lives: 3, maxLives: 5, heal: 5, flight: .26, sink: 4, sinkMore: .45, sinkMax: 16,
   pts: {right: 100, streak: 20, streakMax: 200, quick: 50}};
-var MODES = [["relaxed", "Normal", "15 sentences, no clock and no eggs to lose. Take your time: after each answer, the game waits for you."],
+var MODES = [["relaxed", "Normal", "15 sentences, no clock and no eggs to lose. After each answer, the game waits for you."],
   ["timed", "Time Attack", "60 seconds on the clock. The clock stops while you read Mugi’s notes. A wrong pop costs 3 seconds. Fast, correct answers score more."],
   ["endless", "Endless", "The bubbles sink toward the chick, a little faster each time. You have 3 eggs: a wrong pop or a bubble on the ground costs one. 5 right in a row win an egg back."]];
 var BOARD = {relaxed: "pop.relaxed", timed: "pop", endless: "pop.endless"};
@@ -360,7 +360,7 @@ function draw(now){
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
-  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE 60 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "TAKE YOUR TIME.", 120); }
+  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE 60 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "15 SENTENCES.", 120); }
   if (G && G.sub === "end") big(G.end, "", 120);
   bottomLine();
   if (paused){ g.fillStyle = "rgba(20,10,6,.55)"; g.fillRect(0, 0, W, H); }

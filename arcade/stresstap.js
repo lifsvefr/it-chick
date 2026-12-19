@@ -431,7 +431,7 @@ function draw(now){
   sparks();
   for (i = 0; i < POPS.length; i++){ var q = POPS[i]; if (q.life <= 0) continue; txt(q.t, q.x, q.y, q.c, {align: "center", shadow: P.ink}); }
   if (state !== "demo") judgeLine(); bottomBar();
-  if (G.sub === "ready" && G.counted){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", P.gold, G.mode === "timeattack" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "TAKE YOUR TIME.", 96); }
+  if (G.sub === "ready" && G.counted){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", P.gold, G.mode === "timeattack" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : (G.plan ? G.plan.length + " WORDS." : "GET READY!"), 96); }
   else if (G.sub === "stage") stageCard();
   else if (G.sub === "end") big(G.end, G.end === "ALL CLEAR!" ? P.gold : P.pink, "", 100);
   if (state === "demo") demoOverlay();

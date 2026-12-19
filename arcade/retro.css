@@ -128,7 +128,7 @@ html.rg-playing .topbar,html.rg-playing .rg>.brk,html.rg-playing .rg-panel,html.
 html.rg-playing .wrap.rg{max-width:none;margin:0;padding:0;height:100vh;height:100dvh;display:flex;flex-direction:column;align-items:stretch;gap:0;
   touch-action:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 html.rg-playing .rg-bar{flex:none;min-height:46px;gap:8px;background:var(--rg-bezel);color:#f6ead2;
-  padding:calc(10px + env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 10px max(14px,env(safe-area-inset-left))}
+  padding:calc(18px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) 16px max(20px,env(safe-area-inset-left))}
 html.rg-playing .rg-bar .bk{display:none}
 html.rg-playing .rg-bar .gt{font-size:.82em;color:#efcd6e;letter-spacing:.1em}
 html.rg-playing .rg-bar .iconbtn{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#f6ead2}
