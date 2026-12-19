@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v261";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v262";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -18,6 +18,8 @@ ICA.preview = (function(){ try {
   return localStorage.getItem("itchick-preview") === "1";
 } catch(e){ return false; } })();
 ICA.hiddenTracks = {};
+/* owner review: with ?preview=1, ?pilot=1 (default) loads the redone versions in data/preview/, ?pilot=0 the current ones */
+ICA.pilot = (function(){ try { var m = location.search.match(/[?&]pilot=([01])/); if (m) localStorage.setItem("itchick-pilot", m[1]); return localStorage.getItem("itchick-pilot") !== "0"; } catch(e){ return true; } })();
 ICA.addTrack = function(t){ if (t.preview && !ICA.preview){ ICA.hiddenTracks[t.id] = 1; return; } ICA.tracks[t.id] = t; };
 ICA.addBooks = function(list){ list.forEach(function(b){ ICA.books[b.id] = b; }); };
 ICA.addUnit = function(u){
@@ -45,7 +47,7 @@ ICA.capstones = {};
 ICA.addCapstone = function(c){ ICA.capstones[c.track] = c; };
 ICA.loadAll = function(base, done, opt){
   ICA.base = base; opt = opt || {};
-  var files = ["data/tracks.js","data/books.js","data/audio-index.js","data/audio-listen.js","data/listen-credits.js","data/reader-index.js","data/capstones.js"].concat((window.ICA_CATALOG||{units:[]}).units.concat(ICA.preview ? (window.ICA_CATALOG||{}).preview || [] : []).map(function(u){ var sw = ICA.preview && ((window.ICA_CATALOG||{}).previewSwap||[]).indexOf(u) >= 0; return (sw ? "data/preview/" : "data/")+u+".js"; }));   /* previewSwap: with ?preview=1, a redone unit loads from data/preview/ instead of the live one */
+  var files = ["data/tracks.js","data/books.js","data/audio-index.js","data/audio-listen.js","data/listen-credits.js","data/reader-index.js","data/capstones.js"].concat((window.ICA_CATALOG||{units:[]}).units.concat(ICA.preview ? (window.ICA_CATALOG||{}).preview || [] : []).map(function(u){ var sw = ICA.preview && ICA.pilot && ((window.ICA_CATALOG||{}).previewSwap||[]).indexOf(u) >= 0; return (sw ? "data/preview/" : "data/")+u+".js"; }));   /* previewSwap: with ?preview=1, a redone unit loads from data/preview/ instead of the live one */
   var total = files.length, n = 0, failed = [], finished = false, ui = null;
   /* a loading screen appears only if loading takes more than a moment */
   var showT = setTimeout(function(){ if (!finished) ui = ICA.loadingScreen(opt.pixel); upd(); }, 250);
