@@ -30,7 +30,7 @@ ICA.addUnit({
     ]},
     {h:"Look at a file’s details", body:[
       "Every system can show you a file’s metadata without opening the file. The menu is usually called **Info**, **Details** or **Properties**.",
-      {ex:"Lucía opens a photo from last summer and looks at its details.\nName: `PXL_20250712_101544.jpg` (Pixel phones name photos with the date: 2025-07-12, at 10:15:44)\nSize: 3.1 MB\nDate taken: July 12, 2025\nCamera: the phone model\nLocation: a small map of the beach where she took it\nThe picture is the data. Everything in this list is metadata.", label:"Worked example"},
+      {ex:"Lucía opens a photo from last summer and looks at its details.\nName: `PXL_20250712_101544.jpg` (Pixel phones name photos with the date: 2025-07-12, at 10:15:44)\nSize: 3.1 MB\nDate taken: July 12, 2025\nCamera: the phone model\nLocation: a small map of the beach where she took it\nThe picture is the data. Everything in this list is metadata.", label:"Example"},
       {warn:"Photo metadata can include the GPS location where the photo was taken. Many social sites remove it when you post. But sending the original file by email or chat may keep it. For a photo taken at home, that is your home address."},
       {h:"Your turn 1"},
       "Open the details of one of your own photos.",
@@ -73,7 +73,7 @@ ICA.addUnit({
     ]},
     {h:"The double extension trick", body:[
       "The real extension is only the part after the **last** dot. Everything before it is just name, even if it looks like an extension. Criminals use this.",
-      {ex:"invoice_march.pdf.exe", label:"Worked example: the double extension trick", mono:true},
+      {ex:"invoice_march.pdf.exe", label:"Example: the double extension trick", mono:true},
       "With extensions hidden, the file above appears as `invoice_march.pdf`. It looks like a harmless PDF document. But the **real** extension is `.exe`, a Windows program. Opening it would run whatever the program does, which is how some {{malware|malware}} (harmful software) spreads. With extensions shown, the disguise is obvious.",
       "Extensions that start a program deserve extra care when they arrive by email or chat: `.exe`, `.msi`, `.bat` and `.scr` on Windows, `.app`, `.pkg` and `.dmg` on a Mac, and `.apk` on Android. An invoice, a résumé or a photo should never be one of these.",
       {key:"Read a file name from the right. The letters after the last dot tell you what the file really is."}
@@ -149,7 +149,7 @@ ICA.addUnit({
     ]},
     {h:"Which format is your camera using?", body:[
       "Phone cameras save photos as `.jpg` or `.heic`. **HEIC** (also called HEIF) stores the same quality in about half the space. iPhones use it by default, and some Android phones offer it. But some websites and older programs don’t accept it.",
-      {ex:"Priya uploads an iPhone photo to a job website. The site says “Only JPG or PNG files”. Her photo is `IMG_2041.heic`.\nShe emails the photo to herself, and the copy that arrives is a `.jpg`. iPhones often convert photos to JPEG when they share them, in case the other side doesn’t support HEIC. She uploads that copy.\nFor the future, she sets **Settings → Camera → Formats → Most Compatible**. New photos are then saved as JPEG.", label:"Worked example"},
+      {ex:"Priya uploads an iPhone photo to a job website. The site says “Only JPG or PNG files”. Her photo is `IMG_2041.heic`.\nShe emails the photo to herself, and the copy that arrives is a `.jpg`. iPhones often convert photos to JPEG when they share them, in case the other side doesn’t support HEIC. She uploads that copy.\nFor the future, she sets **Settings → Camera → Formats → Most Compatible**. New photos are then saved as JPEG.", label:"Example"},
       {h:"Your turn 2"},
       "Find out which format your camera uses.",
       {list:[
@@ -174,7 +174,7 @@ ICA.addUnit({
     ]},
     {h:"Why a CSV file loses your formulas", body:[
       "Two formats confuse people: `.csv` and `.txt` hold **only text**. A CSV opened in a spreadsheet app looks like a spreadsheet. But colors, formulas and extra sheets are not saved in it. Only the values are.",
-      {ex:"Kenji builds a store budget with a formula: the total cell adds the column above it.\nSaved as `budget.xlsx`: the total updates when he changes a price.\nSaved as `budget.csv`: the total is stored as a plain number, such as 1240. Change a price, and the total stays 1240.", label:"Worked example"},
+      {ex:"Kenji builds a store budget with a formula: the total cell adds the column above it.\nSaved as `budget.xlsx`: the total updates when he changes a price.\nSaved as `budget.csv`: the total is stored as a plain number, such as 1240. Change a price, and the total stays 1240.", label:"Example"},
       "So keep your working copy as `.xlsx` (or `.ods`, the open format that LibreOffice uses). Save a CSV copy only when someone asks for the raw table, for example to load it into another program.",
       {key:"For files you want to open in 10 or 20 years, or send to people whose software you don’t know, choose widely supported formats: PDF for finished documents, CSV or plain text for simple data, JPEG or PNG for images."},
       "Some formats are published openly, so anyone may build apps for them: plain text, CSV, PNG, PDF and the OpenDocument formats. Others belong to one company, such as Apple Pages’ `.pages`, and open fully only in that company’s apps. The Codex entry {{file-formats}} has the details."
@@ -220,7 +220,7 @@ ICA.addUnit({
       {lead:"Changing a file’s extension changes the label. It does not change what is inside."},
       "A very common belief: “The website only accepts JPG, so I’ll rename `photo.heic` to `photo.jpg`.” The name changes. The data does not. It is still HEIC data with a JPG label, like orange juice poured into a milk carton. Apps that trust the label may refuse the file or show an error.",
       "**Converting** means an app reads the data and writes it out again in the new arrangement. That makes a new file, usually next to the old one.",
-      {ex:"Wrong: rename photo.heic to photo.jpg.\n       The label changes, but the data does not.\nRight: open photo.heic in an app.\n       Choose Export or Save As, then JPEG.\n       The app makes a new file, photo.jpg.", label:"Worked example", mono:true},
+      {ex:"Wrong: rename photo.heic to photo.jpg.\n       The label changes, but the data does not.\nRight: open photo.heic in an app.\n       Choose Export or Save As, then JPEG.\n       The app makes a new file, photo.jpg.", label:"Example", mono:true},
       {tip:"If you rename an extension by accident, rename it back. Nothing inside was harmed."}
     ]},
     {h:"Three ways to convert", body:[
@@ -258,9 +258,9 @@ ICA.addUnit({
     ]},
     {h:"When zipping helps, and when it doesn’t", body:[
       "Compare the sizes. Find the size of the zip and of each screenshot in the details (Lesson 1, Your turn 1).",
-      {ex:"Three screenshots: 0.6 MB + 0.8 MB + 0.7 MB = 2.1 MB in total.\nThe zip: 2.0 MB.\nAlmost no saving, because PNG screenshots are already compressed.\nA folder of text documents of the same total size might zip to about half of it.", label:"Worked example"},
+      {ex:"Three screenshots: 0.6 MB + 0.8 MB + 0.7 MB = 2.1 MB in total.\nThe zip: 2.0 MB.\nAlmost no saving, because PNG screenshots are already compressed.\nA folder of text documents of the same total size might zip to about half of it.", label:"Example"},
       {h:"Your turn 3"},
-      "Add up the sizes of your three screenshots. Compare the total with the size of your zip. **What you should find:** the zip is about the same size as the total, perhaps a little smaller. If you couldn’t make a zip, use the worked example: 2.1 MB of screenshots became 2.0 MB.",
+      "Add up the sizes of your three screenshots. Compare the total with the size of your zip. **What you should find:** the zip is about the same size as the total, perhaps a little smaller. If you couldn’t make a zip, use the example: 2.1 MB of screenshots became 2.0 MB.",
       {warn:"Unzip (extract) before you work on the files. If you open a document inside a zip and save it, the changes may go to a temporary copy and seem to vanish. Treat zips from strangers with care, too: a zip can hide a program inside."},
       "So when should you zip? To send many files as **one** attachment, or to keep a finished project as one archive file. To send big photo or video sets, a cloud sharing link (Lesson 8) works better than zipping."
     ]}
@@ -313,7 +313,7 @@ ICA.addUnit({
         "**Inside apps.** Photos on an iPhone are in the **Photos** library, not in Files. Messages, notes and many app files are kept inside their app. To get one out as a separate file, use the app’s **Share** → **Save to Files** (iPhone) or **Download** or **Save** (Android)."
       ]},
       "Some Android phones also take a memory card (an **SD card**). It shows as a second top-level place next to **Internal storage**.",
-      {ex:"Fatima’s Android phone, in Files by Google, under Internal storage:\nDCIM › Camera holds her photos.\nDownload holds files from the web and from chat apps.\nPictures › Screenshots holds her screenshots.\nDocuments holds files she saved there.", label:"Worked example"},
+      {ex:"Fatima’s Android phone, in Files by Google, under Internal storage:\nDCIM › Camera holds her photos.\nDownload holds files from the web and from chat apps.\nPictures › Screenshots holds her screenshots.\nDocuments holds files she saved there.", label:"Example"},
       {h:"Your turn 1"},
       "Make a folder called `practice`. You will use it for the rest of this unit.",
       {tip:"**Quick refresher (skip it if you know this).** To make a folder, look for **New folder** (or **Create folder**) in the app’s **⋮** or **⋯** menu, or in a computer’s right-click menu. **Save** keeps a file where it already is. **Save As** (or **Save to Files**) lets you choose a new name and folder."},
@@ -352,7 +352,7 @@ ICA.addUnit({
       ]},
       "Notice three things. Windows starts with a drive letter, and the others start at `/`. Windows uses backslashes `\\`; everything else, web addresses included, uses forward slashes `/`. Phones and Chromebooks show a **breadcrumb** at the top of the file app (Internal storage › Documents) instead of a typed path. It is the same route.",
       "Because slashes separate folders, avoid them in file names. Windows refuses `\\ / : * ? \" < > |` in names.",
-      {ex:"Path: /Users/kenji/Documents/Shop/2026/invoices/2026-03-04_invoice_0147.pdf\nRead it as: start at the top → Users → kenji’s home folder → Documents → Shop → 2026 → invoices → the file.\nThe folder that directly holds the file is the last one before the file name: invoices.", label:"Worked example: reading a path", mono:true},
+      {ex:"Path: /Users/kenji/Documents/Shop/2026/invoices/2026-03-04_invoice_0147.pdf\nRead it as: start at the top → Users → kenji’s home folder → Documents → Shop → 2026 → invoices → the file.\nThe folder that directly holds the file is the last one before the file name: invoices.", label:"Example: reading a path", mono:true},
       {h:"Your turn 2"},
       "Write the path of the `practice` folder you made.",
       {list:[
@@ -367,7 +367,7 @@ ICA.addUnit({
     {h:"Save into the folder you choose", body:[
       "Most lost files are not lost. They were saved somewhere the person didn’t choose. The fix is **Save As**: every time you save a new file, look at **where** it is going before you press Save.",
       "The Save As window has the same parts everywhere: a **name** box, a **location** (a list of folders, or a **Where** menu on a Mac), and a **Save** button. Choose the folder first, then the name, then save.",
-      {ex:"Oluwaseun opens a form from an email, fills it in and presses Save. It goes to Downloads as `form (2).pdf`.\nNext time he uses Save As: he chooses Documents › Tax › 2026, types `2026-04-10_tax-form.pdf`, and presses Save. He can find it a year later.", label:"Worked example"},
+      {ex:"Oluwaseun opens a form from an email, fills it in and presses Save. It goes to Downloads as `form (2).pdf`.\nNext time he uses Save As: he chooses Documents › Tax › 2026, types `2026-04-10_tax-form.pdf`, and presses Save. He can find it a year later.", label:"Example"},
       {h:"Your turn 3 · for an iPhone or a computer"},
       "Save a new file into your `practice` folder, choosing the folder yourself.",
       {list:[
@@ -566,7 +566,7 @@ ICA.addUnit({
     {h:"Versions: numbers with leading zeros, not “final”", body:[
       "“Final” is a promise that the future rarely keeps. Instead, number your versions: `v01`, `v02`, `v03`. When one version is the agreed one, record that somewhere other than the name: a note in the document, a folder called `sent`, or a copy such as `2026-05-30_grant-application_v07_sent.pdf`.",
       "Why the leading zero? Many programs sort names **character by character**, like a dictionary. They compare `v1` and `v10` one character at a time: `v`, then `1`, then `0` against nothing. So the list comes out as `v1, v10, v11, v2, v3`. With zero-padding (`v01, v02 … v10`), every program sorts correctly.",
-      {ex:"Character by character:  plan_v1  plan_v10  plan_v11  plan_v2  plan_v3\nWith leading zeros:      plan_v01  plan_v02  plan_v03  plan_v10  plan_v11", label:"Worked example", mono:true},
+      {ex:"Character by character:  plan_v1  plan_v10  plan_v11  plan_v2  plan_v3\nWith leading zeros:      plan_v01  plan_v02  plan_v03  plan_v10  plan_v11", label:"Example", mono:true},
       "Windows File Explorer and Mac Finder are clever: they sort numbers inside names by value, so `v2` comes before `v10` there. But websites, cloud upload lists, zip listings and many phone apps don’t. Pad with zeros, and the order is right everywhere. Use enough digits for the biggest number you expect: two digits reach 99, three reach 999.",
       {h:"Your turn 2"},
       "On paper or in a note, sort these five names **character by character**, the way a website would. Then write how you would rename them.",
@@ -588,9 +588,9 @@ ICA.addUnit({
     ]},
     {h:"A simple folder structure", body:[
       "Names do most of the work, but folders give everything a home. A good structure is **shallow** (three or four levels at most), **predictable** (the same pattern for every project or year) and **boring**.",
-      {ex:"2026_food-bank-survey/\n  00_README.txt   ← what this is, what codes mean\n  01_admin/       ← plans, budgets, agreements\n  02_raw-data/    ← originals, never edited\n  03_working/     ← drafts in progress\n  04_outputs/     ← finished reports\n  99_archive/     ← old versions", label:"Worked example: one project", mono:true},
+      {ex:"2026_food-bank-survey/\n  00_README.txt   ← what this is, what codes mean\n  01_admin/       ← plans, budgets, agreements\n  02_raw-data/    ← originals, never edited\n  03_working/     ← drafts in progress\n  04_outputs/     ← finished reports\n  99_archive/     ← old versions", label:"Example: one project", mono:true},
       "The numbers at the front keep the folders in a sensible order instead of alphabetical order. The `README` file is a short plain-text note that explains the project and any short codes. It is the most useful thing you can leave for a colleague or your future self.",
-      {ex:"Household/\n  2026_bills/\n  2026_tax/\n  insurance/\nPhotos/\n  2025/\n    2025-08-12_lake-trip/\n    2025-12-25_family-dinner/", label:"Worked example: at home", mono:true},
+      {ex:"Household/\n  2026_bills/\n  2026_tax/\n  insurance/\nPhotos/\n  2025/\n    2025-08-12_lake-trip/\n    2025-12-25_family-dinner/", label:"Example: at home", mono:true},
       {h:"Your turn 3"},
       "Inside `practice`, build a small structure for one real area of your life (a club, a year of bills, a trip). Make a top folder with an ISO year, and three numbered subfolders.",
       {ex:"2026_household/\n  01_bills/\n  02_tax/\n  03_receipts/", label:"Example", mono:true},
@@ -712,7 +712,7 @@ ICA.addUnit({
         ["iCloud Drive (Mac)","Control-click → **Remove Download**","Control-click → **Keep Downloaded**"],
         ["Google Drive (Chromebook, phone)","Online by default","Turn on **Available offline**"]
       ]},
-      {ex:"Wei’s Android phone says “Storage full”. Google Photos shows that his photos are backed up.\nHe taps his profile picture → **Free up space on this device**. It offers to remove 4.1 GB.\nThe photos are deleted **from the phone only**. They stay in Google Photos, where he can still see them in the app or at photos.google.com. Photos from the last 30 days may stay on the phone.", label:"Worked example"},
+      {ex:"Wei’s Android phone says “Storage full”. Google Photos shows that his photos are backed up.\nHe taps his profile picture → **Free up space on this device**. It offers to remove 4.1 GB.\nThe photos are deleted **from the phone only**. They stay in Google Photos, where he can still see them in the app or at photos.google.com. Photos from the last 30 days may stay on the phone.", label:"Example"},
       {warn:"Deleting is not the same as freeing space. If Wei had deleted the photos in Google Photos, they would be deleted from the cloud too. Microsoft’s help says the same for OneDrive: deleting an online-only file deletes it from all your devices and online. To save space, always use the **Free up space** or **Optimize** option."},
       {h:"Your turn 2"},
       "Look at your phone’s space-saving setting. You don’t have to change anything.",
@@ -725,7 +725,7 @@ ICA.addUnit({
     ]},
     {h:"When the account is full", body:[
       "Every cloud account has a [[storage-quota]]. When it is full, new files stop uploading or syncing. Phone backups stop too. With Google, Gmail can also stop receiving mail, because it shares the same space. You will see warnings first.",
-      {ex:"Sione has a free Google account with 15 GB.\nGmail uses 2.1 GB and Google Photos 10.4 GB.\nUsed: 2.1 + 10.4 = 12.5 GB.\nLeft for everything else: 15 − 12.5 = 2.5 GB.", label:"Worked example"},
+      {ex:"Sione has a free Google account with 15 GB.\nGmail uses 2.1 GB and Google Photos 10.4 GB.\nUsed: 2.1 + 10.4 = 12.5 GB.\nLeft for everything else: 15 − 12.5 = 2.5 GB.", label:"Example"},
       "You have four choices. Delete large files you don’t need (videos are usually the biggest). Empty the cloud bin (deleted files often still count). Move old material to a computer or an external drive. Or pay for more space.",
       {h:"Your turn 3"},
       "Use your numbers from Your turn 1. Work out how much free space is left: total minus used.",
@@ -811,7 +811,7 @@ ICA.addUnit({
         ["Editor (Can edit)","Change and delete content; in Google Drive, also reshare","Real co-authors"]
       ]},
       "Give the **lowest level that does the job**. In Google Drive, editors can also share the file with others and change its settings, unless the owner turns that off. So “edit” hands over more than people expect.",
-      {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\nHe invites the five by email as Commenters.\nHe invites the treasurer as Editor.\nHe doesn’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Worked example"},
+      {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\nHe invites the five by email as Commenters.\nHe invites the treasurer as Editor.\nHe doesn’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Example"},
       {h:"Your turn 1"},
       "Share one harmless file (for example, a screenshot from `practice`, uploaded to your cloud) with your second email address, as a **Viewer**.",
       {list:[
@@ -907,7 +907,7 @@ ICA.addUnit({
         ["iCloud Drive","Recently Deleted: 30 days","Pages, Numbers and Keynote keep versions"]
       ]},
       "[[version-history]] is a list of earlier versions of a file, saved automatically, so you can go back to how it was yesterday. It is excellent for “I typed over the good paragraph this morning.” It is weak against things you notice late (“this album was deleted four months ago”), and against losing the account itself.",
-      {ex:"Mei deleted a photo in Google Photos 17 days ago. The Google Photos trash keeps deleted photos for 30 days.\nDays left: 30 − 17 = 13 days.\nShe should restore it soon: open the **Trash**, touch and hold the photo and tap **Restore**.", label:"Worked example"},
+      {ex:"Mei deleted a photo in Google Photos 17 days ago. The Google Photos trash keeps deleted photos for 30 days.\nDays left: 30 − 17 = 13 days.\nShe should restore it soon: open the **Trash**, touch and hold the photo and tap **Restore**.", label:"Example"},
       {h:"Your turn 1"},
       "Open the bin of your photo app and find the item that will be deleted soonest.",
       {list:[
@@ -940,7 +940,7 @@ ICA.addUnit({
       {"fig":"<svg viewBox=\"0 0 340 372\"><text x=\"170\" y=\"22\" text-anchor=\"middle\">3 copies · 2 kinds of storage · 1 off-site</text><rect class=\"d-panel\" x=\"9.4\" y=\"36\" width=\"321.1\" height=\"220\" rx=\"12\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"56\" text-anchor=\"middle\">At home or the office</text><rect class=\"d-sage\" x=\"20.8\" y=\"68\" width=\"141.7\" height=\"70\" rx=\"8\" stroke-width=\"2\"/><text x=\"91.6\" y=\"98\" text-anchor=\"middle\">1 · Original</text><text class=\"s\" x=\"91.6\" y=\"120\" text-anchor=\"middle\">laptop drive</text><rect class=\"d-gold\" x=\"177.6\" y=\"68\" width=\"141.7\" height=\"70\" rx=\"8\" stroke-width=\"2\"/><text x=\"248.4\" y=\"98\" text-anchor=\"middle\">2 · Backup</text><text class=\"s\" x=\"248.4\" y=\"120\" text-anchor=\"middle\">external drive</text><text class=\"s\" x=\"248.4\" y=\"156\" text-anchor=\"middle\">storage type A</text><text class=\"s\" x=\"248.4\" y=\"172\" text-anchor=\"middle\">unplugged when</text><text class=\"s\" x=\"248.4\" y=\"188\" text-anchor=\"middle\">not in use</text><rect class=\"d-rose\" x=\"20.8\" y=\"204\" width=\"298.4\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"220\" text-anchor=\"middle\">a fire here destroys copies 1 and 2…</text><text class=\"s\" x=\"170\" y=\"236\" text-anchor=\"middle\">but not 3</text><rect class=\"d-lup\" x=\"89.7\" y=\"270\" width=\"160.6\" height=\"70\" rx=\"30\" stroke-width=\"2\"/><text x=\"170\" y=\"300\" text-anchor=\"middle\">3 · Backup</text><text class=\"s\" x=\"170\" y=\"322\" text-anchor=\"middle\">cloud backup</text><text class=\"s\" x=\"170\" y=\"360\" text-anchor=\"middle\">storage type B · off-site</text></svg>","alt":"Three copies: the original on a laptop and a backup on an external drive, both at home; a third copy in a cloud backup, off-site. The external drive and the cloud are two different kinds of storage. A note says a fire at home would destroy copies 1 and 2 but not copy 3.","cap":"The 3-2-1 rule protects against one disaster taking every copy at once."},
       {h:"How to count your copies"},
       "Use one counting rule: **a copy counts only if it keeps its contents when the original is deleted or damaged.** A synced copy (iCloud Photos, Google Photos, a OneDrive folder) follows the original, deletions included. So it is linked to the original. It protects you well against a lost or broken phone. It does not protect against a deletion, because the deletion reaches it within minutes.",
-      {ex:"Kenji’s photos:\n1. The photos on his phone are the original. Count 1.\n2. Google Photos is synced. It protects against a lost phone, but a deletion reaches it, so it is not an independent copy.\n3. He copies the photos to an external drive each month. That copy is independent and at home. Count 2.\nResult: he has 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Worked example: counting"},
+      {ex:"Kenji’s photos:\n1. The photos on his phone are the original. Count 1.\n2. Google Photos is synced. It protects against a lost phone, but a deletion reaches it, so it is not an independent copy.\n3. He copies the photos to an external drive each month. That copy is independent and at home. Count 2.\nResult: he has 2 independent copies, both at home. Google Photos adds an off-site place, so a lost phone or a fire still leaves him a copy. To reach full 3-2-1, he could also copy the photos once a month to a second service, or keep a second drive at a relative’s home.", label:"Example: counting"},
       "The rule fits any life:",
       {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a long essay on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
       {h:"Your turn 3"},
@@ -1047,7 +1047,7 @@ ICA.addUnit({
     {h:"Test a restore: the step most people skip", body:[
       "A backup you have never restored from is a hope, not a plan. Drives fail without warning, settings switch off after updates, accounts fill up, and backups sometimes leave out the folder you care about. The only proof is to [[restore]] something: get a file back from the backup and open it.",
       {ol:["Pick one or two files you know well (a photo, a document).","Check the date of the last backup in the tool. Is it recent?","Restore the files to a **different** place, such as a new folder called `restore-test`, so nothing current is replaced. In Windows File History, use **Restore to…**: Microsoft warns that a plain **Restore** replaces the current file and can’t be undone.","Open each restored file. Does it open? Is it the right version?","Write down the date and what you checked, then delete the test folder.","Repeat every few months, and after any big change (new computer, new phone, new cloud plan)."]},
-      {ex:"Mei’s calendar note, every three months:\n☐ Phone backup: last date ______\n☐ Today’s photo visible on photos.google.com\n☐ File History: restored 2 files to restore-test, both opened\n☐ External drive ejected and back in the drawer", label:"Worked example: a restore-test checklist"},
+      {ex:"Mei’s calendar note, every three months:\n☐ Phone backup: last date ______\n☐ Today’s photo visible on photos.google.com\n☐ File History: restored 2 files to restore-test, both opened\n☐ External drive ejected and back in the drawer", label:"Example: a restore-test checklist"},
       {h:"Your turn 3"},
       "Do a restore test of your photo backup. On the website you used in Your turn 2, open a photo from **at least a month ago** and download it (look for **⋮** or the download arrow). Open the downloaded file.",
       "**What you should see:** the photo opens in full quality, with the right date in its details (Lesson 1). That proves the cloud copy is complete and readable. A message that says “done” can’t prove that.",
@@ -1400,7 +1400,7 @@ ICA.addUnit({
       ]},
       "Windows File Explorer and macOS Finder sort numbers by value, so `v2` appears before `v10` there, but websites, cloud listings and scripts often don’t. Padding makes order correct everywhere.",
       "Put the date first when time order matters (minutes, invoices, events); put the topic first when you browse by subject. Write your convention in a `README` so others follow it.",
-      "Worked example for different lives: a family might name scans `2026-01-15_electricity-bill.pdf`; a café, `2026-03-04_invoice_0147.pdf`; a student, `2026-05-02_essay_part-03_v05.docx`; a researcher, `20260710_site-A_survey-results_v01.csv`. The same rules work across all of them, which is exactly why research guides recommend them."
+      "Example for different lives: a family might name scans `2026-01-15_electricity-bill.pdf`; a café, `2026-03-04_invoice_0147.pdf`; a student, `2026-05-02_essay_part-03_v05.docx`; a researcher, `20260710_site-A_survey-results_v01.csv`. The same rules work across all of them, which is exactly why research guides recommend them."
      ],
      pro:[
       "Design names to be **parseable**: if every name is `date_project_content_version.ext`, a script (or a spreadsheet formula) can split on underscores into columns. That’s why guides reserve underscores as field separators and use hyphens inside fields. Keep fields in a fixed order and define controlled vocabularies (site codes, sample types) in the README.",

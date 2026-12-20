@@ -274,7 +274,7 @@ ICA.addUnit({
         "**Ask a first question** that they can answer easily."
       ]},
       "The order can change. Sometimes you open first and introduce yourselves later, or not at all, as in a short chat in a line at a store.",
-      {ex:"Before: Priya joins a neighborhood clean-up. She stands next to a man filling a bag and says nothing for ten minutes. Then: “Hello. What is your job?” He answers, “Uh, I’m an electrician,” and the talk stops.\n\nAfter: “Hi! They gave us a lot of bags, didn’t they?” He laughs: “I think they expect us to find a lot.” “I’m Priya, by the way. I live just up the hill.” “Marco. Nice to meet you.” “You too, Marco. Have you done one of these before?”", label:"Worked example: the clean-up, before and after"},
+      {ex:"Before: Priya joins a neighborhood clean-up. She stands next to a man filling a bag and says nothing for ten minutes. Then: “Hello. What is your job?” He answers, “Uh, I’m an electrician,” and the talk stops.\n\nAfter: “Hi! They gave us a lot of bags, didn’t they?” He laughs: “I think they expect us to find a lot.” “I’m Priya, by the way. I live just up the hill.” “Marco. Nice to meet you.” “You too, Marco. Have you done one of these before?”", label:"Example: the clean-up, before and after"},
       "In the second version, Priya opens with something they both see, gives her name and a detail (“up the hill”), uses his name, and asks an easy question about the event. Her question about his job wasn’t wrong, but as a first line it felt like a form to fill in."
     ]},
     {h:"Openers that work", body:[
@@ -457,7 +457,7 @@ ICA.addUnit({
         "**Add** one detail: a fact, a reason, a feeling, a short story.",
         "**Ask** something back, often linked to your detail."
       ]},
-      {ex:"Flat: “Did you have a good weekend?” “Yes.” (Silence.)\n\nAnswer, add, ask: “Yes, thanks! I finally tried the new climbing gym on Fifth Street. My arms still hurt. Do you do any sports?”", label:"Worked example: one answer, two ways"},
+      {ex:"Flat: “Did you have a good weekend?” “Yes.” (Silence.)\n\nAnswer, add, ask: “Yes, thanks! I finally tried the new climbing gym on Fifth Street. My arms still hurt. Do you do any sports?”", label:"Example: one answer, two ways"},
       "The detail gives the other person several easy ways to continue: the gym, climbing, sore arms, Fifth Street. The question passes the turn back. You don’t need the “ask” every time; sometimes the detail is enough.",
       {h:"Your turn 1"},
       "Rewrite each flat answer using answer, add, ask.",
@@ -602,7 +602,7 @@ ICA.addUnit({
         "A [[shift-response|shift response]] moves the focus to the responder: “Oh, that happened to me too. Last year I…”"
       ]},
       "Derber noticed that some people use shift responses again and again, so every topic ends up being about them. He called this habit “conversational narcissism”. Shift responses are not wrong. Conversations need them, or nobody would share anything. The problem is a shift that comes **too early**, before the other person has finished.",
-      {ex:"Mei: I failed my driving test this morning.\n\nVersion A (shift):\nCarlos: Oh, I failed mine twice! The first time I hit a cone, and the second time…\n(Mei listens to Carlos’s story for two minutes.)\n\nVersion B (support, then share):\nCarlos: Oh no! What happened?\nMei: I was too slow at a traffic circle. The examiner said I was “too careful”.\nCarlos: That’s so frustrating. When can you take it again?\nMei: In six weeks.\nCarlos: For what it’s worth, I failed mine twice, and I’m a fine driver now. You’ll get there.", label:"Worked example: the driving test, two versions"},
+      {ex:"Mei: I failed my driving test this morning.\n\nVersion A (shift):\nCarlos: Oh, I failed mine twice! The first time I hit a cone, and the second time…\n(Mei listens to Carlos’s story for two minutes.)\n\nVersion B (support, then share):\nCarlos: Oh no! What happened?\nMei: I was too slow at a traffic circle. The examiner said I was “too careful”.\nCarlos: That’s so frustrating. When can you take it again?\nMei: In six weeks.\nCarlos: For what it’s worth, I failed mine twice, and I’m a fine driver now. You’ll get there.", label:"Example: the driving test, two versions"},
       "In Version B, Carlos shares the same fact about failing twice. But he shares it **after** Mei has told her story, and he uses it to support her."
     ]},
     {h:"Follow-up questions", body:[
@@ -764,7 +764,7 @@ ICA.addUnit({
     ]},
     {h:"Timing: when to respond", body:[
       "Listener responses fit at small pauses: the end of a phrase, a breath, a falling voice. They sound wrong in the middle of a word or a name. The biggest moment, the high point of the story, needs a specific response.",
-      {ex:"Grace: So on Friday I got home late, [1]\nTomasz: Mm-hm.\nGrace: and I couldn’t find my keys anywhere. [2]\nTomasz: Oh no.\nGrace: I called my landlord, and he said he was at his cousin’s wedding, two hours away. [3]\nTomasz: Two hours?\nGrace: Yes! So I sat on the steps in the rain until midnight. [4]\nTomasz: That’s awful. Were you okay?\nGrace: Then my neighbor came home and said, “Oh, are these yours? They were in the door.” [5]\nTomasz: No way! In the door the whole time?", label:"Worked example: locked out"},
+      {ex:"Grace: So on Friday I got home late, [1]\nTomasz: Mm-hm.\nGrace: and I couldn’t find my keys anywhere. [2]\nTomasz: Oh no.\nGrace: I called my landlord, and he said he was at his cousin’s wedding, two hours away. [3]\nTomasz: Two hours?\nGrace: Yes! So I sat on the steps in the rain until midnight. [4]\nTomasz: That’s awful. Were you okay?\nGrace: Then my neighbor came home and said, “Oh, are these yours? They were in the door.” [5]\nTomasz: No way! In the door the whole time?", label:"Example: locked out"},
       "At [1], Tomasz uses a continuer: the story has only started. At [2], a reaction. At [3], an echo of the surprising detail. At [4], a reaction plus a question. At [5], the high point, a news marker and an echo. Without these, Grace would have nothing to tell her the story is landing.",
       {h:"Your turn 1"},
       "Read Daniel’s story. For each numbered pause, choose a kind of response (continuer, reaction, news marker or echo) and write the words you would say.",
@@ -1098,7 +1098,7 @@ ICA.addUnit({
         "“Before I forget…”"
       ]},
       "Change the topic when it has run out (short answers, repeated “yeah”), when someone looks uncomfortable, or when someone can’t join in. A sudden change with no link and no signal can feel like you weren’t listening.",
-      {ex:"Before: Selin: “…and the hospital finally said my dad can come home on Friday.” Arturo: “Did you see the game last night?”\n\nAfter: Selin: “…and the hospital finally said my dad can come home on Friday.” Arturo: “Oh, that’s great news. You must be relieved.” (Selin talks a little more.) Arturo: “On a different note, are you still coming to the game on Saturday? It might be a nice break.”", label:"Worked example: from the hospital to the game"},
+      {ex:"Before: Selin: “…and the hospital finally said my dad can come home on Friday.” Arturo: “Did you see the game last night?”\n\nAfter: Selin: “…and the hospital finally said my dad can come home on Friday.” Arturo: “Oh, that’s great news. You must be relieved.” (Selin talks a little more.) Arturo: “On a different note, are you still coming to the game on Saturday? It might be a nice break.”", label:"Example: from the hospital to the game"},
       "Arturo’s second version responds to Selin’s news first, waits until she has finished, then signals the change."
     ]},
     {h:"Smooth the changes", body:[
@@ -1264,7 +1264,7 @@ ICA.addUnit({
         "**Add to the current topic,** not a new one: a comment, a question, a short experience.",
         "**Introduce yourself** at a natural pause, if people don’t know you."
       ]},
-      {ex:"Three colleagues are talking about a new coffee machine. Ngozi stands at the open side and smiles. Kai steps back a little to make room. Ngozi listens and laughs at a joke about the milk button. When Kai says, “Nobody knows how to clean it,” she adds: “There’s a video on the side panel, I watched it yesterday. It takes two minutes.” Kai: “Oh, nice! Sorry, we haven’t met. I’m Kai.” “Ngozi. I just joined IT.”", label:"Worked example: joining the coffee group"},
+      {ex:"Three colleagues are talking about a new coffee machine. Ngozi stands at the open side and smiles. Kai steps back a little to make room. Ngozi listens and laughs at a joke about the milk button. When Kai says, “Nobody knows how to clean it,” she adds: “There’s a video on the side panel, I watched it yesterday. It takes two minutes.” Kai: “Oh, nice! Sorry, we haven’t met. I’m Kai.” “Ngozi. I just joined IT.”", label:"Example: joining the coffee group"},
       "Ngozi doesn’t start with “Hi, I’m Ngozi,” which would stop the conversation. She joins the topic first, and the introduction follows."
     ]},
     {h:"Join two groups", body:[
@@ -1417,7 +1417,7 @@ ICA.addUnit({
     {h:"Opening a call", body:[
       "Emanuel Schegloff studied the openings of recorded phone calls in the late 1960s and 1970s. He found a regular pattern. The phone rings and is answered (“Hello?”). The callers say who they are and greet each other, and they often exchange “How are you?”. Only then does the caller give the reason for the call.",
       "With friends, people often recognize each other’s voices. With anyone else, a clear [[call-opening|call opening]] does three jobs early: **who you are**, **why you are calling**, and, if needed, **a check** that it’s a good time.",
-      {ex:"Before:\nReceptionist: Good morning, Riverside Dental.\nCaller: Yes, hello, um, I have a thing on Thursday, I think, and maybe I can’t come.\n\nAfter:\nReceptionist: Good morning, Riverside Dental.\nCaller: Hi, this is Kemal Aydın. I’m calling about my appointment on Thursday at ten. I need to change it, if possible.", label:"Worked example: calling the dentist"},
+      {ex:"Before:\nReceptionist: Good morning, Riverside Dental.\nCaller: Yes, hello, um, I have a thing on Thursday, I think, and maybe I can’t come.\n\nAfter:\nReceptionist: Good morning, Riverside Dental.\nCaller: Hi, this is Kemal Aydın. I’m calling about my appointment on Thursday at ten. I need to change it, if possible.", label:"Example: calling the dentist"},
       "In the second version, the receptionist knows who is calling, which appointment, and what the caller wants, in two sentences. For a personal call, add a time check: “Hi, it’s Aisha. Is now a good time? I wanted to ask about Saturday.”",
       {h:"Your turn 1"},
       "Rewrite each opening so the listener knows who you are and why you are calling.",
@@ -1467,7 +1467,7 @@ ICA.addUnit({
     ]},
     {h:"Ending a call", body:[
       "On a call, nobody can see you stand up or pick up your bag. Endings depend on words. Use the steps from lesson 7, with one extra: a **summary** of what you agreed.",
-      {ex:"“Okay, so, to sum up: I’ll send you the form today, and you’ll call me back on Friday. Thanks so much for your help, Mr. Petrov. Have a good day. Bye!”", label:"Worked example: closing a call"},
+      {ex:"“Okay, so, to sum up: I’ll send you the form today, and you’ll call me back on Friday. Thanks so much for your help, Mr. Petrov. Have a good day. Bye!”", label:"Example: closing a call"},
       {h:"Your turn 3"},
       {lab:"speak", task:"a1u6-l9-s1", textLabel:"Your card", t:"Your turn 3: call to change an appointment", prompt:"Phone the clinic to change your appointment. Read each line from the receptionist on the card and answer out loud: say who you are, which appointment you have and why you are calling; read back the new time; give a made-up date of birth in clear groups; and close with a summary, thanks and goodbye. Use a made-up name. Take about one minute in total.", seconds:60, text:"**You have an appointment on Thursday at 10:00 with Dr. Haddad. You need to move it.** Use a made-up name and date of birth.\n\n**1. Receptionist:** “Good morning, Lakeside Clinic, this is Tom speaking.”\n\n**2. Receptionist:** “Sure, let me look… I have Monday the 14th at 3:30, or Wednesday the 16th at 9:15.”\n\n**3. Receptionist:** “Okay, one moment… Can I have your date of birth, please?”\n\n**4. Receptionist:** “That’s all done. Is there anything else?”\n\n**Close the call:** a summary of the new time, thanks and goodbye.", rubric:["In my first line, I said my name and why I was calling","I named my current appointment (Thursday at 10:00)","I chose a time and read it back to check","I said my date of birth in clear groups","I closed with a summary, thanks and goodbye"], model:"Hi, this is Ana Duarte. I’m calling to change my appointment on Thursday at ten."},
       "A model is at the start of the next part."
@@ -1578,7 +1578,7 @@ ICA.addUnit({
     ]},
     {h:"Two styles meet", body:[
       "Two styles that each work well can still clash. People with a [[high-involvement-style|high-involvement style]] tend to talk fast, overlap to show interest and expect quick replies. People with a [[high-considerateness-style|high-considerateness style]] tend to wait for a clear pause, avoid overlap and give others space. Each can misread the other.",
-      {ex:"Gabriela and Lukas start a project together. Gabriela talks fast and often says “Yes, yes, and…” while Lukas is still speaking. Lukas waits for the end of a sentence before he speaks, and he pauses to think.\n\nAfter a week, Gabriela thinks: “Lukas never says anything. Maybe he isn’t interested.”\nLukas thinks: “Gabriela never lets me finish. Maybe she doesn’t care what I think.”\n\nBoth are wrong. Gabriela overlaps to show interest. Lukas pauses out of respect.", label:"Worked example: two styles on one project"},
+      {ex:"Gabriela and Lukas start a project together. Gabriela talks fast and often says “Yes, yes, and…” while Lukas is still speaking. Lukas waits for the end of a sentence before he speaks, and he pauses to think.\n\nAfter a week, Gabriela thinks: “Lukas never says anything. Maybe he isn’t interested.”\nLukas thinks: “Gabriela never lets me finish. Maybe she doesn’t care what I think.”\n\nBoth are wrong. Gabriela overlaps to show interest. Lukas pauses out of respect.", label:"Example: two styles on one project"},
       "Nothing is wrong with either person. The problem is the gap between their habits, and the stories each one tells about the other.",
       {h:"Your turn 1"},
       "Read the scene. In your notes, write what each person may be thinking, and one small change each could make.",
@@ -1750,7 +1750,7 @@ ICA.addUnit({
       "Then choose **one** item to improve, and record the role-play again if you want to. The Speaking Lab keeps your takes, so you can compare them. A worked check is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. One-word answers: one (“No.” to the garden question).\n2. Questions I asked: one (“What do you think changed?”).\n3. Yes: “Wow, that’s a big drop. Why?”\n4. No: I said “No” and stopped. Next time: “No, but I’d love a small one. Do you need experience to volunteer?”\n5. Yes: “Sorry, how many minutes?”\n6. I used a pre-closing, a reason and a goodbye. I forgot thanks and a plan.\n7. There was one long silence before line 4.\nMy one change is to use answer, add, ask in line 4.", label:"Worked example: Bruno’s checklist"},
+      {ex:"1. One-word answers: one (“No.” to the garden question).\n2. Questions I asked: one (“What do you think changed?”).\n3. Yes: “Wow, that’s a big drop. Why?”\n4. No: I said “No” and stopped. Next time: “No, but I’d love a small one. Do you need experience to volunteer?”\n5. Yes: “Sorry, how many minutes?”\n6. I used a pre-closing, a reason and a goodbye. I forgot thanks and a plan.\n7. There was one long silence before line 4.\nMy one change is to use answer, add, ask in line 4.", label:"Example: Bruno’s checklist"},
       "Bruno doesn’t try to fix everything at once. One change per take is enough. If your list looks like his, that is a normal place to be."
     ]},
     {h:"Your final recording", body:[

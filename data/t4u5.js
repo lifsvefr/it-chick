@@ -73,7 +73,7 @@ ICA.addUnit({
         "**Body.** Sections organized by theme, by period or by method (Lesson 5). Each section compares sources and judges the evidence.",
         "**Conclusion.** What is well established, what is contested, what is missing, and how that leads to the question or decision at hand."
       ]},
-      {ex:"Topic: teaching young children to read in their home language.\n\nIntro: why early reading matters. Scope: primary schools, studies from 2000 onwards, any country.\n\nTheme 1: reading gains in the first years (most studies agree).\nTheme 2: effects on learning the second language later (findings conflict; studies measure at different ages).\nTheme 3: what teachers and families think (few studies, mostly from two regions).\n\nConclusion: strong evidence for early reading gains; mixed evidence on later effects; little on families’ views outside two regions. That last point is a gap a new study could fill.", label:"Worked example: an outline (all studies invented)"},
+      {ex:"Topic: teaching young children to read in their home language.\n\nIntro: why early reading matters. Scope: primary schools, studies from 2000 onwards, any country.\n\nTheme 1: reading gains in the first years (most studies agree).\nTheme 2: effects on learning the second language later (findings conflict; studies measure at different ages).\nTheme 3: what teachers and families think (few studies, mostly from two regions).\n\nConclusion: strong evidence for early reading gains; mixed evidence on later effects; little on families’ views outside two regions. That last point is a gap a new study could fill.", label:"Example: an outline (all studies invented)"},
       "Notice that the outline already argues something. A reader learns “what was published” and also “how sure we can be, and where to look next”."
     ]},
     {h:"How much is enough?", body:[
@@ -331,7 +331,7 @@ ICA.addUnit({
     ]},
     {h:"Eligibility criteria", body:[
       "Eligibility criteria decide which studies belong. They follow from the question. Health reviews often use **PICO** (Population, Intervention, Comparison, Outcome); scoping reviews often use **PCC** (Population, Concept, Context). Add practical limits such as study design, dates and languages, and give a reason for each.",
-      {ex:"Question: Do school vegetable gardens change how many vegetables children eat?\n\nInclude:\n• Population: children aged 5–12 in primary school, any country\n• Intervention: a school garden program children take part in\n• Comparison: schools without a garden program\n• Outcome: vegetable intake, measured in any way\n• Design: studies with a comparison group\n\nExclude:\n• Gardens used only as decoration, with no child participation\n• Opinion pieces and news stories (no data)\n• Outcomes about knowledge only, with no measure of eating", label:"Worked example: criteria for an invented review"},
+      {ex:"Question: Do school vegetable gardens change how many vegetables children eat?\n\nInclude:\n• Population: children aged 5–12 in primary school, any country\n• Intervention: a school garden program children take part in\n• Comparison: schools without a garden program\n• Outcome: vegetable intake, measured in any way\n• Design: studies with a comparison group\n\nExclude:\n• Gardens used only as decoration, with no child participation\n• Opinion pieces and news stories (no data)\n• Outcomes about knowledge only, with no measure of eating", label:"Example: criteria for an invented review"},
       "Good criteria are specific enough that two people applying them independently would mostly agree. Vague criteria (“good-quality studies about gardens”) lead to inconsistent screening.",
       {warn:"Limiting to one language is common, but it can miss important studies and tilt the evidence toward some regions. If you do it, say so as a limitation."}
     ]},
@@ -346,7 +346,7 @@ ICA.addUnit({
       "Screening happens in two stages. First, titles and abstracts are screened against the criteria, and clearly irrelevant records are removed. Then the full texts of the remaining reports are read and judged; at this stage, the reason for each exclusion is recorded. Good practice is for two people to screen independently and resolve disagreements by discussion or with a third person.",
       "For a small review, a spreadsheet with one row per record and a column for the decision works. Larger teams use dedicated screening software (free and paid tools exist).",
       "Before screening everything, teams usually **pilot** the criteria. Two people screen the same small batch and compare their decisions. Then they sharpen any criterion they read differently.",
-      {ex:"Date: March 12\nWhere: ERIC (education database)\nSearch: (\"school garden*\" OR \"garden-based learning\") AND (vegetable* OR \"fruit and vegetable\") AND child*\nLimits: 2010 onwards\nResults: 214 records, exported to my reference manager", label:"Worked example: one entry in a search log (invented)", mono:true},
+      {ex:"Date: March 12\nWhere: ERIC (education database)\nSearch: (\"school garden*\" OR \"garden-based learning\") AND (vegetable* OR \"fruit and vegetable\") AND child*\nLimits: 2010 onwards\nResults: 214 records, exported to my reference manager", label:"Example: one entry in a search log (invented)", mono:true},
       "A log like this is what lets someone else repeat your search, and what lets you write an accurate methods paragraph later."
     ]},
     {h:"The PRISMA flow diagram", body:[
@@ -370,7 +370,7 @@ ICA.addUnit({
         "Count as you go, so you could draw a small flow diagram.",
         "Describe your method in a sentence or two in your introduction."
       ]},
-      {ex:"“I searched Google Scholar, CORE and ERIC in March for studies from 2010 onwards on school gardens and children’s eating, and checked the reference lists of included studies. Of 46 full texts read, 12 met my criteria (primary-school children, a comparison group, a measure of eating).”", label:"Worked example: a methods sentence for a course review (invented numbers)"}
+      {ex:"“I searched Google Scholar, CORE and ERIC in March for studies from 2010 onwards on school gardens and children’s eating, and checked the reference lists of included studies. Of 46 full texts read, 12 met my criteria (primary-school children, a comparison group, a measure of eating).”", label:"Example: a methods sentence for a course review (invented numbers)"}
     ]}
    ],
    try:[
@@ -492,7 +492,7 @@ ICA.addUnit({
         "**Quality** (a study with serious flaws shouldn’t outweigh several careful ones)."
       ]},
       "Often the disagreement turns out to be conditional: X helps under some conditions but not others. Say that clearly. If you can’t explain a conflict, say that too: “the reasons for these different results are unclear” is honest and points to a gap.",
-      {ex:"Matrix observation: Haddad (2022) found little cooling in a drought scenario; the sensor studies were in places with regular rain or watering.\n\nPossible explanation: trees cool through shade and through releasing water from their leaves; without enough water, the second effect may shrink.\n\nHow to write it: “The one study modeling drought conditions found much smaller cooling (Haddad, 2022), suggesting that water availability may limit the benefit; no field study has tested this.”", label:"Worked example: from a matrix pattern to a careful sentence (studies invented)"},
+      {ex:"Matrix observation: Haddad (2022) found little cooling in a drought scenario; the sensor studies were in places with regular rain or watering.\n\nPossible explanation: trees cool through shade and through releasing water from their leaves; without enough water, the second effect may shrink.\n\nHow to write it: “The one study modeling drought conditions found much smaller cooling (Haddad, 2022), suggesting that water availability may limit the benefit; no field study has tested this.”", label:"Example: from a matrix pattern to a careful sentence (studies invented)"},
       "Notice the steps: a pattern in the matrix, a reason grounded in the studies, and wording (“suggesting”, “may”) that matches how strong the evidence is."
     ]},
     {h:"Gaps: what is missing", body:[
@@ -598,7 +598,7 @@ ICA.addUnit({
         ["Theoretical","Competing theories or models","The field is organized around rival explanations"]
       ]},
       "Structures can be combined. A thematic review might be chronological inside one theme. Avoid using “chronological” to mean only “in the order studies were published”. That is a list with dates. A useful chronological review is organized around **changes**.",
-      {ex:"1. Introduction: why heat in cities matters; scope; how I searched\n2. Do street trees cool streets? (they do; the size varies)\n3. Why estimates differ: satellite vs street-level measures\n4. Conditions: water, street width, tree type\n5. What people feel: the missing evidence\n6. Conclusion: what is known, the gaps, my question", label:"Worked example: a thematic outline (invented review)"}
+      {ex:"1. Introduction: why heat in cities matters; scope; how I searched\n2. Do street trees cool streets? (they do; the size varies)\n3. Why estimates differ: satellite vs street-level measures\n4. Conditions: water, street width, tree type\n5. What people feel: the missing evidence\n6. Conclusion: what is known, the gaps, my question", label:"Example: a thematic outline (invented review)"}
     ]},
     {h:"The synthesis paragraph", body:[
       "Most synthesis paragraphs follow a simple pattern. Some writing centers call it MEAL (Main idea, Evidence, Analysis, Link). Here, the main idea is called the claim:",
@@ -910,7 +910,7 @@ ICA.addUnit({
         "**Screening:** records screened and excluded; reports sought for retrieval and those not retrieved; reports assessed for eligibility and those excluded, with reasons.",
         "**Included:** studies included in the review, and reports of included studies."
       ]},
-      {ex:"Databases 1,186 + registers 54 = 1,240 records\n− 312 duplicates = 928 screened\n− 841 excluded = 87 reports sought\n− 5 not retrieved = 82 assessed\n− 63 excluded = 19 reports, of 16 studies", label:"Worked example: checking the arithmetic (invented numbers)"},
+      {ex:"Databases 1,186 + registers 54 = 1,240 records\n− 312 duplicates = 928 screened\n− 841 excluded = 87 reports sought\n− 5 not retrieved = 82 assessed\n− 63 excluded = 19 reports, of 16 studies", label:"Example: checking the arithmetic (invented numbers)"},
       "A version of the diagram adds a second column for records found by other methods, such as websites, organizations or citation searching.",
       "The 27 checklist items run through the whole report: title, abstract, rationale and objectives, eligibility criteria, information sources and search strategy, selection and data collection processes, risk-of-bias methods, synthesis methods, results of each step, certainty of evidence, discussion, registration and protocol, funding and competing interests. Journals often ask authors to submit a completed checklist with the manuscript.",
       "Templates for the diagram and checklist are free to download from the PRISMA website, and translations exist in many languages."
@@ -1026,7 +1026,7 @@ ICA.addUnit({
       "Then check the gap is real and worth filling:",
       {list:["Search again with different words and in another tool; gaps sometimes disappear.","Check registers and recent preprints for studies under way.","Ask who would use the answer: practitioners, policy-makers, communities, other researchers.","Check that a study to fill it is feasible and ethical."]},
       "A useful gap statement names what is missing, for whom, and why it matters, in one or two sentences.",
-      {ex:"“Of the 14 studies I found, all took place in large cities, and none measured temperatures at night. Because people in smaller towns and night-time heat both matter for health, a study of night-time street temperatures in small towns would address both gaps.”", label:"Worked example: a gap statement (invented review)"}
+      {ex:"“Of the 14 studies I found, all took place in large cities, and none measured temperatures at night. Because people in smaller towns and night-time heat both matter for health, a study of night-time street temperatures in small towns would address both gaps.”", label:"Example: a gap statement (invented review)"}
      ],
      pro:[
       "Gap taxonomies vary. One often-shared list (Miles, 2017, a doctoral workshop paper) names seven: evidence, knowledge, practical-knowledge conflict, methodological, empirical, theoretical and population gaps. Its labels differ from this unit’s: Miles uses “evidence gap” for findings that contradict each other or accepted conclusions, and “knowledge gap” for missing knowledge. Names matter less than precise description.",
@@ -1057,7 +1057,7 @@ ICA.addUnit({
       "Organize the body by **theme** (most common), **time** (around turning points, not just publication order), **method** (when methods give different answers) or **theory** (rival explanations).",
       "Use [[signposting]] to show connections: *similarly, in contrast, this may reflect, little is known about*. Choose reporting verbs that match the source: *found* for results, *argued* for claims, *suggested* for tentative findings. Avoid *proved*.",
       "In APA style, several sources in one set of parentheses are listed alphabetically by first author and separated by semicolons.",
-      {ex:"Summary: “Ito (2019) found gains. Ruiz (2021) also found gains. Novak (2022) found none.”\n\nSynthesis: “Two rural trials found gains (Ito, 2019; Ruiz, 2021), but a city trial did not (Novak, 2022), possibly because city patients already had good access to clinics.”", label:"Worked example (studies invented)"},
+      {ex:"Summary: “Ito (2019) found gains. Ruiz (2021) also found gains. Novak (2022) found none.”\n\nSynthesis: “Two rural trials found gains (Ito, 2019; Ruiz, 2021), but a city trial did not (Novak, 2022), possibly because city patients already had good access to clinics.”", label:"Example (studies invented)"},
       "The synthesis version is no longer, but it groups the agreeing studies, contrasts the odd one out and offers a reason drawn from the studies.",
       "A synthesis matrix makes this much easier: each paragraph often grows from one matrix column, with the sentence you wrote when reading down that column becoming the topic sentence."
      ],

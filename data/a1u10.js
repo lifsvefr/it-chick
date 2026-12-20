@@ -52,7 +52,7 @@ ICA.addUnit({
       {table:[["Sign","What it looks like","Example"],["Trickery","False or misleading claims, or facts left out on purpose","“Everyone on the team has already agreed.” (They haven’t.)"],["Pressure","Pushing harder than the situation needs: guilt, rushing, nagging, embarrassing","“If you cared about the team, you’d sign now.”"],["Skipping judgment","Using a weakness or a feeling that has nothing to do with the question","Pushing someone to decide when they are tired, scared or grieving"]]},
       "Emotion alone is not manipulation. The same encyclopedia notes that a graphic warning about the dangers of smoking is “not obviously manipulative”, even when it adds no new facts. The feeling fits the truth. An appeal becomes manipulative when the feeling is false, out of proportion, or used to stop people thinking."
     ]},
-    {h:"Worked example: Leila’s two pitches", body:[
+    {h:"Example: Leila’s two pitches", body:[
       "Leila wants her team to switch to a new shared calendar app. Here is a version that crosses the line.",
       {ex:"“OK, everyone else in the company has already switched. If we don’t sign up today, we lose the discount forever. Honestly, only someone who enjoys wasting time would say no to this.”", label:"Before"},
       "Three problems: “everyone else” is not true (only two teams have switched); the discount ends in a month, not today; and the last line shames anyone who has a question.",
@@ -229,9 +229,9 @@ ICA.addUnit({
       {ex:"Spoken: “This plan cuts our heating bill by a third, so let’s approve it.”\nUnstated step that listeners supply: “We should approve plans that save money.”", label:"Example: the unstated step"},
       "This is efficient when the listeners really share the unstated idea. It fails when they don’t. If some neighbors care more about comfort than cost, say the step out loud and give a reason for it."
     ]},
-    {h:"Worked example: one request, three appeals", body:[
+    {h:"Example: one request, three appeals", body:[
       "Sione asks his sports club to buy a defibrillator, a machine that can restart a heart, for the clubhouse.",
-      {ex:"Ethos: “I’ve been the club’s first-aid volunteer for four years, and I did the defibrillator training last spring.”\nPathos: “Last year, a player at a club across town collapsed during a game. An ambulance took twelve minutes. A bystander with a defibrillator kept him alive.”\nLogos: “The nearest ambulance station is fifteen minutes away. The machine talks you through each step, so any of us could use it. It costs about $1,500: less than we spend on new balls in two seasons.”\nRequest: “I’d like us to vote tonight to buy one.”", label:"Worked example: Sione’s request"},
+      {ex:"Ethos: “I’ve been the club’s first-aid volunteer for four years, and I did the defibrillator training last spring.”\nPathos: “Last year, a player at a club across town collapsed during a game. An ambulance took twelve minutes. A bystander with a defibrillator kept him alive.”\nLogos: “The nearest ambulance station is fifteen minutes away. The machine talks you through each step, so any of us could use it. It costs about $1,500: less than we spend on new balls in two seasons.”\nRequest: “I’d like us to vote tonight to buy one.”", label:"Example: Sione’s request"},
       "Each appeal does a different job. Ethos earns a hearing. Pathos makes the risk real. Logos shows that the request is reasonable. The story is true and typical, and the request is specific."
     ]},
     {h:"Your turn 2: label the appeals", body:[
@@ -349,7 +349,7 @@ ICA.addUnit({
       "An older theory explains why big jumps fail. In social judgment theory, from the psychologists Muzafer Sherif and Carl Hovland (1961), each person has a range of positions they find acceptable, a range they are unsure about, and a range they reject. A message inside the [[latitude-of-acceptance|latitude of acceptance]], or close to it, can move them. A message far outside it is likely to be dismissed, however good your facts are.",
       {key:"Ask for the next step, not the last one."}
     ]},
-    {h:"Worked example: one idea, three audiences", body:[
+    {h:"Example: one idea, three audiences", body:[
       "The town council will discuss closing Main Street to cars on Sunday mornings. This is a real kind of local debate, and reasonable people disagree. Supporters talk about safe walking, outdoor café tables and less noise. Opponents talk about deliveries, customers who drive, and neighbors who need a car to get around. We use it here only as practice material.",
       "Valentina supports the idea. She has to speak to three groups, so she sets three different goals.",
       {table:[["Audience","Where most stand","Her goal"],["The walking club","+2: they like it, but haven’t done anything","Reinforce: come to the council meeting on the 12th and say so"],["Parents at the school fair","0: they haven’t thought about it","Create: see why it matters to families, and support a trial"],["Main Street store owners","−2: worried about losing customers","Change one step: agree to a one-month trial with delivery hours"]]},
@@ -490,7 +490,7 @@ ICA.addUnit({
       {ex:"“The library should open on Sunday afternoons, **because** many students work on weekdays.” (A reason.)\n“The library should open on Sunday afternoons, **because** Sunday opening is needed.” (Not a reason: it repeats the claim.)\n“The library should open on Sunday afternoons, **because** I like Sundays.” (A reason for you, not for them.)", label:"The because test"},
       {list:["**Two or three reasons** are enough for a short talk (Unit 8, lesson 4 showed why).","**Reasons that matter to these listeners.** The council cares about cost and use; students care about time.","**Strongest last.** *Exploring Public Speaking* suggests putting your strongest reason last in a list of reasons."]}
     ]},
-    {h:"Worked example: Arjun’s case", body:[
+    {h:"Example: Arjun’s case", body:[
       "Arjun wants his company to let staff work from home on Fridays. Here is his first draft.",
       {ex:"“Working from home on Fridays is just better. Everybody wants it, and honestly it’s the future. Other companies do it. I really think we should.”", label:"Before"},
       "The reasons are vague, and there is no evidence.",
@@ -649,9 +649,9 @@ ICA.addUnit({
       {ex:"Weak: “So, please think about the fridge.”\nStrong: “There’s a roll of labels and a pen on top of the fridge now. Label your food before you leave today. I’ll empty it this Friday at 4.”", label:"Example: the action step"},
       "Lesson 9 shows more ways to make an action easy to take."
     ]},
-    {h:"Worked example: Hana’s blood drive talk", body:[
+    {h:"Example: Hana’s blood drive talk", body:[
       "Hana has two minutes at a staff meeting to ask colleagues to give blood. Her facts come from the regional blood center, an invented organization for this example.",
-      {ex:"**Attention:** “Two years ago, my father needed six bags of blood during an operation. Six strangers gave them. I never met them, but I think about them often.”\n**Need:** “The regional blood center says it keeps about three days of blood in stock, and it aims for seven. Summer is the hardest time, because regular donors are on vacation.”\n**Satisfaction:** “A blood bus will park outside our building on the 20th. Giving takes about an hour, including a short health check, and the actual donation is about ten minutes. The center says one donation can help up to three patients.”\n**Visualization:** “Picture it: if just fifteen of us go, that’s up to forty-five patients helped, from one afternoon in our parking lot.”\n**Action:** “The sign-up sheet is going around now. Choose a time, and eat a good lunch that day. If you can’t give blood, you can still help: share the date with your team.”", label:"Worked example: the five steps in two minutes"},
+      {ex:"**Attention:** “Two years ago, my father needed six bags of blood during an operation. Six strangers gave them. I never met them, but I think about them often.”\n**Need:** “The regional blood center says it keeps about three days of blood in stock, and it aims for seven. Summer is the hardest time, because regular donors are on vacation.”\n**Satisfaction:** “A blood bus will park outside our building on the 20th. Giving takes about an hour, including a short health check, and the actual donation is about ten minutes. The center says one donation can help up to three patients.”\n**Visualization:** “Picture it: if just fifteen of us go, that’s up to forty-five patients helped, from one afternoon in our parking lot.”\n**Action:** “The sign-up sheet is going around now. Choose a time, and eat a good lunch that day. If you can’t give blood, you can still help: share the date with your team.”", label:"Example: the five steps in two minutes"},
       "Each step is short. The story in the attention step is true and typical, not the most dramatic one she could find. The action step is concrete and offers a second option for people who can’t donate."
     ]},
     {h:"Your turn 1: name the steps", body:[
@@ -788,7 +788,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 214"><defs><marker id="a10n" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><circle class="d-rose" cx="60" cy="60" r="44" stroke-width="2"/><text x="60" y="56" text-anchor="middle">One</text><text x="60" y="74" text-anchor="middle">person</text><circle class="d-soft" cx="170" cy="60" r="44" stroke-width="2"/><text x="170" y="56" text-anchor="middle">One</text><text x="170" y="74" text-anchor="middle">number</text><circle class="d-sage" cx="280" cy="60" r="44" stroke-width="2"/><text x="280" y="56" text-anchor="middle">What it</text><text x="280" y="74" text-anchor="middle">means</text><path class="d-ink" d="M106 60 L122 60" stroke-width="2" marker-end="url(#a10n)"/><path class="d-ink" d="M216 60 L232 60" stroke-width="2" marker-end="url(#a10n)"/><text class="s" x="60" y="130" text-anchor="middle">feeling</text><text class="s" x="170" y="130" text-anchor="middle">size</text><text class="s" x="280" y="130" text-anchor="middle">relevance</text><text class="s" x="60" y="150" text-anchor="middle">“What is it like?”</text><text class="s" x="170" y="150" text-anchor="middle">“How common?”</text><text class="s" x="280" y="150" text-anchor="middle">“Why me?”</text><text class="s" x="170" y="196" text-anchor="middle">then your request</text></svg>', alt:"Three circles in a row with arrows: one person (feeling, what is it like), one number (size, how common), what it means (relevance, why me), then your request.", cap:"The story makes listeners care, the number shows the story is not a rare case, and the meaning connects it to them."},
       "For how to say the number so that listeners can hold it, see Unit 9, lesson 5: round it, give a comparison, and say what it means."
     ]},
-    {h:"Worked example: Bongani’s request", body:[
+    {h:"Example: Bongani’s request", body:[
       "Bongani asks his company to give volunteers two paid hours a month to read with children at the local elementary school.",
       {ex:"“Reading levels in our district are low. The district’s 2024 report shows 38% of third graders reading below grade level, compared with 31% across the state. Research shows reading with an adult helps. Our company has 400 employees. If 10% volunteered, that would be 40 volunteers.”", label:"Before: numbers only"},
       {ex:"“Last spring I read with a boy called Sam every Tuesday. In September he couldn’t finish a page without stopping. By June he read me a whole chapter, and he was so proud he asked to read it again. Sam isn’t unusual: in our district, about four in ten third graders read below their grade level. If forty of us gave two hours a month, every child on the school’s waiting list would have a reading partner. I’m asking for two paid hours a month, so that people can say yes.”", label:"After: one person, one number, one meaning"},
@@ -937,7 +937,7 @@ ICA.addUnit({
       "Two more devices help:",
       {list:["**A picture in words (a metaphor):** “Our inbox is a river that never stops.” One clear image can carry an idea. Check that it fits, and that it doesn’t carry the wrong meaning (Unit 9, lesson 3 showed where comparisons break).","**Alliteration:** repeating the first sound: “safe, simple and sensible.” Use it lightly. Too much sounds like an advertisement."]}
     ]},
-    {h:"Worked example: Esperanza’s closing", body:[
+    {h:"Example: Esperanza’s closing", body:[
       "Esperanza asks her library’s board to stay open until 8 p.m. two evenings a week. Here is her first closing.",
       {ex:"“So, yeah, I think it would be good to stay open later. A lot of people would use it. Thanks.”", label:"Before"},
       {ex:"“Right now, the library closes at six, just when many people finish work. Longer hours would give students a quiet place to study, parents a place to bring their children after school, and workers a place to read after their shift. This isn’t about more hours. It’s about the right hours. Two evenings a week. Let’s try it this spring.”", label:"After"},
@@ -1077,7 +1077,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 236"><rect class="d-soft" x="10" y="8" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1 Name it fairly</text><text class="s" x="170" y="46" text-anchor="middle">“A common concern is…”</text><rect class="d-gold" x="10" y="64" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="86" text-anchor="middle">2 Grant what is true</text><text class="s" x="170" y="102" text-anchor="middle">“It’s true that…”</text><rect class="d-sage" x="10" y="120" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="142" text-anchor="middle">3 Answer, with evidence</text><text class="s" x="170" y="158" text-anchor="middle">“But… (source)”</text><rect class="d-rose" x="10" y="176" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">4 Link back</text><text class="s" x="170" y="214" text-anchor="middle">“So…”</text></svg>', alt:"Four stacked boxes: 1 name it fairly, a common concern is; 2 grant what is true, it’s true that; 3 answer with evidence, but, with a source; 4 link back, so.", cap:"Fair, honest, supported, and back to your point."},
       "Step 2 matters more than it looks. *Communication in Practice* notes that being 100% sure you are right about everything looks like weakness, not strength. Granting a true point shows character (lesson 2), and it makes your answer easier to accept."
     ]},
-    {h:"Worked example: Ingrid’s car-share plan", body:[
+    {h:"Example: Ingrid’s car-share plan", body:[
       "Ingrid proposes that her company replace five of its ten staff parking spaces with two shared cars that anyone can book for work trips. She knows the main “yeah, but”.",
       {ex:"“Some people will say, ‘What if I need a car and they’re both booked?’ Honestly, that’s just negative thinking. It’ll be fine.”", label:"Before"},
       {ex:"“A fair question is: what if you need a car and both are booked? That could happen, especially on Mondays. Here’s what the booking data from our trial month shows: both cars were booked at the same time on only two mornings, and both times a taxi voucher covered it. So you won’t be stuck, and we free five parking spaces for visitors.”", label:"After"},
@@ -1217,7 +1217,7 @@ ICA.addUnit({
       {ex:"“Take out your phone now and put a reminder for Thursday at 6: ‘Text the code to the city alerts number.’ When the reminder comes, it takes thirty seconds.”\n“Before you leave, write on this card which Saturday you’ll come. When you get home, put it on your fridge.”", label:"Planning prompts"},
       "A plan turns “I should” into “On Thursday at 6, I will.”"
     ]},
-    {h:"Worked example: Kenji’s cleanup", body:[
+    {h:"Example: Kenji’s cleanup", body:[
       "Kenji ends a short talk at a neighborhood meeting about a river cleanup.",
       {ex:"“So, yeah, if anyone’s interested, there might be a cleanup sometime soon. Check the website or something. Thanks!”", label:"Before"},
       {ex:"“So here’s what I’m asking. Come to the river cleanup on Saturday the 9th, from 9 to 11, at the footbridge. Gloves, bags and coffee are provided. All you need is boots. The sign-up sheet is going around now: just your first name and a phone number for the reminder. And before you leave, put it in your calendar: Saturday, 9 a.m., footbridge. If you can’t come, you can still help: tell one neighbor about it.”", label:"After"},
@@ -1356,7 +1356,7 @@ ICA.addUnit({
       "In the hook study, the researchers randomly placed different cards in the rooms of a hotel. The standard card asked guests to help the environment, and about 37% reused their towels. A card saying that most guests at the hotel reused their towels did better. A card saying that most guests who had stayed **in this room** reused theirs did best: about half of guests reused their towels. Later studies in other hotels had mixed results.",
       "The message was honest: it described what guests really did. That is social proof used well. The same shortcut can be faked: fake reviews, bought followers, invented crowds. As a listener, ask two questions: Is it true? And are these people really like me, in my situation?"
     ]},
-    {h:"Worked example: the timeshare evening", body:[
+    {h:"Example: the timeshare evening", body:[
       "Amara and her partner accept a free dinner at a hotel. After the meal, a salesperson presents vacation apartments. Here is part of the pitch, with the principle behind each line.",
       {table:[["What the salesperson says","Principle"],["“I hope you enjoyed the free dinner!”","Reciprocity"],["“You told me you love traveling with your kids, right? So this is perfect for you.”","Consistency"],["“Over 500 families signed up this year.”","Social proof"],["“Our travel expert, Dr. Lane, says this is the best value on the market.”","Authority"],["“You two are so much fun. I wish all my clients were like you.”","Liking"],["“This price is only for tonight.”","Scarcity"],["“We’re all parents here; we want the best for our families.”","Unity"]]},
       "Not one line says what the apartments cost over ten years, what the yearly fees are, or how hard it is to cancel. Every line is a cue. The arguments that a careful buyer needs are missing."
@@ -1513,7 +1513,7 @@ ICA.addUnit({
       {list:["**A pre-checked box:** “Yes, send me offers from partners” is already checked, so you get the offers unless you notice the box and uncheck it.","**A hidden exit:** “Cancel subscription” is small gray text at the bottom of the page, while “Stay” is a big, bright button.","**A guilt button:** the way to say no reads “No thanks, I don’t like saving money.”"]},
       "The answer is the same as with a pushy seller: slow down, read every box before you click, and look for the choice the design is hiding."
     ]},
-    {h:"Worked example: two flyers", body:[
+    {h:"Example: two flyers", body:[
       "An invented town will vote on Measure 4: a library expansion paid for by a property tax increase. The town’s official information says it would add about $38 a year to the average home’s tax bill for ten years. Reasonable people disagree about it: supporters value the new reading rooms and children’s space; opponents worry about costs for people on fixed incomes, and about whether the town can afford it. We use it only as practice.",
       {ex:"“Every child who can’t read is a child we failed. Don’t let a greedy few vote against our children’s future. Only a heartless neighbor would say no!”", label:"A flyer for Measure 4"},
       {ex:"“Your money, their vanity project! City Hall wants another blank check, and they’ll be back for more next year. Wake up before it’s too late!”", label:"A flyer against Measure 4"},

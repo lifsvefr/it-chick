@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v263";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v264";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 
@@ -281,7 +281,7 @@ ICA.md = function(s){
 
 /* Block content (lessons and Codex entries share this):
    "paragraph" · {h:"subheading"} · {list:[]} · {ol:[]} · {table:[[head...],[row...]]}
-   {tip:""} {warn:""} {key:""} (big idea) · {ex:"", label:""} (worked example, \n allowed)
+   {tip:""} {warn:""} {key:""} (big idea) · {ex:"", label:""} (example, \n allowed)
    {fig:"<svg>…</svg>", alt:"", cap:""} · {lead:""} */
 ICA.blocks = function(list){
   return (list||[]).map(function(b){

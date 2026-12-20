@@ -196,11 +196,11 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Worked example: a job interview",
+          h:"Example: a job interview",
           body:[
             {
               ex:"[面接官]{めんせつかん}：[何語]{なにご}が話せますか。\nオルワ：[英語]{えいご}とフランス語が話せます。日本語も[少]{すこ}し話せます。\n[面接官]{めんせつかん}：[車]{くるま}の[運転]{うんてん}はできますか。\nオルワ：はい、できます。\n[面接官]{めんせつかん}：[土曜日]{どようび}も[来]{こ}られますか。\nオルワ：すみません、[土曜日]{どようび}は[来]{こ}られません。\n\nInterviewer: Which languages can you speak?\nOluwa: I can speak English and French. I can speak a little Japanese too.\nInterviewer: Can you drive?\nOluwa: Yes, I can.\nInterviewer: Can you also come on Saturdays?\nOluwa: I’m sorry, I can’t come on Saturdays.",
-              label:"Worked example: a job interview"
+              label:"Example: a job interview"
             },
             "Notice how the answers reuse the verb from the question: 話せますか → 話せます, できますか → できます. That is the natural way to say yes or no in Japanese. Notice also that the interviewer, who is at the workplace, asks [来]{こ}られますか (can you come here?)."
           ]
@@ -1217,7 +1217,7 @@ ICA.addUnit({
             "Here is how these patterns sound together in a polite conversation between two roommates.",
             {
               ex:"イエン：[夏休]{なつやす}みは何をしますか。\nまりや：[北]{きた}の[方]{ほう}へ[旅行]{りょこう}に[行]{い}こうと[思]{おも}っています。イエンさんは？\nイエン：[国]{くに}へ[帰]{かえ}るつもりです。もう[飛行機]{ひこうき}を[予約]{よやく}しました。[八月]{はちがつ}[三日]{みっか}に[出発]{しゅっぱつ}する[予定]{よてい}です。\nまりや：いいですね。じゃあ、その[前]{まえ}に[一度]{いちど}、[一緒]{いっしょ}に[食事]{しょくじ}しませんか。\nイエン：ええ、そうしましょう。\n\nYến: What are you doing over summer vacation?\nMariya: I’m thinking of traveling up north. And you, Yến?\nYến: I intend to go back to my country. I’ve already booked the flight; I’m due to leave on August 3.\nMariya: Sounds good. Then shall we have a meal together once before that?\nYến: Yes, let’s do that.",
-              label:"Worked example: summer plans"
+              label:"Example: summer plans"
             }
           ]
         },
@@ -2741,7 +2741,7 @@ ICA.addUnit({
             "**Answers to Your turn 1.** 1 [母]{はは}が[弁当]{べんとう}を[作]{つく}ってくれました。 2 [私]{わたし}は[妹]{いもうと}に[本]{ほん}を[読]{よ}んであげました。 3 [友達]{ともだち}が[写真]{しゃしん}をとってくれました。 4 [私]{わたし}はケンさんに[道]{みち}を[教]{おし}えてあげました。",
             {
               ex:"まりやさんは[私]{わたし}に[地図]{ちず}を[書]{か}いてくれました。\nMariya drew me a map. (from Mariya’s side, coming to me)\n\n[私]{わたし}はまりやさんに[地図]{ちず}を書いてもらいました。\nI had Mariya draw me a map. (from my side)\n\nまりやさんはイエンさんに[地図]{ちず}を書いてあげました。\nMariya drew Yến a map. (between two other people)",
-              label:"Worked example: one favor, three sentences"
+              label:"Example: one favor, three sentences"
             },
             "The first two describe the same event and are both polite and grateful. ～てもらう can also suggest that you asked for the favor, while ～てくれる often suggests that the other person offered. Both are common, so don’t worry about choosing the perfect one."
           ]
@@ -3503,11 +3503,11 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Worked example: getting ready for a party",
+          h:"Example: getting ready for a party",
           body:[
             {
               ex:"まりや：[明日]{あした}のパーティー、[飲]{の}み[物]{もの}は[買]{か}っておいた？\nトビー：うん、[買]{か}っといたよ。でも、ケーキを[頼]{たの}むのを[忘]{わす}れちゃった……。\nまりや：じゃあ、[今日]{きょう}[私]{わたし}が[頼]{たの}んでおくね。\nトビー：ありがとう！[助]{たす}かる。\n\nMariya: Did you buy the drinks for tomorrow’s party?\nToby: Yes, I got them. But I forgot to order the cake…\nMariya: Then I’ll order it today.\nToby: Thanks! That’s a big help.",
-              label:"Worked example: getting ready for a party"
+              label:"Example: getting ready for a party"
             },
             "The two friends mix full forms (Mariya’s [買]{か}っておいた and [頼]{たの}んでおく) and casual forms (Toby’s [買]{か}っといた and [忘]{わす}れちゃった), which is exactly how friends talk. In a message to a teacher, you would use the full forms throughout."
           ]

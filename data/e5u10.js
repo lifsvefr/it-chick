@@ -37,7 +37,7 @@ ICA.addUnit({
     ]},
     {h:"The movement test", body:[
       "How can you tell which kind of joining you have? Try to move the clause to the front of the sentence.",
-      {ex:"Subordination: the clause can move.\nWe stayed in because it rained.\nBecause it rained, we stayed in.\n\nCoordination: the clause cannot move.\nIt rained, so we stayed in.\nNot possible: So we stayed in, it rained.", label:"Worked example", mono:true},
+      {ex:"Subordination: the clause can move.\nWe stayed in because it rained.\nBecause it rained, we stayed in.\n\nCoordination: the clause cannot move.\nIt rained, so we stayed in.\nNot possible: So we stayed in, it rained.", label:"Example", mono:true},
       "A subordinate clause can come first, because it is only a part of the main clause, like an adverb of reason. A coordinated clause cannot come first, because the coordinator belongs to the second clause and links back to the first one.",
       "The test also shows why one word can be tricky. *While* can mean *at the same time* (*She read while he cooked*) or *but, in contrast* (*Hana likes tea, while Tomás likes coffee*). Both uses are subordination: you can say *While he cooked, she read*. So *while* follows the rules for subordinate clauses, not the rule for *and* and *but*. With the time meaning, there is usually no comma before it (*She read while he cooked*). With the contrast meaning, writers usually add one (*Hana likes tea, while Tomás likes coffee*).",
       {h:"Choosing the word"},
@@ -167,7 +167,7 @@ ICA.addUnit({
       "There are two kinds of relative clause, and commas show which one you mean.",
       "A **defining** clause (also called restrictive) tells you **which one**. It identifies the noun. Without it, the listener would not know which person or thing you mean. There are no commas. *The students who finished early left.* Only some students left: those who finished early.",
       "A **non-defining** clause (also called non-restrictive) adds **extra information** about a noun that is already clear. It is set off by commas. *The students, who finished early, left.* All the students finished early, and all left.",
-      {ex:"Defining (no commas)\nMy sister who lives in Osaka is a nurse.\nMeaning: I have more than one sister. The clause tells you which one.\n\nNon-defining (commas)\nMy sister, who lives in Osaka, is a nurse.\nMeaning: I have one sister. Where she lives is extra information.", label:"Worked example", mono:true},
+      {ex:"Defining (no commas)\nMy sister who lives in Osaka is a nurse.\nMeaning: I have more than one sister. The clause tells you which one.\n\nNon-defining (commas)\nMy sister, who lives in Osaka, is a nurse.\nMeaning: I have one sister. Where she lives is extra information.", label:"Example", mono:true},
       "This is a good example of punctuation that changes meaning. It is more than a style choice. The commas work like parentheses: you could remove the clause, and the main sentence would still say who is meant. In speech, a non-defining clause often has its own pause and lower pitch.",
       {h:"Rules that go with the commas"},
       {list:[
@@ -412,9 +412,9 @@ ICA.addUnit({
     {h:"Given before new", body:[
       {lead:"A sentence carries two kinds of information. Some of it is **given**: the reader or listener already knows it, or can guess it. The rest is **new**: it is the reason for saying the sentence."},
       "In plain English sentences, the two kinds usually come in the same order: given first, new last. You can test this. Read two possible second sentences for the same first sentence.",
-      {ex:"Amara bought a used bicycle last week.\n\n(a) It needs a new chain.\n(b) A new chain is what it needs.\n\nBoth are possible. (a) starts with *it*, which is given, and ends with the new detail. It reads as the natural next sentence.", label:"Worked example", mono:true},
+      {ex:"Amara bought a used bicycle last week.\n\n(a) It needs a new chain.\n(b) A new chain is what it needs.\n\nBoth are possible. (a) starts with *it*, which is given, and ends with the new detail. It reads as the natural next sentence.", label:"Example", mono:true},
       "The starting point of a sentence is often called the **topic** or theme: what the sentence is about. The rest says something new about it. A good paragraph keeps a chain: the new information of one sentence becomes the given information that starts the next.",
-      {ex:"Amara bought a used bicycle last week. The bicycle needs a new chain. The chain costs about twelve dollars. That is cheap enough to buy today.", label:"Worked example: a chain of given and new", mono:true},
+      {ex:"Amara bought a used bicycle last week. The bicycle needs a new chain. The chain costs about twelve dollars. That is cheap enough to buy today.", label:"Example: a chain of given and new", mono:true},
       "This is not a grammar rule that you can break and be wrong. It is a pattern that readers expect. When it is missing, the text feels hard to follow even if each sentence is correct."
     ]},
     {h:"End focus and end weight", body:[
@@ -544,7 +544,7 @@ ICA.addUnit({
     {h:"Reference, and this plus a noun", body:[
       "**Pronouns** are the simplest way to refer back. They need a clear **antecedent**, which is the noun they stand for. A pronoun with two possible antecedents confuses the reader. *The manager told Amara that she had to finish the report.* Who is *she*? Repeat the noun or rewrite: *The manager told Amara to finish the report.*",
       "**This and that** point back to an idea as well as to a noun. A bare *this* with no noun is a common problem in student writing. In *The council raised prices, the stores lost customers, and the harbor closed. This is a problem*, the word *this* can mean any of the three events, or all of them. Add a noun that names the idea: *This decline* or *This chain of events*.",
-      {ex:"Vague:  The study found a link between sleep and memory. This is important.\nClear:  The study found a link between sleep and memory. This finding is important.\n\nThe noun after this is a summary word: this finding, this decision, this problem, this approach, this change.", label:"Worked example", mono:true},
+      {ex:"Vague:  The study found a link between sleep and memory. This is important.\nClear:  The study found a link between sleep and memory. This finding is important.\n\nThe noun after this is a summary word: this finding, this decision, this problem, this approach, this change.", label:"Example", mono:true},
       "A *this* + noun phrase is a strong cohesive tool, because the noun **packages** the previous idea into one name, and the reader can build on it. A good writer chooses the noun with care, because it also gives a judgment: *this success* and *this failure* package the same event in different ways.",
       {h:"Same word or a synonym?"},
       "Repeating a word is not a mistake. In technical writing, a repeated term is clearer than a series of synonyms, because a reader may think that a new word means a new thing. In an essay about *sensors*, do not change to *devices* and then *units* unless you mean something different."

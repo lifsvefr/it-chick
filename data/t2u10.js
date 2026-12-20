@@ -1406,7 +1406,7 @@ ICA.addUnit({
       "Practical habits: name things for what they hold or do; keep functions short and single-purpose (if you need “and” to describe one, split it); give repeated knowledge one home (the **DRY** principle, Don’t Repeat Yourself); comment the **why**, not the what.",
       "**Refactoring** means improving how code is written without changing what it does. Do it in small steps: one change, run the checks, commit, repeat. Most editors have a **Rename symbol** command that updates every use of a name safely.",
       "**Technical debt** is the extra cost of change caused by earlier shortcuts. A little can be a fair trade for a deadline; the trouble starts when nobody ever pays it back.",
-      "A small worked example: `calc(l, t)` became `total_with_tip(prices, tip_percent)`, its hand-written loop became `sum(prices)`, and three copies of a name-cleaning expression became one `clean_name()` function. Each step was checked by running the script and comparing the output before committing. Nothing the program did changed; everything about how easily it can be read and changed did."
+      "A small example: `calc(l, t)` became `total_with_tip(prices, tip_percent)`, its hand-written loop became `sum(prices)`, and three copies of a name-cleaning expression became one `clean_name()` function. Each step was checked by running the script and comparing the output before committing. Nothing the program did changed; everything about how easily it can be read and changed did."
      ],
      pro:[
       "DRY is about **knowledge**, not text. Two blocks that look identical but change for different reasons (say, a tax rule and a shipping rule that happen to share a formula today) are better left separate; merging them creates hidden coupling. The “rule of three” (extract on the third repetition) is a common guard against premature abstraction.",
@@ -1692,7 +1692,7 @@ ICA.addUnit({
       {ol:["**Ask** clearly, with context, constraints and an example.","**Read** every line. Does it do what you asked?","**Test** it, including edge cases.","**Understand** it: could you explain each line?","**Keep** it: commit with a clear message."]},
       "Any “no” sends you back: fix it, ask again with more detail, or write it yourself.",
       {key:"You are responsible for every line you keep, whoever or whatever wrote it."},
-      "A worked example: a generated `average()` counted missing scores (`None`) in its total length and crashed on an empty list. Reading it slowly spotted the problems, and three small tests proved them, before the code was kept."
+      "An example: a generated `average()` counted missing scores (`None`) in its total length and crashed on an empty list. Reading it slowly spotted the problems, and three small tests proved them, before the code was kept."
      ],
      builder:[
       "What to look for when reading generated code:",

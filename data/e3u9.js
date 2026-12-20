@@ -1847,12 +1847,12 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Worked example: that explains it",
+          h:"Example: that explains it",
           body:[
             "**Answers to Your turn 1.** 1 使うわけだ (or わけです): a conclusion that follows from the numbers. 2 [暑]{あつ}いわけだ: you knew it was hot and have found the reason. 3 会えなくなるわけですね: you sum up what your friend just said.",
             {
               ex:"A：トビーさんは日本の大学院で勉強しているんですよ。\nB：そうなんですか。それで日本語が[上手]{じょうず}なわけですね。\nA: Toby’s doing a master’s degree at a Japanese university, you know.\nB: Really? So that’s why his Japanese is so good.",
-              label:"Worked example: that explains it"
+              label:"Example: that explains it"
             },
             "Is はず possible here? Yes, in this one use: どうりで[寒]{さむ}いはずだ is also natural for “no wonder it’s cold”. This is a real overlap. The difference shows elsewhere: only はず predicts something you haven’t checked (電車は三時に着くはずです), and only わけ sums up what someone has just told you (つまり、～わけですね).",
             "In written Japanese you will also meet ～わけである, the written form of ～わけだ, when a writer draws a conclusion from their own explanation. Sentence endings like this matter a lot in reports ({{sentence-endings-japanese}})."

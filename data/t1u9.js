@@ -84,7 +84,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "A [[range]] is a rectangular block of cells. You write the first cell (top left), a colon, and the last cell (bottom right). `A2:A4` means A2, A3 and A4. `B2:C3` means four cells: B2, C2, B3 and C3.",
             {
               ex:"How many cells are in A2:C4?\n\nColumns: A, B, C   →  3 columns\nRows:    2, 3, 4   →  3 rows\nCells:   3 × 3     =  9",
-              label:"Worked example: counting the cells in a range",
+              label:"Example: counting the cells in a range",
               mono:true
             },
             "Count both ends. From row 2 to row 4 is 3 rows (2, 3 and 4), not 4 − 2 = 2.",
@@ -136,7 +136,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "What a cell **shows** is not always what it **holds**. A cell can hold 3.456 but show 3.5, because it is set to show one decimal place. A cell can also hold a calculation, such as `=B2+B3+B4`, and show only its answer, 60. The formula bar shows the real contents.",
             {
               ex:"Cell B5 shows:      60\nFormula bar shows:  =B2+B3+B4\n\nB5 holds a calculation.\nThe cell shows its answer.",
-              label:"Worked example: what a cell shows and what it holds",
+              label:"Example: what a cell shows and what it holds",
               mono:true
             },
             {key:"The cell shows a result. The formula bar shows what the cell really holds. Check the formula bar whenever a number surprises you."},
@@ -320,7 +320,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "You could type `=12+30+18` to add the garden costs from Lesson 1. But `=B2+B3+B4` is better: it adds **whatever is in** those cells. Change a cost, and the total updates by itself.",
             {
               ex:"B2  12           (Seeds)\nB3  30           (Soil)\nB4  18           (Tools)\nB5  =B2+B3+B4    →  60\n\nChange B3 to 35:\nB5 now shows 65. Nobody retyped it.",
-              label:"Worked example: a total that updates itself",
+              label:"Example: a total that updates itself",
               mono:true
             },
             "To build a formula by pointing, type `=`, tap (or click) the first cell, type the operator, tap the next cell, and confirm. The app writes the [[cell-reference|references]] for you. Many apps also color each reference and outline its cell in the same color, so you can see what the formula uses.",
@@ -351,7 +351,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "The classic mistake is the average:",
             {
               ex:"Scores: A2 = 70, B2 = 80, C2 = 90\n\n=A2+B2+C2/3    →  70 + 80 + (90 ÷ 3) = 180\n=(A2+B2+C2)/3  →  240 ÷ 3 = 80",
-              label:"Worked example: parentheses change the answer",
+              label:"Example: parentheses change the answer",
               mono:true
             },
             "The first formula divides only C2 by 3. Nothing warns you; 180 just looks like a big average. When you aren’t sure, add parentheses: they never hurt, and they make your intention clear to the next reader.",
@@ -370,7 +370,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "A percent is a number out of 100. A spreadsheet stores 15% as **0.15**. The cell can show it as 15%, but every calculation uses 0.15. (Lesson 6 explains how the look of a cell and its value can differ.)",
             {
               ex:"Price 80. Discount 15% (stored as 0.15).\n\nDiscount amount:  =80*0.15      →  12\nSale price:       =80-80*0.15   →  68\nThe same, shorter: =80*(1-0.15) →  68\n\nIn a sheet, use the cells: =B2*(1-B3)",
-              label:"Worked example: 15% off",
+              label:"Example: 15% off",
               mono:true
             },
             "Paying 85% of the price is the same as taking 15% off, so `B2*(1-B3)` works. The parentheses make the subtraction happen first.",
@@ -978,7 +978,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Because dates are numbers, you can do arithmetic with them:",
             {
               ex:"Sheet: library loans (from the diagram)\nB2  2026-03-02   (borrowed)\nC2  2026-03-23   (returned)\nD2  =C2-B2\n\nResult: 21 (days on loan)\nBehind the scenes: 46104 − 46083 = 21",
-              label:"Worked example: days between two dates",
+              label:"Example: days between two dates",
               mono:true
             },
             "If the answer appears as a strange date such as 21/01/1900, the app has guessed the wrong format for the result. The value is right (21); change the cell’s format to Number. (In Numbers, the result of subtracting two dates is a duration, which may be shown as something like 3w or 21d: the same length of time, written differently.)",
@@ -1018,7 +1018,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Text can be used in formulas too. The `&` sign joins pieces of text into one. Text that you type **inside** a formula goes in straight double quotes.",
             {
               ex:'="Room "&4          →  Room 4\n=A2&" "&B2          →  Mei Lin\n   (A2 holds Mei, B2 holds Lin;\n    " " is a space, in quotes)',
-              label:"Worked example: joining text",
+              label:"Example: joining text",
               mono:true
             },
             'Use the Formula Lab’s own `"` key. Some phone keyboards change `"` into curly quotes (“ ”), and spreadsheets don’t accept curly quotes in formulas.',
@@ -1209,7 +1209,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Which should you use? **Format** when you only want a tidy display and later calculations should use full precision. **ROUND** when the rounded amount is the real-world amount, such as money that will actually be paid.",
             {
               ex:"Three friends split a bill.\nB2: 100\nC2, D2, E2: =$B$2/3\nEach holds 33.333…\nFormatted to 2 decimals: 33.33\nF2: =SUM(C2:E2) shows 100.00\n\nBut three payments of 33.33 = 99.99.\n\nWith =ROUND($B$2/3, 2) in C2:E2,\neach share really is 33.33 and F2\nshows 99.99: one person\nmust pay 0.01 more.",
-              label:"Worked example: when the display hides a cent",
+              label:"Example: when the display hides a cent",
               mono:true
             },
             {h:"Your turn 2"},
@@ -1482,7 +1482,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "`IF` turns a comparison into a result you choose: `=IF(condition, value_if_true, value_if_false)`. It has three arguments: the test, what to show if the test is TRUE, and what to show if it is FALSE.",
             {
               ex:'Bakery stock: C2 holds how many bags of flour are left.\n\n=IF(C2<10, "Reorder", "OK")\n\nC2 = 6   →  Reorder\nC2 = 14  →  OK\nC2 = 10  →  OK   (10 is not less than 10)',
-              label:"Worked example: a reorder flag",
+              label:"Example: a reorder flag",
               mono:true
             },
             {
@@ -1502,7 +1502,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "The results of IF can also be numbers or calculations. Numbers go **without** quotes, so you can add them up later.",
             {
               ex:"A 10% bonus for sales of 50 or more:\n\n=IF(B2>=50, B2*0.1, 0)\n\nB2 = 64  →  6.4   (64 × 0.1)\nB2 = 40  →  0",
-              label:"Worked example: a calculation as the result",
+              label:"Example: a calculation as the result",
               mono:true
             },
             {h:"Your turn 3"},
@@ -1515,7 +1515,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "One IF gives two results. For three, put a second IF in the place of the “false” result. This is called **nesting**.",
             {
               ex:'=IF(B2>=80, "A", IF(B2>=65, "B", "C"))\n\nB2 = 85  →  A   (85 ≥ 80)\nB2 = 70  →  B   (not ≥ 80, but ≥ 65)\nB2 = 50  →  C   (neither)',
-              label:"Worked example: three grades",
+              label:"Example: three grades",
               mono:true
             },
             "The app checks the tests in order and stops at the first TRUE one. So start with the highest band. More than two or three levels become hard to read and check; Lesson 9 shows a lookup table that does the same job more simply.",
@@ -1634,7 +1634,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
               label:"The reunion costs table",
               mono:true
             },
-            {ex:'=COUNTIF(B2:B6, "Food")   →  3\n(rows 2, 4 and 6 say Food)', label:"Worked example: how many Food items?", mono:true},
+            {ex:'=COUNTIF(B2:B6, "Food")   →  3\n(rows 2, 4 and 6 say Food)', label:"Example: how many Food items?", mono:true},
             {
               list:[
                 'Text criteria go in straight double quotes: `"Food"`.',
@@ -1661,7 +1661,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             {
               ex:'Amounts in C2:C6: 120, 300, 80, 45, 60\n\n=COUNTIF(C2:C6, ">100")   →  2\n(only 120 and 300)',
-              label:"Worked example: how many amounts are over 100?",
+              label:"Example: how many amounts are over 100?",
               mono:true
             },
             {h:"Your turn 2"},
@@ -1683,7 +1683,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             {
               ex:'=SUMIF(B2:B6, "Food", C2:C6)\n\nRow 2: Food  →  add 120\nRow 3: Venue →  skip\nRow 4: Food  →  add 80\nRow 5: Transport → skip\nRow 6: Food  →  add 60\n\nTotal: 260',
-              label:"Worked example: SUMIF row by row",
+              label:"Example: SUMIF row by row",
               mono:true
             },
             {h:"Your turn 3"},
@@ -1696,7 +1696,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Instead of typing a name into the formula, you can point at a cell that holds it. Then one formula answers many questions: change the cell, and the answer changes.",
             {
               ex:"E2 holds a name, such as Amara.\n\n=SUMIF(A2:A6, E2, C2:C6)\n\nNo quotes around E2: it is a cell address.",
-              label:"Worked example: the name comes from a cell",
+              label:"Example: the name comes from a cell",
               mono:true
             },
             'Don’t put quotes around E2. Quotes mean “this exact text”, so `"E2"` makes SUMIF look for someone whose name is the two characters E2. Nobody has that name, so the answer is 0.',
@@ -1714,7 +1714,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "COUNTIFS and SUMIFS take several pairs of range and criterion. A row is counted, or added, only when it meets **all** the conditions.",
             {
               ex:'=COUNTIFS(B2:B6, "Food", C2:C6, ">100")   →  1\n(only the Food row with 120)\n\n=SUMIFS(C2:C6, B2:B6, "Food", C2:C6, ">50")  →  260',
-              label:"Worked example: two conditions on the reunion table",
+              label:"Example: two conditions on the reunion table",
               mono:true
             },
             "Note the order in SUMIFS: the sum range comes **first**, unlike SUMIF. All of these functions work in Excel, Google Sheets, LibreOffice Calc and Numbers."
@@ -1841,7 +1841,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "**XLOOKUP(what to find, where to look, what to bring back)** has three arguments. It searches the “where to look” range and brings back the value in the same position from the “bring back” range.",
             {
               ex:"=XLOOKUP(F2, A2:A5, C2:C5)     (F2 holds B03)\n\n1. Look down A2:A5 for B03:\n   found in the 3rd place (row 4).\n2. Bring back the 3rd value of C2:C5:\n   2.50",
-              label:"Worked example: XLOOKUP step by step",
+              label:"Example: XLOOKUP step by step",
               mono:true
             },
             "XLOOKUP looks for an **exact match** by default, and it doesn’t care whether capital letters match: `b03` finds B03.",
@@ -1855,7 +1855,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "If the value isn’t in the list, a lookup shows the error value `#N/A`, which means “not available”: nothing was found. XLOOKUP has an optional fourth argument for your own message:",
             {
               ex:'=XLOOKUP(F2, A2:A5, C2:C5, "Not found")\n\nF2 = B03  →  2.50\nF2 = B09  →  Not found',
-              label:"Worked example: a friendlier message",
+              label:"Example: a friendlier message",
               mono:true
             },
             {
@@ -1885,7 +1885,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             },
             {
               ex:"=VLOOKUP(F2, A2:C5, 3, FALSE)\n\nTable A2:C5:\n  column 1 = Code\n  column 2 = Item\n  column 3 = Price\nF2 = B03  →  2.50",
-              label:"Worked example: counting the columns",
+              label:"Example: counting the columns",
               mono:true
             },
             {h:"Your turn 3"},
@@ -1898,7 +1898,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "Without FALSE (or with TRUE), VLOOKUP does an [[approximate-match|approximate match]]. It expects the first column to be sorted from smallest to largest. It then returns the row with the **largest value that is not bigger than** the value you look for.",
             {
               ex:"Band table (sorted):\n  From  Band\n     0  Not yet\n    50  Pass\n    65  Merit\n    80  Distinction\n\nScore 72 → largest From not above 72 is 65 → Merit\nScore 49 → 0  → Not yet\nScore 80 → 80 → Distinction",
-              label:"Worked example: an approximate match on purpose",
+              label:"Example: an approximate match on purpose",
               mono:true
             },
             "That is exactly what you want for bands, tax brackets and price breaks. With a list of names or codes, it is dangerous: on an unsorted list it can return the wrong row, with no error. So end VLOOKUP with FALSE, **unless** you want bands on purpose. (XLOOKUP can do bands too, with an extra argument; the Codex entry shows how.)",
@@ -2070,7 +2070,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             "When a zero is expected, test for it first with IF:",
             {
               ex:"Cost per person: =B2/C2\nWith 0 people in C2  →  #DIV/0!\n\n=IF(C2=0, 0, B2/C2)\n0 people   →  0\n8 people   →  B2 ÷ 8",
-              label:"Worked example: test the divisor first",
+              label:"Example: test the divisor first",
               mono:true
             },
             {h:"Your turn 2"},

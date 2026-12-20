@@ -83,7 +83,7 @@ ICA.addUnit({
     ]},
     {h:"Scholarship is a conversation", body:[
       "A single research paper is less like a verdict and more like **one turn in a long conversation**. The ACRL Framework calls this “Scholarship as Conversation”. ACRL is the US-based Association of College and Research Libraries, and librarians in many countries use the Framework. It says that communities of scholars keep talking over time, and new insights emerge from many perspectives and interpretations.",
-      {ex:"An imaginary but typical sequence:\n1. A team reports that a new teaching method raised math scores in 12 schools.\n2. A second team tries it in 40 schools in another country and finds a smaller effect.\n3. A third paper argues the first study’s schools also got extra teacher training, which may explain part of the effect.\n4. A review combines all the studies and concludes the method helps a little, mainly for younger students.\nEach paper cites the earlier ones. The review, not paper 1, is the best summary of what’s known.", label:"Worked example: a conversation in four papers"},
+      {ex:"An imaginary but typical sequence:\n1. A team reports that a new teaching method raised math scores in 12 schools.\n2. A second team tries it in 40 schools in another country and finds a smaller effect.\n3. A third paper argues the first study’s schools also got extra teacher training, which may explain part of the effect.\n4. A review combines all the studies and concludes the method helps a little, mainly for younger students.\nEach paper cites the earlier ones. The review, not paper 1, is the best summary of what’s known.", label:"Example: a conversation in four papers"},
       "This has practical consequences for you as a reader:",
       {list:[
         "**Find where a paper fits in the conversation.** Who does it respond to? Who has responded to it since? (Unit 2 shows how, with {{citation-chasing|citation chasing}}.)",
@@ -191,7 +191,7 @@ ICA.addUnit({
         ["Law","Laws, regulations and court decisions","Commentaries and law journal articles"],
         ["Social sciences","Interviews, survey data, official statistics","Studies that analyze others’ findings"]
       ]},
-      {ex:"Question A: “What did people in Lagos think of the new railway in 1901?”\nA 1901 newspaper editorial is PRIMARY.\n\nQuestion B: “How did the railway affect Lagos’s economy?”\nThe same editorial is weak evidence (one opinion). A modern economic history is the key SECONDARY source.\n\nQuestion C: “How have historians’ views of the railway changed?”\nThe modern economic histories themselves become PRIMARY, because they are now the thing you are studying.", label:"Worked example: one source, three questions"},
+      {ex:"Question A: “What did people in Lagos think of the new railway in 1901?”\nA 1901 newspaper editorial is PRIMARY.\n\nQuestion B: “How did the railway affect Lagos’s economy?”\nThe same editorial is weak evidence (one opinion). A modern economic history is the key SECONDARY source.\n\nQuestion C: “How have historians’ views of the railway changed?”\nThe modern economic histories themselves become PRIMARY, because they are now the thing you are studying.", label:"Example: one source, three questions"},
       {key:"Before labeling a source, finish this sentence: “My question is about…”. The label follows from the answer."}
     ]},
     {h:"How information appears after an event", body:[
@@ -634,7 +634,7 @@ ICA.addUnit({
         ["How have others responded?","Later studies, reviews, published comments. Note that a high citation count can include citations that criticize it"],
         ["Is it still standing?","Corrections, expressions of concern or a retraction (see below)"]
       ]},
-      {ex:"Oluwaseun finds an article claiming a herbal extract cures malaria.\n• Who: two authors; one works for a company selling the extract (funding statement).\n• Where: a journal he can’t find in DOAJ, Scopus or PubMed; its site promises review in 72 hours.\n• How: 20 patients, no comparison group.\n• Others: no later studies; national malaria guidelines don’t mention it.\nConclusion: not evidence he should rely on. The weaknesses add up. Any one of them alone would be a reason to look harder, not proof that the claim is false.", label:"Worked example: judging one article"},
+      {ex:"Oluwaseun finds an article claiming a herbal extract cures malaria.\n• Who: two authors; one works for a company selling the extract (funding statement).\n• Where: a journal he can’t find in DOAJ, Scopus or PubMed; its site promises review in 72 hours.\n• How: 20 patients, no comparison group.\n• Others: no later studies; national malaria guidelines don’t mention it.\nConclusion: not evidence he should rely on. The weaknesses add up. Any one of them alone would be a reason to look harder, not proof that the claim is false.", label:"Example: judging one article"},
       {key:"No single feature proves a source good or bad. Look for a pattern across several questions."}
     ]},
     {h:"Predatory journals", body:[

@@ -54,13 +54,13 @@ ICA.addUnit({
       ]},
       "The omission test works best for noun, adjective and adverb phrases. A preposition or a verb often needs the words after it (*in the garden*, not *in*), so use the type test there.",
       "A fourth test works for verb phrases. The words *do so* can replace a whole verb phrase: *Mei paid the bill, and Tomás did so too.* Here *did so* stands for *paid the bill*.",
-      {ex:"the key to the cabinet doors\nHead? key (singular)\nOmission: the key → fine\nAgreement: The key to the cabinet doors IS lost.\nA plural noun is nearer the verb (doors), but the head is key.\n\nvery proud of her son\nHead? proud\nOmission: very proud / proud → fine\nType: She is very proud of her son. (adjective phrase after be)", label:"Worked example", mono:true},
+      {ex:"the key to the cabinet doors\nHead? key (singular)\nOmission: the key → fine\nAgreement: The key to the cabinet doors IS lost.\nA plural noun is nearer the verb (doors), but the head is key.\n\nvery proud of her son\nHead? proud\nOmission: very proud / proud → fine\nType: She is very proud of her son. (adjective phrase after be)", label:"Example", mono:true},
       "The head is not always the first word or the last word. In *the man in the hat*, the head *man* is in the middle. In *in the old house*, the head *in* is the first word. Look at the job each word does, not at its position."
     ]},
     {h:"Phrases inside phrases", body:[
       "Phrases are nested, like boxes inside boxes. A preposition phrase always has a noun phrase inside it. *In the old house* is the preposition *in* followed by the noun phrase *the old house*. That noun phrase can contain more phrases: *in the old house on the hill*.",
       "Square brackets show this layering. Each pair of brackets is one phrase:",
-      {ex:"[The tall man [in [the old hat]]] [is waiting [for [the bus]]].", label:"Worked example", mono:true},
+      {ex:"[The tall man [in [the old hat]]] [is waiting [for [the bus]]].", label:"Example", mono:true},
       "Nesting explains **structural ambiguity**: one string of words with two structures and two meanings. Take *I saw the man with the telescope.*",
       {table:[["Structure","Meaning"],["*with the telescope* belongs to the noun phrase: *[the man [with the telescope]]*","The man had the telescope."],["*with the telescope* belongs to the verb phrase: *[saw [the man] [with the telescope]]*","I used the telescope to see him."]]},
       "The words are the same. The heads and their dependents are connected in two different ways. A reader chooses the structure from the context. Writers can avoid the problem by moving the phrase: *Using the telescope, I saw the man.*",
@@ -191,7 +191,7 @@ ICA.addUnit({
       "An **adverbial** is a part of the clause that tells *when, where, how, why* or *how often*. It can be an adverb phrase (*slowly*), a preposition phrase (*at the station*), a noun phrase (*last week*) or a whole clause (*because it rained*). Note that the word *adverbial* names a function. An adverb is a word class.",
       "Most adverbials are **optional**. You can remove them, and the clause is still complete. They can also move: *On Friday, Mei met him at the station*, or *Mei met him at the station on Friday*.",
       "Some adverbials are **required**. The verb needs them to make a complete clause. *Mei lives in Osaka* is complete. *Mei lives* is not, in this meaning. *She put the keys on the table* needs *on the table*. Required adverbials are part of the clause patterns below.",
-      {ex:"Yesterday, Mei slowly put the keys on the table at noon.\nS  = Mei\nV  = put\nO  = the keys\nA (required) = on the table\nA (optional) = yesterday, slowly, at noon\nTest: remove the optional ones → Mei put the keys on the table. (still complete)\nRemove the required one → *Mei put the keys. (not complete)", label:"Worked example", mono:true}
+      {ex:"Yesterday, Mei slowly put the keys on the table at noon.\nS  = Mei\nV  = put\nO  = the keys\nA (required) = on the table\nA (optional) = yesterday, slowly, at noon\nTest: remove the optional ones → Mei put the keys on the table. (still complete)\nRemove the required one → *Mei put the keys. (not complete)", label:"Example", mono:true}
     ]},
     {h:"The seven clause patterns", body:[
       "The elements combine in a small number of ways, called [[hew-clause-pattern|clause patterns]]. A common teaching set, from *A Comprehensive Grammar of the English Language* (Quirk and others), has **seven clause patterns**. Required adverbials are written A. Optional adverbials are not counted.",
@@ -328,7 +328,7 @@ ICA.addUnit({
         "**Not a place.** Existential *there* can appear with the place word in the same clause: *There’s a bus stop over there.* The first *there* is the dummy subject, and the second one names the place."
       ]},
       "The thing that exists, *a bus*, is called the **notional subject**: it is the subject by meaning. In careful writing, the verb agrees with it: *There **are** two buses.* In everyday speech, many fluent speakers say *There’s two buses*, because *there’s* works almost like a fixed chunk. Grammars of spoken English describe this as normal in informal speech. Teachers can present it as an informal spoken form, not as an error, and point to *there are* for careful writing. Existential sentences usually introduce something **new**, so a definite phrase is odd: *There is a bus at eight* is natural, but *There is the bus at eight* is not (except in a list or a reminder: *Who could help? There’s the new teacher.*).",
-      {ex:"There is a pond in the park.\n  there = dummy subject (weak: GA /ðɚ/, SSBE /ðə/)\n  is = verb\n  a pond = notional subject (new information)\n  in the park = adverbial (place)", label:"Worked example", mono:true}
+      {ex:"There is a pond in the park.\n  there = dummy subject (weak: GA /ðɚ/, SSBE /ðə/)\n  is = verb\n  a pond = notional subject (new information)\n  in the park = adverbial (place)", label:"Example", mono:true}
     ]},
     {h:"Compared with Japanese: leaving the subject out", body:[
       {tip:"This note is optional. Skip it if you prefer."},

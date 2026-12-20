@@ -79,7 +79,7 @@ ICA.addUnit({
         ["Runs on","The processor and operating system it was compiled for","Any device with the interpreter"]
       ]},
       "In practice many languages mix both ways. For exams such as CompTIA Tech+, learn the classic split in this table.",
-      {ex:"Amara writes a small budget program in C on her Windows laptop and compiles it into budget.exe. It runs on Tomás’s Windows laptop, though he never sees the source code. On his Mac it won’t open: the machine code inside was built for Windows, so Amara would have to compile it again for macOS.\n\nIf she had written it in Python, she could send budget.py. It would run on both computers, as long as each had Python installed.", label:"Worked example: one program, two computers"}
+      {ex:"Amara writes a small budget program in C on her Windows laptop and compiles it into budget.exe. It runs on Tomás’s Windows laptop, though he never sees the source code. On his Mac it won’t open: the machine code inside was built for Windows, so Amara would have to compile it again for macOS.\n\nIf she had written it in Python, she could send budget.py. It would run on both computers, as long as each had Python installed.", label:"Example: one program, two computers"}
     ]},
     {h:"Errors are normal", body:[
       "Every programmer sees error messages every day. An error message is not a punishment. It is the interpreter telling you what it couldn’t understand, and usually on which line. Reading it calmly is the first skill of coding.",
@@ -313,7 +313,7 @@ ICA.addUnit({
         "**[[branching-logic|Branching]]** (also called selection): choose between paths with a yes-or-no question, such as IF … THEN … ELSE.",
         "**Looping** (also called iteration): repeat steps, FOR EACH item in a list, or WHILE something is true. Code calls this a [[sw-loop|loop]]."
       ]},
-      {ex:"SET watered TO 0\nFOR EACH plant IN the garden\n    IF the plant’s soil is dry THEN\n        water the plant\n        ADD 1 TO watered\n    END IF\nEND FOR\nDISPLAY watered, \"plants watered today\"", label:"Worked example: pseudocode for a community garden", mono:true},
+      {ex:"SET watered TO 0\nFOR EACH plant IN the garden\n    IF the plant’s soil is dry THEN\n        water the plant\n        ADD 1 TO watered\n    END IF\nEND FOR\nDISPLAY watered, \"plants watered today\"", label:"Example: pseudocode for a community garden", mono:true},
       "Indentation (the spaces at the start of a line) shows what belongs inside the loop and inside the IF. Pseudocode is precise enough to follow without guessing, but it isn’t a real language: it could become Python, JavaScript or anything else.",
       {tip:"`watered` is a **counter**: a variable that starts at 0 and goes up by 1 each time something happens."}
     ]},
@@ -478,7 +478,7 @@ ICA.addUnit({
     ]},
     {h:"Reading a whole program", body:[
       "Here are the parts of a library app, written as plain notes. Read each line and name the building block.",
-      {ex:"constant   MAX_LOANS = 10\nvariable   loans_now = 3            (integer)\nvariable   member_name = \"Fatima\"   (string)\nvariable   has_fines = False        (Boolean)\nlist       titles = [\"Rice and Rain\", \"Tide Tables\", \"Salt Roads\"]\nfunction   can_borrow(member): True if loans_now < MAX_LOANS\n           and has_fines is False\nobject     book, with properties title, author, due_date\n           and a method renew()", label:"Worked example: the parts of a library app", mono:true},
+      {ex:"constant   MAX_LOANS = 10\nvariable   loans_now = 3            (integer)\nvariable   member_name = \"Fatima\"   (string)\nvariable   has_fines = False        (Boolean)\nlist       titles = [\"Rice and Rain\", \"Tide Tables\", \"Salt Roads\"]\nfunction   can_borrow(member): True if loans_now < MAX_LOANS\n           and has_fines is False\nobject     book, with properties title, author, due_date\n           and a method renew()", label:"Example: the parts of a library app", mono:true},
       "In real code, programmers keep notes like these as **comments** (`#` in Python, `//` in JavaScript). Good comments say **why** the code does something. `# members may borrow up to 10 books` is useful; `# add 1` above `count = count + 1` only repeats the code.",
       "When you meet a new program, read it like this. Find the names that are set once (constants) and the ones that change (variables). Find the lists, the decisions and the loops. Then find where functions are called and what they return. That is how programmers read code they didn’t write."
     ]},
@@ -1043,7 +1043,7 @@ ICA.addUnit({
         "**PaaS** gives you a platform for running applications that you write. You manage your app and its settings; the provider manages the servers, operating systems and storage beneath. Examples are app-hosting services, such as Microsoft’s Azure App Service, where a developer uploads code and the platform runs it, and managed database services. The website hosts in Making with Code, Unit 5, work in a similar way.",
         "**SaaS** gives you a finished application. You manage only your data, your account and a few settings. Examples: webmail, online office suites, video-call services, cloud storage such as OneDrive, Google Drive, iCloud or Dropbox, and online accounting or booking systems."
       ]},
-      {ex:"Priya runs a small dance school.\nParents book classes in an online booking system she pays for each month: SaaS. She never thinks about servers.\nHer nephew Tomás builds the school a custom schedule app and runs it on an app-hosting platform that looks after the servers: PaaS.\nThe city’s dance festival rents virtual machines to run its own ticketing software, which its IT team installs and keeps updated: IaaS.", label:"Worked example: one person, three models"},
+      {ex:"Priya runs a small dance school.\nParents book classes in an online booking system she pays for each month: SaaS. She never thinks about servers.\nHer nephew Tomás builds the school a custom schedule app and runs it on an app-hosting platform that looks after the servers: PaaS.\nThe city’s dance festival rents virtual machines to run its own ticketing software, which its IT team installs and keeps updated: IaaS.", label:"Example: one person, three models"},
       {h:"Your turn 2"},
       "List six online services that you, your household, your school, work or a group use: email, file storage, video calls, a booking or payments app, a website builder, a learning platform. Label each one SaaS, PaaS or IaaS, using the quick test: **Do you just sign in and use it?** SaaS. **Do you upload your own code and never see a server?** PaaS. **Do you set up and update the operating system yourself?** IaaS.",
       "Expected: for most people, all six are SaaS. That’s normal. Every SaaS app runs on something, though: the provider’s own data centers, or PaaS and IaaS rented from a bigger cloud company."
@@ -1058,7 +1058,7 @@ ICA.addUnit({
         "**The provider’s: the physical layer** in every cloud model: buildings, power, cooling, hardware and the network inside the data center.",
         "**Depends on the model:** the operating system and the application. In IaaS you keep the operating system updated; in PaaS and SaaS the provider does."
       ]},
-      {ex:"Oluwaseun’s bakery uses an online accounting service (SaaS).\nOne morning the service is down for everyone. That’s the provider’s problem to fix; her part is having an offline copy of this month’s invoices so she can keep working.\nA month later, a folder of invoices that she shared with “anyone with the link” shows up in search results. That one is hers: sharing settings are always the customer’s job.", label:"Worked example: whose problem?"},
+      {ex:"Oluwaseun’s bakery uses an online accounting service (SaaS).\nOne morning the service is down for everyone. That’s the provider’s problem to fix; her part is having an offline copy of this month’s invoices so she can keep working.\nA month later, a folder of invoices that she shared with “anyone with the link” shows up in search results. That one is hers: sharing settings are always the customer’s job.", label:"Example: whose problem?"},
       {h:"Your turn 3"},
       "Do one part of your share now. Open the account that holds your most important data (email or cloud storage) and check that two-step verification is on. Paths change, but as of November 2026: **Google:** open myaccount.google.com, then **Security & sign-in** (older screens: **Security**). **Microsoft:** open account.microsoft.com, then **Security**. **Apple (iPhone):** **Settings → [your name] → Sign-In & Security**. Unit 3, Lesson 5 shows how to turn it on.",
       "Expected: you see **2-Step Verification** or **Two-Factor Authentication** marked **On**. If it says Off, turn it on before you go on."
@@ -1170,7 +1170,7 @@ ICA.addUnit({
         "**Constraints:** what to avoid. “Don’t promise refreshments; we haven’t confirmed them.”",
         "**An example,** if you have one: “Match the tone of this message we sent last month: …”"
       ]},
-      {ex:"Weak prompt:\nwrite something about the beach clean\n\nBetter prompt:\nWrite a reminder for volunteers about our beach cleanup on Saturday, December 5. We meet at 9:00 at the north parking lot and finish by 12:00. Bring gloves and water; we provide bags. Readers are 16 to 80, some new to the group. Under 80 words, friendly, with the date, time and place in the first line. Don’t mention refreshments.", label:"Worked example: from a weak prompt to a better one"},
+      {ex:"Weak prompt:\nwrite something about the beach clean\n\nBetter prompt:\nWrite a reminder for volunteers about our beach cleanup on Saturday, December 5. We meet at 9:00 at the north parking lot and finish by 12:00. Bring gloves and water; we provide bags. Readers are 16 to 80, some new to the group. Under 80 words, friendly, with the date, time and place in the first line. Don’t mention refreshments.", label:"Example: from a weak prompt to a better one"},
       "Then **iterate**: treat the first answer as a draft and ask for changes (“shorter”, “less formal”, “two other versions”). Asking it to **ask you questions first** often works better than guessing what to include, and asking it to explain its answer makes mistakes easier to spot.",
       {tip:"Write prompts in the language you’re most comfortable in. Most major assistants work in many languages, though quality varies, and checking matters even more in a language you read less easily."},
       {h:"Your turn 1"},
@@ -1225,7 +1225,7 @@ ICA.addUnit({
     ]},
     {h:"Saying when you used AI", body:[
       "[[ai-disclosure|Disclosure]] means telling people that AI helped produce something. Rules differ: a course may allow AI for brainstorming but not writing; an employer may require labels on AI images; a competition may ban it. Follow the rule that applies. Where there’s none, ask whether your reader would feel misled if they knew.",
-      {ex:"Drafted with help from an AI assistant; facts checked and edited by Lucía Romero.\nImage made with an AI image generator.\nAI tools used: grammar suggestions only.", label:"Worked example: short disclosure lines"},
+      {ex:"Drafted with help from an AI assistant; facts checked and edited by Lucía Romero.\nImage made with an AI image generator.\nAI tools used: grammar suggestions only.", label:"Example: short disclosure lines"},
       "Good disclosure says **what** the AI did (brainstorming, a first draft, a translation, an image) and confirms that **a person checked it**. It never shifts the blame: “the AI wrote it” doesn’t excuse a mistake you sent. Research Skills Unit 9 covers the stricter rules for academic work, and Making with Code Unit 11 covers AI coding tools."
     ]},
     {h:"When not to use it", body:[

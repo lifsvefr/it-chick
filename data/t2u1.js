@@ -179,7 +179,7 @@ ICA.addUnit({
    ], proof:"Your own small page with one heading and two paragraphs. The separate address of one photo, or a note that your browser didn’t offer it."},
    read:[
      {book:"mdn", where:"Getting started modules → Web standards → “How the web works”", note:"The client–server picture, with MDN’s comparison of a house and a store."},
-     {book:"mdn", where:"Getting started modules → Web standards → “How browsers load websites”", note:"The rendering stages from this lesson, with a worked example."}
+     {book:"mdn", where:"Getting started modules → Web standards → “How browsers load websites”", note:"The rendering stages from this lesson, with an example."}
    ]
   },
   /* ===================== LESSON 2 · Requests, responses and status codes ===================== */
@@ -216,7 +216,7 @@ ICA.addUnit({
     ]},
     {h:"What a simple server does", body:[
       "For a simple site, a web server is mostly a very fast file finder. You give it a folder of files, and it turns each address into a file in that folder.",
-      {ex:"Site folder on the server:  cafe-luna/\n\ncafe-luna.example/about.html\n  → cafe-luna/about.html\n\ncafe-luna.example/images/cake.jpg\n  → cafe-luna/images/cake.jpg\n\ncafe-luna.example/menu/\n  → cafe-luna/menu/index.html", label:"Worked example: addresses become file paths", mono:true},
+      {ex:"Site folder on the server:  cafe-luna/\n\ncafe-luna.example/about.html\n  → cafe-luna/about.html\n\ncafe-luna.example/images/cake.jpg\n  → cafe-luna/images/cake.jpg\n\ncafe-luna.example/menu/\n  → cafe-luna/menu/index.html", label:"Example: addresses become file paths", mono:true},
       "Look at the last line. When an address ends in a folder name and a `/`, most servers send the file called [[index-html|index.html]] inside that folder. That’s why the home page of a simple site is a file called `index.html`: the bare address `cafe-luna.example/` means “the index.html at the top”.",
       {h:"Your turn 1"},
       "The same café site has these four addresses. On paper or in your notes, write the file that a simple server sends for each one. Then compare with the answers on the next card.",
@@ -899,7 +899,7 @@ ICA.addUnit({
         "**Upload.** Is the file actually on the server, in the right folder?",
         "**Your own computer.** Does the path point to `C:\\`, `/Users/` or `file:///`?"
       ]},
-      {ex:"Fatima’s recipe page at recipes/soup.html shows a broken image.\nHer code: <img src=\"images/soup.jpg\" alt=\"…\">\nHer files: recipes/soup.html and images/soup.jpg\n\nThe path starts from recipes/, so the browser asks for recipes/images/soup.jpg, which doesn’t exist.\nFix: go up first: src=\"../images/soup.jpg\"", label:"Worked example: one folder too deep", mono:true},
+      {ex:"Fatima’s recipe page at recipes/soup.html shows a broken image.\nHer code: <img src=\"images/soup.jpg\" alt=\"…\">\nHer files: recipes/soup.html and images/soup.jpg\n\nThe path starts from recipes/, so the browser asks for recipes/images/soup.jpg, which doesn’t exist.\nFix: go up first: src=\"../images/soup.jpg\"", label:"Example: one folder too deep", mono:true},
       "Lesson 9 shows a faster way to find the culprit on a computer: the browser’s Network panel lists every file the page asked for, and marks the one that failed.",
       {h:"Your turn 3"},
       {ol:[
@@ -1347,7 +1347,7 @@ ICA.addUnit({
         "**See what’s heavy.** Sort by **Size**. A 2 MB photo shown as a small picture stands out at once, and it’s a common reason pages are slow on phones.",
         "**Test a first visit.** Checking **Disable cache** makes the browser download everything again while DevTools is open, so you see what a first-time visitor gets. A throttling menu can also slow the connection down to copy a weak mobile signal."
       ]},
-      {ex:"Oluwaseun’s club page has a broken logo.\n1. He opens DevTools, chooses Network, and reloads.\n2. One row is red: Logo.png, status 404.\n3. He selects it. Requested address:\n   …/images/Logo.png\n4. His folder contains images/logo.png.\n5. He changes the HTML to images/logo.png,\n   uploads it again and reloads. Status 200.", label:"Worked example: finding a 404 on a published site", mono:true},
+      {ex:"Oluwaseun’s club page has a broken logo.\n1. He opens DevTools, chooses Network, and reloads.\n2. One row is red: Logo.png, status 404.\n3. He selects it. Requested address:\n   …/images/Logo.png\n4. His folder contains images/logo.png.\n5. He changes the HTML to images/logo.png,\n   uploads it again and reloads. Status 200.", label:"Example: finding a 404 on a published site", mono:true},
       {h:"Your turn 3 · needs a computer"},
       {ol:[
         "Open a page you use often. Open DevTools ([[kbd:F12]], or [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]] on a Mac) and choose **Network**.",
@@ -1667,7 +1667,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Kind","Example","Resolved from"],["Relative","`images/logo.png`, `../index.html`, `./notes.html`","The current file’s folder"],["Root-relative","`/images/logo.png`","The top of the domain"],["Absolute","`https://example.org/seeds`","Nothing: it’s complete"]]},
-      "**Worked example.** The page `https://garden.example/events/spring.html` contains these paths:",
+      "**Example.** The page `https://garden.example/events/spring.html` contains these paths:",
       {ex:"photo.jpg            → /events/photo.jpg\n../images/logo.png   → /images/logo.png\n/images/logo.png     → /images/logo.png\n../../x.png          → /x.png (can’t go above the top)\nexample.org          → /events/example.org  (oops)", label:"How the browser resolves paths", mono:true},
       "**Which to choose:** relative paths for every file in your own project, because the whole folder can then move to a USB stick, a host or a sub-folder without a single link breaking; absolute URLs for anything on another site; root-relative paths only when you know your site will always be at the top of its domain.",
       "**Root-relative paths** are convenient on a site that is at the top of its domain, but they break when you open pages from your drive (`/` becomes the top of the drive) and when a site is in a sub-folder, as GitHub Pages project sites are (`username.github.io/project/`).",

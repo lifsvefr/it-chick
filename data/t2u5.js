@@ -202,7 +202,7 @@ ICA.addUnit({
         "**Paid hosting.** MDN says some services cost “a small amount per month (say $5-10)”. You need it for dynamic sites, for business uses that free plans don’t allow, or for more traffic than a free plan allows.",
         "**Extras.** Email at your own domain, form services and visitor statistics often have free plans with paid upgrades."
       ]},
-      {ex:"Rodrigo pays his own way while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Worked example", mono:true},
+      {ex:"Rodrigo pays his own way while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Example", mono:true},
       {h:"Your turn 1"},
       "On the Blank page, delete your lines from Lesson 1 in the HTML tab, but keep the heading and paragraph. In the **JavaScript** tab, delete everything and type a script that works out Rodrigo’s cost both ways:",
       {code:'console.log(3 + 16 + 16);\nconsole.log(3 * 3);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
@@ -1564,7 +1564,7 @@ ICA.addUnit({
       ]},
       "**Static site generators** are a middle path: tools such as Jekyll, Hugo or Eleventy build a whole static site from templates and Markdown **once**, at deploy time, instead of for every visit. GitHub Pages runs Jekyll automatically when you publish from a branch; plain HTML files pass through unchanged.",
       "**Adding dynamic bits to a static site:** form services for contact forms, embedded comment or booking tools, or (on some hosts) small serverless functions. Each brings its own privacy and reliability considerations.",
-      {ex:"Mei’s recipe site: every recipe is a page she writes once, and a script scales the ingredient amounts in the visitor’s browser. Static. Her friend Tomás wants members to log in and save favorite recipes to their account. That needs accounts and storage, so either a dynamic platform or an outside login-and-database service.", label:"Worked example"}
+      {ex:"Mei’s recipe site: every recipe is a page she writes once, and a script scales the ingredient amounts in the visitor’s browser. Static. Her friend Tomás wants members to log in and save favorite recipes to their account. That needs accounts and storage, so either a dynamic platform or an outside login-and-database service.", label:"Example"}
      ],
      pro:[
       "**Where the work happens.** Server-side rendering builds HTML per request. Static generation builds it at deploy time. Client-side rendering ships a mostly empty HTML page plus JavaScript that builds the content in the browser; it can be hosted statically, but search engines and slow devices may struggle with it, so pre-built HTML is usually better for content sites.",
@@ -1647,7 +1647,7 @@ ICA.addUnit({
         "Wait for the check, then select **Enforce HTTPS**."
       ]},
       "GitHub recommends configuring `www` even if you use the apex; with both set, it redirects one to the other.",
-      {ex:"Lucía registers `example.org` for her café. She verifies it on GitHub, saves `www.example.org` as the custom domain, adds four A records for `@` and a CNAME for `www` pointing to her `your-username.github.io` address (with her own username), waits for the check mark, and checks Enforce HTTPS. Visitors who type `example.org` are redirected to `https://www.example.org`.", label:"Worked example"}
+      {ex:"Lucía registers `example.org` for her café. She verifies it on GitHub, saves `www.example.org` as the custom domain, adds four A records for `@` and a CNAME for `www` pointing to her `your-username.github.io` address (with her own username), waits for the check mark, and checks Enforce HTTPS. Visitors who type `example.org` are redirected to `https://www.example.org`.", label:"Example"}
      ],
      pro:[
       "**Takeovers.** If DNS points at GitHub Pages but no repository claims the domain (the repository was deleted, Pages disabled, a plan downgraded), another user could add your domain to their repository. Verification restricts the domain and its immediate subdomains to your account or organization. Wildcard records (`*.example.com`) remain risky even when verified, because deeper names such as `b.a.example.com` aren’t covered. If you stop using Pages, remove the DNS records.",
@@ -1767,7 +1767,7 @@ ICA.addUnit({
         ["CLS","Layout doesn’t jump while loading","≤ 0.1"]
       ]},
       "PageSpeed Insights shows **field data** (real Chrome users over 28 days, when there’s enough) and **lab data** from [[lighthouse|Lighthouse]] (a simulated mid-range phone or a desktop). Lab scores vary between runs; use the suggestions.",
-      {ex:"Kenji’s home page scores 48 on mobile. The first suggestion is “Properly size images”: a 5 MB banner photo shown 800 px wide. He resizes it to 1600 px, saves it as WebP at quality 75 (about 180 KB), adds width and height, and re-tests: 89. The second suggestion, a slow third-party font, is next.", label:"Worked example"},
+      {ex:"Kenji’s home page scores 48 on mobile. The first suggestion is “Properly size images”: a 5 MB banner photo shown 800 px wide. He resizes it to 1600 px, saves it as WebP at quality 75 (about 180 KB), adds width and height, and re-tests: 89. The second suggestion, a slow third-party font, is next.", label:"Example"},
       {list:[
         "Use JPEG or WebP for photos, PNG or WebP for screenshots and flat graphics, and SVG for logos and icons. AVIF files are smaller still.",
         "Give every `<img>` `width` and `height` attributes so space is reserved (protects CLS), and CSS `max-width: 100%; height: auto;` so it fits small screens.",
@@ -1862,7 +1862,7 @@ ICA.addUnit({
       ]},
       "WAVE is available as a website and as extensions for Chrome, Firefox and Edge; Lighthouse (in PageSpeed Insights and Chrome DevTools) also runs accessibility audits. On phones, VoiceOver (iPhone) and TalkBack (Android) let you hear your pages.",
       "W3C’s **Easy Checks** guide covers page title, alt text, headings, contrast, keyboard focus, language, zoom, captions and form labels, and warns that a page “could seem to pass these checks, yet still have significant accessibility barriers”.",
-      {ex:"Priya runs WAVE on her portfolio: two errors (an image with no alt, a link wrapping only an icon) and a contrast error on pale gray captions. She adds alt text, gives the icon link a text label, and darkens the captions. Then she tabs through the page and notices the focus outline has been removed in her CSS, which no tool flagged. She puts it back.", label:"Worked example"}
+      {ex:"Priya runs WAVE on her portfolio: two errors (an image with no alt, a link wrapping only an icon) and a contrast error on pale gray captions. She adds alt text, gives the icon link a text label, and darkens the captions. Then she tabs through the page and notices the focus outline has been removed in her CSS, which no tool flagged. She puts it back.", label:"Example"}
      ],
      pro:[
       "**What automation catches.** Tools reliably detect missing attributes, empty links and buttons, many contrast failures between solid colors, missing form labels, missing language and skipped heading levels. They can’t judge whether alt text is accurate, whether focus order makes sense, whether instructions rely on color or shape alone, or whether content is understandable.",

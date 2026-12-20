@@ -49,7 +49,7 @@ ICA.addUnit({
         "**参考文献**: the sources you used (see {{japanese-references}})."
       ]},
       "The written style matters. A レジュメ is written, so it uses [[dearu-tai|である体]] or short noun-ending lines (*体言止め*, ending on a noun, such as 「調査の目的」), with bullets (・). Your talk is spoken, in [[desu-masu-tai|です・ます体]]. Don’t write the レジュメ as a script in full です・ます sentences: listeners then try to read and listen at once.",
-      {ex:"〇〇演習　第5回\n発表者：チェン・ウェイ（経済学部3年）\n\n大学生のアルバイトと学業の両立\n\n1. 背景と目的\n・多くの大学生がアルバイトをしている\n・目的：アルバイト時間と学業への影響を調べる\n2. 方法\n・本学の学生100名へのアンケート調査\n3. 結果\n・学年が上がるにつれて、アルバイト時間は減少\n4. 論点\n・なぜ減少するのか（就職活動か、卒業研究か）\n\n参考文献\n山本花子（2020）『大学生の生活時間』〇〇出版", mono:true, label:"Worked example: the top of a レジュメ (invented)"},
+      {ex:"〇〇演習　第5回\n発表者：チェン・ウェイ（経済学部3年）\n\n大学生のアルバイトと学業の両立\n\n1. 背景と目的\n・多くの大学生がアルバイトをしている\n・目的：アルバイト時間と学業への影響を調べる\n2. 方法\n・本学の学生100名へのアンケート調査\n3. 結果\n・学年が上がるにつれて、アルバイト時間は減少\n4. 論点\n・なぜ減少するのか（就職活動か、卒業研究か）\n\n参考文献\n山本花子（2020）『大学生の生活時間』〇〇出版", mono:true, label:"Example: the top of a レジュメ (invented)"},
       {warn:"Habits differ between fields and ゼミ (some want B4 paper, a set font size or a slide deck instead). Ask your teacher or a [先輩]{せんぱい} (a senior student) for a past レジュメ and copy its format."}
     ]},
     {h:"The shape of a talk", body:[
@@ -72,7 +72,7 @@ ICA.addUnit({
         ["To Q&A","「ご質問やご意見がありましたら、お願いいたします。」","Or the 司会 says it"]
       ]},
       "Notice the light touch of keigo: いたします for your own action, ご覧ください for the audience’s, ご説明します when you explain something to them. Lesson 3 explains why these work. You will also hear 「発表させていただきます」. It is very common and not wrong, but the plain 「発表いたします」 is enough, and stacking させていただきます on every verb sounds heavy (lesson 4).",
-      {ex:"それでは、発表を始めます。経済学部3年のチェン・ウェイです。本日は、「大学生のアルバイトと学業の両立」について発表いたします。よろしくお願いいたします。\n本発表の構成は、次のとおりです。まず、研究の背景と目的を述べます。次に、調査の方法と結果を報告します。最後に、考察と今後の課題についてお話しします。", label:"Worked example: a 30-second opening", listen:"e1u8-l1-a1"}
+      {ex:"それでは、発表を始めます。経済学部3年のチェン・ウェイです。本日は、「大学生のアルバイトと学業の両立」について発表いたします。よろしくお願いいたします。\n本発表の構成は、次のとおりです。まず、研究の背景と目的を述べます。次に、調査の方法と結果を報告します。最後に、考察と今後の課題についてお話しします。", label:"Example: a 30-second opening", listen:"e1u8-l1-a1"}
     ]},
     {h:"Describing figures, trends and numbers", body:[
       "When you show a figure, say what it is before you say what it means. Listeners need the axes before the story.",
@@ -86,7 +86,7 @@ ICA.addUnit({
         ["「〜と考えられます。」「〜可能性があります。」","Your interpretation, with caution"]
       ]},
       "Keep the two kinds of statement apart. 「〜ことがわかります」 reports what the figure shows. 「〜と考えられます」 and 「〜可能性があります」 mark your interpretation, the spoken version of the [[hedging]] you met in {{hedging-japanese}}. Saying 「〜です」 about an interpretation sounds over-confident, and a sharp questioner will notice.",
-      {ex:"こちらの図をご覧ください。図1は、学年別に1週間のアルバイト時間の平均を示したものです。横軸は学年、縦軸は時間です。ここから、学年が上がるにつれて、アルバイト時間が減少していることがわかります。これは、就職活動や卒業研究の影響によるものと考えられます。", label:"Worked example: one figure, described"},
+      {ex:"こちらの図をご覧ください。図1は、学年別に1週間のアルバイト時間の平均を示したものです。横軸は学年、縦軸は時間です。ここから、学年が上がるにつれて、アルバイト時間が減少していることがわかります。これは、就職活動や卒業研究の影響によるものと考えられます。", label:"Example: one figure, described"},
       {tip:"Read numbers the way listeners expect: 15% is じゅうごパーセント, 0.5 is れいてんご, and 3割 is さんわり. For a large number, round it in speech (約1万2千人) and put the exact figure on the slide or レジュメ."}
     ]},
     {h:"Speaking style: polite, clear and unhurried", body:[
@@ -235,7 +235,7 @@ ICA.addUnit({
         "**The question, tied to a place in the talk**: 「スライドの5枚目で、〜とおっしゃいましたが、〜という理解でよろしいでしょうか。」"
       ]},
       "Keep it to one or two points and make it specific. A question such as 「〜とは、具体的にはどういうことでしょうか」 (“What exactly do you mean by…?”) is often the most useful thing anyone asks, because others are wondering too.",
-      {listen:"e1u8-l2-a1", ex:"〇〇大学のチェスカ・イババオです。貴重なご発表、ありがとうございました。一点、質問させてください。レジュメの3ページで「地域の差が大きい」と述べられていますが、具体的にはどの地域を比較されたのでしょうか。", label:"Worked example: Cheska, a master’s student from the Philippines, asks a question at a conference"}
+      {listen:"e1u8-l2-a1", ex:"〇〇大学のチェスカ・イババオです。貴重なご発表、ありがとうございました。一点、質問させてください。レジュメの3ページで「地域の差が大きい」と述べられていますが、具体的にはどの地域を比較されたのでしょうか。", label:"Example: Cheska, a master’s student from the Philippines, asks a question at a conference"}
     ]},
     {h:"Joining a ゼミ discussion", body:[
       "After the 質疑応答, many ゼミ move into open discussion of the presenter’s 論点. Each move has its typical phrases. In speech, 「〜と思います」 is fine for opinions, unlike in a formal report (see {{sentence-endings-japanese}}).",
@@ -262,7 +262,7 @@ ICA.addUnit({
         ["せっかくですが","Declining an offer kindly"]
       ]},
       "For disagreement, the most useful pattern is concession, then turn, then a soft claim:",
-      {ex:"確かに、都市部ではそう言えると思います。（concede）\nただ、（turn）\n地方では状況が異なるのではないでしょうか。（soft claim）", label:"Worked example: 確かに〜。ただ、〜ではないでしょうか"},
+      {ex:"確かに、都市部ではそう言えると思います。（concede）\nただ、（turn）\n地方では状況が異なるのではないでしょうか。（soft claim）", label:"Example: 確かに〜。ただ、〜ではないでしょうか"},
       "Compare the blunt 「それは違います。」 The content is the same, but the soft version shows you heard the other person’s point. It invites a reply instead of ending the exchange. 「〜ではないでしょうか」 is a question in form only. Everyone understands it as your opinion, put politely.",
       {warn:"Softening is not hiding. After the cushion, still say your point clearly. A disagreement wrapped in so many cushions that nobody can find it doesn’t help the discussion."}
     ]},
@@ -383,7 +383,7 @@ ICA.addUnit({
         ["Asking: お／ご〜ください","お待ちください, ご確認ください"]
       ]},
       "The special verbs and お〜になる are the most respectful. 〜れる／られる is lighter and very common in academic speech, as in 「先生が述べられたように」. (In papers and reports, cited authors get no keigo at all: 「山田（2020）は〜と述べている」.) Its drawback is that it looks like the passive or potential form, so 「先生が来られる」 can be ambiguous. 「いらっしゃる」 is clearer.",
-      {ex:"山田先生は、明日の学会にいらっしゃいますか。\n先生がおっしゃったとおり、もう一度データを確認しました。\nこちらの資料をご覧ください。", label:"Worked example: 尊敬語 for the professor"}
+      {ex:"山田先生は、明日の学会にいらっしゃいますか。\n先生がおっしゃったとおり、もう一度データを確認しました。\nこちらの資料をご覧ください。", label:"Example: 尊敬語 for the professor"}
     ]},
     {h:"謙譲語Ⅰ: raising the person your action is for", body:[
       "謙譲語Ⅰ describes **your** action (or your side’s) that goes **toward someone you respect**, and raises that person. The guidelines define it as describing an action that goes from your side to the other side or a third person, raising the person it goes toward.",
@@ -574,7 +574,7 @@ ICA.addUnit({
         ["すみません (to apologize)","申し訳ありません・申し訳ございません","More formal for a real apology"]
       ]},
       "In emails to teachers, the usual opening is 「お世話になっております」 rather than 「お疲れさまです」 (lesson 5). With your own ゼミ teacher, the ゼミ’s habits may be more relaxed; listen to how 先輩 speak.",
-      {listen:"e1u8-l4-a1", ex:"[大西]{おおにし}先生：「来週の発表、資料は前日までに送ってください。」\nチェスカ：「承知いたしました。前日の正午までにお送りいたします。」", label:"Worked example: Cheska accepts an instruction from Prof. Ōnishi, her ゼミ teacher"}
+      {listen:"e1u8-l4-a1", ex:"[大西]{おおにし}先生：「来週の発表、資料は前日までに送ってください。」\nチェスカ：「承知いたしました。前日の正午までにお送りいたします。」", label:"Example: Cheska accepts an instruction from Prof. Ōnishi, her ゼミ teacher"}
     ]},
     {h:"ウチ・ソト: whose side are you on?", body:[
       "Keigo depends on groups as well as on rank. [[uchi-soto|ウチ・ソト]] (*uchi/soto*, inside and outside) means this. When you speak to someone **outside** your group, you treat members of **your own group** as part of “you”. Do not use 尊敬語 for them, even if they are senior. Do not add さん or job titles after their names.",

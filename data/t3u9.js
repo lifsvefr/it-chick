@@ -526,7 +526,7 @@ ICA.addUnit({
       {code:"crop      n  total_kg\ntomatoes  3  17.5\nsquash    2  17\nbeans     3  6.5\nkale      2  5", lang:"txt", label:"Output (4 rows)"},
       {key:"The GROUP BY rule: every column in SELECT must either be listed in GROUP BY or be inside an aggregate. Each result row stands for a whole group, so a plain column needs one value per group."},
       "SQLite doesn’t check the rule. `SELECT crop, month, SUM(kg) FROM harvests GROUP BY crop` runs, and shows one month per crop, taken from a single row. It showed beans with 2026-06, although beans were also harvested in July. PostgreSQL refused the same query in our test: “column \"harvests.month\" must appear in the GROUP BY clause or be used in an aggregate function”. If SQLite lets you break the rule, treat it as a mistake in your query.",
-      {ex:"Question: how many plots, and how much area, does each bed have?\n\nSELECT bed, COUNT(*) AS plots, SUM(size_m2) AS area\nFROM plots\nGROUP BY bed;\n\nbed    plots  area\nEast   1      10\nNorth  2      10\nSouth  2      13", mono:true, label:"Worked example"},
+      {ex:"Question: how many plots, and how much area, does each bed have?\n\nSELECT bed, COUNT(*) AS plots, SUM(size_m2) AS area\nFROM plots\nGROUP BY bed;\n\nbed    plots  area\nEast   1      10\nNorth  2      10\nSouth  2      13", mono:true, label:"Example"},
       "Read it group by group. The North bed holds plots 1 and 2 (6 + 4 = 10 m²). The South bed holds plots 3 and 4 (8 + 5 = 13 m²). The East bed has only plot 5 (10 m²). North and East have the same area but different numbers of plots. One query gives two summaries, and each row of the result stands for a whole bed.",
       "You can group by more than one column. `GROUP BY crop, month` gives one row for each crop in each month: 8 rows on the garden data, such as beans 2026-06 with 3.5 kg.",
       {h:"Your turn 2"},
@@ -1374,7 +1374,7 @@ ICA.addUnit({
       "**Several sort keys:** `ORDER BY crop, kg DESC` sorts by crop, then by weight within each crop. Add a tie-breaker before LIMIT if ties are possible: which tied row makes the cut is otherwise undefined.",
       "**Paging:** `LIMIT 10 OFFSET 20` gives rows 21–30.",
       "**Quotes.** Single quotes for text (`'beans'`); an apostrophe inside text is doubled (`'O''Neill'`). Curly quotes from word processors or phone keyboards aren’t quotes to SQL, so retype them. Double quotes are for names in standard SQL, even though SQLite also accepts them around text.",
-      "**Worked example.** “Tomato harvests of at least 5 kg, newest first”: `SELECT kg, month FROM harvests WHERE crop = 'tomatoes' AND kg >= 5 ORDER BY month DESC;` gives 8 kg in 2026-08, then 5.5 kg in 2026-07."
+      "**Example.** “Tomato harvests of at least 5 kg, newest first”: `SELECT kg, month FROM harvests WHERE crop = 'tomatoes' AND kg >= 5 ORDER BY month DESC;` gives 8 kg in 2026-08, then 5.5 kg in 2026-07."
      ],
      pro:[
       "**NULL in filters.** Comparisons with NULL give NULL, and WHERE keeps only true rows. So `plot_id != 3` and `plot_id NOT IN (1, 2)` both drop rows whose plot_id is NULL. Add `OR plot_id IS NULL` when those rows belong in the answer.",
@@ -1402,7 +1402,7 @@ ICA.addUnit({
       "**NULL rules.** Any comparison with NULL is NULL (unknown), and `NULL + 1` is NULL. `COUNT(*)` counts rows; `COUNT(col)` counts non-NULL values; `COUNT(DISTINCT col)` counts different non-NULL values. AVG divides by the number of non-NULL values: the average of 4, 6 and NULL is 5.",
       "**Empty input.** `SUM` over no rows is NULL; SQLite’s extra `TOTAL()` gives 0. `COALESCE(x, fallback)` replaces NULL for display.",
       "**Rounding:** `ROUND(AVG(kg), 2)` gives 2 decimal places; round only for display, not before further calculation.",
-      "**Worked example.** “Months with more than two harvests”: `SELECT month, COUNT(*) FROM harvests GROUP BY month HAVING COUNT(*) > 2;` returns 2026-06 and 2026-07 (3 each). Grouping by two columns (`GROUP BY crop, month`) gives one row per combination.",
+      "**Example.** “Months with more than two harvests”: `SELECT month, COUNT(*) FROM harvests GROUP BY month HAVING COUNT(*) > 2;` returns 2026-06 and 2026-07 (3 each). Grouping by two columns (`GROUP BY crop, month`) gives one row per combination.",
       "**Missing-value codes.** Only real NULLs follow these rules. `-999` or `'NA'` are ordinary values to SQL and will be counted or averaged."
      ],
      pro:[

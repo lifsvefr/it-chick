@@ -162,7 +162,7 @@ ICA.addUnit({
             "How fast does the spread shrink? For the mean of n independent values from a population with SD σ, the SD of the sampling distribution is:",
             {
               ex: "SD of the sample mean = σ ÷ √n\n\nDie, n = 10:  1.708 ÷ √10 = 1.708 ÷ 3.162 = 0.540\nYour simulation gave 0.547.",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "Unit 6, Lesson 13 met this rule as the SD of an average. When the average is used to estimate a population mean, its SD gets its own name: the [[standard-error|standard error]] (SE). It measures how far a sample mean typically falls from the population mean.",
@@ -539,13 +539,13 @@ ICA.addUnit({
             "The same theorem covers proportions, because a proportion is the mean of 0s and 1s (1 = “yes”, 0 = “no”). For a population proportion p and samples of n, Unit 6, Lesson 9 gave the SD of the share of successes. Here it is the standard error of a sample proportion:",
             {
               ex: "SE of a proportion = √(p × (1 − p) ÷ n)\n\nFair coin, p = 0.5, n = 100 flips:\n  √(0.5 × 0.5 ÷ 100) = √0.0025 = 0.05\n\nSo the share of heads in 100 flips is usually\nwithin 2 × 0.05 = 0.10 of 0.5: from 40% to 60%.",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "The bell shape needs enough “yes” **and** enough “no” answers. The usual check is the **success–failure condition** from Unit 6, Lesson 13: n × p ≥ 10 and n × (1 − p) ≥ 10. For the coin, 100 × 0.5 = 50 and 100 × 0.5 = 50: both well above 10.",
             {
               ex: "A rare answer: p = 0.02, n = 200\n  n × p = 200 × 0.02 = 4      (below 10)\n\nThe condition fails. With only about 4 “yes”\nanswers expected, the sampling distribution\nof the share is skewed, not a bell.",
-              label: "Worked example: when it fails",
+              label: "Example: when it fails",
               mono: true
             },
             {
@@ -876,7 +876,7 @@ ICA.addUnit({
             "Lesson 1 used σ, the population SD, because we had built the population. In practice you replace it with **s**, the SD of your sample, and estimate the [[standard-error|standard error]] of the mean as **s ÷ √n**.",
             {
               ex: "Lucía checks a bakery’s 500 g loaves. She weighs 12 loaves picked at random from the day’s batch (invented data):\n497 489 502 494 486 499 505 492 496 488 501 497\n\nMean        x̄ = 495.5 g\nSample SD   s = 5.90 g\nSE          s ÷ √n = 5.90 ÷ √12 = 5.90 ÷ 3.464 = 1.70 g",
-              label: "Worked example (invented data)",
+              label: "Example (invented data)",
               mono: true
             },
             "The two spreads answer different questions. Mixing them up is one of the most common errors in reports and charts:",
@@ -1000,7 +1000,7 @@ ICA.addUnit({
           body: [
             {
               ex: "Lucía’s loaves: n = 12, so df = 11 and t* = 2.201\n\nMargin  = t* × SE = 2.201 × 1.703 = 3.75 g\n95% CI  = 495.5 ± 3.75\n        = 491.75 g to 499.25 g",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "Reading it: the batch’s true mean weight is plausibly anywhere from about 491.8 g to 499.2 g. Every value in that range is below 500 g. That hints that the batch is running light. (Lesson 7 turns that hint into a test.)",
@@ -1365,7 +1365,7 @@ ICA.addUnit({
             "For a percentage, the standard error comes from Lesson 2: √(p̂ × (1 − p̂) ÷ n). Here p̂ (“p-hat”) is the proportion in the sample, used in place of the unknown p. The large-sample 95% interval is p̂ ± 1.96 × SE.",
             {
               ex: "A random sample of 400 residents: 240 (60%) support a new bike lane.\n\nSE      = √(0.60 × 0.40 ÷ 400) = 0.0245\nMargin  = 1.96 × 0.0245 = 0.048, that is 4.8 points\n95% CI  = 55.2% to 64.8%",
-              label: "Worked example (invented)",
+              label: "Example (invented)",
               mono: true
             },
             "That ± 4.8 points is exactly the [[margin-of-error|margin of error]] that polls report ({{survey-sampling}}). It needs a random sample and the success–failure condition from Lesson 2: at least 10 “yes” and 10 “no” answers. For small samples, or percentages near 0% or 100%, better methods exist. The **Wilson** interval is a common one; here it gives 55.1% to 64.7%, almost the same.",
@@ -1614,7 +1614,7 @@ ICA.addUnit({
             "Amara’s team writes a new onboarding guide for a booking system. Does it help? 24 volunteers are randomly assigned, 12 to the old guide and 12 to the new one. Each is timed doing the same task (invented data):",
             {
               ex: "Old guide: 18 22 15 25 20 17 24 19 28 16 21 23\n           mean 20.67 min, SD 3.92\nNew guide: 17 14 19 15 18 22 13 16 19 21 15 17\n           mean 17.17 min, SD 2.76\n\nDifference in means (old − new): 3.50 minutes",
-              label: "Worked example (invented data)",
+              label: "Example (invented data)",
               mono: true
             },
             "The new group was faster on average. But even with two identical guides, two random groups of 12 would differ a little. Is a gap of 3.5 minutes bigger than that chance wobble? A test answers with three steps:",
@@ -1919,7 +1919,7 @@ ICA.addUnit({
             "Each group’s mean has its own standard error, s ÷ √n (Lesson 3). For a difference between two independent groups, the squared SEs add up. Then the [[t-test|t statistic]] divides the difference by the SE of the difference:",
             {
               ex: "SE of the difference = √(s₁²/n₁ + s₂²/n₂)\n                     = √(3.92²/12 + 2.76²/12)\n                     = √(1.278 + 0.634) = 1.383\n\nt = (3.50 − 0) ÷ 1.383 = 2.53",
-              label: "Worked example: Amara’s guides",
+              label: "Example: Amara’s guides",
               mono: true
             },
             {
@@ -1983,7 +1983,7 @@ ICA.addUnit({
             "The confidence interval for the difference uses the same SE, with t* for 19.76 df:",
             {
               ex: "t* = T.INV.2T(0.05, 19.76) = 2.088\nMargin = 2.088 × 1.383 = 2.89\n95% CI = 3.50 ± 2.89 = 0.61 to 6.39 minutes",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             {
@@ -2000,7 +2000,7 @@ ICA.addUnit({
               label: "Expected result",
               mono: true
             },
-            "Then work out 3.5 − E6 and 3.5 + E6 yourself: 0.61 and 6.39, the interval in the worked example.",
+            "Then work out 3.5 − E6 and 3.5 + E6 yourself: 0.61 and 6.39, the interval in the example.",
             {
               warn: "Software defaults differ. R’s `t.test()` runs Welch unless you add `var.equal = TRUE`. Python’s `scipy.stats.ttest_ind` runs the pooled version unless you add `equal_var=False`. Spreadsheets make you choose a type. Always say which test you ran."
             }
@@ -2229,7 +2229,7 @@ ICA.addUnit({
             "Lucía’s loaves (Lesson 3) should average 500 g. H₀: the batch’s true mean is 500 g. H₁: it isn’t. The t statistic has the same shape as before: (estimate − what H₀ says) ÷ standard error.",
             {
               ex: "t = (495.5 − 500) ÷ 1.703 = −2.64, df = 11, p = 0.023\n\nCompare Lesson 4: the 95% CI (491.8 to 499.2) excludes 500,\nbut the 99% CI (490.2 to 500.8) includes it.\nSo p must lie between 0.01 and 0.05. It does: 0.023.",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             {
@@ -2267,7 +2267,7 @@ ICA.addUnit({
             },
             {
               ex: "Before: 38 45 52 41 60 47 55 43\nAfter:  41 47 55 40 64 50 57 47\nChange:  3  2  3 −1  4  3  2  4   mean 2.5, SD 1.60\n\nPaired:  t = 2.5 ÷ (1.60 ÷ √8) = 4.41, df = 7, p = 0.003\n         95% CI for the mean change: 1.2 to 3.8 words per minute\nWrongly treated as two independent groups: p = 0.53",
-              label: "Worked example (invented data)",
+              label: "Example (invented data)",
               mono: true
             },
             "Why such a big difference? People differ from each other by more than 20 words per minute (38 to 60 before), but each person changed by only a few. Pairing removes the person-to-person differences and tests the changes directly: it is a one-sample t-test on the changes, with H₀ “the mean change is 0”. Ignoring the pairing buries a clear improvement in noise.",
@@ -2603,7 +2603,7 @@ ICA.addUnit({
             "H₀ says the two variables are **independent**: every age group has the same mix of preferences. (This is the same idea as [[independent-events|independent events]] in Unit 6, Lesson 5.) If so, each group should mirror the overall mix. That gives each cell an [[expected-count|expected count]]:",
             {
               ex: "Expected count = row total × column total ÷ grand total\n\nUnder 40, phone: 160 × 60 ÷ 300 = 32\n\n                 Email   Phone   Text\nUnder 40         58.67   32.00   69.33\n40 and over      51.33   28.00   60.67",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "Expected counts needn’t be whole numbers: they are averages over imagined repeat samples. Each row and column of expected counts adds up to the same total as the observed table."
@@ -2644,7 +2644,7 @@ ICA.addUnit({
             "The [[chi-square|chi-square statistic]] (χ², said “kai-square”) adds up how far each observed count O is from its expected count E, relative to E. Here are all six cells:",
             {
               ex: "          O   E      (O−E)²÷E\nUnder 40\n  email   64  58.67  0.485\n  phone   22  32.00  3.125\n  text    74  69.33  0.314\n40 and over\n  email   46  51.33  0.554\n  phone   38  28.00  3.571\n  text    56  60.67  0.359\n\nχ² = Σ (O − E)² ÷ E\n   = 0.485 + 3.125 + 0.314\n     + 0.554 + 3.571 + 0.359\n   = 8.41\n\ndf = (rows − 1) × (columns − 1)\n   = 1 × 2 = 2",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             {
@@ -2669,7 +2669,7 @@ ICA.addUnit({
               label: "Type these",
               mono: true
             },
-            "Then type `=SUM(A8:C9)` in D8. Compare each cell with the worked example on the card before.",
+            "Then type `=SUM(A8:C9)` in D8. Compare each cell with the example on the card before.",
             {
               ex: "A8:  0.484848…\nB8:  3.125\nC8:  0.314102…\nA9:  0.554112…\nB9:  3.571428…\nC9:  0.358974…\nD8:  8.408466…",
               label: "Expected result",
@@ -2987,7 +2987,7 @@ ICA.addUnit({
             },
             {
               ex: "x̄ = 3.5, ȳ = 62.17, sx = 1.871, sy = 8.305, r = 0.946\n\nSlope      b = r × sy ÷ sx = 0.946 × 8.305 ÷ 1.871 = 4.20\nIntercept  a = ȳ − b × x̄ = 62.17 − 4.20 × 3.5 = 47.47",
-              label: "Worked example (invented data)",
+              label: "Example (invented data)",
               mono: true
             },
             "sx and sy are the SDs of hours and scores. The line always passes through the point of means (3.5, 62.17).",
@@ -3074,7 +3074,7 @@ ICA.addUnit({
             "[[r-squared|R²]], the **coefficient of determination**, compares the scatter around the line with the scatter around the mean:",
             {
               ex: "Total variation:       Σ (y − ȳ)² = 344.83\nLeft after the line:   Σ residual² = 36.13\n\nR² = 1 − 36.13 ÷ 344.83 = 0.895\n(and r² = 0.946² = 0.895: the same thing for a straight line)",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "OpenStax’s reading: about 89.5% of the variation in scores *in these data* is accounted for by the straight-line relationship with hours. Three cautions:",
@@ -3097,7 +3097,7 @@ ICA.addUnit({
             "With only six learners, a slope could arise by chance. The test of H₀ “the true slope is 0” uses the same idea as Lessons 6 and 7: t = estimate ÷ its standard error. Software calculates the standard error of the slope from the residuals; here it is 0.718.",
             {
               ex: "Slope 4.20, standard error 0.718\nt = 4.20 ÷ 0.718 = 5.85, df = n − 2 = 4, p = 0.004\n95% CI for the slope: 2.2 to 6.2 points per hour",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "The df is n − 2 because the line used up two numbers, a and b. This p-value is the same as for testing whether r differs from 0 (OpenStax, Section 12.4): for one predictor they are one test. The wide interval is the honest summary: with six points, “somewhere between 2 and 6 points per hour” is as precise as the data allow. The test also assumes residuals that are independent and roughly normal with similar spread, which six points can barely check.",
@@ -3794,7 +3794,7 @@ ICA.addUnit({
           body: [
             "The simplest fix is the [[bonferroni-correction|Bonferroni correction]]: with m tests, call a result significant only if p < α ÷ m. For 20 tests: 0.05 ÷ 20 = 0.0025. That keeps the FWER at or below 5%, whatever the relationship between the tests.",
             "**Holm’s method** (step by step) is a little less strict, and also keeps the FWER at or below 5%. Sort the p-values from smallest to largest. Compare the smallest with 0.05 ÷ m, the next with 0.05 ÷ (m − 1), then 0.05 ÷ (m − 2), and so on. Stop at the first p-value that fails: it and every larger one are not significant.",
-            "Worked example (invented): Hana’s team tests a new reading program on 10 outcomes, decided in advance. Their p-values, smallest first:",
+            "Example (invented): Hana’s team tests a new reading program on 10 outcomes, decided in advance. Their p-values, smallest first:",
             {
               ex: "Bonferroni: is p below 0.005?\nHolm: is p below its limit,\n0.05 ÷ (11 − rank)?\n\nRank  p      Bonf.  Holm\n1     0.001  yes    0.0050 yes\n2     0.004  yes    0.0056 yes\n3     0.006  no     0.0063 yes\n4     0.019  no     0.0071 stop\n5     0.031  no     no\n6     0.044  no     no\n7–10  0.09   no     no\n      to 0.78",
               label: "Hana’s 10 p-values",
@@ -3845,7 +3845,7 @@ ICA.addUnit({
             },
             {
               ex: "m = 10, so the BH limits are rank × 0.005:\n\nRank  p      Limit\n1     0.001  0.005  ✓\n2     0.004  0.010  ✓\n3     0.006  0.015  ✓\n4     0.019  0.020  ✓   ← largest rank that passes\n5     0.031  0.025  ✗\n6     0.044  0.030  ✗\n\nBH: ranks 1 to 4 are significant: 4 results.",
-              label: "Worked example",
+              label: "Example",
               mono: true
             },
             "BH is proved to work for independent tests and for some kinds of positively related tests (Benjamini and Yekutieli, 2001).",

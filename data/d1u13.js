@@ -246,14 +246,14 @@ ICA.addUnit({
     ]},
     {h:"Easing in numbers", body:[
       "In an animation app, you choose easing from a menu. When you plan motion as keyframes, you choose it with numbers.",
-      {ex:"A card slides 300 px to the right in 6 frames.\nLinear: 0, 60, 120, 180, 240, 300. Every gap is 60 px.\nEase-out: 0, 146, 235, 281, 298, 300. Gaps: 146, 89, 46, 17, 2. Fast first, then settling.\nEase-in is the ease-out gaps in reverse order: 2, 17, 46, 89, 146.", label:"Worked example: spacing a 300 px move"},
+      {ex:"A card slides 300 px to the right in 6 frames.\nLinear: 0, 60, 120, 180, 240, 300. Every gap is 60 px.\nEase-out: 0, 146, 235, 281, 298, 300. Gaps: 146, 89, 46, 17, 2. Fast first, then settling.\nEase-in is the ease-out gaps in reverse order: 2, 17, 46, 89, 146.", label:"Example: spacing a 300 px move"},
       "Notice that every version ends at 300 px, and every version has the same number of frames, so the same duration. Only the spacing changes, and the spacing changes the feeling."
     ]},
     {h:"Draw a spacing chart", body:[
       {h:"Your turn 1"},
       "On paper, draw a line 15 cm long and mark 0 at the left and 300 at the right (1 cm = 20 px).",
       {ol:[
-        "Mark the six **ease-out** positions from the worked example with dots: 0, 146, 235, 281, 298, 300.",
+        "Mark the six **ease-out** positions from the example with dots: 0, 146, 235, 281, 298, 300.",
         "Under it, draw a second line. Now plan a card **leaving** the screen with **ease-in**. Use the ease-in gaps (2, 17, 46, 89, 146) and add them up to find the six positions.",
         "Under each line, write which kind of movement it suits: entering or leaving."
       ]},
@@ -509,7 +509,7 @@ ICA.addUnit({
       "Moving text is harder: the eye has to find each word first. Many viewers read in a second language, or more slowly for other reasons. So this course uses a cautious rule of thumb for the **[[text-hold|hold time]]**, the time a line stays still and fully visible:",
       {key:"Hold time ≈ number of words ÷ 3, plus 1 second."},
       "Count every word that is on the screen during the beat, including words that stay from the beat before: people often read the whole frame again. Then round up to the next half second.",
-      {ex:"“Repair Café is back” has 4 words.\n4 ÷ 3 = about 1.3 seconds, plus 1 second = about 2.3 seconds. Round to 2.5 seconds.\n\n“Bring something broken. Leave with it fixed.” has 7 words.\n7 ÷ 3 = about 2.3 seconds, plus 1 second = about 3.3 seconds. Round to 3.5 seconds.", label:"Worked example: hold times"},
+      {ex:"“Repair Café is back” has 4 words.\n4 ÷ 3 = about 1.3 seconds, plus 1 second = about 2.3 seconds. Round to 2.5 seconds.\n\n“Bring something broken. Leave with it fixed.” has 7 words.\n7 ÷ 3 = about 2.3 seconds, plus 1 second = about 3.3 seconds. Round to 3.5 seconds.", label:"Example: hold times"},
       "The rule is a starting point, not a law. Test with a real person: if they say “wait, what did that say?”, the hold is too short."
     ]},
     {h:"Beats: one idea per moment", body:[
@@ -1039,7 +1039,7 @@ ICA.addUnit({
     {h:"Check the shape first", body:[
       "Each platform asks for its own shape, and the rules change. Check the help pages when you make a thumbnail. For example, YouTube’s help page, checked in December 2026, asks for **16:9** thumbnails for ordinary videos and **9:16** for Shorts, as JPG or PNG images. Podcast apps usually ask for a square.",
       "The Design Lab’s **Slide or thumbnail 16:9 (1920 × 1080)** format has the shape YouTube asks for. You design it large, but people see it small, so work out how big your words will really look:",
-      {ex:"Suppose a phone list shows your 1920 px wide thumbnail at 160 px wide.\n1920 ÷ 160 = 12, so everything looks 12 times smaller.\nA heading of 150 px looks about 150 ÷ 12 ≈ 12.5 px tall: the size of small body text.\nA heading of 240 px looks about 20 px tall, which reads easily.", label:"Worked example: how big the words really look"}
+      {ex:"Suppose a phone list shows your 1920 px wide thumbnail at 160 px wide.\n1920 ÷ 160 = 12, so everything looks 12 times smaller.\nA heading of 150 px looks about 150 ÷ 12 ≈ 12.5 px tall: the size of small body text.\nA heading of 240 px looks about 20 px tall, which reads easily.", label:"Example: how big the words really look"}
     ]},
     {h:"Honest thumbnails", body:[
       "Thumbnails decide whether people click, so they invite tricks. A thumbnail that promises more than the content gives is **[[clickbait]]**. It may win one click, then lose people’s trust.",

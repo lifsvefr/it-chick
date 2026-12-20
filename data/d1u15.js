@@ -256,7 +256,7 @@ ICA.addUnit({
         {warn:"Always label a concept project as a concept, for example “Concept project: identity for an invented bookstore.” Never present an invented client as a real one, and never use a real company’s name and logo as if they hired you. That would mislead people, and it can break trademark law (Unit 10)."},
         "Also avoid [[spec-work|spec work]]: designing for free for a real business in the hope of being paid later. Unit 14 explained why. A concept project for an invented business, or real work you agree on in writing, is better."
       ]},
-      {h:"Worked example: Amara’s inventory", body:[
+      {h:"Example: Amara’s inventory", body:[
         "Amara writes down every design need she can think of from the last few months. Then she marks each one: **P** for poster or print, **I** for identity, **S** for screen or social.",
         {ex:"Choir concert in December: poster (P), real, the choir asked me\nMy cousin’s plant stall at the market: name and sign (I), real\nThe choir’s posts for the concert: three posts (S), real\nA menu for my own birthday dinner (P), real but private\nThe city’s recycling app: redesign the sorting screen (S), concept\nAn identity for an invented tea shop (I), concept",
           label:"Amara’s project inventory"},

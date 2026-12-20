@@ -32,7 +32,7 @@ ICA.addUnit({
       "Every lesson follows the same pattern:",
       {list:[
         "**Guess first**: a quick question before the lesson, so you can see what you already think.",
-        "**The idea**, with a worked example: a short scene, a transcript or a before-and-after script.",
+        "**The idea**, with an example: a short scene, a transcript or a before-and-after script.",
         "**Three “Your turn” tasks.** At least one is spoken and recorded. The answers or a model come at the start of the next part, so you can try first.",
         "**Practice questions**, then **Apply**: one real task to do in your own life this week."
       ]},
@@ -119,7 +119,7 @@ ICA.addUnit({
         "**Use words your listener knows.** Explain an abbreviation the first time, or don’t use it.",
         "**Ask for feedback**: “Can you tell me back the time, so I know it came through?”"
       ]},
-      {ex:"Before: “OK, so, just a quick thing, there’s been a small change about tomorrow, the clean-up, we were going to start at nine but now it’s, well, the park people said ten-thirty, at the east entrance instead.”\n\nAfter: “Excuse me, everyone. One change for tomorrow’s clean-up. We now start at **ten-thirty**, at the **east entrance**. That’s ten-thirty, east entrance. Any questions?”", label:"Worked example: the same announcement in a noisy room"},
+      {ex:"Before: “OK, so, just a quick thing, there’s been a small change about tomorrow, the clean-up, we were going to start at nine but now it’s, well, the park people said ten-thirty, at the east entrance instead.”\n\nAfter: “Excuse me, everyone. One change for tomorrow’s clean-up. We now start at **ten-thirty**, at the **east entrance**. That’s ten-thirty, east entrance. Any questions?”", label:"Example: the same announcement in a noisy room"},
       "The second version is shorter, puts the change first, repeats the two details and invites questions."
     ]},
     {h:"Your turn 3: an announcement in a noisy room", body:[
@@ -226,7 +226,7 @@ ICA.addUnit({
         "**Different backgrounds**: “a casual dinner” means jeans in one family and a jacket in another.",
         "**Unspoken assumptions**: “Book the room” means “and order coffee too” to one person, and only “book the room” to another."
       ]},
-      {ex:"Priya (team lead): “Tomás, can you update the client list soon?”\nTomás: “Sure.”\n\n(Priya means before tomorrow’s 9 a.m. meeting. Tomás plans to do it on Friday. On Thursday morning, Priya opens an old list in front of the client.)\n\nThe same talk, with one check:\nPriya: “Tomás, can you update the client list before tomorrow’s 9 a.m. meeting?”\nTomás: “Before nine tomorrow. Do you want the new phone numbers too?”\nPriya: “Yes, please.”", label:"Worked example: “soon”"},
+      {ex:"Priya (team lead): “Tomás, can you update the client list soon?”\nTomás: “Sure.”\n\n(Priya means before tomorrow’s 9 a.m. meeting. Tomás plans to do it on Friday. On Thursday morning, Priya opens an old list in front of the client.)\n\nThe same talk, with one check:\nPriya: “Tomás, can you update the client list before tomorrow’s 9 a.m. meeting?”\nTomás: “Before nine tomorrow. Do you want the new phone numbers too?”\nPriya: “Yes, please.”", label:"Example: “soon”"},
       "The second version adds a clear time, and Tomás says it back. His question also brings out an assumption that neither had spoken aloud."
     ]},
     {h:"Perception and metaperception", body:[
@@ -321,7 +321,7 @@ ICA.addUnit({
       {t:"It is shorter, so the listener remembers it better", why:"A paraphrase can be longer or shorter. Its value is that it shows understanding."},
       {t:"It sounds more formal", why:"Paraphrases are often informal. Formality isn’t the point."},
       {t:"It removes all noise", why:"No technique removes all noise. A paraphrase helps you find where meaning went wrong."}]},
-    {id:"a1u1-l2-x8", after:8, type:"order", q:"Put these lines in the order of the improved conversation from the worked example.", items:[
+    {id:"a1u1-l2-x8", after:8, type:"order", q:"Put these lines in the order of the improved conversation from the example.", items:[
       {t:"Priya asks for the client list before tomorrow’s 9 a.m. meeting.", why:"The request comes first, now with an exact time."},
       {t:"Tomás says back the deadline: “Before nine tomorrow.”", why:"He paraphrases the key detail, which confirms shared meaning."},
       {t:"Tomás asks if she wants the new phone numbers too.", why:"His question brings out an assumption that neither had spoken."},
@@ -361,7 +361,7 @@ ICA.addUnit({
     ]},
     {h:"One news item, three purposes", body:[
       "Here is the same news, the office move, told with three different purposes. Notice what changes.",
-      {ex:"**To inform:** “From March 3 we’ll work at 40 Harbor Road, second floor. The move happens over the weekend of March 1. You’ll get a new key card on Friday. Please pack your desk by Thursday evening.”\n\n**To persuade:** “I’d like us to use the move to try shared desks. We’d save the cost of one floor, and the survey showed most of us are in the office only three days a week. Let’s try it for two months and then decide.”\n\n**To connect:** “This building has been home for eleven years. Some of you started your careers here. Before we pack, let’s take a moment to thank Oluwaseun, who organized every single detail of this move.”", label:"Worked example: the office move"},
+      {ex:"**To inform:** “From March 3 we’ll work at 40 Harbor Road, second floor. The move happens over the weekend of March 1. You’ll get a new key card on Friday. Please pack your desk by Thursday evening.”\n\n**To persuade:** “I’d like us to use the move to try shared desks. We’d save the cost of one floor, and the survey showed most of us are in the office only three days a week. Let’s try it for two months and then decide.”\n\n**To connect:** “This building has been home for eleven years. Some of you started your careers here. Before we pack, let’s take a moment to thank Oluwaseun, who organized every single detail of this move.”", label:"Example: the office move"},
       "The facts barely change. What changes is **what the speaker wants from the listeners**: understanding, agreement or a feeling. That choice decides what to include, what to leave out and how to end."
     ]},
     {h:"General and specific purpose", body:[
@@ -490,7 +490,7 @@ ICA.addUnit({
       {lead:"A letter needs an address. So does a message. If you don’t know who it is for, it is hard to make it land."},
       "[[audience-analysis|Audience analysis]] means thinking about your listeners before and while you speak. Public speakers do it on purpose. Most of us also do it without thinking: you speak one way to a child and another way to your boss.",
       "The goal is not to tell people what they want to hear. It is to tell them the truth in a way **they** can take in. That is a form of respect.",
-      {ex:"Fatima, a bus driver, explains a delay three times on one morning.\n\nTo passengers over the speaker: “Sorry, everyone. There’s a road closure ahead, so we’ll take a detour. We’ll be about ten minutes late. Your stops stay the same.”\n\nTo her supervisor by radio: “Route 12, Main Street closed at Fifth. Taking Elm. Estimated ten minutes behind.”\n\nTo a worried child at the front: “The road is closed for a little while, so we’re going a different way. You’ll still get to school, just a bit later.”", label:"Worked example: one delay, three audiences"},
+      {ex:"Fatima, a bus driver, explains a delay three times on one morning.\n\nTo passengers over the speaker: “Sorry, everyone. There’s a road closure ahead, so we’ll take a detour. We’ll be about ten minutes late. Your stops stay the same.”\n\nTo her supervisor by radio: “Route 12, Main Street closed at Fifth. Taking Elm. Estimated ten minutes behind.”\n\nTo a worried child at the front: “The road is closed for a little while, so we’re going a different way. You’ll still get to school, just a bit later.”", label:"Example: one delay, three audiences"},
       "The fact is the same each time: a road closure and a ten-minute delay. The words, the detail and the tone change to fit the listener."
     ]},
     {h:"Four questions to ask", body:[
@@ -672,7 +672,7 @@ ICA.addUnit({
     ]},
     {h:"A voice message that works", body:[
       "Voice messages are lean and one-way: the listener can’t stop you to ask “Sorry, which day?”. So they need a clear shape. A simple pattern is **who, why, detail, action, repeat**:",
-      {ex:"Before: “Hey, it’s me, um, so, I was thinking about the thing on the weekend, and, well, I don’t know if you got my text, but anyway, Kenji said maybe we could, like, change it, so… call me?”\n\nAfter: “Hi Amara, it’s Rafael. I’m calling about Saturday’s picnic. We’re moving it to Sunday, same time, eleven o’clock, because of the rain forecast. Can you text me by Friday to say if Sunday works? Again: Sunday at eleven. Thanks!”", label:"Worked example: before and after"},
+      {ex:"Before: “Hey, it’s me, um, so, I was thinking about the thing on the weekend, and, well, I don’t know if you got my text, but anyway, Kenji said maybe we could, like, change it, so… call me?”\n\nAfter: “Hi Amara, it’s Rafael. I’m calling about Saturday’s picnic. We’re moving it to Sunday, same time, eleven o’clock, because of the rain forecast. Can you text me by Friday to say if Sunday works? Again: Sunday at eleven. Thanks!”", label:"Example: before and after"},
       "The “after” version tells Amara who is calling and why in the first two sentences. It gives the detail once, asks for one action with a deadline and repeats the key detail at the end.",
       {h:"Your turn 2"},
       "Rewrite this voice message in your notes, using who, why, detail, action, repeat. Invent any missing details.",
@@ -805,7 +805,7 @@ ICA.addUnit({
     ]},
     {h:"Too formal is a mistake too", body:[
       "Many learners of English worry about being too casual. Being **too formal** can also cause problems. It can sound cold, distant or even sarcastic.",
-      {ex:"Mariam texts her close friend Thabo after his job interview:\n\nToo formal: “Dear Thabo, I hope this message finds you well. I would be most interested to learn the outcome of your interview.”\n\nBetter: “Hey! How did the interview go? Tell me everything!”\n\nThabo writes to the hiring manager the next day:\n\nToo casual: “Hey, thx for today, it was awesome, lmk!!”\n\nBetter: “Dear Ms. Lin, thank you for meeting me today. I enjoyed learning about the role and look forward to hearing from you.”", label:"Worked example: wrong register both ways"},
+      {ex:"Mariam texts her close friend Thabo after his job interview:\n\nToo formal: “Dear Thabo, I hope this message finds you well. I would be most interested to learn the outcome of your interview.”\n\nBetter: “Hey! How did the interview go? Tell me everything!”\n\nThabo writes to the hiring manager the next day:\n\nToo casual: “Hey, thx for today, it was awesome, lmk!!”\n\nBetter: “Dear Ms. Lin, thank you for meeting me today. I enjoyed learning about the role and look forward to hearing from you.”", label:"Example: wrong register both ways"},
     ]},
     {h:"Your turn 2: fix the register", body:[
       "Rewrite each message in your notes in a register that fits.",
@@ -921,7 +921,7 @@ ICA.addUnit({
         "**Body:** face, eyes, gestures, posture, distance and touch."
       ]},
       "[[nonverbal-communication|Nonverbal communication]] usually means everything except the words, so it includes voice. In this lesson we treat voice separately, because the Speaking Lab records sound only, and because you can practice it on any phone.",
-      {ex:"Sofia’s colleague asks, “How was the meeting with the new client?” She answers, “Fine.”\n\nSaid quickly, with a rising tone and a smile, it means the meeting went well.\nSaid slowly, flat and low, after a pause and while looking away, it means the meeting didn’t go well.\nSaid with a laugh and an eye roll, it means something funny or strange happened.", label:"Worked example: one word, three messages"},
+      {ex:"Sofia’s colleague asks, “How was the meeting with the new client?” She answers, “Fine.”\n\nSaid quickly, with a rising tone and a smile, it means the meeting went well.\nSaid slowly, flat and low, after a pause and while looking away, it means the meeting didn’t go well.\nSaid with a laugh and an eye roll, it means something funny or strange happened.", label:"Example: one word, three messages"},
       "The words are identical. The voice and body change the meaning completely."
     ]},
     {h:"The 7–38–55 myth", body:[
@@ -1084,7 +1084,7 @@ ICA.addUnit({
       ]},
     ]},
     {h:"One team, four habits", body:[
-      {ex:"Chidi (in Lagos), Camila (in São Paulo), Ji-woo (in Seoul) and Ethan (in Toronto) start a project on video. In the first meeting, Ethan asks, “Any concerns?” and hears silence, so he moves on. Later he learns that Ji-woo had a serious concern about the timeline, and Camila had several ideas. Ji-woo prefers to raise problems one to one. Camila was waiting for a pause that never came.\n\nIn the second meeting, Ethan tries three changes. He sends the agenda a day early. He asks each person by name for one risk. And he adds, “You can also message me after the call.” This time all the concerns come out.", label:"Worked example: one team, four habits"},
+      {ex:"Chidi (in Lagos), Camila (in São Paulo), Ji-woo (in Seoul) and Ethan (in Toronto) start a project on video. In the first meeting, Ethan asks, “Any concerns?” and hears silence, so he moves on. Later he learns that Ji-woo had a serious concern about the timeline, and Camila had several ideas. Ji-woo prefers to raise problems one to one. Camila was waiting for a pause that never came.\n\nIn the second meeting, Ethan tries three changes. He sends the agenda a day early. He asks each person by name for one risk. And he adds, “You can also message me after the call.” This time all the concerns come out.", label:"Example: one team, four habits"},
       "Ethan didn’t need a theory about each country. He needed to notice that silence didn’t mean agreement, and to give more than one way to speak up."
     ]},
     {h:"Your turn 1: plain international English", body:[
@@ -1172,7 +1172,7 @@ ICA.addUnit({
       {t:"“Some teams I’ve worked with prefer to discuss problems one to one. I’ll ask what this team prefers.”", b:0, why:"It uses a pattern as a question to check."},
       {t:"“People from that country are rude.”", b:1, why:"It judges a whole group with a negative label."},
       {t:"“My habit of filling silences is cultural too.”", b:0, why:"It recognizes that your own norms are cultural, not neutral."}]},
-    {id:"a1u1-l8-x5", after:4, type:"mcq", q:"In the worked example, why did Ethan get more concerns in the second meeting?", options:[
+    {id:"a1u1-l8-x5", after:4, type:"mcq", q:"In the example, why did Ethan get more concerns in the second meeting?", options:[
       {t:"He offered several ways to speak up", ok:true, why:"Different people prefer different ways to raise concerns. He offered several."},
       {t:"He learned a theory about each person’s country", why:"He didn’t need country theories. He changed the meeting so more people could take part."},
       {t:"He spoke louder", why:"Volume wasn’t the issue. Silence didn’t mean agreement."},
@@ -1262,7 +1262,7 @@ ICA.addUnit({
         "**Own your part.** “I sent the text late, so the issue was delayed” is stronger than blaming. It also makes the fix easier.",
         "**Protect other people’s private information.** Don’t share someone’s health, money, family or personal details without their permission, even in a friendly story."
       ]},
-      {ex:"Without credit: “Seventy percent of our customers prefer evening deliveries.”\n\nWith credit: “According to our customer survey in October, which 300 people answered, about 70% prefer evening deliveries.”\n\nCrediting a colleague: “Farah suggested this in last week’s meeting, and I think it’s a strong idea.”", label:"Worked example: crediting sources out loud"},
+      {ex:"Without credit: “Seventy percent of our customers prefer evening deliveries.”\n\nWith credit: “According to our customer survey in October, which 300 people answered, about 70% prefer evening deliveries.”\n\nCrediting a colleague: “Farah suggested this in last week’s meeting, and I think it’s a strong idea.”", label:"Example: crediting sources out loud"},
       "An **oral citation** names the source in a way listeners can follow: who, what kind of source and when. It also makes you more believable.",
       {h:"Your turn 2"},
       "Rewrite each line in your notes so it credits the source out loud. Invent reasonable details.",

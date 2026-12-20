@@ -1,7 +1,7 @@
 /* Social Science Primers · Sociology Unit 3 · Inequality and difference (redone Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
   id:"e2u3", track:"e2", n:3, title:"Inequality and difference", icon:"⚖️",
-  blurb:"How societies decide who counts as deviant, how they rank people by wealth, class and country, and how race, ethnicity, gender and sexuality shape life chances. Twelve lessons, each built around one idea, with worked examples, practice in your notes app and the Formula Lab practice sheet, and theories presented with their critiques.",
+  blurb:"How societies decide who counts as deviant, how they rank people by wealth, class and country, and how race, ethnicity, gender and sexuality shape life chances. Twelve lessons, each built around one idea, with examples, practice in your notes app and the Formula Lab practice sheet, and theories presented with their critiques.",
   goals:[
     "Explain why deviance is socially defined, compare theories of rule-breaking, and read crime statistics critically",
     "Tell income from wealth, compare caste and class systems, and describe social mobility",
@@ -37,7 +37,7 @@ ICA.addUnit({
         "**The time.** Tattoos were once a mark of outsiders in many countries. Today many teachers and doctors have them.",
         "**The audience.** Swearing among close friends may be fine. The same words in a job interview are not."
       ]},
-      {ex:"Lucía makes a loud phone call three times in one day.\n\n• On a busy street: nobody reacts. Not deviant here.\n• In a library: people stare and someone says “shh”. Deviant here.\n• At a funeral: relatives look shocked. Strongly deviant here.\n\nThe act is the same. The norms of each place are different.", label:"Worked example: one act, three places"},
+      {ex:"Lucía makes a loud phone call three times in one day.\n\n• On a busy street: nobody reacts. Not deviant here.\n• In a library: people stare and someone says “shh”. Deviant here.\n• At a funeral: relatives look shocked. Strongly deviant here.\n\nThe act is the same. The norms of each place are different.", label:"Example: one act, three places"},
       "Deviant doesn’t mean bad. People who broke the norms of their time have sometimes changed society for the better. Women who first wore pants in public, for example, were seen as deviant.",
       {h:"Your turn 1"},
       "Open your notes app. For each act, write **deviant** or **not deviant** in that setting, and name the norm involved. The answers are at the start of the next part.",
@@ -70,7 +70,7 @@ ICA.addUnit({
         "Is there an official rule and an official body behind it? If yes, it is **formal**. If it comes from people in everyday life, it is **informal**."
       ]},
       {fig:'<svg viewBox="0 0 340 262"><text x="143" y="24" text-anchor="middle">Positive</text><text class="s" x="143" y="38" text-anchor="middle">(a reward)</text><text x="275" y="24" text-anchor="middle">Negative</text><text class="s" x="275" y="38" text-anchor="middle">(a punishment)</text><text x="40" y="100" text-anchor="middle">Formal</text><text class="s" x="40" y="116" text-anchor="middle">official</text><text x="40" y="206" text-anchor="middle">Informal</text><text class="s" x="40" y="222" text-anchor="middle">everyday</text><rect class="d-sage" x="82" y="48" width="122" height="100" rx="10" stroke-width="2"/><text class="s" x="143" y="84" text-anchor="middle">a prize</text><text class="s" x="143" y="102" text-anchor="middle">a promotion</text><text class="s" x="143" y="120" text-anchor="middle">a scholarship</text><rect class="d-rose" x="212" y="48" width="122" height="100" rx="10" stroke-width="2"/><text class="s" x="273" y="84" text-anchor="middle">a fine</text><text class="s" x="273" y="102" text-anchor="middle">a ban</text><text class="s" x="273" y="120" text-anchor="middle">a written warning</text><rect class="d-lup" x="82" y="156" width="122" height="100" rx="10" stroke-width="2"/><text class="s" x="143" y="192" text-anchor="middle">a smile</text><text class="s" x="143" y="210" text-anchor="middle">thanks</text><text class="s" x="143" y="228" text-anchor="middle">applause</text><rect class="d-gold" x="212" y="156" width="122" height="100" rx="10" stroke-width="2"/><text class="s" x="273" y="192" text-anchor="middle">a frown</text><text class="s" x="273" y="210" text-anchor="middle">teasing</text><text class="s" x="273" y="228" text-anchor="middle">a stare</text></svg>', alt:"A two-by-two grid. Columns: positive (a reward) and negative (a punishment). Rows: formal (official) and informal (everyday). Formal positive: a prize, a promotion, a scholarship. Formal negative: a fine, a ban, a written warning. Informal positive: a smile, thanks, applause. Informal negative: a frown, teasing, a stare.", cap:"Two questions place any sanction in one of four boxes."},
-      {ex:"Mei’s first week in a new office:\n\n• Her manager praises her report in a team meeting. Positive, informal (no official procedure).\n• She gets a parking fine from the city. Negative, formal.\n• A colleague sighs when Mei takes the last coffee. Negative, informal.\n• The company gives her a certificate for finishing safety training. Positive, formal.", label:"Worked example: four sanctions in one week"},
+      {ex:"Mei’s first week in a new office:\n\n• Her manager praises her report in a team meeting. Positive, informal (no official procedure).\n• She gets a parking fine from the city. Negative, formal.\n• A colleague sighs when Mei takes the last coffee. Negative, informal.\n• The company gives her a certificate for finishing safety training. Positive, formal.", label:"Example: four sanctions in one week"},
       "Most social control is informal. We follow most norms because of looks, jokes and praise, not because of fines. Many norms are also **internalized**: we follow them even when nobody is watching, because we have learned to feel they are right.",
       {h:"Your turn 2"},
       "In your notes app, classify each reaction at a football match as positive or negative, and formal or informal. The answers come after the next heading.",
@@ -187,7 +187,7 @@ ICA.addUnit({
     ]},
     {h:"Merton’s responses in practice", body:[
       "Two responses are easy to mix up, because both reject the goal and the means. **Retreatism** stops there: the person drops out and builds nothing new. **Rebellion** goes further: the person sets **new** goals and new ways to reach them, and often works to get others to follow.",
-      {ex:"In an invented country, everyone is told that a good life means owning a home.\n\n• Ines saves part of her pay every month. Goal yes, means yes: conformity.\n• Kofi sells fake designer bags to raise a deposit fast. Goal yes, means no: innovation.\n• Ravi no longer believes he will ever own a home, but he never misses a shift. Ritualism.", label:"Worked example: one goal, three responses"},
+      {ex:"In an invented country, everyone is told that a good life means owning a home.\n\n• Ines saves part of her pay every month. Goal yes, means yes: conformity.\n• Kofi sells fake designer bags to raise a deposit fast. Goal yes, means no: innovation.\n• Ravi no longer believes he will ever own a home, but he never misses a shift. Ritualism.", label:"Example: one goal, three responses"},
       {h:"Your turn 1"},
       "In your notes app, name Merton’s response for each person. The goal in their society is a well-paid career. The answers are at the start of the next part.",
       {ol:[
@@ -201,7 +201,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (1) Aiko: retreatism, rejecting both goal and means. (2) Musa: conformity. (3) Elena: innovation, accepting the goal but using illegal means. (4) Joon: rebellion, replacing the goals and means with new ones.",
       "Researchers in Chicago in the 1920s and 1930s noticed something. Crime stayed high in certain neighborhoods even when the people living there changed. So they studied the neighborhood as well as the people.",
       "**[[social-disorganization|Social disorganization theory]]** says crime is more likely where poverty and frequent moving weaken ties between neighbors. People don’t know each other, so informal control is weak. Nobody tells the teenagers on the corner to go home.",
-      {ex:"Two invented neighborhoods have the same average income.\n\n• In Greenfield, most families have lived there for 15 years. Neighbors know each other’s children.\n• In Riverside, half the residents move every two years. Few people know their neighbors.\n\nThe theory predicts more crime in Riverside, because fewer people can use informal sanctions.", label:"Worked example: same income, different ties"},
+      {ex:"Two invented neighborhoods have the same average income.\n\n• In Greenfield, most families have lived there for 15 years. Neighbors know each other’s children.\n• In Riverside, half the residents move every two years. Few people know their neighbors.\n\nThe theory predicts more crime in Riverside, because fewer people can use informal sanctions.", label:"Example: same income, different ties"},
       "A common critique is that the theory can make poor areas sound like the problem. The same researchers stressed conditions, such as poverty and poor housing, not the character of residents."
     ]},
     {h:"Conflict ideas: who makes the rules", body:[
@@ -293,7 +293,7 @@ ICA.addUnit({
       {lead:"The last lesson asked why people break rules. Labeling theory asks a different question: what happens after others react?"},
       "**[[labeling-theory|Labeling theory]]** is an interactionist idea. It says the reaction to an act, and the name people give it, can matter more than the act itself. Howard Becker (1963) put it this way: deviant behavior is “behavior that people so label”.",
       "Many people break small rules at some point. Most are never caught, and nothing changes. A few are caught and publicly named. Labeling theory asks whether that name changes their path.",
-      {ex:"Ana and Bea, both 16, take a lipstick from a store without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The store calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Worked example: same act, different reaction"}
+      {ex:"Ana and Bea, both 16, take a lipstick from a store without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The store calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Example: same act, different reaction"}
     ]},
     {h:"Primary and secondary deviance", body:[
       "Edwin Lemert (1951) split deviance into two kinds:",
@@ -317,7 +317,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (a) Steps 1 and 2: one act, self-image unchanged. (b) Step 3. (c) Steps 4 and 5: some doors close and new company opens. (d) Step 6: he accepts the label, and more deviance follows.",
       "Erving Goffman (1963) called a mark of disgrace a **[[stigma]]**. A stigma spoils a person’s identity in others’ eyes. A criminal record is a strong stigma. So is a label such as “addict”.",
       "A stigma can become a **[[master-status|master status]]**, a term from Unit 2. That is a status that overshadows all the others. Someone may be a parent, a skilled welder and a good neighbor. Once they are known as an “ex-prisoner”, many people see only that.",
-      {ex:"Marta left prison two years ago. She has applied for 40 jobs. Each form asks: “Do you have a criminal record?” She answers honestly and gets no interviews.\n\nHer record has become a master status. Employers see “ex-prisoner” before “experienced cook”. Labeling theorists worry that this makes it harder to live without crime.", label:"Worked example: a record as master status"},
+      {ex:"Marta left prison two years ago. She has applied for 40 jobs. Each form asks: “Do you have a criminal record?” She answers honestly and gets no interviews.\n\nHer record has become a master status. Employers see “ex-prisoner” before “experienced cook”. Labeling theorists worry that this makes it harder to live without crime.", label:"Example: a record as master status"},
       "Some governments limit when employers can ask about criminal records. Researchers still debate how well these rules work, and what side effects they have.",
       {h:"Your turn 2"},
       "Labels shape how we see people. In your notes app, rewrite each phrase so that it describes a person first and an act or a situation second. The answers come after the next heading.",
@@ -336,7 +336,7 @@ ICA.addUnit({
         "**[[predictive-policing|Predictive policing]]** uses past crime records to decide where police should patrol."
       ]},
       "Supporters say these tools can be more consistent than human judgment, which also has biases. Critics worry that a tool can turn old patterns into new labels. This is a form of [[algorithmic-bias|algorithmic bias]].",
-      {ex:"1. Police have patrolled District A more than District B for years.\n2. More patrols find more offenses, so records show more crime in A.\n3. A program trained on those records sends even more patrols to A.\n4. The new patrols find more offenses in A, and the records look like proof.\n\nResearchers have shown this kind of loop with computer simulations. The records can grow even if real crime in A and B is the same.", label:"Worked example: a feedback loop"},
+      {ex:"1. Police have patrolled District A more than District B for years.\n2. More patrols find more offenses, so records show more crime in A.\n3. A program trained on those records sends even more patrols to A.\n4. The new patrols find more offenses in A, and the records look like proof.\n\nResearchers have shown this kind of loop with computer simulations. The records can grow even if real crime in A and B is the same.", label:"Example: a feedback loop"},
       "There is also a debate about what “fair” means. In 2016 the news organization ProPublica studied one risk tool used in a Florida county. It found that Black defendants who were **not** arrested again had been wrongly scored “high risk” about twice as often as white defendants. The tool’s maker replied that its scores were equally accurate for both groups. Later research showed that when two groups have different arrest rates, a score usually can’t meet both kinds of fairness at the same time.",
       {h:"Your turn 3"},
       "In your notes app, write 3 to 5 sentences: how could a risk score work like a label? A model answer follows.",
@@ -424,7 +424,7 @@ ICA.addUnit({
     {h:"Counts and rates", body:[
       "A **count** is a total: 450 thefts. A count alone can’t tell you whether a place is safe, because big places have more of everything.",
       "A **[[crime-rate|crime rate]]** divides the count by the population. Then it multiplies by a round number, such as 1,000 or 100,000, so the result is easy to read.",
-      {ex:"Rate per 100,000 = count ÷ population × 100,000\n\nTown A: 450 thefts, 30,000 people\n450 ÷ 30,000 × 100,000 = 1,500 per 100,000\n\nCity B: 2,000 thefts, 400,000 people\n2,000 ÷ 400,000 × 100,000 = 500 per 100,000\n\nCity B has more thefts. Town A has the higher rate.", label:"Worked example: a count and a rate", mono:true},
+      {ex:"Rate per 100,000 = count ÷ population × 100,000\n\nTown A: 450 thefts, 30,000 people\n450 ÷ 30,000 × 100,000 = 1,500 per 100,000\n\nCity B: 2,000 thefts, 400,000 people\n2,000 ÷ 400,000 × 100,000 = 500 per 100,000\n\nCity B has more thefts. Town A has the higher rate.", label:"Example: a count and a rate", mono:true},
       {h:"Your turn 1"},
       "Work out two robbery rates. Riverside has 360 robberies and 120,000 people. Hillview has 150 robberies and 25,000 people. Riverside’s rate goes in cell A1, and Hillview’s in A2.",
       "In your notes app, write both rates and which town has the higher rate. The answer is at the start of the next part.",
@@ -470,7 +470,7 @@ ICA.addUnit({
         "Did the **way of counting** change?",
         "If someone is blamed, what **evidence** links them to the change?"
       ]},
-      {ex:"Headline: “Burglaries up 25% in Northport!”\n\n1. Count or rate? A count: 800 to 1,000.\n2. Source? Police records.\n3. Period? One year.\n4. Counting change? The article doesn’t say. Check the police notes.\n5. Blame? None.\n\nVerdict: a real rise in recorded burglaries. We don’t yet know if burglary itself rose, or if the town’s population grew.", label:"Worked example: five questions"},
+      {ex:"Headline: “Burglaries up 25% in Northport!”\n\n1. Count or rate? A count: 800 to 1,000.\n2. Source? Police records.\n3. Period? One year.\n4. Counting change? The article doesn’t say. Check the police notes.\n5. Blame? None.\n\nVerdict: a real rise in recorded burglaries. We don’t yet know if burglary itself rose, or if the town’s population grew.", label:"Example: five questions"},
       {h:"Your turn 3"},
       "For each sentence below, write in your notes app: **supported** or **not supported** by the evidence given, and why. The answers follow.",
       {ex:"(1) Recorded assaults in Eastvale rose from 300 to 330 last year.\n(2) The town’s population grew from 60,000 to 66,000.\n(3) This proves Eastvale has become more violent.\n(4) The rise is caused by young people.", label:"Your turn 3: a short news report"}
@@ -555,7 +555,7 @@ ICA.addUnit({
     {h:"Income and wealth", body:[
       "**[[income|Income]]** is money coming in over a period of time: wages, a pension, rent from a tenant, interest. Think of water flowing from a tap.",
       "**[[wealth|Wealth]]** is the value of everything you own, minus everything you owe, at one moment. It is also called **net worth**. Think of the water already in the bath.",
-      {ex:"Amara’s household owns:\napartment 180,000 · savings 8,000 · car 12,000\nAssets: 180,000 + 8,000 + 12,000 = 200,000\n\nIt owes:\nmortgage 150,000 · student loan 20,000\nDebts: 150,000 + 20,000 = 170,000\n\nWealth = assets − debts = 200,000 − 170,000 = 30,000\n\nAmara’s salary of 40,000 a year is income. It is not part of the calculation.", label:"Worked example: net worth", mono:true},
+      {ex:"Amara’s household owns:\napartment 180,000 · savings 8,000 · car 12,000\nAssets: 180,000 + 8,000 + 12,000 = 200,000\n\nIt owes:\nmortgage 150,000 · student loan 20,000\nDebts: 150,000 + 20,000 = 170,000\n\nWealth = assets − debts = 200,000 − 170,000 = 30,000\n\nAmara’s salary of 40,000 a year is income. It is not part of the calculation.", label:"Example: net worth", mono:true},
       "Wealth can be **negative**: someone who owes more than they own has negative net worth. Many young people with student loans start adult life this way.",
       "Wealth divides people more deeply than income. It cushions shocks, it can earn more income, and it can be inherited. An OECD study (2018) looked at a range of rich countries. On average, the richest 10% of households held **52%** of all household wealth. The least wealthy 60% held a little over 12%. Wealth was about twice as concentrated as income.",
       {h:"Your turn 1"},
@@ -590,7 +590,7 @@ ICA.addUnit({
       "**Answer to Your turn 2.** P is closed, like a caste system: birth decides job and marriage. Q is fairly open, a class system, though family background still matters. R looks like a meritocracy, but it isn’t one: money buys the results, so birth still matters a lot. Most real societies are somewhere between P and Q.",
       "A **[[social-class|social class]]** is a group of people with similar income, wealth, education and occupation. People in the same class tend to share **life chances**: how long they live, what schooling they get, what work they find.",
       "**[[status-consistency|Status consistency]]** is how evenly a person ranks on different measures. A rich, highly educated lawyer has high consistency. Low consistency is common in some situations.",
-      {ex:"Lina trained as an engineer in her home country. After moving abroad, she drives a taxi while her qualifications are checked.\n\nEducation: high. Occupation: lower. Income: lower.\n\nShe has low status consistency. Many migrants are in this position for a time.", label:"Worked example: low status consistency"},
+      {ex:"Lina trained as an engineer in her home country. After moving abroad, she drives a taxi while her qualifications are checked.\n\nEducation: high. Occupation: lower. Income: lower.\n\nShe has low status consistency. Many migrants are in this position for a time.", label:"Example: low status consistency"},
       "Class also shows in everyday choices. Thorstein Veblen (1899) wrote about **[[conspicuous-consumption|conspicuous consumption]]**: buying things that others can see, mainly to show status. A large logo, an expensive car parked where everyone can see it, or a vacation photo posted online can all signal class.",
       {h:"Your turn 3"},
       "Write 3 to 5 sentences about an invented person with low status consistency. A model answer follows.",
@@ -668,7 +668,7 @@ ICA.addUnit({
       ]},
       "Mobility can also be **downward**. A miner who loses his job at 50 and takes lower-paid work has moved down within his life.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u3-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="31" text-anchor="middle">Grandparents</text><text class="s" x="106" y="50" text-anchor="middle">rice farmers</text><path class="d-ink" d="M106 66 L106 100" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-gold" x="8" y="104" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="127" text-anchor="middle">Parents</text><text class="s" x="106" y="146" text-anchor="middle">factory workers</text><path class="d-ink" d="M106 162 L106 196" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-lup" x="8" y="200" width="196" height="92" rx="10" stroke-width="2"/><text x="106" y="222" text-anchor="middle">Mei</text><text class="s" x="106" y="242" text-anchor="middle">clerk at 20</text><path class="d-ink" d="M106 248 L106 266" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><text class="s" x="106" y="282" text-anchor="middle">manager at 45</text><text class="s" x="214" y="80">intergenerational</text><text class="s" x="214" y="96">(parents → child)</text><text class="s" x="214" y="176">intergenerational</text><text class="s" x="214" y="192">(parents → child)</text><text class="s" x="214" y="252">intragenerational</text><text class="s" x="214" y="268">(within one life)</text></svg>', alt:"Three stacked boxes. Grandparents were rice farmers. An arrow labeled intergenerational leads to parents, factory workers. Another intergenerational arrow leads to Mei, who was a clerk at 20 and a manager at 45; the arrow inside her box is labeled intragenerational, within one life.", cap:"Mei’s family over three generations. Factories opening and farms using machines also moved many families at once: structural mobility."},
-      {ex:"Mei’s grandparents grew rice. Her parents worked in a factory. Mei started as a clerk and became a manager.\n\n• From her grandparents to her parents: upward intergenerational mobility.\n• From her parents to Mei: upward intergenerational mobility.\n• Mei, from clerk to manager: upward intragenerational mobility.", label:"Worked example: one family, three generations"}
+      {ex:"Mei’s grandparents grew rice. Her parents worked in a factory. Mei started as a clerk and became a manager.\n\n• From her grandparents to her parents: upward intergenerational mobility.\n• From her parents to Mei: upward intergenerational mobility.\n• Mei, from clerk to manager: upward intragenerational mobility.", label:"Example: one family, three generations"}
     ]},
     {h:"When the economy moves", body:[
       "Sometimes many people move at once, because the economy itself changes. This is **[[structural-mobility|structural mobility]]**.",
@@ -837,7 +837,7 @@ ICA.addUnit({
       "UNDP puts countries into four groups: very high (0.800 and above), high (0.700 to 0.799), medium (0.550 to 0.699) and low (below 0.550)."
     ]},
     {h:"Same income, different lives", body:[
-      {ex:"Two invented countries have the same income per person, about 6,000 dollars (adjusted for prices).\n\n• Country E: life expectancy 76 years. Children can expect 14 years of school; adults have 10 on average. HDI about 0.73 (high).\n• Country F: life expectancy 62 years. Children can expect 10 years of school; adults have 5 on average. HDI about 0.56 (medium).\n\nSame income, different lives. Public health and schools can make the difference.", label:"Worked example: same income, different HDI"},
+      {ex:"Two invented countries have the same income per person, about 6,000 dollars (adjusted for prices).\n\n• Country E: life expectancy 76 years. Children can expect 14 years of school; adults have 10 on average. HDI about 0.73 (high).\n• Country F: life expectancy 62 years. Children can expect 10 years of school; adults have 5 on average. HDI about 0.56 (medium).\n\nSame income, different lives. Public health and schools can make the difference.", label:"Example: same income, different HDI"},
       "The HDI also has limits. It is an average too, so it hides inequality inside a country. It doesn’t measure unpaid work, freedom or safety."
     ]},
     {h:"Poverty lines", body:[
@@ -848,7 +848,7 @@ ICA.addUnit({
       ]},
       "The World Bank’s **[[international-poverty-line|international poverty line]]** is **$3.00 per person per day**, since June 2025. It is in **[[purchasing-power-parity|PPP]]** dollars from 2021. PPP (purchasing power parity) adjusts money for what it can buy locally. So $3.00 PPP means the amount of local money that buys what $3.00 bought in the United States in 2021. It is not $3.00 at the exchange rate.",
       "In October 2026 the World Bank estimated that about **811 million** people, roughly one person in ten, live below this line. It also uses higher lines of $4.20 and $8.30 a day, which match typical poverty lines in lower-middle and upper-middle income countries.",
-      {ex:"A family of 5 lives on 435 PPP dollars a month (use 30 days).\n\nPer day for the family: 435 ÷ 30 = 14.50\nPer person per day: 14.50 ÷ 5 = 2.90\n\n2.90 is below 3.00, so each person counts as living in extreme poverty.", label:"Worked example: applying the line", mono:true},
+      {ex:"A family of 5 lives on 435 PPP dollars a month (use 30 days).\n\nPer day for the family: 435 ÷ 30 = 14.50\nPer person per day: 14.50 ÷ 5 = 2.90\n\n2.90 is below 3.00, so each person counts as living in extreme poverty.", label:"Example: applying the line", mono:true},
       {h:"Your turn 2"},
       "A household of 4 people lives on 390 PPP dollars a month. Cell A1 will show its amount per person per day (390 ÷ 30 days ÷ 4 people). In another country the median income is 1,800 a month. Cell A2 will show a relative poverty line of 60% of that median.",
       "In your notes app, write (1) the household’s amount per person per day, and which of the three World Bank lines it is above or below, and (2) the relative poverty line. Work them out on the sheet first. The answers come after the next heading.",
@@ -1094,7 +1094,7 @@ ICA.addUnit({
       ]},
       "In 2019 the American Association of Physical Anthropologists (now called the American Association of Biological Anthropologists) said that race does not accurately describe human biological variation. It also said that race and racism are real, and have real effects on people’s lives and health.",
       "That is the key point. A category can be made by society and still be **real in its effects**. Unit 2’s **[[thomas-theorem|Thomas theorem]]** says: if people define situations as real, they are real in their consequences. People and institutions act on racial categories. That shapes where people live, how they are treated and what they own.",
-      {ex:"A man with one Black parent and one white parent might be called “Black” in the United States, “pardo” (mixed) in Brazil and “mixed” in the United Kingdom.\n\nHis DNA is the same in all three places. The category changes because each society draws the lines differently.", label:"Worked example: one person, three countries"}
+      {ex:"A man with one Black parent and one white parent might be called “Black” in the United States, “pardo” (mixed) in Brazil and “mixed” in the United Kingdom.\n\nHis DNA is the same in all three places. The category changes because each society draws the lines differently.", label:"Example: one person, three countries"}
     ]},
     {h:"Race and ethnicity", body:[
       "**[[ethnicity|Ethnicity]]** is based on shared **culture**: language, religion, customs, ancestry and a sense of common history. Kurds, Basques and Hakka are ethnic groups. Race is about how a society reads physical features; ethnicity is about culture.",
@@ -1231,7 +1231,7 @@ ICA.addUnit({
     {h:"Racism in rules and routines", body:[
       "**Answer to Your turn 1.** (1) Discrimination: an action. (2) A stereotype: a belief. (3) A rule with unequal effects: newcomers from other groups can rarely get references. (4) Prejudice: an attitude.",
       "Racism can be **individual**, such as one landlord refusing a tenant. It can also be built into institutions. Stokely Carmichael and Charles Hamilton used the term **[[institutional-racism|institutional racism]]** in their book *Black Power* (1967). It is also called systemic or structural racism. It means rules and routines that put racial or ethnic groups at a disadvantage, even when no individual intends harm.",
-      {ex:"In the 1930s, a US government agency drew maps for mortgage lending. Many neighborhoods where Black and immigrant families lived were marked in red as “hazardous”. Banks often refused loans there.\n\nFamilies in those areas found it harder to buy homes, and homes are the main source of wealth for many families. The maps stopped being used long ago. Researchers still find differences in home values and wealth in many of those areas today.", label:"Worked example: redlining"},
+      {ex:"In the 1930s, a US government agency drew maps for mortgage lending. Many neighborhoods where Black and immigrant families lived were marked in red as “hazardous”. Banks often refused loans there.\n\nFamilies in those areas found it harder to buy homes, and homes are the main source of wealth for many families. The maps stopped being used long ago. Researchers still find differences in home values and wealth in many of those areas today.", label:"Example: redlining"},
       "Two more terms:",
       {list:[
         "**[[implicit-bias|Implicit bias]]**: linking a group with a stereotype without being aware of it. Researchers agree that people can hold such links. They disagree about how well the best-known test, the Implicit Association Test, predicts what a person will actually do.",
@@ -1242,7 +1242,7 @@ ICA.addUnit({
     {h:"Testing for discrimination", body:[
       "How can researchers tell whether discrimination happens, and not some other difference? One strong method is the **[[field-experiment|field experiment]]**, also called a correspondence or audit study.",
       "Researchers send pairs of job applications to real job ads. The two applications are the same in every way except one: a name that signals a different ethnic group. If one name gets fewer replies, the name is the only explanation left.",
-      {ex:"A US study by Marianne Bertrand and Sendhil Mullainathan (2004) sent about 5,000 résumés to job ads in Boston and Chicago.\n\n• Résumés with names common among white Americans got a callback about 9.7% of the time.\n• The same résumés with names common among Black Americans got a callback about 6.5% of the time.\n\nThe first group got about 50% more callbacks for the same résumé.", label:"Worked example: a famous field experiment"},
+      {ex:"A US study by Marianne Bertrand and Sendhil Mullainathan (2004) sent about 5,000 résumés to job ads in Boston and Chicago.\n\n• Résumés with names common among white Americans got a callback about 9.7% of the time.\n• The same résumés with names common among Black Americans got a callback about 6.5% of the time.\n\nThe first group got about 50% more callbacks for the same résumé.", label:"Example: a famous field experiment"},
     ]},
     {h:"What field experiments show, and don’t show", body:[
       "A 2019 review looked at about 100 field experiments in nine countries in Europe and North America. It found hiring discrimination against non-white groups in all nine. The size of the gap differed a lot between countries.",
@@ -1363,7 +1363,7 @@ ICA.addUnit({
         "**[[nonbinary|Nonbinary]]** describes a person whose gender identity is not only woman or man."
       ]},
       "**[[gender-expression|Gender expression]]** is how a person shows gender on the outside: clothes, hair, voice, ways of moving. Expression and identity don’t always match what others expect. A man with long hair and nail polish is still a man, if that is his identity.",
-      {ex:"Kenji was assigned male at birth and knows himself to be a man: he is cisgender.\nHe often wears bright makeup on stage: that is gender expression.\nNeither fact tells you who Kenji is attracted to.", label:"Worked example: keeping dimensions apart"},
+      {ex:"Kenji was assigned male at birth and knows himself to be a man: he is cisgender.\nHe often wears bright makeup on stage: that is gender expression.\nNeither fact tells you who Kenji is attracted to.", label:"Example: keeping dimensions apart"},
       "Respect matters here. Use the name and pronouns a person uses. Never reveal someone’s gender identity or sexual orientation without their permission (“outing” them).",
       {h:"Your turn 1"},
       "For each statement, write which dimension it is about: sex, gender identity, gender expression or sexual orientation. The answers are at the start of the next part.",
@@ -1482,7 +1482,7 @@ ICA.addUnit({
         "**Media**: who is shown as a leader, a scientist, a caregiver."
       ]},
       "Candace West and Don Zimmerman (1987) added that gender is something we **do** as well as something we have. **[[doing-gender|Doing gender]]** means acting in everyday interaction while knowing we will be judged against what is expected of our gender.",
-      {ex:"Two 12-year-olds lead their class projects in the same way: they give out tasks and check that everyone finishes.\n\n• The teacher calls Tomás “a natural leader”.\n• The teacher calls Hana “bossy”.\n\nThe behavior was the same. The teacher judged it against different expectations for each gender. That judgment is an informal sanction, and it teaches both children what each gender “should” do.", label:"Worked example: doing gender at school"},
+      {ex:"Two 12-year-olds lead their class projects in the same way: they give out tasks and check that everyone finishes.\n\n• The teacher calls Tomás “a natural leader”.\n• The teacher calls Hana “bossy”.\n\nThe behavior was the same. The teacher judged it against different expectations for each gender. That judgment is an informal sanction, and it teaches both children what each gender “should” do.", label:"Example: doing gender at school"},
       {h:"Your turn 1"},
       "Read the scene. In your notes app, name (a) the agent of socialization, (b) the sanction or sanctions and their type, and (c) the gender expectation being taught. The answers are at the start of the next part.",
       {ex:"Mia, 9, wants to join the football team at school. Her grandmother says, “Football is for boys. Wouldn’t you rather dance?” and buys her dance shoes instead of football boots.", label:"Your turn 1: the scene"}
@@ -1490,7 +1490,7 @@ ICA.addUnit({
     {h:"Measuring the pay gap", body:[
       "**Answer to Your turn 1.** (a) The family (her grandmother). (b) Two sanctions: discouraging words (negative and informal), and the dance shoes, a reward for the “right” choice (positive and informal). If you named one of them, that is a good start. (c) That football is for boys and dancing is for girls.",
       "The **[[gender-pay-gap|gender pay gap]]** usually compares the **median** earnings of all working women and all working men. It is written as a share of men’s earnings:",
-      {ex:"Pay gap = (men’s median − women’s median) ÷ men’s median × 100\n\nMen: 2,500 a month. Women: 2,100 a month.\n(2,500 − 2,100) ÷ 2,500 × 100\n= 400 ÷ 2,500 × 100\n= 16%", label:"Worked example: a pay gap", mono:true},
+      {ex:"Pay gap = (men’s median − women’s median) ÷ men’s median × 100\n\nMen: 2,500 a month. Women: 2,100 a month.\n(2,500 − 2,100) ÷ 2,500 × 100\n= 400 ÷ 2,500 × 100\n= 16%", label:"Example: a pay gap", mono:true},
       "This raw gap compares all women with all men, across all jobs. It is **not** the same as paying a woman less than a man for the same job. That is a different measure, and it is illegal in many countries.",
       {fig:'<svg viewBox="0 0 340 226"><text class="s" x="170" y="18" text-anchor="middle">Median monthly pay (illustration)</text><rect class="d-lup" x="20" y="30" width="300" height="36" rx="6" stroke-width="2"/><text x="170" y="53" text-anchor="middle">Men: 2,500</text><rect class="d-sage" x="20" y="76" width="252" height="36" rx="6" stroke-width="2"/><text x="146" y="99" text-anchor="middle">Women: 2,100</text><rect class="d-rose" x="272" y="76" width="48" height="36" rx="6" stroke-width="2"/><text class="s" x="296" y="99" text-anchor="middle">16%</text><text x="20" y="146">The 16% gap has two parts:</text><text class="s" x="28" y="170">• differences in jobs, hours, experience</text><text class="s" x="28" y="192">• an unexplained part, which can</text><text class="s" x="40" y="210">include discrimination</text></svg>', alt:"Two horizontal bars. Men’s median pay is 2,500 and fills the whole width. Women’s median pay is 2,100; the missing part, marked 16%, is the gap. Below: the 16% gap has two parts, differences in jobs, hours and experience, and an unexplained part, which can include discrimination.", cap:"The raw pay gap, and the two kinds of reasons researchers look for. Invented numbers."},
       {h:"Your turn 2"},
@@ -1842,7 +1842,7 @@ ICA.addUnit({
       ]},
       "Examples: the United States uses the FBI’s Uniform Crime Reporting program (now collected through the National Incident-Based Reporting System) alongside the National Crime Victimization Survey. England and Wales use police-recorded crime alongside the Crime Survey for England and Wales.",
       "The UK Office for National Statistics explains why the two can move in different directions. After a 2014 inspection found many reported crimes weren’t being recorded, police improved their recording, which is thought to account for much of a later rise in recorded sexual offenses and less serious violence, while the survey didn’t show the same rise.",
-      {ex:"Rate = count ÷ population × 100,000.\n1,800 burglaries ÷ 240,000 people × 100,000 = 750 per 100,000.", label:"Worked example"},
+      {ex:"Rate = count ÷ population × 100,000.\n1,800 burglaries ÷ 240,000 people × 100,000 = 750 per 100,000.", label:"Example"},
       "Comparing countries is especially hard: legal definitions, recording rules and willingness to report all differ.",
       "A quick checklist for any crime figure:",
       {ol:["Which source: police records, a victim survey, or court data?","Is it a count or a rate, and per how many people?","What period does it cover, and is one year being compared with another unusual year?","Did definitions, laws or recording rules change?","Does another source tell the same story?"]}
@@ -1988,7 +1988,7 @@ ICA.addUnit({
         ["Multidimensional","Several deprivations at once","Health, schooling and living standards together"]
       ]},
       "Different measures can rank countries differently, so researchers often report several.",
-      {ex:"Five households earn 10, 10, 20, 20 and 40 (total 100).\nThe top fifth (one household) has 40 ÷ 100 = 40% of all income.\nThe bottom two-fifths (two households) have 20 ÷ 100 = 20%.\nSo the richest fifth has twice as much as the poorest two-fifths combined.",label:"Worked example: income shares"}
+      {ex:"Five households earn 10, 10, 20, 20 and 40 (total 100).\nThe top fifth (one household) has 40 ÷ 100 = 40% of all income.\nThe bottom two-fifths (two households) have 20 ÷ 100 = 20%.\nSo the richest fifth has twice as much as the poorest two-fifths combined.",label:"Example: income shares"}
      ],
      pro:[
       "The Gini is most sensitive to changes in the middle of the distribution. The **Palma ratio** (the top 10%’s income share divided by the bottom 40%’s) focuses on the extremes, where most change in inequality tends to happen.",

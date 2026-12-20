@@ -160,7 +160,7 @@ ICA.addUnit({
     {h:"Two questions in one, and double negatives", body:[
       "A [[double-barrelled-question|double-barreled question]] asks about two things but allows one answer: “How satisfied are you with the cost and quality of the bus service?” Someone who finds it cheap but unreliable can’t answer truthfully, and you can’t tell which part any answer refers to. Look for “and” or “or” joining two different things, and split them into two questions.",
       "A **double negative** makes people untangle logic before they can answer: “Do you disagree that the school should not ban phones?” Even careful readers get it wrong. Rewrite it as a direct choice: “Should the school ban phones during lessons? Yes / No / Not sure”.",
-      {ex:"Before: “Do you oppose not extending the clinic’s hours?”\nProblem: “oppose” together with “not” makes a double negative.\nAfter: “Should the clinic extend its opening hours? Yes / No / No opinion”", label:"Worked example"}
+      {ex:"Before: “Do you oppose not extending the clinic’s hours?”\nProblem: “oppose” together with “not” makes a double negative.\nAfter: “Should the clinic extend its opening hours? Yes / No / No opinion”", label:"Example"}
     ]},
     {h:"Answer options that fit everyone", body:[
       "Options need to be **exhaustive** (everyone has an answer) and **mutually exclusive** (no one fits two). Overlapping ranges are a classic slip: if the bands are 18–25 and 25–35, where does a 25-year-old go? Write 18–24, 25–34, 35–44 and so on. Add “Other (please specify)” when you can’t list every possibility, and “Not applicable” when a question won’t apply to some people.",
@@ -316,7 +316,7 @@ ICA.addUnit({
         "the share choosing the top two options, **if** you also show the full distribution."
       ]},
       "What about the **mean**? This is an old debate. Gail Sullivan and Anthony Artino’s widely cited 2013 editorial explains both sides. Means of single items can mislead, and the median is the usual choice. But reviews such as Geoff Norman’s (2010) argue that common “parametric” methods based on means are robust enough to use with Likert data, especially with **multi-item scale scores**. In practice many researchers report the mean of a scale score. Whatever you do, say which one you used and show the distribution too.",
-      {ex:"Team A (10 people): every person answers 3.\nTeam B (10 people): five answer 1 and five answer 5.\nBoth teams: mean = 3, median = 3.\nBut Team A is calm and united; Team B is split down the middle.\nOnly the distribution shows the difference.", label:"Worked example", mono:true}
+      {ex:"Team A (10 people): every person answers 3.\nTeam B (10 people): five answer 1 and five answer 5.\nBoth teams: mean = 3, median = 3.\nBut Team A is calm and united; Team B is split down the middle.\nOnly the distribution shows the difference.", label:"Example", mono:true}
     ]},
     {h:"Agree–disagree, or ask directly?", body:[
       "Likert’s original items asked people to approve or disapprove of statements, and agree–disagree items are still common. But as Lesson 2 showed, they invite [[acquiescence-bias|acquiescence bias]]. Krosnick and Presser found that they are generally less reliable and valid than questions that ask directly about the quality you care about.",
@@ -416,7 +416,7 @@ ICA.addUnit({
     {h:"Response rates", body:[
       "The [[response-rate|response rate]] is the share of eligible sampled people who completed the survey. The basic idea is: completed surveys ÷ eligible people in the sample × 100.",
       "Details matter. The American Association for Public Opinion Research (AAPOR) publishes *Standard Definitions* (10th edition, 2023), with several official response-rate formulas. They differ in two ways. One is whether partly completed surveys count. The other is how to treat people whose eligibility is unknown. When you report a rate, say how you calculated it.",
-      {ex:"Invited: 800 members of a farmers’ cooperative\nFound to be ineligible (left the cooperative before the survey): 40\nEligible sample: 800 − 40 = 760\nCompleted: 312\nResponse rate = 312 ÷ 760 × 100 = 41.1%\n(Counting all 800 would give 39.0%, an understatement.)", label:"Worked example", mono:true},
+      {ex:"Invited: 800 members of a farmers’ cooperative\nFound to be ineligible (left the cooperative before the survey): 40\nEligible sample: 800 − 40 = 760\nCompleted: 312\nResponse rate = 312 ÷ 760 × 100 = 41.1%\n(Counting all 800 would give 39.0%, an understatement.)", label:"Example", mono:true},
       "Several things can raise response: a short survey, a clear invitation from someone people trust, an explanation of why it matters, a design that works on phones, more than one way to answer, and one or two polite reminders. Many surveys also offer small thank-you incentives. Check your ethics committee’s rules first."
     ]},
     {h:"Nonresponse bias: who didn’t answer?", body:[
@@ -447,7 +447,7 @@ ICA.addUnit({
     ]},
     {h:"How many people do you need?", body:[
       "You can rearrange the formula to get the sample size for a margin of error E that you choose (as a proportion). Assume the worst case p = 0.5 and a simple random sample:",
-      {ex:"n = 1.96² × p × (1 − p) ÷ E²\nFor ±5 points: 3.8416 × 0.25 ÷ 0.0025 = 384.16, so round up to 385\nFor ±3 points: 3.8416 × 0.25 ÷ 0.0009 = 1,067.1, so round up to 1,068", label:"Worked example", mono:true},
+      {ex:"n = 1.96² × p × (1 − p) ÷ E²\nFor ±5 points: 3.8416 × 0.25 ÷ 0.0025 = 384.16, so round up to 385\nFor ±3 points: 3.8416 × 0.25 ÷ 0.0009 = 1,067.1, so round up to 1,068", label:"Example", mono:true},
       "For small populations, a **finite population correction** lowers the number: n_adjusted = n ÷ (1 + (n − 1) ÷ N), where N is the population size. For a workplace of 600 staff and ±5 points: 384.16 ÷ (1 + 383.16 ÷ 600) = 234.4, so 235 completed responses.",
       "Then allow for nonresponse. If you expect 40% to respond, you would need to invite about 235 ÷ 0.4 ≈ 588 people, nearly all 600. In a case like this, simply inviting everyone is easier, and the challenge becomes getting a good response.",
       {warn:"These numbers are completed responses from a probability sample. Many small projects, such as student assignments or a club survey, use convenience samples. That’s fine for learning and exploring; just describe the sample honestly and don’t quote a margin of error."}
@@ -558,7 +558,7 @@ ICA.addUnit({
     ]},
     {h:"Spread: the standard deviation", body:[
       "Two groups can share a mean but differ hugely in how spread out they are. The [[standard-deviation|standard deviation]] (SD) summarizes spread: roughly, how far values typically are from the mean. A small SD means answers cluster closely; a large SD means they are spread out.",
-      {ex:"Values: 3, 5, 7, 9   (n = 4)\n1. Mean = (3 + 5 + 7 + 9) ÷ 4 = 6\n2. Differences from the mean: −3, −1, 1, 3\n3. Square them: 9, 1, 1, 9   → sum = 20\n4. Divide by n − 1: 20 ÷ 3 = 6.67   (the variance)\n5. Square root: √6.67 = 2.58   (the standard deviation)", label:"Worked example", mono:true},
+      {ex:"Values: 3, 5, 7, 9   (n = 4)\n1. Mean = (3 + 5 + 7 + 9) ÷ 4 = 6\n2. Differences from the mean: −3, −1, 1, 3\n3. Square them: 9, 1, 1, 9   → sum = 20\n4. Divide by n − 1: 20 ÷ 3 = 6.67   (the variance)\n5. Square root: √6.67 = 2.58   (the standard deviation)", label:"Example", mono:true},
       "Why n − 1? When your data is a **sample** and you are estimating the spread in the wider population, dividing by n − 1 corrects a slight underestimate. If your data is the **entire** group you care about, divide by n instead, giving 2.24 here. Spreadsheet functions: STDEV.S (sample) and STDEV.P (whole population) in Excel, Google Sheets and LibreOffice Calc. The older STDEV (sample) and STDEVP (population) work in all of these and in Apple Numbers, which doesn’t have STDEV.S.",
       "Report the SD together with the mean, for example “mean 6.0 hours (SD 2.6)”. Some data have a long tail. Then extreme values make the SD too large, just as they do for the mean. In the volunteer data the SD is 8.7 hours with the 30 included and 1.4 without. For such data, the median and the range describe the spread better. So does the interquartile range, which is the middle half of the values."
     ]},
@@ -652,7 +652,7 @@ ICA.addUnit({
       {t:"Country of birth of respondents", b:2, why:"Categories with no order: report the most common, and ideally the full frequency table."},
       {t:"Days waited for a hospital appointment, where most wait under a week but some wait months", b:1, why:"A long tail of very long waits would pull the mean up; the median shows the typical wait."}
     ]},
-    {id:"t4u8-l5-x8", type:"explain", q:"Explain the difference between a percentage of all respondents and a valid percentage, using an example, and why a report must say which one it uses.", size:"3–4 sentences", hint:"Percent of what? Think about people who skipped the question.", model:"A percentage of all respondents uses everyone who took the survey as the denominator; a valid percentage leaves out people who skipped the question. If 250 people took part, 30 skipped a question and 125 agreed, that’s 50.0% of all respondents but 56.8% of the 220 who answered. Both are correct but answer different questions, so a report must say which it used and give n; otherwise a writer could switch between them to make results look better.", points:["Defines both denominators correctly", "Gives a worked example showing different percentages", "Says both are correct but answer different questions", "Says to state which was used and give n"]}
+    {id:"t4u8-l5-x8", type:"explain", q:"Explain the difference between a percentage of all respondents and a valid percentage, using an example, and why a report must say which one it uses.", size:"3–4 sentences", hint:"Percent of what? Think about people who skipped the question.", model:"A percentage of all respondents uses everyone who took the survey as the denominator; a valid percentage leaves out people who skipped the question. If 250 people took part, 30 skipped a question and 125 agreed, that’s 50.0% of all respondents but 56.8% of the 220 who answered. Both are correct but answer different questions, so a report must say which it used and give n; otherwise a writer could switch between them to make results look better.", points:["Defines both denominators correctly", "Gives an example showing different percentages", "Says both are correct but answer different questions", "Says to state which was used and give n"]}
    ],
    apply:{intro:"Practice on a small invented dataset in any spreadsheet app (Excel, Google Sheets, LibreOffice Calc or Numbers). Then write a fair summary.", tasks:[
      {t:"Build a frequency table with valid percentages", how:["In column A, type these 12 answers to “How useful was the session?”, one per row from A2: Very, Very, Quite, Not, Quite, Very, (leave blank), Quite, Extremely, Very, (leave blank), Quite.","In C2 to C5 type the options: Not, Quite, Very, Extremely.","In D2 type `=COUNTIF($A$2:$A$13,C2)` and fill down to D5.","In D6 type `=SUM(D2:D5)` to get the number who answered (it should be 10).","In E2 type `=D2/$D$6` and fill down, then format as percentages. These are valid percentages.","Note how the percentages would change if you divided by all 12 instead."], write:"Counts… Valid percentages… Percentages of all 12… Which I’d report and why…"},
@@ -771,7 +771,7 @@ ICA.addUnit({
         "**Double negatives**, such as “Do you oppose not…?”"
       ]},
       "Answer options must cover everyone (add “Other” or “Not applicable”), must not overlap (18–24, 25–34, not 18–25, 25–35), and rating options should be balanced: as many negative steps as positive.",
-      {ex:"Before: “Don’t you agree the new bus schedule is much better?”\nAfter: “How does the new bus schedule compare with the old one? Much better / A little better / About the same / A little worse / Much worse / I didn’t use the old one”", label:"Worked example"},
+      {ex:"Before: “Don’t you agree the new bus schedule is much better?”\nAfter: “How does the new bus schedule compare with the old one? Much better / A little better / About the same / A little worse / Much worse / I didn’t use the old one”", label:"Example"},
       {tip:"Read every question aloud and imagine answering it as someone whose life is very different from yours: a different age, job, household or country."}
      ],
      builder:[
@@ -810,7 +810,7 @@ ICA.addUnit({
       "**Midpoint.** Omitting it pushes neutral people to one side; studies have found midpoints can improve reliability and validity. Keep “Don’t know” separate from the scale.",
       "**Scale scores.** Add (or average) the items, reverse-scoring any negatively worded item first: on a 1–k scale, reversed score = (k + 1) − answer. Check that the items go together (for example with Cronbach’s alpha, a [[reliability]] statistic) and prefer established scales with evidence of [[validity]].",
       "**Analysis.** For single items, report the frequency distribution, median and mode. Means are widely used, especially for multi-item scale scores, but should come with the distribution.",
-      {ex:"Four items on a 1–5 scale; item 3 is reverse-worded.\nAnswers: 4, 5, 2, 3\nReverse item 3: 6 − 2 = 4\nTotal: 4 + 5 + 4 + 3 = 16 (possible range 4–20)\nMean item score: 16 ÷ 4 = 4.0 (on the original 1–5 scale)", label:"Worked example", mono:true}
+      {ex:"Four items on a 1–5 scale; item 3 is reverse-worded.\nAnswers: 4, 5, 2, 3\nReverse item 3: 6 − 2 = 4\nTotal: 4 + 5 + 4 + 3 = 16 (possible range 4–20)\nMean item score: 16 ÷ 4 = 4.0 (on the original 1–5 scale)", label:"Example", mono:true}
      ],
      pro:[
       "**The ordinal-versus-interval debate.** Strictly ordinal data supports medians, percentiles and non-parametric tests. Sullivan and Artino (2013) summarize both sides: means of single items can mislead, but Norman (2010) and others showed that parametric tests (t-tests, ANOVA, regression) are robust with Likert data, particularly summed scales with several items and adequate samples. Many journals accept both; transparency matters more than the choice.",
@@ -839,7 +839,7 @@ ICA.addUnit({
       "**Sample size** for margin E: n = 1.96² × p(1 − p) ÷ E². For ±5 points this gives 384.16, so 385 people; for ±3 points it gives 1,068. These are completed responses, so divide by the expected response rate to find how many to invite.",
       "**Subgroups** have fewer people and larger margins. In Pew Research Center’s example, about 160 people within a sample of 1,067 have a margin of about ±8 points. The **difference** between two figures in the same poll has a margin up to about double each figure’s.",
       "**Non-probability samples** (volunteers, convenience, opt-in panels) have no chance mechanism, so the formula doesn’t apply. Describe them honestly instead.",
-      {ex:"Whole sample of 1,000, at 50%: 1.96 × √(0.25 ÷ 1,000) = ±3.1 points\nSubgroup of 250 people: 1.96 × √(0.25 ÷ 250) = ±6.2 points\nSubgroup of 100 people: 1.96 × √(0.25 ÷ 100) = ±9.8 points", label:"Worked example: subgroups", mono:true}
+      {ex:"Whole sample of 1,000, at 50%: 1.96 × √(0.25 ÷ 1,000) = ±3.1 points\nSubgroup of 250 people: 1.96 × √(0.25 ÷ 250) = ±6.2 points\nSubgroup of 100 people: 1.96 × √(0.25 ÷ 100) = ±9.8 points", label:"Example: subgroups", mono:true}
      ],
      pro:[
       "**Finite population correction**: when the sample is a large share of the population, n_adj = n ÷ (1 + (n − 1) ÷ N). For N = 600 and ±5 points, 384.16 becomes about 235. With expected nonresponse, inviting everyone (a census attempt) is often simpler for small populations.",
@@ -931,7 +931,7 @@ ICA.addUnit({
       "**Cognitive interviews** use two techniques: **thinking aloud** (people narrate as they answer) and **probing** (comprehension: “What does this question mean to you?”; recall: “How did you work out that number?”; paraphrase: “Can you put the question in your own words?”; confidence: “How sure are you?”). Keep probes neutral. Interview a handful of people in rounds, revising between rounds.",
       "**Pilot checks.** Check how long the survey takes on a phone and on a computer, where people stop, which questions they skip, and whether skip logic works. Also check whether open answers suggest a missing option, and whether the exported data has the columns and codes you expect.",
       "Pilot participants normally aren’t included in the final results if questions changed afterwards.",
-      {ex:"Question: “How many people live in your household?”\nProbe: “Who did you include when you counted?”\nAnswer: “Me, my partner, our daughter… and my son, who’s away at college most of the year. I wasn’t sure about him.”\nFix: add a definition, for example “Include people who usually live here, including students who live here during school breaks.”", label:"Worked example: a probe that found a problem"},
+      {ex:"Question: “How many people live in your household?”\nProbe: “Who did you include when you counted?”\nAnswer: “Me, my partner, our daughter… and my son, who’s away at college most of the year. I wasn’t sure about him.”\nFix: add a definition, for example “Include people who usually live here, including students who live here during school breaks.”", label:"Example: a probe that found a problem"},
       "Keep a simple log for each question: what testers said, what you changed, and why. It makes the methods section of your report easy to write."
      ],
      pro:[

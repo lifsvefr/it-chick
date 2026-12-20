@@ -1408,7 +1408,7 @@ ICA.addUnit({
     ]},
     {h:"Steps of size", body:[
       "A design often has several sizes, for example three levels of text. The steps between them can follow a **ratio**: each size is the one below it times the same number.",
-      {ex:"Body text: 16 px\nRatio: 1.5\nStep 1: 16 × 1.5 = 24 px (subtitle)\nStep 2: 24 × 1.5 = 36 px (title)\n\nWith a ratio of 1.25 instead:\n16 × 1.25 = 20 px, then 20 × 1.25 = 25 px", label:"Worked example: a size scale"},
+      {ex:"Body text: 16 px\nRatio: 1.5\nStep 1: 16 × 1.5 = 24 px (subtitle)\nStep 2: 24 × 1.5 = 36 px (title)\n\nWith a ratio of 1.25 instead:\n16 × 1.25 = 20 px, then 20 × 1.25 = 25 px", label:"Example: a size scale"},
       "A bigger ratio gives bolder, more dramatic steps, which suit posters. A smaller one gives gentle steps, which suit long documents and apps. The Design Lab’s Type Studio has a **Hierarchy** section that builds these scales for you, with ratios from 1.2 to 1.618.",
       {warn:"You may read that 1.618, the golden ratio, is the one “perfect” ratio. As Unit 2 showed, many claims about the golden ratio don’t survive careful measurement. It is one possible ratio among many. Choose the steps that make your levels clearly different for your job."},
       "Proportion matters beyond type too. Think of a photo that fills half a page, a title that spans the full width, or a margin a quarter of the page wide. These relationships set the feeling of the whole."

@@ -232,7 +232,7 @@ ICA.addUnit({
     {h:"Which kind fits?", body:[
       "There is no best kind. The right one depends on the name, the business and the touchpoints.",
       {table:[["If…","Consider"],["The name is short and new","A wordmark or a combination mark"],["The name is long","A lettermark, or a combination mark with a strong symbol"],["People must read it in many languages","A combination mark with a clear symbol"],["The business wants a traditional, official look","An emblem, with a simpler version for small sizes"],["The tiny profile picture matters most","A combination mark whose symbol works alone"]]},
-      {ex:"Name: Anar Juice Bar (short, but “Anar” is unknown to many customers).\nTouchpoints: a sign, cups, a map app.\nChoice: a combination mark. The pomegranate symbol explains the name and works alone on the map app; the word ANAR next to it teaches people the name.", label:"Worked example: Shirin’s choice"},
+      {ex:"Name: Anar Juice Bar (short, but “Anar” is unknown to many customers).\nTouchpoints: a sign, cups, a map app.\nChoice: a combination mark. The pomegranate symbol explains the name and works alone on the map app; the word ANAR next to it teaches people the name.", label:"Example: Shirin’s choice"},
       {key:"For a new local business, a combination mark is often the safest start: people can read the name, and the symbol can work alone later."}
     ]},
     {h:"A logo safari", body:[
@@ -396,7 +396,7 @@ ICA.addUnit({
         "**Concept:** can you say its idea in one sentence?",
         "**Name:** does it work next to the name?"
       ]},
-      {ex:"Baraka Plants, the three with the most dots:\n1 Two hands holding a seedling: welcoming and careful. Risk: hands are hard to draw simply.\n2 Roots spreading under a line: rooted, and less common than a leaf. Risk: it could look like a tooth.\n3 A sprout over a half circle, like a sunrise: hopeful. Risk: close to many rivals’ sun logos.\nNext step: draw each one as a rough, larger and cleaner, and test them at small size.", label:"Worked example"},
+      {ex:"Baraka Plants, the three with the most dots:\n1 Two hands holding a seedling: welcoming and careful. Risk: hands are hard to draw simply.\n2 Roots spreading under a line: rooted, and less common than a leaf. Risk: it could look like a tooth.\n3 A sprout over a half circle, like a sunrise: hopeful. Risk: close to many rivals’ sun logos.\nNext step: draw each one as a rough, larger and cleaner, and test them at small size.", label:"Example"},
       "You will show the client two or three of these as roughs, not twenty. But you can only show three good ideas if you drew twenty first."
     ]},
     {h:"Write a brief", body:[
@@ -703,7 +703,7 @@ ICA.addUnit({
         "Never use color alone to carry a message; add a word or a shape."
       ]},
       "WCAG makes an exception for logos: text that is part of a logo or brand name has no contrast requirement. But a logo that is hard to see is still a weak logo. And the brand’s other text, such as the menu and the website, must pass.",
-      {ex:"Deep green #1F4D3A on warm paper #F4EAD5: 8.06 : 1 ✓. Good for body text and headings.\nTerracotta #B5523B on warm paper: 4.15 : 1. ✗ for normal text, ✓ for large text only.\nDarker terracotta #A8432A on warm paper: 5.02 : 1 ✓. Now it works for small text too.\nWarm paper on deep green (reversed): 8.06 : 1 ✓.", label:"Worked example: checking La Ceiba Books’ colors"},
+      {ex:"Deep green #1F4D3A on warm paper #F4EAD5: 8.06 : 1 ✓. Good for body text and headings.\nTerracotta #B5523B on warm paper: 4.15 : 1. ✗ for normal text, ✓ for large text only.\nDarker terracotta #A8432A on warm paper: 5.02 : 1 ✓. Now it works for small text too.\nWarm paper on deep green (reversed): 8.06 : 1 ✓.", label:"Example: checking La Ceiba Books’ colors"},
       "A small change in darkness can turn a fail into a pass and still feel like the same color. Save the passing version as the official one."
     ]},
     {h:"Writing the colors down", body:[
@@ -720,7 +720,7 @@ ICA.addUnit({
         "**Languages:** does it cover every [[writing-system|writing system]] the business uses? A bakery whose customers read both English and Arabic needs a type family, or a pair, that covers both scripts well.",
         "**License:** does the [[font-license|license]] allow every use: the logo, print, the website, an app? [[sil-ofl|OFL]] fonts allow all of these. Some commercial licenses charge separately for web, app or logo use."
       ]},
-      {ex:"La Ceiba Books (invented, run by Mateo Ríos): brand words curious, warm, unhurried.\nHeadings and logo: EB Garamond, an old-style serif. It feels bookish and calm, and it has a real italic for book titles.\nText, signs and receipts: Open Sans, a humanist sans that stays readable at small sizes.\nBoth are under the SIL Open Font License, so the logo, print and website are all covered.", label:"Worked example"},
+      {ex:"La Ceiba Books (invented, run by Mateo Ríos): brand words curious, warm, unhurried.\nHeadings and logo: EB Garamond, an old-style serif. It feels bookish and calm, and it has a real italic for book titles.\nText, signs and receipts: Open Sans, a humanist sans that stays readable at small sizes.\nBoth are under the SIL Open Font License, so the logo, print and website are all covered.", label:"Example"},
       "The logo’s letters may be custom-drawn or changed (lesson 2). The brand typefaces are for everything else, so they must look good next to the logo."
     ]},
     {h:"A palette that isn’t green", body:[
@@ -1017,7 +1017,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 170"><rect class="d-soft" x="60" y="20" width="220" height="110" stroke-width="1.5" stroke-dasharray="5 4"/><rect class="d-panel" x="96" y="50" width="148" height="50" stroke-width="1"/><path class="d-sage" d="M100 96 C100 70 118 54 132 54 C132 80 118 96 100 96 Z" stroke-width="2.5"/><text x="140" y="76" font-weight="bold">baraka</text><text x="140" y="94" class="s" letter-spacing="2">PLANTS</text><path class="d-ink" d="M96 36 H132 M96 32 V40 M132 32 V40" stroke-width="1.5"/><text x="114" y="30" text-anchor="middle" class="s">x</text><path class="d-ink" d="M66 75 H96 M66 71 V79" stroke-width="1.5"/><text x="74" y="70" class="s">x</text><text x="170" y="156" text-anchor="middle" class="s">x = the width of the leaf</text></svg>', alt:"The Baraka Plants horizontal lockup inside a dashed rectangle. Arrows show that the space between the logo and the dashed line, on every side, equals x, the width of the leaf.", cap:"Clear space measured with a part of the logo itself."},
       "Guides usually measure clear space with **a part of the logo**, such as the width of the symbol or the height of one letter. That way the rule works at every size: a big sign gets a big clear space, a small card a small one.",
       "The **[[logo-minimum-size|minimum size]]** comes from the reduction test in lesson 4. Give two numbers: one for print (in millimeters or inches) and one for screens (in pixels). Below that size, use the submark or the tiny version instead.",
-      {ex:"Clear space: keep space equal to the width of the leaf (x) on all sides.\nMinimum size, horizontal lockup: 30 mm wide in print, 120 px on screen.\nMinimum size, submark: 8 mm in print, 24 px on screen. Smaller than this, use the favicon version.", label:"Worked example: Baraka Plants"}
+      {ex:"Clear space: keep space equal to the width of the leaf (x) on all sides.\nMinimum size, horizontal lockup: 30 mm wide in print, 120 px on screen.\nMinimum size, submark: 8 mm in print, 24 px on screen. Smaller than this, use the favicon version.", label:"Example: Baraka Plants"}
     ]},
     {h:"Don’ts, with pictures", body:[
       "The **misuse** part shows the mistakes people make most. **[[logo-misuse|Logo misuse]]** means any change to the logo that the guide doesn’t allow. Show each one crossed out, next to the correct version.",
@@ -1355,7 +1355,7 @@ ICA.addUnit({
         "**Look at the screen versions on a phone**, outside in daylight, at arm’s length.",
         "**Ask two or three people** from the audience what they notice first and what kind of business they think it is."
       ]},
-      {ex:"Kenji taped a paper print of the Nami sign above the pool door. From the parking lot, about 20 meters away, “SWIM SCHOOL” in small spaced capitals was unreadable. He made those words larger and removed the wide tracking. The test cost one sheet of paper; a new metal sign would have cost much more.", label:"Worked example"},
+      {ex:"Kenji taped a paper print of the Nami sign above the pool door. From the parking lot, about 20 meters away, “SWIM SCHOOL” in small spaced capitals was unreadable. He made those words larger and removed the wide tracking. The test cost one sheet of paper; a new metal sign would have cost much more.", label:"Example"},
       {key:"Test on paper before you pay for metal, fabric or a thousand stickers."}
     ]},
     {h:"Plan the applications", body:[

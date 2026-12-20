@@ -102,9 +102,9 @@ ICA.addUnit({
       "The [[central-idea|central idea]] is different. It is the sentence you actually say to the audience, early in the talk. It gives your main message, and it often previews your points. *Exploring Public Speaking* notes that teachers also call it the main idea statement. The slides unit calls it the [[key-message|main message]] (see {{presentation-planning}}).",
       {table:[["Step","Example"],["Topic","The new green bins"],["General purpose","To inform"],["Specific purpose (for you)","After my talk, my neighbors will know which three kinds of waste go in the green bin."],["Central idea (to say)","“The green bin takes three things: food scraps, garden waste and used paper towels. Let me show you each one.”"]]}
     ]},
-    {h:"Worked example: from topic to one sentence", body:[
+    {h:"Example: from topic to one sentence", body:[
       "Femi volunteers at a community center. The organizer asks him to speak for 3 minutes at the volunteers’ evening about the new homework club for children. Here is how his plan changes.",
-      {ex:"Topic: the homework club.\nGeneral purpose: to persuade (he needs helpers).\nFirst draft: “To tell people about the homework club and the new building and our budget.”\nProblem: three topics, no listeners, no result.\nSecond draft: “After my talk, at least three volunteers will sign up for one evening a month at the homework club.”\nCentral idea (what he will say): “Our homework club needs just three more helpers, one evening a month each, and you don’t need to be a teacher.”", label:"Worked example: Femi’s purpose"},
+      {ex:"Topic: the homework club.\nGeneral purpose: to persuade (he needs helpers).\nFirst draft: “To tell people about the homework club and the new building and our budget.”\nProblem: three topics, no listeners, no result.\nSecond draft: “After my talk, at least three volunteers will sign up for one evening a month at the homework club.”\nCentral idea (what he will say): “Our homework club needs just three more helpers, one evening a month each, and you don’t need to be a teacher.”", label:"Example: Femi’s purpose"},
       "Femi’s second draft tells him what to leave out. The new building and the budget are interesting, but they don’t help anyone decide to sign up. They can wait for another talk.",
       "His central idea is written for listeners. It uses “you”, it is short, and it answers the question every audience has: “Why should I listen?”"
     ]},
@@ -258,9 +258,9 @@ ICA.addUnit({
       "The same care applies to culture and language. If many listeners use English as a second or third language, that tells you to plan clear words, a clear structure and a steady pace. It doesn’t tell you what they know, believe or like. Ask, and listen to the answer. (For how speakers adjust to each other across languages, see {{we-accommodation-theory}}.)",
       {key:"Use what you know about an audience to ask better questions, not to decide the answers."}
     ]},
-    {h:"Worked example: audience notes", body:[
+    {h:"Example: audience notes", body:[
       "Aisha is a nurse. Her manager asks her to explain a new shift-swap app at the night-shift team meeting. She writes short notes before planning.",
-      {ex:"Who: about 15 nurses and care assistants, night shift. Some have worked here 20 years, some 2 months.\nWhat they think: many are tired of new systems. Two people told me the last app “wasted a whole week”. They want swaps to be quick and fair.\nSituation: 7 a.m., at the end of a 12-hour shift. Standing in the break room. I have 3 minutes. They didn’t choose this meeting.\nThree changes:\n1. Start with the worry: “This one takes 30 seconds, and I timed it.”\n2. Show one real swap from start to finish, not every feature.\n3. Finish in under 3 minutes. Put the rest on a printed sheet by the door.", label:"Worked example: Aisha’s audience notes"},
+      {ex:"Who: about 15 nurses and care assistants, night shift. Some have worked here 20 years, some 2 months.\nWhat they think: many are tired of new systems. Two people told me the last app “wasted a whole week”. They want swaps to be quick and fair.\nSituation: 7 a.m., at the end of a 12-hour shift. Standing in the break room. I have 3 minutes. They didn’t choose this meeting.\nThree changes:\n1. Start with the worry: “This one takes 30 seconds, and I timed it.”\n2. Show one real swap from start to finish, not every feature.\n3. Finish in under 3 minutes. Put the rest on a printed sheet by the door.", label:"Example: Aisha’s audience notes"},
       "Aisha’s message doesn’t change: “Use the app for shift swaps from next month.” Her notes change everything around it: the first sentence, the example and the length."
     ]},
     {h:"An audience card", body:[
@@ -409,7 +409,7 @@ ICA.addUnit({
         "**A [[mind-map|mind map]].** Write the broad topic in the center and draw branches for parts, examples and questions.",
         "**Questions.** Who? What? When? Where? Why? How? What went wrong? What changed? What do people often get wrong about it?"
       ]},
-      {ex:"Broad topic given: “our neighborhood”.\nList: the new bike lanes · the night market · the old movie theater · the flood two years ago · the community fridge · why the bus is always late · the oldest store · where to find free Wi-Fi.\nQuestion that helped: “What do newcomers always ask me?” Answer: where to find cheap, fresh food. That led to the community fridge and the night market.", label:"Worked example: Thandiwe’s five-minute list"},
+      {ex:"Broad topic given: “our neighborhood”.\nList: the new bike lanes · the night market · the old movie theater · the flood two years ago · the community fridge · why the bus is always late · the oldest store · where to find free Wi-Fi.\nQuestion that helped: “What do newcomers always ask me?” Answer: where to find cheap, fresh food. That led to the community fridge and the night market.", label:"Example: Thandiwe’s five-minute list"},
       "Thandiwe’s best idea came from a question about her listeners, not from the topic itself."
     ]},
     {h:"Narrowing: the topic ladder", body:[
@@ -542,7 +542,7 @@ ICA.addUnit({
     ]},
     {h:"Group, label, order", body:[
       "*Exploring Public Speaking* (Chapter 6) describes organizing as three steps: **grouping** similar ideas, **labeling** each group clearly, and **ordering** the groups. Here is the method with a real pile of notes.",
-      {ex:"Central idea: “If you are starting to run after 40, three habits will keep you running and free of injury.”\nNotes (in the order they came): good shoes · start with walk–run intervals · rest days · warm-up walk · join a group · run slowly enough to talk · sleep · app to track runs · stretch after · friend to run with.\nGroup 1 (pace): walk–run intervals · run slowly enough to talk · warm-up walk.\nGroup 2 (recovery): rest days · sleep · stretch after.\nGroup 3 (company): join a group · friend to run with.\nLeft out: good shoes, the app (useful, but they don’t fit the three habits).\nLabels: 1. Start slower than you think. 2. Rest is part of training. 3. Run with other people.\nOrder: the first run, then the first week, then the long term.", label:"Worked example: Ren’s notes for a running club talk"},
+      {ex:"Central idea: “If you are starting to run after 40, three habits will keep you running and free of injury.”\nNotes (in the order they came): good shoes · start with walk–run intervals · rest days · warm-up walk · join a group · run slowly enough to talk · sleep · app to track runs · stretch after · friend to run with.\nGroup 1 (pace): walk–run intervals · run slowly enough to talk · warm-up walk.\nGroup 2 (recovery): rest days · sleep · stretch after.\nGroup 3 (company): join a group · friend to run with.\nLeft out: good shoes, the app (useful, but they don’t fit the three habits).\nLabels: 1. Start slower than you think. 2. Rest is part of training. 3. Run with other people.\nOrder: the first run, then the first week, then the long term.", label:"Example: Ren’s notes for a running club talk"},
       "Ren left out two good ideas. That is normal. *Exploring Public Speaking* notes that information that fits no group may not belong in the talk at all."
     ]},
     {h:"What makes a good main point", body:[
@@ -564,7 +564,7 @@ ICA.addUnit({
       "A main point on its own is only a claim. Listeners believe it and remember it when you support it. *Exploring Public Speaking* (Chapter 7) describes several kinds of support:",
       {list:["**An example:** one real case. “My bus pass costs less than four taxi rides.”","**A short story:** something that happened, with a person and a moment.","**A number:** one fact or statistic, from a source you can name.","**A comparison:** “It’s like a supermarket checkout, but for books.”","**A quotation or testimony:** the words of someone who knows."]},
       "In a 3-minute talk, each point has about 45 seconds: one clear sentence, one piece of support, and one line on why it matters to the listeners.",
-      {ex:"“Second, rest is part of training. When I started, I ran every day for two weeks, and then my knee hurt for a month. Now I run three days a week, and I haven’t missed a week since. The rest days are when your body gets stronger.”", label:"Worked example: one main point in about 25 seconds"},
+      {ex:"“Second, rest is part of training. When I started, I ran every day for two weeks, and then my knee hurt for a month. Now I run three days a week, and I haven’t missed a week since. The rest days are when your body gets stronger.”", label:"Example: one main point in about 25 seconds"},
       "Ren’s point has a claim, a short story and a reason. A full 45 seconds would allow one more detail or a second short example."
     ]},
     {h:"Fix the main points", body:[
@@ -665,19 +665,19 @@ ICA.addUnit({
     ]},
     {h:"Time and place", body:[
       "The [[chronological-pattern|chronological pattern]] puts main points in time order: first, next, last. It suits instructions, a history, a story or a project update (past, present, future). *Exploring Public Speaking* warns against a long list of steps. Group twenty small steps into three or four stages instead.",
-      {ex:"Central idea: “A home move goes smoothly if you plan three stages.”\n1. Two weeks before: book the van, collect boxes, tell your bank and doctor.\n2. Moving day: pack a box of essentials, label every box by room.\n3. The first week: unpack the kitchen first, then meet the neighbors.", label:"Worked example: time order"},
+      {ex:"Central idea: “A home move goes smoothly if you plan three stages.”\n1. Two weeks before: book the van, collect boxes, tell your bank and doctor.\n2. Moving day: pack a box of essentials, label every box by room.\n3. The first week: unpack the kitchen first, then meet the neighbors.", label:"Example: time order"},
       "The spatial pattern orders points by place: north to south, floor by floor, left to right. A tour guide uses it. So does a nurse explaining the parts of a new ward. Move in one direction; don’t jump around."
     ]},
     {h:"Topics and comparisons", body:[
       "The [[topical-pattern|topical pattern]] divides a subject into types, parts or reasons. *Exploring Public Speaking* calls it the most all-purpose pattern. Three reasons to volunteer, three kinds of tickets, the four parts of a good apology: all topical.",
       "When the points are reasons, the textbook suggests putting the strongest one last, so the talk builds to its best point.",
       "The [[compare-contrast-pattern|comparison pattern]] puts two things side by side to show how they are alike or different. *Stand up, Speak out* notes that it fits two main points easily, sometimes with a third point of background. It is useful when a group must decide.",
-      {ex:"Central idea: “For our team trip, the train is a better choice than renting cars.”\n1. Cars give us freedom, but they cost more and someone must drive.\n2. The train is cheaper, and everyone can rest or talk on the way.\n3. So, let’s book the 8:15 train.", label:"Worked example: comparison with a recommendation"}
+      {ex:"Central idea: “For our team trip, the train is a better choice than renting cars.”\n1. Cars give us freedom, but they cost more and someone must drive.\n2. The train is cheaper, and everyone can rest or talk on the way.\n3. So, let’s book the 8:15 train.", label:"Example: comparison with a recommendation"}
     ]},
     {h:"Causes, problems and solutions", body:[
       "The [[cause-effect-pattern|cause–effect pattern]] explains why something happens or what it leads to. *Exploring Public Speaking* gives a clue: if your purpose uses words like causes, origins or roots, the talk is about causes. If it uses effects, results or consequences, it is about effects.",
       "The [[problem-solution-pattern|problem–solution pattern]] describes a problem and then a way to solve it. A longer version adds the cause in the middle: problem, cause, solution. You can’t really solve a problem until you know what causes it.",
-      {ex:"Central idea: “Free water bottles at the front desk could end our plastic cup problem.”\n1. Problem: we use about 600 plastic cups a week, and most go in the trash after one use.\n2. Cause: there is no easy way to refill your own bottle.\n3. Solution: a refill station and free bottles for staff. Can we try it for one month?", label:"Worked example: problem, cause, solution"},
+      {ex:"Central idea: “Free water bottles at the front desk could end our plastic cup problem.”\n1. Problem: we use about 600 plastic cups a week, and most go in the trash after one use.\n2. Cause: there is no easy way to refill your own bottle.\n3. Solution: a refill station and free bottles for staff. Can we try it for one month?", label:"Example: problem, cause, solution"},
       "Persuasive talks often use this pattern. Unit 10 shows a longer version, Monroe’s motivated sequence, which adds steps for picturing the result and for action."
     ]},
     {h:"Name the pattern", body:[
@@ -701,7 +701,7 @@ ICA.addUnit({
     {h:"PREP: a short answer with a shape", body:[
       "Many short contributions are not full talks: an answer in a meeting, a comment in a class, a question in an interview. For these, a four-step pattern called [[prep-pattern|PREP]] is common in business-speaking courses. The open textbook *Business Communication Skills for Managers* (Lumen Learning) teaches it as **Point, Reason, Example, Point**.",
       {ol:["**Point:** your answer or opinion, first.","**Reason:** say why.","**Example:** one example, story or fact.","**Point:** your point again, often with a next step."]},
-      {ex:"Question: “Should our team move the weekly meeting from Monday morning to Tuesday morning?”\nPoint: “I think we should move it to Tuesday.”\nReason: “On Monday mornings, most of us are still catching up on weekend emails, so we miss the latest news.”\nExample: “Last Monday, we spent ten minutes on a delivery problem that a customer had already solved by email on Sunday night.”\nPoint: “So Tuesday would give us a shorter, more useful meeting. Could we try it for a month?”", label:"Worked example: a PREP answer in about 40 seconds"},
+      {ex:"Question: “Should our team move the weekly meeting from Monday morning to Tuesday morning?”\nPoint: “I think we should move it to Tuesday.”\nReason: “On Monday mornings, most of us are still catching up on weekend emails, so we miss the latest news.”\nExample: “Last Monday, we spent ten minutes on a delivery problem that a customer had already solved by email on Sunday night.”\nPoint: “So Tuesday would give us a shorter, more useful meeting. Could we try it for a month?”", label:"Example: a PREP answer in about 40 seconds"},
       "PREP puts the point at both ends, so listeners hear it first and remember it last."
     ]},
     {h:"Choosing a pattern", body:[
@@ -816,9 +816,9 @@ ICA.addUnit({
       {h:"Openings to avoid"},
       {list:["“My name is… and my talk is about…” as the first words.","Apologies: “Sorry, my English isn’t very good” or “I didn’t have time to prepare”. They lower expectations before you begin.","A dictionary definition, which the textbook calls pedantic: too formal and fussy.","A long warm-up: “So, um, okay, let me just say first that…”"]}
     ]},
-    {h:"Worked example: before and after", body:[
+    {h:"Example: before and after", body:[
       "Dmitri helps at a repair café, where volunteers fix broken things for free. He has 3 minutes to welcome new volunteers.",
-      {ex:"Before: “Hi, um, I’m Dmitri. So, today I’m going to talk about the repair café. Sorry, I’m a bit nervous. So, the repair café is a place where people bring things that are broken…”\n\nAfter: “Last Saturday, a woman brought us a toaster that was older than me. Her mother had used it every morning for forty years. It took us twenty minutes to fix it, and she cried when it worked. That’s what we do here. I’ve volunteered for six years, and in the next three minutes I’ll tell you what a Saturday looks like, what you’ll fix, and how to ask for help.”", label:"Worked example: Dmitri’s opening"},
+      {ex:"Before: “Hi, um, I’m Dmitri. So, today I’m going to talk about the repair café. Sorry, I’m a bit nervous. So, the repair café is a place where people bring things that are broken…”\n\nAfter: “Last Saturday, a woman brought us a toaster that was older than me. Her mother had used it every morning for forty years. It took us twenty minutes to fix it, and she cried when it worked. That’s what we do here. I’ve volunteered for six years, and in the next three minutes I’ll tell you what a Saturday looks like, what you’ll fix, and how to ask for help.”", label:"Example: Dmitri’s opening"},
       "The new opening is about 25 seconds. The story gets attention. “That’s what we do here” links it to the topic. “Six years” shows credibility. The last sentence previews three points, so listeners know what is coming. His name can come from the person who introduces him, or right after the story."
     ]},
     {h:"Fix the openings", body:[
@@ -941,9 +941,9 @@ ICA.addUnit({
       "A changing slide is not a connective either. The same chapter warns that beginners often think, “The slide changed, so I don’t need a transition.” Listeners still need the words. (In the slides unit, a [[transition]] means a visual effect between slides. Here it means a sentence.)",
       {key:"Say where you are going, say where you are, and say where you have been."}
     ]},
-    {h:"Worked example: with and without", body:[
+    {h:"Example: with and without", body:[
       "Ngozi gives a 3-minute talk to parents about starting a compost bin at the school garden. Here is the middle of her talk, first without connectives, then with them.",
-      {ex:"Without: “…Compost feeds the garden. The children can measure how fast it shrinks. It doesn’t smell if you mix it well. It costs about the price of two pizzas…”\n\nWith: “…**I’ll give you three reasons to start one this spring.** **First,** compost feeds the garden. … **That’s the garden. The second reason is the children:** they can measure how fast it shrinks. … **So it helps the soil and the lessons. But you may worry about one thing: the smell.** It doesn’t smell if you mix it well. … **My third reason is the cost:** it costs about the price of two pizzas.”", label:"Worked example: Ngozi’s middle part"},
+      {ex:"Without: “…Compost feeds the garden. The children can measure how fast it shrinks. It doesn’t smell if you mix it well. It costs about the price of two pizzas…”\n\nWith: “…**I’ll give you three reasons to start one this spring.** **First,** compost feeds the garden. … **That’s the garden. The second reason is the children:** they can measure how fast it shrinks. … **So it helps the soil and the lessons. But you may worry about one thing: the smell.** It doesn’t smell if you mix it well. … **My third reason is the cost:** it costs about the price of two pizzas.”", label:"Example: Ngozi’s middle part"},
       "Without connectives, the facts sound like a list. With them, listeners know there are three reasons, which one they are hearing, and how the parts fit together."
     ]},
     {h:"Label the connectives", body:[
@@ -1087,9 +1087,9 @@ ICA.addUnit({
       {ex:"a) Problem: it has no signal, no summary and a weak last line. Better: “So, one Saturday morning, two hours, and our park is clean for the summer. Meet us at the north gate at nine, and bring gloves.”\nb) Problem: it adds new information after the signal, which worries listeners. Better: put the price in the body. End: “In short, it’s free, it’s fast, and it’s open to everyone with a card. Try it this week.”\nc) Problem: it ends with an apology and a sudden stop. Better: plan the time so this doesn’t happen. End: “So, starting Monday: early shift at seven, late shift at three, and swaps through the app. Thanks, everyone.”", label:"Models for Your turn 1"},
       "Each better ending signals once, restates the points, adds nothing new and gives a clear last line."
     ]},
-    {h:"Worked example: back to the opening", body:[
+    {h:"Example: back to the opening", body:[
       "Rafael wants his building to start a shared tool library in the basement. Here are the first and last lines of his 3-minute talk.",
-      {ex:"Opening: “Three years ago, I bought a drill to make one hole for one picture. Since then, it has made exactly zero more holes.”\n\nClosing: “So, a shared tool library saves us money, saves space in our apartments, and helps us meet each other. And that drill I bought for one hole? It’s ready to go on the first shelf. Bring one tool you rarely use to the basement on Saturday, and let’s start.”", label:"Worked example: Rafael’s closing"},
+      {ex:"Opening: “Three years ago, I bought a drill to make one hole for one picture. Since then, it has made exactly zero more holes.”\n\nClosing: “So, a shared tool library saves us money, saves space in our apartments, and helps us meet each other. And that drill I bought for one hole? It’s ready to go on the first shelf. Bring one tool you rarely use to the basement on Saturday, and let’s start.”", label:"Example: Rafael’s closing"},
       "The closing restates three points in one sentence, goes back to the drill from the opening, and ends with a call to action: what, where and when. The opening and closing frame the talk like two ends of a bookshelf."
     ]},
     {h:"Questions and the last moment", body:[
@@ -1203,9 +1203,9 @@ ICA.addUnit({
       {list:["**Use fewer.** Keep one or two numbers per main point. Put the rest in a handout or on a slide.","**Round them honestly.** “Almost two thousand” is easier than “one thousand nine hundred and forty-seven”, and still true.","**Make them human.** “About one in four people” is easier to picture than “24.6 percent”.","**Compare.** “The size of two tennis courts.” “More than our whole street.”","**Slow down and repeat** the one number that matters most."]},
       "Rounding must stay honest. “Almost half” is fine for 47 percent. It is not fine for 38 percent. For names, dates and numbers people must write down, see {{names-numbers-spelling}}."
     ]},
-    {h:"Worked example: from page to voice", body:[
+    {h:"Example: from page to voice", body:[
       "Hana wrote a report about a survey of her housing cooperative. Now she must present the results at the members’ meeting.",
-      {ex:"Written: “Of the 1,947 households surveyed, 24.6% reported that the frequency of maintenance responses was unsatisfactory, while the most frequently cited priority for future investment was the replacement of the laundry facilities.”\n\nSpoken: “We heard from almost two thousand households. Thank you! Two things stood out. First, about one in four of you are unhappy with how long repairs take. Second, your top wish is clear: new washing machines.”", label:"Worked example: Hana’s survey results"},
+      {ex:"Written: “Of the 1,947 households surveyed, 24.6% reported that the frequency of maintenance responses was unsatisfactory, while the most frequently cited priority for future investment was the replacement of the laundry facilities.”\n\nSpoken: “We heard from almost two thousand households. Thank you! Two things stood out. First, about one in four of you are unhappy with how long repairs take. Second, your top wish is clear: new washing machines.”", label:"Example: Hana’s survey results"},
       "The spoken version has more sentences but fewer words in each. It rounds the numbers honestly, uses “you”, signposts the two findings and ends each sentence on its key words: “repairs take”, “new washing machines”."
     ]},
     {h:"Rewrite for the ear", body:[
@@ -1331,7 +1331,7 @@ ICA.addUnit({
       {list:["A [[preparation-outline|preparation outline]] is the full plan, in sentences. It has the purpose, the opening, the central idea and preview, each main point with its support, the connectives and the closing. You use it to plan and to check the talk. The textbook calls it the blueprint: you don’t live in a blueprint, but in the house built from it.","A [[speaking-outline|speaking outline]], or speaking notes, is what you hold while you speak. It has key words only, in large letters, with cues to yourself such as “PAUSE”, “SLOW” or “show photo”."]},
       "The textbook suggests a few cards of about 4 × 6 or 5 × 7 inches. It warns that the more you take with you, the more you will look down instead of at the listeners. Number your cards, so a dropped stack is easy to fix."
     ]},
-    {h:"Worked example: from outline to card", body:[
+    {h:"Example: from outline to card", body:[
       "Joon is planning a 3-minute talk to his apartment building about starting a shared tool library. He has a full preparation outline. Here is part of it, and the speaking card he made from it.",
       {ex:"Preparation outline (part):\nOpening: “Last month, I needed a ladder for ten minutes, so I bought one. Now it stands behind my sofa, taking up space.”\nCentral idea: A shared tool library in the basement would save us money and space.\nPreview: I’ll explain what it is, how it would work, and what we need to start.\nPoint 1: A tool library is a shelf of tools that anyone in the building can borrow, like a library for books.\nSupport: The building on Pine Street started one last year with 40 tools.\nTransition: So that’s what it is. How would it work here?\n…", label:"Joon’s preparation outline", mono:true},
       {ex:"CARD 1\n“Last month… ladder for ten minutes… behind my sofa.”\n→ Tool library = save money + space\nPREVIEW: what · how · start\n(PAUSE)\n1. WHAT: shelf, borrow, like books\n   Pine St: 40 tools\n→ “So that’s what it is. How here?”", label:"Joon’s speaking card", mono:true},
@@ -1460,10 +1460,10 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "In your notes, copy this planning card and fill in every line. Then make a **speaking card** of about 40 words from it (lesson 10): key words, with your first and last lines almost in full.",
       {ex:"Listeners and situation:\nPurpose: After my talk, ___ will ___.\nCentral idea (to say):\nPattern:\nOpening (about 25 s): attention-getter · link · preview\nPoint 1 + support:\nTransition:\nPoint 2 + support:\nTransition:\nPoint 3 + support (optional):\nClosing (about 20 s): signal · summary · clincher\nTime check: 25 s + points + 20 s = about 180 s", label:"Your turn 1: the planning card", mono:true},
-      "A worked example is at the start of the next part. If you get stuck on a line, look back at the lesson for that step."
+      "An example is at the start of the next part. If you get stuck on a line, look back at the lesson for that step."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Listeners and situation: about 20 colleagues at a lunchtime talk; mixed teams; a few already volunteer; most are busy. Meeting room, after lunch, 3 minutes.\nPurpose: After my talk, at least five colleagues will book one volunteering morning this year.\nCentral idea: “Try volunteering just once this year. It’s easy to start, it’s good for you, and it helps more than you expect.”\nPattern: topics (three reasons), strongest last.\nOpening: can-sorting story at the food bank · “So here’s my invitation…” · preview of three reasons.\nPoint 1: easy to start · short slots, no training · “my only skill was reading the date on a can”.\nTransition: “So starting is easy. But what do you get out of it?”\nPoint 2: good for you · the bus driver and the student.\nTransition: “My last reason is the most important.”\nPoint 3: helps more than you expect · 8 people, 2,000 cans, Monday food parcels.\nClosing: “So, to sum up” · three reasons in the same key words · back to the cans · book a morning before Friday.\nTime check: 25 + 45 + 45 + 45 + 20 = 180 s.", label:"Worked example: Kwame’s planning card"},
+      {ex:"Listeners and situation: about 20 colleagues at a lunchtime talk; mixed teams; a few already volunteer; most are busy. Meeting room, after lunch, 3 minutes.\nPurpose: After my talk, at least five colleagues will book one volunteering morning this year.\nCentral idea: “Try volunteering just once this year. It’s easy to start, it’s good for you, and it helps more than you expect.”\nPattern: topics (three reasons), strongest last.\nOpening: can-sorting story at the food bank · “So here’s my invitation…” · preview of three reasons.\nPoint 1: easy to start · short slots, no training · “my only skill was reading the date on a can”.\nTransition: “So starting is easy. But what do you get out of it?”\nPoint 2: good for you · the bus driver and the student.\nTransition: “My last reason is the most important.”\nPoint 3: helps more than you expect · 8 people, 2,000 cans, Monday food parcels.\nClosing: “So, to sum up” · three reasons in the same key words · back to the cans · book a morning before Friday.\nTime check: 25 + 45 + 45 + 45 + 20 = 180 s.", label:"Example: Kwame’s planning card"},
       {ex:"“Last spring… sorting cans… laughed… three new friends.”\nVOLUNTEER ONCE: easy · good for you · helps\n1. EASY: one morning, no training; date on a can\n2. GOOD FOR YOU: bus driver + student\n3. HELPS: 8 people → 2,000 cans → Monday parcels\n(PAUSE)\n“…gone back every month. Just once. Book before Friday.”", label:"Kwame’s speaking card (about 40 words)", mono:true}
     ]},
     {h:"Before you record", body:[
@@ -1486,7 +1486,7 @@ ICA.addUnit({
       "Play your talk once. In your notes, answer each question. Use the times shown in the Speaking Lab to check the parts.",
       {ol:["**Opening:** what was your first sentence? About how long was the opening?","**Preview:** did you name your points before you started them?","**Points:** how many? Did each one have support?","**Connectives:** write down each signpost or transition you hear.","**Closing:** did you signal once? Did you restate the points? What was your last line?","**Time:** how long was the whole talk?"]},
       "Then choose **one** thing to change, and record again if you want to. The Speaking Lab keeps your takes, so you can compare them.",
-      {ex:"Opening: “So, um, volunteering.” Then the story. Opening about 40 seconds.\nPreview: no.\nPoints: three, all with support.\nConnectives: “First”, “Also”, “And”.\nClosing: “That’s it, I think.” No summary.\nTime: 3:25.\nMy one change: start straight with the story and add the preview sentence. That should also fix the time.", label:"Worked example: Ivana’s review"}
+      {ex:"Opening: “So, um, volunteering.” Then the story. Opening about 40 seconds.\nPreview: no.\nPoints: three, all with support.\nConnectives: “First”, “Also”, “And”.\nClosing: “That’s it, I think.” No summary.\nTime: 3:25.\nMy one change: start straight with the story and add the preview sentence. That should also fix the time.", label:"Example: Ivana’s review"}
     ]},
     {h:"Your final recording", body:[
       "Now record the starting task from lesson 1 again: a short talk to newcomers with one piece of advice. Plan for up to one minute, as before, but this time use what you learned. Don’t listen to your starting take until you have finished this one.",

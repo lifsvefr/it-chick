@@ -37,7 +37,7 @@ ICA.addUnit({
         "A **war** is a state-based conflict that reaches **at least 1,000 battle-related deaths in one calendar year**."
       ]},
       "“Battle-related deaths” include soldiers, fighters and civilians killed in the fighting itself. One example is people caught in crossfire.",
-      {ex:"Three disputes, one year each:\nA border clash kills 12 soldiers. Below 25: not recorded as an armed conflict that year.\nA government fights a rebel group; 600 people die in battles. An armed conflict, but not a war.\nThe same fight grows the next year to 1,400 battle deaths. Now it counts as a war for that year.", label:"Worked example"},
+      {ex:"Three disputes, one year each:\nA border clash kills 12 soldiers. Below 25: not recorded as an armed conflict that year.\nA government fights a rebel group; 600 people die in battles. An armed conflict, but not a war.\nThe same fight grows the next year to 1,400 battle deaths. Now it counts as a war for that year.", label:"Example"},
       {key:"In UCDP’s terms every war is an armed conflict, but most armed conflicts never reach the 1,000-death level of a war."},
       {h:"Your turn 1"},
       "In your notes, decide how UCDP would record each invented case for this year: **not recorded**, **armed conflict** or **war**. Write one reason for each. The answers are at the start of the next part.",
@@ -67,7 +67,7 @@ ICA.addUnit({
     ]},
     {h:"When outside states join in", body:[
       "People usually call intrastate conflicts [[civil-war|civil wars]], and an [[interstate-war|interstate war]] is the classic war between countries. When outside states send troops, the conflict becomes an [[internationalized-conflict|internationalized intrastate conflict]]. Under UCDP’s rules, sending weapons or money alone doesn’t change the category. Sending troops who take part in the fighting does.",
-      {ex:"An invented government fights rebels in its east.\n2019: only the two sides fight. Intrastate.\n2021: a neighbor sends 2,000 soldiers who fight beside the government. Internationalized intrastate.\n2023: the soldiers go home, but the neighbor keeps sending weapons and money. Intrastate again.", label:"Worked example: one conflict, three years"},
+      {ex:"An invented government fights rebels in its east.\n2019: only the two sides fight. Intrastate.\n2021: a neighbor sends 2,000 soldiers who fight beside the government. Internationalized intrastate.\n2023: the soldiers go home, but the neighbor keeps sending weapons and money. Intrastate again.", label:"Example: one conflict, three years"},
       {h:"Your turn 2"},
       "In your notes, write the UCDP kind for each invented case. Assume each one causes at least 25 deaths in a year. The answers are at the start of the next part.",
       {ol:[
@@ -82,7 +82,7 @@ ICA.addUnit({
       "Clear categories let researchers compare like with like. They also let each kind of violence answer its own question. Interstate conflicts tell you about rivalry between states. Non-state conflicts show fighting where governments are weak or absent. One-sided violence shows when armed people turn against civilians.",
       "Datasets don’t all draw the lines in the same place. Correlates of War also calls a conflict a war at 1,000 battle deaths, but it counts in a different way and has its own categories. So two respected datasets can give different counts for the same year. Neither is “wrong”: they answer slightly different questions.",
       "News reports add a second problem. Journalists use words such as *war*, *civil war*, *insurgency* (an armed rebellion), *clashes* and *unrest* freely. Governments often choose words for political reasons. One may call a war a “special operation”. Another may call every armed opponent a “terrorist”.",
-      {ex:"One invented event, three headlines:\n“Army crushes terrorists in the north” (the government’s words)\n“Rebels fight on as civil war enters third year” (a foreign newspaper)\n“Clashes kill dozens in northern province” (a news agency)\nIn UCDP’s terms, all three could describe the same intrastate armed conflict.", label:"Worked example: words in the news"},
+      {ex:"One invented event, three headlines:\n“Army crushes terrorists in the north” (the government’s words)\n“Rebels fight on as civil war enters third year” (a foreign newspaper)\n“Clashes kill dozens in northern province” (a news agency)\nIn UCDP’s terms, all three could describe the same intrastate armed conflict.", label:"Example: words in the news"},
       {h:"Your turn 3"},
       "Read this invented news paragraph. In your notes, answer the three questions under it. The answers are at the start of the next part.",
       {ex:"Clashes in the north. The army says it killed 35 “insurgents” this year. A monitoring group puts the total at 60, including 15 civilians caught in crossfire. A neighboring country denies sending troops to help the rebels.", label:"Your turn 3: the news paragraph"},
@@ -168,7 +168,7 @@ ICA.addUnit({
         "**More internationalization.** A growing share of conflicts inside countries involve troops from other states."
       ]},
       "A **percentage change** tells you how big a rise or fall is compared with where it started. You subtract the old value from the new one, divide by the old value, and multiply by 100.",
-      {ex:"Invented example: a region had 20 conflicts in one year and 25 a few years later.\nChange: 25 − 20 = 5\nPercentage change: 5 ÷ 20 × 100 = 25%\nThe number of conflicts rose by a quarter.", label:"Worked example: a percentage change", mono:true},
+      {ex:"Invented example: a region had 20 conflicts in one year and 25 a few years later.\nChange: 25 − 20 = 5\nPercentage change: 5 ÷ 20 × 100 = 25%\nThe number of conflicts rose by a quarter.", label:"Example: a percentage change", mono:true},
       {h:"Your turn 1"},
       "UCDP’s releases give two real numbers to compare: **59** state-based conflicts in 2023 (the record at the time) and **65** in 2025. Work out the change and the percentage change. The answer is at the start of the next part.",
       "Use a calculator, or open the Formula Lab practice sheet. If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `59` and tap **Enter**. In A2 type `65`. In A3 type `=A2-A1`. Expected: **6**. In A4 type `=(A2-A1)/A1*100`. Round the result to one decimal place. Use your browser’s Back button to return.",
@@ -204,7 +204,7 @@ ICA.addUnit({
         "**Which year, and has it been revised?** Check the release date."
       ]},
       "A **rate per 100,000** answers the fourth question. Divide the deaths by the population, then multiply by 100,000. It tells you how many people died out of every 100,000 people alive.",
-      {ex:"Deaths in organized violence, 2025: about 244,600.\nWorld population, 2025: about 8.2 billion (8,200,000,000).\nRate: 244,600 ÷ 8,200,000,000 × 100,000 ≈ 3.0.\nAbout 3 people in every 100,000 died in organized violence.", label:"Worked example: a rate per 100,000", mono:true},
+      {ex:"Deaths in organized violence, 2025: about 244,600.\nWorld population, 2025: about 8.2 billion (8,200,000,000).\nRate: 244,600 ÷ 8,200,000,000 × 100,000 ≈ 3.0.\nAbout 3 people in every 100,000 died in organized violence.", label:"Example: a rate per 100,000", mono:true},
       {h:"Your turn 3"},
       "Now compare with an invented year in the past. Suppose 300,000 people died in organized violence in a year when the world had about 2.5 billion people. Work out the rate per 100,000 and compare it with 2025. The answer is at the start of the next part.",
       "On the practice sheet: tap **Clear the sheet** twice. In A1 type `300000`. In A2 type `2500000000`. In A3 type `=A1/A2*100000`.",
@@ -213,7 +213,7 @@ ICA.addUnit({
     {h:"Headlines and the numbers behind them", body:[
       "**Answer to Your turn 3.** 300,000 ÷ 2,500,000,000 × 100,000 = **12** deaths per 100,000. The invented year had only a few more deaths than 2025 in total (300,000 against 244,600). But its rate is about four times higher (12 against about 3), because the world had far fewer people.",
       "Now you can check a headline step by step.",
-      {ex:"Headline: “Conflicts hit record high: the world has never been more violent.”\nThe first half can be true: 2025 had a record **count** of state-based conflicts.\nThe second half doesn’t follow. UCDP called 2025 the second-deadliest year since 1994, so by deaths it was not a record. And rates per person were far higher in the world wars.", label:"Worked example: checking a headline"},
+      {ex:"Headline: “Conflicts hit record high: the world has never been more violent.”\nThe first half can be true: 2025 had a record **count** of state-based conflicts.\nThe second half doesn’t follow. UCDP called 2025 the second-deadliest year since 1994, so by deaths it was not a record. And rates per person were far higher in the world wars.", label:"Example: checking a headline"},
       "Two more habits help. First, look at the range. If a best estimate is 2,000 deaths, with a low estimate of 1,600 and a high one of 3,100, the true number is uncertain. Second, check revisions. A figure for 2024 in a 2026 release can differ from the figure for 2024 in a 2025 release, because UCDP updates earlier years.",
       {tip:"This is the same habit as {{correlation-causation|reading research claims}} and {{lateral-reading|lateral reading}}: check what was measured before deciding what it means."}
     ]},
@@ -295,7 +295,7 @@ ICA.addUnit({
         ["Jus in bello","How must fighting be conducted?","Hague and Geneva Conventions and customary law"]
       ]},
       "The two families are kept apart on purpose. A state that starts a war unlawfully breaks jus ad bellum. But its soldiers, and the soldiers who resist them, must still follow jus in bello. This is called the **equal application** of the law. Without it, each side would claim its cause is just and then ignore the rules.",
-      {ex:"Invented case: State A invades State B without any lawful reason.\nA has broken jus ad bellum (the ban on force).\nB’s army may defend the country (self-defense, Article 51).\nBoth armies must still respect jus in bello. B’s soldiers may not attack A’s civilians, even though A started the war.", label:"Worked example: one war, two sets of rules"},
+      {ex:"Invented case: State A invades State B without any lawful reason.\nA has broken jus ad bellum (the ban on force).\nB’s army may defend the country (self-defense, Article 51).\nBoth armies must still respect jus in bello. B’s soldiers may not attack A’s civilians, even though A started the war.", label:"Example: one war, two sets of rules"},
       {h:"Your turn 1"},
       "In your notes, write **ad bellum** or **in bello** for each question. The answers are at the start of the next part.",
       {ol:[
@@ -314,7 +314,7 @@ ICA.addUnit({
         "**Precaution**: take the steps you practically can to spare civilians. Examples are giving warnings, choosing the time of an attack, or choosing a smaller weapon."
       ]},
       "The law also protects people who are no longer fighting: the wounded, the sick and prisoners of war. Serious breaches are [[war-crimes|war crimes]]. National courts and the [[international-criminal-court|International Criminal Court]] can try individuals for them. Unit 7 covers how {{international-courts|those courts}} work.",
-      {ex:"Invented case: an army wants to destroy a bridge used to move enemy tanks.\nDistinction: the bridge is a military target, because of how it is used.\nProportionality: at rush hour, hundreds of civilians cross it. The army must weigh that expected harm against the gain.\nPrecaution: it could strike at night, warn people first, or hit only one end of the bridge.", label:"Worked example: the three rules on one target"},
+      {ex:"Invented case: an army wants to destroy a bridge used to move enemy tanks.\nDistinction: the bridge is a military target, because of how it is used.\nProportionality: at rush hour, hundreds of civilians cross it. The army must weigh that expected harm against the gain.\nPrecaution: it could strike at night, warn people first, or hit only one end of the bridge.", label:"Example: the three rules on one target"},
       {h:"Your turn 2"},
       "Apply the three rules to a new invented case. An armed group has placed a rocket launcher in the yard of a working school. In your notes, write 3–4 sentences: what each rule asks of the army that wants to destroy the launcher. Check your answer against this list. (1) You name the military target. (2) You say what must be weighed. (3) You give at least one precaution. A model answer is at the start of the next part."
     ]},
@@ -560,7 +560,7 @@ ICA.addUnit({
       "Suppose both siblings can roughly guess what a judge would decide. Then there is a settlement they should both prefer to going to court: split it the way the judge would, and keep the fees. Going to court only makes sense if something stops them from agreeing.",
       "War works the same way, only with far higher costs. In “Rationalist Explanations for War” (1995), James Fearon argued that war’s costs create a **bargaining range**: a set of deals that both sides prefer to fighting. Here is how to find it with numbers.",
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="18" text-anchor="middle">Dividing a disputed territory</text><text class="s" x="170" y="36" text-anchor="middle">share that State A gets</text><path class="d-ink" d="M30 120 H310" stroke-width="2"/><path class="d-ink" d="M30 112 V128 M310 112 V128" stroke-width="2"/><text class="s" x="30" y="146" text-anchor="middle">0%</text><text class="s" x="310" y="146" text-anchor="middle">100%</text><rect class="d-sage" x="170" y="108" width="56" height="24" stroke-width="1.5"/><path class="d-rose" d="M198 64 V108" stroke-width="2" stroke-dasharray="4 3"/><text x="198" y="56" text-anchor="middle">War: A expects 60%</text><text class="s" x="170" y="146" text-anchor="middle">50%</text><text class="s" x="226" y="146" text-anchor="middle">70%</text><text class="s" x="170" y="174" text-anchor="middle">War costs each side the equivalent of 10%,</text><text class="s" x="170" y="192" text-anchor="middle">so A accepts any deal from 50% and</text><text class="s" x="170" y="210" text-anchor="middle">B accepts any deal up to 70% for A.</text><text x="170" y="238" text-anchor="middle">Green zone: deals both prefer to war</text></svg>', alt:"A line from 0 to 100 percent shows State A’s share of a disputed territory. A dashed marker at 60 percent shows what A expects to win by war. War costs each side the equivalent of 10 percent. A green zone from 50 to 70 percent shows the deals both sides prefer to fighting.", cap:"Because war is costly, there is a range of deals better for both sides than fighting."},
-      {ex:"A expects to win 60% of the territory by war. B expects the other 40%.\nWar costs each side the equivalent of 10%.\nA’s value of war: 60 − 10 = 50. So A accepts any deal that gives it 50% or more.\nB’s value of war: 40 − 10 = 30. So B accepts any deal that leaves it 30% or more, which means A gets 70% or less.\nBargaining range for A’s share: 50% to 70%.", label:"Worked example: finding the bargaining range", mono:true},
+      {ex:"A expects to win 60% of the territory by war. B expects the other 40%.\nWar costs each side the equivalent of 10%.\nA’s value of war: 60 − 10 = 50. So A accepts any deal that gives it 50% or more.\nB’s value of war: 40 − 10 = 30. So B accepts any deal that leaves it 30% or more, which means A gets 70% or less.\nBargaining range for A’s share: 50% to 70%.", label:"Example: finding the bargaining range", mono:true},
       {h:"Your turn 1"},
       "Now an invented case with new numbers. A expects to win 70% of a disputed area by war, and B expects 30%. War costs each side the equivalent of 15%. In your notes, work out the lowest share A would accept, the highest share B would allow A, and the bargaining range. The answer is at the start of the next part."
     ]},
@@ -577,7 +577,7 @@ ICA.addUnit({
     {h:"Commitment problems in civil wars", body:[
       "Commitment problems are especially hard in civil wars. A peace deal usually asks rebels to hand in their weapons. But once they are disarmed, what stops the government from breaking its promises?",
       "The political scientist Barbara Walter studied how civil wars end. She showed that outside guarantees help to solve this problem. A third party, such as a UN mission or a regional organization, can watch both sides and make cheating costly. Power-sharing, where former enemies get seats in government or the army, can also give rebels a reason to trust the deal.",
-      {ex:"Invented case: rebels and a government agree on a peace deal.\nWithout guarantees: the rebels fear arrest once they disarm, so they keep their weapons. The war goes on.\nWith guarantees: a UN mission watches the handover of weapons, and the rebels get seats in parliament. Each side can check the other, so disarming is less risky.", label:"Worked example: why a guarantee helps"},
+      {ex:"Invented case: rebels and a government agree on a peace deal.\nWithout guarantees: the rebels fear arrest once they disarm, so they keep their weapons. The war goes on.\nWith guarantees: a UN mission watches the handover of weapons, and the rebels get seats in parliament. Each side can check the other, so disarming is less risky.", label:"Example: why a guarantee helps"},
       {h:"Your turn 2"},
       "In your notes, name which of Fearon’s three reasons fits each invented case best. The answers are at the start of the next part.",
       {ol:[
@@ -666,7 +666,7 @@ ICA.addUnit({
       "[[security-studies|Security studies]] is the branch of IR that asks how states and people stay safe. For most of the 20th century, it focused on one question: how can a state protect itself from attack by other states? (In 1952 the scholar Arnold Wolfers called national security “an ambiguous symbol”, because it can mean very different things to different people. Lesson 7 returns to that idea.)",
       "One answer is [[deterrence]]: preventing an attack by threatening costs the attacker won’t accept. It needs three things. **Capability**: the means to carry out the threat and make it hurt. **Credibility**: the other side must believe you would. **Communication**: they must know about the threat.",
       "The economist Thomas Schelling, in *Arms and Influence* (1966), contrasted deterrence (“don’t do this”) with **compellence** (“stop doing this, or else”). Compellence is usually harder, because the other side must visibly back down.",
-      {ex:"Invented threats:\n“If you cross this river, we will fight.” Deterrence: it tries to prevent an action.\n“Leave our island by Friday, or we will strike.” Compellence: it tries to make the other side stop.\nA government threatens to fight, but its own minister says on TV that it never would. The threat lacks credibility.", label:"Worked example: reading threats"},
+      {ex:"Invented threats:\n“If you cross this river, we will fight.” Deterrence: it tries to prevent an action.\n“Leave our island by Friday, or we will strike.” Compellence: it tries to make the other side stop.\nA government threatens to fight, but its own minister says on TV that it never would. The threat lacks credibility.", label:"Example: reading threats"},
       {h:"Your turn 1"},
       "In your notes, write **deterrence** or **compellence** for each invented threat. Then write which of the three needs (capability, credibility, communication) is weakest in it. The answers are at the start of the next part.",
       {ol:[
@@ -707,7 +707,7 @@ ICA.addUnit({
         "about **4,012** **deployed**, which means placed on missiles or at bases with operational forces."
       ]},
       "SIPRI also said that Russia and the United States together held around **83% of all stockpiled warheads**. Every share has a **base**: the whole it is a share of. Here the base is the 9,745 stockpiled warheads, not the 12,187 total. A share of the total gives a higher number, because the retired warheads also mostly belong to Russia and the United States. So a report that gives a different percentage may simply use a different base. Always check which one.",
-      {ex:"Share = part ÷ base × 100\nBase 1: stockpiled warheads (9,745). SIPRI: Russia and the US hold about 83%.\nBase 2: all warheads (12,187). SIPRI’s Yearbook chapter: almost 86%.\nSame warheads, different base, different percentage.", label:"Worked example: the base matters", mono:true},
+      {ex:"Share = part ÷ base × 100\nBase 1: stockpiled warheads (9,745). SIPRI: Russia and the US hold about 83%.\nBase 2: all warheads (12,187). SIPRI’s Yearbook chapter: almost 86%.\nSame warheads, different base, different percentage.", label:"Example: the base matters", mono:true},
       {h:"Your turn 2"},
       "What share of the stockpiled warheads were deployed in January 2026? Use a calculator or the practice sheet, and round to one decimal place. If the sheet isn’t empty, tap **Clear the sheet** twice. In A1 type `4012`. In A2 type `9745`. In A3 type `=A1/A2*100`. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: deployed share of the stockpile (practice sheet)"},
@@ -902,7 +902,7 @@ ICA.addUnit({
      {t:"Trace one securitizing move", how:["Find a speech, statement or news report where a leader or organization calls something a threat to national security or survival. Any topic works: disease, drugs, climate, cyber attacks, migration, a rival state.","Name the securitizing actor, the referent object and the audience.","Note what extraordinary measures, if any, are proposed.","Over the next few days, look for signs of whether the audience accepted or resisted the claim."], write:"Who spoke… What is threatened… Who must agree… What they asked for… Did it work, and how I know…"}
    ], proof:"Notes that map your own security onto the seven human security areas. One securitizing move, analyzed step by step."},
    read:[
-     {book:"eirt", where:"Chapter 14 “Securitisation Theory” (Clara Eroukhmanoff)", note:"Read it after this lesson: it works through securitization with a worked example."},
+     {book:"eirt", where:"Chapter 14 “Securitisation Theory” (Clara Eroukhmanoff)", note:"Read it after this lesson: it works through securitization with an example."},
      {book:"eir", where:"Chapter 14 “Transnational Terrorism” (Katherine Brown)", note:"Read it after this lesson: it adds how terrorist groups organize, fund themselves and are countered."}
    ]
   },
@@ -1067,7 +1067,7 @@ ICA.addUnit({
     {h:"Does peacekeeping work? Reading the evidence", body:[
       "To test whether peacekeeping works, you can’t just compare places with and without peacekeepers. Missions are not sent at random. If they went only to easy cases, peace would last longer there anyway. This problem is called **selection**: the cases that get a treatment may differ from those that don’t.",
       "In *Does Peacekeeping Work?* (2008), Virginia Page Fortna dealt with this problem. She found that peacekeepers were usually sent to the **harder** cases, not the easy ones. Even so, peace tended to last longer where they were deployed. Later studies found that larger missions are associated with fewer civilian deaths.",
-      {ex:"Claim: “Peace lasted longer where peacekeepers went.”\nPossible other explanation: peacekeepers went only to easy cases.\nTest: compare how hard the cases were before peacekeepers arrived.\nFortna’s finding: missions went mostly to harder cases, so selection doesn’t explain the result away.", label:"Worked example: a claim and its evidence"}
+      {ex:"Claim: “Peace lasted longer where peacekeepers went.”\nPossible other explanation: peacekeepers went only to easy cases.\nTest: compare how hard the cases were before peacekeepers arrived.\nFortna’s finding: missions went mostly to harder cases, so selection doesn’t explain the result away.", label:"Example: a claim and its evidence"}
     ]},
     {h:"Spotting selection in other claims", body:[
       "The same worry about selection applies to many claims outside peacekeeping. Whenever a policy goes to some places and not others, ask how those places differed to begin with.",
@@ -1154,7 +1154,7 @@ ICA.addUnit({
       {lead:"In a group project, everyone gets the same grade. So each member is tempted to let the others do the work. If everyone thinks that way, the project fails."},
       "That is a [[collective-action-problem|collective action problem]]. Everyone would gain from cooperating, but each individual does better by holding back while others contribute. Someone who enjoys the benefit without paying is a [[free-rider|free rider]].",
       "The economist Mancur Olson’s *The Logic of Collective Action* (1965) showed that large groups find it especially hard to cooperate. Each member’s contribution seems tiny, and free riding is hard to spot. In a group of four, everyone notices who did nothing. In a group of four hundred, almost no one does.",
-      {ex:"An apartment building pays for a shared cleaner. Each family pays a monthly fee.\nOne family stops paying but still uses the clean stairs.\nThat family is a free rider: it gets the benefit without paying its share.\nIf several families copy it, the fees no longer cover the cleaner, and everyone loses.", label:"Worked example: a free rider"},
+      {ex:"An apartment building pays for a shared cleaner. Each family pays a monthly fee.\nOne family stops paying but still uses the clean stairs.\nThat family is a free rider: it gets the benefit without paying its share.\nIf several families copy it, the fees no longer cover the cleaner, and everyone loses.", label:"Example: a free rider"},
       {h:"Your turn 1"},
       "In your notes, name the free rider in each invented case, and say what shared benefit they enjoy. The answers are at the start of the next part.",
       {ol:[
@@ -1280,7 +1280,7 @@ ICA.addUnit({
     ]},
     {h:"Targets, and who is in", body:[
       "An NDC often states a cut as a percentage of a **base year**. To find the target, multiply the base-year emissions by (1 − the cut as a decimal).",
-      {ex:"Invented country: emissions of 400 million tonnes (Mt) in the base year, 2015.\nPledge: a 30% cut by 2030.\nTarget: 400 × (1 − 0.30) = 400 × 0.70 = 280 Mt.\nIn 2025 it emits 340 Mt. Cut so far: (400 − 340) ÷ 400 × 100 = 15%.", label:"Worked example: an emissions target", mono:true},
+      {ex:"Invented country: emissions of 400 million tonnes (Mt) in the base year, 2015.\nPledge: a 30% cut by 2030.\nTarget: 400 × (1 − 0.30) = 400 × 0.70 = 280 Mt.\nIn 2025 it emits 340 Mt. Cut so far: (400 − 340) ÷ 400 × 100 = 15%.", label:"Example: an emissions target", mono:true},
       {h:"Your turn 2"},
       "Another invented country emitted **500 Mt** in 2015 and pledges a **40%** cut by 2030. In 2025 it emits **420 Mt**. Work out its 2030 target and the percentage cut so far. The answer is at the start of the next part.",
       "On the practice sheet: tap **Clear the sheet** twice if it isn’t empty. In A1 type `500`. In A2 type `40`. In A3 type `=A1*(1-A2/100)`. In A4 type `420`. In A5 type `=(A1-A4)/A1*100`. Use your browser’s Back button to return.",
@@ -1407,7 +1407,7 @@ ICA.addUnit({
     ]},
     {h:"Claim and evidence", body:[
       "When an expert makes a claim, separate the **claim** from the **evidence**. A claim says what is true or what will happen. Evidence is what supports it: data, documents, named sources.",
-      {ex:"Quote: “Sanctions are clearly working, says a senior fellow at a leading institute. Exports fell 20% last year, according to the country’s customs office.”\nClaim: sanctions are working.\nEvidence: a 20% fall in exports, with a named source.\nStill missing: whether exports fell for other reasons, and who funds the institute.", label:"Worked example: claim and evidence"},
+      {ex:"Quote: “Sanctions are clearly working, says a senior fellow at a leading institute. Exports fell 20% last year, according to the country’s customs office.”\nClaim: sanctions are working.\nEvidence: a 20% fall in exports, with a named source.\nStill missing: whether exports fell for other reasons, and who funds the institute.", label:"Example: claim and evidence"},
       {h:"Your turn 3"},
       "Read this invented quote. In your notes, write the claim, the evidence (if any), and two things you would check. The answers are at the start of the next part.",
       {ex:"“The peace deal will collapse within a year,” said an analyst at a think tank. “Everyone in the region knows it.”", label:"Your turn 3: the quote"}
@@ -1415,7 +1415,7 @@ ICA.addUnit({
     {h:"One story, four lenses", body:[
       "**Answer to Your turn 3.** **Claim**: the deal will collapse within a year. **Evidence**: none; “everyone knows it” is not evidence. Things to check: which think tank it is, and who funds it. Also check what happened to past deals in the region, whether other experts disagree, and what the deal says about guarantees.",
       "The lenses from Unit 6 can each read the same event. None of them is “the truth”: each shows something and hides something.",
-      {ex:"Story: “Neighbors sign a deal to share a river’s water.”\nRealist reading: the stronger upstream state got the better terms.\nLiberal reading: a joint commission and data sharing make cheating visible.\nConstructivist reading: years of meetings built a shared identity as river partners.\nCritical reading: farmers and fishing communities downstream weren’t consulted.\nAll four can be partly true. Asking which one the article uses tells you what it may be leaving out.", label:"Worked example: one story, four lenses"},
+      {ex:"Story: “Neighbors sign a deal to share a river’s water.”\nRealist reading: the stronger upstream state got the better terms.\nLiberal reading: a joint commission and data sharing make cheating visible.\nConstructivist reading: years of meetings built a shared identity as river partners.\nCritical reading: farmers and fishing communities downstream weren’t consulted.\nAll four can be partly true. Asking which one the article uses tells you what it may be leaving out.", label:"Example: one story, four lenses"},
       {tip:"Agenda-setting matters too: which conflicts get covered at all? Some wars with high death tolls receive little attention abroad. Comparing outlets from different countries is the quickest way to notice this."}
     ]},
     {h:"Next: Migration Studies, and a send-off", body:[
@@ -1600,7 +1600,7 @@ ICA.addUnit({
       ]},
       "**The bargaining puzzle.** Because war is costly, there is almost always a deal both sides prefer to fighting. James Fearon’s 1995 article “Rationalist Explanations for War” gave three reasons wars still happen: **private information** with incentives to bluff, **commitment problems** (promises today may be broken tomorrow, for example by a rising power or a government after rebels disarm) and **indivisible issues**.",
       "**Civil wars.** Collier and Hoeffler (2004) stressed opportunity (rebellion that can fund itself); Fearon and Laitin (2003) stressed weak states, poverty and rough terrain, finding ethnic diversity alone a poor predictor; Cederman, Gleditsch and Buhaug (2013) found political exclusion and inequality between groups matter.",
-      "**Worked example, 1914.** At the system level, there were two alliance blocs and Germany’s rise. At the state level, there were rigid mobilization plans and nationalism. At the individual level, leaders made risky choices and misjudgments. Each level answers a different question: the system explains why tension was high, the state level why the crisis escalated so fast, and the individual level why particular choices were made in July 1914."
+      "**Example, 1914.** At the system level, there were two alliance blocs and Germany’s rise. At the state level, there were rigid mobilization plans and nationalism. At the individual level, leaders made risky choices and misjudgments. Each level answers a different question: the system explains why tension was high, the state level why the crisis escalated so fast, and the individual level why particular choices were made in July 1914."
      ],
      pro:[
       "**Power transition and the “Thucydides trap.”** Allison (*Destined for War*, 2017) found war in 12 of 16 cases over five centuries in which a rising power challenged a ruling one. Critics question case selection and note that preventive logic can also lead to accommodation. The original line comes from Thucydides (I.23): the growth of Athenian power and the fear it caused in Sparta.",

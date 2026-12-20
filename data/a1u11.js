@@ -74,12 +74,12 @@ ICA.addUnit({
       {ol:["**Name the question.** “Can we go back to what we’re deciding? It’s whether to move the meeting.”","**Separate the point from the person.** “I’m not saying you’re careless. I’m saying the deadline is too close.”","**Ask for the reason.** “What makes you think Monday is better?”","**Give your reason, once, calmly.** “For me the problem is that three people are away on Mondays.”","**Agree on what would settle it.** “If we checked the calendar for the next month, would that help?”","**Pause if you need to.** “I’d like to think about this. Can we come back to it tomorrow?”"]},
       {tip:"Asking “Why do you think so?” is the single fastest move. It is hard to stay in a quarrel when someone is asking for your reasons."}
     ]},
-    {h:"Worked example: the meeting day, as a quarrel", body:[
+    {h:"Example: the meeting day, as a quarrel", body:[
       "Two colleagues, Amira and Tomasz, disagree about the team’s weekly meeting. Here is the first version.",
       {ex:"Amira: “We should move the meeting to Tuesday.”\nTomasz: “Here we go again. You always want to change things that work.”\nAmira: “They don’t work. You just don’t notice, because you never come prepared anyway.”\nTomasz: “Oh, that’s rich, coming from you.”\nAmira: “Fine. Forget it.”", label:"Version 1: a quarrel"},
       "After five lines, nobody knows why Amira wants Tuesday or why Tomasz likes Monday. Both feel attacked, and nothing is decided."
     ]},
-    {h:"Worked example: the meeting day, as an argument", body:[
+    {h:"Example: the meeting day, as an argument", body:[
       "Here is the same disagreement again. This time, Amira gives a reason and Tomasz asks for one.",
       {ex:"Amira: “I think we should move the meeting to Tuesday. Three people are away most Mondays, so we often decide things without them.”\nTomasz: “I see that. What worries me is the Wednesday report. If we meet on Tuesday, we have one day less to act on what we decide.”\nAmira: “That’s fair. How often do we act on the meeting before Wednesday?”\nTomasz: “Most weeks, I think. But I’m not sure.”\nAmira: “Could we check the last month’s notes and decide on Friday?”", label:"Version 2: an argument"},
       "They still disagree. But each now knows the other’s reason, and they have agreed what would settle it. That is what a good argument looks like in real life."
@@ -218,7 +218,7 @@ ICA.addUnit({
       "Today, many textbooks also use the word [[rebuttal]] for your answer to the other side’s argument. Lesson 9 covers that kind of rebuttal.",
       {warn:"A qualifier is not weakness. A claim that is as strong as your evidence, and no stronger, is easier for listeners to accept."}
     ]},
-    {h:"Worked example: the café’s Sunday hours", body:[
+    {h:"Example: the café’s Sunday hours", body:[
       "Joon-ho manages a small café. He wants to open an hour later on Sundays. Here is his argument, part by part, and then as he says it to the owner.",
       {table:[["Part","Joon-ho’s argument"],["Claim","We should open at 8 instead of 7 on Sundays"],["Grounds","Over the last ten Sundays, sales between 7 and 8 averaged $35; staff for that hour cost $60"],["Warrant","An hour that costs more than it earns should be cut"],["Backing","That’s the rule we already use for weekday evenings"],["Qualifier","Probably"],["Rebuttal (unless)","Unless the early customers are regulars who would stop coming on other days too"]]},
       {ex:"“I think we should probably open at eight on Sundays instead of seven. Over the last ten Sundays, that first hour brought in about thirty-five dollars, and the staff for it cost sixty. We already close weekday evenings when an hour costs more than it earns, so this is the same rule. The one thing that would change my mind is if those early customers are regulars who’d stop coming on other days too. Could we ask them before we decide?”", label:"Joon-ho, out loud (about 35 seconds)"}
@@ -365,7 +365,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 236"><defs><marker id="a11f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-soft" x="70" y="8" width="200" height="44" rx="10" stroke-width="2"/><text x="170" y="35" text-anchor="middle">“Either we… or…”</text><path class="d-ink" d="M130 52 L80 88" stroke-width="2" fill="none" marker-end="url(#a11f)"/><path class="d-ink" d="M210 52 L260 88" stroke-width="2" fill="none" marker-end="url(#a11f)"/><rect class="d-rose" x="8" y="90" width="156" height="52" rx="10" stroke-width="2"/><text x="86" y="112" text-anchor="middle">“False dilemma!”</text><text class="s" x="86" y="130" text-anchor="middle">a label</text><rect class="d-sage" x="176" y="90" width="156" height="52" rx="10" stroke-width="2"/><text x="254" y="112" text-anchor="middle">“Only two options?”</text><text class="s" x="254" y="130" text-anchor="middle">a question</text><path class="d-ink" d="M86 142 L86 172" stroke-width="2" fill="none" marker-end="url(#a11f)"/><path class="d-ink" d="M254 142 L254 172" stroke-width="2" fill="none" marker-end="url(#a11f)"/><rect class="d-panel" x="8" y="174" width="156" height="54" rx="10" stroke-width="2"/><text x="86" y="197" text-anchor="middle">They defend</text><text class="s" x="86" y="216" text-anchor="middle">the talk is about them</text><rect class="d-panel" x="176" y="174" width="156" height="54" rx="10" stroke-width="2"/><text x="254" y="197" text-anchor="middle">They add options</text><text class="s" x="254" y="216" text-anchor="middle">the talk goes on</text></svg>', alt:"An either-or statement leads to two replies. A label, false dilemma, leads to the other person defending themselves, and the talk becomes about them. A question, only two options, leads to them adding options, and the talk goes on.", cap:"The label and the question point at the same problem. Only the question lets the other person fix it."},
       {tip:"Use the name of a fallacy in your head, to notice it. Use a question out loud, to answer it."}
     ]},
-    {h:"Worked example: the residents’ meeting", body:[
+    {h:"Example: the residents’ meeting", body:[
       "A residents’ group is discussing whether to add speed bumps on their street. Ikaika is chairing.",
       {ex:"Daniela: “Anyone who drives fast on this street is a selfish idiot.”\nIkaika: “I hear that people feel strongly. Can we stay with the street, not the drivers? The question is whether speed bumps would help.”\nMarcus: “If we put in speed bumps, next it’ll be cameras, then fines for everything.”\nIkaika: “What makes the next step likely? As far as I know, cameras would need a separate decision by the city.”\nAyesha: “Either we put in bumps, or someone will get hurt.”\nIkaika: “Are those the only two options? Someone mentioned a 20 mph sign and a painted crossing. Could we compare all three?”", label:"Ikaika answers three fallacies with questions"},
       "Ikaika never names a fallacy. Each answer is a question or a calm correction, and each one brings the talk back to the decision."
@@ -513,7 +513,7 @@ ICA.addUnit({
       {table:[["Hostile","Curious"],["“Where did you even get that?”","“That’s interesting. Where did you read it?”"],["“That’s not evidence.”","“What else is it based on?”"],["“You’re just guessing.”","“How sure are you, roughly?”"],["“Prove it.”","“What would help us check it?”"]]},
       {list:["**Ask one question at a time.** Five questions in a row feels like a cross-examination.","**Ask about the claim, not the motive.** “What is it based on?” not “Why are you pushing this?”","**Accept “I don’t know”.** It is an honest answer. Suggest a way to find out.","**Ask yourself first.** Before you speak, ask your own argument the same questions."]}
     ]},
-    {h:"Worked example: the standing desks", body:[
+    {h:"Example: the standing desks", body:[
       "At a team meeting, Valentina proposes buying standing desks for everyone. Hamid isn’t sure. Watch how he asks.",
       {ex:"Valentina: “We should get standing desks for the whole team. A health expert in a video said sitting is the new smoking.”\nHamid: “I like the idea of moving more. Can I ask about the video? What’s the expert’s background?”\nValentina: “I think he’s a fitness coach.”\nHamid: “OK. And did he say what it’s based on?”\nValentina: “Not really. I can look for studies.”\nHamid: “That would help. Maybe we could also try two desks for a month and see if people use them. What would make you think it isn’t worth it for everyone?”\nValentina: “If most people stopped standing after a week, I suppose.”", label:"Critical questions, asked with curiosity"},
       "Hamid asked about expertise, field and backup evidence, plus “What would change your mind?” He never said “That’s not evidence.” Valentina left with a way to check her idea, not a feeling of defeat."
@@ -655,7 +655,7 @@ ICA.addUnit({
       {list:["**Acknowledge, then repeat:** “I hear you. I still think the cost is too high, for the reason I gave.”","**Ask for the new reason:** “Is there something I haven’t considered? I’m open to it.”","**Don’t apologize for having a view:** “Sorry, sorry, it’s just me” makes it easy to ignore you.","**Disagree with seniors carefully, not silently:** ask if you can raise a concern, bring facts, and offer to talk after the meeting."]},
       "Firm is not the same as stubborn. If someone gives a new, good reason, changing your mind is a strength. Lesson 10 is about doing that well."
     ]},
-    {h:"Worked example: Nomvula and the deadline", body:[
+    {h:"Example: Nomvula and the deadline", body:[
       "Nomvula is a project coordinator. Her manager, Mr. Larsen, wants to move a product launch two weeks earlier. Nomvula thinks the testing won’t be finished.",
       {ex:"Too soft: “Oh… OK. I mean, it might be a bit tight, but I’m sure it’ll be fine. Sorry.”\n\nToo hard: “That’s impossible. You obviously don’t know how long testing takes.”", label:"Two versions that don’t work"},
       {ex:"“I can see why an earlier launch is attractive, with the trade show that week. I’m worried about the testing, though. We have three weeks of tests left, and moving the date would leave one. If we launch with untested features, support calls could go up. Could we launch the tested parts early and the rest on the original date?”", label:"Polite and firm"},
@@ -790,7 +790,7 @@ ICA.addUnit({
       {list:["**Count your turns.** If you have spoken three times and someone else hasn’t spoken at all, wait.","**Ask before adding.** “Can I add one thing, or should we hear from others first?”","**Make room.** “Freya, you mentioned this earlier. What do you think?”","**Let a pause be a pause.** Silence after a question is often someone thinking."]},
       "Unit 6 (“Conversation”) covered interruptions and overlaps in social talk. In a discussion with a decision at the end, balance matters even more, because ideas that are never said can’t be weighed."
     ]},
-    {h:"Worked example: the class trip", body:[
+    {h:"Example: the class trip", body:[
       "A parents’ committee is choosing a class trip: a science museum or a farm. Wei Ling hasn’t spoken yet.",
       {ex:"Ryan: “…so the museum is closer, and the kids will love the space room.”\n(pause)\nWei Ling: “Can I add something? On the distance question: the farm is farther, but the farm sends its own bus, so the cost is about the same. Has anyone checked the museum’s group prices? … What do others think?”", label:"Wei Ling comes in"},
       "Wei Ling waited for a pause, signaled, linked to the last point (“On the distance question”), made one point with a fact, asked one question and handed back. It took about 20 seconds."
@@ -937,7 +937,7 @@ ICA.addUnit({
       {ol:["**Summarize** what the group said, briefly and fairly, including disagreement.","**State the outcome:** a decision, the options to choose between later, or “no decision yet, and here’s why”.","**Name next steps:** who does what, by when.","**Thank people,** especially for disagreeing usefully."]},
       {ex:"“Let me sum up. We agreed bikes need most of the room. Tools and chairs can share the back wall, though Mónica isn’t sure there’s space. So we’ll try that for a month. Andrés will draw a plan by Friday, and we’ll check in on the first of the month. Thanks, everyone, and thanks, Mónica, for raising the space question.”", label:"A closing (about 30 seconds)"}
     ]},
-    {h:"Worked example: the tenants’ bike storage", body:[
+    {h:"Example: the tenants’ bike storage", body:[
       "Abebe leads a short tenants’ meeting about where to keep bicycles. Here are four moments.",
       {ex:"Opening: “We have twenty minutes to choose a place for bikes. Rule: one at a time. Let’s go around once: where would you put them, and why?”\nBalance: “Thanks, Carla. We’ve heard from four people. Liang, you live on the top floor. What would work for you?”\nOn track: “Rent is important, but it’s not for tonight. I’ll put it on the parking lot list.”\nClose: “So: the basement, with a rack, for a two-month trial. I’ll ask the owner about the rack this week.”", label:"Abebe leads"},
       "Notice what Abebe doesn’t do: he never says which place he prefers. His job is to make sure every view is heard and that the meeting ends with a decision."
@@ -1213,7 +1213,7 @@ ICA.addUnit({
       {ex:"1. “They say the party costs three thousand dollars and not everyone comes. But canceling it loses one of the few times the whole team meets, because we work on three different floors and two shifts. Therefore, instead of canceling, we could hold it at lunchtime, so more people can come for less money.”\n\n2. “They say online classes save students travel time, and that’s true. But time saved isn’t the only thing that matters, because many students say they speak far less on screen. Therefore, for speaking classes at least, we should keep some lessons in person.”", label:"Model rebuttals"},
       "Notice that the second one weighs: it accepts the time saving and argues that speaking practice matters more for these classes."
     ]},
-    {h:"Worked example: hot-desking", body:[
+    {h:"Example: hot-desking", body:[
       "A company is debating hot-desking: no fixed desks, people sit wherever there is space. Ana has argued for it. Nikhil answers.",
       {ex:"“Ana’s case, as I understand it, is this: half our desks are empty on most days, so we pay for space we don’t use. With hot-desking, we could rent a smaller floor and save about a fifth of the rent. Is that fair, Ana? (‘Yes.’) I agree we waste space, and I hadn’t realized how much until she showed the numbers.\nBut the saving may be smaller than it looks, because people will lose time finding a desk and setting up each morning. If that’s ten minutes a day for each of eighty people, it adds up to more than thirteen hours of work time every day.\nSo even if the rent saving is real, we should check the time cost first. Could we try it on one floor for a month?”", label:"Nikhil’s rebuttal"},
       "Nikhil followed Rapoport’s rules (restate, agree, learned), then used the four steps, aimed at the evidence (the size of the saving) and weighed with “even if”."
@@ -1365,7 +1365,7 @@ ICA.addUnit({
       {list:["**Leave a way out.** “Given what we knew last month, your plan made sense.”","**Don’t demand an admission.** “So you admit you were wrong?” makes people defend their old view.","**Welcome the update.** “That’s generous of you. Thanks.”","**Give it time.** Many people change their minds after the conversation, not during it."]},
       "Notice that these are the same moves that keep a disagreement an argument, not a quarrel (lesson 1)."
     ]},
-    {h:"Worked example: the cashless fair", body:[
+    {h:"Example: the cashless fair", body:[
       "Yusuf, the treasurer of a school parents’ group, argued that this year’s fair should take cards only, no cash. Teresa disagreed.",
       {ex:"Teresa: “Last year about a third of our sales were cash, and many of those were grandparents and children with pocket money. If we go card-only, we may lose most of those sales.”\nYusuf: “I hadn’t looked at who paid cash. That changes things. I still think cash is a lot of work to count and carry, so I’m not going all the way. Could we take cards everywhere, and cash at two tables only? Thanks, Teresa. The grandparents were the part I was missing.”", label:"Yusuf updates, partly"},
       "Yusuf named what changed his mind, said which part he still held, offered a new plan and gave credit. Nobody “won”, and the fair got a better plan."

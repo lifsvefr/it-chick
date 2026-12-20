@@ -318,7 +318,7 @@ ICA.addUnit({
     ]},
     {h:"The past perfect and the perfect progressive", body:[
       "The **past perfect** looks back from a time in the past. It tells us that one situation came before another past situation or time.",
-      {ex:"When Mei arrived, the film had started.\n(the film started first; Mei arrived second)\n\nShe was tired because she had been working all night.\n(the work came first and explains the tiredness)", label:"Worked example", mono:true},
+      {ex:"When Mei arrived, the film had started.\n(the film started first; Mei arrived second)\n\nShe was tired because she had been working all night.\n(the work came first and explains the tiredness)", label:"Example", mono:true},
       "The past perfect is often optional when the order is clear from words such as *before* and *after*: *After she left* and *After she had left* are both correct. It is needed when the order would not be clear otherwise: *When I got home, they ate* (they ate after I arrived) and *When I got home, they had eaten* (they finished before).",
       "The **perfect progressive** (*have been -ing*) puts the focus on an activity that continues up to now, or has just stopped with a visible result. *I’ve been waiting for an hour* stresses the activity and its length. *You’re wet. Have you been running?* asks about an activity with a result you can see. With state verbs and *for* or *since*, the simple perfect is usual: *I’ve known her since 2015.*",
       {tip:"A quick guide for *for* and *since*: use **for** with a length (*for ten years, for an hour*) and **since** with a starting point (*since 2019, since Monday, since I was ten*). Both go with the present perfect when the situation is not over."}
@@ -554,7 +554,7 @@ ICA.addUnit({
     ]},
     {h:"Giving a short explanation", body:[
       "A good explanation of a tense or aspect point is short, in plain words, and has one real example. It uses at most one new grammar term, and explains it.",
-      {ex:"Question: Why can’t I say “I have seen him yesterday”?\n\nExplanation: The present perfect connects a past situation with now. “Yesterday” names a finished time, which is separate from now. So use the simple past: “I saw him yesterday.” If you do not name a time, the perfect is fine: “I’ve seen him.”", label:"Worked example", mono:true},
+      {ex:"Question: Why can’t I say “I have seen him yesterday”?\n\nExplanation: The present perfect connects a past situation with now. “Yesterday” names a finished time, which is separate from now. So use the simple past: “I saw him yesterday.” If you do not name a time, the perfect is fine: “I’ve seen him.”", label:"Example", mono:true},
       "Here is a checklist you can use for any tense or aspect question.",
       {ol:[
         "Ask: **what time frame?** Is it finished, or does it include now?",

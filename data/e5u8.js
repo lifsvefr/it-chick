@@ -58,7 +58,7 @@ ICA.addUnit({
         "**A state or a progressive.** *He must be tall. She must be working.* These suggest a conclusion. Rules and permission are usually about actions you can do or not do: *You must wait.*",
         "**A person who can decide.** If someone has power over the action (a teacher, a rule), the meaning is often deontic."
       ]},
-      {ex:"Same words, two meanings\n\nHe must be at the station.\n  Epistemic: I conclude that he is there. (His coat is in the hall, and the train leaves soon.)\n  Deontic: He is required to be there. (The manager told him to wait.)\n\nIt is the situation that decides. In writing, a sentence alone can be unclear.", label:"Worked example", mono:true}
+      {ex:"Same words, two meanings\n\nHe must be at the station.\n  Epistemic: I conclude that he is there. (His coat is in the hall, and the train leaves soon.)\n  Deontic: He is required to be there. (The manager told him to wait.)\n\nIt is the situation that decides. In writing, a sentence alone can be unclear.", label:"Example", mono:true}
     ]},
     {h:"Negatives need care", body:[
       "The negative of a modal does not always negate the same part of the meaning. Three pairs cause the most trouble.",
@@ -455,7 +455,7 @@ ICA.addUnit({
       "The passive is a tool, not an error. It is useful in five situations.",
       {table:[["Reason","Example"],["The doer is unknown","*My bike was stolen.*"],["The doer is obvious or unimportant","*The suspect was arrested. English is spoken in many countries.*"],["The receiver is the topic","*Maria joined the company in 2020. She was promoted last year.* The second sentence keeps *she* as the topic."],["A long agent goes at the end","*The proposal was rejected by a committee of senior staff who had reviewed every budget line.*"],["A formal or impersonal style","*Samples were stored at 4 °C. Visitors are asked to sign in.*"]]},
       "Flow is a good test. Read two versions of a short paragraph.",
-      {ex:"Active only:\nA famous architect designed the library. Fire destroyed it in 1950. Workers rebuilt it in 1955.\n\nWith passives:\nThe library was designed by a famous architect. It was destroyed by fire in 1950 and rebuilt in 1955.\n\nIn the second version, *the library* stays the topic, and the sentences connect.", label:"Worked example", mono:true},
+      {ex:"Active only:\nA famous architect designed the library. Fire destroyed it in 1950. Workers rebuilt it in 1955.\n\nWith passives:\nThe library was designed by a famous architect. It was destroyed by fire in 1950 and rebuilt in 1955.\n\nIn the second version, *the library* stays the topic, and the sentences connect.", label:"Example", mono:true},
       "The passive is a worse choice when the doer matters and the reader wants to know who it was, when the sentence is long and awkward (*It was decided that the report would be written*), or when a chain of passives makes the reader work. Writing guides often say “avoid the passive.” That advice is a style choice, not a grammar rule. Guides also often mislabel sentences: *It was raining* and *She was tired* are not passives."
     ]},
     {h:"Testing for a passive", body:[

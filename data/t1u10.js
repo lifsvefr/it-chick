@@ -168,7 +168,7 @@ ICA.addUnit({
       },
       {
        "ex": "Priya chairs a community garden. She has 10 minutes at the residents’ meeting.\n\nAudience: about 40 neighbors, mixed ages, in a hall. Most have walked past the garden; few have worked in it.\nThey care about: their free time, fresh food, a tidy street.\nPurpose (persuasive): at least six people sign up to volunteer on Saturdays.\n\nNotice what is missing: the garden’s whole history, the full budget and the planting calendar. They interest Priya, but they don’t serve the purpose.",
-       "label": "Worked example: an audience and purpose card"
+       "label": "Example: an audience and purpose card"
       },
       {
        "fig": "<svg viewBox=\"0 0 340 330\"><defs><marker id=\"m10a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><rect class=\"d-lup\" x=\"20\" y=\"8\" width=\"300\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"31\" text-anchor=\"middle\">1. Audience</text><text class=\"s\" x=\"170\" y=\"52\" text-anchor=\"middle\">who · what they know · what they care about</text><path class=\"d-ink\" d=\"M170,67 L170,88\" stroke-width=\"2\" marker-end=\"url(#m10a1)\"/><rect class=\"d-gold\" x=\"20\" y=\"90\" width=\"300\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"113\" text-anchor=\"middle\">2. Purpose</text><text class=\"s\" x=\"170\" y=\"134\" text-anchor=\"middle\">what should change for them afterward</text><path class=\"d-ink\" d=\"M170,149 L170,170\" stroke-width=\"2\" marker-end=\"url(#m10a1)\"/><rect class=\"d-rose\" x=\"20\" y=\"172\" width=\"300\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"195\" text-anchor=\"middle\">3. Main message</text><text class=\"s\" x=\"170\" y=\"216\" text-anchor=\"middle\">one sentence that makes a claim</text><path class=\"d-ink\" d=\"M170,231 L170,252\" stroke-width=\"2\" marker-end=\"url(#m10a1)\"/><rect class=\"d-sage\" x=\"20\" y=\"254\" width=\"300\" height=\"66\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"277\" text-anchor=\"middle\">4. Everything else</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">points, slides, pictures: only what</text><text class=\"s\" x=\"170\" y=\"314\" text-anchor=\"middle\">supports the message</text></svg>",
@@ -536,7 +536,7 @@ ICA.addUnit({
       },
       {
        "ex": "Priya’s talk is persuasive, so she uses a shorter form of the first order: the problem, then the solution, then the next step.\n\nOpening: “Last Saturday the garden gate was locked by 11.”\nPoint 1: Saturdays are at risk: only four regular volunteers.\nPoint 2: Six more people, two hours a month each, would cover it.\nPoint 3: No experience needed, and volunteers take food home.\nClose: “Six of us can keep it open. Sign up on the sheet by the door tonight.”",
-       "label": "Worked example: a shape for a 10-minute talk"
+       "label": "Example: a shape for a 10-minute talk"
       },
       {
        "h": "Your turn 1"
@@ -583,7 +583,7 @@ ICA.addUnit({
       },
       {
        "ex": "Dmitri has a 20-minute slot at a staff training day. The organizer wants 5 minutes for questions, and the chair needs 1 minute to introduce him.\n\nTalking time: 20 − 5 − 1 = 14 minutes.\nAt roughly one minute per slide, that is about 14 slides at most. His first storyboard had 26 boxes, so he merges or cuts about half before building anything.",
-       "label": "Worked example: from time slot to slide count"
+       "label": "Example: from time slot to slide count"
       },
       {
        "h": "Your turn 3"
@@ -1223,7 +1223,7 @@ ICA.addUnit({
       "The “Slide title” and “Screen readers” rows matter more than they look. A [[screen-reader|screen reader]], as Unit 8 showed, is software that reads the screen aloud. It announces each slide by its title. Microsoft’s accessibility guidance asks for a unique, descriptive title on every slide. A title typed into a loose box doesn’t count.",
       {
        "ex": "Kenji built 20 slides by deleting the placeholders and drawing his own text boxes, because he liked placing things by hand. His society then asked everyone to switch to the official theme. The colors changed, but every one of his boxes stayed put, in the old font, on top of the new logo. He spent an evening fixing slides by hand.\n\nWith placeholders, the theme change would have taken seconds. In PowerPoint, **Home → Reset** puts a slide’s placeholders back to the layout’s positions and formatting.",
-       "label": "Worked example: why placeholders pay off"
+       "label": "Example: why placeholders pay off"
       },
       "To change how a slide is arranged, change its **layout** instead of moving boxes by hand. The text you typed moves into the new layout’s placeholders.",
       {
@@ -1639,7 +1639,7 @@ ICA.addUnit({
       "Research on learning from words and pictures points the same way. In experiments by Richard Mayer and colleagues, people generally learned better from spoken words plus relevant pictures. They learned less well when the spoken words were also printed on screen. Microsoft’s rehearsal tool, Speaker Coach, even warns presenters who read their slide text aloud.",
       {
        "ex": "Before: a slide titled “Volunteering” with nine bullet points copied from the garden’s handbook, each a full sentence.\n\nAfter: the headline “Two hours a month keeps the garden open”, a photo of three volunteers at work, and nothing else. Priya says the details aloud; the nine bullet points move to a one-page handout people can take home.",
-       "label": "Worked example: from document to slide"
+       "label": "Example: from document to slide"
       },
       "This doesn’t mean “no words”. Headlines, labels, key numbers and short lists help, especially for people who are deaf, hard of hearing or listening in a second language. Write a **headline sentence** that states the slide’s point, show the evidence, and keep the paragraphs for your notes or a handout.",
       {
@@ -1932,7 +1932,7 @@ ICA.addUnit({
       "The **source** is the website that holds the picture and its license, such as Wikimedia Commons or Flickr. A search engine, such as Google Images, only helps you find pictures, so it is never the source. Click through from the search result to the picture’s own page, and name that site in your credit.",
       {
        "ex": "Photo: “Garden plot in spring” by K. Osei, Wikimedia Commons, CC BY 4.0",
-       "label": "Worked example: a one-line image credit",
+       "label": "Example: a one-line image credit",
        "mono": true
       },
       "For your own photo, a short “Photo: your name” is enough. If you use an AI-generated image, say so in the credit, for example “Image made with an AI tool”. Never use one in place of real evidence, such as a “photo” of an event that didn’t happen ({{ai-generated-content}}).",
@@ -1981,7 +1981,7 @@ ICA.addUnit({
       },
       {
        "ex": "Photo on Priya’s slide: “Three volunteers weeding raised beds on a sunny Saturday.”\n\nScreenshot on a training slide: “The Share button is at the top right, next to the profile picture.”\n\nChart on a sales slide: “Bar chart of bread sales by day. Sunday sells the most, 140 loaves.”\n\nDecorative leaf border: marked as decorative.",
-       "label": "Worked example: alt text that does the job"
+       "label": "Example: alt text that does the job"
       },
       {
        "h": "Your turn 3"
@@ -2597,7 +2597,7 @@ ICA.addUnit({
       "An embedded video adds its whole size to the deck. You can estimate the size from its **bit rate**: how much data the video uses each second, usually given in megabits per second ([[mbps|Mbps]]). Unit 1 showed that there are 8 bits in a byte, so you divide by 8 to get megabytes (MB).",
       {
        "ex": "Ana embeds a 2-minute video that plays at 8 megabits per second (Mbps).\n\n2 minutes = 120 seconds.\n120 s × 8 megabits per second = 960 megabits.\n960 megabits ÷ 8 bits per byte = 120 megabytes (MB).\n\nThat one video makes the deck about 120 MB: far too big for most email attachments. She uploads the video to the cloud and links to it, or trims and compresses it.",
-       "label": "Worked example: seconds × Mbps ÷ 8 = MB"
+       "label": "Example: seconds × Mbps ÷ 8 = MB"
       },
       "Sums like this are easy to get wrong by hand, so you can let a computer do them. The **Python Lab** runs real Python, a programming language, inside this app. In Python, `*` means multiply and `/` means divide, and `print( )` shows the result. Each **Try in Python Lab** button opens the Lab’s **Scratchpad**, a blank page for trying any code, with that sample already in it. Nothing there is checked or graded.",
       {
@@ -2846,7 +2846,7 @@ ICA.addUnit({
       "Notes work best as **prompts**: the point of the slide, the example you’ll use, a number you might forget, and the words that lead to the next slide. A full word-for-word script tempts you to read, and reading in a flat voice loses a room faster than any bad slide. Many speakers write the opening and the closing in full (those are the moments nerves hit hardest) and use prompts for the rest.",
       {
        "ex": "Slide 2 · “We need 6 people”\n• Now: 4 regulars, 2 moving away in spring\n• Story: last Saturday, gate locked by 11\n• Ask: “Who walked past and saw it closed?”\n→ Next: “The good news: it’s only two hours…”\n[2 min]",
-       "label": "Worked example: notes for one slide",
+       "label": "Example: notes for one slide",
        "mono": true
       },
       {
@@ -2855,7 +2855,7 @@ ICA.addUnit({
       {
        "h": "Your turn 1"
       },
-      "Open your Practice talk deck. Rewrite the notes on two slides as prompts, in the shape of the worked example: the point, one example or number, and a “Next:” line. Write your opening slide’s first two sentences in full.",
+      "Open your Practice talk deck. Rewrite the notes on two slides as prompts, in the shape of the example: the point, one example or number, and a “Next:” line. Write your opening slide’s first two sentences in full.",
       "**Expected result:** each prompt fits on three to five short lines you could read in a glance. Nothing in the notes would embarrass you if the audience read it."
      ]
     },
@@ -2872,7 +2872,7 @@ ICA.addUnit({
       },
       {
        "ex": "Lucía’s slot is 15 minutes, with 3 minutes kept for questions, so she has 12 minutes of talking time. Her first timed run took 15 minutes 45 seconds. 45 seconds is three quarters of a minute, so that is 15.75 minutes.\n\n15.75 − 12 = 3.75 minutes to cut. Her slide times show the history section takes 3 minutes and adds little to her message, so it goes. She shortens one example to save the rest.",
-       "label": "Worked example: cutting to fit"
+       "label": "Example: cutting to fit"
       },
       {
        "h": "Your turn 2"

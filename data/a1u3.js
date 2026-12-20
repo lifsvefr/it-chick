@@ -44,7 +44,7 @@ ICA.addUnit({
         "**Pitch** is how high or low a voice sounds. It depends on how fast the vocal folds vibrate. According to the US National Institute on Deafness and Other Communication Disorders (NIDCD), tighter folds give a higher voice and more relaxed folds a deeper one. Also, longer and thicker folds vibrate more slowly, which is one reason adult voices are usually deeper than children’s.",
         "**Loudness** depends mostly on breath pressure: more air pressure from below makes the folds vibrate more strongly, and the sound gets louder. This is why voice teachers say loudness should come from the breath, not from squeezing the throat."
       ]},
-      {ex:"A clinic page from the University of Minnesota gives these figures: men’s vocal folds average about 115 vibrations per second in conversation, women’s about 200. Each voice has a wide range around its average. Hertz (Hz) means “times per second”, so 200 Hz is 200 vibrations every second.", label:"Worked example: what the numbers mean"},
+      {ex:"A clinic page from the University of Minnesota gives these figures: men’s vocal folds average about 115 vibrations per second in conversation, women’s about 200. Each voice has a wide range around its average. Hertz (Hz) means “times per second”, so 200 Hz is 200 vibrations every second.", label:"Example: what the numbers mean"},
       "Your voice is not fixed. The size of your vocal folds is fixed, but how you breathe, how much tension you carry, and how you use pitch, pace and pauses are skills. Those skills are what this unit trains."
     ]},
     {h:"Feel the system working", body:[
@@ -163,7 +163,7 @@ ICA.addUnit({
     {h:"What the diaphragm does", body:[
       "The [[diaphragm]] is a large, dome-shaped muscle under your lungs. When it tightens, it moves down and pulls air into the lungs. When it relaxes, it moves back up as you breathe out.",
       "So the diaphragm is mainly a muscle for breathing **in**. While you speak, muscles of the belly and between the ribs help control how fast the air goes **out**, so that the flow is steady. Voice teachers call this control [[breath-support|breath support]].",
-      {ex:"A coach tells Kwame: “Speak from your diaphragm!” Taken literally, this is confusing, because the diaphragm relaxes while you speak. What the coach means: breathe low and easily, let your belly and lower ribs move, and keep a steady flow of air under your words instead of squeezing your throat.", label:"Worked example: what the coach means"},
+      {ex:"A coach tells Kwame: “Speak from your diaphragm!” Taken literally, this is confusing, because the diaphragm relaxes while you speak. What the coach means: breathe low and easily, let your belly and lower ribs move, and keep a steady flow of air under your words instead of squeezing your throat.", label:"Example: what the coach means"},
       {tip:"A quick check: put one hand on your belly and one on your upper chest. Breathe in through your nose. For an easy speech breath, the lower hand moves more than the upper one, and your shoulders stay down."}
     ]},
     {h:"Three breathing habits that cause trouble", body:[
@@ -176,7 +176,7 @@ ICA.addUnit({
     ]},
     {h:"Plan your breath points", body:[
       "For a talk, a toast or a reading, you can plan breaths in advance. Mark **//** where you will stop and take a breath, and **/** where you can pause and take a quick extra breath if you need one. You don’t have to breathe at every **/**: it shows a safe place, not an order. Good places are periods, commas around a phrase, and the gap before a new idea or a list.",
-      {ex:"Thank you all for coming tonight. / Before we start, / I want to say a special thank-you to the kitchen team, / who cooked for sixty people / with one oven and a lot of patience. // Our first speaker is Leila Haddad, / who has run the youth soccer program for ten years.", label:"Worked example: a script with breath marks"},
+      {ex:"Thank you all for coming tonight. / Before we start, / I want to say a special thank-you to the kitchen team, / who cooked for sixty people / with one oven and a lot of patience. // Our first speaker is Leila Haddad, / who has run the youth soccer program for ten years.", label:"Example: a script with breath marks"},
       "Notice that the marks follow the meaning. A breath after “team” or “people” sounds natural. A breath after “special” or “the” would cut a phrase in half.",
       {h:"Your turn 1"},
       "Copy this paragraph into your notes. Mark **//** where you will take a breath and **/** where you may take a quick extra one.",
@@ -301,7 +301,7 @@ ICA.addUnit({
         "**Shoulders:** Let them be wide and down, not pulled back like a soldier’s.",
         "**Jaw and face:** Keep them loose, with your teeth slightly apart when your mouth is closed."
       ]},
-      {ex:"Before: Javier sits on a low sofa, laptop on his knees, chin pushed toward the screen, shoulders up. His voice on the call sounds tight and quiet. After: he moves to a table, raises the laptop on a pile of books, sits near the front of the chair and lets his shoulders drop. With the same effort, his voice sounds fuller and steadier.", label:"Worked example: the laptop slump"}
+      {ex:"Before: Javier sits on a low sofa, laptop on his knees, chin pushed toward the screen, shoulders up. His voice on the call sounds tight and quiet. After: he moves to a table, raises the laptop on a pile of books, sits near the front of the chair and lets his shoulders drop. With the same effort, his voice sounds fuller and steadier.", label:"Example: the laptop slump"}
     ]},
     {h:"Where tension hides", body:[
       "Tension usually builds in the same places. Check them one at a time:",
@@ -426,7 +426,7 @@ ICA.addUnit({
         "[[voice-projection|Projection]] is making your voice carry to every listener, including the back row, so they hear the words clearly without effort. It uses breath energy, an open mouth and clear consonants as well as loudness."
       ]},
       "The public speaking textbook *Exploring Public Speaking* says the volume you use should fit the size of the audience and the room. Too soft, and people struggle to hear and may stop trying. Too loud, and they may feel you are shouting at them.",
-      {ex:"Grace reads a notice to forty people in a school hall. She speaks at her kitchen-table volume. The front row hears her; the back row hears “…the parking lot… Thursday…”. Next time, she imagines she is talking to the people in the last row, takes a fuller breath, and opens her mouth more on each word. She isn’t shouting, but everyone hears her.", label:"Worked example: talking to the back row"}
+      {ex:"Grace reads a notice to forty people in a school hall. She speaks at her kitchen-table volume. The front row hears her; the back row hears “…the parking lot… Thursday…”. Next time, she imagines she is talking to the people in the last row, takes a fuller breath, and opens her mouth more on each word. She isn’t shouting, but everyone hears her.", label:"Example: talking to the back row"}
     ]},
     {h:"Match the volume to the situation", body:[
       {fig:'<svg viewBox="0 0 340 288"><rect class="d-sage" x="10" y="10" width="80" height="230" rx="8" stroke-width="2"/><text x="50" y="36" text-anchor="middle">Soft</text><rect class="d-gold" x="96" y="10" width="148" height="230" rx="8" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Middle</text><rect class="d-rose" x="250" y="10" width="80" height="230" rx="8" stroke-width="2"/><text x="290" y="36" text-anchor="middle">Strong</text><text class="s" x="50" y="70" text-anchor="middle">one person,</text><text class="s" x="50" y="86" text-anchor="middle">close by</text><text class="s" x="50" y="118" text-anchor="middle">a headset</text><text class="s" x="50" y="134" text-anchor="middle">or close mic</text><text class="s" x="170" y="70" text-anchor="middle">a meeting room</text><text class="s" x="170" y="86" text-anchor="middle">of 6–12 people</text><text class="s" x="170" y="118" text-anchor="middle">a video call with</text><text class="s" x="170" y="134" text-anchor="middle">a laptop mic</text><text class="s" x="170" y="166" text-anchor="middle">a classroom</text><text class="s" x="170" y="182" text-anchor="middle">of 20–30</text><text class="s" x="290" y="70" text-anchor="middle">a hall</text><text class="s" x="290" y="86" text-anchor="middle">with no mic</text><text class="s" x="290" y="118" text-anchor="middle">outdoors</text><text class="s" x="290" y="134" text-anchor="middle">or in noise</text><text class="s" x="170" y="262" text-anchor="middle">Bigger room, more people, more noise:</text><text class="s" x="170" y="278" text-anchor="middle">more energy</text></svg>', alt:"Three columns. Soft: one person close by, or a headset or close microphone. Middle: a meeting room of six to twelve people, a video call with a laptop microphone, a classroom of twenty to thirty. Strong: a hall with no microphone, outdoors or in noise. More room, more people and more noise need more energy.", cap:"A rough guide, not a rule. Rooms with hard walls, carpets or noise change it. Always check with a listener."},
@@ -441,7 +441,7 @@ ICA.addUnit({
         "**Open mouth:** open the jaw more than in conversation. A closed mouth muffles the sound.",
         "**Clear consonants:** sounds like t, d, k, p and s help words carry. A microphone, as *Exploring Public Speaking* puts it, “only amplifies, it does not clarify”, and neither does extra loudness."
       ]},
-      {ex:"The acting teacher in *Exploring Public Speaking* never tells students to be “louder”. He says that order makes people push from the throat. Instead, he asks them to make the message more urgent or important, and the breath and volume follow.", label:"Worked example: “more urgent”, not “louder”"},
+      {ex:"The acting teacher in *Exploring Public Speaking* never tells students to be “louder”. He says that order makes people push from the throat. Instead, he asks them to make the message more urgent or important, and the breath and volume follow.", label:"Example: “more urgent”, not “louder”"},
       {warn:"If projecting makes your throat hurt or your voice hoarse, stop and rest. Ask for a microphone next time. The US NIDCD advises using a microphone when appropriate and not straining your voice over noise."}
     ]},
     {h:"Match the volume", body:[
@@ -561,7 +561,7 @@ ICA.addUnit({
         "Your [[habitual-pitch|habitual pitch]] is the level you usually speak around. A clinic page from the University of Minnesota gives averages of about 115 Hz for men and 200 Hz for women in conversation. Children’s voices are higher, and every adult voice differs from these averages.",
         "Your [[pitch-range|pitch range]] is the distance between the lowest and highest notes you use while speaking. In lively conversation, most people use a wide range without thinking."
       ]},
-      {ex:"Kenji has a fairly high voice and Ana a fairly low one. Both are easy to follow, because their voices move: up on new or surprising information, down at the end of a finished idea. When Kenji reads a report aloud, though, his pitch hardly moves, and listeners drift away.", label:"Worked example: movement matters more than height"},
+      {ex:"Kenji has a fairly high voice and Ana a fairly low one. Both are easy to follow, because their voices move: up on new or surprising information, down at the end of a finished idea. When Kenji reads a report aloud, though, his pitch hardly moves, and listeners drift away.", label:"Example: movement matters more than height"},
       {warn:"Don’t force your voice much lower or higher than is comfortable for long periods. If speaking at a new pitch tires your voice or makes it hoarse, go back to your easy pitch. A speech-language pathologist can help if you want to change your pitch for any reason."}
     ]},
     {h:"What pitch movement tells the listener", body:[
@@ -691,7 +691,7 @@ ICA.addUnit({
     {h:"Measuring pace", body:[
       {lead:"Pace is easy to measure: count the words, time the talk, divide."},
       "Your [[speaking-rate|speaking rate]] is usually measured in [[words-per-minute|words per minute]] (wpm):",
-      {ex:"wpm = number of words ÷ number of minutes\n\nExample: the garden notice has 104 words. Ravi reads it in 45 seconds, which is 0.75 minutes.\n104 ÷ 0.75 = about 139 wpm.", label:"Worked example: from seconds to wpm", mono:true},
+      {ex:"wpm = number of words ÷ number of minutes\n\nExample: the garden notice has 104 words. Ravi reads it in 45 seconds, which is 0.75 minutes.\n104 ÷ 0.75 = about 139 wpm.", label:"Example: from seconds to wpm", mono:true},
       "To turn seconds into minutes, divide by 60: 45 seconds ÷ 60 = 0.75 minutes. Or use this shortcut: wpm = words × 60 ÷ seconds. For Ravi, 104 × 60 ÷ 45 = about 139.",
       {tip:"The Speaking Lab can show your pace in words per minute after a take, if your browser can turn speech into text. If it can’t, use the time it shows and count the words yourself."}
     ]},
@@ -718,7 +718,7 @@ ICA.addUnit({
     ]},
     {h:"Timing a script", body:[
       "You can use pace to plan. Rose suggests a simple estimate: divide the number of words by 150 to get the number of minutes.",
-      {ex:"A 600-word welcome speech: 600 ÷ 150 = 4 minutes.\nYou have only 3 minutes, and you speak at about 130 wpm: 3 × 130 = 390 words. Cut the script to about 390 words.", label:"Worked example: does it fit?", mono:true},
+      {ex:"A 600-word welcome speech: 600 ÷ 150 = 4 minutes.\nYou have only 3 minutes, and you speak at about 130 wpm: 3 × 130 = 390 words. Cut the script to about 390 words.", label:"Example: does it fit?", mono:true},
       "Always test the estimate by reading the script aloud with a timer. Pauses, stories and audience laughter all add time.",
       {warn:"Don’t solve a time problem by speaking faster. Cut words instead. Listeners can’t slow you down, and rushed speech is the most common pace problem."}
     ]},
@@ -818,7 +818,7 @@ ICA.addUnit({
     {h:"Three kinds of pause", body:[
       {table:[["Kind","Where","Typical length"],["Between ideas","At periods, between sections, before a list","Short to medium"],["For emphasis","Just before or just after the key point","Medium to long"],["For thinking","When you need the next word or idea","As long as you need, if silent"]]},
       "An [[emphatic-pause|emphatic pause]] is the most powerful. Compare these two versions of the same line:",
-      {ex:"Version A: “We tested the new design with forty users and thirty-eight of them preferred it so we’re going ahead.”\n\nVersion B: “We tested the new design with forty users. | And thirty-eight of them | preferred it. || So we’re going ahead.”", label:"Worked example: the same words, with and without pauses"},
+      {ex:"Version A: “We tested the new design with forty users and thirty-eight of them preferred it so we’re going ahead.”\n\nVersion B: “We tested the new design with forty users. | And thirty-eight of them | preferred it. || So we’re going ahead.”", label:"Example: the same words, with and without pauses"},
       "In Version B, a short pause (|) separates the setup from the result, and a longer pause (||) lets “thirty-eight… preferred it” land before the decision. Nothing about the words changed."
     ]},
     {h:"Mark the pauses", body:[
@@ -939,7 +939,7 @@ ICA.addUnit({
     {h:"Emphasis carries meaning", body:[
       {lead:"In English, which word you stress is part of what you say."},
       "[[vocal-emphasis|Emphasis]] means making one word or phrase stand out from the words around it. In English, the strongest stress in a phrase usually falls on the most important new information. Stress used to point out a contrast is [[contrastive-stress|contrastive stress]].",
-      {ex:"**I** didn’t say she took the money. (Someone else said it.)\nI **didn’t** say she took the money. (I deny saying it.)\nI didn’t **say** she took the money. (I suggested it, but didn’t say it.)\nI didn’t say **she** took the money. (Someone else took it.)\nI didn’t say she **took** the money. (She borrowed it, perhaps.)\nI didn’t say she took **the** money. (Not that particular money.)\nI didn’t say she took the **money**. (She took something else.)", label:"Worked example: one sentence, seven meanings"},
+      {ex:"**I** didn’t say she took the money. (Someone else said it.)\nI **didn’t** say she took the money. (I deny saying it.)\nI didn’t **say** she took the money. (I suggested it, but didn’t say it.)\nI didn’t say **she** took the money. (Someone else took it.)\nI didn’t say she **took** the money. (She borrowed it, perhaps.)\nI didn’t say she took **the** money. (Not that particular money.)\nI didn’t say she took the **money**. (She took something else.)", label:"Example: one sentence, seven meanings"},
       "The How English Works unit covers sentence stress and the [[nucleus]] in detail ({{stress-timing-and-rhythm|Stress, rhythm and timing}}). This lesson uses those ideas for speaking to people."
     ]},
     {h:"Four tools for emphasis", body:[
@@ -967,7 +967,7 @@ ICA.addUnit({
     ]},
     {h:"When everything is stressed, nothing is", body:[
       "Some speakers, especially when nervous or trying to sound energetic, stress almost every word. Others stress the last word of every sentence, whatever it is. Both habits hide the real key words.",
-      {ex:"Over-stressed: “We REALLY NEED EVERYONE to SEND their REPORTS by FRIDAY because the AUDIT STARTS on MONDAY.”\n\nBetter: “We need everyone to send their reports by **Friday**, | because the audit starts on **Monday**.”", label:"Worked example: too much emphasis"},
+      {ex:"Over-stressed: “We REALLY NEED EVERYONE to SEND their REPORTS by FRIDAY because the AUDIT STARTS on MONDAY.”\n\nBetter: “We need everyone to send their reports by **Friday**, | because the audit starts on **Monday**.”", label:"Example: too much emphasis"},
       "A useful guide: **one main stress per phrase**. In a talk, mark one key word in each phrase or sentence before you practice. *Communication in Practice* suggests a similar exercise: choose a few words in each sentence that you will “hammer” before you read a paragraph aloud."
     ]},
     {h:"Seven meanings, out loud", body:[
@@ -1073,7 +1073,7 @@ ICA.addUnit({
       {table:[["Dial","Lesson","Turn it up for…","Turn it down for…"],["Volume","4","A call to action, excitement","A secret, a sad moment, a close aside"],["Pitch","5","Surprise, questions, energy","A serious point, a firm finish"],["Pace","6","A familiar story, light parts","Key facts, numbers, the main point"],["Pause","7","Before a key point","A light, familiar part that should keep moving"],["Emphasis","8","New and contrasting words","Known and grammar words"]]}
     ]},
     {h:"Variety follows the meaning", body:[
-      {ex:"Ines tells her team about a hard week:\n\n(Normal pace, middle volume) “On Monday, the server went down.\n(Faster, lighter) We tried the usual fixes: restart, check the cables, call support.\n(Slower, lower) Nothing worked.\n(Pause) ||\n(Higher, warmer) Then Bao, who joined us three weeks ago, asked one question:\n(Slow, clear) ‘Has anyone checked the power supply?’\n(Pause, then a smile in the voice) || Nobody had.”", label:"Worked example: a story with variety"},
+      {ex:"Ines tells her team about a hard week:\n\n(Normal pace, middle volume) “On Monday, the server went down.\n(Faster, lighter) We tried the usual fixes: restart, check the cables, call support.\n(Slower, lower) Nothing worked.\n(Pause) ||\n(Higher, warmer) Then Bao, who joined us three weeks ago, asked one question:\n(Slow, clear) ‘Has anyone checked the power supply?’\n(Pause, then a smile in the voice) || Nobody had.”", label:"Example: a story with variety"},
       "Each change matches what the words are doing. The quick list of failed fixes is lighter and faster because the details don’t matter much. “Nothing worked” is slower and lower because it is the low point. The pause before Bao’s question builds attention, and his question is slow so everyone hears it.",
       {tip:"A smile changes the shape of the mouth, and so the sound. In a small 1980 study by Vivien Tartter, listeners picked out speech said with a smile more often than chance. On the phone, a real smile can add warmth."}
     ]},
@@ -1098,7 +1098,7 @@ ICA.addUnit({
         "**Too little:** a [[monotone]], with one speed and one volume. It is common when you read aloud, when you are nervous, or when you are bored by your own material.",
         "**Too much:** constant big changes, a “sing-song” voice, or a dramatic “announcer” voice. Listeners notice the voice instead of the message. *Exploring Public Speaking* says this happens sometimes with nerves."
       ]},
-      {ex:"Rafael sounds flat when he reads. His colleague suggests: “Don’t read it to us. Tell it to me.” Rafael looks at one colleague and explains the report as if to a friend. His voice starts moving by itself. Speaking to one person is often the fastest cure for a monotone.", label:"Worked example: tell it to one person"},
+      {ex:"Rafael sounds flat when he reads. His colleague suggests: “Don’t read it to us. Tell it to me.” Rafael looks at one colleague and explains the report as if to a friend. His voice starts moving by itself. Speaking to one person is often the fastest cure for a monotone.", label:"Example: tell it to one person"},
       "Variety is not the same as accent. You can have rich, clear variety in any accent of English. The aim is clarity and interest, not a particular way of sounding."
     ]},
     {h:"Tell a short story", body:[
@@ -1209,7 +1209,7 @@ ICA.addUnit({
         "**Boom:** many directional microphones make low sounds stronger as you get very close. This is the [[proximity-effect|proximity effect]]. The microphone maker Neumann explains that omnidirectional microphones don’t have it. To fix it, move back a little.",
         "**Squeal:** a high screech happens when the sound from a loudspeaker goes back into the microphone and around again. To fix it, don’t walk in front of the loudspeakers, and don’t point a microphone at them."
       ]},
-      {ex:"Before: Babajide holds the microphone touching his lips. Every “p” in “people” and “project” thumps, and his voice booms. After: he holds it a little below his chin, pointing up at his mouth. The pops stop, and his voice sounds like his normal voice, just louder.", label:"Worked example: too close"}
+      {ex:"Before: Babajide holds the microphone touching his lips. Every “p” in “people” and “project” thumps, and his voice booms. After: he holds it a little below his chin, pointing up at his mouth. The pops stop, and his voice sounds like his normal voice, just louder.", label:"Example: too close"}
     ]},
     {h:"Diagnose the problem", body:[
       {h:"Your turn 1"},
@@ -1343,7 +1343,7 @@ ICA.addUnit({
         "**Avoid the extremes**: screaming and whispering.",
         "**Don’t cradle the phone** between your ear and shoulder (lesson 3)."
       ]},
-      {ex:"A warm drink can feel good on a sore throat, but it doesn’t touch the vocal folds. When you swallow, the vocal folds close and the drink goes down the food pipe. Water helps because your whole body, including the folds, needs it, not because it washes over them.", label:"Worked example: where does the tea go?"}
+      {ex:"A warm drink can feel good on a sore throat, but it doesn’t touch the vocal folds. When you swallow, the vocal folds close and the drink goes down the food pipe. Water helps because your whole body, including the folds, needs it, not because it washes over them.", label:"Example: where does the tea go?"}
     ]},
     {h:"Sort the habits", body:[
       {h:"Your turn 1"},

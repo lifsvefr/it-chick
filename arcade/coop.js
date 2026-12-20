@@ -294,7 +294,7 @@ var CORE = (function(){
   }
   var JP = /[぀-ヿ㐀-䶿一-鿿！-｠]/;
   var REF = /\b(all|none|both|neither) (of )?(the )?(above|these|options|answers)\b|^\s*(both|neither|all of|none of)\b|\b(option|answer) [A-D]\b|\b[A-D] (and|or) [A-D]\b/i;
-  /* items that only make sense inside their lesson (a unit, a lab, a worked example or project the learner made there),
+  /* items that only make sense inside their lesson (a unit, a lab, an example or project the learner made there),
      found in the Dec 2026 play-test (reviews/2026-12-arcade/coop-playtest.md); tools/build_coop_bank.js reports the count */
   var CTX = /\b(this|that|next|previous|earlier) (lesson|unit|course|track|module)\b|\bthe (lesson|course)\b|\b(lesson|unit) \d+\b|\bcovered in\b|\b(according to|from|in) (this|the) (reading|text|example|study|case|video)\b|\b(shown|listed|given|described|quoted|the [a-z]+) (above|below)\b|\b(above|below)\s*[?:.]?\s*$|\b(in|on|from|see|use|using) the (figure|card|lab|table|chart|graph|diagram|picture|image|screenshot|worksheet|rubric|checklist)\b|\b(Design|Formula|Web|Python|Data|Citation|Write|Writing|Kanji) Lab\b|\b(Color|Type) Studio\b|\bLicense Chooser\b|\bChick Code\b|\byour (final|photo story|poster|project|portfolio|draft|before[- ]and[- ]after|own notes)\b|\brubric\b|\bfour-step\b|\bsix-question\b|\btrack[’']s\b|\bphone version of (the|a)\b|\bdescribed (here|earlier)\b|\bthe (method|model|framework|steps) (from|in) (this|the)\b/i;
   /* in the answers, only names of the site's tools and its units or lessons give a lesson away */

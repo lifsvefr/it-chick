@@ -42,7 +42,7 @@ ICA.addUnit({
     {h:"Hearing and listening are not the same", body:[
       "**Hearing** is what your ears and brain do with sound. It happens without effort. You hear the fridge, the traffic and the person at the next table, whether you want to or not.",
       "**Listening** is something you do on purpose. The International Listening Association defines it as “the process of receiving, constructing meaning from, and responding to spoken and/or nonverbal messages”. Notice the three verbs. You take the message in, you work out what it means, and you respond.",
-      {ex:"Kofi is cooking. His sister Ama says from the other room: “Can you pick up Grandma on Thursday? My car’s at the garage.”\nKofi: “Mm-hm.”\n\nOn Thursday, Grandma waits at the bus stop. Kofi says, “I heard you, but I didn’t really take it in.”", label:"Worked example: heard, but not listened"},
+      {ex:"Kofi is cooking. His sister Ama says from the other room: “Can you pick up Grandma on Thursday? My car’s at the garage.”\nKofi: “Mm-hm.”\n\nOn Thursday, Grandma waits at the bus stop. Kofi says, “I heard you, but I didn’t really take it in.”", label:"Example: heard, but not listened"},
       "Kofi heard every word. He did not build the meaning (“I need to drive on Thursday”), and his “Mm-hm” was a response to the sound, not to the message. Ama had no way of knowing that.",
       "Listening is the part of [[comm-feedback|feedback]] that the speaker cannot see. Unit 1 described communication as two people building meaning together ([[transactional-model]]). Listening is the listener’s half of that work."
     ]},
@@ -85,7 +85,7 @@ ICA.addUnit({
       "A purpose tells your spare thinking time what to do. Later lessons take each purpose in turn: active and empathic listening for people, critical listening for claims, and notes for meetings.",
       ]},
     {h:"One message, two listeners", body:[
-      {ex:"Before: Sione listens to his landlord’s voice message while answering an email. Later he remembers “something about water”.\n\nAfter: Before he presses play, Sione thinks, “Purpose: act on it. Who, what, when.” Then he stops typing and listens. He hears the details: the water will be off on Tuesday from 9 to 12 for pipe repairs, so he should fill a kettle the night before.", label:"Worked example: one message, two listeners"},
+      {ex:"Before: Sione listens to his landlord’s voice message while answering an email. Later he remembers “something about water”.\n\nAfter: Before he presses play, Sione thinks, “Purpose: act on it. Who, what, when.” Then he stops typing and listens. He hears the details: the water will be off on Tuesday from 9 to 12 for pipe repairs, so he should fill a kettle the night before.", label:"Example: one message, two listeners"},
       {h:"Your turn 3"},
       "Clip 2 plays below. It is a voice message for Amir, from his dentist’s office. Amir is your roommate and he is out. Listen once with a clear purpose (act on it: who, what, by when). You may replay it only to check the numbers. Then record what you would tell Amir, in 45 seconds or less.",
       {ex:"Clip 2 plays here: a voice message for Amir. Listen once, then record what you would tell him.", label:"Clip 2 (audio)", listen:"a1u2-l1-a2"},
@@ -205,7 +205,7 @@ ICA.addUnit({
       "Most of the hard barriers are in the listener’s mind. These four are common enough to have names.",
       {list:["**Assumptions.** You decide what the speaker means before they finish. Your brain fills the gap with what you expected.","**[[selective-listening|Selective listening]].** You hear only the parts that interest you or agree with you, and let the rest pass.","**[[defensive-listening|Defensive listening]].** You hear an attack where there may be none. “Can we look at the budget?” becomes “You did the budget wrong.”","**[[reply-rehearsing|Reply-rehearsing]].** You plan what you will say next, so your attention leaves the speaker."]},
       "The textbook *Communication in Practice* (Chapter 4) also names **strong emotional reactions** and **failure to see relevance**. A word, a topic or a tone can trigger a feeling. When it does, attention moves inward. And when a talk seems to have nothing to do with you, attention drifts away.",
-      {ex:"Paolo: I’ve looked at the sales numbers, and I think—\nLin (thinking): He’s going to blame my region again. I’ll tell him about the delivery delays.\nPaolo: —your region did better than anyone expected, given the delivery delays. I’d like you to present it on Friday.\nLin: Well, the delays weren’t my fault!\nPaolo: …I know. That’s what I said.", label:"Worked example: defensive listening and reply-rehearsing"},
+      {ex:"Paolo: I’ve looked at the sales numbers, and I think—\nLin (thinking): He’s going to blame my region again. I’ll tell him about the delivery delays.\nPaolo: —your region did better than anyone expected, given the delivery delays. I’d like you to present it on Friday.\nLin: Well, the delays weren’t my fault!\nPaolo: …I know. That’s what I said.", label:"Example: defensive listening and reply-rehearsing"},
       "Lin expected criticism (assumption), heard an attack (defensive listening) and planned her answer (reply-rehearsing). She missed the compliment and the request."
     ]},
     {h:"Fixing barriers in the mind", body:[
@@ -254,7 +254,7 @@ ICA.addUnit({
       ["Reply-rehearsing","Ama prepares her counter-argument while Joel is still explaining","Her attention moves to her own next words."],
       ["Assumption","Diego finishes the speaker’s sentence in his head, and gets it wrong","He filled the gap with what he expected."]
     ]},
-    {id:"a1u2-l2-x3", after:3, type:"mcq", q:"In the worked example, why did Lin miss Paolo’s compliment?", options:[
+    {id:"a1u2-l2-x3", after:3, type:"mcq", q:"In the example, why did Lin miss Paolo’s compliment?", options:[
       {t:"Paolo spoke too fast for her to follow every word.", why:"Nothing in the example suggests speed. The problem started in Lin’s mind."},
       {t:"She expected criticism and was planning her defense.", ok:true, why:"An assumption led to defensive listening and reply-rehearsing, so she missed what Paolo actually said."},
       {t:"There was too much noise in the room for her to hear him.", why:"The example has no outside barrier. Everything happened in Lin’s thoughts."},
@@ -343,7 +343,7 @@ ICA.addUnit({
       "A reflection is short: one sentence, two at most. It is a **guess**, so say it in a way that lets the speaker correct you. If you are wrong, that is useful too. The speaker can then say what they do mean.",
       ]},
     {h:"Reflecting in practice", body:[
-      {ex:"Oluwaseun: I’ve been put on the night shift for three months. I asked for days because of my kids, but they said it’s fair, everyone takes a turn.\n\nReflect content: “So you’re on nights for three months, even though you asked for days.”\nReflect feeling: “That sounds hard, with the kids.”\nReflect both: “Three months of nights when you asked for days. That sounds really hard with the kids.”", label:"Worked example: three ways to reflect"},
+      {ex:"Oluwaseun: I’ve been put on the night shift for three months. I asked for days because of my kids, but they said it’s fair, everyone takes a turn.\n\nReflect content: “So you’re on nights for three months, even though you asked for days.”\nReflect feeling: “That sounds hard, with the kids.”\nReflect both: “Three months of nights when you asked for days. That sounds really hard with the kids.”", label:"Example: three ways to reflect"},
       ]},
     {h:"Practice: label the listener’s lines", body:[
       {h:"Your turn 1"},
@@ -477,7 +477,7 @@ ICA.addUnit({
       {ol:["It keeps the speaker’s **meaning**, including how strong or weak their view is.","It uses **your own words**, not a copy.","It is **shorter** than what they said.","It ends with a **check-back** the speaker can answer easily."]},
       ]},
     {h:"Four ways to say it back", body:[
-      {ex:"Mei (team lead): The client liked the design, mostly. They want the logo bigger, and they’re not sure about the green. But they don’t want to change the layout at all, because their boss already approved it.\n\nParroting: “The client liked the design, mostly, and they want the logo bigger…”\nDistorting: “So they didn’t like the design.”\nAdding an opinion: “So they want changes, which is annoying after all our work.”\nGood paraphrase: “So the layout stays as it is. We make the logo bigger and maybe change the green. Is that right?”", label:"Worked example: four ways to say it back"},
+      {ex:"Mei (team lead): The client liked the design, mostly. They want the logo bigger, and they’re not sure about the green. But they don’t want to change the layout at all, because their boss already approved it.\n\nParroting: “The client liked the design, mostly, and they want the logo bigger…”\nDistorting: “So they didn’t like the design.”\nAdding an opinion: “So they want changes, which is annoying after all our work.”\nGood paraphrase: “So the layout stays as it is. We make the logo bigger and maybe change the green. Is that right?”", label:"Example: four ways to say it back"},
       "The good paraphrase puts the most useful fact first (the layout stays) and keeps the speaker’s doubt (“maybe change the green”). It doesn’t judge. It ends with a question.",
       {tip:"Useful openers: “So…”, “So you mean…”, “In other words…”, “If I understand you…”, “Let me check I’ve got this…”. Use different ones, so you don’t sound like a machine."}
     ]},
@@ -497,7 +497,7 @@ ICA.addUnit({
       "Start with the main point. Many people start at the beginning of the story and run out of time before they reach the point. Your listener can always ask for more detail. They can’t easily ask for the point if you never give it.",
       ]},
     {h:"From 80 words to 30", body:[
-      {ex:"Long message (Rafael, building manager): “Hi all, so as some of you know we’ve had problems with the elevator for a few weeks, and the company came yesterday and they’ve said it needs a new motor, which they have to order from abroad, so it’ll be about three weeks. In the meantime, please use the stairs, and if anyone needs help with shopping or heavy things, there’s a sign-up sheet in the lobby, and some of the younger residents have offered to help. Sorry about this.”\n\nSummary: “The elevator is out for about three weeks while they get a new motor. Use the stairs. If you need help carrying things, there’s a sign-up sheet in the lobby.”", label:"Worked example: an 80-word message in 30 words"},
+      {ex:"Long message (Rafael, building manager): “Hi all, so as some of you know we’ve had problems with the elevator for a few weeks, and the company came yesterday and they’ve said it needs a new motor, which they have to order from abroad, so it’ll be about three weeks. In the meantime, please use the stairs, and if anyone needs help with shopping or heavy things, there’s a sign-up sheet in the lobby, and some of the younger residents have offered to help. Sorry about this.”\n\nSummary: “The elevator is out for about three weeks while they get a new motor. Use the stairs. If you need help carrying things, there’s a sign-up sheet in the lobby.”", label:"Example: an 80-word message in 30 words"},
       {h:"Your turn 2"},
       "Read the message below. Write a summary in **no more than 35 words**: main point, two key details, next step. Then add a check-back question.",
       {ex:"Dr. Mensah: “Good news first: your blood tests look normal. The only thing is that your vitamin D is a bit low, which is very common in winter. I’d like you to take a supplement, one thousand units a day, for three months. Then we’ll test again in April. No need to change anything else.”", label:"Your turn 2: the doctor’s message"},
@@ -613,7 +613,7 @@ ICA.addUnit({
     ]},
     {h:"Open and closed: different jobs", body:[
       "Open questions are good at the start, when you don’t yet know what matters. They let the speaker choose what to say. Closed questions are good at the end, when you need to confirm a fact.",
-      {ex:"Closed questions too early:\nYou: “Was the meeting OK?”\nAbebe: “Yes.”\nYou: “Did they decide?”\nAbebe: “Not really.”\nYou: “OK.”\n\nOpen first, then closed:\nYou: “How was the meeting?”\nAbebe: “Long. They argued about the budget, and in the end they asked me to compare three suppliers.”\nYou: “Three suppliers? Which ones?” (closed, to confirm a fact)", label:"Worked example: open first"},
+      {ex:"Closed questions too early:\nYou: “Was the meeting OK?”\nAbebe: “Yes.”\nYou: “Did they decide?”\nAbebe: “Not really.”\nYou: “OK.”\n\nOpen first, then closed:\nYou: “How was the meeting?”\nAbebe: “Long. They argued about the budget, and in the end they asked me to compare three suppliers.”\nYou: “Three suppliers? Which ones?” (closed, to confirm a fact)", label:"Example: open first"},
       "In the first version, the listener learns almost nothing. In the second, one open question gets the main news, and a closed question checks a detail.",
       {tip:"Some closed questions are open questions in disguise. “Can you tell me what happened?” is technically yes/no, but everyone hears it as an invitation to explain. Polite English uses this form a lot."}
     ]},
@@ -761,7 +761,7 @@ ICA.addUnit({
     ]},
     {h:"Validation: “that makes sense”", body:[
       "A [[validation-statement]] tells the speaker that their feeling is understandable, given their situation. It does not mean you agree with everything they think or plan to do.",
-      {ex:"Dmitri: I spent six months on that contract and they gave it to another company. I keep thinking I should just quit freelancing.\n\nNot validating: “Don’t be silly, you can’t quit over one contract.”\nAgreeing: “Yes, quit. They don’t deserve you.”\nValidating: “Six months of work, and then nothing. Of course you’re thinking about giving up. That’s a huge loss.”", label:"Worked example: validating without agreeing"},
+      {ex:"Dmitri: I spent six months on that contract and they gave it to another company. I keep thinking I should just quit freelancing.\n\nNot validating: “Don’t be silly, you can’t quit over one contract.”\nAgreeing: “Yes, quit. They don’t deserve you.”\nValidating: “Six months of work, and then nothing. Of course you’re thinking about giving up. That’s a huge loss.”", label:"Example: validating without agreeing"},
       "The validating reply doesn’t say “quit” or “don’t quit”. It says: your reaction makes sense. That often lets the speaker calm down and think. Later, Dmitri may decide for himself that one contract is not a reason to quit.",
       {h:"Your turn 1"},
       "For each statement, write one response that labels a feeling and one that validates it. Write them in your notes.",
@@ -1041,7 +1041,7 @@ ICA.addUnit({
       ]},
     {h:"Listen for the stressed words", body:[
       {key:"In fast speech, listen for the stressed words. They carry the message. The small words usually follow from the grammar."},
-      {ex:"Spoken quickly: “So we’re gonna MOVE the MEETing to THURSday, ’cause HALF the TEAM’S at the CONference.”\nStressed words only: MOVE · MEETING · THURSDAY · HALF · TEAM · CONFERENCE\nMeaning: the meeting is moving to Thursday, because half the team is at the conference.", label:"Worked example: the stressed words carry it"}
+      {ex:"Spoken quickly: “So we’re gonna MOVE the MEETing to THURSday, ’cause HALF the TEAM’S at the CONference.”\nStressed words only: MOVE · MEETING · THURSDAY · HALF · TEAM · CONFERENCE\nMeaning: the meeting is moving to Thursday, because half the team is at the conference.", label:"Example: the stressed words carry it"}
     ]},
     {h:"Practice: find the stressed words", body:[
       {h:"Your turn 1"},
@@ -1196,7 +1196,7 @@ ICA.addUnit({
       "Meetings are different from talks. Several people speak, the order is messy, and what matters most is what happens **next**. For meetings, a simple three-part method works well. In this unit it is called [[daq-notes|DAQ notes]]:",
       {table:[["Part","What to write","Example"],["D: Decisions","What was agreed","Launch moved to May 6"],["A: Actions","Who does what, by when","Rahel: new price list, by Fri"],["Q: Questions","What is still open, and who will find out","Venue cost? Ivan to ask"]]},
       "An [[action-item]] needs three things: a task, an owner and a date. “We should look at the prices” is not an action. “Rahel updates the price list by Friday” is. If you hear an action with no owner or no date, ask: “Who’s doing that, and by when?” That single question prevents a lot of confusion later.",
-      {ex:"Discussion (heard): “So, are we all OK with May 6 for the launch? … Great. Rahel, can you update the price list? By Friday is fine. Oh, and we still don’t know what the venue costs. Ivan, could you ask them? And we should think about a video at some point.”\n\nDAQ notes:\nD: Launch May 6\nA: Rahel: price list, Fri · Ivan: ask venue cost (date?)\nQ: Video? (no owner)", label:"Worked example: DAQ notes"},
+      {ex:"Discussion (heard): “So, are we all OK with May 6 for the launch? … Great. Rahel, can you update the price list? By Friday is fine. Oh, and we still don’t know what the venue costs. Ivan, could you ask them? And we should think about a video at some point.”\n\nDAQ notes:\nD: Launch May 6\nA: Rahel: price list, Fri · Ivan: ask venue cost (date?)\nQ: Video? (no owner)", label:"Example: DAQ notes"},
       "Notice the two gaps: Ivan’s task has no date, and the video has no owner. The note-taker marks them, so they can be asked about before the meeting ends."
     ]},
     {h:"Practice: notes from a meeting", body:[
@@ -1339,7 +1339,7 @@ ICA.addUnit({
     ]},
     {h:"Confirming with a recap message", body:[
       "Calls leave no record unless someone makes one. After any call where something was agreed, send a short [[recap-message]]: what was decided, who does what, by when. It catches misunderstandings while they are still easy to fix.",
-      {ex:"Hi Joon, thanks for the call. To confirm:\n• Delivery moves to Thursday, March 12.\n• I’ll send the updated invoice today.\n• You’ll check whether the loading dock is free before 10 a.m., and let me know by Monday.\nLet me know if I got anything wrong.", label:"Worked example: a recap message"},
+      {ex:"Hi Joon, thanks for the call. To confirm:\n• Delivery moves to Thursday, March 12.\n• I’ll send the updated invoice today.\n• You’ll check whether the loading dock is free before 10 a.m., and let me know by Monday.\nLet me know if I got anything wrong.", label:"Example: a recap message"},
       "It is the same DAQ thinking from Lesson 9, written as a message. The last line invites correction, like a check-back question.",
       ]},
     {h:"Practice: write the recap", body:[

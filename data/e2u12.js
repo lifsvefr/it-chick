@@ -36,7 +36,7 @@ ICA.addUnit({
       "A second key word is [[belonging]]: feeling at home somewhere, and being accepted as part of a community.",
       "The sociologist Nira Yuval-Davis (2006) separated two things. The first is the **feeling** of belonging. The second is the **politics of belonging**: the arguments over who gets to count as “one of us”, and on what terms. Laws on citizenship, debates about language and what neighbors say all take part in these arguments.",
       "The two can differ. A person can hold a passport and still feel excluded. Another person can feel deeply at home without full legal rights.",
-      {ex:"Mariya Seto is a character from this academy’s Japanese course, and the places in her story are invented too. She grew up on Shiojima, an island an hour by ferry from the harbor town of Shioura. A year ago she moved into Kamome House, a shared house in Shioura. She is Japanese and has every legal right in Shioura. But for her first months the town’s dialect and habits still felt new. Formal membership and the feeling of belonging don’t always arrive together, even inside one country.", label:"Worked example: belonging is more than papers"}
+      {ex:"Mariya Seto is a character from this academy’s Japanese course, and the places in her story are invented too. She grew up on Shiojima, an island an hour by ferry from the harbor town of Shioura. A year ago she moved into Kamome House, a shared house in Shioura. She is Japanese and has every legal right in Shioura. But for her first months the town’s dialect and habits still felt new. Formal membership and the feeling of belonging don’t always arrive together, even inside one country.", label:"Example: belonging is more than papers"}
     ]},
     {h:"Assimilation: the older, one-way expectation", body:[
       "The sociology units defined [[assimilation]] ({{intergroup-relations}}). A minority group gives up its own ways and takes on the culture of the main group. For a long time, migration researchers expected this to happen. In the early 1900s, Robert Park and other sociologists in Chicago described it. In their view, newcomers met and competed with locals, and slowly blended in, generation by generation.",
@@ -48,7 +48,7 @@ ICA.addUnit({
     {h:"Integration as a two-way process", body:[
       "Since the 1990s, many governments have used the word **integration** instead. They often call it two-way. In 2004 the Council of the European Union agreed on a set of basic principles for the integration of immigrants. The first one describes integration as “a dynamic, two-way process of mutual accommodation by all immigrants and residents”. IOM, the UN migration agency, also calls it a two-way process of mutual adaptation.",
       "“Two-way” means both sides have work to do. Newcomers may learn a language and local rules. Institutions may translate key information, recognize qualifications earned abroad, tackle [[discrimination]] and make room for different religions and customs.",
-      {ex:"In Shioura, the town where Kamome House stands, both sides adapt.\n\nNewcomers adapt: when Ngô Hải Yến arrived from Viet Nam, Mariya explained the garbage rules before Yến had put down her suitcases.\n\nThe town adapts: the city asked Dr Amoako’s lab at the university for a web page with the city’s alerts in many languages. Yến built it in six languages.", label:"Worked example: two-way integration in one town"},
+      {ex:"In Shioura, the town where Kamome House stands, both sides adapt.\n\nNewcomers adapt: when Ngô Hải Yến arrived from Viet Nam, Mariya explained the garbage rules before Yến had put down her suitcases.\n\nThe town adapts: the city asked Dr Amoako’s lab at the university for a web page with the city’s alerts in many languages. Yến built it in six languages.", label:"Example: two-way integration in one town"},
       {h:"Your turn 1"},
       "In your notes app, write **N** (the newcomer adapts) or **S** (the receiving society adapts) for each line:",
       {ol:["A hospital hires interpreters for its main clinic.","A newly arrived student joins an evening class in the local language.","A city publishes its guide to garbage sorting in five languages.","A newcomer learns which forms to fill in to register a new address.","An employer starts accepting work experience gained abroad.","A family learns the rules for the local school calendar."]},
@@ -275,7 +275,7 @@ ICA.addUnit({
     ]},
     {h:"Reading an outcome gap", body:[
       "The most common outcome measure is the **employment rate**: the share of working-age people who have a job.",
-      {ex:"Invented town, people aged 15–64:\nMigrants: 1,200 of 2,000 have a job. 1,200 ÷ 2,000 × 100 = 60%.\nNative-born: 7,200 of 9,000 have a job. 7,200 ÷ 9,000 × 100 = 80%.\nGap: 80 − 60 = 20 percentage points.", label:"Worked example: an employment gap", mono:true},
+      {ex:"Invented town, people aged 15–64:\nMigrants: 1,200 of 2,000 have a job. 1,200 ÷ 2,000 × 100 = 60%.\nNative-born: 7,200 of 9,000 have a job. 7,200 ÷ 9,000 × 100 = 80%.\nGap: 80 − 60 = 20 percentage points.", label:"Example: an employment gap", mono:true},
       "Notice the words **percentage points**. When you subtract one percentage from another, the difference is in percentage points. Saying “20% lower” would be a different claim: 20% of 80 is 16, so “20% lower” would mean 64%, not 60%.",
       {h:"Your turn 1"},
       "Invented numbers for another town. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
@@ -285,7 +285,7 @@ ICA.addUnit({
     ]},
     {h:"Same policy, different lives", body:[
       "A gap of 10 points shows that something differs. It doesn’t show **why**. The cause could be discrimination, qualifications that aren’t recognized, age, time since arrival, the local economy, or several of these together.",
-      {ex:"Two cities in one country share the same national policy. In City A, Lucía, an engineer, waits years for her qualification to be recognized and drives a taxi. In City B, a fast-track scheme lets engineers like her work under supervision while they finish the process. Same national policy, different local outcomes.", label:"Worked example: same policy, different lives"},
+      {ex:"Two cities in one country share the same national policy. In City A, Lucía, an engineer, waits years for her qualification to be recognized and drives a taxi. In City B, a fast-track scheme lets engineers like her work under supervision while they finish the process. Same national policy, different local outcomes.", label:"Example: same policy, different lives"},
       "This is why researchers study cities as well as countries. Time matters too: outcomes such as earnings and language skills usually change with years since arrival.",
       {h:"Your turn 2"},
       "Read this invented table for two cities in the same country. In your notes, answer: (a) In which city is the employment gap bigger? (b) In which city do more migrants feel at home? (c) Can you tell from this table why the gaps differ?",
@@ -390,7 +390,7 @@ ICA.addUnit({
       "In 1936 the anthropologists Robert Redfield, Ralph Linton and Melville Herskovits defined [[acculturation]]. For them, it meant the changes that happen when groups with different cultures come into continuous first-hand contact. These changes affect the original cultural patterns of “either or both groups”. So acculturation was never meant to be one-way.",
       "Acculturation happens in food and music. It also happens in values, family roles, the languages used at home and at work, and how people see themselves. It is different from [[culture-shock]], the short-term confusion of a new place. It overlaps with [[socialization]], the lifelong learning of a culture’s ways.",
       "The society that receives them changes too. New words come into the language. New dishes become everyday food. New festivals appear on the calendar.",
-      {ex:"Priya grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the store a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Worked example: acculturation on both sides"}
+      {ex:"Priya grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the store a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Example: acculturation on both sides"}
     ]},
     {h:"Berry’s two questions", body:[
       "The psychologist John W. Berry published an influential article in 1997, “Immigration, Acculturation, and Adaptation”. He said that people in contact with another culture face two basic questions:",
@@ -401,7 +401,7 @@ ICA.addUnit({
     ]},
     {h:"Placing a situation on the grid", body:[
       "Use the grid one area of life at a time. Answer the two questions, then read off the strategy.",
-      {ex:"Arjun, at work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nArjun, at home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Worked example: one person, two areas of life"},
+      {ex:"Arjun, at work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nArjun, at home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Example: one person, two areas of life"},
       "Arjun gets two labels, one for each area. That is normal. The grid describes situations, not whole people."
     ]},
     {h:"Three cases to place", body:[
@@ -683,7 +683,7 @@ ICA.addUnit({
     {h:"Hometown associations", body:[
       "A [[hometown-association|hometown association]] is an organization of migrants from the same town or region. Members meet, celebrate festivals together and raise money for projects back home, such as roads, schools, clinics and churches. They also press local officials there to carry the projects out. So one association can create economic, political and social ties at once.",
       "Mexican migrants in the United States have formed hundreds of these associations. For many years, a Mexican program called **3x1 for Migrants** matched their gifts. For each peso the migrants gave, three levels of government each added one peso: the national state, the region and the city. The federal government stopped funding the program in 2020.",
-      {ex:"An association raises 50,000 pesos for a school roof.\nFederal government adds 50,000. State adds 50,000. City adds 50,000.\nTotal: 4 × 50,000 = 200,000 pesos.\nShare paid by the migrants: 50,000 ÷ 200,000 × 100 = 25%.", label:"Worked example: how a 3x1 match adds up", mono:true},
+      {ex:"An association raises 50,000 pesos for a school roof.\nFederal government adds 50,000. State adds 50,000. City adds 50,000.\nTotal: 4 × 50,000 = 200,000 pesos.\nShare paid by the migrants: 50,000 ÷ 200,000 × 100 = 25%.", label:"Example: how a 3x1 match adds up", mono:true},
       "Supporters said the matches multiplied migrants’ money and gave them a voice in local decisions. Critics noted that the projects went mostly to towns with many emigrants, not always to the poorest towns."
     ]},
     {h:"Social remittances: ideas that travel", body:[
@@ -691,7 +691,7 @@ ICA.addUnit({
       "Her research followed people between a village in the Dominican Republic and a neighborhood of Boston in the United States. Migrants and visitors brought back new expectations: about women working outside the home, how local politics should be run, or what a clinic should provide. She sorted social remittances into three types:",
       {list:["**Normative structures**: ideas, values and beliefs, such as norms about family roles or fairness.","**Systems of practice**: what people actually do, such as how they organize a church group or a campaign.","**Social capital**: the status and connections people gain, which they can use back home."]},
       "Social remittances can be welcomed, ignored or resisted. They are not automatically “better” ideas from richer places. Levitt and Deepak Lamba-Nieves (2011) stressed that they flow in **both** directions and change as they travel.",
-      {ex:"Amara works as a nurse abroad. On visits home she tells her old colleagues about a hand-washing routine her hospital uses, and one of them starts it in their clinic (a system of practice). Her daughter, raised abroad, asks why only women in the family cook at festivals (a normative idea). Meanwhile, Amara’s new colleagues adopt her habit of greeting each patient’s family by name. Ideas are traveling both ways.", label:"Worked example: social remittances both ways"},
+      {ex:"Amara works as a nurse abroad. On visits home she tells her old colleagues about a hand-washing routine her hospital uses, and one of them starts it in their clinic (a system of practice). Her daughter, raised abroad, asks why only women in the family cook at festivals (a normative idea). Meanwhile, Amara’s new colleagues adopt her habit of greeting each patient’s family by name. Ideas are traveling both ways.", label:"Example: social remittances both ways"},
       {h:"Your turn 2"},
       "In your notes, write Levitt’s type for each invented case:",
       {ol:["A returnee uses contacts from her years abroad to find buyers for her village’s coffee.","After working abroad, a man starts to believe that sons and daughters should inherit equally.","A visitor shows his town’s youth club how to keep written minutes and elect a treasurer."]},
@@ -956,7 +956,7 @@ ICA.addUnit({
     {h:"Diaspora as a claim", body:[
       "Brubaker’s main move was a warning. Don’t treat “the diaspora” as a solid, countable group whose members all think alike. He called that habit **groupism**. Many people of a given origin don’t feel part of any diaspora; others feel strongly so.",
       "He said we should treat diaspora as a **claim**. People, leaders and governments make this claim, for example to win support or to ask for loyalty.",
-      {ex:"A government invites “our diaspora” to a summit. A community leader says “the diaspora demands a voice”. A young person whose grandparents emigrated says “I don’t really think of myself as diaspora”. Brubaker would say: notice who is making the diaspora claim, for what purpose, and who is left out of it.", label:"Worked example: who is claiming “diaspora”?"},
+      {ex:"A government invites “our diaspora” to a summit. A community leader says “the diaspora demands a voice”. A young person whose grandparents emigrated says “I don’t really think of myself as diaspora”. Brubaker would say: notice who is making the diaspora claim, for what purpose, and who is left out of it.", label:"Example: who is claiming “diaspora”?"},
       {h:"Your turn 3"},
       "A community leader tells a newspaper: “All two million of us in the diaspora support the new airport back home.” In your notes, write three questions Brubaker would want you to ask about this claim. A model answer is at the start of the next part."
     ]},
@@ -1059,7 +1059,7 @@ ICA.addUnit({
     {h:"Diaspora bonds: how they work", body:[
       "A **bond** is a loan to a government or company. You pay money now; you receive interest each year; at the end you get your money back. A [[diaspora-bond|diaspora bond]] is a bond sold mainly to emigrants and their descendants. Israel has sold them since 1951. India raised money this way in 1991, 1998 and 2000.",
       "The economists Suhas Ketkar and Dilip Ratha argued that emigrants may accept a lower interest rate than other investors, out of attachment to the homeland. They called this a “patriotic discount”.",
-      {ex:"Bond: 1,000 dollars for 5 years at 4% a year.\nInterest each year: 1,000 × 4 ÷ 100 = 40 dollars.\nInterest over 5 years: 40 × 5 = 200 dollars.\nAt the end: the 1,000 dollars back.", label:"Worked example: simple yearly interest", mono:true},
+      {ex:"Bond: 1,000 dollars for 5 years at 4% a year.\nInterest each year: 1,000 × 4 ÷ 100 = 40 dollars.\nInterest over 5 years: 40 × 5 = 200 dollars.\nAt the end: the 1,000 dollars back.", label:"Example: simple yearly interest", mono:true},
       {h:"Your turn 2"},
       "An invented diaspora bond: 2,500 dollars for 6 years at 3.5% a year. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
       {ol:["In A1 type `2500` (the amount). In B1 type `3.5` (the rate). In C1 type `6` (the years).","In D1 type `=A1*B1/100`. Expected: **87.5** dollars a year.","In E1 type `=D1*C1`. Expected: **525** dollars of interest over 6 years."]},
@@ -1276,12 +1276,12 @@ ICA.addUnit({
       {lead:"Ask ten people what they think about immigration and you may hear ten different stories. Researchers look for the patterns behind them."},
       "In 2014 Jens Hainmueller and Daniel Hopkins reviewed many years of research, mostly from North America and Western Europe. They looked at people’s **own** money and jobs. For example, does a person’s job compete with migrants? This showed little link with how people feel about migration.",
       "Attitudes are shaped much more by [[sociotropic|sociotropic]] concerns: beliefs about what migration means for the country as a whole. These are mainly about the country’s culture and, to a lesser extent, its economy.",
-      {ex:"Personal: “Will a newcomer take **my** job?”\nSociotropic: “What will migration do to **our country’s** culture and economy?”\nThe review found the second kind of question linked more strongly with attitudes.", label:"Worked example: two kinds of concern"}
+      {ex:"Personal: “Will a newcomer take **my** job?”\nSociotropic: “What will migration do to **our country’s** culture and economy?”\nThe review found the second kind of question linked more strongly with attitudes.", label:"Example: two kinds of concern"}
     ]},
     {h:"Misperceptions and salience", body:[
       "In the six-country study from the warm-up, people guessed too high for how many immigrants live in their country. Many also had wrong ideas about immigrants’ schooling and faith. In the same study’s experiments, giving people the true figures did not change their support for policies that share income more equally. Other studies have found the same: correcting facts alone rarely changes attitudes.",
       "Research by James Dennison and others suggests that attitudes to immigration in many countries change fairly slowly. But **salience**, how important people think the issue is, can rise and fall quickly with events and news coverage.",
-      {ex:"Invented country: people’s average guess of the immigrant share = 30%.\nReal share = 13%.\nGap = 30 − 13 = 17 percentage points.\nThe guess is 30 ÷ 13 = about 2.3 times the real share.", label:"Worked example: how far off is a guess?", mono:true},
+      {ex:"Invented country: people’s average guess of the immigrant share = 30%.\nReal share = 13%.\nGap = 30 − 13 = 17 percentage points.\nThe guess is 30 ÷ 13 = about 2.3 times the real share.", label:"Example: how far off is a guess?", mono:true},
       {h:"Your turn 1"},
       "Invented survey results. In your notes, work out the gap in percentage points for each country, and say which country’s guess is furthest from reality.",
       {table:[["Country","Average guess","Real share"],["Country A","25%","10%"],["Country B","20%","16%"],["Country C","35%","14%"]]},
@@ -1406,7 +1406,7 @@ ICA.addUnit({
       {table:[["Design","How it works"],["[[natural-experiment|Natural experiment]]","A sudden event, such as the Mariel boatlift, affects one place but not similar places. Researchers compare them before and after."],["[[panel-study|Panel study]]","The same people are surveyed again and again over years, so changes can be followed."],["[[field-experiment|Field experiment]]","Researchers send matched fake job applications that differ only in the applicant’s name, and count the replies."],["[[meta-analysis|Meta-analysis]]","Researchers combine the results of many studies on one question. This is often one step in a **systematic review**: a search for every good study on the question, using rules set in advance."]]},
     ]},
     {h:"A field experiment, step by step", body:[
-      {ex:"Researchers send 200 applications with a locally common name and 200 identical ones with a name common among migrants.\nCallbacks: 30 and 20.\nCallback rates: 30 ÷ 200 × 100 = 15%; 20 ÷ 200 × 100 = 10%.\nRatio: 15 ÷ 10 = 1.5. The local name got 1.5 times as many callbacks: 3 for every 2 that the migrant name got. Put another way, 50% more.", label:"Worked example: a hiring field experiment (invented numbers)", mono:true},
+      {ex:"Researchers send 200 applications with a locally common name and 200 identical ones with a name common among migrants.\nCallbacks: 30 and 20.\nCallback rates: 30 ÷ 200 × 100 = 15%; 20 ÷ 200 × 100 = 10%.\nRatio: 15 ÷ 10 = 1.5. The local name got 1.5 times as many callbacks: 3 for every 2 that the migrant name got. Put another way, 50% more.", label:"Example: a hiring field experiment (invented numbers)", mono:true},
       "Real tests of this kind have found unfair hiring in many countries. People with a migrant or minority name got fewer replies. In 2019 a team led by Lincoln Quillian compared 97 such tests in nine countries. They found it in all nine.",
       {h:"Your turn 1"},
       "In your notes, name the design that fits each invented plan:",
@@ -1529,7 +1529,7 @@ ICA.addUnit({
       "Research with migrants can do real good. It can correct myths, improve services and let people speak for themselves. It can also do harm. Think of a list of names, an address, or a note about someone’s papers. In the wrong hands, it could lead to arrest, removal, lost jobs or danger to family back home."
     ]},
     {h:"Cheska’s first plan", body:[
-      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, an invented shared house in Shioura, an invented harbor town from this academy’s Japanese course. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her roommate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Worked example: a first research plan"},
+      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, an invented shared house in Shioura, an invented harbor town from this academy’s Japanese course. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her roommate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Example: a first research plan"},
       "This plan comes from good intentions. It also has problems. The next parts give you the tools to find them."
     ]},
     {h:"Vulnerability and consent", body:[

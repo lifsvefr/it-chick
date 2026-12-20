@@ -40,7 +40,7 @@ ICA.addUnit({
       ]},
       "Most people belong to several cultures at once: a national culture, a regional one, perhaps a religious one, and the culture of their workplace or school.",
       "Some features appear in every known society. They are called **[[cultural-universal|cultural universals]]**: language, personal names, jokes, family arrangements and funeral rites, for example. The category is universal, but its content varies widely.",
-      {ex:"Every society marks death. In parts of Ghana, a coffin may be carved in a shape that reflects the person’s life, such as a fish for a fisher. A Buddhist funeral in Japan is usually quiet and formal. In Mexico, families welcome the dead home each year on the Day of the Dead, with home altars and marigolds. One universal, three very different forms.", label:"Worked example: one universal, many forms"},
+      {ex:"Every society marks death. In parts of Ghana, a coffin may be carved in a shape that reflects the person’s life, such as a fish for a fisher. A Buddhist funeral in Japan is usually quiet and formal. In Mexico, families welcome the dead home each year on the Day of the Dead, with home altars and marigolds. One universal, three very different forms.", label:"Example: one universal, many forms"},
       {key:"Culture is a group’s learned, shared way of life. Society is the group of people who share it."}
     ]},
     {h:"Material and nonmaterial culture", body:[
@@ -71,7 +71,7 @@ ICA.addUnit({
       ]},
       {tip:"“Value” here doesn’t mean price. It means a shared standard of what is good or important."},
       "Values and beliefs often work together. They also explain many everyday choices.",
-      {ex:"Fatima is offered a well-paid job in another city. She values success at work, which says “take the job”. She also values being close to her family, which says “stay”. Her beliefs matter too. If she believes the higher pay will let her support her parents better, the two values stop pulling against each other, and she takes the job.", label:"Worked example: values and beliefs behind one decision"},
+      {ex:"Fatima is offered a well-paid job in another city. She values success at work, which says “take the job”. She also values being close to her family, which says “stay”. Her beliefs matter too. If she believes the higher pay will let her support her parents better, the two values stop pulling against each other, and she takes the job.", label:"Example: values and beliefs behind one decision"},
       {h:"What people say and what people do"},
       "Societies don’t always live up to their own values. Sociologists call what a society **says** it values **[[ideal-culture|ideal culture]]**, and what people **actually do** **real culture**. A country may value equal chances for every child, while children’s futures still depend on their parents’ money. The gap is worth studying, because it shows tension and change.",
       {h:"Your turn 2"},
@@ -208,7 +208,7 @@ ICA.addUnit({
       ]},
       "These are two separate questions. How much moral weight does the norm carry? And is it written and enforced by an authority? A law can carry great moral weight (laws against theft) or almost none (which side of the road to drive on).",
       {fig:'<svg viewBox="0 0 340 288"><defs><marker id="e2u2-l1-nm1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M62 252 L334 252" stroke-width="2" fill="none" marker-end="url(#e2u2-l1-nm1)"/><path class="d-ink" d="M62 252 L62 8" stroke-width="2" fill="none" marker-end="url(#e2u2-l1-nm1)"/><text x="198" y="278" text-anchor="middle">more moral weight →</text><text class="s" x="31" y="72" text-anchor="middle">formal</text><text class="s" x="31" y="196" text-anchor="middle">informal</text><rect class="d-lup" x="72" y="20" width="262" height="92" rx="10" stroke-width="2"/><text x="203" y="44" text-anchor="middle">Laws (formal norms)</text><text class="s" x="136" y="74" text-anchor="middle">drive on the left</text><text class="s" x="136" y="92" text-anchor="middle">or the right</text><text class="s" x="270" y="74" text-anchor="middle">laws against</text><text class="s" x="270" y="92" text-anchor="middle">theft or assault</text><rect class="d-sage" x="72" y="134" width="126" height="104" rx="10" stroke-width="2"/><text x="135" y="160" text-anchor="middle">Folkways</text><text class="s" x="135" y="184" text-anchor="middle">bow, handshake,</text><text class="s" x="135" y="201" text-anchor="middle">shoes off</text><text class="s" x="135" y="218" text-anchor="middle">indoors</text><rect class="d-rose" x="208" y="134" width="126" height="104" rx="10" stroke-width="2"/><text x="271" y="160" text-anchor="middle">Mores</text><text class="s" x="271" y="184" text-anchor="middle">honesty, loyalty,</text><text class="s" x="271" y="201" text-anchor="middle">respect for</text><text class="s" x="271" y="218" text-anchor="middle">the dead</text></svg>', alt:"A chart with moral weight increasing to the right and formality increasing upward. Folkways are bottom left, mores bottom right, and laws span the top from low-moral-weight traffic rules to high-moral-weight laws against theft.", cap:"Two separate questions: how much moral weight does a norm carry, and is it written and enforced by an authority? Laws can be anywhere along the moral axis."},
-      {ex:"Mei eats a sandwich on a metro train where a posted rule bans eating.\nFormal or informal? Formal: the rule is written and posted.\nMoral weight? Low. Most people find it annoying, not wicked, so it is close to a folkway that has been made official.\nThe same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Worked example: classifying one norm"}
+      {ex:"Mei eats a sandwich on a metro train where a posted rule bans eating.\nFormal or informal? Formal: the rule is written and posted.\nMoral weight? Low. Most people find it annoying, not wicked, so it is close to a folkway that has been made official.\nThe same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Example: classifying one norm"}
     ]},
     {h:"Sanctions: how groups keep norms in place", body:[
       "A **[[sanction]]** is a reaction that rewards following a norm or punishes breaking it. Sanctions are one form of **[[social-control|social control]]**: the ways a group keeps its members following its norms. (Unit 3 looks at social control in more detail.)",
@@ -311,7 +311,7 @@ ICA.addUnit({
     ]},
     {h:"Cultural relativism: understand first", body:[
       "**[[cultural-relativism|Cultural relativism]]** means trying to understand a practice by the standards and circumstances of the culture it belongs to, before judging it. A sociologist asks: What need does this practice meet? What beliefs support it? What limits do people face?",
-      {ex:"Tomás visits relatives in a country where people eat with their right hand from a shared dish.\nEthnocentric reaction: “That’s unhygienic. We use cutlery properly.”\nRelativist approach: learn the norms (wash hands before the meal, use the right hand, take from the part of the dish in front of you) and the values behind them (sharing and hospitality).", label:"Worked example: two reactions to one meal"},
+      {ex:"Tomás visits relatives in a country where people eat with their right hand from a shared dish.\nEthnocentric reaction: “That’s unhygienic. We use cutlery properly.”\nRelativist approach: learn the norms (wash hands before the meal, use the right hand, take from the part of the dish in front of you) and the values behind them (sharing and hospitality).", label:"Example: two reactions to one meal"},
       {tip:"Understanding a practice is not the same as approving of it. Relativism asks you to understand first."},
       {h:"Your turn 1"},
       "Hana stays with a family who take off their shoes at the door, wear house slippers indoors, and change into separate slippers for the bathroom. Her first thought is: “So many pointless rules.”",
@@ -334,7 +334,7 @@ ICA.addUnit({
         "**Relativism as a method:** set aside your judgment while you try to understand. This is standard good practice in research.",
         "**Relativism as a moral position:** no practice can ever be judged from outside. Many scholars reject this, because it would stop anyone criticizing serious harm."
       ]},
-      {ex:"A researcher studies a farming village where families want many children. She learns that there are no pensions, so adult children support their parents in old age. Having many children makes sense in that setting. She also reports that many girls leave school early, which limits their choices. She has explained the practice first. Then she has described its effects with evidence.", label:"Worked example: understand, then evaluate"},
+      {ex:"A researcher studies a farming village where families want many children. She learns that there are no pensions, so adult children support their parents in old age. Having many children makes sense in that setting. She also reports that many girls leave school early, which limits their choices. She has explained the practice first. Then she has described its effects with evidence.", label:"Example: understand, then evaluate"},
       "People inside every culture also debate their own practices. So “the culture” rarely speaks with one voice. A careful study reports who supports a practice, who opposes it, and why."
     ]},
     {h:"Two views on judging other cultures", body:[
@@ -477,7 +477,7 @@ ICA.addUnit({
       "No lens is “right”. Each shows something the others miss."
     ]},
     {h:"One practice, three lenses", body:[
-      {ex:"A national holiday with a parade.\nFunctionalist: shared rituals remind people what they have in common and strengthen a sense of belonging.\nConflict: the parade tells one group’s version of history; other groups’ stories may be left out.\nSymbolic interactionist: what does waving the flag mean to a child, a veteran or a recent immigrant? The meanings may differ.", label:"Worked example: one holiday, three lenses"},
+      {ex:"A national holiday with a parade.\nFunctionalist: shared rituals remind people what they have in common and strengthen a sense of belonging.\nConflict: the parade tells one group’s version of history; other groups’ stories may be left out.\nSymbolic interactionist: what does waving the flag mean to a child, a veteran or a recent immigrant? The meanings may differ.", label:"Example: one holiday, three lenses"},
       {h:"Your turn 3"},
       "Many schools require students to wear uniforms. In your notes, write one sentence for each lens: functionalist, conflict and symbolic interactionist. A model answer is on the next card."
     ]},
@@ -538,7 +538,7 @@ ICA.addUnit({
         "**Invention** combines things or ideas that already exist into something new: the car, the smartphone, the e-bike (a battery plus a bicycle).",
         "**Discovery** finds something that already existed but wasn’t known: a medicine in a plant, or a moon of another planet."
       ]},
-      {ex:"In 1610, Galileo looked at Jupiter through his telescope and saw small points of light that moved around it: four of Jupiter’s moons. The moons had always been there. Galileo was the first to report them, so this is a discovery.", label:"Worked example: a discovery"},
+      {ex:"In 1610, Galileo looked at Jupiter through his telescope and saw small points of light that moved around it: four of Jupiter’s moons. The moons had always been there. Galileo was the first to report them, so this is a discovery.", label:"Example: a discovery"},
       {tip:"The OpenStax textbook says Galileo discovered Saturn’s rings in 1610. In fact, his small telescope showed only odd shapes on each side of Saturn, and he never knew what they were. Christiaan Huygens explained them as a ring in 1659. Jupiter’s moons are a cleaner example."}
     ]},
     {h:"Diffusion: how culture spreads", body:[
@@ -561,7 +561,7 @@ ICA.addUnit({
         ["Late majority","34%"],
         ["Laggards (the last)","16%"]
       ]},
-      {ex:"A school of 800 students starts a new homework app. By Rogers’s model, innovators are 2.5% of 800 = 0.025 × 800 = 20 students. Early adopters are 13.5% of 800 = 108 students. So about 20 + 108 = 128 students would be using it before the majority starts.", label:"Worked example: how many adopt early?"},
+      {ex:"A school of 800 students starts a new homework app. By Rogers’s model, innovators are 2.5% of 800 = 0.025 × 800 = 20 students. Early adopters are 13.5% of 800 = 108 students. So about 20 + 108 = 128 students would be using it before the majority starts.", label:"Example: how many adopt early?"},
       {h:"Your turn 1"},
       "A town of 2,000 people gets a new bike-sharing program. Use Rogers’s model.",
       {ol:[
@@ -709,7 +709,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (1) Postindustrial. (2) Pastoral. (3) Agricultural. (4) Hunter-gatherer.",
       "One idea runs through Lenski’s scheme: **surplus**. A surplus is more food or goods than people need to survive. With a surplus, a society can feed people who don’t produce food, such as priests, soldiers, traders and officials. Specialists appear, and so do cities.",
       "Surplus also makes inequality possible. Someone controls the extra grain, and that person gains power. So, as surplus grew, societies generally became more unequal. Industrial societies later reduced some extreme inequalities through mass schooling and welfare systems, while creating new ones.",
-      {ex:"A village of 100 people grows 1,500 sacks of grain a year. Each person needs 12 sacks to live.\nNeeded: 100 × 12 = 1,200 sacks.\nSurplus: 1,500 − 1,200 = 300 sacks.\nPeople the surplus could feed: 300 ÷ 12 = 25 people who don’t farm, such as builders or priests.", label:"Worked example: how big is the surplus?"},
+      {ex:"A village of 100 people grows 1,500 sacks of grain a year. Each person needs 12 sacks to live.\nNeeded: 100 × 12 = 1,200 sacks.\nSurplus: 1,500 − 1,200 = 300 sacks.\nPeople the surplus could feed: 300 ÷ 12 = 25 people who don’t farm, such as builders or priests.", label:"Example: how big is the surplus?"},
       {tip:"If the last division doesn’t come out exact, round **down** to whole people. Someone who gets only part of the grain they need isn’t fully fed."},
       {h:"Your turn 2"},
       "Another village of 80 people grows 1,200 sacks of grain. Each person needs 10 sacks a year. How many sacks are left over, and how many non-farmers could that surplus feed?",
@@ -724,7 +724,7 @@ ICA.addUnit({
         "**[[mechanical-solidarity|Mechanical solidarity]]** is unity based on people being alike. In small traditional societies, most people do similar work and share the same beliefs. They hold together because they are the same.",
         "**[[organic-solidarity|Organic solidarity]]** is unity based on people being different and needing each other. In modern societies, work is highly specialized, so everyone depends on strangers’ skills. Durkheim compared this to the organs of a body, each doing a different job."
       ]},
-      {ex:"Oluwaseun lives in a large city. Today he depended on farmers who grew his food, truck drivers who delivered it, engineers who built his phone and a nurse who gave him a vaccine. He will never meet most of them. His city holds together through organic solidarity.", label:"Worked example: organic solidarity in one day"},
+      {ex:"Oluwaseun lives in a large city. Today he depended on farmers who grew his food, truck drivers who delivered it, engineers who built his phone and a nurse who gave him a vaccine. He will never meet most of them. His city holds together through organic solidarity.", label:"Example: organic solidarity in one day"},
       "Durkheim also warned that during fast change, shared norms can weaken. He called this state **[[anomie]]**: people no longer know what is expected of them. Unit 3 uses this idea to explain some kinds of crime."
     ]},
     {h:"Marx: alienation in industrial work", body:[
@@ -818,14 +818,14 @@ ICA.addUnit({
         "**Habits become institutions.** Patterns become established ways of doing things, with names and rules: a school, a marriage, a market. (*Institutionalization*.)",
         "**Later generations take them for granted.** Children are born into these institutions and experience them as natural facts, like the weather."
       ]},
-      {ex:"Before railways spread in the 1800s, most towns set their clocks by the sun, so noon came a few minutes earlier in a town to the east. Railways needed shared schedules, so railway companies and then governments agreed on standard time zones. Today time zones feel like a natural fact. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Worked example: time zones"},
+      {ex:"Before railways spread in the 1800s, most towns set their clocks by the sun, so noon came a few minutes earlier in a town to the east. Railways needed shared schedules, so railway companies and then governments agreed on standard time zones. Today time zones feel like a natural fact. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Example: time zones"},
       {h:"Your turn 1"},
       "Pick a grading scale you know, such as A–F, 1–10 or percentages. In your notes, write one sentence for each of Berger and Luckmann’s three steps, showing how the scale could have become “natural”. A model answer is on the next card."
     ]},
     {h:"The Thomas theorem", body:[
       "**Answer to Your turn 1 (a model).** (1) Teachers began writing letters or numbers to sum up students’ work, and the habit spread. (2) Schools wrote the scale into official rules, report cards and university entry requirements. (3) Today students treat “an A” or “a 7” as a natural measure of ability, though the scale was made by people and differs between countries.",
       "In 1928 the sociologists W. I. Thomas and Dorothy Swaine Thomas wrote: “If men define situations as real, they are real in their consequences.” This is called the **[[thomas-theorem|Thomas theorem]]**. In plain words: people react to what they **believe** a situation is, not only to the facts. And their reactions have real effects.",
-      {ex:"A rumor says a bank is about to fail. Even if the bank is healthy, people who believe the rumor rush to take out their money. Banks don’t keep all deposits as cash, so a rush like this can make the bank run out. The definition (“the bank is failing”) produced a real result.", label:"Worked example: a rush on a bank"},
+      {ex:"A rumor says a bank is about to fail. Even if the bank is healthy, people who believe the rumor rush to take out their money. Banks don’t keep all deposits as cash, so a rush like this can make the bank run out. The definition (“the bank is failing”) produced a real result.", label:"Example: a rush on a bank"},
       "Not everyone has an equal say in defining a situation. Governments, the media, experts and employers often have more power to make their definition stick. So sociologists ask **whose** definition becomes accepted.",
       {h:"Your turn 2"},
       "A message spreads in a town: “Sugar will run out next week.” In fact, supplies are normal. In your notes, write: (1) how people define the situation, (2) what they do, and (3) the real consequence. The answers are on the next card."
@@ -936,7 +936,7 @@ ICA.addUnit({
         "The **[[front-stage|front stage]]** is where a person performs for an audience: a server smiling at diners, a student answering in class.",
         "The **[[back-stage|back stage]]** is where people prepare, relax and drop the act: the kitchen, the staff room, the walk home."
       ]},
-      {ex:"Lucía works at a restaurant.\nFront stage: she greets diners warmly and apologizes politely when a dish is late.\nProps: a clean apron, a notepad, a menu she knows by heart.\nBack stage: in the kitchen she leans on the counter, complains about her feet, and checks her hair before going back out.", label:"Worked example: one shift, two stages"},
+      {ex:"Lucía works at a restaurant.\nFront stage: she greets diners warmly and apologizes politely when a dish is late.\nProps: a clean apron, a notepad, a menu she knows by heart.\nBack stage: in the kitchen she leans on the counter, complains about her feet, and checks her hair before going back out.", label:"Example: one shift, two stages"},
       "Goffman wasn’t saying people are fake. Performing a role well is a normal part of social life, and it helps interaction run smoothly. His point is that the self we show depends on the audience.",
       {h:"Your turn 3"},
       "In your notes app, write 3 to 5 sentences about the front stage and back stage of a job or role you know: your own, or one you have watched closely. Check that you:",
@@ -1042,7 +1042,7 @@ ICA.addUnit({
         "We imagine how they **judge** what they see.",
         "We **feel** something as a result, such as pride or shame, and that feeling shapes how we see ourselves."
       ]},
-      {ex:"In her first week at a new job, Priya asks a lot of questions in a meeting. (1) She imagines she looks unsure. (2) She imagines her manager thinks she isn’t ready for the job. (3) She feels embarrassed and starts to see herself as “the slow one”. In fact, her manager liked the questions. The mirror was Priya’s imagination, and it was wrong.", label:"Worked example: the three steps"},
+      {ex:"In her first week at a new job, Priya asks a lot of questions in a meeting. (1) She imagines she looks unsure. (2) She imagines her manager thinks she isn’t ready for the job. (3) She feels embarrassed and starts to see herself as “the slow one”. In fact, her manager liked the questions. The mirror was Priya’s imagination, and it was wrong.", label:"Example: the three steps"},
       {key:"The mirror is our imagination of other people’s views, and it can be wrong. The self grows from how we think others see us."},
       {h:"Your turn 2"},
       "Think of a recent moment when you changed how you saw yourself because of how you thought someone saw you. In your notes (private), write it in Cooley’s three steps. Then add: what evidence did you have for their judgment? An example is on the next card."
@@ -1299,7 +1299,7 @@ ICA.addUnit({
         "A **[[triad]]** is a group of three. It is more stable: if two people argue, the third can **mediate** (help them reach agreement). But a triad also allows two people to team up against the third."
       ]},
       "As groups grow, the number of possible one-to-one relationships grows much faster. For a group of *n* people, the number of pairs is *n* × (*n* − 1) ÷ 2.",
-      {ex:"A group of 4 people.\nEach person can pair with the 3 others: 4 × 3 = 12.\nBut that counts every pair twice (A with B, and B with A), so divide by 2: 12 ÷ 2 = 6 pairs.", label:"Worked example: counting pairs"},
+      {ex:"A group of 4 people.\nEach person can pair with the 3 others: 4 × 3 = 12.\nBut that counts every pair twice (A with B, and B with A), so divide by 2: 12 ÷ 2 = 6 pairs.", label:"Example: counting pairs"},
       {fig:'<svg viewBox="0 0 340 352"><path class="d-soft" d="M52 82 L122 82" stroke-width="2" fill="none"/><circle class="d-rose" cx="52" cy="82" r="9" stroke-width="2"/><circle class="d-rose" cx="122" cy="82" r="9" stroke-width="2"/><path class="d-soft" d="M253 46 L213 116" stroke-width="2" fill="none"/><path class="d-soft" d="M253 46 L293 116" stroke-width="2" fill="none"/><path class="d-soft" d="M213 116 L293 116" stroke-width="2" fill="none"/><circle class="d-lup" cx="253" cy="46" r="9" stroke-width="2"/><circle class="d-lup" cx="213" cy="116" r="9" stroke-width="2"/><circle class="d-lup" cx="293" cy="116" r="9" stroke-width="2"/><path class="d-soft" d="M52 214 L122 214" stroke-width="2" fill="none"/><path class="d-soft" d="M52 214 L122 284" stroke-width="2" fill="none"/><path class="d-soft" d="M52 214 L52 284" stroke-width="2" fill="none"/><path class="d-soft" d="M122 214 L122 284" stroke-width="2" fill="none"/><path class="d-soft" d="M122 214 L52 284" stroke-width="2" fill="none"/><path class="d-soft" d="M122 284 L52 284" stroke-width="2" fill="none"/><circle class="d-sage" cx="52" cy="214" r="9" stroke-width="2"/><circle class="d-sage" cx="122" cy="214" r="9" stroke-width="2"/><circle class="d-sage" cx="122" cy="284" r="9" stroke-width="2"/><circle class="d-sage" cx="52" cy="284" r="9" stroke-width="2"/><path class="d-soft" d="M303 249 L278 292.3" stroke-width="2" fill="none"/><path class="d-soft" d="M303 249 L228 292.3" stroke-width="2" fill="none"/><path class="d-soft" d="M303 249 L203 249" stroke-width="2" fill="none"/><path class="d-soft" d="M303 249 L228 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M303 249 L278 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M278 292.3 L228 292.3" stroke-width="2" fill="none"/><path class="d-soft" d="M278 292.3 L203 249" stroke-width="2" fill="none"/><path class="d-soft" d="M278 292.3 L228 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M278 292.3 L278 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M228 292.3 L203 249" stroke-width="2" fill="none"/><path class="d-soft" d="M228 292.3 L228 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M228 292.3 L278 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M203 249 L228 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M203 249 L278 205.7" stroke-width="2" fill="none"/><path class="d-soft" d="M228 205.7 L278 205.7" stroke-width="2" fill="none"/><circle class="d-gold" cx="303" cy="249" r="9" stroke-width="2"/><circle class="d-gold" cx="278" cy="292.3" r="9" stroke-width="2"/><circle class="d-gold" cx="228" cy="292.3" r="9" stroke-width="2"/><circle class="d-gold" cx="203" cy="249" r="9" stroke-width="2"/><circle class="d-gold" cx="228" cy="205.7" r="9" stroke-width="2"/><circle class="d-gold" cx="278" cy="205.7" r="9" stroke-width="2"/><text class="s" x="87" y="24" text-anchor="middle">dyad</text><text class="s" x="253" y="24" text-anchor="middle">triad</text><text x="87" y="150" text-anchor="middle">2 people</text><text class="s" x="87" y="169" text-anchor="middle">1 link</text><text x="253" y="150" text-anchor="middle">3 people</text><text class="s" x="253" y="169" text-anchor="middle">3 links</text><text x="87" y="324" text-anchor="middle">4 people</text><text class="s" x="87" y="343" text-anchor="middle">6 links</text><text x="253" y="324" text-anchor="middle">6 people</text><text class="s" x="253" y="343" text-anchor="middle">15 links</text></svg>', alt:"Four small networks in a two-by-two grid: 2 people with 1 link (dyad), 3 people with 3 links (triad), 4 people with 6 links, and 6 people with 15 links.", cap:"Possible one-to-one links grow much faster than group size. This is why large groups need structure."},
       "Once a group is too big for everyone to share one conversation, it usually needs structure: a leader, roles and rules.",
       {h:"Your turn 2"},
@@ -1512,7 +1512,7 @@ ICA.addUnit({
         "**Impersonality:** people are treated by the rules, not by who they know.",
         "**Jobs based on qualifications:** people are hired and promoted for their skills."
       ]},
-      {ex:"Mei applies for a passport. She fills in a standard form (written rules). A clerk checks it, and a supervisor signs off on unusual cases (hierarchy). Photo checks, payments and printing are each done by different staff (division of labor). Every applicant is treated the same way, whoever they are (impersonality).", label:"Worked example: a passport office as a bureaucracy"},
+      {ex:"Mei applies for a passport. She fills in a standard form (written rules). A clerk checks it, and a supervisor signs off on unusual cases (hierarchy). Photo checks, payments and printing are each done by different staff (division of labor). Every applicant is treated the same way, whoever they are (impersonality).", label:"Example: a passport office as a bureaucracy"},
       "Bureaucracy can be fair and efficient. But Weber also worried that rationalization would trap people in an **iron cage** of rules, where nobody asks what the rules are for."
     ]},
     {h:"The iron rule of oligarchy", body:[
@@ -1694,7 +1694,7 @@ ICA.addUnit({
       "Sociologists also contrast **ideal culture** (what a society says it values) with **real culture** (what people actually do). Gaps between them, such as a stated value of equality alongside persistent inequality, are a rich topic for research.",
       "See {{norms}}, {{values-beliefs}} and {{symbols-language}} for each element in depth.",
       "Four features describe culture well. It is **learned** (through {{socialization}}, not inherited), **shared** (by a group, though never perfectly evenly), **symbolic** (it works through meanings people attach to things) and **changing** (it is always being borrowed, adapted and contested). These features explain why two neighbors can have quite different habits: they learned in different families, generations, religions or communities.",
-      {ex:"Every society marks death: that is a cultural universal. But a Ghanaian funeral may feature a custom-built coffin shaped to reflect the person’s life, a Japanese Buddhist funeral is usually quiet and formal, and Mexico’s Día de Muertos welcomes the dead home each year with altars and marigolds. Same universal, very different content.", label:"Worked example: one universal, many forms"}
+      {ex:"Every society marks death: that is a cultural universal. But a Ghanaian funeral may feature a custom-built coffin shaped to reflect the person’s life, a Japanese Buddhist funeral is usually quiet and formal, and Mexico’s Día de Muertos welcomes the dead home each year with altars and marigolds. Same universal, very different content.", label:"Example: one universal, many forms"}
      ],
      pro:[
       "Definitions of culture have a long and contested history. The anthropologist Edward Burnett Tylor (1871) called it a “complex whole” including knowledge, belief, art, morals, law and custom. UNESCO’s Universal Declaration on Cultural Diversity (2001) describes culture as the set of distinctive spiritual, material, intellectual and emotional features of a society or social group, including lifestyles, ways of living together, value systems, traditions and beliefs.",
@@ -1740,7 +1740,7 @@ ICA.addUnit({
         ["Formal","Awards, promotions, certificates","Fines, suspensions, prison"]
       ]},
       "Norms are always relative to a setting. Shouting is expected at a football match and forbidden in a hospital ward. The same act can follow one norm and break another.",
-      {ex:"Mei eats a sandwich on a metro train where eating is banned by posted rules.\n• The norm is formal, because it is a written rule. It has low moral weight: it is like a folkway that has been made official.\n• The likely sanctions are annoyed looks from passengers (negative and informal) and perhaps a fine from staff (negative and formal).\n• The same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Worked example: classifying one norm and its sanctions"},
+      {ex:"Mei eats a sandwich on a metro train where eating is banned by posted rules.\n• The norm is formal, because it is a written rule. It has low moral weight: it is like a folkway that has been made official.\n• The likely sanctions are annoyed looks from passengers (negative and informal) and perhaps a fine from staff (negative and formal).\n• The same sandwich on a long-distance train with a dining car breaks no norm at all.", label:"Example: classifying one norm and its sanctions"},
       "Most people follow most norms without thinking. Sociologists say norms are **internalized**: they become part of how we feel, so we feel embarrassment or guilt even when nobody is watching. That inner sanction is often stronger than any outside one."
      ],
      pro:[
@@ -1779,7 +1779,7 @@ ICA.addUnit({
         "Tradition against change (keeping customs, or adopting new ones)."
       ]},
       "How people resolve these tensions differs between and within societies, and shifts over time.",
-      {ex:"Fatima is offered a well-paid job in another city. Her culture values individual achievement (take the job) and family closeness (stay near her parents). Her beliefs matter too: if she believes the move will let her support her parents better, the two values may stop conflicting. Sociologists look for exactly these combinations of values and beliefs behind everyday decisions.", label:"Worked example: values and beliefs behind one decision"},
+      {ex:"Fatima is offered a well-paid job in another city. Her culture values individual achievement (take the job) and family closeness (stay near her parents). Her beliefs matter too: if she believes the move will let her support her parents better, the two values may stop conflicting. Sociologists look for exactly these combinations of values and beliefs behind everyday decisions.", label:"Example: values and beliefs behind one decision"},
       "Values and beliefs also justify norms. Asking “why do we do it this way?” usually leads back to a value (“because family comes first”) or a belief (“because it brings good luck”)."
      ],
      pro:[
@@ -1856,7 +1856,7 @@ ICA.addUnit({
       "**Culture shock** was described by the anthropologist Kalervo Oberg in a 1960 article. It is often modeled in phases:",
       {ol:["Honeymoon: excitement and curiosity.","Frustration: irritation, homesickness, sometimes ethnocentric judgments.","Adjustment: routines and understanding grow.","Adaptation: functioning comfortably."]},
       "Many people also experience **reverse culture shock** when they return home and find their own culture unfamiliar.",
-      {ex:"Tomás visits relatives in a country where people eat with their right hand from a shared dish.\n• Ethnocentric reaction: “That’s unhygienic; we use cutlery properly.”\n• Relativist approach: learn the norms (wash hands before the meal, use the right hand, take from the part of the dish in front of you) and the values behind them (sharing, hospitality).\n• Xenocentric reaction: “Our way is embarrassing; this is far more civilized.” Both ethnocentrism and xenocentrism rank cultures instead of understanding them.", label:"Worked example: three reactions to one meal"}
+      {ex:"Tomás visits relatives in a country where people eat with their right hand from a shared dish.\n• Ethnocentric reaction: “That’s unhygienic; we use cutlery properly.”\n• Relativist approach: learn the norms (wash hands before the meal, use the right hand, take from the part of the dish in front of you) and the values behind them (sharing, hospitality).\n• Xenocentric reaction: “Our way is embarrassing; this is far more civilized.” Both ethnocentrism and xenocentrism rank cultures instead of understanding them.", label:"Example: three reactions to one meal"}
      ],
      pro:[
       "The relativism debate has two sides worth separating. **Methodological relativism** (suspend judgment while you seek understanding) is standard good practice. **Moral relativism** (no practice can ever be judged from outside) is a philosophical position that many scholars reject, because it would rule out criticizing any harm. Debates about universal human rights versus cultural difference are at this boundary, and careful work distinguishes the two.",
@@ -1938,7 +1938,7 @@ ICA.addUnit({
         ["Glocalization","Global forms are adapted locally, and local forms go global"]
       ]},
       "The sociologist Roland Robertson popularized *glocalization*, a term he traced to Japanese business usage.",
-      {ex:"Mobile money took off in Kenya after 2007 (an innovation spreading rapidly within one country), then spread to other countries (diffusion). Laws on digital payments, consumer protection and taxation often followed years later (cultural lag), and each country adapted the service to its own banks and rules (glocalization).", label:"Worked example: one service, four concepts"}
+      {ex:"Mobile money took off in Kenya after 2007 (an innovation spreading rapidly within one country), then spread to other countries (diffusion). Laws on digital payments, consumer protection and taxation often followed years later (cultural lag), and each country adapted the service to its own banks and rules (glocalization).", label:"Example: one service, four concepts"}
      ],
      pro:[
       "Cultural lag is useful but has limits. Ogburn assumed material culture usually leads; critics note that values and ideas often drive technology (environmental concern spurring renewable energy), and that “lag” can imply a single correct endpoint that norms should reach. Treat it as a descriptive pattern, not a law.",
@@ -2017,7 +2017,7 @@ ICA.addUnit({
       "The **Thomas theorem** comes from W. I. Thomas and Dorothy Swaine Thomas (1928). People respond to their *definition* of a situation, not to the situation alone." ,
       "Not everyone gets an equal say in defining situations. Governments, media, experts and employers often have more power to make their definitions stick, which is why sociologists ask *whose* definition becomes accepted.",
       "Robert K. Merton (1948) described the **self-fulfilling prophecy**: a false definition of a situation that triggers behavior making it come true. His example: a rumor that a sound bank is insolvent causes a run that makes it insolvent. Everyday versions include rumors of shortages causing shortages.",
-      {ex:"The seven-day week, time zones and the school year feel like natural facts, but each was created by people and differs across history and places. Time zones, for example, were standardized only in the late 19th century, largely for railway schedules. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Worked example: time is socially organized"}
+      {ex:"The seven-day week, time zones and the school year feel like natural facts, but each was created by people and differs across history and places. Time zones, for example, were standardized only in the late 19th century, largely for railway schedules. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Example: time is socially organized"}
      ],
      pro:[
       "Social constructionism is sometimes misread as saying anything can be changed by changing minds. Constructed institutions are hard to change: they are backed by laws, money, habits and other people’s expectations, and they constrain individuals as firmly as physical facts.",
@@ -2053,7 +2053,7 @@ ICA.addUnit({
         ["Role strain","Within one status","A manager who must support staff and cut their budget"]
       ]},
       "**Master status** comes from the sociologist Everett Hughes (1945). It is not in OpenStax but appears in most introductory textbooks. Illness, disability, fame, a criminal record or an occupation can become a master status, so that people see the label first and the person second.",
-      {ex:"Sione is a father, a bus driver, a church choir member and a part-time student.\n• Role set: as a bus driver he is also a safety officer, a ticket checker and an informal guide for tourists.\n• Role conflict: an evening exam clashes with his daughter’s birthday.\n• Role strain: as a driver he must keep to a tight schedule and also wait for passengers who are running.", label:"Worked example: one person’s statuses and roles"},
+      {ex:"Sione is a father, a bus driver, a church choir member and a part-time student.\n• Role set: as a bus driver he is also a safety officer, a ticket checker and an informal guide for tourists.\n• Role conflict: an evening exam clashes with his daughter’s birthday.\n• Role strain: as a driver he must keep to a tight schedule and also wait for passengers who are running.", label:"Example: one person’s statuses and roles"},
       "OpenStax also uses **role performance**, the visible expression of a role. Two teachers in the same status can perform the role very differently."
      ],
      pro:[
@@ -2170,7 +2170,7 @@ ICA.addUnit({
         ["Gilligan","Justice perspective and care perspective, neither superior"]
       ]},
       "OpenStax also mentions Sigmund Freud and Erik Erikson; Erikson described eight stages of psychosocial development across the whole life span.",
-      {ex:"Kenji, aged 7, is told by teachers that he is “a natural leader”. Using Cooley, he imagines how he appears (confident), how they judge it (approvingly) and feels pride, so he volunteers more. Using Mead, he is moving from the play stage (pretending to be a teacher) to the game stage (understanding how captain, teammates, referee and rules fit together). Over years, the views of many others merge into a generalized other that he consults even when alone.", label:"Worked example: two theories, one child"},
+      {ex:"Kenji, aged 7, is told by teachers that he is “a natural leader”. Using Cooley, he imagines how he appears (confident), how they judge it (approvingly) and feels pride, so he volunteers more. Using Mead, he is moving from the play stage (pretending to be a teacher) to the game stage (understanding how captain, teammates, referee and rules fit together). Over years, the views of many others merge into a generalized other that he consults even when alone.", label:"Example: two theories, one child"},
       "Notice the difference in focus: Cooley explains how we feel about ourselves, Mead explains how we learn to see from others’ viewpoints at all."
      ],
      pro:[
@@ -2216,7 +2216,7 @@ ICA.addUnit({
       ]},
       "OpenStax also distinguishes instrumental (task-focused) from expressive (morale-focused) leaders.",
       "Groups also have **boundaries**: rules and signals about who belongs. Uniforms, initiation rituals, shared jokes and membership fees all mark the line between insiders and outsiders, and much group conflict is about where that line is drawn.",
-      {ex:"Mei’s choir began as a secondary group: forty people meeting weekly to rehearse. Within it, five altos who carpool became a primary group. Rival choirs at competitions are an out-group; a famous national choir is their reference group.", label:"Worked example: one choir, several group concepts"}
+      {ex:"Mei’s choir began as a secondary group: forty people meeting weekly to rehearse. Within it, five altos who carpool became a primary group. Rival choirs at competitions are an out-group; a famous national choir is their reference group.", label:"Example: one choir, several group concepts"}
      ],
      pro:[
       "Social psychologists have shown how easily in-group bias appears. In Henri Tajfel’s “minimal group” experiments in the early 1970s, people assigned to groups on trivial grounds still favored their own group when sharing rewards. Tajfel and John Turner’s social identity theory (1979) explains this through people’s need for positive group identity.",
@@ -2288,7 +2288,7 @@ ICA.addUnit({
       ]},
       "OpenStax adds that bureaucracies are often meritocracies, with hiring and promotion based on qualifications.",
       "Problems include red tape, slowness and what Robert Merton called **ritualism**: following rules even when they defeat the purpose. Robert Michels (1911), studying socialist parties committed to democracy, proposed the **iron rule of oligarchy** (often called the iron *law*): large organizations tend to be run by a few, who control information and communication.",
-      {ex:"A national vaccination program shows bureaucracy at its best: a hierarchy coordinates thousands of clinics, staff have specialized roles, written rules decide who is eligible, and everyone is treated by the same criteria. It also shows the risks: someone without the right document may be turned away by a rule written for a different situation.", label:"Worked example: bureaucracy’s strengths and costs"},
+      {ex:"A national vaccination program shows bureaucracy at its best: a hierarchy coordinates thousands of clinics, staff have specialized roles, written rules decide who is eligible, and everyone is treated by the same criteria. It also shows the risks: someone without the right document may be turned away by a rule written for a different situation.", label:"Example: bureaucracy’s strengths and costs"},
       "Weber thought bureaucracy would spread because it outperforms alternatives at large, repetitive tasks, and because modern law and markets demand predictable, rule-bound administration."
      ],
      pro:[
@@ -2334,7 +2334,7 @@ ICA.addUnit({
       ]},
       "The **irrationality of rationality** is Ritzer’s term for when rational systems produce irrational results: long lines at “fast” food outlets, automated phone menus that waste hours, standardized tests that reward test practice rather than learning.",
       "Notice who does the work in McDonaldized systems. Customers increasingly do unpaid tasks (scanning their own groceries, clearing their own tables, filling in their own forms), while workers’ tasks are broken into small, controlled steps. Ritzer links this to Weber’s fear of an “iron cage” in which efficiency becomes an end in itself.",
-      {ex:"Take online grocery delivery. One-click ordering shows efficiency. Delivery-time targets and star ratings show calculability. The same app layout in every city shows predictability. Algorithms that assign routes and time each delivery show control. The irrationality of rationality appears when a rider is penalized for a delay caused by a broken elevator.", label:"Worked example: an app through Ritzer’s lens"}
+      {ex:"Take online grocery delivery. One-click ordering shows efficiency. Delivery-time targets and star ratings show calculability. The same app layout in every city shows predictability. Algorithms that assign routes and time each delivery show control. The irrationality of rationality appears when a rider is penalized for a delay caused by a broken elevator.", label:"Example: an app through Ritzer’s lens"}
      ],
      pro:[
       "Ritzer’s argument has been applied to universities (“McUniversity”), health care, tourism and religion, and more recently to digital platforms, where algorithms set the pace of gig workers and quantify everything from deliveries to likes.",
@@ -2377,7 +2377,7 @@ ICA.addUnit({
       "For Mead, language is central: by using shared symbols, we can take the role of others and anticipate how they will respond to us.",
       "The “I” and the “me” are in constant conversation: the “me” supplies society’s expectations, the “I” responds, sometimes creatively, which is how individuals can change society as well as be shaped by it.",
       "Sociologists use Mead to study how identities form and change in interaction: in classrooms, online, in workplaces and in families. His ideas are the foundation of {{symbolic-interactionism}}; his student Herbert Blumer later coined that name.",
-      {ex:"A new nurse first copies experienced colleagues (like the preparatory stage), then imagines how a particular senior nurse would handle a case (taking the role of a significant other), and eventually acts by the shared standards of the profession even when no one is watching (a professional generalized other). Mead’s stages are about childhood, but the same process continues in adult socialization.", label:"Worked example: Mead’s ideas at work"}
+      {ex:"A new nurse first copies experienced colleagues (like the preparatory stage), then imagines how a particular senior nurse would handle a case (taking the role of a significant other), and eventually acts by the shared standards of the profession even when no one is watching (a professional generalized other). Mead’s stages are about childhood, but the same process continues in adult socialization.", label:"Example: Mead’s ideas at work"}
      ],
      pro:[
       "Mead was a leading figure in American **pragmatism**, alongside John Dewey, and his social psychology grew out of that philosophy: mind and self emerge from activity and communication rather than existing before them. Because his ideas reached the world mainly through edited lecture notes and posthumous volumes, scholars debate how faithfully *Mind, Self, and Society* represents his thinking.",

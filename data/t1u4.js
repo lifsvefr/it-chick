@@ -62,7 +62,7 @@ ICA.addUnit({
         "A **payload**: the actual piece of your photo, message or video."
       ]},
       {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">One photo becomes many packets</text><rect class="d-lup" x="100" y="34" width="140" height="50" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">Photo</text><text class="s" x="170" y="74" text-anchor="middle">6,000,000 bytes</text><path class="d-ink" d="M170 84 L170 104" stroke-width="2"/><path class="d-ink" d="M60 104 L280 104" stroke-width="2"/><path class="d-ink" d="M60 104 L60 120 M170 104 L170 120 M280 104 L280 120" stroke-width="2"/><rect class="d-gold" x="12" y="122" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="60" y="142" text-anchor="middle">header 1</text><rect class="d-panel" x="12" y="152" width="96" height="40" rx="6" stroke-width="2"/><text class="s" x="60" y="176" text-anchor="middle">payload</text><rect class="d-gold" x="122" y="122" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="170" y="142" text-anchor="middle">header 2</text><rect class="d-panel" x="122" y="152" width="96" height="40" rx="6" stroke-width="2"/><text class="s" x="170" y="176" text-anchor="middle">payload</text><rect class="d-gold" x="232" y="122" width="96" height="30" rx="6" stroke-width="2"/><text class="s" x="280" y="142" text-anchor="middle">header 3</text><rect class="d-panel" x="232" y="152" width="96" height="40" rx="6" stroke-width="2"/><text class="s" x="280" y="176" text-anchor="middle">payload</text><text class="s" x="170" y="216" text-anchor="middle">header: from, to, piece number</text><text class="s" x="170" y="236" text-anchor="middle">payload: one small piece of the photo</text><text class="s" x="170" y="266" text-anchor="middle">… and thousands more packets.</text><text class="s" x="170" y="286" text-anchor="middle">The receiver rebuilds the photo by number.</text></svg>', alt:"A photo of 6,000,000 bytes splits into packets. Each packet has a header on top, with the sender, the receiver and a piece number, and a payload below, with one small piece of the photo. Three packets are shown, followed by the words: and thousands more packets. The receiver rebuilds the photo by number.", cap:"Every packet carries a header (the envelope) and a payload (a piece of the data)."},
-      {ex:"Amara sends a 3 MB photo. Suppose each packet carries 1,500 bytes of the photo.\n3 MB = 3,000,000 bytes (1 MB = 1,000,000 bytes).\n3,000,000 ÷ 1,500 = 2,000 packets.\nEach packet is addressed and numbered. The receiver collects all 2,000, puts them in order and rebuilds the photo.", label:"Worked example: how many packets?"},
+      {ex:"Amara sends a 3 MB photo. Suppose each packet carries 1,500 bytes of the photo.\n3 MB = 3,000,000 bytes (1 MB = 1,000,000 bytes).\n3,000,000 ÷ 1,500 = 2,000 packets.\nEach packet is addressed and numbered. The receiver collects all 2,000, puts them in order and rebuilds the photo.", label:"Example: how many packets?"},
       "The method is always the same: turn the file size into **bytes**, then divide by the bytes in one packet."
     ]},
     {h:"Use the Python Lab as a calculator", body:[
@@ -235,7 +235,7 @@ ICA.addUnit({
         "**Copies in more than one place.** Big providers keep data on several drives, often in more than one building. So one broken drive or one power outage doesn’t lose your files.",
         "**Fast links.** Data centers have very fast connections, often near places where many networks meet."
       ]},
-      {ex:"Mei opens a shared document on her phone in Lisbon. Her request travels over mobile data to her ISP, through several networks and perhaps an undersea cable, to a data center in another country. A server there reads the file from its drives, splits it into packets and sends them back. The round trip usually takes a fraction of a second.", label:"Worked example: opening a cloud document"},
+      {ex:"Mei opens a shared document on her phone in Lisbon. Her request travels over mobile data to her ISP, through several networks and perhaps an undersea cable, to a data center in another country. A server there reads the file from its drives, splits it into packets and sends them back. The round trip usually takes a fraction of a second.", label:"Example: opening a cloud document"},
       "This explains some everyday things. Cloud files need a connection unless you’ve made them available offline (Lesson 10). A problem at one provider’s data center can stop a service for millions of people at once. And because the computers are in real places, laws about data can depend on which country they are in. Unit 12 looks inside these buildings."
     ]},
     {h:"Common misconceptions", body:[
@@ -337,7 +337,7 @@ ICA.addUnit({
       ]},
       "Your [[router]] stands between the two. It hands out private addresses to the devices in your home automatically. When your laptop sends a packet out, the router swaps the private sender address for its own public one. It notes which device the packet came from, and swaps the address back when the reply arrives. This is called **network address translation (NAT)**. It works like an office switchboard: callers outside know only the main number, and the receptionist puts them through to the right desk.",
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-panel" x="60" y="10" width="220" height="54" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">The internet</text><text class="s" x="170" y="52" text-anchor="middle">sees only 203.0.113.7</text><path class="d-ink" d="M170 64 L170 92" stroke-width="2"/><rect class="d-gold" x="60" y="92" width="220" height="74" rx="10" stroke-width="2"/><text x="170" y="115" text-anchor="middle">Home router (NAT)</text><text class="s" x="170" y="134" text-anchor="middle">outside: public 203.0.113.7</text><text class="s" x="170" y="152" text-anchor="middle">inside: private 192.168.1.1</text><path class="d-ink" d="M110 166 L57 214" stroke-width="2"/><path class="d-ink" d="M170 166 L170 214" stroke-width="2"/><path class="d-ink" d="M230 166 L283 214" stroke-width="2"/><rect class="d-lup" x="6" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="57" y="237" text-anchor="middle">Laptop</text><text class="s" x="57" y="256" text-anchor="middle">192.168.1.20</text><rect class="d-lup" x="119" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="170" y="237" text-anchor="middle">Phone</text><text class="s" x="170" y="256" text-anchor="middle">192.168.1.21</text><rect class="d-lup" x="232" y="214" width="102" height="54" rx="8" stroke-width="2"/><text x="283" y="237" text-anchor="middle">TV</text><text class="s" x="283" y="256" text-anchor="middle">192.168.1.22</text><text class="s" x="170" y="296" text-anchor="middle">Home network (LAN): private addresses,</text><text class="s" x="170" y="314" text-anchor="middle">only meaningful inside this home</text></svg>', alt:"Three home devices with private addresses 192.168.1.20, .21 and .22 connect to a home router whose inside address is 192.168.1.1 and whose public address is 203.0.113.7. The internet sees only the public address.", cap:"Inside your home, private addresses. Outside, one public address shared by everything."},
-      {ex:"Fatima’s laptop shows `192.168.0.14` in its Wi-Fi details. A “what is my IP address” search shows `203.0.113.88`. Both are right. The first is her laptop’s private address inside her home. The second is her router’s public address, which every website sees.", label:"Worked example: two addresses at once"},
+      {ex:"Fatima’s laptop shows `192.168.0.14` in its Wi-Fi details. A “what is my IP address” search shows `203.0.113.88`. Both are right. The first is her laptop’s private address inside her home. The second is her router’s public address, which every website sees.", label:"Example: two addresses at once"},
       {h:"Your turn 2"},
       "Find your device’s private address while you are on Wi-Fi.",
       {list:[
@@ -462,7 +462,7 @@ ICA.addUnit({
         "A call, game or download that was **already running** keeps going, because it already knows the address. Anything new fails.",
         "Everything works on mobile data, which uses a different resolver."
       ]},
-      {ex:"Every site on Tomás’s laptop shows **This site can’t be reached** with a code containing **DNS**. A large download he started earlier is still running.\nStep 1: Try another device on the same Wi-Fi. Same problem, so it isn’t the laptop.\nStep 2: Restart the router: unplug it, wait 30 seconds, plug it back in. This clears its cache and reconnects it to the ISP.\nStep 3: If it still fails, check the ISP’s status page on mobile data. Their resolver may be having an outage.", label:"Worked example: a DNS outage"},
+      {ex:"Every site on Tomás’s laptop shows **This site can’t be reached** with a code containing **DNS**. A large download he started earlier is still running.\nStep 1: Try another device on the same Wi-Fi. Same problem, so it isn’t the laptop.\nStep 2: Restart the router: unplug it, wait 30 seconds, plug it back in. This clears its cache and reconnects it to the ISP.\nStep 3: If it still fails, check the ISP’s status page on mobile data. Their resolver may be having an outage.", label:"Example: a DNS outage"},
       "Several organizations run free public resolvers that you can choose instead of your ISP’s. Many devices can also encrypt DNS lookups; Android calls this **Private DNS**. Changing the resolver can help during an outage. It doesn’t make your connection faster in general, and most people never need to do it.",
       {h:"Your turn 2"},
       "A library moves its website to a new server at **10:00**. At **9:15**, Ravi’s resolver had looked up the old address and cached it. The library set the cache time to **7,200 seconds**.",
@@ -476,7 +476,7 @@ ICA.addUnit({
     {h:"Domain names and top-level domains", body:[
       {ex:"1. print(7200 / 60 / 60) shows 2.0, so 2 hours.\n2. 9:15 + 2 hours = 11:15. Until then, Ravi may still see the old site.\n3. The new site. The friend’s resolver looked up the name after the move.\nThis is why, after a website moves, some people see the new site sooner than others.", label:"Check your answer: Your turn 2", mono:true},
       "A domain name is read from **right to left**, from the most general part to the most specific: the same order that DNS looks it up. (Unit 3 showed how to find the real domain in a full web address: see {{url-anatomy}}.)",
-      {ex:"news.example.org\n.org     top-level domain (TLD)\nexample  the name someone registered\nnews.    a subdomain the owner chose", label:"Worked example: reading a domain name", mono:true},
+      {ex:"news.example.org\n.org     top-level domain (TLD)\nexample  the name someone registered\nnews.    a subdomain the owner chose", label:"Example: reading a domain name", mono:true},
       "The last part is the [[top-level-domain|top-level domain (TLD)]]. The TLD plus the name just before it, `example.org`, is the **registered domain**: the part someone pays for. Anything further left is a **subdomain** that the owner chose. There are several kinds of TLD:",
       {table:[
         ["Kind","Examples","Good to know"],
@@ -620,7 +620,7 @@ ICA.addUnit({
         "**Check your ISP’s status page on mobile data.** There may be an outage in your area. If so, nothing at home will fix it: wait.",
         "**Call your ISP.** Tell them which checks you already did."
       ]},
-      {ex:"Hana’s laptop and phone both show full bars, but nothing loads, and a video she was already watching stopped too. (1) Both devices fail, so it isn’t one device. (2) The router’s internet light is red. (3) She restarts the modem, then the router; after five minutes the light is still red. (4) On mobile data, the ISP’s status page shows an outage in her area. She waits, and two hours later it works again.", label:"Worked example: the five checks"},
+      {ex:"Hana’s laptop and phone both show full bars, but nothing loads, and a video she was already watching stopped too. (1) Both devices fail, so it isn’t one device. (2) The router’s internet light is red. (3) She restarts the modem, then the router; after five minutes the light is still red. (4) On mobile data, the ISP’s status page shows an outage in her area. She waits, and two hours later it works again.", label:"Example: the five checks"},
       "Compare this with a DNS problem (Lesson 4). There, things that were already running carried on. Here, the running video stopped too, so the whole connection beyond the router was down.",
       {h:"Your turn 3"},
       "Prepare your own five checks now, while everything works. Write down:",
@@ -978,7 +978,7 @@ ICA.addUnit({
     ]},
     {h:"Fixing a misbehaving page", body:[
       "Start with the gentlest fix, and clear more only if you need to. Clear for **one site** and a **short time range** if you can.",
-      {ex:"Kenji’s online banking page looks scrambled after the bank changed its design, and the Log in button does nothing. On his phone, the site works.\nStep 1: Reload with fresh files (a hard refresh). On a Windows computer or Chromebook, press Ctrl + Shift + R. On a Mac, press Cmd + Shift + R in Chrome, Edge or Firefox.\nStep 2: Still broken? Clear only **Cached images and files**. This doesn’t sign him out.\nStep 3: Only if that fails, clear that one site’s **cookies and site data** too. He will need to sign in again.", label:"Worked example: an old copy in the cache"},
+      {ex:"Kenji’s online banking page looks scrambled after the bank changed its design, and the Log in button does nothing. On his phone, the site works.\nStep 1: Reload with fresh files (a hard refresh). On a Windows computer or Chromebook, press Ctrl + Shift + R. On a Mac, press Cmd + Shift + R in Chrome, Edge or Firefox.\nStep 2: Still broken? Clear only **Cached images and files**. This doesn’t sign him out.\nStep 3: Only if that fails, clear that one site’s **cookies and site data** too. He will need to sign in again.", label:"Example: an old copy in the cache"},
       "Phones have no hard refresh key. The phone routes:",
       {list:[
         "**Chrome on Android:** **⋮ → Delete browsing data**, then tap **More options**. (Don’t tap **Delete data** on the first screen: it deletes more than the cache.) Choose a time range, check **only Cached images and files**, then tap **Delete data**.",
@@ -1106,10 +1106,10 @@ ICA.addUnit({
     ]},
     {h:"Megabits, megabytes and download times", body:[
       "Here is the trap: connection speeds are in **bits** per second (small b: Mbps), but file sizes are in **bytes** (big B: MB, GB). One byte is 8 bits. So to get megabits, multiply megabytes by 8 (see {{file-size-units}}).",
-      {ex:"Ana wants to download a 1.5 GB video on a 100 Mbps connection.\n1.5 GB = 1,500 MB.\n1,500 MB × 8 = 12,000 megabits.\n12,000 megabits ÷ 100 Mbps = 120 seconds = 2 minutes.\nIn Python: print(1500 * 8 / 100) shows 120.0", label:"Worked example: how long will it take?", mono:true},
+      {ex:"Ana wants to download a 1.5 GB video on a 100 Mbps connection.\n1.5 GB = 1,500 MB.\n1,500 MB × 8 = 12,000 megabits.\n12,000 megabits ÷ 100 Mbps = 120 seconds = 2 minutes.\nIn Python: print(1500 * 8 / 100) shows 120.0", label:"Example: how long will it take?", mono:true},
       "In practice it takes a bit longer. Wi-Fi, other people using the connection and the server’s own speed all reduce the headline figure. Plans usually say “up to” a speed: the best case, on a device plugged into the router by cable, with nobody else using the line.",
       {h:"Your turn 1"},
-      "Mei downloads a **4 GB** game on a **200 Mbps** connection. In the best case, how many seconds does it take? Use 1 GB = 1,000 MB. Write one `print( )` line in the Python Lab, following the worked example, and press **▶ Run**. Then turn the seconds into minutes.",
+      "Mei downloads a **4 GB** game on a **200 Mbps** connection. In the best case, how many seconds does it take? Use 1 GB = 1,000 MB. Write one `print( )` line in the Python Lab, following the example, and press **▶ Run**. Then turn the seconds into minutes.",
       "Write your answer down. It is on the next card."
     ]},
     {h:"Upload and download", body:[
@@ -1125,7 +1125,7 @@ ICA.addUnit({
         ["Audio only","60–80 kbps","60–80 kbps"]
       ]},
       "(kbps means kilobits per second: 1,000 kbps = 1 Mbps. So audio needs less than a tenth of 1 Mbps.)",
-      {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Worked example: when upload is the bottleneck"},
+      {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Example: when upload is the bottleneck"},
       {h:"Your turn 2"},
       "Lucía joins a **30-minute** group call in 1080p HD, which uploads about **3.8 Mbps**. How many **megabytes** does she upload? First multiply Mbps by seconds to get megabits. Then divide by 8 to get megabytes. 30 minutes is 1,800 seconds. Type one `print( )` line in the Python Lab.",
       "Write your answer down. It is on the next card."
@@ -1286,7 +1286,7 @@ ICA.addUnit({
         "Hotspots use a lot of battery. Keep the phone plugged in if you can.",
         "Some mobile plans limit hotspot use or charge extra for it. Check yours before you rely on it."
       ]},
-      {ex:"Oluwaseun’s café Wi-Fi asks for his card details on a sign-in page before letting him online. He isn’t sure the network is real. So he turns on his phone’s hotspot instead and connects his laptop to it. He also sets the connection as metered, so Windows doesn’t start a large update.", label:"Worked example: a hotspot instead of doubtful Wi-Fi"}
+      {ex:"Oluwaseun’s café Wi-Fi asks for his card details on a sign-in page before letting him online. He isn’t sure the network is real. So he turns on his phone’s hotspot instead and connects his laptop to it. He also sets the connection as metered, so Windows doesn’t start a large update.", label:"Example: a hotspot instead of doubtful Wi-Fi"}
     ]},
     {h:"Bluetooth, Wi-Fi and mobile data", body:[
       "Bluetooth is another short-range radio technology. It uses the same 2.4 GHz band as some Wi-Fi, but it does a different job: it links **two nearby devices directly**, such as a phone and headphones, a laptop and a keyboard, or a phone and a watch. By itself, it isn’t a connection to the internet.",
@@ -1308,7 +1308,7 @@ ICA.addUnit({
         ["Cloud files","Mark files or folders as available offline (see {{cloud-storage}})","Changes sync when you reconnect; watch for conflicts ({{sync}})"],
         ["Documents and email","Turn on offline mode in your office or mail app","Messages wait in the outbox until you are online"]
       ]},
-      {ex:"Kaito is going home by train, then by a country bus with no signal. The evening before, on Wi-Fi, he downloads the town’s map, two podcast episodes and a playlist. He also marks his travel documents folder as available offline. On the bus, everything he needs opens without a connection.", label:"Worked example: preparing for a trip"},
+      {ex:"Kaito is going home by train, then by a country bus with no signal. The evening before, on Wi-Fi, he downloads the town’s map, two podcast episodes and a playlist. He also marks his travel documents folder as available offline. On the bus, everything he needs opens without a connection.", label:"Example: preparing for a trip"},
       {warn:"Airplane mode turns off the radios; it doesn’t download anything. Offline content has to be saved before you lose the connection."},
       {h:"Your turn 3"},
       "On Wi-Fi, prepare one thing for offline use:",
@@ -1502,7 +1502,7 @@ ICA.addUnit({
       {key:"Your photo doesn’t travel as one piece. It travels as thousands of packets, possibly by different paths, and is rebuilt at the end."}
      ],
      builder:[
-      {ex:"A 3 MB photo split into packets carrying 1,500 bytes each:\n3,000,000 bytes ÷ 1,500 bytes = 2,000 packets.", label:"Worked example"},
+      {ex:"A 3 MB photo split into packets carrying 1,500 bytes each:\n3,000,000 bytes ÷ 1,500 bytes = 2,000 packets.", label:"Example"},
       "Where the postal analogy misleads:",
       {list:[
         "The sender keeps the original; packets are copies made of signals.",
@@ -1881,7 +1881,7 @@ ICA.addUnit({
       "Both matter for how “fast” the internet feels."
      ],
      builder:[
-      {ex:"1.5 GB at 100 Mbps:\n1,500 MB × 8 = 12,000 megabits\n12,000 ÷ 100 = 120 s (2 minutes, best case)", label:"Worked example: download time", mono:true},
+      {ex:"1.5 GB at 100 Mbps:\n1,500 MB × 8 = 12,000 megabits\n12,000 ÷ 100 = 120 s (2 minutes, best case)", label:"Example: download time", mono:true},
       {table:[
         ["Zoom call (Zoom’s requirements)","Upload","Download"],
         ["1:1, 720p","1.2 Mbps","1.2 Mbps"],

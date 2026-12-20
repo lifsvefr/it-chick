@@ -39,7 +39,7 @@ ICA.addUnit({
     ]},
     {h:"From topic to question to concepts", body:[
       "Most searches start with a topic that’s too broad: “phones and sleep”, “school meals”, “flood insurance”. Turning the topic into a question tells you what to look for.",
-      {ex:"Topic: phones and sleep\nQuestion: Does using a phone at bedtime affect how teenagers sleep?\nConcepts: (1) phone use at bedtime  (2) sleep  (3) teenagers\nLeft out: does, using, affect, how", label:"Worked example"},
+      {ex:"Topic: phones and sleep\nQuestion: Does using a phone at bedtime affect how teenagers sleep?\nConcepts: (1) phone use at bedtime  (2) sleep  (3) teenagers\nLeft out: does, using, affect, how", label:"Example"},
       "The **concepts** are the main ideas every relevant paper must involve. Most questions have two to four. Everything else stays out of the search: question words, linking words, and words for the relationship you’re asking about, such as *affect*, *improve* or *reduce*.",
       "Why leave out *reduce* or *affect*? Because papers don’t reliably use them. A study that found **no** effect, or that measured “sleep duration” against “screen exposure”, may never say “affect”. Searching for the word would drop relevant work without warning, and studies that disagree with what you expect are exactly the ones you need to see.",
       "If you met [[variable|variables]] in the sociology primer, concepts often match them. There is the thing that might cause a change, the thing that might change, and the people it happens to.",
@@ -78,7 +78,7 @@ ICA.addUnit({
         "**Recall**: of all the relevant items in the tool, what share did your search find? High recall means little missed."
       ]},
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="16" text-anchor="middle">Everything in the database</text><rect class="d-panel" x="4" y="26" width="332" height="160" rx="10" stroke-width="2"/><circle class="d-lup" cx="125" cy="105" r="70" stroke-width="2"/><circle class="d-gold" cx="215" cy="105" r="70" stroke-width="2"/><path class="d-sage" d="M170,51.38 A70,70 0 0,1 170,158.62 A70,70 0 0,1 170,51.38 Z" stroke-width="2"/><circle class="d-ink" cx="125" cy="105" r="70" stroke-width="2"/><circle class="d-ink" cx="215" cy="105" r="70" stroke-width="2"/><text x="96" y="101" text-anchor="middle">All</text><text x="96" y="118" text-anchor="middle">relevant</text><text x="246" y="101" text-anchor="middle">Your</text><text x="246" y="118" text-anchor="middle">results</text><text x="170" y="110" text-anchor="middle">both</text><text x="170" y="212" text-anchor="middle">Precision = both ÷ your results</text><text x="170" y="236" text-anchor="middle">Recall = both ÷ all relevant</text></svg>', alt:"Inside a box labeled everything in the database, two overlapping circles: all relevant items, and your results. The overlap is labeled both. Precision equals the overlap divided by your results. Recall equals the overlap divided by all relevant items.", cap:"Precision asks how clean your results are; recall asks how complete they are."},
-      {ex:"Mei’s search returns 200 results. She checks them: 40 are relevant.\nLater she learns the database holds 80 relevant papers.\nPrecision = 40 ÷ 200 = 20%\nRecall = 40 ÷ 80 = 50%", label:"Worked example"},
+      {ex:"Mei’s search returns 200 results. She checks them: 40 are relevant.\nLater she learns the database holds 80 relevant papers.\nPrecision = 40 ÷ 200 = 20%\nRecall = 40 ÷ 80 = 50%", label:"Example"},
       "The two usually pull against each other. More synonyms with OR, and truncation, raise recall but let in more noise. More concepts with AND, exact phrases and title-only searching raise precision but risk missing things. Which matters more depends on the job:",
       {table:[
         ["Your task","Lean toward","Why"],
@@ -511,7 +511,7 @@ ICA.addUnit({
         "**OpenAlex**, and subscription databases such as **Scopus** and **Web of Science**, also record which works cite which."
       ]},
       {tip:"A seed paper cited hundreds of times gives too many results to read. Sort or filter the citing papers (by date, or by searching within them for one of your concepts), and start with recent reviews."},
-      {ex:"Seed: a 2016 review of school garden programs\nGoogle Scholar → Cited by → search within the citing articles for “nutrition”\n38 results; 9 look relevant from titles and abstracts\nLog: date, seed, tool, words searched within, 38 found, 9 kept", label:"Worked example"},
+      {ex:"Seed: a 2016 review of school garden programs\nGoogle Scholar → Cited by → search within the citing articles for “nutrition”\n38 results; 9 look relevant from titles and abstracts\nLog: date, seed, tool, words searched within, 38 found, 9 kept", label:"Example"},
       "You’ll notice that the **same paper has different citation counts** in different tools. Each tool counts only the citations it can see, from the documents it covers. Google Scholar, which also counts theses, preprints and other web documents, often shows higher numbers than curated databases."
     ]},
     {h:"Citation counts are not quality scores", body:[

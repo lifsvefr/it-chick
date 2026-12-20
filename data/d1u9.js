@@ -241,7 +241,7 @@ ICA.addUnit({
     ]},
     {h:"A tree from three shapes", body:[
       "Here is how the tree from the first figure in this lesson is built in the lab.",
-      {ex:"1. Format: Square post. Grid on.\n2. ＋ Shape, choose Triangle, Fill dark green, Width 400, Height 300. Put it near the top center.\n3. ⧉ Duplicate it. Drag the copy down so it overlaps the lower half of the first one.\n4. ＋ Shape, choose Box, Fill dark brown, Width 80, Height 160. Put it under the triangles, centered.\n5. Squint test: it reads as a tree.", label:"Worked example: a tree from three shapes"}
+      {ex:"1. Format: Square post. Grid on.\n2. ＋ Shape, choose Triangle, Fill dark green, Width 400, Height 300. Put it near the top center.\n3. ⧉ Duplicate it. Drag the copy down so it overlaps the lower half of the first one.\n4. ＋ Shape, choose Box, Fill dark brown, Width 80, Height 160. Put it under the triangles, centered.\n5. Squint test: it reads as a tree.", label:"Example: a tree from three shapes"}
     ]},
     {h:"Build a café pictogram", body:[
       {h:"Your turn 2"},

@@ -96,7 +96,7 @@ ICA.addUnit({
             "When every outcome is **equally likely**, a probability is a count. Divide the number of outcomes in the event by the number of all possible outcomes:",
             {
               ex:"P(event) = outcomes in the event\n           ÷ all possible outcomes\n\nA fair die shows an even number:\n  3 ÷ 6 = 0.5\nA fair die shows 5 or more:\n  2 ÷ 6 = 0.33\nYou hold 5 of 500 raffle tickets;\none is drawn at random:\n  5 ÷ 500 = 0.01",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "“P(…)” is short for “the probability of …”. So P(even) means “the probability of an even number”. You will see this in every textbook.",
@@ -178,7 +178,7 @@ ICA.addUnit({
             "Betting sites and some news reports give **odds** instead of probabilities. Odds compare the losing chances with the winning chances. “Odds of 3 to 1 against” means 3 losing chances for every 1 winning chance. That makes 4 chances in all, and 1 of them wins:",
             {
               ex:"Odds of 3 to 1 against\n  chances in all: 3 + 1 = 4\n  probability of winning: 1 ÷ 4 = 0.25\n\nOdds of 9 to 1 against\n  chances in all: 9 + 1 = 10\n  probability of winning: 1 ÷ 10 = 0.1",
-              label:"Worked example: odds to a probability",
+              label:"Example: odds to a probability",
               mono:true
             },
             "The probability is 1 in 4, not 1 in 3. Dividing by the losing number only is the usual slip. Betting odds are also set so the bookmaker keeps a margin, so they don’t turn exactly into fair probabilities.",
@@ -1207,7 +1207,7 @@ ICA.addUnit({
             "Trees help most when the second chance depends on the first. A box holds 10 raffle tickets, and 3 are winners. Draw two **without replacement**, which means the first ticket is not put back:",
             {
               ex:"P(first wins) = 3/10\nP(second wins | first won) = 2/9\n  (2 winners left among 9)\nP(both win) = 3/10 × 2/9\n            = 6/90 ≈ 0.067\n\nWith replacement (put back):\n  3/10 × 3/10 = 0.09",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "Without replacement, the first draw changes the box, so the second chance changes too. With replacement, the box is the same each time.",
@@ -1232,7 +1232,7 @@ ICA.addUnit({
             "What is the chance of **at least one** 6 in four rolls of a die? Counting one, two, three or four 6s is slow. The complement is a single case: **no 6 at all**. Each roll avoids a 6 with probability 5/6. The rolls are independent, so multiply (more on that below):",
             {
               ex:"P(no 6 in 4 rolls) = (5/6)^4 = 0.482\nP(at least one 6)  = 1 − 0.482 = 0.518\n\nIn a spreadsheet: =1-(5/6)^4\nIn R:            1 - (5/6)^4",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "`^` means “to the power of”: (5/6)^4 is 5/6 × 5/6 × 5/6 × 5/6. A simulation agrees: in R, 10,000 sets of four rolls (with seed 3) gave at least one 6 in 51.35% of sets.",
@@ -1490,7 +1490,7 @@ ICA.addUnit({
             "The [[expected-value|expected value]] of a random variable is the average value you would get over a very long run of repeats. It is written E(X), or μ (the Greek letter mu, said “mew”). To find it, multiply each value by its probability, then add up the results:",
             {
               ex:"E(X) = Σ x × P(x)   (Σ means “add up”)\n\n0 × 0.10 = 0.00\n1 × 0.25 = 0.25\n2 × 0.35 = 0.70\n3 × 0.20 = 0.60\n4 × 0.10 = 0.40\n           ────\nE(X)     = 1.95 cakes per day",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "Why does that work? Over 100 typical days you would expect about 10 days with 0 cakes, 25 with 1, 35 with 2, 20 with 3 and 10 with 4. That is 0 + 25 + 70 + 60 + 40 = 195 cakes in 100 days, or 1.95 a day. An expected value is a [[weighted-mean|weighted mean]] of the values, with the probabilities as the weights. The law of large numbers (Lesson 2) says the real average settles near it.",
@@ -1505,7 +1505,7 @@ ICA.addUnit({
             "In R, multiplying two vectors multiplies them pair by pair. So `sum(x * p)` is the whole formula:",
             {code:"x <- c(0, 1, 2, 3, 4)\np <- c(0.10, 0.25, 0.35, 0.20, 0.10)\nsum(p)\nx * p\nmu <- sum(x * p)\nmu", lang:"r", label:"Expected value in R"},
             {ex:"[1] 1\n[1] 0.00 0.25 0.70 0.60 0.40\n[1] 1.95", label:"Output", mono:true},
-            "`sum(p)` checks that the probabilities add up to 1. `x * p` shows the five products, the same as the worked example. `mu <- sum(x * p)` stores their total, and `mu` prints it."
+            "`sum(p)` checks that the probabilities add up to 1. `x * p` shows the five products, the same as the example. `mu <- sum(x * p)` stores their total, and `mu` prints it."
           ]
         },
         {
@@ -1534,7 +1534,7 @@ ICA.addUnit({
             "Take a European-style roulette wheel: 37 pockets, of which 18 are red. A bet of 1 on red wins 1 if red comes up and loses the 1 otherwise:",
             {
               ex:"Bet 1 on red:\nE(gain) = (+1) × 18/37 + (−1) × 19/37\n        = −1/37 ≈ −0.027\n\nBet 1 on one number (pays 35 to 1):\nE(gain) = (+35) × 1/37 + (−1) × 36/37\n        = −1/37 ≈ −0.027",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "Both bets lose about 2.7% of the stake on average. That built-in negative expected value is the [[house-edge|house edge]]. American-style wheels add a second green pocket (38 in all), which nearly doubles it to 2/38 ≈ 5.3%. In R, the bet on red is `x <- c(1, -1)`, `p <- c(18, 19) / 37` and `sum(x * p)`, which prints −0.02702703.",
@@ -1693,7 +1693,7 @@ ICA.addUnit({
             },
             {
               ex:"σ = √( Σ (x − μ)² × P(x) )\n\nCakes (μ = 1.95):\nx  (x − μ)²  × P(x)\n0  3.8025 × 0.10 = 0.380250\n1  0.9025 × 0.25 = 0.225625\n2  0.0025 × 0.35 = 0.000875\n3  1.1025 × 0.20 = 0.220500\n4  4.2025 × 0.10 = 0.420250\n                  ─────────\nvariance        = 1.247500\nσ = √1.2475 ≈ 1.12 cakes",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "So the bakery should plan for about 2 cakes a day, but with an SD of 1.12 it should be ready for anything from 0 to 4. In R, `sqrt()` takes a square root, and the whole formula fits on one line:",
@@ -1747,7 +1747,7 @@ ICA.addUnit({
             "Why the square root? For independent repeats, the **variances** add up, so the variance of the total is n × σ². Its square root is σ × √n. Ups and downs partly cancel, so the spread grows much more slowly than the total.",
             {
               ex:"An insurer sells 1,000 phone policies like the one above.\nOne policy: expected claim 30, SD about 131.\n\nExpected total = 1,000 × 30 = 30,000\nSD of total    = 131 × √1,000\n               = 131 × 31.6 ≈ 4,140\n\nAbout 95% of years: 30,000 ± 2 × 4,140,\nroughly 21,700 to 38,300 in claims.",
-              label:"Worked example: an insurer’s year",
+              label:"Example: an insurer’s year",
               mono:true
             },
             "For one policy the SD (131) is four times the expected claim (30). For 1,000 policies the SD (4,140) is only about a seventh of the expected total. The insurer can plan; the single customer can’t. Casinos work the same way. Here is a player who bets 1 on red again and again (one bet: μ = −0.027, σ ≈ 1):",
@@ -2221,7 +2221,7 @@ ICA.addUnit({
         "Use the mean np and SD √(np(1 − p)), and describe the shape of a binomial distribution"
       ],
       read:[
-        {book:"ostat", where:"Chapter 4, Section 4.3 “Binomial Distribution”", note:"The worked examples with binomcdf match BINOM.DIST(…, TRUE) and pbinom."},
+        {book:"ostat", where:"Chapter 4, Section 4.3 “Binomial Distribution”", note:"The examples with binomcdf match BINOM.DIST(…, TRUE) and pbinom."},
         {book:"openintro", where:"Chapter 4, Section 4.3.1 “The binomial distribution”"}
       ],
       learn:[
@@ -2256,7 +2256,7 @@ ICA.addUnit({
             },
             {
               ex:"At least 5 (5 to 10)    → 0.0781\n=1-BINOM.DIST(4,10,0.25,TRUE)\n1 - pbinom(4, 10, 0.25)\n\nFrom 2 to 4             → 0.6778\n=BINOM.DIST(4,10,0.25,TRUE)-BINOM.DIST(1,10,0.25,TRUE)\npbinom(4, 10, 0.25) - pbinom(1, 10, 0.25)",
-              label:"Worked examples, X ~ B(10, 0.25)",
+              label:"Examples, X ~ B(10, 0.25)",
               mono:true
             },
             "“From 2 to 4” is everything up to 4, minus everything up to 1. That leaves 2, 3 and 4.",
@@ -2457,7 +2457,7 @@ ICA.addUnit({
         "Name the conditions to check before blaming the claim"
       ],
       read:[
-        {book:"ostat", where:"Chapter 4, Section 4.3 “Binomial Distribution”", note:"Background reading: the worked examples that ask whether a result is unusual."},
+        {book:"ostat", where:"Chapter 4, Section 4.3 “Binomial Distribution”", note:"Background reading: the examples that ask whether a result is unusual."},
         {
           book:"openintro",
           where:"Chapter 4, Section 4.3.1 “The binomial distribution”",
@@ -2472,7 +2472,7 @@ ICA.addUnit({
             "You can’t prove anything from one packet. But you can ask a sharp question: **if the claim were true**, how often would 14 or fewer sprout? If each seed sprouts independently with p = 0.9, then the count is X ~ B(20, 0.9), with mean 20 × 0.9 = 18 and SD √(20 × 0.9 × 0.1) = 1.34.",
             {
               ex:"P(X ≤ 14) = 0.0113\n=BINOM.DIST(14,20,0.9,TRUE)\npbinom(14, 20, 0.9)\n\nAbout 1 packet in 90 would do this badly\nif the claim were true.",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             {
@@ -2515,7 +2515,7 @@ ICA.addUnit({
             "Which tail you look at depends on the claim and on what you saw. The seed packet and the bakery got **too few** successes, so you asked about “this many or fewer”. Sometimes the worry is **too many**:",
             {
               ex:"A supplier claims 2% of its parts are faulty.\nIn a random sample of 100 parts, 6 are faulty.\nUnder the claim: mean 100 × 0.02 = 2, SD 1.4.\n\nP(6 or more) = 1 − P(5 or fewer)\n=1-BINOM.DIST(5,100,0.02,TRUE)\n1 - pbinom(5, 100, 0.02)   → 0.0155",
-              label:"Worked example: too many",
+              label:"Example: too many",
               mono:true
             },
             "“6 or more” is everything except 0 to 5, so subtract P(X ≤ 5). That is the off-by-one rule from Lesson 9.",
@@ -2949,7 +2949,7 @@ ICA.addUnit({
             "Percentiles let you set targets. Suppose the rice company wants **no more than 1%** of bags under 1,000 g. With an SD of 6 g, where should the machine’s mean be?",
             {
               ex:"1,000 g must be the 1st percentile.\nz for the 1st percentile = −2.326\n  =NORM.INV(0.01,0,1)  or  qnorm(0.01)\n\nmean = 1,000 + 2.326 × 6\n     = 1,013.96 ≈ 1,014 g\n\nWith a steadier machine (SD 4 g):\nmean = 1,000 + 2.326 × 4\n     = 1,009.3 g",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "In R, the first calculation is `1000 - qnorm(0.01) * 6`. The minus sign is right: `qnorm(0.01)` is negative (−2.326), and taking away a negative number adds it.",
@@ -2973,7 +2973,7 @@ ICA.addUnit({
               list:[
                 "Some weights in the task have commas, such as 1,000 g. In R, type them **without** commas: `1010`, `1000`, `1020`. A comma splits the number into two parts, and R gives a wrong answer without any warning.",
                 "Use the names in the task exactly: `under_1000`, `between` and `target_mean`. The underscore `_` is not in the key row: use your phone’s symbol keys (on an iPhone, tap **123**, then **#+=**).",
-                "For `target_mean`, use the worked example above. Print each value by typing its name on a line of its own."
+                "For `target_mean`, use the example above. Print each value by typing its name on a line of its own."
               ]
             },
             {ex:"Expected output when it is right:\n[1] 0.04779035\n[1] 0.9044193\n[1] 1013.958", label:"What you should see", mono:true},
@@ -3130,12 +3130,12 @@ ICA.addUnit({
             "So the chance of 60 or more heads is close to a normal area. Which cut-off? Each bar is 1 wide: the bar for 60 runs from 59.5 to 60.5. So “60 or more” starts at **59.5**, halfway between 59 and 60:",
             {
               ex:"Normal area above 59.5, mean 50, SD 5:\npnorm(59.5, 50, 5, lower.tail = FALSE)  → 0.0287\n=1-NORM.DIST(59.5,50,5,TRUE)\n\nExact binomial, 60 or more of 100:\n1 - pbinom(59, 100, 0.5)                → 0.0284",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "The two answers differ by only 0.0003. Software makes the exact answer easy today, but the approximation explains **why** so many counts in real data look normal.",
             {h:"Your turn 1"},
-            "In the R scratchpad, type and run both lines from the worked example:",
+            "In the R scratchpad, type and run both lines from the example:",
             {code:"pnorm(59.5, 50, 5, lower.tail = FALSE)\n1 - pbinom(59, 100, 0.5)", lang:"r", label:"Type this"},
             {ex:"[1] 0.02871656\n[1] 0.02844397", label:"Expected output", mono:true},
             "Now try 60 instead of 59.5 in the first line. The answer drops to about 0.023: without the half step, the normal area leaves out half of the bar for 60.",
@@ -3156,7 +3156,7 @@ ICA.addUnit({
             },
             {
               ex:"Single bags: mean 1,010 g, SD 6 g\n\nTotal of 25 bags:   mean 25,250 g, SD 6 × √25 = 30 g\nAverage of 25 bags: mean 1,010 g,  SD 6 ÷ √25 = 1.2 g\n\nP(one bag < 1,008 g)\n  = pnorm(1008, 1010, 6)   = 0.37\nP(average of 25 < 1,008 g)\n  = pnorm(1008, 1010, 1.2) = 0.048",
-              label:"Worked example",
+              label:"Example",
               mono:true
             },
             "A shortfall of 2 g is ordinary for one bag but rare for an average of 25. That is why a sample average can pin down a population mean, and it is the whole idea behind Unit 7.",

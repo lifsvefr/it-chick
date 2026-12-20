@@ -111,7 +111,7 @@ ICA.addUnit({
         "Make bright colors a little softer. A saturated blue that looks fine on white can glare on black.",
         "**Check contrast again.** A color that passes on white may fail on dark gray. Apple’s design guidelines, for example, ask designers to check minimum contrast in both light and dark appearances."
       ]},
-      {ex:"Light: background #FFFFFF, text #222222, Reserve button #1F5F5B with white words (7.38 : 1).\nDark: background #121212, text #E8E8E8 (15.29 : 1), Reserve button #9AD1C9 with #121212 words (11.01 : 1).\nThe dark button is lighter, not darker: on a dark page, the light shape stands out.", label:"Worked example"}
+      {ex:"Light: background #FFFFFF, text #222222, Reserve button #1F5F5B with white words (7.38 : 1).\nDark: background #121212, text #E8E8E8 (15.29 : 1), Reserve button #9AD1C9 with #121212 words (11.01 : 1).\nThe dark button is lighter, not darker: on a dark page, the light shape stands out.", label:"Example"}
     ]},
     {h:"Look at a real app", body:[
       {h:"Your turn 2"},
@@ -1415,7 +1415,7 @@ ICA.addUnit({
         "**Prototype.** You don’t need a finished app. A **[[paper-prototype|paper prototype]]** (screens drawn on paper, changed by hand), pictures on a phone, or a clickable prototype in a tool such as Penpot all work.",
         "**Consent and privacy.** Explain what you are doing. Ask before you take notes or record anything, and never record without a clear yes. Don’t collect personal details you don’t need. Say they can stop at any time."
       ]},
-      {ex:"Leading: “Tap Reserve to book the table.”\nBetter: “You want to have dinner here with a friend on Friday at 7:30. Show me how you would arrange that.”", label:"Worked example"}
+      {ex:"Leading: “Tap Reserve to book the table.”\nBetter: “You want to have dinner here with a friend on Friday at 7:30. Show me how you would arrange that.”", label:"Example"}
     ]},
     {h:"Write three tasks", body:[
       {h:"Your turn 1"},

@@ -12,7 +12,7 @@ ICA.addUnit({
     "End each kind of writing in a way that tells the reader what happens next"
   ],
   read:[
-    {book:"wfs", where:"Chapter 8, Section 8.2 “Outlining”", note:"How to turn a list of ideas into a topic outline or a sentence outline, with a worked example."},
+    {book:"wfs", where:"Chapter 8, Section 8.2 “Outlining”", note:"How to turn a list of ideas into a topic outline or a sentence outline, with an example."},
     {book:"fplg", where:"Section II “Organize” (a. Organize to meet your readers’ needs · b. Address one person, not a group · c. Use lots of useful headings · d. Write short sections)", note:"The plain-language view of structure, with before-and-after examples from US government documents."},
     {book:"twe2", where:"Section 3.2 “Headings and Lists”", note:"When to use headings and lists in workplace documents, and how to format them."}
   ],
@@ -180,7 +180,7 @@ ICA.addUnit({
      ],
      proof:"A starting page and a reverse outline in the Writing Lab, a scratch outline for the yard cleanup notice, and a purpose statement and outline for one real message."},
    read:[
-    {book:"wfs", where:"Chapter 8, Section 8.2 “Outlining”", note:"Topic outlines and sentence outlines, with a worked example."},
+    {book:"wfs", where:"Chapter 8, Section 8.2 “Outlining”", note:"Topic outlines and sentence outlines, with an example."},
     {book:"wordcrw", where:"Part “Revising,” section “Reverse Outlining”", note:"Optional. A short how-to for checking the shape of a draft."}
    ]
   },

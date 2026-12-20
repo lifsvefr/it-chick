@@ -50,7 +50,7 @@ ICA.addUnit({
         "**Words are good at:** exact facts (times, prices, names), reasons, conditions (“only if…”), the past and the future, and anything abstract."
       ]},
       "So the body supports words; it rarely replaces them. When a listener can’t see you, such as on the phone or in a voice message, the body’s information has to move into words.",
-      {ex:"Before (face to face, at a train station): “Go down there, then that way, and it’s about this far. You’ll see it.” Kofi points, sweeps his hand left and holds his hands apart. The visitor understands.\n\nAfter (the same help as a voice message): “From the main exit, go down the steps and turn left. Walk straight for about two minutes, past a bank. The café is on your right, next to a flower shop.”", label:"Worked example: the same directions, seen and unseen"},
+      {ex:"Before (face to face, at a train station): “Go down there, then that way, and it’s about this far. You’ll see it.” Kofi points, sweeps his hand left and holds his hands apart. The visitor understands.\n\nAfter (the same help as a voice message): “From the main exit, go down the steps and turn left. Walk straight for about two minutes, past a bank. The café is on your right, next to a flower shop.”", label:"Example: the same directions, seen and unseen"},
       "Every “there”, “that way” and “about this far” needed Kofi’s hands. In the voice message, each one became words: a landmark, a direction, a distance."
     ]},
     {h:"Body or words?", body:[
@@ -137,7 +137,7 @@ ICA.addUnit({
       {t:"“We can’t start until the safety check is done.”", b:1, why:"A condition (“until…”) needs words."},
       {t:"“I’m not finished. Please wait.”", b:0, why:"A raised hand or finger can hold the turn."},
       {t:"“My flight was canceled because of a strike.”", b:1, why:"A reason needs words."}]},
-    {id:"a1u5-l1-x4", after:3, type:"mcq", q:"What does the worked example with Kofi’s directions show?", options:[
+    {id:"a1u5-l1-x4", after:3, type:"mcq", q:"What does the example with Kofi’s directions show?", options:[
       {t:"Directions should always be given with hands, because words are too slow for them", why:"In the voice message there were no hands, and words worked well."},
       {t:"When the listener can’t see you, words must carry what the hands showed", ok:true, why:"“That way” and “about this far” only work if the listener can see the hands."},
       {t:"Voice messages are always clearer than face-to-face talk", why:"Face to face, Kofi’s gestures helped. The lesson is about moving information into words, not about which channel is better."},
@@ -225,7 +225,7 @@ ICA.addUnit({
         "If direct eye contact is hard for you, look at the area around the eyes or the face. Most listeners can’t tell the difference at a normal distance.",
         "Put your phone face down. Eyes on a screen read as “I’m not listening”."
       ]},
-      {ex:"Before: Mateo is telling his manager about a delay. He looks at the table the whole time, then glances up after his last word. His manager isn’t sure he has finished.\n\nAfter: Mateo looks at the table while he thinks of the first sentence. He looks up for “The order will be two days late,” looks away to remember the reason, and looks back for “I’ve already told the client.” His manager can see which parts matter and when he is done.", label:"Worked example: Mateo’s update"},
+      {ex:"Before: Mateo is telling his manager about a delay. He looks at the table the whole time, then glances up after his last word. His manager isn’t sure he has finished.\n\nAfter: Mateo looks at the table while he thinks of the first sentence. He looks up for “The order will be two days late,” looks away to remember the reason, and looks back for “I’ve already told the client.” His manager can see which parts matter and when he is done.", label:"Example: Mateo’s update"},
       {h:"Your turn 1"},
       "For each scene, write in your notes one change that would help. Answers are at the start of the next part.",
       {ol:[
@@ -250,7 +250,7 @@ ICA.addUnit({
     ]},
     {h:"Look down, look up, speak", body:[
       "Notes pull your eyes down. A simple method keeps them up: **look down** and pick up a short phrase silently, **look up** at one person, then **speak** it. Don’t talk while your eyes are on the page.",
-      {ex:"(Look down: read “Thank you all for coming”) → (look up at the left side) “Thank you all for coming.” (Look down: “The library opens on Monday”) → (look up at the right side) “The library opens on Monday.”", label:"Worked example: the method with notes"},
+      {ex:"(Look down: read “Thank you all for coming”) → (look up at the left side) “Thank you all for coming.” (Look down: “The library opens on Monday”) → (look up at the right side) “The library opens on Monday.”", label:"Example: the method with notes"},
       "At first this feels slow. On the recording, it sounds like short, natural pauses, and listeners hear talking, not reading.",
       {h:"Your turn 2"},
       "Put three objects around the room at eye height (a cup, a book, a plant) as three “listeners”. Hold this text on paper or a phone. Use look down, look up, speak, and give each sentence to a different object.",
@@ -374,7 +374,7 @@ ICA.addUnit({
       "For many years, an influential view was linked with the psychologist Paul Ekman. It held that a few basic emotions each have a typical face that people everywhere recognize. The usual list is happiness, sadness, fear, anger, surprise and disgust. Its support came from studies in which people in many countries, including a remote community in Papua New Guinea, matched posed faces to emotion words or short stories much more often than chance.",
       "Other researchers questioned this. In 1994, James Russell argued that the way those studies asked people to choose from a short list made agreement look higher than it is. In 2019, Lisa Feldman Barrett and colleagues reviewed more than a thousand studies. They concluded that people do not reliably make one typical face for each emotion. People sometimes scowl when angry, but often they don’t; and people scowl for other reasons, such as concentrating or bright sunlight. A smile can mean happiness, but also politeness, embarrassment or giving in.",
       "Researchers still disagree. Supporters of Ekman’s view point to agreement across cultures, well above chance, for faces such as smiles. Critics point to how much the meaning changes with the person, the situation and the culture. Most agree on the practical point: **to understand a face, you need the situation.**",
-      {ex:"Chen frowns during a planning meeting. Without context, a viewer might guess “angry”. In fact, he is working out a number in his head. A minute later he says, “Okay, that works: we need 14 chairs, not 12.”", label:"Worked example: one frown, a different meaning"}
+      {ex:"Chen frowns during a planning meeting. Without context, a viewer might guess “angry”. In fact, he is working out a number in his head. A minute later he says, “Okay, that works: we need 14 chairs, not 12.”", label:"Example: one frown, a different meaning"}
     ]},
     {h:"Display rules: what we show, and where", body:[
       "Even when people feel something, they don’t always show it. Ekman and Wallace Friesen used the term [[display-rules|display rules]] for the social rules about which feelings to show, to whom, and how strongly. Families, jobs, settings and cultures all have them.",
@@ -830,7 +830,7 @@ ICA.addUnit({
     ]},
     {h:"When distance surprises us", body:[
       "When someone stands closer or further than we expect, we notice, and we judge. Judee Burgoon’s [[expectancy-violation|expectancy violations theory]], described in *Communication in Practice*, says that the result can be good or bad, depending on how we see the person. A close friend leaning in feels warm. A stranger leaning in feels threatening.",
-      {ex:"At a conference coffee break, Ana stands about half a meter from Kwame as they talk. Kwame steps back. Ana, without noticing, steps forward. Kwame steps back again. After five minutes, they have crossed half the room. Ana thinks, “He seems cold.” Kwame thinks, “She’s a bit pushy.” Both are friendly people with different habits.", label:"Worked example: the coffee-break dance"},
+      {ex:"At a conference coffee break, Ana stands about half a meter from Kwame as they talk. Kwame steps back. Ana, without noticing, steps forward. Kwame steps back again. After five minutes, they have crossed half the room. Ana thinks, “He seems cold.” Kwame thinks, “She’s a bit pushy.” Both are friendly people with different habits.", label:"Example: the coffee-break dance"},
       {h:"Your turn 1"},
       "In your notes, answer: (a) What could Ana do when Kwame steps back? (b) What could Kwame do or say? (c) What should neither of them conclude?",
       "The answers are at the start of the next part."
@@ -970,7 +970,7 @@ ICA.addUnit({
     ]},
     {h:"Greetings without guessing", body:[
       "A simple method works almost everywhere: **let the other person lead.** Watch their hands as you meet. If they offer a hand, shake it. If they bow or nod, do the same. If you aren’t sure, a smile, a nod and your name work in most places.",
-      {ex:"Sergei meets Mariam, a new client, at a trade fair. He starts to raise his hand for a handshake, then sees that Mariam has placed her hand on her heart and nodded. He does the same, smiles, and says, “Very nice to meet you, Mariam. I’m Sergei.” The meeting starts warmly. Nobody had to explain anything.", label:"Worked example: following the lead"},
+      {ex:"Sergei meets Mariam, a new client, at a trade fair. He starts to raise his hand for a handshake, then sees that Mariam has placed her hand on her heart and nodded. He does the same, smiles, and says, “Very nice to meet you, Mariam. I’m Sergei.” The meeting starts warmly. Nobody had to explain anything.", label:"Example: following the lead"},
       {h:"Your turn 1"},
       "In your notes, plan a greeting for each situation. Say what you will do and say.",
       {ol:[
@@ -1000,7 +1000,7 @@ ICA.addUnit({
     ]},
     {h:"The gap between turns", body:[
       "The hook showed that, in many languages, people answer each other very quickly. That is why a longer gap is noticed. In 2015, Kobin Kendrick and Francisco Torreira studied gaps in phone calls. When the gap before an answer was about 0.7 seconds or longer, the answer was more often a “no”, a refusal or a disagreement than a simple “yes”. We call this pause the [[turn-gap|turn gap]].",
-      {ex:"Ines: “Can you cover my shift on Saturday?”\n(1.5 seconds)\nBen: “Well… I had plans, but… maybe?”", label:"Worked example: a gap before a “maybe”"},
+      {ex:"Ines: “Can you cover my shift on Saturday?”\n(1.5 seconds)\nBen: “Well… I had plans, but… maybe?”", label:"Example: a gap before a “maybe”"},
       "Ines can hear a problem coming before Ben says it. A kind response gives him an easy way out: “It’s okay if you can’t. I can ask someone else.”",
       {warn:"A gap has many causes. People who speak English as a second language, people who think before they speak, and people on a call with a delay may all leave longer gaps. Don’t read every pause as “no”. Use it as a reason to make saying no easy, or to give more time."}
     ]},
@@ -1142,7 +1142,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"The method in action", body:[
-      {ex:"Thandiwe leads a team meeting. Diego, who usually asks lots of questions, is quiet. He sits back, arms folded, and looks at his phone twice.\nBaseline: Diego is normally talkative. Cluster: he is quiet, sits back and looks at his phone. Context: his team’s budget was cut yesterday. Change: yes, this is a clear change. Check: after the meeting, Thandiwe says, “You were quieter than usual today. How are you doing with the budget news?”\nDiego says his child is sick at home and he is waiting for a call from school.", label:"Worked example: Thandiwe and Diego"},
+      {ex:"Thandiwe leads a team meeting. Diego, who usually asks lots of questions, is quiet. He sits back, arms folded, and looks at his phone twice.\nBaseline: Diego is normally talkative. Cluster: he is quiet, sits back and looks at his phone. Context: his team’s budget was cut yesterday. Change: yes, this is a clear change. Check: after the meeting, Thandiwe says, “You were quieter than usual today. How are you doing with the budget news?”\nDiego says his child is sick at home and he is waiting for a call from school.", label:"Example: Thandiwe and Diego"},
       "Thandiwe’s guess (the budget) was wrong. Her question was right, because it let Diego tell her the real reason."
     ]},
     {h:"Use the method", body:[
@@ -1227,7 +1227,7 @@ ICA.addUnit({
       {t:"Context: what else is going on?", why:"The situation may explain the signals."},
       {t:"Change: is this different from usual?", why:"Changes from the baseline are what matter most."},
       {t:"Check: ask a fair, open question", why:"Only the person can tell you what is really happening."}]},
-    {id:"a1u5-l8-x5", after:4, type:"mcq", q:"In the worked example, why was Thandiwe’s approach good even though her guess was wrong?", options:[
+    {id:"a1u5-l8-x5", after:4, type:"mcq", q:"In the example, why was Thandiwe’s approach good even though her guess was wrong?", options:[
       {t:"Because she told Diego what he was feeling", why:"She didn’t name his feeling; she asked."},
       {t:"Because her open question let Diego explain the real reason", ok:true, why:"The method is about asking better questions, not being right."},
       {t:"Because she waited until the next week", why:"She asked right after the meeting."},
@@ -1283,7 +1283,7 @@ ICA.addUnit({
     {h:"Camera height and distance", body:[
       "**Put the lens at about eye level.** A laptop on a desk usually films you from below, showing the ceiling and your chin. Raise it on books or a box. A phone needs a stand or a stack of books, not your hand.",
       "**Sit about an arm’s length from the camera,** or a little more. Too close, and your face fills the screen and every movement looks big. Too far, and your face is small and hard to read.",
-      {ex:"Before: Joon-ho’s laptop is on his knees on the sofa. People see up his nose, the ceiling light, and his face too close.\nAfter: he moves to a table, puts the laptop on three thick books so the lens is at eye level, and moves his chair back. People now see his face at a normal height, like someone sitting across a table.", label:"Worked example: raising the camera"}
+      {ex:"Before: Joon-ho’s laptop is on his knees on the sofa. People see up his nose, the ceiling light, and his face too close.\nAfter: he moves to a table, puts the laptop on three thick books so the lens is at eye level, and moves his chair back. People now see his face at a normal height, like someone sitting across a table.", label:"Example: raising the camera"}
     ]},
     {h:"Framing", body:[
       "[[camera-framing|Framing]] means what the camera shows and where you are in the picture. A simple guide for calls and recorded videos:",
@@ -1462,7 +1462,7 @@ ICA.addUnit({
         "Vague words that needed hands: “here”, “there”, “like this”, “this big”.",
         "Restarts: “The sink is… no, the fridge is…”."
       ]},
-      {ex:"Take A (hands still): 7 mid-phrase “um”s, 2 vague words, 3 restarts.\nTake B (hands free): 3 mid-phrase “um”s, 5 vague words, 1 restart.", label:"Worked example: Sun-hee’s counts"},
+      {ex:"Take A (hands still): 7 mid-phrase “um”s, 2 vague words, 3 restarts.\nTake B (hands free): 3 mid-phrase “um”s, 5 vague words, 1 restart.", label:"Example: Sun-hee’s counts"},
       "Sun-hee’s result matches the 1996 study: fewer pauses and restarts with free hands. But notice the other change. With free hands she used more vague words (“the table’s about here”). Her gestures helped her speak, but a listener who can’t see her would lose information.",
       {key:"Let your hands help you find the words. Then make sure the words carry the facts."},
       "Your result may be different. Some people show a big change, some show none. The study found an effect on average, not for every person. Either way, you now know something about your own speech."

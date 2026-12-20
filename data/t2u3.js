@@ -416,7 +416,7 @@ ICA.addUnit({
     ]},
     {h:"A checklist when a style doesn’t show", body:[
       "When a style doesn’t appear, work through these questions in order:",
-      {ex:"1. Is the CSS reaching the page?\n   (the link path, or the <style> tags)\n2. Does the selector match? (dot for class,\n   hash for id, same spelling and case)\n3. Are the property and value spelled right?\n   Does every number touch its unit?\n4. Is there a semicolon after each declaration\n   and a } after each rule?", label:"Worked example: a style isn’t showing up", mono:true},
+      {ex:"1. Is the CSS reaching the page?\n   (the link path, or the <style> tags)\n2. Does the selector match? (dot for class,\n   hash for id, same spelling and case)\n3. Are the property and value spelled right?\n   Does every number touch its unit?\n4. Is there a semicolon after each declaration\n   and a } after each rule?", label:"Example: a style isn’t showing up", mono:true},
       "Lesson 4 adds the next question: “is another rule winning?” Lesson 5 shows how a computer’s developer tools point straight at skipped declarations."
     ]},
     {h:"Common misconceptions", body:[
@@ -1092,7 +1092,7 @@ ICA.addUnit({
     ]},
     {h:"How wide is the box?", body:[
       "Here is the surprise from the warm-up. By default, `width` and `height` set the size of the **content** only. Padding and border are added on the outside:",
-      {ex:"Visible width = width + padding (left + right)\n               + border (left + right)\n\n.card: 200 + 20 + 20 + 5 + 5 = 250 px\n\nMargin is outside the visible box: it adds\nspace around it, but isn’t part of its width.", label:"Worked example: the default (content-box)", mono:true},
+      {ex:"Visible width = width + padding (left + right)\n               + border (left + right)\n\n.card: 200 + 20 + 20 + 5 + 5 = 250 px\n\nMargin is outside the visible box: it adds\nspace around it, but isn’t part of its width.", label:"Example: the default (content-box)", mono:true},
       "You can see this on your phone. Use a **ruler**: a thin bar that is exactly 250 px wide, placed above the card, so you can compare.",
       {code:'.ruler {\n  width: 250px;\n  height: 10px;\n  background-color: crimson;\n}\n\n.card {\n  width: 200px;\n  padding: 20px;\n  border: 5px solid teal;\n}', lang:"css", label:"CSS", weblab:"wl-scratch"},
       {code:'<div class="ruler"></div>\n<div class="card">Seed swap on Saturday</div>', lang:"html", label:"HTML"},
@@ -1479,7 +1479,7 @@ ICA.addUnit({
     ]},
     {h:"Sharing out the space: fr", body:[
       "Columns don’t have to be equal. `1fr 2fr` makes two columns, and the second gets twice the share of the first. To work out the widths, take the gaps out first, then share the rest:",
-      {ex:"Container: 940 px wide\ngrid-template-columns: 1fr 2fr;\ngap: 40px;\n\nFree space: 940 − 40 = 900 px\n3 shares (1 + 2): 900 ÷ 3 = 300 px each\nColumns: 300 px and 600 px", label:"Worked example: sharing out fr", mono:true},
+      {ex:"Container: 940 px wide\ngrid-template-columns: 1fr 2fr;\ngap: 40px;\n\nFree space: 940 − 40 = 900 px\n3 shares (1 + 2): 900 ÷ 3 = 300 px each\nColumns: 300 px and 600 px", label:"Example: sharing out fr", mono:true},
       {fig:'<svg viewBox="0 0 340 170"><text x="10" y="20">940 px wide, gap 40 px</text><rect class="d-sage" x="10" y="32" width="102" height="64" rx="6" stroke-width="2"/><text x="61" y="60" text-anchor="middle">1fr</text><text class="s" x="61" y="80" text-anchor="middle">300 px</text><path class="d-rose" d="M112,64 L126,64 M112,56 L112,72 M126,56 L126,72" stroke-width="2"/><rect class="d-lup" x="126" y="32" width="204" height="64" rx="6" stroke-width="2"/><text x="228" y="60" text-anchor="middle">2fr</text><text class="s" x="228" y="80" text-anchor="middle">600 px</text><text class="s" x="10" y="124">Take out the gap: 940 − 40 = 900.</text><text class="s" x="10" y="142">Share by fractions: 900 ÷ 3 = 300 per fr.</text><text class="s" x="10" y="160">The gap itself is never part of a column.</text></svg>', alt:"A grid 940 px wide with a 40 px gap. The first column, 1fr, is 300 px; a small bracket marks the gap; the second column, 2fr, is 600 px. Notes: take out the gap, 940 minus 40 is 900; share by fractions, 900 divided by 3 is 300 per fr; the gap is never part of a column.", cap:"`1fr 2fr` with a gap: the gap comes out first, then the fractions share the rest."},
       {h:"Your turn 2"},
       {ol:[

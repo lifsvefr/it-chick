@@ -77,7 +77,7 @@ ICA.addUnit({
       "The General Assembly is the most representative body. Tuvalu’s vote counts the same as India’s. But most of its resolutions are **recommendations**. They can carry great political weight, and some have shaped international law, but they do not bind states.",
       "The exception is the UN’s own business, such as the budget. Members must pay what the Assembly decides (Article 17).",
       "How many votes does a resolution need? Under Article 18, “important questions” need **two-thirds of the members present and voting**. Examples are recommendations on peace and security, elections to other organs and the budget. Other questions need a simple majority. A state that **abstains** (is present but votes neither yes nor no) does not count as “voting”. Many resolutions pass without any vote, by consensus.",
-      {ex:"A resolution on an important question gets 120 yes votes, 30 no votes and 40 abstentions.\nThe states “present and voting” are 120 + 30 = 150. The abstentions are left out.\nTwo-thirds of 150 is 100. It got 120 yes votes, so it passes.\nShare of yes votes: 120 ÷ 150 × 100 = 80%.", label:"Worked example: an Assembly vote (invented figures)"},
+      {ex:"A resolution on an important question gets 120 yes votes, 30 no votes and 40 abstentions.\nThe states “present and voting” are 120 + 30 = 150. The abstentions are left out.\nTwo-thirds of 150 is 100. It got 120 yes votes, so it passes.\nShare of yes votes: 120 ÷ 150 × 100 = 80%.", label:"Example: an Assembly vote (invented figures)"},
       {h:"Your turn 2"},
       "Another invented resolution on an important question gets **141** yes votes, **7** no votes and **32** abstentions. Work out the share of yes votes among those voting. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=141+7` and tap **Enter**. Expected: **148**. In A2 type `=141/A1*100`. Round to one decimal place. Always start with `=`. Tap **Back to the lesson** to return. Then write in your notes: does it pass, and does it bind the states? The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: a General Assembly vote (practice sheet)"}
@@ -184,7 +184,7 @@ ICA.addUnit({
     {h:"Counting a vote", body:[
       "Article 27 sets the voting rule. A **procedural** decision, such as setting the agenda, needs nine “yes” votes. Every other decision needs **nine “yes” votes and no “no” vote from any permanent member**. A “no” from one of the five is the [[veto]].",
       "Since the Council’s early years, a permanent member that **abstains** has not been treated as vetoing. The ICJ accepted this practice in 1971.",
-      {ex:"A draft resolution gets 13 votes in favor, 1 against and 1 abstention.\n1. If the “no” came from an elected member: 13 is at least 9, and no permanent member voted no. So it passes.\n2. If the “no” came from a permanent member: that is a veto. So it fails, even with 13 in favor.\n3. If instead 8 vote yes and 7 abstain: it fails. It never reached nine yes votes.", label:"Worked example: counting a vote"},
+      {ex:"A draft resolution gets 13 votes in favor, 1 against and 1 abstention.\n1. If the “no” came from an elected member: 13 is at least 9, and no permanent member voted no. So it passes.\n2. If the “no” came from a permanent member: that is a veto. So it fails, even with 13 in favor.\n3. If instead 8 vote yes and 7 abstain: it fails. It never reached nine yes votes.", label:"Example: counting a vote"},
       {h:"Your turn 1"},
       "Build a small vote counter. Open the practice sheet. Tap **Clear the sheet** first, then tap it again to confirm. In A1 to A5, type the votes of the five permanent members, tapping **Enter** after each one: `Y`, `Y`, `A`, `Y`, `Y` (Y means yes, N means no and A means abstain). In A6, type the number of elected members voting yes: `6`. Then type these three formulas:",
       {ex:"A7: =COUNTIF(A1:A5,\"Y\")+A6\nA8: =COUNTIF(A1:A5,\"N\")\nA9: =IF(AND(A7>=9,A8=0),\"passes\",\"fails\")", label:"Type these formulas", mono:true},
@@ -234,7 +234,7 @@ ICA.addUnit({
         ["Least developed countries pay no more than","0.01%"],
         ["Lowest share anyone pays (the floor)","0.001%"]
       ]},
-      {ex:"Imagine the regular budget for a year is US$3,000 million (invented figure).\nThe US share: 22% of 3,000 = 0.22 × 3,000 = US$660 million.\nThe floor: 0.001% of 3,000 = 0.00001 × 3,000 = US$0.03 million, or US$30,000.", label:"Worked example: assessed shares"}
+      {ex:"Imagine the regular budget for a year is US$3,000 million (invented figure).\nThe US share: 22% of 3,000 = 0.22 × 3,000 = US$660 million.\nThe floor: 0.001% of 3,000 = 0.00001 × 3,000 = US$0.03 million, or US$30,000.", label:"Example: assessed shares"}
     ]},
     {h:"Voluntary money and influence", body:[
       "Peacekeeping has a separate, larger budget. Much of the rest of the UN system runs on **voluntary contributions**, often earmarked (set aside) by donors for particular projects. This gives big donors extra influence over priorities. When large contributors pay late or cut voluntary funding, programs shrink. In 2025, during a serious cash shortage, the Secretary-General launched a reform and cost-cutting effort called **UN80**, after the UN’s 80th anniversary.",
@@ -631,7 +631,7 @@ ICA.addUnit({
         "**[[opinio-juris|opinio juris]]** (Latin for “opinion of law”): states act that way because they believe the law requires it. They don’t do it just to be polite or because it is easy."
       ]},
       "Custom binds all states, not only those that helped form it (with narrow exceptions).",
-      {ex:"For centuries, states treated foreign ambassadors as immune from arrest, and they did so because they believed they had to. That was customary law long before the 1961 Vienna Convention on Diplomatic Relations wrote it down.\nBy contrast, ships dipping their flags to salute each other is a courtesy. States do it, but nobody thinks it is legally required, so it is not custom.", label:"Worked example: custom or courtesy?"},
+      {ex:"For centuries, states treated foreign ambassadors as immune from arrest, and they did so because they believed they had to. That was customary law long before the 1961 Vienna Convention on Diplomatic Relations wrote it down.\nBy contrast, ships dipping their flags to salute each other is a courtesy. States do it, but nobody thinks it is legally required, so it is not custom.", label:"Example: custom or courtesy?"},
       {h:"Your turn 2"},
       "In your notes, write **custom**, **courtesy** or **not clear** for each invented practice, with the reason. The answers are at the start of the next part.",
       {ol:[
@@ -1178,7 +1178,7 @@ ICA.addUnit({
         "**[[subsidy|Subsidies]]**: government money that helps domestic producers, such as grants, tax breaks or cheap loans.",
         "**Rules and standards** that make imports harder. They may or may not be justified by safety or health."
       ]},
-      {ex:"A shop imports jackets valued at US$40 each. The tariff is 25%.\nTariff per jacket = 25% × 40 = 0.25 × 40 = US$10, paid by the importer to its own customs service.\nIf the importer passes the whole cost on, each jacket now costs the store US$50 before it adds its own profit.", label:"Worked example: a tariff (invented figures)"},
+      {ex:"A shop imports jackets valued at US$40 each. The tariff is 25%.\nTariff per jacket = 25% × 40 = 0.25 × 40 = US$10, paid by the importer to its own customs service.\nIf the importer passes the whole cost on, each jacket now costs the store US$50 before it adds its own profit.", label:"Example: a tariff (invented figures)"},
       {table:[
         ["Arguments for protection","Arguments against"],
         ["**Infant industries** need time to grow before they face world competition (Alexander Hamilton, 1791; Friedrich List, 1841)","Consumers, and firms that use imports, pay higher prices"],
@@ -1546,7 +1546,7 @@ ICA.addUnit({
       "[[official-development-assistance|Official development assistance]] (ODA) is government aid that aims to promote the development and welfare of developing countries. It is given as grants or cheap loans. The OECD’s Development Assistance Committee (DAC), a group of mostly rich donor countries, defines it and publishes the figures.",
       "In 1970 the UN General Assembly set a target for rich countries to give **0.7%** of their **[[gni|gross national income]]** (GNI) as aid. GNI is the total income earned by a country’s people and firms in a year.",
       "According to the OECD’s preliminary figures for 2025, aid from DAC members fell by **23.1%** in real terms to **US$174.3 billion**. That was the largest one-year drop on record. It was about **0.26%** of their combined GNI. Four countries met the 0.7% target: Norway, Luxembourg, Sweden and Denmark.",
-      {ex:"A donor’s GNI is US$600 billion and it gives US$3 billion in aid.\nShare: 3 ÷ 600 × 100 = 0.5% of GNI.\nThe 0.7% target would be 600 × 0.7 ÷ 100 = US$4.2 billion.\nSo it would need 4.2 − 3 = US$1.2 billion more.", label:"Worked example: aid as a share of income (invented figures)"},
+      {ex:"A donor’s GNI is US$600 billion and it gives US$3 billion in aid.\nShare: 3 ÷ 600 × 100 = 0.5% of GNI.\nThe 0.7% target would be 600 × 0.7 ÷ 100 = US$4.2 billion.\nSo it would need 4.2 − 3 = US$1.2 billion more.", label:"Example: aid as a share of income (invented figures)"},
       {h:"Your turn 2"},
       "Invented figures. A donor’s GNI is **US$820 billion**, and it gives **US$3.1 billion** in aid. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=3.1/820*100` and tap **Enter** (aid as a percent of GNI). In A2 type `=820*0.7/100` (the 0.7% target in billions). In A3 type `=A2-3.1` (how much more it would need). Round each result to two decimal places. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: aid as a share of income (practice sheet)"}

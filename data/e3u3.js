@@ -1172,15 +1172,15 @@ ICA.addUnit({
           h:"Which ～ています is it? Working it out",
           body:[
             "**Answer to Your turn 2.** 1 state: is married. 2 in progress: is singing a song. 3 state: lives in Yokohama. 4 in progress: is swimming in the pool. 5 state: knows that store. [結婚]{けっこん}する, [住]{す}む and [知]{し}る are changes; [歌]{うた}う and [泳]{およ}ぐ are activities that last.",
-            "When you meet a ～ています sentence, ask what kind of verb it is, then let the context decide. Here are four worked examples."
+            "When you meet a ～ています sentence, ask what kind of verb it is, then let the context decide. Here are four examples."
           ]
         },
         {
-          h:"Four worked examples",
+          h:"Four examples",
           body:[
             {
               ex:"[姉]{あね}は[今]{いま}、[手紙]{てがみ}を[書]{か}いています。\n[書]{か}く is an activity that lasts, and [今]{いま} (now) points to this moment: “My sister is writing a letter now.”\n\n[姉]{あね}は[二年前]{にねんまえ}に[結婚]{けっこん}しました。[今]{いま}、[大阪]{おおさか}に[住]{す}んでいます。\nThe wedding is one past event (～ました). Being married and living in Osaka are the results that are still true: “My sister got married two years ago. She lives in Osaka now.”\n\nまりやさんは[赤]{あか}いシャツを[着]{き}ています。\n[着]{き}る (put on) is a change, so ～ています usually describes the result: “Mariya is wearing a red shirt.” If you were watching Mariya pull the shirt on, the same sentence could mean “is putting on”. Context decides.\n\nA: もう[昼]{ひる}ごはんを[食]{た}べましたか。\nB: いいえ、まだ[食]{た}べていません。\nA: Have you had lunch yet? B: No, not yet.",
-              label:"Worked examples"
+              label:"Examples"
             }
           ]
         },
@@ -3355,7 +3355,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Worked example: reading a notice",
+          h:"Example: reading a notice",
           body:[
             "**Answer to Your turn 2** (a model; yours will be different): いつも[七時]{しちじ}に[起]{お}きます。 よくコーヒーを[飲]{の}みます。 ときどき[料理]{りょうり}をします。 あまりテレビを[見]{み}ません。 [週]{しゅう}に[三回]{さんかい}[走]{はし}ります。",
             "Time words come together in notices and schedules. Here is a notice of the kind you might see at a library entrance, followed by how to read it.",

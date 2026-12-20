@@ -44,7 +44,7 @@ ICA.addUnit({
           ["**Output**","Information going **out** to you or another device","Screen, speakers, headphones, printer, vibration motor"]
         ]},
         {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t1u1-l1-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="9.4" y="12" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="35" text-anchor="middle">Input</text><text class="s" x="94.4" y="54" text-anchor="middle">keyboard, mic, camera</text><path class="d-ink" d="M94.4,67 L94.4,94" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-rose" x="9.4" y="98" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="121" text-anchor="middle">Processing</text><text class="s" x="94.4" y="140" text-anchor="middle">CPU follows the program</text><path class="d-ink" d="M94.4,153 L94.4,180" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><rect class="d-sage" x="9.4" y="184" width="170" height="54" rx="10" stroke-width="2"/><text x="94.4" y="207" text-anchor="middle">Output</text><text class="s" x="94.4" y="226" text-anchor="middle">screen, speaker, printer</text><rect class="d-gold" x="222.9" y="80" width="107.7" height="90" rx="10" stroke-width="2"/><text x="276.7" y="106" text-anchor="middle">Storage</text><text class="s" x="276.7" y="128" text-anchor="middle">keeps files</text><text class="s" x="276.7" y="144" text-anchor="middle">with the</text><text class="s" x="276.7" y="160" text-anchor="middle">power off</text><path class="d-ink" d="M181.3,114 L219.1,114" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><path class="d-ink" d="M221,136 L183.2,136" stroke-width="2" marker-end="url(#t1u1-l1-mk)"/><text class="s" x="201.2" y="106" text-anchor="middle">save</text><text class="s" x="201.2" y="154" text-anchor="middle">open</text></svg>', alt:"Diagram: Input flows down into Processing, and Processing flows down to Output. Beside Processing is Storage: Processing saves to Storage and opens from Storage, shown by two arrows in opposite directions.", cap:"The four jobs. Processing is in the middle: it takes input, saves to and opens from storage, and sends results to output."},
-        {ex:"Amara takes a photo of a receipt for her small business.\n**Input:** the camera sensor captures light. Her tap on the shutter button is input too.\n**Processing:** the phone’s processor turns the sensor readings into a picture, sharpens it and makes the file smaller.\n**Storage:** the photo is saved to the phone’s storage, so it is still there tomorrow.\n**Output:** the photo appears on the screen. Later she sends it by email, which is output to another computer.", label:"Worked example"},
+        {ex:"Amara takes a photo of a receipt for her small business.\n**Input:** the camera sensor captures light. Her tap on the shutter button is input too.\n**Processing:** the phone’s processor turns the sensor readings into a picture, sharpens it and makes the file smaller.\n**Storage:** the photo is saved to the phone’s storage, so it is still there tomorrow.\n**Output:** the photo appears on the screen. Later she sends it by email, which is output to another computer.", label:"Example"},
         "Some parts do two jobs. A **touchscreen** is both input (it senses your finger) and output (it shows the picture). A **network connection** is both: messages come in and go out. That is normal. The four jobs describe what is happening, not which box a part is in.",
         {h:"Your turn 1"},
         "Watch the four jobs happen on your own device.",
@@ -227,7 +227,7 @@ ICA.addUnit({
           ["Phone box usually shows","Often not shown","The big number, such as 128 GB or 256 GB"]
         ]},
         "**GB** stands for **gigabyte**, a unit for an amount of data. Lesson 5 explains exactly how big it is. For now, a bigger number means more room.",
-        {ex:"Tomás says: “My phone has 256 GB of memory.” His phone box says **256 GB**. That number is **storage**. His phone’s RAM is a much smaller number that the box may not even mention.\n\nHana’s laptop is slow with thirty tabs open. Deleting vacation videos (storage) won’t help much. Closing tabs and apps (freeing RAM) will.", label:"Worked example"},
+        {ex:"Tomás says: “My phone has 256 GB of memory.” His phone box says **256 GB**. That number is **storage**. His phone’s RAM is a much smaller number that the box may not even mention.\n\nHana’s laptop is slow with thirty tabs open. Deleting vacation videos (storage) won’t help much. Closing tabs and apps (freeing RAM) will.", label:"Example"},
         {key:"RAM is the countertop; storage is the pantry. Not enough RAM makes a device slow; not enough storage stops it saving and updating."},
         "One more detail. When RAM is full, the operating system moves some of it into storage for a while. This is called **swap** (or paging). It keeps things working but slows them down. On a phone, the system may close apps you are not using instead. So when you go back to one, it starts again from the beginning.",
         {h:"Your turn 1"},
@@ -244,7 +244,7 @@ ICA.addUnit({
         "**Check:** if you found both numbers, the storage number should be many times bigger than the RAM number, for example 8 GB of RAM and 256 GB of storage. If you have an iPhone, you will only find the storage. That is expected.",
         {h:"Your turn 2"},
         "Use the numbers you found. Divide the storage by the RAM.",
-        {ex:"A phone has 8 GB of RAM and 256 GB of storage.\n256 ÷ 8 = 32.\nThe storage is 32 times bigger than the RAM.", label:"Worked example"},
+        {ex:"A phone has 8 GB of RAM and 256 GB of storage.\n256 ÷ 8 = 32.\nThe storage is 32 times bigger than the RAM.", label:"Example"},
         "Now do it with your own numbers. **What you should get:** a number bigger than 1, usually between 8 and 100. If you got a number below 1, you divided the wrong way around. If you have an iPhone, or you couldn’t find your RAM, use the example phone above and check you also get 32."
       ]},
       {h:"What helps when a device is slow", body:[
@@ -255,7 +255,7 @@ ICA.addUnit({
           ["“Storage full”; can’t take photos, install apps or update","Storage is full","Remove apps and files you don’t need (Lesson 10)"],
           ["Slow even with almost nothing open, and storage is nearly full","Storage is so full that there is no room for swap","Free up storage first, then restart"]
         ]},
-        {ex:"Kenji’s laptop has **16 GB** of RAM. In this example, the operating system uses about **4 GB**, his video call about **2 GB**, and each browser tab about **0.5 GB**. (Real tabs vary a lot.)\nRoom left for tabs: 16 − 4 − 2 = 10 GB.\nNumber of tabs: 10 ÷ 0.5 = **20 tabs** before RAM is full.", label:"Worked example: a RAM budget"},
+        {ex:"Kenji’s laptop has **16 GB** of RAM. In this example, the operating system uses about **4 GB**, his video call about **2 GB**, and each browser tab about **0.5 GB**. (Real tabs vary a lot.)\nRoom left for tabs: 16 − 4 − 2 = 10 GB.\nNumber of tabs: 10 ÷ 0.5 = **20 tabs** before RAM is full.", label:"Example: a RAM budget"},
         {h:"Your turn 3"},
         "Count the tabs open in your phone’s web browser, then close the ones you no longer need.",
         {list:[
@@ -351,7 +351,7 @@ ICA.addUnit({
       {h:"How full is your storage?", body:[
         "Storage that is nearly full causes trouble. Updates fail, the camera can’t save, and the device has no room for swap (Lesson 2). A simple rule of thumb: try to keep **at least a tenth** of your storage free. More is better.",
         "To compare devices of different sizes, work out the **percentage** that is free: what share of every 100 parts.",
-        {ex:"Mei’s phone has **128 GB** of storage. **32 GB** is free.\nFree share: 32 ÷ 128 = 0.25.\nAs a percentage: 0.25 × 100 = **25% free**.\nThat is more than a tenth (10%), so she has room for now.", label:"Worked example: free space as a percentage"},
+        {ex:"Mei’s phone has **128 GB** of storage. **32 GB** is free.\nFree share: 32 ÷ 128 = 0.25.\nAs a percentage: 0.25 × 100 = **25% free**.\nThat is more than a tenth (10%), so she has room for now.", label:"Example: free space as a percentage"},
         {h:"Your turn 2"},
         "Use the total storage and the free (or available) storage you noted in Lesson 2. If you didn’t note them, look again: **iPhone:** **Settings → General → About** (**Capacity** and **Available**). **Android:** **Settings → Storage** (Samsung: **Settings → Device care → Storage**). On a computer, use the storage settings from Lesson 2.",
         {ol:[
@@ -499,7 +499,7 @@ ICA.addUnit({
         {key:"For everyday work, the usual order is: the right operating system, enough RAM, an SSD with room to spare, and the ports you need. The processor’s GHz is rarely the deciding number."},
         {h:"Your turn 3"},
         "First read how Amara judges a laptop. Then judge one yourself.",
-        {ex:"OS: Windows 11 Home. Her course software runs on Windows. ✓\nRAM: 16 GB is comfortable. ✓\nStorage: 512 GB SSD. It is an SSD, with plenty of room. ✓\nPorts: USB-C with display, and HDMI. Her monitor fits. ✓\nVerdict: it suits her everyday work.", label:"Worked example: Amara checks the spec sheet above"},
+        {ex:"OS: Windows 11 Home. Her course software runs on Windows. ✓\nRAM: 16 GB is comfortable. ✓\nStorage: 512 GB SSD. It is an SSD, with plenty of room. ✓\nPorts: USB-C with display, and HDMI. Her monitor fits. ✓\nVerdict: it suits her everyday work.", label:"Example: Amara checks the spec sheet above"},
         "Now check this tablet for Kenji. He needs to write essays, join weekly video calls and keep about 2,000 photos (about 8 GB).",
         {ex:"OS:        Android 16\nMemory:    4 GB RAM\nStorage:   64 GB (eMMC, can’t be upgraded)\nDisplay:   11-inch, 1920 × 1200\nPorts:     1 × USB-C\nWireless:  Wi-Fi 6, Bluetooth 5.3", label:"Kenji’s tablet", mono:true},
         "Write one line for each of OS, RAM, storage and ports, with ✓ or ✗, then a verdict. Write your answer before you go to the next card."
@@ -573,7 +573,7 @@ ICA.addUnit({
           ["24","about 16.7 million","the color of one pixel (one dot of a picture)"]
         ]},
         "In ordinary numbers, each place is worth ten times the place to its right: ones, tens, hundreds. In binary, each place is worth **two** times the place to its right: 1, 2, 4, 8, 16 and so on.",
-        {ex:"Binary 0101. The places, from the right, are worth 1, 2, 4 and 8.\n(0 × 8) + (1 × 4) + (0 × 2) + (1 × 1) = **5**.\n\nBinary 1101 = 8 + 4 + 0 + 1 = **13**.", label:"Worked example: reading binary"},
+        {ex:"Binary 0101. The places, from the right, are worth 1, 2, 4 and 8.\n(0 × 8) + (1 × 4) + (0 × 2) + (1 × 1) = **5**.\n\nBinary 1101 = 8 + 4 + 0 + 1 = **13**.", label:"Example: reading binary"},
         {h:"Your turn 1"},
         "On paper or in a note, turn these three binary numbers into ordinary numbers. Write the place values 8, 4, 2, 1 above the digits first, then add the places that have a 1.",
         {ex:"0110\n1001\n1111", label:"Your three numbers", mono:true},
@@ -615,7 +615,7 @@ ICA.addUnit({
           "**Divide** the free space by the size of one file.",
           "**Sanity-check:** is the answer a sensible number?"
         ]},
-        {ex:"Hana has **32 GB** free on her phone. Her photos are about **8 MB** each.\n1. Same unit: 32 GB = 32 × 1,000 = 32,000 MB.\n2. Divide: 32,000 ÷ 8 = **4,000 photos**.\n3. Sanity-check: thousands of photos in 32 GB sounds right. (It is a rough count, because real photo sizes vary.)", label:"Worked example: how many photos fit"},
+        {ex:"Hana has **32 GB** free on her phone. Her photos are about **8 MB** each.\n1. Same unit: 32 GB = 32 × 1,000 = 32,000 MB.\n2. Divide: 32,000 ÷ 8 = **4,000 photos**.\n3. Sanity-check: thousands of photos in 32 GB sounds right. (It is a rough count, because real photo sizes vary.)", label:"Example: how many photos fit"},
         "The common mistakes, so you can catch them:",
         {list:[
           "**Forgetting to convert GB to MB.** Dividing 32 by 8 gives 4, which is clearly not how many photos fit on a phone.",
@@ -702,7 +702,7 @@ ICA.addUnit({
           "Some Linux tools and apps show “GiB” correctly."
         ]},
         {fig:'<svg viewBox="0 0 340 244"><text class="s" x="170" y="20" text-anchor="middle">The same drive, measured</text><text class="s" x="170" y="36" text-anchor="middle">with two different rulers</text><rect class="d-gold" x="9.4" y="46" width="321.1" height="36" rx="6" stroke-width="2"/><text x="170" y="69" text-anchor="middle">512,000,000,000 bytes</text><rect class="d-sage" x="9.4" y="94" width="321.1" height="66" rx="6" stroke-width="2"/><text x="170" y="114" text-anchor="middle">= 512 GB</text><text class="s" x="170" y="132" text-anchor="middle">÷ 1,000 ÷ 1,000 ÷ 1,000</text><text class="s" x="170" y="150" text-anchor="middle">the box, macOS and iOS show this</text><rect class="d-lup" x="9.4" y="170" width="321.1" height="66" rx="6" stroke-width="2"/><text x="170" y="190" text-anchor="middle">= 476.8 GiB</text><text class="s" x="170" y="208" text-anchor="middle">÷ 1,024 ÷ 1,024 ÷ 1,024</text><text class="s" x="170" y="226" text-anchor="middle">Windows shows this as “476 GB”</text></svg>', alt:"Diagram: one bar labeled 512,000,000,000 bytes. Below it are two equally long bars. One says equals 512 GB, dividing by 1,000 three times, as the box, macOS and iOS show it. The other says equals 476.8 GiB, dividing by 1,024 three times, which Windows shows as 476 GB.", cap:"Nothing is missing: the same number of bytes is divided by 1,000 three times or by 1,024 three times."},
-        {ex:"A drive sold as **512 GB** holds 512 × 1,000,000,000 = 512,000,000,000 bytes.\nIn binary units: 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8 GiB**.\nWindows shows this as about **476 GB**. A Mac would show about **512 GB**.", label:"Worked example: the “missing” 35 GB"},
+        {ex:"A drive sold as **512 GB** holds 512 × 1,000,000,000 = 512,000,000,000 bytes.\nIn binary units: 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8 GiB**.\nWindows shows this as about **476 GB**. A Mac would show about **512 GB**.", label:"Example: the “missing” 35 GB"},
         "That long division is easy to mistype on a phone. Here is a shortcut that is close enough:",
         {key:"Box size in GB × 0.93 ≈ what Windows shows. (For TB, use × 0.91.) Nobody stole your space: the same bytes are counted with a different ruler."},
         "Then the system takes its own share. The operating system, its recovery tools and the apps that came with the device use part of the drive. That makes the **free** space smaller, but it doesn’t change the **total**. Your storage screen usually shows this share as a line called **System** (or **System data**).",
@@ -744,7 +744,7 @@ ICA.addUnit({
           "**Convert bytes to bits:** × 8, so both sides are in bits.",
           "**Divide by the speed** in Mbps. The answer is in seconds. Divide by 60 for minutes."
         ]},
-        {ex:"Fatima downloads a **5 GB** course video pack on a **50 Mbps** connection.\n1. Size in MB: 5 GB = 5,000 MB.\n2. In bits: 5,000 × 8 = 40,000 megabits.\n3. Divide by the speed: 40,000 ÷ 50 = 800 seconds.\n800 ÷ 60 ≈ **13 minutes 20 seconds**, at best. Real life will be a bit slower.", label:"Worked example: how long a download takes"},
+        {ex:"Fatima downloads a **5 GB** course video pack on a **50 Mbps** connection.\n1. Size in MB: 5 GB = 5,000 MB.\n2. In bits: 5,000 × 8 = 40,000 megabits.\n3. Divide by the speed: 40,000 ÷ 50 = 800 seconds.\n800 ÷ 60 ≈ **13 minutes 20 seconds**, at best. Real life will be a bit slower.", label:"Example: how long a download takes"},
         "The common mistakes:",
         {list:[
           "**Forgetting ×8.** Mixing Mbps with MB makes a download look eight times faster than it can be.",
@@ -987,7 +987,7 @@ ICA.addUnit({
           "**Remove apps you no longer use.** Fewer apps means fewer things to update and fewer things that could go wrong."
         ]},
         "Your system helps too. On Android, installing from outside Google Play needs a special permission called “install unknown apps”, and **Google Play Protect** scans apps. On a Mac, **System Settings → Privacy & Security** controls whether apps can come only from the App Store, or also from developers Apple has identified. Windows uses **Microsoft Defender SmartScreen** to warn about unknown downloads. Take these warnings seriously.",
-        {ex:"Two apps called “Wikipedia” appear in the store.\nApp 1: developer **Wikimedia Foundation**, millions of downloads, recent reviews mention the latest update.\nApp 2: developer **Wiki Tools Pro**, a few hundred downloads, reviews complain about ads.\nAmara chooses App 1. Wikipedia is run by the Wikimedia Foundation, so its name as the developer is the strongest clue.", label:"Worked example: checking the developer"},
+        {ex:"Two apps called “Wikipedia” appear in the store.\nApp 1: developer **Wikimedia Foundation**, millions of downloads, recent reviews mention the latest update.\nApp 2: developer **Wiki Tools Pro**, a few hundred downloads, reviews complain about ads.\nAmara chooses App 1. Wikipedia is run by the Wikimedia Foundation, so its name as the developer is the strongest clue.", label:"Example: checking the developer"},
         {h:"Your turn 1"},
         "Install one free app from your official store, checking it first. This lesson uses the **Wikipedia** app, the free encyclopedia’s own app. If you’d rather not, choose any free app you will really use, such as a dictionary, and check it the same way.",
         {list:[
@@ -1258,7 +1258,7 @@ ICA.addUnit({
           ["iPhone","**Settings → Battery** shows which apps used the most battery."],
           ["Android","**Settings → Battery** (then **Battery usage**). Names vary by maker."]
         ]},
-        {ex:"Mei’s laptop fan is roaring. She opens Task Manager and selects the **CPU** column to sort it. A browser tab with a video ad is using most of the processor. She closes that tab, and the fan calms down within a minute.\n\nAnother day, the **Memory** column is near 100%, but nothing on its own is huge: she just has too much open. Closing a few apps fixes it.", label:"Worked example"},
+        {ex:"Mei’s laptop fan is roaring. She opens Task Manager and selects the **CPU** column to sort it. A browser tab with a video ad is using most of the processor. She closes that tab, and the fan calms down within a minute.\n\nAnother day, the **Memory** column is near 100%, but nothing on its own is huge: she just has too much open. Closing a few apps fixes it.", label:"Example"},
         {warn:"Only end apps you recognize. Long lists of system processes are normal. Ending unknown system processes can make the device unstable; a restart is the safer fix."},
         {h:"Your turn 2"},
         "Find the two apps that used the most battery (on a phone) or processor (on a computer).",

@@ -2003,7 +2003,7 @@ ICA.addUnit({
             },
             {
               ex:"[先週]{せんしゅう}友だちと行ったレストランは、とても[安]{やす}かったです。\n\n1. 行った (plain past) + レストラン: the head is レストラン.\n2. [先週]{せんしゅう}友だちと行った: “that I went to with a friend last week”.\n3. The whole sentence: “The restaurant I went to with a friend last week was very cheap.”",
-              label:"Worked example"
+              label:"Example"
             },
             "Clauses can also contain clauses, but the strategy stays the same: find each noun that comes straight after a plain form, and work outwards. In English the translation usually runs backwards: the Japanese ends with the noun, the English starts with it."
           ]

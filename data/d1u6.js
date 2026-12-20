@@ -180,7 +180,7 @@ ICA.addUnit({
    learn:[
     {h:"A type scale", body:[
       "A page usually needs several sizes: a title, headings, body text and captions. If you pick each size separately, they often look random. A **[[type-scale|type scale]]** fixes this. You choose a body size and a **ratio**, then multiply.",
-      {ex:"Body size: 16 px. Ratio: 1.25.\nOne step up: 16 × 1.25 = 20 px (small heading)\nTwo steps up: 20 × 1.25 = 25 px (section heading)\nThree steps up: 25 × 1.25 = 31.25, about 31 px (main title)\nOne step down: 16 ÷ 1.25 = 12.8, about 13 px (caption)", label:"Worked example"},
+      {ex:"Body size: 16 px. Ratio: 1.25.\nOne step up: 16 × 1.25 = 20 px (small heading)\nTwo steps up: 20 × 1.25 = 25 px (section heading)\nThree steps up: 25 × 1.25 = 31.25, about 31 px (main title)\nOne step down: 16 ÷ 1.25 = 12.8, about 13 px (caption)", label:"Example"},
       {fig:'<svg viewBox="0 0 340 226"><text x="10" y="18" font-weight="bold">Ratio 1.2</text><text x="180" y="18" font-weight="bold">Ratio 1.5</text><text transform="translate(10 52) scale(1.22)">Aa</text><text class="s" x="60" y="50">16</text><text transform="translate(10 84) scale(1.47)">Aa</text><text class="s" x="66" y="82">19</text><text transform="translate(10 122) scale(1.77)">Aa</text><text class="s" x="74" y="120">23</text><text transform="translate(10 168) scale(2.12)">Aa</text><text class="s" x="82" y="166">28</text><text transform="translate(180 52) scale(1.22)">Aa</text><text class="s" x="230" y="50">16</text><text transform="translate(180 90) scale(1.84)">Aa</text><text class="s" x="246" y="88">24</text><text transform="translate(180 138) scale(2.77)">Aa</text><text class="s" x="266" y="136">36</text><text transform="translate(180 204) scale(4.15)">Aa</text><text class="s" x="300" y="202">54</text></svg>', alt:"Two ladders of the letters Aa, growing from bottom to top of each ladder. With ratio 1.2, the sizes are 16, 19, 23 and 28 pixels: a gentle climb. With ratio 1.5, they are 16, 24, 36 and 54 pixels: the top size is much bigger.", cap:"Four steps of two scales. A small ratio gives gentle steps; a big ratio gives drama."},
       "Small ratios (1.2 or 1.25) suit long documents, apps and phones, where headings shouldn’t take over. Big ratios (1.5 or 1.618) suit posters and title pages, where one line must shout.",
       "The ratios in the Design Lab have names from music, such as “major third” and “perfect fourth”, because music intervals are also ratios. The last one, 1.618, is the **golden ratio**. You may read that it is beautiful because it is “everywhere in nature”. That claim is exaggerated, and studies of whether people prefer it have given mixed results. Here it is one more option: a big ratio for dramatic pages."
@@ -501,7 +501,7 @@ ICA.addUnit({
         "**Shorter lines:** you can take a little leading away."
       ]},
       "To plan a column before you set it, use a rough rule: in many Latin typefaces, the average character, counting spaces, is about **half the font size** wide. It varies by typeface, so check the result.",
-      {ex:"Body text: 16 px. Average character: about 8 px.\nWanted: about 65 characters per line.\nColumn width: 65 × 8 = 520 px. Try about 500–540 px, then check by counting or with the meter.", label:"Worked example"}
+      {ex:"Body text: 16 px. Average character: about 8 px.\nWanted: about 65 characters per line.\nColumn width: 65 × 8 = 520 px. Try about 500–540 px, then check by counting or with the meter.", label:"Example"}
     ]},
     {h:"Count a real page", body:[
       {h:"Your turn 2"},
@@ -619,7 +619,7 @@ ICA.addUnit({
     ]},
     {h:"How tracking is measured", body:[
       "Design apps usually measure tracking in **thousandths of an em**. An em is a distance equal to the font size, so it grows with the text.",
-      {ex:"Tracking +100 = 100/1000 em = 0.1 em.\nAt 20 px, 0.1 em = 2 px of extra space after each letter.\nAt 60 px, the same +100 = 6 px.", label:"Worked example"},
+      {ex:"Tracking +100 = 100/1000 em = 0.1 em.\nAt 20 px, 0.1 em = 2 px of extra space after each letter.\nAt 60 px, the same +100 = 6 px.", label:"Example"},
       "Because the unit follows the size, a tracking value looks the same at any size. The Design Lab’s **Tracking** slider uses these units. In the article page you met in lessons 3 and 4, the small label “CITY LIFE” is tracked at +120. On the web, CSS writes the same thing as `letter-spacing: 0.12em`."
     ]},
     {h:"When to track", body:[
@@ -818,7 +818,7 @@ ICA.addUnit({
     ]},
     {h:"Breaks by meaning, and lonely lines", body:[
       "In a **headline**, you decide where the lines break, so break by meaning. Keep words that belong together on the same line, and don’t end a line on a small word like “the”, “a” or “of”.",
-      {ex:"Weak:\nThe annual summer\nsale at the community\ngarden\n\nBetter:\nThe annual\nsummer sale\nat the community garden", label:"Worked example"},
+      {ex:"Weak:\nThe annual summer\nsale at the community\ngarden\n\nBetter:\nThe annual\nsummer sale\nat the community garden", label:"Example"},
       "In **body text**, watch for lonely lines:",
       {list:[
         "a single short word alone on the last line of a paragraph;",
@@ -1806,7 +1806,7 @@ ICA.addUnit({
         "letter spacing of at least **0.12** times the font size;",
         "word spacing of at least **0.16** times the font size."
       ]},
-      {ex:"Font size: 16 px.\nLine height: 16 × 1.5 = 24 px\nSpace after paragraphs: 16 × 2 = 32 px\nLetter spacing: 16 × 0.12 = 1.92 px (tracking +120 in the Design Lab)\nWord spacing: 16 × 0.16 = 2.56 px", label:"Worked example"},
+      {ex:"Font size: 16 px.\nLine height: 16 × 1.5 = 24 px\nSpace after paragraphs: 16 × 2 = 32 px\nLetter spacing: 16 × 0.12 = 1.92 px (tracking +120 in the Design Lab)\nWord spacing: 16 × 0.16 = 2.56 px", label:"Example"},
       "Note what this rule does **not** ask. It doesn’t ask you to use these values in your design. W3C says so directly: content isn’t required to use them. It asks that your boxes and layouts **don’t break** when readers choose them: no text cut off, no overlapping lines. Languages that don’t use one of the properties, such as word spacing in Japanese, use only the ones that apply.",
       {fig:'<svg viewBox="0 0 340 160"><rect class="d-gold" x="10" y="20" width="150" height="60" rx="6" stroke-width="2"/><rect class="d-softf" x="22" y="34" width="126" height="6"/><rect class="d-softf" x="22" y="46" width="126" height="6"/><rect class="d-softf" x="22" y="58" width="90" height="6"/><rect class="d-gold" x="180" y="20" width="150" height="60" rx="6" stroke-width="2"/><rect class="d-softf" x="192" y="34" width="126" height="6"/><rect class="d-softf" x="192" y="52" width="126" height="6"/><rect class="d-softf" x="192" y="70" width="126" height="6"/><rect class="d-rose" x="192" y="88" width="90" height="6" stroke-width="1"/><text x="85" y="110" text-anchor="middle" font-weight="bold">Normal spacing</text><text x="255" y="110" text-anchor="middle" font-weight="bold">Reader’s spacing</text><text class="s" x="255" y="128" text-anchor="middle">fixed box: the last line</text><text class="s" x="255" y="144" text-anchor="middle">spills out or is cut off</text></svg>', alt:"Two boxes of text. On the left, three lines fit inside a box with normal spacing. On the right, the same box with the reader’s bigger spacing: the lines spread out and the last line falls outside the box.", cap:"A fixed box fails the text spacing rule. A box that grows passes."}
     ]},
@@ -1982,7 +1982,7 @@ ICA.addUnit({
         "Decide **alignment**, the **paragraph signal** (indent or space) and the **spacing** around headings.",
         "Decide the **details**: tracking for capitals, dashes, quotation marks, number formats."
       ]},
-      {ex:"Medium: A4, printed, read at about 40 cm.\nBody: Open Sans 10.5 pt, line height 1.45, two columns of 255 pt (about 45 characters), flush left, space between paragraphs 6 pt.\nScale: ratio 1.333 from 10.5 pt: 14, 18.7, 24.9, 33.2 pt.\nHeadline 33 pt, line height 1.1. Standfirst 14 pt. Kicker 9 pt capitals, tracking +100. Byline and notes 9 pt.\nDetails: en dashes in ranges, curly quotes, prices as $0–$20.", label:"Worked example: a type plan"}
+      {ex:"Medium: A4, printed, read at about 40 cm.\nBody: Open Sans 10.5 pt, line height 1.45, two columns of 255 pt (about 45 characters), flush left, space between paragraphs 6 pt.\nScale: ratio 1.333 from 10.5 pt: 14, 18.7, 24.9, 33.2 pt.\nHeadline 33 pt, line height 1.1. Standfirst 14 pt. Kicker 9 pt capitals, tracking +100. Byline and notes 9 pt.\nDetails: en dashes in ranges, curly quotes, prices as $0–$20.", label:"Example: a type plan"}
     ]},
     {h:"Your type plan", body:[
       {h:"Your turn 1"},

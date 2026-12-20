@@ -465,7 +465,7 @@ ICA.addUnit({
       "The formula is simple: **print size in inches = pixels ÷ ppi**. For centimeters, multiply the inches by 2.54.",
       {table:[["Use", "A common target"], ["Photos and print read up close (books, flyers)", "About 300 ppi"], ["Posters seen from a meter or more", "150–200 ppi is often enough"], ["Large banners seen from far away", "Less; ask the printer"]]},
       "The open textbook Graphic Design and Print Production Fundamentals gives the rule that printers use: about two pixels for each line of the printing screen. Unit 11 of this track goes further into print. For now, 300 ppi for close reading is a safe target.",
-      {ex:"A photo is 3000 × 2400 pixels.\nAt 300 ppi: 3000 ÷ 300 = 10 in, and 2400 ÷ 300 = 8 in. A sharp 10 × 8 inch print (about 25 × 20 cm).\nAt 150 ppi: 20 × 16 inches. Fine for a poster seen from a little distance.", label:"Worked example"}
+      {ex:"A photo is 3000 × 2400 pixels.\nAt 300 ppi: 3000 ÷ 300 = 10 in, and 2400 ÷ 300 = 8 in. A sharp 10 × 8 inch print (about 25 × 20 cm).\nAt 150 ppi: 20 × 16 inches. Fine for a poster seen from a little distance.", label:"Example"}
     ]},
     {h:"dpi, ppi and the “72” myth", body:[
       "You will also see **[[dpi|dpi (dots per inch)]]**. Strictly, dots are the ink dots a printer lays down, and pixels are the squares of the image. In daily use, many apps and printers say dpi when they mean ppi. When a printer asks for “300 dpi”, they mean 300 pixels per inch at the final print size.",
@@ -479,7 +479,7 @@ ICA.addUnit({
     ]},
     {h:"How big is the file?", body:[
       "Each pixel of a color photo usually needs 3 bytes: one each for red, green and blue (Unit 4). So an uncompressed photo needs **width × height × 3 bytes**.",
-      {ex:"4000 × 3000 = 12,000,000 pixels\n12,000,000 × 3 bytes = 36,000,000 bytes, about 36 MB\nSaved as a JPEG on a phone, the same photo is usually a few MB.", label:"Worked example"},
+      {ex:"4000 × 3000 = 12,000,000 pixels\n12,000,000 × 3 bytes = 36,000,000 bytes, about 36 MB\nSaved as a JPEG on a phone, the same photo is usually a few MB.", label:"Example"},
       "The difference comes from [[compression|compression]], which lesson 7 explains. For now: big pixel sizes make big files, and big files make pages slow and use people’s mobile data. Before you put a photo on a website or in an email newsletter, make a copy at the size it will be shown.",
       {key:"Pixels needed = size shown × density (screens) or size printed × ppi (print). Use about that many: not fewer, and not many more."}
     ]},

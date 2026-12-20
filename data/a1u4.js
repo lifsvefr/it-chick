@@ -275,7 +275,7 @@ ICA.addUnit({
       ]},
       "In a small study, Munro and Derwing (2006) found that sentences with high functional load swaps were rated harder to understand than sentences with low functional load swaps. The study was small, but it fits what teachers see. If you have only a little practice time, spend it on the pairs that change many words. The How English Works track has a whole lesson on these pairs: {{minimal-pairs-practice|Minimal pairs and practicing hard contrasts}}."
     ]},
-    {h:"Worked example: a message that went wrong", body:[
+    {h:"Example: a message that went wrong", body:[
       "Eduardo left a voice message for his landlord about a repair. Here is what he said, and what the landlord wrote down.",
       {ex:"Eduardo said: “Hi, it’s Eduardo in apartment 6B. The plumber can’t come on the thirteenth. He can come on the thirtieth, in the morning. Can you leave the key with the front desk?”\n\nThe landlord wrote: “Plumber can come on 13th, morning. Leave key at desk.”", label:"What was said and what was heard"},
       {list:[
@@ -409,7 +409,7 @@ ICA.addUnit({
       "The spelling is always -ed, but it is said in three ways. The rule depends on the last sound of the verb (see [[voiced]] and [[voiceless]] sounds in the How English Works track, Unit 2).",
       {table:[["Last sound of the verb","-ed sounds like","Examples"],["voiceless (p, k, s, sh, ch, f)","t (no extra syllable)","helped, asked, missed, watched"],["voiced (b, g, v, z, m, n, l, r, vowels)","d (no extra syllable)","moved, called, played, planned"],["t or d","id (one extra syllable)","wanted, needed, started"]]},
       "The most common mistake is an extra syllable: “ask-ed”, “help-ed”. Only verbs that end in t or d get the extra syllable. “Asked” is one syllable.",
-      {ex:"asked → askt (one syllable)\nmoved → moovd (one syllable)\nwanted → wan-tid (two syllables)", label:"Worked example: how they sound", mono:true}
+      {ex:"asked → askt (one syllable)\nmoved → moovd (one syllable)\nwanted → wan-tid (two syllables)", label:"Example: how they sound", mono:true}
     ]},
     {h:"The -s ending has three sounds too", body:[
       "The -s ending works the same way:",
@@ -418,7 +418,7 @@ ICA.addUnit({
     ]},
     {h:"Clusters: build from the back", body:[
       "A [[consonant-cluster|consonant cluster]] is two or more consonant sounds together, with no vowel between them: the “sks” in “asks”, the “nths” in “months”. A good way to practice is [[back-chaining]]: start with the last sound and add one sound at a time, moving toward the start of the word.",
-      {ex:"s → ks → sks → asks\ns → ts → nts → ents → ments → comments\nd → ld → old → cold", label:"Worked example: building from the back", mono:true},
+      {ex:"s → ks → sks → asks\ns → ts → nts → ents → ments → comments\nd → ld → old → cold", label:"Example: building from the back", mono:true},
       "Building from the back works well because the end of the word is the part that usually drops. You practice it first and most often.",
       {h:"First-language speakers simplify too"},
       "In fast, relaxed speech, many first-language speakers drop a t or d that comes between two other consonants: “nex(t) week”, “las(t) night”, “mos(t) people”. Context makes the meaning clear, so this is normal (the How English Works track calls it [[elision]]). This applies only to a t or d inside a word like “next”, “last” or “most”.",
@@ -426,7 +426,7 @@ ICA.addUnit({
     ]},
     {h:"Linking an ending to the next vowel", body:[
       "When the next word starts with a vowel, move the final consonant across to it. This keeps the ending and stops you adding a vowel at the same time.",
-      {ex:"asked_a question → ask-ta question\nsix_apples → sik-sapples\npick_it_up → pi-ki-tup", label:"Worked example: linking", mono:true},
+      {ex:"asked_a question → ask-ta question\nsix_apples → sik-sapples\npick_it_up → pi-ki-tup", label:"Example: linking", mono:true},
       "This is how fluent speakers join words in many accents, and it is covered in {{connected-speech-processes|Connected speech processes}}. Here it is a practical tool: the ending is easier to say when it starts the next syllable."
     ]},
     {h:"Your turn 1: hear the endings", body:[
@@ -553,9 +553,9 @@ ICA.addUnit({
       "Some vowel pairs keep many common words apart. Lesson 2 called these high [[functional-load|functional load]] pairs. Jennifer Jenkins’ research on English between speakers of different first languages also found that the difference between long and short vowels mattered for being understood.",
       {table:[["Short","Long"],["sit","seat"],["live","leave"],["fill","feel"],["full","fool"],["pull","pool"]]},
       "The vowels in each pair are different in quality too, but **length** is a good first tool: hold the long vowel clearly longer. The short one is quick and relaxed.",
-      {ex:"“Please take a seat” with a short vowel sounds like “Please take a sit”. The listener probably understands, but has to guess.\n“Do you live here?” with a long vowel sounds like “Do you leave here?”: a different question.", label:"Worked example: when length matters"}
+      {ex:"“Please take a seat” with a short vowel sounds like “Please take a sit”. The listener probably understands, but has to guess.\n“Do you live here?” with a long vowel sounds like “Do you leave here?”: a different question.", label:"Example: when length matters"}
     ]},
-    {h:"Worked example: stressed vowels in a sentence", body:[
+    {h:"Example: stressed vowels in a sentence", body:[
       "Here is a sentence from a phone call to a dentist. The stressed syllables are in capitals (the marks are on the last card of lesson 1). The vowels in those syllables are full; the rest are light.",
       {ex:"I’d LIKE to CAN-cel my ap-POINT-ment on TUES-day.", label:"A sentence with its stressed syllables marked", mono:true},
       {list:[
@@ -666,7 +666,7 @@ ICA.addUnit({
     ]},
     {h:"Finding the stress", body:[
       "The fastest way is a dictionary. Most dictionaries mark stress with a small high mark ˈ before the stressed syllable, and many online dictionaries have a sound button. The How English Works track explains how to read these entries in {{reading-pronunciation-entries|Reading dictionary pronunciation entries}}.",
-      {ex:"computer  /kəmˈpjuːtər/  → com-PU-ter\nproblem   /ˈprɑːbləm/   → PROB-lem", label:"Worked example: the stress mark", mono:true},
+      {ex:"computer  /kəmˈpjuːtər/  → com-PU-ter\nproblem   /ˈprɑːbləm/   → PROB-lem", label:"Example: the stress mark", mono:true},
       "Some patterns help, but each has exceptions:",
       {list:[
         "Many two-syllable **nouns** have stress on the first syllable: TA-ble, MAR-ket, PROB-lem.",
@@ -694,7 +694,7 @@ ICA.addUnit({
         "**Tap the stress.** Tap your desk once, firmly, on the stressed syllable: com-PU(tap)-ter.",
         "**Hum the pattern.** Hum the word with “da”, big for the stress: ba-NA-na is da-DA-da, FAM-i-ly is DA-da-da. Then say the word with the same shape."
       ]},
-      {ex:"de-VEL-op (da-DA-da), not DE-ve-lop\nCAT-e-go-ry (DA-da-da-da), not ca-TE-go-ry\nho-TEL (da-DA), not HO-tel", label:"Worked example: common workplace slips"}
+      {ex:"de-VEL-op (da-DA-da), not DE-ve-lop\nCAT-e-go-ry (DA-da-da-da), not ca-TE-go-ry\nho-TEL (da-DA), not HO-tel", label:"Example: common workplace slips"}
     ]},
     {h:"Your turn 1: stress patterns", body:[
       {h:"Your turn 1"},
@@ -816,24 +816,24 @@ ICA.addUnit({
         "between “the”, “a” or “my” and the noun after it (the / library),",
         "between a verb and a short object (I need / it)."
       ]},
-      {ex:"Clear: The library / will reopen next Monday / after six months of repairs.\nHard to follow: The library will / reopen next Monday after six / months of repairs.", label:"Worked example: the same sentence, broken two ways"},
+      {ex:"Clear: The library / will reopen next Monday / after six months of repairs.\nHard to follow: The library will / reopen next Monday after six / months of repairs.", label:"Example: the same sentence, broken two ways"},
       "Unit 3 practiced pauses as part of the voice. Here the question is different: where do the breaks help the listener follow the meaning?"
     ]},
     {h:"One focus word per group", body:[
       "Each thought group usually has one word that gets the strongest stress: the **focus word**. The How English Works track calls it the [[nucleus]]. It is longer, it has a full vowel, and the pitch moves on it.",
       "The focus word is usually the **last [[content-word|content word]]** in the group: a noun, main verb, adjective or adverb that carries meaning. [[function-word|Function words]] like the, a, to, of, and, is and my are usually light.",
-      {ex:"go to the front DESK\nafter six months of re-PAIRS\nand ask for ma-RÍ-a", label:"Worked example: the last content word carries the focus"},
+      {ex:"go to the front DESK\nafter six months of re-PAIRS\nand ask for ma-RÍ-a", label:"Example: the last content word carries the focus"},
       "This default pattern is how a group sounds when everything in it is new. The next part shows when to move it."
     ]},
     {h:"Moving the focus", body:[
       "The focus moves to show what is **new** or what **contrasts** with something said before. This is [[contrastive-stress|contrastive stress]].",
-      {ex:"A: Is the meeting on Tuesday at ten?\nB: It’s on WED-nes-day at ten.\n\nA: Is the meeting on Wednesday at nine?\nB: It’s on Wednesday at TEN.", label:"Worked example: the focus follows the correction"},
+      {ex:"A: Is the meeting on Tuesday at ten?\nB: It’s on WED-nes-day at ten.\n\nA: Is the meeting on Wednesday at nine?\nB: It’s on Wednesday at TEN.", label:"Example: the focus follows the correction"},
       "In each answer, only one thing is new, and that is where the stress goes. If B stresses every word, A has to compare the whole sentence to find the change. If B stresses the wrong word, A may think something else changed.",
       {tip:"When you correct or update information (a new time, a new room, a different price), put the focus on the part that changed."}
     ]},
     {h:"Marking a script", body:[
       "Before you read something aloud, [[script-marking|mark the script]] with the marks from lesson 1. Put a slash / at each break. Write the stressed syllable of each focus word in capitals, one per group. It is quick to do, and it changes how the reading sounds. (Lesson 8 adds the arrows, and lesson 11 adds bold.)",
-      {ex:"Good MORN-ing, everyone. / The fire DRILL / is at eleven THIR-ty today. / When the alarm SOUNDS, / leave by the nearest EX-it / and meet in the PARK-ing lot. / Please don’t use the EL-e-va-tors.", label:"Worked example: a marked announcement"},
+      {ex:"Good MORN-ing, everyone. / The fire DRILL / is at eleven THIR-ty today. / When the alarm SOUNDS, / leave by the nearest EX-it / and meet in the PARK-ing lot. / Please don’t use the EL-e-va-tors.", label:"Example: a marked announcement"},
       "Notice that “eleven THIR-ty” keeps the number together, and every group has exactly one syllable in capitals. Some groups are short. That is fine: short groups are easy to follow."
     ]},
     {h:"Your turn 1: mark a script", body:[
@@ -949,7 +949,7 @@ ICA.addUnit({
     ]},
     {h:"Relax the small words, keep the big ones", body:[
       "A good default: let the function words (the, a, to, of, and, for, can, at) be light and joined, and keep the content words, especially the focus words from lesson 6, full and clear.",
-      {ex:"I’m going to the station to pick up my sister.\n→ I’m GO-ing tuh the STA-tion tuh PICK up my SIS-ter.", label:"Worked example: light function words, full content words"},
+      {ex:"I’m going to the station to pick up my sister.\n→ I’m GO-ing tuh the STA-tion tuh PICK up my SIS-ter.", label:"Example: light function words, full content words"},
       "Listeners don’t need every small word to be clear; they can predict most of them. They do need the content words, because those can’t be guessed."
     ]},
     {h:"When to keep words separate", body:[
@@ -965,7 +965,7 @@ ICA.addUnit({
     {h:"Can and can’t", body:[
       "“Can” and “can’t” are one of the most common causes of misunderstanding in English, for first-language speakers too. The final t of “can’t” is often not released, so listeners use other signals:",
       {table:[["","can","can’t"],["Stress","usually light","usually stressed"],["Vowel (US)","weak: “kn go”","full: “KAN’T go”"],["Vowel (UK)","weak: “kn go”","a different full vowel: “KAHNT go”"]]},
-      {ex:"I can GO. → “I kn GO.” (light can, stress on go)\nI CAN’T go. → “I KAN’T go.” (full vowel, stress on can’t)", label:"Worked example: the stress tells the listener"},
+      {ex:"I can GO. → “I kn GO.” (light can, stress on go)\nI CAN’T go. → “I KAN’T go.” (full vowel, stress on can’t)", label:"Example: the stress tells the listener"},
       "When it really matters, make it impossible to miss: add a short confirmation (“I can’t come. I won’t be there on Friday.”) or use another form (“I’m not able to come”). “Cannot” is also possible, but it sounds formal in conversation."
     ]},
     {h:"Gonna, wanna and the situation", body:[
@@ -973,7 +973,7 @@ ICA.addUnit({
       {table:[["Situation","Reduced forms?"],["Chatting with friends or close colleagues","Fine, if you are comfortable with them"],["A presentation or a formal meeting","Use them less; “going to” sounds more careful"],["A mixed group, many using English as an additional language","Use full forms for key points; not every listener knows the reduced forms"]]},
       "Unit 1 of this track called this matching of style to situation [[speech-register|register]]. You don’t need to use reduced forms at all to be clear. You do need to understand them, because other people will use them with you (Unit 2 practiced this as a listener)."
     ]},
-    {h:"Worked example: one call, two styles", body:[
+    {h:"Example: one call, two styles", body:[
       "Thandiwe works at a delivery company. Listen to how her style changes during one call.",
       {ex:"Thandiwe: Hi, how’re ya doing? (relaxed: small talk)\nCustomer: Fine, thanks. Where’s my package?\nThandiwe: Lemme check… OK. It’s gonna arrive tomorrow. (relaxed)\nThandiwe: Your tracking number is… four… seven… two… B as in boy. (careful: separate, slower)\nThandiwe: The driver CAN’T leave it at the door. Someone needs to sign. (careful on “can’t”, with a confirmation)", label:"One call, two styles"},
       "Thandiwe doesn’t change her accent. She changes how much she links and reduces, depending on what the listener must catch."
@@ -1117,7 +1117,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="a1u4m8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-sage" x="10" y="10" width="320" height="105" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Choose one</text><text x="70" y="90" text-anchor="middle">tea</text><path class="d-ink" d="M50 70 L95 52" stroke-width="2" marker-end="url(#a1u4m8)"/><text x="170" y="90" text-anchor="middle">or</text><text x="260" y="90" text-anchor="middle">coffee</text><path class="d-ink" d="M235 52 L285 72" stroke-width="2" marker-end="url(#a1u4m8)"/><text class="s" x="170" y="108" text-anchor="middle">up on the first, down on the last</text><rect class="d-lup" x="10" y="135" width="320" height="105" rx="10" stroke-width="2"/><text x="170" y="159" text-anchor="middle">Any drink?</text><text x="70" y="215" text-anchor="middle">tea</text><text x="170" y="215" text-anchor="middle">or</text><text x="260" y="215" text-anchor="middle">coffee</text><path class="d-ink" d="M235 197 L285 177" stroke-width="2" marker-end="url(#a1u4m8)"/><text class="s" x="170" y="233" text-anchor="middle">a rise at the very end</text></svg>', alt:"Two boxes. Top box, choose one: the arrow goes up on “tea” and down on “coffee”. Bottom box, any drink: the arrow goes up at the end of “coffee”.", cap:"The same words, two questions."},
       "If you want the listener to choose, make sure the voice comes **down** on the last option. Otherwise they may answer “yes”, which doesn’t help either of you."
     ]},
-    {h:"Worked example: a briefing", body:[
+    {h:"Example: a briefing", body:[
       "Lucía briefs volunteers before a charity run. The arrows show her pitch at the end of each phrase.",
       {ex:"Good morning, everyone ↘. You’ll each get a vest ↗, a radio ↗, and a map ↘. If a runner looks unwell ↗, call the medical team on channel two ↘. Any questions ↗? … Do you want the north gate ↗ or the south gate ↘? OK, north gate ↘. Thank you ↘.", label:"A briefing with clear endings"},
       {list:[
@@ -1407,7 +1407,7 @@ ICA.addUnit({
     ]},
     {h:"Numbers: groups and checks", body:[
       "[[digit-grouping|Digit grouping]] means saying long numbers in small groups with a short break between them, the way they are often written.",
-      {ex:"Phone (US style): 555-0142 → five five five / oh one four two\nAccount: 40 7291 3386 → four oh / seven two nine one / three three eight six\nBig number: 15,000 → fifteen thousand (one group, no break inside)\nPrice: $12.99 → twelve ninety-nine, or twelve dollars and ninety-nine cents\nDecimal: 2.5 → two point five", label:"Worked example: numbers in groups"},
+      {ex:"Phone (US style): 555-0142 → five five five / oh one four two\nAccount: 40 7291 3386 → four oh / seven two nine one / three three eight six\nBig number: 15,000 → fifteen thousand (one group, no break inside)\nPrice: $12.99 → twelve ninety-nine, or twelve dollars and ninety-nine cents\nDecimal: 2.5 → two point five", label:"Example: numbers in groups"},
       {list:[
         "“Oh” and “zero” are both common for 0. “Zero” is safer in technical settings.",
         "“Double five” for 55 is common in many countries; in the US, “five five” is more usual.",
@@ -1433,7 +1433,7 @@ ICA.addUnit({
     {h:"Email and web addresses", body:[
       "Say each part and name each symbol:",
       {table:[["Symbol","Say"],["@","at"],[".","dot"],["_","underscore"],["-","hyphen (or dash)"],["/","slash"]]},
-      {ex:"k.oduya_22@example.com\n→ “k / dot / oduya, O-D-U-Y-A / underscore / two two / at / example / dot com. All lowercase.”", label:"Worked example: an email address"},
+      {ex:"k.oduya_22@example.com\n→ “k / dot / oduya, O-D-U-Y-A / underscore / two two / at / example / dot com. All lowercase.”", label:"Example: an email address"},
       "Spell any part that is not a common word, and say “all lowercase” or “one word” if it helps."
     ]},
     {h:"Check-backs: let the listener repeat it", body:[
@@ -1441,7 +1441,7 @@ ICA.addUnit({
       {ex:"Giving: “Could you read that back to me, just to be sure?”\nReceiving: “Let me check: that’s five five five, oh one nine eight?”\nCorrecting: “Almost: oh one EIGHT nine.”", label:"Check-back phrases"},
       "Notice the correction: the focus goes on the part that changed (lesson 6). A check-back is quick, and it can save a missed appointment or a wrong delivery."
     ]},
-    {h:"Worked example: a booking call", body:[
+    {h:"Example: a booking call", body:[
       "Arash books a room for a community event. Here is the end of the call.",
       {ex:"Clerk: Can I have a name for the booking?\nArash: Yes, it’s Arash / Karimi. That’s K-A-R-I-M-I.\nClerk: And the date?\nArash: Saturday, / June the twenty-first.\nClerk: Number of guests?\nArash: Forty: / four oh.\nClerk: Contact number?\nArash: Five five five, / oh one six three.\nClerk: Let me read that back: Karimi, Saturday June twenty-first, forty guests, five five five, oh one six three.\nArash: That’s right. Thank you.", label:"A booking call"},
       "Arash uses every tool from this lesson: a break in the name, a spelling, the month’s name, digits after “forty”, phone groups and a check-back from the clerk."
@@ -1560,7 +1560,7 @@ ICA.addUnit({
     ]},
     {h:"How to mark a script for clarity", body:[
       "Lesson 6 marked breaks and focus words, and lesson 8 added arrows. For a clarity read, add **bold** for what must not be lost. These are the marks from the last card of lesson 1. Here is a short, different news item, fully marked.",
-      {ex:"From MON-day, / bus route **twelve** / will stop at the new HOS-pi-tal ↘. / Buses will run every **fifteen** minutes, / from **six a.m.** / to **midnight** ↘. / The city thank**ed** the DRI-vers / who test**ed** the ROUTE ↘. / For DE-tails, / visit **citybus dot org** ↘.", label:"Worked example: a marked news item"},
+      {ex:"From MON-day, / bus route **twelve** / will stop at the new HOS-pi-tal ↘. / Buses will run every **fifteen** minutes, / from **six a.m.** / to **midnight** ↘. / The city thank**ed** the DRI-vers / who test**ed** the ROUTE ↘. / For DE-tails, / visit **citybus dot org** ↘.", label:"Example: a marked news item"},
       {list:[
         "**/, CAPITALS and arrows** show breaks, the stressed syllable of each focus word, and rises and falls (lessons 6 and 8).",
         "**Bold letters** show an ending to keep: thank**ed**, test**ed** (lesson 3).",

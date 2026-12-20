@@ -163,7 +163,7 @@ ICA.addUnit({
         "`A2` is this row’s ID. It has no `$`, so it becomes A3, A4 … in the rows below.",
         "The result is how many times this row’s ID appears in the whole column. **1** is good. Anything above 1 is a duplicate."
       ]},
-      {ex:"A (hh_id)   B  =COUNTIF($A$2:$A$6, A2)\nH01         1\nH02         2   ← appears twice\nH03         1\nH02         2   ← appears twice\nH05         1", label:"Worked example: finding a duplicate ID", mono:true},
+      {ex:"A (hh_id)   B  =COUNTIF($A$2:$A$6, A2)\nH01         1\nH02         2   ← appears twice\nH03         1\nH02         2   ← appears twice\nH05         1", label:"Example: finding a duplicate ID", mono:true},
       "Both copies of a duplicate show 2. Before you fix one, check which record each row really is. Two different samples may have been given the same label by mistake.",
       {h:"Your turn 2"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Tap A1 and type `id`, then tap **Enter**; the next cell down is selected for you. In A2:A7 type `S01`, `S02`, `S03`, `S02`, `S04`, `S01`.",
@@ -258,7 +258,7 @@ ICA.addUnit({
     ]},
     {h:"Long tables make questions short", body:[
       "In a long table, one SUMIF answers “how much in February?” or “how much at station B?”. In the wide table, “February” is a column name, not a value, so no condition can pick it out. You would need a different formula for each question.",
-      {ex:"=SUMIF(B2:B10, \"feb\", C2:C10)   → 101   (62 + 30 + 9)\n=SUMIF(A2:A10, \"C\", C2:C10)     → 41    (12 + 9 + 20)", label:"Worked example: two questions, one pattern", mono:true},
+      {ex:"=SUMIF(B2:B10, \"feb\", C2:C10)   → 101   (62 + 30 + 9)\n=SUMIF(A2:A10, \"C\", C2:C10)     → 41    (12 + 9 + 20)", label:"Example: two questions, one pattern", mono:true},
       {h:"Your turn 2"},
       "Open the Formula Lab challenge “SUMIF: one person’s hours”. Its table is long: one row per person per day. Solve the challenge: in C10, add up Amara’s hours with `=SUMIF(A2:A9, \"Amara\", C2:C9)`. If the formula bar already holds a formula, delete it first. Expected: **11**, and the lab says the answer is right. Then use your browser’s Back button.",
       {lab:"fl-sumif", t:"Your turn 2: a question answered from a long table"}
@@ -376,7 +376,7 @@ ICA.addUnit({
         ["A comment attached to the cell","Most analysis programs can’t see cell comments","A `note` column with consistent phrases"]
       ]},
       "**Keep one unit per column.** Sometimes measurements arrive in different units: some in grams, some in kilograms. Either convert them as you type, or keep the number in one column and the unit in the next. Then convert with a formula.",
-      {ex:"A (weight)  B (unit)  C  =IF(B2=\"g\", A2/1000, A2)\n1.2         kg        1.2\n450         g         0.45\n2           kg        2", label:"Worked example: one unit, by formula", mono:true},
+      {ex:"A (weight)  B (unit)  C  =IF(B2=\"g\", A2/1000, A2)\n1.2         kg        1.2\n450         g         0.45\n2           kg        2", label:"Example: one unit, by formula", mono:true},
       "IF checks the unit in each row (Digital Foundations Unit 9, lesson “Decisions with IF”). If the unit is g, it divides by 1,000 to give kilograms. Otherwise it keeps the number as it is.",
       {h:"Your turn 3"},
       "Type the weight and unit columns above into A1:B4, with the headers `weight` and `unit`. In C1 type `weight_kg`. In C2 type `=IF(B2=\"g\", A2/1000, A2)` and fill it down to C4 (on a phone: copy C2, select C3:C4 and paste, as in Lesson 2). Expected: **1.2, 0.45, 2**. Then `=SUM(C2:C4)` should give **3.65**. (Adding column A instead gives 453.2, which mixes grams and kilograms.)"
@@ -451,7 +451,7 @@ ICA.addUnit({
     {h:"Spaces you can’t see", body:[
       {lead:"An extra space at the start or end of an entry is invisible on screen. To a formula, it makes a different value."},
       "Digital Foundations Unit 9 showed that `=TRIM(A2)` gives a copy of A2 without spaces at the start and end, and with repeated spaces inside turned into one. One new function helps you see the problem first. `=LEN(A2)` counts the characters in A2, spaces included. If LEN gives more than the letters you can see, something is hidden.",
-      {ex:"A2 holds  \"  Coffee \"   (two spaces before, one after)\n=LEN(A2)         → 9\n=LEN(TRIM(A2))   → 6   (C-o-f-f-e-e)", label:"Worked example: LEN shows the hidden spaces", mono:true},
+      {ex:"A2 holds  \"  Coffee \"   (two spaces before, one after)\n=LEN(A2)         → 9\n=LEN(TRIM(A2))   → 6   (C-o-f-f-e-e)", label:"Example: LEN shows the hidden spaces", mono:true},
       {h:"Your turn 1"},
       "Open the Formula Lab challenge “Fix: #N/A from hidden spaces”. Its E2 was pasted from an email. The formula bar already holds the challenge’s starting formula, `=XLOOKUP(E2,A2:A5,B2:B5)`. **Delete it first**: tap the bar, then tap ⌫ until it is empty (or touch and hold the text, choose **Select all**, and tap ⌫ once).",
       {ol:[
@@ -565,11 +565,11 @@ ICA.addUnit({
     {h:"A zero is a measurement", body:[
       {lead:"A zero means you looked and found none. A blank means nobody knows. Mixing them up changes your results without any error message."},
       "Data Carpentry’s example: where most farmers keep goats, the cows column is mostly zeros, and it’s tempting to leave those cells empty. But a program reads an empty cell as a [[missing-value|missing value]]: “we don’t know”. Recording zeros as zeros keeps “none” and “unknown” apart.",
-      {ex:"Cow counts: 2, 1, [household 3], 4, 3     (household 3 has no cows)\n\nTyped 0:     =AVERAGE() = (2 + 1 + 0 + 4 + 3) ÷ 5 = 10 ÷ 5 = 2\nLeft blank:  =AVERAGE() = (2 + 1 + 4 + 3) ÷ 4     = 10 ÷ 4 = 2.5", label:"Worked example: zero or blank?", mono:true},
+      {ex:"Cow counts: 2, 1, [household 3], 4, 3     (household 3 has no cows)\n\nTyped 0:     =AVERAGE() = (2 + 1 + 0 + 4 + 3) ÷ 5 = 10 ÷ 5 = 2\nLeft blank:  =AVERAGE() = (2 + 1 + 4 + 3) ÷ 4     = 10 ÷ 4 = 2.5", label:"Example: zero or blank?", mono:true},
       "The blank version overstates the average, because the household with no cows drops out. The opposite mistake is just as bad: typing 0 for a value nobody measured pulls the average down.",
       {key:"Type 0 only for a real zero. Use your missing-value code only when the value is unknown."},
       {h:"Your turn 1"},
-      "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Rebuild the cow counts from the worked example: tap A1, type `cows` and tap **Enter**. Type `2` in A2 and `1` in A3, leave A4 empty, then type `4` in A5 and `3` in A6.",
+      "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Rebuild the cow counts from the example: tap A1, type `cows` and tap **Enter**. Type `2` in A2 and `1` in A3, leave A4 empty, then type `4` in A5 and `3` in A6.",
       "Tap A8 and type `=AVERAGE(A2:A6)`. Expected: **2.5**. In A9 type `=COUNT(A2:A6)`. Expected: **4**, so household 3 was left out. Now type `0` in A4, because that household really has no cows. Expected: A8 becomes **2** and A9 becomes **5**. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: see how a blank changes an average (practice sheet)"}
     ]},
@@ -710,7 +710,7 @@ ICA.addUnit({
       {ex:"variable,description,type,unit,allowed_values,missing_code\nhh_id,Household ID given at the first visit,text,,H01-H99,never missing\nvillage,Village where the household lives,category,,Kibo;Mto,blank\nmembers,People who slept in the house last night,whole number,people,1-30,blank", label:"A dictionary, written as a CSV", mono:true},
       "Your wording can differ. Check that each row says what the column means, its type, its unit (if any), its allowed values and its missing code.",
       "The dictionary is also a checklist for the data. If `members` must be 1 to 30, MIN and MAX tell you at once whether every value fits (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). COUNTIF with a comparison counts the values outside the range.",
-      {ex:"members:  7, 4, 70\n=MIN(C2:C4)            → 4    inside 1–30\n=MAX(C2:C4)            → 70   outside 1–30: check it\n=COUNTIF(C2:C4, \">30\")  → 1    one value to check", label:"Worked example: checking data against the dictionary", mono:true},
+      {ex:"members:  7, 4, 70\n=MIN(C2:C4)            → 4    inside 1–30\n=MAX(C2:C4)            → 70   outside 1–30: check it\n=COUNTIF(C2:C4, \">30\")  → 1    one value to check", label:"Example: checking data against the dictionary", mono:true},
       {h:"Your turn 2"},
       "On your households sheet, type `=MIN(C2:C3)` and `=MAX(C2:C3)`. Expected: **4** and **7**, both inside 1–30. Now type `70` in C4, as a typo for 7. Change the formulas to `C2:C4`. Expected: MAX gives **70**, and `=COUNTIF(C2:C4, \">30\")` gives **1**. Delete the 70 afterwards.",
       {tip:"Lesson 10 turns the allowed values into validation rules, so the spreadsheet refuses a 70 as it is typed."}
@@ -784,7 +784,7 @@ ICA.addUnit({
       {lead:"A spreadsheet stores a date as a [[date-serial|serial number]]: a count of days from a starting day. Digital Foundations Unit 9 showed this in its lesson “Numbers, text and dates”."},
       "Your turn 2 **needs a computer** (on a phone you read a table instead).",
       "Data Carpentry’s example: in Excel, July 2, 2014, is stored as **41822**. Add 90, and you get 41912, which shows as September 30, 2014. The app handles month lengths and the change of year for you, because underneath it is only counting.",
-      {ex:"B2   2014-07-02      (stored as 41822)\nC2   =B2+90          → 41912 → 2014-09-30\nD2   =C2+90          → 42002 → 2014-12-29", label:"Worked example: a follow-up visit every 90 days", mono:true},
+      {ex:"B2   2014-07-02      (stored as 41822)\nC2   =B2+90          → 41912 → 2014-09-30\nD2   =C2+90          → 42002 → 2014-12-29", label:"Example: a follow-up visit every 90 days", mono:true},
       "Because the display is only a format, the same stored date can appear as 02/07/2014, 7/2/2014 or July 2, 2014. That is helpful on screen and dangerous when data moves between people, apps and countries.",
       {h:"Your turn 1"},
       "Open the Formula Lab’s practice sheet (link below). If it isn’t empty, tap **Clear the sheet** twice. Tap A1, type `2026-10-01` and tap **Enter**. The sheet reads it as a date. In A2 type `2026-12-15`.",
@@ -929,7 +929,7 @@ ICA.addUnit({
     ]},
     {h:"See exactly what changed", body:[
       "Put a raw column and its cleaned version side by side, and let a formula compare them row by row. There is one trap. An ordinary comparison such as `=B2=C2` ignores capital letters, so it says `YES` and `Yes` are the same. `EXACT` compares every character, capitals included:",
-      {ex:"     B (raw)              C (cleaned)   =B2=C2   =EXACT(B2,C2)\n2    Yes                  Yes           TRUE     TRUE\n3    \"yes \" (space)       Yes           FALSE    FALSE\n4    Prefer not to say    (blank)       FALSE    FALSE\n5    No                   No            TRUE     TRUE\n6    YES                  Yes           TRUE     FALSE", label:"Worked example: = misses a change that EXACT finds", mono:true},
+      {ex:"     B (raw)              C (cleaned)   =B2=C2   =EXACT(B2,C2)\n2    Yes                  Yes           TRUE     TRUE\n3    \"yes \" (space)       Yes           FALSE    FALSE\n4    Prefer not to say    (blank)       FALSE    FALSE\n5    No                   No            TRUE     TRUE\n6    YES                  Yes           TRUE     FALSE", label:"Example: = misses a change that EXACT finds", mono:true},
       "`=COUNTIF(E2:E6, FALSE)` then counts the changed rows: **3**. The same count on the `=` column gives only 2, because it missed the change from YES to Yes.",
       {h:"Your turn 2"},
       "In your working copy (or a new sheet), type the raw values above in B2:B6 and the cleaned values in C2:C6. Leave C4 empty, and type the trailing space after `yes` in B3. In D2 type `=B2=C2` and in E2 type `=EXACT(B2, C2)`, then fill both down to row 6 (on a phone: select D2:E2, copy, select D3:E6 and paste). Expected: **TRUE, FALSE, FALSE, TRUE, TRUE** in D and **TRUE, FALSE, FALSE, TRUE, FALSE** in E. Then `=COUNTIF(E2:E6, FALSE)` should give **3**."
@@ -1116,7 +1116,7 @@ ICA.addUnit({
       {h:"Your turn 2 · needs a computer"},
       "In LibreOffice Calc or Excel on your computer, type `1.26` in A1 and format it to show one decimal. Type `2026-04-03` in B1 and format it to show the day first (03/04/2026). In C1 type `'0412` (the apostrophe keeps it as text). Save a copy as CSV (Apply task 1 gives the steps), then open the file in Notepad (Windows 10 or 11: press the Windows key and type Notepad) or in TextEdit on a Mac.",
       "Expected: **1.3,03/04/2026,0412**. Now change A1 to show two decimals and B1 to yyyy-mm-dd, save again, and look. Expected: **1.26,2026-04-03,0412**. (Google Sheets may write the file differently; note what yours wrote.)",
-      "**Phone only?** Read the worked example above instead. It shows what LibreOffice wrote in the same test."
+      "**Phone only?** Read the example above instead. It shows what LibreOffice wrote in the same test."
     ]},
     {h:"Before you export", body:[
       {ol:[

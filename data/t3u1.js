@@ -30,7 +30,7 @@ ICA.addUnit({
       {lead:"“Percent” means “per hundred”. 40% means 40 out of every 100."},
       "You need a calculator (your phone has one) and a spreadsheet app, such as the free Google Sheets app. New to spreadsheets? Digital Foundations Unit 9 teaches the basics. This lesson shows the two phone skills the unit uses: copying a formula down and showing a number as a percentage.",
       "To turn a count into a percentage, divide the part by the whole. Then multiply by 100.",
-      {ex:"8 of the 20 people at a meeting volunteered.\n\nStep 1, divide the part by the whole: 8 ÷ 20 = 0.4\nStep 2, multiply by 100:            0.4 × 100 = 40\nAnswer: 40% volunteered.", label:"Worked example: from a count to a percentage", mono:true},
+      {ex:"8 of the 20 people at a meeting volunteered.\n\nStep 1, divide the part by the whole: 8 ÷ 20 = 0.4\nStep 2, multiply by 100:            0.4 × 100 = 40\nAnswer: 40% volunteered.", label:"Example: from a count to a percentage", mono:true},
       "The number you divide by, here the 20 people, is the [[denominator]]. It is the whole that the percentage is a share of. Every percentage has one, even when nobody tells you what it is.",
       "The same share can be written in three ways. To go from a percent to a decimal, divide by 100 (move the decimal point two places to the left). To go back, multiply by 100.",
       {table:[
@@ -81,7 +81,7 @@ ICA.addUnit({
     {h:"Percent change", body:[
       "When a number changes, the **percent change** compares the change with where it started. It is also called the [[relative-change|relative change]].",
       {ex:"percent change = (new − old) ÷ old × 100", label:"The formula", mono:true},
-      {ex:"A bus fare rises from 2.00 to 2.50.\n\nStep 1, the change:            2.50 − 2.00 = 0.50\nStep 2, divide by the old value: 0.50 ÷ 2.00 = 0.25\nStep 3, multiply by 100:         0.25 × 100 = 25\nThe fare rose 25%.", label:"Worked example: a percent change", mono:true},
+      {ex:"A bus fare rises from 2.00 to 2.50.\n\nStep 1, the change:            2.50 − 2.00 = 0.50\nStep 2, divide by the old value: 0.50 ÷ 2.00 = 0.25\nStep 3, multiply by 100:         0.25 × 100 = 25\nThe fare rose 25%.", label:"Example: a percent change", mono:true},
       "The plain difference, 0.50, is the [[absolute-change|absolute change]]. It is in the same units as the fare. The 25% is the relative change.",
       "Always divide by the **old** value, the one you started from. Dividing by the new value is the most common mistake: 0.50 ÷ 2.50 = 0.2, which gives a wrong 20%.",
       "A fall gives a negative answer. A price that drops from 50 to 40 changes by (40 − 50) ÷ 50 = −0.2. That is a fall of 20%.",
@@ -101,7 +101,7 @@ ICA.addUnit({
         "The **relative change**, in percent: (new − old) ÷ old. From 4% to 5% is (5 − 4) ÷ 4 = 0.25, a rise of **25%**."
       ]},
       "Both are true. A careful report says which one it means. “Points” means you subtracted. “Percent” means you divided by the starting value.",
-      {ex:"Turnout at a local election was 60%. A report says turnout “fell 10%”.\n\nIf it means 10 percentage points: 60 − 10 = 50%\nIf it means 10 percent:          60 × 0.90 = 54%\n\nThe two readings differ by 4 points. In a big town, that is thousands of voters.", label:"Worked example: an unclear “fell 10%” (invented figures)", mono:true},
+      {ex:"Turnout at a local election was 60%. A report says turnout “fell 10%”.\n\nIf it means 10 percentage points: 60 − 10 = 50%\nIf it means 10 percent:          60 × 0.90 = 54%\n\nThe two readings differ by 4 points. In a big town, that is thousands of voters.", label:"Example: an unclear “fell 10%” (invented figures)", mono:true},
       "Relative change also depends on the direction. From 4% to 5% is a 25% rise. From 5% back to 4% is (4 − 5) ÷ 5 = −0.2, a **20%** fall. The gap is 1 point both times, but the starting value is different.",
       {key:"Use points for the gap between two percentages. Use percent for the change compared with where you started. If a source says “up 3%” about something that is already a percentage, ask which one it means."},
       {h:"Your turn 4"},
@@ -185,7 +185,7 @@ ICA.addUnit({
     {h:"From a percent change to a multiplier", body:[
       {lead:"There is a quick way to apply a percent change: multiply by one number, called the [[pct-multiplier|multiplier]]."},
       "Here is how to find the multiplier, step by step.",
-      {ex:"A 10% rise\n10% as a decimal is 10 ÷ 100 = 0.10.\nYou keep the whole (1) and add 0.10: 1 + 0.10 = 1.10.\nSo a 10% rise means “multiply by 1.10”.\n\nA 15% fall\n15% as a decimal is 0.15.\nYou keep the whole (1) and take away 0.15: 1 − 0.15 = 0.85.\nSo a 15% fall means “multiply by 0.85”.", label:"Worked example: two multipliers", mono:true},
+      {ex:"A 10% rise\n10% as a decimal is 10 ÷ 100 = 0.10.\nYou keep the whole (1) and add 0.10: 1 + 0.10 = 1.10.\nSo a 10% rise means “multiply by 1.10”.\n\nA 15% fall\n15% as a decimal is 0.15.\nYou keep the whole (1) and take away 0.15: 1 − 0.15 = 0.85.\nSo a 15% fall means “multiply by 0.85”.", label:"Example: two multipliers", mono:true},
       "Check it with a jacket that costs 80 and has 15% off. With the multiplier: 80 × 0.85 = 68. The long way: 15% of 80 is 80 × 0.15 = 12, and 80 − 12 = 68. Same answer, one step.",
       {table:[
         ["Change","Multiplier"],
@@ -224,7 +224,7 @@ ICA.addUnit({
         ["b) −30%, +30%","0.70 × 1.30 = 0.91","−9%"]
       ]},
       "If you know the number **after** a change, divide by the multiplier to find the number before it.",
-      {ex:"A coat costs 80 after a 20% discount. What was the original price?\n\nThe multiplier for 20% off is 0.80.\nOriginal price: 80 ÷ 0.80 = 100\n\nCheck: 20% of 100 is 20, and 100 − 20 = 80. ✓\nWrong way: 80 × 1.20 = 96. That adds 20% of the sale price, not of the original price.", label:"Worked example: undoing a discount", mono:true},
+      {ex:"A coat costs 80 after a 20% discount. What was the original price?\n\nThe multiplier for 20% off is 0.80.\nOriginal price: 80 ÷ 0.80 = 100\n\nCheck: 20% of 100 is 20, and 100 − 20 = 80. ✓\nWrong way: 80 × 1.20 = 96. That adds 20% of the sale price, not of the original price.", label:"Example: undoing a discount", mono:true},
       "Prices that include a tax work the same way. A price of 120 includes 20% tax. The price before tax is 120 ÷ 1.20 = 100, so the tax is 20. That 20 is 20% of the price before tax, but only 20 ÷ 120 ≈ 16.7% of the price you pay. Both numbers are true. They have different denominators.",
       {h:"Your turn 3"},
       "In your spreadsheet, type 63 in B6 (a sale price after a discount) and `10%` in B7 (the discount). In B8 type `=B6/(1-B7)` to find the original price.",
@@ -297,7 +297,7 @@ ICA.addUnit({
     {h:"Counts need a denominator", body:[
       {lead:"A count on its own can’t tell you how common something is. A city has more births, burglaries and bus users than a village because more people live there."},
       "A [[rate-per|rate]] divides the count by the size of the group. Then it multiplies by a round number, such as 1,000 or 100,000, so the result is easy to read. A rate per person is called [[per-capita|per capita]] (Latin for “by heads”).",
-      {ex:"Hillside: 120 cases, 40,000 people.\n\nStep 1, cases per person:  120 ÷ 40,000 = 0.003\nStep 2, per 100,000 people: 0.003 × 100,000 = 300\n\nRiverton: 900 cases, 600,000 people.\nStep 1: 900 ÷ 600,000 = 0.0015\nStep 2: 0.0015 × 100,000 = 150", label:"Worked example: rates per 100,000", mono:true},
+      {ex:"Hillside: 120 cases, 40,000 people.\n\nStep 1, cases per person:  120 ÷ 40,000 = 0.003\nStep 2, per 100,000 people: 0.003 × 100,000 = 300\n\nRiverton: 900 cases, 600,000 people.\nStep 1: 900 ÷ 600,000 = 0.0015\nStep 2: 0.0015 × 100,000 = 150", label:"Example: rates per 100,000", mono:true},
       {table:[
         ["Place (invented)","Cases","Population","Per 100,000"],
         ["Hillside","120","40,000","300"],
@@ -312,7 +312,7 @@ ICA.addUnit({
     ]},
     {h:"Rates, percentages and “1 in X”", body:[
       "Rates are often written as “1 in X”. The three forms say the same thing in different ways.",
-      {ex:"1 in 400\n\nAs a decimal:      1 ÷ 400 = 0.0025\nAs a percent:       0.0025 × 100 = 0.25%\nPer 100,000:        100,000 ÷ 400 = 250\n\nGoing back: 250 per 100,000 is 1 in (100,000 ÷ 250) = 1 in 400.", label:"Worked example: one rate in three forms", mono:true},
+      {ex:"1 in 400\n\nAs a decimal:      1 ÷ 400 = 0.0025\nAs a percent:       0.0025 × 100 = 0.25%\nPer 100,000:        100,000 ÷ 400 = 250\n\nGoing back: 250 per 100,000 is 1 in (100,000 ÷ 250) = 1 in 400.", label:"Example: one rate in three forms", mono:true},
       {table:[
         ["1 in X","Percent","Per 100,000"],
         ["1 in 50","2%","2,000"],
@@ -344,7 +344,7 @@ ICA.addUnit({
     ]},
     {h:"Combining groups: go back to the counts", body:[
       "Percentages from groups of **different sizes** can’t simply be averaged. Add up the counts instead.",
-      {ex:"Two classes took a test.\nClass A: 9 of 10 passed (90%).\nClass B: 20 of 40 passed (50%).\n\nWrong: (90% + 50%) ÷ 2 = 70%\nRight: (9 + 20) ÷ (10 + 40) = 29 ÷ 50 = 0.58, so 58%\n\nClass B has four times as many students, so it should count four times as much.", label:"Worked example: combining groups (invented figures)", mono:true},
+      {ex:"Two classes took a test.\nClass A: 9 of 10 passed (90%).\nClass B: 20 of 40 passed (50%).\n\nWrong: (90% + 50%) ÷ 2 = 70%\nRight: (9 + 20) ÷ (10 + 40) = 29 ÷ 50 = 0.58, so 58%\n\nClass B has four times as many students, so it should count four times as much.", label:"Example: combining groups (invented figures)", mono:true},
       "The same goes for rates. The rate for two towns together is all their cases ÷ all their people. It is not the average of the two rates.",
       {h:"Your turn 3"},
       "In a new part of your sheet, type `Team`, `On time` and `Jobs` in F1:H1. Then `Team A` 18, 20 and `Team B` 42, 80. In I2 type `=G2/H2` and copy it down to I3.",
@@ -403,7 +403,7 @@ ICA.addUnit({
    learn:[
     {h:"Two ways to describe any change", body:[
       {lead:"Any change can be described in two ways: by how much it moved, or by how much it moved compared with where it started."},
-      {ex:"A bus fare rises from 2.00 to 2.50. A taxi fare rises from 20 to 21.\n\nAbsolute change: bus +0.50, taxi +1.00. The taxi rose more.\nRelative change: bus 0.50 ÷ 2.00 = +25%, taxi 1 ÷ 20 = +5%. The bus rose more.", label:"Worked example: which rose more? (invented figures)", mono:true},
+      {ex:"A bus fare rises from 2.00 to 2.50. A taxi fare rises from 20 to 21.\n\nAbsolute change: bus +0.50, taxi +1.00. The taxi rose more.\nRelative change: bus 0.50 ÷ 2.00 = +25%, taxi 1 ÷ 20 = +5%. The bus rose more.", label:"Example: which rose more? (invented figures)", mono:true},
       "Both answers are correct. They answer different questions.",
       {list:[
         "The **absolute change** (new − old) is in real units: money, people, cases. It tells you the practical effect: how much more you pay each trip.",
@@ -451,7 +451,7 @@ ICA.addUnit({
     ]},
     {h:"Reading a health headline", body:[
       "In 2015 the International Agency for Research on Cancer (IARC), part of the World Health Organization, reported on processed meat. Each 50-gram portion eaten daily increases the risk of colorectal (bowel) cancer by about **18%**. That is a relative figure. IARC’s own question-and-answer sheet says these risks are small but could be important for public health, because many people worldwide eat meat.",
-      {ex:"Suppose, for illustration only, that 50 in 1,000 people in some group would get bowel cancer during their lifetime. (Real lifetime risks differ between countries, sexes and generations. This number is not a statistic.)\n\n18% more: 50 × 1.18 = 59 in 1,000\nAbsolute difference: 59 − 50 = 9 more people per 1,000 who ate an extra 50 g every day", label:"Worked example: from relative to absolute (illustrative starting risk)", mono:true},
+      {ex:"Suppose, for illustration only, that 50 in 1,000 people in some group would get bowel cancer during their lifetime. (Real lifetime risks differ between countries, sexes and generations. This number is not a statistic.)\n\n18% more: 50 × 1.18 = 59 in 1,000\nAbsolute difference: 59 − 50 = 9 more people per 1,000 who ate an extra 50 g every day", label:"Example: from relative to absolute (illustrative starting risk)", mono:true},
       "The 18% is what IARC measured. The absolute figure depends on the starting risk, so it changes from group to group.",
       "Watch the wording of ratios, too.",
       {list:[
@@ -548,9 +548,9 @@ ICA.addUnit({
         "The [[median-stat|median]]: the middle value when the values are sorted from smallest to largest.",
         "The [[mode-stat|mode]]: the value that appears most often."
       ]},
-      {ex:"Seven values: 8, 3, 12, 5, 20, 5, 10\n\nMean\n  Add them:        8 + 3 + 12 + 5 + 20 + 5 + 10 = 63\n  Divide by 7:     63 ÷ 7 = 9\n\nMedian\n  Sort them:       3, 5, 5, 8, 10, 12, 20\n  Middle place:    (7 + 1) ÷ 2 = the 4th value\n  The 4th value:   8\n\nMode\n  5 appears twice; every other value once. Mode = 5", label:"Worked example: an odd number of values", mono:true},
+      {ex:"Seven values: 8, 3, 12, 5, 20, 5, 10\n\nMean\n  Add them:        8 + 3 + 12 + 5 + 20 + 5 + 10 = 63\n  Divide by 7:     63 ÷ 7 = 9\n\nMedian\n  Sort them:       3, 5, 5, 8, 10, 12, 20\n  Middle place:    (7 + 1) ÷ 2 = the 4th value\n  The 4th value:   8\n\nMode\n  5 appears twice; every other value once. Mode = 5", label:"Example: an odd number of values", mono:true},
       "With an even number of values there is no single middle value. The median is halfway between the two middle ones.",
-      {ex:"Eight values (add 25 to the list): 3, 5, 5, 8, 10, 12, 20, 25\n\nThe two middle values are the 4th and 5th: 8 and 10\nMedian = (8 + 10) ÷ 2 = 9\nMean = 88 ÷ 8 = 11", label:"Worked example: an even number of values", mono:true},
+      {ex:"Eight values (add 25 to the list): 3, 5, 5, 8, 10, 12, 20, 25\n\nThe two middle values are the 4th and 5th: 8 and 10\nMedian = (8 + 10) ÷ 2 = 9\nMean = 88 ÷ 8 = 11", label:"Example: an even number of values", mono:true},
       "Spreadsheets do all three for you: `=AVERAGE(A2:A9)` gives the mean, `=MEDIAN(A2:A9)` the median and `=MODE(A2:A9)` the mode.",
       {h:"Your turn 1"},
       "Six friends walk to the station. Their times, in minutes, are 12, 7, 15, 7, 30 and 9. On paper, find the mean, the median and the mode. Then compare with the answers on the next card."
@@ -650,7 +650,7 @@ ICA.addUnit({
     {h:"Averages of averages", body:[
       {lead:"Averaging two averages from groups of different sizes gives the wrong answer. Each group has to count according to its size."},
       "An average in which each value counts according to its group’s size is a [[weighted-mean|weighted mean]]. The group sizes are the **weights**.",
-      {ex:"Clinic A: 400 patients, mean wait 10 minutes.\nClinic B: 100 patients, mean wait 30 minutes.\n\nStep 1, total minutes in each clinic:  400 × 10 = 4,000   and   100 × 30 = 3,000\nStep 2, add them:                       4,000 + 3,000 = 7,000 minutes\nStep 3, divide by all patients:         7,000 ÷ 500 = 14 minutes\n\nWrong: (10 + 30) ÷ 2 = 20 minutes.", label:"Worked example: a weighted mean (invented figures)", mono:true},
+      {ex:"Clinic A: 400 patients, mean wait 10 minutes.\nClinic B: 100 patients, mean wait 30 minutes.\n\nStep 1, total minutes in each clinic:  400 × 10 = 4,000   and   100 × 30 = 3,000\nStep 2, add them:                       4,000 + 3,000 = 7,000 minutes\nStep 3, divide by all patients:         7,000 ÷ 500 = 14 minutes\n\nWrong: (10 + 30) ÷ 2 = 20 minutes.", label:"Example: a weighted mean (invented figures)", mono:true},
       "Spreadsheets have a function that does steps 1 and 2 at once. `SUMPRODUCT` multiplies each pair of values and adds the results. With group sizes in B2:B3 and group means in C2:C3:",
       {ex:"=SUMPRODUCT(B2:B3,C2:C3)/SUM(B2:B3)", label:"Weighted mean in a spreadsheet", mono:true},
       "It works in Excel, Google Sheets, LibreOffice Calc and Numbers. The same idea applies to rates: the rate for two towns together is all events ÷ all people, not the average of the two rates.",
@@ -676,7 +676,7 @@ ICA.addUnit({
     ]},
     {h:"When the group changes, not the people", body:[
       "An average can move because **who is in the group** changed, even if nothing happened to anyone in it. This is called a [[composition-effect|composition effect]].",
-      {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000.\nMean pay: (6 × 25,000 + 4 × 50,000) ÷ 10 = 350,000 ÷ 10 = 35,000\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (3 × 25,000 + 4 × 50,000) ÷ 7 = 275,000 ÷ 7 ≈ 39,286\n\nThe mean rose about 12%, but nobody got a raise.", label:"Worked example: a rise with no raises (invented figures)", mono:true},
+      {ex:"A firm has 10 staff: 6 earn 25,000 and 4 earn 50,000.\nMean pay: (6 × 25,000 + 4 × 50,000) ÷ 10 = 350,000 ÷ 10 = 35,000\n\nThree of the lower-paid staff leave. Now 3 earn 25,000 and 4 earn 50,000.\nMean pay: (3 × 25,000 + 4 × 50,000) ÷ 7 = 275,000 ÷ 7 ≈ 39,286\n\nThe mean rose about 12%, but nobody got a raise.", label:"Example: a rise with no raises (invented figures)", mono:true},
       "Composition effects appear in school results (which students took the exam?), hospital results (which patients were admitted?) and average pay in a recession (who lost their jobs?). When an average changes, ask: **did the values change, or did the group change?**",
       {h:"Your turn 3"},
       "A team has 10 people. Five earn 20 an hour and five earn 40 an hour. a) What is the mean hourly pay? b) Three of the people who earn 20 an hour leave. What is the new mean? Write both, then compare with the answers on the next card."
@@ -839,7 +839,7 @@ ICA.addUnit({
     {h:"Same test, different groups", body:[
       {lead:"In Lesson 7, the share of real positives rose from about 15% to about 27% when the base rate went from 1% to 2%. This lesson follows that idea further."},
       "Take the same test (sensitivity 90%, false positive rate 5%) and use it in different groups of 100,000 people.",
-      {ex:"Base rate 0.1%: 100 have it, 99,900 don’t\n  True positives:  90% of 100 = 90\n  False positives: 5% of 99,900 = 4,995\n  Share real:      90 ÷ (90 + 4,995) ≈ 1.8%\n\nBase rate 1%: 1,000 have it, 99,000 don’t\n  True positives:  90% of 1,000 = 900\n  False positives: 5% of 99,000 = 4,950\n  Share real:      900 ÷ (900 + 4,950) ≈ 15.4%", label:"Worked example: two base rates, same test", mono:true},
+      {ex:"Base rate 0.1%: 100 have it, 99,900 don’t\n  True positives:  90% of 100 = 90\n  False positives: 5% of 99,900 = 4,995\n  Share real:      90 ÷ (90 + 4,995) ≈ 1.8%\n\nBase rate 1%: 1,000 have it, 99,000 don’t\n  True positives:  90% of 1,000 = 900\n  False positives: 5% of 99,000 = 4,950\n  Share real:      900 ÷ (900 + 4,950) ≈ 15.4%", label:"Example: two base rates, same test", mono:true},
       {h:"Your turn 1"},
       "Now do the third group yourself: 100,000 people with a base rate of **20%**. Work out the true positives, the false positives and the share of positives that are real. Then compare with the answers on the next card."
     ]},
@@ -875,7 +875,7 @@ ICA.addUnit({
       {ex:"Fraud:              40,000 ÷ 400 = 100\nCaught (true alerts): 90% of 100 = 90\nGenuine:            40,000 − 100 = 39,900\nFalse alerts:       1% of 39,900 = 399\nAll alerts:         90 + 399 = 489\nShare that is fraud: 90 ÷ 489 ≈ 0.184, so about 18%", label:"Answer to Your turn 3", mono:true},
       "Courts face the same trap. Suppose a forensic test finds that a suspect matches a sample from a crime scene. An expert says a random innocent person would match by chance only **1 time in 100,000**.",
       "It is tempting to conclude: “so the chance this person is innocent is 1 in 100,000”. That swaps the two conditional probabilities. The chance of a **match, given innocence** is not the chance of **innocence, given a match**. This error is called the [[prosecutors-fallacy|prosecutor’s fallacy]].",
-      {ex:"Suppose 2,000,000 people could have committed the crime.\n\nInnocent people who would match by chance: about 2,000,000 ÷ 100,000 = 20\nSo, besides the real culprit, about 20 innocent people match.\n\nIf the match were the only evidence, the suspect would be one of about 21 people who match.", label:"Worked example: what a match means (invented figures)", mono:true},
+      {ex:"Suppose 2,000,000 people could have committed the crime.\n\nInnocent people who would match by chance: about 2,000,000 ÷ 100,000 = 20\nSo, besides the real culprit, about 20 innocent people match.\n\nIf the match were the only evidence, the suspect would be one of about 21 people who match.", label:"Example: what a match means (invented figures)", mono:true},
       "Other evidence (where the person was, witnesses, a reason to do it) changes the picture. That is the point: a match makes the group smaller, but it doesn’t settle the question alone. Real cases also have to consider lab errors and close relatives, which can make a misleading match more likely than the headline figure suggests.",
       {tip:"For any “1 in a million” claim, ask: out of how many people or events? If each of the world’s 8 billion people faced a one-in-a-million chance once a day, it would happen to about 8,000 people every day."}
     ]}
@@ -949,7 +949,7 @@ ICA.addUnit({
       "For d), 60 million has 7 zeros. In the E form the number in front is kept between 1 and 10, so 60 million is 6 × 10⁷: `6E+07`.",
       "A figure in millions or billions means little on its own. Three quick divisions help.",
       {list:["**Per person**: divide by the population.","**Per day or per year**: divide by the time period.","**As a share of a total**: divide by the whole budget, market or population."]},
-      {ex:"A country of 25 million people spends 500 million a year on a program.\nTotal government spending is 100 billion.\n\nPer person:   500,000,000 ÷ 25,000,000 = 20 a year\nPer day:      20 ÷ 365 ≈ 0.05 per person\nShare:        500,000,000 ÷ 100,000,000,000 = 0.005, so 0.5%\n\n“Half a billion” sounds huge. “20 each a year, half a percent of the budget” lets readers judge it.", label:"Worked example: a big number made human-sized (invented figures)", mono:true},
+      {ex:"A country of 25 million people spends 500 million a year on a program.\nTotal government spending is 100 billion.\n\nPer person:   500,000,000 ÷ 25,000,000 = 20 a year\nPer day:      20 ÷ 365 ≈ 0.05 per person\nShare:        500,000,000 ÷ 100,000,000,000 = 0.005, so 0.5%\n\n“Half a billion” sounds huge. “20 each a year, half a percent of the budget” lets readers judge it.", label:"Example: a big number made human-sized (invented figures)", mono:true},
       "One real anchor helps: the United Nations marked the world’s population passing **8 billion** on November 15, 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
       {tip:"Do a quick check on any big figure: does it mean something impossible per person? A claim that “each resident drinks 2,000 liters of water a day” fails at once."},
       {h:"Your turn 2"},
@@ -962,7 +962,7 @@ ICA.addUnit({
       "Money changes value. In most countries prices rise over time ([[inflation]]), so the same amount buys less. A **nominal** amount is the number of currency units at the time. A **real** amount has been adjusted for inflation, so that different years can be compared fairly ([[nominal-vs-real|nominal and real values]]).",
       "Statistics offices measure inflation with a [[price-index|price index]], such as a consumer price index (CPI). A price index tracks the cost of a typical basket of goods and services. For example, the US Bureau of Labor Statistics says the CPI is used to work out how much a dollar buys.",
       "To move an amount from year A into year B money: amount × index in year B ÷ index in year A.",
-      {ex:"An invented price index is 100 in 2015 and 135 in 2025: prices rose 35%.\nDana earned 30,000 in 2015 and 40,000 in 2025.\n\nNominal rise:          (40,000 − 30,000) ÷ 30,000 ≈ 0.333, so 33.3%\n2025 pay in 2015 money: 40,000 × 100 ÷ 135 ≈ 29,630\nReal change:           (29,630 − 30,000) ÷ 30,000 ≈ −0.012, so 1.2% less\n\nShortcut: divide the pay multiplier by the price multiplier.\n1.333 ÷ 1.35 ≈ 0.988, which is about 1.2% less.", label:"Worked example: a real pay cut (invented index)", mono:true},
+      {ex:"An invented price index is 100 in 2015 and 135 in 2025: prices rose 35%.\nDana earned 30,000 in 2015 and 40,000 in 2025.\n\nNominal rise:          (40,000 − 30,000) ÷ 30,000 ≈ 0.333, so 33.3%\n2025 pay in 2015 money: 40,000 × 100 ÷ 135 ≈ 29,630\nReal change:           (29,630 − 30,000) ÷ 30,000 ≈ −0.012, so 1.2% less\n\nShortcut: divide the pay multiplier by the price multiplier.\n1.333 ÷ 1.35 ≈ 0.988, which is about 1.2% less.", label:"Example: a real pay cut (invented index)", mono:true},
       "Dana’s pay rose by 10,000, but it buys about 1.2% less than in 2015. Looked at the other way, 30,000 in 2015 is worth 30,000 × 135 ÷ 100 = 40,500 in 2025 money.",
       {ex:"Amount in B2, from the year whose index is in C2.\nIndex for the target year in C3.\n\n=B2*C3/C2", label:"Convert money between years in a spreadsheet", mono:true},
       "This is why “record” figures often aren’t records in real terms: the highest-earning movie, the biggest budget, the most expensive house. With prices rising, nominal records are broken almost automatically.",
@@ -1027,10 +1027,10 @@ ICA.addUnit({
     {h:"Estimates come with a range", body:[
       {lead:"Many numbers in the news are **estimates**. They come from a sample (a smaller group that was asked or counted), not from everyone."},
       "Unemployment, jobs, inflation, crime surveys and opinion polls are usually estimates. A different sample would give a slightly different number, so a good estimate comes with a range. Polls call it the [[margin-of-error|margin of error]].",
-      {ex:"A poll finds 43% support, with a margin of error of ±3 points (“plus or minus 3”).\n\nLow end:   43 − 3 = 40%\nHigh end:  43 + 3 = 46%\nThe true support is probably somewhere from 40% to 46%.", label:"Worked example: from an estimate to a range", mono:true},
+      {ex:"A poll finds 43% support, with a margin of error of ±3 points (“plus or minus 3”).\n\nLow end:   43 − 3 = 40%\nHigh end:  43 + 3 = 46%\nThe true support is probably somewhere from 40% to 46%.", label:"Example: from an estimate to a range", mono:true},
       "Official statistics often give a [[confidence-interval|confidence interval]] instead. A **90% confidence interval** comes from a method that catches the true value in about 9 out of 10 uses. It doesn’t promise anything about one particular month.",
       "The US monthly jobs report is a well-documented example. It comes from a survey of more than 100,000 businesses and government agencies. In its technical notes, the US Bureau of Labor Statistics (BLS) has put the 90% confidence interval for the monthly change in jobs at more than 100,000 jobs either way. The exact figure is updated each year; this lesson uses a round **±120,000**.",
-      {ex:"Jobs rise by 50,000 in a month, with an interval of ±120,000.\n\nLow end:   50,000 − 120,000 = −70,000\nHigh end:  50,000 + 120,000 = 170,000\n\nThe range includes values below zero, so we can’t say with confidence that jobs rose at all.", label:"Worked example: a small rise in jobs", mono:true},
+      {ex:"Jobs rise by 50,000 in a month, with an interval of ±120,000.\n\nLow end:   50,000 − 120,000 = −70,000\nHigh end:  50,000 + 120,000 = 170,000\n\nThe range includes values below zero, so we can’t say with confidence that jobs rose at all.", label:"Example: a small rise in jobs", mono:true},
       {h:"Your turn 1"},
       "Work out each range, then compare with the answers on the next card.",
       {ex:"a) A poll gives 52% for a plan, with a margin of error of ±3 points. Can you be sure that more than half support it?\nb) Jobs rise by 150,000, with an interval of ±120,000. Can you be confident that jobs rose?", label:"Your turn 1", mono:true}

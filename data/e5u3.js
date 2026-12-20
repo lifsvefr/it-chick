@@ -32,7 +32,7 @@ ICA.addUnit({
       "A **syllable** is one beat of a word. Each syllable has one vowel sound. The word *table* has two syllables (*ta-ble*). The word *banana* has three (*ba-na-na*). Try saying *banana*. You probably said *ba-NA-na*, with the middle beat stronger.",
       "That stronger beat is called [[hew-word-stress|word stress]]. A stressed syllable is not only louder. It is also **longer**, usually **higher in pitch**, and its vowel is **clear and full**. The other syllables are shorter, quieter and often use a weak vowel. The most common weak vowel is the short, neutral sound /ə/, called **schwa**. It is the first and last sound of *banana*.",
       "In a dictionary, stress is shown with a small mark ˈ in front of the stressed syllable. The word *banana* is written /bəˈnænə/ in General American (GA). In Southern British (SSBE) it is /bəˈnɑːnə/. The vowels differ, but the stress is in the same place. Learners often forget it, but a dictionary mark is the fastest way to learn it.",
-      {ex:"banana\nGA /bəˈnænə/ · SSBE /bəˈnɑːnə/\nThree syllables: bə · ˈnæ · nə\nOnly the middle one is stressed. The first and last use schwa.", label:"Worked example", mono:true, listen:"e5u3-l1-a1"},
+      {ex:"banana\nGA /bəˈnænə/ · SSBE /bəˈnɑːnə/\nThree syllables: bə · ˈnæ · nə\nOnly the middle one is stressed. The first and last use schwa.", label:"Example", mono:true, listen:"e5u3-l1-a1"},
       "Every English word with two or more syllables has exactly one **primary stress**. Long words can also have a **secondary stress**, which is lighter. IPA marks it with ˌ. The word *photographic* has both: /ˌfoʊtəˈgræfɪk/ in GA. The main stress is on *graph*. The lighter stress is on *pho*.",
       {key:"Every English word with two or more syllables has one primary stress. Learn the word with its stress, like a spelling."},
       {h:"Compared with Japanese"},
@@ -63,7 +63,7 @@ ICA.addUnit({
       {lead:"Some suffixes pull the stress to the syllable just before them."},
       {table:[["Ending","Stress falls on…","Examples (GA)"],["-ic, -ical","the syllable before the ending","ˌphotoˈgraphic, poˈlitical"],["-ion, -ian","the syllable before the ending","ˌinforˈmation, ˌpoliˈtician"],["-ity","the syllable before the ending","ˌpersoˈnality, eˌlecˈtricity"],["-graphy, -logy","the syllable before the ending","phoˈtography, biˈology"],["-ee, -eer, -ese","the ending itself","ˌtrainˈee, ˌengiˈneer, ˌJapaˈnese"]]},
       "Here is the family that gave this lesson its diagram.",
-      {ex:"photograph   GA /ˈfoʊtəˌgræf/ · SSBE /ˈfəʊtəgrɑːf/\nphotography   GA /fəˈtɑgrəfi/ · SSBE /fəˈtɒgrəfi/\nphotographic   GA /ˌfoʊtəˈgræfɪk/ · SSBE /ˌfəʊtəˈgræfɪk/", label:"Worked example: one word family", mono:true, listen:"e5u3-l1-a4"},
+      {ex:"photograph   GA /ˈfoʊtəˌgræf/ · SSBE /ˈfəʊtəgrɑːf/\nphotography   GA /fəˈtɑgrəfi/ · SSBE /fəˈtɒgrəfi/\nphotographic   GA /ˌfoʊtəˈgræfɪk/ · SSBE /ˌfəʊtəˈgræfɪk/", label:"Example: one word family", mono:true, listen:"e5u3-l1-a4"},
       "Notice that in *photography* the first vowel changes from /oʊ/ to schwa. When the stress leaves a syllable, its vowel becomes weak. This is why a word like *photograph* and a word like *photography* sound so different, even though they share most of their letters.",
       {ex:"electric   GA /ɪˈlɛktrɪk/ · SSBE /ɪˈlektrɪk/\nelectricity   GA /ɪˌlɛkˈtrɪsəti/ · SSBE /ɪˌlekˈtrɪsəti/", label:"Another family", mono:true, listen:"e5u3-l1-a5"},
       {lead:"Other suffixes do not move the stress at all."},
@@ -157,7 +157,7 @@ ICA.addUnit({
       "Word stress is the stress inside one word (*banana*). **Sentence stress** is the stress of whole words inside a sentence. Speakers choose which words to stress, and the choice follows a simple idea: stress the words that carry the most meaning.",
       "English words fall into two groups. [[content-word|Content words]] carry the main meaning: nouns, main verbs, adjectives, adverbs, question words and negatives. [[function-word|Function words]] do the grammar work: articles, prepositions, pronouns, auxiliary verbs, conjunctions. They are small, common and usually short.",
       {table:[["Usually stressed (content)","Usually not stressed (function)"],["nouns: train, island, ticket","articles: a, an, the"],["main verbs: leave, want, finish","auxiliaries: can, is, have, will"],["adjectives, adverbs: late, quickly","prepositions: to, of, at, for"],["negatives, question words: no, never, where","pronouns, conjunctions: she, them, and, but"]]},
-      {ex:"The TRAIN LEAVES at SEVEN.\nHANA WANTS to BUY a TICKET.\nWhat TIME does the SHOP OPEN?", label:"Worked example: stressed words in capitals", listen:"e5u3-l2-a1"},
+      {ex:"The TRAIN LEAVES at SEVEN.\nHANA WANTS to BUY a TICKET.\nWhat TIME does the SHOP OPEN?", label:"Example: stressed words in capitals", listen:"e5u3-l2-a1"},
       "In the last line, *What time* works as one question phrase, and its stress falls on *time*. A question word on its own is stressed: *WHERE does she LIVE?*",
       "The stressed words are also the ones you would keep in a short text message: *TRAIN LEAVES SEVEN*. The function words are the ones you could drop and still be understood. That is a good test for where stress falls.",
       {key:"In normal speech, stress the content words and say the function words quickly and quietly. Every stressed word is a place where the listener should pay attention."},
@@ -543,7 +543,7 @@ ICA.addUnit({
       {ex:"Mei bought a CAMera.\nThe camera was exPENsive.", label:"New and given", listen:"e5u3-l5-a3"},
       "In the first sentence, *camera* is new, so it gets the nucleus. In the second, *camera* is given (it was just mentioned). The new information is *expensive*, so the nucleus moves there. A learner who stresses *camera* again may sound as if she is contrasting it with something else."
     ]},
-    {h:"A worked example: marking a short conversation", body:[
+    {h:"An example: marking a short conversation", body:[
       "Here is a short exchange. The nucleus is in capitals, and the arrows show the tune. Read it aloud, and check each choice against the rules above.",
       {ex:"A: Do you want some TEA ↗?\nB: Yes, PLEASE ↘.\nA: Would you like MILK ↗ or LEMon ↘?\nB: LEMon ↘, thanks.", label:"A short conversation", listen:"e5u3-l5-a5"},
       {list:[

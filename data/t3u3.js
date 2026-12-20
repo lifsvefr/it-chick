@@ -183,7 +183,7 @@ ICA.addUnit({
     {h:"Counting hidden spaces with LEN", body:[
       "Spaces at the end of a cell are invisible. **LEN** makes them visible as a number: `LEN(text)` counts the characters in a text, and spaces count too. `=LEN(\"Kerrow\")` gives 6, and `=LEN(\"Kerrow \")` gives 7.",
       "So compare the length before and after TRIM. If the numbers differ, the cell has extra spaces:",
-      {ex:"A2: ␣␣Port␣␣Ellis␣        (14 characters)\n=TRIM(A2)                →  Port Ellis\n=LEN(TRIM(A2))           →  10\n=LEN(A2)-LEN(TRIM(A2))   →  4 extra spaces", label:"Worked example: counting hidden spaces", mono:true},
+      {ex:"A2: ␣␣Port␣␣Ellis␣        (14 characters)\n=TRIM(A2)                →  Port Ellis\n=LEN(TRIM(A2))           →  10\n=LEN(A2)-LEN(TRIM(A2))   →  4 extra spaces", label:"Example: counting hidden spaces", mono:true},
       "Read the last formula from the inside out. `TRIM(A2)` cleans the text. `LEN(TRIM(A2))` counts the cleaned text: 10. `LEN(A2)` counts the original: 14. The minus sign gives the difference: 4 spaces that TRIM removes (2 at the start, 1 extra in the middle, 1 at the end).",
       {warn:"Phone keyboards often turn two spaces in a row into a period and a space. For this lesson, switch that off. **Gboard (most Android phones):** tap ⚙ on the keyboard, open **Text correction** and turn off **Double-space period**. **iPhone:** open **Settings → General → Keyboard** and turn off **“.” Shortcut**. **Samsung Keyboard:** look in the keyboard’s settings for a similar switch; the name varies. Switch it back on later if you like it. **iPhone, one more setting:** formulas need straight quotes (`\"`). If a formula with quotes shows an error in the Sheets or Excel app, the keyboard may have typed curly ones (“ ”). Turn off **Settings → General → Keyboard → Smart Punctuation**."},
       {h:"Your turn 1"},
@@ -227,7 +227,7 @@ ICA.addUnit({
     {h:"Line breaks inside a cell: CLEAN and SUBSTITUTE", body:[
       "A cell can also hold a **line break**, a hidden character that starts a new line inside the cell. People add one with a key combination while typing. It is [[kbd:Alt]] + [[kbd:Enter]] in Excel on Windows, [[kbd:Option]] + [[kbd:Return]] in Excel on a Mac (in some versions [[kbd:Control]] + [[kbd:Option]] + [[kbd:Return]]), and [[kbd:Ctrl]] + [[kbd:Enter]] in Google Sheets and LibreOffice Calc. Line breaks also arrive in data copied from forms and emails. A line break is character code 10, so `CHAR(10)` produces it in a formula.",
       "**CLEAN** removes non-printing characters, such as the line break. But it removes the line break without putting anything in its place. So `Port⏎Ellis` (⏎ marks the line break) becomes `PortEllis`, a new wrong spelling. To keep the words apart, swap the line break for a space instead:",
-      {ex:"A2: Port⏎Ellis\n=CLEAN(A2)                            →  PortEllis   (glued)\n=TRIM(SUBSTITUTE(A2, CHAR(10), \" \"))  →  Port Ellis  (kept apart)", label:"Worked example: removing a line break", mono:true},
+      {ex:"A2: Port⏎Ellis\n=CLEAN(A2)                            →  PortEllis   (glued)\n=TRIM(SUBSTITUTE(A2, CHAR(10), \" \"))  →  Port Ellis  (kept apart)", label:"Example: removing a line break", mono:true},
       {h:"Your turn 5"},
       "In two more empty cells of your practice sheet, such as J4 and J5, type `=CLEAN(\"Port\"&CHAR(10)&\"Ellis\")` and `=SUBSTITUTE(\"Port\"&CHAR(10)&\"Ellis\", CHAR(10), \" \")`. Expected: **PortEllis** in the first cell and **Port Ellis** in the second."
     ]},
@@ -300,7 +300,7 @@ ICA.addUnit({
     ]},
     {h:"Find and replace, carefully", body:[
       "**Find and replace** is the fastest way to change one spelling everywhere. On a computer, most apps open it with [[kbd:Ctrl]] + [[kbd:H]] (on a Mac, use the **Edit** menu). In the Google Sheets phone app it is in the **⋮** menu. It is also the easiest way to damage data, because it changes text **inside** other values too.",
-      {ex:"Goal: change the short form St to Street.\nReplace St → Street, Match case off:\nHigh St       →  High Street      (wanted)\nStella Road   →  Streetella Road  (damage!)\nWest Lane     →  WeStreet Lane    (damage!)", label:"Worked example: a replacement that goes too far", mono:true},
+      {ex:"Goal: change the short form St to Street.\nReplace St → Street, Match case off:\nHigh St       →  High Street      (wanted)\nStella Road   →  Streetella Road  (damage!)\nWest Lane     →  WeStreet Lane    (damage!)", label:"Example: a replacement that goes too far", mono:true},
       "Three settings make replacements safer:",
       {list:[
         "**Search only the column you mean.** Select it first. In Google Sheets, set Search to “Specific range”. In LibreOffice Calc, check “Current selection only”.",
@@ -401,10 +401,10 @@ ICA.addUnit({
     ]},
     {h:"Codes for missing values", body:[
       "Some datasets use a code instead of a blank when a value is unknown: `n/a`, `-`, `999` or `-1`. Text codes such as `n/a` are skipped by SUM and AVERAGE. Number codes are worse, because they are averaged as if they were real ({{missing-values}}).",
-      {ex:"Ages: 34, 41, 999, 28, 37   (999 means “not asked”)\nAVERAGE with 999:   (34+41+999+28+37) ÷ 5 = 227.8\nAVERAGE with blank: (34+41+28+37) ÷ 4     = 35\nAVERAGE skips a blank cell, so it divides by 4.", label:"Worked example: one code, a wrong average", mono:true},
+      {ex:"Ages: 34, 41, 999, 28, 37   (999 means “not asked”)\nAVERAGE with 999:   (34+41+999+28+37) ÷ 5 = 227.8\nAVERAGE with blank: (34+41+28+37) ÷ 4     = 35\nAVERAGE skips a blank cell, so it divides by 4.", label:"Example: one code, a wrong average", mono:true},
       "So decide what each code means, turn it into a true blank in your clean copy, and write the rule in your notes. Don’t turn it into 0: zero is a real value, and it would pull the average down instead.",
       {h:"Your turn 3"},
-      "On the same sheet, type the five ages from the worked example in G2 to G6, with `999` in G4. In G7 type `=AVERAGE(G2:G6)`. Expected: **227.8**. Now delete the 999, so G4 is empty. Expected: G7 changes to **35**."
+      "On the same sheet, type the five ages from the example in G2 to G6, with `999` in G4. In G7 type `=AVERAGE(G2:G6)`. Expected: **227.8**. Now delete the 999, so G4 is empty. Expected: G7 changes to **35**."
     ]},
     {h:"Check before and after", body:[
       "Every change to types and codes should leave a trace you can check. Before you start, write down the row count, the SUM of each number column and how many cells are blank. Afterwards, compare.",
@@ -674,7 +674,7 @@ ICA.addUnit({
     ]},
     {h:"Nearest neighbor: counting edits", body:[
       "**Nearest neighbor** methods compare values in pairs. They group values that are closer than a distance you set, called the **Radius**. The usual distance is the [[edit-distance|Levenshtein distance]]: the smallest number of single-letter changes that turn one text into the other. A change is inserting a letter, deleting a letter or replacing one letter with another.",
-      {ex:"port elis  →  port ellis     insert one l          = 1\nkerrwo     →  kerrow         replace w→o, o→w      = 2\nana silva  →  ana silvia     insert i              = 1\nnorth      →  south          replace n→s, r→u      = 2", label:"Worked example: Levenshtein distances", mono:true},
+      {ex:"port elis  →  port ellis     insert one l          = 1\nkerrwo     →  kerrow         replace w→o, o→w      = 2\nana silva  →  ana silvia     insert i              = 1\nnorth      →  south          replace n→s, r→u      = 2", label:"Example: Levenshtein distances", mono:true},
       "Look at the second line. Swapping two neighboring letters counts as **two** replacements in Levenshtein distance. And look at the third: `Ana Silva` and `Ana Silvia` are one edit apart, but they could easily be two different people. A small distance doesn’t mean the same meaning.",
       "OpenRefine starts with Radius 1.0 and **Block chars** 6. To save time, it only compares values that share a run of 6 characters. So a value shorter than that is never compared at all: `Kerow` (5 letters) is never compared with `Kerrow`. The manual suggests a block value of at least 3; smaller values make clustering much slower. A larger radius finds more clusters, and more wrong ones.",
       "One more distance, **PPM**, judges how alike two values are in a different way. The manual calls it very loose, best used as a “last resort”.",
@@ -888,7 +888,7 @@ ICA.addUnit({
     ]},
     {h:"Near matches: similarity scores", body:[
       "Many duplicates aren’t exact: `Fatima Haddad` and `Fatima Hadad`, or a town typed as `Kerow`. [[fuzzy-matching|Fuzzy matching]] gives each pair a **similarity score** and treats pairs above a chosen **threshold** as possible matches. The Levenshtein distance from Lesson 7 is one kind of score. Another common one goes from 0 (nothing alike) to 1 (the same):",
-      {ex:"Similarity = 2 × letters that line up ÷ total letters in both\n\nkerow vs kerrow\nletters that line up in order: k e r o w = 5\ntotal letters: 5 + 6 = 11\nsimilarity = 2 × 5 ÷ 11 = 10 ÷ 11 = 0.91", label:"Worked example: a similarity score", mono:true},
+      {ex:"Similarity = 2 × letters that line up ÷ total letters in both\n\nkerow vs kerrow\nletters that line up in order: k e r o w = 5\ntotal letters: 5 + 6 = 11\nsimilarity = 2 × 5 ÷ 11 = 10 ÷ 11 = 0.91", label:"Example: a similarity score", mono:true},
       {h:"Choosing a threshold"},
       "This is the score that Python’s `difflib` uses. Then you choose a threshold, such as 0.8: pairs scoring 0.8 or more are treated as possible matches. The threshold is a trade-off:",
       {list:["**Too low**, and you get **false matches**: different things treated as one. If an official list has both `Ashby Vale` and `Ashby Dale`, a typed `Ashby Vail` scores 0.9 against the first and 0.8 against the second. With a threshold of 0.8, both pass.","**Too high**, and real matches are **missed**, so one person is still counted twice."]},

@@ -207,7 +207,7 @@ ICA.addUnit({
     ]},
     {h:"A worked conversion", body:[
       "Here is a short paragraph in です・ます style, and the same paragraph converted. Read the endings.",
-      {ex:"です・ます体:\n[近年]{きんねん}、オンライン[授業]{じゅぎょう}を[行]{おこな}う大学が[増]{ふ}えています。オンライン授業には、[通学]{つうがく}の時間がかからないという[利点]{りてん}があります。しかし、学生[同士]{どうし}の[交流]{こうりゅう}が少なくなるという問題もあるでしょう。本レポートでは、この問題について考えます。\n\nである体:\n近年、オンライン授業を行う大学が増えている。オンライン授業には、通学の時間がかからないという利点がある。しかし、学生同士の交流が少なくなるという問題もあるであろう。本レポートでは、この問題について考える。", label:"Worked example"},
+      {ex:"です・ます体:\n[近年]{きんねん}、オンライン[授業]{じゅぎょう}を[行]{おこな}う大学が[増]{ふ}えています。オンライン授業には、[通学]{つうがく}の時間がかからないという[利点]{りてん}があります。しかし、学生[同士]{どうし}の[交流]{こうりゅう}が少なくなるという問題もあるでしょう。本レポートでは、この問題について考えます。\n\nである体:\n近年、オンライン授業を行う大学が増えている。オンライン授業には、通学の時間がかからないという利点がある。しかし、学生同士の交流が少なくなるという問題もあるであろう。本レポートでは、この問題について考える。", label:"Example"},
       "Each change follows the table: 増えています → 増えている (verb, ている), あります → ある (verb), あるでしょう → あるであろう (guess), 考えます → 考える (verb). Nothing else changed. Converting the style is only the first step; Lessons 3–5 make the words and endings more academic too.",
       {terms:["desu-masu-tai","dearu-tai","futsuu-tai"]}
     ]},
@@ -967,7 +967,7 @@ ICA.addUnit({
      builder:[
       "Two opposite mistakes:",
       {list:["**Over-claiming**: ✗すべての大学生が朝食をとっていないのである, from a survey of one group. Watch boosters such as 必ず, 絶対に, 間違いなく and 誰もが.","**Over-hedging**: ✗～可能性があるのではないかと考えられるかもしれない. Four softeners hide the claim; one well-chosen ending is enough."]},
-      "A worked example from one invented survey:",
+      "An example from one invented survey:",
       {ex:"Fact: 回答者の約7割が、朝食をとらない日があると答えた。\nInterpretation: この結果から、朝食をとらない習慣は、多くの学生にとって珍しくないといえる。\nPossibility: その背景には、深夜のアルバイトがある可能性がある。", label:"Matching endings to evidence"},
       "The same idea appears in English academic writing as hedges and boosters ({{hedging-and-boosting}}); in Japanese the work is concentrated at the sentence end.",
       "A practical routine: for each claim in your draft, ask “what exactly is my evidence?” If it is your own data, state it plainly. If it is your reasoning from the data, use ～といえる or ～と考えられる. If it is a possible explanation you didn’t test, use ～可能性がある, and consider saying how it could be tested."

@@ -80,7 +80,7 @@ ICA.addUnit({
         "**Wider and narrower words.** If 就職活動 (job hunting) finds too little, try 就職 or キャリア支援; if it finds too much, add a group such as 留学生.",
         "**English too.** Many Japanese papers have an English title and abstract, so English words can find them as well."
       ]},
-      {ex:"Topic: international students looking for jobs in Japan\n\nCore words:   留学生 / 外国人留学生\nTopic words:  就職 / 就職活動 / 就労 / キャリア支援\nFirst search: 留学生 就職\nThen:         外国人留学生 就職活動\n              留学生 キャリア支援", label:"Worked example: planning a CiNii Research search", mono:true},
+      {ex:"Topic: international students looking for jobs in Japan\n\nCore words:   留学生 / 外国人留学生\nTopic words:  就職 / 就職活動 / 就労 / キャリア支援\nFirst search: 留学生 就職\nThen:         外国人留学生 就職活動\n              留学生 キャリア支援", label:"Example: planning a CiNii Research search", mono:true},
       "In most Japanese databases a space between words means both words must appear (AND). How to write OR and NOT varies, so check each service’s search help."
     ]},
     {h:"What to read first", body:[
@@ -363,7 +363,7 @@ ICA.addUnit({
         "**Other researchers:** 山田（2018）によれば, ～と指摘されている."
       ]},
       "Keep 根拠 apart from **examples**. An example after たとえば illustrates a point, so the reader can picture it; a 根拠 gives a reason to believe it. Both are useful, but in a summary (lesson 5) you keep the 根拠 and usually drop the examples.",
-      {ex:"近年、大学の授業でオンライン教材の利用が広がっている。たしかに、オンライン教材には、時間や場所を選ばずに学習できるという利点がある。しかし、教材を配布するだけでは、学習の継続につながらない可能性がある。なぜなら、オンライン学習では、学習者が一人で計画を立てて進めなければならないからである。実際、B大学の調査では、オンライン講座の修了率は対面講座より低かった。したがって、オンライン教材を導入する際には、学習の進み具合を確認する仕組みも併せて整える必要がある。", label:"Worked example (an invented paragraph)"},
+      {ex:"近年、大学の授業でオンライン教材の利用が広がっている。たしかに、オンライン教材には、時間や場所を選ばずに学習できるという利点がある。しかし、教材を配布するだけでは、学習の継続につながらない可能性がある。なぜなら、オンライン学習では、学習者が一人で計画を立てて進めなければならないからである。実際、B大学の調査では、オンライン講座の修了率は対面講座より低かった。したがって、オンライン教材を導入する際には、学習の進み具合を確認する仕組みも併せて整える必要がある。", label:"Example (an invented paragraph)"},
       {table:[
         ["Sentence starts with","Job"],
         ["近年","Background"],
@@ -496,7 +496,7 @@ ICA.addUnit({
     ]},
     {h:"Long noun phrases: find the head first", body:[
       "In Japanese, everything that describes a noun comes **before** it. So in a long phrase, the main noun (the head) is at the **end**. Find it first, then read the description backwards from it.",
-      {ex:"地方の大学に進学した留学生が卒業後に直面する問題\n\nHead noun: 問題 (problems)\nWhich problems? → 卒業後に直面する (faced after graduating)\nFaced by whom? → 留学生 (international students)\nWhich students? → 地方の大学に進学した (who entered regional universities)\n\n“The problems that international students who entered regional universities face after graduating”", label:"Worked example", mono:true},
+      {ex:"地方の大学に進学した留学生が卒業後に直面する問題\n\nHead noun: 問題 (problems)\nWhich problems? → 卒業後に直面する (faced after graduating)\nFaced by whom? → 留学生 (international students)\nWhich students? → 地方の大学に進学した (who entered regional universities)\n\n“The problems that international students who entered regional universities face after graduating”", label:"Example", mono:true},
       "Titles add **compound particles** ([複合助詞]{ふくごうじょし}), which work like English prepositions ([[fukugou-joshi]]):",
       {table:[
         ["Particle","Meaning","Example"],
@@ -655,7 +655,7 @@ ICA.addUnit({
       ]},
       "The ～ている form is normal for reporting what a text says, because the text goes on saying it. In a report that summarizes a named source, name the author and year once at the start: 「田中（2021）は、～と述べている。」 After that, また and さらに are often enough. You don’t need the author’s name in every sentence. In a 要約 exercise, 筆者 means the author of the text you are summarizing. In a longer report, 筆者 can also mean you, the report’s writer (lesson 2). There, use the author’s name (田中は…) instead to avoid confusion. Likewise, don’t call the source 本稿: in your own writing 本稿 means your own report."
     ]},
-    {h:"A worked example", body:[
+    {h:"An example", body:[
       "Here is an invented source text of about 250 characters:",
       {ex:"近年、多くの大学図書館が、静かに本を読む場所から、学生が話し合いながら学ぶ場所へと変わりつつある。たとえば、可動式の机やホワイトボードを備えた「ラーニング・コモンズ」を設ける大学が増えている。こうした空間では、学生が互いに説明し合うことで理解が深まると期待されている。しかし、話し声が気になり、一人で集中したい学生が図書館を利用しにくくなったという声もある。つまり、一つの空間ですべての学び方に対応することは難しい。したがって、大学図書館は、話し合う場と静かに学ぶ場を明確に分けて設計する必要がある。", label:"Source text (invented)"},
       "And a summary of about 140 characters:",

@@ -73,7 +73,7 @@ ICA.addUnit({
         "**The ask again, with a deadline**, if the email is longer than a few lines.",
         "**A close and your name**, plus a [[signature|signature]]: a short block with how to reach you, which the app can add for you."
       ]},
-      {ex:"Subject: Garden schedule for November: can you take Nov 14?\n\nHi Sione,\n\nCould you take the watering shift on Saturday, November 14, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday, November 11.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Worked example: one ask, easy to answer"},
+      {ex:"Subject: Garden schedule for November: can you take Nov 14?\n\nHi Sione,\n\nCould you take the watering shift on Saturday, November 14, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday, November 11.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Example: one ask, easy to answer"},
       "Notice what makes it easy. The ask is in the subject and the first line. The context is two sentences. Saying no is easy, and there is a deadline.",
       "Keep your signature short: name, role or group, and one or two ways to reach you. Leave out big images and details you wouldn’t want forwarded to strangers, such as a home address.",
       {h:"Your turn 2"},
@@ -111,7 +111,7 @@ ICA.addUnit({
         "**Keep it short and kind.** Don’t blame (“You didn’t answer…”). Repeat the ask and, if needed, a new deadline.",
         "**After a second reminder, change the channel.** Phone, send a chat message, or ask someone else who can help."
       ]},
-      {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday, December 11? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Worked example: a follow-up in the same thread"},
+      {ex:"Subject: Re: Invoice 0147: is the delivery charge correct?\n\nHi Mei,\n\nJust checking whether you saw my email below. Could you confirm the delivery charge by Friday, December 11? Then I can pay the invoice on time.\n\nThanks,\nTomás", label:"Example: a follow-up in the same thread"},
       {h:"Your turn 3"},
       "In your notes or draft, write a follow-up to the heater email from Your turn 2. It is now the next Monday, and Mr. Okafor hasn’t replied. Keep it to three or four lines, and give a new deadline."
     ]},
@@ -382,7 +382,7 @@ ICA.addUnit({
       ]},
       "You can combine operators: `from:landlord has:attachment after:2026/01/01` finds every attachment your landlord sent this year.",
       "Other apps do the same job in other ways. **Outlook** has a **Filters** button next to the search box (From, Subject, dates, a **Has attachments** box). **Apple Mail** offers suggestions as you type, such as “From: Mei” or “Subject contains: invoice”. **Thunderbird** has a Quick Filter bar for the current folder. If you use one of these, try the same searches with its own buttons.",
-      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. It takes him about 20 seconds, and he needs no folders.", label:"Worked example: finding instead of filing"},
+      {ex:"Dmitri needs the receipt for a kettle that has broken. He bought it sometime between March and May this year.\nHe doesn’t remember the store, but he remembers the receipt was a PDF.\n\nHe searches: kettle filename:pdf after:2026/03/01 before:2026/06/01\n\nTwo results. The second is the receipt. It takes him about 20 seconds, and he needs no folders.", label:"Example: finding instead of filing"},
       {h:"Your turn 3"},
       "In your email app’s search box, run two searches and write down how many results each one gives:",
       {ol:[
@@ -760,7 +760,7 @@ ICA.addUnit({
         ["2. From UTC to the second place","Add the hours","Take the hours away"]
       ]},
       "A memory aid: places ahead of UTC have later clocks, so going **to** UTC moves the clock back.",
-      {ex:"Priya is in Mumbai (UTC+5:30). A webinar is at 09:00 in New York (UTC−5) on November 17.\n\nStep 1, New York to UTC: New York is 5 hours behind UTC, so add 5 hours.\n09:00 + 5 hours = 14:00 UTC.\n\nStep 2, UTC to Mumbai: Mumbai is 5½ hours ahead, so add 5 hours 30 minutes.\n14:00 + 5:30 = 19:30.\n\nThe webinar starts at 19:30 (7:30 pm) Priya’s time, the same evening.", label:"Worked example: converting through UTC"},
+      {ex:"Priya is in Mumbai (UTC+5:30). A webinar is at 09:00 in New York (UTC−5) on November 17.\n\nStep 1, New York to UTC: New York is 5 hours behind UTC, so add 5 hours.\n09:00 + 5 hours = 14:00 UTC.\n\nStep 2, UTC to Mumbai: Mumbai is 5½ hours ahead, so add 5 hours 30 minutes.\n14:00 + 5:30 = 19:30.\n\nThe webinar starts at 19:30 (7:30 pm) Priya’s time, the same evening.", label:"Example: converting through UTC"},
       "If you like formulas, the same two steps are: **UTC = local time − offset**, then **other local time = UTC + other offset**. With a minus offset, “− (−5)” means adding 5. The words in the table do the same job.",
       {h:"Your turn 1"},
       "Amara is in Lagos (UTC+1). She has a call at 15:00 her time. Her colleague Kenji is in Tokyo (UTC+9). Work out the time for Kenji, in two steps. Write both steps in your notes."
@@ -775,7 +775,7 @@ ICA.addUnit({
         "**If your answer is 24:00 or more**, take away 24. It is that time on the **next** day.",
         "**If your answer is below 00:00** (you had to take away more hours than you had), add 24. It is that time on the **day before**."
       ]},
-      {ex:"Tomás is in Los Angeles (UTC−8 in November). He wants to call Hana in Tokyo (UTC+9) at 20:00 on Tuesday, November 17, his time.\n\nStep 1, Los Angeles to UTC: 8 hours behind, so add 8.\n20:00 + 8 hours = 28:00. That is 24:00 or more, so take away 24: 04:00 UTC on Wednesday, November 18.\n\nStep 2, UTC to Tokyo: 9 hours ahead, so add 9.\n04:00 + 9 hours = 13:00 on Wednesday, November 18.\n\nFor Hana, the call is at 13:00 (1 pm) on Wednesday, the day after Tomás’s Tuesday evening.", label:"Worked example: a call on the next day"},
+      {ex:"Tomás is in Los Angeles (UTC−8 in November). He wants to call Hana in Tokyo (UTC+9) at 20:00 on Tuesday, November 17, his time.\n\nStep 1, Los Angeles to UTC: 8 hours behind, so add 8.\n20:00 + 8 hours = 28:00. That is 24:00 or more, so take away 24: 04:00 UTC on Wednesday, November 18.\n\nStep 2, UTC to Tokyo: 9 hours ahead, so add 9.\n04:00 + 9 hours = 13:00 on Wednesday, November 18.\n\nFor Hana, the call is at 13:00 (1 pm) on Wednesday, the day after Tomás’s Tuesday evening.", label:"Example: a call on the next day"},
       {h:"Your turn 2"},
       "Sione is in Auckland (UTC+13 in December). He sends a message at 08:00 on Tuesday, December 8, his time. What time and day is it for Lucía in London (UTC+0)? Write both steps."
     ]},
@@ -821,7 +821,7 @@ ICA.addUnit({
         "**Write the date in words** when the date might change: “Wednesday, November 18”.",
         "**Share the early and late slots.** If there’s no comfortable time for everyone, take turns."
       ]},
-      {ex:"Mei (Singapore, UTC+8), Tomás (Mexico City, UTC−6, no daylight saving) and Fatima (Berlin, UTC+1 in November) need a monthly call.\n\nTry 14:00 UTC: Tomás 08:00 · Fatima 15:00 · Mei 22:00.\nTry 13:00 UTC: Tomás 07:00 · Fatima 14:00 · Mei 21:00.\n\nNo slot is perfect. 13:00 UTC is early for Tomás and evening for Mei, but nobody has to join in the middle of the night. They choose it. In summer Berlin moves to UTC+2, so Fatima’s time becomes 15:00, while Tomás’s and Mei’s stay the same. After a few months, they ask Tomás and Mei whether the early and late times still work.", label:"Worked example: a fair time across three zones"},
+      {ex:"Mei (Singapore, UTC+8), Tomás (Mexico City, UTC−6, no daylight saving) and Fatima (Berlin, UTC+1 in November) need a monthly call.\n\nTry 14:00 UTC: Tomás 08:00 · Fatima 15:00 · Mei 22:00.\nTry 13:00 UTC: Tomás 07:00 · Fatima 14:00 · Mei 21:00.\n\nNo slot is perfect. 13:00 UTC is early for Tomás and evening for Mei, but nobody has to join in the middle of the night. They choose it. In summer Berlin moves to UTC+2, so Fatima’s time becomes 15:00, while Tomás’s and Mei’s stay the same. After a few months, they ask Tomás and Mei whether the early and late times still work.", label:"Example: a fair time across three zones"},
       {h:"Common misconceptions"},
       {list:[
         "**“UTC changes in summer.”** UTC never changes. Local clocks, such as the UK’s, move from UTC+0 to UTC+1.",
@@ -1175,7 +1175,7 @@ ICA.addUnit({
     {h:"Suggestions instead of overwriting", body:[
       "A **suggestion** is a proposed edit that appears in color, without replacing the text yet. Someone with edit access (often the author) then accepts it, so it becomes part of the text, or rejects it. Google Docs calls this [[suggesting-mode|Suggesting mode]]: anyone with comment or edit access can suggest. Word and LibreOffice Writer call it [[track-changes|Track Changes]], and so does Pages.",
       "Use suggestions whenever you change someone else’s text, especially wording that matters, such as a policy, a letter or a job ad. The author sees exactly what you propose and can accept it with one tap.",
-      {ex:"Hana shares the draft newsletter with Dmitri as a Commenter. Dmitri switches to Suggesting, rewrites one sentence and adds a comment: “Shorter? @hana”.\nHana gets a notification. She sees the change in color, accepts it, replies “Thanks!” and resolves the comment. Nothing was emailed, and the document history shows who did what.", label:"Worked example: suggest, accept, resolve"},
+      {ex:"Hana shares the draft newsletter with Dmitri as a Commenter. Dmitri switches to Suggesting, rewrites one sentence and adds a comment: “Shorter? @hana”.\nHana gets a notification. She sees the change in color, accepts it, replies “Thanks!” and resolves the comment. Nothing was emailed, and the document history shows who did what.", label:"Example: suggest, accept, resolve"},
       {h:"Your turn 1"},
       "Open your “Test: sharing” document from Lesson 8 (or any document of your own). Turn on suggestions: in the Google Docs app, tap **⋮** and turn on **Suggest changes**; in the Word app, open the **Review** tab (on a phone, tap the **✎** or **A** icon first to show the tabs) and turn on **Track Changes**. Change one word. Add a comment on that word: “Is this better?”. Then turn suggestions off, and accept your own change (tap the suggestion and choose **✓** or **Accept**). Resolve the comment."
     ]},
@@ -1208,7 +1208,7 @@ ICA.addUnit({
         ["Shared drives (Google) and team sites (Microsoft Teams, SharePoint)","Files belong to the organization or team, not one person, so they stay when someone leaves."]
       ]},
       "That last row is the safest home for group files. A [[shared-drive]] is storage that belongs to a team or organization, not one person.",
-      {ex:"A neighborhood group keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Worked example: when the owner leaves"},
+      {ex:"A neighborhood group keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Example: when the owner leaves"},
       "So for anything a group depends on, ask early: **whose account is this in, and what happens if they leave?** Work files belong in your organization’s shared spaces, not a personal account.",
       {h:"Your turn 3"},
       "List two or three files your household, team or group depends on. For each one, find the owner. In the Google Drive app, tap **⋮** next to the file → **Details** (on some versions **Details & activity**) and look for **Owner**. In OneDrive, a file is always stored in its owner’s account. If the file is in your own **Files** list, you own it. If someone shared it with you, tap **Shared** at the bottom of the OneDrive app. Each file there shows who shared it, and that is usually the owner. Names vary by version. If you can’t see a name, tap **⋯ → Details** or **Manage access** and look for the owner. Write a line for each: file, owner, what happens if they leave, and one safer step."
@@ -1332,7 +1332,7 @@ ICA.addUnit({
       "Messaging apps have a simpler version: **Reply**. In WhatsApp and Signal, touch and hold a message (or swipe it sideways) and choose **Reply**. Your answer then shows the message it answers.",
       "An [[mention|@mention]] (type @ and a name) notifies that person even if they don’t follow the group closely. Use it when you need **a specific person** to see or do something, and say what: “@Priya can you confirm the room by Thursday?”",
       "Most team tools also have mentions that notify many people at once. In Slack, **@channel** notifies everyone in the channel, and **@here** notifies only the members who are active right now. Teams has **@team** and **@channel**, and Google Chat has **@all**. Some other apps, such as Discord, use **@everyone**. These interrupt people, often on their phones. Save them for things that people need to know soon: “The hall is closed tomorrow, don’t come in.”",
-      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due Dec 1. Can you send me the policy number?", label:"Worked example: threads and a targeted mention", mono:true},
+      {ex:"Channel #food-bank\n\nAna: Saturday shift: we’re short of two people for 10:00–12:00. Can anyone cover? Reply in thread.\n   ↳ Kenji (in thread): I can do 10–12.\n   ↳ Hana (in thread): Me too.\n   ↳ Ana (in thread): Thanks both, you’re on the schedule. ✅\n\nTomás: @Mei the van insurance renewal is due Dec 1. Can you send me the policy number?", label:"Example: threads and a targeted mention", mono:true},
       "Notice the ✅. An [[emoji-reaction]] is a small picture added to someone’s message, such as 👍 or ✅. It says “seen” or “agreed” without adding another message for everyone to read.",
       {h:"Your turn 2"},
       "Use a real group: your team’s chat tool, or a family or friends group in WhatsApp, Signal or another messaging app. Find a recent message that needs an answer from one person. Reply to **that message** (thread or Reply), and @mention one person with a clear ask and a day. If the group wouldn’t welcome it, write the message in your notes instead."

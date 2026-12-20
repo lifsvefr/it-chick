@@ -69,7 +69,7 @@ ICA.addUnit({
       {list:["Before: “Small checks save big problems. Last spring…”","After: “…and that’s why I always check the date twice now.”"]},
       {key:"If you can’t say the point in one sentence, the story isn’t ready yet."}
     ]},
-    {h:"Worked example: Ana’s point, two ways", body:[
+    {h:"Example: Ana’s point, two ways", body:[
       "Ana works in a city library. She wants her manager to add a “Help” sign at the self-checkout machines. Here is her first version.",
       {ex:"“Users find the machines confusing. The screens have too many steps. Many people give up and wait in line. Older users struggle the most. A sign would help.”", label:"Version 1: a list of claims"},
       "Every sentence may be true, but nothing happens in it. Here is her second version.",
@@ -202,7 +202,7 @@ ICA.addUnit({
       {list:["A feeling: “I was shaking.”","A thought at the time: “I thought, that’s it, I’ve lost the job.”","What could have happened: “If the bus had been on time, I’d have missed her.”","Someone else’s reaction: “My boss just stared at me.”"]},
       "Without evaluation, a story is only a list of events. With it, listeners know how to feel and why you are telling it."
     ]},
-    {h:"Worked example: Kwame’s train", body:[
+    {h:"Example: Kwame’s train", body:[
       "Kwame tells a story at a team lunch. Here it is with the six parts marked.",
       {ex:"[Abstract] “Did I ever tell you about the time I ended up in the wrong country?\n[Orientation] It was my first work trip. I was in Brussels, with a meeting in Antwerp at ten.\n[Complicating action] I got on a train at eight and sat down. I was so tired that I fell asleep. I woke up to an announcement: ‘Next stop, Rotterdam.’\n[Evaluation] I remember thinking: my first meeting, and I’m in the Netherlands.\n[Resolution] I called the client from the platform. She laughed and moved the meeting to the afternoon.\n[Coda] Since then, I set an alarm on every train, even for twenty minutes.”", label:"Kwame’s story, with its parts"},
       "The most reportable event is the announcement. The orientation is two sentences. The evaluation is one thought, and it makes the moment funny and real. The coda brings the story back to today."
@@ -334,7 +334,7 @@ ICA.addUnit({
       {list:["**Specific:** a name, a number, a color, a brand of shoe, the exact words on a sign.","**Sensory:** something listeners can see, hear, smell, touch or taste. This is a [[sensory-detail|sensory detail]].","**Surprising or typical of the person:** the coin jar, not “he helped people”.","**Useful later:** a detail that matters at the turning point."]},
       {tip:"Ask yourself: “What would a camera have recorded?” A camera records the coin jar. It can’t record “generous”."}
     ]},
-    {h:"Worked example: the two beds", body:[
+    {h:"Example: the two beds", body:[
       "Rose tells a story he heard from a man named Jack, a long-time member of Alcoholics Anonymous. Here is a short summary.",
       {ex:"Jack visited his friend Tom again and again in a tiny one-room apartment with two beds, trying to help him stop drinking. Tom never listened, and Jack finally gave up.\n\nYears later, a stranger came up to Jack at a meeting and said, “My name is Bruce, and you’re the reason I’m alive.” Bruce had slept in the other bed. He had heard every word that Jack said to Tom.", label:"Jack’s story, summarized from Rose (Chapter 11)"},
       "Rose points out that the detail of the room with two beds is what makes the ending work. It seems like background at first. At the turning point, listeners remember it, and the surprise makes sense.",
@@ -377,7 +377,7 @@ ICA.addUnit({
       {list:["**Shorter sentences:** “I opened the door. The room was empty. Her bag was gone.”","**A pause just before the turn:** an [[emphatic-pause]] of a second or two lets listeners lean in.","**Slower pace and a lower voice** on the key line. Unit 3 covered this as [[vocal-variety]]."]},
       "Some English speakers also switch to the present tense at the exciting moment: “So I’m standing at the gate, and the doors close.” This is called the [[historical-present|historical present]]. It is common in casual stories. You can use it or not; just don’t switch back and forth in every sentence."
     ]},
-    {h:"Worked example: one moment, two speeds", body:[
+    {h:"Example: one moment, two speeds", body:[
       "Here is the turning point of a story about a job interview on video, told two ways.",
       {ex:"“And then the power went out in the middle of my answer, but I called back on my phone and it was fine.”", label:"Version 1: rushed"},
       {ex:"“I was halfway through my best answer. The one I’d practiced all week. And then… the screen went black. The fan stopped. Silence. [pause] I grabbed my phone, called the number in the email, and said, ‘Hi, it’s Hana. My power just went out. Can I finish my answer?’ The interviewer laughed and said, ‘Go ahead.’”", label:"Version 2: slowed down"},
@@ -495,7 +495,7 @@ ICA.addUnit({
       "Some light techniques that need no wordplay:",
       {list:["**Observation:** “Raise your hand if your phone has told you today that your storage is full.”","**The twist in a list of three:** two normal items, then a surprise. Unit 10 called this a [[tricolon]].","**A [[callback-humor|callback]]:** a short return to something funny that happened earlier in the event."]}
     ]},
-    {h:"Worked example: the expense training", body:[
+    {h:"Example: the expense training", body:[
       "Olga is opening a short training on a new expense system for her colleagues. Here is her first opening line.",
       {ex:"“I know what you’re thinking: accountants are boring people who love forms. Well, today you’ll all become one!”", label:"Version 1: a joke at a group’s expense"},
       "It aims at a job and its people, some of whom are in the room. It is a stereotype, and the “harmless” part is missing for them. Here is her second version.",
@@ -647,7 +647,7 @@ ICA.addUnit({
       "Many questions fit more than one. That is fine. Choose quickly and commit. A clear shape matters more than the perfect choice.",
       {tip:"If you can’t decide in two seconds, use PREP. It works for almost anything."}
     ]},
-    {h:"Worked example: one question, three answers", body:[
+    {h:"Example: one question, three answers", body:[
       "Kaveh is asked at a staff meeting: “What do you think about the four-day week trial?” Here are three short answers.",
       {ex:"“I’d keep it. Fridays off mean people come back rested. In my team, sick days went down in the trial. So yes, let’s keep it.”", label:"PREP"},
       {ex:"“Before the trial, we were always behind by Thursday. Now, with longer days, we finish most tasks by Wednesday. Next, I’d like to see whether that holds in our busy season.”", label:"Past, present, future"},
@@ -779,7 +779,7 @@ ICA.addUnit({
       {ol:["**Who you are to them:** one line. “I’ve worked next to Teresa for six years.”","**One story or detail** that shows who they are. One is enough.","**The wish:** what you hope for them. “May the new city be as lucky to have you as we were.”","**The invitation:** “Please join me in raising a glass to Teresa.” Then look at the person and raise your glass."]},
       "Look at the person you are toasting for much of the time, not only at the audience. *Exploring Public Speaking* also advises keeping the toast public: no inside jokes that only two people understand."
     ]},
-    {h:"Worked example: Nadia’s farewell toast", body:[
+    {h:"Example: Nadia’s farewell toast", body:[
       "Teresa is leaving the company to move to another city. At her farewell lunch, her colleague Nadia gives a toast.",
       {ex:"“For those who don’t know me, I’m Nadia, and I’ve sat next to Teresa for six years. In that time, she has fixed my spreadsheets, my printer and, once, my bike. On my first day, I was lost and scared, and she put a sticky note on my screen: ‘Ask me anything. Twice if you need to.’ I still have it. Teresa, we’ll miss you, and your new team is very lucky. Please join me in raising a glass: to Teresa!”", label:"Nadia’s toast (about 40 seconds)"},
       "It has all four steps. The list of three (spreadsheets, printer, bike) adds a light moment. The sticky note is the one specific detail, with its exact words. The toast is about Teresa, not about Nadia."
@@ -823,7 +823,7 @@ ICA.addUnit({
       "A [[tribute-speech|tribute]] honors a person: at a retirement, a birthday or an anniversary. A [[eulogy]] is a tribute at a funeral or memorial. Rose’s advice from lesson 3 matters most here: tell stories, not a list of adjectives.",
       {list:["**Collect stories.** Ask family, friends and colleagues for one memory each. Choose two or three that show different sides of the person.","**Speak for the group.** “Many of us here remember…”","**A lighter moment can help.** *Exploring Public Speaking* suggests looking for at least one lighter point in a eulogy, if it fits the family and the custom.","**Check the customs.** Length, religious parts and who speaks differ between families and faiths. Ask the family or the organizer.","**Have a written copy.** If emotion makes you stop, pause, breathe, and continue. Some people ask a friend to stand ready to read the rest."]}
     ]},
-    {h:"Worked example: a retirement tribute", body:[
+    {h:"Example: a retirement tribute", body:[
       "Ms. Ferreira, a teacher, speaks at the retirement of Mr. Haddad, who looked after the school building for 31 years.",
       {ex:"“Mr. Haddad has looked after this school for 31 years. We could say he was reliable and kind. Instead, let me tell you about one February morning, when the heating broke and it was minus ten outside. By the time we arrived, every classroom had a heater, borrowed from his neighbors. He had knocked on doors from five in the morning. The children called it ‘Haddad weather’ for years. Mr. Haddad, thank you for keeping us warm, in every sense. We wish you a long, warm retirement.”", label:"Ms. Ferreira’s tribute (about 40 seconds)"},
       "One story does the work of three adjectives. The phrase “Haddad weather” is a detail people will remember. The ending ties the story to the wish."
@@ -943,7 +943,7 @@ ICA.addUnit({
       "*Exploring Public Speaking* puts it in capital letters: “YOU NEVER LOOK AS NERVOUS AS YOU FEEL.” Rose adds that in a class of 25 speakers, many think they are the most nervous one, which shows that they can’t see how nervous the others are.",
       "Psychologists call the general habit of overestimating how much others notice about us the [[spotlight-effect|spotlight effect]]. Lesson 8 shows a study that used a closely related idea, the illusion of transparency, to help speakers."
     ]},
-    {h:"Worked example: Priya’s plan for her body", body:[
+    {h:"Example: Priya’s plan for her body", body:[
       "Priya, a lab technician, will present her team’s results to the whole department. She knows her usual symptoms, so she plans for each one.",
       {table:[["Priya’s symptom","Her plan"],["Racing heart","Expect it and don’t fight it; nobody can see it. Slow breaths, with a long breath out, while she waits to speak"],["Dry mouth","A bottle of water within reach; a sip before she starts"],["Shaky hands","Notes on the table or a stand, not held in her hands"],["Upset stomach","A light meal two hours before"],["Fast breathing","The same slow breaths, so the breath out is longer than the breath in"],["Too much energy","A short walk around the building twenty minutes before"]]},
       "Rose gives the same kind of advice: know your own symptoms, then prepare for them. Priya can’t stop the stress response, but she can make it less of a problem."
@@ -1110,7 +1110,7 @@ ICA.addUnit({
       "You may have heard that standing in a wide “power pose” for two minutes changes your hormones. Unit 3 covered this: a later and larger study didn’t find the hormone effect, and researchers still disagree about smaller effects on how people feel.",
       "Standing tall and steady is good speaking posture. Just don’t count on a pose to do the work of practice. See [[power-posing]] in Unit 3."
     ]},
-    {h:"Worked example: Kenji’s plan", body:[
+    {h:"Example: Kenji’s plan", body:[
       "Kenji, a nurse, has to present a new safety checklist at a staff meeting in three weeks. He avoided talks for years. He builds a plan from this lesson.",
       {table:[["When","What Kenji does"],["Weeks 1 to 3","Climbs a ladder: records himself, then asks questions in meetings, then gives a one-minute update to three colleagues"],["Every day","Two minutes of cyclic sighing"],["When the fear thought comes","Checks it: “I don’t need to be perfect. I need the checklist to be clear.”"],["Just before the talk","Breathes slowly and says, “I’m excited. They can’t see most of this.”"]]},
       "Kenji still feels nervous on the day. But he has faced smaller versions many times, and he knows what to do with the energy."
@@ -1274,7 +1274,7 @@ ICA.addUnit({
       {list:["Stop in the middle for three seconds, then continue (lesson 10 shows how).","Ask your listener to interrupt you with a question.","Turn off your slides and give the talk without them."]},
       "If you have practiced a problem, it feels much smaller when it happens for real."
     ]},
-    {h:"Worked example: Lucía’s two plans", body:[
+    {h:"Example: Lucía’s two plans", body:[
       "Lucía has a three-minute presentation at work on Friday. Here is her old habit, and her new plan.",
       {ex:"Thursday at 11 p.m.: reads the full script silently five times in bed.", label:"Lucía’s old habit"},
       {ex:"Tuesday: says the talk out loud from her outline, standing, with a timer (3:40, too long). Cuts one example.\nWednesday: says it from five keywords. Practices the move from the second to the third point four times. Learns the first and last two sentences by heart.\nThursday: full run for two roommates, standing, in her work shoes. One roommate interrupts with a question. Records it and checks three things.\nFriday morning: says the opening and closing once on the way to work.", label:"Lucía’s new plan"},
@@ -1413,7 +1413,7 @@ ICA.addUnit({
       {list:["**Describe it:** “the… the machine that checks your bags at the airport.”","**Use a simpler word:** “a big meeting” instead of “a symposium.”","**Give an example:** “things like apples and pears.”","**Ask:** “What’s the word? The one for…” Listeners often help, and that is fine."]},
       "Speakers in a second language do this all the time. It is a skill, not a failure. The goal is to be understood, not to find the perfect word."
     ]},
-    {h:"Worked example: Ji-woo’s update", body:[
+    {h:"Example: Ji-woo’s update", body:[
       "Ji-woo gives a two-minute update at a parents’ meeting at her son’s school. Halfway through, her mind goes blank.",
       {ex:"“…so the bake sale raised $620, which is great. And the next thing is… [pause, breathes] So, the bake sale raised $620. [pause] Let me sum up where we are: we have the money, and we have the date. [looks at her card] Right, the third thing: we need volunteers. We need six people for the afternoon of the trip. Does anyone have a free Friday afternoon?”", label:"Ji-woo’s update, with a blank"},
       "She uses four moves: a pause and a breath, a repeat, a backtrack summary and a calm look at her notes. She ends with a question to the audience. She doesn’t apologize once. Most people in the room probably didn’t notice."
