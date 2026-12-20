@@ -26,9 +26,9 @@ ICA.addUnit({
    learn:[
     {h:"The census that took eight years", body:[
       {lead:"In 1880, the United States counted its people. Then the slow part began."},
-      "Clerks in Washington sorted and added up the answers by hand. According to the US Census Bureau, the work took about eight years. By the time the last results were ready, they were already out of date, and the next census was close.",
-      "A young engineer named Herman Hollerith had worked on that census. He had an idea. Each person’s answers could be punched as holes in set places on a card. An electric machine could then read the holes and count them.",
-      "The Census Office used Hollerith’s machines for the 1890 census. According to the Census Bureau, they saved years of work and millions of dollars.",
+      "Clerks in Washington sorted and added up the answers by hand. The work took about eight years. By the time the last results were ready, they were already out of date, and the next census was close.",
+      "A young engineer named Herman Hollerith had an idea. Each person’s answers could be punched as holes in set places on a card. An electric machine could then read the holes and count them.",
+      "The Census Office used Hollerith’s machines for the 1890 census. Processing took six years instead of eight.",
       "Hollerith’s company later became part of IBM. So one root of modern computing is a very old question: how many people are there?",
       "The question is still hard today: how do you count everyone, quickly and fairly? This lesson shows how countries do it, and who is still missed."
     ]},
@@ -75,7 +75,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Census data and the questions in this lesson reach you in several ways.",
-      {table:[["Where","Who runs it","What it does"],["**Online census forms**","National statistics offices","In the 2020 US census, every household could answer online for the first time, according to the Census Bureau. Many other countries now offer online forms too."],["**Population clocks**","For example, the US Census Bureau’s Population Clock","Shows a running figure for the US and world population. It is an estimate built with the component method, not a live count of people."],["**Maps and apps**","Companies and public agencies","When a map app or website gives a town’s population, the figure usually comes from a census or an estimate based on one."]]},
+      {table:[["Where","Who runs it","What it does"],["**Online census forms**","National statistics offices","In the 2020 US census, every household could answer online for the first time, according to the Census Bureau. Many other countries now offer online forms too."],["**Population clocks**","For example, the US Census Bureau’s Population Clock","Shows a running figure for the US population. It is an estimate built with the component method, not a live count of people."],["**Maps and apps**","Companies and public agencies","When a map app or website gives a town’s population, the figure usually comes from a census or an estimate based on one."]]},
       "Whenever you see a population figure, ask the questions from this lesson: who counted, when, how, and who might be missing?"
     ]},
     {h:"Common misconceptions", body:[
@@ -127,10 +127,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A baby in Sarajevo", body:[
-      {lead:"On October 12, 1999, UN Secretary-General Kofi Annan visited a hospital in Sarajevo, the capital of Bosnia and Herzegovina."},
-      "The UN had chosen that day to mark the moment when the world’s population reached six billion.",
-      "In the hospital, Annan held a newborn boy, Adnan Mević. The UN named him, as a symbol, the world’s six billionth person. Photographs of the moment were printed around the world.",
-      "Sarajevo had been through a long siege during the war of the 1990s, which had ended only a few years before.",
+      {lead:"On October 12, 1999, UN Secretary-General Kofi Annan welcomed a newborn baby in Sarajevo, the capital of Bosnia and Herzegovina."},
+      "The UN had chosen that day as the approximate day when the world’s population reached six billion.",
+      "The baby was a boy, Adnan Mević. The UN named him, as a symbol, the world’s six billionth person. Later research suggests that the real day was nearer June 1999.",
+      
       "But nobody could know which baby was really number six billion. Hundreds of thousands of babies are born around the world every day, and the world total is itself an estimate.",
       "This lesson looks at how the world grew from one billion people to eight billion, and where it may go next."
     ]},
@@ -176,7 +176,7 @@ ICA.addUnit({
       {warn:"Be careful with headlines such as “The world will have 10.3 billion people.” The careful version is: “The UN’s medium scenario projects about 10.3 billion at the peak, in the mid-2080s.”"}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**Population counters on websites**","Many websites show a world population number that rises every second. It is a model based on estimated births and deaths per second, not a live count."],["**The UN’s data portal**","The UN Population Division’s online data portal shows WPP 2024 figures and charts for every country, free, from 1950 to 2100."],["**Our World in Data**","This free website, based at the University of Oxford, draws charts from UN figures. Each chart names its source, so you can check it."],["**News headlines**","Stories about “record” or “peak” population often quote one UN scenario. Look for the year of the data and the word “projected”."]]}
+      {table:[["Where","What to know"],["**Population counters on websites**","Many websites show a world population number that rises every second. It is a model based on estimated births and deaths per second, not a live count."],["**The UN’s data portal**","The UN Population Division’s online data portal shows WPP 2024 figures and charts for every country, free, from 1950 to 2100."],["**Our World in Data**","This free website, run by a research team at the University of Oxford, publishes charts on population and many other topics."],["**News headlines**","Stories about “record” or “peak” population often quote one UN scenario. Look for the year of the data and the word “projected”."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["World population is growing faster than ever.","The number added each year is still large, but the growth rate peaked in the late 1960s and has fallen to below 1% a year."],["If fertility falls to 2.1, growth stops at once.","Momentum keeps a young population growing for decades."],["UN projections are predictions.","They are “if” statements based on stated assumptions, shown with ranges of uncertainty."],["Most of the world’s countries are still growing fast.","More than half of countries have fertility below replacement level, and 63 had already peaked by 2024."]]}
@@ -235,7 +235,7 @@ ICA.addUnit({
       {lead:"In the late 1980s, about 33,000 people lived in a single city block in Hong Kong."},
       "The place was called Kowloon Walled City. It covered about 2.6 hectares, the area of fewer than four soccer fields.",
       "Its buildings, up to 14 stories high, stood so close together that many of the lanes inside never saw daylight. Families, small factories, shops and dentists shared the same narrow corridors.",
-      "For decades, few building rules were enforced there. In 1993 and 1994 the Hong Kong government moved the residents out and knocked the buildings down. Today the site is a public park.",
+      "For decades, few building rules were enforced there. In 1987 the governments of Britain and China decided to clear it. The Hong Kong government paid the residents to leave, and demolition crews knocked the buildings down in 1993 and 1994. Today the site is a public park.",
       "Using the figures above, the Walled City had more than 1.2 million people per km². This lesson shows how such numbers are worked out, and why one density figure never tells the whole story."
     ]},
     {h:"Density: people per unit of area", body:[
@@ -251,8 +251,8 @@ ICA.addUnit({
       {ex:"Country B (above) has 12 million people and 30,000 km² of arable land. 3.6 million of its people are farmers.\nPhysiological density = 12,000,000 ÷ 30,000 = **400 people per km² of farmland**.\nAgricultural density = 3,600,000 ÷ 30,000 = **120 farmers per km² of farmland**.\nA high physiological density means each field must feed many people, or food must be imported. A high agricultural density often means small farms and less use of machines.", label:"Example: two more densities"},
       "Egypt is a real case of this pattern. Most of the country is desert, and most Egyptians live in the narrow Nile Valley and the Nile Delta. Its arithmetic density looks moderate, but its physiological density is very high.",
       {h:"Egypt in numbers"},
-      "According to the CIA World Factbook, Egypt’s people are clustered along one river:",
-      {table:[["Measure","Egypt (CIA World Factbook)"],["Where people live","About 95% of the population within about 20 km of the Nile and its delta"],["Arable land","Under 3% of the land area"],["Rest of the country","Mostly desert, with a few oases"]]},
+      "Egypt’s people are clustered along one river:",
+      {table:[["Measure","Egypt"],["Where people live","About 99% of the population in the Nile Valley and the delta, about 5% of the country’s area"],["Farmed and settled land","About 3.5% of the land area"],["Rest of the country","Mostly desert, with a few oases"]]},
       "So the people of Egypt depend on a narrow green strip, while most of the map is almost empty. That is why physiological density tells Egypt’s story better than arithmetic density.",
       "The idea of **[[carrying-capacity|carrying capacity]]** goes one step further. It asks how many people a piece of land can support. The answer is not fixed: it changes with technology, trade and how people use resources. Lesson 8 returns to this debate."
     ]},
@@ -279,7 +279,7 @@ ICA.addUnit({
       {warn:"When you read “the world’s most crowded country”, ask: crowded by which measure, and at what scale? A small city-state, such as Monaco or Singapore, will top any list of arithmetic density, but that compares a city with whole countries."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What it shows"],["**Gridded population maps**","Free maps such as the European Commission’s Global Human Settlement Layer (GHSL) and WorldPop, from the University of Southampton, estimate the people in each small square of land."],["**Satellite view in map apps**","Zoom out over any country and you can see clusters of rooftops along coasts, rivers and roads, and empty land between them."],["**Night-light images**","NASA’s free “Black Marble” images show Earth’s lights at night. Bright clusters often match dense populations, but lights also show wealth and electricity, not only people."]]},
+      {table:[["Where","What it shows"],["**Gridded population maps**","Free maps, such as those of the WorldPop project, estimate the people in each small square of land."],["**Satellite view in map apps**","Zoom out over any country and you can see clusters of rooftops along coasts, rivers and roads, and empty land between them."],["**Night-light images**","Satellite images of Earth at night show its lights. Bright clusters often match dense populations, but lights also show wealth and electricity, not only people."]]},
       "When an app or article calls a place “crowded” or “empty”, ask which measure it uses, and at what scale."
     ]},
     {h:"Common misconceptions", body:[
@@ -331,9 +331,8 @@ ICA.addUnit({
    learn:[
     {h:"A shopkeeper reads the death lists", body:[
       {lead:"In 1662, a London shopkeeper named John Graunt published a small book about births and deaths."},
-      "Every week, the parishes of London printed lists called the Bills of Mortality. They counted burials, with a cause for each death, and christenings (baptisms) of babies. Most people read them only to see whether the plague was coming back.",
-      "Graunt did something new. He collected many years of these lists and looked for patterns in the numbers. He found that:",
-      {list:["more boys were born than girls, about 14 boys for every 13 girls;","a large share of children died before the age of six;","in most years, London had more burials than christenings, yet the city kept growing. The only explanation was that people were moving in from the countryside."]},
+      "Every week, the parishes of London printed lists called the Bills of Mortality. They counted burials, with a cause for each death, and christenings (baptisms) of babies.",
+      "Graunt did something new. He collected many years of these lists and looked for patterns in the numbers. From them he estimated the size of London’s population, birth and death rates for males and females, and the spread of some diseases.",
       "Graunt’s book, *Natural and Political Observations upon the Bills of Mortality*, is often called the beginning of demography. Births, deaths and people moving in and out are also the four flows in this lesson."
     ]},
     {h:"Four flows change every population", body:[
@@ -366,7 +365,7 @@ ICA.addUnit({
       "The **[[population-growth-rate|population growth rate]]** includes migration too. It is the total change in a year divided by the population at the start, times 100.",
       {ex:"**Australia, year to June 30, 2026** (Australian Bureau of Statistics).\nNatural increase: 102,800.\nNet overseas migration: 286,400.\nTotal growth: 102,800 + 286,400 = 389,200.\nPeople at the end of the year: 27,990,860. So at the start: 27,990,860 − 389,200 = 27,601,660.\nGrowth rate: 389,200 ÷ 27,601,660 × 100 ≈ **1.4%**.\nShare of growth from migration: 286,400 ÷ 389,200 ≈ **74%**.", label:"Example: growth with migration"},
       "In some countries, migration is the main source of growth, as in Australia. In others, emigration cancels part of natural increase. WPP 2024 notes that in some countries emigration adds to population decline, while in others immigration slows it.",
-      "Graunt’s London (see the opening) was an early example. It had natural decrease, but migration from the countryside made it grow.",
+      "Graunt (see the opening) was one of the first to work out rates like these from counts of births and deaths.",
       {tip:"For the whole world, net migration is zero: every emigrant is someone else’s immigrant. So world population changes only through births and deaths."}
     ]},
     {h:"Doubling time and the rule of 70", body:[
@@ -377,7 +376,7 @@ ICA.addUnit({
       "The rule is an **approximation**. It works well for the small rates that populations usually have, and it becomes a little less accurate as rates get larger. It also assumes the rate stays the same, which real populations rarely do. Treat a doubling time as “what would happen if”, not as a forecast."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**Rates in the news**","Reports give deaths, illnesses or crimes “per 100,000 people”. This is the same idea as a crude rate per 1,000: it lets you compare places of different sizes."],["**Excess deaths**","During the COVID-19 pandemic, many statistics offices and websites such as Our World in Data published “excess deaths”: deaths above the number expected in a normal year."],["**World Bank Open Data**","A free website with birth rates, death rates, infant mortality and growth rates for almost every country."]]},
+      {table:[["Where","What to know"],["**Rates in the news**","Reports give deaths, illnesses or crimes “per 100,000 people”. This is the same idea as a crude rate per 1,000: it lets you compare places of different sizes."],["**Excess deaths**","During the COVID-19 pandemic, many statistics offices and websites such as Our World in Data published “excess deaths”: deaths above the number expected in a normal year."],["**International data websites**","Free websites of international organizations give birth rates, death rates, infant mortality and growth rates for almost every country."]]},
       "When you see a rate, check what it is “per”, and whether the population being compared is young or old."
     ]},
     {h:"Common misconceptions", body:[
@@ -423,12 +422,12 @@ ICA.addUnit({
      "Describe population policies, and the difference between support and coercion"
    ],
    learn:[
-    {h:"Knocking on doors in Matlab", body:[
-      {lead:"In 1977, in Matlab, a rural area of Bangladesh crossed by rivers and canals, local women began visiting their neighbors at home."},
-      "They were community health workers, hired by a research center now called icddr,b. Every two weeks or so, each one visited the married women of her villages. She talked with them in private, offered contraception and later brought health care for mothers and children.",
-      "The program was also an experiment. Half of the area received the home visits; the other half had only the usual government services. Researchers had recorded every birth and death in Matlab since 1966, so they could compare the two halves.",
-      "According to these researchers, contraceptive use rose fast in the program villages, and fertility fell there faster than in the comparison villages. Many women, it seemed, already wanted fewer children but had lacked an easy way to choose.",
-      "Lessons from Matlab were later used in Bangladesh’s national family planning program, according to many studies. This lesson explains how fertility is measured, and why it has fallen in so many places."
+    {h:"Family planning in Matlab", body:[
+      {lead:"In Matlab, a rural area of Bangladesh crossed by rivers and canals, a research center brought family planning to women in their villages."},
+      "The center, now called icddr,b, ran a Maternal Child Health and Family Planning project there. It offered women contraception and health care for mothers and children.",
+      "The center had recorded births and deaths in Matlab since 1963, so researchers could measure what changed.",
+      "In 1982, the center reported that the project had helped to lower fertility. Later, in 1989, its record-keeping system was adapted for Bangladesh’s national family planning program.",
+      "This lesson explains how fertility is measured, and why it has fallen in so many places."
     ]},
     {h:"Measuring fertility: the total fertility rate", body:[
       {lead:"A crude birth rate depends on how many young adults a population has. To compare family size, we need a different measure."},
@@ -449,7 +448,7 @@ ICA.addUnit({
       "WPP 2024 put the world’s TFR at **2.3** in 2024, down from **3.3** in 1990. More than half of all countries are now below 2.1. But the range is wide.",
       {table:[["Fertility level (TFR)","Examples (around 2024)"],["High: about 4 or more","Several countries of sub-Saharan Africa, such as Niger, Chad and Somalia, where it is about 6"],["Middle: about 2–3","India, Indonesia, Egypt and others"],["Low: about 1.3–1.9","Brazil, France, the United States, Iran, Australia and others"],["Very low: below about 1.3","South Korea (the world’s lowest, under 1), Japan, China, Italy, Spain, Thailand"]]},
       "Fertility can change fast. In Bangladesh, the TFR was over 6 in the early 1970s and about 2 by the 2010s. In Iran, it fell from more than 6 in the mid-1980s to about 2 within about fifteen years. In both cases, contraception became easy to get, more girls stayed in school and more children survived.",
-      "Matlab (see the opening) showed one part of Bangladesh’s story: when contraception and health care came to women’s doors, many chose to use them.",
+      "Matlab (see the opening) showed one part of Bangladesh’s story: when contraception and health care became easy to get, many women chose to use them.",
       "Very early childbearing is also part of the picture. WPP 2024 estimates that about 4.7 million babies in 2024, about 3.5% of all births, were born to mothers under 18, including about 340,000 to girls under 15. Such early births carry higher health risks and often end a girl’s schooling. They are most common where child marriage persists and where girls have little access to education and health care.",
       {warn:"These levels change from year to year, and sources differ slightly. Always check the source and year before you quote a country’s TFR."}
     ]},
@@ -462,13 +461,13 @@ ICA.addUnit({
       "In countries with very low fertility, surveys often show that people want more children than they have. Common reasons include housing costs, insecure jobs, long working hours and the difficulty of combining paid work with care. Care work still falls mostly on women in many places.",
       {h:"South Korea: the world’s lowest fertility"},
       {table:[["Year","TFR (Statistics Korea)"],["2015","1.24"],["2018","0.98, the first time below 1"],["2023","0.72, a record low"],["2024","0.75, the first rise in nine years"]]},
-      "News reports in 2025 linked the small rise in 2024 partly to more marriages after the COVID-19 pandemic. One year is too short to show a new trend.",
+      "News reports in 2025 linked the small rise in 2024 partly to a surge in marriages. One year is too short to show a new trend.",
       "Governments respond with **[[population-policy|population policies]]**. **Pronatalist** policies try to raise births: child payments, paid parental leave, cheaper childcare and housing help. France and the Nordic countries are often studied as examples, and South Korea has spent heavily on such programs. The evidence suggests these policies can raise fertility a little, not back to past levels.",
       "**Antinatalist** policies try to lower births. Free information and free contraception have helped fertility fall in many places, with people choosing freely. But some governments have used force. Lesson 8 names those cases and the governments that ran them.",
       {key:"The international standard, agreed at the UN International Conference on Population and Development in Cairo in 1994, is that people have the right to decide freely how many children to have, and when. Policies may support choices; they must not force them."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**“Record low births” headlines**","Check whether the story gives the number of births, the crude birth rate or the TFR. They can move differently."],["**DHS STATcompiler**","A free online tool from the Demographic and Health Surveys program. It lets you compare TFR, wanted family size and contraceptive use across the countries the surveys cover."],["**UN data portal**","Shows each country’s TFR from 1950, with the UN’s projections."]]},
+      {table:[["Where","What to know"],["**“Record low births” headlines**","Check whether the story gives the number of births, the crude birth rate or the TFR. They can move differently."],["**Survey data tools**","Free online tools from large international health surveys let you compare TFR, wanted family size and contraceptive use across countries."],["**UN data portal**","Shows each country’s TFR from 1950, with the UN’s projections."]]},
       "Fertility numbers are about real families. When they are used in arguments, remember the Cairo principle: people have the right to decide freely."
     ]},
     {h:"Common misconceptions", body:[
@@ -526,8 +525,8 @@ ICA.addUnit({
     {h:"The priests who counted Sweden", body:[
       {lead:"In 1749, every parish priest in Sweden received a new duty: to count."},
       "The kingdom, which then also included Finland, set up the Tabellverket, a system of printed tables. Priests already wrote baptisms and burials in their church books. Now they also had to add them up, count the people of the parish by age, and send the totals to the government.",
-      "The astronomer Pehr Wargentin studied the tables for the Royal Swedish Academy of Sciences. From them he calculated how likely people of each age were to die, one of the first such tables for a whole country.",
-      "According to Statistics Sweden, these records make Sweden’s population statistics the oldest continuous series in the world. They run without a break from 1749 to today.",
+      "The idea of studying these tables for the whole country came from the Royal Swedish Academy of Sciences. In 1754, the astronomer Pehr Wargentin was put in charge of the work, and he later wrote about deaths in Sweden based on the tables.",
+      "The Tabellverket was the start of today’s Statistics Sweden, the country’s statistics office. So Sweden’s population tables reach back to 1749.",
       "In those long columns you can watch a demographic transition happen: first deaths fall, then births. That is one reason the model in this lesson was built from European history."
     ]},
     {h:"A model, not a law", body:[
@@ -555,7 +554,7 @@ ICA.addUnit({
       "The model also says nothing about what *causes* the changes. Some researchers stress economic development; others stress education, health programs or the spread of ideas. Lesson 5 showed that fertility fell quickly in Bangladesh at a modest income level, which a strictly economic version of the model would not expect.",
       {h:"A fast fall: Sri Lanka"},
       "Sri Lanka, then called Ceylon, shows how fast death rates could fall after 1945.",
-      {list:["**What happened:** the crude death rate fell from about 20 per 1,000 in 1946 to about 14 in 1947, according to studies of the period.","**One cause:** spraying with the insecticide DDT against malaria-carrying mosquitoes spread across the island from 1946.","**The debate:** researchers still argue about how much of the fall came from the spraying, and how much from better food, health services and the end of wartime shortages."]},
+      {list:["**What happened:** the crude death rate fell sharply in just a few years after 1946, according to studies of the period.","**One cause:** spraying with the insecticide DDT against malaria-carrying mosquitoes. Malaria cases fell from about one million a year before spraying to just 18 in 1963."]},
       "In Sweden, a similar fall in deaths took generations. In Sri Lanka it took a few years."
     ]},
     {h:"Stage 5 and beyond", body:[
@@ -565,7 +564,7 @@ ICA.addUnit({
       {warn:"The stages are not a ladder of progress or a ranking of countries. A country in stage 2 is not “behind”. The model describes rates, not the value of a society."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**Gapminder Tools**","A free website started by the Swedish doctor Hans Rosling. Its bubble charts let you play the years forward and watch countries move from big families and short lives to small families and long lives."],["**Our World in Data**","Free charts of birth and death rates for each country, often going back to the 1700s or 1800s where records exist, as in Sweden."],["**News about “shrinking” countries**","Stories about natural decrease are about stage 5. Remember that the stage is debated, and that migration can change the picture."]]}
+      {table:[["Where","What to know"],["**Gapminder Tools**","A free website started by the Swedish doctor Hans Rosling. Its bubble charts let you play the years forward and watch countries move from big families and short lives to small families and long lives."],["**Our World in Data**","Free charts on population and health for many countries."],["**News about “shrinking” countries**","Stories about natural decrease are about stage 5. Remember that the stage is debated, and that migration can change the picture."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Every country must pass through the same stages at the same speed.","The order is broadly common, but speed and details differ a lot. Some steps can come early or late."],["Population growth starts because birth rates rise.","It usually starts because death rates fall while birth rates stay high."],["The model explains why fertility falls.","It describes the pattern. The causes are debated: economics, education, health and ideas all play a part."],["Stage 4 is a stable end point.","In many countries, births fell very low and deaths now exceed births. Some call this stage 5."]]}
@@ -615,8 +614,8 @@ ICA.addUnit({
     {h:"The year of the Fire Horse", body:[
       {lead:"In 1966, the number of babies born in Japan suddenly fell by about a quarter."},
       "There was no war, no famine and no new law. The cause was a date. In the traditional 60-year calendar, 1966 was a *hinoeuma*, or Fire Horse, year. An old folk belief said that girls born in such a year would grow up hot-tempered and bring bad luck to their husbands.",
-      {table:[["Year","Births in Japan (vital statistics, rounded)"],["1965","about 1.82 million"],["1966 (Fire Horse)","about 1.36 million"],["1967","about 1.94 million"]]},
-      "Researchers have found that many couples delayed or avoided a birth that year, and studies also found a rise in abortions.",
+      {table:[["Year","Births in Japan"],["1966 (Fire Horse)","about 1.36 million, about 25% fewer than in 1965"]]},
+      "Many couples avoided having a child that year, and some had abortions.",
       "Sixty years later, the people born in 1966 still form a narrow bar in Japan’s population pyramid, between two wider ones. This lesson shows how to read marks like this."
     ]},
     {h:"How a pyramid is built", body:[
@@ -650,7 +649,7 @@ ICA.addUnit({
       "Later, the large working-age cohorts grow old, and the top of the pyramid widens. That is the stage Japan, Italy and South Korea have reached, and many other countries will follow. {{population-ageing-dependency|Unit 4’s Codex entry on population aging}} looks at care and pensions."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What it offers"],["**UN data portal**","Free population pyramids for every country, from 1950 to 2100."],["**PopulationPyramid.net**","A free website that draws pyramids from UN figures. You can move through the years and watch the cohorts climb."],["**National statistics offices**","Many publish interactive pyramids. Germany’s federal statistics office (Destatis), for example, has an animated one with its own projections."],["**News graphics on aging**","Before you react to a chart, check the axis: numbers or percentages, and which year."]]}
+      {table:[["Where","What it offers"],["**UN data portal**","Free population pyramids for every country, from 1950 to 2100."],["**Pyramid websites**","Some free websites draw pyramids from UN figures. You can move through the years and watch the cohorts climb."],["**National statistics offices**","Many publish interactive pyramids, some animated, with their own projections."],["**News graphics on aging**","Before you react to a chart, check the axis: numbers or percentages, and which year."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A pyramid shape is the “normal” or healthy shape.","Shapes reflect past births, deaths and migration. None is normal; each brings different needs."],["The wider side of the pyramid is always the women’s side.","At young ages there are usually slightly more boys. Women outnumber men mostly at older ages."],["A dent in a pyramid must mean a war.","It can also mean emigration, a fall in births, an epidemic or a policy."],["A high old-age dependency ratio means older people are a burden.","The ratio counts ages only. Many older people work, volunteer and give care."]]}
@@ -706,8 +705,8 @@ ICA.addUnit({
     {h:"A bet on the future", body:[
       {lead:"In 1980, two scientists who disagreed about population made a bet."},
       "Julian Simon, an economist, believed that human ingenuity would make resources cheaper over time. Paul Ehrlich, a biologist and the author of *The Population Bomb*, believed that growing numbers of people would make them scarcer and more expensive.",
-      {table:[["The bet",""],["Metals","Chromium, copper, nickel, tin and tungsten, chosen by Ehrlich and two colleagues"],["Stake","$1,000 worth of the metals at 1980 prices"],["Period","1980 to 1990"],["Rule","If prices, adjusted for inflation, rose, Simon would pay the difference. If they fell, Ehrlich would pay."],["Result","All five prices fell. In October 1990, Ehrlich mailed Simon a check for $576.07."]]},
-      "Simon won. But metal prices rise and fall with the world economy, and the 1980s brought a recession and new mines. According to a 2010 study by three economists, Ehrlich would have won in most other ten-year periods since 1900.",
+      {table:[["The bet",""],["Metals","Chromium, copper, nickel, tin and tungsten, chosen by Ehrlich and his colleagues"],["Stake","$1,000 worth of the metals at 1980 prices"],["Period","1980 to 1990"],["Rule","If prices, adjusted for inflation, rose, Simon would pay the difference. If they fell, Ehrlich would pay."],["Result","All five prices fell. In October 1990, Ehrlich mailed Simon a check for $576.07."]]},
+      "Simon won. But metal prices rise and fall with the world economy. A 2010 study by three economists looked at all possible periods from 1900 to 2008. Simon would have won in only about 38 percent of them.",
       "So the bet did not settle the debate. This lesson explains both sides, and why geographers also ask whose consumption matters, and who decides."
     ]},
     {h:"Malthus: population against food", body:[
@@ -720,8 +719,7 @@ ICA.addUnit({
     {h:"Neo-Malthusians: limits of the planet", body:[
       "In the 20th century, some writers revived Malthus’s worry in new forms. They are called **[[neo-malthusian|neo-Malthusians]]**.",
       {list:["**Paul Ehrlich’s *The Population Bomb* (1968)** warned of mass famines in the 1970s. These famines on the scale he described did not happen, and critics point to that. Supporters say his warning helped spread family planning and environmental awareness.","**The *Limits to Growth* report (1972)** was written by Donella Meadows and colleagues for the Club of Rome. It used computer models of a planet with limited resources. It asked what happens if people, industry and resource use keep growing. It described scenarios, not exact predictions. People still argue about how well they match what has happened since."]},
-      "Today, neo-Malthusian concerns focus less on food and more on climate, water, forests and wildlife. In 1971, Ehrlich and John Holdren proposed a simple formula, often called **IPAT**. Impact on the environment = Population × Affluence × Technology. Affluence means how much each person consumes. Technology means how much damage each unit of consumption causes. So numbers of people are only one of three factors.",
-      "Holdren was also one of Ehrlich’s two partners in the bet (see the opening)."
+      "Today, neo-Malthusian concerns focus less on food and more on climate, water, forests and wildlife. In 1971, Ehrlich and John Holdren proposed a simple formula, often called **IPAT**. Impact on the environment = Population × Affluence × Technology. Affluence means how much each person consumes. Technology means how much damage each unit of consumption causes. So numbers of people are only one of three factors."
     ]},
     {h:"The critics: Boserup, Simon and Sen", body:[
       "Other thinkers argued that people are minds and hands as well as mouths to feed.",
@@ -743,7 +741,7 @@ ICA.addUnit({
       {warn:"Explaining these cases is not the same as blaming a whole people. Responsibility belongs to the governments, officials and laws that made and enforced the decisions."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**Footprint calculators**","The Global Footprint Network offers a free online calculator, and announces “Earth Overshoot Day” each year. Its results are estimates with stated assumptions, but they show that consumption matters as much as numbers."],["**Emissions per person**","Our World in Data publishes free charts of CO2 emissions per person and in total, by country. Unit 20 uses such figures."],["**Posts about “overpopulation”**","Ask the IPAT questions: how many people, how much each consumes, and with what technology. Ask who is being blamed, and on what evidence."]]}
+      {table:[["Where","What to know"],["**Footprint calculators**","Online calculators estimate a person’s footprint. “Earth Overshoot Day” marks the day in each year when humanity has used up nature’s budget for that year. These results are estimates with stated assumptions, but they show that consumption matters as much as numbers."],["**Emissions per person**","Our World in Data publishes free charts of CO2 emissions. Unit 20 uses such figures."],["**Posts about “overpopulation”**","Ask the IPAT questions: how many people, how much each consumes, and with what technology. Ask who is being blamed, and on what evidence."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Malthus was proved completely right.","Food production outpaced population at the global scale. His warning about limits is still debated in new forms."],["Malthus was proved completely wrong, so limits don’t matter.","His forecast about food failed. But limits on climate, water and wildlife are real concerns today."],["Famines happen because there are too many people.","Sen showed that many famines happen when food exists but people lose access to it, through prices, wages or war."],["Population control programs were all voluntary family planning.","Some governments used force. Examples are China, India in the Emergency, and Peru under Fujimori."]]}
@@ -800,9 +798,9 @@ ICA.addUnit({
     {h:"The great journey home", body:[
       {lead:"Every winter, in the weeks around the Lunar New Year, China sees what is often called the largest yearly movement of people on Earth."},
       "It is called *chunyun*, the Spring Festival travel rush. Hundreds of millions of people who work in cities go home to their families in towns and villages. A few weeks later, they travel back.",
-      "Train tickets sell out weeks in advance, and highways fill with cars. For the 40-day rush in 2024, the Chinese government expected about 9 billion trips, most of them by road.",
+      "Train tickets sell out weeks in advance, and highways fill with cars. The rush lasts about 40 days, and railways and roads are the busiest.",
       "Many of the travelers are internal migrants. They live and work far from the place where their household is registered, a system this lesson explains below.",
-      "Since 2014, the search company Baidu has shown the rush on an online map, using location data from phones. Day by day, it shows which routes are busiest. It is a picture of the ideas in this lesson: flows, corridors and return movements."
+      "Online maps built from phones’ location data can show the rush day by day, and which routes are busiest. It is a picture of the ideas in this lesson: flows, corridors and return movements."
     ]},
     {h:"Migration as a geographer sees it", body:[
       {lead:"Migration studies asks who moves and why. Geography adds: from where, to where, how far, and what it does to places."},
@@ -841,12 +839,12 @@ ICA.addUnit({
       "Migration changes both the place people leave and the place they go.",
       {list:["**Places of origin** may lose young adults. Their pyramids show a dent at working ages (Lesson 7). But they may gain money sent home (**remittances**), new skills and new ideas.","**Places of destination** gain workers and often grow younger. They need housing, schools and services for newcomers.","**Corridors** carry more than people: money, goods, information and ideas flow along the same routes."]},
       {h:"Tonga: a country linked by corridors"},
-      {list:["**Where people go:** many Tongans live and work in New Zealand, Australia and the United States.","**Money home:** according to World Bank data, remittances have been equal to more than a third of Tonga’s GDP in recent years, one of the highest shares in the world.","**The pyramid:** like other places that send many workers abroad, Tonga’s pyramid shows a dent at working ages (Lesson 7)."]},
+      {list:["**Where people go:** many Tongans live and work in New Zealand, Australia and the United States.","**Money home:** about half of all Tongans live abroad, and Tonga’s economy depends heavily on the money they send home, called remittances.","**The pyramid:** like other places that send many workers abroad, Tonga’s pyramid shows a dent at working ages (Lesson 7)."]},
       "Distance decay alone would not predict these long corridors. History, family networks and work visas explain them.",
       "In 1971 Wilbur Zelinsky linked migration to the demographic transition. He called his idea the **mobility transition**. As societies change, the main type of move changes too. For example, moves from villages to cities give way to moves between cities. International Studies, Unit 25, discusses this and the related {{migration-and-development-hump|migration hump}}."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What it shows"],["**Migration maps from phone data**","Baidu’s map of the chunyun rush is one example. During the COVID-19 pandemic, Google published free Community Mobility Reports (2020–2022) showing how visits to shops, parks and workplaces changed."],["**Sending money home**","The World Bank’s free Remittance Prices Worldwide website compares the cost of sending money between countries. The Sustainable Development Goals aim to cut the cost to under 3% of the amount sent."],["**Maps of commutes**","Many statistics offices publish maps of where people travel to work. Most lines are short: distance decay at work."]]}
+      {table:[["Where","What it shows"],["**Migration maps from phone data**","Online maps of the chunyun rush are one example. During the COVID-19 pandemic, some companies published reports from phone data that showed how people’s trips changed."],["**Sending money home**","Some websites compare the cost of sending money between countries. The cost can differ a lot from one service to another."],["**Maps of commutes**","Many statistics offices publish maps of where people travel to work. Most lines are short: distance decay at work."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most migrants cross international borders.","Internal migrants far outnumber international ones."],["Migrants go to the richest place they can reach.","Distance, cost, networks and nearer opportunities strongly shape where people go."],["Distance decay is a law that always holds.","It is a tendency. Big cities, family networks and history create long-distance corridors."],["Cities grow only because people move to them.","Births in the city and the renaming of nearby areas as urban also add people (Lesson 10)."]]}
@@ -902,7 +900,7 @@ ICA.addUnit({
     {h:"A city built in one lifetime", body:[
       {lead:"In 1980, the government of China chose a small border town for an experiment."},
       "The town was Shenzhen, across the river from Hong Kong. The government made it one of China’s first Special Economic Zones, where foreign companies could invest and build factories under special rules.",
-      "At the time, the area of today’s city had about 300,000 people, mostly in farming and fishing villages, according to official figures. Then factories, offices and housing spread across those villages, and young workers came from all over China.",
+      "At the time, it was a largely rural area of small villages. Then factories, offices and housing spread across those villages, and young workers came from all over China.",
       "China’s 2020 census counted about 17.6 million people in Shenzhen. In about 40 years, a group of villages had become one of the largest cities in the world.",
       "Shenzhen’s growth came from all three sources that this lesson explains: people moving in, children born to them, and villages that became part of the city."
     ]},
@@ -946,7 +944,7 @@ ICA.addUnit({
       "Neither pattern is “right”. Primate cities often grew as the centers of colonial administration and trade, or because government and investment were concentrated in the capital. A more balanced system can spread jobs and services, but it depends on history, transport and how power is shared between regions."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What it shows"],["**Google Earth Timelapse**","A free tool that plays satellite images of the whole Earth from 1984 onward. You can watch cities such as Shenzhen, Lagos or Las Vegas spread across the land."],["**GHSL city data**","The European Commission’s Global Human Settlement Layer publishes free grid data on cities, towns and rural areas, using the Degree of Urbanization."],["**Population figures in apps**","A map app or website may give a city’s population for the city government’s area, or for the whole built-up area. The two can differ by millions."]]}
+      {table:[["Where","What it shows"],["**Google Earth’s time-lapse**","A free tool that plays satellite images going back several decades. You can watch cities such as Shenzhen, Lagos or Las Vegas spread across the land."],["**GHSL city data**","International agencies publish free grid data on cities, towns and rural areas, using the Degree of Urbanization."],["**Population figures in apps**","A map app or website may give a city’s population for the city government’s area, or for the whole built-up area. The two can differ by millions."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["“Urban” means the same thing everywhere.","Countries use different rules. Only a common method lets us compare them."],["Most city dwellers live in megacities.","Most cities are small: 96% of cities had fewer than 1 million people in 2025."],["Cities grow only because rural people move in.","Natural increase and reclassification also add many people."],["Tokyo is still the world’s largest city by every measure.","Under WUP 2025’s method, Jakarta and Dhaka are larger. Rankings depend on how boundaries are drawn."]]}
@@ -998,7 +996,7 @@ ICA.addUnit({
     {h:"A map on a museum floor", body:[
       {lead:"On February 11, 1966, the apartheid government of South Africa declared District Six, a lively neighborhood in central Cape Town, a “white” area."},
       "People of many backgrounds and religions lived there side by side. Under the Group Areas Act, those not classified as white were ordered to leave.",
-      "From 1968 the government moved them, by force where they refused, to townships on the Cape Flats, many kilometers away. Government bulldozers knocked down their homes. According to the District Six Museum, more than 60,000 people were removed.",
+      "From 1968 the government moved them, by force where they refused, to townships on the Cape Flats, many kilometers away. Government bulldozers knocked down their homes. By 1982, more than 60,000 people had been moved.",
       "For years, most of the cleared land stayed empty. Today the District Six Museum, opened in 1994, keeps the residents’ memories. On its floor is a large map of the old streets, where former residents have written in where their homes once stood.",
       "This lesson looks at how cities are arranged inside, and asks a geographer’s question with a historian’s care: who decided?"
     ]},
@@ -1026,8 +1024,8 @@ ICA.addUnit({
       "Informal settlements are not simply places of failure. Residents build homes over many years, run businesses and organize community groups. Many people move there because it is the only housing they can afford near work. The reasons they exist are usually a shortage of affordable housing, land rules that poorer people cannot meet, and city governments that did not plan for growth.",
       "Policies have changed. Many governments once cleared settlements. Today, UN-Habitat and many governments prefer **upgrading in place**. They add water, drains, paths, electricity and legal titles while people stay. Two well-known examples are Jakarta’s Kampung Improvement Program, from 1969, and Karachi’s Orangi Pilot Project, from 1980, which local people led. Results vary. It matters a great deal that residents take part.",
       {h:"One case: Orangi’s lanes"},
-      {table:[["",""],["Place","Orangi, a large informal area of Karachi, Pakistan"],["Started","1980, by the Orangi Pilot Project (OPP), led by the development expert Akhtar Hameed Khan"],["Who built the sewers","Residents of each lane, who organized, paid for and laid their own pipes"],["What the OPP gave","Designs, training and tools"],["The government’s part","Larger main sewers, outside the lanes"]]},
-      "According to the OPP and researchers who studied it, the cost per house was a small fraction of what official contractors charged. The model was later used in other cities in Pakistan."
+      {table:[["",""],["Place","Orangi, a large informal area of Karachi, Pakistan"],["Started","1980, by the Orangi Pilot Project (OPP), led by the development expert Akhtar Hameed Khan"],["Who built the sewers","The local residents, who organized and paid for them"],["Without it","The residents would not have had sewers at all"]]},
+      "Communities in other developing countries later adopted the model."
     ]},
     {h:"Who decided? Evictions and segregation", body:[
       "Where people live inside cities is shaped by decisions, and the record shows who made some of the most harmful ones.",
@@ -1041,7 +1039,7 @@ ICA.addUnit({
       "The evidence is mixed. Some studies in US cities find that poorer residents of changing areas move out no faster than those in other poor areas. Other studies find that many people, especially renters, are pushed out. They also note a harder problem to measure: poorer people can no longer move in. Cities respond with rent rules, social housing and community land trusts. Some require new buildings to include affordable homes. Each policy has its own debate."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What it shows"],["**Mapping Inequality**","A free website from the University of Richmond with the 1930s federal “redlining” maps for many US cities, which you can lay over today’s streets."],["**OpenStreetMap and Missing Maps**","Volunteers map streets and buildings that are missing from official maps, including in informal settlements, so that aid groups and residents can use them."],["**Street View history**","In some map apps you can view older street images of the same place and see a neighborhood change over the years."]]},
+      {table:[["Where","What it shows"],["**Old redlining maps**","Some free websites show the 1930s federal “redlining” maps for US cities, which you can lay over today’s streets."],["**OpenStreetMap**","Volunteers map streets and buildings that are missing from official maps, including in informal settlements, so that aid groups and residents can use them."],["**Street View history**","In some map apps you can view older street images of the same place and see a neighborhood change over the years."]]},
       "When you see a neighborhood called “bad” or “up-and-coming”, ask the question from this lesson: who decided, and who benefits?"
     ]},
     {h:"Common misconceptions", body:[
@@ -1095,10 +1093,10 @@ ICA.addUnit({
      "Say how this unit links to Unit 20 and to other units in the track"
    ],
    learn:[
-    {h:"Bubbles on a stage", body:[
-      {lead:"In 2006, a Swedish doctor named Hans Rosling walked onto a stage in California with a chart of moving bubbles."},
-      "Each bubble was a country, and its size showed its population. As Rosling played the years forward, the bubbles moved across the screen as families got smaller and lives got longer.",
-      "Rosling had found that many well-educated people, including his own students, held a picture of the world that was decades out of date. His talk showed the newer picture with data.",
+    {h:"Charts on a stage", body:[
+      {lead:"In 2006, a Swedish doctor named Hans Rosling walked onto a stage in Monterey, California, with moving charts of world data."},
+      "As Rosling played the years forward, the charts showed families getting smaller and lives getting longer.",
+      "Rosling argued that many people underestimate how much the world has improved. His talk showed the newer picture with data.",
       "With his son Ola Rosling and his daughter-in-law Anna Rosling Rönnlund, he had founded the Gapminder Foundation to share such data freely. Their book *Factfulness* came out in 2018, the year after Hans Rosling died. It asks readers to check the numbers before they believe a dramatic story about the world.",
       "This last lesson does the same with the tools of this unit: put the numbers together, show the working and tell a place’s story fairly."
     ]},
@@ -1132,7 +1130,7 @@ ICA.addUnit({
       "For more depth on migration, International Studies, Units 24–27, cover who migrants are, why they move, the law and the politics. Unit 4 of the Social Science Primers looks at {{population-ageing-dependency|population aging}} and {{urbanization|city life}} from a sociology view. And the History primer, Units 21–24, tells the longer human story behind many of the patterns you have met: empires, colonial cities, the slave trade and the great migrations.",
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","How the unit helps"],["**Gapminder Tools**","Free bubble charts of population, fertility and life expectancy. Use them to test a claim about “how the world is”."],["**Our World in Data and the UN data portal**","Free charts that name their sources. Check the source and year, as the checklist says."],["**Fact-checks**","Many news organizations have fact-checking teams, and the International Fact-Checking Network sets a code of principles for them. They often check population and migration claims."],["**Your feeds**","Posts about population and migration are common. Use the checklist, and the rule of responsibility, not stereotypes."]]}
+      {table:[["Where","How the unit helps"],["**Gapminder Tools**","Free bubble charts of population, fertility and life expectancy. Use them to test a claim about “how the world is”."],["**Our World in Data and the UN data portal**","Free charts that name their sources. Check the source and year, as the checklist says."],["**Fact-checks**","Many news organizations have fact-checking teams. They often check population and migration claims."],["**Your feeds**","Posts about population and migration are common. Use the checklist, and the rule of responsibility, not stereotypes."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["One number can tell a place’s population story.","Each measure answers one question. Combine several and show the working."],["A big increase in numbers always means fast growth.","Compare with the base: 2 million can be slow growth in a large country."],["Naming who was responsible is taking sides.","Stating what governments or agencies did, with evidence, is accuracy. Blaming whole groups is the error to avoid."],["Population geography is only about counting.","It is also about place: where people are, why there, how they move and how cities are shaped."]]}

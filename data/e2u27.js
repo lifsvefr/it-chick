@@ -25,10 +25,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A giraffe at the Ming court", body:[
-      {lead:"In 1414, envoys from Bengal, in South Asia, arrived at the Ming court in Nanjing with a gift that no one in China had seen before: a giraffe."},
+      {lead:"In 1414, a gift arrived at the Ming court that no one in China had seen before: a giraffe."},
       "The animal had probably come from East Africa. It reached China on ships linked to the fleets of Admiral Zheng He, whom you will meet in this lesson.",
-      "At court, many officials said the giraffe was a *qilin*, a gentle animal from Chinese legend that appears in times of good rule. The court painter Shen Du painted it and wrote a poem in praise of the emperor Yongle. A copy of his painting still exists.",
-      "The next year, envoys from Malindi, a port on the coast of today’s Kenya, brought another giraffe to China.",
+      "At court, many officials said the giraffe was a *qilin*, a gentle animal from Chinese legend that appears in times of good rule. According to the court’s records, the Yongle emperor himself took it for a *qilin*.",
+      "Ma Huan, an interpreter on Zheng He’s voyages, wrote that the giraffe came from Malindi, a port on the coast of today’s Kenya. Later, Mogadishu sent another giraffe.",
       "So in the early 1400s, an African animal crossed the Indian Ocean to China as a diplomatic gift, decades before any European ship sailed around Africa. This lesson asks how the world’s oceans became connected, and who connected them."
     ]},
     {h:"From the old world of trade to one connected world", body:[
@@ -50,7 +50,7 @@ ICA.addUnit({
       "The Ming dynasty ruled China from 1368. Its third emperor, Yongle, sent his admiral **Zheng He** on a series of voyages across the Indian Ocean. Zheng He was a Muslim from Yunnan who served at the imperial court.",
       "OpenStax *World History* describes the first fleet, which left in 1405, as 317 ships carrying about 27,000 people. There were sailors, soldiers, doctors, translators and officials. Over seven voyages, until 1433, the fleets reached Southeast Asia, India, the Persian Gulf, Arabia and the coast of East Africa.",
       "The voyages were not mainly about conquest or settlement. Their aim was to show the power and wealth of the Ming and to draw rulers into China’s **tribute system**. In that system, foreign rulers sent gifts to the emperor and received gifts and trade rights in return. The fleets did use force at times, for example in a conflict in Sri Lanka.",
-      "The giraffes from Bengal and Malindi (see the start of this lesson) arrived within this system. Foreign rulers sent rare gifts, and the court treated them as signs of the emperor’s good rule.",
+      "The giraffes from East Africa (see the start of this lesson) arrived within this system. Foreign rulers sent rare gifts, and the court treated them as signs of the emperor’s good rule.",
       "After Zheng He died, the court stopped the voyages. Officials argued about their cost, and the empire faced threats on its northern land border. Historians debate how much this mattered. Private Chinese trade with Southeast Asia continued, often against the law, and the Ming reopened legal foreign trade in 1567.",
       {ex:"A textbook says: “After 1433, China closed itself to the world.”\n\n1. Check the claim against the evidence. The state voyages ended, but Chinese merchants kept sailing to Southeast Asia.\n2. Check later events. The Ming legalized private overseas trade in 1567, and Chinese demand for silver later drew in goods from across the world (lesson 3).\n3. A fairer sentence: “After 1433, the Ming government stopped its great state voyages, but private trade continued.”\n\nCommon mistake: treating one government decision as the behavior of a whole country.", label:"Example: checking a big claim"}
     ]},
@@ -65,10 +65,10 @@ ICA.addUnit({
         "**1498**: Vasco da Gama reaches Calicut in India. A pilot hired in Malindi, on the East African coast, guides his ships across the ocean.",
         "**1519–1522**: An expedition led by Ferdinand Magellan, and after his death by Juan Sebastián Elcano, sails around the world. Magellan dies in 1521 at the Battle of Mactan, in the Philippines, fighting the forces of the ruler Lapulapu."
       ]},
-      "Malindi, where da Gama hired his pilot, was the same port whose envoys had taken a giraffe to China 83 years earlier.",
+      "Malindi, where da Gama hired his pilot, was the same port that had sent a giraffe to China 84 years earlier.",
       {fig:'<svg viewBox="0 0 340 330"><line class="d-ink" x1="60" y1="20" x2="60" y2="315" stroke-width="2"/><circle class="d-gold" cx="60" cy="34" r="7" stroke-width="2"/><text x="78" y="30">1405–1433</text><text class="s" x="78" y="46">Zheng He’s seven voyages</text><circle class="d-soft" cx="60" cy="84" r="7" stroke-width="2"/><text x="78" y="80">1488</text><text class="s" x="78" y="96">Dias rounds southern Africa</text><circle class="d-rose" cx="60" cy="134" r="7" stroke-width="2"/><text x="78" y="130">1492</text><text class="s" x="78" y="146">Columbus reaches the Caribbean</text><circle class="d-soft" cx="60" cy="184" r="7" stroke-width="2"/><text x="78" y="180">1494</text><text class="s" x="78" y="196">Treaty of Tordesillas</text><circle class="d-sage" cx="60" cy="234" r="7" stroke-width="2"/><text x="78" y="230">1498</text><text class="s" x="78" y="246">Da Gama reaches Calicut</text><circle class="d-lup" cx="60" cy="284" r="7" stroke-width="2"/><text x="78" y="280">1519–1522</text><text class="s" x="78" y="296">Magellan–Elcano voyage</text></svg>', alt:"A timeline running down the page. From 1405 to 1433, Zheng He made seven voyages. In 1488, Dias sailed around southern Africa. In 1492, Columbus reached the Caribbean. In 1494, Spain and Portugal signed the Treaty of Tordesillas. In 1498, da Gama reached Calicut. From 1519 to 1522, the Magellan and Elcano voyage went around the world.", cap:"Voyages that connected the oceans, 1405–1522. The Ming fleets came first."},
       {h:"One voyage in detail: Magellan and Elcano"},
-      {table:[["Stage","When","What happened"],["Departure","September 1519","Five ships and about 240 men leave Spain. They sail for the Spanish crown, to reach the spice islands of the Moluccas by going west."],["The strait","October–November 1520","The ships pass through a narrow strait near the southern tip of South America, now called the Strait of Magellan."],["The Pacific","November 1520 – March 1521","A crossing of more than three months. Many sailors die of hunger and scurvy."],["Mactan","April 1521","Magellan is killed fighting the forces of Lapulapu."],["Return","September 1522","One ship, the *Victoria*, under Elcano, reaches Spain with 18 of the men who had set out."]]},
+      {table:[["Stage","When","What happened"],["Departure","September 1519","Five ships and about 270 men leave Spain. They sail for the Spanish crown, to reach the spice islands of the Moluccas by going west."],["The strait","November 1520","The ships pass through a narrow strait near the southern tip of South America, now called the Strait of Magellan."],["The Pacific","November 1520 – March 1521","A crossing of more than three months. Many sailors die of hunger and scurvy."],["Mactan","April 1521","Magellan is killed fighting the forces of Lapulapu."],["Return","September 1522","One ship, the *Victoria*, under Elcano, reaches Spain with 18 of the men who had set out."]]},
       "One of the 18 survivors, the Italian Antonio Pigafetta, kept a journal. Much of what we know about the voyage, including the battle at Mactan, comes from his account. Lapulapu’s people left no written record of it, so historians read Pigafetta with care: he was a member of the expedition, not a neutral observer.",
       {h:"Your turn 2"},
       "In your notes, list the motives in this section under three headings: **wealth**, **religion** and **power**. Which motive appears most often? The answer is at the start of the next part."
@@ -83,7 +83,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this: maps on your screen", body:[
       "The voyages of this lesson still shape the maps you use.",
-      {table:[["What you see","Where it comes from"],["A flat world map in a map app","Many online maps use a version of the projection that the Flemish mapmaker Gerardus Mercator published in 1569 for sailors. It keeps compass directions correct, which helped navigation."],["Greenland looking as big as Africa","The same projection stretches regions far from the equator. In fact, Africa is about 14 times larger than Greenland."],["Old world maps, free online","Libraries such as the Library of Congress and the David Rumsey Map Collection let you zoom into thousands of maps from this period."]]},
+      {table:[["What you see","Where it comes from"],["A flat world map in a map app","Many online maps use a version of the projection that the Flemish mapmaker Gerardus Mercator published in 1569 for sailors. It keeps compass directions correct, which helped navigation."],["Greenland looking as big as Africa","The same projection stretches regions far from the equator. In fact, Africa is about 14 times larger than Greenland."],["Old world maps, free online","Many libraries put maps from this period online, and you can zoom into them."]]},
       "Next time you open a map app, zoom out to the whole world, and notice which regions look larger than they really are."
     ]},
     {h:"Common misconceptions", body:[
@@ -168,7 +168,7 @@ ICA.addUnit({
     {h:"A sickness in Tenochtitlan", body:[
       {lead:"In late 1520, a disease that no one in Mexico had seen before spread through Tenochtitlan, the island capital of the Mexica (Aztec) state."},
       "It was smallpox. A few months earlier, the city’s people had driven out Hernán Cortés and his soldiers.",
-      "Decades later, Nahua elders who had lived through the epidemic described it to scholars working with the Spanish friar Bernardino de Sahagún. According to their account, sores covered people’s faces and bodies, and many could not walk or even turn over in bed. Many died of hunger, because no one was well enough to care for them.",
+      "Decades later, Nahua elders who had lived through the epidemic described it to scholars working with the Spanish friar Bernardino de Sahagún. According to their account, the sick could not get up to look for food, and everyone else was too sick to care for them. Many died of hunger.",
       "Among the dead was Cuitláhuac, the new Mexica ruler. Cortés and his Indigenous allies came back and took the weakened city in 1521.",
       "Their words survive because Nahua scholars wrote them down in their own language. This lesson follows what crossed the ocean after 1492, and what it cost the people of the Americas."
     ]},
@@ -201,8 +201,8 @@ ICA.addUnit({
       "Wars, forced labor, enslavement and the destruction of farms caused hunger and moved people from their homes. Hungry, overworked and displaced people die more easily from disease, and they have fewer children. So conquest and disease worked together.",
       "Some Europeans protested at the time. The Spanish priest Bartolomé de las Casas, who had himself held an encomienda, wrote *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned enslaving Indigenous people, but colonists resisted them, and forced labor continued in other forms.",
       {h:"A source by survivors: the Florentine Codex"},
-      {table:[["Question","Answer"],["Who made it?","Nahua scholars and artists, many trained at the College of Santa Cruz in Tlatelolco, working with the Franciscan friar Bernardino de Sahagún"],["When?","It was finished in the late 1570s."],["In what languages?","Nahuatl and Spanish, side by side in two columns, with more than 2,000 pictures"],["What does it cover?","Twelve books on Nahua religion, society, medicine, plants and animals. Book 12 tells the Spanish conquest from the Mexica side."],["Where is it now?","In the Laurentian Library in Florence, Italy, which is why it is called the Florentine Codex"]]},
-      "Unit 21 asked who made a source, and why. Here the answer is mixed. The Nahua authors kept their community’s memory. But a Spanish friar led the project, and his aim was to help missionaries understand, and change, Nahua beliefs. The Spanish column is not a full translation of the Nahuatl, so historians read the two together and notice where they differ."
+      {table:[["Question","Answer"],["Who made it?","Nahua scholars and artists, many trained at the College of Santa Cruz in Tlatelolco, working with the Franciscan friar Bernardino de Sahagún"],["When?","It was finished in the second half of the 1500s."],["In what languages?","Nahuatl and Spanish, side by side in two columns, with more than 2,000 pictures"],["What does it cover?","Twelve books on Nahua religion, society, medicine, plants and animals. Book 12 tells the Spanish conquest from the Mexica side."],["Where is it now?","In the Laurentian Library in Florence, Italy, which is why it is called the Florentine Codex"]]},
+      "Unit 21 asked who made a source, and why. Here the answer is mixed. The Nahua authors kept their community’s memory. But a Spanish friar led the project, and his aim was to help missionaries understand, and change, Nahua beliefs. So historians read the Nahuatl and Spanish columns together and notice where they differ."
     ]},
     {h:"Words and debates", body:[
       "Historians agree on the scale of the collapse and on the facts of conquest and forced labor. They still disagree on two questions.",
@@ -215,7 +215,7 @@ ICA.addUnit({
       "The collapse even left a mark on the planet. The Koch study argued that forests grew back on abandoned farmland, taking in carbon dioxide and helping to cool the climate around 1600. Other scientists debate the size of this effect."
     ]},
     {h:"Where you’ll see this: food, and a codex online", body:[
-      {table:[["Where","What connects it to this lesson"],["Your plate","The potato, first farmed in the Andes, is now one of the world’s most important food crops after rice and wheat, according to the International Potato Center in Lima. Chili peppers, tomatoes and maize are everywhere too."],["Korean kimchi","Chili peppers reached Korea only around 1600. The bright red kimchi that most people know today developed later."],["Your browser","The Getty Research Institute’s Digital Florentine Codex, launched in 2023, lets anyone read the whole codex free, in Nahuatl and Spanish with English translations, and see its pictures."]]},
+      {table:[["Where","What connects it to this lesson"],["Your plate","The potato, first farmed in the Andes, is now one of the world’s most important food crops. Chili peppers, tomatoes and maize are everywhere too."],["Korean kimchi","Chili peppers came from the Americas, so they reached Korea only after 1492. The bright red kimchi that most people know today developed later."],["Your browser","The Getty Research Institute’s Digital Florentine Codex, launched in 2023, lets anyone read the whole codex online, in Nahuatl and Spanish with English translations, and see its pictures."]]},
       "When a food is called “traditional”, it is worth asking: since when? Many traditional dishes are only a few centuries old."
     ]},
     {h:"Common misconceptions", body:[
@@ -289,10 +289,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"An English envoy at the Mughal court", body:[
-      {lead:"In January 1616, an English diplomat, Sir Thomas Roe, stood before the Mughal emperor Jahangir at Ajmer, in northern India."},
+      {lead:"In 1616, an English diplomat, Sir Thomas Roe, stood before the Mughal emperor Jahangir in northern India."},
       "King James I of England had sent him for the English East India Company. The company wanted a treaty to protect its traders in Mughal ports such as Surat.",
-      "Roe spent about three years with the emperor’s court. According to his own journal, his gifts often failed to impress. Jahangir was more interested in an English painting, and his court artists copied it so well that Roe had trouble telling which picture was the original.",
-      "Roe never got the full treaty he wanted. He left with permissions for the company’s traders, granted on Mughal terms.",
+      "Roe spent about three years with the emperor’s court.",
+      "Roe never got the treaty he wanted. Jahangir gave the company no major trading privileges, though the visit began a lasting relationship.",
       "In 1616 the English came to ask favors of one of the richest states on Earth. About 140 years later, the same company conquered Bengal. This lesson looks at the empires of the time, and at the trade and silver that linked them."
     ]},
     {h:"A world of empires", body:[
@@ -328,11 +328,11 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u27-l3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="10" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="34" text-anchor="middle">Potosí and Mexico</text><text class="s" x="85" y="54" text-anchor="middle">silver mined</text><rect class="d-soft" x="180" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="34" text-anchor="middle">Seville, Europe</text><text class="s" x="255" y="54" text-anchor="middle">silver arrives</text><rect class="d-lup" x="10" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="156" text-anchor="middle">Manila</text><text class="s" x="85" y="176" text-anchor="middle">from 1571</text><rect class="d-soft" x="180" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="156" text-anchor="middle">India, Middle East</text><text class="s" x="255" y="176" text-anchor="middle">trade routes</text><rect class="d-gold" x="70" y="250" width="200" height="60" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">China</text><text class="s" x="170" y="296" text-anchor="middle">taxes paid in silver</text><path class="d-ink" d="M162 38 L176 38" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M85 68 L85 128" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M255 68 L255 128" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M100 190 L140 246" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><path class="d-ink" d="M240 190 L200 246" stroke-width="2" marker-end="url(#e2u27-l3-ar)"/><text class="s" x="96" y="104">galleons</text><text class="s" x="96" y="118">via Acapulco</text></svg>', alt:"A flow diagram of silver. Silver mined at Potosí and in Mexico goes two ways. One arrow goes to Seville in Europe, then on through India and the Middle East. Another goes by galleon via Acapulco to Manila, from 1571. Both routes end in China, where taxes were paid in silver.", cap:"Two main routes carried American silver to China. Japanese silver also flowed there."},
       {ex:"Question: why would a merchant carry silver halfway around the world?\n\n1. Compare prices. Silver was cheap where it was mined and valuable in China, where demand was high.\n2. Compare goods. Chinese silk and porcelain were expensive in Europe and the Americas.\n3. Put it together. A merchant who bought silver in the Americas, traded it for silk in Manila and sold the silk in Mexico or Europe made a profit at each step.\n\nCommon mistake: explaining the flow only from the European side. Chinese demand and Chinese tax policy drove much of it.", label:"Example: following the silver"},
       {h:"A galleon’s year"},
-      {table:[["Route","Time at sea","What it carried"],["Acapulco → Manila (west)","About three months, with the trade winds","Silver from the Americas, plus officials, soldiers and missionaries"],["Manila → Acapulco (east)","About four to six months, far to the north across the Pacific","Chinese silk and porcelain, spices and other Asian goods"]]},
+      {table:[["Route","Time at sea","What it carried"],["Acapulco → Manila (west)","A shorter crossing, with the trade winds","Silver from the Americas, plus soldiers and settlers"],["Manila → Acapulco (east)","At least four months, far to the north across the Pacific","Chinese silk and porcelain, spices and other Asian goods"]]},
       "The return route was found in 1565 by the navigator Andrés de Urdaneta, who sailed north to catch westerly winds. Usually only one or two galleons sailed each year, so each one carried a huge cargo, and the loss of a ship was a disaster for Manila’s merchants."
     ]},
     {h:"Where you’ll see this: money and shares", body:[
-      {table:[["What you see","Where it comes from"],["The names *yuan*, *yen* and *won*","All three come from the same Chinese word, meaning “round”. They go back to round silver coins, above all the Spanish silver dollar, that circulated in East Asia because of the silver trade."],["The word *dollar*","It comes from *thaler*, a large silver coin from central Europe. English speakers also used it for the Spanish silver coin, which was the model for the first US dollar."],["Share prices on a stock app","Joint-stock companies such as the VOC sold shares to investors. VOC shares were bought and sold in Amsterdam, and it is often called the first company with publicly traded shares."]]}
+      {table:[["What you see","Where it comes from"],["The names *yuan*, *yen* and *won*","All three currencies were first based on the Spanish silver dollar and similar coins, which circulated in East Asia because of the silver trade."],["The word *dollar*","It comes from *thaler*, a large silver coin from central Europe. English speakers also used it for the Spanish silver coin, which was the model for the first US dollar."],["Share prices on a stock app","Joint-stock companies such as the VOC sold shares to investors. VOC shares were bought and sold in Amsterdam, and it was one of the first joint-stock companies in the world."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, compared.** The Ottomans used officials recruited by force (devshirme) and also let religious communities run their own affairs. The Safavids used religion. The Mughals used salaried officials and marriage alliances. The Tokugawa used tight control of lords and trade. Every empire mixed several methods.",
@@ -416,10 +416,10 @@ ICA.addUnit({
    learn:[
     {h:"Taken from home: Olaudah Equiano’s account", body:[
       {lead:"In his autobiography, published in London in 1789, Olaudah Equiano described the day his childhood ended."},
-      "He wrote that he was born in Essaka, an Igbo village in today’s southeastern Nigeria. When he was about eleven, two men and a woman climbed over the wall of his family’s compound while the adults were out working, and carried off him and his sister.",
-      "The kidnappers soon separated the two children. Equiano was sold several times on a journey of months to the coast. There, according to his account, the sight of the slave ship and its crew frightened him so much that he fainted on the deck.",
+      "He wrote that he was born in Essaka, an Igbo village in today’s southeastern Nigeria. When he was about eleven, kidnappers seized him and his sister while the two children were alone in the family compound.",
+      "The kidnappers soon separated the two children. Equiano was sold several times on a journey of months to the coast. There he was put on a European slave ship.",
       "He survived the crossing to Barbados and was later sold to a British naval officer. He bought his own freedom in 1766 and became a leading campaigner against the trade (lesson 5).",
-      "The historian Vincent Carretta found a baptism record and a navy record that give Equiano’s birthplace as South Carolina, so some scholars question whether he was born in Africa. Others argue that his account fits what is known of Igbo life. Either way, his book gave British readers an account of the trade from the side of the people it was done to.",
+      "The historian Vincent Carretta found a baptism record and a navy record that give Equiano’s birthplace as Carolina, so some scholars question whether he was born in Africa. Others argue that his account fits what is known of Igbo life. Either way, his book gave British readers an account of the trade from the side of the people it was done to.",
       "This lesson gives the numbers of the Atlantic slave trade. Behind each number was a person like Equiano."
     ]},
     {h:"Slavery before the Atlantic trade", body:[
@@ -471,13 +471,13 @@ ICA.addUnit({
       "Equiano’s story, from the opening scene, follows these same stages: capture, a long journey to the coast, the crossing and sale.",
       {h:"A voice from Brazil: Mahommah Gardo Baquaqua"},
       "Almost half of all captives went to Brazil, yet very few of them were ever able to write their own stories. One who did was Mahommah Gardo Baquaqua.",
-      {table:[["When","What happened"],["About 1824","Born in Djougou, a trading town in today’s Benin, to a Muslim family"],["About 1845","Captured, taken to the coast and shipped to Pernambuco, in northeast Brazil"],["1845–1847","Enslaved by a baker, then by a ship’s captain in Rio de Janeiro"],["1847","His ship sails to New York. With help from local abolitionists, he escapes."],["1854","Publishes his life story in Detroit, with the help of an editor, Samuel Moore"]]},
+      {table:[["When","What happened"],["1820s","Born in Djougou, a trading town in today’s Benin, to a Muslim family"],["About 1845","Captured, taken to the coast and shipped to Pernambuco, in northeast Brazil"],["1845–1847","Enslaved by a baker, then put to work on a trading ship from Rio de Janeiro"],["1847","His ship sails to New York. With help from local abolitionists, he escapes."],["1854","His life story is published in Detroit by the abolitionist Samuel Moore"]]},
       "Historians describe his book as the only known life story written by a person who had been enslaved in Brazil.",
       "Enslaved people were not only victims. They built families and communities under extreme limits. They kept and reshaped languages, religions, music and foods from West and Central Africa. Religions such as Candomblé in Brazil and Vodou in Haiti, and many foods and musical forms across the Americas, grew from these traditions. Lesson 5 looks at how they resisted.",
       {tip:"The SlaveVoyages site also has an African Names Database, built from records of people freed from slave ships in the 1800s. It gives some of the people back their names."}
     ]},
     {h:"Where you’ll see this: memory and data", body:[
-      {table:[["Where","What it is"],["SlaveVoyages.org","The free database used in this lesson. You can search voyages, see maps and timelines, and use the African Names Database."],["Enslaved.org","A free site, led by Michigan State University, that links records about individual enslaved people from many archives"],["March 25","The UN’s International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"],["The Ark of Return","A permanent memorial at UN headquarters in New York, unveiled in 2015 and designed by the architect Rodney Leon"]]},
+      {table:[["Where","What it is"],["SlaveVoyages.org","The free database used in this lesson. You can search voyages, see maps and timelines, and use the African Names Database."],["Enslaved.org","A site that links records about individual enslaved people from many archives"],["March 25","The UN’s International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"],["The Ark of Return","A permanent memorial at UN headquarters in New York, unveiled in 2015 and designed by the architect Rodney Leon"]]},
       "Online, numbers about the slave trade are often misquoted, for example in the claim that most captives went to the United States. You can check such claims yourself in the database."
     ]},
     {h:"Common misconceptions", body:[
@@ -554,10 +554,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Samuel Sharpe’s last words", body:[
-      {lead:"On May 23, 1832, Samuel Sharpe was hanged in the town square of Montego Bay, Jamaica."},
+      {lead:"On May 23, 1832, Samuel Sharpe was hanged in Jamaica."},
       "Sharpe was enslaved, a Baptist deacon and a respected preacher. He could read, and he followed the news from Britain about the debate over slavery.",
-      "In late 1831 he planned a strike: after Christmas, enslaved workers would refuse to work unless they were paid. The strike became a revolt across western Jamaica. Colonial forces crushed it, and colonial courts sentenced hundreds of people to death.",
-      "In prison, Sharpe spoke with Henry Bleby, a Methodist missionary. According to Bleby, who later published their talks, Sharpe said: “I would rather die upon yonder gallows than live in slavery.”",
+      "In late 1831 he organized a peaceful strike during the sugar harvest, to protest the conditions of enslaved workers. On December 27, 1831, the strike became a revolt across western Jamaica. Colonial forces crushed it, and colonial courts sentenced hundreds of people to death.",
+      "In prison, Sharpe spoke with Henry Bleby, a missionary. According to Bleby, who later published their talks, Sharpe said: “I would rather die upon yonder gallows than live my life in slavery.”",
       "In 1833 the British Parliament passed the act that ended slavery in its colonies. Jamaica now honors Sharpe as a national hero. This lesson follows the people who fought slavery, on ships, on plantations and in courts, and how it ended."
     ]},
     {h:"Resistance from the start", body:[
@@ -578,7 +578,7 @@ ICA.addUnit({
         "**Nat Turner’s rebellion**, Virginia, 1831.",
         "**The Malê revolt**, Salvador, Brazil, 1835, led by enslaved and free Muslim Africans."
       ]},
-      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike for wages, a form of protest that workers would use again in the industrial world (lesson 9).",
+      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike, a form of protest that workers would use again in the industrial world (lesson 9).",
       "The greatest revolt of all, in the French colony of Saint-Domingue from 1791, destroyed slavery there and created the independent state of Haiti in 1804. Lesson 7 tells that story. For enslavers everywhere, Haiti became a warning. For enslaved people, it became a hope.",
       {key:"Abolition was not a gift from above. Enslaved people’s resistance made slavery costly and dangerous, and it pushed governments to act."}
     ]},
@@ -592,10 +592,10 @@ ICA.addUnit({
       ]},
       "[[abolitionism|Abolitionism]] is the name for these movements. Some aimed first at ending the trade; others demanded immediate freedom for all enslaved people.",
       {h:"A campaign emblem"},
-      "In 1787, the potter Josiah Wedgwood, a member of the London abolition society, made a small medallion for the campaign. It showed a kneeling African man in chains and the words “Am I not a man and a brother?” Supporters wore it as jewelry and set it into snuffboxes. Historians note that the image showed enslaved people kneeling and asking for help, not as people who were already fighting for their own freedom, as the first part of this lesson showed.",
+      "In the late 1780s, the potter Josiah Wedgwood, a well-known abolitionist, made a small medallion for the campaign, using a design from the London abolition society. It showed an enslaved African man and the words “Am I not a man and a brother?” Women wore it in bracelets and as hairpins. Its words asked for sympathy. They did not show enslaved people as people who were already fighting for their own freedom, as the first part of this lesson showed.",
       {h:"In court: Luiz Gama"},
-      {table:[["When","What happened"],["1830","Born free in Salvador, Brazil. His mother was a free African woman."],["1840","At about ten, he is sold illegally into slavery by his father, and taken to São Paulo."],["1847–1848","Learns to read, proves that he was born free and leaves slavery"],["1860s–1882","Works as a self-taught lawyer in São Paulo, winning freedom in court for enslaved people"],["2015","The Brazilian Bar Association recognizes him as a lawyer, 133 years after his death."]]},
-      "Gama used the empire’s own laws, such as the law of 1831 that had banned the slave trade to Brazil, to argue that many people held as slaves had been brought in illegally. Estimates of how many people he helped free vary; the figure most often given is more than 500."
+      {table:[["When","What happened"],["1830","Born in Salvador, Brazil. By his own account he was born free, to a free Black mother."],["1840","At about ten, he is sold illegally into slavery by his father, and taken to São Paulo."],["1847–1848","Learns to read. By 1848 he has left slavery, though how he won his freedom is unclear."],["1860s–1882","Works as a self-taught lawyer in São Paulo, winning freedom in court for enslaved people"],["2015","The Brazilian Bar Association recognizes him as a lawyer, 133 years after his death."]]},
+      "Gama used the empire’s own laws, such as the law of 1831 that had banned the slave trade to Brazil, to argue that many people held as slaves had been brought in illegally. Estimates of how many people he helped free vary; his own estimate was more than 500."
     ]},
     {h:"When did slavery end? A timeline", body:[
       "Abolition came in two steps in most places: first the trade was banned, then slavery itself. Dates differ by country.",
@@ -611,7 +611,7 @@ ICA.addUnit({
       "Freedom in law did not bring equality. Many freed people stayed tied to plantations as poorly paid workers or sharecroppers. Planters and colonial governments brought in [[indentured-labour|indentured laborers]], mostly from India and China, to replace them (lesson 12). Racist laws and ideas continued for generations."
     ]},
     {h:"Where you’ll see this: petitions, boycotts and records", body:[
-      {table:[["Then","Now"],["Petitions with hundreds of thousands of names, sent to Parliament","Online petitions. On the UK Parliament’s petitions website, the government responds to a petition with 10,000 signatures, and Parliament considers it for debate at 100,000."],["Refusing to buy sugar grown by enslaved people","Consumer boycotts, and campaigns that ask buyers to check where products come from"],["Compensation records kept by the British state","UCL’s free Legacies of British Slavery database, where anyone can search who received compensation in the 1830s"],["The news of freedom reaching enslaved people in Texas on June 19, 1865","Juneteenth, a US federal holiday since 2021"]]}
+      {table:[["Then","Now"],["Petitions with hundreds of thousands of names, sent to Parliament","Online petitions. On the UK Parliament’s petitions website, petitions with enough signatures get a response from the government and can be debated in Parliament."],["Refusing to buy sugar grown by enslaved people","Consumer boycotts, and campaigns that ask buyers to check where products come from"],["Compensation records kept by the British state","UCL’s Legacies of British Slavery project, which records who received compensation in the 1830s"],["The news of freedom reaching enslaved people in Texas on June 19, 1865","Juneteenth, a US federal holiday since 2021"]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, completed.** From least to most dangerous: keeping culture and working slowly; breaking tools; escaping; joining a maroon community; revolting on a ship or plantation.",
@@ -692,8 +692,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Four new lights near Jupiter", body:[
-      {lead:"On the night of January 7, 1610, in Padua, Italy, Galileo Galilei pointed a telescope he had built himself at the planet Jupiter."},
-      "Next to it he saw three small, bright points in a line, which he first took for stars. Night after night he drew their positions, and they moved. By January 13 he had counted four.",
+      {lead:"On the night of January 7, 1610, Galileo Galilei pointed a telescope he had built himself at the planet Jupiter."},
+      "Next to it he saw three small, bright points in a line, which he first took for stars. Night after night he drew their positions, and they moved. Within a few nights he had counted four.",
       "He concluded that they were moons going around Jupiter. That was strong evidence that not everything in the sky goes around the Earth.",
       "In March 1610 he published his observations in a short book, *Sidereus Nuncius* (“The Starry Messenger”). He named the moons after the Medici family, the rulers of Florence, whose support he wanted.",
       "His method was simple and new: look carefully, write down what you see, and let others check it with their own telescopes. This lesson follows that method, where it came from, and the ideas about society that grew from it."
@@ -739,8 +739,8 @@ ICA.addUnit({
       ]},
       {ex:"Claim: “The Enlightenment was a purely European event that others later copied.”\n\n1. Find evidence against it: Müteferrika’s press in Istanbul; rangaku in Japan; revolutionaries in Haiti and Latin America who changed the ideas.\n2. Find what is true in the claim: many core texts were written in Europe.\n3. Write a balanced sentence: “Many key Enlightenment texts were written in Europe. But its ideas were debated, changed and extended in many places. Sometimes people took them further than their authors meant.”\n\nCommon mistake: jumping to the opposite claim, that Europe played no special role.", label:"Example: testing a big claim"},
       {h:"Istanbul’s first Ottoman Turkish press"},
-      "İbrahim Müteferrika was born in Transylvania, in today’s Romania, and served the Ottoman state as an official and diplomat. He wrote an essay arguing that printing would help preserve knowledge and strengthen the state.",
-      {table:[["Question","Answer"],["Who allowed it?","Sultan Ahmed III, with the approval of the empire’s chief religious official, the Şeyhülislam"],["What could he print?","Books on history, geography, language and science, but not religious texts"],["First book","An Arabic–Turkish dictionary, printed in 1729"],["How many?","About 17 titles in his lifetime"]]}
+      "İbrahim Müteferrika was born in Transylvania, in today’s Romania, and served the Ottoman state as an official and diplomat. In 1726 he wrote a report on what a printing press could do.",
+      {table:[["Question","Answer"],["Who allowed it?","Sultan Ahmed III, after the empire’s chief religious official and others had seen the report"],["What could he print?","Books on history, geography, language and science, but not religious texts"],["First book","An Arabic–Turkish dictionary, printed in 1729"],["How many?","About 17 titles in his lifetime"]]}
     ]},
     {h:"The limits of the Enlightenment", body:[
       "Enlightenment writers spoke of universal rights, but most did not apply them to everyone.",
@@ -753,7 +753,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-sage" x="10" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Promised</text><text class="s" x="22" y="66">reason over authority</text><text class="s" x="22" y="90">natural rights</text><text class="s" x="22" y="114">consent of the people</text><text class="s" x="22" y="138">toleration</text><text class="s" x="22" y="162">free inquiry</text><rect class="d-rose" x="175" y="10" width="155" height="230" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">Often denied</text><text class="s" x="187" y="66">rights for women</text><text class="s" x="187" y="90">freedom for the</text><text class="s" x="187" y="106">enslaved</text><text class="s" x="187" y="130">equality of peoples</text><text class="s" x="187" y="154">(race hierarchies)</text><text class="s" x="187" y="178">self-rule for</text><text class="s" x="187" y="194">colonized peoples</text></svg>', alt:"Two columns. Promised: reason over authority, natural rights, consent of the people, toleration and free inquiry. Often denied: rights for women, freedom for the enslaved, equal treatment of peoples, and self-rule for colonized peoples.", cap:"The Enlightenment’s promises and the people to whom they were often denied."}
     ]},
     {h:"Where you’ll see this: science you can check", body:[
-      {table:[["What you see","How it links to this lesson"],["“A study published in a peer-reviewed journal”","Scientific journals began in this period. The Royal Society’s *Philosophical Transactions*, first published in 1665, is still published today."],["Online encyclopedias","The *Encyclopédie* tried to collect all useful knowledge. The University of Chicago’s ARTFL project puts it online free, in French."],["Jupiter in the night sky","With binoculars held steady, you can often see up to four of Jupiter’s largest moons as tiny dots. They are the moons Galileo saw, and they are still called the Galilean moons."]]},
+      {table:[["What you see","How it links to this lesson"],["“A study published in a peer-reviewed journal”","Scientific journals began in this period. The Royal Society’s *Philosophical Transactions*, first published in 1665, is still published today."],["Online encyclopedias","The *Encyclopédie* tried to collect all useful knowledge. Today it can be read online, in French."],["Jupiter in the night sky","Jupiter’s four largest moons are the ones Galileo saw, and they are still called the Galilean moons."]]},
       "When a post online says “science proves…”, ask Galileo’s questions: who observed this, how, and can others check it?"
     ]},
     {h:"Common misconceptions", body:[
@@ -832,8 +832,8 @@ ICA.addUnit({
     {h:"“The tree of liberty”", body:[
       {lead:"In June 1802, French officers in Saint-Domingue invited Toussaint Louverture to a meeting, then arrested him."},
       "Toussaint had been born enslaved in the colony. He had become the leading general of the revolution against slavery, and in 1801 he issued a constitution for the colony that banned slavery forever.",
-      "Napoleon’s government saw him as an obstacle to restoring French control. As he was put on a ship to France, according to accounts of the time, Toussaint said: “In overthrowing me, you have cut down in Saint-Domingue only the trunk of the tree of liberty. It will spring up again by the roots, for they are numerous and deep.”",
-      "He died in a cold prison cell in the Jura Mountains of France in April 1803. Within a year, the army of formerly enslaved people that he had led defeated the French and founded Haiti.",
+      "Napoleon’s government saw him as an obstacle to restoring French control. As he was put on a ship to France, according to accounts of the time, Toussaint warned his captors that by overthrowing him they had cut down only the trunk of the tree of liberty in Saint-Domingue. It would grow again from the roots, he said, because they were many and deep.",
+      "He died in a cold prison cell at the Fort de Joux, in eastern France, in April 1803. Within a year, the army of formerly enslaved people that he had led defeated the French and founded Haiti.",
       "This lesson compares four revolutions of this age, and asks of each: who gained freedom, and who did not?"
     ]},
     {h:"An age of revolutions", body:[
@@ -864,7 +864,7 @@ ICA.addUnit({
       {ex:"Task: compare the French demand with Haiti’s means.\n\n1. Find the sum: 150 million francs in 1825, cut to 90 million in 1838.\n2. Find a comparison: the National Library of France notes that 150 million francs was equal to about 15 percent of France’s yearly revenue, and at least ten times Haiti’s.\n3. Conclude: a new state was asked to pay its former colonizer more than ten years of its own revenue for its freedom.\n\nCommon mistake: describing the payment as a normal debt. It was imposed under threat of force as a condition of recognition.", label:"Example: the price of recognition"},
       {h:"A lost document found"},
       "Haiti’s Act of Independence was read aloud on January 1, 1804, and printed soon after. But for two centuries, historians knew of no original printed copy in any archive.",
-      {table:[["Year","What happened"],["1804","Dessalines’s government prints the declaration as a short pamphlet and sends copies abroad."],["2010","Julia Gaffield, a graduate student at Duke University, finds a printed copy among British government papers in the UK National Archives."],["Today","The National Archives shows it online, so anyone can read it."]]}
+      {table:[["Year","What happened"],["1804","Dessalines’s government prints the declaration as a short pamphlet and sends copies abroad."],["2010","Julia Gaffield, a graduate student at Duke University, finds a printed copy in the UK National Archives."],["Today","The copy is kept at the National Archives in Kew, near London."]]}
     ]},
     {h:"Independence in Latin America (1808–1826)", body:[
       "In 1808, Napoleon invaded Spain and removed its king. In Spanish America, local councils took power in the king’s name, and many soon declared independence. Most leaders were [[criollo|criollos]] (creoles): people of Spanish descent born in the Americas, who resented that top posts went to people born in Spain.",
@@ -879,7 +879,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this: holidays and documents", body:[
       {table:[["Date","What people mark"],["January 1","Haiti’s Independence Day. Many Haitian families eat *soup joumou*, a pumpkin soup that, according to tradition, enslaved people had not been allowed to eat. UNESCO added it to its list of intangible cultural heritage in 2021."],["July 4","Independence Day in the United States, the date of the 1776 Declaration"],["July 14","France’s national day, which recalls the storming of the Bastille"],["September 15–16","In Mexico, the president repeats Hidalgo’s call, *el Grito*, on the night of September 15. The 16th is Independence Day."]]},
-      "Many documents in this lesson are online free. The US National Archives shows the Declaration of Independence, and France’s Constitutional Council publishes the text of the Declaration of the Rights of Man."
+      "Many documents in this lesson, such as the Declaration of Independence and the Declaration of the Rights of Man, can be read online."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The American Revolution gave equal rights to everyone.","It protected slavery and excluded women and Indigenous nations."],["The French Revolution ended slavery for good.","France ended slavery in 1794, under pressure from Saint-Domingue. Napoleon brought it back in 1802, until 1848."],["The Haitian Revolution was a copy of the French one.","Enslaved people led it against slavery itself, and it went further than France on equality."],["Latin American independence freed everyone.","Mainly criollo elites gained power. Slavery ended slowly, and many Native communities lost land."],["Revolutions happen because of one cause.","Long-term causes (ideas, debts, inequality) and short-term triggers worked together."]]}
@@ -951,10 +951,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A young woman at the Tomioka mill", body:[
-      {lead:"In 1873, a teenager named Wada Ei left her home in Matsushiro, in today’s Nagano Prefecture, to work at the new Tomioka Silk Mill."},
+      {lead:"In the 1870s, a young woman named Wada Ei went to work at the new Tomioka Silk Mill in Japan."},
       "The Meiji government had opened the mill the year before, with French machines and French experts. It needed young women to learn the new methods and then teach them in other parts of Japan.",
-      "Finding them was hard. According to Wada’s later memoir, the *Tomioka Diary*, many families feared a rumor that the foreigners drank the blood of young women. The rumor probably began because the French staff drank red wine. Her father, a local official, sent her partly to show other families that the mill was safe.",
-      "Later she went home and helped start a silk mill in Matsushiro.",
+      "Finding them was hard. Many families feared a rumor that the foreigners drank the blood of Japanese workers. The rumor probably began because the French staff drank red wine. To calm families, the official who ran the mill, Odaka, brought in his own daughter.",
+      "Wada later wrote a diary about the workers’ life at the mill.",
       "Her story shows that the Industrial Revolution was not only about British inventors. It was also about workers, many of them young women, in many countries. This lesson asks how industry began in Britain and how it spread."
     ]},
     {h:"What changed", body:[
@@ -981,9 +981,9 @@ ICA.addUnit({
       ]},
       "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 11 returns to what this meant for Indian weavers.",
       {h:"When the cotton stopped: Lancashire, 1861–1865"},
-      "During the US Civil War (1861–1865), the Union navy blockaded the ports of the Southern states, and little raw cotton reached Britain. In 1861 many Southern planters and officials had also held back cotton on purpose, hoping to pressure Britain to support the Confederacy. Many Lancashire mills closed or cut hours, and hundreds of thousands of workers lost all or part of their pay. Historians call this the Lancashire Cotton Famine.",
-      {table:[["Date","Event"],["December 31, 1862","At a meeting in Manchester’s Free Trade Hall, workers vote to support the Union and the end of slavery, though the blockade had cost many of them their work."],["January 19, 1863","President Abraham Lincoln writes to the “working-men of Manchester”, praising their stand."],["Today","A statue of Lincoln in Manchester carries words from his letter."]]},
-      "Not all workers shared this view, and some meetings in Lancashire called for Britain to help the South. But the Manchester letter shows how closely cotton tied British workers to enslaved people in the Americas."
+      "During the US Civil War (1861–1865), the Union navy blockaded the ports of the Southern states, and little raw cotton reached Britain. In 1861 many Southern planters and officials had also held back cotton on purpose, hoping to pressure Britain to support the Confederacy. Many Lancashire mills closed or cut hours, and many thousands of workers lost all or part of their pay. Historians call this the Lancashire Cotton Famine.",
+      {table:[["Date","Event"],["December 31, 1862","At a meeting in Manchester’s Free Trade Hall, workers vote to support the Union and the end of slavery, though the blockade had cost many of them their work."],["January 19, 1863","President Abraham Lincoln writes to the “working-men of Manchester”, praising their stand."],["Today","A monument in Manchester shows words from both the workers’ message and Lincoln’s letter."]]},
+      "Not everyone shared this view, and Confederate flags flew in many cotton towns. But the Manchester letter shows how closely cotton tied British workers to enslaved people in the Americas."
     ]},
     {h:"Why Britain first? The main explanations", body:[
       "Historians and economists have debated this question for a long time. They agree on what happened. They disagree on which causes mattered most.",
@@ -1002,7 +1002,7 @@ ICA.addUnit({
         "**Russia** freed its serfs in 1861 and built heavy industry and railways, especially in the 1890s."
       ]},
       "**Japan** is a striking case. After the [[meiji-restoration|Meiji Restoration]] of 1868, the new government set out to build industry quickly. One aim was to make Japan strong enough to resist Western powers, which had forced unequal treaties on it in the 1850s. It sent officials abroad to study, hired foreign experts and built model factories. In 1872 it opened the Tomioka Silk Mill with French machinery and expertise. UNESCO notes that Tomioka helped make Japan the world’s leading exporter of raw silk. Japan’s first railway also opened in 1872. Many state factories were later sold to private companies.",
-      "Wada Ei, from the opening scene, was one of the first women trained at Tomioka.",
+      "Wada Ei, from the opening scene, was one of the women trained at Tomioka.",
       "From about 1870, a [[second-industrial-revolution|Second Industrial Revolution]] brought steel, new chemicals, electric power, the telephone and the oil engine. Germany and the United States led it."
     ]},
     {h:"The costs to the environment", body:[
@@ -1010,7 +1010,7 @@ ICA.addUnit({
       "Burning coal also began the long rise in carbon dioxide in the atmosphere that drives climate change today."
     ]},
     {h:"Where you’ll see this: watts and carbon", body:[
-      {table:[["What you see","How it links to this lesson"],["“W” on a charger or a light bulb","The watt, the unit of power, is named after James Watt."],["“Horsepower” for cars and engines","Watt used this unit to compare his engines with the horses they replaced."],["News about carbon dioxide","Scientists have measured carbon dioxide in the air at Mauna Loa, Hawaiʻi, since 1958, and NOAA, a US government agency, puts the data online free. Levels have passed 420 parts per million, up from about 280 before the Industrial Revolution."],["World Heritage lists","Both the Tomioka Silk Mill and the Derwent Valley Mills of Cromford are UNESCO World Heritage sites."]]}
+      {table:[["What you see","How it links to this lesson"],["“W” on a charger or a light bulb","The watt, the unit of power, is named after James Watt."],["“Horsepower” for cars and engines","Watt developed the idea of horsepower as a unit of power."],["News about carbon dioxide","The scientist Charles David Keeling began measuring carbon dioxide in the air at Mauna Loa, Hawaiʻi, in 1958. Levels rose from 313 parts per million then to more than 400 by 2013. Before the Industrial Revolution, they were about 280."],["World Heritage lists","Both the Tomioka Silk Mill and the Derwent Valley Mills of Cromford are UNESCO World Heritage sites."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, checked.** Almost every object in a modern room was made by machine, and most of the energy came from fossil fuels or electricity. In 1700 the answer would have been the opposite.",
@@ -1092,11 +1092,11 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Six farm workers from Tolpuddle", body:[
-      {lead:"In March 1834, six farm workers from the village of Tolpuddle, in Dorset, England, stood in court for swearing a secret oath."},
-      "Their wages had been cut, and they had formed a society to bargain for better pay. Their leader, George Loveless, was a Methodist preacher.",
+      {lead:"In 1834, six farm workers from the village of Tolpuddle, in Dorset, England, stood in court for swearing a secret oath."},
+      "They had formed a society of farm workers, a kind of early union. Their leader, George Loveless, was a Methodist preacher.",
       "Unions were no longer banned, so the prosecutors used an old law against secret oaths. The judge sentenced all six to seven years’ transportation to the penal colonies in Australia.",
-      "After the sentence, Loveless wrote a short hymn on a scrap of paper. Its chorus ran: “We will, we will, we will be free.”",
-      "Tens of thousands of people marched in London in their support, and petitions gathered hundreds of thousands of signatures. In 1836 the government pardoned them, and over the next few years they came home.",
+      "After the sentence, Loveless wrote lines from a union hymn on a scrap of paper. They were a promise that the workers would one day be free.",
+      "Supporters marched in London, and petitions gathered hundreds of thousands of signatures. In 1836 the government pardoned them, and over the next few years they came home.",
       "Today they are remembered as the Tolpuddle Martyrs. This lesson looks at industrial work and at the movements, like theirs, that tried to change it."
     ]},
     {h:"Industrial cities", body:[
@@ -1135,8 +1135,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u27-l9-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-rose" x="20" y="10" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">A problem</text><text class="s" x="170" y="52" text-anchor="middle">long hours, child labor, accidents</text><rect class="d-gold" x="20" y="92" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="116" text-anchor="middle">Pressure</text><text class="s" x="170" y="134" text-anchor="middle">unions, strikes, petitions, reports</text><rect class="d-soft" x="20" y="174" width="300" height="54" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">A law</text><text class="s" x="170" y="216" text-anchor="middle">for example, the Factory Act of 1833</text><rect class="d-sage" x="20" y="256" width="300" height="64" rx="10" stroke-width="2"/><text x="170" y="280" text-anchor="middle">Enforcement</text><text class="s" x="170" y="298" text-anchor="middle">inspectors; weak at first, so</text><text class="s" x="170" y="314" text-anchor="middle">pressure starts again</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/><path class="d-ink" d="M170 148 L170 170" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/><path class="d-ink" d="M170 230 L170 252" stroke-width="2" marker-end="url(#e2u27-l9-ar)"/></svg>', alt:"Four boxes joined by arrows going down. A problem: long hours, child labor and accidents. Pressure: unions, strikes, petitions and reports. A law, for example the Factory Act of 1833. Enforcement: inspectors, weak at first, so pressure starts again.", cap:"How many labor reforms came about. The cycle often repeated for decades."},
       "Employers and governments often opposed unions with dismissals, police, courts and soldiers. Strikes could end in violence on both sides. Over time, most industrial countries legalized unions.",
       {h:"The matchwomen’s strike, 1888"},
-      {table:[["Question","Answer"],["Where?","The Bryant & May match factory in Bow, East London"],["Who?","About 1,400 women and girls, many of them teenagers"],["Why?","Low pay, heavy fines for small faults, and white phosphorus, which caused a disfiguring bone disease of the jaw called “phossy jaw”"],["What set it off?","In June 1888 the writer Annie Besant published an article, “White Slavery in London”, about the factory. According to accounts of the strike, the company then pressed workers to deny her story, and they refused."],["Result","After about two weeks, the company agreed to end the fines and improve conditions, and the workers formed a union."]]},
-      "Britain banned white phosphorus in matches in 1910."
+      {table:[["Question","Answer"],["Where?","The Bryant & May match factory in Bow, East London"],["Who?","About 1,400 women and girls"],["Why?","Low pay, heavy fines for small faults, and white phosphorus, which caused a disfiguring bone disease of the jaw called “phossy jaw”"],["What set it off?","In June 1888 the writer Annie Besant published an article, “White Slavery in London”, about the factory. According to accounts of the strike, the company then pressed workers to deny her story, and they refused."],["Result","After about two weeks, the company agreed to end the fines and improve conditions, and the workers formed a union."]]},
+      "A British law of 1908 banned white phosphorus in matches from the start of 1911."
     ]},
     {h:"Socialism and other responses", body:[
       "People offered very different answers to the problems of industrial life. Political Science, Unit 13, compares these ideas in detail. Here is their history.",
@@ -1218,10 +1218,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A poem in a lamp", body:[
-      {lead:"On the night of December 29, 1896, in Fort Santiago, Manila, José Rizal wrote a farewell poem."},
-      "Spanish colonial authorities had found him guilty of rebellion. He was to be shot the next morning.",
+      {lead:"In late December 1896, while he was held in Fort Santiago, Manila, José Rizal wrote a farewell poem."},
+      "A Spanish colonial court had found him guilty of rebellion, sedition and conspiracy. He was to be shot within days.",
       "Rizal was a doctor and a writer. His novels criticized Spanish rule and the power of the friars in the Philippines. He had called for reform, not armed revolt, but the colonial government blamed him for the revolution that began that year.",
-      "He hid the poem inside a small alcohol lamp, which was given to his family. On December 30, a Spanish firing squad executed him at Bagumbayan, the field now called Rizal Park.",
+      "He hid the poem inside a small alcohol stove, which was given to his family. On December 30, a firing squad of the Spanish colonial army executed him at Bagumbayan, the field now called Rizal Park.",
       "The untitled poem became known as *Mi último adiós* (“My Last Farewell”). In it, he says goodbye to his homeland.",
       "His death made him a national symbol. This lesson asks how nations were imagined and built in the 1800s, in Europe and beyond."
     ]},
@@ -1241,8 +1241,8 @@ ICA.addUnit({
         "In **1848**, revolutions broke out in France, the German states, the Austrian Empire and the Italian states. Many demanded constitutions and national rights. Most were defeated within a year, but they spread national ideas widely. Historians call them the [[revolutions-of-1848|revolutions of 1848]]."
       ]},
       {h:"Collecting a nation’s stories: the Brothers Grimm"},
-      {table:[["Question","Answer"],["Who?","Jacob and Wilhelm Grimm, scholars of language in the German states"],["What?","*Children’s and Household Tales*, a collection of folk tales, first published in 1812"],["Why?","They hoped to preserve German folk culture at a time when there was no German state, and when French armies controlled much of the German lands."],["How did it grow?","The first volume had 86 tales. The last edition in their lifetime (1857) had more than 200."]]},
-      "Many of the tales were also told in other versions across Europe, and some of the Grimms’ storytellers came from families of French origin. So even a “national” collection had international roots."
+      {table:[["Question","Answer"],["Who?","Jacob and Wilhelm Grimm, scholars of language in the German states"],["What?","*Children’s and Household Tales*, a collection of folk tales, first published in 1812"],["Why?","They wanted to preserve old German stories and to study the history of German poetry."],["How did it grow?","The first volume had 86 tales. The last edition in their lifetime (1857) had more than 200."]]},
+      "Many of the tales were also told in other versions across Europe. So even a “national” collection had international roots."
     ]},
     {h:"Making Italy and Germany", body:[
       "In 1815, the Italian peninsula and the German-speaking lands were divided into many states. By 1871, each was one state. Both were unified mainly by one strong kingdom, through diplomacy and war.",
@@ -1272,7 +1272,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 280"><rect class="d-sage" x="10" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="87" y="36" text-anchor="middle">Nationalism can…</text><text class="s" x="22" y="68">unite people across</text><text class="s" x="22" y="84">regions and classes</text><text class="s" x="22" y="112">demand self-rule</text><text class="s" x="22" y="128">from empires</text><text class="s" x="22" y="156">build schools,</text><text class="s" x="22" y="172">railways, rights</text><text class="s" x="22" y="200">resist colonial rule</text><rect class="d-rose" x="175" y="10" width="155" height="260" rx="10" stroke-width="2"/><text x="252" y="36" text-anchor="middle">…and can</text><text class="s" x="187" y="68">exclude minorities</text><text class="s" x="187" y="96">force one language</text><text class="s" x="187" y="112">on everyone</text><text class="s" x="187" y="140">justify wars and</text><text class="s" x="187" y="156">expansion</text><text class="s" x="187" y="184">rank peoples by</text><text class="s" x="187" y="200">“race” or nation</text></svg>', alt:"Two columns. Nationalism can unite people across regions and classes, demand self-rule from empires, build schools, railways and rights, and resist colonial rule. It can also exclude minorities, force one language on everyone, justify wars and expansion, and rank peoples by race or nation.", cap:"Nationalism has two faces. The same movement can do both."}
     ]},
     {h:"Where you’ll see this: nations around you", body:[
-      {table:[["What you see","How it links to this lesson"],["Animated films of fairy tales","Many, such as *Snow White* (1937), are based on stories from the Grimm collection."],["National anthems at sports events","Anthems, like flags and national holidays, were mostly created or made official in the last two centuries."],["The Philippine one-peso coin","It shows José Rizal. December 30 is Rizal Day, a national holiday in the Philippines."]]}
+      {table:[["What you see","How it links to this lesson"],["Animated films of fairy tales","Many are based on stories from the Grimm collection."],["National anthems at sports events","Anthems, like flags and national holidays, were mostly created or made official in the last two centuries."],["December 30 in the Philippines","It is Rizal Day, which has marked his death since 1898."]]}
     ]},
     {h:"Common misconceptions", body:[
       "**Your turn 1, checked.** Most national flags, anthems and holidays in use today were created in the 1800s or 1900s. Even very old symbols were often given new meanings then.",
@@ -1355,8 +1355,8 @@ ICA.addUnit({
     {h:"One word in a treaty", body:[
       {lead:"In 1889, Emperor Menelik II of Ethiopia and the Italian government signed the Treaty of Wuchale."},
       "It had two official versions, one in Amharic and one in Italian. In Article 17, the Amharic text said that Ethiopia *could* use Italy to deal with other foreign powers. The Italian text said that Ethiopia *agreed to* do so.",
-      "On the strength of its own wording, the Italian government told the European powers that Ethiopia was an Italian protectorate. Menelik protested to them, and in 1893 he announced that he rejected the treaty.",
-      "Italy’s government answered with war. On March 1, 1896, at Adwa, Menelik’s army defeated the Italian invasion force under General Oreste Baratieri. Empress Taytu Betul, who had opposed the treaty, led her own troops in the campaign.",
+      "On the strength of its own wording, the Italian government told the European powers that Ethiopia was an Italian protectorate. Menelik rejected this reading and refused to accept a protectorate. In 1894 he denounced the treaty.",
+      "Italy’s government answered with war. On March 1, 1896, at Adwa, Menelik’s army defeated the Italian invasion force under General Oreste Baratieri. Empress Taytu Betul led her own troops in the battle.",
       "Ethiopia kept its independence. This lesson looks at how most other states in Africa, Asia and the Pacific lost theirs, and how people resisted."
     ]},
     {h:"What was new about the new imperialism?", body:[
@@ -1392,8 +1392,8 @@ ICA.addUnit({
         "**Central Asia.** The Russian Empire conquered the region’s Muslim states. Its armies took Tashkent in 1865, and by 1873 the emirate of Bukhara and the khanate of Khiva had become Russian protectorates. In 1881, Russian forces under General Mikhail Skobelev stormed the Turkmen fortress of Geok Tepe. They killed thousands of its defenders and of the people who fled.","**Japan** also became an imperial power. It took Taiwan from Qing China in 1895, after a war, and its army fought Taiwanese resistance for years. It took control of Korea after its war with Russia in 1905 and annexed Korea in 1910. International Studies, Unit 1, follows this story."
       ]},
       {h:"“Kūʻē”: Hawaiians petition against annexation"},
-      "After the overthrow of 1893, Queen Liliʻuokalani gave up her authority under protest, “to avoid any collision of armed forces and perhaps the loss of life”, and asked the US government to undo what its representatives had done.",
-      {table:[["When","What happened"],["1897","A treaty to annex Hawaiʻi goes to the US Senate."],["1897","Hawaiian groups gather more than 21,000 signatures against annexation. The petitions are headed *Kūʻē*, “to oppose”."],["1897–1898","The petitions are presented in Washington, and the treaty does not win enough votes."],["1898","Congress annexes Hawaiʻi by a joint resolution instead, during the war with Spain."],["1996","The scholar Noenoe Silva finds the petitions in the US National Archives, and they become widely known in Hawaiʻi again."]]}
+      "After the overthrow of 1893, Queen Liliʻuokalani gave up her authority under protest, “to avoid any collision of armed forces, and perhaps the loss of life”, and asked the US government to undo what its representatives had done.",
+      {table:[["When","What happened"],["1897","A treaty to annex Hawaiʻi goes to the US Senate."],["1897","Hawaiian groups gather more than 21,000 signatures against annexation. The petitions are headed *Kūʻē*, “to oppose”."],["1897–1898","The petitions are presented in Washington, and the treaty does not win enough votes."],["1898","Congress annexes Hawaiʻi by the Newlands Resolution instead."]]}
     ]},
     {h:"Resistance", body:[
       "Colonized peoples resisted in many ways. They used war, talks, religion, strikes and writing.",
@@ -1418,7 +1418,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-gold" x="10" y="10" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">Who decided?</text><text class="s" x="170" y="54" text-anchor="middle">governments, rulers, companies, officers</text><rect class="d-sage" x="10" y="96" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="120" text-anchor="middle">Who benefited?</text><text class="s" x="170" y="140" text-anchor="middle">shareholders, settlers, states, some local elites</text><rect class="d-rose" x="10" y="182" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="206" text-anchor="middle">Who paid?</text><text class="s" x="170" y="226" text-anchor="middle">forced laborers, taxpayers, famine victims</text></svg>', alt:"Three stacked boxes with questions. Who decided? Governments, rulers, companies, officers. Who benefited? Shareholders, settlers, states, some local elites. Who paid? Forced laborers, taxpayers, famine victims.", cap:"Three questions to ask about any colonial policy, instead of a “balance sheet”."}
     ]},
     {h:"Where you’ll see this: museums and memory", body:[
-      {table:[["What you see","How it links to this lesson"],["News about museums returning objects","In 1897, British forces attacked Benin City, in today’s Nigeria, and took thousands of bronze and ivory works. Since 2022, Germany and other countries have transferred ownership of many of them to Nigeria."],["Digital Benin","A free website, launched in 2022, that brings together records of more than 5,000 objects from Benin held in museums around the world"],["Adwa Victory Day","A public holiday in Ethiopia each March"],["Straight-line borders on a map of Africa","Many were drawn in agreements between colonial powers after the Berlin Conference, as this lesson explained."]]}
+      {table:[["What you see","How it links to this lesson"],["News about museums returning objects","In 1897, British forces attacked Benin City, in today’s Nigeria, and took many bronze and ivory works. Since 2022, Germany and other countries have transferred ownership of many of them to Nigeria."],["Digital Benin","A free website, launched in 2022, that brings together records of more than 5,000 objects from Benin held in museums around the world"],["Adwa Victory Day","A public holiday across Ethiopia that marks the battle"],["Straight-line borders on a map of Africa","Many were drawn in agreements between colonial powers after the Berlin Conference, as this lesson explained."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Berlin Conference drew Africa’s borders.","It set rules for claiming land; borders came from later treaties between colonial powers."],["Africans did not resist.","Resistance was widespread, from Adwa and Samori Touré to Maji Maji and Yaa Asantewaa."],["Famines in colonial India were purely natural disasters.","Droughts set them off, but colonial policies on exports, taxes and relief made them far deadlier. These policies are on record."],["Colonialism can be judged as a balance sheet.","Most historians reject this; they ask who decided, who benefited and who paid."],["Only European states built empires.","The United States and Japan also took colonies in this period."]]}
@@ -1493,9 +1493,9 @@ ICA.addUnit({
     {h:"Twenty-one years in Fiji", body:[
       {lead:"In 1893, a young man from northern India named Totaram Sanadhya met a recruiter who promised him easy, well-paid work."},
       "According to his own account, he did not understand that he was signing a contract to work for five years in Fiji, a British colony in the South Pacific, thousands of kilometers away.",
-      "He was taken to a sugar plantation. There, he wrote, the work was hard, the overseers were harsh, and workers who broke the rules were fined or jailed.",
-      "Totaram finished his contract and stayed on in Fiji as a free man for many years. He returned to India in 1914.",
-      "That year he published a book in Hindi about his 21 years in Fiji, with help from the journalist Benarsidas Chaturvedi. It became part of the campaign in India that ended indentured emigration a few years later.",
+      "He was taken to a sugar plantation. There, he wrote, the work was hard and the overseers were harsh.",
+      "Totaram finished his contract and stayed on in Fiji for many years, as a small farmer and a priest. He returned to India in 1914.",
+      "That year he published a book in Hindi about his 21 years in Fiji. It became a main source for the campaign in India to end the indenture system.",
       "His journey was one of millions in the first globalization. This lesson follows those journeys, the technology that made them possible, and the laws that tried to stop some of them."
     ]},
     {h:"A shrinking world", body:[
@@ -1524,7 +1524,7 @@ ICA.addUnit({
       {warn:"Be careful with the word “free” migration. Many Europeans also traveled on borrowed money, and many Asian migrants moved freely without contracts. Indenture was one important system among several."},
       {h:"Poems on the walls: Angel Island"},
       "From 1910, US officials held many arriving Chinese migrants at an immigration station on Angel Island, in San Francisco Bay, while they questioned them under the Chinese Exclusion Act. Some waited for weeks or months.",
-      {table:[["Question","Answer"],["What did they leave?","Poems in classical Chinese, carved or written on the wooden walls of the barracks"],["What do the poems say?","They speak of homesickness, anger at being held, and hope for a better life."],["When were they found again?","In 1970, a park ranger noticed the carvings in the old building, which was about to be torn down."],["Today","The station is a museum, and the poems have been collected and translated."]]}
+      {table:[["Question","Answer"],["What did they leave?","Poems in Chinese, carved or written on the wooden walls of the barracks"],["What do the poems say?","They speak of homesickness, anger at being held, and hope for a better life."],["When were they found again?","In 1970, a park ranger noticed the carvings in the old building, which was about to be torn down."],["Today","The station is a museum, and the poems have been collected in books."]]}
     ]},
     {h:"Who gained, who lost, and how it ended", body:[
       "Global markets raised incomes in many places and created new inequalities.",
@@ -1538,7 +1538,7 @@ ICA.addUnit({
       "The first globalization ended with World War I in 1914. War closed borders and cut trade, and most countries suspended the gold standard. World trade then took decades to recover: in 1950 its share of world output was still below the 1913 level, and only by 1973 was it well above it. Unit 24 tells that story."
     ]},
     {h:"Where you’ll see this: cables and clocks", body:[
-      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables of the 1860s and 1870s. TeleGeography’s free Submarine Cable Map shows where they run."],["The time on your phone","In 1884, delegates from 25 countries met in Washington, D.C., and chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, first used in the 1870s and 1880s, began the long-distance food trade you see in supermarkets."]]}
+      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables first laid in the 1850s."],["The time on your phone","In 1884, delegates from 26 countries met in Washington, D.C., and chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, which carried frozen meat from New Zealand to Britain by 1882, began the long-distance food trade you see in supermarkets."]]}
     ]},
     {h:"Looking back: Unit 23 in one view", body:[
       "This unit followed five centuries in which the world became one connected system.",

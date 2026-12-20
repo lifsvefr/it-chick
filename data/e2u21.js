@@ -27,7 +27,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Measuring the Earth with a shadow", body:[
-      {lead:"Around 240 BCE, a scholar in Alexandria, in Egypt, worked out the size of the whole Earth from a shadow."},
+      {lead:"More than 2,200 years ago, a scholar in Alexandria, in Egypt, worked out the size of the whole Earth from a shadow."},
       "His name was Eratosthenes, and he was head of the great library of Alexandria. He is often credited as the first person to use the word *geography* for this kind of study.",
       "According to a later account by the Greek writer Cleomedes, Eratosthenes knew that at noon on the longest day of the year, the sun was directly overhead at Syene, a town to the south (today’s Aswan). At the same moment in Alexandria, a pole cast a short shadow. Its angle was about one fiftieth of a full circle.",
       "So, he reasoned, the distance from Syene to Alexandria must be about one fiftieth of the way around the Earth. That distance was thought to be about 5,000 stadia, so the whole Earth was about 250,000 stadia around.",
@@ -55,9 +55,9 @@ ICA.addUnit({
       "People also change the environment. They clear forests for farms, build dams on rivers, pave land for cities and burn fuels that change the climate. Some of these changes are small. Others reshape whole regions.",
       {ex:"In the 1960s, planners in the Soviet Union decided to take large amounts of water from two rivers, the Amu Darya and the Syr Darya. The water was used to grow cotton in Central Asia. These two rivers fed the Aral Sea, a large lake between today’s Kazakhstan and Uzbekistan.\n\n**Step 1 (people change the environment):** less river water reached the lake, so it began to shrink.\n**Step 2 (the environment changes people’s lives):** fishing towns were left far from the water, and dust and salt blew from the dry lake bed.\n**Step 3 (a geographer’s questions):** Where did the water go? Who decided, and who paid the costs? Which places gained, and which lost?\n\nOne case needs physical geography (rivers, evaporation, climate) and human geography (planning, farming, jobs, health) together. Unit 20 looks at water use in more depth.", label:"Example: the shrinking Aral Sea"},
       "Notice step 3. Geographers do not only describe what happened. They also ask **who decided** and **who was affected**. When the record shows who made a decision, as it does here, a geographer names them.",
-      {h:"The Aral Sea after 1990"},
-      "The story did not end with the shrinking. By about 1990 the lake had split into a smaller northern part and a larger southern part. In 2005, the government of Kazakhstan, with a loan from the World Bank, finished the Kokaral dike. It holds the water of the Syr Darya in the northern part.",
-      {table:[["","Northern part (Kazakhstan)","Southern part"],["Main river","Syr Darya","Amu Darya"],["After 2005","The water rose. According to the World Bank and National Geographic, fish and fishing came back.","It kept shrinking. NASA satellite images showed that its eastern basin had dried up almost completely by 2014."]]},
+      {h:"The Aral Sea after 1987"},
+      "The story did not end with the shrinking. By 1987 the lake had split into a smaller northern part and a larger southern part. In 2005, the government of Kazakhstan finished the Kokaral dike. It holds the water of the Syr Darya in the northern part.",
+      {table:[["","Northern part (Kazakhstan)","Southern part"],["Main river","Syr Darya","Amu Darya"],["After 2005","The water rose, and fish and fishing came back.","It kept shrinking. NASA satellite images showed that its eastern basin had dried up almost completely by 2014."]]},
       "So a government decision changed the lake again, this time to save part of it. Geographers ask the same questions about the dike as about the cotton fields: who decided, which places gained, and which did not?"
     ]},
     {h:"Thinking spatially: patterns and connections", body:[
@@ -148,7 +148,7 @@ ICA.addUnit({
       {lead:"On the night of October 22, 1707, a fleet of British warships was sailing home from the Mediterranean toward the English Channel."},
       "In bad weather, the navigators believed the fleet was safely out at sea. In fact it was near the Isles of Scilly, rocky islands off the southwest tip of England.",
       "Four ships hit the rocks and sank. Historians’ estimates of the dead range from about 1,400 to 2,000 sailors, among them the admiral, Sir Cloudesley Shovell.",
-      "Historians say several errors combined: poor charts, bad weather and mistakes in working out the fleet’s position. Sailors could find their latitude from the sun or the stars. But no one had a reliable way to find longitude at sea.",
+      "Historians say several errors combined: poor charts, poor compasses, cloudy weather and mistakes in working out the fleet’s position. Sailors could find their latitude from the sun or the stars, but clouds hid them for the last part of the voyage. And no one had a reliable way to find longitude at sea.",
       "Disasters like this one pushed the British Parliament to act. In 1714 it offered a prize of up to £20,000 for a practical way to find longitude at sea.",
       "This lesson explains the two numbers the navigators needed, and why the second one was so hard to find."
     ]},
@@ -174,7 +174,7 @@ ICA.addUnit({
       {h:"How a clock solved longitude"},
       "Why was longitude so hard for the sailors of 1707? Because longitude is really a question of **time**. The Earth turns 15° each hour (Lesson 11). If a navigator knows the time at the home port and the local time on the ship, the difference gives the longitude: one hour of difference means 15°.",
       "Local time was easy to find from the sun. The hard part was carrying the home port’s time on a rolling ship, through heat and cold. Pendulum clocks failed at sea.",
-      {table:[["","John Harrison’s sea watch, “H4”"],["Who made it","John Harrison, an English carpenter who taught himself to make clocks"],["The test","A voyage from England to Jamaica in 1761–1762. His son William went with it."],["The result","According to Royal Museums Greenwich, it was only about 5 seconds off when the ship reached Jamaica."],["What that means","5 seconds is 1.25 minutes of longitude: about 2 km at the latitude of Jamaica"]]},
+      {table:[["","John Harrison’s sea watch, “H4”"],["Who made it","John Harrison, an English carpenter who built clocks in his spare time"],["The test","A voyage from England to Jamaica in 1761–1762. His son William went with it."],["The result","It was only about 5 seconds slow when the ship reached Jamaica."],["What that means","5 seconds is 1.25 minutes of longitude: about 2 km at the latitude of Jamaica"]]},
       "Today, phones solve the same problem with very precise clocks in satellites (Lesson 9)."
     ]},
     {h:"Why Greenwich?", body:[
@@ -251,9 +251,9 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A canal moves the world", body:[
-      {lead:"On August 15, 1914, a cargo ship called the SS Ancon made the first official trip through the Panama Canal, from the Atlantic to the Pacific."},
-      "Before the canal, a ship from New York to San Francisco had to sail all the way around South America. The canal cut thousands of kilometers from that trip.",
-      "The United States built the canal after an earlier French attempt failed. Tens of thousands of workers did the hardest digging, many of them from Barbados, Jamaica and other Caribbean islands. According to official US records, more than 5,600 workers died from disease and accidents during the US construction years.",
+      {lead:"On August 15, 1914, a cargo ship called the SS Ancon made the first official trip through the Panama Canal."},
+      "Before the canal, a ship sailing between the Atlantic and the Pacific had to go all the way around the southern tip of South America. The canal made that trip far shorter.",
+      "The United States built the canal after an earlier French attempt failed. Tens of thousands of workers did the hardest digging, most of them from the islands of the West Indies, especially Barbados. About 5,600 workers died from disease and accidents during the US construction years.",
       "No port moved. But the canal changed how hundreds of ports were connected to each other. Some gained a route; others lost one.",
       "Geographers call this a change of **situation**. This lesson explains situation, site and relative location, and comes back to the canal’s effects."
     ]},
@@ -276,7 +276,7 @@ ICA.addUnit({
       "Singapore, in the hook, has a small site with few resources, but an excellent situation on a main sea route. Istanbul, in Türkiye, grew where land routes between Europe and Asia meet a sea route between the Black Sea and the Mediterranean. Panama’s cities grew beside a canal that links two oceans.",
       "Situations change when routes change. Timbuktu, in today’s Mali, was a rich trading city for centuries. It was on routes where camel caravans carried salt, gold and books across the Sahara. From the 1400s, European ships began to trade along the West African coast. Much of the trade moved to the sea, and Timbuktu’s situation became less central. A Moroccan army also captured and looted the city in 1591.",
       {h:"Valparaíso: a port that lost its route"},
-      "Valparaíso, in Chile, shows the other side of the Panama Canal. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Many stopped at Valparaíso for coal, water and trade, and it became the most important port on the Pacific coast of South America.",
+      "Valparaíso, in Chile, shows the other side of the Panama Canal. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Valparaíso was a major stop on that route, and it became one of the most important ports on the Pacific coast of South America.",
       {table:[["","Before 1914","After 1914"],["Main sea route between the Atlantic and the Pacific","Around the southern tip of South America","Through the Panama Canal"],["Valparaíso’s situation","On the main route","Far from the main route"],["What happened","Merchants, banks and immigrants came, and the city grew up the hills above the harbor","Shipping and trade declined"]]},
       "Its site did not change: the same bay and the same steep hills. Its situation did. Today it is still a working port, and its historic quarter has been a UNESCO World Heritage Site since 2003.",
       {ex:"**Site of New Orleans:** low, flat, wet land, partly below sea level. Poor for building.\n**Situation of New Orleans:** near the mouth of the Mississippi River, which links much of the interior of the United States to the Gulf of Mexico. Excellent for trade.\n\n**Conclusion:** the city grew, and still matters, because its situation outweighs the problems of its site. The companion textbook uses this same example.", label:"Example: a poor site, a strong situation"},
@@ -360,8 +360,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"The night the lights went out", body:[
-      {lead:"Just after 4 p.m. on August 14, 2003, the power failed across a huge area of North America."},
-      "About 50 million people in eight US states and the Canadian province of Ontario lost electricity. New York, Detroit and Toronto went dark. Trains and traffic lights stopped, and many people walked home.",
+      {lead:"Just after 4:10 p.m. on August 14, 2003, the power failed across a huge area of North America."},
+      "About 55 million people in eight US states and the Canadian province of Ontario lost electricity. New York, Detroit and Toronto went dark. Trains and traffic lights stopped, and many people walked home.",
       "A joint US–Canada task force later investigated. It found that the failure started in northern Ohio. Power lines run by the company FirstEnergy sagged into trees that had not been cut back. An alarm system in the company’s control room had also failed, so operators did not see the problem in time.",
       "The blackout did not follow any border on a political map. It followed the power grid: an area linked by wires to the same power stations.",
       "Geographers call an area held together by links like these a **functional region**. This lesson explains it, and two other kinds of region."
@@ -394,7 +394,7 @@ ICA.addUnit({
       "Many region names also carry a viewpoint. “Middle East” and “Far East” describe places by their distance from Europe. Some writers prefer “West Asia” or “Southwest Asia and North Africa”. Neither choice is simply right or wrong. Geographers note who uses each name, and why.",
       {h:"Where the name “Middle East” came from"},
       "The name in the hook has a history. Older uses exist, but historians often trace its spread to one magazine article.",
-      {table:[["",""],["Who","Alfred Thayer Mahan, a US naval officer who wrote about sea power"],["When and where","In September 1902, in an article titled “The Persian Gulf and International Relations”, in the London magazine *National Review*"],["What he meant","Roughly the lands around the Gulf between Arabia and Iran, which mattered for Britain’s sea route to India"],["What happened next","Newspapers and governments took up the name, and over the 1900s it came to cover more and more countries"]]},
+      {table:[["",""],["Who","Alfred Thayer Mahan, a US naval officer who wrote about sea power"],["When and where","In September 1902, in an article titled “The Persian Gulf and International Relations”, in the London magazine *National Review*"],["What he meant","Roughly the area between Arabia and India, centered on the Persian Gulf, which mattered for Britain’s sea route to India"],["What happened next","Newspapers and governments took up the name, and over the 1900s it came to cover more and more countries"]]},
       "So the name began as one writer’s view from the outside, about ships and empires. That is typical of perceptual regions: someone names them for a purpose, and the name spreads.",
       {h:"Your turn 1"},
       "Think of a regional name that people use where you grew up or in the news, such as “the north”, “the coast” or “downtown”. In your notes, write where you think its edges are. Would everyone agree?"
@@ -466,10 +466,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A map drawn like a circuit", body:[
-      {lead:"In 1931, Harry Beck, an engineering draftsman who had worked for the London Underground, sketched a new map of the network in his spare time."},
+      {lead:"In 1931, Harry Beck, an employee of the London Underground, sketched a new map of the network in his spare time."},
       "Older maps drew the lines over a street map, at their true distances. In central London the stations were crowded together, and at the edges they were far apart.",
       "Beck drew the network more like an electrical circuit. Lines ran only straight, at right angles or at 45°, and stations were evenly spaced.",
-      "According to the London Transport Museum, the Underground’s managers were unsure at first. In 1933 they printed a small trial run as a pocket map, and passengers liked it so much that it soon had to be reprinted.",
+      "At first the Underground’s managers were unsure. In 1932 they tested 500 copies at a few stations. In January 1933 they issued it as a pocket map, and passengers liked it at once. Within a month, it had to be reprinted.",
       "Beck left out true distance on purpose, and the map became easier to read. Metro maps in many cities still follow his idea, as the hook described."
     ]},
     {h:"Every map is a model", body:[
@@ -508,8 +508,8 @@ ICA.addUnit({
       {ex:"A city’s official map and a map from a residents’ group both show the same neighborhood.\n\n**Official map:** shows main roads, the police station and the market. The informal settlement by the river is shown as empty land.\n**Residents’ map:** shows narrow paths, water taps, a clinic, a school and the houses by the river.\n\n**What does each leave out?** The official map leaves out the homes of many people. The residents’ map leaves out roads outside the neighborhood.\n**Why does it matter?** If planners use only the official map, the people by the river may be left out of plans for water, power and transport. Who makes the map affects who gets counted.", label:"Example: two maps of one neighborhood"},
       "Many maps today are made by volunteers. In OpenStreetMap, a free world map, people add roads, buildings and paths themselves. After disasters, volunteers have used satellite images to map buildings and roads quickly for rescue teams. Open, shared mapping lets many more people decide what appears on the map.",
       {h:"Mapping Haiti in 2010"},
-      "The best-known case came after a magnitude 7.0 earthquake struck Haiti on January 12, 2010.",
-      {list:["**The problem:** detailed maps of Port-au-Prince, the capital, were scarce, and many buildings and roads had been destroyed.","**What volunteers did:** according to the World Bank, hundreds of volunteers around the world traced roads, buildings and camps for displaced people from new satellite images into OpenStreetMap, within weeks.","**Who used it:** rescue teams, aid agencies and the United Nations used the map to find their way and to plan help.","**What came after:** the Humanitarian OpenStreetMap Team was set up to organize volunteer mapping after later disasters."]},
+      "The best-known case came after a powerful earthquake struck Haiti in 2010.",
+      {list:["**The problem:** detailed maps of Port-au-Prince, the capital, were scarce, and many buildings and roads had been destroyed.","**What volunteers did:** volunteers around the world used satellite images to trace the roads, buildings and camps for displaced people into OpenStreetMap, within days.","**Who used it:** aid organizations, among them United Nations agencies and the World Bank, used the map to plan help.","**What came after:** today a nonprofit, the Humanitarian OpenStreetMap Team, organizes volunteer mapping for places in need."]},
       "The Haiti map showed things the older maps left out, such as camps and blocked roads. It is a clear case of who makes a map deciding what appears on it."
     ]},
     {h:"Where you’ll see this", body:[
@@ -582,10 +582,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Measuring Tibet in footsteps", body:[
-      {lead:"In 1865, a schoolteacher from the Himalaya set out to measure the road to Lhasa, in Tibet, by counting his own steps."},
+      {lead:"In 1865, a man from the Himalaya set out to measure the road to Lhasa, in Tibet, by counting his own steps."},
       "His name was Nain Singh. He worked for the Survey of India, the mapping agency of British-ruled India. Tibet’s rulers did not let Europeans in, so the Survey trained local men to travel in disguise, as traders or pilgrims. They were called “pundits”.",
-      {table:[["Tool","What Nain Singh used it for"],["Steps of the same length","Measuring distance: about 2,000 steps to a mile"],["Prayer beads with 100 beads, not the usual 108","Counting: one bead for every 100 steps"],["A prayer wheel","Hiding his notes on the route"],["A sextant and the stars","Finding latitude at night"],["A thermometer in boiling water","Finding height above sea level: water boils at a lower temperature higher up"]]},
-      "He reached Lhasa in January 1866 and recorded its position and height. In 1877 the Royal Geographical Society in London gave him one of its gold medals.",
+      {table:[["Tool","What Nain Singh used it for"],["Steps of the same length","Measuring distance: about 2,000 steps to a mile"],["Prayer beads with 100 beads, not the usual 108","Counting: one bead for every 100 steps"],["A prayer wheel","Hiding his notes on the route"],["Observations of the stars","Finding his position"],["A thermometer in boiling water","Finding height above sea level: water boils at a lower temperature higher up"]]},
+      "He reached Lhasa in January 1866 and recorded its position and height. In 1877 the Royal Geographical Society in London gave him its Patron’s Medal.",
       "Every map starts from real distances like his. Scale is the rule that turns them into centimeters on paper."
     ]},
     {h:"What scale means", body:[
@@ -629,7 +629,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Scale shows up far beyond paper maps.",
-      {table:[["Where","Scale in action"],["Map apps","The scale bar changes as you zoom. Some apps also let you measure a distance by tapping two points."],["Floor plans","Architects often draw at 1:100 or 1:50, so 1 cm on the plan is 1 m or 50 cm in the building."],["Satellite images","The ground size of one pixel, the resolution, works like a scale (Lesson 9)."],["News about “large-scale” events","Here “large-scale” means geographic scale: a large area."]]}
+      {table:[["Where","Scale in action"],["Map apps","The scale bar changes as you zoom. Some apps also let you measure a distance by tapping two points."],["Floor plans","Architects draw plans to scale. At 1:100, for example, 1 cm on the plan is 1 m in the building."],["Satellite images","The ground size of one pixel, the resolution, works like a scale (Lesson 9)."],["News about “large-scale” events","Here “large-scale” means geographic scale: a large area."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A large-scale map shows a large area.","A large-scale map shows a small area in large detail. 1:5,000 is larger scale than 1:5,000,000."],["The scale ratio is in kilometers.","The ratio has no units. Use the same unit on both sides, then convert."],["The ratio stays correct if a map is enlarged.","Enlarging changes the ratio. A bar scale grows with the map and stays correct."],["“Scale” always means the same thing.","Map scale and geographic scale are different ideas, and “large-scale” means opposite things in each."]]}
@@ -690,11 +690,11 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A new map in Boston’s classrooms", body:[
-      {lead:"In March 2017, the public schools of Boston, in the United States, began to put up a different world map in their social studies classrooms."},
+      {lead:"In March 2017, the public schools of Boston, in the United States, began to put up a different world map in their classrooms."},
       "For years, many classrooms had used world maps on the Mercator projection. The school district added maps on the Gall–Peters projection, which shows countries at their true relative sizes.",
-      "According to news reports, students were surprised by how large Africa and South America looked, and how much smaller Europe and North America became.",
-      "District leaders said the change was meant to give students a less Europe-centered view of the world. Some cartographers welcomed the attention to Mercator’s problems but criticized the choice of Gall–Peters, because it stretches shapes so much.",
-      "Both reactions come back later in this lesson. The same debate has since reached the African Union and the United Nations."
+      
+      "Many cartographers have criticized Gall–Peters, because it stretches shapes so much.",
+      "This debate comes back later in this lesson."
     ]},
     {h:"The orange-peel problem", body:[
       {lead:"Try to flatten the peel of an orange without tearing or stretching it. You can’t."},
@@ -712,7 +712,7 @@ ICA.addUnit({
     {h:"Mercator: true angles, stretched areas", body:[
       "In **1569**, the Flemish mapmaker Gerardus Mercator published a world map for sailors. On the [[mercator-projection|Mercator projection]], a line of constant compass direction is a straight line. A navigator could draw a straight line between two ports, read its angle and steer by that compass bearing. For sea travel, this was a great advance.",
       {h:"The 1569 map itself"},
-      {table:[["",""],["Maker","Gerardus Mercator, in the town of Duisburg, in today’s Germany"],["Title (in Latin, shortened)","“A new and enlarged description of the Earth, corrected for the use of sailors”"],["Size","Printed on 18 sheets. Put together, about 2 meters wide."],["Purpose","Sailing by compass: a straight line on the map is a line of constant compass bearing."],["What it could not show","The poles. Mercator drew the far north as a separate small map in one corner."]]},
+      {table:[["",""],["Maker","Gerardus Mercator, in the town of Duisburg, in today’s Germany"],["Title (in Latin, shortened)","“A new and enlarged description of the Earth, corrected for the use of sailors”"],["Size","Printed on 18 sheets. Put together, about 2 meters wide."],["Purpose","Sailing by compass: a straight line on the map is a line of constant compass bearing."],["What it could not show","The poles. Mercator drew the far north as a separate small map."]]},
       "To make this work, Mercator kept the meridians as straight, parallel lines. On a globe, meridians meet at the poles. So the map has to stretch places east–west more and more as they get farther from the equator. To keep shapes right, it stretches them north–south by the same amount. The result: shapes of small areas are right, but **areas grow larger and larger toward the poles**. The poles themselves can’t be shown at all.",
       {ex:"How much does Mercator enlarge areas? The stretch depends on latitude.\n\n- At the equator: about **1×** (no change).\n- At 30°: about **1.3×**.\n- At 60°: about **4×**.\n- At 70°: about **8.5×**.\n- At 80°: about **33×**.\n\nMuch of Greenland is between 60° N and 80° N, so it is drawn many times too large. All of Africa is within about 37° of the equator, so it is drawn only a little too large.\n\n**Real areas:** Greenland is about 2.17 million km². Africa is about 30.4 million km².\n**Ratio:** 30.4 ÷ 2.17 ≈ **14**. Africa is about 14 times larger, but on a Mercator map they look similar.", label:"Example: Greenland and Africa on a Mercator map"},
       "Mercator is still the right tool for some jobs. Sea charts use it. Most online street maps use a version of it, called **Web Mercator**. When you zoom in on a city, streets meet at their true angles and buildings keep their shapes. Within one city the size distortion is tiny. The problem appears when the same projection is used for a **whole-world** map that people use to compare sizes."
@@ -739,7 +739,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Projections are behind every world map on your screen.",
-      {list:["**Web Mercator in map apps.** Most street map apps use Web Mercator. In 2018, Google Maps on computers began to show the whole Earth as a globe when you zoom far out, so country sizes look right at that zoom level.","**Flight paths.** On a flat map, the shortest route between two distant cities usually looks curved. Flight-tracking websites draw routes this way. On a globe, the same route is the shortest line, called a **great circle**.","**Data maps.** Some news and data websites now use equal-area projections, such as Equal Earth, for world maps of data. Before you compare sizes, check which projection a map uses."]}
+      {list:["**Web Mercator in map apps.** Most street map apps use Web Mercator. In 2018, Google Maps on computers began to show the whole Earth as a globe when you zoom far out, so country sizes look right at that zoom level.","**Flight paths.** On a flat map, the shortest route between two distant cities usually looks curved. Flight-tracking websites draw routes this way. On a globe, the same route is the shortest line, called a **great circle**.","**Data maps.** Some organizations use equal-area projections for world maps of data. In 2018, NASA’s Goddard Institute for Space Studies published a map of world temperatures in the Equal Earth projection. Before you compare sizes, check which projection a map uses."]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["There is one correct world map.","Every flat map distorts something. The right projection depends on the purpose."],["Mercator was designed to make some countries look important.","It was designed in 1569 for sailing by compass. Its size distortion follows from the geometry."],["Equal-area maps are perfect.","They keep areas true but distort shapes."],["Projection matters on every map equally.","It matters most for maps of large areas. For a city map, the difference is tiny."]]}
@@ -799,9 +799,9 @@ ICA.addUnit({
    learn:[
     {h:"Charts and maps for Paris, 1900", body:[
       {lead:"In 1900, visitors to the world’s fair in Paris could see a set of bright, hand-drawn charts and maps about Black life in the United States."},
-      "They were made by the sociologist W. E. B. Du Bois, with students and former students of Atlanta University, in the state of Georgia. Today the Library of Congress keeps them.",
-      "Some were thematic maps. One shaded each county of Georgia by its Black population in 1890. Others showed where Black Americans lived, what land they owned and what work they did.",
-      "According to historians, Du Bois wanted to show, with data, both the progress of Black Americans in the 35 years since the end of slavery and the barriers they still faced.",
+      "They were made by the sociologist W. E. B. Du Bois, with students of Atlanta University, in the state of Georgia. Today the Library of Congress keeps them.",
+      "Many were about Black life in the state of Georgia. Some were thematic maps, and others were charts of numbers about people’s lives and work.",
+      "The aim was to show, with data, the progress Black Americans had made in the 35 years since the end of slavery.",
       "A thematic map turns numbers about places into a pattern you can see at once. That is its power, and the reason to read it carefully."
     ]},
     {h:"Maps of one theme", body:[
@@ -827,8 +827,8 @@ ICA.addUnit({
       "A [[proportional-symbol-map|proportional symbol map]] draws a symbol, usually a circle, at each place, sized by its value. A city of 10 million gets a large circle; a town of 50,000 gets a small one. Proportional symbols suit **counts** at points, such as city populations, cars at border crossings or tons of cargo at ports. Make sure the legend says whether the circle’s **area** or its **width** matches the value; readers judge area.",
       {ex:"A map shows two cities with circles. City X has 4 million people; City Y has 1 million.\n\n**If the circle’s area matches the population:** X’s circle has 4 times the area of Y’s. Its width is only 2 times as large, because area grows with the square of the width (2 × 2 = 4).\n**If the circle’s width matches the population:** X’s circle is 4 times as wide, so its area is 16 times as large (4 × 4). X looks 16 times bigger, not 4 times.\n\nReaders judge circles mostly by area. So the honest choice is to scale the **area** to the value. Good maps say so in the legend.", label:"Example: how big should the circle be?"},
       {h:"A map millions checked every day"},
-      "In January 2020, Lauren Gardner, an engineering professor at Johns Hopkins University in the United States, and her graduate student Ensheng Dong built an online map of COVID-19 cases.",
-      {table:[["",""],["Launched","January 22, 2020"],["Map type","Mostly proportional symbols: a red circle for each country or area, sized by the number of reported cases"],["Data","Reports from governments and health agencies around the world, collected every day"],["Users","Millions of people, news organizations and governments"],["Ended","Johns Hopkins stopped collecting new data in March 2023"]]},
+      "In early 2020, a team at Johns Hopkins University in the United States built an online map of COVID-19 cases.",
+      {table:[["",""],["Launched","Early 2020"],["Map type","Mostly proportional symbols: a red circle for each country or area, sized by the number of reported cases"],["Data","Reports from governments and health agencies around the world, collected every day"],["Users","People, news organizations and governments around the world"],["Ended","Johns Hopkins later stopped collecting new data"]]},
       "The circles showed **counts**. So countries with many people, and with a lot of testing, had big circles. To compare the risk in two countries, readers needed **rates**, such as cases per 100,000 people.",
       {h:"Your turn 1"},
       "Find a choropleth map in a news story or a statistics office website. In your notes, write whether it shows counts or rates, and what its class breaks are."
@@ -844,7 +844,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Thematic maps are some of the most common maps you meet online.",
-      {table:[["Where","Kind of map"],["Election night maps in the news","Choropleths of results by area. Remember that land area is not people."],["Weather apps","Temperature and pressure maps with isolines, and radar maps of rain"],["Health and statistics websites","Choropleths of rates, such as deaths per 100,000 people"],["Our World in Data","A free website with world choropleth maps on many topics. Many of its maps let you switch between totals and values per person."]]}
+      {table:[["Where","Kind of map"],["Election night maps in the news","Choropleths of results by area. Remember that land area is not people."],["Weather apps","Temperature and pressure maps with isolines, and radar maps of rain"],["Health and statistics websites","Choropleths of rates, such as deaths per 100,000 people"],["Our World in Data","A free website with world choropleth maps on many topics"]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The darkest area on a map has the biggest problem.","Check whether the map shows counts or rates. Counts often just show where many people live."],["Big colored areas mean many people.","Large areas can be nearly empty. Area and population are different."],["The colors and breaks are neutral.","Class breaks and palettes change the impression. Read the legend."],["John Snow’s map alone proved cholera spreads through water.","The map showed a pattern. His comparison of two water companies’ customers was the stronger test."]]}
@@ -904,7 +904,7 @@ ICA.addUnit({
       "The crew did not seem to notice. The plane flew hundreds of kilometers into Soviet airspace, over the Kamchatka Peninsula and near Sakhalin Island.",
       "A Soviet fighter jet shot it down. All 269 people on board were killed.",
       "According to an investigation by ICAO, the United Nations’ civil aviation agency, the plane’s autopilot had most likely been left on a fixed compass heading instead of following its planned route.",
-      "About two weeks later, the US government announced that GPS, a satellite navigation system it was building for its military, would be open to civilian aircraft once it was ready.",
+      "After the disaster, President Ronald Reagan announced that GPS, a satellite navigation system the US was building for its military, would be open to civilian use once it was ready.",
       "Today the same system, and others like it, is in almost every phone."
     ]},
     {h:"Remote sensing: seeing from above", body:[
@@ -926,7 +926,7 @@ ICA.addUnit({
       "The satellites only send; they don’t receive anything from your phone. A phone becomes a tracking device only when an app or company stores and shares the position the phone has calculated. Phones also use Wi-Fi networks and mobile phone towers to find their position faster, especially indoors. Digital Foundations, Unit 5 explains [[location-services|location services]] and how to control them ({{location-privacy|location privacy}}).",
       {tip:"Under open sky, phone positions are often accurate to a few meters. Tall buildings, trees and being indoors make them less accurate, because signals are blocked or bounce off surfaces."},
       {h:"GPS for everyone"},
-      {table:[["When","What happened"],["1983","After the loss of Flight 007, the US government says that GPS will be open to civilian aircraft."],["1995","GPS is declared fully operational."],["Until 2000","The US military deliberately makes the public signal less accurate, a policy called Selective Availability. According to the US government’s GPS website, positions were then accurate only to about 100 meters."],["May 2000","President Bill Clinton ends Selective Availability. Ordinary receivers become several times more accurate almost at once."],["Today","Phones combine GPS with Galileo, GLONASS, BeiDou and other signals."]]},
+      {table:[["When","What happened"],["1983","After the loss of Flight 007, the US government says that GPS will be open to civilian use."],["1995","GPS is declared fully operational."],["Until 2000","The US military deliberately makes the public signal less accurate, a policy called Selective Availability. According to the US government’s GPS website, positions were then accurate only to about 100 meters."],["May 2000","President Bill Clinton ends Selective Availability. Ordinary receivers become several times more accurate almost at once."],["Today","Phones combine GPS with Galileo, GLONASS, BeiDou and other signals."]]},
       "So the accuracy in your pocket comes from government decisions as well as from technology."
     ]},
     {h:"GIS: maps as layers of data", body:[
@@ -949,7 +949,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Remote sensing, GNSS and GIS are part of many everyday apps.",
-      {list:["**The blue dot on your map**: GNSS signals, helped by Wi-Fi networks and phone towers.","**Ride-hailing and delivery apps**: they use your position to match you with a driver or rider, and they keep records of trips. Check what each app stores and for how long.","**Weather apps and TV forecasts**: satellite images of clouds, storms and smoke.","**Free satellite viewers**: NASA Worldview shows recent satellite images of the whole Earth, and the European Copernicus Browser shows images from Sentinel satellites. Both are free to use."]}
+      {list:["**The blue dot on your map**: GNSS signals, helped by Wi-Fi networks and phone towers.","**Ride-hailing and delivery apps**: they use your position to match you with a driver or rider, and they keep records of trips. Check what each app stores and for how long.","**Weather apps and TV forecasts**: satellite images of clouds, storms and smoke.","**Free satellite viewers**: the European Union’s Copernicus Browser shows images from its Sentinel satellites. Copernicus data are free to use."]}
     ]},
     {h:"Key terms", body:[
       {terms:["remote-sensing","gnss","gis","map-layer","location-services"]}
@@ -1006,7 +1006,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Two names for one rock", body:[
-      {lead:"On October 25, 2019, tourists climbed Uluru, the great rock in the center of Australia, for the last time. The next day, the climb closed for good."},
+      {lead:"In October 2019, tourists climbed Uluru, the great rock in the center of Australia, for the last time. On October 26, 2019, the climb closed for good."},
       "For the Anangu, the Aboriginal people of the area, Uluru is a sacred place. They had long asked visitors not to climb it.",
       "The date was chosen with care. On October 26, 1985, the Australian government had handed the title to the land back to the Anangu, who then leased it back to the national park.",
       "The rock’s names tell the same story. In 1873, a surveyor, William Gosse, named it Ayers Rock, after Sir Henry Ayers, a leading politician of South Australia. The Anangu name, Uluru, is much older.",
@@ -1041,7 +1041,7 @@ ICA.addUnit({
       "Similar stories exist elsewhere. During the First World War, in 1916, Britain and France made a secret agreement, the Sykes–Picot Agreement. It set out how to divide Ottoman lands in the Middle East between them. Later borders in that region were shaped by British and French rule. In South Asia, the border between India and Pakistan was drawn in 1947 by a British commission in a few weeks.",
       {h:"Five weeks to draw a border"},
       "The 1947 border in South Asia shows how such lines were made.",
-      {table:[["",""],["Who drew it","Cyril Radcliffe, a British lawyer, chairman of the two boundary commissions for Punjab and Bengal"],["His experience","According to most accounts, he had never been to India before"],["Time","He arrived in July 1947 and had about five weeks"],["Who set the deadline","The British government and the last viceroy, Lord Mountbatten, who brought independence forward to August 1947"],["Announced","August 17, 1947, two days after independence"],["What followed","Millions of people crossed the new borders in both directions, and violence killed hundreds of thousands or more. Historians’ estimates differ widely."]]},
+      {table:[["",""],["Who drew it","Cyril Radcliffe, a British lawyer, chairman of the two boundary commissions for Punjab and Bengal"],["His experience","According to most accounts, he had never been to India before"],["Time","He arrived in July 1947 and had about five weeks"],["Who set the deadline","The British government and the last viceroy, Lord Mountbatten, who brought independence forward to August 1947"],["Announced","August 17, 1947, two days after independence"],["What followed","Between 12 and 20 million people crossed the new borders in both directions, and violence killed hundreds of thousands or more. Historians’ estimates of the dead differ widely."]]},
       "Radcliffe drew the line, but the British government set the timetable that left little time for a careful job. Naming who decided what is part of reading any border.",
       {ex:"Look at a political map of Africa and find a border that is a long straight line, for example between Egypt and Libya, or across the Sahara.\n\n**Step 1. Ask:** does it follow a river, a mountain range or a language border? Straight lines usually follow none of these.\n**Step 2. Ask:** who drew it, and when? Many straight lines in the Sahara were drawn by colonial governments along lines of latitude or longitude.\n**Step 3. Ask:** what did it change for people living there? Herders, traders and families found themselves split between two colonies, and later between two countries.", label:"Example: reading a straight border"}
     ]},
@@ -1116,7 +1116,7 @@ ICA.addUnit({
    learn:[
     {h:"The day of two noons", body:[
       {lead:"On Sunday, November 18, 1883, many towns in the United States and Canada had noon twice."},
-      "Until then, most towns kept their own local sun time, and the railroads used dozens of different times. Timetables were confusing, and so was changing trains.",
+      "Until then, most towns kept their own local sun time, and the railroads used many different times. Timetables were confusing, and so was changing trains.",
       "The railroad companies agreed on a plan by William F. Allen, an editor of railroad timetables. North America would use a few standard time zones, each one hour apart.",
       "On that Sunday, clocks were reset to the new standard time. In towns in the eastern part of a zone, the clocks went back by a few minutes, so they reached noon a second time.",
       "It was the railroads’ decision, not a law. US time zones became law only in 1918.",
@@ -1142,7 +1142,7 @@ ICA.addUnit({
       {list:["**China** spans about 60° of longitude, which would be about four hours of sun time. But the whole country officially uses one time, UTC+8. In the far west, the sun can rise very late by the clock.","**India** uses one zone, UTC+5:30: a half-hour offset that is between the sun times of its east and west.","**Nepal** uses UTC+5:45, one of the few offsets with 45 minutes.","**Russia**, the largest country by area, uses many zones from west to east."]},
       {h:"Spain: an hour ahead of the sun"},
       "The railroads of 1883 chose time for practical reasons. Spain shows that time can also follow politics.",
-      {table:[["",""],["Longitude","Most of mainland Spain is west of the Greenwich meridian, like Great Britain and Portugal."],["Time zone","UTC+1 in winter: the same as France and Germany, and one hour ahead of Portugal and Great Britain"],["Since when","1940, when the government of the dictator Francisco Franco moved the clocks forward one hour, to match Germany"],["Effect","The sun rises and sets late by the clock. In Galicia, in the far west, the sun sets around 22:00 in midsummer."],["Debate","According to news reports, a Spanish parliamentary commission recommended a return to the time of Portugal and Great Britain in 2013, but the clocks have not been changed."]]},
+      {table:[["",""],["Longitude","By the sun, mainland Spain belongs in the same time zone as Great Britain and Portugal."],["Time zone","UTC+1 in winter: the same as France and Germany, and one hour ahead of Portugal and Great Britain"],["Since when","1940, when the government of the dictator Francisco Franco moved the clocks forward one hour, to match Germany"],["Effect","The sun rises and sets late by the clock. In Vigo, in Galicia in the far west, the sun sets around 22:15 in midsummer."],["Debate","According to news reports, a Spanish parliamentary commission recommended a return to the time of Portugal and Great Britain in 2013, but the clocks have not been changed."]]},
       "Many places also use [[daylight-saving|daylight saving time]], moving clocks forward one hour in summer. Many countries, especially near the equator, do not. Those that do often change on different dates. So the difference between two cities can change during the year. Always check the current offset for the date you need.",
       {h:"Your turn 1"},
       "Choose two cities on different continents. Look up their current UTC offsets. In your notes, work out the time in the second city when it is 08:00 in the first, using UTC as a middle step."
@@ -1161,7 +1161,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Time zones are built into many of the tools you use.",
-      {list:["**Your phone’s clock** usually sets its time and time zone automatically, from the mobile network or the internet. It changes them when you travel.","**Online calendars** usually store meeting times in UTC and show each person their own local time.","**Flight tickets** show departure and arrival in local times, as in the Seoul–Honolulu example.","**Pilots and air traffic controllers** use UTC, which they often call “Zulu” time, so that everyone uses the same clock.","**Daylight saving changes**: when one country changes its clocks and another doesn’t, a regular meeting between them can move by an hour for a few weeks."]}
+      {list:["**Your phone’s clock** usually sets its time and time zone automatically, from the mobile network or the internet. It changes them when you travel.","**Online calendars** show each person a meeting in their own local time.","**Flight tickets** show departure and arrival in local times, as in the Seoul–Honolulu example.","**Pilots and air traffic controllers** use UTC, which they often call “Zulu” time, so that everyone uses the same clock.","**Daylight saving changes**: when one country changes its clocks and another doesn’t, a regular meeting between them can move by an hour for a few weeks."]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Time zones are exact 15° strips.","They follow borders and governments’ choices, so they bend and some offsets are half or quarter hours."],["Every country uses daylight saving time.","Many don’t, and those that do change on different dates."],["The date line is a treaty line along 180°.","It roughly follows 180° but bends around countries, and no treaty fixes it."],["Going west across the date line, you go back a day.","Going west, you go forward a day. Going east, you go back a day."]]}
@@ -1223,8 +1223,8 @@ ICA.addUnit({
     {h:"Inside the cone", body:[
       {lead:"On August 13, 2004, Hurricane Charley struck the west coast of Florida, in the United States."},
       "Forecast maps from the US National Hurricane Center had shown a cone: the area where the center of the storm was likely to go. A line through the middle of the cone pointed toward the Tampa Bay area.",
-      "Instead, Charley suddenly grew stronger and turned toward the coast earlier. It struck near Punta Gorda, about 150 km south of Tampa, as a Category 4 hurricane.",
-      "Punta Gorda had been inside the cone all along. But according to a study of how people read the 2004 forecasts, many people in the region had watched the center line and felt safe.",
+      "Instead, Charley suddenly grew stronger and turned toward the coast earlier. It struck near Punta Gorda, farther south, as a Category 4 hurricane.",
+      "Punta Gorda had been inside the cone all along. But many people there were not prepared, because they had expected the storm to hit farther north.",
       "The map was not wrong. Many readers did not know what its symbols showed. This lesson puts together the questions that help with any map."
     ]},
     {h:"Five questions for any map", body:[
@@ -1240,7 +1240,7 @@ ICA.addUnit({
       {ex:"**The map:** “Flood risk, Lower Valley District, 2024”. Made by a national water agency. Scale 1:40,000. Legend: dark blue = flooded at least once in 10 years; light blue = at least once in 100 years. A school and a clinic are marked.\n\n**1. What and where?** A flood-risk map of one district. 1:40,000 is a large-scale map, so it shows a small area in detail. On the map, the school is 2.5 cm from the river. 2.5 × 40,000 = 100,000 cm = **1 km**.\n\n**2. How flattened?** The area is small, so the projection makes little difference.\n\n**3. Symbols:** a choropleth-like map of zones, using the chance of flooding, which is a rate over time, not a count of floods. The school is in the light-blue zone; the clinic is in the dark-blue zone.\n\n**4. Data and date:** a named agency, 2024. Flood risk can change with new dams, more paved land or changes in rainfall, so check for updates.\n\n**5. Who and why?** A government agency that plans flood protection. Its purpose is safety planning.\n\n**Conclusion:** the clinic is at higher risk than the school. A planner could ask the agency how the zones were calculated, and whether the clinic needs protection or a new site.", label:"Example: reading a flood-risk map with five questions"},
       "Notice that the five questions led to a useful conclusion and to good follow-up questions. That is the purpose of the routine.",
       {h:"The hurricane cone, read with the five questions"},
-      {table:[["Question","The cone from the opening"],["What and where?","The likely path of a storm’s center over the next few days, on a regional map"],["How flattened?","The area is regional, so the projection makes little difference."],["What do the symbols show?","The cone shows where the **center** may go. According to the National Hurricane Center, the center stays inside it about 60 to 70 percent of the time. Wind, rain and flooding can reach far outside the cone."],["Data and date?","Forecasts are updated several times a day, so an old map can be dangerously out of date."],["Who and why?","A government weather agency, for public safety. Local emergency officials decide who must leave."]]},
+      {table:[["Question","The cone from the opening"],["What and where?","The likely path of a storm’s center over the next few days, on a regional map"],["How flattened?","The area is regional, so the projection makes little difference."],["What do the symbols show?","The cone shows where the **center** may go. Wind, rain and flooding can reach far outside the cone."],["Data and date?","Forecasts are updated often, so an old map can be dangerously out of date."],["Who and why?","A government weather agency, for public safety. Local emergency officials decide who must leave."]]},
       "Question 3 is the one many people skipped in 2004."
     ]},
     {h:"Example: a viral world map", body:[

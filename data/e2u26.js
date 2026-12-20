@@ -25,7 +25,7 @@ ICA.addUnit({
    learn:[
     {h:"A finger bone in a Siberian cave", body:[
       {lead:"In 2008, Russian archaeologists digging in Denisova Cave, in the Altai Mountains of Siberia, found a tiny piece of a finger bone."},
-      "It was smaller than a fingernail. From its shape, nobody could tell what kind of human it came from.",
+      "It was very small. From its shape, nobody could tell what kind of human it came from.",
       "A small sample went to Svante Pääbo’s laboratory in Leipzig, Germany, where researchers had learned to read DNA from very old bones. In 2010, the team, with the geneticist Johannes Krause, reported a surprise. The DNA matched neither our species nor the Neanderthals.",
       "According to the researchers, the bone came from a child of a group of humans that no one had known about. They named the group after the cave: the **Denisovans**.",
       "A whole branch of the human family had been found, not from a skull, but from DNA. This lesson shows how finds like this one keep changing what we know about our own species."
@@ -67,7 +67,7 @@ ICA.addUnit({
       "[[ancient-dna|Ancient DNA]] means genetic material taken from old bones or teeth. It has changed this field since about 2010. Pääbo received the Nobel Prize in Physiology or Medicine in 2022 for this work.",
       {h:"One girl, two kinds of parent"},
       "In 2018, the same research group reported another small bone from Denisova Cave. Its DNA showed something no one had seen before:",
-      {table:[["Question","What the researchers reported"],["Who was she?","A girl who was at least 13 years old when she died"],["When did she live?","About 90,000 years ago"],["Her mother","A Neanderthal"],["Her father","A Denisovan"],["What it shows","Different kinds of human met and had children together, as the DNA of people today also shows"]]},
+      {table:[["Question","What the researchers reported"],["Who was she?","A girl who was at least 13 years old when she died"],["When did she live?","Between about 120,000 and 80,000 years ago"],["Her mother","A Neanderthal"],["Her father","A Denisovan"],["What it shows","Different kinds of human met and had children together, as the DNA of people today also shows"]]},
       {warn:"Be careful with words like “more advanced” or “less evolved”. Neanderthals made tools, used fire, buried some of their dead and made ornaments. Scientists no longer describe them as simple. Our species survived and theirs did not, but the reasons are still debated: climate, numbers, disease and competition have all been suggested."}
     ]},
     {h:"Life as foragers", body:[
@@ -78,7 +78,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this: the deep past in your news feed", body:[
       "Research on early humans reaches people in several everyday ways.",
-      {table:[["Where","What you see","What to remember"],["News headlines","“New find rewrites human history”","Usually one date or one place has moved. Check the range, and whether other experts agree."],["DNA-testing services","Some companies tell customers what share of their DNA came from Neanderthals","For people with ancestors outside Africa, studies put it at about 1 to 2 percent. Each company’s figure is an estimate."],["Health news","In 2020, Hugo Zeberg and Svante Pääbo reported that a stretch of DNA inherited from Neanderthals was linked to a higher risk of severe COVID-19","According to their study, it is common in South Asia and less common in Europe. Genes from the deep past can still matter today."],["Museum websites","The Smithsonian’s free “Human Origins” site shows fossils and the dates scientists give them","Look for “about” and for ranges, as this lesson taught."]]},
+      {table:[["Where","What you see","What to remember"],["News headlines","“New find rewrites human history”","Usually one date or one place has moved. Check the range, and whether other experts agree."],["DNA-testing services","Some companies tell customers what share of their DNA came from Neanderthals","For people with ancestors outside Africa, studies put it at a small share. Each company’s figure is an estimate."],["Health news","Studies that link some stretches of DNA inherited from Neanderthals or Denisovans to health today","Genes from the deep past can still matter today."],["Museum websites","Natural history museums show fossils online, with the dates scientists give them","Look for “about” and for ranges, as this lesson taught."]]},
       "The finger bone from Denisova Cave was once only a news story about a strange find. Today it is part of the human family tree in textbooks."
     ]},
     {h:"Common misconceptions", body:[
@@ -187,8 +187,8 @@ ICA.addUnit({
       {h:"Seeds saved twice"},
       "Vavilov’s idea of a seed bank is still in use. The **Svalbard Global Seed Vault**, in the Arctic in Norway, opened in 2008. Gene banks around the world store backup copies of their seeds there. Its first withdrawal shows why:",
       {ol:[
-        "**Saved:** ICARDA, an international crop research center, kept a large gene bank near Aleppo, in Syria. It held wheat, barley, lentils and other crops of the Fertile Crescent, and it sent backup copies to Svalbard.",
-        "**Cut off:** the war in Syria made it impossible to run the gene bank near Aleppo.",
+        "**Saved:** ICARDA, an international crop research center, kept a large gene bank in Syria, and it sent backup copies of its seeds to Svalbard.",
+        "**Cut off:** the war in Syria made it impossible to run the gene bank there.",
         "**Withdrawn:** in 2015, ICARDA asked for some of its seeds back. It was the first withdrawal from the vault.",
         "**Regrown:** the seeds were planted in Lebanon and Morocco, so the collection could be rebuilt."
       ]},
@@ -251,7 +251,7 @@ ICA.addUnit({
       {lead:"On September 19, 1991, two German hikers, Erika and Helmut Simon, saw a brown body in melting ice high in the Ötztal Alps, near the border between Austria and Italy."},
       "They thought it was a climber who had died in an accident. It turned out to be a man who had died about 5,300 years ago. By then, people in the region had been farming for a long time.",
       "Scientists call him **Ötzi**, after the valley. His body, clothes and tools were kept by the ice, so researchers have studied him more closely than almost any other ancient person.",
-      "His last meals included meat and einkorn, an early domesticated wheat. His teeth show decay and gum disease.",
+      "His last meals included meat and einkorn, an early domesticated wheat. His teeth show a lot of decay.",
       "He did not die of old age. In 2001, an X-ray showed a stone arrowhead in his left shoulder.",
       "Ötzi’s body is a record of early farming life: its food, its illnesses and its violence. This lesson reads records like his."
     ]},
@@ -280,13 +280,13 @@ ICA.addUnit({
       ]},
       {h:"One body, many clues"},
       "Ötzi, from this lesson’s opening scene, shows what bioarchaeology can find in a single person:",
-      {table:[["Evidence","What researchers found","What it suggests"],["Stomach and gut","Meat and einkorn wheat; eggs of a parasitic worm","A diet with farmed grain, and an infection common in settled communities"],["Teeth","Cavities and gum disease","Starchy food took a toll, as the list above says"],["DNA (2023 study)","Most of his ancestry came from early farmers whose ancestors lived in Anatolia","Farming people had moved into Europe, as Lesson 2 described"],["Copper axe","A rare and valuable metal tool","Possibly a sign of status; researchers debate what it meant"],["Arrowhead","A stone arrowhead in his shoulder","He was killed by another person"]]},
+      {table:[["Evidence","What researchers found","What it suggests"],["Stomach and gut","Meat and einkorn wheat; a parasitic worm (whipworm)","A diet with farmed grain, and an infection common in settled communities"],["Teeth","Many cavities","Starchy food took a toll, as the list above says"],["DNA (2023 study)","Most of his ancestry came from early farmers whose ancestors lived in Anatolia","Farming people had moved into Europe, as Lesson 2 described"],["Copper axe","A valuable metal tool","Probably useful both as a tool and as a sign of status"],["Arrowhead","A stone arrowhead in his shoulder","He was killed by another person"]]},
       {h:"A case from North America"},
-      "The same patterns appear far from Europe. At **Dickson Mounds**, in Illinois, researchers led by Alan Goodman and George Armelagos compared people buried there before and after their communities came to rely on maize, between about 950 and 1300 CE. According to their studies, after the change:",
+      "The same patterns appear far from Europe. At **Dickson Mounds**, in Illinois, researchers compared people buried there before and after their communities turned to intensive farming, between about 950 and 1350 CE. According to their studies, after the change:",
       {list:[
-        "more children’s teeth showed lines of poor growth, a sign of hunger or illness in childhood;",
-        "more bones showed signs of infection;",
-        "people on average died younger."
+        "more teeth showed defects in the enamel;",
+        "more people had anemia (too little iron in the blood);",
+        "more bones showed damage, and more spines showed wear."
       ]},
       {warn:"These are averages. Some regions show little change or even improvement. And the evidence comes from skeletons that survived and were dug up, which may not be a fair sample of everyone."}
     ]},
@@ -305,7 +305,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this: the farming deal today", body:[
       "The gains and costs of early farming are still part of daily life.",
-      {table:[["Where","What you see","Link to the lesson"],["Your plate","According to a 2019 FAO report, about 6,000 plant species have been grown for food, but only 9 make up about two-thirds of all crop production","Farmers’ narrow diets, on a world scale"],["The dentist","Sugary and starchy food still causes cavities","The tooth decay in early farmers’ skeletons"],["Health news","Health agencies such as the WHO watch for diseases that pass from animals to people","Zoonotic diseases began with close contact between people and animals"],["Data websites","Our World in Data, a free website, has charts of how average human height has changed","Height is one way researchers measure health"]]},
+      {table:[["Where","What you see","Link to the lesson"],["Your plate","About 6,000 plant species are commonly used for food. Yet wheat alone is a staple food in over 97% of countries","Farmers’ narrow diets, on a world scale"],["The dentist","Sugary and starchy food still causes cavities","The tooth decay in early farmers’ skeletons"],["Health news","Health agencies such as the WHO watch for diseases that pass from animals to people","Zoonotic diseases began with close contact between people and animals"],["Data websites","Researchers publish charts of how average human height has changed","Height is one way researchers measure health"]]},
       "Ötzi himself is in the South Tyrol Museum of Archaeology in Bolzano, Italy, and the museum’s website explains what researchers have learned from him."
     ]},
     {h:"Common misconceptions", body:[
@@ -367,10 +367,9 @@ ICA.addUnit({
    learn:[
     {h:"A pattern in the dates", body:[
       {lead:"In the late 1950s, Tatiana Proskouriakoff, an architect and artist who had become an expert on Maya art, was studying carved stone monuments from Piedras Negras, a Maya city in Guatemala."},
-      "At the time, most experts, such as J. Eric S. Thompson, thought Maya inscriptions were mainly about calendars, gods and the stars.",
-      "Proskouriakoff noticed a pattern. The monuments formed groups, and the dates in each group never covered more than about one human lifetime.",
-      "Each group began with a date marked by one special sign. Some years later came a date marked by a different sign. She argued that they recorded the birth of a ruler and the day the ruler came to power.",
-      "Her article, published in 1960, showed that Maya texts told the history of real kings and queens. Most experts came to accept it.",
+      "At the time, most experts thought Maya inscriptions were mainly about calendars, gods and the stars.",
+      "Proskouriakoff noticed a pattern in the dates carved on the monuments. She argued that the dates were historical: they marked events in the lives of real rulers. From them she worked out a line of seven rulers over about 200 years.",
+      "Her article, published in 1960, showed that Maya texts told the history of real kings and queens. It helped open the way for scholars to read the texts.",
       "Her discovery raises this lesson’s questions: why did cities and states need writing, and what did people write down?"
     ]},
     {h:"From village to city", body:[
@@ -386,9 +385,8 @@ ICA.addUnit({
       "Southern Mesopotamia did not become one state at first. It had many [[city-state|city-states]]: each city ruled its own farmland and villages, with its own ruler and its own main god. Cities such as Ur, Lagash and Kish competed and often fought over land and water.",
       "Mesopotamian cities were unequal. Law collections from the region, such as the laws of King Hammurabi of Babylon (1700s BCE), set different penalties for free people and enslaved people. Rulers and temples owned large estates and controlled much of the labor.",
       {h:"One injury, three penalties"},
-      "The laws of Hammurabi were carved on a tall stone. A French expedition found it in 1901 at Susa, in today’s Iran, where an Elamite king had carried it as war booty centuries later. It is now in the Louvre in Paris. Three of its laws deal with the same injury:",
-      {table:[["Law","If a man destroys the eye of…","The penalty"],["196","a free man of the upper class","His own eye is destroyed"],["198","a commoner","He pays one mina of silver"],["199","another man’s enslaved worker","He pays half the enslaved person’s price, to the owner"]]},
-      "The same injury had three different prices. The law itself recorded how unequal the city was.",
+      "The laws of Hammurabi were carved on a tall stone. A French expedition found it in 1901 at Susa, in today’s Iran, where an Elamite king had probably carried it as war booty centuries later. It is now in the Louvre in Paris. Law 196 says that if a man of the upper class blinds the eye of another such man, his own eye shall be blinded. Other laws set different penalties when the person hurt had a lower rank.",
+      "The same injury had different prices. The law itself recorded how unequal the city was.",
     ]},
     {h:"Many early centers", body:[
       "Mesopotamia was not the only place, or the only model. Cities and states appeared in several regions, mostly on their own.",
@@ -412,7 +410,7 @@ ICA.addUnit({
       {key:"Writing was invented in several places, mostly to help states and temples count and control resources. It later carried laws, beliefs, stories and history."}
     ]},
     {h:"Where you’ll see this: old scripts on new screens", body:[
-      {table:[["Where","What you see","Link to the lesson"],["Unicode, the standard that lets phones show text","Cuneiform signs were added in 2006, and Egyptian hieroglyphs in 2009","Ancient scripts can now be typed and searched like any other text"],["Chinese writing","Modern Chinese characters grew from the writing of the Shang oracle bones","One of the oldest writing systems still in use"],["Online archives","The Cuneiform Digital Library Initiative, run by universities, shows photos and readings of clay tablets for free","You can see Uruk’s accounts yourself"],["Your receipts and bank app","Lists of goods, amounts and dates","Much of today’s writing is still record-keeping, as at Uruk"]]},
+      {table:[["Where","What you see","Link to the lesson"],["Unicode, the standard that lets phones show text","Cuneiform signs and Egyptian hieroglyphs have both been added","Ancient scripts can now be typed and searched like any other text"],["Chinese writing","Modern Chinese characters grew from the writing of the Shang oracle bones","Of the four writing systems invented separately, the only one still in use"],["Online archives","The Cuneiform Digital Library Initiative, run by scholars at universities and research institutes, puts photos and texts of clay tablets online","You can see Uruk’s accounts yourself"],["Your receipts and bank app","Lists of goods, amounts and dates","Much of today’s writing is still record-keeping, as at Uruk"]]},
       {tip:"Emoji are pictures that stand for things, a little like the earliest signs on clay. But a string of emoji does not record a spoken language word for word, so by this lesson’s definition it is not full writing."}
     ]},
     {h:"Common misconceptions", body:[
@@ -471,10 +469,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"An army under a field", body:[
-      {lead:"In March 1974, during a drought, farmers in Lintong, near the city of Xi’an in China, were digging a well."},
+      {lead:"In March 1974, farmers in Lintong, near the city of Xi’an in China, were digging a well."},
       "A few meters down, they found pieces of a life-sized clay figure.",
-      "Archaeologists soon realized that the farmers had found part of the burial complex of Qin Shi Huang, the First Emperor of China. Pits near his tomb hold an army of clay soldiers, with horses, chariots and real bronze weapons. Estimates put the soldiers at about 8,000, and digging still continues.",
-      "The figures were made from standard parts, then finished by hand. Many carry the names of the workshops or foremen who made them.",
+      "Archaeologists soon realized that the farmers had found part of the burial complex of Qin Shi Huang, the First Emperor of China. Pits near his tomb hold an army of clay soldiers, with horses, chariots and real bronze weapons. Estimates put the soldiers at more than 8,000, and most of the figures are still in the ground.",
+      "The figures were made from standard parts, then finished by hand. Workshops marked their names on the pieces, and some sculptors signed theirs.",
       "The clay army shows the two sides of empire in this lesson: a state that could organize work and set standards on a huge scale, and the forced labor of the many people it made build for one ruler."
     ]},
     {h:"What an empire is, and who made them", body:[
@@ -489,8 +487,8 @@ ICA.addUnit({
       "Darius organized the empire into provinces called [[satrapy|satrapies]]. A governor, the satrap, collected taxes and kept order. Royal officials checked on the satraps. Roads linked the provinces to the center. Herodotus described the **Royal Road** from Sardis (in western Türkiye) to Susa (in Iran): 111 stations over about 2,500 km. He wrote that neither snow, rain, heat nor darkness stopped the royal messengers from finishing their part of the route quickly.",
       "The Persian kings usually let conquered peoples keep their own languages, gods and many local laws. In return, the people had to obey and pay [[tribute]]: payments from the conquered to the ruler. This made rule cheaper. Persian kings still crushed revolts by force.",
       {h:"Darius tells his own story"},
-      "Darius left his own account of how he came to power. He had it carved high on a cliff at Bisotun (Behistun), in western Iran, in about 520 BCE.",
-      {table:[["Question","Answer"],["Where","On a cliff above the road from Mesopotamia to the Iranian plateau"],["Languages","Three: Old Persian, Elamite and Babylonian, all in cuneiform"],["What it says","How Darius took the throne and defeated the revolts that followed. He claims he fought 19 battles and captured 9 rebel kings in a single year."],["Later use","In the 1830s and 1840s, the British officer Henry Rawlinson climbed the cliff to copy the text. Because it gives the same text in three languages, it helped scholars learn to read cuneiform."]]},
+      "Darius left his own account of how he came to power. He had it carved high on a cliff at Bisotun (Behistun), in western Iran, some time after he took power in 522 BCE.",
+      {table:[["Question","Answer"],["Where","On a cliff above the road from Mesopotamia to the Iranian plateau"],["Languages","Three: Old Persian, Elamite and Babylonian, all in cuneiform"],["What it says","How Darius took the throne and defeated the revolts that followed. He claims he fought 19 battles against rebels in a single year."],["Later use","In the 1830s and 1840s, the British officer Henry Rawlinson climbed the cliff to copy the text. Because it gives the same text in three languages, it helped scholars learn to read cuneiform."]]},
       "Like Ashoka’s edicts, it is a ruler’s own version of events. It names the rebels he defeated and punished, and it presents every victory as the will of his god, Ahuramazda.",
       {warn:"You may read that the Cyrus Cylinder, a clay text from 539 BCE, is “the first charter of human rights”. Historians of the period reject this. It is a royal text that praises Cyrus and his god for taking Babylon, in a style that Mesopotamian kings had used before. It shows a policy of tolerance toward local temples, not a statement of rights."},
       {ex:"Darius’s messengers covered about 2,500 km. A walker covers about 30 km a day.\n**Walking time:** 2,500 ÷ 30 ≈ 83 days, close to three months.\n**Relay riders:** each station was about a day’s walk apart, but a rider covers that distance much faster, and a fresh rider takes over at each station.\n**Result:** news from the edge of the empire reached the king in days, not months. That made it possible to send orders and troops in time.", label:"Example: why roads and relays mattered"}
@@ -520,7 +518,7 @@ ICA.addUnit({
       {key:"Empires held together through a mix of force, money, roads, officials, shared rules and beliefs. When that mix failed, they broke apart, usually for several reasons at once."}
     ]},
     {h:"Where you’ll see this: empires in everyday things", body:[
-      {table:[["Where","What you see","Link to the lesson"],["A post office in New York City","Carved over the James A. Farley Post Office: “Neither snow nor rain nor heat nor gloom of night stays these couriers from the swift completion of their appointed rounds”","Adapted from Herodotus’s description of the Persian royal messengers. It is often called the US Postal Service’s motto, but it is not an official one."],["Your calendar app","July and August","Named after Julius Caesar and the first emperor, Augustus"],["Your phone charger","Since December 2024, the European Union has required many new phones and other devices sold there to use the same USB-C charging port","Like Qin’s one standard for script and measures, a shared standard makes things work across a large area"],["A free website","ORBIS, made at Stanford University, calculates how long a journey across the Roman Empire took, by road, river or sea","Roads and travel time held empires together"]]},
+      {table:[["Where","What you see","Link to the lesson"],["A post office in New York City","Carved over the James A. Farley Post Office: “Neither snow nor rain nor heat nor gloom of night stays these couriers from the swift completion of their appointed rounds”","Adapted from Herodotus’s description of the Persian royal messengers. It is often called the US Postal Service’s motto, but it is not an official one."],["Your calendar app","July and August","Named after Julius Caesar and the first emperor, Augustus"],["Your phone charger","The European Union now requires many new phones and other devices sold there to use the same USB-C charging port","Like Qin’s one standard for script and measures, a shared standard makes things work across a large area"],["A free website","Some research websites calculate how long a journey across the Roman Empire took, by road, river or sea","Roads and travel time held empires together"]]},
       "The clay soldiers from this lesson’s opening scene are now part of a UNESCO World Heritage site, and photos of them are easy to find online. When you see them, remember the workers behind them as well as the emperor."
     ]},
     {h:"Common misconceptions", body:[
@@ -580,7 +578,7 @@ ICA.addUnit({
       {lead:"In 629 CE, a young Buddhist monk named Xuanzang left Chang’an, the capital of Tang China, and headed west. Travel out of the country was forbidden, so he went without permission."},
       "He wanted better copies of Buddhist texts. The Chinese translations he had studied disagreed with each other, and he hoped to find the originals in India, where the Buddha had taught.",
       "He crossed the deserts and mountains of Central Asia along the Silk Roads. Then he spent years in India, studying at the great monastery of Nalanda.",
-      "In 645 he came home with hundreds of texts; according to Chinese records, there were 657. The emperor forgave him, and Xuanzang spent the rest of his life translating texts into Chinese with a team of helpers.",
+      "In 645 he came home with hundreds of texts; according to Chinese records, there were 657. The emperor welcomed him, and Xuanzang spent the rest of his life translating texts into Chinese with a team of helpers.",
       "His journey shows the main ideas of this lesson. Religions traveled with people, along trade routes, and they changed as they were translated."
     ]},
     {h:"How historians study religion", body:[
@@ -610,8 +608,8 @@ ICA.addUnit({
         "**Migration.** People carry their faith when they move, as Jewish communities did across the Mediterranean, the Middle East and beyond."
       ]},
       {h:"Coins as evidence"},
-      "Coins show how a ruler’s faith could change. Aksum was one of the first states in Africa south of the Sahara to mint its own coins, and they record King Ezana’s change of religion:",
-      {table:[["","Early in Ezana’s reign","Later in his reign"],["Symbol on his coins","A crescent and disc, linked to the older gods of Aksum","A cross: among the earliest coins anywhere to carry one"],["His stone inscriptions","Thank the god Mahrem","Thank the God of heaven, in Christian terms"]]},
+      "Coins show how a ruler’s faith could change. Aksum minted its own coins from about 270 CE, and they record King Ezana’s change of religion:",
+      {table:[["","Early in Ezana’s reign","Later in his reign"],["Symbol on his coins","A crescent and disc, linked to the older gods of Aksum","A cross: among the earliest coins anywhere to carry one"]]},
       "The coins traveled with traders across the Red Sea and the Indian Ocean. So they also announced the king’s new faith far beyond Aksum.",
     ]},
     {h:"Changing as they traveled", body:[
@@ -631,7 +629,7 @@ ICA.addUnit({
       {warn:"A whole religion did not persecute anyone: specific rulers, officials and groups did. History names those who acted and avoids blaming all followers of a faith, across all times, for what some of them did."}
     ]},
     {h:"Where you’ll see this: faiths on your screen", body:[
-      {table:[["Where","What you see","Link to the lesson"],["Your calendar app","Holidays from many traditions, such as Diwali, Vesak, Hanukkah, Christmas and Eid al-Fitr","Many of these dates follow lunar calendars, so they move. Eid comes about 11 days earlier each year on the usual calendar."],["Meditation apps","The word “Zen”","It comes, through Japanese, from the Chinese “Chan”, which comes from a Sanskrit word for meditation: one word that traveled with Buddhism"],["Free museum websites","The Diamond Sutra, a Buddhist text printed in China in 868 CE and found in a cave near Dunhuang","The oldest known printed book with a date. The British Library and the International Dunhuang Programme show it online."],["News and data","The Pew Research Center’s 2025 report on how the world’s religions changed from 2010 to 2020","Free online, with charts by region. It is a good source for numbers, not for which faith is true."]]},
+      {table:[["Where","What you see","Link to the lesson"],["Your calendar app","Holidays from many traditions, such as Diwali, Vesak, Hanukkah, Christmas and Eid al-Fitr","Many of these dates follow lunar calendars, so they move. Eid comes earlier each year on the usual calendar."],["Meditation apps","The word “Zen”","It comes, through Japanese, from the Chinese “Chan”, which comes from a Sanskrit word for meditation: one word that traveled with Buddhism"],["Free museum websites","The Diamond Sutra, a Buddhist text printed in China in 868 CE and found in a cave near Dunhuang","The oldest known printed book with a date. The British Library and the International Dunhuang Programme show it online."],["News and data","Reports by research centers on how the world’s religions are changing","Look for charts by region. Such reports are a source for numbers, not for which faith is true."]]},
       "Xuanzang carried his texts on foot and by horse. Today the same texts can be read on a phone, in many languages."
     ]},
     {h:"Common misconceptions", body:[
@@ -815,10 +813,10 @@ ICA.addUnit({
    learn:[
     {h:"A silver tree in Karakorum", body:[
       {lead:"In late 1253, a Flemish friar named William of Rubruck reached the camp of Möngke, the Great Khan and a grandson of Chinggis Khan, in Mongolia."},
-      "He had traveled for months across the steppe from the Black Sea, carrying letters from King Louis IX of France.",
-      "In Karakorum, the Mongol capital, he met a goldsmith from Paris, Guillaume Boucher. Mongol armies had captured Boucher in their raids on Hungary and brought him east to work for the khans.",
+      "He had traveled for months across the steppe from the Black Sea, carrying letters.",
+      "In Karakorum, the Mongol capital, he met a metalsmith from Paris, Guillaume Boucher. Mongol armies had captured Boucher in their invasion of eastern Europe in 1241–1242 and brought him east to work for the khans.",
       "According to William’s own account, Boucher had built a great silver tree for Möngke’s palace. Pipes inside it poured out wine, fermented mare’s milk and other drinks.",
-      "In May 1254, William took part in a debate that Möngke ordered between Christians, Muslims and Buddhists, with judges to listen.",
+      "In May 1254, William took part in a debate that Möngke encouraged between Christians, Muslims and Buddhists, with three judges, one from each faith.",
       "William saw two sides of the empire: its captives, and its openness to many faiths. Both are part of this lesson."
     ]},
     {h:"The steppe and its peoples", body:[
@@ -850,7 +848,7 @@ ICA.addUnit({
       "Communication depended on the [[yam-system|yam]], a system of relay stations on the main roads. The OpenStax textbook describes stations about a day apart, with fresh horses, rest areas and supplies. Under Chinggis’s son Ögedei, merchants and envoys could use them too. Official travelers carried metal or wooden passes, called *paiza*, which showed they were under the khan’s protection.",
       {h:"A pass in the khan’s name"},
       "The Metropolitan Museum of Art in New York has a paiza from Yuan China, made in the late 1200s.",
-      {table:[["Question","Answer"],["Material","Iron, with letters inlaid in silver"],["Script","Phags-pa, a script made for the Mongol rulers of China"],["What it says","In the Met’s translation: “By the strength of Eternal Heaven, an edict of the Emperor. He who has no respect shall be guilty.”"],["What it did","A holder could demand horses, food and help at yam stations, and officials who refused could be punished"]]},
+      {table:[["Question","Answer"],["Material","Iron, with letters inlaid in silver"],["Script","Phags-pa, a script made for the Mongol rulers of China"],["What it says","That it is an order of the emperor, given by the strength of Eternal Heaven, and that people must respect it"],["What it did","A holder could demand horses, lodging and supplies at yam stations"]]},
       {ex:"**Problem:** a governor in Persia needs orders from the Great Khan in Mongolia, thousands of kilometers away.\n**Tool 1, the yam:** a rider changes horses at each station and passes the message to the next rider.\n**Tool 2, the paiza:** the rider shows a pass at each station, so he gets horses and food without delay.\n**Tool 3, local officials:** the governor’s staff are Persian scribes who know local taxes and law.\n**Result:** central orders reached distant provinces fast, while daily rule stayed in local hands. Compare the Persian Royal Road in Lesson 5.", label:"Example: one message across the empire"},
       "Religious policy was flexible. Mongol rulers patronized Buddhist, Muslim, Christian and Daoist leaders. Over time, many Mongols adopted the religions of the people they ruled. The rulers of the Ilkhanate in Persia became Muslim in the 1290s, and the Golden Horde did so in the 1300s. Kublai Khan in China favored Tibetan Buddhism.",
       "The debate that William of Rubruck saw in Karakorum, in this lesson’s opening scene, is one example of this patronage.",
@@ -868,7 +866,7 @@ ICA.addUnit({
       {warn:"Avoid two opposite myths: that the Mongols were only destroyers, and that they were simply builders of a peaceful world market. The evidence supports neither alone. And modern Mongolians are not responsible for wars waged by thirteenth-century rulers."}
     ]},
     {h:"Where you’ll see this: Mongol words and passes", body:[
-      {table:[["Where","What you see","Link to the lesson"],["A passport","A printed request that officials let the holder pass “without delay or hindrance”","Like a paiza, it asks for safe passage in the name of a government"],["The English word “horde”","Often used for a large crowd","It comes from a Turkic and Mongolian word for a ruler’s camp or court, as in “Golden Horde”. The name of the Urdu language comes from the same word."],["A flight to Mongolia","The main airport near Ulaanbaatar is named after Chinggis Khaan","Many Mongolians honor him as a founder of their nation, while historians also record the destruction of his wars"],["A free museum website","The Metropolitan Museum of Art shows its paiza online","You can study the object and its inscription yourself"]]},
+      {table:[["Where","What you see","Link to the lesson"],["A passport","A printed request that officials let the holder travel safely","Like a paiza, it asks for safe passage in the name of a government"],["The English word “horde”","Often used for a large crowd","It comes from the Turkic word *ordu* or *orda*, meaning “army”. The name of the Urdu language comes from the same word."],["A flight to Mongolia","The main airport near Ulaanbaatar is named after Chinggis Khaan","Many Mongolians honor him as a founder of their nation, while historians also record the destruction of his wars"],["A free museum website","The Metropolitan Museum of Art shows its paiza online","You can study the object and its inscription yourself"]]},
       "William of Rubruck’s report, from this lesson’s opening scene, is available free online in English translation. Reading it is a good way to meet the empire through the eyes of someone who was there."
     ]},
     {h:"Common misconceptions", body:[
@@ -959,7 +957,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 368"><defs><marker id="e2u26-l9-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="20" y="8" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">India, by 628 CE</text><text class="s" x="170" y="49" text-anchor="middle">zero and place value</text><rect class="d-sage" x="20" y="80" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="102" text-anchor="middle">Baghdad, about 820s CE</text><text class="s" x="170" y="121" text-anchor="middle">al-Khwarizmi explains them</text><rect class="d-lup" x="20" y="152" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="174" text-anchor="middle">North Africa and Spain</text><text class="s" x="170" y="193" text-anchor="middle">merchants and scholars use them</text><rect class="d-soft" x="20" y="224" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="246" text-anchor="middle">Italy, 1202 CE</text><text class="s" x="170" y="265" text-anchor="middle">Fibonacci’s Liber Abaci</text><rect class="d-panel" x="20" y="296" width="300" height="52" rx="8" stroke-width="2"/><text x="170" y="318" text-anchor="middle">Europe, 1200s–1500s</text><text class="s" x="170" y="337" text-anchor="middle">slowly replace Roman numerals</text><path class="d-ink" d="M170 60 L170 78" stroke-width="2" marker-end="url(#e2u26-l9-ar)"/><path class="d-ink" d="M170 132 L170 150" stroke-width="2" marker-end="url(#e2u26-l9-ar)"/><path class="d-ink" d="M170 204 L170 222" stroke-width="2" marker-end="url(#e2u26-l9-ar)"/><path class="d-ink" d="M170 276 L170 294" stroke-width="2" marker-end="url(#e2u26-l9-ar)"/></svg>', alt:"Five boxes in a column, joined by downward arrows. India, by 628 CE: zero and place value. Baghdad, about 820s CE: al-Khwarizmi explains them. North Africa and Spain: merchants and scholars use them. Italy, 1202 CE: Fibonacci’s Liber Abaci. Europe, 1200s to 1500s: they slowly replace Roman numerals.", cap:"The journey of our numerals. Each step took decades or centuries."},
       {ex:"**India, by 628 CE:** Brahmagupta writes rules for zero and negative numbers. Indian mathematicians use place value with nine digits and a sign for zero.\n**Baghdad, about 820s CE:** al-Khwarizmi writes a book explaining calculation with Indian numerals.\n**North Africa and Spain:** merchants and scholars use the system; the digit shapes develop into the forms called *ghubar* numerals.\n**Italy, 1202 CE:** Leonardo of Pisa (Fibonacci), who learned the numerals in North Africa, explains them in his book *Liber Abaci*.\n**Europe, 1200s–1500s:** the system slowly replaces Roman numerals for calculation.\n**Name today:** [[hindu-arabic-numerals|Hindu-Arabic numerals]], which credits both stages of the journey.", label:"Example: the journey of zero"},
       {h:"A book that survived in translation"},
-      "Al-Khwarizmi’s book on Indian numerals is lost in Arabic. It survives only in a Latin translation made in Europe in the 1100s. One copy begins with the words “Dixit Algorizmi”: “Algorizmi says”. Readers took his name for the method itself, which is how “algorithm” began. Without the translators, we would not have the book at all.",
+      "Al-Khwarizmi’s book on Indian numerals is lost in Arabic. It survives only in Latin versions made in Europe in the 1100s. One copy begins with the words “Dixit Algorizmi”: “Algorizmi says”. Readers took his name for the method itself, which is how “algorithm” began. Without the translators, we would not have the book at all.",
       "In the 1100s, scholars in Toledo, in Spain, and in Sicily put many Arabic books into Latin. Gerard of Cremona alone translated dozens. They included Ptolemy’s book on the stars and Ibn Sina’s *Canon*. European universities used these books for centuries."
     ]},
     {h:"Many centers of learning", body:[
@@ -979,8 +977,8 @@ ICA.addUnit({
       "This does not mean nothing changed. Centers of science did shift over time, and historians study why. The point is to describe those shifts with evidence, region by region, instead of one story of rise and fall."
     ]},
     {h:"Where you’ll see this: words and stars from Arabic", body:[
-      {table:[["Where","What you see","Where it comes from"],["Computer science","“Algorithm” and “algebra”","Al-Khwarizmi’s name and the title of his book, as this lesson explained"],["Your phone’s keypad","0 to 9","India, through the Islamic world: Hindu-Arabic numerals"],["Math and security","“Zero” and “cipher”","Both come from the Arabic *sifr*, meaning “empty”"],["Stargazing apps","Star names such as Aldebaran, Altair and Betelgeuse","Arabic names, used by astronomers in the Islamic world and later in Europe"],["Your phone’s camera","An image formed by light passing through a small opening","Ibn al-Haytham studied how light through a small hole forms an image in a dark room"]]},
-      "In 2015, UNESCO’s International Year of Light marked about 1,000 years since Ibn al-Haytham’s *Book of Optics*. Ulugh Beg’s observatory, from this lesson’s opening scene, can still be visited in Samarkand, and its giant curved scale is part of a UNESCO World Heritage site."
+      {table:[["Where","What you see","Where it comes from"],["Computer science","“Algorithm” and “algebra”","Al-Khwarizmi’s name and the title of his book, as this lesson explained"],["Your phone’s keypad","0 to 9","India, through the Islamic world: Hindu-Arabic numerals"],["Math and security","“Cipher”","It comes from the Arabic *sifr*, which came from a Sanskrit word for zero"],["Stargazing apps","Star names such as Aldebaran, Altair and Betelgeuse","Arabic names, used by astronomers in the Islamic world and later in Europe"],["Your phone’s camera","An image formed by light passing through a small opening","Ibn al-Haytham studied how light through a small hole forms an image in a dark room"]]},
+      "In 2015, UNESCO’s International Year of Light marked 1,000 years since Ibn al-Haytham’s works on optics. Ulugh Beg’s observatory, from this lesson’s opening scene, can still be visited in Samarkand, with part of its giant curved scale."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Islamic scholars only preserved Greek books for Europe.","They fixed errors, built on old ideas and added new work in algebra, light, medicine and the study of the stars."],["All translators and scholars were Muslim.","Christians, Jews, Zoroastrians and others took part, such as the Christian translator Hunayn ibn Ishaq."],["Our numbers are “Arabic” only.","They came from India and passed through the Islamic world; “Hindu-Arabic” is more accurate."],["Science in the Islamic world ended in 1258.","Scholarship continued in many centers for centuries after."]]}
@@ -1039,12 +1037,12 @@ ICA.addUnit({
      "Explain the debated consequences of the Black Death and compare it with later pandemics"
    ],
    learn:[
-    {h:"The grave of Kutluk", body:[
-      {lead:"In the 1880s, Russian scholars studied hundreds of gravestones from two old Christian cemeteries near Lake Issyk-Kul, in today’s Kyrgyzstan."},
+    {h:"Graves by a lake", body:[
+      {lead:"Two old Christian cemeteries lie in the Chüy Valley, near Lake Issyk-Kul, in today’s Kyrgyzstan. Scholars have long studied their gravestones."},
       "The stones were carved mostly in Syriac, the church language of the Church of the East (Lesson 7). Many of them dated to 1338 and 1339, and many said the person had died of a “pestilence”.",
-      "One stone reads, in the translation used by later researchers: “This is the grave of the believer Kutluk. He died of the pestilence with his wife Magnu-Kelka.”",
+      "Each stone gives a name, a year of death and often the cause. Some mark husbands and wives who died of the pestilence together.",
       "For more than a century, no one could say what the pestilence was.",
-      "In 2022, a team including the historian Philip Slavin and the geneticists Maria Spyrou and Johannes Krause tested teeth from people buried in these cemeteries. They found the DNA of the plague germ. According to the team, Kutluk and his neighbors may have been among the first victims of the Black Death."
+      "In 2022, a team including the geneticist Maria Spyrou tested teeth from people buried in these cemeteries. They found the DNA of the plague germ. According to the team, these people may have been among the first victims of the Black Death."
     ]},
     {h:"Diseases and history", body:[
       {lead:"Lesson 3 showed that settled farming and close contact with animals helped diseases spread. Lesson 7 showed how trade routes joined distant regions. Put those together, and you have the conditions for a pandemic."},
@@ -1059,7 +1057,7 @@ ICA.addUnit({
     ]},
     {h:"How the Black Death spread", body:[
       "The [[black-death|Black Death]] is the name later given to the plague of the 1340s and early 1350s. It probably began in Central Asia. Researchers have studied gravestones near Lake Issyk-Kul, in today’s Kyrgyzstan, that record many deaths in 1338–1339 from a “pestilence”. A study published in 2022 found *Yersinia pestis* DNA in people buried there. Some historians argue that the disease emerged even earlier, during the Mongol conquests.",
-      "Kutluk’s gravestone, from this lesson’s opening scene, comes from these cemeteries.",
+      "The gravestones from this lesson’s opening scene come from these cemeteries.",
       {fig:'<svg viewBox="0 0 340 340"><path class="d-soft" d="M30 18 L30 300" stroke-width="3"/><circle class="d-rose" cx="30" cy="24" r="8" stroke-width="2"/><text x="50" y="29">1338–1339</text><text class="s" x="50" y="46">deaths near Lake Issyk-Kul</text><circle class="d-rose" cx="30" cy="80" r="8" stroke-width="2"/><text x="50" y="85">1346–1347</text><text class="s" x="50" y="102">Caffa on the Black Sea</text><circle class="d-rose" cx="30" cy="136" r="8" stroke-width="2"/><text x="50" y="141">1347</text><text class="s" x="50" y="158">Constantinople, Alexandria, Sicily</text><circle class="d-rose" cx="30" cy="192" r="8" stroke-width="2"/><text x="50" y="197">1348</text><text class="s" x="50" y="214">Cairo, Damascus, Italy, France</text><circle class="d-rose" cx="30" cy="248" r="8" stroke-width="2"/><text x="50" y="253">1348–1351</text><text class="s" x="50" y="270">most of Europe and North Africa</text><circle class="d-rose" cx="30" cy="304" r="8" stroke-width="2"/><text x="50" y="309">later outbreaks</text><text class="s" x="50" y="326">for about 400 years</text></svg>', alt:"A timeline from top to bottom. First, in 1338 to 1339, deaths near Lake Issyk-Kul. Next, in 1346 to 1347, Caffa on the Black Sea. In 1347, Constantinople, Alexandria and Sicily. In 1348, Cairo, Damascus, Italy and France. From 1348 to 1351, most of Europe and North Africa. After that, new outbreaks for about 400 years.", cap:"The Black Death moved along trade routes by land and sea."},
       "The disease moved west with caravans and armies along the routes of the Mongol khanates (Lessons 7 and 8). In 1346–1347 it reached **Caffa**, a Genoese trading port in Crimea, which the army of the Golden Horde under Khan Janibeg was besieging. A writer of the time, Gabriele de’ Mussis, claimed the besiegers threw plague-infected bodies into the town. Historians debate this story: he was probably not there, and plague could have spread through rats and fleas anyway.",
       "Ships then carried the plague across the Black Sea and Mediterranean: to Constantinople, Alexandria and Sicily in 1347, and to Cairo, Damascus and much of Italy and France in 1348. By 1351 it had swept most of Europe, North Africa and the Middle East."
@@ -1082,14 +1080,14 @@ ICA.addUnit({
     {h:"What changed afterward? A debate", body:[
       "With so many dead, there were fewer workers. In parts of western Europe, surviving laborers could demand higher wages and better terms. Rulers tried to stop this. In England, the Ordinance of Labourers (1349) tried to hold wages at pre-plague levels. Tension over wages, taxes and labor contributed to revolts, such as the English Rising of 1381.",
       {h:"A survivor in Tunis"},
-      "One North African scholar lived through the plague and later wrote about it. According to his own autobiography, **Ibn Khaldun** was a teenager in Tunis when the plague arrived in 1348. Both his parents died, along with many of his teachers.",
-      {table:[["Question","Answer"],["Who","Ibn Khaldun (1332–1406), a scholar and official born in Tunis"],["What he lost","His parents and many teachers, in 1348–1349"],["What he wrote later","In the *Muqaddimah* (1377), he described a plague that struck civilization in both the East and the West, emptied cities and weakened states"],["Why it matters","A survivor’s view from North Africa, showing that the Black Death was not only a European event"]]},
+      "One North African scholar lived through the plague and later wrote about it. **Ibn Khaldun** was a teenager in Tunis when the plague arrived in 1348. Both his parents died, along with many of his teachers.",
+      {table:[["Question","Answer"],["Who","Ibn Khaldun (1332–1406), a scholar and official born in Tunis"],["What he lost","His parents and many teachers, in 1348–1349"],["What he wrote later","In the *Muqaddimah*, he wrote about the plague: “There is fear and hunger and death.” Some historians argue that it shaped his ideas about cities and states"],["Why it matters","A survivor’s view from North Africa, showing that the Black Death was not only a European event"]]},
       "Historians debate how far the plague changed society in the long run. Some argue it weakened serfdom (unfree farm labor) in western Europe and helped raise living standards for survivors. Others point out that in eastern Europe, landowners tightened control over peasants, and in Mamluk Egypt, the landholding system meant that peasants gained less. The same shock had different effects in different places, depending on who held power.",
       {tip:"Later pandemics include the flu pandemic of 1918–1920 and COVID-19. The World Health Organization called COVID-19 a pandemic in March 2020. Look for patterns that repeat. Travel and trade spread disease. Rumors blame outsiders. And the poor suffer most."}
     ]},
     {h:"Where you’ll see this: plague and pandemics today", body:[
-      {table:[["Where","What you see","Link to the lesson"],["Health news","Plague bacteria are still found in wild rodents in parts of Africa, Asia and the Americas. Madagascar had a large outbreak in 2017. According to the US CDC, the United States has on average about seven human cases a year.","The same germ as the Black Death. Today antibiotics can cure it if it is treated early."],["Online outbreak news","The WHO publishes free “Disease Outbreak News” reports","Modern health boards, like those cities set up after the Black Death"],["Data dashboards","During COVID-19, free sites such as Our World in Data showed cases and deaths by country","Today’s numbers are counted, but they are still estimates, with ranges"],["Social media","In 2020, the head of the WHO warned of an “infodemic”: false rumors spreading as fast as the virus","The false rumors of 1348, now online"]]},
-      "Kutluk’s gravestone, from this lesson’s opening scene, was carved by people who did not know what killed him. Today, scientists can identify a new germ within weeks. Rumors and blame, however, still spread fast."
+      {table:[["Where","What you see","Link to the lesson"],["Health news","Plague bacteria are still found in wild rodents in parts of Africa, Asia and the Americas.","The same germ as the Black Death. Today antibiotics can cure it if it is treated early."],["Online outbreak news","The WHO publishes reports on new disease outbreaks","Modern health boards, like those cities set up after the Black Death"],["Data dashboards","During COVID-19, Our World in Data published open data on testing, vaccinations and deaths around the world","Today’s numbers are counted, but they are still estimates, with ranges"],["Social media","In February 2020, the WHO warned of an “infodemic”: too much information, some of it false","The false rumors of 1348, now online"]]},
+      "The gravestones from this lesson’s opening scene were carved by people who did not know what was killing their families. Today, scientists can identify a new germ within weeks. Rumors and blame, however, still spread fast."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Black Death was only a European event.","It began in Central Asia and struck the Middle East and North Africa as hard as Europe."],["We know exactly how many died.","Death tolls are estimates, given as ranges; scholars disagree."],["The attacks on Jews happened “because of the plague”.","Specific townspeople and authorities chose to murder their neighbors, based on false rumors."],["Medieval people did nothing useful.","Quarantine and health boards were developed in response."]]}
@@ -1146,8 +1144,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A griot tells the story of Mali", body:[
-      {lead:"In the 1950s, the historian Djibril Tamsir Niane, from Guinea, listened to a griot named Djeli Mamoudou Kouyaté tell the story of Sundiata, the founder of Mali."},
-      "Griots are West African keepers of history, poetry and music. In Niane’s version, Kouyaté begins by saying who he is: one of a long line of griots who have kept the history of the Mande kings, passed down from father to son.",
+      {lead:"The historian Djibril Tamsir Niane listened to a griot named Djeli Mamoudou Kouyaté tell the story of Sundiata, the founder of Mali."},
+      "Griots are West African keepers of history, poetry and music. In Niane’s version, Kouyaté begins by saying who he is: one of a long line of griots who have kept the history of the Mande kings.",
       "Then he tells how Sundiata, a boy who could not walk as a child, grew up in exile, came home and defeated the Soso king Sumanguru.",
       "Niane wrote the story down and published it in French in 1960. Its English translation has since been read in schools around the world.",
       "Kouyaté’s words were a source, just like a stone wall or a carved text. This lesson asks how historians use sources like these to study societies on their own terms."
@@ -1201,7 +1199,7 @@ ICA.addUnit({
       ]},
       {h:"Who made the Ife heads?"},
       "Great Zimbabwe was not the only case. Ife’s art was also credited to outsiders:",
-      {table:[["When","What happened"],["1910","The German explorer Leo Frobenius visited Ife and saw its sculpture. He claimed that work this fine could not be African. He suggested it came from ancient Greek colonists, or even from the lost island of Atlantis."],["1938","Workers digging foundations for a house in Ife found a group of copper-alloy heads."],["Since then","Archaeologists and art historians agree that Yoruba artists at Ife made them, mostly between about the 1100s and the 1400s."]]},
+      {table:[["When","What happened"],["Before 1938","The German explorer Leo Frobenius visited Ife and saw its sculpture. He claimed that work this fine could not be African. He suggested it came from ancient Greek colonists, or even from the lost island of Atlantis."],["1938","Workers digging foundations for a house in Ife found a group of copper-alloy heads."],["Since then","Archaeologists and art historians agree that they belong to an African tradition at Ife. The most famous head was probably made in the 1300s or 1400s."]]},
       "Frobenius had no evidence for his claim. He started from the belief that Africans could not have made great art, and he looked for someone else.",
       {warn:"The false claims about Great Zimbabwe are a well-documented case of history being bent to serve colonial rule. Colonial-era writers who could not accept African builders invented outside builders. The evidence never supported them."}
     ]},
@@ -1211,7 +1209,7 @@ ICA.addUnit({
       "Also watch for dates that make 1492 the center of everything, such as calling all earlier periods “pre-Columbian”. Historians still use this term, but many prefer to name periods by the societies themselves, as in “the Classic Maya period”."
     ]},
     {h:"Where you’ll see this: words, maps and world heritage", body:[
-      {table:[["Where","What you see","Link to the lesson"],["Your kitchen","The words chocolate, tomato, avocado and chili","They come from Nahuatl, the language of the Mexica"],["The same kitchen","The words llama and jerky","They come from Quechua, the main language of Tawantinsuyu"],["A map app","Search for “Cahokia Mounds” or “Qhapaq Ñan”","Both are UNESCO World Heritage sites. The Qhapaq Ñan was listed in 2014 as one site across six countries."],["UNESCO’s free website","Pages on Great Zimbabwe, Lalibela, Timbuktu and Teotihuacan","Short, reliable descriptions with photos and dates"],["Music and radio","Griots still perform today, on stage, on radio and online","An oral tradition that continues"]]},
+      {table:[["Where","What you see","Link to the lesson"],["Your kitchen","The words chocolate, tomato, avocado and chili","They come from Nahuatl, the language of the Mexica"],["The same kitchen","The words llama and jerky","They come from Quechua, the main language of Tawantinsuyu"],["A map app","Search for “Cahokia Mounds” or “Qhapaq Ñan”","Both are UNESCO World Heritage sites. The Qhapaq Ñan is listed as one site across several countries."],["UNESCO’s free website","Pages on Great Zimbabwe, Lalibela, Timbuktu and Teotihuacan","Short, reliable descriptions with photos and dates"],["Music and radio","Griots still perform today, on stage, on radio and online","An oral tradition that continues"]]},
       "Kouyaté, from this lesson’s opening scene, said that griots keep history alive by speaking it. Today some of that history also travels as recordings and videos."
     ]},
     {h:"Common misconceptions", body:[
@@ -1278,10 +1276,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Yali’s question", body:[
-      {lead:"In July 1972, the American biologist Jared Diamond was walking along a beach in what is now Papua New Guinea, where he was studying birds."},
-      "A local politician named Yali walked with him and asked him question after question.",
+      {lead:"The American scientist Jared Diamond was working in what is now Papua New Guinea."},
+      "There he talked with a local politician named Yali.",
       "According to Diamond, Yali finally asked: “Why is it that you white people developed so much cargo and brought it to New Guinea, but we black people had little cargo of our own?” By “cargo” he meant manufactured goods, such as steel axes, matches, medicines and clothes.",
-      "Diamond spent about 25 years working on an answer. It became his book *Guns, Germs, and Steel* (1997).",
+      "Diamond spent many years working on an answer. It became his book *Guns, Germs, and Steel* (1997).",
       "Yali’s question is a fair one, and it is still asked. This lesson looks at Diamond’s answer, at why many historians find it incomplete, and at how to test big answers like his."
     ]},
     {h:"Five patterns across the unit", body:[
@@ -1317,7 +1315,7 @@ ICA.addUnit({
       {ex:"**The story:** the Classic Maya “collapsed” and disappeared around 900 CE.\n**What the evidence shows:** many southern lowland cities were abandoned in the 800s and 900s. Researchers link this to several causes together: long droughts, warfare between city-states, and loss of faith in kings.\n**What the story leaves out:** Maya cities continued in the north, such as Chichén Itzá. Maya people did not disappear; millions live in the region today and speak Maya languages.\n**Better word:** a political transformation, with real suffering, but not the end of a people.", label:"Example: the Classic Maya"},
       "The second example is **Rapa Nui** (Easter Island). A well-known story, made popular by Diamond’s 2005 book *Collapse*, says the islanders cut down their forests. Then, it says, their numbers crashed before Europeans arrived in 1722. Two studies published in 2024 suggest something else. One used ancient DNA, and one mapped farming land. They suggest the population was smaller than once thought and stayed fairly stable until the 1860s.",
       {h:"The 2024 studies"},
-      {table:[["Study","Evidence","What it found"],["Sinha and colleagues, *Nature*","Ancient DNA from 15 islanders who lived in the last few centuries","No sign of a sharp fall in the population before contact; also signs of contact with Indigenous Americans centuries before 1722"],["Davis and colleagues, *Science Advances*","Satellite images of “rock gardens”, a way of farming with stones","Enough farmland for about 3,000 people, far fewer than some older estimates"]]},
+      {table:[["Study","Evidence","What it found"],["A genetic study","Ancient DNA from islanders","No genetic sign of a population crash before contact; also signs of contact with Indigenous Americans long before 1722"],["A farming study","Satellite images of “rock gardens”, a way of farming with stones","Less farmland than once thought, so a smaller population than some older estimates"]]},
       "The documented disaster came later. In 1862–1863, Peruvian slave raiders kidnapped many islanders and forced them to work in Peru; most died there. Survivors who were sent home brought smallpox, which killed many more. Historians name the slave traders responsible. The “ecocide” story, by blaming the islanders, had drawn attention away from them.",
       {warn:"Debates about Rapa Nui’s past are still going on, and the 2024 studies have critics too. The point is not that one side is certainly right. It is that a famous story was tested against new evidence, and the evidence changed the picture."}
     ]},
@@ -1341,7 +1339,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this: big claims on your screen", body:[
       "Big stories about the past are popular online and on streaming services. Some are careful; some are not.",
-      {table:[["Where","Example","Use the five questions"],["Streaming series","In 2022, the series *Ancient Apocalypse* suggested that a lost advanced civilization taught ancient peoples to build. The Society for American Archaeology wrote an open letter to Netflix saying the series offered no evidence and ignored the achievements of Indigenous peoples.","What is the evidence? Who is left out? Compare the false claims about Great Zimbabwe in Lesson 11."],["Short videos","“The civilization that destroyed itself”","Is it a range or an exact story? Do experts disagree?"],["Wikipedia","Each article has a history page and a talk page, where editors argue about sources","You can see a debate as it happens."],["Google Scholar","A free search engine for research papers","Check whether a famous study has later critics, as the 2024 Rapa Nui studies do."]]},
+      {table:[["Where","Example","Use the five questions"],["Streaming series","In 2022, the series *Ancient Apocalypse* suggested that a lost advanced civilization taught ancient peoples to build. The Society for American Archaeology wrote an open letter to Netflix saying the series spread false claims and did injustice to Indigenous peoples.","What is the evidence? Who is left out? Compare the false claims about Great Zimbabwe in Lesson 11."],["Short videos","“The civilization that destroyed itself”","Is it a range or an exact story? Do experts disagree?"],["Wikipedia","Each article has a history page and a talk page, where editors argue about sources","You can see a debate as it happens."],["Google Scholar","A free search engine for research papers","Check whether a famous study has later critics, as the 2024 Rapa Nui studies do."]]},
       "Yali’s question, from this lesson’s opening scene, still appears online in many forms. When it does, ask who gives the answer, what evidence they use, and who is left out."
     ]},
     {h:"Common misconceptions", body:[

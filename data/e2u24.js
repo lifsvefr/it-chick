@@ -28,10 +28,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"The day the cod fishery closed", body:[
-      {lead:"On July 2, 1992, Canada’s fisheries minister, John Crosbie, announced that the northern cod fishery off Newfoundland would close."},
-      "Since the 1500s, cod had drawn fishing boats from Europe to these waters. For generations, families in hundreds of small coastal villages had earned their living from it.",
+      {lead:"In 1992, Canada’s government announced that the northern cod fishery off Newfoundland would close."},
+      "For about 500 years, cod had drawn fishing boats to these waters. For generations, families in hundreds of small coastal villages had earned their living from it.",
       "The closure was called a **moratorium**, a pause. It was planned to last two years. Instead, it lasted for decades, and tens of thousands of people lost their work.",
-      "According to CBC, Crosbie later called the moratorium the hardest moment of his political life.",
+      "About 37,000 fishermen and fish plant workers lost their jobs.",
       "Nobody had dug the cod out of the ground or burned it like oil. Fish grow back. So how can a resource that grows back run out? This lesson explains, and it comes back to Newfoundland later on."
     ]},
     {h:"Resources “become” resources", body:[
@@ -61,7 +61,7 @@ ICA.addUnit({
       "Fishing gives a famous example. For centuries, boats caught cod off the coast of Newfoundland, in Canada. From the late 1950s, large factory ships arrived, and catches rose sharply to a peak in 1968. Then the stock collapsed, and in 1992 the Canadian government closed the fishery. About 30,000 people lost work. Decades later, the stock had still not fully recovered.",
       "That 1992 closure was the moratorium from the start of this lesson. The cod were a renewable resource, but only at the speed at which they could grow and breed. For years, the boats took more than that.",
       {h:"Newfoundland’s northern cod: a timeline"},
-      {table:[["When", "What happened"], ["From the late 1950s", "Large factory ships arrive and catches rise sharply"], ["1968", "Catches reach their peak"], ["July 2, 1992", "Canada closes the northern cod fishery, at first for two years"], ["June 2024", "According to news reports, Canada ends the moratorium and allows a limited commercial catch again, while scientists still describe the stock as below its healthy level"]]},
+      {table:[["When", "What happened"], ["From the late 1950s", "Large factory ships arrive and catches rise sharply"], ["1968", "Catches reach their peak"], ["1992", "Canada closes the northern cod fishery, at first for two years"], ["2024", "Canada lifts the ban and allows commercial fishing again, with a limit of 18,000 tons"]]},
       "Groundwater can run down too. Water held in rock underground, in an **[[aquifer]]**, refills from rain that soaks in. Some aquifers refill fast. Others hold “fossil water” that fell as rain thousands of years ago and hardly refills today. The Nubian Sandstone Aquifer, shared by Chad, Egypt, Libya and Sudan, is one of these. Water pumped from it is, in practice, non-renewable.",
       {ex:"An invented aquifer holds 1,800 million cubic meters (m³) of water that people can pump. Rain refills it by 40 million m³ a year. Towns and farms pump 100 million m³ a year. How long until the usable water is gone, if nothing changes?\n\n**Step 1. Find the yearly loss.** The aquifer loses what is pumped minus what refills it.\n100 − 40 = **60 million m³ a year**.\n\n**Step 2. Divide the store by the yearly loss.**\n1,800 ÷ 60 = **30 years**.\n\n**What it means:** pumping 40 million m³ a year or less would be sustainable, because rain refills that much. The extra 60 million m³ is taken from the store.\n\n**Common mistake:** dividing 1,800 by 100 (18 years). That forgets the 40 million m³ that rain adds back each year.", label:"Example: how long will an aquifer last?"}
     ]},
@@ -83,7 +83,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Resources, and the questions this lesson asks about them, show up in ordinary places.",
-      {table:[["Where", "What to notice"], ["**At a fish counter**", "A blue **MSC** label means that the Marine Stewardship Council, an independent nonprofit, has certified the fishery as sustainable. Free guides, such as *Seafood Watch* from the Monterey Bay Aquarium in California, rate many kinds of seafood."], ["**In your phone**", "A phone contains dozens of materials from mines around the world, such as lithium in the battery and copper in the wires. Metals are not used up, so an old phone taken to an official e-waste collection point can become a source of metal again."], ["**In the news**", "A headline such as “40 years of oil left” is usually a reserves-to-production ratio. Ask which year’s reserves and production it uses."], ["**Free data**", "The US Geological Survey publishes its *Mineral Commodity Summaries* free online every year, with production and reserves for dozens of minerals."]]}
+      {table:[["Where", "What to notice"], ["**At a fish counter**", "A blue **MSC** label means that the Marine Stewardship Council, an independent nonprofit, has certified the fishery as sustainable. Some free guides rate many kinds of seafood."], ["**In your phone**", "A phone contains dozens of materials from mines around the world, such as lithium in the battery and copper in the wires. Metals are not used up, so an old phone taken to an official e-waste collection point can become a source of metal again."], ["**In the news**", "A headline such as “40 years of oil left” is usually a reserves-to-production ratio. Ask which year’s reserves and production it uses."], ["**Free data**", "The US Geological Survey publishes its *Mineral Commodity Summaries* online, with production and reserves for many minerals, as used in this unit."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["A resource is a fixed thing in nature.","A material becomes a resource when people have the knowledge, technology and need to use it."],["Renewable means it can never run out.","Renewable stocks such as fish, forests and aquifers run down if people take more than they renew."],["Reserves tell us exactly when a mineral will run out.","Reserves change with prices, technology and new finds. The reserves-to-production ratio is a snapshot."],["Metals are used up when we use them.","Metals stay in products and can often be recycled; fuels are burned and gone."]]}
@@ -154,10 +154,9 @@ ICA.addUnit({
      "Explain the costs that people living near mines can bear, and how companies and governments are held to account"
    ],
    learn:[
-    {h:"Twelve kilometers of road", body:[
-      {lead:"When Botswana became independent on September 30, 1966, it was one of the poorest countries in the world."},
-      "According to many accounts, the new country had only about 12 km of paved road and a few dozen university graduates. Its main export was beef.",
-      "A year later, in 1967, geologists working for the company De Beers found diamonds at Orapa, in the Kalahari.",
+    {h:"Diamonds in the Kalahari", body:[
+      {lead:"Botswana became independent in 1966."},
+      "Soon after, geologists working for the company De Beers found diamonds at Orapa, in the Kalahari.",
       "In some countries, mineral wealth has made a few people very rich and left most people poor. It has also paid for wars. Botswana’s first president, Seretse Khama, and his government had to decide what to do with theirs.",
       "Botswana’s story went differently from many others. The reasons are a large part of this lesson."
     ]},
@@ -196,9 +195,9 @@ ICA.addUnit({
       ]},
       "Others argue that the “curse” is not a law of nature. Botswana found diamonds soon after independence in 1966. It shared the mining business with the company De Beers, saved part of the income and was one of the world’s fastest-growing economies for decades. Norway found oil in 1969 and puts government oil income into a **sovereign wealth fund**, a state savings fund that invests abroad. Chile has managed copper income with budget rules.",
       {h:"Botswana’s diamonds, step by step"},
-      {table:[["Year", "What happened"], ["1966", "Independence, with about 12 km of paved road"], ["1967", "Geologists working for De Beers find diamonds at Orapa"], ["1971", "The Orapa mine opens"], ["1982", "The Jwaneng mine opens; it becomes one of the richest diamond mines in the world by value"], ["1994", "The central bank sets up the Pula Fund to save part of the diamond income abroad"]]},
+      {table:[["Year", "What happened"], ["1966", "Independence"], ["1972", "The Orapa mine begins production"], ["1982", "The Jwaneng mine opens; it becomes the richest diamond mine in the world"]]},
       "The main mining company, Debswana, is owned half by the government and half by De Beers. So the state shares in the profits as an owner, not only as a tax collector.",
-      "Botswana also shows the risks this section describes. Diamonds still make up most of its exports. So when diamond sales fell in the mid-2020s, the government’s income fell too: the problem of volatile prices.",
+      "Botswana also shows the risks this section describes. Diamonds still make up most of its exports. So when demand for mined diamonds fell in the early 2020s, partly because of cheaper lab-grown diamonds, the government’s income fell too: the problem of volatile prices.",
       "Most researchers now say that results depend on **institutions**: courts, budgets, laws and the honesty of officials. Strong institutions can turn resources into schools and roads. Weak ones can turn them into private fortunes. Researchers still debate how strong the overall pattern is, and how much it depends on how it is measured."
     ]},
     {h:"Living next to the mine", body:[
@@ -210,7 +209,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The uneven map of resources reaches into everyday life and online.",
-      {table:[["Where", "What to notice"], ["**Your phone’s battery**", "Most phones use a lithium-ion battery. Many such batteries also contain cobalt, though some newer types use none."], ["**Company reports**", "Many large electronics and car companies publish yearly reports on where their minerals come from. In the United States, a 2010 law requires listed companies to report each year whether their products contain tin, tantalum, tungsten or gold from the DRC or neighboring countries."], ["**Trade data**", "The UN Comtrade database is free online. It shows which countries buy and sell a resource, and how much."], ["**Payments to governments**", "The EITI website publishes reports for each member country, so citizens can compare what companies paid with what governments received."]]}
+      {table:[["Where", "What to notice"], ["**Your phone’s battery**", "Most phones use a lithium-ion battery. Many such batteries also contain cobalt, though some newer types use none."], ["**Company reports**", "Many large electronics and car companies publish yearly reports on where their minerals come from. In the United States, the law requires some companies to report their use of tin, tantalum, tungsten or gold from the DRC."], ["**Trade data**", "Free online trade databases show which countries buy and sell a resource, and how much."], ["**Payments to governments**", "EITI member countries publish what companies pay their governments, so citizens can follow the money."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Resources are found where people need them.","Geology and climate decide where they are; trade moves them to where they are used."],["A country rich in resources will always grow rich.","Some did and some did not. Institutions, prices and policies make a large difference."],["The resource curse is a proven law.","It is a pattern researchers still debate. Botswana, Norway and Chile are often cited as exceptions."],["The price of a product includes all the costs of its resources.","Local costs such as dust, water use or unsafe work are often not paid by the buyer."]]}
@@ -291,8 +290,8 @@ ICA.addUnit({
    learn:[
     {h:"Day Zero in Cape Town", body:[
       {lead:"In January 2018, the city government of Cape Town, South Africa, warned its people that the taps might soon run dry."},
-      "After three dry years, the dams that supplied the city were very low. Officials gave a name to the day when they would fall to about 13.5% full: **Day Zero**.",
-      "On Day Zero, water to most homes would be cut off. People would line up at about 200 collection points for a ration of 25 liters each per day.",
+      "After an extreme drought, the dams that supplied the city were very low. Officials gave a name to the day when they would fall to about 13.5% full: **Day Zero**.",
+      "On Day Zero, water to most homes would be cut off. People would line up at 149 collection points for a ration of 25 liters each per day.",
       "From February 1, 2018, each person was asked to use no more than 50 liters a day. Families saved shower water to flush toilets. Farms that used the same dams also faced deep cuts.",
       "Day Zero never came. Water use in the city fell to about half of what it had been before the drought, and winter rains refilled the dams.",
       "A large, modern city had come within months of running out of water. Was there too little water, or too little planning? This lesson gives you the tools to answer."
@@ -337,8 +336,8 @@ ICA.addUnit({
       {table:[["Kind","What is missing","Example"],["[[physical-water-scarcity|Physical scarcity]]","Not enough water in the place for all uses","Desert countries of the Arabian Peninsula, which rely heavily on desalination"],["[[economic-water-scarcity|Economic scarcity]]","Enough water nearby, but not the pipes, pumps, storage or money to use it","Many rural areas in sub-Saharan Africa"]]},
       "The difference matters for solutions. Where water is short, people must save it, reuse it or make new water, for example from the sea. Where money is short, people need wells, pipes, treatment and repairs.",
       {h:"Cape Town: which kind of scarcity?"},
-      "Cape Town in 2018 was mainly **physical scarcity**: three dry years left too little water in the dams. But researchers also asked about decisions. In South Africa, the city and the national government share responsibility for water supply. Critics argued that new sources, such as groundwater, reuse and desalination, should have been planned earlier.",
-      {table:[["When", "What happened"], ["2015–2017", "Three years of low rainfall in the region"], ["January 2018", "The city announces Day Zero plans: taps off at about 13.5% dam levels, and 25 liters per person a day at about 200 collection points"], ["February 1, 2018", "Limit of 50 liters per person per day"], ["Mid-2018", "Water saving has already pushed Day Zero back. Winter rains refill the dams, and Day Zero never comes"]]},
+      "Cape Town in 2018 was mainly **physical scarcity**: years of drought left too little water in the dams. But researchers also asked about decisions. In South Africa, local, provincial and national governments share responsibility for water supply. Critics argued that new sources, such as groundwater, reuse and desalination, should have been planned earlier.",
+      {table:[["When", "What happened"], ["2017", "The driest year in the region since 1933"], ["January 2018", "The city announces Day Zero plans: taps off at about 13.5% dam levels, and 25 liters per person a day at 149 collection points"], ["February 1, 2018", "Limit of 50 liters per person per day"], ["Mid-2018", "Water saving has already pushed Day Zero back. Winter rains refill the dams, and Day Zero never comes"]]},
       "The WHO and UNICEF report that in **2024**, **2.1 billion** people, about one in four, still had no safely managed drinking water: clean water at home, available when needed. **3.4 billion** had no safely managed toilets and sewage systems. Since 2010 the UN has recognized safe water and sanitation as a [[human-right-to-water|human right]]. Many experts want each river basin managed as one connected system. This is called [[iwrm|integrated water resources management]]."
     ]},
     {h:"When withdrawals outrun a sea: the Aral Sea", body:[
@@ -349,7 +348,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Water stress is easy to forget when water comes out of a tap. Here are places where it shows.",
-      {table:[["Where", "What to notice"], ["**Water risk maps**", "The *Aqueduct Water Risk Atlas* from the World Resources Institute, a research organization, is free online. It shows water stress by river basin, so you can see differences inside one country."], ["**Drought maps**", "Many national weather services publish drought maps. The *US Drought Monitor*, for example, updates its map every week."], ["**Your food**", "Food carries virtual water. According to the Water Footprint Network, producing 1 kg of beef takes about 15,000 liters of water on average, far more than 1 kg of wheat or vegetables."], ["**Online services**", "Data centers that run websites and AI often use water to cool their computers. Some companies now report this water use in yearly sustainability reports."]]}
+      {table:[["Where", "What to notice"], ["**Water risk maps**", "Some free online maps show water stress by river basin, so you can see differences inside one country."], ["**Drought maps**", "Many national weather services publish drought maps. The *US Drought Monitor*, for example, updates its map every week."], ["**Your food**", "Food carries virtual water. According to estimates by the researchers Mekonnen and Hoekstra, producing 1 kg of beef takes about 15,000 liters of water on average, far more than 1 kg of wheat or vegetables."], ["**Online services**", "Data centers that run websites and AI often use water to cool their computers."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most fresh water is in rivers and lakes.","About 69% is in ice and about 30% is underground; surface water is about 1.2%."],["Households use most of the world’s water.","Agriculture takes about 72% of withdrawals worldwide (FAO, 2023)."],["Water shortage always means there is no water.","Economic scarcity means water is nearby but the infrastructure to use it is missing."],["A country can’t use more than 100% of its renewable water.","It can for a time, by pumping fossil groundwater or desalinating sea water."]]}
@@ -422,10 +421,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"The night the Rhine turned red", body:[
-      {lead:"Just after midnight on November 1, 1986, a fire broke out in a chemical warehouse of the company Sandoz at Schweizerhalle, near Basel, Switzerland."},
-      "Sirens woke people in Basel. The authorities told them to stay indoors and keep their windows closed because of the smoke.",
-      "Firefighters sprayed huge amounts of water on the burning chemicals. That water, now full of pesticides and other poisons, ran into the Rhine. A red dye from the warehouse turned the river red.",
-      "The poison moved downstream, along the border between France and Germany and on toward the Netherlands. Very large numbers of eels and other fish died. Towns downstream stopped taking drinking water from the river for a time.",
+      {lead:"On November 1, 1986, a fire broke out in a chemical warehouse of the company Sandoz at Schweizerhalle, near Basel, Switzerland."},
+      
+      "The fire, and the water that firefighters used to put it out, sent tons of farm chemicals into the Rhine and turned the river red.",
+      "The poison moved downstream, along the border between France and Germany and on toward the Netherlands. Very large numbers of eels and other fish died.",
       "The fire started in one country, but the damage flowed through four. That is the problem of a shared river. This lesson comes back to the Rhine to see what the countries did next."
     ]},
     {h:"Rivers don’t stop at borders", body:[
@@ -450,9 +449,9 @@ ICA.addUnit({
         "**The Mekong (Southeast Asia).** Cambodia, Laos, Thailand and Viet Nam signed the Mekong Agreement in 1995 and set up the Mekong River Commission. China and Myanmar, the upstream countries, are dialogue partners but not members. Many dams have been built on the river since the 1990s, and downstream countries and scientists have raised concerns about fish and sediment.",
         "**The Indus (South Asia).** In 1960, India and Pakistan signed the Indus Waters Treaty, with help from the World Bank. It gave the three eastern rivers mainly to India and the three western rivers mainly to Pakistan. It lasted through several wars. In April 2025, India said it would hold the treaty “in abeyance”; Pakistan rejected that step and said the treaty can’t be changed by one side. See [[indus-waters-treaty]]."
       ]},
-      "The 1986 fire in the Rhine example above is the Sandoz fire from the start of this lesson. Later reviews found that the site had no basin to catch the water used to fight a fire, so it flowed straight into the river.",
+      "The 1986 fire in the Rhine example above is the Sandoz fire from the start of this lesson.",
       {h:"The Rhine after Sandoz"},
-      {table:[["Year", "What happened"], ["1986", "The Sandoz fire; ministers of the Rhine countries meet in the following weeks"], ["1987", "The Rhine Action Programme sets a goal: salmon should return to the river by 2000"], ["1991", "Switzerland adopts new rules to prevent major chemical accidents"], ["1999", "The Rhine countries sign a new Convention on the Protection of the Rhine, in Bern"]]},
+      "After the fire, the Rhine countries had to work together on two problems: cleaning up the river, and stopping chemical accidents from reaching it again.",
       "The Nile shows how hard agreement can be. Ethiopia built the Grand Ethiopian Renaissance Dam on the Blue Nile to produce electricity for its people, and officially opened it in September 2025. Egypt depends on the Nile for most of its fresh water, and it has said it fears less water will reach it, especially in drought years. Sudan has seen both benefits and risks. The three governments held many rounds of talks without a full agreement, and Egypt protested when the dam opened. This lesson describes their positions; it does not judge between them.",
       "The Tigris and the Euphrates (Middle East) show a similar pattern. Both rivers rise in Türkiye and flow through Syria and Iraq. Since the 1970s, all three countries have built dams. The largest upstream project is Türkiye’s Atatürk Dam on the Euphrates, which began filling in 1990 and stores water for power and irrigation. Syria and Iraq have raised concerns about how much water reaches them, especially in dry years. Some two-country agreements exist, but no agreement among all three covers the whole basin."
     ]},
@@ -465,7 +464,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Shared rivers reach people far from any border.",
-      {table:[["Where", "What to notice"], ["**Flood alerts**", "Rain far upstream can flood towns downstream days later. Google’s free *Flood Hub* website shows river flood forecasts for many countries, and many national agencies send flood warnings to phones."], ["**River data online**", "The Mekong River Commission and the Rhine commission publish river data and reports on their websites."], ["**Satellite images**", "NASA’s Earth Observatory website shows free satellite images of rivers, reservoirs and new dams, often within days of an event in the news."], ["**Online maps**", "Some online maps show disputed borders differently depending on the country where you open them. Check whose map you are reading."]]}
+      {table:[["Where", "What to notice"], ["**Flood alerts**", "Rain far upstream can flood towns downstream days later. Some free websites show river flood forecasts for many countries, and many national agencies send flood warnings to phones."], ["**River data online**", "Many river commissions publish river data and reports online."], ["**Satellite images**", "NASA’s Earth Observatory website publishes satellite images of rivers, reservoirs and new dams."], ["**Online maps**", "Some online maps show disputed borders differently depending on the country where you open them. Check whose map you are reading."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most rivers stay inside one country.","Shared basins carry about 60% of the world’s freshwater flow (UN-Water, 2021)."],["Upstream countries can do whatever they like.","International rules ask for fair use and no significant harm, and many basins have treaties."],["Shared rivers usually lead to war.","Research finds cooperation more common than conflict, though tension is real."],["A dam always harms downstream countries.","A dam can store water for the dry season, but it can also trap sediment and change floods."]]}
@@ -542,10 +541,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A sea of plastic", body:[
-      {lead:"From space, part of the coast of Almería, in southern Spain, looks as if it is covered with snow."},
-      "It is not snow. It is plastic: the roofs of a huge area of greenhouses, packed so close together that they form one shining sheet.",
+      {lead:"On part of the coast of Almería, in southern Spain, there is a “sea” that NASA says is clearly visible from space."},
+      "It is a sea of plastic: the roofs of a huge area of greenhouses, packed so close together that they form one shining sheet. People call it the “Sea of Plastic”.",
       "NASA has published satellite images of the area taken decades apart. The oldest show only a few patches of greenhouses. Newer ones show them stretching for kilometers along the coast.",
-      "Inside, farmers grow tomatoes, peppers, cucumbers and melons. In winter, trucks carry much of the harvest north to buyers across Europe. Almería is one of the driest parts of Europe, so the farms pump much of their water from underground.",
+      "Inside, farmers grow fruit and vegetables. El Ejido, the town at the center of this farming, is one of the driest towns in Spain and in Europe.",
       "Why grow vegetables here, so far from the cities that eat them? To answer, you need to know what decides how land is used. That is this lesson."
     ]},
     {h:"How much land we farm", body:[
@@ -568,9 +567,8 @@ ICA.addUnit({
     {h:"The von Thünen model", body:[
       "In 1826 Johann Heinrich von Thünen published *The Isolated State*. He imagined one market town on a flat, even plain, with no rivers or roads and the same soil everywhere. Farmers carry produce to town by cart, and transport cost rises with distance.",
       {h:"The farmer behind the model"},
-      {table:[["", "Von Thünen"], ["Who", "Johann Heinrich von Thünen (1783–1850), a landowner in Mecklenburg, in northern Germany"], ["His farm", "Tellow, an estate he ran from 1810 until his death; the manor house is now a museum about him"], ["His evidence", "Years of careful accounts from his own farm: costs, yields, prices and the cost of carting grain to market"], ["His book", "*The Isolated State*, first part published in 1826"]]},
-      "So the model was not only a thought experiment. Von Thünen built it partly from his own farm’s numbers.",
-      "He asked: which crop earns the most from a hectare at each distance? His answer was a set of rings, the **[[von-thunen-model|von Thünen model]]**.",
+      {table:[["", "Von Thünen"], ["Who", "Johann Heinrich von Thünen (1783–1850), a landowner in Mecklenburg, in northern Germany"], ["His farm", "Tellow, in Mecklenburg, where he died in 1850"], ["His book", "*The Isolated State*, first part published in 1826"]]},
+            "He asked: which crop earns the most from a hectare at each distance? His answer was a set of rings, the **[[von-thunen-model|von Thünen model]]**.",
       {fig:'<svg viewBox="0 0 340 382"><circle class="d-soft" cx="170" cy="150" r="140" stroke-width="2"/><circle class="d-gold" cx="170" cy="150" r="104" stroke-width="2"/><circle class="d-sage" cx="170" cy="150" r="70" stroke-width="2"/><circle class="d-lup" cx="170" cy="150" r="38" stroke-width="2"/><circle class="d-inkf" cx="170" cy="150" r="7"/><text x="170" y="134" text-anchor="middle">1</text><text x="170" y="96" text-anchor="middle">2</text><text x="170" y="64" text-anchor="middle">3</text><text x="170" y="28" text-anchor="middle">4</text><text class="s" x="182" y="155">town</text><text class="s" x="20" y="316">1 Vegetables and dairy: spoil fast</text><text class="s" x="20" y="334">2 Forest: wood is heavy to carry</text><text class="s" x="20" y="352">3 Grain: keeps well, cheaper to carry</text><text class="s" x="20" y="370">4 Grazing: animals walk to market</text></svg>', alt:"Four rings around a central market town. Ring 1, closest: vegetables and dairy, because they spoil fast. Ring 2: forest, because wood is heavy to carry. Ring 3: grain, because it keeps well and costs less to carry. Ring 4, outermost: grazing, because animals walk to market.", cap:"Von Thünen’s rings: the further from the market, the cheaper a product must be to carry."},
       "The logic is a contest for land. Each use can pay a certain amount for a hectare, called its **land rent**. Near town, crops that give a lot of money per hectare but cost a lot to carry win. Further out, cheap-to-carry crops win, because transport eats less of their profit.",
       {ex:"Land rent per hectare = yield × (price − production cost) − yield × transport cost per tonne per km × distance.\n\n**Vegetables:** yield 10 t, price 300, cost 100, transport 10 per t per km.\n**Wheat:** yield 3 t, price 200, cost 80, transport 2 per t per km.\n(Money is in an invented currency.)\n\n**At 15 km from town:**\nVegetables: 10 × 200 − 10 × 10 × 15 = 2,000 − 1,500 = **500**.\nWheat: 3 × 120 − 3 × 2 × 15 = 360 − 90 = **270**.\nVegetables win.\n\n**At 30 km:**\nVegetables: 2,000 − 3,000 = **−1,000** (a loss)\nWheat: 360 − 180 = **180**.\nWheat wins.\n\nVegetables stop paying at 20 km; wheat pays until 60 km. So vegetables take the inner ring and wheat the next.\n\n**Common mistake:** comparing price only. Vegetables sell for more per tonne, but their heavy transport cost per hectare makes them lose further out.", label:"Example: which crop wins at each distance?"}
@@ -601,7 +599,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Land use is visible in your food and on your screen.",
-      {table:[["Where", "What to notice"], ["**Food labels**", "Fresh fruit and vegetables in many shops show the country they came from. Compare where the same food comes from in summer and in winter."], ["**Markets near cities**", "Farmers’ markets and farm shops on the edge of cities are often peri-urban agriculture in action."], ["**Satellite maps**", "Free map apps with a satellite view show field patterns, greenhouses and round irrigated fields. Look at the land around a city and see whether it changes with distance."], ["**Land deals**", "The Land Matrix website is free. It lists large land deals by country, with sources."]]}
+      {table:[["Where", "What to notice"], ["**Food labels**", "Fresh fruit and vegetables in many shops show the country they came from. Compare where the same food comes from in summer and in winter."], ["**Markets near cities**", "Farmers’ markets and farm shops on the edge of cities are often peri-urban agriculture in action."], ["**Satellite maps**", "Free map apps with a satellite view show field patterns, greenhouses and round irrigated fields. Look at the land around a city and see whether it changes with distance."], ["**Land deals**", "The Land Matrix website lists large land deals by country."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most farmland grows crops for people to eat.","About two-thirds of agricultural land is meadow and pasture for animals (FAO)."],["Subsistence farming is always unproductive.","Systems like wet-rice farming are very intensive and can feed many people per hectare."],["The von Thünen model is out of date and useless.","Its rings are less neat today, but the logic of transport cost still shapes land near cities."],["Large land deals are simply good or simply bad.","Supporters point to investment; critics point to lost land rights. Outcomes depend on each case."]]}
@@ -674,8 +672,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A message in a wheat field", body:[
-      {lead:"On the morning of October 21, 1970, the plant scientist Norman Borlaug was at work in a wheat field near Mexico City when his wife, Margaret, came to find him."},
-      "She had news: he had won the Nobel Peace Prize. According to many accounts, he did not believe it at first.",
+      {lead:"Early one morning in 1970, the plant scientist Norman Borlaug was at work in a wheat test field in the Toluca Valley, near Mexico City, when his wife drove out to find him."},
+      "She had news: he had won the Nobel Peace Prize. According to his daughter, he thought at first that it was a hoax.",
       "The prize was for peace, not for science. The Nobel committee saw a link between hunger and conflict, and it honored a man who had spent most of his career breeding wheat.",
       "Borlaug had worked in Mexico since the 1940s, crossing thousands of wheat plants to find ones that resisted disease and gave more grain.",
       "His seeds, and others like them, changed how much food the world could grow. They also changed the land and water. This lesson weighs both."
@@ -690,7 +688,7 @@ ICA.addUnit({
         "**China** developed its own high-yielding and hybrid rice, led in the 1970s by the scientist Yuan Longping."
       ]},
       {h:"How Borlaug’s wheat reached South Asia"},
-      {table:[["Year", "What happened"], ["1963", "Borlaug visits India for the first time"], ["1965", "The first large shipments of Mexican dwarf wheat seed reach India and Pakistan"], ["1966", "India imports about 18,000 tonnes of the seed, one of the largest seed purchases ever made"], ["1968", "William Gaud of the US Agency for International Development uses the words “Green Revolution” in a speech"], ["1970", "Borlaug receives the Nobel Peace Prize"]]},
+      {table:[["Year", "What happened"], ["1963", "Borlaug visits India for the first time"], ["1965", "The first large shipments of Mexican dwarf wheat seed reach India and Pakistan"], ["1966", "India imports about 18,000 tonnes of the seed"], ["1968", "William Gaud of the US Agency for International Development is calling Borlaug’s work a “Green Revolution”"], ["1970", "Borlaug receives the Nobel Peace Prize"]]},
       "The seeds worked best as part of a **package**. It included chemical fertilizer, steady water from irrigation and pesticides. It also included government support, such as loans, fixed prices, roads and advice for farmers. Where any part was missing, yields rose much less."
     ]},
     {h:"The gains, in numbers", body:[
@@ -733,7 +731,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The Green Revolution is part of everyday meals, and its data is open to anyone.",
-      {table:[["Where", "What to notice"], ["**Your bread, noodles and rice**", "Much of the wheat and rice eaten today comes from modern varieties descended from this breeding work."], ["**Food data**", "FAOSTAT, the FAO’s statistics website, is free. It shows crop yields by country and year, so you can see the Green Revolution in the numbers."], ["**Food prices**", "The FAO publishes a **Food Price Index** every month. News reports about food prices often use it."], ["**Groundwater from space**", "NASA’s GRACE satellites measure small changes in Earth’s gravity, which show where groundwater is falling. NASA publishes the maps free online."]]}
+      {table:[["Where", "What to notice"], ["**Your bread, noodles and rice**", "Much of the wheat and rice eaten today comes from modern varieties descended from this breeding work."], ["**Food data**", "FAOSTAT, the FAO’s statistics website, is free. It shows crop yields by country and year, so you can see the Green Revolution in the numbers."], ["**Food prices**", "International organizations track world food prices, and news reports often quote their figures."], ["**Groundwater from space**", "Some satellites measure tiny changes in Earth’s gravity, which can show where groundwater is falling."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The Green Revolution was just new seeds.","The seeds worked as part of a package with fertilizer, irrigation, pesticides and state support."],["Most of the extra food came from farming new land.","Area grew about 30%; most of the gain came from higher yields."],["It helped every region equally.","Irrigated Asian plains gained most; much of Africa gained little at first."],["Its costs mean it was a failure.","Most researchers accept both the large gains and the real costs; they debate the balance and the next steps."]]}
@@ -806,9 +804,8 @@ ICA.addUnit({
    learn:[
     {h:"Black Sunday", body:[
       {lead:"On Sunday, April 14, 1935, a huge wall of dust rolled across the southern Great Plains of the United States."},
-      "People in Oklahoma, Kansas and Texas watched the afternoon sky turn black. Many could not see their own hands in front of their faces.",
-      "The day became known as **Black Sunday**. A reporter for the Associated Press, Robert Geiger, wrote about it the next day and used the words “dust bowl”. The name stuck.",
-      "That same spring, according to the US Department of Agriculture’s own history, dust from the plains darkened the sky over Washington, D.C. At the time, the soil scientist Hugh Hammond Bennett was asking members of Congress to act on soil erosion.",
+      "People across the region had to take cover as the “black blizzard” blew through.",
+      "The day became known as **Black Sunday**. In his report, a journalist, Robert E. Geiger, called the region “the Dust Bowl”. The name stuck.",
       "No new kind of disaster had hit the plains. The soil had been plowed, left bare and then hit by drought. This lesson explains how land wears out, and how it can recover."
     ]},
     {h:"When land wears out", body:[
@@ -850,7 +847,7 @@ ICA.addUnit({
         "**Dryland salinity, Australia.** Farmers in southwestern Australia and the Murray–Darling Basin cleared deep-rooted native vegetation for crops and pasture. Water tables rose and brought salt to the surface, damaging farmland, roads and rivers. Australian governments now fund replanting and salinity programs.",
         "**The Aral Sea region (Central Asia).** As Lesson 3 showed, Soviet irrigation for cotton dried the sea. Poorly drained irrigation also salted the surrounding fields, and salty dust blew onto farms."
       ]},
-      "Black Sunday, from the start of this lesson, came in the worst years of the Dust Bowl. Later in 1935, Congress created the Soil Conservation Service, and Hugh Hammond Bennett became its first head.",
+      "Black Sunday, from the start of this lesson, came in the worst years of the Dust Bowl. Soon after, Congress passed the Soil Conservation Act, which set up the Soil Conservation Service to fight soil erosion.",
       "In each case, people made reasonable-sounding choices for short-term gain, without counting the long-term cost to the land. And in each case, governments later had to pay for repair."
     ]},
     {h:"Restoring land", body:[
@@ -861,13 +858,13 @@ ICA.addUnit({
         "**The Great Green Wall (Africa).** Launched by the African Union in 2007, it aims to restore land across the Sahel. Progress has been slower than planned, and planners shifted from planting a single line of trees to supporting many local restoration methods."
       ]},
       {h:"Niger’s trees: a closer look"},
-      {table:[["", "Farmer-managed natural regeneration in Niger"], ["Who", "Farmers in southern Niger, working from 1983 with Tony Rinaudo, an Australian agricultural scientist with a Christian aid group"], ["What they did", "Instead of clearing the living tree stumps in their fields, they protected the shoots that grew from them, and pruned them into trees"], ["Why it worked", "The roots were already there, so the trees grew back fast and cheaply. Changes to forestry rules let farmers use the trees they grew"], ["Results", "Researchers estimate that about 5 million hectares in Niger re-greened, with roughly 200 million more trees"], ["Recognition", "Rinaudo received the Right Livelihood Award in 2018"]]},
+      {table:[["", "Farmer-managed natural regeneration in Niger"], ["Who", "Farmers in southern Niger, working with Tony Rinaudo, an Australian agriculturist with the Christian mission group SIM, in Niger from 1981 to 1999"], ["What they did", "Instead of clearing the living tree stumps in their fields, they protected the shoots that grew from them, and pruned them into trees"], ["Why it worked", "The roots were already there, so the trees grew back fast and cheaply. Changes to forestry rules let farmers use the trees they grew"], ["Results", "About 6 million hectares of land have been regenerated with this method, with about 240 million trees"], ["Recognition", "Rinaudo received the Right Livelihood Award in 2018"]]},
       "One SDG target (15.3) aims for “land degradation neutrality” by 2030. This means that any new damage to land should be balanced by repair somewhere else.",
       {key:"Desertification is not sand on the march. It is land wearing out in dry places, through drought and decisions together, and people can reverse it."}
     ]},
     {h:"Where you’ll see this", body:[
       "Land degradation can seem far away, but it reaches screens and skies.",
-      {table:[["Where", "What to notice"], ["**Dust in the forecast**", "Dust from the Sahara often crosses the Atlantic to the Caribbean and the Americas, and blows north to Europe. Air quality apps and the EU’s Copernicus Atmosphere Monitoring Service show dust forecasts free of charge."], ["**Satellite images**", "NASA’s free *Worldview* website shows satellite images of the whole Earth for each day, including dust storms."], ["**Measuring land**", "*Trends.Earth*, a free tool from Conservation International and partners, helps countries measure land degradation for SDG target 15.3."], ["**News headlines**", "When a story says “the desert is spreading”, check whether it means sand dunes or the UN’s meaning: land losing its ability to grow plants."]]}
+      {table:[["Where", "What to notice"], ["**Dust in the forecast**", "Dust from the Sahara can travel thousands of kilometers. Some air quality apps show dust forecasts."], ["**Satellite images**", "The EU’s free Copernicus Browser shows recent satellite images of the Earth."], ["**Measuring land**", "Free online tools help countries measure land degradation for SDG target 15.3."], ["**News headlines**", "When a story says “the desert is spreading”, check whether it means sand dunes or the UN’s meaning: land losing its ability to grow plants."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Desertification means deserts spreading outward.","It is land degradation in drylands, which can happen far from deserts."],["It is caused only by climate.","The UN definition names both climate variations and human activities."],["It is caused only by local farmers.","Prices, government policies, land rights and drought shape what farmers do."],["Degraded land is lost forever.","Cases in Niger and on China’s Loess Plateau show large recoveries."]]}
@@ -940,10 +937,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A rubber tapper in Acre", body:[
-      {lead:"On the evening of December 22, 1988, Chico Mendes stepped out of the back door of his house in Xapuri, in the Brazilian state of Acre, and was shot dead."},
+      {lead:"On the evening of December 22, 1988, Chico Mendes was shot dead at his home in Xapuri, in the Brazilian state of Acre."},
       "Mendes was a rubber tapper. He earned his living by collecting latex from wild rubber trees, without cutting the forest down. He led the local rubber tappers’ union.",
-      "With other tappers and their families, he had stood in front of work crews to stop ranchers from clearing the forest. They called these peaceful protests **empates**, or “standoffs”.",
-      "In 1990, a court convicted a local rancher, Darly Alves da Silva, and his son, Darci, of the murder. The same year, the Brazilian government created the Chico Mendes Extractive Reserve, where local people may use the forest but not clear it.",
+      "With other tappers and their families, he had blocked the way into the forest to stop ranchers from clearing it. They called these protests **empates**, or “standoffs”.",
+      "In December 1990, a court convicted Darly Alves da Silva, his son Darci and one of their workers of the murder. The same year, the Brazilian government created the Chico Mendes Extractive Reserve, where local people may use the forest but not clear it.",
       "His death made news around the world. It also raised the questions of this lesson: who clears forests, who tries to keep them, and who decides?"
     ]},
     {h:"What forests do", body:[
@@ -980,8 +977,8 @@ ICA.addUnit({
         "Clearing rose again in the late 2010s and early 2020s, when enforcement was weakened and fewer fines were collected. It fell again from 2023, when the next government restored enforcement."
       ]},
       {h:"Watching the Amazon from space"},
-      "Brazil’s policies depended on data. Its National Institute for Space Research (INPE) runs two satellite systems:",
-      {table:[["System", "What it does"], ["**PRODES**", "Measures yearly clear-cutting of the Brazilian Amazon from satellite images. It has given yearly figures since 1988"], ["**DETER**", "Since 2004, sends near-real-time alerts of new clearing, so that inspectors can act while it is happening"]]},
+      "Brazil’s policies depended on data. Its National Institute for Space Research (INPE) publishes satellite data on clearing:",
+      {table:[["System", "What it does"], ["**Yearly figures**", "Measures each year’s clearing in the Brazilian Amazon from Landsat satellite images taken in the dry season"], ["**DETER**", "A satellite system that watches for new clearing"]]},
       "Because the figures are public, journalists, researchers and citizens can check whether clearing is rising or falling.",
       "Other examples:",
       {list:[
@@ -1000,7 +997,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Forests reach your shopping basket and your screen.",
-      {table:[["Where", "What to notice"], ["**Labels**", "An **FSC** label on paper or wood, or an **RSPO** label on products with palm oil, means the product was certified under that group’s rules. Read what each label does and does not promise."], ["**Ingredient lists**", "Palm oil is in many snacks, soaps and cosmetics. Soy is fed to many farm animals."], ["**Forest maps**", "Global Forest Watch, named above, is free. It shows tree cover loss and recent alerts for any country."], ["**Fire maps**", "NASA’s free *FIRMS* website shows fires detected by satellites around the world, often within hours."]]}
+      {table:[["Where", "What to notice"], ["**Labels**", "An **FSC** label on paper or wood, or an **RSPO** label on products with palm oil, means the product was certified under that group’s rules. Read what each label does and does not promise."], ["**Ingredient lists**", "Palm oil is in many snacks, soaps and cosmetics. Soy is fed to many farm animals."], ["**Forest maps**", "Global Forest Watch, named above, is free. It shows tree cover loss and recent alerts for any country."], ["**Fire maps**", "Free websites from space agencies show fires detected by satellites around the world."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Net forest loss equals the area cut down.","About 10.9 million ha a year are cleared; the 4.12 million ha net loss is after new forest is counted (FRA 2025)."],["Logging for timber is the main cause.","Turning forest into farmland and pasture is the main driver worldwide."],["Deforestation is only the producing country’s responsibility.","Traders, buyers and importing countries share responsibility through supply chains."],["Any new forest replaces old forest fully.","Young plantations store less carbon and support fewer species than old natural forest."]]}
@@ -1074,10 +1071,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Sundays without cars", body:[
-      {lead:"On Sunday, November 4, 1973, the highways of the Netherlands were almost empty of cars."},
-      "The government had banned most private driving on Sundays. According to news photos of the time, people walked, cycled, skated and even rode horses on the motorways.",
-      "The cause was far away. In October 1973, during a war between Israel and Egypt and Syria, Arab oil-producing countries cut production. They also stopped selling oil to the United States and the Netherlands because those countries supported Israel. Oil prices roughly quadrupled within months.",
-      "The Netherlands had plenty of natural gas, but its cars and much of its industry ran on imported oil. The car-free Sundays lasted about two months.",
+      {lead:"In late 1973, on Sundays, the roads of several European countries were almost empty of cars."},
+      "Governments in the United Kingdom, Germany, Italy, Switzerland and Norway banned driving on Sundays. Denmark had car-free Sundays from November 25, 1973, to February 10, 1974.",
+      "The cause was far away. In October 1973, during a war between Israel and Egypt and Syria, Arab oil-producing countries cut production. They also threatened, and then placed, an embargo on countries that supported Israel, among them the United States and the Netherlands. By 1974, the price of oil had quadrupled.",
+      "The Netherlands had plenty of natural gas, but its cars and much of its industry ran on imported oil. The Dutch government rationed energy, and people who used more than their share of electricity could even be sent to prison.",
       "The crisis showed how much daily life depends on where energy comes from. It also changed energy choices in many countries, as this lesson will show."
     ]},
     {h:"Energy and electricity are not the same", body:[
@@ -1095,9 +1092,9 @@ ICA.addUnit({
       "A country’s **[[energy-mix|energy mix]]** is the share of its energy, or its electricity, from each source. Geography explains much of the difference between countries.",
       {table:[["What the land offers","Main source","Examples"],["Steep rivers and heavy rain or snow","Hydropower","Norway; Paraguay, which shares the huge Itaipu dam with Brazil"],["Hot rocks near the surface along rift valleys and plate edges","Geothermal","Kenya’s Rift Valley; Iceland"],["Large coal seams","Coal","South Africa, India, Indonesia, Poland"],["Large oil and gas fields","Oil and gas","Saudi Arabia, Qatar, Algeria"],["Strong sun and open land","Solar","Chile’s Atacama Desert; parts of India, China and the Middle East"]]},
       {h:"Kenya: power from the Rift Valley"},
-      {table:[["", "Olkaria"], ["Where", "Olkaria, in Kenya’s Rift Valley, near Lake Naivasha"], ["Why there", "Hot rocks near the surface heat underground water into steam, which turns turbines"], ["Since", "1981, when the first unit of Olkaria I, the first geothermal power station in Africa, began to run"], ["Run by", "Mostly KenGen, a company majority-owned by the Kenyan government"], ["Today", "Geothermal is one of Kenya’s main sources of electricity"]]},
+      {table:[["", "Olkaria"], ["Where", "Olkaria, in Kenya’s Rift Valley, southwest of the town of Naivasha"], ["Why there", "Hot rocks near the surface heat underground water into steam, which turns turbines"], ["Since", "1981, when the first unit of Olkaria I began to run. Kenya was the first African country to build geothermal power"], ["Run by", "KenGen, a company about 70% owned by the Kenyan government"], ["Today", "The Olkaria power stations together had about 810 MW of capacity in 2020"]]},
       "Policy and history matter too. After oil prices jumped in 1973, France chose to build many nuclear power stations. Nuclear became its main source of electricity, although France has little uranium of its own. China has the world’s largest fleet of coal power stations. It also adds more wind and solar power each year than any other country.",
-      "France’s choice came out of the same 1973 crisis that emptied Dutch highways at the start of this lesson. In March 1974, Prime Minister Pierre Messmer announced a plan to build many nuclear power stations, so that France would depend less on imported oil.",
+      "France’s choice came out of the same 1973 crisis that emptied Europe’s roads on Sundays at the start of this lesson. In March 1974, Prime Minister Pierre Messmer announced a plan to build many nuclear power stations, so that France would depend less on imported oil.",
       "Geography also shapes trade in energy. Australia is one of the world’s largest exporters of coal and liquefied natural gas. Japan and South Korea, with few fuels of their own, import most of theirs. Exporting countries face a hard question as the world moves to clean energy: much of their income depends on fuels that others plan to use less. This links to the resource curse debate in Lesson 2.",
       "So the energy map is a mix of nature’s offer and people’s choices. Two countries with similar resources can make very different choices."
     ]},
@@ -1126,7 +1123,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Energy geography is now visible on phones and bills.",
-      {table:[["Where", "What to notice"], ["**Live energy maps**", "The *Electricity Maps* website and app shows, free, where many countries’ electricity is coming from right now, and how much CO₂ it releases."], ["**Country data**", "Ember publishes free electricity data for most countries, with charts of each energy mix."], ["**Your electricity bill**", "In the European Union, electricity suppliers must tell customers the mix of sources behind their electricity."], ["**Charging**", "Some phones, cars and home batteries can time charging for hours when the grid uses more low-carbon power."]]}
+      {table:[["Where", "What to notice"], ["**Live energy maps**", "Some free websites and apps show where many countries’ electricity is coming from right now, and how much CO₂ it releases."], ["**Country data**", "Ember publishes free electricity data for many countries."], ["**Your electricity bill**", "In some countries, electricity suppliers must tell customers the mix of sources behind their electricity."], ["**Charging**", "Some phones, cars and home batteries can time charging for hours when the grid uses more low-carbon power."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Renewables now supply a third of all energy.","They supply about a third of electricity; fossil fuels supplied 86% of total energy in 2025."],["Every country could use the same energy mix.","Rivers, rift valleys, coal seams, oil fields and sunshine differ, and so do policies."],["The biggest total emitter is the most responsible in every sense.","Totals, per-person and historical emissions give different rankings."],["Almost everyone has electricity now.","655 million people had none in the 2026 Tracking SDG7 report, most in sub-Saharan Africa."]]}
@@ -1232,7 +1229,7 @@ ICA.addUnit({
       "The passenger pigeon, from the start of this lesson, was lost to the first two drivers together: its forests were cleared, and it was hunted on a huge scale.",
       "Invasive species cases are often well documented. Cane toads were brought to Queensland, Australia, in 1935 to eat beetles in sugarcane fields. They spread across northern Australia and poison many native animals that eat them. Nile perch were put into Lake Victoria in the 1950s to improve fishing; many of the lake’s small native cichlid fish species disappeared afterward. Rats carried on ships have killed seabirds on many islands; removing them has let birds return, for example on South Georgia in the South Atlantic.",
       {h:"Rats, a rock and a stick insect"},
-      {table:[["", "The Lord Howe Island stick insect"], ["Where", "Lord Howe Island, a small Australian island in the Tasman Sea"], ["What happened", "In 1918 black rats came ashore from a stranded ship, the SS Makambo. Within a few years, the island’s large stick insects had disappeared, and they were thought to be extinct"], ["Rediscovery", "In 2001, scientists found a tiny population on Ball’s Pyramid, a steep rock in the sea about 20 km away"], ["Rescue", "In 2003, a few insects were taken to Melbourne Zoo. Thousands have been bred there since"], ["Next step", "In 2019, a program removed rats from Lord Howe Island, so that the insects could one day return"]]},
+      {table:[["", "The Lord Howe Island stick insect"], ["Where", "Lord Howe Island, a small Australian island in the Tasman Sea"], ["What happened", "In 1918 black rats came ashore from a stranded ship, the SS Makambo. Within a few years, the island’s large stick insects had disappeared, and they were thought to be extinct"], ["Rediscovery", "In 2001, scientists found a tiny population on Ball’s Pyramid, a steep rock in the sea about 23 km away"], ["Rescue", "In 2003, a few insects were taken to Melbourne Zoo. Thousands have been bred there since"], ["Next step", "In 2018, the island’s board approved a plan to remove the rats from Lord Howe Island, so that the insects could one day return"]]},
       "Behind these direct causes are deeper ones. They include how much people buy and use, trade, population, technology, and the rules for land and sea."
     ]},
     {h:"Protected areas and 30 by 30", body:[
@@ -1256,7 +1253,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Biodiversity data now comes partly from ordinary people with phones.",
-      {table:[["Where", "What to notice"], ["**Nature apps**", "*iNaturalist*, a free app run by a nonprofit, suggests what a plant or animal in your photo might be. Many observations are shared with scientists through GBIF, a global biodiversity database."], ["**Bird apps**", "*eBird* and *Merlin*, free from the Cornell Lab of Ornithology, collect bird sightings from around the world."], ["**Endangered species**", "The IUCN Red List website is free. It shows how threatened each assessed species is."], ["**Protected areas**", "The Protected Planet website maps protected and conserved areas in every country."]]}
+      {table:[["Where", "What to notice"], ["**Nature apps**", "*iNaturalist*, a free app run by a nonprofit, suggests what a plant or animal in your photo might be. Many observations are shared with scientists through GBIF, a global biodiversity database."], ["**Bird apps**", "*eBird* and *Merlin*, free from the Cornell Lab of Ornithology, collect bird sightings from around the world."], ["**Endangered species**", "Online lists of threatened species show how threatened each assessed species is."], ["**Protected areas**", "The Protected Planet website maps protected and conserved areas."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Biodiversity just means the number of species.","It includes genetic, species and ecosystem diversity."],["Climate change is the main driver of biodiversity loss today.","IPBES (2019) ranked land and sea use change and direct exploitation first and second."],["Reaching 30% of area means nature is protected.","Location, management and funding matter too; many key areas are not covered."],["Conservation always means keeping people out.","Many experts say that respecting the land rights of local people protects nature better, and is fairer."]]}
@@ -1332,8 +1329,8 @@ ICA.addUnit({
     {h:"Five days of smog", body:[
       {lead:"On Friday, December 5, 1952, a thick fog came down over London. It stayed for five days."},
       "Cold, still air trapped the smoke from home coal fires, factories and power stations close to the ground. The fog turned yellow-black.",
-      "In parts of the city, people could see only a few meters ahead. Buses stopped running, and at one theater a performance was stopped because the audience could no longer see the stage.",
-      "At the time, officials counted about 4,000 extra deaths. According to the UK’s Met Office, later research suggests that about 12,000 people died because of the smog.",
+      "In parts of the city, people could see only a few meters ahead. Buses stopped running, and concerts and film screenings were canceled.",
+      "At the time, officials counted about 4,000 extra deaths. Later research suggests that between 10,000 and 12,000 people died because of the smog.",
       "It looked like bad weather. It was pollution, from fuel burned every day. This lesson asks where pollution comes from, who causes it and who pays."
     ]},
     {h:"Where pollution comes from", body:[
@@ -1352,7 +1349,7 @@ ICA.addUnit({
       "In 2021, WHO lowered its guideline for yearly average PM2.5 to **5 micrograms per cubic meter** (µg/m³).",
       {ex:"An invented city measured a yearly average PM2.5 of **45 µg/m³**. WHO’s 2021 guideline is **5 µg/m³**.\n\n**How many times the guideline?** 45 ÷ 5 = **9 times**.\n**How much above it?** 45 − 5 = **40 µg/m³** above.\n\nIf the city cut pollution by a third, the new level would be 45 × (2 ÷ 3) = **30 µg/m³**, still 6 times the guideline. This is why WHO also gives **interim targets**, steps for cities with very high levels.\n\n**Common mistake:** saying the city is “900% of the guideline”. 45 ÷ 5 = 9, which is 900% **of** the guideline, but 800% **above** it. Be clear which one you mean.", label:"Example: comparing a city with WHO’s guideline"},
       "Cities have cleaned their air before. London’s smog of December 1952, from coal fires and power stations in still, foggy weather, killed thousands of people. Parliament passed the Clean Air Act in 1956, which limited smoke from homes and factories. Many cities in Asia, Latin America and Africa now publish air quality data and set their own clean air plans.",
-      "That was the smog from the start of this lesson. After it, a government committee studied the causes, and its report led to the Clean Air Act. Much of London’s smoke came from millions of ordinary home fires, so the law had to change daily life, not only factories."
+      "That was the smog from the start of this lesson. It led to several changes, including the Clean Air Act. Much of London’s smoke came from millions of ordinary home fires, so the law had to change daily life, not only factories."
     ]},
     {h:"Plastics and waste on the move", body:[
       "Plastic is cheap, light and useful, and most of it is used once. The OECD’s *Global Plastics Outlook* (2022) estimated that the world produced **353 million tonnes** of plastic waste in 2019. Only about **9%** was recycled.",
@@ -1370,7 +1367,7 @@ ICA.addUnit({
         "**Ogoniland, Nigeria.** Decades of oil spills in the Niger Delta polluted land, creeks and drinking water. Oil there was produced by a joint venture of the Nigerian state oil company and Shell, run by Shell’s Nigerian company, until production stopped in 1993. Pipelines still cross the area. A 2011 UNEP assessment found serious contamination from the oil industry’s operations and spills, and from later oil theft and illegal refining. It called for a major cleanup, which began years later."
       ]},
       {h:"Minamata: what the company knew"},
-      {table:[["Year", "What happened"], ["1956", "Doctors at Chisso’s own factory hospital, led by Hajime Hosokawa, report a strange disease of the nerves to health officials"], ["1959", "Hosokawa feeds waste water from the factory to a cat, and the cat develops the disease. The company stops his tests and does not make the result public"], ["1968", "Chisso stops the factory process that released the mercury. The Japanese government officially states that the factory’s waste caused the disease"], ["1973", "A court in Kumamoto rules that Chisso is responsible and must pay the victims"]]},
+      {table:[["Year", "What happened"], ["1956", "The director of Chisso’s own factory hospital reports an unknown disease of the nerves to health officials"], ["1959", "The hospital director, Hajime Hosokawa, feeds waste water from the factory to a cat, and the cat develops the disease. The company stops his tests and does not make the result public"], ["1968", "Chisso stops the factory process that released the mercury. The Japanese government officially states that the factory’s waste caused the disease"], ["1973", "A court in Kumamoto rules that Chisso is responsible and must pay the victims"]]},
       "Hosokawa told the court about his cat experiment in 1970, shortly before he died. His evidence helped the victims win their case.",
       "These cases show a common pattern. The damage fell most heavily on local people, often poor, while profits went elsewhere. Compensation and cleanup came slowly, after long legal and political struggles."
     ]},
@@ -1383,7 +1380,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Pollution data is now easy to find, and some of it is in your pocket.",
-      {table:[["Where", "What to notice"], ["**Air quality in weather apps**", "Many weather apps show an air quality index. Check whether it uses PM2.5 and which agency’s scale."], ["**Open air data**", "OpenAQ, a nonprofit, collects air quality measurements from many countries and shares them free online."], ["**Satellite pollution maps**", "The EU’s Copernicus program publishes free maps of air pollutants measured from space."], ["**Your old phone**", "Take old electronics to an official e-waste collection point, so that metals can be recovered safely."], ["**Plastic packaging**", "A recycling symbol with a number shows the type of plastic. It does not mean the item will be recycled where you live."]]}
+      {table:[["Where", "What to notice"], ["**Air quality in weather apps**", "Many weather apps show an air quality index. Check whether it uses PM2.5 and which agency’s scale."], ["**Open air data**", "Some nonprofits collect air quality measurements from many countries and share them free online."], ["**Satellite pollution maps**", "The EU’s Copernicus program shares free data on air pollutants, measured from space by its Sentinel-5P satellite."], ["**Your old phone**", "Take old electronics to an official e-waste collection point, so that metals can be recovered safely."], ["**Plastic packaging**", "A recycling symbol with a number shows the type of plastic. It does not mean the item will be recycled where you live."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Most plastic waste is recycled.","About 9% was recycled in 2019 (OECD, 2022)."],["Air pollution is only an outdoor, city problem.","Smoke from cooking fires indoors harms billions of people, mostly in rural homes."],["Pollution disasters are accidents with no one responsible.","In cases like Bhopal, named companies made decisions. Courts and deals followed."],["Environmental harm falls on everyone equally.","Research finds it often falls hardest on poorer groups and those with less power."]]}
@@ -1463,7 +1460,7 @@ ICA.addUnit({
       {lead:"On December 24, 1968, the three astronauts of Apollo 8, Frank Borman, Jim Lovell and Bill Anders, were the first people to orbit the Moon."},
       "As their spacecraft came around from the far side, they saw the Earth rise above the gray lunar horizon. Anders took a photograph with color film.",
       "The picture, later called **Earthrise**, showed the Earth as a small blue-and-white ball, half in shadow, above a lifeless Moon.",
-      "Anders later said, in words that are often quoted, that they had come all that way to explore the Moon, and the most important thing they discovered was the Earth. Many writers link the photograph to the growth of the environmental movement. The first Earth Day followed in April 1970.",
+      "Anders later said, in words that are often quoted, that they had come all that way to explore the Moon, and the most important thing they discovered was the Earth. One writer called its appearance the beginning of the environmental movement.",
       "From the Moon, no borders could be seen, and no river belonged to any country. This lesson asks how geographers have thought about people and their one planet."
     ]},
     {h:"Environmental determinism, and why it was rejected", body:[
@@ -1491,9 +1488,8 @@ ICA.addUnit({
     {h:"Sustainable development", body:[
       "In 1987, a UN commission led by Gro Harlem Brundtland of Norway published a report, *Our Common Future*. It gave the best-known definition of **[[sustainable-development|sustainable development]]**. In plain words, it is growth that meets today’s needs without taking away what future people will need.",
       {ex:"“Development that meets the needs of the present without compromising the ability of future generations to meet their own needs.”\n\n(*Our Common Future*, Chapter 2, 1987)", label:"The Brundtland definition"},
-      "The report’s overview begins with the view from the start of this lesson: “In the middle of the 20th century, we saw our planet from space for the first time.”",
       {h:"The Brundtland Commission"},
-      {table:[["", "The World Commission on Environment and Development"], ["Set up", "1983, by the UN General Assembly"], ["Chair", "Gro Harlem Brundtland, who served as prime minister of Norway"], ["How it worked", "It held public hearings on several continents, listening to officials, scientists, business people and citizens"], ["Report", "*Our Common Future*, 1987"], ["What followed", "The 1992 UN Earth Summit in Rio de Janeiro, Brazil"]]},
+      {table:[["", "The World Commission on Environment and Development"], ["Set up", "1983, by the UN General Assembly"], ["Chair", "Gro Harlem Brundtland, who served as prime minister of Norway"], ["How it worked", "It held public hearings around the world, listening to officials, scientists, business people and citizens"], ["Report", "*Our Common Future*, 1987"], ["What followed", "It called for an international meeting, which later took place in Rio de Janeiro, Brazil"]]},
       "The idea joins three goals that are often drawn as overlapping circles: a healthy **environment**, a working **economy**, and a fair **society**. The 17 Sustainable Development Goals, adopted in 2015 ([[agenda-2030]]), are the best-known attempt to turn it into targets. Several SDGs appeared in this unit: clean water (6), clean energy (7), life below water (14) and life on land (15).",
       "Most people accept this goal. But they disagree about what it asks us to do:",
       {list:[
@@ -1506,7 +1502,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The ideas in this lesson are part of what you read and see online every day.",
-      {table:[["Where", "What to notice"], ["**“Sustainable” products**", "Ask which meaning of sustainability a claim uses, and what evidence supports it. Some governments now restrict vague claims such as “eco-friendly” unless the company can prove them."], ["**SDG data**", "The UN’s SDG database and Our World in Data’s *SDG Tracker* are free. They show each country’s progress on the goals in this unit."], ["**Change over time**", "Google Earth’s free *Timelapse* shows satellite images of any place on Earth year by year since 1984."], ["**Posts and comments**", "When a post explains a country’s poverty by its climate or its people’s “character”, you are reading environmental determinism. Ask what decisions and powers it leaves out."]]}
+      {table:[["Where", "What to notice"], ["**“Sustainable” products**", "Ask which meaning of sustainability a claim uses, and what evidence supports it. Some governments now restrict vague claims such as “eco-friendly” unless the company can prove them."], ["**SDG data**", "Free online databases show each country’s progress on the goals in this unit."], ["**Change over time**", "Google Earth’s free time-lapse shows satellite images going back several decades."], ["**Posts and comments**", "When a post explains a country’s poverty by its climate or its people’s “character”, you are reading environmental determinism. Ask what decisions and powers it leaves out."]]}
     ]},
     {h:"A send-off for the Geography primer", body:[
       "This is the last lesson of the Geography primer. Thank you for working through it.",

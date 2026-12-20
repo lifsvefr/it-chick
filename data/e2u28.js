@@ -25,7 +25,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A truce at Christmas, 1914", body:[
-      {lead:"On Christmas Eve 1914, in the cold, muddy trenches of Flanders in Belgium, some German soldiers put candles on small Christmas trees along the top of their trench and began to sing."},
+      {lead:"On Christmas Eve 1914, in the cold, muddy trenches of the Western Front, some German soldiers put candles on small Christmas trees along the top of their trench and began to sing."},
       "Across no man’s land, the strip of ground between the two front lines, British soldiers answered with carols of their own. On Christmas Day, men from both sides climbed out, met in the middle and shook hands.",
       "According to the Imperial War Museums, they swapped food, drink, cigarettes and souvenirs such as buttons. In some places they buried their dead together.",
       "The truce was unofficial, and it did not happen everywhere along the front. Commanders disapproved, and in later years they took steps to stop it from happening again. Within days, the same men were fighting each other again.",
@@ -88,9 +88,9 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The First World War ended more than a hundred years ago, but you still meet it online, especially every December and every November.",
-      {table:[["Where","What to look for"],["Posts and videos about the Christmas truce","The story is retold every December, and it sometimes grows in the telling. The Imperial War Museums and other museums publish free articles that separate what soldiers’ letters show from legend."],["Museum collections online","Many war museums put photographs, letters and objects online for free. Look for soldiers and workers from colonies, not only from Europe."],["Numbers in the news","When an article gives a war’s cost, check who made the estimate, as this lesson does for the Indian Army and the 1918 influenza."]]},
+      {table:[["Where","What to look for"],["Posts and videos about the Christmas truce","The story is retold every December, and it sometimes grows in the telling. Museums and historians publish articles that separate what soldiers’ letters show from legend."],["Museum collections online","Many war museums put photographs, letters and objects online. Look for soldiers and workers from colonies, not only from Europe."],["Numbers in the news","When an article gives a war’s cost, check who made the estimate, as this lesson does for the Indian Army and the 1918 influenza."]]},
       {h:"Checking the truce story"},
-      {table:[["Claim you may see","What the evidence shows"],["Soldiers from both sides met in no man’s land at Christmas 1914.","Well documented in soldiers’ letters and diaries, and in a few photographs."],["It happened all along the front.","No. It happened in some places and not in others."],["The two sides played a big football match.","Some letters mention informal games. Historians doubt that any organized match took place."]]},
+      {table:[["Claim you may see","What the evidence shows"],["Soldiers from both sides met in no man’s land at Christmas 1914.","Well documented in soldiers’ letters and diaries, and in newspaper reports."],["It happened all along the front.","No. It happened in some places and not in others."],["The two sides played a big football match.","Some letters mention informal games. Historians disagree about how much football was really played."]]},
       "This is the method of Unit 21: separate what the sources show from what people later added."
     ]},
     {h:"Common misconceptions", body:[
@@ -151,8 +151,8 @@ ICA.addUnit({
    learn:[
     {h:"Bread, and a women’s strike", body:[
       {lead:"On February 23, 1917, by the calendar Russia used then (March 8 in the Gregorian calendar), thousands of women in Petrograd walked out of their factories and into the streets."},
-      "It was International Women’s Day. Many of the women worked in textile mills. They were tired of standing for hours in lines for bread while their husbands and sons fought at the front.",
-      "They marched to other factories and called on the metalworkers to join them. According to historians of the revolution, the strike grew day by day until much of the city had stopped work, and soldiers began to refuse orders to fire on the crowds.",
+      "It was International Women’s Day. The women were tired of standing for hours in lines for bread while their husbands and sons fought at the front.",
+      "They marched to other factories and called on the workers there to join them. According to historians of the revolution, the strike grew day by day until much of the city had stopped work, and soldiers began to join the protesters.",
       "Within about a week, the tsar had given up the throne. A protest about bread had helped end three centuries of rule by the Romanov family.",
       "This lesson follows what came next, in Russia and around the world: new revolutions, and new ideologies that promised people a better life."
     ]},
@@ -166,9 +166,9 @@ ICA.addUnit({
       ]},
       "Each revolution grew from local problems: unequal land, foreign pressure, war and poor government. Each also used new ideas about nation, democracy and equality.",
       {h:"Mexico’s constitution of 1917"},
-      "Mexico’s revolution produced one of the first constitutions in the world to write social rights into law. It was signed in Querétaro on February 5, 1917, and with many amendments it is still Mexico’s constitution today.",
+      "Mexico’s revolution produced one of the first constitutions in the world to write social rights into law. It was approved in Querétaro on February 5, 1917, and with many amendments it is still Mexico’s constitution today.",
       {table:[["Article","What it promised"],["Article 27","Land, and what is under the ground, belongs first to the nation. This allowed the state to take land from large estates and give it to villages."],["Article 123","Workers’ rights, including an eight-hour working day, a minimum wage and the right to strike"]]},
-      "These were the demands that Zapata and other peasant and worker leaders had fought for. Turning them into practice took years: most of the land reform came only in the 1930s."
+      "These were the demands that Zapata and other peasant and worker leaders had fought for. Turning them into practice took many years."
     ]},
     {h:"The Russian Revolution", body:[
       "By 1917, Russia had lost millions of soldiers in the First World War. Food was short in the cities. In February 1917 (March in the Gregorian calendar), strikes and army mutinies in Petrograd forced Tsar Nicholas II to give up the throne. A **Provisional Government** took over and promised elections. The strikes had begun with the women of the opening scene.",
@@ -275,10 +275,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A photograph in a pea pickers’ camp", body:[
-      {lead:"In March 1936, the photographer Dorothea Lange was driving home in the rain after a month of work in California when she passed a sign for a pea pickers’ camp near Nipomo."},
-      "She drove on, then turned back. In the camp she found a mother with her children in a small tent. The pea crop had frozen, so there was no work.",
-      "Lange worked for a US government agency that recorded the lives of poor farm families. She took a few photographs and told a San Francisco newspaper about the camp. According to the Library of Congress, after the photographs were published, the federal government sent food to the camp.",
-      "The woman was Florence Owens Thompson, a 32-year-old mother of seven. Her name became widely known only in the late 1970s. The picture, now called *Migrant Mother*, is one of the best-known images of the Great Depression.",
+      {lead:"In March 1936, the photographer Dorothea Lange was driving home on a cold, rainy afternoon in California when she passed a sign for a pea pickers’ camp in Nipomo."},
+      "She drove on, then turned back. In the camp she found a mother with her children in a small tent.",
+      "Lange worked for a US government agency that recorded the lives of poor farm families. She took a few photographs. By her own account, she was there for only about ten minutes.",
+      "The woman was Florence Owens Thompson, a 32-year-old mother of several children. Her name became widely known only in the late 1970s. The picture, now called *Migrant Mother*, is one of the best-known images of the Great Depression.",
       "This lesson explains how a crash in New York reached families like hers, and people on every continent."
     ]},
     {h:"From a crash to a depression", body:[
@@ -316,8 +316,8 @@ ICA.addUnit({
       "Many people moved to look for work: from farms to cities, from one region to another, and sometimes back to the villages they had left. Governments in several countries also pushed migrants out to save jobs for citizens. Migration Studies (International Studies, Units 24–27) looks at such policies.",
       {tip:"When you read about an economic crisis, ask who lost most: which jobs, which regions, which groups. Averages for a whole country often hide the people hit hardest."},
       {h:"Behind one photograph"},
-      {table:[["Question","Answer"],["Who took it?","Dorothea Lange, for the Resettlement Administration, a New Deal agency"],["When and where?","March 1936, a pea pickers’ camp in Nipomo, California"],["Who is in it?","Florence Owens Thompson and three of her children"],["What happened next?","It was published in newspapers. According to the Library of Congress, the government sent food to the camp."],["Where is it now?","In the Library of Congress, which shows it online for free"]]},
-      "Like every source, the photograph has a point of view (Unit 21). Thompson said in later interviews that she was never paid for the picture and did not like how it made her family a symbol of poverty."
+      {table:[["Question","Answer"],["Who took it?","Dorothea Lange, for the Resettlement Administration, a New Deal agency"],["When and where?","March 1936, a pea pickers’ camp in Nipomo, California"],["Who is in it?","Florence Owens Thompson and three of her children"],["What happened next?","It was published and became one of the most famous photographs of the Depression."],["Where is it now?","In the Library of Congress, which shows it online for free"]]},
+      "Like every source, the photograph has a point of view (Unit 21). Thompson herself objected to how it was used: in 1958 she asked a magazine to stop selling copies, to protect her family. Later, her family spoke well of Lange."
     ]},
     {h:"Depression and politics", body:[
       "The Depression shook trust in governments and in democracy itself. Extremist movements promised quick solutions.",
@@ -385,7 +385,7 @@ ICA.addUnit({
       {lead:"In the summer of 1940, a crowd of Jewish refugees gathered outside the Japanese consulate in Kaunas, Lithuania."},
       "Many had fled from German-occupied Poland. To escape further, they needed a transit visa: permission to pass through Japan on the way to somewhere else.",
       "The Japanese diplomat in charge, Chiune Sugihara, asked his government in Tokyo for permission to help. According to Yad Vashem, Israel’s Holocaust memorial center, he was told not to issue visas to people without the proper papers, and he decided to issue them anyway.",
-      "For weeks he wrote visas by hand, and he kept writing them until he had to leave Kaunas. He gave out thousands. In 1985 Yad Vashem named him one of the Righteous Among the Nations.",
+      "For weeks he wrote visas by hand, and he kept writing them until he had to leave Kaunas. He gave out thousands. In 1984 Yad Vashem named him one of the Righteous Among the Nations.",
       "This lesson describes a war of states and armies on every continent. But inside it, individual people still made decisions, for harm or for good."
     ]},
     {h:"When did the war begin?", body:[
@@ -434,7 +434,7 @@ ICA.addUnit({
       "After the war, many of these soldiers asked why they had fought for freedom abroad but did not have it at home. Lesson 7 shows how this fed the movements for independence."
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What you can find"],["Yad Vashem’s online database of the Righteous","Free, searchable stories of people from many countries, including Sugihara, who risked their lives or careers to save Jews."],["JewishGen","A free, searchable list of the people who received visas from Sugihara."],["War deaths in posts and news","Numbers for the Second World War are often given without a source. Compare them with the ranges and sources in this lesson."]]}
+      {table:[["Where","What you can find"],["Yad Vashem’s list of the Righteous","Stories of people from many countries, including Sugihara, who risked their lives or careers to save Jews."],["War deaths in posts and news","Numbers for the Second World War are often given without a source. Compare them with the ranges and sources in this lesson."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The war began everywhere in September 1939.","Full-scale war in China began in 1937, and Italy invaded Ethiopia in 1935."],["The war was mostly fought in western Europe.","The largest fronts were in the Soviet Union and China, and fighting also reached Africa, Southeast Asia and the Pacific."],["Most of the dead were soldiers.","Most were civilians: about 45 million of about 60 million, by one museum’s estimate."],["There is one exact death toll.","Estimates vary widely, so historians give ranges with sources."]]}
@@ -487,10 +487,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"An archive under the ground", body:[
-      {lead:"In the Warsaw ghetto, from 1940, a group of Jewish historians, teachers and writers secretly collected the record of their own community."},
+      {lead:"In Warsaw, from the first months of the war and then inside the ghetto, a group of Jewish historians, writers, rabbis and social workers secretly collected the record of their own community."},
       "Their leader was the historian Emanuel Ringelblum. The group called itself *Oyneg Shabes*, “joy of the Sabbath”, because it met on Saturdays.",
-      "They gathered diaries, reports, children’s essays, posters and photographs, and even everyday things such as tram tickets and candy wrappers. When the danger grew, they packed the papers into metal boxes and milk cans and buried them under buildings in the ghetto.",
-      "After the war, survivors dug in the ruins. According to the US Holocaust Memorial Museum, the first part of the archive was found in 1946, and the milk cans in 1950. Today the archive is kept at the Jewish Historical Institute in Warsaw, and UNESCO lists it in its Memory of the World register.",
+      "They gathered diaries, reports, essays, drawings, wall posters and other papers. When the danger grew, they packed the papers into metal boxes and milk cans and buried them under buildings in the ghetto.",
+      "After the war, survivors dug in the ruins. According to the US Holocaust Memorial Museum, the first part of the archive was found in 1946, and a second part in 1950. Today the archive is kept at the Jewish Historical Institute in Warsaw, and UNESCO lists it in its Memory of the World register.",
       "The people who built it wanted the world to know what had happened, in their own words. This lesson relies on records like theirs."
     ]},
     {h:"What the Holocaust was", body:[
@@ -523,8 +523,8 @@ ICA.addUnit({
       {ex:"In 1933 about 9 million Jews lived in Europe (USHMM). About 6 million were murdered.\n\n6 ÷ 9 × 100 ≈ **67%**, or about two in every three.\n\nThis is a share of Europe’s Jews as a whole. In some countries, such as Poland, the share was far higher. In others it was lower. Sometimes local people or governments protected Jews. Sometimes Germany did not occupy the country.\n\n**Common mistake:** using 9 − 6 = 3 and saying “3% survived”. Three million is a number of people, not a percentage.", label:"Example: what share were murdered?"},
       {warn:"Some people deny that the Holocaust happened or claim the numbers are invented. This is [[historical-negationism|denial]], not a historical debate. The evidence is overwhelming and comes from the perpetrators’ own records as well as from survivors. Lesson 12 and Unit 21 discuss misuse of history."},
       {h:"One buried archive"},
-      "The *Oyneg Shabes* archive is one of these sources. One of its youngest members, David Graber, wrote in a note buried with it: “What we were unable to cry and shriek out to the world, we buried in the ground.”",
-      {table:[["Part of the archive","Found"],["First part, in ten metal boxes","September 1946"],["Second part, in two milk cans","December 1950"],["Third part","Never found"]]}
+      "The *Oyneg Shabes* archive is one of these sources. Its members wanted the world to hear, one day, what they could not cry out to the world at the time.",
+      {table:[["Part of the archive","Found"],["First part","September 1946"],["Second part","December 1950"],["Third part","Never found"]]}
     ]},
     {h:"Genocide: a word and a law", body:[
       "In 1944, Raphael Lemkin, a Polish Jewish lawyer, created the word **[[genocide]]**, from the Greek *genos* (people or group) and the Latin *-cide* (killing). He wanted a name for the deliberate destruction of a whole group.",
@@ -548,7 +548,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Much of the evidence for the Holocaust is now online, and anyone can help keep it.",
-      {table:[["Tool","Who runs it","What it does"],["**Online archive**","Arolsen Archives, Germany, the international center on Nazi persecution","A free online archive of documents about victims of Nazi persecution. Families and researchers search it by name."],["**#everynamecounts**","Arolsen Archives, with volunteers","Volunteers anywhere type names and details from scanned documents into a database, to build a digital memorial. More than 15,000 volunteers took part in one of its online challenges, according to the archive."],["**The Ringelblum Archive**","Jewish Historical Institute, Warsaw","Information about the archive in the opening scene and its documents"],["**Holocaust Encyclopedia**","US Holocaust Memorial Museum","Free articles, maps and photographs in several languages"]]},
+      {table:[["Tool","Who runs it","What it does"],["**Online archive**","Arolsen Archives, Germany, the international center on Nazi persecution","A free online archive of documents about victims of Nazi persecution. Families and researchers search it by name."],["**#everynamecounts**","Arolsen Archives, with volunteers","Volunteers anywhere type names and details from scanned documents into a database, to build a digital memorial."],["**The Ringelblum Archive**","Jewish Historical Institute, Warsaw","Information about the archive in the opening scene and its documents"],["**Holocaust Encyclopedia**","US Holocaust Memorial Museum","Articles, maps and photographs about the Holocaust"]]},
       "If you meet Holocaust denial online, remember where the evidence is kept, and that it comes from perpetrators, victims and witnesses alike."
     ]},
     {h:"Common misconceptions", body:[
@@ -634,8 +634,7 @@ ICA.addUnit({
       "On December 10, 1948, in Paris, the UN General Assembly adopted the **[[universal-declaration-human-rights|Universal Declaration of Human Rights]]** (UDHR). The UN describes it as drafted by people “with different legal and cultural backgrounds from all regions of the world”. Eleanor Roosevelt (United States) chaired the drafting committee. Peng Chun Chang (China), Charles Malik (Lebanon), René Cassin (France) and Hansa Mehta (India) played leading roles. Mehta is credited with changing “all men are born free and equal” to “all human beings”. The opening scene tells that story.",
       "The UDHR was a declaration, not a treaty, so it did not bind states by law. But it became the basis for later treaties. International Studies, Unit 11, explains the human rights system.",
       {h:"The women who shaped the text"},
-      "Mehta was not alone. According to the UN, women delegates from several regions changed the Declaration:",
-      {table:[["Delegate","Country","What she pushed for"],["Minerva Bernardino","Dominican Republic","The words “the equal rights of men and women” in the preamble"],["Begum Shaista Ikramullah","Pakistan","Article 16, on equal rights in marriage, to fight child marriage and forced marriage"],["Evdokia Uralova","Byelorussian Soviet Republic","Equal pay for equal work, in Article 23"],["Bodil Begtrup","Denmark","Words such as “everyone” instead of “all men” throughout the text"]]}
+      "Mehta was not alone. According to the UN, women delegates from several regions, among them Minerva Bernardino of the Dominican Republic, Begum Shaista Ikramullah of Pakistan, Evdokia Uralova of the Byelorussian Soviet Republic and Bodil Begtrup of Denmark, also helped shape the text."
     ]},
     {h:"Millions on the move", body:[
       "When the war ended in 1945, millions of people in Europe and Asia were far from home. They included former prisoners, forced laborers, camp survivors, soldiers and refugees. Allied armies and a new aid agency, UNRRA, ran camps for these “displaced persons”. They helped many return home.",
@@ -652,7 +651,7 @@ ICA.addUnit({
       {key:"The postwar order was built by the winners of 1945. It was designed to prevent another world war and another depression, and it still shapes world politics."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What you can find"],["The UN’s human rights pages","The Universal Declaration in hundreds of languages, probably including yours. Guinness World Records lists it as the most translated document in the world."],["December 10","Human Rights Day, which the UN marks every year on the anniversary of the Declaration"],["News about the Security Council","When a resolution fails, check whether a permanent member used its veto, the design described in this lesson."]]}
+      {table:[["Where","What you can find"],["The UN’s human rights pages","The Universal Declaration in hundreds of languages, probably including yours. In 1999, Guinness World Records named it the world’s most translated document."],["December 10","Human Rights Day, which the UN marks every year on the anniversary of the Declaration"],["News about the Security Council","When a resolution fails, check whether a permanent member used its veto, the design described in this lesson."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["The UN was created to replace national governments.","It is an organization of sovereign states. It has no power to rule them."],["All of today’s countries founded the UN together.","There were 51 founding members. Most of today’s 193 members were colonies in 1945."],["The UDHR is a binding treaty.","It is a declaration. Later treaties turned many of its rights into law."],["Everyone agreed the war crimes trials were fair.","Some critics called them victors’ justice. Supporters said they made a record of the crimes and held leaders to account."]]}
@@ -707,10 +706,9 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Midnight in Accra", body:[
-      {lead:"Just before midnight on March 5, 1957, a huge crowd gathered at the Old Polo Ground in Accra, the capital of the Gold Coast."},
-      "At midnight the British flag came down, and a new flag of red, gold and green with a black star went up. The Gold Coast had become Ghana.",
-      "Kwame Nkrumah, the new prime minister, had been a prisoner of the colonial government only six years earlier. Now he spoke to the crowd: “At long last, the battle has ended! And thus Ghana, your beloved country, is free forever!”",
-      "He added that Ghana’s independence was meaningless unless it was linked to the total liberation of Africa. Many people in the crowd cried, sang and danced.",
+      {lead:"Just before midnight on March 5, 1957, a huge crowd gathered in Accra, the capital of the Gold Coast."},
+      "At midnight the Gold Coast became Ghana, with a new flag of red, gold and green with a black star.",
+      "Kwame Nkrumah, the new prime minister, had been a prisoner of the colonial government only six years earlier. Now, as March 5 turned into March 6, he spoke to tens of thousands of supporters and told them that Ghana would be free forever.",
       "This lesson asks how dozens of colonies became free, by very different paths, and why the paths were so different."
     ]},
     {h:"Why the empires ended", body:[
@@ -756,7 +754,7 @@ ICA.addUnit({
     {h:"Where you’ll see this", body:[
       "Almost every web address that ends in a two-letter country code uses a code from an international list of countries (ISO 3166). Many of the codes belong to states that won independence in the years of this lesson.",
       {table:[["Code","Country","Independence (this lesson)"],[".in","India","1947"],[".id","Indonesia","Proclaimed 1945; transfer of sovereignty 1949"],[".gh","Ghana","1957"],[".dz","Algeria","1962"],[".jm","Jamaica","1962"],[".ws","Samoa","1962"]]},
-      "Some codes keep an old name. Samoa’s code, .ws, comes from “Western Samoa”, the country’s name at independence. When a new state appears, it gets a code too, so the list is a small record of decolonization."
+      "Some codes keep an old name. Samoa’s code, .ws, comes from “Western Samoa”, an older name of the country. When a new state appears, it gets a code too, so the list is a small record of decolonization."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Colonial powers simply gave independence as a gift.","Independence movements organized, protested and in some places fought for it. Historians debate the mix of push and pull."],["Decolonization was peaceful everywhere.","Some transfers were negotiated; others came after long wars, as in Algeria, Vietnam and the Portuguese colonies."],["Decolonization was finished by 1960.","It continued into the 1970s, 1980s and 1990s, and 17 territories remain on the UN list."],["Partition killed exactly one million people.","Historians’ estimates range from about 200,000 to 2 million."]]}
@@ -815,7 +813,7 @@ ICA.addUnit({
       {lead:"Just after midnight on September 26, 1983, an alarm went off in a secret Soviet early-warning center near Moscow."},
       "The computer said that a US missile had been launched toward the Soviet Union, and then that up to five had. The officer on duty, Lieutenant Colonel Stanislav Petrov, had very little time to decide whether to report an attack.",
       "Tensions between the superpowers were very high that year. But according to his later interviews, Petrov reasoned that a real US attack would use hundreds of missiles, not five. He reported a false alarm.",
-      "He was right. Investigators later found that the satellites had mistaken sunlight reflecting off high clouds for missile launches. The incident stayed secret until the 1990s.",
+      "He was right. Investigators later found that the satellites had mistaken sunlight reflecting off high clouds for missile launches. The incident was first made public in 1998.",
       "This lesson explains how the Cold War divided the world, and how close it sometimes came to a war that nobody could win."
     ]},
     {h:"From allies to rivals", body:[
@@ -843,7 +841,7 @@ ICA.addUnit({
       {h:"A region without nuclear weapons"},
       "The Cuban Missile Crisis showed Latin American governments that nuclear war could start in their own region. Led by Mexico, they negotiated a treaty to keep nuclear weapons out of Latin America altogether.",
       {table:[["","The Treaty of Tlatelolco"],["Signed","February 14, 1967, in the Tlatelolco district of Mexico City"],["What it does","Bans nuclear weapons in Latin America and the Caribbean"],["Why it matters","The first treaty to create a nuclear-weapon-free zone in a populated region"],["Members today","All 33 states of Latin America and the Caribbean"],["Who led the talks","The Mexican diplomat Alfonso García Robles, who shared the Nobel Peace Prize in 1982"]]},
-      "Later treaties created similar zones in the South Pacific, Southeast Asia, Africa and Central Asia."
+      "Later treaties created similar zones in other regions."
     ]},
     {h:"Wars that were not cold", body:[
       "For millions of people, the Cold War brought real wars. Many were [[proxy-war|proxy wars]]: wars in which the superpowers supported opposite sides without fighting each other directly. Most also had deep local causes, such as independence struggles and civil conflicts.",
@@ -865,7 +863,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The blue dot on your phone’s map comes from satellite navigation. The first global system of this kind, GPS, was built by the US military during the Cold War.",
-      {table:[["","GPS"],["Who built it","The US Department of Defense"],["Civilian use","Opened to civilians step by step, from 1983 to 2000. Unit 17 tells that story."],["Today","Phones also use satellite systems from other countries, such as Russia’s GLONASS, the European Union’s Galileo and China’s BeiDou."]]},
+      {table:[["","GPS"],["Who built it","The US Department of Defense"],["Civilian use","Opened to civilians step by step, from 1983 to 2000. Unit 17 tells that story."],["Today","Other systems also exist, such as Russia’s GLONASS and the European Union’s Galileo."]]},
       "So a technology built for a rivalry between two superpowers now helps people everywhere find a bus stop or a hospital."
     ]},
     {h:"Common misconceptions", body:[
@@ -926,8 +924,8 @@ ICA.addUnit({
     {h:"Twenty thousand women in Pretoria", body:[
       {lead:"On August 9, 1956, about 20,000 women of all races marched to the Union Buildings in Pretoria, the seat of South Africa’s government."},
       "They came to protest against the pass laws, which the government was extending to Black women. A pass was a document that controlled where Black South Africans could live and work, and the police could arrest anyone without one.",
-      "The march was led by Lilian Ngoyi, Helen Joseph, Rahima Moosa and Sophia Williams. They left piles of signed petitions at the office of Prime Minister J. G. Strijdom, who was not there.",
-      "The women stood in silence for 30 minutes. Then they sang a song that became famous: “Wathint’ abafazi, wathint’ imbokodo” (“You strike the women, you strike a rock”).",
+      "The march was led by Lilian Ngoyi, Helen Joseph, Rahima Moosa and Sophia Williams. They brought thousands of signed petitions for Prime Minister J. G. Strijdom. He was not there, so his secretary accepted them.",
+      "The women stood in silence for 30 minutes. Then they sang *Nkosi Sikelel’ iAfrika* and a women’s freedom song that became a rallying call for women.",
       "Today August 9 is National Women’s Day in South Africa. This lesson shows how organized people won rights in many countries, and who stood in their way."
     ]},
     {h:"How rights were won", body:[
@@ -969,8 +967,8 @@ ICA.addUnit({
       ]},
       "So when you study one movement, ask where its ideas came from and whom it inspired. Lesson 7 showed the same links between independence movements.",
       {h:"A freedom ride in Australia"},
-      "In February 1965, a group of University of Sydney students hired a bus and traveled through country towns in New South Wales. They were led by Charles Perkins, an Aboriginal student, and they took their name from the US Freedom Rides of 1961.",
-      {table:[["Town","What the students did"],["Walgett","Protested outside a club that refused to let Aboriginal former soldiers in"],["Moree","Took Aboriginal children to the town swimming pool, which did not admit Aboriginal people"]]},
+      "In February 1965, a group of University of Sydney students hired a bus and traveled through country towns in New South Wales. They were led by Charles Perkins, an Aboriginal student, and they were inspired by the Freedom Riders of the US civil rights movement.",
+      {table:[["Town","What the students did"],["Walgett","Protested outside a veterans’ club that did not admit Aboriginal people"],["Moree","Took Aboriginal children to the town swimming pool, which did not admit Aboriginal people"]]},
       "Angry crowds met them in some towns. Newspapers and television across Australia reported the ride, and many people saw for the first time how Aboriginal Australians were treated in country towns."
     ]},
     {h:"Against apartheid in South Africa", body:[
@@ -988,7 +986,7 @@ ICA.addUnit({
       {key:"Rights were won by organized people using many methods, against governments and groups that enforced discrimination. Laws changed first in some places and later in others."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to look for"],["Public holidays","South Africa’s National Women’s Day, on August 9, remembers the march of 1956. Many countries have holidays linked to movements in this lesson; check your own calendar."],["Free online archives","South African History Online and Google Arts & Culture show photographs and stories of the 1956 march. The Australian Institute of Aboriginal and Torres Strait Islander Studies (AIATSIS) has pages on the Freedom Ride."],["Online campaigns","Today’s movements also organize online. Ask the questions of this lesson: who organizes it, what methods it uses, and what change it asks for."]]}
+      {table:[["Where","What to look for"],["Public holidays","South Africa’s National Women’s Day, on August 9, remembers the march of 1956. Many countries have holidays linked to movements in this lesson; check your own calendar."],["Free online archives","Online archives in South Africa and Australia show photographs and stories of the 1956 march and the Freedom Ride."],["Online campaigns","Today’s movements also organize online. Ask the questions of this lesson: who organizes it, what methods it uses, and what change it asks for."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Women everywhere won the vote at about the same time.","Dates range from 1893 (New Zealand) to 1971 (Switzerland) and later."],["Civil rights were given by governments without struggle.","People worked in movements for decades. Many were jailed, beaten or killed."],["Apartheid ended because of outside pressure only.","Resistance inside South Africa was central; boycotts and sanctions added pressure."],["A new law always ends discrimination at once.","Laws are a key step, but practices often change more slowly."]]}
@@ -1047,8 +1045,8 @@ ICA.addUnit({
     {h:"A secret paper in Xiaogang", body:[
       {lead:"One night in late 1978, eighteen farmers in Xiaogang, a poor village in Anhui province in eastern China, met in secret."},
       "Under the rules of the time, the land belonged to the collective. Everyone worked it together and shared the harvest, so no family gained much by working harder, and Xiaogang often did not grow enough to eat.",
-      "The farmers agreed to divide the land into family plots. Each family would give the state its share of grain and keep the rest. They signed or pressed their thumbprints on a short paper. In it, they promised that if the village leaders were jailed, the others would raise their children.",
-      "According to NPR’s reporting, the next harvest was far larger than in earlier years. Instead of punishing the village, the Communist Party soon allowed the idea to spread. The paper is now shown in the National Museum of China.",
+      "The farmers agreed to divide the land into family plots. Each family would give the state its share of grain and keep the rest. They put the agreement in writing. They also promised that if any of them was sentenced to death, the others would raise his children.",
+      "According to NPR’s reporting, the next harvest was far larger than in earlier years. Instead of punishing the village, the Communist Party soon allowed the idea to spread.",
       "This lesson follows how economies changed after 1945: booms, shocks and crises, and the rise of East Asia."
     ]},
     {h:"The postwar boom", body:[
@@ -1064,7 +1062,7 @@ ICA.addUnit({
       "Many governments also built or expanded a **[[welfare-state|welfare state]]**: public pensions, health care, unemployment insurance and family support. Britain founded its National Health Service in 1948. Sweden and other Nordic countries built some of the most extensive systems. In the Soviet bloc, the state promised jobs, housing and health care to all, within a planned economy.",
       {h:"A box that changed trade"},
       "On April 26, 1956, a converted oil tanker called the *Ideal X* left Newark, New Jersey, for Houston, Texas, carrying 58 metal containers. The idea came from a trucking businessman, Malcom McLean.",
-      {table:[["Before containers","With containers"],["Workers loaded each sack, box and barrel by hand.","Cranes lift whole containers on and off."],["Ships could spend days in port.","Ships load and unload much faster."],["Goods were often damaged or stolen.","Goods stay sealed in one box from factory to shop."]]},
+      {table:[["Before containers","With containers"],["Workers loaded each sack, box and barrel by hand.","Cranes lift whole containers on and off."],["Handling each item many times caused long delays.","Goods are not unpacked and repacked at each port."],["Goods were often damaged or stolen.","Goods stay sealed in one box from factory to shop."]]},
       "Containers made shipping much cheaper. They helped make possible the production chains of later decades, described at the end of this lesson."
     ]},
     {h:"Shocks in the 1970s", body:[
@@ -1101,7 +1099,7 @@ ICA.addUnit({
       {key:"Growth moved around the world in the late 20th century: from the postwar boom in Europe, North America and Japan to the rise of East Asia and China, with shocks and crises along the way."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","The link"],["“Made in…” labels","A phone or a shirt is often designed in one country, made in another and sold in a third: the production chains of this lesson. Most of it traveled by sea in a container."],["Currency apps","Exchange rates change every day because most major currencies have floated since the 1970s."],["Fuel prices in the news","When oil prices jump, reports often recall the oil shocks of the 1970s. Use this lesson’s arithmetic to check the percentages."],["Free data","The World Bank publishes free online data on growth and poverty for most countries, like the figures in this lesson’s hook."]]}
+      {table:[["Where","The link"],["“Made in…” labels","A phone or a shirt is often designed in one country, made in another and sold in a third: the production chains of this lesson. Most of it traveled by sea in a container."],["Currency apps","Exchange rates change every day because most major currencies have floated since the 1970s."],["Fuel prices in the news","When oil prices jump, reports often recall the oil shocks of the 1970s. Use this lesson’s arithmetic to check the percentages."],["Free data","International organizations publish data on growth and poverty for most countries, like the figures in this lesson’s hook."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["East Asia grew fast only because of free markets.","Economists debate this. Many stress active governments, schooling and land reform as well as exports."],["The oil shocks hurt every country.","Oil exporters gained; oil importers, rich and poor, were hurt."],["China’s reforms meant the end of communist rule.","The economy changed a lot. But the Communist Party kept full control of politics."],["A price that rises four times has risen by 400%.","It has risen by 300%."]]}
@@ -1157,7 +1155,7 @@ ICA.addUnit({
    learn:[
     {h:"Two million hands", body:[
       {lead:"On the evening of August 23, 1989, about two million people in Estonia, Latvia and Lithuania joined hands."},
-      "They formed a human chain about 675 km long, from Tallinn through Riga to Vilnius, the three capitals. They stood along roads and across fields, and many sang.",
+      "They formed a human chain about 675 km long, from Tallinn through Riga to Vilnius, the three capitals. They stood along roads and across fields.",
       "The date was chosen with care. Fifty years earlier, on August 23, 1939, Germany and the Soviet Union had signed the pact that secretly divided eastern Europe (Lesson 4). Soon after, the Soviet Union took over the three Baltic states.",
       "The chain, called the **Baltic Way**, asked the world to recognize this and asked for the Baltic peoples’ freedom to choose their future. In 2009, UNESCO added its documents to the Memory of the World register.",
       "This lesson explains how the Cold War ended, mostly peacefully, and how ordinary people helped end it."
@@ -1209,10 +1207,10 @@ ICA.addUnit({
       {key:"The Cold War ended through economic weakness, leaders’ choices and people’s movements. The 1990s brought new democracies, new wars, faster globalization and the internet."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","The link"],["Every web address","The “http” and the “www” at the start of many addresses come from Berners-Lee’s system of 1989–1990."],["info.cern.ch","The first website, restored by CERN. You can still visit it, and read his proposal of 1989 online."],[".su","The internet code of the Soviet Union, .su, still works, more than 30 years after the country ended."]]},
-      {h:"“Vague but exciting”"},
-      "Berners-Lee’s proposal of March 1989 was called “Information Management: A Proposal”. His boss at CERN, Mike Sendall, wrote three words on the cover: “Vague but exciting”. He let Berners-Lee work on it.",
-      {table:[["Year","Step"],["1989","Berners-Lee writes his proposal."],["1990","He builds the first web browser and the first web server at CERN."],["1991","The web becomes available to people outside CERN."],["1993","CERN makes the web’s software free for anyone to use."]]},
+      {table:[["Where","The link"],["Every web address","The “http” and the “www” at the start of many addresses come from Berners-Lee’s system of 1989–1990."],["info.cern.ch","The address of the first website, which went online at CERN in December 1990 and explained the project."],[".su","The internet code of the Soviet Union, .su, still works, more than 30 years after the country ended."]]},
+      {h:"A proposal at CERN"},
+      "Berners-Lee’s proposal of March 1989 was called “Information Management: A Proposal”. His manager at CERN, Mike Sendall, encouraged him to start building the system.",
+      {table:[["Year","Step"],["1989","Berners-Lee writes his proposal."],["1990","He builds the first web browser and the first web server at CERN."],["1991","The first web servers outside CERN are switched on."],["1993","CERN makes the web’s software free for anyone to use."]]},
       "The first website, info.cern.ch, explained what the web was and how to use it. Every web page you open today works on the same idea."
     ]},
     {h:"Common misconceptions", body:[
@@ -1269,8 +1267,8 @@ ICA.addUnit({
     {h:"A chancellor on his knees", body:[
       {lead:"On December 7, 1970, the chancellor of West Germany, Willy Brandt, laid a wreath at the memorial to the Warsaw Ghetto Uprising in Warsaw, Poland."},
       "Then, without warning, he knelt down on the wet stone and stayed there in silence for about half a minute.",
-      "Brandt himself had opposed the Nazis. He left Germany in 1933 and spent the Nazi years in exile, mostly in Norway and Sweden. He had no part in their crimes. Yet as the head of the German government, he knelt for what the German state had done.",
-      "He was in Warsaw that day to sign a treaty with Poland. Later he wrote that he had done “what people do when words fail them.” In 1971 he received the Nobel Peace Prize.",
+      "Brandt himself had opposed the Nazis. He had spent most of the Nazi years in exile. He had no part in their crimes. Yet as the head of the German government, he knelt for what the German state had done.",
+      "He was in Warsaw that day to sign a treaty with Poland. Later he wrote that he had done “what humans do when speech fails them.” In 1971 he received the Nobel Peace Prize.",
       "Some Germans criticized the gesture at the time. Many people now see it as an example of how a government can take responsibility for the past. This last lesson asks how the 20th century still shapes our world."
     ]},
     {h:"Borders drawn in the 20th century", body:[
@@ -1307,7 +1305,7 @@ ICA.addUnit({
       {key:"Name who decided and who carried out a crime. Don’t blame a whole people across time for what a government or group did."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to notice"],["Online maps","Some map services show a disputed border differently depending on the country you view them from, according to reporting by NPR (2014) and The Washington Post (2020). When you see a border on a screen, ask who drew it, and for which audience."],["Anniversaries in the news","The dates in the memory table come back every year in news alerts and posts. Notice which date a source uses, and what it means to the people who mark it."],["Arguments about history online","Posts about statues, apologies and school books are often written to take a side. Use the habits in the send-off: ask for the source, name who decided, and state each view fairly."]]}
+      {table:[["Where","What to notice"],["Online maps","Some map services show a disputed border differently depending on the country you view them from. When you see a border on a screen, ask who drew it, and for which audience."],["Anniversaries in the news","The dates in the memory table come back every year in news alerts and posts. Notice which date a source uses, and what it means to the people who mark it."],["Arguments about history online","Posts about statues, apologies and school books are often written to take a side. Use the habits in the send-off: ask for the source, name who decided, and state each view fairly."]]}
     ]},
     {h:"A send-off for the History primer and the Social Science Primers", body:[
       "This is the last lesson of the History primer, and the last lesson of the whole Social Science Primers track. Thank you for working through it.",
